@@ -1,7 +1,7 @@
 // Gradify courses: one subject as a game, in the style of techgradify.com. The Learn page is a road
 // that winds through every lesson of every unit, with the car parked at your next lesson; each unit
 // has a banner and a quiz; lessons have full notes, check questions and flashcards; and XP, levels,
-// streaks, a daily goal, weekly challenges, badges, spaced review, a problem bank and a league keep
+// Momentum, a daily goal, weekly challenges, badges, spaced review, a problem bank and personal bests keep
 // you going. Progress is kept on this device and every XP is also logged to the Gradify account
 // (store.logActivity), so it shows in LifeOS and the account's progress pages.
 //
@@ -10,10 +10,11 @@
 //     notes: (unitId) => import(`./notes/${unitId}.js`).then((m) => m.default), written: ["u01", …], extras: [...] });
 // written lists the units whose notes files exist, so the others aren't requested.
 import { schedule, isDue, preview, fmtInterval } from "../learning/srs.js";
+import { REASONS, missCard, missCards, reasonPattern, blindWords, drillKeys, reasonLabel } from "../learning/blindspots.js";
 import { LocalStore, CloudStore, scopeToSite } from "../data/store.js";
 import { roadDefs, car } from "./road.js";
 import { parseNotes, lessonHtml, lessonText, lessonFrame, authorityCards, esc, inline, norm } from "./notes.js";
-import { renderQuestion, wireQuestions, normalize, TYPES as QTYPES } from "../assess/questions.js";
+import { renderQuestion, wireQuestions, normalize, answerText, TYPES as QTYPES } from "../assess/questions.js";
 import { makeAttempt, analyse } from "../assess/attempts.js";
 import { evidenceFromAttempts, sixProfiles, revisionQueue, labPractice, SIX } from "../learning/mastery.js";
 import { explorationIds, evidenceClass } from "../learning/evidence-class.js";
@@ -23,6 +24,7 @@ import { sixHtml, calibrationHtml } from "../learning/mastery-view.js";
 import { conceptGraph, prerequisitesOfLesson, weakPrerequisites } from "../learning/concepts.js";
 import { checkCourse } from "./spec.js";
 import { levelOf as gameLevelOf, habits } from "../game/engine.js";
+import { personalBests, newBest, weekRecords, pastSelf, pastSelfLine, PB_KINDS } from "../game/self.js";
 import { learnerOf, needsSetup, applyPrefs } from "../data/profile.js";
 import { paceFor } from "../learning/pace.js";
 import { trackView, track } from "../core/analytics.js";
@@ -30,18 +32,12 @@ import { callFunction } from "../data/functions.js";
 import { mergeProgress, cloudCopy, mergeAttempts, queueAttempt, outboxAttempts, confirmAttempts, carrySolved } from "./progress.js";
 import { access, plusPanelHtml, promptPlus } from "../data/plan.js";
 import { gate, lockedHtml } from "../data/limits.js";
-import { mapsSectionHtml, wireMaps } from "../maps/view.js";
 import { lessonTimer, addTime, MIN_LOG_MS, minutesPerLesson } from "./lesson-time.js";
 import { hydrate as glassIcons } from "../core/glass-icons.js";
-import { hydrateDiagrams } from "../diagrams/visual.js";
-import { diagramsFor, diagramForCard, glassDiagram, minisFor, miniCard, DIAGRAM_KINDS } from "../core/glass-diagrams.js";
 import { haptic } from "../core/haptics.js";
 import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
-import { mountRevalidation } from "./revalidation.js";
 import { tutorEvent } from "../intel/experiments.js";
-import { scoreFeedback } from "../assess/tutor.js";
 import { feedbackHtml, paras } from "../assess/tutor-view.js";
-import { mountTutorPanel, directorHtml, newConversation } from "./tutor-panel.js";
 import { mountAssistant } from "./assistant.js";
 import { readLab, labState, labTry as nextLabTry, labLeave } from "./lab-state.js";
 import { SUPABASE_URL } from "../../gradify.config.js";
@@ -70,9 +66,11 @@ import { mountContextBar } from "../ui/context-bar.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { attachAccount } from "../data/learner-state.js";
 import { resource as makeResource, rid as makeRid } from "../core/resource.js";
-import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, linksOf, collectionsOf, onConnections } from "../data/links.js";
+import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, setBookmark, syncCourseMarks } from "../data/links.js";
 import { mountQuickDock } from "../ui/quick-dock.js";
-import { mountResourceActions, runResourceAction } from "../ui/resource-actions.js";
+import { mountQuickKeys, reportDialog, sendOrKeep } from "../ui/quick-actions.js";
+import { mountFind } from "../search/find.js";
+import { mountResourceActions, runResourceAction, organiseDialog } from "../ui/resource-actions.js";
 import { mountConnections } from "../ui/connections.js";
 import { pref, setPref } from "../ui/prefs.js";
 import { openModal, openDrawer } from "../ui/overlay.js";
@@ -80,14 +78,36 @@ import { tabsHtml, wireTabs, wireSections, wireSteps, densityHtml, wireDensity, 
 import { feel } from "../ui/feel.js";
 import { CHAPTER_PREREQS, chapterPrereqsFromConcepts } from "../learning/chapter-map.js";
 import { masteryMap } from "../learning/mastery-map.js";
-import { renderMasteryMap } from "../ui/mastery-map-view.js";
 import { art as spotArt, heroArt, subjectOf } from "../ui/art.js";
 import { specsFor } from "../specs/index.js";
-import { specMastery } from "../learning/spec-mastery.js";
-import { specPageHtml, topicPageHtml, pointPageHtml, specSummaryHtml } from "./spec-view.js";
 import { subjectById } from "../curriculum/subjects.js";
+import { current as studyingNow, syncStudying, choose as chooseStudying } from "../core/studying.js";
+import { trackView as qualTopics, allTrackLessons } from "../tracks/index.js";
+import { specFit } from "../core/spec-fit.js";
 import { STRATEGIES, explain as explainWay, available as waysFor, rank as rankWays, stats as wayStats, record as wayRecord, shown as wayShown, answered as wayAnswered } from "../learning/explain.js";
-import { lessonSteps, LEARN_PILOTS, finalCheck, untried } from "./blocks.js";
+import { lessonSteps, finalCheck, untried } from "./blocks.js";
+import { flowSignal, mountPathwayBar, pathwayDialog, activeFlow } from "../ui/workflow.js";
+import { suggest, STEPS, hrefOf } from "../learning/workflow.js";
+import { handOff } from "../ui/create.js";
+import { factsOf } from "../tools/search.js";
+import { formulasOf, placeIn } from "./reading.js";
+// Loaded after the course's front page, not with it: lesson diagrams, mind maps, the reading tools, the specification
+// pages, the tutor panel. route() waits for them before drawing any other view, so the code that uses them stays as it was.
+const LZ = {};
+const LAZY = {
+  gd: () => import("../core/glass-diagrams.js"),
+  vis: () => import("../diagrams/visual.js"),
+  maps: () => import("../maps/view.js"),
+  sv: () => import("./spec-view.js"),
+  sm: () => import("../learning/spec-mastery.js"),
+  ru: () => import("./reading-ui.js"),
+  mmv: () => import("../ui/mastery-map-view.js"),
+  tp: () => import("./tutor-panel.js"),
+  rv: () => import("./revalidation.js"),
+};
+let lazyReady = null;
+export const lazyModules = () => (lazyReady ||= Promise.all(Object.entries(LAZY).map(([k, load]) => load().then((m) => { LZ[k] = m; }))).catch((e) => { lazyReady = null; throw e; }));
+
 
 const DAY = 864e5;
 const XP = { lesson: 10, check: 5, chest: 15, quiz: 50, perfect: 20, review: 2, problem: 5, weekly: 100 };
@@ -100,6 +120,14 @@ const rng = (s) => () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
 export const levelOf = gameLevelOf;
 // the icons are the shared set (kit/ui/icons.js), so an icon means the same thing on every Gradify page
 const ICON = ICONS;
+// AI marking of exam-practice answers (wireExam): off until the exam events show exam practice is used, since each
+// marking is a paid model call (at most 20 a learner a day, the tutor's "mark" limit)
+const EXAM_AI = false;
+// the course's note (cfg.notice) opens in full on a phone, where it shows two lines (an inline handler would break the CSP)
+globalThis.document?.addEventListener("click", (e) => {
+  const b = e.target.closest?.(".co-notice-more"); if (!b) return;
+  const open = b.parentElement.classList.toggle("open"); b.setAttribute("aria-expanded", String(open)); b.textContent = open ? "Show less" : "Read the full note";
+});
 const ic = (n, cls = "") => `<svg class="co-ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 
 const BADGES = [
@@ -110,9 +138,9 @@ const BADGES = [
   { id: "unit", name: "Unit cleared", d: "Finish every lesson in a unit", ok: (s) => s.units >= 1 },
   { id: "quiz", name: "Quiz passed", d: "Pass a unit quiz", ok: (s) => s.quizzes >= 1 },
   { id: "ace", name: "Ace", d: "Score 100% on a unit quiz", ok: (s) => s.perfect >= 1 },
-  { id: "streak3", name: "On a roll", d: "A 3-day streak", ok: (s) => s.best >= 3 },
-  { id: "streak7", name: "Week strong", d: "A 7-day streak", ok: (s) => s.best >= 7 },
-  { id: "streak30", name: "Unstoppable", d: "A 30-day streak", ok: (s) => s.best >= 30 },
+  { id: "streak3", name: "On a roll", d: "Learn on 3 different days", ok: (s) => s.days >= 3 },
+  { id: "streak7", name: "Week strong", d: "Learn on 7 different days", ok: (s) => s.days >= 7 },
+  { id: "streak30", name: "Unstoppable", d: "Learn on 30 different days", ok: (s) => s.days >= 30 },
   { id: "review", name: "Memory palace", d: "Review 50 flashcards", ok: (s) => s.reviews >= 50 },
   { id: "solver", name: "Problem solver", d: "Solve 25 problems", ok: (s) => s.solved >= 25 },
   { id: "xp1k", name: "1,000 XP", d: "Earn 1,000 XP", ok: (s) => s.xp >= 1000 },
@@ -161,7 +189,8 @@ export function mountCourse(root, cfg) {
   // module groups per unit (kit/course/navigator.js), worked out once
   const gcache = {}; const groupsOf = (u) => (gcache[u.id] ||= moduleGroups(u, byId));
   let S = (() => { try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch { return null; } })() || {};
-  S = { done: {}, chests: {}, quiz: {}, solved: {}, cards: {}, log: [], goal: 30, path: null, open: [], closed: [], weekly: {}, saved: {}, mocks: {}, attempts: [], marks: {}, recent: [], treeOpen: [], ...S };
+  S = { done: {}, chests: {}, quiz: {}, solved: {}, cards: {}, log: [], goal: 30, path: null, open: [], closed: [], weekly: {}, saved: {}, mocks: {}, attempts: [], marks: {}, recent: [], treeOpen: [], miss: {}, ...S };
+  S.miss ||= {};
   // saved on this device at once and, when signed in, to the account a few seconds later (kit/course/progress.js)
   let syncT = null;
   // the save indicator (kit/ui/feedback.js): every pill on the page shows the same state
@@ -232,7 +261,10 @@ export function mountCourse(root, cfg) {
       const s = await store(); if (s.mode !== "cloud" || !s.getCourseProgress) return;
       const cloud = await s.getCourseProgress(cfg.slug);
       const before = JSON.stringify(cloudCopy(S));
-      if (cloud) S = mergeProgress(S, cloud);
+      // in place, so whatever holds the state (the reading layer of an open lesson) keeps writing to the same object
+      if (cloud) Object.assign(S, mergeProgress(S, cloud));
+      // bookmarks that came with the account's copy reach the Bookmarks folder (unless the folder has a newer change)
+      if (cloud) syncMarks();
       // answers made on other devices, so mastery, Revisit and Your plan see every one
       let added = 0;
       try { const mine = (await s.listAttempts(400)).filter((a) => a.subject === cfg.slug), n = S.attempts.length; S.attempts = mergeAttempts(S.attempts, mine); added = S.attempts.length - n; } catch { /* attempts table not set up yet */ }
@@ -263,11 +295,17 @@ export function mountCourse(root, cfg) {
   trackView(cfg.site);
   let prof = null;
   const GOAL_FOR = (m) => (m <= 10 ? 20 : m <= 20 ? 30 : m <= 45 ? 50 : 100);
+  // "Your courses" follows a signed-in learner between devices (kit/core/studying.js); the chip redraws if it changed
+  store().then((st) => syncStudying(st)).catch(() => {});
+  addEventListener("gradify:studying-synced", () => { if (["home", "overview", "lesson"].includes(root.dataset.view)) route(); });
   store().then((st) => st.getProfile()).then((p) => { prof = { ...p, learner: learnerOf(p) }; if (!S.goalChosen && p?.daily_minutes) S.goal = GOAL_FOR(p.daily_minutes); paintSide(); }).catch(() => {});
 
   // notes, loaded a unit at a time
   const cache = {};
-  const unitNotes = (u) => (cache[u.id] ||= Promise.resolve(!cfg.written || cfg.written.includes(u.id) ? cfg.notes(u.id) : null).catch(() => null).then((txt) => {
+  // question versions (registry.js), recorded with each attempt: loaded with the first notes, not with the page
+  let qv = null;
+  const versions = () => (qv ||= Promise.resolve(typeof cfg.questionVersions === "function" ? cfg.questionVersions() : cfg.questionVersions || {}).catch(() => ({})));
+  const unitNotes = (u) => (cache[u.id] ||= Promise.all([Promise.resolve(!cfg.written || cfg.written.includes(u.id) ? cfg.notes(u.id) : null).catch(() => null), versions()]).then(([txt, QV]) => {
     const parsed = parseNotes(txt), byTitle = Object.fromEntries(parsed.map((p) => [norm(p.title), p]));
     const out = Object.fromEntries(u.lessons.map((l) => [l.id, byTitle[norm(l.title)] || null]));
     // every question gets a key: its permanent id where it has one, else the older position-based key
@@ -277,7 +315,7 @@ export function mountCourse(root, cfg) {
     for (const l of u.lessons) {
       const L = out[l.id]; if (!L) continue;
       L.items = [...L.mcq.map((m, i) => ({ Q: m.Q || normalize(m), key: m.id || `${l.id}#${i}`, legacy: `${l.id}#${i}` })), ...L.tasks.map((q, i) => ({ Q: q, key: q.id || `${l.id}#t${i}`, legacy: `${l.id}#t${i}` }))];
-      for (const it of L.items) { it.l = byId[l.id]; it.v = cfg.questionVersions?.[it.key]?.v ?? null; }
+      for (const it of L.items) { it.l = byId[l.id]; it.v = QV?.[it.key]?.v ?? null; }
       if (carrySolved(L.items, S.solved)) moved = true;
     }
     if (moved) save();
@@ -288,6 +326,80 @@ export function mountCourse(root, cfg) {
 
   // ---------- assessment: one path for every question (kit/assess) ----------
   const LEVELS = cfg.levels || ["Easy", "Medium", "Hard"];
+  // ---------- blind spots: questions missed, their 10-second cards and why they tricked the learner ----------
+  const MISS_MAX = 300;
+  function noteMiss(it, correct) {
+    const prev = S.miss[it.key];
+    if (correct) { if (prev && !prev.fixed) prev.fixed = Date.now(); return; }
+    S.miss[it.key] = { ...prev, l: it.l.id, at: Date.now(), fixed: 0 };
+    const keys = Object.keys(S.miss);
+    if (keys.length > MISS_MAX) keys.filter((k) => !S.miss[k].card).sort((x, y) => S.miss[x].at - S.miss[y].at).slice(0, keys.length - MISS_MAX).forEach((k) => { S.miss[k] = undefined; });
+    S.miss = Object.fromEntries(Object.entries(S.miss).filter(([, v]) => v));
+  }
+  const pitsOf = (L) => (L?.blocks || []).filter((b) => b.t === "pit").map((b) => b.x);
+  const missText = (it) => { try { return answerText(it.Q); } catch { return ""; } };
+  // the "What tricked you" list after a quiz or a target test. notes: lesson id → parsed notes (for the trap lines)
+  function missHtml(list, notes) {
+    if (!list.length) return "";
+    const pat = reasonPattern(S.miss);
+    return `<section class="co-panel cx-miss" aria-labelledby="cx-miss-h"><h3 id="cx-miss-h">What tricked you</h3><p class="cx-misssub">Save any of these as a 10-second card, or tag why it caught you. Tags stay with your progress.</p>
+      <div class="cx-misspat" role="status"${pat ? "" : " hidden"}>${patHtml(pat)}</div>
+      <ul class="cx-misslist">${list.map((it) => { const m = S.miss[it.key] || {}, c = missCard({ q: it.Q.q, answer: missText(it), why: it.Q.why, pits: pitsOf(notes[it.l.id]) });
+        return `<li data-mkey="${esc(it.key)}"><p class="cx-mq">${inline(c.f)}</p><p class="cx-ma"><b>Answer:</b> ${inline(c.b)}</p>${c.t ? `<p class="cx-mtrap"><b>Trap:</b> ${inline(c.t)}</p>` : ""}
+          <div class="cx-mact"><button type="button" class="cx-mcard" data-mcard aria-pressed="${!!m.card}">${ic(m.card ? "check" : "cards")}<span>${m.card ? "Card saved" : "Save as 10-sec card"}</span></button><a class="cx-msrc" href="#/lesson/${it.l.id}">${esc(it.l.title)}</a></div>
+          <div class="cx-why" role="group" aria-label="Why it tricked me">${REASONS.map(([id, label]) => `<button type="button" class="cx-chip" data-mwhy="${id}" aria-pressed="${m.why === id}">${label}</button>`).join("")}</div></li>`; }).join("")}</ul></section>`;
+  }
+  // the repeating "why it tricked me" tag, with a drill of the questions it caught that are still missed
+  const patHtml = (pat) => !pat ? "" : `<p>${esc(pat.line)}</p>${drillKeys(S.miss, pat.id).length ? `<a class="cx-mdrill" href="#/review/drill-${pat.id}">${ic("target")}<span>Drill this mistake</span></a>` : ""}`;
+  const drillLink = () => { const n = drillKeys(S.miss, null, { limit: 999 }).length, pat = reasonPattern(S.miss);
+    return n ? `<a class="btn btn-ghost btn-sm" href="#/review/drill${pat && drillKeys(S.miss, pat.id).length ? `-${pat.id}` : ""}"><span>${pat && drillKeys(S.miss, pat.id).length ? `Drill ${esc(pat.label.toLowerCase())}s` : `Drill ${Math.min(n, 5)} mistake${n === 1 ? "" : "s"}`}</span></a>` : ""; };
+  // a five-question drill of the questions still missed: one tag's, or the newest. Right answers clear them.
+  async function viewDrill(reason = null) {
+    const keys = drillKeys(S.miss, reason), name = reason ? reasonLabel(reason) : null;
+    const head = `<span class="co-kicker">Drill this mistake${name ? ` · ${esc(name)}` : ""}</span>`;
+    if (!keys.length) { main.innerHTML = `<div class="co-panel">${head}${(() => { const had = Object.values(S.miss).some((m) => m && (!reason || m.why === reason));
+      return had ? `<h2>Nothing left to drill</h2><p>${name ? `Every question you tagged “${esc(name)}” has since been answered right.` : "Every question you missed has since been answered right."} New ones join after a quiz or a target test.</p>`
+        : `<h2>Nothing to drill yet</h2><p>${name ? `No question is tagged “${esc(name)}” yet. After a quiz, tag what tricked you and it collects here.` : "Questions you miss in a quiz or a target test collect here."}</p>`; })()}<div class="co-row"><a class="btn btn-light lg btn-sm" href="#/revise"><span>Back to Revise</span></a></div></div>`; return; }
+    main.innerHTML = `<div class="co-panel">${skeleton("list", keys.length, "Loading your questions")}</div>`;
+    const need = new Set(keys.map((k) => byId[S.miss[k].l]?.unit.id).filter(Boolean));
+    const notes = Object.assign({}, ...(await Promise.all(units.filter((u) => need.has(u.id)).map(unitNotes))));
+    const items = keys.map((k) => (notes[S.miss[k].l]?.items || []).find((i) => i.key === k)).filter((it) => it && QTYPES[it.Q.type]?.auto);
+    if (!items.length) { main.innerHTML = `<div class="co-panel">${head}<h2>These questions have moved</h2><p>The lessons they came from have been rewritten. Try a target test instead.</p><div class="co-row"><a class="btn btn-light lg btn-sm" href="#/revise"><span>Back to Revise</span></a></div></div>`; return; }
+    main.innerHTML = `<div class="co-intro">${head}<h2>${items.length} ${items.length === 1 ? "question" : "questions"} that caught you</h2><p>${name ? `${esc(reasonPattern(S.miss)?.id === reason ? reasonPattern(S.miss).line.replace(/^[^.]*\.\s*/, "") : "")} ` : ""}Get one right and it stops being a blind spot.</p></div>
+      <div class="co-plist cx-drill">${items.map((it) => `<div class="co-prob"><div class="co-pmeta"><a href="#/lesson/${it.l.id}">${U} ${it.l.unit.n} · ${esc(it.l.title)}</a>${S.miss[it.key]?.why ? `<span class="cx-tag">${esc(reasonLabel(S.miss[it.key].why))}</span>` : ""}</div>${qHtml(it)}</div>`).join("")}</div>
+      <div class="cx-drilldone" hidden></div>`;
+    const seen = new Map();
+    wirePractice(main.querySelector(".co-plist"), "problems", "drill", XP.check, (it, res) => {
+      if (!seen.has(it.key)) seen.set(it.key, res.score >= 0.7);
+      if (seen.size < items.length) return;
+      const right = [...seen.values()].filter(Boolean).length, left = drillKeys(S.miss, reason).length, box = main.querySelector(".cx-drilldone");
+      box.hidden = false;
+      box.innerHTML = `<div class="co-panel"><h3>${right} of ${items.length} cleared</h3><p>${right === items.length ? "That mistake has stopped catching you, for now. It'll come back in Review to check it sticks." : "The ones still missed stay tinted in your mind maps and come back here."}</p><div class="co-row">${left ? `<a class="btn btn-light lg btn-sm" href="#/review/drill${reason ? `-${reason}` : ""}" data-redrill><span>${ic("target")} Drill again</span></a>` : ""}<a class="btn btn-ghost lg btn-sm" href="#/revise"><span>Back to Revise</span></a></div></div>`;
+      box.querySelector("[data-redrill]")?.addEventListener("click", (e) => { e.preventDefault(); viewDrill(reason); });
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  }
+  function wireMiss(root, list, notes) {
+    const box = root.querySelector(".cx-miss"); if (!box) return;
+    const byKey = new Map(list.map((it) => [it.key, it]));
+    box.addEventListener("click", (e) => {
+      const li = e.target.closest("[data-mkey]"), it = li && byKey.get(li.dataset.mkey); if (!it) return;
+      const m = S.miss[it.key] ||= { l: it.l.id, at: Date.now(), fixed: 0 };
+      const cb = e.target.closest("[data-mcard]"), wb = e.target.closest("[data-mwhy]");
+      if (cb) {
+        if (m.card) { m.card = null; toast(`${ic("cards")} Card removed`); }
+        else { m.card = missCard({ q: it.Q.q, answer: missText(it), why: it.Q.why, pits: pitsOf(notes[it.l.id]) }); m.cardAt = Date.now(); cardPool = null; toast(`${ic("check")} Saved. It's due now in Review, then spaced out.`); }
+        cb.setAttribute("aria-pressed", String(!!m.card)); cb.innerHTML = `${ic(m.card ? "check" : "cards")}<span>${m.card ? "Card saved" : "Save as 10-sec card"}</span>`;
+        haptic("select");
+      } else if (wb) {
+        m.why = m.why === wb.dataset.mwhy ? null : wb.dataset.mwhy;
+        li.querySelectorAll("[data-mwhy]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mwhy === m.why)));
+        const pat = reasonPattern(S.miss), p = box.querySelector(".cx-misspat"); p.hidden = !pat; p.innerHTML = patHtml(pat);
+        haptic("select");
+      } else return;
+      m.t = Date.now(); save();
+    });
+  }
   const pageQs = new Map();                                   // key → item, for questions on the current view
   const qHtml = (it, opts = {}) => { pageQs.set(it.key, it); return renderQuestion(it.Q, it.key, { levels: LEVELS, ...opts }); };
   // a quiz or test's state in the learner's history (kit/ui/history.js): in progress from the first answer, then
@@ -301,6 +413,8 @@ export function mountCourse(root, cfg) {
     if (it.l && a.marking?.status !== "provisional") {
       if (a.correct) resolveMistake(`${cfg.slug}:${it.key}`);
       else recordMistake({ key: `${cfg.slug}:${it.key}`, question: it.Q?.q, lesson: lessonRes(byId[it.l.id] || it.l), href: `${coursePath}#/lesson/${it.l.id}/co-check` });
+      // blind spots (kit/learning/blindspots.js): a question missed tints its ideas in the lesson's mind maps until it's got right
+      if (it.l.id && it.Q?.q && a.question?.type !== "card") noteMiss(it, a.correct);
     }
     if (a.question?.type !== "card") feel(a.correct ? "correct" : "wrong");
     queueAttempt(S, a.id); save();
@@ -317,20 +431,22 @@ export function mountCourse(root, cfg) {
   }
   // a question is a resource too (kit/core/resource.js): its ••• menu pins it, saves it to a collection, links it
   // to notes or flashcards, schedules it, or takes a note on it. Its home is its lesson's questions.
+  // a problem in a lesson or one of its questions goes to the course's repair queue (lesson_reports)
+  const reportCtx = (l, question = null) => ({ site: cfg.site, subject: cfg.slug, lesson: l?.id, question, store });
   const questionRes = (it) => makeResource(makeRid("question", coursePath, it.key), { title: String(it.Q?.q || "Question").replace(/\*\*|`|\^\{|_\{|\}/g, "").slice(0, 90), subject: cfg.name,
     sub: it.l ? `Question · ${it.l.title}` : `Question · ${cfg.name}`, refs: it.l ? pointsOf(it.l.id) : [], href: it.l ? `${coursePath}#/lesson/${it.l.id}/co-check?q=${encodeURIComponent(it.key)}` : `${coursePath}#/home?q=${encodeURIComponent(it.key)}` });
   function questionMenus(el) {
     for (const box of el.querySelectorAll(".aq[data-key]")) {
       if (box.querySelector(":scope > .gx-ra") || box.dataset.mode === "exam") continue;
       const it = pageQs.get(box.dataset.key); if (!it) continue;
-      mountResourceActions(box, () => questionRes(it), { store, app: appHref, where: "afterbegin", label: "This question: more actions" });
+      mountResourceActions(box, () => questionRes(it), { store, app: appHref, where: "afterbegin", label: "This question: more actions", ops: { report: (r) => reportDialog(r, reportCtx(it.l, it.key)) } });
     }
   }
   function wirePractice(el, context, contextId, xp = XP.check, onAnswer = null) {
     questionMenus(el);
     wireQuestions(el, (k) => pageQs.get(k)?.Q, (Q, res, first, box, meta) => {
       const it = pageQs.get(box.dataset.key); record(it, context, contextId, res, meta); onAnswer?.(it, res);
-      if (first) { if (res.score >= 0.7) { combo++; comboBest = Math.max(comboBest, combo); if ([3, 5, 8, 12].includes(combo)) comboPop(combo); } else { combo = 0; root.querySelectorAll(".cx-combo").forEach((x) => x.classList.remove("hot")); } root.querySelectorAll(".cx-combo-n").forEach((x) => { x.textContent = combo; x.closest(".cx-combo").hidden = !combo; }); }
+      if (first) { if (res.score >= 0.7) { combo++; comboBest = Math.max(comboBest, combo); if ([3, 5, 8, 12].includes(combo)) comboPop(combo); if (combo > (S.runBest || 0)) { const was = S.runBest || 0; S.runBest = combo; S.runBestT = Date.now(); save(); if (was >= 3 && combo === was + 1) toast(`${ic("star")} New personal best: ${combo} right in a row. Your previous best was ${was}.`); } } else { combo = 0; root.querySelectorAll(".cx-combo").forEach((x) => x.classList.remove("hot")); } root.querySelectorAll(".cx-combo-n").forEach((x) => { x.textContent = combo; x.closest(".cx-combo").hidden = !combo; }); }
       // an explanation shown in this lesson is judged by the next answer (kit/learning/explain.js)
       if (it.l && !res.self) { const credited = wayAnswered(it.l.id, res.correct); if (credited) logWay("explanation_outcome", credited, it.l.id, res.correct); }
       if (!res.correct && !res.self && it.l && !box.querySelector(".co-anotherw")) offerAnotherWay(box, Q, it);
@@ -347,6 +463,7 @@ export function mountCourse(root, cfg) {
     Promise.resolve(store()).catch(() => null).then((s) => s?.logEvent?.({ event, site: cfg.site, concept: lesson, source: `explain:${strategy}`, result: correct == null ? null : correct ? "correct" : "incorrect" })).catch(() => {});
   }
   async function offerAnotherWay(box, Q, it) {
+    await lazyModules();
     const wrap = document.createElement("div"); wrap.className = "co-anotherw";
     wrap.innerHTML = `<button type="button" class="btn btn-light btn-sm"><span>Explain it another way</span></button><div class="co-way" aria-live="polite"></div>`;
     box.append(wrap);
@@ -369,8 +486,8 @@ export function mountCourse(root, cfg) {
           catch (err) { body.innerHTML = err.signin ? signinLine("Rewriting", "") : `<p class="co-empty">${esc(err.message)}</p>`; }
         }
         if (x.strategy === "visual") {
-          const d = diagramsFor(L)[0]; const vb = out.querySelector(".co-wayvis");
-          if (d && vb) vb.innerHTML = glassDiagram(d);
+          const d = LZ.gd.diagramsFor(L)[0]; const vb = out.querySelector(".co-wayvis");
+          if (d && vb) vb.innerHTML = LZ.gd.glassDiagram(d);
           try { const [{ findVisuals }, ix] = await Promise.all([import("../visuals/find.js"), fetch(new URL("../api/v1/visuals.json", import.meta.url)).then((r) => r.json())]);
             const hits = findVisuals(ix.visuals, x.query, 3); if (hits.length && vb) vb.insertAdjacentHTML("beforeend", `<p>${hits.map((v) => `<a class="btn btn-ghost btn-sm" href="${esc(v.href.startsWith("#/") ? `${cfg.app || "/app.html"}${v.href}` : v.href)}"><span>${esc(v.title)}</span></a>`).join(" ")}</p>`); } catch { /* no visuals */ }
         }
@@ -419,14 +536,25 @@ export function mountCourse(root, cfg) {
   const ORDER = ["mastered", "practised", "learned", "started", "revise"];
   const stack = (r) => `<span class="cx-stack" role="img" aria-label="${ORDER.filter((k) => r.counts[k]).map((k) => `${r.counts[k]} ${STATUS[k].label.toLowerCase()}`).join(", ") || "Not started"}">${ORDER.map((k) => (r.counts[k] ? `<i class="s-${k}" style="flex:${r.counts[k]}"></i>` : "")).join("")}<i class="s-new" style="flex:${r.counts.new}"></i></span>`;
 
-  // ---------- XP, levels, streaks ----------
+  // ---------- XP, levels, Momentum ----------
   const totalXp = () => S.log.reduce((a, r) => a + r.xp, 0);
   const days = () => [...new Set(S.log.map((r) => day(r.t)))].sort();
-  // the day streak, with rest days (kit/game/engine.js): every seven learning days bank one, up to three, and a banked
-  // rest day covers a missed day automatically, so a day off for illness or a break doesn't wipe the streak
+  // Momentum (kit/game/self.js): how many of the last 14 days you learned here, against your own average. A trend, not
+  // a streak: a missed day nudges it, nothing resets, and nothing asks you to "keep" it (strategy minutes §17, §19).
   function streak() {
-    const h = habits(S.log || [], { goal: S.goal });
-    return { n: h.streak, best: h.best, today: h.today, rest: h.restBank };
+    const h = habits(S.log || [], { goal: S.goal }), m = h.momentum;
+    return { n: m.n, of: m.of, today: h.today, line: m.line, spark: m.spark, best: h.best };
+  }
+  const moChip = (st) => `<span class="co-mo" role="img" aria-label="${st.n} of the last ${st.of} days">${st.spark.map((on) => `<i class="${on ? "on" : ""}"></i>`).join("")}</span>`;
+  // Personal Bests from this course: each quiz's best score, the most learning days in a week, the most lessons in a day
+  function bestRecords() {
+    const recs = [];
+    for (const u of units) { const q = S.quiz[u.id]; if (q?.best) recs.push({ kind: "quiz", label: `${U} ${u.n}: ${u.title}`, value: q.best, t: q.t || 0 }); }
+    recs.push(...weekRecords(days()));
+    const perDay = {}; for (const r of S.log) if (r.k === "lesson") perDay[day(r.t)] = (perDay[day(r.t)] || 0) + 1;
+    for (const [d, n] of Object.entries(perDay)) recs.push({ kind: "lessons-day", value: n, t: new Date(`${d}T12:00:00`).getTime() });
+    if (S.runBest) recs.push({ kind: "run", value: S.runBest, t: S.runBestT || 0 });
+    return recs;
   }
   const todayXp = () => S.log.filter((r) => day(r.t) === day()).reduce((a, r) => a + r.xp, 0);
   function week() {
@@ -440,7 +568,7 @@ export function mountCourse(root, cfg) {
     const st = streak();
     return { xp: totalXp(), lessons: Object.keys(S.done).length, units: units.filter((u) => unitDone(u) === u.lessons.length).length,
       quizzes: Object.values(S.quiz).filter((q) => q.pass).length, perfect: Object.values(S.quiz).filter((q) => q.best === 1).length,
-      best: st.best, reviews: S.log.filter((r) => r.k === "review").length, solved: Object.keys(S.solved).length,
+      best: st.best, days: days().length, reviews: S.log.filter((r) => r.k === "review").length, solved: Object.keys(S.solved).length,
       tracks: cfg.tracks.filter((t) => t.units.every((n) => { const u = units.find((x) => x.n === n); return u && unitDone(u) === u.lessons.length; })).length,
       ...understandingStats(S.attempts || [], { exploration: EXPLORE, levels: cfg.levels || null, mocks: S.mocks }) };
   }
@@ -491,8 +619,19 @@ export function mountCourse(root, cfg) {
   // Progress), and the rest under More. Every older address (#/review, #/paths, …) still works.
   // the examination specifications this course is mapped onto (kit/specs/), for Specification Mastery (#/spec)
   const SPECS = specsFor(cfg.slug);
-  const PRIMARY = [["home", "Home"], ["learn", "Syllabus"], ["revise", "Revise"], ...(cfg.workspace ? [[cfg.workspace.route, cfg.workspace.label]] : []), ...(cfg.exams ? [["exams", "Exams"]] : []), ...(cfg.interactives ? [["practice", PL]] : []), ...(SPECS.length ? [["spec", "Specification"]] : []), ["me", "Progress"]];
-  const MORE = [...(cfg.overview ? [["overview", "About this course"]] : []), ["review", "Flashcard review"], ["problems", "Problem bank"], ...(cfg.authorities ? [["cases", cfg.authorities]] : []), ...(cfg.writing?.length ? [["write", "Written practice"]] : []), ...(cfg.revalidation ? [["revalidation", "Revalidation"]] : []), ["paths", "Paths"], ["tracks", `${TW}s`], ["leaderboard", "Leaderboard"], ["features", "Features"]];
+  // qualification tracks (kit/tracks/, docs/architecture/QUALIFICATION-TRACKS.md): each is followed like a path that
+  // names its lessons, so Learn, Home's "Up next" and the plan follow the track's topics. They're listed under
+  // Qualification, never under Paths.
+  const QUAL = cfg.qualifications || null;
+  const trackPathId = (t) => `qual:${t.id}`;
+  for (const t of QUAL?.tracks || []) {
+    const ids = allTrackLessons(t, QUAL.meta).filter((id) => lessons.some((l) => l.id === id));
+    if (!cfg.paths.some((p) => p.id === trackPathId(t))) cfg.paths.push({ id: trackPathId(t), name: t.title, sub: t.sub, track: t, hidden: true, lessons: ids,
+      units: [...new Set(ids.map((id) => lessons.find((l) => l.id === id).unit.n))] });
+  }
+  const trackOfPath = (p) => p?.track || null;
+  const PRIMARY = [["home", "Home"], ...(QUAL ? [["qual", "Qualification"]] : []), ["learn", "Syllabus"], ["revise", "Revise"], ...(cfg.workspace ? [[cfg.workspace.route, cfg.workspace.label]] : []), ...(cfg.exams ? [["exams", "Exams"]] : []), ...(cfg.interactives ? [["practice", PL]] : []), ...(SPECS.length ? [["spec", "Specification"]] : []), ["me", "Progress"]];
+  const MORE = [...(cfg.overview ? [["overview", "About this course"]] : []), ["review", "Flashcard review"], ["problems", "Problem bank"], ...(cfg.authorities ? [["cases", cfg.authorities]] : []), ...(cfg.writing?.length ? [["write", "Written practice"]] : []), ...(cfg.revalidation ? [["revalidation", "Revalidation"]] : []), ["paths", "Paths"], ["tracks", `${TW}s`], ["bests", "Personal bests"], ["features", "Features"]];
   const VIEWS = [...PRIMARY, ...MORE];
   // which tab a view belongs to
   const TAB_OF = { lesson: "learn", quiz: "learn", review: "revise", target: "revise", problems: "revise", exam: "exams", overview: "home" };
@@ -519,7 +658,7 @@ export function mountCourse(root, cfg) {
       <div class="co-hud" aria-label="Your progress"></div>
       ${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-headart" })}
     </div>
-    ${cfg.notice ? `<p class="co-notice" role="note">${cfg.notice}</p>` : ""}
+    ${cfg.notice ? `<div class="co-notice" role="note"><p>${cfg.notice}</p><button type="button" class="co-notice-more" aria-expanded="false">Read the full note</button></div>` : ""}
     <nav class="co-tabs" aria-label="${esc(cfg.name)}">${PRIMARY.map(([id, t]) => `<a href="#/${id}" data-v="${id}">${t}${id === "revise" ? '<i class="co-due" hidden></i>' : ""}</a>`).join("")}
       <button type="button" class="cx-morebtn" aria-haspopup="true" aria-expanded="false" aria-label="More"><span class="cx-moret">More</span> ${ic("more")}</button>
       <label class="co-search">${ic("search")}<input type="search" placeholder="Search ${lessons.length.toLocaleString()} lessons" aria-label="Search lessons"><kbd class="cx-kbd" title="Open the search from anywhere">${isMac ? "⌘K" : "/"}</kbd></label></nav>
@@ -537,9 +676,21 @@ export function mountCourse(root, cfg) {
   const pointsOf = (lid) => { try { return specModel().points.filter((p) => p.lessons.includes(lid) || p.partial.includes(lid)).map((p) => p.id); } catch { return []; } };
   const lessonRes = (l) => makeResource(makeRid("lesson", coursePath, l.id), { title: l.title, subject: cfg.name, sub: `${cfg.name} · ${U} ${l.unit.n}: ${l.unit.title}`, refs: pointsOf(l.id), href: `${coursePath}#/lesson/${l.id}` });
   const courseRes = () => makeResource(makeRid("course", coursePath), { title: cfg.name, subject: cfg.name, sub: `${cfg.site} · course`, href: `${coursePath}#/home` });
-  mountResourceActions(root.querySelector(".cx-headrow"), courseRes, { store, app: appHref, label: `${cfg.name}: more actions` });
+  mountResourceActions(root.querySelector(".cx-headrow"), courseRes, { store, app: appHref, label: `${cfg.name}: more actions`, page: true });
   // the floating quick tools (timer, quick note, capture, search), here as in the study app
-  mountQuickDock({ app: appHref }).classList.add("qd-course");
+  mountQuickDock({ app: appHref, store }).classList.add("qd-course");
+  // pathways (kit/ui/workflow.js): the live one on one line at the bottom of every page, here and in the app
+  mountPathwayBar({ store });
+  // everything Gradify knows about where the learner is, for a pathway or for creating something from here
+  const flowCtx = (l) => {
+    const g = groupsOf(l.unit).find((x) => x.lessons.some((y) => y.id === l.id));
+    return { site: cfg.site, course: cfg.name, coursePath, slug: cfg.slug, app: appHref, lesson: l.id, lessonTitle: l.title, unit: l.unit.id, topic: g?.title || l.unit.title,
+      spec: pointsOf(l.id), board: prof?.learner?.board ? String(prof.learner.board).toUpperCase() : null, level: prof?.level || null, rid: lessonRes(l).rid, back: `${coursePath}#/lesson/${l.id}`,
+      tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [l.id] }) };
+  };
+  const signalHere = (k, extra = {}) => { if (curLesson) flowSignal({ k, coursePath, lesson: curLesson.id, ...extra }); };
+  mountQuickKeys({ app: appHref, store });
+  sendOrKeep(store);   // reports and feedback that waited on this device
   // the rail's "Yours here" stays current: a mistake made, a note saved or a link added while reading shows at once
   let yoursT = 0;
   onConnections(() => { clearTimeout(yoursT); yoursT = setTimeout(() => {
@@ -559,7 +710,9 @@ export function mountCourse(root, cfg) {
   });
   // the learner's other courses, one click away from this one's header (kit/ui/switcher.js)
   mountCourseSwitcher(root.querySelector(".cx-headrow"), { current: location.pathname, where: "afterbegin" });
-  let ctxBar = null, placeTitle = "", sectionFold = null;
+  let ctxBar = null, placeTitle = "", sectionFold = null, reading = null, viewMenu = null, createMenu = null, practiseMenu = null, createFrom = () => {};
+  // the section being read now (the rail marks it), so Listen starts there
+  const curReadSec = () => { const a = root.querySelector(".co-toc a.on"); const el = a && document.getElementById(a.dataset.jump); return el?.matches("section[id^='co-s']") ? el : undefined; };
   addSave(root.querySelector(".co-head .cx-save"));
   // pin this course to the top of the Gradify homepage and the subject site's (kit/ui/places.js); Undo, no confirm
   const pinBtn = root.querySelector("[data-pincourse]"), courseHref = location.pathname;
@@ -648,7 +801,7 @@ export function mountCourse(root, cfg) {
     ["Target my weaknesses", "#/review/weak", "weak spots gaps"], ["Revisit questions", "#/review/questions", "retrieval spaced"],
     ["My progress", "#/me", "mastery strengths weaknesses stats"], ["Problem bank", "#/problems", "questions"],
     ...(cfg.exams ? [["Mock exams", "#/exams", "exam timed"]] : []), ...(ixs.length ? [[`${PL}`, "#/practice", "interactive simulation"]] : []),
-    ["Paths", "#/paths", "route goal"], ["Leaderboard", "#/leaderboard", "league"],
+    ["Paths", "#/paths", "route goal"], ["Personal bests", "#/bests", "best record past self progress"],
     ["Focus mode", null, "distraction reading", "", () => setFocus(!focusOn())],
   ].map(([t, href, keys, badge, run]) => ({ type: "action", t, href, keys, badge, run, k: "Go to" }));
   const searchHits = (raw) => {
@@ -716,7 +869,7 @@ export function mountCourse(root, cfg) {
   function paintHud() {
     const xp = totalXp(), L = levelOf(xp), st = streak(), due = dueCards().length;
     hud.innerHTML = xp > 0 ? `
-      ${st.n ? `<span class="co-chip ${st.today ? "lit" : ""}" title="Day streak">${ic("flame")}<b>${st.n}</b></span>` : ""}
+      ${st.n ? `<span class="co-chip ${st.today ? "lit" : ""}" title="${esc(st.line)}">${moChip(st)}<b>${st.n}/${st.of}</b></span>` : ""}
       <span class="co-chip" title="Total XP">${ic("bolt")}<b>${xp.toLocaleString()}</b> XP</span>
       <span class="co-chip co-lvl" title="${L.to - xp} XP to level ${L.n + 1}"><b>Lv ${L.n}</b><i style="--p:${((xp - L.from) / (L.to - L.from)) * 100}%"></i></span>` : "";
     hud.hidden = !xp;
@@ -776,12 +929,22 @@ export function mountCourse(root, cfg) {
   scrim.addEventListener("click", () => drawer(false));
   // on a wide screen the outline can be put away to give the lesson more room (remembered); smaller screens use the drawer
   const wideScreen = () => matchMedia("(min-width: 1281px)").matches;
-  const setTreeOff = (off) => { root.classList.toggle("cx-treeoff", off); setPref(cfg.slug, "outlineOff", off || null); if (!off) catchUpTree(); };
+  // a lesson opens with the outline put away, so the lesson has the whole width; the ☰ button in the lesson bar opens
+  // it, and once opened it stays open from lesson to lesson for this visit (not saved: the next visit starts closed).
+  // Other pages (a quiz) keep the saved choice.
+  let lessonTree = false;
+  const inLessonView = () => root.dataset.view === "lesson";
+  const setTreeOff = (off, remember = true) => {
+    root.classList.toggle("cx-treeoff", off);
+    if (remember) { if (inLessonView()) lessonTree = !off; else setPref(cfg.slug, "outlineOff", off || null); }
+    root.querySelectorAll(".cx-ob").forEach((b) => b.setAttribute("aria-expanded", String(!off)));
+    if (!off) catchUpTree();
+  };
   new ResizeObserver(catchUpTree).observe(root);
   setTreeOff(Boolean(pref(cfg.slug, "outlineOff")));
   const toggleOutline = () => { if (wideScreen()) setTreeOff(!root.classList.contains("cx-treeoff")); else drawer(!treeEl.classList.contains("open")); };
   root.addEventListener("click", (e) => {
-    if (e.target.closest("[data-tree-open]")) { e.preventDefault(); if (wideScreen() && root.classList.contains("cx-treeoff")) setTreeOff(false); else drawer(true); }
+    if (e.target.closest("[data-tree-open]")) { e.preventDefault(); if (wideScreen()) setTreeOff(!root.classList.contains("cx-treeoff")); else drawer(true); }
     else if (e.target.closest("[data-tree-close]")) { if (treeEl.classList.contains("open")) drawer(false); else if (wideScreen()) setTreeOff(true); }
   });
   treeEl.addEventListener("click", (e) => {
@@ -790,20 +953,33 @@ export function mountCourse(root, cfg) {
     if (e.target.closest("[data-cards]")) main.querySelector("[data-cards]")?.click();
   });
   addEventListener("keydown", (e) => { if (e.key === "Escape" && treeEl.classList.contains("open")) drawer(false); });
-  const palette = createPalette({ esc, ic, name: cfg.name, search: searchHits, searchNotes, suggestions, labLabel: PL, hasLabs: ixs.length > 0 });
+  // find inside the lesson being read (Shift+F, or "In this lesson" in quick search: kit/search/find.js)
+  const finder = mountFind({ root: () => main.querySelector(".co-lesson .co-notes") || main.querySelector(".co-lesson"), label: "Find in this lesson" });
+  const inLessonHits = (raw) => (inLesson() && String(raw).trim().length > 1 ? finder.hits(raw).slice(0, 5).map((x) => ({ type: "find", t: x.title, k: `${x.count} match${x.count === 1 ? "" : "es"} in this lesson`, run: () => finder.open(raw, x.id) })) : []);
+  const palette = createPalette({ esc, ic, name: cfg.name, search: (raw) => [...inLessonHits(raw), ...searchHits(raw)], searchNotes, suggestions, labLabel: PL, hasLabs: ixs.length > 0,
+    // the Study app's Search screen: this course first, then all of Gradify
+    seeAll: (raw) => [{ t: `See all results in ${cfg.name}`, k: "Lessons, questions, flashcards, your notes and the specification", href: `${appHref}#/search?q=${encodeURIComponent(raw)}&course=${encodeURIComponent(cfg.slug)}` },
+      { t: `Search all of Gradify for “${raw}”`, k: "Every course, and everything of yours", href: `${appHref}#/search?q=${encodeURIComponent(raw)}` }] });
   // keyboard shortcuts (kit/ui/keys.js): one registry, so ? lists them all and every Gradify page writes them the same
   let curPN = { prev: null, next: null };
   const inLesson = () => Boolean(curLesson && root.dataset.view === "lesson");
+  const inStep = () => Boolean(curLesson && root.dataset.view === "step");
   shortcuts([
+    { keys: "ArrowLeft", label: "Previous step", group: "Step by step", when: () => inStep() && Boolean(main.querySelector(".ls-back")), run: () => main.querySelector(".ls-back").click() },
+    { keys: "ArrowRight", label: "Next step (once its check is answered)", group: "Step by step", when: () => inStep() && Boolean(main.querySelector(".ls-go")), run: () => main.querySelector(".ls-go").click() },
     { keys: "ArrowLeft", label: "Previous lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.prev), run: () => go(`lesson/${curPN.prev.id}`) },
     { keys: "ArrowRight", label: "Next lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.next), run: () => go(`lesson/${curPN.next.id}`) },
     { keys: "n", label: "The recommended next step", group: "In a lesson", when: inLesson, run: () => main.querySelector(".gx-switch .gx-res.primary")?.click() },
-    { keys: "b", label: "Bookmark the lesson", group: "In a lesson", when: inLesson, run: () => toggleMark(curLesson.id) },
+    { keys: "b", label: "Bookmark the lesson", group: "In a lesson", when: () => inLesson() || inStep(), run: () => toggleMark(curLesson.id) },   // step by step too: B bookmarks wherever the lesson is open
     { keys: "f", label: "Focus mode", group: "In a lesson", when: inLesson, run: () => setFocus(!focusOn()) },
+    { keys: "shift+f", label: "Find in this lesson", group: "In a lesson", when: inLesson, run: () => finder.open(getSelection?.().toString().trim().slice(0, 60) || "") },
     { keys: "s", label: "Split screen: notes beside questions", group: "In a lesson", when: () => inLesson() && splitFits(), run: () => setSplit(!splitOn()) },
     { keys: "e", label: "Explore related topics", group: "In a lesson", when: inLesson, run: () => relatedTopics() },
     { keys: "r", label: "Revision notes for the lesson", group: "In a lesson", when: () => inLesson() && Boolean(curN), run: () => revisionNotes() },
     { keys: "p", label: "Lesson panel: definitions, specification, questions", group: "In a lesson", when: () => inLesson(), run: () => lessonPanel() },
+    { keys: "m", label: "My notes: highlights, notes and bookmarked sections", group: "In a lesson", when: () => inLesson() && Boolean(reading), run: () => reading.openNotes() },
+    { keys: "h", label: "Highlight the selected words", group: "In a lesson", when: () => inLesson() && Boolean(reading) && !getSelection()?.isCollapsed, run: () => reading.highlight() },
+    { keys: "l", label: "Listen to the lesson", group: "In a lesson", when: () => inLesson() && Boolean(reading) && Boolean(globalThis.speechSynthesis), run: () => reading.listen(curReadSec()) },
     { keys: "o", label: "Show or hide the course outline", group: "In a lesson", when: () => !treeEl.hidden, run: toggleOutline },
     { keys: "u", label: `Up to the ${u1}`, group: "In a lesson", when: inLesson, run: () => go(`learn/${curLesson.unit.id}`) },
     { keys: "g h", label: "Course home", group: "Go to", run: () => go("home") },
@@ -837,9 +1013,24 @@ export function mountCourse(root, cfg) {
   root.addEventListener("click", (e) => { if (e.target.closest("[data-pal-open]")) { e.preventDefault(); palette.open(); } });
   dock.addEventListener("click", (e) => { if (e.target.closest("[data-ai-open]")) { e.preventDefault(); document.querySelector(".gai-fab")?.click(); } if (e.target.closest("[data-ctx-open]")) ctxBar?.toggle(); });
   // bookmarks (S.marks: + time on, − time off, so the latest change wins across devices) and recently viewed lessons
+  // A course's bookmarks are the learner's Bookmarks folder seen from this course (kit/data/links.js, one folder for
+  // every tool and device). S.marks (+ time on, − time off) is kept too, for the course's own lists and for older
+  // versions of the course, and the two are reconciled by time: whichever changed last wins, the course's mark or the
+  // folder. So a bookmark made in an older course, or one arriving with the account's copy of the course, moves into
+  // the folder; one removed from the folder later stays removed. Run when the course opens, when its account copy has
+  // been merged (pullProgress), and when the folder changes.
   const marked = (id) => (S.marks?.[id] || 0) > 0;
+  function syncMarks() {
+    S.marks ||= {};
+    // kit/data/links.js: lesson by lesson, the later change wins (tests/learner-state-sync.test.mjs)
+    if (syncCourseMarks(S.marks, lessons, lessonRes)) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
+  }
   // a bookmark changes at once and can be undone (no "are you sure?"); the lesson's own button follows
-  function setMark(id, on) { S.marks ||= {}; S.marks[id] = on ? Date.now() : -Date.now(); save(); redrawTree?.(); main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.innerHTML = ic(on ? "bookmarked" : "bookmark"); }); }
+  function paintMark(on) { main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.querySelector("svg").outerHTML = ic(on ? "bookmarked" : "bookmark"); const t = b.querySelector("span"); if (t) t.textContent = on ? "Bookmarked" : "Bookmark"; }); }
+  function setMark(id, on) { S.marks ||= {}; S.marks[id] = on ? Date.now() : -Date.now(); if (byId[id]?.unit) setBookmark(lessonRes(byId[id]), on); save(); redrawTree?.(); paintMark(on); }
+  // bookmarked or not from anywhere else (the Library, another device, any ••• menu): this course shows it too
+  syncMarks();
+  onConnections(() => syncMarks());
   function toggleMark(id) {
     const on = !marked(id); setMark(id, on);
     toast(`${on ? "Bookmarked" : "Bookmark removed"}: <b>${esc(byId[id].title)}</b>`, { tone: on ? "ok" : undefined, icon: on ? "bookmarked" : null, key: "mark", undo: () => setMark(id, !on) });
@@ -870,8 +1061,9 @@ export function mountCourse(root, cfg) {
 
   // ---------- the sidebar ----------
   function nextLesson(scope) {
-    const pool = scope || (S.path ? cfg.paths.find((p) => p.id === S.path)?.units : null);
-    const list = pool ? pool.flatMap((n) => units.find((u) => u.n === n)?.lessons || []) : lessons;
+    // a followed path's own lessons (the modules it selects, or a track's list), as the course's full lesson records
+    const path = !scope && S.path ? cfg.paths.find((p) => p.id === S.path) : null, pool = scope || path?.units || null;
+    const list = pool ? pool.flatMap((n) => { const u = units.find((x) => x.n === n); return u ? (path ? pathLessons(path, u) : u.lessons) : []; }).map((l) => byId[l.id]).filter(Boolean) : lessons;
     return list.find((l) => !S.done[l.id]) || null;
   }
   // ---------- missions: today's quests for this course (kit/game/quests.js), paid into the Journey's ledger ----------
@@ -920,7 +1112,7 @@ export function mountCourse(root, cfg) {
       <section class="co-card co-goal">
         <svg viewBox="0 0 76 76" class="co-ring"><circle cx="38" cy="38" r="${R}" class="bg"/><circle cx="38" cy="38" r="${R}" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - goalP)}"/></svg>
         <div><span class="co-kicker">Daily goal</span><b>${tx} / ${S.goal} XP</b>
-          <small class="co-streak">${ic("flame")} ${st.n}-day streak${st.today ? "" : st.n ? " · learn today to keep it" : ""}${st.rest ? ` · ${st.rest} rest day${st.rest > 1 ? "s" : ""} banked` : ""}</small>
+          <small class="co-streak">${moChip(st)} ${esc(st.line)}</small>
           <select aria-label="Daily goal">${[20, 30, 50, 100].map((g) => `<option value="${g}" ${g === S.goal ? "selected" : ""}>${g} XP a day</option>`).join("")}</select></div>
       </section>
       ${syncWarn ? `<section class="co-card co-syncwarn" role="status"><p>${esc(syncWarn)}</p></section>` : ""}
@@ -928,7 +1120,7 @@ export function mountCourse(root, cfg) {
       ${planHtml()}
       ${nl ? `<section class="co-card"><span class="co-kicker">${ic("flag")} Next milestone</span><h3>Finish ${U} ${nu.n}: ${esc(nu.title)}</h3><p>${left} lesson${left === 1 ? "" : "s"} to go, then the ${u1} quiz for +${XP.quiz} XP.</p><a class="btn btn-light lg btn-sm co-go" href="#/lesson/${nl.id}"><span>Continue: ${esc(nl.title)}</span></a></section>` : `<section class="co-card"><h3>Course complete</h3><p>Every lesson done. Keep your memory fresh in Review.</p></section>`}
       <section class="co-card"><span class="co-kicker">${ic("trophy")} Weekly challenge</span><h3>${c.name}</h3><p>${c.d}. Reward: +${XP.weekly} XP.</p><div class="co-bar warm"><i style="width:${(cw / c.n) * 100}%"></i></div><small>${cw} / ${c.n}${S.weekly[String(weekStart())] ? " · claimed" : ""} · resets Monday</small></section>
-      <a class="co-card co-journey" href="/journey.html"><span class="co-kicker">${ic("trophy")} Your journey</span><h3>Quests, achievements and every subject</h3><p>Your level, streak and rewards across all of Gradify.</p></a>
+      <a class="co-card co-journey" href="/journey.html"><span class="co-kicker">${ic("trophy")} Your journey</span><h3>Quests, achievements and every subject</h3><p>Your level, Momentum and personal bests across all of Gradify.</p></a>
       <section class="co-card"><span class="co-kicker">Course progress</span><h3>${Object.keys(S.done).length} / ${lessons.length} lessons</h3>
         <div class="co-dots">${units.map((u) => { const t = trackOf(u), p = unitDone(u) / u.lessons.length; return `<a href="#/learn/${u.id}" title="${U} ${u.n}: ${esc(u.title)} (${Math.round(p * 100)}%)" style="--a:${t.from};--b:${t.to};--p:${p}"></a>`; }).join("")}</div></section>
       <section class="co-card"><span class="co-kicker">Badges · ${got.size} / ${BADGES.length}</span><div class="co-badges">${BADGES.map((b) => `<span class="${got.has(b.id) ? "on" : ""}" title="${b.name}: ${b.d}">${ic(got.has(b.id) ? "star" : "lock")}</span>`).join("")}</div><a class="co-more" href="#/me">See all your progress →</a></section>`;
@@ -1029,7 +1221,7 @@ export function mountCourse(root, cfg) {
     const show = new Set([curUnit?.id, focus, ...S.open].filter((id) => id && !S.closed.includes(id)));
     const unitOrder = path ? path.units.map((n) => units.find((u) => u.n === n)) : units;
     const groups = path ? [{ name: `Your path: ${path.name}`, list: unitOrder }] : cfg.tracks.map((t) => ({ name: t.name, t, list: t.units.map((n) => units.find((u) => u.n === n)).filter(Boolean) }));
-    main.innerHTML = `<div class="cx-sylbar">${viewSwitch()}</div>${path ? `<div class="co-pathnote">Following <b>${esc(path.name)}</b>. <button class="co-link" data-unpath>Show the whole course</button></div>` : ""}
+    main.innerHTML = `<div class="cx-sylbar">${viewSwitch()}</div>${pathNote(path)}
       ${groups.map((g) => `<div class="co-track"><span>${esc(g.name)}</span></div>${g.list.map((u) => `<section class="co-unit" id="${u.id}">${banner(u, show.has(u.id))}${show.has(u.id) ? road(u, nl) : ""}</section>`).join("")}`).join("")}`;
     main.querySelectorAll("[data-toggle]").forEach((b) => b.addEventListener("click", () => {
       const id = b.dataset.toggle, open = b.getAttribute("aria-expanded") === "true";
@@ -1093,6 +1285,15 @@ export function mountCourse(root, cfg) {
     main.innerHTML = `<div class="cx-sylbar">${viewSwitch()}</div>${parts.length ? `<div class="cx-nextgrid">${parts.join("")}</div>` : emptyState({ icon: "check", title: "Nothing left to do", body: "Every lesson is complete and nothing needs revision. Push your mastery with a target test, or browse the whole syllabus.", actions: [{ label: "Target test", href: `#/target/${encodeTest({ minutes: 10, scope: "studied" })}`, primary: true }] })}`;
     wireSwitch();
   }
+  // what a learner following a path or a qualification sees above the syllabus; one who isn't is offered the choice
+  function pathNote(path) {
+    if (path) return `<div class="co-pathnote">Following <b>${trackOfPath(path) ? `<a href="#/qual/${esc(path.track.id)}">${esc(path.name)}</a>` : esc(path.name)}</b>. <button class="co-link" data-unpath>Show the whole course</button></div>`;
+    return QUAL ? qualPrompt() : "";
+  }
+  function qualPrompt() {
+    const m = studyingNow(cfg.slug), t = m && QUAL.tracks.find((x) => x.spec === m.spec);
+    return `<a class="qx-prompt" href="#/qual${t ? `/${esc(t.id)}` : ""}">${ic("target")}<span><b>${t ? `You're studying ${esc(t.short)}` : "Studying for an exam?"}</b><small>${t ? "Follow its course here: its topics, in the order to learn them." : "Choose your qualification and exam board, and this course follows its topics."}</small></span>${ic("right")}</a>`;
+  }
   function viewSyllabus(focus) {
     const path = S.path && cfg.paths.find((p) => p.id === S.path), all = roll(lessons.map((l) => l.id)), f = S.sylFilter || "all", cur = resumeLesson();
     const open = new Set([cur?.unit.id, focus, ...(S.treeOpen || [])].filter(Boolean));
@@ -1104,7 +1305,7 @@ export function mountCourse(root, cfg) {
       <div class="cx-sylbar">${viewSwitch()}<div class="cx-chips" role="group" aria-label="Show lessons">${FILTERS.map(([k, t]) => `<button type="button" data-sf="${k}" aria-pressed="${f === k}">${k === "all" ? "" : dot(k)}${t}${k === "all" ? "" : ` <small>${all.counts[k]}</small>`}</button>`).join("")}</div>
         <span class="cx-sylend"><button type="button" class="gx-link cx-sylall" data-sylall>${units.every((u) => open.has(u.id)) ? "Collapse all" : "Expand all"}</button>
         <details class="cx-legend"><summary>Key</summary><ul>${STATUSES.map((x) => `<li>${dot(x.key)}<b>${x.label}</b> ${esc(x.what)}</li>`).join("")}</ul></details></span></div>
-      ${path ? `<div class="co-pathnote">Following <b>${esc(path.name)}</b>. <button class="co-link" data-unpath>Show the whole course</button></div>` : ""}
+      ${pathNote(path)}
       ${navGroups().map((g) => { const us = g.list.filter(unitHasMatch); if (!us.length) return ""; const gr = roll(g.list.flatMap(idsOf)); const t = g.list[0] && trackOf(g.list[0]);
         return `<section class="cx-stage" style="--a:${t?.from};--b:${t?.to}"><header><h3>${esc(g.name)}</h3><span>${pc(gr.coverage)} · ${gr.done}/${gr.total} lessons</span><div class="co-bar"><i style="width:${gr.coverage * 100}%"></i></div></header>
           ${us.map((u) => { const r = roll(idsOf(u)), t2 = trackOf(u), isOpen = open.has(u.id) || f !== "all", w = isWritten(u);
@@ -1143,6 +1344,8 @@ export function mountCourse(root, cfg) {
     if (w[0] && byId[w[0].lesson]) out.push({ icon: "target", tone: "warn", t: `Shore up ${byId[w[0].lesson].title}`, d: w[0].why, href: `#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: w.slice(0, 3).map((x) => x.lesson).filter((id) => byId[id]) })}`, cta: "5-minute target test", alt: [`#/lesson/${w[0].lesson}`, "Reread the lesson"] });
     if (due) out.push({ icon: "cards", t: `${due} flashcard${due === 1 ? "" : "s"} due`, d: "Cards come back just before you'd forget them. A few minutes now saves relearning later.", href: "#/review", cta: "Review now" });
     if (rq) out.push({ icon: "clock", t: `${rq} question${rq === 1 ? "" : "s"} to bring back`, d: "Ones you got wrong, and ones you got right a while ago. Recalling them now makes them last.", href: "#/review/questions", cta: "Revisit" });
+    const pat = reasonPattern(S.miss), pn = pat ? drillKeys(S.miss, pat.id).length : 0;
+    if (pn) out.push({ icon: "target", tone: "warn", t: `${pat.label} keeps catching you`, d: `${pn} question${pn === 1 ? "" : "s"} you tagged that way ${pn === 1 ? "is" : "are"} still missed. A short drill clears ${pn === 1 ? "it" : "them"}.`, href: `#/review/drill-${pat.id}`, cta: "Drill this mistake" });
     const ready = units.find((u) => unitDone(u) === u.lessons.length && !S.quiz[u.id]?.pass);
     if (ready) out.push({ icon: "trophy", tone: "good", t: `Take the ${U} ${ready.n} quiz`, d: `You've finished every lesson in ${ready.title}. Lock it in for +${XP.quiz} XP.`, href: `#/quiz/${ready.id}`, cta: "Start the quiz" });
     for (const u of units) { const items = pathItems(u).filter((x) => x.kind === "chest"); const c = items.find((x) => x.after.every((l) => S.done[l.id]) && !S.chests[x.id]); if (c) { out.push({ icon: "chest", tone: "good", t: "A reward chest is ready", d: `On the road in ${U} ${u.n}. Open it for +${XP.chest} XP.`, href: `#/learn/${u.id}`, cta: "Open it", pre: () => { S.learnView = "road"; keep(); } }); break; } }
@@ -1174,6 +1377,24 @@ export function mountCourse(root, cfg) {
     flow.addEventListener("keydown", (e) => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); step(e.key === "ArrowRight" ? 1 : -1); } });
     new ResizeObserver(paint).observe(flow); paint();
   }
+  // "Today's 10-second win": one calm starter at the top of Home, from the single most useful signal, in order: a card
+  // saved from a quiz miss that's due, a lesson whose mind map has ideas tinted by a miss, then a "10-minute recall"
+  // from the shelf on your dots board (kit/app/stream.js) that's due today. Nothing to point at → nothing shown.
+  function winSignal() {
+    const card = missCards(S.miss).find((c) => byId[c.lesson] && (!S.cards[c.id] || isDue(S.cards[c.id])));
+    if (card) return { href: "#/review", kick: "From your quiz", text: `1 card you missed: ${byId[card.lesson].title}`, cta: "Recall it" };
+    const open = Object.values(S.miss || {}).filter((m) => !m.fixed && byId[m.l]).sort((a, b) => (b.at || 0) - (a.at || 0));
+    if (open.length) { const l = byId[open[0].l], n = open.filter((m) => m.l === l.id).length;
+      return { href: `#/lesson/${l.id}?notes`, kick: "Weak ideas", text: `${l.title}: ${n === 1 ? "1 miss" : `${n} misses`} tinted in its mind map`, cta: "Tap through them" }; }
+    let D = {}; try { D = JSON.parse(localStorage.getItem("gradify.dots") || "{}") || {}; } catch {}
+    const rec = (Array.isArray(D.tasks) ? D.tasks : []).find((k) => k && !k.done && typeof k.text === "string" && k.text.startsWith("10-minute recall:") && (!k.day || k.day <= day()));
+    if (rec) return { href: "/journey.html#dots", kick: "From your shelf", text: rec.text.replace(/^10-minute recall:\s*/, "Recall "), cta: "Start" };
+    return null;
+  }
+  function winHtml() {
+    const w = winSignal();
+    return w ? `<a class="cx-win" href="${esc(w.href)}" data-cta="today-win"><span class="cx-wink">${ic("sparkles")}<span>Today's 10-second win</span></span><span class="cx-wint"><small>${esc(w.kick)}</small><b>${esc(w.text)}</b></span><span class="cx-wingo">${esc(w.cta)} ${ic("right")}</span></a>` : "";
+  }
   function viewHome() {
     const st = stats(), xp = st.xp, L = levelOf(xp), sk = streak(), tx = todayXp(), all = roll(lessons.map((l) => l.id));
     const nl = resumeLesson(), started = st.lessons > 0 || (S.recent || []).length > 0, t0 = nl ? trackOf(nl.unit) : cfg.tracks[0];
@@ -1204,9 +1425,10 @@ export function mountCourse(root, cfg) {
         return `<li><a class="cx-book" href="${fin ? `#/lesson/${l.id}` : resumeHref(l)}" style="--a:${t.from};--b:${t.to};--p:${d}" aria-label="${esc(l.title)}, ${fin ? "finished" : `${pct}% read`}, opened ${ago(r.t)}">
           <span class="cx-bcover" aria-hidden="true"><small>${U} ${l.unit.n}${l.module ? ` · ${esc(l.module)}` : ""}</small><b>${esc(l.title)}</b><em>${esc(cfg.name)}</em>${fin ? `<span class="cx-bdone">${ic("check")}</span>` : ""}</span>
           <span class="cx-bmeta" aria-hidden="true"><span class="cx-bbar"><i></i></span><small><b>${fin ? "Finished" : `${pct}%`}</b> · ${ago(r.t)}</small></span></a></li>`; }).join("")}</ul></section>` : "";
-    main.innerHTML = `${weekHtml}<section class="cx-hero g-gleam" style="--a:${t0.from};--b:${t0.to}">
+    const qp = QUAL ? (() => { const p = S.path && cfg.paths.find((x) => x.id === S.path); return trackOfPath(p) ? `<a class="qx-prompt on" href="#/qual/${esc(p.track.id)}">${ic("target")}<span><b>Your course: ${esc(p.name)}</b><small>${Math.round(trackProgress(p.track).pct * 100)}% of the course · open its topics</small></span>${ic("right")}</a>` : qualPrompt(); })() : "";
+    main.innerHTML = `${winHtml()}${qp}${weekHtml}<section class="cx-hero g-gleam" style="--a:${t0.from};--b:${t0.to}">
         <div class="cx-herol">${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-heroart" })}
-          <span class="co-kicker">${started ? `${hello} · pick up where you left off` : `Welcome to ${esc(cfg.name)}`}</span>
+          <span class="co-kicker">${started ? `${hello} · pick up where you left off` : `Welcome to ${esc(cfg.name)}`}</span>${mineChip()}
           ${nl ? `<p class="cx-path"><a href="#/learn/${nl.unit.id}">${U} ${nl.unit.n} · ${esc(nl.unit.title)}</a>${g?.title ? `<span>›</span><span>${nl.unit.n}.${gi + 1} ${esc(g.title)}</span>` : ""}</p>
           <h2>${esc(nl.title)}</h2>
           <p class="cx-herometa">Lesson ${nl.i + 1} of ${nl.unit.lessons.length} · ${STATUS[statusOf(nl.id)].label}${depth > 0.05 && !S.done[nl.id] ? ` · ${pc(depth)} read` : ""}</p>
@@ -1218,7 +1440,7 @@ export function mountCourse(root, cfg) {
         <div class="cx-heror">
           <div class="cx-habit"><div class="co-lvbadge"><b>${L.n}</b><small>level</small></div><div><b>${xp.toLocaleString()} XP</b><div class="co-bar"><i style="width:${((xp - L.from) / (L.to - L.from)) * 100}%"></i></div><small>${(L.to - xp).toLocaleString()} XP to level ${L.n + 1}</small></div></div>
           <div class="cx-habit">${ring(Math.min(1, tx / S.goal), 58, 7, "goal")}<div><b>${tx} / ${S.goal} XP</b><small>${tx >= S.goal ? "Daily goal reached" : "today's goal"}</small></div></div>
-          <div class="cx-habit"><span class="cx-flame ${sk.today ? "lit" : ""}">${ic("flame")}<b>${sk.n}</b></span><div><b>${sk.n}-day streak</b><small>${sk.today ? "Kept today" : sk.n ? "Learn today to keep it" : "Start one today"}${sk.rest ? ` · ${sk.rest} rest day${sk.rest > 1 ? "s" : ""} banked` : ""}</small></div></div>
+          <div class="cx-habit"><span class="cx-flame ${sk.today ? "lit" : ""}">${moChip(sk)}</span><div><b>${sk.n} of ${sk.of} days</b><small>${esc(sk.line)}</small></div></div>
         </div>
       </section>
       ${booksHtml}
@@ -1282,7 +1504,7 @@ export function mountCourse(root, cfg) {
   const cardsMemo = new WeakMap();
   const lessonCards = (N, lid) => {
     const m = cardsMemo.get(N); if (m?.lid === lid) return m.v;
-    const ds = diagramsFor(N, { max: 3, skip: DIAGRAM_KINDS.filter((k) => !RECAP_KINDS.has(k)) });
+    const ds = LZ.gd.diagramsFor(N, { max: 3, skip: LZ.gd.DIAGRAM_KINDS.filter((k) => !RECAP_KINDS.has(k)) });
     const v = ds.map((d, k) => ({ d, recap: RECAP_KINDS.has(d.kind), opts: { n: k + 1, of: ds.length, id: `co-d${k + 1}`, key: `${cfg.slug}:${lid}:${d.id}` } }));
     cardsMemo.set(N, { lid, v });
     return v;
@@ -1290,13 +1512,79 @@ export function mountCourse(root, cfg) {
   const recapDiagrams = (N, lid) => lessonCards(N, lid).filter((x) => x.recap);
   const lessonDiagrams = (N, lid) => {
     // the small cards (Quick check, Numbers to know, Fill the gap), never asking a question the Recap asks too
-    // the Recap's Test yourself card asks the lesson's first questions (diagramsFor): those exact questions, in full
+    // the Recap's Test yourself card asks the lesson's first questions (LZ.gd.diagramsFor): those exact questions, in full
     const recallQs = lessonCards(N, lid).some((x) => x.d.kind === "recall") ? N.cards.slice(0, 4).map(([q]) => q) : [];
-    const minis = new Map(); for (const m of minisFor(N, { skipQ: recallQs })) minis.set(m.at, [...(minis.get(m.at) || []), m]);
-    return lessonHtml(N, { after: (i) => (minis.get(i) || []).map((m) => miniCard(m, { key: `${cfg.slug}:${lid}:${m.kind}-${m.at}` })).join("") });
+    const minis = new Map(); for (const m of LZ.gd.minisFor(N, { skipQ: recallQs })) minis.set(m.at, [...(minis.get(m.at) || []), m]);
+    return lessonHtml(N, { after: (i) => (minis.get(i) || []).map((m) => LZ.gd.miniCard(m, { key: `${cfg.slug}:${lid}:${m.kind}-${m.at}` })).join("") });
   };
-  const recapHtml = (N, lid) => { const xs = recapDiagrams(N, lid); return xs.length ? `<p class="co-recapintro">Before you read the recap, see what you can remember: each card starts covered. Tap a band, or press Enter, to check yourself.</p>${xs.map((x) => glassDiagram(x.d, { ...x.opts, quiz: true })).join("")}` : ""; };
-  const mapOpts = (l) => ({ id: `${cfg.slug}:${l.id}`, kicker: `${cfg.name || cfg.site} · ${l.title}`, site: cfg.site, store, labTitle: (x) => ixs.find((i) => i.id === x)?.title || x });
+  // ---------- a lesson, folded (kit/styles/course.css, "Lessons, Apple-style") ----------
+  // Less open at once: the goals, the recap and everything after the questions become grouped accordions (one
+  // hairline list, like the homepage's Questions). Nothing is removed, the ids the rail and jumps use stay, and a jump
+  // into a folded row opens it (kit/ui/motion.js jumpTo).
+  // each row's title is a real heading at its place in the outline (h2 for the goals, h3 at the end, h4 in the recap),
+  // so the page's headings still step down one level at a time (axe heading-order; scripts/a11y/learn.cjs)
+  const foldRow = (d, title, sub = "", level = 3) => {
+    d.classList.add("cx-fold");
+    const s = d.querySelector(":scope > summary") || d.insertBefore(document.createElement("summary"), d.firstChild);
+    s.innerHTML = `<span class="cx-foldt"><h${level} class="cx-foldh">${esc(title)}</h${level}>${sub ? `<small>${esc(sub)}</small>` : ""}</span><span class="cx-chev" aria-hidden="true">${ic("right")}</span>`;
+    return d;
+  };
+  const newFold = (title, sub, nodes, open = false, level = 3) => {
+    const d = document.createElement("details"); d.open = open;
+    const b = document.createElement("div"); b.className = "cx-accbody"; b.append(...nodes);
+    d.append(b); return foldRow(d, title, sub, level);
+  };
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  function foldLesson(main) {
+    // Before you start: the goals open, what you need to know already folded
+    const top = main.querySelector(".co-notes > .co-frame:not(.co-end):not(.co-refs)");
+    if (top) {
+      top.classList.add("cx-folds");
+      [...top.querySelectorAll(":scope > section")].forEach((s, k) => {
+        const h = s.querySelector(":scope > h2, :scope > h3"), title = h?.textContent.trim() || "Before you start"; h?.remove();
+        const n = s.querySelectorAll("li").length;
+        s.replaceWith(newFold(title, k ? plural(n, "thing") + " to know first" : plural(n, "goal"), [...s.childNodes], k === 0, 2));
+      });
+    }
+    // Recap: each covered card is a row, then the summary and key terms in full
+    const recap = main.querySelector("#co-recap");
+    if (recap) {
+      const g = document.createElement("div"); g.className = "cx-folds";
+      const SUB = { "Key terms": "Cover the meanings, then reveal", Summary: "Finish each line from memory", "Test yourself": "Answer in your head first" };
+      recap.querySelectorAll(":scope > .gd").forEach((fig) => {
+        const kind = fig.querySelector(".gd-kind")?.textContent.trim() || "Recall", n = fig.querySelectorAll(".gd-a").length;
+        g.append(newFold(kind, [SUB[kind], n ? `${n} to reveal` : ""].filter(Boolean).join(" · "), [fig], false, 4));
+      });
+      const end = recap.querySelector(":scope > .co-end");
+      if (end) {
+        const names = [...end.querySelectorAll(":scope > section > h3")].map((h) => h.textContent.trim());
+        g.append(newFold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "Everything, uncovered", [end], false, 4));
+      }
+      if (g.children.length) (recap.querySelector(".co-recapintro") || recap.querySelector(".co-part")).after(g);
+    }
+    // the end of the lesson: what next, going deeper and the sources in one list, folded
+    const next = main.querySelector("#co-next"), deeper = main.querySelector("#co-deeper"), refs = main.querySelector("#co-refs");
+    if (next || deeper || refs) {
+      const g = document.createElement("div"); g.className = "cx-folds cx-endfolds";
+      (next || deeper || refs).before(g);
+      if (next) {
+        const grid = next.querySelector(".gx-resgrid"), first = next.querySelector(".gx-res.primary b")?.textContent.trim();
+        const d = newFold(next.querySelector("h3")?.textContent.trim() || "What next?", first ? `Suggested: ${first}` : "", [grid]);
+        d.classList.add("gx-switch"); next.removeAttribute("id"); d.id = "co-next"; next.replaceWith(d); g.append(d);
+      }
+      if (deeper) { deeper.classList.remove("cx-acc"); g.append(foldRow(deeper, "Go deeper", "Ask the AI tutor · mind maps")); }
+      if (refs) { refs.classList.remove("cx-acc"); g.append(foldRow(refs, "Sources and further reading")); }
+    }
+  }
+  const recapHtml = (N, lid) => { const xs = recapDiagrams(N, lid); return xs.length ? `<p class="co-recapintro">Before you read the recap, see what you can remember: each card starts covered. Tap a band, or press Enter, to check yourself.</p>${xs.map((x) => LZ.gd.glassDiagram(x.d, { ...x.opts, quiz: true })).join("")}` : ""; };
+  // a lesson's blind spots for its mind maps: the words of its questions still missed and its cards overdue
+  const blindFor = (l, N) => {
+    if (!N) return null;
+    const misses = Object.entries(S.miss || {}).filter(([, m]) => m.l === l.id && !m.fixed).map(([k]) => (N.items || []).find((i) => i.key === k)).filter(Boolean).map((it) => ({ q: it.Q.q, answer: missText(it) }));
+    const cards = (N.cards || []).filter((_, i) => { const st = S.cards[`${l.id}#c${i}`]; return st && isDue(st); });
+    return misses.length || cards.length ? blindWords({ misses, cards }) : null;
+  };
+  const mapOpts = (l, N = null) => ({ id: `${cfg.slug}:${l.id}`, kicker: `${cfg.name || cfg.site} · ${l.title}`, site: cfg.site, store, labTitle: (x) => ixs.find((i) => i.id === x)?.title || x, blind: blindFor(l, N) });
   // ---------- reading a lesson: the rail beside it ("On this page"), reading progress and the question count ----------
   let lessonRail = null, readStop = null;
   function railHtml(l, N, nQ, mins, ctx = {}) {
@@ -1306,6 +1594,7 @@ export function mountCourse(root, cfg) {
       ...heads,
       ...(main.querySelector("#co-recap") ? [["co-recap", "Recap"]] : []),
       ...(nQ ? [["co-check", `Check yourself (${nQ})`]] : []),
+      ...(main.querySelector("#co-exam") ? [["co-exam", "Exam practice"]] : []),
       ...(main.querySelector(".co-trylab") ? [["co-trylab", "Try it yourself"]] : []),
       ...(N ? [["co-deeper", "Go deeper"]] : []),
       ...(main.querySelector("#co-refs") ? [["co-refs", "Sources"]] : []),
@@ -1371,6 +1660,9 @@ export function mountCourse(root, cfg) {
   let ringsT = 0;
   const peekRings = () => { const r = root.querySelector(".cx-rings"); if (!r) return; r.classList.add("peek"); clearTimeout(ringsT); ringsT = setTimeout(() => r.classList.remove("peek"), 2600); };
   function lightStep(k) {
+    // a pathway's steps complete here too: reading is Learn, recalling the cards is Revision (checking passes its score)
+    if (!loop[k] && k === "read") signalHere("learn");
+    if (!loop[k] && k === "recall") signalHere("revise");
     if (k !== "done") loop[k] = true;
     setTimeout(() => paintRings({ steps: stepsDone() }), 0);
     root.querySelectorAll(`.cx-step[data-step="${k}"]`).forEach((el) => { if (el.classList.contains("on")) return; el.classList.add("on", "pop"); el.querySelector("svg").outerHTML = ic("check"); });
@@ -1425,10 +1717,12 @@ export function mountCourse(root, cfg) {
     let pctShown = -1, lastPlace = null;
     // where you were in this lesson (S.pos, synced with the account so another device picks up at the same section):
     // offered as "Continue" when you come back before finishing it, and used by Continue learning everywhere
-    const place = (sec) => { S.pos ||= {}; if (S.done[id] || sec === "co-top" || sec === targets()[0]?.[0].dataset.jump) { if (!S.pos[id]) return; delete S.pos[id]; } else S.pos[id] = { sec, t: Date.now() }; save(true); };
-    const was = resumeSec(id), wasLink = was && !S.done[id] && root.querySelector(`.co-toc a[data-jump="${was}"]`);
-    if (wasLink && document.getElementById(was) && was !== root.querySelector(".co-toc a")?.dataset.jump) {
-      main.querySelector(".co-lhead .mv-chips")?.insertAdjacentHTML("afterbegin", `<button type="button" class="co-chip co-resume" data-jump="${esc(was)}">${ic("play")} Continue: ${esc(wasLink.textContent)}</button>`);
+    // and how far into that section (f, 0–1), so coming back lands on the same lines, not just the heading
+    const place = (sec, f = 0) => { S.pos ||= {}; if (S.done[id] || ((sec === "co-top" || sec === targets()[0]?.[0].dataset.jump) && f < 0.15)) { if (!S.pos[id]) return; delete S.pos[id]; } else S.pos[id] = { sec, f: Math.round(f * 100) / 100, t: Date.now() }; save(true); };
+    let posT = 0;
+    const was = resumeSec(id), wasLink = was && !S.done[id] && root.querySelector(`.co-toc a[data-jump="${was}"]`), wasF = S.pos?.[id]?.f || 0;
+    if (wasLink && document.getElementById(was) && (was !== root.querySelector(".co-toc a")?.dataset.jump || wasF >= 0.15)) {
+      main.querySelector(".co-lhead .mv-chips")?.insertAdjacentHTML("afterbegin", `<button type="button" class="co-chip co-resume" data-jump="${esc(was)}" data-f="${wasF}">${ic("play")} Continue where you stopped: ${esc(wasLink.textContent)}</button>`);
     }
     const onScroll = () => {
       // 0 at the top of the lesson, 1 once its end is on screen
@@ -1446,8 +1740,10 @@ export function mountCourse(root, cfg) {
       // sections already read tick off as you pass them (a small, satisfying sign of progress)
       const tocLinks = [...root.querySelectorAll(".co-toc a")], curAt = tocLinks.indexOf(cur);
       tocLinks.forEach((a, k) => { a.classList.toggle("on", a === cur); a.classList.toggle("past", curAt > -1 && k < curAt); });
+      // the exact place: kept once the reader settles (not on every frame of a scroll)
+      if (cur) { const el = document.getElementById(cur.dataset.jump), r = el?.getBoundingClientRect(); clearTimeout(posT); if (r) posT = setTimeout(() => place(cur.dataset.jump, placeIn(r.top + scrollY, r.height, scrollY + innerHeight * 0.3)), 900); }
       if (cur && cur.dataset.jump !== lastPlace) {
-        lastPlace = cur.dataset.jump; place(lastPlace);
+        lastPlace = cur.dataset.jump;
         // the section you're in, kept in view in the lesson's sticky bar
         const sn = main.querySelector(".cx-secname"); if (sn) { sn.textContent = cur.textContent; sn.hidden = false; }
       }
@@ -1459,7 +1755,7 @@ export function mountCourse(root, cfg) {
       if (!nQ) return;
       const ok = main.querySelectorAll(".co-check .aq.solved").length;
       root.querySelectorAll(".co-checkn").forEach((el) => { el.textContent = ok ? `${ok} of ${nQ} right${ok === nQ ? " · all done" : ""}` : `${nQ} question${nQ > 1 ? "s" : ""} · none answered yet`; el.classList.toggle("all", ok === nQ); });
-      if (ok && ok >= Math.ceil(nQ / 2)) lightStep("check");
+      if (ok && ok >= Math.ceil(nQ / 2)) { if (!loop.check) signalHere("check", { score: ok / nQ }); lightStep("check"); }
       paintRings({ check: ok / nQ });
     };
     const mo = new MutationObserver(count); main.querySelectorAll(".co-check").forEach((chk) => mo.observe(chk, { subtree: true, attributes: true, attributeFilter: ["class"] }));
@@ -1480,18 +1776,14 @@ export function mountCourse(root, cfg) {
       for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
       const tab = el.closest(".gx-tabpanel");
       if (tab && el.closest(".cx-splitpane")) { splitTabs?.select(tab.id.replace("cx-split-p-", "")); el.scrollIntoView({ block: "start" }); return; }
-      scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      // Continue lands where the reader stopped inside the section, not at its heading
+      const into = Number(a.dataset.f) > 0 ? Number(a.dataset.f) * el.getBoundingClientRect().height - innerHeight * 0.3 + 90 : 0;
+      scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90 + Math.max(0, into), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     };
     root.addEventListener("click", jump);
-    // every section can be linked to directly: the link opens this lesson at that section
-    for (const [, el] of targets()) {
-      const h = el.matches("h2, h3, h4") ? el : el.querySelector("h2, h3, h4");
-      if (!/^co-s\d+$/.test(el.id) || !h || h.querySelector(".cx-seclink")) continue;
-      h.insertAdjacentHTML("beforeend", `<button type="button" class="cx-seclink" data-seclink="${el.id}" aria-label="Copy a link to this section" data-tip="Copy link to section">${ic("link")}</button>`);
-    }
     const secLink = (e) => { const b = e.target.closest("[data-seclink]"); if (b) copyLink(`${location.pathname}#/lesson/${id}/${b.dataset.seclink}`, "Link to this section copied"); };
     main.addEventListener("click", secLink);
-    hydrateDiagrams(main);
+    LZ.vis.hydrateDiagrams(main);
     // ← → B F S N and the rest are registered once, with the shared shortcuts (see "keyboard shortcuts" below)
     curPN = { prev, next };
     // the rail's Complete button does what the lesson's own does
@@ -1499,7 +1791,7 @@ export function mountCourse(root, cfg) {
     side.addEventListener("click", railGo);
     addEventListener("scroll", soon, { passive: true }); addEventListener("resize", soon);
     soon();
-    readStop = () => { cancelAnimationFrame(raf); removeEventListener("scroll", soon); removeEventListener("resize", soon); root.removeEventListener("click", jump); main.removeEventListener("click", secLink); document.querySelector("dialog.gd-zoom")?.close(); unTerms?.(); side.removeEventListener("click", railGo); mo.disconnect(); bar.remove(); readStop = null; };
+    readStop = () => { cancelAnimationFrame(raf); clearTimeout(posT); removeEventListener("scroll", soon); removeEventListener("resize", soon); root.removeEventListener("click", jump); main.removeEventListener("click", secLink); document.querySelector("dialog.gd-zoom")?.close(); unTerms?.(); side.removeEventListener("click", railGo); mo.disconnect(); bar.remove(); readStop = null; };
   }
   // revision notes: the lesson's key ideas on one page (what you can now do, the summary, key terms, its sections),
   // made from the lesson's own notes, so they're never out of step with it
@@ -1534,6 +1826,8 @@ export function mountCourse(root, cfg) {
     const mine = (S.attempts || []).filter((a) => a.lesson === l.id), right = mine.filter((a) => a.correct).length;
     const tabs = [
       { id: "terms", label: "Definitions", badge: N?.terms?.length || "", html: N?.terms?.length ? `<dl class="cx-pterms">${N.terms.map(([t, d]) => `<dt>${inline(t)}</dt><dd>${inline(d)}</dd>`).join("")}</dl>` : `<p class="co-empty">This lesson doesn't list key terms.</p>` },
+      // the lesson's formulas in one place, each a jump to where the lesson explains it
+      ...(formulasOf(N).length ? [{ id: "formulas", label: "Formulas", badge: formulasOf(N).length, html: `<ul class="cx-pformulas">${formulasOf(N).map((x) => `<li><code>${inline(x.x)}</code>${x.note ? `<small>${inline(x.note)}</small>` : ""}${x.sec ? `<a href="#${x.sec.id}" data-jump="${x.sec.id}" data-pclose>${inline(x.sec.title)}</a>` : ""}</li>`).join("")}</ul>` }] : []),
       { id: "spec", label: "Specification", badge: points.length || "", html: points.length ? `<ul class="cx-plist">${points.map((p) => row(`#/spec/${p.id}`, `<span class="sm-id">${esc(p.id)}</span> ${esc(p.title)}`, esc(p.estimate == null ? "Not assessed yet" : `${Math.round(p.estimate * 100)}% mastery`), "data-pclose")).join("")}</ul>` : `<p class="co-empty">No exam specification points are linked to this lesson${cfg.spec ? "" : " (this course has no specification set up)"}.</p>` },
       { id: "qs", label: "Questions", html: `<ul class="cx-plist">${nQ ? row("#co-check", "Check yourself", `${nQ} questions in this lesson`, 'data-jump="co-check" data-pclose') : ""}${nC ? `<li><button type="button" data-pcards><b>Flashcards</b><small>${nC} cards from this lesson</small></button></li>` : ""}${row(`#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: (g?.lessons || [l]).map((x) => x.id) })}`, "Target test", `5 minutes on ${esc(g?.title || l.title)}`, "data-pclose")}${row(`#/quiz/${l.unit.id}`, `${esc(U)} ${l.unit.n} quiz`, S.quiz[l.unit.id] ? `best ${pc(S.quiz[l.unit.id].best)}` : esc(l.unit.title), "data-pclose")}</ul>` },
       { id: "related", label: "Related", html: `${pre.length ? `<p class="cx-pk">Builds on</p><ul class="cx-plist">${pre.map((x) => (typeof x === "string" ? `<li><span>${inline(x)}</span></li>` : row(`#/lesson/${x.id}`, esc(x.title), esc(`${U} ${x.unit.n}`), "data-pclose"))).join("")}</ul>` : ""}
@@ -1635,6 +1929,33 @@ export function mountCourse(root, cfg) {
   // The same notes as the lesson page, as orient → diagnose → concept blocks → practise → consolidate → prove → next.
   // One thing to do per screen and one primary action (Continue). Answers are recorded exactly as on the lesson page
   // (wirePractice), progress is saved on every step, and the lesson page stays available as Notes mode.
+  // The student's own specification (kit/core/studying.js): a chip on the course and its lessons, and on each lesson
+  // whether it was matched to a part of that specification (kit/core/spec-fit.js): on it, or perhaps beyond it.
+  function mineChip(small = false) {
+    const m = studyingNow(cfg.slug);
+    if (m) return `<a class="co-chip co-mine" href="/explore.html#/spec/${encodeURIComponent(m.spec)}" title="Your specification: see its topics, or change it">${ic("target")} ${small ? "" : "Your course: "}${esc(m.name)} · Change</a>`;
+    return subjectById(cfg.slug) ? `<a class="co-chip co-mine off" href="/explore.html#/subject/${esc(cfg.slug)}">${ic("target")} Choose your exam board</a>` : "";
+  }
+  async function paintFit(id) {
+    const m = studyingNow(cfg.slug); if (!m?.cat) return;
+    const f = await specFit(m, id), el = main.querySelector(".co-specfit");
+    if (!f.known || !el || curLesson?.id !== id) return;
+    const on = f.sections.length, more = on > 3 ? ` and ${on - 3} more` : "";
+    el.hidden = false; el.classList.toggle("off", !on);
+    el.innerHTML = on
+      ? `${ic("check")}<span><b>On your specification.</b> ${esc(m.name)}: ${f.sections.slice(0, 3).map((x) => `${esc(x.ref)} ${esc(x.title)}`).join("; ")}${more}.</span>`
+      : `${ic("target")}<span><b>Maybe beyond your specification.</b> This lesson wasn't matched to any part of ${esc(m.name)}. It can still help, but check <a href="/explore.html#/spec/${encodeURIComponent(m.spec)}">what's on it</a> before you spend revision time here.</span>`;
+  }
+
+  // Step-by-step is how a lesson with two or more sections opens, unless the learner chose to read lessons as notes
+  // (the notes icon in step mode, or "Read as notes"); "Learn it step by step" on the lesson page switches back.
+  // The choice is per device and covers every course.
+  const LVK = "gradify:lessonView";
+  const lessonViewPref = () => { try { return localStorage.getItem(LVK) || "step"; } catch { return "step"; } };
+  const stepped = (N) => lessonSteps(N).flow.blocks.length >= 2;
+  const resumeStep = (id) => (S.done[id] ? 0 : S.step?.[id] || 0);
+  document.addEventListener("click", (e) => { const a = e.target.closest?.("[data-lview]"); if (a) try { localStorage.setItem(LVK, a.dataset.lview); } catch {} });
+
   async function viewStep(id, at = 0) {
     const l = byId[id]; if (!l) return go("learn");
     if (!(await gate("lesson", id, { course: cfg.slug, store }))) { main.innerHTML = lockedHtml("lesson"); return; }
@@ -1645,12 +1966,14 @@ export function mountCourse(root, cfg) {
     const mins = Math.max(2, Math.round(lessonText(N).split(/\s+/).length / 200 + (N.items?.length || 0) * 0.75));
     const nextL = u.lessons[l.i + 1] && byId[u.lessons[l.i + 1].id];
     const href = (k) => `#/step/${id}/${k}`;
-    const qBlock = (qs, opts = {}) => qs.map((q, k) => `<div class="ls-q" data-qn="${q.n}">${qHtml(N.items[q.n], { confidence: true, ...opts })}</div>`).join("");
-    const objList = (os) => os.map((o) => `<li><span class="ls-ob">${o}</span>${inline(N.objectives[o - 1] || "")}</li>`).join("");
+    // "How sure are you?" only on the final check, where it counts: on the warm-up and the checks inside each concept
+    // it was one more thing to tick on every question
+    const qBlock = (qs, opts = {}) => qs.map((q, k) => `<div class="ls-q" data-qn="${q.n}">${qHtml(N.items[q.n], { confidence: false, ...opts })}</div>`).join("");
+    const objList = (os) => os.map((o) => `<li><span class="ls-ob">${o}</span><span class="ls-obtx">${inline(N.objectives[o - 1] || "")}</span></li>`).join("");
     let body = "", needsAnswer = 0, primary = n < steps.length - 1 ? "Continue" : "";
     if (s.kind === "orient") {
       body = `<span class="ls-kicker">${esc(cfg.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1 class="ls-title" tabindex="-1">${esc(l.title)}</h1>${N.lead ? `<p class="ls-lead">${inline(N.lead)}</p>` : ""}
-        <p class="ls-meta"><span>${ic("clock")} About ${mins} min</span><span>${ic("grid")} ${F.blocks.length} concept${F.blocks.length === 1 ? "" : "s"}</span>${N.level ? `<span>${esc(N.level)}</span>` : ""}</p>
+        <p class="co-specfit" hidden></p><p class="ls-meta"><span>${ic("clock")} About ${mins} min</span><span>${ic("grid")} ${F.blocks.length} concept${F.blocks.length === 1 ? "" : "s"}</span>${N.level ? `<span>${esc(N.level)}</span>` : ""}</p>
         ${N.objectives.length ? `<section class="ls-card"><h2>By the end you can</h2><ul class="ls-objs">${objList(N.objectives.map((_, k) => k + 1))}</ul></section>` : ""}
         ${buildsOnHtml(id)}`;
       primary = F.diagnose.length ? "Start with a quick check" : "Start";
@@ -1658,7 +1981,7 @@ export function mountCourse(root, cfg) {
       body = `<span class="ls-kicker">Before you start</span><h1 class="ls-title" tabindex="-1">What do you already know?</h1><p class="ls-lead">A quick check. It doesn't count against you: it shows what to focus on.</p>${qBlock(s.questions)}`;
       needsAnswer = s.questions.length;
     } else if (s.kind === "block") {
-      const B = s.block, partsHtml = lessonHtml({ blocks: B.parts }), ob = B.objectives.length ? `<p class="ls-obtag">${ic("target")} ${B.objectives.map((o) => esc(N.objectives[o - 1] || `Objective ${o}`)).join(" · ")}</p>` : "";
+      const B = s.block, partsHtml = lessonHtml({ blocks: B.parts }), ob = B.objectives.length ? `<p class="ls-obtag">${ic("target")} <span class="ls-obtx">${B.objectives.map((o) => N.objectives[o - 1] ? inline(N.objectives[o - 1]) : `Objective ${o}`).join(" · ")}</span></p>` : "";
       body = `<span class="ls-kicker">Concept ${s.n} of ${s.of}</span><h1 class="ls-title" tabindex="-1">${inline(B.title || l.title)}</h1>${ob}
         ${B.hook ? `<div class="ls-hook"><b>Think first</b><p>${inline(B.hook)}</p></div>` : ""}
         <div class="co-read"><div class="ls-teach co-prose">${partsHtml}</div></div>
@@ -1669,6 +1992,8 @@ export function mountCourse(root, cfg) {
       needsAnswer = B.checks.length;
     } else if (s.kind === "practise") {
       body = `<span class="ls-kicker">Practise</span><h1 class="ls-title" tabindex="-1">Put it together</h1><p class="ls-lead">These get harder as you go. A hint and another explanation are there if you're stuck.</p>${qBlock(s.questions)}`;
+    } else if (s.kind === "exam") {
+      body = `<span class="ls-kicker">Exam practice</span><h1 class="ls-title" tabindex="-1">Answer as in the exam</h1><p class="ls-lead">Write your answer, then open the mark scheme and tick the points you made. ${s.questions.length} question${s.questions.length > 1 ? "s" : ""}.</p>${qBlock(s.questions)}`;
     } else if (s.kind === "consolidate") {
       const C = F.consolidate;
       body = `<span class="ls-kicker">Consolidate</span><h1 class="ls-title" tabindex="-1">What to remember</h1>
@@ -1683,20 +2008,20 @@ export function mountCourse(root, cfg) {
       const shown = new Set((S.attempts || []).filter((a) => a.lesson === id && a.score >= 0.7).flatMap((a) => a.question?.objectives || []));
       body = `<span class="ls-kicker">Next</span><h1 class="ls-title" tabindex="-1">${S.done[id] ? "Lesson complete" : "Almost there"}</h1>
         ${N.objectives.length ? `<section class="ls-card"><h2>What you've shown</h2><ul class="ls-objs">${N.objectives.map((o, k) => { const ok = shown.has(k + 1), at = ok ? -1 : steps.findIndex((x) => x.kind === "block" && x.block.objectives.includes(k + 1));
-          return `<li class="${ok ? "ok" : ""}"><span class="ls-ob">${ok ? "✓" : k + 1}</span>${inline(o)}<small>${ok ? "Shown in your answers" : at >= 0 ? `Not shown yet · <a href="${href(at)}">Revisit this concept</a>` : "Not shown yet"}</small></li>`; }).join("")}</ul></section>` : ""}
+          return `<li class="${ok ? "ok" : ""}"><span class="ls-ob">${ok ? "✓" : k + 1}</span><span class="ls-obtx">${inline(o)}</span><small>${ok ? "Shown in your answers" : at >= 0 ? `Not shown yet · <a href="${href(at)}">Revisit this concept</a>` : "Not shown yet"}</small></li>`; }).join("")}</ul></section>` : ""}
         ${(() => { const b = buildsOnHtml(id); return b && b.includes("review first") ? `<section class="ls-card"><h2>Worth revisiting first</h2><p>This lesson builds on these. Your answers there suggest a quick review would help.</p>${b}</section>` : ""; })()}
-        <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}">${ic("notes")} Read as notes</a></div>`;
+        <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}?notes" data-lview="notes">${ic("notes")} Read as notes</a></div>`;
       primary = "";
     }
-    main.innerHTML = `<article class="ls" style="--a:${t.from};--b:${t.to}">
-      <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/lesson/${id}`}" aria-label="${n ? "Previous step" : "Back to the lesson"}">${ic("left")}</a>
+    main.innerHTML = `<article class="ls" data-step="${esc(s.kind || "next")}" style="--a:${t.from};--b:${t.to}">
+      <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/learn/${u.id}`}" aria-label="${n ? "Previous step" : `Back to ${esc(u.title)}`}">${ic("left")}</a>
         <ol class="ls-prog" aria-label="Step ${n + 1} of ${steps.length}">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1}${k === n ? " (current)" : ""}"></a></li>`).join("")}</ol>
-        <a class="ls-close" href="#/lesson/${id}" aria-label="Leave step-by-step and read as notes">${ic("notes")}</a></header>
+        <a class="ls-close" href="#/lesson/${id}?notes" data-lview="notes" aria-label="Leave step-by-step and read as notes" title="Read as notes">${ic("notes")}</a></header>
       <div class="ls-body">${body}</div>
       ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true"' : ""}>${esc(primary)}</a>${needsAnswer ? `<p class="ls-why">Answer ${needsAnswer === 1 ? "the question" : "each question"} to continue</p>` : ""}</footer>` : ""}
     </article>`;
     root.classList.add("co-stepmode");
-    hydrateDiagrams(main); mountIxSlots(main); glassIcons(main, cfg.site).catch(() => {});
+    LZ.vis.hydrateDiagrams(main); mountIxSlots(main); glassIcons(main, cfg.site).catch(() => {});
     // Continue unlocks once every question on the step has an answer (right or wrong: the feedback teaches)
     const answered = new Set(), go_ = main.querySelector(".ls-go");
     const pits = s.kind === "block" ? s.block.parts.filter((p) => p.t === "pit").map((p) => p.x) : [];
@@ -1726,13 +2051,14 @@ export function mountCourse(root, cfg) {
     main.querySelector("[data-done]")?.addEventListener("click", async (e) => {
       if (S.done[id]) return;
       if (untried(F.prove.map((q) => N.items[q.n].key), S.attempts, id).length) { location.hash = href(steps.findIndex((x) => x.kind === "prove")); return; }
-      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site);
+      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); flowSignal({ k: "learn", coursePath, lesson: id });
       ledger({ event: "lesson_completed", concept: `${cfg.slug}:${id}`, source: "course", detail: { mode: "learn", seconds: Math.round((lt.current()?.ms || 0) / 1000) + (S.time?.[id]?.s || 0) } });
       await award(XP.lesson, "lesson", id, `${cfg.name}: ${l.title}`); shareProgress(l);
       e.currentTarget.remove(); viewStep(id, n);
     });
     scrollTo(0, 0);
     main.querySelector(".ls-title")?.focus({ preventScroll: true });
+    if (s.kind === "orient") paintFit(id);
   }
 
   async function viewLesson(id) {
@@ -1746,6 +2072,9 @@ export function mountCourse(root, cfg) {
     lt.start(id);
     if (S.done[id] || S.time?.[id]?.v) ledger({ event: "lesson_revisited", concept: `${cfg.slug}:${id}`, source: "course", detail: { visits: (S.time?.[id]?.v || 0) + 1, done: Boolean(S.done[id]) } });
     const u = l.unit, t = trackOf(u), N = await notesFor(l); clearTimeout(skT);
+    // a plain lesson link opens step by step; a link to a section, a search hit or "Read as notes" opens the notes
+    { const [, , sec] = location.hash.replace(/^#\/?/, "").split("?")[0].split("/"), q = location.hash.split("?")[1] || "";
+      if (N && !sec && !/(^|&)(notes|create|q)(=|&|$)/.test(q) && lessonViewPref() === "step" && stepped(N)) { location.replace(`#/step/${id}/${resumeStep(id)}`); return; } }
     const prev = u.lessons[l.i - 1], next = u.lessons[l.i + 1] || units[u.n]?.lessons[0];
     const F = N ? lessonFrame(N) : null, nQ = N?.items?.length || 0;
     // complete, in every mode, once the final check has been tried (kit/course/blocks.js finalCheck; owner, 25 Nov 2026)
@@ -1779,17 +2108,16 @@ export function mountCourse(root, cfg) {
     main.innerHTML = `<article class="co-lesson co-read" style="--a:${t.from};--b:${t.to}">
       <div class="co-lbar cx-lbar">
         <div class="cx-lrow">
-          <button type="button" class="cx-ob" data-tree-open aria-label="Course outline">${ic("menu")}<span>Outline</span></button>
+          <button type="button" class="cx-ob" data-tree-open aria-label="Course outline" aria-expanded="${!root.classList.contains("cx-treeoff")}" title="Course outline">${ic("menu")}<span>Outline</span></button>
           <nav class="cx-bc" aria-label="Breadcrumb"><a href="#/home">${esc(cfg.name)}</a><a href="#/learn/${u.id}">${U} ${u.n}<span class="cx-bcl">: ${esc(u.title)}</span></a>${g?.title ? `<a href="#/learn/${u.id}" class="cx-bcm">${u.n}.${gi + 1} ${esc(g.title)}</a>` : ""}<span aria-current="page">${esc(l.title)}</span></nav>
           <span class="cx-secname" aria-hidden="true" hidden></span>
-          <div class="cx-lact">
+          <div class="cx-lact cx-strip" role="toolbar" aria-label="This lesson">
             <span class="cx-save" hidden></span>
-            <button type="button" class="cx-ib" data-mark aria-pressed="${marked(id)}" title="Bookmark (B)" aria-label="Bookmark this lesson">${ic(marked(id) ? "bookmarked" : "bookmark")}</button>
-            ${N ? `<button type="button" class="cx-ib" data-revnotes title="Revision notes (R)" aria-label="Revision notes">${ic("notes")}</button>` : ""}
-            <button type="button" class="cx-ib" data-panel title="Lesson panel: definitions, specification, questions (P)" aria-label="Lesson panel">${ic("inbox")}</button>
-            ${N && (nQ || N.cards.length) ? `<button type="button" class="cx-ib cx-splitb" data-split aria-pressed="${splitOn()}" title="Split screen: notes beside questions (S)" aria-label="Split screen">${ic("split")}</button>` : ""}
-            <button type="button" class="cx-ib" data-focus aria-pressed="${focusOn()}" title="Focus mode (F)" aria-label="Focus mode">${ic("expand")}</button>
-            <button type="button" class="cx-ib" data-pal-open title="Search (/)" aria-label="Search the course">${ic("search")}</button>
+            <button type="button" class="cx-sa" data-strip-practise aria-label="Practise this lesson: questions, exam practice and flashcards">${ic("target")}<span>Practise</span>${ic("down", "cx-sa-chev")}</button>
+            ${N ? `<button type="button" class="cx-sa" data-strip-notes aria-label="Your notes" title="Your notes, highlights and bookmarked sections (M)">${ic("notes")}<span>Notes</span><i class="cx-sa-n" hidden></i></button>` : ""}
+            <button type="button" class="cx-sa" data-mark aria-pressed="${marked(id)}" aria-label="Bookmark this lesson" title="Bookmark this lesson (B)">${ic(marked(id) ? "bookmarked" : "bookmark")}<span>${marked(id) ? "Bookmarked" : "Bookmark"}</span></button>
+            <button type="button" class="cx-sa" data-strip-create aria-label="Create from this lesson" title="Flashcards, a mind map, a quiz, notes, a plan or a pathway, already set up for this lesson">${ic("plus")}<span>Create</span></button>
+            <button type="button" class="cx-ib" data-strip-view title="Reading: summary, key points, listen, focus, text settings" aria-label="Reading options">${ic("text")}</button>
             <span class="cx-pn">${prev ? `<a class="cx-ib" href="#/lesson/${prev.id}" title="Previous: ${esc(prev.title)} (←)" aria-label="Previous lesson">${ic("left")}</a>` : `<span class="cx-ib off">${ic("left")}</span>`}<small>${l.i + 1} / ${u.lessons.length}</small>${next ? `<a class="cx-ib" href="#/lesson/${next.id}" title="Next: ${esc(next.title)} (→)" aria-label="Next lesson">${ic("right")}</a>` : `<span class="cx-ib off">${ic("right")}</span>`}</span>
           </div>
         </div>
@@ -1798,9 +2126,9 @@ export function mountCourse(root, cfg) {
       <div class="mv-page co-notes" style="--c:${t.from}">
         <header class="co-lhead"><span class="co-licon co-lart">${(() => { const k = subjectOf(`${l.title} ${l.module || ""} ${u.title}`); return heroArt(k !== "course" ? k : `${cfg.name} ${cfg.site}`); })()}</span>
           <span class="kicker">${esc(t.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1>${esc(l.title)}</h1>${N?.lead ? `<p class="mv-lead">${inline(N.lead)}</p>` : ""}
-          <div class="mv-chips"><span class="co-chip cx-stchip s-${statusOf(id)}">${dot(statusOf(id))} ${STATUS[statusOf(id)].label}</span>${S.done[id] ? "" : `<span class="co-chip">${ic("bolt")} +${XP.lesson} XP</span>`}${mins ? `<span class="co-chip">${ic("clock")} About ${mins} min</span>` : ""}${N?.level ? `<span class="co-chip">${esc(N.level)}</span>` : ""}</div></header>
+          <div class="mv-chips"><span class="co-chip cx-stchip s-${statusOf(id)}">${dot(statusOf(id))} ${STATUS[statusOf(id)].label}</span>${S.done[id] ? "" : `<span class="co-chip">${ic("bolt")} +${XP.lesson} XP</span>`}${mins ? `<span class="co-chip">${ic("clock")} About ${mins} min</span>` : ""}${N?.level ? `<span class="co-chip">${esc(N.level)}</span>` : ""}${mineChip(true)}</div><p class="co-specfit" hidden></p></header>
         ${N && cfg.reviewLine ? `<p class="co-reviewed">${reviewLine(u)}</p>` : ""}
-        ${N && (LEARN_PILOTS[cfg.slug] || []).includes(id) ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/0">${ic("play")} Learn it step by step <small>New · one idea at a time, with a check after each</small></a>` : ""}
+        ${N && stepped(N) ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/${resumeStep(id)}" data-lview="step">${ic("play")} Learn it step by step <small>One idea at a time, with a check after each</small></a>` : ""}
         ${buildsOnHtml(id)}
         ${N ? F.top.replace(/<(\/?)h3>/g, "<$1h2>") : ""}
         ${N && N.blocks.filter((b) => b.t === "h").length > 1 ? `<div class="co-viewbar">${densityHtml("lesson-view")}<button type="button" class="gx-link" data-secall aria-pressed="false">Collapse all sections</button></div><p class="co-compactnote" hidden>Key points only: the first paragraph, lists, key ideas and equations of each section. Worked examples, mistakes and diagrams are in the full lesson.</p>` : ""}
@@ -1810,11 +2138,12 @@ export function mountCourse(root, cfg) {
           ${nQ ? `<a class="cx-kc" href="#co-check" data-jump="co-check"><span>${ic("target")}</span><b>Check yourself</b><small>${nQ} question${nQ > 1 ? "s" : ""}</small></a>` : ""}
           ${N.cards.length ? `<button type="button" class="cx-kc cx-deck" data-cards style="--n:${Math.min(3, N.cards.length - 1)}"><span>${ic("cards")}</span><b>Flashcards</b><small>${N.cards.length} card${N.cards.length > 1 ? "s" : ""}</small></button>` : ""}
           ${nIx ? `<a class="cx-kc" href="#co-trylab" data-jump="co-trylab" data-kit-lab><span>${ic("cube")}</span><b>${PL === "Lab" ? "Interactive" : esc(PL)}</b><small>${nIx} to try</small></a>` : ""}
+          <button type="button" class="cx-kc" data-pathway><span>${ic("route")}</span><b>Master it</b><small>Learn · check · fix · re-test</small></button>
           <a class="cx-kc" href="#/quiz/${u.id}"><span>${ic("trophy")}</span><b>${U} quiz</b><small>${qz ? `best ${pc(qz.best)}` : `+${XP.quiz} XP`}</small></a>
           <a class="cx-kc" href="#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: (g?.lessons || [l]).map((x) => x.id) })}"><span>${ic("bolt")}</span><b>Target test</b><small>5 min · ${esc(g?.title || "this lesson")}</small></a>
         </nav>` : ""}
         ${nQ ? `<section class="co-check" id="co-check"><header><h3 class="co-part">${ic("target")} Check yourself</h3><span class="co-checkn" aria-live="polite"></span></header>${N.items.map((it, k) => `<div class="co-qn${finalSet.has(it.key) ? " co-qfinal" : ""}" data-n="${k + 1} of ${nQ}">${finalSet.has(it.key) ? `<span class="co-finalq">Final check</span>` : ""}${qHtml(it, { confidence: true })}</div>`).join("")}</section>` : ""}
-        ${N ? `<details class="co-deeper cx-acc" id="co-deeper"><summary>${ic("sparkles")} Go deeper: ask the AI tutor, mind maps<span class="cx-chev" aria-hidden="true">${ic("right")}</span></summary><div class="cx-accbody"><section class="co-ask co-tutor"></section>${mapsSectionHtml(N, mapOpts(l))}</div></details>` : ""}
+        ${N ? `<details class="co-deeper cx-acc" id="co-deeper"><summary>${ic("sparkles")} Go deeper: ask the AI tutor, mind maps<span class="cx-chev" aria-hidden="true">${ic("right")}</span></summary><div class="cx-accbody"><section class="co-ask co-tutor"></section>${LZ.maps.mapsSectionHtml(N, mapOpts(l, N))}</div></details>` : ""}
         ${resourceSwitcher({ kicker: `${U} ${u.n} · ${u.title} · ${l.title}`, items: res, id: "co-next" })}
         ${N && F.refs ? `<details class="co-refsec cx-acc" id="co-refs"><summary>${ic("book")} Sources and further reading<span class="cx-chev" aria-hidden="true">${ic("right")}</span></summary><div class="cx-accbody">${F.refs}</div></details>` : ""}
         ${N && isDraft(u) ? `<p class="co-draft" role="note">This ${u1}'s content is still going through expert review, which is rolling out course by course. Check anything important against your course materials.</p>` : ""}
@@ -1832,6 +2161,7 @@ export function mountCourse(root, cfg) {
       <nav class="co-pn cx-pn3" aria-label="Other lessons">${card(prev, "prev")}${upCard}${nextCard}</nav>
       <aside class="cx-rings" aria-label="Your progress in this lesson">${[["read", "Read", "book"], ...(nQ ? [["check", "Checks", "target"]] : []), ["steps", "Steps", "check"]].map(([k, t, icn]) => `<div class="cx-rr" data-ring="${k}"><span class="cx-rri">${icn ? ic(icn) : ""}<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" class="bg"/><circle cx="18" cy="18" r="15.5" class="fg" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg></span><b>0%</b><small>${t}</small></div>`).join("")}</aside>
     </article>`;
+    paintFit(id);
     // the rail beside the lesson: its sections, how far through you are, and its questions
     lessonRail = () => railHtml(l, N, nQ, mins, { u, g, nextL, quizNext });
     addSave(main.querySelector(".cx-lact .cx-save"));
@@ -1871,6 +2201,16 @@ export function mountCourse(root, cfg) {
         at.nextElementSibling.append(q1);
       }
     }
+    // exam practice: the lesson's exam-style questions (EXAM: in the notes, kit/assess/types.js) in their own part
+    // after the checks, answered as in the exam and marked against the mark scheme
+    {
+      const ex = [...main.querySelectorAll("#co-check .co-qn")].filter((q) => q.querySelector(".aq-type-exam"));
+      if (ex.length) {
+        main.querySelector("#co-check").insertAdjacentHTML("afterend", `<section class="co-check co-exam" id="co-exam" aria-label="Exam practice"><header><h3 class="co-part">${ic("notes")} Exam practice</h3></header><p class="co-examintro">Answer as you would in the exam, then open the mark scheme and tick the points you made. ${ex.length} question${ex.length > 1 ? "s" : ""}, ${ex.reduce((a, q) => a + Number(q.querySelector(".aq-marks")?.textContent.match(/\d+/)?.[0] || 0), 0)} marks.</p></section>`);
+        main.querySelector("#co-exam").append(...ex);
+        wireExam(main.querySelector("#co-exam"), l);
+      }
+    }
     wirePractice(main, "lesson", id);
     glassIcons(main, cfg.site).catch(() => {});
     // every interactive that names this lesson is reachable from it: those not placed in its notes go at the end
@@ -1883,16 +2223,78 @@ export function mountCourse(root, cfg) {
     }
     mountIxSlots(main);
     { const lab = main.querySelector(".co-trylab, .co-lesson .co-lab"); if (lab) lab.id ||= "co-trylab"; else main.querySelector("[data-kit-lab]")?.remove(); }
+    foldLesson(main);
     main.querySelector("[data-mark]").addEventListener("click", () => toggleMark(id));
-    main.querySelector("[data-focus]").addEventListener("click", () => setFocus(!focusOn()));
-    main.querySelector("[data-panel]")?.addEventListener("click", () => lessonPanel());
+    // the strip's own actions (Notes, Schedule, Related) and its Reading menu: everything about how the lesson is read
+    main.querySelector("[data-strip-notes]")?.addEventListener("click", () => reading?.openNotes());
+    // Create: every tool opens already set up for this lesson (kit/ui/create.js): the subject, course, exam board,
+    // topic, lesson and its specification points are known, so nothing is asked again
+    const here = flowCtx(l), toApp = (hash) => { location.href = `${appHref}${hash}`; };
+    // the making actions, shared by the menu and by a pathway's step (#/lesson/<id>?create=cards|map|quiz)
+    createFrom = (k) => ({
+      cards: () => { if (!N) return; handOff(here, { facts: factsOf(N), tool: "cards" }); toApp("#/tools/cards/new"); },
+      map: () => { if (!N) return; handOff(here, { facts: factsOf(N), tool: "map" }); toApp("#/tools/map/new"); },
+      questions: () => { handOff(here, { pick: true, tool: "quiz" }); toApp("#/tools/quiz/practice"); },
+      quiz: () => { handOff(here, { pick: true, tool: "quiz" }); toApp("#/tools/quiz/timed"); },
+    }[k] || (() => {}))();
+    createMenu?.stop(); createMenu = LZ.ru.popMenu(main.querySelector("[data-strip-create]"), "", () => [
+      "Make from this lesson",
+      N ? { icon: "cards", label: "Flashcards", sub: "Its key facts as cards, ready to edit", run: () => createFrom("cards") } : null,
+      N ? { icon: "grid", label: "Mind map", sub: "Its ideas on a map, ready to arrange", run: () => createFrom("map") } : null,
+      { icon: "notes", label: "Notes", sub: "A page that remembers this lesson", run: () => toApp(`#/notes/from/${encodeURIComponent(here.rid)}?t=${encodeURIComponent(l.title)}`) },
+      N ? { icon: "inbox", label: "Summary", sub: "The key ideas on one page", run: () => revisionNotes() } : null,
+      "Practise",
+      { icon: "target", label: "Question set", sub: "Questions from this lesson, at your own pace", run: () => createFrom("questions") },
+      { icon: "clock", label: "Timed quiz", sub: "Against the clock, like the exam", run: () => createFrom("quiz") },
+      "Organise",
+      { icon: "calendar", label: "Revision task", sub: "Revise it on a day you choose", run: () => runResourceAction("schedule", lessonRes(l), { store, app: appHref }) },
+      { icon: "clock", label: "Study plan block", sub: "A block in your plan, named for it", run: () => toApp(`#/plan?title=${encodeURIComponent(`Revise ${l.title}`)}`) },
+      { icon: "inbox", label: "Collection", sub: "Keep it in a folder", run: () => organiseDialog(lessonRes(l), "folders") },
+      "-",
+      { icon: "route", label: "A pathway", sub: "Learn, check, fix the gaps, re-test: step by step", run: () => pathwayDialog(here, { store }) },
+    ]);
+    // Practise: every way to test yourself on this lesson, in one menu (the strip used to have a button for each).
+    // A section is reached through the lesson's own in-page jump (it opens folded sections and finds the quick check)
+    const goTo = (to) => { const a = document.createElement("a"); a.dataset.jump = to; a.hidden = true; main.append(a); a.click(); a.remove(); };
+    practiseMenu?.stop(); practiseMenu = LZ.ru.popMenu(main.querySelector("[data-strip-practise]"), "", () => {
+      // the exam-style questions sit in their own part (#co-exam), so they aren't counted in Check yourself
+      const nE = main.querySelectorAll("#co-exam .co-qn").length, nC = Math.max(0, nQ - nE);
+      return [
+        "In this lesson",
+        nC ? { icon: "target", label: "Check yourself", sub: `${nC} question${nC > 1 ? "s" : ""}, marked as you go`, run: () => goTo("co-check") } : null,
+        nE ? { icon: "edit", label: "Exam practice", sub: `${nE} question${nE > 1 ? "s" : ""}: write an answer, then mark it against the mark scheme`, run: () => { track("exam_practice_open", cfg.site); goTo("co-exam"); } } : null,
+        N?.cards.length ? { icon: "cards", label: "Flashcards", sub: `${N.cards.length} card${N.cards.length > 1 ? "s" : ""} from this lesson`, run: () => main.querySelector("[data-cards]")?.click() } : null,
+        "Beyond this lesson",
+        { icon: "clock", label: "Target test", sub: `5 minutes on ${g?.title || l.title}`, run: () => { location.hash = `#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: (g?.lessons || [l]).map((x) => x.id) })}`; } },
+        { icon: "trophy", label: `${U} ${u.n} quiz`, sub: S.quiz[u.id] ? `Best ${pc(S.quiz[u.id].best)}` : u.title, run: () => { location.hash = `#/quiz/${u.id}`; } },
+      ];
+    });
+    main.querySelector("[data-pathway]")?.addEventListener("click", () => pathwayDialog(flowCtx(l), { store }));
+    viewMenu?.stop(); viewMenu = LZ.ru.popMenu(main.querySelector("[data-strip-view]"), "", () => {
+      const compact = Boolean(main.querySelector(".co-lesson.gx-compact"));
+      // grouped by what the learner wants: to read it another way, to look something up, or to change the text
+      return [
+        "Read it another way",
+        main.querySelector(".co-viewbar") ? { icon: "grid", label: "Key points only", sub: "The first lines, lists and key ideas", pressed: compact, run: () => main.querySelector(`.co-viewbar [data-v="${compact ? "full" : "compact"}"]`)?.click() } : null,
+        globalThis.speechSynthesis && N ? { icon: "listen", label: "Listen", sub: "Read aloud, a section at a time", key: "l", run: () => reading?.listen(curReadSec()) } : null,
+        { icon: "expand", label: "Focus mode", sub: "Just the lesson", key: "f", pressed: focusOn(), run: () => setFocus(!focusOn()) },
+        N && (nQ || N.cards.length) && splitFits() ? { icon: "split", label: "Split screen", sub: "Notes beside questions", key: "s", pressed: splitOn(), run: () => setSplit(!splitOn()) } : null,
+        "Look something up",
+        N ? { icon: "notes", label: "Summary", sub: "The key ideas on one page", key: "r", run: () => revisionNotes() } : null,
+        { icon: "inbox", label: "Definitions and formulas", sub: "With the specification it covers", key: "p", run: () => lessonPanel() },
+        { icon: "link", label: "Related topics", sub: "What it builds on and connects to", run: () => relatedTopics() },
+        { icon: "search", label: "Search the course", key: "/", run: () => palette.open() },
+        "-",
+        { icon: "text", label: "Text and reading settings", sub: "Size, font, spacing, line focus", run: () => import("../core/access-panel.js").then((m) => m.openAccessPanel(main.querySelector("[data-strip-view]"))) },
+      ];
+    });
     retitle(lessonRes(l).rid, l.title);   // a lesson renamed in the course: what links to it says the new name
-    mountResourceActions(main.querySelector(".cx-lact"), () => lessonRes(l), { store, app: appHref, where: "beforeend", label: "This lesson: more actions" });
+    mountResourceActions(main.querySelector(".cx-lact"), () => lessonRes(l), { store, app: appHref, where: "beforeend", label: "This lesson: more actions", page: true, ops: { report: (r) => reportDialog(r, reportCtx(l)) } });
     paintDock("lesson", l, prev && byId[prev.id], next && byId[next.id]);
     freshTree(true);
     wireReading(id, nQ, N, prev && byId[prev.id], next && byId[next.id]);
     setTimeout(() => paintRings({ steps: stepsDone() }), 400);
-    if (N) wireMaps(main, N, mapOpts(l));
+    if (N) LZ.maps.wireMaps(main, N, mapOpts(l, N));
     main.querySelectorAll("[data-cards]").forEach((b) => b.addEventListener("click", async () => { if (await gate("flashcards", `${cfg.slug}:${l.id}`, { store })) flashcards(N.cards, l, N); }));
     main.querySelector("[data-save]")?.addEventListener("click", (e) => saveLesson(l, N, e.currentTarget));
     // less at once without losing anything (kit/ui/disclosure.js): sections fold (remembered for this lesson, never by
@@ -1901,14 +2303,34 @@ export function mountCourse(root, cfg) {
       const prose = main.querySelector(".co-prose");
       wireSteps(prose);
       sectionFold?.stop(); sectionFold = wireSections(prose, { scope: cfg.slug, key: `shut:${id}`, allBtn: main.querySelector("[data-secall]") });
+      // the reading as varied, figure-led sections (kit/course/layout.js): loaded when needed, laid out inside each
+      // section's fold body, and only while this lesson is still the one on screen
+      if (prose) import("./layout.js").then((m) => {
+        if (curLesson !== l || !prose.isConnected) return;
+        m.layoutLesson([...prose.querySelectorAll("section[id^='co-s']")], { hostOf: (s) => s.querySelector(":scope > .gx-secb") || s });
+        // files: the notes, the flashcards and the diagrams to keep, under the end of the lesson
+        const end = main.querySelector(".cx-endfolds");
+        if (end && N) end.after(Object.assign(m.filesPanel({ title: l.title, notes: prose, cards: N.cards || [], figures: m.figuresOf(prose) }), { id: "co-files" }));
+      }).catch(() => {});
       wireDensity(main.querySelector(".co-viewbar"), { target: main.querySelector(".co-lesson"), scope: cfg.slug, key: "compact", onChange: (v) => { const n = main.querySelector(".co-compactnote"); if (n) n.hidden = v !== "compact"; } });
     }
-    { const sw = main.querySelector("#co-next"); if (sw) wireActions(sw, res); ctxBar?.stop(); ctxBar = mountContextBar(root, res, { label: l.title, hideWhen: sw }); }
+    // (after the sections fold, so each heading's own tools sit beside its fold button rather than inside it)
+    // the learner's own layer: highlights and their notes, cards and questions from a passage, section bookmarks and
+    // menus, diagram notes, Listen (kit/course/reading-ui.js)
+    reading?.stop(); reading = N ? LZ.ru.mountReading({
+      main, S, save, lesson: l, N, store, toast, organise: organiseDialog, copyLink, jumpTo,
+      resource: (r) => makeResource(r.rid, r), href: (sec) => `${coursePath}#/lesson/${id}/${sec}`,
+      report: (section) => reportDialog({ ...lessonRes(l), title: `${l.title}: ${section}` }, { ...reportCtx(l), section }),
+      addCards: (cards) => addOwnCards(l, cards), noteOf: () => noteOf(lessonRes(l).rid), setNote: (t) => setNote(lessonRes(l), t),
+      notesHref: `${appHref}#/notes/from/${encodeURIComponent(lessonRes(l).rid)}?t=${encodeURIComponent(l.title)}`,
+      pref: (k) => pref(cfg.slug, k), setPref: (k, v) => setPref(cfg.slug, k, v),
+    }) : null;
+    { const sw = main.querySelector("#co-next"); if (sw) wireActions(sw, res); ctxBar?.stop(); ctxBar = mountContextBar(root, res, { label: l.title, hideWhen: sw, after: Infinity }); }
     main.querySelector("[data-revnotes]")?.addEventListener("click", () => revisionNotes());
     main.querySelector("[data-split]")?.addEventListener("click", () => setSplit(!splitOn()));
     if (splitOn() || pref(cfg.slug, "split")) setSplit(splitFits(), false);
     const tp = main.querySelector(".co-tutor");
-    if (tp) mountTutorPanel(tp, {
+    if (tp) LZ.tp.mountTutorPanel(tp, {
       ask: askTutor, lesson: { id, title: l.title }, note: cfg.tutor || TUTOR_NOTE,
       focus: sixProfiles(evidenceFromAttempts((S.attempts || []).filter((a) => a.lesson === id), { levels: cfg.levels || null, exploration: EXPLORE })).all.weakest || "apply",
       candidates: () => connectCandidates(l), unavailable: (what) => signinLine(what, ""),
@@ -1923,7 +2345,7 @@ export function mountCourse(root, cfg) {
         q?.closest(".co-qn")?.scrollIntoView({ behavior: "smooth", block: "center" }); q?.querySelector("input, button")?.focus({ preventScroll: true });
         return;
       }
-      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site);
+      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); flowSignal({ k: "learn", coursePath, lesson: id });
       // put into the plan from its ••• menu: the plan block is ticked off too
       for (const b of scheduledFor(lessonRes(l).rid)) store().then(async (st) => { const blk = (await st.listBlocks(b.day, b.day)).find((x) => x.id === b.id); if (blk && !blk.done) { await st.saveBlock({ ...blk, done: true }); toast("Ticked off in your plan too.", { key: "plan-tick", icon: "check" }); } if (!blk) unschedule(b.id); }).catch(() => {});
       ledger({ event: "lesson_completed", concept: `${cfg.slug}:${id}`, source: "course", detail: { seconds: Math.round((lt.current()?.ms || 0) / 1000) + (S.time?.[id]?.s || 0) } }); e.currentTarget.disabled = true; e.currentTarget.querySelector("span").textContent = "Completed ✓";
@@ -1959,12 +2381,20 @@ export function mountCourse(root, cfg) {
       <div class="cx-donestats">
         ${nQ ? (right ? `<div><b>${right}/${nQ}</b><small>questions right</small></div>` : `<div><b>${nQ}</b><small>questions to come back to</small></div>`) : ""}
         <div><b>${mins} min</b><small>on this lesson</small></div>
-        <div><b>${ic("flame")} ${st.n}</b><small>day streak</small></div>
+        <div><b>${st.n}/${st.of}</b><small>days, last fortnight</small></div>
         <div><b>${Math.min(tx, S.goal)}/${S.goal}</b><small>daily XP goal</small></div>
       </div>
       <div class="cx-donelv"><span>Level ${L.n}${ups ? " · level up!" : ""}</span><div class="co-bar"><i style="width:${from * 100}%"></i></div><small>${(L.to - xp).toLocaleString()} XP to level ${L.n + 1}</small></div>
       ${topicStrip(l, { fresh: true })}
       <p class="cx-doneunit">${dot(statusOf(l.id))} ${STATUS[statusOf(l.id)].label} · ${U} ${l.unit.n}: ${r.done} of ${r.total} lessons done${comboBest >= 3 ? ` · best run ${comboBest} in a row` : ""}</p>
+      ${(() => {
+        // one useful next step, not twenty: what this lesson most needs now (kit/learning/workflow.js suggest)
+        const openM = mistakes().filter((m) => !m.resolved && m.lesson?.rid === lessonRes(l).rid).length;
+        const k = suggest({ read: true, done: true, checked: Boolean(nQ) && right >= Math.ceil(nQ / 2), mistakes: openM });
+        if (k === "learn") return "";
+        const ctx = flowCtx(l), live = activeFlow();
+        return `<div class="cx-donestep"><span>${ic(STEPS[k].icon)}</span><p><b>Next: ${esc(STEPS[k].verb)}</b><small>${esc(STEPS[k].line)}</small></p><a class="btn btn-ghost lg btn-sm" href="${esc(hrefOf(k, ctx))}" data-close><span>Go</span></a>${live ? "" : `<button type="button" class="gx-link" data-donepath>Or make it a pathway</button>`}</div>`;
+      })()}
       ${nQ && right < nQ ? `<p class="cx-donetip">${ic("target")} ${nQ - right} question${nQ - right === 1 ? "" : "s"} still to get right. They'll come back in Revise, or <a href="#co-check" data-close data-jump="co-check">try them now</a>.</p>` : ""}
       <div class="co-row cx-donego">${next ? "" : `<a class="btn btn-light lg" href="#/learn" data-close><span>Back to the syllabus</span></a>`}
         ${cardsLeft ? `<button type="button" class="btn btn-ghost lg" data-recall><span>${ic("cards")} Recall the ${N.cards.length} flashcards</span></button>` : ""}
@@ -1989,7 +2419,7 @@ export function mountCourse(root, cfg) {
       d.addEventListener("click", (e) => { if (e.target.closest("[data-stopnext]")) stop(); });
       d.addEventListener("keydown", (e) => { if (e.key !== "Enter") stop(); }, { once: true });
     }
-    d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) close(); if (e.target.closest("[data-recall]")) { close(); flashcards(N.cards, l, N); } });
+    d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) close(); if (e.target.closest("[data-recall]")) { close(); flashcards(N.cards, l, N); } if (e.target.closest("[data-donepath]")) { close(); pathwayDialog(flowCtx(l), { store }); } });
     addEventListener("keydown", key, true);
     document.body.append(d); confetti();
     d.querySelector(".cx-donenext, .cx-donego a, .cx-donego button").focus();
@@ -1999,6 +2429,41 @@ export function mountCourse(root, cfg) {
   // One request to the course-tutor function (kit/data/functions.js turns every failure into a clear message)
   // teaching experiments (kit/intel/experiments.js): the first use of each tutor mode on a lesson, per page view
   const tutorLogged = new Set();
+  // Exam practice: counted (anonymously, kit/core/analytics.js EXAM_EVENTS) when a mark scheme is shown and a mark
+  // recorded, to see whether it's used. With EXAM_AI on, a written answer can also be marked by Gradify AI (the
+  // tutor's "mark" mode, supabase/functions/_shared/tutor.js): the marking points are its rubric, so each point it
+  // rates "met" is ticked, the rest are left for the learner to check, and the mark is still theirs to record.
+  function wireExam(sec, l) {
+    sec.addEventListener("click", (e) => {
+      if (e.target.closest(".aq-submit")) track("exam_scheme", cfg.site);
+      else if (e.target.closest(".aq-self")) track("exam_marked", cfg.site);
+    });
+    if (!EXAM_AI) return;
+    sec.querySelectorAll(".aq-type-exam").forEach((box) => {
+      const it = pageQs.get(box.dataset.key), Q = it?.Q;
+      if (!Q || Q.points.length > 12) return;
+      box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-exam-ai><span>${ic("ai")} Mark it with Gradify AI</span></button><div class="aq-ai-out" aria-live="polite"></div></div>`);
+      const btn = box.querySelector("[data-exam-ai]"), out = box.querySelector(".aq-ai-out"), text = box.querySelector(".aq-text");
+      btn.addEventListener("click", async () => {
+        const answer = text.value.trim();
+        // the tutor needs a written answer of a few sentences (an answer on paper is self-marked)
+        if (answer.length < 40) { out.innerHTML = `<p class="co-empty">Write a fuller answer here first (a few sentences), or tick the points yourself.</p>`; return; }
+        btn.disabled = true; out.innerHTML = `<p class="co-empty">Gradify AI is marking your answer…</p>`; track("exam_ai", cfg.site);
+        try {
+          const brief = `A ${Q.marks}-mark exam-style question: one mark for each marking point made, up to ${Q.marks}${Q.links.length ? "; full marks need the linking point" : ""}. Each rubric criterion is one marking point.`;
+          const { feedback } = await askTutor({ mode: "mark", task: { title: l.title, brief, prompt: Q.q, rubric: Q.points, model: Q.model }, answer });
+          // a criterion's rating ticks its point: by position, as the tutor is asked to keep the rubric's order
+          Q.points.forEach((p, i) => {
+            const c = feedback.criteria?.[i], x = box.querySelector(`[data-pt="${i}"]`);
+            if (c && x) { x.checked = c.rating === "met"; x.dispatchEvent(new Event("change")); }
+          });
+          box.dataset.ai = "1";
+          out.innerHTML = feedbackHtml(feedback);
+        } catch (err) { out.innerHTML = err.signin ? signinLine("Marking with AI", "tick the points yourself") : `<p class="co-empty">${esc(err.message)}</p>`; }
+        btn.disabled = false;
+      });
+    });
+  }
   async function askTutor(body) {
     const lid = body.lesson?.id, k = `${body.mode}:${lid}`;
     if (lid && body.mode && !tutorLogged.has(k)) { tutorLogged.add(k); ledger(tutorEvent({ site: cfg.site, subject: cfg.slug, lesson: lid, mode: body.mode })); }
@@ -2062,14 +2527,14 @@ export function mountCourse(root, cfg) {
       try {
         const { feedback } = await askTutor({ mode: "mark", task: { title: t.title, brief: t.brief, prompt: t.prompt, rubric: t.rubric, model: t.model }, answer: ta.value });
         out.innerHTML = feedbackHtml(feedback) + modelBlock(t);
-        recordTask(t, scoreFeedback(feedback), "ai-assisted", { text: ta.value, ratings: feedback.criteria.map((c) => c.rating) });
+        recordTask(t, (await import("../assess/tutor.js")).scoreFeedback(feedback), "ai-assisted", { text: ta.value, ratings: feedback.criteria.map((c) => c.rating) });
       } catch (err) { out.innerHTML = err.signin ? signinLine("AI feedback") : `<p class="co-empty">${esc(err.message)}</p>`; }
       btn.disabled = false;
     });
   }
   // a practice interview: the tutor plays the client or patient (t.who), then gives feedback on the whole interview
   function viewInterview(t, head, rubric) {
-    const turns = [], conv = newConversation(), kase = { client: t.client, persona: t.persona, facts: t.facts }, who = t.who || "client", Who = who[0].toUpperCase() + who.slice(1);
+    const turns = [], conv = LZ.tp.newConversation(), kase = { client: t.client, persona: t.persona, facts: t.facts }, who = t.who || "client", Who = who[0].toUpperCase() + who.slice(1);
     main.innerHTML = `${head}<section class="co-panel co-client"><h3>Your ${who}</h3><p>${esc(t.client)}</p></section>
       <div class="co-chat" aria-live="polite"><p class="co-empty">The ${who} is waiting. Introduce yourself to begin.</p></div>
       <form class="co-chatform"><label class="sr-only" for="co-say">What you say to the ${who}</label><textarea id="co-say" rows="2" maxlength="1500" placeholder="What do you say?"></textarea><button type="submit" class="btn btn-light lg btn-sm"><span>Say</span></button></form>
@@ -2091,7 +2556,7 @@ export function mountCourse(root, cfg) {
       try {
         const { feedback } = await askTutor({ mode: "debrief", case: kase, rubric: t.rubric, turns });
         out.innerHTML = feedbackHtml(feedback) + modelBlock(t);
-        recordTask(t, scoreFeedback(feedback), "ai-assisted", { turns: turns.length });
+        recordTask(t, (await import("../assess/tutor.js")).scoreFeedback(feedback), "ai-assisted", { turns: turns.length });
       } catch (err) { out.innerHTML = err.signin ? signinLine("Interview feedback") : `<p class="co-empty">${esc(err.message)}</p>`; }
       btn.disabled = false;
     });
@@ -2103,6 +2568,18 @@ export function mountCourse(root, cfg) {
     const A = cfg.anatomy3d, name = system ? (A.names?.[system] || `the ${system} system`) : (A.all || "every body system");
     return `<section class="co-3d"><h3>${ic("cube")} Practise in 3D</h3><p>Open ${esc(A.model || "the 3D body")} showing ${esc(name)} and ${esc(A.test || "test yourself on the real anatomy")}.</p>
       <div class="co-3d-actions"><a class="btn btn-light lg btn-sm" href="${href("find")}"><span>Find the structure</span></a><a class="btn btn-ghost lg btn-sm" href="${href("name")}"><span>Name the structure</span></a></div></section>`;
+  }
+  // cards the learner makes from a lesson (a highlight, a section) go into one set of their own for it, made the
+  // first time and found again by its file name; returns how many were added
+  async function addOwnCards(l, cards) {
+    if (!cards.length) return 0;
+    const s = await store(), key = `own:${cfg.slug}/${l.id}`;
+    let doc = S.ownSet?.[l.id] && (await s.listDocuments()).find((d) => d.id === S.ownSet[l.id]);
+    doc ||= (await s.listDocuments()).find((d) => d.file_name === key);
+    doc ||= await s.addDocument({ title: `${l.title}: your cards`, site: cfg.site, text: "", file_name: key, pages: null });
+    S.ownSet = { ...(S.ownSet || {}), [l.id]: doc.id }; save();
+    await s.addCards(cards.map((c) => ({ document_id: doc.id, topic: c.topic || l.title, front: c.front, back: c.back, kind: c.kind || "definition", source_quote: c.source_quote || null, grounded: "yes", edited: true })));
+    return cards.length;
   }
   async function saveLesson(l, N, btn) {
     btn.disabled = true;
@@ -2119,12 +2596,12 @@ export function mountCourse(root, cfg) {
   // flashcards: flip through a lesson's cards
   function flashcards(cards, l, N) {
     let i = 0, flipped = false;
-    const diagrams = N ? diagramsFor(N, { max: 12 }) : [];
+    const diagrams = N ? LZ.gd.diagramsFor(N, { max: 12 }) : [];
     const d = document.createElement("div"); d.className = "co-modal";
     const paint = () => {
       d.innerHTML = `<div class="co-dialog co-fc" role="dialog" aria-modal="true" aria-label="Flashcards">
         <div class="co-fc-top"><span class="co-kicker">${esc(l.title)}</span><span>${i + 1} / ${cards.length}</span><button class="co-x" data-close aria-label="Close">×</button></div>
-        <button class="co-card3d ${flipped ? "flip" : ""}" aria-live="polite"><span class="f"><span class="co-fcicon" data-g3d="${esc(`${cards[i][0]} ${l.title}`)}" data-g3d-size="52"></span><div>${inline(cards[i][0])}</div><small>Tap to reveal</small></span><span class="b"><div>${inline(cards[i][1])}</div>${glassDiagram(diagramForCard(diagrams, cards[i][0], cards[i][1]), { size: "sm", caption: false })}</span></button>
+        <button class="co-card3d ${flipped ? "flip" : ""}" aria-live="polite"><span class="f"><span class="co-fcicon" data-g3d="${esc(`${cards[i][0]} ${l.title}`)}" data-g3d-size="52"></span><div>${inline(cards[i][0])}</div><small>Tap to reveal</small></span><span class="b"><div>${inline(cards[i][1])}</div>${LZ.gd.glassDiagram(LZ.gd.diagramForCard(diagrams, cards[i][0], cards[i][1]), { size: "sm", caption: false })}</span></button>
         <div class="co-row"><button class="btn btn-ghost lg btn-sm" data-prev ${i ? "" : "disabled"}><span>← Back</span></button><button class="btn btn-light lg btn-sm" data-next><span>${i < cards.length - 1 ? "Next →" : "Done"}</span></button></div></div>`;
       glassIcons(d, cfg.site).catch(() => {});
       d.querySelector(".co-card3d").onclick = () => { flipped = !flipped; d.querySelector(".co-card3d").classList.toggle("flip", flipped); };
@@ -2148,7 +2625,7 @@ export function mountCourse(root, cfg) {
     const pool = u.lessons.flatMap((l) => (N[l.id]?.items || []).filter((it) => QTYPES[it.Q.type]?.auto));
     const qs = shuffle(pool).slice(0, Math.min(10, pool.length));
     if (!qs.length) { main.innerHTML = `<div class="co-panel"><h2>${U} ${u.n} quiz</h2><p>This quiz opens when the ${u1}'s notes are in.</p><a class="co-link" href="#/learn/${u.id}">← Back to the unit</a></div>`; return; }
-    let k = 0, score = 0;
+    let k = 0, score = 0; const missed = [];
     const step = () => {
       if (k >= qs.length) return finish();
       const it = qs[k];
@@ -2159,7 +2636,7 @@ export function mountCourse(root, cfg) {
       wireQuestions(main, (key) => pageQs.get(key)?.Q, (Q, res, first, box, meta) => {
         if (box.classList.contains("done")) return;
         box.classList.add("done");
-        score += res.score; record(it, "quiz", u.id, res, meta);
+        score += res.score; record(it, "quiz", u.id, res, meta); if (res.score < 0.7) missed.push(it);
         assessState(`${U} ${u.n} quiz`, "quiz", { state: "in-progress", answered: k + 1, total: qs.length });
         box.querySelectorAll("button:not(.co-nextq), input, select, textarea").forEach((x) => { x.disabled = true; });
         main.querySelector(".co-nextq").hidden = false; main.querySelector(".co-nextq").focus();
@@ -2169,11 +2646,14 @@ export function mountCourse(root, cfg) {
     const finish = async () => {
       const p = score / qs.length, pass = p >= 0.75, prev = S.quiz[u.id];
       assessState(`${U} ${u.n} quiz`, "quiz", { state: "completed", answered: qs.length, total: qs.length, score: Math.round(p * 100), pass });
-      S.quiz[u.id] = { best: Math.max(p, prev?.best || 0), pass: pass || prev?.pass || false, t: Date.now() }; save();
+      const pbLine = prev?.best ? newBest([{ kind: "quiz", value: prev.best, t: 0 }], { kind: "quiz", value: p, t: 1 }) : null;
+      S.quiz[u.id] = { best: Math.max(p, prev?.best || 0), pass: pass || prev?.pass || false, t: p > (prev?.best || 0) ? Date.now() : prev?.t || Date.now() }; save();
+      if (pbLine) { toast(`${ic("star")} ${esc(pbLine.line.replace("New personal best: ", `New personal best on ${U} ${u.n}: `))}`); feel("achievement"); }
       globalThis.gradifyConsent?.event("quiz_complete", { passed: pass });   // Google Analytics, with consent: pass or not, never the score
       main.innerHTML = `<div class="co-panel co-result"><div class="co-burst">${ic(pass ? "trophy" : "target")}</div><h2>${Math.round(score * 10) / 10} / ${qs.length}</h2><p>${pass ? `Passed ${U} ${u.n}: ${esc(u.title)}.` : `You need 75% to pass. Look back over the lessons you missed, then try again.`}</p>
-        <div class="co-row"><a class="btn btn-ghost lg btn-sm" href="#/learn/${u.id}"><span>Back to the ${u1}</span></a><button class="btn btn-light lg btn-sm" data-again><span>Try again</span></button></div></div>`;
+        <div class="co-row"><a class="btn btn-ghost lg btn-sm" href="#/learn/${u.id}"><span>Back to the ${u1}</span></a><button class="btn btn-light lg btn-sm" data-again><span>Try again</span></button></div></div>${missHtml(missed, N)}`;
       main.querySelector("[data-again]").addEventListener("click", () => viewQuiz(uid));
+      wireMiss(main, missed, N);
       if (pass && !prev?.pass) { confetti(); await award(XP.quiz + (p === 1 ? XP.perfect : 0), "quiz", u.id, `${cfg.name}: ${U} ${u.n} quiz ${Math.round(p * 100)}%`); }
       else if (p === 1 && prev?.best < 1) await award(XP.perfect, "quiz", u.id, `${cfg.name}: ${U} ${u.n} quiz 100%`);
     };
@@ -2185,7 +2665,7 @@ export function mountCourse(root, cfg) {
   async function reviewPool() {
     const touched = units.filter((u) => u.lessons.some((l) => S.done[l.id]));
     const all = Object.assign({}, ...(await Promise.all(touched.map(unitNotes))));
-    cardPool = Object.keys(S.done).flatMap((id) => (all[id]?.cards || []).map(([f, b], i) => ({ id: `${id}#c${i}`, lesson: id, front: f, back: b })));
+    cardPool = [...Object.keys(S.done).flatMap((id) => (all[id]?.cards || []).map(([f, b], i) => ({ id: `${id}#c${i}`, lesson: id, front: f, back: b }))), ...missCards(S.miss).filter((c) => byId[c.lesson])];
     return cardPool;
   }
   const dueCards = () => (cardPool || []).filter((c) => { const st = S.cards[c.id]; return !st || isDue(st); });
@@ -2199,13 +2679,14 @@ export function mountCourse(root, cfg) {
     const notes = Object.assign({}, ...(await Promise.all(units.filter((u) => need.has(u.id)).map(unitNotes))));
     const items = due.map((q) => ({ q, it: notes[q.lesson]?.items?.find((i) => i.key === q.id) })).filter((x) => x.it);
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revisit</span><h2>${items.length} ${items.length === 1 ? "question" : "questions"} to bring back</h2><p>Answer without looking at the notes first. Recalling something just as it starts to fade is what makes it last. These answers count as retention evidence in My progress.</p></div>
-      <div class="co-plist">${items.map(({ q, it }) => `<div class="co-prob"><div class="co-pmeta"><a href="#/lesson/${it.l.id}">${U} ${it.l.unit.n} · ${esc(it.l.title)}</a><span>${q.reason === "wrong" ? "Wrong last time" : `Last right ${Math.round((Date.now() - q.lastAt) / DAY)}d ago`}</span></div>${qHtml(it)}</div>`).join("")}</div>`;
+      <div class="co-plist">${items.map(({ q, it }) => `<div class="co-prob"><div class="co-pmeta"><a href="#/lesson/${it.l.id}">${U} ${it.l.unit.n} · ${esc(it.l.title)}</a><span>${returnLabel(q, it)}</span></div>${qHtml(it)}</div>`).join("")}</div>`;
     wirePractice(main.querySelector(".co-plist"), "review", "retrieval");
   }
   // Target my weaknesses (kit/learning/targets.js): questions from the lessons where the learner's own answers show
   // them weakest, foundations first where the course has a concept graph. Answers count as ordinary practice.
   const weakTargets = () => weaknessTargets(S.attempts || [], { exploration: EXPLORE, levels: cfg.levels || null, graph, limit: 5 });
   async function viewWeak() {
+    flowSignal({ k: "gaps", coursePath });
     const targets = weakTargets();
     if (!targets.length) { main.innerHTML = `<div class="co-panel"><span class="co-kicker">Target my weaknesses</span><h2>No weak spots measured yet</h2><p>Gradify only calls something weak when your own answers show it: a lesson where you've got most questions wrong, one whose recent answers are worse than before, or a lab challenge you've tried and not met. Answer a few more check questions and come back.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Continue learning</span></a></div>`; return; }
     main.innerHTML = `<div class="co-panel"><p>Building your practice set…</p></div>`;
@@ -2272,7 +2753,7 @@ export function mountCourse(root, cfg) {
       shown = false; attempt = ""; grade = null; sure = null; t0 = Date.now(); step();
     };
     const step = () => {
-      if (k >= due.length) { ctl.abort(); main.innerHTML = `<div class="co-panel co-result"><div class="co-burst">${ic("cards")}</div><h2>${done} cards reviewed</h2><p>+${done * XP.review} XP. Come back tomorrow for the next batch.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Back to the path</span></a> ${revisitLink()}</div>`; save(); return; }
+      if (k >= due.length) { ctl.abort(); if (done) flowSignal({ k: "revise", coursePath }); main.innerHTML = `<div class="co-panel co-result"><div class="co-burst">${ic("cards")}</div><h2>${done} cards reviewed</h2><p>+${done * XP.review} XP. Come back tomorrow for the next batch.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Back to the path</span></a> ${revisitLink()}</div>`; save(); return; }
       const c = due[k], st = S.cards[c.id] || {}, pv = preview(st, { now: at }), l = byId[c.lesson];
       main.innerHTML = `<section class="co-revsess study-session"><div class="co-crumbs"><span>Review · ${k + 1} of ${due.length}</span><a href="#/lesson/${c.lesson}">${esc(l.title)}</a></div><div class="co-qbar"><i style="width:${(k / due.length) * 100}%"></i></div>
         <article class="flash-card ${shown ? "shown" : ""}" aria-live="polite">
@@ -2281,7 +2762,7 @@ export function mountCourse(root, cfg) {
           <p class="fc-front">${inline(c.front)}</p>
           ${shown ? "" : `<label class="fc-type"><span class="sr-only">Type your answer (optional)</span><input id="co-typed" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type your answer, or just think it" value="${esc(attempt)}"></label>`}
           ${shown && grade ? `<div class="fc-typed v-${grade.verdict}" role="status"><b>${VERDICT_TEXT[grade.verdict]}</b><span>You typed “${esc(attempt)}”</span></div>` : ""}
-          ${shown ? `<p class="fc-back">${inline(c.back)}</p>` : ""}
+          ${shown ? `<p class="fc-back">${inline(c.back)}</p>${c.trap ? `<p class="fc-trap"><b>Trap:</b> ${inline(c.trap)}</p>` : ""}${c.mine ? `<a class="fc-src" href="#/lesson/${c.lesson}">From your quiz · ${esc(l.title)}</a>` : ""}` : ""}
         </article>
         ${shown ? `<div class="rate4" role="group" tabindex="-1" aria-label="How well did you know it?">${RATE.map((r, i) => `<button type="button" class="r-${r}${grade?.suggest === r ? " suggested" : ""}" data-r="${r}"${grade?.suggest === r ? ' aria-describedby="co-suggest"' : ""}><b>${r[0].toUpperCase() + r.slice(1)}</b><span>${fmtInterval(pv[r])}</span><kbd>${i + 1}</kbd></button>`).join("")}${grade ? `<p class="suggest-note" id="co-suggest">Suggested from what you typed</p>` : ""}</div>`
           : `<div class="sure" role="group" aria-label="How sure are you? Choosing one shows the answer.">
@@ -2328,18 +2809,31 @@ export function mountCourse(root, cfg) {
           <span class="cx-pglass" aria-hidden="true"><i></i><i></i><i></i><i></i>${due ? `<em>${due} due</em>` : `<em class="ok">${ic("check")} Caught up</em>`}</span>
           <span class="cx-plabel"><b>${esc(u.title)}</b><small>${cs.length} card${cs.length === 1 ? "" : "s"}</small></span></a>`; }).join("")}</div></section>`;
   }
+  // how a returning question is labelled: a part-marked written answer says what it got, not "wrong"
+  const returnLabel = (q, it) => {
+    if (q.reason !== "wrong") return `Last right ${Math.round((Date.now() - q.lastAt) / DAY)}d ago`;
+    const Q = it?.Q, marks = Q?.type === "exam" ? Q.marks : 0;
+    if (marks && q.lastScore > 0) {
+      const got = Math.round(q.lastScore * marks), last = [...(S.attempts || [])].reverse().find((a) => a.question?.id === q.id);
+      const missedLink = Q.links?.length && !(last?.response?.points || []).some((i) => Q.links.includes(i));
+      return got === marks - 1 && missedLink ? `Nearly: ${got} of ${marks} marks, missed the linking point` : `${got} of ${marks} marks last time`;
+    }
+    return marks ? `0 of ${marks} marks last time` : "Not right last time";
+  };
   async function viewRevise() {
     await reviewPool(); paintHud();
     const due = dueCards().length, total = cardPool.length, rq = revisionQueue(S.attempts || [], { limit: 200 }).length, w = weakTargets(), studied = Object.keys(S.done).length;
     const ready = units.filter((u) => unitDone(u) === u.lessons.length && !S.quiz[u.id]?.pass), written = units.filter(isWritten);
     const T = S.ttPrefs || { minutes: 10, focus: "mixed", scope: w.length ? "weak" : studied ? "studied" : "units", units: [] };
-    const card = (icon, kick, h, d, href, cta, n, off) => `<${off ? "div" : `a href="${href}"`} class="cx-rcard ${off ? "off" : ""}${icon === "cards" && n ? " cx-deck" : ""}" style="--n:${Math.min(3, Math.max(0, (n || 0) - 1))}"><span class="cx-rci">${ic(icon)}${n ? `<i>${n}</i>` : ""}</span><span class="co-kicker">${kick}</span><b>${h}</b><p>${d}</p><span class="cx-rgo">${cta} ${off ? "" : ic("right")}</span></${off ? "div" : "a"}>`;
+    const card = (icon, kick, h, d, href, cta, n, off) => `<${off ? "div" : `a href="${href}"`} class="cx-rcard ${off ? "off" : ""}${icon === "cards" && n ? " cx-deck" : ""}" style="--n:${Math.min(3, Math.max(0, (n || 0) - 1))}"><span class="cx-rci">${ic(icon)}${n ? `<i>${n}</i>` : ""}</span><span class="co-kicker">${kick}</span><b>${h}</b><p>${d}</p><span class="cx-rgo">${cta} ${ic("right")}</span></${off ? "div" : "a"}>`;
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revise</span><h2>Revise what matters most</h2><p>Learn → recall → apply → review → improve. Everything here comes from your own answers: what's due, what you got wrong, and what's slipping.</p></div>
       ${pocketsHtml()}
       <div class="cx-rgrid">
         ${card("cards", "Spaced review", due ? `${due} flashcard${due === 1 ? "" : "s"} due` : total ? "All caught up" : "No cards yet", total ? `${Object.keys(S.cards).length} of ${total} cards seen. Each comes back just before you'd forget it.` : "Complete lessons and their flashcards join your review queue.", "#/review", due ? "Review now" : "Open", due, !due && !total)}
-        ${card("clock", "Retrieval", rq ? `${rq} question${rq === 1 ? "" : "s"} to bring back` : "Nothing due", "Wrong answers return in hours; right ones at 1, 3, 7, 21 and 60 days.", "#/review/questions", "Revisit", rq, !rq)}
+        ${card("clock", "Retrieval", rq ? `${rq} question${rq === 1 ? "" : "s"} to bring back` : "Nothing due", "Wrong answers, and written answers short of full marks, return in hours; right ones at 1, 3, 7, 21 and 60 days.", "#/review/questions", "Revisit", rq, !rq)}
         ${card("target", "Weak spots", w.length ? `${w.length} weak lesson${w.length === 1 ? "" : "s"}` : "None measured", w.length ? esc(w.slice(0, 2).map((x) => byId[x.lesson]?.title).filter(Boolean).join(", ")) : "Only your own answers can mark something as weak. Nothing does yet.", "#/review/weak", "Practise", w.length, !w.length)}
+        ${(() => { const n = drillKeys(S.miss, null, { limit: 999 }).length, pat = reasonPattern(S.miss), pn = pat ? drillKeys(S.miss, pat.id).length : 0;
+          return n ? card("target", "Mistakes", pn ? `${esc(pat.label)}: ${pn} to drill` : `${n} still catching you`, pn ? esc(pat.line.replace(/^[^.]*\.\s*/, "")) : "Questions you missed that you haven't got right since. Five at a time; get one right and it's cleared.", `#/review/drill${pn ? `-${pat.id}` : ""}`, "Drill this mistake", Math.min(pn || n, 5)) : ""; })()}
         ${card("trophy", `${U} quizzes`, ready.length ? `${ready.length} quiz${ready.length === 1 ? "" : "zes"} ready` : "Quizzes", ready.length ? esc(ready.slice(0, 2).map((u) => `${U} ${u.n}: ${u.title}`).join(" · ")) : `Ten questions at the end of each ${u1}. Pass with 75% for +${XP.quiz} XP.`, ready.length ? `#/quiz/${ready[0].id}` : "#/learn", ready.length ? "Take it" : "See the syllabus", ready.length)}
       </div>
       <section class="cx-tt" id="tt">
@@ -2398,7 +2892,7 @@ export function mountCourse(root, cfg) {
     const items = buildTargetTest(pool, { minutes: c.minutes, focus: c.focus, weak: c.scope === "weak" ? ids : sw.weak.map((x) => x.id), attempts: S.attempts || [] });
     if (!items.length) return empty("No questions here yet", "These lessons don't have check questions yet. Try a different scope.");
     const t0 = Date.now(), limit = c.minutes * 60e3, rows = [];
-    let k = 0, right = 0, run = 0, best = 0, timer = null, over = false;
+    let k = 0, right = 0, run = 0, best = 0, timer = null, over = false; const missedT = [];
     const clock = () => { const left = Math.max(0, limit - (Date.now() - t0)), el = main.querySelector(".cx-timer"); if (el) { el.textContent = `${Math.floor(left / 6e4)}:${String(Math.floor((left % 6e4) / 1e3)).padStart(2, "0")}`; el.classList.toggle("low", left < 60e3); } if (!left && !over) { over = true; el?.classList.add("over"); const n = main.querySelector(".co-nextq"); if (n) n.querySelector("span").textContent = "Time's up · see your results"; toast(`${ic("clock")} Time's up. Finish this question, then see your results.`); } };
     timer = setInterval(clock, 1000); routeStop = () => clearInterval(timer);
     const step = () => {
@@ -2412,7 +2906,7 @@ export function mountCourse(root, cfg) {
       wireQuestions(main, (key) => pageQs.get(key)?.Q, (Q, res, first, box, meta) => {
         if (box.classList.contains("done")) return;
         box.classList.add("done");
-        record(it, "quiz", "target", res, meta); rows.push({ lesson: it.l.id, key: it.key, score: res.score });
+        record(it, "quiz", "target", res, meta); rows.push({ lesson: it.l.id, key: it.key, score: res.score }); if (res.score < 0.7) missedT.push(it);
         assessState(`Target test · ${scopeLabel}`, "target", { state: "in-progress", answered: rows.length, total: items.length });
         if (res.score >= 0.7) { right++; run++; best = Math.max(best, run); if ([3, 5, 8].includes(run)) comboPop(run); } else run = 0;
         box.querySelectorAll("button:not(.co-nextq), input, select, textarea").forEach((x) => { x.disabled = true; });
@@ -2425,6 +2919,8 @@ export function mountCourse(root, cfg) {
       clearInterval(timer); routeStop = null;
       const n = rows.length, p = n ? rows.reduce((a, r) => a + r.score, 0) / n : 0, ms = Date.now() - t0, by = targetResults(rows);
       if (n) assessState(`Target test · ${scopeLabel}`, "target", { state: "completed", answered: n, total: items.length, score: Math.round(p * 100), pass: p >= 0.7 });
+      // credit only the lessons that were actually answered, not every lesson the test was asked to cover
+      if (n) flowSignal({ k: "retest", coursePath, lessons: [...new Set(rows.map((r) => r.lesson))], score: p });
       // XP for each question solved for the first time (as in the problem bank), paid once at the end
       let gain = 0; for (const r of rows) if (r.score >= 0.7 && !S.solved[r.key]) { S.solved[r.key] = Date.now(); gain += XP.problem; }
       if (gain) save();
@@ -2434,7 +2930,8 @@ export function mountCourse(root, cfg) {
         <div class="cx-ttsum"><span class="co-kicker">Target test · ${FOCUS[c.focus].label}</span><h2>${p >= 0.85 ? "Excellent." : p >= 0.7 ? "Solid work." : p >= 0.4 ? "Good practice: now you know where to look." : "That's what practice is for."}</h2>
           <p>${Math.floor(ms / 6e4)} min ${Math.round((ms % 6e4) / 1e3)} s${best >= 3 ? ` · best run ${best} in a row` : ""}${gain ? ` · +${gain} XP for newly solved questions` : ""}. These answers count as assessment evidence in your mastery.</p>
           <div class="co-row">${weakNow.length ? `<a class="btn btn-light lg btn-sm" href="#/target/${encodeTest({ minutes: Math.min(c.minutes, 10), focus: c.focus, scope: "lessons", lessons: weakNow })}"><span>${ic("target")} Practise the ones you missed</span></a>` : ""}<a class="btn btn-ghost lg btn-sm" href="#/revise"><span>New target test</span></a><a class="btn btn-ghost lg btn-sm" href="#/home"><span>Home</span></a></div></div></div>
-        <section class="co-panel"><h3>By topic</h3><ul class="cx-bytopic">${by.map((g) => `<li><a href="#/lesson/${g.lesson}">${dot(statusOf(g.lesson))}${esc(byId[g.lesson].title)}</a><span class="cx-mbar"><i style="width:${Math.round(g.mean * 100)}%" class="${g.mean >= 0.85 ? "hi" : g.mean < 0.6 ? "lo" : ""}"></i></span><small>${g.right}/${g.n} · now ${STATUS[statusOf(g.lesson)].label.toLowerCase()}</small>${g.mean < 0.7 ? `<a class="cx-studynext" href="#/lesson/${g.lesson}">Study next →</a>` : "<span></span>"}</li>`).join("")}</ul></section>`;
+        ${missHtml(missedT, notes)}<section class="co-panel"><h3>By topic</h3><ul class="cx-bytopic">${by.map((g) => `<li><a href="#/lesson/${g.lesson}">${dot(statusOf(g.lesson))}${esc(byId[g.lesson].title)}</a><span class="cx-mbar"><i style="width:${Math.round(g.mean * 100)}%" class="${g.mean >= 0.85 ? "hi" : g.mean < 0.6 ? "lo" : ""}"></i></span><small>${g.right}/${g.n} · now ${STATUS[statusOf(g.lesson)].label.toLowerCase()}</small>${g.mean < 0.7 ? `<a class="cx-studynext" href="#/lesson/${g.lesson}">Study next →</a>` : "<span></span>"}</li>`).join("")}</ul></section>`;
+      wireMiss(main, missedT, notes);
       if (p >= 0.7) confetti();
       if (gain) await award(gain, "problem", `target:${t0}`, `${cfg.name}: target test ${pc(p)}`);
     };
@@ -2443,17 +2940,56 @@ export function mountCourse(root, cfg) {
 
   // ---------- paths and tracks ----------
   // the lessons a path covers in a school: the modules it selects, or the whole school
-  const pathLessons = (p, u) => { const pick = p?.select?.[u.n]; return pick ? u.lessons.filter((l) => pick.includes(l.module)) : u.lessons; };
+  const pathLessons = (p, u) => { if (p?.lessons) return u.lessons.filter((l) => p.lessons.includes(l.id)); const pick = p?.select?.[u.n]; return pick ? u.lessons.filter((l) => pick.includes(l.module)) : u.lessons; };
   const unitPct = (n, p) => { const u = units.find((x) => x.n === n); const ls = u ? pathLessons(p, u) : []; return ls.length ? ls.filter((l) => S.done[l.id]).length / ls.length : 0; };
   function viewPaths() {
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">Paths</span><h2>Choose a route through ${esc(cfg.name)}</h2><p>Each path picks the ${u1}s for one goal, in the order to learn them. Follow one and the Learn page and your next milestone follow it too.</p></div>
-      <div class="co-grid">${cfg.paths.map((p) => { const pct = p.units.reduce((a, n) => a + unitPct(n, p), 0) / p.units.length, ls = p.units.reduce((a, n) => { const u = units.find((x) => x.n === n); return a + (u ? pathLessons(p, u).length : 0); }, 0);
+      <div class="co-grid">${cfg.paths.filter((p) => !p.hidden).map((p) => { const pct = p.units.reduce((a, n) => a + unitPct(n, p), 0) / p.units.length, ls = p.units.reduce((a, n) => { const u = units.find((x) => x.n === n); return a + (u ? pathLessons(p, u).length : 0); }, 0);
         const t = trackOf(units.find((u) => u.n === p.units[0]));
         return `<div class="co-pcard ${S.path === p.id ? "on" : ""}" style="--a:${t.from};--b:${t.to}"><h3>${esc(p.name)}</h3><p>${esc(p.sub)}</p><small>${p.units.length} ${u1}s · ${ls} lessons · ${Math.round(pct * 100)}% done</small><div class="co-bar"><i style="width:${pct * 100}%"></i></div>
           ${p.field ? `<span class="co-chip lit">${esc(p.field)} field</span>` : ""}
           <ol>${p.units.map((n) => { const u = units.find((x) => x.n === n), pick = p.select?.[n]; return `<li class="${unitPct(n, p) === 1 ? "done" : ""}"><a href="#/learn/${u.id}">${esc(u.title)}</a>${pick ? `<small class="co-pick"> · ${pick.map(esc).join(", ")}</small>` : ""}</li>`; }).join("")}</ol>
           <button class="btn ${S.path === p.id ? "btn-ghost" : "btn-light"} lg btn-sm" data-path="${p.id}"><span>${S.path === p.id ? "Following ✓ (stop)" : "Follow this path"}</span></button></div>`; }).join("")}</div>`;
     main.querySelectorAll("[data-path]").forEach((b) => b.addEventListener("click", () => { S.path = S.path === b.dataset.path ? null : b.dataset.path; save(); if (S.path) { toast(`Following <b>${esc(cfg.paths.find((p) => p.id === S.path).name)}</b>`); go("learn"); } else viewPaths(); paintSide(); }));
+  }
+  // ---------- qualifications: choose one, and its course by topic ----------
+  // Course progress counts specification points, not lessons: a point is done when every lesson that teaches it in
+  // this track is done. Points with no lesson yet count against it, so a course that isn't fully written never shows
+  // as finished.
+  function trackProgress(t) {
+    const view = qualTopics(t, QUAL.meta, SPECS.find((x) => x.id === t.spec)), refs = (id) => (QUAL.meta[id]?.reqs || []).filter((r) => r.startsWith(`${t.framework}:`)).map((r) => r.slice(t.framework.length + 1));
+    const spec = SPECS.find((x) => x.id === t.spec); let points = 0, done = 0;
+    for (const top of view) {
+      const ps = spec?.topics.find((x) => x.id === top.ref)?.groups.flatMap((g) => g.points) || [];
+      points += ps.length;
+      for (const pt of ps) { const by = top.lessons.filter((id) => refs(id).some((r) => r === pt.id || r.startsWith(`${pt.id}.`))); if (by.length && by.every((id) => S.done[id])) done += 1; }
+    }
+    return { view, points, done, pct: points ? done / points : 0, taught: view.reduce((a, x) => a + (x.taught || 0), 0) };
+  }
+  function viewQual(id) {
+    const groups = QUAL?.groups || [];
+    const t = id && QUAL?.tracks.find((x) => x.id === id);
+    if (!t) {
+      main.innerHTML = `<div class="co-intro"><span class="co-kicker">Qualification</span><h2>What are you studying?</h2><p>Choose your qualification and exam board. Its course follows the specification's topics in the order to learn them, and everything you do counts across all of ${esc(cfg.name)}.</p></div>
+        <div class="qx-groups">${groups.map((g) => `<section class="qx-group"><h3>${esc(g.name)}</h3><div class="qx-boards">${g.boards.map((b) => b.track
+          ? `<a class="qx-board on" href="#/qual/${esc(b.track)}"><b>${esc(b.name)}</b><small>${b.code ? `${esc(b.code)} · ` : ""}Course on Gradify</small></a>`
+          : `<a class="qx-board" href="/explore.html#/spec/${encodeURIComponent(b.spec)}"><b>${esc(b.name)}</b><small>${b.code ? `${esc(b.code)} · ` : ""}Not a course here yet: see what it covers</small></a>`).join("")}</div></section>`).join("")}</div>
+        <p class="qx-all"><a href="#/learn">Explore all of ${esc(cfg.name)}</a>: every lesson in the library, by theme, at every level.</p>`;
+      return;
+    }
+    const path = cfg.paths.find((p) => p.id === trackPathId(t)), on = S.path === path.id, pr = trackProgress(t), specOn = SPECS.some((x) => x.id === t.spec);
+    const lessonRow = (lid) => { const l = byId[lid]; return l ? `<li><a class="cx-ll" href="#/lesson/${l.id}">${dot(statusOf(l.id))}<span><b>${esc(l.title)}</b><small>${S.done[l.id] ? "Done" : "Not started"}</small></span></a></li>` : ""; };
+    main.innerHTML = `<header class="qx-head"><div><span class="co-kicker">${esc(groups.find((g) => g.id === t.group)?.name || t.level)} · ${esc(t.board)}</span><h2>${esc(t.title)}</h2><p>${esc(t.sub)}</p>
+        <div class="co-row"><button class="btn ${on ? "btn-ghost" : "btn-light"} lg btn-sm" data-follow><span>${on ? "Following ✓ (stop)" : "Follow this course"}</span></button>${specOn ? `<a class="btn btn-ghost lg btn-sm" href="#/spec"><span>Where you stand on the specification</span></a>` : ""}<a class="co-link" href="#/qual">Change qualification</a></div></div>
+        <div class="qx-prog">${ring(pr.pct, 72, 7)}<div><b>${Math.round(pr.pct * 100)}%</b><small>course progress</small></div></div></header>
+      <p class="qx-note">${pr.taught} of ${pr.points} specification points have a lesson so far; the rest are being written. Course progress counts every point, so it reaches 100% only when the whole course is written and done. Which lessons teach a point is Gradify's own judgement until a reviewer verifies it.</p>
+      <ol class="qx-topics">${pr.view.map((x) => `<li class="qx-topic"><details${x.lessons.length ? " open" : ""}><summary><span class="qx-n">${x.n}</span><span class="qx-tt"><b>${esc(x.title)}</b><small>${esc(x.sub)}</small></span><span class="qx-meta">${x.lessons.length ? `${x.lessons.length} lesson${x.lessons.length === 1 ? "" : "s"}` : "Being written"}${x.points ? ` · ${x.taught}/${x.points} points` : ""}</span></summary>
+        ${x.lessons.length ? `<ul class="qx-lessons">${x.lessons.map(lessonRow).join("")}</ul>` : `<p class="co-empty">Lessons for this topic are being written to the same standard as the rest of the course.</p>`}</details></li>`).join("")}</ol>`;
+    main.querySelector("[data-follow]").addEventListener("click", () => {
+      S.path = on ? null : path.id; save();
+      if (!on) { chooseStudying({ spec: t.spec, name: t.short, board: t.board.toLowerCase(), qual: "gcse", level: "gcse", subject: t.course, course: cfg.slug, cat: t.spec }); toast(`Following <b>${esc(t.title)}</b>`); }
+      viewQual(t.id); paintSide();
+    });
   }
   function viewTracks() {
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">${TW}s</span><h2>${cfg.tracks.length} ${tw1}s, ${units.length} ${u1}s, ${lessons.length.toLocaleString()} lessons</h2><p>The whole of ${esc(cfg.name)}, grouped by theme. Jump into any unit.</p></div>
@@ -2509,16 +3045,14 @@ export function mountCourse(root, cfg) {
     paint();
   }
 
-  // ---------- leaderboard ----------
-  function viewLeaderboard() {
-    const wk = weekStart(), r = rng(Math.floor(wk / DAY)), mine = week().xp;
-    const names = ["Ada", "Niels", "Lise", "Emmy", "Paul", "Chien-Shiung", "Richard", "Jocelyn", "Satyendra", "Vera", "Hideki", "Mae", "Subrahmanyan", "Donna"];
-    const elapsed = Math.min(7, (Date.now() - wk) / DAY + 0.3);
-    const rows = shuffle(names, r).slice(0, 14).map((n) => ({ n, xp: Math.round(r() * r() * 110 * elapsed) }));
-    rows.push({ n: "You", xp: mine, me: true }); rows.sort((a, b) => b.xp - a.xp);
-    const L = levelOf(totalXp()).n, league = ["Bronze", "Silver", "Gold", "Sapphire", "Ruby", "Emerald", "Diamond"][Math.min(6, Math.floor(L / 3))];
-    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Leaderboard</span><h2>${league} league · this week</h2><p>Earn XP to climb. The top 5 move up a league on Monday. <b>This is an example league:</b> the other names are made up until live leagues open with Gradify accounts. Your own XP is real.</p></div>
-      <ol class="co-league">${rows.map((x, i) => `<li class="${x.me ? "me" : ""} ${i < 5 ? "up" : i >= rows.length - 3 ? "down" : ""}"><b>${i + 1}</b><span class="av" style="--h:${[...x.n].reduce((a, c) => a + c.charCodeAt(0), 0) % 360}">${x.n[0]}</span><span>${esc(x.n)}</span><span class="xp">${x.xp} XP</span></li>`).join("")}</ol>`;
+  // ---------- personal bests (there is no leaderboard: you're only ever compared with yourself) ----------
+  function viewBests() {
+    const pb = personalBests(bestRecords()), st = streak();
+    const acc = pastSelf((S.attempts || []).filter((a) => Number.isFinite(a.t) && Number.isFinite(a.score)).map((a) => ({ t: a.t, v: a.score > 1 ? a.score / 100 : a.score })));
+    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Personal bests</span><h2>You, compared with you</h2><p>Every best here is yours, against your own earlier self. No ranks, no other people. ${esc(st.line)}</p></div>
+      ${acc ? `<section class="co-panel cx-pastself"><span class="co-kicker">Past self</span><p class="cx-psline">${esc(pastSelfLine(acc, { what: `${cfg.name} accuracy` }))}</p></section>` : ""}
+      ${pb.length ? `<ul class="co-bests">${pb.map((r) => { const K = PB_KINDS[r.kind] || { name: r.kind, fmt: String }; return `<li><span class="co-kicker">${esc(K.name)}</span><b>${esc(K.fmt(r.value))}</b>${r.label ? `<small>${esc(r.label)}</small>` : ""}${r.prev != null ? `<small>Up from ${esc(K.fmt(r.prev))}</small>` : ""}</li>`; }).join("")}</ul>`
+        : `<p class="co-empty">Your bests will show here as you go: your best quiz scores, your best weeks, your longest runs of right answers.</p>`}`;
   }
 
   // ---------- my progress: the course and the account together ----------
@@ -2549,7 +3083,7 @@ export function mountCourse(root, cfg) {
       ${evidenceLine(ev)}${sixHtml(all)}${calibrationHtml(all)}
       ${schools.length ? `<h4>By ${u1}</h4><ul class="co-weak">${schools.map(({ g, u }) => `<li><a href="#/learn/${u.id}">${U} ${u.n}: ${esc(u.title)}</a> <small>${g.mastery == null ? `${g.answers} answers: not enough evidence yet` : `${pc(g.mastery)}${g.weakest ? ` · weakest: ${label(g.weakest)}` : ""}`}${g.trend?.declining ? " · slipping: recent answers are weaker than before" : ""}</small></li>`).join("")}</ul>` : ""}
       ${labPracticeHtml()}
-      <p>${revisitLink()} ${weakLink()}</p>
+      <p>${revisitLink()} ${weakLink()} ${drillLink()}</p>
       <div class="co-dirbox"><h4>Your next session</h4><p class="co-empty">The Gradify AI study director turns this evidence into a plan for your next session.</p><button type="button" class="btn btn-ghost btn-sm" data-director><span>Plan my next session</span></button><div class="co-dirout" aria-live="polite"></div></div></section>`;
   }
   // what the mastery figures are built from, and the exploration that isn't counted (kit/learning/evidence-class.js)
@@ -2619,7 +3153,7 @@ export function mountCourse(root, cfg) {
   let specMemo = { key: "", model: null };
   function specModel() {
     const { spec, choices } = specPref(), key = `${spec.id}|${JSON.stringify(choices)}|${(S.attempts || []).length}|${S.attempts?.at(-1)?.id || ""}|${Object.keys(S.done).length}|${Math.floor(Date.now() / 864e5)}`;
-    if (specMemo.key !== key) specMemo = { key, model: specMastery(spec, { attempts: S.attempts || [], levels: cfg.levels || null, exploration: EXPLORE, done: S.done, choices,
+    if (specMemo.key !== key) specMemo = { key, model: LZ.sm.specMastery(spec, { attempts: S.attempts || [], levels: cfg.levels || null, exploration: EXPLORE, done: S.done, choices,
       available: (id) => Boolean(byId[id]) && (!cfg.written || cfg.written.includes(byId[id].unit.id)), titleOf: (id) => byId[id]?.title || id }) };
     return specMemo.model;
   }
@@ -2628,9 +3162,9 @@ export function mountCourse(root, cfg) {
     const m = specModel(), id = ref ? decodeURIComponent(ref) : null;
     const topic = id && m.topics.find((t) => t.id === id), p = id && !topic && m.points.find((x) => x.id === id);
     if (id && !topic && !p) { main.innerHTML = `<div class="co-panel"><h2>That requirement isn't in your specification</h2><p>It may not be part of the options you've chosen (a tier, say), or the link is out of date.</p><a class="btn btn-light lg btn-sm" href="#/spec"><span>Back to your specification</span></a></div>`; return; }
-    if (topic) { main.innerHTML = topicPageHtml(m, topic, { practiseHref: specPractise, titleOf: (l) => byId[l]?.title || l, statusOf: (l) => (byId[l] ? STATUS[statusOf(l)].label : null) }); wireRows(main, { scope: cfg.slug, key: "specOpen" }); return; }
+    if (topic) { main.innerHTML = LZ.sv.topicPageHtml(m, topic, { practiseHref: specPractise, titleOf: (l) => byId[l]?.title || l, statusOf: (l) => (byId[l] ? STATUS[statusOf(l)].label : null) }); wireRows(main, { scope: cfg.slug, key: "specOpen" }); return; }
     if (p) {
-      main.innerHTML = pointPageHtml(m, p, { titleOf: (l) => byId[l]?.title || l, statusOf: (l) => (byId[l] ? STATUS[statusOf(l)].label : null), practiseHref: specPractise });
+      main.innerHTML = LZ.sv.pointPageHtml(m, p, { titleOf: (l) => byId[l]?.title || l, statusOf: (l) => (byId[l] ? STATUS[statusOf(l)].label : null), practiseHref: specPractise });
       // what each lesson offers to practise this point with: its check questions and flashcards
       const ids = [...p.lessons, ...p.partial].filter((l) => byId[l]), need = new Set(ids.map((l) => byId[l].unit.id));
       const notes = Object.assign({}, ...(await Promise.all(units.filter((u) => need.has(u.id)).map(unitNotes))));
@@ -2641,7 +3175,7 @@ export function mountCourse(root, cfg) {
       }
       return;
     }
-    main.innerHTML = specPageHtml(m, { specs: SPECS, practiseHref: specPractise });
+    main.innerHTML = LZ.sv.specPageHtml(m, { specs: SPECS, practiseHref: specPractise });
     main.querySelector("[data-spec]")?.addEventListener("change", (e) => { setSpecPref({ id: e.target.value }); route(); });
     main.querySelectorAll("[data-opt]").forEach((b) => b.addEventListener("click", () => { setSpecPref({ choice: { [b.dataset.opt]: b.dataset.choice } }); route(); }));
   }
@@ -2654,13 +3188,13 @@ export function mountCourse(root, cfg) {
     const cells = Array.from({ length: weeks * 7 }, (_, i) => { const t = at(i), d = day(t), v = byDay[d] || 0; return t > Date.now() ? "<i class=future></i>" : `<button style="--v:${Math.min(1, v / Math.max(S.goal, 1))}" data-day="${d}" title="${d}: ${v} XP"></button>`; }).join("");
     const last14 = Array.from({ length: 14 }, (_, i) => { const d = day(Date.now() - (13 - i) * DAY); return [d, byDay[d] || 0]; }), mx = Math.max(S.goal, ...last14.map((x) => x[1]));
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">My progress</span><h2>Your ${esc(cfg.name)}</h2><p>Everything you've done here, and what's saved to your Gradify account. Your quests, achievements and progress in every subject are on <a href="/journey.html">your journey</a>.</p></div>
-      <div class="co-tiles">${[["Level", L.n], ["Total XP", xp.toLocaleString()], ["Day streak", sk.n], ["Best streak", sk.best], ["Lessons", `${st.lessons} / ${lessons.length}`], ["Units cleared", st.units], ["Quizzes passed", st.quizzes], ["Problems solved", st.solved]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>
+      <div class="co-tiles">${[["Level", L.n], ["Total XP", xp.toLocaleString()], ["Last 14 days", `${sk.n} of ${sk.of}`], ["Learning days", days().length], ["Lessons", `${st.lessons} / ${lessons.length}`], ["Units cleared", st.units], ["Quizzes passed", st.quizzes], ["Problems solved", st.solved]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>
       <section class="co-panel cx-mmwrap" id="mastery-map"></section>
-      ${SPECS.length ? specSummaryHtml(specModel()) : ""}
+      ${SPECS.length ? LZ.sv.specSummaryHtml(specModel()) : ""}
       ${topicMapHtml()}
       ${masteryHtml()}
       ${insightHtml()}
-      <section class="co-panel cx-activity"><div class="cx-acth"><h3>Activity</h3><span>${Object.keys(byDay).length} day${Object.keys(byDay).length === 1 ? "" : "s"} learning · best streak ${sk.best}</span></div>
+      <section class="co-panel cx-activity"><div class="cx-acth"><h3>Activity</h3><span>${Object.keys(byDay).length} day${Object.keys(byDay).length === 1 ? "" : "s"} learning · ${esc(sk.line)}</span></div>
         <div class="cx-heatwrap"><div class="cx-heatwd" aria-hidden="true">${["Mon", "", "Wed", "", "Fri", "", "Sun"].map((x) => `<small>${x}</small>`).join("")}</div>
         <div><div class="cx-heatm" aria-hidden="true">${Array.from({ length: weeks }, (_, w) => { const d = new Date(at(w * 7)), prev = new Date(at(w * 7 - 7)); return `<small>${w === 0 || d.getMonth() !== prev.getMonth() ? d.toLocaleDateString(undefined, { month: "short" }) : ""}</small>`; }).join("")}</div>
         <div class="co-heat">${cells}</div></div></div>
@@ -2668,14 +3202,14 @@ export function mountCourse(root, cfg) {
         <p class="co-dayinfo">Pick a day to see what you did.</p></section>
       <section class="co-panel cx-capsules"><div class="cx-acth"><h3>XP, last 14 days</h3><span>${last14.reduce((a, x) => a + x[1], 0).toLocaleString()} XP · goal ${S.goal} a day</span></div><div class="co-bars">${last14.map(([d, v]) => `<div title="${d}: ${v} XP"><span class="cx-cap"><i style="height:${Math.max(v ? 8 : 0, (v / mx) * 100)}%" class="${v >= S.goal ? "hit" : ""}"></i></span><small>${new Date(d + "T12:00").toLocaleDateString(undefined, { weekday: "narrow" })}</small></div>`).join("")}<span class="co-goalline" style="bottom:${(S.goal / mx) * 100}%">goal ${S.goal}</span></div></section>
       <section class="co-panel"><h3>${TW}s</h3><div class="co-mastery">${cfg.tracks.map((t) => { const us = t.units.map((n) => units.find((u) => u.n === n)).filter(Boolean), tot = us.reduce((a, u) => a + u.lessons.length, 0), dn = us.reduce((a, u) => a + unitDone(u), 0); return `<div style="--a:${t.from};--b:${t.to}"><span>${esc(t.name)}</span><div class="co-bar"><i style="width:${(dn / tot) * 100}%"></i></div><small>${dn}/${tot}</small></div>`; }).join("")}</div></section>
-      <section class="co-panel"><h3>Badges</h3>${[["Understanding", "Earned only from what your answers show you understand and remember. XP can't buy these.", true], ["Activity", "For keeping going: lessons, streaks, reviews and XP.", false]].map(([h, sub, u]) => `<h4>${h}</h4><p class="co-acct">${sub}</p><div class="co-badgelist">${BADGES.filter((b) => !!b.understanding === u).map((b) => `<div class="${b.ok(st) ? "on" : ""}">${ic(b.ok(st) ? "star" : "lock")}<b>${b.name}</b><small>${b.d}</small></div>`).join("")}</div>`).join("")}</section>
+      <section class="co-panel"><h3>Badges</h3>${[["Understanding", "Earned only from what your answers show you understand and remember. XP can't buy these.", true], ["Activity", "For keeping going: lessons, learning days, reviews and XP.", false]].map(([h, sub, u]) => `<h4>${h}</h4><p class="co-acct">${sub}</p><div class="co-badgelist">${BADGES.filter((b) => !!b.understanding === u).map((b) => `<div class="${b.ok(st) ? "on" : ""}">${ic(b.ok(st) ? "star" : "lock")}<b>${b.name}</b><small>${b.d}</small></div>`).join("")}</div>`).join("")}</section>
       <section class="co-panel co-saved"><h3>Saved to your account</h3>${skeleton("list", 3)}</section>`;
     // the mastery map (kit/learning/mastery-map.js): how the course fits together, and how far your answers have got
-    renderMasteryMap(main.querySelector("#mastery-map"), courseMastery(), { hrefOf: (x) => `#/learn/${x.id}`, unitWord: U, title: "Your mastery map",
+    LZ.mmv.renderMasteryMap(main.querySelector("#mastery-map"), courseMastery(), { hrefOf: (x) => `#/learn/${x.id}`, unitWord: U, title: "Your mastery map",
       intro: `Each ${u1} sits to the right of what it builds on, coloured by what your own answers show. Hover or focus one to see its foundations and what it opens up.` });
     main.querySelector("[data-director]")?.addEventListener("click", async (e) => {
       const out = main.querySelector(".co-dirout"); e.currentTarget.disabled = true; out.innerHTML = `<p class="co-empty">Planning from your progress…</p>`;
-      try { out.innerHTML = directorHtml(await askTutor(directorRequest()), { link: (lid) => `#/lesson/${lid}`, titleOf: (lid) => byId[lid]?.title || "" }); }
+      try { out.innerHTML = LZ.tp.directorHtml(await askTutor(directorRequest()), { link: (lid) => `#/lesson/${lid}`, titleOf: (lid) => byId[lid]?.title || "" }); }
       catch (err) { out.innerHTML = err.signin ? signinLine("The study director", "use Revisit and Your plan") : `<p class="co-empty">${esc(err.message)}</p>`; e.currentTarget.disabled = false; }
     });
     main.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => {
@@ -2684,9 +3218,9 @@ export function mountCourse(root, cfg) {
       main.querySelector(".co-dayinfo").textContent = rows.length ? `${b.dataset.day}: ${rows.reduce((a, r) => a + r.xp, 0)} XP from ${Object.entries(kinds).map(([k, n]) => `${n} ${k}${n > 1 ? "s" : ""}`).join(", ")}.` : `${b.dataset.day}: nothing that day.`;
     }));
     try {
-      const s = await store(), docs = (await s.listDocuments()).filter((d) => d.title?.startsWith(`${cfg.name}: `)), cards = await s.listCards();
+      const s = await store(), docs = (await s.listDocuments()).filter((d) => d.file_name?.startsWith(`${cfg.slug}/`) || d.title?.startsWith(`${cfg.name}: `)), cards = await s.listCards();
       const count = (id) => cards.filter((c) => c.document_id === id).length;
-      main.querySelector(".co-saved").innerHTML = `<h3>Saved to your account · ${docs.length} lesson${docs.length === 1 ? "" : "s"}</h3>${docs.length ? `<ul class="co-docs">${docs.map((d) => { const lid = d.file_name?.split("/")[1]; return `<li><div><b>${esc(d.title.slice(cfg.name.length + 2))}</b><small>${count(d.id)} cards · saved ${new Date(d.created_at).toLocaleDateString()}</small></div>${lid && byId[lid] ? `<a href="#/lesson/${lid}">Notes</a>` : ""}<a href="${cfg.app || "app.html"}#/deck/${d.id}">Study the cards</a></li>`; }).join("")}</ul>` : `<p class="co-empty">Nothing saved yet. Use <b>Save notes and cards</b> on any lesson to keep it in your Gradify account, where the cards join your daily study.</p>`}
+      main.querySelector(".co-saved").innerHTML = `<h3>Saved to your account · ${docs.length} lesson${docs.length === 1 ? "" : "s"}</h3>${docs.length ? `<ul class="co-docs">${docs.map((d) => { const lid = d.file_name?.split("/")[1]; return `<li><div><b>${esc(d.title.startsWith(`${cfg.name}: `) ? d.title.slice(cfg.name.length + 2) : d.title)}</b><small>${count(d.id)} cards · saved ${new Date(d.created_at).toLocaleDateString()}</small></div>${lid && byId[lid] ? `<a href="#/lesson/${lid}">Notes</a>` : ""}<a href="${cfg.app || "app.html"}#/deck/${d.id}">Study the cards</a></li>`; }).join("")}</ul>` : `<p class="co-empty">Nothing saved yet. Use <b>Save notes and cards</b> on any lesson to keep it in your Gradify account, where the cards join your daily study.</p>`}
         <p class="co-acct ${syncText(s.mode)?.warn ? "co-warn" : ""}">${s.mode === "cloud" ? esc(syncText("cloud").text) : `Saved on this device. <a href="${cfg.app || "app.html"}#/account">Sign in</a> to keep it everywhere.`}</p>`;
     } catch { main.querySelector(".co-saved").innerHTML = `<h3>Saved to your account</h3><p class="co-empty">Your account isn't reachable from this browser.</p>`; }
   }
@@ -2702,10 +3236,10 @@ export function mountCourse(root, cfg) {
       ["Problem bank", `Every question in the course, filtered by ${u1}, difficulty and whether you've solved it.`],
       ["Paths", `${cfg.paths.length} routes through the course for different goals.`],
       ["XP and levels", "Earn XP for everything you do. Levels get further apart as you go."],
-      ["Streaks and daily goals", "Set a daily XP goal and keep your streak alive."],
+      ["Momentum and daily goals", "Set a daily XP goal and see how many of the last 14 days you showed up. A missed day never resets anything."],
       ["Weekly challenges", `A new challenge every Monday, worth +${XP.weekly} XP.`],
       ["Badges", `${BADGES.length} badges to earn.`],
-      ["Leagues", "Climb the weekly league."],
+      ["Personal bests", "Your best quiz scores, weeks and runs, compared only with your own past self."],
       ["Your account", "XP counts in Gradify LifeOS; saved notes and cards live in your account."],
       ...(cfg.extras || []),
     ];
@@ -2920,7 +3454,7 @@ export function mountCourse(root, cfg) {
       let l0 = null, N = null;
       for (const l of used) { N = await notesFor(l).catch(() => null); if (N) { l0 = l; break; } }
       if (!N || !tp.isConnected) { tp.remove(); return; }
-      mountTutorPanel(tp, {
+      LZ.tp.mountTutorPanel(tp, {
         ask: askTutor, lesson: { id: l0.id, title: l0.title }, modes: ["explain", "socratic"], heading: "Ask about this lab",
         note: `${cfg.tutor || TUTOR_NOTE} On this page it uses the notes for "${l0.title}".`, focus: null, candidates: () => [], unavailable: (what) => signinLine(what, ""),
         link: (lid) => `#/lesson/${lid}`, titleOf: (lid) => byId[lid]?.title || lid, lab: () => labFor(x.id),
@@ -2941,12 +3475,12 @@ export function mountCourse(root, cfg) {
     const count = (f) => units.filter(f).reduce((a, u) => a + u.lessons.length, 0);
     main.innerHTML = `<section class="co-hero g-gleam" style="--a:${t0.from};--b:${cfg.tracks.at(-1).to}">${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-heroart" })}
         <div class="co-herotext"><h2>${esc(O.headline || cfg.name)}</h2><p>${esc(O.intro)}</p>
-          <div class="co-row co-herogo">${(() => { const rl = started ? resumeLesson() || nl : nl; return rl ? `<a class="btn btn-light lg co-start1" href="${started ? resumeHref(rl) : `#/lesson/${rl.id}`}"><span>${ic("play")} ${started ? `Continue: ${esc(rl.title)}` : `Start the first lesson`}</span></a>` : ""; })()}<a class="co-link co-pathlink" href="#/paths">or choose a path</a>${subjectById(cfg.slug) ? `<a class="co-link co-pathlink" href="/explore.html#/subject/${esc(cfg.slug)}">exam boards and qualifications</a>` : ""}</div>
+          <div class="co-row co-herogo">${(() => { const rl = started ? resumeLesson() || nl : nl; return rl ? `<a class="btn btn-light lg co-start1" href="${started ? resumeHref(rl) : `#/lesson/${rl.id}`}"><span>${ic("play")} ${started ? `Continue: ${esc(rl.title)}` : `Start the first lesson`}</span></a>` : ""; })()}<a class="co-link co-pathlink" href="#/paths">or choose a path</a></div>${mineChip()}
           <p class="co-herosmall">${units.length} ${u1}s · ${lessons.length.toLocaleString()} lessons${ixs.length ? ` · ${ixs.length} interactives` : ""}${nl && !started ? ` · first lesson: ${esc(nl.title)}` : ""}</p></div>
       </section>
       ${feat.length ? `<section class="co-osec"><div class="co-intro"><h2>Try it</h2></div><div class="co-herolab">${ixCard(feat[0], true)}</div></section>` : ""}
       ${O.learn?.length ? `<section class="co-osec"><div class="co-intro"><span class="co-kicker">What you'll learn</span><h2>${esc(O.learnTitle || `${cfg.name} from first ideas to research`)}</h2></div><div class="co-learn">${O.learn.map(([h, d]) => `<div><b>${esc(h)}</b><p>${esc(d)}</p></div>`).join("")}</div></section>` : ""}
-      <section class="co-osec"><div class="co-intro"><span class="co-kicker">Your progress</span><h2>${started ? `Level ${L.n} · ${st.xp.toLocaleString()} XP` : "Your progress will show here"}</h2><p>${started ? `${st.lessons} of ${lessons.length} lessons done, a ${sk.n}-day streak, ${st.quizzes} ${u1} quiz${st.quizzes === 1 ? "" : "zes"} passed.` : `XP, streaks, quizzes and saved notes count in your Gradify account, alongside every other Gradify course.`} <a href="#/me">See all your progress →</a></p></div>
+      <section class="co-osec"><div class="co-intro"><span class="co-kicker">Your progress</span><h2>${started ? `Level ${L.n} · ${st.xp.toLocaleString()} XP` : "Your progress will show here"}</h2><p>${started ? `${st.lessons} of ${lessons.length} lessons done, ${sk.n} of the last ${sk.of} days, ${st.quizzes} ${u1} quiz${st.quizzes === 1 ? "" : "zes"} passed.` : `XP, learning days, quizzes and saved notes count in your Gradify account, alongside every other Gradify course.`} <a href="#/me">See all your progress →</a></p></div>
         <div class="co-dots big">${units.map((u) => { const t = trackOf(u), p = unitDone(u) / u.lessons.length; return `<a href="#/learn/${u.id}" title="${U} ${u.n}: ${esc(u.title)} (${Math.round(p * 100)}%)" style="--a:${t.from};--b:${t.to};--p:${p}"></a>`; }).join("")}</div></section>
       <section class="co-osec"><div class="co-intro"><span class="co-kicker">Curriculum</span><h2>${units.length} ${u1}s in ${cfg.tracks.length} ${tw1}s</h2></div>
         ${cfg.tracks.map((t) => `<div class="co-track"><span>${esc(t.name)}</span></div><div class="co-schools">${t.units.map((n) => units.find((u) => u.n === n)).filter(Boolean).map((u) => { const d = unitDone(u), w = isWritten(u);
@@ -2984,6 +3518,8 @@ export function mountCourse(root, cfg) {
   let routeStop = null;   // a view's own clean-up (the target test's timer)
   let routedHash = null;
   async function route() {
+    // Find marks the lesson on screen: a route draws it again (even without a new address), so Find closes first
+    try { finder.close(); } catch { /* not made yet */ }
     // a real change of place ends a lab sitting; a redraw of the same place (an account sync) doesn't. A try still
     // open when the learner leaves is recorded first, against the place they're leaving and in that sitting
     const moved = location.hash !== routedHash;
@@ -3002,6 +3538,8 @@ export function mountCourse(root, cfg) {
     const [v0, arg, sec, how] = location.hash.replace(/^#\/?/, "").split("?")[0].split("/"), v = v0 || home;
     const view = VIEWS.some(([id]) => id === v) || ["lesson", "step", "quiz", "exam", "target"].includes(v) ? v : home;
     const tab = TAB_OF[view] || view;
+    // the front page draws without them; any other view waits for them (a moment, the first time only)
+    if (view !== "home" && view !== "overview") await lazyModules();
     // the static course overview below the app belongs to the course's front page, not to lessons, quizzes and the rest
     document.querySelector(".course-overview")?.toggleAttribute("hidden", !["home", "overview"].includes(view));
     root.querySelectorAll(".co-tabs > a").forEach((a) => a.toggleAttribute("aria-current", a.dataset.v === tab));
@@ -3010,9 +3548,11 @@ export function mountCourse(root, cfg) {
     const inMore = MORE.some(([id]) => id === view) && !PRIMARY.some(([id]) => id === tab);
     moreBtn.classList.toggle("on", inMore); moreMenu.querySelectorAll("a").forEach((a) => a.toggleAttribute("aria-current", a.dataset.v === view));
     showTab(); closeMore(); drawer(false);
-    const wide = ["home", "me", "spec", "features", "leaderboard", "tracks", "paths", "exams", "exam", "practice", "overview", "target", cfg.workspace?.route].includes(view);
+    const wide = ["home", "qual", "me", "spec", "features", "leaderboard", "bests", "tracks", "paths", "exams", "exam", "practice", "overview", "target", cfg.workspace?.route].includes(view);
     side.hidden = wide; root.querySelector(".co-body").classList.toggle("wide", wide);
     // the course outline stays beside a lesson or a quiz (a drawer on smaller screens)
+    root.dataset.view = view;
+    if (wideScreen()) setTreeOff(view === "lesson" ? !lessonTree : Boolean(pref(cfg.slug, "outlineOff")), false);
     showTree(view === "lesson" || view === "quiz");
     // reading a lesson: the course's header, progress and tabs fold away so the lesson starts at the top
     root.classList.toggle("co-reading", view === "lesson" || view === "step");
@@ -3021,7 +3561,7 @@ export function mountCourse(root, cfg) {
     paintCrumbs(view, arg);
     const fpref = (() => { try { return localStorage.getItem(FK) === "1"; } catch { return false; } })();
     if (view === "lesson") { if (fpref !== focusOn()) setFocus(fpref); } else if (focusOn()) { document.documentElement.classList.remove("cx-focus"); document.querySelector(".cx-focusx")?.remove(); }
-    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null;
+    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null; reading?.stop(); reading = null; viewMenu?.stop(); viewMenu = null; createMenu?.stop(); createMenu = null; practiseMenu?.stop(); practiseMenu = null;
     paintDock(view);
     // the trail of places (kit/ui/places.js): coming back to the previous place puts you where you were on it
     const arrived = arriveHere({ href: location.hash || "#/", kind: view, title: "" });
@@ -3033,10 +3573,15 @@ export function mountCourse(root, cfg) {
     else if (view === "step") await viewStep(arg, Number(sec) || 0);
     else if (view === "lesson") {
       await viewLesson(arg);
+      // a pathway's making step: open the tool already set up from this lesson
+      { const k = new URLSearchParams(location.hash.split("?")[1] || "").get("create"); if (k) { history.replaceState(null, "", location.hash.split("?")[0]); createFrom(k); return; } }
       if (sec) setTimeout(() => {
         const el = document.getElementById(sec); if (!el) return;
         for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
-        scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: "instant" });
+        // Continue learning lands on the same lines (how far into the section, S.pos f); a section link, on its heading
+        const f = how === "resume" && S.pos?.[arg]?.sec === sec ? Number(S.pos[arg].f) || 0 : 0;
+        const into = f > 0 ? Math.max(0, f * el.getBoundingClientRect().height - innerHeight * 0.3 + 90) : 0;
+        scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90 + into, behavior: "instant" });
         // Continue learning lands on the section you were reading, and says so (one tap back to the top)
         const name = root.querySelector(`.co-toc a[data-jump="${sec}"]`)?.textContent || el.querySelector("h2, h3, h4")?.textContent || "";
         if (how === "resume") toast(`Picked up where you left off${name ? `: <b>${esc(name.trim())}</b>` : ""}`, { key: "resume", icon: "play", action: { label: "Start from the top", run: () => scrollTo({ top: 0 }) } });
@@ -3046,21 +3591,22 @@ export function mountCourse(root, cfg) {
     else if (view === "revise") await viewRevise();
     else if (view === "target") await viewTarget(arg);
     else if (view === "quiz") await viewQuiz(arg);
-    else if (view === "review") await (arg === "questions" ? viewRetrieval() : arg === "weak" ? viewWeak() : viewReview(arg || null));
+    else if (view === "review") await (arg === "questions" ? viewRetrieval() : arg === "weak" ? viewWeak() : /^drill(-|$)/.test(arg || "") ? viewDrill(arg.slice(6) || null) : viewReview(arg || null));
     else if (view === "paths") viewPaths();
+    else if (view === "qual") viewQual(arg);
     else if (view === "tracks") viewTracks();
     // exam preparation is Gradify Pro: timed exams and the complete question bank (unit quizzes and labs stay free)
     else if (["problems", "exams", "exam"].includes(view) && !(await access(await store())).has("exams")) { main.innerHTML = plusPanelHtml("exams", { pricing: "/pricing.html" }); promptPlus("exams", { pricing: "/pricing.html", signedIn: (await store())?.mode === "cloud" }); }
     else if (view === "problems") await viewProblems();
     else if (view === "cases") await viewAuthorities();
     else if (view === "write") await viewWrite(arg);
-    else if (view === "revalidation") await mountRevalidation(main, await store(), { accountHref: `${cfg.app || "app.html"}#/account` });
+    else if (view === "revalidation") await LZ.rv.mountRevalidation(main, await store(), { accountHref: `${cfg.app || "app.html"}#/account` });
     else if (view === "exams") await viewExams();
     else if (view === "exam") await viewExam(arg);
     else if (view === "practice") await viewPractice(arg);
     else if (cfg.workspace && view === cfg.workspace.route) await viewWorkspace(arg);
     else if (view === "overview") viewOverview();
-    else if (view === "leaderboard") viewLeaderboard();
+    else if (view === "leaderboard" || view === "bests") { if (view === "leaderboard") history.replaceState(null, "", "#/bests"); viewBests(); }
     else if (view === "me") await viewMe();
     else if (view === "spec") await viewSpec(arg);
     else viewFeatures();

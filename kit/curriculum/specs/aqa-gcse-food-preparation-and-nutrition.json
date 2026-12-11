@@ -1,0 +1,4206 @@
+{
+ "spec": "aqa-gcse-food-preparation-and-nutrition",
+ "title": "AQA GCSE Food Preparation and Nutrition",
+ "code": "8585",
+ "version": "1.1",
+ "versionDate": "2019-01-21",
+ "published": "2019-01-21",
+ "applies": {
+  "from": "2016",
+  "to": null
+ },
+ "source": "https://cdn.sanity.io/files/p28bar15/green/a4c15e7bbb429c2ed8b5964d97f01ad22cdb61a3.pdf",
+ "sha1": "a4c15e7bbb429c2ed8b5964d97f01ad22cdb61a3",
+ "checkedOn": "2026-12-09",
+ "pages": 58,
+ "extractedBy": "scripts/curriculum/sheet-spec.mjs from the curriculum workbook's transcription of the document",
+ "licence": "Statement text is the awarding body's copyright and is not in this repository: rebuild it with `engine.mjs fetch` and `import`. Sections carry the document's own headings; refs ending in a letter are Gradify's subdivision of a numbered section.",
+ "counts": {
+  "statements": 288,
+  "content": 287,
+  "skill": 1,
+  "higherTier": 0,
+  "biologyOnly": 0,
+  "sections": 50
+ },
+ "sections": [
+  {
+   "ref": "3.1",
+   "title": "Food preparation skills",
+   "page": 9
+  },
+  {
+   "ref": "3.2",
+   "title": "Food, nutrition and health",
+   "page": 13
+  },
+  {
+   "ref": "3.2.1",
+   "title": "",
+   "page": 13
+  },
+  {
+   "ref": "3.2.1.1",
+   "title": "Protein",
+   "page": 13
+  },
+  {
+   "ref": "3.2.1.2",
+   "title": "Fats",
+   "page": 13
+  },
+  {
+   "ref": "3.2.1.3",
+   "title": "Carbohydrates",
+   "page": 14
+  },
+  {
+   "ref": "3.2.2",
+   "title": "",
+   "page": 14
+  },
+  {
+   "ref": "3.2.2.1",
+   "title": "Vitamins",
+   "page": 14
+  },
+  {
+   "ref": "3.2.2.2",
+   "title": "Minerals",
+   "page": 15
+  },
+  {
+   "ref": "3.2.2.3",
+   "title": "Water",
+   "page": 15
+  },
+  {
+   "ref": "3.2.3",
+   "title": "",
+   "page": 16
+  },
+  {
+   "ref": "3.2.3.1",
+   "title": "Making informed choices for a varied and balanced diet",
+   "page": 16
+  },
+  {
+   "ref": "3.2.3.2",
+   "title": "Energy needs",
+   "page": 16
+  },
+  {
+   "ref": "3.2.3.3",
+   "title": "How to carry out nutritional analysis",
+   "page": 17
+  },
+  {
+   "ref": "3.2.3.4",
+   "title": "Diet, nutrition and health",
+   "page": 17
+  },
+  {
+   "ref": "3.3",
+   "title": "Food science",
+   "page": 17
+  },
+  {
+   "ref": "3.3.1",
+   "title": "",
+   "page": 18
+  },
+  {
+   "ref": "3.3.1.1",
+   "title": "Why food is cooked and how heat is transferred to food",
+   "page": 18
+  },
+  {
+   "ref": "3.3.1.2",
+   "title": "Selecting appropriate cooking methods",
+   "page": 19
+  },
+  {
+   "ref": "3.3.2",
+   "title": "",
+   "page": 20
+  },
+  {
+   "ref": "3.3.2.1",
+   "title": "Proteins",
+   "page": 20
+  },
+  {
+   "ref": "3.3.2.2",
+   "title": "Carbohydrates",
+   "page": 21
+  },
+  {
+   "ref": "3.3.2.3",
+   "title": "Fats and oils",
+   "page": 21
+  },
+  {
+   "ref": "3.3.2.4",
+   "title": "Fruit and Vegetables",
+   "page": 22
+  },
+  {
+   "ref": "3.3.2.5",
+   "title": "Raising agents",
+   "page": 22
+  },
+  {
+   "ref": "3.4",
+   "title": "Food safety",
+   "page": 22
+  },
+  {
+   "ref": "3.4.1",
+   "title": "",
+   "page": 23
+  },
+  {
+   "ref": "3.4.1.1",
+   "title": "Microorganisms and enzymes",
+   "page": 23
+  },
+  {
+   "ref": "3.4.1.2",
+   "title": "The signs of food spoilage",
+   "page": 23
+  },
+  {
+   "ref": "3.4.1.3",
+   "title": "Microorganisms in food production",
+   "page": 24
+  },
+  {
+   "ref": "3.4.1.4",
+   "title": "Bacterial contamination",
+   "page": 24
+  },
+  {
+   "ref": "3.4.2",
+   "title": "Principles of food safety",
+   "page": 24
+  },
+  {
+   "ref": "3.4.2.1",
+   "title": "Buying and storing food",
+   "page": 25
+  },
+  {
+   "ref": "3.4.2.2",
+   "title": "Preparing, cooking and serving food",
+   "page": 26
+  },
+  {
+   "ref": "3.5",
+   "title": "Food choice",
+   "page": 26
+  },
+  {
+   "ref": "3.5.1",
+   "title": "",
+   "page": 27
+  },
+  {
+   "ref": "3.5.1.1",
+   "title": "Factors which influence food choice",
+   "page": 27
+  },
+  {
+   "ref": "3.5.1.2",
+   "title": "Food choices",
+   "page": 28
+  },
+  {
+   "ref": "3.5.1.3",
+   "title": "Food labelling and marketing influences",
+   "page": 28
+  },
+  {
+   "ref": "3.5.2",
+   "title": "British and international cuisines",
+   "page": 29
+  },
+  {
+   "ref": "3.5.3",
+   "title": "Sensory evaluation",
+   "page": 30
+  },
+  {
+   "ref": "3.6",
+   "title": "Food provenance",
+   "page": 30
+  },
+  {
+   "ref": "3.6.1",
+   "title": "",
+   "page": 31
+  },
+  {
+   "ref": "3.6.1.1",
+   "title": "Food Sources",
+   "page": 31
+  },
+  {
+   "ref": "3.6.1.2",
+   "title": "Food and the environment",
+   "page": 31
+  },
+  {
+   "ref": "3.6.1.3",
+   "title": "Sustainability of food",
+   "page": 32
+  },
+  {
+   "ref": "3.6.2",
+   "title": "",
+   "page": 33
+  },
+  {
+   "ref": "3.6.2.1",
+   "title": "Food production",
+   "page": 33
+  },
+  {
+   "ref": "3.6.2.2",
+   "title": "Technological developments associated with better health and food production",
+   "page": 34
+  },
+  {
+   "ref": "3.7",
+   "title": "Food preparation and cooking techniques",
+   "page": 34
+  }
+ ],
+ "statements": [
+  {
+   "ref": "3.1.a",
+   "section": "3.1",
+   "kind": "content",
+   "page": 9,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5346b74bd30558d7"
+  },
+  {
+   "ref": "3.1.b",
+   "section": "3.1",
+   "kind": "content",
+   "page": 9,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5883391be138a367"
+  },
+  {
+   "ref": "3.1.c",
+   "section": "3.1",
+   "kind": "content",
+   "page": 9,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2918704e9f012eac"
+  },
+  {
+   "ref": "3.1.d",
+   "section": "3.1",
+   "kind": "content",
+   "page": 9,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8e98b9f07094b34c"
+  },
+  {
+   "ref": "3.1.e",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "90066087731ec20b"
+  },
+  {
+   "ref": "3.1.f",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dba00c5ba5969108"
+  },
+  {
+   "ref": "3.1.g",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "537cefe0b3650c0b"
+  },
+  {
+   "ref": "3.1.h",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8e8ebd99499ec00d"
+  },
+  {
+   "ref": "3.1.i",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6c7ad2bca8b8de41"
+  },
+  {
+   "ref": "3.1.j",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e26f322b02bc38d"
+  },
+  {
+   "ref": "3.1.k",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a437abe0646b3ecb"
+  },
+  {
+   "ref": "3.1.l",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "38afc7c1f9fe8a15"
+  },
+  {
+   "ref": "3.1.m",
+   "section": "3.1",
+   "kind": "content",
+   "page": 10,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bfdd77b692115a3c"
+  },
+  {
+   "ref": "3.1.n",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "32edabd97249e507"
+  },
+  {
+   "ref": "3.1.o",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "627dc19816a4201b"
+  },
+  {
+   "ref": "3.1.p",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "42b6bae8027eb281"
+  },
+  {
+   "ref": "3.1.q",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f7e68d95fb075c4d"
+  },
+  {
+   "ref": "3.1.r",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "96c39d90dbb35141"
+  },
+  {
+   "ref": "3.1.s",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "84cf08e999748d16"
+  },
+  {
+   "ref": "3.1.t",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e329ebb008d73cd3"
+  },
+  {
+   "ref": "3.1.u",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0b941f5e96fa55e9"
+  },
+  {
+   "ref": "3.1.v",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "51a185c63273746a"
+  },
+  {
+   "ref": "3.1.w",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c029303b919fb586"
+  },
+  {
+   "ref": "3.1.x",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4a1d290aac99bb9e"
+  },
+  {
+   "ref": "3.1.y",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eca80fa201be02fd"
+  },
+  {
+   "ref": "3.1.z",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b0b56add95f88572"
+  },
+  {
+   "ref": "3.1.aa",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f795db4a15c62be0"
+  },
+  {
+   "ref": "3.1.ab",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "048c206a579ba3ac"
+  },
+  {
+   "ref": "3.1.ac",
+   "section": "3.1",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "29bda7b6221a033a"
+  },
+  {
+   "ref": "3.1.ad",
+   "section": "3.1",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e8fb5a951830c3e1"
+  },
+  {
+   "ref": "3.2.a",
+   "section": "3.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0067a3cf958c3cd8"
+  },
+  {
+   "ref": "3.2.1.1.a",
+   "section": "3.2.1.1",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.2.1.1.b",
+   "section": "3.2.1.1",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0f338afa15795aae"
+  },
+  {
+   "ref": "3.2.1.1.c",
+   "section": "3.2.1.1",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "057ca063529f8ded"
+  },
+  {
+   "ref": "3.2.1.1.d",
+   "section": "3.2.1.1",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "119a9e74058f7e59"
+  },
+  {
+   "ref": "3.2.1.2.a",
+   "section": "3.2.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.2.1.2.b",
+   "section": "3.2.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4339114cf4b2e325"
+  },
+  {
+   "ref": "3.2.1.2.c",
+   "section": "3.2.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "64c7058e8c6f810a"
+  },
+  {
+   "ref": "3.2.1.2.d",
+   "section": "3.2.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ad03a93c18cd13f3"
+  },
+  {
+   "ref": "3.2.1.2.e",
+   "section": "3.2.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7b03b1074e10cb8b"
+  },
+  {
+   "ref": "3.2.1.2.f",
+   "section": "3.2.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "334d94c97f2b4a18"
+  },
+  {
+   "ref": "3.2.1.3.a",
+   "section": "3.2.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.2.1.3.b",
+   "section": "3.2.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5add92c3c7739c64"
+  },
+  {
+   "ref": "3.2.1.3.c",
+   "section": "3.2.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "09c9d84f08528b5d"
+  },
+  {
+   "ref": "3.2.1.3.d",
+   "section": "3.2.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eb659f64e43b07f2"
+  },
+  {
+   "ref": "3.2.1.3.e",
+   "section": "3.2.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0e72782072d81c48"
+  },
+  {
+   "ref": "3.2.2.1.a",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0250830bab0be171"
+  },
+  {
+   "ref": "3.2.2.1.b",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fae477d319abe035"
+  },
+  {
+   "ref": "3.2.2.1.c",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4c2fe81558ddd7ad"
+  },
+  {
+   "ref": "3.2.2.1.d",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "731c4903e8e6b359"
+  },
+  {
+   "ref": "3.2.2.1.e",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6990ea21d05ca324"
+  },
+  {
+   "ref": "3.2.2.1.f",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c8916faed0741590"
+  },
+  {
+   "ref": "3.2.2.1.g",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1b837348ea27b4f7"
+  },
+  {
+   "ref": "3.2.2.1.h",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bb25102cfd2ac438"
+  },
+  {
+   "ref": "3.2.2.1.i",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3f3485b0756e6085"
+  },
+  {
+   "ref": "3.2.2.1.j",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "55be08c4fa83d018"
+  },
+  {
+   "ref": "3.2.2.1.k",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ad153f61336acc25"
+  },
+  {
+   "ref": "3.2.2.1.l",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "19dc8d0f5b7d4f3f"
+  },
+  {
+   "ref": "3.2.2.1.m",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a1d6ebdd885c4c50"
+  },
+  {
+   "ref": "3.2.2.1.n",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b22a84c18d8c7748"
+  },
+  {
+   "ref": "3.2.2.1.o",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "599eceb910259e30"
+  },
+  {
+   "ref": "3.2.2.1.p",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1d110bb98251a0ab"
+  },
+  {
+   "ref": "3.2.2.1.q",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4e23399d9838edea"
+  },
+  {
+   "ref": "3.2.2.1.r",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "59583f6b16116273"
+  },
+  {
+   "ref": "3.2.2.1.s",
+   "section": "3.2.2.1",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "494e33e1b9c5c90c"
+  },
+  {
+   "ref": "3.2.2.2.a",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.2.2.2.b",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8e22dbe55c88db95"
+  },
+  {
+   "ref": "3.2.2.2.c",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0e79514cf6e6da83"
+  },
+  {
+   "ref": "3.2.2.2.d",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3793fee07702a63d"
+  },
+  {
+   "ref": "3.2.2.2.e",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f7b113f2e96cc8f1"
+  },
+  {
+   "ref": "3.2.2.2.f",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0a09fd328f338dd0"
+  },
+  {
+   "ref": "3.2.2.2.g",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "687fda9e0f05fb88"
+  },
+  {
+   "ref": "3.2.2.2.h",
+   "section": "3.2.2.2",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8a88f072fd949ccb"
+  },
+  {
+   "ref": "3.2.2.3.a",
+   "section": "3.2.2.3",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ea98d34748263aca"
+  },
+  {
+   "ref": "3.2.2.3.b",
+   "section": "3.2.2.3",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "37c9d12e0e5857a0"
+  },
+  {
+   "ref": "3.2.2.3.c",
+   "section": "3.2.2.3",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf5770d34f1dc958"
+  },
+  {
+   "ref": "3.2.2.3.d",
+   "section": "3.2.2.3",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.2",
+    "3.2.2",
+    "3.2.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "59ab4a0237f28ba6"
+  },
+  {
+   "ref": "3.2.3.1.a",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.2.3.1.b",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8e430da0d560d08b"
+  },
+  {
+   "ref": "3.2.3.1.c",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "643ef72e6619ea1f"
+  },
+  {
+   "ref": "3.2.3.1.d",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a964c0c1f8ac8a0c"
+  },
+  {
+   "ref": "3.2.3.1.e",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2d658a7275144a75"
+  },
+  {
+   "ref": "3.2.3.1.f",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bcd08caf59810a7d"
+  },
+  {
+   "ref": "3.2.3.2.a",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.2.3.2.b",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6dda2f4793f0ae0d"
+  },
+  {
+   "ref": "3.2.3.2.c",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a390657af1c9d339"
+  },
+  {
+   "ref": "3.2.3.3.a",
+   "section": "3.2.3.3",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a185b47171b5a928"
+  },
+  {
+   "ref": "3.2.3.4.a",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.2.3.4.b",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "85b7784274fd5c8b"
+  },
+  {
+   "ref": "3.2.3.4.c",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e81a0393b9c56141"
+  },
+  {
+   "ref": "3.2.3.4.d",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a21ec77c624995e7"
+  },
+  {
+   "ref": "3.2.3.4.e",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eb3972ceea742c40"
+  },
+  {
+   "ref": "3.2.3.4.f",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b1fc9d31a140b70f"
+  },
+  {
+   "ref": "3.2.3.4.g",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1c816acf0711746a"
+  },
+  {
+   "ref": "3.2.3.4.h",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ff57fc67cc6c2b8a"
+  },
+  {
+   "ref": "3.2.3.4.i",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "40179e591eccafea"
+  },
+  {
+   "ref": "3.2.3.4.j",
+   "section": "3.2.3.4",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7c6ed8f6d70bcc1e"
+  },
+  {
+   "ref": "3.3.a",
+   "section": "3.3",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0067a3cf958c3cd8"
+  },
+  {
+   "ref": "3.3.1.1.a",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.3.1.1.b",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ca0ea2b791ecd3f1"
+  },
+  {
+   "ref": "3.3.1.1.c",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "49de4352d6915344"
+  },
+  {
+   "ref": "3.3.1.1.d",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fc521f27ed369386"
+  },
+  {
+   "ref": "3.3.1.1.e",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "42ce39e93931c3b5"
+  },
+  {
+   "ref": "3.3.1.1.f",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "39e529fd8783b176"
+  },
+  {
+   "ref": "3.3.1.1.g",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2ab400f768a58853"
+  },
+  {
+   "ref": "3.3.1.1.h",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0f43fea0e8998a84"
+  },
+  {
+   "ref": "3.3.1.1.i",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4cad17910bd7c57a"
+  },
+  {
+   "ref": "3.3.1.1.j",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "db5e18d0a154032e"
+  },
+  {
+   "ref": "3.3.1.1.k",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c08fa2f6a7bfb72e"
+  },
+  {
+   "ref": "3.3.1.2.a",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06a848a16c442ecc"
+  },
+  {
+   "ref": "3.3.1.2.b",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c0d4d6921c3f9c59"
+  },
+  {
+   "ref": "3.3.1.2.c",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4d53243a84fecae9"
+  },
+  {
+   "ref": "3.3.1.2.d",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "51be74c9333bb917"
+  },
+  {
+   "ref": "3.3.1.2.e",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "47584f5662952ce6"
+  },
+  {
+   "ref": "3.3.1.2.f",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "288c5f115c05ea6d"
+  },
+  {
+   "ref": "3.3.1.2.g",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9596d84da220eb07"
+  },
+  {
+   "ref": "3.3.1.2.h",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5bf395cee8333691"
+  },
+  {
+   "ref": "3.3.2.1.a",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.3.2.1.b",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3d656bdc090095a0"
+  },
+  {
+   "ref": "3.3.2.1.c",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b1d22a6c3cc8a458"
+  },
+  {
+   "ref": "3.3.2.1.d",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aaa1c35a05d89488"
+  },
+  {
+   "ref": "3.3.2.1.e",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "803bfc5ce07898af"
+  },
+  {
+   "ref": "3.3.2.1.f",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1cb24bb7334d9993"
+  },
+  {
+   "ref": "3.3.2.1.g",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "74d8535b196b48f7"
+  },
+  {
+   "ref": "3.3.2.1.h",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9596d84da220eb07"
+  },
+  {
+   "ref": "3.3.2.1.i",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06c70f6aabf08307"
+  },
+  {
+   "ref": "3.3.2.2.a",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.3.2.2.b",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3c4e6973b2f139f6"
+  },
+  {
+   "ref": "3.3.2.2.c",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "49fe5a6cdc4193cc"
+  },
+  {
+   "ref": "3.3.2.2.d",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "260329e9f8ad6022"
+  },
+  {
+   "ref": "3.3.2.2.e",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6e28087593790509"
+  },
+  {
+   "ref": "3.3.2.2.f",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a4f6f8c9e05078bd"
+  },
+  {
+   "ref": "3.3.2.2.g",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f7b3763ea3880401"
+  },
+  {
+   "ref": "3.3.2.2.h",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "88d91fc59dc70a11"
+  },
+  {
+   "ref": "3.3.2.3.a",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.3.2.3.b",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "21d7dd14b90d593a"
+  },
+  {
+   "ref": "3.3.2.3.c",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "97e32779fba87809"
+  },
+  {
+   "ref": "3.3.2.3.d",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3a8f39166e9ec158"
+  },
+  {
+   "ref": "3.3.2.3.e",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "052ede1bce787019"
+  },
+  {
+   "ref": "3.3.2.3.f",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf9cd065a7e861d7"
+  },
+  {
+   "ref": "3.3.2.3.g",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "873127c7655e6227"
+  },
+  {
+   "ref": "3.3.2.4.a",
+   "section": "3.3.2.4",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.3.2.4.b",
+   "section": "3.3.2.4",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "76a3a0aa098a0b6a"
+  },
+  {
+   "ref": "3.3.2.4.c",
+   "section": "3.3.2.4",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1e10a0d9fcf01dc5"
+  },
+  {
+   "ref": "3.3.2.4.d",
+   "section": "3.3.2.4",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7ac2c05b07db0c5b"
+  },
+  {
+   "ref": "3.3.2.5.a",
+   "section": "3.3.2.5",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.3.2.5.b",
+   "section": "3.3.2.5",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "046ef5d7f7021967"
+  },
+  {
+   "ref": "3.3.2.5.c",
+   "section": "3.3.2.5",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2d3c5a78f5e30de7"
+  },
+  {
+   "ref": "3.3.2.5.d",
+   "section": "3.3.2.5",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5e168d285375c914"
+  },
+  {
+   "ref": "3.3.2.5.e",
+   "section": "3.3.2.5",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "33b5842018d1395b"
+  },
+  {
+   "ref": "3.3.2.5.f",
+   "section": "3.3.2.5",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f8017f30558283b5"
+  },
+  {
+   "ref": "3.3.2.5.g",
+   "section": "3.3.2.5",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cead4d3919f24d0a"
+  },
+  {
+   "ref": "3.4.a",
+   "section": "3.4",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1fcba7b2e0defc15"
+  },
+  {
+   "ref": "3.4.1.1.a",
+   "section": "3.4.1.1",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.4.1.1.b",
+   "section": "3.4.1.1",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f33de31ea381d2f9"
+  },
+  {
+   "ref": "3.4.1.1.c",
+   "section": "3.4.1.1",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e3dbddc621c0bb45"
+  },
+  {
+   "ref": "3.4.1.1.d",
+   "section": "3.4.1.1",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0184d4ec19f7b103"
+  },
+  {
+   "ref": "3.4.1.1.e",
+   "section": "3.4.1.1",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dbf38abc2df8beac"
+  },
+  {
+   "ref": "3.4.1.1.f",
+   "section": "3.4.1.1",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "434669080e3ff143"
+  },
+  {
+   "ref": "3.4.1.2.a",
+   "section": "3.4.1.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.4.1.2.b",
+   "section": "3.4.1.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a192dc91b154c038"
+  },
+  {
+   "ref": "3.4.1.2.c",
+   "section": "3.4.1.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d8b78cb988ade3e8"
+  },
+  {
+   "ref": "3.4.1.2.d",
+   "section": "3.4.1.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b10ef6042b98a5ac"
+  },
+  {
+   "ref": "3.4.1.2.e",
+   "section": "3.4.1.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "698318206b63149a"
+  },
+  {
+   "ref": "3.4.1.2.f",
+   "section": "3.4.1.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "85a479f4f7a0c98c"
+  },
+  {
+   "ref": "3.4.1.2.g",
+   "section": "3.4.1.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e58430b70c18b8cf"
+  },
+  {
+   "ref": "3.4.1.3.a",
+   "section": "3.4.1.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "114100e0a99f5d93"
+  },
+  {
+   "ref": "3.4.1.3.b",
+   "section": "3.4.1.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "da09c9a6a2904203"
+  },
+  {
+   "ref": "3.4.1.3.c",
+   "section": "3.4.1.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "03e6260c2fed943d"
+  },
+  {
+   "ref": "3.4.1.4.a",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.4.1.4.b",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "12a7037b6e4f16c5"
+  },
+  {
+   "ref": "3.4.1.4.c",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2cd628ef224fbdfa"
+  },
+  {
+   "ref": "3.4.1.4.d",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1d802308b3beec1c"
+  },
+  {
+   "ref": "3.4.1.4.e",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "14ec30231c061a73"
+  },
+  {
+   "ref": "3.4.1.4.f",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "40bb3d3ceebdc532"
+  },
+  {
+   "ref": "3.4.1.4.g",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fadd23399638296b"
+  },
+  {
+   "ref": "3.4.1.4.h",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "624e8f9e46bb2123"
+  },
+  {
+   "ref": "3.4.1.4.i",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7855ab8133138494"
+  },
+  {
+   "ref": "3.4.1.4.j",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1ba2b97860742a43"
+  },
+  {
+   "ref": "3.4.1.4.k",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d5b4e0f08f119f8f"
+  },
+  {
+   "ref": "3.4.1.4.l",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0b9403ca6cf8a604"
+  },
+  {
+   "ref": "3.4.1.4.m",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e5ae5a8494f4a00e"
+  },
+  {
+   "ref": "3.4.1.4.n",
+   "section": "3.4.1.4",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.1",
+    "3.4.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b5035d193150b5b4"
+  },
+  {
+   "ref": "3.4.2.a",
+   "section": "3.4.2",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a8c730874371b224"
+  },
+  {
+   "ref": "3.4.2.b",
+   "section": "3.4.2",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.4",
+    "3.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "09585eedfffb644b"
+  },
+  {
+   "ref": "3.4.2.1.a",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "35a479fcc3fc1ffa"
+  },
+  {
+   "ref": "3.4.2.1.b",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a3ea6066eac8553f"
+  },
+  {
+   "ref": "3.4.2.1.c",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6217ca3ff2a82323"
+  },
+  {
+   "ref": "3.4.2.1.d",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6206bb46aa0c1f30"
+  },
+  {
+   "ref": "3.4.2.1.e",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "475265cb88d90f6b"
+  },
+  {
+   "ref": "3.4.2.1.f",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fbda9135b2a7aa37"
+  },
+  {
+   "ref": "3.4.2.1.g",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "72214462212e3b1d"
+  },
+  {
+   "ref": "3.4.2.1.h",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9bb8c8b81ca31ac8"
+  },
+  {
+   "ref": "3.4.2.1.i",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8d3b980b9de7b250"
+  },
+  {
+   "ref": "3.4.2.1.j",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "185d69290c8c032c"
+  },
+  {
+   "ref": "3.4.2.1.k",
+   "section": "3.4.2.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2a96779a5bf23c2b"
+  },
+  {
+   "ref": "3.4.2.2.a",
+   "section": "3.4.2.2",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0569418865aa790b"
+  },
+  {
+   "ref": "3.4.2.2.b",
+   "section": "3.4.2.2",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6b73c13d364fb786"
+  },
+  {
+   "ref": "3.4.2.2.c",
+   "section": "3.4.2.2",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "69d55951dfba7069"
+  },
+  {
+   "ref": "3.4.2.2.d",
+   "section": "3.4.2.2",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b735b38ee404dea8"
+  },
+  {
+   "ref": "3.4.2.2.e",
+   "section": "3.4.2.2",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0c3874d52ab310b1"
+  },
+  {
+   "ref": "3.4.2.2.f",
+   "section": "3.4.2.2",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "69822482b8dfcec0"
+  },
+  {
+   "ref": "3.4.2.2.g",
+   "section": "3.4.2.2",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.4",
+    "3.4.2",
+    "3.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bdc5e55cce9a9b89"
+  },
+  {
+   "ref": "3.5.a",
+   "section": "3.5",
+   "kind": "content",
+   "page": 26,
+   "topic": [
+    "3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1fcba7b2e0defc15"
+  },
+  {
+   "ref": "3.5.1.1.a",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06ee6d494c42c92f"
+  },
+  {
+   "ref": "3.5.1.1.b",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "99709c4d6fdb4c61"
+  },
+  {
+   "ref": "3.5.1.1.c",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b37b0462a913e529"
+  },
+  {
+   "ref": "3.5.1.1.d",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "25b6e3c7c1bfbbdc"
+  },
+  {
+   "ref": "3.5.1.1.e",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fa276f70ad41aae2"
+  },
+  {
+   "ref": "3.5.1.1.f",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e69afa37ce48f352"
+  },
+  {
+   "ref": "3.5.1.1.g",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e5a3596f0e802f1"
+  },
+  {
+   "ref": "3.5.1.1.h",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "483cdf51b4cdc48d"
+  },
+  {
+   "ref": "3.5.1.1.i",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cee8aa641f8c4767"
+  },
+  {
+   "ref": "3.5.1.1.j",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "02e467edf3632fda"
+  },
+  {
+   "ref": "3.5.1.1.k",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "00cf141f881d4b55"
+  },
+  {
+   "ref": "3.5.1.1.l",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c73b86600055c361"
+  },
+  {
+   "ref": "3.5.1.1.m",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ce56cb28417dcaed"
+  },
+  {
+   "ref": "3.5.1.1.n",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ba6b9412ff080575"
+  },
+  {
+   "ref": "3.5.1.1.o",
+   "section": "3.5.1.1",
+   "kind": "content",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e7d61b1db9d964dc"
+  },
+  {
+   "ref": "3.5.1.1.p",
+   "section": "3.5.1.1",
+   "kind": "skill",
+   "page": 27,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "58158db769a0432e"
+  },
+  {
+   "ref": "3.5.1.2.a",
+   "section": "3.5.1.2",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cfb72d5f904d9930"
+  },
+  {
+   "ref": "3.5.1.2.b",
+   "section": "3.5.1.2",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7c578afc2196fb1b"
+  },
+  {
+   "ref": "3.5.1.2.c",
+   "section": "3.5.1.2",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e0ab65222a19bfb"
+  },
+  {
+   "ref": "3.5.1.2.d",
+   "section": "3.5.1.2",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "482f2673403213a6"
+  },
+  {
+   "ref": "3.5.1.3.a",
+   "section": "3.5.1.3",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.5.1.3.b",
+   "section": "3.5.1.3",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5bc1b0e5685d88cd"
+  },
+  {
+   "ref": "3.5.1.3.c",
+   "section": "3.5.1.3",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2132af7e8e49b973"
+  },
+  {
+   "ref": "3.5.1.3.d",
+   "section": "3.5.1.3",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d6afe9ccc867e351"
+  },
+  {
+   "ref": "3.5.1.3.e",
+   "section": "3.5.1.3",
+   "kind": "content",
+   "page": 28,
+   "topic": [
+    "3.5",
+    "3.5.1",
+    "3.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "565f82f9e2d7a27f"
+  },
+  {
+   "ref": "3.5.2.a",
+   "section": "3.5.2",
+   "kind": "content",
+   "page": 29,
+   "topic": [
+    "3.5",
+    "3.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5a069b5bd626b98d"
+  },
+  {
+   "ref": "3.5.2.b",
+   "section": "3.5.2",
+   "kind": "content",
+   "page": 29,
+   "topic": [
+    "3.5",
+    "3.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cbd512712af7bba0"
+  },
+  {
+   "ref": "3.5.2.c",
+   "section": "3.5.2",
+   "kind": "content",
+   "page": 29,
+   "topic": [
+    "3.5",
+    "3.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4b65b3653103e921"
+  },
+  {
+   "ref": "3.5.2.d",
+   "section": "3.5.2",
+   "kind": "content",
+   "page": 29,
+   "topic": [
+    "3.5",
+    "3.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5cc6b70e6d71e88d"
+  },
+  {
+   "ref": "3.5.3.a",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "849cf7c6d57e6883"
+  },
+  {
+   "ref": "3.5.3.b",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf721f23400ca8fa"
+  },
+  {
+   "ref": "3.5.3.c",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "799deadc629476b5"
+  },
+  {
+   "ref": "3.5.3.d",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "43a3ff841b57510b"
+  },
+  {
+   "ref": "3.5.3.e",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "38edd62f245550ab"
+  },
+  {
+   "ref": "3.5.3.f",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "012a373981b5f5c3"
+  },
+  {
+   "ref": "3.5.3.g",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c4ba92d0a428abdb"
+  },
+  {
+   "ref": "3.5.3.h",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c32ae5b64274a04a"
+  },
+  {
+   "ref": "3.5.3.i",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6ed79c7d5ef62656"
+  },
+  {
+   "ref": "3.5.3.j",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a7d3a4f08f07e2ca"
+  },
+  {
+   "ref": "3.5.3.k",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7e6be9252e67dd86"
+  },
+  {
+   "ref": "3.5.3.l",
+   "section": "3.5.3",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.5",
+    "3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0da693b5155cd14c"
+  },
+  {
+   "ref": "3.6.a",
+   "section": "3.6",
+   "kind": "content",
+   "page": 30,
+   "topic": [
+    "3.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1fcba7b2e0defc15"
+  },
+  {
+   "ref": "3.6.1.1.a",
+   "section": "3.6.1.1",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cd24200ab341f091"
+  },
+  {
+   "ref": "3.6.1.1.b",
+   "section": "3.6.1.1",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6d6ca6baf61e2548"
+  },
+  {
+   "ref": "3.6.1.1.c",
+   "section": "3.6.1.1",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7dcd5c589eb266e7"
+  },
+  {
+   "ref": "3.6.1.1.d",
+   "section": "3.6.1.1",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a39c3c7f5fb35bbe"
+  },
+  {
+   "ref": "3.6.1.1.e",
+   "section": "3.6.1.1",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d2079aa8d1e1442d"
+  },
+  {
+   "ref": "3.6.1.1.f",
+   "section": "3.6.1.1",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "59ccdd728261ee48"
+  },
+  {
+   "ref": "3.6.1.2.a",
+   "section": "3.6.1.2",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6be276f3ed6c15fe"
+  },
+  {
+   "ref": "3.6.1.2.b",
+   "section": "3.6.1.2",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "394b28b14cff7946"
+  },
+  {
+   "ref": "3.6.1.2.c",
+   "section": "3.6.1.2",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8897aee759402239"
+  },
+  {
+   "ref": "3.6.1.2.d",
+   "section": "3.6.1.2",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5029cd9ba78e4d0f"
+  },
+  {
+   "ref": "3.6.1.2.e",
+   "section": "3.6.1.2",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1dd4ce930cf16333"
+  },
+  {
+   "ref": "3.6.1.2.f",
+   "section": "3.6.1.2",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1998e90ebd093ad1"
+  },
+  {
+   "ref": "3.6.1.2.g",
+   "section": "3.6.1.2",
+   "kind": "content",
+   "page": 31,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "351238a90b2b9a90"
+  },
+  {
+   "ref": "3.6.1.3.a",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ba61c7ae1ab4afb"
+  },
+  {
+   "ref": "3.6.1.3.b",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b23cc608da603a76"
+  },
+  {
+   "ref": "3.6.1.3.c",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f28d567cf5453b5c"
+  },
+  {
+   "ref": "3.6.1.3.d",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "41a40ce559efc5c2"
+  },
+  {
+   "ref": "3.6.1.3.e",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c56ead35e5fcd0eb"
+  },
+  {
+   "ref": "3.6.1.3.f",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5e985ff9b9d1fc0b"
+  },
+  {
+   "ref": "3.6.1.3.g",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c5f883fff1499fcc"
+  },
+  {
+   "ref": "3.6.1.3.h",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "263e43487cdbed67"
+  },
+  {
+   "ref": "3.6.1.3.i",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "76010e0dd92c17a1"
+  },
+  {
+   "ref": "3.6.1.3.j",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1bd7252520d962cf"
+  },
+  {
+   "ref": "3.6.1.3.k",
+   "section": "3.6.1.3",
+   "kind": "content",
+   "page": 32,
+   "topic": [
+    "3.6",
+    "3.6.1",
+    "3.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "32fa3e60d8c78190"
+  },
+  {
+   "ref": "3.6.2.1.a",
+   "section": "3.6.2.1",
+   "kind": "content",
+   "page": 33,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fcff77adf3c7b035"
+  },
+  {
+   "ref": "3.6.2.1.b",
+   "section": "3.6.2.1",
+   "kind": "content",
+   "page": 33,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b4f7f257228f920d"
+  },
+  {
+   "ref": "3.6.2.1.c",
+   "section": "3.6.2.1",
+   "kind": "content",
+   "page": 33,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "471194f8fe341536"
+  },
+  {
+   "ref": "3.6.2.1.d",
+   "section": "3.6.2.1",
+   "kind": "content",
+   "page": 33,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "460d0d123ab6ce7d"
+  },
+  {
+   "ref": "3.6.2.2.a",
+   "section": "3.6.2.2",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bebff10a12953f51"
+  },
+  {
+   "ref": "3.6.2.2.b",
+   "section": "3.6.2.2",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2fc627c6e5cd10b7"
+  },
+  {
+   "ref": "3.6.2.2.c",
+   "section": "3.6.2.2",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0b7c1fdfae5bf75e"
+  },
+  {
+   "ref": "3.6.2.2.d",
+   "section": "3.6.2.2",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "87d813535771f65b"
+  },
+  {
+   "ref": "3.6.2.2.e",
+   "section": "3.6.2.2",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.6",
+    "3.6.2",
+    "3.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9131171487c75cf5"
+  },
+  {
+   "ref": "3.7.a",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bbdc721366a8079e"
+  },
+  {
+   "ref": "3.7.b",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "94734dc6ae5abd47"
+  },
+  {
+   "ref": "3.7.c",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6d0d0c2d23f3ea7c"
+  },
+  {
+   "ref": "3.7.d",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e53d1b57f5406b36"
+  },
+  {
+   "ref": "3.7.e",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fac4340516027417"
+  },
+  {
+   "ref": "3.7.f",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "92f35e8e5529b30f"
+  },
+  {
+   "ref": "3.7.g",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "294e2d1c3e34a54a"
+  },
+  {
+   "ref": "3.7.h",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "93658f5d4e824b7c"
+  },
+  {
+   "ref": "3.7.i",
+   "section": "3.7",
+   "kind": "content",
+   "page": 34,
+   "topic": [
+    "3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "564c2fa125173ebc"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "bio-meiosis-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Meiosis and genetic variation",
+ "title": "Meiosis",
+ "caption": "A diploid cell (2n = 4) copies its DNA; homologous pairs line up together. Meiosis I separates the pairs, giving two cells with n = 2. Meiosis II separates the chromatids, giving four haploid daughter cells, all different.",
+ "alt": "A purple cell with two blue and two pink X-shaped chromosomes, an arrow to a cell with the pairs side by side on a dashed equator, two arrows to two cells with two X chromosomes each, and four arrows to four small cells each with two V-shaped chromatids in different colour mixes.",
+ "description": [
+  "Homologous pair.",
+  "Meiosis I.",
+  "Meiosis II.",
+  "Haploid daughter cells."
+ ],
+ "template": "meiosisAL",
+ "labels": [
+  "homologous pair",
+  "meiosis I",
+  "meiosis II",
+  "haploid daughter cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "halves",
+   "text": "meiosis I halves the chromosome number"
+  },
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four cells are made"
+  }
+ ]
+}

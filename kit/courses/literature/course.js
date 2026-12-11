@@ -2,17 +2,21 @@
 // (kit/course/course.js), the same engine and lesson renderer that runs every Gradify course. Created by
 // scripts/new-course.mjs from the PsychGradify pattern (content standard 2).
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "LitGradify", slug: "literature", name: "English Literature", app: "../app.html", page: "/litgradify/course/", unitWord: "School", trackWord: "Stage",
   // who must sign a school off before it counts as published (docs/CURRICULUM_QA.md)
   expert: "a university English literature lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("literature"), groups: QUALIFICATIONS.literature, meta: REQS },
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#b06ce0", spectrum: "linear-gradient(90deg, #b06ce0, #22d3ee)" },
   notice: "<b>Study material, not a qualification or an exam board resource.</b> LitGradify teaches English literature for study. The lessons were drafted with AI assistance and haven't yet been reviewed by subject experts, so they may contain errors; check important points against your set texts, your course materials and your exam board's current specification. It is not endorsed by AQA, OCR or Pearson Edexcel, it does not replace reading the texts themselves, and its model answers are illustrations, not mark schemes. Quotations are short and taken only from public-domain texts; modern works are described rather than quoted.",

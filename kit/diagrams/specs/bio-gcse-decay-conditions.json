@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-decay-conditions",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Decomposition",
+ "title": "Conditions for decay",
+ "caption": "Decay is faster when warm, moist and with oxygen (top row) than when cold, dry or sealed from air (bottom row).",
+ "alt": "Three panels, each with a rotting brown apple above and a fresh red apple below: warm thermometer vs cold thermometer; rain drops vs none; O₂ vs a sealed box.",
+ "description": [
+  "Temperature.",
+  "Water.",
+  "Oxygen."
+ ],
+ "template": "decayConditions",
+ "labels": [
+  "temperature",
+  "water",
+  "oxygen"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three conditions"
+  }
+ ]
+}

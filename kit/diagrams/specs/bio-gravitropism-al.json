@@ -1,0 +1,28 @@
+{
+ "id": "bio-gravitropism-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant growth factors, IAA and tropisms",
+ "title": "IAA in a shoot and root lying on their side",
+ "caption": "In a seedling laid horizontally, IAA collects on the lower side of both shoot and root. In the shoot it speeds cell elongation, so the shoot curves upwards; in the root it slows elongation, so the root curves down.",
+ "alt": "A seedling lying flat. Dots of IAA gather along the lower side of the shoot, which bends up, and the lower side of the root, which bends down.",
+ "description": [
+  "Shoot.",
+  "Root.",
+  "IAA on the lower side."
+ ],
+ "template": "gravitropismAL",
+ "labels": [
+  "shoot",
+  "root",
+  "IAA on the lower side"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "opposite",
+   "text": "shoot and root respond in opposite directions"
+  }
+ ]
+}

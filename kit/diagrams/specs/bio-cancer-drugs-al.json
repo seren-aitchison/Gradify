@@ -1,0 +1,28 @@
+{
+ "id": "bio-cancer-drugs-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cancer, binary fission and virus replication",
+ "title": "How cancer treatments slow cell division",
+ "caption": "A tumour forms by uncontrolled mitosis. Some drugs block DNA replication, so cells can't leave interphase; others block spindle fibres, so chromatids can't separate.",
+ "alt": "Three panels: a lump of orange cells piled on a layer of pink tissue cells; a DNA molecule being copied with a red crossed circle jammed where it is unzipping; a cell in metaphase with dashed, broken spindle fibres and a red crossed circle.",
+ "description": [
+  "Tumour.",
+  "Blocks DNA replication.",
+  "Blocks spindle fibres."
+ ],
+ "template": "cancerDrugsAL",
+ "labels": [
+  "tumour",
+  "blocks DNA replication",
+  "blocks spindle fibres"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "two",
+   "text": "two targets in the cell cycle"
+  }
+ ]
+}

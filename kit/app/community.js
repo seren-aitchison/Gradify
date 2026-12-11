@@ -1,7 +1,9 @@
 // Community (app.html#/community): learning with other people, inside Gradify.
 //   #/community/chats       a chat for every subject
-//   #/community/groups      private study groups: a join code, a chat, members and a weekly leaderboard
-//   #/community/friends     follow friends by their friend code; friends' and school leaderboards (always optional)
+//   #/community/groups      private study groups: a join code, a chat, members and the group's shared week
+//   #/community/friends     follow friends by their friend code; your circle's shared week
+// There are no leaderboards: nobody is ranked against anyone (strategy minutes §19). Groups and friends see one shared
+// total and your own part of it, never anyone else's number.
 //   #/community/tutors      learners offering to tutor, by subject; ask one for help, inside Gradify
 //   #/community/mentors     students a year or two ahead, offering advice; same
 //   #/community/internships work experience and internship schemes, matched to what you study
@@ -11,8 +13,12 @@
 // message reported by three people is hidden for everyone. Blocking someone hides them on this device.
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
+import { confirmDestructive, askText } from "../ui/overlay.js";
+import { FLAGS } from "../data/features.js";
+import { assessedSummary, credentialReady } from "../wallet/grade.js";
+import { teachSuggestion } from "../wallet/skill.js";
 
-const TABS = [["chats", "Subject chats", "share"], ["groups", "Study groups", "people"], ["friends", "Friends and leaderboards", "trophy"], ["tutors", "Tutors", "cap"], ["mentors", "Student mentors", "people"], ["internships", "InternshipGradify", "briefcase"]];
+const TABS = [["stream", "Dots stream", "flame"], ["chats", "Subject chats", "share"], ["groups", "Study groups", "people"], ["friends", "Friends", "people"], ["tutors", "Tutors", "cap"], ["mentors", "Student mentors", "people"], ["internships", "InternshipGradify", "briefcase"]];
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* fine */ } };
 const when = (iso) => { const d = new Date(iso), s = (Date.now() - d) / 1000; return s < 60 ? "just now" : s < 3600 ? `${Math.floor(s / 60)} min ago` : s < 86400 ? `${Math.floor(s / 3600)} h ago` : d.toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
@@ -47,32 +53,32 @@ export function matchOpportunities(subjects, list = OPPORTUNITIES) {
 /** Draw the community screen. ctx: { view, store, toast, courses: [{ slug, name }], subjects: [slug], appProfile } */
 export async function renderCommunity(ctx, arg) {
   const { view, store } = ctx;
-  const tab = TABS.some(([t]) => t === arg) ? arg : "chats";
+  const tab = TABS.some(([t]) => t === arg) ? arg : "stream";
   const db = store?.mode === "cloud" ? store.db : null;
   view.innerHTML = `<section class="community-route cm">
-    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("people")}Community</span><h1>Learn with other people</h1><p class="sub">Subject chats, study groups, friends' and school leaderboards, tutors and student mentors, and work experience matched to what you study.</p></div></div>
-    <nav class="seg-chips cm-tabs" aria-label="Community">${TABS.map(([t, label, ic]) => `<a class="chip" href="#/community/${t}" aria-pressed="${t === tab}">${icon(ic)}${label}</a>`).join("")}</nav>
+    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("people")}Community</span><h1>Learn with other people</h1><p class="sub">Friends' dots, subject chats, study groups, tutors and student mentors, and work experience matched to what you study.</p></div></div>
+    <nav class="seg-chips cm-tabs" aria-label="Community">${TABS.map(([t, label, ic]) => `<a class="chip" href="#/community/${t}"${t === tab ? ' aria-current="page"' : ""}>${icon(ic)}${label}</a>`).join("")}</nav>
     <div class="cm-body"></div></section>`;
   const body = view.querySelector(".cm-body");
   if (tab === "internships") return internships(body, ctx);
-  if (!db) { body.innerHTML = `<article class="panel glass"><h3>Sign in to join the community</h3><p class="sub">Chats, groups, leaderboards, tutors and mentors need a free Gradify account, so everyone is a real learner. Internships work without one.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a></article>`; return; }
+  if (!db) { body.innerHTML = `<article class="panel glass"><h3>Sign in to join the community</h3><p class="sub">Chats, groups, tutors and mentors need a free Gradify account, so everyone is a real learner. Internships work without one.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a></article>`; return; }
   const { data: me, error } = await db.from("community_profiles").select("*").maybeSingle();
   if (error && /community_profiles|schema cache|42P01/.test(`${error.code} ${error.message}`)) { body.innerHTML = `<article class="panel glass"><h3>Community is being switched on</h3><p class="sub">Try again in a few minutes.</p></article>`; return; }
   if (!me || arg === "profile") return profileForm(body, ctx, db, me, tab);
   const head = `<p class="sub cm-me">You're <b>${esc(me.display_name)}</b> · friend code <code>${esc(me.friend_code)}</code> · <a href="#/community/profile">Edit profile</a></p>`;
   body.insertAdjacentHTML("beforebegin", head);
   const C = { ...ctx, db, me, body };
-  return ({ chats, groups, friends, tutors: (c) => helpers(c, "tutor"), mentors: (c) => helpers(c, "mentor") })[tab](C);
+  return ({ stream: async (c) => (await import("./stream.js")).renderStream(c), chats, groups, friends, tutors: (c) => helpers(c, "tutor"), mentors: (c) => helpers(c, "mentor") })[tab](C);
 }
 
 function profileForm(body, ctx, db, me, back) {
   const subs = new Set(me?.subjects || ctx.subjects || []);
   body.innerHTML = `<form class="panel glass cm-profile"><h3>${me ? "Your community profile" : "Make your community profile"}</h3><p class="sub">This is how other learners see you. Use a first name or a nickname: never your full name, address or school timetable.</p>
     <label><span>Display name</span><input name="name" required minlength="2" maxlength="40" value="${esc(me?.display_name || ctx.appProfile?.display_name || "")}"></label>
-    <label><span>School, college or university <small>(optional: only used to rank your school's leaderboard, never shown)</small></span><input name="school" maxlength="80" value="${esc(me?.school || "")}"></label>
+    <label><span>School, college or university <small>(optional, never shown to anyone)</small></span><input name="school" maxlength="80" value="${esc(me?.school || "")}"></label>
     <fieldset><legend>Subjects</legend><div class="seg-chips">${ctx.courses.map((c) => `<label class="chip cm-sub"><input type="checkbox" name="sub" value="${esc(c.slug)}" ${subs.has(c.slug) ? "checked" : ""}> ${esc(c.name)}</label>`).join("")}</div></fieldset>
     <label><span>About you <small>(optional)</small></span><textarea name="bio" maxlength="500" rows="2">${esc(me?.bio || "")}</textarea></label>
-    <label class="tl-fact"><input type="checkbox" class="tl-switch" name="lb" ${me?.on_leaderboards === false ? "" : "checked"}><span>Show me on friends', school and group leaderboards</span></label>
+    <label class="tl-fact"><input type="checkbox" class="tl-switch" name="lb" ${me?.on_leaderboards === false ? "" : "checked"}><span>Count my week in my group's and circle's shared totals</span></label>
     <label class="tl-fact"><input type="checkbox" class="tl-switch" name="tutor" ${me?.is_tutor ? "checked" : ""}><span>Offer to tutor my subjects</span></label>
     <label><span>Your rate, or "free" <small>(if tutoring)</small></span><input name="rate" maxlength="60" value="${esc(me?.tutor_rate || "")}" placeholder="e.g. Free, or £15 an hour"></label>
     <label class="tl-fact"><input type="checkbox" class="tl-switch" name="mentor" ${me?.is_mentor ? "checked" : ""}><span>Offer to mentor students a year or two behind me</span></label>
@@ -84,7 +90,7 @@ function profileForm(body, ctx, db, me, back) {
     const row = { display_name: f.get("name").trim(), school: f.get("school").trim() || null, subjects: f.getAll("sub").slice(0, 12), bio: f.get("bio").trim(), on_leaderboards: f.has("lb"), is_tutor: f.has("tutor"), tutor_rate: f.get("rate").trim(), is_mentor: f.has("mentor"), mentor_stage: f.get("stage").trim(), over_13: f.has("age"), updated_at: new Date().toISOString() };
     const { error } = me ? await db.from("community_profiles").update(row).eq("user_id", me.user_id) : await db.from("community_profiles").insert(row);
     if (error) { body.querySelector(".cm-err").textContent = error.message; return; }
-    ctx.toast(me ? "Saved." : "Welcome to the Gradify community."); const to = `#/community/${back === "profile" ? "chats" : back}`; if (location.hash === to) dispatchEvent(new HashChangeEvent("hashchange")); else location.hash = to;
+    ctx.toast(me ? "Saved." : "Welcome to the Gradify community."); const to = `#/community/${back === "profile" ? "stream" : back}`; if (location.hash === to) dispatchEvent(new HashChangeEvent("hashchange")); else location.hash = to;
   });
 }
 
@@ -118,8 +124,8 @@ function chatBox(el, C, room) {
   list.addEventListener("click", async (e) => {
     const li = e.target.closest(".cm-msg"); if (!li) return;
     if (e.target.closest("[data-del]")) { await C.db.from("chat_messages").delete().eq("id", li.dataset.id); li.remove(); }
-    if (e.target.closest("[data-report]")) { const why = prompt("What's wrong with this message? (optional)") ?? null; if (why === null) return; const { error } = await C.db.from("chat_reports").insert({ message_id: +li.dataset.id, reason: why.slice(0, 300) }); C.toast(error && !/duplicate/.test(error.message) ? esc(error.message) : "Reported. Thank you. Messages reported by several people are hidden straight away."); }
-    if (e.target.closest("[data-block]")) { if (!confirm("Block this person? You won't see their messages on this device.")) return; blocked.add(li.dataset.u); write("gradify.community.blocked", [...blocked]); list.querySelectorAll(`[data-u="${CSS.escape(li.dataset.u)}"]`).forEach((x) => x.remove()); }
+    if (e.target.closest("[data-report]")) { const why = await askText({ title: "Report this message", label: "What's wrong with it? (optional)", confirm: "Report", multiline: true, allowEmpty: true }); if (why === null) return; const { error } = await C.db.from("chat_reports").insert({ message_id: +li.dataset.id, reason: why.slice(0, 300) }); C.toast(error && !/duplicate/.test(error.message) ? esc(error.message) : "Reported. Thank you. Messages reported by several people are hidden straight away."); }
+    if (e.target.closest("[data-block]")) { if (!(await confirmDestructive({ title: "Block this person?", body: "You won't see their messages on this device.", confirm: "Block" }))) return; blocked.add(li.dataset.u); write("gradify.community.blocked", [...blocked]); list.querySelectorAll(`[data-u="${CSS.escape(li.dataset.u)}"]`).forEach((x) => x.remove()); }
   });
 }
 
@@ -132,10 +138,17 @@ async function chats(C) {
   sel.addEventListener("change", go); go();
 }
 
+// the shared week: one total for the group or your circle, and your part of it. Never a ranked list, never anyone
+// else's number (the server still returns rows; only the sum and your own row are shown).
 async function board(el, C, scope, empty) {
   const { data, error } = await C.db.rpc("leaderboard", { p_scope: scope });
   if (error) { el.innerHTML = `<p class="sub">${esc(error.message)}</p>`; return; }
-  el.innerHTML = data?.length > 1 || (data?.length && scope !== "friends") ? `<ol class="cm-board">${data.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="cm-rank">${i + 1}</span><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span>${Number(r.xp_week).toLocaleString("en-GB")} XP this week</span><span class="sub">${Number(r.xp_total).toLocaleString("en-GB")} in all</span></li>`).join("")}</ol>` : `<p class="sub">${empty}</p>`;
+  const rows = data || [], total = rows.reduce((a, r) => a + (Number(r.xp_week) || 0), 0), mine = Number(rows.find((r) => r.me)?.xp_week) || 0;
+  if (!total || rows.length < 2) { el.innerHTML = `<p class="sub">${esc(empty)}</p>`; return; }
+  const share = Math.round((mine / total) * 100);
+  el.innerHTML = `<div class="cm-shared"><b>${total.toLocaleString("en-GB")} XP</b><span class="sub">together this week, across ${rows.length} people</span>
+    <div class="cm-sharebar" role="img" aria-label="Your part: ${mine.toLocaleString("en-GB")} XP"><i style="width:${share}%"></i></div>
+    <span class="sub">${mine ? `You added ${mine.toLocaleString("en-GB")}. Every bit of it counts.` : "Anything you do this week adds to it."}</span></div>`;
 }
 
 async function groups(C) {
@@ -158,20 +171,18 @@ async function group(C, id) {
   chatBox(C.body.querySelector(".cm-gchat"), C, `group:${id}`);
   board(C.body.querySelector(".cm-gboard"), C, `group:${id}`, "No XP yet this week.");
   C.body.querySelector("[data-share]").addEventListener("click", () => { const t = `Join my Gradify study group "${g.name}": open Community → Study groups and enter the code ${g.code}`; if (navigator.share) navigator.share({ text: t, url: "https://getgradify.com/app.html#/community/groups" }).catch(() => {}); else navigator.clipboard?.writeText(t).then(() => C.toast("Copied.")); });
-  C.body.querySelector("[data-leave]")?.addEventListener("click", async () => { if (!confirm("Leave this group?")) return; await C.db.from("group_members").delete().eq("group_id", id).eq("user_id", C.me.user_id); location.hash = "#/community/groups"; });
-  C.body.querySelector("[data-close]")?.addEventListener("click", async () => { if (!confirm("Close this group for everyone? Its chat is deleted.")) return; await C.db.from("chat_messages").delete().eq("room", `group:${id}`); await C.db.from("study_groups").delete().eq("id", id); location.hash = "#/community/groups"; });
+  C.body.querySelector("[data-leave]")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Leave this group?", body: "You can join again if it's open, or be invited back.", confirm: "Leave the group" }))) return; await C.db.from("group_members").delete().eq("group_id", id).eq("user_id", C.me.user_id); location.hash = "#/community/groups"; });
+  C.body.querySelector("[data-close]")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Close this group for everyone?", body: "The group and its chat are deleted for every member.", confirm: "Close the group" }))) return; await C.db.from("chat_messages").delete().eq("room", `group:${id}`); await C.db.from("study_groups").delete().eq("id", id); location.hash = "#/community/groups"; });
 }
 
 async function friends(C) {
   const { data: fs } = await C.db.rpc("my_friends");
   C.body.innerHTML = `<div class="cm-grid"><article class="panel glass"><h3>Your friend code</h3><p class="cm-code">${esc(C.me.friend_code)}</p><p class="sub">Give it to friends so they can follow you.</p></article>
     <form class="panel glass cm-add"><h3>Follow a friend</h3><input name="code" required maxlength="10" placeholder="Their friend code" autocapitalize="characters"><button class="btn btn-primary lg btn-sm"><span>Follow</span></button><p class="sub cm-err" aria-live="polite"></p></form></div>
-    <div class="cm-grid"><article class="panel glass"><h3>Friends this week</h3><div class="cm-fboard"></div>${fs?.length ? `<p class="sub">Following: ${fs.map((f) => `${esc(f.display_name)} <button type="button" class="tl-mini" data-unf="${esc(f.user_id)}">Unfollow</button>`).join(" ")}</p>` : ""}</article>
-    <article class="panel glass"><h3>${C.me.school ? "Your school this week" : "School leaderboard"}</h3><div class="cm-sboard"></div></article></div>
-    <p class="sub">Leaderboards are always optional: switch yours off in <a href="#/community/profile">your profile</a>.</p>`;
-  board(C.body.querySelector(".cm-fboard"), C, "friends", "Follow a friend to see who's learning most this week.");
-  if (C.me.school) board(C.body.querySelector(".cm-sboard"), C, "school", "No one else from your school is here yet. Share Gradify with them.");
-  else C.body.querySelector(".cm-sboard").innerHTML = `<p class="sub">Add your school in <a href="#/community/profile">your profile</a> to see its leaderboard. It's only used for ranking, never shown.</p>`;
+    <div class="cm-grid"><article class="panel glass"><h3>Your circle this week</h3><div class="cm-fboard"></div>${fs?.length ? `<p class="sub">Following: ${fs.map((f) => `${esc(f.display_name)} <button type="button" class="tl-mini" data-unf="${esc(f.user_id)}">Unfollow</button>`).join(" ")}</p>` : ""}</article>
+</div>
+    <p class="sub">No rankings, ever: just what you're doing together. To leave your week out of the totals, switch it off in <a href="#/community/profile">your profile</a>.</p>`;
+  board(C.body.querySelector(".cm-fboard"), C, "friends", "Follow a friend to see what you're doing together this week.");
   C.body.querySelector(".cm-add").addEventListener("submit", async (e) => {
     e.preventDefault(); const err = e.target.querySelector(".cm-err");
     const { data } = await C.db.rpc("find_by_friend_code", { p_code: new FormData(e.target).get("code") });
@@ -191,7 +202,8 @@ async function helpers(C, kind) {
   const [{ data: list, error }, { data: reqs }] = await Promise.all([C.db.rpc("community_directory", { p_kind: kind, p_subject: subj }), C.db.from("help_requests").select("*").eq("kind", kind).order("created_at", { ascending: false }).limit(50)]);
   const name = (slug) => C.courses.find((c) => c.slug === slug)?.name || slug;
   const inbox = (reqs || []).filter((r) => r.to_user === C.me.user_id), sent = (reqs || []).filter((r) => r.from_user === C.me.user_id);
-  C.body.innerHTML = `<p class="sub">${kind === "tutor" ? "Learners and graduates offering to tutor. Ask for help with a topic and they reply here. Agree any lessons, and any payment, with a parent or guardian if you're under 18." : "Students a year or two ahead of you, offering advice on choosing courses, applications and getting through the year. Ask a question and they reply here."} Keep personal details private: Gradify blocks email addresses and phone numbers.</p>
+  const tip = kind === "tutor" ? await teachTip(C) : null;
+  C.body.innerHTML = `${tip ? `<p class="sub cm-teach" data-tip="${esc(tip.key)}">${esc(tip.line)} <a class="tl-mini" href="#/community/profile">Offer to tutor</a> <button type="button" class="btn btn-ghost pp-btn" data-notnow>Not now</button></p>` : ""}<p class="sub">${kind === "tutor" ? "Learners and graduates offering to tutor. Ask for help with a topic and they reply here. Agree any lessons, and any payment, with a parent or guardian if you're under 18." : "Students a year or two ahead of you, offering advice on choosing courses, applications and getting through the year. Ask a question and they reply here."} Keep personal details private: Gradify blocks email addresses and phone numbers.</p>
     <div class="cm-row"><label class="tl-sel">Subject <select data-subj><option value="">Every subject</option>${C.courses.map((c) => `<option value="${esc(c.slug)}" ${c.slug === subj ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select></label>${C.me[kind === "tutor" ? "is_tutor" : "is_mentor"] ? `<span class="pill-dark">You're offering to ${label}</span>` : `<a class="tl-mini" href="#/community/profile">Offer to ${label}</a>`}</div>
     ${inbox.length ? `<h2 class="lo-h">Asked of you</h2>${inbox.map((r) => reqHtml(r, true, name)).join("")}` : ""}
     ${sent.length ? `<h2 class="lo-h">Your questions</h2>${sent.map((r) => reqHtml(r, false, name)).join("")}` : ""}
@@ -208,7 +220,20 @@ async function helpers(C, kind) {
     if (error) { C.toast(esc(errText(error))); return; }
     C.toast("Sent."); helpers(C, kind);
   });
-  C.body.addEventListener("click", async (e) => { const b = e.target.closest("[data-withdraw]"); if (!b) return; await C.db.from("help_requests").delete().eq("id", b.dataset.withdraw); helpers(C, kind); });
+  C.body.addEventListener("click", async (e) => {
+    const n = e.target.closest("[data-notnow]");
+    if (n) { const k = n.closest("[data-tip]").dataset.tip; write(TEACH_NOT_NOW, [...read(TEACH_NOT_NOW, []), k].slice(-50)); n.closest("[data-tip]").remove(); globalThis.gradifyConsent?.event("teach_suggestion_dismissed", {}); return; }
+    const b = e.target.closest("[data-withdraw]"); if (!b) return; await C.db.from("help_requests").delete().eq("id", b.dataset.withdraw); helpers(C, kind);
+  });
+}
+// Generosity Intelligence (strategy minutes §15, §29; kit/wallet/skill.js): when something is mastered, one quiet,
+// optional line offering to tutor it. Only for someone not already tutoring, and "Not now" means not again for that.
+const TEACH_NOT_NOW = "gradify.teach.notnow";
+async function teachTip(C) {
+  if (C.me.is_tutor) return null;
+  const names = Object.fromEntries((C.courses || []).map((c) => [c.slug, c.name]));
+  const [attempts, skills] = await Promise.all([C.store.listAttempts?.(800).catch(() => []) ?? [], FLAGS.skillChecks ? C.db.rpc("skill_checks_mine").then((r) => r.data || [], () => []) : []]);
+  return teachSuggestion({ skills, subjects: assessedSummary(attempts || [], { names }).subjects, ready: credentialReady, dismissed: read(TEACH_NOT_NOW, []) });
 }
 const STATUS = { open: "Waiting for a reply", answered: "Answered", accepted: "Accepted", declined: "Declined" };
 function reqHtml(r, toMe, name) {

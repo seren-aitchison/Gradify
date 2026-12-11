@@ -1,0 +1,28 @@
+{
+ "id": "bio-glucose-factors-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diabetes and measuring glucose concentration",
+ "title": "What raises and lowers blood glucose",
+ "caption": "After a carbohydrate meal, blood glucose rises above the normal range; insulin brings it back. During exercise, muscles use more glucose and it falls; glucagon brings it back.",
+ "alt": "A line graph of blood glucose over time with a green band for the normal range. The line rises after a plate of food, returns, then dips when a figure exercises, and returns again.",
+ "description": [
+  "Carbohydrate meal.",
+  "Exercise.",
+  "Normal range."
+ ],
+ "template": "glucoseFactorsAL",
+ "labels": [
+  "carbohydrate meal",
+  "exercise",
+  "normal range"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "both",
+   "text": "meals raise it, exercise lowers it"
+  }
+ ]
+}

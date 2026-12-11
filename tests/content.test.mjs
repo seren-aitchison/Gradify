@@ -387,7 +387,8 @@ test("publish: AI-checked and expert-reviewed drafts become a labelled course un
   assert.ok(r.skipped.some((x) => /gates-passed/.test(x)) && r.skipped.some((x) => /expert-required/.test(x)) && r.skipped.some((x) => /already published a lesson with this title/.test(x)));
   const notes = readFileSync(join(dir, "notes/u15.js"), "utf8"), pub = readFileSync(join(dir, "published.js"), "utf8");
   assert.match(notes, /## Prokaryotes up close\nTIER: AI-checked\n/);
-  assert.match(pub, /"n": 15/); assert.match(pub, /15\. Specification lessons\\n> /);
+  assert.match(pub, /"n": 15/); assert.match(pub, /15\. GCSE Biology\\n> Cell biology\\n/);   // named for its level, a module per specification topic
+  assert.match(pub, /"title": "GCSE Biology"/);
   for (const f of ["syllabus.js", "ids.js", "qa.js", "course.js"]) assert.match(readFileSync(join(dir, f), "utf8"), /from "\.\/published\.js"/, `${f} imports the published unit`);
   assert.match(readFileSync(join(dir, "course.js"), "utf8"), /\.\.\.\(PUBLISHED\.id \? \[PUBLISHED\.id\] : \[\]\)\]/);
   // a second publish with nothing new changes nothing, and keeps the ids
@@ -635,7 +636,7 @@ test("status ladder: frameworks by country, requirements by the highest rung rea
   const { ladder, LADDER } = await import("../scripts/content/report.mjs");
   const L = ladder(), uk = L.frameworks.find((c) => c.country === "United Kingdom");
   assert.equal(uk.subjects.find((x) => x.subject === "biology").stage, "spec imported");
-  assert.equal(uk.subjects.find((x) => x.subject === "maths").stage, "not researched", "unknown stays unknown");
+  assert.equal(uk.subjects.find((x) => x.subject === "english").stage, "not researched", "unknown stays unknown");
   assert.ok(L.frameworks.filter((c) => c.country !== "United Kingdom").every((c) => c.subjects.every((x) => x.stage === "not researched")));
   const c = L.requirements["aqa-gcse-biology"];
   assert.deepEqual(Object.keys(c), LADDER.slice(2));
@@ -933,7 +934,7 @@ test("the content factory: a template carries everything an external model needs
 test("the library's standard is measured per course and per lesson, without changing anything", async () => {
   const { measure, table } = await import("../scripts/content/standards.mjs");
   const m = await measure({ courses: ["biology"] });
-  assert.equal(m.rows[0].lessons, 391); assert.equal(m.lessons.length, 391);
+  assert.equal(m.rows[0].lessons, 956); assert.equal(m.lessons.length, 956);
   assert.ok(m.rows[0].topicsMet <= m.rows[0].topics && m.rows[0].lessonsMet <= m.rows[0].lessons);
   assert.match(table(m), /^\| Course \| Lessons \| Flashcards/);
 });

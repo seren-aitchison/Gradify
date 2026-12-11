@@ -1,0 +1,45 @@
+{
+ "id": "bio-gcse-phloem",
+ "renderer": "section",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell specialisation",
+ "title": "Phloem: tubes of living cells",
+ "caption": "Phloem cells are joined end to end into tubes that carry dissolved sugars. The end walls between them have pores (sieve plates), so cell sap can flow from one cell to the next. A companion cell beside each one supports it.",
+ "alt": "Two phloem cells stacked into a tube, with a perforated end wall between them, and a narrower companion cell beside each one containing a nucleus.",
+ "description": [
+  "Phloem cells are joined end to end to make a tube.",
+  "The end walls have pores (sieve plates) that let sap through.",
+  "Phloem cells have no nucleus; a companion cell beside each one supports it."
+ ],
+ "template": "phloem",
+ "labels": [
+  "sieve tube element",
+  "sieve plate",
+  "companion cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sieveHasPlates",
+   "text": "the end walls have pores (sieve plates)"
+  },
+  {
+   "type": "fact",
+   "id": "sieveNoNucleus",
+   "text": "the phloem cell has no nucleus"
+  },
+  {
+   "type": "fact",
+   "id": "companionNucleus",
+   "text": "the companion cell has a nucleus"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Transport in plants"
+  }
+ ]
+}

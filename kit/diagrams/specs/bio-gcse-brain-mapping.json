@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-brain-mapping",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The brain",
+ "title": "How scientists map the brain",
+ "caption": "Scientists have worked out what each brain region does by studying people with brain damage, by stimulating parts of the brain, and with MRI scans.",
+ "alt": "A picture of brain mapping (linking regions to functions) at the top, linked to pictures of: brain damage (what can't they do?); stimulation (what happens?); MRI scans (which areas are active?).",
+ "description": [
+  "Study patients with damage to one area, and see which functions are affected.",
+  "Stimulate an area, and see what the person feels or does.",
+  "MRI scans show the brain's structure and, as fMRI, which areas are active during a task."
+ ],
+ "template": "pic_brainMapping",
+ "labels": [
+  "brain mapping",
+  "brain damage",
+  "stimulation",
+  "MRI scans"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

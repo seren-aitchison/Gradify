@@ -1,6 +1,7 @@
 // Gradify Intelligence in the browser: gather the learner's evidence once from their store (this device or their
 // account, which every Gradify site shares) and build the whole model: memory, predictions, priorities, today's plan,
 // missed sessions and the event stream. Each screen in LifeOS reads the same model, so they always agree.
+import { agreedMinutes } from "./signals.js";
 import { learnerMemory, predictions, eventStream, dayKey, DAY } from "./memory.js";
 import { prioritise } from "./priority.js";
 import { planDay, reschedule, intelOf } from "./schedule.js";
@@ -12,6 +13,7 @@ import { weightedGraph, usable } from "./graph.js";
 import { cardNeeds } from "./cardgen.js";
 import { teachingExperiments } from "./experiments.js";
 import { objectiveReadiness } from "./readiness.js";
+import { reentry, rampMinutes } from "./daily.js";
 
 /**
  * @param {object} store the app's store
@@ -25,7 +27,14 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
     store.listDocuments().catch(() => []), store.listBlocks(from, to).catch(() => []), store.listEvents?.(800).catch(() => []) ?? [],
   ]);
   const learner = learnerOf(profile), chosen = intelOf(learner);
-  const dailyMinutes = profile.daily_minutes || 20;
+  // the Re-entry Ramp (kit/intel/daily.js): after a gap, shorter days for a week or two, never announced
+  const ramp = reentry([...activity.map((a) => a.at || a.created_at), ...reviews.map((r) => r.at || r.created_at)].filter(Boolean).map((t) => dayKey(Date.parse(t))), now);
+  // an Alter Ego day (kit/cards/wellbeing): today's drill is 5 minutes, whatever the plan said
+  const alterDay = learner.wellbeing?.alter?.day === dayKey(now);
+  // a lighter day the learner said yes to (kit/intel/state.js applyOffer): today only, back to normal tomorrow
+  const lighter = learner.lighter?.day === dayKey(now) ? { minutes: learner.lighter.minutes || 5 } : null;
+  // and what the learner agreed to on Today's signals (kit/intel/signals.js): a light day, a dose to try, a Fade
+  const dailyMinutes = agreedMinutes(rampMinutes(profile.daily_minutes || 20, alterDay ? { minutes: 5 } : lighter || ramp), chosen.signals || {}, now);
   const concepts = learnerMemory({ cards, reviews, docs, examDate: profile.exam_date || null, now });
   const preds = predictions({ concepts, cards, reviews, blocks, examDate: profile.exam_date || null, dailyMinutes, now });
   const today = dayKey(now);
@@ -55,7 +64,7 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
   const todays = blocks.filter((b) => b.day === today);
   const plannedMins = todays.filter((b) => (b.cal || "study") === "study").reduce((a, b) => a + b.end_min - b.start_min, 0);
   const plan = planDay({ items: prio.items, day: today, minutes: Math.max(0, dailyMinutes - plannedMins), intel, existing: todays, now });
-  const missed = reschedule({ blocks, minutes: dailyMinutes, intel, now });
+  const missed = reschedule({ blocks: blocks.map((b) => ({ ...b, m: chosen.bmeta?.[b.id] || {} })), minutes: dailyMinutes, intel, now });
   // the ledger adds what the tables can't show (abandoned sessions, forgetting, stages reached, recommendations followed)
   const LEDGER_ONLY = ["session_abandoned", "forgotten", "stage_reached", "misconception_fixed", "recommendation_followed", "mode_changed", "autopilot_change", "change_undone", "plan_accepted", "tell_applied", "calendar_synced", "notification_opened"];
   const events = [...eventStream({ cards, reviews, activity, blocks, now }), ...(ledger || []).filter((e) => LEDGER_ONLY.includes(e.event))].sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
@@ -67,5 +76,5 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
     teaching: teachingExperiments({ ledger: ledger || [], attempts: answers, now }),
     readiness: objectiveReadiness({ attempts: answers, cards, concepts, examDate: profile.exam_date || null, titles, now }),
   };
-  return { v3, cal, edges, debts, chosen, now, profile, learner, intel, dailyMinutes, cards, reviews, activity, docs, blocks, concepts, preds, prio, plan, missed, events, ledger: ledger || [], deadlines, today };
+  return { ramp, v3, cal, edges, debts, chosen, now, profile, learner, intel, dailyMinutes, cards, reviews, activity, docs, blocks, concepts, preds, prio, plan, missed, events, ledger: ledger || [], deadlines, today };
 }

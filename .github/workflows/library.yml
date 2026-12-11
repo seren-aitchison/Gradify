@@ -1,0 +1,32 @@
+# Library refresh (docs/LIBRARY.md), approved by the owner on 3 Dec 2026. Every two hours, and on demand, the whole
+# "Test and deploy" pipeline (ci.yml) runs on the latest main: every required test and the signed-in journey, then
+# the deploy, which rebuilds the student library's pages from approved packs only (scripts/build-library.mjs reads
+# library_published, which holds nothing but moderator-approved content). If any required check fails, nothing is
+# deployed and the live site stays as it was. Approvals appear, and taken-down sets disappear from the static site,
+# within about two hours; each set's page also re-checks on load and hides itself at once.
+#   - latest main: a scheduled run always uses the default branch's newest commit
+#   - no races: runs of this workflow queue (never two at once), and every deploy, scheduled, manual or from a push,
+#     shares the "pages" concurrency group in ci.yml, which queues rather than cancels
+#   - visible: each run is in the Actions tab with the library step's output in its summary; GitHub emails the
+#     owner when a scheduled run fails
+name: Library refresh
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: library-refresh
+  cancel-in-progress: false
+
+jobs:
+  pipeline:
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

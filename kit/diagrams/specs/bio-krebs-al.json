@@ -1,0 +1,30 @@
+{
+ "id": "bio-krebs-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The link reaction and the Krebs cycle",
+ "title": "The Krebs cycle",
+ "caption": "Acetylcoenzyme A reacts with a 4-carbon molecule, releasing coenzyme A and forming a 6-carbon molecule. In a series of oxidation-reduction reactions, the 6-carbon molecule loses two carbon dioxide molecules and the 4-carbon molecule is regenerated. Each turn makes reduced coenzymes (three reduced NAD and one reduced FAD) and one ATP by substrate-level phosphorylation.",
+ "alt": "A cycle of four panels: two blue circles joining four pink circles, with the words CoA released; six pink circles; two grey circles marked 2 CO₂ with the words ATP, reduced NAD and reduced FAD; four pink circles marked regenerated, with an arrow back to the first panel.",
+ "description": [
+  "Acetylcoenzyme A + a 4-carbon molecule → a 6-carbon molecule.",
+  "Oxidation-reduction reactions remove carbon dioxide.",
+  "Reduced NAD, reduced FAD and ATP are made.",
+  "The 4-carbon molecule is regenerated."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_krebsCycleAL",
+ "labels": [
+  "acetylcoenzyme A",
+  "six-carbon molecule",
+  "oxidation-reduction reactions",
+  "four-carbon molecule"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the cycle returns to its start"
+  }
+ ]
+}

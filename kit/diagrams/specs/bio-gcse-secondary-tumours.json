@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-secondary-tumours",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cancer",
+ "title": "How a cancer spreads to form secondary tumours",
+ "caption": "Cells break away from a malignant primary tumour, here in a lung, and are carried in the blood to other parts of the body, where they settle and grow into secondary tumours: here in the liver, the brain and a leg bone.",
+ "alt": "An outline of a person with a dark tumour in the right lung. Dashed red lines with arrows lead from it to the liver, the brain and the thigh, where smaller dark tumours have formed.",
+ "description": [
+  "Primary tumour: in a lung.",
+  "Cells carried in the blood.",
+  "Secondary tumours: liver, brain, bone."
+ ],
+ "template": "secondaryTumours",
+ "labels": [
+  "primary tumour",
+  "blood",
+  "secondary tumours"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "spreadsAway",
+   "text": "the secondary tumours are in other parts of the body"
+  }
+ ]
+}

@@ -7,6 +7,9 @@ import { useTool, backLink, takePicked, lessonPicker, factKey, esc } from "./too
 import { parseDeck, cardHtml, suggestCards, clozeAt, imagesIn } from "./cards.js";
 import { deck as loadDeck, saveDeck, deleteDeck, schedules, saveSchedule, addImage, imageUrls, uid } from "./store.js";
 import { schedule, preview, isDue, fmtInterval, RATINGS } from "../learning/srs.js";
+import { takeContext, fromBanner } from "../ui/create.js";
+import { flowSignal } from "../ui/workflow.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const STARTER = `# My flashcards
 Type a card on each line. Notes without a card are fine too: Gradify can suggest cards for them.
@@ -27,9 +30,18 @@ export async function renderCardMaker(view, ctx, [id = "new", mode]) {
   if (!d) {
     const newId = uid("d");
     if (!(await useTool("cards", newId, ctx, view))) return;
-    const picked = takePicked();
-    d = saveDeck({ id: newId, title: picked.length ? `${picked[0].lesson}` : "My flashcards", text: picked.length ? `# ${picked[0].lesson}\n${picked.map(lineOf).join("\n")}\n` : STARTER, style: "card" });
+    const picked = takePicked(), from = takeContext("cards");
+    // opened from a lesson's Create: the deck is named for it, starts with its facts, and remembers where it came from
+    d = saveDeck({ id: newId, title: picked.length ? `${picked[0].lesson}` : from?.lessonTitle || "My flashcards", text: picked.length ? `# ${picked[0].lesson}\n${picked.map(lineOf).join("\n")}\n` : STARTER, style: "card", ...(from ? { from } : {}) });
+    if (from) flowSignal({ k: "cards", coursePath: from.coursePath, lesson: from.lesson });
     history.replaceState(null, "", `#/tools/cards/${d.id}`);
+    // the lesson's facts were all prose (no terms, formulas or bold leads): they're notes, so the deck would have no
+    // cards. Gradify suggests cards from them straight away, rather than opening an empty deck.
+    if (picked.length && !parseDeck(d.text).length) {
+      const s = await suggestCards(d.text);
+      const note = s.length ? "# Cards suggested from the lesson's key points: edit or delete any of them." : "# The lesson's points are notes here. Example cards below: turn the notes into cards like these.";
+      d = saveDeck({ ...d, text: `${d.text.replace(/\s*$/, "")}\n\n${note}\n${s.length ? s.join("\n") : STARTER}\n` });
+    }
   }
   if (mode === "review") return review(view, ctx, d);
   return editor(view, ctx, d);
@@ -46,7 +58,7 @@ function lineOf(f) {
 }
 
 async function editor(view, ctx, d) {
-  view.innerHTML = `<div class="tl tl-wide">${backLink()}
+  view.innerHTML = `<div class="tl tl-wide">${backLink()}${fromBanner(d.from)}
     <div class="tl-mhead"><input class="tl-title" value="${esc(d.title)}" aria-label="Deck title">
       <div class="tl-bar"><span class="tl-seg" role="radiogroup" aria-label="How to review">${["card", "inline"].map((s) => `<button type="button" role="radio" aria-checked="${d.style === s}" data-style="${s}">${s === "card" ? "Card" : "Inline"}</button>`).join("")}</span>
         <a class="btn btn-primary lg btn-sm" href="#/tools/cards/${esc(d.id)}/review"><span>Review</span></a>
@@ -131,7 +143,7 @@ async function editor(view, ctx, d) {
       }
     }
   });
-  view.querySelector('[data-act="delete"]').addEventListener("click", () => { if (confirm(`Delete "${d.title}" and its review history? This can't be undone.`)) { deleteDeck(d.id); location.hash = "#/tools"; } });
+  view.querySelector('[data-act="delete"]').addEventListener("click", async () => { if (await confirmDestructive({ title: `Delete "${d.title}"?`, body: "The deck and its review history go for good.", confirm: "Delete the deck" })) { deleteDeck(d.id); location.hash = "#/tools"; } });
   paint();
 }
 

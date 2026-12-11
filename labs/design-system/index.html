@@ -12,7 +12,7 @@
 -->
 <script>
   // the same rule as kit/core/theme-boot.js: follow the device unless a light or dark choice was made
-  (function () { var q = new URLSearchParams(location.search).get("theme"); var t = q === "light" || q === "dark" ? q : matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"; document.documentElement.dataset.theme = t; })();
+  (function () { var q = new URLSearchParams(location.search).get("theme"); var t = q === "dark" ? "dark" : "light"; document.documentElement.dataset.theme = t; })();
 </script>
 <link rel="stylesheet" href="../../kit/styles/system.css">
 <style>

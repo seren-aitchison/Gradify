@@ -102,7 +102,7 @@ for (const { c, dir, counts } of SUBJECTS) {
         assert.ok(all.length >= 4, `${at}: at least four questions`);
         assert.ok(all.some((q) => q.d === 3), `${at}: a reasoning question`);
         assert.ok(new Set(all.map((q) => q.d)).size >= 2, `${at}: two or more levels`);
-        for (const q of L.tasks) if (q.type !== "short") assert.ok(q.why?.length > 20, `${at}: "${q.q}" explains its answer`);
+        for (const q of L.tasks) if (q.type !== "short" && q.type !== "exam") assert.ok(q.why?.length > 20, `${at}: "${q.q}" explains its answer`);   // short and exam questions explain with their model answer and mark scheme
       }
     }
   });

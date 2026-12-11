@@ -1,0 +1,30 @@
+{
+ "id": "bio-mass-flow-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Translocation in the phloem",
+ "title": "The mass flow hypothesis",
+ "caption": "At the source, companion cells actively load sucrose into the sieve tubes, using ATP. This lowers the water potential in the sieve tubes, so water enters from the xylem by osmosis, raising the hydrostatic pressure. The solution flows by mass flow towards the sink, where the pressure is lower. At the sink, sucrose is removed and used in respiration or stored.",
+ "alt": "Four numbered panels: a green leaf cell next to a sieve tube with orange sucrose dots and ATP; blue arrows of water entering the sieve tube from a xylem vessel above; a sieve tube with an arrow from high pressure to low; sucrose leaving the end of a sieve tube into a brown storage organ.",
+ "description": [
+  "Source: sucrose actively loaded into the sieve tubes.",
+  "Water enters from the xylem by osmosis.",
+  "Higher hydrostatic pressure causes mass flow to the sink.",
+  "Sink: sucrose unloaded for respiration or storage."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_massFlowAL",
+ "labels": [
+  "sucrose loaded at the source",
+  "water enters by osmosis",
+  "mass flow",
+  "sucrose is removed"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

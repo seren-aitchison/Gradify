@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-body-barriers",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Human defence systems",
+ "title": "The body's first lines of defence",
+ "caption": "Before the immune system acts, non-specific defences stop many pathogens getting in: the skin, the nose, the trachea and bronchi, and the stomach.",
+ "alt": "A picture of non-specific defences (keep pathogens out) at the top, linked to pictures of: skin (a barrier); nose (mucus traps them); trachea and bronchi (mucus and cilia); stomach (acid).",
+ "description": [
+  "These defences work against any pathogen, so they are called non-specific.",
+  "Skin: a continuous physical barrier that pathogens can't easily cross.",
+  "Nose: mucus traps pathogens, and cilia push it out.",
+  "Trachea and bronchi: mucus traps pathogens, and cilia move the mucus up to the throat.",
+  "Stomach: its acid stops most swallowed pathogens from growing."
+ ],
+ "template": "pic_bodyBarriers",
+ "labels": [
+  "non-specific defences",
+  "skin",
+  "nose",
+  "trachea and bronchi",
+  "stomach"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

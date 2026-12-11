@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-key-photosynthesis",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: energy and the cycling of matter",
+ "title": "Photosynthesis",
+ "caption": "Plants and algae use light energy to turn carbon dioxide and water into glucose, giving off oxygen.",
+ "alt": "Numbered picture panels joined by arrows: 1, light (from the Sun); 2, carbon dioxide and water (taken in); 3, glucose (made in chloroplasts); 4, oxygen (released).",
+ "description": [
+  "Light from the Sun is absorbed by chlorophyll.",
+  "Carbon dioxide and water are taken in.",
+  "Glucose is made in the chloroplasts.",
+  "Oxygen is released."
+ ],
+ "template": "pic_keyPhotosynthesis",
+ "labels": [
+  "light",
+  "carbon dioxide and water",
+  "glucose",
+  "oxygen"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

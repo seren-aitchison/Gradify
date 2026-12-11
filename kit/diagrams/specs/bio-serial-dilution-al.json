@@ -1,0 +1,30 @@
+{
+ "id": "bio-serial-dilution-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 6: antimicrobial substances",
+ "title": "Serial dilution and colony counts",
+ "caption": "A broth culture treated with an antimicrobial substance is serially diluted: 1 cm³ into 9 cm³ of sterile broth gives a 1/10 dilution, and repeating gives 1/100, 1/1000 and so on. A lawn plate is spread from each dilution and incubated. A plate with about 20 to 100 separate colonies is counted; each colony grew from one bacterium, so the count is scaled up by the volume and dilution to give the population density.",
+ "alt": "Four numbered panels: a yellow bottle of broth; four test tubes, each paler than the last, with curved arrows from each tube to the next; three agar plates with the word incubate; an agar plate with brown dots and the words 20–100.",
+ "description": [
+  "Start with the treated broth culture.",
+  "Serial dilution: 1 cm³ into 9 cm³ each step.",
+  "Spread a lawn plate from each dilution and incubate.",
+  "Count a plate with 20–100 separate colonies and scale up."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_serialDilutionAL",
+ "labels": [
+  "broth culture",
+  "serial dilution",
+  "lawn plate",
+  "separate colonies"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

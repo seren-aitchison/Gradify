@@ -1,0 +1,128 @@
+{
+ "id": "bio-gcse-amylase-ph-graph",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Investigating amylase and pH",
+ "title": "Rate of amylase activity at different pH",
+ "caption": "AQA's trial at 35 °C: the starch was broken down in 29 s at pH 5, 46 s at pH 6 and 160 s at pH 7, and not within 300 s at pH 8. As rates (1000 ÷ time) these are 34.5, 21.7 and 6.3, and under 3.3 at pH 8.",
+ "alt": "A graph of rate, 1000 divided by time in seconds, against pH from 5 to 8. Points: 34.5 at pH 5, 21.7 at pH 6, 6.3 at pH 7, and below 3.3 at pH 8. A curve of best fit falls as the pH rises.",
+ "description": [
+  "pH 5: 29 s, so the rate is 1000 ÷ 29 = 34.5.",
+  "pH 6: 46 s, rate 21.7.",
+  "pH 7: 160 s, rate 6.3.",
+  "pH 8: not finished in 300 s, so the rate was below 3.3.",
+  "Of the pH values tested, the amylase worked fastest at pH 5."
+ ],
+ "range": {
+  "x": [
+   4.6,
+   8.4
+  ],
+  "y": [
+   0,
+   40
+  ]
+ },
+ "ticks": [
+  [
+   5,
+   6,
+   7,
+   8
+  ],
+  [
+   0,
+   10,
+   20,
+   30,
+   40
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "pH",
+  "rate (1000 ÷ time in s)"
+ ],
+ "curves": [
+  {
+   "expr": "36/(1+exp(2.2*(x-6.25)))",
+   "colour": "a1",
+   "domain": [
+    5,
+    8
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 5,
+   "y": 34.5,
+   "label": "34.5",
+   "colour": "a2"
+  },
+  {
+   "x": 6,
+   "y": 21.7,
+   "label": "21.7",
+   "colour": "a2"
+  },
+  {
+   "x": 7,
+   "y": 6.3,
+   "label": "6.3",
+   "colour": "a2"
+  },
+  {
+   "x": 8,
+   "y": 3.3,
+   "label": "under 3.3",
+   "colour": "a2",
+   "dx": -20,
+   "dy": -14
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "36/(1+exp(2.2*(x-6.25)))",
+   "x": 5,
+   "between": [
+    31,
+    37
+   ],
+   "name": "the fit is close to the measured rate at pH 5 (34.5)"
+  },
+  {
+   "type": "value",
+   "expr": "36/(1+exp(2.2*(x-6.25)))",
+   "x": 6,
+   "between": [
+    19,
+    25
+   ],
+   "name": "the fit is close to the measured rate at pH 6 (21.7)"
+  },
+  {
+   "type": "value",
+   "expr": "36/(1+exp(2.2*(x-6.25)))",
+   "x": 8,
+   "between": [
+    0,
+    3.3
+   ],
+   "name": "at pH 8 the fit is below 3.3, as the starch was not broken down in 300 s"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 1: how temperature affects an enzyme's rate"
+  }
+ ]
+}

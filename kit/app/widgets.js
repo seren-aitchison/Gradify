@@ -31,9 +31,10 @@ const SMALL = [
     render: (d) => { const r = d.m.preds.readiness; return small(d.w, { label: "Readiness", value: d.m.concepts.length ? pct(r.value) : "–", sub: d.m.concepts.length ? `likely ${pct(r.low)}–${pct(r.high)}` : "Answer a few cards", href: "#/intel" }); } },
   { id: "s-due", name: "Due now", icon: "layers", what: "Cards due, and how long they'll take.",
     render: (d) => small(d.w, { label: "Due now", value: n0(d.m.preds.dueCards), sub: d.m.preds.dueCards ? `about ${Math.max(1, Math.ceil((d.m.preds.dueCards * 25) / 60))} min · tap to start` : "You're caught up", href: "#/study" }) },
-  { id: "s-streak", name: "Streak", tone: "orange", icon: "flame", what: "Days in a row, with this week's days.",
-    render: (d) => { const days = Array.from({ length: 7 }, (_, k) => dayKey(Date.now() - (6 - k) * DAY)); const by = d.s.byDay || {};
-      return small(d.w, { label: "Streak", value: `${d.streak}<small> ${d.streak === 1 ? "day" : "days"}</small>`, sub: by[d.m.today] ? "Done today" : d.streak ? "Study today to keep it" : "Start one today", href: "#/progress", extra: `<span class="wd-dots">${days.map((k) => `<i class="${by[k] ? "on" : ""}"></i>`).join("")}</span>` }); } },
+  // Momentum, not a streak (strategy minutes §19): the id stays "s-streak" so learners' saved boards keep the widget
+  { id: "s-streak", name: "Momentum", tone: "green", icon: "sparkles", what: "How many of the last 14 days you studied. A missed day never resets it.",
+    render: (d) => { const mo = { n: 0, of: 14, spark: [], line: "", ...(d.mo || d.momentum || {}) }; mo.n ??= mo.days;
+      return small(d.w, { label: "Momentum", value: `${mo.n}<small> of ${mo.of} days</small>`, sub: esc(mo.line), href: "#/progress", extra: `<span class="wd-dots">${mo.spark.map((on) => `<i class="${on ? "on" : ""}"></i>`).join("")}</span>` }); } },
   { id: "s-deadline", name: "Next deadline", tone: "pink", icon: "calendar", what: "Days to your next exam or deadline.",
     render: (d) => { const x = d.m.deadlines.slice().sort((a, b) => a.day.localeCompare(b.day))[0]; const n = x ? daysTo(x.day, d.m.today) : null;
       return small(d.w, { label: x ? (x.kind === "exam" ? "Next exam" : "Next deadline") : "Deadlines", value: x ? `${n}<small> ${n === 1 ? "day" : "days"}</small>` : "–", sub: x ? esc(x.title) : "Tell Gradify your dates", href: "#/plan" }); } },
@@ -60,7 +61,7 @@ const WIDE = [
   { id: "w-upcoming", name: "Your upcoming learning", icon: "clock", what: "The rest of today: what's planned, and what Gradify suggests.",
     render: (d) => { const m = d.m, nowMin = new Date().getHours() * 60 + new Date().getMinutes();
       const rows = [...m.blocks.filter((b) => b.day === m.today && b.end_min > nowMin && b.cal !== "allday").map((b) => ({ ...b, mine: true })), ...m.plan.blocks.map((b) => ({ ...b, suggested: true }))].sort((a, b) => a.start_min - b.start_min).slice(0, 6);
-      return shell(d.w, rows.length ? `<ol class="wd-tl">${rows.map((b) => `<li class="${b.suggested ? "sug" : ""} ${b.kind === "break" ? "brk" : ""}"><time>${hhmm(b.start_min)}</time><b>${esc(b.title)}</b><em>${b.end_min - b.start_min} min${b.suggested ? " · suggested" : b.done ? " · done" : ""}</em></li>`).join("")}</ol>${m.plan.blocks.some((b) => b.kind !== "break" && b.kind !== "wrap") ? `<button type="button" class="cp-pill dark wd-act" data-accept-today>Add suggestions to today</button>` : ""}` : `<p class="wd-empty">Nothing left today. ${chip("#/plan/tomorrow", "Plan tomorrow")}</p>`, { link: chip("#/plan", "Smart Plan") }); } },
+      return shell(d.w, rows.length ? `<ol class="wd-tl">${rows.map((b) => `<li class="${b.suggested ? "sug" : ""} ${b.kind === "break" ? "brk" : ""}"><time>${hhmm(b.start_min)}</time><b>${esc(b.title)}</b><em>${b.end_min - b.start_min} min${b.suggested ? " · suggested" : b.done ? " · done" : ""}</em>${b.mine && !b.done && (b.cal || "study") === "study" ? `<button type="button" class="next-tick wd-tick" data-block-done="${esc(b.id)}" aria-label="Mark done: ${esc(b.title)}" title="Mark done">${icon("check")}</button>` : ""}</li>`).join("")}</ol>${m.plan.blocks.some((b) => b.kind !== "break" && b.kind !== "wrap") ? `<button type="button" class="cp-pill dark wd-act" data-accept-today>Add suggestions to today</button>` : ""}` : `<p class="wd-empty">Nothing left today. ${chip("#/plan/tomorrow", "Plan tomorrow")}</p>`, { link: chip("#/plan", "Smart Plan") }); } },
   { id: "w-answers", name: "Answers, day by day", icon: "trend", what: "How much you've revised each day this week.",
     render: (d) => { const days = Array.from({ length: 7 }, (_, k) => { const t = Date.now() - (6 - k) * DAY; return { k: dayKey(t), l: new Date(t).toLocaleDateString("en-GB", { weekday: "narrow" }), n: 0 }; }); const at = Object.fromEntries(days.map((x) => [x.k, x]));
       for (const r of d.m.reviews) { const x = at[dayKey(Date.parse(r.reviewed_at))]; if (x) x.n++; } const max = Math.max(1, ...days.map((x) => x.n));
@@ -116,7 +117,7 @@ const BIG = [
     render: (d) => { const st = [["new", "Not started"], ["seen", "Seen"], ["understood", "Understood"], ["retained", "Retained"], ["applied", "Applied"]];
       return shell(d.w, d.m.concepts.length ? `<div class="wd-funnel">${st.map(([k, l], i) => `<span class="s${i}"><b>${d.m.concepts.filter((c) => c.stage === k).length}</b><em>${l}</em></span>`).join("")}</div><p class="wd-sub2">Concepts move up only on evidence: right answers, kept over time, used on new problems.</p>` : `<p class="wd-empty">Your concepts appear here as you study.</p>`, { link: chip("#/knowledge", "My Knowledge") }); } },
   { id: "b-heat", name: "Last 16 weeks", icon: "calendar", what: "Every day you studied, across Gradify.",
-    render: (d) => shell(d.w, d.heat, { link: chip("#/progress", "Progress"), sub: `Best streak ${d.s.longest || 0} days` }) },
+    render: (d) => shell(d.w, d.heat, { link: chip("#/progress", "Progress"), sub: `${d.s.learningDays || 0} learning days` }) },
   { id: "b-coming", name: "Coming up", icon: "calendar", what: "Exams, deadlines and calendar events in the next two weeks.",
     render: (d) => { const m = d.m, end = dayKey(Date.now() + 14 * DAY);
       const items = m.blocks.filter((b) => b.day >= m.today && b.day <= end && ["exam", "deadline", "ext-exam", "ext-deadline", "away"].includes(b.cal)).sort((a, b) => a.day.localeCompare(b.day)).slice(0, 6);

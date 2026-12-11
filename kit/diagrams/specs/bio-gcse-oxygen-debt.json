@@ -1,0 +1,118 @@
+{
+ "id": "bio-gcse-oxygen-debt",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Respiration and exercise",
+ "title": "Oxygen uptake before, during and after exercise",
+ "caption": "Illustrative curve. At rest oxygen uptake is low. When exercise starts it rises, but takes time to meet the muscles' demand, so they also respire anaerobically. When exercise stops, uptake stays high for several minutes and falls slowly: this extra oxygen repays the oxygen debt.",
+ "alt": "A graph of oxygen uptake against time in minutes. It is flat and low from 0 to 2 minutes, rises quickly to a high level during exercise from 2 to 10 minutes, then after exercise stops at 10 minutes falls gradually back to the resting level by about 20 minutes.",
+ "description": [
+  "0 to 2 minutes: resting, low uptake.",
+  "2 to 10 minutes: exercise; uptake rises to a high level.",
+  "After 10 minutes: exercise stops, but uptake stays high and falls slowly: repaying the oxygen debt."
+ ],
+ "range": {
+  "x": [
+   0,
+   21
+  ],
+  "y": [
+   0,
+   3.4
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20
+  ],
+  [
+   0,
+   1,
+   2,
+   3
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time / minutes",
+  "oxygen uptake / litres per minute"
+ ],
+ "curves": [
+  {
+   "expr": "0.3+0*x",
+   "colour": "a1",
+   "domain": [
+    0,
+    2
+   ],
+   "label": "resting",
+   "labelAt": [
+    1,
+    0.6
+   ]
+  },
+  {
+   "expr": "2.5-2.2*exp(-(x-2)/1)",
+   "colour": "a1",
+   "domain": [
+    2,
+    10
+   ],
+   "label": "exercise",
+   "labelAt": [
+    5,
+    2.8
+   ]
+  },
+  {
+   "expr": "0.3+2.2*exp(-(x-10)/2.5)",
+   "colour": "a2",
+   "domain": [
+    10,
+    20
+   ],
+   "label": "repaying the oxygen debt",
+   "labelAt": [
+    11.5,
+    1.9
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "0.3+2.2*exp(-(x-10)/2.5)",
+   "x": 10,
+   "between": [
+    2.4,
+    2.6
+   ],
+   "name": "uptake is still high just after exercise stops"
+  },
+  {
+   "type": "value",
+   "expr": "0.3+2.2*exp(-(x-10)/2.5)",
+   "x": 20,
+   "between": [
+    0.3,
+    0.4
+   ],
+   "name": "it falls back to the resting level"
+  }
+ ]
+}

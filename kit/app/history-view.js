@@ -6,6 +6,7 @@ import { esc } from "../core/text.js";
 import { uiIcon } from "../ui/icons.js";
 import { ACTS, RANGES, history, filterHistory, subjectsOf, groupByDay, clearHistory } from "../ui/history.js";
 import { pref, setPref } from "../ui/prefs.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const ACT_ICON = { viewed: "clock", studied: "check", created: "sparkles", edited: "pencil" };
 const time = (t) => new Date(t).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
@@ -44,7 +45,7 @@ export function renderHistory(view, { toast }) {
       : `<p class="sub hist-none">Nothing matches these filters. <button type="button" class="gx-link" data-reset>Show everything</button></p>`;
   };
   draw();
-  view.querySelector(".hist")?.addEventListener("click", (e) => {
+  view.querySelector(".hist")?.addEventListener("click", async (e) => {
     const a = e.target.closest("[data-act]");
     if (a) { f.act = a.dataset.act; setPref("app", "histAct", f.act === "all" ? null : f.act); view.querySelectorAll("[data-act]").forEach((b) => b.setAttribute("aria-pressed", String(b === a))); draw(); return; }
     if (e.target.closest("[data-reset]")) {
@@ -53,7 +54,7 @@ export function renderHistory(view, { toast }) {
       renderHistory(view, { toast }); return;
     }
     if (e.target.closest("[data-clear]")) {
-      if (!confirm("Clear your history on this device? Your progress, packs and plan aren't affected.")) return;
+      if (!(await confirmDestructive({ title: "Clear your history on this device?", body: "The list of what you've opened and done goes. Your progress, packs and plan aren't affected.", confirm: "Clear history" }))) return;
       clearHistory(); toast?.("History cleared."); renderHistory(view, { toast });
     }
   });

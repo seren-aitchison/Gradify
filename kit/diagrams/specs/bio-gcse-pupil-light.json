@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-pupil-light",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The eye",
+ "title": "Bright and dim light",
+ "caption": "The iris changes the size of the pupil. In dim light the pupil gets larger, letting in more light; in bright light it gets smaller, protecting the retina.",
+ "alt": "A picture of iris (adjusts the pupil) at the top, linked to pictures of: dim light (pupil larger); bright light (pupil smaller).",
+ "description": [
+  "Dim light: the pupil becomes larger, so more light enters.",
+  "Bright light: the pupil becomes smaller, so less light enters."
+ ],
+ "template": "pic_pupilLight",
+ "labels": [
+  "iris",
+  "dim light",
+  "bright light"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

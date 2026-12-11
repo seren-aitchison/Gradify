@@ -1,0 +1,3683 @@
+{
+ "spec": "aqa-gcse-music",
+ "title": "AQA GCSE Music",
+ "code": "8271",
+ "version": "1.1",
+ "versionDate": "2026-10-01",
+ "published": "2026-10-01",
+ "applies": {
+  "from": "2016",
+  "to": null
+ },
+ "source": "https://cdn.sanity.io/files/p28bar15/green/66b7e36139df9ef9cd8581504eccfa3ce8516848.pdf",
+ "sha1": "66b7e36139df9ef9cd8581504eccfa3ce8516848",
+ "checkedOn": "2026-12-09",
+ "pages": 58,
+ "extractedBy": "scripts/curriculum/sheet-spec.mjs from the curriculum workbook's transcription of the document",
+ "licence": "Statement text is the awarding body's copyright and is not in this repository: rebuild it with `engine.mjs fetch` and `import`. Sections carry the document's own headings; refs ending in a letter are Gradify's subdivision of a numbered section.",
+ "counts": {
+  "statements": 278,
+  "content": 273,
+  "skill": 5,
+  "higherTier": 0,
+  "biologyOnly": 0,
+  "sections": 14
+ },
+ "sections": [
+  {
+   "ref": "3.1",
+   "title": "Understanding music",
+   "page": 11
+  },
+  {
+   "ref": "3.1.1",
+   "title": "Areas of study 1–4",
+   "page": 11
+  },
+  {
+   "ref": "3.1.2",
+   "title": "Area of study 1: Western classical tradition 1650–1910",
+   "page": 12
+  },
+  {
+   "ref": "3.1.3",
+   "title": "Musical language (Area of study 1)",
+   "page": 14
+  },
+  {
+   "ref": "3.1.4",
+   "title": "Area of study 2: Popular music",
+   "page": 14
+  },
+  {
+   "ref": "3.1.5",
+   "title": "Area of study 3: Traditional music",
+   "page": 16
+  },
+  {
+   "ref": "3.1.6",
+   "title": "Area of study 4: Western classical tradition since 1910",
+   "page": 18
+  },
+  {
+   "ref": "3.1.7",
+   "title": "Musical language (Areas of study 2–4)",
+   "page": 20
+  },
+  {
+   "ref": "3.2",
+   "title": "Performing music",
+   "page": 20
+  },
+  {
+   "ref": "3.2.1",
+   "title": "Instrumental (including DJ)/vocal",
+   "page": 21
+  },
+  {
+   "ref": "3.2.2",
+   "title": "DJing skills",
+   "page": 22
+  },
+  {
+   "ref": "3.2.3",
+   "title": "Production",
+   "page": 24
+  },
+  {
+   "ref": "3.3",
+   "title": "Composing music",
+   "page": 24
+  },
+  {
+   "ref": "3.3.1",
+   "title": "Documenting the composition",
+   "page": 25
+  }
+ ],
+ "statements": [
+  {
+   "ref": "3.1.a",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bf0db77697a375e2"
+  },
+  {
+   "ref": "3.1.b",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8d0eaf9a6317298c"
+  },
+  {
+   "ref": "3.1.3.1.1",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5e3e7814988c766b"
+  },
+  {
+   "ref": "3.1.3.1.2",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e163d860bc0915fb"
+  },
+  {
+   "ref": "3.1.3.1.3",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "086da63be21951d0"
+  },
+  {
+   "ref": "3.1.3.1.4",
+   "section": "3.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2685446fe1993176"
+  },
+  {
+   "ref": "3.1.1.a",
+   "section": "3.1.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1",
+    "3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e20df294bfa8cc7c"
+  },
+  {
+   "ref": "3.1.1.b",
+   "section": "3.1.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1",
+    "3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "89df809660eadc0c"
+  },
+  {
+   "ref": "3.1.1.c",
+   "section": "3.1.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1",
+    "3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "315d8a0457897aaf"
+  },
+  {
+   "ref": "3.1.1.d",
+   "section": "3.1.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1",
+    "3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "15081810ad67725a"
+  },
+  {
+   "ref": "3.1.1.e",
+   "section": "3.1.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1",
+    "3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "47a73e57d91dac5e"
+  },
+  {
+   "ref": "3.1.1.f",
+   "section": "3.1.1",
+   "kind": "content",
+   "page": 11,
+   "topic": [
+    "3.1",
+    "3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3957fc5cb7a2ae60"
+  },
+  {
+   "ref": "3.1.2.a",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5640720a524f5687"
+  },
+  {
+   "ref": "3.1.2.b",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5631e523eba3009d"
+  },
+  {
+   "ref": "3.1.2.c",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7482da8894b5e825"
+  },
+  {
+   "ref": "3.1.2.d",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ac030ec7f26c00f0"
+  },
+  {
+   "ref": "3.1.2.e",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e92fc71226cd3eec"
+  },
+  {
+   "ref": "3.1.2.f",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "24d9af2437dbb0d4"
+  },
+  {
+   "ref": "3.1.2.g",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "51bb776d966452c1"
+  },
+  {
+   "ref": "3.1.2.h",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7343677cac22dffc"
+  },
+  {
+   "ref": "3.1.2.i",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cd124d617b7c24bf"
+  },
+  {
+   "ref": "3.1.2.j",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0bf8faee17f011c0"
+  },
+  {
+   "ref": "3.1.2.k",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "89c595ca8763d108"
+  },
+  {
+   "ref": "3.1.2.l",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "605ca979d7cc75b2"
+  },
+  {
+   "ref": "3.1.2.m",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "775b6cf0021190a3"
+  },
+  {
+   "ref": "3.1.2.n",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "55fee6cd83adbd2f"
+  },
+  {
+   "ref": "3.1.2.o",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a339a0680b7ef761"
+  },
+  {
+   "ref": "3.1.2.p",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "98fa496063f06add"
+  },
+  {
+   "ref": "3.1.2.q",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4e701605128c0be6"
+  },
+  {
+   "ref": "3.1.2.r",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "25280f9474d2b048"
+  },
+  {
+   "ref": "3.1.2.s",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "854a3c55689222d2"
+  },
+  {
+   "ref": "3.1.2.t",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "35bd92827ef3cb0c"
+  },
+  {
+   "ref": "3.1.2.u",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 12,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f8bd360cab436b46"
+  },
+  {
+   "ref": "3.1.2.v",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "225e65e0d7190305"
+  },
+  {
+   "ref": "3.1.2.w",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4b68962e9ec89f4e"
+  },
+  {
+   "ref": "3.1.2.x",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "164f972fc1b2902a"
+  },
+  {
+   "ref": "3.1.2.y",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "30f41111f3529c67"
+  },
+  {
+   "ref": "3.1.2.z",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a24dbc2771561bc9"
+  },
+  {
+   "ref": "3.1.2.aa",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8512dc04f04c19c5"
+  },
+  {
+   "ref": "3.1.2.ab",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "73671515aa6894e9"
+  },
+  {
+   "ref": "3.1.2.ac",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5b73302c7125cbdb"
+  },
+  {
+   "ref": "3.1.2.ad",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bf98314b51abd2dc"
+  },
+  {
+   "ref": "3.1.2.ae",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "565dfc40f703cc80"
+  },
+  {
+   "ref": "3.1.2.af",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7b5dad9e9be6d5e7"
+  },
+  {
+   "ref": "3.1.2.ag",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3ed7db3a270eb547"
+  },
+  {
+   "ref": "3.1.2.ah",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "23db176d0a5105ad"
+  },
+  {
+   "ref": "3.1.2.ai",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f6c8201fb5a78e7d"
+  },
+  {
+   "ref": "3.1.2.aj",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9315709c59e84bb8"
+  },
+  {
+   "ref": "3.1.2.ak",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dd13fcba56b80ea2"
+  },
+  {
+   "ref": "3.1.2.al",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dacf47720cb5d52c"
+  },
+  {
+   "ref": "3.1.2.am",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d2b79f9166458d64"
+  },
+  {
+   "ref": "3.1.2.an",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f2d300f0b6fcef61"
+  },
+  {
+   "ref": "3.1.2.ao",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "af208ad914d63302"
+  },
+  {
+   "ref": "3.1.2.ap",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7aa8d536c63b3b9e"
+  },
+  {
+   "ref": "3.1.2.aq",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eeebec5edf1c259a"
+  },
+  {
+   "ref": "3.1.2.ar",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2eacaf72ccaa89a9"
+  },
+  {
+   "ref": "3.1.2.as",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "667937c3e7a68ea3"
+  },
+  {
+   "ref": "3.1.2.at",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bee04dd327b74f77"
+  },
+  {
+   "ref": "3.1.2.au",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fa19b712175c6c8b"
+  },
+  {
+   "ref": "3.1.2.av",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "41b589ea15f2d94a"
+  },
+  {
+   "ref": "3.1.2.aw",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "18aa6b73f91a66d6"
+  },
+  {
+   "ref": "3.1.2.ax",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b060197fd4792f3a"
+  },
+  {
+   "ref": "3.1.2.ay",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cfe49572cc1fb801"
+  },
+  {
+   "ref": "3.1.2.az",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e86c61f7c4f98198"
+  },
+  {
+   "ref": "3.1.2.ba",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c647f5071f3832f5"
+  },
+  {
+   "ref": "3.1.2.bb",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bd35ed23749ec162"
+  },
+  {
+   "ref": "3.1.2.bc",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1688cee2919f4dec"
+  },
+  {
+   "ref": "3.1.2.bd",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "25aaba0707522f81"
+  },
+  {
+   "ref": "3.1.2.be",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cdeae4c7f3f8f068"
+  },
+  {
+   "ref": "3.1.2.bf",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "79be67f53bf16e63"
+  },
+  {
+   "ref": "3.1.2.bg",
+   "section": "3.1.2",
+   "kind": "content",
+   "page": 13,
+   "topic": [
+    "3.1",
+    "3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "08fe0cdcf4e6e929"
+  },
+  {
+   "ref": "3.1.3.a",
+   "section": "3.1.3",
+   "kind": "skill",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d972eeb9eb92abba"
+  },
+  {
+   "ref": "3.1.3.b",
+   "section": "3.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "988e72181124a33d"
+  },
+  {
+   "ref": "3.1.3.c",
+   "section": "3.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dc9f4862ee433109"
+  },
+  {
+   "ref": "3.1.3.d",
+   "section": "3.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2a86df83e85844fb"
+  },
+  {
+   "ref": "3.1.3.e",
+   "section": "3.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "42168f93bcddb1fd"
+  },
+  {
+   "ref": "3.1.3.f",
+   "section": "3.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9a922dd7792bf290"
+  },
+  {
+   "ref": "3.1.3.g",
+   "section": "3.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "53d30746c2ce2a09"
+  },
+  {
+   "ref": "3.1.3.h",
+   "section": "3.1.3",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "229718804a5a3f0c"
+  },
+  {
+   "ref": "3.1.4.a",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e6bb211d2080a6e4"
+  },
+  {
+   "ref": "3.1.4.b",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5631e523eba3009d"
+  },
+  {
+   "ref": "3.1.4.c",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7118e68e705e9753"
+  },
+  {
+   "ref": "3.1.4.d",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0236f56449b9c8fb"
+  },
+  {
+   "ref": "3.1.4.e",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a379dbadec473382"
+  },
+  {
+   "ref": "3.1.4.f",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "34dce6a8d10386ac"
+  },
+  {
+   "ref": "3.1.4.g",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a75359fed8bade9c"
+  },
+  {
+   "ref": "3.1.4.h",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6b51256c5e534372"
+  },
+  {
+   "ref": "3.1.4.i",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "93bc9842c62dd4c4"
+  },
+  {
+   "ref": "3.1.4.j",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 14,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4722917b3666a73c"
+  },
+  {
+   "ref": "3.1.4.k",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c53503e5bd9b3f73"
+  },
+  {
+   "ref": "3.1.4.l",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6bf853d45a30bfc2"
+  },
+  {
+   "ref": "3.1.4.m",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "22f796fe62a43ac3"
+  },
+  {
+   "ref": "3.1.4.n",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "76e9c21c423c6a0b"
+  },
+  {
+   "ref": "3.1.4.o",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cd124d617b7c24bf"
+  },
+  {
+   "ref": "3.1.4.p",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e94f1fcef8a2372"
+  },
+  {
+   "ref": "3.1.4.q",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f7b8d2685e1cdc5"
+  },
+  {
+   "ref": "3.1.4.r",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dfe01f1e62f6e1c0"
+  },
+  {
+   "ref": "3.1.4.s",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0648298b48be0319"
+  },
+  {
+   "ref": "3.1.4.t",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b8a7e24e95497806"
+  },
+  {
+   "ref": "3.1.4.u",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "17e4128cc5983ea3"
+  },
+  {
+   "ref": "3.1.4.v",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bdecdcde938a10ed"
+  },
+  {
+   "ref": "3.1.4.w",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a339a0680b7ef761"
+  },
+  {
+   "ref": "3.1.4.x",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "763a79d3092be465"
+  },
+  {
+   "ref": "3.1.4.y",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f85eb48d09f0ef09"
+  },
+  {
+   "ref": "3.1.4.z",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "74b5f0f4c5cf7072"
+  },
+  {
+   "ref": "3.1.4.aa",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "370b732c28960df0"
+  },
+  {
+   "ref": "3.1.4.ab",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e3491c4cb0230f7f"
+  },
+  {
+   "ref": "3.1.4.ac",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c5803a6e4daa6af4"
+  },
+  {
+   "ref": "3.1.4.ad",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aebcdda7e999eccb"
+  },
+  {
+   "ref": "3.1.4.ae",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4242f7429a270cc2"
+  },
+  {
+   "ref": "3.1.4.af",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5abde01ff920313c"
+  },
+  {
+   "ref": "3.1.4.ag",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ca6e99a67a7a8aa2"
+  },
+  {
+   "ref": "3.1.4.ah",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "14ebe56a5008e7c2"
+  },
+  {
+   "ref": "3.1.4.ai",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1cad6e3a2588ca3a"
+  },
+  {
+   "ref": "3.1.4.aj",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 15,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "828415a09902213a"
+  },
+  {
+   "ref": "3.1.4.ak",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9de957d55c454da0"
+  },
+  {
+   "ref": "3.1.4.al",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c80e517a710da180"
+  },
+  {
+   "ref": "3.1.4.am",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9606e6aa13925555"
+  },
+  {
+   "ref": "3.1.4.an",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "523af0f185f127d2"
+  },
+  {
+   "ref": "3.1.4.ao",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b1ff2ab853343d09"
+  },
+  {
+   "ref": "3.1.4.ap",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3c39ce6f14a38186"
+  },
+  {
+   "ref": "3.1.4.aq",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0823d149d452ed2f"
+  },
+  {
+   "ref": "3.1.4.ar",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "42fc254eafce2745"
+  },
+  {
+   "ref": "3.1.4.as",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e030522c5ca69d4b"
+  },
+  {
+   "ref": "3.1.4.at",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6f734ce27120a1d4"
+  },
+  {
+   "ref": "3.1.4.au",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "82ee927c614909da"
+  },
+  {
+   "ref": "3.1.4.av",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8a8708a7c6674dc5"
+  },
+  {
+   "ref": "3.1.4.aw",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "03010b60b8046a26"
+  },
+  {
+   "ref": "3.1.4.ax",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f2080a10392b682"
+  },
+  {
+   "ref": "3.1.4.ay",
+   "section": "3.1.4",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "524bcf94e73d0283"
+  },
+  {
+   "ref": "3.1.5.a",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "131542fa6884ff2a"
+  },
+  {
+   "ref": "3.1.5.b",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5631e523eba3009d"
+  },
+  {
+   "ref": "3.1.5.c",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f66862b371a6239"
+  },
+  {
+   "ref": "3.1.5.d",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2a22696ab6956706"
+  },
+  {
+   "ref": "3.1.5.e",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b7d13294cf52c9b5"
+  },
+  {
+   "ref": "3.1.5.f",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f646d44f0011ff90"
+  },
+  {
+   "ref": "3.1.5.g",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "843264d86cd7f35d"
+  },
+  {
+   "ref": "3.1.5.h",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d79396be56a432bc"
+  },
+  {
+   "ref": "3.1.5.i",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9534378b7df671ff"
+  },
+  {
+   "ref": "3.1.5.j",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 16,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7e1371e4e1bcf654"
+  },
+  {
+   "ref": "3.1.5.k",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f1d7f223babb5f0e"
+  },
+  {
+   "ref": "3.1.5.l",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "860989719274a54c"
+  },
+  {
+   "ref": "3.1.5.m",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d566381b5c260756"
+  },
+  {
+   "ref": "3.1.5.n",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "76e9c21c423c6a0b"
+  },
+  {
+   "ref": "3.1.5.o",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cd124d617b7c24bf"
+  },
+  {
+   "ref": "3.1.5.p",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6f7f18e54f94494f"
+  },
+  {
+   "ref": "3.1.5.q",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "58e881d206ab4207"
+  },
+  {
+   "ref": "3.1.5.r",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "56ea76c55155a4b9"
+  },
+  {
+   "ref": "3.1.5.s",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a339a0680b7ef761"
+  },
+  {
+   "ref": "3.1.5.t",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "85b83ca4ec180810"
+  },
+  {
+   "ref": "3.1.5.u",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4728d866a1c67421"
+  },
+  {
+   "ref": "3.1.5.v",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dfe01f1e62f6e1c0"
+  },
+  {
+   "ref": "3.1.5.w",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b00064d36e3f650c"
+  },
+  {
+   "ref": "3.1.5.x",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ff6dde802a819135"
+  },
+  {
+   "ref": "3.1.5.y",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aada68f2b3c1dc71"
+  },
+  {
+   "ref": "3.1.5.z",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e0cf678aa975090e"
+  },
+  {
+   "ref": "3.1.5.aa",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "565dfc40f703cc80"
+  },
+  {
+   "ref": "3.1.5.ab",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c49829958a647df7"
+  },
+  {
+   "ref": "3.1.5.ac",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "98c96c6cbe0d2dd3"
+  },
+  {
+   "ref": "3.1.5.ad",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b054f302e5e3c5be"
+  },
+  {
+   "ref": "3.1.5.ae",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "639a5716d1c63dfb"
+  },
+  {
+   "ref": "3.1.5.af",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "79da076caae649f4"
+  },
+  {
+   "ref": "3.1.5.ag",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "97a7e93c664f563c"
+  },
+  {
+   "ref": "3.1.5.ah",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2b076d779a903e59"
+  },
+  {
+   "ref": "3.1.5.ai",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e47ecf779a77401a"
+  },
+  {
+   "ref": "3.1.5.aj",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 17,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9b3c4b1c75e0df8c"
+  },
+  {
+   "ref": "3.1.5.ak",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d8efe0cd975a5614"
+  },
+  {
+   "ref": "3.1.5.al",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fa38a8d3e5b92744"
+  },
+  {
+   "ref": "3.1.5.am",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "df4ac416257333cf"
+  },
+  {
+   "ref": "3.1.5.an",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cdf85ae93521c5bf"
+  },
+  {
+   "ref": "3.1.5.ao",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "18aa6b73f91a66d6"
+  },
+  {
+   "ref": "3.1.5.ap",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bee04dd327b74f77"
+  },
+  {
+   "ref": "3.1.5.aq",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b060197fd4792f3a"
+  },
+  {
+   "ref": "3.1.5.ar",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d4cd826ab1ba6bd5"
+  },
+  {
+   "ref": "3.1.5.as",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "545c23cba512f824"
+  },
+  {
+   "ref": "3.1.5.at",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8a8708a7c6674dc5"
+  },
+  {
+   "ref": "3.1.5.au",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "03010b60b8046a26"
+  },
+  {
+   "ref": "3.1.5.av",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f2080a10392b682"
+  },
+  {
+   "ref": "3.1.5.aw",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "86a054beea22afc0"
+  },
+  {
+   "ref": "3.1.5.ax",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fe0e5c1142d79e16"
+  },
+  {
+   "ref": "3.1.5.ay",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4497b6d642dd361c"
+  },
+  {
+   "ref": "3.1.5.az",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7063d51d1b2da165"
+  },
+  {
+   "ref": "3.1.5.ba",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "36d4f7f29688fd76"
+  },
+  {
+   "ref": "3.1.5.bb",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "abf8c7a541cc155b"
+  },
+  {
+   "ref": "3.1.5.bc",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "131367522808a921"
+  },
+  {
+   "ref": "3.1.5.bd",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2a79374c3406481d"
+  },
+  {
+   "ref": "3.1.5.be",
+   "section": "3.1.5",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "531843900a05efb0"
+  },
+  {
+   "ref": "3.1.6.a",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1d2a8c5664336e4e"
+  },
+  {
+   "ref": "3.1.6.b",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5631e523eba3009d"
+  },
+  {
+   "ref": "3.1.6.c",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "483f83d6b69d4b2e"
+  },
+  {
+   "ref": "3.1.6.d",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d24ca6e9bfcabf3a"
+  },
+  {
+   "ref": "3.1.6.e",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aa4f97e6966ce9a8"
+  },
+  {
+   "ref": "3.1.6.f",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1d4d856605c7dca"
+  },
+  {
+   "ref": "3.1.6.g",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "95e3235078b93f8f"
+  },
+  {
+   "ref": "3.1.6.h",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "77c1e663041f3986"
+  },
+  {
+   "ref": "3.1.6.i",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 18,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "79cd540556d5818a"
+  },
+  {
+   "ref": "3.1.6.j",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cb3f413b1d613fef"
+  },
+  {
+   "ref": "3.1.6.k",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1e40f0ec3b0e8e26"
+  },
+  {
+   "ref": "3.1.6.l",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2ba8aa62bc157e45"
+  },
+  {
+   "ref": "3.1.6.m",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "76e9c21c423c6a0b"
+  },
+  {
+   "ref": "3.1.6.n",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cd124d617b7c24bf"
+  },
+  {
+   "ref": "3.1.6.o",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "abf20339cfccbfcf"
+  },
+  {
+   "ref": "3.1.6.p",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d54baa24bc3bae4a"
+  },
+  {
+   "ref": "3.1.6.q",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dc01edba30fc2cf8"
+  },
+  {
+   "ref": "3.1.6.r",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f0770b6a6ba1a94"
+  },
+  {
+   "ref": "3.1.6.s",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8b5a1360f932cce6"
+  },
+  {
+   "ref": "3.1.6.t",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7c1f71a017a82ea4"
+  },
+  {
+   "ref": "3.1.6.u",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e3491c4cb0230f7f"
+  },
+  {
+   "ref": "3.1.6.v",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "328c7587944a6710"
+  },
+  {
+   "ref": "3.1.6.w",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c5803a6e4daa6af4"
+  },
+  {
+   "ref": "3.1.6.x",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c92fc4b8b3d30f09"
+  },
+  {
+   "ref": "3.1.6.y",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1cc82b0ffc3d1fe"
+  },
+  {
+   "ref": "3.1.6.z",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dcbc8e9a8b1ab3aa"
+  },
+  {
+   "ref": "3.1.6.aa",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ef019e62cdb79684"
+  },
+  {
+   "ref": "3.1.6.ab",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "897c1226f7f70ca9"
+  },
+  {
+   "ref": "3.1.6.ac",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e47ecf779a77401a"
+  },
+  {
+   "ref": "3.1.6.ad",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9b3c4b1c75e0df8c"
+  },
+  {
+   "ref": "3.1.6.ae",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "90872e878c0de201"
+  },
+  {
+   "ref": "3.1.6.af",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "18aa6b73f91a66d6"
+  },
+  {
+   "ref": "3.1.6.ag",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bee04dd327b74f77"
+  },
+  {
+   "ref": "3.1.6.ah",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b060197fd4792f3a"
+  },
+  {
+   "ref": "3.1.6.ai",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "395b041597a031d5"
+  },
+  {
+   "ref": "3.1.6.aj",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d4cd826ab1ba6bd5"
+  },
+  {
+   "ref": "3.1.6.ak",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "03010b60b8046a26"
+  },
+  {
+   "ref": "3.1.6.al",
+   "section": "3.1.6",
+   "kind": "content",
+   "page": 19,
+   "topic": [
+    "3.1",
+    "3.1.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0bbeb8d9fb9a867a"
+  },
+  {
+   "ref": "3.1.7.a",
+   "section": "3.1.7",
+   "kind": "skill",
+   "page": 20,
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ed21c79082cc568b"
+  },
+  {
+   "ref": "3.1.7.b",
+   "section": "3.1.7",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4bc02f8c5d8f0443"
+  },
+  {
+   "ref": "3.1.7.c",
+   "section": "3.1.7",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "469f9f73b48f9fd6"
+  },
+  {
+   "ref": "3.1.7.d",
+   "section": "3.1.7",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9937041670b3f3ae"
+  },
+  {
+   "ref": "3.2.a",
+   "section": "3.2",
+   "kind": "skill",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "038c290927cd9d5c"
+  },
+  {
+   "ref": "3.2.b",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9796959278f6b172"
+  },
+  {
+   "ref": "3.2.c",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d34b11fddf41fcfc"
+  },
+  {
+   "ref": "3.2.d",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1e7ebe551487542"
+  },
+  {
+   "ref": "3.2.e",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "57d8d93ac526da9a"
+  },
+  {
+   "ref": "3.2.f",
+   "section": "3.2",
+   "kind": "skill",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "23560e327a1ba735"
+  },
+  {
+   "ref": "3.2.g",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "82ace86936a96d8e"
+  },
+  {
+   "ref": "3.2.h",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "40799dae9f488231"
+  },
+  {
+   "ref": "3.2.i",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "07b656703003ae7d"
+  },
+  {
+   "ref": "3.2.j",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4fc8e3aa256ba601"
+  },
+  {
+   "ref": "3.2.k",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ff4730dc5fe189b"
+  },
+  {
+   "ref": "3.2.l",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "169e60f36cb0f904"
+  },
+  {
+   "ref": "3.2.m",
+   "section": "3.2",
+   "kind": "content",
+   "page": 20,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "248868d578ba58c3"
+  },
+  {
+   "ref": "3.2.1.a",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "927379e339340ce8"
+  },
+  {
+   "ref": "3.2.1.b",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f89a7959c472a40c"
+  },
+  {
+   "ref": "3.2.1.c",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3bb419b754df13ef"
+  },
+  {
+   "ref": "3.2.1.d",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e5179207a5d882e8"
+  },
+  {
+   "ref": "3.2.1.e",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 21,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fd5646189f911225"
+  },
+  {
+   "ref": "3.2.1.f",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1c2d4964fea6e8cc"
+  },
+  {
+   "ref": "3.2.1.g",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06f0c4a67a5b14ec"
+  },
+  {
+   "ref": "3.2.1.h",
+   "section": "3.2.1",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.2",
+    "3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3d199ee8cf42b255"
+  },
+  {
+   "ref": "3.2.2.a",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "84da247cc1e4c81d"
+  },
+  {
+   "ref": "3.2.2.b",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 22,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7101fd77b1599376"
+  },
+  {
+   "ref": "3.2.2.c",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0909f6ed9e19921c"
+  },
+  {
+   "ref": "3.2.2.d",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "984d0cb53fc56efd"
+  },
+  {
+   "ref": "3.2.2.e",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "98e1f3e744f59d74"
+  },
+  {
+   "ref": "3.2.2.f",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "984d0cb53fc56efd"
+  },
+  {
+   "ref": "3.2.2.g",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "05629867db86b7e4"
+  },
+  {
+   "ref": "3.2.2.h",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 23,
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ea2f993884f5b8b6"
+  },
+  {
+   "ref": "3.2.3.a",
+   "section": "3.2.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.2",
+    "3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a094ee65921492a8"
+  },
+  {
+   "ref": "3.2.3.b",
+   "section": "3.2.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.2",
+    "3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "04fd7945dfec6601"
+  },
+  {
+   "ref": "3.3.a",
+   "section": "3.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "20c7ad95faa8b373"
+  },
+  {
+   "ref": "3.3.b",
+   "section": "3.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f21740efa090ed96"
+  },
+  {
+   "ref": "3.3.c",
+   "section": "3.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b143558d03fcf85c"
+  },
+  {
+   "ref": "3.3.d",
+   "section": "3.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d5cb8f70191d8c62"
+  },
+  {
+   "ref": "3.3.e",
+   "section": "3.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "15f53a6d8d7d112a"
+  },
+  {
+   "ref": "3.3.f",
+   "section": "3.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bfb42eca2e2d2c5f"
+  },
+  {
+   "ref": "3.3.g",
+   "section": "3.3",
+   "kind": "content",
+   "page": 24,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2e1387c08436a384"
+  },
+  {
+   "ref": "3.3.h",
+   "section": "3.3",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d7f7331a7d8eff2d"
+  },
+  {
+   "ref": "3.3.i",
+   "section": "3.3",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "479a07225440990c"
+  },
+  {
+   "ref": "3.3.j",
+   "section": "3.3",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "da9b894fce279083"
+  },
+  {
+   "ref": "3.3.k",
+   "section": "3.3",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "afaebcd765603a6c"
+  },
+  {
+   "ref": "3.3.l",
+   "section": "3.3",
+   "kind": "skill",
+   "page": 25,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6d8a85602b3bb8df"
+  },
+  {
+   "ref": "3.3.1.a",
+   "section": "3.3.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3",
+    "3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9c5b0a313ce04240"
+  },
+  {
+   "ref": "3.3.1.b",
+   "section": "3.3.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3",
+    "3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e59c17984e2e42a0"
+  },
+  {
+   "ref": "3.3.1.c",
+   "section": "3.3.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3",
+    "3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b66ea6f28865253a"
+  },
+  {
+   "ref": "3.3.1.d",
+   "section": "3.3.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3",
+    "3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ff4730dc5fe189b"
+  },
+  {
+   "ref": "3.3.1.e",
+   "section": "3.3.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3",
+    "3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "942a1dcea999a4b5"
+  },
+  {
+   "ref": "3.3.1.f",
+   "section": "3.3.1",
+   "kind": "content",
+   "page": 25,
+   "topic": [
+    "3.3",
+    "3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8c6153c18dd8f188"
+  }
+ ]
+}

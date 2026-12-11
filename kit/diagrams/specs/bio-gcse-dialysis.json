@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-dialysis",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "ADH, urea and kidney failure",
+ "title": "Kidney dialysis",
+ "caption": "In dialysis, the patient's blood passes through a machine, separated from dialysis fluid by a thin membrane. Urea and other wastes diffuse out of the blood into the fluid, while blood cells stay in the blood.",
+ "alt": "A channel of blood above a channel of dialysis fluid, separated by a dashed membrane. Blood cells stay in the blood; urea particles cross the membrane into the fluid.",
+ "description": [
+  "Blood and dialysis fluid are separated by a membrane.",
+  "Urea diffuses from the blood into the fluid.",
+  "Blood cells stay in the blood."
+ ],
+ "template": "dialysis",
+ "labels": [
+  "blood",
+  "membrane",
+  "dialysis fluid",
+  "urea"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "ureaOut",
+   "text": "urea diffuses from the blood into the fluid"
+  }
+ ]
+}

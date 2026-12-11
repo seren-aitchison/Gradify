@@ -8,15 +8,18 @@ import { readFile, writeFile } from "node:fs/promises";
 const ROOT = new URL("../", import.meta.url);
 // page → which link is the current one ("" when none is)
 export const HUB_PAGES = {
-  "index.html": "", "explore.html": "explore", "journey.html": "journey", "pricing.html": "pricing",
+  "index.html": "", "explore.html": "explore", "journey.html": "", "pricing.html": "pricing",
   "privacy.html": "", "terms.html": "", "status.html": "", "quality.html": "", "ai-usage.html": "", "404.html": "",
 };
+// students look for their subject or their exam board first, so those lead; every Gradify site and the Journey are
+// in Explore and the footer
 export const HUB_LINKS = [
+  ["subjects", "/subjects/", "Subjects"],
+  ["boards", "/exam-boards/", "Exam boards"],
   ["explore", "/explore.html", "Explore"],
-  ["sites", "/#find", "Sites"],
-  ["journey", "/journey.html", "Journey"],
   ["pricing", "/pricing.html", "Pricing"],
 ];
+const FOOT_MORE = [["/#find", "Gradify sites"], ["/journey.html", "Journey"]];
 const G = `<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#gg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const START = "<!-- hub-header: written by scripts/sync-headers.mjs; edit it there -->", END = "<!-- /hub-header -->";
 
@@ -60,11 +63,11 @@ export function hubFooter() {
   return `${FOOT_START}
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
-        <div class="hub-foot-brand"><b>Gradify™</b><p>Turn your notes into flashcards checked against what you wrote, and revise them at the right time.</p></div>
-        <nav aria-label="Gradify"><b>Gradify</b>${HUB_LINKS.map(([, href, label]) => `<a href="${href}">${label}</a>`).join("")}<a href="/app.html">Open Gradify</a></nav>
-        <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
+        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> Every flashcard matched to the line of your notes it came from, every course lesson audited. Then you revise them at the right time.</p></div>
+        <nav aria-label="Gradify"><b>Gradify</b>${HUB_LINKS.map(([, href, label]) => `<a href="${href}">${label}</a>`).join("")}${FOOT_MORE.map(([href, label]) => `<a href="${href}">${label}</a>`).join("")}<a href="/app.html">Open Gradify</a></nav>
+        <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
-        <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a></nav>
+        <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>
       </div>
       <div class="hub-foot-base"><p><b>Also from the Gradify team:</b> Seren Aitchison (portfolio blog), BioFrontier, Eirova™, Erya™ and Vizeon™.</p><p>© <span class="hub-year">2026</span> Gradify™</p></div>
     </footer>

@@ -277,7 +277,7 @@ export const TRACKS = [
 
 export const PATHS = [
   { id: "alevel-bio", name: "A level Biology ecology", sub: "The ecology of A level Biology: populations, communities, ecosystems, nutrient cycles, biodiversity and the fieldwork and statistics behind them.", units: [1, 2, 3, 4, 5, 6, 9] },
-  { id: "alevel-env", name: "A level Environmental Science", sub: "The AQA A level Environmental Science course: the living and physical environment, energy, pollution, resources, sustainability and research methods.", units: [1, 4, 5, 8, 10, 11, 9] },
+  { id: "alevel-env", name: "A level Environmental Science", sub: "Core A level Environmental Science topics: the living and physical environment, energy, pollution, resources, sustainability and research methods.", units: [1, 4, 5, 8, 10, 11, 9] },
   { id: "year1", name: "University ecology, years 1 and 2", sub: "The core of an ecology degree: from individuals and populations to communities and ecosystems, with field methods and statistics.", units: [1, 2, 3, 4, 5, 9, 6] },
   { id: "conservation", name: "Conservation", sub: "What biodiversity is, why it is being lost and what the evidence says works to protect and restore it.", units: [6, 7, 2, 3, 11] },
   { id: "climate", name: "Climate and the carbon cycle", sub: "How the climate system works, how we know it is changing, what that does to ecosystems and how societies respond.", units: [8, 5, 4, 10, 11] },

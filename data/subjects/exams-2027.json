@@ -1,0 +1,1029 @@
+{
+ "meta": {
+  "series": "June 2027",
+  "checked": "2026-12-07",
+  "note": "Final timetables. Rows are one per paper and date: tiers (Foundation and Higher) and options sit at the same time. Times: am or pm session.",
+  "sources": {
+   "AQA": [
+    "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+    "Exam timetable May/June 2027: GCSE; AS and A-level (final)"
+   ],
+   "Pearson Edexcel": [
+    "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+    "GCSE and GCE Summer 2027 Final Timetable"
+   ],
+   "OCR": [
+    "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+    "June 2027 final exam timetable: GCSE; AS and A Level"
+   ]
+  }
+ },
+ "exams": {
+  "AQA": {
+   "7042": [
+    [
+     "Component 1: Breadth study",
+     "2027-05-19",
+     "pm",
+     "2h 30m"
+    ],
+    [
+     "Component 2: Depth study",
+     "2027-05-26",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "7132": [
+    [
+     "Business 1",
+     "2027-05-13",
+     "pm",
+     "2h"
+    ],
+    [
+     "Business 2",
+     "2027-05-19",
+     "am",
+     "2h"
+    ],
+    [
+     "Business 3",
+     "2027-06-08",
+     "pm",
+     "2h"
+    ]
+   ],
+   "7182": [
+    [
+     "Introductory topics in Psychology",
+     "2027-05-18",
+     "am",
+     "2h"
+    ],
+    [
+     "Psychology in context",
+     "2027-05-25",
+     "am",
+     "2h"
+    ],
+    [
+     "Issues and options in Psychology",
+     "2027-06-09",
+     "am",
+     "2h"
+    ]
+   ],
+   "7192": [
+    [
+     "Education with theory and methods",
+     "2027-05-14",
+     "pm",
+     "2h"
+    ],
+    [
+     "Topics in Sociology",
+     "2027-05-21",
+     "am",
+     "2h"
+    ],
+    [
+     "Crime and deviance with theory and methods",
+     "2027-06-10",
+     "am",
+     "2h"
+    ]
+   ],
+   "7357": [
+    [
+     "Paper 1",
+     "2027-05-26",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 2",
+     "2027-06-09",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 3",
+     "2027-06-16",
+     "pm",
+     "2h"
+    ]
+   ],
+   "7402": [
+    [
+     "Paper 1",
+     "2027-06-07",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 2",
+     "2027-06-14",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 3",
+     "2027-06-18",
+     "am",
+     "2h"
+    ]
+   ],
+   "7405": [
+    [
+     "Inorganic and Physical Chemistry",
+     "2027-05-28",
+     "am",
+     "2h"
+    ],
+    [
+     "Organic and Physical Chemistry",
+     "2027-06-10",
+     "am",
+     "2h"
+    ],
+    [
+     "Paper 3",
+     "2027-06-17",
+     "am",
+     "2h"
+    ]
+   ],
+   "7408": [
+    [
+     "Paper 1",
+     "2027-05-21",
+     "am",
+     "2h"
+    ],
+    [
+     "Paper 2",
+     "2027-05-27",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 3",
+     "2027-06-08",
+     "am",
+     "2h"
+    ]
+   ],
+   "7517": [
+    [
+     "Paper 1 (on screen)",
+     "2027-06-07",
+     "pm",
+     "2h 30m"
+    ],
+    [
+     "Paper 2",
+     "2027-06-15",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "7712": [
+    [
+     "Love through the ages",
+     "2027-05-13",
+     "am",
+     "3h"
+    ],
+    [
+     "Texts in shared contexts (option A or B)",
+     "2027-05-20",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "7717": [
+    [
+     "Literary genres: Aspects of tragedy or comedy",
+     "2027-05-13",
+     "am",
+     "2h 30m"
+    ],
+    [
+     "Texts and genres: Elements of crime writing or political and social protest writing",
+     "2027-05-20",
+     "am",
+     "3h"
+    ]
+   ],
+   "8132": [
+    [
+     "Paper 1: Influences of operations and HRM on business activity",
+     "2027-05-12",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Paper 2: Influences of marketing and finance on business activity",
+     "2027-05-21",
+     "pm",
+     "1h 45m"
+    ]
+   ],
+   "8145": [
+    [
+     "Paper 1 (two sections, 1h each)",
+     "2027-05-20",
+     "am",
+     "2h"
+    ],
+    [
+     "Paper 2 (two sections, 1h each)",
+     "2027-05-28",
+     "am",
+     "2h"
+    ]
+   ],
+   "8182": [
+    [
+     "Cognition and behaviour",
+     "2027-05-10",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Social context and behaviour",
+     "2027-05-17",
+     "pm",
+     "1h 45m"
+    ]
+   ],
+   "8192": [
+    [
+     "The Sociology of Families and Education",
+     "2027-05-11",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "The Sociology of Crime and Deviance and Social Stratification",
+     "2027-05-18",
+     "pm",
+     "1h 45m"
+    ]
+   ],
+   "8300": [
+    [
+     "Paper 1 (non-calculator)",
+     "2027-05-14",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 2 (calculator)",
+     "2027-05-27",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 3 (calculator)",
+     "2027-06-14",
+     "am",
+     "1h 30m"
+    ]
+   ],
+   "8461": [
+    [
+     "Paper 1",
+     "2027-05-11",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2",
+     "2027-06-10",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "8462": [
+    [
+     "Paper 1",
+     "2027-05-17",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2",
+     "2027-06-15",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "8463": [
+    [
+     "Paper 1",
+     "2027-05-25",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2",
+     "2027-06-18",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "8525": [
+    [
+     "Computational thinking and programming skills",
+     "2027-05-10",
+     "am",
+     "2h"
+    ],
+    [
+     "Computing concepts",
+     "2027-05-19",
+     "pm",
+     "1h 45m"
+    ]
+   ],
+   "8702": [
+    [
+     "Shakespeare and the 19th century novel",
+     "2027-05-12",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Modern texts and poetry",
+     "2027-05-19",
+     "am",
+     "2h 15m"
+    ]
+   ]
+  },
+  "Pearson Edexcel": {
+   "1BI0": [
+    [
+     "Paper 1",
+     "2027-05-11",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2",
+     "2027-06-10",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "1CH0": [
+    [
+     "Paper 1",
+     "2027-05-17",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2",
+     "2027-06-15",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "1PH0": [
+    [
+     "Paper 1",
+     "2027-05-25",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2",
+     "2027-06-18",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "1MA1": [
+    [
+     "Paper 1 (Non-Calculator)",
+     "2027-05-14",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 2 (Calculator)",
+     "2027-05-27",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 3 (Calculator)",
+     "2027-06-14",
+     "am",
+     "1h 30m"
+    ]
+   ],
+   "1CP2": [
+    [
+     "Paper 1: Principles of Computer Science",
+     "2027-05-10",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 2: Application of Computational Thinking (on screen)",
+     "2027-05-19",
+     "pm",
+     "2h"
+    ]
+   ],
+   "1ET0": [
+    [
+     "Paper 1: Shakespeare and Post-1914 Literature",
+     "2027-05-12",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2: 19th Century Novel & Poetry since 1789",
+     "2027-05-19",
+     "am",
+     "2h 15m"
+    ]
+   ],
+   "1HI0": [
+    [
+     "Paper 1: Thematic study and historic environment",
+     "2027-05-20",
+     "am",
+     "1h 20m"
+    ],
+    [
+     "Paper 2: Period study & British depth study",
+     "2027-05-28",
+     "am",
+     "1h 50m"
+    ],
+    [
+     "Paper 3: Modern depth study",
+     "2027-06-09",
+     "pm",
+     "1h 30m"
+    ]
+   ],
+   "1PS0": [
+    [
+     "Paper 1",
+     "2027-05-10",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Paper 2",
+     "2027-05-17",
+     "pm",
+     "1h 20m"
+    ]
+   ],
+   "1BS0": [
+    [
+     "Paper 1: Investigating Small Business",
+     "2027-05-12",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Paper 2: Building a Business",
+     "2027-05-21",
+     "pm",
+     "1h 45m"
+    ]
+   ],
+   "9BN0": [
+    [
+     "Paper 1: The Natural Environment and Species Survival",
+     "2027-06-07",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 2: Energy, Exercise and Co-ordination",
+     "2027-06-14",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 3: General and Practical Applications in Biology",
+     "2027-06-18",
+     "am",
+     "2h"
+    ]
+   ],
+   "9BI0": [
+    [
+     "Paper 1: Advanced Biochemistry, Microbiology and Genetics",
+     "2027-06-07",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Paper 2: Advanced Physiology, Evolution and Ecology",
+     "2027-06-14",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Paper 3: General and Practical Principles in Biology",
+     "2027-06-18",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "9CH0": [
+    [
+     "Paper 1: Advanced Inorganic and Physical Chemistry",
+     "2027-05-28",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2: Advanced Organic and Physical Chemistry",
+     "2027-06-10",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 3: General and Practical Principles in Chemistry",
+     "2027-06-17",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "9PH0": [
+    [
+     "Paper 1: Advanced Physics I",
+     "2027-05-21",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2: Advanced Physics II",
+     "2027-05-27",
+     "pm",
+     "1h 45m"
+    ],
+    [
+     "Paper 3: General and Practical Principles in Physics",
+     "2027-06-08",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "9MA0": [
+    [
+     "Paper 1: Pure Mathematics 1",
+     "2027-05-26",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 2: Pure Mathematics 2",
+     "2027-06-09",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 3: Statistics & Mechanics",
+     "2027-06-16",
+     "pm",
+     "2h"
+    ]
+   ],
+   "9ET0": [
+    [
+     "Paper 1: Drama",
+     "2027-05-13",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Paper 2: Prose",
+     "2027-05-20",
+     "am",
+     "1h 15m"
+    ],
+    [
+     "Paper 3: Poetry",
+     "2027-05-28",
+     "am",
+     "2h 15m"
+    ]
+   ],
+   "9HI0": [
+    [
+     "Paper 1: Breadth study with interpretations",
+     "2027-05-19",
+     "pm",
+     "2h 15m"
+    ],
+    [
+     "Paper 2: Depth Study",
+     "2027-05-26",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 3: Themes in breadth with aspects in depth",
+     "2027-06-14",
+     "am",
+     "2h 15m"
+    ]
+   ],
+   "9PS0": [
+    [
+     "Paper 1: Foundations in Psychology",
+     "2027-05-18",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Paper 2: Applications of Psychology",
+     "2027-05-25",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Paper 3: Psychological Skills",
+     "2027-06-09",
+     "am",
+     "2h"
+    ]
+   ],
+   "9BS0": [
+    [
+     "Paper 1: Marketing, people and global businesses",
+     "2027-05-13",
+     "pm",
+     "2h"
+    ],
+    [
+     "Paper 2: Business activities, decisions and strategy",
+     "2027-05-19",
+     "am",
+     "2h"
+    ],
+    [
+     "Paper 3: Investigating business in a competitive environment",
+     "2027-06-08",
+     "pm",
+     "2h"
+    ]
+   ]
+  },
+  "OCR": {
+   "J247": [
+    [
+     "Paper 1 or 3",
+     "2027-05-11",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2 or 4",
+     "2027-06-10",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "J248": [
+    [
+     "Paper 1 or 3",
+     "2027-05-17",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2 or 4",
+     "2027-06-15",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "J249": [
+    [
+     "Paper 1 or 3",
+     "2027-05-25",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Paper 2 or 4",
+     "2027-06-18",
+     "am",
+     "1h 45m"
+    ]
+   ],
+   "J560": [
+    [
+     "Paper 1 or 4 (calculator)",
+     "2027-05-14",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 2 or 5 (non-calculator)",
+     "2027-05-27",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Paper 3 or 6 (calculator)",
+     "2027-06-14",
+     "am",
+     "1h 30m"
+    ]
+   ],
+   "J277": [
+    [
+     "Computer systems",
+     "2027-05-10",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Computational thinking, algorithms and programming",
+     "2027-05-19",
+     "pm",
+     "1h 30m"
+    ]
+   ],
+   "J410": [
+    [
+     "Period study with non-British depth study",
+     "2027-05-20",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "Thematic study",
+     "2027-05-28",
+     "am",
+     "1h"
+    ],
+    [
+     "British depth study with a study of the historic environment",
+     "2027-06-09",
+     "pm",
+     "1h 15m"
+    ]
+   ],
+   "J411": [
+    [
+     "British history – thematic study and depth study",
+     "2027-05-28",
+     "am",
+     "1h 45m"
+    ],
+    [
+     "World history - period study and depth study",
+     "2027-06-09",
+     "pm",
+     "1h 45m"
+    ]
+   ],
+   "J203": [
+    [
+     "Studies and applications in psychology 1",
+     "2027-05-10",
+     "pm",
+     "1h 30m"
+    ],
+    [
+     "Studies and applications in psychology 2",
+     "2027-05-17",
+     "pm",
+     "1h 30m"
+    ]
+   ],
+   "J204": [
+    [
+     "Business 1: business activity, marketing and people",
+     "2027-05-12",
+     "pm",
+     "1h 30m"
+    ],
+    [
+     "Business 2: operations, finance and influences on business",
+     "2027-05-21",
+     "pm",
+     "1h 30m"
+    ]
+   ],
+   "H420": [
+    [
+     "Biological processes",
+     "2027-06-07",
+     "pm",
+     "2h 15m"
+    ],
+    [
+     "Biological diversity",
+     "2027-06-14",
+     "pm",
+     "2h 15m"
+    ],
+    [
+     "Unified biology",
+     "2027-06-18",
+     "am",
+     "1h 30m"
+    ]
+   ],
+   "H432": [
+    [
+     "Periodic table, elements and physical chemistry",
+     "2027-05-28",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Synthesis and analytical techniques",
+     "2027-06-10",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Unified chemistry",
+     "2027-06-17",
+     "am",
+     "1h 30m"
+    ]
+   ],
+   "H556": [
+    [
+     "Modelling physics",
+     "2027-05-21",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Exploring physics",
+     "2027-05-27",
+     "pm",
+     "2h 15m"
+    ],
+    [
+     "Unified physics",
+     "2027-06-08",
+     "am",
+     "1h 30m"
+    ]
+   ],
+   "H446": [
+    [
+     "Computer systems",
+     "2027-06-07",
+     "pm",
+     "2h 30m"
+    ],
+    [
+     "Algorithms and programming",
+     "2027-06-15",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "H472": [
+    [
+     "Drama and poetry pre-1900",
+     "2027-05-13",
+     "am",
+     "2h 30m"
+    ],
+    [
+     "Comparative and contextual study",
+     "2027-05-20",
+     "am",
+     "2h 30m"
+    ]
+   ],
+   "H580": [
+    [
+     "Socialisation, culture and identity",
+     "2027-05-14",
+     "pm",
+     "1h 30m"
+    ],
+    [
+     "Researching and understanding social inequalities",
+     "2027-05-21",
+     "am",
+     "2h 15m"
+    ],
+    [
+     "Debates in contemporary society",
+     "2027-06-10",
+     "am",
+     "2h 15m"
+    ]
+   ],
+   "J352": [
+    [
+     "Exploring modern and literary heritage texts",
+     "2027-05-12",
+     "am",
+     "2h"
+    ],
+    [
+     "Exploring poetry and Shakespeare",
+     "2027-05-19",
+     "am",
+     "2h"
+    ]
+   ],
+   "H240": [
+    [
+     "Pure mathematics",
+     "2027-05-26",
+     "pm",
+     "2h"
+    ],
+    [
+     "Pure mathematics and statistics",
+     "2027-06-09",
+     "pm",
+     "2h"
+    ],
+    [
+     "Pure mathematics and mechanics",
+     "2027-06-16",
+     "pm",
+     "2h"
+    ]
+   ],
+   "H505": [
+    [
+     "Thematic study and historical interpretations",
+     "2027-05-19",
+     "pm",
+     "2h 30m"
+    ],
+    [
+     "British period study and enquiry",
+     "2027-05-26",
+     "am",
+     "1h 30m"
+    ],
+    [
+     "Non-British period study",
+     "2027-06-14",
+     "am",
+     "1h"
+    ]
+   ],
+   "H567": [
+    [
+     "Research methods",
+     "2027-05-18",
+     "am",
+     "2h"
+    ],
+    [
+     "Psychological themes through core studies",
+     "2027-05-25",
+     "am",
+     "2h"
+    ],
+    [
+     "Applied psychology",
+     "2027-06-09",
+     "am",
+     "2h"
+    ]
+   ],
+   "H431": [
+    [
+     "Operating in a local business environment",
+     "2027-05-13",
+     "pm",
+     "2h"
+    ],
+    [
+     "The UK business environment",
+     "2027-05-19",
+     "am",
+     "2h"
+    ],
+    [
+     "The global business environment",
+     "2027-06-08",
+     "pm",
+     "2h"
+    ]
+   ]
+  }
+ }
+}

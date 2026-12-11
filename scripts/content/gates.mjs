@@ -111,7 +111,7 @@ export function qaGate(L, text) {
 // ---------- 4. no 8-word run of the specification; its key terms appear ----------
 // a specification's command and skill words ("demonstrate an understanding of") say what learners do, not what a lesson
 // teaches, so they aren't key terms: requiring them only pushes writers to pad lessons with exam wording
-export const SKILL_WORDS = new Set(tokens("demonstrate demonstrating demonstration understanding recognise recognising recognize recognizing outline outlining define defining appreciate appreciation aware awareness consider considering develop developing developed skills skill knowledge"));
+export const SKILL_WORDS = new Set(tokens("demonstrate demonstrating demonstration understanding recognise recognising recognize recognizing outline outlining define defining appreciate appreciation aware awareness consider considering develop developing developed skills skill knowledge learner learners student students candidate candidates teaching taught content specified specification unit aqa ocr cambridge pearson edexcel btec wjec eduqas ccea sqa igcse gcse example examples e.g including such suitable method methods annotated chart charts giving"));
 /** reqs: [{ id, text, title }] with the specification's text (local only, never committed) */
 export function specGate(L, text, reqs) {
   const issues = [], lessonWords = new Set(tokens(text));
@@ -121,7 +121,9 @@ export function specGate(L, text, reqs) {
     if (!req?.text) { issues.push(issue("SPEC", at, `${r.id}: specification text not imported here, can't check copying`)); continue; }
     const run = longestSharedRun(text, req.text);
     if (run.words >= 8) issues.push(issue("COPY", lineOf(text, new RegExp(esc(run.run.split(" ").slice(0, 3).join(" ")), "i")), `${run.words} words copied from the specification`));
-    const terms = [...new Set(tokens(`${req.title || ""} ${req.text}`))].filter((t) => !SKILL_WORDS.has(t)), missing = terms.filter((t) => !lessonWords.has(t));
+    // what a statement rules out ("does not require detail of the metabolic pathways") is not a term the lesson needs
+    const asked = `${req.title || ""} ${req.text}`.replace(/\b(does not include|do not include|not included|not required|excluding|exclusions?)\b[\s\S]*$/i, " ").replace(/\b(not|no|nor|without)\b[^.;:]*/gi, " ");
+    const terms = [...new Set(tokens(asked))].filter((t) => !SKILL_WORDS.has(t) && !/^(hsw|ws|ao|ms|mo|pag|cpac)\d/.test(t)), missing = terms.filter((t) => !lessonWords.has(t));
     // a part teaches some of its requirement, so it needs some of the terms; the whole requirement needs most of them
     if (part ? terms.length && missing.length === terms.length : terms.length && missing.length / terms.length > 0.4) issues.push(issue("COV", at, `${r.id}: specification terms missing: ${missing.slice(0, 6).join(", ")}`));
   }
@@ -129,12 +131,15 @@ export function specGate(L, text, reqs) {
 }
 
 // ---------- 5. every calculation recomputes; every DIA spec renders and is legible ----------
-const NUMRE = /[-−]?\d[\d,]*(?:\.\d+)?(?:\s*[×x*]\s*10\^\{?[-−]?\d+\}?)?/;
+// thousands may be grouped with commas or spaces ("48 000")
+const NUMRE = /[-−]?\d[\d,]*(?:[ \u2009\u202f]\d{3}(?![\d.]))*(?:\.\d+)?(?:\s*[×x*]\s*10\^\{?[-−]?\d+\}?)?/;
 const toNum = (s) => { const t = s.replace(/−/g, "-").replace(/,(?=\d{3}\b)/g, "").replace(/\s/g, ""); const m = t.match(/^(-?\d+(?:\.\d+)?)(?:[×x*]10\^\{?(-?\d+)\}?)?/); return m ? Number(m[1]) * 10 ** Number(m[2] || 0) : NaN; };
 /** evaluate "25 mm ÷ 500" (units dropped); null if it isn't an arithmetic expression of two or more numbers */
 export function evalExpr(s) {
   let e = String(s).replace(/−/g, "-").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(\d)\s*[×x]\s*10\^\{?(-?\d+)\}?/g, "$1~$2").replace(/10\^\{?(-?\d+)\}?/g, "1~$1")
     .replace(/[×]/g, "*").replace(/÷/g, "/").replace(/(\d)\s*x\s*(?=[\d(])/g, "$1*").replace(/%/g, "").replace(/\^/g, "**").replace(/\{|\}/g, "");
+  // a square or cube straight after a number or bracket is a power, "(108 − 104)²" (after a unit, "cm²", it is the unit's)
+  e = e.replace(/([\d)])\s*²/g, "$1**2").replace(/([\d)])\s*³/g, "$1**3");
   // units and words; "~" holds a scientific-notation exponent so stripping letters can't eat its "e"
   e = e.replace(/[A-Za-zµμΩ°£$€³²]+/g, " ").replace(/~/g, "e");
   const m = e.match(/[\d.\s+\-*/()e]+$/); if (!m) return null;
@@ -155,6 +160,9 @@ export function checkArithmetic(line) {
   for (let i = 0; i < parts.length - 1; i++) {
     const v = evalExpr(parts[i]), rhs = parts[i + 1].trim().match(NUMRE)?.[0];
     if (v == null || !rhs || !/^\s*[-−]?\d/.test(parts[i + 1])) continue;
+    // a chain, "(90 − 100)² ÷ 100 = 100 ÷ 100 = 1": the next step is an expression, so compare with its value
+    const next = i + 2 < parts.length && /^[\s\d.−\-+×x÷*/()²³^]+$/.test(parts[i + 1].trim()) ? evalExpr(parts[i + 1]) : null;
+    if (next != null) { if (Math.abs(v - next) > Math.abs(next) * 0.005 + 1e-9) bad.push(`${parts[i].trim().slice(-40)} = ${parts[i + 1].trim().slice(0, 30)} (recomputes to ${+v.toPrecision(6)})`); continue; }
     // a fraction shown as the result ("2 ÷ 50 = 1/25") is compared as its value, not as its numerator
     const frac = parts[i + 1].match(/^\s*([-−]?\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)(?![\d.])/);
     if (frac) { const f = toNum(frac[1]) / Number(frac[2]); if (Math.abs(v - f) > Math.abs(f) * 0.005 + 1e-12) bad.push(`${parts[i].trim().slice(-40)} = ${frac[1]}/${frac[2]} (recomputes to ${+v.toPrecision(6)})`); continue; }

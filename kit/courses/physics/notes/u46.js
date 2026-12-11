@@ -2,6 +2,11 @@
 export default `
 ## Energy conversion and conservation
 S: Energy can't be created or destroyed, only converted between forms, but every conversion wastes some as low-grade heat. Understanding conversion efficiencies and thermodynamic limits is the starting point for designing any energy system.
+LV: Year 3 · Foundation
+O: Calculate overall efficiency of a conversion chain by multiplying efficiencies
+O: Explain the Carnot limit and the idea of exergy
+O: Calculate capacity factor and distinguish power from energy
+PRE: Thermal efficiency
 H: Forms and conversions
 - Chemical (fuels, batteries), nuclear, gravitational (hydro), kinetic (wind), radiant (solar), thermal, electrical.
 - Efficiency η = useful output/input; chains multiply: η_{total} = η_{1}η_{2}η_{3}….
@@ -21,6 +26,12 @@ X: A 5 MW wind turbine generates 17 500 MWh per year. Capacity factor?
 > 5 × 8760 = 43 800 MWh; CF = 17 500/43 800 ≈ 40%
 K: Energy is conserved but degraded; multiply efficiencies along chains and respect Carnot limits for heat engines.
 !: Don't confuse power (kW) with energy (kWh); a 1 kW device running for 3 hours uses 3 kWh.
+T: Capacity factor | Actual energy produced divided by the maximum possible at rated power over the same time.
+T: Exergy | The useful work available relative to the environment; electricity and fuels are high-exergy, warm water is low.
+T: Primary energy | Energy in its original form before conversion, as distinct from final energy delivered to users.
+SUM: Energy is conserved but every conversion degrades some to low-grade heat.
+SUM: Efficiencies multiply along conversion chains, and heat engines are capped by the Carnot limit.
+SUM: Power is a rate and energy is an amount, so a 1 kW device running for 3 hours uses 3 kWh.
 Q: What is capacity factor? | Actual energy produced divided by the maximum possible at rated power over the same time.
 Q: Why does electrification reduce primary energy use? | Fossil power plants and engines waste most fuel energy as heat; renewables and efficient motors avoid this loss.
 M1#physics-u46-01-q1: Carnot efficiency between 800 K and 300 K is: | 62.5% | 37.5% | 100% | 50% | 1 − 300/800.
@@ -28,6 +39,11 @@ M2#physics-u46-01-q2: 1 kWh equals: | 3.6 MJ | 1 MJ | 1 kJ | 36 MJ | 1000 W × 3
 
 ## Solar photovoltaic physics
 S: Solar cells convert sunlight directly into electricity using the photovoltaic effect in semiconductors. Photons above the band gap create electron–hole pairs that a p–n junction separates, and cell efficiency is limited by physics, materials and manufacturing.
+LV: Year 3 · Application
+O: Explain how a p–n junction separates electron–hole pairs created by photons above the band gap
+O: Calculate solar cell efficiency from V_{oc}, I_{sc} and fill factor
+O: Explain the losses behind the Shockley–Queisser limit and how tandems exceed it
+PRE: Solar cells
 H: How a cell works
 - Photons with E > E_{g} create electron–hole pairs; excess energy is lost as heat (thermalisation).
 - The built-in field of the p–n junction separates carriers, driving current.
@@ -48,6 +64,12 @@ X: A 400 Wp panel at 65 °C cell temperature (coefficient −0.35% K^{-1}). Outp
 > ΔT = 40 K ⇒ −14% ⇒ ~344 W
 K: PV converts photons above E_{g} into current; Shockley–Queisser limits single junctions to ~34%, tandems go further.
 !: Solar panels lose efficiency when hot; sunny but hot days don't always give peak output.
+T: Shockley–Queisser limit | The maximum efficiency of about 33.7% for a single-junction solar cell under unconcentrated sunlight.
+T: Fill factor | The ratio of maximum power to V_{oc} × I_{sc}, showing how square the I–V curve is.
+T: Thermalisation | Loss of photon energy above the band gap as heat.
+SUM: Solar cells convert photons above the band gap into current using a p–n junction.
+SUM: The Shockley–Queisser limit caps single junctions at about 34%, while tandems go further.
+SUM: Solar panels lose efficiency when hot.
 Q: What is the Shockley–Queisser limit? | The maximum efficiency (~33.7%) of a single-junction solar cell under unconcentrated sunlight.
 Q: What is fill factor? | The ratio of maximum power to V_{oc} × I_{sc}, indicating how "square" the I–V curve is.
 M1#physics-u46-02-q1: Thermalisation loss occurs when photons have: | Energy above the band gap | Energy below the gap | No energy | Exactly the gap energy | Excess becomes heat.
@@ -55,6 +77,11 @@ M2#physics-u46-02-q2: Tandem cells exceed single-junction limits by: | Using mul
 
 ## Solar thermal systems
 S: Solar thermal systems capture sunlight as heat, for hot water, space heating, industrial processes or electricity generation. Concentrating solar power uses mirrors to reach high temperatures and stores heat in molten salt to generate power after sunset.
+LV: Year 3 · Application
+O: Compare flat-plate and evacuated tube collectors and the role of selective coatings
+O: Calculate collector efficiency and heat stored in molten salt
+O: Describe concentrating solar power with troughs, towers and molten-salt storage
+PRE: Energy conversion and conservation
 H: Low-temperature collectors
 - **Flat-plate** collectors: absorber plate under glazing; ~60–80% efficiency at low ΔT.
 - **Evacuated tubes**: vacuum reduces convective loss, better in cold climates.
@@ -76,6 +103,12 @@ X: Energy stored in 10 000 t of molten salt (c = 1.5 kJ kg^{-1} K^{-1}) heated b
 > Q = 10^{7} × 1500 × 275 ≈ 4.1 × 10^{12} J ≈ 1.15 GWh thermal
 K: Solar thermal turns sunlight into heat; concentration reaches power-plant temperatures and molten salt enables storage.
 !: Concentrating systems need direct sunlight; cloudy, diffuse conditions give little output.
+T: Selective coatings | Surfaces with high solar absorption but low thermal emission, reducing heat loss.
+T: Concentrating solar power | Using mirrors to focus direct sunlight to high temperatures for generating electricity.
+T: Concentration ratio | The factor by which sunlight is concentrated, up to about 1000.
+SUM: Solar thermal systems turn sunlight into heat for water, buildings, industry or power.
+SUM: Concentration reaches power-plant temperatures and molten salt enables storage after sunset.
+SUM: Concentrating systems need direct sunlight, so diffuse conditions give little output.
 Q: Why use selective coatings? | High solar absorption with low thermal emission reduces heat loss.
 Q: What advantage does CSP have over PV? | Cheap thermal storage allows electricity after sunset.
 M1#physics-u46-03-q1: Power towers commonly store heat in: | Molten salt | Water ice | Lithium batteries | Compressed air | ~565 °C.
@@ -83,6 +116,11 @@ M2#physics-u46-03-q2: Collector efficiency falls as: | Temperature difference ri
 
 ## Wind energy
 S: Wind turbines convert the kinetic energy of moving air into electricity. Power rises with the cube of wind speed and the square of blade length, so modern turbines are huge and sited where winds are strong, increasingly offshore.
+LV: Year 3 · Application
+O: Calculate turbine power using P = ½C_{p}ρAv^{3}
+O: Explain the Betz limit and the role of tip-speed ratio and pitch control
+O: Apply the wind shear power law to estimate wind speed at height
+PRE: Energy conversion and conservation
 H: Power in the wind
 - P = ½ρAv^{3}; air density ρ ≈ 1.225 kg m^{-3}.
 - **Betz limit**: maximum fraction extracted C_{p,max} = 16/27 ≈ 59.3%; modern turbines reach ~45–50%.
@@ -104,6 +142,12 @@ X: Wind at 10 m height is 6 m s^{-1}. At 100 m (α = 0.14)?
 > v = 6 × 10^{0.14} ≈ 6 × 1.38 ≈ 8.3 m s^{-1}; power ratio ≈ (1.38)^{3} ≈ 2.6
 K: Wind power ∝ v^{3} and rotor area; Betz caps extraction at 59%, so bigger rotors and taller towers win.
 !: Doubling wind speed gives eight times the power; small errors in wind speed estimates give big errors in yield.
+T: Betz limit | The maximum 59.3% of wind kinetic energy flux a turbine can extract.
+T: Tip-speed ratio | λ = ωR/v, about 6–8 for three-bladed turbines.
+T: Wind shear | The increase of wind speed with height, v(h) = v_{ref}(h/h_{ref})^{α}.
+SUM: Wind power scales with the cube of wind speed and with rotor area.
+SUM: The Betz limit caps extraction at 59%, so bigger rotors and taller towers win.
+SUM: Small errors in wind speed estimates give big errors in yield.
 Q: What is the Betz limit? | The maximum 59.3% of wind kinetic energy flux a turbine can extract.
 Q: Why do turbines have a cut-out speed? | To prevent damage in very high winds.
 M1#physics-u46-04-q1: Doubling rotor diameter multiplies power by: | 4 | 2 | 8 | 16 | Area ∝ D^{2}.
@@ -111,6 +155,11 @@ M2#physics-u46-04-q2: Wind speed distributions are often modelled with: | Weibul
 
 ## Hydroelectric power
 S: Hydroelectric power converts the gravitational potential energy of water into electricity using turbines. It provides about 15% of world electricity, offers fast, flexible output and, through pumped storage, most of the world's grid-scale energy storage.
+LV: Year 3 · Application
+O: Calculate hydropower output from flow rate and head
+O: Choose Pelton, Francis or Kaplan turbines for given head and flow
+O: Describe pumped storage and the environmental impacts of dams
+PRE: Energy conversion and conservation
 H: Power from falling water
 - P = ηρgQH, Q flow rate (m^{3} s^{-1}), H head (m).
 - Efficiencies ~85–95%, the highest of any generation method.
@@ -129,6 +178,12 @@ X: A pumped-storage upper lake holds 10^{7} m^{3} at 300 m head. Stored energy?
 > E = 1000 × 10^{7} × 9.81 × 300 ≈ 2.9 × 10^{13} J ≈ 8.2 GWh
 K: Hydropower ∝ flow × head; it is efficient and flexible, and pumped storage dominates grid storage.
 !: Hydro is renewable but not impact-free; ecological and social effects can be large.
+T: Head | The height through which water falls, H in P = ηρgQH.
+T: Pumped storage | Storing energy by pumping water uphill and later releasing it through turbines.
+T: Run-of-river | Hydro with little storage whose output follows river flow.
+SUM: Hydropower is proportional to flow × head and reaches efficiencies of about 85–95%.
+SUM: It is flexible, and pumped storage dominates grid storage.
+SUM: Hydro is renewable but not impact-free, with large ecological and social effects.
 Q: Which turbine suits high head and low flow? | The Pelton wheel.
 Q: What is pumped-storage hydro? | Storing energy by pumping water uphill and later releasing it through turbines.
 M1#physics-u46-05-q1: Hydro plant efficiencies are typically: | 85–95% | 30–40% | 10–20% | 59% max | Very efficient.
@@ -136,6 +191,11 @@ M2#physics-u46-05-q2: Kaplan turbines suit: | Low head, high flow | High head, l
 
 ## Tidal and wave energy
 S: Tidal and wave energy harness the ocean's motion: tides driven by the Moon and Sun, and waves driven by wind. Tides are highly predictable, waves carry concentrated energy, and both face engineering challenges in harsh marine environments.
+LV: Year 3 · Application
+O: Calculate energy from a tidal range scheme and power from a tidal stream turbine
+O: Calculate wave power per metre of crest using P ≈ 0.5H_{s}^{2}T
+O: Discuss the engineering challenges of marine energy
+PRE: Wind energy
 H: Tidal energy
 - **Tidal range** (barrage or lagoon): trap water at high tide, release through turbines. E = ½ρgAh^{2} per tide emptying.
 - La Rance (France, 240 MW, since 1966); Sihwa (South Korea, 254 MW).
@@ -155,6 +215,12 @@ X: Waves with H_{s} = 3 m and T = 10 s. Power per metre?
 > P ≈ 0.5 × 9 × 10 = 45 kW m^{-1}
 K: Tides offer predictable power from dense, slow water; waves offer high power density but tough engineering.
 !: Tidal power is predictable but not constant; output varies with the tidal cycle.
+T: Tidal range | Schemes such as barrages or lagoons that trap water at high tide and release it through turbines.
+T: Tidal stream | Underwater turbines in fast currents, exploiting seawater about 840 times denser than air.
+T: Oscillating water column | A wave device where rising water pushes air through a turbine.
+SUM: Tides offer predictable power from dense, slow-moving water.
+SUM: Waves offer high power density but tough engineering in harsh environments.
+SUM: Tidal power is predictable but not constant, varying with the tidal cycle.
 Q: Why can tidal stream turbines be smaller than wind turbines for the same power? | Seawater is about 840 times denser than air.
 Q: What is an oscillating water column? | A wave device where rising water pushes air through a turbine.
 M1#physics-u46-06-q1: Tidal energy's main advantage is: | Predictability | Constant output | Low cost | No environmental effect | Astronomical forcing.
@@ -162,6 +228,11 @@ M2#physics-u46-06-q2: Wave power scales with wave height as: | H^{2} | H | H^{3}
 
 ## Geothermal energy
 S: Geothermal energy uses heat from Earth's interior, originally from formation and ongoing radioactive decay, for electricity and direct heating. It provides steady baseload power where hot rocks lie close to the surface, and shallow ground-source heat pumps work almost anywhere.
+LV: Year 3 · Application
+O: Calculate temperature at depth from the geothermal gradient
+O: Compare dry steam, flash steam and binary cycle plants
+O: Explain why reinjection is essential for sustainable geothermal fields
+PRE: Geothermal energy
 H: Earth's heat
 - Average geothermal gradient ~25–30 K km^{-1}; much higher in volcanic regions.
 - Surface heat flow ~87 mW m^{-2} average (~47 TW total).
@@ -181,6 +252,12 @@ X: Carnot efficiency for 150 °C resource and 25 °C sink?
 > 1 − 298/423 ≈ 0.30; real binary plants achieve ~10–15%
 K: Geothermal taps Earth's heat for steady power and heating; efficiency is limited by modest resource temperatures.
 !: Geothermal reservoirs can deplete if heat or fluid extraction exceeds natural recharge; reinjection is essential.
+T: Geothermal gradient | The rise in temperature with depth, about 25–30 K km^{-1} on average.
+T: Binary cycle | A plant using moderate-temperature water to vaporise a low-boiling working fluid that drives the turbine.
+T: Enhanced geothermal systems | Fracturing hot dry rock to create artificial reservoirs.
+SUM: Geothermal energy taps Earth's heat for steady power and heating.
+SUM: Efficiency is limited by modest resource temperatures.
+SUM: Reservoirs can deplete if extraction exceeds natural recharge, so reinjection is essential.
 Q: What fraction of Earth's heat flow comes from radioactive decay? | About half.
 Q: What is a binary-cycle geothermal plant? | One that uses moderate-temperature water to vaporise a low-boiling working fluid driving the turbine.
 M1#physics-u46-07-q1: The average geothermal gradient is about: | 25–30 K km^{-1} | 1 K km^{-1} | 300 K km^{-1} | 1000 K km^{-1} | Typical continental crust.
@@ -188,6 +265,11 @@ M2#physics-u46-07-q2: Enhanced geothermal systems involve: | Fracturing hot dry 
 
 ## Nuclear fission energy
 S: Nuclear fission power splits heavy nuclei like uranium-235, releasing about 200 MeV per fission, millions of times more energy per kilogram than burning fuel. Fission plants provide about 9% of world electricity with very low carbon emissions.
+LV: Year 3 · Application
+O: Calculate the energy released by fissioning a mass of U-235
+O: Explain the roles of moderator, control rods, coolant and delayed neutrons
+O: Discuss the strengths and challenges of fission power
+PRE: Nuclear reactors
 H: Energy release and chain reaction
 - n + ^{235}U → fission fragments + 2–3 neutrons + ~200 MeV.
 - About 80% of energy in fragment kinetic energy, the rest in neutrons, gammas, beta decays and antineutrinos.
@@ -210,6 +292,12 @@ X: Equivalent mass of coal (24 MJ kg^{-1})?
 > 8.2 × 10^{13}/2.4 × 10^{7} ≈ 3.4 × 10^{6} kg: about 3400 tonnes
 K: Fission releases ~200 MeV per event; moderated, controlled chain reactions give steady low-carbon power.
 !: Reactor control depends on delayed neutrons; prompt criticality (k exceeding 1 + β) is dangerously fast.
+T: Moderator | Material such as water or graphite that slows neutrons to thermal energies where fission is much more likely.
+T: Criticality | The condition k = 1 for steady reactor power.
+T: Delayed neutrons | Neutrons emitted later by fission products that slow reactor response enough to allow control.
+SUM: Fission releases about 200 MeV per event, millions of times more energy per kilogram than burning fuel.
+SUM: Moderated, controlled chain reactions give steady low-carbon power.
+SUM: Reactor control depends on delayed neutrons, because prompt criticality is dangerously fast.
 Q: Why is a moderator used in thermal reactors? | To slow neutrons to energies where U-235 fission is much more likely.
 Q: Why do delayed neutrons matter? | They slow reactor response enough to allow mechanical control.
 M1#physics-u46-08-q1: Typical PWR fuel enrichment is: | 3–5% U-235 | 90% U-235 | 0.7% | 50% | Low-enriched uranium.
@@ -217,6 +305,12 @@ M2#physics-u46-08-q2: Most fission energy appears as: | Fragment kinetic energy 
 
 ## Nuclear fusion energy
 S: Fusion power aims to reproduce the Sun's energy source on Earth by fusing light nuclei, mainly deuterium and tritium, at temperatures above 100 million kelvin. Fuel is abundant and there's no long-lived high-level waste, but sustaining net energy gain is a huge challenge.
+LV: Year 3 · Evaluation
+O: Describe the D–T reaction and tritium breeding from lithium
+O: Compare magnetic and inertial confinement approaches
+O: Evaluate fusion progress by distinguishing scientific gain from engineering gain
+PRE: Nuclear fission energy
+PRE: Fusion energy
 H: The D–T reaction
 - D + T → ^{4}He (3.5 MeV) + n (14.1 MeV): 17.6 MeV per reaction.
 - Needs ~10–20 keV temperatures (~100–200 million K) to overcome Coulomb repulsion.
@@ -237,6 +331,12 @@ X: NIF's 2022 target gain?
 > 3.15/2.05 ≈ 1.5 (but laser wall-plug energy was ~300 MJ)
 K: Fusion needs high temperature, density and confinement time (Lawson criterion); ignition has been shown but net electricity hasn't yet.
 !: Scientific gain on target is not engineering gain; total plant energy balance must include heating and support systems.
+T: Lawson criterion | A minimum triple product of density, temperature and confinement time needed for net fusion energy.
+T: Fusion gain | Q = P_{fusion}/P_{heating}; ITER targets Q = 10.
+T: Ignition | Fusion output exceeding the energy delivered to the target, first achieved at NIF in 2022.
+SUM: Fusion needs high temperature, density and confinement time, set by the Lawson criterion.
+SUM: Ignition has been shown but net electricity has not yet been achieved.
+SUM: Scientific gain on target is not engineering gain, since the whole plant energy balance counts.
 Q: What is the Lawson criterion? | A minimum triple product of density, temperature and confinement time needed for net fusion energy.
 Q: Why is lithium needed for D–T fusion? | To breed tritium, which is scarce and radioactive.
 M1#physics-u46-09-q1: D–T fusion releases: | 17.6 MeV | 200 MeV | 1 MeV | 931 MeV | Per reaction.
@@ -244,6 +344,11 @@ M2#physics-u46-09-q2: Tokamaks confine plasma with: | Magnetic fields | Lasers |
 
 ## Hydrogen energy systems
 S: Hydrogen is an energy carrier, not a source: it must be produced using energy, then stored, transported and converted back. It could decarbonise steel, fertiliser, shipping and seasonal storage, but round-trip losses mean electricity is usually better used directly where possible.
+LV: Year 3 · Evaluation
+O: Compare grey, blue and green hydrogen production
+O: Calculate electrolysis efficiency and round-trip efficiency
+O: Evaluate which uses of hydrogen are best given its conversion losses
+PRE: Energy conversion and conservation
 H: Production
 - **Grey** hydrogen: steam methane reforming, ~10 kg CO_{2} per kg H_{2}; ~95% of today's production.
 - **Blue**: reforming with carbon capture.
@@ -263,6 +368,12 @@ X: Round-trip electricity → H_{2} → fuel cell (70% then 55%)?
 > 0.70 × 0.55 ≈ 38%
 K: Hydrogen stores and carries energy with significant conversion losses; prioritise uses where direct electrification is hard.
 !: Hydrogen is only as clean as the energy used to make it; most hydrogen today is made from fossil gas.
+T: Grey hydrogen | Hydrogen from steam methane reforming, emitting about 10 kg CO_{2} per kg H_{2}; about 95% of today's production.
+T: Electrolysis | Splitting water into hydrogen and oxygen using electricity.
+T: Energy carrier | Something that stores and moves energy but must first be produced using energy, as hydrogen is.
+SUM: Hydrogen is an energy carrier, not a source, with significant conversion losses.
+SUM: Its best uses are where direct electrification is hard, such as steel and fertiliser.
+SUM: Hydrogen is only as clean as the energy used to make it.
 Q: What is green hydrogen? | Hydrogen produced by electrolysis using renewable electricity.
 Q: Why is hydrogen hard to store? | Very low volumetric energy density, requiring high pressure, cryogenics or chemical carriers.
 M1#physics-u46-10-q1: Hydrogen's gravimetric energy density is about: | 120 MJ kg^{-1} | 46 MJ kg^{-1} | 1 MJ kg^{-1} | 10 kJ kg^{-1} | Highest of fuels.
@@ -270,6 +381,11 @@ M2#physics-u46-10-q2: Liquefying hydrogen requires cooling to about: | 20 K | 77
 
 ## Fuel cells
 S: Fuel cells convert chemical energy directly into electricity by electrochemical reactions, without combustion. Because they aren't heat engines, they can exceed Carnot-limited efficiencies, and their only exhaust with hydrogen fuel is water.
+LV: Year 3 · Application
+O: Describe the anode and cathode reactions and the role of the electrolyte
+O: Calculate fuel cell efficiency and current from hydrogen consumption
+O: Explain why fuel cells are not Carnot-limited
+PRE: Hydrogen energy systems
 H: How they work
 - Anode: fuel oxidised (H_{2} → 2H^{+} + 2e^{−}); cathode: oxygen reduced (½O_{2} + 2H^{+} + 2e^{−} → H_{2}O).
 - An electrolyte conducts ions but not electrons; electrons flow through the external circuit.
@@ -290,6 +406,12 @@ X: Current from consuming 1 g of H_{2} per minute?
 > 0.5 mol min^{-1} × 2 × 96 485 C mol^{-1} ≈ 96 500 C min^{-1} ≈ 1600 A
 K: Fuel cells convert chemical to electrical energy directly; efficiency is limited by ΔG/ΔH and electrochemical losses, not Carnot.
 !: Fuel cell efficiency falls at high current density; operating point balances power and efficiency.
+T: Electrolyte | A layer that conducts ions but not electrons, forcing electrons through the external circuit.
+T: Polarisation curve | A plot of cell voltage against current density showing activation, ohmic and mass-transport losses.
+T: PEMFC | Proton exchange membrane fuel cell operating at about 80 °C with platinum catalysts.
+SUM: Fuel cells convert chemical energy directly into electricity without combustion.
+SUM: Their efficiency is limited by ΔG/ΔH and electrochemical losses, not Carnot.
+SUM: Fuel cell efficiency falls at high current density.
 Q: Why are fuel cells not Carnot-limited? | They convert chemical energy electrochemically, not via heat.
 Q: What are the three main voltage losses? | Activation, ohmic and mass-transport (concentration) losses.
 M1#physics-u46-11-q1: The reversible H_{2}/O_{2} cell voltage is: | 1.23 V | 0.5 V | 3.7 V | 12 V | ΔG/2F.
@@ -297,6 +419,11 @@ M2#physics-u46-11-q2: SOFCs operate at: | 600–1000 °C | Room temperature | 80
 
 ## Batteries and electrochemical energy storage
 S: Batteries store energy chemically and release it as electricity through redox reactions. Lithium-ion batteries power phones, cars and grids, and improving their energy density, cost, safety and lifetime is central to electrification.
+LV: Year 3 · Application
+O: Explain how intercalation in lithium-ion cells stores energy
+O: Calculate theoretical specific capacity, pack capacity and C-rate currents
+O: Describe degradation mechanisms and thermal runaway
+PRE: Fuel cells
 H: Fundamentals
 - Two electrodes with different chemical potentials separated by an electrolyte and separator.
 - Cell voltage V = (μ_{cathode} − μ_{anode})/e (approx.); Li-ion ~3.6–3.7 V.
@@ -318,6 +445,12 @@ X: A 75 kWh EV pack at 400 V. Capacity in Ah? Current at 2C?
 > 2C ≈ 375 A (150 kW charging)
 K: Batteries store energy by redox; voltage comes from electrode chemistry, capacity from how much charge they can host.
 !: Fast charging and extreme temperatures accelerate degradation; lithium plating at low temperature is a common failure path.
+T: C-rate | The discharge rate relative to capacity; 1C fully discharges a battery in 1 hour.
+T: SEI | Solid electrolyte interphase, a passivating film on the anode formed by electrolyte decomposition.
+T: Thermal runaway | Self-heating chain of exothermic reactions in a cell, possible above about 150 °C.
+SUM: Batteries store energy by redox reactions.
+SUM: Voltage comes from electrode chemistry and capacity from how much charge the electrodes can host.
+SUM: Fast charging and extreme temperatures accelerate degradation, with lithium plating a common failure path.
 Q: What is the SEI? | The solid electrolyte interphase, a passivating film on the anode formed by electrolyte decomposition.
 Q: Why is LFP popular for grid and some EVs? | It is safer, cheaper and longer-lived, though with lower energy density.
 M1#physics-u46-12-q1: A 1C rate discharges a battery in: | 1 hour | 1 minute | 10 hours | 1 day | Definition of C-rate.
@@ -325,6 +458,11 @@ M2#physics-u46-12-q2: Thermal runaway is: | Self-heating chain reactions in a ce
 
 ## Supercapacitors
 S: Supercapacitors store energy electrostatically at electrode–electrolyte interfaces, delivering power quickly and surviving hundreds of thousands of cycles. They complement batteries where bursts of power, fast charging and long life matter more than energy density.
+LV: Year 3 · Application
+O: Explain how double-layer capacitors achieve huge capacitance
+O: Calculate stored energy and maximum power from ESR
+O: Compare supercapacitors with batteries using a Ragone plot
+PRE: Batteries and electrochemical energy storage
 H: How they work
 - **Electric double-layer capacitors (EDLC)**: ions form a layer ~1 nm from high-surface-area carbon electrodes (~1000–2000 m^{2} g^{-1}).
 - Capacitance C = εA/d with tiny d and huge A: thousands of farads.
@@ -345,6 +483,12 @@ X: ESR = 0.3 mΩ. Maximum power at 2.7 V?
 > P = 7.29/(4 × 0.0003) ≈ 6 kW
 K: Supercapacitors trade energy density for power and cycle life; energy ∝ CV^{2}.
 !: Usable energy is less than ½CV^{2} because voltage falls during discharge; converters stop working at low voltage.
+T: EDLC | Electric double-layer capacitor, where ions form a layer about 1 nm from high-surface-area carbon electrodes.
+T: Pseudocapacitors | Devices adding capacitance through fast surface redox reactions.
+T: Ragone | A plot of specific energy versus specific power for storage technologies.
+SUM: Supercapacitors store energy electrostatically with stored energy ½CV^{2}.
+SUM: They trade energy density for high power and long cycle life.
+SUM: Usable energy is less than ½CV^{2} because voltage falls during discharge.
 Q: Why do supercapacitors have huge capacitance? | Enormous electrode surface area and nanometre charge separation.
 Q: What is a Ragone plot? | A chart of specific energy versus specific power for storage technologies.
 M1#physics-u46-13-q1: Supercapacitor cycle life is typically: | Over 100 000 cycles | 500 cycles | 10 cycles | 1 cycle | Electrostatic, no chemical change.
@@ -352,6 +496,11 @@ M2#physics-u46-13-q2: Doubling voltage multiplies stored energy by: | 4 | 2 | 8 
 
 ## Thermoelectric energy conversion
 S: Thermoelectric devices convert heat directly into electricity (Seebeck effect) or use electricity to pump heat (Peltier effect), with no moving parts. They power deep-space probes, recover waste heat and cool electronics, limited by modest efficiency.
+LV: Year 3 · Application
+O: Describe the Seebeck, Peltier and Thomson effects
+O: Calculate Seebeck voltage and maximum thermoelectric efficiency from ZT
+O: Explain why decoupling electrical and thermal conductivity is the central materials challenge
+PRE: Peltier and Seebeck effects
 H: Effects
 - **Seebeck**: a temperature difference across a material produces a voltage, V = SΔT.
 - **Peltier**: current through a junction absorbs or releases heat, Q̇ = ΠI with Π = ST.
@@ -374,6 +523,12 @@ X: Max efficiency with T_{h} = 500 K, T_{c} = 300 K, ZT = 1.
 > η = 0.4 × 0.414/(1.414 + 0.6) ≈ 0.4 × 0.206 ≈ 8.2%
 K: Thermoelectrics convert heat and electricity directly; ZT = S^{2}σT/κ sets efficiency.
 !: Good electrical conductors usually conduct heat well too; decoupling σ and κ is the central materials challenge.
+T: Seebeck | The effect where a temperature difference across a material produces a voltage, V = SΔT.
+T: Figure of merit | ZT = S^{2}σT/κ, which sets thermoelectric efficiency.
+T: RTG | Radioisotope thermoelectric generator using Pu-238 decay heat.
+SUM: Thermoelectrics convert heat and electricity directly with no moving parts.
+SUM: The figure of merit ZT = S^{2}σT/κ sets efficiency.
+SUM: Good electrical conductors usually conduct heat well too, which limits ZT.
 Q: What is the Seebeck effect? | Generation of voltage from a temperature difference across a material.
 Q: What powers Voyager? | Radioisotope thermoelectric generators using Pu-238 decay heat.
 M1#physics-u46-14-q1: A high ZT requires: | High S and σ, low κ | High κ | Low S | Metals only | Phonon glass, electron crystal.
@@ -381,6 +536,11 @@ M2#physics-u46-14-q2: Peltier coolers work by: | Pumping heat with current at ju
 
 ## Heat pumps
 S: Heat pumps move heat from a cold place to a warm one using work, delivering three to four units of heat per unit of electricity. They are the most efficient way to heat buildings and are central to decarbonising heating.
+LV: Year 3 · Application
+O: Describe the vapour-compression cycle
+O: Calculate Carnot and real COP and the electricity needed for a heat demand
+O: Explain why small temperature lifts maximise heat pump efficiency
+PRE: Refrigerators and heat pumps
 H: The cycle
 - Vapour-compression cycle: evaporator absorbs heat at low T; compressor raises pressure and temperature; condenser releases heat; expansion valve drops pressure.
 - Refrigerants: R-32, R-290 (propane), CO_{2} (R-744); low global-warming potential is now required.
@@ -399,6 +559,12 @@ X: A house needs 12 000 kWh of heat per year. Electricity at seasonal COP 3.5?
 > 12 000/3.5 ≈ 3400 kWh
 K: Heat pumps move rather than make heat, giving COPs of 3–4; small temperature lifts maximise efficiency.
 !: Heat pumps work in cold climates too, but COP drops in very cold weather; sizing and emitter temperatures matter.
+T: COP | Coefficient of performance: heat delivered divided by work input.
+T: Temperature lift | The difference between source and delivery temperatures; COP falls as it increases.
+T: Vapour-compression cycle | Evaporator, compressor, condenser and expansion valve moving heat from cold to warm.
+SUM: Heat pumps move rather than make heat, giving COPs of 3–4.
+SUM: Small temperature lifts maximise efficiency, so low-temperature radiators help.
+SUM: Heat pumps work in cold climates, but COP drops in very cold weather.
 Q: What is the COP of a heat pump? | Heat delivered divided by work input.
 Q: Why do underfloor heating systems suit heat pumps? | They run at low water temperatures, reducing the temperature lift and raising COP.
 M1#physics-u46-15-q1: Heating COP is greater than cooling COP by: | 1 | 0 | 2 | 10 | Q_{h} = Q_{c} + W.
@@ -406,6 +572,11 @@ M2#physics-u46-15-q2: Heat pump COP rises when: | The temperature lift falls | O
 
 ## Energy efficiency
 S: Energy efficiency means getting the same service, such as warmth, light, motion or computation, with less energy. It is often the cheapest and fastest way to cut emissions and costs, from insulating homes to efficient motors and LEDs.
+LV: Year 3 · Application
+O: Calculate fabric heat loss using U-values
+O: Explain savings from LEDs and variable-speed drives
+O: Discuss rebound effects and policies such as standards and incentives
+PRE: Heat pumps
 H: Buildings
 - Heat loss: Q̇ = UAΔT; U-values: single glazing ~5.7 W m^{-2} K^{-1}, triple glazing ~0.8, insulated wall ~0.2.
 - Air tightness and ventilation with heat recovery (MVHR).
@@ -426,6 +597,12 @@ X: Reducing a fan's speed by 20%: power change?
 > P ∝ n^{3}: 0.8^{3} = 0.51, almost half the power
 K: Efficiency lowers energy for the same service; insulation, LEDs, heat pumps and variable-speed drives give big gains.
 !: Efficiency gains can be partly offset by rebound effects; policies should account for behaviour.
+T: U-value | Heat flow per unit area per kelvin through a building element.
+T: Rebound | Increased consumption that offsets part of efficiency savings.
+T: Degree-days | A measure used to estimate seasonal heating needs.
+SUM: Energy efficiency gives the same service with less energy.
+SUM: Insulation, LEDs, heat pumps and variable-speed drives give big gains.
+SUM: Efficiency gains can be partly offset by rebound effects.
 Q: What is a U-value? | Heat flow per unit area per kelvin through a building element.
 Q: What is the rebound effect? | Increased consumption that offsets part of efficiency savings.
 M1#physics-u46-16-q1: Fan power scales with speed as: | n^{3} | n | n^{2} | constant | Affinity laws.
@@ -433,6 +610,12 @@ M2#physics-u46-16-q2: LEDs save about how much energy compared with incandescent
 
 ## Grid storage
 S: Grid storage stores electricity when supply exceeds demand and releases it later, balancing variable wind and solar. Different technologies cover timescales from seconds (frequency response) to seasons (hydrogen, pumped hydro).
+LV: Year 3 · Application
+O: Identify storage technologies suited to timescales from seconds to seasons
+O: Calculate storage duration, charging energy and arbitrage profit
+O: Distinguish power rating from energy capacity
+PRE: Batteries and electrochemical energy storage
+PRE: Hydroelectric power
 H: Services by timescale
 - **Seconds**: frequency response, inertia (batteries, flywheels, supercapacitors, synchronous condensers).
 - **Minutes–hours**: peak shifting, solar time-shift (batteries, pumped hydro).
@@ -456,6 +639,12 @@ X: Arbitrage: buy at £30/MWh, sell at £120/MWh, 85% round trip. Profit per MWh
 > Cost per delivered MWh = 30/0.85 ≈ £35; profit ≈ £85
 K: Storage matches supply and demand across timescales; a mix of technologies is needed for a renewable grid.
 !: Power rating and energy capacity are different; a 100 MW battery may hold only 1 hour of energy.
+T: Round-trip efficiency | Energy out divided by energy in for a storage system.
+T: Flow batteries | Batteries storing energy in tanks of electrolyte, so energy scales independently of power.
+T: Arbitrage | Buying electricity when cheap and selling it when expensive.
+SUM: Grid storage matches supply and demand across timescales from seconds to seasons.
+SUM: A mix of technologies is needed for a renewable grid.
+SUM: Power rating and energy capacity are different, so a 100 MW battery may hold only 1 hour of energy.
 Q: What fraction of global grid storage is pumped hydro? | About 90% of energy capacity.
 Q: Why are flow batteries suited to long duration? | Energy is stored in tanks of electrolyte, scalable independently of power.
 M1#physics-u46-17-q1: Round-trip efficiency of lithium-ion is about: | 85–95% | 30% | 50% | 99.9% | High efficiency.
@@ -463,6 +652,11 @@ M2#physics-u46-17-q2: Seasonal storage is best served by: | Hydrogen or large re
 
 ## Energy transmission and losses
 S: Electricity travels from power plants to users through transmission and distribution networks. High voltages reduce resistive losses, and long-distance HVDC links connect renewable resources across countries and seas.
+LV: Year 3 · Application
+O: Explain why electricity is transmitted at high voltage
+O: Calculate resistive transmission losses at different voltages
+O: Compare AC and HVDC transmission
+PRE: Transformers
 H: Why high voltage?
 - Power P = VI; resistive loss P_{loss} = I^{2}R.
 - For fixed power, I = P/V, so P_{loss} = P^{2}R/V^{2}: doubling voltage quarters losses.
@@ -483,6 +677,12 @@ X: An HVDC link loses 3% per 1000 km. Loss over 2000 km?
 > ~6% (plus ~1–1.5% in converters)
 K: High voltage cuts current and I^{2}R losses; HVDC wins for long distances and undersea links.
 !: Losses scale with current squared, not voltage; raising voltage is the key to efficient transmission.
+T: HVDC | High-voltage direct current, with lower losses over long distances and essential for long undersea cables.
+T: Resistive loss | P_{loss} = I^{2}R, which falls as voltage rises for fixed power.
+T: Corona discharge | Loss from ionisation of air around high-voltage lines.
+SUM: High voltage cuts current and hence I^{2}R losses.
+SUM: HVDC wins for long distances, undersea links and asynchronous grids.
+SUM: Losses scale with current squared, so raising voltage is key to efficient transmission.
 Q: Why is electricity transmitted at high voltage? | To reduce current and hence I^{2}R losses for the same power.
 Q: When is HVDC preferred? | For long distances, undersea cables and connecting asynchronous grids.
 M1#physics-u46-18-q1: Doubling transmission voltage changes losses by: | 1/4 | 1/2 | 2 | 4 | Loss ∝ 1/V^{2}.
@@ -490,6 +690,11 @@ M2#physics-u46-18-q2: Undersea cables over ~80 km usually use: | HVDC | Low-volt
 
 ## Energy systems modelling
 S: Energy systems models simulate how energy is supplied, converted, stored and used across a region over time. They help plan least-cost pathways to net zero, test policies and reveal trade-offs between technologies, reliability and emissions.
+LV: Year 3 · Evaluation
+O: Compare optimisation, simulation, integrated assessment and agent-based models
+O: Calculate the capital cost component of LCOE
+O: Evaluate how assumptions such as discount rates and weather years affect model results
+PRE: Grid storage
 H: Model types
 - **Optimisation (bottom-up)**: minimise total system cost subject to demand and constraints (TIMES, PyPSA, OSeMOSYS).
 - **Simulation**: hourly dispatch to test reliability and operation.
@@ -508,6 +713,12 @@ X: A plant costs £1000 per kW, operates 40% of the time for 25 years, with 7% d
 > ≈ £0.0245 per kWh ≈ £24.5 per MWh (before operating costs)
 K: Energy models optimise or simulate systems hourly to find reliable low-cost decarbonisation pathways, but their answers depend on assumptions.
 !: LCOE alone ignores when and where energy is produced; system value matters for variable renewables.
+T: LCOE | Levelised cost of electricity: the average discounted lifetime cost per unit of electricity generated.
+T: Dunkelflaute | A prolonged period of low wind and low sunshine, stressing renewable systems.
+T: Integrated assessment models | Models linking energy, economy, land use and climate.
+SUM: Energy models optimise or simulate systems hourly to find reliable low-cost decarbonisation pathways.
+SUM: Their answers depend on assumptions such as discount rates, cost projections and weather years.
+SUM: LCOE alone ignores when and where energy is produced.
 Q: What does LCOE represent? | The average discounted lifetime cost per unit of electricity generated.
 Q: What is a dunkelflaute? | A prolonged period of low wind and low sunshine, stressing renewable systems.
 M1#physics-u46-19-q1: PyPSA is an example of: | An open energy system optimisation model | A battery chemistry | A wind turbine | A grid code | Python for Power System Analysis.
@@ -515,6 +726,11 @@ M2#physics-u46-19-q2: Higher discount rates favour technologies with: | Low capi
 
 ## Life-cycle energy analysis
 S: Life-cycle analysis counts energy use and emissions over a product's whole life, from extracting raw materials to manufacturing, operation and disposal. It reveals whether a technology truly saves energy and carbon, and how quickly it pays back.
+LV: Year 3 · Evaluation
+O: Outline the stages of an LCA from goal and scope to interpretation
+O: Calculate energy payback time, EROI and break-even distance
+O: Evaluate LCA comparisons with different boundaries or functional units
+PRE: Energy systems modelling
 H: Method (ISO 14040/44)
 - **Goal and scope**: functional unit (e.g. per kWh delivered) and system boundaries (cradle-to-gate, cradle-to-grave).
 - **Inventory**: energy, materials, emissions at each stage.
@@ -536,6 +752,12 @@ X: An EV has 6 t extra manufacturing CO_{2} and saves 120 g km^{-1}. Break-even 
 > 6 × 10^{6} g/120 g km^{-1} = 50 000 km
 K: LCA counts cradle-to-grave impacts; payback times and EROI show whether technologies deliver net benefits.
 !: Comparing LCAs with different boundaries or functional units can mislead; check what is included.
+T: Functional unit | The quantified service used as the basis for comparison, such as 1 kWh of electricity.
+T: EROI | Lifetime energy delivered divided by energy invested.
+T: Energy payback time | The time to generate the energy used to build a system.
+SUM: Life-cycle analysis counts cradle-to-grave energy use and emissions.
+SUM: Payback times and EROI show whether technologies deliver net benefits.
+SUM: Comparing LCAs with different boundaries or functional units can mislead.
 Q: What is a functional unit in LCA? | The quantified service used as the basis for comparison, e.g. 1 kWh of electricity.
 Q: What is EROI? | Lifetime energy delivered divided by energy invested.
 M1#physics-u46-20-q1: Wind power's lifecycle carbon intensity is roughly: | 11 g CO_{2}e kWh^{-1} | 500 g | 820 g | 0 g exactly | Very low.
@@ -543,6 +765,11 @@ M2#physics-u46-20-q2: A cradle-to-grave LCA includes: | Extraction through dispo
 
 ## Energy security and sustainability
 S: Energy security means reliable, affordable access to energy; sustainability means meeting today's needs without harming future generations or the climate. Balancing the two, alongside equity, shapes energy policy worldwide.
+LV: Year 3 · Evaluation
+O: Describe supply diversity, resilience, affordability and critical minerals in energy security
+O: Use the Kaya identity to estimate emissions trends
+O: Discuss the energy trilemma and supply-chain risks of the transition
+PRE: Life-cycle energy analysis
 H: Energy security
 - **Supply diversity**: avoid dependence on single fuels or suppliers (2022 gas crisis in Europe).
 - **Resilience**: withstand extreme weather, cyber attacks and failures.
@@ -562,6 +789,12 @@ X: At 40 Gt CO_{2} per year, how long does a 250 Gt budget last?
 > ~6 years
 K: Energy policy balances security, affordability and sustainability; renewables, efficiency and electrification can serve all three if supply chains and grids are secure.
 !: Shifting from fossil fuels to minerals changes, rather than removes, supply-chain risks.
+T: Energy trilemma | Balancing energy security, affordability and environmental sustainability.
+T: Kaya identity | Decomposes emissions into population, wealth per person, energy intensity and carbon intensity.
+T: Carbon budget | The remaining CO_{2} that can be emitted while limiting warming to a target.
+SUM: Energy policy balances security, affordability and sustainability.
+SUM: Renewables, efficiency and electrification can serve all three if supply chains and grids are secure.
+SUM: Shifting from fossil fuels to minerals changes, rather than removes, supply-chain risks.
 Q: What is the energy trilemma? | Balancing energy security, affordability and environmental sustainability.
 Q: What does the Kaya identity decompose? | Emissions into population, wealth per person, energy intensity and carbon intensity.
 M1#physics-u46-21-q1: Roughly what fraction of greenhouse emissions comes from energy? | Three quarters | One tenth | All | One half exactly | Including transport, heat, industry.

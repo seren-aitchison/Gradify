@@ -1,0 +1,42 @@
+{
+ "id": "bio-gcse-microscope-focusing",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Observing cells with a light microscope",
+ "title": "Focusing a light microscope",
+ "caption": "Start with the lowest-power objective lens. Looking from the side, bring the lens close to the slide; then, looking through the eyepiece, move it away until the cells appear, and sharpen them with the fine focus. Only then switch to a higher-power lens and refocus with the fine focus.",
+ "alt": "Four numbered panels. 1: a microscope with an eye level with the stage, watching from the side as an arrow shows the objective lens lowered close to the slide. 2: the eye at the eyepiece and an arrow showing the lens moved up, away from the slide, with the coarse focus knob highlighted. 3: the eye at the eyepiece, the small fine focus knob highlighted, and a sharp view of cells. 4: two circular views: many small cells at low power, and one large cell at high power.",
+ "description": [
+  "1 Lowest power; watch from the side and lower the lens close to the slide.",
+  "2 Look through the eyepiece; coarse focus moves the lens away.",
+  "3 Sharpen with the fine focus; at high power use the fine focus only.",
+  "4 Low power shows a wide view; high power shows more detail."
+ ],
+ "template": "microscopeFocusing",
+ "labels": [
+  "eyepiece lens",
+  "objective lens",
+  "slide",
+  "stage",
+  "coarse focus",
+  "fine focus"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closeThenAway",
+   "text": "the lens is brought close first, then moved away to focus"
+  },
+  {
+   "type": "fact",
+   "id": "lowPowerFirst",
+   "text": "start with the lowest-power objective"
+  },
+  {
+   "type": "fact",
+   "id": "fineAtHigh",
+   "text": "fine focus only at high power"
+  }
+ ]
+}

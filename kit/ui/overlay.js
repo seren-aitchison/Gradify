@@ -22,7 +22,7 @@ function layer({ cls, label, inner, onClose, closeOnBackdrop = true }) {
   const box = el.firstElementChild;
   box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", label);
   let resolve; const done = new Promise((r) => (resolve = r));
-  const inerted = [...document.body.children].filter((c) => !c.inert && !c.classList.contains("gx-layer") && !c.classList.contains("gx-toasts"));
+  const inerted = [...document.body.children].filter((c) => !c.inert && !c.classList.contains("gx-layer") && !c.classList.contains("gx-toasts") && c.id !== "gx-tip");   // the tooltip stays readable over a drawer or modal
   const close = (value = null) => {
     if (!el.isConnected) return;
     const i = stack.indexOf(api); if (i >= 0) stack.splice(i, 1);
@@ -66,6 +66,49 @@ export function openModal({ title, body = "", actions = [], size = "md", label =
     api.close(a.value ?? a.label);
   });
   return attach(api, body);
+}
+
+/**
+ * Asking first, only for what can't be undone (deleting for good, clearing everything): a small dialog that names
+ * what goes and what stays, with the destructive choice spelt out ("Delete the deck", not "OK") and Cancel focused.
+ * Anything reversible is done at once with Undo instead (kit/ui/feedback.js toast). Resolves true to go ahead.
+ *   if (!(await confirmDestructive({ title: "Delete this deck?", body: "Its cards and review history go for good.", confirm: "Delete the deck" }))) return;
+ */
+export function confirmDestructive({ title, body = "", confirm = "Delete", cancel = "Cancel" } = {}) {
+  const m = openModal({ title, size: "sm", body: body ? `<p class="gx-confirm">${esc(body)}</p>` : "", actions: [{ label: cancel, value: false, primary: true }, { label: confirm, value: true, danger: true }] });
+  return m.done.then((v) => v === true);
+}
+
+/**
+ * A question with a choice that isn't destructive ("2 questions are unanswered. Finish anyway?"): the choice spelt
+ * out, the safer answer (cancel) focused. Resolves true for the choice. The one way to ask, in place of confirm().
+ */
+export function ask({ title, body = "", confirm = "Continue", cancel = "Cancel" } = {}) {
+  const m = openModal({ title, size: "sm", body: body ? `<p class="gx-confirm">${esc(body)}</p>` : "", actions: [{ label: cancel, value: false, primary: true }, { label: confirm, value: true }] });
+  return m.done.then((v) => v === true);
+}
+
+/**
+ * Asking for a short piece of text (a name, a note, an answer): a labelled field, Enter to go ahead, Escape or Cancel
+ * to leave it. Resolves the trimmed text, or null if cancelled; an empty answer counts as cancelled unless
+ * allowEmpty. The one way to ask for text, in place of prompt().
+ *   const name = await askText({ title: "Name this search", label: "Name", value: q });
+ */
+export function askText({ title, label = title, value = "", confirm = "Save", cancel = "Cancel", placeholder = "", hint = "", multiline = false, allowEmpty = false } = {}) {
+  const id = `gx-ask-${Math.random().toString(36).slice(2, 8)}`;
+  const field = multiline
+    ? `<textarea id="${id}" class="gx-ask-in" rows="3" placeholder="${esc(placeholder)}" autofocus>${esc(value)}</textarea>`
+    : `<input id="${id}" class="gx-ask-in" type="text" value="${esc(value)}" placeholder="${esc(placeholder)}" autocomplete="off" autofocus>`;
+  let result = null;
+  const take = () => { const v = String(m.box.querySelector(`#${id}`).value || "").trim(); if (!v && !allowEmpty) return false; result = v; return true; };
+  const m = openModal({ title, size: "sm", body: `<label class="gx-ask" for="${id}"><span>${esc(label)}</span>${field}</label>${hint ? `<p class="gx-confirm">${esc(hint)}</p>` : ""}`,
+    actions: [{ label: cancel, value: false }, { label: confirm, value: true, primary: true, run: (close) => { if (!take()) { m.box.querySelector(`#${id}`).focus(); return false; } close(true); return false; } }] });
+  const input = m.box.querySelector(`#${id}`);
+  // the text is ready to type over; Enter goes ahead (a new line in a longer answer needs Shift+Enter)
+  requestAnimationFrame(() => { input.focus(); input.select?.(); });
+  input.addEventListener("keydown", (e) => { if (e.isComposing || e.keyCode === 229) return;   // Enter that picks a word while composing (Japanese, Chinese…) isn't a submit
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (take()) m.close(true); } });
+  return m.done.then((v) => (v === true ? result : null));
 }
 
 /** a slide-out drawer from the left or right (navigation, contextual tools) */

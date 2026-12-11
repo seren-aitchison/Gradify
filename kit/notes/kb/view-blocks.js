@@ -4,6 +4,7 @@
 // Images are kept with Tools' images (kit/tools/store.js), so they sync; PDFs stay on the device (kit/notes/kb/store.js).
 import * as M from "./model.js";
 import * as S from "./store.js";
+import { askText } from "../../ui/overlay.js";
 
 const { esc } = M;
 const $ = (s, el = document) => el.querySelector(s);
@@ -24,7 +25,7 @@ export async function hydrate(tree, api) {
       const u = src(r.image.id), occ = r.image.occl || [];
       el.innerHTML = `<figure class="kb-fig">${u ? `<div class="kb-imgwrap"><img src="${esc(u)}" alt="${esc(r.image.label || M.nameOf(kb, r.id))}" loading="lazy">${occ.map((o) => `<span class="kb-occ-show" style="left:${o.x * 100}%;top:${o.y * 100}%;width:${o.w * 100}%;height:${o.h * 100}%" title="${esc(o.label || "")}">${esc(o.label || "")}</span>`).join("")}${r.image.ink ? inkSvg(r.image.ink) : ""}</div>` : `<div class="kb-noimg">This image is on another device and hasn't arrived yet.</div>`}
         <figcaption><button type="button" class="btn btn-ghost lg btn-sm" data-b="occlude"><span>${occ.length ? `Occlusion · ${occ.length}` : "Hide parts (occlusion)"}</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-b="draw"><span>Draw on it</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-b="ocr"><span>Read its text</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-b="label"><span>Label</span></button></figcaption></figure>`;
-      el.onclick = (e) => { const b = e.target.closest("[data-b]")?.dataset.b; if (b === "occlude") occlusionEditor(api, r.id, u); if (b === "draw") drawingEditor(api, r.id, { onImage: true }); if (b === "ocr") ocr(api, r.id, u); if (b === "label") { const l = window.prompt("What is this image? (It's searchable.)", r.image.label || ""); if (l != null) api.change(() => M.update(kb, r.id, { image: { ...r.image, label: l.trim() } })); } };
+      el.onclick = async (e) => { const b = e.target.closest("[data-b]")?.dataset.b; if (b === "occlude") occlusionEditor(api, r.id, u); if (b === "draw") drawingEditor(api, r.id, { onImage: true }); if (b === "ocr") ocr(api, r.id, u); if (b === "label") { const l = await askText({ title: "Label this image", label: "What is it? (It's searchable.)", value: r.image.label || "", allowEmpty: true }); if (l != null) api.change(() => M.update(kb, r.id, { image: { ...r.image, label: l.trim() } })); } };
     }
     if (kind === "drawing") {
       const d = r.drawing;
@@ -65,7 +66,7 @@ export async function insert(api, kind, at) {
   }
   if (kind === "drawing") { const n = place({ drawing: { w: 1000, h: 700, strokes: [] } }); return drawingEditor(api, n.id); }
   if (kind === "table") return place({ table: { rows: [["", ""], ["", ""]] } });
-  if (kind === "embed") { const u = window.prompt("Paste a link: a YouTube or Vimeo video, an audio or video file, or a web page"); if (u && /^https?:\/\//.test(u.trim())) place({ embed: u.trim() }); else if (u) api.toast("That needs to be a full link, starting https://"); return; }
+  if (kind === "embed") { const u = await askText({ title: "Embed something", label: "Link", hint: "A YouTube or Vimeo video, an audio or video file, or a web page.", placeholder: "https://", confirm: "Embed" }); if (u && /^https?:\/\//.test(u.trim())) place({ embed: u.trim() }); else if (u) api.toast("That needs to be a full link, starting https://"); return; }
   if (kind === "pdf") { const f = await chooseFile("application/pdf,.pdf"); if (f) return importPdf(api, f, { after: at }); }
 }
 function chooseFile(accept, camera = false) {
@@ -168,28 +169,54 @@ function drawingEditor(api, id, { onImage = false } = {}) {
       if (e.pointerType === "pen") penSeen = true; else if (penSeen && e.pointerType === "touch") return;   // palm rejection
       cv.setPointerCapture(e.pointerId);
       const p = at(e);
-      if (pen.tool === "erase") { data.strokes = data.strokes.filter((s) => !s.p.some(([x, y]) => Math.hypot(x - p[0], y - p[1]) < 14)); paint(); cur = { erase: true }; return; }
+      if (pen.tool === "erase") { cur = { erase: true, gone: [], before: data.strokes.slice() }; eraseAt(p); return; }
       cur = { c: pen.c, w: pen.tool === "hl" ? pen.w * 4 : Math.max(1, pen.w * (e.pressure > 0 && e.pointerType === "pen" ? 0.5 + e.pressure : 1)), a: pen.tool === "hl" ? 0.35 : 1, p: [p] };
       undone = [];
     });
     cv.addEventListener("pointermove", (e) => {
       if (!cur) return;
       const p = at(e);
-      if (cur.erase) { const n = data.strokes.length; data.strokes = data.strokes.filter((s) => !s.p.some(([x, y]) => Math.hypot(x - p[0], y - p[1]) < 14)); if (n !== data.strokes.length) paint(); return; }
+      if (cur.erase) { eraseAt(p); return; }
       const last = cur.p.at(-1); if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 2) return;
       cur.p.push(p);
       g.strokeStyle = cur.c; g.globalAlpha = cur.a; g.lineWidth = cur.w; g.lineCap = g.lineJoin = "round"; g.beginPath(); g.moveTo(...last); g.lineTo(...p); g.stroke(); g.globalAlpha = 1;
     });
-    const end = () => { if (cur && !cur.erase && cur.p.length) data.strokes.push(cur); cur = null; paint(); };
+    const ops = [];
+    // what the eraser takes in one sweep is one history step, so Undo puts it back and the steps stay in line
+    function eraseAt(p) { const hit = data.strokes.filter((s) => s.p.some(([x, y]) => Math.hypot(x - p[0], y - p[1]) < 14)); if (!hit.length) return; data.strokes = data.strokes.filter((s) => !hit.includes(s)); cur.gone.push(...hit); paint(); }
+    const end = () => {
+      // a sweep that took nothing isn't a step, and leaves Redo as it was; one that did keeps the order it found
+      if (cur?.erase) { if (cur.gone.length) { ops.push({ erase: cur.gone, before: cur.before }); undone = []; } }
+      else if (cur && cur.p.length) { data.strokes.push(cur); ops.push({ add: cur }); }
+      cur = null; paint();
+    };
     cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
     el.addEventListener("click", (e) => {
       const c = e.target.closest("[data-c]")?.dataset.c; if (c) { pen.c = c; if (pen.tool === "erase") pen.tool = "pen"; }
       const t = e.target.closest("[data-t]")?.dataset.t; if (t) { pen.tool = t; $$("[data-t]", el).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === t))); }
     });
     $("#pw", el).oninput = (e) => { pen.w = Number(e.target.value); };
-    $("#pu", el).onclick = () => { const s = data.strokes.pop(); if (s) undone.push(s); paint(); };
-    $("#pr", el).onclick = () => { const s = undone.pop(); if (s) data.strokes.push(s); paint(); };
-    $("#pc", el).onclick = () => { if (confirm("Clear the whole drawing?")) { data.strokes = []; paint(); } };
+    // history: each Undo takes back one step (a stroke, an eraser sweep, or a Clear, which brings the whole drawing back),
+    // and Redo does it again. ops and undone hold { add: stroke }, { erase: strokes } or { clear: strokes }; a drawing
+    // opened with strokes already in it can still undo those one at a time once its own steps are used up
+    $("#pu", el).onclick = () => {
+      end();   // a sweep or stroke still under another pointer is its own step first
+      const op = ops.pop();
+      if (op?.clear) { data.strokes = op.clear; undone.push(op); }
+      else if (op?.erase) { data.strokes = op.before.slice(); undone.push(op); }   // as it was, in its original order
+      else if (op?.add) { data.strokes = data.strokes.filter((s) => s !== op.add); undone.push(op); }
+      else { const s = data.strokes.pop(); if (s) undone.push({ add: s }); }
+      paint();
+    };
+    $("#pr", el).onclick = () => {
+      end();
+      const op = undone.pop(); if (!op) return;
+      if (op.clear) { op.clear = data.strokes; data.strokes = []; }
+      else if (op.erase) data.strokes = op.before.filter((s) => !op.erase.includes(s));
+      else data.strokes.push(op.add);
+      ops.push(op); paint();
+    };
+    $("#pc", el).onclick = () => { end(); if (!data.strokes.length) return; ops.push({ clear: data.strokes }); data.strokes = []; undone.length = 0; paint(); };
     $("#psave", el).onclick = () => {
       api.change(() => (onImage ? M.update(kb, id, { image: { ...kb.rems[id].image, ink: data } }) : M.update(kb, id, { drawing: data })));
       api.closeModal();
@@ -232,10 +259,10 @@ function tableBlock(api, el, r) {
   };
 }
 /** A table's rows become notes with a tag that makes cards from their properties: one card per cell. */
-function tableCards(api, id) {
+async function tableCards(api, id) {
   const kb = api.kb, rows = kb.rems[id].table.rows, head = rows[0].map((h, i) => h.trim() || `Column ${i + 1}`);
   if (rows.length < 2 || head.length < 2) return api.toast("Add a header row and at least one row first.");
-  const name = window.prompt("What is each row? (This becomes a tag, e.g. Element, Author, Muscle)", head[0] || "Item");
+  const name = await askText({ title: "Make cards from this table", label: "What is each row?", hint: "This becomes a tag, e.g. Element, Author, Muscle.", value: head[0] || "Item", confirm: "Make cards" });
   if (!name) return;
   api.change(() => {
     M.defineTag(kb, name, { schema: head.slice(1), cards: true });
@@ -335,15 +362,17 @@ export async function screen(kind, id, main, api) {
   document.addEventListener("selectionchange", onSel);
   addEventListener("hashchange", () => document.removeEventListener("selectionchange", onSel), { once: true });
   bar.addEventListener("mousedown", (e) => e.preventDefault());
-  bar.addEventListener("click", (e) => {
+  bar.addEventListener("click", async (e) => {
     if (!picked?.quote) return;
+    // the selection as it was when the bar was pressed: asking for a note or an answer can move it
+    const picked0 = picked;
     const colour = e.target.closest("[data-hl]")?.dataset.hl || "yellow", action = e.target.closest("[data-hla]")?.dataset.hla;
-    let text = picked.quote.slice(0, 1500);
-    if (action === "note") { const n = window.prompt("Your note on this:"); if (n == null) return; text = `${text} — ${n.trim()}`; }
-    const made = api.change(() => M.create(kb, { parent: id, text: action === "card" ? `${text} >> ` : text, src: { kind: "pdf", rem: id, page: picked.page, rects: picked.rects, colour, quote: picked.quote.slice(0, 500) } }), { draw: "none" });
+    let text = picked0.quote.slice(0, 1500);
+    if (action === "note") { const n = await askText({ title: "Your note on this", label: "Note", multiline: true }); if (n == null) return; text = `${text} — ${n}`; }
+    const made = api.change(() => M.create(kb, { parent: id, text: action === "card" ? `${text} >> ` : text, src: { kind: "pdf", rem: id, page: picked0.page, rects: picked0.rects, colour, quote: picked0.quote.slice(0, 500) } }), { draw: "none" });
     getSelection().removeAllRanges(); bar.hidden = true;
-    paintMarks(picked.page); drawNotes();
-    if (action === "card") { const back = window.prompt("The answer for this card (the highlight is the question):"); if (back) api.change(() => M.update(kb, made.id, { text: `${text} >> ${back.trim()}` }), { draw: "none" }); drawNotes(); }
+    paintMarks(picked0.page); drawNotes();
+    if (action === "card") { const back = await askText({ title: "The answer for this card", label: "Answer", hint: "The highlight is the question.", multiline: true }); if (back) api.change(() => M.update(kb, made.id, { text: `${text} >> ${back}` }), { draw: "none" }); drawNotes(); }
     api.toast(action === "card" ? "Added a card." : "Highlighted. It's a bullet in this document too.");
   });
   // region: drag over a diagram to cut it out as an image (for image occlusion)

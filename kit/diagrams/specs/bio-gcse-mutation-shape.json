@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-mutation-shape",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Protein synthesis and mutations",
+ "title": "A mutation can change a protein's shape",
+ "caption": "A change in one base changes one triplet, so one amino acid in the chain can change. The protein folds differently: an enzyme's active site may no longer fit its substrate.",
+ "alt": "Two rows. Top: the bases TAC GGA CTT give a chain of three amino acids and an enzyme whose notch-shaped active site holds a triangular substrate. Bottom: the bases TAC GTA CTT with the changed base outlined in red give a chain with one red amino acid, and an enzyme with a misshapen site that the substrate can't fit.",
+ "description": [
+  "Normal gene → normal protein: the substrate fits.",
+  "One base changes → one amino acid changes → the shape changes: no fit."
+ ],
+ "template": "mutationShape",
+ "labels": [
+  "mutation",
+  "active site",
+  "substrate"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneBaseChanged",
+   "text": "only one base differs"
+  }
+ ]
+}

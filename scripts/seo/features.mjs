@@ -7,6 +7,23 @@
 // A feature that can't be used yet (Gradify AI, in Gradify Ultra, which isn't on sale) still gets a page, marked
 // "coming", with noindex: nothing is advertised before it ships.
 import { esc, related, faq, ORIGIN } from "./shell.mjs";
+
+// features that were renamed: the old URL stays as a redirect so links and search results keep working.
+// Streaks became Momentum and leaderboards became your circle's shared week (strategy minutes §17, §19).
+export const FEATURE_MOVES = [["streaks", "momentum", "Momentum"], ["friends-and-school-leaderboards", "friends-and-your-circle", "Friends and your circle"]];
+export const movedPage = (to, name) => `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gradify · ${name}</title>
+  <!-- This feature moved to /features/${to}/; this keeps old links working. -->
+  <meta http-equiv="refresh" content="0; url=/features/${to}/">
+  <link rel="canonical" href="https://getgradify.com/features/${to}/">
+  <meta name="robots" content="noindex">
+</head>
+<body><a href="/features/${to}/">${name}</a></body>
+</html>
+`;
 import { CATS, FEATURES, featureSlug } from "../../kit/data/features.js";
 import { FREE, TOOLS as LIMITED } from "../../kit/data/limits.js";
 import { PLUS_ON_SALE, PRO_ON_SALE, PLAN_PRICES } from "../../kit/data/billing.js";
@@ -182,7 +199,7 @@ export const FEATURE_PAGES = {
     good: ["Motivation on long courses", "Seeing balance across subjects", "Younger learners"],
     links: [["juniorgradify/", "JuniorGradify"], ["guides/study-methods/", "Study methods"]] },
   "heatmap": { title: "Study Heatmap: Every Day of Learning", src: "kit/app/main.js",
-    answer: "The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and streaks are easy to see.",
+    answer: "The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and good runs are easy to see.",
     what: "Each square is a day, shaded by how much you did. It counts everything: lessons, flashcards and quizzes on any Gradify site, under one account.",
     steps: ["Learn on any Gradify site.", "Open Progress in the Gradify app.", "Look for gaps, and plan to fill them."],
     good: ["Building a daily habit", "Seeing whether revision is really spread out", "Accountability"],
@@ -191,13 +208,13 @@ export const FEATURE_PAGES = {
     answer: "You earn XP for what you learn on Gradify and level up as it adds up. Questions pay XP only when you solve them first time, lessons pay once and quizzes once per pass.",
     what: "XP is counted from each course's own record, so it can't be paid twice for the same thing. Beside the XP badges sit understanding badges, earned only from measured mastery in your answers, never from time spent, so the game rewards understanding as well as effort.",
     steps: ["Learn and answer questions on any Gradify site.", "See your XP and level in Progress.", "Aim for the understanding badges, not just XP."],
-    good: ["Motivation", "Friendly competition with friends", "Seeing effort add up"],
+    good: ["Motivation", "Seeing effort add up", "Small things counting"],
     links: [["guides/study-myths/", "Study myths"]] },
-  "streaks": { title: "Study Streaks That Build a Daily Habit", src: "kit/game/engine.js",
-    answer: "Gradify counts two kinds of streak: a daily streak for every day in a row you learn something, and a streak of correct answers in a row.",
-    what: "A daily streak is the simplest way to keep revision spread out instead of crammed. Streaks count across every Gradify site, so learning anywhere keeps it going.",
-    steps: ["Learn something on any Gradify site today.", "Come back tomorrow.", "See your streak in Progress and on the heatmap."],
-    good: ["Building a habit", "Spreading revision out", "Accountability with friends"],
+  "momentum": { title: "Momentum: Study Consistency Without Streaks", src: "kit/game/self.js",
+    answer: "Gradify shows Momentum instead of a streak: how many of the last 14 days you learned something, compared with your own 3-month average. A missed day takes one day off the count and never resets it to zero.",
+    what: "Streaks punish the one day that goes wrong, so people end up protecting a number instead of learning. Momentum is a trend you can read at a glance (\"12 of the last 14 days, your best run yet\"), today only counts once it's happened, and nothing ever asks you to keep it alive. Alongside it sit Past Self (\"on 12 September your accuracy was 61%; today it's 89%\") and Personal Bests, all compared only with your own earlier self.",
+    steps: ["Learn something on any Gradify site.", "See your Momentum on Today, in Journey and in each course.", "Open Personal bests in a course to see your best scores, weeks and runs."],
+    good: ["Building a habit without pressure", "Spreading revision out", "Coming back after a break without starting from zero"],
     links: [["glossary/spacing-effect/", "The spacing effect"], ["guides/how-to-revise-in-two-weeks/", "How to revise in two weeks"]] },
   "challenges": { title: "Daily and Weekly Study Challenges", src: "kit/game/engine.js",
     answer: "Gradify sets daily and weekly challenges across your sites, such as a number of questions or lessons, for XP and rewards.",
@@ -253,11 +270,11 @@ export const FEATURE_PAGES = {
     steps: ["Make a free account and a community profile.", "Open Community, choose Study groups and create one.", "Share the join code with your group."],
     good: ["Revising with friends", "Course reps and societies", "Accountability"],
     links: [["tools/focus-room/", "Shared focus room"], ["tools/group-project-planner/", "Group project planner"]] },
-  "friends-and-school-leaderboards": { title: "Study Leaderboards for Friends and Schools", src: "kit/app/community.js",
-    answer: "Follow your friends with their friend code and compare progress on friends' and school leaderboards in Gradify. Taking part in leaderboards is always optional.",
-    what: "Leaderboards add friendly competition for those who want it, and stay out of the way for those who don't: you choose whether to appear. You need a free account and a community profile, and to be 13 or over, and the community safety rules apply.",
-    steps: ["Make a free account and a community profile.", "Open Community and choose Friends and leaderboards.", "Add friends by their friend code."],
-    good: ["Friendly competition", "Class challenges"],
+  "friends-and-your-circle": { title: "Study With Friends, Without Leaderboards", src: "kit/app/community.js",
+    answer: "Follow your friends with their friend code and see one shared total for the week: what you all did together, and your own part of it. Gradify never ranks anyone, and never shows anyone else's number.",
+    what: "Leaderboards turn friends into competitors and make the people at the bottom feel worse. Your circle and your study groups share one bar instead, and every bit anyone adds pushes it along. You choose whether your week counts towards the totals. You need a free account and a community profile, and to be 13 or over, and the community safety rules apply.",
+    steps: ["Make a free account and a community profile.", "Open Community and choose Friends.", "Add friends by their friend code and see your circle's week."],
+    good: ["Revising alongside friends", "Class and group challenges", "Accountability without comparison"],
     links: [["youthgradify/", "YouthGradify"]] },
   "community-chats": { title: "Subject Chats for Students", src: "kit/app/community.js",
     answer: "Gradify has a chat for every subject and site, where learners can ask and answer each other's questions about what they're studying.",

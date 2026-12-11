@@ -2,6 +2,7 @@
 // Each tool works in the browser with no account (assets/study-tools.js), and each page answers its question in the
 // first two sentences, so search snippets and AI assistants can quote it.
 import { faq, related, optIn, esc } from "./shell.mjs";
+import { FREE } from "../../kit/data/limits.js";
 import { TOOLS2, CATS } from "./tools2.mjs";
 import { toolExtraHtml, seriesNav, stagesBlock } from "./links.mjs";
 
@@ -19,10 +20,10 @@ const META = {
 
 export const TOOLS = [
   {
-    slug: "degree-classification-calculator", name: "UK degree classification calculator", line: "Work out a 1st, 2:1, 2:2 or 3rd from your module marks.",
-    title: "UK Degree Classification Calculator (1st, 2:1, 2:2) · Free · Gradify",
-    description: "Free UK degree calculator: enter your module marks and credits for year 2 and your final year, choose the weighting, and see your classification, with borderline cases flagged.",
-    body: () => `<h1>UK degree classification calculator</h1>
+    slug: "degree-classification-calculator", name: "Uni grade calculator (UK degree)", line: "Your average, classification and what you need for a First or 2:1.",
+    title: "Uni Grade Calculator: UK Degree Classification (1st, 2:1)",
+    description: "Free uni grade calculator for UK degrees: add your module marks to see your average, your classification and exactly what you need for a First or 2:1.",
+    body: () => `<h1>Uni grade calculator: your UK degree classification</h1>
     <p class="answer">Enter your module marks and credits, choose how your university weights year 2 against your final year, and the calculator shows your degree average so far, how much of your degree is marked, and the average you need on the rest for a First, 2:1 or 2:2. In most UK universities 70%+ is a First, 60–69% a 2:1, 50–59% a 2:2 and 40–49% a Third.</p>
     <div class="tool" data-tool="degree" data-layout="dash" data-view="overview">
       <p class="sr-only" role="status" aria-live="polite" data-live></p>
@@ -93,32 +94,38 @@ export const TOOLS = [
     <h2>What is a borderline mark?</h2>
     <p>If your average lands just under a boundary (often within 1 or 2 marks, such as 68.5%), many universities look again. A common rule is <b>preponderance</b>: if more than half of your final-year credits are in the higher class, you're moved up. Others use your final-year average alone, or an exam board's discretion. The calculator flags anything within 2 marks; your own university's regulations decide.</p>
     <h2>Worked example</h2>
-    <p>Year 2 average 62%, final-year average 68%, weighted 40/60: (62 × 0.4) + (68 × 0.6) = 24.8 + 40.8 = <b>65.6%, a 2:1</b>.</p>`,
+    <p>Year 2 average 62%, final-year average 68%, weighted 40/60: (62 × 0.4) + (68 × 0.6) = 24.8 + 40.8 = <b>65.6%, a 2:1</b>.</p>
+    <h2>A university grade calculator that tells you what to do next</h2>
+    <p>Most degree calculators stop at a number. This one also works out the average you need across the rest of your degree for each class, ranks the modules you haven't had back by how much they move your final mark, and turns the top one into a plan: revision sessions in your calendar, or flashcards from your notes. Your marks stay in your browser.</p>`,
     faq: [
+      ["How do I calculate my uni grade?", "Work out a credit-weighted average for each year that counts (each module's mark times its credits, added up, divided by the year's credits), then combine the years using your university's weighting, often 40/60 between year 2 and the final year. The calculator above does it as you type."],
+      ["What do I need to get a First?", "An overall average of 70% or more. The Goals page in the calculator shows the average you need across the rest of your degree for a First, 2:1 and 2:2, based on what's already marked."],
       ["Does first year count towards my degree?", "At most UK universities, no: first year has to be passed but its marks don't count towards your classification. Some four-year courses and a few universities are exceptions, so check your programme handbook."],
       ["What percentage is a 2:1?", "A 2:1 (upper second-class honours) is an overall average of 60% to 69%. A First starts at 70%."],
       ["Is a 69.5% a First?", "Often yes, after rounding: many universities round to the nearest whole mark, so 69.5% becomes 70%. Others don't round, but review it as a borderline case. Check your regulations."],
     ],
   },
   {
-    slug: "final-grade-calculator", name: "Final exam grade calculator", line: "The mark you need on the final to hit your target.",
-    title: "Final Exam Grade Calculator: What Do I Need on My Final? · Gradify",
-    description: "Free final grade calculator: enter your current grade, how much the final is worth and your target, and see exactly what you need to score on the final exam.",
+    slug: "final-grade-calculator", updated: "2026-12-06", lang: "en-US", name: "Final exam grade calculator", line: "The score you need on the final to hit your target.",
+    title: "What Do I Need on My Final? Final Grade Calculator · Gradify",
+    description: "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score you need for each letter grade. Free.",
     body: () => `<h1>What do I need on my final exam?</h1>
-    <p class="answer">Enter your current grade, the final's weight and the grade you want. The mark you need is (target − current × (1 − weight)) ÷ weight.</p>
+    <p class="answer">Enter your current grade, how much the final is worth and the grade you want. You'll see the score you need on the final, and what you need for an A, B, C or D. The formula is (target − current × (1 − weight)) ÷ weight.</p>
     <div class="tool" data-tool="needed">
       <div class="grid"><div><label for="current">Current grade %</label><input id="current" name="current" type="number" min="0" max="100" step="0.1" value="65" inputmode="decimal"></div><div><label for="weight">Final exam weight %</label><input id="weight" name="weight" type="number" min="1" max="100" step="1" value="40" inputmode="numeric"></div><div><label for="target">Target overall %</label><input id="target" name="target" type="number" min="0" max="100" step="0.1" value="70" inputmode="decimal"></div></div>
       <div class="result" role="status" aria-live="polite"></div>
     </div>
     <h2>Worked example</h2>
     <p>You have 65% going into a final worth 40%, and you want 70% overall. (70 − 65 × 0.6) ÷ 0.4 = (70 − 39) ÷ 0.4 = <b>77.5%</b>.</p>
-    <h2>Got a high number? Plan the revision, not the panic</h2>
-    <p>The fastest way to raise an exam mark is to test yourself rather than re-read. Turn your lecture notes into flashcards, revise them with <a href="/glossary/spaced-repetition/">spaced repetition</a>, and do past papers under timed conditions in the final week. <a href="/guides/active-recall/">Our active recall guide</a> shows how.</p>`,
-    faq: [["How do I calculate what I need on my final?", "Subtract your current grade multiplied by the share of the course already done from your target, then divide by the final's weight. With 65% so far, a 40% final and a 70% target: (70 − 65 × 0.6) ÷ 0.4 = 77.5%."], ["What if I need more than 100%?", "Then the target can't be reached through the final alone. Ask whether any coursework can still be resubmitted or improved, and aim for the highest grade that is reachable."]],
+    <h2>Where to find your numbers</h2>
+    <p>Your current grade is in your school's gradebook (Canvas, Blackboard, PowerSchool or similar). The final's weight is in the syllabus, often in a grading breakdown table. If the gradebook total already includes the final as a zero, use the grade before the final instead. If your class uses points rather than percentages, divide the final's points by the course's total points for its weight.</p>
+    <h2>Got a high number? Plan your studying, not the panic</h2>
+    <p>The fastest way to raise an exam score is to test yourself rather than reread. Turn your lecture notes into flashcards, review them with <a href="/glossary/spaced-repetition/">spaced repetition</a>, and do past papers under timed conditions in the final week. <a href="/guides/active-recall/">Our active recall guide</a> shows how.</p>`,
+    faq: [["How do I calculate what I need on my final?", "Subtract your current grade multiplied by the share of the course already done from your target, then divide by the final's weight. With 65% so far, a 40% final and a 70% target: (70 − 65 × 0.6) ÷ 0.4 = 77.5%."], ["What do I need on my final to pass?", "Put your passing grade (often 60% for a D, or 70% for a C if your program needs one) as the target. The table under the result shows A, B, C and D at once. With 65% so far and a 40% final, you need 52.5% for a D."], ["What do I need on my final to keep an A?", "Set the target to your class's A cut-off, usually 90%. With a 93% average and a 25% final, you need 81% on the final to stay at 90% overall."], ["What if I need more than 100%?", "Then the target can't be reached through the final alone. Ask whether any assignments can still be resubmitted or improved, and aim for the highest grade that is reachable."]],
   },
   {
     slug: "weighted-grade-calculator", name: "Weighted grade calculator", line: "Your module average from assessments of different weights.",
-    title: "Weighted Grade Calculator for Modules and Courses · Free · Gradify",
+    title: "Weighted Grade Calculator: Work Out Your Module Mark",
     description: "Free weighted grade calculator: add each assessment's score and weight to see your current module average, the marks banked so far, and how much is left to play for.",
     body: () => `<h1>Weighted grade calculator</h1>
     <p class="answer">Add each assessment's score and its weight. Your weighted average is the sum of score × weight, divided by the total weight you've entered.</p>
@@ -128,16 +135,23 @@ export const TOOLS = [
     faq: [["How do weighted grades work?", "Each assessment counts in proportion to its weight. A 50% exam affects your grade five times as much as a 10% quiz, so multiply each score by its weight, add them up and divide by the total weight."]],
   },
   {
-    slug: "gpa-calculator", name: "GPA calculator (4.0 scale)", line: "Your grade point average from letter grades and credits.",
-    title: "GPA Calculator (4.0 Scale) for College and University · Gradify",
-    description: "Free GPA calculator on the US 4.0 scale: add each course's letter grade and credit hours to get your semester or cumulative GPA.",
-    body: () => `<h1>GPA calculator</h1>
-    <p class="answer">Choose each course's letter grade and credit hours. Your GPA is the total of grade points × credits, divided by total credits, on the standard 4.0 scale.</p>
-    <div class="tool" data-tool="gpa"><div class="rows"></div><div class="actions"><button type="button" class="ghost" data-add>Add a course</button></div><div class="result" role="status" aria-live="polite"></div></div>
+    slug: "gpa-calculator", updated: "2026-12-06", lang: "en-US", name: "GPA calculator (4.0 scale)", line: "Semester, cumulative, weighted and unweighted GPA from letter grades and credits.",
+    title: "GPA Calculator: Weighted, Unweighted and Cumulative · Gradify",
+    description: "Free GPA calculator on the 4.0 scale: add letter grades and credit hours for your semester GPA, mark honors and AP classes for weighted GPA, and add your transcript for cumulative GPA.",
+    body: () => `<h1>GPA calculator: semester, cumulative, weighted and unweighted</h1>
+    <p class="answer">Choose each course's letter grade, credit hours and level. Your semester GPA is the total of grade points × credits, divided by total credits, on the 4.0 scale. Mark honors or AP classes to see your weighted GPA too, and add the GPA and credits on your transcript to see your new cumulative GPA.</p>
+    <div class="tool" data-tool="gpa"><div class="rows"></div><div class="actions"><button type="button" class="ghost" data-add>Add a course</button></div>
+      <div class="grid"><div><label for="aplus">An A+ counts as</label><select id="aplus" name="aplus"><option value="4">4.0 (most schools)</option><option value="4.3">4.3</option></select></div><div><label for="prevGpa">GPA so far (optional)</label><input id="prevGpa" name="prevGpa" type="number" min="0" max="5" step="0.01" inputmode="decimal" placeholder="e.g. 3.42"></div><div><label for="prevCredits">Credits so far</label><input id="prevCredits" name="prevCredits" type="number" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 45"></div><div><label for="prevKind">That GPA is</label><select id="prevKind" name="prevKind"><option value="unweighted">Unweighted</option><option value="weighted">Weighted</option></select></div></div>
+      <div class="result" role="status" aria-live="polite"></div></div>
     <h2>The 4.0 scale</h2>
     <div class="scroll"><table><thead><tr><th>Grade</th><th>Points</th><th>Grade</th><th>Points</th></tr></thead><tbody><tr><td>A / A+</td><td>4.0</td><td>C+</td><td>2.3</td></tr><tr><td>A−</td><td>3.7</td><td>C</td><td>2.0</td></tr><tr><td>B+</td><td>3.3</td><td>C−</td><td>1.7</td></tr><tr><td>B</td><td>3.0</td><td>D+ / D / D−</td><td>1.3 / 1.0 / 0.7</td></tr><tr><td>B−</td><td>2.7</td><td>F</td><td>0</td></tr></tbody></table></div>
-    <p>Some colleges give an A+ 4.3; check your registrar's scale.</p>`,
-    faq: [["How is GPA calculated?", "Multiply each course's grade points by its credit hours, add those up, and divide by your total credit hours. A (4.0) in a 3-credit course and B (3.0) in a 4-credit course gives (12 + 12) ÷ 7 = 3.43."]],
+    <p>Some colleges give an A+ 4.3; choose that above if yours does, and check your registrar's scale.</p>
+    <h2>Weighted and unweighted GPA</h2>
+    <p>An unweighted GPA treats every class the same, on the 4.0 scale. A weighted GPA adds points for harder classes. The most common rule, used here, adds 0.5 for an honors class and 1.0 for AP, IB or dual-enrollment classes, so an A in an AP class counts as 5.0. Many high schools follow this, but not all: some add nothing, some cap the bonus, and most colleges recalculate GPA their own way when you apply. Your school's handbook has its own rule.</p>
+    <h2>Cumulative GPA</h2>
+    <p>Your cumulative GPA covers every graded credit so far. Multiply your current GPA by the credits it covers, add this semester's grade points, and divide by all the credits together. One semester moves a long record less than a short one: a 4.0 semester of 15 credits lifts a 3.0 GPA over 45 credits to 3.25, but a 3.0 over 15 credits to 3.5.</p>
+    <p>Wondering where your number stands? See <a href="/what-is-a-good-gpa/">what counts as a good GPA</a>.</p>`,
+    faq: [["How is GPA calculated?", "Multiply each course's grade points by its credit hours, add those up, and divide by your total credit hours. A (4.0) in a 3-credit course and B (3.0) in a 4-credit course gives (12 + 12) ÷ 7 = 3.43."], ["What is the difference between weighted and unweighted GPA?", "Unweighted GPA uses the 4.0 scale for every class. Weighted GPA adds points for harder classes, usually 0.5 for honors and 1.0 for AP or IB, so it can go above 4.0. Schools set their own weighting rules."], ["How do I calculate my cumulative GPA?", "Multiply your current GPA by the credits it covers, add this semester's grade points (each grade's points × its credits), and divide by the total credits. A 3.0 over 45 credits plus a 4.0 semester of 15 credits gives (135 + 60) ÷ 60 = 3.25."]],
   },
   {
     slug: "exam-countdown", name: "Exam countdown and revision hours", line: "Days to go, real study hours left, and a story card to share.",
@@ -159,7 +173,7 @@ export const TOOLS = [
   },
   {
     slug: "spaced-repetition-schedule", name: "Spaced repetition schedule generator", line: "Review dates for any topic, as a calendar file.",
-    title: "Spaced Repetition Schedule Generator (with Calendar File) · Gradify",
+    title: "Spaced Repetition Schedule: When to Review (Free Tool)",
     description: "Free spaced repetition schedule: enter when you learn a topic and your exam date, get review dates at 1, 3, 7, 14 and 30 days, and download them to your calendar.",
     body: () => `<h1>Spaced repetition schedule generator</h1>
     <p class="answer">Pick the day you first learn a topic and your exam date. You get review dates at expanding gaps (1, 3, 7, 14, 30 and 60 days) plus the day before the exam, as a list or a calendar file.</p>
@@ -182,7 +196,7 @@ export function toolPages() {
     const ex = ` data-example='${JSON.stringify(t.example).replace(/'/g, "&#39;")}'`;
     const body = t.body().replace(/(<div class="tool" data-tool="[a-z]+")/, `<p class="tool-tools no-print"><button type="button" class="mini" data-pin>☆ Pin this tool</button> <button type="button" class="mini" data-focus>Focus mode</button> <span class="best">${esc(t.best)}</span></p>\n    $1${ex}`)
       .replace(/(<h2>Worked example<\/h2>\s*<p>[\s\S]*?<\/p>)/, '$1<p class="no-print"><button type="button" class="mini" data-load-example>Load an example into the calculator</button></p>');
-    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: "2026-11-23",
+    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: t.updated || "2026-11-23", ...(t.lang ? { lang: t.lang } : {}),
       body: `${body}${toolExtraHtml(t.slug)}${seriesNav(`tools/${t.slug}/`)}${f.html}${optIn()}${MORE_TOOLS(t.slug)}<p class="hub-back"><a href="/tools/">← All free study tools</a></p>` };
   });
   const ALL = [...TOOLS, ...TOOLS2];
@@ -214,13 +228,94 @@ const EMBED = `<!doctype html>
 export const LANDINGS = [
   {
     slug: "pdf-to-flashcards", name: "PDF to flashcards", line: "Upload a lecture PDF, get checked flashcards.",
-    title: "PDF to Flashcards: Free, Checked Against Your Notes, No Signup · Gradify",
-    description: "Turn a lecture PDF into flashcards free in about a minute. Every card is matched to the line in your notes it came from, so nothing is made up. No account needed.",
+    title: "PDF to Flashcards: Free, No Sign-Up, Checked Against Notes",
+    description: "Turn a PDF into flashcards free, with no sign-up: upload it and get cards in about a minute, each matched to the line in your notes it came from.",
     h1: "Turn a PDF into flashcards, checked against your notes", cta: ["/app.html#/new", "Upload a PDF"],
-    answer: "Upload a PDF of your lecture notes or slides and Gradify turns it into flashcards in about a minute, free and without an account. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
+    answer: "Choose a PDF of your lecture notes or slides below and Gradify turns it into flashcards in about a minute, free and with no sign-up. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
+    updated: "2026-12-05",
+    tool: { label: "Choose a PDF or drop it here", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "A PDF with selectable text, .txt or .md · one lecture or topic works best", button: "Make my flashcards" },
+    // real output: the app's on-device extractor (kit/notes/engine.js) run on its sample notes (kit/notes/studio.js
+    // SAMPLE), 5 Dec 2026: 19 cards from 13 lines, all matched to a line. Re-run if the extractor changes.
+    example: {
+      notes: ["cardiac output (CO) equals stroke volume multiplied by heart rate (HR)", "S1 (first heart sound) is caused by closure of the mitral + tricuspid valves", "preload = how much the ventricles stretch before they contract"],
+      cards: [
+        ["What does cardiac output (CO) equal?", "Stroke volume multiplied by heart rate.", "cardiac output (CO) equals stroke volume multiplied by heart rate (HR)"],
+        ["Stroke volume (SV) doubles but heart rate (HR) halves. What happens to cardiac output?", "It stays the same. Cardiac output = stroke volume × heart rate, and doubling one factor while halving the other leaves the product unchanged.", "cardiac output (CO) equals stroke volume multiplied by heart rate (HR)"],
+        ["What causes the first heart sound (S1)?", "Caused by closure of the mitral and tricuspid valves.", "S1 (first heart sound) is caused by closure of the mitral and tricuspid valves"],
+        ["What is preload?", "How much the ventricles stretch before they contract.", "preload = how much the ventricles stretch before they contract"],
+      ],
+      note: "Made on this device from Gradify's sample lecture notes on the cardiac cycle: 19 cards from 13 lines, every one matched to a line in the notes.",
+    },
     steps: [["Upload your PDF", "Drop in a PDF with selectable text (most lecture slides and typed notes), a .txt or .md file, or paste your notes."], ["Get flashcards and a mind map", "Gradify picks out definitions, processes, causes and key facts, and writes question-and-answer cards, plus a mind map of the topic."], ["Check every card", "Each card shows the line it came from. Edit, regenerate or delete any card marked to check."], ["Revise at the right time", "Rate each card as you go and spaced repetition brings it back just before you'd forget, paced to your exam date."]],
     why: "Generic AI tools can invent facts that aren't in your course. Gradify's cards come only from what you uploaded, and you can see the evidence for each one, so you revise what your lecturer actually taught.",
-    faq: [["Can I turn a PDF into flashcards for free?", "Yes. Gradify makes flashcards from a PDF free, with no card and no account needed for your first pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
+    faq: [["Can I turn a PDF into flashcards for free, without signing up?", "Yes. Making and revising flashcards from a PDF is free and needs no account: the cards are kept on the device you made them on. If you want them on every device, Gradify asks you to create a free account, which needs no card."], ["How many flashcard sets can I make free?", `The free plan includes ${FREE.flashcards} flashcard sets, with spaced repetition. <a href="/pricing.html">Gradify Pro</a> is for more.`], ["Will the flashcards match my exam board?", "They come only from what you upload, so they follow your own notes, revision guide pages or specification. Gradify doesn't check them against an exam board's specification, so use your board's specification to check you've covered everything."], ["Is my PDF uploaded anywhere?", "Without an account, your PDF is read and turned into cards in your browser, on your device. When you're signed in to a Gradify account, your notes are sent to Gradify's servers to make the pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
+  },
+  {
+    slug: "notes-to-flashcards", name: "Notes to flashcards", line: "Paste any notes, get flashcards checked against them.", updated: "2026-12-06",
+    title: "Notes to Flashcards: Free Converter, No Sign-Up",
+    description: "Paste your notes or upload a file and get flashcards free, with no sign-up. Every card is matched to the line of your notes it came from.",
+    h1: "Turn your notes into flashcards", cta: ["/app.html#/new", "Paste my notes"],
+    answer: "Paste your notes below, typed, copied from Notion, Google Docs or OneNote, or in your own shorthand, and Gradify turns them into flashcards in about a minute, free and with no sign-up. Every card shows the line of your notes it came from, so you can check it.",
+    tool: { pasteFirst: true, label: "Or choose a file", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "PDF, PowerPoint (.pptx), .txt or .md", button: "Make my flashcards", placeholder: "Paste your notes here: full sentences, “term: definition” lines, bullet points or shorthand" },
+    // real output: kit/notes/engine.js on the device, 6 Dec 2026, from these six lines: 5 cards, all matched to a line
+    example: {
+      head: "Six lines of typed notes",
+      notes: ["Photosynthesis - lecture 2", "photosynthesis = process by which plants make glucose from carbon dioxide and water using light energy", "chlorophyll is the green pigment that absorbs light", "the light-dependent reactions happen in the thylakoid membranes", "the Calvin cycle happens in the stroma", "limiting factor = the factor in shortest supply that limits the rate of a reaction"],
+      cards: [
+        ["What is photosynthesis?", "Process by which plants make glucose from carbon dioxide and water using light energy.", "photosynthesis = process by which plants make glucose from carbon dioxide and water using light energy"],
+        ["What is chlorophyll?", "Green pigment that absorbs light.", "chlorophyll is the green pigment that absorbs light"],
+        ["The _____ cycle happens in the stroma.", "Calvin", "the Calvin cycle happens in the stroma"],
+      ],
+      note: "Made on this device from the six lines shown: 5 cards (3 shown), every one matched to a line. Shorthand like “=” works; a heading alone doesn't become a card.",
+    },
+    steps: [["Paste your notes", "Copy them from wherever they live: a document, Notion, OneNote, an email to yourself. Or choose a PDF, PowerPoint or text file."], ["Get flashcards", "Gradify picks out definitions, processes, causes and key facts, and writes question-and-answer and fill-the-gap cards."], ["Check every card", "Each card shows the line it came from. Edit or delete any card marked to check."], ["Revise at the right time", "Rate each card as you go and spaced repetition brings it back just before you'd forget, paced to your exam date."]],
+    why: "Writing flashcards by hand takes longer than learning from them. Gradify does the writing, but only from your own words, so the cards follow what your teacher or lecturer actually covered, and you can see the evidence for each one. Notes in full sentences or “term: definition” lines give the best cards.",
+    faq: [["What notes work best?", "Notes in full sentences, or as “term: definition” or “term = definition” lines, one topic or lecture at a time. Very short fragments and headings on their own don't make cards."], ["Can I turn handwritten notes into flashcards?", "Yes, in two steps: use <a href=\"/features/handwriting-to-text/\">Handwriting to text</a> to turn a photo or tablet writing into text on your device, then paste that text here."], ["Can I use notes from Notion, Google Docs or OneNote?", "Yes: copy and paste them, or export them as PDF, .txt or .md and choose the file."], ["Is it free without signing up?", `Yes. Making and revising flashcards needs no account, and the cards are kept on the device you made them on. To keep them on every device, Gradify asks you to create a free account (no card). The free plan includes ${FREE.flashcards} flashcard sets.`], ["Are my notes uploaded anywhere?", "Without an account, your notes are turned into cards in your browser, on your device. When you're signed in to a Gradify account, they're sent to Gradify's servers to make the pack."]],
+  },
+  {
+    slug: "powerpoint-to-flashcards", name: "PowerPoint to flashcards", line: "Lecture slides and speaker notes into flashcards.", updated: "2026-12-06",
+    title: "PowerPoint to Flashcards: Free, No Sign-Up, From Your Slides",
+    description: "Turn a PowerPoint (.pptx) into flashcards free, with no sign-up: the text on every slide and the speaker notes, read on your device.",
+    h1: "Turn PowerPoint slides into flashcards", cta: ["/app.html#/new", "Choose a PowerPoint"],
+    answer: "Choose a PowerPoint file (.pptx) below and Gradify reads the text on every slide, and the speaker notes, in your browser, then turns it into flashcards in about a minute. It's free, there's no sign-up, and every card shows the line of the slide it came from.",
+    tool: { label: "Choose a PowerPoint or drop it here", accept: ".pptx,.pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/pdf", hint: "A .pptx file (from PowerPoint, Google Slides or Keynote) or a PDF of the slides", button: "Make my flashcards" },
+    // real output: kit/notes/pptx.js then kit/notes/engine.js on the device, 6 Dec 2026, from a three-slide sample deck
+    // (tests/fixtures/cell-cycle-sample.pptx): 11 cards, all matched, one of them from the speaker notes
+    example: {
+      head: "Three slides on the cell cycle",
+      notes: ["Slide 1 · The cell cycle is the series of stages a cell goes through to divide into two daughter cells", "Slide 1 · Mitosis is the division of the nucleus into two identical nuclei", "Slide 3 · Cytokinesis is the division of the cytoplasm to form two cells", "Speaker notes, slide 3 · Cytokinesis usually overlaps with telophase."],
+      cards: [
+        ["What is the cell cycle?", "Series of stages a cell goes through to divide into two daughter cells.", "The cell cycle is the series of stages a cell goes through to divide into two daughter cells"],
+        ["Explain the difference between mitosis and cytokinesis.", "Mitosis is the division of the nucleus into two identical nuclei, whereas cytokinesis is the division of the cytoplasm to form two cells.", "Mitosis is the division of the nucleus into two identical nuclei"],
+        ["Cytokinesis usually overlaps with _____.", "telophase", "Cytokinesis usually overlaps with telophase"],
+      ],
+      note: "Made on this device from a three-slide sample presentation: 11 cards (3 shown), every one matched to a line on a slide or in the speaker notes.",
+    },
+    steps: [["Choose your slides", "A .pptx from PowerPoint, or from Google Slides (File › Download › Microsoft PowerPoint) or Keynote (File › Export To › PowerPoint). A PDF of the slides works too."], ["Gradify reads every slide", "The text on each slide, in the order you present them, and the speaker notes underneath."], ["Get flashcards", "Definitions, stages, causes and key facts become question-and-answer and fill-the-gap cards, each showing the line it came from."], ["Revise at the right time", "Spaced repetition brings each card back just before you'd forget it, paced to your exam date."]],
+    why: "Lecture slides are where most of a course's key terms first appear, and they're easy to scroll past and hard to remember. Turning them into questions you answer from memory is <a href=\"/glossary/active-recall/\">active recall</a>. Slides written as single words or pictures give fewer cards: add a line of speaker notes, or paste your own notes alongside.",
+    faq: [["Does it read the speaker notes?", "Yes. The text under each slide in the notes pane is read with that slide, and often makes the best cards."], ["Can I use Google Slides or Keynote?", "Yes. In Google Slides choose File › Download › Microsoft PowerPoint (.pptx); in Keynote, File › Export To › PowerPoint. Then choose that file here."], ["What about old .ppt files?", "Older .ppt files can't be read on your device. Open the file in PowerPoint and save it as .pptx or PDF first."], ["Does it read text in pictures and diagrams?", "No. Only text typed on the slides and in the speaker notes is read. Text inside images isn't."], ["Is my presentation uploaded anywhere?", "Without an account, the file is read and turned into cards in your browser, on your device. When you're signed in to a Gradify account, the text is sent to Gradify's servers to make the pack."], ["Is it free?", `Yes, with no sign-up. The free plan includes ${FREE.flashcards} flashcard sets; a free account (no card) keeps them on every device.`]],
+  },
+  {
+    slug: "study-guide-maker", name: "Study guide maker", line: "Key terms by topic, a mind map and flashcards from your notes.", updated: "2026-12-06",
+    title: "Study Guide Maker: Free, No Sign-Up, From Your Own Notes",
+    description: "Paste notes or upload a PDF or PowerPoint and get a study guide: key terms grouped by topic, a memory hook, a mind map and flashcards. Free.",
+    h1: "Make a study guide from your notes", cta: ["/app.html#/tools/convert", "Open the study guide maker"],
+    answer: "Paste your notes or choose a file below and Gradify makes a study guide from them: key terms and definitions grouped by topic, with a memory hook, plus a mind map and flashcards from the same notes. Free, in your browser, with no sign-up.",
+    tool: { pasteFirst: true, label: "Or choose a file", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "PDF, PowerPoint (.pptx), .txt or .md", button: "Make my study guide", placeholder: "Paste the notes for one topic or lecture" },
+    // real output: kit/tools/convert.js (packOf, cheatsheetOf) on the device, 6 Dec 2026, from these lines
+    example: {
+      kind: "sheet",
+      head: "Five lines of notes",
+      notes: ["photosynthesis = process by which plants make glucose from carbon dioxide and water using light energy", "chlorophyll is the green pigment that absorbs light", "the light-dependent reactions happen in the thylakoid membranes", "the Calvin cycle happens in the stroma", "limiting factor = the factor in shortest supply that limits the rate of a reaction"],
+      tiles: [
+        { name: "Key terms", hook: "PCL", items: [["Photosynthesis", "process by which plants make glucose from carbon dioxide and water using light energy"], ["Chlorophyll", "green pigment that absorbs light"], ["Limiting factor", "the factor in shortest supply that limits the rate of a reaction"]] },
+        { name: "Other points", items: [[null, "The light-dependent reactions happen in the thylakoid membranes."], [null, "The Calvin cycle happens in the stroma."]] },
+      ],
+      note: "The study guide sheet Gradify made on this device from the five lines shown, with a mind map and flashcards from the same notes alongside it.",
+    },
+    steps: [["Paste or choose your notes", "One topic or lecture at a time works best: typed notes, a PDF or a PowerPoint."], ["Get the guide", "Key terms and definitions grouped by topic, a first-letter memory hook for each topic, and the other points to know, on one printable sheet."], ["See how it connects", "A mind map of the same notes, with the title in the middle and a branch per topic."], ["Test yourself", "Flashcards from the same notes, so you revise by recalling, not re-reading."]],
+    why: "A study guide is most useful when it's short, sorted by topic and in words you recognise. Gradify sorts your notes for you without adding anything, so nothing in the guide is made up, then gives you flashcards to test yourself on it. For a single condensed page, see <a href=\"/notes-to-cheat-sheet/\">Notes to cheat sheet</a>.",
+    faq: [["What's in the study guide?", "A sheet of key terms and definitions grouped by topic, a first-letter memory hook per topic, the other points from your notes, a mind map, and flashcards. Everything comes from your own notes."], ["Can I print it?", "Yes. The study guide sheet has a Print button, and the mind map downloads as an image."], ["Is it free without signing up?", `Yes. The notes converter works in your browser with no account. On the free plan it can be used ${FREE.tool} times; <a href="/pricing.html">Gradify Pro</a> is for more.`], ["Are my notes uploaded?", "No. The study guide maker runs in your browser, so your notes stay on your device."]],
   },
   {
     slug: "lecture-notes-to-mind-map", name: "Lecture notes to mind map", line: "Paste your notes, get a mind map you can edit.",
@@ -244,18 +339,43 @@ export const LANDINGS = [
   },
 ];
 
+// the tool itself, on the page: the file or notes go straight into the app (assets/handoff-drop.js, kit/data/handoff.js).
+// The first result is never gated, and the wording says plainly when an account would be asked for.
+const exEsc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+function handoffForm(l) {
+  const t = l.tool;
+  const drop = `<label class="hd-drop${t.pasteFirst ? " hd-drop-small" : ""}"><input type="file" accept="${t.accept}"><b>${t.label}</b><em>${t.hint}</em></label>`;
+  const paste = `<label class="sr-only" for="hd-text">${t.pasteFirst ? "Your notes" : "Or paste your notes"}</label><textarea id="hd-text" rows="${t.pasteFirst ? 5 : 2}" placeholder="${t.placeholder || "…or paste your notes here"}"></textarea>`;
+  // the converter has no sample of its own: "Try it with sample notes" hands it this page's worked example
+  const sample = l.cta[0].includes("convert") && l.example ? ` data-sample-text="${exEsc(l.example.notes.join("\n"))}"` : "";
+  return `<form class="hd" data-handoff="${l.slug}" data-target="${l.cta[0]}"${sample}>
+      ${t.pasteFirst ? paste + drop : drop + paste}
+      <div class="hd-row"><button class="btn btn-primary lg" type="submit"><span>${t.button}</span></button><button type="button" class="btn btn-ghost lg" data-sample><span>Try it with sample notes</span></button></div>
+      <p class="hd-fine">${l.cta[0].includes("convert") ? "Free, with no sign-up: it runs in your browser and your notes stay on your device." : "Free, with no sign-up to make and revise your cards: they're kept on this device. To keep them on every device, Gradify asks you to create a free account (no card). Nothing is charged unless you choose a paid plan."}</p>
+      <p class="hd-status" data-status aria-live="polite"></p>
+    </form>`;
+}
+function workedExample(ex) {
+  const left = `<div><b>${exEsc(ex.head || "Three lines of lecture notes")}</b><ul class="hd-notes">${ex.notes.map((n) => `<li>${exEsc(n)}</li>`).join("")}</ul></div>`;
+  const right = ex.kind === "sheet"
+    ? `<div><b>The study guide Gradify made</b>${ex.tiles.map((t) => `<div class="hd-tile"><p class="hd-q">${exEsc(t.name)}${t.hook ? ` <span class="hd-hook">memory hook: ${exEsc(t.hook)}</span>` : ""}</p><ul>${t.items.map(([term, text]) => `<li>${term ? `<b>${exEsc(term)}</b>: ` : ""}${exEsc(text)}</li>`).join("")}</ul></div>`).join("")}</div>`
+    : `<div><b>The flashcards Gradify made</b><ol class="hd-cards">${ex.cards.map(([q, a, src]) => `<li><p class="hd-q">${exEsc(q)}</p><p class="hd-a">${exEsc(a)}</p><p class="hd-src">From your notes: “${exEsc(src)}”</p></li>`).join("")}</ol></div>`;
+  return `<h2>A worked example</h2><div class="hd-ex">${left}${right}</div><p class="hd-note">${exEsc(ex.note)}</p>`;
+}
+
 export function landingPages() {
   return LANDINGS.map((l) => {
     const f = faq(l.faq);
     return {
-      path: `${l.slug}/index.html`, title: l.title, description: l.description, crumbs: [["Free study tools", "tools/"], [l.name, `${l.slug}/`]], updated: "2026-11-23",
+      path: `${l.slug}/index.html`, title: l.title, description: l.description, crumbs: [["Free study tools", "tools/"], [l.name, `${l.slug}/`]], updated: l.updated || "2026-11-23",
       schema: [{ ...APP(`Gradify ${l.name}`), url: `https://getgradify.com/${l.slug}/` }, { "@type": "HowTo", name: l.h1, step: l.steps.map(([n, t], i) => ({ "@type": "HowToStep", position: i + 1, name: n, text: t })) }, f.schema],
       body: `<h1>${l.h1}</h1><p class="answer">${l.answer}</p>
-    <p><a class="btn btn-primary lg" href="${l.cta[0]}"><span>${l.cta[1]}</span> <span aria-hidden="true">→</span></a> <small>Free · no account needed to try it</small></p>
+    ${l.tool ? handoffForm(l) : `<p><a class="btn btn-primary lg" href="${l.cta[0]}"><span>${l.cta[1]}</span> <span aria-hidden="true">→</span></a> <small>Free · no account needed to try it</small></p>`}
+    ${l.example ? workedExample(l.example) : ""}
     <h2>How it works</h2><ol>${l.steps.map(([n, t]) => `<li><b>${n}.</b> ${t}</li>`).join("")}</ol>
     <h2>Before and after</h2><div class="before-after"><div><b>Before</b><ul><li>60 pages of lecture PDFs</li><li>AI summaries you can't check</li><li>Re-reading and highlighting</li></ul></div><div><b>After</b><ul><li>Flashcards, each linked to the line it came from</li><li>A mind map of the topic</li><li>A 60-second recall drill and reviews timed to your exam</li></ul></div></div>
     <h2>Why it's different</h2><p>${l.why}</p>
-    <h2>Built for your course</h2><p>Works for GCSE, A level (AQA, OCR, Edexcel), IB and university modules, from first-year biochemistry to postgraduate law. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
+    <h2>Built for your course</h2><p>Works with notes from any course: GCSE, A level, IB and university modules, from first-year biochemistry to postgraduate law. The cards come only from what you bring, so they follow your course. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
     ${f.html}${related("Also useful", LANDINGS.filter((x) => x.slug !== l.slug).map((x) => [`${x.slug}/`, x.name, x.line]).concat([["guides/active-recall/", "The complete guide to active recall", "How to revise from the cards you make"]]))}`,
       cta: false,
     };

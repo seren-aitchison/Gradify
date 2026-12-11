@@ -1,0 +1,37 @@
+{
+ "id": "bio-gcse-cell-to-gene",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Chromosomes",
+ "title": "Cell, nucleus, chromosome, DNA, gene",
+ "caption": "The nucleus of a cell holds the chromosomes. Each chromosome is one long DNA molecule, coiled up; the DNA is a double helix, and a gene is a short section of it.",
+ "alt": "Five drawings zooming in from left to right: a cell with its nucleus; the nucleus with chromosomes inside; one chromosome; a stretch of DNA drawn as a twisted double helix; and a highlighted box round a short section of the DNA, a gene.",
+ "description": [
+  "Cell → nucleus.",
+  "Nucleus → chromosomes.",
+  "Chromosome → one long DNA molecule.",
+  "Gene → a short section of the DNA."
+ ],
+ "template": "cellToGene",
+ "labels": [
+  "nucleus",
+  "chromosome",
+  "DNA",
+  "gene"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "nested",
+   "text": "a gene is part of the DNA, which makes up a chromosome"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "DNA and the genome"
+  }
+ ]
+}

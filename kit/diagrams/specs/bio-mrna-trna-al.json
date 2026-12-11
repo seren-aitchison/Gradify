@@ -1,0 +1,32 @@
+{
+ "id": "bio-mrna-trna-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genome, proteome, mRNA and tRNA",
+ "title": "mRNA and tRNA",
+ "caption": "mRNA is a long single strand with its bases exposed, read in codons. tRNA is a single strand folded into a clover-leaf held by base pairing, with an anticodon at one end and an amino acid binding site at the other.",
+ "alt": "Left: an orange strand with coloured base pegs, bracketed into codons. Right: a purple clover-leaf shape with a green bead at the top, short rungs in its stems and three base tiles, UAC, at the bottom loop.",
+ "description": [
+  "MRNA.",
+  "Codon.",
+  "TRNA.",
+  "Anticodon.",
+  "Amino acid binding site."
+ ],
+ "template": "mrnaTrnaAL",
+ "labels": [
+  "mRNA",
+  "codon",
+  "tRNA",
+  "anticodon",
+  "amino acid binding site"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "anticodonMatchesCodon",
+   "text": "an anticodon has three bases like a codon"
+  }
+ ]
+}

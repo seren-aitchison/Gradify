@@ -1,0 +1,35 @@
+{
+ "id": "bio-gcse-evo-tree",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Fossils and the evidence for evolution",
+ "title": "Reading an evolutionary tree",
+ "caption": "A tree from one common ancestor. Dogs branch off first; lions and cats share the most recent common ancestor, so they are most closely related. The sabre-tooth branch stops before today: it is extinct.",
+ "alt": "A branching tree drawn in black lines from a dot at the base. Three branches reach a dashed line marked today, topped by heads of a dog, a lion with a mane and a cat. A shorter branch ends below the line with a grey sabre-toothed head.",
+ "description": [
+  "Common ancestor at the base.",
+  "Lion and cat: closely related.",
+  "Sabre-tooth: extinct."
+ ],
+ "template": "evoTree",
+ "labels": [
+  "common ancestor",
+  "extinct",
+  "closely related"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneExtinct",
+   "text": "one extinct branch"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "New models of classification"
+  }
+ ]
+}

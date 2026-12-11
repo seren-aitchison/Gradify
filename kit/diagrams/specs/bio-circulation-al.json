@@ -1,0 +1,37 @@
+{
+ "id": "bio-circulation-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The heart and the cardiac cycle",
+ "title": "The general pattern of circulation in a mammal",
+ "caption": "Mammals have a double circulation. The right ventricle pumps blood along the pulmonary artery to the lungs, and it returns along the pulmonary vein to the left atrium. The left ventricle pumps it along the aorta to the body; the renal arteries take blood to the kidneys, and the renal veins and the vena cava bring it back to the right atrium. The coronary arteries, branching from the aorta, supply the heart muscle.",
+ "alt": "A schematic: the lungs at the top, the four-chambered heart in the middle, and the body and kidneys at the bottom. Blue vessels carry deoxygenated blood: the vena cava, renal vein and pulmonary artery. Red vessels carry oxygenated blood: the pulmonary vein, aorta and renal artery. A thin red coronary artery curls over the heart.",
+ "description": [
+  "Pulmonary artery: right ventricle to the lungs.",
+  "Pulmonary vein: lungs to the left atrium.",
+  "Aorta: left ventricle to the body.",
+  "Renal artery and renal vein: to and from the kidneys.",
+  "Vena cava: body to the right atrium.",
+  "Coronary arteries: supply the heart muscle."
+ ],
+ "renderer": "anatomy",
+ "template": "circulationAL",
+ "labels": [
+  "pulmonary artery",
+  "pulmonary vein",
+  "aorta",
+  "vena cava",
+  "renal artery",
+  "renal vein",
+  "coronary arteries",
+  "lungs",
+  "kidneys"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "doubleCirculation",
+   "text": "blood passes through the heart twice in one full circuit"
+  }
+ ]
+}

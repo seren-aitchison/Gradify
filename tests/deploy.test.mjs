@@ -6,7 +6,7 @@ import { mkdtemp, rm, writeFile, mkdir, readFile, readdir } from "node:fs/promis
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { existsSync, readFileSync } from "node:fs";
-import { PUBLISH, EXCLUDE, classify, workingTree, build, verify, references, cspFor, cspOf, withCsp, CSP_SCRIPT_HOSTS, CSP_ANALYTICS_HOSTS } from "../scripts/build-site.mjs";
+import { PUBLISH, EXCLUDE, BUNDLE_DIR, classify, workingTree, build, verify, references, cspFor, cspOf, withCsp, CSP_SCRIPT_HOSTS, CSP_ANALYTICS_HOSTS } from "../scripts/build-site.mjs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 
@@ -35,7 +35,22 @@ test("the built site passes every check, and holds no documentation, scripts, mi
   for (const f of EXCLUDE.inside) assert.ok(!existsSync(join(out, f)), `${f} must not be published`);
   assert.ok(existsSync(join(out, "kit", "vendor", "anatomy", "ATTRIBUTION.md")), "licences and attributions stay published");
   assert.ok(top.includes("index.html") && top.includes("CNAME") && top.includes("kit") && top.includes("lawgradify"));
-  assert.equal(files, classify(tracked()).publish.length);
+  const bundled = (await readdir(join(out, BUNDLE_DIR))).length;
+  assert.equal(files - bundled, classify(tracked()).publish.length);
+  // course pages load one bundle (kit/bundle/) instead of ~130 modules, with nothing of their own left inline
+  for (const page of ["mathgradify/course/index.html", "scigradify/physics/index.html", "lawgradify/course/index.html"]) {
+    const html = await readFile(join(out, page), "utf8");
+    const scripts = [...html.matchAll(/<script type="module"(?: src="([^"]+)")?>/g)];
+    assert.equal(scripts.length, 1, `${page} loads one module script`);
+    assert.match(scripts[0][1] || "", /kit\/bundle\/[a-z-]+-[A-Z0-9]+\.js$/, `${page} loads its bundle`);
+    assert.ok(!html.includes("module-preload:"), `${page} no longer preloads the source modules`);
+    assert.ok((html.match(/rel="modulepreload"/g) || []).length < 40, `${page} preloads only its bundle's chunks`);
+    assert.ok(existsSync(join(out, page, "..", scripts[0][1])), `${page}'s bundle is published`);
+  }
+  const chunks = await readdir(join(out, BUNDLE_DIR));
+  const code = chunks.map((c) => readFileSync(join(out, BUNDLE_DIR, c), "utf8")).join("\n");
+  // a module that finds files relative to itself (store.js → ../vendor/supabase/) still resolves from its original place
+  assert.ok(code.includes('"../data/store.js",import.meta.url'), "import.meta.url is rewritten to each module's original address");
   await rm(out, { recursive: true });
 });
 

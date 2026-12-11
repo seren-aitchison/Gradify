@@ -1,0 +1,82 @@
+{
+ "id": "bio-leaf-chromatogram-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 7: chromatography of leaf pigments",
+ "title": "Chromatograms of two leaves (example data)",
+ "caption": "Made-up example data. Each lane shows the pigments from one leaf. Spots that match in Rf value are the same pigment. Leaf B has the same yellow and green spots as leaf A, plus an extra spot that leaf A lacks, so the two leaves contain different pigments.",
+ "alt": "A paper chromatogram with two lanes. Lane leaf A has three spots, at Rf 0.18, 0.32 and 0.94. Lane leaf B has four spots, at 0.18, 0.32, 0.55 and 0.94. A pencil origin line runs along the bottom and a solvent front line along the top.",
+ "description": [
+  "Leaf A: spots at Rf 0.18, 0.32 and 0.94.",
+  "Leaf B: the same three spots, plus one at Rf 0.55.",
+  "Spots with the same Rf value are the same pigment.",
+  "Made-up example data."
+ ],
+ "renderer": "apparatus",
+ "kind": "paper",
+ "measure": [
+  1,
+  2
+ ],
+ "lanes": [
+  {
+   "label": "leaf A",
+   "spots": [
+    {
+     "rf": 0.18,
+     "colour": "a3"
+    },
+    {
+     "rf": 0.32,
+     "colour": "a4"
+    },
+    {
+     "rf": 0.94,
+     "colour": "a1"
+    }
+   ]
+  },
+  {
+   "label": "leaf B",
+   "spots": [
+    {
+     "rf": 0.18,
+     "colour": "a3"
+    },
+    {
+     "rf": 0.32,
+     "colour": "a4"
+    },
+    {
+     "rf": 0.55,
+     "colour": "a2"
+    },
+    {
+     "rf": 0.94,
+     "colour": "a1"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "type": "same",
+   "a": "leaf A",
+   "b": "leaf B",
+   "rf": 0.18
+  },
+  {
+   "type": "same",
+   "a": "leaf A",
+   "b": "leaf B",
+   "rf": 0.32
+  },
+  {
+   "type": "rf",
+   "lane": "leaf B",
+   "distance": 4.4,
+   "front": 8.0,
+   "value": 0.55
+  }
+ ]
+}

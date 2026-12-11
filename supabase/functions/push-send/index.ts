@@ -1,15 +1,18 @@
 // Supabase Edge Function: push-send
 // Runs on a schedule (every 15 minutes; see docs/NOTIFICATIONS.md) and sends each learner the few notifications worth
 // sending now, by the same rules as the app (kit/intel/nudges.js, copied to _shared by `npm run sync`):
-// a morning plan digest, topics about to slip, tomorrow's deadlines, a session about to start, a streak at risk.
-// At most the learner's daily cap, never in their quiet hours, never the same kind twice in a day.
+// the Morning Door (one message just before they usually start), a session about to start, tomorrow's deadline, or a
+// topic about to slip. Never a "keep your streak" nudge, never social obligation, never comparison.
+// ONE a day in all, never in quiet hours, on a rest day or in Quiet Mode. The dots board's morning brief (supabase/
+// migrations/20261209120000_dots_rivals.sql) is that one only when nothing else is sent; a ripple from a partner is
+// never pushed (it waits, quietly, on the board: "props arrive silently", strategy minutes §18).
 //
 // Environment: VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT (mailto: or https: contact for push services),
 // PUSH_CRON_SECRET (the scheduler sends it as the x-cron-secret header), SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY.
 // Deploy: supabase functions deploy push-send --no-verify-jwt   (it checks x-cron-secret itself)
 import webpush from "npm:web-push@3.6.7";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
-import { decideNudges, summaryFromRows, localClock, prefsOf } from "../_shared/nudges.js";
+import { decideNudges, summaryFromRows, localClock, prefsOf, inQuiet } from "../_shared/nudges.js";
 
 const SITE = (Deno.env.get("GRADIFY_SITE_URL") ?? "https://getgradify.com").replace(/\/+$/, "");
 
@@ -41,18 +44,30 @@ Deno.serve(async (req) => {
     const { data: allowed, error: planError } = await db.rpc("plus_allowed_for", { uid: userId });
     if (!planError && allowed === false) continue;
     const tz = devices[0].tz, prefs = devices[0].prefs;
-    const { day } = localClock(now, tz);
+    const { day, minute } = localClock(now, tz), p = prefsOf(prefs), quiet = inQuiet(minute, p);
     // what this learner has been sent today, on any device
     const kinds = [...new Set(devices.filter((d) => d.sent_day === day).flatMap((d) => d.sent_kinds || []))];
     const since = new Date(now - 400 * 864e5).toISOString();
     const [cards, blocks, activity] = await Promise.all([
       db.from("cards").select("document_id, topic, reps, last_rating, due_at, suspended").eq("user_id", userId).then((r) => r.data ?? []),
-      db.from("plan_blocks").select("day, start_min, end_min, title, cal, done").eq("user_id", userId).gte("day", new Date(now - 864e5).toISOString().slice(0, 10)).lte("day", new Date(now + 2 * 864e5).toISOString().slice(0, 10)).then((r) => r.data ?? []),
+      db.from("plan_blocks").select("day, start_min, end_min, title, cal, done").eq("user_id", userId).gte("day", new Date(now - 864e5).toISOString().slice(0, 10)).lte("day", new Date(now + 22 * 864e5).toISOString().slice(0, 10)).then((r) => r.data ?? []),
       db.from("activity").select("at").eq("user_id", userId).gte("at", since).then((r) => r.data ?? []),
     ]);
     const nudges = decideNudges(summaryFromRows({ cards, blocks, activity, now, tz }), { now, tz, prefs, sent: { day, kinds } });
-    if (!nudges.length) continue;
-    for (const n of nudges) for (const d of devices) {
+    // the dots board's morning brief (quietly none before the migration: the query just errors)
+    const extra: { kind: string; title: string; body: string; url: string; tag: string }[] = [];
+    // the brief the learner asked for stands in for the Morning Door, only when nothing else goes today
+    if (!nudges.length && !kinds.length && !quiet && p.restDay !== day && p.quietDay !== day && !(p.fallowUntil && day < p.fallowUntil) && minute >= p.digestHour * 60 && minute < p.digestHour * 60 + 120) {
+      const { data: brief } = await db.from("dot_briefs").select("body, for_day, sent_day").eq("user_id", userId).maybeSingle();
+      if (brief && brief.for_day === day && brief.sent_day !== day) {
+        extra.push({ kind: "brief", title: "Good morning", body: brief.body, url: "journey.html#dots", tag: "brief" });
+        await db.from("dot_briefs").update({ sent_day: day }).eq("user_id", userId);
+      }
+    }
+    // one a day in all: anything already sent today (any kind, any device) means nothing more
+    const send = kinds.length ? [] : [...nudges, ...extra].slice(0, 1);
+    if (!send.length) continue;
+    for (const n of send) for (const d of devices) {
       try {
         await webpush.sendNotification({ endpoint: d.endpoint, keys: { p256dh: d.p256dh, auth: d.auth } },
           JSON.stringify({ title: n.title, body: n.body, url: `${SITE}/${n.url}`, tag: n.tag }), { TTL: 3600, urgency: n.kind === "session" ? "high" : "normal" });
@@ -62,7 +77,7 @@ Deno.serve(async (req) => {
         if (code === 404 || code === 410) { await db.from("push_subscriptions").delete().eq("id", d.id); gone++; }
       }
     }
-    const newKinds = [...kinds, ...nudges.map((n) => n.kind)];
+    const newKinds = [...kinds, ...send.map((n) => n.kind)];
     await db.from("push_subscriptions").update({ sent_day: day, sent_kinds: newKinds }).eq("user_id", userId);
   }
   return new Response(JSON.stringify({ learners: byUser.size, sent, removed: gone }), { headers: { "Content-Type": "application/json" } });

@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-reflex-arc",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The nervous system and reflexes",
+ "title": "A reflex arc",
+ "caption": "Heat from a hot object stimulates a receptor in the skin. The impulse travels along a sensory neurone to the spinal cord, across a synapse to a relay neurone, across another synapse to a motor neurone, and on to the effector, a muscle, which pulls the hand away.",
+ "alt": "A hand above a hot object, with a receptor in the fingertip. A sensory neurone runs to a cross-section of the spinal cord, where a short relay neurone joins it to a motor neurone at two synapses. The motor neurone runs back to a muscle in the upper arm.",
+ "description": [
+  "Receptor in the skin detects heat.",
+  "Sensory neurone carries the impulse to the spinal cord.",
+  "In the spinal cord, a relay neurone passes it to a motor neurone, with a synapse at each junction.",
+  "The motor neurone carries the impulse to the effector, a muscle, which contracts."
+ ],
+ "template": "reflexArc",
+ "labels": [
+  "stimulus",
+  "receptor",
+  "sensory neurone",
+  "spinal cord",
+  "relay neurone",
+  "synapse",
+  "motor neurone",
+  "effector"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "relayInCord",
+   "text": "the relay neurone and its synapses are in the spinal cord"
+  },
+  {
+   "type": "fact",
+   "id": "twoSynapses",
+   "text": "there are two synapses in the arc"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Taxes, kineses and simple reflexes"
+  }
+ ]
+}

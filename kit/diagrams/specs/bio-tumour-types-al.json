@@ -1,0 +1,30 @@
+{
+ "id": "bio-tumour-types-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Tumours, oncogenes and tumour suppressor genes",
+ "title": "Benign and malignant tumours",
+ "caption": "A benign tumour grows slowly, its cells look fairly normal and a capsule keeps it in one place. A malignant tumour grows fast, its cells look abnormal and invade nearby tissue, and cells break off into the blood: metastasis.",
+ "alt": "Left: a neat cluster of similar cells inside a thick black ring. Right: an untidy mass of different-sized cells with dark nuclei next to a red blood vessel, with a cell travelling inside it.",
+ "description": [
+  "Benign tumour.",
+  "Capsule.",
+  "Malignant tumour.",
+  "Metastasis."
+ ],
+ "template": "tumourTypesAL",
+ "labels": [
+  "benign tumour",
+  "capsule",
+  "malignant tumour",
+  "metastasis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "onlyMalignantSpreads",
+   "text": "only malignant tumours spread"
+  }
+ ]
+}

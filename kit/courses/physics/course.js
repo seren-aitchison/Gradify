@@ -2,12 +2,16 @@
 import { UNITS, TRACKS, PATHS } from "./syllabus.js";
 import { INTERACTIVES } from "./interactives.js";
 import { EVIDENCE, EXPLORATION } from "./evidence.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { defineCourse } from "../../subjects/define.js";
 import science from "../../subjects/science.js";
 // the science adapter (kit/subjects/science.js); physics keeps the engine's own words (Unit, Track) and its own lab note
 export default defineCourse(science, {
   slug: "physics", name: "Physics", unitWord: "Unit", trackWord: "Track",
   units: UNITS, tracks: TRACKS, paths: PATHS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("physics"), groups: QUALIFICATIONS.physics, meta: REQS },
   // interactives (kit/labs/physics/): listed in the Lab tab and shown at the end of the lessons they link to
   interactives: INTERACTIVES, evidence: EVIDENCE, exploration: EXPLORATION,   // evidence: each challenge → its lesson (mastery)
   practiceNote: "Every lab runs a real physical model, with its simplifications stated underneath. Challenges inside them earn XP.",

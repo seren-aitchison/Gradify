@@ -1,0 +1,97 @@
+{
+ "id": "bio-gcse-photosynthesis-temperature",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The rate of photosynthesis",
+ "title": "Temperature and the rate of photosynthesis",
+ "caption": "Illustrative curve. The rate rises with temperature up to an optimum, here about 37 °C, as the enzyme-controlled reactions speed up. Above the optimum the enzymes denature and the rate falls steeply.",
+ "alt": "A graph of the rate of photosynthesis against temperature from 0 to 60 degrees Celsius. The curve rises gradually to a peak at about 37 degrees, then falls steeply to almost zero by 55 degrees.",
+ "description": [
+  "The rate rises gradually as temperature increases.",
+  "It peaks at the optimum, about 37 °C.",
+  "Above that the enzymes denature and the rate falls steeply."
+ ],
+ "range": {
+  "x": [
+   0,
+   62
+  ],
+  "y": [
+   0,
+   34
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   10,
+   20,
+   30,
+   40,
+   50,
+   60
+  ],
+  [
+   0,
+   10,
+   20,
+   30
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "temperature / °C",
+  "rate of photosynthesis"
+ ],
+ "curves": [
+  {
+   "expr": "30*exp(-(x-37)^2/(2*12^2))",
+   "colour": "a1",
+   "domain": [
+    0,
+    37
+   ]
+  },
+  {
+   "expr": "30*exp(-(x-37)^2/(2*7^2))",
+   "colour": "a1",
+   "domain": [
+    37,
+    56
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 37,
+   "label": "optimum"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "30*exp(-(x-37)^2/(2*12^2))",
+   "x": 37,
+   "between": [
+    29.9,
+    30.1
+   ],
+   "name": "the rate is highest at the optimum"
+  },
+  {
+   "type": "value",
+   "expr": "30*exp(-(x-37)^2/(2*7^2))",
+   "x": 55,
+   "between": [
+    0,
+    2
+   ],
+   "name": "well above the optimum the rate falls almost to zero"
+  }
+ ]
+}

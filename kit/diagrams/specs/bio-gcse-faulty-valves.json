@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-faulty-valves",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Coronary heart disease",
+ "title": "Healthy, stiff and leaky heart valves",
+ "caption": "A healthy valve opens fully to let blood through and closes tightly. A stiff valve doesn't open fully, so less blood gets through. A leaky valve doesn't close properly, so some blood flows backwards. Either way the heart has to work harder.",
+ "alt": "Three tubes side by side, each with a pair of valve flaps. In the first the flaps are open wide and a thick red arrow passes upwards. In the second the flaps stay close together and only a thin arrow passes. In the third the flaps nearly meet but leave a gap, and a red arrow points downwards, backwards.",
+ "description": [
+  "Healthy valve: opens fully.",
+  "Stiff valve: doesn't open fully, so less blood passes.",
+  "Leaky valve: blood leaks backwards."
+ ],
+ "template": "valveFaults",
+ "labels": [
+  "healthy valve",
+  "stiff valve",
+  "leaky valve"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "stiffNarrower",
+   "text": "a stiff valve opens less than half as wide"
+  },
+  {
+   "type": "fact",
+   "id": "leakLetsBack",
+   "text": "a leaky valve leaves a gap when closed"
+  }
+ ]
+}

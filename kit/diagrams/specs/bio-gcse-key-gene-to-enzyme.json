@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-key-gene-to-enzyme",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: molecules, cells and organ systems",
+ "title": "From gene to enzyme",
+ "caption": "A gene codes for the order of amino acids in a protein. The order decides the protein's shape, and an enzyme's active site fits only its own substrate.",
+ "alt": "Numbered picture panels joined by arrows: 1, gene (a section of DNA); 2, amino acids (in the coded order); 3, protein (a specific shape); 4, active site (the substrate fits).",
+ "description": [
+  "A gene is a section of DNA.",
+  "It codes for the order of amino acids.",
+  "The chain of amino acids makes a protein with a specific shape.",
+  "In an enzyme, only the matching substrate fits the active site."
+ ],
+ "template": "pic_keyGeneToEnzyme",
+ "labels": [
+  "gene",
+  "amino acids",
+  "protein",
+  "active site"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

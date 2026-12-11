@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-salmonella-control",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Bacterial diseases",
+ "title": "Controlling Salmonella",
+ "caption": "In the UK, chickens and other poultry are given a Salmonella vaccine. Cooking food thoroughly and preparing it hygienically also stop the bacteria spreading.",
+ "alt": "A picture of food poisoning (stopping Salmonella) at the top, linked to pictures of: vaccinating poultry (done in the UK); cooking food thoroughly (heat kills the bacteria); preparing food hygienically (clean hands and surfaces).",
+ "description": [
+  "UK poultry are given a Salmonella vaccine.",
+  "Cooking food thoroughly kills the bacteria.",
+  "Preparing food hygienically, with clean hands and surfaces, stops the bacteria spreading to food."
+ ],
+ "template": "pic_salmonellaControl",
+ "labels": [
+  "food poisoning",
+  "vaccinating poultry",
+  "cooking food thoroughly",
+  "preparing food hygienically"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

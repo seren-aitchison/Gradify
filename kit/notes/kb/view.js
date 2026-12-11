@@ -9,6 +9,8 @@
 //          #/notes/tag/<key>           a tag: its rems as a table, its properties and whether they make cards
 //          #/notes/cards, exams, exam/<id>, pdf/<id>, guided/<id>, ask, io, shared/<id>, help
 import * as M from "./model.js";
+import { lessonOfRid } from "../../ui/create.js";
+import { flowSignal } from "../../ui/workflow.js";
 import * as S from "./store.js";
 import { icon } from "../../core/icons.js";
 import { resource as gResource, rid as gRid, hrefOf } from "../../core/resource.js";
@@ -23,6 +25,7 @@ function syncForgotten() {
   }
 }
 import { runResourceAction } from "../../ui/resource-actions.js";
+import { confirmDestructive } from "../../ui/overlay.js";
 // this page as a universal resource (kit/core/resource.js), for links, collections, the plan and history
 const noteRes = (id) => gResource(gRid("note", id), { title: M.nameOf(kb, id) || "Untitled", sub: "Note in Gradify Notes", href: `${location.pathname}#/notes/${id}` });
 
@@ -107,6 +110,8 @@ async function render() {
   // #/notes/from/<resource id>?t=<title>: notes on a lesson (or any resource). The page made from it before opens
   // again; otherwise a new document, titled after it, that remembers where it came from (a "made from" link)
   if (a === "from" && b) {
+    // notes on a lesson count towards that lesson's pathway, whether the page is new or opened again
+    { const L = lessonOfRid(b); if (L) flowSignal({ k: "notes", ...L }); }
     const made = linksOf(b).find((x) => x.by === "source" && x.dir === "made-into" && x.other.kind === "note" && kb.rems[x.other.rid.slice(5)]);
     if (made) { location.replace(`#/notes/${made.other.rid.slice(5)}`); return; }
     const title = new URLSearchParams(location.hash.split("?")[1] || "").get("t") || "Notes";
@@ -767,8 +772,9 @@ function moreMenu(btn) {
     ["Pin to your Gradify sidebar", () => runResourceAction("pin", noteRes(root), { app: location.pathname })],
     ["See its history", () => runResourceAction("history", noteRes(root), { app: location.pathname })],
     "-",
-    ["Delete", () => { if (!confirm(`Delete “${M.nameOf(kb, root)}” and everything in it? Its flashcards are suspended; Ctrl+Z puts it back while this page is open.`)) return; const parent = r.parent, ids = []; (function walk(x) { ids.push(x); for (const k of kb.rems[x]?.kids || []) walk(k); })(root);
-      change(() => M.remove(kb, root), { draw: "none" });
+    ["Delete", async () => { const id = root;   // the page this menu was opened on, whatever opens while the question is up
+      if (!(await confirmDestructive({ title: `Delete “${M.nameOf(kb, id)}” and everything in it?`, body: "Its flashcards are suspended. Ctrl+Z puts it back while this page is open.", confirm: "Delete it" }))) return; const parent = r.parent, ids = []; (function walk(x) { ids.push(x); for (const k of kb.rems[x]?.kids || []) walk(k); })(id);
+      change(() => M.remove(kb, id), { draw: "none" });
       // the page and the pages inside it are gone: so are their links, collection places, schedules and pins
       for (const x of ids) { const href = `${location.pathname}#/notes/${x}`; forgotten.set(x, { href, gone: gForget(`note:${x}`, { href }) }); } location.hash = parent ? `#/notes/${parent}` : "#/notes"; }],
   ]);

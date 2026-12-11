@@ -1,0 +1,28 @@
+{
+ "id": "bio-gene-machine-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Producing DNA fragments for gene technology",
+ "title": "Making a gene in a gene machine",
+ "caption": "From a protein's amino acid sequence, scientists design the base sequence. A gene machine builds short oligonucleotides, which are joined into the complete gene.",
+ "alt": "A row of purple amino acid beads, an arrow to a grey machine with a screen and three tubes, then short blue strands joined into a long double strand.",
+ "description": [
+  "Protein sequence.",
+  "Gene machine.",
+  "Oligonucleotides."
+ ],
+ "template": "geneMachineAL",
+ "labels": [
+  "protein sequence",
+  "gene machine",
+  "oligonucleotides"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three steps"
+  }
+ ]
+}

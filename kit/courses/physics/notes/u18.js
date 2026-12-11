@@ -2,6 +2,11 @@
 export default `
 ## Electromagnetic wave propagation
 S: Electromagnetic waves are self-sustaining oscillations of electric and magnetic fields that travel through space at the speed of light. They need no medium and carry energy, momentum and information across the universe.
+LV: Year 1 · Foundation
+O: Explain how changing E and B fields sustain each other as a transverse wave
+O: Explain why electromagnetic waves travel more slowly in matter
+O: Describe how intensity and field amplitude fall with distance from a point source
+PRE: Maxwell's equations
 H: How they propagate
 - A changing E field creates a changing B field (Ampère–Maxwell), which creates E (Faraday), and so on.
 - E and B are perpendicular to each other and to the direction of travel: transverse waves.
@@ -17,6 +22,12 @@ X: Light from the Sun takes how long to reach Earth (1.5 × 10^{11} m)?
 > t = 1.5 × 10^{11}/3 × 10^{8} = 500 s ≈ 8.3 min
 D: phys-u18-spreading
 !: EM waves don't need a medium; the 19th-century "luminiferous ether" was abandoned after Michelson–Morley and special relativity.
+T: Electromagnetic waves | Self-sustaining oscillations of electric and magnetic fields that travel through space at the speed of light.
+T: Transverse waves | Waves in which E and B are perpendicular to each other and to the direction of travel.
+T: Luminiferous ether | A supposed medium for light, abandoned after Michelson–Morley and special relativity.
+SUM: Electromagnetic waves need no medium and are produced by accelerating charges.
+SUM: In matter they travel at v = c/n because the field drives bound charges, which re-radiate.
+SUM: From a point source, intensity falls as 1/r^{2} and field amplitude as 1/r.
 Q: What produces electromagnetic waves? | Accelerating charges.
 Q: Why does light travel slower in glass? | The field drives bound electrons to re-radiate, and the superposed wave advances more slowly.
 M1#physics-u18-01-q1: EM waves are: | Transverse | Longitudinal | Both | Neither | E and B perpendicular to travel.
@@ -24,6 +35,11 @@ M2#physics-u18-01-q2: The amplitude of E from a point source falls as: | 1/r | 1
 
 ## Speed of light
 S: The speed of light in vacuum, c = 299 792 458 m s^{-1}, is a universal constant: the same for all observers and the maximum speed for any signal. Since 1983 it's exact by definition, fixing the metre.
+LV: Year 1 · Foundation
+O: State the value and significance of the speed of light
+O: Outline the history of measurements of the speed of light
+O: Calculate light travel times and delays
+PRE: Electromagnetic wave propagation
 H: History of measurement
 - Rømer (1676): delays in eclipses of Jupiter's moon Io.
 - Fizeau (1849): toothed wheel; Foucault: rotating mirror.
@@ -39,6 +55,11 @@ P: In media with strong dispersion, light pulses can be slowed to metres per sec
 X: A signal to the Moon (3.84 × 10^{8} m) and back. Delay?
 > 2 × 3.84 × 10^{8}/3 × 10^{8} = 2.56 s
 !: "Light-year" is a distance, not a time.
+T: Speed of light | c = 299 792 458 m s^{-1}, exact by definition since 1983, the same for all observers.
+T: Light-year | A distance, about 9.46 × 10^{15} m, not a time.
+SUM: c is the maximum speed for any signal and is invariant in all inertial frames.
+SUM: c = 1/√(μ_{0}ε_{0}) follows from Maxwell's equations.
+SUM: Gravitational waves travel at c too.
 Q: Why is the speed of light exact? | Since 1983 the metre has been defined from it.
 Q: How did Rømer estimate the speed of light? | From delays in the eclipses of Io when Jupiter was farther from Earth.
 M1#physics-u18-02-q1: c in m s^{-1} is: | 299 792 458 | 300 000 000 exactly | 3 × 10^{6} | 186 000 | Defined value.
@@ -46,6 +67,11 @@ M2#physics-u18-02-q2: Light has been slowed to walking speed in: | A Bose–Eins
 
 ## Electric and magnetic field relationships
 S: In an electromagnetic wave, the electric and magnetic fields are locked together: perpendicular to each other and the direction of travel, in phase, and with sizes in the fixed ratio E/B = c.
+LV: Year 1 · Application
+O: State the relationships between E and B in a plane wave
+O: Calculate the magnetic field of a wave from its electric field using E = cB
+O: Explain why the wave relationships only hold in the far field
+PRE: Electromagnetic wave propagation
 H: Relationships (plane wave in vacuum)
 E: E = cB
 E: E × B points along the direction of propagation
@@ -57,6 +83,11 @@ P: Close to an antenna (the near field) the fields aren't in phase and E/B isn't
 X: Sunlight at Earth has E_{rms} ≈ 720 V m^{-1}. B_{rms}?
 > B = E/c = 2.4 × 10^{-6} T, about 1/20 of Earth's magnetic field
 !: B in a wave is numerically small in tesla, but its energy density equals E's: don't conclude that the magnetic part is negligible.
+T: Plane wave | A wave in which E and B are perpendicular, in phase and in the ratio E/B = c in vacuum.
+T: Near field | The region close to an antenna where fields aren't in phase and E/B isn't c.
+SUM: E × B points along the direction of propagation.
+SUM: Electric and magnetic energy densities are equal in a plane wave.
+SUM: B is numerically small in tesla but its energy density equals E's.
 Q: How are E and B related in an EM wave in vacuum? | Perpendicular, in phase, with E = cB.
 Q: Which direction does an EM wave travel? | Along E × B.
 M1#physics-u18-03-q1: An EM wave has E_{0} = 300 V m^{-1}. B_{0} = ? | 1 μT | 300 T | 1 mT | 9 × 10^{10} T | E/c.
@@ -64,6 +95,12 @@ M2#physics-u18-03-q2: In a plane EM wave, the electric and magnetic energy densi
 
 ## Electromagnetic wave equation
 S: Combining Maxwell's equations in empty space gives a wave equation for E and B, with wave speed 1/√(μ_{0}ε_{0}) = c. Its plane-wave solutions describe all electromagnetic radiation.
+LV: Year 1 · Application
+O: Derive the electromagnetic wave equation from Maxwell's equations
+O: Describe plane-wave solutions and their transversality
+O: Calculate the plasma frequency below which waves don't propagate
+PRE: Maxwell's equations
+PRE: Wave equations
 H: Derivation
 - Take the curl of Faraday's law: ∇ × (∇ × E) = −∂(∇ × B)/∂t.
 - Use ∇ × (∇ × E) = ∇(∇·E) − ∇^{2}E with ∇·E = 0 and the Ampère–Maxwell law.
@@ -80,6 +117,11 @@ X: Ionosphere electron density 10^{12} m^{-3}. Plasma frequency?
 > Shortwave below this reflects; FM (100 MHz) passes through
 D: phys-u18-plasma-dispersion
 !: The wave equation in vacuum is non-dispersive: all frequencies travel at c.
+T: Wave equation | ∇^{2}E = μ_{0}ε_{0}∂^{2}E/∂t^{2}, with wave speed c = 1/√(μ_{0}ε_{0}).
+T: Plasma frequency | ω_{p}, below which waves can't propagate in a plasma since ω^{2} = ω_{p}^{2} + c^{2}k^{2}.
+SUM: The wave speed from electrical constants measured on the bench matched the measured speed of light.
+SUM: In conductors the wave equation gives damped waves and a skin depth.
+SUM: The wave equation in vacuum is non-dispersive: all frequencies travel at c.
 Q: What wave speed comes from Maxwell's equations? | c = 1/√(μ_{0}ε_{0}).
 Q: Why do AM/shortwave signals reflect off the ionosphere while FM doesn't? | Frequencies below the plasma frequency reflect; FM frequencies are above it.
 M1#physics-u18-04-q1: In vacuum, ω and k are related by: | ω = ck | ω = ck^{2} | ω = c/k | ω = constant | Non-dispersive.
@@ -87,6 +129,11 @@ M2#physics-u18-04-q2: EM waves in a conductor: | Decay within a skin depth | Tra
 
 ## Electromagnetic spectrum
 S: Electromagnetic waves range from radio waves kilometres long to gamma rays smaller than nuclei. They're all the same phenomenon; frequency (and photon energy) decides how they're produced, how they interact with matter, and what they're used for.
+LV: Year 1 · Foundation
+O: State the wavelength ranges of the bands of the electromagnetic spectrum
+O: Calculate photon energy using E = hf = hc/λ
+O: Explain atmospheric windows and their effect on telescopes
+PRE: Electromagnetic wave propagation
 H: The bands
 - **Radio**: λ > 1 m (f < 300 MHz).
 - **Microwaves**: 1 mm–1 m.
@@ -104,6 +151,12 @@ X: Photon energy of green light (λ = 520 nm)?
 > E = 1240/520 = 2.4 eV
 D: phys-u18-spectrum
 !: All EM waves travel at c in vacuum; only frequency and wavelength differ.
+T: Electromagnetic spectrum | The range of EM waves from radio waves kilometres long to gamma rays smaller than nuclei.
+T: Photon energy | E = hf = hc/λ, with hc ≈ 1240 eV nm.
+T: Atmospheric windows | Bands the atmosphere transmits: visible light, some infrared and radio waves.
+SUM: All EM waves are the same phenomenon; frequency decides how they're produced and interact.
+SUM: Visible photons carry 1.8–3.1 eV, while X-rays and gamma rays ionise.
+SUM: All EM waves travel at c in vacuum.
 Q: List the EM spectrum from longest to shortest wavelength. | Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.
 Q: Why must X-ray telescopes be in space? | The atmosphere absorbs X-rays.
 M1#physics-u18-05-q1: Photon energy of 124 nm UV: | 10 eV | 1 eV | 100 eV | 0.1 eV | 1240/124.
@@ -111,6 +164,11 @@ M2#physics-u18-05-q2: Which band has the highest frequency? | Gamma rays | Radio
 
 ## Radio waves
 S: Radio waves have the longest wavelengths in the EM spectrum. Produced by oscillating currents in antennas, they carry broadcasting, mobile phones, Wi-Fi, navigation and much of astronomy.
+LV: Year 1 · Foundation
+O: Describe radio bands and how their propagation differs
+O: Compare AM, FM and digital modulation
+O: Calculate the wavelength and half-wave antenna length for a radio signal
+PRE: Electromagnetic spectrum
 H: Bands and uses
 - LF/MF (30 kHz–3 MHz): AM radio, navigation; ground waves follow Earth's curvature.
 - HF (3–30 MHz): shortwave; reflects off the ionosphere for worldwide range.
@@ -126,6 +184,12 @@ X: Wavelength of a 100 MHz FM signal? Suitable antenna length (half-wave)?
 > λ = 3 × 10^{8}/10^{8} = 3 m
 > Half-wave dipole: 1.5 m
 !: Radio waves aren't sound; they're EM waves that carry sound information after demodulation.
+T: Modulation | Varying a carrier's amplitude (AM), frequency (FM) or phase and amplitude (QAM) to carry a signal.
+T: Ionosphere | The upper-atmosphere layer that reflects HF waves for worldwide range.
+T: 21 cm hydrogen line | A radio emission line used to map galaxies.
+SUM: Radio waves have the longest wavelengths and are produced by oscillating currents in antennas.
+SUM: Bandwidth needed grows with data rate.
+SUM: Radio waves aren't sound; they carry sound information after demodulation.
 Q: Why does HF radio travel round the world? | It reflects off the ionosphere.
 Q: What does the 21 cm line reveal? | The distribution of neutral hydrogen in galaxies.
 M1#physics-u18-06-q1: Wi-Fi at 2.4 GHz has wavelength: | 12.5 cm | 1.25 m | 1.25 cm | 125 m | c/f.
@@ -133,6 +197,11 @@ M2#physics-u18-06-q2: FM has better noise immunity than AM because: | Noise most
 
 ## Microwaves
 S: Microwaves span wavelengths from about 1 mm to 1 m. They heat food, carry mobile and satellite communications, power radar, and reveal the cosmic microwave background left over from the Big Bang.
+LV: Year 1 · Foundation
+O: Describe uses of microwaves in cooking, communications, radar and astronomy
+O: Calculate radar range from echo time
+O: Explain why microwaves are non-ionising
+PRE: Electromagnetic spectrum
 H: Uses
 - **Cooking**: 2.45 GHz drives rotation of water molecules; heating penetrates a few cm.
 - **Communications**: mobile networks (to ~40 GHz for 5G mmWave), satellite links, Wi-Fi.
@@ -147,6 +216,12 @@ P: Microwaves are non-ionising: photon energy ~10^{-5} eV, far below what breaks
 X: A radar echo returns after 200 μs. Range?
 > d = ct/2 = 3 × 10^{8} × 2 × 10^{-4}/2 = 30 km
 !: Microwave ovens heat water molecules mainly by dielectric loss, not at a special "resonance" of water; 2.45 GHz is chosen for penetration and regulation.
+T: Microwaves | EM waves from about 1 mm to 1 m.
+T: Radar | Timing echoes for distance, and Doppler for speed.
+T: Magnetron | A microwave source used in ovens and early radar.
+SUM: Microwave photon energy is ~10^{-5} eV, far below what breaks chemical bonds.
+SUM: The cosmic microwave background at 2.725 K peaks at ~1 mm.
+SUM: Microwave ovens heat water mainly by dielectric loss, not a special resonance.
 Q: How do microwave ovens heat food? | The oscillating field rotates polar water molecules; dielectric friction produces heat.
 Q: Why are microwaves non-ionising? | Their photon energies are far too small to break bonds or ionise atoms.
 M1#physics-u18-07-q1: The CMB is observed mainly as: | Microwaves | X-rays | Visible light | Gamma rays | 2.7 K.
@@ -154,6 +229,12 @@ M2#physics-u18-07-q2: Radar measures distance from: | Echo time delay | Brightne
 
 ## Infrared radiation
 S: Infrared radiation lies between visible light and microwaves. Every warm object emits it, making it the radiation of heat, night vision and thermal imaging, as well as remote controls and fibre-optic communications.
+LV: Year 1 · Foundation
+O: Describe the near, mid, thermal and far infrared regions
+O: Describe uses of infrared in thermal imaging, spectroscopy and astronomy
+O: Estimate the peak emission wavelength of a person
+PRE: Electromagnetic spectrum
+PRE: Wien's displacement law
 H: Regions
 - Near-IR (0.7–1.4 μm): fibre optics (1.3, 1.55 μm), remote controls, night-vision with illumination.
 - Mid-IR (3–8 μm): molecular vibrations (spectroscopy), heat-seeking sensors.
@@ -170,6 +251,11 @@ X: Peak emission of a person at 310 K?
 > λ = 2.9 × 10^{-3}/310 = 9.4 μm (thermal infrared)
 D: phys-u18-person-thermal
 !: Glass is transparent to visible but opaque to thermal infrared; thermal cameras use germanium or chalcogenide lenses.
+T: Infrared radiation | Radiation between visible light and microwaves, emitted by every warm object.
+T: Thermal IR | 8–15 μm, the emission from objects at room temperature.
+SUM: IR spectroscopy identifies molecules from their absorption bands.
+SUM: Herschel discovered infrared in 1800: the first invisible light.
+SUM: Glass is opaque to thermal infrared, so thermal cameras use germanium lenses.
 Q: Who discovered infrared radiation and how? | William Herschel, by finding a thermometer heated beyond the red end of the spectrum.
 Q: Why does JWST observe in infrared? | It sees through dust and detects light from distant galaxies redshifted from visible to infrared.
 M1#physics-u18-08-q1: Fibre-optic communication commonly uses: | 1.55 μm | 10 μm | 500 nm | 1 mm | Low loss window.
@@ -177,6 +263,11 @@ M2#physics-u18-08-q2: Thermal cameras detect mostly: | 8–14 μm | 400–700 nm
 
 ## Visible light
 S: Visible light is the narrow band of EM wavelengths, about 400–700 nm, that human eyes detect. It's where the Sun's output peaks and where the atmosphere and water are transparent, which is probably why eyes evolved to use it.
+LV: Year 1 · Foundation
+O: State the wavelength range of visible light and the colours
+O: Explain colour vision and additive and subtractive mixing
+O: Use Rayleigh scattering to explain why the sky is blue and sunsets red
+PRE: Electromagnetic spectrum
 H: Colour
 - Violet ~400 nm, blue ~470, green ~530, yellow ~580, orange ~600, red ~700 nm.
 - White light is a mixture of wavelengths.
@@ -191,6 +282,12 @@ X: How much more strongly is 450 nm light scattered than 700 nm?
 > (700/450)^{4} = 5.9 times
 D: phys-u18-rayleigh
 !: An object's colour depends on the light illuminating it; a red apple under blue light looks dark.
+T: Visible light | The band of about 400–700 nm that human eyes detect.
+T: Rayleigh scattering | Scattering by air molecules with intensity ∝ 1/λ^{4}.
+T: Cone | One of three types (S, M, L) of colour receptor in the eye.
+SUM: Visible light is where the Sun's output peaks and where air and water are transparent.
+SUM: At sunset light loses its blue through more air, leaving reds and oranges.
+SUM: An object's colour depends on the light illuminating it.
 Q: Why is the sky blue? | Air molecules scatter shorter (blue) wavelengths much more strongly (Rayleigh, ∝ 1/λ^{4}).
 Q: How do screens make colours? | Additive mixing of red, green and blue light.
 M1#physics-u18-09-q1: The visible range is about: | 400–700 nm | 100–400 nm | 700–1000 nm | 1–10 μm | Human eye sensitivity.
@@ -198,6 +295,11 @@ M2#physics-u18-09-q2: Clouds look white because: | Large droplets scatter all wa
 
 ## Ultraviolet radiation
 S: Ultraviolet radiation has wavelengths shorter than violet light, 10–400 nm. Its photons carry enough energy to break chemical bonds, so it causes sunburn and skin cancer but also sterilises water and makes vitamin D.
+LV: Year 1 · Foundation
+O: Distinguish UVA, UVB, UVC and extreme UV
+O: Describe uses of UV in sterilisation, fluorescence and lithography
+O: Explain the role of the ozone layer
+PRE: Electromagnetic spectrum
 H: Bands
 - **UVA** (315–400 nm): penetrates deep into skin; ageing; reaches the ground.
 - **UVB** (280–315 nm): sunburn, vitamin D synthesis, DNA damage; mostly absorbed by ozone.
@@ -214,6 +316,11 @@ X: Photon energy at 254 nm?
 > E = 1240/254 = 4.9 eV, enough to break many organic bonds
 D: phys-u18-uv-bands
 !: Clouds don't block much UV; you can burn on cloudy days.
+T: Ultraviolet | Radiation of 10–400 nm whose photons can break chemical bonds.
+T: Ozone | Stratospheric gas that absorbs most UVB and all UVC.
+SUM: UV causes sunburn and skin cancer but also sterilises water and equipment.
+SUM: The 1987 Montreal Protocol banned CFCs and the ozone layer is slowly recovering.
+SUM: Clouds don't block much UV.
 Q: Why is UVC used for sterilisation? | Its photons damage microbial DNA.
 Q: What does the ozone layer absorb? | Most UVB and all UVC.
 M1#physics-u18-10-q1: Which UV band causes most sunburn? | UVB | UVA | UVC | EUV | 280–315 nm.
@@ -221,6 +328,11 @@ M2#physics-u18-10-q2: EUV lithography uses: | 13.5 nm light | 254 nm | 400 nm | 
 
 ## X-rays
 S: X-rays are high-energy photons (about 100 eV to 100 keV) produced by decelerating electrons and by inner-shell electron transitions. They pass through soft tissue but are absorbed by bone and metal, revolutionising medicine since 1895.
+LV: Year 1 · Application
+O: Describe X-ray production by bremsstrahlung and characteristic lines
+O: Calculate the minimum wavelength from an X-ray tube
+O: Explain why bone shows up in radiography
+PRE: Electromagnetic spectrum
 H: Production
 - X-ray tube: electrons accelerated through tens of kV hit a tungsten target.
 - **Bremsstrahlung**: continuous spectrum up to eV_{max} (Duane–Hunt limit λ_{min} = hc/eV).
@@ -239,6 +351,12 @@ X: Minimum wavelength from a 50 kV X-ray tube?
 > λ_{min} = 1240 eV nm/50 000 eV = 0.025 nm
 D: phys-u18-xray-continuum
 !: The continuous X-ray spectrum's cut-off depends only on the tube voltage, not the target material.
+T: Bremsstrahlung | The continuous X-ray spectrum from decelerating electrons, up to eV_{max}.
+T: Characteristic lines | X-ray lines from inner-shell transitions such as Kα and Kβ, specific to the target.
+T: Duane–Hunt limit | λ_{min} = hc/eV, the cut-off wavelength set by tube voltage.
+SUM: X-rays pass through soft tissue but are absorbed by bone and metal.
+SUM: Photoelectric absorption scales roughly as Z^{3}/E^{3}.
+SUM: The cut-off depends only on the tube voltage, not the target material.
 Q: How are X-rays produced in a tube? | Fast electrons decelerate in a metal target (bremsstrahlung) and knock out inner electrons (characteristic lines).
 Q: Why does bone show up on X-rays? | Calcium's higher atomic number absorbs X-rays far more (photoelectric effect ∝ Z^{3}).
 M1#physics-u18-11-q1: Who discovered X-rays? | Röntgen (1895) | Curie | Becquerel | Thomson | Nobel 1901.
@@ -246,6 +364,11 @@ M2#physics-u18-11-q2: X-ray crystallography reveals: | Atomic arrangements in cr
 
 ## Gamma rays
 S: Gamma rays are the most energetic photons, emitted by atomic nuclei, particle annihilations and the most violent events in the universe. They're highly penetrating and ionising.
+LV: Year 1 · Application
+O: Identify sources of gamma rays
+O: Describe the interactions of gamma rays with matter
+O: Calculate the fraction of a gamma beam transmitted through lead
+PRE: X-rays
 H: Sources
 - Nuclear de-excitation after alpha or beta decay (e.g. Co-60: 1.17, 1.33 MeV).
 - Electron–positron annihilation: two 511 keV photons.
@@ -262,6 +385,12 @@ X: A gamma beam passes through lead with μ = 0.77 cm^{-1}. Fraction transmitted
 > e^{−2.31} = 0.10: 10% gets through
 D: phys-u18-gamma-lead
 !: Gamma rays and X-rays overlap in energy; the name reflects the source (nuclear vs electronic), not a sharp energy boundary.
+T: Gamma rays | The most energetic photons, from nuclei, annihilations and violent cosmic events.
+T: Pair production | Gamma-ray interaction above 1.022 MeV creating an electron–positron pair.
+T: Half-value thickness | The thickness that halves the intensity, ~9 mm of lead at 1 MeV.
+SUM: Gamma rays are highly penetrating and ionising.
+SUM: Electron–positron annihilation gives two 511 keV photons, detected in PET scans.
+SUM: The name reflects the source, nuclear versus electronic, not a sharp energy boundary.
 Q: Where do gamma rays come from? | Nuclear transitions, particle annihilation and high-energy astrophysical processes.
 Q: How do PET scanners work? | Positrons from a tracer annihilate with electrons; detectors catch the back-to-back 511 keV gamma pairs.
 M1#physics-u18-12-q1: Pair production requires photon energy above: | 1.022 MeV | 511 keV | 10 keV | 100 MeV | 2m_{e}c^{2}.
@@ -269,6 +398,12 @@ M2#physics-u18-12-q2: The best shielding for gamma rays is: | Dense, high-Z mate
 
 ## Polarisation
 S: The polarisation of an electromagnetic wave is the direction in which its electric field oscillates. Light can be unpolarised, linearly, circularly or elliptically polarised, and controlling polarisation is central to optics and communications.
+LV: Year 1 · Application
+O: Distinguish linear, circular and elliptical polarisation
+O: Use Malus's law to find transmitted intensity
+O: Calculate the Brewster angle
+PRE: Transverse and longitudinal waves
+PRE: Electric and magnetic field relationships
 H: States
 - Linear: E oscillates along one line.
 - Circular: E rotates at constant length; left or right handed.
@@ -289,6 +424,12 @@ X: Three polarisers at 0°, 45° and 90°. Fraction of unpolarised light transmi
 > Without the middle polariser, none would pass
 D: phys-u18-three-polarisers
 !: Polarisation applies to transverse waves only; it was key evidence that light is transverse.
+T: Polarisation | The direction in which a wave's electric field oscillates.
+T: Malus's law | I = I_{0} cos^{2}θ for light through a polariser.
+T: Quarter-wave plate | A wave plate that turns linear into circular polarisation.
+SUM: Light can be unpolarised, linearly, circularly or elliptically polarised.
+SUM: Polarisation is used in LCD screens, 3D cinema and polarised sunglasses.
+SUM: Polarisation applies to transverse waves only and was key evidence that light is transverse.
 Q: What does a quarter-wave plate do? | Introduces a 90° phase shift between two polarisation components, turning linear into circular polarisation (at 45°).
 Q: What is Faraday rotation? | Rotation of the plane of polarisation by a magnetic field along the propagation direction.
 M1#physics-u18-13-q1: Crossed polarisers with a third at 45° between them transmit: | 1/8 of unpolarised intensity | Nothing | Half | All | Malus twice.
@@ -296,6 +437,12 @@ M2#physics-u18-13-q2: 3D cinema glasses usually use: | Circular polarisation | C
 
 ## Reflection and transmission
 S: When an EM wave meets a boundary, part reflects and part transmits. The amounts depend on the refractive indices, the angle and the polarisation, as given by the Fresnel equations.
+LV: Year 1 · Application
+O: Calculate reflection at normal incidence
+O: Describe Brewster's angle and total internal reflection
+O: Explain anti-reflection coatings and dielectric mirrors
+PRE: Polarisation
+PRE: Electromagnetic boundary conditions
 H: Normal incidence
 E: R = ((n_{1} − n_{2})/(n_{1} + n_{2}))^{2}; T = 1 − R
 - Air–glass: 4%; air–water: 2%; air–diamond: 17% (sparkle); air–silicon: ~31%.
@@ -313,6 +460,12 @@ X: Reflection loss from a camera lens with 10 uncoated air–glass surfaces?
 D: phys-u18-reflectance-n
 D: phys-u18-lens-transmission
 !: Total internal reflection isn't perfectly "total" when another medium comes within a wavelength: light can tunnel across.
+T: Fresnel equations | Equations giving the reflected and transmitted amounts from refractive indices, angle and polarisation.
+T: Evanescent wave | A wave penetrating ~λ beyond a surface during total internal reflection.
+T: Anti-reflection coatings | Quarter-wave layers of index √(n_{1}n_{2}).
+SUM: At normal incidence R = ((n_{1} − n_{2})/(n_{1} + n_{2}))^{2}, about 4% for air–glass.
+SUM: Metals reflect strongly because free electrons respond to the field.
+SUM: Total internal reflection isn't perfectly total when another medium comes within a wavelength.
 Q: What fraction of light reflects from glass at normal incidence? | About 4%.
 Q: What is an evanescent wave? | An exponentially decaying field beyond a totally internally reflecting surface.
 M1#physics-u18-14-q1: At Brewster's angle, reflected light is: | Completely s-polarised | Unpolarised | Completely p-polarised | Absent entirely | p reflection vanishes.
@@ -320,6 +473,11 @@ M2#physics-u18-14-q2: Dielectric mirrors work by: | Constructive interference of
 
 ## Refraction
 S: Refraction bends light as it crosses into a medium of different refractive index, because its speed changes. It makes lenses, prisms, fibres and rainbows work, and creates mirages and the twinkling of stars.
+LV: Year 1 · Application
+O: Use the law of refraction n_{1} sin θ_{1} = n_{2} sin θ_{2} at an interface
+O: Explain refraction as a change of speed and relate n to the material's response
+O: Describe atmospheric refraction effects such as mirages and twinkling
+PRE: Reflection and transmission
 H: Laws
 E: n_{1} sin θ_{1} = n_{2} sin θ_{2}
 E: n = c/v
@@ -336,6 +494,11 @@ X: A ray in water hits the surface at 45°. Does it escape?
 > 45° < 48.8°: it escapes, bending to sin^{-1}(1.33 sin 45°) = 70°
 D: phys-u18-water-surface
 !: Light doesn't bend because it "chooses" a shorter path; Fermat's principle describes the result, but the cause is the change of speed at the interface.
+T: Refraction | The bending of light crossing into a medium of different refractive index, because its speed changes.
+T: Refractive index | n = c/v, equal to √(ε_{r}μ_{r}) at that frequency.
+SUM: Light bends towards the normal entering higher n.
+SUM: Refraction makes lenses, prisms, fibres and rainbows work.
+SUM: The cause of bending is the change of speed at the interface.
 Q: What is refractive index? | The ratio of the speed of light in vacuum to its speed in the medium.
 Q: Why do stars twinkle? | Turbulent air with varying refractive index deflects their light randomly.
 M1#physics-u18-15-q1: Light entering glass from air bends: | Toward the normal | Away from the normal | Not at all | Backwards | Slower medium.
@@ -343,6 +506,11 @@ M2#physics-u18-15-q2: Mirages on hot roads occur because hot air near the surfac
 
 ## Dispersion
 S: Dispersion is the variation of a medium's refractive index with frequency. It separates colours in prisms, makes rainbows, causes chromatic aberration, and spreads optical pulses in fibres.
+LV: Year 1 · Application
+O: Distinguish normal and anomalous dispersion
+O: Describe chromatic aberration and group velocity dispersion
+O: Explain the link between absorption and dispersion
+PRE: Refraction
 H: Normal and anomalous
 - Normal dispersion: n increases with frequency (blue bends more); typical of transparent materials away from absorption.
 - Anomalous dispersion: near absorption resonances, n falls with frequency.
@@ -356,6 +524,12 @@ P: Causality links absorption and dispersion: the Kramers–Kronig relations giv
 X: Crown glass has n = 1.514 (blue) and 1.509 (red). Angular separation for a 60° prism near minimum deviation?
 > Roughly Δδ ≈ Δn × (deviation per unit n) ≈ 0.005 × 1.3 rad ≈ 0.4°
 !: Dispersion is about speed depending on frequency, not about light being "split" by the prism; each colour was already there.
+T: Dispersion | The variation of a medium's refractive index with frequency.
+T: Chromatic aberration | Lenses focusing colours at different points, corrected by achromatic doublets.
+T: Kramers–Kronig relations | Relations giving n(ω) at all frequencies from the absorption spectrum.
+SUM: In normal dispersion n increases with frequency, so blue bends more.
+SUM: Wherever a material absorbs, it must disperse.
+SUM: Each colour was already in the light; the prism doesn't create it.
 Q: What is anomalous dispersion? | A region near absorption where refractive index decreases with increasing frequency.
 Q: How is chromatic aberration corrected? | With achromatic doublets combining glasses of different dispersion.
 M1#physics-u18-16-q1: In normal dispersion, which colour has the higher refractive index? | Blue | Red | Both equal | Neither | n rises with frequency.
@@ -363,6 +537,11 @@ M2#physics-u18-16-q2: Kramers–Kronig relations connect: | Absorption and refra
 
 ## Absorption
 S: Matter absorbs electromagnetic waves when their frequency matches a way for the material to take up energy: electronic transitions, molecular vibrations and rotations, or free charges. Absorption decides what's transparent, what's coloured and what heats up.
+LV: Year 1 · Application
+O: Use the Beer–Lambert law
+O: Describe absorption mechanisms in each band of the spectrum
+O: Explain why water is transparent in the visible
+PRE: Electromagnetic spectrum
 H: Beer–Lambert law
 E: I = I_{0}e^{−αx} = I_{0}10^{−εcl}
 - α: absorption coefficient; absorbance A = εcl (molar absorptivity × concentration × path length).
@@ -379,6 +558,12 @@ X: A solution absorbs 50% of light in 1 cm. What fraction passes through 3 cm?
 > (0.5)^{3} = 12.5%
 D: phys-u18-beer-lambert
 !: Absorption and scattering both remove light from a beam; only absorption converts it to heat or chemical energy.
+T: Beer–Lambert law | I = I_{0}e^{−αx}, with absorbance A = εcl.
+T: Absorption coefficient | α, the rate of exponential decay of intensity with distance.
+T: Pulse oximeters | Devices comparing red and IR absorption of blood.
+SUM: Matter absorbs when frequency matches a way for it to take up energy.
+SUM: Water has a narrow transparency window in the visible, where sunlight peaks.
+SUM: Only absorption, not scattering, converts light to heat or chemical energy.
 Q: State the Beer–Lambert law. | Intensity decays exponentially with path length: I = I_{0}e^{−αx}.
 Q: How does a pulse oximeter work? | It compares red and infrared absorption of blood, which differ for oxygenated and deoxygenated haemoglobin.
 M1#physics-u18-17-q1: Greenhouse gases absorb mainly via: | Molecular vibrations in the infrared | Electronic transitions in visible | Nuclear transitions | Free electrons | IR vibrational bands.
@@ -386,6 +571,12 @@ M2#physics-u18-17-q2: Deep water looks blue partly because water: | Absorbs red 
 
 ## Electromagnetic wave intensity
 S: The intensity of an electromagnetic wave is the average power it carries per unit area. It depends on the square of the field amplitude and sets everything from the brightness of stars to the dose from a laser.
+LV: Year 1 · Application
+O: Calculate intensity from field amplitude
+O: Use the inverse square law for an isotropic point source
+O: Calculate photon flux from a laser
+PRE: Electric and magnetic field relationships
+PRE: Wave energy and intensity
 H: Formulas
 E: I = ½cε_{0}E_{0}^{2} = cε_{0}E_{rms}^{2} = E_{rms}B_{rms}/μ_{0}
 E: I = P/(4πr^{2}) :: isotropic point source
@@ -401,6 +592,11 @@ X: Number of photons per second from a 5 mW red laser (650 nm)?
 > E_{photon} = 1240/650 = 1.9 eV = 3.06 × 10^{-19} J
 > N = 5 × 10^{-3}/3.06 × 10^{-19} = 1.6 × 10^{16} s^{-1}
 !: A small laser can be more dangerous to the eye than the Sun because its power is concentrated into a tiny area.
+T: Intensity | The average power a wave carries per unit area, I = ½cε_{0}E_{0}^{2}.
+T: Photon flux | Φ = I/(hf), photons per second per m^{2}.
+SUM: Intensity depends on the square of the field amplitude.
+SUM: Sunlight above the atmosphere delivers 1361 W m^{-2}.
+SUM: A small laser can be more dangerous to the eye than the Sun because its power is concentrated.
 Q: How does EM intensity depend on field amplitude? | I ∝ E_{0}^{2}.
 Q: How is photon flux found from intensity? | Divide intensity by photon energy hf.
 M1#physics-u18-18-q1: Doubling E_{0} multiplies intensity by: | 4 | 2 | √2 | 8 | ∝ E^{2}.
@@ -408,6 +604,11 @@ M2#physics-u18-18-q2: Intensity from an isotropic 100 W source at 10 m: | 0.08 W
 
 ## Poynting vector
 S: The Poynting vector S = E × B/μ_{0} describes the direction and rate of electromagnetic energy flow. It shows where energy goes in waves, antennas and even simple circuits.
+LV: Year 1 · Evaluation
+O: Define the Poynting vector and relate its average to intensity
+O: Explain energy flow from a battery to a resistor through the fields
+O: Discuss non-zero Poynting vectors in static fields
+PRE: Electromagnetic momentum and energy
 H: Definition
 E: S = (1/μ_{0})E × B (W m^{-2})
 E: ⟨S⟩ = I :: time average for a wave
@@ -423,6 +624,11 @@ X: S at the surface of a resistor (R, length L, radius a) carrying I.
 > E = IR/L along the wire; B = μ_{0}I/(2πa) around it
 > S = EB/μ_{0} = I^{2}R/(2πaL) inward; × surface area 2πaL = I^{2}R ✓
 !: The Poynting vector can be non-zero in static fields; only its divergence matters for energy conservation.
+T: Poynting vector | S = (1/μ_{0})E × B, the direction and rate of electromagnetic energy flow.
+T: Poynting's theorem | ∂u/∂t + ∇·S = −J·E, energy conservation for fields.
+SUM: In a DC circuit, energy travels through the fields around the wires, not inside them.
+SUM: Integrating S over a sphere gives an antenna's radiated power.
+SUM: Only the divergence of S matters for energy conservation.
 Q: What does the Poynting vector describe? | The rate and direction of electromagnetic energy flow per unit area.
 Q: Where does energy flow in a circuit according to Poynting? | Through the space around the wires, into the resistors.
 M1#physics-u18-19-q1: S is proportional to: | E × B | E·B | E + B | E/B | Cross product.
@@ -430,6 +636,11 @@ M2#physics-u18-19-q2: Integrating S over a closed surface gives: | The net power
 
 ## Radiation pressure
 S: Electromagnetic waves carry momentum, so they exert pressure on surfaces that absorb or reflect them. Tiny on Earth, radiation pressure shapes comet tails, holds up massive stars, propels solar sails and traps atoms.
+LV: Year 1 · Application
+O: Calculate radiation pressure on absorbing and reflecting surfaces
+O: Describe the Eddington limit and comet dust tails in astronomy
+O: Describe technologies using radiation pressure
+PRE: Electromagnetic wave intensity
 H: Formulas
 E: p = I/c :: perfect absorber
 E: p = 2I/c :: perfect reflector
@@ -447,6 +658,12 @@ H: Technology
 X: Force of sunlight on a 100 m × 100 m perfectly reflecting sail at Earth's distance?
 > F = 2IA/c = 2 × 1361 × 10^{4}/3 × 10^{8} = 0.09 N
 !: Radiation pressure is tiny but constant and fuel-free; over months it builds up large velocity changes.
+T: Radiation pressure | Pressure from EM momentum: I/c for a perfect absorber, 2I/c for a perfect reflector.
+T: Eddington limit | The maximum luminosity where radiation pressure on electrons balances gravity.
+T: Solar sails | Fuel-free craft propelled by sunlight, such as IKAROS and LightSail 2.
+SUM: Sunlight at Earth exerts 4.5 μPa absorbed and 9 μPa reflected.
+SUM: Optical tweezers trap cells and laser cooling slows atoms to microkelvin.
+SUM: Radiation pressure is tiny but constant and fuel-free.
 Q: What pressure does light exert on a perfect reflector? | 2I/c.
 Q: What is the Eddington limit? | The luminosity at which radiation pressure balances gravity on ionised gas.
 M1#physics-u18-20-q1: Light reflected from a mirror transfers momentum: | Twice that of absorption | Equal to absorption | None | Half | Reversal doubles Δp.
@@ -454,6 +671,11 @@ M2#physics-u18-20-q2: Optical tweezers were developed by: | Arthur Ashkin | Eins
 
 ## Waveguides
 S: A waveguide is a structure that confines and guides electromagnetic waves: hollow metal pipes for microwaves, optical fibres for light. Only certain field patterns (modes) can travel, each above its own cut-off frequency.
+LV: Year 1 · Application
+O: Calculate the cut-off frequency of a rectangular waveguide
+O: Compare single-mode and multimode optical fibres
+O: Calculate the numerical aperture of a fibre
+PRE: Reflection and transmission
 H: Metal waveguides
 E: f_{c} = c/(2a) :: TE_{10} cut-off for a rectangular guide of width a
 E: v_{g} = c√(1 − (f_{c}/f)^{2}); v_{p} = c/√(1 − (f_{c}/f)^{2})
@@ -471,6 +693,12 @@ X: Cut-off of a waveguide with a = 2.29 cm (WR-90)?
 > f_{c} = 3 × 10^{8}/(2 × 0.0229) = 6.6 GHz; used for X-band (8–12 GHz)
 D: phys-u18-wr90-velocities
 !: Waveguides don't carry DC or frequencies below cut-off at all, unlike two-conductor lines.
+T: Waveguide | A structure that confines and guides EM waves, such as a metal pipe or optical fibre.
+T: Cut-off | The frequency below which a mode decays instead of travelling, f_{c} = c/(2a) for TE_{10}.
+T: Numerical aperture | NA = √(n_{core}^{2} − n_{clad}^{2}) = sin θ_{max}.
+SUM: Only certain modes can travel in a waveguide.
+SUM: Optical fibres guide light by total internal reflection between core and cladding.
+SUM: Waveguides don't carry DC or frequencies below cut-off.
 Q: What is a waveguide's cut-off frequency? | The lowest frequency a mode can propagate at; below it the wave is evanescent.
 Q: Why use single-mode fibres for long distances? | They avoid modal dispersion, which spreads pulses.
 M1#physics-u18-21-q1: Light is confined in an optical fibre by: | Total internal reflection | Metal walls | Absorption | Diffraction | Higher-index core.
@@ -478,6 +706,11 @@ M2#physics-u18-21-q2: In a waveguide, the group velocity is: | Less than c | Gre
 
 ## Antennas and radiation patterns
 S: An antenna converts electrical signals into electromagnetic waves and back. Its size, shape and arrangement determine which frequencies it handles and in which directions it radiates most strongly.
+LV: Year 1 · Application
+O: Describe common antennas such as the half-wave dipole, Yagi–Uda and parabolic dish
+O: Calculate the beamwidth of a dish
+O: Explain how phased arrays steer beams
+PRE: Electromagnetic wave propagation
 H: Basic antennas
 - **Half-wave dipole**: length λ/2; radiation resistance ~73 Ω; doughnut pattern, no radiation along its axis.
 - **Quarter-wave monopole** over a ground plane (car aerials, phones).
@@ -495,6 +728,12 @@ X: A 3 m dish receives 12 GHz satellite TV. Beamwidth?
 > λ = 2.5 cm
 > θ ≈ 70 × 0.025/3 = 0.58°: it must point accurately
 !: A bigger dish gives a narrower beam and higher gain, but needs more precise pointing.
+T: Half-wave dipole | An antenna of length λ/2 with a doughnut pattern and radiation resistance ~73 Ω.
+T: Gain | Concentration of radiation relative to isotropic, in dBi.
+T: Reciprocity | Transmitting and receiving patterns are the same.
+SUM: An antenna converts electrical signals into EM waves and back.
+SUM: Phased arrays steer beams electronically without moving parts.
+SUM: A bigger dish gives a narrower beam and higher gain but needs more precise pointing.
 Q: Why is a half-wave dipole a common antenna? | It resonates efficiently at its design frequency with a convenient impedance (~73 Ω).
 Q: How do phased arrays steer beams? | By adjusting the relative phases of signals fed to many antenna elements.
 M1#physics-u18-22-q1: A dipole antenna doesn't radiate: | Along its own axis | Perpendicular to it | In any direction | Only upward | Doughnut pattern.
@@ -502,6 +741,11 @@ M2#physics-u18-22-q2: Antenna reciprocity means: | Transmit and receive patterns
 
 ## Near-field and far-field behaviour
 S: Close to an antenna or source, electromagnetic fields store energy and fall off rapidly; far away, they form radiating waves that fall as 1/r. The boundary depends on wavelength and antenna size, and it matters for measurement, wireless charging and safety.
+LV: Year 1 · Application
+O: Distinguish the reactive near field, radiating near field and far field
+O: Calculate the far-field distance for an antenna
+O: Describe uses of the near field such as NFC and near-field microscopy
+PRE: Antennas and radiation patterns
 H: Regions
 - **Reactive near field**: r < λ/2π; fields store energy and oscillate back and forth; E and B not in phase or in the ratio c.
 - **Radiating near field (Fresnel)**: transition; pattern depends on distance.
@@ -516,6 +760,11 @@ X: Far-field distance for a 1 m antenna at 10 GHz?
 > r > 2D^{2}/λ = 2/0.03 ≈ 67 m
 D: phys-u18-field-regions
 !: Near-field exposure limits and measurements can't use far-field formulas like I = E^{2}/(377 Ω).
+T: Reactive near field | r < λ/2π, where fields store energy and E and B aren't in phase or in the ratio c.
+T: Far field | r > 2D^{2}/λ, where fields are plane-wave-like and intensity ∝ 1/r^{2}.
+SUM: Near a source fields store energy and fall off rapidly; far away they radiate and fall as 1/r.
+SUM: Inductive charging, NFC and RFID work in the near field.
+SUM: Near-field measurements can't use far-field formulas.
 Q: What characterises the far field? | Radiating fields with E/B = c, intensity ∝ 1/r^{2}, and a fixed angular pattern.
 Q: Why does NFC work only at short range? | It uses near-field magnetic coupling that falls off steeply with distance.
 M1#physics-u18-23-q1: The far-field boundary is roughly: | 2D^{2}/λ | λ/2π | D | λ | Fraunhofer distance.
@@ -523,6 +772,12 @@ M2#physics-u18-23-q2: Near-field optical microscopy beats the diffraction limit 
 
 ## Electromagnetic interference
 S: Electromagnetic interference (EMI) is unwanted electromagnetic energy disrupting electronic devices. Electromagnetic compatibility (EMC) design ensures devices neither emit too much nor are too easily disturbed.
+LV: Year 1 · Application
+O: Identify sources and coupling paths of EMI
+O: Describe methods of reducing EMI
+O: Explain why fast digital edges cause interference
+PRE: Electrostatic shielding
+PRE: Self-induction and mutual induction
 H: Sources
 - Switching power supplies, motors, digital clocks (harmonics), radio transmitters, lightning, electrostatic discharge.
 - Coupling paths: conducted (along power and signal cables), radiated, capacitive and inductive crosstalk.
@@ -539,6 +794,12 @@ X: Why does a cheap phone charger cause hum on an AM radio?
 > Its switching at tens of kHz produces harmonics into the MHz range
 > Poor filtering lets them radiate and conduct onto mains wiring
 !: Every fast edge in a digital circuit is a broadband emitter; slowing edges where possible reduces EMI.
+T: Electromagnetic interference | Unwanted electromagnetic energy disrupting electronic devices.
+T: Electromagnetic compatibility | Design ensuring devices neither emit too much nor are too easily disturbed.
+T: Ferrite beads | Filtering components that reduce conducted EMI.
+SUM: EMI couples by conduction, radiation, and capacitive and inductive crosstalk.
+SUM: Products must pass EMC tests for emissions and immunity.
+SUM: Every fast edge in a digital circuit is a broadband emitter.
 Q: Name two ways EMI couples into a circuit. | Conduction along cables and radiation through the air (also capacitive and inductive crosstalk).
 Q: What does a ferrite bead do? | Suppresses high-frequency noise currents on a cable.
 M1#physics-u18-24-q1: Differential signalling reduces EMI because: | Interference affects both wires equally and cancels | It uses higher voltages | It's slower | It uses optical fibre | Common-mode rejection.
@@ -546,6 +807,12 @@ M2#physics-u18-24-q2: Electrostatic discharge is a form of: | Electromagnetic in
 
 ## Electromagnetic shielding
 S: Shielding blocks electromagnetic fields from entering or leaving a region. How well it works depends on the frequency, the material's conductivity and permeability, and how carefully holes and seams are controlled.
+LV: Year 1 · Application
+O: Explain reflection and absorption as shielding mechanisms
+O: Calculate the skin depth of a shield
+O: Explain why apertures and seams leak
+PRE: Electrostatic shielding
+PRE: Electromagnetic boundary conditions
 H: Mechanisms
 - **Reflection**: impedance mismatch between free space (377 Ω) and the conductor reflects most incident power.
 - **Absorption**: fields decay in the conductor over the skin depth δ = √(2/(ωμσ)).
@@ -565,6 +832,11 @@ X: Skin depth in aluminium (σ = 3.5 × 10^{7} S m^{-1}) at 100 MHz?
 > Household foil (~16 μm) attenuates strongly at these frequencies
 D: phys-u18-skin-depth-aluminium
 !: A shield with a long slit can be almost useless at frequencies where the slit is half a wavelength long.
+T: Shielding effectiveness | SE(dB) = R + A + B, from reflection, absorption and multiple reflections.
+T: Skin depth | δ = √(2/(ωμσ)), the depth over which fields decay in a conductor.
+SUM: Thin conductive layers suffice for high-frequency electric fields.
+SUM: Low-frequency magnetic fields need mu-metal or thick conductors.
+SUM: A shield with a slit half a wavelength long can be almost useless.
 Q: Why is low-frequency magnetic shielding difficult? | Skin depths are large and reflection is weak; it needs high-permeability materials to divert flux.
 Q: What limits a shield's effectiveness in practice? | Holes, seams and cable penetrations.
 M1#physics-u18-25-q1: A shield's absorption improves with: | Greater thickness relative to skin depth | Lower conductivity | Larger holes | Lower frequency | e^{−t/δ}.
@@ -572,6 +844,12 @@ M2#physics-u18-25-q2: Mu-metal is used to shield: | Low-frequency magnetic field
 
 ## Microwave engineering
 S: Microwave engineering designs circuits and systems at frequencies (~300 MHz–300 GHz) where wavelengths are comparable to component sizes. Wires become transmission lines, and every structure behaves like a circuit element.
+LV: Year 1 · Application
+O: Calculate the reflection coefficient and VSWR for a mismatched load
+O: Describe transmission lines and microwave components
+O: Explain why ordinary circuit rules break down at microwave frequencies
+PRE: Waveguides
+PRE: Impedance and reactance
 H: Transmission lines
 E: Z_{0} = √(L′/C′) :: characteristic impedance (50 Ω standard; 75 Ω for TV)
 E: Γ = (Z_{L} − Z_{0})/(Z_{L} + Z_{0}) :: reflection coefficient
@@ -589,6 +867,12 @@ X: A 75 Ω antenna is connected to a 50 Ω line. Reflection coefficient and powe
 > Power reflected = Γ^{2} = 4%
 D: phys-u18-reflection-coefficient
 !: At microwave frequencies, a few millimetres of wire is a significant fraction of a wavelength; ordinary circuit rules break down.
+T: Characteristic impedance | Z_{0} = √(L′/C′), 50 Ω standard and 75 Ω for TV.
+T: Reflection coefficient | Γ = (Z_{L} − Z_{0})/(Z_{L} + Z_{0}).
+T: S-parameters | Descriptions of how devices reflect and transmit signals, measured with vector network analysers.
+SUM: At microwave frequencies wires become transmission lines.
+SUM: Mismatched loads reflect power, which matching networks fix.
+SUM: A few millimetres of wire is a significant fraction of a wavelength.
 Q: What is characteristic impedance? | The ratio of voltage to current for a wave travelling along a transmission line.
 Q: What does a VSWR of 1 mean? | Perfect matching: no reflected wave.
 M1#physics-u18-26-q1: The standard impedance for RF test equipment is: | 50 Ω | 75 Ω | 377 Ω | 1 kΩ | Convention.
@@ -596,6 +880,12 @@ M2#physics-u18-26-q2: A circulator: | Routes signals between ports in one direct
 
 ## Radio-frequency physics
 S: Radio-frequency (RF) physics covers electromagnetic phenomena from kHz to GHz: how RF fields interact with matter, plasmas and biological tissue, and how they're generated, transmitted and detected.
+LV: Year 1 · Application
+O: Describe how RF fields interact with conductors, dielectrics, plasmas and tissue
+O: Describe RF propagation effects such as sky waves and rain fade
+O: Calculate thermal noise power in a bandwidth
+PRE: Radio waves
+PRE: Microwave engineering
 H: RF interactions
 - **Conductors**: skin effect; resistance rises as √f; surface currents.
 - **Dielectrics**: heating via dielectric loss (RF welding, microwave drying); loss tangent tan δ.
@@ -612,6 +902,12 @@ P: Receivers are judged by noise figure. Cryogenically cooled amplifiers and mas
 X: Thermal noise in a 1 MHz bandwidth at 290 K?
 > P = 1.38 × 10^{-23} × 290 × 10^{6} = 4 × 10^{-15} W (−114 dBm)
 !: RF exposure limits are set by heating; RF photons can't ionise, so concern is with absorbed power, not bond breaking.
+T: Skin effect | Current confined near the surface, so resistance rises as √f.
+T: Specific absorption rate | SAR, the absorbed RF power per mass, limited to 2 W kg^{-1} for phones at the head.
+T: Noise figure | The measure by which receivers are judged.
+SUM: Thermal noise power is k_{B}TB.
+SUM: MRI uses RF at the Larmor frequency, 64 MHz at 1.5 T for protons.
+SUM: RF photons can't ionise, so exposure limits are set by heating.
 Q: What is SAR? | Specific absorption rate: RF power absorbed per kg of tissue.
 Q: What is the thermal noise power per hertz at room temperature? | k_{B}T ≈ 4 × 10^{-21} W Hz^{-1} (−174 dBm Hz^{-1}).
 M1#physics-u18-27-q1: MRI at 1.5 T uses RF around: | 64 MHz | 2.4 GHz | 50 Hz | 1 THz | 42.6 MHz T^{-1}.

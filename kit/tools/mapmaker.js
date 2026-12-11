@@ -9,6 +9,9 @@ import { split } from "../maps/build.js";
 import { link, unlink, retitle } from "../data/links.js";
 import { resource, rid } from "../core/resource.js";
 import { loadIndex as lessonIndex } from "./search.js";
+import { takeContext, fromBanner } from "../ui/create.js";
+import { flowSignal } from "../ui/workflow.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const hash = (s) => { let h = 2166136261; for (const ch of String(s)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return (h >>> 0).toString(36); };
 const idOf = { lesson: (slug, l) => `L${hash(`${slug}/${l}`)}`, section: (slug, l, s) => `S${hash(`${slug}/${l}/${s}`)}`, fact: (key) => `F${hash(key)}` };
@@ -21,10 +24,13 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
   if (!m) {
     const newId = uid("m");
     if (!(await useTool("map", newId, ctx, view))) return;
-    m = saveMap({ id: newId, title: "My mind map", data: { nodeData: { id: "root", topic: "My mind map", children: [] } } });
+    // opened from a lesson's Create: named for it, its ideas already on the map (below), and where it came from kept
+    const from = takeContext("map"), title = from?.lessonTitle || "My mind map";
+    m = saveMap({ id: newId, title, data: { nodeData: { id: "root", topic: title, children: [] } }, ...(from ? { from } : {}) });
+    if (from) flowSignal({ k: "map", coursePath: from.coursePath, lesson: from.lesson });
     history.replaceState(null, "", `#/tools/map/${m.id}`);
   }
-  view.innerHTML = `<div class="tl tl-wide">${backLink()}
+  view.innerHTML = `<div class="tl tl-wide">${backLink()}${fromBanner(m.from)}
     <div class="tl-mhead"><input class="tl-title" value="${esc(m.title)}" aria-label="Map title"><div class="tl-bar">
       <button type="button" class="btn btn-ghost lg btn-sm" data-act="fit"><span>Fit</span></button>
       <button type="button" class="btn btn-ghost lg btn-sm" data-act="add"><span>+ Idea</span></button>
@@ -100,7 +106,7 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
     else if (act === "svg") download(new Blob([toSvg(shot())], { type: "image/svg+xml" }), "svg");
     else if (act === "png") { b.disabled = true; try { download(await toPng(shot()), "png"); } finally { b.disabled = false; } }
     else if (act === "md") download(new Blob([markdownOf(mind.getData().nodeData)], { type: "text/markdown" }), "md");
-    else if (act === "delete" && confirm(`Delete "${m.title}"? This can't be undone.`)) { deleteMap(m.id); location.hash = "#/tools"; }
+    else if (act === "delete" && (await confirmDestructive({ title: `Delete "${m.title}"?`, body: "The mind map goes for good.", confirm: "Delete the map" }))) { deleteMap(m.id); location.hash = "#/tools"; }
   });
 }
 

@@ -35,6 +35,8 @@ const sorted = (list) => [...list].sort((a, b) => Number(!!b.pinned) - Number(!!
 
 // each change returns the saved note, or null when this device refused to store it (full or blocked storage)
 function add(text, tag) { const now = Date.now(), n = { id: uid(), text, tag, pinned: false, created: now, updated: now }; return saveJots([n, ...loadJots()]) ? n : null; }
+/** Save one note from another screen (the Brain Dump's "save as a note"); null when this device refused to store it. */
+export const saveJot = (text, tag = "note") => add(String(text || "").slice(0, 20000), tag);
 function update(id, patch) { const list = loadJots(), i = list.findIndex((n) => n.id === id); if (i < 0) return null; list[i] = { ...list[i], ...patch, updated: Date.now() }; return saveJots(list) ? list[i] : null; }
 function remove(id) { const list = loadJots(), n = list.find((x) => x.id === id); return n && saveJots(list.filter((x) => x.id !== id)) ? n : null; }
 function restore(n) { return saveJots([n, ...loadJots().filter((x) => x.id !== n.id)]); }

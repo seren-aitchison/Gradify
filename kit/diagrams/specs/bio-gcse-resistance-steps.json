@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-resistance-steps",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antibiotic-resistant bacteria",
+ "title": "How a resistant strain develops",
+ "caption": "1: one bacterium mutates and becomes resistant. 2: the antibiotic kills the rest. 3: the resistant one survives and multiplies. 4: the resistant strain spreads between people.",
+ "alt": "Four numbered panels with oval dishes of bacteria. One red bacterium among many green; green ones crossed out beside an antibiotic bottle; a dish full of red bacteria; two people with red bacteria passing between them.",
+ "description": [
+  "Mutation.",
+  "Antibiotic kills the rest.",
+  "Resistant strain multiplies.",
+  "It spreads."
+ ],
+ "template": "resistanceSteps",
+ "labels": [
+  "mutation",
+  "antibiotic",
+  "resistant strain",
+  "spread"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneMutant",
+   "text": "only one is resistant at first"
+  }
+ ]
+}

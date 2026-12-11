@@ -2,17 +2,21 @@
 // (kit/course/course.js), the same engine and lesson renderer that runs every Gradify course. Created by
 // scripts/new-course.mjs from the PsychGradify pattern (content standard 2).
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "MusicGradify", slug: "music", name: "Music", app: "../app.html", page: "/musicgradify/course/", unitWord: "School", trackWord: "Stage",
   // who must sign a school off before it counts as published (docs/CURRICULUM_QA.md)
   expert: "a university music lecturer or ABRSM examiner",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("music"), groups: QUALIFICATIONS.music, meta: REQS },
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#c9a25e", spectrum: "linear-gradient(90deg, #c9a25e, #22d3ee)" },
   notice: "<b>Study material, not an exam board or a teacher.</b> MusicGradify teaches music theory, history and musicianship for study. The lessons were drafted with AI assistance and haven't yet been reviewed by a music lecturer or examiner, so they may contain errors; check important points against your course materials, the current ABRSM syllabus or your exam board's specification. It isn't an ABRSM, Trinity or exam board product, doesn't award grades or qualifications, and can't replace lessons with a qualified instrumental, vocal or theory teacher.",

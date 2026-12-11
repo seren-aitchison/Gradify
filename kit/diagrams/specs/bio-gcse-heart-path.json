@@ -1,0 +1,62 @@
+{
+ "id": "bio-gcse-heart-path",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The heart and lungs",
+ "title": "Inside the heart",
+ "caption": "Blood from the body enters the right atrium through the vena cava and the right ventricle pumps it into the pulmonary artery, to the lungs. It returns in the pulmonary vein to the left atrium, and the left ventricle, whose wall is the thickest, pumps it out through the aorta. Valves stop it flowing backwards.",
+ "alt": "A section through the heart, drawn from the front so its right side is on the left. Blue: the vena cava entering the right atrium, the right ventricle below it and the pulmonary artery leaving upwards. Red: the pulmonary vein entering the left atrium, the left ventricle below with a much thicker muscle wall, and the aorta arching away. Valves sit between each atrium and ventricle; arrows show the flow.",
+ "description": [
+  "Vena cava → right atrium → right ventricle → pulmonary artery → lungs.",
+  "Pulmonary vein → left atrium → left ventricle → aorta → body.",
+  "Valves between the atria and ventricles stop backflow.",
+  "The left ventricle's wall is thicker than the right's."
+ ],
+ "template": "heart",
+ "labels": [
+  "vena cava",
+  "right atrium",
+  "valve",
+  "right ventricle",
+  "pulmonary artery",
+  "aorta",
+  "pulmonary vein",
+  "left atrium",
+  "left ventricle"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "leftWallThicker",
+   "text": "the left ventricle's wall is thicker than the right's"
+  },
+  {
+   "type": "fact",
+   "id": "rightToLungs",
+   "text": "the pulmonary artery leaves the right ventricle"
+  },
+  {
+   "type": "fact",
+   "id": "leftToBody",
+   "text": "the aorta leaves the left ventricle"
+  },
+  {
+   "type": "fact",
+   "id": "bodyIntoRight",
+   "text": "the vena cava brings blood into the right atrium"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The heart and the cardiac cycle"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 5: dissecting a heart"
+  }
+ ]
+}

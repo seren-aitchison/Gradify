@@ -35,7 +35,7 @@ function showDetail(f) {
 const STOPS = [
   { t: "Find your site", d: "Pick the Gradify site for your stage, job or subject." },
   { t: "Learn every day", d: "Courses, the flashcard feed, Notes Studio and Gradify AI." },
-  { t: "Build streaks", d: "XP, levels, challenges and your growing Gradify Tree." },
+  { t: "Build momentum", d: "XP, personal bests, challenges and your growing Gradify Tree. Nothing resets." },
   { t: "Prove it", d: "Finish courses and earn credentials anyone can verify." },
   { t: "InternshipGradify", d: "Turn what you've learned into real work experience." },
   { t: "Your career", d: "LifeOS keeps tracking your progress, for life." },

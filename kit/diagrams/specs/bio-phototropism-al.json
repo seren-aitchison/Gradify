@@ -1,0 +1,28 @@
+{
+ "id": "bio-phototropism-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant growth factors, IAA and tropisms",
+ "title": "IAA and a shoot bending towards light",
+ "caption": "Light from one side makes IAA move from the shoot tip to the shaded side. More IAA there causes more cell elongation on the shaded side, so the shoot bends towards the light.",
+ "alt": "A shoot lit from the right. Small dots of IAA collect on the left, shaded side below the tip, where the cells are drawn longer; the shoot curves towards the light.",
+ "description": [
+  "Shoot tip.",
+  "IAA.",
+  "Cell elongation."
+ ],
+ "template": "phototropismAL",
+ "labels": [
+  "shoot tip",
+  "IAA",
+  "cell elongation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "shaded",
+   "text": "IAA collects on the shaded side"
+  }
+ ]
+}

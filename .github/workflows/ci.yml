@@ -6,13 +6,15 @@
 # For this to be the only way the site is published, GitHub Pages must use "GitHub Actions" as its source
 # (Settings → Pages → Build and deployment → Source). Until then the old branch deploy also runs.
 # Only the allowlisted website files are published (scripts/build-site.mjs, tested in tests/deploy.test.mjs).
-# Nothing here needs a secret.
+# Nothing here needs a secret. The scheduled library refresh (library.yml) calls this whole workflow on main.
 name: Test and deploy
 
 on:
   push:
   pull_request:
   workflow_dispatch:
+  # the scheduled library refresh (.github/workflows/library.yml) runs this same pipeline: every test, then deploy
+  workflow_call:
 
 permissions:
   contents: read
@@ -208,6 +210,11 @@ jobs:
       # functions, tests and package files stay in the repository. The build re-runs its checks and fails if any fails.
       - name: Assemble the site from the allowlist
         run: node scripts/build-site.mjs "$RUNNER_TEMP/site"
+
+      # the student library's approved packs (docs/LIBRARY.md): read with the public key, which row-level security
+      # limits to approved content; if Supabase can't be reached the repository's library index is published as it is
+      - name: Library pages from approved packs
+        run: node scripts/build-library.mjs "$RUNNER_TEMP/site" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
 
       # which commit this build is, so the step after the deploy can check the live site really serves it
       - name: Stamp the build

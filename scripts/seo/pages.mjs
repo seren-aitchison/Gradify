@@ -1,5 +1,13 @@
+import { actionCard } from "../../kit/core/action-card.js";
 // Comparison pages, the study glossary, printable templates, and the About and Ambassadors pages.
 import { faq, related, optIn, esc, ORG } from "./shell.mjs";
+import { founderNode } from "./entity.mjs";
+import { titleCase, firstFit } from "./serp.mjs";
+/** "What Is the Feynman Technique? Definition and How to Use It": title case, "the" before a named method, ≤ 60 */
+export function glossaryTitle(term) {
+  const T = titleCase(term.replace(/ \(.*\)/, "")), is = /[a-z][^s]s$/.test(T) ? "Are" : "Is", the = /(technique|method|system|effect|curve|principle|rule|matrix|model|loop)$/i.test(T) ? "the " : "";
+  return firstFit([`What ${is} ${the}${T}? Definition and How to Use It`, `What ${is} ${the}${T}? Definition`, `${T}: Definition and How to Use It`, T]);
+}
 import { ALTS } from "./guides2.mjs";
 
 const U = "2026-11-23";
@@ -10,7 +18,7 @@ export const FOUNDER = { bio: "", linkedin: "" };
 export const COMPARE = [
   {
     slug: "gradify-vs-quizlet", name: "Gradify vs Quizlet",
-    title: "Gradify vs Quizlet (2026): Which Is Better for Revising From Your Notes? · Gradify",
+    title: "Gradify vs Quizlet (2026): Which Is Better for Your Notes?",
     description: "An honest Gradify vs Quizlet comparison: making flashcards from your own notes, checking them, spaced repetition, shared sets and price, and who each one suits.",
     answer: "Use Quizlet if you want ready-made sets other students have shared, or a class set your teacher made. Use Gradify if you want flashcards made from your own lecture notes, checked line by line against them, and scheduled with spaced repetition up to your exam.",
     rows: [["Flashcards from your own PDF or notes", "Yes, in about a minute, each linked to its source line", "Yes, with its AI tools; some need Quizlet Plus"], ["Cards checked against your notes", "Yes: mismatches marked to check", "No source check"], ["Library of other people's sets", "No: free courses in 30+ subjects instead", "Yes, very large: its biggest strength"], ["Spaced repetition", "FSRS, paced to your exam date", "Learn mode; full features on Plus"], ["Mind maps from notes", "Yes, editable", "No"], ["Classes and sharing", "Share links; class tools are planned", "Mature class features and Quizlet Live"], ["Price", "Free; Gradify Pro £10 a month for planning and no limits", "Free tier; Quizlet Plus is a paid subscription"]],
@@ -18,7 +26,7 @@ export const COMPARE = [
   },
   {
     slug: "gradify-vs-anki", name: "Gradify vs Anki",
-    title: "Gradify vs Anki (2026): Easier Flashcards From Your Lecture Notes? · Gradify",
+    title: "Gradify vs Anki (2026): Which Flashcard App Is Better?",
     description: "Gradify vs Anki, honestly compared: making cards, scheduling (both use FSRS), shared decks, add-ons, ease of use and price. When to use each, and how to use both.",
     answer: "Anki is the better choice if you want total control, offline use, add-ons and the huge shared decks used in medicine and languages. Gradify is easier if you want cards made from your own lecture notes in a minute, checked against them, with a schedule paced to your exam.",
     rows: [["Making cards", "Automatic from a PDF or notes, each linked to its source line", "Typed by you (or imported); powerful note types"], ["Scheduler", "FSRS-5, paced to your exam date", "FSRS (optional since 23.10) or SM-2; fully configurable"], ["Shared decks", "Free courses in 30+ subjects", "Thousands of community decks (e.g. AnKing for medicine)"], ["Add-ons and customisation", "Few: built to work out of the box", "Hundreds of add-ons; card templates in HTML"], ["Learning curve", "Minutes", "Steeper: settings, note types, sync"], ["Offline", "Opens offline once installed as an app", "Fully offline"], ["Price", "Free; Gradify Pro £10 a month", "Free on desktop, web and Android; AnkiMobile on iPhone is a one-off purchase"]],
@@ -78,14 +86,14 @@ export function glossaryPages() {
   const name = Object.fromEntries(TERMS.map(([s, n]) => [s, n]));
   const set = { "@type": "DefinedTermSet", "@id": "https://getgradify.com/glossary/#set", name: "Gradify study glossary" };
   const pages = TERMS.map(([slug, term, def, more, inGradify, rel]) => ({
-    path: `glossary/${slug}/index.html`, title: `What Is ${term.replace(/ \(.*\)/, "")}? Definition and How to Use It · Gradify`, description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
+    path: `glossary/${slug}/index.html`, title: glossaryTitle(term), description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
     schema: [{ "@type": "DefinedTerm", name: term, description: def, url: `https://getgradify.com/glossary/${slug}/`, inDefinedTermSet: set }],
-    body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p><h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
+    body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p>${actionCard({ kicker: "Try it now", title: "Put it into practice with your own notes", why: "Paste or upload your notes: Gradify makes flashcards and practice questions from them and schedules your reviews. Free.", art: false, cls: "compact", actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: 'data-cta="glossary-notes"' }, { label: "Try sample notes", icon: "sparkles", href: "/app.html#/new/sample", soft: true, attrs: 'data-cta="glossary-sample"' }] })}<h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
     ${related("Related terms", rel.map((r) => [`glossary/${r}/`, name[r], ""]).concat([["guides/active-recall/", "The complete guide to active recall", ""]]))}`,
   }));
-  pages.push({ path: "glossary/index.html", title: "Study Glossary: Learning Science Terms in Plain English · Gradify", description: "Active recall, spaced repetition, the forgetting curve, the Leitner system, interleaving, FSRS and more: learning science terms explained in plain English.", crumbs: [["Glossary", "glossary/"]], ogType: "website",
+  pages.push({ path: "glossary/index.html", title: "Study Methods A to Z: Active Recall, Spaced Repetition", description: "Study methods and learning-science terms explained in plain English: active recall, spaced repetition, interleaving, the Feynman technique, Pomodoro and more.", crumbs: [["Study methods", "glossary/"]], ogType: "website",
     schema: [{ ...set, hasDefinedTerm: TERMS.map(([s, n, d]) => ({ "@type": "DefinedTerm", name: n, description: d, url: `https://getgradify.com/glossary/${s}/` })) }],
-    body: `<h1>Study glossary</h1><p class="lead">The learning-science terms behind good revision, in plain English.</p><dl>${[...TERMS].sort((a, b) => a[1].localeCompare(b[1])).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>` });
+    body: `<h1>Study methods A to Z</h1><p class="lead">The study methods and learning-science terms behind good revision, in plain English, each with how to use it.</p><dl>${[...TERMS].sort((a, b) => a[1].localeCompare(b[1])).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>` });
   return pages;
 }
 
@@ -100,7 +108,7 @@ export const TEMPLATES = [
 ];
 export function templatePages() {
   const pages = TEMPLATES.map(([slug, name, desc, table]) => ({
-    path: `templates/${slug}/index.html`, title: `${name} (Free Printable PDF) · Gradify`, description: desc, updated: U, crumbs: [["Templates", "templates/"], [name, `templates/${slug}/`]],
+    path: `templates/${slug}/index.html`, title: ((N) => firstFit([/template$/i.test(N) ? `${N}: Free Printable PDF` : `${N}: Free Printable PDF Template`, `${N} (Free Printable PDF)`, N]))(titleCase(name).replace(/(\d)-day\b/i, "$1-Day")), description: desc, updated: U, crumbs: [["Templates", "templates/"], [name, `templates/${slug}/`]],
     schema: [{ "@type": "CreativeWork", name, description: desc, isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by/4.0/", creator: { "@id": "https://getgradify.com/#org" } }],
     body: `<h1>${name}</h1><p class="answer">${desc} Free to print or save as a PDF, and free to share with credit.</p>
     <p class="no-print"><button type="button" class="btn btn-primary lg" data-print><span>Print or save as PDF</span></button></p>
@@ -116,11 +124,12 @@ export function templatePages() {
 export function aboutPages() {
   return [{
     path: "about.html", title: "About Gradify: Who Builds It and How Lessons Are Checked", description: "About Gradify: who builds it, why, and how every lesson and flashcard is checked. Turn your notes into flashcards checked against what you wrote.", crumbs: [["About", "about.html"]], ogType: "website", updated: U,
-    schema: [{ "@type": "AboutPage", name: "About Gradify", about: { "@id": "https://getgradify.com/#org" } }, { ...ORG, founder: { "@type": "Person", name: "Seren Aitchison", ...(FOUNDER.linkedin ? { sameAs: [FOUNDER.linkedin] } : {}) } }],
+    schema: [{ "@type": "AboutPage", name: "About Gradify", about: { "@id": "https://getgradify.com/#org" } }, ORG, founderNode(FOUNDER)],
     body: `<h1>About Gradify</h1><p class="answer">Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules your revision with spaced repetition. It also has free courses in more than 30 subjects, from GCSE to postgraduate study.</p>
     <h2>Why we built it</h2><p>Students spend hours making study material and then revise it the least effective way: re-reading. AI tools can make cards in seconds, but they invent things that aren't in your course. Gradify does the making for you and shows you the evidence for every card, so you can trust what you revise and spend your time on recall.</p>
     <h2>Who builds Gradify</h2><p>Gradify was started by <b>Seren Aitchison</b> and is built by a small team in the UK. The same team makes BioFrontier, Eirova, Erya and Vizeon.</p>${FOUNDER.bio ? `<p>${esc(FOUNDER.bio)}</p>` : ""}${FOUNDER.linkedin ? `<p><a href="${esc(FOUNDER.linkedin)}" rel="me noopener">Seren on LinkedIn</a></p>` : ""}
-    <h2>How lessons and cards are checked</h2><ul><li>Every flashcard made from your notes links to the line it came from; cards that don't fully match are marked <em>to check</em>.</li><li>Every course lesson is audited on nine dimensions of teaching quality on every change: see <a href="/quality.html">Quality and coverage</a>.</li><li>We only claim to cover a qualification after checking it against the official specification, outcome by outcome.</li></ul>
+    <h2>Checked, not generated</h2><p>That's the line we hold ourselves to. Plenty of tools can generate study material; the hard part is knowing it's right. So nothing in Gradify asks for your trust on its own say-so: a card shows the line of your notes it came from, a lesson shows the specification point it teaches, and a reference page shows the document it was taken from. When we can't show the evidence, we say so.</p>
+    <h2>How lessons and cards are checked</h2><ul><li>Every flashcard made from your notes links to the line it came from; cards that don't fully match are marked <em>to check</em>.</li><li>Every course lesson is audited on nine dimensions of teaching quality on every change: see <a href="/quality.html">Quality and coverage</a>.</li><li>A course is <a href="/verified/">Verified</a> only when a qualified expert has signed off every unit. That page shows where every course is, counted from our files.</li><li>We only claim to cover a qualification after checking it against the official specification, outcome by outcome.</li><li><b>Exam and reference pages.</b> Exam dates, paper formats, formula sheets and UCAS points come from the exam boards, JCQ, Ofqual, GOV.UK, UCAS and College Board. Science data such as atomic weights comes from IUPAC's CIAAW and PubChem. Each page links to the documents it uses and shows when it was last updated. Where a board's own document is the only reliable source, we link to it rather than copy it. If you find an error, email <a href="mailto:hello@getgradify.com">hello@getgradify.com</a> and we'll correct it.</li></ul>
     <h2>Contact</h2><p><a href="mailto:hello@getgradify.com">hello@getgradify.com</a>. Every message is read.</p>`,
   }, {
     path: "ambassadors.html", title: "Gradify Campus Ambassadors: Free Pro, Real Startup Experience", description: "Become a Gradify Campus Ambassador: share a free study tool with your course and societies, get free Gradify Pro, an official title for your CV and LinkedIn, and a reference.", crumbs: [["Campus ambassadors", "ambassadors.html"]], ogType: "website", updated: U,

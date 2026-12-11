@@ -1,14 +1,15 @@
 // Supabase Edge Function: billing-checkout
-// POST { plan: "plus" | "pro", interval: "month", promo?: "GRADIFY48" }  (signed in)  → { url }  a Stripe Checkout page for that plan
+// POST { plan: "plus" | "pro", interval: "month" | "year", promo?: "<a Stripe promotion code>" }  (signed in)  → { url, trialDays }  a Stripe Checkout page for that plan
 // With a promo, checkout opens with that promotion code applied; if Stripe won't apply it for this learner (not a
 // first-time customer, expired, used up), checkout opens with Stripe's "Add promotion code" field instead.
 // Learners already on a paid plan get the billing portal instead (to switch plan), so nobody can subscribe twice.
 // Secrets: STRIPE_SECRET_KEY, STRIPE_PRICE_PLUS_MONTH, STRIPE_PRICE_PRO_MONTH, GRADIFY_PLUS_ON_SALE, GRADIFY_PRO_ON_SALE
-// (optional: STRIPE_AUTOMATIC_TAX=on).
+// (optional: STRIPE_AUTOMATIC_TAX=on; STRIPE_PRICE_PLUS_YEAR for yearly billing; GRADIFY_TRIAL_DAYS, 1 to 31, for a free trial
+// on a learner's first subscription: the card is taken at checkout and nothing is charged until the trial ends).
 // Each plan is off sale until its switch is on; before that only GRADIFY_BILLING_TESTERS (comma-separated emails) may buy.
 // The learner is identified from their own Supabase token; their Stripe customer id is stored with the service role.
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
-import { stripe, priceFor, safeBack, returnUrl, mayBuy, findPromo, discountFields, renewalNote } from "../_shared/billing.js";
+import { stripe, priceFor, safeBack, returnUrl, mayBuy, findPromo, discountFields, renewalNote, trialDaysFor } from "../_shared/billing.js";
 
 const SITE = (Deno.env.get("GRADIFY_SITE_URL") ?? "https://getgradify.com").replace(/\/+$/, "");
 const ALLOWED = (Deno.env.get("GRADIFY_ALLOWED_ORIGINS") ?? "https://getgradify.com,http://localhost:8080").split(",");
@@ -45,9 +46,10 @@ Deno.serve(async (req) => {
       return json(req, { url: portal.url, alreadySubscribed: current });
     }
     if (!mayBuy(user.email, env, plan)) return json(req, { error: plan === "pro" ? "Gradify Ultra opens when Gradify AI launches. Gradify Pro has everything else." : "Gradify Pro isn't on sale yet.", notOnSale: true }, 403);
-    // monthly only: the plans and the renewal note are monthly (a yearly price secret must never open a yearly checkout)
-    if ((body.interval ?? "month") !== "month") return json(req, { error: "Choose monthly billing." }, 400);
-    const price = priceFor(plan, "month", env);
+    // monthly, or yearly when a yearly price is set (priceFor refuses an interval without its price)
+    const interval = body.interval === "year" ? "year" : "month";
+    const price = priceFor(plan, interval, env);
+    const trialDays = trialDaysFor(env, sub);
     let customer = sub?.stripe_customer_id as string | undefined;
     if (!customer) {
       const c = await stripe(secret, "POST", "/customers", { email: user.email, metadata: { gradify_user_id: user.id } });
@@ -55,7 +57,8 @@ Deno.serve(async (req) => {
       const { error } = await admin.from("subscriptions").upsert({ user_id: user.id, stripe_customer_id: customer, status: sub?.status ?? "none", updated_at: new Date().toISOString() });
       if (error) throw error;
     }
-    const promo = await findPromo(secret, body.promo);
+    // one offer at a time: a free trial replaces a promotion code
+    const promo = trialDays ? null : await findPromo(secret, body.promo);
     const unit = (await stripe(secret, "GET", `/prices/${price}`)).unit_amount as number;
     const sessionFor = (discount: Record<string, unknown>, coupon: unknown) => stripe(secret, "POST", "/checkout/sessions", {
       ...discount,
@@ -64,7 +67,7 @@ Deno.serve(async (req) => {
       customer,
       client_reference_id: user.id,
       line_items: [{ price, quantity: 1 }],
-      subscription_data: { metadata: { gradify_user_id: user.id, gradify_plan: plan } },
+      subscription_data: { metadata: { gradify_user_id: user.id, gradify_plan: plan }, ...(trialDays ? { trial_period_days: trialDays } : {}) },
       metadata: { gradify_user_id: user.id, gradify_plan: plan },
       automatic_tax: Deno.env.get("STRIPE_AUTOMATIC_TAX") === "on" ? { enabled: "true" } : undefined,
       customer_update: Deno.env.get("STRIPE_AUTOMATIC_TAX") === "on" ? { address: "auto" } : undefined,
@@ -76,7 +79,7 @@ Deno.serve(async (req) => {
       integration_identifier: "hosted_web_0001",
       origin_context: "web",
       // what the buyer agrees to, beside the pay button: monthly, renews automatically, the price after any first-month offer
-      custom_text: { submit: { message: renewalNote(unit, coupon as Record<string, unknown> | null, { codeEntry: Boolean(discount.allow_promotion_codes) }) } },
+      custom_text: { submit: { message: renewalNote(unit, coupon as Record<string, unknown> | null, { codeEntry: Boolean(discount.allow_promotion_codes), interval, trialDays }) } },
       success_url: returnUrl(SITE, back, { checkout: "success" }),
       cancel_url: returnUrl(SITE, back, { checkout: "cancelled" }),
     });
@@ -89,7 +92,7 @@ Deno.serve(async (req) => {
       session = await sessionFor({ allow_promotion_codes: "true" }, null);
       promoApplied = false;
     }
-    return json(req, { url: session.url, promoApplied });
+    return json(req, { url: session.url, promoApplied, trialDays });
   } catch (e) {
     const status = (e as { status?: number }).status;
     console.error("billing-checkout", (e as Error).message);

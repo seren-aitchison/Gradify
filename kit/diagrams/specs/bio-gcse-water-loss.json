@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-water-loss",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Water balance and the kidneys",
+ "title": "How the body loses water",
+ "caption": "Water leaves the body in three ways. Losses from the lungs and skin aren't controlled; the kidneys adjust how much water, ions and urea are lost in urine.",
+ "alt": "A picture of water lost at the top, linked to pictures of: lungs (breathed out); skin (sweat); kidneys (urine; controlled).",
+ "description": [
+  "Lungs: water vapour leaves in the air you breathe out. Not controlled.",
+  "Skin: sweat contains water, ions and urea. Not controlled for water balance.",
+  "Kidneys: excess water, ions and urea leave in urine. This is controlled."
+ ],
+ "template": "pic_waterLoss",
+ "labels": [
+  "water lost",
+  "lungs",
+  "skin",
+  "kidneys"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

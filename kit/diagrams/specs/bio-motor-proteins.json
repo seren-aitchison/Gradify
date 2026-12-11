@@ -1,0 +1,21 @@
+{
+ "id": "bio-motor-proteins",
+ "renderer": "motors",
+ "course": "biology",
+ "unit": "u02",
+ "lesson": "Cytoskeleton",
+ "title": "Kinesin and dynein on a microtubule",
+ "caption": "A microtubule's minus end is anchored at the centrosome and its plus end grows towards the cell's edge. Kinesin carries cargo towards the plus end (outwards); dynein carries it towards the minus end (inwards).",
+ "alt": "A microtubule drawn as a row of tubulin beads, its minus end at a centrosome on the left and its plus end on the right towards the cell edge. Kinesin stands on top carrying a vesicle, with an arrow pointing right to the plus end. Dynein hangs below carrying a vesicle, with an arrow pointing left to the minus end.",
+ "description": [
+  "The microtubule runs from its minus end, anchored at the centrosome, to its plus end near the cell's edge.",
+  "Kinesin walks towards the plus end, carrying its vesicle outwards.",
+  "Dynein walks towards the minus end, carrying its vesicle inwards, back towards the centrosome.",
+  "Both use ATP for each step."
+ ],
+ "track": { "minus": "− end", "plus": "+ end", "minusAt": "centrosome", "plusAt": "towards the cell's edge" },
+ "motors": [
+  { "name": "kinesin", "toward": "plus", "cargo": "vesicle" },
+  { "name": "dynein", "toward": "minus", "cargo": "vesicle" }
+ ]
+}

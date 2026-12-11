@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-reflex-vs-conscious",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The nervous system and reflexes",
+ "title": "Reflex or conscious action?",
+ "caption": "A reflex is automatic and very fast, and doesn't involve the conscious part of the brain. A conscious action is decided on, so it takes longer.",
+ "alt": "A picture of nervous response (two kinds) at the top, linked to pictures of: reflex (automatic and rapid); conscious action (decided on; slower).",
+ "description": [
+  "Reflex: automatic and rapid, without the conscious part of the brain.",
+  "Conscious action: the brain decides what to do, which takes longer."
+ ],
+ "template": "pic_reflexVsConscious",
+ "labels": [
+  "nervous response",
+  "reflex",
+  "conscious action"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

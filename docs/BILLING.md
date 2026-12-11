@@ -184,3 +184,59 @@ delete from public.waitlist where email = lower('<address>');
 Contact addresses (privacy.html): privacy@getgradify.com for data requests and removals, hello@getgradify.com for
 everything else. Both are Cloudflare Email Routing addresses (getgradify.com DNS is on Cloudflare) forwarding to the
 owner's inbox; they receive only. Removal requests: delete the row (SQL above) and reply from the owner's inbox.
+
+
+## Free trial (off until you switch it on)
+
+A free trial on a learner's **first** Gradify Pro subscription. Stripe takes their card at checkout and charges nothing
+until the trial ends; the checkout note says so ("Free for 7 days, then £10 a month… Cancel before the trial ends and you
+won't be charged."). One trial per person: anyone who has subscribed before pays from day one. A trial replaces any
+promotion code. While trialing, `status = 'trialing'` counts as Pro everywhere (`plan_of()`, `planOf()`).
+
+To switch it on (7 days shown; 1 to 31 allowed):
+1. Supabase › Edge Functions › Secrets: add `GRADIFY_TRIAL_DAYS = 7`.
+2. Deploy the function: `supabase functions deploy billing-checkout`.
+3. Set `TRIAL_DAYS = 7` in `kit/data/billing.js` (the pricing page and the in-app prompt then say "free trial") and deploy the site.
+4. Test once with a tester account: checkout shows "7 days free", Account shows "Free trial until …".
+
+To switch it off: remove the secret and set `TRIAL_DAYS = 0`.
+
+## Yearly price (off until a yearly price exists)
+
+1. Stripe › Products › Gradify Pro › Add price: recurring, yearly, GBP, VAT included, at the price you choose.
+2. Supabase secret `STRIPE_PRICE_PLUS_YEAR = price_…`, then `supabase functions deploy billing-checkout`.
+3. Set `PLUS_YEAR_PENCE` in `kit/data/billing.js` to the same amount in pence (e.g. `6000` for £60) and deploy the site.
+
+The pricing page then offers "Or £60 a year (save £60)" under the monthly button; checkout's note says "A yearly
+membership: £60 a year…". Without the secret, a yearly checkout is refused ("isn't on sale yet").
+
+## Reverse trial (earned by a first study pack)
+
+Seven days of Gradify Pro with **no card**, offered once a learner has made their first study pack, then back to Free
+on its own. Nothing to cancel, and no Stripe involved (`supabase/migrations/20261211120000_reverse_trial.sql`).
+
+- `public.start_trial()` starts it: signed in, at least one row in `packs`, never had a Stripe subscription, on Free
+  now, and never had the trial before. It returns `{ started, ends_at }` or `{ started: false, reason }`.
+- `plan_of()` gives `'plus'` while `plan_trials.ends_at` is in the future, after any paid subscription. Everything that
+  already asks it (`plus_allowed`, `may_write`, Edge Functions) sees the trial with no other change.
+- `my_plan()` adds `trial_ends` and `trial_used`; Today shows "Pro trial: n days left. It goes back to Free on its own:
+  nothing to cancel." and, in the last two days, a "Keep Pro" link to pricing.
+- The Stripe free trial (above) is separate and stays off. If both are ever on, someone who had the reverse trial has
+  already seen Pro: consider passing `trial_used` to `billing-checkout` so they pay from day one.
+
+Applying it is an activation step (docs/ACTIVATION.md). Until the migration is applied, `start_trial` doesn't exist:
+the button says the free week isn't available, and nothing else changes.
+
+## Upgrade prompt after a study pack
+
+Learners on Free (plans enforced, Pro on sale, signed in) see what Gradify Pro would do with **that pack**
+(`kit/app/pro-preview.js`): its Smart Plan dates from their cards and exam date, readiness from the first review on
+(no invented number), and a timed test from those cards. The first time, it reads "You've built your first checked
+pack. Want to see what Pro would add to it?" and offers the 7-day reverse trial; once the trial is used, it offers
+checkout. "Not now" rests it for 7 days. Buttons are 44px tall, 15px text, 12px corners.
+
+**Exam season:** with an exam date 1 day to 6 weeks away, Today shows "Your exam is in n weeks: that's time for timed
+mocks and a readiness forecast…", with the same offer and the same 7-day rest. No countdown to a sale, ever.
+
+GA4 events (with consent): `upgrade_prompt_view`, `upgrade_prompt_click` (`where`: `deck` or `today`, `offer`:
+`trial` or `buy`), `upgrade_prompt_later`, and `pro_trial_started` (`trial: reverse`).

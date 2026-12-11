@@ -1,0 +1,28 @@
+{
+ "id": "bio-carrying-capacity-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ecosystems, niches and carrying capacity",
+ "title": "Population growth and carrying capacity",
+ "caption": "With plenty of resources the population shows rapid growth. Limiting factors then slow it until numbers level off at the carrying capacity.",
+ "alt": "A graph of number against time: an S-shaped curve rising slowly, then steeply, then levelling off at a red dashed line, with small rabbits near the start and a box listing food, space, predators, disease and competition.",
+ "description": [
+  "Carrying capacity.",
+  "Rapid growth.",
+  "Limiting factors."
+ ],
+ "template": "carryingCapacityAL",
+ "labels": [
+  "carrying capacity",
+  "rapid growth",
+  "limiting factors"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "levels",
+   "text": "level off"
+  }
+ ]
+}

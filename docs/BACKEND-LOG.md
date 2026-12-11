@@ -482,3 +482,73 @@ Everything matches what the site sells.
 | Existing subscriptions | ok | 0 |
 
 Changes made by this check: none.
+
+## 2026-11-28 20:15 UTC · Migrations · ezlohntrnassgsbofcfc
+
+Approved by the project owner: bring the live database up to the repository's migrations.
+
+1. **Recorded three migrations that had been applied by hand.** `20261123120000_page_events_action_events`, `20261123140000_page_events_vitals` and `20261124150000_degree_mode` were in force but missing from `supabase_migrations.schema_migrations`. Their effects were checked against each file first: the `page_events_event_check` and `tutor_usage_mode_check` constraints and the `ai_feature(text)` function match exactly. Three rows were inserted into the migration record. Nothing else changed.
+2. **Backup:** `/root/.gradify-backups/gradify-ezlohntrnassgsbofcfc-2026-11-28T19-55-24-551Z.json`, outside the repository. It was verified by a full restore into a temporary database built from the 25 recorded migrations: 9 accounts, 5,953 rows in 41 tables.
+3. **Applied 10 migrations, each rehearsed on a copy first and verified after.**
+   - The list: `fair_use_cap_includes_request`, `notes_knowledge_base`, `chemistry_tutor_mode`, `learning_outcomes_and_visuals`, `youtube_rate_limit`, `plus_funnel`, `lesson_reports`, `learner_state`, `app_feedback` and `learner_state_tags`.
+   - **First interruption:** Supabase's API returned 502 Bad Gateway during `plus_funnel`. Its transaction rolled back (no view, no constraint change), and the migration was applied cleanly on the next run.
+   - **Second interruption:** `learner_state` was reported as "existing data changed" on `page_events`. That table is written by live visitors, and one new event row arrived during the run. All 3,989 rows from the backup were compared afterwards: none changed, none missing.
+   - Recorded migrations: 35 of 35.
+4. **Row-level security audit: passes.** Two changes to the audit were made first, in `scripts/supabase-admin.mjs` and its tests:
+   - it now ignores RESTRICTIVE policies, such as the "active device" rule, because they can only narrow access;
+   - it names `chat_messages` and `group_members` as shared by design (community chat and group membership).
+
+## 2026-11-28 20:15 UTC · Row-level security audit · ezlohntrnassgsbofcfc
+
+Every public table has row-level security, with policies limited to the row's owner where learners own the rows.
+
+| table | rls | learner-owned | policies | result |
+|---|---|---|---|---|
+| activity | on | yes | 4 | ok |
+| ai_admins | on | yes | 1 | ok |
+| ai_cache | on | no | 0 | ok |
+| ai_feature_models | on | no | 0 | ok |
+| ai_limits | on | no | 1 | ok |
+| ai_plan_caps | on | no | 1 | ok |
+| ai_prices | on | no | 0 | ok |
+| ai_settings | on | no | 0 | ok |
+| ai_testers | on | yes | 1 | ok |
+| app_feedback | on | yes | 3 | ok |
+| assessment_attempts | on | yes | 6 | ok |
+| billing_events | on | no | 0 | ok |
+| billing_settings | on | no | 1 | ok |
+| body_checkins | on | yes | 4 | ok |
+| cards | on | yes | 4 | ok |
+| chat_messages | on | yes | 3 | shared by design: subject chats are read by every signed-in learner, group chats by the group's members; each learner deletes only their own |
+| chat_reports | on | no | 2 | ok |
+| community_profiles | on | yes | 1 | ok |
+| course_progress | on | yes | 7 | ok |
+| documents | on | yes | 4 | ok |
+| fitness_tests | on | yes | 4 | ok |
+| follows | on | no | 1 | ok |
+| free_usage | on | yes | 1 | ok |
+| goals | on | yes | 4 | ok |
+| group_members | on | yes | 2 | shared by design: a group's members see who else is in it; each learner leaves only for themselves |
+| help_requests | on | no | 4 | ok |
+| kb_shares | on | yes | 4 | ok |
+| learner_state | on | yes | 7 | ok |
+| learning_events | on | yes | 6 | ok |
+| lesson_reports | on | yes | 3 | ok |
+| packs | on | yes | 1 | ok |
+| page_events | on | no | 1 | ok |
+| plan_blocks | on | yes | 4 | ok |
+| profiles | on | yes | 1 | ok |
+| push_subscriptions | on | yes | 4 | ok |
+| research_consent | on | yes | 1 | ok |
+| revalidation_entries | on | yes | 7 | ok |
+| reviews | on | yes | 4 | ok |
+| study_devices | on | yes | 1 | ok |
+| study_groups | on | no | 4 | ok |
+| subscriptions | on | yes | 1 | ok |
+| tool_images | on | yes | 4 | ok |
+| tool_items | on | yes | 4 | ok |
+| tutor_usage | on | yes | 2 | ok |
+| visual_requests | on | yes | 2 | ok |
+| waitlist | on | no | 1 | ok |
+| workouts | on | yes | 4 | ok |
+| youtube_requests | on | no | 0 | ok |

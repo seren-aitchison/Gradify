@@ -1,0 +1,32 @@
+{
+ "id": "bio-phagocytosis-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antigens and phagocytosis",
+ "title": "Phagocytosis",
+ "caption": "A phagocyte binds a bacterium, engulfs it into a phagosome, a lysosome fuses with it, lysozymes hydrolyse the bacterium, and its antigens are presented on the phagocyte's surface.",
+ "alt": "Five panels of a pink phagocyte with a purple nucleus: a teal bacterium with red antigens above it; the cell's arms reaching round the bacterium; the bacterium inside a vesicle with a pink lysosome nearby; the vesicle pink with enzyme marks and broken bacterial pieces; red antigen triangles on the cell's surface.",
+ "description": [
+  "Phagocyte.",
+  "Phagosome.",
+  "Lysosome.",
+  "Lysozymes.",
+  "Antigen-presenting cell."
+ ],
+ "template": "phagocytosisAL",
+ "labels": [
+  "phagocyte",
+  "phagosome",
+  "lysosome",
+  "lysozymes",
+  "antigen-presenting cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "five",
+   "text": "five steps"
+  }
+ ]
+}

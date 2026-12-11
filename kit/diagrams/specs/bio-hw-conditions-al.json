@@ -1,0 +1,32 @@
+{
+ "id": "bio-hw-conditions-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Populations, gene pools and the Hardy–Weinberg principle",
+ "title": "When the Hardy–Weinberg principle applies",
+ "caption": "Allele frequencies stay the same from one generation to the next only with a large population, no mutation, no migration, random mating and no selection.",
+ "alt": "Five panels: many beads; a DNA strand with a red base crossed out; a barrier with arrows crossed out; four snails of two colours joined by dashed lines; and a bird above two snails crossed out.",
+ "description": [
+  "Large population.",
+  "No mutation.",
+  "No migration.",
+  "Random mating.",
+  "No selection."
+ ],
+ "template": "hwConditionsAL",
+ "labels": [
+  "large population",
+  "no mutation",
+  "no migration",
+  "random mating",
+  "no selection"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "five",
+   "text": "five conditions"
+  }
+ ]
+}

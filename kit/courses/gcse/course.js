@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "YouthGradify", slug: "gcse", name: "GCSE Core", app: "../app.html", page: "/youthgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a qualified secondary teacher and GCSE examiner",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#ffd84a", spectrum: "linear-gradient(90deg, #ffd84a, #22d3ee)" },
   notice: "<b>Study material, not a qualification or an exam board resource.</b> YouthGradify helps 13 to 16 year olds in England learn and revise for GCSEs. The lessons were drafted with AI assistance and haven't yet been reviewed by teachers or examiners, so they may contain errors: check important points with your teacher, your class notes and your exam board's current specification. It is not endorsed by AQA, Pearson Edexcel, OCR or Ofqual, and its model answers are illustrations, not mark schemes. The life skills school is general education, not financial, medical or legal advice: talk to a trusted adult, your school, your GP or a service such as Childline (0800 1111) if you need help.",

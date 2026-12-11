@@ -152,8 +152,10 @@ export function selectLibraryDiagrams(lessonText, level, items, allItems, { subj
   return idx.search(lessonText).slice(0, 6).map((h) => {
     const e = man[h.id], words = `${e.title} ${e.caption} ${e.alt} ${(e.description || []).join(" ")}`.toLowerCase();
     const tooDeep = [...new Set(aboveLevel.filter((t) => new RegExp(`\\b${t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(words)))];
+    // a diagram made for GCSE (id "<subject>-gcse-…") is too simple for a lesson above GCSE, which has its own
+    const belowLevel = rank > rankOf("gcse") && /^[a-z]+-gcse-/.test(h.id);
     const onTopic = !main || tokens(`${e.lesson} ${e.title}`).some((w) => mainWords.some((m) => m.length >= 5 && (w.startsWith(m) || m.startsWith(w.slice(0, Math.max(5, w.length - 3))))));
-    return { id: h.id, score: h.score, status: e.status, title: e.title, usable: !tooDeep.length && onTopic && h.score >= 8, reason: tooDeep.length ? `uses ${tooDeep.join(", ")}, beyond ${LEVELS[level].name}` : !onTopic ? `on another topic (${e.lesson})` : h.score < 8 ? "not closely related" : "fits" };
+    return { id: h.id, score: h.score, status: e.status, title: e.title, usable: !tooDeep.length && !belowLevel && onTopic && h.score >= 8, reason: tooDeep.length ? `uses ${tooDeep.join(", ")}, beyond ${LEVELS[level].name}` : belowLevel ? `made for GCSE, below ${LEVELS[level].name}` : !onTopic ? `on another topic (${e.lesson})` : h.score < 8 ? "not closely related" : "fits" };
   });
 }
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>SciGradify</title>
+  <title>Science Flashcards From Your Notes · SciGradify</title>
   <!-- SciGradify's study app, made from kit/templates/subsite by npm run new-site. The meta tag below
        tells the kit which site this is: the top bar shows its name and icon, and the app only
        shows its notes and progress. Sign-in is shared with every Gradify site. -->
@@ -20,11 +20,34 @@
   <link rel="stylesheet" href="../kit/app/app.css">
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
   <link rel="modulepreload" href="../kit/app/main.js">
+  <link rel="modulepreload" href="../kit/app/password-form.js">
   <link rel="modulepreload" href="../kit/ui/art.js">
   <link rel="modulepreload" href="../kit/ui/feedback.js">
+  <link rel="modulepreload" href="../kit/ui/states.js">
   <link rel="modulepreload" href="../kit/core/sites.js">
   <link rel="modulepreload" href="../kit/core/icons.js">
   <link rel="modulepreload" href="../kit/app/onboarding.js">
+  <link rel="modulepreload" href="../kit/data/share-pack.js">
+  <link rel="modulepreload" href="../kit/data/referrals.js">
+  <link rel="modulepreload" href="../kit/app/library-views.js">
+  <link rel="modulepreload" href="../kit/app/daily-views.js">
+  <link rel="modulepreload" href="../kit/app/cards-view.js">
+  <link rel="modulepreload" href="../kit/app/state-views.js">
+  <link rel="modulepreload" href="../kit/app/signals-views.js">
+  <link rel="modulepreload" href="../kit/intel/goals.js">
+  <link rel="modulepreload" href="../kit/app/support-views.js">
+  <link rel="modulepreload" href="../kit/app/record-views.js">
+  <link rel="modulepreload" href="../kit/app/request-views.js">
+  <link rel="modulepreload" href="../kit/app/work-views.js">
+  <link rel="modulepreload" href="../kit/app/social-views.js">
+  <link rel="modulepreload" href="../kit/app/print-views.js">
+  <link rel="modulepreload" href="../kit/app/studio-views.js">
+  <link rel="modulepreload" href="../kit/app/career-views.js">
+  <link rel="modulepreload" href="../kit/app/exchange-views.js">
+  <link rel="modulepreload" href="../gradify.config.js">
+  <link rel="modulepreload" href="../kit/wallet/compass.js">
+  <link rel="modulepreload" href="../kit/core/push.js">
+  <link rel="modulepreload" href="../kit/app/welcome-view.js">
   <link rel="modulepreload" href="../kit/core/action-card.js">
   <link rel="modulepreload" href="../kit/core/colour.js">
   <link rel="modulepreload" href="../kit/notes/studio.js">
@@ -35,18 +58,22 @@
   <link rel="modulepreload" href="../kit/data/profile.js">
   <link rel="modulepreload" href="../kit/core/analytics.js">
   <link rel="modulepreload" href="../kit/core/attribution.js">
+  <link rel="modulepreload" href="../kit/core/save-prompt.js">
+  <link rel="modulepreload" href="../kit/data/handoff.js">
   <link rel="modulepreload" href="../kit/core/site.js">
   <link rel="modulepreload" href="../kit/notes/engine.js">
   <link rel="modulepreload" href="../kit/notes/pack.js">
   <link rel="modulepreload" href="../kit/learning/typed.js">
   <link rel="modulepreload" href="../kit/learning/focus.js">
   <link rel="modulepreload" href="../kit/data/plan.js">
+  <link rel="modulepreload" href="../kit/app/pro-preview.js">
   <link rel="modulepreload" href="../kit/learning/srs.js">
   <link rel="modulepreload" href="../kit/learning/mastery.js">
   <link rel="modulepreload" href="../kit/learning/mastery-view.js">
   <link rel="modulepreload" href="../kit/game/engine.js">
   <link rel="modulepreload" href="../kit/learning/learner-data.js">
   <link rel="modulepreload" href="../kit/game/journey.js">
+  <link rel="modulepreload" href="../kit/game/self.js">
   <link rel="modulepreload" href="../kit/learning/goals.js">
   <link rel="modulepreload" href="../kit/learning/goal-data.js">
   <link rel="modulepreload" href="../kit/app/cockpit.js">
@@ -74,20 +101,85 @@
   <link rel="modulepreload" href="../kit/core/text.js">
   <link rel="modulepreload" href="../kit/app/app-nav.js">
   <link rel="modulepreload" href="../kit/ui/quick-dock.js">
+  <link rel="modulepreload" href="../kit/ui/overlay.js">
+  <link rel="modulepreload" href="../kit/ui/quick-actions.js">
   <link rel="modulepreload" href="../kit/data/learner-state.js">
   <link rel="modulepreload" href="../kit/app/collections-view.js">
+  <link rel="modulepreload" href="../kit/ui/disclosure.js">
+  <link rel="modulepreload" href="../kit/ui/workflow.js">
+  <link rel="modulepreload" href="../kit/search/memory.js">
+  <link rel="modulepreload" href="../kit/ui/inbox.js">
+  <link rel="modulepreload" href="../kit/ui/tips.js">
+  <link rel="modulepreload" href="../kit/app/inbox-feed.js">
+  <link rel="modulepreload" href="../kit/assess/target-test.js">
+  <link rel="modulepreload" href="../kit/ui/forms.js">
+  <link rel="modulepreload" href="../kit/data/context.js">
+  <link rel="modulepreload" href="../kit/data/importer.js">
+  <link rel="modulepreload" href="../kit/data/organise.js">
   <link rel="modulepreload" href="../kit/ui/connections.js">
   <link rel="modulepreload" href="../kit/ui/resource-actions.js">
   <link rel="modulepreload" href="../kit/data/links.js">
   <link rel="modulepreload" href="../kit/core/resource.js">
   <link rel="modulepreload" href="../kit/ui/history.js">
+  <link rel="modulepreload" href="../kit/ui/workspace.js">
+  <link rel="modulepreload" href="../kit/ui/responsive.js">
   <link rel="modulepreload" href="../kit/app/continue-view.js">
   <link rel="modulepreload" href="../kit/ui/global-nav.js">
   <link rel="modulepreload" href="../kit/app/history-view.js">
   <link rel="modulepreload" href="../kit/ui/store.js">
   <link rel="modulepreload" href="../kit/ui/icons.js">
+  <link rel="modulepreload" href="../kit/data/library.js">
+  <link rel="modulepreload" href="../kit/intel/nudges.js">
+  <link rel="modulepreload" href="../kit/intel/daily.js">
+  <link rel="modulepreload" href="../kit/cards/registry.js">
+  <link rel="modulepreload" href="../kit/wallet/evidence.js">
+  <link rel="modulepreload" href="../kit/wallet/seasons.js">
+  <link rel="modulepreload" href="../kit/wallet/qr.js">
+  <link rel="modulepreload" href="../kit/cards/wellbeing/index.js">
+  <link rel="modulepreload" href="../kit/cards/habits/starter.js">
+  <link rel="modulepreload" href="../kit/cards/life_admin/index.js">
+  <link rel="modulepreload" href="../kit/cards/fitness/index.js">
+  <link rel="modulepreload" href="../kit/wallet/grade.js">
+  <link rel="modulepreload" href="../kit/intel/state.js">
+  <link rel="modulepreload" href="../kit/game/studio.js">
+  <link rel="modulepreload" href="../kit/game/companion.js">
+  <link rel="modulepreload" href="../kit/game/delight.js">
+  <link rel="modulepreload" href="../kit/intel/insight.js">
+  <link rel="modulepreload" href="../kit/intel/offers.js">
+  <link rel="modulepreload" href="../kit/intel/signals.js">
+  <link rel="modulepreload" href="../kit/intel/pace.js">
+  <link rel="modulepreload" href="../kit/cards/wellbeing/sound.js">
+  <link rel="modulepreload" href="../kit/wallet/chapter.js">
+  <link rel="modulepreload" href="../kit/cards/qualifications/record.js">
+  <link rel="modulepreload" href="../kit/cards/qualifications/frameworks.js">
+  <link rel="modulepreload" href="../kit/wallet/bring.js">
+  <link rel="modulepreload" href="../kit/wallet/vc.js">
+  <link rel="modulepreload" href="../kit/wallet/verifier.js">
+  <link rel="modulepreload" href="../kit/data/institutions.js">
+  <link rel="modulepreload" href="../kit/institution/rules.js">
+  <link rel="modulepreload" href="../kit/cards/compliance/index.js">
+  <link rel="modulepreload" href="../kit/data/social.js">
+  <link rel="modulepreload" href="../kit/social/mask.js">
+  <link rel="modulepreload" href="../kit/social/rules.js">
+  <link rel="modulepreload" href="../kit/learning/swipe.js">
+  <link rel="modulepreload" href="../kit/course/notes.js">
+  <link rel="modulepreload" href="../kit/assess/questions.js">
+  <link rel="modulepreload" href="../kit/assess/attempts.js">
+  <link rel="modulepreload" href="../kit/data/features.js">
+  <link rel="modulepreload" href="../kit/game/inserts.js">
+  <link rel="modulepreload" href="../kit/cards/vision.js">
+  <link rel="modulepreload" href="../kit/game/app-icons.js">
+  <link rel="modulepreload" href="../kit/game/notify-sound.js">
+  <link rel="modulepreload" href="../kit/game/keep.js">
+  <link rel="modulepreload" href="../kit/cards/career/flags.js">
+  <link rel="modulepreload" href="../kit/cards/career/articulate.js">
+  <link rel="modulepreload" href="../kit/cards/career/index.js">
+  <link rel="modulepreload" href="../kit/cards/career/mirror.js">
+  <link rel="modulepreload" href="../kit/cards/career/employer.js">
+  <link rel="modulepreload" href="../kit/exchange/skills.js">
+  <link rel="modulepreload" href="../kit/core/experiments.js">
+  <link rel="modulepreload" href="../kit/app/welcome.js">
   <link rel="modulepreload" href="../kit/notes/video3d.js">
-  <link rel="modulepreload" href="../gradify.config.js">
   <link rel="modulepreload" href="../kit/data/functions.js">
   <link rel="modulepreload" href="../kit/core/subnav.js">
   <link rel="modulepreload" href="../kit/core/accent.js">
@@ -101,9 +193,8 @@
   <link rel="modulepreload" href="../kit/game/achievements.js">
   <link rel="modulepreload" href="../kit/game/challenges.js">
   <link rel="modulepreload" href="../kit/learning/course-states.js">
-  <link rel="modulepreload" href="../kit/course/notes.js">
-  <link rel="modulepreload" href="../kit/assess/questions.js">
   <link rel="modulepreload" href="../kit/game/habits-view.js">
+  <link rel="modulepreload" href="../kit/game/dots-view.js">
   <link rel="modulepreload" href="../kit/intel/priority.js">
   <link rel="modulepreload" href="../kit/intel/calibrate.js">
   <link rel="modulepreload" href="../kit/intel/identity.js">
@@ -115,27 +206,46 @@
   <link rel="modulepreload" href="../kit/intel/ask.js">
   <link rel="modulepreload" href="../kit/ui/prefs.js">
   <link rel="modulepreload" href="../kit/app/widgets-more.js">
-  <link rel="modulepreload" href="../kit/intel/nudges.js">
-  <link rel="modulepreload" href="../kit/core/push.js">
   <link rel="modulepreload" href="../kit/intel/session.js">
+  <link rel="modulepreload" href="../kit/game/live.js">
   <link rel="modulepreload" href="../kit/data/catalogue.js">
   <link rel="modulepreload" href="../kit/data/academic.js">
   <link rel="modulepreload" href="../kit/intel/coach.js">
   <link rel="modulepreload" href="../kit/ui/places.js">
   <link rel="modulepreload" href="../kit/ui/palette.js">
   <link rel="modulepreload" href="../kit/ui/keys.js">
-  <link rel="modulepreload" href="../kit/ui/workspace.js">
   <link rel="modulepreload" href="../kit/ui/switcher.js">
   <link rel="modulepreload" href="../kit/ui/sync-status.js">
+  <link rel="modulepreload" href="../kit/learning/workflow.js">
+  <link rel="modulepreload" href="../kit/intel/inbox.js">
+  <link rel="modulepreload" href="../kit/intel/planner.js">
   <link rel="modulepreload" href="../kit/tools/search.js">
-  <link rel="modulepreload" href="../kit/ui/overlay.js">
   <link rel="modulepreload" href="../kit/ui/resources.js">
   <link rel="modulepreload" href="../kit/ui/shelf.js">
-  <link rel="modulepreload" href="../kit/core/menu-set.js">
-  <link rel="modulepreload" href="../kit/learning/bkt-params.js">
+  <link rel="modulepreload" href="../kit/cards/shared/face.js">
+  <link rel="modulepreload" href="../kit/intel/reflect.js">
+  <link rel="modulepreload" href="../kit/intel/inferred-state.js">
+  <link rel="modulepreload" href="../kit/intel/load.js">
+  <link rel="modulepreload" href="../kit/intel/patterns.js">
+  <link rel="modulepreload" href="../kit/intel/calsession.js">
+  <link rel="modulepreload" href="../kit/curriculum/scales.js">
+  <link rel="modulepreload" href="../kit/cards/shared/expiry.js">
   <link rel="modulepreload" href="../kit/assess/model.js">
   <link rel="modulepreload" href="../kit/assess/types.js">
+  <link rel="modulepreload" href="../kit/curriculum/coverage.js">
+  <link rel="modulepreload" href="../kit/core/menu-set.js">
+  <link rel="modulepreload" href="../kit/learning/bkt-params.js">
   <link rel="modulepreload" href="../kit/game/habits.js">
+  <link rel="modulepreload" href="../kit/game/dots.js">
+  <link rel="modulepreload" href="../kit/game/dots-bridge.js">
+  <link rel="modulepreload" href="../kit/game/kind.js">
+  <link rel="modulepreload" href="../kit/game/collect.js">
+  <link rel="modulepreload" href="../kit/game/stream.js">
+  <link rel="modulepreload" href="../kit/game/story-more.js">
+  <link rel="modulepreload" href="../kit/game/rhythm.js">
+  <link rel="modulepreload" href="../kit/game/tactile.js">
+  <link rel="modulepreload" href="../kit/game/rivals.js">
+  <link rel="modulepreload" href="../kit/game/lifeos.js">
   <link rel="modulepreload" href="../kit/data/catalogue-ids.js">
   <!-- /module-preload -->
   <script src="../kit/vendor/supabase/supabase.js" defer></script>

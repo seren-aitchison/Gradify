@@ -1,0 +1,33 @@
+{
+ "id": "bio-mean-sd-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Investigating genetic diversity",
+ "title": "Random sampling, mean and standard deviation",
+ "caption": "Leaves sampled at random coordinates. Two samples have the same mean, 50 mm, but sample B is more spread out: its standard deviation is 13.2 mm against 5.0 mm.",
+ "alt": "Left: a grid with leaves at a few random squares. Right: two rows of blue dots along a scale from 30 to 70 mm, each with a red line at 50 and a purple bar showing ± one standard deviation; sample B's dots and bar are much wider.",
+ "description": [
+  "Random sample.",
+  "Mean.",
+  "Standard deviation."
+ ],
+ "template": "meanSdAL",
+ "labels": [
+  "random sample",
+  "mean",
+  "standard deviation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sameMean",
+   "text": "both samples have the same mean"
+  },
+  {
+   "type": "fact",
+   "id": "bWider",
+   "text": "sample B has the larger standard deviation"
+  }
+ ]
+}

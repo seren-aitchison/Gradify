@@ -1,0 +1,26 @@
+{
+ "id": "bio-diversity-methods-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Investigating genetic diversity",
+ "title": "Inferring versus reading DNA differences",
+ "caption": "Before gene technology, genetic diversity was inferred from observable characteristics such as beak length. Now DNA sequencing reads the base sequences directly.",
+ "alt": "Two panels. Left: three bird heads with beaks of different lengths above a ruler. Right: a gel with coloured bands in four lanes beside a trace of coloured peaks and the letters ATGGCTTAC.",
+ "description": [
+  "Observable characteristics.",
+  "DNA sequencing."
+ ],
+ "template": "diversityMethodsAL",
+ "labels": [
+  "observable characteristics",
+  "DNA sequencing"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "nowDirect",
+   "text": "DNA is now read directly"
+  }
+ ]
+}

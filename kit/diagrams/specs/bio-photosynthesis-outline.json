@@ -83,5 +83,17 @@
    "type": "equation",
    "eq": "6CO2 + 6H2O → C6H12O6 + 6O2"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The light-dependent reaction"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The light-independent reaction"
+  }
  ]
 }

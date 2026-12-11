@@ -1,0 +1,37 @@
+{
+ "id": "bio-alveolus-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The human gas exchange system",
+ "title": "Gas exchange in an alveolus",
+ "caption": "Oxygen diffuses from the air in the alveolus, through the alveolar epithelium and the capillary endothelium, into the blood; carbon dioxide diffuses the other way. Both walls are a single layer of thin, flattened cells, so the diffusion path is very short.",
+ "alt": "A large air sac on the left with a thin pink wall; a capillary on the right with red blood cells. A blue arrow labelled O₂ points into the capillary; a grey arrow labelled CO₂ points out.",
+ "description": [
+  "Alveolus: an air sac.",
+  "Alveolar epithelium: one layer of thin, flattened cells.",
+  "Capillary endothelium: also one thin cell thick.",
+  "Red blood cells carry oxygen away, keeping the gradient steep."
+ ],
+ "renderer": "anatomy",
+ "template": "alveolusAL",
+ "labels": [
+  "alveolus",
+  "alveolar epithelium",
+  "capillary endothelium",
+  "red blood cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "shortPath",
+   "text": "the diffusion path is two thin cells"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Lung disease and risk factors"
+  }
+ ]
+}

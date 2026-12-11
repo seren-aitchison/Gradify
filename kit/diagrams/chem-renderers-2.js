@@ -467,7 +467,8 @@ function table(spec, W, narrow) {
   if (spec.periods) for (let p = 1; p <= 7; p++) s += text(x0 - 8, y0 + (p - 0.5) * ch, String(p), { size: narrow ? 8 : 11, weight: 700, anchor: "end", fill: C.soft });
   if (spec.fLabels !== false) { const [, yl] = pos(Z.Ce), [, ya] = pos(Z.Th); s += text(x0 + 2.9 * cw, yl + ch / 2, narrow ? "Ln" : "lanthanides", { size: narrow ? 7 : 10, anchor: "end", fill: C.soft }) + text(x0 + 2.9 * cw, ya + ch / 2, narrow ? "An" : "actinides", { size: narrow ? 7 : 10, anchor: "end", fill: C.soft }); }
   for (const [a, b] of spec.arrows || []) { const [xa, ya] = pos(Z[a]), [xb, yb] = pos(Z[b]); s += arrow(xa + cw * 0.7, ya + ch * 0.7, xb + cw * 0.3, yb + ch * 0.3, { stroke: col("a2"), w: 2.4, head: 8 }); }
-  let H = y0 + 10 * ch + 10;
+  // a table that stops before the f block (maxZ below 57) is only as tall as its last period
+  let H = y0 + (maxZ < 57 ? position(maxZ).period : 10) * ch + 10;
   if (spec.colour === "block") { let lx = x0; const ly = H + 6; for (const b of ["s", "p", "d", "f"]) { s += `<rect x="${f1(lx)}" y="${f1(ly - 8)}" width="16" height="16" rx="3" fill="${BLOCK_COL[b]}" stroke="#c9cede"/>` + text(lx + 22, ly, `${b} block`, { size: 12, weight: 600, anchor: "start" }); lx += narrow ? 82 : 100; } H += 26; }
   for (const n of spec.notes || []) { s += text(W / 2, H + 6, fm(n), { size: 12, fill: C.soft }); H += 18; }
   return { s, H: H + 6 };

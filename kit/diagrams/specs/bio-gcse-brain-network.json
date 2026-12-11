@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-brain-network",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The brain",
+ "title": "From neurones to behaviour",
+ "caption": "The brain is built from billions of neurones, each connected to many others. Groups of them form regions with different functions, and together the regions control complex behaviour.",
+ "alt": "Numbered picture panels joined by arrows: 1, neurones (billions); 2, network (each linked to many); 3, regions (different functions); 4, complex behaviour.",
+ "description": [
+  "The brain contains billions of neurones.",
+  "Each neurone connects to many others, forming a network.",
+  "Groups of neurones form regions that carry out different functions.",
+  "Together, the regions control complex behaviour."
+ ],
+ "template": "pic_brainNetwork",
+ "labels": [
+  "neurones",
+  "network",
+  "regions",
+  "complex behaviour"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

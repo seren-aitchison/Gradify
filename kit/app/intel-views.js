@@ -13,6 +13,7 @@ import { dayKey, hhmm, DAY } from "../intel/memory.js";
 import { askCoach } from "../intel/coach.js";
 import { record } from "../intel/ledger.js";
 import { modeOf, fillFocus, FOCUS } from "../intel/autopilot.js";
+import { confirmDestructive } from "../ui/overlay.js";
 const pct = (v) => (v == null ? "–" : `${Math.round(v * 100)}%`);
 const enc = encodeURIComponent;
 const dateLabel = (d, o = { weekday: "short", day: "numeric", month: "short" }) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", o);
@@ -21,7 +22,7 @@ const EXT = ["external", "away", "allday", "ext-exam", "ext-deadline"];
 export const STAGES = [["seen", "Seen"], ["understood", "Understood"], ["retained", "Retained"], ["applied", "Applied"]];
 const TAG_TONE = { "High priority": "hot", "Repeated mistake": "hot", "Deadline priority": "amber", Fading: "amber", "Due today": "blue", "New material": "green", Stretch: "violet" };
 // "Why this first?": the parts of an item's ranking, as bars with the evidence behind each
-export const factorsHtml = (x) => (x?.factors ? `<details class="i-why"><summary>Why this ${x.rank === 0 ? "first" : "here"}?</summary><ul>${x.factors.map((f) => `<li><span>${f.label}</span><span class="i-why-bar"><i class="f-${f.key}" style="width:${Math.round(f.value * 100)}%"></i></span><em>${esc(f.note)}</em></li>`).join("")}</ul></details>` : "");
+export const factorsHtml = (x) => (x?.factors || x?.because ? `<details class="i-why"><summary>Why this ${x.rank === 0 ? "first" : "here"}?</summary>${x.because ? `<p class="i-because">${icon("check")}<span><b>Recommended because</b> ${esc(x.because)}</span></p>` : ""}<ul>${(x.factors || []).map((f) => `<li><span>${f.label}</span><span class="i-why-bar"><i class="f-${f.key}" style="width:${Math.round(f.value * 100)}%"></i></span><em>${esc(f.note)}</em></li>`).join("")}</ul></details>` : "");
 const tag = (t) => (t ? `<span class="i-tag ${TAG_TONE[t] || ""}">${esc(t)}</span>` : "");
 
 // ---------- the Command Centre ----------
@@ -52,7 +53,6 @@ export function nextHtml(m) {
       ${tag(first.tag)}
       <h2>${esc(first.title)}</h2>
       <p class="sub">${esc(first.why)}</p>
-      ${first.because ? `<p class="i-because">${icon("check")}<span><b>Recommended because</b> ${esc(first.because)}</span></p>` : ""}
       ${factorsHtml({ ...first, rank: 0 })}
       <div class="row-actions"><a class="cp-pill dark i-go" href="${esc(first.href)}" data-haptic="success" data-rec="0">Start · ${first.mins} min</a><a class="i-link" href="#/revise">See everything, in order →</a></div>
     </div>
@@ -77,16 +77,20 @@ export function upcomingHtml(m) {
   </article>`;
 }
 
+// Missed sessions (strategy minutes §17): a move that keeps every day within the learner's time happens silently (Today
+// applies it, nothing is announced); one that would make a day longer is asked, with the numbers, never decided for
+// them. "Leave it for later" changes nothing and isn't asked again today.
+export const ASK_KEY = "gradify.replan.left";
+const leftToday = (today) => { try { const v = JSON.parse(localStorage.getItem(ASK_KEY) || "{}"); return v.day === today ? v.ids || [] : []; } catch { return []; } };
+export function leaveAsk(id, today) { const ids = [...leftToday(today), id]; try { localStorage.setItem(ASK_KEY, JSON.stringify({ day: today, ids })); } catch { /* this visit only */ } }
 export function rescheduleHtml(m) {
-  const { moves, unplaced } = m.missed;
-  if (!moves.length && !unplaced.length) return "";
-  const auto = modeOf(m.intel) !== "copilot";
-  return `<article class="i-resched" data-resched>
+  const asks = (m.missed.asks || []).filter((a) => !leftToday(m.today).includes(a.id)).slice(0, 1);
+  if (!asks.length) return "";
+  const a = asks[0];
+  return `<article class="i-resched replan-ask" data-ask="${esc(a.id)}" aria-labelledby="ask-h">
     <span class="i-resched-ico" aria-hidden="true">${icon("route")}</span>
-    <div><b>${moves.length + unplaced.length} missed ${moves.length + unplaced.length === 1 ? "session" : "sessions"}${auto ? ", rearranged" : ""}</b>
-      <ul>${moves.map((x) => `<li>${esc(x.title)}: ${dateLabel(x.from.day, { weekday: "short" })} → ${x.to.day === m.today ? "today" : dateLabel(x.to.day, { weekday: "long" })} ${hhmm(x.to.start_min)}</li>`).join("")}${unplaced.map((x) => `<li>${esc(x.title)}: ${esc(x.why)}</li>`).join("")}</ul>
-      <p class="small muted">Moved to free time that keeps each day within your ${m.dailyMinutes} minutes, so nothing gets crammed. Your own blocks and appointments are never moved.</p></div>
-    ${auto ? "" : moves.length ? `<button type="button" class="cp-pill" data-apply-resched>Move them</button>` : ""}
+    <div><b id="ask-h">${esc(a.title)}</b><p>${esc(a.line)}</p>
+      <div class="row-actions"><button type="button" class="btn btn-primary pp-btn" data-ask-do>Do it</button><button type="button" class="btn btn-ghost pp-btn" data-ask-later>Leave it for later</button></div></div>
   </article>`;
 }
 
@@ -145,7 +149,17 @@ export function wireIntel(view, m, ctx) {
     for (const b of m.plan.blocks.filter((x) => x.kind !== "break" && x.kind !== "wrap")) await ctx.store.saveBlock({ day: b.day, start_min: b.start_min, end_min: b.end_min, title: b.title, cal: "study", auto: true });
     complete("Added to today", { sub: "Missed one? Gradify moves it for you." }); ctx.rerender();
   });
-  view.querySelector("[data-apply-resched]")?.addEventListener("click", async (e) => { e.target.disabled = true; await applyMoves(m, ctx.store); complete("Rescheduled", { sub: "Each day stays within your study time." }); ctx.rerender(); });
+  view.querySelector("[data-ask-do]")?.addEventListener("click", async (e) => {
+    const card = e.target.closest("[data-ask]"), a = m.missed.asks.find((x) => String(x.id) === card.dataset.ask), b = a && m.blocks.find((x) => x.id === a.id);
+    e.target.disabled = true; haptic("saved");
+    if (b) await ctx.store.saveBlock({ ...b, ...a.to, done: false });
+    globalThis.gradifyConsent?.event("replan_answered", { choice: "do" });
+    ctx.rerender();
+  });
+  view.querySelector("[data-ask-later]")?.addEventListener("click", (e) => {
+    const card = e.target.closest("[data-ask]"); leaveAsk(card.dataset.ask, m.today); haptic("swipe");
+    globalThis.gradifyConsent?.event("replan_answered", { choice: "later" }); card.remove();
+  });
   view.querySelectorAll("[data-haptic]").forEach((a) => a.addEventListener("click", () => haptic(a.dataset.haptic)));
   // following a recommendation is evidence about how good Gradify's recommendations are
   view.querySelectorAll("[data-rec]").forEach((a) => a.addEventListener("click", () => { const ix = Number(a.dataset.rec), x = m.prio.items[ix]; if (x) record(ctx.store, { event: "recommendation_followed", source: x.kind, concept: x.id.split(":").slice(1).join(":") || null, detail: { rank: ix + 1, title: x.title.slice(0, 120) } }); }));
@@ -255,8 +269,8 @@ export function renderRevisePage(view, m, arg) {
     <span class="kicker lo-kicker">${icon("checklist")}Revision Centre</span>
     <h1>Everything worth doing, best first</h1>
     <p class="sub">Cards, lessons, deadlines and stretch questions from every Gradify site, ranked by how much each will move your learning. About ${total} min in all.</p>
-    <div class="seg-chips">${kinds.map(([k, l]) => `<a class="chip" href="#/revise/${k}" aria-pressed="${k === pick}">${l} <small>${k === "all" ? m.prio.items.length : m.prio.items.filter((x) => of(x) === k).length}</small></a>`).join("")}</div>
-    ${list.length ? `<ol class="r-list">${list.map((x, ix) => `<li><a href="${esc(x.href)}" data-haptic="tap"><span class="r-n">${ix + 1}</span><span class="r-main">${tag(x.tag)}<b>${esc(x.title)}</b><span>${esc(x.why)}</span>${x.because ? `<em>${esc(x.because)}</em>` : ""}</span><span class="r-min">${x.mins} min</span></a>${factorsHtml({ ...x, rank: ix })}</li>`).join("")}</ol>` : `<article class="panel glass"><p class="sub">Nothing here right now.</p></article>`}
+    <div class="seg-chips">${kinds.map(([k, l]) => `<a class="chip" href="#/revise/${k}"${k === pick ? ' aria-current="page"' : ""}>${l} <small>${k === "all" ? m.prio.items.length : m.prio.items.filter((x) => of(x) === k).length}</small></a>`).join("")}</div>
+    ${list.length ? `<ol class="r-list">${list.map((x, ix) => `<li><a href="${esc(x.href)}" data-haptic="tap"><span class="r-n">${ix + 1}</span><span class="r-main">${tag(x.tag)}<b>${esc(x.title)}</b><span>${esc(x.why)}</span></span><span class="r-min">${x.mins} min</span></a>${factorsHtml({ ...x, rank: ix })}</li>`).join("")}</ol>` : `<article class="panel glass"><p class="sub">Nothing here right now.</p></article>`}
     ${m.prio.stop.length ? `<article class="panel glass" data-pane="ease"><div class="panel-head"><h3>You can ease off these</h3><span class="pill-dark">${m.prio.stop.length}</span></div><p class="sub">Strong and lasting. Gradify brings each back before you'd forget, so time is better spent elsewhere.</p><div class="i-chips">${m.prio.stop.map((c) => `<span class="i-chip static">${esc(c.name)}</span>`).join("")}</div></article>` : ""}
   </section>`;
   view.querySelectorAll("[data-haptic]").forEach((a) => a.addEventListener("click", () => haptic(a.dataset.haptic)));
@@ -306,7 +320,7 @@ export function smartPlanHtml(m, dayArg) {
   return `<article class="i-dayplan">
     <div class="i-dp-head"><div><span class="kicker">${icon("sparkles")}${target === m.today ? "Today's" : "Tomorrow's"} intelligent plan</span><h2>${dateLabel(target, { weekday: "long", day: "numeric", month: "long" })}</h2>
       <p class="sub">${focus ? `${focus} min of focused study, fitted to your free time (${(target === m.today || ![0, 6].includes(new Date(`${target}T12:00:00`).getDay()) ? m.intel.weekday : m.intel.weekend).map((w) => `${hhmm(w.from)}–${hhmm(w.to)}`).join(", ")}) and your ${m.dailyMinutes}-minute day.` : "No study time left in this day's availability. Change your hours in Intelligence."}</p></div>
-      <div class="seg-chips"><a class="chip" href="#/plan" aria-pressed="${target === m.today}">Today</a><a class="chip" href="#/plan/tomorrow" aria-pressed="${target !== m.today}">Tomorrow</a></div></div>
+      <div class="seg-chips"><a class="chip" href="#/plan"${target === m.today ? ' aria-current="page"' : ""}>Today</a><a class="chip" href="#/plan/tomorrow"${target !== m.today ? ' aria-current="page"' : ""}>Tomorrow</a></div></div>
     ${rows.length ? `<ol class="i-timeline big">${rows.map((b) => `<li class="${EXT.includes(b.cal) ? "is-external" : ""} ${b.kind === "break" ? "is-break" : ""} ${b.suggested ? "is-suggested" : ""} ${b.done ? "is-done" : ""}">
       <time>${fmtRange(b)}</time><span class="i-dot" aria-hidden="true"></span>
       <span class="i-tl-main"><b>${esc(b.title)}</b>${b.tag && b.suggested ? tag(b.tag) : ""}<em>${b.suggested ? esc(b.why || "") : b.done ? "Done" : b.title === FOCUS && b.auto ? `Gradify picks the task when you start · now: <a href="${esc(fillFocus(m, b)?.href || "#/revise")}">${esc(fillFocus(m, b)?.title || "your top priority")}</a>` : b.auto ? "Planned by Gradify" : EXT.includes(b.cal) ? (b.cal === "away" ? "Away: nothing planned today" : "From your calendar · never moved") : "Yours: never moved"}</em></span>
@@ -364,6 +378,7 @@ export function calendarPanelHtml(m) {
       <button type="button" class="cp-pill dark" data-export>Export my Gradify plan</button>
       ${imported ? `<button type="button" class="cp-pill dark" data-cal-clear>Remove imported events</button>` : ""}
     </div>
+    <p class="cal-syncline small" data-sync-line aria-live="polite"></p>
     <div data-cal-review></div>
     <p class="small muted cal-keep">Your file is read on this device and isn't uploaded. Gradify keeps only when you're busy, labelled “Busy”, plus the exams and deadlines you tick. Titles of other events, locations, notes and guests aren't kept, and you can remove imported events at any time.</p>
     <details class="howto"><summary>Where do I find my calendar file?</summary><ul>${PROVIDERS.map(([n, d]) => `<li><b>${n}</b><span>${d}</span></li>`).join("")}</ul>
@@ -406,18 +421,33 @@ export function wireCalendar(view, m, ctx) {
     await finish(confirmed);
   });
   view.querySelector("[data-cal-clear]")?.addEventListener("click", async () => {
-    if (!confirm("Remove every event imported from a calendar file? Gradify's own sessions stay.")) return;
+    if (!(await confirmDestructive({ title: "Remove the imported events?", body: "Every event imported from a calendar file goes (import the file again to bring them back). Gradify's own sessions and yours stay.", confirm: "Remove them" }))) return;
     const { removeImported } = await import("../intel/calsync.js");
     const n = await removeImported(ctx.store);
     ctx.toast(`Removed ${n} imported ${n === 1 ? "event" : "events"}.`); ctx.rerender();
   });
+  // whether the calendar you exported matches the plan (kit/intel/planner.js syncStatus); exporting again sends the
+  // changes, with removed sessions as cancelled, and every session keeps its id so nothing is duplicated
+  const syncLine = view.querySelector("[data-sync-line]");
+  // the same window the calendar and its export use (kit/app/calendar-view.js exportPlan); a failed read says so
+  const range = async () => { const { exportRange } = await import("../intel/planner.js"); return ctx.store.listBlocks(...exportRange(m.today)); };
+  const showSync = async () => {
+    if (!syncLine) return;
+    const { syncStatus } = await import("../intel/planner.js");
+    let all; try { all = await range(); } catch { syncLine.textContent = "Couldn't check your exported calendar just now."; return; }
+    const exp = (ctx.intel?.() || m.intel).calExport, st = syncStatus(all, exp, m.today), n = st.added + st.changed + st.removed.length;
+    syncLine.innerHTML = !st.exported ? `${icon("calendar")} Not exported yet: export your plan to see it in your own calendar.`
+      : st.upToDate ? `${icon("check")} Your exported calendar is up to date (exported ${esc(ago(new Date(st.at).toISOString()))}).`
+      : `${icon("clock")} ${n} ${n === 1 ? "change" : "changes"} since you last exported (${esc(ago(new Date(st.at).toISOString()))}): ${[st.added && `${st.added} new`, st.changed && `${st.changed} moved or renamed`, st.removed.length && `${st.removed.length} removed`].filter(Boolean).join(", ")}. Export again to bring your calendar up to date.`;
+  };
+  showSync().catch(() => {});
   view.querySelector("[data-export]")?.addEventListener("click", async () => {
-    const { toICS } = await import("../intel/ical.js");
-    const blocks = (await ctx.store.listBlocks(m.today, dayKey(m.now + 60 * DAY))).filter((b) => !b.done);
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([toICS(blocks)], { type: "text/calendar" }));
-    a.download = "gradify-plan.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    const { exportPlan } = await import("./calendar-view.js");
+    // a failed read stops here: nothing downloaded, the last export record kept as it was
+    try { await exportPlan(ctx.store, { intel: ctx.intel?.() || m.intel, saveIntel: ctx.saveIntel || (async () => {}), today: m.today }); }
+    catch { ctx.toast("Couldn't read your plan to export it, so nothing was exported. Try again in a moment."); return; }
     haptic("tap");
+    showSync().catch(() => {});
   });
 }
 

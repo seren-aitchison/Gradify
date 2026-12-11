@@ -8,7 +8,7 @@ const block = (sel) => { const i = css.indexOf(`${sel} {`); assert.ok(i >= 0, `$
 const val = (b, name) => b.match(new RegExp(`--${name}:\\s*([^;]+);`))?.[1].trim();
 
 test("system.css holds exactly the values in kit/design/tokens.json", () => {
-  const root = block(":root"), light = block(':root[data-theme="light"]');
+  const root = block(":root"), light = block(':root:not([data-theme="dark"])');
   for (const [k, v] of Object.entries(tokens.font)) assert.equal(val(root, `ds-font-${k}`), v, `font ${k}`);
   for (const [k, t] of Object.entries(tokens.type)) assert.equal(val(root, `ds-${k}`), t.size, `type ${k}`);
   for (const [k, v] of Object.entries(tokens.space)) assert.equal(val(root, `ds-space-${k}`), v, `space ${k}`);
@@ -42,7 +42,7 @@ test("status colours pass WCAG AA on their own backgrounds, and secondary text o
 });
 
 test("components take every colour from the tokens and never need !important", () => {
-  const rules = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/:root(\[data-theme="light"\])? \{[^}]*\}/g, "");
+  const rules = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/:root(:not\(\[data-theme="dark"\]\))? \{[^}]*\}/g, "");
   assert.doesNotMatch(rules, /!important/);
   // the only literal colours left are the brand spectrum (one phrase per page) and shadows
   const literal = rules.split("\n").filter((l) => /#[0-9a-f]{3,8}\b/i.test(l) && !/ds-spectrum|box-shadow|color-mix\(in srgb, var\(--ds-[a-z-]+\) \d+%, #fff\)/.test(l));

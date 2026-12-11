@@ -14,11 +14,12 @@
 //
 // Kinds: pin, tab (workspace tabs), activity (history, including quiz and test states), link (a connection between
 // two resources, kit/core/resource.js ids), collection and collitem, note (the learner's own note on a resource),
-// mistake (a question got wrong, until it's got right), sched (a resource scheduled as a plan block).
+// mistake (a question got wrong, until it's got right), sched (a resource scheduled as a plan block), tag (the learner's
+// own labels on a resource, kit/data/organise.js).
 // merge, the entry helpers and importLegacy are pure (tests/learner-state.test.mjs).
 
 const KEY = "gradify.state", DEV = "gradify.device";
-export const SYNCED = new Set(["pin", "tab", "activity", "link", "collection", "collitem", "note", "mistake", "sched"]);
+export const SYNCED = new Set(["pin", "tab", "activity", "link", "collection", "collitem", "note", "mistake", "sched", "tag"]);
 const id = (kind, key) => `${kind}|${key}`;
 
 // ---------- pure ----------
@@ -47,11 +48,15 @@ export function importLegacy({ pins = [], workspace = null, history = [] } = {},
   return out;
 }
 /** keep the record a sensible size: activity older than a year, and beyond the newest `cap`, goes (this device only) */
-export function prune(entries, { now = Date.now(), cap = 600, days = 365 } = {}) {
+const isBookmarkRecord = (e) => e.kind === "collitem" && String(e.key).startsWith("bookmarks|");
+export function prune(entries, { now = Date.now(), cap = 600, days = 365, keep = null } = {}) {
   const acts = Object.values(entries).filter((e) => e.kind === "activity").sort((a, b) => b.t - a.t);
   const drop = new Set(acts.filter((e, i) => i >= cap || now - e.t > days * 864e5).map((e) => id(e.kind, e.key)));
-  // tombstones are kept for a month, long enough for every device to have seen them
-  for (const e of Object.values(entries)) if (e.del && now - e.t > 30 * 864e5) drop.add(id(e.kind, e.key));
+  // tombstones are kept for a month, long enough for every device to have seen them; one copied in with its own
+  // earlier time (`keep`) stays until the account has had it, however old that time is. A bookmark's removal is
+  // kept for good: a course closed for longer still holds its own older mark of it, and needs the removal's real
+  // time to know which came last (one small record per lesson ever bookmarked).
+  for (const e of Object.values(entries)) if (e.del && now - e.t > 30 * 864e5 && !keep?.has(id(e.kind, e.key)) && !isBookmarkRecord(e)) drop.add(id(e.kind, e.key));
   if (!drop.size) return entries;
   return Object.fromEntries(Object.entries(entries).filter(([k]) => !drop.has(k)));
 }
@@ -131,7 +136,7 @@ function load() {
 /** forget the copy in memory (another tab or version changed the record): the next read loads it again */
 export function reload() { cache = null; }
 function save(kinds) {
-  cache.entries = prune(cache.entries);
+  cache.entries = prune(cache.entries, { keep: new Set(cache.backdated || []) });
   writeMirror(cache);
   write(KEY, cache);
   emit(kinds);
@@ -139,8 +144,13 @@ function save(kinds) {
 }
 export const get = (kind, key) => { const e = load().entries[id(kind, key)]; return e && !e.del ? e.value : null; };
 export const list = (kind) => valuesOf(load().entries, kind);
-export function put(kind, key, value) { load().entries[id(kind, key)] = entry(kind, key, value, { dev: deviceId(), t: stamp() }); save([kind]); return value; }
-export function del(kind, key) { if (!load().entries[id(kind, key)]) return; load().entries[id(kind, key)] = tombstone(kind, key, { dev: deviceId(), t: stamp() }); save([kind]); }
+/** when an entry last changed, and whether that change removed it (null if it was never there): for reconciling with an older store */
+export const stampOf = (kind, key) => { const e = load().entries[id(kind, key)]; return e ? { t: e.t, del: Boolean(e.del) } : null; };
+// `at`: when the change was really made, for one copied in late from an older store (a course's own bookmarks), so a
+// later change made elsewhere still wins over it. It's sent to the account on the next sync all the same.
+const when = (kind, key, at) => { if (!(at > 0) || at >= Date.now()) return stamp(); const rec = load(), k = id(kind, key); rec.backdated = [...new Set([...(rec.backdated || []), k])]; return at; };
+export function put(kind, key, value, { at } = {}) { load().entries[id(kind, key)] = entry(kind, key, value, { dev: deviceId(), t: when(kind, key, at) }); save([kind]); return value; }
+export function del(kind, key, { at } = {}) { if (!load().entries[id(kind, key)]) return; load().entries[id(kind, key)] = tombstone(kind, key, { dev: deviceId(), t: when(kind, key, at) }); save([kind]); }
 /** several changes as one save */
 export function batch(fn) { const kinds = new Set(); fn({ put: (k, key, v) => { kinds.add(k); load().entries[id(k, key)] = entry(k, key, v, { dev: deviceId(), t: stamp() }); }, del: (k, key) => { kinds.add(k); load().entries[id(k, key)] = tombstone(k, key, { dev: deviceId(), t: stamp() }); } }); save([...kinds]); }
 export function subscribe(f) { listeners.add(f); return () => listeners.delete(f); }
@@ -155,7 +165,9 @@ export const exportState = () => ({ device: deviceId(), entries: Object.values(l
 // signed in, the record syncs with public.learner_state: pull what changed since last time, merge, push what this
 // device changed. Until the table exists (the migration isn't applied yet) it stays on the device and says so.
 let account = null, timer = 0, busy = false;
-const pendingCount = () => Object.values(load().entries).filter((e) => SYNCED.has(e.kind) && e.t > (load().pushed || 0) && e.dev === deviceId()).length;
+// this device's changes the account hasn't had: newer than the last push, or copied in with their earlier time since
+const unsent = (rec) => { const late = new Set(rec.backdated || []); return Object.entries(rec.entries).filter(([k, e]) => SYNCED.has(e.kind) && e.dev === deviceId() && (e.t > (rec.pushed || 0) || late.has(k))).map(([, e]) => e); };
+const pendingCount = () => unsent(load()).length;
 const setStatus = (s) => { status = { ...status, ...s }; statusListeners.forEach((f) => { try { f(status); } catch { /* */ } }); };
 export const syncStatus = () => status;
 export function onSyncStatus(f) { statusListeners.add(f); f(status); return () => statusListeners.delete(f); }
@@ -188,13 +200,15 @@ export async function syncNow() {
     if (data?.length) rec.pulled = data.at(-1).updated_at;
     writeMirror(rec);
     // push: what this device changed since its last push (the server keeps the newer of two changes: see the migration)
-    const mine = Object.values(rec.entries).filter((e) => SYNCED.has(e.kind) && e.dev === deviceId() && e.t > (rec.pushed || 0));
+    const mine = unsent(rec);
     for (let i = 0; i < mine.length; i += 200) {
       const rows = mine.slice(i, i + 200).map((e) => ({ user_id: account.user.id, kind: e.kind, key: e.key, value: e.value, t: e.t, dev: e.dev, del: e.del }));
       const r = await account.db.from("learner_state").upsert(rows, { onConflict: "user_id,kind,key" });
       if (r.error) throw r.error;
     }
     if (mine.length) rec.pushed = Math.max(rec.pushed || 0, ...mine.map((e) => e.t));
+    // the copied-in changes are sent, unless one changed again while this push was on its way
+    if (rec.backdated?.length) { const sent = new Set(mine); rec.backdated = rec.backdated.filter((k) => rec.entries[k] && !sent.has(rec.entries[k])); }
     write(KEY, rec);
     if (changed.length) emit([...new Set(changed.map((e) => e.kind))]);
     setStatus({ state: "saved", at: Date.now(), waiting: 0 });

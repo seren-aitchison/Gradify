@@ -41,5 +41,12 @@
    "label": "condensation (ATP synthase): energy from respiration or photosynthesis",
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "ATP: hydrolysis and resynthesis"
+  }
  ]
 }

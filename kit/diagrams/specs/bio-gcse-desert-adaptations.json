@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-desert-adaptations",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Adaptations",
+ "title": "A cactus in the desert",
+ "caption": "A cactus has spines instead of leaves, a swollen green stem that stores water, a thick waxy cuticle, and long roots spreading wide under the sand.",
+ "alt": "A green cactus with two arms standing in sand under a hot sun, with spines along its sides, a dark outline for its cuticle, and roots spreading far to each side and down.",
+ "description": [
+  "Spines.",
+  "Swollen stem.",
+  "Waxy cuticle.",
+  "Long roots."
+ ],
+ "template": "desertAdaptations",
+ "labels": [
+  "spines",
+  "swollen stem",
+  "thick waxy cuticle",
+  "long roots"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeFeatures",
+   "text": "features shown"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "bio-gcse-osmosis-method",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis in potato tissue",
+ "title": "Measuring osmosis in potato cylinders",
+ "caption": "Cut potato cylinders of the same diameter with a cork borer, remove any skin and trim them to the same length. Blot, weigh and measure each, put each in a different solution for the same time, then blot and weigh again. Calculate the percentage change in mass.",
+ "alt": "Six numbered pictures of the method. 1: a cork borer pushed into a potato, with a cylinder beside it. 2: a cylinder on a tile under a ruler, with a scalpel trimming the end. 3: a cylinder on paper towel, and one on a balance reading 2.45 g. 4: five boiling tubes of increasing sugar concentration from 0 (distilled water) to 1.0, each with a cylinder. 5: three tubes beside a clock and a thermometer. 6: a cylinder blotted again and weighed at 2.66 g, with the formula for percentage change in mass.",
+ "description": [
+  "1 Cut cylinders with a cork borer: same diameter, one potato.",
+  "2 Trim to the same length; remove any skin.",
+  "3 Blot, then weigh.",
+  "4 One cylinder per solution, same volume; include distilled water.",
+  "5 Leave them all for the same time, at the same temperature.",
+  "6 Blot and weigh again; work out the percentage change in mass."
+ ],
+ "template": "osmosisMethod",
+ "labels": [
+  "cork borer",
+  "paper towel",
+  "balance",
+  "distilled water"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sameTimeForAll",
+   "text": "every cylinder is left for the same time"
+  },
+  {
+   "type": "fact",
+   "id": "blottedBeforeEachWeighing",
+   "text": "cylinders are blotted before each weighing"
+  },
+  {
+   "type": "fact",
+   "id": "includesWater",
+   "text": "distilled water is one of the solutions"
+  }
+ ]
+}

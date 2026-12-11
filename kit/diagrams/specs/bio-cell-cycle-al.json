@@ -1,0 +1,30 @@
+{
+ "id": "bio-cell-cycle-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The cell cycle and mitosis",
+ "title": "The cell cycle",
+ "caption": "A typical 22-hour cycle: interphase (G1 growth, S DNA replication, G2) takes about 21 hours; mitosis about one hour, followed by cytokinesis.",
+ "alt": "A circle divided into a large blue G1 sector with a small cell, a purple S sector with a chromosome being copied, a green G2 sector with a larger cell, and a thin pink mitosis sector at the top. A blue arc round the outside marks interphase, and two pink cells at the top show cytokinesis.",
+ "description": [
+  "Interphase.",
+  "DNA replication.",
+  "Mitosis.",
+  "Cytokinesis."
+ ],
+ "template": "cellCycleAL",
+ "labels": [
+  "interphase",
+  "DNA replication",
+  "mitosis",
+  "cytokinesis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "interphaseLongest",
+   "text": "interphase is far longer than mitosis"
+  }
+ ]
+}

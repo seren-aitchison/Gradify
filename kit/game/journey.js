@@ -2,6 +2,7 @@
 // Reads each course's own progress from this device (kit/course/course.js keeps it under "gradify.course.<slug>"),
 // computes everything with the game engine, and keeps only its own reward ledger ("gradify.game").
 import { toast as uiToast } from "../ui/feedback.js";
+import { notify } from "../ui/inbox.js";
 import { gameState, claim, dayKey, weekStart, DAY, unsynced, rewardKind, outsideCourses } from "./engine.js";
 import { quests, nextSteps } from "./quests.js";
 import { achievements, nextAchievement } from "./achievements.js";
@@ -16,6 +17,7 @@ import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { actionCard } from "../core/action-card.js";
 import { mountHabits } from "./habits-view.js";
+import { mountDots } from "./dots-view.js";
 import { CloudStore, LocalStore } from "../data/store.js";
 
 const GAME_KEY = "gradify.game";
@@ -42,20 +44,21 @@ async function outsideActivity(store) {
   try { return outsideCourses(await store.listActivity(400), Object.keys(COURSES)); } catch { return []; }
 }
 
-/** The learner's level, XP, rank and streak, worked out exactly as the Journey does (for the LifeOS Command Centre). */
+/** The learner's level, XP, rank and Momentum, worked out exactly as the Journey does (for the LifeOS Command Centre). */
 export async function journeySummary({ store = null, now = Date.now() } = {}) {
   store = await resolveStore(store);
   const [courses, extra] = await Promise.all([loadCourses(store), outsideActivity(store)]);
   const s = gameState(courses, read(GAME_KEY) || {}, { now, extra });
   const graphs = Object.fromEntries(courses.filter((c) => c.cfg.concepts).map((c) => [c.slug, conceptGraph(c.units, c.cfg.concepts)]));
   const Q = courses.length ? quests(s, { graphs }) : [];
-  return { xp: s.xp, level: s.level, rank: s.rank, streak: s.habits.streak, restBank: s.habits.restBank, todayXp: s.habits.todayXp, goal: s.habits.goal, today: s.habits.today,
+  return { xp: s.xp, level: s.level, rank: s.rank, momentum: s.habits.momentum, todayXp: s.habits.todayXp, goal: s.habits.goal, today: s.habits.today,
     goalMet: s.habits.goalMet, quests: Q.filter((q) => q.kind === "daily").map(({ key, title, why, n, of, xp, done, paid }) => ({ key, title, why, n, of, xp, done, paid })),
     readyToClaim: Q.filter((q) => q.done && !q.paid).length, nextAchievement: (() => { const a = nextAchievement(achievements(s)); return a && { name: a.name, d: a.d, n: a.n, of: a.of }; })() };
 }
 
 // store: the learner's store, when the page already has one (the LifeOS app); otherwise this device's, or the account's
-export async function mountJourney(root, { embedded = false, store = null } = {}) {
+// dotsEl: where Your year in Gradify goes when the page has its own place for it (the app's Progress, first tab)
+export async function mountJourney(root, { embedded = false, store = null, dotsEl = null } = {}) {
   let game = read(GAME_KEY) || {};
   store = await resolveStore(store);
   const [courses, extra] = await Promise.all([loadCourses(store), outsideActivity(store)]);
@@ -81,7 +84,7 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
     game = next; write(GAME_KEY, game);
     const after = state();
     toast(`${ic("bolt")} +${reward.xp} XP · ${esc(label || reward.title)}`);
-    if (after.level.n > before.level.n) celebrate(`Level ${after.level.n}`, `You reached level ${after.level.n}: ${esc(after.rank.name)}.`);
+    if (after.level.n > before.level.n) { celebrate(`Level ${after.level.n}`, `You reached level ${after.level.n}: ${esc(after.rank.name)}.`); notify({ kind: "progress", key: `level:${after.level.n}`, title: `Level ${after.level.n}: ${after.rank.name}`, body: "Your level and quests are in Progress.", href: "app.html#/progress" }, { pop: false }); }
     paint();
   };
 
@@ -93,6 +96,7 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
       for (const a of fresh) game = claim(game, a, Date.now());
       write(GAME_KEY, game); syncRewards();
       fresh.slice(0, 2).forEach(unlock);
+      for (const a of fresh) notify({ kind: "progress", key: a.key || `ach:${a.name}`, title: `Achievement: ${a.name}`, body: a.d, href: "app.html#/progress" }, { pop: false });
       if (fresh.length > 2) toast(`${ic("award")} ${fresh.length - 2} more achievement${fresh.length > 3 ? "s" : ""} unlocked: see your collection`);
       return paint();
     }
@@ -106,8 +110,9 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
         <article class="gj-card gj-level"><div class="gj-ring" style="--p:${(s.level.into / (s.level.to - s.level.from)) * 100}%"><b>${s.level.n}</b><small>level</small></div>
           <div><span class="gj-label">${esc(s.rank.name)}</span><b class="gj-big">${fmt(s.xp)}</b><span class="gj-sub">XP earned${s.todayGain ? ` · <em>+${fmt(s.todayGain)} today</em>` : ""}</span>
           <span class="gj-sub">${fmt(s.level.need)} XP until level ${s.level.n + 1}${s.rank.next ? ` · ${esc(s.rank.next.name)} at level ${s.rank.next.at}` : ""}</span></div></article>
-        <article class="gj-card"><span class="gj-label">${ic("flame")} Streak</span><b class="gj-big">${H.streak}<small> day${H.streak === 1 ? "" : "s"}</small></b>
-          <span class="gj-sub">${H.today ? "Today counts." : H.streak ? "Learn today to extend it." : "Any learning today starts one."}${H.restBank ? ` ${H.restBank} rest day${H.restBank > 1 ? "s" : ""} banked.` : ""}</span></article>
+        <article class="gj-card gj-mo"><span class="gj-label">${ic("sparkles")} Momentum</span><b class="gj-big">${H.momentum.n}<small> of ${H.momentum.of} days</small></b>
+          <span class="gj-mospark" aria-hidden="true">${H.momentum.spark.map((on) => `<i class="${on ? "on" : ""}"></i>`).join("")}</span>
+          <span class="gj-sub">${esc(H.momentum.line)}</span></article>
         <article class="gj-card gj-goal"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="${R}" class="bg"/><circle cx="40" cy="40" r="${R}" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - goalPct)}"/></svg>
           <div><span class="gj-label">Daily goal</span><b class="gj-big">${H.todayXp}<small> / ${H.goal} XP</small></b><span class="gj-sub">${H.goalDays} of ${dayOfWeek} day${dayOfWeek > 1 ? "s" : ""} met this week${H.goalMet ? " · done today" : ""}</span>
           <label class="gj-sub">Goal <select data-goal aria-label="Daily XP goal">${[20, 30, 50, 80, 120].map((g) => `<option ${g === H.goal ? "selected" : ""} value="${g}">${g} XP</option>`).join("")}</select></label></div></article>
@@ -116,6 +121,7 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
       </section>
       ${steps.length ? `<section class="gj-next" aria-label="What to do next">${steps.slice(0, 2).map((x) => `<a class="gj-card gj-step ${x.kind}" href="${x.lesson ? href(x.lesson.course, x.lesson.id) : x.unit ? `${COURSES[x.unit.course]}#/quiz/${x.unit.id}` : "#challenge"}"><span class="gj-label">${{ return: "Gently back", recover: "Recover", next: "Next", stretch: "Stretch", continue: "Continue" }[x.kind]}</span><b>${esc(x.title)}</b><span class="gj-sub">${esc(x.text)}</span></a>`).join("")}</section>` : ""}
       <section class="hb-board" id="habits" aria-label="Your habits"></section>
+      ${dotsEl ? "" : `<section class="dt-board" id="dots" aria-label="Your year in Gradify"><div class="dt-skel" aria-hidden="true"><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div></section>`}
       <div class="gj-cols">
         <div>
           ${questsHtml("Today's quests", Q.filter((q) => q.kind === "daily"))}
@@ -129,10 +135,10 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
         <div>
           ${nextA ? `<section class="gj-card gj-nexta"><span class="gj-label">Next achievement</span><div class="gj-ach">${badge(nextA)}<div><b>${esc(nextA.name)}</b><span class="gj-sub">${esc(nextA.d)}</span><div class="gj-bar"><i style="width:${(100 * nextA.n) / nextA.of}%"></i></div><span class="gj-sub">${nextA.n} / ${nextA.of}</span></div></div></section>` : ""}
           <section class="gj-card"><h2>Learning calendar</h2>${calendar(H.calendar, H.restDays)}</section>
-          <section class="gj-card"><h2>Personal records</h2><dl class="gj-records">
-            <div><dt>Best streak</dt><dd>${H.best} days</dd></div><div><dt>Best day</dt><dd>${fmt(H.bestDay)} XP</dd></div>
+          <section class="gj-card"><h2>Personal bests</h2><dl class="gj-records">
+            <div><dt>Learning days</dt><dd>${fmt(H.calendar.size)}</dd></div><div><dt>Best day</dt><dd>${fmt(H.bestDay)} XP</dd></div>
             <div><dt>Best week</dt><dd>${fmt(H.bestWeek)} XP</dd></div><div><dt>Consistent weeks</dt><dd>${H.consistentWeeks}</dd></div></dl>
-            <p class="gj-sub">A consistent week is three or more days of study. Every seven days of learning banks a rest day (up to three) that covers a missed day automatically, so illness or a break doesn't wipe your streak.</p></section>
+            <p class="gj-sub">A consistent week is three or more days of study. Every best here is yours, against your own past self. Nothing here resets, and nobody else is on this page.</p></section>
           <section class="gj-card"><h2>Recent rewards</h2>${s.recent.length ? `<ul class="gj-recent">${s.recent.map((e) => `<li><b>+${e.xp}</b> ${esc(label(e))}<time>${new Date(e.t).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</time></li>`).join("")}</ul>` : `<p class="gj-sub">Nothing yet.</p>`}</section>
         </div>
       </div>
@@ -144,6 +150,8 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
       return { learn: { label: "Start a lesson", href: `${base}#/home` }, recall: { label: "Review cards", href: `${base}#/review` },
         practise: { label: "Answer questions", href: studied ? `${base}#/target/m5_fmixed_sstudied` : `${base}#/home` }, goal: { label: "Keep going", href: `${base}#/home` } }[id];
     } });
+    // Your year in Gradify: the same events a day at a time, plus what the learner logs, with share cards (kit/game/dots-view.js)
+    mountDots(dotsEl || root.querySelector("#dots"), { events: s.events, courses, dock: !embedded });
     root.querySelector("[data-goal]")?.addEventListener("change", (e) => { game = { ...game, goal: Number(e.target.value) }; write(GAME_KEY, game); paint(); });
     root.querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", () => { const q = Q.find((x) => x.key === b.dataset.claim); if (q) pay(q, q.title); }));
     paintChallenge(s);
@@ -160,7 +168,7 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
   const badge = (a) => `<span class="gj-badge ${a.tier} ${a.done ? "on" : ""}">${ic(a.icon)}</span>`;
   function groups(A) {
     const by = new Map(); for (const a of A) (by.get(a.group) || by.set(a.group, []).get(a.group)).push(a);
-    return [...by].map(([g, list]) => `<h3>${esc(g)}</h3><ul class="gj-achs">${list.map((a) => `<li class="${a.done ? "on" : ""}" title="${esc(a.d)}">${badge(a)}<b>${esc(a.name)}</b><span class="gj-sub">${esc(a.d)}</span>${a.done ? `<span class="gj-sub">Unlocked${a.xp ? ` · +${a.xp} XP` : ""}</span>` : `<div class="gj-bar"><i style="width:${(100 * a.n) / a.of}%"></i></div><span class="gj-sub">${fmt(a.n)} / ${fmt(a.of)}</span>`}</li>`).join("")}</ul>`).join("");
+    return [...by].map(([g, list]) => `<h3>${esc(g)}</h3><ul class="gj-achs">${list.map((a) => `<li class="${a.done ? "on" : ""}" title="${esc(a.d)}">${badge(a)}<b>${esc(a.name)}</b><span class="gj-sub">${esc(a.d)}</span>${a.done ? `<span class="gj-sub">Unlocked${a.xp ? ` · +${a.xp} XP` : ""}</span>` : `<div class="gj-bar"><i style="width:${(100 * a.n) / a.of}%"></i></div><span class="gj-sub">${a.of === 1 ? "Not yet: one to go" : a.n ? `${fmt(a.n)} of ${fmt(a.of)}` : `Not started · ${fmt(a.of)} to go`}</span>`}</li>`).join("")}</ul>`).join("");
   }
   function calendar(cal, rest) {
     const today = new Date(); today.setHours(0, 0, 0, 0);

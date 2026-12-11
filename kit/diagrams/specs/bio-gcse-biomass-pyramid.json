@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-biomass-pyramid",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Pyramids of biomass",
+ "title": "A pyramid of biomass",
+ "caption": "Oak leaves 500 g/m², caterpillars 60 g/m², blue tits 8 g/m², with bar widths drawn to scale and trophic level 1 at the bottom.",
+ "alt": "Three bars stacked: a wide green bar for oak leaves, a narrow yellow bar for caterpillars, and a very thin orange bar for blue tits.",
+ "description": [
+  "Trophic level 1.",
+  "Trophic level 2.",
+  "Trophic level 3."
+ ],
+ "template": "biomassPyramid",
+ "labels": [
+  "trophic level 1",
+  "trophic level 2",
+  "trophic level 3"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "shrinking",
+   "text": "bars narrow upwards"
+  },
+  {
+   "type": "fact",
+   "id": "scale",
+   "text": "drawn to scale"
+  }
+ ]
+}

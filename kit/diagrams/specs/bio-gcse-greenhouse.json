@@ -1,0 +1,38 @@
+{
+ "id": "bio-gcse-greenhouse",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The rate of photosynthesis",
+ "title": "A commercial greenhouse",
+ "caption": "Growers control the limiting factors in a greenhouse: the glass lets light in and traps heat, lamps add light, and a heater keeps it warm and (if it burns paraffin) adds carbon dioxide. Each extra costs money, so growers add only what raises the rate enough to pay for itself.",
+ "alt": "A glass greenhouse with rows of young plants. Two lamps hang from the roof shining down, and a heater stands in the corner giving off heat and small grey bubbles of carbon dioxide.",
+ "description": [
+  "Glass: lets light in, keeps heat in.",
+  "Lamps: extra light.",
+  "Heater: warmth, and carbon dioxide.",
+  "Plants grow faster, but each factor costs money."
+ ],
+ "template": "greenhouse",
+ "labels": [
+  "glass",
+  "lamps",
+  "carbon dioxide",
+  "heater",
+  "plants"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeFactors",
+   "text": "the greenhouse controls light, temperature and carbon dioxide"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Limiting factors and agricultural practices"
+  }
+ ]
+}

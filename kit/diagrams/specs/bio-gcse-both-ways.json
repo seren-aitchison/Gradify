@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-both-ways",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Sexual and asexual reproduction",
+ "title": "Organisms that reproduce in both ways",
+ "caption": "Many fungi release spores asexually but can also reproduce sexually. Daffodils make seeds, and also new bulbs as the bulb divides. Strawberry plants make seeds, and also send out runners that grow into identical new plants.",
+ "alt": "Three panels. A mushroom with brown spores drifting from under its cap. A daffodil whose bulb in the soil has a small new bulb growing beside it. A strawberry plant with a runner arching over the soil to a small new plant.",
+ "description": [
+  "Fungi: spores, and sexual reproduction.",
+  "Daffodils: bulbs, and seeds.",
+  "Strawberries: runners, and seeds."
+ ],
+ "template": "bothWays",
+ "labels": [
+  "spores",
+  "bulb",
+  "runners"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeExamples",
+   "text": "three examples of organisms that reproduce both ways"
+  }
+ ]
+}

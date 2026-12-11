@@ -1,0 +1,40 @@
+{
+ "id": "bio-gcse-exchange-surfaces",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diffusion and exchange surfaces",
+ "title": "Villi: an exchange surface",
+ "caption": "The small intestine is lined with villi. Their folds give a very large surface area, their walls are thin, and each has a network of capillaries whose blood carries absorbed molecules away, keeping the concentration gradient steep.",
+ "alt": "Five finger-shaped villi side by side, each containing a red capillary network, with small green food molecules in the gut above them and an arrow showing one moving into a villus.",
+ "description": [
+  "Many villi: a very large surface area.",
+  "Thin walls: a short diffusion distance.",
+  "Capillaries: a good blood supply keeps the gradient steep."
+ ],
+ "template": "villi",
+ "labels": [
+  "villi",
+  "capillaries",
+  "thin wall"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "manyFolds",
+   "text": "many villi increase the surface area"
+  },
+  {
+   "type": "fact",
+   "id": "thinWall",
+   "text": "the wall is one cell thick"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Absorption in the ileum"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-rp2-method-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 2: a root tip squash and the mitotic index",
+ "title": "Making a root tip squash",
+ "caption": "AQA's example method. Put about 2 cm of onion root tip in 5 mol dm⁻³ hydrochloric acid for 15 minutes, so the cells die quickly. Rinse it in distilled water and cut off the last 1 mm onto a slide. Cover it with toluidine blue and break up the tissue with a mounted needle. Add a cover slip and press gently with folded filter paper to spread the cells into a thin layer and blot.",
+ "alt": "Four numbered panels: a root tip in a beaker of acid with the words 15 minutes; a root tip in a dish of water with a cut line and the words 1 mm; a slide with a blue blob and a mounted needle; a slide with a cover slip, an arrow pressing down and a row of blue cells.",
+ "description": [
+  "Hydrochloric acid for 15 minutes.",
+  "Rinse in distilled water; cut off the last 1 mm.",
+  "Stain with toluidine blue and break up the tissue.",
+  "Add a cover slip and press to spread the cells."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_rp2MethodAL",
+ "labels": [
+  "hydrochloric acid",
+  "distilled water",
+  "toluidine blue",
+  "cover slip"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-glucose-colorimeter-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diabetes and measuring glucose concentration",
+ "title": "Finding glucose concentration with a colorimeter",
+ "caption": "A dilution series of known glucose concentrations is heated with Benedict's reagent. A colorimeter reads each; plotting readings against concentration gives a calibration curve. The unknown sample's reading, 0.44, is read off as about 5.1 mmol dm⁻³.",
+ "alt": "Six tubes from blue to red labelled 0 to 10 mmol dm⁻³, a colorimeter reading 0.44, and a straight calibration graph with a dashed red line from 0.44 across and down to about 5.1.",
+ "description": [
+  "Dilution series.",
+  "Benedict's reagent.",
+  "Colorimeter.",
+  "Calibration curve."
+ ],
+ "template": "glucoseColorimeterAL",
+ "labels": [
+  "dilution series",
+  "Benedict's reagent",
+  "colorimeter",
+  "calibration curve"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rising",
+   "text": "readings rise with concentration"
+  }
+ ]
+}

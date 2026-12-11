@@ -1,0 +1,42 @@
+{
+ "id": "bio-gcse-lock-and-key",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Enzymes",
+ "title": "The lock and key model",
+ "caption": "The substrate's shape fits the enzyme's active site, like a key in a lock. The enzyme catalyses the reaction, the products are released, and the enzyme is left unchanged, ready to work again. A molecule of a different shape doesn't fit, which is why each enzyme is specific.",
+ "alt": "Three enzymes drawn as purple blocks with a notch, the active site. In the first, an orange substrate of matching shape is about to fit the notch; in the second it sits in the notch; in the third two orange products move away from the empty enzyme. To the right, a grey molecule of a different shape is crossed out.",
+ "description": [
+  "The substrate's shape matches the active site.",
+  "The substrate fits into the active site and the reaction is catalysed.",
+  "The products are released; the enzyme is unchanged.",
+  "A molecule of a different shape doesn't fit."
+ ],
+ "template": "lockKey",
+ "labels": [
+  "substrate",
+  "active site",
+  "enzyme",
+  "products"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "substrateFits",
+   "text": "the substrate has the same shape as the active site"
+  },
+  {
+   "type": "fact",
+   "id": "otherDoesNotFit",
+   "text": "a differently shaped molecule does not fit"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "How enzymes work"
+  }
+ ]
+}

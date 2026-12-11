@@ -1,0 +1,26 @@
+{
+ "id": "bio-taxis-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Taxes, kineses and simple reflexes",
+ "title": "Positive and negative phototaxis",
+ "caption": "A taxis is a directional response: the organism moves towards or away from the stimulus. Euglena show positive phototaxis; woodlice show negative phototaxis.",
+ "alt": "Two panels with a lamp on the left. Single-celled Euglena swim straight towards the lamp. Woodlice walk straight away from it.",
+ "description": [
+  "Positive phototaxis.",
+  "Negative phototaxis."
+ ],
+ "template": "taxisAL",
+ "labels": [
+  "positive phototaxis",
+  "negative phototaxis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "directional",
+   "text": "movement is towards or away from the stimulus"
+  }
+ ]
+}

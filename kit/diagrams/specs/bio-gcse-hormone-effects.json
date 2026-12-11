@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-hormone-effects",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Hormone interactions in the menstrual cycle",
+ "title": "Which hormone affects which",
+ "caption": "Some of the cycle's hormones act on the glands that make the others. A high level of oestrogen triggers the LH surge; progesterone inhibits FSH and LH.",
+ "alt": "A picture of control each other at the top, linked to pictures of: high oestrogen (triggers the LH surge); progesterone (inhibits FSH and LH).",
+ "description": [
+  "A high level of oestrogen triggers the LH surge, which causes ovulation.",
+  "Progesterone inhibits FSH and LH, so no more eggs mature."
+ ],
+ "template": "pic_hormoneEffects",
+ "labels": [
+  "control each other",
+  "high oestrogen",
+  "progesterone"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

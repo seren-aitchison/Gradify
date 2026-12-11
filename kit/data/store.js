@@ -5,6 +5,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { PLUS_ON_SALE } from "./billing.js";
 import { deviceId } from "./plan.js";
 import { canonicalSites, canonicalSite } from "../core/sites.js";
+import { savePromptSignup } from "../core/save-prompt.js";
 
 // a random UUID (the goals table needs one; older browsers without crypto.randomUUID get the same v4 format)
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
@@ -70,6 +71,7 @@ export class LocalStore {
   async addDocument(d) { const doc = { id: uid(), created_at: now(), ...d }; this.mem.documents.push(doc); this.save(); return doc; }
   async listDocuments() { return [...this.mem.documents].sort((a, b) => b.created_at.localeCompare(a.created_at)); }
   async getDocument(id) { return { ...this.mem.documents.find((d) => d.id === id) }; }
+  async renameDocument(id, title) { const d = this.mem.documents.find((x) => x.id === id); if (d) { d.title = String(title).trim().slice(0, 200); this.save(); } return d ? { ...d } : null; }
   async deleteDocument(id) {
     const m = this.mem;
     m.documents = m.documents.filter((d) => d.id !== id);
@@ -96,12 +98,14 @@ export class LocalStore {
   async logAttempt(a) { (this.mem.attempts ||= []).push(a); if (this.mem.attempts.length > 5000) this.mem.attempts.splice(0, this.mem.attempts.length - 5000); this.save(); return a; }
   async listAttempts(sinceDays = 400) { const t = Date.now() - sinceDays * 864e5; return (this.mem.attempts || []).filter((a) => Date.parse(a.at) >= t); }
   // the learning event ledger (supabase/migrations/20261113140000_learning_events.sql): append-only, newest kept
+  async logEvidence() { return null; }   // on this device the wallet reads packs and sessions directly (kit/wallet/evidence.js)
   async logEvent(e) { const row = { id: uid(), at: now(), ...e }; (this.mem.events ||= []).push(row); if (this.mem.events.length > 3000) this.mem.events.splice(0, this.mem.events.length - 3000); this.save(); return row; }
   async listEvents(limit = 500) { return [...(this.mem.events || [])].reverse().slice(0, limit); }
   async listActivity(sinceDays = 400) { const t = Date.now() - sinceDays * 864e5; return this.mem.activity.filter((a) => Date.parse(a.at) >= t); }
   async listBlocks(fromDay, toDay) { return this.mem.blocks.filter((b) => b.day >= fromDay && b.day <= toDay); }
   async saveBlock(b) { if (b.id) { Object.assign(this.mem.blocks.find((x) => x.id === b.id), b); } else { b = { id: uid(), created_at: now(), done: false, auto: false, ...b }; this.mem.blocks.push(b); } this.save(); return b; }
   async deleteBlock(id) { this.mem.blocks = this.mem.blocks.filter((b) => b.id !== id); this.save(); }
+  async blocksById(ids) { const want = new Set(ids); return this.mem.blocks.filter((b) => want.has(b.id)); }
   // NMC revalidation record (kit/course/revalidation.js)
   async listRevalidation() { return [...(this.mem.revalidation ||= [])]; }
   async saveRevalidation(e) {
@@ -162,6 +166,7 @@ export class CloudStore {
       const method = s.user.app_metadata?.provider === "google" ? "google" : "email";
       const fresh = Date.now() - new Date(s.user.created_at || 0).getTime() < 10 * 60 * 1000;
       globalThis.gradifyConsent?.event(fresh ? "sign_up" : "login", { method });
+      if (fresh) savePromptSignup();   // a sign-up after a save prompt (kit/core/save-prompt.js)
     });
     return store;
   }
@@ -183,10 +188,36 @@ export class CloudStore {
   async signInWithEmail(email) {
     const { error } = await this.db.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname } });
     if (error) throw error;
+    // the funnel step between "clicked a button" and sign_up / login: an email link was sent (never the address)
+    globalThis.gradifyConsent?.event("signup_started", { method: "email" });
+  }
+  // Email + password, through Supabase's own calls: the password goes straight to Supabase and is never kept, logged
+  // or put in an analytics event. Sign-up asks for nothing else (name, school and exam board come later). When the
+  // project asks new accounts to confirm their email, there is no session yet: { confirm: true } says to check email.
+  async signUpWithPassword(email, password) {
+    globalThis.gradifyConsent?.event("signup_started", { method: "password" });
+    const { data, error } = await this.db.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + location.pathname } });
+    if (error) throw error;
+    if (data?.session) { globalThis.gradifyConsent?.event("sign_up", { method: "password" }); savePromptSignup(); }
+    return { confirm: !data?.session };
+  }
+  async signInWithPassword(email, password) {
+    const { error } = await this.db.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+  }
+  // Supabase's reset email. The link brings them back signed in to set a new password (updatePassword).
+  async resetPassword(email) {
+    const { error } = await this.db.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+    if (error) throw error;
+  }
+  async updatePassword(password) {
+    const { error } = await this.db.auth.updateUser({ password });
+    if (error) throw error;
   }
   async signInWithGoogle() {
     const p = await authProviders();
     if (!p.google) throw Object.assign(new Error(p.checked ? "Google sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Google sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
+    globalThis.gradifyConsent?.event("signup_started", { method: "google" });
     const { error } = await this.db.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
     if (error) throw error;
   }
@@ -207,6 +238,7 @@ export class CloudStore {
   async listDocuments() { return this.q(this.db.from("documents").select("id,title,site,file_name,pages,created_at").order("created_at", { ascending: false })); }
   async getDocument(id) { return this.q(this.db.from("documents").select("*").eq("id", id).single()); }
   async deleteDocument(id) { this.fresh(); await this.q(this.db.from("documents").delete().eq("id", id)); }
+  async renameDocument(id, title) { this.fresh(); return this.q(this.db.from("documents").update({ title: String(title).trim().slice(0, 200) }).eq("id", id).select("id,title").single()); }
   async addPack(p) { return this.q(this.db.from("packs").insert({ document_id: p.document_id, engine: p.engine, model: p.model, pack: p.pack, stats: p.stats }).select().single()); }
   async linkPack(packId, documentId) { await this.q(this.db.from("packs").update({ document_id: documentId }).eq("id", packId)); }
   async getPack(documentId) { const rows = await this.q(this.db.from("packs").select("*").eq("document_id", documentId).order("created_at", { ascending: false }).limit(1)); return rows[0] || null; }
@@ -254,9 +286,29 @@ export class CloudStore {
     return rows.map((r) => ({ schema: r.schema, id: r.id, at: r.created_at, site: r.site, subject: r.subject, context: r.context, contextId: r.context_id, question: { id: r.question_id, v: r.question_version, type: r.question_type, d: r.difficulty, objectives: r.objectives || [] }, lesson: r.lesson_id, module: r.module, unit: r.unit_id, response: r.response, score: Number(r.score), correct: r.correct, attempt: r.attempt, confidence: r.confidence, ms: r.ms, misconception: r.misconception, marking: { method: r.marking_method, status: r.marking_status } }));
   }
   async listActivity(sinceDays = 400) { return this.shared(`activity:${sinceDays}`, () => this.q(this.db.from("activity").select("*").gte("at", new Date(Date.now() - sinceDays * 864e5).toISOString()))); }
-  async listBlocks(fromDay, toDay) { return this.q(this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay)); }
+  // read in pages, so a plan bigger than the server's row limit comes back whole (an export decides what was deleted
+  // from what's missing, so a short read must never pass for a complete one)
+  // read in pages by position in (day, id) order, each one starting after the last row seen: a page the server caps
+  // short, or a row added or removed elsewhere mid-read, can't make it skip a row; the read ends at an empty page
+  async listBlocks(fromDay, toDay) {
+    const PAGE = 500, out = [];
+    for (let last = null; ;) {
+      let q = this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay);
+      if (last) q = q.or(`day.gt.${last.day},and(day.eq.${last.day},id.gt.${last.id})`);
+      const rows = await this.q(q.order("day").order("id").limit(PAGE));
+      if (!rows.length) return out;
+      out.push(...rows); last = rows[rows.length - 1];
+    }
+  }
   async saveBlock(b) { return b.id ? this.q(this.db.from("plan_blocks").update(b).eq("id", b.id).select().single()) : this.q(this.db.from("plan_blocks").insert(b).select().single()); }
   async deleteBlock(id) { await this.q(this.db.from("plan_blocks").delete().eq("id", id)); }
+  // exact rows by id, whatever their day (an export checks each session it is about to cancel this way). One id per
+  // request, so no server row cap can drop a live one from the answer; the list is only the would-be cancellations
+  async blocksById(ids) {
+    const out = [];
+    for (const id of ids) out.push(...await this.q(this.db.from("plan_blocks").select("*").eq("id", id).limit(1)));
+    return out;
+  }
   // NMC revalidation record: one row per entry, the fields in jsonb (revalidation_entries table)
   async listRevalidation() { return (await this.q(this.db.from("revalidation_entries").select("*").order("occurred_on"))).map((r) => ({ ...r.entry, id: r.id, kind: r.kind, date: r.occurred_on })); }
   async saveRevalidation(e) {
@@ -299,6 +351,10 @@ export class CloudStore {
     try { const [row] = await this.q(this.db.from("learning_events").insert(e).select()); return row; }
     catch (err) { if (/learning_events|does not exist|schema cache/i.test(err.message || "")) { this._noLedger = true; return this._local().logEvent(e); } throw err; }
   }
+  // an evidence row (supabase/migrations/20261215120000_evidence_and_proof.sql). Best effort: before that migration, or if
+  // it fails, backfill_evidence() makes the same row later from the pack or session (same ref), so nothing is lost
+  async logEvidence(e) { try { await this.q(this.db.from("learning_events").insert(e)); } catch { /* back-filled later */ } }
+  async backfillEvidence() { try { return await this.q(this.db.rpc("backfill_evidence")); } catch { return null; } }
   async listEvents(limit = 500) {
     if (this._noLedger) return this._local().listEvents(limit);
     try { return await this.q(this.db.from("learning_events").select("*").order("at", { ascending: false }).limit(limit)); }

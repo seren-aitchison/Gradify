@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-plant-hormone-roles",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant hormones",
+ "title": "Three plant hormones",
+ "caption": "Auxin controls the direction of growth in shoots and roots. Gibberellins start seed germination. Ethene controls cell division and the ripening of fruit.",
+ "alt": "A picture of plant hormones (coordinate growth) at the top, linked to pictures of: auxin (tropisms); gibberellins (start germination); ethene (division; ripening).",
+ "description": [
+  "Auxin: spread unequally, it makes one side grow faster than the other, so shoots and roots bend.",
+  "Gibberellins (Higher): important in starting seed germination.",
+  "Ethene (Higher): controls cell division and the ripening of fruit."
+ ],
+ "template": "pic_plantHormoneRoles",
+ "labels": [
+  "plant hormones",
+  "auxin",
+  "gibberellins",
+  "ethene"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

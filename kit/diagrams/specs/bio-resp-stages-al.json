@@ -1,0 +1,30 @@
+{
+ "id": "bio-resp-stages-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Oxidative phosphorylation",
+ "title": "The four stages of aerobic respiration",
+ "caption": "Glycolysis happens in the cytoplasm. The link reaction and the Krebs cycle happen in the mitochondrial matrix, and produce carbon dioxide and reduced coenzymes. Oxidative phosphorylation happens on the inner mitochondrial membrane, where the reduced coenzymes give up their electrons and most of the ATP is made.",
+ "alt": "Four numbered panels: six orange circles; two blue circles joined to a purple CoA box; two grey circles marked carbon dioxide with ATP, reduced NAD and reduced FAD; an orange membrane with purple carriers, an orange box and H⁺.",
+ "description": [
+  "Glycolysis: cytoplasm.",
+  "Link reaction: matrix.",
+  "Krebs cycle: matrix.",
+  "Oxidative phosphorylation: inner mitochondrial membrane."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_respStagesAL",
+ "labels": [
+  "glycolysis",
+  "link reaction",
+  "Krebs cycle",
+  "oxidative phosphorylation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

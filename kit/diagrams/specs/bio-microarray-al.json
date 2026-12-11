@@ -1,0 +1,28 @@
+{
+ "id": "bio-microarray-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA probes, screening and genetic counselling",
+ "title": "A DNA microarray",
+ "caption": "A DNA microarray holds many probes in a grid. The patient's DNA is labelled and washed over it; glowing spots show which alleles they carry.",
+ "alt": "A tube of orange DNA fragments, an arrow to a pale blue slide with a grid of sixteen spots, three glowing green, and a results box.",
+ "description": [
+  "DNA microarray.",
+  "Patient's DNA.",
+  "Glowing spots."
+ ],
+ "template": "microarrayAL",
+ "labels": [
+  "DNA microarray",
+  "patient's DNA",
+  "glowing spots"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "some",
+   "text": "some spots glow"
+  }
+ ]
+}

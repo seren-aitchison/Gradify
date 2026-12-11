@@ -1,45 +1,74 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
+import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
 import { toast as uiToast } from "../ui/feedback.js";
+import { errorState, wireEmpty } from "../ui/states.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
+import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
+import { claimIfReferred, myCode, myStats, myProgress, linkFor, REWARDS_ON } from "../data/referrals.js";
+// your own progress towards the referral reward, in one line (counts from my_referral_progress)
+const progressLine = (p) => (p ? `${Math.min(p.my_packs, p.needed)} of ${p.needed} checked packs done${p.friends_joined ? ` · ${p.friends_met} of ${p.friends_joined} friends there too` : ""}.` : null);
+import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
+import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
+import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
+import { todayOffer, offerHtml, wireOffer as wireIntelOffer, insightFor, wireInsight } from "./state-views.js";
+import { todaySignals, signalsHtml, oneThingHtml, microGoalHtml, wireSignals } from "./signals-views.js";
+import { framing } from "../intel/goals.js";
+import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
+import { renderQualifications, renderChapter, renderBring } from "./record-views.js";
+import { renderRequest } from "./request-views.js";
+import { renderWork } from "./work-views.js";
+import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
+import { renderPrint } from "./print-views.js";
+import { renderStudio, renderVision, firstMinute } from "./studio-views.js";
+import { renderCareer } from "./career-views.js";
+import { renderExchange } from "./exchange-views.js";
+import { LOCAL_EXCHANGE } from "../../gradify.config.js";
+import { compassTime } from "../wallet/compass.js";
+import { savePrefs } from "../core/push.js";
+import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
 import { SAMPLE, readFile } from "../notes/studio.js";
 import { renderJot, jotStripHtml, wireJotStrip, takePackDraft, exportJots, clearJots } from "../notes/jot.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
 import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
-import { OFFER, captureOffer, offerToShow, storedOffer, dismissOffer, offerForAccount, offerTerms } from "../data/offer.js";
+import { retireOffer } from "../data/offer.js";
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
 import { captureFirstTouch, recordFirstTouch } from "../core/attribution.js";
+import { watchSavePrompt, recordSavePrompt } from "../core/save-prompt.js";
+import { takeHandoff } from "../data/handoff.js";
 captureFirstTouch();
 applyPrefs();
 import { currentSite, nameHtml, pathOf } from "../core/site.js";
 // on a sub-site (getgradify.com/medgradify/), the app belongs to that site
 const SITE = currentSite();
-// the Pro launch offer, kept from the campaign link through sign-in and set-up (kit/data/offer.js)
-captureOffer();
+// the Pro launch offer is retired (P06, no blanket discounts): clear any copy this browser kept (kit/data/offer.js)
+retireOffer();
 trackView(SITE || "Gradify app");
 import { generate, regenerateCard, generateQuestions } from "../notes/engine.js";
 import { reviewCard } from "../notes/pack.js";
 import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
 import { focusFromProfiles } from "../learning/focus.js";
-import { access, plusPanelHtml, promptPlus, deviceStatus, switchDevice, readOnly } from "../data/plan.js";
+import { access, forgetAccess, plusPanelHtml, promptPlus, deviceStatus, switchDevice, readOnly } from "../data/plan.js";
+import { packOffer, packPlan, packExam, packPreviewHtml, examSeason, examSeasonHtml, trialLine, wireProPreview } from "./pro-preview.js";
 import { schedule, preview, isDue, isLearned, fmtInterval, RATINGS } from "../learning/srs.js";
 import { topicProfiles, practiceOrder, LEVELS } from "../learning/mastery.js";
 import { sixHtml, calibrationHtml, HOW } from "../learning/mastery-view.js";
 import { levelOf as gameLevelOf } from "../game/engine.js";
 import { loadLearner, COURSES, LIVE_COURSES, leafKind } from "../learning/learner-data.js";
 import { mountJourney, journeySummary } from "../game/journey.js";
+import { momentum } from "../game/self.js";
 import { AREAS, METRICS, PERIODS, HABIT_MODES, validateGoal, goalProgress, focusGoals } from "../learning/goals.js";
 import { goalData } from "../learning/goal-data.js";
 import { PLUS_ON_SALE } from "../data/billing.js";
 import { cockpitHtml, wireCockpit, welcomeHtml } from "./cockpit.js";
 import { hydrate as glassIcons } from "../core/glass-icons.js";
-import { haptic, hapticsOn, setHaptics, hapticsSupported } from "../core/haptics.js";
+import { haptic, hapticsOn, setHaptics, hapticsSupported, hapticProfile, setHapticProfile } from "../core/haptics.js";
 import { complete } from "../core/complete.js";
 import { offerInstall, countVisit } from "../core/install.js";
 import { loadModel } from "../intel/model.js";
@@ -62,18 +91,35 @@ import { calendarPanelHtml, wireCalendar, intelStripHtml, nextHtml, upcomingHtml
 
 const $ = (s, el = document) => el.querySelector(s);
 import { esc } from "../core/text.js";
-import { mountAppNav } from "./app-nav.js";
+import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
-import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
-import { renderCollections } from "./collections-view.js";
+import { openModal } from "../ui/overlay.js";
+import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
+import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
+import { renderCollections, tagDialog } from "./collections-view.js";
+import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
+import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
+import { clearSearchMemory } from "../search/memory.js";
+import { mountInbox, clearInbox, saveInboxSettings, inboxSettings } from "../ui/inbox.js";
+import { mountTips } from "../ui/tips.js";
+import { feedInbox, watchSync, inboxActions } from "./inbox-feed.js";
+import { encodeTest } from "../assess/target-test.js";
+import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
+import { learningContext, prefill, nextQuestion, dismissedQuestions, dismissQuestion, BOARD_NAMES } from "../data/context.js";
+import { fingerprint } from "../data/importer.js";
+const readJsonSafe = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch { return d; } };
+import { toTrash } from "../data/organise.js";
 import { mountConnections } from "../ui/connections.js";
 import { mountResourceActions } from "../ui/resource-actions.js";
 import { mistakes, mistakesByLesson, forget, retitle } from "../data/links.js";
 import { resource, rid as makeRid } from "../core/resource.js";
 import { logEvent, history as activity } from "../ui/history.js";
+import { pickUp, switchTo, workspace } from "../ui/workspace.js";
+import { thisDevice } from "../ui/responsive.js";
 import { continueItems, continueHtml } from "./continue-view.js";
 import { myCourses } from "../ui/global-nav.js";
 import { renderHistory } from "./history-view.js";
+import { confirmDestructive } from "../ui/overlay.js";
 const DAY = 864e5;
 const dayKey = (d) => { const x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
 const today = () => dayKey(new Date());
@@ -96,7 +142,8 @@ const INTEL_WIDGETS = new Set(["s-ready", "w-forecast", "w-tell", "w-opps", "w-d
 
 // ---------- Toast ----------
 // the shared toast (kit/ui/feedback.js): the same on every Gradify page; opts.undo adds Undo
-function toast(msg, opts = {}) { return uiToast({ html: msg }, { timeout: 4500, ...opts }); }
+// the app's messages are written as HTML; a tool handed this toast may pass the shared { html } form too
+function toast(msg, opts = {}) { return uiToast(typeof msg === "string" ? { html: msg } : msg, { timeout: 4500, ...opts }); }
 
 // ---------- Derived numbers (one place, used by every screen) ----------
 async function stats() {
@@ -118,7 +165,7 @@ async function stats() {
   const learned = live.filter(isLearned);
   const right = reviews.filter((r) => r.rating !== "again").length;
   return {
-    cards: live, due, learned, docs, acts, byDay, streak, longest,
+    cards: live, due, learned, docs, acts, byDay, streak, longest, momentum: momentum(Object.keys(byDay)), learningDays: Object.keys(byDay).length,
     accuracy: reviews.length ? right / reviews.length : null, reviews30: reviews.length,
     // readiness: average mastery across topics, weighted by how many cards each has
     topics: topicProfiles(live, allReviews, { examDate: profile.exam_date || null }),
@@ -135,7 +182,7 @@ async function stats() {
 // Settings sits on its own at the end (and behind the account button in the top bar). Every screen keeps its own URL.
 // [section id, label, icon, [[route, label, icon], …]]; a section opens its first screen
 const SECTIONS = [
-  ["today", "Today", "home", [["today", "Today", "home"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["goals", "Path", "route"]]],
+  ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["goals", "Path", "route"]]],
   ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
   ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
@@ -146,7 +193,7 @@ const SETTINGS = ["account", "Settings", "cog"];
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
 const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
-const SCREEN_OF = { academic: "my", deck: "library", jot: "notes", topic: "progress", goal: "goals", session: "study" };
+const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study" };
 const screenOf = (route) => SCREEN_OF[route] || route;
 const sectionOf = (route) => SECTIONS.find(([, , , screens]) => screens.some(([r]) => r === screenOf(route)))?.[0] || null;
 const screenLabel = (route) => (route === "account" ? SETTINGS[1] : SECTIONS.flatMap(([, , , x]) => x).find(([r]) => r === screenOf(route))?.[1]) || "";
@@ -164,12 +211,58 @@ function markLocks() {
 // ⌘K search: kit/app/app-nav.js
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
-mountQuickDock({ app: location.pathname });
+mountQuickDock({ app: location.pathname, store: async () => store });
+// "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
+// and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
+// that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
+let todayAway = null, todayBlocks = null;
+// what "Pick up where you left off" is made from; blocks: today's plan, which Today has already loaded
+const contInputs = (blocks) => ({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(),
+  session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks });
+const awayKey = (t) => (t ? `${t.href}|${t.at}` : "");
+// only with an account: another device's tabs can only come from one, and a signed-out browser may still hold the
+// last account's record, which isn't the next person's to see
+const awayNow = () => (store?.mode === "cloud" ? pickUp() : null);
+subscribeState((kinds) => {
+  if (kinds && !kinds.includes("tab")) return;
+  if (awayKey(awayNow()) === awayKey(todayAway)) return;
+  const slot = view.querySelector(".today .ct-slot");
+  if (!slot || !todayBlocks) return;   // Today isn't drawn (yet): its next drawing picks the tab up
+  // the whole list again, from the same inputs as Today's own drawing, so one place is never offered twice and a
+  // tile the other device's had stood in for comes back when it goes
+  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)), { appPath: location.pathname });
+});
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  const tab = workspace().tabs.find((t) => t.id === a.dataset.ws); if (!tab) return;
+  e.preventDefault(); switchTo(tab);
+});
+// pathways (kit/ui/workflow.js): the live one on one line at the bottom, here as on every course page
+mountPathwayBar({ store: async () => store });
+// the notification centre (kit/ui/inbox.js): a bell beside the sync status, with what's worth knowing and what to do
+mountInbox(document.querySelector(".gx-sync") || document.querySelector(".lo-searchbtn"));
+// every hint written as title="…" becomes a tooltip that shows on keyboard focus too, stays while hovered and Escape hides
+mountTips();
+watchSync();
+inboxActions({ store: { listBlocks: (...a) => store.listBlocks(...a), saveBlock: (b) => store.saveBlock(b) }, rerender: () => rerender(), onDone: (b) => blockDone(b) });
+mountQuickKeys({ app: location.pathname, store: async () => store });
 // the pricing page lives on getgradify.com; sub-sites served elsewhere link to it there
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+  habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
+  // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
+  social: () => renderSupport(renderSocial), id: () => renderSupport(renderId), connect: (a) => renderSupport((v, c) => renderConnect(v, c, a)),
+  people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
+  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
+  print: () => renderSupport(renderPrint),
+  // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
+  work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
+  // the Studio, the small things and vision boards (kit/app/studio-views.js)
+  studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)),
+  qualifications: () => renderSupport(renderQualifications), bring: () => renderSupport(renderBring), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
+  ...(LOCAL_EXCHANGE ? { exchange: () => renderSupport(renderExchange) } : {}) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -178,7 +271,7 @@ const routes = { offer: renderOffer, today: renderToday, start: renderStart, new
 const SECTION_TABS = {
   today: [["overview", "Overview", ".cp-welcome, .notify-ask, .ap-brief, .ap-catch, .i-resched, .i-next"], ["widgets", "Widgets", ".board"]],
   intel: [["overview", "Overview", ".intel-strip"], ["readiness", "Readiness", ""], ["free", "Free time", ""], ["evidence", "Concepts", ""], ["cards", "Card coach", ""], ["learning", "How you study", ""], ["control", "Controls", ""], ["log", "Activity", ""]],
-  plan: [["day", "Day", ".ap-catch, .i-resched, .i-dayplan"], ["tell", "Tell Gradify", ".ap-tell"], ["week", "Week", "h2.lo-h, .add-block, .week-list"], ["month", "Month", ".cal-top"], ["calendars", "Calendars", ".cal-sync"]],
+  plan: [["day", "Day", ".ap-catch, .i-resched, .i-dayplan"], ["tell", "Tell Gradify", ".ap-tell"], ["week", "Calendar", "h2.lo-h, .add-block, .pc"], ["month", "Coming up", ".cal-top"], ["calendars", "Calendars", ".cal-sync"]],
   revise: [["queue", "Queue", ".seg-chips, .r-list, .revise-page > article.panel:not([data-pane])"], ["breakdown", "Break it down", ""], ["ease", "Ease off", ""]],
   knowledge: [["stages", "Stages", ".k-funnel, .k-grid, .knowledge-page > article.panel:not([data-pane])"], ["debt", "Knowledge debt", ""], ["courses", "Courses", ""]],
   progress: [["year", "Your year", ".today > article.panel, section > article.panel:first-of-type"], ["mastery", "Mastery", ".prog-grid"], ["journey", "Level and quests", ".lo-journey"]],
@@ -190,7 +283,8 @@ function tabify(name) {
   const bar = document.querySelector(".app-nav");
   const tabs = SECTION_TABS[name], root = view.querySelector(":scope > section") || view;
   const label = screenLabel(name);
-  if (!tabs) { if (bar) bar.innerHTML = label ? `<span class="tab-title">${esc(label)}</span>` : ""; return; }
+  // no tabs on this screen: just its name, and no longer a tablist (a tablist with no tabs misleads screen readers)
+  if (!tabs) { if (bar) { bar.removeAttribute("role"); bar.innerHTML = label ? `<span class="tab-title">${esc(label)}</span>` : ""; } return; }
   const ids = tabs.map(([id]) => id);
   const paneOf = (el) => {
     if (el.dataset.pane && ids.includes(el.dataset.pane)) return el.dataset.pane;
@@ -228,10 +322,22 @@ async function model({ autoMove = true } = {}) {
     const made = await runAutopilot(m, apctx()).catch((e) => { console.warn("Autopilot", e); return []; });
     if (made.length) { profile = await store.getProfile(); m = await loadModel(store, profile, { courseNext, courses: L?.courses || [] }); }
     m.made = made;
+  } else if (autoMove && ACCESS.has("intelligence") && m.missed.moves.length) {
+    // Co-pilot too: a missed session that fits without making any day longer is moved silently (strategy minutes §17);
+    // only a move that would add time is asked (rescheduleHtml)
+    await applyMoves(m, store).catch(() => {});
+    m = await loadModel(store, profile, { courseNext, courses: L?.courses || [] });
   }
   m.L = L;
   m.storeMode = store.mode;
   if (!remindersStarted && m.intel.notify?.on) { remindersStarted = true; startReminders(() => model({ autoMove: false }), m.intel.notify); }
+  // the notification centre's live items, and its quiet hours (the same as the phone's) mirrored onto this device
+  try {
+    const q = m.intel.notify ? { from: m.intel.notify.quietFrom ?? 21 * 60 + 30, to: m.intel.notify.quietTo ?? 8 * 60 } : { from: 21 * 60 + 30, to: 8 * 60 };
+    const cur = inboxSettings(); if (!cur.quiet || cur.quiet.from !== q.from || cur.quiet.to !== q.to) saveInboxSettings({ ...cur, quiet: q });
+    const goals = await store.listGoals().catch(() => []);
+    feedInbox(m, { rebuild: () => model({ autoMove: false }), extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: "Your exam", kind: "exam" }] : []), ...goals.filter((g) => g.status === "active" && g.target_date).map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))] });
+  } catch (e) { console.warn("Notifications", e); }
   return m;
 }
 let remindersStarted = false;
@@ -248,6 +354,30 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// what the welcome screens need from the app (kit/app/welcome-view.js)
+// what the welcome screens need; the welcome route hands in its own view (see route), so a slow one never draws over another
+const welcomeDeps = (stage = view) => ({ view: stage, store, icon, esc, toast, saveLearner, learnerOf, getProfile: () => profile, setProfile: (p) => { profile = p; },
+  cloudReady: () => cloudConfigured(), signedIn: () => store?.mode === "cloud", proOnSale: () => PLUS_ON_SALE,
+  onFree: () => ACCESS.enforced && ACCESS.plan === "free", priceLabel: () => `£${PLAN_PRICES.plus.month / 100}/month` });
+
+// each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
+// learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
+let routeSeq = 0;
+let studySession = null;   // the study session answering the keyboard, so a newer opening can stop it
+// …and its own view of the page. While it's the latest opening, its view is the page (#view); once another has
+// started, the same object quietly becomes a detached element, so a screen whose data came late finishes drawing off
+// the page instead of over the one now showing. Every screen writes through it: the screens here take it as their
+// own `view`, the others are handed it. (The module's `view` stays the page itself, for what runs between screens.)
+let routeStage = view;
+function stageFor(seq) {
+  const page = view, off = document.createElement("div");
+  const at = () => (seq === routeSeq ? page : off);
+  return new Proxy(page, {
+    get(_, k) { const t = at(), v = Reflect.get(t, k, t); return typeof v === "function" ? v.bind(t) : v; },
+    set(_, k, v) { return Reflect.set(at(), k, v); },
+    has(_, k) { return k in at(); },
+  });
+}
 async function route() {
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
@@ -256,12 +386,27 @@ async function route() {
   // Opening the app itself ("Open Gradify", "Start free": no screen named) lands someone new on Bring your notes.
   // Any screen they ask for opens directly: set-up (#/start, "What do you want to achieve?") is never put in front of
   // a destination. It's offered instead, as a card on Today and from Account (docs/product/UX-SPEC.md, onboarding).
-  if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace("#/new"); return; }
+  // Someone new gets the welcome (#/welcome: how they like to learn, then their study space). Once the
+  // "welcome-first-screen" experiment is approved and running, half of consenting visitors go straight to Bring your
+  // notes instead, so the welcome is measured against the old first screen (kit/core/experiments.js). A subject's own
+  // app (/lawgradify/app.html) already knows the subject, so it keeps Bring your notes first.
+  // Back from a sign-in link made on the welcome's account screen, they carry on where they were.
+  if (!location.hash.replace(/^#\/?/, "")) { const back = welcomeResume(); if (back) { location.replace(back); return; } }
+  if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace(SITE || welcomeVariant() === "notes-first" ? "#/new" : "#/welcome/1"); return; }
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
+  const seq = ++routeSeq;
+  studySession?.abort();   // a study session stops answering the keyboard as soon as another opening starts
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
-  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  routeStage = stageFor(seq);
+  try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) {
+    if (seq !== routeSeq) return; console.error(e);
+    // the same error state as every tool: what went wrong, and Try again (this screen once more) or back to Today
+    view.innerHTML = errorState({ what: `${screenLabel(name) || "This screen"} didn't load`, why: /fetch|network|load failed|import/i.test(String(e?.message)) ? "Gradify couldn't reach it just now: check your connection." : e?.message || "", back: name === "today" ? null : { label: "Back to Today", href: "#/today" } });
+    wireEmpty(view, [{ run: () => route() }]);
+  }
+  if (seq !== routeSeq) return;
   decorate(view);
   tabify(name);
   appNav.arrived(name);
@@ -286,7 +431,7 @@ const picks = {}; // choices made during setup, saved together at the end
 const prefsFields = (pr) => `<fieldset class="setup-prefs"><legend>Display</legend>
   <label class="check"><input type="checkbox" name="motion" ${pr.motion === "reduce" ? "checked" : ""}> <span>Reduce motion (no animations)</span></label>
   <label class="check"><input type="checkbox" name="text" ${pr.text === "large" ? "checked" : ""}> <span>Larger text</span></label>
-  <label class="theme-pick"><span>Appearance <em>on this device, on every Gradify site</em></span><select name="theme">${[["dark", "Dark"], ["light", "Light"], ["system", "Match my device"]].map(([v, l]) => `<option value="${v}" ${(globalThis.gradifyTheme?.get() || "dark") === v ? "selected" : ""}>${l}</option>`).join("")}</select></label></fieldset>`;
+  <label class="theme-pick"><span>Appearance <em>on this device, on every Gradify site</em></span><select name="theme">${[["light", "Light"], ["dark", "Dark"], ["system", "Match my device"]].map(([v, l]) => `<option value="${v}" ${(globalThis.gradifyTheme?.get() || "light") === v ? "selected" : ""}>${l}</option>`).join("")}</select></label></fieldset>`;
 // appearance is a choice for this device (kit/core/theme-boot.js), so it's applied here rather than saved to the account
 const prefsFrom = (f) => { if (f.get("theme")) globalThis.gradifyTheme?.set(f.get("theme")); return { motion: f.get("motion") ? "reduce" : "auto", text: f.get("text") ? "large" : "normal" }; };
 // the subjects most learners pick, shown first in set-up; the rest are one tap (or a search) away
@@ -302,7 +447,14 @@ const SUBJECT = {
   ArtGradify: "Art and design", MusicGradify: "Music", SportGradify: "Sport and exercise science", CreateGradify: "Design and creativity",
   "TechGradify": "Coding, data science and AI",
 };
+// the same subjects as they're said in a sentence ("a Maths exam", "Law it is"); left out where no short name reads well
+const SPOKEN = { LawGradify: "Law", BusinessGradify: "Business", FinanceGradify: "Finance", MedGradify: "Medicine", DentalGradify: "Dentistry",
+  VetGradify: "Veterinary science", NurseGradify: "Nursing", PharmaGradify: "Pharmacy", PsychGradify: "Psychology", EngineerGradify: "Engineering",
+  MathGradify: "Maths", SciGradify: "Science", EcoGradify: "Ecology", SocGradify: "Sociology", HistoryGradify: "History", LitGradify: "English",
+  LanguageGradify: "Languages", ArtGradify: "Art and design", MusicGradify: "Music", SportGradify: "Sport science", TechGradify: "Computing", EduGradify: "Teaching" };
 const subjectOf = (n) => SUBJECT[canonicalSite(n)] || canonicalSite(String(n || ""));
+// how long a study block usually is: the learner's daily time, as one of the usual lengths (a smart default)
+const blockMinutes = () => { const d = Number(profile?.daily_minutes) || 25; return [15, 25, 45, 60, 90].reduce((a, b) => (Math.abs(b - d) < Math.abs(a - d) ? b : a), 25); };
 const POPULAR = ["UnderGradify", "MedGradify", "LawGradify", "NurseGradify", "PsychGradify", "BusinessGradify"];
 const pickBtn = (s) => `<button type="button" class="site-pick ${profile.site === s.n ? "on" : ""}" data-site="${esc(s.n)}" data-s="${esc((subjectOf(s.n) + " " + s.n + " " + s.d).toLowerCase())}" style="--c:#${s.c};--tile:${tile(s.c)};--ink:${ink(s.c)}"><span class="icon">${icon(s.i)}</span><span><b>${esc(subjectOf(s.n))}</b><em>${esc(s.who || s.d.split(/[:.]/)[0])}<small>on ${esc(s.n.replace(" · ForgeLab", ""))}</small></em></span></button>`;
 
@@ -311,9 +463,11 @@ function savePanel(title, line) {
   return `<article class="panel glass save-panel" id="save-panel"><div><h3>${title}</h3><p class="sub">${line}</p></div>
     <form id="save-signin" class="signin"><label class="sr-only" for="save-email">Email</label><input id="save-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a link</span></button></form>
     <button type="button" class="btn btn-light lg btn-sm" id="save-google"><span>Continue with Google</span></button>
-    <p class="sub save-fine">Free. No password, no card. Everything on this device moves into your account.</p></article>`;
+    ${passwordFormHtml("save", { esc })}
+    <p class="sub save-fine">Free. No card. Everything on this device moves into your account.</p></article>`;
 }
-function wireSavePanel() {
+function wireSavePanel(root) {
+  const $ = (sel) => root.querySelector(sel);   // the caller's own view
   $("#save-signin")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = e.target.querySelector("button");
@@ -321,84 +475,119 @@ function wireSavePanel() {
     try { await store.signInWithEmail($("#save-email").value.trim()); $("#save-panel").innerHTML = `<div><h3>Check your email</h3><p class="sub">We've sent a sign-in link to ${esc($("#save-email").value.trim())}. Open it on this device and your pack is saved to your account.</p></div>`; }
     catch (err) { btn.disabled = false; toast(esc(err.message)); }
   });
+  const sp = $("#save-panel");
+  if (sp) wirePasswordForm(sp, { store, toast: (m) => toast(esc(m)), onConfirm: (email) => { sp.innerHTML = `<div><h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in and your pack is saved.</p></div>`; } });
   $("#save-google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
+}
+// the same save prompt on any other screen that has made something worth keeping (the Tools results: a video's notes,
+// a converted mind map), counted the same way. Only for someone signed out, where accounts are switched on. → shown?
+function mountSavePrompt(slot, where, title, line) {
+  if (!slot || store?.mode === "cloud" || !cloudConfigured()) return false;
+  document.querySelectorAll("#save-panel").forEach((x) => x.remove());   // one at a time: its ids are fixed
+  slot.innerHTML = savePanel(esc(title), esc(line));
+  wireSavePanel(slot);   // the slot it was drawn in (step 15: a panel wires only its own elements)
+  watchSavePrompt(slot.querySelector("#save-panel"), where);   // counted once it's on screen (kit/core/save-prompt.js)
+  return true;
 }
 // once signed in: an easy way to bring a study group along (tagged, so invites show up in first_touch)
 function sharePanel() {
   return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them Gradify. They can turn their own notes into checked flashcards in about a minute, free.</p></div>
-    <button type="button" class="btn btn-light lg btn-sm" id="share-gradify"><span>Share Gradify</span></button></article>`;
+    <button type="button" class="btn btn-light lg btn-sm" id="share-gradify"><span>Share Gradify</span></button>${store?.mode === "cloud" ? `<a class="sub" href="#/invite">Your invite link and friends who joined</a>` : ""}</article>`;
 }
-function wireSharePanel() {
-  $("#share-gradify")?.addEventListener("click", async () => {
-    const url = "https://getgradify.com/?utm_source=invite&utm_medium=share";
+function wireSharePanel(root) {   // the caller's own view
+  root.querySelector("#share-gradify")?.addEventListener("click", async () => {
+    const url = store?.mode === "cloud" ? await myCode(store).then(linkFor).catch(() => "https://getgradify.com/?utm_source=invite&utm_medium=share") : "https://getgradify.com/?utm_source=invite&utm_medium=share";
+    globalThis.gradifyConsent?.event("referral_link_share", { where: "panel" });
     const text = "I'm using Gradify to turn my notes into flashcards. It's free:";
     try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; /* cancelled */ }
     try { await navigator.clipboard.writeText(`${text} ${url}`); toast("Link copied. Paste it in your group chat."); } catch { toast(url); }
   });
 }
 
-// ---------- The Gradify Pro launch offer ----------
-// Shown to learners on Free who came from the campaign link (kit/data/offer.js): a full screen straight after set-up,
-// then a card on Today they can dismiss. Claiming it opens Stripe Checkout with the code already applied.
-const signedIn = () => store?.mode === "cloud";
-function currentOffer({ includeDismissed = false } = {}) {
-  return offerToShow({ plan: ACCESS.enforced ? ACCESS.plan : "free", learner: learnerOf(profile), includeDismissed });
+// a study pack sent as a link (kit/data/share-pack.js): the friend studies it free, then saves it to their own Gradify
+function packShareHtml(n) {
+  return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them this pack. They can study ${n > 60 ? "the first 60" : `all ${n}`} cards free, no account needed, and save them to their own Gradify.</p></div>
+    <button type="button" class="btn btn-light lg btn-sm" id="share-pack"><span>Share this pack</span></button></article>`;
 }
-const OFFER_PERKS = [
-  ["calendar", "Smart Plan autopilot", "Your week planned for you, and kept on track when life gets in the way."],
-  ["trend", "Readiness forecasts", "How ready you are for your exam, and the cards that matter most and are fading first."],
-  ["clock", "Exam preparation", "Timed exams over each part of a course and the whole course, and the complete question bank."],
-  ["bell", "Calendar sync and reminders", "Plan around Google, Apple or Outlook, with reminders even when Gradify is closed."],
-];
-function offerClaimHtml(id) {
-  return signedIn()
-    ? `<button type="button" class="btn btn-primary lg" data-claim id="${id}"><span>Claim my £5 month</span></button>`
-    : `<a class="btn btn-primary lg" href="#/account"><span>Sign in to claim</span></a>`;
-}
-function offerCardHtml() {
-  const o = currentOffer();
-  if (!o) return "";
-  return `<article class="panel glass offer-card" aria-labelledby="offer-card-h">
-    <button type="button" class="offer-x" data-dismiss-offer aria-label="Dismiss the offer">✕</button>
-    <span class="offer-kicker">Launch offer · ends ${esc(OFFER.endsLabel.replace(/ 2026$/, ""))}</span>
-    <h3 id="offer-card-h">Your first month of Gradify Pro for £5</h3>
-    <p class="sub">${esc(offerTerms(PLAN_PRICES.plus.month))} Code <b class="offer-code">${OFFER.code}</b> is applied for you at checkout.</p>
-    <div class="row-actions">${offerClaimHtml("claim-card")}<a class="btn btn-ghost lg btn-sm" href="#/offer"><span>What's in Pro</span></a></div>
-  </article>`;
-}
-async function renderOffer() {
-  const o = currentOffer({ includeDismissed: true });
-  if (!o) { location.replace("#/today"); return; }
-  view.innerHTML = `<section class="offer-page">
-    <span class="offer-kicker">Launch offer · ends ${esc(OFFER.endsLabel)}</span>
-    <h1>Your £5 month of Gradify Pro is ready</h1>
-    <p class="sub">You're set up. Gradify Free is yours to keep. Gradify Pro is the part that organises your learning for you.</p>
-    <ul class="offer-perks">${OFFER_PERKS.map(([ic, t, d]) => `<li class="panel glass">${icon(ic)}<div><b>${esc(t)}</b><span>${esc(d)}</span></div></li>`).join("")}</ul>
-    <div class="panel glass offer-box">
-      <p class="offer-price"><b>£5</b> for your first month</p>
-      <p class="sub">${esc(offerTerms(PLAN_PRICES.plus.month))} Stripe shows the £5 total and the renewal price before you pay.</p>
-      <p class="sub">Code <b class="offer-code">${OFFER.code}</b> is applied for you. One use per person, for your first Gradify Pro subscription.</p>
-      <div class="row-actions">${offerClaimHtml("claim-page")}<a class="btn btn-ghost lg" href="#/new" data-not-now><span>Not now, keep learning free</span></a></div>
-    </div>
-  </section>`;
-  wireOffer(view);
-}
-function wireOffer(root) {
-  root.querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", async () => {
-    const label = b.querySelector("span"), was = label.textContent;
-    b.disabled = true; label.textContent = "Opening Stripe…";
-    // back to the pricing page, which waits for the plan to arrive and says so (or says nothing was charged)
-    try { await startCheckout(store, "plus", "month", "/pricing.html", OFFER.code); }
-    catch (err) { b.disabled = false; label.textContent = was; toast(esc(err.message)); }
-  }));
-  root.querySelector("[data-dismiss-offer]")?.addEventListener("click", (e) => {
-    const shown = storedOffer(Date.now(), learnerOf(profile));   // from this browser or, on another device, the account
-    dismissOffer(shown);
-    if (signedIn() && shown) saveLearner(store, offerForAccount({ ...shown, dismissed: true })).then(async () => { profile = await store.getProfile(); }).catch(() => {});
-    e.currentTarget.closest(".offer-card")?.remove();
-    toast("Hidden. The offer is still on the Gradify Pro page until it ends.");
+function wirePackShare(view, title, cards) {   // the caller's own view
+  view.querySelector("#share-pack")?.addEventListener("click", async () => {
+    const url = await shareLink(title, cards, location.origin.includes("localhost") ? location.origin : "https://getgradify.com");
+    globalThis.gradifyConsent?.event("pack_share", { cards: Math.min(cards.length, 60) });
+    const text = `${title}: flashcards to revise with. Free on Gradify:`;
+    try { if (navigator.share) { await navigator.share({ title, text, url }); return; } } catch { return; /* cancelled */ }
+    try { await navigator.clipboard.writeText(url); toast("Link copied. Paste it in your group chat."); } catch { toast("Couldn't copy the link on this browser."); }
   });
 }
+// #/shared: a pack saved from pack.html becomes the learner's own study pack, then opens
+async function renderShared() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  let raw = null;
+  try { raw = sessionStorage.getItem(PENDING_PACK) || localStorage.getItem(PENDING_PACK); sessionStorage.removeItem(PENDING_PACK); localStorage.removeItem(PENDING_PACK); } catch { /* storage blocked */ }
+  let pack = null; try { pack = cardsFrom({ v: 1, t: JSON.parse(raw).title, c: JSON.parse(raw).cards.map((c) => [c.front, c.back, c.topic]) }); } catch { pack = null; }
+  if (!pack) { view.innerHTML = `<div class="panel glass"><h3>No shared pack to save</h3><p class="sub">Open the link you were sent again, then press “Save to my Gradify”.</p><a class="btn btn-primary lg" href="#/new"><span>Make a pack from my notes</span></a></div>`; return; }
+  const doc = await store.addDocument({ title: pack.title, site: profile.site, file_name: null, pages: null, text: "" });
+  await store.addCards(pack.cards.map((c) => ({ document_id: doc.id, topic: c.topic, front: c.front, back: c.back, kind: "definition", grounded: "bonus" })));
+  globalThis.gradifyConsent?.event("pack_saved", { cards: pack.cards.length });
+  toast(`Saved ${pack.cards.length} cards to your Gradify.`);
+  if (view === routeStage) location.replace(`#/deck/${doc.id}`);   // only while it's still the screen showing: the pack is saved either way
+}
+
+// #/invite: the learner's own invite link and how many friends joined and subscribed (counts only). Rewards are off
+// until the owner switches them on (kit/data/referrals.js REWARDS_ON), so nothing here promises one.
+async function renderInvite() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  if (store?.mode !== "cloud") { view.innerHTML = `<div class="panel glass"><h3>Invite friends</h3><p class="sub">Sign in to get your own invite link.</p><a class="btn btn-primary lg" href="#/account"><span>Sign in</span></a></div>`; return; }
+  const [code, st] = await Promise.all([myCode(store), myStats(store).catch(() => ({ joined: 0, paying: 0, rewarded: 0 }))]);
+  // the progress-gated reward: the server re-checks both sides' checked packs (only once the owner has switched it on)
+  const progress = REWARDS_ON ? progressLine(await myProgress(store).catch(() => null)) : null;
+  const url = linkFor(code);
+  view.innerHTML = `<section class="invite"><h1>Invite friends to Gradify</h1>
+    <p class="sub">Revising is easier together. Send your link: your friends get the same free Gradify, and you can see how many joined.</p>
+    <div class="panel glass invite-link"><input readonly value="${esc(url)}" aria-label="Your invite link"><div class="row-actions"><button type="button" class="btn btn-primary lg" id="inv-share"><span>Share my link</span></button><button type="button" class="btn btn-light lg" id="inv-copy"><span>Copy</span></button></div></div>
+    <div class="deck-stats"><div><b>${st.joined}</b><span>friends joined</span></div><div><b>${st.paying}</b><span>on Gradify Pro</span></div>${REWARDS_ON ? `<div><b>${st.rewarded}</b><span>rewards earned</span></div>` : ""}</div>
+    ${progress ? `<p class="sub" data-ref-progress>${esc(progress)}</p>` : ""}
+    <p class="sub">${REWARDS_ON ? "" : "We only count friends who join through your link. You'll see their number, never who they are."}</p></section>`;
+  const text = "I revise with Gradify: free notes-to-flashcards, revision plans and calculators. Join me:";
+  $("#inv-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(url); toast("Copied. Paste it in your group chat."); globalThis.gradifyConsent?.event("referral_link_copy"); } catch { toast(esc(url)); } });
+  $("#inv-share").addEventListener("click", async () => {
+    globalThis.gradifyConsent?.event("referral_link_share", { where: "invite" });
+    try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${text} ${url}`); toast("Copied. Paste it in your group chat."); } catch { toast(esc(url)); }
+  });
+}
+
+// #/library (your submissions) and #/review (moderators): kit/app/library-views.js
+function renderLibraryRoute(arg, more, view = routeStage) { return renderMyLibrary({ view, store, esc, toast, signedIn: store?.mode === "cloud" }); }
+function renderReviewRoute(arg, more, view = routeStage) { return renderReview({ view, store, esc, toast, signedIn: store?.mode === "cloud" }); }
+// #/import-plan: a timetable made with the free revision timetable generator (tools/revision-timetable-generator/)
+// becomes study blocks in the learner's plan. Checked on the way in; anything already in the plan isn't added twice.
+async function renderImportPlan() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  let raw = null; try { raw = JSON.parse(localStorage.getItem("gradify.import.plan") || "null"); localStorage.removeItem("gradify.import.plan"); } catch { raw = null; }
+  const blocks = (Array.isArray(raw?.blocks) ? raw.blocks : []).filter((b) => /^\d{4}-\d{2}-\d{2}$/.test(b?.day || "") && b.day >= today()
+    && Number.isInteger(b.start_min) && Number.isInteger(b.end_min) && b.start_min >= 0 && b.end_min > b.start_min && b.end_min <= 1440 && typeof b.title === "string").slice(0, 400);
+  if (!blocks.length) { view.innerHTML = `<div class="panel glass"><h3>No timetable to add</h3><p class="sub">Make one with the free revision timetable generator, then press “add this timetable to your Smart Plan”.</p><a class="btn btn-primary lg" href="/tools/revision-timetable-generator/"><span>Make a revision timetable</span></a></div>`; return; }
+  view.innerHTML = '<div class="loading" aria-busy="true"></div>';
+  const have = await store.listBlocks(blocks[0].day, blocks.at(-1).day).catch(() => []);
+  const key = (b) => `${b.day}|${b.start_min}|${String(b.title).trim().toLowerCase()}`, seen = new Set(have.map(key));
+  let added = 0;
+  for (const b of blocks) {
+    if (seen.has(key(b))) continue;
+    try { await store.saveBlock({ day: b.day, start_min: b.start_min, end_min: b.end_min, title: b.title.slice(0, 120), cal: "study" }); added++; seen.add(key(b)); }
+    catch (e) { console.warn("Block not added", e?.message); break; }
+  }
+  globalThis.gradifyConsent?.event("timetable_imported", { blocks: added });
+  toast(added ? `Added ${added} study blocks to your Smart Plan.` : "Your timetable is already in your Smart Plan.");
+  if (view === routeStage) location.replace("#/plan");   // only while it's still the screen showing: the blocks are added either way
+}
+
+// ---------- The retired launch offer ----------
+// The £5 first-month offer was removed (docs/strategy/ROADMAP.md P06: no blanket discounts, no countdowns). Old links
+// to #/offer land on Today. What Pro adds, and what Free keeps, is on pricing.html.
+function renderOffer() { location.replace("#/today"); }
 
 // Onboarding (Lesson System Brief v2, pillar 3; the owner's reference is one question per screen): full screen, a
 // back arrow and a segmented progress bar, one question with large choice cards, and one Continue that lights up once
@@ -406,32 +595,56 @@ function wireOffer(root) {
 // any exam or deadline, and time per week. The goal is inferred from the answers; it saves the same profile fields
 // as before (goal, site, level, exam_date, daily_minutes, and the learner record), so nothing downstream changes.
 async function renderStart(stepArg) {
-  const order = SITE ? ["level", "deadline", "time"] : ["subject", "level", "deadline", "time"];
-  const step = Math.min(Math.max(Number(stepArg) || 1, 1), order.length), kind = order[step - 1], p = profile;
-  picks.site ||= SITE || p.site || ""; picks.level ||= levelFor(picks.site, p);
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  // onboarding without a questionnaire: only what Gradify can't already tell (kit/data/context.js). The subject comes
+  // from the site, or the course the learner opened last; the level from the site when it says (Junior, Youth, Post,
+  // Pro) or what's known; study time starts at a sensible 25 minutes. Each question can be skipped, and every answer
+  // is changeable later in Settings.
+  const p = profile, ctx = await learningContext(p, {}, { subjectName: subjectOf });
+  picks.site ||= SITE || p.site || ctx.course?.site || "";
+  const siteSays = /^(JuniorGradify|YouthGradify|PostGradify|ProGradify)$/.test(picks.site || "");
+  // a fresh profile carries a default level, so a level counts as known only once the learner has answered (a goal is set)
+  const levelKnown = siteSays || Boolean(p.goal && p.level);
+  const order = [...(SITE || ctx.course?.site ? [] : ["subject"]), ...(levelKnown ? [] : ["level"]), "deadline"];
+  if (!order.length) order.push("deadline");
+  const step = Math.min(Math.max(Number(stepArg) || 1, 1), order.length), kind = order[step - 1];
+  // a site that says the level (Junior, Youth, Post, Pro) decides it, even over an older saved answer, since it isn't asked
+  picks.level ||= siteSays ? levelFor(picks.site, {}) : levelFor(picks.site, p);
   if (picks.deadline === undefined) picks.deadline = p.exam_date || (p.goal && !p.exam_date ? "" : undefined);
   picks.week ||= (WEEK.find((w) => w[3] >= Number(p.daily_minutes || 0)) || WEEK[1])[0];
   document.documentElement.classList.add("onb");
   addEventListener("hashchange", () => { if (!/^#\/start/.test(location.hash)) document.documentElement.classList.remove("onb"); }, { once: true });
+  // the questions are asked as a conversation: each one picks up what's already known ("Chemistry it is. …")
+  const spoken = SPOKEN[canonicalSite(picks.site || "")] || "", course = ctx.course?.name && (!SITE || ctx.course.site === SITE) ? ctx.course.name : spoken;
+  const lead = step > 1 && order[step - 2] === "subject" ? (spoken ? `${spoken} it is. ` : "Good choice. ") : step > 1 && order[step - 2] === "level" ? "Got it. " : "";
+  const an = (w) => (/^[aeiou]/i.test(w) ? "an" : "a");
   const card = (val, t, d, ic, on) => `<button type="button" class="onb-card" data-v="${esc(val)}" aria-pressed="${on ? "true" : "false"}">${ic ? `<span class="onb-ic">${icon(ic)}</span>` : ""}<b>${esc(t)}</b>${d ? `<span>${esc(d)}</span>` : ""}</button>`;
   const Q = {
-    subject: ["What do you want to learn first?", "You can add more subjects later.",
+    subject: ["What would you like to learn first?", "Pick one to start with. You can add more whenever you like.",
       `<div class="onb-cards">${POPULAR.map((n) => SITES.find((x) => x.n === n)).filter(Boolean).map((x) => card(x.n, subjectOf(x.n), x.who, x.i, picks.site === x.n)).join("")}</div>
        <label class="onb-search"><span class="sr-only">Search every subject</span><input id="onb-q-search" type="search" placeholder="Something else? Search, e.g. history, maths, nursing" autocomplete="off"></label>
        <div class="onb-cards onb-more" hidden>${SITES.filter((x) => x.n !== "Klerio" && !POPULAR.includes(x.n)).map((x) => card(x.n, subjectOf(x.n), x.who, x.i, picks.site === x.n).replace('class="onb-card"', `class="onb-card" data-s="${esc((subjectOf(x.n) + " " + x.n + " " + x.d).toLowerCase())}"`)).join("")}</div>`, () => picks.site],
-    level: ["What level are you studying at?", "So explanations and questions are pitched right.", `<div class="onb-cards">${ONB_LEVELS.map(([v, t, d, ic]) => card(v, t, d, ic, picks.level === v)).join("")}</div>`, () => picks.level],
-    deadline: ["Do you have an exam or deadline?", "Gradify plans backwards from it. No date? You'll learn at your own pace.",
-      `<div class="onb-cards">${card("yes", "Yes, I have a date", "An exam, an assessment or a deadline", "calendar", picks.deadline !== undefined && picks.deadline !== "")}${card("no", "No deadline", "I'm learning at my own pace", "sparkles", picks.deadline === "")}</div>
-       <label class="onb-date" ${picks.deadline ? "" : "hidden"}><span>When is it?</span><input type="date" id="onb-date" min="${today()}" value="${esc(picks.deadline || "")}"></label>`, () => picks.deadline === "" || Boolean(picks.deadline)],
+    level: [`${lead}What level are you studying ${course && !lead ? esc(course) : ""} at?`.replace("  ", " "), "So explanations and questions land at the right depth.", `<div class="onb-cards">${ONB_LEVELS.map(([v, t, d, ic]) => card(v, t, d, ic, picks.level === v)).join("")}</div>`, () => picks.level],
+    deadline: [`${lead}Is there ${course ? `${an(course)} ${esc(course)} exam` : "an exam or deadline"} coming up?`, "If there is, Gradify works backwards from the date. If not, you'll go at your own pace.",
+      `<div class="onb-cards">${card("yes", "Yes, there's a date", "An exam, an assessment or a deadline", "calendar", picks.deadline !== undefined && picks.deadline !== "")}${card("no", "Not right now", "I'll learn at my own pace", "route", picks.deadline === "")}</div>
+       <div class="onb-date" ${picks.deadline !== undefined && picks.deadline !== "" ? "" : "hidden"}><label><span>When is it?</span><input type="date" id="onb-date" min="${today()}" value="${esc(picks.deadline || "")}"></label><p class="onb-echo" aria-live="polite">${esc(untilText(picks.deadline, { short: true }))}</p></div>`, () => picks.deadline === "" || Boolean(picks.deadline)],
     time: ["How much time do you have each week?", "Your plan uses what you really have. You can change it any time.", `<div class="onb-cards">${WEEK.map(([v, t, d]) => card(v, t, d, "clock", picks.week === v)).join("")}</div>`, () => Boolean(picks.week)],
   }[kind];
+  // on the first screen, say what was worked out instead of asking it
+  const levelName = !order.includes("level") ? ONB_LEVELS.find(([v]) => v === picks.level)?.[1] || "" : "";
+  const fromCourse = !order.includes("subject") && !SITE && ctx.course?.name;
+  const knew = fromCourse ? `Starting with ${esc(ctx.course.name)}, the course you opened last${levelName ? `, at ${esc(levelName.toLowerCase())} level` : ""}.`
+    : [!order.includes("subject") && picks.site ? subjectOf(picks.site) : "", levelName].filter(Boolean).length ? `Already set from where you are: ${esc([!order.includes("subject") && picks.site ? subjectOf(picks.site) : "", levelName].filter(Boolean).join(", "))}.` : "";
+  const known = step === 1 && knew ? `<p class="onb-known">${icon("check")}<span>${knew} Change it any time in Settings.</span></p>` : "";
   view.innerHTML = `<section class="onb-screen" aria-labelledby="onb-q">
     <div class="onb-top"><a class="onb-back" href="${step > 1 ? `#/start/${step - 1}` : "#/today"}" aria-label="${step > 1 ? "Back" : "Leave set-up"}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <ol class="onb-prog" aria-label="Question ${step} of ${order.length}">${order.map((_, k) => `<li class="${k < step - 1 ? "done" : k === step - 1 ? "here" : ""}"></li>`).join("")}</ol></div>
-    <div class="onb-head"><span class="onb-mascot" aria-hidden="true">${icon("sparkles")}</span><div><h1 id="onb-q" tabindex="-1">${Q[0]}</h1><p>${Q[1]}</p></div></div>
+    <div class="onb-head"><span class="onb-mascot" aria-hidden="true">${icon("sparkles")}</span><div class="onb-say"><h1 id="onb-q" tabindex="-1">${Q[0]}</h1><p>${Q[1]}</p>${known}</div></div>
     ${Q[2]}
     <div class="onb-foot"><button type="button" class="btn btn-primary lg onb-go" ${Q[3]() ? "" : "disabled"}>${step === order.length ? "Start learning" : "Continue"}</button>
-      <button type="button" class="onb-skip" id="skip">Skip for now</button></div>
+      <button type="button" class="onb-skip" id="next-skip">Skip this question</button>
+      <button type="button" class="onb-skip" id="skip">Skip set-up</button></div>
   </section>`;
   const go = view.querySelector(".onb-go"), ready = () => { go.disabled = !Q[3](); };
   view.querySelector("#onb-q").focus({ preventScroll: true });
@@ -444,29 +657,39 @@ async function renderStart(stepArg) {
     else { const d = view.querySelector(".onb-date"); d.hidden = v !== "yes"; picks.deadline = v === "yes" ? (view.querySelector("#onb-date").value || null) : ""; if (v === "yes") view.querySelector("#onb-date").focus(); }
     ready();
   }));
-  view.querySelector("#onb-date")?.addEventListener("input", (e) => { picks.deadline = e.target.value || null; ready(); });
+  const dateIn = view.querySelector("#onb-date");
+  if (dateIn) {
+    wireDateShortcuts(dateIn, { kind: "deadline" });
+    dateIn.addEventListener("input", (e) => { picks.deadline = e.target.value || null; view.querySelector(".onb-echo").textContent = untilText(e.target.value, { short: true }); ready(); });
+  }
   view.querySelector("#onb-q-search")?.addEventListener("input", (e) => {
     const q = e.target.value.trim().toLowerCase(), more = view.querySelector(".onb-more"); more.hidden = !q;
     more.querySelectorAll(".onb-card").forEach((b) => { b.hidden = q && !b.dataset.s.includes(q); });
   });
   $("#skip").addEventListener("click", async () => { await saveLearner(store, { skipped_at: new Date().toISOString() }); profile = await store.getProfile(); document.documentElement.classList.remove("onb"); location.hash = "#/today"; });
+  // skipping one question keeps going with a sensible default (no deadline: own pace; level: from the site)
+  $("#next-skip").addEventListener("click", () => { if (kind === "deadline") picks.deadline = ""; go.disabled = false; go.click(); });
   go.addEventListener("click", async () => {
     if (go.disabled) return;
     if (step < order.length) { location.hash = `#/start/${step + 1}`; return; }
     go.disabled = true;
     const site = picks.site || SITE || "UnderGradify", patch = onboardingPatch({ site, level: picks.level, deadline: picks.deadline || null, week: picks.week });
+    if (!p.daily_minutes) patch.daily_minutes = 25;   // not asked: a sensible start, changeable in Settings
     profile = await store.saveProfile(patch);
     const l = learnerOf(profile);
     await saveLearner(store, { subjects: [...new Set([...l.subjects, site])], prior: { [site]: l.prior[site] || "new" }, prefs: l.prefs, onboarded_at: l.onboarded_at || new Date().toISOString(), skipped_at: null });
     profile = await store.getProfile();
     document.documentElement.classList.remove("onb");
     academicFromStart = ["undergraduate", "postgraduate"].includes(patch.level) && !/^(JuniorGradify|YouthGradify)$/.test(site);
-    location.hash = academicFromStart ? "#/academic/1" : currentOffer() ? "#/offer" : "#/new";
+    location.hash = academicFromStart ? "#/academic/1" : "#/new";
   });
 }
 
 // ---------- Add notes ----------
 async function renderNew(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  // its own elements only: an opening of New that a newer one has replaced wires the form it drew (off the page), never the newer one's
+  const $ = (sel, el = view) => el.querySelector(sel);
   const s = siteOf(profile.site);
   // Gradify AI reads the notes only when it's switched on for this learner, not just because they're signed in
   const user = store.mode === "cloud" && (await store.user());
@@ -474,14 +697,15 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub">Upload a PDF of your notes or paste them. Gradify turns them into flashcards checked against what you wrote, in about a minute.</p>
+    <p class="sub"><b>Checked, not generated.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b>Drop a PDF here or choose a file</b><em>PDF, .txt or .md · one lecture or topic works best</em></span></label>
+      ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF, PowerPoint or text file</span></b><em>PDF, PowerPoint (.pptx), .txt or .md · one lecture or topic works best</em></span></label>
       <label class="sr-only" for="text">Or paste your notes</label>
-      <textarea id="text" rows="8" placeholder="…or paste your notes here"></textarea>
-      <label class="title-field"><span>Title</span><input id="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
+      <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
+      <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
       <div class="row-actions"><button class="btn btn-primary lg" type="submit" id="go"><span>Make my study pack</span></button><button type="button" class="btn btn-ghost lg" id="sample"><span>Try sample notes</span></button></div>
       <p class="sub" id="status" aria-live="polite"></p>
     </form></section>`;
@@ -503,7 +727,7 @@ async function renderNew(arg) {
       }
       pages = (text.match(/\f/g) || []).length || null;
       status.textContent = text.trim() ? `Read ${text.trim().split(/\s+/).length.toLocaleString("en-GB")} words from ${file.name}.` : "This PDF has no selectable text, so Gradify can't read it on this device. Paste your notes in instead.";
-    } catch { status.textContent = "Couldn't read that file. Try a PDF with selectable text, or a .txt file."; }
+    } catch (err) { status.textContent = /pptx|\.ppt\b/i.test(file.name) && err?.message ? err.message : "Couldn't read that file. Try a PDF with selectable text, a .pptx, or a .txt file."; }
   }
   $("#file").addEventListener("change", (e) => take(e.target.files[0]));
   const drop = $("#drop");
@@ -516,11 +740,35 @@ async function renderNew(arg) {
   view.querySelector("[data-sample-top]")?.addEventListener("click", () => { $("#sample").click(); $("#upload").requestSubmit(); });
   // a quick note sent here to become flashcards (kit/notes/jot.js)
   { const d = takePackDraft(); if (d) { $("#text").value = d.text; $("#title").value = d.title; status.textContent = "Your note is ready. Press “Make my study pack”."; } }
+  // a file or notes chosen on a landing page (/pdf-to-flashcards/ …, kit/data/handoff.js): ready here, no second upload
+  takeHandoff().then(async (h) => {
+    if (!h) return;
+    if (h.file) await take(h.file);
+    else if (h.text) { $("#text").value = h.text; status.textContent = "Your notes are ready. Press “Make my study pack”."; }
+    if (h.title && !$("#title").value) $("#title").value = h.title;
+    if (h.file && $("#text").value.trim()) status.textContent += " Press “Make my study pack”.";
+    $("#go")?.scrollIntoView({ block: "center" });
+  }).catch(() => {});
+  // working sent from a free calculator (/tools/…): #/new?title=…&text=… (assets/tools-plan.js, "turn this working into flashcards")
+  { const q = new URLSearchParams(location.hash.split("?")[1] || ""), t = q.get("text"); if (t) { $("#text").value = t.slice(0, 4000); $("#title").value = (q.get("title") || "").slice(0, 120); status.textContent = "Your calculation is ready. Press “Make my study pack” to turn it into flashcards."; } }
+  // pasted notes are kept as a draft (an accidental reload doesn't lose them), and the same notes made into a set before
+  // are noticed before making another (kit/ui/forms.js, kit/data/importer.js fingerprint)
+  const notesDraft = autosave($("#upload"), "notes:new");
+  let again = false;
   $("#upload").addEventListener("submit", async (e) => {
     e.preventDefault();
     const text = $("#text").value.trim();
     const title = $("#title").value.trim() || "My notes";
-    if (!text && !pdfBase64) { status.textContent = "Add a file or paste some notes first."; return; }
+    if (!text && !pdfBase64) { status.textContent = "Add a file or paste some notes first."; $("#text").focus(); return; }
+    const fp = text.length > 40 ? fingerprint(text) : null, made = fp ? readJsonSafe("gradify.made", {})[fp] : null;
+    if (made && !again) {
+      const still = (await store.listDocuments().catch(() => [])).some((d) => d.id === made.id);
+      if (still) {
+        status.innerHTML = `You made <a href="#/deck/${esc(made.id)}">${esc(made.title)}</a> from these same notes on ${esc(fmtDate(made.at.slice(0, 10), { day: "numeric", month: "long" }))}. <button type="button" class="gx-link" id="make-again">Make another set anyway</button>`;
+        $("#make-again").addEventListener("click", () => { again = true; $("#upload").requestSubmit(); });
+        return;
+      }
+    }
     const btn = $("#go");
     btn.disabled = true;
     btn.querySelector("span").textContent = ai ? "Gradify AI is reading your notes…" : "Making your pack…";
@@ -537,11 +785,16 @@ async function renderNew(arg) {
       await store.logActivity({ site: profile.site, kind: "pack", xp: 15, detail: { title: doc.title, cards: out.cards.length } });
       // dates in the notes become plan items
       for (const d of out.pack.dates || []) if (d.date && d.date >= today()) await store.saveBlock({ day: d.date, start_min: 9 * 60, end_min: 9 * 60 + 30, title: d.what, cal: d.kind === "exam" ? "exam" : "deadline" });
+      // Google Analytics, with consent (kit/core/consent.js): the activation step, a pack made from the learner's own notes
+      try { globalThis.gradifyConsent?.event("notes_pack_completed", { cards: out.cards.length, engine: out.engine, checked: Math.round((out.cards.filter((c) => c.grounded === "yes").length / out.cards.length) * 100) }); } catch { /* analytics off */ }
       complete("Study pack ready", { sub: `${out.cards.length} cards from ${doc.title}` });
       if (out.notice) toast(esc(out.notice));
       record(store, { event: "pack_made", site: profile.site, concept: doc.id, source: out.engine, detail: { cards: out.cards.length, title: doc.title.slice(0, 120) } });
+      store.logEvidence?.({ event: "pack_completed", site: profile.site, card: "learn", grade: "self", ref: `doc:${doc.id}`, metrics: { items: out.cards.length }, detail: { title: doc.title.slice(0, 120) } });
       setTimeout(() => offerInstall({ reason: "Revise this pack anywhere: get the Gradify app for iPhone, iPad and Mac." }), 2600);
       logEvent({ act: "created", href: `${location.pathname}#/deck/${doc.id}`, title: doc.title, kind: "pack", where: `Study pack · ${out.cards.length} flashcards` });
+      notesDraft.clear();
+      if (fp) { const log = readJsonSafe("gradify.made", {}); log[fp] = { id: doc.id, title: doc.title || title, at: new Date().toISOString() }; try { localStorage.setItem("gradify.made", JSON.stringify(Object.fromEntries(Object.entries(log).slice(-200)))); } catch { /* fine */ } }
       location.hash = `#/deck/${doc.id}`;
     } catch (err) {
       status.textContent = err.message;
@@ -558,11 +811,38 @@ const GROUNDED = {
   no: ["bad", "Couldn't find this in your notes. Check it"],
   bonus: ["info", "Extra from Gradify AI, not in your notes"],
 };
+// The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with this pack
+// (kit/app/pro-preview.js): its Smart Plan dates, readiness and a timed test, with the reverse trial if they haven't
+// had it. "Not now" rests it for 7 days. Only when Pro is on sale and plans are enforced for this learner.
+const UPSELL_KEY = "gradify.upsell.deck", SEASON_KEY = "gradify.upsell.season";
+function deckUpgradeHtml(n, title = "this pack", packs = 1) {
+  const offer = packOffer({ onSale: PLUS_ON_SALE, enforced: ACCESS.enforced, plan: ACCESS.plan, cloud: store.mode === "cloud", cards: n, trialUsed: ACCESS.trialUsed, restedAt: Number(readJsonSafe(UPSELL_KEY, 0)) || 0 });
+  if (!offer) return "";
+  return packPreviewHtml({ n, title, offer, first: packs <= 1, plan: packPlan(n, { examDate: profile.exam_date, minutes: profile.daily_minutes || 25 }), exam: packExam(n) }, { icon, esc, price: `£${PLAN_PRICES.plus.month / 100}/month` });
+}
+const proDeps = (where, restKey) => ({ store, toast, esc, startCheckout, forgetAccess, where, restKey, onStarted: async () => { ACCESS = await access(store, { fresh: true }); route(); } });
+// Today, while the reverse trial runs: how long is left, said once, calmly (no countdown to a sale)
+function trialBannerHtml() {
+  const t = ACCESS.plan === "plus" ? trialLine(ACCESS.trialEnds) : null;
+  return t ? `<p class="sub pp-trial" role="status">${icon("sparkles")}${esc(t.line)}${t.days <= 2 ? ` <a href="/pricing.html" data-cta="trial-keep">Keep Pro</a>` : ""}</p>` : "";
+}
+// Today, with an exam 1 day to 6 weeks away: what Pro's timed mocks and readiness forecast are for (kit/app/pro-preview.js)
+function examSeasonCardHtml() {
+  const e = examSeason({ onSale: PLUS_ON_SALE, enforced: ACCESS.enforced, plan: ACCESS.plan, cloud: store.mode === "cloud", examDate: profile.exam_date, trialUsed: ACCESS.trialUsed, restedAt: Number(readJsonSafe(SEASON_KEY, 0)) || 0 });
+  return e ? examSeasonHtml(e, { icon, esc }) : "";
+}
+function wireDeckUpgrade(view) { wireProPreview(view, proDeps("deck", UPSELL_KEY)); }   // the deck's own view
 async function renderDeck(id) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const docs = await store.listDocuments();
   const doc = docs.find((d) => d.id === id);
-  if (!id || !doc) return renderNotes();
+  if (!id || !doc || hiddenPacks.has(id)) return renderNotes(view);
   const [cards, pack] = await Promise.all([store.listCards({ documentId: id }), store.getPack(id)]);
+  // another screen opened while this one's cards loaded: it neither draws nor registers its page actions there
+  if (view !== routeStage) return;
+  // after a save or an edit, draw this set again, but only while it's still the screen showing
+  const redraw = () => (view === routeStage ? renderDeck(id) : undefined);
   const st = pack?.stats || {};
   const flagged = cards.filter((c) => c.grounded === "no" || c.grounded === "partly");
   const due = cards.filter((c) => isDue(c) && !c.suspended);
@@ -581,10 +861,12 @@ async function renderDeck(id) {
       <div class="${flagged.length ? "warn" : ""}"><b>${flagged.length}</b><span>to check</span></div>
       <div><b>${cards.filter(isLearned).length}</b><span>learned</span></div>
     </div>
+    ${deckUpgradeHtml(cards.length, doc.title, docs.length)}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it schedules these cards and your next ones around it. About a minute.") : ""}
     ${store.mode !== "cloud" && cloudConfigured() ? savePanel(`Save these ${cards.length} cards to your free account`, "Keep this pack on every device, and let Gradify plan your revision around your exam.") : ""}
-    ${store.mode === "cloud" ? sharePanel() : ""}
-    ${(pack?.pack?.unclear || []).length ? `<div class="unclear panel glass"><b>${icon("bell")}Gradify AI noticed</b><ul>${pack.pack.unclear.map((u) => `<li>${esc(u)}</li>`).join("")}</ul></div>` : ""}
+    ${cards.length ? packShareHtml(cards.length) : sharePanel()}
+    ${publishPanelHtml({ signedIn: store.mode === "cloud", title: doc.title, n: cards.length, esc })}
+    ${(pack?.pack?.unclear || []).length ? `<div class="unclear panel glass"><b>${icon("bell")}Unclear in your notes</b><ul>${pack.pack.unclear.map((u) => `<li>${esc(u)}</li>`).join("")}</ul></div>` : ""}
     ${flagged.length ? `<p class="sub">Cards marked <span class="g-pill warn">to check</span> couldn't be fully matched to your notes. Edit them, regenerate them or delete them before you revise.</p>` : ""}
     <div class="deeper panel glass">
       <div><b>${icon("brain")}Explain and apply</b>
@@ -595,8 +877,12 @@ async function renderDeck(id) {
       <button type="button" class="btn btn-ghost lg btn-sm danger" id="del-deck"><span>Delete these notes</span></button></div>
     ${topics.map((t) => `<h3 class="topic-h">${esc(t)}</h3><div class="card-list">${cards.filter((c) => (c.topic || "Cards") === t).map(cardRow).join("")}</div>`).join("")}
   </section>`;
-  wireSavePanel();
-  wireSharePanel();
+  wireSavePanel(view);
+  watchSavePrompt($("#save-panel"), "deck");   // counted once it's on screen (kit/core/save-prompt.js)
+  wireSharePanel(view);
+  wirePackShare(view, doc.title, cards);
+  if (view.querySelector("#lib-panel")) loadCatalogue().then((catalogue) => wirePublishPanel({ view, store, cards, catalogue, toast, esc }));
+  wireDeckUpgrade(view);
   // what this set goes with: the lessons on the same topic in every course, and whatever the learner linked it to
   retitle(makeRid("pack", id), doc.title);
   {
@@ -609,13 +895,37 @@ async function renderDeck(id) {
     const c = cards.find((x) => x.id === el.dataset.id); if (!c) continue;
     mountResourceActions(el.querySelector(".c-actions"), () => resource(makeRid("card", c.id), { title: c.front.length > 90 ? `${c.front.slice(0, 89)}…` : c.front, sub: `Flashcard · ${doc.title}`, href: `${location.pathname}#/deck/${id}?card=${c.id}` }), { store: async () => store, app: location.pathname, where: "afterbegin", label: "This card: more actions" });
   }
+  // what this set can do, in the page's ••• menu and on the keyboard ("." then R, D, E, X; F2; ⌘⌫)
+  setPageOps({
+    ...(/^kb:/.test(doc.file_name || "") ? {} : { rename: () => renameInPlace(view.querySelector(".deck-head h1"), doc.title, async (t) => { await store.renameDocument(id, t); doc.title = t; retitle(makeRid("pack", id), t); }, { label: "Name of this flashcard set" }) }),
+    duplicate: () => duplicatePacks([doc]),
+    // the cards as they are now (one may have been deleted on this page since it was drawn)
+    export: async () => { const now = await store.listCards({ documentId: id }).catch(() => cards); download(fileName(doc.title, "csv"), cardsCsv(now), "text/csv"); toast(`Downloaded ${now.length} cards as a spreadsheet (CSV).`); },
+    delete: () => deletePacks([doc], { leave: true }),
+  });
+  // several cards at once (bulk editing): give them a topic, move them to another set, mark them checked, or delete them
+  if (cards.length > 1) {
+    // the Select toggle sits with the set's other tools, so it's found where cards are added, not as a row of its own
+    const head = view.querySelector("#add-card");
+    const pick = (ids) => cards.filter((c) => ids.includes(c.id));
+    const again = () => redraw();
+    mountMultiSelect(view.querySelector(".deck"), { item: ".c-row", key: (el) => el.dataset.id, name: (el) => el.querySelector(".c-front")?.textContent || "", toggleHost: head, toggleWhere: "afterend", actions: [
+      { id: "topic", label: "Set topic…", icon: "flag", run: (ids) => bulkTopic(pick(ids), topics.filter((t) => t !== "Cards"), again) },
+      { id: "move", label: "Move to a set…", icon: "inbox", run: (ids) => bulkMove(pick(ids), id, again) },
+      { id: "ok", label: "Mark checked", icon: "check", run: async (ids) => { const xs = pick(ids), was = xs.map((c) => [c.id, c.grounded, c.edited]); await Promise.all(xs.map((c) => store.updateCard(c.id, { grounded: "yes", edited: true }))); undoable(`Marked ${xs.length} cards as checked.`, async () => { await Promise.all(was.map(([cid, g, ed]) => store.updateCard(cid, { grounded: g, edited: ed }))); again(); }, { label: "checked" }); again(); } },
+      { id: "delete", label: "Delete", icon: "trash", run: (ids) => { const xs = pick(ids); deferredDelete({ html: `Deleted ${xs.length} cards.`, label: `${xs.length} cards`,
+        hide: () => xs.forEach((c) => { const el = view.querySelector(`.c-row[data-id="${CSS.escape(c.id)}"]`); if (el) el.hidden = true; }),
+        restore: () => again(),
+        commit: async () => { for (const c of xs) { await store.deleteCard(c.id); forget(makeRid("card", c.id), { href: `${location.pathname}#/deck/${id}?card=${c.id}` }); } } }); } },
+    ] });
+  }
   const list = view.querySelector(".deck");
   list.addEventListener("click", async (e) => {
     const row = e.target.closest(".c-row");
     const act = e.target.closest("[data-act]")?.dataset.act;
     if (e.target.closest("#add-card")) {
       const [c] = await store.addCards([{ document_id: id, topic: "My cards", front: "New question", back: "Answer", kind: "definition", grounded: "bonus", edited: true }]);
-      await renderDeck(id);
+      await redraw();
       const el = view.querySelector(`[data-id="${c.id}"]`);
       el?.querySelector('[data-act="edit"]').click();
       return;
@@ -630,24 +940,15 @@ async function renderDeck(id) {
           .filter((c) => !have.has(c.front.trim().toLowerCase()));
         if (!fresh.length) {
           toast(store.mode === "cloud" ? "No new questions this time. Try again, or add your own." : "These notes don't give Gradify enough to write new explain or apply questions on this device. Sign in to use Gradify AI, or add your own.");
-          renderDeck(id); return;
+          redraw(); return;
         }
         await store.addCards(fresh.map((c) => ({ document_id: id, topic: c.topic, front: c.front, back: c.back, kind: c.kind, source_quote: c.sourceQuote, source_page: c.sourcePage, grounded: c.grounded })));
         toast(`Added ${fresh.length} ${fresh.length === 1 ? "question" : "questions"}.`);
-        renderDeck(id);
-      } catch (err) { toast(esc(err.message)); renderDeck(id); }
+        redraw();
+      } catch (err) { toast(esc(err.message)); redraw(); }
       return;
     }
-    if (e.target.closest("#del-deck")) {
-      if (!confirm(`Delete “${doc.title}” and its ${cards.length} cards? This can't be undone.`)) return;
-      await store.deleteDocument(id);
-      // the set and its cards are gone: so are their links, collection places, notes, schedules and pins
-      forget(makeRid("pack", id), { href: `${location.pathname}#/deck/${id}` });
-      for (const c of cards) forget(makeRid("card", c.id), { href: `${location.pathname}#/deck/${id}?card=${c.id}` });
-      toast("Deleted.");
-      location.hash = "#/library";
-      return;
-    }
+    if (e.target.closest("#del-deck")) { deletePacks([doc], { leave: true }); return; }
     if (!row || !act) return;
     const card = cards.find((c) => c.id === row.dataset.id);
     if (act === "edit") {
@@ -655,7 +956,7 @@ async function renderDeck(id) {
       row.querySelector(".c-body").innerHTML = `<label><span>Type</span><select class="e-kind">${[["definition", "Recall"], ["cloze", "Fill the gap"], ["why", "Explain why"], ["apply", "Apply it"]].map(([k, l]) => `<option value="${k}" ${(card.kind === k || (k === "definition" && !["cloze", "why", "apply"].includes(card.kind))) ? "selected" : ""}>${l}</option>`).join("")}</select></label><label><span>Question</span><textarea class="e-front" rows="2">${esc(card.front)}</textarea></label><label><span>Answer</span><textarea class="e-back" rows="3">${esc(card.back)}</textarea></label>
         <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" data-act="save"><span>Save</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-act="cancel"><span>Cancel</span></button></div>`;
       row.querySelector(".e-front").focus();
-    } else if (act === "cancel") renderDeck(id);
+    } else if (act === "cancel") redraw();
     else if (act === "save") {
       const front = row.querySelector(".e-front").value.trim(), back = row.querySelector(".e-back").value.trim();
       if (!front || !back) { toast("A card needs a question and an answer."); return; }
@@ -664,13 +965,13 @@ async function renderDeck(id) {
       await store.updateCard(card.id, { front, back, edited: true, kind: kind === "definition" && card.kind === "reverse" ? "reverse" : kind, grounded: card.grounded === "no" || card.grounded === "partly" ? "bonus" : card.grounded });
       toast("Saved.");
       logEvent({ act: "edited", href: `${location.pathname}#/deck/${id}`, title: view.querySelector("h1")?.textContent?.trim() || "A study pack", kind: "pack", where: "Study pack · flashcards", n: 1, unit: "cards" });
-      renderDeck(id);
+      redraw();
     } else if (act === "regen") {
       e.target.closest("button").disabled = true;
       try {
         const next = await regenerateCard({ card, notes: doc.text || "", store });
         await store.updateCard(card.id, { ...next, edited: true });
-        renderDeck(id);
+        redraw();
       } catch (err) { toast(esc(err.message)); e.target.closest("button").disabled = false; }
     } else if (act === "del") {
       await store.deleteCard(card.id);
@@ -679,7 +980,7 @@ async function renderDeck(id) {
       toast("Card deleted.");
     } else if (act === "ok") {
       await store.updateCard(card.id, { grounded: "yes", edited: true });
-      renderDeck(id);
+      redraw();
     }
   });
 }
@@ -711,15 +1012,114 @@ function cardRow(c) {
   </article>`;
 }
 
+// ---------- several cards at once ----------
+function bulkTopic(xs, topics, after) {
+  const m = openModal({ title: `Topic for ${xs.length} cards`, body: `<form class="cx-edit"><label><span>Topic</span><input name="topic" list="bt-list" maxlength="80" required placeholder="e.g. Cell structure" value="${esc(xs.every((c) => c.topic === xs[0].topic) ? xs[0].topic || "" : "")}"><datalist id="bt-list">${topics.map((t) => `<option value="${esc(t)}">`).join("")}</datalist></label>${topics.length ? `<p class="gx-org-sug">${topics.slice(0, 8).map((t) => `<button type="button" class="gx-chip" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</p>` : ""}</form>`,
+    actions: [{ label: "Cancel" }, { label: "Set topic", primary: true, run: () => { go(m.box.querySelector("[name=topic]").value); return false; } }] });
+  const go = async (t) => {
+    const topic = String(t || "").trim().slice(0, 80); if (!topic) { m.box.querySelector("[name=topic]").focus(); return false; }   // the dialog stays open
+    const was = xs.map((c) => [c.id, c.topic]);
+    await Promise.all(xs.map((c) => store.updateCard(c.id, { topic })));
+    m.close?.(); undoable(`Set the topic of ${xs.length} cards to <b>${esc(topic)}</b>.`, async () => { await Promise.all(was.map(([cid, tp]) => store.updateCard(cid, { topic: tp }))); after(); }, { label: topic });
+    after();
+  };
+  m.box.addEventListener("click", (e) => { const b = e.target.closest("[data-t]"); if (b) go(b.dataset.t); });
+  m.box.addEventListener("submit", (e) => { e.preventDefault(); go(m.box.querySelector("[name=topic]").value); });
+  setTimeout(() => m.box.querySelector("input")?.focus(), 40);
+}
+async function bulkMove(xs, from, after) {
+  const docs = (await store.listDocuments()).filter((d) => d.id !== from && !hiddenPacks.has(d.id));
+  if (!docs.length) { toast("There's no other set to move them to. Make one from Add notes or Import first."); return; }
+  const m = openModal({ title: `Move ${xs.length} cards to…`, body: `<form class="cx-edit"><label><span>Set</span><select name="to">${docs.map((d) => `<option value="${esc(d.id)}">${esc(d.title)}</option>`).join("")}</select></label><p class="sub">Their progress moves with them.</p></form>`,
+    actions: [{ label: "Cancel" }, { label: "Move them", primary: true, run: async () => {
+      const to = m.box.querySelector("[name=to]").value, name = docs.find((d) => d.id === to)?.title || "the set";
+      await Promise.all(xs.map((c) => store.updateCard(c.id, { document_id: to })));
+      undoable(`Moved ${xs.length} cards to <a href="#/deck/${esc(to)}">${esc(name)}</a>.`, async () => { await Promise.all(xs.map((c) => store.updateCard(c.id, { document_id: from }))); after(); }, { label: name });
+      after();
+    } }] });
+  combobox(m.box.querySelector("[name=to]"), { placeholder: "Type a set's name" });
+}
+
 // ---------- All notes ----------
-async function renderNotes() {
-  const [docs, cards, reviews, L] = await Promise.all([store.listDocuments(), store.listCards(), store.listReviews(400), learnerAcross()]);
+// ---------- flashcard sets: delete (with Undo), duplicate ----------
+// A deleted set is hidden at once and really deleted once its notice has gone, so Undo needs nothing rebuilt.
+const hiddenPacks = new Set();
+function deletePacks(docs, { leave = false } = {}) {
+  const ids = docs.map((d) => d.id), one = docs.length === 1;
+  deferredDelete({
+    html: one ? `Deleted <b>${esc(docs[0].title)}</b>.` : `Deleted ${docs.length} flashcard sets.`, label: one ? docs[0].title : `${docs.length} flashcard sets`,
+    hide: () => { ids.forEach((x) => hiddenPacks.add(x)); if (leave) location.hash = "#/library"; else route(); },
+    restore: () => { ids.forEach((x) => hiddenPacks.delete(x)); route(); },
+    commit: async () => {
+      // every set is tried even if one fails; the ones that couldn't be deleted come back (restore), the rest are gone
+      let failed = 0;
+      for (const id of ids) {
+        try {
+          // if the cards can't be listed the set isn't deleted: their links, places, notes and pins would be left behind
+          const cards = await store.listCards({ documentId: id });
+          // into Recently deleted first (kit/data/organise.js, this device, 30 days): the set, its cards and where
+          // each card had got to, so restoring it brings back the learning too
+          const [full, pack] = await Promise.all([store.getDocument(id).catch(() => null), store.getPack(id).catch(() => null)]);
+          toTrash({ kind: "pack", label: full?.title || docs.find((d) => d.id === id)?.title || "Flashcard set", n: cards.length,
+            payload: { doc: { title: full?.title, site: full?.site, file_name: full?.file_name ?? null, pages: full?.pages ?? null, text: String(full?.text || "").slice(0, 100_000) },
+              pack: pack ? { engine: pack.engine, model: pack.model, pack: pack.pack, stats: pack.stats } : null,
+              cards: cards.map(({ id: _i, user_id: _u, document_id: _d, created_at: _c, ...rest }) => rest) } });
+          await store.deleteDocument(id);
+          // the set and its cards are gone: so are their links, collection places, notes, schedules and pins
+          forget(makeRid("pack", id), { href: `${location.pathname}#/deck/${id}` });
+          for (const c of cards) forget(makeRid("card", c.id), { href: `${location.pathname}#/deck/${id}?card=${c.id}` });
+          hiddenPacks.delete(id);
+        } catch (e) { failed++; console.warn("delete", e); }
+      }
+      if (failed) throw new Error(`${failed} of ${ids.length} stayed`);
+    },
+  });
+}
+/** a deleted set back from Recently deleted, with its cards and their progress (Collections › Recently deleted) */
+async function restorePack(entry) {
+  const { doc, pack, cards = [] } = entry.payload || {};
+  const made = await store.addDocument({ title: doc?.title || entry.label, site: doc?.site, file_name: doc?.file_name ?? null, pages: doc?.pages ?? null, text: doc?.text || "" });
+  try {
+    if (pack) await store.addPack({ document_id: made.id, ...pack });
+    if (cards.length) await store.addCards(cards.map((c) => ({ ...c, document_id: made.id })));
+  } catch (err) { await store.deleteDocument(made.id).catch(() => {}); throw err; }
+  return made;
+}
+/** a copy of each set with its cards (progress starts again: the copy is for changing, not a second schedule) */
+async function duplicatePacks(docs) {
+  // each copy is counted as soon as it exists, so one that fails half-way (its cards not added) is taken away again
+  // rather than left as a set with no cards
+  const made = [];
+  try {
+    for (const d of docs) {
+      const [full, pack, cards] = await Promise.all([store.getDocument(d.id), store.getPack(d.id), store.listCards({ documentId: d.id })]);
+      const copy = await store.addDocument({ title: `${d.title} (copy)`.slice(0, 200), site: d.site, file_name: null, pages: full?.pages ?? null, text: full?.text || "" });
+      made.push(copy);
+      if (pack) await store.addPack({ document_id: copy.id, engine: pack.engine, model: pack.model, pack: pack.pack, stats: pack.stats });
+      if (cards.length) await store.addCards(cards.map((c) => ({ document_id: copy.id, topic: c.topic, front: c.front, back: c.back, kind: c.kind, source_quote: c.source_quote ?? null, source_page: c.source_page ?? null, grounded: c.grounded, edited: Boolean(c.edited) })));
+    }
+    undoable(made.length === 1 ? `Made <a href="#/deck/${made[0].id}">${esc(made[0].title)}</a>.` : `Made ${made.length} copies.`, async () => { for (const c of made) await store.deleteDocument(c.id); route(); }, { label: made.length === 1 ? made[0].title : `${made.length} copies` });
+    if (made.length === 1 && location.hash.startsWith("#/deck/")) location.hash = `#/deck/${made[0].id}`; else route();
+  } catch (err) {
+    for (const c of made) await store.deleteDocument(c.id).catch(() => {});
+    toast(`Couldn't duplicate ${docs.length === 1 ? "it" : "them"}: ${esc(err.message || "try again")}. Nothing was copied.`);
+    route();
+  }
+}
+
+async function renderNotes(view = routeStage) {   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  const [allDocs, cards, reviews, L] = await Promise.all([store.listDocuments(), store.listCards(), store.listReviews(400), learnerAcross()]);
+  // another screen opened while these loaded: this opening leaves the page, and its selection, alone
+  if (view !== routeStage) return;
+  const docs = allDocs.filter((d) => !hiddenPacks.has(d.id));
+  stopMultiSelect();   // drawn again: the last selection ends, whether or not this one offers selecting
   const courseCards = (L?.courses || []).filter((c) => c.cards || c.revisit);
   // each deck's bar is its topics' mastery, weighted by how many cards each topic has
   const topics = topicProfiles(cards, reviews);
   const masteryOf = (docId) => { const ts = topics.filter((t) => t.documentId === docId), n = ts.reduce((a, t) => a + t.cards, 0); return n ? ts.reduce((a, t) => a + t.mastery * t.cards, 0) / n : 0; };
   view.innerHTML = `<section class="notes">
-    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("layers")}Library</span><h1>Your library</h1><p class="sub">Your own notes and their flashcards, and the flashcards and questions you're revising in each Gradify course.</p></div><a class="btn btn-primary lg" href="#/new"><span>+ Add notes</span></a></div>
+    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("layers")}Library</span><h1>Your library</h1><p class="sub">Your own notes and their flashcards, and the flashcards and questions you're revising in each Gradify course.</p></div><span class="row-actions"><a class="btn btn-ghost lg" href="#/import"><span>${icon("upload")} Import flashcards</span></a><a class="btn btn-primary lg" href="#/new"><span>+ Add notes</span></a></span></div>
     ${jotStripHtml()}
     ${courseCards.length ? `<h2 class="lo-h">From your courses</h2><div class="lo-grid">${courseCards.map((c) => `<article class="panel glass course-card"><div class="cc-top"><span class="cc-site">${esc(c.site)}</span></div><h3>${esc(c.name)}</h3>
       <p class="sub">${c.cards} flashcard${c.cards === 1 ? "" : "s"}${c.dueCards ? ` · ${c.dueCards} due` : " · nothing due"}${c.revisit ? ` · ${c.revisit} question${c.revisit === 1 ? "" : "s"} to revisit` : ""}</p>
@@ -730,35 +1130,58 @@ async function renderNotes() {
       const due = cs.filter((c) => isDue(c)).length;
       const s = siteOf(d.site);
       const m = masteryOf(d.id);
-      return `<a class="doc panel glass" href="#/deck/${d.id}" style="--c:#${s.c};--tile:${tile(s.c)};--ink:${ink(s.c)}"><span class="doc-g3d" data-g3d="${esc(d.title)}" data-g3d-size="52" data-g3d-site="${esc(d.site || profile.site || "Gradify")}" data-g3d-unique></span><b>${esc(d.title)}</b>
+      return `<a class="doc panel glass" href="#/deck/${d.id}" data-doc="${d.id}" style="--c:#${s.c};--tile:${tile(s.c)};--ink:${ink(s.c)}"><span class="doc-g3d" data-g3d="${esc(d.title)}" data-g3d-size="52" data-g3d-site="${esc(d.site || profile.site || "Gradify")}" data-g3d-unique></span><b>${esc(d.title)}</b>
         <span class="sub">${cs.length} cards · ${due ? `${due} due` : "nothing due"} · ${fmtDate(d.created_at)}</span><span class="goal-bar" title="${Math.round(m * 100)}% mastery"><i style="width:${Math.round(m * 100)}%"></i></span></a>`;
     }).join("")}</div>` : actionCard({ cls: "empty-action", kicker: "Start here", title: "No study packs yet", why: "Add a PDF or paste your notes, or turn a quick note into one, and Gradify makes flashcards from them.", iconSvg: icon("upload"), actions: [{ label: "Add notes", icon: "upload", href: "#/new" }] })}
   </section>`;
   wireJotStrip(view);
+  // select several sets and act on them together
+  const grid = view.querySelector(".doc-grid");
+  if (grid && docs.length > 1) {
+    const pick = (ids) => docs.filter((d) => ids.includes(d.id));
+    const packRes = (d) => resource(makeRid("pack", d.id), { title: d.title, sub: "Flashcard set", href: `${location.pathname}#/deck/${d.id}` });
+    const head = document.createElement("div"); head.className = "gx-ms-head"; grid.before(head);
+    mountMultiSelect(grid, { item: ".doc", key: (el) => el.dataset.doc, name: (el) => el.querySelector("b")?.textContent || "", toggleHost: head, actions: [
+      { id: "save", label: "Save to a folder", icon: "inbox", run: (ids) => saveMany(pick(ids).map(packRes)) },
+      { id: "tag", label: "Tag…", icon: "flag", run: (ids) => tagDialog(pick(ids).map(packRes)) },
+      { id: "dup", label: "Duplicate", icon: "copy", run: (ids) => duplicatePacks(pick(ids)) },
+      { id: "export", label: "Export", icon: "download", run: async (ids) => { const cs = cards.filter((c) => ids.includes(c.document_id)); download(fileName(ids.length === 1 ? pick(ids)[0].title : "gradify-flashcards", "csv"), cardsCsv(cs), "text/csv"); toast(`Downloaded ${cs.length} cards as a spreadsheet (CSV).`); } },
+      { id: "delete", label: "Delete", icon: "trash", run: (ids) => deletePacks(pick(ids)) },
+    ] });
+  }
 }
 routes.library = renderNotes;
 // Gradify Notes (kit/notes/kb): the knowledge base, loaded when opened. It reads the rest of the hash itself.
-routes.notes = async () => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
-routes.jot = (arg) => renderJot(view, arg, { toast });
+routes.notes = async (arg, more, view) => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
+routes.jot = (arg, more, view) => renderJot(view, arg, { toast });
 // Tools (kit/tools): the lesson search, mind map creator, flashcard creator and notes converter, loaded when opened
-routes.tools = async () => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING });
+routes.tools = async (arg, more, view) => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING, savePrompt: mountSavePrompt });
 
 // ---------- Revision session ----------
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point
 // to misconceptions), then see the answer and rate it.
 const SURE_BUTTONS = [["sure", "I know it", "J"], ["unsure", "Not sure", "K"], ["guess", "No idea", "L"]];
 async function renderStudy(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   // #/study/<deck id>, or #/study/t:<topic key> for a targeted practice session on one topic
   const topicKey = arg?.startsWith("t:") ? decodeURIComponent(arg.slice(2)) : null;
   // #/study/kb:<rem id>|<mode>: cards from Gradify Notes (kit/notes/kb/view-study.js studyQueue)
   const kbSpec = arg?.startsWith("kb:") ? decodeURIComponent(arg.slice(3)) : null;
+  // #/study/min:<n>: a micro-session, the due cards that fit in n minutes (2, 5, 10…), for when there's only a moment
+  const minSpec = arg?.startsWith("min:") ? Math.max(1, Math.min(60, Number(arg.slice(4)) || 5)) : null;
+  // #/study/card:<id>: just one card (Today's 10-second win, kit/intel/daily.js tenSecondWin)
+  const oneCard = arg?.startsWith("card:") ? decodeURIComponent(arg.slice(5)) : null;
+  if (minSpec || oneCard) arg = null;
   const deckId = kbSpec ? null : topicKey ? topicKey.split("|")[0] : arg;
   // Free: 5 flashcard sets in all (kit/data/limits.js), once Pro is on sale
   const { gate, lockedHtml } = await import("../data/limits.js");
   if (!(await gate("flashcards", deckId || (kbSpec ? "notes" : "due"), { store, pricing: PRICING }))) { view.innerHTML = lockedHtml("flashcards", { pricing: PRICING }); return; }
   const all = await store.listCards(deckId ? { documentId: deckId } : {});
   let queue, practice = false, topicName = null, kb = null;
-  if (kbSpec) {
+  if (oneCard) {
+    queue = all.filter((c) => String(c.id) === oneCard); practice = true;
+  } else if (kbSpec) {
     kb = await (await import("../notes/kb/view-study.js")).studyQueue(kbSpec, all);
     ({ queue, practice } = kb); topicName = kb.label;
   } else if (topicKey) {
@@ -770,7 +1193,8 @@ async function renderStudy(arg) {
     practice = !queue.length && deckId;
     if (practice) queue = [...all].sort(() => Math.random() - 0.5);
   }
-  const cap = Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
+  // a session fits the learner's daily time, or the few minutes they chose (a micro-session: at least 3 cards)
+  const cap = minSpec ? Math.max(3, Math.round((minSpec * 60) / SEC_PER_CARD)) : Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
   // Intelligence 3.0 card order (kit/intel/order.js): fading and important cards first, foundations before what
   // builds on them, sure-but-wrong cards early, new cards capped, topics interleaved, fitted to the learner's minutes.
   // Practice and topic sessions keep their own order.
@@ -779,8 +1203,10 @@ async function renderStudy(arg) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
-      queue = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: profile.daily_minutes || 20 }).queue;
-      ordered = true;
+      const fitted = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || profile.daily_minutes || 20 }).queue;
+      // a slow learner's two minutes can fit no card by the estimate: then it's still the due cards, a few of them,
+      // not "all caught up"
+      if (fitted.length) { queue = fitted; ordered = true; }
     } catch (e) { console.warn("Card ordering fell back to due date", e); }
   }
   // image occlusion cards from Gradify Notes show their image
@@ -790,9 +1216,10 @@ async function renderStudy(arg) {
   // the ledger: the session starts, and a snapshot of what the learner knew, to see what changed by the end
   const before = queue.length && !practice ? learnerMemory({ cards: all, reviews: await store.listReviews(400) }) : null;
   let finished = false, answeredSoFar = 0;
+  if (queue.length) sessionSound(learnerOf(profile), true);   // the Study Soundscape, if the learner chose it (Wellbeing card)
   if (queue.length) record(store, { event: "session_started", site: profile.site, concept: topicKey, source: practice ? "practice" : topicKey ? "topic" : "due", detail: { cards: queue.length } });
   if (queue.length) globalThis.gradifyConsent?.event("flashcard_session_start", { cards: queue.length, mode: practice ? "practice" : topicKey ? "topic" : "due" });   // Google Analytics, with consent (kit/core/consent.js)
-  addEventListener("hashchange", () => { if (!finished && answeredSoFar) record(store, { event: "session_abandoned", site: profile.site, concept: topicKey, detail: { answered: answeredSoFar, of: queue.length } }); }, { once: true });
+  addEventListener("hashchange", () => { if (!finished) sessionSound(learnerOf(profile), false); if (!finished && answeredSoFar) record(store, { event: "session_abandoned", site: profile.site, concept: topicKey, detail: { answered: answeredSoFar, of: queue.length } }); }, { once: true });
   if (!queue.length) {
     view.innerHTML = actionCard({ cls: "empty-action", kicker: "Nothing due", title: topicKey ? "No cards in this topic" : "All caught up", iconSvg: icon("check"),
       why: kb ? "Nothing here is due right now. Practise all of them from the document's Practise button, or come back later." : "Nothing is due right now. Add more notes, or come back later.",
@@ -836,7 +1263,7 @@ async function renderStudy(arg) {
     glassIcons(view, profile.site || "Gradify").catch(() => {});
   };
   const rate = async (r) => {
-    haptic(r === "again" ? "warn" : r === "easy" ? "success" : "select");
+    haptic(r === "again" ? "incorrect" : "correct");
     const c = queue[i];
     // in a topic session, cards that aren't due yet only move if you've forgotten them
     const reschedule = !practice && (!topicKey || !c.reps || isDue(c) || r === "again");
@@ -848,7 +1275,7 @@ async function renderStudy(arg) {
     if (!practice) {
       if (reschedule) await store.updateCard(c.id, next);
       await store.addReview({ card_id: c.id, rating: r, interval_days: next.interval_days ?? null, ms: Date.now() - t0, confidence: sure, mode: reschedule ? "scheduled" : "practice" });
-      if (r === "again" && !again.includes(c.id)) { again.push(c.id); queue.push({ ...c, ...next }); }
+      if (r === "again" && !again.includes(c.id) && (!minSpec || queue.length < cap)) { again.push(c.id); queue.push({ ...c, ...next }); }   // a short session stays short: the rest come back when due
     }
     i++; shown = false; sure = null; attempt = ""; grade = null; t0 = Date.now();
     if (i >= queue.length) return finish();
@@ -858,29 +1285,32 @@ async function renderStudy(arg) {
     removeEventListener("keydown", keys);
     const answered = Object.values(results).reduce((a, b) => a + b, 0);
     xp += 10;
-    await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
-    finished = true;
+    const act = await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
+    finished = true; sessionSound(learnerOf(profile), false);
+    // the evidence ledger, silently: no "saved" pop-up (the wallet is a mirror, not a reward)
+    if (!practice && answered && act?.id != null) store.logEvidence?.({ event: "drill_completed", site: profile.site, card: "learn", grade: "self", ref: `act:${act.id}`, metrics: { items: answered, accuracy: Math.round((1 - results.again / answered) * 1000) / 1000 }, detail: topicName ? { topic: String(topicName).slice(0, 120) } : null });
     logEvent({ act: "studied", href: `${location.pathname}${deckId ? `#/deck/${deckId}` : "#/study"}`, title: topicName || "Flashcards", kind: "flashcards", where: practice ? "Flashcards · practice" : "Flashcards", n: answered, unit: "cards" });
     record(store, { event: "session_finished", site: profile.site, concept: topicKey, detail: { answered, ...results } });
     globalThis.gradifyConsent?.event("flashcard_session_complete", { cards: answered, practice: Boolean(practice) });
     if (before) { const after = learnerMemory({ cards: await store.listCards(deckId ? { documentId: deckId } : {}), reviews: await store.listReviews(400) }); for (const e of stageEvents(before, after, profile.site)) record(store, e); }
-    // tick off today's review block in the plan
-    const blocks = await store.listBlocks(today(), today());
+    // tick off today's review block in the plan, once nothing is left due (a few minutes' session isn't the whole review)
+    const stillDue = (await store.listCards()).some((c) => isDue(c) && !c.suspended);
+    const blocks = stillDue ? [] : await store.listBlocks(today(), today());
     for (const b of blocks) if (b.auto && !b.done && /review/i.test(b.title)) await store.saveBlock({ ...b, done: true });
     profile = await store.getProfile();
     const s = await stats();
     const right = answered - results.again;
-    complete("Session complete", { sub: `${answered} ${answered === 1 ? "card" : "cards"} · +${Math.min(xp, 500)} XP` });
+    complete("Session complete", { sub: `${answered} ${answered === 1 ? "card" : "cards"}${document.documentElement.dataset.aGame === "hide" ? "" : ` · +${Math.min(xp, 500)} XP`}` });   // no points when they're hidden
     setTimeout(() => offerInstall({ reason: "Your next reviews will be ready tomorrow. Get the Gradify app for iPhone, iPad and Mac." }), 1900);
     view.innerHTML = `<section class="done-screen">
       <div class="done-burst">${icon("check")}</div>
       <h1>Session done</h1>
-      <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time · +${Math.min(xp, 500)} XP</p>
+      <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time<span class="g-pts"> · +${Math.min(xp, 500)} XP</span></p>
       <div class="deck-stats">
-        <div><b>${s.streak}</b><span>day streak ${icon("flame")}</span></div>
+        <div class="g-pts"><b>${s.momentum.n}/${s.momentum.of}</b><span>days, last fortnight</span></div>
         <div><b>${s.learned.length}</b><span>cards learned</span></div>
         <div><b>${s.due.length}</b><span>still due</span></div>
-        <div><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
+        <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
       </div>
       <div class="rate-sum">${RATINGS.map((r) => `<span class="r-${r}"><b>${results[r]}</b>${r}</span>`).join("")}</div>
       ${topicKey ? `<div class="row-actions"><a class="btn btn-primary lg" href="#/topic/${encodeURIComponent(topicKey)}"><span>See ${esc(topicName)}'s mastery</span></a><a class="btn btn-ghost lg" href="#/today"><span>Back to Today</span></a></div>`
@@ -897,7 +1327,11 @@ async function renderStudy(arg) {
   };
   // listeners last only as long as this session; otherwise a second session in the same visit
   // would also answer for the first
-  const session = new AbortController();
+  // a newer opening has started while this one loaded: it doesn't take the keyboard (it's drawing off the page)
+  if (view !== routeStage) return;
+  // and the earlier session stops answering: Undo can open the same study screen again without the address changing
+  studySession?.abort();
+  const session = studySession = new AbortController();
   addEventListener("keydown", keys, { signal: session.signal });
   addEventListener("hashchange", () => session.abort(), { once: true });
   view.addEventListener("click", (e) => {
@@ -928,7 +1362,7 @@ async function boardData() {
   const [s, L, G] = await Promise.all([stats(), learnerAcross().catch(() => null), journeySummary({ store }).catch(() => null)]);
   const M = await model({ autoMove: false });
   const xp = G ? G.xp : s.xp, lv = levelOf(xp);
-  return { m: M, s, G, L, streak: G ? G.streak : s.streak, xp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
+  return { m: M, s, G, L, mo: G?.momentum || s.momentum, xp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
 }
 // one flashcard answered outside a session (the Quick flashcards widget): the same records a session makes for it
 async function reviewOne(c, r, ms = null) {
@@ -941,6 +1375,24 @@ async function reviewOne(c, r, ms = null) {
   await store.logActivity({ site: profile.site, kind: "review", xp: r === "again" ? 1 : 2, detail: { cards: 1, from: "widget" } });
   logEvent({ act: "studied", href: `${location.pathname}#/study`, title: "Flashcards", kind: "flashcards", where: "Quick flashcards", n: 1, unit: "cards" });
 }
+// Micro-sessions and gentle recovery, on Today. After three or more days away, a calm welcome back that starts small
+// (no backlog to clear, nothing to catch up on in one go). Otherwise, when cards are due, a short
+// "Got a few minutes?" row: each choice is a review that fits that time (#/study/min:<n>), done in one tap.
+// Pure apart from the dismissed day, kept on this device.
+const WB_KEY = "gradify.welcomeback";
+export function microHtml(s, now = Date.now()) {
+  if (!s.cards.length) return "";
+  const days = Object.keys(s.byDay || {}).sort(), last = days.at(-1);
+  const away = last ? Math.floor((new Date(dayKey(now)) - new Date(last)) / DAY) : 0;
+  let dismissed = ""; try { dismissed = localStorage.getItem(WB_KEY) || ""; } catch { /* none */ }
+  const fits = (m) => Math.min(s.due.length, Math.max(3, Math.round((m * 60) / SEC_PER_CARD)));
+  // after 3+ days away, Today's Restart card speaks (kit/app/daily-views.js); the minutes row waits for another day
+  if (away >= 3 && dismissed !== dayKey(now)) return "";
+  if (!s.due.length) return "";
+  return `<div class="micro micro-row" role="group" aria-labelledby="micro-h"><span id="micro-h" class="micro-k">Got a few minutes?</span>
+    ${[2, 5, 10].map((m) => `<a class="cp-pill" href="#/study/min:${m}">${m} min <small>${fits(m)} ${fits(m) === 1 ? "card" : "cards"}</small></a>`).join("")}</div>`;
+}
+
 function heatmap(byDay, weeks = 16) {
   const end = new Date(); const start = new Date(+end - (weeks * 7 - 1) * DAY);
   start.setDate(start.getDate() - ((start.getDay() + 6) % 7));
@@ -955,17 +1407,93 @@ function heatmap(byDay, weeks = 16) {
 // Set-up, offered and never imposed: someone who hasn't said what they're working towards sees this card (on Today and
 // under a new study pack); nothing is put in front of the screen they asked for (route()).
 function setupNudgeHtml(why) {
-  return actionCard({ tag: "aside", cls: "setup-nudge", kicker: "Your next step", title: "Want Gradify to plan your revision?", why, iconSvg: icon("calendar"), actions: [{ label: "Plan my revision", icon: "calendar", href: "#/start" }] });
+  return actionCard({ tag: "aside", cls: "setup-nudge", kicker: "Your next step", title: "Want Gradify to plan your revision?", why, iconSvg: icon("calendar"), actions: [{ label: "Set up my study space", icon: "calendar", href: "#/welcome/1" }] });
 }
 
+// ---------- one question at a time, and unfinished forms (docs/FORMS.md) ----------
+// Instead of a long set-up form: the single next thing worth knowing (kit/data/context.js nextQuestion), asked on
+// Today, answerable in one tap, skippable, and changeable later in Settings. Never asked twice once answered or skipped.
+async function contextAskInto(slot) {
+  if (!slot || needsSetup(profile)) return;
+  const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
+  const q = nextQuestion(ctx, { dismissed: dismissedQuestions() });
+  if (!q) { slot.innerHTML = ""; return; }
+  // the design system's action card, asking in a sentence, answered in place
+  const course = ctx.course?.name || ctx.subject;
+  const title = q.key === "examDate" ? (course ? `When's your ${course} exam?` : q.q) : q.key === "board" ? (course ? `Which board is your ${course} exam with?` : q.q) : q.q;
+  const actions = q.key === "examDate" || q.key === "examPassed" ? [{ label: "No exam: at my own pace", icon: "route", soft: true, attrs: "data-none" }, { label: "Not now", soft: true, attrs: "data-skip" }]
+    : q.key === "board" ? [{ label: "Not sure", soft: true, attrs: 'data-board=""' }, { label: "Not now", soft: true, attrs: "data-skip" }]
+    : [{ label: "Choose a subject", icon: "book", href: "#/start" }, { label: "Not now", soft: true, attrs: "data-skip" }];
+  slot.innerHTML = actionCard({ tag: "aside", cls: "ctx-q", kicker: "One quick question", title, why: q.why, iconSvg: icon(q.key === "board" ? "badge" : "calendar"), art: false, actions });
+  const text = slot.querySelector(".g-action-text"), acts = slot.querySelector(".g-action-buttons");
+  if (q.key === "examDate" || q.key === "examPassed") {
+    acts.insertAdjacentHTML("beforebegin", `<form class="ctx-q-form"><label><span class="sr-only">Exam date</span><input type="date" name="d" min="${today()}" required></label><button class="g-act" type="submit"><span>Save</span></button><p class="ctx-q-echo" aria-live="polite"></p></form>`);
+    const date = text.querySelector("input[type=date]"), echo = text.querySelector(".ctx-q-echo");
+    wireDateShortcuts(date, { kind: "deadline" });
+    // say back what the date means, so the answer feels heard
+    date.addEventListener("change", () => { echo.textContent = untilText(date.value); });
+    text.querySelector(".ctx-q-form").addEventListener("submit", async (e) => { e.preventDefault(); if (!date.value) { date.focus(); return; } profile = await store.saveProfile({ exam_date: date.value, goal: profile.goal === "curious" ? "exam" : profile.goal || "exam" }); done(`Saved: your plan works back from ${fmtDate(date.value, { day: "numeric", month: "long" })}. Change it any time in Settings.`); });
+  } else if (q.key === "board") {
+    acts.insertAdjacentHTML("beforebegin", `<div class="ctx-q-chips gx-sugg" role="group" aria-label="Exam boards">${Object.entries(BOARD_NAMES).map(([k, n]) => `<button type="button" data-board="${k}">${esc(n)}</button>`).join("")}</div>`);
+  }
+  async function done(msg) { dismissQuestion(q.key); if (msg) toast(msg, { tone: "ok" }); await contextAskInto(slot); }
+  slot.onclick = async (e) => {
+    if (e.target.closest("[data-skip]")) { done(); return; }
+    if (e.target.closest("[data-none]")) { profile = await store.saveProfile({ exam_date: null, goal: "curious" }); done("Saved: learning at your own pace. Add an exam date any time in Settings."); return; }
+    const b = e.target.closest("[data-board]"); if (b) { await saveLearner(store, { board: b.dataset.board || null }); profile = await store.getProfile(); done(b.dataset.board ? `Saved: ${BOARD_NAMES[b.dataset.board]}. Search and specifications show its content first.` : ""); }
+  };
+}
+// says back what an exam date means, so the answer feels heard: "That's 6 weeks away: …"
+function untilText(v, { short = false } = {}) {
+  const days = v ? Math.round((Date.parse(`${v}T12:00`) - Date.now()) / 864e5) : 0;
+  if (days <= 0) return "";
+  const when = `That's ${days === 1 ? "tomorrow" : days < 14 ? `${days} days away` : `${Math.round(days / 7)} weeks away`}`;
+  return short ? `${when}.` : `${when}: your plan will aim to finish a little before it.`;
+}
+// drafts this device kept of forms left part-way (autosave in kit/ui/forms.js): where to finish them
+const DRAFT_PLACES = [[/^plan:block$/, "A study block", "#/plan"], [/^goal:new$/, "A new goal", "#/goal/new"], [/^goal:(.+)$/, "Changes to a goal", (m) => `#/goal/edit/${encodeURIComponent(m[1])}`], [/^notes:new$/, "Notes for flashcards", "#/new"], [/^import$/, "A flashcard import", "#/import"]];
+async function draftsInto(slot) {
+  if (!slot) return;
+  const { drafts, dropDraft } = await import("../ui/forms.js");
+  const list = Object.entries(drafts()).map(([k, d]) => { const p = DRAFT_PLACES.find(([re]) => re.test(k)); if (!p) return null; const m = k.match(p[0]); return { k, label: p[1], href: typeof p[2] === "function" ? p[2](m) : p[2], title: d.v.title || "", t: d.t }; }).filter(Boolean).sort((a, b) => b.t - a.t);
+  if (!list.length) { slot.innerHTML = ""; return; }
+  // one quiet line, only when something was left part-way: carry on, or let it go
+  const d = list[0];
+  slot.innerHTML = `<p class="drafts-line">${icon("pencil")}<span>You left ${esc(d.label.toLowerCase())}${d.title ? ` (“${esc(d.title)}”)` : ""} part-way.${list.length > 1 ? ` <small>And ${list.length - 1} more.</small>` : ""}</span><a class="gx-link" href="${esc(d.href)}">Carry on</a><button type="button" class="gx-link" data-drop="${esc(d.k)}">Discard</button></p>`;
+  slot.onclick = (e) => { const b = e.target.closest("[data-drop]"); if (b) { dropDraft(b.dataset.drop); draftsInto(slot); } };
+}
+
+// the lesson the learner was last in (gradify.recent), as a pathway's context: for Today's one-tap pathway starts
+let pathsPanel = null;
+function lastLessonCtx() {
+  let list = []; try { list = JSON.parse(localStorage.getItem("gradify.recent") || "[]"); } catch { /* none */ }
+  const r = list.find((x) => /#\/lesson\/[\w-]+/.test(x?.href || "")); if (!r) return null;
+  const u = new URL(r.href, location.href), lesson = u.hash.match(/#\/lesson\/([\w-]+)/)[1];
+  return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
+}
+// the questions missed in the last week (latest answer "again"), newest first: for Today's 10-second win
+function missedLately(cards, reviews, now = Date.now()) {
+  const last = new Map();
+  for (const r of reviews) { const t = Date.parse(r.at || r.created_at); if (now - t < 7 * DAY && (!last.has(r.card_id) || t > last.get(r.card_id).t)) last.set(r.card_id, { t, again: r.rating === "again" }); }
+  const byId = new Map(cards.map((c) => [c.id, c]));
+  return [...last].filter(([, v]) => v.again).sort((a, b) => b[1].t - a[1].t).map(([id]) => byId.get(id)).filter((c) => c && !c.suspended);
+}
+const accuracyOf = (reviews) => (reviews.length >= 10 ? reviews.filter((r) => r.rating !== "again").length / reviews.length : null);
 async function renderToday() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
+  // Quiet Mode: nothing is expected today, so Today is just that (kit/app/daily-views.js)
+  if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
+  // the First Minute (kit/app/studio-views.js): a 2-second breath and one line, once a day, only if turned on
+  firstMinute(learnerOf(profile), async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); });
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
   const allowance = store.mode === "cloud" ? myAllowance(store).then((u) => u.map((x) => ({ ...x, label: AI_ALLOWANCES.find((a) => a.feature === x.feature)?.label || x.feature }))) : null;
   const site = siteOf(profile.site);
-  // level and streak as the Journey works them out (rest days included), so every screen agrees
-  const gxp = G ? G.xp : s.xp, streakDays = G ? G.streak : s.streak;
+  // level and Momentum as the Journey works them out, so every screen agrees
+  const gxp = G ? G.xp : s.xp, mo = G?.momentum || s.momentum;
   const lv = levelOf(gxp), into = gxp - xpForLevel(lv), need = xpForLevel(lv + 1) - xpForLevel(lv);
   const examIn = profile.exam_date ? Math.ceil((new Date(profile.exam_date) - new Date(today())) / DAY) : null;
   const mins = Math.ceil((s.due.length * SEC_PER_CARD) / 60);
@@ -997,23 +1525,46 @@ async function renderToday() {
   const hour = new Date().getHours();
   const courses = L?.courses || [];
   const examCourse = courses.find((c) => c.examDate) || null;
-  const cockpitCtx = { s, reviews, blocks: ahead, docs: s.docs, profile, examIn, mins, topicHref, studyHref, allowance };
+  const cockpitCtx = { s, reviews, blocks: ahead, docs: s.docs, profile, examIn, mins, topicHref, studyHref, allowance, store, onDone: async (b) => { await blockDone(b); rerender(); } };
   const M = await model();
   // course steps from every site; steps from the learner's own notes are already in "what to do next"
   const acrossNext = (L?.next || []).filter((x) => x.site);
   // nothing to revise and no course yet: the welcome card is the whole job, so nothing else competes with it
   const firstRun = !s.cards.length && !courses.length;
   // the widget board: its data (also rebuilt for one widget's refresh: boardData) and the learner's widgets, in order
-  const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
+  const boardD = { m: M, s, G, L, mo, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
+  // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
+  // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
+  const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
+  if (mine !== routeSeq) return;
+  const X = spineContext({ s, m: M, profile, learner: learnerOf(profile), reviews });
+  updateFab(X);
+  // a Fallow after a Season: the daily loop rests and the wallet is the main surface (kit/wallet/seasons.js)
+  if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
+  // Gradify Intelligence: one question at most (kit/intel/state.js), and on Sunday evening the week's insight in the Compass
+  const offerNow = firstRun ? null : todayOffer(X, M), sgNow = firstRun ? null : (() => { try { return todaySignals(X, M, { taken: Boolean(offerNow) }); } catch (e) { console.warn("Signals", e); return null; } })();
+  const frame = firstRun ? null : framing(Date.now(), { examIn });
+  const insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
-      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? ` · ${streakDays}-day streak` : ""}.` : "Nice to have you here."}</p></div>
-      ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
-    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
-    ${offerCardHtml()}
+      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p>${frame ? `<p class="small muted lo-frame">${esc(frame)}</p>` : ""}</div>
+      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
+    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
+    ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
+    ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
+    ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
+    ${sgNow?.oneThing ? oneThingHtml(M.prio?.items?.[0]) : ""}
+    ${offerHtml(offerNow) || signalsHtml(sgNow)}
+    ${sgNow?.microGoal ? microGoalHtml(sgNow.microGoal, sgNow.progress) : ""}
+    ${firstRun ? "" : `<a class="panel glass sw-entry" href="#/swipe">${icon("layers")}<span><b>Learn swipe</b><span class="small muted">10 quick items, then it stops. Every answer counts.</span></span></a>`}
+    ${microHtml(s)}
+    ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
+    ${trialBannerHtml()}
+    ${examSeasonCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
+    <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
     ${ACCESS.has("calendar") ? notifyAskHtml(M) : ""}
     ${ACCESS.has("intelligence") ? `${briefingHtml(M, { made: M.made || [] })}
@@ -1023,7 +1574,13 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
-  wireOffer(view);
+  contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
+  pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
+  wireDailyLoop(view, apctx()); haptic("home");
+  wireIntelOffer(view, offerNow, spineCtx(X, { reviews }));
+  if (sgNow) wireSignals(view.firstElementChild, { sg: sgNow, intel: () => intelOf(learnerOf(profile)), saveIntel, store, rerender, toast, minutes: M.dailyMinutes }); wireInsight(view, insightNow, spineCtx(X, { reviews }));
+  wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
+  view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);
   wirePlanner(view, M);
   wireIntel(view, M, { store, toast, rerender });
@@ -1148,11 +1705,13 @@ function wireGoalActions(goals) {
     if (act === "resume") return changeGoal(g, { status: "active", done_at: null });
     if (act === "done") return changeGoal(g, { status: "done", done_at: new Date().toISOString(), pinned: false }, "Goal complete. Well done.");
     if (act === "archive") return changeGoal(g, { status: "archived", pinned: false }, "Archived.");
-    if (act === "delete") { if (!confirm(`Delete "${g.title}"? This can't be undone.`)) return; await store.deleteGoal(g.id); toast("Deleted."); route(); }
+    if (act === "delete") { if (!(await confirmDestructive({ title: `Delete "${g.title}"?`, body: "The goal and its progress go for good. (Archive it instead to keep it out of the way.)", confirm: "Delete the goal" }))) return; await store.deleteGoal(g.id); toast("Deleted."); route(); }
   }));
 }
 
 async function renderGoals() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const { goals, progress, unavailable } = await loadGoals();
   const by = (st) => goals.filter((g) => g.status === st);
   const active = [...by("active")].sort((a, b) => (b.pinned - a.pinned) || ((progress[a.id].daysLeft ?? 9999) - (progress[b.id].daysLeft ?? 9999)));
@@ -1172,6 +1731,8 @@ routes.goals = renderGoals;
 
 // create or edit one goal
 async function renderGoalForm(arg, more = []) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   // #/goal/new, or #/goal/edit/<id> (the id arrives as the route's next part)
   const mode = arg || "new", id = more[0] || "";
   const goals = await store.listGoals().catch(() => []);
@@ -1225,7 +1786,25 @@ async function renderGoalForm(arg, more = []) {
     form.querySelector('[data-needs="per_week"]').hidden = hm !== "per_week";
   };
   form.addEventListener("change", show); show();
+  // forms that don't get in the way (kit/ui/forms.js): a new goal starts on the course being studied; deadlines have
+  // quick dates; the long course list is searchable; what's written is kept as a draft until it's saved
+  if (!g) { const ctx = await learningContext(profile, {}, { subjectName: subjectOf }); if (ctx.course?.slug && [...form.course.options].some((o) => o.value === ctx.course.slug)) form.course.value = ctx.course.slug; if (ctx.examDate && !form.target_date.value) form.target_date.placeholder = ctx.examDate; }
+  wireDateShortcuts(form.target_date, { kind: "deadline" });
+  combobox(form.course, { placeholder: "Type a course" });
+  validate(form);
   const stepRow = (t = "") => `<li data-id="" data-done=""><label><input type="checkbox"> <input class="gf-step" value="${esc(t)}" maxlength="120" aria-label="Step"></label><button type="button" class="icon-btn" data-del aria-label="Remove step">${icon("x")}</button></li>`;
+  // the checklist steps go into the draft too, through one hidden field, and are rebuilt when it's put back
+  form.insertAdjacentHTML("beforeend", `<input type="hidden" name="steps_draft">`);
+  const stepsField = form.steps_draft, syncSteps = (e) => { if (e?.target === stepsField) return; stepsField.value = JSON.stringify([...view.querySelectorAll("#gf-steps li")].map((li) => [li.querySelector(".gf-step").value, li.querySelector("input[type=checkbox]").checked, li.dataset.id || "", li.dataset.done || ""])); };
+  syncSteps();
+  form.addEventListener("input", syncSteps, true); form.addEventListener("change", syncSteps, true); form.addEventListener("click", () => setTimeout(syncSteps), true);
+  const restoreSteps = () => {
+    let rows; try { rows = JSON.parse(stepsField.value || "null"); } catch { rows = null; }
+    if (!Array.isArray(rows)) return;
+    const ul = view.querySelector("#gf-steps"); ul.innerHTML = rows.map(() => stepRow()).join("");
+    [...ul.children].forEach((li, i) => { const [t, done, id, at] = rows[i]; li.querySelector(".gf-step").value = t || ""; li.querySelector("input[type=checkbox]").checked = Boolean(done); li.dataset.id = id || ""; li.dataset.done = at || ""; });
+  };
+  const gdraft = autosave(form, `goal:${g ? g.id : "new"}`, { onRestore: () => { restoreSteps(); show(); } });
   view.querySelector("#gf-add").addEventListener("click", () => { view.querySelector("#gf-steps").insertAdjacentHTML("beforeend", stepRow()); view.querySelector("#gf-steps li:last-child .gf-step").focus(); });
   view.querySelector("#gf-steps").addEventListener("click", (e) => { if (e.target.closest("[data-del]")) e.target.closest("li").remove(); });
   form.addEventListener("submit", async (e) => {
@@ -1249,7 +1828,7 @@ async function renderGoalForm(arg, more = []) {
     try {
       await store.saveGoal(goal, { expect: g ? g.updated_at : null });
       logEvent({ act: g ? "edited" : "created", href: `${location.pathname}#/goals`, title: goal.title || "A goal", kind: "goal", where: "Path · goal" });
-      toast(g ? "Goal saved." : "Goal created."); location.hash = "#/goals";
+      gdraft.clear(); toast(g ? "Goal saved." : "Goal created."); location.hash = "#/goals";
     } catch (err) { view.querySelector("#gf-errors").textContent = err.conflict ? err.message : `Couldn't save: ${err.message}`; }
   });
 }
@@ -1271,6 +1850,8 @@ function goalsPanel({ goals, progress, unavailable }) {
 
 // ---------- My Learning ----------
 async function renderLearning() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const [L, s] = await Promise.all([learnerAcross(), stats()]);
   const courses = L?.courses || [];
   view.innerHTML = `<section class="lifeos-page">
@@ -1309,6 +1890,8 @@ const SIX_HOW = {
   retention: "Measured when you answer a card again a day or more after last seeing it.",
 };
 async function renderTopic(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const key = decodeURIComponent(arg || "");
   const s = await stats();
   const t = s.topics.find((x) => x.key === key);
@@ -1348,7 +1931,43 @@ async function renderTopic(arg) {
 }
 
 // ---------- Progress ----------
+// ---------- the spine: the Primary Card Stack, the wallet, Seasons (kit/app/cards-view.js) ----------
+const spineCtx = (x, extra = {}) => ({ x, store, toast, rerender, reviews: [], site: SITE, ...extra,
+  saveLearner: async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); },
+  // a Fallow pauses the daily loop, notifications included (kit/intel/nudges.js fallowUntil)
+  intel: () => intelOf(learnerOf(profile)),
+  // an Alter Ego day softens the morning notification too (kit/intel/nudges.js alter)
+  setAlter: async (alter) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, alter }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); },
+  setFallow: async (day) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, fallowUntil: day || null }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); } });
+async function spineData() {
+  const [s, m, events, reviews, attempts, catalogue] = await Promise.all([stats(), model({ autoMove: false }).catch(() => null), store.listEvents?.(800).catch(() => []) ?? [], store.listReviews(2000).catch(() => []),
+    store.listAttempts?.(800).catch(() => []) ?? [], loadCatalogue().catch(() => [])]);
+  // course slugs to names, so the wallet and credentials say "Law", not "law"
+  const names = Object.fromEntries((catalogue || []).map((c) => [c.slug, c.name]));
+  return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
+}
+async function renderCardsRoute() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await renderCards(view, spineCtx(x, { reviews }));
+}
+async function renderWalletRoute() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await renderWallet(view, spineCtx(x, { reviews, attempts, names }));
+  if (location.hash.endsWith("#seasons")) $("#seasons")?.scrollIntoView({ block: "start" });
+}
+// the support cards (kit/app/support-views.js): Habits, Wellbeing, Fitness, Life Admin
+async function renderSupport(draw) {
+  const view = routeStage;   // the route's own view, taken before anything loads (see route)
+  const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await draw(view, spineCtx(x, { reviews, attempts, names }));
+}
 async function renderProgress() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const s = await stats();
   const docs = s.docs;
   const forecast = Array.from({ length: 7 }, (_, k) => {
@@ -1376,13 +1995,14 @@ async function renderProgress() {
         <div class="forecast">${forecast.map((n, k) => `<div><span>${n}</span><i style="height:${(n / fmax) * 100}%"></i><em>${k === 0 ? "Today" : fmtDate(Date.now() + k * DAY, { weekday: "short" })}</em></div>`).join("")}</div>
       </article>
     </div>
+    <section class="dt-board" id="lo-dots" data-pane="year" aria-label="Your year in Gradify"><div class="dt-skel" aria-hidden="true"><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div></section>
     <section class="gj lo-journey" id="lo-journey" aria-label="Level, quests and achievements"><p class="sub">Loading your level, quests and achievements…</p></section>
   </section>`;
-  drawMyTree(s.acts).catch((e) => console.warn("Tree", e));
-  document.getElementById("share-progress")?.addEventListener("click", () => progressCard(s, forecast).catch((e) => { console.warn("Share card", e); toast("Couldn't make the image."); }));
+  drawMyTree(view, s.acts).catch((e) => console.warn("Tree", e));
+  $("#share-progress")?.addEventListener("click", () => progressCard(s, forecast).catch((e) => { console.warn("Share card", e); toast("Couldn't make the image."); }));
   // the Journey (kit/game/journey.js) lives here too, with its own styles, loaded once
   if (!document.querySelector("link[data-game-css]")) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" data-game-css href="${new URL("../styles/game.css", import.meta.url)}">`);
-  mountJourney(document.getElementById("lo-journey"), { embedded: true, store }).catch((e) => { console.warn("Journey", e); });
+  mountJourney($("#lo-journey"), { embedded: true, store, dotsEl: $("#lo-dots") }).catch((e) => { console.warn("Journey", e); });
 }
 
 // "Share my progress": a 1080×1350 image of the learner's active days, Gradify Tree, top topics by mastery and reviews
@@ -1434,13 +2054,13 @@ export function treeData(acts, now = Date.now()) {
   const bars = Array.from({ length: 60 }, (_, i) => { const day = new Date(now - (59 - i) * DAY).toDateString(); return acts.filter((a) => new Date(a.at).toDateString() === day).length; });
   return { sites, bars };
 }
-async function drawMyTree(acts) {
-  const el = document.getElementById("lo-tree-svg"); if (!el) return;
+async function drawMyTree(view, acts) {   // into the Progress opening's own view
+  const el = view.querySelector("#lo-tree-svg"); if (!el) return;
   const { drawTree } = await import("../lifeos/tree.js");
   const { sites, bars } = treeData(acts);
   let seed = 7; const rand = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   drawTree(el, { sites: sites.length ? sites : [{ n: "Gradify", c: "4641ff", act: 0, k: 0, creds: [] }], bars, rand });
-  const side = document.getElementById("lo-tree-side"); if (!side) return;
+  const side = view.querySelector("#lo-tree-side"); if (!side) return;
   const L3 = sites.reduce((a, x) => ({ lesson: a.lesson + x.leaves.lesson, flashcard: a.flashcard + x.leaves.flashcard, quiz: a.quiz + x.leaves.quiz }), { lesson: 0, flashcard: 0, quiz: 0 });
   const leaves = L3.lesson + L3.flashcard + L3.quiz, fruit = sites.reduce((a, x) => a + x.creds.length, 0);
   side.innerHTML = sites.length ? `<div class="grow-stats"><div><b>${leaves}</b><span>leaves · last 30 days</span></div><div><b>${fruit}</b><span>gold fruit (500 XP each)</span></div><div><b>${bars.slice(-7).reduce((a, b) => a + b, 0)}</b><span>activities this week</span></div></div>
@@ -1451,22 +2071,16 @@ async function drawMyTree(acts) {
 
 // ---------- Plan ----------
 const hhmm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
-// The next five weeks at a glance: study blocks, exam and deadline days (from the profile and from dates found in
-// notes), and today. Everything comes from plan_blocks and the profile; nothing new is stored.
-function monthGrid(blocksAhead, examDate) {
-  const start = new Date(); start.setHours(0, 0, 0, 0); start.setDate(start.getDate() - ((start.getDay() + 6) % 7));
-  const cells = [];
-  for (let i = 0; i < 35; i++) {
-    const d = dayKey(+start + i * DAY), list = blocksAhead.filter((b) => b.day === d);
-    const marks = [d === examDate || list.some((b) => b.cal === "exam") ? "exam" : "", list.some((b) => b.cal === "deadline") ? "deadline" : "", list.some((b) => b.cal === "goal") ? "goal" : "", list.some((b) => b.cal === "study") ? "study" : ""].filter(Boolean);
-    const past = d < today(), label = `${fmtDate(d, { weekday: "long", day: "numeric", month: "long" })}${marks.includes("exam") ? ", exam" : ""}${marks.includes("deadline") ? ", deadline" : ""}${marks.includes("goal") ? ", goal due" : ""}${list.filter((b) => b.cal !== "goal").length ? `, ${list.filter((b) => b.cal !== "goal").length} planned` : ""}`;
-    cells.push(`<li class="${past ? "past" : ""} ${d === today() ? "today" : ""}" title="${esc(label)}" aria-label="${esc(label)}"><span>${new Date(d).getDate()}</span>${marks.map((m) => `<i class="mk ${m}"></i>`).join("")}</li>`);
-  }
-  return `<ol class="month" role="list">${["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((w) => `<li class="wd" aria-hidden="true">${w}</li>`).join("")}${cells.join("")}</ol>
-    <p class="sub month-key"><i class="mk exam"></i> Exam <i class="mk deadline"></i> Deadline <i class="mk goal"></i> Goal due <i class="mk study"></i> Study planned</p>`;
-}
 
+// a planned session done (in the calendar or from Today): the tick, the learning event and the XP, as always
+async function blockDone(b) {
+  complete("Session done", { sub: b.title });
+  record(store, { event: "plan_block_done", site: profile.site, detail: { title: String(b.title).slice(0, 120), mins: b.end_min - b.start_min, auto: Boolean(b.auto), start_min: b.start_min } });
+  await store.logActivity({ site: profile.site, kind: "block", xp: Math.min(60, Math.round((b.end_min - b.start_min) / 3)), detail: { title: b.title } }).catch(() => {});
+}
 async function renderPlan(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const s = await stats();
   await ensureReviewBlock(s);
   const M = await model();
@@ -1488,57 +2102,69 @@ async function renderPlan(arg) {
     ${smartPlanHtml(M, arg)}` : ""}
     ${ACCESS.has("calendar") || M.intel.calendars_retired?.seen === false || M.blocks.some((b) => ["external", "away", "allday", "ext-exam", "ext-deadline"].includes(b.cal)) ? calendarPanelHtml(M) : ""}
     <div class="cal-top">
-      <article class="panel glass"><div class="panel-head"><h3>Next five weeks</h3><span class="pill-dark">${fmtDate(Date.now(), { month: "long", year: "numeric" })}</span></div>${monthGrid([...ahead, ...goalDates.map((g) => ({ day: g.target_date, cal: "goal" }))], profile.exam_date)}</article>
       <article class="panel glass"><div class="panel-head"><h3>Coming up</h3></div>
         ${upcoming.length ? `<ul class="upcoming">${upcoming.map((u) => { const n = Math.ceil((new Date(u.day) - new Date(today())) / DAY); return `<li class="${u.kind}"><time><b>${new Date(u.day).getDate()}</b>${fmtDate(u.day, { month: "short" })}</time><span><b>${esc(u.title)}</b><em>${u.kind === "exam" ? "Exam" : u.kind === "goal" ? "Goal" : "Deadline"} · ${n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`}</em></span></li>`; }).join("")}</ul>`
           : `<p class="sub">No exams or deadlines yet. Set your exam date in <a href="#/account">Account</a>; dates in notes you add (exams, deadlines) appear here too.</p>`}
         ${paced.length ? `<h4 class="brief-h">Course pace</h4><ul class="upcoming pace">${paced.map((c) => { const [tone, label] = PACE[c.pace.status] || ["", c.pace.status]; return `<li><span><b>${esc(c.name)}</b><em class="${tone}">${esc(label)}${c.pace.needPerDay ? ` · about ${Math.round(c.pace.needPerDay * 10) / 10} lessons a day` : ""}</em></span></li>`; }).join("")}</ul>` : ""}
       </article>
     </div>
-    <h2 class="lo-h">This week</h2>
-    <form class="panel glass add-block" id="add-block">
-      <label><span>Day</span><select name="day">${days.map((d, k) => `<option value="${d}">${k === 0 ? "Today" : fmtDate(d, { weekday: "long", day: "numeric" })}</option>`).join("")}</select></label>
-      <label><span>From</span><input type="time" name="from" value="18:00" step="900" required></label>
-      <label><span>To</span><input type="time" name="to" value="19:00" step="900" required></label>
-      <label class="grow"><span>What</span><input name="title" placeholder="e.g. Physiology reading" required maxlength="80"></label>
-      <button class="btn btn-light lg btn-sm" type="submit"><span>Add block</span></button>
+    <h2 class="lo-h">Your calendar</h2>
+    <form class="panel glass add-block composer" id="add-block" aria-label="Add a study block">
+      <div data-draft-note></div>
+      <label class="composer-what"><span class="sr-only">What will you study?</span><input name="title" placeholder="What will you study?" required maxlength="80" data-required-msg="Say what you'll study, e.g. Physiology reading" autocomplete="off"></label>
+      <div class="composer-when">
+        <div class="composer-part"><span class="composer-k">On</span>${segmentedHtml("day", days.map((d, k) => [d, k === 0 ? "Today" : k === 1 ? "Tomorrow" : fmtDate(d, { weekday: "short" })]), days[0], "Day")}<input type="hidden" name="day" value="${days[0]}"></div>
+        <div class="composer-part"><label class="composer-k" for="ab-from">At</label><input id="ab-from" type="time" name="from" value="${nextQuarter()}" step="900" required></div>
+        <div class="composer-part"><span class="composer-k">For</span>${segmentedHtml("mins", DURATIONS.map(([m]) => [String(m), m < 60 ? `${m} min` : m === 60 ? "1 hr" : "1½ hr"]), String(blockMinutes()), "How long")}<input type="hidden" name="mins" value="${blockMinutes()}"></div>
+        <button class="btn btn-primary lg btn-sm composer-go" type="submit"><span>${icon("calendar")} Add to my week</span></button>
+      </div>
     </form>
-    <div class="week-list">${days.map((d, k) => {
-      const list = blocks.filter((b) => b.day === d).sort((a, b) => a.start_min - b.start_min);
-      const exam = profile.exam_date === d;
-      return `<article class="panel glass day-col ${k === 0 ? "is-today" : ""}"><h3>${k === 0 ? "Today" : fmtDate(d, { weekday: "long" })} <em>${fmtDate(d)}</em></h3>
-        ${exam ? `<p class="exam-flag">${icon("flame")}Exam day</p>` : ""}
-        ${list.length ? `<ul class="blocks">${list.map((b) => `<li class="${b.done ? "done" : ""} cal-${b.cal}" data-id="${b.id}"><time>${hhmm(b.start_min)}–${hhmm(b.end_min)}</time><span>${esc(b.title)}</span>
-          <button type="button" class="icon-btn" data-act="done" aria-label="${b.done ? "Mark not done" : "Mark done"}">${icon("check")}</button><button type="button" class="icon-btn" data-act="del" aria-label="Delete block">${icon("x")}</button></li>`).join("")}</ul>` : `<p class="sub">Free</p>`}
-      </article>`;
-    }).join("")}</div>
+    <div class="pc" id="pcal" aria-label="Your calendar"><p class="sub">Loading your calendar…</p></div>
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
     ${ACCESS.has("calendar") ? "" : plusPanelHtml("calendar", { pricing: PRICING, compact: true })}
   </section>`;
-  view.querySelector("#add-block").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const f = new FormData(e.target);
-    const toMin = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
-    const a = toMin(f.get("from")), b = toMin(f.get("to"));
-    if (b <= a) { toast("The end time needs to be after the start."); return; }
-    await store.saveBlock({ day: f.get("day"), start_min: a, end_min: b, title: String(f.get("title")).trim(), cal: "study" });
-    logEvent({ act: "created", href: `${location.pathname}#/plan`, title: String(f.get("title")).trim() || "A study block", kind: "block", where: `Smart Plan · ${f.get("day")}` });
-    renderPlan();
-  });
-  view.querySelector(".week-list").addEventListener("click", async (e) => {
-    const li = e.target.closest("li[data-id]"), act = e.target.closest("[data-act]")?.dataset.act;
-    if (!li || !act) return;
-    const b = blocks.find((x) => x.id === li.dataset.id);
-    if (act === "del") await store.deleteBlock(b.id);
-    else {
-      await store.saveBlock({ ...b, done: !b.done });
-      if (!b.done) { complete("Session done", { sub: b.title }); record(store, { event: "plan_block_done", site: profile.site, detail: { title: b.title.slice(0, 120), mins: b.end_min - b.start_min, auto: Boolean(b.auto), start_min: b.start_min } }); }
-      if (!b.done) await store.logActivity({ site: profile.site, kind: "block", xp: Math.min(60, Math.round((b.end_min - b.start_min) / 3)), detail: { title: b.title } });
-    }
-    renderPlan();
-  });
+  // Add a block: starts at the next quarter hour for as long as the learner usually studies, named after what they're
+  // studying; quick times and lengths; drafts kept; a block made often can be saved as a template (kit/ui/forms.js)
+  {
+    const form = view.querySelector("#add-block"), toMin = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
+    const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
+    const title = form.querySelector("[name=title]");
+    // opened from a lesson's Create › Study plan: the block is already named for it, ready for a day and a time
+    { const want = new URLSearchParams(location.hash.split("?")[1] || "").get("title"); if (want) { title.value = want.slice(0, 120); setTimeout(() => form.querySelector("[name=from]")?.focus(), 60); } }
+    if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`;
+    // the day and length are segmented choices (the design system's .gx-seg) writing to hidden fields the form submits
+    const syncSegs = () => form.querySelectorAll(".gx-seg").forEach((g) => { const v = form.querySelector(`[name=${g.dataset.seg}]`).value; g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v))); });
+    wireSegmented(form, (v, name) => { const el = form.querySelector(`[name=${name}]`); el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); tShort.repaint(); });
+    const tShort = wireTimeShortcuts(form.querySelector("[name=from]"), { day: () => form.querySelector("[name=day]").value });
+    // a draft from an earlier day may name a day that's gone: it comes back on today, which the day choice then shows
+    const keepDay = () => { const d = form.querySelector("[name=day]"); if (!days.includes(d.value)) d.value = days[0]; syncSegs(); };
+    const draft = autosave(form, "plan:block", { start: valuesOf(form), onRestore: keepDay });
+    templates(form, "plan-block", { omit: ["day"], onApply: syncSegs, describe: (v) => `${v.from} for ${v.mins} minutes` });
+    validate(form, {
+      // a block has to fit in the day: one starting at 23:59 would last no time at all
+      rules: { from: (t) => (t && toMin(t) > 23 * 60 + 45 ? "Choose 23:45 or earlier, so the block fits in the day" : "") },
+      onValid: async (v) => {
+        if (!days.includes(v.day)) { v.day = days[0]; form.querySelector("[name=day]").value = v.day; syncSegs(); }
+        const a = toMin(v.from), b = Math.min(24 * 60 - 1, a + Number(v.mins));
+        if (!(b > a)) return;
+        await store.saveBlock({ day: v.day, start_min: a, end_min: b, title: String(v.title).trim(), cal: "study" });
+        draft.clear();
+        logEvent({ act: "created", href: `${location.pathname}#/plan`, title: String(v.title).trim() || "A study block", kind: "block", where: `Smart Plan · ${v.day}` });
+        if (view === routeStage) renderPlan();   // only while the plan is still the screen showing
+      },
+    });
+  }
+  // the calendar: day, week, month and agenda, drag and drop, editing in place, routines, recovery (kit/app/calendar-view.js)
+  {
+    const { mountCalendar } = await import("./calendar-view.js");
+    const subjects = [...new Set([...(L?.courses || []).map((c) => c.name), ...(profile.subjects || [])].filter(Boolean))];
+    mountCalendar(view.querySelector("#pcal"), {
+      store, toast, complete, rerender, saveIntel, onDone: blockDone, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"), print: { profile, subjects, sites: SITES, extraDates: profile.exam_date ? [{ day: profile.exam_date, title: "Your exam" }] : [] },
+      extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: `Your exam${profile.site ? ` (${profile.site})` : ""}`, kind: "exam" }] : []), ...goalDates.map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))],
+    }).catch((e) => { console.warn("Calendar", e); view.querySelector("#pcal").innerHTML = `<p class="sub">The calendar couldn't load just now. Your plan is safe: try again in a moment.</p>`; });
+  }
   wireSmartPlan(view, M, { store, toast, rerender }, arg);
-  wireCalendar(view, M, { store, toast, saveIntel, rerender, complete });
+  wireCalendar(view, M, { store, toast, saveIntel, rerender, complete, intel: () => intelOf(learnerOf(profile)) });
   wireAutopilot(view, M, apctx());
   wireTell(view, M, apctx());
   $("#autoplan")?.addEventListener("click", async (e) => {
@@ -1546,54 +2172,67 @@ async function renderPlan(arg) {
     const made = await planWeek(M, store, s.cards);
     if (made) complete("Week planned", { sub: `${made} ${made === 1 ? "session" : "sessions"} in your free time` });
     else toast("Your week already has Gradify sessions, or no free time is set.");
-    renderPlan(arg);
+    if (view === routeStage) renderPlan(arg);
   });
 }
 
 // ---------- Account ----------
 // ---------- MyGradify: your course (kit/app/academic-views.js) ----------
 async function renderMyRoute(arg, more = []) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   await renderMy(arg, more, { view, store, site: SITE || profile.site, toast, profile: () => profile, refresh: async () => { profile = await store.getProfile(); syncMirror(profile); }, rerender: () => route() });
 }
 let academicFromStart = false;
 async function renderAcademicRoute(step) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   await renderAcademic(step, {
     view, store, site: SITE || profile.site, toast,
     profile: () => profile,
     refresh: async () => { profile = await store.getProfile(); syncMirror(profile); },
     rerender: () => route(),
-    next: () => (academicFromStart ? (currentOffer() ? "#/offer" : "#/new") : "#/my"),
+    next: () => (academicFromStart ? "#/new" : "#/my"),
   });
 }
 async function renderAccount() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const consentNow = await consent(store).catch(() => null);
   const user = store.mode === "cloud" ? await store.user() : null;
   const s = siteOf(profile.site);
   view.innerHTML = `<section class="account">
     <h1>Account</h1>
     <article class="panel glass">
-      ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>`
-        : cloudConfigured() ? `${currentOffer({ includeDismissed: true }) ? `<p class="offer-note"><b>Your £5 Gradify Pro offer is saved.</b> Sign in or create your free account, and it'll be waiting for you.</p>` : ""}<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
+      ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
+        <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`
+        : cloudConfigured() ? `<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
           <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>`
+          <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>
+          ${passwordFormHtml("acct", { esc })}`
         : `<h3>Saved on this device</h3><p class="sub">Gradify accounts aren't switched on yet, so your notes and progress are saved in this browser${store.persistent ? "" : " for this visit only (this browser is blocking storage)"}. Export a copy below to keep it safe.</p>`}
     </article>
     ${user ? `<article class="panel glass plan-panel" id="plan-panel" aria-live="polite"><h3>Your plan</h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
+    <article class="panel glass"><div class="panel-head"><div><h3>Studio</h3><p class="sub">Colours, app icon, notification sound, widgets on your cards, and a setup to share or remix. All free.</p></div><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
+    ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass"><div class="panel-head"><div><h3>Visibility and people</h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}
     <form class="panel glass setup-form" id="prefs">
       <h3>Your learning</h3>
       <label><span>Goal</span><select name="goal">${GOALS.map((g) => `<option value="${g.id}" ${profile.goal === g.id ? "selected" : ""}>${g.t}</option>`).join("")}</select></label>
       ${SITE ? "" : `<label><span>Subject</span><select name="site">${SITES.map((x) => `<option ${x.n === s.n ? "selected" : ""}>${esc(x.n)}</option>`).join("")}</select></label>`}
-      <label><span>Exam date</span><input type="date" name="exam_date" value="${profile.exam_date || ""}"></label>
-      <label><span>Daily study time</span><select name="daily_minutes">${[10, 20, 30, 45, 60, 90].map((m) => `<option value="${m}" ${Number(profile.daily_minutes) === m ? "selected" : ""}>${m} minutes</option>`).join("")}</select></label>
+      <label data-show-if="goal=exam,qualification"><span>Exam date</span><input type="date" name="exam_date" value="${profile.exam_date || ""}"></label>
+      <label data-show-if="level=school"><span>Exam board (optional)</span><select name="board"><option value="">Not sure, or none</option>${Object.entries(BOARD_NAMES).map(([k, n]) => `<option value="${k}" ${learnerOf(profile).board === k ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+      <div class="wide"><span class="gf-label">Your subjects</span><div id="pf-subjects"></div><small class="sub">Every Gradify site you study on. Search, the course switcher and new notes start with these.</small></div>
+      <label><span>Daily study time</span><select name="daily_minutes">${[...new Set([10, 20, 25, 30, 45, 60, 90, Number(profile.daily_minutes) || 25])].sort((a, b) => a - b).map((m) => `<option value="${m}" ${(Number(profile.daily_minutes) || 25) === m ? "selected" : ""}>${m} minutes</option>`).join("")}</select></label>
       <label><span>Level</span><select name="level">${[["school", "School"], ["undergraduate", "University"], ["postgraduate", "Postgraduate"], ["professional", "Professional"]].map(([v, l]) => `<option value="${v}" ${profile.level === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
       <label><span>What you already know about ${esc(s.n)}</span><select name="prior">${PRIOR.map(([v, l]) => `<option value="${v}" ${(learnerOf(profile).prior[s.n] || "new") === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
       ${prefsFields(learnerOf(profile).prefs)}
-      <p class="sub">Every Gradify site uses these: courses pace your plan from your exam date and daily time.${learnerOf(profile).onboarded_at ? "" : ` <a href="#/start">Run set-up</a>`}</p>
-      <button class="btn btn-light lg btn-sm" type="submit"><span>Save</span></button>
+      <p class="sub">Every Gradify site uses these: courses pace your plan from your exam date and daily time. Changes save as you make them.${learnerOf(profile).onboarded_at ? "" : ` <a href="#/start">Run set-up</a>`}</p>
+      <div class="row-actions" data-form-actions><span id="pf-state" class="gx-fstate"></span></div>
     </form>
     <article class="panel glass" data-pane="prefs"><div class="panel-head"><div><h3>Reading and accessibility</h3><p class="sub">Page size, font, spacing, line length, background tint, contrast, motion, focus mode, read aloud and how long your study blocks are. Each one separately, on every Gradify page.</p></div><button type="button" class="btn btn-light lg btn-sm" id="open-access"><span>Change</span></button></div></article>
-    ${hapticsSupported() ? `<article class="panel glass"><div class="panel-head"><div><h3>Haptics</h3><p class="sub">A light buzz when you rate a card, shuffle a pile or plan your day.</p></div><label class="switch"><input type="checkbox" id="haptics" role="switch" ${hapticsOn() ? "checked" : ""}><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span></label></div></article>` : ""}
+    ${hapticsSupported() ? `<article class="panel glass"><div class="panel-head"><div><h3>Haptics</h3><p class="sub">One pattern for each moment: a light rising tap for a right answer, a soft thud for a wrong one, three beats when a session is done. Choose how strong.</p></div><label class="switch"><input type="checkbox" id="haptics" role="switch" ${hapticsOn() ? "checked" : ""}><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span></label></div>
+      <div class="pp-actions" role="radiogroup" aria-label="Haptic strength">${[["soft", "Soft"], ["crisp", "Crisp"], ["warm", "Warm"], ["silent", "Silent"]].map(([v, t]) => `<button type="button" class="btn ${hapticProfile() === v ? "btn-primary" : "btn-ghost"} pp-btn" role="radio" aria-checked="${hapticProfile() === v}" data-hprofile="${v}"><span>${t}</span></button>`).join("")}</div></article>` : ""}
     <div id="notify-slot"></div>
     <article class="panel glass"><h3>Your data</h3><p class="sub">${SITE ? `It's yours. Download or delete everything you've added on ${esc(SITE)}. Your notes on other Gradify sites stay as they are.` : "It's yours. Download everything, or delete it."}</p>
       <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" id="export"><span>Download my data</span></button><button type="button" class="btn btn-ghost lg btn-sm danger" id="wipe"><span>Delete all my data</span></button></div></article>
@@ -1602,21 +2241,45 @@ async function renderAccount() {
   </section>`;
   if (user) renderBillingPlan();
   wireAcademicPanel(view, { store, toast, refresh: async () => { profile = await store.getProfile(); syncMirror(profile); }, rerender: () => route() });
-  $("#prefs").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const f = new FormData(e.target);
-    const site = SITE || f.get("site");
-    profile = await store.saveProfile({ goal: f.get("goal"), site, exam_date: f.get("exam_date") || null, daily_minutes: Number(f.get("daily_minutes")), level: f.get("level") });
-    const l = learnerOf(profile);
-    await saveLearner(store, { subjects: [...new Set([...l.subjects, site])], prior: { [site]: f.get("prior") }, prefs: prefsFrom(f) });
-    profile = await store.getProfile();
-    toast("Saved.");
-  });
+  // "Your learning" saves itself a moment after each change, and says so (Saving… → Saved); fields show only when they
+  // apply (an exam date with an exam to sit, a board at school); the long subject list is searchable
+  {
+    const form = $("#prefs"), state = $("#pf-state");
+    conditional(form);
+    wireDateShortcuts(form.exam_date, { kind: "deadline" });
+    if (form.site) combobox(form.site, { placeholder: "Type a subject" });
+    let subjects = [...learnerOf(profile).subjects];
+    chipSelect($("#pf-subjects"), { options: SITES.filter((x) => x.built).map((x) => [x.n, `${subjectOf(x.n)} (${x.n})`]), value: subjects, label: "Add a subject", placeholder: "Add a subject", onChange: (v) => { subjects = v; queue(); } });
+    let t = 0;
+    const show = (st) => { state.dataset.state = st; state.innerHTML = st === "saving" ? `${icon("cloud")}<span>Saving…</span>` : st === "saved" ? `${icon("check")}<span>Saved</span>` : st === "failed" ? `${icon("alert")}<span>Couldn't save: try again</span>` : st === "unsaved" ? `<span>Unsaved changes</span>` : ""; };
+    const save = async () => {
+      const f = new FormData(form), site = SITE || f.get("site");
+      show("saving");
+      try {
+        profile = await store.saveProfile({ goal: f.get("goal"), site, exam_date: f.get("exam_date") || null, daily_minutes: Number(f.get("daily_minutes")), level: f.get("level") });
+        const l = learnerOf(profile);
+        await saveLearner(store, { subjects: [...new Set([...subjects, site])], prior: { ...l.prior, [site]: f.get("prior") }, prefs: prefsFrom(f), board: f.get("level") === "school" ? (f.get("board") || null) : (l.board || null) });
+        profile = await store.getProfile();
+        show("saved");
+      } catch (err) { console.warn(err); show("failed"); }
+    };
+    // one save at a time, in order: each reads the form when it runs, so the last one sends what's there now
+    let pending = Promise.resolve();
+    const saveInOrder = () => (pending = pending.then(save, save));
+    const queue = () => { show("unsaved"); clearTimeout(t); t = setTimeout(saveInOrder, 500); };
+    form.addEventListener("change", queue);
+    form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(t); saveInOrder(); });
+  }
   $("#open-access")?.addEventListener("click", (e) => window.gradifyAccess?.open(e.currentTarget));
-  $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("success"); });
+  $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("complete"); });
+  view.querySelectorAll("[data-hprofile]").forEach((b) => b.addEventListener("click", () => {
+    setHapticProfile(b.dataset.hprofile);
+    view.querySelectorAll("[data-hprofile]").forEach((x) => { const on = x === b; x.classList.toggle("btn-primary", on); x.classList.toggle("btn-ghost", !on); x.setAttribute("aria-checked", String(on)); });
+    haptic("complete");
+  }));
   { const nm = { intel: intelOf(learnerOf(profile)), storeMode: store.mode }; const slot = $("#notify-slot"); if (slot) { slot.outerHTML = notifyPanelHtml(nm); wireNotify(view, nm, apctx()); } }
   wireConsent(view, store, toast);
-  wireWorkspaceData();
+  wireWorkspaceData(view);
   $("#export").addEventListener("click", async () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify({ ...(await store.exportAll()), quick_notes: exportJots() }, null, 2)], { type: "application/json" }));
@@ -1625,7 +2288,7 @@ async function renderAccount() {
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
   $("#wipe").addEventListener("click", async () => {
-    if (!confirm("Delete all your notes, cards and progress? This can't be undone.")) return;
+    if (!(await confirmDestructive({ title: "Delete everything?", body: "All your notes, flashcards, review history, plan and progress go for good. Export them first if you might want them.", confirm: "Delete everything" }))) return;
     await store.wipe();
     clearJots();   // quick notes live beside the store, on this device (kit/notes/jot.js)
     profile = await store.getProfile();
@@ -1635,8 +2298,22 @@ async function renderAccount() {
     e.preventDefault();
     try { await store.signInWithEmail($("#email").value.trim()); toast("Check your email for a sign-in link."); } catch (err) { toast(esc(err.message)); }
   });
+  { const ap = $("#signin")?.closest("article"); if (ap) wirePasswordForm(ap, { store, toast: (m) => toast(esc(m)), onConfirm: (email) => toast(`Check ${esc(email)} to confirm your account, then sign in.`) }); }
+  $("#newpw-show")?.addEventListener("click", (e) => { const f = $("#newpw-pass"), on = f.type === "password"; f.type = on ? "text" : "password"; e.currentTarget.setAttribute("aria-pressed", String(on)); e.currentTarget.textContent = on ? "Hide password" : "Show password"; });
+  $("#newpw")?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const f = $("#newpw-pass"), err = e.target.querySelector(".pw-err");
+    if (f.value.length < 8) { err.textContent = "Choose a password of at least 8 characters."; f.focus(); return; }
+    try { await store.updatePassword(f.value); f.value = ""; err.textContent = ""; toast("Password saved."); } catch (x) { err.textContent = x.message; }
+  });
   $("#google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
-  $("#signout")?.addEventListener("click", async () => { await store.signOut(); location.reload(); });
+  // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
+  // this device's personal leftovers go first, so the reload that follows sign-out can't leave any behind
+  $("#signout")?.addEventListener("click", async () => {
+    // static imports: nothing to fetch here, so a failed load can never stop sign-out
+    clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
+    await store.signOut(); location.reload();
+  });
 }
 
 // The learner's Gradify plan on the Account page: Free, Pro or Ultra, what needs doing, Manage billing, and Gradify AI used
@@ -1668,6 +2345,8 @@ async function renderBillingPlan() {
 // Each built Gradify site has a learning map (kit/earth/subject-map.js) that sorts the learner's own topics into the
 // subject's areas. Here it's shown inside LifeOS, for the subject they're studying, with a switch between subjects.
 async function renderEarth(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const L = await learnerAcross().catch(() => null);
   const mine = [...new Set([profile.site, ...learnerOf(profile).subjects, ...(L?.courses || []).map((c) => c.site)])].map(siteOf).filter((x) => x.built);
   const choice = mine.find((x) => x.n === decodeURIComponent(arg || "")) || mine[0];
@@ -1675,7 +2354,7 @@ async function renderEarth(arg) {
     <span class="kicker lo-kicker">${icon("globe")}Gradify Earth</span>
     <h1>Your subject, as a world</h1>
     <p class="sub">Each area of ${choice ? esc(choice.n) : "your subject"} is a region and each topic is a pin. Topics from your own notes take the place of the ones they match, lit by your real mastery. Pins you haven't studied yet show example progress, and say so.</p>
-    ${mine.length > 1 ? `<div class="seg-chips">${mine.map((x) => `<a class="chip" href="#/earth/${encodeURIComponent(x.n)}" aria-pressed="${x === choice}">${esc(x.n)}</a>`).join("")}</div>` : ""}
+    ${mine.length > 1 ? `<div class="seg-chips">${mine.map((x) => `<a class="chip" href="#/earth/${encodeURIComponent(x.n)}"${x === choice ? ' aria-current="page"' : ""}>${esc(x.n)}</a>`).join("")}</div>` : ""}
     ${choice ? `<div class="earth-frame panel glass"><iframe src="${pathOf(choice)}map.html" title="${esc(choice.n)} learning map" loading="lazy"></iframe></div>
       <p class="sub"><a href="${pathOf(choice)}map.html" target="_blank" rel="noopener">Open the map full screen ↗</a></p>`
     : `<article class="panel glass"><h3>No map for this subject yet</h3><p class="sub">Choose a subject with a Gradify site in <a href="#/account">Settings</a> and its world appears here.</p></article>`}
@@ -1685,6 +2364,8 @@ routes.earth = renderEarth;
 
 // ---------- Gradify AI: what it does for you, and how much of this month's allowance is left ----------
 async function renderAi(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const M = await model({ autoMove: false });
   const user = store.mode === "cloud" ? await store.user() : null;
   const uses = user ? await myAllowance(store).catch(() => []) : [];
@@ -1715,15 +2396,17 @@ async function renderAi(arg) {
 routes.ai = renderAi;
 
 // ---------- Intelligence, My Knowledge, Revision Centre (kit/app/intel-views.js) ----------
-routes.intel = async () => {
+routes.intel = async (arg, more, view) => {
   if (!ACCESS.has("intelligence")) { view.innerHTML = `<section class="intel-page"><div class="deck-head"><div><span class="kicker lo-kicker">${icon("sparkles")}Gradify Intelligence</span><h1>Let Gradify run your studying</h1></div></div>${plusPanelHtml("intelligence", { pricing: PRICING })}${plusPanelHtml("calendar", { pricing: PRICING, compact: true })}</section>`; promptPlus("intelligence", { pricing: PRICING, signedIn: store.mode === "cloud" }); return; }
   const m = await model(); renderIntelPage(view, m, { toast, saveIntel, modes: modesHtml(m) }); view.querySelector(".intel-page .learned")?.insertAdjacentHTML("beforebegin", notifyPanelHtml(m)); mountIntel3(view, m, apctx()); wireAutopilot(view, m, apctx()); wireNotify(view, m, apctx()); };
-routes.knowledge = async () => { const m = await model({ autoMove: false }); renderKnowledgePage(view, m, { courses: m.L?.courses || [] }); };
-routes.revise = async (arg) => { const m = await model({ autoMove: false }); renderRevisePage(view, m, arg); view.querySelector(".revise-page .seg-chips")?.insertAdjacentHTML("beforebegin", mistakesHtml() + decomposeHtml()); wireDecompose(view, m, apctx()); };
+routes.knowledge = async (arg, more, view) => { const m = await model({ autoMove: false }); renderKnowledgePage(view, m, { courses: m.L?.courses || [] }); };
+routes.revise = async (arg, more, view) => { const m = await model({ autoMove: false }); renderRevisePage(view, m, arg); view.querySelector(".revise-page .seg-chips")?.insertAdjacentHTML("beforebegin", mistakesHtml() + decomposeHtml()); wireDecompose(view, m, apctx()); };
 
 // ---------- Community (kit/app/community.js): chats, study groups, friends' and school leaderboards, tutors, mentors, internships ----------
 let catalogueP = null;
 async function renderCommunity(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   catalogueP ||= fetch(new URL("../api/v1/catalogue.json", import.meta.url)).then((r) => r.json()).catch(() => ({ courses: [] }));
   const [{ renderCommunity: draw }, cat] = await Promise.all([import("./community.js"), catalogueP]);
   const courses = (cat.courses || []).map((c) => ({ slug: c.slug, name: c.name, site: c.site }));
@@ -1732,11 +2415,18 @@ async function renderCommunity(arg) {
   const subjects = [...new Set([...courses.filter((c) => profile.site && c.site === profile.site).map((c) => c.slug), ...started])];
   await draw({ view, store, toast, courses, subjects, appProfile: profile }, arg);
   view.querySelector(".community-route")?.insertAdjacentHTML("beforeend", sharePanel());
-  wireSharePanel();
+  wireSharePanel(view);
 }
 routes.community = renderCommunity;
-routes.history = () => renderHistory(view, { toast });
-routes.collections = (arg) => renderCollections(view, arg, { toast });
+routes.history = (arg, more, view) => renderHistory(view, { toast });
+// Search (kit/search/view.js): everything in Gradify and everything of the learner's, grouped, filtered and previewed
+routes.search = async (arg, more, view) => { await (await import("../search/view.js")).renderSearch(view, { store: async () => store, app: location.pathname, site: SITE || null, toast,
+  screens: allScreens(SECTIONS, SETTINGS), actions: appActions() });
+  // came from a topic in the stream: one tap back to the club tab you were on
+  try { const b = JSON.parse(sessionStorage.getItem("gradify.back") || "null"); if (b && Date.now() - b.at < 18e5 && /^#\/community\/stream/.test(b.href) && !view.querySelector(".back-chip")) { const a = document.createElement("a"); a.className = "back-chip"; a.href = b.href; a.textContent = `← ${b.label}`; a.addEventListener("click", () => sessionStorage.removeItem("gradify.back")); view.prepend(a); } } catch { /* fine */ } };
+// Import flashcards (kit/app/import-view.js): preview, column matching, duplicates, progress, resume, confirmation
+routes.import = async (arg, more, view) => (await import("./import-view.js")).renderImport(view, { store, toast, site: profile.site || SITE || "Gradify", subject: (await learningContext(profile, {}, { subjectName: subjectOf })).course?.name || "" });
+routes.collections = (arg, more, view) => renderCollections(view, arg, { toast, more, store: async () => store, restorePack });
 // Settings › Your data: the learner's workspace record (kit/data/learner-state.js), what's in it, a copy of it, and
 // removing it from every device. Not content: notes, cards and progress are listed and deleted above.
 const STATE_NAMES = { pin: "pins", tab: "workspace tabs", activity: "history lines", link: "links between resources", collection: "collections", collitem: "items in collections", note: "notes on resources", mistake: "mistakes to revisit", sched: "scheduled resources" };
@@ -1746,13 +2436,13 @@ function workspaceDataHtml() {
     <p class="sub">What Gradify keeps so it can pick up where you left off: ${counts.length ? counts.map(([k, n]) => `${n} ${STATE_NAMES[k]}`).join(", ") : "nothing yet"}. Signed in, it's kept in your account so it's the same on every device; it holds titles, places and states, never the content of your notes or answers.</p>
     <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" id="ws-export"><span>Download it</span></button><button type="button" class="btn btn-ghost lg btn-sm danger" id="ws-clear"><span>Clear it everywhere</span></button></div></article>`;
 }
-function wireWorkspaceData() {
+function wireWorkspaceData(view) {   // the caller's own view
   view.querySelector("#ws-export")?.addEventListener("click", () => {
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([JSON.stringify(exportState(), null, 2)], { type: "application/json" })), download: "gradify-workspace.json" });
     a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
-  view.querySelector("#ws-clear")?.addEventListener("click", () => {
-    if (!confirm("Clear your pins, workspace tabs, history, links, collections, notes on resources and mistakes to revisit, on every device? Your notes, flashcards, plan and progress aren't affected.")) return;
+  view.querySelector("#ws-clear")?.addEventListener("click", async () => {
+    if (!(await confirmDestructive({ title: "Clear your workspace on every device?", body: "Your pins, workspace tabs, history, links, collections, notes on resources and mistakes to revisit go. Your notes, flashcards, plan and progress aren't affected.", confirm: "Clear my workspace" }))) return;
     stateBatch((b) => { for (const k of SYNCED) for (const e of stateList(k)) b.del(k, e.key); });
     toast("Workspace record cleared."); route();
   });
@@ -1764,8 +2454,8 @@ function mistakesHtml() {
   return `<article class="panel glass r-mist"><div class="panel-head"><div><h3>${icon("alert")} Mistakes to revisit</h3><p class="sub">${n} question${n === 1 ? "" : "s"} you got wrong in your courses and haven't got right since. Each goes when you answer it correctly.</p></div></div>
     <ul class="r-mistl">${groups.slice(0, 8).map((g) => `<li><a href="${esc(g.items[0].href || g.lesson?.href || "#")}"><b>${esc(g.lesson?.title || "A lesson")}</b><small>${g.items.length} question${g.items.length === 1 ? "" : "s"} · ${esc(g.lesson?.sub || "")}</small></a></li>`).join("")}</ul></article>`;
 }
-routes.session = () => renderSession({ view, store, toast });
-routes.curriculum = async () => (await import("./curriculum-views.js")).renderCurriculum({ view, store, toast, profile: await store.getProfile() });
+routes.session = (arg, more, view) => renderSession({ view, store, toast });
+routes.curriculum = async (arg, more, view) => (await import("./curriculum-views.js")).renderCurriculum({ view, store, toast, profile: await store.getProfile() });
 
 // ---------- Free on a second device ----------
 function showDeviceBanner(cloud, device) {
@@ -1810,7 +2500,7 @@ async function start() {
   const local = new LocalStore();
   const cloud = await within(CloudStore.create(), 10000, "Connecting");
   const user = cloud ? await within(cloud.user(), 12000, "Signing in") : null;
-  store = user ? cloud : (cloud && cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => cloud.signInWithEmail(e), signInWithGoogle: () => cloud.signInWithGoogle() }) : local);
+  store = user ? cloud : (cloud && cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => cloud.signInWithEmail(e), signInWithGoogle: () => cloud.signInWithGoogle(), signUpWithPassword: (e, p) => cloud.signUpWithPassword(e, p), signInWithPassword: (e, p) => cloud.signInWithPassword(e, p), resetPassword: (e) => cloud.resetPassword(e) }) : local);
   // Free studies on one active device: on any other, everything stays readable and nothing is changed (kit/data/plan.js)
   const device = user ? await within(deviceStatus(cloud), 8000, "Checking this device").catch(() => ({ active: true })) : { active: true };
   if (user && device.active && local.hasData() && !localStorage.getItem(`gradify.moved.${user.id}`)) {
@@ -1825,9 +2515,12 @@ async function start() {
   }
   // goals made on this device move into the account; retried on every signed-in visit until they're all there
   if (user) { try { const r = await cloud.moveGoals(local); if (r.moved) toast(`Moved ${r.moved} goal${r.moved === 1 ? "" : "s"} from this device into your account.`); } catch (e) { console.warn("Goals stay on this device for now", e?.message); } }
-  if (user) recordFirstTouch(cloud.db, user);
+  if (user) recordFirstTouch(cloud.db, user).then(() => recordSavePrompt(cloud.db, user));
+  if (user) claimIfReferred(cloud, user).catch(() => {});   // a friend's invite link (kit/data/referrals.js)
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
   if (user) attachAccount(cloud).catch(() => {});
+  // another account (or none) on this device: the last one's pathways and notifications go
+  if (bindPathways(user?.id || null)) clearInbox();
   cloud?.onAuth((u) => { if (Boolean(u) !== Boolean(user)) location.reload(); });
   // on a sub-site, the app only sees that site's notes and progress
   if (SITE) { store = scopeToSite(store, SITE); picks.site = SITE; }
@@ -1835,7 +2528,9 @@ async function start() {
   ACCESS = await within(access(store), 8000, "Checking your plan").catch(() => ({ plan: "free", enforced: false, has: () => true }));
   profile = await within(store.getProfile(), 12000, "Loading your profile");
   markLocks();
+  sendOrKeep(async () => store).catch(() => {});   // reports and feedback that waited on this device
   syncMirror(profile);   // the account's settings, for every site in this browser
+  import("../core/studying.js").then((m) => m.syncStudying(store)).catch(() => {});   // "Your courses", on every device
   // calendar links saved before November 2026 are removed from the account and this browser (a feed link works like
   // a password); events already imported from them stay in the plan, and the calendar panel says so once
   {
@@ -1843,9 +2538,6 @@ async function start() {
     const next = retiredIntel(learnerOf(profile).intel);
     if (next) { await saveLearner(store, { intel: next }).catch((e) => console.warn("Calendar links not removed yet", e?.message)); profile = await store.getProfile(); }
   }
-  // the launch offer follows the account to the learner's other devices
-  // (awaited, once per account, so it can't race a set-up or settings save made straight after)
-  if (user) { const o = storedOffer(Date.now(), learnerOf(profile)); if (o && !learnerOf(profile).offer) { await saveLearner(store, offerForAccount(o)).catch(() => {}); profile = await store.getProfile(); } }
   // arriving from a site card on getgradify.com: "Study MedGradify in Gradify"
   const fromSite = SITE ? null : new URLSearchParams(location.search).get("site");
   if (fromSite && SITES.some((x) => x.n === fromSite)) {

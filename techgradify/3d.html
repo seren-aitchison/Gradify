@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>TechGradify · Inside a computer in 3D</title>
+  <title>Inside a Computer in 3D: Interactive Coding Revision</title>
   <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <meta name="twitter:image" content="https://getgradify.com/assets/og.png">
   <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
   <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <link rel="canonical" href="https://getgradify.com/techgradify/3d.html">
-  <meta property="og:title" content="TechGradify · Inside a computer in 3D">
+  <meta property="og:title" content="Inside a Computer in 3D: Interactive Coding Revision">
   <meta property="og:description" content="A motherboard with its CPU, RAM, SSD, graphics card and power supply, with data moving along the buses while the CPU fetches, decodes and executes. Lift the cooler to see the processor, and click any part to learn it.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getgradify.com/techgradify/3d.html">
@@ -22,7 +22,7 @@
   <!-- TechGradify's interactive 3D model (kit/models/computer.js, shown by kit/models/viewer.js), with the notes for each section under it. -->
   <!-- TechGradify lives on its own domain: its pages here stay out of search, like the rest of techgradify/ -->
   <meta name="gradify-site" content="TechGradify">
-  <meta name="description" content="A motherboard with its CPU, RAM, SSD, graphics card and power supply, with data moving along the buses while the CPU fetches, decodes and executes. Lift the cooler to see the processor, and click any part to learn it.">
+  <meta name="description" content="A motherboard with its CPU, RAM, SSD, graphics card and power supply, with data moving along the buses while the CPU fetches, decodes and executes.">
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -68,6 +68,7 @@
   <link rel="modulepreload" href="../kit/vendor/three/addons/SimplexNoise.js">
   <link rel="modulepreload" href="../kit/data/billing.js">
   <link rel="modulepreload" href="../kit/data/plan.js">
+  <link rel="modulepreload" href="../kit/core/save-prompt.js">
   <link rel="modulepreload" href="../kit/ui/store.js">
   <link rel="modulepreload" href="../kit/ui/icons.js">
   <link rel="modulepreload" href="../kit/ui/palette.js">
@@ -78,6 +79,7 @@
   <link rel="modulepreload" href="../kit/ui/shelf.js">
   <link rel="modulepreload" href="../kit/data/functions.js">
   <link rel="modulepreload" href="../kit/core/analytics.js">
+  <link rel="modulepreload" href="../kit/core/attribution.js">
   <link rel="modulepreload" href="../kit/data/learner-state.js">
   <link rel="modulepreload" href="../kit/ui/overlay.js">
   <!-- /module-preload -->

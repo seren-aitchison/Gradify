@@ -1,0 +1,37 @@
+{
+ "id": "chem-gcse-waste-water",
+ "renderer": "flow",
+ "course": "chemistry",
+ "unit": "u21",
+ "lesson": "Waste water and alternative methods of extracting metals",
+ "title": "Stages of sewage treatment",
+ "caption": "Sewage is screened to remove large objects and grit, then left to settle. The solids sink as sewage sludge, which bacteria digest without oxygen. The liquid effluent is treated with air, so bacteria that need oxygen break down the rest of the organic matter before the water is released.",
+ "alt": "A flow chart: screening and grit removal, then sedimentation. Sedimentation gives sewage sludge, which goes to anaerobic digestion, and effluent, which goes to aerobic treatment and then is released.",
+ "description": [
+  "Screening and grit removal take out large objects and grit.",
+  "Sedimentation separates sewage sludge from effluent.",
+  "The sludge is digested by bacteria without oxygen.",
+  "Air is bubbled through the effluent so bacteria that need oxygen break down organic matter.",
+  "The treated water is released."
+ ],
+ "layout": "grid",
+ "rowHeight": 100,
+ "boxWidth": 150,
+ "nodes": [
+  { "id": "sc", "label": "screening and grit removal", "col": 0, "row": 0 },
+  { "id": "se", "label": "sedimentation", "col": 1, "row": 0, "tone": "a3" },
+  { "id": "sl", "label": "sewage sludge", "col": 2, "row": 0 },
+  { "id": "ef", "label": "effluent", "col": 1, "row": 1 },
+  { "id": "an", "label": "anaerobic digestion", "sub": "no oxygen", "col": 2, "row": 1, "tone": "a1" },
+  { "id": "ae", "label": "aerobic treatment", "sub": "air bubbled in", "col": 1, "row": 2, "tone": "a1" },
+  { "id": "re", "label": "treated water released", "col": 0, "row": 2, "tone": "a4" }
+ ],
+ "edges": [
+  { "from": "sc", "to": "se" },
+  { "from": "se", "to": "sl" },
+  { "from": "se", "to": "ef" },
+  { "from": "sl", "to": "an" },
+  { "from": "ef", "to": "ae" },
+  { "from": "ae", "to": "re" }
+ ]
+}

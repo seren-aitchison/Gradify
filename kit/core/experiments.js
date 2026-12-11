@@ -26,6 +26,15 @@ export const EXPERIMENTS = [
     ],
     status: "draft", approvedBy: null, start: null, minDays: 14, plannedPerVariant: null,
   },
+  {
+    // run by the app itself (kit/app/welcome-view.js welcomeVariant), not by runExperiments: app.html has no seo.js
+    id: "welcome-first-screen",
+    hypothesis: "New learners who get the preference-led welcome (#/welcome) reach a first learning action and a free account more often than those sent straight to Bring your notes (#/new), because they see a study space built for them first.",
+    where: /^\/app\.html$/,
+    metric: "first_learning_action",   // then sign_up, then purchase
+    variants: [{ id: "control" }, { id: "notes-first" }],
+    status: "draft", approvedBy: null, start: null, minDays: 14, plannedPerVariant: null,
+  },
 ];
 
 const KEY = "gradify.exp";

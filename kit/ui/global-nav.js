@@ -36,7 +36,9 @@ export function score(title, words) {
  * Pure (tests/ui.test.mjs): idx is the parsed search-index.json.
  */
 export function searchIndex(idx, raw, { site = null, limit = 40 } = {}) {
-  const words = norm(raw).split(/\s+/).filter(Boolean);
+  // a typed filter (type:lessons, in:course:chemistry, board:aqa…) isn't a word to find in a title: the words alone
+  // are searched here, and a type filter keeps only its kind (the Search screen applies the rest, kit/search)
+  const { words, types } = plainQuery(raw);
   if (!words.length) return [];
   const out = [];
   const bonus = (c) => (site && c.site === site ? 2 : 0);
@@ -53,7 +55,20 @@ export function searchIndex(idx, raw, { site = null, limit = 40 } = {}) {
       }
     }
   }
-  return out.sort((a, b) => b.s - a.s).slice(0, limit).map((h) => ({ ...h, html: mark(h.t, raw) }));
+  return out.filter((h) => !types || types.has(h.type)).sort((a, b) => b.s - a.s).slice(0, limit).map((h) => ({ ...h, html: mark(h.t, words.join(" ")) }));
+}
+const KEY = /^-?(type|in|course|board|qual|level|status|done|difficulty|folder|lesson|before|after|since|created|modified|tag):/i;
+const TYPE_OF = { lesson: "lesson", lessons: "lesson", course: "course", courses: "course", topic: "topic", topics: "topic", unit: "topic", units: "topic", module: "topic", modules: "topic" };
+/** the words of a query without its typed filters, and the kinds a type: filter asks for (null: any). Pure. */
+export function plainQuery(raw) {
+  const parts = String(raw || "").match(/-?\w+:"[^"]*"|"[^"]*"|\S+/g) || [];
+  const words = [], types = new Set();
+  for (const p of parts) {
+    if (KEY.test(p)) { const m = /^type:(\w+)/i.exec(p); if (m) types.add(TYPE_OF[m[1].toLowerCase()] || "none"); continue; }
+    if (p.startsWith("-")) continue;
+    words.push(...norm(p.replace(/"/g, "")).split(/\s+/).filter(Boolean));
+  }
+  return { words, types: types.size ? types : null };
 }
 
 const siteHits = (raw, site) => {
@@ -69,7 +84,7 @@ function actions(site) {
     { type: "action", t: "Explore every course", k: "Chapters, topics and lessons, with your progress", href: "/explore.html" },
     { type: "action", t: "Open the study app", k: "Your notes, flashcards and plan", href: app },
     { type: "action", t: "Review flashcards", k: "The cards that are due", href: `${app}#/study` },
-    { type: "action", t: "Your Journey", k: "Level, quests and streak", href: "/journey.html" },
+    { type: "action", t: "Your Journey", k: "Level, quests and personal bests", href: "/journey.html" },
     { type: "action", t: "Every Gradify site", k: "Browse the family", href: "/#find" },
     { type: "action", t: "Keyboard shortcuts", k: "Press ? on any page", run: () => import("./keys.js").then((m) => m.showShortcuts()) },
   ];
@@ -104,6 +119,7 @@ export function mountGlobalNav({ site = null, button = null } = {}) {
       { title: "Pinned", items: pins().slice(0, 6).map((p) => ({ type: "pin", t: p.title, k: p.sub || "Pinned", href: p.href })) },
       { title: "Quick actions", items: actions(site) },
     ],
+    seeAll: (raw) => ({ t: `See all results for “${raw}”`, k: "Lessons, questions, flashcards, your notes, the curriculum and more", href: `${site ? "app.html" : "/app.html"}#/search?q=${encodeURIComponent(raw)}` }),
     onOpen: () => loadIndex(),   // start fetching while the learner types their first letters
   });
   if (button) {
@@ -114,6 +130,13 @@ export function mountGlobalNav({ site = null, button = null } = {}) {
     button.prepend(b);
   }
   shortcuts([{ keys: "g h", label: site ? `${site} home` : "Gradify home", group: "Go to", run: () => { location.href = site ? "./" : "/"; } }]);
+  // the keyboard way to do what drag and drop does, listed so it can be found (handled by each list itself: these
+  // entries only show on the ? sheet and never take the keys)
+  shortcuts([
+    { keys: "alt+ArrowUp", label: "Move the focused item up (pins, folders, calendar sessions)", group: "Organising", when: () => false, show: true, run: () => {} },
+    { keys: "alt+ArrowDown", label: "Move the focused item down", group: "Organising", when: () => false, show: true, run: () => {} },
+    { keys: "Escape", label: "Close a tooltip, menu or dialog", group: "General", when: () => false, show: true, run: () => {} },
+  ]);
   return pal;
 }
 

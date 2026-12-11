@@ -10,7 +10,7 @@ import { existsSync } from "node:fs";
 import { SEO_FOLDERS, SEO_FILES, INDEXNOW_KEY } from "../scripts/seo/folders.mjs";
 import { PUBLISH } from "../scripts/build-site.mjs";
 import { sitemapUrls } from "../scripts/build-sitemap.mjs";
-import { creditMean, classify, degreeAverage, degreeTracker, degreeIntel, neededOnFinal, weighted, gpa, countdown, reviewDates, ics } from "../assets/study-tools.js";
+import { creditMean, classify, degreeAverage, degreeTracker, degreeIntel, neededOnFinal, neededByLetter, weighted, gpa, gpaReport, countdown, reviewDates, ics } from "../assets/study-tools.js";
 import { aiSource, touchFrom } from "../kit/core/attribution.js";
 
 const read = (f) => readFile(new URL(`../${f}`, import.meta.url), "utf8");
@@ -422,4 +422,79 @@ test("lesson pages answer questions the way students ask them, each a heading wi
   const law = files.get("lessons/law/u01-12/index.html");
   assert.match(law, /<h3 id="q-what-happened-in-pepper-v-hart">What happened in Pepper v Hart\?<\/h3>/);
   assert.match(files.get("lessons/biology/u02-04/index.html"), /<li id="lysosomes"><b>Lysosomes<\/b>/);
+});
+
+test("GPA: weighted (honors +0.5, AP +1, none on an F), A+ as 4.3, and cumulative with the transcript so far", () => {
+  const r = gpaReport([{ grade: "A", credits: 3, level: "ap" }, { grade: "B", credits: 3, level: "honors" }, { grade: "F", credits: 3, level: "ap" }]);
+  assert.equal(r.term.toFixed(2), "2.33"); assert.equal(r.weighted.toFixed(2), "2.83"); assert.equal(r.bonus, true); assert.equal(r.cumulative, null);
+  assert.equal(gpaReport([{ grade: "A+", credits: 3 }], { aplus: "4.3" }).term, 4.3);
+  const c = gpaReport([{ grade: "A", credits: 15, level: "regular" }], { prevGpa: "3.0", prevCredits: "45" });
+  assert.equal(c.cumulative, 3.25); assert.equal(c.totalCredits, 60); assert.equal(c.bonus, false);
+  assert.equal(gpaReport([{ grade: "", credits: 3 }]), null);
+});
+
+test("final grade: what the final needs for each letter grade", () => {
+  assert.deepEqual(neededByLetter(65, 40).map((r) => Math.round(r.need * 10) / 10), [127.5, 102.5, 77.5, 52.5]);
+  assert.equal(neededByLetter(93, 25)[0].need, 81);
+});
+
+// ---------- P01: entity clarity (docs/strategy/ROADMAP.md, §3) ----------
+const ldBlocks = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+const nodesOf = (html) => ldBlocks(html).flatMap((b) => { const j = JSON.parse(b); return j["@graph"] || [j]; });
+const typesOf = (n) => [].concat(n["@type"]);
+
+test("entity graph: one Organization, WebSite, SoftwareApplication and founder Person, each @id defined once on the homepage and About page", async () => {
+  const { ID, sameAs } = await import("../scripts/seo/entity.mjs");
+  for (const f of ["index.html", "about.html"]) {
+    const nodes = nodesOf(await read(f));
+    const defined = nodes.filter((n) => n["@id"] && Object.keys(n).length > 1).map((n) => n["@id"]);
+    for (const id of new Set(defined)) assert.equal(defined.filter((d) => d === id).length, 1, `${f}: ${id} is defined more than once`);
+    const org = nodes.filter((n) => n["@id"] === ID.org);
+    assert.equal(org.length, 1, `${f}: exactly one Organization with @id ${ID.org}`);
+    assert.ok(typesOf(org[0]).includes("Organization"), `${f}: the entity is a schema.org Organization`);
+    assert.equal(org[0].alternateName[0], "GetGradify");
+    assert.ok(org[0].areaServed.includes("GB") && org[0].areaServed.includes("Worldwide"), `${f}: areaServed GB and worldwide`);
+    assert.deepEqual(org[0].founder, { "@id": ID.founder }, `${f}: founder is an @id reference`);
+    const person = nodes.filter((n) => n["@id"] === ID.founder);
+    assert.equal(person.length, 1, `${f}: the founder Person is defined once`);
+    assert.equal(person[0]["@type"], "Person"); assert.equal(person[0].name, "Seren Aitchison");
+  }
+  const home = nodesOf(await read("index.html"));
+  assert.equal(home.filter((n) => typesOf(n).includes("WebSite")).length, 1, "one WebSite");
+  assert.equal(home.filter((n) => typesOf(n).includes("SoftwareApplication")).length, 1, "one SoftwareApplication");
+  assert.equal(home.find((n) => typesOf(n).includes("SoftwareApplication"))["@id"], ID.app);
+  assert.deepEqual(home.find((n) => n["@id"] === ID.org).sameAs, sameAs(), "homepage sameAs = the profiles in scripts/seo/entity.mjs");
+});
+
+test("entity graph: sameAs holds only real https profiles (no blanks, duplicates or placeholders), and the founder's sameAs only a filled-in profile", async () => {
+  const { sameAs, PROFILES, founderNode, ID } = await import("../scripts/seo/entity.mjs");
+  const { FOUNDER } = await import("../scripts/seo/pages.mjs");
+  const list = sameAs();
+  assert.ok(list.length >= 1, "at least the TikTok profile");
+  assert.equal(new Set(list).size, list.length, "no duplicates");
+  for (const u of list) assert.match(u, /^https:\/\/[^\s<>"']+\.[a-z]{2,}\/\S+$/i, `${u}: a real https profile URL`);
+  assert.doesNotMatch(list.join(" "), /example\.com|placeholder|todo|xxx/i);
+  assert.ok(list.includes(PROFILES.tiktok));
+  // 6+ consistent profiles is the strategy's target; the count is whatever is really filled in, never padded
+  assert.equal(nodesOf(files.get("about.html")).find((n) => n["@id"] === ID.org).sameAs.length, list.length);
+  assert.equal("sameAs" in founderNode({ linkedin: "" }), false, "no empty founder sameAs");
+  assert.deepEqual(founderNode({ linkedin: "https://www.linkedin.com/in/someone" }).sameAs, ["https://www.linkedin.com/in/someone"]);
+  assert.equal("sameAs" in founderNode(FOUNDER), Boolean(FOUNDER.linkedin));
+});
+
+test("JSON-LD never contains a raw `<` (escaped as \\u003c) and the homepage graph is what entity.mjs builds", async () => {
+  const { rebuildHomepage } = await import("../scripts/seo/entity-homepage.mjs");
+  const home = await read("index.html");
+  assert.equal(rebuildHomepage(home), home, "index.html JSON-LD is out of date: run node scripts/seo/entity-homepage.mjs");
+  for (const [p, html] of files) if (p.endsWith(".html")) for (const b of ldBlocks(html)) assert.ok(!b.includes("<"), `${p}: unescaped < in JSON-LD`);
+  for (const b of ldBlocks(home)) assert.ok(!b.includes("<"), "index.html: unescaped < in JSON-LD");
+});
+
+test("entity graph on ten sampled generated pages: any full Organization node carries areaServed and sameAs", () => {
+  const pages = [...files].filter(([p, h]) => p.endsWith(".html") && h.includes('"@id":"https://getgradify.com/#org"')).map(([p]) => p);
+  assert.ok(pages.length >= 10);
+  for (const p of pages.filter((_, i) => i % Math.ceil(pages.length / 10) === 0).slice(0, 10)) {
+    const orgs = nodesOf(files.get(p)).flatMap((n) => [n, n.publisher, n.author]).filter((n) => n && n["@id"] === "https://getgradify.com/#org" && n.email);
+    for (const o of orgs) { assert.ok(o.areaServed.includes("GB"), p); assert.ok(o.sameAs.length >= 1, p); }
+  }
 });

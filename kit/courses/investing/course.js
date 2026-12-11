@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "InvestorGradify", slug: "investing", name: "Investing", app: "../app.html", page: "/investorgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "an FCA-regulated investment professional or CFA charterholder educator",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#b8ba6e", spectrum: "linear-gradient(90deg, #b8ba6e, #22d3ee)" },
   notice: "<b>Education, not financial advice.</b> InvestorGradify teaches how investing works. It never tells you what to buy or sell, and nothing here is a personal recommendation. The value of investments can fall as well as rise and you may get back less than you put in: your capital is at risk. Tax rules, allowances and limits change and depend on your circumstances; figures are labelled with their tax year or marked illustrative. The lessons were drafted with AI assistance and haven't yet been reviewed by an expert, so check important points against official sources. For a decision about your own money, use a financial adviser authorised by the FCA (check the FCA Register) or free, impartial guidance from MoneyHelper.",

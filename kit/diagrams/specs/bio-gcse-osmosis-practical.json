@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-osmosis-practical",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis",
+ "title": "Required practical: osmosis in potato",
+ "caption": "Equal potato cylinders are left for the same time in distilled water and in a range of sugar solutions, then blotted and reweighed on a balance. In AQA's trial the cylinder in distilled water gained 8.4% of its mass; every one in a sugar solution lost mass.",
+ "alt": "Five test tubes, the first of distilled water and the rest of sugar solution getting more concentrated (0, 0.25, 0.5, 0.75 and 1 mol/dm³), each with a potato cylinder. Under them the percentage change in mass: +8.4, −24.8, −34.4, −36 and −33.4. On the right a balance reading 2.45 g.",
+ "description": [
+  "Equal cylinders in distilled water and sugar solutions.",
+  "Leave for the same time; blot dry; reweigh on a balance.",
+  "Gain in distilled water; loss in every sugar solution."
+ ],
+ "template": "potatoPractical",
+ "labels": [
+  "potato cylinder",
+  "sugar solution",
+  "distilled water",
+  "balance"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "gainsInWater",
+   "text": "the cylinder in distilled water gains mass"
+  },
+  {
+   "type": "fact",
+   "id": "losesInStrong",
+   "text": "cylinders in every sugar solution lose mass"
+  }
+ ]
+}

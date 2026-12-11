@@ -30,7 +30,6 @@ import { renderMasteryMap } from "./mastery-map-view.js";
 import { segmentedHtml, wireSegmented } from "./disclosure.js";
 import { pref, setPref } from "./prefs.js";
 import { pathwaysFor, renderPathway, pathwayHits, hrefOf } from "./pathways.js";
-import { actionCard } from "../core/action-card.js";
 import { KINDS } from "../curriculum/graph.js";
 
 const MIN_DEFAULT = 8;   // a lesson, roughly, until this learner's own pace is known
@@ -104,9 +103,9 @@ export function mountExplore(root) {
     const groups = GROUPS.map((g) => ({ g, items: g.items.filter((s) => sites.has(s.n)) })).filter((x) => x.items.length);
     const total = idx.courses.reduce((a, c) => a + c.units.reduce((b, u) => b + u[3].length, 0), 0);
     root.innerHTML = `${crumbs([["Gradify", "/"], ["Explore", "#/"]])}
-      <header class="gx-ex-head"><h1>Explore</h1><p>${idx.courses.length} courses and ${total.toLocaleString()} lessons across the Gradify sites. Open anything: nothing is locked behind anything else.</p>${searchBox()}</header>
+      <header class="gx-ex-head"><h1>Browse everything</h1><p>${idx.courses.length} courses and ${total.toLocaleString()} lessons across the Gradify sites, in one place. Open anything: nothing is locked behind anything else.</p><p class="gx-ex-door">Know your subject? <a href="/subjects/">Start from its page</a>: its course, specifications, questions and revision hubs together.</p>${searchBox()}</header>
       <div class="gx-ex-browse">
-      ${actionCard({ kicker: "Start anywhere", title: "Find your course by subject, exam board or country", why: "Biology to GCSE to your exam board, AQA to every subject it publishes, England to its qualifications: follow any of them to the lessons.", actions: [{ label: "Explore pathways", icon: "route", href: "#/pathways" }, { label: "By exam board", soft: true, href: "#/boards" }, { label: "By country", soft: true, href: "#/countries" }], cls: "gx-pw-act" })}
+      <div data-study-picker></div>
       ${mine.length || explored.length ? `<section class="gx-ex-sec"><h2>Pick up where you were</h2><div class="gx-ex-row">${mine.slice(0, 4).map((r) => `<a class="gx-ex-mini" href="${esc(r.href)}">${uiIcon("play")}<span><b>${esc(r.title)}</b><small>${esc(r.course)} · ${pc(r.course_pct)} complete</small></span></a>`).join("")}${explored.filter((e) => !mine.some((m) => m.href.startsWith(e.href))).slice(0, 4).map((r) => `<a class="gx-ex-mini" href="${esc(r.href)}">${uiIcon("clock")}<span><b>${esc(r.title)}</b><small>${esc(r.sub || "Explored")}</small></span></a>`).join("")}</div></section>` : ""}
       ${groups.map(({ g, items }) => `<section class="gx-ex-sec"><h2>${esc(g.title)}</h2>${g.blurb ? `<p class="gx-ex-sub">${esc(g.blurb)}</p>` : ""}<div class="gx-ex-sites">${items.map((s) => {
         const cs = sites.get(s.n);
@@ -114,8 +113,10 @@ export function mountExplore(root) {
           <ul>${cs.map((c) => { const p = coursePct(c), n = c.units.reduce((a, u) => a + u[3].length, 0); return `<li><a href="#/course/${esc(c.s)}"><span><b>${esc(c.n)}</b><small>${c.units.length} ${esc(c.U.toLowerCase())}s · ${n} lessons</small></span>${p != null ? `<em class="gx-ex-pct" title="${pc(p)} complete"><i style="width:${Math.max(3, p * 100)}%"></i></em>` : uiIcon("right")}</a></li>`; }).join("")}</ul></article>`;
       }).join("")}</div></section>`).join("")}
       <p class="gx-ex-foot">Looking for a site without a course yet? <a href="/#find">Every Gradify site</a>.</p></div>`;
-    wireSearch();
+    wireSearch(); studyPicker();
   }
+  // "What are you studying?" (kit/ui/study-picker.js): on the overview and the pathways start page
+  const studyPicker = () => { const el = root.querySelector("[data-study-picker]"); if (el) import("./study-picker.js").then((m) => m.mountStudyPicker(el)).catch(() => el.remove()); };
 
   // ---------- a course ----------
   function course(slug, focusUnit) {
@@ -145,7 +146,7 @@ export function mountExplore(root) {
     const chapters = tree.filter((u) => stage === "all" || String(u.stageIndex) === stage || u.id === focusUnit);
     // the course as chapters (accordions) or as its mastery map; arriving at a chapter always shows the chapters
     const view = focusUnit ? "chapters" : pref("explore", "view", "chapters");
-    root.innerHTML = `${crumbs([["Gradify", "/"], ["Explore", "#/"], ...(g ? [[g.title, "#/"]] : []), [c.site, site ? pathOf(site) : "#/"], [c.n, `#/course/${c.s}`]])}
+    root.innerHTML = `${crumbs([["Gradify", "/"], ["Explore", "#/"], [c.site, site ? pathOf(site) : "#/"], [c.n, `#/course/${c.s}`]])}
       <header class="gx-ex-course">
         <div class="gx-ex-ctitle">${tileHtml(site, 56)}<div><span class="gx-kicker">${esc(c.site)} · course</span><h1>${esc(c.n)}</h1>
         <p class="gx-ex-meta"><span>${c.units.length} ${esc(c.U.toLowerCase())}s</span><span>${tree.reduce((a, u) => a + u.topics.length, 0)} topics</span><span>${total} lessons</span><span>≈ ${hours(mins)} in all</span></p></div></div>
@@ -183,7 +184,7 @@ export function mountExplore(root) {
     const [, view0, slug, unit] = location.hash.replace(/^#/, "").split("/"), view = (view0 || "").split("?")[0];
     if (PATHWAY_VIEWS.has(view)) {
       pw ||= pathwaysFor(idx);
-      const title = renderPathway(root, location.hash, { ...pw, crumbs });
+      const title = renderPathway(root, location.hash, { ...pw, crumbs }); studyPicker();
       scrollTo({ top: 0 }); document.title = `${title} · Explore · Gradify`;
       return;
     }

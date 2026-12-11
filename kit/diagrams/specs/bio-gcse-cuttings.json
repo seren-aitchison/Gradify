@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-cuttings",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cloning",
+ "title": "Taking cuttings",
+ "caption": "A short piece of stem is cut from the parent plant, dipped in rooting powder, and planted in damp compost under a cover. It grows roots, giving new plants identical to the parent.",
+ "alt": "A potted parent plant with a cut mark on one shoot; the cutting; a pot of yellow rooting powder; the cutting in a pot of compost under a dashed cover; two identical new plants with roots.",
+ "description": [
+  "Cut from the parent.",
+  "Dip in rooting powder.",
+  "Plant in compost; cover.",
+  "Identical new plants."
+ ],
+ "template": "cuttings",
+ "labels": [
+  "parent plant",
+  "cutting",
+  "rooting powder",
+  "compost"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "clones",
+   "text": "the new plants are identical"
+  }
+ ]
+}

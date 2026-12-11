@@ -1,0 +1,30 @@
+{
+ "id": "bio-dilution-series-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 11: a glucose calibration curve",
+ "title": "Making a glucose dilution series",
+ "caption": "Start with a 10 mmol dm⁻³ glucose standard. For each tube, measure the volume of standard with a graduated pipette (final concentration ÷ 10 × 2 cm³), then make it up to 2 cm³ with distilled water. This gives six tubes of known concentration, from 0.0 to 10.0 mmol dm⁻³.",
+ "alt": "Four numbered panels: an orange-tinted bottle marked 10 mmol dm⁻³; a graduated pipette; a test tube with a blue arrow of water going in; six tubes, getting more orange from left to right, with the words 0 to 10.",
+ "description": [
+  "Glucose standard: 10 mmol dm⁻³.",
+  "Measure the standard with graduated pipettes.",
+  "Make up to 2 cm³ with distilled water.",
+  "Six tubes from 0.0 to 10.0 mmol dm⁻³."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_dilutionSeriesAL",
+ "labels": [
+  "glucose standard",
+  "graduated pipettes",
+  "distilled water",
+  "dilution series"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-natural-selection-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic diversity and natural selection",
+ "title": "Natural selection in a beetle population",
+ "caption": "A mutation produces a dark allele. On dark soil birds eat more pale beetles, so dark beetles have greater reproductive success, and over many generations the allele frequency rises from 1 in 8 to 7 in 8.",
+ "alt": "Four panels of eight beetles on brown soil. Panel 1 has one dark beetle; panel 2 has two and a bird swooping; panel 3 has four and a clutch of mostly dark eggs; panel 4 has seven dark beetles.",
+ "description": [
+  "Mutation.",
+  "Predation.",
+  "Reproductive success.",
+  "Allele frequency."
+ ],
+ "template": "naturalSelectionAL",
+ "labels": [
+  "mutation",
+  "predation",
+  "reproductive success",
+  "allele frequency"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rises",
+   "text": "the number of dark beetles rises each generation"
+  }
+ ]
+}

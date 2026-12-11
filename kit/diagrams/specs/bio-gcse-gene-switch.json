@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-gene-switch",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Protein synthesis and mutations",
+ "title": "Non-coding DNA switches genes on and off",
+ "caption": "Next to a gene is a stretch of non-coding DNA that acts as a switch. Normally it switches the gene on and the protein is made. A variant in the non-coding DNA can switch the gene off, so no protein is made, though the gene itself is unchanged.",
+ "alt": "Two strands, each a grey non-coding section followed by a purple gene. Top: a switch shown on, and an arrow to a chain of amino acids: protein made. Bottom: the non-coding section has a red mark, the switch is off, and the arrow leads to a red cross: no protein made.",
+ "description": [
+  "Switch on: protein made.",
+  "Variant in non-coding DNA: switch off, no protein, gene unchanged."
+ ],
+ "template": "geneSwitch",
+ "labels": [
+  "non-coding DNA",
+  "gene"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "switchControlsGene",
+   "text": "the switch decides whether protein is made"
+  }
+ ]
+}

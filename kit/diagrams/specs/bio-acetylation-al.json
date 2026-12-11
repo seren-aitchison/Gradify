@@ -1,0 +1,28 @@
+{
+ "id": "bio-acetylation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Epigenetic control of gene expression",
+ "title": "Histone acetylation and chromatin",
+ "caption": "Acetylated histones hold DNA loosely, so RNA polymerase can reach the genes. Deacetylated histones pack DNA tightly into condensed chromatin, and the genes are not transcribed.",
+ "alt": "Two panels. Left: orange histone beads spaced out along a blue DNA thread, each with a green acetyl dot, and a green RNA polymerase below. Right: the beads packed tightly in a cluster.",
+ "description": [
+  "Acetylated histones.",
+  "Deacetylated histones.",
+  "RNA polymerase."
+ ],
+ "template": "acetylationAL",
+ "labels": [
+  "acetylated histones",
+  "deacetylated histones",
+  "RNA polymerase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "loose",
+   "text": "acetylation loosens chromatin"
+  }
+ ]
+}

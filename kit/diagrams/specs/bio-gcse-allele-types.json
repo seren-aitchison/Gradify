@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-allele-types",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic inheritance",
+ "title": "Genotype and phenotype",
+ "caption": "Each column shows a pair of chromosomes with the fur-colour alleles marked. BB (homozygous dominant) and Bb (heterozygous) both give brown fur, because B is dominant. Only bb (homozygous recessive) gives white fur.",
+ "alt": "Three panels. Each shows a pair of chromosomes with a band for the allele: brown bands for B and white bands for b. Below each is the genotype, BB, Bb or bb, and a mouse: brown, brown and white.",
+ "description": [
+  "BB: homozygous dominant, brown.",
+  "Bb: heterozygous, brown.",
+  "bb: homozygous recessive, white."
+ ],
+ "template": "alleleTypes",
+ "labels": [
+  "alleles",
+  "genotype",
+  "phenotype"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "dominantShows",
+   "text": "Bb is brown and bb is white"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-active-transport",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Active transport",
+ "title": "Active transport in a root hair cell",
+ "caption": "Mineral ions are more concentrated inside the root hair cell than in the soil water, so to take more in the cell must move them against the concentration gradient. A carrier protein in the cell membrane carries them across, using energy from respiration.",
+ "alt": "A cell membrane across the middle. Above it, the soil water, with three mineral ions; below it, the root hair cell, with twelve. A purple carrier protein in the membrane carries an ion downwards, into the cell, with a lightning symbol for energy from respiration beside it.",
+ "description": [
+  "Soil water: low concentration of mineral ions.",
+  "Inside the cell: high concentration.",
+  "A carrier protein moves ions in, against the gradient.",
+  "It needs energy from respiration."
+ ],
+ "template": "activeTransport",
+ "labels": [
+  "mineral ions",
+  "cell membrane",
+  "carrier protein",
+  "energy from respiration"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "againstGradient",
+   "text": "the ions move from low to high concentration"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "bio-gcse-osmosis-graph",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis",
+ "title": "Potato mass in sugar solutions",
+ "caption": "AQA's trial of the required practical: potato cylinders gained 8.4% of their mass in distilled water and lost mass in every sugar solution, from 24.8% at 0.25 mol/dm³ to about 33 to 36% at the higher concentrations. The curve of best fit crosses zero at a low concentration, close to that inside the potato cells.",
+ "alt": "A graph of percentage change in mass against sugar concentration from 0 to 1.0 mol per cubic decimetre. Five points: plus 8.4 at 0, minus 24.8 at 0.25, minus 34.4 at 0.5, minus 36.0 at 0.75 and minus 33.4 at 1.0. A curve of best fit falls steeply, crosses zero just above 0, then levels off near minus 34.",
+ "description": [
+  "Distilled water (0 mol/dm³): +8.4%: the potato gained water.",
+  "0.25 mol/dm³: −24.8%.",
+  "0.5 mol/dm³: −34.4%.",
+  "0.75 mol/dm³: −36.0%.",
+  "1.0 mol/dm³: −33.4%.",
+  "The curve of best fit crosses zero at a low concentration, then levels off: above that the tissue loses water by osmosis."
+ ],
+ "range": {
+  "x": [
+   0,
+   1.05
+  ],
+  "y": [
+   -42,
+   15
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  [
+   -40,
+   -30,
+   -20,
+   -10,
+   0,
+   10
+  ]
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "sugar concentration / mol/dm³",
+  "% change in mass"
+ ],
+ "curves": [
+  {
+   "expr": "41*exp(-6*x)-34",
+   "colour": "a1",
+   "domain": [
+    0,
+    1.0
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 8.4,
+   "label": "+8.4",
+   "colour": "a2",
+   "dy": -14,
+   "dx": 6
+  },
+  {
+   "x": 0.25,
+   "y": -24.8,
+   "label": "-24.8",
+   "colour": "a2",
+   "dy": -14,
+   "dx": 6
+  },
+  {
+   "x": 0.5,
+   "y": -34.4,
+   "label": "-34.4",
+   "colour": "a2",
+   "dy": -14,
+   "dx": 6
+  },
+  {
+   "x": 0.75,
+   "y": -36.0,
+   "label": "-36.0",
+   "colour": "a2",
+   "dy": -14,
+   "dx": 6
+  },
+  {
+   "x": 1.0,
+   "y": -33.4,
+   "label": "-33.4",
+   "colour": "a2",
+   "dy": -14,
+   "dx": 6
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "41*exp(-6*x)-34",
+   "x": 0,
+   "between": [
+    5,
+    10
+   ],
+   "name": "in distilled water the potato gains mass, as AQA's trial found (+8.4%)"
+  },
+  {
+   "type": "value",
+   "expr": "41*exp(-6*x)-34",
+   "x": 0.25,
+   "between": [
+    -27,
+    -22
+   ],
+   "name": "at 0.25 mol/dm³ the fit is close to the measured −24.8%"
+  },
+  {
+   "type": "value",
+   "expr": "41*exp(-6*x)-34",
+   "x": 1.0,
+   "between": [
+    -36,
+    -32
+   ],
+   "name": "at 1.0 mol/dm³ the fit is close to the measured −33.4%"
+  },
+  {
+   "type": "slope",
+   "expr": "41*exp(-6*x)-34",
+   "x": 0.2,
+   "value": -74.09,
+   "name": "mass change falls as concentration rises"
+  }
+ ]
+}

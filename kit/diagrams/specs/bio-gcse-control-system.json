@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-control-system",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Homeostasis",
+ "title": "Every control system",
+ "caption": "A receptor detects a change, a coordination centre receives and processes the information, and an effector brings about a response that restores the optimum level.",
+ "alt": "Numbered picture panels joined by arrows: 1, stimulus (a change); 2, receptor (detects the change); 3, coordination centre (e.g. the brain); 4, effector (a muscle or gland); 5, response (restores the optimum).",
+ "description": [
+  "A stimulus: a change inside or outside the body.",
+  "Receptor cells detect the stimulus.",
+  "A coordination centre, such as the brain, spinal cord or pancreas, receives and processes the information.",
+  "An effector, a muscle or a gland, is made to act.",
+  "The response brings conditions back to the optimum level."
+ ],
+ "template": "pic_controlSystem",
+ "labels": [
+  "stimulus",
+  "receptor",
+  "coordination centre",
+  "effector",
+  "response"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

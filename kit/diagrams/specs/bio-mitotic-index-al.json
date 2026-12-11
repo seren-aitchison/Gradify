@@ -1,0 +1,35 @@
+{
+ "id": "bio-mitotic-index-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The cell cycle and mitosis",
+ "title": "Counting cells for the mitotic index",
+ "caption": "In this field of view, 8 of 40 cells are in mitosis, so the mitotic index is 8 ÷ 40 = 0.2.",
+ "alt": "A circular field of view with 40 boxy cells in five rows. Most have a round blue nucleus; eight show stained chromosomes as threads, a line across the middle, two V-shapes or two new nuclei. A box beside it shows the count and calculation.",
+ "description": [
+  "Cell in mitosis.",
+  "Cell in interphase.",
+  "Mitotic index."
+ ],
+ "template": "mitoticIndexAL",
+ "labels": [
+  "cell in mitosis",
+  "cell in interphase",
+  "mitotic index"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "index",
+   "text": "8 ÷ 40 = 0.2"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 2: a root tip squash and the mitotic index"
+  }
+ ]
+}

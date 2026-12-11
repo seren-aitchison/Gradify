@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-nerve-pathway",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The nervous system and reflexes",
+ "title": "From stimulus to response",
+ "caption": "Electrical impulses carry information from a receptor along neurones to the CNS (central nervous system), which coordinates the response of an effector.",
+ "alt": "Numbered picture panels joined by arrows: 1, stimulus (a change); 2, receptor (starts an impulse); 3, coordinator (the CNS); 4, effector (muscle or gland); 5, response.",
+ "description": [
+  "A stimulus, such as a hot object.",
+  "A receptor detects it and starts an electrical impulse.",
+  "The impulse travels along neurones to the CNS, the brain and spinal cord, which coordinates a response.",
+  "Impulses travel to an effector: a muscle contracts or a gland secretes.",
+  "The response, such as pulling the hand away."
+ ],
+ "template": "pic_nervePathway",
+ "labels": [
+  "stimulus",
+  "receptor",
+  "coordinator",
+  "effector",
+  "response"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

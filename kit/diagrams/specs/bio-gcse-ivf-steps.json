@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-ivf-steps",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Treating infertility",
+ "title": "In vitro fertilisation (IVF)",
+ "caption": "In IVF, eggs are fertilised outside the body, in a laboratory, and one or two embryos are placed in the mother's uterus.",
+ "alt": "Numbered picture panels joined by arrows: 1, FSH and LH (several eggs mature); 2, eggs collected (from the mother); 3, fertilised (in the laboratory); 4, embryos develop (tiny balls of cells); 5, inserted (one or two embryos).",
+ "description": [
+  "The mother is given FSH and LH so that several eggs mature.",
+  "The eggs are collected from the mother.",
+  "In the laboratory, the eggs are mixed with the father's sperm and fertilised.",
+  "The fertilised eggs develop into embryos.",
+  "Once each is a small ball of cells, one or two embryos are placed in the mother's uterus."
+ ],
+ "template": "pic_ivfSteps",
+ "labels": [
+  "FSH and LH",
+  "eggs collected",
+  "fertilised",
+  "embryos develop",
+  "inserted"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

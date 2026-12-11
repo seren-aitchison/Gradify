@@ -1,0 +1,36 @@
+{
+ "id": "bio-gcse-digestive-system",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Organisation and the digestive system",
+ "title": "The human digestive system",
+ "caption": "Food passes from the mouth down the oesophagus to the stomach, then through the small intestine, where digestion is finished and the products are absorbed, and the large intestine, where water is absorbed. The liver and pancreas add bile and enzymes to the small intestine.",
+ "alt": "An outline of a human head and body containing the digestive system: the mouth and salivary glands, the oesophagus, the stomach, the liver with the gall bladder beneath it, the pancreas, the coiled small intestine, the large intestine framing it, and the anus.",
+ "description": [
+  "Mouth and salivary glands: food is chewed and starch digestion begins.",
+  "Oesophagus: carries food to the stomach.",
+  "Stomach: churns food with acid and a protease.",
+  "Liver and pancreas: add bile and enzymes to the small intestine.",
+  "Small intestine: digestion is finished; products are absorbed.",
+  "Large intestine: water is absorbed."
+ ],
+ "template": "gut",
+ "labels": [
+  "mouth",
+  "salivary glands",
+  "oesophagus",
+  "liver",
+  "stomach",
+  "pancreas",
+  "small intestine",
+  "large intestine"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "pathOrder",
+   "text": "food passes through the stomach, then the small intestine, then the large intestine"
+  }
+ ]
+}

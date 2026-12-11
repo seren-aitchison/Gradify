@@ -1,0 +1,28 @@
+{
+ "id": "bio-sticky-ends-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Producing DNA fragments for gene technology",
+ "title": "A restriction enzyme leaves sticky ends",
+ "caption": "A restriction enzyme recognises the palindromic recognition site GAATTC and cuts each strand at a different point. The staggered cut leaves single-stranded sticky ends.",
+ "alt": "Two rows of coloured base tiles with GAATTC outlined in red and a stepped red cut line, a pair of scissors, then the two cut pieces with their single-stranded AATT tails outlined in green.",
+ "description": [
+  "Recognition site.",
+  "Restriction enzyme.",
+  "Sticky ends."
+ ],
+ "template": "stickyEndsAL",
+ "labels": [
+  "recognition site",
+  "restriction enzyme",
+  "sticky ends"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "palindrome",
+   "text": "the site is palindromic"
+  }
+ ]
+}
