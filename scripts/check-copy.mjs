@@ -45,9 +45,8 @@ export const ALLOWED = [
   // Streak features: another packet retires streaks (R20), so the copy that describes them stays until then.
   // P18 (retire streaks; Momentum and mastery progress instead) owns every entry in this block.
   ...[
-    "journey.html",
     "kit/app/main.js", "kit/app/widgets.js", "kit/course/course.js", "kit/game/achievements.js",
-    "kit/game/dots-view.js", "kit/game/dots.js", "kit/game/engine.js", "kit/game/habits.js",
+    "kit/game/dots-view.js", "kit/game/engine.js", "kit/game/habits.js",
     "kit/intel/inbox.js", "kit/learning/learner-data.js", "kit/learning/mastery.js",
     "kit/lifeos/lifeos.js", "kit/quality/constitution.js", "kit/tools/practise.js", "kit/ui/art.js",
   ].map((file) => ({ file, rules: ["streak", "streak-loss"], packet: "P18", why: "streak feature copy, retired by P18" })),

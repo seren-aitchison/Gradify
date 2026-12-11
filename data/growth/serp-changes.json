@@ -375,5 +375,15 @@
   "field": "description",
   "reason": "strategy decision: Momentum replaces streaks (docs/STRATEGY-BUILD-PLAN.md, batch 1), so the description says 'good runs' instead of 'streaks'; the meaning and keywords are otherwise unchanged",
   "evidence": "docs/STRATEGY-BUILD-PLAN.md, batch 1: streaks are retracted across the product and its pages"
+ },
+ {
+  "date": "2026-12-11",
+  "pages": [
+   "journey.html"
+  ],
+  "field": "description",
+  "reason": "strategy decision: Momentum replaces streaks (docs/STRATEGY-BUILD-PLAN.md, batch 1), so the description says 'Momentum' instead of 'streak'; the meaning and keywords are otherwise unchanged",
+  "evidence": "docs/STRATEGY-BUILD-PLAN.md, batch 1: streaks are retracted across the product and its pages",
+  "override": "a product change: the page described a streak feature the product no longer frames as a streak"
  }
 ]

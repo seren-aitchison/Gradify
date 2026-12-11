@@ -354,7 +354,7 @@ test("trophies: won from this year's days, with how close the rest are", async (
   const list = [{ tracker: TRACKERS.workout, values: new Map(days.map((d) => [d, 1])) }, { tracker: TRACKERS.period, values: new Map(days.map((d) => [d, 2])) }];
   const t = Object.fromEntries(trophies(list, [], { now: NOW, levels: { workout: 3 } }).map((x) => [x.id, x]));
   assert.equal(t.first.got, true); assert.equal(t.streak7.got, true); assert.equal(t.streak30.have, 8);
-  assert.equal(t.perfect7.got, true, "every counted tracker done eight days running");
+  assert.equal(t.perfect7.got, true, "every counted tracker done on eight days");
   assert.equal(t.level5.got, false); assert.equal(t.level5.have, 3);
   assert.equal(t.allround.have, 1, "the period is never counted");
   assert.equal("hours100" in t, false, "no hours trophy without the hours tracker");
