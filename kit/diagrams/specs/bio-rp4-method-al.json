@@ -1,0 +1,30 @@
+{
+ "id": "bio-rp4-method-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 4: the permeability of beetroot membranes",
+ "title": "Measuring pigment leakage from beetroot",
+ "caption": "AQA's example method. Make 5 cm³ colour standards from 0% to 100% beetroot extract and plot their absorbances as a calibration curve. Warm 2 cm³ of each alcohol concentration in bunged tubes in a water bath at 30 °C. Add two rinsed, blotted beetroot discs to each tube and leave for 5 minutes, shaking gently every minute. Then measure the absorbance of each solution with a colorimeter.",
+ "alt": "Four numbered panels: six tubes getting more purple from left to right with the words 0–100%; three tubes with grey bungs in a pale blue water bath; a tube with two purple discs and the words 5 min; a colorimeter reading 0.65 beside a purple cuvette.",
+ "description": [
+  "Colour standards and a calibration curve.",
+  "Alcohol in bunged tubes at 30 °C.",
+  "Two discs per tube for 5 minutes.",
+  "Measure the absorbance of each solution."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_rp4MethodAL",
+ "labels": [
+  "colour standards",
+  "water bath at 30 °C",
+  "two discs",
+  "absorbance"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

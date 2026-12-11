@@ -24,5 +24,12 @@
    "id": "index",
    "text": "8 ÷ 40 = 0.2"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 2: a root tip squash and the mitotic index"
+  }
  ]
 }

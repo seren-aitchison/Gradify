@@ -254,6 +254,16 @@
       3
      ],
      "published": true
+    },
+    {
+     "id": "u15-568",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -374,6 +384,16 @@
       3
      ],
      "published": true
+    },
+    {
+     "id": "u15-569",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -388,6 +408,16 @@
      "id": "u15-111",
      "coverage": "full",
      "objectives": [
+      3
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-570",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
       3
      ],
      "published": true
