@@ -9,6 +9,7 @@ import { institutionAdmin } from "../data/institutions.js";
 import { KINDS, ADMIN_STATUS, CONTRACTS_ON, reasonText, templateFrom, dashboardGrid, templateSummary, ADMIN_SEES } from "./rules.js";
 
 import { esc } from "../core/text.js";
+import { confirmDestructive } from "../ui/overlay.js";
 const ev_ = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const when = (t) => (t ? new Date(t).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "");
@@ -113,7 +114,7 @@ export async function mountAdmin(root) {
         say(r.assigned ? `Sent to ${r.assigned} ${r.assigned === 1 ? "person" : "people"}. Each of them decides whether to take it on.` : "Everyone you picked already has this card open.");
         ev_("institution_card_assigned", { n: r.assigned }); setTimeout(home, 1200);
       } else if (t.dataset.remove) {
-        if (!confirm(`Remove ${t.dataset.name}? Your access to their cards ends straight away. They keep their own record.`)) return;
+        if (!(await confirmDestructive({ title: `Remove ${t.dataset.name}?`, body: "Your access to their cards ends straight away. They keep their own record.", confirm: "Remove" }))) return;
         const r = await A.remove(t.dataset.remove);
         if (r?.ok === false) { say(reasonText(r.reason)); return; }
         ev_("institution_member_removed"); home();

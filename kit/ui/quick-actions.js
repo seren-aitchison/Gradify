@@ -109,7 +109,7 @@ export const EXTRA = [
   ["delete", "trash", "Delete", "You can undo it", "x"],
 ];
 /** each menu action's key in the ••• menu (pure; tests) */
-export const MENU_KEYS = { pin: "p", save: "s", tag: "g", link: "l", schedule: "t", note: "n", share: "c", history: "h", ...Object.fromEntries(EXTRA.map(([a, , , , k]) => [a, k])) };
+export const MENU_KEYS = { pin: "p", bookmark: "b", save: "s", tag: "g", link: "l", schedule: "t", note: "n", share: "c", history: "h", ...Object.fromEntries(EXTRA.map(([a, , , , k]) => [a, k])) };
 
 // ---------- create ----------
 /** what can be made from anywhere (pure; tests). [id, label, icon, what, needs] */

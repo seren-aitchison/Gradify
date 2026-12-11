@@ -8,6 +8,7 @@
 // Formats describe defaults for a kind of exam, so new formats can be added without changing the runner.
 import { renderQuestion, wireQuestions, markQuestion, answerText, restoreResponse, TYPES } from "./questions.js";
 import { esc, inline } from "../core/text.js";
+import { ask } from "../ui/overlay.js";
 
 export const FORMATS = {
   sba: { label: "Single best answer", types: ["sba"], perQuestion: 1.7, note: "One best answer from five options, as in SQE1." },
@@ -68,9 +69,9 @@ export function runExam(el, cfg, items, onFinish) {
     el.querySelector("[data-next]")?.addEventListener("click", () => { store(); tick(); k++; paint(); });
     el.querySelector("[data-flag]").addEventListener("click", () => { store(); flagged.has(k) ? flagged.delete(k) : flagged.add(k); paint(); });
     el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { store(); tick(); k = Number(b.dataset.go); paint(); }));
-    el.querySelector("[data-finish]").addEventListener("click", () => {
+    el.querySelector("[data-finish]").addEventListener("click", async () => {
       store(); const un = responses.filter((x) => x === undefined).length;
-      if (un && !confirm(`${un} question${un === 1 ? " is" : "s are"} unanswered. Finish anyway?`)) return;
+      if (un && !(await ask({ title: `${un} question${un === 1 ? " is" : "s are"} unanswered`, body: "Finish now, or go back and answer them?", confirm: "Finish anyway", cancel: "Go back" }))) return;
       finish();
     });
   };

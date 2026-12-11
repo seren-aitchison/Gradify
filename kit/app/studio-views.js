@@ -18,6 +18,7 @@ import { addTasks } from "../cards/life_admin/index.js";
 import { APP_ICONS, iconSvg, useIcon, currentIcon } from "../game/app-icons.js";
 import { playSound } from "../game/notify-sound.js";
 import { keep, kept, drop, keptIds, newId, shrink, canKeep } from "../game/keep.js";
+import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -55,7 +56,6 @@ export async function renderStudio(view, c, arg, more = []) {
     view.innerHTML = `<section class="sup studio" aria-labelledby="st-h">
       ${head("palette", "Studio", "Make it yours. Everything here is free, private to you, and one tap to undo.")}
       <h1 id="st-h" class="sup-title">Studio</h1>
-      <p class="sup-toast" role="status" aria-live="polite"></p>
       ${st.prev ? `<div class="sup-row">${btn(`${icon("refresh")}<span>Undo the last change</span>`, "data-undo")}</div>` : ""}
       <div class="panel glass sup-card"><h2 class="sup-h">Colour</h2><p class="sup-sub">Pick one colour; the rest of the palette is made from it, readable on light and dark pages.</p>
         <div class="st-swatches" role="group" aria-label="Colours">${CURATED.map((k) => `<button type="button" class="st-sw" style="--sw:${k.accent}" data-accent="${k.accent}" aria-pressed="${st.accent === k.accent}" aria-label="${esc(k.name)}"></button>`).join("")}
@@ -84,7 +84,7 @@ export async function renderStudio(view, c, arg, more = []) {
     </section>`;
   };
   draw();
-  const say = (t) => { const el = view.querySelector(".sup-toast"); if (el) el.textContent = t || ""; };
+  const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const root = view.firstElementChild;
   // listeners on the view's first child are replaced with it on every draw, so wire after each one
   const wire = () => {
@@ -194,7 +194,6 @@ async function renderSmall(view, c) {
   view.innerHTML = `<section class="sup small-things" aria-labelledby="sm-h">
     ${head("sparkles", "Small things", "All optional. None of it is scored, and none of it is shared.", "#/studio")}
     <h1 id="sm-h" class="sup-title">Small things</h1>
-    <p class="sup-toast" role="status" aria-live="polite"></p>
     ${wild ? `<div class="panel glass sup-card"><span class="kicker">${icon("star")}This week's wildcard</span><p>${esc(wild.line)}</p><div class="sup-row">${wild.href ? link("Try it", wild.href, true) : ""}${btn("Done", "data-wild")}${btn("Not this week", "data-wild")}</div></div>` : ""}
     ${section("pin", "flag", "Today's one thing", `<p class="sup-sub">One intention for today. It's gone tomorrow, nothing carried over.</p>${pin ? `<p class="sup-note">${esc(pin)}</p>` : ""}
       <form class="sup-row" data-pin><label class="sr-only" for="sm-pin">Today's one thing</label><input id="sm-pin" class="input" maxlength="80" placeholder="e.g. Finish the essay plan" value="${esc(pin || "")}" autocomplete="off">${btn(pin ? "Change" : "Pin it", 'type="submit"', true)}${pin ? btn("Unpin", "data-unpin") : ""}</form>`, true)}
@@ -217,7 +216,7 @@ async function renderSmall(view, c) {
       <div class="sup-row">${btn("Keep it", "data-doodle-keep", true)}${btn("Clear", "data-doodle-clear")}</div><div class="sm-strip" data-strip="doodle:"></div>` : `<p class="sup-sub">This browser can't keep pictures.</p>`)}
     <div class="panel glass sup-card"><h2 class="sup-h">First Minute</h2><label class="sup-check"><input type="checkbox" data-first ${d.firstMinute ? "checked" : ""}> Start the first visit of each day with a 2-second breath and one line</label></div>
   </section>`;
-  const say = (t) => { const el = view.querySelector(".sup-toast"); if (el) el.textContent = t || ""; };
+  const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const save = async (next, what) => { d = next; c.x.learner = { ...c.x.learner, delight: d }; await c.saveLearner({ delight: d }); if (what) ev_("delight_used", { what }); };
   const root = view.firstElementChild;
   strips(view);
@@ -324,7 +323,6 @@ export async function renderVision(view, c, arg) {
     view.innerHTML = `<section class="sup vision" aria-labelledby="vb-h">${head("grid", "Vision boards", "Private, always. Pictures stay on this device; only you see a board.", "#/studio")}
       <h1 id="vb-h" class="sup-title">Vision boards</h1>
       <div class="sup-row" role="group" aria-label="Card">${active.map((k) => link(esc(k.name), `#/vision/${k.id}`, k.id === card)).join("")}</div>
-      <p class="sup-toast" role="status" aria-live="polite"></p>
       ${boards.map((b) => `<article class="panel glass sup-card" data-board="${b.id}"><h2 class="sup-h">${icon("lock")}${esc(b.title)}</h2>
         <ul class="vb-grid">${(b.items || []).map((i) => `<li>${i.kind === "image" ? `<img alt="" data-img="${esc(i.img)}">` : `<p>${esc(i.text)}</p>`}<button type="button" class="btn btn-ghost pp-btn" data-rm="${esc(i.id)}" aria-label="Remove">${icon("x")}</button></li>`).join("")}</ul>
         ${(b.items || []).length < MAX_ITEMS ? `<div class="sup-row"><label class="btn btn-ghost pp-btn">${icon("upload")}<span>Add a picture or screenshot</span><input type="file" accept="image/*" data-add-img hidden></label>
@@ -336,7 +334,7 @@ export async function renderVision(view, c, arg) {
     for (const img of view.querySelectorAll("[data-img]")) { const b = await kept(img.dataset.img).catch(() => null); if (b) img.src = URL.createObjectURL(b); }
     wire();
   };
-  const say = (t) => { const el = view.querySelector(".sup-toast"); if (el) el.textContent = t || ""; };
+  const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const wire = () => {
     const r = view.firstElementChild;
     r.querySelector("[data-new]").addEventListener("submit", async (e) => { e.preventDefault(); await save(addBoard(v, newBoard(card, view.querySelector("#vb-new").value)), "new"); draw(); });

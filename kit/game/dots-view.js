@@ -21,6 +21,7 @@ import { TRACKERS, PALETTE, SURFACES, BOARD_THEMES, DEFAULT_SURFACE, DEFAULT_STA
 import { readFeed, onDots } from "./dots-bridge.js";
 import { momentum } from "./self.js";
 import { toast as uiToast } from "../ui/feedback.js";
+import { askText } from "../ui/overlay.js";
 import { esc } from "../core/text.js";
 import { icon, ICONS } from "../core/icons.js";
 import { glassSymbol } from "../core/glass-icons.js";
@@ -2444,7 +2445,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     box.querySelectorAll("[data-weekly]").forEach((b) => b.addEventListener("click", () => { const n = Number(b.dataset.weekly); D.weekly = { ...(D.weekly || {}) }; if (n) D.weekly[t.id] = n; else delete D.weekly[t.id]; memo = {}; save(); paint(); draw?.(); box.querySelector(`[data-weekly="${n}"]`)?.focus(); }));
     box.querySelector("[data-key-in]")?.addEventListener("change", (e) => { D.keystone = e.target.checked ? t.id : D.keystone === t.id ? null : D.keystone; save(); paint(); });
     box.querySelector("[data-twice-in]")?.addEventListener("change", (e) => { D.twice = { ...(D.twice || {}), [t.id]: e.target.checked }; if (!e.target.checked) delete D.twice[t.id]; save(); paint(); });
-    box.querySelector("[data-tap-copy]")?.addEventListener("click", async (e) => { try { await navigator.clipboard.writeText(tapLink(t)); e.currentTarget.lastChild.textContent = "Copied"; } catch { prompt("Copy this link", tapLink(t)); } });
+    box.querySelector("[data-tap-copy]")?.addEventListener("click", async (e) => { try { await navigator.clipboard.writeText(tapLink(t)); e.currentTarget.lastChild.textContent = "Copied"; } catch { askText({ title: "Copy this link", label: "Your tap link", value: tapLink(t), hint: "Select it and copy it: this browser didn't let Gradify copy it for you.", confirm: "Done", cancel: "Close" }); } });
     box.querySelector("[data-tap-nfc]")?.addEventListener("click", async (e) => {
       const b = e.currentTarget; b.lastChild.textContent = "Hold a tag to your phone…";
       try { await new window.NDEFReader().write({ records: [{ recordType: "url", data: tapLink(t) }] }); b.lastChild.textContent = "Tag written"; } catch { b.lastChild.textContent = "Couldn't write it"; }
