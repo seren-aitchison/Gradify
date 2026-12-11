@@ -14,7 +14,7 @@
 import { esc, ensureStyles, isMac } from "../ui/store.js";
 import { combobox } from "../ui/forms.js";
 import { uiIcon } from "../ui/icons.js";
-import { openDrawer } from "../ui/overlay.js";
+import { openDrawer, askText } from "../ui/overlay.js";
 import { toast as defaultToast } from "../ui/feedback.js";
 import { shortcuts } from "../ui/keys.js";
 import { recent } from "../ui/places.js";
@@ -390,13 +390,13 @@ export async function renderSearch(view, ctx = {}) {
     if (u) { const gone = unsaveSearch(u.dataset.unsave); paintSide(); toast({ html: `Removed the saved search <b>${esc(gone?.name || "")}</b>` }, { undo: () => { restoreSaved(gone); paintSide(); } }); return; }
     if (e.target.closest("[data-clear-history]")) { const was = searchHistory(); if (!clearSearchHistory()) { toast("Couldn't clear them: this browser isn't letting Gradify change what it keeps.", { tone: "warn" }); return; } paintSide(); toast("Recent searches cleared.", { undo: () => { restoreHistory(was); paintSide(); } }); }
   });
-  $(".sx-save").addEventListener("click", () => {
+  $(".sx-save").addEventListener("click", async () => {
     const q = parseQuery(raw, chips), s = queryString(q);
     if (!s) { toast("Type a search to save it."); input.focus(); return; }
     const was = isSaved(s);
     if (was) { unsaveSearch(was.id); toast({ html: `Removed the saved search <b>${esc(was.name)}</b>` }, { undo: () => { restoreSaved(was); paintSide(); } }); }
     else {
-      const name = prompt("Name this search", q.text || s); if (name == null) return;
+      const name = await askText({ title: "Save this search", label: "Name", value: q.text || s }); if (name == null) return;
       if (!saveSearch(name, s)) { toast("Couldn't save it: this browser isn't letting Gradify keep anything.", { tone: "warn" }); return; }
       toast({ html: `Saved <b>${esc(name || s)}</b>: it's under Saved searches, and in quick search.` }, { tone: "ok" });
     }
