@@ -30,6 +30,10 @@ T: Quanta | Discrete amounts of energy; Planck assumed energy is exchanged in qu
 SUM: Quantum theory began around 1900 when classical physics failed to explain blackbody radiation, the photoelectric effect and atomic stability.
 SUM: Each puzzle was solved by assuming energy and angular momentum come in discrete amounts.
 SUM: Quantum mechanics still applies to large objects, but its effects are too small to notice.
+EV: established | Quantum theory began around 1900 when classical physics failed to explain how hot objects glow
+SRC: OpenStax, University Physics Volume 3, chapter 6 "Photons and Matter Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-introduction
+SRC: OpenStax, College Physics 2e, section 29.1 "Quantization of Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-1-quantization-of-energy
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What did Planck assume to explain blackbody radiation? | That energy is exchanged in discrete quanta E = hf.
 Q: What sets the scale at which quantum effects become important? | Planck's constant: when actions are comparable to h.
 M1#physics-u20-01-q1: Who proposed that matter has wave properties? | de Broglie | Bohr | Planck | Einstein | 1924.
@@ -63,6 +67,10 @@ T: Planck's law | The energy density u(f) = (8πhf^{3}/c^{3})/(e^{hf/k_{B}T} −
 SUM: Classical physics predicted a hot cavity would radiate infinite energy at short wavelengths.
 SUM: Planck's assumption that oscillators exchange energy in units of hf suppresses high-frequency modes exponentially.
 SUM: Planck's law reduces to Rayleigh–Jeans at low frequency and gives Wien's and Stefan–Boltzmann laws.
+EV: established | Planck assumed oscillators exchange energy only in units of hf
+SRC: OpenStax, University Physics Volume 3, section 6.1 "Blackbody Radiation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation
+SRC: OpenStax, College Physics 2e, section 29.1 "Quantization of Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-1-quantization-of-energy
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What was the ultraviolet catastrophe? | The classical prediction of infinite emitted energy at high frequencies.
 Q: Why does Planck's law avoid the catastrophe? | High-frequency modes need large quanta hf ≫ k_{B}T, which are exponentially unlikely to be excited.
 M1#physics-u20-02-q1: At low frequencies, Planck's law reduces to: | The Rayleigh–Jeans law | Wien's law | Zero | Stefan's law | Classical limit.
@@ -99,6 +107,10 @@ T: Threshold frequency | f_{0}, below which no electrons are emitted whatever th
 SUM: Electrons are emitted only if the light's frequency exceeds a threshold, however intense it is.
 SUM: Einstein explained this with photons, each delivering energy hf to one electron.
 SUM: Intensity changes only the number of emitted electrons, not their maximum energy.
+EV: established | Electrons are emitted only if the light's frequency exceeds a threshold, however intense it is
+SRC: OpenStax, University Physics Volume 3, section 6.2 "Photoelectric Effect" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect
+SRC: OpenStax, College Physics 2e, section 29.2 "The Photoelectric Effect" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-2-the-photoelectric-effect
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: State Einstein's photoelectric equation. | hf = φ + KE_{max}.
 Q: What does the intensity of light affect in the photoelectric effect? | The number of emitted electrons, not their maximum energy.
 M1#physics-u20-03-q1: Increasing frequency above threshold increases: | Maximum KE of electrons | Number of electrons only | Work function | Nothing | KE = hf − φ.
@@ -132,6 +144,10 @@ T: Inverse Compton scattering | Energetic electrons boosting photons, producing 
 SUM: X-rays scattering off electrons increase in wavelength by an amount depending on the scattering angle.
 SUM: Compton explained it as a collision with a photon carrying momentum h/λ, using energy and momentum conservation.
 SUM: The Compton shift is independent of the incident wavelength; only its relative size changes.
+EV: established | When X-rays scatter off electrons, their wavelength increases by an amount depending on the scattering angle
+SRC: OpenStax, University Physics Volume 3, section 6.3 "The Compton Effect" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-3-the-compton-effect
+SRC: OpenStax, College Physics 2e, section 29.4 "Photon Momentum" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-4-photon-momentum
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does Compton scattering demonstrate? | Photons carry momentum and scatter like particles.
 Q: What is the Compton wavelength of the electron? | h/(m_{e}c) ≈ 2.43 pm.
 M1#physics-u20-04-q1: The maximum Compton shift occurs at scattering angle: | 180° | 90° | 0° | 45° | 1 − cos θ = 2.
@@ -165,6 +181,10 @@ T: Which-path information | Knowledge of the path taken, which destroys interfer
 SUM: Light and matter both show wave and particle behaviour, and which appears depends on the experiment.
 SUM: E = hf and p = h/λ hold for photons and matter particles alike.
 SUM: A quantum object doesn't switch between wave and particle; it is a single entity showing both features.
+EV: established | Light and matter both show wave and particle behaviour
+SRC: OpenStax, University Physics Volume 3, section 6.6 "Wave-Particle Duality" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-6-wave-particle-duality
+SRC: OpenStax, College Physics 2e, section 29.5 "The Particle-Wave Duality" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-5-the-particle-wave-duality
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: Give evidence that electrons behave as waves. | Electron diffraction from crystals and interference in double slits.
 Q: What is complementarity? | Bohr's idea that wave and particle aspects are both needed but can't be observed simultaneously in one experiment.
 M1#physics-u20-05-q1: The photoelectric effect is evidence of light's: | Particle nature | Wave nature | Polarisation | Speed | Photons.
@@ -197,6 +217,10 @@ T: Thermal neutron | A neutron of about 0.025 eV with wavelength 0.18 nm, used t
 SUM: Every particle has a wavelength λ = h/p, inversely proportional to its momentum.
 SUM: Electron wavelengths are comparable to atomic spacings, making electron diffraction and microscopes possible.
 SUM: An orbit fitting a whole number of wavelengths explains Bohr's quantisation mvr = nħ.
+EV: established | Every particle has a wavelength inversely proportional to its momentum
+SRC: OpenStax, University Physics Volume 3, section 6.5 "De Broglie’s Matter Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves
+SRC: OpenStax, College Physics 2e, section 29.6 "The Wave Nature of Matter" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-6-the-wave-nature-of-matter
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: State de Broglie's relation. | λ = h/p.
 Q: Why can electron microscopes resolve atoms? | Fast electrons have wavelengths of picometres, far shorter than light.
 M1#physics-u20-06-q1: Doubling a particle's momentum makes its wavelength: | Half | Double | Unchanged | Four times | λ ∝ 1/p.
@@ -230,6 +254,10 @@ T: Delayed choice | Wheeler's experiments deciding whether to measure path or in
 SUM: Particles sent one at a time through two slits build up an interference pattern dot by dot.
 SUM: Probability is |ψ_{1} + ψ_{2}|^{2}, including interference terms that classical particles lack.
 SUM: Any record of the path, even unread, makes the terms incoherent and removes the fringes.
+EV: established | Sending particles one at a time through two slits builds up an interference pattern
+SRC: OpenStax, University Physics Volume 3, section 6.6 "Wave-Particle Duality" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-6-wave-particle-duality
+SRC: OpenStax, College Physics 2e, section 29.8 "The Particle-Wave Duality Reviewed" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-8-the-particle-wave-duality-reviewed
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume III, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/III_toc.html
 Q: What happens to the interference pattern if which-path information is available? | It disappears.
 Q: How is probability computed for two indistinguishable paths? | Add the amplitudes first, then square: |ψ_{1} + ψ_{2}|^{2}.
 M1#physics-u20-07-q1: With single electrons sent one at a time, the screen shows: | An interference pattern building up dot by dot | Two bands only | A uniform blur | Nothing | Each electron interferes with itself.
@@ -264,6 +292,10 @@ T: Natural linewidth | The energy spread of about ħ/τ of an excited state with
 SUM: Position and momentum can't both have precisely defined values: Δx Δp_{x} ≥ ħ/2.
 SUM: Confining an electron raises its kinetic energy, which sets atomic sizes and energies.
 SUM: The principle is a property of quantum states, not of clumsy instruments.
+EV: established | Position and momentum can't both have precisely defined values
+SRC: OpenStax, University Physics Volume 3, section 7.2 "The Heisenberg Uncertainty Principle" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle
+SRC: OpenStax, College Physics 2e, section 29.7 "Probability: The Heisenberg Uncertainty Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-7-probability-the-heisenberg-uncertainty-principle
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: State the position–momentum uncertainty relation. | Δx Δp ≥ ħ/2.
 Q: How does the uncertainty principle explain zero-point energy? | Confining a particle forces a momentum spread, so its kinetic energy can't be zero.
 M1#physics-u20-08-q1: An excited state with lifetime 10^{-8} s has energy width about: | 3 × 10^{-8} eV | 1 eV | 10^{-3} eV | 0 | ħ/τ ≈ 6.6 × 10^{-8} eV.
@@ -298,6 +330,9 @@ T: Probability density | The squared magnitude of ψ, giving the probability of 
 SUM: The wavefunction ψ is a generally complex object describing a quantum system's state.
 SUM: Its squared magnitude gives probabilities, while ψ itself can be negative or complex.
 SUM: Overall phase is unobservable but relative phases matter for interference.
+EV: established | The wavefunction describes a quantum system's state and its squared magnitude gives probability
+SRC: OpenStax, University Physics Volume 3, section 7.1 "Wave Functions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does |ψ|^{2} represent? | Probability density of finding the particle at a position.
 Q: Why must wavefunctions be normalised? | Total probability of finding the particle somewhere must be 1.
 M1#physics-u20-09-q1: Multiplying ψ by e^{iθ} (a global phase): | Changes nothing observable | Changes probabilities | Flips the spin | Doubles energy | Global phase is unobservable.
@@ -332,6 +367,9 @@ T: Path integral | Feynman's formulation summing amplitudes e^{iS/ħ} over every
 SUM: Amplitudes for indistinguishable alternatives add before squaring, which is the source of interference.
 SUM: Distinguishable alternatives add probabilities, and sequential steps multiply amplitudes.
 SUM: In the limit ħ → 0 only the classical path of stationary action survives.
+EV: established | Amplitudes for indistinguishable alternatives add before squaring
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume III, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/III_toc.html
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: When do you add amplitudes rather than probabilities? | When the alternatives are indistinguishable (no record of which occurred).
 Q: What does the path integral sum over? | Amplitudes e^{iS/ħ} for all possible paths.
 M1#physics-u20-10-q1: Two indistinguishable paths each with amplitude 1/2, in phase. Probability: | 1 | 1/2 | 1/4 | 0 | |1/2 + 1/2|^{2}.
@@ -364,6 +402,9 @@ T: Gleason's theorem | The Born rule is essentially the only consistent probabil
 SUM: The Born rule connects quantum theory to experiment through squared amplitudes.
 SUM: Outcomes are eigenvalues of the observable and their probabilities sum to 1.
 SUM: It gives probabilities for measurement outcomes, not for what the system was before measurement.
+EV: established | The probability of a measurement outcome is the squared magnitude of the corresponding amplitude
+SRC: OpenStax, University Physics Volume 3, section 7.1 "Wave Functions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: State the Born rule. | The probability of an outcome is the squared magnitude of its amplitude.
 Q: What does Gleason's theorem show? | The Born rule is the only consistent way to assign probabilities to quantum measurements (in dimension ≥ 3).
 M1#physics-u20-11-q1: ψ = (3|a⟩ + 4i|b⟩)/5. P(b) = | 0.64 | 0.8 | 0.36 | 0.16 | |4i/5|^{2}.
@@ -400,6 +441,9 @@ T: Linear | Superpositions of solutions of the Schrödinger equation are also so
 SUM: The Schrödinger equation iħ ∂ψ/∂t = Ĥψ governs how quantum states evolve in time.
 SUM: It is deterministic and unitary, conserving probabilities, and first order in time.
 SUM: It is non-relativistic and is replaced by the Dirac equation and quantum field theory at high speeds.
+EV: established | The Schrödinger equation governs how quantum states evolve in time
+SRC: OpenStax, University Physics Volume 3, section 7.3 "The Schrӧdinger Equation" | secondary | 2016
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is the Hamiltonian? | The operator for total energy, kinetic plus potential.
 Q: Why is the Schrödinger equation called linear? | Any superposition of solutions is also a solution.
 M1#physics-u20-12-q1: The momentum operator in position representation is: | −iħ∇ | iħ∂/∂t | ħk | mv | Canonical quantisation.
@@ -436,6 +480,9 @@ T: Separation of variables | Writing ψ(x, t) = φ(x)e^{−iEt/ħ} for potential
 SUM: For time-independent potentials the Schrödinger equation separates into a time-independent equation for allowed energies.
 SUM: Boundary conditions make energies discrete for bound states.
 SUM: Superpositions of different energies change in time, so motion arises only from superpositions.
+EV: established | The time-independent equation finds the allowed energies and stationary states
+SRC: OpenStax, University Physics Volume 3, section 7.3 "The Schrӧdinger Equation" | secondary | 2016
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is a stationary state? | An energy eigenstate whose probability density doesn't change in time.
 Q: Why do superpositions of energy eigenstates evolve? | Each component has a different phase rotation rate, so their interference changes in time.
 M1#physics-u20-13-q1: The time dependence of an energy eigenstate is: | e^{−iEt/ħ} | e^{−Et/ħ} | cos(Et) only | None at all | Phase factor.
@@ -468,6 +515,9 @@ T: Heisenberg picture | A formulation in which operators evolve in time and stat
 SUM: A quantum state contains everything that can be predicted about a system.
 SUM: Measuring an observable gives one of its operator's eigenvalues with probability |⟨a_{n}|ψ⟩|^{2}.
 SUM: Incompatible observables don't have simultaneous definite values.
+EV: established | Observables are represented by operators; their eigenvalues are the possible measurement results
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What are the possible results of measuring an observable? | The eigenvalues of its operator.
 Q: What is the Heisenberg picture? | A formulation where operators evolve in time and states are fixed.
 M1#physics-u20-14-q1: Observables are represented by: | Hermitian operators | Any matrices | Real numbers | Wavefunctions | Real eigenvalues.
@@ -500,6 +550,9 @@ T: Unitary | An operator with Û†Û = 1, such as time evolution, which preserv
 SUM: An eigenstate of an operator is unchanged except for scaling by its eigenvalue.
 SUM: Hermitian operators have real eigenvalues whose eigenstates form a complete basis.
 SUM: Operators generally don't commute, so order matters in quantum calculations.
+EV: established | An eigenstate of an operator is unchanged except for scaling by its eigenvalue
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: Why are observables Hermitian? | Hermitian operators have real eigenvalues and orthogonal, complete eigenstates.
 Q: What property do time-evolution operators have? | They're unitary, preserving normalisation.
 M1#physics-u20-15-q1: The eigenvalues of a Hermitian operator are: | Real | Complex | Imaginary | Zero | Guaranteed real.
@@ -528,6 +581,9 @@ T: Ehrenfest's theorem | d⟨x⟩/dt = ⟨p⟩/m and d⟨p⟩/dt = −⟨dV/dx�
 SUM: The expectation value is the average of many measurements on identically prepared systems.
 SUM: A narrow wave packet's centre follows Newton's laws, one way classical mechanics emerges.
 SUM: An expectation value needn't be a possible measurement result.
+EV: established | The expectation value of an observable is the average of many measurements on identically prepared systems
+SRC: OpenStax, University Physics Volume 3, section 7.1 "Wave Functions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is an expectation value? | The average result of many measurements on identically prepared systems: ⟨ψ|Â|ψ⟩.
 Q: What does Ehrenfest's theorem show? | Expectation values obey equations resembling classical equations of motion.
 M1#physics-u20-16-q1: A state has 30% chance of energy 2 eV and 70% of 4 eV. ⟨E⟩ = | 3.4 eV | 3 eV | 6 eV | 2.6 eV | 0.3 × 2 + 0.7 × 4.
@@ -561,6 +617,9 @@ T: Composite systems | Systems joined by combining Hilbert spaces, H_{AB} = H_{A
 SUM: Quantum states live in a Hilbert space with superposition, an inner product and completeness.
 SUM: Position and momentum wavefunctions are Fourier transforms of each other.
 SUM: Hilbert space dimension grows exponentially with the number of particles: n qubits need 2^{n} amplitudes.
+EV: established | A Hilbert space is the complete vector space with an inner product in which quantum states live
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is the tensor product used for? | Combining Hilbert spaces of subsystems into the space of the composite system.
 Q: How are position and momentum wavefunctions related? | By Fourier transformation.
 M1#physics-u20-17-q1: The Hilbert space of a qubit has dimension: | 2 | 1 | 4 | Infinite | Two basis states.
@@ -592,6 +651,9 @@ T: Mixture | Classical uncertainty over states, with no definite relative phase 
 SUM: If two states are possible, any normalised complex combination of them is also a possible state.
 SUM: A superposition is a distinct state whose relative phase matters, not both at once or one unknown.
 SUM: Decoherence explains why macroscopic superpositions like Schrödinger's cat are never observed.
+EV: established | Any normalised complex combination of possible states is also a possible state
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: State the superposition principle. | Any linear combination of allowed quantum states is also an allowed state.
 Q: How does a superposition differ from a mixture? | A superposition has definite relative phases and can interfere; a mixture is classical uncertainty with no interference.
 M1#physics-u20-18-q1: The relative phase in a superposition: | Affects interference and measurement outcomes in other bases | Is irrelevant | Must be zero | Is the global phase | Observable.
@@ -624,6 +686,9 @@ T: Quantum Zeno effect | Frequent measurement freezes a system's evolution.
 SUM: Measurement gives a definite outcome with Born-rule probabilities and leaves the system in a corresponding state.
 SUM: Measurement isn't passive observation; it generally changes the state.
 SUM: Decoherence explains why outcomes look classical but not, by itself, why one occurs.
+EV: established | Measurement gives a definite outcome with Born-rule probabilities
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
 Q: What is the measurement problem? | Explaining how definite single outcomes arise from linear, unitary quantum evolution.
 Q: What is the quantum Zeno effect? | Frequent measurement inhibits a system's evolution.
 M1#physics-u20-19-q1: After a projective measurement giving a_{n}, the state is: | The eigenstate |a_{n}⟩ | Unchanged | Random | Zero | Projection.
@@ -656,6 +721,9 @@ T: Canonical quantisation | Replacing classical Poisson brackets by commutators 
 SUM: Non-commuting observables can't be simultaneously sharp, giving the uncertainty relation.
 SUM: Operators commuting with Ĥ are constants of motion and give good quantum numbers.
 SUM: As ħ → 0 commutators vanish and quantities commute, as in classical physics.
+EV: established | Non-commuting observables can't be simultaneously sharp
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is the canonical commutation relation? | [x̂, p̂] = iħ.
 Q: How do you tell if a quantity is conserved? | If its operator commutes with the Hamiltonian.
 M1#physics-u20-20-q1: [L̂_{z}, L̂_{x}] = | iħL̂_{y} | 0 | −iħL̂_{y} | iħL̂_{z} | Cyclic.
@@ -687,6 +755,9 @@ T: CSCO | Complete set of commuting observables: enough to label states uniquely
 SUM: Compatible observables commute and share a set of eigenstates; incompatible ones can't both be definite.
 SUM: Hydrogen's states are labelled by n, l, m_{l} and m_{s}.
 SUM: Incompatibility isn't measurement clumsiness: no state has definite values for both.
+EV: established | Compatible observables can have definite values at the same time and share a set of eigenstates
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: When are two observables compatible? | When their operators commute.
 Q: What labels hydrogen's states? | Eigenvalues of a complete set of commuting observables: n, l, m_{l}, m_{s}.
 M1#physics-u20-21-q1: Which pair is compatible? | x and p_{y} | x and p_{x} | S_{x} and S_{y} | L_{x} and L_{y} | Different directions commute.
@@ -722,6 +793,9 @@ T: Quantum dots | Nanocrystals whose size sets the energy gap; smaller dots emit
 SUM: A confined particle can only have certain energies, with E ∝ n^{2}/L^{2} in an infinite well.
 SUM: In a finite well the wavefunction decays into the walls, lowering energies and permitting tunnelling.
 SUM: The particle can't have zero energy in a well, as that would violate the uncertainty principle.
+EV: established | A particle confined in a potential well can only have certain energies
+SRC: OpenStax, University Physics Volume 3, section 7.4 "The Quantum Particle in a Box" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: How do infinite-well energies depend on n and L? | E ∝ n^{2}/L^{2}.
 Q: Why do smaller quantum dots emit bluer light? | Stronger confinement raises the energy levels and gap.
 M1#physics-u20-22-q1: The ratio E_{3}/E_{1} in an infinite well is: | 9 | 3 | 6 | 27 | n^{2}.
@@ -757,6 +831,10 @@ T: Scanning tunnelling microscope | A microscope whose tunnelling current change
 SUM: A particle can pass through a barrier higher than its energy because its wavefunction doesn't vanish inside it.
 SUM: Transmission is extremely sensitive to barrier width and to √(mass × height).
 SUM: Tunnelling powers the Sun, alpha decay, flash memory and the STM without violating energy conservation.
+EV: established | A quantum particle can pass through a barrier higher than its energy
+SRC: OpenStax, University Physics Volume 3, section 7.6 "The Quantum Tunneling of Particles through Potential Barriers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers
+SRC: OpenStax, College Physics 2e, section 31.7 "Tunneling" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-7-tunneling
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: Why does the STM have atomic resolution? | Tunnelling current depends exponentially on gap width, changing about 10 times per ångström.
 Q: How does tunnelling explain alpha decay? | Alpha particles tunnel through the Coulomb barrier; tiny changes in energy change the rate enormously.
 M1#physics-u20-23-q1: Tunnelling probability increases if the barrier is: | Thinner or lower | Thicker | Higher | Heavier particle | e^{−2κd}.
@@ -796,6 +874,9 @@ T: Squeezed states | Oscillator states used by LIGO to beat shot noise.
 SUM: The quantum harmonic oscillator has evenly spaced levels and a nonzero ground-state energy ½ħω.
 SUM: It describes molecular vibrations, phonons, photons in a cavity and quantum fields.
 SUM: In quantum field theory â† creates a particle and â destroys one.
+EV: established | The quantum harmonic oscillator has evenly spaced energy levels and a nonzero ground-state energy
+SRC: OpenStax, University Physics Volume 3, section 7.5 "The Quantum Harmonic Oscillator" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-5-the-quantum-harmonic-oscillator
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What are the energy levels of the quantum harmonic oscillator? | E_{n} = (n + ½)ħω.
 Q: What do ladder operators do? | Raise or lower the oscillator's state by one quantum ħω.
 M1#physics-u20-24-q1: The energy spacing in the quantum harmonic oscillator is: | ħω, constant | Increasing with n | Decreasing with n | Zero | Evenly spaced.
@@ -833,6 +914,9 @@ T: Cross-section | The effective target area for a scattering process.
 SUM: Quantum particles partly reflect from a step even when they have enough energy to climb it.
 SUM: Transmission is complete when the barrier or well width fits whole half-wavelengths.
 SUM: In 3D, s-wave scattering dominates at low energy and the Born approximation suits weak potentials.
+EV: established | Quantum particles can reflect from drops as well as steps
+SRC: OpenStax, University Physics Volume 3, section 7.6 "The Quantum Tunneling of Particles through Potential Barriers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is the Ramsauer–Townsend effect? | Low-energy electrons pass almost unscattered through noble gas atoms because of resonant transmission.
 Q: What does a scattering cross-section measure? | The effective target area for a scattering process.
 M1#physics-u20-25-q1: A particle with E > V_{0} at a step: | Can still partly reflect | Always transmits | Always reflects | Stops | Wave mismatch.
@@ -870,6 +954,9 @@ T: Vector model | A picture of angular momentum as a cone; L_{x} and L_{y} aren'
 SUM: Angular momentum is quantised in magnitude, l(l + 1)ħ^{2}, and direction, mħ.
 SUM: There are 2l + 1 states for each l, and only one component can be known at a time.
 SUM: It underlies atomic orbitals, rotational spectra, selection rules and the Zeeman effect.
+EV: established | Angular momentum is quantised in both magnitude and direction
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What are the eigenvalues of L^{2}? | l(l + 1)ħ^{2}.
 Q: How many m values are there for a given l? | 2l + 1.
 M1#physics-u20-26-q1: For l = 1, the magnitude of L is: | √2 ħ | ħ | 2ħ | 0 | √(1 × 2).
@@ -904,6 +991,9 @@ T: Bloch sphere | A sphere on which each spin-½ state, a combination of up and 
 SUM: Spin is intrinsic angular momentum; electrons have spin ½ and are not literally spinning balls.
 SUM: Fermions have half-integer spin and bosons integer spin.
 SUM: Spin explains magnetism, the periodic table and MRI.
+EV: established | Spin is an intrinsic angular momentum carried by particles
+SRC: OpenStax, University Physics Volume 3, section 8.3 "Electron Spin" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-3-electron-spin
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What values can an electron's spin component along any axis take? | ±ħ/2.
 Q: What is the spin–statistics theorem? | Half-integer spin particles are fermions; integer spin particles are bosons.
 M1#physics-u20-27-q1: The Pauli matrix σ_{z} has eigenvalues: | ±1 | ±½ | 0 and 1 | ±ħ | Then S_{z} = ±ħ/2.
@@ -937,6 +1027,9 @@ T: Triplet | The three symmetric S = 1 states of two spin-½ particles.
 SUM: Total angular momentum quantum numbers range from |j_{1} − j_{2}| to j_{1} + j_{2}.
 SUM: The number of states is conserved, so two spin-½ particles give 2 × 2 = 3 + 1.
 SUM: Spin–orbit coupling J = L + S gives fine structure, such as the sodium D lines.
+EV: established | When two angular momenta combine, the total takes a range of quantum numbers
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What total spins can two spin-½ particles have? | S = 1 (triplet) or S = 0 (singlet).
 Q: What causes fine structure? | Spin–orbit coupling between the electron's spin and orbital angular momentum.
 M1#physics-u20-28-q1: Combining j_{1} = 1 and j_{2} = 1 gives j = : | 0, 1, 2 | 2 only | 1 only | 0 and 2 | |1 − 1| to 1 + 1.
@@ -969,6 +1062,9 @@ T: Anyons | Particles in two dimensions whose exchange gives any phase e^{iθ}.
 SUM: Swapping two identical quantum particles can't change any measurable result.
 SUM: The wavefunction is symmetric for bosons and antisymmetric for fermions under exchange.
 SUM: Exchange symmetry gives Pauli exclusion for fermions and bunching for bosons.
+EV: established | The total wavefunction must be symmetric (bosons) or antisymmetric (fermions)
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What symmetry must fermion wavefunctions have? | Antisymmetric under exchange of any two particles.
 Q: What is the Hong–Ou–Mandel effect? | Two identical photons entering a 50:50 beam splitter from opposite sides always exit together.
 M1#physics-u20-29-q1: Bosons have wavefunctions that are: | Symmetric under exchange | Antisymmetric | Zero | Unchanged in sign only for one particle | +.
@@ -1003,6 +1099,9 @@ T: Cooper pairs | Pairs of electrons that act as bosons and condense, causing su
 SUM: Bosons have integer spin and any number can share a state; fermions have half-integer spin, one per state.
 SUM: A composite with an even number of fermions is a boson, and an odd number a fermion.
 SUM: Matter is made of fermions, while force carriers in the Standard Model are bosons.
+EV: established | Bosons have integer spin and fermions half-integer spin
+SRC: OpenStax, University Physics Volume 3, section 8.4 "The Exclusion Principle and the Periodic Table" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-4-the-exclusion-principle-and-the-periodic-table
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: How do you tell if a composite particle is a boson or fermion? | Count its constituent fermions: even means boson, odd means fermion.
 Q: Why does superconductivity involve bosons? | Electrons form Cooper pairs, which act as bosons and condense.
 M1#physics-u20-30-q1: Which is a fermion? | Neutrino | Photon | Gluon | Higgs boson | Spin ½.
@@ -1036,6 +1135,10 @@ T: Fermi energy | The energy up to which electrons fill the Fermi sea in metals.
 SUM: No two identical fermions can occupy the same quantum state.
 SUM: A shell n holds 2n^{2} electrons, giving the periodic table and chemistry.
 SUM: Exclusion isn't a force but a symmetry constraint whose effects look like strong repulsion.
+EV: established | No two identical fermions can occupy the same quantum state
+SRC: OpenStax, University Physics Volume 3, section 8.4 "The Exclusion Principle and the Periodic Table" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-4-the-exclusion-principle-and-the-periodic-table
+SRC: OpenStax, College Physics 2e, section 30.9 "The Pauli Exclusion Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/30-9-the-pauli-exclusion-principle
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: State the Pauli exclusion principle. | No two identical fermions can occupy the same quantum state.
 Q: How many electrons can a shell n hold? | 2n^{2}.
 M1#physics-u20-31-q1: An atomic orbital holds at most: | 2 electrons | 1 | 8 | 18 | Opposite spins.
@@ -1073,6 +1176,9 @@ T: Balmer | The series of hydrogen lines to n = 2, which is visible.
 SUM: Hydrogen is the only atom the Schrödinger equation solves exactly, with E_{n} = −13.6 eV/n^{2}.
 SUM: Its wavefunctions are labelled by n, l and m, with degeneracy n^{2} in the simple model.
 SUM: Electrons don't orbit in neat circles; orbitals are probability clouds.
+EV: established | Hydrogen is the only atom the Schrödinger equation solves exactly
+SRC: OpenStax, University Physics Volume 3, section 8.1 "The Hydrogen Atom" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-1-the-hydrogen-atom
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What are hydrogen's energy levels? | E_{n} = −13.6 eV/n^{2}.
 Q: Which series of hydrogen lines is visible? | The Balmer series (transitions to n = 2).
 M1#physics-u20-32-q1: Ionisation energy of hydrogen from the ground state: | 13.6 eV | 3.4 eV | 10.2 eV | 1 eV | E_{∞} − E_{1}.
@@ -1105,6 +1211,9 @@ T: Effective potential | V(r) plus the centrifugal term ħ^{2}l(l + 1)/(2mr^{2})
 SUM: Orbital angular momentum, quantised by l and m, fixes an orbital's shape and orientation.
 SUM: Its magnetic moment splits levels by m_{l}μ_{B}B in the normal Zeeman effect.
 SUM: s electrons penetrate inner shells more, so 4s fills before 3d.
+EV: established | Orbital angular momentum is quantised by l and m
+SRC: OpenStax, University Physics Volume 3, section 8.2 "Orbital Magnetic Dipole Moment of the Electron" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-2-orbital-magnetic-dipole-moment-of-the-electron
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What functions describe the angular part of orbitals? | Spherical harmonics Y_{lm}.
 Q: Why does 4s fill before 3d? | s electrons penetrate closer to the nucleus, experiencing less shielding and lower energy.
 M1#physics-u20-33-q1: A d orbital has l = : | 2 | 1 | 0 | 3 | s, p, d, f.
@@ -1135,6 +1244,9 @@ T: DFT | Density functional theory, which calculates electronic structure of mol
 SUM: Most quantum problems can't be solved exactly, so approximation methods build on solvable problems or clever guesses.
 SUM: Perturbation theory suits weak effects, variational methods ground states and WKB smooth potentials.
 SUM: Approximations have domains of validity, and perturbation series can diverge.
+EV: established | Most quantum problems can't be solved exactly
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is the Born–Oppenheimer approximation? | Separating fast electron motion from slow nuclear motion in molecules.
 Q: What is DFT used for? | Calculating electronic structure of molecules and materials from the electron density.
 M1#physics-u20-34-q1: Which method gives an upper bound on the ground-state energy? | Variational method | Perturbation theory | WKB | Born approximation | Any trial ψ.
@@ -1170,6 +1282,9 @@ T: Stark effect | Energy shifts in electric fields, linear for hydrogen's degene
 SUM: Perturbation theory finds approximate energies when a small extra term is added to a solvable Hamiltonian.
 SUM: Second-order shifts of the ground state are always negative.
 SUM: It fails when matrix elements are comparable to energy differences.
+EV: established | Perturbation theory finds approximate energies when a small extra term is added to a Hamiltonian we can solve
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is the first-order energy correction? | The expectation value of the perturbation in the unperturbed state.
 Q: State Fermi's golden rule. | Transition rate = (2π/ħ)|matrix element|^{2} × density of final states.
 M1#physics-u20-35-q1: The second-order correction to the ground-state energy is: | Always negative | Always positive | Zero | Undefined | Denominators all negative.
@@ -1203,6 +1318,9 @@ T: Upper bound | The variational energy is always at least the true ground-state
 SUM: The variational method minimises the energy of a trial wavefunction over its parameters.
 SUM: The result is always an upper bound on the true ground-state energy.
 SUM: Energy errors are second order in wavefunction errors, so decent guesses give good energies.
+EV: established | The variational estimate of the ground-state energy is always an upper bound
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: State the variational principle. | The expectation value of H in any trial state is at least the true ground-state energy.
 Q: Why do variational energies converge faster than wavefunctions? | Energy errors are second order in wavefunction errors.
 M1#physics-u20-36-q1: A variational estimate of the ground-state energy is: | Always ≥ the true value | Always ≤ | Exact | Random | Upper bound.
@@ -1236,6 +1354,9 @@ T: Geiger–Nuttall law | log t_{1/2} ∝ 1/√E for alpha decay, explained by W
 SUM: WKB solves the Schrödinger equation when the potential varies slowly compared with the wavelength.
 SUM: It gives semiclassical quantisation rules, exact for the harmonic oscillator.
 SUM: Its tunnelling formula explains alpha-decay half-lives and fusion rates in stars.
+EV: established | The WKB approximation applies when the potential varies slowly compared with the wavelength
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: When is WKB valid? | When the potential varies slowly over the local de Broglie wavelength.
 Q: What does the WKB tunnelling formula explain in nuclear physics? | The enormous range of alpha-decay half-lives (Geiger–Nuttall law).
 M1#physics-u20-37-q1: WKB quantisation gives exact energies for: | The harmonic oscillator | Hydrogen | All potentials | No potentials | Special case.
@@ -1269,6 +1390,9 @@ T: Partial trace | ρ_{A} = Tr_{B}(ρ_{AB}), giving the reduced density matrix o
 SUM: The density matrix describes quantum states including classical uncertainty about which state a system is in.
 SUM: Diagonal elements are populations and off-diagonal elements are coherences.
 SUM: Different ensembles can give the same density matrix, which captures everything measurable.
+EV: established | The density matrix describes quantum states including classical uncertainty about which state a system is in
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
 Q: How do you find an expectation value from a density matrix? | ⟨A⟩ = Tr(ρÂ).
 Q: What do off-diagonal density-matrix elements represent? | Quantum coherences between basis states.
 M1#physics-u20-38-q1: The trace of any density matrix equals: | 1 | 0 | The number of states | Its purity | Normalisation.
@@ -1298,6 +1422,9 @@ T: Von Neumann entropy | S = −Tr(ρ ln ρ), zero for pure states.
 SUM: A pure state is a single state vector; a mixed state comes from classical ignorance or entanglement.
 SUM: Pure states lie on the Bloch sphere's surface and mixed states inside it.
 SUM: A 50:50 mixture of |0⟩ and |1⟩ is not the same as their superposition.
+EV: established | A pure state is a single quantum state vector; a mixed state is a statistical mixture
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
 Q: How can you tell if a state is pure from ρ? | Tr(ρ^{2}) = 1.
 Q: Where are mixed states on the Bloch sphere? | Inside the sphere, not on the surface.
 M1#physics-u20-39-q1: The von Neumann entropy of a pure state is: | 0 | 1 | ln 2 | Infinite | No uncertainty.
@@ -1329,6 +1456,9 @@ T: CHSH | A Bell inequality S ≤ 2 obeyed by local hidden-variable theories, wh
 SUM: Entangled particles share a joint state that can't be written as separate states for each.
 SUM: Bell's theorem and loophole-free experiments rule out local hidden-variable theories.
 SUM: Each local outcome is random, so entanglement can't send messages faster than light.
+EV: established | Entangled particles share a joint quantum state that can't be written as separate states for each
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What did Bell's theorem show? | No local hidden-variable theory can reproduce all predictions of quantum mechanics.
 Q: Why can't entanglement send signals faster than light? | Each local outcome is random; correlations only appear when results are compared via a classical channel.
 M1#physics-u20-40-q1: The maximum quantum value of the CHSH quantity is: | 2√2 | 2 | 4 | 1 | Tsirelson's bound.
@@ -1361,6 +1491,9 @@ T: Pointer states | States the environment selects as stable, usually positions 
 SUM: Decoherence is the loss of quantum coherence when a system interacts with its environment.
 SUM: Macroscopic objects decohere extremely fast, which is why their superpositions are never seen.
 SUM: Decoherence explains why interference disappears but not why one particular outcome is seen.
+EV: established | Decoherence is the loss of quantum coherence when a system interacts with its environment
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is decoherence? | The loss of quantum coherence through entanglement with an environment.
 Q: What do T_{1} and T_{2} measure? | Energy relaxation time and dephasing (coherence) time.
 M1#physics-u20-41-q1: Decoherence affects which density matrix elements? | Off-diagonal coherences | Diagonal populations only | The trace | None | Coherences decay.
@@ -1393,6 +1526,9 @@ T: No-cloning theorem | It's impossible to make an exact copy of an unknown quan
 SUM: Quantum information uses qubits that can be in superposition and entangled.
 SUM: Teleportation transfers a qubit state using shared entanglement plus 2 classical bits.
 SUM: Quantum computers aren't faster at everything; speedups exist only for specific problems such as factoring.
+EV: established | The qubit can be in superposition and entangled
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is the no-cloning theorem? | It's impossible to make an exact copy of an unknown quantum state.
 Q: What does quantum teleportation transfer? | A quantum state, using shared entanglement and two classical bits; nothing travels faster than light.
 M1#physics-u20-42-q1: Shor's algorithm efficiently solves: | Integer factorisation | Sorting | Searching unsorted lists exponentially faster | NP-complete problems | Breaks RSA.

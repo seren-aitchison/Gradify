@@ -1,19 +1,19 @@
 # Gradify quality audit
 
-Run 2026-12-04 by `node scripts/quality-audit.mjs`, against the [Quality Constitution](../QUALITY-CONSTITUTION.md).
+Run 2026-12-06 by `node scripts/quality-audit.mjs`, against the [Quality Constitution](../QUALITY-CONSTITUTION.md).
 
 > **Read this first.** Every score is a structural proxy: it checks that what good teaching needs is present and well
-> formed. It can't tell whether an explanation is right, or whether students learn from it. **9979 of 9979 lessons
+> formed. It can't tell whether an explanation is right, or whether students learn from it. **9998 of 9998 lessons
 > have not been reviewed by a subject expert**, so their accuracy is reported as unverified and capped at 60. Real
 > evidence of learning will come from learners' own answers over time, with consent (constitution articles 9 and 10).
 
 ## The whole of Gradify
 
-9,979 written lessons in 34 courses. Overall **82/100**.
+9,998 written lessons in 34 courses. Overall **83/100**.
 
 | Dimension | Score | What it measures |
 |---|---|---|
-| Accuracy | `█████░░░░░ 51` | Dated sources, evidence labels, no mechanical errors. Capped at 60 until a subject expert reviews it. |
+| Accuracy | `██████░░░░ 58` | Dated sources, evidence labels, no mechanical errors. Capped at 60 until a subject expert reviews it. |
 | Completeness | `██████████ 97` | Objectives stated, each one taught in the body, key terms and a summary. |
 | Clarity | `██████████ 97` | Sentence length, long-sentence share, a clear lead, terms defined. |
 | Progression | `██████░░░░ 58` | Prerequisites named (or first in its unit) and a stated level. |
@@ -79,10 +79,9 @@ Run 2026-12-04 by `node scripts/quality-audit.mjs`, against the [Quality Constit
 | Pharmacy | 318 | **73** | 51 | 96 | 99 | 8 | 68 | 81 | 100 | 65 | 85 |
 | Nursing | 497 | **74** | 49 | 98 | 98 | 47 | 50 | 89 | 100 | 56 | 83 |
 | Mathematics | 1077 | **79** | 50 | 97 | 100 | 2 | 99 | 96 | 100 | 83 | 83 |
-| Physics | 1308 | **79** | 10 | 100 | 98 | 100 | 82 | 60 | 100 | 84 | 78 |
-| Biology | 391 | **81** | 58 | 98 | 98 | 37 | 97 | 92 | 100 | 80 | 75 |
 | Japanese | 182 | **81** | 60 | 96 | 93 | 35 | 100 | 93 | 100 | 80 | 75 |
 | Primary | 167 | **81** | 60 | 97 | 97 | 35 | 100 | 94 | 93 | 80 | 75 |
+| Biology | 410 | **82** | 58 | 98 | 98 | 40 | 96 | 92 | 100 | 80 | 76 |
 | Chemistry | 410 | **82** | 58 | 97 | 98 | 37 | 99 | 92 | 99 | 81 | 75 |
 | Computer Science | 96 | **82** | 60 | 94 | 97 | 34 | 100 | 92 | 99 | 82 | 79 |
 | Design Thinking and Creativity | 173 | **82** | 60 | 96 | 95 | 40 | 100 | 92 | 99 | 81 | 77 |
@@ -94,6 +93,7 @@ Run 2026-12-04 by `node scripts/quality-audit.mjs`, against the [Quality Constit
 | History | 301 | **84** | 60 | 95 | 96 | 34 | 100 | 92 | 100 | 81 | 94 |
 | Sport and Exercise Science | 205 | **84** | 60 | 97 | 97 | 55 | 100 | 92 | 96 | 80 | 81 |
 | GCSE Core | 149 | **85** | 60 | 96 | 95 | 59 | 100 | 91 | 96 | 79 | 89 |
+| Physics | 1308 | **85** | 60 | 100 | 98 | 100 | 82 | 60 | 100 | 84 | 78 |
 | Professional Skills | 169 | **85** | 60 | 96 | 95 | 75 | 100 | 93 | 96 | 76 | 75 |
 | Veterinary Science | 209 | **85** | 60 | 98 | 92 | 64 | 100 | 93 | 98 | 82 | 75 |
 | Careers and Employability | 145 | **86** | 60 | 94 | 94 | 71 | 100 | 93 | 96 | 80 | 83 |
@@ -116,19 +116,19 @@ Run 2026-12-04 by `node scripts/quality-audit.mjs`, against the [Quality Constit
 |---|---|
 | Add flashcards for spaced retrieval (Q:) | 7,554 |
 | Name what this builds on (PRE:) | 4,835 |
-| Say how strong the evidence is (EV:) | 3,448 |
 | Even out answer lengths | 3,071 |
 | State the level (LV:) | 2,424 |
-| Teach every objective | 1,981 |
+| Say how strong the evidence is (EV:) | 2,140 |
+| Teach every objective | 1,982 |
 | Add questions that ask learners to apply it, not just recall it (M2/M3, SA:, NUM:) | 1,818 |
 | Add check questions | 1,815 |
-| Cite at least two sources (SRC:) | 1,383 |
-| Date every source, so it can be rechecked | 1,308 |
-| Add a worked example (X:) | 1,268 |
+| Add a worked example (X:) | 1,276 |
 | Split long paragraphs | 314 |
 | Add a common mistake (!:) | 276 |
+| Cite at least two sources (SRC:) | 75 |
 | Shorten sentences | 33 |
 | Break it into headed sections (H:) | 7 |
+| Fix the notation or arithmetic errors the checker found | 2 |
 
 ## The 30 lessons to improve first
 

@@ -26,6 +26,9 @@ T: Kelvin | The absolute temperature unit, defined since 2019 by fixing kB; 0 K 
 SUM: Temperature decides which way heat flows: from hot to cold, until thermal equilibrium.
 SUM: Microscopically, temperature measures the average random kinetic energy of particles.
 SUM: Temperature is not heat: warm water can hold more internal energy than a hotter spark.
+EV: established | Temperature decides which way heat flows: from hot to cold, until thermal equilibrium.
+SRC: OpenStax, University Physics Volume 2, section 1.1 "Temperature and Thermal Equilibrium" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is thermal equilibrium? | The state in which bodies in thermal contact exchange no net energy, because they're at the same temperature.
 Q: How is temperature defined thermodynamically? | 1/T = ∂S/∂U, the rate of change of entropy with energy.
 M1#physics-u12-01-q1: 25 °C in kelvin is: | 298 K | 248 K | 25 K | 273 K | +273.15.
@@ -55,6 +58,9 @@ T: Thermometric property | A property that changes monotonically with hotness, s
 SUM: If two systems are each in thermal equilibrium with a third, they're in equilibrium with each other.
 SUM: The zeroth law makes temperature a meaningful, measurable quantity.
 SUM: Thermal equilibrium means no net heat flow, not no microscopic energy exchange.
+EV: established | If two systems are each in thermal equilibrium with a third, they're in equilibrium with each other.
+SRC: OpenStax, University Physics Volume 2, section 1.1 "Temperature and Thermal Equilibrium" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State the zeroth law. | If two systems are each in thermal equilibrium with a third, they're in thermal equilibrium with each other.
 Q: Why is the zeroth law needed for thermometers? | It ensures that a thermometer's reading can compare the temperatures of separate bodies.
 M1#physics-u12-02-q1: The zeroth law establishes: | Temperature as a well-defined property | Energy conservation | Entropy increase | Absolute zero | It's the basis of temperature.
@@ -87,6 +93,10 @@ T: Conduction | Heat transfer by collisions and electron motion, P = kAΔT/d.
 SUM: Internal energy is the total microscopic energy of a system's particles.
 SUM: Heat and work are energy transfers, processes rather than things a system contains.
 SUM: Joule showed heat and work are both energy transfers, so the caloric theory was wrong.
+EV: established | Internal energy is the total microscopic energy of a system's particles.
+SRC: OpenStax, University Physics Volume 2, section 3.2 "Work, Heat, and Internal Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy
+SRC: OpenStax, College Physics 2e, section 14.1 "Heat" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-1-heat
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What's the difference between heat and internal energy? | Internal energy is a property of a system; heat is energy transferred because of a temperature difference.
 Q: What did Joule's paddle-wheel experiment show? | Mechanical work and heat are equivalent forms of energy transfer.
 M1#physics-u12-03-q1: Which is a function of state? | Internal energy | Heat | Work | All of these | Q and W depend on the path.
@@ -122,6 +132,10 @@ T: Method of mixtures | Putting a hot sample in water and finding the equilibriu
 SUM: Specific heat capacity is the energy needed to raise 1 kg of a substance by 1 K.
 SUM: At constant pressure a gas also does work expanding, so cp > cV.
 SUM: Specific heat capacity isn't constant and falls towards zero at low temperatures.
+EV: established | Specific heat capacity is the energy needed to raise 1 kg of a substance by 1 K.
+SRC: OpenStax, University Physics Volume 2, section 1.4 "Heat Transfer, Specific Heat, and Calorimetry" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry
+SRC: OpenStax, College Physics 2e, section 14.2 "Temperature Change and Heat Capacity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Why does water moderate coastal climates? | Its high specific heat capacity means it warms and cools slowly.
 Q: Why is c_{p} larger than c_{V} for a gas? | At constant pressure, some heat goes into work as the gas expands.
 M1#physics-u12-04-q1: Energy to heat 2 kg of aluminium by 10 K: | 18 kJ | 9 kJ | 1.8 kJ | 180 kJ | 2 × 900 × 10.
@@ -155,6 +169,10 @@ T: Evaporative cooling | Cooling by the latent heat taken when a liquid evaporat
 SUM: Latent heat is the energy absorbed or released in a change of phase at constant temperature.
 SUM: It goes into breaking or forming bonds, not raising the temperature.
 SUM: Vaporisation needs much more energy than melting because molecules separate completely.
+EV: established | Latent heat is the energy absorbed or released in a change of phase at constant temperature.
+SRC: OpenStax, University Physics Volume 2, section 1.5 "Phase Changes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes
+SRC: OpenStax, College Physics 2e, section 14.3 "Phase Change and Latent Heat" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is specific latent heat? | The energy per kg to change phase at constant temperature.
 Q: Why is steam at 100 °C more dangerous than water at 100 °C? | Condensing steam releases a large latent heat onto the skin.
 M1#physics-u12-05-q1: Energy to melt 2 kg of ice at 0 °C: | 668 kJ | 334 kJ | 4520 kJ | 8.4 kJ | 2 × 334.
@@ -187,6 +205,10 @@ T: Bimetallic strips | Strips of two metals that bend when heated, used in therm
 SUM: Most materials expand when heated because atoms vibrate with larger amplitude in an asymmetric potential.
 SUM: Engineers allow for expansion with joints in bridges, pipes and railways.
 SUM: Water reaches maximum density at 4 °C, so lakes freeze from the top.
+EV: established | Most materials expand when heated because atoms vibrate with larger amplitude in an asymmetric potential.
+SRC: OpenStax, University Physics Volume 2, section 1.3 "Thermal Expansion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion
+SRC: OpenStax, College Physics 2e, section 13.2 "Thermal Expansion of Solids and Liquids" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: Why do solids expand when heated? | Atoms vibrate with larger amplitude in an asymmetric (anharmonic) potential, so the mean spacing grows.
 Q: Why do lakes freeze from the top? | Water is densest at 4 °C, so colder water and ice float on top.
 M1#physics-u12-06-q1: A steel rod 1 m long is heated by 100 K. It expands by: | 1.2 mm | 12 mm | 0.12 mm | 1.2 cm | 12 × 10^{-6} × 100.
@@ -221,6 +243,10 @@ T: Perpetual motion machine | A machine of the first kind would produce work wit
 SUM: The change in internal energy equals the heat supplied minus the work done by the system.
 SUM: U is a state function; Q and W are not.
 SUM: Sign conventions are the main source of error, so state the one you use.
+EV: established | The change in internal energy equals the heat supplied minus the work done by the system.
+SRC: OpenStax, University Physics Volume 2, section 3.3 "First Law of Thermodynamics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics
+SRC: OpenStax, College Physics 2e, section 15.1 "The First Law of Thermodynamics" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-1-the-first-law-of-thermodynamics
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State the first law of thermodynamics. | ΔU = Q − W: internal energy change equals heat supplied minus work done by the system.
 Q: What happens to an ideal gas's temperature in a free expansion? | It stays the same (no heat, no work, so ΔU = 0).
 M1#physics-u12-07-q1: In a complete cycle, ΔU = ? | 0 | Q | W | Q + W | U is a state function.
@@ -251,6 +277,9 @@ T: Path dependence | Different routes between the same states give different wor
 SUM: A gas does work when it expands against an external pressure.
 SUM: On a p–V diagram the work is the area under the curve and depends on the path.
 SUM: Work against zero external pressure in free expansion is zero.
+EV: established | A gas does work when it expands against an external pressure.
+SRC: OpenStax, University Physics Volume 2, section 3.2 "Work, Heat, and Internal Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: How is work represented on a p–V diagram? | As the area under the process curve.
 Q: Why is work path-dependent? | Different paths between the same states enclose different areas on a p–V diagram.
 M1#physics-u12-08-q1: A gas expands at 2 × 10^{5} Pa from 1 L to 4 L. Work done: | 600 J | 800 J | 200 J | 6000 J | pΔV = 2 × 10^{5} × 3 × 10^{-3}.
@@ -283,6 +312,9 @@ T: Quasi-static | Slow, near-equilibrium processes, the only ones that can be dr
 SUM: On a p–V diagram each point is a state and each curve a process.
 SUM: Areas give work, and enclosed loops give net work per cycle.
 SUM: A clockwise loop is an engine; an anticlockwise loop is a refrigerator or heat pump.
+EV: established | On a p–V diagram each point is a state and each curve a process.
+SRC: OpenStax, University Physics Volume 2, section 3.4 "Thermodynamic Processes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-4-thermodynamic-processes
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Which way round does an engine cycle go on a p–V diagram? | Clockwise.
 Q: Which curve is steeper through a point: an isotherm or an adiabat? | The adiabat.
 M1#physics-u12-09-q1: A vertical line on a p–V diagram is: | Isochoric | Isobaric | Isothermal | Adiabatic | Constant volume.
@@ -315,6 +347,10 @@ T: Boyle's law | pV = constant for an ideal gas at constant temperature.
 SUM: In an isothermal process the temperature stays constant.
 SUM: For an ideal gas internal energy doesn't change, so Q = W = nRT ln(V2/V1).
 SUM: Isothermal doesn't mean no heat flows; heat must flow to keep the temperature constant.
+EV: established | In an isothermal process the temperature stays constant.
+SRC: OpenStax, University Physics Volume 2, section 3.4 "Thermodynamic Processes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-4-thermodynamic-processes
+SRC: OpenStax, College Physics 2e, section 15.2 "The First Law of Thermodynamics and Some Simple Processes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: For an isothermal ideal-gas process, how are Q and W related? | Q = W, since ΔU = 0.
 Q: What law describes an isothermal ideal gas? | Boyle's law, pV = constant.
 M1#physics-u12-10-q1: A gas is compressed isothermally. Its pressure: | Increases inversely with volume | Stays constant | Decreases | Doubles regardless | pV = constant.
@@ -346,6 +382,9 @@ T: Lapse rate | The cooling of rising air, about 9.8 K per km for dry air.
 SUM: In an adiabatic process no heat enters or leaves.
 SUM: Compressing a gas adiabatically heats it; expanding it cools it.
 SUM: Fast processes such as sound waves and engine strokes are nearly adiabatic.
+EV: established | In an adiabatic process no heat enters or leaves.
+SRC: OpenStax, University Physics Volume 2, section 3.6 "Adiabatic Processes for an Ideal Gas" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Why does air cool when it rises? | It expands adiabatically as pressure falls, doing work at the expense of internal energy.
 Q: How does a diesel engine ignite its fuel? | Rapid adiabatic compression heats the air above the fuel's ignition temperature.
 M1#physics-u12-11-q1: In an adiabatic expansion, the gas temperature: | Falls | Rises | Stays constant | Doubles | Work done from internal energy.
@@ -380,6 +419,10 @@ T: Mayer's relation | Cp − CV = R per mole for an ideal gas.
 SUM: In an isobaric process the pressure is constant; in an isochoric one the volume is constant.
 SUM: Heating at constant pressure does work as the gas expands; at constant volume all the heat goes into internal energy.
 SUM: Isochoric heating raises pressure in proportion to absolute temperature.
+EV: established | In an isobaric process the pressure is constant; in an isochoric one the volume is constant.
+SRC: OpenStax, University Physics Volume 2, section 3.4 "Thermodynamic Processes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-4-thermodynamic-processes
+SRC: OpenStax, College Physics 2e, section 15.2 "The First Law of Thermodynamics and Some Simple Processes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Why does heating at constant pressure need more heat than at constant volume? | Some of the heat goes into work as the gas expands.
 Q: State Charles's law. | At constant pressure, V/T is constant.
 M1#physics-u12-12-q1: In an isochoric process the work done is: | Zero | pV | nRΔT | Q | No volume change.
@@ -412,6 +455,10 @@ T: Efficiency | η = W/Qh = 1 − Qc/Qh.
 SUM: A heat engine converts part of the heat from a hot source to work and rejects the rest to a cold sink.
 SUM: The second law forbids converting all the heat to work.
 SUM: The waste heat isn't a design failure; the second law requires some.
+EV: established | A heat engine converts part of the heat from a hot source to work and rejects the rest to a cold sink.
+SRC: OpenStax, University Physics Volume 2, section 4.2 "Heat Engines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines
+SRC: OpenStax, College Physics 2e, section 15.3 "Introduction to the Second Law of Thermodynamics: Heat Engines and Their Efficiency" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Why must a heat engine reject heat? | The second law forbids converting heat entirely into work in a cycle.
 Q: Define the efficiency of a heat engine. | η = W/Q_{h}, the useful work divided by heat taken in.
 M1#physics-u12-13-q1: An engine takes 1000 J and rejects 700 J. Efficiency: | 30% | 70% | 43% | 100% | W = 300 J.
@@ -444,6 +491,10 @@ T: Evaporator | The cold side of a vapour-compression cycle, where refrigerant a
 SUM: Refrigerators and heat pumps use work to drive heat from a cold place to a hot one.
 SUM: A heat pump with COP 3 delivers 3 kWh of heat per kWh of electricity by moving existing heat.
 SUM: A fridge with its door open heats the kitchen.
+EV: established | Refrigerators and heat pumps use work to drive heat from a cold place to a hot one.
+SRC: OpenStax, University Physics Volume 2, section 4.3 "Refrigerators and Heat Pumps" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps
+SRC: OpenStax, College Physics 2e, section 15.5 "Applications of Thermodynamics: Heat Pumps and Refrigerators" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-5-applications-of-thermodynamics-heat-pumps-and-refrigerators
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the coefficient of performance of a heat pump? | Heat delivered divided by work input.
 Q: Why can a heat pump's COP exceed 1? | It moves heat rather than creating it; the heat delivered includes heat taken from outside.
 M1#physics-u12-14-q1: A fridge removes 300 J using 100 J of work. COP: | 3 | 4 | 0.33 | 1 | Q_{c}/W.
@@ -476,6 +527,10 @@ T: Curzon–Ahlborn efficiency | 1 − √(Tc/Th), the efficiency at maximum pow
 SUM: Thermal efficiency measures how much heat put into an engine becomes useful work.
 SUM: It is limited by the Carnot bound and by friction, heat leaks and finite-rate heat transfer.
 SUM: An engine at Carnot efficiency must run infinitely slowly, giving zero power.
+EV: established | Thermal efficiency measures how much heat put into an engine becomes useful work.
+SRC: OpenStax, College Physics 2e, section 15.3 "Introduction to the Second Law of Thermodynamics: Heat Engines and Their Efficiency" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency
+SRC: OpenStax, University Physics Volume 2, section 4.2 "Heat Engines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the Curzon–Ahlborn efficiency? | The efficiency at maximum power for an endoreversible engine: 1 − √(T_{c}/T_{h}).
 Q: Why can't real engines reach Carnot efficiency? | Carnot efficiency requires infinitely slow reversible operation, giving zero power; friction and heat leaks also reduce it.
 M1#physics-u12-15-q1: Raising the hot reservoir temperature: | Increases maximum efficiency | Decreases it | Has no effect | Makes η = 1 | 1 − T_{c}/T_{h}.
@@ -509,6 +564,9 @@ T: Arrow of time | The direction of time given by the second law.
 SUM: Heat flows spontaneously only from hot to cold, and no cyclic process can turn heat entirely into work.
 SUM: The entropy of an isolated system never decreases.
 SUM: Local entropy can decrease if more entropy is produced elsewhere.
+EV: established | Heat flows spontaneously only from hot to cold, and no cyclic process can turn heat entirely into work.
+SRC: OpenStax, University Physics Volume 2, section 4.4 "Statements of the Second Law of Thermodynamics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State the Clausius form of the second law. | Heat can't flow from cold to hot by itself, with no other effect.
 Q: Is the second law absolute? | It's statistical: decreases are possible but astronomically unlikely for large systems.
 M1#physics-u12-16-q1: Which is impossible? | An engine converting all heat from one reservoir into work in a cycle | A heat pump | A fridge cooling below room temperature | An engine with 30% efficiency | Kelvin–Planck.
@@ -542,6 +600,10 @@ T: Microstates | Microscopic arrangements of a system; entropy counts those acce
 SUM: Entropy measures how many microscopic arrangements correspond to a macroscopic state.
 SUM: Isolated systems evolve towards maximum entropy.
 SUM: Disorder is a loose description; the precise meaning is the number of accessible microstates.
+EV: established | Entropy measures how many microscopic arrangements correspond to a macroscopic state.
+SRC: OpenStax, University Physics Volume 2, section 4.6 "Entropy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy
+SRC: OpenStax, University Physics Volume 2, section 4.7 "Entropy on a Microscopic Scale" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State Boltzmann's entropy formula. | S = k_{B} ln Ω.
 Q: What is Landauer's principle? | Erasing a bit of information dissipates at least k_{B}T ln 2 of heat.
 M1#physics-u12-17-q1: Heat Q flows from a hot body at T_{h} to a cold body at T_{c}. Total entropy change: | Q/T_{c} − Q/T_{h} > 0 | Zero | Negative | Q/T_{h} | The cold body gains more entropy than the hot loses.
@@ -575,6 +637,9 @@ T: Irreversible | Creating entropy, as all real processes do to some degree.
 SUM: A reversible process can be undone exactly and creates no entropy; all real processes are irreversible to some degree.
 SUM: Friction, heat flow across finite temperature differences, free expansion and mixing cause irreversibility.
 SUM: Entropy changes are calculated along an imagined reversible path because entropy is a state function.
+EV: established | A reversible process can be undone exactly and creates no entropy; all real processes are irreversible to some degree.
+SRC: OpenStax, University Physics Volume 2, section 4.1 "Reversible and Irreversible Processes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-1-reversible-and-irreversible-processes
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What makes a process reversible? | It proceeds through equilibrium states with no dissipation, so it can be undone with no net change anywhere.
 Q: How do you calculate ΔS for an irreversible process? | Use any reversible path between the same initial and final states.
 M1#physics-u12-18-q1: Which is irreversible? | Friction heating a block | Very slow isothermal expansion | An ideal Carnot cycle | Infinitely slow compression | Dissipation.
@@ -606,6 +671,10 @@ T: Carnot's theorem | All reversible engines between the same two reservoirs hav
 SUM: The Carnot cycle is the ideal reversible engine of two isothermal and two adiabatic steps.
 SUM: No engine working between the same temperatures can be more efficient, η = 1 − Tc/Th.
 SUM: Use kelvin, not Celsius, in Carnot's formula.
+EV: established | The Carnot cycle is the ideal reversible engine of two isothermal and two adiabatic steps.
+SRC: OpenStax, University Physics Volume 2, section 4.5 "The Carnot Cycle" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle
+SRC: OpenStax, College Physics 2e, section 15.4 "Carnot’s Perfect Heat Engine: The Second Law of Thermodynamics Restated" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-4-carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What are the four steps of the Carnot cycle? | Isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression.
 Q: State Carnot's theorem. | No engine operating between two reservoirs can be more efficient than a reversible one, and all reversible engines between them are equally efficient.
 M1#physics-u12-19-q1: Carnot efficiency between 400 K and 300 K: | 25% | 75% | 33% | 100% | 1 − 300/400.
@@ -642,6 +711,9 @@ T: Natural variables | The variables each potential is useful with, such as S an
 SUM: Thermodynamic potentials are energy-like state functions, each natural for different conditions.
 SUM: At fixed T and p, G is minimised at equilibrium, as in most chemistry and biology.
 SUM: Each potential is useful only with its natural variables held fixed.
+EV: established | Thermodynamic potentials are energy-like state functions, each natural for different conditions.
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: Which potential is minimised at constant temperature and pressure? | The Gibbs free energy G.
 Q: How are the potentials related mathematically? | By Legendre transformations.
 M1#physics-u12-20-q1: Helmholtz free energy is: | U − TS | H − TS | U + pV | U − pV | Definition.
@@ -674,6 +746,9 @@ T: Joule–Thomson effect | The temperature change of a real gas throttled at co
 SUM: Enthalpy H = U + pV changes by the heat absorbed at constant pressure.
 SUM: Throttling is isenthalpic, and below the inversion temperature gases cool on expansion.
 SUM: Enthalpy isn't heat content; ΔH equals heat only at constant pressure with only pV work.
+EV: established | Enthalpy H = U + pV changes by the heat absorbed at constant pressure.
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What is enthalpy? | H = U + pV; its change equals the heat absorbed at constant pressure.
 Q: What is conserved in a throttling process? | Enthalpy.
 M1#physics-u12-21-q1: An exothermic reaction has: | ΔH < 0 | ΔH > 0 | ΔH = 0 | ΔS = 0 | Heat released.
@@ -705,6 +780,9 @@ T: Entropic restoring force | A force from entropy increasing as chains are less
 SUM: The Helmholtz free energy F = U − TS is the maximum work a system can do at constant temperature.
 SUM: At fixed temperature and volume, systems minimise F, balancing low energy against high entropy.
 SUM: Free means available for work, not costless.
+EV: established | The Helmholtz free energy F = U − TS is the maximum work a system can do at constant temperature.
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What does −ΔF represent at constant temperature? | The maximum work obtainable from the system.
 Q: Why does a rubber band's tension increase with temperature? | Its elasticity is entropic: tension ∝ T.
 M1#physics-u12-22-q1: At fixed T and V, equilibrium minimises: | F | G | H | S | Helmholtz.
@@ -740,6 +818,9 @@ T: Spontaneous | Able to happen without outside driving, when ΔG < 0.
 SUM: The Gibbs free energy G = H − TS decides spontaneity at constant temperature and pressure.
 SUM: ΔG < 0 is spontaneous, ΔG = 0 is equilibrium and ΔG > 0 is non-spontaneous.
 SUM: ΔG < 0 tells you a reaction can happen, not how fast.
+EV: established | The Gibbs free energy G = H − TS decides spontaneity at constant temperature and pressure.
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What sign of ΔG means a reaction is spontaneous? | Negative.
 Q: How is ΔG related to cell voltage? | ΔG = −nFE.
 M1#physics-u12-23-q1: A reaction with ΔH > 0 and ΔS > 0 is spontaneous: | At high temperature | At low temperature | Never | Always | −TΔS must outweigh ΔH.
@@ -772,6 +853,9 @@ T: Osmotic pressure | Π = cRT, the van 't Hoff result for a dissolved solute.
 SUM: At equilibrium each species has the same chemical potential everywhere it can go.
 SUM: A dissolved solute lowers the solvent's μ, raising boiling point and lowering freezing point.
 SUM: Equilibrium is dynamic: molecules still cross between phases at equal rates.
+EV: established | At equilibrium each species has the same chemical potential everywhere it can go.
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What is chemical potential? | The change in Gibbs free energy per mole of a species added, at constant T and p.
 Q: State the Gibbs phase rule. | F = C − P + 2.
 M1#physics-u12-24-q1: At water's triple point, the degrees of freedom are: | 0 | 1 | 2 | 3 | Fixed T and p.
@@ -804,6 +888,9 @@ T: Energy equation | (∂U/∂V)T = T(∂p/∂T)V − p, zero for an ideal gas.
 SUM: Maxwell relations follow from the potentials being state functions.
 SUM: They let you calculate hard-to-measure quantities, like entropy changes, from p, V and T.
 SUM: Always note which variable is held constant.
+EV: established | Maxwell relations follow from the potentials being state functions.
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What makes Maxwell relations true? | Thermodynamic potentials are state functions, so their mixed second derivatives are equal.
 Q: What does (∂S/∂V)_{T} = (∂p/∂T)_{V} let you do? | Find entropy changes from measurable p–V–T data.
 M1#physics-u12-25-q1: Maxwell relations come from: | Equality of mixed partial derivatives | The first law only | Experiment | Statistical mechanics only | Exact differentials.
@@ -836,6 +923,9 @@ T: Unattainability | No finite sequence of processes reaches T = 0.
 SUM: The entropy of a perfect crystal approaches zero as the temperature approaches absolute zero.
 SUM: Absolute zero can't be reached in a finite number of steps.
 SUM: Absolute zero doesn't mean zero energy: quantum zero-point motion remains.
+EV: established | The entropy of a perfect crystal approaches zero as the temperature approaches absolute zero.
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: State the third law. | The entropy of a perfect crystal approaches zero as T approaches 0 K, and 0 K can't be reached in finitely many steps.
 Q: Why do heat capacities vanish as T → 0? | Otherwise entropy would diverge; quantum levels freeze out.
 M1#physics-u12-26-q1: The record lowest temperatures reached are about: | Tens of picokelvin | 1 K | 1 mK | Exactly 0 K | In atom traps and nuclear spin systems.
@@ -869,6 +959,9 @@ T: Regenerator | The heat store in a Stirling engine that lets it approach Carno
 SUM: Practical engines and refrigerators follow cycles chosen for their working fluid and hardware.
 SUM: Comparing them with the Carnot ideal shows where efficiency is lost.
 SUM: Raising the compression ratio in petrol engines is limited by knocking, not by thermodynamics.
+EV: established | Practical engines and refrigerators follow cycles chosen for their working fluid and hardware.
+SRC: OpenStax, University Physics Volume 2, section 4.2 "Heat Engines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What determines ideal Otto cycle efficiency? | The compression ratio (and γ): η = 1 − r^{1−γ}.
 Q: Which cycle do steam power stations use? | The Rankine cycle.
 M1#physics-u12-27-q1: Jet engines run on which cycle? | Brayton | Otto | Diesel | Rankine | Gas turbine.
@@ -908,6 +1001,10 @@ T: Compressibility factor | Z = pV/(nRT): 1 for ideal, below 1 when attraction d
 SUM: An equation of state relates pressure, volume, temperature and amount for a substance.
 SUM: The ideal gas law works for dilute gases; real substances need corrections for molecular size and attraction.
 SUM: The ideal gas law fails near condensation and at high pressures.
+EV: established | An equation of state relates pressure, volume, temperature and amount for a substance.
+SRC: OpenStax, University Physics Volume 2, section 2.1 "Molecular Model of an Ideal Gas" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas
+SRC: OpenStax, College Physics 2e, section 13.3 "The Ideal Gas Law" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What do the van der Waals constants a and b represent? | a: intermolecular attraction; b: the volume occupied by molecules.
 Q: What is the compressibility factor? | Z = pV/(nRT), equal to 1 for an ideal gas.
 M1#physics-u12-28-q1: An ideal gas obeys: | pV = nRT | pV^{γ} = constant always | p = ρg | pV = 0 | Definition.
@@ -942,6 +1039,9 @@ T: Universality | The same critical exponents for liquid–gas points and magnet
 SUM: Above the critical temperature, liquid and gas merge into one supercritical fluid.
 SUM: Near critical points matter shows universal behaviour with huge fluctuations.
 SUM: Mean-field theories like van der Waals give wrong exponents near critical points.
+EV: established | Above the critical temperature, liquid and gas merge into one supercritical fluid.
+SRC: OpenStax, University Physics Volume 2, section 1.5 "Phase Changes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What happens above the critical temperature? | Liquid and gas phases can no longer be distinguished; a gas can't be liquefied by pressure.
 Q: What is universality in critical phenomena? | Very different systems share the same critical exponents near their critical points.
 M1#physics-u12-29-q1: Critical opalescence is caused by: | Large density fluctuations scattering light | Chemical reactions | Boiling | Impurities | Fluctuations at all length scales.
@@ -975,6 +1075,9 @@ T: Clausius–Clapeyron | dp/dT = L/(TΔV), the slope of a first-order phase bou
 SUM: A phase transition is an abrupt change in properties as a control parameter crosses a critical value.
 SUM: First-order transitions have latent heat; continuous ones have an order parameter growing from zero.
 SUM: Ice skating isn't explained by pressure melting, since the effect is far too small.
+EV: established | A phase transition is an abrupt change in properties as a control parameter crosses a critical value.
+SRC: OpenStax, University Physics Volume 2, section 1.5 "Phase Changes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What distinguishes first-order from continuous transitions? | First-order have latent heat and discontinuities; continuous have none but show diverging fluctuations.
 Q: What is an order parameter? | A quantity that's zero in the disordered phase and non-zero in the ordered phase.
 M1#physics-u12-30-q1: Which transition is continuous? | Ferromagnet at its Curie temperature (zero field) | Water boiling | Ice melting | Sublimation of dry ice | No latent heat.
@@ -1009,6 +1112,9 @@ T: Entropy production | The rate σ = Σ JiXi ≥ 0 at which flows create entrop
 SUM: Non-equilibrium thermodynamics describes flows driven by gradients and the entropy they produce.
 SUM: Living organisms take in low-entropy energy and export high-entropy heat.
 SUM: Steady state isn't equilibrium: a constant heat flow has continuous entropy production.
+EV: established | Non-equilibrium thermodynamics describes flows driven by gradients and the entropy they produce.
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What do Onsager's reciprocal relations state? | Cross-coupling coefficients between fluxes and forces are equal, L_{ij} = L_{ji}.
 Q: What is a dissipative structure? | An ordered pattern maintained by a continuous flow of energy and production of entropy.
 M1#physics-u12-31-q1: Fourier's law of heat conduction is an example of: | A linear flux–force relation | A conservation law | Equilibrium | The third law | Heat flux ∝ temperature gradient.

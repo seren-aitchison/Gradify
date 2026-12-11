@@ -28,6 +28,9 @@ T: Zero error | An offset in an instrument's readings, corrected by calibration.
 SUM: An instrument converts a physical quantity into a reading.
 SUM: Calibration corrects zero error and gain error using known standards across the range.
 SUM: A high-resolution digital display doesn't make an instrument accurate.
+EV: established | An instrument converts a physical quantity into a reading.
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is traceability? | An unbroken chain of calibrations linking a measurement back to national standards and the SI.
 Q: What is a zero error? | A non-zero reading when the true value is zero; it offsets every reading.
 M1#physics-u03-01-q1: Which instrument has the best resolution for a 5 mm wire diameter? | Micrometer screw gauge | Metre rule | Vernier caliper | Tape measure | A micrometer resolves 0.01 mm.
@@ -71,6 +74,9 @@ T: Resolution | The smallest change an instrument can register.
 SUM: Accuracy, precision and resolution are different things, and a good experiment needs all three.
 SUM: Measuring a larger quantity, such as a stack of sheets, beats an instrument's resolution.
 SUM: Averaging readings from a miscalibrated instrument gives a very precise wrong answer.
+EV: established | Accuracy, precision and resolution are different things, and a good experiment needs all three.
+SRC: OpenStax, College Physics 2e, section 1.3 "Accuracy, Precision, and Significant Figures" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: Define accuracy and precision. | Accuracy: closeness to the true value. Precision: closeness of repeated measurements to each other.
 Q: How can you beat an instrument's resolution? | Measure many identical units together (e.g. 20 oscillations, 100 sheets) and divide.
 M1#physics-u03-02-q1: Readings 4.31, 4.32, 4.31, 4.30 V when the true value is 5.00 V are: | Precise but inaccurate | Accurate but imprecise | Accurate and precise | Neither | Small spread, wrong centre.
@@ -112,6 +118,10 @@ T: Systematic errors | Errors that shift all readings the same way, such as zero
 SUM: Random errors scatter readings; systematic errors shift all readings the same way.
 SUM: Repeating and averaging reduces random error, roughly as 1/√n.
 SUM: If a result disagrees with an accepted value by many standard errors, look for a systematic error.
+EV: established | Random errors scatter readings; systematic errors shift all readings the same way.
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: How can a graph reveal a systematic error? | A straight line that should pass through the origin has a non-zero intercept.
 Q: Why doesn't averaging remove systematic error? | Every reading is shifted the same way, so the mean is shifted too.
 M1#physics-u03-03-q1: Parallax from always reading a scale from above is: | Systematic | Random | A resolution limit | Not an error | A consistent viewing angle shifts all readings the same way.
@@ -153,6 +163,10 @@ T: Expanded uncertainty | U = k u_{c}, with k = 2 for about 95% confidence.
 SUM: Uncertainty is the range within which the true value is expected to lie, at a stated confidence.
 SUM: Standard uncertainties of Type A and Type B are combined in quadrature.
 SUM: Report the value, its uncertainty, the unit and the coverage.
+EV: established | Uncertainty is the range within which the true value is expected to lie, at a stated confidence.
+SRC: OpenStax, College Physics 2e, section 1.3 "Accuracy, Precision, and Significant Figures" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is the difference between Type A and Type B uncertainty? | Type A comes from statistics of repeated readings; Type B from other information like resolution or calibration certificates.
 Q: What does k = 2 mean in an expanded uncertainty? | About 95% coverage for a normal distribution.
 M1#physics-u03-04-q1: How should a result be reported? | Value ± uncertainty with units | Value only | Uncertainty only | Value to as many digits as the calculator gives | Both value and uncertainty are needed.
@@ -192,6 +206,9 @@ T: Relative uncertainty | The absolute uncertainty divided by the value; dimensi
 SUM: Absolute uncertainties combine for sums and differences; relative ones for products and quotients.
 SUM: Relative uncertainty compares precision across different quantities.
 SUM: Never quote a percentage uncertainty on a quantity that can be near zero.
+EV: established | Absolute uncertainties combine for sums and differences; relative ones for products and quotients.
+SRC: OpenStax, College Physics 2e, section 1.3 "Accuracy, Precision, and Significant Figures" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: Which uncertainties combine for a quotient? | Relative (fractional) uncertainties.
 Q: Why is subtracting nearly equal quantities risky? | The absolute uncertainty stays similar while the result becomes small, so the relative uncertainty becomes large.
 M1#physics-u03-05-q1: What is the percentage uncertainty of 8.0 ± 0.4 s? | 5% | 0.4% | 2% | 50% | 0.4/8.0 = 0.05.
@@ -231,6 +248,9 @@ T: Significant figures | The digits quoted in a result, which follow the uncerta
 SUM: In experimental work significant figures follow the uncertainty, not the calculator.
 SUM: Round the uncertainty to 1 s.f., or 2 if its first digit is 1 or 2, and the value to the same decimal place.
 SUM: Writing extra digits beyond the uncertainty claims precision you don't have.
+EV: established | In experimental work significant figures follow the uncertainty, not the calculator.
+SRC: OpenStax, University Physics Volume 1, section 1.6 "Significant Figures" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: How many significant figures should an uncertainty usually have? | One (or two if its first digit is 1 or 2).
 Q: How do you choose the decimal places of the value? | Match the last decimal place of the rounded uncertainty.
 M1#physics-u03-06-q1: A result is 127.452 ± 3.8. How should it be written? | 127 ± 4 | 127.45 ± 3.8 | 130 ± 3.8 | 127.452 ± 4 | Round uncertainty to 4 and value to the units digit.
@@ -272,6 +292,9 @@ T: Dominant source | The largest term in the uncertainty sum; improving anything
 SUM: Uncertainties in measured quantities propagate into a calculated result.
 SUM: For independent errors add contributions in quadrature; worst-case rules give upper bounds.
 SUM: Correlated inputs that share a systematic error need a covariance term.
+EV: established | Uncertainties in measured quantities propagate into a calculated result.
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is the uncertainty rule for f = a^{n}? | The relative uncertainty is multiplied by |n|.
 Q: Why identify the dominant uncertainty? | Improving the largest contribution is the only effective way to reduce the total.
 M1#physics-u03-07-q1: Which variable dominates the uncertainty in g = 4π^{2}l/T^{2} if l has 0.2% and T has 0.5%? | T, contributing 1.0% | l | Both equally | π | T is squared, so its 0.5% doubles.
@@ -312,6 +335,9 @@ T: Confidence interval | A range within which a parameter lies with a given prob
 SUM: Error bars show the uncertainty of each data point on a graph.
 SUM: The steepest and shallowest lines through all bars give the gradient's uncertainty.
 SUM: Two results agree if the difference is within about 2 combined σ.
+EV: established | Error bars show the uncertainty of each data point on a graph.
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: How do worst-fit lines give a gradient uncertainty? | Draw the steepest and shallowest lines consistent with the error bars; half their difference estimates Δm.
 Q: Why use Student's t for small samples? | The standard deviation is itself uncertain when n is small, widening the interval.
 M1#physics-u03-08-q1: Error bars on a graph usually represent: | The uncertainty in each data point | The range of the axes | The best-fit line | The number of repeats | They show each point's uncertainty (state the convention).
@@ -352,6 +378,9 @@ T: Reproducibility | Agreement under changed conditions: different people, metho
 SUM: Reproducibility is the stronger test of a result.
 SUM: Good repeatability doesn't guarantee correctness, because the same systematic error repeats.
 SUM: Don't report repeatability as if it were the total uncertainty of your result.
+EV: established | Reproducibility is the stronger test of a result.
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is reproducibility? | Agreement of results obtained under changed conditions: different people, equipment, methods or labs.
 Q: Why is reproducibility a stronger test than repeatability? | Changing conditions exposes systematic errors that repeat identically in one setup.
 M1#physics-u03-09-q1: Repeating a measurement 10 times in one session tests: | Repeatability | Reproducibility | Accuracy | Calibration | Same conditions, same session.
@@ -392,6 +421,9 @@ T: Randomisation | Varying the order of measurements so slow drifts don't line u
 SUM: A control removes alternative explanations for a result.
 SUM: Blank or background measurements are subtracted from the signal.
 SUM: Measuring in increasing order of the variable can confound it with drift.
+EV: established | A control removes alternative explanations for a result.
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is a blind analysis? | An analysis where the result is hidden until the method is fixed, so expectations can't bias it.
 Q: Why measure background count before using a radioactive source? | To subtract it from the source count rate.
 M1#physics-u03-10-q1: In measuring how wire resistance varies with length, a controlled variable is: | Temperature of the wire | Length | Resistance | The current reading | Temperature affects resistance, so it must be fixed.
@@ -434,6 +466,9 @@ T: Confounding variable | An uncontrolled factor that varies with the independen
 SUM: Change the independent variable, measure the dependent variable and keep controlled variables constant.
 SUM: Use at least 5–6 values across as wide a range as practical, with repeats.
 SUM: Correlation isn't causation.
+EV: established | Change the independent variable, measure the dependent variable and keep controlled variables constant.
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: Which variable goes on the x-axis? | The independent variable.
 Q: What is a confounding variable? | An uncontrolled factor that changes along with the independent variable and could cause the observed effect.
 M1#physics-u03-11-q1: In a light-intensity vs distance experiment, distance is: | Independent | Dependent | Controlled | Confounding | It's set by the experimenter.
@@ -480,6 +515,9 @@ T: Factorial designs | Designs that vary several factors systematically instead 
 SUM: Good design is decided before taking data.
 SUM: Spend effort on the dominant uncertainty.
 SUM: Plan the analysis in advance rather than after looking at the data.
+EV: established | Good design is decided before taking data.
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: Why estimate uncertainties before doing an experiment? | To find the dominant source and plan where effort will reduce the final uncertainty.
 Q: What is a null method? | A method that adjusts a known quantity until a detector reads zero, cancelling many systematic errors (like a Wheatstone bridge).
 M1#physics-u03-12-q1: To test T = 2π√(l/g) with a straight-line graph, plot: | T^{2} against l | T against l | T against l^{2} | ln T against l | T^{2} = (4π^{2}/g)l is linear through the origin.
@@ -522,6 +560,9 @@ T: Interpolation | Reading an unknown off the curve inside the calibrated range.
 SUM: A calibration curve maps raw output to the true quantity using known standards.
 SUM: Read unknowns off the curve, ideally inside the calibrated range.
 SUM: The calibration's uncertainty adds to the measurement uncertainty.
+EV: established | A calibration curve maps raw output to the true quantity using known standards.
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
 Q: What is a calibration curve? | A graph of instrument response against known standard values, used to convert readings to true values.
 Q: Why avoid extrapolating calibration curves? | The response may be non-linear outside the calibrated range.
 M1#physics-u03-13-q1: A sensor gives y = 2.0x + 0.5 from calibration. A reading y = 6.5 corresponds to: | x = 3.0 | x = 13.5 | x = 3.5 | x = 2.5 | x = (6.5 − 0.5)/2.0.
@@ -564,6 +605,9 @@ T: Intercept | Where the line crosses the axis; tests for systematic errors and 
 SUM: A straight-line graph confirms the model and its gradient and intercept give the constants.
 SUM: Curvature on a linearised plot reveals a wrong model.
 SUM: Error bars on ln y are σ_{y}/y, not σ_{y}.
+EV: established | A straight-line graph confirms the model and its gradient and intercept give the constants.
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What graph tests y = kx^{n} and finds n? | log y against log x; the gradient is n.
 Q: What are the error bars on ln y? | σ_{y}/y (the fractional uncertainty of y).
 M1#physics-u03-14-q1: To find the decay constant from A = A_{0}e^{−λt}, plot: | ln A against t | A against t | A against ln t | 1/A against t | Gradient = −λ.
@@ -606,6 +650,10 @@ T: Centroid | The point (x̄, ȳ) through which the best-fit line passes.
 SUM: Least squares minimises the sum of squared vertical distances between data and model.
 SUM: With different uncertainties, weight each point by 1/σ_{i}^{2}.
 SUM: A fit always gives numbers, even for the wrong model, so check residuals and χ^{2}.
+EV: established | Least squares minimises the sum of squared vertical distances between data and model.
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What point does a least-squares line always pass through? | The centroid (x̄, ȳ).
 Q: Why weight points by 1/σ^{2}? | More precise points should have more influence on the fit.
 M1#physics-u03-15-q1: Least squares minimises: | The sum of squared vertical residuals | The sum of residuals | The largest residual | The sum of horizontal distances | Squares avoid cancellation and match Gaussian likelihood.
@@ -647,6 +695,9 @@ T: Model selection | Comparing models with Δχ^{2}, F-tests or information crit
 SUM: Regression estimates a model's parameters and quantifies how well it fits.
 SUM: Parameter uncertainties come from the covariance matrix of the fit.
 SUM: R^{2} close to 1 doesn't prove a model right.
+EV: established | Regression estimates a model's parameters and quantifies how well it fits.
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is reduced χ^{2}, and what value indicates a good fit? | χ^{2} divided by degrees of freedom; about 1.
 Q: Why do information criteria penalise extra parameters? | To avoid overfitting: more parameters always reduce χ^{2}.
 M1#physics-u03-16-q1: A fit has χ^{2}_{ν} = 0.1. This suggests: | Uncertainties are overestimated | An excellent model with correct errors | The model is wrong | Too few parameters | Residuals are much smaller than the claimed errors.
@@ -687,6 +738,9 @@ T: Normalised residual | r_{i}/σ_{i}; about 68% should lie within ±1 if the mo
 SUM: Plotting residuals reveals what summary statistics hide.
 SUM: Random scatter about zero with constant spread indicates a good fit; a curve means the wrong model.
 SUM: Don't delete outliers just because they're inconvenient.
+EV: established | Plotting residuals reveals what summary statistics hide.
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What does a curved residual pattern mean? | The fitted model has the wrong functional form.
 Q: What fraction of normalised residuals should lie within ±2? | About 95%.
 M1#physics-u03-17-q1: Residuals that widen as x increases indicate: | Uncertainty growing with x | A perfect fit | A zero error | Too many points | Heteroscedastic errors: weight the fit.
@@ -730,6 +784,9 @@ T: Power | 1 − β, the probability of rejecting a false H_{0}.
 SUM: If data this extreme would be very unlikely under the null, reject it in favour of the alternative.
 SUM: Type I errors are false positives; Type II errors are false negatives.
 SUM: The p-value is not the probability that H_{0} is true.
+EV: established | If data this extreme would be very unlikely under the null, reject it in favour of the alternative.
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is a p-value? | The probability, if the null hypothesis is true, of getting data at least as extreme as observed.
 Q: What is a Type I error? | Rejecting a null hypothesis that is actually true (a false positive).
 M1#physics-u03-18-q1: Increasing the sample size mainly increases: | The power of the test | α | The p-value always | Systematic error | More data reduce the standard error, making real effects easier to detect.
@@ -770,6 +827,9 @@ T: Effect size | The size of an effect, reported with its uncertainty, not just 
 SUM: Physics quantifies significance in standard deviations, with 5σ the conventional threshold for discovery.
 SUM: A tiny, unimportant effect can be highly significant with enough data.
 SUM: The 750 GeV diphoton excess vanished with more data, a reminder of why 5σ is required.
+EV: established | Physics quantifies significance in standard deviations, with 5σ the conventional threshold for discovery.
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What significance is required for a discovery in particle physics? | 5σ.
 Q: What is the look-elsewhere effect? | Searching many places raises the chance of a large fluctuation somewhere, so local significance must be corrected.
 M1#physics-u03-19-q1: Roughly what is the two-sided p-value for 2σ? | 0.05 | 0.32 | 0.003 | 0.5 | About 4.6%.
@@ -812,6 +872,9 @@ T: Dynamic range | The ratio of the largest to the smallest measurable signal.
 SUM: An instrument's response describes how much, how linearly, how fast and over which frequencies its output follows its input.
 SUM: A first-order sensor reaches within 1% after about 4.6τ.
 SUM: The most sensitive instrument isn't always the best choice.
+EV: established | An instrument's response describes how much, how linearly, how fast and over which frequencies its output follows its input.
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: What is the time constant of a first-order sensor? | The time to reach 63% of a step change.
 Q: What is hysteresis in an instrument? | Different outputs for the same input depending on whether the input is rising or falling.
 M1#physics-u03-20-q1: A sensor gives 2.0 V at 0 °C and 3.0 V at 100 °C. Its sensitivity is: | 10 mV per °C | 1 V per °C | 100 mV per °C | 30 mV per °C | 1.0 V / 100 °C.
@@ -852,6 +915,9 @@ T: Limit of quantification | About 10σ of the blank, where a value can be state
 SUM: Below the detection limit a measured signal could just be a fluctuation.
 SUM: Reduce noise and background, or increase signal, to improve it.
 SUM: Report results below the detection limit as upper limits.
+EV: established | Below the detection limit a measured signal could just be a fluctuation.
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What is a common definition of detection limit? | About three times the standard deviation of the blank or background.
 Q: How should you report a non-detection? | As an upper limit at a stated confidence level.
 M1#physics-u03-21-q1: Doubling the counting time with a steady background improves the detection limit on rate by about: | √2 | 2 | 4 | Not at all | Counts ∝ t, noise ∝ √t: rate limit ∝ 1/√t.
@@ -896,6 +962,9 @@ T: Thermal noise | Johnson noise in any resistor, V_{rms} = √(4k_{B}TRΔf).
 SUM: Most experimental technique comes down to raising the SNR.
 SUM: Averaging N repeats improves SNR by √N for random noise.
 SUM: Averaging doesn't help with interference or correlated drift.
+EV: established | Most experimental technique comes down to raising the SNR.
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: By what factor does averaging N repeats improve SNR (amplitude)? | √N.
 Q: What is Johnson noise? | Thermal voltage noise in any resistor, V_{rms} = √(4k_{B}TRΔf).
 M1#physics-u03-22-q1: An SNR of 100 in power is how many decibels? | 20 dB | 100 dB | 10 dB | 40 dB | 10 log_{10} 100.
@@ -938,6 +1007,9 @@ T: Aliases | False low frequencies produced by sampling below the Nyquist rate.
 SUM: A DAQ system converts physical signals into digital numbers a computer can store.
 SUM: An anti-aliasing filter removes frequencies above half the sampling rate.
 SUM: Amplify small signals first to use the ADC's full range.
+EV: established | A DAQ system converts physical signals into digital numbers a computer can store.
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: What is the Nyquist criterion? | Sample at more than twice the highest frequency present.
 Q: Why use an anti-aliasing filter? | To remove frequencies above half the sampling rate before they alias.
 M1#physics-u03-23-q1: How many levels does a 12-bit ADC have? | 4096 | 1024 | 12 | 65 536 | 2^{12}.
@@ -978,6 +1050,9 @@ T: Wheatstone bridge | A circuit that is balanced at zero output and gives an ou
 SUM: A sensor is a transducer that produces a measurable signal from a physical quantity.
 SUM: Choosing the sensing principle sets the range, sensitivity and speed of a measurement.
 SUM: Every sensor responds to more than one quantity.
+EV: established | A sensor is a transducer that produces a measurable signal from a physical quantity.
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: OpenStax, University Physics Volume 2, section 1.2 "Thermometers and Temperature Scales" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-2-thermometers-and-temperature-scales
 Q: What does a thermocouple measure, physically? | A voltage generated by a temperature difference between junctions of two different metals (the Seebeck effect).
 Q: Why are strain gauges used in Wheatstone bridges? | To measure tiny resistance changes sensitively and cancel temperature effects.
 M1#physics-u03-24-q1: Which sensor measures magnetic field? | Hall probe | Thermistor | LDR | Strain gauge | The Hall voltage is proportional to B.
@@ -1022,6 +1097,9 @@ T: Triggering | Starting each sweep at the same point so the waveform stays fixe
 SUM: An oscilloscope displays voltage against time.
 SUM: A signal generator supplies known test waveforms.
 SUM: A scope's bandwidth must be well above the signal frequency, about 5×.
+EV: established | An oscilloscope displays voltage against time.
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: What does triggering do on an oscilloscope? | Starts each sweep at the same point on the waveform so the display is stable.
 Q: How do you measure phase difference on a scope? | Δφ = 360° × (time shift)/(period).
 M1#physics-u03-25-q1: A trace has period 5 divisions at 0.1 ms/div. The frequency is: | 2 kHz | 500 Hz | 20 kHz | 200 Hz | T = 0.5 ms.
@@ -1063,6 +1141,9 @@ T: Reference frequency | The frequency f_{r} at which the signal is modulated.
 SUM: A lock-in detects only what varies at exactly the reference frequency and phase.
 SUM: Noise scales with √bandwidth, so a tiny bandwidth rejects nearly all white noise.
 SUM: A longer time constant means a slower response; wait about 5τ.
+EV: established | A lock-in detects only what varies at exactly the reference frequency and phase.
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: What does a lock-in amplifier detect? | Only the component of a signal at the reference frequency and phase.
 Q: Why modulate a signal before lock-in detection? | To move it away from DC where 1/f noise and drift are worst.
 M1#physics-u03-26-q1: Increasing the lock-in time constant: | Reduces noise but slows the response | Increases noise | Speeds up the response | Changes the reference frequency | Narrower bandwidth, slower settling.
@@ -1105,6 +1186,9 @@ T: Molecular flow | When molecules cross a chamber without colliding.
 SUM: Vacuum lets particles travel without collisions, keeps surfaces clean or insulates thermally.
 SUM: Turbomolecular and diffusion pumps need a backing pump.
 SUM: Follow the venting procedure to avoid wrecking a turbopump.
+EV: established | Vacuum lets particles travel without collisions, keeps surfaces clean or insulates thermally.
+SRC: OpenStax, University Physics Volume 2, section 2.2 "Pressure, Temperature, and RMS Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Why is UHV needed for surface science? | At 10^{-4} Pa a surface is covered by a monolayer of gas in about a second; UHV keeps it clean for hours.
 Q: What limits the ultimate pressure in a sealed vacuum chamber? | Outgassing from surfaces (and leaks and permeation).
 M1#physics-u03-27-q1: Which pump needs a backing pump? | Turbomolecular | Rotary vane | Scroll | None of these | Turbopumps can't exhaust to atmosphere.
@@ -1148,6 +1232,9 @@ T: Self-heating | Warming of a sample or thermometer by the measurement current.
 SUM: At very low temperatures superconductivity, superfluidity and quantum effects appear and thermal noise falls.
 SUM: Heat leaks come from radiation, conduction along wires and vibration.
 SUM: Liquid nitrogen and helium can displace oxygen in a closed room.
+EV: established | At very low temperatures superconductivity, superfluidity and quantum effects appear and thermal noise falls.
+SRC: OpenStax, University Physics Volume 3, section 9.8 "Superconductivity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What temperature does a dilution refrigerator reach? | About 10 mK.
 Q: Why must thermometer currents be small at millikelvin temperatures? | Self-heating would raise the sensor's temperature above that of the sample.
 M1#physics-u03-28-q1: The boiling point of liquid nitrogen is: | 77 K | 4.2 K | 273 K | 20 K | At 1 atm.
@@ -1191,6 +1278,10 @@ T: Lock-out/tag-out | Isolating and labelling power so it cannot be switched on 
 SUM: Electricity is dangerous through current through the body, burns, arcs, fire and stored energy.
 SUM: Capacitors store energy E = ½CV^{2} long after switch-off.
 SUM: Switched off isn't safe: test before touching.
+EV: established | Electricity is dangerous through current through the body, burns, arcs, fire and stored energy.
+SRC: OpenStax, College Physics 2e, section 20.6 "Electric Hazards and the Human Body" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body
+SRC: OpenStax, University Physics Volume 2, section 10.6 "Household Wiring and Electrical Safety" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: Why is wet skin more dangerous? | It lowers body resistance, so the same voltage drives a larger current.
 Q: What does an RCD detect? | An imbalance between live and neutral currents, indicating leakage (e.g. through a person).
 M1#physics-u03-29-q1: Which hazard remains after unplugging equipment? | Charged capacitors | Mains current | Earth faults | Fuse failure | Capacitors can hold charge.
@@ -1232,6 +1323,9 @@ T: Raw data | Data as taken, with units and uncertainties, recorded before any p
 SUM: A lab notebook makes your work reproducible and defends priority and integrity.
 SUM: Write it at the time, not from memory, and cross out with a single line rather than erasing.
 SUM: Someone else should be able to repeat your experiment from it.
+EV: established | A lab notebook makes your work reproducible and defends priority and integrity.
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: Why should raw data, not just processed results, be recorded? | So the analysis can be checked and redone if a mistake or better method is found.
 Q: How should mistakes in a lab notebook be corrected? | Strike through with a single line so the original remains readable, and write the correction.
 M1#physics-u03-30-q1: Which is good notebook practice? | Recording conditions and problems as they happen | Writing up only successful runs | Using pencil for easy corrections | Copying data neatly at the end of the week | Contemporaneous, complete records.
@@ -1275,6 +1369,9 @@ T: Cross-validation | Testing a model outside the data used to fit it.
 SUM: Validation tests assumptions, limiting cases and predictions the model wasn't tuned to fit.
 SUM: Check the experiment for systematic errors first, then the model's assumptions.
 SUM: A persistent, reproducible disagreement may be new physics.
+EV: established | Validation tests assumptions, limiting cases and predictions the model wasn't tuned to fit.
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is cross-validation? | Testing a model on data that weren't used to fit its parameters.
 Q: What should you check first when model and experiment disagree? | Systematic errors in the experiment, then the model's assumptions.
 M1#physics-u03-31-q1: Which result best validates a model? | It correctly predicts a new, independent measurement | It fits the data it was tuned on | It has many parameters | It's mathematically elegant | Predictive success on unseen data.

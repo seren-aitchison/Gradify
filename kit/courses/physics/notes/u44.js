@@ -35,6 +35,9 @@ T: Gauge factor | The ratio of fractional resistance change to strain for a stra
 SUM: Instrumentation turns physical quantities into electrical signals through a chain of transducer, conditioning, digitisation and processing.
 SUM: Good sensor design balances sensitivity, range, speed, noise, stability and cost.
 SUM: High resolution means nothing without accuracy, because a precise sensor can still be badly calibrated.
+EV: established | Instrumentation turns physical quantities such as temperature, force, light and field into electrical signals we can record
+SRC: OpenStax, University Physics Volume 2, section 10.4 "Electrical Measuring Instruments" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What is a transducer? | A device converting one physical quantity into another, usually an electrical signal.
 Q: Why use a Wheatstone bridge with strain gauges? | It converts tiny resistance changes into a measurable voltage and cancels common-mode effects like temperature.
 M1#physics-u44-01-q1: Hysteresis means the output: | Depends on whether input is rising or falling | Is perfectly linear | Has no noise | Drifts with time only | Path dependence.
@@ -75,6 +78,10 @@ T: Allan deviation | A measure of stability versus averaging time that shows whe
 SUM: Averaging and modulation reduce random error, while null and differential methods hunt systematics.
 SUM: Independent uncertainties combine in quadrature into a full uncertainty budget.
 SUM: Averaging does not reduce systematic errors, so more data can only make a wrong answer more precise.
+EV: established | Precision measurement pushes uncertainties down to the limits set by noise and fundamental physics
+SRC: OpenStax, University Physics Volume 1, section 1.2 "Units and Standards" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
+SRC: Tiesinga E. et al., "CODATA recommended values of the fundamental physical constants: 2018", Reviews of Modern Physics 93:025010 | standard | 2021 | https://physics.nist.gov/cuu/Constants/
 Q: What is the Allan deviation used for? | Characterising frequency or signal stability versus averaging time, showing when drift dominates.
 Q: Which constant defines the kilogram since 2019? | The Planck constant h.
 M1#physics-u44-02-q1: Systematic errors are reduced by: | Changing methods and calibrating | Averaging more readings | Ignoring them | Adding noise | Not statistical.
@@ -114,6 +121,9 @@ T: Outgassing | Release of adsorbed gas, especially water, from surfaces, which 
 SUM: Vacuum quality is set by pumping speed, conductance and gas load.
 SUM: UHV needs clean materials, baking and the right pumps.
 SUM: A big pump behind a narrow tube is wasted because conductance often limits the effective pumping speed.
+EV: established | Vacuum technology removes gas from enclosed volumes so particles can travel freely, surfaces stay clean and heat doesn't conduct away
+SRC: OpenStax, University Physics Volume 2, section 2.2 "Pressure, Temperature, and RMS Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: Why bake a UHV system? | To drive water and other adsorbed gases off surfaces so they can be pumped away.
 Q: How does a turbomolecular pump work? | Fast-spinning angled blades transfer momentum to gas molecules, directing them towards the exhaust.
 M1#physics-u44-03-q1: Monolayer formation time at 10^{-4} Pa is about: | 3 s | 3 ms | 3 hours | 3 years | 3 × 10^{-4}/P.
@@ -152,6 +162,9 @@ T: Cryocoolers | Pulse-tube and Gifford–McMahon machines that reach 3–4 K wi
 SUM: Cryogenics trades huge work for tiny cooling power at low temperature.
 SUM: Heat leaks by conduction, radiation and gas must be minimised by careful design.
 SUM: Liquid helium boil-off expands about 750 times in volume, creating asphyxiation hazards.
+EV: established | Cryogenic systems cool apparatus to temperatures from 77 K down to microkelvin, where superconductivity, quantum effects and ultra-low noise appear
+SRC: OpenStax, University Physics Volume 2, section 4.3 "Refrigerators and Heat Pumps" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: How does a dilution refrigerator reach millikelvin temperatures? | ^{3}He crossing a phase boundary into a ^{3}He–^{4}He mixture absorbs heat, like evaporation.
 Q: What is multilayer insulation? | Many thin reflective layers that reduce radiative heat transfer.
 M1#physics-u44-04-q1: Liquid nitrogen boils at: | 77 K | 4.2 K | 20 K | 273 K | Common first-stage cryogen.
@@ -192,6 +205,9 @@ T: REBCO | High-temperature superconductor tape carrying high currents in very s
 SUM: High-field magnets range from iron-core electromagnets limited to about 2 T up to pulsed magnets exceeding 100 T.
 SUM: Magnetic pressure scales as B^{2} and becomes comparable to steel strength at high fields.
 SUM: Superconducting magnets store enormous energy, so an unprotected quench can destroy the magnet.
+EV: established | High-field magnets create intense magnetic fields for MRI, particle accelerators, fusion reactors and materials research
+SRC: OpenStax, University Physics Volume 2, section 12.6 "Solenoids and Toroids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is a quench? | Sudden loss of superconductivity, converting stored magnetic energy into heat.
 Q: Why are REBCO superconductors exciting for fusion? | They carry high currents in very strong fields at higher temperatures, enabling compact high-field magnets.
 M1#physics-u44-05-q1: Iron-core electromagnets are limited to ~2 T because: | Iron saturates | Copper melts | Superconductors fail | Air breaks down | Magnetisation maximum.
@@ -232,6 +248,9 @@ T: Beam quality | Described by M^{2}, which is 1 for an ideal Gaussian beam.
 SUM: A laser is a gain medium with feedback operating above threshold.
 SUM: Gaussian-beam optics and the operating mode determine what a laser can do.
 SUM: Retinal damage happens in milliseconds, so lasers need goggles, interlocks and enclosures.
+EV: established | Lasers produce intense, directional, coherent light by stimulated emission in a gain medium inside an optical cavity
+SRC: OpenStax, University Physics Volume 3, section 8.6 "Lasers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What does M^{2} describe? | Beam quality relative to an ideal Gaussian beam (M^{2} = 1).
 Q: What is Q-switching? | Holding off lasing to store energy, then releasing it as an intense nanosecond pulse.
 M1#physics-u44-06-q1: Rayleigh range scales as: | w_{0}^{2}/λ | λ/w_{0} | w_{0} | λ^{2} | πw_{0}^{2}/λ.
@@ -272,6 +291,9 @@ T: Kinematic mounts | Mounts giving repeatable positioning with fine adjustment 
 SUM: Optical benches provide stable, vibration-isolated platforms for lenses, mirrors and lasers.
 SUM: Systematic two-mirror alignment with irises and targets keeps beams on axis.
 SUM: Thermal drift and air currents misalign sensitive setups, so systems should equilibrate and be enclosed.
+EV: established | Optical benches provide stable, vibration-isolated platforms where lenses, mirrors and lasers are mounted and aligned
+SRC: OpenStax, University Physics Volume 3, section 2.4 "Thin Lenses" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is beam walking? | Iteratively adjusting two mirrors to make a beam travel along a desired axis.
 Q: What does a spatial filter do? | Removes high-spatial-frequency noise from a laser beam using a focusing lens and a pinhole.
 M1#physics-u44-07-q1: A Keplerian beam expander has lens spacing: | f_{1} + f_{2} | f_{1} − f_{2} | f_{1}f_{2} | 2f_{1} | Focal points coincide.
@@ -316,6 +338,10 @@ T: Doppler broadening | Gaussian line broadening from thermal motion, proportion
 SUM: Each atom and molecule has a unique spectral fingerprint.
 SUM: Line positions identify species, while widths and shifts reveal temperature, pressure and motion.
 SUM: Beer–Lambert fails at high concentrations and with scattering samples.
+EV: established | Spectroscopy measures how matter absorbs, emits or scatters light as a function of wavelength
+SRC: OpenStax, University Physics Volume 3, section 8.5 "Atomic Spectra and X-rays" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays
+SRC: OpenStax, Astronomy 2e, section 5.3 "Spectroscopy in Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy
+SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What does Raman spectroscopy measure? | Inelastic light scattering shifted by molecular vibration energies.
 Q: Why are FTIR spectrometers advantageous? | They record all wavelengths simultaneously with high throughput (Fellgett and Jacquinot advantages).
 M1#physics-u44-08-q1: Doppler broadening increases with: | Temperature | Mass | Pressure only | Lifetime | ∝ √(T/m).
@@ -354,6 +380,9 @@ T: Fringe visibility | V = (I_{max} − I_{min})/(I_{max} + I_{min}), a measure 
 SUM: Interferometers convert phase differences into intensity changes.
 SUM: They measure lengths to tiny fractions of a wavelength, down to LIGO strains of about 10^{-21}.
 SUM: Interferometers are extremely sensitive to vibration and air turbulence, so isolation is essential.
+EV: established | Interferometry splits light (or matter waves) into paths, recombines them, and reads tiny path differences from the resulting fringes
+SRC: OpenStax, University Physics Volume 3, section 3.5 "The Michelson Interferometer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What does finesse describe? | The sharpness of Fabry–Pérot resonances: free spectral range divided by linewidth.
 Q: How long must path differences be to see fringes? | Within the coherence length λ^{2}/Δλ.
 M1#physics-u44-09-q1: Fringe visibility of 1 means: | Perfect coherence and equal intensities | No interference | Half intensity | Incoherent light | Full contrast.
@@ -396,6 +425,9 @@ T: Noise figure | NF = 10 log(SNR_{in}/SNR_{out}), how much an amplifier degrade
 SUM: Mismatched loads reflect power, so impedances should be matched.
 SUM: S-parameters measured with a calibrated VNA describe RF components.
 SUM: Cascaded noise follows Friis' formula, so the first amplifier dominates.
+EV: established | RF and microwave measurements characterise signals and components from kilohertz to hundreds of gigahertz
+SRC: OpenStax, University Physics Volume 2, section 16.5 "The Electromagnetic Spectrum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/16-5-the-electromagnetic-spectrum
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What does S_{21} measure? | Forward transmission from port 1 to port 2.
 Q: Why does the first amplifier dominate system noise? | Later stages' noise is divided by the first stage's gain (Friis formula).
 M1#physics-u44-10-q1: 0 dBm corresponds to: | 1 mW | 1 W | 0 W | 1 μW | Reference power.
@@ -436,6 +468,9 @@ T: Nyquist | The requirement to sample at f_{s} > 2f_{max} to avoid aliasing.
 SUM: Amplify early with low noise and filter to the needed bandwidth.
 SUM: Sample above the Nyquist rate and use lock-in detection or averaging for weak signals.
 SUM: Ground loops inject mains hum, so use a single ground point and differential inputs.
+EV: established | Electronics amplify, filter and digitise signals from sensors, while signal processing extracts information from noise
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: How does a lock-in amplifier work? | It multiplies the signal by a reference at the modulation frequency and low-pass filters, isolating the component at that frequency.
 Q: What is the gain–bandwidth product? | For an op-amp, gain times bandwidth is roughly constant.
 M1#physics-u44-11-q1: Johnson noise is reduced by: | Cooling and narrowing bandwidth | Increasing resistance | Raising temperature | Adding gain | ∝ √(TRB).
@@ -476,6 +511,9 @@ T: DSC | Differential scanning calorimetry, detecting heat flow from phase trans
 SUM: Materials characterisation links how atoms are arranged to how a material behaves.
 SUM: Complementary techniques should be combined at the right length scales.
 SUM: Surface techniques may not represent the bulk because contamination and oxide layers can mislead.
+EV: established | Materials characterisation measures a material's structure, composition and properties, linking how atoms are arranged to how the material behaves
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What does the Hall effect measure? | Carrier type, density and (with resistivity) mobility.
 Q: What does DSC detect? | Heat flow changes from phase transitions, melting, crystallisation and heat capacity.
 M1#physics-u44-12-q1: Four-point probes avoid errors from: | Contact resistance | Temperature | Light | Magnetic fields | Separate current and voltage contacts.
@@ -518,6 +556,9 @@ T: STS | Scanning tunnelling spectroscopy, using dI/dV to map local density of s
 SUM: STM uses tunnelling current and AFM uses force, and both scan sharp tips to reach atomic resolution.
 SUM: AFM can image insulators, liquids and biological samples because it measures forces.
 SUM: Images reflect tip–sample interaction, so blunt or double tips create artefacts.
+EV: established | Scanning probe microscopes image surfaces by scanning a sharp tip just above or on them, measuring currents, forces or other interactions
+SRC: OpenStax, University Physics Volume 3, section 7.6 "The Quantum Tunneling of Particles through Potential Barriers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why is STM so sensitive to height? | Tunnelling current depends exponentially on the gap.
 Q: Why can AFM image insulators? | It measures forces rather than electrical current.
 M1#physics-u44-13-q1: STS measures: | Local density of electronic states | Mass | Temperature | Magnetic moment only | dI/dV spectra.
@@ -561,6 +602,9 @@ T: Cryo-EM | Imaging flash-frozen biological samples and averaging many images t
 SUM: Short electron wavelengths give atomic resolution, limited mainly by lens aberrations.
 SUM: SEM images surfaces, TEM and STEM see inside thin samples, and cryo-EM solves biomolecules.
 SUM: Electron beams damage samples, so dose must be limited, especially for organics.
+EV: established | Electron microscopes use beams of electrons, with wavelengths thousands of times shorter than light, to image materials and biological specimens down to individual atoms
+SRC: OpenStax, University Physics Volume 3, section 6.5 "De Broglie’s Matter Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What do backscattered electrons reveal? | Atomic-number (composition) contrast.
 Q: Why must TEM samples be thin? | Electrons must pass through without excessive scattering or absorption.
 M1#physics-u44-14-q1: Aberration correctors allow resolution near: | 50 pm | 1 μm | 1 mm | 1 nm only | Sub-ångström.
@@ -601,6 +645,9 @@ T: Phase problem | Measured intensities give structure-factor magnitudes but not
 SUM: Bragg's law gives lattice plane spacings from diffraction angles.
 SUM: Structure factors explain peak intensities and systematic absences.
 SUM: Peak broadening comes from crystallite size, strain and instrument effects, which must be separated.
+EV: established | X-ray diffraction reveals how atoms are arranged in crystals by measuring the angles and intensities of X-rays scattered from lattice planes
+SRC: OpenStax, University Physics Volume 3, section 4.6 "X-Ray Diffraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the phase problem in crystallography? | Measured intensities give structure-factor magnitudes but not phases.
 Q: Which reflections appear for BCC lattices? | Those with h + k + l even.
 M1#physics-u44-15-q1: Bragg's law is: | nλ = 2d sin θ | λ = d sin θ | nλ = d cos θ | λ = 2d | Path difference between planes.
@@ -642,6 +689,9 @@ T: Spallation | Producing pulsed neutron beams by hitting heavy metal targets wi
 SUM: Neutrons see nuclei and magnetism, penetrate deeply and match atomic energies, complementing X-rays.
 SUM: Thermal neutrons have wavelengths of about 0.1–1 nm and energies of meV.
 SUM: Neutron flux is limited, so experiments need large samples and long counting.
+EV: established | Neutron scattering probes materials with neutrons from reactors or spallation sources
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: Why is deuteration useful in neutron scattering? | H and D scatter very differently, allowing contrast matching to highlight parts of a sample.
 Q: What does inelastic neutron scattering measure? | Excitation spectra such as phonons and magnons, S(Q, ω).
 M1#physics-u44-16-q1: Neutrons are sensitive to magnetism because they: | Have a magnetic moment | Are charged | Are massless | Emit light | Spin ½ moment.
@@ -682,6 +732,9 @@ T: EXAFS | X-ray absorption fine structure revealing neighbour distances and num
 SUM: Synchrotrons provide tunable, brilliant X-rays from electrons circulating in storage rings.
 SUM: They enable diffraction, spectroscopy and imaging impossible in home labs.
 SUM: Intense X-rays damage samples, so dose management, cryo-cooling or ultra-short pulses are needed.
+EV: established | Synchrotrons accelerate electrons around rings to produce extremely bright, tunable X-rays and other light
+SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators and Detectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What does EXAFS reveal? | Local atomic structure around an absorbing element: neighbour distances and numbers.
 Q: What makes fourth-generation synchrotrons special? | Very low emittance from multi-bend achromat lattices, giving highly coherent, brilliant beams.
 M1#physics-u44-17-q1: Undulators produce: | Narrow intense harmonics | Broad continuous spectra only | Neutrons | Visible light only | Constructive interference.
@@ -719,6 +772,10 @@ T: Magnetic rigidity | Bρ, proportional to momentum: p(GeV/c) = 0.3B(T)ρ(m).
 SUM: Accelerators chain stages of acceleration from sources to the main ring.
 SUM: Magnets focus and steer, RF accelerates, and diagnostics with feedback keep beams stable and safe.
 SUM: Integer and half-integer tunes cause resonances that blow up the beam.
+EV: established | Operating a particle accelerator means injecting, accelerating, focusing, steering and colliding or extracting beams reliably for hours at a time
+SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators and Detectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors
+SRC: OpenStax, College Physics 2e, section 33.3 "Accelerators Create Matter from Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-3-accelerators-create-matter-from-energy
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What is the tune of an accelerator? | The number of betatron oscillations per revolution.
 Q: Why do quadrupoles alternate in focusing direction? | A quadrupole focuses in one plane and defocuses in the other; alternating gives net focusing in both.
 M1#physics-u44-18-q1: Magnetic rigidity Bρ is proportional to: | Momentum | Energy only | Charge squared | Mass only | p = 0.3Bρ.
@@ -762,6 +819,9 @@ T: Minimum detectable activity | The smallest activity that can be detected, dep
 SUM: Detectors must be chosen for the radiation type.
 SUM: Background is subtracted with proper Poisson errors, where σ = √N.
 SUM: Instruments need traceable calibration, since a GM counter calibrated for Cs-137 can misread at very different energies.
+EV: established | Radiation measurement quantifies activity, dose and contamination to protect people and support research, medicine and industry
+SRC: OpenStax, College Physics 2e, section 31.2 "Radiation Detection and Detectors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-2-radiation-detection-and-detectors
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: What is the uncertainty in N counts? | √N.
 Q: Why use thin-window probes? | To let short-range alpha and low-energy beta particles reach the detector.
 M1#physics-u44-19-q1: 2500 counts gives relative uncertainty: | 2% | 0.04% | 50% | 25% | 1/√2500.
@@ -798,6 +858,9 @@ T: EPICS | A distributed control software framework used at accelerators and lar
 SUM: Feedback loops measure, compare with set points and correct.
 SUM: PID tuning balances speed, accuracy and stability, and too much gain or delay causes oscillation.
 SUM: Safety interlocks must stand apart from control systems.
+EV: established | Control systems keep experiments at their set points: temperatures, positions, laser frequencies, beam orbits
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: OpenStax, University Physics Volume 1, section 15.5 "Damped Oscillations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations
 Q: What does the integral term in PID do? | It eliminates steady-state error by accumulating past error.
 Q: What is EPICS? | A distributed control software framework used at accelerators and large experiments.
 M1#physics-u44-20-q1: Derivative action: | Damps overshoot | Removes offset | Increases noise sensitivity only | Has no effect | Responds to rate of change.
@@ -836,6 +899,9 @@ T: HDF5 | A hierarchical data format for storing large scientific datasets with 
 SUM: DAQ systems must capture, timestamp and store data reliably with full metadata.
 SUM: Automation increases throughput and reproducibility.
 SUM: Without metadata, raw data quickly become useless.
+EV: established | Data acquisition (DAQ) systems capture signals from instruments, timestamp and store them, while automation runs experiments without constant human intervention
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: Why synchronise clocks across a DAQ system? | So events from different channels can be correlated in time.
 Q: What is HDF5? | A hierarchical data format for storing large scientific datasets with metadata.
 M1#physics-u44-21-q1: Doubling sample rate doubles: | Data rate | ADC resolution | Signal amplitude | Noise floor | Throughput.
@@ -884,6 +950,10 @@ T: PPE | Personal protective equipment such as goggles, gloves and lab coats; th
 SUM: Risk assessment identifies hazards, estimates risk as likelihood × severity and puts controls in place before work begins.
 SUM: The hierarchy of controls prefers elimination and engineering controls over PPE.
 SUM: Safety works best as a shared culture where near misses are reported without blame.
+EV: established | Laboratory safety protects people, equipment and the environment from hazards such as lasers, high voltage, radiation, cryogens, chemicals and magnetic fields
+SRC: OpenStax, University Physics Volume 2, section 10.6 "Household Wiring and Electrical Safety" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: What is the hierarchy of controls? | Elimination, substitution, engineering controls, administrative controls, then PPE.
 Q: Why must capacitors be discharged before maintenance? | They can store lethal energy long after power is switched off.
 M1#physics-u44-22-q1: The most effective control is: | Elimination | PPE | Signage | Training | Remove the hazard entirely.

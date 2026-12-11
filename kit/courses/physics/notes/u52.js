@@ -36,6 +36,10 @@ T: Work–energy principle | E_{i} + W_{nc} = E_{f}; often the most efficient ch
 SUM: Read problems for cues and classify them by underlying principle, not surface features.
 SUM: Check which quantities are conserved at each stage of a problem.
 SUM: Surface similarity can mislead; two inclined-plane problems may need completely different principles.
+EV: established | Experts sort problems by deep principles; novices sort by surface features
+SRC: OpenStax, University Physics Volume 1, section 1.7 "Solving Problems in Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-7-solving-problems-in-physics
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: When is momentum conserved? | When the net external force on the system is zero (or negligible during a brief impact).
 Q: How do experts classify physics problems? | By the underlying principles, not surface features.
 M1#physics-u52-01-q1: For speed after a frictionless slide, the best principle is: | Energy conservation | Momentum conservation | Faraday's law | Ohm's law | No time needed.
@@ -73,6 +77,10 @@ T: Internal forces | Forces between parts of the system, which cancel in action�
 SUM: Define the system deliberately, because the choice determines which forces are internal or external.
 SUM: Internal forces cancel, and boundaries determine how energy and momentum are exchanged.
 SUM: Mixing systems mid-problem leads to double-counting.
+EV: established | Define the system deliberately; internal forces cancel, and boundaries determine how energy and momentum are exchanged
+SRC: OpenStax, College Physics 2e, section 4.3 "Newton’s Second Law of Motion: Concept of a System" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system
+SRC: OpenStax, University Physics Volume 2, section 3.1 "Thermodynamic Systems" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/3-1-thermodynamic-systems
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is an isolated system? | One with no exchange of energy or matter with its surroundings.
 Q: Why include Earth when using gravitational potential energy? | Potential energy belongs to the interacting pair; otherwise gravity is treated as external work.
 M1#physics-u52-02-q1: Internal forces in a system: | Cancel in action–reaction pairs | Change total momentum | Are always zero | Are external | Newton's third law.
@@ -113,6 +121,9 @@ T: Coriolis | A fictitious force that appears, with centrifugal force, in rotati
 SUM: Physics doesn't depend on coordinates, but the difficulty of the maths does.
 SUM: Align coordinates with motion and symmetry, and switch frames when it simplifies the physics.
 SUM: Mixing sign conventions between steps is a classic error.
+EV: established | Align coordinates with motion and symmetry
+SRC: OpenStax, University Physics Volume 1, section 2.2 "Coordinate Systems and Components of a Vector" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Why use tilted axes on an incline? | So acceleration lies along one axis, avoiding coupled components.
 Q: What extra forces appear in rotating frames? | Centrifugal and Coriolis forces (fictitious forces).
 M1#physics-u52-03-q1: Point-charge problems are simplest in: | Spherical coordinates | Cartesian coordinates | Cylindrical always | Tilted axes | Spherical symmetry.
@@ -155,6 +166,9 @@ T: Normal force | The contact force a surface exerts perpendicular to itself, su
 SUM: Isolate the object, draw only real forces acting on it, and resolve along sensible axes.
 SUM: Field lines and equipotentials are perpendicular, and magnetic field lines form closed loops.
 SUM: ma is not a force; it's the result of the net force.
+EV: established | Isolate the object, draw only real forces acting on it; field lines and equipotentials are perpendicular
+SRC: OpenStax, University Physics Volume 1, section 5.7 "Drawing Free-Body Diagrams" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams
+SRC: OpenStax, University Physics Volume 2, section 5.6 "Electric Field Lines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-6-electric-field-lines
 Q: What forces appear on a book resting on a table? | Weight (down) and normal force (up), equal and opposite.
 Q: How are equipotentials related to field lines? | They are always perpendicular.
 M1#physics-u52-04-q1: Weight on an incline always points: | Vertically down | Perpendicular to the slope | Along the slope | Upward | Towards Earth's centre.
@@ -195,6 +209,10 @@ T: Angular momentum | Iω; conserved if net external torque about the chosen poi
 SUM: Conservation laws relate initial and final states directly without the details in between.
 SUM: Check the conditions: no external force, torque or non-conservative work.
 SUM: Angular momentum is conserved about a point only if external torque about that point is zero.
+EV: established | Conservation laws relate initial and final states directly
+SRC: OpenStax, University Physics Volume 1, section 8.3 "Conservation of Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy
+SRC: OpenStax, University Physics Volume 1, section 9.3 "Conservation of Linear Momentum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: When is mechanical energy conserved? | When only conservative forces do work.
 Q: Why does a skater's kinetic energy increase when they pull in their arms? | They do work pulling their arms inward against centrifugal effects, while angular momentum is conserved.
 M1#physics-u52-05-q1: In all collisions, which is conserved for an isolated system? | Momentum | Kinetic energy | Velocity | Mass distribution | KE only if elastic.
@@ -235,6 +253,9 @@ T: Linear drag | A resistive force F = −bv, giving exponential approach to ter
 SUM: Build equations from fundamental laws plus stated assumptions.
 SUM: Solve the resulting ODEs and check limits.
 SUM: Using a constant-acceleration formula when forces depend on velocity or position gives wrong answers.
+EV: established | Build equations from fundamental laws plus assumptions; solve the resulting ODEs and check limits
+SRC: OpenStax, University Physics Volume 1, section 9.7 "Rocket Propulsion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the time constant of an RC circuit? | τ = RC.
 Q: What equation describes hydrostatic pressure? | dp/dz = −ρg, giving p = p_{0} + ρgh for constant density.
 M1#physics-u52-06-q1: Linear drag leads to velocity that: | Approaches terminal value exponentially | Grows linearly forever | Oscillates | Is constant | 1 − e^{−t/τ}.
@@ -272,6 +293,9 @@ T: Buckingham π theorem | A relation among n variables with k independent dimen
 SUM: Every valid physics equation must be dimensionally consistent.
 SUM: Dimensional analysis also reveals scaling laws up to dimensionless constants.
 SUM: Dimensional consistency is necessary but not sufficient; a dimensionally correct equation can still be wrong.
+EV: established | Dimensional analysis also reveals scaling laws up to dimensionless constants
+SRC: OpenStax, University Physics Volume 1, section 1.4 "Dimensional Analysis" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: What does the Buckingham π theorem state? | A relation among n variables with k independent dimensions can be written using n − k dimensionless groups.
 Q: Why must the argument of an exponential be dimensionless? | Exponentials are power series in their argument; terms of different powers could not add unless dimensionless.
 M1#physics-u52-07-q1: The dimensions of power are: | ML^{2}T^{-3} | ML^{2}T^{-2} | MLT^{-2} | ML^{-1}T^{-2} | Energy per time.
@@ -309,6 +333,9 @@ T: Limiting cases | Extreme or special cases, such as zero mass, infinite time o
 SUM: Test answers in limits where the physics is obvious.
 SUM: Failing a limit check reveals an error.
 SUM: Passing limit checks doesn't prove an answer correct, but failing one proves it wrong.
+EV: established | Test answers in limits where the physics is obvious; failing a limit check reveals an error
+SRC: OpenStax, University Physics Volume 3, section 5.9 "Relativistic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the correspondence principle? | Quantum results approach classical ones in the limit of large quantum numbers.
 Q: What limit should relativistic formulas reduce to? | Newtonian expressions when v ≪ c.
 M1#physics-u52-08-q1: For an Atwood machine with equal masses, acceleration is: | 0 | g | g/2 | 2g | Balanced.
@@ -345,6 +372,9 @@ T: Calculation hygiene | Keeping symbols until the end, writing units on every n
 SUM: Estimate first, calculate symbolically, then compare.
 SUM: Big discrepancies between estimate and result signal errors.
 SUM: Calculators don't catch unit or power-of-ten errors; estimation does.
+EV: established | Estimate first, calculate symbolically, then compare; big discrepancies signal errors
+SRC: OpenStax, University Physics Volume 1, section 1.5 "Estimates and Fermi Calculations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-5-estimates-and-fermi-calculations
+SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-4-approximation
 Q: Why estimate before calculating? | To have a benchmark for catching errors in the detailed calculation.
 Q: What's a quick sanity check for speeds? | They must be less than the speed of light (and usually far less).
 M1#physics-u52-09-q1: The kinetic energy of a running person (70 kg, 5 m s^{-1}) is about: | 900 J | 9 J | 90 kJ | 9 MJ | ½ × 70 × 25.
@@ -383,6 +413,9 @@ T: Harmonic approximation | Expanding a potential to second order (quadratic) ne
 SUM: Approximations simplify problems when small parameters exist.
 SUM: Estimate the error from the next term and check that validity parameters stay small.
 SUM: An approximation valid in one regime can fail badly in another.
+EV: established | Approximations simplify problems when small parameters exist; estimate the error from the next term
+SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-4-approximation
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is the binomial approximation? | (1 + x)^{n} ≈ 1 + nx for small x.
 Q: How do you estimate the error in a truncated expansion? | Evaluate the size of the first neglected term.
 M1#physics-u52-10-q1: sin θ ≈ θ is accurate to about 1% for θ up to: | ~14° (0.24 rad) | 90° | 45° | 1° only | Error ~θ^{2}/6 relative.
@@ -420,6 +453,9 @@ T: Decoupling | Changing variables, such as to sum and difference coordinates, s
 SUM: Write coupled equations in matrix form.
 SUM: Normal modes from eigenvalues decouple oscillating systems, and any motion is a superposition of them.
 SUM: Always check solutions by substituting back.
+EV: established | Normal modes from eigenvalues decouple oscillating systems
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is a normal mode? | A pattern of motion where all parts oscillate at the same frequency with fixed relative amplitudes.
 Q: How do you find normal mode frequencies? | Solve det(K − ω^{2}M) = 0.
 M1#physics-u52-11-q1: Kirchhoff's laws for a two-loop circuit give: | Simultaneous linear equations | One differential equation only | No equations | A single number | Two unknown currents.
@@ -461,6 +497,9 @@ T: Separation of variables | A method that, with symmetric boundaries, leads to 
 SUM: Match mathematical tools to the problem's structure.
 SUM: Symmetry and complex numbers often turn hard problems easy.
 SUM: Using brute-force integration when symmetry offers a shortcut wastes time and invites errors.
+EV: established | Match mathematical tools to the problem's structure; symmetry and complex numbers often turn hard problems easy
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: When is Gauss's law useful for computing fields? | When charge distributions have high symmetry (spherical, cylindrical, planar).
 Q: Why use Fourier analysis? | To decompose signals or solutions into frequency components, often simplifying linear problems.
 M1#physics-u52-12-q1: AC circuits are simplified by: | Complex impedance | Fourier series only | Probability | Tensors | Phasors.
@@ -499,6 +538,9 @@ T: Convergence | Agreement of numerical results as the discretisation is refined
 SUM: Use analytical solutions for insight and code verification, and numerics for complexity.
 SUM: Compare analytical and numerical results to build confidence.
 SUM: A numerical result without a convergence check or comparison can be precisely wrong.
+EV: established | Use analytical solutions for insight and code verification, numerics for complexity
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: Why test numerical codes against analytical solutions? | To verify correctness and measure accuracy before tackling unsolvable cases.
 Q: How does Euler's method error scale with step size? | Linearly (first-order): halving h roughly halves the error.
 M1#physics-u52-13-q1: Numerical solutions are essential for: | Nonlinear and complex systems | Only linear problems | Avoiding computers | Exact symbolic forms | E.g. chaos.
@@ -535,6 +577,9 @@ T: Tornado diagrams | Charts that rank the influence of each parameter on a resu
 SUM: Sensitivity shows which inputs dominate a result.
 SUM: For power laws, relative sensitivity equals the exponent.
 SUM: High-exponent dependencies amplify small input errors dramatically.
+EV: established | For power laws, relative sensitivity equals the exponent
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
 Q: What is relative sensitivity for y = kx^{n}? | n.
 Q: What are Sobol indices? | Variance-based measures of how much each input (and interactions) contributes to output variance.
 M1#physics-u52-14-q1: For Stefan–Boltzmann P ∝ T^{4}, a 1% error in T gives: | 4% error in P | 1% | 0.25% | 16% | Exponent 4.
@@ -572,6 +617,9 @@ T: Imaginary frequency | In stability analysis, a sign of exponential growth, i.
 SUM: Interpret signs, magnitudes, forms and dependencies of results.
 SUM: Explain results in words to connect maths to physics.
 SUM: A correct number with no interpretation misses the point.
+EV: established | Interpret signs, magnitudes, forms and dependencies; explain results in words to connect maths to physics
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What does an imaginary frequency indicate in stability analysis? | Exponential growth, i.e. instability.
 Q: Why is a pendulum's period independent of mass? | Gravitational and inertial mass cancel in the equation of motion.
 M1#physics-u52-15-q1: A negative total energy for an orbit means: | It is bound | It escapes | It is impossible | It's moving backward | Below zero at infinity.
@@ -612,6 +660,9 @@ T: Independent verification | Checking a result by a different method, data sour
 SUM: Even experts make mistakes, so check units, limits, estimates and conservation.
 SUM: Verify independently with different methods or people.
 SUM: The Mars Climate Orbiter was lost to a unit error; don't skip unit checks.
+EV: established | Check units, limits, estimates and conservation; verify independently with different methods or people
+SRC: OpenStax, University Physics Volume 1, section 1.4 "Dimensional Analysis" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis
+SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: What caused the Mars Climate Orbiter loss? | A mismatch between imperial and SI units in navigation software.
 Q: Why do large experiments use independent analyses? | To catch errors and biases, increasing confidence in results.
 M1#physics-u52-16-q1: Substituting an answer back into the original equation checks: | That it satisfies the equation | Units only | The estimate | Nothing | Residual zero.
@@ -651,6 +702,9 @@ T: Physical idealisations | Simplifications such as frictionless, point mass, ri
 SUM: State assumptions, validity ranges and uncertainties explicitly so results are interpreted correctly.
 SUM: Engineering failures often come from applying results outside their assumptions.
 SUM: Results presented without assumptions may be misused in situations where they don't apply.
+EV: established | State assumptions, validity ranges and uncertainties explicitly so results are interpreted and applied correctly
+SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-4-approximation
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
 Q: Why state the validity range of a result? | So others know when it applies and when it may fail.
 Q: Name assumptions in a basic projectile range formula. | No air resistance, uniform gravity, same launch and landing height, flat ground.
 M1#physics-u52-17-q1: A complete result includes: | Value, uncertainty and conditions | Value only | Uncertainty only | Assumptions only | Full reporting.

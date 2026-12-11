@@ -29,6 +29,9 @@ T: Lapse rate | The rate at which temperature falls with height, about 6.5 K per
 SUM: Earth's atmosphere is divided into layers by how temperature changes with height.
 SUM: The troposphere is heated from the ground and convects; the stratosphere is heated from within by ozone and is stable.
 SUM: The thermosphere's high temperature means fast molecules, not much heat, because its gas is so thin.
+EV: established | Earth's atmosphere is divided into layers by how temperature changes with height
+SRC: OpenStax, Astronomy 2e, section 8.3 "Earth’s Atmosphere" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: Why does stratospheric temperature increase with height? | Ozone absorbs solar UV, heating it from within.
 Q: Where does most weather occur? | In the troposphere.
 M1#physics-u33-01-q1: The ozone layer is in the: | Stratosphere | Troposphere | Mesosphere | Thermosphere | 15–35 km.
@@ -63,6 +66,9 @@ T: Isobars | Lines of equal pressure on maps, showing highs and lows that drive 
 SUM: Atmospheric pressure is the weight of air above per unit area and falls roughly exponentially with height.
 SUM: Pressure halves every ~5.5 km, so at 5500 m each breath has half the oxygen.
 SUM: Pressure differences, not absolute pressure, drive winds.
+EV: established | Atmospheric pressure is the weight of air above per unit area and falls roughly exponentially with height
+SRC: OpenStax, College Physics 2e, section 11.4 "Variation of Pressure with Depth in a Fluid" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is the atmospheric scale height? | The height over which pressure falls by a factor of e, about 8 km.
 Q: What is a temperature inversion? | A layer where temperature increases with height, suppressing convection.
 M1#physics-u33-02-q1: Standard sea-level pressure is about: | 1013 hPa | 100 hPa | 10 000 hPa | 760 hPa | 101 kPa.
@@ -98,6 +104,9 @@ T: Virtual temperature | T_{v} = T(1 + 0.61q), used for moist air.
 SUM: Air behaves almost as an ideal gas: p = ρR_{d}T.
 SUM: Combining the gas law with hydrostatic balance and adiabatic expansion explains how air cools as it rises.
 SUM: Humid air is lighter, not heavier, than dry air at the same temperature and pressure.
+EV: established | Air behaves almost as an ideal gas, and with hydrostatic balance and adiabatic expansion this explains how air cools as it rises
+SRC: OpenStax, College Physics 2e, section 13.3 "The Ideal Gas Law" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/13-3-the-ideal-gas-law
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is potential temperature? | The temperature air would have if brought adiabatically to 1000 hPa.
 Q: What is the dry adiabatic lapse rate? | About 9.8 K per km, g/c_{p}.
 M1#physics-u33-03-q1: Humid air compared with dry air at the same T and p is: | Less dense | Denser | The same density | Liquid | Water vapour lighter.
@@ -133,6 +142,9 @@ T: Emission height | Where optical depth from the top is about 1, the level from
 SUM: Radiative transfer describes how radiation is absorbed, emitted and scattered as it passes through the atmosphere.
 SUM: Radiation escaping to space comes mainly from where optical depth from the top is about 1.
 SUM: Adding CO_{2} raises the emission height to colder levels, the core mechanism of the enhanced greenhouse effect.
+EV: established | Radiative transfer describes how radiation is absorbed, emitted and scattered as it passes through the atmosphere
+SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is optical depth? | A measure of how much radiation is attenuated along a path: I = I_{0}e^{−τ}.
 Q: How does adding CO_{2} enhance the greenhouse effect? | It raises the effective emission height to colder levels, reducing outgoing radiation.
 M1#physics-u33-04-q1: The sky is blue mainly due to: | Rayleigh scattering | Mie scattering | Absorption by ozone | Reflection from oceans | λ^{−4}.
@@ -169,6 +181,9 @@ T: Atmospheric window | The 8–13 μm band that lets some radiation escape dire
 SUM: Earth receives short-wavelength radiation from the Sun and emits long-wavelength infrared, and the two hardly overlap.
 SUM: Of 340 W m^{-2} incoming, about 100 is reflected and 240 absorbed.
 SUM: The current imbalance of about +0.5–1 W m^{-2} means energy is accumulating, mostly in oceans.
+EV: established | Earth receives short-wavelength radiation from the hot Sun and emits long-wavelength infrared from its cool surface and atmosphere
+SRC: OpenStax, University Physics Volume 3, section 6.1 "Blackbody Radiation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: Why do solar and terrestrial radiation hardly overlap? | The Sun (~5800 K) emits short wavelengths; Earth (~255–288 K) emits long infrared.
 Q: What is Earth's albedo? | About 0.3: the fraction of sunlight reflected.
 M1#physics-u33-05-q1: Earth's emission peaks near: | 10 μm | 500 nm | 1 mm | 100 nm | Wien.
@@ -204,6 +219,10 @@ T: Clausius–Clapeyron | The relation giving about 7% more water vapour per K o
 SUM: Greenhouse gases absorb and emit infrared radiation, warming the surface.
 SUM: CO_{2} has risen from 280 ppm pre-industrial to over 420 ppm today.
 SUM: Water vapour is the largest contributor but acts as a feedback, roughly doubling CO_{2}-driven warming.
+EV: established | Greenhouse gases absorb and emit infrared radiation, warming the surface
+SRC: OpenStax, Astronomy 2e, section 8.4 "Life, Chemical Evolution, and Climate Change" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-4-life-chemical-evolution-and-climate-change
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: Why are N_{2} and O_{2} not greenhouse gases? | Their vibrations don't change their dipole moment, so they don't absorb infrared.
 Q: Why is water vapour a feedback, not a forcing? | Its concentration is controlled by temperature; it adjusts quickly to changes.
 M1#physics-u33-06-q1: Pre-industrial CO_{2} was about: | 280 ppm | 420 ppm | 1000 ppm | 100 ppm | Ice cores.
@@ -237,6 +256,10 @@ T: Climate sensitivity parameter | λ in ΔT = λΔF.
 SUM: Earth's climate settles where absorbed sunlight balances emitted infrared.
 SUM: The surface loses energy by longwave radiation, latent heat and sensible heat, and convection sets the lapse rate.
 SUM: A positive forcing creates an imbalance and Earth warms until outgoing radiation rises to match; oceans slow the response.
+EV: established | Earth's climate settles where absorbed sunlight balances emitted infrared
+SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What is Earth's effective radiating temperature? | About 255 K.
 Q: What is radiative–convective equilibrium? | Balance in which radiation and convection together set the atmosphere's temperature profile.
 M1#physics-u33-07-q1: Without an atmosphere, Earth's mean temperature would be about: | 255 K | 288 K | 0 K | 373 K | Radiative equilibrium.
@@ -272,6 +295,9 @@ T: Lifting condensation level | The height at which a rising parcel saturates: t
 SUM: Whether a rising parcel keeps rising depends on how its temperature compares with its surroundings.
 SUM: A parcel cools at the dry adiabatic rate until saturated, then at the moist rate.
 SUM: Stability controls thunderstorms, cloud types and pollution dispersion.
+EV: established | Whether a rising parcel of air keeps rising or sinks back depends on how its temperature compares with its surroundings
+SRC: OpenStax, College Physics 2e, section 14.6 "Convection" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-6-convection
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is conditional instability? | Stable for dry air but unstable once a rising parcel becomes saturated.
 Q: What does CAPE measure? | The potential energy available to accelerate rising air parcels.
 M1#physics-u33-08-q1: Large CAPE indicates potential for: | Severe thunderstorms | Fog | Calm weather | Snow only | Strong updrafts.
@@ -307,6 +333,9 @@ T: Twomey effect | Aerosols change droplet numbers and cloud brightness, as ship
 SUM: Clouds form when rising air cools to its dew point and vapour condenses on tiny particles.
 SUM: Supercooled liquid water persists to −38 °C because ice nuclei are rare.
 SUM: How clouds change with warming is the largest uncertainty in climate sensitivity.
+EV: established | Clouds form when rising air cools to its dew point and water vapour condenses on tiny particles
+SRC: OpenStax, College Physics 2e, section 13.6 "Humidity, Evaporation, and Boiling" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/13-6-humidity-evaporation-and-boiling
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What are cloud condensation nuclei? | Small particles on which water vapour condenses to form cloud droplets.
 Q: Why does supercooled water exist in clouds? | Ice formation needs ice nuclei, which are scarce; pure droplets can stay liquid to −38 °C.
 M1#physics-u33-09-q1: Water vapour capacity increases with temperature by about: | 7% per K | 1% per K | 50% per K | Not at all | Clausius–Clapeyron.
@@ -343,6 +372,9 @@ T: Riming | Crystals collecting supercooled droplets to form graupel or hail.
 SUM: Precipitation requires cloud droplets to grow a million-fold in volume.
 SUM: Warm clouds rain by collision–coalescence; cold clouds by ice-crystal growth, and most mid-latitude rain starts as snow.
 SUM: Weather radars measure reflectivity, and dual-polarisation radars distinguish rain, hail and snow.
+EV: established | Precipitation requires cloud droplets to grow by collisions in warm clouds or by ice-crystal growth in cold clouds
+SRC: OpenStax, College Physics 2e, section 13.6 "Humidity, Evaporation, and Boiling" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/13-6-humidity-evaporation-and-boiling
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is the Bergeron process? | Ice crystals growing at the expense of supercooled droplets in mixed-phase clouds.
 Q: Why do polluted clouds rain less easily? | Many small droplets form, slowing collision–coalescence.
 M1#physics-u33-10-q1: Most mid-latitude rain begins as: | Ice crystals (snow) | Hail | Dew | Fog | Bergeron.
@@ -379,6 +411,9 @@ T: Monsoons | Seasonal wind reversals from land–sea heating contrasts.
 SUM: The atmosphere moves heat from the tropics to the poles, broken by rotation into three cells per hemisphere.
 SUM: Sinking Hadley cell air near 30° produces persistent high pressure and deserts.
 SUM: The three-cell model is idealised; real circulation includes waves, monsoons and land–sea effects.
+EV: established | Earth's rotation breaks the flow of heat from the tropics to the poles into three circulation cells per hemisphere
+SRC: OpenStax, College Physics 2e, section 6.4 "Fictitious Forces and Non-inertial Frames: The Coriolis Force" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-4-fictitious-forces-and-non-inertial-frames-the-coriolis-force
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is the Hadley cell? | The tropical circulation with rising air at the equator and sinking air near 30° latitude.
 Q: What causes jet streams? | Strong temperature gradients and Earth's rotation (thermal wind balance) near the tropopause.
 M1#physics-u33-11-q1: Trade winds blow: | Towards the equator, deflected westward | From west to east at mid-latitudes | From the poles | Vertically | Surface Hadley flow.
@@ -415,6 +450,9 @@ T: Baroclinic instability | Release of energy from horizontal temperature gradie
 SUM: The atmosphere is a thin, rotating, stratified fluid obeying the Navier–Stokes equations with rotation, gravity and heating.
 SUM: Geostrophic and thermal wind balances explain large-scale winds; friction makes surface winds cross isobars.
 SUM: Baroclinic instability releases energy as mid-latitude cyclones about 1000 km across.
+EV: established | The atmosphere is a thin, rotating, stratified fluid whose motion obeys the Navier–Stokes equations with rotation, gravity and heating
+SRC: OpenStax, University Physics Volume 1, section 14.5 "Fluid Dynamics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is potential vorticity? | A quantity combining rotation and stratification, conserved in adiabatic frictionless flow.
 Q: What causes mid-latitude cyclones? | Baroclinic instability of horizontal temperature gradients.
 M1#physics-u33-12-q1: Near the ground, friction makes wind: | Cross isobars towards low pressure | Flow parallel to isobars | Stop | Reverse | Ekman layer.
@@ -453,6 +491,9 @@ T: Ensemble forecasts | Sets of forecasts that express uncertainty.
 SUM: Weather systems include mid-latitude cyclones and fronts, anticyclones, tropical cyclones and thunderstorms.
 SUM: Tropical cyclones are powered by latent heat release and weaken over land when they lose warm ocean evaporation.
 SUM: Numerical weather prediction gives useful forecasts ~7–10 days ahead; chaos limits deterministic forecasts to about two weeks.
+EV: established | Weather systems are the moving patterns of pressure, wind, cloud and precipitation that make daily weather
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What powers a tropical cyclone? | Latent heat released when water vapour from warm oceans condenses.
 Q: What limits weather forecasts to about two weeks? | Chaos: small errors in initial conditions grow exponentially.
 M1#physics-u33-13-q1: Tropical cyclones need sea surface temperatures above about: | 26.5 °C | 10 °C | 40 °C | 0 °C | Warm water.
@@ -488,6 +529,9 @@ T: Lee waves | Mountain waves that create rotors and lenticular clouds.
 SUM: The atmosphere supports waves from sound to planetary-scale Rossby waves.
 SUM: Waves transport energy and momentum, shape weather patterns and couple the lower and upper atmosphere.
 SUM: Waves transport energy without transporting the air far; parcels oscillate.
+EV: established | The atmosphere supports many kinds of waves, from sound to planetary-scale Rossby waves, which transport energy and momentum
+SRC: OpenStax, College Physics 2e, section 16.9 "Waves" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-9-waves
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What restores atmospheric gravity waves? | Buoyancy in a stably stratified atmosphere.
 Q: What causes Rossby waves? | The change of the Coriolis parameter with latitude.
 M1#physics-u33-14-q1: Lenticular clouds indicate: | Mountain lee waves | Hurricanes | Fronts | Fog | Standing gravity waves.
@@ -527,6 +571,9 @@ T: Mixed layer | The daytime, convective layer well-mixed by thermals.
 SUM: The atmospheric boundary layer is the lowest ~1–2 km of air, directly influenced by the surface.
 SUM: Turbulence there is generated by wind shear and buoyancy and mixes heat, moisture, momentum and pollutants.
 SUM: Nights are often less windy at the surface because a stable layer decouples it from faster winds aloft.
+EV: established | Turbulence in the atmospheric boundary layer mixes heat, moisture, momentum and pollutants
+SRC: OpenStax, College Physics 2e, section 12.5 "The Onset of Turbulence" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-5-the-onset-of-turbulence
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is the atmospheric boundary layer? | The lowest part of the atmosphere directly influenced by the surface, typically 1–2 km.
 Q: What does the Richardson number measure? | The balance of stability against shear, predicting turbulence.
 M1#physics-u33-15-q1: Wind speed near the surface increases with height roughly: | Logarithmically | Linearly | Exponentially | Not at all | Log law.
@@ -564,6 +611,9 @@ T: Haloes | Rings, typically at 22°, from light refracting through hexagonal ic
 SUM: Aerosols affect health, cloud formation and climate, with a net forcing of about −1 W m^{-2}.
 SUM: Pinatubo (1991) cooled the globe about 0.5 °C for about 2 years.
 SUM: Molecules, aerosols and ice crystals create blue sky, red sunsets, rainbows and haloes.
+EV: established | Aerosols are tiny particles suspended in air that affect health, cloud formation and climate
+SRC: OpenStax, College Physics 2e, section 25.5 "Dispersion: The Rainbow and Prisms" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: How do aerosols affect climate? | Directly by scattering and absorbing sunlight, and indirectly by changing clouds.
 Q: Why do volcanic eruptions cool the climate? | Stratospheric sulfate aerosols reflect sunlight for a year or two.
 M1#physics-u33-16-q1: The 22° halo is caused by: | Hexagonal ice crystals | Raindrops | Dust | Ozone | Refraction.
@@ -600,6 +650,9 @@ T: CMIP | The project coordinating hundreds of models worldwide for IPCC assessm
 SUM: Climate models simulate the atmosphere, oceans, ice and land by solving equations for fluid motion, radiation and chemistry.
 SUM: They are tested against observations such as the 20th-century record, volcanic eruptions and paleoclimates.
 SUM: Weather depends on initial conditions, while climate is the statistics of weather set by boundary conditions like forcing.
+EV: established | Climate models simulate the physics of the atmosphere, oceans, ice and land by solving equations for fluid motion, radiation and chemistry
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What are parameterisations? | Approximate representations of processes smaller than a model's grid, like clouds.
 Q: How are climate models tested? | Against historical records, volcanic responses, paleoclimates and satellite observations.
 M1#physics-u33-17-q1: CMIP is: | An international model intercomparison project | A satellite | A type of cloud | A gas | Coupled Model Intercomparison.
@@ -634,6 +687,9 @@ T: Tipping points | Thresholds beyond which large, potentially irreversible chan
 SUM: Feedbacks amplify or dampen the climate's response to a forcing.
 SUM: Positive feedbacks roughly double or triple CO_{2}-only warming; the net feedback of about −1.2 W m^{-2} K^{-1} gives about 3 K for doubling.
 SUM: A positive feedback doesn't mean runaway warming while the net feedback is negative.
+EV: established | Positive feedbacks such as water vapour and ice albedo roughly double or triple the warming from CO2 alone
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is the Planck feedback? | The increase in outgoing radiation as temperature rises; the main stabilising feedback.
 Q: Why is ice–albedo feedback positive? | Melting ice exposes darker surfaces that absorb more sunlight, causing more warming.
 M1#physics-u33-18-q1: The largest positive feedback is: | Water vapour | Clouds | Ice albedo | Lapse rate | ~+1.8 W m^{-2} K^{-1}.
@@ -671,6 +727,9 @@ T: Thermal expansion | Expansion of warming ocean water, which raises sea level.
 SUM: The ocean and atmosphere exchange heat, water, momentum and gases, coupling them into one system.
 SUM: ENSO cycles every 2–7 years between El Niño and La Niña through the Bjerknes feedback.
 SUM: El Niño adds year-to-year variability on top of the long-term warming trend.
+EV: established | The ocean and atmosphere exchange heat, water, momentum and gases, producing climate patterns like El Niño
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What is El Niño? | A periodic warming of the eastern tropical Pacific with weakened trade winds, affecting global weather.
 Q: How has ocean pH changed since industrialisation? | Dropped by about 0.1 (about 30% more acidic).
 M1#physics-u33-19-q1: El Niño events typically occur every: | 2–7 years | Every year | 50 years | 100 years | ENSO cycle.
@@ -703,6 +762,9 @@ T: TCRE | Warming per unit cumulative CO_{2} emitted, the basis of carbon budget
 SUM: Equilibrium climate sensitivity is the eventual warming for a doubling of CO_{2}, about 2.5–4 °C with best estimate 3 °C.
 SUM: Process understanding, historical warming and paleoclimate are combined to constrain it.
 SUM: Because warming is roughly proportional to cumulative emissions, limiting warming to 1.5 °C requires a small carbon budget.
+EV: established | Equilibrium climate sensitivity, the warming for a doubling of atmospheric CO2, is constrained to about 2.5–4 °C
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is equilibrium climate sensitivity? | The eventual global warming from a doubling of atmospheric CO_{2}.
 Q: What is TCRE? | The transient warming per unit of cumulative CO_{2} emissions.
 M1#physics-u33-20-q1: IPCC's best estimate of ECS is: | 3 °C | 1 °C | 6 °C | 10 °C | AR6.
@@ -736,6 +798,9 @@ T: Data assimilation | Feeding billions of observations daily into weather model
 SUM: Remote sensing measures the atmosphere by analysing radiation it emits, absorbs or scatters.
 SUM: Channels with different absorption strengths see to different heights, giving vertical profiles.
 SUM: Satellite measurements are indirect and need careful calibration and validation.
+EV: established | Remote sensing measures the atmosphere by analysing radiation it emits, absorbs or scatters
+SRC: OpenStax, College Physics 2e, section 24.3 "The Electromagnetic Spectrum" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: How does GPS radio occultation measure temperature? | From the bending of GPS signals passing through the atmosphere, which depends on density.
 Q: What does TROPOMI measure? | Trace gases like methane, NO_{2} and ozone at high resolution.
 M1#physics-u33-21-q1: Microwave sounders are useful because: | They see through most clouds | They see colours | They measure gravity | They're cheap | Cloud-penetrating.
@@ -773,6 +838,9 @@ T: Return stroke | The main lightning current, about 30 kA, heating air to about
 SUM: Thunderstorms charge the ionosphere, and current leaks back through fair-weather air in a global circuit.
 SUM: Collisions between graupel and ice crystals with supercooled water charge thunderclouds.
 SUM: Lightning produces thunder, radio waves and even gamma rays; distance is about 340 m per second of delay.
+EV: established | Thunderstorms charge the ionosphere and current leaks back through fair-weather air in a global electric circuit
+SRC: OpenStax, College Physics 2e, section 18.1 "Static Electricity and Charge: Conservation of Charge" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: How do thunderclouds become charged? | Collisions between graupel and ice crystals transfer charge.
 Q: What maintains the global electric circuit? | Thunderstorms worldwide charging the ionosphere.
 M1#physics-u33-22-q1: A lightning return stroke reaches about: | 30 000 K | 3000 K | 300 K | 3 million K | Hotter than the Sun's surface.
