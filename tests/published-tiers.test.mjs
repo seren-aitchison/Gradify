@@ -52,3 +52,9 @@ test("required practicals go live only once an expert has reviewed them (rule 7)
     for (const id of waiting) assert.ok(P.lessons[id] && P.lessons[id].tier !== "Expert-reviewed", `${course} ${id} is reviewed now: remove it from AWAITING_EXPERT`);
   }
 });
+
+test("every live high-risk lesson has a recorded expert review (rule 7): the review queue is empty", async () => {
+  const { reviewQueue } = await import("../scripts/content/report.mjs");
+  const q = await reviewQueue();
+  assert.deepEqual(q.map((x) => `${x.course} ${x.id} ${x.title} (${x.why.join(", ")})`), [], "these went live without a named expert's review: run `gradify review-queue`, then record the review with `gradify approve-live`, or take them down");
+});
