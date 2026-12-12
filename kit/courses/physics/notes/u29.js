@@ -30,6 +30,9 @@ T: Quasineutral | Having nearly equal positive and negative charge on scales lar
 SUM: A plasma is an ionised gas of free electrons and ions that behaves collectively through long-range electric and magnetic forces.
 SUM: Plasma is the most common state of visible matter in the universe, from stars to fusion reactors.
 SUM: Ionisation alone doesn't make a plasma; collective behaviour does.
+EV: established | A plasma is an ionised gas of free electrons and ions that behaves collectively through long-range electric and magnetic forces.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is quasineutrality? | Near-equality of positive and negative charge densities over scales larger than the Debye length.
 Q: Why is plasma called the "fourth state of matter"? | It has distinct collective electromagnetic behaviour unlike solids, liquids or gases.
 M1#physics-u29-01-q1: Most visible matter in the universe is: | Plasma | Solid | Liquid | Neutral gas | Stars.
@@ -64,6 +67,9 @@ T: Three-body | Recombination dominant at high density.
 SUM: Plasmas are maintained by a balance between ionisation and recombination that depends on temperature and density.
 SUM: Even well below E_{ion}/k_{B}, significant ionisation occurs because of the huge phase-space factor.
 SUM: Lower density favours ionisation at a given temperature.
+EV: established | Plasmas are maintained by a balance between ionisation and recombination that depends on temperature and density.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What does the Saha equation describe? | The degree of ionisation of a gas in thermal equilibrium.
 Q: How do photons ionise the ionosphere? | Solar UV and X-ray photoionisation.
 M1#physics-u29-02-q1: Recombination in nebulae produces: | Emission lines | Absorption lines | Continuous radio only | Nothing | Radiative recombination.
@@ -97,6 +103,9 @@ T: Sheaths | Thin regions of strong field a few λ_{D} thick that form at walls 
 SUM: Free charges in a plasma rearrange to screen out any electric potential, so a charge's field falls off exponentially.
 SUM: Debye shielding is why plasmas are quasineutral on large scales.
 SUM: Shielding is statistical; individual charges still move through the plasma and interact.
+EV: established | Free charges in a plasma rearrange to screen out any electric potential, so a charge's field falls off exponentially.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is Debye shielding? | The screening of a charge's field by the surrounding plasma charges, making it decay exponentially.
 Q: What is a plasma sheath? | A thin non-neutral boundary layer, a few Debye lengths thick, between a plasma and a surface.
 M1#physics-u29-03-q1: Beyond several Debye lengths, a charge's field is: | Effectively screened | Stronger | Unchanged | Oscillating | e^{−r/λ_{D}}.
@@ -129,6 +138,9 @@ T: Plasma parameter | N_{D} = (4/3)πn λ_{D}^{3}, the number of particles in a 
 SUM: The Debye length sets the smallest scale on which a plasma can be non-neutral.
 SUM: It's larger for hotter, thinner plasmas, from ~0.07 mm in a tokamak to ~10 m in the solar wind.
 SUM: The Debye length usually uses the electron temperature.
+EV: established | The Debye length sets the smallest scale on which a plasma can be non-neutral.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: How does the Debye length depend on temperature and density? | λ_{D} ∝ √(T/n).
 Q: What is the plasma parameter? | The number of particles in a Debye sphere; must be large for collective behaviour.
 M1#physics-u29-04-q1: Doubling density changes λ_{D} by: | ×1/√2 | ×2 | ×½ | No change | ∝ n^{−1/2}.
@@ -164,6 +176,9 @@ T: Re-entry blackout | Loss of radio when a plasma sheath around a spacecraft bl
 SUM: The plasma frequency sets which electromagnetic waves can travel through a plasma: lower frequencies are reflected, higher ones pass.
 SUM: The ionosphere reflects AM and shortwave radio while FM and satellite signals pass through.
 SUM: Metals' shininess and the ionosphere's radio reflection are the same physics at very different frequencies.
+EV: established | The plasma frequency sets which electromagnetic waves can travel through a plasma: lower frequencies are reflected, higher ones pass.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What is the plasma frequency? | The natural oscillation frequency of electrons in a plasma, ω_{p} = √(ne^{2}/ε_{0}m).
 Q: Why does the ionosphere reflect shortwave radio but not FM? | Shortwave is below the plasma frequency; FM is above it.
 M1#physics-u29-05-q1: Metals reflect visible light because: | Visible frequencies are below their plasma frequency | They're dense | They're cold | They emit light | ω < ω_{p}.
@@ -199,6 +214,9 @@ T: Magnetic mirrors | Regions of increasing B where particles reflect if their p
 SUM: In magnetic fields charged particles gyrate, with electrons gyrating faster and in smaller circles than ions.
 SUM: Combined with other forces, particles drift; the E × B drift is independent of charge, so no current flows from it.
 SUM: The magnetic moment is conserved when fields change slowly, so particles bounce between mirror points in the Van Allen belts.
+EV: established | In magnetic fields charged particles gyrate, with electrons gyrating faster and in smaller circles than ions.
+SRC: OpenStax, University Physics Volume 2, section 11.3 "Motion of a Charged Particle in a Magnetic Field" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
 Q: What is the E × B drift? | A drift of all charged particles perpendicular to both E and B at speed E/B.
 Q: How does a magnetic mirror trap particles? | Conservation of magnetic moment reflects particles moving into stronger field.
 M1#physics-u29-06-q1: Electron gyrofrequency compared with ion gyrofrequency is: | Much higher | Lower | Equal | Zero | ∝ 1/m.
@@ -231,6 +249,9 @@ T: Landau damping | Decay of plasma waves without collisions as energy transfers
 SUM: Charge separation pulls displaced electrons back, so they oscillate at the plasma frequency.
 SUM: Electron thermal pressure lets oscillations propagate as Langmuir waves.
 SUM: Landau damping transfers energy from the wave to resonant particles without collisions.
+EV: established | Charge separation pulls displaced electrons back, so they oscillate at the plasma frequency.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What is Landau damping? | Collisionless damping of plasma waves through energy exchange with resonant particles.
 Q: Why can plasma wakefield accelerators be so compact? | Plasma waves sustain accelerating fields ~1000 times stronger than conventional RF cavities.
 M1#physics-u29-07-q1: In a cold plasma, electron oscillations occur at: | The plasma frequency | The cyclotron frequency | Zero | The ion frequency | ω_{p}.
@@ -264,6 +285,9 @@ T: Magnetic reconnection | The explosive release of stored energy when frozen-in
 SUM: In a magnetic field, particles move freely along field lines but are tied to them across.
 SUM: When β ≪ 1 the field dominates, and when β ≫ 1 the plasma pushes the field around.
 SUM: Field lines move with highly conducting plasma, and reconnection releases stored energy explosively.
+EV: established | In a magnetic field, particles move freely along field lines but are tied to them across.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is plasma beta? | The ratio of plasma thermal pressure to magnetic pressure.
 Q: What is the frozen-in flux theorem? | In a perfectly conducting plasma, magnetic field lines move with the fluid.
 M1#physics-u29-08-q1: In the solar corona, β is: | Much less than 1 | Much greater than 1 | Exactly 1 | Zero | Field-dominated.
@@ -301,6 +325,9 @@ T: Geodynamo | Convection in Earth's liquid iron core sustaining its magnetic fi
 SUM: MHD treats a plasma as an electrically conducting fluid and describes large-scale behaviour in stars, planets and fusion devices.
 SUM: The magnetic force splits into magnetic pressure and tension.
 SUM: MHD fails at small scales or low collisionality, where kinetic or two-fluid models are needed.
+EV: established | MHD treats a plasma as an electrically conducting fluid and describes large-scale behaviour in stars, planets and fusion devices.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What does MHD describe? | Plasma as a conducting fluid coupled to magnetic fields.
 Q: What is the geodynamo? | The self-sustaining generation of Earth's magnetic field by convection in its liquid outer core.
 M1#physics-u29-09-q1: Magnetic tension acts to: | Straighten curved field lines | Increase pressure | Heat plasma | Remove fields | (B·∇)B/μ_{0}.
@@ -334,6 +361,9 @@ T: Whistlers | Electron cyclotron waves, such as lightning-generated radio signa
 SUM: Plasmas support electrostatic and electromagnetic waves involving electrons, ions or both, with magnetic fields adding more modes.
 SUM: Fusion devices heat plasmas with RF waves resonant with ion or electron cyclotron motion.
 SUM: Plasma sound depends on electron temperature but ion mass.
+EV: established | Plasmas support electrostatic and electromagnetic waves involving electrons, ions or both, with magnetic fields adding more modes.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What are whistlers? | Low-frequency electromagnetic waves guided along Earth's field, often from lightning, with descending tones.
 Q: How are fusion plasmas heated with waves? | By RF waves resonant with ion or electron cyclotron motion.
 M1#physics-u29-10-q1: Ion acoustic waves depend on electron temperature and: | Ion mass | Electron mass | Magnetic field only | Light speed | √(k_{B}T_{e}/m_{i}).
@@ -368,6 +398,9 @@ T: Nanoflares | Small reconnection events proposed, with Alfvén waves, to heat 
 SUM: Alfvén waves are transverse oscillations of magnetic field lines and plasma, with the field's tension as the restoring force.
 SUM: They carry energy in the Sun's corona, the solar wind and Earth's magnetosphere.
 SUM: Alfvén waves don't compress the plasma; they bend field lines.
+EV: established | Alfvén waves are transverse oscillations of magnetic field lines and plasma, with the field's tension as the restoring force.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is the Alfvén speed? | v_{A} = B/√(μ_{0}ρ).
 Q: Why are Alfvén waves linked to coronal heating? | They can carry energy from the solar surface into the corona and dissipate it there.
 M1#physics-u29-11-q1: The restoring force for Alfvén waves is: | Magnetic tension | Gas pressure | Gravity | Surface tension | Field lines like strings.
@@ -402,6 +435,9 @@ T: Anomalous transport | Heat carried out of tokamaks by turbulence far faster t
 SUM: Plasmas store energy in gradients and often release it through instabilities that grow rapidly.
 SUM: Drift-wave turbulence carries heat out of tokamaks, and H-mode transport barriers made ITER feasible.
 SUM: Not all instabilities are bad; the magnetorotational instability is essential to accretion.
+EV: established | Plasmas store energy in gradients and often release it through instabilities that grow rapidly.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is a disruption in a tokamak? | A sudden loss of plasma confinement, releasing energy and current onto the walls.
 Q: What is anomalous transport? | Heat and particle loss from turbulence, much faster than collisional (classical) transport.
 M1#physics-u29-12-q1: The kink instability is driven by: | Plasma current | Temperature only | Gravity | Neutral gas | Current-driven MHD.
@@ -439,6 +475,9 @@ T: Rotational transform | Twisting of field lines that averages out drifts.
 SUM: Magnetic confinement holds a hot plasma away from walls since charged particles spiral along field lines.
 SUM: Toroidal geometry closes field lines but creates drifts, averaged out by twisting the field.
 SUM: Magnetic fields don't stop all losses: collisions, turbulence and radiation still leak energy.
+EV: established | Magnetic confinement holds a hot plasma away from walls since charged particles spiral along field lines.
+SRC: OpenStax, University Physics Volume 3, section 10.6 "Nuclear Fusion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
 Q: Why is toroidal confinement needed? | To close field lines so particles don't escape along them at the ends.
 Q: What is the energy confinement time? | Stored plasma energy divided by the rate of energy loss.
 M1#physics-u29-13-q1: ITER's goal is: | Q = 10 | Q = 1 | Net electricity to the grid | Q = 0.1 | 500 MW from 50 MW.
@@ -473,6 +512,9 @@ T: Divertor | The region receiving intense heat, ~10 MW m^{-2}.
 SUM: Tokamaks use a large plasma current to twist the field, while stellarators twist it with complex external coils.
 SUM: Stellarators are inherently steady-state with no current-driven disruptions.
 SUM: Both need materials that survive 14 MeV neutrons and tritium breeding in lithium blankets.
+EV: established | Tokamaks use a large plasma current to twist the field, while stellarators twist it with complex external coils.
+SRC: OpenStax, University Physics Volume 3, section 10.6 "Nuclear Fusion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
 Q: What's the main difference between tokamaks and stellarators? | Tokamaks twist the field using plasma current; stellarators use twisted external coils.
 Q: What is a divertor? | A region that removes heat and impurities by guiding edge field lines to target plates.
 M1#physics-u29-14-q1: Wendelstein 7-X is a: | Stellarator | Tokamak | Laser fusion facility | Mirror machine | Germany.
@@ -504,6 +546,10 @@ T: Ignition | Fusion yield exceeding laser energy on target (target gain > 1), f
 SUM: Inertial confinement fusion compresses a tiny fuel capsule so fast that it fuses before it can fly apart.
 SUM: NIF achieved ignition in December 2022 with 3.15 MJ from 2.05 MJ of laser energy.
 SUM: The lasers are inefficient, so overall gain is far below 1 and Rayleigh–Taylor instabilities are a major obstacle.
+EV: established | Inertial confinement fusion compresses a tiny fuel capsule so fast that it fuses before it can fly apart.
+SRC: OpenStax, University Physics Volume 3, section 10.6 "Nuclear Fusion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion
+SRC: OpenStax, College Physics 2e, section 32.5 "Fusion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-5-fusion
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
 Q: How does indirect-drive ICF work? | Lasers heat a hohlraum, whose X-rays uniformly compress the fuel capsule.
 Q: What did NIF achieve in December 2022? | Fusion ignition: more fusion energy out than laser energy delivered to the target.
 M1#physics-u29-15-q1: The main instability limiting ICF implosions is: | Rayleigh–Taylor | Kink | Tearing | Two-stream | Interface between dense and light.
@@ -540,6 +586,10 @@ T: Aneutronic | Reactions such as p–¹¹B that need higher temperatures.
 SUM: Fusion energy uses abundant fuels and produces no carbon emissions or long-lived high-level waste.
 SUM: It's scientifically demonstrated but not yet commercially viable, with challenges in materials, tritium breeding and heat exhaust.
 SUM: Fusion reactors can't run away like fission reactors, but they're not entirely free of radioactive waste.
+EV: established | Fusion energy uses abundant fuels and produces no carbon emissions or long-lived high-level waste.
+SRC: OpenStax, College Physics 2e, section 32.5 "Fusion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-5-fusion
+SRC: OpenStax, University Physics Volume 3, section 10.6 "Nuclear Fusion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: Why is fusion inherently safe from runaway reactions? | The plasma conditions are so hard to maintain that any disturbance stops fusion.
 Q: How is tritium supplied in a D–T reactor? | By breeding it from lithium in a blanket using fusion neutrons.
 M1#physics-u29-16-q1: Deuterium is obtained from: | Seawater | Lithium | Uranium | Air | Abundant.
@@ -576,6 +626,9 @@ T: Bremsstrahlung | Thermal radiation from plasmas, such as X-rays from clusters
 SUM: Almost all visible matter in the universe is plasma.
 SUM: The Sun's convection zone drives the solar dynamo and the 11-year sunspot cycle.
 SUM: Bremsstrahlung, synchrotron, line and cyclotron radiation reveal temperatures, densities and magnetic fields.
+EV: established | Almost all visible matter in the universe is plasma.
+SRC: OpenStax, Astronomy 2e, section 15.3 "Solar Activity above the Photosphere" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/15-3-solar-activity-above-the-photosphere
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is the coronal heating problem? | Explaining why the corona is millions of degrees hotter than the photosphere.
 Q: What powers solar flares? | Magnetic reconnection releasing stored magnetic energy.
 M1#physics-u29-17-q1: The intracluster medium is seen mainly in: | X-rays | Radio only | Visible light | Gamma rays | Hot thermal bremsstrahlung.
@@ -612,6 +665,9 @@ T: Space weather | Effects of solar activity that can damage satellites, disrupt
 SUM: Space plasma physics studies the solar wind, planetary magnetospheres and ionospheres.
 SUM: Reconnection at the magnetopause and in the tail drives substorms and auroras.
 SUM: Geomagnetic storms from coronal mass ejections cause GPS errors, radio blackouts and induced currents in power grids.
+EV: established | Space plasma physics studies the solar wind, planetary magnetospheres and ionospheres.
+SRC: OpenStax, Astronomy 2e, section 15.4 "Space Weather" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/15-4-space-weather
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What causes geomagnetic storms? | Coronal mass ejections and fast solar wind interacting with Earth's magnetosphere.
 Q: What was the Carrington event? | An extreme geomagnetic storm in 1859, causing auroras at low latitudes and telegraph disruption.
 M1#physics-u29-18-q1: The magnetopause on Earth's dayside is at about: | 10 Earth radii | 1 Earth radius | 100 Earth radii | The Moon's orbit | Pressure balance.
@@ -646,6 +702,9 @@ T: Interferometry | Measuring density from phase shifts of microwaves or lasers.
 SUM: Plasma diagnostics combine probes, lasers, spectroscopy and electromagnetic waves.
 SUM: Fusion diagnostics must be remote, radiation-hard and fast.
 SUM: Probes perturb plasmas, so non-invasive optical and microwave methods are essential in hot cores.
+EV: established | Plasma diagnostics combine probes, lasers, spectroscopy and electromagnetic waves.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What does Thomson scattering measure? | Electron temperature (from spectral width) and density (from intensity).
 Q: How does a Langmuir probe work? | Its current–voltage characteristic reveals electron temperature and density.
 M1#physics-u29-19-q1: Interferometry measures plasma density using: | Phase shifts of waves passing through | Magnetic coils | Neutrons | Thermometers | Refractive index.
@@ -682,6 +741,9 @@ T: Non-thermal | Cold plasmas with hot electrons but ions and gas near room temp
 SUM: Low-temperature plasmas etch and deposit layers on every computer chip, light streets and cut and weld metals.
 SUM: Ions accelerated across the sheath bombard the surface vertically, so plasmas etch straight down.
 SUM: Cold plasmas aren't cold in their electrons; it's the heavy particles that stay near room temperature.
+EV: established | Low-temperature plasmas etch and deposit layers on every computer chip, light streets and cut and weld metals.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is reactive ion etching? | Plasma etching combining chemical radicals and directional ion bombardment.
 Q: How do Hall thrusters work? | Electrons trapped in a magnetic field ionise propellant; an electric field accelerates the ions out.
 M1#physics-u29-20-q1: Non-thermal plasmas have: | Hot electrons and cool ions | Hot ions and cold electrons | Equal temperatures | No electrons | Non-equilibrium.

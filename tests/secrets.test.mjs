@@ -70,7 +70,10 @@ test("server functions act as the signed-in learner, never with the service role
       const tables = [...src.matchAll(/\.from\("(\w+)"\)/g)].map((m) => m[1]);
       // plus the learner's own dots brief. A partner's ripple is never pushed (no social-obligation notifications), so
       // it reads no one else's profile
-      for (const t of tables) assert.ok(["push_subscriptions", "cards", "plan_blocks", "activity", "dot_briefs"].includes(t), `${f} reads ${t}, which notifications don't need`);
+      for (const t of tables) assert.ok(["push_subscriptions", "cards", "plan_blocks", "activity", "dot_briefs", "profiles"].includes(t), `${f} reads ${t}, which notifications don't need`);
+      // from profiles, only the Life Admin tasks (the Life Admin reminder): never the rest of the learner record
+      for (const m of src.matchAll(/\.from\("profiles"\)\.select\("([^"]*)"\)/g)) assert.equal(m[1], "admin:learner->admin", `${f} may read only learner->admin from profiles`);
+      assert.equal([...src.matchAll(/\.from\("profiles"\)/g)].length, [...src.matchAll(/\.from\("profiles"\)\.select\("admin:learner->admin"\)/g)].length, `${f} reads profiles only for learner->admin`);
       assert.doesNotMatch(src, /community_profiles|dot_pings/, `${f} never pushes a partner's ripple`);
       // the one function it may call: plus_allowed_for(), a read-only check that the learner's plan includes reminders
       assert.doesNotMatch(src.replace(/\.rpc\("plus_allowed_for", \{ uid: userId \}\)/g, ""), /\.insert\(|\.upsert\(|\.rpc\(/, `${f} must not add rows or call functions`);

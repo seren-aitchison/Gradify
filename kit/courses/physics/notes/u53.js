@@ -34,6 +34,9 @@ T: Arrhenius equation | k = Ae^{−E_{a}/RT}, describing the temperature depende
 SUM: Quantum mechanics explains bonding, thermodynamics governs reactions, and spectroscopy probes structure.
 SUM: Quantum numbers, orbitals and the Pauli exclusion principle explain the periodic table.
 SUM: Chemical intuition such as the octet rule is a useful model, not fundamental physics.
+EV: established | Quantum mechanics explains bonding, thermodynamics governs reactions, and spectroscopy probes structure
+SRC: OpenStax, University Physics Volume 3, section 9.1 "Types of Molecular Bonds" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-1-types-of-molecular-bonds
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: What explains the structure of the periodic table? | Quantum numbers, orbital energies and the Pauli exclusion principle.
 Q: What does the Arrhenius equation describe? | Temperature dependence of reaction rates via an activation energy.
 M1#physics-u53-01-q1: Density functional theory won a Nobel Prize in: | Chemistry (1998) | Physics | Medicine | Peace | Walter Kohn.
@@ -73,6 +76,9 @@ T: Chemical potential | μ_{i} = (∂G/∂n_{i}) at constant T and p.
 SUM: Physical chemistry quantifies reactions through thermodynamics, kinetics, quantum mechanics and statistical mechanics.
 SUM: Thermodynamics tells you if a reaction can occur, not how fast; kinetics determines the rate.
 SUM: Statistical mechanics connects molecular energy levels to thermodynamics via partition functions.
+EV: established | Physical chemistry quantifies reactions through thermodynamics, kinetics, quantum mechanics and statistical mechanics
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: What does the Nernst equation give? | The electrode potential under non-standard concentrations.
 Q: What does transition state theory describe? | Reaction rates via a high-energy activated complex at the barrier top.
 M1#physics-u53-02-q1: For first-order kinetics, the half-life is: | ln 2/k | k/2 | 1/k^{2} | Depends on concentration | Constant.
@@ -111,6 +117,10 @@ T: Conical intersections | Points where electronic and nuclear motions couple st
 SUM: Chemical physics resolves reactions in time, space and quantum state, using lasers, beams and quantum theory.
 SUM: The Born–Oppenheimer approximation works because nuclei are much heavier than electrons.
 SUM: The Born–Oppenheimer approximation fails near conical intersections.
+EV: established | Chemical physics resolves reactions in time, space and quantum state, using lasers, beams and quantum theory
+SRC: OpenStax, University Physics Volume 3, section 9.2 "Molecular Spectra" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-2-molecular-spectra
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: What is a potential energy surface? | Energy of a molecular system as a function of nuclear coordinates.
 Q: What did Zewail's femtochemistry achieve? | Real-time observation of chemical bonds breaking and forming using femtosecond lasers.
 M1#physics-u53-03-q1: Crossed molecular beam experiments study: | Reaction dynamics | Crystal growth | Plasma | Gravity | Herschbach and Lee.
@@ -151,6 +161,10 @@ T: Optical tweezers | Single-molecule tools that measure piconewton forces, such
 SUM: Physics explains biological processes through fluctuations, diffusion, mechanics and energetics.
 SUM: Biology inspires new physics of active, living matter.
 SUM: At low Reynolds number, motion stops instantly when propulsion stops.
+EV: established | Physics explains biological processes through fluctuations, diffusion, mechanics and energetics
+SRC: OpenStax, College Physics 2e, section 12.7 "Molecular Transport Phenomena: Diffusion, Osmosis, and Related Processes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What is k_{B}T at body temperature in pN nm? | About 4.3 pN nm.
 Q: What is active matter? | Systems whose components consume energy to move or exert forces, like bacteria or cytoskeletal filaments.
 M1#physics-u53-04-q1: Bacteria swim at Reynolds numbers around: | 10^{-5} | 10^{5} | 1 | 10^{10} | Viscous regime.
@@ -190,6 +204,9 @@ T: Froude number | Fr = v^{2}/(gL); the walk-run transition occurs at Fr ≈ 0.5
 SUM: Biomechanics treats bodies as mechanical systems of levers, springs and pendulums.
 SUM: Walking is modelled as an inverted pendulum and running as a spring-mass system.
 SUM: Muscle forces are often far larger than the loads they lift, because of short lever arms.
+EV: established | Biomechanics treats bodies as mechanical systems of levers, springs and pendulums
+SRC: OpenStax, College Physics 2e, section 9.6 "Forces and Torques in Muscles and Joints" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is Wolff's law? | Bone remodels to adapt its structure to the loads placed on it.
 Q: What does the Froude number predict in locomotion? | The speed at which animals switch from walking to running (Fr ≈ 0.5).
 M1#physics-u53-05-q1: Most human limb levers are: | Third-class | First-class | Second-class | Not levers | Muscle between pivot and load.
@@ -226,6 +243,9 @@ T: Dosimetry | Measurement of radiation dose, used with radiation protection to 
 SUM: Physics provides medicine's imaging, therapy and devices.
 SUM: Medical physicists ensure safety and accuracy.
 SUM: Different imaging modalities see different properties; no single modality is best for everything.
+EV: established | Physics provides medicine's imaging, therapy and devices
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What is the advantage of proton therapy? | The Bragg peak deposits dose at a precise depth with little exit dose.
 Q: What does a pulse oximeter measure? | Blood oxygen saturation via red and infrared light absorption.
 M1#physics-u53-06-q1: Ultrasound imaging relies on: | Acoustic impedance differences | Ionising radiation | Magnetic resonance | Radioactive tracers | Echoes.
@@ -265,6 +285,10 @@ T: BOLD signal | The fMRI signal from blood oxygenation, an indirect and slow pr
 SUM: Neuroscience uses physics to model neural electricity, measure brain activity and theorise network computation.
 SUM: Neurons maintain resting potentials of about −70 mV via ion pumps and channels.
 SUM: fMRI measures blood oxygenation changes, an indirect and slow proxy for neural activity.
+EV: established | Neuroscience uses physics to model neural electricity, measure brain activity and theorise network computation
+SRC: OpenStax, College Physics 2e, section 20.7 "Nerve Conduction–Electrocardiograms" | secondary | 2022
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What does the Hodgkin–Huxley model describe? | Generation of action potentials through voltage-gated sodium and potassium channels.
 Q: Why does myelin speed nerve conduction? | It insulates axons so signals jump between nodes (saltatory conduction).
 M1#physics-u53-07-q1: EEG has excellent: | Time resolution | Spatial resolution | Chemical specificity | Depth resolution | Milliseconds.
@@ -303,6 +327,9 @@ T: High-throughput screening | Using computation to evaluate many candidate mate
 SUM: Physics explains materials' properties at the atomic and electronic level.
 SUM: Materials science turns that understanding into designed, processed, useful materials.
 SUM: Ideal-crystal physics often fails to predict real properties dominated by defects and microstructure.
+EV: established | Physics explains materials' properties at the atomic and electronic level
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What won the 2010 Nobel Prize in Physics? | Experiments on graphene (Geim and Novoselov).
 Q: What is computational materials science? | Using simulations like DFT and MD to predict material properties.
 M1#physics-u53-08-q1: Blue LEDs earned a Nobel Prize in: | 2014 | 2010 | 2000 | 1956 | Akasaki, Amano, Nakamura.
@@ -341,6 +368,10 @@ T: Giant magnetoresistance | The physics discovery (Nobel 2007) that enabled hig
 SUM: Physics builds computers, and computers advance physics.
 SUM: Information theory, quantum computing and machine learning unite physics and computer science.
 SUM: Information is physical: processing and erasing it has energy costs and physical limits.
+EV: established | Physics builds computers; computers advance physics
+SRC: OpenStax, University Physics Volume 3, section 9.7 "Semiconductor Devices" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is Landauer's principle? | Erasing one bit of information dissipates at least k_{B}T ln 2 of heat.
 Q: What physics discovery enabled high-capacity hard drives? | Giant magnetoresistance.
 M1#physics-u53-09-q1: Shannon entropy is measured in: | Bits | Joules | Kelvin | Metres | Information.
@@ -379,6 +410,9 @@ T: Distribution | A generalised function, such as the Dirac delta, formalised fr
 SUM: Mathematics and physics co-evolve.
 SUM: Physics inspires new mathematics, and mathematics provides the structures physics needs.
 SUM: Physical arguments can be powerful but non-rigorous; mathematical proofs sometimes reveal subtleties physicists missed.
+EV: established | Physics inspires new mathematics, and mathematics provides the structures physics needs
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: Who wrote about the "unreasonable effectiveness of mathematics"? | Eugene Wigner, in 1960.
 Q: What physics inspired new knot invariants? | Topological quantum field theory (Witten's work on Chern–Simons theory).
 M1#physics-u53-10-q1: Fourier analysis originated in the study of: | Heat conduction | Planetary motion | Electricity | Optics | Fourier, 1807.
@@ -417,6 +451,9 @@ T: Engineering physics | A field applying advanced physics to design technologie
 SUM: Engineering applies physics to build reliable technology under constraints.
 SUM: Engineering needs often inspire new physics, as steam engines prompted thermodynamics.
 SUM: An idealised physics solution is rarely enough for engineering; real materials, tolerances, costs and safety margins matter.
+EV: established | Engineering applies physics to build reliable technology under constraints
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: What is a safety factor? | The ratio of failure load to design load, providing a margin against uncertainty.
 Q: What is engineering physics? | A field applying advanced physics to design technologies like lasers, sensors and accelerators.
 M1#physics-u53-11-q1: Thermodynamics developed partly from: | Steam engine engineering | Astronomy | Biology | Music | Carnot.
@@ -455,6 +492,10 @@ T: Remote sensing | Satellite measurement of temperatures, ice, aerosols and gre
 SUM: Physics explains energy and mass flows in the environment, from radiation balance to pollution transport.
 SUM: Physics underpins climate science, and physics-based models guide policy decisions.
 SUM: Climate is long-term statistics, so a cold day doesn't contradict global warming.
+EV: established | Physics explains energy and mass flows in the environment, from radiation balance to pollution transport
+SRC: OpenStax, Astronomy 2e, section 8.3 "Earth’s Atmosphere" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What is radiative forcing? | A change in Earth's energy balance (W m^{-2}) caused by factors such as greenhouse gases.
 Q: Who won the 2021 physics Nobel for climate modelling? | Syukuro Manabe and Klaus Hasselmann (with Giorgio Parisi).
 M1#physics-u53-12-q1: Doubling CO_{2} gives forcing of about: | 3.7 W m^{-2} | 37 W m^{-2} | 0.37 W m^{-2} | 340 W m^{-2} | Logarithmic.
@@ -496,6 +537,10 @@ T: Geodynamo | The process in Earth's interior that generates the magnetic field
 SUM: Geophysics uses seismic waves, gravity, magnetism and geodesy to probe Earth's interior and processes.
 SUM: Seismic surveys find oil, gas and aquifers, and seismic networks distinguish explosions from quakes.
 SUM: Geophysical inversions are non-unique, so multiple methods are combined.
+EV: established | Geophysics uses seismic waves, gravity, magnetism and geodesy to probe Earth's interior
+SRC: OpenStax, Astronomy 2e, section 8.1 "The Global Perspective" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
 Q: How do seismic waves reveal Earth's liquid outer core? | S-waves cannot pass through liquid, creating a shadow zone.
 Q: What does InSAR measure? | Ground deformation to millimetre precision using radar interferometry.
 M1#physics-u53-13-q1: Plate motions are measured mainly by: | GPS geodesy | Telescopes | Thermometers | Barometers | cm per year.
@@ -534,6 +579,9 @@ T: Pareto | A power-law distribution describing wealth at the top.
 SUM: Statistical physics tools reveal fat tails, power laws and network effects in economics.
 SUM: Econophysics complements traditional economic theory.
 SUM: Physical analogies must respect human behaviour; markets have feedback from expectations unlike molecules.
+EV: established | Statistical physics tools reveal fat tails, power laws and network effects in economics
+SRC: OpenStax, College Physics 2e, section 12.7 "Molecular Transport Phenomena: Diffusion, Osmosis, and Related Processes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: Who first modelled stock prices as a random walk? | Louis Bachelier, in 1900.
 Q: Why are Gaussian models risky in finance? | They underestimate the frequency of extreme events, since real returns have fat tails.
 M1#physics-u53-14-q1: The Black–Scholes equation is a form of: | Diffusion equation | Wave equation | Schrödinger equation | Maxwell's equations | Heat equation.
@@ -576,6 +624,9 @@ T: Spin glasses | Disordered systems with frustration, studied by Parisi, which 
 SUM: Complex systems show emergence, nonlinearity and scaling.
 SUM: Physics provides models to understand collective behaviour.
 SUM: Complex doesn't mean complicated; simple rules can create complex behaviour.
+EV: established | Complex systems show emergence, nonlinearity and scaling
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What is emergence? | Collective behaviour arising from interactions that individual parts don't show.
 Q: What did Giorgio Parisi study? | Spin glasses and disordered complex systems.
 M1#physics-u53-15-q1: Phantom traffic jams are an example of: | Emergent behaviour | Engineering failure | Random noise | Gravity | Collective dynamics.
@@ -613,6 +664,9 @@ T: Clustering coefficient | A measure of how often a node's neighbours are conne
 SUM: Networks are described by degree distributions, path lengths and clustering.
 SUM: Network structure shapes spreading, robustness and function.
 SUM: In scale-free networks the variance from hubs dominates dynamics like epidemics.
+EV: established | Networks are described by degree distributions, path lengths and clustering
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What is a small-world network? | One with high clustering and short average path lengths.
 Q: What mechanism produces scale-free networks? | Preferential attachment: new nodes link preferentially to well-connected nodes.
 M1#physics-u53-16-q1: A giant component in random networks appears at average degree: | 1 | 0 | 10 | 100 | Percolation threshold.
@@ -650,6 +704,9 @@ T: Bounded confidence models | Models where agents only interact with similar op
 SUM: Simple social interaction rules can create strong collective patterns.
 SUM: Physics-inspired models reveal mechanisms but must respect human complexity.
 SUM: Model outcomes aren't destiny; policies, institutions and diverse behaviours change outcomes.
+EV: established | Simple social interaction rules can create strong collective patterns
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What does Schelling's model show? | Mild individual preferences can produce strong collective segregation.
 Q: What is the social force model? | A model treating pedestrians as particles with forces representing goals and avoidance.
 M1#physics-u53-17-q1: Bounded confidence models often produce: | Opinion clusters | Instant consensus always | No interaction | Random noise | Interact only with similar views.
@@ -688,6 +745,10 @@ T: Climate sensitivity | Equilibrium warming per CO_{2} doubling, ~2.5–4 K wit
 SUM: Climate change follows from energy physics.
 SUM: Energy systems with renewables, storage and electrification offer solutions.
 SUM: Thermodynamic limits make carbon removal energy-intensive, so preventing emissions is usually far cheaper.
+EV: established | Climate change follows from energy physics
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
+SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
 Q: What is the TCRE? | Warming per unit cumulative CO_{2} emissions, roughly 0.45 K per 1000 Gt CO_{2}.
 Q: Why is the ice–albedo feedback positive? | Melting ice reveals darker surfaces that absorb more sunlight, causing further warming.
 M1#physics-u53-18-q1: IPCC AR6's best estimate of climate sensitivity is: | 3 K | 0.3 K | 10 K | 1 K | Per CO_{2} doubling.
@@ -725,6 +786,10 @@ T: Stiction | Sticking caused by van der Waals and electrostatic forces dominati
 SUM: At the nanoscale, quantum effects and surfaces dominate.
 SUM: Nanotechnology exploits them for electronics, medicine and materials.
 SUM: Scaling down isn't just shrinking; new physics changes behaviour.
+EV: established | At the nanoscale, quantum effects and surfaces dominate
+SRC: OpenStax, University Physics Volume 3, section 7.4 "The Quantum Particle in a Box" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box
+SRC: OpenStax, University Physics Volume 3, section 7.6 "The Quantum Tunneling of Particles through Potential Barriers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is DNA origami? | Folding long DNA strands with short staples to build designed nanoscale shapes.
 Q: Why do nanoparticles make good catalysts? | Their high surface-to-volume ratio exposes many active surface atoms.
 M1#physics-u53-19-q1: Lipid nanoparticles are used in: | mRNA vaccines | Lasers | Batteries only | Telescopes | Drug delivery.
@@ -762,6 +827,9 @@ T: Decoherence | The loss of quantum information from qubits, the main engineeri
 SUM: Quantum technologies harness quantum effects for computing, communication, sensing and simulation.
 SUM: Quantum sensing is most mature, and quantum computing most ambitious.
 SUM: Quantum computers won't speed up everything; advantages exist only for specific problems.
+EV: established | Quantum technologies harness quantum effects for computing, communication, sensing and simulation
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What is the Heisenberg limit? | The ultimate quantum precision limit scaling as 1/N, beating the standard 1/√N.
 Q: Which quantum technology is already widely used? | Atomic clocks (e.g. in GPS) and quantum sensors.
 M1#physics-u53-20-q1: The Micius satellite demonstrated: | Space-based quantum communication | Quantum computing | Dark matter | Fusion | Entanglement distribution.
@@ -802,6 +870,9 @@ T: Physics-informed neural networks | Networks that embed differential equations
 SUM: Scientific machine learning blends data and physics for faster simulation, discovery and analysis.
 SUM: Physical constraints such as conservation laws and symmetries improve reliability.
 SUM: ML models can fail silently outside their training range, so physical checks and uncertainty estimates are essential.
+EV: established | Scientific ML blends data and physics for faster simulation, discovery and analysis
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is a surrogate model? | A fast approximation (often a neural network) trained to emulate an expensive simulation.
 Q: What does symbolic regression do? | Searches for mathematical expressions that fit data, potentially discovering governing equations.
 M1#physics-u53-21-q1: AlphaFold predicts: | Protein structures | Weather | Particle masses | Galaxy shapes | Nobel Chemistry 2024.
@@ -840,6 +911,9 @@ T: Integration points | Planned places where data, models and insights from diff
 SUM: Good cross-disciplinary design aligns goals, methods, communication and credit.
 SUM: Integrating complementary expertise helps solve complex problems no single field can solve alone.
 SUM: Simply placing experts in the same room isn't integration; deliberate design and trust-building are needed.
+EV: established | Good cross-disciplinary design aligns goals, methods, communication and credit
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What is transdisciplinary research? | Research integrating academic disciplines with non-academic stakeholders.
 Q: Name a successful cross-disciplinary project. | LIGO, the Human Genome Project or IPCC assessments.
 M1#physics-u53-22-q1: Interdisciplinary research means: | Integrating methods and concepts across fields | Working in parallel only | Single-field work | Avoiding collaboration | Integration.

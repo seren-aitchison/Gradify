@@ -34,6 +34,10 @@ T: Coronal mass ejections | Billions of tonnes of plasma ejected from the Sun at
 SUM: The Sun fuses hydrogen in its core and transports energy outward by radiation and convection.
 SUM: Its magnetic dynamo drives sunspots, flares and CMEs on an 11-year cycle.
 SUM: The corona is far hotter than the photosphere, an unsolved coronal heating problem.
+EV: established | The Sun is a G2V main-sequence star powered by hydrogen fusion in its core
+SRC: OpenStax, Astronomy 2e, section 15.1 "The Structure and Composition of the Sun" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun
+SRC: OpenStax, Astronomy 2e, section 16.3 "The Solar Interior: Theory" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is helioseismology? | Studying the Sun's interior by analysing surface oscillation modes.
 Q: How long is the sunspot cycle? | About 11 years (22 years for the full magnetic cycle).
 M1#physics-u48-01-q1: The solar corona's temperature is about: | 1–3 million K | 5800 K | 15 million K | 300 K | Coronal heating problem.
@@ -72,6 +76,9 @@ T: Heliospheric current sheet | The surface separating opposite magnetic polarit
 SUM: The solar wind is the supersonic expansion of the corona.
 SUM: It drags the Sun's magnetic field into a spiral, at about 45° at Earth.
 SUM: The solar wind carries magnetic field, which controls how it interacts with planets.
+EV: established | The solar wind is a continuous outflow of plasma from the Sun's corona, carrying the Sun's magnetic field throughout the solar system
+SRC: OpenStax, Astronomy 2e, section 15.3 "Solar Activity above the Photosphere" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/15-3-solar-activity-above-the-photosphere
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: Where does the fast solar wind come from? | Coronal holes, regions of open magnetic field.
 Q: Why does the solar wind field form a spiral? | Field lines frozen into radially flowing plasma are wound up by solar rotation.
 M1#physics-u48-02-q1: Solar wind density at Earth is about: | 5 protons cm^{-3} | 10^{19} cm^{-3} | 0.001 cm^{-3} | 10^{6} cm^{-3} | Very tenuous.
@@ -108,6 +115,9 @@ T: Heliosheath | The region of compressed, heated solar wind beyond the terminat
 SUM: The heliosphere is the solar wind's bubble in interstellar space.
 SUM: It is bounded by the termination shock and the heliopause.
 SUM: It shields the inner solar system from many galactic cosmic rays.
+EV: established | The heliosphere is the vast bubble carved into interstellar space by the solar wind
+SRC: OpenStax, Astronomy 2e, section 20.6 "Interstellar Matter around the Sun" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/20-6-interstellar-matter-around-the-sun
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: Where did Voyager 1 cross the heliopause? | About 121 AU, in 2012.
 Q: What is the termination shock? | Where the solar wind slows abruptly from supersonic to subsonic speed.
 M1#physics-u48-03-q1: IBEX images: | Energetic neutral atoms | Radio emission | Visible light | Gravitational waves | Neutral atoms from charge exchange.
@@ -144,6 +154,9 @@ T: Dst index | A measure of geomagnetic storm strength from the ring current.
 SUM: Magnetospheres balance planetary field pressure against the solar wind.
 SUM: Reconnection drives magnetospheric dynamics, substorms and storms.
 SUM: Reconnection lets energy and plasma in, especially with southward IMF.
+EV: established | A magnetosphere is the region where a planet's magnetic field dominates over the solar wind
+SRC: OpenStax, Astronomy 2e, section 8.1 "The Global Perspective" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is the Dungey cycle? | Magnetospheric convection driven by dayside and nightside magnetic reconnection.
 Q: What feeds Jupiter's magnetosphere with plasma? | Volcanic gases from Io.
 M1#physics-u48-04-q1: Earth's dayside magnetopause is at about: | 10 R_{E} | 1 R_{E} | 100 R_{E} | 1000 R_{E} | Pressure balance.
@@ -182,6 +195,9 @@ T: Maximum usable frequency | The highest frequency for HF skywave, f_{MUF} = f_
 SUM: The ionosphere is ionised by solar extreme ultraviolet and X-rays.
 SUM: Its electron density sets which radio waves reflect and how much GPS signals are delayed.
 SUM: The absorbing D layer disappears at night, so AM radio reaches further.
+EV: established | The ionosphere is the layer of the upper atmosphere ionised by solar extreme ultraviolet and X-rays
+SRC: OpenStax, Astronomy 2e, section 8.3 "Earth’s Atmosphere" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: Why does AM radio reach further at night? | The absorbing D layer disappears after sunset.
 Q: How do dual-frequency GPS receivers correct ionospheric delay? | The delay scales as 1/f^{2}, so comparing two frequencies removes it.
 M1#physics-u48-05-q1: The F region has: | The highest electron density | No ions | Only neutral gas | The lowest altitude | ~10^{12} m^{-3}.
@@ -222,6 +238,9 @@ T: Solar energetic particles | Particles arriving within minutes to hours that p
 SUM: Space weather from flares, particles and CMEs threatens grids, satellites, navigation and people.
 SUM: Monitoring at L1 gives only short warnings of CME arrival.
 SUM: A CME's impact depends strongly on its magnetic orientation.
+EV: established | Space weather is the changing conditions in space, driven by the Sun, that affect technology and people
+SRC: OpenStax, Astronomy 2e, section 15.4 "Space Weather" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/15-4-space-weather
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What was the Carrington event? | An extreme 1859 geomagnetic storm that disrupted telegraphs worldwide.
 Q: What are geomagnetically induced currents? | Currents driven in power lines and pipelines by rapidly changing geomagnetic fields.
 M1#physics-u48-06-q1: Solar flare classes in increasing strength are: | A, B, C, M, X | X, M, C, B, A | 1 to 10 | G1 to G5 | Logarithmic X-ray flux.
@@ -259,6 +278,9 @@ T: Air showers | Cascades of particles created when cosmic rays hit the atmosphe
 SUM: Cosmic rays follow a steep power-law spectrum.
 SUM: Galactic cosmic rays come from supernova shocks and the highest-energy ones from beyond the galaxy.
 SUM: Galactic magnetic fields scramble arrival directions of charged cosmic rays.
+EV: established | Cosmic rays are high-energy charged particles, mostly protons and nuclei, arriving from the Sun, the galaxy and beyond
+SRC: OpenStax, Astronomy 2e, section 20.4 "Cosmic Rays" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/20-4-cosmic-rays
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What is the knee of the cosmic-ray spectrum? | A steepening around 3 × 10^{15} eV, possibly marking the limit of galactic accelerators.
 Q: What is the GZK cutoff? | A suppression of cosmic rays above ~5 × 10^{19} eV due to interactions with CMB photons.
 M1#physics-u48-07-q1: Most cosmic rays are: | Protons | Electrons | Photons | Neutrinos | ~89%.
@@ -298,6 +320,10 @@ T: Adiabatic invariants | Three conserved quantities of trapped particle motion,
 SUM: Radiation belts trap particles via magnetic mirroring.
 SUM: Waves accelerate and scatter particles, causing rapid variations.
 SUM: Storms can increase outer belt relativistic electron fluxes by orders of magnitude.
+EV: established | Earth's radiation belts are doughnut-shaped regions where the magnetic field traps energetic electrons and protons
+SRC: OpenStax, University Physics Volume 2, section 11.3 "Motion of a Charged Particle in a Magnetic Field" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field
+SRC: OpenStax, Astronomy 2e, section 8.1 "The Global Perspective" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective
+SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: Who discovered the radiation belts? | James Van Allen, using Explorer 1 and 3 data in 1958.
 Q: What is the South Atlantic Anomaly? | A region where the inner radiation belt comes closest to Earth's surface.
 M1#physics-u48-08-q1: The inner belt is dominated by: | Energetic protons | Relativistic electrons | Neutrons | Photons | From albedo neutron decay.
@@ -336,6 +362,10 @@ T: Equilibrium temperature | The temperature set by absorbed sunlight alone, ign
 SUM: Atmospheres follow hydrostatic balance with pressure falling exponentially with height.
 SUM: Radiation, composition and greenhouse gases set surface temperature.
 SUM: Equilibrium temperature ignores greenhouse warming, which raises Venus's surface by about 500 K.
+EV: established | Planetary atmospheres range from Venus's crushing CO_{2} hothouse to Mars's thin cold air and Jupiter's deep hydrogen weather layers
+SRC: OpenStax, Astronomy 2e, section 10.3 "The Massive Atmosphere of Venus" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/10-3-the-massive-atmosphere-of-venus
+SRC: OpenStax, Astronomy 2e, section 11.3 "Atmospheres of the Giant Planets" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/11-3-atmospheres-of-the-giant-planets
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What is scale height? | The height over which atmospheric pressure falls by a factor of e.
 Q: Why is Venus hotter than Mercury despite being further from the Sun? | Its thick CO_{2} atmosphere traps heat via a runaway greenhouse effect.
 M1#physics-u48-09-q1: Earth's greenhouse warming is about: | 33 K | 3 K | 300 K | 0 K | 288 − 255.
@@ -374,6 +404,9 @@ T: Love numbers | Tidal parameters used with gravity fields to probe interiors.
 SUM: Density, moment of inertia, seismology and gravity reveal layered interiors.
 SUM: Planets have dense metallic cores beneath rocky or icy mantles.
 SUM: Surface rock density is much lower than a planet's mean density.
+EV: established | Planetary interiors are layered by density: metal cores, rocky or icy mantles and crusts
+SRC: OpenStax, Astronomy 2e, section 7.2 "Composition and Structure of Planets" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/7-2-composition-and-structure-of-planets
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: How do we know Earth's outer core is liquid? | S-waves don't pass through it, creating an S-wave shadow zone.
 Q: What did InSight measure on Mars? | Marsquakes revealing crust, mantle and a liquid core about 1830 km in radius.
 M1#physics-u48-10-q1: A uniform sphere has I/MR^{2} = : | 0.4 | 0.33 | 1 | 0.5 | 2/5.
@@ -411,6 +444,9 @@ T: Reversals | Irregular flips of Earth's field, on average every few hundred th
 SUM: Dynamos need conducting, convecting, rotating fluid.
 SUM: Magnetic field histories record planetary evolution.
 SUM: An iron core doesn't guarantee a field; the core must be convecting.
+EV: established | Planetary magnetic fields are generated by dynamos: convecting, electrically conducting fluids in rotating planets
+SRC: OpenStax, Astronomy 2e, section 8.1 "The Global Perspective" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: Why does Mars lack a global magnetic field today? | Its core dynamo stopped, probably because the core cooled and convection ceased.
 Q: How did seafloor magnetic stripes support plate tectonics? | Symmetric stripes of reversed magnetisation either side of ridges showed spreading seafloor.
 M1#physics-u48-11-q1: Dipole field strength falls with distance as: | 1/r^{3} | 1/r^{2} | 1/r | constant | Dipole scaling.
@@ -448,6 +484,9 @@ T: Cassini Division | A gap in Saturn's rings at the 2:1 resonance with Mimas.
 SUM: Rings live inside the Roche limit.
 SUM: Moons sculpt rings through resonances and shepherding.
 SUM: Rings are swarms of independent particles orbiting at Keplerian speeds.
+EV: established | Planetary rings are flat discs of countless orbiting particles, from dust to house-sized boulders
+SRC: OpenStax, Astronomy 2e, section 12.5 "Planetary Rings (and Enceladus)" | secondary | 2022
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What is the Roche limit? | The distance inside which tidal forces disrupt a body held together only by its gravity.
 Q: What creates the Cassini Division? | A 2:1 orbital resonance with the moon Mimas.
 M1#physics-u48-12-q1: Saturn's main rings are about how thick? | 10 m to 1 km | 1000 km | 1 mm | 100 000 km | Extremely thin.
@@ -488,6 +527,10 @@ T: Tidal heating | Internal heat generated by flexing of a body in an eccentric 
 SUM: Tides lock rotations and evolve orbits.
 SUM: With forced eccentricity, tides heat moons internally, sustaining volcanoes and oceans.
 SUM: The Moon dominates Earth's tides because tidal force depends on 1/d^{3}.
+EV: established | Moons are shaped by tidal forces from their planets, which lock their rotation, alter their orbits and, through flexing, generate internal heat
+SRC: OpenStax, Astronomy 2e, section 12.2 "The Galilean Moons of Jupiter" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/12-2-the-galilean-moons-of-jupiter
+SRC: OpenStax, University Physics Volume 1, section 13.6 "Tidal Forces" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What maintains Io's eccentricity? | The Laplace resonance with Europa and Ganymede.
 Q: Why does the Moon recede from Earth? | Tidal friction transfers Earth's rotational angular momentum to the Moon's orbit.
 M1#physics-u48-13-q1: Tidal force scales with distance as: | 1/d^{3} | 1/d^{2} | 1/d | d | Gradient of gravity.
@@ -527,6 +570,10 @@ T: Yarkovsky effect | Thermal emission that slowly changes asteroid orbits.
 SUM: Asteroids and comets are primitive leftovers of the solar system.
 SUM: Resonances sculpt the asteroid belt, and solar heating gives comets their tails.
 SUM: DART showed that a kinetic impact can change an asteroid's orbit.
+EV: established | Comets and asteroids are leftover building blocks of the solar system
+SRC: OpenStax, Astronomy 2e, section 13.1 "Asteroids" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/13-1-asteroids
+SRC: OpenStax, Astronomy 2e, section 13.3 "The “Long-Haired” Comets" | secondary | 2022
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What are Kirkwood gaps? | Gaps in the asteroid belt at orbital resonances with Jupiter.
 Q: What did DART demonstrate? | That a kinetic impact can change an asteroid's orbit.
 M1#physics-u48-14-q1: A comet's dust tail is pushed by: | Radiation pressure | Solar wind only | Gravity of Jupiter | Magnetic fields | Curved tail.
@@ -567,6 +614,10 @@ T: Airburst | An explosion of a small asteroid in the atmosphere, as at Tunguska
 SUM: High impact speeds make even small objects release enormous energy.
 SUM: Crater form and shock features record impacts.
 SUM: Small asteroids often explode in the air, and airbursts can still cause widespread damage.
+EV: established | Meteorites are pieces of asteroids, the Moon and Mars that survive passage through the atmosphere
+SRC: OpenStax, Astronomy 2e, section 14.2 "Meteorites: Stones from Heaven" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/14-2-meteorites-stones-from-heaven
+SRC: OpenStax, Astronomy 2e, section 9.3 "Impact Craters" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/9-3-impact-craters
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What do Widmanstätten patterns indicate? | Very slow cooling of iron–nickel meteorites inside planetesimal cores.
 Q: What links Chicxulub to the dinosaur extinction? | Its age matches the extinction, with an iridium layer and shocked quartz worldwide.
 M1#physics-u48-15-q1: 1 kiloton of TNT equals: | 4.18 × 10^{12} J | 4.18 × 10^{9} J | 1 MJ | 10^{15} J | Standard definition.
@@ -605,6 +656,10 @@ T: Migration | Disc-driven movement of planets from where they formed.
 SUM: Planets grow from dust via pebbles and planetesimals in protoplanetary discs.
 SUM: Giant planets race to capture gas before discs vanish.
 SUM: Migration can move planets large distances from where they formed.
+EV: established | Planets form in discs of gas and dust around young stars
+SRC: OpenStax, Astronomy 2e, section 14.3 "Formation of the Solar System" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system
+SRC: OpenStax, Astronomy 2e, section 21.6 "New Perspectives on Planet Formation" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/21-6-new-perspectives-on-planet-formation
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What is the snow line? | The distance beyond which water ice condenses in a protoplanetary disc.
 Q: What is the streaming instability? | A gas–dust interaction that concentrates pebbles into dense clumps that collapse into planetesimals.
 M1#physics-u48-16-q1: Protoplanetary discs typically last: | 1–10 million years | 1 billion years | 1000 years | Forever | Gas dispersal.
@@ -644,6 +699,9 @@ T: Microlensing | Brief magnification of a background star by a planet's gravity
 SUM: Transits give radius and radial velocity gives mass.
 SUM: Together with spectroscopy they reveal composition and atmospheres.
 SUM: Each method has selection biases, so raw counts don't reflect true populations.
+EV: established | Thousands of planets have been found orbiting other stars, using methods that detect tiny wobbles, dips in starlight, gravitational lensing and direct images
+SRC: OpenStax, Astronomy 2e, section 21.4 "Planets beyond the Solar System: Search and Discovery" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What does the transit method measure? | The planet's radius relative to its star, from the depth of the dip.
 Q: Why does radial velocity give only M sin i? | Only the line-of-sight component of the star's motion is measured.
 M1#physics-u48-17-q1: Microlensing is especially good at finding: | Cold planets far from stars and free-floating planets | Hot Jupiters only | Planets around nearby bright stars only | Moons | Lens events are independent of planet brightness.
@@ -683,6 +741,10 @@ T: Gravity assists | Swinging past planets to gain or lose heliocentric speed.
 SUM: Kepler's laws and vis-viva describe orbits.
 SUM: Hohmann transfers and gravity assists move spacecraft efficiently.
 SUM: To catch up with something ahead in the same orbit, you slow down to a lower, faster orbit.
+EV: established | Orbital dynamics describes the motion of planets, moons and spacecraft under gravity
+SRC: OpenStax, University Physics Volume 1, section 13.5 "Kepler's Laws of Planetary Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion
+SRC: OpenStax, Astronomy 2e, section 3.5 "Motions of Satellites and Spacecraft" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-5-motions-of-satellites-and-spacecraft
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a Hohmann transfer? | A two-burn elliptical transfer between circular coplanar orbits, minimising Δv.
 Q: Why is JWST at Sun–Earth L2? | It keeps Sun, Earth and Moon on one side for shielding, with a stable thermal environment.
 M1#physics-u48-18-q1: Escape speed is how many times circular speed? | √2 | 2 | 1 | π | v_{esc} = √2 v_{c}.
@@ -722,6 +784,9 @@ T: Staging | Discarding dead mass to improve mass ratios.
 SUM: Δv depends logarithmically on mass ratio and linearly on exhaust speed.
 SUM: High specific impulse engines save propellant but give low thrust.
 SUM: Launching from Earth needs high thrust, which only chemical or nuclear rockets provide.
+EV: established | The rocket equation shows why fuel requirements grow exponentially with Δv
+SRC: OpenStax, University Physics Volume 1, section 9.7 "Rocket Propulsion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is specific impulse? | Exhaust velocity divided by standard gravity, measuring propellant efficiency.
 Q: Why use multiple stages? | Dropping empty tanks and engines improves the mass ratio of later stages.
 M1#physics-u48-19-q1: Hydrogen/LOX engines have I_{sp} around: | 450 s | 3000 s | 100 s | 900 s | High chemical efficiency.
@@ -760,6 +825,9 @@ T: Synthetic aperture radar | Active microwave imaging that works day and night 
 SUM: Remote sensing uses reflected, emitted and active signals across the spectrum.
 SUM: It maps surfaces and atmospheres of Earth and other planets from orbit.
 SUM: Clouds block visible and IR sensing, so radar and microwave instruments are needed.
+EV: established | Remote sensing gathers information about planets from a distance, using reflected sunlight, emitted heat, radar and other signals
+SRC: OpenStax, Astronomy 2e, section 5.2 "The Electromagnetic Spectrum" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What does InSAR measure? | Tiny ground deformations by comparing radar phase between passes.
 Q: Why does healthy vegetation reflect strongly in near-infrared? | Leaf cell structure scatters NIR light strongly while chlorophyll absorbs red.
 M1#physics-u48-20-q1: GRACE-FO measures: | Changes in Earth's gravity field | Sea surface temperature | Lightning | Ozone only | Mass redistribution.
@@ -800,6 +868,9 @@ T: Planetary protection | Measures to avoid contaminating other worlds.
 SUM: Instruments measure composition, structure and fields remotely or in situ.
 SUM: They are constrained by power, mass, radiation and distance.
 SUM: Light-time delays prevent real-time control, so rovers must operate autonomously.
+EV: established | Planetary missions carry instruments that measure composition, structure, fields and environment on other worlds
+SRC: OpenStax, Astronomy 2e, section 11.1 "Exploring the Outer Planets" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/11-1-exploring-the-outer-planets
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What does LIBS do on Mars rovers? | A laser vaporises rock to make plasma whose emission spectrum reveals composition.
 Q: Why do outer-planet missions often use RTGs? | Sunlight is too weak for practical solar power far from the Sun (though Juno used large panels).
 M1#physics-u48-21-q1: Neutron spectrometers detect: | Hydrogen (water ice) below the surface | Magnetic fields | Visible colour | Sound | Neutron moderation by hydrogen.
@@ -837,6 +908,10 @@ T: Technosignatures | Signs of technology searched for by SETI.
 SUM: Habitability needs liquid water, energy and stability.
 SUM: Subsurface oceans heated by tides extend habitability beyond the classical zone.
 SUM: Biosignatures must be interpreted carefully against abiotic explanations.
+EV: established | Astrobiology asks where life could exist beyond Earth and how to detect it
+SRC: OpenStax, Astronomy 2e, section 30.2 "Astrobiology" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/30-2-astrobiology
+SRC: OpenStax, Astronomy 2e, section 30.3 "Searching for Life beyond Earth" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/30-3-searching-for-life-beyond-earth
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What is the habitable zone? | The range of orbital distances where liquid water could exist on a planet's surface.
 Q: What is a biosignature? | An observable feature, such as gas combinations, indicating the presence of life.
 M1#physics-u48-22-q1: The habitable zone moves outward for: | More luminous stars | Smaller stars | Colder planets | Moons only | d ∝ √L.

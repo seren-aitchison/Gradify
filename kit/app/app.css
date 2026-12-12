@@ -2743,3 +2743,6 @@ ul.sup-list:not(.work-list) > li::before { content: "· "; color: var(--mute); }
 .rq-who { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 12px 0; }
 .rq-who dt { font-weight: 600; }
 .rq-who dd { margin: 0; }
+
+/* Life Admin: a suggested time from the Rhythm Map (kit/intel/rhythm.js adminSlot) */
+.adm-slot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; font-size: 15px; }

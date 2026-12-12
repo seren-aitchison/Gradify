@@ -128,7 +128,7 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `delight_used` | `kit/app/studio-views.js`, Small things (`#/studio/small`) and the First Minute; never anything typed, drawn or photographed | `what` (`wildcard`, `pin`, `win`, `daily_puzzle`, `remix_puzzle`, `dump_note`, `dump_tasks`, `voice_note`, `snapshot`, `doodle`, `first_minute`, `first_minute_seen`) |
 | `vision_board` | `kit/app/studio-views.js`, vision boards (`#/vision`); never a picture, word or title | `action` (`new`, `image`, `words`, `remove`, `delete`, `collage`) |
 | `recovery_started`, `recovery_done`, `recovery_skipped` | `kit/app/support-views.js`, the Fitness card | `kind` (`stop`, `walk`, `sleep`, `start`) |
-| `admin_task_added`, `admin_task_done`, `admin_checklist` | `kit/app/support-views.js`, Life Admin; never the task's title | `type`, `edited`, `dated` on add; `id`, `tasks` for a checklist |
+| `admin_task_added`, `admin_task_done`, `admin_checklist`, `admin_task_slotted` | `kit/app/support-views.js`, Life Admin; never the task's title | `type`, `edited`, `dated` on add; `id`, `tasks` for a checklist; `offset_days` (days from today) when a suggested time is planned |
 | `household_published`, `household_revoked` | `kit/app/support-views.js`, the household link | `tasks` on publish |
 | `household_claim` | `household.html`; never the name typed | `ok` |
 | `credential_issued`, `credential_revoked`, `credential_downloaded` | `kit/app/record-views.js`, Signed credentials in the wallet | `scope` (`subject`, `all`) on issue; `format` (`ob3`, or `elm` for the Europass copy behind `FLAGS.europassExport`) on download |

@@ -69,9 +69,9 @@ test("no 'limited time' wording and no countdowns on pricing or the upgrade prom
 });
 
 test("no 'limited time' or countdown in the generated pricing copy either", async () => {
-  const { withoutPro, BRAND_LINE } = await import("../kit/data/billing.js");
+  const { BRAND_LINE } = await import("../kit/data/billing.js"), { withoutPro } = await import("../kit/data/compare.js");
   const { examSeason, examSeasonHtml } = await import("../kit/app/pro-preview.js");
-  const text = withoutPro({ lesson: 10, flashcards: 5, map: 5, tool: 5 }).flat().join(" ") + BRAND_LINE;
+  const text = withoutPro().flat().join(" ") + BRAND_LINE;
   assert.doesNotMatch(text, URGENCY);
   const e = examSeason({ onSale: true, enforced: true, plan: "free", cloud: true, examDate: "2027-02-04", now: Date.parse("2027-02-01T09:00:00Z") });
   assert.doesNotMatch(examSeasonHtml(e, { icon: () => "", esc: (x) => x }), URGENCY);
@@ -142,21 +142,21 @@ test("Pricing keeps the campaign's tracking tags, so sign-ups from each post can
 });
 
 test("pricing: 'What's missing without Pro' comes from the real Free limits, and the brand line is the one line", async () => {
-  const { withoutPro, BRAND_LINE } = await import("../kit/data/billing.js");
+  const { BRAND_LINE } = await import("../kit/data/billing.js"), { withoutPro } = await import("../kit/data/compare.js");
   const { FREE } = await import("../kit/data/limits.js");
   const { PLUS_FEATURES } = await import("../kit/data/plan.js");
-  const rows = withoutPro(FREE), cell = (what) => rows.find((r) => r[0] === what);
+  const rows = withoutPro(), cell = (what) => rows.find((r) => r[0] === what);
   assert.ok(rows.every((r) => r.length === 3 && r.every((c) => typeof c === "string" && c.length)));
   assert.deepEqual(cell("Flashcards checked against your notes"), ["Flashcards checked against your notes", "Included", "Included"], "the check is never paid for");
   assert.equal(cell("Lessons")[1], `${FREE.lesson} in each course you start`);
-  assert.equal(cell("Flashcard sets")[1], String(FREE.flashcards));
-  assert.equal(cell("Mind maps")[1], String(FREE.map));
-  assert.equal(cell("Study tools")[1], `Each one ${FREE.tool} times`);
+  assert.equal(cell("Flashcard sets")[1], `${FREE.flashcards} in all`);
+  assert.equal(cell("Mind maps")[1], `${FREE.map} in all`);
+  assert.equal(cell("Tools (search, creators, converter)")[1], `${FREE.tool} uses of each`);
   // every Pro feature group has a row
-  for (const k of Object.keys(PLUS_FEATURES)) assert.ok(rows.some((r) => ({ intelligence: /Smart Plan|Readiness/, calendar: /Calendar/, exams: /Timed exams/, sync: /Every device/ })[k].test(r.join(" "))), k);
+  for (const k of Object.keys(PLUS_FEATURES)) assert.ok(rows.some((r) => ({ intelligence: /Smart Plan|Readiness/, calendar: /Calendar/, exams: /Timed exams/, sync: /all your devices/ })[k].test(r.join(" "))), k);
   assert.equal(BRAND_LINE, "Checked packs, not generated guesses.");
   const pricing = read("pricing.html");
   assert.ok(pricing.includes(`<p class="brand-line" data-brand-line>${BRAND_LINE}</p>`));
   assert.match(pricing, /<h2 id="missing-h">What's missing without Pro<\/h2>/);
-  assert.match(pricing, /withoutPro\(FREE\)/);
+  assert.match(pricing, /withoutPro\(\)/);
 });

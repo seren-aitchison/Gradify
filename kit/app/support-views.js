@@ -14,6 +14,7 @@ import { WEATHER_Q, WEATHER, report, todayWord, ALTER_EGOS, ALTER_SUB, alterToda
 import { LAYERS, PRESETS, mix, stop as stopSound, playing, soundSupported } from "../cards/wellbeing/sound.js";
 import { loadToday, recovery, recoveryEvidence } from "../cards/fitness/index.js";
 import { inferTask, newTask, complete, edit, addTasks, adminView, householdSnapshot, checklistFor, checklistTasks, CHECKLISTS, TYPES, HORIZON } from "../cards/life_admin/index.js";
+import { rhythmMap, adminSlot, clock } from "../intel/rhythm.js";
 import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
@@ -255,6 +256,15 @@ export async function renderAdmin(view, c) {
   const claims = link_?.claims || {}, v = adminView(admin, { claims });
   const url = link_ ? `${location.origin}/household.html#t=${link_.token}` : null;
   const shared = (admin.tasks || []).filter((t) => t.share).length;
+  // the Rhythm Map places Life Admin in low-energy gaps (kit/intel/rhythm.js): a suggested time for the next few
+  // un-timed tasks, outside the learner's sharpest hours, rest days and anything already planned. Never automatic.
+  const today = key(Date.now()), rhythm = rhythmMap({ reviews: c.reviews || [] });
+  const ahead = rhythm ? await store.listBlocks?.(today, key(Date.now() + 7 * DAY)).catch(() => []) ?? [] : [];
+  const rest = x.learner.intel?.rest || [], slots = {};
+  for (const t of v.tasks.filter((y) => y.time == null && !y.claimedBy && !(y.slot?.day >= today) && y.days <= 14).slice(0, 3)) {
+    const sl = adminSlot({ rhythm, task: t, blocks: ahead, rest }); if (sl) slots[t.id] = sl;
+  }
+  const planned = (t) => (t.slot?.day >= today ? `${t.slot.day === today ? "Today" : new Date(`${t.slot.day}T12:00`).toLocaleDateString("en-GB", { weekday: "long" })} at ${clock(t.slot.start_min)}` : null);
   view.innerHTML = `<section class="sup" aria-labelledby="adm-h">
     ${head("checklist", "Life Admin")}
     <h1 id="adm-h" class="sup-title">${v.empty ? "Type one thing you've been putting off." : "Everything in the next 90 days."}</h1>
@@ -266,7 +276,9 @@ export async function renderAdmin(view, c) {
       <button type="button" class="adm-done" data-done="${esc(t.id)}" aria-label="Done: ${esc(t.title)}"><span class="hab-box" aria-hidden="true"></span></button>
       <div class="adm-body"><strong>${esc(t.title)}</strong><span class="adm-meta">${esc(t.when)}${t.time != null ? ` at ${hhmm(t.time)}` : ""} · ${t.mins} min${t.estimated ? " (est.)" : ""}${t.cost ? ` · £${t.cost}` : ""}${t.claimedBy ? ` · ${esc(t.claimedBy)} has this` : ""}</span>
         ${t.prep ? `<span class="adm-meta">Before you start: ${esc(t.prep)}</span>` : ""}${t.link ? `<a class="adm-meta" href="${esc(t.link)}" target="_blank" rel="noopener">Official guidance</a>` : ""}
-        ${t.nudge ? `<span class="adm-nudge">${esc(t.nudge)}</span>` : ""}</div>
+        ${t.nudge ? `<span class="adm-nudge">${esc(t.nudge)}</span>` : ""}
+        ${planned(t) ? `<span class="adm-meta">${icon("calendar")}Planned: ${esc(planned(t))} ${btn("Unplan", `data-unslot="${esc(t.id)}"`)}</span>`
+          : slots[t.id] ? `<span class="adm-slot"><span>Good time: ${esc(slots[t.id].line)}</span> ${btn("Plan it", `data-plan-slot="${esc(t.id)}"`)}</span><span class="adm-meta">${esc(slots[t.id].why)}</span>` : ""}</div>
       <label class="adm-share"><input type="checkbox" data-share="${esc(t.id)}" ${t.share ? "checked" : ""}><span class="sr-only">Show ${esc(t.title)} on the household link</span>${icon("share")}</label>
       ${t.claimedBy ? btn("Clear claim", `data-unclaim="${esc(t.id)}"`) : ""}</li>`).join("")}</ul>` : ""}
     ${v.clearedThisWeek ? `<p class="sup-sub">${v.clearedThisWeek} cleared this week. They're gone: that's the point.</p>` : ""}
@@ -317,6 +329,13 @@ export async function renderAdmin(view, c) {
       ev_("admin_task_done", { type: t?.type || null });
       setTimeout(() => li.remove(), 260); return;
     }
+    const sl = e.target.closest("[data-plan-slot]");
+    if (sl && slots[sl.dataset.planSlot]) {
+      const p = slots[sl.dataset.planSlot]; await save(edit(admin, sl.dataset.planSlot, { slot: { day: p.day, start_min: p.start_min } }));
+      ev_("admin_task_slotted", { offset_days: Math.round((Date.parse(`${p.day}T12:00`) - Date.parse(`${today}T12:00`)) / DAY) }); haptic("saved"); return c.rerender();
+    }
+    const us = e.target.closest("[data-unslot]");
+    if (us) { await save(edit(admin, us.dataset.unslot, { slot: null })); return c.rerender(); }
     const u = e.target.closest("[data-unclaim]");
     if (u) { await store.db.rpc("household_unclaim", { p_task: u.dataset.unclaim }); return c.rerender(); }
     if (e.target.closest("[data-publish]")) {

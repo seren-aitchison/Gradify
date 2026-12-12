@@ -33,6 +33,9 @@ T: Antiparticles | Particles arising from the negative-frequency parts of comple
 SUM: Fields are fundamental, and particles are quantised ripples, all identical because they come from the same field.
 SUM: Vacuum fluctuations are measurable through the Casimir force, the Lamb shift and spontaneous emission.
 SUM: The particle concept is observer-dependent in general; the field is the more basic object.
+EV: established | Fields are fundamental, and particles are quantised ripples, all identical because they come from the same field.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a particle in QFT? | A quantised excitation of a field mode.
 Q: What is the Unruh effect? | An accelerating observer perceives the vacuum as a thermal bath at T = ħa/(2πck_{B}).
 M1#physics-u42-01-q1: Each free-field momentum mode behaves like: | A harmonic oscillator | A free particle | A spin-½ system | A rigid rotor | Quantised amplitudes.
@@ -72,6 +75,9 @@ T: Second quantisation | The operator formalism used for electrons, phonons and 
 SUM: Creation and annihilation operators build Fock space from the vacuum.
 SUM: Commutators give bosons, and anticommutators give fermions with (b^{†})^{2} = 0.
 SUM: Using commutators for fermion fields leads to inconsistencies; spin and statistics are tied.
+EV: established | Creation and annihilation operators build Fock space from the vacuum.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What does the number operator a^{†}a measure? | The number of quanta in that mode.
 Q: Why are fermion states antisymmetric? | Fermion creation operators anticommute.
 M1#physics-u42-02-q1: a|0⟩ equals: | 0 | |1⟩ | |0⟩ | √2|0⟩ | Annihilating the vacuum gives zero.
@@ -112,6 +118,9 @@ T: Dyson series | The interaction-picture expansion used for interacting fields.
 SUM: Promote fields to operators with canonical commutators, and mode expansions give creation and annihilation operators.
 SUM: Canonical quantisation singles out time, obscuring Lorentz invariance.
 SUM: Only differences in vacuum energy are observable, except perhaps in gravity.
+EV: established | Promote fields to operators with canonical commutators, and mode expansions give creation and annihilation operators.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is normal ordering? | Placing all annihilation operators to the right of creation operators, removing the zero-point constant.
 Q: Why does a complex scalar field have antiparticles? | Its two independent real components give two particle types with opposite charge.
 M1#physics-u42-03-q1: The photon field after quantisation has how many physical polarisations? | 2 | 4 | 3 | 1 | Transverse only.
@@ -148,6 +157,9 @@ T: Ghost fields | Unphysical fields from Faddeev–Popov gauge fixing, needed fo
 SUM: Path integrals sum over all field histories, and derivatives of Z[J] give correlation functions.
 SUM: Wick's theorem pairs fields into propagators, giving Feynman diagrams.
 SUM: Gauge theories need gauge fixing, or the path integral overcounts and diverges.
+EV: established | Path integrals sum over all field histories, and derivatives of Z[J] give correlation functions.
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What are Grassmann variables used for? | Representing fermion fields in path integrals; they anticommute.
 Q: What are Faddeev–Popov ghosts? | Unphysical fields introduced by gauge fixing in non-abelian path integrals.
 M1#physics-u42-04-q1: Correlation functions are obtained by: | Differentiating Z[J] with respect to J | Integrating over J | Setting J to infinity | Squaring Z | Functional derivatives.
@@ -187,6 +199,9 @@ T: Self-energy | Corrections in the full propagator that shift the pole to the p
 SUM: Propagators are Green's functions with causal boundary conditions, and their poles are physical masses.
 SUM: The W's range of about 10^{-18} m explains the weakness of the weak force.
 SUM: Virtual particles in propagators are mathematical terms, not observable particles.
+EV: established | Propagators are Green's functions with causal boundary conditions, and their poles are physical masses.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What sets the range of a force mediated by a massive particle? | The Compton wavelength ħ/(mc).
 Q: What does the iε in the propagator do? | Selects causal (Feynman) boundary conditions.
 M1#physics-u42-05-q1: Massless exchange produces a potential: | ∝ 1/r | ∝ e^{−mr}/r | Constant | ∝ r | Long range.
@@ -225,6 +240,9 @@ T: Phase space | The space of final states integrated over, with flux factors, t
 SUM: Feynman rules turn diagrams into amplitudes: propagators for lines, couplings for vertices, integrals for loops.
 SUM: Tree-level QED gives σ = 4πα^{2}/(3s) for e^{+}e^{−} → μ^{+}μ^{−} at high energy.
 SUM: Relative signs between diagrams with identical fermions matter.
+EV: established | Feynman rules turn diagrams into amplitudes: propagators for lines, couplings for vertices, integrals for loops.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is the QED vertex factor? | −ieγ^{μ}.
 Q: What extra factor does a closed fermion loop carry? | −1.
 M1#physics-u42-06-q1: The cross-section for e^{+}e^{−} → μ^{+}μ^{−} scales with energy as: | 1/s | s | Constant | e^{−s} | Dimensional analysis.
@@ -263,6 +281,9 @@ T: Parke–Taylor formula | A one-line formula for the maximally helicity-violat
 SUM: Amplitudes encode all scattering predictions, constrained by symmetry, analyticity and unitarity.
 SUM: WW scattering would violate partial-wave unitarity without the Higgs.
 SUM: Feynman diagrams are one way to compute amplitudes, and gauge-dependent pieces cancel in the sum.
+EV: established | Amplitudes encode all scattering predictions, constrained by symmetry, analyticity and unitarity.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What does unitarity of the S-matrix guarantee? | Probabilities sum to one; it implies the optical theorem.
 Q: What is the Parke–Taylor formula? | A compact expression for maximally helicity-violating gluon amplitudes.
 M1#physics-u42-07-q1: The Mandelstam variable s is: | The squared centre-of-mass energy | Momentum transfer | Spin | Scattering angle | (p_{1} + p_{2})^{2}.
@@ -300,6 +321,9 @@ T: LSZ reduction | The formula connecting correlation functions to S-matrix elem
 SUM: Perturbation theory organises QFT calculations by powers of coupling.
 SUM: The electron anomalous moment agrees between theory and experiment to about 1 part in 10^{12}.
 SUM: Perturbative series are asymptotic, so adding terms beyond an optimal order makes predictions worse.
+EV: established | Perturbation theory organises QFT calculations by powers of coupling.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What does Wick's theorem do? | Expresses time-ordered products of free fields as sums of products of propagators.
 Q: What does the LSZ formula connect? | Correlation functions to scattering amplitudes.
 M1#physics-u42-08-q1: Schwinger's one-loop result for a_{e} is: | α/2π | α | α^{2} | 2π/α | ~0.00116.
@@ -338,6 +362,9 @@ T: Dimensional regularisation | Computing in d = 4 − 2ε dimensions so diverge
 SUM: Regularisation makes loop integrals finite so they can be handled consistently.
 SUM: Dimensional regularisation is preferred because it respects gauge symmetry.
 SUM: Infrared divergences cancel only when soft real emissions are included.
+EV: established | Regularisation makes loop integrals finite so they can be handled consistently.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is dimensional regularisation? | Evaluating loop integrals in d = 4 − 2ε dimensions so divergences appear as poles in ε.
 Q: Why do IR divergences cancel? | Virtual loop divergences cancel against real emission of unresolvable soft or collinear particles.
 M1#physics-u42-09-q1: A momentum cutoff breaks: | Gauge and Lorentz invariance | Nothing | Unitarity only | Charge conservation always | Hence dim reg is preferred.
@@ -375,6 +402,9 @@ T: MS-bar | A renormalisation scheme fixing finite parts at a scale μ.
 SUM: Renormalisation expresses predictions in terms of measured parameters.
 SUM: In QED α grows at short distances, while the QCD β function is negative, giving asymptotic freedom.
 SUM: The running coupling depends on scheme, but physical observables do not.
+EV: established | Renormalisation expresses predictions in terms of measured parameters.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a renormalisable theory? | One needing only finitely many counterterms, with couplings of non-negative mass dimension.
 Q: What sign is QCD's β function? | Negative (for n_{f} ≤ 16), giving asymptotic freedom.
 M1#physics-u42-10-q1: Newton's constant G has: | Negative mass dimension | Zero mass dimension | Positive mass dimension | No units | Gravity non-renormalisable.
@@ -413,6 +443,9 @@ T: Wilson loops | Gauge-invariant observables built from the path-ordered expone
 SUM: Gauge invariance dictates couplings and protects the photon mass at zero to all orders.
 SUM: Gauge fixing is needed to quantise, but physical results are ξ-independent.
 SUM: Individual Feynman diagrams can be gauge-dependent; only the sum for a physical process is gauge-invariant.
+EV: established | Gauge invariance dictates couplings and protects the photon mass at zero to all orders.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a Ward identity? | A relation from gauge invariance, e.g. q_{μ}M^{μ} = 0, constraining amplitudes.
 Q: What is a Wilson loop? | The trace of the path-ordered exponential of the gauge field around a closed loop, a gauge-invariant observable.
 M1#physics-u42-11-q1: Elitzur's theorem states that local gauge symmetry: | Cannot be spontaneously broken | Is always broken | Is global | Has no observables | Only global symmetries break.
@@ -449,6 +482,9 @@ T: Anomalous magnetic moment | a_{e} = (g − 2)/2, agreeing between theory and 
 SUM: QED's single coupling and vertex explain all electromagnetic phenomena of electrons and photons.
 SUM: The electron's anomalous magnetic moment gives the most precise value of α.
 SUM: A free electron cannot emit or absorb a single real photon.
+EV: established | QED's single coupling and vertex explain all electromagnetic phenomena of electrons and photons.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is the Lamb shift? | A small splitting of hydrogen's 2S and 2P levels caused by QED vacuum effects.
 Q: What is the fine-structure constant's value? | α ≈ 1/137.036.
 M1#physics-u42-12-q1: Bhabha scattering is: | e^{+}e^{−} → e^{+}e^{−} | e^{−}e^{−} → e^{−}e^{−} | eγ → eγ | γγ → γγ | Electron–positron elastic scattering.
@@ -487,6 +523,10 @@ T: Quark–gluon plasma | The state QCD reaches at high temperature, about 150 M
 SUM: QCD is asymptotically free at short distances and confining at long distances.
 SUM: About 99% of the proton's mass comes from QCD binding energy, not quark masses.
 SUM: Hadrons are not just three quarks; they contain gluons and quark–antiquark pairs.
+EV: established | QCD is asymptotically free at short distances and confining at long distances.
+SRC: OpenStax, University Physics Volume 3, section 11.3 "Quarks" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What is confinement? | Quarks and gluons cannot be isolated; only colour-neutral hadrons exist freely.
 Q: What fraction of proton mass comes from Higgs-generated quark masses? | About 1%; the rest is QCD energy.
 M1#physics-u42-13-q1: Gluons interact with each other because: | SU(3) is non-abelian | They are massive | They carry electric charge | QCD is abelian | f^{abc} ≠ 0.
@@ -527,6 +567,10 @@ T: Mixing | After symmetry breaking, W^{3} and B combine through the angle θ_{W
 SUM: Electroweak theory unites electromagnetic and weak forces in an SU(2) × U(1) gauge theory.
 SUM: LEP measured 3 light neutrino species from the Z width.
 SUM: Right-handed neutrinos, if they exist, would be sterile.
+EV: established | Electroweak theory unites electromagnetic and weak forces in an SU(2) × U(1) gauge theory.
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What is the weak mixing angle? | θ_{W}, describing how W^{3} and B mix into Z and γ; sin^{2}θ_{W} ≈ 0.231.
 Q: How did LEP show there are three light neutrinos? | From the Z boson's invisible decay width.
 M1#physics-u42-14-q1: Weak charged currents couple only to: | Left-handed fermions (and right-handed antifermions) | Right-handed fermions | Photons | Gluons | V − A structure.
@@ -564,6 +608,9 @@ T: Mermin–Wagner | The theorem forbidding continuous SSB at finite temperature
 SUM: Symmetric laws can have asymmetric ground states.
 SUM: Each broken generator of a continuous global symmetry gives a massless spin-0 boson.
 SUM: Spontaneous breaking doesn't remove the symmetry; it constrains low-energy physics.
+EV: established | Symmetric laws can have asymmetric ground states.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: Why are pions so light? | They are approximate Goldstone bosons of spontaneously broken chiral symmetry.
 Q: What does the Mermin–Wagner theorem state? | Continuous symmetries can't be spontaneously broken at finite temperature in 2D systems with short-range interactions.
 M1#physics-u42-15-q1: The number of Goldstone bosons equals: | Number of broken generators | Number of unbroken generators | Always one | Zero | dim G − dim H.
@@ -602,6 +649,10 @@ T: Hierarchy problem | The question of why m_{h} is so light compared with the P
 SUM: Electroweak symmetry breaking gives W and Z masses via eaten Goldstones.
 SUM: Yukawa couplings give fermion masses, so the top quark couples most strongly.
 SUM: The Higgs gives mass to elementary particles, not to most of the mass of ordinary matter.
+EV: established | Electroweak symmetry breaking gives W and Z masses via eaten Goldstones.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What is the Higgs vacuum expectation value? | v ≈ 246 GeV.
 Q: What happens to the three would-be Goldstone bosons? | They become the longitudinal polarisations of W^{+}, W^{−} and Z.
 M1#physics-u42-16-q1: The Higgs couples most strongly to: | The top quark | The electron | The photon | Neutrinos | Coupling ∝ mass.
@@ -639,6 +690,9 @@ T: Bottom-up | Measuring EFT coefficients when the UV theory is unknown, as in S
 SUM: EFTs keep only light physics and organise unknown heavy effects by power counting.
 SUM: Matching at the heavy scale and running with RG equations connect scales.
 SUM: An EFT is only valid well below Λ.
+EV: established | EFTs keep only light physics and organise unknown heavy effects by power counting.
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What does the Weinberg operator explain? | Small neutrino masses from new physics at a very high scale.
 Q: What is matching? | Fixing EFT coefficients by requiring agreement with the full theory at the heavy scale.
 M1#physics-u42-17-q1: A dimension-8 operator is suppressed by: | 1/Λ^{4} | 1/Λ^{2} | 1/Λ | Λ^{4} | d − 4 = 4.
@@ -677,6 +731,9 @@ T: Irrelevant | Operators that shrink towards the IR; they explain why effective
 SUM: The RG tracks how theories change with scale.
 SUM: Fixed points govern universality and asymptotic behaviour.
 SUM: Irrelevant operators are not unimportant; they set small but measurable corrections.
+EV: established | The RG tracks how theories change with scale.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a relevant operator? | One whose effect grows at long distances (low energies).
 Q: What explains universality in critical phenomena? | Different systems flow to the same RG fixed point.
 M1#physics-u42-18-q1: Asymptotic freedom corresponds to: | A UV fixed point at zero coupling | An IR fixed point | No fixed point | Infinite coupling | Coupling → 0 at high energy.
@@ -713,6 +770,9 @@ T: Anomaly inflow | The mechanism in condensed matter that explains edge modes o
 SUM: Anomalies are quantum breakings of classical symmetries.
 SUM: Global anomalies are physical predictions, while gauge anomalies must cancel.
 SUM: Anomaly cancellation in the Standard Model works only with complete generations of quarks and leptons.
+EV: established | Anomalies are quantum breakings of classical symmetries.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What does the chiral anomaly explain? | The decay π^{0} → γγ and its rate, which confirms three quark colours.
 Q: What is the trace anomaly? | Quantum breaking of scale invariance, related to running couplings.
 M1#physics-u42-19-q1: Gauge anomalies must: | Cancel | Be large | Be ignored | Give mass | Otherwise the theory is inconsistent.
@@ -751,6 +811,9 @@ T: Instantons | Solutions connecting topologically distinct vacua, giving the θ
 SUM: Non-abelian gauge bosons self-interact, leading to asymptotic freedom and confinement.
 SUM: SU(N) with n_{f} fermions is asymptotically free when 11N > 2n_{f}.
 SUM: The quantum Yang–Mills theory is believed to have a mass gap.
+EV: established | Non-abelian gauge bosons self-interact, leading to asymptotic freedom and confinement.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is the Yang–Mills mass gap problem? | Proving that quantum Yang–Mills theory has a positive lower bound on particle masses; a Millennium Prize problem.
 Q: What do instantons describe? | Tunnelling between topologically distinct gauge vacua.
 M1#physics-u42-20-q1: Gluon self-interaction vertices include: | Three- and four-gluon vertices | Only quark–gluon | No vertices | Photon–gluon | From the commutator term.
@@ -790,6 +853,9 @@ T: Sign problem | The obstacle blocking direct simulations at high baryon densit
 SUM: Discretising spacetime lets QFTs be simulated numerically, giving non-perturbative QCD predictions.
 SUM: Lattice QCD reproduces the light hadron spectrum to about 1%.
 SUM: Lattice results need continuum, infinite-volume and physical-mass extrapolations.
+EV: established | Discretising spacetime lets QFTs be simulated numerically, giving non-perturbative QCD predictions.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is the fermion doubling problem? | Naive lattice fermions produce extra unwanted species (16 in 4D).
 Q: What blocks lattice simulations of dense quark matter? | The sign problem: the path-integral weight becomes complex.
 M1#physics-u42-21-q1: Lattice gauge fields live on: | Links | Sites only | Nowhere | Plaquette centres | Parallel transporters.
@@ -828,6 +894,9 @@ T: Information paradox | The question of whether Hawking radiation destroys info
 SUM: Curved spacetime makes the vacuum observer-dependent, leading to particle creation and Hawking radiation.
 SUM: Inflation stretches quantum fluctuations into density perturbations that seed galaxies.
 SUM: Astrophysical black holes absorb more CMB than they emit.
+EV: established | Curved spacetime makes the vacuum observer-dependent, leading to particle creation and Hawking radiation.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a Bogoliubov transformation? | A linear relation between different observers' creation and annihilation operators that mixes particles and antiparticles.
 Q: How does inflation seed galaxies? | Quantum fluctuations of fields are stretched to cosmic scales, becoming density perturbations.
 M1#physics-u42-22-q1: Hawking temperature is inversely proportional to: | Black hole mass | Surface area | Spin squared | Charge | T ∝ 1/M.
