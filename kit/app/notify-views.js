@@ -4,7 +4,8 @@ import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { complete } from "../core/complete.js";
 import { haptic } from "../core/haptics.js";
-import { KINDS, prefsOf } from "../intel/nudges.js";
+import { KINDS, prefsOf, adminTasks } from "../intel/nudges.js";
+import { rhythmMap, eveningMinute } from "../intel/rhythm.js";
 import { status, enable, disable, savePrefs, startLocalReminders } from "../core/push.js";
 import { dayKey, DAY } from "../intel/memory.js";
 const hhmm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
@@ -26,7 +27,9 @@ export function summaryOf(m) {
     fading: m.preds.forgetting.filter((f) => f.days <= 1).map((f) => ({ name: f.name, key: f.key })), studiedToday,
     days14: [...days].filter((d) => d > dayKey(Date.now() - 14 * DAY)).length, awayDays, usualMinute: starts.length >= 3 ? starts[Math.floor(starts.length / 2)] : null,
     examIn, minutes: m.dailyMinutes,
-    deadlinesTomorrow: m.blocks.filter((b) => b.day === tomorrow && ["exam", "deadline", "ext-exam", "ext-deadline"].includes(b.cal)) };
+    deadlinesTomorrow: m.blocks.filter((b) => b.day === tomorrow && ["exam", "deadline", "ext-exam", "ext-deadline"].includes(b.cal)),
+    // the Opportunity Window: Life Admin tasks at the learner's usual evening time, from the Rhythm Map when it's learned
+    admin: adminTasks(m.learner?.admin, { today: m.today, evening: eveningMinute(rhythmMap({ reviews: m.reviews || [] })) }) };
 }
 export function startReminders(getModel, prefs) { startLocalReminders(async () => summaryOf(await getModel()), prefs); }
 

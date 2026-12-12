@@ -525,8 +525,14 @@ were already in `kit/intel/state.js` and `kit/wallet/skill.js`; bounce-back (the
 first, and owns Load Balance, Time Debt, Friction, Unblock, Recovery and drill length), and what the learner agrees to
 (a light day, a dose, a Fade) now sets the day's minutes in `kit/intel/model.js`. Tests: `tests/goals-reflect.test.mjs`.
 
-**Still not built:** Rhythm Map-driven Life Admin placement, Opportunity Window beyond the door time, Recalibration
-(signals.js has the start of it). "Habits at 100% vs 5 at 60%" dose comparison needs per-week habit data. The pace "optional review" label
+**Built after that (11 Dec 2026):** the Rhythm Map (`kit/intel/rhythm.js`: sharp, flat, usual and quiet two-hour
+bands from the learner's own answers, learned after 2–3 weeks, never drawn) places Life Admin in low-energy gaps as a
+suggested "Good time" with "Plan it" on `#/admin`; the Opportunity Window reminds about a Life Admin task when the
+learner is likely to act (`adminRemind` in `kit/intel/nudges.js`, a new "Life Admin" notification kind, browser and
+push), and Monday mornings get softer Morning Door words; the Recalibration Engine asks "Adjust the plan, or is this
+temporary?" when study moves 3+ hours or sessions shrink to 60% for two weeks (a signals.js offer: yes moves the study
+windows and the Morning Door, or sets shorter days). Tests: `tests/rhythm-map.test.mjs`. The owner redeploys
+`push-send` for Life Admin pushes (it now reads `profiles.learner.admin`); until then they arrive while Gradify is open. "Habits at 100% vs 5 at 60%" dose comparison needs per-week habit data. The pace "optional review" label
 (`optionalLabel`) is written and tested but not drawn in the planner.
 
 **Flagged off or partial:**

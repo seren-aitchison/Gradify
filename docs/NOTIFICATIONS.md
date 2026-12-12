@@ -90,6 +90,9 @@ Gradify sends **one message a day at most** (strategy minutes: "the notification
 | About to forget | From midday, when a topic they'd learned is about to drop below 70% recall, and only if nothing else has been sent that day |
 | Deadlines | From 09:00 the day before an exam or deadline, on the same terms |
 | Session starting | Up to 10 minutes before a planned session, on the same terms |
+| Life Admin | The Opportunity Window (`adminRemind`): a Life Admin task, when the learner is likely to act rather than at the deadline. A task with a planned time (from the Rhythm Map's "Plan it") 10 minutes before it; otherwise a bill or anything over half an hour 3 days ahead, anything else the day before, at the learner's usual evening time (25 past the hour, from their own activity), else 17:55. An overdue task is reminded today. "Pay council tax: about 5 minutes" / "Due in 3 days. A good moment to get it out of the way." |
+
+On a Monday morning the Morning Door's **ready** state is softer: "Easy start to the week: your N-minute X review is ready, whenever suits." / "One thing is enough for a Monday." 
 
 There are no partner or club pushes ("your pair studied"), because a social obligation is exactly what the minutes rule out. The server's evening brief is sent only on a day when nothing else was.
 
@@ -137,11 +140,12 @@ The rules live in one file, `kit/intel/nudges.js`. `npm run sync` copies it to `
 
 ## What the function does
 
-For each learner with notifications on, it reads only these four tables:
+For each learner with notifications on, it reads only these:
 
 - `cards` (due dates and repetitions)
 - `plan_blocks` (yesterday to the day after tomorrow)
-- `activity` (to work out the streak)
+- `activity` (to work out Momentum, the usual start and the usual evening time)
+- `profiles.learner.admin` (only the Life Admin tasks: title, due date, minutes, type, a planned time)
 - their `push_subscriptions`
 
 It builds the summary with `summaryFromRows`, decides with `decideNudges` in the learner's own time zone, sends to each of their devices, and records what it sent today across devices. It deletes subscriptions that the push service reports as gone (404 or 410).

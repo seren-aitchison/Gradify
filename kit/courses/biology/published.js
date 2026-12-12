@@ -2315,17 +2315,14 @@ export const PUBLISHED = {
   "u15-105": {
    "topic": "biology/eukaryotic-cell-structure-and-organelles",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "61bfef7a32ed5915",
+   "tier": "AI-checked",
+   "hash": "e4dc92a66f8fd7aa",
    "reqs": [
     "aqa-a-level-biology:3.2.1.1.a",
     "aqa-a-level-biology:3.2.1.1.b",
     "aqa-a-level-biology:3.2.1.1.c"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "a571ef08cbfbcd23"
+   "publishedOn": "2026-12-07"
   },
   "u15-106": {
    "topic": "biology/prokaryotic-cells-and-virus-particles",
@@ -2349,24 +2346,21 @@ export const PUBLISHED = {
   "u15-107": {
    "topic": "biology/microscopes-magnification-and-cell-fractionation",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "aaa0f90365ed35da",
+   "tier": "AI-checked",
+   "hash": "ba291d538ac3cc0f",
    "reqs": [
     "aqa-a-level-biology:3.2.1.3.a",
     "aqa-a-level-biology:3.2.1.3.b",
     "aqa-a-level-biology:3.2.1.3.c",
     "ocr-cambridge-advanced-national-human-biology-h049:2.1.14.i"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "71fc5f066d6b3937"
+   "publishedOn": "2026-12-07"
   },
   "u15-108": {
    "topic": "biology/the-cell-cycle-and-mitosis",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "ebc43c9c6b7a953b",
+   "tier": "AI-checked",
+   "hash": "1091ceb9dcd7cf06",
    "reqs": [
     "aqa-a-level-biology:3.2.2.a",
     "aqa-a-level-biology:3.2.2.b",
@@ -2376,16 +2370,13 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.2.2.RP2",
     "aqa-a-level-biology:3.2.2.i"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "3cee471a1898538c"
+   "publishedOn": "2026-12-07"
   },
   "u15-109": {
    "topic": "biology/cancer-binary-fission-and-virus-replication",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "5ba47b43604030e9",
+   "tier": "AI-checked",
+   "hash": "20d3a52d14c647b3",
    "reqs": [
     "aqa-a-level-biology:3.2.2.f",
     "aqa-a-level-biology:3.2.2.g",
@@ -2395,16 +2386,13 @@ export const PUBLISHED = {
     "eduqas-a-level-biology:section-b.452",
     "wjec-a-level-biology:section-b.467"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "6cb16c792f718c10"
+   "publishedOn": "2026-12-07"
   },
   "u15-110": {
    "topic": "biology/the-fluid-mosaic-model-of-membranes",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "fa153a22cb61751c",
+   "hash": "262f3dd43ed8029d",
    "reqs": [
     "aqa-a-level-biology:3.2.3.a",
     "aqa-a-level-biology:3.2.3.b"
@@ -2414,53 +2402,44 @@ export const PUBLISHED = {
   "u15-111": {
    "topic": "biology/diffusion-osmosis-and-water-potential",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "01ad67a2f4c09bce",
+   "tier": "AI-checked",
+   "hash": "cc04e5f4bc0315e9",
    "reqs": [
     "aqa-a-level-biology:3.2.3.RP3",
     "aqa-a-level-biology:3.2.3.RP4"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "f9901687fcf7cc96"
+   "publishedOn": "2026-12-07"
   },
   "u15-112": {
    "topic": "biology/active-transport-co-transport-and-transport-rates",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "87b39b63d4087daf",
+   "tier": "AI-checked",
+   "hash": "74a2dd7b989be42f",
    "reqs": [
     "aqa-a-level-biology:3.2.3.c",
     "aqa-a-level-biology:3.2.3.d",
     "aqa-a-level-biology:3.2.3.e",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.1.17"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "74ecec0ebf49bc52"
+   "publishedOn": "2026-12-07"
   },
   "u15-113": {
    "topic": "biology/antigens-and-phagocytosis",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "25b23ea261857ad9",
+   "tier": "AI-checked",
+   "hash": "0d007a26e1c87f12",
    "reqs": [
     "aqa-a-level-biology:3.2.4.a",
     "aqa-a-level-biology:3.2.4.b",
     "aqa-a-level-biology:3.2.4.c"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "46e71f05d6eb8085"
+   "publishedOn": "2026-12-07"
   },
   "u15-114": {
    "topic": "biology/t-cells-b-cells-and-antibodies",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "3a4b374511187bb0",
+   "hash": "903c634e8d5b1647",
    "reqs": [
     "aqa-a-level-biology:3.2.4.d",
     "aqa-a-level-biology:3.2.4.e"
@@ -2507,18 +2486,15 @@ export const PUBLISHED = {
   "u15-117": {
    "topic": "biology/monoclonal-antibodies-and-the-elisa-test",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "2d6d6e4f4492f9a1",
+   "tier": "AI-checked",
+   "hash": "2def72ba73fcc7eb",
    "reqs": [
     "aqa-a-level-biology:3.2.4.j",
     "aqa-a-level-biology:3.2.4.l",
     "aqa-a-level-biology:3.2.4.k",
     "aqa-a-level-biology:3.2.4.m"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "681f90c0b4cfeaf0"
+   "publishedOn": "2026-12-07"
   },
   "u15-118": {
    "topic": "biology/key-ideas-molecules-cells-and-organ-systems",
@@ -2577,7 +2553,7 @@ export const PUBLISHED = {
    "topic": "biology/dna-in-prokaryotes-eukaryotes-and-organelles",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "b287803bee6d39a9",
+   "hash": "3263584bfbbad032",
    "reqs": [
     "aqa-a-level-biology:3.4.1.a",
     "aqa-a-level-biology:3.4.1.b",
@@ -2588,18 +2564,15 @@ export const PUBLISHED = {
   "u15-122": {
    "topic": "biology/genes-loci-and-the-triplet-code",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "Expert-reviewed",
-   "hash": "3e2f06d499f77d07",
+   "tier": "AI-checked",
+   "hash": "63c37327e820fe54",
    "reqs": [
     "aqa-a-level-biology:3.4.1.d",
     "aqa-a-level-biology:3.4.1.e",
     "aqa-a-level-biology:3.4.1.f",
     "aqa-a-level-biology:3.4.1.g"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "aed332f2f088ced0"
+   "publishedOn": "2026-12-07"
   },
   "u15-123": {
    "topic": "biology/genome-proteome-mrna-and-trna",
@@ -2617,7 +2590,7 @@ export const PUBLISHED = {
    "topic": "biology/transcription-and-splicing-of-pre-mrna",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "619ef2bd4d9c4fca",
+   "hash": "3291a2366b23bc14",
    "reqs": [
     "aqa-a-level-biology:3.4.2.c"
    ],
@@ -2626,51 +2599,42 @@ export const PUBLISHED = {
   "u15-125": {
    "topic": "biology/translation-at-the-ribosome",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "Expert-reviewed",
-   "hash": "15e188763f22407f",
+   "tier": "AI-checked",
+   "hash": "01a2a49fb1d98e6a",
    "reqs": [
     "aqa-a-level-biology:3.4.2.d",
     "aqa-a-level-biology:3.4.2.e"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "956bad9441bc46bc"
+   "publishedOn": "2026-12-07"
   },
   "u15-126": {
    "topic": "biology/gene-mutations-and-non-disjunction",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "Expert-reviewed",
-   "hash": "26b02d16a5e55f33",
+   "tier": "AI-checked",
+   "hash": "4b80823b7252b5ca",
    "reqs": [
     "aqa-a-level-biology:3.4.3.a",
     "aqa-a-level-biology:3.4.3.b",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.1.8"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "1fafdf0347a3583e"
+   "publishedOn": "2026-12-07"
   },
   "u15-127": {
    "topic": "biology/meiosis-and-genetic-variation",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "Expert-reviewed",
-   "hash": "a6aceb0effc253c3",
+   "tier": "AI-checked",
+   "hash": "e4bd0d7842712c38",
    "reqs": [
     "aqa-a-level-biology:3.4.3.c",
     "aqa-a-level-biology:3.4.3.d"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "2b58f0fb2402bdf5"
+   "publishedOn": "2026-12-07"
   },
   "u15-128": {
    "topic": "biology/genetic-diversity-and-natural-selection",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "a4cdd9bef4e8a4d6",
+   "hash": "8729353b9e94798a",
    "reqs": [
     "aqa-a-level-biology:3.4.4.a",
     "aqa-a-level-biology:3.4.4.b",
@@ -2683,22 +2647,19 @@ export const PUBLISHED = {
   "u15-129": {
    "topic": "biology/directional-and-stabilising-selection",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "Expert-reviewed",
-   "hash": "96e118503998544c",
+   "tier": "AI-checked",
+   "hash": "76379e5491ba145f",
    "reqs": [
     "aqa-a-level-biology:3.4.4.d",
     "aqa-a-level-biology:3.4.4.RP6"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "326695da2c8a6dbc"
+   "publishedOn": "2026-12-07"
   },
   "u15-130": {
    "topic": "biology/species-courtship-and-phylogenetic-classification",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "Expert-reviewed",
-   "hash": "9dd76805a9f39064",
+   "tier": "AI-checked",
+   "hash": "8a58924ec8b76012",
    "reqs": [
     "aqa-a-level-biology:3.4.5.a",
     "aqa-a-level-biology:3.4.5.b",
@@ -2707,16 +2668,13 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.4.5.e",
     "aqa-a-level-biology:3.4.5.f"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "4f4dd28fc4989968"
+   "publishedOn": "2026-12-07"
   },
   "u15-131": {
    "topic": "biology/biodiversity-and-the-index-of-diversity",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "Expert-reviewed",
-   "hash": "31ee7be950848113",
+   "tier": "AI-checked",
+   "hash": "18d0411617dd407e",
    "reqs": [
     "aqa-a-level-biology:3.4.6.a",
     "aqa-a-level-biology:3.4.6.b",
@@ -2724,16 +2682,13 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.4.6.d",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.2.4"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "8c79349dc0352647"
+   "publishedOn": "2026-12-07"
   },
   "u15-132": {
    "topic": "biology/investigating-genetic-diversity",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "aedf986a2a30df37",
+   "hash": "953efee12618f418",
    "reqs": [
     "aqa-a-level-biology:3.4.7.a",
     "aqa-a-level-biology:3.4.7.b",
@@ -2806,36 +2761,30 @@ export const PUBLISHED = {
   "u15-137": {
    "topic": "biology/plant-growth-factors-iaa-and-tropisms",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "10a4bc619a26b3e9",
+   "tier": "AI-checked",
+   "hash": "6a1714e31fe39382",
    "reqs": [
     "aqa-a-level-biology:3.6.1.1.a",
     "aqa-a-level-biology:3.6.1.1.b"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "a3d0a0cc00f269cf"
+   "publishedOn": "2026-12-07"
   },
   "u15-138": {
    "topic": "biology/taxes-kineses-and-simple-reflexes",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "8291dbfdc44bed89",
+   "tier": "AI-checked",
+   "hash": "e7d7e9384c9e5096",
    "reqs": [
     "aqa-a-level-biology:3.6.1.1.c",
     "aqa-a-level-biology:3.6.1.1.RP10"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "6ad2c5d101315226"
+   "publishedOn": "2026-12-07"
   },
   "u15-139": {
    "topic": "biology/the-pacinian-corpuscle-and-generator-potentials",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "e2a458bd63cb0a0f",
+   "hash": "2f8f746cc9c877be",
    "reqs": [
     "aqa-a-level-biology:3.6.1.2.b",
     "aqa-a-level-biology:3.6.1.2.c",
@@ -2847,7 +2796,7 @@ export const PUBLISHED = {
    "topic": "biology/rods-cones-and-the-human-retina",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "87a5494cd5d80d67",
+   "hash": "60bd367e59528dc7",
    "reqs": [
     "aqa-a-level-biology:3.6.1.2.d"
    ],
@@ -2856,24 +2805,21 @@ export const PUBLISHED = {
   "u15-141": {
    "topic": "biology/myogenic-heartbeat-and-control-of-heart-rate",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "17dbb0a9444d2f70",
+   "tier": "AI-checked",
+   "hash": "5880dc49881628f3",
    "reqs": [
     "aqa-a-level-biology:3.6.1.3.a",
     "aqa-a-level-biology:3.6.1.3.b",
     "eduqas-a-level-biology:section-b.372",
     "wjec-a-level-biology:section-b.218"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "f4472317d6720568"
+   "publishedOn": "2026-12-07"
   },
   "u15-142": {
    "topic": "biology/myelinated-motor-neurones-and-the-resting-potential",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "32d594a19b4a0e54",
+   "hash": "0c8def06ad5dcb8c",
    "reqs": [
     "aqa-a-level-biology:3.6.2.1.a",
     "aqa-a-level-biology:3.6.2.1.b"
@@ -2883,24 +2829,21 @@ export const PUBLISHED = {
   "u15-143": {
    "topic": "biology/action-potentials-and-their-conduction",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "d152e0ccbb1325ae",
+   "tier": "AI-checked",
+   "hash": "727db88c47ae4e1a",
    "reqs": [
     "aqa-a-level-biology:3.6.2.1.c",
     "aqa-a-level-biology:3.6.2.1.d",
     "aqa-a-level-biology:3.6.2.1.e",
     "aqa-a-level-biology:3.6.2.1.f"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "1e7cbb0083836fd0"
+   "publishedOn": "2026-12-07"
   },
   "u15-144": {
    "topic": "biology/cholinergic-synapses-and-the-neuromuscular-junction",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "1df958d64c1b5b42",
+   "tier": "AI-checked",
+   "hash": "e56dd83a19727735",
    "reqs": [
     "aqa-a-level-biology:3.6.2.2.a",
     "aqa-a-level-biology:3.6.2.2.b",
@@ -2908,16 +2851,13 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.6.2.2.d",
     "ocr-cambridge-advanced-national-human-biology-h049:3.2.1.34"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "6de4cb2a019ecaac"
+   "publishedOn": "2026-12-07"
   },
   "u15-145": {
    "topic": "biology/skeletal-muscle-structure-and-fibre-types",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "5da0d80b59c294f7",
+   "hash": "a959c39b449b0b24",
    "reqs": [
     "aqa-a-level-biology:3.6.3.a",
     "aqa-a-level-biology:3.6.3.b",
@@ -2937,23 +2877,20 @@ export const PUBLISHED = {
   "u15-146": {
    "topic": "biology/the-sliding-filament-model-of-contraction",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "b8854c40ff31c4ac",
+   "tier": "AI-checked",
+   "hash": "f3b117141a80b81b",
    "reqs": [
     "aqa-a-level-biology:3.6.3.c",
     "aqa-a-level-biology:3.6.3.d",
     "aqa-a-level-biology:3.6.3.e"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "c43d926beccddc59"
+   "publishedOn": "2026-12-07"
   },
   "u15-147": {
    "topic": "biology/homeostasis-negative-and-positive-feedback",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "122fcd8ed2ffc8fb",
+   "hash": "5a37644c836b8801",
    "reqs": [
     "aqa-a-level-biology:3.6.4.1.a",
     "aqa-a-level-biology:3.6.4.1.b",
@@ -2969,7 +2906,7 @@ export const PUBLISHED = {
    "topic": "biology/insulin-glucagon-adrenaline-and-the-liver",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "c1a2ce8e00f8fc62",
+   "hash": "f36e2a39fdda4297",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.a",
     "aqa-a-level-biology:3.6.4.2.b",
@@ -3003,17 +2940,14 @@ export const PUBLISHED = {
   "u15-150": {
    "topic": "biology/osmoregulation-and-the-nephron",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "2d930c2d7428d58e",
+   "tier": "AI-checked",
+   "hash": "d46941f5efabe55e",
    "reqs": [
     "aqa-a-level-biology:3.6.4.3.c",
     "aqa-a-level-biology:3.6.4.3.a",
     "aqa-a-level-biology:3.6.4.3.b"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "9d4279442afbcc32"
+   "publishedOn": "2026-12-07"
   },
   "u15-151": {
    "topic": "biology/triglycerides-and-phospholipids",
@@ -3328,23 +3262,20 @@ export const PUBLISHED = {
   "u15-171": {
    "topic": "biology/genotype-phenotype-and-monohybrid-inheritance",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "f1a55ea8c7a21604",
+   "tier": "AI-checked",
+   "hash": "b21c5a2a8db8f3b8",
    "reqs": [
     "aqa-a-level-biology:3.7.1.a",
     "aqa-a-level-biology:3.7.1.b",
     "wjec-a-level-biology:section-b.426"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "5bc92f117d2c9e85"
+   "publishedOn": "2026-12-07"
   },
   "u15-172": {
    "topic": "biology/dihybrid-crosses-and-independent-assortment",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "9161032fa39f3d65",
+   "hash": "52bb93695b033208",
    "reqs": [
     "aqa-a-level-biology:3.7.1.b"
    ],
@@ -3354,7 +3285,7 @@ export const PUBLISHED = {
    "topic": "biology/sex-linkage-and-x-linked-disorders",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "07e61f7a029546f1",
+   "hash": "6d10a3691d931d3d",
    "reqs": [
     "aqa-a-level-biology:3.7.1.b"
    ],
@@ -3363,109 +3294,87 @@ export const PUBLISHED = {
   "u15-174": {
    "topic": "biology/autosomal-linkage-and-epistasis",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "babd05728587dde0",
+   "tier": "AI-checked",
+   "hash": "541b502451a57a65",
    "reqs": [
     "aqa-a-level-biology:3.7.1.b"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "d8ca2e40328528d6"
+   "publishedOn": "2026-12-07"
   },
   "u15-175": {
    "topic": "biology/the-chi-squared-test-in-genetics",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "4ec540a8f18acd89",
+   "tier": "AI-checked",
+   "hash": "63d2bd0f81884793",
    "reqs": [
     "aqa-a-level-biology:3.7.1.c"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "1ba827a58372edbd"
+   "publishedOn": "2026-12-07"
   },
   "u15-176": {
    "topic": "biology/populations-gene-pools-and-the-hardy-weinberg-principle",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "806e090e0246593a",
+   "tier": "AI-checked",
+   "hash": "828ee3efc4927b70",
    "reqs": [
     "aqa-a-level-biology:3.7.2.a",
     "aqa-a-level-biology:3.7.2.b"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "dd52c7883d67b88e"
+   "publishedOn": "2026-12-07"
   },
   "u15-177": {
    "topic": "biology/variation-natural-selection-and-types-of-selection",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "15dd7a6ac976b2e5",
+   "tier": "AI-checked",
+   "hash": "a117ca9de032adb2",
    "reqs": [
     "aqa-a-level-biology:3.7.3.a",
     "aqa-a-level-biology:3.7.3.b",
     "aqa-a-level-biology:3.7.3.e"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "a3717b91a0aa9737"
+   "publishedOn": "2026-12-07"
   },
   "u15-178": {
    "topic": "biology/speciation-and-genetic-drift",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "02347461ed62851d",
+   "tier": "AI-checked",
+   "hash": "4a27f788f28c3e1b",
    "reqs": [
     "aqa-a-level-biology:3.7.3.b",
     "aqa-a-level-biology:3.7.3.c",
     "aqa-a-level-biology:3.7.3.d",
     "aqa-a-level-biology:3.7.3.e"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "a9fbeb73c38bc043"
+   "publishedOn": "2026-12-07"
   },
   "u15-179": {
    "topic": "biology/ecosystems-niches-and-carrying-capacity",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "321cdb2d3e1e7c2f",
+   "tier": "AI-checked",
+   "hash": "1fc11bcb19889cc9",
    "reqs": [
     "aqa-a-level-biology:3.7.4.a",
     "aqa-a-level-biology:3.7.4.b",
     "aqa-a-level-biology:3.7.4.c"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "44d1e19705d2d173"
+   "publishedOn": "2026-12-07"
   },
   "u15-180": {
    "topic": "biology/estimating-population-size-and-rp12",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "Expert-reviewed",
-   "hash": "17de29e57d4471b2",
+   "tier": "AI-checked",
+   "hash": "e54ab76bad87bcfc",
    "reqs": [
     "aqa-a-level-biology:3.7.4.d",
-    "aqa-a-level-biology:3.7.4.g",
     "aqa-a-level-biology:3.7.4.RP12"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "7858fdf95b908585"
+   "publishedOn": "2026-12-07"
   },
   "u15-181": {
    "topic": "biology/succession-and-the-conservation-of-habitats",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "d95fbdcff0e3fae1",
+   "hash": "ebac065817eb9e01",
    "reqs": [
     "aqa-a-level-biology:3.7.4.e",
     "aqa-a-level-biology:3.7.4.f",

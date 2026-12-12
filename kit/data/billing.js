@@ -47,27 +47,6 @@ export const money = (pence) => `£${(pence / 100).toFixed(2)}`;
 /** The one brand line, worded the same everywhere it's used (docs/BRAND-VOICE.md, rule R65). */
 export const BRAND_LINE = "Checked packs, not generated guesses.";
 
-/**
- * "What's missing without Pro": each row is [what, on Free, on Gradify Pro], from the real Free limits
- * (FREE in kit/data/limits.js, passed in so this module needn't import it) and the Pro features (PLUS_FEATURES in
- * kit/data/plan.js). Plain and honest: the first row is what Free keeps in full, because the check is never paid for.
- * @param {{ lesson: number, flashcards: number, map: number, tool: number }} free
- */
-export function withoutPro(free) {
-  return [
-    ["Flashcards checked against your notes", "Included", "Included"],
-    ["Lessons", `${free.lesson} in each course you start`, "Every lesson in every course"],
-    ["Flashcard sets", `${free.flashcards}`, "No limit"],
-    ["Mind maps", `${free.map}`, "No limit"],
-    ["Study tools", `Each one ${free.tool} times`, "As often as you like"],
-    ["Revision planning", "You plan it yourself", "Smart Plan plans your week and keeps it on track"],
-    ["Readiness forecasts", "Not included", "Included"],
-    ["Timed exams and the full question bank", "Not included", "Included"],
-    ["Calendar sync and reminders when Gradify is closed", "Not included", "Included"],
-    ["Devices", "One study device; your work is readable everywhere", "Every device, up to date"],
-  ];
-}
-
 /** What a year costs on monthly billing, and what paying yearly saves (for a plan with a yearly price). */
 export function annualSaving(prices = PRO_PRICES) {
   const twelve = prices.month * 12, saved = twelve - prices.year;

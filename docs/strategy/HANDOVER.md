@@ -69,7 +69,7 @@ The backwards batches write their status into `docs/strategy/BACKWARDS.md`. They
 
 ## Still to do
 
-- **Combine pass across overlaps.** Bring in their exam-season prompt and keep my "What's missing without Pro" table on pricing. Check brand voice, structured data and Momentum for anything duplicated.
+- **Combine pass across overlaps (done 12 Dec).** Pricing's "What's missing without Pro" table has one source, `withoutPro()` in `kit/data/compare.js` (main's rows, each tied to a Pro feature, with "checked flashcards: included on Free" first); `kit/data/billing.js` keeps only `BRAND_LINE`. The exam-season prompt: Today and pricing use `examSeason` (`kit/app/pro-preview.js`, within 6 weeks); the Account plan panel shows main's quieter `examSeasonLine` (within 6 months, Free plan only). Momentum has one shape (`n`, `days`, `of`) in both engines.
 - **Streak wording.** It is still in about 20 files allowed by `scripts/check-copy.mjs`, plus the features pages. Clear them, then remove them from `ALLOWED`. The test fails if an entry goes stale.
 - **Diagrams still to draw.** Some chemistry lessons mark a diagram as needed. Draw them as new chemistry diagrams.
 

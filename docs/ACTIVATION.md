@@ -253,6 +253,8 @@ supabase functions deploy push-send --no-verify-jwt
 
 Check each function's environment variables first (they're listed in each function's header comment).
 
+If `push-send` was deployed before 11 Dec 2026, deploy it again: it now reads each learner's Life Admin tasks (`profiles.learner.admin`) for the Life Admin reminder. No new table, secret or migration.
+
 ## 5. Configure push
 
 Follow `docs/NOTIFICATIONS.md`:
