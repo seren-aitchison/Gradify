@@ -23,6 +23,9 @@ T: Fundamental postulate | In an isolated system at equilibrium, all accessible 
 SUM: Statistical mechanics explains thermodynamics by counting how many microstates belong to each macrostate.
 SUM: All accessible microstates are equally likely, but macrostates differ enormously in probability.
 SUM: With about 10^{23} particles the most likely macrostate is so dominant that fluctuations away from it are never seen.
+EV: established | Statistical mechanics explains thermodynamics by counting how many microstates belong to each macrostate
+SRC: OpenStax, University Physics Volume 2, section 4.7 "Entropy on a Microscopic Scale" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the fundamental postulate of statistical mechanics? | All accessible microstates of an isolated system in equilibrium are equally probable.
 Q: Why does the most probable macrostate dominate for large systems? | Its number of microstates vastly exceeds all others', so relative fluctuations scale as 1/√N.
 M1#physics-u13-01-q1: With 10 coins, the macrostate with most microstates is: | 5 heads | 10 heads | 0 heads | 1 head | C(10, 5) = 252.
@@ -55,6 +58,9 @@ T: Ergodic hypothesis | The assumption that time averages for one system equal e
 SUM: Averages over an ensemble give thermodynamic quantities.
 SUM: Different constraints such as fixed E, fixed T or fixed μ give different ensembles.
 SUM: For large N, energy fluctuations in the canonical ensemble are tiny, so canonical and microcanonical averages agree.
+EV: established | Averages over the ensemble give thermodynamic quantities
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What is the ergodic hypothesis? | That time averages over a single system's evolution equal averages over the ensemble.
 Q: Which ensemble describes a system exchanging energy and particles with a reservoir? | The grand canonical ensemble.
 M1#physics-u13-02-q1: The canonical ensemble fixes: | N, V and T | N, V and E | μ, V and T | N, p and T | Heat bath.
@@ -89,6 +95,9 @@ T: Grand canonical ensemble | A system with fixed μ, V and T that exchanges ene
 SUM: Each ensemble has its own probability rule and its own link to thermodynamics.
 SUM: In the canonical ensemble F = −k_{B}T ln Z, and the mean energy follows by differentiating ln Z.
 SUM: The partition function sums over states, not energy levels, so degenerate levels count once per state.
+EV: established | The three main ensembles each have their own probability rule and their own link to thermodynamics
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: How is free energy obtained from the canonical partition function? | F = −k_{B}T ln Z.
 Q: Why is the grand canonical ensemble convenient for quantum gases? | Particle number fluctuates, so occupation of each state can be treated independently.
 M1#physics-u13-03-q1: In the microcanonical ensemble, temperature is defined by: | 1/T = ∂S/∂E | T = ∂E/∂N | T = Z | T = −k_{B} ln Ω | From entropy.
@@ -121,6 +130,9 @@ T: Population inversion | More particles in a higher level than a lower one; nee
 SUM: In thermal equilibrium the probability of a state of energy E is proportional to e^{−E/k_{B}T}.
 SUM: Higher energy states are exponentially less populated unless k_{B}T is comparable to the energy gap.
 SUM: With degeneracies, higher levels can hold more particles if they have many more states.
+EV: established | In thermal equilibrium at temperature T, the probability of finding a system in a state of energy E is proportional to e^{−E/k_{B}T}
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What is k_{B}T at room temperature in eV? | About 0.025 eV (1/40 eV).
 Q: Why can't lasers work in thermal equilibrium? | The Boltzmann distribution always has fewer particles in higher levels; lasing needs population inversion.
 M1#physics-u13-04-q1: As T → ∞, populations of all non-degenerate states become: | Equal | Zero | Concentrated in the ground state | Inverted | e^{−E/k_{B}T} → 1.
@@ -155,6 +167,9 @@ T: Time-of-flight | Molecular beam measurements that, with rotating-disc velocit
 SUM: The Maxwell–Boltzmann distribution gives the spread of molecular speeds in a gas at temperature T.
 SUM: The speeds satisfy v_{p} < ⟨v⟩ < v_{rms} in the ratio 1 : 1.13 : 1.22.
 SUM: Higher temperature or lower mass broadens the distribution and shifts it to higher speeds.
+EV: established | The Maxwell–Boltzmann distribution gives the spread of molecular speeds in a gas at temperature T
+SRC: OpenStax, University Physics Volume 2, section 2.4 "Distribution of Molecular Speeds" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the rms speed of gas molecules? | v_{rms} = √(3k_{B}T/m).
 Q: Why does the distribution start at zero for v = 0? | The number of velocity states grows as v^{2} (shells in velocity space).
 M1#physics-u13-05-q1: Doubling the absolute temperature multiplies v_{rms} by: | √2 | 2 | 4 | 1/√2 | ∝ √T.
@@ -190,6 +205,9 @@ T: Gibbs paradox | Without the N! for indistinguishable particles, entropy is no
 SUM: The partition function encodes everything about a system in equilibrium.
 SUM: Independent parts of a system multiply their partition functions.
 SUM: For N indistinguishable classical particles Z_{N} = Z_{1}^{N}/N!.
+EV: established | Once you have the partition function, every thermodynamic quantity follows by differentiation
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: How do you get mean energy from Z? | ⟨E⟩ = −∂ln Z/∂β.
 Q: Why divide by N! for identical particles? | Swapping identical particles doesn't create a new state; omitting it gives the Gibbs paradox.
 M1#physics-u13-06-q1: For independent subsystems, partition functions: | Multiply | Add | Subtract | Are equal | Energies add, exponentials multiply.
@@ -221,6 +239,10 @@ T: Maximum entropy | Maximising S subject to fixed total probability and mean en
 SUM: Entropy is the logarithm of the number of microstates of a macrostate, S = k_{B} ln Ω.
 SUM: The second law is the statement that systems move to more probable states.
 SUM: Fluctuations lowering entropy by a macroscopic amount have probability ~e^{−|ΔS|/k_{B}} and are never observed.
+EV: established | Entropy measures how probable a macrostate is: the logarithm of its number of microstates
+SRC: OpenStax, University Physics Volume 2, section 4.7 "Entropy on a Microscopic Scale" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale
+SRC: OpenStax, College Physics 2e, section 15.7 "Statistical Interpretation of Entropy and the Second Law of Thermodynamics: The Underlying Explanation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-7-statistical-interpretation-of-entropy-and-the-second-law-of-thermodynamics-the-underlying-explanation
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: How is the second law explained statistically? | Systems evolve towards macrostates with more microstates, which are overwhelmingly more probable.
 Q: What distribution maximises entropy at fixed mean energy? | The Boltzmann distribution.
 M1#physics-u13-07-q1: For two independent systems, total entropy is: | S_{1} + S_{2} | S_{1}S_{2} | max(S_{1}, S_{2}) | ln(S_{1}S_{2}) | ln(Ω_{1}Ω_{2}).
@@ -252,6 +274,9 @@ T: Stirling's approximation | ln N! ≈ N ln N − N, excellent for large N but 
 SUM: Counting states, with combinatorics or phase-space volumes, turns microscopic models into entropy and temperature.
 SUM: In classical phase space, quantum mechanics sets the cell size h^{3} per particle.
 SUM: For two Einstein solids in contact, the total multiplicity peaks sharply where their temperatures are equal.
+EV: established | Multiplicity is the number of microstates in a macrostate
+SRC: OpenStax, University Physics Volume 2, section 4.7 "Entropy on a Microscopic Scale" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is Stirling's approximation? | ln N! ≈ N ln N − N for large N.
 Q: Why is phase space divided into cells of size h^{3} per particle? | Quantum mechanics (uncertainty) sets the minimum distinguishable volume, giving absolute entropies.
 M1#physics-u13-08-q1: Number of ways to choose 2 heads from 5 coins: | 10 | 5 | 20 | 25 | C(5, 2).
@@ -285,6 +310,9 @@ T: Dulong–Petit | The classical result that a solid has molar heat capacity 3R
 SUM: Every quadratic energy term carries ½k_{B}T on average in classical equilibrium.
 SUM: A monatomic gas has C_{V} = (3/2)R and a diatomic gas (5/2)R at room temperature.
 SUM: Equipartition is classical and fails for modes where the quantum spacing exceeds k_{B}T, as in the ultraviolet catastrophe.
+EV: established | In classical thermal equilibrium, every quadratic term in a system's energy has an average value of ½k_{B}T
+SRC: OpenStax, University Physics Volume 2, section 2.3 "Heat Capacity and Equipartition of Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State the equipartition theorem. | Each quadratic degree of freedom has average energy ½k_{B}T in classical equilibrium.
 Q: Why don't diatomic molecules' vibrations contribute to C_{V} at room temperature? | The vibrational quantum ħω is much larger than k_{B}T, so the mode is frozen out.
 M1#physics-u13-09-q1: C_{V} of a monatomic ideal gas per mole: | (3/2)R | (5/2)R | 3R | R | Three translational terms.
@@ -319,6 +347,9 @@ T: Sackur–Tetrode | The Sackur–Tetrode equation S = Nk_{B}[ln(V/(Nλ^{3})) +
 SUM: Statistical mechanics derives pV = Nk_{B}T and U = (3/2)Nk_{B}T for an ideal gas from first principles.
 SUM: A gas is classical if nλ^{3} ≪ 1; at high density or low temperature quantum statistics take over.
 SUM: Kinetic theory gives the same result and links temperature to molecular motion through ⟨½mv^{2}⟩ = (3/2)k_{B}T.
+EV: established | Statistical mechanics derives the ideal gas equation of state, its internal energy and its absolute entropy from first principles
+SRC: OpenStax, University Physics Volume 2, section 2.1 "Molecular Model of an Ideal Gas" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the Sackur–Tetrode equation? | The absolute entropy of a classical monatomic ideal gas.
 Q: What is the criterion for a gas to be treated classically? | nλ^{3} ≪ 1.
 M1#physics-u13-10-q1: The ideal gas internal energy depends on: | Temperature only | Volume only | Pressure only | Both V and T | U = (3/2)Nk_{B}T.
@@ -351,6 +382,9 @@ T: Knudsen number | Kn = λ/L; continuum flow is valid for Kn ≪ 0.01 and free 
 SUM: The mean free path controls diffusion, viscosity and thermal conduction in gases.
 SUM: Gas viscosity is independent of pressure because n rises while λ falls in proportion.
 SUM: Mean free path doesn't depend on molecular speed; it depends on density and molecular size.
+EV: established | The mean free path is the average distance a molecule travels between collisions
+SRC: OpenStax, University Physics Volume 2, section 2.2 "Pressure, Temperature, and RMS Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: How does mean free path depend on pressure? | Inversely: λ ∝ 1/p at fixed T.
 Q: Why is gas viscosity independent of pressure? | More molecules carry momentum, but each travels proportionally less far between collisions.
 M1#physics-u13-11-q1: Halving gas pressure at constant T changes λ by: | ×2 | ×1/2 | ×4 | Unchanged | λ ∝ 1/n.
@@ -384,6 +418,9 @@ T: Doppler broadening | Broadening of spectral lines because emitters move with 
 SUM: What a measurement sees depends on how it samples the Maxwell–Boltzmann distribution.
 SUM: Molecules escaping through a hole have mean kinetic energy 2k_{B}T, not 3/2 k_{B}T.
 SUM: Only molecules in the high-speed tail overcome barriers, so small changes in T change evaporation and reaction rates dramatically.
+EV: established | Molecules effusing through a hole, hitting a wall, or colliding are weighted towards faster ones
+SRC: OpenStax, University Physics Volume 2, section 2.4 "Distribution of Molecular Speeds" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What is the molecular flux on a wall? | Φ = ¼n⟨v⟩.
 Q: Why are escaping molecules on average more energetic than those in the gas? | Faster molecules reach the hole more often (flux weighting).
 M1#physics-u13-12-q1: Graham's law says effusion rate is proportional to: | 1/√m | m | √m | 1/m | Lighter effuse faster.
@@ -416,6 +453,9 @@ T: Fermi level | The electron chemical potential in a semiconductor; Fermi level
 SUM: Particles flow from high to low chemical potential, so it governs diffusion, phase equilibrium and chemical reactions.
 SUM: Equilibrium between phases or regions requires equal μ.
 SUM: Photons have μ = 0 because their number isn't conserved.
+EV: established | Particles flow from high to low chemical potential
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: Which way do particles flow in terms of chemical potential? | From high to low μ.
 Q: Why is the chemical potential of photons zero? | Photon number isn't conserved; they're freely created and absorbed.
 M1#physics-u13-13-q1: In equilibrium between liquid and vapour: | μ_{liquid} = μ_{vapour} | Densities are equal | Pressures differ | Energies are equal | Equal chemical potential.
@@ -450,6 +490,9 @@ T: Degeneracy pressure | Fermi pressure that resists compression even at T = 0.
 SUM: Fermions cannot share a quantum state and their occupation follows f(E) = 1/(e^{(E−μ)/k_{B}T} + 1).
 SUM: Electrons in metals are highly degenerate at room temperature, so only those within ~k_{B}T of E_{F} can be excited.
 SUM: Fermi pressure holds up white dwarfs and neutron stars.
+EV: established | Fermions obey the Pauli exclusion principle: no two can share a quantum state
+SRC: OpenStax, University Physics Volume 3, section 9.4 "Free Electron Model of Metals" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: What is the Fermi energy? | The energy of the highest occupied state at absolute zero.
 Q: Why is the electronic heat capacity of metals small? | Only electrons within ~k_{B}T of the Fermi energy can be excited.
 M1#physics-u13-14-q1: At T = 0, the Fermi–Dirac occupation above E_{F} is: | 0 | 1 | ½ | e^{−1} | Step function.
@@ -484,6 +527,9 @@ T: Bosonic enhancement | The probability of a boson entering a state is multipli
 SUM: Bosons follow n(E) = 1/(e^{(E−μ)/k_{B}T} − 1), which enhances crowding.
 SUM: For photons and phonons μ = 0, giving the Planck distribution.
 SUM: Bose–Einstein condensation was achieved in 1995 with rubidium and sodium at ~100 nK.
+EV: established | Bosons can pile into the same quantum state, and their occupation follows the Bose–Einstein distribution
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is Bose–Einstein condensation? | A macroscopic occupation of the lowest quantum state by bosons below a critical temperature.
 Q: What sign must E − μ have for bosons? | Positive for all states, so μ < lowest energy.
 M1#physics-u13-15-q1: The Planck distribution is Bose–Einstein with: | μ = 0 | μ = E_{F} | μ → ∞ | μ = k_{B}T | Photons.
@@ -519,6 +565,9 @@ T: Feshbach resonance | A way of tuning interactions between atoms with magnetic
 SUM: When nλ^{3} ≳ 1, quantum statistics take over and gases behave very differently from classical ones.
 SUM: Laser cooling and evaporative cooling bring atoms to ~nK in magnetic and optical traps.
 SUM: Ultracold gases are extremely dilute; it is the low temperature, not high density, that makes them quantum.
+EV: established | When particles are close compared with their thermal de Broglie wavelength, quantum statistics take over
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the condition for quantum degeneracy? | nλ^{3} ≳ 1: interparticle spacing comparable to the thermal de Broglie wavelength.
 Q: What is a Feshbach resonance used for? | Tuning the interaction strength between ultracold atoms with a magnetic field.
 M1#physics-u13-16-q1: Optical lattices are made with: | Standing waves of laser light | Crystals | Magnets only | Electric wires | Periodic light potentials.
@@ -552,6 +601,10 @@ T: Chandrasekhar limit | About 1.4 M_{⊙}: above it, relativistic electrons can
 SUM: Degeneracy pressure doesn't depend on temperature, so cooling doesn't make the star collapse.
 SUM: Pressure grows as n^{5/3} for non-relativistic electrons but only as n^{4/3} for ultra-relativistic ones, setting the Chandrasekhar limit.
 SUM: Above the Tolman–Oppenheimer–Volkoff limit of ~2–3 M_{⊙} a neutron star becomes a black hole.
+EV: established | In degenerate matter the Pauli exclusion principle, not temperature, provides most of its pressure
+SRC: OpenStax, Astronomy 2e, section 23.1 "The Death of Low-Mass Stars" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is the Chandrasekhar limit? | About 1.4 solar masses, the maximum mass of a white dwarf supported by electron degeneracy pressure.
 Q: Why do more massive white dwarfs have smaller radii? | Greater gravity compresses them until the higher degeneracy pressure balances it.
 M1#physics-u13-17-q1: Degeneracy pressure arises from: | The Pauli exclusion principle | Thermal motion | Radiation | Magnetic fields | Fermions can't share states.
@@ -585,6 +638,9 @@ T: Ultraviolet catastrophe | The classical prediction of infinite energy from gi
 SUM: Planck's explanation that energy is exchanged in quanta hf launched quantum physics.
 SUM: Wien's displacement law λ_{max}T = 2.898 × 10^{-3} m K and the Stefan–Boltzmann law follow from Planck's law.
 SUM: The cosmic microwave background at 2.725 K is the most perfect blackbody measured.
+EV: established | A blackbody absorbs all radiation and emits a spectrum fixed only by its temperature
+SRC: OpenStax, University Physics Volume 3, section 6.1 "Blackbody Radiation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What problem did Planck's quantum hypothesis solve? | The ultraviolet catastrophe in the classical theory of blackbody radiation.
 Q: State Wien's displacement law. | λ_{max}T = 2.9 × 10^{-3} m K.
 M1#physics-u13-18-q1: Doubling a blackbody's temperature multiplies its emitted power by: | 16 | 2 | 4 | 8 | T^{4}.
@@ -616,6 +672,9 @@ T: Fluctuation–dissipation theorem | The same microscopic processes that cause
 SUM: The size of fluctuations is linked to response functions like heat capacity and compressibility.
 SUM: Relative fluctuations are ~1/√N: negligible for macroscopic systems, important for nanoscale ones.
 SUM: At critical points ξ → ∞, so fluctuations become visible as critical opalescence.
+EV: established | The size of fluctuations is linked to response functions like heat capacity and compressibility
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What does the fluctuation–dissipation theorem relate? | Spontaneous fluctuations in equilibrium to the dissipative response of the system.
 Q: What happens to the correlation length at a critical point? | It diverges.
 M1#physics-u13-19-q1: Einstein's relation D = μk_{B}T links: | Diffusion and mobility | Energy and mass | Pressure and volume | Heat and work | Fluctuation–dissipation.
@@ -647,6 +706,9 @@ T: Landau theory | Expanding the free energy in the order parameter m, F(m) = F_
 SUM: Phase transitions are collective behaviour: interactions between many particles produce sudden changes in macroscopic order.
 SUM: Landau theory predicts mean-field exponents such as β = 1/2.
 SUM: Mean-field theory works better in higher dimensions; real critical exponents differ in lower dimensions.
+EV: established | Interactions between many particles produce sudden changes in macroscopic order
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is mean-field theory? | Approximating interactions by an average field produced by all other particles.
 Q: What is the Landau free energy? | An expansion of free energy in powers of the order parameter, consistent with symmetry.
 M1#physics-u13-20-q1: Mean-field theory predicts the magnetisation exponent β = : | 1/2 | 1/3 | 1 | 0 | m ∝ (T_{c} − T)^{1/2}.
@@ -678,6 +740,9 @@ T: Scale invariance | At the critical point the system looks statistically the s
 SUM: Near a continuous phase transition quantities follow power laws in the distance from the critical point.
 SUM: Universality classes are set by dimension, symmetry of the order parameter and range of interactions, not microscopic details.
 SUM: Universal exponents don't imply identical critical temperatures, which depend on microscopic details.
+EV: established | Near a continuous phase transition, physical quantities follow power laws in the distance from the critical point
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is universality? | Different systems with the same dimension and symmetry share the same critical exponents.
 Q: Which universality class contains the liquid–gas critical point? | The 3D Ising class.
 M1#physics-u13-21-q1: At a critical point the correlation length is: | Infinite | Zero | One lattice spacing | Constant | Scale invariance.
@@ -709,6 +774,9 @@ T: Transfer matrix | The method Ising used to solve the 1D model, which has no p
 SUM: The Ising model is the simplest model of a phase transition.
 SUM: Onsager's exact 2D solution gives T_{c} ≈ 2.27J/k_{B}, while mean field overestimates T_{c}.
 SUM: The same model describes binary alloys, lattice gases and Hopfield neural networks.
+EV: established | The Ising model is the simplest model of a phase transition
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: Who solved the 2D Ising model exactly? | Lars Onsager (1944).
 Q: Why is there no phase transition in the 1D Ising model at T > 0? | A domain wall costs finite energy but gains entropy ∝ ln N, so thermal fluctuations always destroy long-range order.
 M1#physics-u13-22-q1: The lattice gas model is equivalent to: | The Ising model | The ideal gas | The Einstein solid | The Debye model | Occupied/empty ↔ up/down.
@@ -742,6 +810,9 @@ T: Irrelevant variable | A perturbation that shrinks under the RG flow, such as 
 SUM: RG explains universality and critical exponents.
 SUM: Different microscopic systems flow to the same fixed point because irrelevant variables shrink.
 SUM: RG doesn't directly give T_{c} accurately; its strength is exponents and universality.
+EV: established | The renormalisation group explains universality and critical exponents
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What is a fixed point in RG? | A set of couplings unchanged by coarse-graining: a scale-invariant state, like a critical point.
 Q: How does the RG explain universality? | Microscopic differences are irrelevant perturbations that shrink under coarse-graining, so different systems flow to the same fixed point.
 M1#physics-u13-23-q1: Asymptotic freedom means the strong coupling: | Weakens at high energy | Strengthens at high energy | Is constant | Vanishes at low energy | QCD's running coupling.
@@ -773,6 +844,9 @@ T: Conformal invariance | The extension of scale invariance that often holds at 
 SUM: Statistical field theory describes systems near critical points by continuous fields instead of individual particles.
 SUM: Rotating real time to imaginary time turns the quantum path integral into a Boltzmann weight.
 SUM: Continuous field descriptions describe universal, not microscopic, behaviour.
+EV: established | Statistical field theory describes systems near critical points by continuous fields instead of individual particles
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What connects statistical field theory to quantum field theory? | Wick rotation to imaginary time maps quantum amplitudes to Boltzmann weights.
 Q: What is the upper critical dimension for the Ising universality class? | Four.
 M1#physics-u13-24-q1: Lattice QCD calculations use: | Monte Carlo on a Euclidean (imaginary-time) lattice | Perturbation theory only | Experiment only | Classical mechanics | Statistical-mechanics methods.
@@ -807,6 +881,9 @@ T: Critical slowing down | The growth of correlation times between samples near 
 SUM: Monte Carlo methods use random sampling to estimate averages in systems with too many states to enumerate.
 SUM: Statistical error falls as 1/√(number of independent samples).
 SUM: A run that hasn't equilibrated, or whose samples are strongly correlated, gives misleadingly small error bars.
+EV: established | The Metropolis algorithm samples states with Boltzmann probabilities
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the Metropolis acceptance rule? | Accept downhill moves; accept uphill moves with probability e^{−ΔE/k_{B}T}.
 Q: What is critical slowing down? | The divergence of correlation times near critical points, making local Monte Carlo updates inefficient.
 M1#physics-u13-25-q1: Metropolis Monte Carlo samples states according to: | The Boltzmann distribution | A uniform distribution | Energy order | Time evolution | By detailed balance.
@@ -842,6 +919,9 @@ T: Green–Kubo relations | Transport coefficients from integrals of equilibrium
 SUM: Nonequilibrium statistical mechanics connects microscopic dynamics to transport laws and the arrow of time.
 SUM: The H-theorem's irreversibility comes from the molecular chaos assumption, not from reversible microscopic laws.
 SUM: Fluctuation theorems are exact for small systems far from equilibrium.
+EV: established | Nonequilibrium statistical mechanics connects microscopic dynamics to transport laws
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: What is the Langevin equation? | An equation of motion with a friction force plus a random fluctuating force, describing Brownian motion.
 Q: What do Green–Kubo relations give? | Transport coefficients from time integrals of equilibrium correlation functions.
 M1#physics-u13-26-q1: Boltzmann's H-theorem shows: | Entropy increases in a dilute gas | Energy decreases | Momentum is not conserved | Temperature is constant | With molecular chaos.

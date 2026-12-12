@@ -23,6 +23,9 @@ T: Conventional current | Current taken to flow from + to −; electrons move th
 SUM: In metals current is carried by electrons drifting slowly through the lattice.
 SUM: A lamp lights instantly because the electric field travels at near the speed of light.
 SUM: Current isn't used up in a component; energy is what's transferred.
+EV: established | Electric current is the rate of flow of charge
+SRC: OpenStax, University Physics Volume 2, section 9.1 "Electrical Current" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Define current. | The rate of flow of charge, I = dQ/dt.
 Q: Why does a lamp light immediately when drift speeds are so slow? | The electric field propagates at near the speed of light, starting electrons moving everywhere at once.
 M1#physics-u16-01-q1: 3 A for 2 minutes transfers: | 360 C | 6 C | 1.5 C | 180 C | Q = It.
@@ -56,6 +59,9 @@ T: Matthiessen's rule | Impurities add a residual resistivity that remains even 
 SUM: In metals, resistance rises with temperature because lattice vibrations scatter electrons.
 SUM: In semiconductors and NTC thermistors, resistance falls with temperature as more carriers are freed.
 SUM: Stretching a wire to twice its length at the same volume quadruples its resistance.
+EV: established | Resistivity is the material property behind resistance, independent of shape and size
+SRC: OpenStax, University Physics Volume 2, section 9.3 "Resistivity and Resistance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: How does resistance depend on a wire's length and area? | R = ρL/A.
 Q: Why does metal resistance rise with temperature? | Increased lattice vibrations scatter electrons more often.
 M1#physics-u16-02-q1: Doubling a wire's diameter changes its resistance by: | ×1/4 | ×1/2 | ×2 | ×4 | A ∝ d^{2}.
@@ -92,6 +98,9 @@ T: Four-wire | Kelvin measurement that removes lead resistance for low resistanc
 SUM: Ohm's law holds for metals and resistors, but many components are non-ohmic.
 SUM: For an ohmic conductor the gradient of V against I is the resistance.
 SUM: V = IR defines resistance at a point; Ohm's law is the claim that R stays constant.
+EV: established | The current through a conductor is proportional to the voltage across it, at constant temperature
+SRC: OpenStax, University Physics Volume 2, section 9.4 "Ohm's Law" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: State Ohm's law. | For a conductor at constant temperature, current is proportional to potential difference.
 Q: Why is a filament lamp non-ohmic? | Its temperature, and so resistance, increases with current.
 M1#physics-u16-03-q1: Which component is ohmic? | A metal resistor at constant temperature | A diode | A filament lamp | An LED | Linear I–V.
@@ -122,6 +131,9 @@ T: Mobility | μ = v_{d}/E = qτ/m, the drift velocity per unit field.
 SUM: Conductivity spans over 30 orders of magnitude.
 SUM: In semiconductors both electrons and holes conduct: σ = e(nμ_{n} + pμ_{p}).
 SUM: Metals have huge carrier densities but modest mobilities.
+EV: established | Conductivity is the reciprocal of resistivity
+SRC: OpenStax, University Physics Volume 2, section 9.2 "Model of Conduction in Metals" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-2-model-of-conduction-in-metals
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: How is conductivity related to carrier density and mobility? | σ = nqμ.
 Q: What is mobility? | Drift speed per unit electric field.
 M1#physics-u16-04-q1: The SI unit of conductivity is: | S m^{-1} | Ω m | Ω | A | Siemens per metre.
@@ -159,6 +171,9 @@ T: Potential divider | Series resistors giving V_{out} = V_{in}R_{2}/(R_{1} + R_
 SUM: In parallel the total resistance is less than the smallest branch.
 SUM: Connecting a load in parallel with R_{2} lowers a potential divider's output.
 SUM: Adding resistors in parallel decreases total resistance and increases total current drawn.
+EV: established | Components in series share the same current; in parallel they share the same voltage
+SRC: OpenStax, University Physics Volume 2, section 10.2 "Resistors in Series and Parallel" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: How do resistors combine in parallel? | Reciprocals add: 1/R = Σ1/R_{i}.
 Q: Why are house circuits wired in parallel? | Each appliance gets the full voltage and can be switched independently.
 M1#physics-u16-05-q1: Two 10 Ω resistors in parallel: | 5 Ω | 20 Ω | 10 Ω | 100 Ω | Halved.
@@ -196,6 +211,9 @@ T: Nodal analysis | Solving for unknown node voltages with one equation per node
 SUM: Kirchhoff's laws express conservation of charge and energy in circuits.
 SUM: A negative answer means the current flows the other way.
 SUM: Going through a resistor along the current is a drop; through a cell from − to + is a rise.
+EV: established | Kirchhoff's laws express conservation of charge and energy in circuits
+SRC: OpenStax, University Physics Volume 2, section 10.3 "Kirchhoff's Rules" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What does Kirchhoff's junction law express? | Conservation of charge.
 Q: What does Kirchhoff's loop law express? | Conservation of energy: the sum of EMFs equals the sum of potential drops around a loop.
 M1#physics-u16-06-q1: Currents of 3 A and 2 A enter a junction; 4 A leaves on one wire. The other wire carries: | 1 A out | 1 A in | 9 A | 5 A | Charge conservation.
@@ -228,6 +246,9 @@ T: Capacity | The charge a battery can deliver, in A h; energy = capacity × vol
 SUM: Despite the name, EMF is not a force.
 SUM: EMF describes energy supplied, while p.d. is energy transferred from electrical to other forms per coulomb.
 SUM: With current flowing, terminal p.d. is lower than EMF because of internal resistance.
+EV: established | Electromotive force is the energy a source gives each coulomb of charge passing through it
+SRC: OpenStax, University Physics Volume 2, section 10.1 "Electromotive Force" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Define EMF. | The energy converted into electrical energy per unit charge by a source.
 Q: How is a cell's EMF related to its chemistry? | ε = −ΔG/(nF), from the free energy change of the cell reaction.
 M1#physics-u16-07-q1: EMF is measured in: | Volts | Newtons | Amperes | Joules | J C^{-1}.
@@ -264,6 +285,9 @@ T: Maximum power transfer | Load power is greatest when R = r, at only 50% effic
 SUM: A graph of V against I has intercept ε and gradient −r.
 SUM: Impedance matching is used in audio and radio, not in power grids.
 SUM: A battery's internal resistance rises as it ages and gets cold.
+EV: established | Every real source has internal resistance, so its terminal voltage drops when it supplies current
+SRC: OpenStax, College Physics 2e, section 21.2 "Electromotive Force: Terminal Voltage" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: Why does terminal voltage fall when more current is drawn? | More voltage is dropped across the internal resistance.
 Q: When is maximum power delivered to a load? | When the load resistance equals the source's internal resistance.
 M1#physics-u16-08-q1: A V–I graph for a cell has intercept 9 V and gradient −2 Ω. The internal resistance is: | 2 Ω | 9 Ω | 4.5 Ω | 18 Ω | Gradient = −r.
@@ -299,6 +323,9 @@ T: Fuse | A device rated just above normal current that protects wiring from ove
 SUM: For fixed power, raising V lowers I so wire losses I^{2}R fall as 1/V^{2}.
 SUM: Transformers step the voltage back down for homes.
 SUM: For fixed voltage, lower resistance means more power.
+EV: established | Electrical power is the rate at which energy is transferred by a current
+SRC: OpenStax, University Physics Volume 2, section 9.5 "Electrical Energy and Power" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power
+SRC: OpenStax, College Physics 2e, section 20.4 "Electric Power and Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy
 Q: Give three formulas for electrical power. | P = IV = I^{2}R = V^{2}/R.
 Q: Why is electricity transmitted at high voltage? | Lower current for the same power reduces I^{2}R losses.
 M1#physics-u16-09-q1: A 60 W lamp at 230 V draws: | 0.26 A | 3.8 A | 13.8 A | 0.026 A | I = P/V.
@@ -332,6 +359,9 @@ T: Star–delta | Transforms converting three resistors in a triangle to three i
 SUM: Points at equal potential can be joined without changing currents.
 SUM: Balancing a bridge measures an unknown resistance independent of the supply voltage.
 SUM: Only combine resistors as parallel if both ends of each join the same two nodes.
+EV: established | When resistor networks can't be simplified, Kirchhoff's laws always work
+SRC: OpenStax, University Physics Volume 2, section 10.2 "Resistors in Series and Parallel" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: When is a Wheatstone bridge balanced? | When R_{1}/R_{2} = R_{3}/R_{4}, so no current flows through the detector.
 Q: How does symmetry simplify networks? | Points at equal potential can be connected or separated without changing any currents.
 M1#physics-u16-10-q1: In a balanced bridge, the current through the galvanometer is: | Zero | Maximum | Equal to the supply current | Negative | Equal potentials.
@@ -367,6 +397,9 @@ T: Half-life | t_{1/2} = RC ln 2 ≈ 0.69RC.
 SUM: Voltage and charge follow exponential curves with time constant RC.
 SUM: After 1τ a capacitor is 63% charged and after 5τ over 99%.
 SUM: Charging current is largest at the start and falls to zero.
+EV: established | Voltage and charge follow exponential curves with time constant RC
+SRC: OpenStax, University Physics Volume 2, section 10.5 "RC Circuits" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits
+SRC: OpenStax, College Physics 2e, section 21.6 "DC Circuits Containing Resistors and Capacitors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/21-6-dc-circuits-containing-resistors-and-capacitors
 Q: What is the time constant of an RC circuit? | τ = RC: the time to fall to 1/e (37%) of the initial value when discharging.
 Q: How long does a capacitor take to charge nearly fully? | About 5RC.
 M1#physics-u16-11-q1: After one time constant of charging, V reaches: | 63% of ε | 37% | 50% | 100% | 1 − 1/e.
@@ -407,6 +440,9 @@ T: High-pass | An RC filter with output across R that passes above f_{c} and blo
 SUM: Time-domain exponentials and frequency-domain filters are two views of one system.
 SUM: Above f_{c} a low-pass filter falls at −20 dB per decade.
 SUM: RC circuits smooth ripple, couple signals between stages and set timing.
+EV: established | RC circuits combine resistors and capacitors to shape signals
+SRC: OpenStax, University Physics Volume 2, section 10.5 "RC Circuits" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What is the cut-off frequency of an RC filter? | f_{c} = 1/(2πRC).
 Q: What's the capacitive reactance? | X_{C} = 1/(ωC).
 M1#physics-u16-12-q1: A capacitor's reactance at high frequency is: | Small | Large | Zero at DC | Independent of frequency | X_{C} ∝ 1/f.
@@ -446,6 +482,9 @@ T: Flyback diode | A diode across a relay coil that gives the current a path whe
 SUM: In an RL circuit current rises and falls exponentially with time constant L/R.
 SUM: Interrupting inductor current makes dI/dt huge, so back EMF can reach kilovolts.
 SUM: Inductors resist changes in current, not current itself.
+EV: established | In an RL circuit, current rises and falls exponentially with time constant L/R
+SRC: OpenStax, University Physics Volume 2, section 14.4 "RL Circuits" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits
+SRC: OpenStax, College Physics 2e, section 23.10 "RL Circuits" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/23-10-rl-circuits
 Q: What is the time constant of an RL circuit? | τ = L/R.
 Q: Why are flyback diodes placed across relay coils? | To give the coil's current a safe path when switched off, preventing a large voltage spike.
 M1#physics-u16-13-q1: The energy stored in a 2 H inductor carrying 3 A is: | 9 J | 6 J | 18 J | 3 J | ½LI^{2}.
@@ -482,6 +521,9 @@ T: Quality factor | Q = (1/R)√(L/C) for a series circuit.
 SUM: Energy sloshes between the capacitor's electric field and the inductor's magnetic field.
 SUM: L acts like mass, R like friction and 1/C like a spring constant.
 SUM: With no resistance an LC circuit would oscillate forever.
+EV: established | Energy sloshes between the capacitor's electric field and the inductor's magnetic field, so the circuit oscillates
+SRC: OpenStax, University Physics Volume 2, section 14.6 "RLC Series Circuits" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/14-6-rlc-series-circuits
+SRC: OpenStax, University Physics Volume 2, section 14.5 "Oscillations in an LC Circuit" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/14-5-oscillations-in-an-lc-circuit
 Q: What is the natural frequency of an LC circuit? | ω_{0} = 1/√(LC).
 Q: What mechanical system is the RLC circuit analogous to? | A damped mass–spring oscillator.
 M1#physics-u16-14-q1: Increasing R in a series RLC circuit makes Q: | Smaller | Larger | Unchanged | Infinite | Q ∝ 1/R.
@@ -519,6 +561,10 @@ T: Ringing | Oscillation after a step, as on fast digital lines with parasitic L
 SUM: For DC steady state, capacitors act as open circuits and inductors as shorts.
 SUM: Total response is transient plus steady state: x(t) = x_{∞} + (x_{0} − x_{∞})e^{−t/τ}.
 SUM: Capacitor voltage and inductor current are continuous; capacitor current and inductor voltage can jump.
+EV: established | A transient is a circuit's temporary response when something changes suddenly
+SRC: OpenStax, University Physics Volume 2, section 10.5 "RC Circuits" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits
+SRC: OpenStax, University Physics Volume 2, section 14.4 "RL Circuits" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: Which quantities can't change instantaneously in circuits? | Capacitor voltage and inductor current.
 Q: What makes up the full response after a change? | The decaying transient plus the steady-state response.
 M1#physics-u16-15-q1: At DC steady state, a capacitor behaves like: | An open circuit | A short circuit | A resistor | An inductor | No current flows.
@@ -551,6 +597,9 @@ T: Three-phase power | Three sinusoids 120° apart, giving constant total power.
 SUM: AC is used for mains because transformers can easily change its voltage.
 SUM: UK mains is 230 V rms at 50 Hz, with a peak of 325 V.
 SUM: Oscilloscopes show peak values while meters show rms values.
+EV: established | Alternating current reverses direction periodically, usually sinusoidally
+SRC: OpenStax, University Physics Volume 2, section 15.1 "AC Sources" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-1-ac-sources
+SRC: OpenStax, College Physics 2e, section 20.5 "Alternating Current versus Direct Current" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current
 Q: Why is AC used for power distribution? | Transformers can efficiently step its voltage up and down.
 Q: What is three-phase power? | Three AC supplies 120° apart, giving constant total power and efficient motors.
 M1#physics-u16-16-q1: UK mains frequency is: | 50 Hz | 60 Hz | 230 Hz | 100 Hz | Standard.
@@ -584,6 +633,9 @@ T: Power factor | cos φ in P_{avg} = V_{rms}I_{rms} cos φ.
 SUM: For a sinusoid V_{rms} = V_{0}/√2.
 SUM: Different waveforms have different rms values, such as V_{0} for a square wave.
 SUM: The average voltage of a sine is zero, so rms is the meaningful measure for power.
+EV: established | The rms value is the steady DC value that would deliver the same average power to a resistor
+SRC: OpenStax, University Physics Volume 2, section 15.4 "Power in an AC Circuit" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-4-power-in-an-ac-circuit
+SRC: OpenStax, College Physics 2e, section 20.5 "Alternating Current versus Direct Current" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current
 Q: Define the rms value of an AC voltage. | The square root of the mean of the squared voltage; the DC equivalent for heating.
 Q: What is the power factor? | cos φ, the fraction of apparent power that's real power.
 M1#physics-u16-17-q1: A sine wave with peak 10 V has rms: | 7.07 V | 10 V | 5 V | 14.1 V | /√2.
@@ -616,6 +668,9 @@ T: Reactance | Frequency-dependent opposition from an inductor (X_{L} = ωL) or 
 SUM: In a capacitor current leads voltage by 90°; in an inductor voltage leads current.
 SUM: Reactances store and return energy; only R dissipates it.
 SUM: Impedances don't add as plain numbers unless they're in phase.
+EV: established | Impedance generalises resistance to AC
+SRC: OpenStax, College Physics 2e, section 23.11 "Reactance, Inductive and Capacitive" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/23-11-reactance-inductive-and-capacitive
+SRC: OpenStax, University Physics Volume 2, section 15.3 "RLC Series Circuits with AC" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac
 Q: What is the reactance of a capacitor? | X_{C} = 1/(ωC).
 Q: Which component makes current lead the voltage? | A capacitor.
 M1#physics-u16-18-q1: The reactance of a 0.1 H inductor at 50 Hz is: | 31 Ω | 5 Ω | 0.1 Ω | 314 Ω | 2π × 50 × 0.1.
@@ -648,6 +703,9 @@ T: Reference | The phasor drawn first: current in a series circuit, voltage in a
 SUM: Adding sinusoids of the same frequency means adding phasors as vectors.
 SUM: In a series RLC circuit V_{L} is 90° ahead of I and V_{C} 90° behind.
 SUM: Component voltages in an AC circuit can exceed the supply.
+EV: established | Phasors represent sinusoidal quantities as rotating arrows: length for amplitude, angle for phase
+SRC: OpenStax, University Physics Volume 2, section 15.2 "Simple AC Circuits" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits
+SRC: OpenStax, University Physics Volume 2, section 15.3 "RLC Series Circuits with AC" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac
 Q: What is a phasor? | A complex number (rotating vector) representing a sinusoid's amplitude and phase.
 Q: In a series circuit, which phasor is used as the reference? | The current, since it's common to all components.
 M1#physics-u16-19-q1: In a series RLC phasor diagram, V_{L} and V_{C} point: | In opposite directions | The same direction | Perpendicular | Along I | ±90° from I.
@@ -682,6 +740,9 @@ T: Tank circuit | A parallel resonant circuit used in oscillators, with maximum 
 SUM: Resonance lets circuits pick out one frequency, as in radio tuners.
 SUM: At series resonance the voltage across L or C is Q times the supply voltage.
 SUM: High Q resonance needs components rated for large voltages.
+EV: established | A series RLC circuit resonates when the inductive and capacitive reactances cancel
+SRC: OpenStax, University Physics Volume 2, section 15.5 "Resonance in an AC Circuit" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What happens to impedance at series resonance? | It's minimum, equal to R.
 Q: What is the bandwidth of a resonant circuit? | Δω = ω_{0}/Q.
 M1#physics-u16-20-q1: At series resonance, current and voltage are: | In phase | 90° apart | 180° apart | Zero | Reactances cancel.
@@ -719,6 +780,9 @@ T: Step-up | A transformer with N_{s} > N_{p}, raising voltage and lowering curr
 SUM: Transformers only work with changing current, since DC gives no changing flux.
 SUM: Large power transformers reach over 99% efficiency.
 SUM: Transformers don't create power: stepping voltage up steps current down.
+EV: established | A transformer changes AC voltage using electromagnetic induction between two coils on an iron core
+SRC: OpenStax, University Physics Volume 2, section 15.6 "Transformers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers
+SRC: OpenStax, College Physics 2e, section 23.7 "Transformers" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/23-7-transformers
 Q: State the transformer equation. | V_{s}/V_{p} = N_{s}/N_{p}.
 Q: Why are transformer cores laminated? | To reduce eddy-current losses.
 M1#physics-u16-21-q1: A transformer with 100 primary and 2000 secondary turns on 12 V AC gives: | 240 V | 0.6 V | 12 V | 2400 V | ×20.
@@ -752,6 +816,9 @@ T: Bridge | A full-wave rectifier of four diodes, losing ~1.4 V from the peak.
 SUM: A smoothing capacitor charges at peaks and supplies current between them.
 SUM: Larger C or higher frequency means less ripple.
 SUM: Each silicon diode in the conducting path drops about 0.7 V.
+EV: established | Rectification converts AC into DC using diodes, which conduct one way only
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: Why does full-wave rectification give less ripple than half-wave? | The capacitor is recharged twice per cycle (ripple at 2f).
 Q: What does a smoothing capacitor do? | Stores charge at the peaks and supplies current between them, reducing ripple.
 M1#physics-u16-22-q1: A bridge rectifier uses: | Four diodes | One diode | Two transistors | A capacitor only | Full-wave.
@@ -786,6 +853,9 @@ T: Active filters | Filters using op-amps that can amplify and avoid inductors.
 SUM: Filters pass some frequencies and block others.
 SUM: Gain in dB is 20 log_{10}|H|.
 SUM: Every real filter shifts phase as well as amplitude.
+EV: established | Filters pass some frequencies and block others
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: OpenStax, College Physics 2e, section 23.11 "Reactance, Inductive and Capacitive" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/23-11-reactance-inductive-and-capacitive
 Q: What is a notch filter used for? | Removing a narrow band of frequencies, like mains hum.
 Q: How steeply does an nth-order filter roll off? | About 20n dB per decade.
 M1#physics-u16-23-q1: A Butterworth filter is designed for: | A maximally flat passband | The steepest roll-off | Perfect phase | Amplification only | Flat response.
@@ -818,6 +888,9 @@ T: Loading | The change a meter makes to the circuit it measures.
 SUM: Measuring accurately means connecting instruments so they disturb the circuit as little as possible.
 SUM: The volt is defined from the Josephson effect and the ohm from the quantum Hall effect.
 SUM: Never connect an ammeter in parallel across a voltage source.
+EV: established | A meter should be connected so it disturbs the circuit as little as possible
+SRC: OpenStax, University Physics Volume 2, section 10.4 "Electrical Measuring Instruments" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments
+SRC: OpenStax, College Physics 2e, section 21.4 "DC Voltmeters and Ammeters" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters
 Q: Why should voltmeters have high resistance? | To draw negligible current and not change the circuit's voltages.
 Q: What is four-wire measurement? | Separate leads carry current and sense voltage, eliminating lead resistance errors.
 M1#physics-u16-24-q1: An ammeter is connected: | In series | In parallel | Either | Across the supply | Same current flows through.
@@ -851,6 +924,9 @@ T: Mesh analysis | Solving for unknown loop currents with KVL in each mesh.
 SUM: Systematic methods solve any linear circuit.
 SUM: The same methods work with complex impedances and phasors in AC circuits.
 SUM: Superposition works for currents and voltages but not for power.
+EV: established | Nodal and mesh analysis, superposition, and source transformations solve any linear circuit
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: OpenStax, University Physics Volume 2, section 10.3 "Kirchhoff's Rules" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules
 Q: What is the principle of superposition in circuits? | In a linear circuit, the response to several sources equals the sum of responses to each source acting alone.
 Q: When is nodal analysis preferable? | When the circuit has fewer nodes than meshes, often with many parallel branches.
 M1#physics-u16-25-q1: In superposition, an inactive voltage source is replaced by: | A short circuit | An open circuit | A resistor of 1 Ω | A capacitor | Ideal source has zero internal resistance.
@@ -884,6 +960,9 @@ T: Norton equivalent | A current source I_{N} (the short-circuit current) with p
 SUM: Any linear network seen from two terminals behaves like a single source with a resistance.
 SUM: Maximum power transfer occurs when R_{L} = R_{Th}.
 SUM: Thevenin equivalents only describe behaviour at the terminals.
+EV: established | Any linear network seen from two terminals behaves like a single voltage source with a series resistance
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: OpenStax, University Physics Volume 2, section 10.3 "Kirchhoff's Rules" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules
 Q: How do you find the Thevenin resistance? | Turn off all independent sources and find the resistance between the terminals (or V_{oc}/I_{sc}).
 Q: How are Thevenin and Norton equivalents related? | Same resistance; V_{Th} = I_{N}R_{Th}.
 M1#physics-u16-26-q1: A network's open-circuit voltage is 10 V and short-circuit current 2 A. R_{Th} = ? | 5 Ω | 20 Ω | 10 Ω | 0.2 Ω | V_{oc}/I_{sc}.
@@ -918,6 +997,9 @@ T: Voltage follower | A unity-gain op-amp circuit that buffers a high-impedance 
 SUM: With negative feedback, simple resistor networks make an op-amp amplify, add, integrate and filter precisely.
 SUM: A non-inverting amplifier has gain G = 1 + R_{f}/R_{1}.
 SUM: The virtual short only holds with negative feedback and when the output isn't saturated.
+EV: established | An op-amp is a high-gain differential amplifier on a chip
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is the gain of an inverting amplifier? | −R_{f}/R_{in}.
 Q: What is a voltage follower used for? | Buffering: high input impedance, low output impedance, gain 1.
 M1#physics-u16-27-q1: An inverting amplifier with R_{f} = 50 kΩ, R_{in} = 5 kΩ has gain: | −10 | 10 | −11 | 11 | −R_{f}/R_{in}.
@@ -954,6 +1036,10 @@ T: CMOS | Logic pairing n- and p-type MOSFETs, drawing power only when switching
 SUM: Diodes and transistors give one-way flow, amplification and switching.
 SUM: In a bipolar transistor a small base current controls a large collector current.
 SUM: Always use a current-limiting resistor with an LED.
+EV: established | Semiconductor devices, chiefly diodes and transistors, control current in ways resistors can't
+SRC: OpenStax, University Physics Volume 3, section 9.7 "Semiconductor Devices" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is the forward voltage of a silicon diode? | About 0.6–0.7 V.
 Q: Why does CMOS logic use little power when idle? | Only one of each complementary transistor pair conducts, so there's no static current path.
 M1#physics-u16-28-q1: In a BJT, collector current is controlled by: | Base current | Collector voltage only | Emitter resistance | Temperature only | I_{C} = βI_{B}.

@@ -23,6 +23,10 @@ T: Speed of sound | v = √(K/ρ) in fluids; 343 m s^-1 in air at 20 °C, rising
 SUM: Sound is a longitudinal pressure wave of compressions and rarefactions travelling through a medium.
 SUM: Its speed depends on the medium's stiffness and density, and in gases on temperature.
 SUM: The pressure wave is 90° out of phase with the displacement wave.
+EV: established | Sound is a longitudinal pressure wave of compressions and rarefactions travelling through a medium.
+SRC: OpenStax, University Physics Volume 1, section 17.1 "Sound Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves
+SRC: OpenStax, University Physics Volume 1, section 17.2 "Speed of Sound" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Why is sound faster in helium than in air? | Helium's molar mass is much lower, so v = √(γRT/M) is larger.
 Q: How are pressure and displacement waves related in sound? | They're 90° out of phase: pressure extremes occur where displacement is zero.
 M1#physics-u11-01-q1: Sound travels fastest in: | Steel | Air | Water | Vacuum | High stiffness.
@@ -53,6 +57,9 @@ T: Threshold of hearing | About 2 × 10^-5 Pa or 10^-12 W m^-2 at 1 kHz.
 SUM: Sound can be measured by its pressure amplitude or its intensity, power per unit area.
 SUM: The two are related through the medium's acoustic impedance, I = p0^2/(2ρv).
 SUM: The ear spans 10^12 in intensity, hence logarithmic scales.
+EV: established | Sound can be measured by its pressure amplitude or its intensity, power per unit area.
+SRC: OpenStax, University Physics Volume 1, section 17.3 "Sound Intensity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What is the threshold of hearing in intensity? | About 10^{-12} W m^{-2}.
 Q: How does sound intensity relate to pressure amplitude? | I = p_{0}^{2}/(2ρv), proportional to pressure amplitude squared.
 M1#physics-u11-02-q1: Doubling pressure amplitude multiplies intensity by: | 4 | 2 | √2 | 8 | I ∝ p^{2}.
@@ -86,6 +93,10 @@ T: dB(A) | A level weighting frequencies like the ear at moderate levels, used i
 SUM: The decibel scale measures sound level logarithmically, compressing a trillion-fold range into 0–120 dB.
 SUM: +10 dB is 10 times the intensity, and +3 dB doubles intensity.
 SUM: Decibels don't add arithmetically: 80 dB + 80 dB = 83 dB.
+EV: established | The decibel scale measures sound level logarithmically, compressing a trillion-fold range into 0–120 dB.
+SRC: OpenStax, University Physics Volume 1, section 17.3 "Sound Intensity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity
+SRC: OpenStax, College Physics 2e, section 17.3 "Sound Intensity and Sound Level" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What intensity change does +10 dB represent? | A tenfold increase.
 Q: What does two equal sources add to the level? | 3 dB.
 M1#physics-u11-03-q1: A sound at 70 dB has an intensity of: | 10^{-5} W m^{-2} | 70 W m^{-2} | 10^{-7} W m^{-2} | 7 × 10^{-12} W m^{-2} | I = 10^{-12} × 10^{7}.
@@ -118,6 +129,9 @@ T: Octave | A frequency ratio of 2.
 SUM: Pitch, loudness and timbre correspond roughly, but not exactly, to frequency, intensity and spectrum.
 SUM: The ear is most sensitive at 2–5 kHz because of ear canal resonance.
 SUM: Doubling intensity doesn't double perceived loudness; you need about 10 times the intensity.
+EV: established | Pitch, loudness and timbre correspond roughly, but not exactly, to frequency, intensity and spectrum.
+SRC: OpenStax, University Physics Volume 1, section 17.5 "Sources of Musical Sound" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-5-sources-of-musical-sound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What sets the timbre of a note? | Its spectrum of harmonics and how it changes over time, especially the attack.
 Q: What is the missing fundamental effect? | Perceiving the pitch of a fundamental that isn't present, from the spacing of its harmonics.
 M1#physics-u11-04-q1: An octave above 300 Hz is: | 600 Hz | 450 Hz | 900 Hz | 150 Hz | Ratio 2.
@@ -151,6 +165,9 @@ T: Spectrograms | Displays of frequency against time, with intensity as brightne
 SUM: A frequency spectrum shows how much of each frequency a sound contains.
 SUM: Musical notes have line spectra of harmonics; noises have broad, continuous spectra.
 SUM: Helium raises formants, not the pitch, so the timbre shifts.
+EV: established | A frequency spectrum shows how much of each frequency a sound contains.
+SRC: OpenStax, University Physics Volume 1, section 17.5 "Sources of Musical Sound" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-5-sources-of-musical-sound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What are formants? | Resonance peaks of the vocal tract that shape vowel sounds.
 Q: What is pink noise? | Noise with equal power per octave.
 M1#physics-u11-05-q1: A click has a spectrum that is: | Broad and continuous | A single line | Harmonics only | Zero | Short in time.
@@ -186,6 +203,10 @@ T: Inharmonicity | Overtones stretched sharper than true harmonics, as in slight
 SUM: Harmonics are whole-number multiples of the fundamental; overtones are any frequencies above it.
 SUM: Strings and open pipes have all harmonics; closed pipes have odd harmonics only.
 SUM: For a closed pipe the first overtone is the 3rd harmonic, not the 2nd.
+EV: established | Harmonics are whole-number multiples of the fundamental; overtones are any frequencies above it.
+SRC: OpenStax, University Physics Volume 1, section 17.5 "Sources of Musical Sound" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-5-sources-of-musical-sound
+SRC: OpenStax, College Physics 2e, section 17.5 "Sound Interference and Resonance: Standing Waves in Air Columns" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What is the difference between a harmonic and an overtone? | Harmonics are integer multiples of the fundamental; overtones are any resonances above it.
 Q: Why are octaves and fifths consonant? | Their harmonics coincide frequently (ratios 2:1 and 3:2).
 M1#physics-u11-06-q1: A closed pipe with fundamental 100 Hz has first overtone at: | 300 Hz | 200 Hz | 150 Hz | 400 Hz | Odd harmonics only.
@@ -217,6 +238,10 @@ T: Helmholtz resonators | Bottle-like resonators with f = (v/2π)√(A/(VL)).
 SUM: Air in a tube resonates where standing sound waves fit its length.
 SUM: Open ends are displacement antinodes and closed ends are nodes.
 SUM: Using two resonance lengths, λ = 2(L2 − L1) cancels the end correction.
+EV: established | Air in a tube resonates where standing sound waves fit its length.
+SRC: OpenStax, University Physics Volume 1, section 17.4 "Normal Modes of a Standing Sound Wave" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave
+SRC: OpenStax, College Physics 2e, section 17.5 "Sound Interference and Resonance: Standing Waves in Air Columns" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Why use two resonances to measure the speed of sound? | The difference removes the unknown end correction.
 Q: What is a Helmholtz resonator? | A cavity with a neck, where air in the neck oscillates on the "spring" of the cavity air.
 M1#physics-u11-07-q1: An open pipe 0.5 m long (v = 340) has fundamental: | 340 Hz | 170 Hz | 680 Hz | 85 Hz | v/2L.
@@ -247,6 +272,9 @@ T: Overblow | Blowing harder to make a wind instrument jump to higher harmonics.
 SUM: Every instrument couples a vibrating source to a resonator and a radiator.
 SUM: A clarinet, closed–open, has odd harmonics and sounds an octave lower than a flute of similar length.
 SUM: Players change pitch through string length, tension or mass, or by opening tone holes.
+EV: established | Every instrument couples a vibrating source to a resonator and a radiator.
+SRC: OpenStax, University Physics Volume 1, section 17.5 "Sources of Musical Sound" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-5-sources-of-musical-sound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Why does a clarinet sound an octave lower than a flute of similar length? | It acts as a pipe closed at one end, with fundamental v/4L instead of v/2L.
 Q: How does a guitarist raise a string's pitch? | Shorten its vibrating length, increase tension, or use a lighter string.
 M1#physics-u11-08-q1: Tightening a guitar string makes its pitch: | Higher | Lower | Unchanged | Disappear | f ∝ √T.
@@ -282,6 +310,10 @@ T: Redshift | z = Δλ/λ ≈ v/c, the Doppler shift of light from receding gala
 SUM: The Doppler effect is the change in observed frequency when source and observer move relative to each other.
 SUM: Approaching sounds are higher-pitched and receding ones lower.
 SUM: The pitch from an approaching source is constant, then drops as the source passes.
+EV: established | The Doppler effect is the change in observed frequency when source and observer move relative to each other.
+SRC: OpenStax, University Physics Volume 1, section 17.7 "The Doppler Effect" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect
+SRC: OpenStax, College Physics 2e, section 17.4 "Doppler Effect and Sonic Booms" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Why is the Doppler formula for sound asymmetric between moving source and moving observer? | Sound travels through a medium, so motion relative to the medium matters.
 Q: How is the Doppler effect used in medicine? | Doppler ultrasound measures blood flow speed from frequency shifts of echoes.
 M1#physics-u11-09-q1: A source moves away. The observed frequency is: | Lower | Higher | Unchanged | Zero | Wavelengths stretched.
@@ -314,6 +346,9 @@ T: Path difference | The difference in distance from two sources; nλ gives loud
 SUM: Overlapping coherent sounds reinforce or cancel at different places, and nearly equal frequencies beat.
 SUM: Noise cancellation works best for steady, low-frequency noise.
 SUM: Noise cancellation redirects energy rather than destroying it.
+EV: established | Overlapping coherent sounds reinforce or cancel at different places, and nearly equal frequencies beat.
+SRC: OpenStax, University Physics Volume 1, section 17.6 "Beats" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-6-beats
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Why does active noise cancellation work best at low frequencies? | Long wavelengths make the anti-noise easy to align in time and space.
 Q: What happens if stereo speakers are wired out of phase? | Bass cancels, especially between them.
 M1#physics-u11-10-q1: Two speakers in phase; path difference 2λ. At that point: | Constructive interference | Destructive | Beats | Silence | Whole number of wavelengths.
@@ -346,6 +381,9 @@ T: Impedance matching | Matching Z between media, for example with quarter-wave 
 SUM: Acoustic impedance is the product of a medium's density and sound speed.
 SUM: The impedance difference between two media decides how much sound reflects at the boundary.
 SUM: Air–tissue reflection is about 99.9%, so gel is essential in ultrasound.
+EV: established | Acoustic impedance is the product of a medium's density and sound speed.
+SRC: OpenStax, College Physics 2e, section 17.7 "Ultrasound" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Define acoustic impedance. | Z = ρv, density times speed of sound.
 Q: Why does the middle ear need to match impedance? | Air and cochlear fluid differ hugely in impedance; without matching most sound would reflect.
 M1#physics-u11-11-q1: Sound passing from air to water mostly: | Reflects | Transmits | Is absorbed | Speeds up without reflection | Huge impedance mismatch.
@@ -379,6 +417,9 @@ T: Mass law | Transmission loss rises about 6 dB per doubling of wall mass or fr
 SUM: When sound hits a surface, some reflects, some is absorbed and some is transmitted.
 SUM: Hard smooth surfaces reflect strongly; soft porous materials absorb, especially high frequencies.
 SUM: Foam on a wall improves acoustics but does little to stop sound passing through.
+EV: established | When sound hits a surface, some reflects, some is absorbed and some is transmitted.
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is the absorption coefficient? | The fraction of incident sound energy absorbed by a surface.
 Q: What is the mass law? | Sound transmission loss through a wall increases about 6 dB per doubling of its mass per area.
 M1#physics-u11-12-q1: Which absorbs high frequencies best? | Thick porous foam | Concrete | Glass | Steel | Porous absorbers.
@@ -412,6 +453,9 @@ T: Sabins | Units of total absorption A = Σα_iS_i, in m^2.
 SUM: Reverberation is the persistence of sound in a room as countless reflections decay.
 SUM: Its duration should be long for organ music and short for lecture rooms and studios.
 SUM: People absorb sound, so seats are designed to absorb like audiences.
+EV: established | Reverberation is the persistence of sound in a room as countless reflections decay.
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What does RT_{60} measure? | The time for sound to decay by 60 dB after the source stops.
 Q: State Sabine's formula. | RT_{60} = 0.161V/A.
 M1#physics-u11-13-q1: Adding carpets and curtains to a room: | Reduces reverberation time | Increases it | Has no effect | Makes echoes | More absorption.
@@ -447,6 +491,9 @@ T: Focusing | Concentration of sound by concave surfaces, creating hot spots and
 SUM: Architectural acoustics designs spaces so sound is clear, balanced and free of defects.
 SUM: It balances reverberation, reflections, diffusion, background noise and insulation.
 SUM: Adding absorption isn't always the answer; a good hall needs reflective surfaces placed correctly.
+EV: established | Architectural acoustics designs spaces so sound is clear, balanced and free of defects.
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What is a flutter echo? | A rapid series of echoes between parallel reflective surfaces.
 Q: Why are early lateral reflections valued in concert halls? | They increase clarity and a sense of envelopment.
 M1#physics-u11-14-q1: Concave surfaces in a hall tend to: | Focus sound into hot spots | Spread it evenly | Absorb it | Reduce reverberation | Like a curved mirror.
@@ -481,6 +528,9 @@ T: Lithotripsy | Using focused shock waves to break kidney stones.
 SUM: Ultrasound is sound above 20 kHz, whose short wavelengths suit imaging inside the body.
 SUM: Higher frequency gives better resolution but less penetration.
 SUM: Ultrasound can't image through air or bone well because of huge impedance mismatches.
+EV: established | Ultrasound is sound above 20 kHz, whose short wavelengths suit imaging inside the body.
+SRC: OpenStax, College Physics 2e, section 17.7 "Ultrasound" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: How is depth found in ultrasound imaging? | From the echo time: d = vt/2.
 Q: What trade-off sets ultrasound frequency choice? | Higher frequency gives better resolution but less penetration.
 M1#physics-u11-15-q1: Ultrasound is sound above: | 20 kHz | 20 Hz | 2 MHz | 200 kHz | Upper limit of hearing.
@@ -511,6 +561,9 @@ T: Lamb wave | The pressure pulse from Hunga Tonga's eruption, which circled Ear
 SUM: Infrasound is sound below about 20 Hz that travels enormous distances with little absorption.
 SUM: Volcanoes, storms, meteors and explosions produce it, and the CTBTO uses it to detect nuclear explosions.
 SUM: Infrasound isn't inaudible because it's quiet; the ear's sensitivity drops sharply below 20 Hz.
+EV: established | Infrasound is sound below about 20 Hz that travels enormous distances with little absorption.
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: Why does infrasound travel so far? | Atmospheric absorption is very low at low frequencies.
 Q: Give a use of infrasound monitoring. | Detecting nuclear tests, volcanic eruptions or meteors.
 M1#physics-u11-16-q1: Infrasound is sound below about: | 20 Hz | 20 kHz | 200 Hz | 2 Hz | Lower limit of hearing.
@@ -541,6 +594,9 @@ T: Sonar equation | A balance of source level, transmission loss, target strengt
 SUM: Sonar uses sound in water because light and radio waves are absorbed quickly in seawater.
 SUM: Absorption rises steeply with frequency, so low frequencies reach far and high frequencies give detail.
 SUM: Accurate ranging needs the sound-speed profile, which varies with temperature, salinity and depth.
+EV: established | Sonar uses sound in water because light and radio waves are absorbed quickly in seawater.
+SRC: OpenStax, College Physics 2e, section 17.7 "Ultrasound" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Why is sound used underwater rather than radio or light? | Seawater absorbs EM waves strongly but transmits sound over long distances.
 Q: What is passive sonar? | Listening for sounds emitted by targets, without transmitting.
 M1#physics-u11-17-q1: An echo from a submarine returns in 4 s. Distance (v = 1500)? | 3 km | 6 km | 1.5 km | 12 km | d = vt/2.
@@ -571,6 +627,9 @@ T: Pressure nodes | Points of a standing wave where small objects are trapped, �
 SUM: Intense standing sound waves can hold small objects suspended at their pressure nodes.
 SUM: Nodes are λ/2 apart, about 4.3 mm at 40 kHz.
 SUM: Acoustic levitation needs very high sound levels of about 150–160 dB.
+EV: established | Intense standing sound waves can hold small objects suspended at their pressure nodes.
+SRC: OpenStax, University Physics Volume 1, section 17.4 "Normal Modes of a Standing Sound Wave" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Where are particles trapped in an acoustic levitator? | Near pressure nodes of the standing wave.
 Q: Why is containerless processing useful? | It avoids contamination and nucleation from container walls.
 M1#physics-u11-18-q1: Trapping positions in an acoustic standing wave are separated by: | λ/2 | λ | λ/4 | 2λ | Node spacing.
@@ -605,6 +664,9 @@ T: Equivalent continuous level | L_eq, the steady level with the same energy as 
 SUM: Noise is unwanted sound, and long-term exposure damages hearing and health.
 SUM: Each +3 dB halves the safe exposure time.
 SUM: Hearing damage is cumulative and painless at first, and by the time it's noticed it's permanent.
+EV: established | Noise is unwanted sound, and long-term exposure damages hearing and health.
+SRC: OpenStax, College Physics 2e, section 17.6 "Hearing" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-6-hearing
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What is the 3 dB exchange rate? | Each 3 dB increase halves the permissible exposure time.
 Q: Name non-auditory effects of chronic noise. | Sleep disturbance, stress, raised blood pressure, cardiovascular disease, learning impairment.
 M1#physics-u11-19-q1: Which reduces traffic noise at the receiver? | A noise barrier | A louder engine | A smaller window | Faster driving | Path control.
@@ -637,6 +699,9 @@ T: Critical bands | About 25 overlapping frequency bands in which the ear analys
 SUM: The ear and brain aren't a neutral microphone: they compress loudness, mask quiet sounds and locate sources.
 SUM: MP3 and AAC remove sounds the ear can't detect because of masking.
 SUM: Perceived loudness, pitch and timbre depend on context and listener.
+EV: established | The ear and brain aren't a neutral microphone: they compress loudness, mask quiet sounds and locate sources.
+SRC: OpenStax, College Physics 2e, section 17.6 "Hearing" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-6-hearing
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What is auditory masking? | A loud sound making quieter sounds at nearby frequencies inaudible.
 Q: How does lossy audio compression exploit psychoacoustics? | It discards sounds masked by louder ones.
 M1#physics-u11-20-q1: The cochlea separates frequencies: | Along the basilar membrane | In the eardrum | In the ear canal | In the brain only | Place coding.
@@ -671,6 +736,9 @@ T: Syrinx | The vocal organ of birds, which can make two notes at once.
 SUM: Animals use sound to navigate, hunt, attract mates and warn each other, from infrasound to ultrasound.
 SUM: Bats and toothed whales analyse echoes for range, size, texture and motion.
 SUM: Human noise from shipping and construction interferes with animal communication.
+EV: established | Animals use sound to navigate, hunt, attract mates and warn each other, from infrasound to ultrasound.
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: How do bats judge the distance to prey? | From the delay between their call and the returning echo.
 Q: What is passive acoustic monitoring? | Using recordings of animal sounds to study populations and ecosystems without disturbing them.
 M1#physics-u11-21-q1: Which animal echolocates? | Dolphin | Elephant | Cricket | Humpback whale (song) | Toothed whales use clicks.

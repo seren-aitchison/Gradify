@@ -26,6 +26,9 @@ T: Subject | The quantity isolated on one side of a rearranged equation, as in v
 SUM: Keep the equation balanced by doing the same operation to both sides and undoing operations in reverse order.
 SUM: Solving with symbols lets you check dimensions, spot limiting cases and reuse the result.
 SUM: Never cancel terms across a sum: (a + b)/a is not b.
+EV: established | Keep the equation balanced by doing the same operation to both sides and undoing operations in reverse order.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: What is a^{m} × a^{n}? | a^{m+n}.
 Q: Why solve symbolically before substituting numbers? | It allows dimension checks, limiting-case checks and reuse, and avoids rounding errors.
 M1#physics-u02-01-q1: Rearrange T = 2π√(l/g) for g. | g = 4π^{2}l/T^{2} | g = 2πl/T | g = 4π^{2}T^{2}/l | g = l/(2πT)^{2} | Square both sides: T^{2} = 4π^{2}l/g, so g = 4π^{2}l/T^{2}.
@@ -56,6 +59,9 @@ T: Inequality | A statement that one expression is bigger than another, used for
 SUM: Equations express laws; inequalities express limits, conditions and bounds.
 SUM: Multiplying or dividing an inequality by a negative number reverses it.
 SUM: Check each root physically: a negative time or a speed above c is usually rejected.
+EV: established | Equations express laws; inequalities express limits, conditions and bounds.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: What does a negative discriminant mean? | The quadratic has no real roots (two complex conjugate roots).
 Q: What happens to an inequality when you multiply both sides by −1? | It reverses direction.
 M1#physics-u02-02-q1: Solve 3 − 2x > 7. | x < −2 | x > −2 | x < 2 | x > 2 | −2x > 4; dividing by −2 reverses: x < −2.
@@ -85,6 +91,9 @@ T: Independent | Equations where none is a multiple or combination of the others
 SUM: You need as many independent equations as unknowns.
 SUM: Two linear equations are two lines: one intersection, parallel lines or identical lines.
 SUM: Kirchhoff's laws, collisions and equilibrium all produce simultaneous equations.
+EV: established | You need as many independent equations as unknowns.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: How many independent equations do you need for n unknowns? | n.
 Q: What does it mean geometrically when two linear equations have no solution? | Their lines are parallel.
 M1#physics-u02-03-q1: Solve x + y = 10, x − y = 4. | x = 7, y = 3 | x = 6, y = 4 | x = 3, y = 7 | x = 5, y = 5 | Add: 2x = 14.
@@ -119,6 +128,9 @@ T: Period | The time 2π/ω for one cycle of a circular function; the frequency 
 SUM: Sine and cosine of a continuous angle describe every oscillation and wave.
 SUM: Adding two sinusoids of the same frequency gives another sinusoid with R = √(a^{2} + b^{2}).
 SUM: Calculus results such as d(sin x)/dx = cos x only hold in radians.
+EV: established | Sine and cosine of a continuous angle describe every oscillation and wave.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: Why are oscillations sinusoidal? | They are projections of uniform circular motion, and they solve ẍ = −ω^{2}x.
 Q: Express a sin ωt + b cos ωt as one sinusoid. | R sin(ωt + φ) with R = √(a^{2} + b^{2}) and tan φ = b/a.
 M1#physics-u02-04-q1: How many radians is 45°? | π/4 | π/2 | π/8 | 1/4 | 45° = 180°/4 = π/4.
@@ -151,6 +163,9 @@ T: Half-life | t_{1/2} = ln 2/λ, the time for a decaying quantity to halve.
 SUM: Exponentials describe anything whose rate of change is proportional to its size.
 SUM: A straight line on a ln-y plot means y = Ae^{kx}; a straight line on a log-log plot means y = Ax^{n}.
 SUM: Logarithms turn multiplication into addition and compress huge ranges.
+EV: established | Exponentials describe anything whose rate of change is proportional to its size.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: How do you test whether data follow y = Ae^{kx}? | Plot ln y against x; a straight line means yes, with gradient k and intercept ln A.
 Q: What fraction remains after one time constant? | 1/e ≈ 0.37.
 M1#physics-u02-05-q1: What is the half-life if λ = 0.0693 s^{-1}? | 10 s | 0.0693 s | 6.93 s | 100 s | t_{1/2} = ln 2/λ = 0.693/0.0693 = 10 s.
@@ -184,6 +199,9 @@ T: Impedance | Complex resistance in AC circuits: Z_{R} = R, Z_{L} = iωL, Z_{C}
 SUM: A complex number z = x + iy is a point in a plane and can be written as re^{iθ}.
 SUM: Multiplying complex numbers multiplies moduli and adds arguments.
 SUM: With A e^{iωt}, d/dt becomes multiplication by iω and differential equations become algebra.
+EV: established | A complex number z = x + iy is a point in a plane and can be written as re^{iθ}.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: State Euler's formula. | e^{iθ} = cos θ + i sin θ.
 Q: What does multiplying two complex numbers do to their moduli and arguments? | Multiplies the moduli and adds the arguments.
 M1#physics-u02-06-q1: What is |3 − 4i|? | 5 | 7 | 1 | 25 | √(9 + 16) = 5.
@@ -218,6 +236,10 @@ T: Cross product | A vector of size AB sin θ, direction by the right-hand rule;
 SUM: Resolving vectors into perpendicular components turns 2D and 3D problems into independent 1D ones.
 SUM: Work, power and flux are dot products; torque, angular momentum and magnetic force are cross products.
 SUM: The physics doesn't depend on the choice of axes, only the algebra does.
+EV: established | Resolving vectors into perpendicular components turns 2D and 3D problems into independent 1D ones.
+SRC: OpenStax, University Physics Volume 1, section 2.2 "Coordinate Systems and Components of a Vector" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector
+SRC: OpenStax, University Physics Volume 1, section 2.3 "Algebra of Vectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/2-3-algebra-of-vectors
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: When is the dot product of two non-zero vectors zero? | When they are perpendicular.
 Q: Give three physical quantities defined by cross products. | Torque r × F, angular momentum r × p, magnetic force qv × B.
 M1#physics-u02-07-q1: What is (2, 3, 0)·(4, −1, 5)? | 5 | 8 | 13 | 3 | 8 − 3 + 0 = 5.
@@ -250,6 +272,9 @@ T: Hermitian | A matrix equal to its conjugate transpose, A = A†, which guaran
 SUM: A matrix represents a linear map such as a rotation or a system of equations.
 SUM: Ax = b has a unique solution if and only if det A is not zero.
 SUM: Matrix multiplication isn't commutative: in general AB ≠ BA.
+EV: established | A matrix represents a linear map such as a rotation or a system of equations.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: When does a square matrix have no inverse? | When its determinant is zero.
 Q: What does the determinant of a 2×2 matrix tell you geometrically? | The factor by which it scales areas (and whether it flips orientation, if negative).
 M1#physics-u02-08-q1: What is det [[3, 2], [1, 4]]? | 10 | 14 | 11 | 5 | 3 × 4 − 2 × 1 = 10.
@@ -280,6 +305,9 @@ T: Galilean transformation | x' = x − vt, t' = t: the rule relating coordinate
 SUM: A coordinate system needs an origin, axes and a scale.
 SUM: Physical laws must take the same form in all equivalent frames.
 SUM: Lengths and dot products are invariant under rotation; components are not.
+EV: established | A coordinate system needs an origin, axes and a scale.
+SRC: OpenStax, University Physics Volume 1, section 2.2 "Coordinate Systems and Components of a Vector" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is the difference between a frame of reference and a coordinate system? | A frame is a physical state of motion of the observer; coordinates are a way of labelling points within it.
 Q: What is a right-handed coordinate system? | One where x × y = z (curl the fingers of the right hand from x to y; the thumb points along z).
 M1#physics-u02-09-q1: Which quantity is invariant under rotation of the axes? | The length of a vector | Its x-component | Its angle to the x-axis | Its y-component | Rotation changes components but not magnitudes.
@@ -311,6 +339,10 @@ T: Azimuth | The angle φ measured from +x, from 0 to 2π, in spherical and cyli
 SUM: Cartesian coordinates suit boxes; cylindrical suit wires; spherical suit point charges, planets and atoms.
 SUM: Unit vectors in curvilinear coordinates change direction from point to point.
 SUM: The factor r^{2} sin θ in the spherical volume element is easy to forget.
+EV: established | Cartesian coordinates suit boxes; cylindrical suit wires; spherical suit point charges, planets and atoms.
+SRC: OpenStax, University Physics Volume 1, section 2.2 "Coordinate Systems and Components of a Vector" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the volume element in spherical coordinates? | dV = r^{2} sin θ dr dθ dφ.
 Q: Which coordinates suit the field of a long straight wire? | Cylindrical.
 M1#physics-u02-10-q1: Convert the point (r, θ) = (2, π/3) to Cartesian. | (1, √3) | (√3, 1) | (2, 1) | (1, 2) | x = 2 cos 60° = 1; y = 2 sin 60° = √3.
@@ -342,6 +374,9 @@ T: Linear approximation | δy ≈ (dy/dx) δx, the basis of uncertainty propagat
 SUM: Velocity is the derivative of position, acceleration of velocity, and force of momentum.
 SUM: At a stationary point dy/dx = 0; the second derivative decides maximum or minimum.
 SUM: The gradient of a graph has units, not just a number.
+EV: established | Velocity is the derivative of position, acceleration of velocity, and force of momentum.
+SRC: OpenStax, University Physics Volume 1, section 3.2 "Instantaneous Velocity and Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: How is force related to potential energy in 1D? | F = −dU/dx.
 Q: What is the chain rule? | dy/dx = (dy/du)(du/dx).
 M1#physics-u02-11-q1: Differentiate y = 3 sin(2x). | 6 cos(2x) | 3 cos(2x) | −6 cos(2x) | 6 sin(2x) | Chain rule: 3 × 2 cos(2x).
@@ -373,6 +408,9 @@ T: Fundamental theorem of calculus | ∫ from a to b of f(x) dx = F(b) − F(a).
 SUM: Integration adds up infinitely many small pieces and reverses differentiation.
 SUM: Displacement, work, impulse and charge are integrals of velocity, force and current.
 SUM: Areas below the axis count as negative.
+EV: established | Integration adds up infinitely many small pieces and reverses differentiation.
+SRC: OpenStax, University Physics Volume 1, section 3.6 "Finding Velocity and Displacement from Acceleration" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is the physical meaning of the area under a velocity–time graph? | The displacement.
 Q: What is integration by parts? | ∫u v' dx = uv − ∫u' v dx.
 M1#physics-u02-12-q1: ∫_{0}^{2} 3x^{2} dx = ? | 8 | 12 | 6 | 4 | [x^{3}]_{0}^{2} = 8.
@@ -405,6 +443,9 @@ T: Total differential | df = (∂f/∂x)dx + (∂f/∂y)dy.
 SUM: A partial derivative measures change with one variable while the others are held fixed.
 SUM: Mixed partials are equal for smooth functions, which gives the Maxwell relations.
 SUM: (∂U/∂T)_{V} and (∂U/∂T)_{P} differ, so say what is held constant.
+EV: established | A partial derivative measures change with one variable while the others are held fixed.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What does ∂f/∂x mean? | The rate of change of f with x, with all other variables held constant.
 Q: Write the total differential of f(x, y). | df = (∂f/∂x)dx + (∂f/∂y)dy.
 M1#physics-u02-13-q1: f = x^{2}y^{3}. What is ∂f/∂y? | 3x^{2}y^{2} | 2xy^{3} | 6xy^{2} | x^{2}y^{3} | Treat x as a constant.
@@ -438,6 +479,9 @@ T: Linear | An ODE where y and its derivatives appear only to the first power, n
 SUM: Newton's second law and the equations for circuits, decay, cooling and oscillation are ODEs.
 SUM: An nth-order ODE needs n constants, fixed by initial conditions.
 SUM: Without an analytic solution, solve an ODE numerically with Euler or Runge–Kutta.
+EV: established | Newton's second law and the equations for circuits, decay, cooling and oscillation are ODEs.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What makes an ODE linear? | The unknown and its derivatives appear only to the first power and are not multiplied together.
 Q: How many initial conditions does a second-order ODE need? | Two (e.g. initial position and velocity).
 M1#physics-u02-14-q1: What is the order of d^{2}x/dt^{2} + 3 dx/dt = 0? | Second | First | Third | Zero | The highest derivative is the second.
@@ -470,6 +514,9 @@ T: Green's function | The response to a point source, from which the response to
 SUM: The great field equations of physics are PDEs.
 SUM: The wave equation is hyperbolic, the heat equation parabolic and Laplace's equation elliptic.
 SUM: Boundary and initial conditions pick the physical solution from infinitely many.
+EV: established | The great field equations of physics are PDEs.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: Which PDE governs diffusion and heat flow? | ∂u/∂t = D∇^{2}u.
 Q: What is separation of variables? | Assuming a product solution such as X(x)T(t) so the PDE splits into ODEs.
 M1#physics-u02-15-q1: Which is Laplace's equation? | ∇^{2}φ = 0 | ∂φ/∂t = ∇^{2}φ | ∂^{2}φ/∂t^{2} = ∇^{2}φ | ∇φ = 0 | It describes potentials in charge-free regions.
@@ -502,6 +549,9 @@ T: Particular integral | One solution of the driven equation, added to the compl
 SUM: Most of physics reduces to first- and second-order linear ODEs.
 SUM: For constant coefficients try e^{λt} and solve aλ^{2} + bλ + c = 0.
 SUM: A driven solution is the complementary function plus a particular integral; the transient dies away.
+EV: established | Most of physics reduces to first- and second-order linear ODEs.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the integrating factor for dy/dx + P(x)y = Q(x)? | e^{∫P dx}.
 Q: What does the general solution of a driven linear ODE consist of? | The complementary function (homogeneous solution) plus a particular integral.
 M1#physics-u02-16-q1: Solve dy/dt = −3y with y(0) = 2. | y = 2e^{−3t} | y = −3e^{2t} | y = 2 − 3t | y = 2e^{3t} | Separable: y = y_{0}e^{−3t}.
@@ -532,6 +582,9 @@ T: Neumann | A boundary condition that fixes the derivative, such as an insulate
 SUM: Conditions on the boundaries or at the starting time pick out the solution for the actual system.
 SUM: A string fixed at both ends allows only wavelengths λ_{n} = 2L/n.
 SUM: Quantisation in quantum mechanics is a boundary-condition effect.
+EV: established | Conditions on the boundaries or at the starting time pick out the solution for the actual system.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is a Dirichlet boundary condition? | One that fixes the value of the solution on the boundary.
 Q: Why are energies in a box quantised? | Only standing waves that fit the boundary conditions (zero at the walls) are allowed.
 M1#physics-u02-17-q1: How many conditions fix the solution of ẍ = −ω^{2}x? | 2 | 1 | 3 | 0 | Second order: two constants.
@@ -568,6 +621,9 @@ T: Gibbs phenomenon | The roughly 9% overshoot of a Fourier series at a jump.
 SUM: A Taylor series approximates a smooth function near a point by a polynomial.
 SUM: Any smooth potential near a minimum is approximately quadratic, which is why SHM is everywhere.
 SUM: A symmetric square wave contains odd harmonics with amplitudes ∝ 1/n.
+EV: established | A Taylor series approximates a smooth function near a point by a polynomial.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: Why are small oscillations about any equilibrium simple harmonic? | The Taylor expansion of the potential about a minimum is quadratic to leading order.
 Q: Which harmonics does a symmetric square wave contain? | Odd harmonics only, with amplitude ∝ 1/n.
 M1#physics-u02-18-q1: What is the binomial approximation to (1 + x)^{-1/2} for small x? | 1 − x/2 | 1 + x/2 | 1 − 2x | 1 + 2x | (1 + x)^{n} ≈ 1 + nx with n = −1/2.
@@ -600,6 +656,9 @@ T: Nyquist frequency | Half the sampling rate; higher frequencies alias into low
 SUM: The Fourier transform breaks a signal into a continuous spectrum of frequencies.
 SUM: A Gaussian transforms to a Gaussian, and convolution becomes multiplication.
 SUM: With p = ħk, Δx Δk ≳ 1 becomes the uncertainty principle.
+EV: established | The Fourier transform breaks a signal into a continuous spectrum of frequencies.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the Fourier transform of a Gaussian? | Another Gaussian (narrow in one domain means wide in the other).
 Q: How is the uncertainty principle related to Fourier transforms? | A wave packet localised in x must contain a spread of wavenumbers, Δx Δk ≳ 1, and p = ħk.
 M1#physics-u02-19-q1: Convolution in the time domain corresponds to what in the frequency domain? | Multiplication | Addition | Differentiation | Convolution | The convolution theorem.
@@ -630,6 +689,9 @@ T: Partial fractions | Splitting F(s) into simple terms that can be inverted usi
 SUM: The Laplace transform turns linear ODEs with initial conditions into algebra.
 SUM: Poles with negative real part decay, so the system is stable.
 SUM: The Laplace transform only uses t ≥ 0 and is built for initial-value problems.
+EV: established | The Laplace transform turns linear ODEs with initial conditions into algebra.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the Laplace transform of f'(t)? | sF(s) − f(0).
 Q: What do the poles of a transfer function tell you? | The system's natural modes; poles in the left half-plane mean stable, decaying behaviour.
 M1#physics-u02-20-q1: What is the Laplace transform of e^{−3t}? | 1/(s + 3) | 1/(s − 3) | 3/s | s/(s + 3) | e^{at} → 1/(s − a) with a = −3.
@@ -664,6 +726,9 @@ T: Hessian | The matrix of second derivatives used to classify stationary points
 SUM: Multivariable calculus extends derivatives and integrals to fields, thermodynamic states and distributions.
 SUM: When changing coordinates in a multiple integral, don't forget the Jacobian.
 SUM: The Gaussian integral of e^{−ax^{2}} over all x is √(π/a).
+EV: established | Multivariable calculus extends derivatives and integrals to fields, thermodynamic states and distributions.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the Jacobian used for? | Scaling area or volume elements when changing variables in a multiple integral.
 Q: What is ∫_{−∞}^{∞} e^{−x^{2}} dx? | √π.
 M1#physics-u02-21-q1: What is ∫_{0}^{1}∫_{0}^{2} xy dx dy? | 1 | 2 | 0.5 | 4 | ∫x dx from 0 to 2 = 2; ∫y dy from 0 to 1 = 1/2; product 1.
@@ -697,6 +762,9 @@ T: Laplacian | ∇^{2}f = ∇·∇f.
 SUM: Gradient, divergence and curl describe how fields vary, spread out and swirl.
 SUM: Conservative fields have zero curl, and curls have no divergence.
 SUM: Gradient acts on scalars; divergence and curl act on vectors.
+EV: established | Gradient, divergence and curl describe how fields vary, spread out and swirl.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What does the divergence of a vector field measure? | The net outflow (source strength) per unit volume at a point.
 Q: What property does a conservative field have? | Zero curl; it can be written as the gradient of a potential.
 M1#physics-u02-22-q1: What is ∇(x^{2} + y^{2})? | (2x, 2y, 0) | 2x + 2y | (x, y, 0) | 0 | Take each partial derivative.
@@ -727,6 +795,9 @@ T: Flux | The surface integral of F·dA; only the component normal to the surfac
 SUM: Line, surface and volume integrals add up work, flux and total charge.
 SUM: For a conservative field ∮F·dl = 0.
 SUM: The flux of a point charge's field through a sphere is Q/ε_{0}, independent of r: Gauss's law.
+EV: established | Line, surface and volume integrals add up work, flux and total charge.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What does the line integral ∫F·dl represent for a force? | The work done by the force along the path.
 Q: What is ∮F·dl for a conservative field? | Zero.
 M1#physics-u02-23-q1: A uniform field of 5 N C^{-1} passes at 60° to the normal through a 2 m^{2} flat surface. What is the flux? | 5 N m^{2} C^{-1} | 10 N m^{2} C^{-1} | 8.7 N m^{2} C^{-1} | 0 | Φ = EA cos 60° = 5 × 2 × 0.5.
@@ -757,6 +828,9 @@ T: Stokes' theorem | The flux of ∇×F through a surface equals the circulation
 SUM: The theorems connect what happens inside a region to what happens on its boundary.
 SUM: All three are versions of the fundamental theorem of calculus.
 SUM: Gauss's and Ampère's laws follow by integrating ∇·E and ∇×B.
+EV: established | The theorems connect what happens inside a region to what happens on its boundary.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: State the divergence theorem. | The volume integral of ∇·F equals the outward flux of F through the closed bounding surface.
 Q: State Stokes' theorem. | The flux of ∇×F through a surface equals the circulation of F round its boundary.
 M1#physics-u02-24-q1: Which theorem turns ∇·E = ρ/ε_{0} into Gauss's law in integral form? | The divergence theorem | Stokes' theorem | The gradient theorem | Green's second identity | Integrate over a volume and convert to a surface flux.
@@ -789,6 +863,9 @@ T: Characteristic equation | det(A − λI) = 0, solved for the eigenvalues.
 SUM: An eigenvector keeps its direction and is only scaled by the eigenvalue.
 SUM: The sum of eigenvalues is the trace and their product is the determinant.
 SUM: Normal modes, quantum energy levels and principal axes are all eigenproblems.
+EV: established | An eigenvector keeps its direction and is only scaled by the eigenvalue.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the characteristic equation? | det(A − λI) = 0.
 Q: Why must quantum energy levels be real? | The Hamiltonian is Hermitian, and Hermitian operators have real eigenvalues.
 M1#physics-u02-25-q1: The eigenvalues of [[4, 0], [0, 7]] are: | 4 and 7 | 0 and 11 | 28 | 4 and 0 | A diagonal matrix's eigenvalues are its diagonal entries.
@@ -822,6 +899,9 @@ T: Kronecker delta | δ_{ij}, equal to 1 if i = j and 0 otherwise.
 SUM: Scalars are rank 0, vectors rank 1, and rank-2 tensors relate one vector to another.
 SUM: The inertia tensor means L need not be parallel to ω.
 SUM: A tensor equation true in one coordinate system is true in all.
+EV: established | Scalars are rank 0, vectors rank 1, and rank-2 tensors relate one vector to another.
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What does the summation convention mean? | Any index repeated in a term is summed over all its values.
 Q: Why can angular momentum point in a different direction from angular velocity? | The inertia tensor I_{ij} relates them, and it isn't a multiple of the identity unless the body is symmetric enough.
 M1#physics-u02-26-q1: What is δ_{ii} in 3D? | 3 | 1 | 0 | 9 | Summed over i: 1 + 1 + 1.
@@ -856,6 +936,9 @@ T: Central limit theorem | The sum of many independent random variables tends to
 SUM: A probability distribution describes how likely each outcome is.
 SUM: For a normal distribution about 68% lies within ±1σ and 95% within ±2σ.
 SUM: The Poisson σ = √N applies to raw counts, not to rates.
+EV: established | A probability distribution describes how likely each outcome is.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is the standard deviation of a Poisson distribution with mean λ? | √λ.
 Q: What fraction of a normal distribution lies within ±2σ of the mean? | About 95%.
 M1#physics-u02-27-q1: Which distribution describes the number of decays detected in a fixed time? | Poisson | Normal only | Uniform | Exponential | Independent random events in a fixed interval are Poisson-distributed.
@@ -891,6 +974,9 @@ T: Weighted mean | Average of results weighted by 1/σ_{i}^{2}.
 SUM: Statistics turns repeated measurements into a best estimate and an honest uncertainty.
 SUM: Adding uncertainties linearly overestimates them when errors are independent, so add in quadrature.
 SUM: Two values agree if their difference is within about 2 combined standard uncertainties.
+EV: established | Statistics turns repeated measurements into a best estimate and an honest uncertainty.
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: How do fractional uncertainties combine for a product of independent quantities? | In quadrature: (σ_{z}/z)^{2} = (σ_{x}/x)^{2} + (σ_{y}/y)^{2}.
 Q: What is the fractional uncertainty in x^{3} if x has 2%? | 6%.
 M1#physics-u02-28-q1: Why use n − 1 in the sample standard deviation? | The mean was estimated from the same data, using up one degree of freedom | It's a rounding convention | To make s larger for safety | It only matters for n = 1 | Bessel's correction gives an unbiased variance estimate.
@@ -923,6 +1009,9 @@ T: Symplectic | Describes integrators like Verlet/leapfrog that conserve energy 
 SUM: Numerical methods turn calculus into arithmetic a computer can do.
 SUM: Simpson's rule error scales as h^{4}, the trapezium rule as h^{2}.
 SUM: Always check conserved quantities: Euler orbits spiral outwards.
+EV: established | Numerical methods turn calculus into arithmetic a computer can do.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: Why is the Euler method poor for orbits? | It doesn't conserve energy, so orbits spiral outward over time.
 Q: How does the error of Simpson's rule scale with step size h? | As h^{4}.
 M1#physics-u02-29-q1: Which method is symplectic and good for long orbital simulations? | Velocity Verlet (leapfrog) | Forward Euler | Bisection | Trapezium rule | Symplectic integrators keep energy errors bounded.
@@ -955,6 +1044,9 @@ T: Gradient descent | Numerical minimisation by repeatedly stepping x → x − 
 SUM: Optimisation finds the maximum or minimum of a function, often under constraints.
 SUM: At a constrained optimum the gradients of f and the constraint are parallel.
 SUM: A stationary point is not always a minimum, and numerical methods can stop at a local minimum.
+EV: established | Optimisation finds the maximum or minimum of a function, often under constraints.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What does a Lagrange multiplier do? | Finds extrema of a function subject to a constraint, using ∇f = λ∇g.
 Q: Which principle gives Snell's law by optimisation? | Fermat's principle of least time.
 M1#physics-u02-30-q1: f(x) = x^{2} − 6x + 11 has its minimum at: | x = 3 | x = 6 | x = −3 | x = 11 | f' = 2x − 6 = 0.
@@ -985,6 +1077,9 @@ T: Froude number | Fr = v/√(gL), comparing inertia with gravity.
 SUM: Every term in an equation must have the same dimensions.
 SUM: Matching dimensionless groups makes a model and a prototype behave identically.
 SUM: Dimensionless constants and functions of dimensionless groups are invisible to this method.
+EV: established | Every term in an equation must have the same dimensions.
+SRC: OpenStax, University Physics Volume 1, section 1.4 "Dimensional Analysis" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: What do non-dimensionalised equations show? | Which dimensionless groups control the behaviour, and so how the system scales.
 Q: What does the Reynolds number compare? | Inertial forces to viscous forces.
 M1#physics-u02-31-q1: What are the dimensions of d^{2}x/dt^{2}? | L T^{-2} | L T^{-1} | L^{2} T^{-2} | T^{-2} | Each d/dt contributes T^{-1}.
@@ -1016,6 +1111,9 @@ T: Analytic | Differentiable as a function of a complex variable; its real and i
 SUM: Complex analysis evaluates hard real integrals and describes 2D fields and flows.
 SUM: Contour integrals depend on which poles the contour encloses.
 SUM: A causal response function is analytic in the upper half-plane, giving the Kramers–Kronig relations.
+EV: established | Complex analysis evaluates hard real integrals and describes 2D fields and flows.
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: State the residue theorem. | A closed contour integral equals 2πi times the sum of residues of the poles inside it.
 Q: What do the Kramers–Kronig relations connect? | The real (dispersive) and imaginary (absorptive) parts of a causal response function.
 M1#physics-u02-32-q1: What is the residue of 1/(z − 2) at z = 2? | 1 | 2 | 0 | 1/2 | lim (z − 2) × 1/(z − 2) = 1.
@@ -1050,6 +1148,9 @@ T: Representation | An assignment of matrices to group elements; states come in 
 SUM: A group is the mathematics of symmetry.
 SUM: Abelian groups commute; rotations in 3D do not.
 SUM: Degeneracies in spectra are fingerprints of symmetry.
+EV: established | A group is the mathematics of symmetry.
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is a Lie group? | A continuous group whose elements depend smoothly on parameters, like rotations.
 Q: Which group describes quark colour? | SU(3).
 M1#physics-u02-33-q1: Which is NOT a group axiom? | Commutativity | Closure | Identity | Inverse | Only abelian groups commute.
@@ -1081,6 +1182,9 @@ T: Action | S = ∫ L dt, made stationary by the path a system actually follows.
 SUM: Variational calculus finds the function, rather than the number, that makes a quantity stationary.
 SUM: Lagrange's equations work in any coordinates and make constraints easy.
 SUM: Least action is really stationary action; for some paths it's a saddle point.
+EV: established | Variational calculus finds the function, rather than the number, that makes a quantity stationary.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is the Lagrangian in classical mechanics? | L = T − V, kinetic minus potential energy.
 Q: What curve solves the brachistochrone problem? | A cycloid.
 M1#physics-u02-34-q1: In Lagrangian mechanics, if L doesn't depend on a coordinate q, then: | ∂L/∂q̇ (its conjugate momentum) is conserved | q is constant | The energy is zero | The system is at rest | Lagrange's equation gives d/dt(∂L/∂q̇) = 0.
