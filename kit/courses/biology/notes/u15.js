@@ -35229,7 +35229,7 @@ SRC: WJEC, A Level Biology specification, Unit 1, enzymes | standard | 2026-12-1
 SRC: OpenStax, Biology 2e, 6.5 Enzymes | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 ## Eukaryotic cell structure and organelles
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every animal, plant, fungus and protist is built from eukaryotic cells, each divided into membrane-bound compartments with separate jobs. This lesson goes organelle by organelle, then shows how cells specialise and are organised into tissues, organs and systems.
 LV: A level · AS and A level
 O: Describe the structure and function of the organelles of eukaryotic cells
@@ -35459,7 +35459,7 @@ SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells" | secondary | 2026-12
 SRC: OpenStax, Biology 2e, section 21.1 "Viral Evolution, Morphology, and Classification" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification
 
 ## Microscopes, magnification and cell fractionation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How do we know what is inside a cell, when most organelles are far too small to see with the eye? This lesson covers the three kinds of microscope, how to measure and calculate size, and how cells are broken open and their organelles separated by spinning.
 LV: A level · AS and A level
 O: Compare the principles and limitations of optical, transmission electron and scanning electron microscopes
@@ -35574,7 +35574,7 @@ SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 03.1: resolutio
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 07.3: ribosomes in cell fractionation | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
 
 ## The cell cycle and mitosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body makes millions of new cells every second to grow and replace worn-out ones, and each must receive an exact copy of your DNA. This lesson follows the cell cycle and the stages of mitosis, and the required practical that counts dividing cells in a root tip.
 LV: A level · AS and A level
 O: Describe the cell cycle, including DNA replication in interphase and the role of mitosis
@@ -35682,7 +35682,7 @@ SRC: Alberts B. et al., Molecular Biology of the Cell, 4th edition, "An Overview
 SRC: AQA, AS Biology 7401/1 mark scheme, June 2023, question 08.3: mitotic index and the t-test | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
 
 ## Cancer, binary fission and virus replication
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Mitosis is tightly controlled, and when that control fails a tumour can form. This lesson covers how cancer treatments target cell division, how bacteria divide by binary fission, and how viruses, which cannot divide at all, are copied by the cells they infect.
 LV: A level · AS and A level
 O: Explain how uncontrolled cell division causes tumours and how cancer treatments target cell division
@@ -35882,7 +35882,7 @@ SRC: AQA, AS Biology 7401/1 mark scheme, June 2023, question 03.3: phospholipids
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 03.5: cholesterol in membranes | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
 
 ## Diffusion, osmosis and water potential
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most substances cross membranes without the cell spending any energy, simply because their particles move at random. This lesson covers simple diffusion, facilitated diffusion and osmosis, and two required practicals: finding the water potential of a plant tissue, and testing membrane permeability.
 LV: A level · AS and A level
 O: Explain simple and facilitated diffusion, including the roles of channel and carrier proteins
@@ -35980,7 +35980,7 @@ SRC: Royal Society of Biology, "Practical Biology: Investigating the effect of t
 SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 06.3: water potential and tissue fluid | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74011-MS-NOV21.PDF
 
 ## Active transport, co-transport and transport rates
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your gut lining absorbs almost all the glucose you eat, even when there is more glucose inside its cells than in the gut. This lesson covers active transport and co-transport, and how cells are adapted to move substances quickly across their membranes.
 LV: A level · AS and A level
 O: Compare simple diffusion, facilitated diffusion, osmosis, active transport and co-transport
@@ -36087,7 +36087,7 @@ SRC: Wright E.M. et al., "Biology of human sodium glucose transporters", Physiol
 SRC: AQA, AS Biology 7401/1 mark scheme, June 2022, question 01.2: absorption by co-transport | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74011-MS-JUN22.PDF
 
 ## Antigens and phagocytosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your immune system must attack a bacterium yet ignore your own cells, so it has to tell the two apart. This lesson explains how surface molecules identify cells, what antigens are and why changing antigens cause trouble, and how phagocytes destroy pathogens.
 LV: A level · AS and A level
 O: Explain how molecules on cell surfaces allow the immune system to identify pathogens, foreign cells, abnormal cells and toxins
@@ -36567,7 +36567,7 @@ SRC: UNAIDS, "Global HIV and AIDS statistics: fact sheet" | guidance | 2026-12-0
 SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system
 
 ## Monoclonal antibodies and the ELISA test
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Because an antibody binds only one antigen, identical antibodies can be used to find one molecule among millions, or carry a drug to one type of cell. This lesson covers medical uses of monoclonal antibodies, the ELISA test, and the ethics of vaccines and monoclonal antibodies.
 LV: A level · AS and A level
 O: Explain how monoclonal antibodies are used to target medication to specific cells and in medical diagnosis
@@ -38047,7 +38047,7 @@ SRC: OpenStax, Biology 2e, section 14.3 "Basics of DNA Replication" and 14.2 "DN
 SRC: AQA, AS Biology 7401/1 mark scheme, June 2023, question 02.2: prokaryotic DNA | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
 
 ## Genes, loci and the triplet code
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A gene is a stretch of DNA with a job to do: it holds the code for a polypeptide or for an RNA molecule. This lesson defines genes and loci, explains how three bases code for one amino acid, and shows that much of our DNA codes for nothing at all.
 LV: A level · AS and A level
 O: Define a gene and a locus
@@ -38252,7 +38252,7 @@ SRC: OpenStax, Biology 2e, section 15.3 "Eukaryotic Transcription" and 15.4 "RNA
 SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 01.4: pre-mRNA and mRNA | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74011-MS-NOV21.PDF
 
 ## Translation at the ribosome
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Translation turns the codons on mRNA into a chain of amino acids. This lesson follows ribosomes and tRNA through translation, shows where ATP is needed, and uses the genetic code to work out amino acid sequences from data.
 LV: A level · AS and A level
 O: Describe translation, including the roles of ribosomes, tRNA and ATP
@@ -38331,7 +38331,7 @@ SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis" | seco
 SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 01.3: tRNA and mRNA | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74011-MS-NOV21.PDF
 
 ## Gene mutations and non-disjunction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: DNA is copied with remarkable accuracy, but not perfectly. This lesson looks at changes to the base sequence of a gene, what raises their rate, and what happens when whole chromosomes are shared out wrongly in meiosis.
 LV: A level · AS and A level
 O: Describe base substitution and base deletion, and explain their effects on the polypeptide
@@ -38419,7 +38419,7 @@ SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair" and 13.2 "Chromosomal Basis
 SRC: AQA, AS Biology 7401/2 mark scheme, November 2021, question 03.4: non-disjunction | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74012-MS-NOV21.PDF
 
 ## Meiosis and genetic variation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Meiosis makes gametes with half the chromosome number, and it makes every one of them different. This lesson follows the two divisions of meiosis and explains the three sources of variation: independent segregation, crossing over and random fertilisation.
 LV: A level · AS and A level
 O: Describe how meiosis produces four haploid daughter cells from one diploid cell
@@ -38565,7 +38565,7 @@ SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-
 SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | standard | 2026-12-12 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
 
 ## Directional and stabilising selection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Selection can push a population's characteristics one way, or hold them steady at the middle. This lesson uses antibiotic resistance and human birth weight to show the two patterns, and describes the required practical on antimicrobial substances.
 LV: A level · AS and A level
 O: Explain directional selection, using antibiotic resistance in bacteria as an example
@@ -38633,7 +38633,7 @@ SRC: OpenStax, Microbiology, section 14.5 "Testing the Effectiveness of Antimicr
 SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | standard | 2026-12-12 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
 
 ## Species, courtship and phylogenetic classification
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Biologists sort living things into groups that reflect their evolutionary history. This lesson defines a species, explains the role of courtship, and describes the hierarchy of taxa, binomial names and the evidence used to work out relationships.
 LV: A level · AS and A level
 O: Define a species and explain the role of courtship behaviour
@@ -38716,7 +38716,7 @@ SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth" | secondary |
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, questions 05.1 and 08.1: phylogenetic classification and courtship | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
 
 ## Biodiversity and the index of diversity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Biodiversity is not just how many species live somewhere, but how evenly the individuals are shared among them. This lesson defines species richness and the index of diversity, shows how to calculate the index, and looks at how farming affects biodiversity.
 LV: A level · AS and A level
 O: Describe biodiversity at scales from a local habitat to the Earth
@@ -39259,7 +39259,7 @@ SRC: OCR, GCSE (9–1) Biology A (Gateway Science) J247 specification, topic B1.
 SRC: OpenStax, Biology 2e, section 15.3 "Eukaryotic Transcription" (RNA polymerase copies a gene into mRNA in the nucleus using complementary base pairing) | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription
 
 ## Plant growth factors, IAA and tropisms
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Plants cannot walk towards light or water, but they can grow towards them. This lesson explains why responding to the environment helps survival, and how a growth factor called IAA bends shoots and roots.
 LV: A level · AS and A level
 O: Explain why responding to changes in the environment improves survival
@@ -39318,7 +39318,7 @@ SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses" | 
 SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 03.1: IAA and cell elongation | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
 
 ## Taxes, kineses and simple reflexes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Simple animals can stay in good conditions without a brain doing much thinking. This lesson covers taxes and kineses, compares them with a simple reflex, and shows how to investigate them with a choice chamber.
 LV: A level · AS and A level
 O: Distinguish between a taxis and a kinesis
@@ -39512,7 +39512,7 @@ SRC: OpenStax, Biology 2e, section 36.5 "Vision" | secondary | 2026-12-07 | http
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, question 05.1: cones and colour vision | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## Myogenic heartbeat and control of heart rate
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The heart beats by itself, even when removed from the body. This lesson explains how its conducting tissues coordinate each beat and how the brain speeds it up or slows it down.
 LV: A level · AS and A level
 O: Explain what is meant by myogenic and describe how a wave of excitation spreads through the heart
@@ -39686,7 +39686,7 @@ SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 
 SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 02.3: the sodium–potassium pump and the resting potential | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
 
 ## Action potentials and their conduction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An action potential is a brief reversal of the charge across the membrane that travels along the axon. This lesson explains how it is produced, why it is all-or-nothing, how it travels, and what makes it faster.
 LV: A level · AS and A level
 O: Explain how changes in membrane permeability produce an action potential, and the all-or-nothing principle
@@ -39775,7 +39775,7 @@ SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 
 SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 02.2: myelination and saltatory conduction | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
 
 ## Cholinergic synapses and the neuromuscular junction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Neurones do not touch each other: an impulse has to cross a tiny gap using a chemical. This lesson follows transmission across a cholinergic synapse, explains summation and inhibition, compares it with a neuromuscular junction, and predicts how drugs act.
 LV: A level · AS and A level
 O: Describe how a synapse and a neuromuscular junction are built
@@ -40031,7 +40031,7 @@ SRC: OpenStax, Biology 2e, section 38.4 "Muscle Contraction and Locomotion" | se
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, question 10.3: muscle fibres and phosphocreatine | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## The sliding filament model of contraction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a muscle contracts, its protein filaments do not shorten: they slide past each other. This lesson follows the cross-bridge cycle and explains the roles of calcium ions, tropomyosin, ATP and phosphocreatine.
 LV: A level · AS and A level
 O: Describe the sliding filament model and how the bands of a sarcomere change during contraction
@@ -40440,7 +40440,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
 
 ## Osmoregulation and the nephron
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your kidneys filter about 180 litres of fluid a day but produce only about 1.5 litres of urine. This lesson follows the nephron from filtration to the collecting duct and explains how ADH controls the water potential of the blood.
 LV: A level · AS and A level
 O: Describe the structure of the nephron and how glomerular filtrate is formed
@@ -41304,7 +41304,7 @@ SRC: OpenStax, Biology 2e, section 36.5 "Vision": the layers of the retina, rods
 
 ## Genotype, phenotype and monohybrid inheritance
 <<<<<<< HEAD
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Why do two plants with the same alleles sometimes look different, and why do some offspring look like neither parent? This lesson sets out the language of inheritance and uses genetic diagrams to predict the results of monohybrid crosses, including codominance and multiple alleles.
 =======
 TIER: AI-checked
@@ -41539,7 +41539,7 @@ SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits" | standard 
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, question 04: sex-linked coat colour in cats | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## Autosomal linkage and epistasis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Sometimes a dihybrid cross gives a ratio nowhere near 9 : 3 : 3 : 1. This lesson explains two common reasons: genes that are linked on the same autosome, and epistasis, where one gene masks another.
 LV: A level · AS and A level
 O: Explain how autosomal linkage changes the outcome of a dihybrid cross
@@ -41595,7 +41595,7 @@ SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 04.3: link
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, question 04.1: epistasis | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## The chi-squared test in genetics
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Real counts never match a ratio exactly. Is the difference just chance, or is something else going on? The chi-squared test answers that question. This lesson shows how to state a null hypothesis, calculate χ², and use the table to decide.
 LV: A level · AS and A level
 O: State a null hypothesis for a genetic cross and calculate expected numbers
@@ -41664,7 +41664,7 @@ SRC: OpenStax, Introductory Statistics 2e, section 11.2 "Goodness-of-Fit Test" |
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 06.5: chi-squared test and degrees of freedom | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
 
 ## Populations, gene pools and the Hardy–Weinberg principle
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How common is the allele for cystic fibrosis in the UK? You can work it out just from how many babies are born with the condition. This lesson explains populations, gene pools and the Hardy–Weinberg principle, and how to use its equations.
 LV: A level · AS and A level
 O: Explain what a population, gene pool and allele frequency are
@@ -41728,7 +41728,7 @@ SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 06.6: conditio
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, question 04.4: Hardy–Weinberg calculation | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## Variation, natural selection and types of selection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Why does a population vary so much, and how does natural selection change it over time? This lesson traces variation back to its sources, explains differential survival and reproduction, and compares stabilising, directional and disruptive selection.
 LV: A level · AS and A level
 O: Explain why individuals in a population show a wide range of phenotypes
@@ -41806,7 +41806,7 @@ SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 08.3: directional selection | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
 
 ## Speciation and genetic drift
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How does one species become two? This lesson explains how reproductive isolation lets gene pools drift apart, compares allopatric and sympatric speciation, and shows why chance matters most in small populations.
 LV: A level · AS and A level
 O: Explain how reproductive isolation and natural selection can produce a new species
@@ -41885,7 +41885,7 @@ SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 05.2: allopatr
 SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species" | standard | 2026-12-12 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
 
 ## Ecosystems, niches and carrying capacity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: What stops a population growing for ever? This lesson defines communities and ecosystems, explains niches, and shows how abiotic factors, competition and predation set the size of a population around the carrying capacity.
 LV: A level · AS and A level
 O: Define population, community and ecosystem
@@ -41969,7 +41969,7 @@ SRC: OpenStax, Biology 2e, section 45.3 "Environmental Limits to Population Grow
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, question 07.1: carrying capacity, niche, abiotic, community | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## Estimating population size and RP12
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You can't count every daisy in a field or every woodlouse in a wood, so ecologists sample. This lesson covers quadrats, belt transects and mark–release–recapture, and Required Practical 12 on how an environmental factor affects where a species is found.
 LV: A level · AS and A level
 O: Describe how to use random quadrats and belt transects to sample slow-moving or non-motile organisms
@@ -42060,7 +42060,7 @@ SRC: OpenStax, Biology 2e, section 45.1 "Population Demography" | secondary | 20
 SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, questions 09.1 and 10.4: quadrats and mark–release–recapture | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
 
 ## Succession and the conservation of habitats
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Bare rock can become oak woodland, given a few hundred years. This lesson explains how succession changes an ecosystem, why each stage paves the way for the next, and how conservationists manage succession to protect habitats.
 LV: A level · AS and A level
 O: Explain why ecosystems are dynamic and describe primary succession from pioneer species to climax community
