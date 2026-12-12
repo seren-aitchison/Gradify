@@ -39,6 +39,19 @@ export function lockedIds(subject) {
 
 /** every topic of a framework with requirements still to write; reused lessons are named by title (read from the course
  * when no titles are passed), so a Writer can tell what each one already teaches */
+/**
+ * The requirements the subject's published unit already has a lesson for (kit/courses/<subject>/published.js,
+ * each lesson's `reqs`). Lessons reach it through the engine's ledger or straight from other production routes
+ * (the boards pipeline, the content factory); either way the requirement has been written, so it isn't queued to
+ * be written again. This is about what to write next, not what counts as covered: coverage still needs the checks
+ * in decision H (knowledge-engine/CORE/RULES.md), and the status ladder reports these as "published".
+ */
+export function publishedReqs(subject) {
+  const f = out(`kit/courses/${subject}/published.js`); if (!existsSync(f)) return new Set();
+  let P = {}; try { P = JSON.parse(readFileSync(f, "utf8").match(/PUBLISHED = (\{[\s\S]*\});/)?.[1] || "{}"); } catch { return new Set(); }
+  return new Set(Object.values(P.lessons || {}).flatMap((l) => l.reqs || []));
+}
+
 export function topicsFor(fwId, { titles = null } = {}) {
   const s = SPECS.find((x) => x.id === fwId); if (!s) throw new Error(`no framework ${fwId} in the registry (kit/curriculum/uk.js)`);
   titles ||= lessonTitles(s.subject);
@@ -51,9 +64,10 @@ export function topicsFor(fwId, { titles = null } = {}) {
   // (scripts/content/mapstore.mjs, confirmedTaught). Everything else is written: a matcher's proposal, an AI check
   // (yes or no), a person's "partial" or "missing". A keyword overlap or an AI's yes is not coverage, and a duplicate
   // lesson can be merged later where a missing one would be a hidden gap (owner, 26 Nov 2026)
-  const byTopic = new Map();
+  const byTopic = new Map(), published = publishedReqs(s.subject), written = (ref) => published.has(`${fwId}:${ref}`) || [...published].some((id) => id.startsWith(`${fwId}:${ref}.`));
   for (const x of idx.statements) {
     const link = map.links[x.ref];
+    if (written(x.ref)) continue;                                                   // a published lesson was written for it
     // a confirmation holds for the statement text it was made on: a changed statement is uncovered again
     if (confirmedTaught(map, x.ref, x.hash)) continue;                              // a person confirmed it's taught
     const sec = sections.get(x.section) || { ref: x.section, title: x.section };

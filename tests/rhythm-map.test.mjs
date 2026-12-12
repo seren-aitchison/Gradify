@@ -3,7 +3,7 @@
 // with softer Monday-morning words (kit/intel/nudges.js, shared with the push function).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { rhythmMap, adminSlot, recalibration, eveningMinute, clock } from "../kit/intel/rhythm.js";
+import { rhythmMap, adminSlot, recalibration, eveningMinute, clock, peakWindow } from "../kit/intel/rhythm.js";
 import { adminRemind, adminTasks, decideNudges, morningDoor, adminEvening } from "../kit/intel/nudges.js";
 import { signalsOf } from "../kit/intel/signals.js";
 
@@ -74,4 +74,16 @@ test("Monday mornings get softer words; the rest of the week is unchanged", () =
   assert.match(mon[0].title, /^Easy start to the week/);
   const tue = decideNudges(s, { now: Date.UTC(2026, 11, 8, 8, 30), tz: "Europe/London", prefs: { on: true } });
   assert.match(tue[0].title, /^Your 10-minute Osmosis review is ready/);
+});
+
+test("the best window joins sharp bands next to each other, and is null without one", async () => {
+  const { optionalLabel } = await import("../kit/intel/pace.js");
+  const band = (from, status, n = 20) => ({ from, to: from + 2, status, n });
+  const m = { bands: [band(6, "quiet", 0), band(8, "sharp", 30), band(10, "sharp", 18), band(12, "usual"), band(18, "sharp", 16)] };
+  assert.deepEqual(peakWindow(m), { from: 8, to: 12 });
+  assert.equal(peakWindow({ bands: [band(8, "usual"), band(10, "flat")] }), null);
+  assert.equal(peakWindow(null), null);
+  const peak = peakWindow(m);
+  assert.equal(optionalLabel({ start_min: 19 * 60, cal: "study" }, peak), "Optional review");
+  assert.equal(optionalLabel({ start_min: 9 * 60, cal: "study" }, peak), null);
 });

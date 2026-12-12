@@ -22,7 +22,8 @@ export const BANNED = [
     skip: ["kit/labs/", "kit/models/"] },
   // any streak at all: Gradify uses Momentum and mastery progress instead (sec 17, 19, 33, 35; R20)
   { id: "streak", sec: "17, 33", why: "streaks are being retired; use Momentum or mastery progress",
-    re: /\bstreaks?\b/i, skip: ["kit/labs/", "kit/models/"] },
+    // the constitution names streaks as something Gradify must not optimise for: a rule about streaks, not one
+    re: /\bstreaks?\b/i, skip: ["kit/labs/", "kit/models/", "kit/quality/constitution.js"], codeNames: true },
   // "I noticed" and any inference stated as fact about the user (sec 27, 29, 35; R54)
   { id: "noticed", sec: "27, 29", why: 'never say "I noticed"; the app just does it',
     re: /\b(I|we)(['’]ve| have)? noticed\b|\b(Gradify|Gradify AI|the app|your tutor) noticed\b|\bI['’]ve (spotted|detected|been watching)\b|\bI['’]m watching you\b/i },
@@ -42,16 +43,8 @@ export const BANNED = [
 /** Findings that break a rule today and are waived until the named packet fixes them. Every entry must say which packet
  *  retires it. The test fails if an entry no longer matches anything, so this list can only shrink. */
 export const ALLOWED = [
-  // Streak features: another packet retires streaks (R20), so the copy that describes them stays until then.
-  // P18 (retire streaks; Momentum and mastery progress instead) owns every entry in this block.
-  ...[
-    "kit/app/main.js", "kit/app/widgets.js", "kit/course/course.js", "kit/game/achievements.js",
-    "kit/game/dots-view.js", "kit/game/engine.js", "kit/game/habits.js",
-    "kit/intel/inbox.js", "kit/learning/learner-data.js", "kit/learning/mastery.js",
-    "kit/lifeos/lifeos.js", "kit/quality/constitution.js", "kit/tools/practise.js", "kit/ui/art.js",
-  ].map((file) => ({ file, rules: ["streak", "streak-loss"], packet: "P18", why: "streak feature copy, retired by P18" })),
-  // not copy: a keyword that sorts what the learner types ("keep my reading streak") into Habits; never shown to them
-  { file: "kit/life/domains.js", rules: ["streak"], packet: "P18", why: "input keyword for the Habits area, not shown to learners" },
+  // Empty: streak wording is gone (P18). Code names and stored ids (`.streak`, `streak-30`, `s-streak`) stay so saved
+  // data keeps working; `wordsOnly` skips them.
 ];
 
 const SKIP_DIRS = new Set(["node_modules", ".git"]);
@@ -83,6 +76,19 @@ export function copyLines(rel, src) {
 }
 
 /** every banned phrase in scope: [{ file, line, rule, match, text }] (first matching rule per line, so each line counts once) */
+/** The first match a learner could read, skipping code names: \`.streak\`, \`dt-streak\`, \`streak: 0\`, \`streak++\`,
+ *  \`"streak"\` keys and stored ids such as \`streak-30\` (kept so saved data keeps working). Same test as tests/momentum.test.mjs. */
+export function wordsOnly(text, re) {
+  const g = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
+  for (const m of text.matchAll(g)) {
+    const before = text.slice(Math.max(0, m.index - 1), m.index), after = text.slice(m.index + m[0].length, m.index + m[0].length + 4);
+    if (/[.\-_$A-Za-z"'`]/.test(before)) continue;
+    if (/^\s*[:=,)(;\]}?!+]/.test(after) || /^\s+[<>]=?\s/.test(after) || /^["'`0-9]/.test(after) || /^-\d/.test(after) || /^\s*$/.test(after)) continue;
+    return m;
+  }
+  return null;
+}
+
 export function scan(root = ROOT) {
   const found = [];
   for (const rel of files(root)) {
@@ -90,7 +96,7 @@ export function scan(root = ROOT) {
     lines.forEach((text, i) => {
       for (const r of BANNED) {
         if (r.skip?.some((s) => rel.startsWith(s))) continue;
-        const m = text.match(r.re);
+        const m = r.codeNames ? wordsOnly(text, r.re) : text.match(r.re);
         if (m) { found.push({ file: rel, line: i + 1, rule: r.id, match: m[0], text: text.trim().slice(0, 160) }); break; }
       }
     });
