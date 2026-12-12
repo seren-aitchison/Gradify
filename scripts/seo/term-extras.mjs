@@ -7232,3 +7232,7 @@ export const TERM_EXTRAS = {
 const BATCHES = await Promise.all(readdirSync(new URL(".", import.meta.url)).filter((f) => /^term-extras-\d+\.mjs$/.test(f))
   .sort((a, b) => parseInt(a.slice(12)) - parseInt(b.slice(12))).map((f) => import(`./${f}`)));
 export const TERM_DEPTH = Object.assign({}, ...BATCHES.flatMap((m) => Object.values(m)), TERM_EXTRAS);
+// Depth only lifts a page over the quality floor when there is enough of it: a one-line example, mistake and exam note
+// is thin, and a thin page indexed is worse than one held back. Words across every field, FAQ questions and answers too.
+export const MIN_DEPTH_WORDS = 100;
+export const depthWords = (x) => (x ? [x.lead, x.example, x.mistake, x.exam, ...(x.faq || []).flat()].filter(Boolean).join(" ").split(/\s+/).filter(Boolean).length : 0);

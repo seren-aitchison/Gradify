@@ -9,7 +9,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 import { readFile } from "node:fs/promises";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz } from "./shell.mjs";
-import { TERM_EXTRAS, TERM_DEPTH } from "./term-extras.mjs";
+import { TERM_EXTRAS, TERM_DEPTH, MIN_DEPTH_WORDS, depthWords } from "./term-extras.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
@@ -333,7 +333,7 @@ export function termIndex(all) {
     const words = defs.join(" ").split(/\s+/).length;
     out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
     // plenty of its own content, so it clears the quality floor however few lessons use it
-    indexed: (Boolean(TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
+    indexed: (depthWords(TERM_DEPTH[slug]) >= MIN_DEPTH_WORDS && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
   }
   return out;
 }
