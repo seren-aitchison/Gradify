@@ -417,8 +417,8 @@ export function trophies(list = [], events = [], { now = Date.now(), levels = {}
   const open = list.filter((x) => !x.tracker.sensitive), year = new Date(now).getFullYear(), today = dayKey(now);
   const days = []; for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) days.push(dayKey(t));
   const per = days.map((d) => checkIn(open, d));
-  const runOf = (ok) => { let best = 0, cur = 0; for (const c of per) { cur = ok(c) ? cur + 1 : 0; best = Math.max(best, cur); } return best; };
-  const streak = runOf((c) => c.done > 0), perfects = per.filter((c) => c.perfect).length, perfectRun = runOf((c) => c.perfect);
+  // days are counted, never runs: a missed day takes nothing away (minutes §17, §33: no streaks, no loss framing)
+  const perfects = per.filter((c) => c.perfect).length;
   const most = Math.max(0, ...per.map((c) => c.done)), dotDays = per.filter((c) => c.done > 0).length;
   const lv = Math.max(0, ...Object.values(levels));
   const hours = open.find((x) => x.tracker.id === "hours"), hrs = hours ? days.reduce((a, d) => a + (hours.values.get(d) || 0), 0) : 0;
@@ -428,14 +428,14 @@ export function trophies(list = [], events = [], { now = Date.now(), levels = {}
   const T = (id, name, desc, icon, have, goal) => ({ id, name, desc, icon, have: Math.min(have, goal), goal, got: have >= goal });
   return [
     T("first", "First dot", "Check in for the first time", "sparkles", dotDays, 1),
-    T("streak7", "On a roll", "Check in on 7 days in a row", "flame", streak, 7),
+    T("streak7", "On a roll", "Check in on 7 different days", "flame", dotDays, 7),
     T("perfect", "Perfect day", "Tick off everything in a day", "check", perfects, 1),
     T("allround", "All-rounder", "Five trackers in one day", "star", most, 5),
     T("level5", "Levelled up", "Any tracker to Level 5", "trophy", lv, 5),
     T("quest", "Quest master", "Clear all three quests in a week", "award", weeks, 1),
     T("comeback", "The comeback", "Check in again after a few days away", "route", comebacks(list, { now, frozen }).length, 1),
-    T("streak30", "Unstoppable", "Check in on 30 days in a row", "flame", streak, 30),
-    T("perfect7", "Perfect week", "Seven perfect days in a row", "sparkles", perfectRun, 7),
+    T("streak30", "Unstoppable", "Check in on 30 different days", "flame", dotDays, 30),
+    T("perfect7", "Perfect week", "Seven perfect days", "sparkles", perfects, 7),
     ...(hours ? [T("hours100", "Century", "100 study hours this year", "clock", hrs, 100)] : []),
     T("lessons50", "Bookworm", "50 lessons this year", "book", lessons, 50),
     T("level10", "Master", "Any tracker to Level 10", "trophy", lv, 10),

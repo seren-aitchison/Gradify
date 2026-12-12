@@ -18,7 +18,7 @@ const ev = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const link = (label, href, primary = false, attrs = "") => `<a class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" href="${esc(href)}" ${attrs}>${label}</a>`;
 const why = (text) => (text ? `<details class="io-why"><summary>Why?</summary><p class="small muted">${esc(text)}</p></details>` : "");
-const ICON = { load: "layers", debt: "moon", hard: "moon", loop: "heart", late: "moon", bill: "checklist", unblock: "play", pace: "route", pace_up: "route", wrong: "pencil", weekday: "check" };
+const ICON = { drift: "layers", whisper: "checklist", angle: "sparkles", interview: "award", load: "layers", debt: "moon", hard: "moon", loop: "heart", late: "moon", bill: "checklist", unblock: "play", pace: "route", pace_up: "route", wrong: "pencil", weekday: "check" };
 
 /** The habit names the engines may quote (only those switched on). */
 const habitLabels = (habits = {}) => Object.fromEntries(board(habits).filter((h) => h.on).map((h) => [h.id, h.label]));
@@ -31,10 +31,20 @@ export function todayOffer(X, M, { now = Date.now() } = {}) {
     habits: L.habits || {}, habitLabels: habitLabels(L.habits), learner: L,
     active: (X.states || []).filter((s) => s.status === "active").map((s) => s.id), primary: X.primary, lastUsed: X.lastUsed || {},
     names: Object.fromEntries(CARDS.map((c) => [c.id, c.name])), admin: adminView(L.admin || {}).tasks,
+    career: (X.states || []).some((s) => s.id === "career" && s.status === "active"),
     top: top ? { title: top.title, href: top.href, kind: top.kind === "lesson" ? "lesson" : null } : null,
     basicsHref: X.s?.topics?.find((t) => t.level === "shaky") ? "#/revise" : "#/study/min:5", dailyMinutes: M?.dailyMinutes || 20, now,
   }));
 }
+
+/** What the card says after a yes (by the action it took). */
+const SAID = {
+  pause: "Paused. It comes back on its own in 2 weeks, or resume it any time from your cards.",
+  lighter: "Done. Today is lighter. Tomorrow goes back to normal without a word.",
+  primary: "Done. It's your primary card now. Switch back any time from your cards.",
+  keep: "Kept. It stays on your board.",
+  "habit-off": "Let go. It's off your board; add it back any time from Habits.",
+};
 
 /** The offer card, or "". */
 export function offerHtml(o) {
@@ -42,7 +52,7 @@ export function offerHtml(o) {
   const yes = o.yes.action === "link" ? link(esc(o.yes.label), o.yes.href, true, 'data-io="yes"') : btn(esc(o.yes.label), 'data-io="yes"', true);
   return `<article class="panel glass daily intel-offer" data-offer="${esc(o.kind)}" aria-labelledby="io-h"><span class="kicker">${icon(ICON[o.kind] || "sparkles")}${esc(o.title)}</span>
     <h2 id="io-h">${esc(o.line)}</h2><p class="sub">${esc(o.ask)}</p>${why(o.why)}
-    <div class="pp-actions">${yes}${btn(esc(o.no.label), 'data-io="no"')}</div><p class="small muted io-said" aria-live="polite"></p></article>`;
+    <div class="pp-actions">${yes}${o.alt ? btn(esc(o.alt.label), 'data-io="alt"') : ""}${btn(esc(o.no.label), 'data-io="no"')}</div><p class="small muted io-said" aria-live="polite"></p></article>`;
 }
 
 /**
@@ -54,15 +64,14 @@ export function wireOffer(view, o, ctx) {
   card.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-io]"); if (!b) return;
     const answer = b.dataset.io, patch = applyOffer(ctx.x.learner, o, answer);
-    ev("intel_offer_answered", { kind: o.kind, answer });
+    ev("intel_offer_answered", { kind: o.kind.split(":")[0], answer });
     if (answer === "yes" && o.yes.action === "link") { if (o.yes.after) ctx.toast?.(esc(o.yes.after)); if (Object.keys(patch).length) ctx.saveLearner(patch).catch(() => {}); return; }
     e.preventDefault(); haptic(answer === "yes" ? "saved" : "swipe");
     card.querySelectorAll("[data-io]").forEach((x) => { x.disabled = true; });
     if (Object.keys(patch).length) await ctx.saveLearner(patch);
-    card.querySelector(".io-said").textContent = answer === "yes"
-      ? (o.yes.action === "pause" ? "Paused. It comes back on its own in 2 weeks, or resume it any time from your cards." : "Done. Today is lighter. Tomorrow goes back to normal without a word.")
-      : "Fair enough. Your word wins: this won't come up again for a month.";
-    if (answer === "yes") setTimeout(() => ctx.rerender?.(), 1200);
+    const did = (answer === "alt" ? o.alt : answer === "yes" ? o.yes : null)?.action;
+    card.querySelector(".io-said").textContent = SAID[did] || "Fair enough. Your word wins: this won't come up again for a month.";
+    if (did && did !== "keep") setTimeout(() => ctx.rerender?.(), 1200);
   });
 }
 
@@ -70,7 +79,7 @@ export function wireOffer(view, o, ctx) {
 /** The week's insight record for this learner (frozen once shown), or null. */
 export function insightFor(x, reviews = [], { now = Date.now() } = {}) {
   const L = x.learner || {};
-  return weeklyInsight(insights({ reviews, habits: L.habits || {}, habitLabels: habitLabels(L.habits), fitness: L.fitness || {}, now }), L.insights || [], { now });
+  return weeklyInsight(insights({ reviews, habits: L.habits || {}, habitLabels: habitLabels(L.habits), fitness: L.fitness || {}, examDate: x.profile?.exam_date || null, now }), L.insights || [], { now });
 }
 
 /** The question under a Compass line that came from an insight, or "". */

@@ -216,6 +216,7 @@ export function folderOf(id) { const c = LS.get("collection", id); return c ? { 
 export function updateFolder(id, patch) {
   const c = LS.get("collection", id); if (!c) return null;
   const next = { ...c, ...patch };
+  if (c.builtin) { next.name = c.name; next.builtin = true; }   // Bookmarks: its name and its place stay
   for (const k of Object.keys(next)) if (next[k] == null || next[k] === "") delete next[k];
   if (next.name) next.name = String(next.name).trim().slice(0, 80);
   if (next.desc) next.desc = String(next.desc).trim().slice(0, 280);
@@ -284,7 +285,8 @@ export function fromTrash(id) { const list = readTrash(), e = list.find((x) => x
 /** a folder and everything in it (its folders, what they hold, and their order), into Recently deleted, then gone */
 export function trashFolders(ids) {
   const cols = collections(), all = new Map();
-  for (const id of ids) for (const c of [cols.find((x) => x.id === id), ...descendants(cols, id)].filter(Boolean)) all.set(c.id, c);
+  // a built-in folder (Bookmarks) isn't deleted with the others: its things are removed one by one, with Undo
+  for (const id of ids) for (const c of [cols.find((x) => x.id === id), ...descendants(cols, id)].filter((x) => x && !x.builtin)) all.set(c.id, c);
   const folders = [...all.values()].map(({ t, ...c }) => c);
   const items = folders.flatMap((c) => LS.list("collitem").filter((e) => e.value.cid === c.id).map((e) => [e.key, e.value]));
   const top = folders.filter((c) => !all.has(c.parent));

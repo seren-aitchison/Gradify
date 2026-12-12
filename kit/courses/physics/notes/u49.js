@@ -33,6 +33,9 @@ T: Archimedes' principle | The buoyant force on a body equals the weight of flui
 SUM: Greek philosophers sought rational natural explanations instead of myths.
 SUM: Aristotle's physics of motion was mistaken but coherent and dominated thought until the Scientific Revolution.
 SUM: Archimedes pioneered mathematical physics, and Eratosthenes measured Earth's circumference from shadow angles.
+EV: established | Greek philosophers sought rational natural explanations instead of myths
+SRC: OpenStax, Astronomy 2e, section 2.2 "Ancient Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy
+SRC: OpenStax, College Physics 2e, section 11.7 "Archimedes’ Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle
 Q: What did Archimedes discover about floating bodies? | The buoyant force equals the weight of fluid displaced.
 Q: How did Eratosthenes measure Earth's size? | From the difference in noon shadow angles between two cities a known distance apart.
 M1#physics-u49-01-q1: Who proposed indivisible atoms? | Democritus | Aristotle | Plato | Ptolemy | With Leucippus.
@@ -67,6 +70,9 @@ T: Antikythera mechanism | An ancient Greek geared device (~100 BCE) for calcula
 SUM: Ancient astronomy combined precise observation with mathematical models to predict planetary motions.
 SUM: Ptolemy's epicycles predicted well for centuries despite a wrong cosmology.
 SUM: A model can predict accurately yet describe reality wrongly.
+EV: established | Ptolemy's epicycles predicted well despite a wrong cosmology
+SRC: OpenStax, Astronomy 2e, section 2.2 "Ancient Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/2-2-ancient-astronomy
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What did Hipparchus discover? | Precession of the equinoxes.
 Q: What was the Antikythera mechanism? | An ancient Greek geared device for calculating astronomical positions and eclipses.
 M1#physics-u49-02-q1: Ptolemy's model placed at the centre: | Earth | The Sun | The Moon | Jupiter | Geocentric.
@@ -104,6 +110,9 @@ T: Mean speed theorem | A uniformly accelerated body travels the same distance a
 SUM: Medieval scholars preserved and extended knowledge, especially in optics, algebra and the analysis of motion.
 SUM: Ibn al-Haytham showed light travels in straight lines into the eye and emphasised experimental proof.
 SUM: The medieval period wasn't a scientific dark age; its work laid foundations Galileo built on.
+EV: established | Medieval scholars preserved and extended knowledge, especially in optics, algebra and the analysis of motion
+SRC: OpenStax, Astronomy 2e, section 2.4 "The Birth of Modern Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What did Ibn al-Haytham establish about vision? | Light travels from objects into the eye in straight lines; he emphasised experimental proof.
 Q: What is the Merton mean speed theorem? | A uniformly accelerated body travels the same distance as one moving at its mean speed.
 M1#physics-u49-03-q1: Impetus theory was developed by: | Jean Buridan | Newton | Aristotle | Ptolemy | 14th-century Paris.
@@ -142,6 +151,10 @@ T: Kepler's third law | The square of a planet's orbital period is proportional 
 SUM: The Scientific Revolution established heliocentrism, mathematical laws and experiment, culminating in Newton's synthesis.
 SUM: Tycho's precise observations let Kepler find elliptical orbits.
 SUM: The revolution built on medieval and Islamic work and involved gradual change, institutions and debates.
+EV: established | The Scientific Revolution established heliocentrism, mathematical laws and experiment, culminating in Newton's synthesis
+SRC: OpenStax, Astronomy 2e, section 2.4 "The Birth of Modern Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy
+SRC: OpenStax, Astronomy 2e, section 3.1 "The Laws of Planetary Motion" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What were Kepler's three laws? | Elliptical orbits with the Sun at a focus; equal areas in equal times; T^{2} ∝ a^{3}.
 Q: When was the Royal Society founded? | 1660.
 M1#physics-u49-04-q1: Copernicus published his heliocentric model in: | 1543 | 1687 | 1609 | 1492 | De revolutionibus.
@@ -180,6 +193,10 @@ T: Inertia | The tendency of motion to persist without force; Galileo thought na
 SUM: Galileo quantified motion through experiment and mathematics, showing distance under uniform acceleration is proportional to time squared.
 SUM: His telescope evidence, such as Jupiter's moons and the phases of Venus, undermined the geocentric model.
 SUM: Galileo's inertia was not exactly Newton's.
+EV: established | Galileo quantified motion through experiment and mathematics, and telescope evidence undermined the geocentric model
+SRC: OpenStax, Astronomy 2e, section 2.4 "The Birth of Modern Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/2-4-the-birth-of-modern-astronomy
+SRC: OpenStax, College Physics 2e, section 2.7 "Falling Objects" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/2-7-falling-objects
+SRC: OpenStax, College Physics 2e, section 3.4 "Projectile Motion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion
 Q: What did Galileo's inclined-plane experiments show? | Distance travelled under uniform acceleration is proportional to time squared.
 Q: Which moons did Galileo discover? | Io, Europa, Ganymede and Callisto.
 M1#physics-u49-05-q1: Galileo's law of fall states distance is proportional to: | Time squared | Time | Mass | Weight | d ∝ t^{2}.
@@ -217,6 +234,10 @@ T: Moon test | Showing the Moon's centripetal acceleration matches gravity weake
 SUM: Newton unified terrestrial and celestial mechanics with three laws and universal gravitation.
 SUM: The discovery of Neptune from Uranus's perturbations was a triumph of Newtonian mechanics.
 SUM: Newtonian mechanics remains an excellent approximation at everyday speeds and gravity.
+EV: established | Newton unified terrestrial and celestial mechanics with three laws and universal gravitation
+SRC: OpenStax, Astronomy 2e, section 3.2 "Newton’s Great Synthesis" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-2-newtons-great-synthesis
+SRC: OpenStax, University Physics Volume 1, section 13.1 "Newton's Law of Universal Gravitation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What was Newton's "Moon test"? | Showing the Moon's centripetal acceleration matches gravity weakened by the inverse square of distance.
 Q: Who independently developed calculus? | Gottfried Wilhelm Leibniz.
 M1#physics-u49-06-q1: Principia was published in: | 1687 | 1543 | 1905 | 1610 | Philosophiæ Naturalis Principia Mathematica.
@@ -257,6 +278,10 @@ T: Entropy | A quantity coined by Clausius, with dS = dQ_{rev}/T, later linked t
 SUM: Thermodynamics developed from improving steam engines into universal laws of energy and entropy.
 SUM: Joule's experiments showed heat is a form of energy, and Carnot's efficiency insight was correct despite caloric reasoning.
 SUM: Boltzmann's statistical entropy connected thermodynamics to atoms.
+EV: established | Thermodynamics developed from engines to universal laws of energy and entropy, later explained statistically by atoms
+SRC: OpenStax, College Physics 2e, section 15.4 "Carnot’s Perfect Heat Engine: The Second Law of Thermodynamics Restated" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-4-carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated
+SRC: OpenStax, College Physics 2e, section 15.7 "Statistical Interpretation of Entropy and the Second Law of Thermodynamics: The Underlying Explanation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-7-statistical-interpretation-of-entropy-and-the-second-law-of-thermodynamics-the-underlying-explanation
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What did Joule's experiments establish? | The mechanical equivalent of heat, showing heat is a form of energy.
 Q: What is Boltzmann's entropy formula? | S = k ln W, linking entropy to the number of microstates.
 M1#physics-u49-07-q1: Who coined the word entropy? | Clausius | Carnot | Joule | Kelvin | 1865.
@@ -296,6 +321,10 @@ T: Electromagnetic induction | Faraday's 1831 discovery that changing magnetic f
 SUM: Faraday's experiments and Maxwell's equations unified electricity, magnetism and light.
 SUM: Maxwell's equations predicted electromagnetic waves with speed matching light, confirmed by Hertz's radio waves.
 SUM: Heaviside and Gibbs reformulated Maxwell's equations into the familiar four vector equations.
+EV: established | Maxwell's equations unified electricity, magnetism and light, predicting electromagnetic waves
+SRC: OpenStax, College Physics 2e, section 24.1 "Maxwell’s Equations: Electromagnetic Waves Predicted and Observed" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/24-1-maxwells-equations-electromagnetic-waves-predicted-and-observed
+SRC: OpenStax, University Physics Volume 2, section 13.1 "Faraday’s Law" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What did Ørsted discover? | Electric currents produce magnetic effects, deflecting compass needles.
 Q: Who first produced and detected radio waves? | Heinrich Hertz, in 1887–88.
 M1#physics-u49-08-q1: Faraday discovered electromagnetic induction in: | 1831 | 1785 | 1905 | 1687 | Changing magnetic flux induces EMF.
@@ -331,6 +360,10 @@ T: Half-lives | The time for half of a radioactive sample to decay, T_{1/2} = ln
 SUM: X-rays and radioactivity revealed atomic structure and transmutation, launching nuclear physics.
 SUM: The Geiger–Marsden experiment led to Rutherford's nuclear model of a tiny, dense, positive nucleus.
 SUM: Early researchers didn't understand radiation dangers, and many suffered serious harm.
+EV: established | X-rays and radioactivity revealed atomic structure and transmutation
+SRC: OpenStax, College Physics 2e, section 31.1 "Nuclear Radioactivity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-1-nuclear-radioactivity
+SRC: OpenStax, College Physics 2e, section 30.2 "Discovery of the Parts of the Atom: Electrons and Nuclei" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/30-2-discovery-of-the-parts-of-the-atom-electrons-and-nuclei
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What did Becquerel discover in 1896? | Uranium emits radiation spontaneously, fogging photographic plates.
 Q: What did Rutherford and Soddy show? | Radioactive decay transforms one element into another.
 M1#physics-u49-09-q1: Marie Curie won Nobel Prizes in: | Physics and Chemistry | Physics only | Medicine | Peace and Physics | 1903 and 1911.
@@ -367,6 +400,10 @@ T: Photoelectric effect | Emission of electrons by light, explained by Einstein 
 SUM: Quantisation of energy explained blackbody spectra, the photoelectric effect and atomic spectra.
 SUM: Planck introduced quanta, but Einstein proposed photons.
 SUM: Bohr's old quantum theory worked for hydrogen but failed for more complex atoms.
+EV: established | Quantisation of energy explained blackbody spectra, the photoelectric effect and atomic spectra
+SRC: OpenStax, College Physics 2e, section 29.1 "Quantization of Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-1-quantization-of-energy
+SRC: OpenStax, University Physics Volume 3, section 6.4 "Bohr’s Model of the Hydrogen Atom" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What was the ultraviolet catastrophe? | Classical theory's prediction of infinite blackbody energy at short wavelengths.
 Q: Why did Einstein win the Nobel Prize? | For explaining the photoelectric effect, not for relativity.
 M1#physics-u49-10-q1: Planck introduced quanta in: | 1900 | 1905 | 1913 | 1925 | Blackbody radiation.
@@ -405,6 +442,10 @@ T: Perihelion | The point of an orbit closest to the Sun; Mercury's 43″ per ce
 SUM: Special relativity unified space and time and gave E = mc^{2}.
 SUM: General relativity made gravity the geometry of spacetime, confirmed by many tests.
 SUM: Einstein built on others such as Lorentz, Poincaré and Minkowski.
+EV: established | Special relativity unified space and time; general relativity made gravity the geometry of spacetime
+SRC: OpenStax, University Physics Volume 3, section 5.1 "Invariance of Physical Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws
+SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity
+SRC: Pais A., Subtle is the Lord: The Science and the Life of Albert Einstein, Oxford University Press | secondary | 1982
 Q: What did the 1919 eclipse expedition test? | The bending of starlight by the Sun predicted by general relativity.
 Q: What anomaly did general relativity explain first? | Mercury's 43 arcseconds per century perihelion precession.
 M1#physics-u49-11-q1: Special relativity was published in: | 1905 | 1915 | 1887 | 1929 | Annus mirabilis.
@@ -443,6 +484,10 @@ T: Big Science | Large national laboratories and government-funded research that
 SUM: The neutron and fission led within a decade to reactors and weapons.
 SUM: Physics was transformed into large-scale, government-funded science.
 SUM: Fission's discovery depended on chemistry by Hahn and Strassmann and interpretation by Meitner and Frisch.
+EV: established | The neutron and fission led within a decade to reactors and weapons
+SRC: OpenStax, College Physics 2e, section 32.6 "Fission" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-6-fission
+SRC: OpenStax, College Physics 2e, section 32.7 "Nuclear Weapons" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-7-nuclear-weapons
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Who discovered the neutron? | James Chadwick, in 1932.
 Q: Who explained nuclear fission theoretically? | Lise Meitner and Otto Frisch.
 M1#physics-u49-12-q1: The first controlled chain reaction was in: | 1942 | 1938 | 1945 | 1932 | Chicago Pile-1.
@@ -482,6 +527,10 @@ T: Uncertainty principle | Heisenberg's 1927 principle, a fundamental property o
 SUM: Matrix and wave mechanics, probability amplitudes and uncertainty created modern quantum theory in a few years.
 SUM: Born proposed |ψ|^{2} as probability density, and Dirac's equation predicted antimatter.
 SUM: Interpretation of quantum mechanics remains debated, but its predictions are unmatched in accuracy.
+EV: established | Matrix and wave mechanics, probability amplitudes and uncertainty created modern quantum theory in a few years
+SRC: OpenStax, University Physics Volume 3, section 7.1 "Wave Functions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions
+SRC: OpenStax, University Physics Volume 3, section 7.2 "The Heisenberg Uncertainty Principle" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What did Born propose about the wavefunction? | |ψ|^{2} gives the probability density of finding the particle.
 Q: What did Dirac's equation predict? | Antimatter, specifically the positron.
 M1#physics-u49-13-q1: Matrix mechanics was developed by: | Heisenberg, Born and Jordan | Schrödinger | Dirac alone | Einstein | 1925.
@@ -518,6 +567,9 @@ T: Asymptotic freedom | A property of QCD discovered by Gross, Wilczek and Polit
 SUM: Particle physics went from cosmic-ray discoveries to the Standard Model, completed with the Higgs discovery in 2012.
 SUM: Deep inelastic scattering at SLAC revealed point-like partons inside protons.
 SUM: The Standard Model is incomplete: it lacks gravity, dark matter and an explanation of neutrino masses.
+EV: established | Particle physics went from cosmic-ray surprises to the Standard Model, completed with the Higgs discovery in 2012
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What did deep inelastic scattering at SLAC reveal? | Point-like constituents (partons, later identified as quarks) inside protons.
 Q: When was the Higgs boson discovered? | 2012, at CERN's LHC.
 M1#physics-u49-14-q1: The top quark was discovered in: | 1995 | 1974 | 2012 | 1983 | At Fermilab.
@@ -556,6 +608,10 @@ T: Multi-messenger astronomy | Astronomy that combines light, neutrinos and grav
 SUM: Modern astrophysics revealed an expanding universe dominated by dark matter and dark energy.
 SUM: Space missions explored the solar system and space telescopes opened the whole electromagnetic spectrum.
 SUM: Hubble didn't discover expansion alone; Slipher's redshifts and Lemaître's theory were essential.
+EV: established | Modern astrophysics revealed an expanding universe dominated by dark matter and dark energy
+SRC: OpenStax, Astronomy 2e, section 26.5 "The Expanding Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe
+SRC: OpenStax, Astronomy 2e, section 29.5 "What Is the Universe Really Made Of?" | secondary | 2022
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Who discovered pulsars? | Jocelyn Bell Burnell, in 1967.
 Q: What did Penzias and Wilson discover? | The cosmic microwave background radiation.
 M1#physics-u49-15-q1: Henrietta Leavitt's discovery enabled: | Measuring distances with Cepheids | Finding exoplanets | Detecting neutrinos | Building rockets | Period–luminosity relation.
@@ -593,6 +649,9 @@ T: Metropolis algorithm | A 1953 method that accepts a move with probability min
 SUM: Physicists created key computational methods and technologies, and computation became essential to physics.
 SUM: Computation is a third pillar of physics alongside theory and experiment.
 SUM: Early programmers and computers were often women whose contributions were long overlooked.
+EV: established | Physicists created key computational methods and technologies, and computation became essential to physics
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: Who programmed the Fermi–Pasta–Ulam–Tsingou simulation? | Mary Tsingou.
 Q: Where was the transistor invented? | Bell Labs, 1947.
 M1#physics-u49-16-q1: The Metropolis algorithm was published in: | 1953 | 1905 | 1989 | 1974 | Equation of state calculations.
@@ -632,6 +691,9 @@ T: Leaky pipeline | The loss of underrepresented people from physics at successi
 SUM: Physics has always drawn on diverse contributors, though many saw their work overlooked.
 SUM: Acknowledging overlooked work corrects history and strengthens the field.
 SUM: Diverse teams bring broader perspectives and better problem-solving.
+EV: established | Physics has always drawn on diverse contributors; acknowledging overlooked work corrects history
+SRC: OpenStax, College Physics 2e, section 31.1 "Nuclear Radioactivity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-1-nuclear-radioactivity
+SRC: OpenStax, College Physics 2e, section 32.6 "Fission" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-6-fission
 Q: What is the Matilda effect? | The systematic under-recognition of women scientists, with credit given to male colleagues.
 Q: What did Chien-Shiung Wu demonstrate? | Parity violation in beta decay of cobalt-60.
 M1#physics-u49-17-q1: Who explained fission but didn't receive a Nobel for it? | Lise Meitner | Marie Curie | Emmy Noether | Vera Rubin | Hahn alone received it.
@@ -666,6 +728,9 @@ T: arXiv | An open-access preprint server for physics and related fields, starte
 SUM: Physics is shaped by its institutions and funding, from societies and universities to international collaborations.
 SUM: Peer review allocates grants, and debates continue over curiosity-driven versus mission-oriented research.
 SUM: Large collaborations change how credit and authorship work.
+EV: established | Physics is shaped by its institutions and funding, from societies and universities to vast international collaborations
+SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators and Detectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is arXiv? | An open-access preprint server for physics and related fields, started in 1991.
 Q: What is Big Science? | Large-scale, expensive, team-based research typically funded by governments, such as accelerators and observatories.
 M1#physics-u49-18-q1: CERN was founded in: | 1954 | 1905 | 1989 | 2008 | Post-war Europe.
@@ -703,6 +768,9 @@ T: Russell–Einstein Manifesto | A 1955 statement warning about nuclear weapons
 SUM: Physics underpins most modern technology.
 SUM: Physics raises ethical questions that scientists and society must address together.
 SUM: The path from discovery to application is rarely direct; fundamental research often pays off unexpectedly.
+EV: established | Physics underpins most modern technology and raises ethical questions
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What was the Russell–Einstein Manifesto? | A 1955 statement warning about nuclear weapons, leading to the Pugwash conferences.
 Q: Which physics fields are needed for a smartphone? | Electromagnetism, quantum physics (semiconductors), relativity (GPS) and more.
 M1#physics-u49-19-q1: Uncorrected relativistic GPS errors would accumulate about: | 10 km per day | 1 mm per day | 1 m per year | Nothing | 38 μs × c.
@@ -740,6 +808,9 @@ T: Research programmes | Lakatos's units of science, with a protected hard core 
 SUM: Science advances through conjectures, tests and occasional paradigm shifts.
 SUM: A theory's failure to predict one result doesn't automatically refute it; auxiliary assumptions may be at fault.
 SUM: Philosophy of science helps physicists judge claims and communicate uncertainty.
+EV: established | Science advances through conjectures, tests and occasional paradigm shifts
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a paradigm shift? | Kuhn's term for a fundamental change in a scientific framework after anomalies accumulate.
 Q: What is falsifiability? | The property of a theory that it could in principle be shown false by observation.
 M1#physics-u49-20-q1: Kuhn's book was published in: | 1962 | 1905 | 1687 | 1999 | Structure of Scientific Revolutions.

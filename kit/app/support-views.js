@@ -14,6 +14,7 @@ import { WEATHER_Q, WEATHER, report, todayWord, ALTER_EGOS, ALTER_SUB, alterToda
 import { LAYERS, PRESETS, mix, stop as stopSound, playing, soundSupported } from "../cards/wellbeing/sound.js";
 import { loadToday, recovery, recoveryEvidence } from "../cards/fitness/index.js";
 import { inferTask, newTask, complete, edit, addTasks, adminView, householdSnapshot, checklistFor, checklistTasks, CHECKLISTS, TYPES, HORIZON } from "../cards/life_admin/index.js";
+import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -41,7 +42,6 @@ export async function renderHabits(view, c) {
     <h1 id="hab-h" class="sup-title">${esc(HEADER)}</h1>
     ${alter ? `<p class="sup-note">${esc(alter.line)} Just these three today.</p>` : ""}
     ${line ? `<p class="sup-note" data-line="${line.id}">${esc(line.line)}</p>` : ""}
-    <p class="sup-toast" role="status" aria-live="polite"></p>
     ${on.length ? `<ul class="hab-list">${on.map(item).join("")}</ul>` : `<p class="sup-sub">${esc(EMPTY)}</p>`}
     ${sug ? `<div class="panel glass sup-card"><p>${esc(sug.line)}</p><div class="sup-row">${btn("Add it", `data-sug-yes="${sug.id}"`, true)}${btn(sug.id === "sunday" ? "Stop suggesting it" : "No thanks", `data-sug-no="${sug.id}"`)}</div></div>` : ""}
     ${wk.ticks ? `<p class="sup-sub">This week: ${wk.ticks} small ${wk.ticks === 1 ? "thing" : "things"} on ${wk.days} ${wk.days === 1 ? "day" : "days"}, ${wk.xp} XP.</p>` : ""}
@@ -51,7 +51,7 @@ export async function renderHabits(view, c) {
       ${off.length ? `<p class="sup-sub">${off.length} turned off. They'll stay off.</p>` : ""}
     </details>
   </section>`;
-  const say = (t) => { const el = view.querySelector(".sup-toast"); if (el) el.textContent = t || ""; };
+  const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const live = () => c.x.learner.habits || st;
   const save = async (habits, extra = {}) => { c.x.learner = { ...c.x.learner, habits }; await c.saveLearner({ habits, ...touch(x, "habits"), ...extra }); };
   if (line) save({ ...st, seen: { ...(st.seen || {}), [line.id]: today } }).catch(() => {});
@@ -261,7 +261,6 @@ export async function renderAdmin(view, c) {
     <form class="adm-add" data-add><label class="sr-only" for="adm-in">A task, in your own words</label>
       <input id="adm-in" class="input" maxlength="120" autocomplete="off" placeholder="e.g. Pay council tax £65 by Friday">${btn("Add", 'type="submit"', true)}</form>
     <div data-slot></div>
-    <p class="sup-toast" role="status" aria-live="polite"></p>
     ${v.overload ? `<p class="sup-note">${esc(v.overload)}${shared ? "" : " Tick \"show on the household link\" on a task to share it."}</p>` : ""}
     ${v.tasks.length ? `<ul class="adm-list">${v.tasks.map((t) => `<li class="adm-task${t.days < 0 ? " is-late" : ""}" data-id="${esc(t.id)}">
       <button type="button" class="adm-done" data-done="${esc(t.id)}" aria-label="Done: ${esc(t.title)}"><span class="hab-box" aria-hidden="true"></span></button>
@@ -283,7 +282,7 @@ export async function renderAdmin(view, c) {
         ${url ? `<div class="adm-qr">${qrSvg(url, { label: "QR code for the household link", size: 148 })}<p class="sup-sub">Stick it on the fridge. ${shared} ${shared === 1 ? "task is" : "tasks are"} shared.</p></div>` : ""}`}
     </div>
   </section>`;
-  const say = (t) => { const el = view.querySelector(".sup-toast"); if (el) el.textContent = t || ""; };
+  const say = (t) => { const el = toastLine(); if (el) el.textContent = t || ""; };
   const save = async (next) => { admin = next; c.x.learner = { ...c.x.learner, admin }; await c.saveLearner({ admin, ...touch(x, "life_admin") }); };
   const history = () => (admin.cleared || []).filter((h) => !h.estimated);
   const slot = view.querySelector("[data-slot]");

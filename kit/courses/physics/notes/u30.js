@@ -29,6 +29,10 @@ T: Lyapunov time | The ~5 million year timescale of chaos in the inner Solar Sys
 SUM: Celestial mechanics applies gravity and the laws of motion to planets, moons, stars and spacecraft.
 SUM: The two-body problem is solvable exactly, but three or more bodies generally aren't, and chaos is possible.
 SUM: Planets orbit the Solar System's centre of mass, which is sometimes outside the Sun.
+EV: established | Celestial mechanics applies gravity and the laws of motion to planets, moons, stars and spacecraft.
+SRC: OpenStax, Astronomy 2e, section 3.1 "The Laws of Planetary Motion" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion
+SRC: OpenStax, University Physics Volume 1, section 13.5 "Kepler's Laws of Planetary Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What are orbital elements? | Six numbers describing an orbit's size, shape, orientation and position.
 Q: What causes the Kirkwood gaps? | Orbital resonances with Jupiter clearing those regions of the asteroid belt.
 M1#physics-u30-01-q1: Pluto and Neptune are in a: | 3:2 resonance | 1:1 resonance | 2:1 resonance | No resonance | Pluto orbits twice per three Neptune orbits.
@@ -65,6 +69,9 @@ T: Red dwarfs | Stars below 0.5 M_{⊙} that burn for trillions of years.
 SUM: Stars are balls of plasma held up by pressure against gravity, powered by nuclear fusion in their cores.
 SUM: A star's mass decides how bright it shines, how long it lives and whether it ends as a white dwarf, neutron star or black hole.
 SUM: Massive stars burn their fuel disproportionately fast, so more fuel doesn't mean a longer life.
+EV: established | Stars are balls of plasma held up by pressure against gravity, powered by nuclear fusion in their cores.
+SRC: OpenStax, Astronomy 2e, section 22.1 "Evolution from the Main Sequence to Red Giants" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What decides a star's fate? | Mainly its initial mass.
 Q: How does main-sequence lifetime scale with mass? | Roughly as M^{−2.5}.
 M1#physics-u30-02-q1: The Sun will end as a: | White dwarf | Neutron star | Black hole | Supernova remnant only | Low mass.
@@ -99,6 +106,9 @@ T: Initial mass function | The distribution making many more low-mass stars than
 SUM: Stars form when cold, dense regions of molecular clouds collapse under their own gravity.
 SUM: Infalling gas conserves angular momentum, so it spins up and flattens into a disc where planets can form.
 SUM: Star formation is inefficient: only a few per cent of a cloud's mass becomes stars.
+EV: established | Stars form when cold, dense regions of molecular clouds collapse under their own gravity.
+SRC: OpenStax, Astronomy 2e, section 21.1 "Star Formation" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/21-1-star-formation
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is the Jeans mass? | The minimum mass a cloud needs for gravity to overcome thermal pressure and collapse.
 Q: What is a brown dwarf? | An object too low in mass (< 0.08 M_{⊙}) to sustain hydrogen fusion.
 M1#physics-u30-03-q1: Stars form in: | Cold, dense molecular clouds | Hot ionised gas | Black holes | Planetary nebulae | 10–20 K.
@@ -133,6 +143,9 @@ T: Eddington limit | A limit set by radiation pressure, important in massive sta
 SUM: A stable star balances the inward pull of gravity with the outward push of pressure at every depth.
 SUM: The virial theorem gives stars a negative heat capacity that self-regulates fusion.
 SUM: Pressure comes from ideal gas, radiation and electron or neutron degeneracy.
+EV: established | A stable star balances the inward pull of gravity with the outward push of pressure at every depth.
+SRC: OpenStax, Astronomy 2e, section 16.3 "The Solar Interior: Theory" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What balances gravity in a main-sequence star? | The gas (and radiation) pressure gradient.
 Q: Why do stars have negative heat capacity? | Losing energy makes them contract, converting gravitational energy so their temperature rises.
 M1#physics-u30-04-q1: The Sun's central temperature is about: | 15 million K | 5800 K | 1 million K | 1 billion K | Core.
@@ -167,6 +180,10 @@ T: Triple-alpha | The helium-burning reaction 3 ⁴He → ¹²C at ~10^{8} K.
 SUM: Stars shine by fusing light nuclei into heavier ones, forging the elements up to iron.
 SUM: Each later burning stage is shorter, from millions of years for hydrogen to about a day for silicon.
 SUM: Solar neutrinos confirm the pp chain and CNO cycle in the Sun.
+EV: established | Stars shine by fusing light nuclei into heavier ones, forging the elements up to iron.
+SRC: OpenStax, Astronomy 2e, section 16.2 "Mass, Energy, and the Theory of Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity
+SRC: OpenStax, University Physics Volume 3, section 10.6 "Nuclear Fusion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What are the two main hydrogen-burning processes? | The proton–proton chain and the CNO cycle.
 Q: Why do massive stars use the CNO cycle? | Their hotter cores make the strongly temperature-dependent CNO cycle dominant.
 M1#physics-u30-05-q1: Fusion in stars stops releasing energy at: | Iron | Helium | Carbon | Uranium | Binding energy peak.
@@ -203,6 +220,9 @@ T: Balmer lines | Hydrogen lines that peak in A stars (~10 000 K).
 SUM: A star's spectrum reveals its temperature, composition, surface gravity, motion and magnetic field.
 SUM: Payne-Gaposchkin used the Saha equation to show spectral differences come mainly from temperature.
 SUM: Spectral class tracks temperature, not mass directly.
+EV: established | A star's spectrum reveals its temperature, composition, surface gravity, motion and magnetic field.
+SRC: OpenStax, Astronomy 2e, section 17.3 "The Spectra of Stars (and Brown Dwarfs)" | secondary | 2022
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is the order of spectral types? | O, B, A, F, G, K, M (hottest to coolest).
 Q: What did Payne-Gaposchkin discover? | Stars are mostly hydrogen and helium; spectral differences reflect temperature.
 M1#physics-u30-06-q1: The Sun's spectral type is: | G2 V | M5 V | O5 I | A0 V | Yellow dwarf.
@@ -235,6 +255,10 @@ T: Main sequence | The diagonal band where stars fuse hydrogen into helium in th
 SUM: Main-sequence stars fuse hydrogen into helium and spend about 90% of their lives there.
 SUM: Their position on the HR diagram depends almost entirely on their mass, with L ∝ M^{3.5}.
 SUM: The main sequence isn't an evolutionary path; stars stay at nearly one point on it.
+EV: established | Main-sequence stars fuse hydrogen into helium and spend about 90% of their lives there.
+SRC: OpenStax, Astronomy 2e, section 18.4 "The H–R Diagram" | secondary | 2022
+SRC: OpenStax, Astronomy 2e, section 22.1 "Evolution from the Main Sequence to Red Giants" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What defines a main-sequence star? | Core hydrogen fusion into helium.
 Q: What determines a star's position on the main sequence? | Mainly its mass.
 M1#physics-u30-07-q1: The most common stars in the Milky Way are: | Red dwarfs | Blue giants | Sun-like stars | White dwarfs | M dwarfs.
@@ -269,6 +293,9 @@ T: Supergiants | Massive stars that swell hugely, such as Betelgeuse.
 SUM: When a star exhausts core hydrogen, the core contracts and heats while the outer layers swell and cool.
 SUM: L = 4πR^{2}σT^{4}, so a huge radius means a lower surface temperature for the same luminosity.
 SUM: The Sun will become a red giant, shed a planetary nebula and leave a white dwarf.
+EV: established | When a star exhausts core hydrogen, the core contracts and heats while the outer layers swell and cool.
+SRC: OpenStax, Astronomy 2e, section 22.1 "Evolution from the Main Sequence to Red Giants" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Why does a star become a red giant? | Core hydrogen runs out; shell burning makes the envelope expand and cool.
 Q: What is the helium flash? | Explosive ignition of helium in a degenerate core of a low-mass red giant.
 M1#physics-u30-08-q1: Betelgeuse is a: | Red supergiant | White dwarf | Main-sequence star | Neutron star | Orion.
@@ -303,6 +330,9 @@ T: Novae | Surface hydrogen explosions on accreting white dwarfs.
 SUM: A white dwarf is about the size of Earth with roughly the Sun's mass, held up by electron degeneracy pressure.
 SUM: White dwarfs shine from stored heat and cool for billions of years.
 SUM: White dwarfs don't contract as they cool because degeneracy pressure doesn't depend on temperature.
+EV: established | A white dwarf is about the size of Earth with roughly the Sun's mass, held up by electron degeneracy pressure.
+SRC: OpenStax, Astronomy 2e, section 23.1 "The Death of Low-Mass Stars" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What supports a white dwarf? | Electron degeneracy pressure.
 Q: Why are white dwarfs useful for dating the galaxy? | Their predictable cooling ages the oldest stellar populations.
 M1#physics-u30-09-q1: A typical white dwarf is about the size of: | Earth | The Sun | Jupiter | A city | ~7000 km.
@@ -336,6 +366,9 @@ T: Nuclear pasta | Neutron-rich nuclei and free neutrons in the inner crust.
 SUM: A neutron star is the densest matter known outside black holes, supported by neutron degeneracy and nuclear forces.
 SUM: It has an iron crust, superfluid neutrons and possibly exotic cores.
 SUM: NICER timing and gravitational waves constrain the equation of state of dense matter.
+EV: established | A neutron star is the densest matter known outside black holes, supported by neutron degeneracy and nuclear forces.
+SRC: OpenStax, Astronomy 2e, section 23.4 "Pulsars and the Discovery of Neutron Stars" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What supports a neutron star? | Neutron degeneracy pressure and repulsive nuclear forces.
 Q: What is a magnetar? | A neutron star with an extremely strong magnetic field (~10^{10}–10^{11} T).
 M1#physics-u30-10-q1: A neutron star's radius is about: | 12 km | 1000 km | 1 km | 7000 km | Tiny.
@@ -371,6 +404,9 @@ T: Millisecond pulsars | Old pulsars spun up by accreting matter from a companio
 SUM: Pulsars are rotating neutron stars that sweep beams of radiation across Earth, producing regular pulses.
 SUM: Pulsars spin down as rotational energy powers radiation and winds.
 SUM: Pulsar timing arrays reported evidence in 2023 for a nanohertz gravitational-wave background.
+EV: established | Pulsars are rotating neutron stars that sweep beams of radiation across Earth, producing regular pulses.
+SRC: OpenStax, Astronomy 2e, section 23.4 "Pulsars and the Discovery of Neutron Stars" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-4-pulsars-and-the-discovery-of-neutron-stars
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Who discovered pulsars? | Jocelyn Bell Burnell (with Antony Hewish), 1967.
 Q: What are millisecond pulsars? | Old pulsars spun up by accretion from a companion, rotating hundreds of times per second.
 M1#physics-u30-11-q1: The first exoplanets were found around: | A pulsar | The Sun | A white dwarf | A red giant | 1992.
@@ -405,6 +441,9 @@ T: M–σ relation | The correlation of black hole masses with host galaxies' bu
 SUM: Black holes are found as stellar remnants in binaries, as giants at galaxy centres and through gravitational waves.
 SUM: Black holes and galaxies co-evolve, with feedback from active nuclei regulating star formation.
 SUM: Most black holes are found indirectly through their effects on matter and light.
+EV: established | Black holes are found as stellar remnants in binaries, as giants at galaxy centres and through gravitational waves.
+SRC: OpenStax, Astronomy 2e, section 24.6 "Evidence for Black Holes" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-6-evidence-for-black-holes
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: How are stellar black holes detected? | In X-ray binaries, via gravitational waves, and from companions' orbits.
 Q: What is the M–σ relation? | Correlation between supermassive black hole mass and host galaxy bulge velocity dispersion.
 M1#physics-u30-12-q1: The EHT imaged black holes using: | Very-long-baseline radio interferometry | Optical telescopes | X-rays only | Neutrinos | Earth-sized virtual telescope.
@@ -440,6 +479,10 @@ T: Phillips relation | Standardisation of type Ia peak luminosity for distances.
 SUM: Supernovae come from collapsing massive stars or exploding white dwarfs and scatter heavy elements.
 SUM: Neutrinos carry about 99% of a core-collapse supernova's energy.
 SUM: Type Ia supernovae revealed accelerating expansion.
+EV: established | Supernovae come from collapsing massive stars or exploding white dwarfs and scatter heavy elements.
+SRC: OpenStax, Astronomy 2e, section 23.2 "Evolution of Massive Stars: An Explosive Finish" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish
+SRC: OpenStax, Astronomy 2e, section 23.3 "Supernova Observations" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What powers a type Ia supernova's light? | Radioactive decay of nickel-56 to cobalt-56 and iron-56.
 Q: How were neutrinos from SN 1987A detected? | By underground detectors (Kamiokande, IMB) hours before the light was seen.
 M1#physics-u30-13-q1: Type Ia supernovae are standard candles because: | Their peak luminosity can be calibrated | They're all at the same distance | They're dim | They have no spectra | Phillips relation.
@@ -476,6 +519,10 @@ T: Standard siren | A merger used for an independent Hubble constant measurement
 SUM: Merging neutron stars emit gravitational waves, a gamma-ray burst and a kilonova rich in heavy elements.
 SUM: GW170817 showed gravitational waves travel at c and that short gamma-ray bursts come from neutron-star mergers.
 SUM: Not every neutron-star merger will be seen in light.
+EV: established | Merging neutron stars emit gravitational waves, a gamma-ray burst and a kilonova rich in heavy elements.
+SRC: OpenStax, Astronomy 2e, section 24.7 "Gravitational Wave Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy
+SRC: OpenStax, Astronomy 2e, section 23.6 "The Mystery of the Gamma-Ray Bursts" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What was special about GW170817? | First event seen in both gravitational waves and electromagnetic radiation, a neutron-star merger.
 Q: What is a kilonova? | A transient powered by radioactive decay of r-process elements made in a neutron-star merger.
 M1#physics-u30-14-q1: GW170817 confirmed short gamma-ray bursts come from: | Neutron-star mergers | Supernovae | Pulsars | White dwarfs | 1.7 s delay.
@@ -510,6 +557,10 @@ T: Blue stragglers | Stars rejuvenated by mass transfer or mergers.
 SUM: Most stars are in binary or multiple systems, which are essential for measuring stellar masses.
 SUM: Interacting binaries transfer mass, producing novae, supernovae, X-ray sources and gravitational-wave sources.
 SUM: In Algol, the originally more massive star evolved first and transferred mass to its companion.
+EV: established | Most stars are in binary or multiple systems, which are essential for measuring stellar masses.
+SRC: OpenStax, Astronomy 2e, section 18.2 "Measuring Stellar Masses" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses
+SRC: OpenStax, Astronomy 2e, section 23.5 "The Evolution of Binary Star Systems" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Why are binaries important for stellar physics? | Their orbits give stellar masses directly.
 Q: What is Roche lobe overflow? | Mass transfer when a star expands beyond its Roche lobe, spilling matter through L1 to its companion.
 M1#physics-u30-15-q1: Eclipsing binaries give: | Stellar radii and inclinations | Only colours | Temperatures only | Nothing | Light curves.
@@ -545,6 +596,9 @@ T: Magnetorotational instability | The source of turbulent viscosity in discs.
 SUM: Gas falling inward with angular momentum forms a rotating accretion disc heated by friction and turbulence.
 SUM: Accretion is the most efficient power source after matter–antimatter annihilation, up to ~42% for spinning black holes.
 SUM: Discs launch jets, show outbursts and produce quasi-periodic oscillations.
+EV: established | Gas falling inward with angular momentum forms a rotating accretion disc heated by friction and turbulence.
+SRC: OpenStax, Astronomy 2e, section 23.5 "The Evolution of Binary Star Systems" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-5-the-evolution-of-binary-star-systems
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: How efficient is accretion onto black holes? | Between about 6% and 42% of rest-mass energy.
 Q: What transports angular momentum in accretion discs? | Turbulence from the magnetorotational instability.
 M1#physics-u30-16-q1: The Eddington luminosity is set by: | Radiation pressure balancing gravity | Fusion | Disc size | Rotation | L_{Edd} ∝ M.
@@ -582,6 +636,10 @@ T: Biosignatures | Gas combinations out of chemical equilibrium.
 SUM: Over 5000 exoplanets have been found, showing planets are common.
 SUM: Super-Earths and mini-Neptunes are the most common types, absent from our Solar System.
 SUM: Transit surveys only see edge-on orbits, so occurrence rates must correct for geometric bias.
+EV: established | Over 5000 exoplanets have been found, showing planets are common.
+SRC: OpenStax, Astronomy 2e, section 21.4 "Planets beyond the Solar System: Search and Discovery" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery
+SRC: OpenStax, Astronomy 2e, section 21.5 "Exoplanets Everywhere: What We Are Learning" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/21-5-exoplanets-everywhere-what-we-are-learning
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: How does the transit method find planets? | By detecting periodic dips in a star's brightness as a planet crosses it.
 Q: What was the first exoplanet found around a Sun-like star? | 51 Pegasi b (1995), a hot Jupiter.
 M1#physics-u30-17-q1: The radial velocity method measures: | A planet's minimum mass | Its radius | Its temperature | Its atmosphere | Star wobble.
@@ -616,6 +674,10 @@ T: Migration | Planets exchanging angular momentum with discs and moving inward 
 SUM: Planetary systems form from discs of gas and dust around young stars.
 SUM: More solid material beyond the snow line lets giant planet cores form faster.
 SUM: Planetary systems aren't static; migration and instabilities can rearrange orbits.
+EV: established | Planetary systems form from discs of gas and dust around young stars.
+SRC: OpenStax, Astronomy 2e, section 14.3 "Formation of the Solar System" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system
+SRC: OpenStax, Astronomy 2e, section 21.6 "New Perspectives on Planet Formation" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/21-6-new-perspectives-on-planet-formation
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What is core accretion? | Formation of giant planets by building a solid core that then captures gas.
 Q: What is the snow line? | The distance from a young star beyond which water ice can condense.
 M1#physics-u30-18-q1: Hot Jupiters probably reached small orbits by: | Migration | Forming there | Collisions only | Capture from other stars | Disc interactions.
@@ -650,6 +712,9 @@ T: Local Bubble | A hot cavity carved by supernovae in which the Sun sits.
 SUM: The ISM is the reservoir from which stars form and into which they return enriched material.
 SUM: Its phases range from cold molecular clouds to hot ionised gas from supernova bubbles, in rough pressure balance.
 SUM: The diffuse ISM is far emptier than the best laboratory vacuums.
+EV: established | The ISM is the reservoir from which stars form and into which they return enriched material.
+SRC: OpenStax, Astronomy 2e, section 20.1 "The Interstellar Medium" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/20-1-the-interstellar-medium
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What are the main phases of the ISM? | Molecular, cold neutral, warm neutral and ionised, and hot ionised.
 Q: How is atomic hydrogen in the ISM mapped? | With the 21 cm hyperfine line.
 M1#physics-u30-19-q1: The Sun sits within: | The Local Bubble | A molecular cloud | A globular cluster | The galactic halo | Supernova cavity.
@@ -683,6 +748,10 @@ T: Filaments | Structures in clouds along which dense cores form.
 SUM: Giant molecular clouds, up to millions of solar masses, are the birthplaces of stars and planets.
 SUM: Molecules form on dust grain surfaces, and dust shields them from UV.
 SUM: Molecular clouds are mostly H_{2} but are seen mainly through trace molecules like CO.
+EV: established | Giant molecular clouds, up to millions of solar masses, are the birthplaces of stars and planets.
+SRC: OpenStax, Astronomy 2e, section 20.2 "Interstellar Gas" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas
+SRC: OpenStax, Astronomy 2e, section 21.1 "Star Formation" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/21-1-star-formation
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Why is CO used to trace molecular clouds? | H_{2} has no dipole and is hard to detect; CO is abundant and emits bright rotational lines.
 Q: What disperses molecular clouds? | Radiation, winds and supernovae from the stars they form.
 M1#physics-u30-20-q1: Molecular clouds have temperatures around: | 10–20 K | 10 000 K | 1 million K | 300 K | Cold.
@@ -716,6 +785,9 @@ T: PAHs | Polycyclic aromatic hydrocarbons, a component of dust.
 SUM: Cosmic dust is tiny grains of silicates, carbon and ices, about 1% of the ISM's mass.
 SUM: Dust absorbs UV and visible light and re-emits it in the infrared.
 SUM: Interstellar reddening isn't a Doppler redshift; spectral lines don't move.
+EV: established | Cosmic dust is tiny grains of silicates, carbon and ices, about 1% of the ISM's mass.
+SRC: OpenStax, Astronomy 2e, section 20.3 "Cosmic Dust" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/20-3-cosmic-dust
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is interstellar extinction? | Dimming of starlight by dust absorption and scattering, stronger at shorter wavelengths.
 Q: How does dust reveal magnetic fields? | Aligned grains polarise starlight and their own emission.
 M1#physics-u30-21-q1: Interstellar dust makes stars look: | Redder and dimmer | Bluer | Brighter | Unchanged | Reddening.
@@ -750,6 +822,9 @@ T: Strömgren spheres | Ionised regions around hot stars, sized by ionising phot
 SUM: Nebulae are clouds of gas and dust that glow, reflect or block light.
 SUM: Hydrogen recombination emits strongly at Hα, so H II regions look red.
 SUM: Planetary nebulae have nothing to do with planets.
+EV: established | Nebulae are clouds of gas and dust that glow, reflect or block light.
+SRC: OpenStax, Astronomy 2e, section 20.2 "Interstellar Gas" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What powers an emission nebula? | UV light from hot young stars ionising the gas.
 Q: What is a planetary nebula? | A glowing shell of gas ejected by a dying low-mass star, ionised by its hot core.
 M1#physics-u30-22-q1: Reflection nebulae look blue because: | Dust scatters blue light more | They're hot | They emit Hα | They contain oxygen | Scattering.
@@ -783,6 +858,9 @@ T: Turn-off | The point where stars leave the main sequence, giving a cluster's 
 SUM: Star clusters are groups of stars born together, sharing age and composition.
 SUM: The main-sequence turn-off gives a cluster's age, and globular ages set a lower limit on the universe's age.
 SUM: Cluster stars aren't all the same mass; they're the same age.
+EV: established | Star clusters are groups of stars born together, sharing age and composition.
+SRC: OpenStax, Astronomy 2e, section 22.2 "Star Clusters" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/22-2-star-clusters
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: How is a cluster's age found? | From the main-sequence turn-off point on its HR diagram.
 Q: How do open and globular clusters differ? | Open: young, loose, in the disc. Globular: old, dense, in the halo.
 M1#physics-u30-23-q1: The Pleiades is a: | Young open cluster | Globular cluster | Galaxy | Nebula only | Seven Sisters.
@@ -821,6 +899,9 @@ T: Cosmic noon | The peak of cosmic star formation ~10 billion years ago.
 SUM: Galaxies formed as gas cooled within dark matter haloes that grew from tiny density fluctuations.
 SUM: Mergers transform spirals into ellipticals, and feedback regulates star formation.
 SUM: JWST finds surprisingly bright, massive galaxies within 300–400 million years of the Big Bang.
+EV: established | Galaxies formed as gas cooled within dark matter haloes that grew from tiny density fluctuations.
+SRC: OpenStax, Astronomy 2e, section 28.5 "The Formation and Evolution of Galaxies and Structure in the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: How do galaxies form in the standard model? | Gas cools within hierarchically growing dark matter haloes.
 Q: What is "cosmic noon"? | The epoch ~10 billion years ago when cosmic star formation peaked.
 M1#physics-u30-24-q1: The Milky Way is a: | Barred spiral | Elliptical | Irregular | Lenticular | SBbc.
@@ -854,6 +935,9 @@ T: Collisionless dynamics | Stars in galaxies rarely collide.
 SUM: Stellar motions reveal galaxies' masses, dark matter haloes and the origin of spiral arms and bars.
 SUM: Bars drive gas inward, feeding central star formation and black holes.
 SUM: Spiral arms aren't fixed structures of the same stars; stars move through them.
+EV: established | Stellar motions reveal galaxies' masses, dark matter haloes and the origin of spiral arms and bars.
+SRC: OpenStax, Astronomy 2e, section 25.3 "The Mass of the Galaxy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/25-3-the-mass-of-the-galaxy
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is density wave theory? | Spiral arms are density patterns rotating slower than stars, compressing gas as it passes through.
 Q: What is the Tully–Fisher relation? | Luminosity of spiral galaxies scales as rotation speed to about the fourth power.
 M1#physics-u30-25-q1: Stars in galaxies are: | Essentially collisionless | Constantly colliding | Fixed in place | Moving randomly at light speed | Huge separations.
@@ -888,6 +972,9 @@ T: MOND | Modified Newtonian Dynamics, changing gravity at very low acceleration
 SUM: Flat rotation curves, lensing and cluster dynamics show galaxies are embedded in massive dark matter haloes.
 SUM: MOND fits many rotation curves but struggles with clusters, the Bullet Cluster and the CMB.
 SUM: Dark matter isn't simply dim stars or gas; nucleosynthesis and the CMB limit ordinary matter to ~5%.
+EV: established | Flat rotation curves, lensing and cluster dynamics show galaxies are embedded in massive dark matter haloes.
+SRC: OpenStax, Astronomy 2e, section 28.4 "The Challenge of Dark Matter" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What do flat rotation curves imply? | Mass continues to increase with radius: an extended dark matter halo.
 Q: Who measured galaxy rotation curves showing dark matter? | Vera Rubin and Kent Ford (1970s).
 M1#physics-u30-26-q1: Dark matter outweighs ordinary matter by about: | 5 to 1 | 1 to 1 | 100 to 1 | 1 to 5 | Ω_{dm}/Ω_{b}.
@@ -924,6 +1011,10 @@ T: Blazar | An AGN seen looking down the jet.
 SUM: AGN outshine their galaxies, powered by gas falling into supermassive black holes.
 SUM: AGN winds and jets heat and expel gas, quenching star formation in massive galaxies.
 SUM: AGN are powered by accretion, not by the black hole itself.
+EV: established | AGN outshine their galaxies, powered by gas falling into supermassive black holes.
+SRC: OpenStax, Astronomy 2e, section 28.2 "Galaxy Mergers and Active Galactic Nuclei" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei
+SRC: OpenStax, Astronomy 2e, section 27.2 "Supermassive Black Holes: What Quasars Really Are" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/27-2-supermassive-black-holes-what-quasars-really-are
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What powers an AGN? | Accretion onto a supermassive black hole.
 Q: What is the AGN unified model? | Different AGN types are explained by viewing angle and accretion properties of the same structure.
 M1#physics-u30-27-q1: A blazar is an AGN viewed: | Down its jet | Edge-on through the torus | From behind | With no black hole | Beamed emission.
@@ -955,6 +1046,9 @@ T: Gunn–Peterson troughs | Absorption showing reionisation ending around z ≈
 SUM: Quasars shine with up to thousands of times a galaxy's light from a tiny region.
 SUM: Variability on days shows the emitting regions are only light-days across.
 SUM: Quasar redshifts are cosmological.
+EV: established | Quasars shine with up to thousands of times a galaxy's light from a tiny region.
+SRC: OpenStax, Astronomy 2e, section 27.1 "Quasars" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/27-1-quasars
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What did Schmidt discover about 3C 273? | Its spectrum was highly redshifted, implying great distance and enormous luminosity.
 Q: What is the Lyman-alpha forest? | Many absorption lines in quasar spectra from intergalactic hydrogen clouds at different redshifts.
 M1#physics-u30-28-q1: Rapid quasar variability implies: | A very compact emitting region | Large size | Nearby objects | Errors | Light-travel time.
@@ -990,6 +1084,10 @@ T: Time-delay cosmography | Measuring H_{0} from delays between lensed images.
 SUM: Galaxies and clusters act as lenses that magnify, distort and multiply images of objects behind them.
 SUM: Euclid and Rubin will measure billions of galaxy shapes to map dark matter with weak lensing.
 SUM: Lensing magnifies by focusing light; surface brightness is conserved.
+EV: established | Galaxies and clusters act as lenses that magnify, distort and multiply images of objects behind them.
+SRC: OpenStax, Astronomy 2e, section 28.4 "The Challenge of Dark Matter" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter
+SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is weak lensing used for? | Mapping dark matter statistically from small distortions of many background galaxies.
 Q: What is Earendel? | A very distant individual star at z ≈ 6.2, magnified by lensing.
 M1#physics-u30-29-q1: The Einstein Cross is an example of: | Strong lensing | Weak lensing | Microlensing | A supernova | Four quasar images.
@@ -1023,6 +1121,9 @@ T: Grazing-incidence | Mirrors reflecting X-rays only at very shallow angles.
 SUM: High-energy astrophysics studies X-rays, gamma rays, cosmic rays and neutrinos from the most violent places in the universe.
 SUM: Non-thermal emission dominates: synchrotron, inverse Compton, pion decay and bremsstrahlung.
 SUM: High-energy photons can't be focused like visible light.
+EV: established | High-energy astrophysics studies X-rays, gamma rays, cosmic rays and neutrinos from the most violent places in the universe.
+SRC: OpenStax, Astronomy 2e, section 23.6 "The Mystery of the Gamma-Ray Bursts" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What are gamma-ray bursts? | Brief, extremely energetic flashes from collapsing massive stars or merging neutron stars.
 Q: How do ground-based gamma-ray telescopes detect photons? | By imaging Cherenkov light from particle showers they create in the atmosphere.
 M1#physics-u30-30-q1: Long gamma-ray bursts come from: | Collapsing massive stars | Neutron-star mergers | Comets | Planets | Collapsars.
@@ -1056,6 +1157,9 @@ T: Air showers | Cascades created by cosmic rays and detected by ground arrays.
 SUM: Cosmic rays span energies from MeV to beyond 10^{20} eV, far exceeding any human accelerator.
 SUM: Galactic cosmic rays are accelerated in supernova remnant shocks.
 SUM: Charged particles spiral in galactic magnetic fields, so their directions are scrambled.
+EV: established | Cosmic rays span energies from MeV to beyond 10^{20} eV, far exceeding any human accelerator.
+SRC: OpenStax, Astronomy 2e, section 20.4 "Cosmic Rays" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/20-4-cosmic-rays
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Who discovered cosmic rays? | Victor Hess, using balloon flights (1912).
 Q: What is the GZK cut-off? | The energy (~5 × 10^{19} eV) above which cosmic-ray protons lose energy interacting with CMB photons.
 M1#physics-u30-31-q1: Most cosmic rays are: | Protons | Electrons | Photons | Neutrinos | ~90%.
@@ -1090,6 +1194,9 @@ T: Geoneutrinos | Neutrinos from radioactive decay in Earth.
 SUM: Neutrinos pass almost unhindered through matter, carrying information from stellar cores and cosmic accelerators.
 SUM: Tiny interaction cross-sections mean neutrino detectors must be enormous.
 SUM: Neutrino directions point back to where they were made.
+EV: established | Neutrinos pass almost unhindered through matter, carrying information from stellar cores and cosmic accelerators.
+SRC: OpenStax, Astronomy 2e, section 16.4 "The Solar Interior: Observations" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/16-4-the-solar-interior-observations
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Why are neutrinos valuable astronomical messengers? | They travel unimpeded and undeflected from dense, distant sources.
 Q: What did SN 1987A's neutrinos confirm? | That core-collapse supernovae release most energy as neutrinos.
 M1#physics-u30-32-q1: IceCube is located in: | Antarctic ice | The Pacific | A mountain | Space | South Pole.
@@ -1126,6 +1233,9 @@ T: LISA | A 2030s space detector for massive black hole mergers and white dwarf 
 SUM: Gravitational-wave astronomy observes merging black holes and neutron stars independently of light.
 SUM: It measures masses, spins and distances directly from gravity and tests GR in strong fields.
 SUM: Detectors are nearly omnidirectional, so locating sources needs several detectors.
+EV: established | Gravitational-wave astronomy observes merging black holes and neutron stars independently of light.
+SRC: OpenStax, Astronomy 2e, section 24.7 "Gravitational Wave Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What are gravitational-wave "standard sirens"? | Mergers whose gravitational-wave signals give distances directly, for measuring cosmic expansion.
 Q: What did GW190521 reveal? | A black hole merger with components in the pair-instability mass gap.
 M1#physics-u30-33-q1: Third-generation detectors planned include: | Einstein Telescope and Cosmic Explorer | Hubble | JWST | ALMA | Next-gen interferometers.
@@ -1163,6 +1273,10 @@ T: SNEWS | An alert system for supernova neutrinos, which arrive hours before li
 SUM: Multi-messenger astronomy combines light, gravitational waves, neutrinos and cosmic rays from the same event.
 SUM: SN 1987A, GW170817 and TXS 0506+056 are landmark events.
 SUM: Different messengers from one event can arrive at different times.
+EV: established | Multi-messenger astronomy combines light, gravitational waves, neutrinos and cosmic rays from the same event.
+SRC: OpenStax, Astronomy 2e, section 24.7 "Gravitational Wave Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy
+SRC: OpenStax, Astronomy 2e, section 23.6 "The Mystery of the Gamma-Ray Bursts" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts
+SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is multi-messenger astronomy? | Combining observations of light, gravitational waves, neutrinos and cosmic rays from the same sources.
 Q: Why did neutrinos from SN 1987A arrive before the light? | They escaped immediately, while light took hours to break out of the star.
 M1#physics-u30-34-q1: GW170817 was observed in: | Gravitational waves and across the electromagnetic spectrum | Neutrinos only | Radio only | Cosmic rays | Multi-messenger.

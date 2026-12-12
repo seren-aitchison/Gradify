@@ -533,7 +533,7 @@
  ],
  "journey.html": [
   "Your Learning Journey: Progress and Next Steps · Gradify",
-  "Your Gradify level, streak, daily goal, quests, achievements and progress in every subject, in one place."
+  "Your Gradify level, Momentum, daily goal, quests, achievements and progress in every subject, in one place."
  ],
  "juniorgradify/course/index.html": [
   "Free Primary Course Online: Notes and Flashcards",
@@ -673,11 +673,11 @@
  ],
  "scigradify/biology/index.html": [
   "Free Biology Course Online: Notes and Flashcards",
-  "Free online Biology course for science students: 604 lessons with revision notes, flashcards, practice questions and practice exams."
+  "Free online Biology course for science students: 953 lessons with revision notes, flashcards, practice questions and practice exams."
  ],
  "scigradify/chemistry/index.html": [
   "Free Chemistry Course Online: Notes and Flashcards",
-  "Free online Chemistry course for science students: 460 lessons with revision notes, flashcards, practice questions and practice exams."
+  "Free online Chemistry course for science students: 594 lessons with revision notes, flashcards, practice questions and practice exams."
  ],
  "scigradify/index.html": [
   "Biology, Chemistry & Physics Revision Online | SciGradify",
@@ -742,6 +742,10 @@
  "tools/atom-economy-calculator/index.html": [
   "Atom Economy Calculator (With Formula and Worked Example)",
   "Free atom economy calculator: enter the Mr of the desired product and the total Mr of the reactants to get the atom economy, with the formula and working."
+ ],
+ "tools/audit-a-lesson/index.html": [
+  "Audit a Lesson Plan: Free Lesson Plan Quality Checklist",
+  "Paste a lesson plan or notes and get a readable audit on nine dimensions of lesson quality, with suggested fixes, or check it against your own criteria."
  ],
  "tools/bookmarklet/index.html": [
   "Send to Gradify Bookmarklet: Any Webpage to Flashcards",
@@ -837,7 +841,7 @@
  ],
  "tools/index.html": [
   "Free Study Tools, Planners and Grade Calculators · Gradify",
-  "62 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
+  "63 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
  ],
  "tools/lincoln-index-calculator/index.html": [
   "Lincoln Index Calculator: Mark-Release-Recapture",

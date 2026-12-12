@@ -1,0 +1,173 @@
+{
+ "id": "bio-potato-calibration-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 3: the water potential of potato tissue",
+ "title": "Percentage change in mass of potato chips (AQA sample results)",
+ "caption": "AQA's sample results, recalculated from the masses given: +4.1% in water, +0.9% at 0.2, −4.5% at 0.4, −7.0% at 0.6, −10.3% at 0.8 and −12.6% at 1.0 mol dm⁻³ sucrose. The line crosses 0% change at about 0.23 mol dm⁻³: a solution with the same water potential as the potato cells.",
+ "alt": "A graph of percentage change in mass from −14 to +6 against sucrose concentration from 0 to 1.0 mol dm⁻³. Six points joined by straight lines fall from +4.1 at 0 to −12.6 at 1.0, crossing zero at about 0.23.",
+ "description": [
+  "0.0 mol dm⁻³: +4.1%. 0.2: +0.9%.",
+  "0.4: −4.5%. 0.6: −7.0%.",
+  "0.8: −10.3%. 1.0: −12.6%.",
+  "The line crosses 0% at about 0.23 mol dm⁻³."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   1.0
+  ],
+  "y": [
+   -14,
+   6
+  ]
+ },
+ "ticks": [
+  [
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  [
+   -12,
+   -8,
+   -4,
+   0,
+   4
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "sucrose concentration / mol dm⁻³",
+  "percentage change in mass"
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 4.13
+  },
+  {
+   "x": 0.2,
+   "y": 0.91
+  },
+  {
+   "x": 0.4,
+   "y": -4.49
+  },
+  {
+   "x": 0.6,
+   "y": -7.02
+  },
+  {
+   "x": 0.8,
+   "y": -10.31
+  },
+  {
+   "x": 1.0,
+   "y": -12.64
+  }
+ ],
+ "curves": [
+  {
+   "expr": "4.13+(x-0)*-16.1",
+   "domain": [
+    0,
+    0.2
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "0.91+(x-0.2)*-27.0",
+   "domain": [
+    0.2,
+    0.4
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "-4.49+(x-0.4)*-12.65",
+   "domain": [
+    0.4,
+    0.6
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "-7.02+(x-0.6)*-16.45",
+   "domain": [
+    0.6,
+    0.8
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "-10.31+(x-0.8)*-11.65",
+   "domain": [
+    0.8,
+    1.0
+   ],
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "4.13+(x-0)*-16.1",
+   "x": 0,
+   "y": 4.13,
+   "name": "0.0 mol dm⁻³: +4.1%"
+  },
+  {
+   "type": "point",
+   "expr": "4.13+(x-0)*-16.1",
+   "x": 0.2,
+   "y": 0.91,
+   "name": "0.2 mol dm⁻³: +0.9%"
+  },
+  {
+   "type": "point",
+   "expr": "0.91+(x-0.2)*-27.0",
+   "x": 0.4,
+   "y": -4.49,
+   "name": "0.4 mol dm⁻³: -4.5%"
+  },
+  {
+   "type": "point",
+   "expr": "-4.49+(x-0.4)*-12.65",
+   "x": 0.6,
+   "y": -7.02,
+   "name": "0.6 mol dm⁻³: -7.0%"
+  },
+  {
+   "type": "point",
+   "expr": "-7.02+(x-0.6)*-16.45",
+   "x": 0.8,
+   "y": -10.31,
+   "name": "0.8 mol dm⁻³: -10.3%"
+  },
+  {
+   "type": "point",
+   "expr": "-10.31+(x-0.8)*-11.65",
+   "x": 1.0,
+   "y": -12.64,
+   "name": "1.0 mol dm⁻³: -12.6%"
+  },
+  {
+   "type": "value",
+   "expr": "0.91+(x-0.2)*-27.0",
+   "x": 0.23,
+   "name": "crosses 0% at about 0.23 mol dm⁻³",
+   "between": [
+    -0.3,
+    0.3
+   ]
+  }
+ ]
+}

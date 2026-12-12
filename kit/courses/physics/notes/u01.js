@@ -25,6 +25,10 @@ T: Falsifiable | Able to make predictions precise enough to be proved wrong by m
 SUM: Physics aims to describe, explain, predict and unify phenomena with the fewest principles.
 SUM: It spans about 60 orders of magnitude in length, and different theories are accurate in different regimes.
 SUM: A theory survives only as long as no reliable measurement contradicts it within its domain.
+EV: established | Physics aims to describe, explain, predict and unify phenomena with the fewest principles.
+SRC: OpenStax, University Physics Volume 1, section 1.1 "The Scope and Scale of Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What are the four main aims of physics? | To describe, explain, predict and unify natural phenomena using as few principles as possible.
 Q: Roughly how many orders of magnitude in length does physics span? | About 60, from the Planck length (~10^{-35} m) to the observable universe (~10^{27} m).
 Q: Give an example of unification in physics. | Maxwell's equations unified electricity, magnetism and light; the electroweak theory unified electromagnetism with the weak force.
@@ -58,6 +62,9 @@ T: Operational definition | A definition of a quantity by the procedure used to 
 SUM: A physical quantity is a numerical value times a unit; changing the unit changes the number inversely but not the quantity.
 SUM: Extensive quantities add when systems combine, while intensive quantities do not.
 SUM: In quantum mechanics an observable is an operator and a measurement returns one of its eigenvalues.
+EV: established | A physical quantity is a numerical value times a unit; changing the unit changes the number inversely but not the quantity.
+SRC: OpenStax, College Physics 2e, section 1.2 "Physical Quantities and Units" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-2-physical-quantities-and-units
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: What is an operational definition? | A definition of a quantity by the procedure used to measure it.
 Q: Is temperature extensive or intensive? | Intensive: joining two identical systems doesn't double the temperature.
 Q: In quantum mechanics, what does a measurement of an observable return? | One of the eigenvalues of its operator, with a probability set by the state.
@@ -95,6 +102,9 @@ T: Derived unit | A unit that is a product of powers of the base units, such as 
 SUM: The SI defines seven base units by fixing exact values of seven constants of nature.
 SUM: Every other unit is a product of powers of the base units.
 SUM: Since 2019 no SI unit depends on a physical artefact.
+EV: established | The SI defines seven base units by fixing exact values of seven constants of nature.
+SRC: OpenStax, University Physics Volume 1, section 1.2 "Units and Standards" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: How many SI base units are there? | Seven: s, m, kg, A, K, mol, cd.
 Q: Which constant now defines the kilogram? | The Planck constant h, fixed at 6.626 070 15 × 10^{-34} J s.
 Q: What is the pascal in base units? | kg m^{-1} s^{-2}.
@@ -127,6 +137,9 @@ T: Buckingham π theorem | n variables built from k independent dimensions can b
 SUM: Only quantities with the same dimensions can be added, subtracted or equated.
 SUM: Rayleigh's method finds how a quantity depends on others but cannot give dimensionless constants such as 2π.
 SUM: Dimensional analysis can rule things out, never fully rule them in.
+EV: established | Only quantities with the same dimensions can be added, subtracted or equated.
+SRC: OpenStax, University Physics Volume 1, section 1.4 "Dimensional Analysis" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: What are the dimensions of energy? | M L^{2} T^{-2}.
 Q: What does the Buckingham π theorem say? | n variables with k independent dimensions can be combined into n − k independent dimensionless groups that the physics depends on.
 Q: Why must the argument of e^{x} be dimensionless? | Its power series adds 1 + x + x^{2}/2 + …, and only like dimensions can be added.
@@ -161,6 +174,9 @@ T: Conversion factor | A fraction equal to one, such as 1000 m / 1 km, used to c
 SUM: Conversions multiply by fractions equal to one, cancelling units like algebra.
 SUM: A prefix applies to the unit before any power, so 1 cm^{3} = 10^{-6} m^{3}.
 SUM: To convert km h^{-1} to m s^{-1}, divide by 3.6.
+EV: established | Conversions multiply by fractions equal to one, cancelling units like algebra.
+SRC: OpenStax, University Physics Volume 1, section 1.3 "Unit Conversion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-3-unit-conversion
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: How many m^{3} are in 1 cm^{3}? | 10^{-6} m^{3}.
 Q: How do you convert km h^{-1} to m s^{-1}? | Divide by 3.6.
 Q: What is 1 kWh in joules? | 3.6 × 10^{6} J.
@@ -195,6 +211,10 @@ T: Pseudovector | A quantity like torque or angular momentum that rotates like a
 SUM: A scalar has magnitude only; a vector has magnitude and direction and adds by the parallelogram rule.
 SUM: Resolve vectors into perpendicular components, add those, then find the magnitude and direction.
 SUM: Some scalars can be negative, and negative does not mean vector.
+EV: established | A scalar has magnitude only; a vector has magnitude and direction and adds by the parallelogram rule.
+SRC: OpenStax, University Physics Volume 1, section 2.1 "Scalars and Vectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/2-1-scalars-and-vectors
+SRC: OpenStax, College Physics 2e, section 2.2 "Vectors, Scalars, and Coordinate Systems" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/2-2-vectors-scalars-and-coordinate-systems
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Is work a scalar or a vector? | A scalar (the dot product of force and displacement), though it can be negative.
 Q: How do you find the magnitude of a vector from its components? | |A| = √(A_{x}^{2} + A_{y}^{2} + A_{z}^{2}).
 Q: What is a pseudovector? | A quantity like angular momentum that rotates like a vector but does not change sign under reflection.
@@ -228,6 +248,9 @@ T: Scientific notation | Writing a number as a × 10^{n} with 1 ≤ a < 10, maki
 SUM: A result should never claim more precision than its data.
 SUM: Products and quotients keep the fewest significant figures; sums and differences keep the fewest decimal places.
 SUM: Keep extra digits during the working and round once, at the end.
+EV: established | A result should never claim more precision than its data.
+SRC: OpenStax, University Physics Volume 1, section 1.6 "Significant Figures" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: How many significant figures are in 0.00340? | Three (3, 4 and the trailing 0).
 Q: What sets the significant figures of a product? | The input with the fewest significant figures.
 Q: How should 1 250 000 with 3 significant figures be written? | 1.25 × 10^{6}.
@@ -264,6 +287,9 @@ T: Order of magnitude | The power of ten nearest to a quantity.
 SUM: An order-of-magnitude estimate gets the answer to within a factor of about 10 using rough inputs.
 SUM: Break the problem into factors you can guess and use round numbers and powers of ten.
 SUM: Don't give an estimate to several significant figures; that is false precision.
+EV: established | An order-of-magnitude estimate gets the answer to within a factor of about 10 using rough inputs.
+SRC: OpenStax, University Physics Volume 1, section 1.5 "Estimates and Fermi Calculations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-5-estimates-and-fermi-calculations
+SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-4-approximation
 Q: What is a Fermi problem? | An estimation problem solved by breaking it into factors that can be roughly guessed.
 Q: What is the order of magnitude of the Earth's radius in metres? | 10^{7} m (6.4 × 10^{6} m).
 Q: Why do Fermi estimates often work well? | Over- and under-estimates of separate factors tend to partly cancel.
@@ -297,6 +323,9 @@ T: Natural units | Units chosen so that constants with dimensions, such as c and
 SUM: Physical constants appear in the laws of nature and have the same value everywhere.
 SUM: Some constants are now exact by definition while others, such as G, are measured.
 SUM: Only dimensionless constants have the same value in any system of units.
+EV: established | Physical constants appear in the laws of nature and have the same value everywhere.
+SRC: Tiesinga E. et al., "CODATA recommended values of the fundamental physical constants: 2018", Reviews of Modern Physics 93:025010 | standard | 2021 | https://physics.nist.gov/cuu/Constants/
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: Which fundamental constant is known least precisely? | The gravitational constant G.
 Q: What is the fine-structure constant, approximately? | α ≈ 1/137, a dimensionless measure of the strength of electromagnetism.
 Q: How are c, ε_{0} and μ_{0} related? | c^{2} = 1/(μ_{0}ε_{0}).
@@ -335,6 +364,9 @@ T: Overfitting | Fitting many parameters to few data points so the model matches
 SUM: Building a model means identifying, assuming, formulating, solving, validating and refining.
 SUM: Linear models obey superposition; nonlinear ones can be chaotic.
 SUM: A model is judged by how well it predicts in its domain, not by being literally true.
+EV: established | Building a model means identifying, assuming, formulating, solving, validating and refining.
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: OpenStax, University Physics Volume 1, section 1.7 "Solving Problems in Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-7-solving-problems-in-physics
 Q: What are the main stages of the modelling cycle? | Identify, assume, formulate, solve, validate, refine.
 Q: What property do linear models have that nonlinear ones generally lack? | Superposition: the response to a sum of inputs is the sum of the responses.
 Q: How can you test an exponential cooling model with data? | Plot ln(T − T_{room}) against t; a straight line supports it and its gradient gives −k.
@@ -370,6 +402,9 @@ T: Small-angle approximation | sin θ ≈ θ and cos θ ≈ 1 − θ^{2}/2 for �
 SUM: Idealisation keeps the essential physics while neglecting small effects.
 SUM: An approximation is justified when the neglected effect is small compared with the effect kept.
 SUM: An idealisation valid in one regime can fail badly in another.
+EV: established | Idealisation keeps the essential physics while neglecting small effects.
+SRC: OpenStax, University Physics Volume 1, section 1.7 "Solving Problems in Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-7-solving-problems-in-physics
+SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-4-approximation
 Q: When can an object be treated as a point particle? | When its size is negligible compared with the other distances in the problem, and rotation doesn't matter.
 Q: What is the small-angle approximation for sin θ? | sin θ ≈ θ (in radians) for θ ≪ 1.
 Q: How do you check an approximation is valid? | Estimate the ratio of the neglected effect to the retained one; it should be ≪ 1.
@@ -402,6 +437,10 @@ T: Born rule | The probability density of finding a particle at x is the square 
 SUM: A deterministic model gives one future; a probabilistic model gives a distribution of outcomes.
 SUM: Relative fluctuations scale as 1/√N, so large samples look deterministic.
 SUM: Chaotic does not mean random: a chaotic system follows exact laws.
+EV: established | A deterministic model gives one future; a probabilistic model gives a distribution of outcomes.
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
+SRC: OpenStax, College Physics 2e, section 29.7 "Probability: The Heisenberg Uncertainty Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-7-probability-the-heisenberg-uncertainty-principle
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What is the Born rule? | The probability density for finding a particle at x is |ψ(x)|^{2}.
 Q: How do relative fluctuations scale with the number N of independent events? | As 1/√N.
 Q: Is a chaotic system deterministic? | Yes; it follows deterministic laws but is extremely sensitive to initial conditions.
@@ -437,6 +476,10 @@ T: Continuity equation | ∂ρ/∂t + ∇·J = 0, expressing local conservation 
 SUM: Energy, momentum, angular momentum and charge are conserved in every known interaction.
 SUM: Conservation laws relate before and after without knowing the details in between.
 SUM: Kinetic energy is not conserved in inelastic collisions, but total energy and momentum still are.
+EV: established | Energy, momentum, angular momentum and charge are conserved in every known interaction.
+SRC: OpenStax, University Physics Volume 1, section 8.3 "Conservation of Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy
+SRC: OpenStax, College Physics 2e, section 33.4 "Particles, Patterns, and Conservation Laws" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-4-particles-patterns-and-conservation-laws
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: When is linear momentum conserved? | When the net external force on the system is zero.
 Q: What does local conservation of charge mean? | Charge can only change in a region by flowing through its boundary (∂ρ/∂t + ∇·J = 0).
 Q: In an inelastic collision what is conserved? | Momentum and total energy; kinetic energy is not.
@@ -470,6 +513,9 @@ T: Spontaneous symmetry breaking | When the laws have a symmetry but the state, 
 SUM: Noether's theorem: every continuous symmetry corresponds to a conserved quantity.
 SUM: Time-translation symmetry gives energy conservation; space translation gives momentum; rotation gives angular momentum.
 SUM: A symmetry of the laws need not be a symmetry of the state.
+EV: established | Noether's theorem: every continuous symmetry corresponds to a conserved quantity.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: State Noether's theorem informally. | Every continuous symmetry of the laws of physics corresponds to a conserved quantity.
 Q: Which symmetry gives conservation of energy? | Invariance under translation in time.
 Q: What is spontaneous symmetry breaking? | When the laws have a symmetry but the system's lowest-energy state does not.
@@ -502,6 +548,10 @@ T: Correspondence | A new theory reduces to the old successful one in the domain
 SUM: A law summarises a regularity; a principle is a broad guiding statement; a theory is an explanatory framework.
 SUM: Theories are superseded by broader ones that reduce to them in a limit.
 SUM: Laws describe; theories explain.
+EV: established | A law summarises a regularity; a principle is a broad guiding statement; a theory is an explanatory framework.
+SRC: OpenStax, Astronomy 2e, section 1.3 "The Laws of Nature" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-3-the-laws-of-nature
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is the difference between a law and a theory? | A law describes a regularity (often an equation); a theory is an explanatory framework that accounts for laws and predicts new phenomena.
 Q: What is the correspondence principle? | A new theory must reproduce the old, successful theory in the domain where the old one worked.
 Q: Give two examples of physical principles. | Conservation of energy; the principle of relativity; least action; Pauli exclusion; equivalence principle.
@@ -531,6 +581,9 @@ T: Michelson–Morley | The experiment that found no ether drift, leading to spe
 SUM: Modern physics was needed at speeds near c, in strong gravity and at atomic scales.
 SUM: Black-body radiation, the photoelectric effect and atomic stability forced the quantum ideas.
 SUM: Modern physics doesn't make classical physics wrong in its domain; it shows where that domain ends.
+EV: established | Modern physics was needed at speeds near c, in strong gravity and at atomic scales.
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What was the ultraviolet catastrophe? | The classical prediction that a black body emits infinite power at short wavelengths.
 Q: Which experiment found no evidence for the ether? | The Michelson–Morley experiment (1887).
 Q: When are quantum effects important for a particle? | When its de Broglie wavelength is comparable to or larger than the size of the system.
@@ -563,6 +616,10 @@ T: Emergence | Properties that exist only at the macroscopic level, such as temp
 SUM: Statistical mechanics connects microscopic and macroscopic descriptions as averages over huge numbers of particles.
 SUM: Boltzmann's entropy S = k_{B} ln Ω bridges the two levels.
 SUM: Temperature is not a property of a single molecule.
+EV: established | Statistical mechanics connects microscopic and macroscopic descriptions as averages over huge numbers of particles.
+SRC: OpenStax, College Physics 2e, section 15.7 "Statistical Interpretation of Entropy and the Second Law of Thermodynamics: The Underlying Explanation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-7-statistical-interpretation-of-entropy-and-the-second-law-of-thermodynamics-the-underlying-explanation
+SRC: OpenStax, University Physics Volume 2, section 2.1 "Molecular Model of an Ideal Gas" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the difference between a microstate and a macrostate? | A microstate specifies every particle; a macrostate gives bulk variables, and corresponds to many microstates.
 Q: What is Boltzmann's entropy formula? | S = k_{B} ln Ω, where Ω is the number of microstates.
 Q: What does "emergent" mean in physics? | A property of the collective system that its individual parts don't have, like temperature or rigidity.
@@ -597,6 +654,10 @@ T: Precision | The closeness of repeated results to each other (small spread).
 SUM: Every result carries an uncertainty from random scatter, systematic bias and instrument resolution.
 SUM: Averaging reduces random uncertainty as 1/√n but does nothing for systematic error.
 SUM: Quantum mechanics sets fundamental limits no apparatus can beat.
+EV: established | Every result carries an uncertainty from random scatter, systematic bias and instrument resolution.
+SRC: OpenStax, College Physics 2e, section 1.3 "Accuracy, Precision, and Significant Figures" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
 Q: What's the difference between accuracy and precision? | Accuracy is closeness to the true value; precision is the closeness of repeated results to each other.
 Q: How does the uncertainty in a mean scale with the number of readings? | As 1/√n.
 Q: Why time many oscillations rather than one? | The reaction-time uncertainty is spread over many periods, reducing the fractional uncertainty in T.
@@ -631,6 +692,9 @@ T: Duhem–Quine problem | A failed prediction refutes the whole set of assumpti
 SUM: What makes a claim scientific is that some possible observation could show it wrong.
 SUM: Bayes' theorem updates degrees of belief in hypotheses as evidence arrives.
 SUM: A theory that can explain any possible result explains nothing.
+EV: established | What makes a claim scientific is that some possible observation could show it wrong.
+SRC: OpenStax, Astronomy 2e, section 1.2 "The Nature of Science" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is falsifiability? | A claim is falsifiable if some possible observation could show it to be false.
 Q: What is the Duhem–Quine problem? | A failed prediction refutes the whole set of assumptions used, so it's not clear which one is wrong.
 Q: What is abduction? | Inference to the best explanation of the evidence.

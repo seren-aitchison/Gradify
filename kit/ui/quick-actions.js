@@ -13,9 +13,9 @@
 //   feedback    goes to the Gradify team. Offline or signed out, both wait on this device and are sent later (outbox)
 import { esc, ensureStyles, isMac } from "./store.js";
 import { uiIcon } from "./icons.js";
-import { openModal } from "./overlay.js";
-import { toast } from "./feedback.js";
-import { shortcuts } from "./keys.js";
+import { openModal, overlayOpen } from "./overlay.js";
+import { toast, setUndoRouter } from "./feedback.js";
+import { shortcuts, typing } from "./keys.js";
 import { createCollection, collections, addToCollection } from "../data/links.js";
 import { folderLabel } from "../data/organise.js";
 
@@ -26,25 +26,42 @@ const undos = [];
  * it's too late, and a rejection means it failed: then the entry stays, to be tried again.
  */
 export function undoable(html, undo, { label = "", ...opts } = {}) {
-  const u = { label, done: false, busy: false };
-  // resolves true (undone), false (too late) or "failed"; only a real undo uses the entry up
-  u.run = async () => {
-    if (u.done) return false;
-    if (u.busy) return "busy";
-    u.busy = true;
-    try { const r = await undo(); if (r === false) { u.done = true; return false; } u.done = true; return true; }
-    catch (e) { console.warn("undo", e); return "failed"; }
-    finally { u.busy = false; }
+  const u = { label, done: false, pending: null, seq: 0, close: null };
+  // resolves true (undone), false (too late) or "failed"; only a real undo uses the entry up. Two at once (the
+  // notice's button and ⌘Z) share the one undo and its result, so neither says "Undone" before it has happened
+  u.run = () => {
+    if (u.done) return Promise.resolve(false);
+    if (u.pending) return u.pending;
+    // undo() runs only once pending is set, so an undo that throws at once still clears it and can be tried again
+    u.pending = Promise.resolve()
+      .then(() => undo())
+      .then((r) => { u.done = true; return r !== false; }, (e) => { console.warn("undo", e); return "failed"; })
+      .finally(() => { u.pending = null; });
+    return u.pending;
   };
   undos.push(u); if (undos.length > 20) undos.shift();
-  return toast({ html }, { timeout: 7000, ...opts, undo: async () => { const r = await u.run(); if (r === "failed") throw new Error("undo failed"); return r !== false; } });
+  const t = toast({ html }, { timeout: 7000, ...opts, undo: async () => { const r = await u.run(); if (r === "failed") throw new Error("undo failed"); return r; } });
+  u.seq = t?.seq || 0; u.close = t?.close || null; u.markUndone = t?.markUndone || null;
+  // retire: the change can't be undone any more (a delete that went through), so ⌘Z passes over it
+  return t ? Object.assign(t, { retire: () => { u.done = true; } }) : { retire: () => { u.done = true; } };
 }
+// ⌘Z: a change whose notice has gone, but which is newer than any notice still offering Undo, is the one undone.
+// It keeps the ⌘Z shortcut's own rules: never while a dialog is open, nor in Notes, whose ⌘Z is its own
+// (and, as every shortcut does, it stands aside while the learner is typing or in a part of the page with its own keys)
+const keyUndoAllowed = () => !overlayOpen() && !routeKey().startsWith("#/notes") && !typing(document.activeElement);
+setUndoRouter((visibleSeq) => {
+  if (!keyUndoAllowed()) return false;
+  const u = [...undos].reverse().find((x) => !x.done);
+  if (!u || u.seq <= visibleSeq) return false;
+  undoLast();
+  return true;
+});
 /** undo the latest change that can still be undone, and say what really happened */
 export async function undoLast() {
   const u = [...undos].reverse().find((x) => !x.done);
   if (!u) { toast("Nothing to undo."); return false; }
   const r = await u.run();
-  if (r === "busy") return false;
+  if (r === true) { u.markUndone?.(); u.close?.(true); }   // its notice, if still showing, goes: there's nothing left to undo on it
   if (r === "failed") { toast("Couldn't undo that. Try again.", { tone: "warn", key: "gx-undone" }); return false; }
   if (r === false) { toast("That can't be undone any more.", { key: "gx-undone" }); return false; }
   toast({ html: `Undone${u.label ? `: <b>${esc(u.label)}</b>` : ""}` }, { tone: "ok", key: "gx-undone", timeout: 2200, icon: "undo" });
@@ -60,13 +77,14 @@ export const _undos = () => undos;   // tests
  */
 export function deferredDelete({ html, label = "", hide, restore, commit, ms = 7000 }) {
   hide?.();
-  let settled = false;
+  let settled = false, notice = null;
   const off = () => removeEventListener("pagehide", now);
-  const now = () => { if (settled) return; settled = true; off(); Promise.resolve().then(commit).catch((e) => { console.warn("delete", e); restore?.(); toast(`Couldn't delete it: ${e.message || "try again"}`); }); };
+  // deleted for real: ⌘Z no longer offers this one (it would only say "too late", and could push out another notice)
+  const now = () => { if (settled) return; settled = true; off(); notice?.retire?.(); Promise.resolve().then(commit).catch((e) => { console.warn("delete", e); restore?.(); toast(`Couldn't delete it: ${e.message || "try again"}`); }); };
   // only leaving the page commits; switching tabs doesn't, so Undo still works on return (a delete that never
   // committed just leaves the item where it was)
   addEventListener("pagehide", now);
-  undoable(html, () => { if (settled) return false; settled = true; off(); restore?.(); }, { label, timeout: ms, onClose: ({ undone }) => { if (!undone) now(); } });
+  notice = undoable(html, () => { if (settled) return false; settled = true; off(); restore?.(); }, { label, timeout: ms, onClose: ({ undone }) => { if (!undone) now(); } });
   return { now };
 }
 
@@ -91,7 +109,7 @@ export const EXTRA = [
   ["delete", "trash", "Delete", "You can undo it", "x"],
 ];
 /** each menu action's key in the ••• menu (pure; tests) */
-export const MENU_KEYS = { pin: "p", save: "s", tag: "g", link: "l", schedule: "t", note: "n", share: "c", history: "h", ...Object.fromEntries(EXTRA.map(([a, , , , k]) => [a, k])) };
+export const MENU_KEYS = { pin: "p", bookmark: "b", save: "s", tag: "g", link: "l", schedule: "t", note: "n", share: "c", history: "h", ...Object.fromEntries(EXTRA.map(([a, , , , k]) => [a, k])) };
 
 // ---------- create ----------
 /** what can be made from anywhere (pure; tests). [id, label, icon, what, needs] */
@@ -435,6 +453,6 @@ export function mountQuickKeys(o = {}) {
     { keys: "mod+s", label: "Save this to a collection", group: "Quick actions", run: menu("save"), when: () => Boolean(pageMenu()) },
     { keys: "F2", label: "Rename", group: "Quick actions", run: menu("rename"), when: has("rename") },
     { keys: "mod+Backspace", label: "Delete (you can undo it)", group: "Quick actions", run: menu("delete"), when: has("delete") },
-    { keys: "mod+z", label: "Undo the last change", group: "Quick actions", run: () => undoLast(), when: () => !routeKey().startsWith("#/notes") },
+    { keys: "mod+z", label: "Undo the last change", group: "Quick actions", run: () => undoLast(), when: keyUndoAllowed },
   ]);
 }

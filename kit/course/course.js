@@ -66,7 +66,7 @@ import { mountContextBar } from "../ui/context-bar.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { attachAccount } from "../data/learner-state.js";
 import { resource as makeResource, rid as makeRid } from "../core/resource.js";
-import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections } from "../data/links.js";
+import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, setBookmark, syncCourseMarks } from "../data/links.js";
 import { mountQuickDock } from "../ui/quick-dock.js";
 import { mountQuickKeys, reportDialog, sendOrKeep } from "../ui/quick-actions.js";
 import { mountFind } from "../search/find.js";
@@ -263,6 +263,8 @@ export function mountCourse(root, cfg) {
       const before = JSON.stringify(cloudCopy(S));
       // in place, so whatever holds the state (the reading layer of an open lesson) keeps writing to the same object
       if (cloud) Object.assign(S, mergeProgress(S, cloud));
+      // bookmarks that came with the account's copy reach the Bookmarks folder (unless the folder has a newer change)
+      if (cloud) syncMarks();
       // answers made on other devices, so mastery, Revisit and Your plan see every one
       let added = 0;
       try { const mine = (await s.listAttempts(400)).filter((a) => a.subject === cfg.slug), n = S.attempts.length; S.attempts = mergeAttempts(S.attempts, mine); added = S.attempts.length - n; } catch { /* attempts table not set up yet */ }
@@ -968,7 +970,7 @@ export function mountCourse(root, cfg) {
     { keys: "ArrowLeft", label: "Previous lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.prev), run: () => go(`lesson/${curPN.prev.id}`) },
     { keys: "ArrowRight", label: "Next lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.next), run: () => go(`lesson/${curPN.next.id}`) },
     { keys: "n", label: "The recommended next step", group: "In a lesson", when: inLesson, run: () => main.querySelector(".gx-switch .gx-res.primary")?.click() },
-    { keys: "b", label: "Bookmark the lesson", group: "In a lesson", when: inLesson, run: () => toggleMark(curLesson.id) },
+    { keys: "b", label: "Bookmark the lesson", group: "In a lesson", when: () => inLesson() || inStep(), run: () => toggleMark(curLesson.id) },   // step by step too: B bookmarks wherever the lesson is open
     { keys: "f", label: "Focus mode", group: "In a lesson", when: inLesson, run: () => setFocus(!focusOn()) },
     { keys: "shift+f", label: "Find in this lesson", group: "In a lesson", when: inLesson, run: () => finder.open(getSelection?.().toString().trim().slice(0, 60) || "") },
     { keys: "s", label: "Split screen: notes beside questions", group: "In a lesson", when: () => inLesson() && splitFits(), run: () => setSplit(!splitOn()) },
@@ -1011,9 +1013,24 @@ export function mountCourse(root, cfg) {
   root.addEventListener("click", (e) => { if (e.target.closest("[data-pal-open]")) { e.preventDefault(); palette.open(); } });
   dock.addEventListener("click", (e) => { if (e.target.closest("[data-ai-open]")) { e.preventDefault(); document.querySelector(".gai-fab")?.click(); } if (e.target.closest("[data-ctx-open]")) ctxBar?.toggle(); });
   // bookmarks (S.marks: + time on, − time off, so the latest change wins across devices) and recently viewed lessons
+  // A course's bookmarks are the learner's Bookmarks folder seen from this course (kit/data/links.js, one folder for
+  // every tool and device). S.marks (+ time on, − time off) is kept too, for the course's own lists and for older
+  // versions of the course, and the two are reconciled by time: whichever changed last wins, the course's mark or the
+  // folder. So a bookmark made in an older course, or one arriving with the account's copy of the course, moves into
+  // the folder; one removed from the folder later stays removed. Run when the course opens, when its account copy has
+  // been merged (pullProgress), and when the folder changes.
   const marked = (id) => (S.marks?.[id] || 0) > 0;
+  function syncMarks() {
+    S.marks ||= {};
+    // kit/data/links.js: lesson by lesson, the later change wins (tests/learner-state-sync.test.mjs)
+    if (syncCourseMarks(S.marks, lessons, lessonRes)) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
+  }
   // a bookmark changes at once and can be undone (no "are you sure?"); the lesson's own button follows
-  function setMark(id, on) { S.marks ||= {}; S.marks[id] = on ? Date.now() : -Date.now(); save(); redrawTree?.(); main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.querySelector("svg").outerHTML = ic(on ? "bookmarked" : "bookmark"); const t = b.querySelector("span"); if (t) t.textContent = on ? "Bookmarked" : "Bookmark"; }); }
+  function paintMark(on) { main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.querySelector("svg").outerHTML = ic(on ? "bookmarked" : "bookmark"); const t = b.querySelector("span"); if (t) t.textContent = on ? "Bookmarked" : "Bookmark"; }); }
+  function setMark(id, on) { S.marks ||= {}; S.marks[id] = on ? Date.now() : -Date.now(); if (byId[id]?.unit) setBookmark(lessonRes(byId[id]), on); save(); redrawTree?.(); paintMark(on); }
+  // bookmarked or not from anywhere else (the Library, another device, any ••• menu): this course shows it too
+  syncMarks();
+  onConnections(() => syncMarks());
   function toggleMark(id) {
     const on = !marked(id); setMark(id, on);
     toast(`${on ? "Bookmarked" : "Bookmark removed"}: <b>${esc(byId[id].title)}</b>`, { tone: on ? "ok" : undefined, icon: on ? "bookmarked" : null, key: "mark", undo: () => setMark(id, !on) });
@@ -1952,7 +1969,7 @@ export function mountCourse(root, cfg) {
     // "How sure are you?" only on the final check, where it counts: on the warm-up and the checks inside each concept
     // it was one more thing to tick on every question
     const qBlock = (qs, opts = {}) => qs.map((q, k) => `<div class="ls-q" data-qn="${q.n}">${qHtml(N.items[q.n], { confidence: false, ...opts })}</div>`).join("");
-    const objList = (os) => os.map((o) => `<li><span class="ls-ob">${o}</span>${inline(N.objectives[o - 1] || "")}</li>`).join("");
+    const objList = (os) => os.map((o) => `<li><span class="ls-ob">${o}</span><span class="ls-obtx">${inline(N.objectives[o - 1] || "")}</span></li>`).join("");
     let body = "", needsAnswer = 0, primary = n < steps.length - 1 ? "Continue" : "";
     if (s.kind === "orient") {
       body = `<span class="ls-kicker">${esc(cfg.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1 class="ls-title" tabindex="-1">${esc(l.title)}</h1>${N.lead ? `<p class="ls-lead">${inline(N.lead)}</p>` : ""}
@@ -1964,7 +1981,7 @@ export function mountCourse(root, cfg) {
       body = `<span class="ls-kicker">Before you start</span><h1 class="ls-title" tabindex="-1">What do you already know?</h1><p class="ls-lead">A quick check. It doesn't count against you: it shows what to focus on.</p>${qBlock(s.questions)}`;
       needsAnswer = s.questions.length;
     } else if (s.kind === "block") {
-      const B = s.block, partsHtml = lessonHtml({ blocks: B.parts }), ob = B.objectives.length ? `<p class="ls-obtag">${ic("target")} ${B.objectives.map((o) => esc(N.objectives[o - 1] || `Objective ${o}`)).join(" · ")}</p>` : "";
+      const B = s.block, partsHtml = lessonHtml({ blocks: B.parts }), ob = B.objectives.length ? `<p class="ls-obtag">${ic("target")} <span class="ls-obtx">${B.objectives.map((o) => N.objectives[o - 1] ? inline(N.objectives[o - 1]) : `Objective ${o}`).join(" · ")}</span></p>` : "";
       body = `<span class="ls-kicker">Concept ${s.n} of ${s.of}</span><h1 class="ls-title" tabindex="-1">${inline(B.title || l.title)}</h1>${ob}
         ${B.hook ? `<div class="ls-hook"><b>Think first</b><p>${inline(B.hook)}</p></div>` : ""}
         <div class="co-read"><div class="ls-teach co-prose">${partsHtml}</div></div>
@@ -1991,7 +2008,7 @@ export function mountCourse(root, cfg) {
       const shown = new Set((S.attempts || []).filter((a) => a.lesson === id && a.score >= 0.7).flatMap((a) => a.question?.objectives || []));
       body = `<span class="ls-kicker">Next</span><h1 class="ls-title" tabindex="-1">${S.done[id] ? "Lesson complete" : "Almost there"}</h1>
         ${N.objectives.length ? `<section class="ls-card"><h2>What you've shown</h2><ul class="ls-objs">${N.objectives.map((o, k) => { const ok = shown.has(k + 1), at = ok ? -1 : steps.findIndex((x) => x.kind === "block" && x.block.objectives.includes(k + 1));
-          return `<li class="${ok ? "ok" : ""}"><span class="ls-ob">${ok ? "✓" : k + 1}</span>${inline(o)}<small>${ok ? "Shown in your answers" : at >= 0 ? `Not shown yet · <a href="${href(at)}">Revisit this concept</a>` : "Not shown yet"}</small></li>`; }).join("")}</ul></section>` : ""}
+          return `<li class="${ok ? "ok" : ""}"><span class="ls-ob">${ok ? "✓" : k + 1}</span><span class="ls-obtx">${inline(o)}</span><small>${ok ? "Shown in your answers" : at >= 0 ? `Not shown yet · <a href="${href(at)}">Revisit this concept</a>` : "Not shown yet"}</small></li>`; }).join("")}</ul></section>` : ""}
         ${(() => { const b = buildsOnHtml(id); return b && b.includes("review first") ? `<section class="ls-card"><h2>Worth revisiting first</h2><p>This lesson builds on these. Your answers there suggest a quick review would help.</p>${b}</section>` : ""; })()}
         <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}?notes" data-lview="notes">${ic("notes")} Read as notes</a></div>`;
       primary = "";

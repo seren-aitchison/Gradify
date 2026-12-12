@@ -1328,5 +1328,29 @@ Object.assign(ICON, {
 Object.assign(D, {
   pointQuadratAL: ["steps", [["random coordinates", "Generate 10 sets of random coordinates; lay two tape measures at right angles.", "randomGrid", "avoid bias"], ["point quadrat", "Place the frame at each pair of coordinates.", "pinFrameIcon", "10 pointers"], ["hit", "Lower each pointer; record a hit for each dandelion it touches.", "pinHit", "tally"], ["percentage cover", "Hits ÷ 100 pointer samples × 100.", "coverCalc", "each site"]]],
 });
+// ------------------------------------------------------------------ A-level required practicals 2, 3 and 4
+const rootPiece = (x, y, k = 1) => G(x, y, P("M-4 -18 L4 -18 L4 10 Q0 18 -4 10 Z", { fill: "#f5f0e1", stroke: C.ink, w: 1.1 }), k);
+const slideGlass = (x = 0, y = 0) => R(x - 32, y - 8, 64, 16, { fill: BLUE, op: 0.08, stroke: C.ink, w: 1.2 }, 1);
+const chip = (x, y, w = 30) => R(x - w / 2, y - 5, w, 10, { fill: "#fde68a", op: 0.8, stroke: C.ink, w: 1.1 }, 1);
+const disc = (x, y) => E(x, y, 7, 3, { fill: PURPLE, op: 0.7, stroke: C.ink, w: 0.8 });
+Object.assign(ICON, {
+  acidBeaker: () => P("M-18 -20 L-16 20 L16 20 L18 -20", { stroke: C.ink, w: 1.4 }) + R(-16, -2, 32, 22, { fill: ORANGE, op: 0.12, stroke: "none", w: 0 }) + rootPiece(0, 4, 0.8) + TX(0, 32, "15 minutes", 7, C.ink),
+  rinseCut: () => E(0, 6, 28, 10, { fill: BLUE, op: 0.15, stroke: C.ink, w: 1.2 }) + rootPiece(-6, 0, 0.7) + L(10, -16, 10, 4, C.ink, 1.4) + TX(26, -10, "1 mm", 7, C.ink),
+  stainMacerate: () => slideGlass(0, 6) + E(0, 4, 9, 4, { fill: BLUE, op: 0.6, stroke: "none", w: 0 }) + L(14, -24, 2, 0, GREY, 2) + E(14, -24, 2.5, 2.5, { fill: C.ink, stroke: "none", w: 0 }),
+  squashBlot: () => slideGlass(0, 8) + R(-14, 0, 28, 2, { fill: WHITE, stroke: C.ink, w: 0.8 }) + P("M-14 -6 L14 -6 L14 -2 L-14 -2 Z", { fill: WHITE, stroke: C.ink, w: 0.8 }) + AR(0, -26, 0, -10, C.ink, 1.2) + dots([[-8, 1], [-2, 1], [4, 1], [10, 1]], 1.5, BLUE, 0.8),
+  stockSeries: () => [-30, -18, -6, 6, 18, 30].map((x, i) => R(x - 4, -10, 8, 26, { fill: ORANGE, op: 0.04 + i * 0.06, stroke: C.ink, w: 1 })).join("") + TX(0, 28, "0 to 1.0", 7, C.ink),
+  chipBath: () => bath(72) + [-18, 0, 18].map((x) => ttube(x, -2, BLUE, 0.2)).join(""),
+  chipsCut: () => chip(0, -14) + chip(0, 0) + chip(0, 14) + L(-15, 24, 15, 24, C.ink, 1) + L(-15, 21, -15, 27, C.ink, 1) + L(15, 21, 15, 27, C.ink, 1),
+  reweighChip: () => R(-26, 4, 52, 14, { fill: C.panel, stroke: C.ink, w: 1.3 }, 2) + TX(0, 11, "6.17 g", 8, C.ink) + chip(0, -6, 26),
+  standardsRow: () => [-30, -18, -6, 6, 18, 30].map((x, i) => R(x - 4, -10, 8, 26, { fill: PURPLE, op: 0.03 + i * 0.12, stroke: C.ink, w: 1 })).join("") + TX(0, 28, "0–100%", 7, C.ink),
+  alcoholBath: () => bath(72) + [-18, 0, 18].map((x) => ttube(x, -2, BLUE, 0.12) + R(x - 6, -30, 12, 5, { fill: GREY, stroke: C.ink, w: 0.8 })).join(""),
+  discsInTube: () => ttube(0, 0, PURPLE, 0.25) + disc(0, 10) + disc(0, 16) + TX(26, 0, "5 min", 7, C.ink),
+  colorimeterRead: () => R(-26, -16, 40, 30, { fill: C.panel, stroke: C.ink, w: 1.3 }, 3) + TX(-6, -2, "0.65", 9, C.ink) + R(20, -14, 12, 28, { fill: PURPLE, op: 0.45, stroke: C.ink, w: 1.2 }),
+});
+Object.assign(D, {
+  rp2MethodAL: ["steps", [["hydrochloric acid", "Put the root tip in 5 mol dm⁻³ hydrochloric acid for 15 minutes.", "acidBeaker", "cells die quickly"], ["distilled water", "Rinse in distilled water and cut off the last 1 mm onto a slide.", "rinseCut", "meristem"], ["toluidine blue", "Add toluidine blue and break up the tissue with a mounted needle.", "stainMacerate", "chromosomes dark blue"], ["cover slip", "Add a cover slip and press gently to spread the cells and blot.", "squashBlot", "thin layer"]]],
+  rp3MethodAL: ["steps", [["dilution series", "Make 20 cm³ of each sucrose concentration from a 1.0 mol dm⁻³ stock.", "stockSeries", "0 to 1.0 mol dm⁻³"], ["water bath at 30 °C", "Warm the tubes to 30 °C.", "chipBath", "same temperature"], ["potato chips", "Cut chips to the same size; blot and weigh each one.", "chipsCut", "same length"], ["reweigh", "After 20 minutes, blot and reweigh; work out percentage change.", "reweighChip", "change in mass"]]],
+  rp4MethodAL: ["steps", [["colour standards", "Make 5 cm³ standards from 0% to 100% extract; plot a calibration curve.", "standardsRow", "known concentrations"], ["water bath at 30 °C", "Warm 2 cm³ of each alcohol concentration in bunged tubes.", "alcoholBath", "same temperature"], ["two discs", "Add two rinsed, blotted discs; leave 5 minutes, shaking every minute.", "discsInTube", "same size"], ["absorbance", "Measure the absorbance of each solution with a colorimeter.", "colorimeterRead", "pigment leaked"]]],
+});
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

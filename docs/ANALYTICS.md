@@ -114,7 +114,7 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `card_waitlist` | `kit/app/cards-view.js`, a coming-soon card's "Tell me" (the email goes to the waitlist table, never to analytics) | `card` |
 | `season_started`, `season_ended`, `fallow_ended` | `kit/app/cards-view.js`, Seasons in the wallet | `preset` (`exam`, `job`, `energy`, `own`) on start |
 | `direction_answered` | `kit/app/cards-view.js`, the Compass's Direction question (what's typed is never sent) | none |
-| `intel_offer_answered` | `kit/app/state-views.js`, Today's one Gradify Intelligence question (Load Balance, Time Debt, Recovery, Unblock, Cross-Card, Friction, Pace); never the line, a card's text or a habit's name | `kind` (`load`, `debt`, `hard`, `loop`, `late`, `bill`, `unblock`, `pace`, `pace_up`, `wrong`, `weekday`), `answer` (`yes`, `no`) |
+| `intel_offer_answered` | `kit/app/state-views.js`, Today's one Gradify Intelligence question (Load Balance, Time Debt, Recovery, Unblock, Cross-Card, Friction, Pace, Goal Drift, Forgetting to Remember, Serendipity, Priority Whisper); never the line, a card's text, a habit's name or id | `kind` (`load`, `debt`, `hard`, `loop`, `late`, `bill`, `unblock`, `pace`, `pace_up`, `wrong`, `weekday`, `drift`, `forgot`, `angle`, `interview`, `whisper`), `answer` (`yes`, `alt`, `no`) |
 | `insight_answered` | `kit/app/state-views.js`, the week's insight in the Compass (Today on Sunday evening, the wallet) | `kind` (`energy`, `dose`, `bounce`, `rest`, `habit`, `walk`), `answer` (`yes`, `no`) |
 | `card_resumed` | `kit/app/cards-view.js`, Resume on a card paused through Load Balance | `card` |
 | `proof_link_created`, `proof_link_revoked` | `kit/app/cards-view.js`, Share my progress | `fields`, `days` on create |

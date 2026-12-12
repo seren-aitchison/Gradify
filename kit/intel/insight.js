@@ -4,11 +4,13 @@
 //                       accuracy returns after a break), rest day (a weekday that's always free)
 //   Surprise Insight    a connection across cards: a Starter Board habit and the morning's first drill; a walk reset
 //                       and the next day's accuracy
+//   Reflection          the Trajectory Predictor, Effort Curve and Counterfactual (./reflect.js)
 //   weeklyInsight       picks one, freezes it for the week, and never repeats a kind the learner said no to
 // Every insight is a question: the line says what the record shows, `ask` asks if it rings true, `try` offers a small
 // experiment, and `why` (the evidence) is shown only when tapped. Never "I noticed"; never a comparison with anyone
 // else; never a word about health or mood; a coincidence is allowed to be a coincidence.
 import { answersOf, sessionsOf } from "./state.js";
+import { trajectory, effortCurve, counterfactual } from "./reflect.js";
 
 const DAY = 864e5;
 const key = (t) => { const x = new Date(t); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
@@ -134,9 +136,10 @@ export function walkLink(answers, fitness = {}, { now = Date.now() } = {}) {
 }
 
 /** Every insight the record supports right now, strongest first. */
-export function insights({ reviews = [], habits = {}, habitLabels = {}, fitness = {}, now = Date.now() } = {}) {
+export function insights({ reviews = [], habits = {}, habitLabels = {}, fitness = {}, examDate = null, now = Date.now() } = {}) {
   const answers = answersOf(reviews).filter((a) => a.t <= now), sessions = sessionsOf(answers);
-  return [energy(answers, { now }), dose(sessions, { now }), bounce(sessions), restDay(answers, { now }), habitLink(answers, habits, habitLabels, { now }), walkLink(answers, fitness, { now })]
+  return [energy(answers, { now }), dose(sessions, { now }), bounce(sessions), restDay(answers, { now }), habitLink(answers, habits, habitLabels, { now }), walkLink(answers, fitness, { now }),
+    trajectory(answers, { examDate, now }), effortCurve(sessions, answers, { now }), counterfactual(answers, { now })]
     .filter(Boolean).sort((a, b) => b.strength - a.strength);
 }
 

@@ -26,6 +26,10 @@ T: Halo nuclei | Nuclei such as lithium-11 whose neutrons orbit far outside the 
 SUM: The nucleus is a tightly bound cluster of protons and neutrons held by the strong nuclear force.
 SUM: The liquid-drop model explains fission, while the shell model explains magic numbers.
 SUM: Nucleons move rapidly in quantum orbits; the nucleus isn't a static bag of balls.
+EV: established | The nucleus is held together by the strong nuclear force
+SRC: OpenStax, University Physics Volume 3, section 10.1 "Properties of Nuclei" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei
+SRC: OpenStax, College Physics 2e, section 31.3 "Substructure of the Nucleus" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-3-substructure-of-the-nucleus
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What are magic numbers? | Numbers of protons or neutrons (2, 8, 20, 28, 50, 82, 126) giving closed shells and extra stability.
 Q: Which model explains nuclear fission well? | The liquid-drop model.
 M1#physics-u23-01-q1: Doubly magic lead-208 has: | 82 protons and 126 neutrons | 82 neutrons | 126 protons | 208 protons | Both magic.
@@ -59,6 +63,10 @@ T: Isospin | Heisenberg's description of protons and neutrons as two states of o
 SUM: Protons and neutrons are nearly identical in mass and strong interaction, differing mainly in charge.
 SUM: The proton is uud and the neutron udd, but quarks contribute only about 1% of the mass.
 SUM: Free neutrons decay with lifetime about 880 s because m_{n} > m_{p} + m_{e}.
+EV: established | Protons and neutrons, together called nucleons, are the building blocks of nuclei
+SRC: OpenStax, University Physics Volume 3, section 10.1 "Properties of Nuclei" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei
+SRC: OpenStax, College Physics 2e, section 31.3 "Substructure of the Nucleus" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-3-substructure-of-the-nucleus
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is a nucleon? | A proton or neutron.
 Q: Why is the neutron's magnetic moment evidence of structure? | A neutral point particle wouldn't have one; it comes from its charged quarks.
 M1#physics-u23-02-q1: The neutron's quark content is: | udd | uud | uuu | ddd | Charge 0.
@@ -88,6 +96,10 @@ T: Neutron skins | Regions in heavy nuclei where the matter radius exceeds the c
 SUM: Nuclear radius grows as the cube root of the number of nucleons.
 SUM: All nuclei have roughly the same density, about 2 × 10^{17} kg m^{-3}.
 SUM: Neutron stars are essentially giant nuclei held by gravity at similar densities.
+EV: established | The nuclear radius grows as the cube root of the number of nucleons
+SRC: OpenStax, University Physics Volume 3, section 10.1 "Properties of Nuclei" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei
+SRC: OpenStax, College Physics 2e, section 31.3 "Substructure of the Nucleus" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-3-substructure-of-the-nucleus
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: How does nuclear radius depend on mass number? | R = r_{0}A^{1/3}.
 Q: Why is nuclear density roughly constant? | The strong force saturates: nucleons interact only with near neighbours, packing like a liquid.
 M1#physics-u23-03-q1: A nucleus with 8 times the nucleons has radius: | 2 times larger | 8 times | 4 times | The same | Cube root.
@@ -119,6 +131,10 @@ T: Semi-empirical mass formula | A formula for binding energy with volume, surfa
 SUM: Binding energy per nucleon peaks near iron and nickel.
 SUM: Light nuclei gain binding by fusing and heavy nuclei by splitting.
 SUM: More binding means less mass, not more.
+EV: established | Binding energy per nucleon peaks near iron
+SRC: OpenStax, University Physics Volume 3, section 10.2 "Nuclear Binding Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy
+SRC: OpenStax, College Physics 2e, section 31.6 "Binding Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-6-binding-energy
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Where does binding energy per nucleon peak? | Near iron and nickel (A ≈ 56–62).
 Q: What do the terms of the semi-empirical mass formula represent? | Volume, surface, Coulomb repulsion, neutron–proton asymmetry and pairing effects.
 M1#physics-u23-04-q1: Fission releases energy because: | Products have higher binding energy per nucleon | Neutrons gain mass | Electrons are released | Mass increases | Moving towards iron.
@@ -151,6 +167,10 @@ T: Exothermic | A reaction with positive Q, releasing energy.
 SUM: A nucleus weighs less than its separate protons and neutrons by the binding energy divided by c^{2}.
 SUM: Nuclear reactions release about 10^{6} times more energy per kilogram than chemical ones.
 SUM: The mass defect isn't missing matter; mass and energy are equivalent.
+EV: established | A nucleus weighs less than the sum of its separate protons and neutrons
+SRC: OpenStax, University Physics Volume 3, section 10.2 "Nuclear Binding Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy
+SRC: OpenStax, College Physics 2e, section 31.6 "Binding Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-6-binding-energy
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is the mass defect? | The difference between the mass of separated nucleons and the nucleus.
 Q: How much energy is 1 u? | About 931.5 MeV.
 M1#physics-u23-05-q1: The D–T fusion reaction releases about: | 17.6 MeV | 200 MeV | 4 eV | 1 GeV | Fusion Q.
@@ -182,6 +202,10 @@ T: Deuteron | The bound np nucleus, bound only in the spin-1 state and slightly 
 SUM: The nuclear force is very strong around 1 fm, repulsive at shorter distances and negligible beyond about 3 fm.
 SUM: It is roughly charge-independent but spin-dependent, so there is no bound pp or nn.
 SUM: It is a residual effect of the strong force between quarks, like van der Waals forces between molecules.
+EV: established | The nuclear force binds protons and neutrons despite the electric repulsion of protons
+SRC: OpenStax, College Physics 2e, section 31.3 "Substructure of the Nucleus" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-3-substructure-of-the-nucleus
+SRC: OpenStax, College Physics 2e, section 33.1 "The Yukawa Particle and the Heisenberg Uncertainty Principle Revisited" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-1-the-yukawa-particle-and-the-heisenberg-uncertainty-principle-revisited
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What sets the range of the nuclear force in Yukawa's theory? | The mass of the exchanged particle (pion): r ≈ ħ/(mc).
 Q: Why is there no bound diproton? | The nuclear force isn't strong enough in the spin-0 pp state to overcome repulsion and kinetic energy.
 M1#physics-u23-06-q1: The nuclear force is: | Short-range and strong | Long-range | Weaker than gravity | Only repulsive | ~fm range.
@@ -213,6 +237,10 @@ T: Drip lines | Limits beyond which nucleons are unbound.
 SUM: Light stable nuclei have N ≈ Z, while heavy ones need extra neutrons to dilute proton repulsion.
 SUM: Neutron-rich nuclei β^{−} decay and proton-rich nuclei β^{+} decay or capture electrons.
 SUM: Pairing and magic numbers give extra stability.
+EV: established | Heavier stable nuclei need extra neutrons to dilute proton repulsion
+SRC: OpenStax, University Physics Volume 3, section 10.1 "Properties of Nuclei" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei
+SRC: OpenStax, College Physics 2e, section 31.3 "Substructure of the Nucleus" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-3-substructure-of-the-nucleus
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why do heavy stable nuclei have more neutrons than protons? | Extra neutrons add nuclear binding without adding Coulomb repulsion.
 Q: How do neutron-rich nuclei decay? | By β^{−} decay, turning a neutron into a proton.
 M1#physics-u23-07-q1: The heaviest element with a practically stable isotope is: | Lead | Uranium | Iron | Bismuth (very long-lived) | Pb-208.
@@ -245,6 +273,10 @@ T: Half-life | t_{1/2} = ln 2/λ, the time for half the nuclei to decay.
 SUM: Each nucleus decays randomly, but large numbers follow an exponential law.
 SUM: Decay probability is independent of age, temperature, pressure or chemistry, except slightly for electron capture.
 SUM: Half-lives span huge ranges, from polonium-212's 0.3 μs to uranium-238's 4.5 × 10^{9} years.
+EV: established | Large numbers of decaying nuclei follow a precise exponential law
+SRC: OpenStax, University Physics Volume 3, section 10.3 "Radioactive Decay" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay
+SRC: OpenStax, College Physics 2e, section 31.1 "Nuclear Radioactivity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-1-nuclear-radioactivity
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: State the radioactive decay law. | N = N_{0}e^{−λt}.
 Q: How is half-life related to the decay constant? | t_{1/2} = ln 2/λ.
 M1#physics-u23-08-q1: After 3 half-lives, the fraction remaining is: | 1/8 | 1/3 | 1/6 | 1/9 | (1/2)^{3}.
@@ -283,6 +315,10 @@ T: Metastable | A long-lived excited nuclear state such as technetium-99m, valua
 SUM: Alpha decay emits helium nuclei by tunnelling, beta decay electrons or positrons, and gamma decay photons.
 SUM: The continuous beta energy spectrum led Pauli to propose the neutrino.
 SUM: Gamma rays don't change the element: Z and A are unchanged.
+EV: established | Alpha decay emits helium nuclei, beta decay electrons or positrons, gamma decay high-energy photons
+SRC: OpenStax, University Physics Volume 3, section 10.3 "Radioactive Decay" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay
+SRC: OpenStax, College Physics 2e, section 31.4 "Nuclear Decay and Conservation Laws" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-4-nuclear-decay-and-conservation-laws
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why does beta decay need a neutrino? | Electron energies are continuous; a third particle must carry the missing energy and momentum.
 Q: What stops alpha particles? | Paper, skin or a few centimetres of air.
 M1#physics-u23-09-q1: In β^{−} decay, Z: | Increases by 1 | Decreases by 1 | Stays the same | Decreases by 2 | n → p.
@@ -321,6 +357,10 @@ T: Isochron | A dating method that removes the need to know initial daughter amo
 SUM: Many radioactive nuclei decay into radioactive products, forming chains that end at a stable isotope.
 SUM: Radiometric dating uses parent and daughter ratios, t = (1/λ) ln(1 + D/P).
 SUM: Carbon dating assumes a known initial ¹⁴C level, corrected by calibration curves.
+EV: established | Decay chains end at a stable isotope
+SRC: OpenStax, College Physics 2e, section 31.5 "Half-Life and Activity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-5-half-life-and-activity
+SRC: OpenStax, University Physics Volume 3, section 10.3 "Radioactive Decay" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is secular equilibrium? | When a long-lived parent and short-lived daughter have equal activities.
 Q: Why is uranium–lead dating so reliable? | Two independent decay chains (U-238 and U-235) cross-check ages, and zircons exclude initial lead.
 M1#physics-u23-10-q1: Carbon-14 dating works up to about: | 50 000 years | 5 billion years | 100 years | 1 million years | ~10 half-lives.
@@ -357,6 +397,10 @@ T: Threshold | The minimum energy E_{th} = −Q(1 + m_{a}/m_{X}) for an endother
 SUM: Nuclear reactions conserve mass number, charge, energy, momentum, and lepton and baryon numbers.
 SUM: Mass differences give the energy released.
 SUM: Balancing A and Z alone doesn't guarantee a reaction is energetically possible.
+EV: established | Nuclear reactions must conserve mass number, charge, energy and momentum
+SRC: OpenStax, University Physics Volume 3, section 10.4 "Nuclear Reactions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-4-nuclear-reactions
+SRC: OpenStax, College Physics 2e, section 31.4 "Nuclear Decay and Conservation Laws" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-4-nuclear-decay-and-conservation-laws
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What must be conserved in a nuclear reaction equation? | Nucleon number, charge, energy, momentum (and lepton and baryon numbers).
 Q: What was Rutherford's first artificial transmutation? | Nitrogen-14 bombarded by alphas producing oxygen-17 and a proton.
 M1#physics-u23-11-q1: ^{27}Al(n, α)? produces: | ^{24}Na | ^{24}Mg | ^{28}Al | ^{23}Ne | A: 27 + 1 − 4 = 24; Z: 13 − 2 = 11.
@@ -389,6 +433,9 @@ T: Resonances | Sharp peaks in cross-section when energy matches a compound-nucl
 SUM: A cross-section measures how likely a reaction is as an effective target area.
 SUM: Slow neutrons linger near nuclei, so absorption cross-sections often follow a 1/v law.
 SUM: A cross-section isn't the physical size of the nucleus.
+EV: established | A cross-section measures how likely a nuclear reaction is, expressed as an effective target area
+SRC: OpenStax, University Physics Volume 3, section 10.4 "Nuclear Reactions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-4-nuclear-reactions
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is a barn? | A unit of cross-section, 10^{-28} m^{2}.
 Q: Why do slow neutrons often have larger absorption cross-sections? | They spend more time near the nucleus (1/v law).
 M1#physics-u23-12-q1: Xenon-135 matters in reactors because: | Its huge neutron absorption cross-section poisons the chain reaction | It's a fuel | It moderates neutrons | It's stable | Reactor poison.
@@ -421,6 +468,9 @@ T: Optical model | Treating the nucleus as a complex potential that refracts and
 SUM: Elastic scattering maps nuclear shape, inelastic scattering excites it, and knockout reactions probe nucleons.
 SUM: Neutrons have no Coulomb barrier, so they probe the nuclear potential directly.
 SUM: Seeing small structures needs short wavelengths, so MeV–GeV probes.
+EV: established | Scattering particles off nuclei reveals nuclear sizes, shapes, forces and excited states
+SRC: OpenStax, College Physics 2e, section 30.2 "Discovery of the Parts of the Atom: Electrons and Nuclei" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/30-2-discovery-of-the-parts-of-the-atom-electrons-and-nuclei
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What does the form factor reveal? | The spatial distribution of charge inside a nucleus (its Fourier transform).
 Q: Why are neutrons good probes of nuclei? | They have no charge, so no Coulomb barrier.
 M1#physics-u23-13-q1: Electron scattering is good for measuring: | Charge distributions | Neutron spins | Half-lives | Fission yields | Electromagnetic probe.
@@ -451,6 +501,10 @@ T: Delayed neutrons | About 0.65% of fission neutrons, from fragment decays, whi
 SUM: A heavy nucleus such as uranium-235 splits into two medium nuclei plus 2–3 neutrons, releasing about 200 MeV.
 SUM: U-235 gains extra pairing energy on absorbing a neutron, so slow neutrons suffice.
 SUM: Fission fragments are neutron-rich and highly radioactive, the origin of most nuclear waste.
+EV: established | A heavy nucleus such as uranium-235 splits into two medium nuclei plus neutrons, releasing about 200 MeV
+SRC: OpenStax, University Physics Volume 3, section 10.5 "Fission" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-5-fission
+SRC: OpenStax, College Physics 2e, section 32.6 "Fission" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-6-fission
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why does U-235 fission with slow neutrons but U-238 doesn't? | U-235 gains extra pairing energy on absorbing a neutron, exceeding its fission barrier.
 Q: Why are delayed neutrons important? | They slow the reactor's response enough to make it controllable.
 M1#physics-u23-14-q1: Energy released per U-235 fission is about: | 200 MeV | 17.6 MeV | 2 MeV | 1 GeV | Typical.
@@ -485,6 +539,10 @@ T: Tokamaks | Magnetic confinement devices such as ITER.
 SUM: Fusion joins light nuclei, releasing energy because the products are more tightly bound.
 SUM: Quantum tunnelling and the high-energy tail let nuclei overcome the Coulomb barrier.
 SUM: NIF achieved ignition in December 2022 using inertial confinement.
+EV: established | Fusion joins light nuclei into heavier ones, releasing energy because the products are more tightly bound
+SRC: OpenStax, University Physics Volume 3, section 10.6 "Nuclear Fusion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion
+SRC: OpenStax, College Physics 2e, section 32.5 "Fusion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-5-fusion
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is the Lawson criterion? | The minimum product of density, confinement time and temperature needed for fusion ignition.
 Q: How do nuclei in the Sun overcome the Coulomb barrier? | Quantum tunnelling, aided by the high-energy tail of the Maxwell distribution.
 M1#physics-u23-15-q1: The easiest fusion reaction for power plants is: | D–T | p–p | D–D | He–He | Highest cross-section at lower T.
@@ -517,6 +575,10 @@ T: Critical mass | The minimum mass for k_{eff} = 1, depending on shape, density
 SUM: A chain reaction dies out for k < 1, is steady at k = 1 and grows for k > 1.
 SUM: Delayed neutrons extend the effective generation time so reactors can be controlled.
 SUM: A critical reactor isn't dangerous; it simply means a steady chain reaction.
+EV: established | Whether the chain dies out, stays steady or grows depends on the multiplication factor k
+SRC: OpenStax, University Physics Volume 3, section 10.5 "Fission" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-5-fission
+SRC: OpenStax, College Physics 2e, section 32.6 "Fission" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-6-fission
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What does k = 1 mean? | Each generation has the same number of neutrons: a steady chain reaction.
 Q: Why are delayed neutrons essential for reactor control? | They lengthen the effective generation time from ~0.1 ms to ~0.1 s.
 M1#physics-u23-16-q1: A subcritical assembly has: | k < 1 | k = 1 | k > 1 | k = 0 | Dies out.
@@ -552,6 +614,10 @@ T: Decay heat | Heat from radioactive fission products, about 7% of power just a
 SUM: A reactor sustains a controlled fission chain reaction, using the heat to generate electricity.
 SUM: Negative temperature coefficients make heating reduce reactivity.
 SUM: Cooling must continue after shutdown to remove decay heat.
+EV: established | A nuclear reactor sustains a controlled fission chain reaction
+SRC: OpenStax, University Physics Volume 3, section 10.5 "Fission" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-5-fission
+SRC: OpenStax, College Physics 2e, section 32.6 "Fission" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-6-fission
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What does a moderator do? | Slows fast neutrons to thermal energies where U-235 fission is likely.
 Q: Why must cooling continue after shutdown? | Radioactive fission products keep producing decay heat.
 M1#physics-u23-17-q1: Most commercial reactors are: | Pressurised water reactors | Fast breeders | Fusion reactors | Molten salt | PWRs.
@@ -585,6 +651,9 @@ T: Moderating ratio | A measure of how well a moderator slows neutrons without a
 SUM: A moderator slows fast fission neutrons through elastic collisions with light nuclei.
 SUM: Hydrogen thermalises neutrons in about 18 collisions, carbon in about 115.
 SUM: Heavy water allows natural uranium because it absorbs very few neutrons.
+EV: established | A moderator slows fission neutrons through elastic collisions
+SRC: OpenStax, University Physics Volume 3, section 10.5 "Fission" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-5-fission
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why are light nuclei good moderators? | Elastic collisions with similar-mass nuclei transfer the most energy.
 Q: Why can heavy-water reactors use natural uranium? | Heavy water absorbs very few neutrons while still moderating well.
 M1#physics-u23-18-q1: The best slowing per collision is with: | Hydrogen | Carbon | Lead | Uranium | Equal masses.
@@ -617,6 +686,10 @@ T: Capacity factor | The fraction of time a plant generates at full output, abou
 SUM: Nuclear power generates about 10% of world electricity with very low carbon emissions.
 SUM: Its strengths are reliability and energy density; its challenges are cost, waste and proliferation.
 SUM: Lifecycle emissions are similar to wind and far below coal.
+EV: established | Nuclear power generates about 10% of the world's electricity with very low carbon emissions
+SRC: OpenStax, University Physics Volume 3, section 10.5 "Fission" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-5-fission
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why is nuclear power low-carbon? | Fission produces no CO_{2}; lifecycle emissions come mainly from construction and mining.
 Q: What fraction of world electricity is nuclear? | About 10%.
 M1#physics-u23-19-q1: Uranium enrichment increases the fraction of: | U-235 | U-238 | Pu-239 | Thorium | 0.7% → 3–5%.
@@ -652,6 +725,9 @@ T: Scintillators | Materials such as NaI(Tl) that give light flashes detected by
 SUM: Detectors turn ionising radiation into signals by collecting the charge or light it produces.
 SUM: High-purity germanium gives excellent gamma energy resolution.
 SUM: A Geiger counter counts events but can't tell their energy.
+EV: established | Radiation detectors turn ionising radiation into measurable signals by collecting the charge or light it produces
+SRC: OpenStax, College Physics 2e, section 31.2 "Radiation Detection and Detectors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-2-radiation-detection-and-detectors
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: Why can't a Geiger counter measure particle energy? | Every event triggers a full avalanche of the same size.
 Q: Which detector gives the best gamma-ray energy resolution? | High-purity germanium.
 M1#physics-u23-20-q1: Scintillators detect radiation by: | Emitting light when excited | Collecting gas ions | Changing colour permanently | Heating | Fluorescence.
@@ -686,6 +762,9 @@ T: Bremsstrahlung | X-rays produced when beta particles hit high-Z materials.
 SUM: Thin layers stop alphas and betas, dense materials attenuate gamma rays, and hydrogen-rich materials slow neutrons.
 SUM: Gamma rays need lead, tungsten, concrete or water, with exponential attenuation.
 SUM: Shield beta emitters with plastic first, because lead generates bremsstrahlung.
+EV: established | Thin layers stop alphas and betas
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: What are the three principles of radiation protection? | Time, distance and shielding (under ALARA).
 Q: Why are hydrogen-rich materials used for neutron shielding? | Hydrogen nuclei slow neutrons efficiently by elastic collisions.
 M1#physics-u23-21-q1: The best shield for alpha particles is: | Paper | Lead | Concrete | Water | Short range.
@@ -717,6 +796,10 @@ T: Coincidence | Measurements of gamma rays detected together, used to build lev
 SUM: Nuclear spectroscopy measures emitted radiation to map levels, spins and shapes.
 SUM: Germanium detectors resolve lines to about 1 keV, identifying isotopes.
 SUM: Peak intensity depends on detector efficiency and geometry, which must be calibrated.
+EV: established | Nuclear spectroscopy measures the energies of radiation emitted by nuclei to map their energy levels
+SRC: OpenStax, College Physics 2e, section 31.2 "Radiation Detection and Detectors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-2-radiation-detection-and-detectors
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: Why are germanium detectors used in gamma spectroscopy? | Their excellent energy resolution separates closely spaced lines.
 Q: What is neutron activation analysis? | Irradiating a sample with neutrons and identifying elements from the gamma rays of the resulting isotopes.
 M1#physics-u23-22-q1: The 662 keV gamma line identifies: | Caesium-137 | Cobalt-60 | Potassium-40 | Radium-226 | Common calibration source.
@@ -748,6 +831,9 @@ T: Chemical shift | A slight shielding of nuclei by electrons, in ppm, depending
 SUM: Nuclei with spin precess in a field, and NMR detects radio waves as they flip.
 SUM: NMR spectroscopy determines molecular structures from chemical shifts and J-coupling.
 SUM: MRI contrast comes from T_{1}, T_{2} and proton density, with no ionising radiation.
+EV: established | NMR detects radio waves absorbed and emitted as nuclear spins flip
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is the Larmor frequency? | The precession frequency of nuclear spins in a field, f = γB/(2π).
 Q: How does MRI locate signals in space? | Magnetic field gradients make the resonance frequency depend on position.
 M1#physics-u23-23-q1: T_{2} relaxation describes: | Loss of phase coherence among spins | Return of longitudinal magnetisation | Heating | Field strength | Spin–spin dephasing.
@@ -782,6 +868,10 @@ T: r-process | Rapid neutron capture in neutron-star mergers, making gold, plati
 SUM: Hydrogen and helium came from the Big Bang; heavier elements were forged in stars.
 SUM: Stars can't make elements heavier than iron by fusion for energy.
 SUM: The s-process and r-process make heavy elements by neutron capture.
+EV: established | Hydrogen and helium came from the Big Bang; heavier elements were forged in stars
+SRC: OpenStax, Astronomy 2e, section 16.2 "Mass, Energy, and the Theory of Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity
+SRC: OpenStax, Astronomy 2e, section 22.5 "The Evolution of More Massive Stars" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/22-5-the-evolution-of-more-massive-stars
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Where were most elements heavier than iron made? | By neutron capture: the s-process in giant stars and the r-process in neutron-star mergers and some supernovae.
 Q: What did Big Bang nucleosynthesis produce? | Mostly hydrogen and helium-4, with traces of deuterium, helium-3 and lithium-7.
 M1#physics-u23-24-q1: The triple-alpha process produces: | Carbon-12 | Iron-56 | Gold | Helium-4 | 3 ⁴He → ¹²C.
@@ -819,6 +909,10 @@ T: Linear no-threshold model | A protection model of about 5% extra lifetime can
 SUM: Gray measures absorbed energy per kg; sievert weights it for biological effect.
 SUM: High-level waste is about 3% of volume but about 95% of radioactivity.
 SUM: Deep geological repositories isolate high-level waste for tens of thousands of years.
+EV: established | Nuclear technology produces radioactive waste and exposes people to radiation
+SRC: OpenStax, University Physics Volume 3, section 10.7 "Medical Applications and Biological Effects of Nuclear Radiation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-7-medical-applications-and-biological-effects-of-nuclear-radiation
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is the difference between gray and sievert? | Gray measures absorbed energy per kg; sievert weights it for biological effect.
 Q: How is high-level waste to be disposed of long term? | Deep geological repositories that isolate it for tens of thousands of years.
 M1#physics-u23-25-q1: Typical annual natural background dose is about: | 2–3 mSv | 2 Sv | 0.02 mSv | 200 mSv | Radon dominates.

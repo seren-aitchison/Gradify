@@ -33,6 +33,9 @@ T: Condition monitoring | Recording vibration spectra on machinery to detect fau
 SUM: Natural frequency and damping ratio describe how a system vibrates.
 SUM: Driving near resonance amplifies the response by about 1/(2ζ).
 SUM: Light damping makes resonance peaks sharp and dangerous.
+EV: established | Vibration analysis studies how machines and structures oscillate when disturbed or driven
+SRC: OpenStax, University Physics Volume 1, section 15.6 "Forced Oscillations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the damping ratio? | The ratio of actual damping to critical damping, ζ = c/(2√(km)).
 Q: What does vibration at 1× running speed usually indicate? | Imbalance of a rotor.
 M1#physics-u47-01-q1: At resonance with ζ = 0.05, amplification is about: | 10 | 1 | 100 | 0.05 | 1/(2ζ).
@@ -72,6 +75,9 @@ T: Flutter | A self-excited aeroelastic oscillation driven by wind, which destro
 SUM: Structures have many modes, and dynamic loads near their frequencies must be avoided or damped.
 SUM: Wind, footfall, earthquakes and machinery all impose time-varying loads.
 SUM: A structure strong enough statically can still fail dynamically through resonance or flutter.
+EV: established | Structural dynamics analyses how buildings, bridges, aircraft and towers respond to time-varying loads such as wind, traffic, earthquakes and machinery
+SRC: OpenStax, University Physics Volume 1, section 16.6 "Standing Waves and Resonance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What caused the Tacoma Narrows Bridge collapse? | Aeroelastic flutter, a self-excited torsional oscillation driven by wind.
 Q: What is a tuned mass damper? | An auxiliary mass–spring–damper tuned to a structure's mode to absorb vibration energy.
 M1#physics-u47-02-q1: Vortex shedding frequency increases with: | Wind speed | Diameter | Damping | Height only | f = St·v/D.
@@ -111,6 +117,10 @@ T: Constrained layer damping | A viscoelastic layer on panels that dissipates vi
 SUM: Resonance amplifies response by about Q.
 SUM: Damping lowers Q and broadens the resonance peak.
 SUM: Adding damping reduces peak response but also reduces the efficiency of resonant devices.
+EV: established | Resonance occurs when a system is driven at its natural frequency, building large amplitudes from small inputs
+SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonance" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance
+SRC: OpenStax, College Physics 2e, section 16.7 "Damped Harmonic Motion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-7-damped-harmonic-motion
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the quality factor Q? | A measure of resonance sharpness: centre frequency divided by bandwidth.
 Q: Name a material damping technique for panels. | Constrained-layer damping with a viscoelastic layer.
 M1#physics-u47-03-q1: High-Q systems have: | Narrow resonance peaks and slow decay | Broad peaks | Fast decay | No resonance | Little energy loss per cycle.
@@ -149,6 +159,9 @@ T: Operational modal analysis | Identifying modes from ambient vibration without
 SUM: Modal analysis extracts natural frequencies, damping and mode shapes from FRFs.
 SUM: MAC correlation validates finite element models against tests.
 SUM: Accelerometer mass and poor boundary conditions can shift measured frequencies.
+EV: established | Modal analysis identifies the natural frequencies, mode shapes and damping of a structure
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is a frequency response function? | The ratio of response to input force as a function of frequency.
 Q: What is operational modal analysis? | Identifying modes from ambient vibration without measuring the input.
 M1#physics-u47-04-q1: MAC = 1 means: | Identical mode shapes | Orthogonal modes | No data | Different frequencies | Perfect correlation.
@@ -188,6 +201,9 @@ T: Sound pressure level | L_{p} = 20 log_{10}(p/20 μPa).
 SUM: Decibels don't add arithmetically, so two equal sources add only 3 dB.
 SUM: Noise is best tackled at source first, then path, then receiver.
 SUM: Prolonged exposure above about 85 dBA risks hearing loss.
+EV: established | Noise control reduces unwanted sound at its source, along its path or at the receiver
+SRC: OpenStax, College Physics 2e, section 17.3 "Sound Intensity and Sound Level" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What does A-weighting do? | Adjusts levels to match human hearing sensitivity, reducing low and very high frequencies.
 Q: How does active noise control work? | It generates anti-phase sound to cancel unwanted noise, mainly at low frequencies.
 M1#physics-u47-05-q1: Ten equal sources compared with one increase the level by: | 10 dB | 3 dB | 20 dB | 100 dB | 10 log 10.
@@ -228,6 +244,9 @@ T: Helmholtz resonators | Perforated panels and slots giving tuned absorption.
 SUM: Absorbers reduce reflections and reverberation.
 SUM: Heavy, decoupled, airtight constructions block sound transmission.
 SUM: Absorbent foam does little to stop sound passing through walls.
+EV: established | Acoustic materials control sound by absorbing, reflecting, transmitting or diffusing it
+SRC: OpenStax, University Physics Volume 1, section 17.3 "Sound Intensity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What does the Sabine equation predict? | Reverberation time from room volume and total absorption.
 Q: What is the mass law? | Transmission loss rises ~6 dB per doubling of surface mass or frequency.
 M1#physics-u47-06-q1: Porous absorbers work best at: | Mid to high frequencies | Very low frequencies | DC | Infrasound only | Thickness vs wavelength.
@@ -265,6 +284,10 @@ T: Statistical energy analysis | A high-frequency method modelling energy flow b
 SUM: Structure-borne sound travels as longitudinal, shear and bending waves.
 SUM: Isolation and damping break the path before vibration radiates as sound.
 SUM: Above the critical frequency, panels radiate sound very efficiently.
+EV: established | Sound also travels through solids as structure-borne vibration, carried by longitudinal, shear and bending waves
+SRC: OpenStax, University Physics Volume 1, section 17.2 "Speed of Sound" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: Why are bending waves important for noise? | They produce out-of-plane surface motion that radiates sound.
 Q: What is statistical energy analysis? | A high-frequency method modelling average vibrational energy flow between coupled subsystems.
 M1#physics-u47-07-q1: Bending waves are: | Dispersive | Non-dispersive | Only in fluids | Faster than light | Speed depends on frequency.
@@ -303,6 +326,9 @@ T: Quadrupole | The source type of free turbulence such as jet mixing.
 SUM: Flow noise rises steeply with speed, as U^{6} to U^{8}.
 SUM: Reducing velocities, as high-bypass turbofans do, is the main lever.
 SUM: Doubling speed can raise jet noise by 24 dB.
+EV: established | Lighthill's theory shows that turbulent flow acts like a distribution of acoustic quadrupoles, whose power rises steeply with speed
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What is Lighthill's eighth-power law? | Jet noise power scales with the eighth power of jet velocity.
 Q: Why are high-bypass turbofans quieter? | They move more air at lower exhaust velocity, greatly reducing jet noise.
 M1#physics-u47-08-q1: Fan blade-passing tones occur at: | NB/60 Hz | N/60 Hz | B Hz | 1 kHz always | Blades passing per second.
@@ -341,6 +367,9 @@ T: Transmission loss | Loss of sound level with range from spreading and absorpt
 SUM: Water carries sound far, especially at low frequencies.
 SUM: Sonar uses echoes and listening, guided by sound-speed profiles.
 SUM: Underwater decibels use a 1 μPa reference, so comparing directly with in-air levels is misleading.
+EV: established | Sound travels far in water where light and radio cannot, making acoustics the main way to sense and communicate underwater
+SRC: OpenStax, University Physics Volume 1, section 17.2 "Speed of Sound" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound
+SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What is the SOFAR channel? | A depth layer of minimum sound speed that traps and guides sound over long distances.
 Q: Why use low frequencies for long-range sonar? | Absorption increases strongly with frequency.
 M1#physics-u47-09-q1: Sound speed in seawater is about: | 1500 m s^{-1} | 343 m s^{-1} | 5000 m s^{-1} | 3 × 10^{8} m s^{-1} | ~4.4× faster than air.
@@ -380,6 +409,9 @@ T: Active isolation | Sensors and actuators that cancel vibration, used in litho
 SUM: Isolate by making the mount's natural frequency much lower than the disturbance.
 SUM: Isolation starts above √2 times the natural frequency.
 SUM: Mounts tuned near the disturbing frequency amplify vibration.
+EV: established | Springs and dampers that make the mounted system's natural frequency well below the disturbing frequency are the basic tool
+SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonance" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: Above what frequency ratio does isolation begin? | r = √2.
 Q: How does static deflection relate to natural frequency? | f_{n} ≈ 15.76/√δ_{st} Hz, with δ in mm.
 M1#physics-u47-10-q1: Softer mounts give: | Lower natural frequency and better isolation | Higher frequency | No change | Worse isolation always | f_{n} ∝ √k.
@@ -418,6 +450,9 @@ T: Liquefaction | Loss of strength in saturated loose sands during shaking.
 SUM: Seismic design avoids resonance, adds ductility, and uses isolation and damping.
 SUM: Soft soils can amplify shaking dramatically.
 SUM: Site conditions matter as much as magnitude.
+EV: established | Seismic engineering applies wave physics and structural dynamics to design buildings and infrastructure that survive earthquakes
+SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonance" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
 Q: What does base isolation do? | Lengthens a building's natural period to reduce earthquake accelerations transmitted to it.
 Q: Why do S-waves cause more damage than P-waves? | They have larger amplitudes and shear motion that structures resist poorly.
 M1#physics-u47-11-q1: Each unit of moment magnitude corresponds to about how much more energy? | 32× | 10× | 2× | 1000× | 10^{1.5}.
@@ -457,6 +492,9 @@ T: Lithotripsy | Breaking kidney stones with focused shock waves.
 SUM: Shocks are thin, irreversible jumps in pressure, density and temperature.
 SUM: They are governed by conservation laws, and their strength rises with Mach number.
 SUM: Density can't increase without limit across a shock; for air the maximum ratio is 6.
+EV: established | Shock waves are abrupt, nearly discontinuous jumps in pressure, density and temperature that travel faster than sound
+SRC: OpenStax, University Physics Volume 1, section 17.8 "Shock Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-8-shock-waves
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What are the Rankine–Hugoniot relations? | Conservation of mass, momentum and energy across a shock.
 Q: What is lithotripsy? | Breaking kidney stones with focused shock waves.
 M1#physics-u47-12-q1: The Mach cone angle shrinks as speed: | Increases | Decreases | Stays constant | Is subsonic | sin μ = 1/M.
@@ -495,6 +533,9 @@ T: Crumple zones | Vehicle structures that extend collision time, reducing avera
 SUM: Lengthening impact time reduces force.
 SUM: Stress waves and material rate effects govern impact damage.
 SUM: Peak forces can far exceed averages.
+EV: established | Impact mechanics studies collisions where large forces act over short times: car crashes, sports, bird strikes, ballistic protection and dropped phones
+SRC: OpenStax, University Physics Volume 1, section 9.2 "Impulse and Collisions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: What is the coefficient of restitution? | Ratio of relative separation speed to approach speed in a collision.
 Q: How do crumple zones protect passengers? | They extend the collision time, reducing average force.
 M1#physics-u47-13-q1: A perfectly inelastic collision has e equal to: | 0 | 1 | 0.5 | −1 | Objects stick.
@@ -535,6 +576,9 @@ T: Archard | The wear law V = kNs/H.
 SUM: Friction comes from real asperity contacts whose area scales with load.
 SUM: Lubrication regimes and wear mechanisms determine performance and lifetime.
 SUM: Friction and wear consume about a fifth of the world's energy.
+EV: established | Tribology is the science of friction, wear and lubrication of surfaces in contact
+SRC: OpenStax, University Physics Volume 1, section 6.2 "Friction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/6-2-friction
+SRC: OpenStax, College Physics 2e, section 5.1 "Friction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/5-1-friction
 Q: What does the Stribeck curve show? | How friction varies across boundary, mixed and hydrodynamic lubrication regimes.
 Q: What is stick–slip? | Alternating sticking and sliding causing jerky motion and noise.
 M1#physics-u47-14-q1: Archard's law says wear volume is proportional to: | Load × sliding distance / hardness | Hardness | Speed only | Temperature | V = kNs/H.
@@ -574,6 +618,9 @@ T: Galloping | Aerodynamic instability of non-circular sections such as ice-coat
 SUM: Fluids and structures can feed back on each other.
 SUM: Resonance with flow phenomena and flutter must be designed out.
 SUM: Ignoring added mass overestimates natural frequencies of submerged structures.
+EV: established | Fluid–structure interaction describes how flowing fluids and flexible structures affect each other: wind making bridges sway, blood flow deforming arteries, flags flapping and pipes vibrating
+SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonance" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is added mass? | The extra effective inertia from fluid that must accelerate with a body.
 Q: What causes water hammer? | Sudden changes in flow velocity create pressure waves in pipes.
 M1#physics-u47-15-q1: Helical strakes on chimneys reduce: | Vortex-induced vibration | Weight | Heat loss | Corrosion | Disrupt coherent shedding.
@@ -614,6 +661,10 @@ T: LVDTs | Linear variable differential transformers used to measure displacemen
 SUM: Sensors must match the measurand, range and bandwidth.
 SUM: Loading effects must be avoided and uncertainty quantified with traceable calibration.
 SUM: Heavy sensors change lightweight structures' behaviour.
+EV: established | Engineering measurement systems monitor strain, displacement, force, pressure, temperature, flow and vibration in tests and operating equipment
+SRC: OpenStax, College Physics 2e, section 21.5 "Null Measurements" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/21-5-null-measurements
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What is digital image correlation? | A camera-based method tracking surface patterns to give full-field displacement and strain.
 Q: What is a loading effect? | Distortion of the measured quantity caused by the sensor itself.
 M1#physics-u47-16-q1: LVDTs measure: | Displacement | Temperature | Pressure | Light | Linear variable differential transformer.
@@ -656,6 +707,9 @@ T: Paris law | da/dN = C(ΔK)^{m}, describing fatigue crack growth rate.
 SUM: Fracture surfaces, materials tests and stress analysis reveal root causes.
 SUM: Fatigue at stress concentrations is the commonest culprit.
 SUM: The obvious broken part may be a victim, not the cause.
+EV: established | Failure analysis investigates why components and structures break, using physics, materials science and detective work
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What are beach marks? | Macroscopic bands on fatigue fracture surfaces marking crack-front positions.
 Q: What caused the Comet airliner failures? | Fatigue cracking at stress concentrations near window corners.
 M1#physics-u47-17-q1: Chevron marks on brittle fractures point: | Back towards the origin | Away from the origin | Randomly | Downward only | Indicate crack start.
@@ -697,6 +751,9 @@ T: Miner's rule | Cumulative fatigue damage: failure when Σ(n_{i}/N_{i}) reache
 SUM: Reliability combines statistics with physics of failure.
 SUM: Redundancy and testing improve reliability.
 SUM: Accelerated tests can introduce failure mechanisms that don't occur in normal use.
+EV: established | Reliability engineering predicts and improves how long systems work before failing
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What does a Weibull shape parameter β > 1 indicate? | Wear-out failures with increasing failure rate.
 Q: What is Miner's rule? | Cumulative fatigue damage: failure when Σ(n_{i}/N_{i}) reaches 1.
 M1#physics-u47-18-q1: Series systems are: | Less reliable than any component | More reliable | Equally reliable | Unaffected | R = ΠR_{i}.
