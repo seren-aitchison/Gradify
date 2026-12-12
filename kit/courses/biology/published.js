@@ -2486,7 +2486,7 @@ export const PUBLISHED = {
    "topic": "biology/plant-growth-factors-iaa-and-tropisms",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "10a4bc619a26b3e9",
+   "hash": "6a1714e31fe39382",
    "reqs": [
     "aqa-a-level-biology:3.6.1.1.a",
     "aqa-a-level-biology:3.6.1.1.b"
@@ -2497,7 +2497,7 @@ export const PUBLISHED = {
    "topic": "biology/taxes-kineses-and-simple-reflexes",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "8291dbfdc44bed89",
+   "hash": "e7d7e9384c9e5096",
    "reqs": [
     "aqa-a-level-biology:3.6.1.1.c",
     "aqa-a-level-biology:3.6.1.1.RP10"
@@ -2508,7 +2508,7 @@ export const PUBLISHED = {
    "topic": "biology/the-pacinian-corpuscle-and-generator-potentials",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "e2a458bd63cb0a0f",
+   "hash": "2f8f746cc9c877be",
    "reqs": [
     "aqa-a-level-biology:3.6.1.2.b",
     "aqa-a-level-biology:3.6.1.2.c",
@@ -2520,7 +2520,7 @@ export const PUBLISHED = {
    "topic": "biology/rods-cones-and-the-human-retina",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "87a5494cd5d80d67",
+   "hash": "60bd367e59528dc7",
    "reqs": [
     "aqa-a-level-biology:3.6.1.2.d"
    ],
@@ -2530,7 +2530,7 @@ export const PUBLISHED = {
    "topic": "biology/myogenic-heartbeat-and-control-of-heart-rate",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "17dbb0a9444d2f70",
+   "hash": "5880dc49881628f3",
    "reqs": [
     "aqa-a-level-biology:3.6.1.3.a",
     "aqa-a-level-biology:3.6.1.3.b",
@@ -2543,7 +2543,7 @@ export const PUBLISHED = {
    "topic": "biology/myelinated-motor-neurones-and-the-resting-potential",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "32d594a19b4a0e54",
+   "hash": "0c8def06ad5dcb8c",
    "reqs": [
     "aqa-a-level-biology:3.6.2.1.a",
     "aqa-a-level-biology:3.6.2.1.b"
@@ -2554,7 +2554,7 @@ export const PUBLISHED = {
    "topic": "biology/action-potentials-and-their-conduction",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "d152e0ccbb1325ae",
+   "hash": "727db88c47ae4e1a",
    "reqs": [
     "aqa-a-level-biology:3.6.2.1.c",
     "aqa-a-level-biology:3.6.2.1.d",
@@ -2567,7 +2567,7 @@ export const PUBLISHED = {
    "topic": "biology/cholinergic-synapses-and-the-neuromuscular-junction",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "1df958d64c1b5b42",
+   "hash": "e56dd83a19727735",
    "reqs": [
     "aqa-a-level-biology:3.6.2.2.a",
     "aqa-a-level-biology:3.6.2.2.b",
@@ -2581,7 +2581,7 @@ export const PUBLISHED = {
    "topic": "biology/skeletal-muscle-structure-and-fibre-types",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "5da0d80b59c294f7",
+   "hash": "a959c39b449b0b24",
    "reqs": [
     "aqa-a-level-biology:3.6.3.a",
     "aqa-a-level-biology:3.6.3.b",
@@ -2602,7 +2602,7 @@ export const PUBLISHED = {
    "topic": "biology/the-sliding-filament-model-of-contraction",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "b8854c40ff31c4ac",
+   "hash": "f3b117141a80b81b",
    "reqs": [
     "aqa-a-level-biology:3.6.3.c",
     "aqa-a-level-biology:3.6.3.d",
@@ -2614,7 +2614,7 @@ export const PUBLISHED = {
    "topic": "biology/homeostasis-negative-and-positive-feedback",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "122fcd8ed2ffc8fb",
+   "hash": "5a37644c836b8801",
    "reqs": [
     "aqa-a-level-biology:3.6.4.1.a",
     "aqa-a-level-biology:3.6.4.1.b",
@@ -2630,7 +2630,7 @@ export const PUBLISHED = {
    "topic": "biology/insulin-glucagon-adrenaline-and-the-liver",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "c1a2ce8e00f8fc62",
+   "hash": "f36e2a39fdda4297",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.a",
     "aqa-a-level-biology:3.6.4.2.b",
@@ -2662,7 +2662,7 @@ export const PUBLISHED = {
    "topic": "biology/osmoregulation-and-the-nephron",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "2d930c2d7428d58e",
+   "hash": "d46941f5efabe55e",
    "reqs": [
     "aqa-a-level-biology:3.6.4.3.c",
     "aqa-a-level-biology:3.6.4.3.a",
