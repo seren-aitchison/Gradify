@@ -16,7 +16,7 @@
 export const CATS = {
   important: { label: "Important", line: "Deadlines, and anything that needs you (sync problems, a session starting)." },
   info: { label: "Updates", line: "What happened: imports, plan changes, progress." },
-  optional: { label: "Suggestions", line: "Nice to know: topics slipping, streaks, tips. They never pop up." },
+  optional: { label: "Suggestions", line: "Nice to know: topics slipping, tips. They never pop up." },
 };
 export const KIND = {
   deadline: { cat: "important", icon: "flag", label: "Deadlines" },
@@ -28,7 +28,6 @@ export const KIND = {
   progress: { cat: "info", icon: "trophy", label: "Progress and achievements" },
   pathway: { cat: "info", icon: "route", label: "Pathways" },
   fading: { cat: "optional", icon: "alert", label: "Topics slipping" },
-  streak: { cat: "optional", icon: "flame", label: "Streaks" },
   tip: { cat: "optional", icon: "sparkles", label: "Tips" },
 };
 export const catOf = (it) => it.cat || KIND[it.kind]?.cat || "info";
@@ -44,7 +43,7 @@ const dl = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekda
 // ---------- live items, from the learner's state ----------
 /**
  * s: { today, nowMin, deadlines: [{ day, title, kind, daysLeft, planned }], missed: [{ id, title, day }],
- *      nextSession: { id, title, start_min } | null, dueCards, fading: [{ name, key }], streak, studiedToday,
+ *      nextSession: { id, title, start_min } | null, dueCards, fading: [{ name, key }], studiedToday,
  *      sync: { state, waiting, since } }
  * Returns items: { key, kind, title, body, href, at, actions: [ids], group, ref }
  */
@@ -63,8 +62,6 @@ export function liveItems(s = {}, now = Date.now()) {
     out.push({ key: `due:${today}`, kind: "due", title: `${s.dueCards} ${s.dueCards === 1 ? "card" : "cards"} due today`, body: `About ${Math.max(1, Math.round((s.dueCards * 25) / 60))} min.`, href: "app.html#/study", at: now, actions: ["open"], group: "due" });
   for (const f of (s.fading || []).slice(0, 5))
     out.push({ key: `fading:${today}:${f.key}`, kind: "fading", title: `${f.name} is slipping`, body: "A 3-minute review now saves relearning it.", href: `app.html#/study/t:${encodeURIComponent(f.key)}`, at: now, actions: ["open", "snooze"], group: "fading" });
-  if (!s.studiedToday && (s.streak || 0) >= 2 && s.nowMin >= 18 * 60)
-    out.push({ key: `streak:${today}`, kind: "streak", title: `Keep your ${s.streak}-day streak`, body: s.dueCards ? `${Math.min(s.dueCards, 10)} quick cards are enough.` : "Any lesson or review counts.", href: "app.html#/study", at: now, actions: ["open"], group: "streak" });
   // sync: only worth saying when it's been failing a while, or offline with changes waiting a long time
   const sy = s.sync;
   if (sy && (sy.state === "failed" || (sy.state === "offline" && sy.waiting > 0)) && now - (sy.since || now) >= 5 * 60e3)
@@ -84,6 +81,7 @@ export function visible(rec = {}, live = [], settings, now = Date.now()) {
   const liveKeys = new Set(live.map((x) => x.key));
   const events = Object.values(items).filter((x) => x.event && !liveKeys.has(x.key));
   return [...live.map(withState), ...events.map((x) => ({ ...x, cat: catOf(x) }))]
+    .filter((x) => x.kind !== "streak")   // retired (P18): a streak item saved by an older version is never shown
     .filter((x) => !x.dismissed && !(x.snoozed && x.snoozed > now) && st.show[x.cat] !== false && st.kinds[x.kind] !== false)
     .filter((x) => !x.event || now - x.at < EVENT_LIFE || (x.cat === "important" && !x.read))
     .sort((a, b) => rank(a) - rank(b) || b.at - a.at);

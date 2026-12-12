@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-non-hormonal-contraception",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Contraception",
+ "title": "Non-hormonal contraception",
+ "caption": "Non-hormonal methods stop sperm reaching an egg, kill sperm, or stop an embryo implanting.",
+ "alt": "A picture of non-hormonal methods at the top, linked to pictures of: barrier methods (condom, diaphragm); intrauterine device (stops implantation); spermicide (kills sperm); sterilisation (permanent).",
+ "description": [
+  "Barrier methods such as condoms and diaphragms stop sperm reaching the egg.",
+  "An intrauterine device (IUD) in the uterus stops an embryo implanting; some types release a hormone.",
+  "Spermicides kill or disable sperm.",
+  "Surgical sterilisation of a man or a woman is permanent."
+ ],
+ "template": "pic_nonHormonalContraception",
+ "labels": [
+  "non-hormonal methods",
+  "barrier methods",
+  "intrauterine device",
+  "spermicide",
+  "sterilisation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

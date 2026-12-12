@@ -1,0 +1,126 @@
+{
+ "id": "bio-gcse-decay-graph",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Temperature and the decay of milk",
+ "title": "Temperature and the rate of milk decay",
+ "caption": "AQA's trial, using lipase: mean times to turn yellow were 357 s at 20 °C, 23 s at 35 °C and 19 s at 45 °C. As rates (1000 ÷ time) that is 2.8, 43.5 and 52.6: the reaction was far faster at the warmer temperatures.",
+ "alt": "A graph of rate, 1000 divided by time in seconds, against temperature from 15 to 50 degrees Celsius. Points: 2.8 at 20, 43.5 at 35 and 52.6 at 45. A curve of best fit rises steeply between 20 and 35, then more slowly.",
+ "description": [
+  "20 °C: mean time 357 s, rate 1000 ÷ 357 = 2.8.",
+  "35 °C: mean time 23 s, rate 43.5.",
+  "45 °C: mean time 19 s, rate 52.6.",
+  "The rate rose with temperature over this range."
+ ],
+ "range": {
+  "x": [
+   15,
+   50
+  ],
+  "y": [
+   0,
+   60
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   25,
+   30,
+   35,
+   40,
+   45
+  ],
+  [
+   0,
+   10,
+   20,
+   30,
+   40,
+   50,
+   60
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "temperature / °C",
+  "rate (1000 ÷ time in s)"
+ ],
+ "curves": [
+  {
+   "expr": "53/(1+exp(-0.33*(x-29)))",
+   "colour": "a1",
+   "domain": [
+    18,
+    47
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 20,
+   "y": 2.8,
+   "label": "2.8",
+   "colour": "a2"
+  },
+  {
+   "x": 35,
+   "y": 43.5,
+   "label": "43.5",
+   "colour": "a2",
+   "dx": 8,
+   "dy": 18
+  },
+  {
+   "x": 45,
+   "y": 52.6,
+   "label": "52.6",
+   "colour": "a2",
+   "dy": -14
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "53/(1+exp(-0.33*(x-29)))",
+   "x": 20,
+   "between": [
+    1,
+    5
+   ],
+   "name": "the fit is close to the measured rate at 20 °C (2.8)"
+  },
+  {
+   "type": "value",
+   "expr": "53/(1+exp(-0.33*(x-29)))",
+   "x": 35,
+   "between": [
+    40,
+    49
+   ],
+   "name": "the fit is close to the measured rate at 35 °C (43.5)"
+  },
+  {
+   "type": "value",
+   "expr": "53/(1+exp(-0.33*(x-29)))",
+   "x": 45,
+   "between": [
+    50,
+    55
+   ],
+   "name": "the fit is close to the measured rate at 45 °C (52.6)"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Decomposition"
+  }
+ ]
+}

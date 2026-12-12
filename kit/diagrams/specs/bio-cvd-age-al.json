@@ -1,0 +1,100 @@
+{
+ "id": "bio-cvd-age-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cardiovascular disease and risk factors",
+ "title": "Coronary heart disease deaths by age in smokers and non-smokers (example data)",
+ "caption": "Made-up example data. Deaths from coronary heart disease rise steeply with age in both groups, and at every age the rate is higher in smokers. The rates are given per 100 000 people per year, so groups of different sizes can be compared.",
+ "alt": "Two rising curves of deaths per 100 000 people per year against age from 35 to 75 years. The smokers' curve, solid, rises from about 45 to about 1100. The non-smokers' curve, dashed, rises from about 20 to about 490. The smokers' curve is above the non-smokers' at every age.",
+ "description": [
+  "Both curves rise with age: age is a risk factor.",
+  "The smokers' curve is higher at every age: smoking is a risk factor.",
+  "At 65 years: about 500 deaths per 100 000 in smokers, about 220 in non-smokers.",
+  "Made-up example data, for practice in reading graphs."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   35,
+   75
+  ],
+  "y": [
+   0,
+   1200
+  ]
+ },
+ "ticks": [
+  [
+   45,
+   55,
+   65,
+   75
+  ],
+  [
+   300,
+   600,
+   900,
+   1200
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age / years",
+  "deaths per 100 000 per year"
+ ],
+ "curves": [
+  {
+   "expr": "45*exp(0.08*(x-35))",
+   "colour": "a2",
+   "label": "smokers",
+   "labelAt": [
+    63,
+    760
+   ]
+  },
+  {
+   "expr": "20*exp(0.08*(x-35))",
+   "colour": "a1",
+   "dash": "7 5",
+   "label": "non-smokers",
+   "labelAt": [
+    70,
+    180
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "order",
+   "a": "45*exp(0.08*(x-35))",
+   "b": "20*exp(0.08*(x-35))",
+   "x": 50,
+   "rel": ">",
+   "name": "smokers above non-smokers"
+  },
+  {
+   "type": "value",
+   "expr": "45*exp(0.08*(x-35))",
+   "x": 65,
+   "between": [
+    480,
+    520
+   ],
+   "name": "about 500 per 100 000 smokers at 65"
+  },
+  {
+   "type": "value",
+   "expr": "20*exp(0.08*(x-35))",
+   "x": 65,
+   "between": [
+    210,
+    235
+   ],
+   "name": "about 220 per 100 000 non-smokers at 65"
+  }
+ ]
+}

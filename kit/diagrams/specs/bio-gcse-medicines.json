@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-medicines",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antibiotics and painkillers",
+ "title": "What different medicines do",
+ "caption": "Antibiotics kill bacteria inside the body, but have no effect on viruses. Painkillers and other medicines ease symptoms but don't kill pathogens. Drugs that kill viruses are hard to make without harming the body's cells.",
+ "alt": "A picture of medicines at the top, linked to pictures of: antibiotics (kill bacteria, not viruses); painkillers (ease symptoms only); antiviral drugs (hard to make safely).",
+ "description": [
+  "Antibiotics, such as penicillin, kill bacteria inside the body. They can't kill viruses.",
+  "Painkillers and other medicines treat symptoms but don't kill pathogens.",
+  "Drugs that kill viruses are hard to develop, because viruses live inside the body's own cells."
+ ],
+ "template": "pic_medicines",
+ "labels": [
+  "medicines",
+  "antibiotics",
+  "painkillers",
+  "antiviral drugs"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

@@ -126,7 +126,7 @@ export function prBody(spend, { subjects = subjectsInRun() } = {}) {
   const byGate = {}; for (const r of records) for (const f of r.failures) byGate[f.gate] = (byGate[f.gate] || 0) + 1;
   const systematic = Object.entries(byGate).filter(([, n]) => n >= 5);
   const pub = subjects.map((sub) => { const f = out(`kit/courses/${sub}/published.js`); return existsSync(f) ? { sub, n: Object.keys(JSON.parse(readFileSync(f, "utf8").match(/PUBLISHED = (\{[\s\S]*\});/)?.[1] || "{}").ids || {}).length } : null; }).filter((x) => x?.n);
-  return `Content engine, ${today()}. **Merging this PR publishes** the lessons in each course's "Specification lessons" unit${pub.length ? ` (${pub.map((x) => `${x.sub}: ${x.n}`).join(", ")})` : ""}, labelled **AI-checked** or **Expert-reviewed** for learners, once the site deploys. **Expert-required** lessons stay in drafts until a named reviewer approves them.
+  return `Content engine, ${today()}. **Merging this PR publishes** the lessons in each course's published unit (named for its level, such as "GCSE Biology", and reached through qualification tracks)${pub.length ? ` (${pub.map((x) => `${x.sub}: ${x.n}`).join(", ")})` : ""}, labelled **AI-checked** or **Expert-reviewed** for learners, once the site deploys. **Expert-required** lessons stay in drafts until a named reviewer approves them.
 
 ## Passed (${passed.length})
 ${passed.map(line).join("\n") || "None this run."}

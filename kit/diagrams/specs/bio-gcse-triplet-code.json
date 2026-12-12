@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-triplet-code",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA and the genome",
+ "title": "Three bases code for one amino acid",
+ "caption": "Read in groups of three, the 12 bases code for 4 amino acids. The amino acids are joined in the order the bases set, and the chain folds into a protein.",
+ "alt": "A row of twelve coloured base letters grouped in threes: TAC, GGA, TTC, CAG. Each group has an arrow down to one coloured amino acid bead. The beads are joined in a chain, and to the right a chain of beads folds up into a protein.",
+ "description": [
+  "12 bases in groups of three.",
+  "Each group: one amino acid.",
+  "Joined in order, then folded into a protein."
+ ],
+ "template": "tripletCode",
+ "labels": [
+  "bases",
+  "amino acid",
+  "protein"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeBasesEach",
+   "text": "three bases for each amino acid"
+  }
+ ]
+}

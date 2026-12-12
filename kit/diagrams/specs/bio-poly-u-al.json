@@ -1,0 +1,28 @@
+{
+ "id": "bio-poly-u-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Translation at the ribosome",
+ "title": "Cracking the code with synthetic mRNA",
+ "caption": "Each tube holds cell-free extract (ribosomes, tRNA, enzymes and ATP from bacteria), a synthetic mRNA of one repeated base, and labelled amino acids. Poly-U gives a chain of phenylalanine only, so UUU codes for Phe; poly-C gives proline and poly-A lysine.",
+ "alt": "Three test tubes of yellow liquid with grey ribosome dots, an orange wavy strand and two coloured amino acid dots. Above them UUUUUU, CCCCCC and AAAAAA. An arrow from each to a short chain of purple beads labelled Phe only, Pro only and Lys only.",
+ "description": [
+  "Cell-free extract.",
+  "Synthetic mRNA.",
+  "Radioactive amino acids."
+ ],
+ "template": "polyUAL",
+ "labels": [
+  "cell-free extract",
+  "synthetic mRNA",
+  "radioactive amino acids"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "polyUPhe",
+   "text": "poly-U gives phenylalanine"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bio-hiv-replication-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "HIV, AIDS and antibiotics",
+ "title": "HIV replicates in a helper T cell",
+ "caption": "1 HIV binds a CD4 receptor; 2 its RNA and reverse transcriptase enter; 3 a DNA copy is made; 4 the viral DNA is inserted into the host DNA; 5 viral proteins are made; 6 new particles bud off.",
+ "alt": "A large oval green helper T cell with a purple nucleus. Numbered steps around it: a virus docking at a red receptor at the top left; pink RNA strands and a purple enzyme inside; blue DNA; a thick blue section inserted into the nucleus's DNA; mRNA and ribosomes; two new viruses budding off at the top right.",
+ "description": [
+  "CD4 receptor.",
+  "Reverse transcriptase.",
+  "Viral DNA.",
+  "Helper T cell.",
+  "New HIV particles."
+ ],
+ "template": "hivReplicationAL",
+ "labels": [
+  "CD4 receptor",
+  "reverse transcriptase",
+  "viral DNA",
+  "helper T cell",
+  "new HIV particles"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rtBeforeInsert",
+   "text": "DNA is made before it is inserted"
+  }
+ ]
+}

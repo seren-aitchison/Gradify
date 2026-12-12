@@ -38,7 +38,7 @@ These come from Checkout Studio.
 
 | Parameter | Studio | In the code | Why |
 |-----------|--------|-------------|-----|
-| allow_promotion_codes | `false` | `true`, or `discounts` with the code applied when the learner arrives with the launch offer | The Pro launch campaign applies GRADIFY48 for the learner (`kit/data/offer.js`); Stripe's code field is the fallback. |
+| allow_promotion_codes | `false` | `true`, or `discounts` when a request names a promotion code | The site advertises and applies no code (the £5 first-month offer was removed); Stripe's code field stays so a code can be honoured if one is ever issued. |
 | automatic_tax | `{ enabled: false }` | the `STRIPE_AUTOMATIC_TAX` switch (unchanged; off unless set to `on`) | Tax stays a deployment setting. |
 
 `customer`, `client_reference_id`, `metadata`, `subscription_data` and `customer_update` were also kept.
@@ -51,9 +51,9 @@ Gradify calls Stripe's REST API directly, with no SDK, and pins `Stripe-Version:
 pin to a version that stripe-node 21+ uses, change the value to `hosted_page`.
 
 ### Added since: disclosure beside the pay button
-`custom_text.submit.message` = `renewalNote()` in `supabase/functions/_shared/billing.js`: "A monthly membership: £5 for your
-first month, then £10 a month (VAT included), taken automatically each month until you cancel. Cancel any time from
-Manage billing on your Gradify Account page." (or "£10 a month" without the offer).
+`custom_text.submit.message` = `renewalNote()` in `supabase/functions/_shared/billing.js`: "A monthly membership: £10 a month
+(VAT included), taken automatically each month until you cancel. Cancel any time from Manage billing on your Gradify
+Account page." (with a once-off coupon applied, it names the first-month price).
 
 ## Setup and next steps
 

@@ -82,15 +82,23 @@ Feedback confirms things without interrupting study.
 
 ## Push nudges
 
-Gradify sends a few useful nudges, never more than the learner's daily cap (2 by default), never in their quiet hours (21:30–08:00 by default), and never the same kind twice in a day.
+Gradify sends **one message a day at most** (strategy minutes: "the notification is the routine"). It never arrives in the learner's quiet hours (21:30–08:00 by default). Ignoring it costs nothing: there's no streak to lose, no reminder that follows up, and nothing about anyone else. Older saved settings with a higher cap are read as 1.
 
 | Kind | When |
 | --- | --- |
-| Daily plan | At the learner's chosen hour: today's top priority, planned sessions and cards due |
-| About to forget | From midday, when a topic they'd learned is about to drop below 70% recall |
-| Deadlines | From 09:00 the day before an exam or deadline |
-| Session starting | Up to 10 minutes before a planned session |
-| Streak at risk | From 19:00, with a streak of 2+ days and nothing studied today |
+| Morning Door | A few minutes before the learner usually starts (the median of their first activity over 21 days, floored to 5 minutes, never before 06:00), or at the time they chose. It has four states: **away** (3+ days: "Welcome back. Your progress is still here." / "Want a 5-minute warm-up?"), **near** (exam in 1–21 days: "Exam in N days." / today's focus), **ready** ("Your N-minute X review is ready.") and **stable** ("Nothing urgent today." / "Want to explore something new, or take the day off?"). |
+| About to forget | From midday, when a topic they'd learned is about to drop below 70% recall, and only if nothing else has been sent that day |
+| Deadlines | From 09:00 the day before an exam or deadline, on the same terms |
+| Session starting | Up to 10 minutes before a planned session, on the same terms |
+| Life Admin | The Opportunity Window (`adminRemind`): a Life Admin task, when the learner is likely to act rather than at the deadline. A task with a planned time (from the Rhythm Map's "Plan it") 10 minutes before it; otherwise a bill or anything over half an hour 3 days ahead, anything else the day before, at the learner's usual evening time (25 past the hour, from their own activity), else 17:55. An overdue task is reminded today. "Pay council tax: about 5 minutes" / "Due in 3 days. A good moment to get it out of the way." |
+
+On a Monday morning the Morning Door's **ready** state is softer: "Easy start to the week: your N-minute X review is ready, whenever suits." / "One thing is enough for a Monday." 
+
+There are no partner or club pushes ("your pair studied"), because a social obligation is exactly what the minutes rule out. The server's evening brief is sent only on a day when nothing else was.
+
+**Rest days and Quiet Mode.** "Rest today" on the Morning Door card, and Quiet Mode on Today, save `restDay` / `quietDay` with the learner's notification settings, so nothing is sent that day from the open app or the server. The next day is back to normal without comment.
+
+**Alter Ego days.** Choosing an Alter Ego on the Wellbeing card (`#/wellbeing`) saves `alter: { day, line }` with the notification settings. That morning the Morning Door is the learner's own softer line ("Tired Tina, the drill is 5 minutes today. That's it.") with "You don't have to be your best self today. Just be here.", and the day's plan drops to 5 minutes. It applies to that day only.
 
 The rules live in one file, `kit/intel/nudges.js`. `npm run sync` copies it to `supabase/functions/_shared/nudges.js`, and a test checks the two match, so the browser and the server always agree.
 
@@ -132,11 +140,12 @@ The rules live in one file, `kit/intel/nudges.js`. `npm run sync` copies it to `
 
 ## What the function does
 
-For each learner with notifications on, it reads only these four tables:
+For each learner with notifications on, it reads only these:
 
 - `cards` (due dates and repetitions)
 - `plan_blocks` (yesterday to the day after tomorrow)
-- `activity` (to work out the streak)
+- `activity` (to work out Momentum, the usual start and the usual evening time)
+- `profiles.learner.admin` (only the Life Admin tasks: title, due date, minutes, type, a planned time)
 - their `push_subscriptions`
 
 It builds the summary with `summaryFromRows`, decides with `decideNudges` in the learner's own time zone, sends to each of their devices, and records what it sent today across devices. It deletes subscriptions that the push service reports as gone (404 or 410).

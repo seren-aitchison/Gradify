@@ -1,0 +1,30 @@
+{
+ "id": "bio-pacinian-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The Pacinian corpuscle and generator potentials",
+ "title": "Structure of a Pacinian corpuscle",
+ "caption": "A Pacinian corpuscle is a pressure receptor deep in the skin. The ending of a sensory neurone sits in the middle, wrapped in many layers (lamellae) of connective tissue separated by gel; a capillary supplies it and a myelin sheath covers the axon leaving it.",
+ "alt": "An oval corpuscle cut through, showing many onion-like rings of lamellae round a central sensory neurone ending, which leaves as an axon with a myelin sheath. A capillary runs alongside.",
+ "description": [
+  "Lamellae.",
+  "Sensory neurone ending.",
+  "Myelin sheath.",
+  "Capillary."
+ ],
+ "template": "pacinianAL",
+ "labels": [
+  "lamellae",
+  "sensory neurone ending",
+  "myelin sheath",
+  "capillary"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "layered",
+   "text": "many lamellae surround the ending"
+  }
+ ]
+}

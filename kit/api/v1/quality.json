@@ -1,20 +1,20 @@
 {
  "api": 1,
  "about": "Gradify's quality audit: structural scores for every written lesson (scripts/quality-audit.mjs). Not proof that students learn; see docs/QUALITY-CONSTITUTION.md.",
- "at": "2026-11-18",
- "lessons": 9979,
+ "at": "2026-12-06",
+ "lessons": 10811,
  "reviewed": 0,
- "overall": 78,
+ "overall": 83,
  "dims": {
-  "accuracy": 51,
-  "completeness": 84,
-  "clarity": 95,
-  "progression": 46,
-  "application": 91,
+  "accuracy": 58,
+  "completeness": 97,
+  "clarity": 97,
+  "progression": 59,
+  "application": 89,
   "assessment": 87,
-  "accessibility": 95,
-  "engagement": 78,
-  "retention": 75
+  "accessibility": 98,
+  "engagement": 77,
+  "retention": 82
  },
  "coverage": {
   "verified": 0,
@@ -49,18 +49,18 @@
   {
    "slug": "biology",
    "name": "Biology",
-   "lessons": 391,
-   "overall": 81,
+   "lessons": 956,
+   "overall": 83,
    "dims": {
-    "accuracy": 58,
-    "completeness": 98,
-    "clarity": 98,
-    "progression": 37,
-    "application": 97,
-    "assessment": 92,
-    "accessibility": 100,
-    "engagement": 80,
-    "retention": 75
+    "accuracy": 59,
+    "completeness": 99,
+    "clarity": 96,
+    "progression": 66,
+    "application": 76,
+    "assessment": 93,
+    "accessibility": 98,
+    "engagement": 68,
+    "retention": 89
    },
    "serves": [
     {
@@ -118,18 +118,18 @@
   {
    "slug": "chemistry",
    "name": "Chemistry",
-   "lessons": 410,
+   "lessons": 594,
    "overall": 82,
    "dims": {
-    "accuracy": 58,
-    "completeness": 97,
-    "clarity": 98,
-    "progression": 37,
+    "accuracy": 59,
+    "completeness": 98,
+    "clarity": 95,
+    "progression": 35,
     "application": 99,
-    "assessment": 92,
+    "assessment": 93,
     "accessibility": 99,
     "engagement": 81,
-    "retention": 75
+    "retention": 81
    },
    "serves": [
     {
@@ -141,17 +141,17 @@
   {
    "slug": "computing",
    "name": "Computer Science",
-   "lessons": 96,
+   "lessons": 179,
    "overall": 82,
    "dims": {
     "accuracy": 60,
-    "completeness": 94,
-    "clarity": 97,
-    "progression": 34,
+    "completeness": 95,
+    "clarity": 96,
+    "progression": 35,
     "application": 100,
-    "assessment": 92,
+    "assessment": 93,
     "accessibility": 99,
-    "engagement": 82,
+    "engagement": 83,
     "retention": 79
    },
    "serves": [
@@ -584,17 +584,17 @@
    "slug": "physics",
    "name": "Physics",
    "lessons": 1308,
-   "overall": 48,
+   "overall": 85,
    "dims": {
-    "accuracy": 10,
-    "completeness": 0,
-    "clarity": 82,
-    "progression": 3,
+    "accuracy": 60,
+    "completeness": 100,
+    "clarity": 98,
+    "progression": 100,
     "application": 82,
     "assessment": 60,
-    "accessibility": 80,
+    "accessibility": 100,
     "engagement": 84,
-    "retention": 28
+    "retention": 78
    },
    "serves": [
     {

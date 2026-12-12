@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-ivf-drawbacks",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Treating infertility",
+ "title": "Drawbacks of fertility treatment",
+ "caption": "Fertility treatment gives a woman a chance of having her own baby, but it has drawbacks.",
+ "alt": "A picture of drawbacks at the top, linked to pictures of: stressful (emotionally, physically); low success rates (often doesn't work); multiple births (risky).",
+ "description": [
+  "It is very stressful, emotionally and physically.",
+  "Success rates are not high.",
+  "Multiple births can happen, and these put the mother and babies at risk."
+ ],
+ "template": "pic_ivfDrawbacks",
+ "labels": [
+  "drawbacks",
+  "stressful",
+  "low success rates",
+  "multiple births"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

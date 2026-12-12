@@ -175,18 +175,30 @@ const money = (pence) => `£${(pence / 100).toFixed(pence % 100 ? 2 : 0)}`;
  * renews automatically, at what price, and how to cancel. From the real price and, when applied, the coupon's amount off
  * for the first month ("once" coupons only; any other discount gets the plain wording).
  */
-export function renewalNote(unitAmount, coupon = null, { codeEntry = false } = {}) {
+export function renewalNote(unitAmount, coupon = null, { codeEntry = false, interval = "month", trialDays = 0 } = {}) {
   const cancel = "Cancel any time from Manage billing on your Gradify Account page.";
+  const yearly = interval === "year", per = yearly ? "a year" : "a month", kind = yearly ? "A yearly membership" : "A monthly membership", each = yearly ? "each year" : "each month";
+  // a free trial: nothing today, the exact price after it, and how to avoid paying
+  if (trialDays > 0)
+    return `Free for ${trialDays} days, then ${money(unitAmount)} ${per} (VAT included), taken automatically ${each} until you cancel. Cancel before the trial ends and you won't be charged. ${cancel}`;
   if (coupon) {
     // a one-off amount off: the exact first payment and what follows
-    if (coupon.duration === "once" && coupon.amount_off > 0 && coupon.amount_off < unitAmount)
+    if (!yearly && coupon.duration === "once" && coupon.amount_off > 0 && coupon.amount_off < unitAmount)
       return `A monthly membership: ${money(unitAmount - coupon.amount_off)} for your first month, then ${money(unitAmount)} a month (VAT included), taken automatically each month until you cancel. ${cancel}`;
     // any other discount: no amount this line can't be sure of; Checkout shows the schedule
-    return `A monthly membership, taken automatically each month at the price shown above until you cancel. ${cancel}`;
+    return `${kind}, taken automatically ${each} at the price shown above until you cancel. ${cancel}`;
   }
-  // the buyer may still add a code here, so the first payment can differ from the monthly price
+  // the buyer may still add a code here, so the first payment can differ from the price
   const after = codeEntry ? " once any discount shown above has ended" : "";
-  return `A monthly membership: ${money(unitAmount)} a month (VAT included)${after}, taken automatically each month until you cancel. ${cancel}`;
+  return `${kind}: ${money(unitAmount)} ${per} (VAT included)${after}, taken automatically ${each} until you cancel. ${cancel}`;
+}
+
+/** Days of free trial for a first Gradify Pro subscription (the GRADIFY_TRIAL_DAYS secret, 1 to 31), or 0: off, or
+ *  this learner has subscribed before (one trial per person). */
+export function trialDaysFor(env = {}, stored = null) {
+  const d = Math.round(Number(env.GRADIFY_TRIAL_DAYS || 0));
+  if (!(d >= 1 && d <= 31)) return 0;
+  return stored?.stripe_subscription_id ? 0 : d;
 }
 
 export function safeBack(from, fallback = "/pricing.html") {

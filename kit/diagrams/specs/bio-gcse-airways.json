@@ -1,0 +1,43 @@
+{
+ "id": "bio-gcse-airways",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The heart and lungs",
+ "title": "The lungs and an alveolus",
+ "caption": "Air passes down the trachea, into a bronchus for each lung, and through branching bronchioles to millions of tiny alveoli. Each alveolus has a wall one cell thick and is wrapped in capillaries: oxygen diffuses into the blood and carbon dioxide diffuses out.",
+ "alt": "Two lungs with the trachea, ringed with cartilage, dividing into two bronchi, which branch into bronchioles ending in small air sacs. A dashed circle enlarges one alveolus: a thin pink wall around air, with a red capillary curving round it, an arrow for oxygen going into the blood and one for carbon dioxide coming out.",
+ "description": [
+  "Trachea → bronchi → bronchioles → alveoli.",
+  "The alveolus wall is one cell thick.",
+  "A capillary wraps round each alveolus.",
+  "Oxygen diffuses into the blood; carbon dioxide diffuses out."
+ ],
+ "template": "lungs",
+ "labels": [
+  "trachea",
+  "bronchi",
+  "bronchiole",
+  "alveoli",
+  "capillary"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "thinWalls",
+   "text": "the alveolus and capillary walls are each one cell thick"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The human gas exchange system"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Ventilation of the lungs"
+  }
+ ]
+}

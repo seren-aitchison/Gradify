@@ -1,0 +1,45 @@
+{
+ "id": "bio-gcse-enzyme-sites",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Digestive enzymes and bile",
+ "title": "Where the digestive enzymes are made",
+ "caption": "Amylase is made in the salivary glands and the pancreas; proteases in the stomach, the pancreas and the small intestine; lipase in the pancreas. All of them finish their work in the small intestine.",
+ "alt": "The outline of the digestive system with four organs picked out in strong colour and the rest faded: the salivary glands, labelled amylase; the stomach, labelled protease; the pancreas, labelled amylase, protease and lipase; and the small intestine, labelled protease.",
+ "description": [
+  "Salivary glands: amylase.",
+  "Stomach: protease.",
+  "Pancreas: amylase, protease and lipase.",
+  "Small intestine: protease."
+ ],
+ "template": "gut",
+ "labels": [
+  "salivary glands",
+  "stomach",
+  "pancreas",
+  "small intestine"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "pathOrder",
+   "text": "food passes through the stomach before the small intestine"
+  }
+ ],
+ "params": {
+  "highlight": [
+   "salivary glands",
+   "stomach",
+   "pancreas",
+   "small intestine"
+  ]
+ },
+ "notes": {
+  "salivary glands": "amylase",
+  "stomach": "protease",
+  "pancreas": "amylase, protease, lipase",
+  "small intestine": "protease"
+ },
+ "labelSide": "R"
+}

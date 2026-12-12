@@ -1,0 +1,30 @@
+{
+ "id": "bio-consumer-production-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Secondary production and farming practices",
+ "title": "Net production of consumers",
+ "caption": "The net production of a consumer is the chemical energy left for growth after losses: N = I − (F + R). I is the chemical energy store in the food ingested; F is the energy lost in faeces and urine; R is the energy lost as heat from respiration.",
+ "alt": "Four numbered panels: a brown animal shape eating a plant, marked I; the animal with brown droppings, marked F; the animal giving off red wavy heat lines, marked R; a larger animal shape with the equation N = I − (F + R).",
+ "description": [
+  "I: energy in the food ingested.",
+  "F: lost in faeces and urine.",
+  "R: lost as heat in respiration.",
+  "N = I − (F + R)."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_consumerProductionAL",
+ "labels": [
+  "ingested",
+  "faeces and urine",
+  "respiratory losses",
+  "net production"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

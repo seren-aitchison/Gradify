@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-black-spot-control",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Fungal and protist diseases",
+ "title": "Treating rose black spot",
+ "caption": "Rose black spot is treated with fungicides, and by removing and destroying the infected leaves so their spores can't spread.",
+ "alt": "A picture of rose black spot (how it is treated) at the top, linked to pictures of: fungicides (kill fungi); infected leaves (removed and destroyed).",
+ "description": [
+  "Spray with fungicides, chemicals that kill fungi.",
+  "Remove and destroy infected leaves, so their spores can't spread to other leaves or plants."
+ ],
+ "template": "pic_blackSpotControl",
+ "labels": [
+  "rose black spot",
+  "fungicides",
+  "infected leaves"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

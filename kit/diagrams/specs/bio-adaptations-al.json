@@ -1,0 +1,28 @@
+{
+ "id": "bio-adaptations-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic diversity and natural selection",
+ "title": "Anatomical, physiological and behavioural adaptations",
+ "caption": "Anatomical: a cactus with spines and a thick water-storing stem. Physiological: a desert rat's kidney makes a few drops of very concentrated urine. Behavioural: woodlice move from dry, light places to damp, dark ones.",
+ "alt": "Three panels. A green cactus with spines on sand. A brown bean-shaped kidney with a yellow tube to a small vessel of dark urine. A box half white and half shaded, with grey woodlice gathered on the shaded side and an arrow showing one moving there.",
+ "description": [
+  "Anatomical.",
+  "Physiological.",
+  "Behavioural."
+ ],
+ "template": "adaptationsAL",
+ "labels": [
+  "anatomical",
+  "physiological",
+  "behavioural"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three kinds of adaptation are shown"
+  }
+ ]
+}

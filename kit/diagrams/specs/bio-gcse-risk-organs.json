@@ -1,0 +1,44 @@
+{
+ "id": "bio-gcse-risk-organs",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Risk factors and non-communicable diseases",
+ "title": "Where lifestyle risk factors act",
+ "caption": "Lifestyle risk factors harm particular organs: smoking causes lung disease and lung cancer; diet, smoking and too little exercise affect the heart and blood vessels; alcohol damages the liver and affects the brain; and obesity is a risk factor for Type 2 diabetes, in which cells stop responding to insulin from the pancreas.",
+ "alt": "An outline of a person from the front, with the brain in the head, two lungs in the chest, the heart between them, the liver below the lungs and the pancreas beside it. Each organ is labelled with the risk factor that affects it.",
+ "description": [
+  "Brain: alcohol.",
+  "Lungs: smoking.",
+  "Heart: diet, smoking, lack of exercise.",
+  "Liver: alcohol.",
+  "Pancreas: obesity (Type 2 diabetes)."
+ ],
+ "template": "bodyRisks",
+ "labels": [
+  "brain",
+  "lungs",
+  "heart",
+  "liver",
+  "pancreas"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "alcoholLiverBrain",
+   "text": "alcohol affects the liver and brain"
+  },
+  {
+   "type": "fact",
+   "id": "smokingLungs",
+   "text": "smoking harms the lungs"
+  }
+ ],
+ "notes": {
+  "brain": "alcohol",
+  "lungs": "smoking",
+  "heart": "diet, smoking, too little exercise",
+  "liver": "alcohol",
+  "pancreas": "obesity"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "bio-gcse-limiting-factors",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The rate of photosynthesis",
+ "title": "Light intensity, carbon dioxide and the rate of photosynthesis",
+ "caption": "Illustrative curves. At low light intensity both lines rise together: light is the limiting factor. At high light intensity each line levels off, and the line with more carbon dioxide levels off higher: there, carbon dioxide concentration is the limiting factor.",
+ "alt": "A graph of the rate of photosynthesis against light intensity with two curves. Both rise steeply together from the origin. The curve labelled high carbon dioxide levels off at about 40; the curve labelled low carbon dioxide levels off at about 20.",
+ "description": [
+  "Both curves rise together at low light intensity: light is limiting.",
+  "The low carbon dioxide curve levels off at about 20.",
+  "The high carbon dioxide curve levels off higher, at about 40: carbon dioxide was limiting."
+ ],
+ "range": {
+  "x": [
+   0,
+   105
+  ],
+  "y": [
+   0,
+   48
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   20,
+   40,
+   60,
+   80,
+   100
+  ],
+  [
+   0,
+   10,
+   20,
+   30,
+   40
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "light intensity",
+  "rate of photosynthesis"
+ ],
+ "curves": [
+  {
+   "expr": "40*(1-exp(-x/40))",
+   "colour": "a1",
+   "domain": [
+    0,
+    100
+   ],
+   "label": "high carbon dioxide",
+   "labelAt": [
+    56,
+    36
+   ]
+  },
+  {
+   "expr": "20*(1-exp(-x/20))",
+   "colour": "a2",
+   "domain": [
+    0,
+    100
+   ],
+   "label": "low carbon dioxide",
+   "labelAt": [
+    56,
+    15
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "40*(1-exp(-x/40))",
+   "x": 100,
+   "between": [
+    35,
+    40
+   ],
+   "name": "with more carbon dioxide the rate levels off higher"
+  },
+  {
+   "type": "value",
+   "expr": "20*(1-exp(-x/20))",
+   "x": 100,
+   "between": [
+    19,
+    20
+   ],
+   "name": "with less carbon dioxide the rate levels off near 20"
+  },
+  {
+   "type": "slope",
+   "expr": "20*(1-exp(-x/20))",
+   "x": 5,
+   "value": 0.7788,
+   "name": "at low light both curves rise steeply"
+  }
+ ]
+}

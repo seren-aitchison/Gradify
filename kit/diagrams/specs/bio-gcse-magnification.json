@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-magnification",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Microscopy",
+ "title": "Magnification = image size ÷ real size",
+ "caption": "A cell 0.1 mm across appears 30 mm across in the image. The magnification is the image size divided by the real size: 30 ÷ 0.1 = ×300. Both sizes must be in the same unit.",
+ "alt": "On the left a tiny cell labelled real size, 0.1 mm. An arrow labelled microscope leads to a large drawing of the same cell, labelled image size, 30 mm, with a ruler line under it. Beside it: magnification = 30 ÷ 0.1 = ×300.",
+ "description": [
+  "Real size: 0.1 mm.",
+  "Image size: 30 mm.",
+  "Magnification = 30 ÷ 0.1 = ×300."
+ ],
+ "template": "magnification",
+ "labels": [
+  "real size",
+  "image size"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "magnification",
+   "text": "30 mm ÷ 0.1 mm = ×300"
+  }
+ ]
+}

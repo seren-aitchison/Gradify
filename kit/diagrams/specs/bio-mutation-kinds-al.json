@@ -1,0 +1,34 @@
+{
+ "id": "bio-mutation-kinds-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gene mutations and their effects on polypeptides",
+ "title": "Six kinds of gene mutation",
+ "caption": "Starting from TACGGA: an addition inserts a base; a deletion removes one; a substitution swaps one; an inversion reverses a section; a duplication repeats a section; a translocation moves a section to another place.",
+ "alt": "An original row of six coloured base tiles, then six altered rows, each named, with the changed tiles outlined in red; the translocated section is shown as a purple block arriving from elsewhere.",
+ "description": [
+  "Addition.",
+  "Deletion.",
+  "Substitution.",
+  "Inversion.",
+  "Duplication.",
+  "Translocation."
+ ],
+ "template": "mutationKindsAL",
+ "labels": [
+  "addition",
+  "deletion",
+  "substitution",
+  "inversion",
+  "duplication",
+  "translocation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "six",
+   "text": "six kinds"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-therapeutic-cloning",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Stem cells",
+ "title": "Therapeutic cloning",
+ "caption": "The nucleus of one of the patient's body cells is put into an egg cell whose own nucleus has been removed. The egg grows into an embryo whose cells have the patient's genes; stem cells from it can become the cells the patient needs, which won't be rejected.",
+ "alt": "Left: the patient's body cell with an orange nucleus; a dashed arrow carries the nucleus into a large egg cell, whose own nucleus is crossed out. Arrows lead on to a small embryo and then to two stem cells and a nerve cell, labelled same genes as the patient, not rejected.",
+ "description": [
+  "Take a body cell from the patient.",
+  "Put its nucleus into an egg cell with its own nucleus removed.",
+  "The egg grows into an embryo.",
+  "Its stem cells become the cells needed, with the patient's genes."
+ ],
+ "template": "therapeuticCloning",
+ "labels": [
+  "body cell",
+  "egg cell",
+  "embryo",
+  "stem cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "patientGenes",
+   "text": "the new cells carry the patient's genes, so they are not rejected"
+  }
+ ]
+}

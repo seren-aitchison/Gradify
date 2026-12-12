@@ -1,0 +1,43 @@
+{
+ "id": "bio-gcse-bile",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Digestive enzymes and bile",
+ "title": "Bile and fat",
+ "caption": "Bile is made in the liver, kept in the gall bladder and released into the small intestine. It is alkaline, so it neutralises stomach acid, and it emulsifies fat: one large drop becomes many small droplets with the same volume but a much larger surface area for lipase to act on.",
+ "alt": "Left: the liver, with the green gall bladder beneath it, and a green duct carrying bile into a loop of small intestine. Right: one large yellow drop of fat, then an arrow labelled bile emulsifies to 27 small droplets of the same total volume, with two lipase enzymes beside them.",
+ "description": [
+  "The liver makes bile; the gall bladder stores it.",
+  "Bile flows into the small intestine and neutralises acid.",
+  "It emulsifies one large drop of fat into many small droplets.",
+  "Same volume of fat, much more surface for lipase."
+ ],
+ "template": "bile",
+ "labels": [
+  "liver",
+  "gall bladder",
+  "small intestine",
+  "small droplets",
+  "lipase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sameVolume",
+   "text": "the droplets hold the same volume of fat as the large drop"
+  },
+  {
+   "type": "fact",
+   "id": "moreSurface",
+   "text": "the droplets have a larger total surface area"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Digestion in mammals"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bio-gametes-dihybrid-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Dihybrid crosses and independent assortment",
+ "title": "Independent assortment gives four kinds of gamete",
+ "caption": "A parent cell that is RrYy, with the two genes on different chromosomes, makes four kinds of gamete in equal numbers: RY, Ry, rY and ry.",
+ "alt": "A large cell with a long and a short pair of chromosomes, each with coloured allele bands, and an arrow labelled meiosis to four small gametes, each with one long and one short chromosome, labelled RY, Ry, rY and ry.",
+ "description": [
+  "Parent cell.",
+  "Independent assortment.",
+  "Gametes."
+ ],
+ "template": "gametesDihybridAL",
+ "labels": [
+  "parent cell",
+  "independent assortment",
+  "gametes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four kinds of gamete"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-digestion-absorption",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Organisation and the digestive system",
+ "title": "Digesting starch and absorbing the sugars",
+ "caption": "Inside the small intestine an enzyme breaks a large, insoluble starch molecule into small, soluble sugar molecules. These pass through the thin wall of the villi into the blood in the capillaries, which carries them away.",
+ "alt": "On the left, inside the small intestine: a chain of six hexagons labelled starch, an enzyme shaped like a open mouth, and six separate hexagons labelled sugar. Arrows carry the sugars into a finger-shaped villus on the right, which contains red blood capillaries.",
+ "description": [
+  "A starch molecule is a long chain of sugar units: too big and insoluble to absorb.",
+  "An enzyme breaks the bonds between the units.",
+  "The single sugar molecules are small and soluble.",
+  "They pass through the wall of the villi into the blood."
+ ],
+ "template": "absorption",
+ "labels": [
+  "starch",
+  "enzyme",
+  "sugar",
+  "villi",
+  "blood"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "unitsConserved",
+   "text": "each unit of the starch becomes one sugar molecule"
+  }
+ ]
+}

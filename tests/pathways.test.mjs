@@ -8,12 +8,17 @@ import { SPECS as UK_SPECS, BODIES, QUAL_TYPES, NATIONS, nationsOf } from "../ki
 import { qualifications, WORLD } from "../kit/curriculum/world.js";
 import { SUBJECTS, STAGES, checkSubjects } from "../kit/curriculum/subjects.js";
 import { parseRoute, hrefOf, pathwaysFor, renderPathway } from "../kit/ui/pathways.js";
+import { SPEC_ROWS } from "../kit/curriculum/catalogue.js";
+import { specRow } from "../kit/curriculum/graph.js";
 
 const root = new URL("../", import.meta.url);
 const idx = JSON.parse(readFileSync(new URL("kit/data/search-index.json", root), "utf8"));
 const catalogue = JSON.parse(readFileSync(new URL("kit/api/v1/catalogue.json", root), "utf8"));
 const g = buildGraph({ courses: catalogue.courses });
-const SOURCES = new Set(["world.js", "uk.js", "kit/specs", "subjects.js", "catalogue.json"]);
+const SOURCES = new Set(["world.js", "uk.js", "kit/specs", "subjects.js", "catalogue.json", "catalogue.js"]);
+// every specification the graph may show: uk.js, and the workbook index (kit/curriculum/catalogue.js) for the rest
+const WB = SPEC_ROWS.map(specRow);
+const specSource = (key) => UK_SPECS.find((u) => u.id === key) || WB.find((w) => w.id === key);
 
 test("the graph is built only from the registries: every edge names one, and the graph's own checks pass", () => {
   assert.deepEqual(g.check(), []);
@@ -29,25 +34,28 @@ test("the graph is built only from the registries: every edge names one, and the
 
 test("subject → qualification → exam board: exactly the boards with a specification for it, from uk.js", () => {
   for (const { qualification, bodies, specs } of subjectQualifications(g, "biology")) {
-    const want = new Set(UK_SPECS.filter((s) => s.subject === "biology" && s.qual === qualification.key).map((s) => s.body));
-    assert.deepEqual(new Set(bodies.map((b) => b.key)), want, qualification.name);
-    assert.equal(specs.length, UK_SPECS.filter((s) => s.subject === "biology" && s.qual === qualification.key).length);
+    assert.deepEqual(new Set(bodies.map((b) => b.key)), new Set(specs.map((s) => s.bodyKey)), qualification.name);
+    for (const s of specs) { const src = specSource(s.key); assert.ok(src, `${s.key} is in no registry`); assert.equal(src.body || src.board, s.bodyKey); assert.equal(src.qual, qualification.key); }
   }
+  // every uk.js biology specification is there, and each workbook Biology row once (a uk.js twin absorbs its row)
+  for (const u of UK_SPECS.filter((s) => s.subject === "biology")) assert.ok(g.get(`spec:${u.id}`), u.id);
+  for (const w of WB.filter((x) => x.course === "biology")) assert.ok(g.get(`spec:${w.id}`) || [...g.nodes.values()].some((n) => n.cat?.id === w.id), w.id);
   const gcse = subjectQualifications(g, "biology").find((x) => x.qualification.key === "gcse");
   assert.deepEqual(gcse.bodies.map((b) => b.name).sort(), ["AQA", "CCEA", "OCR", "Pearson Edexcel", "WJEC", "WJEC Eduqas"]);
-  // a subject with no specifications in the registry shows none, rather than borrowing another subject's boards
-  assert.deepEqual(subjectQualifications(g, "law"), []);
+  // a subject with no specifications in any registry shows none, rather than borrowing another subject's boards
+  assert.deepEqual(subjectQualifications(g, "investing"), []);
 });
 
 test("exam board → qualification → subject: only what the board publishes, and nothing a board doesn't award", () => {
   const aqa = bodyQualifications(g, "aqa");
-  assert.deepEqual(aqa.map((x) => x.qualification.key).sort(), ["a-level", "as", "gcse", "gcse-combined"]);
+  for (const k of ["a-level", "as", "gcse", "gcse-combined"]) assert.ok(aqa.some((x) => x.qualification.key === k), k);
   assert.ok(aqa.find((x) => x.qualification.key === "gcse").specs.some((s) => s.key === "aqa-gcse-biology"));
-  for (const [k] of Object.entries(BODIES)) for (const { qualification, specs } of bodyQualifications(g, k)) for (const s of specs) {
-    assert.ok(UK_SPECS.some((u) => u.id === s.key && u.body === k && u.qual === qualification.key), `${k} → ${qualification.key} → ${s.key} isn't in uk.js`);
+  for (const n of g.nodes.values()) if (n.kind === "body") for (const { qualification, specs } of bodyQualifications(g, n.key)) for (const s of specs) {
+    const src = specSource(s.key);
+    assert.ok(src && (src.body || src.board) === n.key && src.qual === qualification.key, `${n.key} → ${qualification.key} → ${s.key} is in no registry`);
   }
   // SQA awards Scottish qualifications only
-  assert.deepEqual(bodyQualifications(g, "sqa").map((x) => x.qualification.key).sort(), ["adv-higher", "higher", "nat5"]);
+  assert.ok(bodyQualifications(g, "sqa").every((x) => ["nat2", "nat3", "nat4", "nat5", "higher", "adv-higher"].includes(x.qualification.key)));
 });
 
 test("country → education system → qualification: each UK nation keeps its own structure", () => {
@@ -154,7 +162,7 @@ test("no broken links: every pathway link on every page leads to a real page; co
 });
 
 test("a subject with no specifications, a stage with nothing yet and an unknown address all say so honestly", () => {
-  assert.match(render("#/subject/law").html, /No Law specifications in the registry yet/);
+  assert.match(render("#/subject/investing").html, /No Investing specifications in the registry yet/);
   assert.match(render("#/stage/early-years").html, /Nothing for early years in the registry yet/);
   assert.match(render("#/body/nope").html, NOT_FOUND);
   assert.match(render("#/stage/undergraduate").html, /Add your own course and modules/);

@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-osmosis",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis",
+ "title": "Osmosis",
+ "caption": "Water molecules are small enough to cross the partially permeable membrane but sugar molecules are not. The dilute solution has more water molecules, so more water moves into the concentrated solution than out of it: the net movement of water is from the dilute to the concentrated solution.",
+ "alt": "A box divided by a dashed purple partially permeable membrane. Left, a dilute solution: many small blue water molecules and two large orange sugar molecules. Right, a concentrated solution: fewer water molecules and many sugar molecules. An arrow, net movement, points left to right.",
+ "description": [
+  "Dilute solution: more water molecules.",
+  "Concentrated solution: more sugar molecules, which can't cross.",
+  "Net movement of water: dilute → concentrated."
+ ],
+ "template": "particles",
+ "labels": [
+  "water molecule",
+  "sugar molecule",
+  "partially permeable membrane",
+  "net movement"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "netHighToLow",
+   "text": "water moves from the dilute to the concentrated solution"
+  }
+ ],
+ "params": {
+  "mode": "osmosis"
+ }
+}

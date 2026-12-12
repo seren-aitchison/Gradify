@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-phototropism",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Seedlings, light and gravity",
+ "title": "Why a shoot bends towards light",
+ "caption": "When light comes from one side, auxin builds up on the shaded side of the shoot. Cells there grow longer than on the lit side, so the shoot bends towards the light.",
+ "alt": "Four boxes in a line: light from one side; auxin collects on the shaded side; cells on the shaded side elongate more; the shoot bends towards the light.",
+ "description": [
+  "Light shines on the shoot from one side.",
+  "Auxin builds up on the shaded side of the shoot.",
+  "In a shoot, auxin makes cells grow longer, so the shaded side grows faster.",
+  "The shoot bends towards the light."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "light from one side",
+   "sub": "the shoot tip detects it",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "auxin on the shaded side",
+   "sub": "more auxin there",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "cells elongate more",
+   "sub": "on the shaded side",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "shoot bends to the light",
+   "sub": "positive phototropism",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

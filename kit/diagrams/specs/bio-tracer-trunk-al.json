@@ -1,0 +1,103 @@
+{
+ "id": "bio-tracer-trunk-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Translocation in the phloem",
+ "title": "Radioactive carbon at the top and bottom of a tree trunk (example data)",
+ "caption": "Made-up example data. A tree is given carbon dioxide containing radioactive carbon, ¹⁴C, which its leaves use in photosynthesis. The radioactivity of the phloem sap is measured at the top and the bottom of the trunk. The peak reaches the bottom about 30 hours after the top. Dividing the length of trunk by this time gives the rate of translocation.",
+ "alt": "Two bell-shaped peaks of radioactivity, as a percentage of the maximum, against time from 0 to 50 hours. The top-of-trunk peak, solid, is at 10 hours; the bottom-of-trunk peak, dashed, is at 40 hours.",
+ "description": [
+  "The ¹⁴C peak at the top of the trunk is at about 10 hours.",
+  "The peak at the bottom is at about 40 hours.",
+  "So the labelled sugars took about 30 hours to travel down the trunk.",
+  "Rate = length of trunk ÷ 30 hours.",
+  "Made-up example data."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   50
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   10,
+   20,
+   30,
+   40,
+   50
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time after ¹⁴CO₂ supplied / hours",
+  "radioactivity / % of maximum"
+ ],
+ "curves": [
+  {
+   "expr": "100*exp(-((x-10)/4)^2)",
+   "colour": "a2",
+   "label": "top of trunk",
+   "labelAt": [
+    14,
+    92
+   ]
+  },
+  {
+   "expr": "100*exp(-((x-40)/4)^2)",
+   "colour": "a1",
+   "dash": "7 5",
+   "label": "bottom of trunk",
+   "labelAt": [
+    36,
+    92
+   ],
+   "anchor": "end"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*exp(-((x-10)/4)^2)",
+   "x": 10,
+   "between": [
+    99,
+    101
+   ],
+   "name": "top peaks at 10 hours"
+  },
+  {
+   "type": "value",
+   "expr": "100*exp(-((x-40)/4)^2)",
+   "x": 40,
+   "between": [
+    99,
+    101
+   ],
+   "name": "bottom peaks at 40 hours"
+  },
+  {
+   "type": "order",
+   "a": "100*exp(-((x-10)/4)^2)",
+   "b": "100*exp(-((x-40)/4)^2)",
+   "x": 12,
+   "rel": ">",
+   "name": "label reaches the top first"
+  }
+ ]
+}

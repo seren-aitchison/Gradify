@@ -1,0 +1,42 @@
+{
+ "id": "bio-active-transport-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Active transport, co-transport and transport rates",
+ "title": "Active transport by a carrier protein",
+ "caption": "An ion binds to a carrier protein on the side where it is scarce; ATP is hydrolysed to ADP + Pi, changing the carrier's shape; the ion is released on the side where it is more concentrated.",
+ "alt": "Three panels of a membrane with a purple two-part carrier protein. Green ions are few above and many below. First the carrier opens upwards with an ion in it; next an ATP box beside it as it closes upwards and opens downwards; then the ion is released below beside an ADP + Pi box. A red arrow points down, against the gradient.",
+ "description": [
+  "Carrier protein.",
+  "ATP.",
+  "ADP + Pi.",
+  "Against the concentration gradient."
+ ],
+ "template": "activeTransportAL",
+ "labels": [
+  "carrier protein",
+  "ATP",
+  "ADP + Pi",
+  "against the concentration gradient"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "against",
+   "text": "the ion moves against its gradient"
+  },
+  {
+   "type": "fact",
+   "id": "oneAtp",
+   "text": "one ATP per cycle"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "ATP: hydrolysis and resynthesis"
+  }
+ ]
+}

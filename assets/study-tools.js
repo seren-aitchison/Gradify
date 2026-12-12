@@ -196,6 +196,13 @@ export function neededOnFinal(current, weight, target) {
   return (target - current * (1 - w)) / w;
 }
 
+// the usual US cut-offs (90/80/70/60). Classes set their own, so the page says to check the syllabus.
+export const LETTER_CUTOFFS = [["A", 90], ["B", 80], ["C", 70], ["D", 60]];
+/** what the final needs for each letter grade: [{ letter, target, need }] (need ≤ 0: already safe; > 100: out of reach) */
+export function neededByLetter(current, weight, cutoffs = LETTER_CUTOFFS) {
+  return cutoffs.map(([letter, target]) => ({ letter, target, need: neededOnFinal(current, weight, target) }));
+}
+
 // ---------- weighted grade ----------
 /** [{ score, weight }] → { avg (over the weight entered), done (total weight entered), contribution (points banked) } */
 export function weighted(rows) {
@@ -206,10 +213,33 @@ export function weighted(rows) {
 
 // ---------- GPA (US 4.0 scale) ----------
 export const GPA_POINTS = { "A+": 4, A: 4, "A-": 3.7, "B+": 3.3, B: 3, "B-": 2.7, "C+": 2.3, C: 2, "C-": 1.7, "D+": 1.3, D: 1, "D-": 0.7, F: 0 };
-export function gpa(rows) {
+export function gpa(rows, aplus = 4) {
   let pts = 0, cr = 0;
-  for (const r of rows) { const p = GPA_POINTS[r.grade], c = Number(r.credits); if (p !== undefined && c > 0) { pts += p * c; cr += c; } }
+  for (const r of rows) { const p = r.grade === "A+" ? aplus : GPA_POINTS[r.grade], c = Number(r.credits); if (p !== undefined && c > 0) { pts += p * c; cr += c; } }
   return cr ? pts / cr : null;
+}
+// the most common high-school weighting: honors +0.5 and AP, IB or dual-enrollment +1.0, with no bonus on an F.
+// Schools differ (some add nothing, some cap the bonus), so the page says to check.
+export const GPA_BONUS = { regular: 0, honors: 0.5, ap: 1 };
+/**
+ * one term's GPA, unweighted and weighted, and the cumulative GPA once the transcript so far is added.
+ * rows: [{ grade, credits, level }]; o: { aplus (4 or 4.3), prevGpa, prevCredits, prevKind ("unweighted" | "weighted") }
+ */
+export function gpaReport(rows, o = {}) {
+  const aplus = Number(o.aplus) === 4.3 ? 4.3 : 4;
+  let pts = 0, wpts = 0, cr = 0, bonus = false;
+  for (const r of rows) {
+    const p = r.grade === "A+" ? aplus : GPA_POINTS[r.grade], c = Number(r.credits);
+    if (p === undefined || !(c > 0)) continue;
+    const b = p > 0 ? GPA_BONUS[r.level] || 0 : 0;
+    if (b) bonus = true;
+    pts += p * c; wpts += (p + b) * c; cr += c;
+  }
+  if (!cr) return null;
+  const term = pts / cr, weighted = wpts / cr;
+  const prev = Number(o.prevGpa), prevCr = Number(o.prevCredits), kind = o.prevKind === "weighted" ? "weighted" : "unweighted";
+  const cumulative = prev >= 0 && prev <= 6 && prevCr > 0 && String(o.prevGpa ?? "").trim() !== "" ? (prev * prevCr + (kind === "weighted" ? wpts : pts)) / (prevCr + cr) : null;
+  return { term, weighted, bonus, credits: cr, cumulative, cumKind: kind, totalCredits: cumulative === null ? cr : prevCr + cr };
 }
 
 // ---------- exam countdown ----------
@@ -613,6 +643,8 @@ const TOOLS = {
       if (need === null || !Number.isFinite(need)) { out.textContent = "Enter the final's weight (more than 0%)."; return; }
       setNext(root, need > 85 ? `that's a stretch. <a href="/tools/cram-planner/">Make a triage plan with the cram planner</a> and ${NOTES}.` : need > 60 ? `<a href="/tools/exam-countdown/">count your real revision hours</a>, then ${NOTES}.` : `bank it early: <a href="/tools/spaced-repetition-schedule/">schedule spaced reviews</a>.`);
       out.innerHTML = need <= 0 ? `<span class="big">0%</span>You've already reached ${f("target")}%, even with a zero on the final.` : need > 100 ? `<span class="big">${fmt(need)}%</span>That's more than 100%, so ${f("target")}% isn't reachable through the final alone. The highest overall you can reach is ${fmt(f("current") * (1 - f("weight") / 100) + f("weight"))}%.` : `<span class="big">${fmt(need)}%</span>is what you need on the final to finish on ${f("target")}%.`;
+      const rows = neededByLetter(f("current"), f("weight")).map((r) => `<tr><td>${r.letter} (${r.target}%)</td><td>${r.need <= 0 ? "Already safe" : r.need > 100 ? "Out of reach" : `${fmt(r.need)}%`}</td></tr>`).join("");
+      out.insertAdjacentHTML("beforeend", `<table class="small"><thead><tr><th>To finish with</th><th>You need on the final</th></tr></thead><tbody>${rows}</tbody></table><small>Using the usual 90/80/70/60 cut-offs: your syllabus may differ.</small>`);
       save("needed", { current: f("current"), weight: f("weight"), target: f("target") });
     };
     const s = load("needed"); if (s) for (const k in s) root.querySelector(`[name=${k}]`).value = s[k];
@@ -630,19 +662,35 @@ const TOOLS = {
   gpa(root) {
     const out = root.querySelector(".result");
     const opts = Object.keys(GPA_POINTS).map((g) => `<option>${g}</option>`).join("");
-    const row = () => `<div class="row two"><div><label>Grade</label><select name="grade"><option value="">Grade</option>${opts}</select></div><div><label>Credits</label><input name="credits" type="number" min="0" step="0.5" value="3" inputmode="decimal"></div>${del}</div>`;
-    rowsTool(root, "gpa", row, val, (rows) => { const g = gpa(rows); out.innerHTML = g === null ? "Choose a grade for at least one course." : `<span class="big">${g.toFixed(2)}</span>GPA on a 4.0 scale`; });
+    const row = () => `<div class="row"><div><label>Grade</label><select name="grade" aria-label="Grade"><option value="">Grade</option>${opts}</select></div><div><label>Credits</label><input name="credits" aria-label="Credits" type="number" min="0" step="0.5" value="3" inputmode="decimal"></div><div><label>Level</label><select name="level" aria-label="Level"><option value="regular">Regular</option><option value="honors">Honors</option><option value="ap">AP, IB or dual</option></select></div>${del}</div>`;
+    const q = (n) => root.querySelector(`[name=${n}]`), K = "gpa-opts", saved = load(K);
+    if (saved) for (const k in saved) if (q(k)) q(k).value = saved[k];
+    rowsTool(root, "gpa", row, val, (rows) => {
+      const o = { aplus: q("aplus")?.value, prevGpa: q("prevGpa")?.value, prevCredits: q("prevCredits")?.value, prevKind: q("prevKind")?.value };
+      save(K, o);
+      const g = gpaReport(rows, o);
+      if (!g) { out.innerHTML = "Choose a grade for at least one course."; return; }
+      const f2 = (x) => x.toFixed(2);
+      out.innerHTML = `<span class="big">${f2(g.term)}</span>${o.aplus === "4.3" ? "unweighted GPA (A+ = 4.3)" : "unweighted GPA on a 4.0 scale"} for these ${fmt(g.credits, 1)} credits`
+        + (g.bonus ? `<br><b>${f2(g.weighted)}</b> weighted, with honors +0.5 and AP, IB or dual enrollment +1.0` : "")
+        + (g.cumulative !== null ? `<br><b>${f2(g.cumulative)}</b> cumulative ${g.cumKind} GPA over ${fmt(g.totalCredits, 1)} credits` : "")
+        + `<br><small>Weighting rules vary by school: check your school's own policy.</small>`;
+    });
   },
   countdown(root) {
     const out = root.querySelector(".result"), q = (n) => root.querySelector(`[name=${n}]`), embed = root.querySelector("[data-embed]");
     const K = root.dataset.key || "countdown", s = load(K); if (s) for (const k in s) if (q(k)) q(k).value = s[k];
+    // a link can set the exam: ?date=2027-05-03&label=AP%20Biology (AP and test-prep pages); it wins over the saved one
+    const qs = new URLSearchParams(location.search), d = qs.get("date"), l = qs.get("label");
+    if (d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d))) q("exam").value = d;
+    if (l) q("label").value = l.slice(0, 40);
     if (!q("exam").value) q("exam").value = new Date(Date.now() + 42 * DAY).toISOString().slice(0, 10);
     const run = () => {
       const c = countdown(new Date(`${q("exam").value}T00:00`), new Date(), Number(q("hours").value), Number(q("rest").value));
       const name = q("label").value || "My exam";
       setNext(root, c.days >= 0 && c.days <= 7 ? `<a href="/tools/cram-planner/">turn the hours you have into a triage plan</a>.` : `<a href="/tools/spaced-repetition-schedule/">schedule spaced reviews for each topic</a> and ${NOTES}.`);
       out.innerHTML = c.days < 0 ? "That date has passed." : `<span class="big">${c.days} days</span>until ${esc(name)}. That's ${c.studyDays} study days and about <b>${c.hours} hours</b> of revision at ${q("hours").value} hours a day. Divide them between your topics, and keep the last week for past papers.`;
-      embed.value = `<iframe src="https://getgradify.com/tools/exam-countdown/embed.html?date=${q("exam").value}&label=${encodeURIComponent(name)}" title="Exam countdown" width="320" height="170" style="border:0;border-radius:14px" loading="lazy"></iframe><p style="font:12px sans-serif">Exam countdown by <a href="https://getgradify.com/tools/exam-countdown/">Gradify</a></p>`;
+      embed.value = `<iframe src="https://getgradify.com/tools/exam-countdown/embed.html?date=${q("exam").value}&label=${encodeURIComponent(name)}" title="Exam countdown" width="320" height="170" style="border:0;border-radius:12px" loading="lazy"></iframe><p style="font:12px sans-serif">Exam countdown by <a href="https://getgradify.com/tools/exam-countdown/">Gradify</a></p>`;
       save(K, { exam: q("exam").value, label: q("label").value, hours: q("hours").value, rest: q("rest").value });
       return { c, name };
     };

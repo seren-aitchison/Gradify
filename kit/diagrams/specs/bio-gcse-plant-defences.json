@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-plant-defences",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant defences",
+ "title": "How plants defend themselves",
+ "caption": "Plants can't run away, so they defend themselves in three ways: physical barriers that keep microorganisms out, chemicals, and mechanical adaptations that put animals off.",
+ "alt": "A picture of plant defences at the top, linked to pictures of: physical (walls, cuticle, bark); chemical (antibacterials; poisons); mechanical (thorns, hairs, mimicry).",
+ "description": [
+  "Physical: cellulose cell walls, a waxy cuticle, and bark keep microorganisms out.",
+  "Chemical: antibacterial chemicals kill bacteria; poisons put off animals that eat plants.",
+  "Mechanical: thorns and hairs, leaves that droop or curl when touched, and mimicry."
+ ],
+ "template": "pic_plantDefences",
+ "labels": [
+  "plant defences",
+  "physical",
+  "chemical",
+  "mechanical"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

@@ -2,17 +2,21 @@
 // (kit/course/course.js), the same engine and lesson renderer that runs every Gradify course. Created by
 // scripts/new-course.mjs from the PsychGradify pattern (content standard 2).
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "LanguageGradify", slug: "spanish", name: "Spanish", app: "../app.html", page: "/languagegradify/course/", unitWord: "School", trackWord: "Stage",
   // who must sign a school off before it counts as published (docs/CURRICULUM_QA.md)
   expert: "a qualified Spanish teacher or university Spanish lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("spanish"), groups: QUALIFICATIONS.spanish, meta: REQS },
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#e8846f", spectrum: "linear-gradient(90deg, #e8846f, #22d3ee)" },
   notice: "<b>Study material, not a qualification or an exam board.</b> LanguageGradify teaches Spanish grammar, vocabulary, pronunciation and culture for study. The lessons were drafted with AI assistance and haven't yet been reviewed by a Spanish teacher or lecturer, so they may contain errors; check important points against your course materials, your exam board's specification and a reference grammar. It isn't an Instituto Cervantes (DELE), AQA, Edexcel or Eduqas product, doesn't award a CEFR level or any grade, and can't replace speaking practice with a teacher and with native speakers.",

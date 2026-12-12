@@ -1,0 +1,30 @@
+{
+ "id": "bio-rp10-method-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 10: choice chambers and mazes",
+ "title": "Using a choice chamber",
+ "caption": "AQA's example method. First a control: with nothing in the base, put 12 animals in through the central hole, wait four minutes and count how many are in each half; six in each half are expected if there is no effect. To test light, cover half the chamber with black paper. To test humidity, put damp paper in one half and silica gel in the other, checking the gradient with cobalt chloride paper. Each time, count the animals in each half after four minutes, and use a chi-squared test.",
+ "alt": "Four numbered panels, each a round chamber seen from above with grey woodlice: one with woodlice spread across both halves and the words nothing in the base; one with the right half shaded dark and the words half covered; one with blue dots on the left marked damp and grey dots on the right marked dry; one with most woodlice in the left half and the words count each half.",
+ "description": [
+  "Control: nothing in the base.",
+  "Light: cover half with black paper.",
+  "Humidity: damp paper and silica gel.",
+  "Add 12 animals; count each half after four minutes."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_rp10MethodAL",
+ "labels": [
+  "control",
+  "black paper",
+  "silica gel",
+  "four minutes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

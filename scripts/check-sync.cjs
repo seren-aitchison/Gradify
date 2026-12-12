@@ -138,7 +138,7 @@ const openDeeper = async (p) => { const s = p.locator("#co-deeper > summary"); i
   const A = await device(b, "device A"), pa = await A.ctx.newPage();
 
   // 1. a lesson's progress and answers reach the account
-  await pa.goto(`${BASE}/lawgradify/course/#/lesson/u01-01`); await pa.waitForTimeout(2500);
+  await pa.goto(`${BASE}/lawgradify/course/#/lesson/u01-01?notes`); await pa.waitForTimeout(2500);
   await answer(pa, false);
   await pa.locator(".co-complete").click();
   const synced = await until(() => db.course_progress.some((r) => r.state?.done?.["u01-01"]) && db.assessment_attempts.length >= 1);
@@ -146,7 +146,7 @@ const openDeeper = async (p) => { const s = p.locator("#co-deeper > summary"); i
   check("Nothing is left waiting on device A", (await local(pa)).outbox?.length === 0, `outbox ${JSON.stringify((await local(pa)).outbox)}`);
 
   // 2. closing the tab straight after finishing a lesson
-  await pa.goto(`${BASE}/lawgradify/course/#/lesson/u01-02`); await pa.waitForTimeout(2000);
+  await pa.goto(`${BASE}/lawgradify/course/#/lesson/u01-02?notes`); await pa.waitForTimeout(2000);
   await pa.locator(".co-complete").click(); await pa.waitForTimeout(150);
   await pa.close({ runBeforeUnload: true });
   check("A lesson finished just before the tab closes still reaches the account", await until(() => db.course_progress.some((r) => r.state?.done?.["u01-02"]), 4000));
@@ -159,7 +159,7 @@ const openDeeper = async (p) => { const s = p.locator("#co-deeper > summary"); i
   check("Device B sees device A's answers (for mastery, Revisit and plans)", (sb.attempts || []).length === db.assessment_attempts.length, `${(sb.attempts || []).length} of ${db.assessment_attempts.length}`);
 
   // 4. going offline mid-lesson, then reconnecting
-  await pb.goto(`${BASE}/lawgradify/course/#/lesson/u01-03`); await pb.waitForTimeout(2500);
+  await pb.goto(`${BASE}/lawgradify/course/#/lesson/u01-03?notes`); await pb.waitForTimeout(2500);
   fake.offline = true; await B.ctx.setOffline(true);
   const before = db.assessment_attempts.length;
   await answer(pb, true); await pb.waitForTimeout(800);
@@ -174,7 +174,7 @@ const openDeeper = async (p) => { const s = p.locator("#co-deeper > summary"); i
 
   // 5. the server rejecting uploads, then recovering on the next visit
   fake.failAttempts = 3;
-  await pb.goto(`${BASE}/lawgradify/course/#/lesson/u01-04`); await pb.waitForTimeout(2500);
+  await pb.goto(`${BASE}/lawgradify/course/#/lesson/u01-04?notes`); await pb.waitForTimeout(2500);
   const before2 = db.assessment_attempts.length;
   await answer(pb, true); await pb.waitForTimeout(1500);
   const rejected = ((await local(pb)).outbox || []).length;
@@ -186,7 +186,7 @@ const openDeeper = async (p) => { const s = p.locator("#co-deeper > summary"); i
 
   // 6. the AI tutor: expired session refreshed and retried; a sign-in that has ended; service failures
   const ask = async (q) => {
-    await pb.goto(`${BASE}/lawgradify/course/#/lesson/u01-01`); await pb.waitForTimeout(2500);
+    await pb.goto(`${BASE}/lawgradify/course/#/lesson/u01-01?notes`); await pb.waitForTimeout(2500);
     await openDeeper(pb); await pb.fill("#co-askq", q); await pb.click(".co-askform button");
     // wait for the reply itself rather than a fixed time: on a slow machine (CI) it can take more than a second or
     // two, and reading early sees "Thinking…"

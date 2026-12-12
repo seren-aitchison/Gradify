@@ -1,0 +1,37 @@
+{
+ "id": "bio-fractionation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Microscopes, magnification and cell fractionation",
+ "title": "Cell fractionation and ultracentrifugation",
+ "caption": "Tissue is homogenised in a cold, isotonic, buffered solution and filtered. Spun slowly, nuclei form a pellet; the supernatant is spun faster for mitochondria, then faster again for ribosomes.",
+ "alt": "A blender of pink homogenate with organelles, an arrow to a filter funnel, then a grey ultracentrifuge box holding three tubes: the first with a purple pellet of nuclei, the second an orange pellet of mitochondria, the third a dark pellet of ribosomes, with arrows showing the supernatant moved on each time.",
+ "description": [
+  "Homogenate.",
+  "Filter.",
+  "Ultracentrifuge.",
+  "Pellet.",
+  "Supernatant."
+ ],
+ "template": "fractionationAL",
+ "labels": [
+  "homogenate",
+  "filter",
+  "ultracentrifuge",
+  "pellet",
+  "supernatant"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "nucleiFirst",
+   "text": "nuclei sediment first"
+  },
+  {
+   "type": "fact",
+   "id": "ribosomesLast",
+   "text": "ribosomes sediment last"
+  }
+ ]
+}

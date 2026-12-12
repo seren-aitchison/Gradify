@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-chromosome-pair",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Chromosomes",
+ "title": "A pair of chromosomes",
+ "caption": "Chromosomes in body cells come in pairs. One of each pair comes from the mother and one from the father, and the same genes sit at the same places on both.",
+ "alt": "Two chromosomes side by side, one pink, from the mother, and one blue, from the father, each pinched at the middle. Three orange bands, genes, sit at the same heights on both, joined by dashed lines.",
+ "description": [
+  "One chromosome from the mother.",
+  "One from the father.",
+  "The same genes at the same places on both."
+ ],
+ "template": "chromosomePair",
+ "labels": [
+  "chromosome from the mother",
+  "chromosome from the father",
+  "gene"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "onePerParent",
+   "text": "one chromosome of the pair comes from each parent"
+  },
+  {
+   "type": "fact",
+   "id": "sameGenePlaces",
+   "text": "the genes sit at matching places"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-cell-cycle",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Mitosis and the cell cycle",
+ "title": "The cell cycle",
+ "caption": "Stage 1: the cell grows, makes more ribosomes and mitochondria, and copies each chromosome. Stage 2, mitosis: one set of chromosomes is pulled to each end of the cell and the nucleus divides. Stage 3: the cytoplasm and cell membrane divide, making two identical cells.",
+ "alt": "A dashed ring with arrows going clockwise and three drawings on it. Top: a large cell with copied, X-shaped chromosomes and extra mitochondria. Lower right: an oval cell with chromosomes at each end. Lower left: two small cells, each with the same chromosomes.",
+ "description": [
+  "Stage 1: growth and DNA replication.",
+  "Stage 2: mitosis.",
+  "Stage 3: the cytoplasm and membrane divide."
+ ],
+ "template": "cellCycle",
+ "labels": [
+  "growth and DNA replication",
+  "mitosis",
+  "cytoplasm and membrane divide"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeStages",
+   "text": "three stages, with mitosis second"
+  }
+ ]
+}

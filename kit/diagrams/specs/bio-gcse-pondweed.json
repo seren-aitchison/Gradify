@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-pondweed",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The rate of photosynthesis",
+ "title": "Measuring the rate of photosynthesis with pondweed",
+ "caption": "Pondweed in a tube of water gives off bubbles of oxygen as it photosynthesises. A lamp is placed at a measured distance on a metre ruler; counting the bubbles each minute at different distances shows how light intensity affects the rate. A beaker of water around the tube absorbs heat from the lamp, so the temperature stays the same.",
+ "alt": "A lamp on the left shining to the right. On the right, a boiling tube of water with a sprig of pondweed inside stands in a beaker of water, and small bubbles rise from the cut stem. A metre ruler runs along the bottom from the lamp to the tube, with a double-headed arrow marking the distance.",
+ "description": [
+  "The lamp is the light source.",
+  "The ruler measures its distance from the pondweed.",
+  "The beaker of water keeps the temperature steady.",
+  "Count the oxygen bubbles each minute."
+ ],
+ "template": "pondweed",
+ "labels": [
+  "lamp",
+  "metre ruler",
+  "pondweed",
+  "oxygen bubbles",
+  "beaker of water"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rulerSpans",
+   "text": "the ruler measures the distance from lamp to pondweed"
+  }
+ ]
+}

@@ -2,17 +2,21 @@
 // (kit/course/course.js), the same engine and lesson renderer that runs every Gradify course. Created by
 // scripts/new-course.mjs from the PsychGradify pattern (content standard 2).
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "EcoGradify", slug: "ecology", name: "Ecology and Environmental Science", app: "../app.html", page: "/ecogradify/course/", unitWord: "School", trackWord: "Stage",
   // who must sign a school off before it counts as published (docs/CURRICULUM_QA.md)
   expert: "a university ecology lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("ecology"), groups: QUALIFICATIONS.ecology, meta: REQS },
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#6aa84f", spectrum: "linear-gradient(90deg, #6aa84f, #22d3ee)" },
   notice: "<b>Study material, not a qualification or professional advice.</b> EcoGradify teaches ecology and environmental science. The lessons were drafted with AI assistance and haven't yet been reviewed by subject experts, so they may contain errors; check important points against your course materials, your exam board's specification and official sources such as the IPCC, JNCC and DEFRA. Figures for populations, emissions and policy change over time: each is given with its year. Nothing here is an ecological survey, an environmental impact assessment or legal advice on planning or wildlife law; for real sites, protected species or development, consult a qualified ecologist (for example a CIEEM member) and the relevant statutory body (Natural England, NatureScot, Natural Resources Wales or DAERA). In the field, follow your organiser's risk assessment and the Countryside Code.",

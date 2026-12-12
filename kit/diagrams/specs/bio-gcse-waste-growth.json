@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-waste-growth",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biodiversity and pollution",
+ "title": "More people, more waste",
+ "caption": "World population rose from about 2.5 billion in 1950 to about 8 billion in 2023; more people using more resources produce more waste.",
+ "alt": "A line graph of world population in billions rising from 1950 to 2023, with small people along it; beside it, a row of bin bags growing larger.",
+ "description": [
+  "Human population.",
+  "Waste."
+ ],
+ "template": "wasteGrowth",
+ "labels": [
+  "human population",
+  "waste"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rising",
+   "text": "population rises"
+  }
+ ]
+}

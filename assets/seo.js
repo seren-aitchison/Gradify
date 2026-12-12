@@ -26,8 +26,88 @@ export const act = (event) => counts().then((m) => m?.track(event, "Gradify", { 
 counts().then((m) => m?.trackView("Gradify"));
 // start fetching the drag-up sheet now, in parallel with the tool's own code, so it's ready the moment the tool is
 if (document.querySelector("[data-sheet]")) import("/assets/sheet.js").catch(() => {});
+if (document.querySelector("[data-handoff]")) import("/assets/handoff-drop.js").catch(() => {});
+if (document.querySelector("[data-ref]")) import("/assets/reference.js").catch(() => {});
+if (document.querySelector("[data-primary]")) import("/assets/primary.js").catch(() => {});
+// ---------- revision-note lessons (/lessons/…): less open at once ----------
+// The page is written in full (search engines and no-script readers get everything); here the goals, the "Questions
+// this page answers" flashcards, the summary and key terms, and the sources fold into grouped accordions, styled in
+// assets/seo.css ("Lessons, Apple-style"). A link to a question (#q-…) opens it.
+function foldLessonPage(page) {
+  const fold = (title, sub, nodes, { open = false, id = "" } = {}) => {
+    const d = document.createElement("details"); d.className = "lp-fold"; d.open = open; if (id) d.id = id;
+    d.innerHTML = `<summary><span class="lp-ft"><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span><i class="lp-chev" aria-hidden="true"></i></summary><div class="lp-fb"></div>`;
+    d.querySelector(".lp-fb").append(...nodes); return d;
+  };
+  const group = (cls = "") => { const g = document.createElement("div"); g.className = `lp-folds ${cls}`.trim(); return g; };
+  const n = (k, w) => `${k} ${w}${k === 1 ? "" : "s"}`;
+  // the header: kicker, title, answer and the course button on one dark tile
+  const h1 = page.querySelector(":scope > h1");
+  if (h1) {
+    const hero = document.createElement("header"); hero.className = "lp-hero";
+    const parts = [page.querySelector(":scope > .lesson-kicker"), h1, page.querySelector(":scope > .answer"), page.querySelector(":scope > p:has(> .btn)")].filter(Boolean);
+    parts[0].before(hero); hero.append(...parts);
+  }
+  // the goals (open) and what to know first (folded)
+  const top = page.querySelector(":scope > .co-frame:not(.co-end):not(.co-refs)");
+  if (top) {
+    const g = group("lp-goals");
+    [...top.querySelectorAll(":scope > section")].forEach((s, i) => {
+      const h = s.querySelector("h2, h3"), t = h?.textContent.trim() || "Before you start", li = s.querySelectorAll("li").length; h?.remove();
+      g.append(fold(t, i ? `${n(li, "thing")} to know first` : n(li, "goal"), [...s.childNodes], { open: i === 0 }));
+    });
+    top.replaceWith(g);
+  }
+  // questions this page answers: each one a row you open to check yourself (and, as pairs, the flashcards file)
+  const qa = page.querySelector(".lesson-qa");
+  const cards = qa ? [...qa.querySelectorAll(":scope > h3")].map((h) => { let a = ""; for (let x = h.nextElementSibling; x && x.tagName !== "H3"; x = x.nextElementSibling) a += ` ${x.textContent}`; return [h.textContent, a]; }) : [];
+  if (qa) {
+    const hs = [...qa.querySelectorAll(":scope > h3")];
+    if (hs.length) {
+      const g = group();
+      hs.forEach((h) => {
+        const body = []; for (let x = h.nextElementSibling; x && x.tagName !== "H3"; x = x.nextElementSibling) body.push(x);
+        const d = fold(h.textContent.trim(), "", body, { id: h.id }); h.remove(); g.append(d);
+      });
+      qa.append(g);
+    }
+  }
+  // the summary, key terms and sources, folded together near the end
+  const end = page.querySelector(":scope > .co-end"), refs = page.querySelector(":scope > .co-refs");
+  if (end || refs) {
+    const g = group(); (end || refs).before(g);
+    if (end) { const names = [...end.querySelectorAll(":scope > section > h2")].map((h) => h.textContent.trim()); g.append(fold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "The lesson in a few lines", [end])); }
+    if (refs) g.append(fold("Sources and further reading", "", [refs]));
+  }
+  // the notes as varied, figure-led sections (kit/course/layout.js), loaded when needed
+  const notes = page.querySelector(".lesson-notes");
+  if (notes) import("/kit/course/layout.js").then((m) => {
+    m.layoutLesson([...notes.querySelectorAll(":scope > section")]);
+    // files: the notes, the flashcards and the diagrams to keep, after the summary and sources
+    const at = page.querySelector(".lp-folds:not(.lp-goals):not(.lesson-qa .lp-folds)") || notes;
+    const f = m.filesPanel({ title: page.querySelector("h1")?.textContent, notes, cards, figures: m.figuresOf(notes) });
+    f.classList.add("lp-files"); at.after(f);
+  }).catch(() => {});
+  const openHash = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return; for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true; el.scrollIntoView(); };
+  openHash(); addEventListener("hashchange", openHash);
+}
+{ const page = document.querySelector("article.lesson-page"); if (page) foldLessonPage(page); }
 import("/kit/core/vitals.js").then((m) => m.watchVitals("Gradify")).catch(() => {});
 import("/kit/core/attribution.js").then((m) => m.captureFirstTouch()).catch(() => {});
+
+// ---------- revision topic hubs (/revision/<topic>/, scripts/seo/clusters.mjs): what visitors do there, by topic ----------
+// Google Analytics, with consent (kit/core/consent.js). Sign-ups, checkouts and payments are tied back to the hub a
+// learner first landed on through the account's first-touch record (kit/core/attribution.js; docs/ANALYTICS.md).
+if (pageType === "revision") {
+  const topic = location.pathname.split("/")[2] || "index", ev = (name, p = {}) => globalThis.gradifyConsent?.event(name, { topic, ...p });
+  const KIND = { "cluster-lesson": "revision_lesson_click", "cluster-tool": "revision_tool_click", "cluster-cards": "revision_flashcards_start", "cluster-plan": "revision_plan_start" };
+  ev("revision_hub_view");
+  document.addEventListener("click", (e) => { const a = e.target.closest?.("a[data-cta]"); if (a && KIND[a.dataset.cta]) ev(KIND[a.dataset.cta]); });
+  document.addEventListener("toggle", (e) => {
+    if (!e.target.matches?.("ol.cluster-qs details") || !e.target.open) return;
+    ev("revision_question_reveal", { question: [...document.querySelectorAll("ol.cluster-qs details")].indexOf(e.target) + 1 });
+  }, true);
+}
 
 // ---------- copy ----------
 export async function copy(text, msgEl, done = "Copied.") {
@@ -75,6 +155,20 @@ for (const f of $$("[data-optin]")) f.addEventListener("submit", async (e) => {
     const { joinWaitlist } = await import("/kit/data/waitlist.js");
     await joinWaitlist(email, "Study tips");
     msg.innerHTML = 'You\'re on the list. Your plan is ready now: <a href="/templates/7-day-exam-plan/">open the 7-day exam plan</a>.';
+    f.querySelector("button").disabled = true;
+  } catch (err) { msg.textContent = err?.invalid ? err.message : "That didn't send. Try again in a moment."; }
+});
+
+// ---------- the Verified waitlist (getgradify.com/verified/): one list per subject and role ----------
+for (const f of $$("[data-verified-join]")) f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const msg = f.querySelector(".optin-msg"), email = f.querySelector("input[type=email]").value, subject = f.querySelector("[name=subject]").value, role = f.querySelector("[name=role]").value;
+  if (!subject) { msg.textContent = "Choose a subject first."; return; }
+  msg.textContent = "Sending…";
+  try {
+    const { joinWaitlist } = await import("/kit/data/waitlist.js");
+    await joinWaitlist(email, `Verified: ${subject} (${role === "teacher" ? "teacher" : role === "reviewer" ? "reviewer" : "student"})`);
+    msg.textContent = role === "reviewer" ? `Thank you. We'll email you about reviewing ${subject}.` : `You're on the list. We'll email you once, when ${subject} is Verified.`;
     f.querySelector("button").disabled = true;
   } catch (err) { msg.textContent = err?.invalid ? err.message : "That didn't send. Try again in a moment."; }
 });
@@ -150,7 +244,7 @@ async function mountTools() {
       if (x === "copy") { act("share"); copy(`${title()}\n${(root.dataset.summary || root.querySelector(".result")?.innerText || "").trim()}\n\nOpen it: ${link()}`, msg, "Summary copied. Paste it into your notes or group chat."); }
       if (x === "link") { act("share"); copy(link(), msg, "Link copied: it opens this tool with your numbers filled in."); }
       if (x === "print") { act("print"); print(); }
-      if (x === "embed") { code.hidden = false; code.value = `<iframe src="${link("&embed=1")}" title="${esc(title())}" width="100%" height="560" style="border:0;border-radius:14px;max-width:720px" loading="lazy"></iframe>\n<p style="font:12px sans-serif">${esc(title())} by <a href="${location.origin}${location.pathname}">Gradify</a></p>`; code.select(); copy(code.value, msg, "Embed code copied: paste it into your site, blog or Notion (/embed)."); }
+      if (x === "embed") { code.hidden = false; code.value = `<iframe src="${link("&embed=1")}" title="${esc(title())}" width="100%" height="560" style="border:0;border-radius:12px;max-width:720px" loading="lazy"></iframe>\n<p style="font:12px sans-serif">${esc(title())} by <a href="${location.origin}${location.pathname}">Gradify</a></p>`; code.select(); copy(code.value, msg, "Embed code copied: paste it into your site, blog or Notion (/embed)."); }
     });
     let used = false;
     root.addEventListener("input", () => { if (!used) { used = true; act("tool_use"); studied(); } });
@@ -179,3 +273,6 @@ import("/gradify.config.js").then(async ({ CLARITY_ID }) => {
   window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
   const s = document.createElement("script"); s.async = true; s.src = `https://www.clarity.ms/tag/${encodeURIComponent(CLARITY_ID)}`; document.head.append(s);
 }).catch(() => {});
+
+// "What are you studying?" on the Subjects and Exam boards pages (kit/ui/study-picker.js)
+{ const el = document.querySelector("[data-study-picker]"); if (el) import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(el)).catch(() => {}); }

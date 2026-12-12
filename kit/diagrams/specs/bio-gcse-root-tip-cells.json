@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-root-tip-cells",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Mitosis and the cell cycle",
+ "title": "Counting dividing cells in a root tip",
+ "caption": "In this view of a root tip, 5 of the 40 cells show chromosomes being pulled apart: they are in mitosis. If the whole cycle takes 16 hours, mitosis takes 5 ÷ 40 × 16 = 2 hours.",
+ "alt": "A grid of 40 cells, 8 across and 5 down. Most show a round nucleus; five instead show dark threads of chromosomes. Below: 5 of 40 cells in mitosis; 5 ÷ 40 × 16 h = 2 h.",
+ "description": [
+  "Count the cells in mitosis: 5.",
+  "Count all the cells: 40.",
+  "Time in mitosis = 5 ÷ 40 × 16 hours = 2 hours."
+ ],
+ "template": "rootTipCells",
+ "labels": [
+  "cell in mitosis",
+  "cell not dividing"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "stageTime",
+   "text": "5 ÷ 40 × 16 h = 2 h"
+  }
+ ]
+}

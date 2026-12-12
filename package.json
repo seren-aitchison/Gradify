@@ -38,7 +38,8 @@
     "og": "node scripts/og/build-og.mjs",
     "screens": "node scripts/og/screenshots.mjs",
     "growth:pilot": "node scripts/growth/pilot-audit.mjs",
-    "gradify": "node scripts/gradify.mjs"
+    "gradify": "node scripts/gradify.mjs",
+    "diagrams:lessons": "node scripts/diagrams/lesson-index.mjs"
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "0.133.0",

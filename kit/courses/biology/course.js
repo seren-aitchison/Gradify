@@ -6,6 +6,7 @@ import { QA } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
 import { EVIDENCE, EXPLORATION } from "./evidence.js";
 import { CONCEPTS } from "./concepts.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";   // qualification tracks (docs/architecture/QUALIFICATION-TRACKS.md)
 import { defineCourse } from "../../subjects/define.js";
 import science, { scienceExams } from "../../subjects/science.js";
 // the science adapter (kit/subjects/science.js) gives the site, unit and stage words, the Lab label and note, and
@@ -20,6 +21,8 @@ export default defineCourse(science, {
   // the subject's colours for the course chrome (Physics keeps the original spectrum)
   theme: { accent: "#10b981", spectrum: "linear-gradient(90deg, #84cc16, #22c55e 30%, #10b981 55%, #14d4c4 80%, #06b6d4)" },
   // interactives (kit/labs/biology/): listed in the Lab tab and embedded in lessons with IX: lines
+  // what a student studying for an exam follows: qualification → board → the specification's topics → lessons
+  qualifications: { tracks: tracksFor("biology"), groups: QUALIFICATIONS.biology, meta: PUBLISHED.lessons || {} },
   interactives: INTERACTIVES, evidence: EVIDENCE, exploration: EXPLORATION,   // evidence: each challenge → its lesson (mastery)
   // what each module builds on (kit/learning/concepts.js): "Builds on" in every lesson, and weak foundations flagged
   concepts: CONCEPTS,

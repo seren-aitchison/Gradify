@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "LanguageGradify", slug: "japanese", name: "Japanese", app: "../app.html", page: "/languagegradify/japanese/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a qualified Japanese teacher or university Japanese lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#e05a6a", spectrum: "linear-gradient(90deg, #e05a6a, #22d3ee)" },
   notice: "<b>Study material, not a qualification or an exam board.</b> LanguageGradify teaches Japanese writing, grammar, vocabulary, pronunciation and culture for study. The lessons were drafted with AI assistance and haven't yet been reviewed by a Japanese teacher or lecturer, so they may contain errors; check important points against your course materials, your exam board's specification and a reference grammar. It isn't a Japan Foundation, JEES (JLPT) or Pearson Edexcel product, doesn't award a JLPT level, a CEFR level or any grade, and can't replace speaking practice with a teacher and with native speakers.",

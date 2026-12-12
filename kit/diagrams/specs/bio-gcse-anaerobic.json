@@ -1,0 +1,41 @@
+{
+ "id": "bio-gcse-anaerobic",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Aerobic and anaerobic respiration",
+ "title": "Anaerobic respiration in muscle and in yeast",
+ "caption": "In muscle cells, anaerobic respiration turns glucose into lactic acid, which builds up in the cells. In yeast and plant cells it turns glucose into ethanol and carbon dioxide: fermentation, which makes bread rise and makes the alcohol in drinks.",
+ "alt": "Two panels. Left: three long striped muscle cells speckled with purple dots of lactic acid, headed glucose to lactic acid. Right: a conical flask of yellow liquid, with yeast cells at the bottom and bubbles of carbon dioxide rising, headed glucose to ethanol plus carbon dioxide.",
+ "description": [
+  "Muscle: glucose → lactic acid.",
+  "Yeast and plants: glucose → ethanol + carbon dioxide (fermentation)."
+ ],
+ "template": "anaerobicTwo",
+ "labels": [
+  "muscle cells",
+  "lactic acid",
+  "yeast cells",
+  "ethanol",
+  "carbon dioxide"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "muscleOneProduct",
+   "text": "muscle makes one product, lactic acid"
+  },
+  {
+   "type": "fact",
+   "id": "yeastTwoProducts",
+   "text": "yeast makes ethanol and carbon dioxide"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Glycolysis and anaerobic respiration"
+  }
+ ]
+}

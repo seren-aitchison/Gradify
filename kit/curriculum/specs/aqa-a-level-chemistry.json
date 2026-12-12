@@ -1,0 +1,6441 @@
+{
+ "spec": "aqa-a-level-chemistry",
+ "title": "AQA A level Chemistry",
+ "code": "7405",
+ "version": "1.1",
+ "versionDate": "2015-12-01",
+ "published": "2015-12-01",
+ "applies": {
+  "from": "2015",
+  "to": null
+ },
+ "source": "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF",
+ "sha1": "9bc48d822ce0f2a5b8a6ce62de590a4c06281535",
+ "checkedOn": "2026-12-07",
+ "pages": 96,
+ "extractedBy": "scripts/curriculum/aqa.mjs from the PDF's layout (pdftotext -bbox-layout)",
+ "licence": "Statement text is the awarding body's copyright and is not in this repository: rebuild it with `engine.mjs fetch` and `import`. Sections carry the document's own headings; refs ending in a letter are Gradify's subdivision of a numbered section.",
+ "counts": {
+  "statements": 370,
+  "content": 289,
+  "skill": 81,
+  "higherTier": 0,
+  "biologyOnly": 0,
+  "sections": 121
+ },
+ "sections": [
+  {
+   "ref": "3.1",
+   "title": "Physical chemistry (page 13)",
+   "page": 8
+  },
+  {
+   "ref": "3.2",
+   "title": "Inorganic chemistry (page 38)",
+   "page": 8
+  },
+  {
+   "ref": "3.3",
+   "title": "Organic chemistry (page 48)",
+   "page": 8
+  },
+  {
+   "ref": "3.1",
+   "title": "Physical chemistry",
+   "page": 13
+  },
+  {
+   "ref": "3.1.1",
+   "title": "Atomic structure",
+   "page": 13
+  },
+  {
+   "ref": "3.1.1.1",
+   "title": "Fundamental particles",
+   "page": 13
+  },
+  {
+   "ref": "3.1.1.2",
+   "title": "Mass number and isotopes",
+   "page": 14
+  },
+  {
+   "ref": "3.1.1.3",
+   "title": "Electron configuration",
+   "page": 14
+  },
+  {
+   "ref": "3.1.2",
+   "title": "Amount of substance",
+   "page": 15
+  },
+  {
+   "ref": "3.1.2.1",
+   "title": "Relative atomic mass and relative molecular mass",
+   "page": 15
+  },
+  {
+   "ref": "3.1.2.2",
+   "title": "The mole and the Avogadro constant",
+   "page": 15
+  },
+  {
+   "ref": "3.1.2.3",
+   "title": "The ideal gas equation",
+   "page": 16
+  },
+  {
+   "ref": "3.1.2.4",
+   "title": "Empirical and molecular formula",
+   "page": 16
+  },
+  {
+   "ref": "3.1.2.5",
+   "title": "Balanced equations and associated calculations",
+   "page": 17
+  },
+  {
+   "ref": "3.1.3",
+   "title": "Bonding",
+   "page": 18
+  },
+  {
+   "ref": "3.1.3.1",
+   "title": "Ionic bonding",
+   "page": 18
+  },
+  {
+   "ref": "3.1.3.2",
+   "title": "Nature of covalent and dative covalent bonds",
+   "page": 18
+  },
+  {
+   "ref": "3.1.3.3",
+   "title": "Metallic bonding",
+   "page": 19
+  },
+  {
+   "ref": "3.1.3.4",
+   "title": "Bonding and physical properties",
+   "page": 19
+  },
+  {
+   "ref": "3.1.3.5",
+   "title": "Shapes of simple molecules and ions",
+   "page": 20
+  },
+  {
+   "ref": "3.1.3.6",
+   "title": "Bond polarity",
+   "page": 20
+  },
+  {
+   "ref": "3.1.3.7",
+   "title": "Forces between molecules",
+   "page": 21
+  },
+  {
+   "ref": "3.1.4",
+   "title": "Energetics",
+   "page": 21
+  },
+  {
+   "ref": "3.1.4.1",
+   "title": "Enthalpy change",
+   "page": 21
+  },
+  {
+   "ref": "3.1.4.2",
+   "title": "Calorimetry",
+   "page": 22
+  },
+  {
+   "ref": "3.1.4.3",
+   "title": "Applications of Hess’s law",
+   "page": 23
+  },
+  {
+   "ref": "3.1.4.4",
+   "title": "Bond enthalpies",
+   "page": 23
+  },
+  {
+   "ref": "3.1.5",
+   "title": "Kinetics",
+   "page": 23
+  },
+  {
+   "ref": "3.1.5.1",
+   "title": "Collision theory",
+   "page": 24
+  },
+  {
+   "ref": "3.1.5.2",
+   "title": "Maxwell–Boltzmann distribution",
+   "page": 24
+  },
+  {
+   "ref": "3.1.5.3",
+   "title": "Effect of temperature on reaction rate",
+   "page": 24
+  },
+  {
+   "ref": "3.1.5.4",
+   "title": "Effect of concentration and pressure",
+   "page": 25
+  },
+  {
+   "ref": "3.1.5.5",
+   "title": "Catalysts",
+   "page": 25
+  },
+  {
+   "ref": "3.1.6",
+   "title": "Chemical equilibria, Le Chatelier’s principle and K c",
+   "page": 25
+  },
+  {
+   "ref": "3.1.6.1",
+   "title": "Chemical equilibria and Le Chatelier's principle",
+   "page": 26
+  },
+  {
+   "ref": "3.1.6.2",
+   "title": "Equilibrium constant K c for homogeneous systems",
+   "page": 27
+  },
+  {
+   "ref": "3.1.7",
+   "title": "Oxidation, reduction and redox equations",
+   "page": 27
+  },
+  {
+   "ref": "3.1.8",
+   "title": "Thermodynamics",
+   "page": 28,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.8.1",
+   "title": "Born–Haber cycles",
+   "page": 29,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.8.2",
+   "title": "Gibbs free-energy change, ∆G, and entropy change, ∆S",
+   "page": 30,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.9",
+   "title": "Rate equations",
+   "page": 30,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.9.1",
+   "title": "Rate equations",
+   "page": 31,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.9.2",
+   "title": "Determination of rate equation",
+   "page": 32,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.10",
+   "title": "Equilibrium constant K p for homogeneous systems (A-level only)",
+   "page": 32
+  },
+  {
+   "ref": "3.1.11",
+   "title": "Electrode potentials and electrochemical cells",
+   "page": 33,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.11.1",
+   "title": "Electrode potentials and cells",
+   "page": 34,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.11.2",
+   "title": "Commercial applications of electrochemical cells",
+   "page": 35,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.12",
+   "title": "Acids and bases",
+   "page": 35,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.12.1",
+   "title": "Brønsted–Lowry acid–base equilibria in aqueous solution",
+   "page": 35,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.12.2",
+   "title": "Definition and determination of pH",
+   "page": 36,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.12.3",
+   "title": "The ionic product of water, K w",
+   "page": 36,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.12.4",
+   "title": "Weak acids and bases K a for weak acids",
+   "page": 37,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.12.5",
+   "title": "pH curves, titrations and indicators",
+   "page": 37,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.1.12.6",
+   "title": "Buffer action",
+   "page": 38,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2",
+   "title": "Inorganic chemistry",
+   "page": 38
+  },
+  {
+   "ref": "3.2.1",
+   "title": "Periodicity",
+   "page": 38
+  },
+  {
+   "ref": "3.2.1.1",
+   "title": "Classification",
+   "page": 38
+  },
+  {
+   "ref": "3.2.1.2",
+   "title": "Physical properties of Period 3 elements",
+   "page": 39
+  },
+  {
+   "ref": "3.2.2",
+   "title": "Group 2, the alkaline earth metals",
+   "page": 39
+  },
+  {
+   "ref": "3.2.3",
+   "title": "Group 7(17), the halogens",
+   "page": 40
+  },
+  {
+   "ref": "3.2.3.1",
+   "title": "Trends in properties",
+   "page": 41
+  },
+  {
+   "ref": "3.2.3.2",
+   "title": "Uses of chlorine and chlorate(I)",
+   "page": 41
+  },
+  {
+   "ref": "3.2.4",
+   "title": "Properties of Period 3 elements and their oxides",
+   "page": 42,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.5",
+   "title": "Transition metals",
+   "page": 42,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.5.1",
+   "title": "General properties of transition metals",
+   "page": 43,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.5.2",
+   "title": "Substitution reactions",
+   "page": 44,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.5.3",
+   "title": "Shapes of complex ions",
+   "page": 45,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.5.4",
+   "title": "Formation of coloured ions",
+   "page": 45,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.5.5",
+   "title": "Variable oxidation states",
+   "page": 46,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.5.6",
+   "title": "Catalysts",
+   "page": 47,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.2.6",
+   "title": "Reactions of ions in aqueous solution",
+   "page": 47,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3",
+   "title": "Organic chemistry",
+   "page": 48
+  },
+  {
+   "ref": "3.3.1",
+   "title": "Introduction to organic chemistry",
+   "page": 48
+  },
+  {
+   "ref": "3.3.1.1",
+   "title": "Nomenclature",
+   "page": 49
+  },
+  {
+   "ref": "3.3.1.2",
+   "title": "Reaction mechanisms",
+   "page": 50
+  },
+  {
+   "ref": "3.3.1.3",
+   "title": "Isomerism",
+   "page": 50
+  },
+  {
+   "ref": "3.3.2",
+   "title": "Alkanes",
+   "page": 51
+  },
+  {
+   "ref": "3.3.2.1",
+   "title": "Fractional distillation of crude oil",
+   "page": 51
+  },
+  {
+   "ref": "3.3.2.2",
+   "title": "Modification of alkanes by cracking",
+   "page": 51
+  },
+  {
+   "ref": "3.3.2.3",
+   "title": "Combustion of alkanes",
+   "page": 52
+  },
+  {
+   "ref": "3.3.2.4",
+   "title": "Chlorination of alkanes",
+   "page": 52
+  },
+  {
+   "ref": "3.3.3",
+   "title": "Halogenoalkanes",
+   "page": 52
+  },
+  {
+   "ref": "3.3.3.1",
+   "title": "Nucleophilic substitution",
+   "page": 53
+  },
+  {
+   "ref": "3.3.3.2",
+   "title": "Elimination",
+   "page": 53
+  },
+  {
+   "ref": "3.3.3.3",
+   "title": "Ozone depletion",
+   "page": 54
+  },
+  {
+   "ref": "3.3.4",
+   "title": "Alkenes",
+   "page": 54
+  },
+  {
+   "ref": "3.3.4.1",
+   "title": "Structure, bonding and reactivity",
+   "page": 54
+  },
+  {
+   "ref": "3.3.4.2",
+   "title": "Addition reactions of alkenes",
+   "page": 55
+  },
+  {
+   "ref": "3.3.4.3",
+   "title": "Addition polymers",
+   "page": 55
+  },
+  {
+   "ref": "3.3.5",
+   "title": "Alcohols",
+   "page": 56
+  },
+  {
+   "ref": "3.3.5.1",
+   "title": "Alcohol production",
+   "page": 56
+  },
+  {
+   "ref": "3.3.5.2",
+   "title": "Oxidation of alcohols",
+   "page": 57
+  },
+  {
+   "ref": "3.3.5.3",
+   "title": "Elimination",
+   "page": 57
+  },
+  {
+   "ref": "3.3.6",
+   "title": "Organic analysis",
+   "page": 57
+  },
+  {
+   "ref": "3.3.6.1",
+   "title": "Identification of functional groups by test-tube reactions",
+   "page": 58
+  },
+  {
+   "ref": "3.3.6.2",
+   "title": "Mass spectrometry",
+   "page": 58
+  },
+  {
+   "ref": "3.3.6.3",
+   "title": "Infrared spectroscopy",
+   "page": 58
+  },
+  {
+   "ref": "3.3.7",
+   "title": "Optical isomerism",
+   "page": 59,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.8",
+   "title": "Aldehydes and ketones",
+   "page": 59,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.9",
+   "title": "Carboxylic acids and derivatives",
+   "page": 60,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.9.1",
+   "title": "Carboxylic acids and esters",
+   "page": 61,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.9.2",
+   "title": "Acylation",
+   "page": 62,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.10",
+   "title": "Aromatic chemistry",
+   "page": 62,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.10.1",
+   "title": "Bonding",
+   "page": 62,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.10.2",
+   "title": "Electrophilic substitution",
+   "page": 63,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.11",
+   "title": "Amines",
+   "page": 63,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.11.1",
+   "title": "Preparation",
+   "page": 63,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.11.2",
+   "title": "Base properties",
+   "page": 63,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.11.3",
+   "title": "Nucleophilic properties",
+   "page": 64,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.12",
+   "title": "Polymers",
+   "page": 64,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.12.1",
+   "title": "Condensation polymers",
+   "page": 65,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.12.2",
+   "title": "Biodegradability and disposal of polymers",
+   "page": 65,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.13",
+   "title": "Amino acids, proteins and DNA",
+   "page": 65,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.13.1",
+   "title": "Amino acids",
+   "page": 66,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.13.2",
+   "title": "Proteins",
+   "page": 66,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.13.3",
+   "title": "Enzymes",
+   "page": 67,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.13.4",
+   "title": "DNA",
+   "page": 67,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.13.5",
+   "title": "Action of anticancer drugs",
+   "page": 68,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.14",
+   "title": "Organic synthesis",
+   "page": 68,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.15",
+   "title": "Nuclear magnetic resonance spectroscopy",
+   "page": 68,
+   "aLevelOnly": true
+  },
+  {
+   "ref": "3.3.16",
+   "title": "Chromatography",
+   "page": 69,
+   "aLevelOnly": true
+  }
+ ],
+ "statements": [
+  {
+   "ref": "3.1.a",
+   "section": "3.1",
+   "kind": "content",
+   "page": 8,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "29c9ccaedcce9712"
+  },
+  {
+   "ref": "3.2.a",
+   "section": "3.2",
+   "kind": "content",
+   "page": 8,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "294fb7e9dfae2069"
+  },
+  {
+   "ref": "3.3.a",
+   "section": "3.3",
+   "kind": "content",
+   "page": 8,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9fe4163be6ebdf55"
+  },
+  {
+   "ref": "3.3.b",
+   "section": "3.3",
+   "kind": "content",
+   "page": 9,
+   "skills": [],
+   "topic": [
+    "3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6bc554eee0bb8692"
+  },
+  {
+   "ref": "3.1.1.1.a",
+   "section": "3.1.1.1",
+   "kind": "content",
+   "page": 13,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b633d30cf3d67894"
+  },
+  {
+   "ref": "3.1.1.1.b",
+   "section": "3.1.1.1",
+   "kind": "content",
+   "page": 13,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "68312a0da76d4b02"
+  },
+  {
+   "ref": "3.1.1.1.c",
+   "section": "3.1.1.1",
+   "kind": "content",
+   "page": 13,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "879c95836861c9bd"
+  },
+  {
+   "ref": "3.1.1.2.a",
+   "section": "3.1.1.2",
+   "kind": "content",
+   "page": 14,
+   "skills": [
+    "MS 1.1"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9d6a96ec8465e1f8"
+  },
+  {
+   "ref": "3.1.1.2.b",
+   "section": "3.1.1.2",
+   "kind": "skill",
+   "page": 14,
+   "skills": [
+    "MS 1.2"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "da0bb6379e53ab54"
+  },
+  {
+   "ref": "3.1.1.2.c",
+   "section": "3.1.1.2",
+   "kind": "content",
+   "page": 14,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "83c07740e41f588b"
+  },
+  {
+   "ref": "3.1.1.2.d",
+   "section": "3.1.1.2",
+   "kind": "content",
+   "page": 14,
+   "skills": [
+    "MS 3.1"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9b53d0751ad69303"
+  },
+  {
+   "ref": "3.1.1.2.e",
+   "section": "3.1.1.2",
+   "kind": "content",
+   "page": 14,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9dcc904976517bfe"
+  },
+  {
+   "ref": "3.1.1.2.f",
+   "section": "3.1.1.2",
+   "kind": "content",
+   "page": 14,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "412f7aebd9df6218"
+  },
+  {
+   "ref": "3.1.1.2.g",
+   "section": "3.1.1.2",
+   "kind": "skill",
+   "page": 14,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "96f90b8e45cafb21"
+  },
+  {
+   "ref": "3.1.1.3.a",
+   "section": "3.1.1.3",
+   "kind": "content",
+   "page": 14,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0341cb323da9d443"
+  },
+  {
+   "ref": "3.1.1.3.b",
+   "section": "3.1.1.3",
+   "kind": "content",
+   "page": 14,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7b86344315ba2efa"
+  },
+  {
+   "ref": "3.1.1.3.c",
+   "section": "3.1.1.3",
+   "kind": "skill",
+   "page": 14,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.1",
+    "3.1.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "70cf78e80c70b3d1"
+  },
+  {
+   "ref": "3.1.2.1.a",
+   "section": "3.1.2.1",
+   "kind": "content",
+   "page": 15,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a96346745a151bad"
+  },
+  {
+   "ref": "3.1.2.1.b",
+   "section": "3.1.2.1",
+   "kind": "content",
+   "page": 15,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7bacb9d733208251"
+  },
+  {
+   "ref": "3.1.2.1.c",
+   "section": "3.1.2.1",
+   "kind": "skill",
+   "page": 15,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1fb74ec219d5a2d9"
+  },
+  {
+   "ref": "3.1.2.2.a",
+   "section": "3.1.2.2",
+   "kind": "content",
+   "page": 15,
+   "skills": [
+    "MS 0.1"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aa450a54d3d4e208"
+  },
+  {
+   "ref": "3.1.2.2.b",
+   "section": "3.1.2.2",
+   "kind": "content",
+   "page": 15,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a511e198a7ffc4c1"
+  },
+  {
+   "ref": "3.1.2.2.c",
+   "section": "3.1.2.2",
+   "kind": "content",
+   "page": 15,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "36cf8b34904381b3"
+  },
+  {
+   "ref": "3.1.2.2.d",
+   "section": "3.1.2.2",
+   "kind": "skill",
+   "page": 15,
+   "skills": [
+    "MS 0.4",
+    "MS 1.1"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 1,
+   "hash": "aa07581e363acb94"
+  },
+  {
+   "ref": "3.1.2.3.a",
+   "section": "3.1.2.3",
+   "kind": "content",
+   "page": 16,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3ca34189d326482c"
+  },
+  {
+   "ref": "3.1.2.3.b",
+   "section": "3.1.2.3",
+   "kind": "skill",
+   "page": 16,
+   "skills": [
+    "MS 0.0",
+    "MS 2.2",
+    "MS 2.3"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 1,
+   "hash": "557743aef8b4d9ce"
+  },
+  {
+   "ref": "3.1.2.4.a",
+   "section": "3.1.2.4",
+   "kind": "content",
+   "page": 16,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a8e8bd37392dbd98"
+  },
+  {
+   "ref": "3.1.2.4.b",
+   "section": "3.1.2.4",
+   "kind": "content",
+   "page": 16,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4c7dfa68315d2397"
+  },
+  {
+   "ref": "3.1.2.4.c",
+   "section": "3.1.2.4",
+   "kind": "content",
+   "page": 16,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3fa6f00976365385"
+  },
+  {
+   "ref": "3.1.2.4.d",
+   "section": "3.1.2.4",
+   "kind": "skill",
+   "page": 16,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e8f081dc392086e"
+  },
+  {
+   "ref": "3.1.2.5.a",
+   "section": "3.1.2.5",
+   "kind": "content",
+   "page": 17,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b6ebf0d4023f053d"
+  },
+  {
+   "ref": "3.1.2.5.b",
+   "section": "3.1.2.5",
+   "kind": "content",
+   "page": 17,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2b0296336c93c10c"
+  },
+  {
+   "ref": "3.1.2.5.c",
+   "section": "3.1.2.5",
+   "kind": "skill",
+   "page": 17,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2e58c9661af7cfb2"
+  },
+  {
+   "ref": "3.1.2.5.d",
+   "section": "3.1.2.5",
+   "kind": "skill",
+   "page": 17,
+   "skills": [
+    "MS 0.2",
+    "MS 1.2"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b90fc1e10508fdcc"
+  },
+  {
+   "ref": "3.1.2.5.e",
+   "section": "3.1.2.5",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.2",
+    "3.1.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "315730b79a37c0a9"
+  },
+  {
+   "ref": "3.1.3.1.a",
+   "section": "3.1.3.1",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d4c8f797250ce722"
+  },
+  {
+   "ref": "3.1.3.1.b",
+   "section": "3.1.3.1",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "328d62e0bbc80d93"
+  },
+  {
+   "ref": "3.1.3.1.c",
+   "section": "3.1.3.1",
+   "kind": "skill",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e53b183bb15488fe"
+  },
+  {
+   "ref": "3.1.3.2.a",
+   "section": "3.1.3.2",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "34b33a11cd244e2e"
+  },
+  {
+   "ref": "3.1.3.2.b",
+   "section": "3.1.3.2",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6113855022cd03f0"
+  },
+  {
+   "ref": "3.1.3.2.c",
+   "section": "3.1.3.2",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4fa087676f8aa71d"
+  },
+  {
+   "ref": "3.1.3.2.d",
+   "section": "3.1.3.2",
+   "kind": "skill",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9a51f4b0c0c1c852"
+  },
+  {
+   "ref": "3.1.3.3.a",
+   "section": "3.1.3.3",
+   "kind": "content",
+   "page": 19,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a84274a7ac39a705"
+  },
+  {
+   "ref": "3.1.3.4.a",
+   "section": "3.1.3.4",
+   "kind": "content",
+   "page": 19,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3911193c587d4a46"
+  },
+  {
+   "ref": "3.1.3.4.b",
+   "section": "3.1.3.4",
+   "kind": "content",
+   "page": 19,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a619a431231325e4"
+  },
+  {
+   "ref": "3.1.3.4.c",
+   "section": "3.1.3.4",
+   "kind": "skill",
+   "page": 19,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "63ae297b77495af7"
+  },
+  {
+   "ref": "3.1.3.5.a",
+   "section": "3.1.3.5",
+   "kind": "content",
+   "page": 20,
+   "skills": [
+    "MS 0.3"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ebc9189e0cf95fd6"
+  },
+  {
+   "ref": "3.1.3.5.b",
+   "section": "3.1.3.5",
+   "kind": "content",
+   "page": 20,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eec25978f5186772"
+  },
+  {
+   "ref": "3.1.3.5.c",
+   "section": "3.1.3.5",
+   "kind": "content",
+   "page": 20,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e660700f4a26a25a"
+  },
+  {
+   "ref": "3.1.3.5.d",
+   "section": "3.1.3.5",
+   "kind": "skill",
+   "page": 20,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5659064640975f31"
+  },
+  {
+   "ref": "3.1.3.6.a",
+   "section": "3.1.3.6",
+   "kind": "content",
+   "page": 20,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "19c2a59c9e50b372"
+  },
+  {
+   "ref": "3.1.3.6.b",
+   "section": "3.1.3.6",
+   "kind": "content",
+   "page": 20,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c487cb9c16a4ca1c"
+  },
+  {
+   "ref": "3.1.3.6.c",
+   "section": "3.1.3.6",
+   "kind": "skill",
+   "page": 20,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "538d272a69b9adc2"
+  },
+  {
+   "ref": "3.1.3.7.a",
+   "section": "3.1.3.7",
+   "kind": "content",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "356208c1ce5d7a4d"
+  },
+  {
+   "ref": "3.1.3.7.b",
+   "section": "3.1.3.7",
+   "kind": "content",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "688cea80733a804c"
+  },
+  {
+   "ref": "3.1.3.7.c",
+   "section": "3.1.3.7",
+   "kind": "content",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c7a36a87cb54984a"
+  },
+  {
+   "ref": "3.1.3.7.d",
+   "section": "3.1.3.7",
+   "kind": "skill",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.3",
+    "3.1.3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "453e0223cb3ff33c"
+  },
+  {
+   "ref": "3.1.4.1.a",
+   "section": "3.1.4.1",
+   "kind": "content",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "07b2042e019c9ba3"
+  },
+  {
+   "ref": "3.1.4.1.b",
+   "section": "3.1.4.1",
+   "kind": "content",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7ff178501586fd40"
+  },
+  {
+   "ref": "3.1.4.1.c",
+   "section": "3.1.4.1",
+   "kind": "content",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9ae009351c4f427b"
+  },
+  {
+   "ref": "3.1.4.1.d",
+   "section": "3.1.4.1",
+   "kind": "skill",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e76d708e9206606d"
+  },
+  {
+   "ref": "3.1.4.2.a",
+   "section": "3.1.4.2",
+   "kind": "content",
+   "page": 22,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1274937c3040679"
+  },
+  {
+   "ref": "3.1.4.2.b",
+   "section": "3.1.4.2",
+   "kind": "skill",
+   "page": 22,
+   "skills": [
+    "MS 0.0"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "16fb88625dc7b54d"
+  },
+  {
+   "ref": "3.1.4.2.c",
+   "section": "3.1.4.2",
+   "kind": "content",
+   "page": 22,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ad93e7ff4c6b724e"
+  },
+  {
+   "ref": "3.1.4.3.a",
+   "section": "3.1.4.3",
+   "kind": "content",
+   "page": 23,
+   "skills": [
+    "MS 2.4"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8d038c5fb673c6e8"
+  },
+  {
+   "ref": "3.1.4.3.b",
+   "section": "3.1.4.3",
+   "kind": "skill",
+   "page": 23,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2b55f5807dbdcb41"
+  },
+  {
+   "ref": "3.1.4.4.a",
+   "section": "3.1.4.4",
+   "kind": "content",
+   "page": 23,
+   "skills": [
+    "MS 1.2"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "00fb8b93c8f60c80"
+  },
+  {
+   "ref": "3.1.4.4.b",
+   "section": "3.1.4.4",
+   "kind": "skill",
+   "page": 23,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.4",
+    "3.1.4.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eaa03088712f3bc9"
+  },
+  {
+   "ref": "3.1.5.1.a",
+   "section": "3.1.5.1",
+   "kind": "content",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "63aeaa777b344ba1"
+  },
+  {
+   "ref": "3.1.5.1.b",
+   "section": "3.1.5.1",
+   "kind": "content",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d43e8fd8e08baec5"
+  },
+  {
+   "ref": "3.1.5.1.c",
+   "section": "3.1.5.1",
+   "kind": "skill",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "053974865591d9b4"
+  },
+  {
+   "ref": "3.1.5.2.a",
+   "section": "3.1.5.2",
+   "kind": "content",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3561311a66cf536a"
+  },
+  {
+   "ref": "3.1.5.2.b",
+   "section": "3.1.5.2",
+   "kind": "skill",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "68d33eecc07384d1"
+  },
+  {
+   "ref": "3.1.5.3.a",
+   "section": "3.1.5.3",
+   "kind": "content",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7b8fb5e145d60b16"
+  },
+  {
+   "ref": "3.1.5.3.b",
+   "section": "3.1.5.3",
+   "kind": "content",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ae8cf6e30772c6b"
+  },
+  {
+   "ref": "3.1.5.3.c",
+   "section": "3.1.5.3",
+   "kind": "skill",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "83f7a8c5a0f53338"
+  },
+  {
+   "ref": "3.1.5.3.d",
+   "section": "3.1.5.3",
+   "kind": "content",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ef459708d4b0811"
+  },
+  {
+   "ref": "3.1.5.4.a",
+   "section": "3.1.5.4",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "313454c9bb7baa97"
+  },
+  {
+   "ref": "3.1.5.4.b",
+   "section": "3.1.5.4",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "928335e14c04696b"
+  },
+  {
+   "ref": "3.1.5.4.c",
+   "section": "3.1.5.4",
+   "kind": "skill",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2d7efd353c07c0e6"
+  },
+  {
+   "ref": "3.1.5.5.a",
+   "section": "3.1.5.5",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7750f495c14a6b2c"
+  },
+  {
+   "ref": "3.1.5.5.b",
+   "section": "3.1.5.5",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5e18e5605e51e017"
+  },
+  {
+   "ref": "3.1.5.5.c",
+   "section": "3.1.5.5",
+   "kind": "skill",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.5",
+    "3.1.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "324c53abfe2cd3ef"
+  },
+  {
+   "ref": "3.1.6.1.a",
+   "section": "3.1.6.1",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.6",
+    "3.1.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6223698a06791f9a"
+  },
+  {
+   "ref": "3.1.6.1.b",
+   "section": "3.1.6.1",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.6",
+    "3.1.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0e288a038c82e503"
+  },
+  {
+   "ref": "3.1.6.1.c",
+   "section": "3.1.6.1",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.6",
+    "3.1.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1f4238d4314f9291"
+  },
+  {
+   "ref": "3.1.6.1.d",
+   "section": "3.1.6.1",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.6",
+    "3.1.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b692c49d41ddfe2a"
+  },
+  {
+   "ref": "3.1.6.1.e",
+   "section": "3.1.6.1",
+   "kind": "skill",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.6",
+    "3.1.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e618cced478a4572"
+  },
+  {
+   "ref": "3.1.6.2.a",
+   "section": "3.1.6.2",
+   "kind": "content",
+   "page": 27,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.6",
+    "3.1.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ddeb7711ad4050c9"
+  },
+  {
+   "ref": "3.1.6.2.b",
+   "section": "3.1.6.2",
+   "kind": "skill",
+   "page": 27,
+   "skills": [
+    "MS 0.3",
+    "MS 1.1",
+    "MS 2.2"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.6",
+    "3.1.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "68a4068f8e84942e"
+  },
+  {
+   "ref": "3.1.7.a",
+   "section": "3.1.7",
+   "kind": "content",
+   "page": 28,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4d94a717aef6b8b2"
+  },
+  {
+   "ref": "3.1.7.b",
+   "section": "3.1.7",
+   "kind": "content",
+   "page": 28,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "362d3ebf3bc32ac3"
+  },
+  {
+   "ref": "3.1.7.c",
+   "section": "3.1.7",
+   "kind": "content",
+   "page": 28,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ea6426be2ed2143e"
+  },
+  {
+   "ref": "3.1.7.d",
+   "section": "3.1.7",
+   "kind": "skill",
+   "page": 28,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c0f48929c78adb89"
+  },
+  {
+   "ref": "3.1.8.1.a",
+   "section": "3.1.8.1",
+   "kind": "content",
+   "page": 29,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aa19970bbc8d59c7"
+  },
+  {
+   "ref": "3.1.8.1.b",
+   "section": "3.1.8.1",
+   "kind": "content",
+   "page": 29,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "90fe8abb5aefeb37"
+  },
+  {
+   "ref": "3.1.8.1.c",
+   "section": "3.1.8.1",
+   "kind": "skill",
+   "page": 29,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c58a6792c576a7e8"
+  },
+  {
+   "ref": "3.1.8.1.d",
+   "section": "3.1.8.1",
+   "kind": "content",
+   "page": 29,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e74b22696a72c626"
+  },
+  {
+   "ref": "3.1.8.1.e",
+   "section": "3.1.8.1",
+   "kind": "skill",
+   "page": 29,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "67b2a962ab8ac483"
+  },
+  {
+   "ref": "3.1.8.2.a",
+   "section": "3.1.8.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5b4015b733bf5c04"
+  },
+  {
+   "ref": "3.1.8.2.b",
+   "section": "3.1.8.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bb4800bbb258aeea"
+  },
+  {
+   "ref": "3.1.8.2.c",
+   "section": "3.1.8.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "38a66f5d7345e062"
+  },
+  {
+   "ref": "3.1.8.2.d",
+   "section": "3.1.8.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [
+    "MS 2.2",
+    "MS 2.3"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "15a62e440fecd5f8"
+  },
+  {
+   "ref": "3.1.8.2.e",
+   "section": "3.1.8.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [
+    "MS 3.3"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e96ebbf453b62e65"
+  },
+  {
+   "ref": "3.1.8.2.f",
+   "section": "3.1.8.2",
+   "kind": "skill",
+   "page": 30,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.8",
+    "3.1.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0f510e7931443dc8"
+  },
+  {
+   "ref": "3.1.9.1.a",
+   "section": "3.1.9.1",
+   "kind": "content",
+   "page": 31,
+   "skills": [
+    "MS 0.0"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ddfc351b2d07f66e"
+  },
+  {
+   "ref": "3.1.9.1.b",
+   "section": "3.1.9.1",
+   "kind": "content",
+   "page": 31,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e445f35fca9b7257"
+  },
+  {
+   "ref": "3.1.9.1.c",
+   "section": "3.1.9.1",
+   "kind": "content",
+   "page": 31,
+   "skills": [
+    "MS 3.3"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.1"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "545420590ac72070"
+  },
+  {
+   "ref": "3.1.9.1.d",
+   "section": "3.1.9.1",
+   "kind": "skill",
+   "page": 31,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "01b9f04ac0a2cd5c"
+  },
+  {
+   "ref": "3.1.9.2.a",
+   "section": "3.1.9.2",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5184bc93b0e81a1f"
+  },
+  {
+   "ref": "3.1.9.2.b",
+   "section": "3.1.9.2",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0b4c8d8bcdb25d97"
+  },
+  {
+   "ref": "3.1.9.2.c",
+   "section": "3.1.9.2",
+   "kind": "skill",
+   "page": 32,
+   "skills": [
+    "MS 3.1",
+    "MS 3.3",
+    "MS 3.5"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "19c820cab31efd87"
+  },
+  {
+   "ref": "3.1.9.2.d",
+   "section": "3.1.9.2",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.9",
+    "3.1.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "57eb2b6c7cca6007"
+  },
+  {
+   "ref": "3.1.10.a",
+   "section": "3.1.10",
+   "kind": "content",
+   "page": 33,
+   "skills": [
+    "MS 1.1"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.10"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8192c2305f5b85e9"
+  },
+  {
+   "ref": "3.1.10.b",
+   "section": "3.1.10",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "3.1",
+    "3.1.10"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1213bfef678e9c81"
+  },
+  {
+   "ref": "3.1.10.c",
+   "section": "3.1.10",
+   "kind": "skill",
+   "page": 33,
+   "skills": [
+    "MS 2.2"
+   ],
+   "topic": [
+    "3.1",
+    "3.1.10"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1fe506457f04e202"
+  },
+  {
+   "ref": "3.1.11.1.a",
+   "section": "3.1.11.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "840da3a78db54b0b"
+  },
+  {
+   "ref": "3.1.11.1.b",
+   "section": "3.1.11.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1fb29efeb6db68a"
+  },
+  {
+   "ref": "3.1.11.1.c",
+   "section": "3.1.11.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "25cd2cded36080fb"
+  },
+  {
+   "ref": "3.1.11.1.d",
+   "section": "3.1.11.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d750363326dfe7d1"
+  },
+  {
+   "ref": "3.1.11.1.e",
+   "section": "3.1.11.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fa85b8d35f6436bc"
+  },
+  {
+   "ref": "3.1.11.1.f",
+   "section": "3.1.11.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6d320cf56610cbaf"
+  },
+  {
+   "ref": "3.1.11.1.g",
+   "section": "3.1.11.1",
+   "kind": "skill",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8aaee2e75f8c44fa"
+  },
+  {
+   "ref": "3.1.11.1.h",
+   "section": "3.1.11.1",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b5833e91b17305dd"
+  },
+  {
+   "ref": "3.1.11.2.a",
+   "section": "3.1.11.2",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ef4c400a2491957e"
+  },
+  {
+   "ref": "3.1.11.2.b",
+   "section": "3.1.11.2",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "042d2cf50aea29a5"
+  },
+  {
+   "ref": "3.1.11.2.c",
+   "section": "3.1.11.2",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cbaf63eb283605ec"
+  },
+  {
+   "ref": "3.1.11.2.d",
+   "section": "3.1.11.2",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "00ceeea4290b3c47"
+  },
+  {
+   "ref": "3.1.11.2.e",
+   "section": "3.1.11.2",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1d9c2648dec4d59"
+  },
+  {
+   "ref": "3.1.11.2.f",
+   "section": "3.1.11.2",
+   "kind": "skill",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.11",
+    "3.1.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e8e3c2025b5ceb87"
+  },
+  {
+   "ref": "3.1.12.1.a",
+   "section": "3.1.12.1",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "34b6f1c5a30f5595"
+  },
+  {
+   "ref": "3.1.12.1.b",
+   "section": "3.1.12.1",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "151a3f6ee8c1c2a4"
+  },
+  {
+   "ref": "3.1.12.1.c",
+   "section": "3.1.12.1",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3009bef101d7160b"
+  },
+  {
+   "ref": "3.1.12.2.a",
+   "section": "3.1.12.2",
+   "kind": "content",
+   "page": 36,
+   "skills": [
+    "MS 0.4",
+    "MS 2.5"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6e574b3accab9d8f"
+  },
+  {
+   "ref": "3.1.12.3.a",
+   "section": "3.1.12.3",
+   "kind": "content",
+   "page": 36,
+   "skills": [
+    "MS 0.1"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0969b49628782135"
+  },
+  {
+   "ref": "3.1.12.3.b",
+   "section": "3.1.12.3",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5bcdeb6599137bf6"
+  },
+  {
+   "ref": "3.1.12.3.c",
+   "section": "3.1.12.3",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8e745043636b01dd"
+  },
+  {
+   "ref": "3.1.12.3.d",
+   "section": "3.1.12.3",
+   "kind": "skill",
+   "page": 36,
+   "skills": [
+    "MS 2.2"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "28162fd25f5e0017"
+  },
+  {
+   "ref": "3.1.12.4.a",
+   "section": "3.1.12.4",
+   "kind": "content",
+   "page": 37,
+   "skills": [
+    "MS 0.0"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c254ec87bd7c8aad"
+  },
+  {
+   "ref": "3.1.12.4.b",
+   "section": "3.1.12.4",
+   "kind": "content",
+   "page": 37,
+   "skills": [
+    "MS 0.1"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "34c7e3426f6b8426"
+  },
+  {
+   "ref": "3.1.12.5.a",
+   "section": "3.1.12.5",
+   "kind": "content",
+   "page": 37,
+   "skills": [
+    "MS 3.2"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fd3259b399809c95"
+  },
+  {
+   "ref": "3.1.12.5.b",
+   "section": "3.1.12.5",
+   "kind": "skill",
+   "page": 37,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ebdbb3e0d6ea179c"
+  },
+  {
+   "ref": "3.1.12.5.c",
+   "section": "3.1.12.5",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "20ef77adb1602906"
+  },
+  {
+   "ref": "3.1.12.5.d",
+   "section": "3.1.12.5",
+   "kind": "skill",
+   "page": 37,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f2b19334cb07a3e5"
+  },
+  {
+   "ref": "3.1.12.5.e",
+   "section": "3.1.12.5",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8dbc64316a3e390f"
+  },
+  {
+   "ref": "3.1.12.6.a",
+   "section": "3.1.12.6",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2729efd3898a8a9f"
+  },
+  {
+   "ref": "3.1.12.6.b",
+   "section": "3.1.12.6",
+   "kind": "skill",
+   "page": 38,
+   "skills": [
+    "MS 0.4"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.1",
+    "3.1.12",
+    "3.1.12.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "89adcdb8e348650f"
+  },
+  {
+   "ref": "3.2.1.1.a",
+   "section": "3.2.1.1",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2ae905b11c1fe6f9"
+  },
+  {
+   "ref": "3.2.1.2.a",
+   "section": "3.2.1.2",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3d08bbfb6217563b"
+  },
+  {
+   "ref": "3.2.1.2.b",
+   "section": "3.2.1.2",
+   "kind": "skill",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.1",
+    "3.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ab89872b36481fdc"
+  },
+  {
+   "ref": "3.2.2.a",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5f9aa0b6f94bb902"
+  },
+  {
+   "ref": "3.2.2.b",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e86092fe4d0746f0"
+  },
+  {
+   "ref": "3.2.2.c",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8eef4d203fce1876"
+  },
+  {
+   "ref": "3.2.2.d",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ad18f815ccb97dc"
+  },
+  {
+   "ref": "3.2.2.e",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3218ff3bd5a0d662"
+  },
+  {
+   "ref": "3.2.2.f",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "edc9118a0165e237"
+  },
+  {
+   "ref": "3.2.2.g",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c9a1efcd530c1bce"
+  },
+  {
+   "ref": "3.2.2.h",
+   "section": "3.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8effceee9f2456b3"
+  },
+  {
+   "ref": "3.2.2.i",
+   "section": "3.2.2",
+   "kind": "skill",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2a760c8ba44c8bf1"
+  },
+  {
+   "ref": "3.2.3.1.a",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "86b6a70e195ad2dd"
+  },
+  {
+   "ref": "3.2.3.1.b",
+   "section": "3.2.3.1",
+   "kind": "skill",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0b4f636a8deeb8ad"
+  },
+  {
+   "ref": "3.2.3.1.c",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a8e2a2a10f2842e2"
+  },
+  {
+   "ref": "3.2.3.1.d",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "88645f5a4f71cb59"
+  },
+  {
+   "ref": "3.2.3.1.e",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d515c11b608813b4"
+  },
+  {
+   "ref": "3.2.3.1.f",
+   "section": "3.2.3.1",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "542a03c4ae5f0e9e"
+  },
+  {
+   "ref": "3.2.3.1.g",
+   "section": "3.2.3.1",
+   "kind": "skill",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8fea73251f0a179f"
+  },
+  {
+   "ref": "3.2.3.2.a",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3b1ecbad73b1335b"
+  },
+  {
+   "ref": "3.2.3.2.b",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d94ff933245564ba"
+  },
+  {
+   "ref": "3.2.3.2.c",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dc3eedc5f45d9adf"
+  },
+  {
+   "ref": "3.2.3.2.d",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "77bbb8f041eb2feb"
+  },
+  {
+   "ref": "3.2.3.2.e",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a3018c301e3d525d"
+  },
+  {
+   "ref": "3.2.3.2.f",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "561bbf9b650c75ad"
+  },
+  {
+   "ref": "3.2.3.2.g",
+   "section": "3.2.3.2",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "3.2",
+    "3.2.3",
+    "3.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8b02a5dddce76a61"
+  },
+  {
+   "ref": "3.2.4.a",
+   "section": "3.2.4",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6794a788515b4833"
+  },
+  {
+   "ref": "3.2.4.b",
+   "section": "3.2.4",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3314e6f0db2cfb54"
+  },
+  {
+   "ref": "3.2.4.c",
+   "section": "3.2.4",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8b7660fb39637959"
+  },
+  {
+   "ref": "3.2.4.d",
+   "section": "3.2.4",
+   "kind": "skill",
+   "page": 42,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b93e56dee1c5afd4"
+  },
+  {
+   "ref": "3.2.5.1.a",
+   "section": "3.2.5.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2896ea56acb37b52"
+  },
+  {
+   "ref": "3.2.5.1.b",
+   "section": "3.2.5.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5e3c29b150b2daaf"
+  },
+  {
+   "ref": "3.2.5.1.c",
+   "section": "3.2.5.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ec149902ca60d792"
+  },
+  {
+   "ref": "3.2.5.1.d",
+   "section": "3.2.5.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "99e8445877f820f0"
+  },
+  {
+   "ref": "3.2.5.1.e",
+   "section": "3.2.5.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "48ec8ca8e298a5bc"
+  },
+  {
+   "ref": "3.2.5.2.a",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d0ed1c0550a9faa4"
+  },
+  {
+   "ref": "3.2.5.2.b",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "36ab1e3a773d5b8c"
+  },
+  {
+   "ref": "3.2.5.2.c",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ed7b4eca92715c07"
+  },
+  {
+   "ref": "3.2.5.2.d",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "407db33429007c8c"
+  },
+  {
+   "ref": "3.2.5.2.e",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "23b1a140460c1af2"
+  },
+  {
+   "ref": "3.2.5.2.f",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "495cf2a865e2e374"
+  },
+  {
+   "ref": "3.2.5.2.g",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3914f1caac8a73ef"
+  },
+  {
+   "ref": "3.2.5.2.h",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e3ab84b0585fa41"
+  },
+  {
+   "ref": "3.2.5.2.i",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3c9fc40c3d50bc2b"
+  },
+  {
+   "ref": "3.2.5.2.j",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ecff29f0196f162f"
+  },
+  {
+   "ref": "3.2.5.2.k",
+   "section": "3.2.5.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d150b6137112bacd"
+  },
+  {
+   "ref": "3.2.5.2.l",
+   "section": "3.2.5.2",
+   "kind": "skill",
+   "page": 44,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e2763aeda4ecef1"
+  },
+  {
+   "ref": "3.2.5.3.a",
+   "section": "3.2.5.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [
+    "MS 4.1"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dfa6645fea34f885"
+  },
+  {
+   "ref": "3.2.5.3.b",
+   "section": "3.2.5.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [
+    "MS 4.3"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7f56491b81eb3200"
+  },
+  {
+   "ref": "3.2.5.4.a",
+   "section": "3.2.5.4",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aa4615878697d95d"
+  },
+  {
+   "ref": "3.2.5.4.b",
+   "section": "3.2.5.4",
+   "kind": "content",
+   "page": 45,
+   "skills": [
+    "MS 3.1"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "38a5ecc0e398794d"
+  },
+  {
+   "ref": "3.2.5.4.c",
+   "section": "3.2.5.4",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3a5443121634eb90"
+  },
+  {
+   "ref": "3.2.5.4.d",
+   "section": "3.2.5.4",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f6dd53e3db57681"
+  },
+  {
+   "ref": "3.2.5.4.e",
+   "section": "3.2.5.4",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9fd33756fce678d4"
+  },
+  {
+   "ref": "3.2.5.5.a",
+   "section": "3.2.5.5",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1c560ff1f911276"
+  },
+  {
+   "ref": "3.2.5.5.b",
+   "section": "3.2.5.5",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d84f0477ac317cec"
+  },
+  {
+   "ref": "3.2.5.5.c",
+   "section": "3.2.5.5",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c33c6a2b9e0a56d3"
+  },
+  {
+   "ref": "3.2.5.5.d",
+   "section": "3.2.5.5",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "42fbf70c393f0bc8"
+  },
+  {
+   "ref": "3.2.5.5.e",
+   "section": "3.2.5.5",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e7e97755dfcf2ead"
+  },
+  {
+   "ref": "3.2.5.6.a",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8363a129e33add12"
+  },
+  {
+   "ref": "3.2.5.6.b",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ff9be75210147946"
+  },
+  {
+   "ref": "3.2.5.6.c",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "63e9370db977f0af"
+  },
+  {
+   "ref": "3.2.5.6.d",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "62ddf3da0e4fdf4c"
+  },
+  {
+   "ref": "3.2.5.6.e",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cccca138e438ec8f"
+  },
+  {
+   "ref": "3.2.5.6.f",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "856e914e8feb6e1d"
+  },
+  {
+   "ref": "3.2.5.6.g",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7a9f9b695e20bbda"
+  },
+  {
+   "ref": "3.2.5.6.h",
+   "section": "3.2.5.6",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e3b1a9e10ace3c42"
+  },
+  {
+   "ref": "3.2.5.6.i",
+   "section": "3.2.5.6",
+   "kind": "skill",
+   "page": 47,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.5",
+    "3.2.5.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a10cf6cfcdf30581"
+  },
+  {
+   "ref": "3.2.6.a",
+   "section": "3.2.6",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "660d64887be3412d"
+  },
+  {
+   "ref": "3.2.6.b",
+   "section": "3.2.6",
+   "kind": "skill",
+   "page": 48,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.2",
+    "3.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a696aa59cf271b01"
+  },
+  {
+   "ref": "3.3.1.1.a",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 49,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "04b53434a51aa8b2"
+  },
+  {
+   "ref": "3.3.1.1.b",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 49,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0a090d6a25a73982"
+  },
+  {
+   "ref": "3.3.1.1.c",
+   "section": "3.3.1.1",
+   "kind": "content",
+   "page": 49,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "745323394fb319a7"
+  },
+  {
+   "ref": "3.3.1.1.d",
+   "section": "3.3.1.1",
+   "kind": "skill",
+   "page": 49,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "86a40e4b97ffd303"
+  },
+  {
+   "ref": "3.3.1.2.a",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "879350929c978bf5"
+  },
+  {
+   "ref": "3.3.1.2.b",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "21089a91f34f994c"
+  },
+  {
+   "ref": "3.3.1.2.c",
+   "section": "3.3.1.2",
+   "kind": "skill",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f5e422006edfd252"
+  },
+  {
+   "ref": "3.3.1.2.d",
+   "section": "3.3.1.2",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "57a02e4e20fb8496"
+  },
+  {
+   "ref": "3.3.1.2.e",
+   "section": "3.3.1.2",
+   "kind": "skill",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "383fb0373b638ea0"
+  },
+  {
+   "ref": "3.3.1.3.a",
+   "section": "3.3.1.3",
+   "kind": "content",
+   "page": 50,
+   "skills": [
+    "MS 4.2"
+   ],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9f6d8f6f78a6cf89"
+  },
+  {
+   "ref": "3.3.1.3.b",
+   "section": "3.3.1.3",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2cc6561176e65626"
+  },
+  {
+   "ref": "3.3.1.3.c",
+   "section": "3.3.1.3",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b837a9341087951f"
+  },
+  {
+   "ref": "3.3.1.3.d",
+   "section": "3.3.1.3",
+   "kind": "skill",
+   "page": 50,
+   "skills": [
+    "MS 4.1",
+    "MS 4.2"
+   ],
+   "topic": [
+    "3.3",
+    "3.3.1",
+    "3.3.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d145d8b353207476"
+  },
+  {
+   "ref": "3.3.2.1.a",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4cdf096d2beb75b9"
+  },
+  {
+   "ref": "3.3.2.1.b",
+   "section": "3.3.2.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1971cde2fc6c76e1"
+  },
+  {
+   "ref": "3.3.2.2.a",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f34d13fe703246c0"
+  },
+  {
+   "ref": "3.3.2.2.b",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4ed52bcdfa939369"
+  },
+  {
+   "ref": "3.3.2.2.c",
+   "section": "3.3.2.2",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6493d1abcf3e2204"
+  },
+  {
+   "ref": "3.3.2.2.d",
+   "section": "3.3.2.2",
+   "kind": "skill",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e3da39089c3e1090"
+  },
+  {
+   "ref": "3.3.2.3.a",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8c9d253216fcf75d"
+  },
+  {
+   "ref": "3.3.2.3.b",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eae9e44aa8d8e184"
+  },
+  {
+   "ref": "3.3.2.3.c",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f3dead72e10ad54f"
+  },
+  {
+   "ref": "3.3.2.3.d",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "18f6ef97b89645c5"
+  },
+  {
+   "ref": "3.3.2.3.e",
+   "section": "3.3.2.3",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2c1e4f8673c81afd"
+  },
+  {
+   "ref": "3.3.2.3.f",
+   "section": "3.3.2.3",
+   "kind": "skill",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "afc6313fd60fa4c7"
+  },
+  {
+   "ref": "3.3.2.4.a",
+   "section": "3.3.2.4",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "124925d5579cede0"
+  },
+  {
+   "ref": "3.3.2.4.b",
+   "section": "3.3.2.4",
+   "kind": "skill",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.2",
+    "3.3.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a5868536f0ccb2f0"
+  },
+  {
+   "ref": "3.3.3.1.a",
+   "section": "3.3.3.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8a1f19f74e4f49b5"
+  },
+  {
+   "ref": "3.3.3.1.b",
+   "section": "3.3.3.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9cdd037938d49b84"
+  },
+  {
+   "ref": "3.3.3.2.a",
+   "section": "3.3.3.2",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1467ddf0d41be73"
+  },
+  {
+   "ref": "3.3.3.2.b",
+   "section": "3.3.3.2",
+   "kind": "skill",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2f1e21912ba5ee3a"
+  },
+  {
+   "ref": "3.3.3.3.a",
+   "section": "3.3.3.3",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "91fd1f81a2d8cae8"
+  },
+  {
+   "ref": "3.3.3.3.b",
+   "section": "3.3.3.3",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f66b377dfa205ad2"
+  },
+  {
+   "ref": "3.3.3.3.c",
+   "section": "3.3.3.3",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5f15a250d1ccdff9"
+  },
+  {
+   "ref": "3.3.3.3.d",
+   "section": "3.3.3.3",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6086491f0a543740"
+  },
+  {
+   "ref": "3.3.3.3.e",
+   "section": "3.3.3.3",
+   "kind": "skill",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.3",
+    "3.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cc2e433d5a773082"
+  },
+  {
+   "ref": "3.3.4.1.a",
+   "section": "3.3.4.1",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c2298bbcfae703d7"
+  },
+  {
+   "ref": "3.3.4.1.b",
+   "section": "3.3.4.1",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "af58abcb9b6cea94"
+  },
+  {
+   "ref": "3.3.4.2.a",
+   "section": "3.3.4.2",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c17e70e7cf090ddc"
+  },
+  {
+   "ref": "3.3.4.2.b",
+   "section": "3.3.4.2",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "41f6b4273369bb14"
+  },
+  {
+   "ref": "3.3.4.2.c",
+   "section": "3.3.4.2",
+   "kind": "skill",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5b3914e7071926c5"
+  },
+  {
+   "ref": "3.3.4.3.a",
+   "section": "3.3.4.3",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6963c05c138dac7e"
+  },
+  {
+   "ref": "3.3.4.3.b",
+   "section": "3.3.4.3",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a6ee155545700a66"
+  },
+  {
+   "ref": "3.3.4.3.c",
+   "section": "3.3.4.3",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d63e76693180515b"
+  },
+  {
+   "ref": "3.3.4.3.d",
+   "section": "3.3.4.3",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d4a7d46e3a8d9e82"
+  },
+  {
+   "ref": "3.3.4.3.e",
+   "section": "3.3.4.3",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "35880c0ddaccc5f4"
+  },
+  {
+   "ref": "3.3.4.3.f",
+   "section": "3.3.4.3",
+   "kind": "content",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "98c7ac9830c62d43"
+  },
+  {
+   "ref": "3.3.4.3.g",
+   "section": "3.3.4.3",
+   "kind": "skill",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.4",
+    "3.3.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a35ee9eab887d5ad"
+  },
+  {
+   "ref": "3.3.5.1.a",
+   "section": "3.3.5.1",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f6ec85eb38ef8f9"
+  },
+  {
+   "ref": "3.3.5.1.b",
+   "section": "3.3.5.1",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9e1fa483554d3acb"
+  },
+  {
+   "ref": "3.3.5.1.c",
+   "section": "3.3.5.1",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3bbc189d94e0aaae"
+  },
+  {
+   "ref": "3.3.5.1.d",
+   "section": "3.3.5.1",
+   "kind": "skill",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5e19579811e3a29c"
+  },
+  {
+   "ref": "3.3.5.2.a",
+   "section": "3.3.5.2",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dd21b9950f694f7f"
+  },
+  {
+   "ref": "3.3.5.2.b",
+   "section": "3.3.5.2",
+   "kind": "skill",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e505d9bf15c71b94"
+  },
+  {
+   "ref": "3.3.5.3.a",
+   "section": "3.3.5.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "db20210b9e32cce6"
+  },
+  {
+   "ref": "3.3.5.3.b",
+   "section": "3.3.5.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b55571e420f3b9b0"
+  },
+  {
+   "ref": "3.3.5.3.c",
+   "section": "3.3.5.3",
+   "kind": "skill",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b8909d51cbc1a6f9"
+  },
+  {
+   "ref": "3.3.5.3.d",
+   "section": "3.3.5.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.5",
+    "3.3.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1c7481d90594844d"
+  },
+  {
+   "ref": "3.3.6.1.a",
+   "section": "3.3.6.1",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2870a202f10d6116"
+  },
+  {
+   "ref": "3.3.6.1.b",
+   "section": "3.3.6.1",
+   "kind": "skill",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c7cb1eef1f4b2c27"
+  },
+  {
+   "ref": "3.3.6.1.c",
+   "section": "3.3.6.1",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "273927e270ae2272"
+  },
+  {
+   "ref": "3.3.6.2.a",
+   "section": "3.3.6.2",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a4df8fc6eaf9e2d8"
+  },
+  {
+   "ref": "3.3.6.2.b",
+   "section": "3.3.6.2",
+   "kind": "skill",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7cddeb999939d7bd"
+  },
+  {
+   "ref": "3.3.6.3.a",
+   "section": "3.3.6.3",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "70d1b35dc8ab6af5"
+  },
+  {
+   "ref": "3.3.6.3.b",
+   "section": "3.3.6.3",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "342edca4ee503d68"
+  },
+  {
+   "ref": "3.3.6.3.c",
+   "section": "3.3.6.3",
+   "kind": "skill",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e2e0554ac9db9d88"
+  },
+  {
+   "ref": "3.3.6.3.d",
+   "section": "3.3.6.3",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "topic": [
+    "3.3",
+    "3.3.6",
+    "3.3.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "afa18d0fd8cff35a"
+  },
+  {
+   "ref": "3.3.7.a",
+   "section": "3.3.7",
+   "kind": "content",
+   "page": 59,
+   "skills": [
+    "MS 4.1",
+    "MS 4.2"
+   ],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "93530eacb39875ee"
+  },
+  {
+   "ref": "3.3.7.b",
+   "section": "3.3.7",
+   "kind": "content",
+   "page": 59,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a3f8e977cfec3e88"
+  },
+  {
+   "ref": "3.3.7.c",
+   "section": "3.3.7",
+   "kind": "skill",
+   "page": 59,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.7"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1b3b7ce608a1041d"
+  },
+  {
+   "ref": "3.3.8.a",
+   "section": "3.3.8",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1f47c3fc9bdbf447"
+  },
+  {
+   "ref": "3.3.8.b",
+   "section": "3.3.8",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d263fe10352ec263"
+  },
+  {
+   "ref": "3.3.8.c",
+   "section": "3.3.8",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "46b3d2dfbc23d2d2"
+  },
+  {
+   "ref": "3.3.8.d",
+   "section": "3.3.8",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f4146f2508400f38"
+  },
+  {
+   "ref": "3.3.8.e",
+   "section": "3.3.8",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f56de5f544f67199"
+  },
+  {
+   "ref": "3.3.8.f",
+   "section": "3.3.8",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ca807cc286710968"
+  },
+  {
+   "ref": "3.3.8.g",
+   "section": "3.3.8",
+   "kind": "skill",
+   "page": 60,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.8"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cbe8eb3c87c4d090"
+  },
+  {
+   "ref": "3.3.9.1.a",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2be1e2f755a1dc64"
+  },
+  {
+   "ref": "3.3.9.1.b",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0a8e323d5db28f04"
+  },
+  {
+   "ref": "3.3.9.1.c",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1dd36577b7ef799"
+  },
+  {
+   "ref": "3.3.9.1.d",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e0a236bcb4b6ccf0"
+  },
+  {
+   "ref": "3.3.9.1.e",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2e1da4800a23260f"
+  },
+  {
+   "ref": "3.3.9.1.f",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1c3f0139f2b2732f"
+  },
+  {
+   "ref": "3.3.9.1.g",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dc162dc833030031"
+  },
+  {
+   "ref": "3.3.9.1.h",
+   "section": "3.3.9.1",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d39371a3c28ba08c"
+  },
+  {
+   "ref": "3.3.9.2.a",
+   "section": "3.3.9.2",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "153db72e25b3baa7"
+  },
+  {
+   "ref": "3.3.9.2.b",
+   "section": "3.3.9.2",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bdfc4e87570d031c"
+  },
+  {
+   "ref": "3.3.9.2.c",
+   "section": "3.3.9.2",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "be0f4d9578a452ac"
+  },
+  {
+   "ref": "3.3.9.2.d",
+   "section": "3.3.9.2",
+   "kind": "skill",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ee0ee126f3187f9e"
+  },
+  {
+   "ref": "3.3.9.2.e",
+   "section": "3.3.9.2",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.9",
+    "3.3.9.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4f167f49ae200948"
+  },
+  {
+   "ref": "3.3.10.1.a",
+   "section": "3.3.10.1",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.10",
+    "3.3.10.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5a6683cdaaf11b84"
+  },
+  {
+   "ref": "3.3.10.1.b",
+   "section": "3.3.10.1",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.10",
+    "3.3.10.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0c243fe3e50facc4"
+  },
+  {
+   "ref": "3.3.10.1.c",
+   "section": "3.3.10.1",
+   "kind": "skill",
+   "page": 62,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.10",
+    "3.3.10.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aff43373cf76441b"
+  },
+  {
+   "ref": "3.3.10.2.a",
+   "section": "3.3.10.2",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.10",
+    "3.3.10.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f3aec87d18b7881f"
+  },
+  {
+   "ref": "3.3.10.2.b",
+   "section": "3.3.10.2",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.10",
+    "3.3.10.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5f3845c37bcd5a00"
+  },
+  {
+   "ref": "3.3.10.2.c",
+   "section": "3.3.10.2",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.10",
+    "3.3.10.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1fd517a52f84f325"
+  },
+  {
+   "ref": "3.3.10.2.d",
+   "section": "3.3.10.2",
+   "kind": "skill",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.10",
+    "3.3.10.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2acec5ab64523d3c"
+  },
+  {
+   "ref": "3.3.11.1.a",
+   "section": "3.3.11.1",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "14145251feac9086"
+  },
+  {
+   "ref": "3.3.11.1.b",
+   "section": "3.3.11.1",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5c7dcb84243bc6a0"
+  },
+  {
+   "ref": "3.3.11.2.a",
+   "section": "3.3.11.2",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "12683f9fc2a84216"
+  },
+  {
+   "ref": "3.3.11.2.b",
+   "section": "3.3.11.2",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6e29bc3c89abd7ae"
+  },
+  {
+   "ref": "3.3.11.2.c",
+   "section": "3.3.11.2",
+   "kind": "skill",
+   "page": 63,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "274983bbc17eacd3"
+  },
+  {
+   "ref": "3.3.11.3.a",
+   "section": "3.3.11.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "363a8245f0897b95"
+  },
+  {
+   "ref": "3.3.11.3.b",
+   "section": "3.3.11.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ca298376e136a5e4"
+  },
+  {
+   "ref": "3.3.11.3.c",
+   "section": "3.3.11.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "132ea1524fda7caf"
+  },
+  {
+   "ref": "3.3.11.3.d",
+   "section": "3.3.11.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f78bacfb2e0f1ddd"
+  },
+  {
+   "ref": "3.3.11.3.e",
+   "section": "3.3.11.3",
+   "kind": "skill",
+   "page": 64,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.11",
+    "3.3.11.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4f4c719cd4bb629a"
+  },
+  {
+   "ref": "3.3.12.1.a",
+   "section": "3.3.12.1",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b44c4003cdba0788"
+  },
+  {
+   "ref": "3.3.12.1.b",
+   "section": "3.3.12.1",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a80a77bd67e96e41"
+  },
+  {
+   "ref": "3.3.12.1.c",
+   "section": "3.3.12.1",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "74ed34ee3beeddcc"
+  },
+  {
+   "ref": "3.3.12.1.d",
+   "section": "3.3.12.1",
+   "kind": "skill",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "92eede8fedde3713"
+  },
+  {
+   "ref": "3.3.12.2.a",
+   "section": "3.3.12.2",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cdf58a7b83d6ee2e"
+  },
+  {
+   "ref": "3.3.12.2.b",
+   "section": "3.3.12.2",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b73a3e6be3a60614"
+  },
+  {
+   "ref": "3.3.12.2.c",
+   "section": "3.3.12.2",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "176a9a2cef5c8836"
+  },
+  {
+   "ref": "3.3.12.2.d",
+   "section": "3.3.12.2",
+   "kind": "skill",
+   "page": 65,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.12",
+    "3.3.12.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "16ddf9aa6ce54d82"
+  },
+  {
+   "ref": "3.3.13.1.a",
+   "section": "3.3.13.1",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6ecb6b335c0d815d"
+  },
+  {
+   "ref": "3.3.13.1.b",
+   "section": "3.3.13.1",
+   "kind": "skill",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "86156aecd4749b98"
+  },
+  {
+   "ref": "3.3.13.2.a",
+   "section": "3.3.13.2",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "af1de4a10cdb2374"
+  },
+  {
+   "ref": "3.3.13.2.b",
+   "section": "3.3.13.2",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8b7f36f6de0c7c3a"
+  },
+  {
+   "ref": "3.3.13.2.c",
+   "section": "3.3.13.2",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ca42fb3e58475ff5"
+  },
+  {
+   "ref": "3.3.13.2.d",
+   "section": "3.3.13.2",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7b249a8566211256"
+  },
+  {
+   "ref": "3.3.13.2.e",
+   "section": "3.3.13.2",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7da5401b5407b088"
+  },
+  {
+   "ref": "3.3.13.2.f",
+   "section": "3.3.13.2",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cdd980f42a3ed188"
+  },
+  {
+   "ref": "3.3.13.2.g",
+   "section": "3.3.13.2",
+   "kind": "skill",
+   "page": 66,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e498d0ef47c84864"
+  },
+  {
+   "ref": "3.3.13.3.a",
+   "section": "3.3.13.3",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b97ec5efaa5c8d5c"
+  },
+  {
+   "ref": "3.3.13.3.b",
+   "section": "3.3.13.3",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1c992f6bd4a2a9dd"
+  },
+  {
+   "ref": "3.3.13.3.c",
+   "section": "3.3.13.3",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "06ffd8de5e43431e"
+  },
+  {
+   "ref": "3.3.13.3.d",
+   "section": "3.3.13.3",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "19a4012a44bb59e9"
+  },
+  {
+   "ref": "3.3.13.3.e",
+   "section": "3.3.13.3",
+   "kind": "skill",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "211b2d176e75561f"
+  },
+  {
+   "ref": "3.3.13.4.a",
+   "section": "3.3.13.4",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "64ef81f8585e5c62"
+  },
+  {
+   "ref": "3.3.13.4.b",
+   "section": "3.3.13.4",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9c857401c2bfa19a"
+  },
+  {
+   "ref": "3.3.13.4.c",
+   "section": "3.3.13.4",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b35561a94d250db4"
+  },
+  {
+   "ref": "3.3.13.4.d",
+   "section": "3.3.13.4",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "66e9e37ecf5a8ea1"
+  },
+  {
+   "ref": "3.3.13.4.e",
+   "section": "3.3.13.4",
+   "kind": "skill",
+   "page": 67,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f52ff690396af691"
+  },
+  {
+   "ref": "3.3.13.5.a",
+   "section": "3.3.13.5",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f2d207b02ee4e402"
+  },
+  {
+   "ref": "3.3.13.5.b",
+   "section": "3.3.13.5",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b030daab5899fea3"
+  },
+  {
+   "ref": "3.3.13.5.c",
+   "section": "3.3.13.5",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7b484254168688d9"
+  },
+  {
+   "ref": "3.3.13.5.d",
+   "section": "3.3.13.5",
+   "kind": "skill",
+   "page": 68,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.13",
+    "3.3.13.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9437d30137a4793d"
+  },
+  {
+   "ref": "3.3.14.a",
+   "section": "3.3.14",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.14"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e765c8a73f54b141"
+  },
+  {
+   "ref": "3.3.14.b",
+   "section": "3.3.14",
+   "kind": "skill",
+   "page": 68,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.14"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8aa910489b73f665"
+  },
+  {
+   "ref": "3.3.15.a",
+   "section": "3.3.15",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.15"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3c355e8eb51fc59e"
+  },
+  {
+   "ref": "3.3.15.b",
+   "section": "3.3.15",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.15"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2c1fee504f1b2231"
+  },
+  {
+   "ref": "3.3.15.c",
+   "section": "3.3.15",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.15"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8bbcb6f181ee9207"
+  },
+  {
+   "ref": "3.3.15.d",
+   "section": "3.3.15",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.15"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "153117cb90cf19d1"
+  },
+  {
+   "ref": "3.3.15.e",
+   "section": "3.3.15",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.15"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "76309010cfd9dd51"
+  },
+  {
+   "ref": "3.3.15.f",
+   "section": "3.3.15",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.15"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1e24c7c1ba30128"
+  },
+  {
+   "ref": "3.3.15.g",
+   "section": "3.3.15",
+   "kind": "skill",
+   "page": 69,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.15"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d3776028b4ac5568"
+  },
+  {
+   "ref": "3.3.16.a",
+   "section": "3.3.16",
+   "kind": "content",
+   "page": 70,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.16"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b50a03304f12093d"
+  },
+  {
+   "ref": "3.3.16.b",
+   "section": "3.3.16",
+   "kind": "content",
+   "page": 70,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.16"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7c8078f944a3f488"
+  },
+  {
+   "ref": "3.3.16.c",
+   "section": "3.3.16",
+   "kind": "content",
+   "page": 70,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.16"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "74ed59016a55c5db"
+  },
+  {
+   "ref": "3.3.16.d",
+   "section": "3.3.16",
+   "kind": "content",
+   "page": 70,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.16"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c759e3c276415975"
+  },
+  {
+   "ref": "3.3.16.e",
+   "section": "3.3.16",
+   "kind": "skill",
+   "page": 70,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.16"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1243565aa059b9ee"
+  },
+  {
+   "ref": "3.3.16.f",
+   "section": "3.3.16",
+   "kind": "content",
+   "page": 70,
+   "skills": [],
+   "aLevelOnly": true,
+   "topic": [
+    "3.3",
+    "3.3.16"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b6ed6d070e742882"
+  }
+ ]
+}

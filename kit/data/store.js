@@ -5,6 +5,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { PLUS_ON_SALE } from "./billing.js";
 import { deviceId } from "./plan.js";
 import { canonicalSites, canonicalSite } from "../core/sites.js";
+import { savePromptSignup } from "../core/save-prompt.js";
 
 // a random UUID (the goals table needs one; older browsers without crypto.randomUUID get the same v4 format)
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
@@ -97,6 +98,7 @@ export class LocalStore {
   async logAttempt(a) { (this.mem.attempts ||= []).push(a); if (this.mem.attempts.length > 5000) this.mem.attempts.splice(0, this.mem.attempts.length - 5000); this.save(); return a; }
   async listAttempts(sinceDays = 400) { const t = Date.now() - sinceDays * 864e5; return (this.mem.attempts || []).filter((a) => Date.parse(a.at) >= t); }
   // the learning event ledger (supabase/migrations/20261113140000_learning_events.sql): append-only, newest kept
+  async logEvidence() { return null; }   // on this device the wallet reads packs and sessions directly (kit/wallet/evidence.js)
   async logEvent(e) { const row = { id: uid(), at: now(), ...e }; (this.mem.events ||= []).push(row); if (this.mem.events.length > 3000) this.mem.events.splice(0, this.mem.events.length - 3000); this.save(); return row; }
   async listEvents(limit = 500) { return [...(this.mem.events || [])].reverse().slice(0, limit); }
   async listActivity(sinceDays = 400) { const t = Date.now() - sinceDays * 864e5; return this.mem.activity.filter((a) => Date.parse(a.at) >= t); }
@@ -164,6 +166,7 @@ export class CloudStore {
       const method = s.user.app_metadata?.provider === "google" ? "google" : "email";
       const fresh = Date.now() - new Date(s.user.created_at || 0).getTime() < 10 * 60 * 1000;
       globalThis.gradifyConsent?.event(fresh ? "sign_up" : "login", { method });
+      if (fresh) savePromptSignup();   // a sign-up after a save prompt (kit/core/save-prompt.js)
     });
     return store;
   }
@@ -185,10 +188,36 @@ export class CloudStore {
   async signInWithEmail(email) {
     const { error } = await this.db.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname } });
     if (error) throw error;
+    // the funnel step between "clicked a button" and sign_up / login: an email link was sent (never the address)
+    globalThis.gradifyConsent?.event("signup_started", { method: "email" });
+  }
+  // Email + password, through Supabase's own calls: the password goes straight to Supabase and is never kept, logged
+  // or put in an analytics event. Sign-up asks for nothing else (name, school and exam board come later). When the
+  // project asks new accounts to confirm their email, there is no session yet: { confirm: true } says to check email.
+  async signUpWithPassword(email, password) {
+    globalThis.gradifyConsent?.event("signup_started", { method: "password" });
+    const { data, error } = await this.db.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + location.pathname } });
+    if (error) throw error;
+    if (data?.session) { globalThis.gradifyConsent?.event("sign_up", { method: "password" }); savePromptSignup(); }
+    return { confirm: !data?.session };
+  }
+  async signInWithPassword(email, password) {
+    const { error } = await this.db.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+  }
+  // Supabase's reset email. The link brings them back signed in to set a new password (updatePassword).
+  async resetPassword(email) {
+    const { error } = await this.db.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+    if (error) throw error;
+  }
+  async updatePassword(password) {
+    const { error } = await this.db.auth.updateUser({ password });
+    if (error) throw error;
   }
   async signInWithGoogle() {
     const p = await authProviders();
     if (!p.google) throw Object.assign(new Error(p.checked ? "Google sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Google sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
+    globalThis.gradifyConsent?.event("signup_started", { method: "google" });
     const { error } = await this.db.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
     if (error) throw error;
   }
@@ -322,6 +351,10 @@ export class CloudStore {
     try { const [row] = await this.q(this.db.from("learning_events").insert(e).select()); return row; }
     catch (err) { if (/learning_events|does not exist|schema cache/i.test(err.message || "")) { this._noLedger = true; return this._local().logEvent(e); } throw err; }
   }
+  // an evidence row (supabase/migrations/20261215120000_evidence_and_proof.sql). Best effort: before that migration, or if
+  // it fails, backfill_evidence() makes the same row later from the pack or session (same ref), so nothing is lost
+  async logEvidence(e) { try { await this.q(this.db.from("learning_events").insert(e)); } catch { /* back-filled later */ } }
+  async backfillEvidence() { try { return await this.q(this.db.rpc("backfill_evidence")); } catch { return null; } }
   async listEvents(limit = 500) {
     if (this._noLedger) return this._local().listEvents(limit);
     try { return await this.q(this.db.from("learning_events").select("*").order("at", { ascending: false }).limit(limit)); }

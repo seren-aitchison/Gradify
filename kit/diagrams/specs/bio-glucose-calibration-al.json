@@ -1,0 +1,163 @@
+{
+ "id": "bio-glucose-calibration-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 11: a glucose calibration curve",
+ "title": "A glucose calibration curve (AQA sample results)",
+ "caption": "AQA's sample results at 600 nm with qualitative Benedict's solution. Absorbance rises steeply at low glucose concentrations, then more slowly: 0.76 at 2.0, 1.00 at 4.0, 1.15 at 6.0, 1.22 at 8.0 and 1.39 at 10.0 mmol dm⁻³. An unknown with an absorbance of 1.19 reads off at about 7 mmol dm⁻³.",
+ "alt": "A graph of absorbance from 0 to 1.6 against glucose concentration from 0 to 10 mmol dm⁻³. Six points joined by straight lines: 0 at 0, 0.76 at 2, 1.00 at 4, 1.15 at 6, 1.22 at 8 and 1.39 at 10. The line rises steeply at first and then flattens.",
+ "description": [
+  "0.0 mmol dm⁻³: absorbance 0.00 (the blank).",
+  "2.0: 0.76. 4.0: 1.00. 6.0: 1.15.",
+  "8.0: 1.22. 10.0: 1.39.",
+  "The curve flattens at higher concentrations."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   1.6
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  [
+   0.4,
+   0.8,
+   1.2,
+   1.6
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "glucose concentration / mmol dm⁻³",
+  "absorbance"
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 0
+  },
+  {
+   "x": 2,
+   "y": 0.76
+  },
+  {
+   "x": 4,
+   "y": 1.0
+  },
+  {
+   "x": 6,
+   "y": 1.15
+  },
+  {
+   "x": 8,
+   "y": 1.22
+  },
+  {
+   "x": 10,
+   "y": 1.39
+  }
+ ],
+ "curves": [
+  {
+   "expr": "0+(x-0)*0.38",
+   "domain": [
+    0,
+    2
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "0.76+(x-2)*0.12",
+   "domain": [
+    2,
+    4
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "1.0+(x-4)*0.075",
+   "domain": [
+    4,
+    6
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "1.15+(x-6)*0.035",
+   "domain": [
+    6,
+    8
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "1.22+(x-8)*0.085",
+   "domain": [
+    8,
+    10
+   ],
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "0+(x-0)*0.38",
+   "x": 0,
+   "y": 0,
+   "name": "0.0 mmol dm⁻³: the blank, absorbance 0.00"
+  },
+  {
+   "type": "point",
+   "expr": "0+(x-0)*0.38",
+   "x": 2,
+   "y": 0.76,
+   "name": "2.0 mmol dm⁻³: absorbance 0.76"
+  },
+  {
+   "type": "point",
+   "expr": "0.76+(x-2)*0.12",
+   "x": 4,
+   "y": 1.0,
+   "name": "4.0 mmol dm⁻³: absorbance 1.00"
+  },
+  {
+   "type": "point",
+   "expr": "1.0+(x-4)*0.075",
+   "x": 6,
+   "y": 1.15,
+   "name": "6.0 mmol dm⁻³: absorbance 1.15"
+  },
+  {
+   "type": "point",
+   "expr": "1.15+(x-6)*0.035",
+   "x": 8,
+   "y": 1.22,
+   "name": "8.0 mmol dm⁻³: absorbance 1.22"
+  },
+  {
+   "type": "point",
+   "expr": "1.22+(x-8)*0.085",
+   "x": 10,
+   "y": 1.39,
+   "name": "10.0 mmol dm⁻³: absorbance 1.39"
+  }
+ ]
+}

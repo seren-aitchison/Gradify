@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-drug-testing",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Discovering and testing new drugs",
+ "title": "Testing a new drug",
+ "caption": "A new drug is first tested in the laboratory on cells, tissues and live animals. If it passes, clinical trials begin on healthy volunteers at very low doses, then on patients to find the best dose. Only then can it be approved.",
+ "alt": "Numbered picture panels joined by arrows: 1, new drug (made or extracted); 2, cells and tissues (preclinical, in the lab); 3, live animals (preclinical); 4, healthy volunteers (very low doses); 5, patients (find the optimum dose); 6, it works (safe and effective).",
+ "description": [
+  "A possible new drug is made by chemists, or extracted from a plant or microorganism.",
+  "Preclinical testing: the drug is tested on cells and tissues in a laboratory.",
+  "Preclinical testing continues on live animals.",
+  "Clinical trials begin: healthy volunteers are given very low doses to check it is safe.",
+  "If it is safe, further trials on patients find the optimum dose and whether it works.",
+  "If it is safe and effective, the drug can be approved for use."
+ ],
+ "template": "pic_drugTesting",
+ "labels": [
+  "new drug",
+  "cells and tissues",
+  "live animals",
+  "healthy volunteers",
+  "patients",
+  "it works"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

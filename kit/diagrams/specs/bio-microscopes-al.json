@@ -1,0 +1,28 @@
+{
+ "id": "bio-microscopes-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Microscopes, magnification and cell fractionation",
+ "title": "Optical, transmission and scanning electron microscopes",
+ "caption": "An optical microscope focuses light through glass lenses: resolution about 200 nm, living cells in colour. A TEM sends electrons through a thin section, focused by electromagnets: resolution about 0.1 nm, flat images of internal detail. An SEM scans electrons over a surface and collects them in a detector: 3-D surface images, resolution about 20 nm.",
+ "alt": "Three panels. A light microscope column with a bulb, glass lenses, a slide and an eye, above a coloured image of a cell. A TEM column with an electron gun, brown electromagnets, a thin section and a green screen, above a grey image of a cell's interior. An SEM column whose beam fans onto a solid specimen, with electrons going to a detector, above a textured 3-D surface image.",
+ "description": [
+  "Optical microscope.",
+  "TEM.",
+  "SEM."
+ ],
+ "template": "microscopesAL",
+ "labels": [
+  "optical microscope",
+  "TEM",
+  "SEM"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "temBest",
+   "text": "the TEM has the best resolution, then the SEM, then the optical microscope"
+  }
+ ]
+}

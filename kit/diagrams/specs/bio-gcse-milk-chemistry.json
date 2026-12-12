@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-milk-chemistry",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Temperature and the decay of milk",
+ "title": "Why the indicator changes colour",
+ "caption": "Lipase breaks down the fat in milk into fatty acids and glycerol. The fatty acids lower the pH, and cresol red changes from purple to yellow when the pH falls far enough.",
+ "alt": "Four boxes in a line: fat in milk; lipase breaks it into fatty acids and glycerol; the pH falls; cresol red turns from purple to yellow.",
+ "description": [
+  "The milk contains fat, and the sodium carbonate makes the mixture alkaline.",
+  "Lipase breaks the fat down into fatty acids and glycerol.",
+  "The fatty acids make the pH fall.",
+  "When the pH falls far enough, cresol red changes from purple to yellow."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "fat in milk",
+   "sub": "with alkaline sodium carbonate",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "lipase",
+   "sub": "fat → fatty acids + glycerol",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "pH falls",
+   "sub": "the fatty acids are acidic",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "purple → yellow",
+   "sub": "cresol red changes colour",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

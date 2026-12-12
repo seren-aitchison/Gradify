@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-hormone-route",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The endocrine system",
+ "title": "How a hormone works",
+ "caption": "A gland secretes a hormone straight into the blood. The blood carries it all round the body, but it only affects its target organ.",
+ "alt": "Numbered picture panels joined by arrows: 1, gland (secretes a hormone); 2, blood (carries it round); 3, target organ; 4, effect.",
+ "description": [
+  "An endocrine gland secretes a hormone.",
+  "The hormone passes directly into the blood, which carries it round the body.",
+  "It reaches its target organ.",
+  "The target organ responds."
+ ],
+ "template": "pic_hormoneRoute",
+ "labels": [
+  "gland",
+  "blood",
+  "target organ",
+  "effect"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

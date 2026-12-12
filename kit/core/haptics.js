@@ -5,9 +5,38 @@
 //    once for a tap, twice in quick succession for "complete", which feels like Apple Pay's confirmation.
 //    It fires reliably while it's part of a tap; after a long wait (an AI reply, a sync) iOS may stay silent.
 // Silent where neither is available, when the learner asks for reduced motion, or when they turn haptics off.
-const OFF = "gradify.haptics";
-const PATTERNS = { tap: 8, select: 12, success: [12, 40, 18], complete: [14, 70, 28], warn: [30, 50, 30], shuffle: [6, 30, 10], heavy: 22 };
-const IOS_TICKS = { tap: 1, select: 1, shuffle: 1, success: 2, complete: 2, warn: 3, heavy: 1 };
+const OFF = "gradify.haptics", PROFILE = "gradify.haptics.profile";
+// The haptic language (strategy minutes §23): one pattern per moment, the same every time, so the pattern is the app's
+// voice. Learners change the intensity (a profile), never the patterns. Older names map onto the moments.
+export const MOMENTS = {
+  swipe: { what: "Card swipe", ms: 6 },                                   // soft, quick tap
+  home: { what: "Opening Today", ms: [8, 90, 8] },                          // gentle double-tap: you're home
+  start: { what: "Starting a drill", ms: 14 },                              // single crisp click
+  correct: { what: "A right answer", ms: [6, 30, 10] },                     // light, rising tap
+  incorrect: { what: "A wrong answer", ms: 20 },                            // soft, low thud: acknowledges, never punishes
+  complete: { what: "Session complete", ms: [12, 60, 12, 60, 18] },         // three beats: the signature
+  saved: { what: "Saved for good", ms: [40, 30, 40] },                      // warm low hum: this is permanent
+  props: { what: "Props received", ms: [10, 120, 10] },                     // gentle pulse
+  milestone: { what: "A Momentum milestone", ms: 120 },                     // long, soft vibration
+  restart: { what: "Back after a gap", ms: 24 },                            // single warm tap: welcome back
+  winddown: { what: "Wind Down", ms: [30, 400, 30, 400, 30] },              // slow, warm pulse
+  pop: { what: "Puzzle complete", ms: 10 },                                 // a pop
+};
+const ALIAS = { tap: "swipe", light: "swipe", selection: "swipe", select: "start", success: "correct", warn: "incorrect", error: "incorrect", shuffle: "swipe", heavy: "saved" };
+// how strong: Soft shortens every buzz, Crisp is as designed, Warm lengthens them, Silent turns them off
+export const PROFILES = { soft: 0.55, crisp: 1, warm: 1.4, silent: 0 };
+const IOS_TICKS = { swipe: 1, home: 2, start: 1, correct: 1, incorrect: 1, complete: 3, saved: 2, props: 2, milestone: 1, restart: 1, winddown: 2, pop: 1 };
+
+export const hapticProfile = () => { try { const p = localStorage.getItem(PROFILE); if (p && p in PROFILES) return p; } catch { /* storage blocked */ } return typeof document !== "undefined" && document.documentElement.getAttribute("data-a-soft") === "on" ? "soft" : "crisp"; };
+export const setHapticProfile = (p) => { try { if (p in PROFILES) localStorage.setItem(PROFILE, p); } catch { /* storage blocked */ } };
+/** The vibration pattern for a moment at a profile: buzzes scaled (at least 4 ms), the gaps between them kept. Pure. */
+export function patternOf(kind, profile = "crisp") {
+  const m = MOMENTS[ALIAS[kind] || kind] || MOMENTS.swipe, k = PROFILES[profile] ?? 1;
+  if (!k) return 0;
+  const ms = Array.isArray(m.ms) ? m.ms : [m.ms];
+  const out = ms.map((v, i) => (i % 2 ? v : Math.max(4, Math.round(v * k))));
+  return out.length === 1 ? out[0] : out;
+}
 
 export const hapticsOn = () => { try { return localStorage.getItem(OFF) !== "off"; } catch { return true; } };
 export const setHaptics = (on) => { try { if (on) localStorage.removeItem(OFF); else localStorage.setItem(OFF, "off"); } catch { /* storage blocked */ } };
@@ -33,7 +62,9 @@ function iosTick() {
 export function haptic(kind = "tap") {
   if (!hapticsOn() || globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
   try {
-    if (canVibrate()) { navigator.vibrate(PATTERNS[kind] ?? PATTERNS.tap); return; }
-    if (isIOS()) { const n = IOS_TICKS[kind] ?? 1; iosTick(); for (let i = 1; i < n; i++) setTimeout(iosTick, i * 110); }
+    const profile = hapticProfile();
+    if (profile === "silent") return;
+    if (canVibrate()) { navigator.vibrate(patternOf(kind, profile)); return; }
+    if (isIOS()) { const n = IOS_TICKS[ALIAS[kind] || kind] ?? 1; iosTick(); for (let i = 1; i < n; i++) setTimeout(iosTick, i * 110); }
   } catch { /* not allowed here */ }
 }

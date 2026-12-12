@@ -1,0 +1,32 @@
+{
+ "id": "bio-ion-roles-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Water and inorganic ions",
+ "title": "Roles of inorganic ions",
+ "caption": "Inorganic ions are dissolved in the cytoplasm and body fluids. Each has a specific role: hydrogen ions set the pH, iron ions are part of haemoglobin, sodium ions are co-transported with glucose and amino acids, and phosphate ions are part of DNA and ATP.",
+ "alt": "A picture of a cell containing ions at the top, linked to pictures of: hydrogen ions and pH; iron ions in haemoglobin; sodium ions in co-transport; phosphate ions in DNA and ATP.",
+ "description": [
+  "Inorganic ions: dissolved in cytoplasm and body fluids.",
+  "Hydrogen ions: the more there are, the lower the pH.",
+  "Iron ions: part of haemoglobin, which carries oxygen.",
+  "Sodium ions: co-transported with glucose and amino acids.",
+  "Phosphate ions: part of DNA and of ATP."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_ionRolesAL",
+ "labels": [
+  "inorganic ions",
+  "hydrogen ions",
+  "iron ions",
+  "sodium ions",
+  "phosphate ions"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every ion is linked to the top panel"
+  }
+ ]
+}

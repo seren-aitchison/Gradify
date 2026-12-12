@@ -2,6 +2,11 @@
 export default `
 ## Physics of diagnostic imaging
 S: Diagnostic imaging uses waves and particles to see inside the body without cutting it open. Each modality, from X-rays and CT to MRI, ultrasound and nuclear medicine, exploits a different physical interaction and measures a different tissue property.
+LV: Year 3 · Foundation
+O: Identify the tissue property each imaging modality measures
+O: Calculate the contrast-to-noise ratio of a lesion assuming Poisson noise
+O: Explain the trade-offs between image quality, dose and scan time
+PRE: Medical imaging physics
 H: What each modality measures
 - **X-ray and CT**: attenuation of photons, which depends on electron density and atomic number. Best for bone, lung and contrast-filled vessels.
 - **MRI**: proton density and relaxation times (T_{1}, T_{2}) of hydrogen nuclei. Superb soft-tissue contrast.
@@ -22,6 +27,15 @@ X: A lesion gives 120 counts and background 100 counts per pixel. What is the CN
 > Quadrupling the counts gives 480 vs 400, σ = 20, CNR = 4: the CNR doubles
 K: Every imaging modality is a physical measurement; choosing one means choosing which tissue property you want to see.
 !: A sharper image is not always a better one. If noise rises with resolution, the CNR can fall and lesions become harder to see.
+T: Spatial resolution | The smallest separation at which two points can be told apart (CT about 0.5 mm, PET about 4 mm).
+T: Contrast-to-noise ratio | CNR = (difference in signal between tissues)/σ: what really sets whether a lesion is detectable.
+T: Poisson | Counting noise that falls relatively as 1/√N.
+SUM: Each modality exploits a different physical interaction and measures a different tissue property.
+SUM: The contrast-to-noise ratio, not sharpness alone, sets whether a lesion is detectable.
+SUM: Medical physicists optimise protocols so the image answers the clinical question at the lowest reasonable cost to the patient.
+EV: established | Each imaging modality exploits a different physical interaction and measures a different tissue property
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What tissue property does ultrasound image? | Changes in acoustic impedance, which produce reflections.
 Q: How does Poisson noise scale with the number of counts N? | As √N, so the relative noise falls as 1/√N.
 M1#physics-u35-01-q1: Which modality shows function rather than anatomy? | PET | Plain X-ray | CT without contrast | Ultrasound B-mode | PET maps where a metabolic tracer accumulates.
@@ -29,6 +43,12 @@ M2#physics-u35-01-q2: Detectability of a lesion is best described by: | Contrast
 
 ## X-ray production and imaging
 S: X-rays are produced when fast electrons strike a metal target, creating a continuous bremsstrahlung spectrum topped with characteristic lines. Passing through the body, they are attenuated by different amounts, and the transmitted pattern forms a shadow image.
+LV: Year 3 · Application
+O: Describe how an X-ray tube produces bremsstrahlung and characteristic lines
+O: Calculate the maximum photon energy and minimum wavelength for a tube voltage
+O: Explain how the photoelectric effect and Compton scattering affect image contrast
+PRE: Physics of diagnostic imaging
+PRE: X-rays
 H: The X-ray tube
 - A heated tungsten filament (cathode) emits electrons by thermionic emission.
 - A tube voltage of 25–150 kV accelerates them to a tungsten (or molybdenum for mammography) anode.
@@ -51,6 +71,15 @@ X: Soft tissue has μ = 0.2 cm^{-1} at 60 keV. What fraction is transmitted thro
 > I/I_{0} = e^{−0.2 × 20} = e^{−4} ≈ 0.018, about 2%
 K: Image contrast comes from differences in μ, which depends strongly on Z through the photoelectric effect.
 !: Raising kV improves penetration but reduces contrast, because the photoelectric effect falls steeply with energy.
+T: Bremsstrahlung | Continuous X-ray spectrum from decelerated electrons, up to E_{max} = eV.
+T: Photoelectric effect | Absorption dominant at low energy with probability ∝ Z^{3}/E^{3}, giving strong bone–soft tissue contrast.
+T: Anti-scatter grid | Lead strips that absorb most scattered photons before they reach the detector.
+SUM: X-rays are produced when fast electrons strike a metal target, giving bremsstrahlung topped with characteristic lines.
+SUM: Only about 1% of the electron energy becomes X-rays; the rest is heat.
+SUM: Raising kV improves penetration but reduces contrast because the photoelectric effect falls steeply with energy.
+EV: established | X-rays are produced when fast electrons strike a metal target, creating a continuous bremsstrahlung spectrum topped with characteristic lines
+SRC: OpenStax, College Physics 2e, section 30.4 "X Rays: Atomic Origins and Applications" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/30-4-x-rays-atomic-origins-and-applications
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What fraction of electron energy in an X-ray tube becomes X-rays? | About 1%; the rest is heat.
 Q: Why is bone so visible on X-ray images? | Its higher atomic number (calcium) strongly increases photoelectric absorption, which scales as Z^{3}.
 M1#physics-u35-02-q1: The maximum photon energy from an 80 kV tube is: | 80 keV | 40 keV | 160 keV | 8 keV | E_{max} = eV.
@@ -59,6 +88,11 @@ M3#physics-u35-02-q3: Mammography uses low kV because: | Photoelectric contrast 
 
 ## Computed tomography
 S: Computed tomography rotates an X-ray source and detector around the patient, measuring attenuation along thousands of lines. A computer reconstructs a cross-sectional map of attenuation, removing the overlapping shadows that limit plain radiographs.
+LV: Year 3 · Application
+O: Explain how CT measures line integrals of attenuation and reconstructs a cross-section
+O: Calculate the Hounsfield units of a tissue from its attenuation coefficient
+O: Describe how windowing and dose reduction methods are used
+PRE: X-ray production and imaging
 H: How CT works
 - A fan or cone beam passes through the patient to a curved array of detectors.
 - The gantry rotates in ~0.25–0.5 s; the table moves through for helical (spiral) scanning.
@@ -76,6 +110,15 @@ X: A tissue has μ = 0.209 cm^{-1}; water has 0.200 cm^{-1} and air ≈ 0. What 
 > That is typical of soft tissue such as liver
 K: CT turns many projections into a map of attenuation coefficients, expressed in Hounsfield units.
 !: HU values depend on beam energy and calibration; they are not universal constants of the tissue.
+T: Hounsfield units | HU = 1000 × (μ − μ_{water})/(μ_{water} − μ_{air}); air −1000, water 0.
+T: Windowing | Mapping a chosen HU range onto the display greyscale, such as lung or bone windows.
+T: Helical | Spiral scanning in which the table moves through the rotating gantry.
+SUM: CT rotates an X-ray source and detector to measure attenuation along thousands of lines.
+SUM: Reconstruction recovers a map of attenuation coefficients expressed in Hounsfield units.
+SUM: A typical chest CT gives about 5–7 mSv, and newer methods cut dose.
+EV: established | A computer reconstructs a cross-sectional map of attenuation from X-ray measurements along thousands of lines
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is the HU of water and air? | Water 0, air −1000.
 Q: What does helical CT mean? | The table moves continuously while the gantry rotates, so the beam traces a spiral through the patient.
 M1#physics-u35-03-q1: Fat has a Hounsfield value of roughly: | −100 | +100 | 0 | −1000 | Fat attenuates slightly less than water.
@@ -83,6 +126,11 @@ M2#physics-u35-03-q2: Each CT detector reading measures: | A line integral of μ
 
 ## Magnetic resonance imaging
 S: Magnetic resonance imaging uses a strong magnetic field and radiofrequency pulses to make hydrogen nuclei in the body emit signals. Magnetic field gradients encode position, and differences in relaxation times give exceptional soft-tissue contrast without ionising radiation.
+LV: Year 3 · Application
+O: Calculate the Larmor frequency of protons in a given field
+O: Explain T_{1} and T_{2} relaxation and how they give image contrast
+O: Describe how gradients encode position in k-space
+PRE: Nuclear magnetic resonance
 H: Nuclear magnetic resonance
 - Protons have spin; in a field B_{0} they precess at the Larmor frequency.
 - A slight excess align with the field, giving a net magnetisation M along B_{0}.
@@ -105,6 +153,15 @@ X: After a 90° pulse, a tissue has T_{2} = 80 ms. What fraction of signal remai
 > e^{−80/80} = e^{−1} ≈ 0.37
 K: MRI signal comes from precessing proton magnetisation, and contrast comes from T_{1}, T_{2} and proton density.
 !: T_{2} is always shorter than or equal to T_{1}; T_{2}* is shorter still.
+T: Larmor frequency | The precession frequency f = (γ/2π)B_{0}, 42.58 MHz T^{-1} for protons.
+T: Spin–lattice | T_{1} relaxation: recovery of longitudinal magnetisation.
+T: Spin–spin | T_{2} relaxation: decay of transverse magnetisation from dephasing.
+SUM: MRI uses a strong magnetic field and RF pulses to make hydrogen nuclei emit signals.
+SUM: Gradients encode position in k-space, and differences in T_{1}, T_{2} and proton density give soft-tissue contrast.
+SUM: The static field pulls ferromagnetic objects violently, but MRI involves no ionising radiation.
+EV: established | MRI uses a strong magnetic field and radiofrequency pulses to make hydrogen nuclei emit signals, with magnetic field gradients encoding position
+SRC: OpenStax, College Physics 2e, section 22.11 "More Applications of Magnetism" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/22-11-more-applications-of-magnetism
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What does a 180° refocusing pulse undo? | Dephasing from static field inhomogeneities, recovering a spin echo.
 Q: Which appears bright on a T_{2}-weighted image, fat or fluid? | Fluid (long T_{2}), such as CSF and oedema.
 M1#physics-u35-04-q1: The proton Larmor frequency at 1.5 T is about: | 64 MHz | 42.58 MHz | 128 MHz | 1.5 GHz | 42.58 × 1.5 ≈ 63.9 MHz.
@@ -113,6 +170,12 @@ M3#physics-u35-04-q3: MRI position encoding uses: | Magnetic field gradients | R
 
 ## Nuclear medicine
 S: Nuclear medicine images and treats disease using radioactive tracers given to the patient. The tracer follows a biological pathway, so the emitted radiation reveals function such as blood flow, bone turnover, thyroid uptake or cancer metabolism.
+LV: Year 3 · Application
+O: Describe the properties of an ideal imaging radionuclide such as technetium-99m
+O: Calculate the effective half-life from physical and biological half-lives
+O: Explain how a gamma camera locates gamma rays
+PRE: Physics of diagnostic imaging
+PRE: Decay chains and half-life
 H: Radiopharmaceuticals
 - A radionuclide attached to a carrier molecule that targets an organ or process.
 - **Technetium-99m**: the workhorse; 140 keV gamma, 6 h half-life, produced on site from a molybdenum-99 generator.
@@ -134,6 +197,15 @@ X: 600 MBq of Tc-99m is prepared. What remains after 12 h?
 > Two half-lives: 600/4 = 150 MBq
 K: Nuclear medicine images physiology: where the tracer goes, and how fast it gets there and leaves.
 !: Effective half-life is always shorter than both the physical and biological half-lives.
+T: Effective half-life | 1/T_{eff} = 1/T_{phys} + 1/T_{bio}; always shorter than both.
+T: Collimator | A lead device admitting only photons travelling in chosen directions.
+T: Theranostics | Pairing an imaging isotope and a therapy isotope on the same targeting molecule.
+SUM: Nuclear medicine uses radioactive tracers that follow biological pathways, revealing function.
+SUM: Technetium-99m is the workhorse, with a 140 keV gamma and a 6 h half-life.
+SUM: Unsealed-source therapy uses beta or alpha emitters that deposit energy locally.
+EV: established | Nuclear medicine images disease using radioactive tracers that follow a biological pathway
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why is Tc-99m so widely used? | Ideal 140 keV gamma, 6 h half-life, no beta emission, and it is made on site from a Mo-99 generator.
 Q: What does a gamma camera collimator do? | It passes only photons travelling in set directions, so each event's position is meaningful.
 M1#physics-u35-05-q1: The effective half-life when T_{phys} = T_{bio} = 4 h is: | 2 h | 4 h | 8 h | 1 h | 1/T = 1/4 + 1/4.
@@ -141,6 +213,11 @@ M2#physics-u35-05-q2: Iodine-131 therapy targets the: | Thyroid | Liver | Brain 
 
 ## Positron emission tomography
 S: Positron emission tomography detects pairs of 511 keV photons from positron annihilation. Because the photons fly apart in opposite directions, coincidence detection pins each decay to a line, building quantitative 3D maps of metabolism and receptor binding.
+LV: Year 3 · Application
+O: Explain how coincidence detection of 511 keV photons defines a line of response
+O: Calculate the time-of-flight localisation along the line
+O: Calculate the standardised uptake value of a tumour
+PRE: Nuclear medicine
 H: The physics
 - A proton-rich nuclide (^{18}F, ^{11}C, ^{68}Ga, ^{82}Rb) emits a positron.
 - The positron travels ~1 mm (range depends on energy), then annihilates with an electron.
@@ -162,6 +239,15 @@ X: A tumour has 15 kBq mL^{-1}; 350 MBq is injected into a 70 kg patient. What i
 > SUV = 15/5 = 3
 K: PET's coincidence detection gives electronic collimation, making it far more sensitive than single-photon imaging.
 !: Attenuation correction is essential. Both photons must escape, so the total path through the body matters, and an uncorrected image under-represents deep structures.
+T: Line of response | The line joining two detectors that register annihilation photons within the coincidence window.
+T: Time of flight | Using the arrival-time difference to localise the event along the line: Δx = cΔt/2.
+T: SUV | Standardised uptake value: tissue concentration divided by injected activity per mass.
+SUM: PET detects pairs of 511 keV photons from positron annihilation flying apart in opposite directions.
+SUM: Coincidence detection gives electronic collimation, making PET far more sensitive than single-photon imaging.
+SUM: FDG is taken up like glucose, so many cancers and active brain regions light up.
+EV: established | PET detects pairs of 511 keV photons from positron annihilation, and coincidence detection pins each decay to a line
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why are PET photons 511 keV? | Each carries the rest energy of an electron (or positron), m_{e}c^{2} = 511 keV.
 Q: Why does FDG accumulate in many tumours? | Tumours consume lots of glucose; FDG is trapped after phosphorylation.
 M1#physics-u35-06-q1: Time-of-flight PET improves: | Localisation along the line of response | Positron range | Photon energy | Half-life | Arrival-time difference narrows the event's position.
@@ -169,6 +255,11 @@ M2#physics-u35-06-q2: PET attenuation correction is usually derived from: | A CT
 
 ## Single-photon emission computed tomography
 S: Single-photon emission computed tomography rotates gamma cameras around the patient to build 3D images from single gamma photons. It is cheaper and more widely available than PET, and it is central to cardiac perfusion, bone and brain imaging.
+LV: Year 3 · Application
+O: Describe how SPECT builds 3D images with rotating gamma cameras
+O: Estimate collimator resolution from hole width, length and distance
+O: Compare SPECT with PET in sensitivity and availability
+PRE: Positron emission tomography
 H: How SPECT works
 - One to three gamma camera heads rotate around the patient, acquiring projections every few degrees.
 - Collimators determine where photons come from; they also absorb most photons, limiting sensitivity.
@@ -187,6 +278,15 @@ X: Holes 1.5 mm wide, 25 mm long; source 100 mm away. Estimate collimator resolu
 > At 200 mm it becomes 1.5 × 9 = 13.5 mm
 K: SPECT trades PET's sensitivity for availability and a wide range of long-lived tracers.
 !: Keep the camera close to the patient; resolution worsens rapidly with distance.
+T: Parallel-hole collimators | Collimators in which longer, narrower holes sharpen the image but pass fewer photons.
+T: OSEM | An iterative reconstruction algorithm used in SPECT.
+T: CZT | Cadmium zinc telluride semiconductor detectors with better energy resolution.
+SUM: SPECT rotates gamma cameras around the patient to build 3D images from single gamma photons.
+SUM: Collimators limit sensitivity, and resolution worsens rapidly with distance from the collimator.
+SUM: SPECT trades PET's sensitivity for availability and a wide range of long-lived tracers.
+EV: established | SPECT rotates gamma cameras around the patient to build 3D images from single gamma photons
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why is SPECT less sensitive than PET? | It needs physical collimators that absorb most photons, whereas PET uses coincidence timing.
 Q: What is a typical SPECT tracer for cardiac perfusion? | Tc-99m sestamibi (or tetrofosmin).
 M1#physics-u35-07-q1: Making collimator holes longer will: | Improve resolution but lower sensitivity | Raise both | Lower both | Change photon energy | Fewer oblique photons get through.
@@ -194,6 +294,12 @@ M2#physics-u35-07-q2: CZT detectors offer: | Better energy resolution | Positron
 
 ## Ultrasound imaging
 S: Ultrasound imaging sends short pulses of high-frequency sound into the body and listens for echoes from tissue boundaries. Timing gives depth, echo strength gives brightness, and the whole process is safe, cheap, portable and fast enough to watch the heart beat.
+LV: Year 3 · Application
+O: Calculate echo depth from round-trip time
+O: Calculate the intensity reflection coefficient at a boundary from acoustic impedances
+O: Explain the trade-off between frequency, resolution and penetration
+PRE: Ultrasound
+PRE: Acoustic impedance
 H: Sound in tissue
 - Clinical frequencies 2–15 MHz (up to 50 MHz for skin and eyes).
 - Average speed in soft tissue c ≈ 1540 m s^{-1}; the scanner assumes this value.
@@ -214,6 +320,15 @@ X: Find the intensity reflected at a soft tissue (Z = 1.63 MRayl) and bone (Z = 
 > About 43% is reflected, which is why bone casts acoustic shadows
 K: Ultrasound images are maps of echoes: impedance changes and their depths, assuming c = 1540 m s^{-1}.
 !: Air and bone block ultrasound almost completely, so the lungs and adult brain are hard to image.
+T: Acoustic impedance | Z = ρc; changes in it at boundaries produce echoes.
+T: Time-gain compensation | Amplification of later, deeper echoes.
+T: B-mode | Brightness images built by electronic beam steering and focusing.
+SUM: Ultrasound imaging sends short pulses into the body and listens for echoes from tissue boundaries.
+SUM: Timing gives depth assuming c = 1540 m s^{-1}; higher frequency gives better resolution but less penetration.
+SUM: Air and bone block ultrasound almost completely, so coupling gel removes air.
+EV: established | Ultrasound imaging sends short pulses of high-frequency sound into the body and listens for echoes from tissue boundaries
+SRC: OpenStax, College Physics 2e, section 17.7 "Ultrasound" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why is coupling gel used? | It removes air between transducer and skin; a tissue–air boundary would reflect nearly all the sound.
 Q: What trade-off governs the choice of frequency? | Higher frequency gives better resolution but more attenuation, so less penetration.
 M1#physics-u35-08-q1: An echo arrives 130 μs after the pulse. Depth is about: | 10 cm | 20 cm | 5 cm | 1 cm | d = 1540 × 130 μs / 2.
@@ -222,6 +337,12 @@ M3#physics-u35-08-q3: Imaging a thyroid near the skin would best use: | 12 MHz |
 
 ## Doppler ultrasound
 S: Doppler ultrasound measures the frequency shift of echoes from moving blood cells to find how fast and in which direction blood flows. It diagnoses narrowed arteries, leaky heart valves, clots and fetal wellbeing.
+LV: Year 3 · Application
+O: Use the Doppler equation to calculate blood speed from the frequency shift
+O: Compare continuous wave, pulsed, colour and power Doppler
+O: Estimate the pressure gradient across a stenosed valve with the simplified Bernoulli equation
+PRE: Ultrasound imaging
+PRE: Doppler effect
 H: The Doppler equation
 - Moving red cells shift the echo frequency; the transducer is both source and receiver, so the shift is doubled.
 - Only the velocity component along the beam counts, giving a cos θ factor.
@@ -243,6 +364,16 @@ X: Jet velocity through a stenosed aortic valve is 4 m s^{-1}. Estimate the pres
 > ΔP ≈ 4 × 16 = 64 mmHg, a severe stenosis
 K: The Doppler shift measures velocity along the beam; angle matters as much as frequency.
 !: Pulsed Doppler aliases if the shift exceeds PRF/2; high-velocity jets wrap around and look like reverse flow.
+T: Doppler shift | Δf = 2f_{0}v cos θ/c for echoes from moving blood cells.
+T: Aliasing | Wrap-around in pulsed Doppler when the shift exceeds PRF/2.
+T: Stenosis | A narrowing that speeds up flow, graded by peak velocity.
+SUM: Doppler ultrasound measures the frequency shift of echoes from moving blood cells.
+SUM: Only the velocity component along the beam counts, so angle matters as much as frequency.
+SUM: The simplified Bernoulli equation ΔP ≈ 4v^{2} estimates pressure gradients across heart valves.
+EV: established | Doppler ultrasound measures the frequency shift of echoes from moving blood cells to find how fast and in which direction blood flows
+SRC: OpenStax, College Physics 2e, section 17.7 "Ultrasound" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound
+SRC: OpenStax, College Physics 2e, section 17.4 "Doppler Effect and Sonic Booms" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What do red and blue mean in colour Doppler? | By convention, red is flow towards the transducer and blue away (not arterial vs venous).
 Q: Why does the Doppler shift fall at 90° insonation? | cos 90° = 0, so there is no velocity component along the beam.
 M1#physics-u35-09-q1: Doubling the transmit frequency makes the Doppler shift: | Double | Halve | Unchanged | Quadruple | Δf ∝ f_{0}.
@@ -250,6 +381,11 @@ M2#physics-u35-09-q2: Continuous-wave Doppler cannot give: | Depth of the moving
 
 ## Radiation therapy
 S: Radiation therapy uses ionising radiation to kill cancer cells by damaging their DNA, while sparing normal tissue as much as possible. About half of all cancer patients receive it, and modern techniques shape dose to the tumour with millimetre accuracy.
+LV: Year 3 · Foundation
+O: Explain how ionising radiation kills cells through DNA double-strand breaks
+O: Compare external beam, proton, brachytherapy and radionuclide approaches
+O: Describe how IMRT, image guidance and fractionation spare normal tissue
+PRE: Radiation biology
 H: How radiation kills cells
 - Ionisation breaks DNA directly or via free radicals from water (indirect action, about two thirds of damage for photons).
 - Double-strand breaks are the lethal lesions; cells die mainly when they next try to divide.
@@ -270,6 +406,15 @@ X: A course gives 60 Gy in 30 fractions, five per week. How long does it take?
 > 30/5 = 6 weeks, at 2 Gy per fraction
 K: Radiotherapy succeeds by delivering a lethal dose to the tumour while keeping normal-tissue dose below tolerance.
 !: Megavoltage photon beams deposit maximum dose a centimetre or more below the skin (build-up), which spares skin. This is a benefit, not a fault.
+T: Bragg peak | The depth at which protons and carbon ions deposit most dose, with little exit dose.
+T: IMRT | Intensity-modulated radiotherapy, which shapes dose with multileaf collimators.
+T: PTV | Planning target volume: the CTV plus a margin for motion and setup.
+SUM: Radiation therapy kills cancer cells by damaging their DNA while sparing normal tissue as much as possible.
+SUM: Modern techniques shape dose to the tumour with millimetre accuracy.
+SUM: Fractions let normal tissues repair sublethal damage better than many tumours.
+EV: established | Radiation therapy uses ionising radiation to kill cancer cells by damaging their DNA, while sparing normal tissue as much as possible
+SRC: OpenStax, College Physics 2e, section 32.3 "Therapeutic Uses of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-3-therapeutic-uses-of-ionizing-radiation
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: Why are hypoxic tumour cells radioresistant? | Oxygen fixes radiation damage to DNA; without it, more damage is repaired.
 Q: What is the PTV? | The planning target volume: the clinical target plus a margin for motion and setup error.
 M1#physics-u35-10-q1: The lethal DNA lesion in radiotherapy is mainly the: | Double-strand break | Single base change | Methylation | Single-strand break | Double-strand breaks are hard to repair correctly.
@@ -277,6 +422,11 @@ M2#physics-u35-10-q2: Protons are attractive because of the: | Bragg peak | Phot
 
 ## Ionising radiation dosimetry
 S: Dosimetry measures and calculates how much energy ionising radiation deposits in matter and what that means biologically. Absorbed dose, equivalent dose and effective dose each answer a different question, and mixing them up is a classic error.
+LV: Year 3 · Application
+O: Distinguish absorbed dose, equivalent dose and effective dose
+O: Calculate absorbed dose and equivalent dose using radiation weighting factors
+O: Describe how ionisation chambers and other dosimeters measure dose
+PRE: Radiation therapy
 H: Quantities
 - **Absorbed dose** D: energy per unit mass, in gray (1 Gy = 1 J kg^{-1}).
 - **Equivalent dose** H = w_{R} D, in sievert: weights radiation type (photons and electrons 1, protons 2, alpha 20, neutrons 2.5–20 depending on energy).
@@ -298,6 +448,15 @@ X: Lungs receive 10 mGy from alpha particles. What is the equivalent dose and it
 > Contribution = 0.12 × 200 = 24 mSv
 K: Gray measures energy; sievert estimates risk. Use Gy for radiotherapy and deterministic effects, Sv for protection.
 !: Effective dose is for populations and comparisons, not for estimating an individual patient's precise risk.
+T: Absorbed dose | Energy per unit mass, in gray (1 Gy = 1 J kg^{-1}).
+T: Equivalent dose | H = w_{R}D in sievert, weighting radiation type.
+T: Effective dose | E = Σw_{T}H_{T}, weighting organ sensitivity to estimate whole-body stochastic risk.
+SUM: Absorbed dose, equivalent dose and effective dose each answer a different question.
+SUM: Gray measures energy; sievert estimates risk.
+SUM: Effective dose is for populations and comparisons, not an individual patient's precise risk.
+EV: established | Absorbed dose, equivalent dose and effective dose each answer a different question
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What is 1 Gy? | 1 joule of energy absorbed per kilogram.
 Q: What is the radiation weighting factor for alpha particles? | 20.
 M1#physics-u35-11-q1: An effective dose of 8 mSv is typical of: | A CT abdomen | A chest X-ray | A dental X-ray | A day of background | CT gives several mSv.
@@ -305,6 +464,11 @@ M2#physics-u35-11-q2: Equivalent dose accounts for: | Radiation type | Organ sen
 
 ## Radiation protection
 S: Radiation protection keeps exposures to patients, staff and the public as low as reasonably achievable while allowing the benefits of radiation. It rests on three principles, justification, optimisation and dose limits, and three practical tools: time, distance and shielding.
+LV: Year 3 · Application
+O: State the principles of justification, optimisation and dose limits
+O: Use the inverse square law and half-value layers to calculate dose reduction
+O: Explain why dose limits do not apply to patients
+PRE: Ionising radiation dosimetry
 H: The principles
 - **Justification**: an exposure must do more good than harm.
 - **Optimisation (ALARA)**: keep doses as low as reasonably achievable, using diagnostic reference levels for patients.
@@ -326,6 +490,15 @@ X: Lead has an HVL of 0.25 mm at 80 kV. What fraction passes 0.5 mm apron lead?
 > In practice, scatter is lower energy and the apron stops >90%
 K: Doubling your distance from a source cuts dose rate to a quarter; distance is often the cheapest protection.
 !: Dose limits do not apply to patients; their exposures are controlled by justification and optimisation.
+T: ALARA | Keeping doses as low as reasonably achievable.
+T: Half-value layer | The thickness of shielding that halves intensity.
+T: Linear no-threshold | The model assuming risk ∝ dose even at low doses, about 5% fatal cancer risk per Sv.
+SUM: Radiation protection rests on justification, optimisation and dose limits.
+SUM: Time, distance and shielding are the practical tools; doubling distance cuts dose rate to a quarter.
+SUM: Dose limits apply to workers and the public, not to patients.
+EV: established | Radiation protection rests on justification, optimisation and dose limits, with time, distance and shielding as practical tools
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What is the annual effective dose limit for the public? | 1 mSv (excluding natural background and medical exposures).
 Q: What does ALARA stand for? | As low as reasonably achievable.
 M1#physics-u35-12-q1: Tripling distance from a point source changes dose rate by: | 1/9 | 1/3 | 1/6 | 3 | Inverse square.
@@ -334,6 +507,12 @@ M3#physics-u35-12-q3: The occupational effective dose limit is: | 20 mSv per yea
 
 ## Medical accelerators
 S: Medical linear accelerators accelerate electrons to several MeV using microwaves, then turn them into therapeutic X-ray beams or use them directly. Cyclotrons and synchrotrons accelerate protons and ions for particle therapy and make PET isotopes.
+LV: Year 3 · Application
+O: Describe how a linac accelerates electrons and produces megavoltage X-rays
+O: Calculate the practical range of an electron beam in water
+O: Calculate the cyclotron frequency for protons
+PRE: Radiation therapy
+PRE: Particle accelerators
 H: The linac
 - An electron gun injects electrons into a waveguide powered by a magnetron or klystron at ~3 GHz (S-band).
 - The microwave field accelerates bunches to 4–25 MeV over ~1 m.
@@ -355,6 +534,15 @@ X: Proton cyclotron frequency at B = 3 T?
 > f = (1.6 × 10^{-19} × 3)/(2π × 1.67 × 10^{-27}) ≈ 46 MHz
 K: Linacs make megavoltage X-rays by stopping fast electrons in a target; cyclotrons accelerate protons for therapy and isotope production.
 !: "6 MV" describes the accelerating potential; the photon spectrum is continuous with a mean energy about a third of the maximum.
+T: Linac | A linear accelerator using microwaves at about 3 GHz to accelerate electrons to 4–25 MeV.
+T: Percentage depth dose | The dose at depth relative to the maximum; about 67% at 10 cm for 6 MV.
+T: Cyclotron | An accelerator using a fixed field and alternating voltage, reaching about 230 MeV for protons.
+SUM: Linacs make megavoltage X-rays by stopping fast electrons in a target.
+SUM: Electron beams have a practical range in cm of about E (MeV)/2 with a sharp fall-off.
+SUM: Cyclotrons accelerate protons for therapy and make PET isotopes.
+EV: established | Medical linear accelerators accelerate electrons to several MeV using microwaves, then turn them into therapeutic X-ray beams
+SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators and Detectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors
+SRC: OpenStax, College Physics 2e, section 32.3 "Therapeutic Uses of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-3-therapeutic-uses-of-ionizing-radiation
 Q: What produces the microwaves in a linac? | A magnetron or klystron, at about 3 GHz.
 Q: What does the multileaf collimator do? | Its many tungsten leaves shape the field to the tumour outline and modulate intensity.
 M1#physics-u35-13-q1: A 9 MeV electron beam has a practical range of about: | 4.5 cm | 9 cm | 18 cm | 1 cm | E/2.
@@ -362,6 +550,11 @@ M2#physics-u35-13-q2: Medical PET isotopes are usually made in: | A cyclotron | 
 
 ## Brachytherapy
 S: Brachytherapy places sealed radioactive sources inside or next to a tumour, delivering a high dose locally with a steep fall-off that spares surrounding tissue. It is used for prostate, cervical, breast, skin and eye cancers.
+LV: Year 3 · Application
+O: Compare permanent LDR implants and HDR afterloading
+O: Use the inverse square law to estimate dose rate near a source
+O: Calculate the total dose from a permanent implant that fully decays
+PRE: Radiation therapy
 H: Techniques
 - **Permanent implants (low dose rate, LDR)**: iodine-125 seeds (59 days, ~28 keV) or palladium-103 left in the prostate.
 - **High dose rate (HDR) afterloading**: an iridium-192 source (74 days, mean ~380 keV) on a cable steps through catheters under remote control; staff are outside the room.
@@ -381,6 +574,15 @@ X: An I-125 implant initially delivers 7 cGy h^{-1}. What is the total dose if a
 > ≈ 14 400 cGy ≈ 144 Gy
 K: Brachytherapy's steep 1/r^{2} fall-off gives dose concentration that external beams struggle to match.
 !: A positioning error of a few millimetres changes dose substantially because the gradient is so steep.
+T: Afterloading | Remote stepping of a source such as iridium-192 through catheters, with staff outside the room.
+T: Dwell times | Times at each source position that shape the dose.
+T: TG-43 | The AAPM formalism for brachytherapy dose calculations.
+SUM: Brachytherapy places sealed sources inside or next to a tumour, delivering a high local dose.
+SUM: The steep 1/r^{2} fall-off concentrates dose and spares surrounding tissue.
+SUM: Because the gradient is so steep, a few millimetres' positioning error changes dose substantially.
+EV: established | Brachytherapy places sealed radioactive sources inside or next to a tumour, delivering a high dose locally with a steep fall-off
+SRC: OpenStax, College Physics 2e, section 32.3 "Therapeutic Uses of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-3-therapeutic-uses-of-ionizing-radiation
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What isotope is used in most HDR afterloaders? | Iridium-192.
 Q: What is afterloading? | Placing empty applicators first, then sending the source in remotely, which reduces staff exposure.
 M1#physics-u35-14-q1: Permanent prostate seeds commonly contain: | Iodine-125 | Cobalt-60 | Caesium-137 | Fluorine-18 | Low-energy, ~59-day half-life.
@@ -388,6 +590,11 @@ M2#physics-u35-14-q2: Total dose from a permanent implant is: | Initial dose rat
 
 ## Radiobiological modelling
 S: Radiobiological models predict how cells, tumours and normal tissues respond to radiation dose, dose per fraction and time. The linear-quadratic model and biologically effective dose let clinicians compare and design fractionation schedules.
+LV: Year 3 · Evaluation
+O: Use the linear-quadratic model and α/β ratio to describe cell survival
+O: Calculate BED and EQD_{2} to compare fractionation schedules
+O: Evaluate the limits of the LQ model at high doses per fraction
+PRE: Brachytherapy
 H: Cell survival
 - Survival fraction falls exponentially with dose, curving downwards at higher doses.
 - The **linear-quadratic (LQ) model**: one track (αD) and two-track (βD^{2}) lethal damage.
@@ -412,6 +619,15 @@ X: What is EQD_{2} for 36.25 Gy in 5 fractions (prostate, α/β = 1.5)?
 > EQD_{2} = 211/(1 + 2/1.5) = 211/2.33 ≈ 90.6 Gy
 K: BED lets you compare schedules: larger fractions hit low α/β tissues harder.
 !: LQ parameters come from limited data with big uncertainties; treat outputs as guides, not exact predictions.
+T: α/β ratio | The dose at which linear and quadratic components are equal: ~10 Gy for tumours, ~3 Gy for late-reacting tissues.
+T: BED | Biologically effective dose, nd(1 + d/(α/β)).
+T: Repopulation | Growth of tumour cells during treatment, which is why gaps hurt.
+SUM: The linear-quadratic model and BED let clinicians compare and design fractionation schedules.
+SUM: Larger fractions hit low α/β tissues harder.
+SUM: LQ parameters have big uncertainties, so outputs are guides, not exact predictions.
+EV: established | The linear-quadratic model and biologically effective dose let clinicians compare and design fractionation schedules
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: Which tissue type has low α/β? | Late-reacting normal tissues (about 3 Gy) and prostate cancer (about 1.5 Gy).
 Q: Name the four Rs of radiobiology. | Repair, repopulation, reoxygenation, redistribution.
 M1#physics-u35-15-q1: BED for 10 × 3 Gy with α/β = 10 is: | 39 Gy | 30 Gy | 60 Gy | 33 Gy | 30 × (1 + 0.3).
@@ -419,6 +635,12 @@ M2#physics-u35-15-q2: Treatment gaps mainly hurt outcomes through: | Tumour repo
 
 ## Image reconstruction
 S: Image reconstruction turns raw measurements, such as projections, k-space samples or coincidence counts, into images. The same mathematics of inverse problems underpins CT, PET, SPECT and MRI, from the Radon transform to iterative and deep-learning methods.
+LV: Year 3 · Application
+O: Explain the Radon transform, sinograms and the Fourier slice theorem
+O: Compare filtered back projection with iterative methods
+O: Describe how MRI reconstruction uses k-space, parallel imaging and compressed sensing
+PRE: Computed tomography
+PRE: Fourier transforms
 H: Projections and the Radon transform
 - A projection is a set of line integrals at one angle; the full set is a sinogram.
 - The Radon transform maps an object to its sinogram; reconstruction inverts it.
@@ -441,6 +663,15 @@ X: To reconstruct a 512 × 512 CT image well, roughly how many projection angles
 > Fewer views cause streak artefacts
 K: Reconstruction is an inverse problem: know the physics, model the noise, and regularise wisely.
 !: Iterative and AI methods can change noise texture and fine detail; radiologists need to know what they are looking at.
+T: Sinogram | The full set of projections at all angles.
+T: Filtered back projection | Back projection after filtering each projection with a ramp filter to remove the 1/r blur.
+T: OSEM | An iterative method for emission tomography assuming Poisson statistics, using subsets to speed convergence.
+SUM: Image reconstruction turns raw measurements into images by solving an inverse problem.
+SUM: Filtered back projection is fast but noisy at low dose; iterative methods model the system and noise.
+SUM: Deep-learning reconstruction must be validated so it does not invent or erase features.
+EV: established | Image reconstruction turns raw measurements such as projections into images, and the same mathematics of inverse problems underpins CT, PET, SPECT and MRI
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: Why is a ramp filter used in filtered back projection? | It removes the 1/r blurring caused by simple back projection.
 Q: What does the Fourier slice theorem state? | The Fourier transform of a projection is a central slice of the object's 2D Fourier transform.
 M1#physics-u35-16-q1: OSEM is an iterative method suited to: | Poisson-distributed emission data | Ultrasound echoes only | Plain radiographs | Optical photographs | It is maximum-likelihood for counts.
@@ -448,6 +679,11 @@ M2#physics-u35-16-q2: Compressed sensing in MRI allows: | Undersampling k-space 
 
 ## Image registration and analysis
 S: Image registration aligns images from different times, patients or modalities so they can be compared or fused. Image analysis then extracts quantities such as volumes, shapes and textures, turning pictures into measurements that guide diagnosis and treatment.
+LV: Year 3 · Application
+O: Distinguish rigid, affine and deformable registration
+O: Explain why mutual information suits registration between different modalities
+O: Calculate the Dice score between two segmentations
+PRE: Image reconstruction
 H: Registration
 - **Rigid**: 6 parameters (3 rotations, 3 translations); good for the head.
 - **Affine**: adds scaling and shear (12 parameters).
@@ -467,6 +703,15 @@ X: Two outlines have volumes 40 mL and 50 mL with 36 mL overlap. What is the Dic
 > Dice = 2 × 36/(40 + 50) = 72/90 = 0.80
 K: Registration puts images into the same coordinates so information can be combined; segmentation turns them into numbers.
 !: A good similarity score does not guarantee anatomically correct deformation; always check registrations visually.
+T: Registration | Aligning images from different times, patients or modalities.
+T: Mutual information | MI(A, B) = H(A) + H(B) − H(A, B), a similarity metric for different modalities.
+T: Segmentation | Outlining organs and tumours, by hand or with deep-learning networks.
+SUM: Registration puts images into the same coordinates so information can be combined.
+SUM: Segmentation turns images into numbers such as volumes and SUV.
+SUM: A good similarity score does not guarantee anatomically correct deformation.
+EV: established | Image registration aligns images from different times, patients or modalities so they can be compared or fused
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: Why is mutual information used for multimodality registration? | It measures statistical dependence without assuming the intensities are similar.
 Q: How many parameters does a rigid 3D registration have? | Six: three translations and three rotations.
 M1#physics-u35-17-q1: A Dice coefficient of 1 means: | Perfect overlap | No overlap | Half overlap | Undefined | Identical segmentations.
@@ -474,6 +719,11 @@ M2#physics-u35-17-q2: Deformable registration is needed for: | Breathing-induced
 
 ## Medical detector systems
 S: Medical detectors convert X-rays, gamma rays and particles into electrical signals. Choosing between scintillators, semiconductors and gas detectors depends on the needed efficiency, energy resolution, speed, spatial resolution and cost.
+LV: Year 3 · Application
+O: Compare gas detectors, scintillators and semiconductors
+O: Calculate the interaction efficiency of a detector crystal
+O: Explain the advantages and challenges of photon-counting detectors
+PRE: Radiation detection
 H: Detector types
 - **Gas detectors**: ionisation chambers (dosimetry), proportional counters, Geiger–Müller tubes (survey and contamination monitoring).
 - **Scintillators**: NaI(Tl) (gamma cameras), CsI(Tl) (flat-panel X-ray), LSO/LYSO (PET, fast and dense), BGO (very dense, slower). Light is read by photomultipliers or silicon photomultipliers (SiPMs).
@@ -494,6 +744,15 @@ X: A crystal has μ = 0.34 cm^{-1} at 511 keV for NaI and 0.87 cm^{-1} for LSO. 
 D: phys-u35-crystal-absorption
 K: Detector choice is a balance of stopping power, light or charge yield, speed and cost.
 !: High count rates cause dead-time losses; a detector can under-read a strong source dramatically.
+T: Energy resolution | FWHM of a photopeak as a percentage; NaI about 10% at 140 keV.
+T: Dead time | Time after an event during which another cannot be recorded.
+T: DQE | Detective quantum efficiency: how well SNR is preserved from input to output.
+SUM: Medical detectors convert X-rays, gamma rays and particles into electrical signals.
+SUM: Detector choice balances stopping power, light or charge yield, speed and cost; dense LSO is preferred for PET.
+SUM: Photon-counting detectors sort photons into energy bins but suffer pile-up at high count rates.
+EV: established | Medical detectors convert X-rays, gamma rays and particles into electrical signals
+SRC: OpenStax, College Physics 2e, section 31.2 "Radiation Detection and Detectors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/31-2-radiation-detection-and-detectors
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: Why is NaI(Tl) used in gamma cameras? | Good light output and efficiency at 140 keV, and it can be grown in large crystals cheaply.
 Q: What does DQE measure? | How efficiently a detector preserves the signal-to-noise ratio of the incoming photons.
 M1#physics-u35-18-q1: Silicon photomultipliers replace: | Photomultiplier tubes | Collimators | Anodes | X-ray filters | They read scintillation light compactly, even in MRI fields.
@@ -501,6 +760,11 @@ M2#physics-u35-18-q2: Photon-counting CT detectors are typically made from: | Cd
 
 ## Optical medical imaging
 S: Optical imaging uses visible and near-infrared light to see tissue structure and chemistry at high resolution without ionising radiation. Its challenge is scattering, which limits depth, so methods range from endoscopy to optical coherence tomography and diffuse optics.
+LV: Year 3 · Foundation
+O: Explain how scattering limits the depth of optical imaging
+O: Describe OCT, pulse oximetry and photoacoustic imaging
+O: Calculate the OCT axial resolution from wavelength and bandwidth
+PRE: Medical detector systems
 H: Light in tissue
 - Absorption by haemoglobin, melanin, water and lipids; scattering by cells and organelles dominates.
 - The **optical window** at ~650–950 nm has lowest absorption, allowing light to reach a few centimetres.
@@ -519,6 +783,15 @@ X: OCT with λ_{0} = 840 nm and bandwidth 50 nm. What is the axial resolution?
 > Δz ≈ 0.44 × (840^{2}/50) nm = 0.44 × 14 112 nm ≈ 6.2 μm
 K: Optical imaging offers molecular and functional contrast, but scattering limits sharp imaging to shallow depths.
 !: The near-infrared window improves penetration but does not abolish scattering; resolution still falls with depth.
+T: Optical window | The range of about 650–950 nm with lowest absorption, letting light reach a few centimetres.
+T: Optical coherence tomography | Low-coherence interferometry giving micrometre depth sections.
+T: Pulse oximetry | Using the ratio of red and infrared absorption to give oxygen saturation.
+SUM: Optical imaging uses visible and near-infrared light to see tissue structure and chemistry without ionising radiation.
+SUM: Beyond about 1 mm, scattering destroys sharp images.
+SUM: Pulse oximeters can read less accurately in darker skin, a known equity issue.
+EV: established | Optical imaging uses visible and near-infrared light without ionising radiation, and scattering limits its depth
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: How does a pulse oximeter work? | It compares absorption of red and infrared light by oxygenated and deoxygenated haemoglobin during each pulse.
 Q: What sets OCT axial resolution? | The source's coherence length: broader bandwidth gives finer resolution.
 M1#physics-u35-19-q1: The tissue optical window lies around: | 650–950 nm | 200–300 nm | 10 μm | 1 mm | Lower absorption by haemoglobin and water.
@@ -526,6 +799,11 @@ M2#physics-u35-19-q2: Photoacoustic imaging detects: | Ultrasound produced by ab
 
 ## Functional imaging
 S: Functional imaging measures what tissue is doing rather than what it looks like: blood flow, metabolism, oxygenation, diffusion and neural activity. Functional MRI, PET, perfusion and diffusion imaging are vital in neuroscience, oncology and cardiology.
+LV: Year 3 · Foundation
+O: Explain the BOLD signal in functional MRI
+O: Calculate the apparent diffusion coefficient from diffusion-weighted signals
+O: Describe perfusion imaging, spectroscopy and PET as functional methods
+PRE: Magnetic resonance imaging
 H: Functional MRI (BOLD)
 - Active neurons increase local blood flow more than oxygen use, so deoxyhaemoglobin falls.
 - Deoxyhaemoglobin is paramagnetic; less of it lengthens T_{2}*, raising signal by ~1–5%.
@@ -543,6 +821,15 @@ X: A DWI signal drops from 1000 (b = 0) to 368 (b = 1000 s mm^{-2}). What is the
 > ADC = −ln(0.368)/1000 = 1.0 × 10^{-3} mm^{2} s^{-1}, typical of brain tissue
 K: Functional imaging measures physiology; BOLD fMRI sees blood oxygenation changes, not neurons directly.
 !: BOLD signals are small and noisy; statistical thresholds and motion correction matter enormously.
+T: BOLD | Blood oxygenation level dependent signal: less paramagnetic deoxyhaemoglobin lengthens T_{2}*, raising signal.
+T: Apparent diffusion coefficient | ADC, quantifying water diffusion from S = S_{0}e^{−b·ADC}.
+T: Tractography | Mapping white-matter fibre directions with diffusion tensor imaging.
+SUM: Functional imaging measures what tissue is doing: blood flow, metabolism, oxygenation, diffusion and neural activity.
+SUM: BOLD fMRI sees blood oxygenation changes, not neurons directly, and lags activity by about 5 s.
+SUM: BOLD signals are small and noisy, so statistical thresholds and motion correction matter.
+EV: established | Functional imaging measures what tissue is doing rather than what it looks like: blood flow, metabolism, oxygenation, diffusion and neural activity
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why does neural activity raise the BOLD signal? | Blood flow overshoots oxygen demand, reducing paramagnetic deoxyhaemoglobin and lengthening T_{2}*.
 Q: What does a low ADC indicate? | Restricted diffusion, as in acute stroke or highly cellular tumours.
 M1#physics-u35-20-q1: Diffusion tensor tractography maps: | White-matter fibre tracts | Bone density | Blood glucose | Lung ventilation | Water diffuses along axons.
@@ -550,6 +837,11 @@ M2#physics-u35-20-q2: Which gives the best time resolution for brain activity? |
 
 ## Quality assurance in medical physics
 S: Quality assurance makes sure imaging and therapy equipment performs consistently and safely, so every patient gets the intended image quality or dose. Medical physicists design tests, set tolerances and track trends from daily checks to annual audits.
+LV: Year 3 · Evaluation
+O: Describe acceptance testing, commissioning, routine QA and patient-specific QA
+O: Use the gamma index to judge whether a dose point passes
+O: Explain why good QA culture includes peer review, incident learning and independent checks
+PRE: Medical accelerators
 H: What QA covers
 - **Acceptance testing** of new equipment against specification.
 - **Commissioning**: measuring beam data or baselines before clinical use.
@@ -571,6 +863,15 @@ X: A plan point differs by 2% in dose at a position with 1 mm distance-to-agreem
 > γ ≈ √(1/9 + (2/3)^{2}) = √(0.11 + 0.44) = √0.56 ≈ 0.75 < 1: passes
 K: QA catches drift and faults before they reach patients; documentation and trends matter as much as single readings.
 !: Passing gamma analysis does not guarantee a clinically correct plan; it only tests agreement under the chosen criteria.
+T: Commissioning | Measuring beam data or baselines before clinical use.
+T: Gamma index | A dose comparison combining dose difference and distance; a point passes if γ ≤ 1.
+T: Control charts | Plots of results against time that flag drifts before they exceed tolerances.
+SUM: Quality assurance makes sure equipment performs consistently so every patient gets the intended image quality or dose.
+SUM: Patient QA often uses gamma analysis with 3%/2 mm criteria.
+SUM: Passing gamma analysis does not guarantee a clinically correct plan.
+EV: established | Quality assurance makes sure imaging and therapy equipment performs consistently and safely
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is commissioning? | Measuring and verifying a machine's data and performance before its first clinical use.
 Q: What does CTDI measure? | A standardised CT dose index measured in a phantom.
 M1#physics-u35-21-q1: A daily CT check measures water's HU as: | About 0 | About −1000 | About +1000 | About +100 | Water defines 0 HU.
@@ -578,6 +879,11 @@ M2#physics-u35-21-q2: A typical IMRT QA gamma criterion is: | 3%/2 mm | 30%/20 m
 
 ## Radiation safety and clinical risk
 S: Radiation safety in hospitals combines physics, regulation and human factors to prevent accidents and manage risk. Learning from incidents, clear roles and a just culture protect patients, staff and the public every day.
+LV: Year 3 · Evaluation
+O: Describe the regulations and roles for radiation safety in UK hospitals
+O: Calculate a risk priority number in failure mode and effects analysis
+O: Evaluate lessons from radiation accidents such as Therac-25
+PRE: Radiation protection
 H: Regulation
 - UK: Ionising Radiations Regulations (IRR17) protect workers; IR(ME)R 2017 protects patients.
 - Roles: radiation protection adviser (RPA), medical physics expert (MPE), radiation protection supervisors, referrers, practitioners and operators.
@@ -604,6 +910,15 @@ X: A CT scan gives 10 mSv. With ~5% per Sv lifetime fatal cancer risk, estimate 
 > Compare with a baseline lifetime cancer risk of about 1 in 2
 K: Most radiation incidents come from systems and people, not physics; layered independent checks and a reporting culture keep patients safe.
 !: Do not quote LNT-based risks to individuals as certainties; they are population estimates with large uncertainty at low dose.
+T: FMEA | Failure mode and effects analysis, ranking risk priority before errors happen.
+T: Risk priority number | RPN = S × O × D: severity, occurrence and detectability.
+T: Deterministic | Tissue effects with thresholds and severity rising with dose, such as skin erythema.
+SUM: Radiation safety combines physics, regulation and human factors to prevent accidents.
+SUM: Most radiation incidents come from systems and people, not physics.
+SUM: LNT-based risks are population estimates with large uncertainty at low dose, not certainties for individuals.
+EV: established | Radiation safety in hospitals combines physics, regulation and human factors to prevent accidents and manage risk
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What does IR(ME)R regulate? | Medical exposures of patients to ionising radiation.
 Q: What was the main lesson of Therac-25? | Software errors can kill; safety needs independent hardware interlocks and rigorous system design.
 M1#physics-u35-22-q1: Skin erythema in fluoroscopy is a: | Deterministic effect | Stochastic effect | Heritable effect | Psychological effect | It has a dose threshold.

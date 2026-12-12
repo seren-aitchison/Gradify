@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-land-use",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Land use and deforestation",
+ "title": "How humans use land",
+ "caption": "Building, quarrying, farming and dumping waste all take land from other animals and plants.",
+ "alt": "Four panels: houses on a road; a stepped quarry pit with a yellow truck; a wheat field with a cow; a landfill heap with birds.",
+ "description": [
+  "Building.",
+  "Quarrying.",
+  "Farming.",
+  "Dumping waste."
+ ],
+ "template": "landUse",
+ "labels": [
+  "building",
+  "quarrying",
+  "farming",
+  "dumping waste"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four uses"
+  }
+ ]
+}

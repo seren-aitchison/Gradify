@@ -1,3 +1,4 @@
+import { PUBLISHED } from "./published.js";   // lessons published by the content engine (scripts/content/publish.mjs)
 // SciGradify Chemistry quality assurance record, one entry per written school. The stages (docs/CURRICULUM_QA.md):
 //   written   — notes exist for every planned lesson (derived from course.js `written`)
 //   tested    — technical checks pass (derived: npm test + npm run qa)
@@ -7,6 +8,8 @@
 // A school is "ready for publication" only when all five are complete; until then the course labels it a
 // draft. Record facts, never aspirations: leave a stage null until it has actually happened.
 export const QA = {
+  u20: { standard: 2, reviewed: null, sources: null, signoff: null },
+  u18: { standard: 2, reviewed: null, sources: null, signoff: null },
   u19: { standard: 2, reviewed: null, sources: null, signoff: null },
   u17: { standard: 2, reviewed: null, sources: null, signoff: null },
   u16: { standard: 2, reviewed: null, sources: null, signoff: null },
@@ -27,3 +30,4 @@ export const QA = {
   u01: { standard: 2, reviewed: null, sources: null, signoff: null },
   u02: { standard: 2, reviewed: null, sources: null, signoff: null },
 };
+if (PUBLISHED.id) QA[PUBLISHED.id] = PUBLISHED.qa;

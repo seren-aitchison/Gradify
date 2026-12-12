@@ -1,0 +1,28 @@
+{
+ "id": "bio-ips-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Totipotent, pluripotent and induced stem cells",
+ "title": "Making induced pluripotent stem cells",
+ "caption": "An adult body cell, such as a skin cell, is given transcription factors that switch on genes linked to pluripotency. It becomes an iPS cell, which can divide and form many cell types.",
+ "alt": "A pink skin cell, orange triangles of transcription factors, an arrow to a round purple iPS cell, and three arrows to a nerve cell, a heart muscle cell and a blood cell.",
+ "description": [
+  "Adult body cell.",
+  "Transcription factors.",
+  "IPS cell."
+ ],
+ "template": "ipsAL",
+ "labels": [
+  "adult body cell",
+  "transcription factors",
+  "iPS cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "adult",
+   "text": "iPS cells come from adult cells"
+  }
+ ]
+}

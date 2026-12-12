@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-variation-causes",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Variation",
+ "title": "Genes, environment, or both",
+ "caption": "Eye colour depends on the genes inherited. Two clones with identical genes grow to different heights in sun and shade: environmental variation. Height in tall and dwarf varieties depends on genes and on how good the soil is: both.",
+ "alt": "Three panels. Left: two cartoon faces, one with blue eyes and one with brown. Middle: two potted plants from the same parent, a tall one in sunshine and a short one in shade. Right: two tall plants and two dwarf plants; in each pair the one in good soil is taller.",
+ "description": [
+  "Genetic: eye colour.",
+  "Environmental: clones in sun and shade.",
+  "Both: height of tall and dwarf varieties in good and poor soil."
+ ],
+ "template": "variationCauses",
+ "labels": [
+  "eye colour",
+  "clones",
+  "height"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "genesAndEnvironment",
+   "text": "both genes and soil affect height"
+  }
+ ]
+}

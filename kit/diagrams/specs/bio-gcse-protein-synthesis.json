@@ -1,0 +1,36 @@
+{
+ "id": "bio-gcse-protein-synthesis",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Protein synthesis and mutations",
+ "title": "How a protein is made",
+ "caption": "A template copy of a gene is made in the nucleus and moves out to a ribosome. Carrier molecules bring specific amino acids, which are joined in the order the template sets. The finished chain folds into a unique shape.",
+ "alt": "A cell with a large purple nucleus containing a DNA ladder with one gene boxed. A short coloured template strand leaves the nucleus and runs under a ribosome in the cytoplasm. Carrier molecules holding coloured amino acid beads approach; a chain of beads grows out of the ribosome and folds into a protein at the top right.",
+ "description": [
+  "1 The gene is copied as a template.",
+  "2 At the ribosome, carrier molecules bring amino acids in order.",
+  "3 The chain folds into its shape."
+ ],
+ "template": "proteinSynthesis",
+ "labels": [
+  "nucleus",
+  "template",
+  "ribosome",
+  "carrier molecules",
+  "amino acids",
+  "protein"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "templateLeavesNucleus",
+   "text": "the template goes to the ribosome"
+  },
+  {
+   "type": "fact",
+   "id": "foldsLast",
+   "text": "the chain folds last"
+  }
+ ]
+}

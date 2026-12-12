@@ -1,0 +1,28 @@
+{
+ "id": "bio-non-disjunction-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gene mutations and non-disjunction",
+ "title": "Non-disjunction in meiosis",
+ "caption": "A cell with 2n = 4. In meiosis I the large pair fails to separate, so one cell gets both and the other none. After meiosis II, two gametes have n + 1 chromosomes and two have n − 1. An n + 1 gamete fertilised by a normal one gives three copies of one chromosome.",
+ "alt": "A large cell with two pairs of chromosomes, arrows to two cells: one with both large chromosomes and a small one, the other with only a small one. Arrows lead to four small gametes labelled n + 1, n + 1, n − 1, n − 1. A box shows an n + 1 gamete plus a normal one giving a zygote with three of the large chromosome.",
+ "description": [
+  "Non-disjunction.",
+  "Extra chromosome.",
+  "Missing chromosome."
+ ],
+ "template": "nonDisjunctionAL",
+ "labels": [
+  "non-disjunction",
+  "extra chromosome",
+  "missing chromosome"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "unequal",
+   "text": "some gametes have too many chromosomes and some too few"
+  }
+ ]
+}

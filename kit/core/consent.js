@@ -151,12 +151,15 @@
   }
 
   // ---------- the banner and the preferences dialog ----------
-  var CSS = ".gc-banner{position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;padding:16px 18px;border-radius:16px;background:var(--panel-strong,#111);color:var(--fg,#fff);border:1px solid var(--line-strong,rgba(255,255,255,.2));box-shadow:0 12px 40px rgba(0,0,0,.35);font:14px/1.45 var(--sans,system-ui,sans-serif);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}" +
-    ".gc-banner p{margin:0 0 12px}.gc-banner a{color:inherit;text-decoration:underline}.gc-row{display:flex;flex-wrap:wrap;gap:8px}.gc-row .btn{flex:1 1 140px;justify-content:center}" +
-    ".gc-dialog{max-width:480px;width:calc(100% - 32px);padding:20px;border-radius:18px;background:var(--panel-strong,#111);color:var(--fg,#fff);border:1px solid var(--line-strong,rgba(255,255,255,.2));font:14px/1.45 var(--sans,system-ui,sans-serif)}" +
+  // a slim bar along the bottom: one line of text and three equal buttons, so the page's first screen stays visible
+  var CSS = ".gc-banner{position:fixed;z-index:2147483000;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 16px;padding:10px max(16px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:var(--panel-strong,#111);color:var(--fg,#fff);border-top:1px solid var(--line-strong,rgba(255,255,255,.2));box-shadow:0 -6px 24px rgba(0,0,0,.12);font:13.5px/1.4 var(--sans,system-ui,sans-serif);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}" +
+    ".gc-banner p{margin:0;flex:0 1 auto;max-width:640px}.gc-banner a{color:inherit;text-decoration:underline}.gc-row{display:flex;flex-wrap:nowrap;gap:6px}.gc-row .btn{flex:0 0 auto;justify-content:center;min-height:34px;padding-block:4px}" +
+    ".gc-dialog{max-width:480px;width:calc(100% - 32px);padding:20px;border-radius:12px;background:var(--panel-strong,#111);color:var(--fg,#fff);border:1px solid var(--line-strong,rgba(255,255,255,.2));font:14px/1.45 var(--sans,system-ui,sans-serif)}" +
     ".gc-dialog::backdrop{background:rgba(0,0,0,.5)}.gc-dialog h2{margin:0 0 8px;font-size:18px}.gc-dialog p{margin:0 0 12px;color:var(--mute,inherit)}" +
     ".gc-opt{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line,rgba(255,255,255,.12))}.gc-opt input{margin-top:3px;width:18px;height:18px;flex:none}.gc-opt b{display:block}.gc-opt small{display:block;color:var(--mute,inherit)}" +
-    ".gc-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}@media print{.gc-banner{display:none}}";
+    ".gc-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}@media print{.gc-banner{display:none}}" +
+    // on a phone: the text across the top, the three buttons in one row beneath it
+    "@media (max-width:560px){.gc-banner{gap:6px;padding-top:8px;font-size:12.5px}.gc-banner p{flex-basis:100%}.gc-row{width:100%}.gc-row .btn{flex:1 1 0;min-height:36px;padding-inline:6px}}";
   function style() { if (document.getElementById("gc-style")) return; var s = document.createElement("style"); s.id = "gc-style"; s.textContent = CSS; document.head.appendChild(s); }
   var POLICY = "/privacy.html#analytics";
   var banner = null;
@@ -167,8 +170,8 @@
     style();
     banner = document.createElement("section");
     banner.className = "gc-banner"; banner.setAttribute("role", "region"); banner.setAttribute("aria-label", "Cookie choices");
-    banner.innerHTML = '<p>Can Gradify use Google cookies to see how the site is used (analytics) and whether its Google ads work (advertising)? No personalised ads. They\'re off unless you say yes. <a href="' + POLICY + '">How it works</a></p>' +
-      '<div class="gc-row"><button type="button" class="btn btn-ghost btn-sm" data-gc="accept"><span>Accept all</span></button><button type="button" class="btn btn-ghost btn-sm" data-gc="reject"><span>Reject all</span></button><button type="button" class="btn btn-ghost btn-sm" data-gc="manage"><span>Manage preferences</span></button></div>';
+    banner.innerHTML = '<p>Can Gradify use Google cookies for analytics and ad measurement? No personalised ads; off unless you say yes. <a href="' + POLICY + '">How it works</a></p>' +
+      '<div class="gc-row"><button type="button" class="btn btn-ghost btn-sm" data-gc="accept"><span>Accept all</span></button><button type="button" class="btn btn-ghost btn-sm" data-gc="reject"><span>Reject all</span></button><button type="button" class="btn btn-ghost btn-sm" data-gc="manage"><span>Choose</span></button></div>';
     banner.addEventListener("click", function (e) {
       var b = e.target.closest && e.target.closest("[data-gc]"); if (!b) return;
       var a = b.getAttribute("data-gc");

@@ -396,4 +396,30 @@ export const IDS = {
   "u14-24": "Laboratory safety",
 };
 Object.assign(IDS, PUBLISHED.ids || {});
-export const RETIRED = {};
+export const RETIRED = {
+  "u15-258": {
+    "title": "The light-dependent reactions",
+    "retired": "2026-12-08",
+    "reason": "merged into u15-198"
+  },
+  "u15-268": {
+    "title": "Products of the Calvin cycle",
+    "retired": "2026-12-08",
+    "reason": "merged into u15-199"
+  },
+  "u15-397": {
+    "title": "Bacteria in the nitrogen cycle",
+    "retired": "2026-12-08",
+    "reason": "merged into u15-209"
+  },
+  "u15-310": {
+    "title": "Factors affecting fertility",
+    "retired": "2026-12-08",
+    "reason": "merged into u15-360"
+  },
+  "u15-242": {
+    "title": "Detecting plant diseases",
+    "retired": "2026-12-08",
+    "reason": "merged into u15-45"
+  }
+};

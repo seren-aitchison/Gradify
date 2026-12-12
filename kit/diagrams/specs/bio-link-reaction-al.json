@@ -1,0 +1,28 @@
+{
+ "id": "bio-link-reaction-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The link reaction and the Krebs cycle",
+ "title": "The link reaction",
+ "caption": "In aerobic respiration, pyruvate from glycolysis enters the mitochondrial matrix by active transport. There it is oxidised to acetate, which releases carbon dioxide and produces reduced NAD. Acetate then combines with coenzyme A to form acetylcoenzyme A, which carries it into the Krebs cycle.",
+ "alt": "Three numbered panels: three blue circles crossing an orange membrane into the matrix, with the word ATP; two blue circles beside a grey circle marked carbon dioxide, with the words reduced NAD; two blue circles joined to a purple box marked CoA.",
+ "description": [
+  "Pyruvate enters the matrix by active transport.",
+  "Oxidised to acetate: carbon dioxide and reduced NAD.",
+  "Acetate + coenzyme A → acetylcoenzyme A."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_linkReactionAL",
+ "labels": [
+  "mitochondrial matrix",
+  "acetate",
+  "acetylcoenzyme A"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

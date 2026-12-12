@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-disease-spread",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Communicable diseases",
+ "title": "How pathogens spread",
+ "caption": "Pathogens pass from one organism to another by direct contact, in water, or through the air. Some are carried by a vector, such as a mosquito.",
+ "alt": "A picture of how pathogens spread (from one host to the next) at the top, linked to pictures of: direct contact (touch, sex, plant to plant); water (dirty water, rain splash); air (droplets, spores on the wind).",
+ "description": [
+  "Direct contact: touching an infected person or surface, sexual contact, or infected plants touching healthy ones.",
+  "Water: drinking or washing in contaminated water, or spores splashed by rain.",
+  "Air: droplets from coughs and sneezes, or fungal spores carried by the wind."
+ ],
+ "template": "pic_diseaseSpread",
+ "labels": [
+  "how pathogens spread",
+  "direct contact",
+  "water",
+  "air"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

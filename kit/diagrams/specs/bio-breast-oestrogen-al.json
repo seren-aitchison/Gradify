@@ -1,0 +1,28 @@
+{
+ "id": "bio-breast-oestrogen-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Tumours, oncogenes and tumour suppressor genes",
+ "title": "Oestrogen and breast cancer",
+ "caption": "After the menopause, fat tissue in the breast makes oestrogen. Oestrogen switches on genes for division in breast cells, so more fat and more oestrogen can raise the risk of a tumour.",
+ "alt": "Yellow fat cells on the left, red oestrogen triangles in the middle, and pink breast cells with purple nuclei on the right.",
+ "description": [
+  "Fat tissue.",
+  "Oestrogen.",
+  "Breast cells."
+ ],
+ "template": "breastOestrogenAL",
+ "labels": [
+  "fat tissue",
+  "oestrogen",
+  "breast cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "more",
+   "text": "more oestrogen means more division"
+  }
+ ]
+}

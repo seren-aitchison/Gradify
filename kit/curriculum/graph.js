@@ -26,6 +26,14 @@ import { COURSES as COVERAGE, STATUS } from "./coverage.js";
 import { SPECS as MAPPED, pointsOf } from "../specs/index.js";
 import { SUBJECTS, RELATED, STAGES, stageOfLevel } from "./subjects.js";
 import { GROUPS } from "../core/sites.js";
+import { BOARDS as WB_BOARDS, QUALS as WB_QUALS, SPEC_ROWS } from "./catalogue.js";
+
+export { LEVELS } from "./levels.js";
+import { LEVELS } from "./levels.js";
+/** a workbook row (kit/curriculum/catalogue.js) as an object */
+export const specRow = (r) => ({ id: r[0], board: r[1], qual: r[2], name: r[3], code: r[4], years: r[5], tab: r[6], course: r[7] || null, page: r[8], quality: r[9], sections: r[10], linked: r[11] });
+// the workbook's subject tabs that aren't a Gradify course, as subjects of their own (no course yet)
+const TAB_SUBJECT = { "Combined Science": "combined-science", "Science (applied and general)": "science" };
 
 export const KINDS = {
   country: { one: "Country", many: "Countries" },
@@ -114,6 +122,34 @@ export function buildGraph({ courses = [] } = {}) {
     link(sid, "for", `qualification:${s.qual}`, "uk.js"); link(`qualification:${s.qual}`, "spec", sid, "uk.js");
     if (subj) { link(sid, "of", `subject:${subj.id}`, "uk.js"); link(`subject:${subj.id}`, "spec", sid, "uk.js"); }
     for (const n of nationsOf(s)) { const j = jurOfNation(n); if (j) link(sid, "in", j, "uk.js"); }
+  }
+
+  // every specification in the workbook (kit/curriculum/catalogue.js): boards, qualifications and subjects it adds, and
+  // each specification once (a uk.js entry with the same board and code, or the same board, qualification and
+  // subject when uk.js has no code, gains the workbook's sections instead of a second node)
+  const subjectOfCourse = new Map(SUBJECTS.flatMap((x) => x.courses.map((c) => [c, x.id])));
+  for (const b of WB_BOARDS) {
+    const id = `body:${b.key}`;
+    if (!nodes.has(id)) add("body", b.key, { name: b.name, sub: { "exam-board": "Exam board", government: "Curriculum (government)", "higher-education": "Higher education", regulator: "Professional regulator" }[b.kind] });
+    nodes.get(id).bkind = b.kind;
+  }
+  for (const q of WB_QUALS) { if (!nodes.has(`qualification:${q.key}`)) add("qualification", q.key, { name: q.name, sub: LEVELS.find((l) => l.key === q.level)?.name || "" }); nodes.get(`qualification:${q.key}`).level ||= q.level; }
+  for (const k of ["as", "gcse-combined"]) if (nodes.has(`qualification:${k}`)) nodes.get(`qualification:${k}`).level ||= k === "as" ? "a-level" : "gcse";
+  for (const k of ["nat5", "higher", "adv-higher"]) if (nodes.has(`qualification:${k}`)) nodes.get(`qualification:${k}`).level ||= "scotland";
+  const codes = (c) => String(c || "").toUpperCase().split(/[,;\s]+/).filter(Boolean);
+  for (const raw of SPEC_ROWS) {
+    const r = specRow(raw), bodyName = nodes.get(`body:${r.board}`)?.name || r.board;
+    let subjectKey = r.course ? subjectOfCourse.get(r.course) : null;
+    if (!subjectKey) { subjectKey = TAB_SUBJECT[r.tab] || slug(r.tab.replace(/\s+–\s+.*$/, "")); if (!nodes.has(`subject:${subjectKey}`)) add("subject", subjectKey, { name: r.tab, sub: "Not on Gradify yet", aliases: [], noCourse: true }); }
+    const twin = UK_SPECS.find((u) => u.body === r.board && ((u.code && codes(r.code).some((c) => codes(u.code).includes(c))) || (!u.code && !r.code && u.qual === r.qual && (SUBJECTS.find((x) => (x.uk || x.id) === u.subject)?.id) === subjectKey && !u.part)));
+    const cat = { id: r.id, years: r.years, page: r.page, quality: r.quality, sections: r.sections, linked: r.linked, course: r.course };
+    if (twin) { Object.assign(nodes.get(`spec:${twin.id}`), { cat, level: nodes.get(`qualification:${twin.qual}`)?.level || null, source: nodes.get(`spec:${twin.id}`).source || r.page }); continue; }
+    const qn = nodes.get(`qualification:${r.qual}`);
+    const sid = add("spec", r.id, { name: `${bodyName} ${qn?.name.replace(/^Cambridge (International )?/, "") || ""} ${r.name}`.replace(/\s+/g, " "), sub: [r.code && `Code ${r.code}`, r.years].filter(Boolean).join(" · "), code: r.code || null, confirmed: false, statements: "workbook", source: r.page || null, bodyKey: r.board, qualKey: r.qual, subjectKey, level: qn?.level || null, cat });
+    link(sid, "by", `body:${r.board}`, "catalogue.js"); link(`body:${r.board}`, "awards", sid, "catalogue.js");
+    link(sid, "for", `qualification:${r.qual}`, "catalogue.js"); link(`qualification:${r.qual}`, "spec", sid, "catalogue.js");
+    link(sid, "of", `subject:${subjectKey}`, "catalogue.js"); link(`subject:${subjectKey}`, "spec", sid, "catalogue.js");
+    for (const n of BODIES[r.board]?.nations || []) { const j = jurOfNation(n); if (j) link(sid, "in", j, "catalogue.js"); }
   }
 
   // specifications mapped point by point (kit/specs), matched to their uk.js entry by board and code

@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-mycoprotein",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biotechnology and food",
+ "title": "Making mycoprotein",
+ "caption": "Fusarium is grown in a fermenter on glucose syrup with air bubbled in; the biomass is harvested, purified and made into mycoprotein food.",
+ "alt": "A tall fermenter of yellow liquid with brown fungal threads and bubbles; glucose syrup enters at the top left, air at the bottom; arrows lead out to a purifying box and a tray of mycoprotein pieces.",
+ "description": [
+  "Glucose syrup.",
+  "Air.",
+  "Fusarium.",
+  "Harvested.",
+  "Mycoprotein."
+ ],
+ "template": "mycoprotein",
+ "labels": [
+  "glucose syrup",
+  "air",
+  "Fusarium",
+  "harvested",
+  "mycoprotein"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "aerobic",
+   "text": "aerobic conditions"
+  }
+ ]
+}

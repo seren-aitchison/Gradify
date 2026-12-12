@@ -167,5 +167,12 @@
     "date": "2026-11-20",
     "notes": "Round 1: Bohr shift exaggerated (P50 4.8); now 4.4 kPa and labelled illustrative. Round 2: approve.",
     "approvedAt": "2026-11-20"
-  }
+  },
+  "also": [
+    {
+      "course": "biology",
+      "unit": "u15",
+      "lesson": "Haemoglobin and the transport of oxygen"
+    }
+  ]
 }

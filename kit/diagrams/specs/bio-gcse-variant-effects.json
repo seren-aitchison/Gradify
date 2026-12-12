@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-variant-effects",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Variation",
+ "title": "What mutations do to the phenotype",
+ "caption": "Illustration: of 100 variants, most have no effect on the phenotype, some influence it and very few decide it. A rare new phenotype that suits a change in the environment can spread quickly.",
+ "alt": "A 10 by 10 grid of squares: 90 grey, 9 yellow and 1 red. Beside it, a row of two pale moths and one dark moth, an arrow labelled environment changes, and a row of three dark moths.",
+ "description": [
+  "Grey: no effect.",
+  "Yellow: some influence.",
+  "Red: decides the characteristic."
+ ],
+ "template": "variantEffects",
+ "labels": [
+  "no effect",
+  "small effect",
+  "determine"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "mostNone",
+   "text": "most variants have no effect"
+  }
+ ]
+}

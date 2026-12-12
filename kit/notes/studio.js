@@ -572,6 +572,11 @@ function loadPdfJs() {
   return pdfReady;
 }
 export async function readFile(file) {
+  if (/\.pptx$/i.test(file.name) || file.type === "application/vnd.openxmlformats-officedocument.presentationml.presentation") {
+    const { pptxText } = await import("./pptx.js");
+    return pptxText(await file.arrayBuffer());
+  }
+  if (/\.ppt$/i.test(file.name)) throw new Error("Older .ppt files can't be read on this device. In PowerPoint, save it as .pptx or PDF, then try again.");
   if (/\.pdf$/i.test(file.name) || file.type === "application/pdf") {
     const lib = await loadPdfJs();
     const doc = await lib.getDocument({ data: await file.arrayBuffer() }).promise;
@@ -606,7 +611,8 @@ function render() {
   const out = $("#studio-out");
   if (!pack) { out.innerHTML = '<p class="empty-note">Your study pack appears here: clean notes, flashcards, a spidermap, a cheat sheet, a narrated video, a chant and an audio quiz.</p>'; return; }
   if (!pack.facts.length) { out.innerHTML = '<p class="empty-note">No facts found. Try notes with lines like “systole is the phase when the ventricles contract” or “stroke volume = blood pumped per beat”.</p>'; return; }
-  out.innerHTML = { notes: notesView, cards: cardsView, map: mapView, sheet: sheetView, video: videoView, song: songView, audio: audioView }[tab](pack);
+  out.innerHTML = { notes: notesView, cards: cardsView, map: mapView, sheet: sheetView, video: videoView, song: songView, audio: audioView }[tab](pack)
+    + (tab === "notes" || tab === "cards" ? packProHtml(pack) : "");
   if (tab === "video") {
     video = mountVideo($("#video-root"), { slides: slidesOf(pack), say, cancelSpeech: () => synth?.cancel(), esc: ctx.esc, toast: ctx.toast });
     stopPlayback = () => video?.stop();
@@ -622,6 +628,34 @@ function render() {
       });
     }).catch(() => { if (host.isConnected) host.innerHTML = '<p class="empty-note">Couldn\'t load the spidermap. Check your connection, then open the tab again.</p>'; });
   }
+}
+
+// ---------- what Gradify Pro builds from this pack: a short, dismissible preview below a fresh pack ----------
+// Worked out from the pack itself: its cards, and the first date in the notes still to come (an exam, a quiz). The
+// numbers are a plan's shape, not a promise: blocks of about 10 minutes, five or six cards each, at most one a day.
+const PP_KEY = "gradify.packpro.until";
+export function packPlan(p, today = new Date()) {
+  const cards = p?.cards?.length || 0;
+  const t0 = new Date(today); t0.setHours(0, 0, 0, 0);
+  const next = (p?.dates || []).map((d) => d.when).filter((w) => w instanceof Date && w >= t0).sort((a, b) => a - b)[0] || null;
+  const days = next ? Math.max(1, Math.round((next - t0) / 864e5)) : null;
+  const blocks = cards ? Math.max(2, Math.ceil(cards / 6)) : 0;
+  return { cards, blocks: days ? Math.min(blocks, days) : blocks, until: next, days };
+}
+function packProHtml(p) {
+  try { if (Date.now() < +(localStorage.getItem(PP_KEY) || 0)) return ""; } catch { /* private mode: show it */ }
+  const pl = packPlan(p, ctx.today instanceof Date ? ctx.today : new Date());
+  if (pl.cards < 3) return "";
+  const when = pl.until ? `before ${ctx.fmt(pl.until, { weekday: "short", day: "numeric", month: "short" })}` : "paced to your exam date";
+  return `<aside class="pack-pro" aria-labelledby="pp-h">
+    <div class="pp-top"><span class="pp-badge">Pro</span><h3 id="pp-h">What Gradify builds from this pack</h3><button type="button" class="pp-x" data-pp-hide aria-label="Hide this for two weeks">×</button></div>
+    <ul class="pp-list">
+      <li><b>Smart Plan</b><span>About ${pl.blocks} ten-minute ${pl.blocks === 1 ? "block" : "blocks"} ${when}, rescheduled if you miss one</span></li>
+      <li><b>Readiness</b><span>A score for these ${pl.cards} cards that updates as you review</span></li>
+      <li><b>Reminders</b><span>Each block in your calendar, even when Gradify is closed</span></li>
+    </ul>
+    <div class="pp-act"><a class="pp-go" href="/pricing.html?from=notes-pack" data-cta="pack-smart-plan">Unlock Smart Plan for this pack</a><button type="button" class="pp-later" data-pp-hide>Not now</button></div>
+  </aside>`;
 }
 
 async function make() {
@@ -765,6 +799,11 @@ export function initStudio(context) {
       ctx.addEvent({ in: x.in, what: x.what, site: "UnderGradify" });
       d.disabled = true; d.textContent = "✓";
       ctx.toast(`Added “${ctx.esc(x.what)}” to your calendar.`);
+      return;
+    }
+    if (e.target.closest("[data-pp-hide]")) {
+      try { localStorage.setItem(PP_KEY, String(Date.now() + 14 * 864e5)); } catch { /* fine */ }
+      e.target.closest(".pack-pro")?.remove();
       return;
     }
     if (e.target.closest("#s-play")) playSong();

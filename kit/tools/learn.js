@@ -10,6 +10,7 @@ import { catalogue, unitMaterial, loadUnit, fromLesson, shuffle, termQuestions, 
 import { speak, wait, stop, canSpeak, voicePicker } from "./voice.js";
 import { backLink, esc, useTool } from "./tools.js";
 import { loadIndex } from "./search.js";
+import { toast } from "../ui/feedback.js";
 
 const head = (kicker, title, line) => `${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">${esc(kicker)}</span><h1>${esc(title)}</h1><p class="sub">${line}</p></div></div>`;
 const words = (s, n) => { const w = plain(s).split(" "); return w.length <= n ? w.join(" ") : `${w.slice(0, n).join(" ")}…`; };
@@ -375,7 +376,7 @@ async function dictionary(view) {
 // ======================= Key-terms sheets and downloads =======================
 function printHtml(title, body) {
   const w = window.open("", "_blank");
-  if (!w) { alert("Allow pop-ups for Gradify to print."); return; }
+  if (!w) { toast("Allow pop-ups for Gradify to print, then try again.", { tone: "warn" }); return; }
   w.document.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(title)}</title><style>
     body{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#111;margin:28px;} h1{font-size:24px;margin:0 0 2px} .from{color:#666;margin:0 0 16px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
     table{width:100%;border-collapse:collapse} th,td{border:1px solid #ccc;padding:7px 9px;text-align:left;vertical-align:top} th{background:#f3f3f7} td:first-child{font-weight:700;width:30%}

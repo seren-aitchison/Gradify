@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-clear-zones",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Culturing microorganisms",
+ "title": "Measuring clear zones",
+ "caption": "Paper discs soaked in different antibiotics leave clear zones where bacteria can't grow. Measure each zone's radius and work out its area with πr²: disc C's zone, radius 22 mm, has an area of 1521 mm², the largest, so C is the most effective.",
+ "alt": "A round agar plate covered in bacteria, with three paper discs, A, B and C, each in a clear circle: A's is small, B's larger and C's largest. An arrow shows C's radius. Beside it: A, r = 6 mm, area 113 mm²; B, r = 14 mm, area 616 mm²; C, r = 22 mm, area 1521 mm².",
+ "description": [
+  "A: r = 6 mm, area = π × 6² = 113 mm².",
+  "B: r = 14 mm, area = 616 mm².",
+  "C: r = 22 mm, area = 1521 mm².",
+  "The biggest clear zone: the most effective antibiotic."
+ ],
+ "template": "clearZones",
+ "labels": [
+  "clear zone",
+  "paper disc",
+  "radius"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "biggestIsC",
+   "text": "C has the largest clear zone"
+  },
+  {
+   "type": "fact",
+   "id": "areaC",
+   "text": "π × 22² = 1521 mm² (to the nearest mm²)"
+  }
+ ]
+}

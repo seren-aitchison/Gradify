@@ -17,6 +17,8 @@ data/growth/inputs/
 data/curriculum/specs/
 data/curriculum/sources/
 data/curriculum/review/
+# the specification workbook's bullet text and Claude's working files (scripts/curriculum/workbook*.mjs): private
+data/curriculum/workbook/
 # sources retrieved by the knowledge engine: text whose licence may not allow redistribution stays local
 data/knowledge/raw/
 
@@ -27,3 +29,4 @@ content/inbox/
 content/queue/**/*.req.txt
 # content engine: templates for an external model quote specification text (gradify template); never committed
 content/templates/
+data/curriculum/board-specs/

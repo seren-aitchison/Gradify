@@ -1,0 +1,22 @@
+{
+ "id": "bio-gcse-animal-cell",
+ "renderer": "cellmap",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Animal and plant cells",
+ "title": "The parts of an animal cell",
+ "caption": "A typical animal cell, with the five parts you need to know. Ribosomes are far too small to see with a light microscope; they are drawn as dots. Not to scale.",
+ "alt": "A rounded animal cell with five labels: the cell membrane around the outside, the cytoplasm filling the cell, a round nucleus, a sausage-shaped mitochondrion with folds inside, and ribosomes drawn as small dots.",
+ "description": [
+  "The cell membrane is the thin outer boundary of the cell.",
+  "The cytoplasm fills the inside of the cell.",
+  "The nucleus is a large round compartment that holds the cell's genetic material.",
+  "A mitochondrion is a small sausage shape with folds inside it.",
+  "Ribosomes are tiny dots in the cytoplasm."
+ ],
+ "cell": "animal",
+ "bare": true,
+ "labels": ["plasma membrane", "cytoplasm", "nucleus", "mitochondrion", "80S ribosomes"],
+ "names": { "plasma membrane": "cell membrane", "80S ribosomes": "ribosomes" },
+ "claims": [{ "type": "lacks", "structures": ["cell wall", "chloroplast", "vacuole"] }]
+}

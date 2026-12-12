@@ -1,0 +1,37 @@
+{
+ "id": "bio-adapted-cells-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Eukaryotic cell structure and organelles",
+ "title": "Cells adapted by their organelles",
+ "caption": "An epithelial cell of the small intestine has microvilli and many mitochondria; a palisade cell has many chloroplasts; an enzyme-secreting pancreatic cell has extensive rough ER and many Golgi vesicles.",
+ "alt": "Three panels. A tall pink cell with a fringe of microvilli on top and rows of orange mitochondria. A tall green-walled palisade cell lined with green chloroplasts around a vacuole. A round cell with stacks of rough ER dotted with ribosomes and a Golgi stack releasing vesicles, with an arrow showing enzymes leaving the top.",
+ "description": [
+  "Microvilli.",
+  "Many mitochondria.",
+  "Many chloroplasts.",
+  "Golgi vesicles.",
+  "Rough endoplasmic reticulum."
+ ],
+ "template": "adaptedCellsAL",
+ "labels": [
+  "microvilli",
+  "many mitochondria",
+  "many chloroplasts",
+  "Golgi vesicles",
+  "rough endoplasmic reticulum"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "epiMito",
+   "text": "the epithelial cell has many mitochondria"
+  },
+  {
+   "type": "fact",
+   "id": "paliChloro",
+   "text": "the palisade cell has many chloroplasts"
+  }
+ ]
+}

@@ -198,5 +198,192 @@
   "reason": "the source title was over 60 characters, so it was cut to \"First-Year Medicinal Chemistry and Pharmacology Labs\" and lost \"Survival Guide\"; now leads with the searched subject and keeps it",
   "evidence": "built <title> before the change: \"First-Year Medicinal Chemistry and Pharmacology Labs\"",
   "override": "owner asked on 2026-11-30 to ignore the 28-day rule and optimise every page title"
+ },
+ {
+  "date": "2026-12-01",
+  "pages": [
+   "glossary/index.html"
+  ],
+  "reason": "the hub lists study methods (active recall, spaced repetition, Pomodoro, Feynman technique), so it's named for what students search for: study methods, not a 'study glossary'",
+  "evidence": "built <title> before the change: \"Study Glossary: Learning Science Terms in Plain English\"; Search Console 22-28 Nov: the glossary pages had 95 impressions and 0 clicks",
+  "override": "owner asked on 2026-11-30 to ignore the 28-day rule and optimise every page title"
+ },
+ {
+  "date": "2026-12-03",
+  "pages": [
+   "terms/prevention-paradox/index.html",
+   "terms/saturation/index.html",
+   "terms/nudge/index.html",
+   "terms/validity/index.html",
+   "terms/delegation/index.html",
+   "terms/capacity/index.html",
+   "terms/tolerance/index.html",
+   "terms/heuristic/index.html",
+   "terms/radian/index.html",
+   "terms/autonomy/index.html",
+   "terms/discourse/index.html",
+   "terms/rf-value/index.html",
+   "terms/news2/index.html",
+   "terms/hyperkalaemia/index.html",
+   "terms/sampling-distribution/index.html",
+   "terms/active-transport/index.html",
+   "terms/relative-risk/index.html",
+   "terms/informed-consent/index.html"
+  ],
+  "field": "title and description",
+  "reason": "page-1 definition searches with no clicks: titles now use the words searchers type (meaning, what is, full form, the US spelling) and descriptions open with the definition itself, so the result answers the query before the click and shows it's the clearest explanation",
+  "evidence": "Search Console, last 3 months to 2026-11-30: these 18 pages had about 8,900 impressions and 2 clicks at average positions 6 to 11, e.g. prevention paradox 3,065 impressions, 0 clicks, position 9.3; saturation 730, 1 click, 7.4; nudge 701, 0, 7.7; NEWS2 searched as 'news medical full form'; hyperkalaemia searched as 'hyperkalemia' (position 5.9). Titles and descriptions before the change: {\"prevention-paradox\": [\"Prevention Paradox: Definition, Examples and Rose (1981)\", \"The prevention paradox explained: why measures that help a population offer little to each person, with Geoffrey Rose's examples and exam tips.\"], \"saturation\": [\"Saturation: Definition in Chemistry, Biology and Art\", \"Saturation explained: saturated solutions and hydrocarbons in chemistry, oxygen saturation in biology, and colour saturation in art, with examples.\"], \"nudge\": [\"Nudge Theory Explained: Definition and Real Examples\", \"What a nudge is, with real examples (defaults, opt-out pensions, fruit at eye level), the biases nudges use, and how to evaluate nudge theory in exams.\"], \"validity\": [\"Validity in Psychology: Types, Definition and Examples\", \"Validity explained: internal, external, ecological, face and concurrent validity, with examples, how it differs from reliability and how to improve it.\"], \"delegation\": [\"Delegation: Definition, Examples and the 5 Rights\", \"Delegation explained: passing on authority but not responsibility, with business and nursing examples, the five rights of delegation and exam tips.\"], \"capacity\": [\"Mental Capacity Act: The 4-Part Capacity Test Explained\", \"Mental capacity explained: the four-part test, the five principles of the Mental Capacity Act 2005 with examples, plus what capacity means in maths.\"], \"tolerance\": [\"Tolerance: Definition in Biology, Drugs and Engineering\", \"Tolerance explained: immune tolerance, drug tolerance, ecological range of tolerance and engineering tolerances, with examples and common mistakes.\"], \"heuristic\": [\"Heuristics Explained: Definition and Examples\", \"Heuristics explained: mental shortcuts like availability and anchoring, heuristics in A* search, and why good-enough answers often win, with examples.\"], \"radian\": [\"Radians Explained: Definition and Degrees to Radians\", \"Radians explained: what one radian is, how to convert degrees to radians (multiply by π/180), arc length and sector formulas, with worked examples.\"], \"autonomy\": [\"Autonomy in Ethics: Definition and Examples\", \"Autonomy explained: respecting people's right to decide for themselves, the four principles of ethics, informed consent and capacity, with examples.\"], \"discourse\": [\"What Is Discourse? Meaning, Foucault and Examples\", \"Discourse explained: language in use, and Foucault's idea of discourse as a system that shapes what can be known, with examples and discourse analysis.\"], \"rf-value\": [\"Rf Value: Meaning, Formula and Worked Example\", \"Rf values explained: the formula, a worked chromatography example, how to measure distances correctly, and how Rf values identify substances.\"], \"news2\": [\"NEWS2: Meaning, Parameters and Scoring Explained\", \"NEWS2 explained: the National Early Warning Score 2, its six physiological parameters, how the score triggers a response, and a worked nursing example.\"], \"hyperkalaemia\": [\"Hyperkalaemia: Meaning, Causes, ECG Changes, Treatment\", \"Hyperkalaemia explained: high blood potassium, common causes, ECG changes, why it's dangerous for the heart, and emergency treatment.\"], \"sampling-distribution\": [\"Sampling Distribution: Meaning and Central Limit Theorem\", \"Sampling distributions explained: how a statistic varies across samples, the central limit theorem, standard error, and a worked example.\"], \"active-transport\": [\"Active Transport: Meaning, Examples and vs Diffusion\", \"Active transport explained: moving substances against a concentration gradient using ATP and carrier proteins, examples in roots and the gut.\"], \"relative-risk\": [\"Relative Risk: Definition, Formula and Worked Example\", \"Relative risk explained: how to calculate it, how to read RR above and below 1, and why relative and absolute risk can tell very different stories.\"], \"informed-consent\": [\"Informed Consent: Definition, Examples and Valid Consent\", \"Informed consent explained for research and healthcare: what makes consent valid, the right to withdraw, Gillick competence and deception studies.\"]}",
+  "override": "owner asked on 2026-12-03 to improve the search results"
+ },
+ {
+  "date": "2026-12-03",
+  "pages": [
+   "terms/* (key terms without hand-written titles)"
+  ],
+  "field": "title",
+  "reason": "the automatic key-term title adds 'Meaning' (the word searchers add most) and reads 'What Is a Census?' rather than 'What Is Census?' when the definition shows the term is countable",
+  "evidence": "Search Console, last 3 months to 2026-11-30: 'meaning' is the most common modifier on Gradify's definition queries (e.g. nudge meaning 58, turning point meaning 37, autonomy meaning 15, delegation meaning 16 impressions); pattern before: 'What Is X? Simple Definition and Examples'"
+ },
+ {
+  "date": "2026-12-04",
+  "pages": [
+   "terms/just-culture/index.html",
+   "terms/interpretation/index.html",
+   "terms/annotation/index.html",
+   "terms/validation/index.html",
+   "terms/planetary-boundaries/index.html",
+   "terms/anachronism/index.html",
+   "terms/modelling/index.html",
+   "terms/steady-state/index.html",
+   "terms/methodology/index.html",
+   "terms/mechanism/index.html",
+   "terms/prescribed-person/index.html",
+   "terms/proportion/index.html",
+   "terms/asymptote/index.html",
+   "terms/pivot/index.html",
+   "terms/census/index.html",
+   "terms/interval/index.html",
+   "terms/improper-fraction/index.html",
+   "terms/scope-of-practice/index.html",
+   "terms/turning-point/index.html"
+  ],
+  "field": "title and description; the subject whose definition leads",
+  "reason": "second batch of page-1 and page-2 definition searches with no clicks: titles in the searchers' words, descriptions opening with the definition, and the page led by the meaning people search for (maths for asymptote and proportion, medicine for steady state) instead of the first subject alphabetically (scripts/seo/term-serp.mjs)",
+  "evidence": "Search Console, last 3 months to 2026-11-30: just culture 110 impressions at position 8, interpretation 101 at 12, annotation 71 at 9-12, validation 66 at 15, modelling 48 at 9, turning point meaning 37 at 6, steady state 41 at 11, what is mechanism 25 at 10, prescribed person 26 at 5-10, proportion 24 at 8, asymptote 21 at 9-21; 0 clicks across all of them. Before: the automatic or hand-written titles in docs/seo/inventory.csv of 2026-12-03",
+  "override": "owner asked on 2026-12-04 for more search-result improvements"
+ },
+ {
+  "date": "2026-12-05",
+  "pages": [
+   "revision/index.html"
+  ],
+  "field": "title and description",
+  "reason": "/revision/ and /topics/ both targeted 'revision topics' (keyword cannibalisation); /topics/ keeps it, /revision/ becomes 'GCSE and A Level Topic Revision: Practice and Calculators', matching what the hubs contain",
+  "evidence": "built titles before: /topics/ 'Free Revision Topics in 30+ Subjects: Notes and Flashcards' and /revision/ 'Revision Topics: Calculators, Questions and Lessons'; two pages for one intent split relevance between them",
+  "override": "owner asked on 2026-12-05 to improve SEO and SERP as much as possible"
+ },
+ {
+  "date": "2026-12-05",
+  "pages": [
+   "terms/worker/index.html",
+   "terms/inversion/index.html",
+   "terms/identity/index.html",
+   "terms/materiality/index.html",
+   "terms/paraphrase/index.html",
+   "terms/heterogeneity/index.html",
+   "terms/code-of-conduct/index.html",
+   "terms/threshold/index.html",
+   "terms/automaticity/index.html",
+   "terms/sme/index.html",
+   "terms/second-messenger/index.html",
+   "terms/power/index.html",
+   "terms/baseline/index.html",
+   "terms/motif/index.html",
+   "terms/plaque/index.html"
+  ],
+  "field": "title and description; content depth",
+  "reason": "key terms Google already shows (26 to 40 impressions) at positions 16 to 78 with only one-line definitions: full hand-written depth (example, common mistake, exam use, FAQs), titles in the searchers' words, and the most-searched meaning leading (power: physics; plaque: dental)",
+  "evidence": "Search Console, last 3 months to 2026-11-30, page impressions and average position: worker 40 at 42, inversion 34 at 37, identity 34 at 63, materiality 33 at 62, paraphrase 32 at 60, heterogeneity 31 at 46, code of conduct 31 at 57, threshold 30 at 16, automaticity 30 at 29, sme 29 at 46, second messenger 29 at 60, power 28 at 36, baseline 26 at 38, motif 26 at 66, plaque 26 at 74"
+ },
+ {
+  "date": "2026-12-05",
+  "pages": [
+   "terms/electrolysis/index.html",
+   "terms/frequency/index.html",
+   "terms/weight/index.html",
+   "terms/longitudinal-wave/index.html",
+   "terms/centre-of-mass/index.html",
+   "terms/imagery/index.html",
+   "terms/tone/index.html",
+   "terms/negative-reinforcement/index.html",
+   "terms/oxidation-state/index.html",
+   "terms/antidiuretic-hormone/index.html",
+   "terms/golden-ratio/index.html",
+   "terms/percentage-change/index.html",
+   "terms/pressure-ulcer/index.html",
+   "terms/dehydration/index.html",
+   "terms/secondary-socialisation/index.html",
+   "terms/turgor-pressure/index.html",
+   "terms/bounded-rationality/index.html",
+   "terms/mode/index.html"
+  ],
+  "field": "new indexable pages (title, description and depth)",
+  "reason": "established GCSE, A level and university terms with steady search demand whose pages existed but weren't indexable (one-line definitions only): full hand-written depth, titles in the words students search, and the most-searched meaning leading (frequency and weight: GCSE physics; tone and imagery: literature; mode: statistics)",
+  "evidence": "pages were noindex in docs/seo/inventory.csv of 2026-12-05; no Search Console data yet, so these are measured from their first impressions"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/citation-helper/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2 (US finals): the tool now formats MLA 9 and Chicago 18, so the title names the styles US students search (APA, MLA, Chicago) and the description lists all six",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv (Search Console, 28 days to 2026-12-05): no impressions in the US for citation generator, apa/mla/chicago citation generator (q066 to q072); autocomplete-check-2026-12-05.json confirms those searches"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/gpa-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2: the calculator now gives weighted, unweighted and cumulative GPA, so the title and description name them",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: no US impressions for gpa calculator, weighted, unweighted, cumulative or semester gpa calculator (q078 to q084), all confirmed in autocomplete-check-2026-12-05.json"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/final-grade-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2: lead the title with the question searched (\"what do I need on my final\") and say the page answers for each letter grade, which the tool now shows",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: \"what do i need on my final\" US, 5 impressions, 0 clicks, average position 30.8; \"final grade calculator\" US, no impressions"
+ },
+ {
+  "date": "2026-12-08",
+  "pages": [
+   "tools/ucas-points-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 13: the calculator now uses UCAS's 2027 Tariff tables and adds T Levels, so the title and description say 2027 and name T Levels",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: \"ucas points calculator\" UK, 0 impressions (q189), confirmed in autocomplete"
+ },
+ {
+  "date": "2026-12-08",
+  "pages": [
+   "features/heatmap/index.html"
+  ],
+  "field": "description",
+  "reason": "strategy decision: Momentum replaces streaks (docs/STRATEGY-BUILD-PLAN.md, batch 1), so the description says 'good runs' instead of 'streaks'; the meaning and keywords are otherwise unchanged",
+  "evidence": "docs/STRATEGY-BUILD-PLAN.md, batch 1: streaks are retracted across the product and its pages"
+ },
+ {
+  "date": "2026-12-11",
+  "pages": [
+   "journey.html"
+  ],
+  "field": "description",
+  "reason": "strategy decision: Momentum replaces streaks (docs/STRATEGY-BUILD-PLAN.md, batch 1), so the description says 'Momentum' instead of 'streak'; the meaning and keywords are otherwise unchanged",
+  "evidence": "docs/STRATEGY-BUILD-PLAN.md, batch 1: streaks are retracted across the product and its pages",
+  "override": "a product change: the page described a streak feature the product no longer frames as a streak"
  }
 ]

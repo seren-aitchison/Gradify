@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-food-security-threats",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food security",
+ "title": "Threats to food security",
+ "caption": "A rising birth rate, changing diets, new pests and pathogens, failed rains, the cost of inputs, and conflict all threaten food security.",
+ "alt": "Six panels: a family growing larger; a cargo ship of food crates; a locust on wheat with germs; a hot sun over cracked earth; a fertiliser sack and tractor; a red barrier in front of a well.",
+ "description": [
+  "Birth rate.",
+  "Changing diets.",
+  "Pests and pathogens.",
+  "Failed rains.",
+  "Costs.",
+  "Conflict."
+ ],
+ "template": "foodSecurityThreats",
+ "labels": [
+  "birth rate",
+  "changing diets",
+  "pests and pathogens",
+  "failed rains",
+  "costs",
+  "conflict"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "six",
+   "text": "six threats"
+  }
+ ]
+}

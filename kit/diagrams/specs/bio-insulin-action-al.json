@@ -1,0 +1,30 @@
+{
+ "id": "bio-insulin-action-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Insulin, glucagon, adrenaline and the liver",
+ "title": "How insulin acts on a target cell",
+ "caption": "Insulin binds to an insulin receptor on a liver or muscle cell. Vesicles carrying glucose channel proteins fuse with the membrane, so more glucose diffuses in, and enzymes that make glycogen are activated.",
+ "alt": "A membrane with a purple receptor and a blue insulin ball on it. Vesicles holding green channels move up to the membrane; glucose hexagons pass through open channels and build up as glycogen.",
+ "description": [
+  "Insulin.",
+  "Insulin receptor.",
+  "Glucose channel proteins.",
+  "Glycogen."
+ ],
+ "template": "insulinActionAL",
+ "labels": [
+  "insulin",
+  "insulin receptor",
+  "glucose channel proteins",
+  "glycogen"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreChannels",
+   "text": "more channels in the membrane"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "bio-nucleotides-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Structure of DNA and RNA",
+ "title": "A DNA nucleotide and an RNA nucleotide",
+ "caption": "Each nucleotide has a pentose sugar, a phosphate group and a nitrogen-containing base, here adenine. The sugar in DNA is deoxyribose, which has one fewer oxygen atom than ribose, the sugar in RNA: carbon 2 of the sugar carries –H in DNA but –OH in RNA.",
+ "alt": "Structures of two nucleotides with adenine: one with deoxyribose and one with ribose, each joined to a phosphate group.",
+ "description": [
+  "A DNA nucleotide: deoxyribose, a phosphate group and a base (adenine).",
+  "An RNA nucleotide: ribose, a phosphate group and a base (adenine).",
+  "The only difference in the sugar: ribose has an –OH group where deoxyribose has –H."
+ ],
+ "renderer": "structures",
+ "panels": [
+  {
+   "smiles": "Nc1ncnc2c1ncn2[C@H]1C[C@H](O)[C@@H](COP(=O)(O)O)O1",
+   "label": "DNA nucleotide",
+   "sub": "deoxyribose + phosphate + adenine",
+   "formula": "C10H14N5O6P"
+  },
+  {
+   "smiles": "Nc1ncnc2c1ncn2[C@H]1[C@H](O)[C@H](O)[C@@H](COP(=O)(O)O)O1",
+   "label": "RNA nucleotide",
+   "sub": "ribose + phosphate + adenine",
+   "formula": "C10H14N5O7P"
+  }
+ ]
+}

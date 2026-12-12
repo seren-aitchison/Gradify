@@ -1,0 +1,28 @@
+{
+ "id": "bio-membranes-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The fluid-mosaic model of membranes",
+ "title": "Every membrane has the same structure",
+ "caption": "The cell-surface membrane and the membranes around the nucleus, mitochondria, Golgi apparatus and vesicles all have the same basic structure: a phospholipid bilayer with proteins.",
+ "alt": "An animal cell with a double-lined nucleus, a mitochondrion, a Golgi stack and vesicles. Dashed lines lead to two close-up boxes, from the cell-surface membrane and from the mitochondrion, each showing an identical phospholipid bilayer with a purple protein.",
+ "description": [
+  "Cell-surface membrane.",
+  "Membranes around organelles.",
+  "Phospholipid bilayer."
+ ],
+ "template": "membranesAL",
+ "labels": [
+  "cell-surface membrane",
+  "membranes around organelles",
+  "phospholipid bilayer"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sameStructure",
+   "text": "the membranes share one structure"
+  }
+ ]
+}

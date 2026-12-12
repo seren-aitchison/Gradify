@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-light-capture",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Pyramids of biomass",
+ "title": "Light captured by a leaf",
+ "caption": "Of the light falling on a leaf, about 99% is reflected, passes through or isn't used; about 1% becomes biomass by photosynthesis.",
+ "alt": "The sun sends a thick yellow arrow (100%) to a green leaf. Three yellow arrows bounce or pass away; a thin green arrow leads down to a small box marked about 1%.",
+ "description": [
+  "Incident light.",
+  "Reflected.",
+  "Photosynthesis."
+ ],
+ "template": "lightCapture",
+ "labels": [
+  "incident light",
+  "reflected",
+  "photosynthesis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "onePercent",
+   "text": "about 1%"
+  }
+ ]
+}

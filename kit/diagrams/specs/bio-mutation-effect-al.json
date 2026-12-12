@@ -1,0 +1,28 @@
+{
+ "id": "bio-mutation-effect-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gene mutations and their effects on polypeptides",
+ "title": "A mutation changes an enzyme's active site",
+ "caption": "If a mutation changes an amino acid, the bonds holding the tertiary structure can change, so the active site changes shape. The substrate no longer fits and fewer enzyme–substrate complexes form.",
+ "alt": "Two panels. Left: a blue enzyme with a square notch holding an orange substrate block. Right: the notch is twisted, a red dot marks the changed amino acid, and the substrate hovers above, unable to fit.",
+ "description": [
+  "Normal enzyme.",
+  "Altered active site.",
+  "Substrate."
+ ],
+ "template": "mutationEffectAL",
+ "labels": [
+  "normal enzyme",
+  "altered active site",
+  "substrate"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noFit",
+   "text": "the substrate no longer fits"
+  }
+ ]
+}

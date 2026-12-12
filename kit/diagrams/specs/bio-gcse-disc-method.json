@@ -1,0 +1,44 @@
+{
+ "id": "bio-gcse-disc-method",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antiseptics and zones of inhibition",
+ "title": "Testing antiseptics with paper discs",
+ "caption": "Mark the base of a plate already spread with bacteria into sections. Soak paper discs in each antiseptic and, lifting the lid only a little, place one disc in each section with forceps. Tape the lid at a few points, incubate at 25 °C, then measure the clear zone around each disc.",
+ "alt": "Six numbered pictures of the method. 1: a disinfectant spray bottle and cloth on a bench. 2: the base of a plate spread with bacteria, divided by pen lines into sections A, B, C and W. 3: forceps lifting a paper disc out of a dish of antiseptic. 4: side view of a plate with its lid lifted slightly while forceps place a disc on the agar. 5: the plate taped at two points, upside down in an incubator at 25 °C. 6: the plate after incubation, with clear zones of different sizes round three discs and none round the fourth, and a ruler beneath.",
+ "description": [
+  "1 Wash hands; wipe the bench with disinfectant.",
+  "2 Mark the base into sections; W is sterile water.",
+  "3 Soak each disc in an antiseptic; shake off the excess.",
+  "4 Lift the lid only a little; place each disc with sterile forceps.",
+  "5 Tape at a few points, turn over, incubate at 25 °C.",
+  "6 Measure each clear zone through the base."
+ ],
+ "template": "discMethod",
+ "labels": [
+  "disinfectant",
+  "paper disc",
+  "sterile forceps",
+  "lid",
+  "tape",
+  "clear zone"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "schoolTemp",
+   "text": "incubated at 25 °C"
+  },
+  {
+   "type": "fact",
+   "id": "tapedNotSealed",
+   "text": "the lid is taped at a few points, not sealed"
+  },
+  {
+   "type": "fact",
+   "id": "sixSteps",
+   "text": "the method has six steps"
+  }
+ ]
+}

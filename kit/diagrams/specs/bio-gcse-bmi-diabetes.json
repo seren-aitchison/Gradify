@@ -1,0 +1,52 @@
+{
+ "id": "bio-gcse-bmi-diabetes",
+ "renderer": "barchart",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Risk factors and non-communicable diseases",
+ "title": "BMI and Type 2 diabetes (example data)",
+ "caption": "Made-up example data: the percentage of people with Type 2 diabetes rises with body mass index (BMI), from 3% in the group under 25 to 22% in the group of 35 and over, about 7 times as many. Obesity is a risk factor for Type 2 diabetes.",
+ "alt": "A bar chart of the percentage of people with Type 2 diabetes in four BMI groups. Under 25: 3%. 25 to 29.9: 7%. 30 to 34.9: 14%. 35 and over: 22%. The bars rise from left to right.",
+ "description": [
+  "BMI under 25: 3%.",
+  "25 to 29.9: 7%.",
+  "30 to 34.9: 14%.",
+  "35 and over: 22%."
+ ],
+ "categories": [
+  "under 25",
+  "25–29.9",
+  "30–34.9",
+  "35+"
+ ],
+ "values": [
+  3,
+  7,
+  14,
+  22
+ ],
+ "range": {
+  "y": [
+   0,
+   25
+  ]
+ },
+ "ticks": [
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "axisLabels": [
+  "BMI group",
+  "% with Type 2 diabetes"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "35+",
+   "name": "the heaviest group has the highest rate"
+  }
+ ]
+}

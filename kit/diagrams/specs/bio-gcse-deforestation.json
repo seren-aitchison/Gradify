@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-deforestation",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Land use and deforestation",
+ "title": "Tropical deforestation",
+ "caption": "Rainforest is cleared to graze cattle, grow rice and grow biofuel crops.",
+ "alt": "Rainforest trees on the left, then tree stumps and an axe, then cattle on grass, a flooded rice field, and palm-like biofuel crops with a fuel can.",
+ "description": [
+  "Rainforest.",
+  "Cattle.",
+  "Rice fields.",
+  "Biofuels."
+ ],
+ "template": "deforestation",
+ "labels": [
+  "rainforest",
+  "cattle",
+  "rice fields",
+  "biofuels"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three uses"
+  }
+ ]
+}

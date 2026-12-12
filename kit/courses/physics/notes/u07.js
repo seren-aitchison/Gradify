@@ -2,6 +2,11 @@
 export default `
 ## Newton's law of universal gravitation
 S: Every pair of masses attracts with a force proportional to the product of their masses and inversely proportional to the square of their separation. Newton's law unified falling apples and orbiting moons under one rule.
+LV: Year 1 · Foundation
+O: State Newton's law: the force is proportional to the product of the masses and inversely proportional to the square of their separation
+O: Calculate the gravitational force between two masses using the separation between centres
+O: Explain how Newton's Moon test showed the same force governs falling objects and the Moon
+PRE: Centripetal acceleration and force
 H: The law
 E: F = Gm_{1}m_{2}/r^{2}, G = 6.674 × 10^{-11} N m^{2} kg^{-2}
 - Acts along the line joining the centres; always attractive.
@@ -14,6 +19,14 @@ X: Find the force between two 1000 kg cars 2 m apart.
 !: r is measured between centres, not between surfaces.
 P: **Investigate with the lab.** Launch the planet from different distances and watch its acceleration change. Check that doubling the distance makes the pull four times weaker.
 IX: orbits
+T: G | The constant in F = Gm1m2/r^2, equal to 6.674 × 10^-11 N m^2 kg^-2.
+T: Shell theorem | Newton's result that a spherically symmetric body acts as if all its mass were at its centre.
+SUM: Every pair of masses attracts with a force proportional to the product of their masses and inversely proportional to the square of their separation.
+SUM: The force acts along the line joining the centres, and r is measured between centres, not surfaces.
+SUM: Gravity is the weakest fundamental force but dominates at large scales because mass has only one sign.
+EV: established | Every pair of masses attracts with a force proportional to the product of their masses and inversely proportional to the square of their separation.
+SRC: OpenStax, University Physics Volume 1, section 13.1 "Newton's Law of Universal Gravitation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: State Newton's law of gravitation. | F = Gm_{1}m_{2}/r^{2}, attractive, along the line between centres.
 Q: What does the shell theorem say? | A spherically symmetric mass attracts outside bodies as if all its mass were at its centre (and exerts no net force inside a hollow shell).
 M1#physics-u07-01-q1: If the distance between two masses triples, the force: | Falls to 1/9 | Falls to 1/3 | Triples | Is unchanged | Inverse square.
@@ -32,6 +45,11 @@ Q: What did Newton's law unify? | Falling objects on Earth and orbiting moons un
 
 ## Gravitational fields
 S: A gravitational field is the region around a mass where other masses feel a force. Field lines show its direction; their density shows its strength. It replaces "action at a distance" with a local property of space.
+LV: Year 1 · Foundation
+O: Describe the field patterns of a point mass, the Earth's surface and the inside of a uniform sphere
+O: Calculate the field inside and outside a uniform solid sphere
+O: Relate Gauss's law for gravity to the shell theorem
+PRE: Newton's law of universal gravitation
 H: Field patterns
 - Point or spherical mass: radial lines pointing inward; field ∝ 1/r^{2}.
 - Near the Earth's surface: nearly uniform parallel lines (g ≈ constant).
@@ -44,6 +62,15 @@ X: Find g at half the Earth's radius (uniform density assumed).
 > g = g_{0} × (r/R) = 9.8/2 = 4.9 N kg^{-1}
 D: phys-u07-g-inside-outside
 !: The real Earth isn't uniform: its dense core makes g increase slightly with depth at first, peaking at the core–mantle boundary.
+T: Gravitational field | The region around a mass where other masses feel a force.
+T: Field lines | Lines showing the direction of a field; their density shows its strength.
+T: Gauss's law | For gravity, the flux of g through a closed surface equals −4πG times the enclosed mass.
+SUM: A gravitational field is the region around a mass where other masses feel a force.
+SUM: Outside a sphere the field falls as 1/r^2; inside a uniform solid sphere it is proportional to r, falling to zero at the centre.
+SUM: Gauss's law for gravity is the same law as electrostatics with a sign change, and gives the shell theorem in one line.
+EV: established | A gravitational field is the region around a mass where other masses feel a force.
+SRC: OpenStax, University Physics Volume 1, section 13.2 "Gravitation Near Earth's Surface" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-2-gravitation-near-earths-surface
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How does g vary inside a uniform solid sphere? | Proportionally to distance from the centre.
 Q: What is the gravitational field inside a hollow spherical shell? | Zero.
 M1#physics-u07-02-q1: Gravitational field lines near Earth's surface are: | Nearly parallel and evenly spaced | Circular | Radiating outward | Absent | A small region of a radial field looks uniform.
@@ -61,6 +88,11 @@ Q: How does g really vary with depth in the Earth? | It increases slightly at fi
 
 ## Gravitational field strength
 S: Gravitational field strength g is the force per unit mass at a point. Near the Earth's surface it's about 9.81 N kg^{-1}, numerically equal to the free-fall acceleration in m s^{-2}.
+LV: Year 1 · Application
+O: Define gravitational field strength as force per unit mass
+O: Calculate g on Mars and the variation of g with height
+O: Explain why astronauts in orbit are weightless although g is not zero
+PRE: Gravitational fields
 H: Definition
 E: g = F/m = GM/r^{2}
 - Units N kg^{-1} ≡ m s^{-2}.
@@ -74,6 +106,14 @@ P: Sensitive gravimeters (precision ~10^{-9}g) map density variations undergroun
 X: Find g on Mars (M = 6.42 × 10^{23} kg, R = 3.39 × 10^{6} m).
 > g = 6.67 × 10^{-11} × 6.42 × 10^{23}/(3.39 × 10^{6})^{2} = 3.7 N kg^{-1}
 !: Weightlessness in orbit doesn't mean zero g; it means everything around you falls with the same acceleration.
+T: Gravitational field strength | The force per unit mass at a point, g = F/m = GM/r^2, measured in N kg^-1.
+T: Gravimetry | Mapping underground density variations using sensitive gravimeters that measure tiny changes in g.
+SUM: Gravitational field strength g is the force per unit mass, about 9.81 N kg^-1 near the Earth's surface.
+SUM: The field strength falls with height as g0R^2/(R + h)^2, and fields add as vectors.
+SUM: Weightlessness in orbit doesn't mean zero g; it means everything falls with the same acceleration.
+EV: established | Gravitational field strength g is the force per unit mass, about 9.81 N kg^-1 near the Earth's surface.
+SRC: OpenStax, University Physics Volume 1, section 13.2 "Gravitation Near Earth's Surface" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-2-gravitation-near-earths-surface
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why are astronauts on the ISS weightless? | They and the station are in free fall together; g there is still about 90% of surface g.
 Q: Where on Earth's surface is g largest? | At the poles.
 M1#physics-u07-03-q1: At a height equal to Earth's radius, g is: | g_{0}/4 | g_{0}/2 | g_{0} | 0 | Distance from centre doubles.
@@ -91,6 +131,11 @@ Q: Does weightlessness in orbit mean g is zero? | No. Everything around you fall
 
 ## Gravitational potential and potential energy
 S: Gravitational potential is the work done per unit mass to bring a mass from infinity to a point. It's negative everywhere (zero at infinity), and differences in potential give the energy needed to move between places.
+LV: Year 1 · Application
+O: Define gravitational potential as the work done per unit mass to bring a mass from infinity
+O: Calculate the energy needed to lift a satellite using differences in potential
+O: Relate the field to the potential gradient
+PRE: Gravitational field strength
 H: Definitions
 E: V = −GM/r :: potential (J kg^{-1})
 E: U = −GMm/r :: potential energy of mass m
@@ -104,6 +149,15 @@ X: How much energy lifts a 1000 kg satellite from the surface to 400 km?
 > ≈ 3.7 × 10^{9} J (mgh with g = 9.8 would give 3.9 × 10^{9} J)
 D: phys-u07-potential-well
 !: Potential is negative and becomes less negative (increases) with height. "Higher potential" means closer to zero.
+T: Gravitational potential | The work done per unit mass to bring a mass from infinity to a point; V = −GM/r, negative everywhere and zero at infinity.
+T: Equipotentials | Surfaces of equal potential, spheres around a planet; no work is done moving along one.
+T: Potential well | The region of negative potential around a planet that a mass must climb out of to escape.
+SUM: Gravitational potential is negative everywhere and zero at infinity, with V = −GM/r.
+SUM: Differences in potential give the energy needed to move between places, and mgh is a good approximation near the surface.
+SUM: The field is minus the potential gradient, g = −dV/dr.
+EV: established | Gravitational potential is negative everywhere and zero at infinity, with V = −GM/r.
+SRC: OpenStax, University Physics Volume 1, section 13.3 "Gravitational Potential Energy and Total Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Why is gravitational potential negative? | Zero is defined at infinity, and gravity is attractive, so work must be done to move away.
 Q: How is field related to potential? | g = −dV/dr: the field points down the potential gradient.
 M1#physics-u07-04-q1: Earth's surface potential is about −62.5 MJ kg^{-1}. The energy to fully escape for 1 kg is: | 62.5 MJ | 9.8 J | 0 | 125 MJ | You must raise V to zero.
@@ -121,6 +175,11 @@ Q: What does higher potential mean for a negative potential? | Closer to zero, w
 
 ## Escape velocity
 S: Escape velocity is the minimum launch speed for an unpowered object to escape a body's gravity completely. It's set by making kinetic energy equal to the depth of the potential well.
+LV: Year 1 · Application
+O: Derive the escape velocity by equating kinetic energy to the depth of the potential well
+O: Calculate the escape velocity from a planet or moon
+O: Explain why the Moon has no atmosphere using thermal speeds of gas molecules
+PRE: Gravitational potential and potential energy
 H: Derivation
 E: ½mv_{esc}^{2} = GMm/R ⇒ v_{esc} = √(2GM/R) = √(2gR)
 - Independent of the projectile's mass and launch direction (ignoring the atmosphere and obstacles).
@@ -135,6 +194,14 @@ X: Find the escape velocity from the Moon (M = 7.35 × 10^{22} kg, R = 1.74 × 1
 !: Rockets don't need to reach escape velocity at launch; with continuous thrust they can climb slowly. v_{esc} applies to an unpowered launch.
 P: **Investigate with the lab.** Increase the launch speed until the planet never comes back. Compare that speed with the circular orbital speed at the same distance: it is √2 times larger.
 IX: orbits
+T: Escape velocity | The minimum launch speed for an unpowered object to escape a body's gravity completely, v = √(2GM/R).
+T: Black holes | Bodies compressed within R_s = 2GM/c^2, the radius where the escape velocity would equal c.
+SUM: Escape velocity is the minimum launch speed for an unpowered object to escape a body's gravity completely.
+SUM: It is set by making kinetic energy equal to the depth of the potential well and is independent of the projectile's mass.
+SUM: Rockets with continuous thrust don't need to reach escape velocity at launch.
+EV: established | Escape velocity is the minimum launch speed for an unpowered object to escape a body's gravity completely.
+SRC: OpenStax, University Physics Volume 1, section 13.3 "Gravitational Potential Energy and Total Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the escape velocity from Earth's surface? | About 11.2 km s^{-1}.
 Q: What is the Schwarzschild radius? | R_{s} = 2GM/c^{2}, the radius at which escape speed equals c.
 M1#physics-u07-05-q1: Escape velocity depends on the projectile's: | Nothing about the projectile | Mass | Shape | Charge | v_{esc} = √(2GM/R).
@@ -153,6 +220,11 @@ Q: Do rockets need to reach escape velocity at launch? | No. With continuous thr
 
 ## Orbital velocity
 S: A satellite in a circular orbit falls continuously around the planet: gravity supplies exactly the centripetal force needed at its speed. Orbital speed falls with distance, and is 1/√2 of the escape speed at the same radius.
+LV: Year 1 · Application
+O: Derive the speed and period of a circular orbit from gravity supplying the centripetal force
+O: Calculate the altitude of a geostationary satellite
+O: Compare orbital speed with escape speed at the same radius
+PRE: Escape velocity
 H: Circular orbits
 E: GMm/r^{2} = mv^{2}/r ⇒ v = √(GM/r)
 E: T = 2π√(r^{3}/GM)
@@ -167,6 +239,14 @@ X: Find the altitude of a geostationary satellite.
 !: Higher orbits are slower, though they have more total energy. To catch up with a spacecraft ahead of you in orbit, you first slow down to drop lower.
 P: **Investigate with the lab.** Put the planet in a circular orbit (eccentricity below 0.02). Then start it further out and find the circular speed again: it is lower.
 IX: orbits
+T: Orbital speed | The speed of a circular orbit, v = √(GM/r), which falls with distance.
+T: Geostationary | An orbit with period 23 h 56 min at r = 42 160 km, so the satellite stays fixed in the sky.
+SUM: A satellite in a circular orbit falls continuously, with gravity supplying exactly the centripetal force needed.
+SUM: Orbital speed falls with distance and is 1/√2 of the escape speed at the same radius.
+SUM: Higher orbits are slower, though they have more total energy.
+EV: established | A satellite in a circular orbit falls continuously, with gravity supplying exactly the centripetal force needed.
+SRC: OpenStax, University Physics Volume 1, section 13.4 "Satellite Orbits and Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the orbital speed of a circular orbit of radius r? | v = √(GM/r).
 Q: How do orbital and escape speeds at the same radius compare? | v_{esc} = √2 v_{orb}.
 M1#physics-u07-06-q1: A satellite moves to an orbit 4 times larger in radius. Its speed: | Halves | Doubles | Quarters | Stays the same | v ∝ 1/√r.
@@ -185,6 +265,11 @@ Q: How do you catch up with a spacecraft ahead of you in orbit? | Slow down to d
 
 ## Circular and elliptical orbits
 S: Bound orbits under an inverse-square force are ellipses with the central body at one focus; a circle is the special case of zero eccentricity. Unbound orbits are parabolas or hyperbolas.
+LV: Year 1 · Application
+O: Describe how eccentricity classifies circles, ellipses, parabolas and hyperbolas
+O: Calculate the semi-major axis and eccentricity from perihelion and aphelion distances
+O: Use the vis-viva equation to find orbital speeds
+PRE: Orbital velocity
 H: Ellipse geometry
 E: r = a(1 − e^{2})/(1 + e cos θ) :: a = semi-major axis, e = eccentricity
 E: r_{peri} = a(1 − e), r_{apo} = a(1 + e)
@@ -202,6 +287,15 @@ X: A comet has perihelion 0.6 AU and aphelion 35 AU. Find a and e.
 !: The Sun is at a focus of the ellipse, not at its centre.
 P: **Investigate with the lab.** Make an ellipse with eccentricity above 0.6 and watch the planet speed up near the star and slow down far away.
 IX: orbits
+T: Eccentricity | e, the measure of an orbit's shape: 0 for a circle, between 0 and 1 for an ellipse, 1 for a parabola and above 1 for a hyperbola.
+T: Semi-major axis | a, half the longest diameter of the ellipse; the total energy depends only on a.
+T: Vis-viva equation | v^2 = GM(2/r − 1/a), giving the speed at any point of an orbit.
+SUM: Bound orbits under an inverse-square force are ellipses with the central body at one focus.
+SUM: Total energy depends only on a: negative for an ellipse, zero for a parabola and positive for a hyperbola.
+SUM: A body is fastest at periapsis and slowest at apoapsis.
+EV: established | Bound orbits under an inverse-square force are ellipses with the central body at one focus.
+SRC: OpenStax, University Physics Volume 1, section 13.5 "Kepler's Laws of Planetary Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the vis-viva equation? | v^{2} = GM(2/r − 1/a).
 Q: What decides whether an orbit is bound? | Its total energy: negative energy means a bound ellipse.
 M1#physics-u07-07-q1: An orbit with e = 0 is: | A circle | A parabola | A hyperbola | A straight line | Zero eccentricity.
@@ -220,6 +314,11 @@ Q: Where is an orbiting body fastest? | At periapsis.
 
 ## Kepler's laws
 S: Kepler found three laws in Tycho Brahe's planetary data; Newton showed they follow from an inverse-square gravitational force. They still describe moons, exoplanets and binary stars.
+LV: Year 1 · Foundation
+O: State Kepler's three laws of planetary motion
+O: Calculate a planet's period from its distance using the third law
+O: Explain how the third law is used to measure masses
+PRE: Circular and elliptical orbits
 H: The laws
 - **First**: planets move in ellipses with the Sun at one focus.
 - **Second**: the line from Sun to planet sweeps equal areas in equal times (conservation of angular momentum).
@@ -234,6 +333,15 @@ D: phys-u07-kepler-period
 !: The third law in its simple form T^{2} ∝ a^{3} compares bodies orbiting the same central mass; Earth's satellites and the planets have different constants.
 P: **Investigate with the lab.** Try orbits of two sizes and compare T² with a³. Then check equal areas in equal times on an eccentric orbit.
 IX: orbits
+T: Equal areas | Kepler's second law: the line from Sun to planet sweeps equal areas in equal times, from conservation of angular momentum.
+T: Third law | T^2 ∝ a^3, with the same constant for all planets of one star.
+SUM: Planets move in ellipses with the Sun at one focus, sweep equal areas in equal times, and obey T^2 ∝ a^3.
+SUM: Newton showed the laws follow from an inverse-square gravitational force.
+SUM: Kepler's third law measures masses, from the Sun's to that of the black hole Sgr A*.
+EV: established | Planets move in ellipses with the Sun at one focus, sweep equal areas in equal times, and obey T^2 ∝ a^3.
+SRC: OpenStax, University Physics Volume 1, section 13.5 "Kepler's Laws of Planetary Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion
+SRC: OpenStax, Astronomy 2e, section 3.1 "The Laws of Planetary Motion" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What does Kepler's second law express physically? | Conservation of angular momentum.
 Q: How can Kepler's third law measure a star's mass? | From a planet's period and orbit size: M = 4π^{2}a^{3}/(GT^{2}).
 M1#physics-u07-08-q1: A planet at 4 AU has a period of: | 8 years | 4 years | 16 years | 2 years | T = a^{3/2}.
@@ -252,6 +360,11 @@ Q: Can T^{2} ∝ a^{3} compare Earth satellites with planets? | No. The simple f
 
 ## Satellite motion
 S: Satellites are placed in orbits chosen for their purpose: low orbits for imaging and the ISS, sun-synchronous polar orbits for Earth observation, medium orbits for navigation, and geostationary orbits for communications and weather.
+LV: Year 1 · Application
+O: Describe the common satellite orbits and the purpose of each
+O: Explain why drag makes a satellite speed up as it drops to a lower orbit
+O: Outline the practical issues of drag, station-keeping and space debris
+PRE: Kepler's laws
 H: Common orbits
 - **LEO** (160–2000 km): ~90 min periods; ISS, Starlink, imaging; atmospheric drag means orbits decay.
 - **Sun-synchronous**: near-polar, precessing once a year (using Earth's bulge) so each pass sees the same local time of day.
@@ -268,6 +381,16 @@ X: Why does GPS need relativity?
 !: Drag on a satellite makes it speed up, not slow down: it drops to a lower orbit where the orbital speed is higher.
 P: **Investigate with the lab.** Find the circular orbit for a satellite close in, then one further out, and compare their periods.
 IX: orbits
+T: Sun-synchronous | A near-polar orbit precessing once a year so each pass sees the same local time of day.
+T: Station-keeping | Manoeuvres that hold a satellite in its orbit against perturbations from the Moon, Sun and Earth's bulge.
+T: Kessler syndrome | Collisions between pieces of space debris creating more debris.
+SUM: Satellites are placed in orbits chosen for their purpose: LEO, sun-synchronous, MEO, geostationary and Molniya.
+SUM: Drag on a satellite makes it drop to a lower orbit where the orbital speed is higher.
+SUM: GPS satellite clocks must be corrected for relativity by a net 38 μs per day.
+EV: established | Satellites are placed in orbits chosen for their purpose: LEO, sun-synchronous, MEO, geostationary and Molniya.
+SRC: OpenStax, University Physics Volume 1, section 13.4 "Satellite Orbits and Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy
+SRC: OpenStax, Astronomy 2e, section 3.5 "Motions of Satellites and Spacecraft" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-5-motions-of-satellites-and-spacecraft
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why are Earth observation satellites often sun-synchronous? | So they pass over each place at the same local solar time, giving consistent lighting.
 Q: What happens to a LEO satellite's speed as drag lowers its orbit? | It increases.
 M1#physics-u07-09-q1: GPS satellites orbit in: | Medium Earth orbit (~20 000 km) | Geostationary orbit | LEO | Polar LEO only | About 12-hour orbits.
@@ -286,6 +409,11 @@ Q: What would happen to GPS if relativity were ignored? | Position errors would 
 
 ## Orbital energy and angular momentum
 S: An orbit's total energy fixes its size (semi-major axis); its angular momentum fixes its shape. In circular orbits, kinetic energy is half the magnitude of potential energy and total energy is negative.
+LV: Year 1 · Application
+O: Relate an orbit's total energy to its size and its angular momentum to its shape
+O: Calculate the changes in kinetic, potential and total energy when a circular orbit is raised
+O: Interpret the effective potential and its turning points
+PRE: Circular and elliptical orbits
 H: Circular orbit energies
 E: KE = GMm/(2r); U = −GMm/r; E = −GMm/(2r) = −KE :: virial theorem: 2KE = −U
 H: Ellipses
@@ -302,6 +430,14 @@ D: phys-u07-orbit-energies
 !: Total orbital energy is negative for bound orbits; "more energy" means less negative.
 P: **Investigate with the lab.** On an eccentric orbit, watch the kinetic and potential energy exchange while the total stays constant. Then give the planet escape velocity and note the total energy reaches zero.
 IX: orbits
+T: Virial theorem | For circular orbits, 2KE = −U, so the total energy E = −KE.
+T: Effective potential | U_eff = −GMm/r + L^2/(2mr^2); the L term acts like a centrifugal barrier.
+SUM: An orbit's total energy fixes its semi-major axis; its angular momentum fixes its shape.
+SUM: In circular orbits kinetic energy is half the magnitude of potential energy and the total energy is negative.
+SUM: Raising an orbit adds energy, but kinetic energy falls by the same amount the total energy rises.
+EV: established | An orbit's total energy fixes its semi-major axis; its angular momentum fixes its shape.
+SRC: OpenStax, University Physics Volume 1, section 13.4 "Satellite Orbits and Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: State the virial theorem for circular gravitational orbits. | 2KE = −U, so E = −KE = U/2.
 Q: What sets the shape of an orbit at fixed energy? | Its angular momentum (larger L means less eccentric).
 M1#physics-u07-10-q1: For a circular orbit, if KE = 5 GJ, the total energy is: | −5 GJ | 5 GJ | −10 GJ | 10 GJ | E = −KE.
@@ -320,6 +456,12 @@ Q: A 500 kg satellite moves from 7000 km to 8000 km. What is ΔE? | About +1.78 
 
 ## Two-body gravitational problem
 S: Two bodies orbiting under mutual gravity both circle their common centre of mass. Their relative motion is equivalent to one body of reduced mass orbiting a fixed centre, so Kepler's results apply exactly.
+LV: Year 1 · Application
+O: Explain how two bodies orbit their common centre of mass
+O: Use the reduced mass to treat the relative motion as one body orbiting a fixed centre
+O: Calculate the period of a binary star system from the total mass and separation
+PRE: Kepler's laws
+PRE: Centre of mass
 H: Reduction to one body
 E: μ = m_{1}m_{2}/(m_{1} + m_{2}); r = r_{1} − r_{2}
 E: μ r̈ = −Gm_{1}m_{2} r̂/r^{2}
@@ -333,6 +475,14 @@ X: Two stars of 2 and 1 solar masses orbit with separation 3 AU. Find the period
 > T^{2} = a^{3}/(M_{1} + M_{2}) (years, AU, solar masses) = 27/3 = 9
 > T = 3 years; the 2 M_{⊙} star is 1 AU from the CM, the other 2 AU
 !: Kepler's third law with only the central mass, M, is an approximation; use M + m when the companion isn't negligible.
+T: Reduced mass | μ = m1m2/(m1 + m2), the mass of the equivalent single body orbiting a fixed centre.
+T: Centre of mass | The common point both bodies orbit; each orbit's size is in inverse ratio of the masses.
+SUM: Two bodies orbiting under mutual gravity both circle their common centre of mass.
+SUM: Their relative motion is equivalent to one body of reduced mass orbiting a fixed centre.
+SUM: Measuring both orbits of binary stars gives each mass, the main way stellar masses are known.
+EV: established | Two bodies orbiting under mutual gravity both circle their common centre of mass.
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is the reduced mass? | μ = m_{1}m_{2}/(m_{1} + m_{2}).
 Q: How do the orbits of two stars about their CM compare in size? | In inverse proportion to their masses.
 M1#physics-u07-11-q1: The Sun wobbles around the Solar System's CM mainly due to: | Jupiter | Earth | Mercury | Comets | Jupiter has most of the planetary mass.
@@ -350,6 +500,11 @@ Q: When should M + m be used in Kepler's third law? | When the companion's mass 
 
 ## Tidal forces
 S: Tidal forces arise because gravity varies across an extended body: the near side is pulled more strongly than the far side. They raise ocean tides, lock moons' rotations, heat Io's volcanoes and stretch objects falling into black holes.
+LV: Year 1 · Application
+O: Explain how tidal forces arise from gravity varying across an extended body
+O: Compare the Moon's and Sun's tidal effects on Earth
+O: Describe tidal evolution and tidal locking
+PRE: Gravitational field strength
 H: The tidal acceleration
 E: Δg ≈ 2GMd/r^{3} :: difference across a size d at distance r from mass M
 - Falls as 1/r^{3}: the Moon's tidal effect on Earth is about 2.2 times the Sun's, though the Sun's pull is much stronger.
@@ -361,6 +516,16 @@ X: Compare the Moon's and Sun's tidal effects on Earth.
 > Ratio = (M_{moon}/M_{sun})(r_{sun}/r_{moon})^{3} = (7.35 × 10^{22}/2 × 10^{30})(1.5 × 10^{11}/3.84 × 10^{8})^{3}
 > = 3.7 × 10^{-8} × 6.0 × 10^{7} ≈ 2.2
 !: Tides aren't caused by the Moon "pulling the water up" on the near side only; the far-side bulge comes from the Earth being pulled away from the water there.
+T: Tidal force | A force arising because gravity varies across an extended body, the near side pulled more strongly than the far side.
+T: Spring tides | Larger tides when the Sun and Moon are aligned, at new and full moon.
+T: Tidally locked | Rotating so as to always show one face to the body it orbits.
+SUM: Tidal forces arise because gravity varies across an extended body and fall as 1/r^3.
+SUM: The Moon's tidal effect on Earth is about 2.2 times the Sun's, and produces two bulges and two high tides a day.
+SUM: Tidal evolution makes the Moon recede and Earth's days lengthen.
+EV: established | Tidal forces arise because gravity varies across an extended body and fall as 1/r^3.
+SRC: OpenStax, University Physics Volume 1, section 13.6 "Tidal Forces" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces
+SRC: OpenStax, Astronomy 2e, section 4.6 "Ocean Tides and the Moon" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Why are there two tidal bulges? | Gravity is stronger on the near side and weaker on the far side than at Earth's centre, stretching the Earth–ocean system.
 Q: How does tidal force depend on distance? | As 1/r^{3}.
 M1#physics-u07-12-q1: Spring tides occur at: | New and full moon | First and last quarter | Only in spring | Equinoxes only | Sun and Moon aligned.
@@ -378,6 +543,11 @@ Q: What causes the far-side tidal bulge? | The Earth is pulled away from the wat
 
 ## Roche limits
 S: The Roche limit is the distance within which a body held together only by its own gravity is torn apart by a planet's tides. It explains why Saturn's rings are rings and not a moon.
+LV: Year 1 · Application
+O: Define the Roche limit
+O: Estimate the fluid Roche limit for a moon around a planet
+O: Explain why Saturn's rings cannot gather into a moon
+PRE: Tidal forces
 H: The estimate
 E: d ≈ 2.44 R_{p}(ρ_{p}/ρ_{s})^{1/3} :: fluid satellite
 E: d ≈ 1.26 R_{p}(ρ_{p}/ρ_{s})^{1/3} :: rigid satellite
@@ -391,6 +561,14 @@ X: Estimate the fluid Roche limit for an icy moon (ρ = 1000 kg m^{-3}) around S
 > d ≈ 2.44 × 58 000 × (0.69)^{1/3} = 2.44 × 58 000 × 0.88 ≈ 125 000 km
 > Saturn's bright rings end at ~137 000 km: about right
 !: The Roche limit applies to gravitationally bound bodies; your body falling towards Earth isn't torn apart, because chemical bonds are far stronger than its self-gravity.
+T: Roche limit | The distance within which a body held together only by its own gravity is torn apart by a planet's tides.
+T: Rigid satellite | A satellite treated as not deforming, whose Roche limit is about 1.26 Rp(ρp/ρs)^1/3, closer than a fluid one.
+SUM: The Roche limit is the distance within which a body held together only by its own gravity is torn apart by tides.
+SUM: Denser satellites can orbit closer, and bodies held together by material strength can survive inside the limit.
+SUM: Saturn's main rings lie inside its Roche limit for icy bodies.
+EV: established | The Roche limit is the distance within which a body held together only by its own gravity is torn apart by tides.
+SRC: OpenStax, Astronomy 2e, section 12.5 "Planetary Rings (and Enceladus)" | secondary | 2022
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What is the Roche limit? | The distance inside which tidal forces disrupt a body held together by its own gravity.
 Q: Why can't Saturn's rings form a moon? | They lie inside the Roche limit, where tides prevent clumping.
 M1#physics-u07-13-q1: A denser satellite's Roche limit is: | Closer to the planet | Farther from the planet | The same | Undefined | d ∝ (ρ_{p}/ρ_{s})^{1/3}.
@@ -408,6 +586,11 @@ Q: What kind of bodies does the Roche limit apply to? | Bodies held together onl
 
 ## Lagrange points
 S: In a system of two orbiting masses there are five points where a small third body can orbit in step with them, the gravitational and centrifugal forces balancing in the rotating frame. Spacecraft and asteroids use them.
+LV: Year 1 · Foundation
+O: Identify the positions of the five Lagrange points
+O: Estimate the distance of the Sun–Earth L2 point from Earth
+O: Explain which Lagrange points are stable and why spacecraft use halo orbits
+PRE: Two-body gravitational problem
 H: The five points
 - **L1**: between the bodies (Sun–Earth L1, 1.5 million km sunward: SOHO, DSCOVR solar monitors).
 - **L2**: beyond the smaller body (Sun–Earth L2: JWST, Gaia, Planck).
@@ -420,6 +603,15 @@ X: Find the distance of Sun–Earth L2 from Earth.
 > r ≈ 1.5 × 10^{11} × (3 × 10^{-6}/3)^{1/3} = 1.5 × 10^{11} × 0.01 = 1.5 × 10^{9} m
 > 1.5 million km
 !: Lagrange points are equilibria in the rotating frame; in an inertial frame objects there are orbiting the larger body.
+T: Lagrange points | Five points in a system of two orbiting masses where a small third body can orbit in step with them.
+T: Halo orbits | Orbits around the unstable L1, L2 or L3 points, kept with small, regular manoeuvres.
+T: Trojan asteroids | Asteroids held at the stable L4 and L5 points of Jupiter.
+SUM: In a system of two orbiting masses there are five points where a small third body can orbit in step with them.
+SUM: L1, L2 and L3 are unstable saddle points; L4 and L5 are stable if the mass ratio exceeds 25.
+SUM: Lagrange points are equilibria in the rotating frame.
+EV: established | In a system of two orbiting masses there are five points where a small third body can orbit in step with them.
+SRC: OpenStax, Astronomy 2e, section 3.6 "Gravity with More Than Two Bodies" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-6-gravity-with-more-than-two-bodies
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Why is JWST at L2? | It keeps Sun, Earth and Moon on one side for shielding and cooling, with constant geometry and continuous communications.
 Q: Which Lagrange points are stable? | L4 and L5 (when the mass ratio exceeds about 25).
 M1#physics-u07-14-q1: The Trojan asteroids are at Jupiter's: | L4 and L5 | L1 | L2 | L3 | Stable triangle points.
@@ -437,6 +629,11 @@ Q: Are Lagrange points equilibria in an inertial frame? | No, only in the rotati
 
 ## Restricted three-body problem
 S: The general three-body problem has no closed-form solution and can be chaotic. The restricted version, a tiny mass moving in the field of two massive bodies in circular orbits, is solvable enough to reveal Lagrange points, zero-velocity curves and low-energy transfer routes.
+LV: Year 1 · Evaluation
+O: Describe the setup of the restricted three-body problem
+O: Explain the role of the Jacobi constant and zero-velocity curves
+O: Discuss how mission designers exploit chaos to move spacecraft with little fuel
+PRE: Lagrange points
 H: Setup
 - Two primaries in circular orbit; a test mass doesn't affect them.
 - In the rotating frame there's a conserved quantity, the **Jacobi constant**: C = 2U_{eff} − v^{2}.
@@ -450,6 +647,14 @@ X: Why can a comet be captured temporarily by Jupiter?
 > With a Jacobi constant just allowing passage through L1 or L2, it enters Jupiter's region
 > It can loop chaotically before leaving: Shoemaker–Levy 9 was such a temporary capture
 !: The restricted problem assumes the small body has negligible mass; for comparable masses (three stars) the full problem is needed.
+T: Jacobi constant | The conserved quantity in the rotating frame, C = 2U_eff − v^2.
+T: Zero-velocity curves | Curves bounding the regions the test mass can reach for a given Jacobi constant.
+SUM: The general three-body problem has no closed-form solution and can be chaotic.
+SUM: The restricted version, a tiny mass in the field of two massive bodies in circular orbits, reveals Lagrange points and zero-velocity curves.
+SUM: The interplanetary transport network uses manifolds through Lagrange points to move spacecraft with very little fuel.
+EV: established | The general three-body problem has no closed-form solution and can be chaotic.
+SRC: OpenStax, Astronomy 2e, section 3.6 "Gravity with More Than Two Bodies" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-6-gravity-with-more-than-two-bodies
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is the Jacobi constant? | The conserved energy-like quantity of the circular restricted three-body problem in the rotating frame.
 Q: Who discovered chaos while studying the three-body problem? | Henri Poincaré.
 M1#physics-u07-15-q1: The general three-body problem: | Has no general closed-form solution | Is always periodic | Reduces to Kepler's laws | Was solved by Newton | It can be chaotic.
@@ -467,6 +672,11 @@ Q: When must the full three-body problem be used instead of the restricted one? 
 
 ## Orbital transfers
 S: Changing orbit means changing velocity with rocket burns (Δv). Mission design minimises total Δv because fuel needed grows exponentially with it. Burn direction and position decide the new orbit.
+LV: Year 1 · Application
+O: Describe prograde, retrograde, plane-change and gravity-assist manoeuvres
+O: Calculate the Δv needed for a plane change
+O: Explain why mission design minimises total Δv
+PRE: Orbital energy and angular momentum
 H: Basic manoeuvres
 - **Prograde burn** (along velocity): raises the opposite side of the orbit.
 - **Retrograde burn**: lowers the opposite side (used for de-orbiting).
@@ -480,6 +690,15 @@ X: How much Δv to change a 7.7 km s^{-1} circular orbit's inclination by 10°?
 > Δv = 2 × 7.7 × sin 5° = 1.34 km s^{-1}
 > That's why launch sites near the equator help geostationary missions
 !: A gravity assist doesn't break energy conservation: the spacecraft gains energy from the planet, which slows imperceptibly in its orbit.
+T: Δv | The change in velocity from rocket burns; the fuel needed grows exponentially with it.
+T: Gravity assist | A flyby of a moving planet that changes the spacecraft's heliocentric velocity for free.
+T: Prograde burn | A burn along the velocity, which raises the opposite side of the orbit.
+SUM: Changing orbit means changing velocity with rocket burns, and mission design minimises total Δv.
+SUM: Plane changes are very costly at high speed, so they are done at the slowest point.
+SUM: A gravity assist doesn't break energy conservation: the spacecraft gains energy from the planet.
+EV: established | Changing orbit means changing velocity with rocket burns, and mission design minimises total Δv.
+SRC: OpenStax, Astronomy 2e, section 3.5 "Motions of Satellites and Spacecraft" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-5-motions-of-satellites-and-spacecraft
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why are plane changes expensive? | They need a velocity change proportional to orbital speed: Δv = 2v sin(Δi/2).
 Q: How does a gravity assist work? | Flying past a moving planet, the spacecraft's velocity in the Sun's frame changes while its speed relative to the planet is unchanged.
 M1#physics-u07-16-q1: Firing a rocket prograde at periapsis raises: | Apoapsis | Periapsis | Inclination | Nothing | It raises the far side of the orbit.
@@ -497,6 +716,11 @@ Q: Does a gravity assist break energy conservation? | No. The spacecraft gains e
 
 ## Hohmann transfers
 S: A Hohmann transfer moves a spacecraft between two circular orbits using two burns and half an elliptical orbit that touches both. It's the most fuel-efficient two-burn transfer for most orbit ratios.
+LV: Year 1 · Application
+O: Describe a Hohmann transfer between two circular orbits
+O: Calculate the transfer time from Earth to Mars
+O: Explain why interplanetary launches happen only at particular launch windows
+PRE: Orbital transfers
 H: The transfer
 E: a_{t} = (r_{1} + r_{2})/2
 E: Δv_{1} = √(GM/r_{1})(√(2r_{2}/(r_{1} + r_{2})) − 1)
@@ -508,6 +732,14 @@ X: Earth (1 AU) to Mars (1.52 AU) transfer time.
 > a_{t} = 1.26 AU; T = a^{3/2} = 1.41 years
 > Transfer = T/2 = 0.71 years ≈ 259 days
 !: Hohmann transfers are efficient but slow; when r_{2}/r_{1} > ~11.9, a three-burn bi-elliptic transfer uses less Δv.
+T: Hohmann transfer | A transfer between two circular orbits using two burns and half an elliptical orbit that touches both.
+T: Launch windows | Times of planetary alignment when a transfer will meet its target, every ~26 months for Mars.
+SUM: A Hohmann transfer uses two burns and half an elliptical orbit that touches both circular orbits.
+SUM: It is the most fuel-efficient two-burn transfer for most orbit ratios, but slow.
+SUM: The transfer time is half the transfer orbit's period.
+EV: established | A Hohmann transfer uses two burns and half an elliptical orbit that touches both circular orbits.
+SRC: OpenStax, Astronomy 2e, section 3.5 "Motions of Satellites and Spacecraft" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-5-motions-of-satellites-and-spacecraft
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is a Hohmann transfer orbit? | An ellipse tangent to both the initial and final circular orbits, needing one burn at each.
 Q: How often do Earth–Mars Hohmann launch windows occur? | About every 26 months (the synodic period).
 M1#physics-u07-17-q1: The semi-major axis of a Hohmann transfer from r_{1} to r_{2} is: | (r_{1} + r_{2})/2 | r_{2} − r_{1} | √(r_{1}r_{2}) | r_{1}r_{2} | Periapsis r_{1}, apoapsis r_{2}.
@@ -525,6 +757,11 @@ Q: How many burns does a bi-elliptic transfer use? | Three.
 
 ## Gravitational perturbations
 S: Real orbits are perturbed by other bodies, by the non-spherical shapes of planets, by drag and by radiation pressure. Perturbation theory treats these as small corrections that slowly change the orbital elements.
+LV: Year 1 · Foundation
+O: Identify the main perturbations acting on real orbits
+O: Explain how oblateness is exploited for sun-synchronous orbits
+O: Describe how perturbations of Uranus led to the discovery of Neptune
+PRE: Satellite motion
 H: Main perturbations
 - **Third bodies**: the Moon and Sun on Earth satellites; planets on each other.
 - **Oblateness (J_{2})**: Earth's equatorial bulge makes orbits' planes precess and their ellipses rotate. Exploited for sun-synchronous orbits.
@@ -537,6 +774,15 @@ X: How do you choose a sun-synchronous orbit's inclination?
 > The J_{2} nodal precession rate depends on inclination and altitude
 > At ~800 km, an inclination of ~98.6° (slightly retrograde) gives 360° per year, matching Earth's orbit around the Sun
 !: Perturbations add up over many orbits; an effect too small to matter in one orbit can dominate over years.
+T: Perturbation theory | Treats disturbances to an orbit as small corrections that slowly change the orbital elements.
+T: Oblateness | A planet's equatorial bulge (J2), which makes orbit planes precess and ellipses rotate.
+T: Resonances | Repeated tugs at the same orbital phase that build up effects, such as the Kirkwood gaps.
+SUM: Real orbits are perturbed by other bodies, non-spherical planets, drag and radiation pressure.
+SUM: Perturbation theory treats these as small corrections that slowly change the orbital elements.
+SUM: Perturbations add up over many orbits, so a small effect can dominate over years.
+EV: established | Real orbits are perturbed by other bodies, non-spherical planets, drag and radiation pressure.
+SRC: OpenStax, Astronomy 2e, section 3.6 "Gravity with More Than Two Bodies" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/3-6-gravity-with-more-than-two-bodies
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: How was Neptune discovered? | By predicting its position from unexplained perturbations in Uranus's orbit.
 Q: What is J_{2}? | The coefficient describing a planet's oblateness, the main perturbation on low satellite orbits.
 M1#physics-u07-18-q1: Io, Europa and Ganymede are in a: | 1:2:4 orbital resonance | 1:1 resonance | Random pattern | 2:3 resonance | The Laplace resonance.
@@ -554,6 +800,11 @@ Q: Why can tiny perturbations dominate over time? | Their effects add up over ma
 
 ## Precession of orbits
 S: Under a pure inverse-square force around a point mass, an orbit's ellipse stays fixed. Any deviation (other planets, a planet's oblateness, general relativity) makes the ellipse rotate slowly: apsidal precession.
+LV: Year 1 · Application
+O: Explain why deviations from a pure inverse-square force make an orbit precess
+O: Calculate Mercury's general relativistic precession per orbit
+O: Distinguish apsidal precession from nodal precession
+PRE: Gravitational perturbations
 H: Causes
 - Planetary perturbations: most of Mercury's 574″ per century perihelion precession.
 - Oblateness of the central body.
@@ -567,6 +818,14 @@ X: Calculate Mercury's GR precession per orbit.
 > 6π × 6.67 × 10^{-11} × 2 × 10^{30}/(9 × 10^{16} × 5.79 × 10^{10} × 0.957) = 5.0 × 10^{-7} rad per orbit
 > × 415 orbits per century = 2.1 × 10^{-4} rad = 43″ per century
 !: Most of Mercury's precession is Newtonian (from other planets); only the 43″ residue needed new physics.
+T: Apsidal precession | The slow rotation of an orbit's ellipse caused by any deviation from a pure inverse-square force.
+T: Nodal precession | The swinging around of the orbital plane itself.
+SUM: Under a pure inverse-square force around a point mass an orbit's ellipse stays fixed.
+SUM: Other planets, oblateness and general relativity make the ellipse rotate slowly.
+SUM: Most of Mercury's precession is Newtonian; only the 43″ per century residue needed general relativity.
+EV: established | Under a pure inverse-square force around a point mass an orbit's ellipse stays fixed.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: How much of Mercury's perihelion precession is due to GR? | About 43 arcseconds per century.
 Q: Why does an orbit precess if the force isn't exactly inverse-square? | Only the 1/r^{2} force (and the harmonic force) give closed orbits (Bertrand's theorem).
 M1#physics-u07-19-q1: The Moon's orbital plane precesses with a period of: | 18.6 years | 1 month | 26 000 years | 1 year | Nodal precession.
@@ -584,6 +843,11 @@ Q: What is Bertrand's theorem? | Only the inverse-square and harmonic forces giv
 
 ## General relativistic corrections
 S: General relativity treats gravity as curved spacetime. For weak fields it reproduces Newton, but it adds small, measurable corrections: clocks run slower deeper in gravity, light bends twice the Newtonian amount, orbits precess, and signals are delayed.
+LV: Year 1 · Application
+O: Describe the main corrections general relativity adds to Newtonian gravity
+O: Calculate the gravitational time dilation for a clock at a greater height
+O: Explain why relativistic corrections are essential for GPS
+PRE: Precession of orbits
 H: Key effects
 E: Δt/t ≈ ΔΦ/c^{2} = gh/c^{2} :: gravitational time dilation near Earth
 E: θ = 4GM/(c^{2}b) :: bending of light passing mass M at distance b (1.75″ at the Sun's edge)
@@ -598,6 +862,16 @@ X: How much faster does a clock 1 km higher run per day?
 > Δt/t = 9.8 × 1000/(9 × 10^{16}) = 1.1 × 10^{-13}
 > × 86 400 s ≈ 9.4 ns per day
 !: GR corrections aren't "tiny so irrelevant": in GPS and precise timekeeping they're essential engineering.
+T: Gravitational redshift | The loss of frequency of light climbing out of a potential well.
+T: Shapiro delay | The delay of radar signals passing the Sun, about 200 μs.
+T: Frame dragging | The twisting of spacetime by rotating masses.
+SUM: General relativity treats gravity as curved spacetime and reproduces Newton for weak fields.
+SUM: It adds measurable corrections: clocks run slower deeper in gravity, light bends twice the Newtonian amount, and signals are delayed.
+SUM: GR corrections are essential engineering in GPS and precise timekeeping.
+EV: established | General relativity treats gravity as curved spacetime and reproduces Newton for weak fields.
+SRC: OpenStax, University Physics Volume 1, section 13.7 "Einstein's Theory of Gravity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity
+SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: How much does light bend passing the edge of the Sun? | 1.75 arcseconds (twice the Newtonian prediction).
 Q: What is gravitational redshift? | The decrease in frequency of light climbing out of a gravitational potential well.
 M1#physics-u07-20-q1: Which experiment first confirmed light bending? | Eddington's 1919 eclipse expedition | Michelson–Morley | Pound–Rebka | LIGO | Star positions near the eclipsed Sun shifted.
@@ -615,6 +889,11 @@ Q: Why are GR corrections not irrelevant despite being small? | They are essenti
 
 ## Gravitational lensing
 S: Mass bends light, so a galaxy or cluster in front of a distant source acts as a lens, distorting, magnifying and multiplying its images. Lensing weighs dark matter, finds exoplanets and magnifies the most distant galaxies.
+LV: Year 1 · Foundation
+O: Explain how mass bending light makes a galaxy or cluster act as a lens
+O: Distinguish strong lensing, weak lensing and microlensing
+O: Describe how lensing provides evidence for dark matter
+PRE: General relativistic corrections
 H: Regimes
 - **Strong lensing**: multiple images, arcs and Einstein rings when source, lens and observer align.
 - **Weak lensing**: small, statistical distortions of many background galaxy shapes; maps mass including dark matter.
@@ -628,6 +907,15 @@ X: Why do lensed images of the same quasar flicker at different times?
 > Light paths have different lengths and gravitational delays
 > Measuring the delay (days to months) and the lens mass model gives distances and H_{0}
 !: Gravitational lenses aren't like glass lenses: they have no single focal point, producing arcs and rings rather than sharp images.
+T: Einstein ring | A ring image formed in strong lensing when source, lens and observer align.
+T: Weak lensing | Small, statistical distortions of many background galaxy shapes, used to map mass including dark matter.
+T: Microlensing | The temporary brightening of a star when another star passes in front of it.
+SUM: Mass bends light, so a galaxy or cluster in front of a distant source distorts, magnifies and multiplies its images.
+SUM: Lensing weighs dark matter, finds exoplanets and magnifies the most distant galaxies.
+SUM: Gravitational lenses have no single focal point, producing arcs and rings rather than sharp images.
+EV: established | Mass bends light, so a galaxy or cluster in front of a distant source distorts, magnifies and multiplies its images.
+SRC: OpenStax, Astronomy 2e, section 28.4 "The Challenge of Dark Matter" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What is an Einstein ring? | A ring image formed when a source, lens and observer are exactly aligned.
 Q: How does weak lensing reveal dark matter? | It measures the total mass from distortions of background galaxies, including mass that emits no light.
 M1#physics-u07-21-q1: Microlensing has been used to discover: | Exoplanets | Black hole spins | Neutrinos | Cosmic rays | Planets add brief features to lensing light curves.
@@ -645,6 +933,11 @@ Q: How do gravitational lenses differ from glass lenses? | They have no single f
 
 ## Gravitational waves
 S: Gravitational waves are ripples in spacetime that travel at the speed of light, produced by accelerating masses. Predicted by Einstein in 1916, they were first detected directly in 2015 by LIGO from two merging black holes.
+LV: Year 1 · Foundation
+O: Describe the properties of gravitational waves
+O: Estimate the arm-length change in LIGO for a given strain
+O: Outline how gravitational waves are detected
+PRE: General relativistic corrections
 H: Properties
 - Transverse; two polarisations (+ and ×) that stretch and squeeze space at 90°.
 - Strain h = ΔL/L; typical detected strains ~10^{-21}: a change of 10^{-18} m in a 4 km arm.
@@ -660,6 +953,14 @@ X: Estimate the arm-length change for h = 10^{-21} in LIGO.
 > ΔL = hL = 10^{-21} × 4000 = 4 × 10^{-18} m
 > About 1/1000 of a proton's diameter
 !: Gravitational waves are not "gravity waves" in fluids (waves on water restored by gravity); they're oscillations of spacetime itself.
+T: Gravitational waves | Ripples in spacetime travelling at the speed of light, produced by accelerating masses.
+T: Strain | h = ΔL/L, the fractional change in length caused by a gravitational wave.
+SUM: Gravitational waves are ripples in spacetime that travel at the speed of light, produced by changing mass quadrupoles.
+SUM: They were first detected directly in 2015 by LIGO from two merging black holes.
+SUM: GW170817 showed gravitational waves travel at c and that neutron-star mergers make heavy elements like gold.
+EV: established | Gravitational waves are ripples in spacetime that travel at the speed of light, produced by changing mass quadrupoles.
+SRC: OpenStax, Astronomy 2e, section 24.7 "Gravitational Wave Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What was the first direct detection of gravitational waves? | GW150914 by LIGO in 2015, from two merging black holes.
 Q: What is gravitational-wave strain? | The fractional change in length, h = ΔL/L.
 M1#physics-u07-22-q1: Gravitational waves travel at: | The speed of light | Faster than light | The speed of sound | 0.1c | Confirmed by GW170817.

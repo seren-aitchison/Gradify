@@ -1,0 +1,10536 @@
+{
+ "spec": "aqa-gcse-business",
+ "specVersion": "1.0",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.58,
+     "share": 0.34,
+     "matched": [
+      "entrepreneurship",
+      "enterprise",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.1,
+     "share": 0.28,
+     "matched": [
+      "impact",
+      "real",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.19,
+     "share": 0.17,
+     "matched": [
+      "impact",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.02,
+     "share": 0.72,
+     "matched": [
+      "operation"
+     ]
+    },
+    {
+     "id": "u08-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.15,
+     "share": 0.28,
+     "matched": [
+      "real",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.14,
+     "share": 0.28,
+     "matched": [
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.52,
+     "share": 0.53,
+     "matched": [
+      "human",
+      "busines"
+     ]
+    },
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.97,
+     "share": 0.47,
+     "matched": [
+      "resourc"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.51,
+     "share": 0.47,
+     "matched": [
+      "resourc"
+     ]
+    }
+   ]
+  },
+  "3.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.91,
+     "share": 1,
+     "matched": [
+      "marketing",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.41,
+     "share": 1,
+     "matched": [
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.02,
+     "share": 1,
+     "matched": [
+      "finance",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.26,
+     "share": 0.74,
+     "matched": [
+      "purpose"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.82,
+     "share": 1,
+     "matched": [
+      "purpose",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.05,
+     "share": 0,
+     "matched": [
+      "purpose",
+      "business"
+     ]
+    },
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.13,
+     "share": 0,
+     "matched": [
+      "purpose"
+     ]
+    }
+   ]
+  },
+  "3.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.43,
+     "share": 0.5,
+     "matched": [
+      "reason",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.43,
+     "share": 1,
+     "matched": [
+      "reason",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.03,
+     "share": 0.66,
+     "matched": [
+      "basic",
+      "typ"
+     ]
+    },
+    {
+     "id": "u10-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.71,
+     "share": 0.66,
+     "matched": [
+      "basic",
+      "typ",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.82,
+     "share": 0.1,
+     "matched": [
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.58,
+     "share": 0.1,
+     "matched": [
+      "purpose",
+      "business",
+      "busines"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "producing"
+   ]
+  },
+  "3.1.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.71,
+     "share": 0.18,
+     "matched": [
+      "purpose",
+      "servic"
+     ]
+    }
+   ]
+  },
+  "3.1.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.35,
+     "share": 1,
+     "matched": [
+      "enterprise",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.61,
+     "share": 1,
+     "matched": [
+      "enterprise",
+      "busines"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.04,
+     "share": 1,
+     "matched": [
+      "enterprise",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.1.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.09,
+     "share": 0.26,
+     "matched": [
+      "opportunity",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.1.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.01,
+     "share": 1,
+     "matched": [
+      "service",
+      "benefit",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.1.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.47,
+     "share": 0.4,
+     "matched": [
+      "dynamic"
+     ]
+    }
+   ]
+  },
+  "3.1.1.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.71,
+     "share": 0.29,
+     "matched": [
+      "purpose",
+      "servic"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.53,
+     "share": 0.29,
+     "matched": [
+      "servic",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.1.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.13,
+     "share": 0.49,
+     "matched": [
+      "production",
+      "purpose"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.82,
+     "share": 0.49,
+     "matched": [
+      "production",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.1.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.24,
+     "share": 1,
+     "matched": [
+      "land",
+      "enterprise",
+      "labour",
+      "capital",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.1.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.21,
+     "share": 1,
+     "matched": [
+      "opportunity",
+      "define",
+      "business",
+      "cost"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.22,
+     "share": 0.54,
+     "matched": [
+      "define",
+      "business",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.1.1.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 34.74,
+     "share": 0.58,
+     "matched": [
+      "tertiary",
+      "sector",
+      "secondary",
+      "primary",
+      "purpose"
+     ]
+    }
+   ]
+  },
+  "3.1.1.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.76,
+     "share": 0.55,
+     "matched": [
+      "enterprise",
+      "entrepreneur"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10,
+     "share": 0.28,
+     "matched": [
+      "enterprise",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.1.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.18,
+     "share": 0.11,
+     "matched": [
+      "organised",
+      "purpose"
+     ]
+    },
+    {
+     "id": "u09-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.16,
+     "share": 0.17,
+     "matched": [
+      "characteristic",
+      "entrepreneur"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "willingnes",
+    "take"
+   ]
+  },
+  "3.1.1.s": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.25,
+     "share": 0.18,
+     "matched": [
+      "flexible",
+      "job",
+      "working"
+     ]
+    },
+    {
+     "id": "u07-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.94,
+     "share": 0.12,
+     "matched": [
+      "current",
+      "working"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "bos",
+    "dissatisfaction"
+   ]
+  },
+  "3.1.1.t": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.53,
+     "share": 0.26,
+     "matched": [
+      "environmental",
+      "environment",
+      "economic",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.53,
+     "share": 0.25,
+     "matched": [
+      "environment",
+      "economic",
+      "chang",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.41,
+     "share": 1,
+     "matched": [
+      "sole",
+      "trader",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.98,
+     "share": 1,
+     "matched": [
+      "sole",
+      "trader",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.29,
+     "share": 0,
+     "matched": [
+      "ownership",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.9,
+     "share": 0,
+     "matched": [
+      "ownership"
+     ]
+    }
+   ]
+  },
+  "3.1.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.06,
+     "share": 1,
+     "matched": [
+      "partnership",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.65,
+     "share": 1,
+     "matched": [
+      "partnership",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.25,
+     "share": 0.47,
+     "matched": [
+      "ownership",
+      "legal"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.74,
+     "share": 0.47,
+     "matched": [
+      "legal",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.11,
+     "share": 1,
+     "matched": [
+      "ltd",
+      "private",
+      "ownership",
+      "limited",
+      "company"
+     ]
+    }
+   ]
+  },
+  "3.1.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.86,
+     "share": 0.22,
+     "matched": [
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.95,
+     "share": 1,
+     "matched": [
+      "plc",
+      "ownership",
+      "public",
+      "limited",
+      "company"
+     ]
+    }
+   ]
+  },
+  "3.1.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.46,
+     "share": 0.26,
+     "matched": [
+      "benefit",
+      "busines"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.22,
+     "share": 0.26,
+     "matched": [
+      "benefit",
+      "busines"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "drawback"
+   ]
+  },
+  "3.1.2.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.93,
+     "share": 0.23,
+     "matched": [
+      "organisation",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.91,
+     "share": 0.25,
+     "matched": [
+      "liability",
+      "sourc",
+      "legal",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.1,
+     "share": 0.23,
+     "matched": [
+      "liability",
+      "ownership",
+      "legal",
+      "control"
+     ]
+    },
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.34,
+     "share": 0.25,
+     "matched": [
+      "finance",
+      "sourc",
+      "control",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.46,
+     "share": 0.49,
+     "matched": [
+      "liability",
+      "ownership",
+      "limited",
+      "legal"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.3,
+     "share": 0.49,
+     "matched": [
+      "liability",
+      "limited",
+      "legal",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.77,
+     "share": 0.49,
+     "matched": [
+      "liability",
+      "limited",
+      "legal",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.2.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.19,
+     "share": 0.18,
+     "matched": [
+      "incorporation",
+      "ownership",
+      "legal"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.13,
+     "share": 0.22,
+     "matched": [
+      "start-up",
+      "legal",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.93,
+     "share": 1,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.62,
+     "share": 0,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    },
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.78,
+     "share": 0,
+     "matched": [
+      "objectiv"
+     ]
+    }
+   ]
+  },
+  "3.1.3.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.92,
+     "share": 1,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.95,
+     "share": 0.6,
+     "matched": [
+      "purpose",
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.92,
+     "share": 0.24,
+     "matched": [
+      "growth",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u08-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.14,
+     "share": 0.42,
+     "matched": [
+      "maximisation",
+      "profit"
+     ]
+    }
+   ]
+  },
+  "3.1.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.39,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.55,
+     "share": 0.38,
+     "matched": [
+      "share",
+      "market",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.97,
+     "share": 0.38,
+     "matched": [
+      "share",
+      "market",
+      "busines"
+     ]
+    },
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.54,
+     "share": 0.38,
+     "matched": [
+      "share",
+      "objectiv",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.1.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.03,
+     "share": 0.45,
+     "matched": [
+      "ethical",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.1.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 1,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.37,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    },
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.15,
+     "share": 0.63,
+     "matched": [
+      "shareholder",
+      "value"
+     ]
+    }
+   ]
+  },
+  "3.1.3.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.39,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.39,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.49,
+     "share": 1,
+     "matched": [
+      "aim",
+      "objectiv",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.08,
+     "share": 1,
+     "matched": [
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.69,
+     "share": 0.27,
+     "matched": [
+      "size",
+      "organisation",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.58,
+     "share": 0.25,
+     "matched": [
+      "aim",
+      "objectiv",
+      "organisation",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.78,
+     "share": 0.29,
+     "matched": [
+      "size",
+      "competition",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.3.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.21,
+     "share": 0.07,
+     "matched": [
+      "aim",
+      "objectiv",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.26,
+     "share": 0.08,
+     "matched": [
+      "value",
+      "market",
+      "business",
+      "busines"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "evolve",
+    "larger",
+    "smaller",
+    "expansion",
+    "increasing",
+    "consideration"
+   ]
+  },
+  "3.1.3.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.28,
+     "share": 0.41,
+     "matched": [
+      "measured",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.4.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.63,
+     "share": 1,
+     "matched": [
+      "stakeholder",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.5,
+     "share": 0,
+     "matched": [
+      "stakeholder"
+     ]
+    },
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.34,
+     "share": 0,
+     "matched": [
+      "stakeholder"
+     ]
+    }
+   ]
+  },
+  "3.1.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.01,
+     "share": 0.53,
+     "matched": [
+      "stakeholder"
+     ]
+    }
+   ]
+  },
+  "3.1.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.01,
+     "share": 0.37,
+     "matched": [
+      "stakeholder"
+     ]
+    }
+   ]
+  },
+  "3.1.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.11,
+     "share": 0.15,
+     "matched": [
+      "stakeholder",
+      "busines"
+     ]
+    },
+    {
+     "id": "u08-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.04,
+     "share": 1,
+     "matched": [
+      "activity",
+      "impact",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.4.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.61,
+     "share": 1,
+     "matched": [
+      "stakeholder",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.4.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.4,
+     "share": 1,
+     "matched": [
+      "owner",
+      "stakeholder",
+      "employe",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.1.4.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.01,
+     "share": 0.31,
+     "matched": [
+      "stakeholder"
+     ]
+    }
+   ]
+  },
+  "3.1.4.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.34,
+     "share": 1,
+     "matched": [
+      "community",
+      "supplier",
+      "stakeholder"
+     ]
+    }
+   ]
+  },
+  "3.1.4.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.03,
+     "share": 0.22,
+     "matched": [
+      "community",
+      "owner",
+      "stakeholder"
+     ]
+    }
+   ]
+  },
+  "3.1.4.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.74,
+     "share": 0.38,
+     "matched": [
+      "conflict",
+      "stakeholder",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.1.5.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.2,
+     "share": 0,
+     "matched": [
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.18,
+     "share": 0,
+     "matched": [
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.5.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.06,
+     "share": 0.27,
+     "matched": [
+      "availability",
+      "labour",
+      "market",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.1.6.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.03,
+     "share": 0.61,
+     "matched": [
+      "purpose",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.57,
+     "share": 0.55,
+     "matched": [
+      "planning",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.6.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.03,
+     "share": 0.39,
+     "matched": [
+      "section",
+      "plan",
+      "planning",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.6.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.31,
+     "share": 0.31,
+     "matched": [
+      "finance",
+      "financial",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.63,
+     "share": 0.19,
+     "matched": [
+      "finance",
+      "planning",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.6.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.63,
+     "share": 0.16,
+     "matched": [
+      "financial",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.97,
+     "share": 0.04,
+     "matched": [
+      "planning",
+      "busines"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "calculation",
+    "detailing"
+   ]
+  },
+  "3.1.6.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.03,
+     "share": 1,
+     "matched": [
+      "section",
+      "plan",
+      "planning",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.6.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.57,
+     "share": 0.27,
+     "matched": [
+      "planning",
+      "busines"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.52,
+     "share": 0.46,
+     "matched": [
+      "planning",
+      "benefit",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.6.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.72,
+     "share": 0.57,
+     "matched": [
+      "fixed",
+      "variable",
+      "cost"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.59,
+     "share": 0.34,
+     "matched": [
+      "fixed",
+      "planning",
+      "cost",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.6.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.07,
+     "share": 0.75,
+     "matched": [
+      "concept",
+      "revenue",
+      "profit",
+      "cost",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.6.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.54,
+     "share": 0.33,
+     "matched": [
+      "plan",
+      "planning",
+      "busines"
+     ]
+    },
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.03,
+     "share": 0.56,
+     "matched": [
+      "write",
+      "plan"
+     ]
+    }
+   ]
+  },
+  "3.1.7.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.79,
+     "share": 0.29,
+     "matched": [
+      "method",
+      "busines"
+     ]
+    },
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.27,
+     "share": 0.29,
+     "matched": [
+      "method"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "expansion"
+   ]
+  },
+  "3.1.7.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.2,
+     "share": 0,
+     "matched": [
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.18,
+     "share": 0,
+     "matched": [
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.61,
+     "share": 0.33,
+     "matched": [
+      "benefit",
+      "busines"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.3,
+     "share": 0.33,
+     "matched": [
+      "benefit",
+      "busines"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "drawback"
+   ]
+  },
+  "3.1.7.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.9,
+     "share": 0.63,
+     "matched": [
+      "advantag",
+      "disadvantag",
+      "busines"
+     ]
+    },
+    {
+     "id": "u02-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.9,
+     "share": 0.63,
+     "matched": [
+      "advantag",
+      "disadvantag",
+      "busines"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.89,
+     "share": 0.63,
+     "matched": [
+      "advantag",
+      "disadvantag",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.5,
+     "share": 0.5,
+     "matched": [
+      "growth",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.47,
+     "share": 1,
+     "matched": [
+      "scale",
+      "economy",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.46,
+     "share": 0.41,
+     "matched": [
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.47,
+     "share": 1,
+     "matched": [
+      "diseconomy",
+      "scale",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.15,
+     "share": 0.2,
+     "matched": [
+      "organic",
+      "external",
+      "growth",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 38.26,
+     "share": 0.53,
+     "matched": [
+      "diseconomy",
+      "scale",
+      "unit",
+      "economy",
+      "growth",
+      "cost",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.47,
+     "share": 0.35,
+     "matched": [
+      "scale",
+      "economy",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.35,
+     "share": 0.25,
+     "matched": [
+      "diseconomy",
+      "scale",
+      "growth",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.1.7.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.11,
+     "share": 0.55,
+     "matched": [
+      "unit",
+      "cost",
+      "busines"
+     ]
+    },
+    {
+     "id": "u07-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10,
+     "share": 0.62,
+     "matched": [
+      "average",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.26,
+     "share": 0.42,
+     "matched": [
+      "external",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.39,
+     "share": 0.42,
+     "matched": [
+      "external",
+      "business",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.31,
+     "share": 0.42,
+     "matched": [
+      "external",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.41,
+     "share": 0.1,
+     "matched": [
+      "four"
+     ]
+    },
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.58,
+     "share": 0.23,
+     "matched": [
+      "functional",
+      "four"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "aware"
+   ]
+  },
+  "3.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.12,
+     "share": 0.72,
+     "matched": [
+      "operation"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.24,
+     "share": 1,
+     "matched": [
+      "operation",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.19,
+     "share": 1,
+     "matched": [
+      "operation",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.07,
+     "share": 0.47,
+     "matched": [
+      "resourc"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.14,
+     "share": 0.53,
+     "matched": [
+      "human",
+      "busines"
+     ]
+    },
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.45,
+     "share": 0.53,
+     "matched": [
+      "human",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.79,
+     "share": 1,
+     "matched": [
+      "influenc",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.37,
+     "share": 1,
+     "matched": [
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.61,
+     "share": 1,
+     "matched": [
+      "finance",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.2.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.02,
+     "share": 1,
+     "matched": [
+      "e-commerce"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.65,
+     "share": 1,
+     "matched": [
+      "e-commerce",
+      "technology"
+     ]
+    }
+   ]
+  },
+  "3.2.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.5,
+     "share": 1,
+     "matched": [
+      "impact"
+     ]
+    },
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.15,
+     "share": 1,
+     "matched": [
+      "impact"
+     ]
+    }
+   ]
+  },
+  "3.2.1.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.97,
+     "share": 0.47,
+     "matched": [
+      "digital",
+      "technology"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.85,
+     "share": 0.47,
+     "matched": [
+      "digital",
+      "technology"
+     ]
+    },
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.84,
+     "share": 0.47,
+     "matched": [
+      "digital",
+      "technology"
+     ]
+    }
+   ]
+  },
+  "3.2.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.5,
+     "share": 0.19,
+     "matched": [
+      "acces",
+      "digital",
+      "technology",
+      "busines"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.26,
+     "share": 0.19,
+     "matched": [
+      "e-commerce",
+      "technology",
+      "market",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.2.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.74,
+     "share": 0.12,
+     "matched": [
+      "fair",
+      "environmental",
+      "benefit",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.2.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.97,
+     "share": 0.31,
+     "matched": [
+      "environmental",
+      "consumer",
+      "busines"
+     ]
+    },
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.01,
+     "share": 0.52,
+     "matched": [
+      "understanding",
+      "consumer"
+     ]
+    }
+   ]
+  },
+  "3.2.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.07,
+     "share": 0.22,
+     "matched": [
+      "environmental",
+      "impact"
+     ]
+    },
+    {
+     "id": "u01-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.82,
+     "share": 0.22,
+     "matched": [
+      "environmental",
+      "impact"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "traffic",
+    "congestion"
+   ]
+  },
+  "3.2.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.77,
+     "share": 0.4,
+     "matched": [
+      "environmental",
+      "responsibility",
+      "ethical"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.29,
+     "share": 0.2,
+     "matched": [
+      "environmental"
+     ]
+    }
+   ]
+  },
+  "3.2.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.42,
+     "share": 0,
+     "matched": [
+      "environmental",
+      "ethical"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.26,
+     "share": 0,
+     "matched": [
+      "environmental"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recycling"
+   ]
+  },
+  "3.2.2.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.6,
+     "share": 1,
+     "matched": [
+      "environmental",
+      "benefit",
+      "decision",
+      "cost"
+     ]
+    },
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.46,
+     "share": 0.56,
+     "matched": [
+      "decision",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.2.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.12,
+     "share": 0.42,
+     "matched": [
+      "waste"
+     ]
+    },
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.04,
+     "share": 0.42,
+     "matched": [
+      "waste"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "disposing"
+   ]
+  },
+  "3.2.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.61,
+     "share": 0.22,
+     "matched": [
+      "environmental",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.2.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.86,
+     "share": 0.31,
+     "matched": [
+      "noise"
+     ]
+    },
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.35,
+     "share": 0.31,
+     "matched": [
+      "pollution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "air"
+   ]
+  },
+  "3.2.2.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.71,
+     "share": 0.24,
+     "matched": [
+      "analyse"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.1,
+     "share": 0.47,
+     "matched": [
+      "possible"
+     ]
+    }
+   ]
+  },
+  "3.2.2.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.42,
+     "share": 0,
+     "matched": [
+      "environmental",
+      "ethical"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.26,
+     "share": 0,
+     "matched": [
+      "environmental"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "warming"
+   ]
+  },
+  "3.2.2.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.77,
+     "share": 0.61,
+     "matched": [
+      "sustainability"
+     ]
+    },
+    {
+     "id": "u11-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.49,
+     "share": 1,
+     "matched": [
+      "sustainability",
+      "profit"
+     ]
+    },
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.73,
+     "share": 0.61,
+     "matched": [
+      "sustainability",
+      "environmental"
+     ]
+    }
+   ]
+  },
+  "3.2.2.m": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.31,
+     "share": 1,
+     "matched": [
+      "scarce",
+      "resourc"
+     ]
+    },
+    {
+     "id": "u02-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.44,
+     "share": 1,
+     "matched": [
+      "scarce",
+      "ethical",
+      "resourc"
+     ]
+    }
+   ]
+  },
+  "3.2.3.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.12,
+     "share": 1,
+     "matched": [
+      "rat",
+      "economic",
+      "interest",
+      "business"
+     ]
+    },
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.18,
+     "share": 1,
+     "matched": [
+      "rat",
+      "interest",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.16,
+     "share": 0,
+     "matched": [
+      "economic",
+      "business"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.85,
+     "share": 0,
+     "matched": [
+      "climate"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate"
+   ]
+  },
+  "3.2.3.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.12,
+     "share": 0.56,
+     "matched": [
+      "rat",
+      "economic",
+      "interest",
+      "business"
+     ]
+    },
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.18,
+     "share": 0.56,
+     "matched": [
+      "rat",
+      "interest",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.54,
+     "share": 1,
+     "matched": [
+      "economic",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.89,
+     "share": 1,
+     "matched": [
+      "economic",
+      "chang",
+      "interest",
+      "business"
+     ]
+    },
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.7,
+     "share": 1,
+     "matched": [
+      "chang",
+      "interest",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.16,
+     "share": 0,
+     "matched": [
+      "economic",
+      "business"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.85,
+     "share": 0,
+     "matched": [
+      "climate"
+     ]
+    }
+   ]
+  },
+  "3.2.3.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.12,
+     "share": 0.56,
+     "matched": [
+      "rat",
+      "economic",
+      "interest",
+      "business"
+     ]
+    },
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.18,
+     "share": 0.56,
+     "matched": [
+      "rat",
+      "interest",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.19,
+     "share": 1,
+     "matched": [
+      "economic",
+      "chang",
+      "business"
+     ]
+    },
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.86,
+     "share": 1,
+     "matched": [
+      "chang",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.49,
+     "share": 1,
+     "matched": [
+      "employment"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.05,
+     "share": 1,
+     "matched": [
+      "employment",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.29,
+     "share": 0.36,
+     "matched": [
+      "economic",
+      "demand",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.49,
+     "share": 1,
+     "matched": [
+      "employment"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.05,
+     "share": 1,
+     "matched": [
+      "employment",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.59,
+     "share": 0.19,
+     "matched": [
+      "economic",
+      "product",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.99,
+     "share": 0.46,
+     "matched": [
+      "consumer",
+      "economic",
+      "business"
+     ]
+    },
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.99,
+     "share": 0.54,
+     "matched": [
+      "spending",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.3.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.91,
+     "share": 0.52,
+     "matched": [
+      "rat",
+      "economic",
+      "interest",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.54,
+     "share": 0,
+     "matched": [
+      "globalisation"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate"
+   ]
+  },
+  "3.2.4.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.05,
+     "share": 0.41,
+     "matched": [
+      "globalisation",
+      "benefit",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.4.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.23,
+     "share": 1,
+     "matched": [
+      "design"
+     ]
+    },
+    {
+     "id": "u02-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.61,
+     "share": 1,
+     "matched": [
+      "design"
+     ]
+    }
+   ]
+  },
+  "3.2.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.47,
+     "share": 0.5,
+     "matched": [
+      "higher",
+      "pric"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.73,
+     "share": 0.37,
+     "matched": [
+      "pric",
+      "quality"
+     ]
+    }
+   ]
+  },
+  "3.2.4.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.3,
+     "share": 0.49,
+     "matched": [
+      "import",
+      "export",
+      "exchange",
+      "rat",
+      "business"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.26,
+     "share": 0.32,
+     "matched": [
+      "exchange",
+      "impact",
+      "rat",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.5.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.88,
+     "share": 1,
+     "matched": [
+      "employment",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.82,
+     "share": 1,
+     "matched": [
+      "employment",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.08,
+     "share": 0.47,
+     "matched": [
+      "impact"
+     ]
+    },
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.82,
+     "share": 0.47,
+     "matched": [
+      "impact"
+     ]
+    }
+   ]
+  },
+  "3.2.5.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.42,
+     "share": 1,
+     "matched": [
+      "health",
+      "safety",
+      "law"
+     ]
+    },
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.36,
+     "share": 1,
+     "matched": [
+      "health",
+      "safety",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.5.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.12,
+     "share": 0.26,
+     "matched": [
+      "business",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.2.5.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.37,
+     "share": 1,
+     "matched": [
+      "consumer",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.5.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.2,
+     "share": 0.25,
+     "matched": [
+      "employment",
+      "environment",
+      "benefit",
+      "law",
+      "busines"
+     ]
+    },
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.82,
+     "share": 0.17,
+     "matched": [
+      "employment",
+      "working",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.5.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.92,
+     "share": 1,
+     "matched": [
+      "living",
+      "national",
+      "wage",
+      "minimum"
+     ]
+    }
+   ]
+  },
+  "3.2.5.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.97,
+     "share": 0.25,
+     "matched": [
+      "health",
+      "safety",
+      "consumer",
+      "law",
+      "business"
+     ]
+    },
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.16,
+     "share": 0.23,
+     "matched": [
+      "equality",
+      "health",
+      "safety",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.6.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.86,
+     "share": 0.56,
+     "matched": [
+      "impact",
+      "environment",
+      "business"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12,
+     "share": 0.19,
+     "matched": [
+      "competitive",
+      "business"
+     ]
+    },
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.26,
+     "share": 0.44,
+     "matched": [
+      "operating"
+     ]
+    }
+   ]
+  },
+  "3.2.6.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "competitive"
+     ]
+    },
+    {
+     "id": "u01-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.31,
+     "share": 0,
+     "matched": [
+      "environment"
+     ]
+    }
+   ]
+  },
+  "3.2.6.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.1,
+     "share": 0.33,
+     "matched": [
+      "competitive",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.2.6.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12,
+     "share": 0.22,
+     "matched": [
+      "competitive",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.6.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.43,
+     "share": 1,
+     "matched": [
+      "competitive",
+      "competition"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.52,
+     "share": 1,
+     "matched": [
+      "environment",
+      "competition"
+     ]
+    }
+   ]
+  },
+  "3.2.6.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.17,
+     "share": 0.24,
+     "matched": [
+      "competitive",
+      "competition",
+      "analyse",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.2.6.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.69,
+     "share": 0.51,
+     "matched": [
+      "uncertainty",
+      "reason"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.57,
+     "share": 0.38,
+     "matched": [
+      "face",
+      "environment",
+      "risk"
+     ]
+    }
+   ]
+  },
+  "3.2.6.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12,
+     "share": 0.05,
+     "matched": [
+      "competitive",
+      "business"
+     ]
+    },
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.33,
+     "share": 0.19,
+     "matched": [
+      "reason",
+      "risk",
+      "business"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "embark",
+    "undertake",
+    "minimise"
+   ]
+  },
+  "3.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.03,
+     "share": 0.2,
+     "matched": [
+      "plan",
+      "objectiv",
+      "link",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.62,
+     "share": 0.23,
+     "matched": [
+      "finance",
+      "plan",
+      "operation",
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.4,
+     "share": 0.26,
+     "matched": [
+      "production",
+      "servic",
+      "busines"
+     ]
+    },
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.25,
+     "share": 0.33,
+     "matched": [
+      "production",
+      "operation",
+      "servic"
+     ]
+    }
+   ]
+  },
+  "3.3.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.44,
+     "share": 0.35,
+     "matched": [
+      "production",
+      "flow"
+     ]
+    },
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.79,
+     "share": 0.32,
+     "matched": [
+      "job",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.3.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.32,
+     "share": 0,
+     "matched": [
+      "production"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.68,
+     "share": 0,
+     "matched": [
+      "production"
+     ]
+    }
+   ]
+  },
+  "3.3.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.12,
+     "share": 1,
+     "matched": [
+      "production",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.3.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.11,
+     "share": 0.75,
+     "matched": [
+      "lean",
+      "consider",
+      "production"
+     ]
+    }
+   ]
+  },
+  "3.3.1.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.23,
+     "share": 1,
+     "matched": [
+      "lean",
+      "production"
+     ]
+    }
+   ]
+  },
+  "3.3.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.71,
+     "share": 1,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u07-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.64,
+     "share": 1,
+     "matched": [
+      "techniqu"
+     ]
+    }
+   ]
+  },
+  "3.3.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.76,
+     "share": 1,
+     "matched": [
+      "jit",
+      "production"
+     ]
+    }
+   ]
+  },
+  "3.3.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.37,
+     "share": 0.37,
+     "matched": [
+      "jit"
+     ]
+    },
+    {
+     "id": "u07-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.5,
+     "share": 0.54,
+     "matched": [
+      "stock",
+      "managing"
+     ]
+    },
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.03,
+     "share": 0.3,
+     "matched": [
+      "stock"
+     ]
+    }
+   ]
+  },
+  "3.3.2.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.37,
+     "share": 1,
+     "matched": [
+      "jit"
+     ]
+    }
+   ]
+  },
+  "3.3.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.14,
+     "share": 0.42,
+     "matched": [
+      "case"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.61,
+     "share": 0,
+     "matched": [
+      "procurement"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "jic"
+   ]
+  },
+  "3.3.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 32.09,
+     "share": 0.24,
+     "matched": [
+      "holding",
+      "buffer",
+      "stock",
+      "against",
+      "demand",
+      "control",
+      "cost"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.51,
+     "share": 0.07,
+     "matched": [
+      "purchasing",
+      "procurement",
+      "cost"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recognise",
+    "frequent",
+    "lost",
+    "spare",
+    "asked",
+    "draw"
+   ]
+  },
+  "3.3.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.01,
+     "share": 1,
+     "matched": [
+      "analyse"
+     ]
+    },
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.99,
+     "share": 1,
+     "matched": [
+      "analyse"
+     ]
+    }
+   ]
+  },
+  "3.3.2.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.25,
+     "share": 0.43,
+     "matched": [
+      "procurement",
+      "supplier"
+     ]
+    }
+   ]
+  },
+  "3.3.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.75,
+     "share": 1,
+     "matched": [
+      "price"
+     ]
+    },
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.54,
+     "share": 1,
+     "matched": [
+      "price"
+     ]
+    }
+   ]
+  },
+  "3.3.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.09,
+     "share": 1,
+     "matched": [
+      "procurement",
+      "quality"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.98,
+     "share": 1,
+     "matched": [
+      "quality"
+     ]
+    }
+   ]
+  },
+  "3.3.2.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.41,
+     "share": 1,
+     "matched": [
+      "reliability"
+     ]
+    },
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.06,
+     "share": 1,
+     "matched": [
+      "reliability"
+     ]
+    }
+   ]
+  },
+  "3.3.2.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.05,
+     "share": 1,
+     "matched": [
+      "procurement"
+     ]
+    }
+   ]
+  },
+  "3.3.2.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.39,
+     "share": 0.8,
+     "matched": [
+      "logistic"
+     ]
+    }
+   ]
+  },
+  "3.3.2.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.42,
+     "share": 1,
+     "matched": [
+      "efficiency"
+     ]
+    }
+   ]
+  },
+  "3.3.2.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.81,
+     "share": 0.33,
+     "matched": [
+      "benefit"
+     ]
+    }
+   ]
+  },
+  "3.3.2.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.9,
+     "share": 0.19,
+     "matched": [
+      "procurement",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.3.2.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.55,
+     "share": 0.3,
+     "matched": [
+      "procurement",
+      "quality",
+      "cost"
+     ]
+    },
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.96,
+     "share": 0.42,
+     "matched": [
+      "service",
+      "quality"
+     ]
+    }
+   ]
+  },
+  "3.3.2.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.57,
+     "share": 0.42,
+     "matched": [
+      "chain",
+      "managing",
+      "supply"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.63,
+     "share": 0.28,
+     "matched": [
+      "chain",
+      "supply"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.79,
+     "share": 0.27,
+     "matched": [
+      "benefit",
+      "supply"
+     ]
+    }
+   ]
+  },
+  "3.3.2.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.25,
+     "share": 0.31,
+     "matched": [
+      "procurement",
+      "supplier"
+     ]
+    }
+   ]
+  },
+  "3.3.2.r": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.63,
+     "share": 1,
+     "matched": [
+      "chain",
+      "supply"
+     ]
+    },
+    {
+     "id": "u11-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.53,
+     "share": 1,
+     "matched": [
+      "chain",
+      "supply"
+     ]
+    },
+    {
+     "id": "u05-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.37,
+     "share": 1,
+     "matched": [
+      "chain",
+      "supply"
+     ]
+    }
+   ]
+  },
+  "3.3.2.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.39,
+     "share": 0.25,
+     "matched": [
+      "procurement",
+      "servic"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.37,
+     "share": 0.64,
+     "matched": [
+      "servic",
+      "price",
+      "value"
+     ]
+    }
+   ]
+  },
+  "3.3.2.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.24,
+     "share": 0.09,
+     "matched": [
+      "procurement",
+      "proces",
+      "cost"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.68,
+     "share": 0.18,
+     "matched": [
+      "production",
+      "proces",
+      "cost"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "unnecessary",
+    "streamlined",
+    "tim"
+   ]
+  },
+  "3.3.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.68,
+     "share": 0.25,
+     "matched": [
+      "production",
+      "servic",
+      "customer",
+      "business"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.59,
+     "share": 0.19,
+     "matched": [
+      "problem",
+      "quality",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.3.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.41,
+     "share": 0.35,
+     "matched": [
+      "tqm",
+      "total",
+      "quality",
+      "management"
+     ]
+    }
+   ]
+  },
+  "3.3.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.25,
+     "share": 0.2,
+     "matched": [
+      "benefit",
+      "quality",
+      "business",
+      "cost"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.33,
+     "share": 0.06,
+     "matched": [
+      "quality"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "maintaining",
+    "aware",
+    "particularly",
+    "outsourcing"
+   ]
+  },
+  "3.3.3.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.67,
+     "share": 0.55,
+     "matched": [
+      "franchising",
+      "sal"
+     ]
+    }
+   ]
+  },
+  "3.3.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.38,
+     "share": 0,
+     "matched": [
+      "concept",
+      "quality"
+     ]
+    },
+    {
+     "id": "u05-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.86,
+     "share": 0,
+     "matched": [
+      "quality"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "image",
+    "reputation"
+   ]
+  },
+  "3.3.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.55,
+     "share": 1,
+     "matched": [
+      "higher",
+      "price"
+     ]
+    }
+   ]
+  },
+  "3.3.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.19,
+     "share": 0.21,
+     "matched": [
+      "quality",
+      "cost"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.64,
+     "share": 0.21,
+     "matched": [
+      "cost"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "inspection"
+   ]
+  },
+  "3.3.3.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.49,
+     "share": 0.46,
+     "matched": [
+      "training"
+     ]
+    },
+    {
+     "id": "u10-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.79,
+     "share": 0.46,
+     "matched": [
+      "training"
+     ]
+    }
+   ]
+  },
+  "3.3.3.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.5,
+     "share": 1,
+     "matched": [
+      "concept",
+      "quality",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.01,
+     "share": 1,
+     "matched": [
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.3.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.01,
+     "share": 0.39,
+     "matched": [
+      "servic",
+      "quality"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.58,
+     "share": 0.39,
+     "matched": [
+      "servic"
+     ]
+    }
+   ]
+  },
+  "3.3.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.99,
+     "share": 0.43,
+     "matched": [
+      "servic",
+      "customer",
+      "proces"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12,
+     "share": 1,
+     "matched": [
+      "sal",
+      "customer",
+      "proces"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.89,
+     "share": 0.43,
+     "matched": [
+      "proces"
+     ]
+    }
+   ]
+  },
+  "3.3.4.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.7,
+     "share": 1,
+     "matched": [
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.3.4.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.69,
+     "share": 0,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.59,
+     "share": 0,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.3.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.45,
+     "share": 0.58,
+     "matched": [
+      "creating",
+      "customer"
+     ]
+    },
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.5,
+     "share": 0.42,
+     "matched": [
+      "engagement"
+     ]
+    },
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.46,
+     "share": 0.38,
+     "matched": [
+      "creating"
+     ]
+    }
+   ]
+  },
+  "3.3.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.8,
+     "share": 0.4,
+     "matched": [
+      "service",
+      "servic",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.3.4.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.62,
+     "share": 0.16,
+     "matched": [
+      "business"
+     ]
+    },
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.44,
+     "share": 0.16,
+     "matched": [
+      "customer",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.3.4.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.8,
+     "share": 1,
+     "matched": [
+      "service",
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.88,
+     "share": 0.59,
+     "matched": [
+      "service",
+      "servic"
+     ]
+    }
+   ]
+  },
+  "3.3.4.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.54,
+     "share": 0.09,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.88,
+     "share": 0.17,
+     "matched": [
+      "servic",
+      "sal"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "post",
+    "lin",
+    "servicing"
+   ]
+  },
+  "3.3.4.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.83,
+     "share": 0.65,
+     "matched": [
+      "satisfaction"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.3,
+     "share": 0.35,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.12,
+     "share": 0.35,
+     "matched": [
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.3.4.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.3,
+     "share": 0.39,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.71,
+     "share": 1,
+     "matched": [
+      "loyalty",
+      "customer"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.2,
+     "share": 0.61,
+     "matched": [
+      "loyalty",
+      "servic"
+     ]
+    }
+   ]
+  },
+  "3.3.4.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.69,
+     "share": 0,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.59,
+     "share": 0,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "spend"
+   ]
+  },
+  "3.3.4.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.13,
+     "share": 1,
+     "matched": [
+      "profitability"
+     ]
+    },
+    {
+     "id": "u07-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.01,
+     "share": 1,
+     "matched": [
+      "profitability"
+     ]
+    }
+   ]
+  },
+  "3.3.4.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.3,
+     "share": 0.28,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.12,
+     "share": 0.28,
+     "matched": [
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 8.91,
+     "share": 0.28,
+     "matched": [
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.3.4.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.62,
+     "share": 0.15,
+     "matched": [
+      "poor"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.41,
+     "share": 0.15,
+     "matched": [
+      "poor"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "reputation",
+    "via",
+    "word",
+    "mouth"
+   ]
+  },
+  "3.3.4.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.56,
+     "share": 0.35,
+     "matched": [
+      "revenue"
+     ]
+    }
+   ]
+  },
+  "3.3.4.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.69,
+     "share": 0,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.59,
+     "share": 0,
+     "matched": [
+      "servic",
+      "customer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "websit"
+   ]
+  },
+  "3.3.4.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.58,
+     "share": 1,
+     "matched": [
+      "e-commerce"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.1,
+     "share": 1,
+     "matched": [
+      "e-commerce"
+     ]
+    }
+   ]
+  },
+  "3.3.4.r": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.06,
+     "share": 1,
+     "matched": [
+      "media",
+      "social",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.03,
+     "share": 0.2,
+     "matched": [
+      "plan",
+      "objectiv",
+      "link",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.62,
+     "share": 0.23,
+     "matched": [
+      "finance",
+      "plan",
+      "operation",
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.4.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.87,
+     "share": 0.26,
+     "matched": [
+      "purpose",
+      "busines"
+     ]
+    },
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.1,
+     "share": 0.42,
+     "matched": [
+      "activity",
+      "human",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.4.1.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.53,
+     "share": 1,
+     "matched": [
+      "organisational",
+      "structur"
+     ]
+    }
+   ]
+  },
+  "3.4.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.33,
+     "share": 0,
+     "matched": [
+      "organisational",
+      "structur"
+     ]
+    },
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.26,
+     "share": 0,
+     "matched": [
+      "organisational",
+      "structur"
+     ]
+    }
+   ]
+  },
+  "3.4.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.54,
+     "share": 0.33,
+     "matched": [
+      "organisational",
+      "structur"
+     ]
+    }
+   ]
+  },
+  "3.4.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.94,
+     "share": 0.78,
+     "matched": [
+      "span",
+      "organisational",
+      "structur"
+     ]
+    }
+   ]
+  },
+  "3.4.1.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 36.53,
+     "share": 1,
+     "matched": [
+      "delayering",
+      "command",
+      "chain",
+      "organisational",
+      "structur",
+      "control"
+     ]
+    }
+   ]
+  },
+  "3.4.1.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.72,
+     "share": 1,
+     "matched": [
+      "centralisation",
+      "decentralisation"
+     ]
+    }
+   ]
+  },
+  "3.4.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.9,
+     "share": 1,
+     "matched": [
+      "delegation"
+     ]
+    }
+   ]
+  },
+  "3.4.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.7,
+     "share": 0.23,
+     "matched": [
+      "organisational",
+      "structur",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.4.1.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.01,
+     "share": 0.25,
+     "matched": [
+      "organisational",
+      "structur",
+      "structure",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.4.1.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.83,
+     "share": 0.59,
+     "matched": [
+      "organisational",
+      "structur",
+      "structure"
+     ]
+    }
+   ]
+  },
+  "3.4.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.78,
+     "share": 1,
+     "matched": [
+      "selection",
+      "recruitment"
+     ]
+    }
+   ]
+  },
+  "3.4.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.65,
+     "share": 0,
+     "matched": [
+      "selection",
+      "recruitment"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.35,
+     "share": 0,
+     "matched": [
+      "recruitment"
+     ]
+    }
+   ]
+  },
+  "3.4.2.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.98,
+     "share": 1,
+     "matched": [
+      "selection",
+      "recruitment",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.4.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.65,
+     "share": 0,
+     "matched": [
+      "selection",
+      "recruitment"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.45,
+     "share": 1,
+     "matched": [
+      "difference",
+      "internal"
+     ]
+    }
+   ]
+  },
+  "3.4.2.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.78,
+     "share": 0.41,
+     "matched": [
+      "selection",
+      "recruitment"
+     ]
+    }
+   ]
+  },
+  "3.4.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.01,
+     "share": 0.44,
+     "matched": [
+      "employment",
+      "employe"
+     ]
+    }
+   ]
+  },
+  "3.4.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.65,
+     "share": 0,
+     "matched": [
+      "selection",
+      "recruitment"
+     ]
+    },
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.2,
+     "share": 0.27,
+     "matched": [
+      "employe",
+      "approach"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "drawback"
+   ]
+  },
+  "3.4.2.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 52.74,
+     "share": 0.62,
+     "matched": [
+      "selection",
+      "specification",
+      "recruitment",
+      "person",
+      "job",
+      "analysi",
+      "method",
+      "proces"
+     ]
+    }
+   ]
+  },
+  "3.4.2.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.56,
+     "share": 0.24,
+     "matched": [
+      "selection",
+      "recruitment",
+      "proces"
+     ]
+    }
+   ]
+  },
+  "3.4.2.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.96,
+     "share": 0.11,
+     "matched": [
+      "selection",
+      "recruitment",
+      "job"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.23,
+     "share": 0.28,
+     "matched": [
+      "zero",
+      "difference"
+     ]
+    }
+   ]
+  },
+  "3.4.2.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.54,
+     "share": 0.58,
+     "matched": [
+      "employment",
+      "benefit"
+     ]
+    },
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.01,
+     "share": 0.32,
+     "matched": [
+      "employment",
+      "employe"
+     ]
+    }
+   ]
+  },
+  "3.4.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.48,
+     "share": 1,
+     "matched": [
+      "motivation"
+     ]
+    },
+    {
+     "id": "u02-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.43,
+     "share": 1,
+     "matched": [
+      "motivation"
+     ]
+    }
+   ]
+  },
+  "3.4.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.74,
+     "share": 0,
+     "matched": [
+      "employe"
+     ]
+    },
+    {
+     "id": "u06-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.68,
+     "share": 0,
+     "matched": [
+      "employe"
+     ]
+    }
+   ]
+  },
+  "3.4.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.69,
+     "share": 0.33,
+     "matched": [
+      "benefit"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.61,
+     "share": 0.33,
+     "matched": [
+      "benefit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "motivated"
+   ]
+  },
+  "3.4.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.95,
+     "share": 0.21,
+     "matched": [
+      "method"
+     ]
+    },
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.66,
+     "share": 0.42,
+     "matched": [
+      "motivate"
+     ]
+    }
+   ]
+  },
+  "3.4.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.67,
+     "share": 0.28,
+     "matched": [
+      "retention"
+     ]
+    },
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.47,
+     "share": 0.25,
+     "matched": [
+      "workforce"
+     ]
+    }
+   ]
+  },
+  "3.4.3.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.48,
+     "share": 0.09,
+     "matched": [
+      "motivation"
+     ]
+    },
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.97,
+     "share": 0.14,
+     "matched": [
+      "financial",
+      "profit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "salary",
+    "sharing"
+   ]
+  },
+  "3.4.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.27,
+     "share": 0.18,
+     "matched": [
+      "maslow",
+      "motivation",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.4.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.02,
+     "share": 0.54,
+     "matched": [
+      "workforce"
+     ]
+    },
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.75,
+     "share": 0.54,
+     "matched": [
+      "workforce"
+     ]
+    }
+   ]
+  },
+  "3.4.4.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.25,
+     "share": 0.14,
+     "matched": [
+      "technology",
+      "chang",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.4.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.85,
+     "share": 0.25,
+     "matched": [
+      "job",
+      "method"
+     ]
+    },
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.77,
+     "share": 0.27,
+     "matched": [
+      "training",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.4.4.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.29,
+     "share": 0.23,
+     "matched": [
+      "benefit"
+     ]
+    },
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.18,
+     "share": 0.23,
+     "matched": [
+      "benefit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "induction"
+   ]
+  },
+  "3.4.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.44,
+     "share": 0.18,
+     "matched": [
+      "variety"
+     ]
+    }
+   ]
+  },
+  "3.5.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.03,
+     "share": 0.2,
+     "matched": [
+      "plan",
+      "objectiv",
+      "link",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.62,
+     "share": 0.23,
+     "matched": [
+      "finance",
+      "plan",
+      "operation",
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.5.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.87,
+     "share": 0.32,
+     "matched": [
+      "purpose",
+      "busines"
+     ]
+    },
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.54,
+     "share": 0.16,
+     "matched": [
+      "marketing"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.18,
+     "share": 0.24,
+     "matched": [
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.5.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.35,
+     "share": 0,
+     "matched": [
+      "understanding",
+      "customer"
+     ]
+    },
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.5,
+     "share": 0,
+     "matched": [
+      "identifying"
+     ]
+    }
+   ]
+  },
+  "3.5.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.38,
+     "share": 0.13,
+     "matched": [
+      "understanding",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.46,
+     "share": 0.13,
+     "matched": [
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.5.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.76,
+     "share": 0.38,
+     "matched": [
+      "buy",
+      "understanding",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.38,
+     "share": 0.14,
+     "matched": [
+      "understanding",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.96,
+     "share": 0.34,
+     "matched": [
+      "service",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.5.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.06,
+     "share": 1,
+     "matched": [
+      "understanding",
+      "sal",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.5.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.7,
+     "share": 0.32,
+     "matched": [
+      "mix",
+      "marketing",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.96,
+     "share": 0.13,
+     "matched": [
+      "understanding",
+      "marketing",
+      "customer"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.38,
+     "share": 0.32,
+     "matched": [
+      "mix",
+      "marketing",
+      "customer"
+     ]
+    }
+   ]
+  },
+  "3.5.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.69,
+     "share": 0.33,
+     "matched": [
+      "costly",
+      "customer"
+     ]
+    },
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.28,
+     "share": 0.27,
+     "matched": [
+      "avoid"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "mistak"
+   ]
+  },
+  "3.5.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.09,
+     "share": 1,
+     "matched": [
+      "competitive"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.42,
+     "share": 1,
+     "matched": [
+      "competitive"
+     ]
+    }
+   ]
+  },
+  "3.5.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.35,
+     "share": 0.81,
+     "matched": [
+      "segmentation",
+      "target",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.5.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.16,
+     "share": 1,
+     "matched": [
+      "gender"
+     ]
+    }
+   ]
+  },
+  "3.5.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.44,
+     "share": 0,
+     "matched": [
+      "segmentation"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "location"
+   ]
+  },
+  "3.5.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.58,
+     "share": 1,
+     "matched": [
+      "income"
+     ]
+    },
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.44,
+     "share": 0,
+     "matched": [
+      "segmentation"
+     ]
+    }
+   ]
+  },
+  "3.5.3.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.33,
+     "share": 0.57,
+     "matched": [
+      "research",
+      "method",
+      "market",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.5.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.32,
+     "share": 0.58,
+     "matched": [
+      "insight",
+      "market"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.07,
+     "share": 1,
+     "matched": [
+      "insight",
+      "opportunity"
+     ]
+    }
+   ]
+  },
+  "3.5.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    },
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.16,
+     "share": 1,
+     "matched": [
+      "demand",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.02,
+     "share": 0.35,
+     "matched": [
+      "research",
+      "method",
+      "customer",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.82,
+     "share": 1,
+     "matched": [
+      "competition",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.31,
+     "share": 0.35,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.68,
+     "share": 1,
+     "matched": [
+      "difference",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.14,
+     "share": 1,
+     "matched": [
+      "qualitative",
+      "quantitative",
+      "research",
+      "method",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "purpose"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "questionnair"
+   ]
+  },
+  "3.5.3.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.6,
+     "share": 0.33,
+     "matched": [
+      "benefit",
+      "market"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "drawback"
+   ]
+  },
+  "3.5.3.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "purpose"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "survey"
+   ]
+  },
+  "3.5.3.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.59,
+     "share": 0.27,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.06,
+     "share": 1,
+     "matched": [
+      "interview",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.5.3.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.35,
+     "share": 0.67,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.9,
+     "share": 0.4,
+     "matched": [
+      "purpose",
+      "group"
+     ]
+    },
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.93,
+     "share": 0.47,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.3.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "purpose"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "printed",
+    "pres",
+    "newspaper"
+   ]
+  },
+  "3.5.3.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.65,
+     "share": 0,
+     "matched": [
+      "research",
+      "method",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "purpose"
+     ]
+    }
+   ]
+  },
+  "3.5.3.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 41.52,
+     "share": 0.36,
+     "matched": [
+      "qualitative",
+      "quantitative",
+      "research",
+      "finding",
+      "typ",
+      "method",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.12,
+     "share": 1,
+     "matched": [
+      "place",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.1,
+     "share": 0.22,
+     "matched": [
+      "pricing",
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.27,
+     "share": 0.4,
+     "matched": [
+      "pricing",
+      "impact",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.56,
+     "share": 1,
+     "matched": [
+      "skimming",
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.99,
+     "share": 1,
+     "matched": [
+      "mix",
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.5.4.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.78,
+     "share": 1,
+     "matched": [
+      "penetration",
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.1,
+     "share": 0.56,
+     "matched": [
+      "pricing",
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.8,
+     "share": 0.51,
+     "matched": [
+      "los",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "cost-plu"
+   ]
+  },
+  "3.5.4.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recognise"
+   ]
+  },
+  "3.5.4.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.1,
+     "share": 0.14,
+     "matched": [
+      "pricing",
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.72,
+     "share": 0.29,
+     "matched": [
+      "influence",
+      "marketing",
+      "product",
+      "decision",
+      "business"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "particularly"
+   ]
+  },
+  "3.5.4.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.06,
+     "share": 1,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.5.4.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "expand"
+   ]
+  },
+  "3.5.4.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.62,
+     "share": 0.23,
+     "matched": [
+      "price",
+      "market"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.42,
+     "share": 0.23,
+     "matched": [
+      "product",
+      "market"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "nature"
+   ]
+  },
+  "3.5.4.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.1,
+     "share": 0.29,
+     "matched": [
+      "pricing",
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.07,
+     "share": 0.4,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "competition",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.98,
+     "share": 1,
+     "matched": [
+      "degree",
+      "price",
+      "competition"
+     ]
+    }
+   ]
+  },
+  "3.5.4.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.99,
+     "share": 0.33,
+     "matched": [
+      "mix",
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.5.4.q": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.51,
+     "share": 1,
+     "matched": [
+      "life",
+      "cycle",
+      "mix",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.23,
+     "share": 1,
+     "matched": [
+      "life",
+      "cycle",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.r": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.76,
+     "share": 0.43,
+     "matched": [
+      "fall",
+      "rise",
+      "pric",
+      "price"
+     ]
+    },
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.38,
+     "share": 0.26,
+     "matched": [
+      "pric",
+      "price",
+      "demand"
+     ]
+    }
+   ]
+  },
+  "3.5.4.s": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.17,
+     "share": 0.07,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.4,
+     "share": 0.19,
+     "matched": [
+      "product",
+      "risk",
+      "market"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "image"
+   ]
+  },
+  "3.5.4.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.55,
+     "share": 0.22,
+     "matched": [
+      "competitive",
+      "price",
+      "market"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.26,
+     "share": 0.14,
+     "matched": [
+      "competitive",
+      "product"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "appreciate",
+    "significance",
+    "usp"
+   ]
+  },
+  "3.5.4.u": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.92,
+     "share": 0.19,
+     "matched": [
+      "selling",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.78,
+     "share": 0.2,
+     "matched": [
+      "point",
+      "product"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "unique",
+    "usp"
+   ]
+  },
+  "3.5.4.v": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.12,
+     "share": 0.4,
+     "matched": [
+      "brand",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.12,
+     "share": 0.4,
+     "matched": [
+      "brand",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.x": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.51,
+     "share": 0.43,
+     "matched": [
+      "life",
+      "cycle",
+      "mix",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.23,
+     "share": 0.43,
+     "matched": [
+      "life",
+      "cycle",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.y": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.64,
+     "share": 0.44,
+     "matched": [
+      "development",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.55,
+     "share": 0.56,
+     "matched": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.5.4.z": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.22,
+     "share": 1,
+     "matched": [
+      "service",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.aa": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.34,
+     "share": 1,
+     "matched": [
+      "introduction",
+      "mix",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.95,
+     "share": 1,
+     "matched": [
+      "introduction",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ab": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.54,
+     "share": 0.36,
+     "matched": [
+      "mix",
+      "growth",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.17,
+     "share": 0.36,
+     "matched": [
+      "growth",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ac": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.77,
+     "share": 0.69,
+     "matched": [
+      "maturity",
+      "extension",
+      "mix",
+      "marketing",
+      "product",
+      "strategy"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ad": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.01,
+     "share": 1,
+     "matched": [
+      "decline",
+      "mix",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.49,
+     "share": 1,
+     "matched": [
+      "decline",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ae": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.55,
+     "share": 1,
+     "matched": [
+      "extension",
+      "mix",
+      "marketing",
+      "product",
+      "strategy"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.14,
+     "share": 0.32,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product",
+      "strategy"
+     ]
+    }
+   ]
+  },
+  "3.5.4.af": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "updating",
+    "packaging"
+   ]
+  },
+  "3.5.4.ag": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.63,
+     "share": 0.55,
+     "matched": [
+      "adding",
+      "price"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ah": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.19,
+     "share": 1,
+     "matched": [
+      "target",
+      "product",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.62,
+     "share": 0.35,
+     "matched": [
+      "price",
+      "market"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.42,
+     "share": 0.35,
+     "matched": [
+      "product",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ai": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.45,
+     "share": 1,
+     "matched": [
+      "advertising",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.aj": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.28,
+     "share": 0.32,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ak": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.87,
+     "share": 0.58,
+     "matched": [
+      "boston",
+      "portfolio",
+      "matrix",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.al": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.32,
+     "share": 0.65,
+     "matched": [
+      "boston",
+      "category",
+      "four",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.am": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.49,
+     "share": 0.27,
+     "matched": [
+      "promotional",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.an": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.45,
+     "share": 1,
+     "matched": [
+      "advertising",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ao": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.99,
+     "share": 1,
+     "matched": [
+      "mix",
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ap": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "newspaper"
+   ]
+  },
+  "3.5.4.aq": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "magazin"
+   ]
+  },
+  "3.5.4.ar": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "appreciate"
+   ]
+  },
+  "3.5.4.as": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "television"
+   ]
+  },
+  "3.5.4.at": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.49,
+     "share": 0.32,
+     "matched": [
+      "promotional",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.au": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.av": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "billboard"
+   ]
+  },
+  "3.5.4.aw": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.19,
+     "share": 0.29,
+     "matched": [
+      "price",
+      "analyse"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "influencing"
+   ]
+  },
+  "3.5.4.ax": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.67,
+     "share": 0.48,
+     "matched": [
+      "promotion",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ay": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.83,
+     "share": 0.63,
+     "matched": [
+      "promotion",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.az": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.99,
+     "share": 0.17,
+     "matched": [
+      "mix",
+      "marketing",
+      "busines"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "suitability"
+   ]
+  },
+  "3.5.4.ba": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.92,
+     "share": 0.22,
+     "matched": [
+      "mix",
+      "sal",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.61,
+     "share": 0.22,
+     "matched": [
+      "sal",
+      "price"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "display"
+   ]
+  },
+  "3.5.4.bb": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.58,
+     "share": 1,
+     "matched": [
+      "offer",
+      "price"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bc": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "free",
+    "gift"
+   ]
+  },
+  "3.5.4.bd": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sampl"
+   ]
+  },
+  "3.5.4.be": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "coupon"
+   ]
+  },
+  "3.5.4.bf": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.07,
+     "share": 1,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "competition",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bg": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sponsorship"
+   ]
+  },
+  "3.5.4.bh": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.23,
+     "share": 1,
+     "matched": [
+      "media",
+      "social",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bi": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.15,
+     "share": 0.37,
+     "matched": [
+      "finance"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "available"
+   ]
+  },
+  "3.5.4.bj": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.78,
+     "share": 0.42,
+     "matched": [
+      "element",
+      "mix",
+      "action",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bk": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.17,
+     "share": 0.19,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.31,
+     "share": 0.19,
+     "matched": [
+      "mix",
+      "marketing",
+      "product"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "nature"
+   ]
+  },
+  "3.5.4.bl": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.62,
+     "share": 0.23,
+     "matched": [
+      "price",
+      "market"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.42,
+     "share": 0.23,
+     "matched": [
+      "product",
+      "market"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "nature"
+   ]
+  },
+  "3.5.4.bm": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.19,
+     "share": 1,
+     "matched": [
+      "target",
+      "product",
+      "market"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.62,
+     "share": 0.35,
+     "matched": [
+      "price",
+      "market"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.42,
+     "share": 0.35,
+     "matched": [
+      "product",
+      "market"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bn": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.26,
+     "share": 0.84,
+     "matched": [
+      "remind",
+      "inform",
+      "element",
+      "mix",
+      "customer",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bo": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.92,
+     "share": 0.5,
+     "matched": [
+      "mix",
+      "sal",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bp": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.17,
+     "share": 0.2,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.31,
+     "share": 0.2,
+     "matched": [
+      "mix",
+      "marketing",
+      "product"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "image"
+   ]
+  },
+  "3.5.4.bq": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.92,
+     "share": 0.53,
+     "matched": [
+      "persuade",
+      "element",
+      "mix",
+      "customer",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.br": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.74,
+     "share": 0.39,
+     "matched": [
+      "channel",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.67,
+     "share": 0.39,
+     "matched": [
+      "channel",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u02-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.27,
+     "share": 0.39,
+     "matched": [
+      "channel",
+      "element"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bs": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.81,
+     "share": 0.31,
+     "matched": [
+      "distribution",
+      "customer",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bt": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u05-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.05,
+     "share": 1,
+     "matched": [
+      "retailer",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bu": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "wholesaler"
+   ]
+  },
+  "3.5.4.bv": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.19,
+     "share": 1,
+     "matched": [
+      "price",
+      "analyse"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bw": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "telesal"
+   ]
+  },
+  "3.5.4.bx": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.3,
+     "share": 0.27,
+     "matched": [
+      "distribution",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.by": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.57,
+     "share": 0.31,
+     "matched": [
+      "growing",
+      "international",
+      "benefit",
+      "market",
+      "business",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.5.4.bz": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.41,
+     "share": 0.55,
+     "matched": [
+      "integrated",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ca": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.68,
+     "share": 0,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "aware"
+   ]
+  },
+  "3.5.4.cb": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.45,
+     "share": 0.32,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.02,
+     "share": 0.68,
+     "matched": [
+      "together",
+      "mix",
+      "four",
+      "marketing",
+      "work"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.2,
+     "share": 0.32,
+     "matched": [
+      "element",
+      "mix",
+      "price",
+      "marketing",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.cc": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.94,
+     "share": 1,
+     "matched": [
+      "inform",
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.5.4.cd": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.7,
+     "share": 1,
+     "matched": [
+      "recommend",
+      "product"
+     ]
+    }
+   ]
+  },
+  "3.5.4.ce": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.59,
+     "share": 0.19,
+     "matched": [
+      "element",
+      "mix",
+      "marketing"
+     ]
+    }
+   ]
+  },
+  "3.6.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.03,
+     "share": 0.2,
+     "matched": [
+      "plan",
+      "objectiv",
+      "link",
+      "marketing"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.62,
+     "share": 0.23,
+     "matched": [
+      "finance",
+      "plan",
+      "operation",
+      "marketing",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.87,
+     "share": 0.24,
+     "matched": [
+      "purpose",
+      "busines"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.4,
+     "share": 0.24,
+     "matched": [
+      "finance",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.43,
+     "share": 0.23,
+     "matched": [
+      "finance",
+      "sourc",
+      "business"
+     ]
+    }
+   ]
+  },
+  "3.6.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.69,
+     "share": 0,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    },
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.62,
+     "share": 0,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    }
+   ]
+  },
+  "3.6.1.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.63,
+     "share": 1,
+     "matched": [
+      "finance",
+      "external",
+      "sourc",
+      "internal"
+     ]
+    }
+   ]
+  },
+  "3.6.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.88,
+     "share": 0.36,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    },
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.1,
+     "share": 0.36,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    }
+   ]
+  },
+  "3.6.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.37,
+     "share": 0.39,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    },
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.16,
+     "share": 0.39,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    }
+   ]
+  },
+  "3.6.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.82,
+     "share": 0.11,
+     "matched": [
+      "loan",
+      "grant",
+      "finance",
+      "sourc"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.26,
+     "share": 0.13,
+     "matched": [
+      "retained",
+      "asset",
+      "profit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "friend",
+    "issue",
+    "obtaining",
+    "mortgage",
+    "unwanted",
+    "overdraft",
+    "purchase"
+   ]
+  },
+  "3.6.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.58,
+     "share": 0.62,
+     "matched": [
+      "advantag",
+      "disadvantag",
+      "analyse"
+     ]
+    }
+   ]
+  },
+  "3.6.1.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.12,
+     "share": 0.44,
+     "matched": [
+      "finance",
+      "sourc",
+      "business"
+     ]
+    },
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.16,
+     "share": 0.35,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    }
+   ]
+  },
+  "3.6.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.62,
+     "share": 0.63,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.6.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.72,
+     "share": 0,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    },
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.69,
+     "share": 0,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.6.2.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.9,
+     "share": 0.67,
+     "matched": [
+      "forecast",
+      "cash",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.6.2.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.38,
+     "share": 0.59,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    },
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.61,
+     "share": 0.59,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.6.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.62,
+     "share": 0.33,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.22,
+     "share": 1,
+     "matched": [
+      "difference",
+      "cash",
+      "flow",
+      "profit"
+     ]
+    },
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.96,
+     "share": 1,
+     "matched": [
+      "difference",
+      "cash",
+      "profit"
+     ]
+    }
+   ]
+  },
+  "3.6.2.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.38,
+     "share": 0.46,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    },
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.61,
+     "share": 0.46,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.6.2.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.9,
+     "share": 0.62,
+     "matched": [
+      "forecast",
+      "cash",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.6.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 43.29,
+     "share": 0.29,
+     "matched": [
+      "closing",
+      "forecast",
+      "net",
+      "cash",
+      "flow",
+      "balance"
+     ]
+    }
+   ]
+  },
+  "3.6.2.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.38,
+     "share": 0.09,
+     "matched": [
+      "cash",
+      "flow"
+     ]
+    },
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.85,
+     "share": 0.1,
+     "matched": [
+      "finance",
+      "sourc"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "re-scheduling",
+    "overdraft",
+    "outflow",
+    "increasing",
+    "inflow"
+   ]
+  },
+  "3.6.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.93,
+     "share": 0.45,
+     "matched": [
+      "financial"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.92,
+     "share": 0.45,
+     "matched": [
+      "financial"
+     ]
+    }
+   ]
+  },
+  "3.6.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.97,
+     "share": 0,
+     "matched": [
+      "financial"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.77,
+     "share": 0,
+     "matched": [
+      "financial"
+     ]
+    }
+   ]
+  },
+  "3.6.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.93,
+     "share": 0.24,
+     "matched": [
+      "financial"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.92,
+     "share": 0.24,
+     "matched": [
+      "financial"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "calculation"
+   ]
+  },
+  "3.6.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.84,
+     "share": 0.53,
+     "matched": [
+      "variable"
+     ]
+    }
+   ]
+  },
+  "3.6.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.84,
+     "share": 1,
+     "matched": [
+      "average",
+      "return"
+     ]
+    },
+    {
+     "id": "u07-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.77,
+     "share": 1,
+     "matched": [
+      "average",
+      "return"
+     ]
+    }
+   ]
+  },
+  "3.6.3.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.81,
+     "share": 0.6,
+     "matched": [
+      "fixed",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.6.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.67,
+     "share": 1,
+     "matched": [
+      "break-even"
+     ]
+    }
+   ]
+  },
+  "3.6.3.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.03,
+     "share": 0.75,
+     "matched": [
+      "concept",
+      "revenue",
+      "profit",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.6.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.64,
+     "share": 0.37,
+     "matched": [
+      "average",
+      "project",
+      "return",
+      "investment"
+     ]
+    }
+   ]
+  },
+  "3.6.3.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.21,
+     "share": 0.47,
+     "matched": [
+      "break-even",
+      "output"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.6,
+     "share": 0.47,
+     "matched": [
+      "break-even",
+      "output"
+     ]
+    }
+   ]
+  },
+  "3.6.3.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.35,
+     "share": 0.75,
+     "matched": [
+      "break-even",
+      "output",
+      "safety",
+      "margin"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.27,
+     "share": 0.75,
+     "matched": [
+      "break-even",
+      "output",
+      "safety",
+      "margin"
+     ]
+    }
+   ]
+  },
+  "3.6.3.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.65,
+     "share": 0.21,
+     "matched": [
+      "break-even",
+      "analysi"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.95,
+     "share": 0.25,
+     "matched": [
+      "break-even",
+      "analysi",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.69,
+     "share": 0.64,
+     "matched": [
+      "financial",
+      "statement",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.69,
+     "share": 0.64,
+     "matched": [
+      "financial",
+      "statement",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.34,
+     "share": 0.23,
+     "matched": [
+      "financial",
+      "statement",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.52,
+     "share": 0.79,
+     "matched": [
+      "income",
+      "position",
+      "financial",
+      "statement",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 38.82,
+     "share": 0.67,
+     "matched": [
+      "asset",
+      "liability",
+      "position",
+      "financial",
+      "statement",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.33,
+     "share": 0.29,
+     "matched": [
+      "income",
+      "financial",
+      "statement",
+      "busines"
+     ]
+    },
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.1,
+     "share": 0.29,
+     "matched": [
+      "income",
+      "statement",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.6,
+     "share": 0.12,
+     "matched": [
+      "current",
+      "financial",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.74,
+     "share": 0.37,
+     "matched": [
+      "gros",
+      "net",
+      "profit",
+      "busines"
+     ]
+    },
+    {
+     "id": "u07-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.82,
+     "share": 0.37,
+     "matched": [
+      "gros",
+      "margin",
+      "profit"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.9,
+     "share": 0.22,
+     "matched": [
+      "financial",
+      "profit",
+      "busines"
+     ]
+    }
+   ]
+  },
+  "3.6.4.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.94,
+     "share": 0,
+     "matched": [
+      "financial",
+      "performance"
+     ]
+    },
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.62,
+     "share": 0,
+     "matched": [
+      "financial",
+      "busines"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "formulae",
+    "exam"
+   ]
+  }
+ }
+}

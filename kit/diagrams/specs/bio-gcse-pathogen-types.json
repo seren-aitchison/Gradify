@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-pathogen-types",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Communicable diseases",
+ "title": "Four kinds of pathogen",
+ "caption": "Pathogens are microorganisms that cause infectious disease. They can be viruses, bacteria, protists or fungi, and can infect animals or plants.",
+ "alt": "A picture of pathogens (cause infectious disease) at the top, linked to pictures of: viruses (measles, HIV, TMV); bacteria (Salmonella, gonorrhoea); protists (malaria); fungi (rose black spot).",
+ "description": [
+  "Pathogens are microorganisms that cause infectious, or communicable, disease.",
+  "Viruses: for example measles, HIV and tobacco mosaic virus.",
+  "Bacteria: for example Salmonella and gonorrhoea.",
+  "Protists: for example the pathogen that causes malaria.",
+  "Fungi: for example rose black spot."
+ ],
+ "template": "pic_pathogenTypes",
+ "labels": [
+  "pathogens",
+  "viruses",
+  "bacteria",
+  "protists",
+  "fungi"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-eco-levels",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ecosystems and interdependence",
+ "title": "Levels of organisation",
+ "caption": "An individual is one organism; a population is all of one species in an area; a community is all the populations living there; an ecosystem is the community with its non-living surroundings.",
+ "alt": "Four panels: one rabbit; five rabbits; rabbits, a fox, a bird, grass and a flower; the same with the sun, a cloud, soil and a pond.",
+ "description": [
+  "Individual.",
+  "Population.",
+  "Community.",
+  "Ecosystem."
+ ],
+ "template": "ecoLevels",
+ "labels": [
+  "individual",
+  "population",
+  "community",
+  "ecosystem"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four levels"
+  }
+ ]
+}

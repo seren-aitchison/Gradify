@@ -1,0 +1,36 @@
+{
+ "id": "bio-synapse-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cholinergic synapses and the neuromuscular junction",
+ "title": "A cholinergic synapse",
+ "caption": "An action potential reaching the synaptic knob opens calcium ion channels; Ca²⁺ enters and synaptic vesicles fuse with the membrane, releasing acetylcholine. It diffuses across the synaptic cleft and binds to receptor proteins, opening sodium channels. Acetylcholinesterase then breaks it down; mitochondria supply ATP to remake it.",
+ "alt": "A rounded presynaptic knob above a narrow cleft. Inside, vesicles of transmitter and two mitochondria; green channels in the lower membrane with Ca²⁺ entering. Transmitter dots cross the cleft to receptor shapes on the postsynaptic membrane, with an enzyme nearby.",
+ "description": [
+  "Synaptic knob.",
+  "Synaptic vesicles.",
+  "Mitochondria.",
+  "Calcium ion channels.",
+  "Synaptic cleft.",
+  "Receptor proteins.",
+  "Acetylcholinesterase."
+ ],
+ "template": "synapseAL",
+ "labels": [
+  "synaptic knob",
+  "synaptic vesicles",
+  "mitochondria",
+  "calcium ion channels",
+  "synaptic cleft",
+  "receptor proteins",
+  "acetylcholinesterase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneWay",
+   "text": "vesicles only on one side, receptors on the other"
+  }
+ ]
+}

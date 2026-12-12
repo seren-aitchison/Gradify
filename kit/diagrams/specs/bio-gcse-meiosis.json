@@ -1,0 +1,45 @@
+{
+ "id": "bio-gcse-meiosis",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Meiosis",
+ "title": "Meiosis makes four different gametes",
+ "caption": "A body cell with two pairs of chromosomes copies them, then divides twice. Each of the four gametes gets one chromosome from each pair, half the number, and each gamete is genetically different.",
+ "alt": "A round cell with two pairs of chromosomes, one of each pair blue and one pink. An arrow leads to the same cell with each chromosome copied into an X shape. It divides into two cells, then into four small gametes, each with one long and one short chromosome in a different colour combination.",
+ "description": [
+  "A body cell: two pairs of chromosomes.",
+  "Copies are made.",
+  "The cell divides twice.",
+  "Four gametes, each with half the number, all different."
+ ],
+ "template": "meiosisSteps",
+ "labels": [
+  "chromosomes",
+  "gametes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fourGametes",
+   "text": "meiosis gives four gametes"
+  },
+  {
+   "type": "fact",
+   "id": "halfTheNumber",
+   "text": "each gamete has half the number"
+  },
+  {
+   "type": "fact",
+   "id": "allDifferent",
+   "text": "the gametes are all different"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Meiosis and genetic variation"
+  }
+ ]
+}

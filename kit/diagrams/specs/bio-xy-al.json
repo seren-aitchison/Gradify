@@ -1,0 +1,28 @@
+{
+ "id": "bio-xy-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Sex linkage and X-linked disorders",
+ "title": "The X and Y chromosomes",
+ "caption": "A sex-linked gene lies on the part of the X chromosome that has no matching part on the Y. Females (XX) have two copies of the gene; males (XY) have one.",
+ "alt": "A long pink X chromosome with a red band near the top and a short blue Y chromosome with a dashed line showing no matching allele; beside them a female figure labelled XX, two copies, and a male figure labelled XY, one copy.",
+ "description": [
+  "X chromosome.",
+  "Y chromosome.",
+  "Sex-linked gene."
+ ],
+ "template": "xyAL",
+ "labels": [
+  "X chromosome",
+  "Y chromosome",
+  "sex-linked gene"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noPartner",
+   "text": "no matching allele on the Y"
+  }
+ ]
+}

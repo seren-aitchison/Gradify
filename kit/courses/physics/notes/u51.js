@@ -2,6 +2,10 @@
 export default `
 ## Explaining physical concepts clearly
 S: Explaining physics clearly means connecting abstract ideas to what the listener already knows, using precise language, concrete examples and well-chosen analogies. Clear explanation is a skill that benefits students, researchers and the public alike.
+LV: Year 2 · Foundation
+O: Describe the principles of good explanation, such as starting from the audience and concrete before abstract
+O: Explain why astronauts on the ISS float without saying there is no gravity
+O: Identify where analogies such as the water analogy for circuits break down
 H: Principles of good explanation
 - **Start from the audience**: what do they know, and what do they think they know?
 - **Big picture first**: state the key idea before details.
@@ -22,6 +26,14 @@ X: Where does the water analogy for circuits break down?
 > It doesn't capture magnetism, capacitance well, or the fact that energy is carried by fields around the wire, not by the moving charges themselves
 K: Clear explanation starts from the audience, uses examples and precise language, and acknowledges where analogies fail.
 !: Simplifying is good; saying something false is not. Avoid explanations that create misconceptions to be unlearned later.
+T: Feynman technique | Explaining a concept simply to reveal gaps in your own understanding, then refining it.
+T: Analogy | A comparison with something familiar, such as water flow for electric current; every analogy breaks somewhere.
+SUM: Clear explanation starts from the audience, uses examples and precise language, and acknowledges where analogies fail.
+SUM: Simplifying is good; saying something false is not.
+SUM: Inviting questions and predictions engages active thinking.
+EV: established | Clear explanation starts from the audience, uses examples and precise language, and acknowledges where analogies fail
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What is the Feynman technique? | Explaining a concept simply to reveal gaps in your own understanding, then studying to fill them.
 Q: Why do astronauts float on the ISS? | They are in continuous free fall with the station, not because gravity is absent.
 M1#physics-u51-01-q1: A good explanation usually starts with: | The big idea and the audience's prior knowledge | Advanced equations | Jargon | Historical footnotes | Context first.
@@ -29,6 +41,11 @@ M2#physics-u51-01-q2: The rubber-sheet analogy for gravity is flawed because: | 
 
 ## Scientific diagrams and representations
 S: Diagrams turn physical situations into visual models: free-body diagrams, field lines, ray diagrams, circuit diagrams, energy-level diagrams and graphs. Good diagrams clarify reasoning, reveal errors and communicate results quickly.
+LV: Year 2 · Foundation
+O: Draw a free-body diagram showing only real forces acting on one object
+O: Describe common representations such as field-line, ray and circuit diagrams
+O: Apply design guidelines to make diagrams labelled, uncluttered and accessible
+PRE: Explaining physical concepts clearly
 H: Common representations
 - **Free-body diagrams**: one object, all forces as arrows from the point of application, labelled with type and magnitude.
 - **Field-line diagrams**: direction and density show field strength.
@@ -52,6 +69,15 @@ X: Why do field lines never cross?
 > At any point the field has one direction; crossing lines would imply two directions
 K: Diagrams encode physics visually; correct, labelled, uncluttered diagrams make reasoning easier and errors obvious.
 !: Don't include forces that don't exist (like a separate "centripetal force" alongside tension); centripetal force is the net inward force.
+T: Free-body diagrams | Diagrams of one object with all forces as arrows from the point of application, labelled with type and magnitude.
+T: Field lines | Lines whose direction and density show a field's direction and strength; they never cross.
+SUM: Diagrams encode physics visually and make reasoning easier and errors obvious.
+SUM: Drawing the diagram forces you to identify the system, forces and geometry.
+SUM: Centripetal force is the net inward force, not an extra arrow.
+EV: established | Correct, labelled, uncluttered diagrams make reasoning easier and errors obvious
+SRC: OpenStax, University Physics Volume 1, section 5.7 "Drawing Free-Body Diagrams" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams
+SRC: OpenStax, University Physics Volume 2, section 5.6 "Electric Field Lines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-6-electric-field-lines
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
 Q: What goes on a free-body diagram? | Only the forces acting on the chosen object, each from a real interaction.
 Q: Why should circuit diagrams use standard symbols? | So anyone can read them unambiguously, independent of physical layout.
 M1#physics-u51-02-q1: Field-line density represents: | Field strength | Charge | Time | Energy only | Closer lines, stronger field.
@@ -59,6 +85,11 @@ M2#physics-u51-02-q2: In a circular-motion free-body diagram, centripetal force:
 
 ## Deriving equations from first principles
 S: Deriving equations from first principles means starting with fundamental laws and logically building to a result. It reveals the assumptions behind formulas, helps you remember and adapt them, and builds confidence in using physics in new situations.
+LV: Year 2 · Application
+O: Outline the process of deriving equations from fundamental laws
+O: Derive escape velocity from energy conservation
+O: Derive the energy stored in a capacitor by integrating work
+PRE: Scientific diagrams and representations
 H: The process
 - State the fundamental law(s): Newton's laws, conservation of energy or momentum, Maxwell's equations, Schrödinger's equation.
 - Define the system, variables and assumptions (frictionless, small angle, uniform field).
@@ -80,6 +111,14 @@ X: Derive the energy stored in a capacitor.
 > dW = V dq = (q/C)dq; W = ∫_{0}^{Q}(q/C)dq = Q^{2}/(2C) = ½CV^{2}
 K: Start from fundamental laws, state assumptions, build step by step, then check units and limits.
 !: Every derived formula has assumptions; using it outside them gives wrong answers.
+T: First principles | Fundamental laws, such as Newton's laws or conservation of energy, from which results are logically built.
+T: Assumptions | Conditions such as frictionless, small angle or uniform field that a derivation relies on; using a formula outside them gives wrong answers.
+SUM: Start from fundamental laws, state assumptions, build step by step, then check units and limits.
+SUM: Derivations reveal where assumptions enter, so formulas can be adapted to new situations.
+SUM: Every derived formula has assumptions, and using it outside them gives wrong answers.
+EV: established | Start from fundamental laws, state assumptions, build step by step, then check units and limits
+SRC: OpenStax, University Physics Volume 1, section 15.4 "Pendulums" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What assumption gives the simple pendulum formula? | Small angles, so sin θ ≈ θ.
 Q: Why is deriving better than memorising? | It reveals assumptions and lets you adapt results to new situations.
 M1#physics-u51-03-q1: Escape velocity is derived from: | Energy conservation | Momentum conservation only | Hooke's law | Ohm's law | ½mv^{2} = GMm/R.
@@ -87,6 +126,11 @@ M2#physics-u51-03-q2: v^{2} = u^{2} + 2as assumes: | Constant acceleration | Var
 
 ## Translating physical situations into mathematical models
 S: Modelling turns a real situation into mathematics: deciding what matters, what can be neglected, which laws apply and which variables describe the system. Good models are as simple as possible but no simpler.
+LV: Year 2 · Application
+O: Outline the steps of modelling a physical situation, from idealising to validating
+O: Use dimensionless numbers and effect sizes to decide what to neglect
+O: Calculate the terminal velocity of a skydiver from a drag model
+PRE: Deriving equations from first principles
 H: Steps
 - **Understand the situation**: what is asked? what is given?
 - **Idealise**: point masses, rigid bodies, frictionless surfaces, ideal gases; justify each.
@@ -108,6 +152,16 @@ X: Is drag important for a dropped steel ball over 2 m?
 > Speed at impact ~6 m s^{-1}; drag force is a tiny fraction of weight for a dense ball: neglect it
 K: Modelling means idealising wisely, applying laws, solving and validating; compare effect sizes to decide what to neglect.
 !: A model is only as good as its assumptions; always check whether neglected effects really are small.
+T: Idealise | Simplify a situation using point masses, rigid bodies, frictionless surfaces or ideal gases, justifying each choice.
+T: Reynolds number | A dimensionless ratio Re = ρvL/μ comparing viscous and inertial effects, guiding model choice.
+T: Terminal velocity | The speed at which drag equals weight, v_{t} = √(2mg/(ρC_{d}A)).
+SUM: Modelling means idealising wisely, applying laws, solving and validating.
+SUM: Compare effect sizes to decide what to neglect.
+SUM: A model is only as good as its assumptions; check whether neglected effects really are small.
+EV: established | Modelling means idealising wisely, applying laws, solving and validating
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-4-approximation
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the first step in modelling? | Understanding the situation and identifying what's being asked.
 Q: How can dimensionless numbers guide modelling? | They compare competing effects, showing which can be neglected.
 M1#physics-u51-04-q1: Terminal velocity occurs when: | Drag equals weight | Acceleration is maximum | Speed is zero | Drag is zero | Net force zero.
@@ -115,6 +169,11 @@ M2#physics-u51-04-q2: A good model is: | As simple as possible but captures esse
 
 ## Estimation and order-of-magnitude reasoning
 S: Order-of-magnitude estimation gives quick, approximate answers using rough numbers and simple physics. Famous as "Fermi problems", it builds intuition, checks calculations and helps decide whether an idea is feasible before doing detailed work.
+LV: Year 2 · Application
+O: Estimate quantities by breaking a Fermi problem into rough factors
+O: Use useful numbers and powers of ten to check whether an answer is reasonable
+O: Explain why errors in independent factors partly cancel
+PRE: Translating physical situations into mathematical models
 H: How to estimate
 - Break the problem into factors you can guess roughly.
 - Use round numbers and powers of ten.
@@ -138,6 +197,14 @@ X: How much energy does a person use per day from food?
 > ~2000 kcal ≈ 8.4 MJ ≈ 100 W average
 K: Break problems into estimable factors, use powers of ten, and check that the answer is sensible.
 !: Estimation is about the order of magnitude, not precision; state that results are rough.
+T: Fermi problem | An estimation problem solved by breaking it into rough, guessable factors.
+T: Order of magnitude | The power of ten describing a quantity's size; estimation aims at this, not precision.
+SUM: Break problems into estimable factors, use powers of ten, and check that the answer is sensible.
+SUM: Estimation checks calculations and tests feasibility before detailed work.
+SUM: Estimation is about the order of magnitude, not precision, so state that results are rough.
+EV: established | Break problems into estimable factors, use powers of ten, and check that the answer is sensible
+SRC: OpenStax, University Physics Volume 1, section 1.5 "Estimates and Fermi Calculations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-5-estimates-and-fermi-calculations
+SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-4-approximation
 Q: What is a Fermi problem? | An estimation problem solved by breaking it into rough, guessable factors.
 Q: About how many seconds are in a year? | π × 10^{7} ≈ 3.15 × 10^{7}.
 M1#physics-u51-05-q1: The resting power of a human is about: | 100 W | 1 W | 10 kW | 1 MW | Food intake ~2000 kcal per day.
@@ -145,6 +212,11 @@ M2#physics-u51-05-q2: Estimation errors often partly cancel because: | Factors a
 
 ## Solving multi-step problems
 S: Real physics problems usually need several steps, combining principles in sequence. A systematic strategy, from understanding the problem to planning, executing and checking, turns intimidating problems into manageable pieces.
+LV: Year 2 · Application
+O: Describe Pólya's strategy: understand, plan, execute and check
+O: Choose the right principle for each step, such as energy for speed and momentum for collisions
+O: Solve a multi-step problem of a pendulum bob colliding with a block
+PRE: Estimation and order-of-magnitude reasoning
 H: A strategy (after Pólya)
 - **Understand**: draw a diagram, list knowns and unknowns, identify the goal.
 - **Plan**: which principles connect them? Break into subproblems; work backward from the unknown.
@@ -164,6 +236,14 @@ X: m = 1 kg, L = 1 m, θ = 60°, M = 2 kg, μ = 0.2. How far does the block slid
 > d = v^{2}/(2μg) = 4.36/(3.92) ≈ 1.11 m
 K: Break complex problems into steps, choose the right principle for each, solve symbolically, then check.
 !: Mixing up which principle applies where (e.g. using energy conservation through an inelastic collision) is a common error.
+T: Elastic collision | A collision in which kinetic energy is conserved as well as momentum; for a target at rest v_{block} = 2mv/(m + M).
+T: Inelastic collisions | Collisions where kinetic energy is lost to heat, sound or deformation, so kinetic energy is not conserved.
+SUM: Break complex problems into steps and choose the right principle for each.
+SUM: Solve symbolically first, substitute numbers at the end, then check units and limits.
+SUM: Using energy conservation through an inelastic collision is a common error.
+EV: established | Break complex problems into steps, choose the right principle for each, solve symbolically, then check
+SRC: OpenStax, University Physics Volume 1, section 1.7 "Solving Problems in Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-7-solving-problems-in-physics
+SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: Why solve symbolically before substituting numbers? | It reduces arithmetic errors, shows structure and allows checking units and limits.
 Q: When is energy conservation not valid in a collision? | In inelastic collisions where kinetic energy is lost to heat, sound or deformation.
 M1#physics-u51-06-q1: Pólya's first step is: | Understand the problem | Plug numbers in | Check units | Guess the answer | Then plan, execute, check.
@@ -171,6 +251,11 @@ M2#physics-u51-06-q2: Momentum is conserved in collisions because: | External fo
 
 ## Interpreting graphs and experimental data
 S: Graphs reveal relationships hidden in tables of numbers. Interpreting them means reading gradients and areas, recognising linear and non-linear trends, linearising data and judging uncertainties, core skills for experimental physics.
+LV: Year 2 · Application
+O: Interpret gradients, areas and intercepts of graphs physically
+O: Use linearisation, such as log–log plots, to extract constants from data
+O: Identify pitfalls such as outliers, extrapolation and correlation without causation
+PRE: Solving multi-step problems
 H: Reading graphs
 - **Gradient**: rate of change (velocity from displacement–time, acceleration from velocity–time).
 - **Area under curve**: accumulated quantity (displacement from v–t, work from F–x, charge from I–t).
@@ -192,6 +277,15 @@ X: A pendulum T^{2} vs L graph has gradient 4.02 s^{2} m^{-1}. Value of g?
 > T^{2} = (4π^{2}/g)L ⇒ g = 4π^{2}/4.02 ≈ 9.82 m s^{-2}
 K: Gradients and areas carry physical meaning; linearise data to extract constants and quantify uncertainties.
 !: Correlation in a graph doesn't prove causation; physical reasoning must support the relationship.
+T: Gradient | The rate of change Δy/Δx, such as velocity from a displacement–time graph.
+T: Linearisation | Transforming data to give a straight line, such as T^{2} against L for a pendulum.
+T: Residual | The difference between data and a model; residual plots reveal whether a model fits.
+SUM: Gradients and areas carry physical meaning.
+SUM: Linearise data to extract constants and quantify uncertainties in gradients.
+SUM: Correlation in a graph doesn't prove causation; physical reasoning must support the relationship.
+EV: established | Gradients and areas carry physical meaning; linearise data to extract constants and quantify uncertainties
+SRC: OpenStax, College Physics 2e, section 2.8 "Graphical Analysis of One-Dimensional Motion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/2-8-graphical-analysis-of-one-dimensional-motion
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: How do you find displacement from a velocity–time graph? | Calculate the area under the graph.
 Q: How do you find the exponent of a power law from data? | Plot log y against log x; the gradient is the exponent.
 M1#physics-u51-07-q1: Plotting ln N against t for decay gives a gradient of: | −λ | λ | T_{1/2} | N_{0} | ln N = ln N_{0} − λt.
@@ -199,6 +293,11 @@ M2#physics-u51-07-q2: A non-zero intercept where theory predicts zero suggests: 
 
 ## Demonstrations and practical investigations
 S: Demonstrations and hands-on investigations make physics tangible, letting learners see principles in action and practise scientific methods. Well-designed practical work builds both understanding and skills in measurement, control of variables and analysis.
+LV: Year 2 · Application
+O: Describe the Predict–Observe–Explain approach to demonstrations
+O: Plan a fair test identifying independent, dependent and control variables
+O: Calculate Planck's constant from an LED and a period with its uncertainty
+PRE: Interpreting graphs and experimental data
 H: Good demonstrations
 - Ask for predictions first ("What will happen?"), then demonstrate, then explain: Predict–Observe–Explain.
 - Surprising outcomes create memorable learning (e.g. the falling slinky, eddy current braking with a magnet in a copper tube).
@@ -219,6 +318,15 @@ X: A pendulum timed for 20 oscillations: 40.0 ± 0.2 s. Period and uncertainty?
 > T = 2.00 ± 0.01 s (timing many oscillations reduces relative uncertainty)
 K: Predict–observe–explain demonstrations engage thinking; well-planned investigations control variables and quantify uncertainty.
 !: A demonstration that fails without explanation can reinforce misconceptions; always discuss unexpected results.
+T: Predict–Observe–Explain | A teaching strategy where learners predict an outcome, observe the demonstration, then explain any differences.
+T: Control variables | Variables kept constant to ensure a fair test.
+T: Percentage uncertainty | The absolute uncertainty divided by the value, times 100.
+SUM: Predict–observe–explain demonstrations engage thinking.
+SUM: Well-planned investigations control variables and quantify uncertainty.
+SUM: A demonstration that fails without explanation can reinforce misconceptions.
+EV: established | Well-planned investigations control variables and quantify uncertainty
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is Predict–Observe–Explain? | A teaching strategy where learners predict an outcome, observe the demonstration, then explain any differences.
 Q: Why time many oscillations rather than one? | It reduces the relative uncertainty from reaction time.
 M1#physics-u51-08-q1: Control variables are: | Kept constant to ensure a fair test | Changed deliberately | Measured as results | Ignored | Fair test.
@@ -226,6 +334,11 @@ M2#physics-u51-08-q2: A magnet falls slowly through a copper tube because of: | 
 
 ## Laboratory report writing
 S: A laboratory report communicates what you did, what you found and what it means, clearly enough that someone else could reproduce and judge your work. Good reports follow a standard structure and present data and uncertainties honestly.
+LV: Year 2 · Foundation
+O: Outline the standard structure of a laboratory report
+O: Determine whether a measured result is consistent with an expected value in units of uncertainty
+O: Identify specific error sources instead of vague human error
+PRE: Demonstrations and practical investigations
 H: Standard structure
 - **Title and abstract**: brief summary of aim, method, key result with uncertainty and conclusion.
 - **Introduction**: background theory and aims; relevant equations.
@@ -249,6 +362,14 @@ X: Rewrite "Human error caused inaccuracy."
 > "Reaction-time uncertainty in starting and stopping the stopwatch (~0.1 s) was the largest random error; using light gates would reduce it."
 K: A clear structure, honest uncertainties and specific error analysis make reports useful and credible.
 !: "Human error" isn't a useful explanation; identify the specific source and its size.
+T: Abstract | A brief summary of aim, method, key result with uncertainty and conclusion.
+T: Systematic | Describes errors that shift results consistently, as opposed to random errors.
+SUM: A clear structure, honest uncertainties and specific error analysis make reports useful and credible.
+SUM: Significant figures should be consistent with the uncertainty.
+SUM: Human error isn't a useful explanation; identify the specific source and its size.
+EV: established | A clear structure, honest uncertainties and specific error analysis make reports useful and credible
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What should an abstract contain? | The aim, method in brief, main result with uncertainty and conclusion.
 Q: How many significant figures should a result have? | Consistent with its uncertainty, usually quoting uncertainty to one or two significant figures.
 M1#physics-u51-09-q1: The method section should allow: | Someone to reproduce the experiment | Readers to skip results | Only diagrams | Conclusions | Replicability.
@@ -256,6 +377,11 @@ M2#physics-u51-09-q2: A result within one uncertainty of the expected value is: 
 
 ## Scientific presentations
 S: Scientific presentations, from class talks to conference posters, communicate results to audiences quickly. Effective talks tell a clear story, use simple visuals and respect time, while answering questions with honesty and confidence.
+LV: Year 2 · Foundation
+O: Outline the structure of a scientific talk from hook to conclusions
+O: Describe design principles for slides and posters
+O: Plan a talk to time and handle questions honestly
+PRE: Laboratory report writing
 H: Structure
 - **Hook**: why should the audience care?
 - **Context**: background, question.
@@ -277,6 +403,14 @@ X: A question exposes a flaw you hadn't considered. Best response?
 > Acknowledge it, explain its likely effect if you can, and note it as future work
 K: Tell a clear story with simple visuals, practise timing, and answer questions honestly.
 !: Too much text on slides splits attention; audiences read rather than listen.
+T: Take-home message | The single main point the audience should remember.
+T: Hook | The opening that shows why the audience should care.
+SUM: Tell a clear story with simple visuals, practise timing, and answer questions honestly.
+SUM: A rule of thumb is about one slide per minute, with one main idea per slide.
+SUM: Too much text on slides splits attention; audiences read rather than listen.
+EV: established | Tell a clear story with simple visuals, practise timing, and answer questions honestly
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is the "take-home message"? | The single main point the audience should remember.
 Q: How should you handle a question you can't answer? | Admit it honestly and suggest how it could be investigated.
 M1#physics-u51-10-q1: A rule of thumb for slides is about: | One per minute | Ten per minute | One per talk | Fifty per minute | Pace.
@@ -284,6 +418,11 @@ M2#physics-u51-10-q2: Good figures in talks have: | Large labels and clear highl
 
 ## Peer review and research critique
 S: Peer review is how scientists evaluate each other's work before publication, checking methods, analysis and conclusions. Learning to critique research constructively helps you judge claims and improve your own work.
+LV: Year 2 · Evaluation
+O: Describe the peer review process from submission to decision
+O: Evaluate research claims using critique questions, including the look-elsewhere effect
+O: Show how to turn a critical comment into specific, constructive feedback
+PRE: Laboratory report writing
 H: The review process
 - Editor sends a manuscript to experts (reviewers), usually anonymous.
 - Reviewers assess originality, correctness, significance and clarity.
@@ -306,6 +445,15 @@ X: Turn "Your analysis is wrong" into constructive feedback.
 > "The background estimate in Section 3 assumes X; could the authors show how results change if Y is used instead?"
 K: Peer review evaluates methods, evidence and conclusions; constructive critique strengthens science, while replication guards against errors peer review misses.
 !: Peer-reviewed doesn't mean proven true; single studies can be wrong.
+T: Preprint | A paper shared publicly, for example on arXiv, before formal peer review.
+T: Look-elsewhere effect | The increase in chance false positives when searching many places, requiring a correction to significance.
+SUM: Peer review evaluates methods, evidence and conclusions.
+SUM: Replication guards against errors peer review misses.
+SUM: Peer-reviewed doesn't mean proven true; single studies can be wrong.
+EV: established | Peer review evaluates methods, evidence and conclusions; replication guards against errors peer review misses
+SRC: OpenStax, Astronomy 2e, section 1.2 "The Nature of Science" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is a preprint? | A paper shared publicly (e.g. on arXiv) before formal peer review.
 Q: What should a good review be? | Specific, constructive, polite and focused on evidence and reasoning.
 M1#physics-u51-11-q1: The Schön scandal involved: | Fabricated data | Honest errors | Peer review success | A Nobel Prize | Retracted papers.
@@ -313,6 +461,11 @@ M2#physics-u51-11-q2: Major revision means: | Substantial changes are needed bef
 
 ## Communicating uncertainty
 S: Every measurement and prediction has uncertainty, and communicating it well is essential for honest science and good decisions. Too little shows false confidence; too much jargon confuses. Clear expression of uncertainty builds trust.
+LV: Year 2 · Application
+O: Distinguish statistical and systematic uncertainties and combine independent ones
+O: Use natural frequencies and consistent likelihood words for non-specialists
+O: Identify pitfalls such as overprecision and false balance
+PRE: Laboratory report writing
 H: In technical communication
 - Quote values with uncertainties: g = 9.81 ± 0.02 m s^{-2}; state whether ±1σ or 95% confidence.
 - Distinguish statistical and systematic uncertainties: m = 125.10 ± 0.11 (stat) ± 0.09 (syst) GeV.
@@ -333,6 +486,16 @@ X: Combine stat 0.11 and syst 0.09 GeV uncertainties (independent).
 > √(0.11^{2} + 0.09^{2}) ≈ 0.14 GeV
 K: Report values with clear uncertainties, separate statistical and systematic errors, and use plain language and natural frequencies for broader audiences.
 !: Uncertainty in details doesn't undermine well-established conclusions; avoid creating false doubt.
+T: Natural frequencies | Expressions like 1 in 100, easier for non-specialists to understand than percentages alone.
+T: Overprecision | Quoting more digits than the uncertainty justifies.
+T: False balance | Treating uncertainty about details as if the core science were uncertain.
+SUM: Report values with clear uncertainties and separate statistical and systematic errors.
+SUM: Use plain language and natural frequencies for broader audiences.
+SUM: Uncertainty in details doesn't undermine well-established conclusions.
+EV: established | Report values with clear uncertainties, separate statistical and systematic errors
+SRC: OpenStax, College Physics 2e, section 1.3 "Accuracy, Precision, and Significant Figures" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-3-accuracy-precision-and-significant-figures
+SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What does "very likely" mean in IPCC language? | 90–100% probability.
 Q: Why separate statistical and systematic uncertainties? | They have different origins and behave differently with more data.
 M1#physics-u51-12-q1: Overprecision means: | Quoting more digits than the uncertainty justifies | Too much uncertainty | Rounding properly | Using SI units | False confidence.
@@ -340,6 +503,11 @@ M2#physics-u51-12-q2: Natural frequencies are: | Expressions like "1 in 10" | Re
 
 ## Public engagement with physics
 S: Public engagement shares physics with society through talks, festivals, museums, media and citizen science, and listens to public concerns. It inspires future scientists, supports informed decisions and builds trust between science and the public.
+LV: Year 2 · Foundation
+O: Describe formats of public engagement, including citizen science
+O: Explain why the deficit model is criticised
+O: Plan a short school talk using good engagement practice
+PRE: Scientific presentations
 H: Formats
 - Public lectures, science festivals, open days at labs (CERN, observatories).
 - Museums and science centres with interactive exhibits.
@@ -361,6 +529,14 @@ X: Why is the "deficit model" criticised?
 > It assumes the public simply lacks knowledge; in reality, values, trust and context shape attitudes, so dialogue works better
 K: Engagement shares physics, listens to society and builds trust; dialogue, stories and honesty work best.
 !: Talking down to audiences or overloading them with jargon undermines engagement.
+T: Citizen science | Public participation in real research, such as classifying galaxies in Galaxy Zoo.
+T: Deficit model | The view that public scepticism is due to lack of knowledge, fixed by providing information.
+SUM: Engagement shares physics, listens to society and builds trust.
+SUM: Two-way dialogue, stories and honesty work best.
+SUM: Talking down to audiences or overloading them with jargon undermines engagement.
+EV: established | Engagement shares physics, listens to society and builds trust
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is citizen science? | Public participation in real research, such as classifying galaxies or collecting data.
 Q: What is the deficit model? | The view that public scepticism is due to lack of knowledge, fixed by providing information.
 M1#physics-u51-13-q1: Galaxy Zoo is an example of: | Citizen science | A telescope | A museum | A TV show | Volunteers classify galaxies.
@@ -368,6 +544,11 @@ M2#physics-u51-13-q2: Effective engagement emphasises: | Two-way dialogue | One-
 
 ## Science communication and misinformation
 S: Misinformation about physics, such as claims about radiation, 5G, climate or free energy, spreads quickly online. Physicists can help by understanding why misinformation spreads and responding with clear, trustworthy, evidence-based communication.
+LV: Year 2 · Application
+O: Identify common physics misinformation, such as radiation fears and perpetual motion
+O: Calculate why 5G photons cannot break DNA bonds
+O: Describe effective responses such as prebunking and the truth sandwich
+PRE: Public engagement with physics
 H: Common physics misinformation
 - **Radiation fears**: confusing non-ionising (phones, 5G, Wi-Fi) with ionising radiation.
 - **Perpetual motion and free energy devices**: violate thermodynamics.
@@ -389,6 +570,15 @@ X: Why can't a perpetual motion machine work?
 > It would create energy (violating the first law) or convert heat fully into work without a cold reservoir (violating the second)
 K: Counter misinformation with clear physics, prebunking, truth sandwiches and respect for audiences.
 !: Repeating a myth in a headline can strengthen it; lead with the fact instead.
+T: Prebunking | Warning people about misinformation techniques before they encounter them, building resistance.
+T: Truth sandwich | A debunking structure: lead with the fact, warn about the myth, explain the fallacy, repeat the fact.
+T: Non-ionising | Radiation, such as from phones, 5G and Wi-Fi, whose photons are too weak to ionise atoms.
+SUM: Counter misinformation with clear physics, prebunking, truth sandwiches and respect for audiences.
+SUM: Misinformation spreads through emotional content, distrust, echo chambers and confirmation bias.
+SUM: Repeating a myth in a headline can strengthen it; lead with the fact instead.
+EV: established | Counter misinformation with clear physics, prebunking, truth sandwiches and respect for audiences
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What is prebunking? | Warning people about misinformation techniques before they encounter them, building resistance.
 Q: Why is non-ionising radiation unable to damage DNA directly? | Its photons have too little energy to break chemical bonds or ionise atoms.
 M1#physics-u51-14-q1: A "truth sandwich" starts with: | The fact | The myth | An insult | A question | Fact, myth warning, fallacy, fact.
@@ -396,6 +586,11 @@ M2#physics-u51-14-q2: Ionisation typically requires photon energies of about: | 
 
 ## Teaching and assessing conceptual understanding
 S: Understanding physics means more than plugging numbers into formulas: it means grasping concepts deeply enough to explain and apply them in new situations. Research-based teaching methods and concept tests reveal and build this understanding.
+LV: Year 2 · Application
+O: Describe evidence-based teaching methods such as active learning and peer instruction
+O: Calculate Hake's normalised gain from concept inventory scores
+O: Distinguish formative from summative assessment
+PRE: Explaining physical concepts clearly
 H: Evidence-based teaching
 - **Active learning** outperforms lecturing (Freeman et al. 2014 meta-analysis: higher exam scores, fewer failures).
 - **Peer instruction** (Mazur): concept questions, vote, discuss with neighbours, revote.
@@ -416,6 +611,15 @@ X: Write a concept question on Newton's third law.
 > "A truck collides with a small car. Which experiences the larger force?" Answer: equal forces (but different accelerations)
 K: Active learning and concept-focused assessment build and reveal genuine understanding better than lectures and plug-and-chug problems.
 !: High scores on routine calculations don't guarantee conceptual understanding.
+T: Peer instruction | Mazur's method: students answer concept questions, discuss with neighbours, then vote again.
+T: Concept inventories | Tests such as the Force Concept Inventory that probe conceptual understanding and common misconceptions.
+T: Normalised gain | Hake's measure g = (post − pre)/(100 − pre); traditional courses ~0.2, interactive ~0.5.
+SUM: Active learning and concept-focused assessment build and reveal genuine understanding better than lectures.
+SUM: Concept questions target common misconceptions and require reasoning rather than recall.
+SUM: High scores on routine calculations don't guarantee conceptual understanding.
+EV: established | Active learning and concept-focused assessment build and reveal genuine understanding better than lectures
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Hake R.R., "Interactive-engagement versus traditional methods", American Journal of Physics 66:64–74 | primary | 1998
 Q: What is peer instruction? | A method where students answer concept questions, discuss with peers, then answer again.
 Q: What does the Force Concept Inventory test? | Conceptual understanding of Newtonian mechanics and common misconceptions.
 M1#physics-u51-15-q1: Hake's normalised gain for traditional lecture courses is about: | 0.2 | 0.8 | 1.0 | 0 | Interactive ~0.5.
@@ -423,6 +627,11 @@ M2#physics-u51-15-q2: Retrieval practice means: | Recalling information from mem
 
 ## Identifying misconceptions
 S: Learners bring intuitive ideas about the physical world, many of them reasonable but incorrect. Identifying these misconceptions and helping learners reconstruct their understanding is one of the most effective ways to teach physics.
+LV: Year 2 · Application
+O: Identify common physics misconceptions, such as motion needs a force
+O: Calculate electron drift velocity in a copper wire
+O: Describe conceptual change and bridging analogies for addressing misconceptions
+PRE: Teaching and assessing conceptual understanding
 H: Common misconceptions
 - **Motion needs a force** (Aristotelian): forces cause velocity rather than acceleration.
 - **Heavier objects fall faster**.
@@ -447,6 +656,15 @@ X: Why is "summer happens when Earth is closest to the Sun" wrong?
 > Earth is closest in early January (Northern winter); seasons are due to axial tilt changing sunlight angle and day length
 K: Misconceptions are natural; elicit them, create conflict with evidence, and build a better model through bridging and practice.
 !: Simply telling students the right answer rarely changes deep misconceptions; they need to confront and resolve them.
+T: Conceptual change | Eliciting an idea, creating cognitive conflict, offering a better explanation and applying it in new contexts.
+T: Bridging analogies | Clement's method linking a correct intuition, like a spring pushing back, to a difficult case, like a table pushing up.
+T: Drift velocity | The slow average speed of electrons in a wire, v_{d} = I/(nAe), about mm s^{-1} or less.
+SUM: Misconceptions are natural and often come from everyday experience.
+SUM: Elicit misconceptions, create conflict with evidence, and build a better model through bridging and practice.
+SUM: Simply telling students the right answer rarely changes deep misconceptions.
+EV: established | Misconceptions are natural; elicit them, create conflict with evidence, and build a better model
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Hake R.R., "Interactive-engagement versus traditional methods", American Journal of Physics 66:64–74 | primary | 1998
 Q: What causes Earth's seasons? | The 23.4° tilt of Earth's axis, changing the angle and duration of sunlight.
 Q: What is a bridging analogy? | Using an intuitive correct case to help understand a related counterintuitive case.
 M1#physics-u51-16-q1: Electron drift velocity in wires is about: | 10^{-4} m s^{-1} | 3 × 10^{8} m s^{-1} | 1000 m s^{-1} | 1 m s^{-1} | Very slow.
@@ -454,6 +672,11 @@ M2#physics-u51-16-q2: The Aristotelian misconception is that: | Motion requires 
 
 ## Interdisciplinary communication
 S: Physicists increasingly work with biologists, engineers, clinicians, economists, data scientists and policymakers. Communicating across disciplines means bridging different vocabularies, methods and priorities to solve complex problems together.
+LV: Year 2 · Foundation
+O: Identify challenges of interdisciplinary communication such as jargon and different standards of evidence
+O: Describe strategies for communicating across disciplines
+O: Explain how a word like resolution or significant can mean different things across fields
+PRE: Communicating uncertainty
 H: Challenges
 - **Jargon**: the same word can mean different things (model, energy, significance, resolution).
 - **Different standards of evidence**: 5σ in particle physics vs p < 0.05 in biology.
@@ -476,6 +699,14 @@ X: How might you present climate model results to a policymaker?
 > Key messages first; scenarios with ranges; what's certain vs uncertain; implications for decisions; avoid jargon
 K: Interdisciplinary work succeeds with shared vocabulary, mutual respect and clear translation of results into others' contexts.
 !: Words like "significant", "model" and "energy" mean different things in different fields; check meanings.
+T: Jargon | Specialist vocabulary; the same word, such as model or energy, can mean different things in different fields.
+T: Shared glossary | An agreed list of term definitions that helps avoid misunderstandings across disciplines.
+SUM: Interdisciplinary work succeeds with shared vocabulary, mutual respect and clear translation of results.
+SUM: Different fields use different standards of evidence, such as 5σ versus p < 0.05.
+SUM: Words like significant, model and energy mean different things in different fields, so check meanings.
+EV: established | Interdisciplinary work succeeds with shared vocabulary, mutual respect and clear translation of results
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: Why can "significant" cause confusion across fields? | It can mean statistically significant at different thresholds, or simply "important".
 Q: Name a field depending on physicist–clinician collaboration. | Medical physics, such as radiotherapy and imaging.
 M1#physics-u51-17-q1: Particle physics discovery standards are typically: | 5σ | p < 0.05 | 1σ | 10σ | Very stringent.

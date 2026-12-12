@@ -1,0 +1,30 @@
+{
+ "id": "bio-linked-genes-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Autosomal linkage and epistasis",
+ "title": "Linked genes and crossing over",
+ "caption": "Two linked genes sit close together on the same chromosome, so parental gametes (AB and ab) are common. Recombinant gametes (Ab and aB) form only if crossing over happens between the loci, so they are rarer.",
+ "alt": "Three panels: a chromosome pair with A and B bands on one and a and b on the other; two chromatids crossing in an X with a chiasma; two large gametes marked AB many and ab many, and two smaller ones marked Ab and aB few.",
+ "description": [
+  "Linked genes.",
+  "Crossing over.",
+  "Parental gametes.",
+  "Recombinant gametes."
+ ],
+ "template": "linkedGenesAL",
+ "labels": [
+  "linked genes",
+  "crossing over",
+  "parental gametes",
+  "recombinant gametes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rarer",
+   "text": "recombinant gametes are rarer"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "bio-lung-pressure-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ventilation of the lungs",
+ "title": "Pressure in the lungs during one breath",
+ "caption": "While breathing in, the pressure in the lungs falls below atmospheric pressure, so air flows in. While breathing out, it rises above atmospheric pressure, so air flows out. Illustrative values.",
+ "alt": "A curve of the pressure in the lungs relative to atmospheric pressure against time over four seconds: it dips below zero for the first two seconds, while air flows in, then rises above zero for the next two seconds, while air flows out.",
+ "description": [
+  "Zero on the y-axis is atmospheric pressure.",
+  "0–2 s, breathing in: lung pressure below atmospheric, so air flows in.",
+  "2–4 s, breathing out: lung pressure above atmospheric, so air flows out.",
+  "At 0, 2 and 4 s the pressures are equal and no air flows."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   4
+  ],
+  "y": [
+   -0.3,
+   0.3
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   -0.2,
+   -0.1,
+   0.1,
+   0.2
+  ]
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time / s",
+  "pressure in lungs relative to atmospheric / kPa"
+ ],
+ "curves": [
+  {
+   "expr": "-0.2*sin(3.14159265*x/2)",
+   "domain": [
+    0,
+    2
+   ],
+   "colour": "a1",
+   "label": "breathing in",
+   "labelAt": [
+    1,
+    -0.26
+   ]
+  },
+  {
+   "expr": "-0.2*sin(3.14159265*x/2)",
+   "domain": [
+    2,
+    4
+   ],
+   "colour": "a2",
+   "label": "breathing out",
+   "labelAt": [
+    3,
+    0.26
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "-0.2*sin(3.14159265*x/2)",
+   "x": 1,
+   "between": [
+    -0.21,
+    -0.19
+   ],
+   "name": "lung pressure is below atmospheric while breathing in"
+  },
+  {
+   "type": "value",
+   "expr": "-0.2*sin(3.14159265*x/2)",
+   "x": 3,
+   "between": [
+    0.19,
+    0.21
+   ],
+   "name": "lung pressure is above atmospheric while breathing out"
+  }
+ ]
+}

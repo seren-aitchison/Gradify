@@ -1,0 +1,38 @@
+{
+ "id": "bio-gcse-predator-prey",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food chains and predator–prey cycles",
+ "title": "Predator and prey cycles",
+ "caption": "Model graph: hare (prey) numbers rise and fall in cycles; lynx (predator) numbers follow a little later and are lower.",
+ "alt": "A graph of number against time with a solid brown wave for hares and a smaller dashed red wave for lynx, its peaks just after the hare peaks. Small hare and lynx pictures mark the lines.",
+ "description": [
+  "Prey peak first.",
+  "Predator peak follows."
+ ],
+ "template": "predatorPrey",
+ "labels": [
+  "prey",
+  "predators"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "predatorLags",
+   "text": "predator peak lags"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Abiotic and biotic factors"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Ecosystems, niches and carrying capacity"
+  }
+ ]
+}

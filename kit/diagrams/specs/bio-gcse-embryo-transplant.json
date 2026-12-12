@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-embryo-transplant",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cloning",
+ "title": "Embryo transplants",
+ "caption": "An embryo from two prize parents is split, before its cells specialise, into four. Each identical embryo goes into a different host mother, giving four identical calves.",
+ "alt": "Two prize cattle; an arrow to an embryo of four cells; arrows to four separate cells; each goes to one of four brown host cows; each host cow leads to a black-and-white calf, all alike.",
+ "description": [
+  "Embryo from prize parents.",
+  "Split before the cells specialise.",
+  "Four host mothers.",
+  "Four identical calves."
+ ],
+ "template": "embryoTransplant",
+ "labels": [
+  "embryo",
+  "host mothers",
+  "calves"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneEachMother",
+   "text": "one embryo per host mother"
+  }
+ ]
+}

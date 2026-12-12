@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-cf-cross",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Inherited disorders and sex determination",
+ "title": "Two carriers of cystic fibrosis",
+ "caption": "Two carriers (Ff) each make gametes F and f. The offspring are FF (unaffected), Ff and Ff (carriers) and ff (cystic fibrosis): a 1 in 4, or 25%, chance of cystic fibrosis.",
+ "alt": "A mother and father, both labelled Ff and lightly shaded as carriers. A Punnett square with F and f on each side; the boxes show figures labelled FF (unshaded), Ff and Ff (lightly shaded) and ff (fully shaded).",
+ "description": [
+  "Parents: Ff × Ff (carriers).",
+  "FF unaffected; Ff carriers (2 in 4); ff cystic fibrosis (1 in 4)."
+ ],
+ "template": "cfCross",
+ "labels": [
+  "carrier",
+  "cystic fibrosis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "quarterAffected",
+   "text": "1 in 4 has cystic fibrosis"
+  },
+  {
+   "type": "fact",
+   "id": "halfCarriers",
+   "text": "2 in 4 are carriers"
+  }
+ ]
+}

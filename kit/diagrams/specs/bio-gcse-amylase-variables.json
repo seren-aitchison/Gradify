@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-amylase-variables",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Investigating amylase and pH",
+ "title": "Variables in the amylase investigation",
+ "caption": "The independent variable is the pH; the dependent variable is the time taken for the starch to be broken down, used to work out the rate. Temperature, the volumes and concentrations of starch and amylase, and the sampling interval are kept the same.",
+ "alt": "Three boxes: independent variable (pH of the buffer); dependent variable (time until no starch is left, then rate); control variables (temperature, volumes and concentrations of starch and amylase, sampling interval).",
+ "description": [
+  "Independent variable, the one you change: the pH of the buffer.",
+  "Dependent variable, the one you measure: time until no starch is left, then the rate.",
+  "Control variables, kept the same: temperature, volume and concentration of starch and amylase, sampling interval."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "a fair test",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "independent variable",
+   "sub": "the pH of the buffer",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "dependent variable",
+   "sub": "time until no starch is left, then the rate",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control variables",
+   "sub": "temperature, volume and concentration of starch and amylase, sampling interval",
+   "tone": "a5",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

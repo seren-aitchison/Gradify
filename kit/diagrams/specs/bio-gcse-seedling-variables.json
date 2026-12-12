@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-seedling-variables",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Seedlings, light and gravity",
+ "title": "Variables in the seedling investigation",
+ "caption": "The independent variable is the light the seedlings receive; the dependent variables are their height and direction of growth. The type of seed, the number in each dish, the water, the temperature and the time are kept the same.",
+ "alt": "Three boxes: independent variable (light: full, one-sided or dark); dependent variable (height in mm and direction of growth); control variables (type and number of seeds, water, temperature, time).",
+ "description": [
+  "Independent variable, the one you change: the light: full, from one side, or dark.",
+  "Dependent variable, the one you measure: height in mm, and the direction of growth.",
+  "Control variables, kept the same: type and number of seeds, water, temperature, time."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "a fair test",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "independent variable",
+   "sub": "the light: full, from one side, or dark",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "dependent variable",
+   "sub": "height in mm, and the direction of growth",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control variables",
+   "sub": "type and number of seeds, water, temperature, time",
+   "tone": "a5",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

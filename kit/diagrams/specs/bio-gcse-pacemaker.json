@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-pacemaker",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The heart and lungs",
+ "title": "Pacemakers",
+ "caption": "A group of pacemaker cells in the right atrium sends out electrical signals that spread across the heart and make it contract, setting the resting heart rate. If the rhythm is irregular, an artificial pacemaker, an electrical device connected by a wire, sends regular signals instead.",
+ "alt": "A heart outline with an orange dot in the right atrium, the pacemaker cells, and dashed orange ripples spreading from it: the electrical signal. To the right a small box, the artificial pacemaker, with a wire running to the heart, and a trace of regular beats.",
+ "description": [
+  "Pacemaker cells in the right atrium set the rhythm.",
+  "Their electrical signal spreads through the heart muscle.",
+  "An artificial pacemaker can send the signals instead, through a wire."
+ ],
+ "template": "pacemaker",
+ "labels": [
+  "pacemaker cells",
+  "electrical signal",
+  "artificial pacemaker",
+  "wire"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inRightAtrium",
+   "text": "the natural pacemaker is in the right atrium"
+  }
+ ]
+}

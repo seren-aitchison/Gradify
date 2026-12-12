@@ -1,0 +1,22 @@
+{
+ "id": "bio-cytoskeleton-filaments",
+ "renderer": "filaments",
+ "course": "biology",
+ "unit": "u02",
+ "lesson": "Cytoskeleton",
+ "title": "The three kinds of cytoskeletal filament",
+ "caption": "Drawn to one scale: actin microfilaments (about 7 nm) are two twisted chains, intermediate filaments (about 10 nm) are rope-like, and microtubules (about 25 nm) are hollow tubes of tubulin.",
+ "alt": "Three filaments side by side at the same scale: a thin double chain of actin beads labelled about 7 nm, a rope of twisted strands labelled about 10 nm, and a wide hollow tube of tubulin beads with its cut end showing a ring, labelled about 25 nm.",
+ "description": [
+  "Microfilaments, about 7 nm across, are two twisted chains of actin.",
+  "Intermediate filaments, about 10 nm across, are rope-like proteins such as keratin and lamins.",
+  "Microtubules, about 25 nm across, are hollow tubes of tubulin: the cut end shows a ring with a hollow middle.",
+  "All three are drawn to the same scale, so the microtubule is more than three times as wide as a microfilament."
+ ],
+ "scale": 2.6,
+ "filaments": [
+  { "name": "Microfilaments", "diameter": "about 7 nm", "protein": "actin", "form": "twisted", "note": "cell shape, microvilli; with myosin, contraction and crawling" },
+  { "name": "Intermediate filaments", "diameter": "about 10 nm", "protein": "keratin and lamins", "form": "rope", "note": "resist tension and anchor cells together" },
+  { "name": "Microtubules", "diameter": "about 25 nm", "protein": "tubulin", "form": "tube", "note": "tracks for transport, the spindle, cilia and flagella" }
+ ]
+}

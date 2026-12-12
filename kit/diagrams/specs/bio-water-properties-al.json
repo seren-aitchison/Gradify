@@ -1,0 +1,34 @@
+{
+ "id": "bio-water-properties-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Water and inorganic ions",
+ "title": "Properties of water",
+ "caption": "Water is polar, and hydrogen bonds form between its molecules. That gives it the properties that matter in cells: it takes part in hydrolysis and condensation, dissolves ions and polar molecules, has a high heat capacity and a large latent heat of vaporisation, and has strong cohesion.",
+ "alt": "A picture of water molecules joined by hydrogen bonds at the top, linked to pictures of: metabolite; solvent; high heat capacity; latent heat of vaporisation; cohesion.",
+ "description": [
+  "Water: polar molecules held together by hydrogen bonds.",
+  "Metabolite: used in hydrolysis and released in condensation.",
+  "Solvent: ions and polar molecules dissolve in it.",
+  "High heat capacity: its temperature changes slowly.",
+  "Latent heat of vaporisation: evaporation cools, as when sweat evaporates.",
+  "Cohesion: water is pulled up the xylem in columns."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_waterPropertiesAL",
+ "labels": [
+  "water",
+  "metabolite",
+  "solvent",
+  "high heat capacity",
+  "latent heat of vaporisation",
+  "cohesion"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every property is linked to water"
+  }
+ ]
+}

@@ -1,0 +1,7687 @@
+{
+ "spec": "aqa-gcse-music",
+ "specVersion": "1.1",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.66,
+     "share": 0.16,
+     "matched": [
+      "understanding",
+      "developing",
+      "material",
+      "work",
+      "musical",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.89,
+     "share": 0.13,
+     "matched": [
+      "developing",
+      "material",
+      "composition",
+      "musical"
+     ]
+    }
+   ]
+  },
+  "3.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.7,
+     "share": 0.27,
+     "matched": [
+      "four",
+      "music"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.27,
+     "share": 0.27,
+     "matched": [
+      "four"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "area"
+   ]
+  },
+  "3.1.3.1.1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.21,
+     "share": 0.63,
+     "matched": [
+      "tradition",
+      "classical",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.7,
+     "share": 0.72,
+     "matched": [
+      "western",
+      "tradition",
+      "music"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.41,
+     "share": 0.28,
+     "matched": [
+      "classical",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.3.1.2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.48,
+     "share": 0.23,
+     "matched": [
+      "understanding",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.3.1.3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.48,
+     "share": 0.17,
+     "matched": [
+      "understanding",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.99,
+     "share": 1,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.3.1.4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.25,
+     "share": 0.5,
+     "matched": [
+      "since",
+      "classical",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.21,
+     "share": 0.43,
+     "matched": [
+      "tradition",
+      "classical",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.73,
+     "share": 0.13,
+     "matched": [
+      "language",
+      "musical",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.98,
+     "share": 0.14,
+     "matched": [
+      "choice",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.58,
+     "share": 0.25,
+     "matched": [
+      "piec",
+      "developed"
+     ]
+    },
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.36,
+     "share": 0.3,
+     "matched": [
+      "created",
+      "developed"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.95,
+     "share": 0.14,
+     "matched": [
+      "place"
+     ]
+    }
+   ]
+  },
+  "3.1.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.51,
+     "share": 0.32,
+     "matched": [
+      "selected",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.82,
+     "share": 0.3,
+     "matched": [
+      "purpose",
+      "piec"
+     ]
+    }
+   ]
+  },
+  "3.1.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.37,
+     "share": 0.29,
+     "matched": [
+      "vocabulary",
+      "musical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.94,
+     "share": 0.14,
+     "matched": [
+      "performance",
+      "tradition",
+      "classical",
+      "music"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.49,
+     "share": 0.03,
+     "matched": [
+      "classical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "compulsory",
+    "specification",
+    "growing",
+    "normally",
+    "notated"
+   ]
+  },
+  "3.1.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.04,
+     "share": 0.17,
+     "matched": [
+      "listening",
+      "styl",
+      "musical",
+      "music"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.38,
+     "share": 0.06,
+     "matched": [
+      "listening"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "unfamiliar",
+    "attentively"
+   ]
+  },
+  "3.1.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.1,
+     "share": 0.42,
+     "matched": [
+      "oratorio",
+      "handel"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.8,
+     "share": 0.42,
+     "matched": [
+      "oratorio",
+      "handel"
+     ]
+    }
+   ]
+  },
+  "3.1.2.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.56,
+     "share": 0.68,
+     "matched": [
+      "haydn",
+      "mozart",
+      "orchestra",
+      "classical"
+     ]
+    },
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.67,
+     "share": 1,
+     "matched": [
+      "haydn",
+      "beethoven",
+      "mozart",
+      "orchestra",
+      "classical",
+      "music"
+     ]
+    },
+    {
+     "id": "u09-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.08,
+     "share": 0.82,
+     "matched": [
+      "haydn",
+      "beethoven",
+      "mozart",
+      "classical",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.2.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.51,
+     "share": 1,
+     "matched": [
+      "chopin",
+      "schumann",
+      "piano",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.2.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.31,
+     "share": 0.41,
+     "matched": [
+      "late",
+      "period",
+      "classical"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.72,
+     "share": 0.59,
+     "matched": [
+      "late",
+      "romantic",
+      "period",
+      "classical"
+     ]
+    },
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.69,
+     "share": 0.36,
+     "matched": [
+      "romantic",
+      "period",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.71,
+     "share": 0.14,
+     "matched": [
+      "mozart",
+      "movement",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.87,
+     "share": 0.11,
+     "matched": [
+      "beethoven",
+      "symphony",
+      "movement",
+      "classical"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.76,
+     "share": 0.07,
+     "matched": [
+      "symphony",
+      "movement",
+      "classical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "molto",
+    "con",
+    "brio",
+    "taught",
+    "assessed",
+    "table",
+    "area"
+   ]
+  },
+  "3.1.2.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.88,
+     "share": 0.18,
+     "matched": [
+      "mark",
+      "piece"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.53,
+     "share": 0.1,
+     "matched": [
+      "section",
+      "classical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "awarded",
+    "relevant",
+    "area"
+   ]
+  },
+  "3.1.2.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.2,
+     "share": 0.29,
+     "matched": [
+      "conjunct",
+      "disjunct",
+      "melody"
+     ]
+    }
+   ]
+  },
+  "3.1.2.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.28,
+     "share": 1,
+     "matched": [
+      "octave",
+      "interval"
+     ]
+    }
+   ]
+  },
+  "3.1.2.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.2,
+     "share": 1,
+     "matched": [
+      "passing"
+     ]
+    },
+    {
+     "id": "u07-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.42,
+     "share": 1,
+     "matched": [
+      "passing"
+     ]
+    }
+   ]
+  },
+  "3.1.2.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.29,
+     "share": 1,
+     "matched": [
+      "diatonic",
+      "western",
+      "chromatic"
+     ]
+    },
+    {
+     "id": "u02-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.84,
+     "share": 0.47,
+     "matched": [
+      "western",
+      "chromatic"
+     ]
+    }
+   ]
+  },
+  "3.1.2.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.97,
+     "share": 0.34,
+     "matched": [
+      "acciaccatura",
+      "appoggiatura"
+     ]
+    }
+   ]
+  },
+  "3.1.2.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.76,
+     "share": 1,
+     "matched": [
+      "ostinato"
+     ]
+    },
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.15,
+     "share": 1,
+     "matched": [
+      "ostinato",
+      "tradition"
+     ]
+    }
+   ]
+  },
+  "3.1.2.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.7,
+     "share": 0.4,
+     "matched": [
+      "articulation"
+     ]
+    }
+   ]
+  },
+  "3.1.2.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.29,
+     "share": 0.75,
+     "matched": [
+      "diatonic",
+      "western",
+      "chromatic"
+     ]
+    },
+    {
+     "id": "u02-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.84,
+     "share": 0.35,
+     "matched": [
+      "western",
+      "chromatic"
+     ]
+    }
+   ]
+  },
+  "3.1.2.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.34,
+     "share": 0.56,
+     "matched": [
+      "dissonant"
+     ]
+    },
+    {
+     "id": "u07-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.98,
+     "share": 0.44,
+     "matched": [
+      "consonant"
+     ]
+    }
+   ]
+  },
+  "3.1.2.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.64,
+     "share": 0.4,
+     "matched": [
+      "pedal"
+     ]
+    }
+   ]
+  },
+  "3.1.2.t": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.85,
+     "share": 0.62,
+     "matched": [
+      "plagal",
+      "interrupted",
+      "imperfect",
+      "perfect",
+      "cadenc"
+     ]
+    }
+   ]
+  },
+  "3.1.2.u": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.49,
+     "share": 0.78,
+     "matched": [
+      "roman",
+      "symbol",
+      "numeral",
+      "seventh",
+      "dominant",
+      "minor",
+      "major",
+      "chord"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.34,
+     "share": 0.69,
+     "matched": [
+      "roman",
+      "symbol",
+      "numeral",
+      "seventh",
+      "minor",
+      "major",
+      "chord"
+     ]
+    },
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.85,
+     "share": 0.47,
+     "matched": [
+      "roman",
+      "numeral",
+      "minor",
+      "major",
+      "chord"
+     ]
+    }
+   ]
+  },
+  "3.1.2.v": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.5,
+     "share": 0.53,
+     "matched": [
+      "flat",
+      "sharp",
+      "signatur",
+      "major",
+      "key"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.19,
+     "share": 0.46,
+     "matched": [
+      "flat",
+      "sharp",
+      "signatur",
+      "key"
+     ]
+    }
+   ]
+  },
+  "3.1.2.w": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.64,
+     "share": 1,
+     "matched": [
+      "subdominant",
+      "modulation",
+      "dominant",
+      "minor",
+      "major",
+      "key"
+     ]
+    }
+   ]
+  },
+  "3.1.2.x": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.54,
+     "share": 1,
+     "matched": [
+      "relative",
+      "minor",
+      "major"
+     ]
+    },
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.87,
+     "share": 1,
+     "matched": [
+      "relative",
+      "minor",
+      "major"
+     ]
+    },
+    {
+     "id": "u02-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.47,
+     "share": 1,
+     "matched": [
+      "relative",
+      "minor",
+      "major"
+     ]
+    }
+   ]
+  },
+  "3.1.2.y": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.2,
+     "share": 1,
+     "matched": [
+      "tonic",
+      "minor",
+      "major"
+     ]
+    },
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.28,
+     "share": 1,
+     "matched": [
+      "tonic",
+      "minor",
+      "major"
+     ]
+    },
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.27,
+     "share": 1,
+     "matched": [
+      "classical",
+      "tonic",
+      "minor",
+      "major"
+     ]
+    }
+   ]
+  },
+  "3.1.2.z": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.65,
+     "share": 1,
+     "matched": [
+      "ternary",
+      "binary",
+      "structure"
+     ]
+    }
+   ]
+  },
+  "3.1.2.aa": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.94,
+     "share": 1,
+     "matched": [
+      "rondo",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ab": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.97,
+     "share": 0,
+     "matched": [
+      "tradition",
+      "classical"
+     ]
+    },
+    {
+     "id": "u11-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.14,
+     "share": 0,
+     "matched": [
+      "western",
+      "tradition"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "arch-shape"
+   ]
+  },
+  "3.1.2.ac": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.85,
+     "share": 1,
+     "matched": [
+      "through-composed"
+     ]
+    },
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.3,
+     "share": 1,
+     "matched": [
+      "through-composed"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ad": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.75,
+     "share": 0.55,
+     "matched": [
+      "scherzo",
+      "minuet",
+      "trio",
+      "classical"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.45,
+     "share": 0.5,
+     "matched": [
+      "minuet",
+      "trio",
+      "sonata",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ae": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.49,
+     "share": 1,
+     "matched": [
+      "response",
+      "call",
+      "tradition"
+     ]
+    },
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.48,
+     "share": 1,
+     "matched": [
+      "response",
+      "call"
+     ]
+    }
+   ]
+  },
+  "3.1.2.af": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.56,
+     "share": 0.63,
+     "matched": [
+      "ground",
+      "bas"
+     ]
+    },
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.9,
+     "share": 0.56,
+     "matched": [
+      "continuo",
+      "bas"
+     ]
+    },
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.34,
+     "share": 0.56,
+     "matched": [
+      "continuo",
+      "classical",
+      "bas"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ag": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.59,
+     "share": 1,
+     "matched": [
+      "cadenza",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ah": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.53,
+     "share": 0.25,
+     "matched": [
+      "concerto",
+      "solo",
+      "group",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ai": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.11,
+     "share": 0.26,
+     "matched": [
+      "pizzicato",
+      "techniqu"
+     ]
+    }
+   ]
+  },
+  "3.1.2.aj": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.73,
+     "share": 0.51,
+     "matched": [
+      "homophonic",
+      "texture"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ak": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.11,
+     "share": 0.47,
+     "matched": [
+      "polyphonic"
+     ]
+    }
+   ]
+  },
+  "3.1.2.al": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.09,
+     "share": 0.3,
+     "matched": [
+      "imitative",
+      "classical"
+     ]
+    },
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.73,
+     "share": 0.3,
+     "matched": [
+      "layered",
+      "tradition"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "canonic"
+   ]
+  },
+  "3.1.2.am": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.08,
+     "share": 1,
+     "matched": [
+      "antiphonal",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.an": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.55,
+     "share": 1,
+     "matched": [
+      "cappella"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.97,
+     "share": 0,
+     "matched": [
+      "tradition",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ao": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.53,
+     "share": 0.18,
+     "matched": [
+      "classical",
+      "melody"
+     ]
+    },
+    {
+     "id": "u02-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.73,
+     "share": 0.45,
+     "matched": [
+      "single",
+      "melody"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.64,
+     "share": 0.35,
+     "matched": [
+      "monophonic"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ap": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.53,
+     "share": 0.28,
+     "matched": [
+      "classical",
+      "melody"
+     ]
+    }
+   ]
+  },
+  "3.1.2.aq": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.09,
+     "share": 0.55,
+     "matched": [
+      "unison"
+     ]
+    },
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.77,
+     "share": 0.45,
+     "matched": [
+      "octav"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ar": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.96,
+     "share": 0.71,
+     "matched": [
+      "tempo",
+      "metre",
+      "rhythm"
+     ]
+    },
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.82,
+     "share": 0.55,
+     "matched": [
+      "compound",
+      "metre"
+     ]
+    }
+   ]
+  },
+  "3.1.2.as": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.79,
+     "share": 1,
+     "matched": [
+      "regular"
+     ]
+    },
+    {
+     "id": "u06-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.47,
+     "share": 1,
+     "matched": [
+      "regular"
+     ]
+    }
+   ]
+  },
+  "3.1.2.at": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.51,
+     "share": 1,
+     "matched": [
+      "anacrusi"
+     ]
+    },
+    {
+     "id": "u02-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.18,
+     "share": 1,
+     "matched": [
+      "anacrusi"
+     ]
+    }
+   ]
+  },
+  "3.1.2.au": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.77,
+     "share": 1,
+     "matched": [
+      "allegro",
+      "andante",
+      "italian",
+      "tempo",
+      "common"
+     ]
+    }
+   ]
+  },
+  "3.1.2.av": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.66,
+     "share": 1,
+     "matched": [
+      "pulse"
+     ]
+    },
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.76,
+     "share": 1,
+     "matched": [
+      "pulse"
+     ]
+    }
+   ]
+  },
+  "3.1.2.aw": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.16,
+     "share": 1,
+     "matched": [
+      "diminution",
+      "augmentation"
+     ]
+    },
+    {
+     "id": "u05-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.93,
+     "share": 1,
+     "matched": [
+      "diminution",
+      "augmentation"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ax": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.97,
+     "share": 1,
+     "matched": [
+      "hemiola"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ay": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.95,
+     "share": 1,
+     "matched": [
+      "semibreve",
+      "minim",
+      "crotchet",
+      "semiquaver",
+      "quaver"
+     ]
+    }
+   ]
+  },
+  "3.1.2.az": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.13,
+     "share": 0.47,
+     "matched": [
+      "scotch",
+      "snap",
+      "tradition"
+     ]
+    }
+   ]
+  },
+  "3.1.2.ba": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.83,
+     "share": 0.47,
+     "matched": [
+      "rubato",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.bb": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.09,
+     "share": 1,
+     "matched": [
+      "tempo"
+     ]
+    }
+   ]
+  },
+  "3.1.2.bc": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.08,
+     "share": 0.43,
+     "matched": [
+      "articulation",
+      "dynamic"
+     ]
+    }
+   ]
+  },
+  "3.1.2.bd": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.81,
+     "share": 1,
+     "matched": [
+      "italian"
+     ]
+    },
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.44,
+     "share": 1,
+     "matched": [
+      "italian"
+     ]
+    }
+   ]
+  },
+  "3.1.2.be": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.35,
+     "share": 0.55,
+     "matched": [
+      "crescendo",
+      "diminuendo",
+      "hairpin"
+     ]
+    }
+   ]
+  },
+  "3.1.2.bf": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.94,
+     "share": 0.45,
+     "matched": [
+      "sforzando"
+     ]
+    }
+   ]
+  },
+  "3.1.2.bg": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.74,
+     "share": 0.6,
+     "matched": [
+      "sign",
+      "common"
+     ]
+    },
+    {
+     "id": "u04-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.08,
+     "share": 0.62,
+     "matched": [
+      "symbol",
+      "common"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.98,
+     "share": 0.6,
+     "matched": [
+      "sign",
+      "common"
+     ]
+    }
+   ]
+  },
+  "3.1.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.18,
+     "share": 0.11,
+     "matched": [
+      "musical"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.49,
+     "share": 0.4,
+     "matched": [
+      "language",
+      "musical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "area"
+   ]
+  },
+  "3.1.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.5,
+     "share": 0.15,
+     "matched": [
+      "passag",
+      "music"
+     ]
+    },
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.12,
+     "share": 0.1,
+     "matched": [
+      "reading"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "unfamiliar"
+   ]
+  },
+  "3.1.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.89,
+     "share": 0.18,
+     "matched": [
+      "bar",
+      "writing",
+      "write"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.93,
+     "share": 0.19,
+     "matched": [
+      "staff",
+      "writing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate"
+   ]
+  },
+  "3.1.3.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.55,
+     "share": 0.51,
+     "matched": [
+      "flat",
+      "sharp"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.77,
+     "share": 0.51,
+     "matched": [
+      "flat",
+      "sharp"
+     ]
+    },
+    {
+     "id": "u02-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.45,
+     "share": 0.51,
+     "matched": [
+      "flat",
+      "sharp"
+     ]
+    }
+   ]
+  },
+  "3.1.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.71,
+     "share": 0.38,
+     "matched": [
+      "compound"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.48,
+     "share": 0.38,
+     "matched": [
+      "compound"
+     ]
+    }
+   ]
+  },
+  "3.1.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.18,
+     "share": 0.41,
+     "matched": [
+      "written",
+      "minor",
+      "major"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.09,
+     "share": 0.51,
+     "matched": [
+      "written",
+      "minor",
+      "major",
+      "chord"
+     ]
+    }
+   ]
+  },
+  "3.1.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.88,
+     "share": 0.15,
+     "matched": [
+      "typ",
+      "musical"
+     ]
+    },
+    {
+     "id": "u11-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.4,
+     "share": 0.21,
+     "matched": [
+      "found",
+      "musical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "relevant",
+    "table"
+   ]
+  },
+  "3.1.3.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.03,
+     "share": 0.21,
+     "matched": [
+      "vocabulary",
+      "musical",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.54,
+     "share": 0.21,
+     "matched": [
+      "vocabulary",
+      "musical",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "notated",
+    "table"
+   ]
+  },
+  "3.1.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 27.93,
+     "share": 0.21,
+     "matched": [
+      "pop",
+      "rock",
+      "popular",
+      "musical",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.18,
+     "share": 0.19,
+     "matched": [
+      "rock",
+      "popular",
+      "styl",
+      "musical",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specification",
+    "mainstream",
+    "computer",
+    "gaming"
+   ]
+  },
+  "3.1.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.84,
+     "share": 0.15,
+     "matched": [
+      "element",
+      "popular",
+      "styl",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.34,
+     "share": 0.17,
+     "matched": [
+      "listening",
+      "styl",
+      "musical",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "unfamiliar",
+    "attentively"
+   ]
+  },
+  "3.1.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.53,
+     "share": 0.13,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.55,
+     "share": 1,
+     "matched": [
+      "rock",
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.32,
+     "share": 1,
+     "matched": [
+      "rock",
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.53,
+     "share": 0.19,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.95,
+     "share": 0.43,
+     "matched": [
+      "film",
+      "present",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.41,
+     "share": 0.57,
+     "matched": [
+      "pop",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.53,
+     "share": 0.11,
+     "matched": [
+      "track",
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.71,
+     "share": 0.13,
+     "matched": [
+      "little",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shop",
+    "horror",
+    "off-broadway"
+   ]
+  },
+  "3.1.4.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.96,
+     "share": 0.18,
+     "matched": [
+      "overture",
+      "music"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.71,
+     "share": 0.18,
+     "matched": [
+      "little",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "prologue",
+    "shop",
+    "horror"
+   ]
+  },
+  "3.1.4.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.31,
+     "share": 0.45,
+     "matched": [
+      "son",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.03,
+     "share": 0.03,
+     "matched": [
+      "popular",
+      "set",
+      "music"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.47,
+     "share": 0.13,
+     "matched": [
+      "track",
+      "chang"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "feed",
+    "sudden",
+    "assessment",
+    "queen"
+   ]
+  },
+  "3.1.4.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.24,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "bohemian",
+    "rhapsody"
+   ]
+  },
+  "3.1.4.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.42,
+     "share": 0.25,
+     "matched": [
+      "seven",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.01,
+     "share": 0.04,
+     "matched": [
+      "popular",
+      "musical",
+      "music"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.63,
+     "share": 0.14,
+     "matched": [
+      "life",
+      "musical",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "love",
+    "taught",
+    "assessed",
+    "addition",
+    "listed",
+    "area"
+   ]
+  },
+  "3.1.4.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.29,
+     "share": 0.07,
+     "matched": [
+      "popular",
+      "section",
+      "music"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.15,
+     "share": 0.24,
+     "matched": [
+      "answer",
+      "question",
+      "listening"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "table",
+    "area"
+   ]
+  },
+  "3.1.4.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.29,
+     "share": 0.1,
+     "matched": [
+      "popular",
+      "section",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.06,
+     "share": 0.1,
+     "matched": [
+      "popular",
+      "section",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "awarded",
+    "relevant",
+    "area"
+   ]
+  },
+  "3.1.4.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.17,
+     "share": 0.4,
+     "matched": [
+      "riff",
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.58,
+     "share": 0.4,
+     "matched": [
+      "riff",
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.53,
+     "share": 0.4,
+     "matched": [
+      "element",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.63,
+     "share": 0.27,
+     "matched": [
+      "pitch"
+     ]
+    },
+    {
+     "id": "u12-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.82,
+     "share": 0.27,
+     "matched": [
+      "pitch",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "bend"
+   ]
+  },
+  "3.1.4.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.13,
+     "share": 1,
+     "matched": [
+      "melisma",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.87,
+     "share": 1,
+     "matched": [
+      "melisma"
+     ]
+    }
+   ]
+  },
+  "3.1.4.s": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.71,
+     "share": 1,
+     "matched": [
+      "hook",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.24,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "slide"
+   ]
+  },
+  "3.1.4.u": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.24,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "glissando"
+   ]
+  },
+  "3.1.4.v": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.91,
+     "share": 1,
+     "matched": [
+      "improvisation",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.38,
+     "share": 1,
+     "matched": [
+      "ostinato",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.x": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.15,
+     "share": 1,
+     "matched": [
+      "blue"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.28,
+     "share": 1,
+     "matched": [
+      "blue",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.y": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.94,
+     "share": 1,
+     "matched": [
+      "power",
+      "popular",
+      "harmony",
+      "chord",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.z": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.77,
+     "share": 1,
+     "matched": [
+      "symbol",
+      "popular",
+      "chord",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.aa": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.89,
+     "share": 0.29,
+     "matched": [
+      "progression"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.88,
+     "share": 0.44,
+     "matched": [
+      "progression",
+      "popular",
+      "chord",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ab": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.41,
+     "share": 0.56,
+     "matched": [
+      "pentatonic",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ac": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.81,
+     "share": 1,
+     "matched": [
+      "modal",
+      "music"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.3,
+     "share": 1,
+     "matched": [
+      "modal"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ad": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.37,
+     "share": 1,
+     "matched": [
+      "blu",
+      "scale",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.25,
+     "share": 0.59,
+     "matched": [
+      "blu"
+     ]
+    },
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.75,
+     "share": 0.59,
+     "matched": [
+      "blu",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ae": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.04,
+     "share": 1,
+     "matched": [
+      "intro",
+      "outro",
+      "popular",
+      "structure",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.af": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.47,
+     "share": 1,
+     "matched": [
+      "verse",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ag": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.47,
+     "share": 1,
+     "matched": [
+      "choru",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ah": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.43,
+     "share": 1,
+     "matched": [
+      "break",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.24,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ai": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.23,
+     "share": 1,
+     "matched": [
+      "twelve-bar",
+      "blu"
+     ]
+    }
+   ]
+  },
+  "3.1.4.aj": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.19,
+     "share": 0.52,
+     "matched": [
+      "drum",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ak": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.33,
+     "share": 0.12,
+     "matched": [
+      "electric"
+     ]
+    }
+   ]
+  },
+  "3.1.4.al": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.98,
+     "share": 0.19,
+     "matched": [
+      "typ",
+      "instrument"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.63,
+     "share": 0.11,
+     "matched": [
+      "typ",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specific",
+    "sitar",
+    "dilruba"
+   ]
+  },
+  "3.1.4.am": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.38,
+     "share": 0.09,
+     "matched": [
+      "guitar",
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.34,
+     "share": 0.15,
+     "matched": [
+      "instrumental",
+      "techniqu",
+      "pitch"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "palm",
+    "bend",
+    "hammer-on",
+    "pull-off",
+    "slide",
+    "bottleneck"
+   ]
+  },
+  "3.1.4.an": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.59,
+     "share": 0.23,
+     "matched": [
+      "drum",
+      "popular",
+      "techniqu",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.46,
+     "share": 0.08,
+     "matched": [
+      "popular",
+      "techniqu",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "kit",
+    "component",
+    "rim",
+    "shot"
+   ]
+  },
+  "3.1.4.ao": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.14,
+     "share": 0.08,
+     "matched": [
+      "vocal"
+     ]
+    },
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.17,
+     "share": 0.11,
+     "matched": [
+      "singing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "falsetto",
+    "belt",
+    "rap",
+    "beat-boxing",
+    "scat"
+   ]
+  },
+  "3.1.4.ap": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.01,
+     "share": 0.16,
+     "matched": [
+      "instrumental"
+     ]
+    }
+   ]
+  },
+  "3.1.4.aq": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.01,
+     "share": 0.16,
+     "matched": [
+      "instrumental"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ar": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.46,
+     "share": 0.04,
+     "matched": [
+      "popular",
+      "techniqu",
+      "music"
+     ]
+    },
+    {
+     "id": "u08-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.1,
+     "share": 0.08,
+     "matched": [
+      "direct",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specific",
+    "technological",
+    "automatic",
+    "double-tracking",
+    "adt",
+    "input",
+    "transformer",
+    "dit"
+   ]
+  },
+  "3.1.4.as": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.46,
+     "share": 0.56,
+     "matched": [
+      "minute",
+      "tempo",
+      "per",
+      "beat"
+     ]
+    },
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.63,
+     "share": 0.44,
+     "matched": [
+      "tempo",
+      "metre",
+      "beat",
+      "rhythm",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.at": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.84,
+     "share": 0.53,
+     "matched": [
+      "metronome"
+     ]
+    }
+   ]
+  },
+  "3.1.4.au": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.24,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "groove"
+   ]
+  },
+  "3.1.4.av": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.24,
+     "share": 1,
+     "matched": [
+      "backbeat",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.4.aw": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.27,
+     "share": 1,
+     "matched": [
+      "syncopation"
+     ]
+    }
+   ]
+  },
+  "3.1.4.ax": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.24,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.23,
+     "share": 0,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "off-beat"
+   ]
+  },
+  "3.1.4.ay": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.84,
+     "share": 0.29,
+     "matched": [
+      "swing",
+      "popular",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.97,
+     "share": 0.14,
+     "matched": [
+      "traditional",
+      "folk",
+      "music"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.76,
+     "share": 0.15,
+     "matched": [
+      "contemporary",
+      "style",
+      "composer",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specification",
+    "tak",
+    "reinterpret"
+   ]
+  },
+  "3.1.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.11,
+     "share": 0.07,
+     "matched": [
+      "styl",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.15,
+     "share": 0.15,
+     "matched": [
+      "element",
+      "styl",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "unfamiliar",
+    "attentively"
+   ]
+  },
+  "3.1.5.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.22,
+     "share": 0.8,
+     "matched": [
+      "blu"
+     ]
+    },
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.71,
+     "share": 0.2,
+     "matched": [
+      "music"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.67,
+     "share": 1,
+     "matched": [
+      "blu",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.31,
+     "share": 0.23,
+     "matched": [
+      "african",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.87,
+     "share": 0.55,
+     "matched": [
+      "latin",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.88,
+     "share": 0.75,
+     "matched": [
+      "isl",
+      "traditional",
+      "folk",
+      "british",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.83,
+     "share": 0.12,
+     "matched": [
+      "track",
+      "music"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.83,
+     "share": 0.12,
+     "matched": [
+      "track"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "paul",
+    "simon",
+    "graceland",
+    "album"
+   ]
+  },
+  "3.1.5.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "graceland"
+   ]
+  },
+  "3.1.5.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "diamond",
+    "sol",
+    "her",
+    "sho"
+   ]
+  },
+  "3.1.5.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.36,
+     "share": 0.2,
+     "matched": [
+      "track",
+      "you"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.64,
+     "share": 0.09,
+     "matched": [
+      "traditional",
+      "call",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "assessment",
+    "esperanza",
+    "spalding"
+   ]
+  },
+  "3.1.5.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.57,
+     "share": 1,
+     "matched": [
+      "you"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 1,
+     "matched": [
+      "you"
+     ]
+    }
+   ]
+  },
+  "3.1.5.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.77,
+     "share": 0.45,
+     "matched": [
+      "little",
+      "music"
+     ]
+    },
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fly"
+   ]
+  },
+  "3.1.5.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.83,
+     "share": 0.09,
+     "matched": [
+      "element",
+      "music"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.57,
+     "share": 0.09,
+     "matched": [
+      "you"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "adore",
+    "taught",
+    "assessed",
+    "addition",
+    "listed",
+    "area"
+   ]
+  },
+  "3.1.5.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.48,
+     "share": 0.24,
+     "matched": [
+      "answer",
+      "question",
+      "listening"
+     ]
+    },
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.26,
+     "share": 0.18,
+     "matched": [
+      "question",
+      "piece",
+      "musical",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "table",
+    "area"
+   ]
+  },
+  "3.1.5.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.25,
+     "share": 0.1,
+     "matched": [
+      "section",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.81,
+     "share": 0.18,
+     "matched": [
+      "section",
+      "piece"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "awarded",
+    "relevant",
+    "area"
+   ]
+  },
+  "3.1.5.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.12,
+     "share": 0.4,
+     "matched": [
+      "blue"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.71,
+     "share": 0.4,
+     "matched": [
+      "blue",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.84,
+     "share": 0.31,
+     "matched": [
+      "pentatonic",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.87,
+     "share": 0.14,
+     "matched": [
+      "appoggiatura"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.02,
+     "share": 0.14,
+     "matched": [
+      "appoggiatura"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "slide",
+    "glissando",
+    "portamento",
+    "bend"
+   ]
+  },
+  "3.1.5.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.36,
+     "share": 1,
+     "matched": [
+      "ostinato",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.29,
+     "share": 1,
+     "matched": [
+      "riff",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.17,
+     "share": 1,
+     "matched": [
+      "riff",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.u": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.7,
+     "share": 0.28,
+     "matched": [
+      "melody"
+     ]
+    },
+    {
+     "id": "u05-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.53,
+     "share": 0.28,
+     "matched": [
+      "melody"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "scat"
+   ]
+  },
+  "3.1.5.v": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.42,
+     "share": 1,
+     "matched": [
+      "melisma",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.12,
+     "share": 1,
+     "matched": [
+      "melisma"
+     ]
+    }
+   ]
+  },
+  "3.1.5.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.91,
+     "share": 1,
+     "matched": [
+      "improvisation",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.x": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.46,
+     "share": 0.49,
+     "matched": [
+      "traditional",
+      "modal",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.y": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.84,
+     "share": 1,
+     "matched": [
+      "pentatonic",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.z": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29,
+     "share": 0.75,
+     "matched": [
+      "strophic",
+      "verse",
+      "choru",
+      "structure",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.aa": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.73,
+     "share": 1,
+     "matched": [
+      "response",
+      "call",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.16,
+     "share": 1,
+     "matched": [
+      "response",
+      "call"
+     ]
+    },
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.86,
+     "share": 1,
+     "matched": [
+      "response",
+      "call",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ab": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.32,
+     "share": 1,
+     "matched": [
+      "popular",
+      "song",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.57,
+     "share": 0.5,
+     "matched": [
+      "popular",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.17,
+     "share": 0.5,
+     "matched": [
+      "traditional",
+      "song",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ac": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.7,
+     "share": 0.75,
+     "matched": [
+      "blu",
+      "bar"
+     ]
+    },
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.6,
+     "share": 0.57,
+     "matched": [
+      "bar",
+      "structure",
+      "music"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.05,
+     "share": 0.43,
+     "matched": [
+      "blu",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ad": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.57,
+     "share": 0.21,
+     "matched": [
+      "family",
+      "timbre",
+      "instrument"
+     ]
+    },
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.14,
+     "share": 0.16,
+     "matched": [
+      "drum",
+      "instrument",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sonority",
+    "generic",
+    "steel"
+   ]
+  },
+  "3.1.5.ae": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.51,
+     "share": 0.39,
+     "matched": [
+      "reverb",
+      "sampling",
+      "technology",
+      "sound",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.49,
+     "share": 0.28,
+     "matched": [
+      "sampling",
+      "technology",
+      "techniqu",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.af": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "drone"
+   ]
+  },
+  "3.1.5.ag": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.22,
+     "share": 0.11,
+     "matched": [
+      "techniqu",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.58,
+     "share": 0.11,
+     "matched": [
+      "techniqu",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "falsetto",
+    "vibrato",
+    "rap"
+   ]
+  },
+  "3.1.5.ah": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.55,
+     "share": 0.64,
+     "matched": [
+      "cappella",
+      "music"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.13,
+     "share": 0.36,
+     "matched": [
+      "texture"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ai": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.57,
+     "share": 1,
+     "matched": [
+      "imitative"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.21,
+     "share": 1,
+     "matched": [
+      "imitative",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.aj": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.23,
+     "share": 0.42,
+     "matched": [
+      "layered",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.51,
+     "share": 0.42,
+     "matched": [
+      "layered",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "layering"
+   ]
+  },
+  "3.1.5.ak": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.85,
+     "share": 0.36,
+     "matched": [
+      "irregular",
+      "metre",
+      "music"
+     ]
+    },
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.42,
+     "matched": [
+      "tempo",
+      "metre",
+      "rhythm",
+      "music"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.4,
+     "share": 0.36,
+     "matched": [
+      "irregular",
+      "metre",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.al": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "skank"
+   ]
+  },
+  "3.1.5.am": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "bubble"
+   ]
+  },
+  "3.1.5.an": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.51,
+     "share": 0.37,
+     "matched": [
+      "clave",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ao": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.74,
+     "share": 1,
+     "matched": [
+      "diminution",
+      "augmentation",
+      "music"
+     ]
+    },
+    {
+     "id": "u05-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.88,
+     "share": 1,
+     "matched": [
+      "diminution",
+      "augmentation"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ap": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.54,
+     "share": 1,
+     "matched": [
+      "anacrusi"
+     ]
+    }
+   ]
+  },
+  "3.1.5.aq": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13,
+     "share": 1,
+     "matched": [
+      "hemiola"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ar": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.07,
+     "share": 0.61,
+     "matched": [
+      "polyrhythm",
+      "cross-rhythm",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.as": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.46,
+     "share": 0.29,
+     "matched": [
+      "beat"
+     ]
+    },
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.32,
+     "share": 0.29,
+     "matched": [
+      "beat",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shuffle"
+   ]
+  },
+  "3.1.5.at": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.05,
+     "share": 1,
+     "matched": [
+      "backbeat",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.au": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.89,
+     "share": 1,
+     "matched": [
+      "syncopation"
+     ]
+    }
+   ]
+  },
+  "3.1.5.av": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "off-beat"
+   ]
+  },
+  "3.1.5.aw": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.27,
+     "share": 1,
+     "matched": [
+      "bossa",
+      "nova",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ax": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.73,
+     "share": 1,
+     "matched": [
+      "samba",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ay": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.08,
+     "share": 1,
+     "matched": [
+      "salsa",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.az": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.73,
+     "share": 1,
+     "matched": [
+      "tango",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.5.ba": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "habanera"
+   ]
+  },
+  "3.1.5.bb": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "danz"
+   ]
+  },
+  "3.1.5.bc": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "merengue"
+   ]
+  },
+  "3.1.5.bd": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "cha-cha-cha"
+   ]
+  },
+  "3.1.5.be": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.88,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "traditional",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "rumba"
+   ]
+  },
+  "3.1.6.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.13,
+     "share": 0.22,
+     "matched": [
+      "contemporary",
+      "since",
+      "classical",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.56,
+     "share": 0.17,
+     "matched": [
+      "contemporary",
+      "since",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specification",
+    "compris"
+   ]
+  },
+  "3.1.6.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.38,
+     "share": 0.17,
+     "matched": [
+      "listening",
+      "styl",
+      "musical",
+      "music"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.73,
+     "share": 0.11,
+     "matched": [
+      "since",
+      "styl",
+      "classical",
+      "musical",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "unfamiliar",
+    "attentively"
+   ]
+  },
+  "3.1.6.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.19,
+     "share": 0.31,
+     "matched": [
+      "orchestral"
+     ]
+    }
+   ]
+  },
+  "3.1.6.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.66,
+     "share": 0.16,
+     "matched": [
+      "since",
+      "british",
+      "classical",
+      "music"
+     ]
+    },
+    {
+     "id": "u11-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.47,
+     "share": 0.16,
+     "matched": [
+      "british",
+      "tradition",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "arnold",
+    "britten",
+    "maxwell-davy",
+    "tavener"
+   ]
+  },
+  "3.1.6.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.19,
+     "share": 0.14,
+     "matched": [
+      "orchestral"
+     ]
+    }
+   ]
+  },
+  "3.1.6.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.21,
+     "share": 0.41,
+     "matched": [
+      "minimalist",
+      "reich",
+      "riley",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.1.6.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.48,
+     "share": 0.05,
+     "matched": [
+      "orchestral",
+      "four"
+     ]
+    },
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.48,
+     "share": 0.07,
+     "matched": [
+      "orchestral",
+      "movement",
+      "classical",
+      "four"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "zolt",
+    "kod",
+    "battle",
+    "defeat",
+    "napoleon",
+    "intermezzo",
+    "nos",
+    "cimbalom"
+   ]
+  },
+  "3.1.6.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.15,
+     "share": 0.18,
+     "matched": [
+      "movement",
+      "classical"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.93,
+     "share": 0.18,
+     "matched": [
+      "movement",
+      "classical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "evening",
+    "village"
+   ]
+  },
+  "3.1.6.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.5,
+     "share": 0.49,
+     "matched": [
+      "dance",
+      "movement"
+     ]
+    }
+   ]
+  },
+  "3.1.6.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.15,
+     "share": 0.2,
+     "matched": [
+      "movement",
+      "classical"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.93,
+     "share": 0.2,
+     "matched": [
+      "movement",
+      "classical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "tipsy"
+   ]
+  },
+  "3.1.6.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.07,
+     "share": 0.13,
+     "matched": [
+      "movement",
+      "melody"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.5,
+     "share": 0.15,
+     "matched": [
+      "dance",
+      "movement"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "swineherd",
+    "taught",
+    "assessed",
+    "please",
+    "included"
+   ]
+  },
+  "3.1.6.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.44,
+     "share": 0.08,
+     "matched": [
+      "since",
+      "classical",
+      "musical"
+     ]
+    },
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.87,
+     "share": 0.08,
+     "matched": [
+      "musical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "addition",
+    "listed",
+    "area"
+   ]
+  },
+  "3.1.6.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.15,
+     "share": 0.24,
+     "matched": [
+      "answer",
+      "question",
+      "listening"
+     ]
+    }
+   ]
+  },
+  "3.1.6.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.18,
+     "share": 0.18,
+     "matched": [
+      "section",
+      "piece"
+     ]
+    },
+    {
+     "id": "u08-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.38,
+     "share": 0.19,
+     "matched": [
+      "mark",
+      "section"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "awarded",
+    "relevant",
+    "area"
+   ]
+  },
+  "3.1.6.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.99,
+     "share": 0.6,
+     "matched": [
+      "ostinato",
+      "tradition",
+      "melody"
+     ]
+    }
+   ]
+  },
+  "3.1.6.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.63,
+     "share": 1,
+     "matched": [
+      "motif"
+     ]
+    }
+   ]
+  },
+  "3.1.6.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.56,
+     "share": 1,
+     "matched": [
+      "melisma",
+      "western"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.38,
+     "share": 1,
+     "matched": [
+      "melisma"
+     ]
+    }
+   ]
+  },
+  "3.1.6.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.16,
+     "share": 1,
+     "matched": [
+      "chromatic",
+      "harmony"
+     ]
+    }
+   ]
+  },
+  "3.1.6.s": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.39,
+     "share": 1,
+     "matched": [
+      "dissonant"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.66,
+     "share": 0,
+     "matched": [
+      "since",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.6.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.65,
+     "share": 1,
+     "matched": [
+      "pedal"
+     ]
+    },
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.21,
+     "share": 1,
+     "matched": [
+      "pedal"
+     ]
+    }
+   ]
+  },
+  "3.1.6.u": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.39,
+     "share": 0.56,
+     "matched": [
+      "pentatonic",
+      "tradition"
+     ]
+    }
+   ]
+  },
+  "3.1.6.v": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.56,
+     "share": 0.59,
+     "matched": [
+      "whole"
+     ]
+    },
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.07,
+     "share": 0.41,
+     "matched": [
+      "western",
+      "tone"
+     ]
+    }
+   ]
+  },
+  "3.1.6.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.26,
+     "share": 1,
+     "matched": [
+      "modal"
+     ]
+    }
+   ]
+  },
+  "3.1.6.x": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.56,
+     "share": 0.32,
+     "matched": [
+      "tonal"
+     ]
+    },
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.05,
+     "share": 0.32,
+     "matched": [
+      "tonal"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "ambiguity"
+   ]
+  },
+  "3.1.6.y": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.24,
+     "share": 0.43,
+     "matched": [
+      "family",
+      "timbre",
+      "instrument"
+     ]
+    }
+   ]
+  },
+  "3.1.6.z": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.32,
+     "share": 0.32,
+     "matched": [
+      "technology",
+      "since",
+      "sound"
+     ]
+    },
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.53,
+     "share": 0.32,
+     "matched": [
+      "technology",
+      "since",
+      "sound"
+     ]
+    }
+   ]
+  },
+  "3.1.6.aa": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.44,
+     "share": 0.28,
+     "matched": [
+      "instrumental"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ab": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.37,
+     "share": 1,
+     "matched": [
+      "dron",
+      "tradition",
+      "texture"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.79,
+     "share": 0.36,
+     "matched": [
+      "texture"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ac": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.81,
+     "share": 1,
+     "matched": [
+      "imitative",
+      "classical"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.66,
+     "share": 0,
+     "matched": [
+      "since",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ad": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.27,
+     "share": 0.42,
+     "matched": [
+      "layered",
+      "tradition"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ae": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.91,
+     "share": 0.45,
+     "matched": [
+      "irregular",
+      "metre"
+     ]
+    },
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.72,
+     "share": 0.52,
+     "matched": [
+      "tempo",
+      "metre",
+      "rhythm"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.32,
+     "share": 0.31,
+     "matched": [
+      "metre",
+      "rhythm"
+     ]
+    }
+   ]
+  },
+  "3.1.6.af": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.82,
+     "share": 1,
+     "matched": [
+      "diminution",
+      "augmentation"
+     ]
+    },
+    {
+     "id": "u05-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.41,
+     "share": 1,
+     "matched": [
+      "diminution",
+      "augmentation"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ag": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.51,
+     "share": 1,
+     "matched": [
+      "anacrusi"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ah": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.97,
+     "share": 1,
+     "matched": [
+      "hemiola"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ai": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10,
+     "share": 1,
+     "matched": [
+      "rubato",
+      "classical"
+     ]
+    }
+   ]
+  },
+  "3.1.6.aj": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.11,
+     "share": 0.61,
+     "matched": [
+      "polyrhythm",
+      "cross-rhythm",
+      "tradition"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.23,
+     "share": 0.29,
+     "matched": [
+      "cross-rhythm"
+     ]
+    }
+   ]
+  },
+  "3.1.6.ak": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.86,
+     "share": 1,
+     "matched": [
+      "syncopation"
+     ]
+    }
+   ]
+  },
+  "3.1.6.al": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.66,
+     "share": 0,
+     "matched": [
+      "since",
+      "classical"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.97,
+     "share": 0,
+     "matched": [
+      "tradition",
+      "classical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "off-beat"
+   ]
+  },
+  "3.1.7.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.98,
+     "share": 0.09,
+     "matched": [
+      "musical"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.89,
+     "share": 0.31,
+     "matched": [
+      "language",
+      "musical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "area"
+   ]
+  },
+  "3.1.7.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.87,
+     "share": 0.27,
+     "matched": [
+      "passag",
+      "notation"
+     ]
+    }
+   ]
+  },
+  "3.1.7.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.18,
+     "share": 0.22,
+     "matched": [
+      "symbol",
+      "written",
+      "minor",
+      "major",
+      "chord"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.54,
+     "share": 0.15,
+     "matched": [
+      "aural",
+      "typ",
+      "musical"
+     ]
+    }
+   ]
+  },
+  "3.1.7.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.83,
+     "share": 0.16,
+     "matched": [
+      "vocabulary",
+      "musical",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.86,
+     "share": 0.05,
+     "matched": [
+      "music"
+     ]
+    },
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.32,
+     "share": 0.05,
+     "matched": [
+      "performing",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "perform",
+    "live"
+   ]
+  },
+  "3.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.94,
+     "share": 0.49,
+     "matched": [
+      "instrumental",
+      "music"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.98,
+     "share": 0.51,
+     "matched": [
+      "vocal"
+     ]
+    }
+   ]
+  },
+  "3.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.89,
+     "share": 0.55,
+     "matched": [
+      "technology",
+      "production",
+      "music"
+     ]
+    },
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.63,
+     "share": 0.55,
+     "matched": [
+      "technology",
+      "production",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.86,
+     "share": 0.26,
+     "matched": [
+      "combined",
+      "soloist",
+      "ensemble",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.57,
+     "share": 0.17,
+     "matched": [
+      "repertoire",
+      "style",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.27,
+     "share": 0.17,
+     "matched": [
+      "genre",
+      "style",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "determined",
+    "teacher",
+    "area"
+   ]
+  },
+  "3.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.68,
+     "share": 0.15,
+     "matched": [
+      "interpretation",
+      "style",
+      "musical",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.42,
+     "share": 0.11,
+     "matched": [
+      "expression",
+      "dynamic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "relevant",
+    "resourc",
+    "microphon",
+    "communicate",
+    "phrasing"
+   ]
+  },
+  "3.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.97,
+     "share": 0.1,
+     "matched": [
+      "requirement",
+      "performing",
+      "music"
+     ]
+    },
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.78,
+     "share": 0.11,
+     "matched": [
+      "instrumental",
+      "instrument",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "perform",
+    "non-standard",
+    "nationally",
+    "recognised",
+    "accredited",
+    "grad"
+   ]
+  },
+  "3.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.66,
+     "share": 0.11,
+     "matched": [
+      "performing",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.66,
+     "share": 0.06,
+     "matched": [
+      "mark"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "please",
+    "refer",
+    "component",
+    "assessment",
+    "grid",
+    "page",
+    "performanc"
+   ]
+  },
+  "3.2.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.07,
+     "share": 0.12,
+     "matched": [
+      "recording",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.2.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.23,
+     "share": 0.34,
+     "matched": [
+      "score"
+     ]
+    }
+   ]
+  },
+  "3.2.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.79,
+     "share": 0,
+     "matched": [
+      "performing",
+      "music"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 0.91,
+     "share": 0,
+     "matched": [
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sheet"
+   ]
+  },
+  "3.2.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.07,
+     "share": 0.52,
+     "matched": [
+      "recording",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.2.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.79,
+     "share": 0,
+     "matched": [
+      "performing",
+      "music"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 0.91,
+     "share": 0,
+     "matched": [
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "annotation"
+   ]
+  },
+  "3.2.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 32.64,
+     "share": 0.24,
+     "matched": [
+      "expression",
+      "articulation",
+      "performance",
+      "tempo",
+      "dynamic",
+      "instrument"
+     ]
+    }
+   ]
+  },
+  "3.2.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.11,
+     "share": 0.21,
+     "matched": [
+      "solo",
+      "instrumental"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.5,
+     "share": 0.33,
+     "matched": [
+      "solo",
+      "vocal",
+      "rhythm"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fluency",
+    "substantial"
+   ]
+  },
+  "3.2.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.88,
+     "share": 0.46,
+     "matched": [
+      "solo",
+      "instrumental"
+     ]
+    }
+   ]
+  },
+  "3.2.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.61,
+     "share": 0.36,
+     "matched": [
+      "intended",
+      "performance",
+      "composer"
+     ]
+    }
+   ]
+  },
+  "3.2.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.96,
+     "share": 0.08,
+     "matched": [
+      "singer",
+      "vocal"
+     ]
+    },
+    {
+     "id": "u08-21",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.39,
+     "share": 0.16,
+     "matched": [
+      "player",
+      "ensemble",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "conjunction",
+    "assessed",
+    "unique",
+    "significant"
+   ]
+  },
+  "3.2.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.23,
+     "share": 0.18,
+     "matched": [
+      "expression",
+      "articulation",
+      "performance",
+      "dynamic"
+     ]
+    }
+   ]
+  },
+  "3.2.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.56,
+     "share": 0.14,
+     "matched": [
+      "track",
+      "tempo",
+      "techniqu",
+      "structure"
+     ]
+    },
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.52,
+     "share": 0.09,
+     "matched": [
+      "tempo",
+      "beat",
+      "rhythm"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "controller",
+    "dvs",
+    "manipulate",
+    "fluency",
+    "demonstrate",
+    "minimum",
+    "matched",
+    "respect"
+   ]
+  },
+  "3.2.1.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.51,
+     "share": 0.09,
+     "matched": [
+      "software",
+      "digital",
+      "technology"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.56,
+     "share": 0.07,
+     "matched": [
+      "track",
+      "technology",
+      "structure"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "turntabl",
+    "raw",
+    "vinyl",
+    "cdj",
+    "controller",
+    "dvs",
+    "perform",
+    "djs"
+   ]
+  },
+  "3.2.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.43,
+     "share": 0.34,
+     "matched": [
+      "following"
+     ]
+    },
+    {
+     "id": "u12-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.24,
+     "share": 0.19,
+     "matched": [
+      "piece"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demand"
+   ]
+  },
+  "3.2.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.62,
+     "share": 0.07,
+     "matched": [
+      "basic",
+      "sound"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.34,
+     "share": 0.1,
+     "matched": [
+      "board",
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "djing",
+    "cue",
+    "stuttering",
+    "rewind",
+    "spin-back",
+    "drop-ins",
+    "blending",
+    "filtering"
+   ]
+  },
+  "3.2.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.63,
+     "share": 0.1,
+     "matched": [
+      "digital",
+      "performance",
+      "sound"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.86,
+     "share": 0.12,
+     "matched": [
+      "chosen",
+      "sourc",
+      "performance"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "djing",
+    "baby",
+    "scratch",
+    "looping",
+    "button",
+    "cue",
+    "jumping",
+    "edited"
+   ]
+  },
+  "3.2.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.53,
+     "share": 0.1,
+     "matched": [
+      "vocal"
+     ]
+    },
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.71,
+     "share": 0.11,
+     "matched": [
+      "mix"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "harmonically",
+    "rhythmically",
+    "structurally",
+    "overall"
+   ]
+  },
+  "3.2.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.43,
+     "share": 0.04,
+     "matched": [
+      "drumming"
+     ]
+    },
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13,
+     "share": 0.04,
+     "matched": [
+      "create",
+      "sound"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "advanced",
+    "scratching",
+    "flar",
+    "chirp",
+    "orbit",
+    "hot-cue",
+    "cue",
+    "trigger"
+   ]
+  },
+  "3.2.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.53,
+     "share": 0.1,
+     "matched": [
+      "vocal"
+     ]
+    },
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.71,
+     "share": 0.11,
+     "matched": [
+      "mix"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "harmonically",
+    "rhythmically",
+    "structurally",
+    "overall"
+   ]
+  },
+  "3.2.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.43,
+     "share": 0.2,
+     "matched": [
+      "loop",
+      "track",
+      "drum",
+      "bas"
+     ]
+    }
+   ]
+  },
+  "3.2.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.93,
+     "share": 0.09,
+     "matched": [
+      "material"
+     ]
+    },
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.87,
+     "share": 0.09,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "performanc",
+    "please",
+    "refer",
+    "e-aqa",
+    "online",
+    "standardisation"
+   ]
+  },
+  "3.2.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.48,
+     "share": 0.12,
+     "matched": [
+      "panning",
+      "sequencing",
+      "technology",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.23,
+     "share": 0.12,
+     "matched": [
+      "expression",
+      "articulation",
+      "performance",
+      "dynamic"
+     ]
+    }
+   ]
+  },
+  "3.2.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.75,
+     "share": 0.12,
+     "matched": [
+      "track",
+      "technology",
+      "production",
+      "techniqu",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 26.73,
+     "share": 0.17,
+     "matched": [
+      "brief",
+      "composing",
+      "composition",
+      "set",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.52,
+     "share": 0.09,
+     "matched": [
+      "compose",
+      "composing",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "develop",
+    "extending",
+    "manipulating",
+    "convincing",
+    "externally"
+   ]
+  },
+  "3.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.28,
+     "share": 0.32,
+     "matched": [
+      "duration",
+      "composition"
+     ]
+    }
+   ]
+  },
+  "3.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.91,
+     "share": 0.16,
+     "matched": [
+      "genre",
+      "composing",
+      "style",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.53,
+     "share": 0.09,
+     "matched": [
+      "composing",
+      "composition",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "composed",
+    "reflect",
+    "individual"
+   ]
+  },
+  "3.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.19,
+     "share": 0.17,
+     "matched": [
+      "composition"
+     ]
+    }
+   ]
+  },
+  "3.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.22,
+     "share": 0.08,
+     "matched": [
+      "musical"
+     ]
+    },
+    {
+     "id": "u11-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.27,
+     "share": 0.08,
+     "matched": [
+      "musical",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "creative",
+    "selection"
+   ]
+  },
+  "3.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.45,
+     "share": 0.21,
+     "matched": [
+      "compositional",
+      "composing",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.3,
+     "share": 0.45,
+     "matched": [
+      "control",
+      "expressive"
+     ]
+    },
+    {
+     "id": "u12-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.77,
+     "share": 0.32,
+     "matched": [
+      "technical",
+      "musical",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.42,
+     "share": 0.2,
+     "matched": [
+      "composition",
+      "typ"
+     ]
+    }
+   ]
+  },
+  "3.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15,
+     "share": 0.74,
+     "matched": [
+      "texture",
+      "melody",
+      "structure",
+      "rhythm"
+     ]
+    },
+    {
+     "id": "u12-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.21,
+     "share": 0.57,
+     "matched": [
+      "texture",
+      "melody",
+      "rhythm"
+     ]
+    },
+    {
+     "id": "u12-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.97,
+     "share": 0.22,
+     "matched": [
+      "composing",
+      "texture",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.44,
+     "share": 0.32,
+     "matched": [
+      "articulation",
+      "dynamic"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.5,
+     "share": 0.32,
+     "matched": [
+      "articulation",
+      "dynamic",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.95,
+     "share": 0.17,
+     "matched": [
+      "tonality",
+      "composing",
+      "music"
+     ]
+    }
+   ]
+  },
+  "3.3.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.97,
+     "share": 0.09,
+     "matched": [
+      "full"
+     ]
+    },
+    {
+     "id": "u08-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.98,
+     "share": 0.09,
+     "matched": [
+      "full"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "please",
+    "refer",
+    "tabl",
+    "page"
+   ]
+  },
+  "3.3.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 28.14,
+     "share": 0.16,
+     "matched": [
+      "compose",
+      "genre",
+      "composing",
+      "style",
+      "writing",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 26.58,
+     "share": 0.14,
+     "matched": [
+      "sequencing",
+      "technology",
+      "composing",
+      "composition",
+      "music"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "multi-tracking"
+   ]
+  },
+  "3.3.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.5,
+     "share": 0.1,
+     "matched": [
+      "intended",
+      "composition",
+      "typ"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.72,
+     "share": 0.08,
+     "matched": [
+      "programme",
+      "word"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "approximately",
+    "clearly",
+    "inform",
+    "assessor",
+    "intention",
+    "audience",
+    "occasion",
+    "provide"
+   ]
+  },
+  "3.3.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.2,
+     "share": 0.19,
+     "matched": [
+      "audio",
+      "composition"
+     ]
+    }
+   ]
+  },
+  "3.3.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.63,
+     "share": 0.22,
+     "matched": [
+      "composition",
+      "score"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.45,
+     "share": 0.57,
+     "matched": [
+      "staff",
+      "score"
+     ]
+    }
+   ]
+  },
+  "3.3.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.34,
+     "share": 0,
+     "matched": [
+      "composition"
+     ]
+    },
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.32,
+     "share": 0,
+     "matched": [
+      "composition"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sheet"
+   ]
+  },
+  "3.3.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11,
+     "share": 0.47,
+     "matched": [
+      "aural"
+     ]
+    }
+   ]
+  },
+  "3.3.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20,
+     "share": 0.17,
+     "matched": [
+      "composing",
+      "composition",
+      "music"
+     ]
+    },
+    {
+     "id": "u12-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.66,
+     "share": 0.14,
+     "matched": [
+      "composition",
+      "mark"
+     ]
+    }
+   ]
+  }
+ }
+}

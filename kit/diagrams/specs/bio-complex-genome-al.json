@@ -1,0 +1,30 @@
+{
+ "id": "bio-complex-genome-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genome projects, genomes and proteomes",
+ "title": "Why a complex genome is hard to translate into a proteome",
+ "caption": "Much eukaryotic DNA is non-coding, genes contain introns as well as exons, and regulatory genes switch other genes on and off. So the genome does not show directly which proteins are made.",
+ "alt": "A long blue DNA line with a purple regulatory gene, grey blocks of non-coding repeats, and a gene made of green exons separated by orange introns; a dashed arrow runs from the regulatory gene to the gene.",
+ "description": [
+  "Regulatory gene.",
+  "Exons.",
+  "Introns.",
+  "Non-coding DNA."
+ ],
+ "template": "complexGenomeAL",
+ "labels": [
+  "regulatory gene",
+  "exons",
+  "introns",
+  "non-coding DNA"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fewCoding",
+   "text": "little of it codes"
+  }
+ ]
+}

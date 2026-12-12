@@ -1,3 +1,4 @@
+import { PUBLISHED } from "./published.js";   // lessons published by the content engine (scripts/content/publish.mjs)
 // Permanent lesson ids for SciGradify Chemistry (see kit/course/syllabus.js). Never delete or reuse an id: saved
 // progress, notes, flashcards and attempts depend on them. To rename a lesson, change its title here and in
 // the syllabus. To remove one, move its id to RETIRED: retired ids are reserved forever.
@@ -463,4 +464,5 @@ export const IDS = {
   "u20-24": "Chemical data curation",
   "u20-25": "Reproducible computational chemistry",
 };
+Object.assign(IDS, PUBLISHED.ids || {});
 export const RETIRED = {};

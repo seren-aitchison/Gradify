@@ -1,0 +1,26 @@
+{
+ "id": "bio-vntr-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic fingerprinting and gel electrophoresis",
+ "title": "Variable number tandem repeats",
+ "caption": "VNTRs are short sequences repeated end to end. Two people have different numbers of repeats at the same place, so the fragments cut from either side are different lengths.",
+ "alt": "Two figures, each beside a blue DNA line: the first with three orange repeat blocks, the second with six, and red cut marks either side.",
+ "description": [
+  "VNTRs.",
+  "Number of repeats."
+ ],
+ "template": "vntrAL",
+ "labels": [
+  "VNTRs",
+  "number of repeats"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "differ",
+   "text": "the number differs"
+  }
+ ]
+}

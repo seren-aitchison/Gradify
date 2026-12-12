@@ -59,12 +59,14 @@ const minuteNow = () => { const d = new Date(); return d.getHours() * 60 + d.get
 // Only important things interrupt then
 const studying = () => /#\/(lesson|study|review|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading") || document.documentElement.dataset.aFocus === "on" || document.documentElement.classList.contains("life-focus"); // Life Focus: only while a session is open
 function maybePop(it) {
-  // points, levels and streaks hidden (the reading panel): achievements wait quietly in the centre, never pop up
+  // points, levels and Momentum hidden (the reading panel): achievements wait quietly in the centre, never pop up
   if (it.kind === "progress" && document.documentElement.dataset.aGame === "hide") return;
   const s = inboxSettings(), rec = read();
   if (!mayInterrupt(it, { settings: s, quiet: s.quiet || null, minute: minuteNow(), focus: studying(), popped: rec.popped || [] })) return;
   // the hourly limit counts only what it limits: an important pop-up isn't recorded against it
   if (catOf(it) !== "important") write({ ...rec, popped: [...(rec.popped || []), Date.now()] });
+  // the notification sound picked in the Studio (none until picked)
+  import("../game/notify-sound.js").then((m) => m.playSound()).catch(() => {});
   toast({ html: `<b>${esc(it.title)}</b>${it.body ? ` ${esc(it.body)}` : ""}` }, { key: `inbox:${it.key}`, tone: it.cat === "important" ? "warn" : "info", icon: KIND[it.kind]?.icon, timeout: 7000, ...(it.href ? { action: { label: "Open", run: () => open(it) } } : {}) });
 }
 

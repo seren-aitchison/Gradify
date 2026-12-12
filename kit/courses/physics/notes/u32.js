@@ -2,6 +2,11 @@
 export default `
 ## Earth's internal structure
 S: Earth is layered: a thin rocky crust, a thick solid but slowly flowing mantle, a liquid iron outer core and a solid iron inner core. We know this mainly from how seismic waves travel through the planet.
+LV: Year 3 · Foundation
+O: Describe Earth's layers: crust, mantle, outer core and inner core
+O: Identify the Moho, Gutenberg and Lehmann discontinuities
+O: Explain how seismic waves, mean density and moment of inertia reveal a dense core
+PRE: Mechanical waves in solids
 H: The layers
 - **Crust**: 5–10 km (oceanic, basalt) to 30–70 km (continental, granite); ~0.5% of Earth's mass.
 - **Mantle**: to 2890 km; silicate rock (peridotite); solid but convects over geological time; transition zone 410–660 km.
@@ -17,6 +22,16 @@ X: Why is the inner core solid though hotter than the outer core?
 > Pressure increases more steeply with depth than the melting temperature drops
 > At ~330 GPa, iron's melting point exceeds the temperature: it freezes
 !: The mantle isn't liquid magma; it's solid rock that flows slowly like a very viscous material over millions of years.
+T: Mantle | The layer to 2890 km of silicate rock, solid but convecting slowly over geological time.
+T: Outer core | The liquid iron–nickel layer from 2890 to 5150 km that generates the magnetic field.
+T: Shadow zones | Regions where P-waves or S-waves are not received, revealing the liquid outer core and its size.
+SUM: Earth has a thin rocky crust, a solid but slowly flowing mantle, a liquid iron outer core and a solid iron inner core.
+SUM: We know this mainly from how seismic waves travel: S-waves vanish below 2890 km and P-wave shadow zones reveal the core's size.
+SUM: The inner core is solid though hotter because pressure raises iron's melting point above the temperature.
+EV: established | Earth has a thin rocky crust, a solid mantle, a liquid iron outer core and a solid iron inner core, known mainly from how seismic waves travel through the planet
+SRC: OpenStax, Astronomy 2e, section 8.1 "The Global Perspective" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
 Q: How was Earth's liquid outer core discovered? | S-waves can't pass through it, creating an S-wave shadow.
 Q: Who discovered the inner core? | Inge Lehmann (1936).
 M1#physics-u32-01-q1: The thickest layer of Earth is the: | Mantle | Crust | Outer core | Inner core | ~2900 km.
@@ -24,6 +39,12 @@ M2#physics-u32-01-q2: Earth's mean density compared with crustal rocks is: | Abo
 
 ## Earth's gravitational field
 S: Earth's gravity varies slightly over its surface because of rotation, shape and density differences underground. Measuring these variations reveals Earth's shape, its interior, ice loss and groundwater changes.
+LV: Year 3 · Application
+O: Explain why gravity varies over Earth's surface with rotation, oblateness and altitude
+O: Describe the geoid and how gravity is measured from the ground and by satellites
+O: Calculate the free-air correction for a station at a given height
+PRE: Earth's internal structure
+PRE: Gravitational field strength
 H: Variation
 - g ≈ 9.780 m s^{-2} at the equator, 9.832 at the poles.
 - Rotation: centrifugal effect ~0.034 m s^{-2} at the equator.
@@ -42,6 +63,15 @@ P: Corrections for latitude, elevation (free-air: 3.086 × 10^{-6} m s^{-2} m^{-
 X: Free-air correction for a station 500 m above the reference level?
 > Δg = 3.086 × 10^{-6} × 500 = 1.54 × 10^{-3} m s^{-2} (154 mGal)
 !: Isostasy means mountains have low-density roots; their gravity anomalies are smaller than their visible mass suggests.
+T: Geoid | The equipotential surface matching mean sea level, up to ±100 m from the reference ellipsoid.
+T: Bouguer | The correction for rock mass between the station and the reference level.
+T: Isostasy | The balance by which mountains have low-density roots, so their gravity anomalies are smaller than their visible mass suggests.
+SUM: Earth's gravity varies slightly, from 9.780 m s^{-2} at the equator to 9.832 at the poles, because of rotation, shape and density differences.
+SUM: GRACE and GRACE-FO map monthly mass changes such as ice loss and aquifer depletion.
+SUM: Corrections for latitude, elevation and rock mass leave anomalies revealing buried density differences.
+EV: established | Earth's gravity varies slightly over its surface because of rotation, shape and density differences underground
+SRC: OpenStax, University Physics Volume 1, section 13.2 "Gravitation Near Earth's Surface" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-2-gravitation-near-earths-surface
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: What is the geoid? | The gravitational equipotential surface approximating mean sea level.
 Q: What did GRACE measure? | Monthly changes in Earth's gravity from mass redistribution such as ice loss and groundwater changes.
 M1#physics-u32-02-q1: Gravity is stronger at the poles because: | Less centrifugal effect and closer to the centre | More mass there | Magnetism | Ice | Rotation and shape.
@@ -49,6 +79,12 @@ M2#physics-u32-02-q2: A Bouguer correction accounts for: | The mass of rock betw
 
 ## Earth's magnetic field
 S: Earth has a magnetic field generated by convection of liquid iron in its outer core. It's mostly dipolar, protects the surface from the solar wind and cosmic rays, and reverses polarity irregularly over geological time.
+LV: Year 3 · Foundation
+O: Describe Earth's magnetic field, including declination, inclination and its tilt from the rotation axis
+O: Explain how the geodynamo sustains the field by convection in the liquid outer core
+O: Outline the evidence for field reversals
+PRE: Earth's internal structure
+PRE: Magnetic fields
 H: Description
 - Surface strength 25–65 μT; dipole tilted ~10° from the rotation axis.
 - Declination (angle from true north) and inclination (dip) vary with location.
@@ -66,6 +102,15 @@ X: A compass in London points ~1° from true north (2025), but needles also dip.
 > The field is inclined downward at ~66° in London
 > Compasses are balanced to stay horizontal; dip needles show inclination
 !: The geodynamo isn't a permanent magnet; Earth's core is far above the Curie temperature of iron.
+T: Geodynamo | Dynamo action in the conducting liquid outer core, driven by convection and Earth's rotation, that sustains the field.
+T: Inclination | The dip of the field below the horizontal; about 66° in London.
+T: Declination | The angle between magnetic north and true north.
+SUM: Earth's magnetic field is generated by convection of liquid iron in its outer core and is mostly dipolar.
+SUM: It reverses polarity irregularly; the last full reversal was about 780 000 years ago.
+SUM: The magnetosphere deflects the solar wind; Mars lost its global field and much of its atmosphere.
+EV: established | Earth's magnetic field is generated by convection of liquid iron in its outer core and reverses polarity irregularly
+SRC: OpenStax, Astronomy 2e, section 8.1 "The Global Perspective" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-1-the-global-perspective
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: What generates Earth's magnetic field? | A dynamo driven by convection in the liquid iron outer core.
 Q: When was the last geomagnetic reversal? | About 780 000 years ago.
 M1#physics-u32-03-q1: The South Atlantic Anomaly is: | A region of weak magnetic field | A gravity high | An ocean current | An earthquake zone | Satellites affected.
@@ -73,6 +118,11 @@ M2#physics-u32-03-q2: Without dynamo action, Earth's field would decay in about:
 
 ## Geothermal energy
 S: Earth's interior is hot, from primordial heat of formation and radioactive decay. Heat flows out through the surface, and where it's concentrated it can be tapped for electricity and heating.
+LV: Year 3 · Application
+O: Describe Earth's heat budget and the sources of its internal heat
+O: Calculate the temperature at depth from the geothermal gradient
+O: Compare hydrothermal, enhanced geothermal and ground-source heat pump resources
+PRE: Earth's internal structure
 H: Earth's heat budget
 - Total surface heat flow ~47 TW (~0.09 W m^{-2} average).
 - Sources: ~half radiogenic (U, Th, K decay), ~half primordial cooling; measured partly with geoneutrinos.
@@ -87,6 +137,15 @@ X: Temperature at 5 km depth with a 30 °C km^{-1} gradient and 10 °C surface?
 > T = 10 + 30 × 5 = 160 °C
 D: phys-u32-geotherm
 !: Geothermal heat flow per square metre is tiny (~0.1 W) compared with sunlight (~200 W average); useful only where concentrated or extracted over large volumes.
+T: Geothermal gradient | The rise of temperature with depth, about 25–30 °C per km in the crust.
+T: Radiogenic | Heat from the decay of U, Th and K, about half of Earth's heat flow.
+T: Enhanced geothermal systems | Systems that fracture hot dry rock and circulate water through it.
+SUM: Earth's interior is hot from primordial heat of formation and radioactive decay, with total heat flow of about 47 TW.
+SUM: Where heat is concentrated it can be tapped for electricity and heating, as in Iceland.
+SUM: Geothermal heat flow per square metre is tiny compared with sunlight, so it is useful only where concentrated.
+EV: established | Earth's interior heat comes from primordial heat of formation and radioactive decay
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: Where does Earth's internal heat come from? | Radioactive decay and primordial heat from formation.
 Q: How do ground-source heat pumps work? | They use the stable shallow ground temperature as a heat source or sink.
 M1#physics-u32-04-q1: Earth's total surface heat flow is about: | 47 TW | 47 GW | 47 PW | 4.7 W | Global.
@@ -94,6 +153,11 @@ M2#physics-u32-04-q2: Iceland uses geothermal energy because: | It sits on a mid
 
 ## Seismology
 S: Seismology studies earthquakes and the seismic waves they create. By recording waves at stations worldwide, seismologists locate earthquakes, measure their size, and image Earth's interior.
+LV: Year 3 · Application
+O: Explain how the S–P arrival time difference is used to locate earthquakes
+O: Calculate moment magnitude from seismic moment
+O: Describe how seismic tomography and normal modes image Earth's interior
+PRE: Earth's internal structure
 H: Instruments
 - Seismometers measure ground motion: modern broadband instruments detect nanometre motions across periods from 0.01 s to hours.
 - Global networks (GSN), dense arrays (USArray), ocean-bottom seismometers, fibre-optic distributed acoustic sensing.
@@ -112,6 +176,15 @@ X: S arrives 30 s after P. Distance?
 > d ≈ 8 km s^{-1} × 30 s ≈ 240 km
 D: phys-u32-travel-times
 !: The Richter scale saturates for large earthquakes; moment magnitude is used for big events.
+T: Seismic moment | M_{0} = μAD: rigidity × fault area × slip.
+T: Moment magnitude | M_{w} = (2/3)log_{10}M_{0} − 6.07, used for big events because the Richter scale saturates.
+T: Seismic tomography | Using millions of travel times to map 3D velocity variations inside Earth.
+SUM: Seismology studies earthquakes and the seismic waves they create.
+SUM: Three or more stations triangulate the epicentre from S–P delays; each magnitude unit is about 32 times more energy.
+SUM: Seismic tomography maps subducting slabs and mantle plumes, and seismometers on the Moon and Mars revealed their cores.
+EV: established | By recording seismic waves at stations worldwide, seismologists locate earthquakes, measure their size, and image Earth's interior
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: How do seismologists locate an earthquake? | Using S–P time differences at several stations to triangulate.
 Q: What is seismic moment? | M_{0} = μAD: rigidity times fault area times average slip.
 M1#physics-u32-05-q1: A magnitude 7 quake releases roughly how much more energy than a magnitude 5? | ~1000 times | 2 times | 100 times | 20 times | 32^{2}.
@@ -119,6 +192,11 @@ M2#physics-u32-05-q2: The largest recorded earthquake was: | 1960 Chile, M_{w} 9
 
 ## Earthquake waves
 S: Earthquakes radiate several kinds of seismic wave: fast compressional P-waves, slower shear S-waves through the body of the Earth, and surface waves that do most of the shaking damage.
+LV: Year 3 · Application
+O: Compare P-waves, S-waves, Love waves and Rayleigh waves
+O: Explain why S-waves cannot pass through liquids while P-waves pass through solids and liquids
+O: Explain how earthquake early warning uses P-wave detection
+PRE: Seismology
 H: Body waves
 E: v_{P} = √((K + 4μ/3)/ρ); v_{S} = √(μ/ρ)
 - P (primary): compressional; fastest (~6 km s^{-1} in crust, ~13 in deep mantle); pass through solids and liquids.
@@ -138,6 +216,15 @@ X: How much warning does a city 100 km away get from a P-wave detection near the
 > P arrives in ~16 s; S in ~28 s
 > Warning ~10 s after processing delays
 !: Soft sediments amplify shaking; damage depends on local geology as well as magnitude and distance.
+T: P-waves | Compressional body waves, the fastest, passing through solids and liquids.
+T: S-waves | Shear body waves, about 3.5 km s^{-1} in crust, that cannot pass through liquids.
+T: Rayleigh waves | Surface waves with rolling, elliptical ground motion and the largest amplitudes at distance.
+SUM: Earthquakes radiate fast compressional P-waves, slower shear S-waves and surface waves that do most of the damage.
+SUM: Shadow zones, refraction and reflection shape where waves arrive; soft sediments amplify shaking.
+SUM: P-waves arrive first, so detecting them gives seconds to tens of seconds of warning.
+EV: established | Earthquakes radiate fast compressional P-waves, slower shear S-waves, and surface waves that do most of the shaking damage
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: Why don't S-waves pass through the outer core? | Liquids have no shear rigidity.
 Q: Which waves usually cause most damage? | Surface waves (and S-waves near the source).
 M1#physics-u32-06-q1: The fastest seismic waves are: | P-waves | S-waves | Love waves | Rayleigh waves | Compressional.
@@ -145,6 +232,12 @@ M2#physics-u32-06-q2: Earthquake early warning uses: | The fast but weak P-waves
 
 ## Earthquake mechanisms
 S: Most earthquakes happen when stress builds up on faults until the rocks suddenly slip, releasing stored elastic energy. The style of slip depends on the forces at plate boundaries.
+LV: Year 3 · Foundation
+O: Explain Reid's elastic rebound theory
+O: Distinguish normal, reverse and strike-slip faults
+O: Use the Gutenberg–Richter law to estimate how many M5 earthquakes occur per M6
+PRE: Earthquake waves
+PRE: Stress and strain
 H: Elastic rebound
 P: Reid's theory (after the 1906 San Francisco earthquake): plates move steadily, but faults stay locked by friction, so rocks bend elastically. When stress exceeds friction, the fault slips suddenly and the rocks snap back. Cycles repeat over decades to millennia.
 H: Fault types
@@ -164,6 +257,15 @@ X: Gutenberg–Richter with b = 1: how many M5 quakes per M6?
 > 10 times as many
 D: phys-u32-gutenberg-richter
 !: Earthquake prediction (specific time, place, size) isn't currently possible; forecasting gives probabilities.
+T: Elastic rebound | Faults stay locked by friction while rocks bend elastically, then slip suddenly when stress exceeds friction.
+T: Strike-slip | A fault with horizontal sliding, such as the San Andreas.
+T: Gutenberg–Richter law | log N = a − bM with b ≈ 1.
+SUM: Most earthquakes happen when stress builds on faults until rocks suddenly slip, releasing stored elastic energy.
+SUM: Normal faults come from extension, reverse faults from compression and strike-slip faults from horizontal sliding.
+SUM: Earthquake prediction isn't currently possible; forecasting gives probabilities.
+EV: established | Most earthquakes happen when stress builds up on faults until the rocks suddenly slip, releasing stored elastic energy
+SRC: OpenStax, Astronomy 2e, section 8.2 "Earth’s Crust" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
 Q: What is elastic rebound theory? | Strain builds up in rocks across a locked fault until it slips suddenly, releasing energy.
 Q: What does the Gutenberg–Richter law describe? | The number of earthquakes falls tenfold for each unit increase in magnitude.
 M1#physics-u32-07-q1: Megathrust earthquakes occur at: | Subduction zones | Mid-ocean ridges | Hotspots | Continental interiors only | Reverse faults.
@@ -171,6 +273,11 @@ M2#physics-u32-07-q2: Omori's law describes: | The decay of aftershock rates | E
 
 ## Plate tectonics
 S: Earth's outer shell, the lithosphere, is broken into about 15 major plates that move a few centimetres a year over the mantle. Their interactions build mountains, open oceans, and cause most earthquakes and volcanoes.
+LV: Year 3 · Foundation
+O: Describe divergent, convergent and transform plate boundaries
+O: Outline the evidence for plate tectonics from continental drift to GPS
+O: Calculate how long the Atlantic takes to open 5000 km at its present spreading rate
+PRE: Earthquake mechanisms
 H: Plate boundaries
 - **Divergent**: plates separate; new crust forms (Mid-Atlantic Ridge, East African Rift).
 - **Convergent**: plates collide; subduction (Andes, Japan) or continental collision (Himalayas).
@@ -186,6 +293,15 @@ P: Slab pull (sinking cold, dense lithosphere at subduction zones) dominates, wi
 X: The Atlantic widens ~2.5 cm per year. How long to open 5000 km?
 > 5 × 10^{8} cm/2.5 cm per year = 200 million years
 !: Plates aren't floating on liquid magma; they move over a solid but slowly flowing mantle.
+T: Lithosphere | Earth's outer shell, broken into about 15 major plates.
+T: Seafloor spreading | The formation of new crust at ridges, recorded by magnetic stripes.
+T: Slab pull | The sinking of cold, dense lithosphere at subduction zones, the dominant driving force.
+SUM: Earth's lithosphere is broken into about 15 major plates that move a few centimetres a year over the mantle.
+SUM: Their interactions build mountains, open oceans, and cause most earthquakes and volcanoes.
+SUM: Slab pull dominates the driving forces, with ridge push and mantle drag contributing.
+EV: established | The lithosphere is broken into about 15 major plates that move a few centimetres a year over the mantle
+SRC: OpenStax, Astronomy 2e, section 8.2 "Earth’s Crust" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: What evidence came from magnetic stripes on the seafloor? | Symmetric reversal patterns on either side of ridges proved seafloor spreading.
 Q: What is the main driving force of plate motion? | Slab pull at subduction zones.
 M1#physics-u32-08-q1: The Himalayas formed at a: | Continental collision | Divergent boundary | Transform fault | Hotspot | India–Eurasia.
@@ -193,6 +309,12 @@ M2#physics-u32-08-q2: The oldest ocean floor is about: | 200 million years | 4 b
 
 ## Mantle convection
 S: Although solid, Earth's mantle flows slowly by creep, carrying heat from the core to the surface in convection currents. This motion drives plate tectonics, volcanism at hotspots and the long-term cooling of the planet.
+LV: Year 3 · Application
+O: Calculate the Rayleigh number for the mantle and compare it with the critical value
+O: Describe subducting slabs, plumes and LLSVPs in the mantle
+O: Explain how post-glacial rebound measures mantle viscosity
+PRE: Plate tectonics
+PRE: Convection
 H: Physics
 E: Ra = ρgαΔTd^{3}/(κη) :: Rayleigh number
 - Mantle Ra ~10^{7}–10^{8}: vigorous convection despite viscosity ~10^{21} Pa s.
@@ -208,6 +330,15 @@ X: Rayleigh number check: if ρ = 4000, g = 10, α = 3 × 10^{-5}, ΔT = 2000 K,
 > Ra = 4000 × 10 × 3 × 10^{-5} × 2000 × 2.7 × 10^{19}/(10^{-6} × 10^{21})
 > ≈ 6.5 × 10^{7}: far above the critical ~10^{3}
 !: Solid rock can convect because over millions of years it deforms by slow creep of crystal defects.
+T: Rayleigh number | Ra = ρgαΔTd^{3}/(κη); about 10^{7}–10^{8} for the mantle.
+T: Post-glacial rebound | The rising of land in Scandinavia and Canada since ice sheets melted, whose rate measures mantle viscosity.
+T: Plumes | Hot material rising from the deep mantle, possibly feeding hotspots.
+SUM: Although solid, the mantle flows slowly by creep, carrying heat to the surface in convection currents.
+SUM: Its Rayleigh number is far above the critical value, so convection is vigorous despite viscosity of about 10^{21} Pa s.
+SUM: This motion drives plate tectonics and volcanism at hotspots.
+EV: established | Earth's solid mantle flows slowly by creep, carrying heat from the core to the surface in convection currents
+SRC: OpenStax, College Physics 2e, section 14.6 "Convection" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-6-convection
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: How can the solid mantle convect? | Rock deforms slowly by creep over geological time, behaving as a very viscous fluid.
 Q: What is post-glacial rebound? | Slow uplift of land after ice sheets melted, revealing mantle viscosity.
 M1#physics-u32-09-q1: Mantle viscosity is about: | 10^{21} Pa s | 10^{-3} Pa s | 1 Pa s | 10^{50} Pa s | Very viscous.
@@ -215,6 +346,11 @@ M2#physics-u32-09-q2: Hawaii is thought to lie over a: | Mantle plume (hotspot) 
 
 ## Earth's rotation
 S: Earth spins once every sidereal day, but its rotation isn't perfectly steady: the length of day varies, the axis wobbles and precesses, and tides are gradually slowing it down.
+LV: Year 3 · Foundation
+O: Distinguish the sidereal day and the solar day
+O: Describe variations in Earth's rotation, including tidal braking, polar motion and precession
+O: Explain why the 2011 earthquake shortened the day using conservation of angular momentum
+PRE: Precession and nutation
 H: Basics
 - Sidereal day: 23 h 56 min 4 s; solar day: 24 h on average.
 - Equatorial speed ~465 m s^{-1}.
@@ -231,6 +367,16 @@ X: Why did the 2011 earthquake shorten the day?
 > Mass moved slightly towards Earth's axis, reducing the moment of inertia
 > L = Iω conserved: ω increased slightly
 !: The day isn't slowing at a steady rate; short-term variations can temporarily speed Earth up (2020–22 had record short days).
+T: Sidereal day | One rotation relative to the stars: 23 h 56 min 4 s.
+T: Tidal braking | The slowing of Earth's rotation by tides, lengthening the day by about 1.7–2 ms per century.
+T: Chandler wobble | A polar motion with a period of about 433 days.
+SUM: Earth's rotation isn't perfectly steady: the length of day varies, the axis wobbles and precesses, and tides slow it down.
+SUM: Mass moving towards the axis reduces the moment of inertia, so ω increases with L = Iω conserved.
+SUM: VLBI, satellite laser ranging and GNSS track Earth's orientation precisely.
+EV: established | Earth's rotation isn't perfectly steady: the length of day varies, the axis wobbles and precesses, and tides are slowing it down
+SRC: OpenStax, Astronomy 2e, section 4.1 "Earth and Sky" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/4-1-earth-and-sky
+SRC: OpenStax, University Physics Volume 1, section 13.6 "Tidal Forces" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: Why is the day gradually lengthening? | Tidal friction transfers angular momentum from Earth's spin to the Moon's orbit.
 Q: What is the Chandler wobble? | A free wobble of Earth's rotation axis with a ~433-day period.
 M1#physics-u32-10-q1: A sidereal day is about: | 23 h 56 min | 24 h exactly | 25 h | 23 h | Relative to stars.
@@ -238,6 +384,11 @@ M2#physics-u32-10-q2: 400 million years ago, a year had about: | 400 days | 365 
 
 ## Paleomagnetism
 S: Paleomagnetism studies Earth's ancient magnetic field recorded in rocks. As rocks form, magnetic minerals lock in the field's direction, preserving records of reversals and plate motions over billions of years.
+LV: Year 3 · Application
+O: Describe how rocks record the field by thermoremanent, detrital and chemical magnetisation
+O: Explain how magnetic stripes and apparent polar wander support plate motions
+O: Calculate the latitude at which a rock formed from its remanent inclination
+PRE: Earth's magnetic field
 H: Recording the field
 - **Thermoremanent magnetisation**: lavas cooling through the Curie temperature of magnetite (~580 °C).
 - **Detrital remanent magnetisation**: magnetic grains aligning as sediments settle.
@@ -254,6 +405,15 @@ X: A lava's remanent inclination is 30°. Its latitude when formed (dipole field
 > λ ≈ 16°
 D: phys-u32-inclination-latitude
 !: Rocks record the field direction at the time they formed, not today's field; that's what makes them useful.
+T: Thermoremanent magnetisation | Magnetisation locked in as lavas cool through the Curie temperature of magnetite (about 580 °C).
+T: Apparent polar wander | Paths showing continents moved, not the poles.
+T: Curie temperature | The temperature (about 580 °C for magnetite) below which minerals lock in the field direction.
+SUM: Paleomagnetism studies Earth's ancient field recorded in rocks as magnetic minerals lock in the field's direction.
+SUM: Magnetic stripes on the seafloor proved seafloor spreading, and apparent polar wander paths show continents moved.
+SUM: Earth has had a magnetic field for at least 3.5–4 billion years.
+EV: established | As rocks form, magnetic minerals lock in the field's direction, preserving records of reversals and plate motions
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
 Q: How do lavas record Earth's magnetic field? | Magnetic minerals align with the field as they cool through their Curie temperature.
 Q: What is apparent polar wander? | The apparent movement of ancient magnetic poles over time, actually showing continental drift.
 M1#physics-u32-11-q1: Magnetite's Curie temperature is about: | 580 °C | 100 °C | 1500 °C | 20 °C | Blocking temperature.
@@ -261,6 +421,11 @@ M2#physics-u32-11-q2: Paleomagnetism proved: | Seafloor spreading and continenta
 
 ## Geophysical surveying
 S: Geophysical surveying uses physical measurements at or above the surface to investigate what lies beneath: rock layers, minerals, water, archaeology and hazards, without digging.
+LV: Year 3 · Foundation
+O: Identify the physical property each geophysical surveying method senses
+O: Explain non-uniqueness and the role of inversion in surveying
+O: Outline applications of geophysical surveying
+PRE: Earth's gravitational field
 H: Methods and properties
 - **Seismic** (velocity, density): reflection and refraction; oil and gas, crustal structure.
 - **Gravity** (density).
@@ -281,6 +446,15 @@ X: Why might a gravity survey and a magnetic survey disagree about a buried body
 > They sense different properties: density vs magnetisation
 > A dense but non-magnetic body (salt is low density, not magnetic) gives distinct signatures
 !: Geophysical data rarely give a unique answer; they constrain possibilities that drilling confirms.
+T: Non-uniqueness | The fact that many subsurface models can fit the same data.
+T: Inversion | Combining data with constraints and prior information to recover a subsurface model.
+T: Joint inversion | Inversion of several methods together to reduce ambiguity.
+SUM: Geophysical surveying uses physical measurements at or above the surface to investigate what lies beneath without digging.
+SUM: Each method senses a property: seismic velocity, density, magnetic susceptibility, conductivity or permittivity.
+SUM: Geophysical data rarely give a unique answer; they constrain possibilities that drilling confirms.
+EV: established | Geophysical surveying uses physical measurements at or above the surface to investigate what lies beneath without digging
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
 Q: Why are geophysical inverse problems non-unique? | Different subsurface distributions can produce the same surface measurements.
 Q: Which method detects groundwater well? | Electrical resistivity (and electromagnetic methods).
 M1#physics-u32-12-q1: Seismic reflection is mainly used for: | Mapping sedimentary layers (oil and gas) | Measuring magnetism | Finding radioactivity | Weather | Layer interfaces.
@@ -288,6 +462,11 @@ M2#physics-u32-12-q2: Radiometric surveys measure: | Natural gamma rays from K, 
 
 ## Gravity and magnetic surveys
 S: Gravity and magnetic surveys map small variations in Earth's gravitational and magnetic fields caused by underground rocks of different density and magnetism. They're cheap, fast and cover large areas from the ground, air or satellites.
+LV: Year 3 · Application
+O: Describe the corrections applied in gravity and magnetic surveys
+O: Estimate the depth of a buried sphere from the half-width of its gravity anomaly
+O: Explain why deeper bodies give broader, smaller anomalies
+PRE: Geophysical surveying
 H: Gravity surveys
 - Measure anomalies of ~0.01–100 mGal (1 mGal = 10^{-5} m s^{-2}).
 - Corrections: drift, tides, latitude, free-air, Bouguer, terrain.
@@ -303,6 +482,15 @@ X: A buried sphere gives a gravity anomaly with half-width 200 m. Approximate de
 > For a sphere, depth to centre ≈ 1.3 × half-width
 > ~260 m
 !: Shallow small bodies and deep large bodies can give similar anomalies; depth estimates need care.
+T: mGal | A unit of gravity anomaly: 1 mGal = 10^{-5} m s^{-2}.
+T: Magnetometers | Proton precession, optically pumped (caesium) or fluxgate instruments measuring total field anomalies in nT.
+T: Gradiometry | Measurement of gravity gradients (Eötvös unit = 10^{-9} s^{-2}) for detail.
+SUM: Gravity and magnetic surveys map small field variations caused by underground rocks of different density and magnetism.
+SUM: Deeper bodies give broader, smaller anomalies; for a sphere, depth to centre is about 1.3 times the half-width.
+SUM: Shallow small bodies and deep large bodies can give similar anomalies, so depth estimates need care.
+EV: established | Gravity and magnetic surveys map small variations in Earth's gravitational and magnetic fields caused by underground rocks of different density and magnetism
+SRC: OpenStax, University Physics Volume 1, section 13.2 "Gravitation Near Earth's Surface" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-2-gravitation-near-earths-surface
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: What do gravity surveys detect? | Variations in subsurface density.
 Q: Why must diurnal variations be removed from magnetic surveys? | Earth's field changes daily due to ionospheric currents, unrelated to rocks.
 M1#physics-u32-13-q1: A salt dome gives a gravity anomaly that is: | Negative | Positive | Zero | Magnetic | Low density.
@@ -310,6 +498,12 @@ M2#physics-u32-13-q2: Caesium magnetometers work by: | Optical pumping of atomic
 
 ## Electrical resistivity methods
 S: Resistivity methods pass current into the ground through electrodes and measure the voltages that result. Because rocks, soils and fluids conduct very differently, the measurements map water, clay, ores and pollution beneath the surface.
+LV: Year 3 · Application
+O: Calculate apparent resistivity from a Wenner array measurement
+O: Use Archie's law to relate resistivity to porosity and saturation
+O: Describe applications of electrical resistivity tomography
+PRE: Geophysical surveying
+PRE: Resistance and resistivity
 H: Principles
 E: ρ_{a} = K ΔV/I :: apparent resistivity, K = geometric factor
 - Wenner, Schlumberger, dipole–dipole electrode arrays.
@@ -324,6 +518,15 @@ X: Wenner array with spacing a = 10 m, I = 0.1 A, ΔV = 0.5 V. Apparent resistiv
 > K = 2πa = 62.8 m
 > ρ_{a} = 62.8 × 0.5/0.1 = 314 Ω m (e.g. dry sand or gravel)
 !: Apparent resistivity isn't the true resistivity of any layer; inversion is needed to recover the actual structure.
+T: Apparent resistivity | ρ_{a} = K ΔV/I, where K is the geometric factor; not the true resistivity of any layer.
+T: Archie's law | Gives rock resistivity from pore water resistivity, porosity and saturation.
+T: Electrical resistivity tomography | Hundreds of electrodes switched automatically to give 2D or 3D resistivity images after inversion.
+SUM: Resistivity methods pass current into the ground and measure the voltages that result.
+SUM: Rocks, soils and fluids conduct very differently, so the measurements map water, clay, ores and pollution.
+SUM: Apparent resistivity isn't the true resistivity; inversion is needed to recover the actual structure.
+EV: established | Resistivity methods pass current into the ground through electrodes and measure the voltages that result
+SRC: OpenStax, College Physics 2e, section 20.3 "Resistance and Resistivity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/20-3-resistance-and-resistivity
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: What is apparent resistivity? | The resistivity calculated from measurements assuming a uniform ground.
 Q: What does Archie's law relate? | Rock resistivity to porosity, water saturation and pore water resistivity.
 M1#physics-u32-14-q1: Saltwater intrusion lowers ground resistivity because: | Salt water conducts well | It's cold | It's dense | It's magnetic | Ions.
@@ -331,6 +534,11 @@ M2#physics-u32-14-q2: Larger electrode spacings probe: | Deeper | Shallower | Th
 
 ## Ground-penetrating radar
 S: Ground-penetrating radar sends short radio pulses into the ground and records echoes from boundaries between materials. It images the shallow subsurface in fine detail, for utilities, archaeology, glaciers and forensics.
+LV: Year 3 · Application
+O: Calculate the depth of a reflector from two-way travel time and relative permittivity
+O: Explain the trade-off between frequency, resolution and depth
+O: Explain why GPR works poorly in clay and salty ground
+PRE: Geophysical surveying
 H: Principles
 - Frequencies ~10 MHz–2.6 GHz; higher gives better resolution but less depth.
 - Reflections at changes in permittivity (and conductivity).
@@ -346,6 +554,15 @@ X: A reflection at 40 ns in dry sand (ε_{r} = 4). Depth?
 > v = 3 × 10^{8}/2 = 1.5 × 10^{8} m s^{-1}
 > d = 1.5 × 10^{8} × 40 × 10^{-9}/2 = 3 m
 !: GPR works poorly in clay and salty ground, where conductivity absorbs the radar energy.
+T: Permittivity | The property whose changes cause radar reflections; wave speed v = c/√ε_{r}.
+T: Two-way travel time | The time for a pulse to reach a reflector and return, giving depth d = vt/2.
+T: Radargrams | GPR images in which hyperbolas mark point objects such as pipes.
+SUM: Ground-penetrating radar sends short radio pulses into the ground and records echoes from boundaries between materials.
+SUM: Higher frequency gives better resolution but less depth; penetration ranges from centimetres in wet clay to over 1 km in polar ice.
+SUM: Conductivity in clay and salty ground absorbs the radar energy.
+EV: established | Ground-penetrating radar sends short radio pulses into the ground and records echoes from boundaries between materials
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What controls GPR penetration depth? | Ground conductivity and the frequency used.
 Q: Why do buried pipes appear as hyperbolas? | The radar detects the pipe before and after passing over it, at longer travel times.
 M1#physics-u32-15-q1: GPR penetrates deepest in: | Ice and dry sand | Wet clay | Salt water | Metals | Low conductivity.
@@ -353,6 +570,12 @@ M2#physics-u32-15-q2: Radar sounders on Mars orbiters have detected: | Subsurfac
 
 ## Rock mechanics
 S: Rock mechanics studies how rocks deform and break under stress. It underpins tunnelling, mining, dam foundations, earthquake physics, hydraulic fracturing and the stability of slopes.
+LV: Year 3 · Application
+O: Calculate effective normal stress from pore fluid pressure
+O: Apply the Mohr–Coulomb criterion to rock failure
+O: Explain how raising pore pressure can trigger induced earthquakes
+PRE: Earthquake mechanisms
+PRE: Fracture and failure
 H: Stress in the crust
 - Vertical stress ≈ ρgz (~25 MPa per km).
 - Horizontal stresses vary with tectonic setting.
@@ -372,6 +595,15 @@ X: Effective normal stress on a fault at 3 km depth (σ_{n} = 75 MPa, hydrostati
 > σ′ = 75 − 30 = 45 MPa
 > Raising p by 10 MPa reduces frictional strength by ~6 MPa (μ = 0.6)
 !: Laboratory rock samples are usually stronger than rock masses, which contain joints and faults.
+T: Effective stress | Stress reduced by pore fluid pressure: σ′ = σ − p (Terzaghi).
+T: Mohr–Coulomb criterion | τ = c + μσ_{n}, the shear stress at which rock fails.
+T: Brittle–ductile transition | The depth, about 10–15 km in continental crust, below which rock flows rather than breaks.
+SUM: Rock mechanics studies how rocks deform and break under stress.
+SUM: Rocks fail brittlely at low pressure and temperature and flow at depth; Byerlee's law gives friction of about 0.6–0.85.
+SUM: Raising pore pressure reduces effective normal stress and can trigger fault slip.
+EV: established | Rock mechanics studies how rocks deform and break under stress
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: What is the Mohr–Coulomb criterion? | Shear failure occurs when shear stress exceeds cohesion plus friction times normal stress.
 Q: How do fluids trigger earthquakes? | Increased pore pressure reduces effective normal stress on faults, lowering friction.
 M1#physics-u32-16-q1: Byerlee's law gives rock friction coefficients of about: | 0.6–0.85 | 0.01 | 2 | 10 | Typical μ.
@@ -379,6 +611,12 @@ M2#physics-u32-16-q2: The brittle–ductile transition limits: | The depth of mo
 
 ## Geophysical fluid dynamics
 S: Geophysical fluid dynamics studies large-scale flows of the atmosphere, oceans and Earth's core, where rotation and density stratification dominate. It explains jet streams, ocean gyres, weather systems and the geodynamo.
+LV: Year 3 · Application
+O: Calculate the Coriolis parameter at a given latitude
+O: Explain geostrophic, hydrostatic and thermal wind balances
+O: Describe Rossby waves, Ekman transport and western boundary currents
+PRE: Centrifugal and Coriolis forces
+PRE: Fluid dynamics
 H: Key effects
 - **Coriolis force**: f = 2Ω sin φ.
 - **Stratification**: buoyancy frequency N = √((g/ρ)|dρ/dz|).
@@ -396,6 +634,15 @@ H: Phenomena
 X: Coriolis parameter at 45° latitude?
 > f = 2 × 7.29 × 10^{-5} × sin 45° = 1.03 × 10^{-4} s^{-1}
 !: Geostrophic winds flow along isobars, not down the pressure gradient; friction near the ground turns them partly towards low pressure.
+T: Rossby number | Ro = U/(fL); much less than 1 for large-scale flows, where rotation dominates.
+T: Geostrophic balance | Coriolis balances pressure gradient, so winds flow along isobars.
+T: Ekman | Wind-driven flow and transport at 90° to the wind, causing coastal upwelling.
+SUM: Geophysical fluid dynamics studies large-scale flows where rotation and density stratification dominate.
+SUM: Geostrophic winds flow along isobars; thermal wind from horizontal temperature gradients gives jet streams.
+SUM: The same physics shapes ocean gyres, mid-latitude storms and Jupiter's bands.
+EV: established | In large-scale flows of the atmosphere, oceans and Earth's core, rotation and density stratification dominate
+SRC: OpenStax, College Physics 2e, section 6.4 "Fictitious Forces and Non-inertial Frames: The Coriolis Force" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-4-fictitious-forces-and-non-inertial-frames-the-coriolis-force
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is geostrophic balance? | Balance between Coriolis force and pressure gradient force, making flows parallel to isobars.
 Q: What causes Rossby waves? | Variation of the Coriolis parameter with latitude.
 M1#physics-u32-17-q1: Large-scale atmospheric flows have Rossby number: | Much less than 1 | Much greater than 1 | Exactly 1 | Zero | Rotation-dominated.
@@ -403,6 +650,11 @@ M2#physics-u32-17-q2: Ekman transport is directed: | 90° to the wind (right in 
 
 ## Earth's atmosphere and oceans
 S: The atmosphere and oceans are thin fluid layers on Earth's surface that store and transport heat, water and carbon. Their coupled circulation shapes weather, climate and life.
+LV: Year 3 · Foundation
+O: Describe the composition and layers of the atmosphere
+O: Compare the heat capacity of the whole atmosphere with the top layer of ocean
+O: Explain thermohaline circulation and the AMOC
+PRE: Geophysical fluid dynamics
 H: Atmosphere
 - Composition: 78% N_{2}, 21% O_{2}, 0.9% Ar, ~0.04% CO_{2}, variable water vapour.
 - Mass ~5 × 10^{18} kg; half below ~5.5 km.
@@ -421,6 +673,15 @@ X: Compare heat capacities: whole atmosphere vs top 3 m of ocean.
 > Atmosphere: 5 × 10^{18} kg × 1000 J kg^{-1} K^{-1} = 5 × 10^{21} J K^{-1}
 > Ocean 3 m layer: 3.6 × 10^{14} m^{2} × 3 m × 1000 kg m^{-3} × 4000 ≈ 4.3 × 10^{21} J K^{-1}
 !: Oceans respond slowly; even if emissions stopped, ocean warming and sea-level rise would continue for centuries.
+T: Thermohaline circulation | A global conveyor driven by dense cold, salty water sinking in the North Atlantic and around Antarctica.
+T: AMOC | Atlantic Meridional Overturning Circulation, which carries heat north, warming Europe.
+T: Troposphere | The lowest atmospheric layer, where weather occurs.
+SUM: The atmosphere and oceans are thin fluid layers that store and transport heat, water and carbon.
+SUM: The top ~3 m of ocean has the heat capacity of the whole atmosphere, and oceans absorbed ~90% of extra heat from global warming.
+SUM: El Niño–Southern Oscillation and monsoons are coupled ocean–atmosphere modes.
+EV: established | The atmosphere and oceans store and transport heat, water and carbon, and their coupled circulation shapes weather and climate
+SRC: OpenStax, Astronomy 2e, section 8.3 "Earth’s Atmosphere" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What drives thermohaline circulation? | Density differences from temperature and salinity.
 Q: Where has most extra heat from global warming gone? | Into the oceans (~90%).
 M1#physics-u32-18-q1: The most abundant gas in the atmosphere is: | Nitrogen | Oxygen | CO_{2} | Argon | 78%.
@@ -428,6 +689,12 @@ M2#physics-u32-18-q2: The AMOC carries heat: | Northward in the Atlantic | South
 
 ## Planetary geophysics
 S: Planetary geophysics applies physics to other worlds, revealing their interiors, magnetic fields, surfaces and histories from spacecraft gravity, magnetic, seismic and radar data.
+LV: Year 3 · Foundation
+O: Describe the tools of planetary geophysics: gravity, magnetometers, seismometers and radar
+O: Outline discoveries about the interiors of the Moon, Mars, Venus, Mercury and the giant planets
+O: Explain how tidal heating and induced magnetic fields reveal subsurface oceans on icy moons
+PRE: Earth's internal structure
+PRE: Tidal forces
 H: Tools
 - Gravity from spacecraft tracking (Doppler): moments of inertia and interior layering.
 - Magnetometers: dynamos (Mercury, Jupiter, Saturn, Ganymede) or crustal remanence (Mars).
@@ -446,6 +713,15 @@ X: Why does Ganymede's induced magnetic field reveal an ocean?
 > Jupiter's rotating field varies at Ganymede
 > A conducting salty ocean responds with an induced field, measured by spacecraft
 !: A magnetic field isn't required for habitability on icy moons; their oceans are protected by ice, not magnetospheres.
+T: Tidal heating | Heating by tidal flexing, as at Io, kept eccentric by orbital resonance.
+T: Induced magnetic field | A field from a conducting salty ocean responding to Jupiter's varying field.
+T: Marsquakes | Quakes recorded by InSight that revealed Mars's crust, mantle and liquid core.
+SUM: Planetary geophysics uses spacecraft gravity, magnetic, seismic and radar data to reveal other worlds' interiors.
+SUM: InSight found Mars has a large liquid core; Mercury has a huge iron core.
+SUM: Tidal heating makes Io volcanic and maintains liquid oceans under the ice of Europa and Enceladus.
+EV: established | Planetary geophysics reveals the interiors, magnetic fields, surfaces and histories of other worlds from spacecraft gravity, magnetic, seismic and radar data
+SRC: OpenStax, Astronomy 2e, section 7.2 "Composition and Structure of Planets" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/7-2-composition-and-structure-of-planets
+SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What did InSight reveal about Mars? | Its crustal structure, mantle and a large liquid iron core.
 Q: Why is Io volcanically active? | Tidal heating from Jupiter, maintained by orbital resonances.
 M1#physics-u32-19-q1: Subsurface oceans are thought to exist on: | Europa and Enceladus | The Moon | Mercury | Venus | Icy moons.
@@ -453,6 +729,11 @@ M2#physics-u32-19-q2: Planetary moments of inertia are found from: | Spacecraft 
 
 ## Natural hazard monitoring
 S: Geophysics monitors natural hazards (earthquakes, volcanoes, tsunamis, landslides) to warn people and reduce risk. Networks of sensors on the ground, at sea and in space watch the planet in real time.
+LV: Year 3 · Evaluation
+O: Describe how earthquakes, volcanoes, tsunamis and landslides are monitored
+O: Calculate the speed of a tsunami in the deep ocean and its crossing time
+O: Evaluate why monitoring reduces risk only when linked to preparedness
+PRE: Seismology
 H: Earthquakes
 - Seismic networks; GNSS strain monitoring; early warning systems.
 - Probabilistic seismic hazard maps guide building codes, the most effective protection.
@@ -473,6 +754,15 @@ X: A tsunami in 4000 m deep ocean: speed and time to cross 3000 km?
 > t ≈ 4.2 hours
 D: phys-u32-tsunami-speed
 !: Monitoring reduces risk only when linked to preparedness: warnings, evacuation routes, building codes and public education.
+T: InSAR | Satellite radar measuring millimetre ground motion from space.
+T: DART buoys | Seafloor pressure sensors used to detect tsunamis.
+T: Seismic hazard maps | Probabilistic maps that guide building codes, the most effective protection.
+SUM: Networks of sensors on the ground, at sea and in space monitor natural hazards in real time.
+SUM: Tsunamis travel at v = √(gd), about 200 m s^{-1} in the deep ocean.
+SUM: Monitoring reduces risk only when linked to preparedness: warnings, evacuation routes, building codes and public education.
+EV: established | Networks of sensors on the ground, at sea and in space monitor earthquakes, volcanoes, tsunamis and landslides to warn people and reduce risk
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: What signs precede volcanic eruptions? | Earthquake swarms, ground deformation, gas emission changes and heating.
 Q: How fast do tsunamis travel in the deep ocean? | Around 700 km h^{-1}, v = √(gd).
 M1#physics-u32-20-q1: InSAR measures: | Ground deformation from space | Ocean temperature | Gravity | Magnetic fields | Radar interferometry.

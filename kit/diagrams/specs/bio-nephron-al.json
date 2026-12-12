@@ -1,0 +1,36 @@
+{
+ "id": "bio-nephron-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmoregulation and the nephron",
+ "title": "The nephron",
+ "caption": "Blood arrives in the afferent arteriole and is filtered from the glomerulus into the Bowman's capsule. The filtrate passes along the proximal convoluted tubule, the loop of Henle, the distal convoluted tubule and the collecting duct.",
+ "alt": "A nephron across a pale cortex and darker medulla: a cup round a red knot of capillaries, a coiled tube, a long hairpin dipping into the medulla, a second coiled tube, and a straight grey duct running down.",
+ "description": [
+  "Glomerulus.",
+  "Bowman's capsule.",
+  "Afferent arteriole.",
+  "Proximal convoluted tubule.",
+  "Loop of Henle.",
+  "Distal convoluted tubule.",
+  "Collecting duct."
+ ],
+ "template": "nephronAL",
+ "labels": [
+  "glomerulus",
+  "Bowman's capsule",
+  "afferent arteriole",
+  "proximal convoluted tubule",
+  "loop of Henle",
+  "distal convoluted tubule",
+  "collecting duct"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "order",
+   "text": "the loop comes third"
+  }
+ ]
+}

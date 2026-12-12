@@ -1,0 +1,30 @@
+{
+ "id": "bio-cooperative-binding-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Haemoglobin and the transport of oxygen",
+ "title": "Cooperative binding of oxygen",
+ "caption": "The first oxygen molecule binds to haemoglobin with difficulty. Its binding changes the shape of the haemoglobin, which makes it easier for the second and third oxygens to bind. This is cooperative binding, and it gives the dissociation curve its S shape.",
+ "alt": "Four numbered panels: a haemoglobin molecule with one oxygen arriving; the molecule changing to a more open shape; three oxygens bound; four oxygens bound.",
+ "description": [
+  "The first oxygen binds with difficulty.",
+  "Its binding changes the shape of haemoglobin.",
+  "The second and third oxygens then bind more easily.",
+  "Each haemoglobin carries up to four oxygen molecules."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_cooperativeAL",
+ "labels": [
+  "first oxygen binds",
+  "changes the shape of haemoglobin",
+  "more oxygen binds easily",
+  "four oxygen molecules"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "bio-gcse-amylase-method",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Investigating amylase and pH",
+ "title": "Timing amylase at one pH",
+ "caption": "Warm the starch, buffer and amylase to the same temperature in a water bath. Mix the buffer and starch, add the amylase and start the timer. Every 10 seconds, test a drop of the mixture with iodine on a spotting tile, until the iodine no longer turns blue-black.",
+ "alt": "Six boxes in order: iodine drops on a spotting tile; warm starch, buffer and amylase in a water bath; mix buffer and starch, add amylase and start the timer; every 10 seconds add a drop to iodine; stop when the iodine stays orange-brown; repeat at other pH values.",
+ "description": [
+  "Put a drop of iodine solution in each dip of a spotting tile.",
+  "Warm the starch, the pH buffer and the amylase in a water bath until all are at the same temperature.",
+  "Mix the buffer with the starch, then add the amylase and start the timer at once.",
+  "Every 10 seconds, put a drop of the mixture onto a fresh drop of iodine, rinsing the glass rod each time.",
+  "When a drop no longer turns the iodine blue-black, all the starch has been broken down: record the time.",
+  "Repeat with a buffer of a different pH, using fresh solutions."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "iodine on a spotting tile",
+   "sub": "one drop in each dip",
+   "tone": "a4",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "b",
+   "label": "warm the solutions",
+   "sub": "water bath, e.g. 35 °C",
+   "tone": "a1",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "c",
+   "label": "mix and start",
+   "sub": "buffer + starch, then amylase; start the timer",
+   "tone": "a2",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "d",
+   "label": "sample every 10 s",
+   "sub": "a drop onto fresh iodine",
+   "tone": "a5",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "e",
+   "label": "iodine stays orange-brown",
+   "sub": "no starch left: record the time",
+   "tone": "a3",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "f",
+   "label": "next pH",
+   "sub": "fresh solutions each time",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  },
+  {
+   "from": "e",
+   "to": "f"
+  }
+ ]
+}

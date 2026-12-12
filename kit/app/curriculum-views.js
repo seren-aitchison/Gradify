@@ -8,6 +8,7 @@
 import { WORLD, qualifications, find, stats } from "../curriculum/world.js";
 import { STATUS, COURSES as COVERAGE } from "../curriculum/coverage.js";
 import { learnerOf, saveLearner } from "../data/profile.js";
+import { studying } from "../core/studying.js";
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 
@@ -34,6 +35,7 @@ export async function renderCurriculum({ view, store, toast, profile }) {
     <div class="deck-head"><div><span class="kicker lo-kicker">${icon("cap")}My curriculum</span><h1>What are you studying?</h1>
       <p class="sub">Find your qualification in Gradify's database of ${st.countries} countries' education systems: ${st.qualifications} qualifications, from GCSEs and the IB to the gaokao and the USMLE. Gradify then shows you what it has for it, and how far you can rely on it.</p></div></div>
     ${mine ? `<article class="panel glass cu-mine"><span class="tl-k">You're studying</span><h2>${esc(mine.name)}</h2><p class="sub">${esc(mine.country)} · ${esc(mine.system)}${L.curriculum.institution ? ` · ${esc(L.curriculum.institution)}` : ""}${L.curriculum.year ? ` · ${esc(L.curriculum.year)}` : ""}</p>${detail(mine, courses, scores)}<button type="button" class="tl-mini" data-change>Change</button></article>` : ""}
+    ${(() => { const L2 = learnerOf(profile).studying?.list || studying(); return L2.length ? `<article class="panel glass cu-mine"><span class="tl-k">Your courses</span><p class="sub">The exact specifications you chose, on every device you sign in on.</p><div class="row-actions">${L2.map((x) => `<a class="tl-mini" href="/explore.html#/spec/${encodeURIComponent(x.spec)}">${esc(x.name)}</a>`).join("")}<a class="tl-mini" href="/explore.html#/pathways">Add another</a></div></article>` : `<article class="panel glass cu-mine"><span class="tl-k">Your courses</span><p class="sub">Choose your exact exam board specification, such as AQA GCSE Biology: Gradify then shows what's on it and which lessons teach each part.</p><div class="row-actions"><a class="tl-mini" href="/explore.html#/pathways">Find your specification</a></div></article>`; })()}
     <form class="tl-search panel glass cu-search" role="search"><input type="search" placeholder="Search: A level, IB, HSC, NCEA, SAT, gaokao, SQE…" aria-label="Search qualifications"><select aria-label="Country"><option value="">Every country</option>${WORLD.map((c) => `<option>${esc(c.country)}</option>`).join("")}</select></form>
     <div class="cu-list"></div>
     <p class="sub cu-note">Every listing comes from public information and hasn't yet been checked against the official source (${st.checked} of ${st.qualifications} checked so far). Listing a qualification isn't a claim that Gradify covers it. Is yours missing, or wrong? <a href="mailto:hello@getgradify.com?subject=Curriculum">Tell us</a>.</p></section>`;

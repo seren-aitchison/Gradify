@@ -1,0 +1,91 @@
+{
+ "id": "bio-gcse-milk-method",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Temperature and the decay of milk",
+ "title": "Timing the decay of milk",
+ "caption": "Mix milk, sodium carbonate solution and cresol red indicator, which turns purple. Warm it and the lipase to the chosen temperature, add the lipase, and time how long the mixture takes to turn yellow. Repeat at other temperatures.",
+ "alt": "Six boxes in order: milk with indicator and sodium carbonate, purple; lipase in another tube; both into a water bath; add lipase and start timing; time until yellow; repeat at other temperatures.",
+ "description": [
+  "Put milk in a tube with cresol red indicator and sodium carbonate solution: it turns purple.",
+  "Put lipase solution in a separate tube.",
+  "Stand both tubes in a water bath until they reach the chosen temperature.",
+  "Add the lipase to the milk and start the timer straight away.",
+  "Stir, and record the time taken for the mixture to turn yellow.",
+  "Repeat at other temperatures."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "milk + indicator",
+   "sub": "cresol red and sodium carbonate: purple",
+   "tone": "a4",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "b",
+   "label": "lipase",
+   "sub": "in a separate tube",
+   "tone": "a1",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "c",
+   "label": "water bath",
+   "sub": "both tubes to the chosen temperature",
+   "tone": "a2",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "d",
+   "label": "add lipase",
+   "sub": "start the timer at once",
+   "tone": "a5",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "e",
+   "label": "time to yellow",
+   "sub": "stir until the colour changes",
+   "tone": "a3",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "f",
+   "label": "other temperatures",
+   "sub": "at least five",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  },
+  {
+   "from": "e",
+   "to": "f"
+  }
+ ]
+}

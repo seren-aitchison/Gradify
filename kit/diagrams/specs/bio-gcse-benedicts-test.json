@@ -1,0 +1,35 @@
+{
+ "id": "bio-gcse-benedicts-test",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food tests",
+ "title": "Benedict's test: how much sugar?",
+ "caption": "Benedict's solution is heated in a water bath at about 65 °C or above. With no sugar it stays blue; as the amount of sugar increases it turns green, yellow, orange and then brick red.",
+ "alt": "A water bath with a thermometer marked 65 °C or above, holding five test tubes coloured blue, green, yellow, orange and brick red, from left to right. An arrow under them reads more sugar; the blue tube is marked no sugar.",
+ "description": [
+  "Benedict's solution is heated in a water bath.",
+  "Blue: no sugar.",
+  "Green, then yellow: some sugar.",
+  "Orange, then brick red: more sugar."
+ ],
+ "template": "benedicts",
+ "labels": [
+  "Benedict's solution",
+  "water bath"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "colourOrder",
+   "text": "the colours run blue, green, yellow, orange, brick red as sugar increases"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Biochemical tests for biological molecules"
+  }
+ ]
+}

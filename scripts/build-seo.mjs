@@ -26,14 +26,27 @@ import { TOOLS2, tools2Pages } from "./seo/tools2.mjs";
 import { CHECKLISTS, checklistPages } from "./seo/checklists.mjs";
 import { GUIDES2, GROUPS, VS, ALTS, guides2Pages } from "./seo/guides2.mjs";
 import { hubPages, feedXml, CHANGES } from "./seo/hubs.mjs";
+import { ws3Pages } from "./seo/ws3.mjs";
+import { ws5Pages } from "./seo/ws5.mjs";
+import { ws6Pages } from "./seo/ws6.mjs";
+import { ws7Pages } from "./seo/ws7.mjs";
+import { ws8Pages } from "./seo/ws8.mjs";
+import { ws9Pages } from "./seo/ws9.mjs";
+import { ws10Pages } from "./seo/ws10.mjs";
+import { ws11Pages } from "./seo/ws11.mjs";
+import { ws13Pages } from "./seo/ws13.mjs";
+import { clusterPages } from "./seo/clusters.mjs";
+import { libraryIndex, libraryRules } from "./seo/library-pages.mjs";
 import { registry, applySeo } from "./seo/registry.mjs";
-import { featurePages, FEATURE_PAGES } from "./seo/features.mjs";
+import { applyAudience } from "./seo/audience.mjs";
+import { featurePages, FEATURE_PAGES, FEATURE_MOVES, movedPage } from "./seo/features.mjs";
 import { FEATURES, featureSlug } from "../kit/data/features.js";
 import { SITES, slugOf } from "../kit/core/site.js";
 import { withPreloads } from "./preload-modules.mjs";
 import { fileURLToPath } from "node:url";
 
 const root = new URL("../", import.meta.url);
+import { verifiedPages } from "./seo/verified.mjs";
 import { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY } from "./seo/folders.mjs";
 export { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY };
 
@@ -51,7 +64,7 @@ function siteMapPage(pages, courses) {
     <h2>Study guides</h2>${list([...GUIDES.map((g) => [`guides/${g.slug}/`, g.h1]), ...GUIDES2.map((g) => [`guides/${g.slug}/`, g.h1])])}
     <h2>Concept comparisons</h2>${list(VS.map(([s, a, b]) => [`vs/${s}/`, `${a} vs ${b}`]))}
     <h2>Comparisons</h2>${list([...COMPARE.map((c) => [`compare/${c.slug}/`, c.name]), ...ALTS.map((c) => [`compare/${c.slug}/`, c.name])])}
-    <h2>Practice and exams</h2>${list([["questions/", "Practice questions"], ["exam-traps/", "Exam traps"], ["exam-boards/", "Exam boards and qualifications"], ["terms/", "Key terms A to Z"], ["research/", "Research: common mistakes across subjects"], ["creategradify/briefs/", "Design briefs"], ["changelog/", "What's new"]])}
+    <h2>Practice and exams</h2>${list([["subjects/", "All subjects"], ["revision/", "Topic revision hubs"], ["exam-prep/", "Exam preparation"], ["questions/", "Practice questions"], ["exam-traps/", "Exam traps"], ["exam-boards/", "Exam boards and qualifications"], ["terms/", "Key terms A to Z"], ["research/", "Research: common mistakes across subjects"], ["creategradify/briefs/", "Design briefs"], ["changelog/", "What's new"]])}
     <h2>Glossary</h2>${list(TERMS.map(([s, n]) => [`glossary/${s}/`, n]))}
     <h2>Templates</h2>${list(TEMPLATES.map(([s, n]) => [`templates/${s}/`, n]))}
     <h2>Topics by subject</h2>${list(courses.map((p) => [p.path.replace(/index\.html$/, ""), p.title.replace(/ Revision( Notes)?\b.*$/, "")]))}
@@ -103,6 +116,9 @@ ${[...COMPARE, ...ALTS].map((c) => l(`compare/${c.slug}/`, c.name, "")).join("\n
 ${l("glossary/", "Study glossary", "active recall, spaced repetition, FSRS and more")}
 ${l("topics/", "Revision topics", `every unit of ${courses.length} free courses with key terms, sample flashcards, a quick quiz and a mind map`)}
 ${l("questions/", "Practice questions", "multiple-choice questions with answers and explanations, by subject")}
+${l("subjects/", "All subjects", "every course with its notes, questions, exam traps, study plans and coverage")}
+${l("exam-prep/", "Exam preparation", "planners, guides, technique and practice in the order you need them")}
+${l("revision/", "Topic revision hubs", "calculators, formulae, common mistakes and practice questions, topic by topic")}
 ${l("exam-traps/", "Exam traps", "the common mistakes in each subject")}
 ${l("exam-boards/", "Exam boards and qualifications", "which qualifications the courses serve, and how strong each claim is")}
 ${l("terms/", "Key terms A to Z", "plain-English definitions, and how meanings change between subjects")}
@@ -226,7 +242,7 @@ ${pick(/^terms\/[^/]+\/index\.html$/).map(([p, h]) => `- ${text(h.match(/<p clas
 export async function outputs() {
   const prog = await programmaticPages();
   const lessons = await lessonPages();
-  const specs = [...lessons, ...featurePages(), ...hubPages(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...prog];
+  const specs = [...lessons, ...featurePages(), ...hubPages(), ...ws3Pages(), ...ws5Pages(), ...ws6Pages(), ...ws7Pages(), ...ws8Pages(), ...ws9Pages(), ...ws10Pages(), ...ws11Pages(), ...ws13Pages(), ...clusterPages(), libraryIndex(), libraryRules(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...(await verifiedPages()), ...prog];
   const files = new Map(specs.map((s) => [s.path, s.raw ? s.html : page(s)]));
   const courses = prog.filter((p) => /^topics\/[^/]+\/index\.html$/.test(p.path));
   files.set("site-map.html", siteMapPage(specs, courses));
@@ -246,6 +262,7 @@ export async function outputs() {
   for (const [p, html] of files) if (/^(guides|topics|vs|checklists|terms|compare)\/.+\.html$/.test(p) && !html.startsWith("<!doctype html>\n<html lang=\"en-GB\"><head><meta charset")) files.set(p, autoLink(html, `/${p.replace(/index\.html$/, "")}`));
   // each page lists the modules it loads, like every other page (scripts/preload-modules.mjs)
   for (const [p, html] of files) if (p.endsWith(".html")) files.set(p, withPreloads(fileURLToPath(new URL(p, root)), html));
+  for (const [from, to, name] of FEATURE_MOVES) files.set(`features/${from}/index.html`, movedPage(to, name));
   files.set(`${INDEXNOW_KEY}.txt`, `${INDEXNOW_KEY}\n`);
   files.set("llms-full.txt", llmsFull(files));
   for (const [p, html] of await headTagged()) files.set(p, html);
@@ -262,7 +279,7 @@ export async function outputs() {
   // the search identity of every site home (after the course pages, which own their own titles) (scripts/seo/registry.mjs)
   for (const [p, entry] of registry()) {
     const html = files.get(p) ?? await readFile(new URL(p, root), "utf8").catch(() => null); if (html === null) continue;
-    const next = applySeo(html, entry); if (next !== html || files.has(p)) files.set(p, next);
+    const next = applyAudience(applySeo(html, entry), p.split("/")[0]); if (next !== html || files.has(p)) files.set(p, next);
   }
   return files;
 }

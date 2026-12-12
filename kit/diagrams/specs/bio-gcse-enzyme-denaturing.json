@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-enzyme-denaturing",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Enzymes",
+ "title": "A denatured enzyme",
+ "caption": "At its optimum the enzyme's active site fits its substrate. A high temperature, or a pH far from the optimum, changes the shape of the enzyme, including its active site, so the substrate no longer fits: the enzyme is denatured and can no longer catalyse the reaction.",
+ "alt": "Left: an enzyme with a notch, its active site, holding a substrate that fits exactly. An orange arrow labelled heat or pH points right to the same enzyme with a warped, dashed outline; its active site has changed shape, and the substrate above it is crossed out because it no longer fits.",
+ "description": [
+  "At the optimum: the substrate fits the active site.",
+  "Too hot, or the wrong pH: the enzyme changes shape.",
+  "The active site no longer fits the substrate: the enzyme is denatured."
+ ],
+ "template": "denature",
+ "labels": [
+  "substrate",
+  "active site",
+  "denatured"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fitsAtOptimum",
+   "text": "the substrate fits the active site at the optimum"
+  },
+  {
+   "type": "fact",
+   "id": "noFitWhenDenatured",
+   "text": "the substrate does not fit the denatured active site"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "bio-thylakoid-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The light-dependent reaction",
+ "title": "The light-dependent reaction in the thylakoid membrane",
+ "caption": "Light absorbed by chlorophyll in photosystem II excites electrons, which are lost (photoionisation). They pass along the electron transfer chain, and the energy released moves protons into the thylakoid space. Photolysis of water replaces the lost electrons and adds protons and oxygen. A second photosystem re-excites the electrons, which reduce NADP in the stroma. Protons diffuse back into the stroma through ATP synthase, which makes ATP: chemiosmosis.",
+ "alt": "A horizontal membrane between the stroma above and the thylakoid space below. From left: a green photosystem II hit by a light arrow, with water splitting below it; purple electron carriers with a red arrow carrying H⁺ down across the membrane; a green photosystem I hit by light, with a dashed electron path up to NADP becoming reduced NADP; an orange ATP synthase with a red arrow carrying H⁺ up and ADP + Pi becoming ATP. Red dots of H⁺ crowd the thylakoid space.",
+ "description": [
+  "Chlorophyll absorbs light; electrons are lost (photoionisation).",
+  "Photolysis: water → protons, electrons and oxygen.",
+  "Electrons pass along the electron transfer chain, moving protons into the thylakoid space.",
+  "Electrons reduce NADP in the stroma.",
+  "Protons diffuse back through ATP synthase, which makes ATP."
+ ],
+ "renderer": "anatomy",
+ "template": "thylakoidAL",
+ "labels": [
+  "chlorophyll",
+  "photolysis",
+  "electron transfer chain",
+  "reduced NADP",
+  "ATP synthase",
+  "thylakoid membrane"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "protonsPumpedOut",
+   "text": "the electron transfer chain moves protons into the thylakoid space"
+  },
+  {
+   "type": "fact",
+   "id": "protonsReturnThroughSynthase",
+   "text": "protons return through ATP synthase"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 8: dehydrogenase activity in chloroplasts"
+  }
+ ]
+}

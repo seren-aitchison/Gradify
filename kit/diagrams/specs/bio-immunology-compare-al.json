@@ -1,0 +1,26 @@
+{
+ "id": "bio-immunology-compare-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Species, courtship and phylogenetic classification",
+ "title": "Comparing proteins with antibodies",
+ "caption": "A rabbit injected with human serum makes anti-human antibodies. Added to human serum they give 100% precipitate; chimpanzee serum gives 64% and dog serum 8%, so the chimpanzee is more closely related to humans.",
+ "alt": "A grey rabbit and a syringe, an arrow to blue Y-shaped antibodies, an arrow to three test tubes labelled human, chimpanzee and dog serum, with dark precipitate at the bottom: deep, medium and very little.",
+ "description": [
+  "Anti-human antibodies.",
+  "Precipitate."
+ ],
+ "template": "immunologyCompareAL",
+ "labels": [
+  "anti-human antibodies",
+  "precipitate"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closerMore",
+   "text": "the closer relative gives more precipitate"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-gene-therapy-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Recombinant DNA technology, its uses and gene therapy",
+ "title": "Gene therapy",
+ "caption": "A virus vector carries a healthy allele into the patient's somatic cells, such as airway cells in cystic fibrosis. Changing the germ line (eggs, sperm or embryos) would be inherited and is not allowed in humans.",
+ "alt": "A purple hexagonal virus with a green gene inside, an arrow to four pink cells each with a green gene in the nucleus, and a crossed-out egg and sperm.",
+ "description": [
+  "Virus vector.",
+  "Healthy allele.",
+  "Somatic cells.",
+  "Germ line."
+ ],
+ "template": "geneTherapyAL",
+ "labels": [
+  "virus vector",
+  "healthy allele",
+  "somatic cells",
+  "germ line"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "somatic",
+   "text": "somatic therapy only"
+  }
+ ]
+}

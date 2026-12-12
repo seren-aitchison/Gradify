@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-thyroxine-feedback",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Adrenaline and thyroxine",
+ "title": "Controlling thyroxine",
+ "caption": "When thyroxine is low, the pituitary gland releases TSH, which stimulates the thyroid to release thyroxine. As thyroxine returns to normal, less TSH is released: negative feedback.",
+ "alt": "Picture panels round a loop of arrows: thyroxine low; then TSH released (by the pituitary); then thyroxine released (by the thyroid); then back to normal (less TSH released); then back to the start.",
+ "description": [
+  "The thyroxine level in the blood falls too low.",
+  "The pituitary gland releases TSH.",
+  "TSH stimulates the thyroid gland to release thyroxine.",
+  "Thyroxine returns to normal, so less TSH is released."
+ ],
+ "template": "pic_thyroxineFeedback",
+ "labels": [
+  "thyroxine low",
+  "TSH released",
+  "thyroxine released",
+  "back to normal"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
+  }
+ ]
+}

@@ -28,7 +28,7 @@ export const SCREENS = {
   "explainer-videos": { url: "app.html#/tools/explain", step: press("Make the explainer") },
 };
 // screens that only show a sign-in prompt or an empty state without an account: no screenshot rather than a poor one
-export const SKIP = new Set(["gradify-ai", "tutors", "student-mentors", "study-groups", "friends-and-school-leaderboards", "community-chats", "smart-reminders", "challenges", "reward-scheme", "xp-and-levels", "streaks", "heatmap", "gradify-tree", "projects-for-xp",
+export const SKIP = new Set(["gradify-ai", "tutors", "student-mentors", "study-groups", "friends-and-your-circle", "community-chats", "smart-reminders", "challenges", "reward-scheme", "xp-and-levels", "streaks", "heatmap", "gradify-tree", "projects-for-xp",
   // Pro features show the Pro panel to a visitor, and these open empty: a picture of a lock or a blank page sells nothing
   "adaptive-difficulty", "question-bank", "timed-quiz-mode", "notebook", "spidermaps"]);
 export const screenFile = (slug) => `assets/screens/features/${slug}.jpg`;

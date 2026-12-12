@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-too-hot-too-cold",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Controlling body temperature",
+ "title": "Responses to heat and cold",
+ "caption": "When too hot, the body loses more energy; when too cold, it keeps energy in and makes more.",
+ "alt": "A picture of body temperature (about 37 °C) at the top, linked to pictures of: too hot (vasodilation; sweating); too cold (vasoconstriction; shivering).",
+ "description": [
+  "Too hot: vessels near the skin dilate and sweat is produced.",
+  "Too cold: vessels constrict, sweating stops and skeletal muscles shiver."
+ ],
+ "template": "pic_tooHotTooCold",
+ "labels": [
+  "body temperature",
+  "too hot",
+  "too cold"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}
