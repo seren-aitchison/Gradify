@@ -1231,7 +1231,7 @@ SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": ath
 SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": coronary arteries and myocardial infarction | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
 
 ## Required practical 5: dissecting a heart
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In this required practical you dissect an organ from a gas exchange or mass transport system. This lesson follows AQA's example, a sheep's heart: how to dissect it safely, what to look for and how to explain what you find, and how to record the dissection with labels and a drawing.
 LV: A level · AS and A level
 O: Dissect a mammalian heart safely, using instruments correctly and disposing of materials properly
@@ -2588,7 +2588,7 @@ SRC: OpenStax, Biology 2e, section 1.2 "Themes and Concepts of Biology": cells f
 SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": mouth, oesophagus, stomach, small intestine (enzymes from the liver, small intestine and pancreas; villi) and large intestine (water absorbed) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
 
 ## Enzymes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body carries out thousands of chemical reactions every second, at body temperature, and almost every one is speeded up by an enzyme. This lesson explains how enzymes work using the lock and key model, why each one is so specific, how temperature and pH affect them, and how to measure the effect of pH on the enzyme amylase in a required practical.
 LV: GCSE · Foundation and Higher
 O: Describe what enzymes are, and use the lock and key model to explain how they work and why each is specific
@@ -2813,7 +2813,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The h
 SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": salivary and pancreatic amylase; pepsin in the stomach and proteases from the pancreas and peptidases reduce proteins to amino acids; pancreatic lipase; bile from the liver, kept in the gallbladder, emulsifies lipids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
 
 ## Food tests
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Which foods contain starch, sugar, protein or fat? You can find out with a few simple chemical tests, each with its own reagent and colour change. In this required practical you prepare a food sample and test it for each nutrient, recognise positive and negative results, and work safely with the reagents.
 LV: GCSE · Foundation and Higher
 O: Describe how to test foods for sugars, starch, protein and lipids, and recognise a positive result for each
@@ -6050,7 +6050,7 @@ SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": nutri
 SRC: NHS, "The Eatwell Guide": the proportions of food groups in a healthy diet, and limiting sugar, saturated fat and salt | secondary | 2026-12-07 | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
 
 ## Investigating amylase and pH
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the fifth required practical in GCSE Biology: finding out how pH affects the rate at which the enzyme amylase breaks down starch. The Enzymes lesson explains why pH matters and sets out the basic method. This lesson goes further into the practical itself: why each step is done, how to turn your timings into rates and a graph, and how to judge how good your results are.
 LV: GCSE · Foundation and Higher
 O: Explain the reason for each step of the amylase method, and identify its variables
@@ -11891,7 +11891,7 @@ SRC: Liu X, Liu X, Xu Y and others, "Optimizing carbon dioxide enrichment with e
 SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 06.5: rubisco and fixing carbon dioxide | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
 
 ## Required practical 7: chromatography of leaf pigments
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A green leaf holds several pigments, not just one. This lesson takes you through AQA's example method for separating them by paper chromatography, how to calculate and compare Rf values, and how to use chromatograms to compare the pigments in different leaves.
 LV: A level · AS and A level
 O: Describe how to separate the pigments in a leaf by paper chromatography, and explain the reason for each step
@@ -11962,7 +11962,7 @@ SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosy
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, questions 01.1 and 01.2: chromatography | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## Required practical 8: dehydrogenase activity in chloroplasts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chloroplasts taken out of a leaf can still release electrons in the light, and a blue dye can show it happening. This lesson takes you through AQA's example method using DCPIP and a chloroplast suspension, explains the purpose of each control tube, and shows how to test whether a named factor speeds up or slows down dehydrogenase activity.
 LV: A level · AS and A level
 O: Describe how to prepare a chloroplast suspension, and explain why the isolation medium is cold
@@ -12277,7 +12277,7 @@ SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation" | secondary |
 SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
 
 ## Required practical 9: the rate of respiration in yeast
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Yeast cells respire fast enough to change the colour of a dye within minutes. This lesson takes you through AQA's example method, using methylene blue to compare the rate of respiration of yeast at different temperatures, how to control the other variables, and how to turn decolourisation times into rates.
 LV: A level · AS and A level
 O: Explain how methylene blue shows the rate of respiration in yeast
@@ -15244,7 +15244,7 @@ SRC: Cambridge, O Level Biology (5090) syllabus, section 18.1 (biotechnology and
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 ## Sampling with quadrats and transects
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.
 LV: GCSE · Foundation and Higher
 O: Describe how to use random sampling with quadrats to estimate the population of a plant species, and calculate the estimate
@@ -15399,7 +15399,7 @@ SRC: Pearson Edexcel, A Level Biology A (9BN0) specification, Topic 5 | standard
 SRC: Wikipedia, Paleoclimatology | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Paleoclimatology
 
 ## Temperature and the decay of milk
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the tenth required practical in GCSE Biology (biology only): finding out how temperature affects the rate of decay of milk, by following the fall in pH. Real milk takes days to go sour, so the practical speeds things up with an enzyme, lipase, and uses an indicator that changes colour as the milk turns acidic. This lesson explains what is happening, how to carry out the practical and calculate rates, and how to explain and evaluate the results.
 LV: GCSE · Foundation and Higher (biology only)
 O: Explain why the pH of milk falls as it decays, and why lipase and an indicator are used in the practical
@@ -21292,7 +21292,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 
 SRC: NHS, Menopause | secondary | 2026-12-08 | https://www.nhs.uk/conditions/menopause/
 
 ## Measuring reaction time
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the seventh required practical in GCSE Biology: planning and doing your own investigation of something that changes human reaction time. You measure reaction time with a simple ruler drop test, change one factor, such as practice or a distraction, and see whether the reaction time changes. This lesson covers the nervous pathway behind a reaction, how to plan a fair test, how to process the results, and how to evaluate an investigation where the subjects are people.
 LV: GCSE · Foundation and Higher
 O: Describe the pathway from stimulus to response when catching a ruler, and plan an investigation into a factor that affects reaction time
@@ -21377,7 +21377,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.1 "Struc
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Reaction time": the ruler drop test, a conversion table from distance to reaction time, and one student's trial times over ten drops | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 
 ## Seedlings, light and gravity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the eighth required practical in GCSE Biology (biology only): finding out how light or gravity affects the way young seedlings grow. Shoots bend towards light and roots grow downwards, and both responses are controlled by a plant hormone called auxin. This lesson explains how auxin causes these responses, how to set up the practical and record your results as measurements and drawings, and how to evaluate what you find.
 LV: GCSE · Foundation and Higher (biology only)
 O: Explain how auxin causes shoots to grow towards light and roots to grow downwards
@@ -30629,7 +30629,7 @@ SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": folded gill f
 SRC: OpenStax, Biology 2e, sections 34.1 "Digestive Systems" (villi and microvilli increase the surface area for absorption), 30.3 "Roots" (root hairs increase the surface area for absorbing water and minerals) and 30.4 "Leaves" (stomata allow gas exchange) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
 
 ## Osmosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Leave a potato chip in salty water and it goes soft and floppy; leave one in pure water and it goes firm. Both changes come from water moving into or out of cells by osmosis. This lesson explains osmosis, takes you through the required practical on potato tissue, and covers the percentage-change calculations and graph that go with it.
 LV: GCSE · Foundation and Higher
 O: Describe osmosis, and predict which way water will move between two solutions
@@ -31078,7 +31078,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 18.4 "Leukocytes and Platelets
 SRC: OpenStax, Biology 2e, section 40.2 "Components of the Blood": red blood cells, white blood cells and platelets; mature mammalian red blood cells lack a nucleus | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood
 
 ## Observing cells with a light microscope
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the first required practical in GCSE Biology: using a light microscope to look at plant and animal cells, then drawing and labelling what you see. It sounds simple, but there is a right way to focus a microscope without cracking the slide, a right way to draw so that another scientist can read your drawing, and a right way to record how much the image was magnified. This lesson takes you through all three, with the exam questions they lead to.
 LV: GCSE · Foundation and Higher
 O: Describe how to use a light microscope to observe plant and animal cells, focusing safely from low to high power
@@ -31184,7 +31184,7 @@ SRC: OpenStax, Microbiology, section 2.3 "Instruments of Microscopy": total magn
 SRC: OpenStax, Microbiology, section 2.4 "Staining Microscopic Specimens": staining colours features of a specimen so they can be seen with a light microscope | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens
 
 ## Antiseptics and zones of inhibition
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the second required practical in GCSE Biology (biology only): testing which antiseptic stops bacteria growing best. Paper discs soaked in different antiseptics sit on a plate of bacteria, and the clear zone that forms around each disc shows how well it worked. This lesson covers how to plan and run the test safely, how to measure the clear zones and turn them into areas, and how to judge what your results do and don't show.
 LV: GCSE · Foundation and Higher (biology only)
 O: Describe how to test the effect of antiseptics on bacterial growth with paper discs, and identify the variables and the control
@@ -31398,7 +31398,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) (H422) specification, section 2.
 SRC: OpenStax, Biology 2e, section 30.2 "Stems": arrangement of vascular bundles and the structure of xylem and phloem | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-2-stems
 
 ## Osmosis in potato tissue
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the third required practical in GCSE Biology: finding out how the concentration of a sugar or salt solution affects the mass of potato tissue. The Osmosis lesson explains why the potato gains or loses water and shows the basic calculations. This lesson goes further into the practical itself: why each step of the method matters, how to process a full set of results with repeats, and how to evaluate the investigation and improve it, which is where many exam marks are found.
 LV: GCSE · Foundation and Higher
 O: Explain the reason for each step of the potato osmosis method, and identify its variables
@@ -33272,7 +33272,7 @@ SRC: OCR, AS and A Level Biology B (Advancing Biology) H022/H422 specification, 
 SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": cardiac output, heart rate and stroke volume | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
 
 ## Light intensity and photosynthesis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: This is the sixth required practical in GCSE Biology: finding out how light intensity affects the rate of photosynthesis in pondweed. Pondweed gives off bubbles of oxygen as it photosynthesises, so you can measure the rate directly. This lesson covers the method and why each step is done, how to calculate rates and use the inverse square law, and how to explain and evaluate the results using limiting factors.
 LV: GCSE · Foundation and Higher
 O: Describe how to measure the way light intensity changes the rate of photosynthesis in pondweed, explaining the reason for each step
@@ -34187,7 +34187,7 @@ SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH optima and 
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2021, question 01.4: more enzyme-substrate complexes with more substrate; all active sites occupied, or enzyme concentration limiting | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
 
 ## Required practical 1: how temperature affects an enzyme's rate
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In this required practical you find out how one chosen factor, such as temperature, changes how fast an enzyme-catalysed reaction goes. This lesson walks through AQA's example with trypsin and milk, how to control the other variables, how to turn times into rates, and how to find an initial rate from a tangent.
 LV: A level · AS and A level
 O: Plan a practical to find how one factor changes how fast an enzyme works, keeping other factors fixed
@@ -35547,7 +35547,7 @@ SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells" | secondary | 2026-12-07
 SRC: Lodish H. et al., Molecular Cell Biology, 4th edition, section 5.3 "Purification of Cells and Their Parts" (NCBI Bookshelf) | secondary | 2000-01-01 | https://www.ncbi.nlm.nih.gov/books/NBK21492/
 
 ## The cell cycle and mitosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body makes millions of new cells every second to grow and replace worn-out ones, and each must receive an exact copy of your DNA. This lesson follows the cell cycle and the stages of mitosis, and the required practical that counts dividing cells in a root tip.
 LV: A level · AS and A level
 O: Describe the cell cycle, including DNA replication in interphase and the role of mitosis
@@ -35847,7 +35847,7 @@ SRC: Singer S.J. and Nicolson G.L., "The fluid mosaic model of the structure of 
 SRC: OpenStax, Biology 2e, section 5.1 "Components and Structure" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
 
 ## Diffusion, osmosis and water potential
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most substances cross membranes without the cell spending any energy, simply because their particles move at random. This lesson covers simple diffusion, facilitated diffusion and osmosis, and two required practicals: finding the water potential of a plant tissue, and testing membrane permeability.
 LV: A level · AS and A level
 O: Explain simple and facilitated diffusion, including the roles of channel and carrier proteins
@@ -37701,7 +37701,7 @@ SRC: Pearson, BTEC National Applied Human Biology specification, Unit 1 (pathoge
 SRC: OpenStax, Biology 2e, section 21.2 "Virus Infection and Hosts": lytic and lysogenic cycles, and how retroviruses such as HIV insert their DNA into the host genome | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts
 
 ## Required practical 2: a root tip squash and the mitotic index
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The tip of a growing root is one of the few places in a plant where you can catch cells in the act of dividing. This lesson takes you through AQA's example method: preparing a stained squash of an onion root tip, finding the stages of mitosis with an optical microscope, and calculating a mitotic index.
 LV: A level · AS and A level
 O: Describe how to prepare a stained root tip squash safely
@@ -37775,7 +37775,7 @@ SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, requi
 SRC: OpenStax, Biology 2e, section 10.2 "The Cell Cycle" | secondary | 2026-12-11 | https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
 
 ## Required practical 3: the water potential of potato tissue
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You can't measure the water potential inside a potato cell directly, but you can find a sugar solution that matches it. This lesson takes you through AQA's example method: making a dilution series of sucrose, measuring the change in mass of potato chips, and using a calibration curve to find the concentration with the same water potential as the tissue.
 LV: A level · AS and A level
 O: Make a dilution series of sucrose from a stock solution
@@ -37852,7 +37852,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 3 (water potential of potato tissue) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 
 ## Required practical 4: the permeability of beetroot membranes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Beetroot cells hold a purple pigment that can't get through an undamaged membrane, so the colour that leaks out shows how badly the membranes have been damaged. This lesson takes you through AQA's example method: making colour standards and a calibration curve, soaking beetroot discs in different concentrations of alcohol, and using a colorimeter to compare how much pigment leaks out.
 LV: A level · AS and A level
 O: Make a set of colour standards and a calibration curve from beetroot extract
@@ -38505,7 +38505,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
 
 ## Directional and stabilising selection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Selection can push a population's characteristics one way, or hold them steady at the middle. This lesson uses antibiotic resistance and human birth weight to show the two patterns, and describes the required practical on antimicrobial substances.
 LV: A level · AS and A level
 O: Explain directional selection, using antibiotic resistance in bacteria as an example
@@ -38830,7 +38830,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
 
 ## Required practical 6: antimicrobial substances
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How do you test whether a disinfectant or an antibiotic stops bacteria growing, without contaminating yourself or the culture? This lesson takes you through AQA's example method: aseptic technique, lawn plates and zones of inhibition, then serial dilution and colony counts to measure the effect on a bacterial population.
 LV: A level · AS and A level
 O: Describe and explain the aseptic techniques used when culturing bacteria
@@ -39248,7 +39248,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
 ## Taxes, kineses and simple reflexes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Simple animals can stay in good conditions without a brain doing much thinking. This lesson covers taxes and kineses, compares them with a simple reflex, and shows how to investigate them with a choice chamber.
 LV: A level · AS and A level
 O: Distinguish between a taxis and a kinesis
@@ -40210,7 +40210,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
 
 ## Diabetes and measuring glucose concentration
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When blood glucose control fails, the result is diabetes. This lesson compares the two types and how they are treated, weighs up who is responsible for rising type II diabetes, and shows how to find a glucose concentration with a colorimeter.
 LV: A level · AS and A level
 O: Describe the causes of type I and type II diabetes and how each is controlled
@@ -40463,7 +40463,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 41.2 "The Kidneys and Osmoregulatory Organs" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
 
 ## Required practical 10: choice chambers and mazes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Do woodlice really prefer the dark, or did they just happen to end up there? This lesson takes you through AQA's example methods for investigating how an environmental variable affects the movement of an animal, using a choice chamber or a maze, and shows how a chi-squared test tells you whether the results could be due to chance.
 LV: A level · AS and A level
 O: Describe how to use a choice chamber to investigate the effect of light or humidity on the movement of an animal
@@ -40535,7 +40535,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 10 (choice chambers and mazes) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 
 ## Required practical 11: a glucose calibration curve
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Glucose in the urine is one of the first signs of diabetes, but Benedict's test on its own only gives a rough colour. This lesson takes you through AQA's example method: making a dilution series of glucose, using a colorimeter to make a calibration curve, and reading off the glucose concentration of unknown "urine" samples.
 LV: A level · AS and A level
 O: Dilute a glucose standard to make solutions of known concentration, and calculate the volumes
@@ -41846,7 +41846,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 45.3 "Environmental Limits to Population Growth" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth
 
 ## Estimating population size and RP12
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You can't count every daisy in a field or every woodlouse in a wood, so ecologists sample. This lesson covers quadrats, belt transects and mark–release–recapture, and Required Practical 12 on how an environmental factor affects where a species is found.
 LV: A level · AS and A level
 O: Describe how to use random quadrats and belt transects to sample slow-moving or non-motile organisms
@@ -42016,7 +42016,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
 
 ## Required practical 12: the distribution of a species
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Does weedkiller really keep dandelions out of a lawn, and by how much? This lesson takes you through AQA's example method for investigating how a named environmental factor affects where a species grows: random sampling with a point quadrat, calculating percentage cover, and choosing a statistical test to analyse the results.
 LV: A level · AS and A level
 O: Use a point quadrat or a square quadrat to estimate percentage cover

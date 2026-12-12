@@ -723,7 +723,7 @@ export const PUBLISHED = {
   "u15-11": {
    "topic": "biology/osmosis",
    "module": "Cell biology",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "30af3c1e193710fd",
    "reqs": [
     "aqa-gcse-biology:4.1.3.2.a",
@@ -731,7 +731,10 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.1.3.2.b",
     "aqa-gcse-biology:4.1.3.2.c"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "5b8aaaac5f2fedc4"
   },
   "u15-12": {
    "topic": "biology/active-transport",
@@ -771,7 +774,7 @@ export const PUBLISHED = {
   "u15-14": {
    "topic": "biology/enzymes",
    "module": "Organisation",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "bd5ea79253eb1ac7",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.b",
@@ -782,7 +785,10 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.2.2.1.d",
     "pearson-gcse-biology-1bi0:1.16.18"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "87dc03e6ed9fd402"
   },
   "u15-15": {
    "topic": "biology/digestive-enzymes-and-bile",
@@ -804,12 +810,15 @@ export const PUBLISHED = {
   "u15-16": {
    "topic": "biology/food-tests",
    "module": "Organisation",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "09c4e8c6ac2964a5",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.RP4"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "554978225626e9ad"
   },
   "u15-17": {
    "topic": "biology/the-heart-and-lungs",
@@ -909,33 +918,42 @@ export const PUBLISHED = {
   "u15-24": {
    "topic": "biology/observing-cells-with-a-light-microscope",
    "module": "Cell biology",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "67b1949aaac74c6e",
    "reqs": [
     "aqa-gcse-biology:4.1.1.2.RP1"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "cefb2897305274d6"
   },
   "u15-25": {
    "topic": "biology/antiseptics-and-zones-of-inhibition",
    "module": "Cell biology",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "e0c29d30c1d3dbac",
    "reqs": [
     "aqa-gcse-biology:4.1.1.6.RP2",
     "pearson-gcse-biology-1bi0:topic-5.23"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "29e608b3af910096"
   },
   "u15-26": {
    "topic": "biology/osmosis-in-potato-tissue",
    "module": "Cell biology",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "3f9dbd62434dc975",
    "reqs": [
     "aqa-gcse-biology:4.1.3.2.RP3"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "28974d1dceafa910"
   },
   "u15-27": {
    "topic": "biology/plant-tissues-and-the-leaf",
@@ -982,12 +1000,15 @@ export const PUBLISHED = {
   "u15-30": {
    "topic": "biology/investigating-amylase-and-ph",
    "module": "Organisation",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f71e3d08c542bbb4",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.RP5"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "22caa0ec0f04611d"
   },
   "u15-31": {
    "topic": "biology/photosynthesis",
@@ -1225,52 +1246,67 @@ export const PUBLISHED = {
   "u15-47": {
    "topic": "biology/light-intensity-and-photosynthesis",
    "module": "Bioenergetics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "bdaeedcf88df123b",
    "reqs": [
     "aqa-gcse-biology:4.4.1.2.RP6"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "6b6a5d2e6a7b5a35"
   },
   "u15-48": {
    "topic": "biology/measuring-reaction-time",
    "module": "Homeostasis and response",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "56a98c4e3ac5f496",
    "reqs": [
     "aqa-gcse-biology:4.5.2.1.RP7"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "70159b3b54ffd437"
   },
   "u15-49": {
    "topic": "biology/seedlings-light-and-gravity",
    "module": "Homeostasis and response",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "7204e1dc25fff58a",
    "reqs": [
     "aqa-gcse-biology:4.5.4.1.RP8"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "c88ae7474e4c213e"
   },
   "u15-50": {
    "topic": "biology/sampling-with-quadrats-and-transects",
    "module": "Ecology",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "bcde4197af7e7b06",
    "reqs": [
     "aqa-gcse-biology:4.7.2.1.RP9"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "229ef2ad75c1586f"
   },
   "u15-51": {
    "topic": "biology/temperature-and-the-decay-of-milk",
    "module": "Ecology",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ad289a2d4346f27d",
    "reqs": [
     "aqa-gcse-biology:4.7.2.3.RP10"
    ],
-   "publishedOn": "2026-12-06"
+   "publishedOn": "2026-12-06",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "5fdc01a78c079fb4"
   },
   "u15-52": {
    "topic": "biology/sexual-and-asexual-reproduction",
@@ -2098,7 +2134,7 @@ export const PUBLISHED = {
   "u15-108": {
    "topic": "biology/the-cell-cycle-and-mitosis",
    "module": "Cells",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ebc43c9c6b7a953b",
    "reqs": [
     "aqa-a-level-biology:3.2.2.a",
@@ -2109,7 +2145,10 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.2.2.RP2",
     "aqa-a-level-biology:3.2.2.i"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "3cee471a1898538c"
   },
   "u15-109": {
    "topic": "biology/cancer-binary-fission-and-virus-replication",
@@ -2141,13 +2180,16 @@ export const PUBLISHED = {
   "u15-111": {
    "topic": "biology/diffusion-osmosis-and-water-potential",
    "module": "Cells",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "01ad67a2f4c09bce",
    "reqs": [
     "aqa-a-level-biology:3.2.3.RP3",
     "aqa-a-level-biology:3.2.3.RP4"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "f9901687fcf7cc96"
   },
   "u15-112": {
    "topic": "biology/active-transport-co-transport-and-transport-rates",
@@ -2377,13 +2419,16 @@ export const PUBLISHED = {
   "u15-129": {
    "topic": "biology/directional-and-stabilising-selection",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "96e118503998544c",
    "reqs": [
     "aqa-a-level-biology:3.4.4.d",
     "aqa-a-level-biology:3.4.4.RP6"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "326695da2c8a6dbc"
   },
   "u15-130": {
    "topic": "biology/species-courtship-and-phylogenetic-classification",
@@ -2496,13 +2541,16 @@ export const PUBLISHED = {
   "u15-138": {
    "topic": "biology/taxes-kineses-and-simple-reflexes",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "8291dbfdc44bed89",
    "reqs": [
     "aqa-a-level-biology:3.6.1.1.c",
     "aqa-a-level-biology:3.6.1.1.RP10"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "6ad2c5d101315226"
   },
   "u15-139": {
    "topic": "biology/the-pacinian-corpuscle-and-generator-potentials",
@@ -2645,7 +2693,7 @@ export const PUBLISHED = {
   "u15-149": {
    "topic": "biology/diabetes-and-measuring-glucose-concentration",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a340cd245969cf82",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.g",
@@ -2656,7 +2704,10 @@ export const PUBLISHED = {
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.16",
     "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.4"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "085c0b97093bf99c"
   },
   "u15-150": {
    "topic": "biology/osmoregulation-and-the-nephron",
@@ -2727,12 +2778,15 @@ export const PUBLISHED = {
   "u15-155": {
    "topic": "biology/required-practical-1-how-temperature-affects-an-enzyme-s-rate",
    "module": "Biological molecules",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "75424a8629e1385a",
    "reqs": [
     "aqa-a-level-biology:3.1.4.2.RP1"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "bf3d97a7dd5e9480"
   },
   "u15-156": {
    "topic": "biology/gene-mutations-and-their-effects-on-polypeptides",
@@ -3050,14 +3104,17 @@ export const PUBLISHED = {
   "u15-180": {
    "topic": "biology/estimating-population-size-and-rp12",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "17de29e57d4471b2",
    "reqs": [
     "aqa-a-level-biology:3.7.4.d",
     "aqa-a-level-biology:3.7.4.g",
     "aqa-a-level-biology:3.7.4.RP12"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "7858fdf95b908585"
   },
   "u15-181": {
    "topic": "biology/succession-and-the-conservation-of-habitats",
@@ -3241,12 +3298,15 @@ export const PUBLISHED = {
   "u15-195": {
    "topic": "biology/required-practical-5-dissecting-a-heart",
    "module": "Organisms exchange substances with their environment",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "9f4ff90614ca549f",
    "reqs": [
     "aqa-a-level-biology:3.3.4.1.RP5"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "e7436f22acd3c8f2"
   },
   "u15-196": {
    "topic": "biology/transport-in-the-xylem",
@@ -3326,22 +3386,28 @@ export const PUBLISHED = {
   "u15-201": {
    "topic": "biology/required-practical-7-chromatography-of-leaf-pigments",
    "module": "Energy transfers in and between organisms",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "8281a546b9c48080",
    "reqs": [
     "aqa-a-level-biology:3.5.1.RP7"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "c3e52a086257c63d"
   },
   "u15-202": {
    "topic": "biology/required-practical-8-dehydrogenase-activity-in-chloroplasts",
    "module": "Energy transfers in and between organisms",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "7741d7b46c1ebd6e",
    "reqs": [
     "aqa-a-level-biology:3.5.1.RP8"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "cd7bce7f66fe7db4"
   },
   "u15-203": {
    "topic": "biology/glycolysis-and-anaerobic-respiration",
@@ -3386,13 +3452,16 @@ export const PUBLISHED = {
   "u15-206": {
    "topic": "biology/required-practical-9-the-rate-of-respiration-in-yeast",
    "module": "Energy transfers in and between organisms",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "7f81c941671dc05a",
    "reqs": [
     "aqa-a-level-biology:3.5.2.RP9",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.1.10"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "19c62075dc2a5e19"
   },
   "u15-207": {
    "topic": "biology/biomass-and-primary-production",
@@ -4440,45 +4509,57 @@ export const PUBLISHED = {
   "u15-211": {
    "topic": "biology/required-practical-6-antimicrobial-substances",
    "module": "Genetic information, variation and relationships between organisms",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "13db0c3141d2c7de",
    "reqs": [
     "aqa-a-level-biology:3.4.4.RP6",
     "pearson-btec-national-applied-human-biology-2:unit-1.127",
     "pearson-btec-national-applied-human-biology-2:unit-1.308"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "6d3029aff847d831"
   },
   "u15-212": {
    "topic": "biology/required-practical-10-choice-chambers-and-mazes",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "174bd5b791c9ed4d",
    "reqs": [
     "aqa-a-level-biology:3.6.1.1.RP10"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "e86d469d9bc30ca2"
   },
   "u15-213": {
    "topic": "biology/required-practical-11-a-glucose-calibration-curve",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "de81ac7cbfd7f9a9",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.RP11",
     "ocr-cambridge-advanced-national-human-biology-h049:3.5.2.1.i"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "8d57dba50f87424e"
   },
   "u15-214": {
    "topic": "biology/required-practical-12-the-distribution-of-a-species",
    "module": "Genetics, populations, evolution and ecosystems",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "0a3182b0ede3065e",
    "reqs": [
     "aqa-a-level-biology:3.7.4.RP12"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "4c4efe6abc54d35a"
   },
   "u15-302": {
    "topic": "biology/colon-cancer-and-inflammatory-bowel-disease",
@@ -7409,32 +7490,41 @@ export const PUBLISHED = {
   "u15-568": {
    "topic": "biology/required-practical-2-a-root-tip-squash-and-the-mitotic-index",
    "module": "Cells",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ffb0179692d1aed1",
    "reqs": [
     "aqa-a-level-biology:3.2.2.RP2"
    ],
-   "publishedOn": "2026-12-11"
+   "publishedOn": "2026-12-11",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "cd841e3132c897d4"
   },
   "u15-569": {
    "topic": "biology/required-practical-3-the-water-potential-of-potato-tissue",
    "module": "Cells",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "47cfa05be38bac6c",
    "reqs": [
     "aqa-a-level-biology:3.2.3.RP3"
    ],
-   "publishedOn": "2026-12-11"
+   "publishedOn": "2026-12-11",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "67bd1fc3a8e18c12"
   },
   "u15-570": {
    "topic": "biology/required-practical-4-the-permeability-of-beetroot-membranes",
    "module": "Cells",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "62191948d6e268df",
    "reqs": [
     "aqa-a-level-biology:3.2.3.RP4"
    ],
-   "publishedOn": "2026-12-11"
+   "publishedOn": "2026-12-11",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-12",
+   "approvedHash": "e196bdd165e7155f"
   }
  },
  "blurb": "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",
