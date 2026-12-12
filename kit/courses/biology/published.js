@@ -2738,7 +2738,7 @@ export const PUBLISHED = {
    "topic": "biology/gene-mutations-and-their-effects-on-polypeptides",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "8beb631f9184f598",
+   "hash": "a445fe1474144467",
    "reqs": [
     "aqa-a-level-biology:3.8.1.a",
     "aqa-a-level-biology:3.8.1.b",
@@ -2752,7 +2752,7 @@ export const PUBLISHED = {
    "topic": "biology/totipotent-pluripotent-and-induced-stem-cells",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "16b274711a7ad09a",
+   "hash": "89aaea819cf1dfbc",
    "reqs": [
     "aqa-a-level-biology:3.8.2.1.a",
     "aqa-a-level-biology:3.8.2.1.c",
@@ -2767,7 +2767,7 @@ export const PUBLISHED = {
    "topic": "biology/transcription-factors-rna-interference-and-phenotype",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "1c87ba952ed5d519",
+   "hash": "3f78c11326d81b2d",
    "reqs": [
     "aqa-a-level-biology:3.8.2.2.a",
     "aqa-a-level-biology:3.8.2.2.e",
@@ -2781,7 +2781,7 @@ export const PUBLISHED = {
    "topic": "biology/epigenetic-control-of-gene-expression",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "bb337f622dbc71b6",
+   "hash": "04fb453959662a6f",
    "reqs": [
     "aqa-a-level-biology:3.8.2.2.b",
     "aqa-a-level-biology:3.8.2.2.c",
@@ -2795,7 +2795,7 @@ export const PUBLISHED = {
    "topic": "biology/tumours-oncogenes-and-tumour-suppressor-genes",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "1c01bd36159b0b78",
+   "hash": "94fc82f0c80f90a9",
    "reqs": [
     "aqa-a-level-biology:3.8.2.3.a",
     "aqa-a-level-biology:3.8.2.3.b",
@@ -2807,7 +2807,7 @@ export const PUBLISHED = {
    "topic": "biology/genome-projects-genomes-and-proteomes",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "258d6e92377ac6f2",
+   "hash": "1d506214b1854bc8",
    "reqs": [
     "aqa-a-level-biology:3.8.3.a",
     "aqa-a-level-biology:3.8.3.b",
@@ -2823,7 +2823,7 @@ export const PUBLISHED = {
    "topic": "biology/producing-dna-fragments-for-gene-technology",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "e240e608aa9d25f0",
+   "hash": "c42f520291524a08",
    "reqs": [
     "aqa-a-level-biology:3.8.4.1.a",
     "aqa-a-level-biology:3.8.4.1.b"
@@ -2834,7 +2834,7 @@ export const PUBLISHED = {
    "topic": "biology/amplifying-dna-by-pcr-and-in-host-cells",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "977f07f5c685bddd",
+   "hash": "6cbdfe5d8f038576",
    "reqs": [
     "aqa-a-level-biology:3.8.4.1.c",
     "aqa-a-level-biology:3.8.4.1.d",
@@ -2846,7 +2846,7 @@ export const PUBLISHED = {
    "topic": "biology/recombinant-dna-technology-its-uses-and-gene-therapy",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "c3b1e81258167448",
+   "hash": "2b6c337892e74ea8",
    "reqs": [
     "aqa-a-level-biology:3.8.4.1.f",
     "ocr-cambridge-advanced-national-human-biology-h049:4.1.23",
@@ -2867,7 +2867,7 @@ export const PUBLISHED = {
    "topic": "biology/dna-probes-screening-and-genetic-counselling",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "509373029d3e0504",
+   "hash": "fb6a76ec13fcf697",
    "reqs": [
     "aqa-a-level-biology:3.8.4.2.a",
     "aqa-a-level-biology:3.8.4.2.b",
@@ -2881,7 +2881,7 @@ export const PUBLISHED = {
    "topic": "biology/genetic-fingerprinting-and-gel-electrophoresis",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "9d68dec4a45f4c3d",
+   "hash": "5ead39af501a0d10",
    "reqs": [
     "aqa-a-level-biology:3.8.4.3.a",
     "aqa-a-level-biology:3.8.4.3.b",
