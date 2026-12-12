@@ -198,6 +198,9 @@ test("C. the gate: no path writes, templates, ingests or publishes from an unapp
   const { publish } = await import("../scripts/content/publish.mjs"), { cpSync } = await import("node:fs");
   mkdirSync(join(OUT, "kit/courses/biology"), { recursive: true });
   for (const f of ["syllabus.js", "ids.js", "qa.js", "course.js", "published.js"]) cpSync(new URL(`../kit/courses/biology/${f}`, import.meta.url), join(OUT, "kit/courses/biology", f));
+  // the course's published unit comes too, once there is one: publishing rewrites its notes with whatever it adds
+  const { PUBLISHED } = await import("../kit/courses/biology/published.js");
+  if (PUBLISHED.id) cpSync(new URL(`../kit/courses/biology/notes/${PUBLISHED.id}.js`, import.meta.url), join(OUT, `kit/courses/biology/notes/${PUBLISHED.id}.js`), { recursive: true });
   const p = await publish("biology", { topic: A.id, fetcher });
   assert.deepEqual(p.added, []); assert.ok(p.skipped.some((x) => /^A lesson \(not published: the evidence hasn't been approved\)$/.test(x)), JSON.stringify(p.skipped));
   // once a person approves, writing goes ahead
