@@ -114,6 +114,15 @@ export function appActions({ resume = null } = {}) {
     { type: "action", t: "Ask Gradify", k: "A question about anything you study", href: "#/ai", words: "ai tutor help explain" },
     { type: "action", t: "Activity history", k: "Everything you've viewed, studied, created and edited", href: "#/history", words: "recent recently viewed edited created studied log" },
     { type: "action", t: "Explore every course", k: "Chapters, topics and lessons, with your progress", href: "/explore.html", words: "browse catalogue subjects" },
+    // Gradify Life
+    { type: "action", t: "Capture into Life", k: "A task, bill, birthday or idea, in one line", href: "#/lifeinbox", words: "add life inbox remember note errand q" },
+    { type: "action", t: "Plan my week (Life)", k: "Life tasks into free time around your studying", href: "#/life", words: "schedule organise week life" },
+    { type: "action", t: "Life tasks", k: "Today, upcoming, overdue, kanban, by area", href: "#/lifetasks/today", words: "todo to-do list kanban errands" },
+    { type: "action", t: "Search my life", k: "Bills, people, documents, notes and more", href: "#/lifesearch", words: "find life passport bills people" },
+    { type: "action", t: "Life focus session", k: "One task, a timer, notifications held", href: "#/focus", words: "concentrate deep work timer" },
+    { type: "action", t: "Weekly life review", k: "Wins, slips, next week's plan", href: "#/lifereview", words: "review reflect sunday" },
+    { type: "action", t: "Life analytics", k: "Time, money, sleep, goals and habits", href: "#/lifeanalytics", words: "stats insights spending sleep trends" },
+    { type: "action", t: "Life security", k: "Encryption, device lock, sessions, two-step sign-in", href: "#/lifesecurity", words: "e2ee encrypt mfa 2fa passkey face id sign out" },
     { type: "action", t: "Keyboard shortcuts", k: "Press ? on any screen", run: () => import("../ui/keys.js").then((m) => m.showShortcuts()), words: "keys help" },
   );
   return a;
@@ -387,6 +396,13 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     { keys: "g c", label: "Courses", group: "Go to", run: go("learning") },
     { keys: "g r", label: "Progress", group: "Go to", run: go("progress") },
     { keys: "g s", label: "Settings", group: "Go to", run: go("account") },
+    // Gradify Life
+    { keys: "g l", label: "Life dashboard", group: "Life", run: go("life") },
+    { keys: "g i", label: "Life inbox", group: "Life", run: go("lifeinbox") },
+    { keys: "g k", label: "Life tasks", group: "Life", run: go("lifetasks/today") },
+    { keys: "g a", label: "Life analytics", group: "Life", run: go("lifeanalytics") },
+    // focus the capture box as soon as it's drawn (the first Life screen loads its code first), however long that takes
+    { keys: "q", label: "Capture anything into Life", group: "Life", run: () => { const f = () => document.querySelector(".l-cap input")?.focus(); if (document.querySelector(".l-cap input")) { f(); return; } globalThis.__lifeFocusCapture = "#/lifeinbox"; location.hash = "#/lifeinbox"; } }, // the route focuses it when it's done
   ]);
 
   // ----- phones and tablets: the five sections in the tab bar, each opening its first screen -----
