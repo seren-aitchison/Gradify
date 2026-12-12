@@ -6,8 +6,7 @@
 //   example, mistake, exam   a paragraph each
 //   faq           [question, answer] pairs (plain text; answers may hold a link)
 // Facts only from well-established sources; name the source where a claim depends on one. Keep the text HTML-safe.
-import { TERM_EXTRAS_2 } from "./term-extras-2.mjs";
-import { TERM_EXTRAS_3 } from "./term-extras-3.mjs";
+import { readdirSync } from "node:fs";
 
 export const TERM_EXTRAS = {
   "prevention-paradox": {
@@ -7227,5 +7226,9 @@ export const TERM_EXTRAS = {
     ],
   },
 };
-// held-back terms given depth later (term-extras-2.mjs); an entry here wins if both exist
-for (const [k, v] of Object.entries({ ...TERM_EXTRAS_2, ...TERM_EXTRAS_3 })) if (!TERM_EXTRAS[k]) TERM_EXTRAS[k] = v;
+// Every term with hand-written depth: the curated set above (the most-searched terms, which also lead the terms hub
+// and are linked from guides) plus the held-back terms given depth in later batches (term-extras-2.mjs onwards), which
+// only need it to clear the quality floor. A curated entry wins if both exist.
+const BATCHES = await Promise.all(readdirSync(new URL(".", import.meta.url)).filter((f) => /^term-extras-\d+\.mjs$/.test(f))
+  .sort((a, b) => parseInt(a.slice(12)) - parseInt(b.slice(12))).map((f) => import(`./${f}`)));
+export const TERM_DEPTH = Object.assign({}, ...BATCHES.flatMap((m) => Object.values(m)), TERM_EXTRAS);

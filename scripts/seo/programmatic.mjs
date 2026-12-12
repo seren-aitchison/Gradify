@@ -9,7 +9,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 import { readFile } from "node:fs/promises";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz } from "./shell.mjs";
-import { TERM_EXTRAS } from "./term-extras.mjs";
+import { TERM_EXTRAS, TERM_DEPTH } from "./term-extras.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
@@ -223,7 +223,7 @@ function subjectExtras(c) {
   const cov = coverageOf(c.slug).serves;
   const covHtml = cov.map((x) => x.q ? `<li><b>${esc(QUALIFICATIONS[x.q]?.name || x.q)}</b>: ${esc(STATUS[x.status].name)}. <span>${esc(x.note || STATUS[x.status].line)}</span></li>` : `<li><b>${esc(STATUS.gradify.name)}</b>. <span>${esc(STATUS.gradify.line)}</span></li>`).join("");
   const keyTerms = [...(c.terms?.values() || [])].filter((e) => e.indexed && e.courses.includes(c.slug))
-    .sort((a, b) => Number(Boolean(TERM_EXTRAS[b.slug])) - Number(Boolean(TERM_EXTRAS[a.slug])) || b.uses.length - a.uses.length).slice(0, 18);
+    .sort((a, b) => Number(Boolean(TERM_DEPTH[b.slug])) - Number(Boolean(TERM_DEPTH[a.slug])) || b.uses.length - a.uses.length).slice(0, 18);
   const practise = [[c.page.replace(/^\//, ""), `The ${c.name} course`, "lessons, flashcards and progress"], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, "with answers"]] : []), ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]] : [])];
   return `<h2>How closely it matches your qualification</h2><ul class="coverage">${covHtml}</ul><p class="small">Always check your own specification. <a href="/exam-boards/">How Gradify labels coverage</a>.</p>
     <h2>Practise and check</h2><ul class="cards">${practise.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>
@@ -333,7 +333,7 @@ export function termIndex(all) {
     const words = defs.join(" ").split(/\s+/).length;
     out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
     // plenty of its own content, so it clears the quality floor however few lessons use it
-    indexed: (Boolean(TERM_EXTRAS[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
+    indexed: (Boolean(TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
   }
   return out;
 }
@@ -392,7 +392,7 @@ function termPage(e, terms) {
   const near = [...new Set(e.uses.flatMap((x) => x.u.lessons.flatMap((l) => l.terms.map(([t]) => termKey(t)))))].filter((k) => k !== e.key && terms.get(k)?.indexed).slice(0, 10);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
   // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
-  const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
+  const X = TERM_DEPTH[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
