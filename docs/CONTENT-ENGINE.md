@@ -118,6 +118,7 @@ node scripts/gradify.mjs fixlist               # fix lists for everything that f
 node scripts/gradify.mjs status --write        # regenerates knowledge-engine/CORE/STATUS.json, NEXT_TASK.json, HANDOVER.md
 node scripts/gradify.mjs approve biology/microscopy "Magnification" --by "Dr A. Reviewer"
 node scripts/gradify.mjs signals               # repair queue from learners' answers and reports
+node scripts/gradify.mjs review-queue [course…] [--out file]   # live high-risk lessons no expert has reviewed (rule 7), most urgent first
 node scripts/gradify.mjs bench [--review] [--save]   # prompt changes must match or beat the saved score
 node scripts/gradify.mjs pr [--out file]       # the rolling PR's description, from the ledgers as they are now
 node scripts/gradify.mjs run | batch           # the paid API loop: only with "provider": "api" or --provider api

@@ -1038,3 +1038,19 @@ test("the queue doesn't write again a requirement the published unit already has
     assert.equal(left.length, all.length - 2, "everything else still is");
   } finally { if (before === null) rmSync(f, { force: true }); else writeFileSync(f, before); }
 });
+
+test("review queue: live high-risk lessons no expert has reviewed, most urgent first, with why", async () => {
+  const { writeFileSync, mkdirSync, rmSync } = await import("node:fs");
+  const { reviewQueue, reviewQueueMd } = await import("../scripts/content/report.mjs");
+  const dir = join(process.env.GRADIFY_OUT, "kit/courses/rq-test"); mkdirSync(join(dir, "notes"), { recursive: true });
+  const L = (title, extra = "") => `## ${title}\nTIER: AI-checked\nS: ${title} explained for the test, long enough to count as a lead line here.\n${extra}\nP: Plain text.`;
+  writeFileSync(join(dir, "notes/u01.js"), `export default \`\n${[L("Stomach and digestion", "P: Stomach acid kills microbes."), L("Neutralisation", "P: Wear goggles: dilute acid is an irritant."), L("Growth rates", "NUM2@1: Rate? | 4 | 0 | per hour | 8 ÷ 2 = 4"), L("Making salts"), L("Seasons"), L("Approved one", "P: Wear goggles.")].join("\n\n")}\n\`;\n`);
+  const lessons = { "u01-01": { tier: "AI-checked", reqs: [] }, "u01-02": { tier: "AI-checked", reqs: [] }, "u01-03": { tier: "AI-checked", reqs: [] }, "u01-04": { tier: "AI-checked", reqs: ["x:4.4.2.3.RP1"] }, "u01-05": { tier: "AI-checked", reqs: [] }, "u01-06": { tier: "Expert-reviewed", reqs: ["x:1.RP2"] } };
+  const ids = { "u01-01": "Stomach and digestion", "u01-02": "Neutralisation", "u01-03": "Growth rates", "u01-04": "Making salts", "u01-05": "Seasons", "u01-06": "Approved one" };
+  writeFileSync(join(dir, "published.js"), `export const PUBLISHED = ${JSON.stringify({ id: "u01", ids, lessons })};\n`);
+  try {
+    const q = await reviewQueue({ courses: ["rq-test"] });
+    assert.deepEqual(q.map((x) => [x.title, x.why[0]]), [["Making salts", "required practical"], ["Neutralisation", "lab safety"], ["Growth rates", "calculation"], ["Stomach and digestion", "other keyword"]], "stomach acid isn't lab safety; nothing high-risk and nothing reviewed isn't listed");
+    assert.match(reviewQueueMd(q), /## Required practical \(1\)[\s\S]*## Lab safety \(1\)/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});

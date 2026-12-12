@@ -24,6 +24,7 @@
 //   gradify signals                         repair queue from learners' wrong-answer rates (Supabase secrets needed)
 //   gradify bench [--save]                  gates and review over the benchmark lessons, against the saved baseline
 //   gradify approve <subject/topic> "<lesson title>" --by "<reviewer name>"   a named expert approves one lesson
+//   gradify review-queue [course…] [--out file]   live high-risk lessons no expert has reviewed (rule 7), most urgent first
 //   gradify pr [--out file]                 the rolling PR's description from this run's records
 import { readFileSync, readdirSync, existsSync, renameSync, mkdirSync } from "node:fs";
 import { CONFIG, at, out, load, save, today, briefPath, inboxDir } from "./content/lib.mjs";
@@ -181,6 +182,7 @@ try {
   else if (cmd === "status") { const s = status(); if (flag("write")) writeHandover(s); log(JSON.stringify(s, null, 1)); }
   else if (cmd === "signals") { const { fetchSignals } = await import("./content/signals.mjs"); log(JSON.stringify(await fetchSignals())); }
   else if (cmd === "bench") await bench();
+  else if (cmd === "review-queue") { const { reviewQueue, reviewQueueMd } = await import("./content/report.mjs"); const cs = argv.slice(1).filter((a) => !a.startsWith("--") && a !== opt("out")); const rows = await reviewQueue({ courses: cs.length ? cs : null }); const md = reviewQueueMd(rows); if (opt("out")) { save(new URL(opt("out"), `file://${process.cwd()}/`), md); log(`${rows.length} lessons → ${opt("out")}`); } else log(md); }
   else if (cmd === "approve") { const { approve } = await import("./content/report.mjs"); const l = approve(argv[1].split("/")[0], argv[1], argv[2], opt("by")); log(`approved: ${l.title} by ${l.approvedBy} (${l.approvedOn})`); }
   else if (cmd === "pr") { const d = out("content/runs/"), runs = existsSync(d) ? readdirSync(d).filter((f) => f.endsWith(".json")).map((f) => load(new URL(f, d))) : [];
     const spend = runs.reduce((a, r) => { for (const k of ["usd", "calls", "searches", "cacheRead", "cacheWrite"]) a[k] += r.spend?.[k] || 0; for (const [j, c] of Object.entries(r.spend?.byJob || {})) a.byJob[j] = (a.byJob[j] || 0) + c; return a; }, { usd: 0, calls: 0, searches: 0, cacheRead: 0, cacheWrite: 0, byJob: {} });
