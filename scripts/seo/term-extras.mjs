@@ -7231,7 +7231,15 @@ export const TERM_EXTRAS = {
 // only need it to clear the quality floor. A curated entry wins if both exist.
 const BATCHES = await Promise.all(readdirSync(new URL(".", import.meta.url)).filter((f) => /^term-extras-\d+\.mjs$/.test(f))
   .sort((a, b) => parseInt(a.slice(12)) - parseInt(b.slice(12))).map((f) => import(`./${f}`)));
-export const TERM_DEPTH = Object.assign({}, ...BATCHES.flatMap((m) => Object.values(m)), TERM_EXTRAS);
+const DEPTH = Object.assign({}, ...BATCHES.flatMap((m) => Object.values(m)), TERM_EXTRAS);
+// term-more-N.mjs: extra depth for batch entries that came out short, as { slug: { lead, faq } }; the lead fills an
+// empty lead and the FAQs are added after the entry's own
+const MORE = await Promise.all(readdirSync(new URL(".", import.meta.url)).filter((f) => /^term-more-\d+\.mjs$/.test(f)).map((f) => import(`./${f}`)));
+for (const [slug, m] of Object.entries(Object.assign({}, ...MORE.flatMap((x) => Object.values(x))))) {
+  const x = DEPTH[slug]; if (!x) throw new Error(`term-more: no depth entry for ${slug}`);
+  DEPTH[slug] = { ...x, lead: x.lead || m.lead, faq: [...(x.faq || []), ...(m.faq || [])] };
+}
+export const TERM_DEPTH = DEPTH;
 // Depth only lifts a page over the quality floor when there is enough of it: a one-line example, mistake and exam note
 // is thin, and a thin page indexed is worse than one held back. Words across every field, FAQ questions and answers too.
 export const MIN_DEPTH_WORDS = 100;
