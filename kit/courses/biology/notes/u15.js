@@ -38128,9 +38128,9 @@ PRE: Genes, loci and the triplet code
 H: Genome and proteome @1
 HOOK: A liver cell and a skin cell from the same person have the same genome, but they make very different sets of proteins.
 P: The **genome** is **all of the genes** a cell contains. Nearly every cell in an organism has the same genome.
-P: The **proteome** is **every protein** that the cell **can make**: its enzymes, carrier and channel proteins, antibodies, hormones and structural proteins. The proteome is larger than the number of genes, because one gene can give rise to more than one protein.
+P: The **proteome** is **every protein** that the cell **can make**: its enzymes, carrier and channel proteins, antibodies, hormones and structural proteins. The proteome is larger than the number of genes, because a single gene can code for several different proteins.
 D: bio-genome-proteome-al
-M1@1: What is the proteome of a cell? | The full range of proteins the cell is able to produce | Every gene found in the cell's nucleus | All the mRNA molecules in the cytoplasm | The sequence of amino acids in one protein | The proteome is all the proteins a cell can make; the genome is all its genes.
+M1@1: What is the proteome of a cell? | All the proteins the cell is able to produce | Every gene found in the nucleus of the cell | All the mRNA molecules in the cytoplasm | The sequence of amino acids in one protein | The proteome is all the proteins a cell can make; the genome is all its genes.
 K: **Genome**: every **gene** a cell has. **Proteome**: the full range of **proteins** the cell can make.
 H: RNA compared with DNA @2
 P: RNA is a polynucleotide like DNA, but it differs in three ways:
@@ -38160,7 +38160,7 @@ K: **siRNA**: short **double-stranded** RNA whose strand pairs with a matching *
 EXAM3#biology-u15-123-e1@2: Give three differences between the structure of DNA and the structure of mRNA. | 3 | DNA contains deoxyribose while mRNA contains ribose. DNA has thymine while mRNA has uracil. DNA is double-stranded while mRNA is single-stranded. DNA is much longer. | Deoxyribose v ribose ; Thymine v uracil ; Double-stranded v single-stranded ; DNA longer | Saying mRNA has no phosphate ; Saying DNA contains uracil |  | Any three; both sides of the comparison needed for each mark.
 EXAM2#biology-u15-123-e2@3: Describe the structure of a tRNA molecule. | 2 | A single strand of RNA folded into a clover-leaf shape held by hydrogen bonds, with an anticodon of three bases at one end and an amino acid binding site at the other. | Folded single strand held by hydrogen bonds ; Anticodon and amino acid binding site | Saying tRNA is double-stranded ; Saying tRNA carries codons |  | Accept "clover-leaf" for the folded shape.
 EXAM2#biology-u15-123-e3@4: Explain how siRNA can stop a cell from making a protein. | 2 | A strand of the siRNA pairs with the matching mRNA. The mRNA is then broken down, so it cannot be translated and the protein is not made. | siRNA pairs with the matching mRNA ; mRNA is broken down so no protein is made | Saying siRNA changes the gene |  | Accept cut up for broken down.
-EV: established | RNA differs from DNA in having ribose and uracil and being typically single-stranded; mRNA carries codons and tRNA has an anticodon loop and a 3' acceptor end for its amino acid.
+EV: established | Comparing tRNA with mRNA, AQA credits: tRNA is clover-leaf shaped while mRNA is linear; tRNA has hydrogen bonds and mRNA does not; tRNA has an amino acid binding site; and tRNA has an anticodon while mRNA has codons. It rejects the claim that tRNA is double-stranded (7401/1 mark scheme, November 2021, question 01.3).
 T: Genome | All of the genes that a cell contains
 T: Proteome | The full range of proteins a cell can produce
 T: Codon | Three bases on mRNA that code for one amino acid
@@ -38171,7 +38171,7 @@ Q: What sugar is found in RNA? | Ribose, rather than the deoxyribose of DNA.
 Q: Which base does uracil pair with? | Adenine, as thymine does in DNA.
 Q: What holds a tRNA molecule in its clover-leaf shape? | Hydrogen bonds between paired bases in parts of the strand.
 Q: What is found at the opposite end of tRNA from the anticodon? | The amino acid binding site.
-Q: Why can a cell's proteome be larger than its number of genes? | One gene can give rise to more than one protein.
+Q: Why can a cell's proteome be larger than its number of genes? | A single gene can code for several different proteins.
 Q: What is the effect of siRNA on the mRNA it pairs with? | The mRNA is broken down, so its protein is not made.
 SUM: The genome is all of a cell's genes; the proteome is all the proteins it can make.
 SUM: RNA has ribose and uracil and is usually single-stranded.
@@ -38180,6 +38180,7 @@ SUM: tRNA is folded into a clover-leaf with an anticodon and an amino acid bindi
 SUM: siRNA is short double-stranded RNA that silences a gene by causing a matching mRNA to be broken down.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.2 "DNA and protein synthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 15.4 "RNA Processing in Eukaryotes" and 15.5 "Ribosomes and Protein Synthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 01.3: tRNA compared with mRNA | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74011-MS-NOV21.PDF
 
 ## Transcription and splicing of pre-mRNA
 TIER: AI-checked

@@ -2578,7 +2578,7 @@ export const PUBLISHED = {
    "topic": "biology/genome-proteome-mrna-and-trna",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "d8fdbafaea76ddbc",
+   "hash": "49daa2797c11c97b",
    "reqs": [
     "aqa-a-level-biology:3.4.2.a",
     "aqa-a-level-biology:3.4.2.b",
