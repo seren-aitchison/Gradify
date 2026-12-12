@@ -2951,7 +2951,7 @@ export const PUBLISHED = {
    "topic": "biology/genotype-phenotype-and-monohybrid-inheritance",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "f1a55ea8c7a21604",
+   "hash": "b21c5a2a8db8f3b8",
    "reqs": [
     "aqa-a-level-biology:3.7.1.a",
     "aqa-a-level-biology:3.7.1.b",
@@ -2963,7 +2963,7 @@ export const PUBLISHED = {
    "topic": "biology/dihybrid-crosses-and-independent-assortment",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "9161032fa39f3d65",
+   "hash": "52bb93695b033208",
    "reqs": [
     "aqa-a-level-biology:3.7.1.b"
    ],
@@ -2973,7 +2973,7 @@ export const PUBLISHED = {
    "topic": "biology/sex-linkage-and-x-linked-disorders",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "07e61f7a029546f1",
+   "hash": "6d10a3691d931d3d",
    "reqs": [
     "aqa-a-level-biology:3.7.1.b"
    ],
@@ -2983,7 +2983,7 @@ export const PUBLISHED = {
    "topic": "biology/autosomal-linkage-and-epistasis",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "babd05728587dde0",
+   "hash": "541b502451a57a65",
    "reqs": [
     "aqa-a-level-biology:3.7.1.b"
    ],
@@ -2993,7 +2993,7 @@ export const PUBLISHED = {
    "topic": "biology/the-chi-squared-test-in-genetics",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "4ec540a8f18acd89",
+   "hash": "63d2bd0f81884793",
    "reqs": [
     "aqa-a-level-biology:3.7.1.c"
    ],
@@ -3003,7 +3003,7 @@ export const PUBLISHED = {
    "topic": "biology/populations-gene-pools-and-the-hardy-weinberg-principle",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "806e090e0246593a",
+   "hash": "828ee3efc4927b70",
    "reqs": [
     "aqa-a-level-biology:3.7.2.a",
     "aqa-a-level-biology:3.7.2.b"
@@ -3014,7 +3014,7 @@ export const PUBLISHED = {
    "topic": "biology/variation-natural-selection-and-types-of-selection",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "15dd7a6ac976b2e5",
+   "hash": "a117ca9de032adb2",
    "reqs": [
     "aqa-a-level-biology:3.7.3.a",
     "aqa-a-level-biology:3.7.3.b",
@@ -3026,7 +3026,7 @@ export const PUBLISHED = {
    "topic": "biology/speciation-and-genetic-drift",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "02347461ed62851d",
+   "hash": "4a27f788f28c3e1b",
    "reqs": [
     "aqa-a-level-biology:3.7.3.b",
     "aqa-a-level-biology:3.7.3.c",
@@ -3039,7 +3039,7 @@ export const PUBLISHED = {
    "topic": "biology/ecosystems-niches-and-carrying-capacity",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "321cdb2d3e1e7c2f",
+   "hash": "1fc11bcb19889cc9",
    "reqs": [
     "aqa-a-level-biology:3.7.4.a",
     "aqa-a-level-biology:3.7.4.b",
@@ -3051,10 +3051,9 @@ export const PUBLISHED = {
    "topic": "biology/estimating-population-size-and-rp12",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "17de29e57d4471b2",
+   "hash": "e54ab76bad87bcfc",
    "reqs": [
     "aqa-a-level-biology:3.7.4.d",
-    "aqa-a-level-biology:3.7.4.g",
     "aqa-a-level-biology:3.7.4.RP12"
    ],
    "publishedOn": "2026-12-07"
@@ -3063,7 +3062,7 @@ export const PUBLISHED = {
    "topic": "biology/succession-and-the-conservation-of-habitats",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "d95fbdcff0e3fae1",
+   "hash": "ebac065817eb9e01",
    "reqs": [
     "aqa-a-level-biology:3.7.4.e",
     "aqa-a-level-biology:3.7.4.f",
