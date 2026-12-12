@@ -20,6 +20,10 @@ export const WITHOUT_PRO = [
   ["Study devices", "One at a time; your work is readable on every device", "Study on all your devices", "sync"],
 ];
 
+/** The pricing table's rows, [what, on Free, with Gradify Pro]: what Free keeps in full first (the check is never paid
+ *  for), then WITHOUT_PRO. The one source for pricing.html. */
+export const withoutPro = () => [["Flashcards checked against your notes", "Included", "Included"], ...WITHOUT_PRO.map(([what, free, pro]) => [what, free, pro])];
+
 /** Whole days from today to an exam date ("YYYY-MM-DD"), or null for no valid date. Negative once it has passed. */
 export function daysToExam(examDate, now = new Date()) {
   const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(examDate || ""));
