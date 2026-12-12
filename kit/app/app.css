@@ -2088,6 +2088,7 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
 .pc-main b { font-weight: 650; overflow-wrap: anywhere; }
 .pc-main small { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; color: var(--mute); font-size: 12px; font-variant-numeric: tabular-nums; }
 .pc-b { display: inline-flex; color: var(--mute); }
+.pc-opt { font-style: italic; color: var(--mute); }
 .pc-b .gx-ic { width: 13px; height: 13px; }
 .pc-b.prio { color: var(--pc-date); }
 .pc-b.warn { color: var(--pc-date); }
