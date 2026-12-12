@@ -1054,3 +1054,25 @@ test("review queue: live high-risk lessons no expert has reviewed, most urgent f
     assert.match(reviewQueueMd(q), /## Required practical \(1\)[\s\S]*## Lab safety \(1\)/);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test("approve-live: a named reviewer approves published lessons as they read now", async () => {
+  const { writeFileSync, mkdirSync, rmSync, readFileSync: rf } = await import("node:fs");
+  const { approveLive, reviewQueue } = await import("../scripts/content/report.mjs");
+  const { pathToFileURL } = await import("node:url");
+  const { fp } = await import("../scripts/content/lib.mjs");
+  const dir = join(process.env.GRADIFY_OUT, "kit/courses/al-test"); mkdirSync(join(dir, "notes"), { recursive: true });
+  writeFileSync(join(dir, "notes/u01.js"), "export default `\n## Neutralisation\nTIER: AI-checked\nS: Neutralisation for the test, long enough to count as a lead line here.\nP: Wear goggles: dilute acid is an irritant. Costs \\`\\${x}\\`.\n\n## Seasons\nTIER: AI-checked\nP: Plain.\n`;\n");
+  writeFileSync(join(dir, "published.js"), `export const PUBLISHED = ${JSON.stringify({ id: "u01", ids: { "u01-01": "Neutralisation", "u01-02": "Seasons" }, lessons: { "u01-01": { tier: "AI-checked", reqs: [] }, "u01-02": { tier: "AI-checked", reqs: [] } } })};\n`);
+  try {
+    await assert.rejects(approveLive("al-test", ["u01-01"], ""), /reviewer's name/);
+    await assert.rejects(approveLive("al-test", ["u01-09"], "A Reviewer"), /not published lessons/);
+    const done = await approveLive("al-test", (await reviewQueue({ courses: ["al-test"] })).map((x) => x.id), "A Reviewer", "2026-12-12");
+    assert.deepEqual(done, ["al-test u01-01 Neutralisation"], "only the queued (high-risk) lesson");
+    const P = JSON.parse(rf(join(dir, "published.js"), "utf8").match(/PUBLISHED = (\{[\s\S]*\});/)[1]), L = P.lessons["u01-01"];
+    assert.deepEqual([L.tier, L.approvedBy, L.approvedOn], ["Expert-reviewed", "A Reviewer", "2026-12-12"]);
+    const { splitUnit } = await import("../scripts/content/shorthand.mjs");
+    const live = splitUnit((await import(`${pathToFileURL(join(dir, "notes/u01.js")).href}?t=${Date.now()}`)).default);
+    assert.equal(L.approvedHash, fp(live[0].text)); assert.match(live[0].text, /^TIER: Expert-reviewed$/m); assert.match(live[1].text, /^TIER: AI-checked$/m);
+    assert.equal((await reviewQueue({ courses: ["al-test"] })).length, 0);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});

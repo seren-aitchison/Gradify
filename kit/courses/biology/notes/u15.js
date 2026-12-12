@@ -596,7 +596,7 @@ SRC: OpenStax, Biology 2e, section 39.3 "Breathing": the diaphragm, intercostal 
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 09.2: breathing in and out | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
 
 ## Lung disease and risk factors
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Lung diseases make breathing harder or gas exchange slower, and some are far more common in people exposed to smoke or polluted air. This lesson explains how fibrosis, emphysema and asthma affect the lungs, how to interpret data on risk factors, and how to tell a correlation from a cause when evidence is used to make laws.
 LV: A level · AS and A level
 O: Interpret information about how fibrosis, emphysema and asthma affect gas exchange and ventilation
@@ -690,7 +690,7 @@ SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": the effects o
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 07.2: evaluating a model used to set a pollutant limit | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
 
 ## Digestion in mammals
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The food you eat is mostly large molecules: starch, proteins and fats. They are too big to cross cell membranes, so they must be broken down first. This lesson explains how amylases and membrane-bound disaccharidases digest carbohydrates, how three kinds of peptidase digest proteins, and how lipase and bile salts digest lipids.
 LV: A level · AS and A level
 O: Explain why large biological molecules are hydrolysed during digestion, and describe how carbohydrates are digested
@@ -769,7 +769,7 @@ SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 05.1: endo
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2023, question 06: lipase and bile salts | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74012-MS-JUN23.PDF
 
 ## Absorption in the ileum
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Once food has been digested, its products must cross the lining of the ileum into the body. This lesson describes how the ileum is adapted for absorption, how glucose and amino acids are absorbed by co-transport with sodium ions, and how micelles help the products of lipid digestion reach the cells.
 LV: A level · AS and A level
 O: Describe how the villi and microvilli of the ileum are adapted for absorption
@@ -859,7 +859,7 @@ SRC: AQA, AS Biology 7401/1 mark scheme, June 2022, question 01.2: co-transport 
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2023, question 06.2: micelles | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74012-MS-JUN23.PDF
 
 ## Haemoglobin and the transport of oxygen
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Almost all the oxygen in your blood is carried by one protein, packed inside your red blood cells. This lesson explains the structure of haemoglobin, how it loads oxygen in the lungs and unloads it in respiring tissues, why its dissociation curve is S-shaped, how carbon dioxide shifts the curve, and how different haemoglobins suit different needs.
 LV: A level · AS and A level
 O: Describe the structure of haemoglobin and how red blood cells carry oxygen from the lungs to the tissues
@@ -1125,7 +1125,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 19.3 "Cardiac Cycle": systole,
 SRC: OpenStax, Anatomy and Physiology 2e, section 19.4 "Cardiac Physiology": cardiac output | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
 
 ## Cardiovascular disease and risk factors
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Diseases of the heart and blood vessels are among the commonest causes of death, and many studies try to find out what raises the risk. This lesson explains how fatty plaques can block the coronary arteries, how to analyse data on risk factors and on how common cardiovascular disease is, and how to weigh studies whose findings disagree.
 LV: A level · AS and A level
 O: Describe how a blocked coronary artery affects the heart muscle, and name risk factors for cardiovascular disease
@@ -1566,7 +1566,7 @@ SRC: WJEC, GCSE Biology specification | standard | 2026-12-06 | https://www.wjec
 SRC: OpenStax, Anatomy and Physiology 2e, section 22.3 "The Process of Breathing": pressure and volume changes, diaphragm and intercostal muscles | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
 
 ## Septal defects and faulty heart valves
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A healthy heart is really two pumps side by side, kept apart by a wall of muscle and kept flowing one way by four valves. If there is a hole in that wall, or a valve doesn't work, blood goes where it shouldn't. This lesson explains these defects and how a diseased heart looks different from a healthy one.
 LV: Level 3 · Cambridge Advanced National · Level 3
 O: Describe atrial and ventricular septal defects and explain their effects on blood flow and the heart
@@ -1622,7 +1622,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": the inte
 SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": the septum separates the left and right sides of the heart; atrioventricular and semilunar valves prevent backflow; the left ventricle pumps at higher pressure | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
 
 ## Carbon dioxide transport and oxygen dissociation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Haemoglobin has to load oxygen in the lungs and unload it in the tissues, while the blood also carries away the carbon dioxide those tissues make. This lesson explains how carbon dioxide travels in the blood, and how oxygen dissociation curves show the way different respiratory pigments load and unload oxygen.
 LV: A level
 O: Describe how carbon dioxide is transported in the blood, including carbaminohaemoglobin, the role of plasma and the chloride shift
@@ -1687,7 +1687,7 @@ SRC: OpenStax, Biology 2e, section 39.4 "Transport of Gases in Human Bodily Flui
 SRC: OpenStax, Anatomy and Physiology 2e, section 22.5 "Transport of Gases": fetal haemoglobin has a higher affinity for oxygen than adult haemoglobin; carbaminohemoglobin; bicarbonate buffer and chloride shift | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases
 
 ## Measuring disease in populations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Epidemiologists measure how disease affects populations. This lesson explains how to calculate incidence, prevalence and mortality rates, then shows why each rate matters for tracking disease and planning health services.
 LV: A level · OCR Biology B
 O: Calculate incidence, prevalence and mortality rates
@@ -1738,7 +1738,7 @@ SRC: OCR, A Level Biology B (H422) specification, section 3.2.1 | standard | 202
 SRC: OpenStax, Microbiology, section 16.1 "The Language of Epidemiologists": prevalence is the number or proportion of a population with a disease, incidence the number or proportion of new cases in a period, and mortality rate the deaths in a population | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists
 
 ## Transport in the blood
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Blood is the body's delivery network. This lesson covers how plasma and red blood cells carry nutrients, hormones, waste products and heat from where they are made or absorbed to where they are used or removed.
 LV: A level
 O: Describe how the blood transports nutrients and hormones
@@ -1818,7 +1818,7 @@ SRC: WJEC, A level Biology specification, unit 2 section on transport in animals
 SRC: OpenStax, Anatomy and Physiology 2e, section 18.1 "An Overview of Blood": blood transports nutrients, hormones, wastes and heat | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood
 
 ## Tissue fluid
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Blood never actually touches most of your cells. Instead, a thin layer of liquid squeezed out of the capillaries surrounds them, and every molecule passing between blood and cells crosses it. This lesson explains how that tissue fluid forms, how most of it returns to the blood, and why it matters.
 LV: A level · Year 1
 O: Explain how tissue fluid is formed from blood plasma and how it is returned
@@ -1973,7 +1973,7 @@ SRC: Cambridge International, Cambridge IGCSE Biology (0610) syllabus, section 1
 SRC: Cambridge International, Cambridge IGCSE (9–1) Biology (0970) syllabus, section 11.1 "Gas exchange in humans" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
 
 ## Expired air resuscitation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When someone stops breathing, the brain is damaged within minutes unless oxygen reaches the blood. This lesson explains why expired air can keep a person alive, and how rescue breaths are given to an adult, a child and a baby as part of resuscitation.
 LV: A level · AS and A level
 O: Explain why expired air resuscitation can supply enough oxygen during respiratory arrest
@@ -2024,7 +2024,7 @@ SRC: OCR, AS and A Level Biology B (Advancing Biology) H022/H422 specification, 
 SRC: NHS, "CPR" first aid guidance for adults, children and babies | secondary | 2026-12-08 | https://www.nhs.uk/conditions/first-aid/cpr/
 
 ## Herbivore and carnivore adaptations for feeding
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A cow chews grass for hours and a lion gulps down meat in minutes, yet both get all they need from their food. This lesson compares the teeth, jaws and guts of herbivores, especially ruminants, with those of carnivores, and shows how to link a skull to a diet.
 LV: A level · Eduqas and WJEC Biology
 O: Describe the teeth and jaws of herbivores and carnivores and explain how they suit each diet
@@ -2088,7 +2088,7 @@ SRC: WJEC, A level Biology specification, section on digestive adaptations of he
 SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": herbivore, carnivore and ruminant digestion | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
 
 ## First aid for heart attack and cardiac arrest
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Minutes matter when a heart stops working properly. This lesson describes the emergency treatment for a suspected heart attack and a cardiac arrest.
 LV: A level · Year 1 and 2
 O: Describe emergency treatment for a suspected heart attack
@@ -2127,7 +2127,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) (H022, H422) specification, sect
 SRC: NHS, Heart attack | secondary | 2026-12-07 | https://www.nhs.uk/conditions/heart-attack/
 
 ## Ruminant digestion and cellulose breakdown
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cattle and sheep can live on grass because of microorganisms in their gut. This lesson looks at the ruminant digestive system as an ecosystem, how microbes break down cellulose, and how ruminants fit into the human food chain.
 LV: A level · OCR B Advancing Biology
 O: Describe the structure of the ruminant digestive system and the microorganisms within it
@@ -2309,7 +2309,7 @@ SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, sect
 SRC: OpenStax Anatomy and Physiology 2e, section 14.1 Divisions of the Autonomic Nervous System | standard | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-divisions-of-the-autonomic-nervous-system
 
 ## The bell jar model and the evidence on smoking
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You cannot see your lungs working, so scientists use models to explain breathing. This lesson uses the bell jar model to show how air moves in and out, considers its limits, and looks at how evidence showed that smoking harms health.
 LV: GCSE · WJEC Biology
 O: Use the bell jar model to explain inspiration and expiration, and describe its limitations
@@ -2435,7 +2435,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.8 "Key idea
 SRC: OpenStax, Biology 2e, sections 39.1 "Systems of Gas Exchange" (alveoli; ventilation) and 34.1 "Digestive Systems" (villi increase the surface area for absorption) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
 
 ## Organisation and the digestive system
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A human is built from trillions of cells, but they aren't just piled together: they are organised, level by level, into tissues, organs and organ systems that each do a job. The digestive system is a good example. This lesson covers the levels of organisation, and how the organs of the digestive system work together to break food down and get it into the blood.
 LV: GCSE · Foundation and Higher
 O: Describe how cells are organised into tissues, organs, organ systems and organisms
@@ -2703,7 +2703,7 @@ SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": catalysts; substrates bind at 
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Enzymes": buffers, water bath at 35 °C, iodine on a spotting tile, blue-black with starch and brown when it has gone | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 
 ## Digestive enzymes and bile
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Three groups of enzymes do almost all of digestion: one for carbohydrates, one for proteins and one for fats. This lesson covers what each breaks down and into what, where in the body each is made, how the body uses the products, and how bile from the liver helps fats to be digested.
 LV: GCSE · Foundation and Higher
 O: Recall what carbohydrases (amylase), proteases and lipases break down, the products, and where each is made, using word equations
@@ -2995,7 +2995,7 @@ SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": trachea, bron
 SRC: OpenStax, Biology 2e, section 40.1 "Overview of the Circulatory System": pulmonary and systemic circulation, and double circulation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system
 
 ## Blood vessels
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your blood travels through tens of thousands of kilometres of tubes, but there are only three kinds: arteries, veins and capillaries. Each has a structure that suits its job. This lesson compares them, and shows how to calculate a rate of blood flow.
 LV: GCSE · Foundation and Higher
 O: Name the three types of blood vessel and explain how the structure of each is related to its function
@@ -3052,7 +3052,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.2 "The h
 SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": arteries have thicker smooth muscle and connective tissue than veins for higher pressure; elastic fibres; veins have valves to prevent backflow; capillaries are a single layer of cells where exchange takes place | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
 
 ## Blood
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Blood looks like a simple red liquid, but under a microscope it is a tissue full of cells, each doing a different job. This lesson covers the four parts of blood (plasma, red cells, white cells and platelets), what each does, and how to recognise the cells and say how each suits its job.
 LV: GCSE · Foundation and Higher
 O: Name the components of blood and describe the function of each
@@ -3128,7 +3128,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.3 "Blood
 SRC: OpenStax, Biology 2e, section 40.2 "Components of the Blood": plasma and its dissolved contents; red and white cells and platelets; platelets clot; red cells biconcave with no nucleus, packed with haemoglobin; white cells in the immune response, phagocytic macrophages and lymphocytes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood
 
 ## Coronary heart disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The heart pumps blood to every other organ, but its own muscle needs a blood supply too. This lesson explains how coronary heart disease starves the heart muscle of oxygen, what can go wrong with heart valves, and how doctors treat these problems with drugs, mechanical devices and transplants, weighing up the advantages and disadvantages of each.
 LV: GCSE · Foundation and Higher
 O: Describe coronary heart disease and how stents and statins are used to treat it
@@ -3235,7 +3235,7 @@ SRC: NHS, "What is a heart valve replacement?": a damaged valve is replaced with
 SRC: NHS, "Heart failure": the heart cannot pump blood properly; severe cases may be offered a pumping device or a heart transplant | guidance | 2026-12-06 | https://www.nhs.uk/conditions/heart-failure/
 
 ## Health and disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Being healthy is more than not being ill. This lesson defines health, shows how communicable and non-communicable diseases, diet, stress and life situations affect it, explains how different diseases can interact, and shows how scientists use samples, frequency tables and charts to study how common a disease is.
 LV: GCSE · Foundation and Higher
 O: Describe what health is, and the factors that affect physical and mental health
@@ -3316,7 +3316,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.5 "Healt
 SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
 
 ## Starch digestion by germinating seeds
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A seed is packed with starch, but a growing shoot needs sugar. As a seed germinates it makes amylase to break its store down. You can watch this happen by laying seeds on agar that contains starch: wherever the starch has been digested, the agar stays clear when iodine is added.
 LV: A level
 O: Explain why germinating seeds produce amylase
@@ -3362,7 +3362,7 @@ SRC: OpenStax, Biology 2e, section 32.2 "Pollination and Fertilization": seed ge
 SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": starch structure and its breakdown | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
 
 ## Risk factors and non-communicable diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Why do some people get heart disease or lung cancer and others don't? Scientists look for risk factors: things linked to a higher rate of a disease. This lesson explains how diet, smoking, alcohol and exercise affect the risk of non-communicable diseases, what those diseases cost, and how to read the data that links them.
 LV: GCSE · Foundation and Higher
 O: Describe what a risk factor is, and the difference between a correlation and a causal mechanism
@@ -3467,7 +3467,7 @@ SRC: NHS, "Stop smoking in pregnancy": smoking in pregnancy reduces the oxygen t
 SRC: NHS, "Type 2 diabetes": being overweight or obese raises the risk | guidance | 2026-12-06 | https://www.nhs.uk/conditions/type-2-diabetes/
 
 ## Measuring and monitoring health
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When you go to a doctor, they often start by measuring something: your pulse, your blood pressure, perhaps a trace of your heartbeat. This lesson covers the common measurements used to check the circulatory system, how repeated monitoring, scoring systems and screening help track a patient's health, and how chromosomal tests detect some genetic conditions.
 LV: A level
 O: Describe how pulse, blood pressure, ECG and ultrasound measurements are taken, and what each one tells a doctor
@@ -3610,7 +3610,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H422 specification | standard | 
 SRC: OpenStax, Anatomy and Physiology 2e, section 19.2 "Cardiac Muscle and Electrical Activity": the P wave, QRS complex and T wave, and abnormal ECGs | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity
 
 ## Hypertension, COPD and digestive disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some long-term conditions affect millions of people, and their effects reach far beyond the patient. This lesson covers the symptoms of hypertension and of chronic obstructive pulmonary disease (COPD), two common disorders of the digestive system, and the impacts these conditions have on individuals, their families and society.
 LV: A level
 O: Describe the main symptoms of hypertension and of respiratory disorders such as COPD
@@ -3702,7 +3702,7 @@ SRC: NHS, "Chronic obstructive pulmonary disease (COPD)": breathlessness, persis
 SRC: NHS, "Coeliac disease": immune reaction to gluten that damages the gut lining, treated with a gluten-free diet | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coeliac-disease/
 
 ## Sac-like guts and tube guts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Animals take in food in very different ways, and their guts range from a simple bag to a long, many-part tube. This lesson covers the sac-like gut of Hydra, the tube guts of animals such as earthworms and humans, and why a one-way tube with specialised regions is a better design for a larger, active animal.
 LV: A level
 O: Describe the sac-like gut of Hydra and the limitations of a gut with one opening
@@ -3757,7 +3757,7 @@ SRC: Eduqas, A Level Biology specification | standard | 2026-12-06 | https://www
 SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": gastrovascular cavity with a single opening, and alimentary canal with mouth and anus | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
 
 ## Cancer
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your cells divide only when new cells are needed, for growth and repair. In cancer, that control is lost. This lesson explains how changes in cells cause uncontrolled growth and division, the difference between benign and malignant tumours, how cancers spread, and the lifestyle and genetic risk factors for cancer.
 LV: GCSE · Foundation and Higher
 O: Explain how changes in a cell's genes can make it divide out of control, causing cancer
@@ -3841,7 +3841,7 @@ SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontroll
 SRC: OpenStax, Concepts of Biology, section 6.3 "Cancer and the Cell Cycle": cancer results from mutations in genes that regulate the cell cycle, leading to uncontrolled cell division | secondary | 2026-12-06 | https://openstax.org/books/concepts-biology/pages/6-3-cancer-and-the-cell-cycle
 
 ## Haemostasis, thrombosis and tissue injury
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When you cut yourself, the bleeding stops by itself within minutes, a scab forms and the area may swell or bruise. These are all responses that protect the body. But the same clotting system can also go wrong and block a blood vessel. This lesson explains both.
 LV: Level 3 · BTEC National · Level 3
 O: Describe the stages of haemostasis, and explain how blood clotting and scab formation protect the body after injury
@@ -3924,7 +3924,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 18.5 "Hemostasis": vascular sp
 SRC: OpenStax, Anatomy and Physiology 2e, section 4.6 "Tissue Injury and Aging": inflammation; histamine causes vasodilation and increased capillary permeability, giving redness, heat and swelling | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/4-6-tissue-injury-and-aging
 
 ## Atherosclerosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Coronary heart disease and many strokes start years earlier, with damage to the inside of an artery that nobody can feel. This lesson follows the sequence of events that turns that damage into a fatty plaque, and shows why the process tends to speed itself up.
 LV: A level
 O: Describe the sequence of steps by which damage to an artery develops into atherosclerosis, from endothelial dysfunction to plaque formation
@@ -3981,7 +3981,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 20.1 "Structure and Function o
 SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": coronary artery disease; atherosclerotic plaque builds up in the coronary arteries, narrowing them and reducing blood flow to the heart muscle, and can lead to a heart attack | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
 
 ## Digestive and urinary system disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some disorders affect how food passes through the gut, and others affect how the kidneys and bladder deal with urine. This lesson looks at hiatus hernia and Crohn's disease in the digestive system, then at common disorders of the urinary system, including the inherited condition polycystic kidney disease, and how each one is managed.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the causes, symptoms and management of hiatus hernia and Crohn's disease
@@ -4046,7 +4046,7 @@ SRC: NHS, "Hiatus hernia": part of the stomach moves up into the chest | guidanc
 SRC: NHS, "Autosomal dominant polycystic kidney disease" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/autosomal-dominant-polycystic-kidney-disease/
 
 ## Autoimmune diseases and remission
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The immune system normally attacks only things that are foreign. In an autoimmune disease it turns on the body's own cells. This lesson explains how type 1 diabetes, multiple sclerosis, Crohn's disease and rheumatoid arthritis arise, why some of these diseases go into remission, and how they are managed.
 LV: Level 3 · Cambridge Advanced National in Human Biology and BTEC National in Applied Human Biology
 O: Explain what an autoimmune disease is, using type 1 diabetes, multiple sclerosis, Crohn's disease and rheumatoid arthritis as examples
@@ -4121,7 +4121,7 @@ SRC: Pearson, BTEC Nationals in Applied Human Biology specification, Unit 1 | st
 SRC: NHS, "Rheumatoid arthritis" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/rheumatoid-arthritis/
 
 ## Skeletal disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Bones and joints can be damaged by accidents, wear down with age, be attacked by the immune system or be affected by cancer. This lesson describes fractures and dislocations, osteoarthritis and osteoporosis, rheumatoid arthritis, and the cancers leukaemia and osteosarcoma.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe accidental and degenerative skeletal disorders: fractures, dislocations, osteoarthritis and osteoporosis
@@ -4174,7 +4174,7 @@ SRC: Pearson, BTEC Nationals in Applied Human Biology specification, Unit 4 | st
 SRC: NHS, "Osteoporosis" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/osteoporosis/
 
 ## Palliative care and incurable diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Not every disease can be cured. This lesson looks at the different therapies used to manage long-term diseases, why some diseases can be managed but not cured, what palliative care is for, and two retinal diseases, diabetic retinopathy and macular degeneration, which researchers hope to cure in future.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe types of management therapy and explain why some diseases can be managed but not cured
@@ -4244,7 +4244,7 @@ SRC: NHS, "End of life care: what it involves" | guidance | 2026-12-08 | https:/
 SRC: NHS, "Diabetic retinopathy" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/diabetic-retinopathy/
 
 ## Diagnostic tests and clinical samples
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Doctors rely on laboratory tests to tell whether the body is working normally. This lesson covers how clinical samples are taken, preserved and examined, including cytology; how reagent test strips analyse urine, and how illness or contamination can change the results; and how blood tests and laboratory data systems are used in diagnosis.
 LV: Level 3 · Cambridge Advanced National in Human Biology and BTEC National in Applied Human Biology
 O: Describe how clinical samples are collected, preserved and examined, including how cytology compares normal and abnormal cells
@@ -4374,7 +4374,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: NHS, "Blood tests" | guidance | 2026-12-08 | https://www.nhs.uk/tests-and-treatments/blood-tests/
 
 ## Public health monitoring
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Public health is about protecting the health of whole populations. This lesson explains why climate and pollution are monitored, why doctors must report notifiable diseases, and what national public health agencies, from the Health Protection Agency to Public Health England and its successor, do with that information.
 LV: A level · Biology B (Advancing Biology) and Level 3 · Cambridge Advanced National in Human Biology
 O: Explain why monitoring climate and pollution is important for public health
@@ -4473,7 +4473,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H422 specification, section 3.2.
 SRC: GOV.UK, "Notifiable diseases and causative organisms: how to report" | guidance | 2026-12-08 | https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report
 
 ## Health checks: blood tests and FGM
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When someone starts a course of care, such as at the start of a pregnancy, health workers gather information to plan it. This lesson explains which routine blood tests are taken and what they look for, how the results are used, and how health workers find out about female genital mutilation (FGM), what harm it does and how that information shapes care.
 LV: A level and Level 3
 O: Describe routine blood tests for general health, blood group and infections such as HIV, syphilis and hepatitis B, and how the results are used
@@ -4542,7 +4542,7 @@ SRC: NHS, "Female genital mutilation (FGM)" | guidance | 2026-12-08 | https://ww
 SRC: WHO, "Female genital mutilation" fact sheet | guidance | 2026-12-08 | https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation
 
 ## Histology and cytology in diagnosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many diseases, especially cancers, are confirmed by looking closely at a person's tissues and cells. This lesson explains how tissue samples (histology) and cell samples (cytology) are taken, prepared and examined, what abnormal cells look like, and what a diagnosis means for the patient, the health service and society.
 LV: A level and Level 3
 O: Describe how tissue and cell samples are taken, prepared and examined to diagnose disease
@@ -4628,7 +4628,7 @@ SRC: Pearson, BTEC Level 3 National in Applied Human Biology specification, Unit
 SRC: NHS, "Biopsy" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/biopsy/
 
 ## Cholesterol, HDL and LDL
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cholesterol is essential to the body, but some kinds in the blood are linked to heart disease. This lesson explains what cholesterol does, how it is carried in the blood as HDL and LDL, and how to analyse and interpret data on blood cholesterol and health without jumping to conclusions.
 LV: A level · AS and A level
 O: Describe the roles of cholesterol and how it is carried in the blood as HDL and LDL
@@ -4688,7 +4688,7 @@ SRC: Pearson Edexcel, A level Biology A (Salters-Nuffield) (9BN0) specification,
 SRC: NHS, "High cholesterol": cholesterol levels and what they mean | guidance | 2026-12-08 | https://www.nhs.uk/conditions/high-cholesterol/
 
 ## Balanced diet and dietary reference values
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Everyone needs nutrients, but not everyone needs the same amounts. This lesson explains why a balanced diet matters, how dietary reference values (DRVs) such as the RNI and EAR are set, what safe intakes of minerals are, and how needs change with age, sex, pregnancy and activity.
 LV: A level and Level 3
 O: Explain why a balanced diet is needed to maintain health
@@ -4773,7 +4773,7 @@ SRC: Public Health England, "Government Dietary Recommendations" | guidance | 20
 SRC: NHS, "Reference intakes explained" | guidance | 2026-12-08 | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/what-are-reference-intakes-on-food-labels/
 
 ## Blood clotting and cardiovascular disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a blood vessel is cut, a clot seals it within minutes. The same process can kill when it happens inside an artery. This lesson explains the chain of enzyme reactions that forms a clot, and how clotting inside damaged arteries leads to heart attacks and strokes.
 LV: A level · AS and A level
 O: Describe how a blood clot forms, including the roles of thromboplastin, thrombin and fibrin
@@ -4846,7 +4846,7 @@ SRC: NHS, "Heart attack": most heart attacks happen when a coronary artery is bl
 SRC: NHS, "Anticoagulant medicines": they reduce the ability of the blood to clot and can cause bleeding | guidance | 2026-12-06 | https://www.nhs.uk/conditions/anticoagulants/
 
 ## Energy in food
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Food labels say how much energy is in a crisp or a biscuit. This lesson shows how to measure the energy in a food by burning it under water, how to calculate the result, and why the answer is usually lower than the label.
 LV: GCSE · Foundation and Higher
 O: Describe how to measure the energy released by burning a food sample, and calculate the energy per gram
@@ -4997,7 +4997,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.3.1 "Plan
 SRC: OpenStax, Biology 2e, section 30.4 "Leaves": upper and lower epidermis; columnar, tightly packed palisade cells above loosely packed spongy cells; stomata on the underside for gas exchange; guard cells; a waxy cuticle to minimise water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
 
 ## The liver and metabolism
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The liver handles almost everything you absorb from a meal before the rest of the body gets it. This lesson describes how the liver keeps blood glucose steady, deals with surplus amino acids and processes fats.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the role of the liver in carbohydrate metabolism and maintaining blood glucose
@@ -5088,7 +5088,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 24.4 "Protein Metabolism": ami
 SRC: OpenStax, Anatomy and Physiology 2e, section 24.3 "Lipid Metabolism": beta-oxidation of fatty acids, ketone bodies and cholesterol synthesis | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism
 
 ## How drugs act in the body
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Two people can take the same tablet and get very different results. This lesson looks at the properties of drugs that scientists have to understand when developing a new medicine: how the body handles a drug, what the drug does to the body, when it becomes harmful, its unwanted side effects, and how drugs can change each other's effects.
 LV: Level 3 · Cambridge Advanced National
 O: Describe pharmacokinetics and pharmacodynamics, and explain why both matter when developing a drug
@@ -5277,7 +5277,7 @@ SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plant
 SRC: OpenStax, Biology 2e, section 30.3 "Roots": root hairs increase the surface area for absorbing water and minerals | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-3-roots
 
 ## Anaemia, thalassaemia and sickle cell disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Red blood cells carry oxygen to every tissue, so when they are too few, too small or the wrong shape, the whole body suffers. This lesson covers the main types of anaemia and their causes, two inherited red cell disorders, and how blood tests confirm iron deficiency.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe anaemia and the anaemias caused by a lack of iron, vitamin B12 or folate
@@ -5344,7 +5344,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 
 SRC: OpenStax, Anatomy and Physiology 2e, section 18.3 "Erythrocytes": anaemias, including iron deficiency, pernicious anaemia, sickle cell disease and thalassaemia | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
 
 ## Lymphomas
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Lymphocytes defend the body, but they can also become cancerous. This lesson covers what a lymphoma is and how it shows itself, the differences between Hodgkin's and non-Hodgkin's lymphoma, and how lymphomas are diagnosed and treated.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe what a lymphoma is and its main symptoms
@@ -5409,7 +5409,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 
 SRC: OpenStax, Anatomy and Physiology 2e, section 18.4 "Leukocytes and Platelets": lymphoma as a cancer of lymphocytes, including Hodgkin and non-Hodgkin lymphoma | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets
 
 ## Nutrient deficiency diseases in humans
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A diet can be large enough and still make someone ill if it lacks the right nutrients. This lesson covers what happens when macronutrients run short, up to starvation, how a lack of vitamin C causes scurvy and gum disease, and how a lack of iron causes iron deficiency anaemia.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain how an unbalanced diet or a lack of macronutrients can lead to malnutrition and starvation
@@ -5477,7 +5477,7 @@ SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, sect
 SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, section 1.2.1 "Disorders and diseases" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 
 ## Transpiration
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A large tree can lose hundreds of litres of water in a day, almost all of it as water vapour from its leaves. This lesson explains transpiration and how it pulls water up the plant, how temperature, humidity, air movement and light intensity change its rate, and how to measure the rate with a potometer.
 LV: GCSE · Foundation and Higher
 O: Describe the process of transpiration and the transpiration stream
@@ -5598,7 +5598,7 @@ SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plant
 SRC: OpenStax, Biology 2e, section 30.4 "Leaves": stomata and guard cells control gas exchange and water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
 
 ## Allergies, asthma and anaphylaxis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: For most people a peanut or a cloud of pollen is harmless, but for some it sets off sneezing, wheezing or even a life-threatening collapse. This lesson explains how the immune system overreacts to allergens, and how that overreaction causes allergic asthma, anaphylaxis and dermatitis.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Define allergy and allergen, and explain how sensitisation and mast cells cause an allergic reaction
@@ -5678,7 +5678,7 @@ SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System": hype
 SRC: NHS, "Anaphylaxis": symptoms and emergency treatment with adrenaline | secondary | 2026-12-08 | https://www.nhs.uk/conditions/anaphylaxis/
 
 ## Urinalysis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A single urine sample can hint at diabetes, a kidney infection or liver disease. This lesson explains what clinicians look for in urine: its colour and clarity, the results of a dipstick test, and what can be seen under a microscope.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Describe how the colour and clarity of urine are used as visual indicators
@@ -5747,7 +5747,7 @@ SRC: Pearson BTEC National, Applied Human Biology specification, Unit 7, content
 SRC: OpenStax, Anatomy and Physiology 2e, section 25.1 "Physical Characteristics of Urine": colour, clarity, pH and specific gravity | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-physical-characteristics-of-urine
 
 ## Implications of disease diagnosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A diagnosis is more than a name for an illness. It changes what happens to the patient, their family, the health service and wider society. This lesson explains why a correct and timely diagnosis matters, and what it means for prognosis, quality of life and the use of health service resources.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Explain why correct and timely diagnosis and treatment are important
@@ -5810,7 +5810,7 @@ SRC: Pearson BTEC National, Applied Human Biology specification, Unit 7, content
 SRC: NHS, "NHS screening": benefits and risks of screening, including false results | secondary | 2026-12-08 | https://www.nhs.uk/conditions/nhs-screening/
 
 ## Cancer screening and early detection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most people who die of cancer die because it has spread. This lesson explains why finding a cancer early makes survival far more likely, and how screening programmes and self-checks find breast, cervical, testicular and skin cancers before they spread.
 LV: GCSE · Foundation and Higher
 O: Explain why early detection improves the survival rate of cancer patients
@@ -5872,7 +5872,7 @@ SRC: CCEA, GCSE Biology specification, Unit 3, section 3.2 on cancer and early d
 SRC: NHS, "NHS screening": screening programmes offered in the UK | secondary | 2026-12-08 | https://www.nhs.uk/conditions/nhs-screening/
 
 ## Preventative health care
-TIER: AI-checked
+TIER: Expert-reviewed
 S: It is better to stop a disease happening than to treat it. This lesson explains what preventative health care aims to do, the three levels of prevention, and the main strategies used: vaccination, screening and testing, health education and lifestyle change.
 LV: Level 3 · Cambridge Advanced National Human Biology
 O: Explain the aims of preventative health care
@@ -5989,7 +5989,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The h
 SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": energy from food, and storage of excess energy as fat | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-2-nutrition-and-energy-production
 
 ## A balanced diet
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body needs more than just energy from food: it needs raw materials to grow and repair, and small amounts of substances that keep cells and organs working. A balanced diet provides all of these in the right amounts. This lesson covers the main components of a diet and what each does, and the health problems caused by eating too much sugar, fat and salt.
 LV: GCSE · Foundation and Higher
 O: Describe the components of a balanced diet and the function of each
@@ -6137,7 +6137,7 @@ SRC: AQA, GCSE Biology (8461) Required practical handbook, "Enzymes": continuous
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH outside an optimal range affect the active site, and extreme pH can denature enzymes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 ## Diagnosing by sound and X-ray
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some of the most useful clues about the inside of the body can be gathered without a single cut. A practitioner with a stethoscope can listen to the heart, lungs and gut, and a low-dose X-ray of the breast can show a tumour long before it can be felt. This lesson looks at how these two techniques work, what they reveal, and where they fall short.
 LV: Level 3 · Applied human biology
 O: Describe how a practitioner uses auscultation to assess the heart, lungs and gut, and what the sounds can reveal
@@ -6214,7 +6214,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 19.3 "Cardiac Cycle": heart so
 SRC: NHS, "Breast cancer screening" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/breast-screening-mammogram/
 
 ## Joints as levers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every time you nod, stand on tiptoe or lift a cup, your skeleton is working as a set of levers. Bones are the rigid bars, joints are the pivots and muscles supply the pull. Sorting a movement into a first, second or third order lever explains why some movements are strong and others are fast.
 LV: A level
 O: Describe how bones, joints and muscles act together as a lever
@@ -6278,7 +6278,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 11.1 "Interactions of Skeletal
 SRC: OpenStax, College Physics 2e, section 9.6 "Forces and Torques in Muscles and Joints" | secondary | 2026-12-08 | https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints
 
 ## Colon cancer and inflammatory bowel disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The large intestine absorbs water and forms faeces, and two common long-term conditions can affect it. This lesson explains how colon cancer develops from a small growth in the bowel lining, what happens in the inflammatory bowel diseases Crohn's disease and ulcerative colitis, how both are diagnosed, and how they are treated.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how colon cancer develops, its risk factors, symptoms, diagnosis and treatment
@@ -6332,7 +6332,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Bowel cancer": symptoms include blood in the poo, a change in bowel habit and tummy pain; it is diagnosed with tests such as a colonoscopy, and treated with surgery, chemotherapy and radiotherapy | secondary | 2026-12-08 | https://www.nhs.uk/conditions/bowel-cancer/
 
 ## Disorders of the immune system
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The immune system protects the body by attacking things it recognises as foreign. This lesson explains how acquired problems with the immune system impair its ability to defend the body against harmless substances, infections or its own 'self' cells: when it overreacts to harmless substances in allergies and asthma, when it attacks the body's own cells in autoimmune disease, and when it attacks a transplanted organ that the patient needs.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain how allergies and asthma result from the immune system overreacting to harmless substances
@@ -6385,7 +6385,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Allergies": an allergy is the immune system reacting to a usually harmless substance such as pollen or food; anaphylaxis is a severe reaction needing an adrenaline auto-injector | secondary | 2026-12-08 | https://www.nhs.uk/conditions/allergies/
 
 ## Analysing cell and tissue specimens
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many diagnoses depend on looking at a patient's cells or tissues in a laboratory. This lesson describes three main kinds of specimen: samples taken to screen healthy people, such as for bowel cancer; fluids drawn out with a needle, such as cerebrospinal fluid and amniotic fluid; and pieces of tissue removed by surgery to identify a disease.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe how specimens are used in bowel cancer screening and how aspirates such as cerebrospinal fluid and amniotic fluid are collected and analysed
@@ -6436,7 +6436,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 7 | sta
 SRC: NHS, "Amniocentesis": a fine needle removes a sample of amniotic fluid, guided by ultrasound, to test the baby's cells for conditions such as Down's syndrome; there is a small risk of miscarriage | secondary | 2026-12-08 | https://www.nhs.uk/conditions/amniocentesis/
 
 ## Diagnostic devices and reagent strips
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Doctors and patients use many tests and devices to find out what is happening inside the body. This lesson explains how reagent strips detect substances in urine and blood, how electronic monitoring devices record body signals, and how scored rating scales are used to measure the symptoms of a disorder such as Parkinson's disease.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain how reagent strips and electronic monitoring devices work
@@ -6528,7 +6528,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Parkinson's disease": there is no single test for Parkinson's; diagnosis is based on symptoms, medical history and examination by a specialist | secondary | 2026-12-08 | https://www.nhs.uk/conditions/parkinsons-disease/
 
 ## Biomedical specimens and tissue samples
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A test result is only as good as the specimen it was done on. This lesson covers how specimens are obtained, labelled, handled, transported and stored safely in biomedical laboratories, and how tissue samples are collected and prepared so that their structure can be seen under a microscope.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how biomedical specimens are obtained, handled, transported and stored safely
@@ -6599,7 +6599,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Biopsy": a sample of cells is removed for examination, by methods including a needle biopsy or surgical removal of a lump, and studied under a microscope | secondary | 2026-12-08 | https://www.nhs.uk/conditions/biopsy/
 
 ## Antenatal tests: urine and ultrasound
-TIER: AI-checked
+TIER: Expert-reviewed
 S: During pregnancy, routine tests check that mother and baby are well. This lesson explains how a urine test can give early warning of pre-eclampsia, and how ultrasound scans are used to measure the size of the foetus and assess its growth.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain why urine is tested for protein in pregnancy, and what pre-eclampsia is
@@ -6663,7 +6663,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Pre-eclampsia": it causes high blood pressure and protein in urine, usually after 20 weeks; blood pressure and urine are checked at antenatal appointments, and the baby may need to be delivered early | secondary | 2026-12-08 | https://www.nhs.uk/conditions/pre-eclampsia/
 
 ## Brain surgery after injury
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some brain injuries and long-term disorders can only be treated by operating on the brain. This lesson explains why brain surgery is so specialised, the main approaches surgeons use, and the other factors that affect how well a patient recovers.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain why brain surgery is highly specialised and describe the main surgical approaches
@@ -6754,7 +6754,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Brain tumours": surgery to remove a tumour usually involves a craniotomy, in which a flap of skull is temporarily removed to reach the brain | secondary | 2026-12-08 | https://www.nhs.uk/conditions/brain-tumours/
 
 ## Collecting and preparing cell samples
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many conditions are diagnosed by looking at individual cells rather than whole pieces of tissue. This lesson explains how cell samples are collected from different parts of the body, and how they are fixed and stained so they can be seen clearly under a microscope.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how cell samples are collected from different parts of the body
@@ -6806,7 +6806,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: OpenStax, Microbiology, section 2.4 "Staining Microscopic Specimens": specimens are fixed to preserve them and attach them to the slide, then stained to add contrast so structures can be seen | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens
 
 ## Antenatal care
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Antenatal care is the support pregnant women receive to keep them and their babies healthy. This lesson describes the main parts of that care, from appointments and screening to supplements, vaccinations, lifestyle advice and mental health support, and explains how each one helps.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how antenatal appointments and screening monitor the health of mother and foetus
@@ -6910,7 +6910,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Spina bifida": taking folic acid before conception and in early pregnancy lowers the risk of neural tube defects such as spina bifida | secondary | 2026-12-08 | https://www.nhs.uk/conditions/spina-bifida/
 
 ## Traumatic brain injury
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A blow to the head can damage the brain in ways that last. This lesson explains how external forces injure the brain, from bruising to tearing and swelling, and the physical, cognitive, emotional and behavioural effects that can follow.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the causes of traumatic brain injury and how the brain is damaged
@@ -6962,7 +6962,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Head injury and concussion": head injuries are common from falls, accidents and sport; concussion can cause headache, dizziness and confusion, and severe injuries need emergency care | secondary | 2026-12-08 | https://www.nhs.uk/conditions/head-injury-and-concussion/
 
 ## Mental health disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Mental health disorders affect how people think, feel and behave. This lesson describes the main types, including Alzheimer's disease, anxiety and mood disorders, psychotic and personality disorders, and addiction, then looks in detail at post-traumatic stress disorder.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the main types of mental health disorder
@@ -7044,7 +7044,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 5 | sta
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Unit F204 topic area 1 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 
 ## Autoimmune diseases and arthritis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Sometimes the immune system attacks the body's own tissues. This lesson explains how the immune system normally tells self from non-self and what goes wrong in autoimmune disease, then uses rheumatoid arthritis as a named example.
 LV: A level · OCR Biology A
 O: Explain the term autoimmune disease in terms of self and non-self antigens
@@ -7096,7 +7096,7 @@ SRC: OCR, A Level Biology A (H420) specification, section 4.1.1 | standard | 202
 SRC: NHS, "Rheumatoid arthritis": an autoimmune condition in which the immune system attacks the cells lining the joints, causing pain, swelling and stiffness; it is treated with medicines and physiotherapy | secondary | 2026-12-08 | https://www.nhs.uk/conditions/rheumatoid-arthritis/
 
 ## Nervous system disorders and motor neurone disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When neurones are damaged, the effects can show up anywhere: in movement, memory, speech or even breathing. This lesson looks at how disorders of the nervous system change the body's physiology, focusing on motor neurone disease, its causes and its effects.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how disorders of the nervous system change the physiology of the body
@@ -7180,7 +7180,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "Motor neurone disease" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/motor-neurone-disease/
 
 ## Eating, impulse-control and addiction disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Eating, buying, gambling and drinking all activate the brain's reward system. For some people, these behaviours get out of control. This lesson describes eating disorders, impulse-control disorders and addiction disorders, their effects on the body and how the brain is involved.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the main eating disorders and their effects on the body
@@ -7285,7 +7285,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, unit 4: atta
 SRC: OpenStax, Anatomy and Physiology 2e, section 10.2 "Skeletal Muscle": connective tissue layers of a muscle join to form a tendon or aponeurosis that attaches it to bone | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle
 
 ## Scanning the digestive system
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Pain, bleeding or weight loss can point to a problem somewhere in the gut, but the gut is long, folded and hidden inside the body. This lesson covers three ways doctors look inside it, endoscopy, ultrasound and MRI, and weighs up what each is good and bad at when diagnosing and monitoring gastrointestinal disorders.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how endoscopy lets doctors see inside the gut and take tissue samples
@@ -7347,7 +7347,7 @@ SRC: NHS, "Endoscopy": a long thin tube with a light and camera is used to look 
 SRC: NHS, "MRI scan": MRI uses strong magnetic fields and radio waves to produce detailed images of the inside of the body | secondary | 2026-12-08 | https://www.nhs.uk/conditions/mri-scan/
 
 ## Psychotic disorders and dementia
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some brain disorders change how a person sees the world, how their mood swings, or how well they remember. This lesson covers schizophrenia and bipolar disorder, in which a person can lose touch with reality, and dementia, in which brain cells are gradually lost, with their signs, likely causes and treatments.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe psychosis and the symptoms, causes and treatment of schizophrenia
@@ -7457,7 +7457,7 @@ SRC: NHS, "Schizophrenia": symptoms include hallucinations, delusions and disord
 SRC: NHS, "Bipolar disorder": episodes of mania and depression, often treated with mood stabilisers such as lithium | secondary | 2026-12-08 | https://www.nhs.uk/conditions/bipolar-disorder/
 
 ## Medical technology and sport
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An athlete with a torn knee ligament can be back training within months, and a runner who has lost a leg can race on a carbon-fibre blade. This lesson covers how keyhole surgery repairs injured joints with less damage than open surgery, and how prostheses let people with injuries and disabilities take part in sport.
 LV: A level · Pearson Edexcel Biology A (Salters-Nuffield)
 O: Describe keyhole surgery and explain why it speeds recovery from sports injuries
@@ -7589,7 +7589,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "Abdominal aortic aneurysm": symptoms, risk factors, screening and treatment | secondary | 2026-12-08 | https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/
 
 ## Monitoring biomarkers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Doctors cannot see inside your cells, but they can measure what your body puts into your blood, urine and saliva. This lesson covers the biomarkers that are monitored, the techniques used to sample them, the strengths and weaknesses of each technique, and how similar techniques track a pregnancy.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe common biomarkers and the blood, urine and saliva tests used to monitor them
@@ -7702,7 +7702,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "Blood tests": what blood tests are used for and what happens | secondary | 2026-12-08 | https://www.nhs.uk/conditions/blood-tests/
 
 ## Environmental and occupational effects on fertility
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Fertility depends not only on hormones and anatomy but also on what people are exposed to at home and at work. This lesson covers lifestyle and environmental factors that lower fertility, hazards in the workplace and how a reproductive health plan reduces them, and the impact of being told you have a fertility problem.
 LV: Level 3 · Cambridge Advanced National
 O: Describe how lifestyle and environmental factors can reduce fertility
@@ -7876,7 +7876,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 8, infe
 SRC: NHS, Infertility | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/
 
 ## Complications of pregnancy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most pregnancies go smoothly, but some develop complications that need to be found early. This lesson covers ectopic and multiple pregnancies, gestational diabetes, pre-eclampsia and premature birth: their key features, and how medical information is used to diagnose them.
 LV: Level 3 · Cambridge Advanced National
 O: Describe ectopic and multiple pregnancies and how they are diagnosed
@@ -7945,7 +7945,7 @@ SRC: NHS, "Ectopic pregnancy": the embryo usually implants in a fallopian tube a
 SRC: NHS, "Pre-eclampsia": high blood pressure and protein in the urine after 20 weeks, checked at antenatal appointments | secondary | 2026-12-08 | https://www.nhs.uk/conditions/pre-eclampsia/
 
 ## Nutrients, deficiency and food preservation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A healthy diet supplies energy, building materials and small amounts of vitamins and minerals. This lesson explains what each nutrient does and where it comes from, how energy in food is measured and used in special diets, how a lack of vitamin D causes rickets, and how canning keeps food safe to eat.
 LV: Level 3 · BTEC National
 O: Describe the sources and roles of the nutrients in a balanced diet, including water, fibre, vitamins and minerals
@@ -8251,7 +8251,7 @@ SRC: WJEC, A level Biology specification, section B, statements on Haversian sys
 SRC: OpenStax, Anatomy and Physiology 2e, sections 6.3 "Bone Structure" (osteons) and 7.3 "The Vertebral Column" | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column
 
 ## Medical diagnosis and the biomedical laboratory
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most diagnoses start with a conversation, not a test. This lesson follows the stages of diagnosis from the medical history and physical examination to biopsies, and explains what each biomedical science discipline in the laboratory contributes.
 LV: Level 3 · Cambridge Advanced National
 O: Describe how taking a medical history and carrying out a physical examination begin a diagnosis
@@ -8368,7 +8368,7 @@ SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, topi
 SRC: NHS, "Biopsy" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/biopsy/
 
 ## Blood, tissue and urine analysis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A few millilitres of blood, a thin slice of tissue and a urine sample can between them reveal anaemia, cancer, diabetes and kidney disease. This lesson explains the principles of haematology, histology and cytology, and how to carry out and interpret simple urinalysis.
 LV: Level 3 · BTEC National
 O: Explain the principles of haematology and how a full blood count is used in medical diagnosis
@@ -8430,7 +8430,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 
 SRC: OpenStax, Anatomy and Physiology 2e, section 18.1 "An Overview of Blood" | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood
 
 ## Health checks before and during pregnancy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some of the most important decisions for a baby's health are made before many people even know they are pregnant. This lesson explains why folic acid is recommended before and during early pregnancy, and how blood tests screen for chromosomal abnormalities in the baby.
 LV: Level 3 · Cambridge Advanced National
 O: Explain why folic acid supplements are recommended before and during early pregnancy
@@ -8487,7 +8487,7 @@ SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, topi
 SRC: NHS, "Vitamins, supplements and nutrition in pregnancy" | secondary | 2026-12-08 | https://www.nhs.uk/pregnancy/keeping-well/vitamins-supplements-and-nutrition/
 
 ## Biological causes of mental ill health
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Low mood, anxiety or confusion can sometimes be traced to a gland, a medicine or an illness elsewhere in the body. This lesson explains how physical medical conditions, the side effects of prescribed medication and changes in hormone levels can cause or contribute to mental health conditions.
 LV: Level 3 · BTEC National
 O: Explain how biological medical conditions can cause symptoms of mental ill health
@@ -8549,7 +8549,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 
 SRC: NHS, "Underactive thyroid (hypothyroidism)" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/
 
 ## Calculating BMI and using growth charts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Health workers track body size to spot problems early, from a child who is not growing to an adult at risk from obesity. This lesson explains why individuals are monitored, how body mass index is calculated, and how average BMI charts and growth charts are used to compare one person with a population.
 LV: Level 3 · Cambridge Advanced National
 O: Explain why individuals need to be monitored, and calculate body mass index
@@ -8651,7 +8651,7 @@ SRC: Pearson Edexcel GCSE (9–1) Biology (1BI0) specification, topic 2.8 | stan
 SRC: Royal College of Paediatrics and Child Health, "UK-WHO growth charts" | secondary | 2026-12-08 | https://www.rcpch.ac.uk/resources/growth-charts
 
 ## Staining and microscopy of cytology samples
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cytology looks at single cells, rather than whole tissues, to spot disease. This lesson covers how a cell sample is mounted and stained in a school laboratory, how normal cells and abnormal ones are recognised with a light microscope, and how cytology samples are disposed of safely.
 LV: Level 3 · Cambridge Advanced National
 O: Prepare, mount and stain a cytology sample using stains available to schools
@@ -8734,7 +8734,7 @@ SRC: NHS, "Cervical screening" | secondary | 2026-12-08 | https://www.nhs.uk/con
 SRC: NHS, "Cervical screening" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/cervical-screening/
 
 ## Collecting urine samples for urinalysis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A urine test is only as good as the sample it is done on. This lesson explains why the genitals are cleaned and a sterile container is used, why a mid-stream sample is collected, and how samples are labelled and stored so that urinalysis gives reliable results.
 LV: Level 3 · BTEC National
 O: Explain why the genitalia should be cleaned and a sterile collection vessel used before a urine sample is collected
@@ -8862,7 +8862,7 @@ SRC: Eduqas GCE A level Biology specification, Component 3 Option B "Musculoskel
 SRC: WJEC GCE AS and A level Biology specification, Unit 4 Option B "Musculoskeletal anatomy" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Muscular disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Muscles can fail because of a faulty gene, gradual wear and degeneration, or a sudden injury. This lesson looks at Duchenne muscular dystrophy, degenerative problems such as tendinosis, muscle fatigue and loss of strength, and sprains caused by accidents.
 LV: Level 3 · BTEC National
 O: Describe Duchenne muscular dystrophy as a genetic muscular disorder and explain how it damages muscle fibres
@@ -8921,7 +8921,7 @@ SRC: NHS, "Muscular dystrophy" | secondary | 2026-12-08 | https://www.nhs.uk/con
 SRC: NHS, "Sprains and strains" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/sprains-and-strains/
 
 ## Clinical blood tests and blood typing
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A small sample of blood can reveal anaemia, infection, inflammation or an immune system attacking the body, and it decides which blood a patient can safely receive. This lesson covers the full blood count, tests for autoantibodies and C-reactive protein, and ABO and Rhesus blood typing.
 LV: Level 3 · BTEC National
 O: Describe what a full blood count measures and how results are compared with reference ranges
@@ -9049,7 +9049,7 @@ SRC: WJEC Eduqas, A level Biology specification, section B "Musculo-skeletal ana
 SRC: OpenStax, Anatomy and Physiology 2e, section 9.1 "Classification of Joints" | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints
 
 ## Cell injury and necrosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cells can be harmed by too little oxygen, physical damage, poisons and infection. This lesson explains the mechanisms by which injury disturbs a cell, when the damage can still be reversed, and the health consequences when cells die.
 LV: Level 3 · BTEC National
 O: Describe the main causes of cell and tissue injury, including ischaemia, hypoxia, anoxia and trauma
@@ -9097,7 +9097,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, Unit 
 SRC: NHS, "Gangrene" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/gangrene/
 
 ## Vaginal candidiasis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Not all infections are caused by bacteria or viruses. Vaginal thrush is caused by a yeast that normally lives harmlessly in the body. This lesson explains why it overgrows and what its signs are, then how it is diagnosed, treated and prevented.
 LV: Level 3 · Cambridge Advanced National
 O: Describe the cause, risk factors and symptoms of vaginal candidiasis
@@ -9142,7 +9142,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "Thrush in men and women" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/thrush-in-men-and-women/
 
 ## Managing kidney disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some kidney diseases cannot be cured, but people with them can still live long, active lives. This lesson looks at two kidney diseases and how they are managed.
 LV: Level 3 · Cambridge Advanced National
 O: Describe the causes and effects of nephritis and polycystic kidney disease
@@ -9185,7 +9185,7 @@ SRC: OCR Cambridge Advanced National Human Biology (H049) specification, topic 2
 SRC: NHS, "Dialysis" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/dialysis/
 
 ## Diagnosing and treating mental health problems
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Mental health problems are common, and their causes are often social as well as biological. This lesson covers how they are diagnosed, why patients are referred on, and treatments including electroconvulsive therapy.
 LV: Level 3 · Cambridge Advanced National
 O: Describe how healthcare professionals diagnose mental health problems
@@ -9255,7 +9255,7 @@ SRC: Pearson BTEC National in Applied Human Biology specification, Unit 5 | stan
 SRC: NHS, "Electroconvulsive therapy (ECT)" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/electroconvulsive-therapy/
 
 ## Interpreting BMI charts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Body mass index (BMI) is one of the quickest ways to screen someone for being under- or overweight. This lesson shows how to read a BMI chart, which ranges count as underweight, normal, overweight and obese, and why a BMI result must be interpreted with care.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Read a BMI chart and recall the normal BMI range of 18.5 to 25
@@ -9318,7 +9318,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, Unit 
 SRC: NHS, "Obesity": BMI ranges, waist measurement and lower thresholds for some ethnic groups | secondary | 2026-12-08 | https://www.nhs.uk/conditions/obesity/
 
 ## Urine tests and what they show
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A urine sample is cheap, painless and full of information about the kidneys, blood sugar, infection and hydration. This lesson covers the normal results for the key indicators in urine, when a visual, chemical or microscope test is the right choice, and what can make a result misleading.
 LV: Level 3 · BTEC National Applied Human Biology
 O: State the normal findings for the key indicators in urine and what abnormal results may suggest
@@ -9389,7 +9389,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, Unit 
 SRC: OpenStax, Anatomy and Physiology 2e, section 25.2 "Physical Characteristics of Urine": colour, pH, specific gravity and urinalysis | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-physical-characteristics-of-urine
 
 ## Perceived and actual health risks
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many people fear flying more than driving, and worry about rare food scares while eating a diet that quietly raises their chance of heart disease. This lesson explains how the risk a person feels can differ from the risk the data show, why diet and other lifestyle risks are often underestimated, and how to compare risks fairly.
 LV: A level · Pearson Biology A (9BN0)
 O: Distinguish perceived risk from actual risk, and say how actual risk is measured
@@ -9451,7 +9451,7 @@ SRC: Pearson, GCE A Level Biology A (9BN0) specification, Topic 1 section 1.15 o
 SRC: Pearson, GCE AS Level Biology A (8BN0) specification, Topic 1 section 1.15 on perceived and actual risks | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930908_GCE2015_AS_BioA_spec.pdf
 
 ## Public health initiatives and lifestyle-related disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Smoking is banned in pubs, sugary drinks carry a levy, and adults over 40 are invited for a health check. These are public health initiatives: organised action to prevent disease across a whole population. This lesson looks at how such initiatives tackle lifestyle-related conditions and how to judge whether they work.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Describe the aims and main types of public health initiative
@@ -9623,7 +9623,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, Asthma | secondary | 2026-12-07 | https://www.nhs.uk/conditions/asthma/
 
 ## Disorders affecting posture
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A healthy spine curves gently, but some conditions bend it too far or in the wrong direction. This lesson names common posture disorders, what causes them and how they are treated.
 LV: A level · Year 1 and 2
 O: Describe disorders that affect posture and their causes
@@ -9706,7 +9706,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: Wikipedia, Basal metabolic rate | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Basal_metabolic_rate
 
 ## The liver as a store
-TIER: AI-checked
+TIER: Expert-reviewed
 S: After a meal, the liver acts like a warehouse, holding supplies until the body needs them. This lesson describes what the liver stores and why.
 LV: Level 3 · Cambridge Advanced National Human Biology
 O: Describe the carbohydrate store in the liver
@@ -9782,7 +9782,7 @@ SRC: Pearson, BTEC National Applied Human Biology specification, Unit 8 | standa
 SRC: Wikipedia, Germ layer | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Germ_layer
 
 ## Stomach ulcers and stomach cancer
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A burning pain in the upper abdomen was once blamed on stress and spicy food. This lesson covers what really causes stomach ulcers, how the same causes can contribute to stomach cancer, and how both are diagnosed and treated.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the causes, symptoms and treatment of stomach ulcers
@@ -9836,7 +9836,7 @@ SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, unit
 SRC: NHS, Stomach ulcer | secondary | 2026-12-08 | https://www.nhs.uk/conditions/stomach-ulcer/
 
 ## Bone marrow failure
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Bone marrow makes all of the body's blood cells, so when it fails, the whole body is affected. This lesson covers the causes of bone marrow failure, the effects of having too few red cells, white cells and platelets, and how it is treated.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the causes of bone marrow failure
@@ -9889,7 +9889,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 
 SRC: NHS, Aplastic anaemia | secondary | 2026-12-08 | https://www.nhs.uk/conditions/aplastic-anaemia/
 
 ## Where bacteria normally live and taking swabs
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body carries trillions of bacteria, and most of them do no harm. This lesson covers where bacteria normally live on and in the human body, and how a swab is taken with aseptic technique so a sample can be grown and studied.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the places in the human body where bacteria normally live
@@ -9936,7 +9936,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, uni
 SRC: Wikipedia, Human microbiome | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Human_microbiome
 
 ## Infection risks from donated blood
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A blood transfusion can save a life, but blood that carries a virus or bacterium can also pass infection to the person who receives it. This lesson explains how blood products become contaminated and how the risk is reduced.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the infections that can be spread through contaminated blood products
@@ -10026,7 +10026,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, module 
 SRC: Wikipedia, Blood donation | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Blood_donation
 
 ## How inhalers treat asthma
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An asthma attack makes the airways narrow so that breathing becomes hard. Two kinds of drug are breathed in through inhalers, one to open the airways fast and another to calm them over the long term. This lesson explains how beta agonists and steroids work.
 LV: A level
 O: Explain how a beta agonist reliever inhaler opens the airways
@@ -10068,7 +10068,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, module 
 SRC: Wikipedia, Asthma | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Asthma
 
 ## Artificial organs: advantages and drawbacks
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When an organ fails, a machine or device can sometimes do its work. This lesson looks at examples of artificial organs and weighs up the advantages and drawbacks of using them instead of a donor organ.
 LV: Level 3 · Cambridge Advanced National
 O: Describe examples of artificial organs and what they replace
@@ -10224,7 +10224,7 @@ SRC: Pearson, Edexcel A level Biology A (9BN0) specification, Topic 4 "Plant str
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": xylem, phloem sieve-tube elements, companion cells | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
 
 ## Body mass index, waist-hip ratio and type 2 diabetes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Doctors use simple body measurements to judge whether someone's weight puts their health at risk. This lesson shows how to work out body mass index and waist-hip ratio, and how to evaluate the link between body mass and type 2 diabetes.
 LV: GCSE · Pearson Edexcel
 O: Calculate body mass index (BMI) and waist-hip ratio
@@ -10274,7 +10274,7 @@ SRC: Pearson Edexcel, GCSE (9-1) Biology (1BI0) specification, topic 7 "Animal c
 SRC: NHS, Type 2 diabetes | secondary | 2026-12-07 | https://www.nhs.uk/conditions/type-2-diabetes/
 
 ## Melanoma skin cancer
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Skin cancer is the most common cancer in many countries, and most of it is linked to sunlight. This lesson covers how ultraviolet light can turn pigment cells into a tumour, how melanoma is spotted, and how it is treated and prevented.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain how ultraviolet radiation can lead to melanoma
@@ -10336,7 +10336,7 @@ SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, sect
 SRC: NHS, Melanoma skin cancer | standard | 2026-12-08 | https://www.nhs.uk/conditions/melanoma-skin-cancer/
 
 ## Postnatal checks for mother and baby
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Care does not stop when a baby is born. Around six weeks later, both the baby and the mother are checked to catch problems early and to offer support. This lesson covers why postnatal checks matter, what is checked in the baby, and what is checked in the mother.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Explain why postnatal checks are offered to mothers and babies
@@ -10402,7 +10402,7 @@ SRC: Pearson BTEC National in Applied Human Biology specification, Unit 8 "Human
 SRC: NHS, Your 6-week postnatal check | standard | 2026-12-08 | https://www.nhs.uk/pregnancy/labour-and-birth/after-the-birth/your-6-week-postnatal-check/
 
 ## Cystic fibrosis and its effects on body systems
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A single faulty gene can disturb the lungs, the gut and the reproductive system at once. This lesson explains how a mutation in the CFTR gene changes a membrane protein, why mucus becomes thick, and how that affects gas exchange, digestion and fertility.
 LV: A level · Pearson Edexcel Biology A
 O: Explain how a mutation in the CFTR gene produces a faulty channel protein and thick mucus
@@ -10459,7 +10459,7 @@ SRC: Pearson Edexcel A level Biology A (9BN0) specification, Topic 2 "Genes and 
 SRC: NHS, Cystic fibrosis | standard | 2026-12-08 | https://www.nhs.uk/conditions/cystic-fibrosis/
 
 ## The blood clotting cascade
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A small cut stops bleeding within minutes, because your blood turns from a liquid into a solid plug exactly where it is needed. This lesson follows the chain of events that forms a clot, explains why a chain of enzymes, each switching on the next, works so fast, and shows what happens when one link in that chain is missing or blocked.
 LV: A level · OCR Biology B
 O: Describe the sequence of events in blood clotting, from the platelet plug to the fibrin mesh
@@ -10540,7 +10540,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H422 specification, section 2.1 
 SRC: OpenStax, Anatomy and Physiology 2e, section 18.5 "Hemostasis": vascular spasm, platelet plug, coagulation cascade, prothrombin to thrombin, fibrinogen to fibrin, calcium and vitamin K, haemophilia, anticoagulants | secondary | 2026-12-10 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis
 
 ## Genetically modified starch potatoes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Potato starch is not only food: it is used to make paper, glue and textiles. But ordinary potato starch is a mixture of two molecules, and industry wants only one. This lesson explains the two parts of starch, how the company BASF modified a potato called Amflora to make just one of them, and the arguments for and against growing it.
 LV: Level 3 · IB Diploma Programme Biology
 O: Describe the structure of amylose and amylopectin, and explain why industry wants starch that is mostly amylopectin
@@ -10602,7 +10602,7 @@ SRC: International Baccalaureate, Diploma Programme Biology SL, Paper 3, questio
 SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": starch as a glucose polymer, amylose with 1,4 linkages, amylopectin branched with 1,6 linkages | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
 
 ## Cyclins and control of the cell cycle
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A cell must not divide before it has copied its DNA, and it must not copy its DNA twice. This lesson explains how proteins called cyclins keep the stages of the cell cycle in the right order: how their concentrations rise and fall, how they switch on enzymes called cyclin-dependent kinases, and what can happen when this control fails.
 LV: Level 3 · IB Diploma Programme Biology
 O: Describe the stages of the cell cycle and how the concentration of cyclins changes through it
@@ -10663,7 +10663,7 @@ SRC: International Baccalaureate, Diploma Programme Biology SL, Paper 3, questio
 SRC: OpenStax, Biology 2e, section 10.3 "Control of the Cell Cycle": cyclins and cyclin-dependent kinases regulate progression through the cell cycle | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle
 
 ## Gibberellins and plant growth
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A dry barley grain can sit unchanged for months, but once it soaks up water it starts to grow within days. This lesson explains how the plant hormone gibberellin switches on germination by making the seed produce amylase to break down its starch store, how gibberellin makes stems grow taller, and how to investigate the effect of gibberellin in the lab.
 LV: A level · AS and A level
 O: Explain how gibberellin controls germination in cereal seeds by switching on the production of amylase
@@ -10725,7 +10725,7 @@ SRC: WJEC, GCE AS and A Level Biology specification, "Plant responses": the effe
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses": gibberellins promote stem elongation and seed germination | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
 ## Chemical tests for hydrogen and potassium ions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Urine, blood and stomach fluid all contain dissolved ions, and the amounts of some of them tell a doctor a great deal about a patient. Two important cations are hydrogen ions, which decide how acidic a sample is, and potassium ions, which nerves and the heart depend on. This lesson covers how a laboratory tests for each one and how good each test is.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how to carry out qualitative chemical tests for cations in a sample
@@ -10798,7 +10798,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: Wikipedia, Flame test | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Flame_test
 
 ## Defining health, disease and disorder
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Doctors, nurses and scientists need shared meanings for words like health and disease, or they can't agree on who needs help. This lesson explains how health, wellbeing, disease and disorder are defined, how signs differ from symptoms, and why spotting a disease from signs and symptoms alone can go wrong.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the World Health Organization definition of health and the meaning of wellbeing
@@ -10867,7 +10867,7 @@ SRC: World Health Organization, Constitution | secondary | 2026-12-08 | https://
 SRC: NHS, MRSA | secondary | 2026-12-08 | https://www.nhs.uk/conditions/mrsa/
 
 ## Obsessive-compulsive disorder
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most people double-check that the door is locked now and then. In obsessive-compulsive disorder (OCD), unwanted thoughts and repeated actions take up hours of the day and cause real distress. This lesson covers the symptoms of OCD, what is thought to cause it, and how it is treated.
 LV: Level 3 · BTEC National
 O: Describe the symptoms of obsessive-compulsive disorder
@@ -10931,7 +10931,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 5 | sta
 SRC: NHS, Obsessive compulsive disorder (OCD) | secondary | 2026-12-08 | https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/
 
 ## The neurologist's role in brain care
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When someone has a stroke, seizures or a brain injury, a neurologist is often the doctor who works out what is wrong and leads their care. This lesson explains what neurologists do, from diagnosis to long-term support.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how a neurologist diagnoses brain injuries and disorders
@@ -10983,7 +10983,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: NHS, "Epilepsy: diagnosis" | guidance | 2026-12-10 | https://www.nhs.uk/conditions/epilepsy/diagnosis/
 
 ## Treatment plans for brain injuries and disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Recovering from a brain injury can take months and involve many different people. This lesson explains what goes into a treatment plan, how a drug schedule is planned after brain surgery, and how professionals and non-specialists share information about a patient's personalised plan.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the key components of a treatment plan and how one is created
@@ -11073,7 +11073,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: NICE, "Head injury: assessment and early management" (NG232) | guidance | 2026-12-10 | https://www.nice.org.uk/guidance/ng232
 
 ## Cellular injury, adaptation and repair
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cells are constantly stressed by lack of oxygen, toxins, infection and physical damage. This lesson explains how cells adapt to stress, what happens when they are injured or die, how tissues repair themselves, and why these changes help doctors diagnose disease.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the causes of cell injury and how cells adapt to stress
@@ -11131,7 +11131,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 1 learn
 SRC: NHS, "Biopsy": a small sample of tissue is removed and examined under a microscope to help diagnose a condition | secondary | 2026-12-10 | https://www.nhs.uk/conditions/biopsy/
 
 ## The role of a physiologist
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Physiology is the study of how the body's organ systems work. This lesson explains how physiology is applied, and what physiologists do in hospitals and social care, in wellbeing clinics and in sport.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain what physiology is and how it is applied to human health
@@ -11175,7 +11175,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, phy
 SRC: NHS, "Spirometry": a simple test used to help diagnose and monitor certain lung conditions by measuring how much air you can breathe out in one forced breath | secondary | 2026-12-10 | https://www.nhs.uk/conditions/spirometry/
 
 ## Specialist clinics, support groups and food agencies
-TIER: AI-checked
+TIER: Expert-reviewed
 S: People with long-term disorders need more than a GP. This lesson explains why specialist clinics and nurses exist, how support groups, including slimming groups, help, and what food agencies do to protect health.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain why specialist clinics and specialist nurses are used for particular disorders
@@ -11368,7 +11368,7 @@ SRC: Pearson, A level Biology A (9BN0) specification, Topic 7 "Run for your Life
 SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange" (insects take in air through spiracles into a tracheal system that delivers oxygen directly to the tissues) | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
 
 ## Alcohol, the liver and the foetus
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Drinking a lot of alcohol in a short time puts heavy strain on the liver and on any baby a woman is carrying. This lesson explains how repeated binge drinking damages the liver step by step, and how alcohol that crosses the placenta harms a developing foetus.
 LV: GCSE · Biology
 O: Describe how binge drinking can damage the liver and lead to liver disease
@@ -11417,7 +11417,7 @@ SRC: CCEA, GCSE Biology specification, Unit 3.2 | standard | 2026-12-10 | https:
 SRC: NHS, "Alcohol-related liver disease": heavy drinking causes fatty liver, then alcoholic hepatitis and cirrhosis | secondary | 2026-12-10 | https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/
 
 ## Causes of autoimmune disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In an autoimmune disorder the immune system attacks the body's own cells. No single cause explains why this happens. This lesson describes what autoimmunity is and explains how genes, infection, diet, exercise and the environment can each make it more likely to develop.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe what an autoimmune disorder is and why autoimmunity is said to have multiple causes
@@ -11467,7 +11467,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Coeliac disease": an autoimmune condition in which the immune system attacks the body's own tissues after gluten is eaten | secondary | 2026-12-10 | https://www.nhs.uk/conditions/coeliac-disease/
 
 ## Evaluating treatments for cardiovascular disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Someone with narrowed coronary arteries might be told to change their diet, given tablets to take for the rest of their life, or offered an operation. This lesson describes the three types of treatment and weighs up their benefits, risks and costs, including with data.
 LV: GCSE · Biology
 O: Describe how lifestyle changes, long-term medication and surgery are used to treat cardiovascular disease
@@ -11514,7 +11514,7 @@ SRC: Pearson Edexcel, GCSE Biology (1BI0) specification, Topic 5 | standard | 20
 SRC: NHS, "Coronary heart disease – treatment": lifestyle changes, medicines, angioplasty with stents and bypass surgery | secondary | 2026-12-10 | https://www.nhs.uk/conditions/coronary-heart-disease/treatment/
 
 ## Supporting pregnant women experiencing domestic abuse
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Pregnancy is a time when domestic abuse often begins or gets worse, and antenatal care may be the only contact a woman has with services. This lesson describes the forms and warning signs of abuse in pregnancy and its effects, and explains how professionals meet the needs of a patient who discloses it.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the forms and warning signs of domestic abuse in pregnancy and its effects on mother and foetus
@@ -11563,7 +11563,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NICE, "Domestic violence and abuse: multi-agency working" (PH50): health services should identify, ask about and refer people affected by domestic abuse | secondary | 2026-12-10 | https://www.nice.org.uk/guidance/ph50
 
 ## The light-dependent reaction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
 LV: A level · AS and A level
 O: Describe where the light-dependent reaction happens, and explain photoionisation of chlorophyll
@@ -12111,7 +12111,7 @@ SRC: OpenStax, Biology 2e, section 7.2 "Glycolysis" | secondary | 2026-12-07 | h
 SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen": lactic acid and alcohol fermentation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
 
 ## The link reaction and the Krebs cycle
-TIER: AI-checked
+TIER: Expert-reviewed
 S: With oxygen present, the pyruvate from glycolysis is broken down completely inside mitochondria. This lesson follows pyruvate into the mitochondrial matrix, through the link reaction to acetylcoenzyme A, and round the Krebs cycle, then shows how fats and proteins can be respired too.
 LV: A level · AS and A level
 O: Describe how pyruvate enters the mitochondrion and is converted to acetylcoenzyme A in the link reaction
@@ -12427,7 +12427,7 @@ SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems" | secon
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 01.1: biomass and calorimetry | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
 
 ## Secondary production and farming practices
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Only a small part of the energy in an animal's food ends up as new animal tissue. This lesson shows how to calculate the net production of consumers, why so much energy is lost, and how farmers simplify food webs and reduce respiratory losses to get more food from the same land.
 LV: A level · AS and A level
 O: Calculate the net production of consumers using N = I − (F + R)
@@ -12501,7 +12501,7 @@ SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems": net pr
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.5.2 "Farming techniques" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 
 ## Nutrient cycles and microorganisms
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The nitrogen and phosphorus in your DNA have been used by other organisms many times before. This lesson explains how saprobionts recycle nutrients, follows the bacteria that drive the nitrogen cycle, and shows how the phosphorus cycle and mycorrhizae get phosphate into plants.
 LV: A level · AS and A level
 O: Explain why nutrients must be recycled, and the role of saprobionts in decomposition
@@ -12842,7 +12842,7 @@ SRC: OpenStax, Biology 2e, section 22.3 "Prokaryotic Metabolism": photoautotroph
 SRC: OpenStax, Biology 2e, section 24.1 "Characteristics of Fungi": fungi as heterotrophs that secrete enzymes and absorb nutrients, many acting as saprotrophs | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi
 
 ## Chromatography of chloroplast pigments
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A leaf looks plain green, but its chloroplasts hold several different pigments. This lesson describes the structure of a chloroplast and how to separate its pigments by chromatography, then identify them from their Rf values.
 LV: A level · AS and A level
 O: Describe the ultrastructure of a chloroplast and where its pigments are found
@@ -13022,7 +13022,7 @@ SRC: WJEC, GCSE Biology specification, unit 1 | standard | 2026-12-08 | https://
 SRC: Royal Horticultural Society, "Nutrient deficiencies": symptoms of nitrogen, phosphorus, potassium and magnesium deficiency | guidance | 2026-12-06 | https://www.rhs.org.uk/prevention-protection/nutrient-deficiencies
 
 ## Dehydrogenase activity and redox indicators
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You can't see a hydrogen atom being moved, but you can see a blue dye turn colourless. This lesson explains how artificial hydrogen acceptors such as methylene blue, DCPIP and TTC are used to measure the activity of dehydrogenase enzymes in respiring cells.
 LV: A level · AS and A level
 O: Explain what dehydrogenase enzymes do, and how artificial hydrogen acceptors show their activity
@@ -13089,7 +13089,7 @@ SRC: Eduqas, A level Biology specification, specified practical on dehydrogenase
 SRC: WJEC, AS and A level Biology specification, specified practical on dehydrogenase activity | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## How respiration makes ATP
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A cell makes ATP in respiration in two quite different ways. A few molecules are made directly in reactions that hand a phosphate group to ADP, but most are made by chemiosmosis in the mitochondria, the same mechanism chloroplasts use. This lesson explains both, shows why fats release more energy per gram than sugars or proteins, and uses the respiratory quotient to tell which substrate a cell is using.
 LV: A level · Year 2
 O: Describe how ATP is made by substrate-linked phosphorylation in glycolysis and the Krebs cycle
@@ -13189,7 +13189,7 @@ SRC: Cambridge International, AS and A Level Biology (9700) syllabus, topic 12 e
 SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation": the electron transport chain, chemiosmosis and ATP synthase | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
 
 ## Gross and net primary productivity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Only a small share of the sunlight landing on a field ends up as new plant material that animals can eat. This lesson defines gross and net primary productivity, shows how a plant's own respiration accounts for the difference, and explains why so little of the light energy is captured in the first place.
 LV: A level · Year 2
 O: Define gross primary productivity and net primary productivity, and explain how plant respiration links them
@@ -13322,7 +13322,7 @@ SRC: Cambridge International, AS & A Level Biology (9700) syllabus, topic 13.1 "
 SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis": photosystem II, P680, splitting of water, oxygen release, proton gradient and ATP synthase | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
 
 ## Eutrophication
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Fertiliser that helps a crop can kill the fish in a nearby lake. This lesson follows how extra nitrate and other ions get into water, the chain of events that strips the water of oxygen, and why animals die as a result.
 LV: GCSE · Cambridge IGCSE and O Level
 O: Describe how nitrate and other ions get into rivers and lakes
@@ -13449,7 +13449,7 @@ SRC: WJEC, AS and A Level Biology specification, nutrient cycles | standard | 20
 SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the nitrogen cycle, nitrification, denitrification and nitrogen fixation | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
 
 ## Glycolysis and the link reaction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Before a glucose molecule can be fully broken down in a mitochondrion, it has to be split and trimmed. This lesson outlines the stages of respiration and where they happen, describes glycolysis and its products, and explains how the link reaction turns pyruvate into acetyl coenzyme A.
 LV: A level · Biology
 O: Outline the stages of aerobic and anaerobic respiration and where each takes place
@@ -13521,7 +13521,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) (H422) specification, module 4.1
 SRC: OpenStax, Biology 2e, section 7.2 "Glycolysis" and section 7.3 "Oxidation of Pyruvate and the Citric Acid Cycle" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
 
 ## Respiratory substrates and energy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Gram for gram, butter releases more than twice as much energy as sugar. This lesson compares carbohydrates, lipids and proteins as respiratory substrates and explains why their energy values differ.
 LV: A level · Year 2
 O: Compare how much energy carbohydrates, lipids and proteins release when respired
@@ -13565,7 +13565,7 @@ SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation": electrons fr
 SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": lipids and proteins feed into glycolysis and the Krebs cycle | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
 
 ## Investigating mineral deficiencies in plants
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You know plants need nitrogen and magnesium, but how would you show it? This lesson covers what each element does in the plant, how to plan an investigation that grows plants with and without each one, and how to analyse and evaluate the results.
 LV: A level · Eduqas and WJEC
 O: Explain why plants need nitrogen and magnesium to grow
@@ -13768,7 +13768,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H422 specification, section 4.3.
 SRC: OpenStax, Biology 2e, section 31.3 "Nutritional Adaptations of Plants", Nitrogen Fixation: Root and Bacteria Interactions: Rhizobia fix nitrogen in legume root nodules in a symbiotic relationship | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants
 
 ## Measuring vitamin C in food
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Orange juice labels claim a certain amount of vitamin C, but how could you check? This lesson explains how a blue dye, DCPIP, is used to compare the vitamin C content of foods and drinks, how a calibration with a known solution turns results into concentrations, and how to make the method valid and reliable.
 LV: A level · AS and A level
 O: Describe how DCPIP is used to compare how much vitamin C foods and drinks contain
@@ -13951,7 +13951,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, uni
 SRC: OpenStax, Chemistry 2e, section 4.5 "Quantitative chemical analysis" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis
 
 ## Stages of sewage treatment
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every flush sends waste water on a journey to a treatment works, where the water is cleaned before it returns to rivers. This lesson follows the stages and explains why each is needed to prevent disease.
 LV: GCSE · Cambridge IGCSE
 O: Describe the stages of sewage treatment
@@ -13995,7 +13995,7 @@ SRC: Cambridge IGCSE Biology (0970 and 0610) syllabus, section 10 "Human influen
 SRC: Wikipedia, Sewage treatment | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Sewage_treatment
 
 ## Auxin and apical dominance experiments
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A pea or bean seedling with its tip intact grows tall with few side branches; cut the tip off and side shoots burst out. This lesson looks at the experiments that show that the hormone auxin, made in the shoot tip, controls this apical dominance, and how to read their results.
 LV: A level · OCR A
 O: Describe apical dominance and the role of auxin in controlling it
@@ -14055,7 +14055,7 @@ SRC: OCR, A Level Biology A (H020, H420) specification, section 5.1.5 | standard
 SRC: Wikipedia, Apical dominance | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Apical_dominance
 
 ## Identifying metal ions with spectrometry
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Laboratories often need to know which metal ions are in a sample of blood, urine, water or food, and how much. This lesson explains the principles of inductively coupled plasma mass spectrometry and atomic emission spectroscopy, and how to choose between them.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the principles of atomic emission spectroscopy and how it identifies metal ions
@@ -14163,7 +14163,7 @@ SRC: OpenStax, Biology 2e, section 46.1 "Ecology of Ecosystems": trophic levels 
 SRC: OpenStax, Biology 2e, section 24.4 "Ecology of Fungi": fungi as decomposers | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/24-4-ecology-of-fungi
 
 ## Pyramids of biomass
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Food chains rarely have more than four or five links, and there are always far fewer predators than plants. This lesson explains why, using pyramids of biomass, the small share of light that producers capture, and the large losses of biomass between trophic levels.
 LV: GCSE · Foundation and Higher (biology only)
 O: Construct and describe pyramids of biomass from data
@@ -14267,7 +14267,7 @@ SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems": ecolog
 SRC: OpenStax, Biology 2e, section 46.1 "Ecology of Ecosystems" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems
 
 ## Food security
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Around 700 million people go hungry while others throw food away. This lesson defines food security, describes the biological and other factors that threaten it, and explains why we need sustainable ways to feed everyone.
 LV: GCSE · Foundation and Higher (biology only)
 O: Define food security
@@ -14361,7 +14361,7 @@ SRC: FAO, "The State of Food Security and Nutrition in the World 2024" | primary
 SRC: United Nations, "World Population Prospects 2024" | primary | 2024-07-11 | https://population.un.org/wpp/
 
 ## Farming and fisheries
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Farmers can make animals grow faster by controlling how they live, and fishing fleets can catch fish without emptying the sea. This lesson explains how intensive farming reduces energy loss, the ethical questions it raises, and how net sizes and quotas keep fish stocks sustainable.
 LV: GCSE · Foundation and Higher (biology only)
 O: Explain how limiting movement and controlling temperature make food production more efficient
@@ -14441,7 +14441,7 @@ SRC: FAO, "The State of World Fisheries and Aquaculture 2024" | primary | 2024-0
 SRC: Marine Conservation Society, "Good Fish Guide" | guidance | 2026-12-07 | https://www.mcsuk.org/goodfishguide/
 
 ## Biotechnology and food
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A fungus grown in huge steel tanks makes a meat-free protein; bacteria make the insulin that keeps millions of people with diabetes alive; and rice can be engineered to fight blindness. This lesson describes how biotechnology and genetic modification can help feed a growing population.
 LV: GCSE · Foundation and Higher (biology only)
 O: Describe how mycoprotein is produced from a fungus
@@ -14578,7 +14578,7 @@ SRC: World Health Organization, "Vitamin A deficiency" | guidance | 2026-12-07 |
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": genetically modified organisms and insulin | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 
 ## Endoparasites and ectoparasites
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A parasite lives on or in another living thing and feeds from it, doing it harm. Some parasites live deep inside the body, others cling to the outside. This lesson covers what makes an organism a parasite, the difference between endoparasites and ectoparasites, and how a tapeworm and a head louse are built for the lives they lead.
 LV: A level
 O: Describe what a parasite is, and explain the difference between an endoparasite and an ectoparasite
@@ -14641,7 +14641,7 @@ SRC: OpenStax, Biology 2e, section 28.3 "Superphylum Lophotrochozoa: Flatworms, 
 SRC: Centers for Disease Control and Prevention, "Head Lice": head lice live on the scalp, feed on human blood and lay eggs (nits) attached to hair | guidance | 2026-12-06 | https://www.cdc.gov/lice/about/head-lice.html
 
 ## Heavy metals in food chains
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some poisons don't break down once they are released, and they don't stay where they were dumped. This lesson covers how heavy metals such as mercury and lead get into food chains, why they build up in animals, and why top predators, including humans, can end up with dangerous amounts.
 LV: GCSE · Foundation and Higher
 O: Explain how heavy metals from industry and pesticides enter food chains and build up in animals' bodies
@@ -14689,7 +14689,7 @@ SRC: World Health Organization, "Mercury and health": methylmercury bioaccumulat
 SRC: NHS, "Foods to avoid in pregnancy": advice to avoid shark, swordfish and marlin because of mercury | guidance | 2026-12-06 | https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/
 
 ## Biological control and invasive species
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Farmers can fight pests with chemicals, or with another living thing that eats or infects them. This lesson explains how biological control works, its benefits and risks, and how species brought from elsewhere can harm the wildlife already living in an area.
 LV: GCSE · Foundation and Higher
 O: Explain how biological control is used, and its advantages and disadvantages
@@ -14883,7 +14883,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H422 specification, section 4.4.
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", Plant Responses to Light: phytochrome exists as Pr and Pfr, interconverted by red and far-red light, and controls photoperiodic flowering | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
 ## Habitat loss and conserving endangered species
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most species that become extinct today are lost because the places they live in are destroyed or damaged. This lesson explains how habitats are lost and degraded, why keeping biodiversity matters, and how zoos, botanic gardens, protected areas, frozen zoos and seed banks help endangered species survive.
 LV: A level · AS and A level
 REQ: cambridge-cambridge-a-level-biology-9700:18.3.5.i @1,2
@@ -15342,7 +15342,7 @@ SRC: AQA, GCSE Biology (8461) Required practical handbook, "Field investigations
 SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": multiple quadrat samples at random locations are used to estimate population size and density | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
 
 ## Evidence for past climate change
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Nobody measured the temperature 10,000 years ago, yet scientists can say a good deal about it. This lesson covers four kinds of evidence about how the climate has changed: records of carbon dioxide, temperature records, pollen in peat bogs and tree rings, and why such evidence has to be treated with care.
 LV: A level · Pearson
 O: Describe records of carbon dioxide and temperature as evidence of climate change
@@ -15538,7 +15538,7 @@ SRC: Pearson Edexcel, GCSE (9-1) Biology (1BI0) specification, topic 9 "Ecosyste
 SRC: Wikipedia, Bioindicator | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Bioindicator
 
 ## Sampling organisms in the field
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You can't count every daisy in a field or every woodlouse in a wood, so ecologists take samples. This lesson shows how to use quadrats and transects to find out how many organisms live in an area (their abundance) and where they are found (their distribution), how to measure the physical conditions in a habitat, and how to use these measurements to compare two habitats.
 LV: GCSE · Foundation and Higher
 O: Describe how to use quadrats and transects to measure the abundance and distribution of organisms in the field
@@ -15604,7 +15604,7 @@ SRC: OCR, GCSE (9–1) Biology A (Gateway Science) J247 specification, topic B6.
 SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": quadrats are used to estimate the size and density of plant populations | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
 
 ## Planetary boundaries: safe limits for human impact
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body keeps its internal conditions within safe limits, and scientists have asked whether the whole Earth has limits of its own. This lesson explains the idea of planetary boundaries, where humans stand against them, and how useful the idea is.
 LV: A level · AS and A level
 O: Explain the concept of planetary boundaries and the safe operating space for humanity
@@ -15738,7 +15738,7 @@ SRC: Cambridge, IGCSE (9–1) Biology (0970) syllabus, section 20.2 "Habitat des
 SRC: OpenStax, Biology 2e, section 47.3 "Threats to Biodiversity" (habitat loss caused by human activity is a major cause of falling biodiversity) | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/47-3-threats-to-biodiversity
 
 ## Ecosystems and interdependence
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A wood, a pond or a rock pool is full of organisms that depend on each other and on their surroundings. This lesson sets out the levels of organisation in ecology, from one organism to a whole ecosystem, what plants and animals compete for, and why removing one species can change a whole community.
 LV: GCSE · Foundation and Higher
 O: Describe how ecologists group living things, from a single organism up to a whole ecosystem
@@ -15827,7 +15827,7 @@ SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology": competition, predat
 SRC: OpenStax, Biology 2e, section 46.1 "Ecology of Ecosystems" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems
 
 ## Abiotic and biotic factors
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Whether a species thrives in a place depends on non-living conditions such as light and temperature, and on living things such as food, predators and disease. This lesson lists these factors and shows how to explain what happens to a community when one of them changes.
 LV: GCSE · Foundation and Higher
 O: Name the abiotic factors that can affect a community
@@ -15902,7 +15902,7 @@ SRC: The Wildlife Trusts, "Red squirrel" | secondary | 2026-12-06 | https://www.
 SRC: OpenStax, Biology 2e, section 44.2 "Biogeography": abiotic factors influencing distribution | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/44-2-biogeography
 
 ## Adaptations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Polar bears, cacti and bacteria in boiling vents all survive where most life can't. This lesson explains the three kinds of adaptation, structural, behavioural and functional, works through how desert plants and animals survive, and introduces extremophiles.
 LV: GCSE · Foundation and Higher
 O: Describe adaptations as structural, behavioural or functional
@@ -15972,7 +15972,7 @@ SRC: OpenStax, Biology 2e, section 22.1 "Prokaryotic Diversity": extremophiles |
 SRC: OpenStax, Biology 2e, section 44.3 "Terrestrial Biomes": adaptations of desert and tundra organisms | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes
 
 ## Food chains and predator–prey cycles
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every food chain starts with something that photosynthesises. This lesson covers producers and consumers, why predator and prey numbers rise and fall in cycles, and the simple statistics ecologists use when they count organisms with quadrats.
 LV: GCSE · Foundation and Higher
 O: Describe food chains, from producers to tertiary consumers, and the role of photosynthetic organisms
@@ -16174,7 +16174,7 @@ SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the water and c
 SRC: Met Office, "The water cycle" | secondary | 2026-12-06 | https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/water-cycle
 
 ## Decomposition
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A banana left on a warm windowsill rots in days; one in the fridge lasts much longer. This lesson explains how temperature, water and oxygen affect the rate of decay, how gardeners and farmers speed decay up to make compost, and how anaerobic decay can make biogas fuel.
 LV: GCSE · Foundation and Higher
 O: Explain how temperature, water and oxygen affect the rate of decay
@@ -16317,7 +16317,7 @@ SRC: Butterfly Conservation, "The State of the UK's Butterflies 2022": range cha
 SRC: OpenStax, Biology 2e, section 47.2 "Threats to Biodiversity": climate change and species distribution | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
 
 ## Biodiversity and pollution
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Earth holds millions of species, and we depend on many of them for food, medicines and clean air and water. This lesson explains what biodiversity is, why a varied ecosystem is a stable one, and how a growing, richer human population produces more waste and pollution.
 LV: GCSE · Foundation and Higher
 O: Define biodiversity and explain why high biodiversity makes ecosystems more stable
@@ -16402,7 +16402,7 @@ SRC: United Nations, "World Population Prospects 2024" | primary | 2024-07-11 | 
 SRC: OpenStax, Biology 2e, section 47.1 "The Biodiversity Crisis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis
 
 ## Land use and deforestation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every new road, quarry, farm and rubbish tip takes land away from wildlife. This lesson covers how humans use land, why digging up peat bogs harms both biodiversity and the climate, and why huge areas of tropical forest are being cleared.
 LV: GCSE · Foundation and Higher
 O: Describe how building, quarrying, farming and dumping waste reduce the land available to other species
@@ -16483,7 +16483,7 @@ SRC: Royal Horticultural Society, "Peat-free gardening" | guidance | 2026-12-07 
 SRC: OpenStax, Biology 2e, section 47.2 "Threats to Biodiversity": habitat loss | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
 
 ## Global warming
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The amount of carbon dioxide in the air is higher now than at any time in the last 800,000 years. This lesson explains how carbon dioxide and methane trap heat, shows the data for their rise, and describes what a warmer world means for living things.
 LV: GCSE · Foundation and Higher
 O: Explain how rising carbon dioxide and methane levels contribute to global warming
@@ -16549,7 +16549,7 @@ SRC: NOAA Global Monitoring Laboratory, "Trends in atmospheric carbon dioxide" a
 SRC: Met Office, "Effects of climate change" | secondary | 2026-12-07 | https://www.metoffice.gov.uk/weather/climate-change/effects-of-climate-change
 
 ## Maintaining biodiversity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Humans can harm ecosystems, but they can also protect and restore them. This lesson weighs up positive and negative human interactions and describes the programmes scientists, governments and ordinary people use to protect biodiversity.
 LV: GCSE · Foundation and Higher
 O: Describe positive and negative human interactions in ecosystems and explain their impact on biodiversity
@@ -16645,7 +16645,7 @@ SRC: Durrell Wildlife Conservation Trust, "Mauritius kestrel" | secondary | 2026
 SRC: OpenStax, Biology 2e, section 47.3 "Preserving Biodiversity" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-3-preserving-biodiversity
 
 ## Gene mutations and their effects on polypeptides
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A single changed base can be harmless, or it can wreck a protein. This lesson covers the kinds of gene mutation, what causes them, and how to predict a mutation's effect on the polypeptide it codes for.
 LV: A level · AS and A level
 O: Describe the types of gene mutation and when they arise
@@ -16737,7 +16737,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
 
 ## Totipotent, pluripotent and induced stem cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every cell in your body came from one fertilised egg. This lesson explains how stem cells differ in what they can become, how cells specialise, and how stem cells can be used to treat disease.
 LV: A level · AS and A level
 O: Describe totipotent, pluripotent, multipotent and unipotent cells and where they are found
@@ -16825,7 +16825,7 @@ SRC: NIH, Stem Cell Information, "Stem Cell Basics" | secondary | 2026-12-07 | h
 SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 06.1: stem cell transplants | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
 
 ## Transcription factors, RNA interference and phenotype
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Having a gene is not enough: the cell must switch it on, and it can block it even after transcription. This lesson covers transcription factors, the hormone oestrogen, RNA interference, and how to separate the effects of genes and environment.
 LV: A level · AS and A level
 O: Explain how transcription factors stimulate or inhibit transcription, using oestrogen as an example
@@ -16934,7 +16934,7 @@ SRC: OpenStax, Biology 2e, section 16.4 "Eukaryotic Transcriptional Gene Regulat
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 10.3: oestrogen and transcription factors | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
 
 ## Epigenetic control of gene expression
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Identical twins have the same DNA, but by old age the patterns of genes they have switched on can differ widely. This lesson explains epigenetics: how chemical tags on DNA and histones turn genes off and on, and why this matters for cancer.
 LV: A level · AS and A level
 O: Explain what is meant by epigenetics
@@ -17030,7 +17030,7 @@ SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 10.5: epigenet
 SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 06.2: a demethylating drug | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
 
 ## Tumours, oncogenes and tumour suppressor genes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cancer starts when cells lose control of their own division. This lesson compares benign and malignant tumours, explains the genes involved, and looks at the evidence linking cancer to genes and the environment.
 LV: A level · AS and A level
 O: Compare benign and malignant tumours
@@ -17114,7 +17114,7 @@ SRC: OpenStax, Biology 2e, section 16.7 "Cancer and Gene Regulation" | secondary
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, question 08.1: a mutated oncogene | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
 
 ## Genome projects, genomes and proteomes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The Human Genome Project took 13 years to read one human genome; today a machine can do it in a day. This lesson covers what genome projects tell us, why that is easier for bacteria than for humans, and how sequencing has changed.
 LV: A level · AS and A level
 O: Describe what sequencing projects have achieved
@@ -17292,7 +17292,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | standard | 2026-12-11 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 
 ## Amplifying DNA by PCR and in host cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: One copy of a gene is not much use: you need millions. This lesson covers the two ways to amplify DNA: PCR in a tube, and cloning the gene inside living host cells.
 LV: A level · AS and A level
 O: Explain the principles of the polymerase chain reaction
@@ -17376,7 +17376,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | standard | 2026-12-11 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 
 ## Recombinant DNA technology, its uses and gene therapy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Gene technology can feed people, make medicines and perhaps cure inherited disease, but it also raises hard questions. This lesson looks at its uses in farming, industry and medicine, the arguments for and against, and gene therapy.
 LV: A level · AS and A level
 O: Interpret information about uses of recombinant DNA technology in agriculture, industry and medicine
@@ -17529,7 +17529,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | standard | 2026-12-11 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 
 ## DNA probes, screening and genetic counselling
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A short labelled strand of DNA can find one allele among billions of bases. This lesson explains how DNA probes work, how they are used to screen people, and how the results are used in genetic counselling and personalised medicine.
 LV: A level · AS and A level
 O: Describe how labelled DNA probes and DNA hybridisation locate specific alleles
@@ -17627,7 +17627,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics" | standard | 2026-12-12 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
 
 ## Genetic fingerprinting and gel electrophoresis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Except for identical twins, no two people have the same pattern of repeated DNA. This lesson explains VNTRs, how gel electrophoresis turns them into a genetic fingerprint, and how fingerprints are used in forensics, medicine and breeding.
 LV: A level · AS and A level
 O: Explain what VNTRs are and why two people are very unlikely to share them
@@ -17708,7 +17708,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | standard | 2026-12-12 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 
 ## Ethics of DNA databases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Police DNA databases help solve crimes, but storing people's DNA raises serious questions. This lesson looks at the concerns, how each one arises and why each matters.
 LV: Level 3 · Cambridge Advanced National
 O: Describe what a DNA database stores and how it is used
@@ -17751,7 +17751,7 @@ SRC: OCR Cambridge Advanced National Human Biology (H049) specification, topic 3
 SRC: Wikipedia, "United Kingdom National DNA Database" | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/United_Kingdom_National_DNA_Database
 
 ## Health screening for different groups
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Screening looks for disease in people who feel well, but nobody screens everyone for everything. This lesson explains why particular groups are offered screening, how acute and chronic conditions differ, how children and some workers are checked, and how to choose a suitable technique.
 LV: Level 3 · Cambridge Advanced National
 O: Explain why screening is offered to particular groups, and distinguish acute from chronic conditions
@@ -17845,7 +17845,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: GOV.UK, "NHS population screening explained" | secondary | 2026-12-07 | https://www.gov.uk/guidance/nhs-population-screening-explained
 
 ## Acute and chronic diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A bout of flu and a lifetime of diabetes are both diseases, but they behave very differently. This lesson compares acute and chronic diseases: how they start, how long they last, what causes them, and how they are treated.
 LV: A level · AS and A level
 O: Define acute and chronic diseases and give examples of each
@@ -17951,7 +17951,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) (H422) specification, section 3.
 SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
 
 ## Genetic testing methods and uses
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Genetic tests read a person's DNA to find faults, risks or family links. This lesson covers the molecular techniques behind the tests, the main kinds of test offered to adults, and how ancestry tests work and differ from medical ones.
 LV: Level 3 · Cambridge Advanced National
 O: Describe molecular genetic tests and the key features of each
@@ -18040,7 +18040,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 3.2 on genetic testing | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 
 ## Storing genetic test data securely
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A genetic test can reveal disease risks, family relationships and ancestry, and this information can't be changed like a password. This lesson explains why genetic data is so sensitive and how laboratories keep the storage of DNA information secure and to a minimum.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain why genetic test data is sensitive
@@ -18093,7 +18093,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: Wikipedia, Genetic privacy | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Genetic_privacy
 
 ## Discovering the structure of DNA
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In 1953 a short paper described DNA as a double helix, but the discovery depended on the work of several scientists over many years. This topic is an opportunity for discussion of how scientific ideas develop, using the story of how the structure of DNA was worked out. It also covers the ethical questions that arise regarding genetic profiling, with regard to privacy and consent.
 LV: GCSE · WJEC Biology
 O: Describe how scientists worked out the structure of DNA
@@ -18200,7 +18200,7 @@ SRC: WJEC, GCE AS and A Level Biology specification | standard | 2026-12-06 | ht
 SRC: OpenStax, Psychology 2e, section 3.4 "The Brain and Spinal Cord": Broca's area and speech production, Wernicke's area and language comprehension, effects of damage | secondary | 2026-12-06 | https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord
 
 ## The placenta and pregnancy hormones
-TIER: AI-checked
+TIER: Expert-reviewed
 S: For nine months a fetus gets everything it needs from its mother's blood, without the two bloodstreams ever mixing. This lesson explains how the placenta is built for exchange, what crosses it in each direction, and how hormones from the ovary, the placenta and the pituitary gland keep a pregnancy going and then bring about birth and milk production.
 LV: A level · Year 2
 O: Describe the structure of the placenta and explain how it is adapted for exchange between mother and fetus
@@ -18275,7 +18275,7 @@ SRC: WJEC, GCE AS and A Level Biology specification, Option: human reproduction,
 SRC: OpenStax, Biology 2e, section 43.7 "Human Pregnancy and Birth": the placenta, hCG, progesterone and the positive feedback of oxytocin in labour | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-7-human-pregnancy-and-birth
 
 ## Lifestyle, drugs and type 2 diabetes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You can't change your genes, but what you eat, drink and do every day affects your health. This lesson looks at how alcohol and drug misuse disrupt the chemistry of the body, and why type 2 diabetes is becoming more common.
 LV: GCSE · Foundation and Higher
 O: Describe how alcohol and drug misuse affect chemical processes in the body
@@ -18341,7 +18341,7 @@ SRC: WJEC, GCSE Biology specification, section 2.5 "Response and regulation" | s
 SRC: NHS, "Type 2 diabetes" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/type-2-diabetes/
 
 ## Clinical reflexes and brain death
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When someone is unconscious after a head injury, doctors can't ask them how they feel. Instead they test reflexes and responses. This lesson explains how the blink, iris and plantar reflexes are used to check the nervous system, how brain damage is scored and how brain death is diagnosed.
 LV: A level · Year 2
 O: Compare reflex actions with voluntary responses, and explain why reflexes are useful in clinical tests
@@ -18403,7 +18403,7 @@ SRC: International Baccalaureate, Diploma Programme Biology guide, option A "Neu
 SRC: NHS, "Brain death" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/brain-death/
 
 ## Divisions of the nervous system
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your heart speeds up when you're scared, even though you never decided it should. This lesson sorts the nervous system into its divisions, looks at the thalamus as the brain's relay station and at grey and white matter, and shows how reflex and nerve conduction tests check that nerves are working.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the parts of the peripheral nervous system and the roles of its somatic and autonomic divisions
@@ -18475,7 +18475,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, units 1, 4 a
 SRC: OpenStax, Biology 2e, section 35.4 "The Peripheral Nervous System" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/35-4-the-peripheral-nervous-system
 
 ## The placenta and umbilical cord
-TIER: AI-checked
+TIER: Expert-reviewed
 S: For nine months, a fetus gets every breath and every meal through one organ: the placenta. This lesson explains how the placenta exchanges substances between mother and fetus, the hormones it makes, and how the umbilical cord connects the two.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the role of the placenta in exchange, protection and hormone production
@@ -18579,7 +18579,7 @@ SRC: Pearson Edexcel, GCSE Biology (1BI0) specification, topic 2 | standard | 20
 SRC: NHS, "Cataracts" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/cataracts/
 
 ## Brain regions, language areas and imaging
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Damage a small patch on the left side of the brain and a person can understand every word but struggle to speak. This lesson places the main regions of the brain, including the hypothalamus and hippocampus, explains the areas used for speech and understanding language, and compares the scanning methods that let us study a living brain without surgery.
 LV: A level · Eduqas, WJEC and OCR
 O: Describe the positions and functions of the cerebrum, hypothalamus, pituitary gland, hippocampus, cerebellum and medulla oblongata
@@ -18958,7 +18958,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "MRI scan": MRI uses strong magnetic fields and radio waves to produce detailed images of the inside of the body, including joints and ligaments | secondary | 2026-12-08 | https://www.nhs.uk/conditions/mri-scan/
 
 ## Erythropoietin and failures of temperature control
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Hormones keep conditions in the body steady, and when they fail, the body shows it. This lesson covers erythropoietin, the kidney hormone that controls how many red blood cells you make, and hypothermia, which happens when the body cannot keep its core temperature up.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe where erythropoietin is made and its action in controlling red blood cell production
@@ -19083,7 +19083,7 @@ SRC: WJEC, A level Biology specification, section on the hypothalamus and pituit
 SRC: OpenStax, Anatomy and Physiology 2e, section 17.3 "The Pituitary Gland and Hypothalamus": neurosecretory cells, posterior pituitary hormones and releasing hormones in the portal system | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus
 
 ## Too much or too little hormone
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Hormones work in tiny amounts, so a gland that makes even a little too much or too little can change the whole body. This lesson covers disorders caused by overproduction of a hormone, such as gigantism, acromegaly, Cushing's disease and polycystic ovary syndrome, and by underproduction, such as hypothyroidism.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the causes and effects of disorders caused by overproduction of hormones
@@ -19139,7 +19139,7 @@ SRC: NHS, "Acromegaly": excess growth hormone, causes and symptoms | secondary |
 SRC: NHS, "Underactive thyroid (hypothyroidism)": symptoms and treatment with levothyroxine | secondary | 2026-12-08 | https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/
 
 ## The human reproductive system
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Before hormones can do their work, the body needs the organs to make, carry and receive sex cells. This lesson names the parts of the male and female reproductive systems, shows where they are, and explains what each part does.
 LV: GCSE · Foundation and Higher
 O: Identify the parts of the male reproductive system and describe their functions
@@ -19199,7 +19199,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 27.1 "Anatomy and Physiology o
 SRC: OpenStax, Anatomy and Physiology 2e, section 27.2 "Anatomy and Physiology of the Female Reproductive System": ovaries, uterine tubes, uterus, cervix and vagina | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-female-reproductive-system
 
 ## Ageing and the reproductive system
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Reproductive organs change with age. In women, the menopause ends fertility over a few years; in men, changes are slower but affect the prostate, urinary system and sperm. This lesson explains these changes and how their effects can be managed.
 LV: A level
 O: Explain the hormonal changes of the menopause and how their effects are managed
@@ -19275,7 +19275,7 @@ SRC: NHS, "Menopause": symptoms and treatments, including HRT | secondary | 2026
 SRC: NHS, "Benign prostate enlargement": symptoms and causes | secondary | 2026-12-08 | https://www.nhs.uk/conditions/benign-prostate-enlargement/
 
 ## Reproductive hormones and fertility
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Getting pregnant depends on the right structures and the right hormones at the right time. This lesson covers the female reproductive structures, the four phases of the menstrual cycle and the fertility window, the hormones of pregnancy and birth, how hormone differences can cause variations in sex traits, and two common causes of infertility.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the structures of the female reproductive system and their functions
@@ -19384,7 +19384,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 27.2 "Anatomy and Physiology o
 SRC: NHS, "Endometriosis": symptoms, diagnosis by laparoscopy and effects on fertility | secondary | 2026-12-08 | https://www.nhs.uk/conditions/endometriosis/
 
 ## Fertility and prenatal development
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Understanding fertility means knowing the anatomy involved, what healthy sperm look like, what can damage the reproductive tract, and how a fertilised egg grows into a baby. This lesson covers each of these for applied human biology.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Identify the structures of the female reproductive system and describe their functions
@@ -19493,7 +19493,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, unit 8 "Huma
 SRC: OpenStax, Anatomy and Physiology 2e, section 28.3 "Fetal Development": development from week 9 to birth | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development
 
 ## The male reproductive system
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The male reproductive system makes sperm, stores them and mixes them with fluids to form semen, which is delivered into the vagina during sex. This lesson follows the route of sperm from the testes to the outside and the job of each organ and gland along the way.
 LV: Level 3 · BTEC National
 O: Describe the structure and roles of the testes, scrotum and epididymis
@@ -19564,7 +19564,7 @@ SRC: Pearson, BTEC Nationals in Applied Human Biology specification, Unit 8, con
 SRC: OpenStax, Biology 2e, section 43.3 "Human Reproductive Anatomy and Gametogenesis": testes, scrotum, epididymis, vas deferens, seminal vesicles, prostate and bulbourethral glands | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis
 
 ## Why ovulation fails
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A common cause of difficulty getting pregnant is that the ovaries do not release an egg regularly. This lesson covers the main reasons ovulation can fail: polycystic ovary syndrome, thyroid problems, premature ovarian failure, and damage to the ovaries from scarring, endometriosis, tumours or cysts.
 LV: Level 3 · Cambridge Advanced National
 O: Explain how polycystic ovary syndrome (PCOS) stops regular ovulation
@@ -19633,7 +19633,7 @@ SRC: NHS, "Polycystic ovary syndrome": symptoms, causes and effects on ovulation
 SRC: NHS, "Endometriosis": what it is, symptoms and effects on fertility | secondary | 2026-12-08 | https://www.nhs.uk/conditions/endometriosis/
 
 ## Embryonic and foetal development
-TIER: AI-checked
+TIER: Expert-reviewed
 S: After fertilisation, a single cell becomes a baby in about 38 weeks. This lesson covers the embryonic period, when the organs form, the foetal period, when the body grows and matures, and the main milestones in each month of development.
 LV: Level 3 · BTEC National
 O: Describe the embryonic period and what develops during it
@@ -19805,7 +19805,7 @@ SRC: Pearson, BTEC Nationals in Applied Human Biology specification, Unit 4, con
 SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the hypothalamus, releasing hormones and the posterior pituitary | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
 
 ## Semen analysis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a couple struggles to conceive, one of the first tests for the man is a semen analysis. A laboratory counts the sperm, checks how well they swim and looks at their shape, then compares each result with a reference value. This lesson covers how the test is done and how to read the results.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how a semen sample is collected and tested
@@ -19877,7 +19877,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: NHS, Infertility: diagnosis, semen analysis | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/diagnosis/
 
 ## Causes of infertility
-TIER: AI-checked
+TIER: Expert-reviewed
 S: About 1 in 7 couples in the UK have difficulty conceiving. The cause can lie with the woman, the man or both, and age and lifestyle play a large part. This lesson covers the common causes and the risk factors that make infertility more likely.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the common causes of infertility in women, including blocked or damaged fallopian tubes
@@ -20000,7 +20000,7 @@ SRC: NHS, Infertility: causes | secondary | 2026-12-08 | https://www.nhs.uk/cond
 SRC: NHS, "Infertility": causes include age, ovulation problems such as PCOS, endometriosis, poor sperm quality and scarring from sexually transmitted infections; weight, smoking and alcohol also affect fertility | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/
 
 ## Investigating infertility
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Before any treatment, a couple's infertility is investigated to find the cause. A GP takes a history, runs first tests and refers the couple to a fertility clinic, where a team of professionals carries out further tests. This lesson covers the referral process, the people involved and how hormone data help find the cause.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how a patient's history, including age, is used to assess fertility and decide on referral
@@ -20076,7 +20076,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: NHS, Infertility: diagnosis | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/diagnosis/
 
 ## Assisted reproduction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a cause of infertility can't be fixed directly, assisted reproduction can help a couple conceive. The main techniques are IUI, IVF and ICSI, sometimes with donated eggs or sperm. This lesson compares the techniques, follows the early embryo, and looks at who can have treatment, how often it works and what other therapies offer.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Compare IUI, IVF and ICSI, and describe how a zygote develops into an embryo and fetus
@@ -20229,7 +20229,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: NHS, IVF | secondary | 2026-12-08 | https://www.nhs.uk/conditions/ivf/
 
 ## Drug and surgical treatments for infertility
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Once the cause of infertility is known, the treatment can be matched to it. This lesson covers the medicines used when a woman ovulates rarely or not at all, weighs up their advantages and disadvantages, and describes surgery for blocked oviducts, fibroids and problems of the uterus lining.
 LV: Level 3 · Cambridge Advanced National
 O: Describe how clomifene, tamoxifen, metformin and gonadotrophins treat ovulation problems
@@ -20296,7 +20296,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "Infertility": treatment includes medicines such as clomifene, tamoxifen, metformin and gonadotrophins, and surgery for blocked fallopian tubes, endometriosis and fibroids | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/
 
 ## Labour and birth
-TIER: AI-checked
+TIER: Expert-reviewed
 S: After about 40 weeks, the uterus pushes the baby out in a process called labour. This lesson covers its three stages: dilation of the cervix, expulsion of the baby, and delivery of the placenta, and the hormone that drives the contractions.
 LV: Level 3 · BTEC National
 O: Describe the first stage of labour: dilation of the cervix
@@ -20362,7 +20362,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 8, sect
 SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth": labour has three stages, dilation of the cervix, expulsion of the baby, and delivery of the placenta, driven by oxytocin in a positive feedback loop | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
 
 ## Contraception advice from health workers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Choosing a method of contraception is a health decision, and health workers help people make it safely. This lesson covers the advice they give, the medical reasons a method may be unsafe for someone, and the personal and social factors that shape each person's choice.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Describe the role of health workers in contraception advice
@@ -20436,7 +20436,7 @@ SRC: Pearson, BTEC Level 3 National in Applied Human Biology specification, Unit
 SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth", Contraception and Birth Control: methods of preventing pregnancy and their effectiveness | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
 
 ## Depression, SAD and self-harm
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Everyone feels low sometimes, but a mood disorder is more lasting and affects daily life. This lesson covers anxiety and depression, the biology of seasonal affective disorder, and what self-harm is and how people are supported.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Describe the features and possible causes of depression and anxiety
@@ -20566,7 +20566,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: OpenStax, Anatomy and Physiology 2e, section 13.2 "The Central Nervous System" (spinal cord; meninges) | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system
 
 ## Organ systems in health and disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An organ system works only when its organs do their jobs and work together. This lesson uses the female reproductive system to show organs cooperating, then looks at how changes in an organ's structure lead to the symptoms of disease and organ failure.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the structures of the female reproductive system and how they work together
@@ -20691,7 +20691,7 @@ SRC: OCR A Level Biology A (H420) specification, section 5.1.1 "Communication an
 SRC: OpenStax, Biology 2e, section 9.1 "Signaling Molecules and Cellular Receptors" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/9-1-signaling-molecules-and-cellular-receptors
 
 ## Oocyte morphology and ovulation disorders
-TIER: AI-checked
+TIER: Expert-reviewed
 S: For a pregnancy to begin, the ovary must release an egg cell and that cell must be healthy. This lesson describes what a normal and an abnormal oocyte look like, and the main disorders that stop ovulation.
 LV: Level 3 · BTEC National
 O: Describe normal and abnormal morphology of oocytes
@@ -20748,7 +20748,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, Unit 
 SRC: NHS, "Polycystic ovary syndrome" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/
 
 ## Supportive therapies for long-term conditions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a condition cannot be cured, support can make a big difference to daily life. This lesson describes dialysis and three therapies that help people keep doing what matters to them.
 LV: Level 3 · Cambridge Advanced National
 O: Describe how dialysis supports people with kidney failure
@@ -20791,7 +20791,7 @@ SRC: OCR Cambridge Advanced National Human Biology (H049) specification, topic 2
 SRC: NHS, "Dialysis" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/dialysis/
 
 ## Hormone replacement therapy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: At the menopause, hormone levels fall and many people get troublesome symptoms. This lesson explains how hormone replacement therapy works, and its benefits and risks.
 LV: Level 3 · BTEC National
 O: Explain why hormone levels fall at the menopause and the effects this has
@@ -20831,7 +20831,7 @@ SRC: Pearson BTEC National in Applied Human Biology specification, Unit 8 | stan
 SRC: NHS, "Hormone replacement therapy (HRT)" | secondary | 2026-12-07 | https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/
 
 ## Blood glucose regulation and diabetes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Blood glucose stays within a narrow range whether you have just eaten or skipped a meal. This lesson explains how insulin and glucagon keep it steady, and why each of the two main types of diabetes develops and how it shows itself.
 LV: Level 3 · Cambridge Advanced National
 O: Explain how insulin and glucagon regulate blood glucose by negative feedback
@@ -20902,7 +20902,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "Type 2 diabetes" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/type-2-diabetes/
 
 ## How the placenta supports the fetus
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A fetus cannot breathe or eat, yet it grows quickly inside the uterus. This lesson explains how the placenta and umbilical cord exchange gases, nutrients and wastes between the mother and the fetus without their blood mixing, and why some harmful substances can still cross.
 LV: GCSE · Cambridge IGCSE
 O: Describe how the placenta and umbilical cord exchange dissolved nutrients, gases and excretory products between mother and fetus
@@ -21008,7 +21008,7 @@ SRC: NHS, "Hypothermia" | secondary | 2026-12-08 | https://www.nhs.uk/conditions
 SRC: NHS, "Heat exhaustion and heatstroke" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/
 
 ## Epidemiological data on HIV and TB
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Epidemiology is the study of how diseases spread through populations, and its data guide where money and treatment go. This lesson explains the measures used to describe disease in populations, and how to analyse and evaluate graphs showing the impact of HIV and TB.
 LV: A level · AS and A level
 O: Explain incidence, prevalence and mortality rate, and calculate rates per 100 000 people
@@ -21064,7 +21064,7 @@ SRC: NHS, "Tuberculosis (TB)" | secondary | 2026-12-08 | https://www.nhs.uk/cond
 SRC: NHS, "HIV and AIDS" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/hiv-and-aids/
 
 ## Routine eye tests
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A routine eye test takes about half an hour, yet it checks several different kinds of receptor activity in your eyes. This lesson explains what each common test measures, how the results link to the rods and cones of the retina, and what a poor result can tell an optician.
 LV: A level · Biology B (Advancing Biology)
 O: Explain how a visual acuity test and a colour vision test assess receptor activity in the retina
@@ -21179,7 +21179,7 @@ SRC: Pearson, BTEC National Applied Human Biology specification, unit 5 (amygdal
 SRC: OpenStax, Biology 2e, section 35.3 "The central nervous system" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
 
 ## Somatostatin
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Insulin and glucagon get most of the attention in blood sugar control, but a third pancreatic hormone helps to keep them in balance. Somatostatin is made in several places and acts mostly to slow things down. This lesson explains where somatostatin is produced and what it does.
 LV: Level 3 · Cambridge Advanced National
 O: State where somatostatin is produced
@@ -21263,7 +21263,7 @@ DNEED: A diagram of a gene and the environment both feeding into behaviour
 SRC: Wikipedia, Monoamine oxidase A | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Monoamine_oxidase_A
 
 ## Menopause: causes and effects
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Around the age of 50, a woman's reproductive cycle stops. This lesson covers what causes the menopause, how the change in hormones affects the body, and how the symptoms can be managed.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the cause of the menopause
@@ -21485,7 +21485,7 @@ SRC: AQA, GCSE Biology (8461) Required practical handbook, "Plant responses": mu
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses": auxin accumulates on the shaded side of a shoot and causes faster elongation there; in roots, a high concentration of auxin inhibits cell elongation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
 ## IVF and fertility treatments
-TIER: AI-checked
+TIER: Expert-reviewed
 S: About one couple in seven has difficulty conceiving a child. Doctors can now help in several ways, from tablets that make an ovary release an egg to fertilising eggs in a laboratory dish. This lesson explains how the hormones of the menstrual cycle are used in these treatments, follows the stages of IVF, and weighs up its success rates, risks and ethical questions.
 LV: A level · OCR Biology B
 O: Describe the main causes of infertility, and explain how hormones are used to treat it
@@ -21556,7 +21556,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H422 specification, section 4.2 
 SRC: NHS, "IVF": what IVF involves, stages of treatment, success rates by age, risks including multiple births and ovarian hyperstimulation syndrome | secondary | 2026-12-10 | https://www.nhs.uk/conditions/ivf/
 
 ## Condoms: barrier contraception and protection from STIs
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Condoms are the only kind of contraception that also protects against most sexually transmitted infections. This lesson explains how male and female condoms work as a barrier, how they reduce the spread of infections such as HIV and chlamydia, why some of these infections can leave a person unable to have children, and how condoms compare with other methods.
 LV: GCSE · Foundation and Higher
 O: Explain how male and female condoms prevent pregnancy by acting as a barrier to sperm
@@ -21690,7 +21690,7 @@ SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis": homeostasis is maintained
 SRC: OpenStax, Anatomy and Physiology 2e, section 24.6 "Energy and Heat Balance": core body temperature stays at around 36.5–37.5 °C | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
 
 ## The nervous system and reflexes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Touch something hot and your hand jerks away before you even feel the pain. This lesson follows a nerve impulse from a receptor to the brain or spinal cord and out to a muscle, explains how the neurones in a reflex arc are suited to their jobs, and shows why reflexes are so fast and so important.
 LV: GCSE · Foundation and Higher
 O: Describe how information passes from receptors through the central nervous system to effectors
@@ -21769,7 +21769,7 @@ SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate": the neurotran
 SRC: OpenStax, Biology 2e, sections 35.3 and 35.4: sensory neurons carry information to the CNS, motor neurons to the muscles, and interneurons connect them; spinal reflexes such as removing a hand from a hot object are quick and unconscious | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
 
 ## The brain
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your brain lets you think, speak, keep your balance and breathe without trying. This lesson covers three of its regions, the cerebral cortex, the cerebellum and the medulla, and what each does. Higher tier students also look at how scientists have worked out which parts of the brain do what, and why brain disorders are so hard to study and treat.
 LV: GCSE · Foundation and Higher (biology only)
 O: Describe the brain as billions of connected neurones, with regions that do different jobs
@@ -22192,7 +22192,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.1 "Human
 SRC: OpenStax, Biology 2e, sections 37.1 "Types of Hormones" and 37.5 "Endocrine Glands": hormones are carried in the blood to target cells; the pituitary, the 'master gland', regulates other glands; positions of the thyroid, adrenal glands and pancreas | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
 
 ## Controlling blood glucose
-TIER: AI-checked
+TIER: Expert-reviewed
 S: After a big meal, glucose floods into your blood; hours later, after exercise, it could run low. Yet your blood glucose stays within a narrow range. This lesson explains how the pancreas does this with the hormone insulin and, for Higher tier, how glucagon works with insulin in a negative feedback cycle.
 LV: GCSE · Foundation and Higher
 O: Describe how the pancreas monitors blood glucose and releases insulin when it is too high
@@ -22271,7 +22271,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.2 "Contr
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes": insulin lowers blood glucose by increasing glucose uptake; glucagon stimulates glycogen breakdown to glucose; negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
 
 ## Diabetes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Millions of people in the UK live with diabetes, a condition in which blood glucose isn't controlled properly. This lesson compares the two main types, Type 1 and Type 2, explains why each happens and how it is treated, and shows how to read graphs of blood glucose in people with and without diabetes.
 LV: GCSE · Foundation and Higher
 O: Describe why Type 1 diabetes happens and its usual treatment
@@ -22443,7 +22443,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maint
 SRC: OpenStax, Biology 2e, sections 41.1 and 41.2: cells swell in water and shrivel in concentrated solutions; water is lost from the lungs and in sweat; the kidneys filter the blood and reabsorb most nutrients | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
 
 ## ADH, urea and kidney failure
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your kidneys do more than filter the blood: a hormone tells them how much water to keep, and they remove urea, the waste your liver makes from spare protein. This lesson covers how urea is made and how ADH controls the body's water level (both Higher tier), and how people whose kidneys fail are treated with dialysis or a transplant.
 LV: GCSE · Foundation and Higher (biology only)
 O: Explain how excess amino acids are converted to urea in the liver (Higher)
@@ -22545,7 +22545,7 @@ SRC: OpenStax, Biology 2e, sections 41.4 "Nitrogenous Wastes" and 41.5 "Hormonal
 SRC: OpenStax, Biology 2e, section 41.1 "Osmoregulation and Osmotic Balance": dialysis removes wastes and excess water from the blood by diffusion; patients may dialyse until they are eligible for a kidney transplant | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance
 
 ## Hormones in human reproduction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Hormones control how the body becomes able to reproduce at puberty, and then control the monthly menstrual cycle. This lesson covers the main male and female reproductive hormones and the four hormones of the menstrual cycle.
 LV: GCSE · Foundation and Higher
 O: Describe the roles of testosterone and oestrogen, including at puberty
@@ -22622,7 +22622,7 @@ SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction"
 SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the testes produce testosterone and the ovaries produce estradiol and progesterone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
 
 ## Hormone interactions in the menstrual cycle
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The four menstrual-cycle hormones don't act alone: each one changes how much of the others is released, so the cycle runs on by itself, month after month. This Higher-tier lesson explains how FSH, LH, oestrogen and progesterone control each other, and how to read a graph of their levels.
 LV: GCSE · Higher
 O: Explain how FSH, oestrogen, LH and progesterone affect each other to control the cycle (Higher)
@@ -22695,7 +22695,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.4 "Hormo
 SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction": follicles release estrogen; high estrogen causes FSH and especially LH to rise rapidly; the LH spike causes ovulation; progesterone inhibits FSH and LH; the endometrium degenerates as progesterone drops | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
 
 ## Contraception
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Contraception lets people choose whether and when to have children. Some methods use hormones to stop eggs maturing; others stop sperm and egg meeting in other ways. This lesson covers how each method works and how to weigh one method against another.
 LV: GCSE · Foundation and Higher
 O: Describe how hormonal methods of contraception work
@@ -22783,7 +22783,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.5 "Contr
 SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth", Contraception and Birth Control and Table 43.3: how each method works, and failure rates in typical use over 12 months | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
 
 ## Treating infertility
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some couples can't conceive a baby. The same hormones that control the menstrual cycle can be given as medicines to help. This Higher-tier lesson covers fertility drugs and IVF, and why fertility treatment is hard on the people who have it.
 LV: GCSE · Higher
 O: Explain how FSH and LH are used in a fertility drug (Higher)
@@ -22940,7 +22940,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.7 "Negat
 SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the adrenal medulla releases epinephrine in response to stress, increasing heart rate and blood glucose; the thyroid makes thyroxine, which increases ATP production; TSH from the pituitary stimulates the thyroid; negative feedback regulates hormone release | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
 
 ## Plant hormones
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Plants have no nervous system, but they still respond to their surroundings: shoots grow towards light, roots grow down, seeds germinate and fruit ripens. All of this is controlled by plant hormones. This lesson covers auxin and the tropisms it causes, and (Higher tier) the roles of gibberellins and ethene.
 LV: GCSE · Foundation and Higher (biology only)
 O: Explain how an unequal spread of auxin makes shoots and roots respond to light and gravity
@@ -23116,7 +23116,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.2 "Use o
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", Growth Responses: synthetic auxins as herbicides; auxin as a rooting hormone for cuttings; gibberellins break dormancy and enlarge grapes; growers control ripening with ethylene | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
 ## Key ideas: genes, environment and evolution
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Why do living things look the way they do, and why are there so many kinds? This lesson brings together three key ideas: an organism's characteristics come from its genome and its environment, natural selection changes populations over time, and evolution explains both the variety of life and how all living things are related.
 LV: GCSE · Foundation and Higher
 O: Describe how the genome and the environment together affect an organism's phenotype
@@ -23222,7 +23222,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.8 "Key idea
 SRC: OpenStax, Biology 2e, sections 19.3 "Adaptive Evolution" (individuals best matched to their environment are most likely to survive and reproduce, passing on their genes; new alleles arise by mutation) and 20.1 "Organizing Life on Earth" (phylogenetic trees show evolutionary relationships; related groups share an ancestor) | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
 
 ## Continuous and discontinuous variation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: No two people are exactly alike. This lesson sorts differences between living things into continuous and discontinuous variation, and shows how to collect data on them and display it with the right graph: a histogram for continuous data and a bar chart for discontinuous data.
 LV: GCSE · Foundation and Higher
 O: Describe continuous and discontinuous variation, with examples
@@ -23346,7 +23346,7 @@ SRC: Cambridge IGCSE (9-1) Biology (0970) syllabus, section 1.3 "Features of org
 SRC: OpenStax, Biology 2e, section 28.5 "Superphylum Ecdysozoa: Arthropods": jointed exoskeleton, segmented body, and the features of the main arthropod groups | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-arthropods
 
 ## Gametogenesis and fertilisation in mammals
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A human life begins when one sperm and one oocyte meet, but both gametes take years to prepare. This lesson covers how sperm and oocytes are made, the events at fertilisation that let only one sperm in, and how the embryo reaches the uterus and implants.
 LV: A level · Eduqas, WJEC and Pearson Edexcel
 O: Describe spermatogenesis and oogenesis
@@ -23421,7 +23421,7 @@ SRC: Pearson Edexcel AS level Biology A (8BN0) specification, topic 3 "Cell stru
 SRC: OpenStax, Biology 2e, section 43.6 "Fertilization and Early Embryonic Development": acrosomal reaction, cortical reaction, prevention of polyspermy, cleavage, blastocyst and implantation | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development
 
 ## Flower structure and pollination
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A flower is a plant's reproductive organ, and every part of it has a job. This lesson names and draws the parts of an insect-pollinated flower, explains self-pollination and cross-pollination, and compares flowers that rely on insects with flowers that rely on the wind.
 LV: GCSE · Foundation and Higher
 O: Identify and draw the parts of an insect-pollinated flower and state the function of each part
@@ -23547,7 +23547,7 @@ SRC: Cambridge International, Cambridge IGCSE Biology (0610) syllabus, section 1
 SRC: OpenStax, Biology 2e, section 32.2 "Pollination and Fertilization": pollen tube growth and fertilisation in flowering plants | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization
 
 ## Breeding disease-resistant wheat and rice
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Fungal rusts can wipe out a wheat field, and rice blast destroys enough rice each year to feed millions. This lesson explains how plant breeders find resistance genes, often in wild relatives, and move them into high-yielding varieties of wheat and rice, and why the job is never finished.
 LV: A level · Cambridge International
 O: Explain why disease resistance is bred into wheat and rice, and where resistance alleles are found
@@ -23624,7 +23624,7 @@ SRC: Cambridge International, AS & A Level Biology (9700) syllabus, section 17.2
 SRC: Wikipedia, "Ug99": a wheat stem rust strain that overcame widely used resistance genes | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Ug99
 
 ## Genetic and environmental variation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: No two people are exactly alike, not even identical twins. This lesson explains how differences in genotype arise and are passed on, how the environment changes the way genes are expressed, and how scientists separate the effects of the two, for example by studying twins.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain how genotypic variation arises through mutation and sexual reproduction
@@ -23750,7 +23750,7 @@ SRC: OCR, A level Biology B (Advancing Biology, H422) specification, section 4.2
 SRC: OpenStax, Anatomy and Physiology 2e, section 27.1 "Anatomy and Physiology of the Male Reproductive System": seminiferous tubules, Sertoli cells, Leydig cells and sperm structure | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system
 
 ## Making eggs and sperm: gametogenesis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Eggs and sperm are made by special cell divisions in the ovaries and testes. This lesson follows oogenesis and the development of a follicle through to ovulation and the corpus luteum, and spermatogenesis in the testis with the Sertoli and Leydig cells that support it.
 LV: Level 3 · BTEC National
 O: Describe oogenesis, from oogonia to the secondary oocyte
@@ -23843,7 +23843,7 @@ SRC: OpenStax, Biology 2e, section 43.3 "Human Reproductive Anatomy and Gametoge
 SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction": FSH and LH acting on Sertoli and Leydig cells; ovulation and the corpus luteum | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
 
 ## Fertilisation and implantation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Conception needs an egg and a sperm to meet in the oviduct, fuse into one cell, and then settle into the uterus. This lesson follows that journey: how the egg and sperm are moved, the acrosome and cortical reactions at fertilisation, and implantation of the embryo, and compares this with assisted conception.
 LV: Level 3 · Cambridge Advanced National
 O: Describe how the egg and sperm are brought together in the oviduct
@@ -24099,7 +24099,7 @@ SRC: Cambridge IGCSE Biology (0610) syllabus, section 1.3 "Features of organisms
 SRC: Cambridge IGCSE (9-1) Biology (0970) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
 
 ## Apoptosis: programmed cell death
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cells don't only die from injury: many die on purpose, in a controlled sequence that makes sure no damage is done to neighbours. This lesson covers the stages of apoptosis, what it does for an organism, and how it differs from necrosis.
 LV: A level · OCR Biology B (Advancing Biology)
 O: Describe the principal stages of apoptosis
@@ -24228,7 +24228,7 @@ SRC: Eduqas A level Biology specification, section B on structure and function o
 SRC: WJEC A level Biology specification, section B on structure and function of flowering plants | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Tissue matching and transplant rejection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A kidney from a stranger can save a life, but the recipient's body may attack it. This lesson covers why the immune system rejects transplanted organs, how tissue typing finds a good match, and how drugs reduce rejection.
 LV: GCSE · WJEC
 O: Explain why a transplanted organ can be rejected
@@ -24278,7 +24278,7 @@ SRC: WJEC GCSE Biology specification, unit 2 "Maintenance of life", section 2.8 
 SRC: NHS, Kidney transplant | secondary | 2026-12-08 | https://www.nhs.uk/conditions/kidney-transplant/
 
 ## Polygenic disorders and complex inheritance
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some conditions follow a clear family pattern, but many of the most common diseases do not. This lesson explains what makes a disorder polygenic and why its inheritance is so much harder to predict than that of a single-gene disorder.
 LV: Level 3 · Cambridge Advanced National
 O: Distinguish polygenic disorders from monogenic disorders
@@ -24404,7 +24404,7 @@ SRC: OpenStax, Biology 2e, section 16.2 "Prokaryotic Gene Regulation": the trp a
 SRC: Pearson, AS Biology A (8BN0) specification, Topic 3 "Voice of the genome", gene expression and specialised cells | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930908_GCE2015_AS_BioA_spec.pdf
 
 ## Cell potency and the cell cycle
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Not every cell in your body has the same future. A fertilised egg can become a whole person, a stem cell in your bone marrow can only make blood cells, and a mature nerve cell will stay as it is. The ability of a cell to become other types is called its potency. To follow the story you also need the cell cycle, which gets cells ready to divide, and the idea of haploid and diploid cells.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Describe the stages of interphase and what happens in each
@@ -24524,7 +24524,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genetic variation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
 
 ## Hybrid maize from inbred lines
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most maize grown in farm fields today is a hybrid: every plant is almost the same and grows unusually well. This lesson explains how breeders first inbreed maize to make pure lines, then cross two different lines to obtain vigorous and uniform hybrid seed.
 LV: A level · Cambridge International
 O: Describe how inbreeding produces uniform, homozygous lines of maize and why they lose vigour
@@ -24581,7 +24581,7 @@ SRC: Cambridge International, AS and A Level Biology (9700) syllabus, section 17
 SRC: Wikipedia, Heterosis | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Heterosis
 
 ## Sexual and asexual reproduction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
 LV: GCSE · Foundation and Higher
 O: Describe sexual reproduction as the fusion of male and female gametes, and asexual reproduction as one parent making clones
@@ -24680,7 +24680,7 @@ SRC: OpenStax, Biology 2e, section 11.2 "Sexual Reproduction": advantages of var
 SRC: OpenStax, Biology 2e, section 43.1 "Reproduction Methods": asexual and sexual reproduction compared | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods
 
 ## Meiosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body cells have 46 chromosomes each, yet you grew from one cell made when a sperm met an egg. If each of those had 46 too, you would have 92. This lesson explains how meiosis gives gametes half the usual number of chromosomes, how fertilisation restores it, and how the embryo then grows by mitosis.
 LV: GCSE · Foundation and Higher
 O: Describe how cells in the reproductive organs divide by meiosis to form four genetically different gametes
@@ -24748,7 +24748,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.2 "Meios
 SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis": one round of replication and two divisions give four haploid cells; fertilisation restores the diploid number | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
 
 ## Artificial selection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Wheat with heavy ears of grain, cows that give over 30 litres of milk a day and hundreds of dog breeds all exist because humans chose which organisms were allowed to breed. This lesson covers how artificial selection works, what it is used for, and the ethical problems it raises.
 LV: A level · OCR Biology A
 O: Explain the principles of artificial selection and describe its uses
@@ -24804,7 +24804,7 @@ SRC: OCR, A Level Biology A (H420) specification, section 6.1.2 | standard | 202
 SRC: Wikipedia, Selective breeding | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Selective_breeding
 
 ## DNA and the genome
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every cell in your body carries a set of instructions about two metres long, folded into a nucleus far too small to see. This lesson describes DNA as a double helix of nucleotides, explains how three bases code for one amino acid, and asks why reading the whole human genome matters for medicine.
 LV: GCSE · Foundation and Higher (DNA structure: biology only)
 O: Describe DNA as a polymer of two strands in a double helix, found in chromosomes, and define a gene and the genome
@@ -25027,7 +25027,7 @@ SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis": amino
 SRC: OpenStax, Biology 2e, section 16.1 "Regulation of Gene Expression": genes are switched on and off by regulatory regions of DNA | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression
 
 ## Evidence used to classify organisms
-TIER: AI-checked
+TIER: Expert-reviewed
 S: For centuries biologists sorted living things by what they looked like. Today they also compare DNA and proteins, and this new evidence has moved whales next to hippos and split living things into three domains. This lesson describes the types of evidence used in classification and explains how classification changes when new evidence is found.
 LV: A level · AS and A level
 O: Describe the types of evidence used to classify organisms, from observable features to molecular evidence
@@ -25085,7 +25085,7 @@ SRC: OCR, A level Biology B (Advancing Biology) H422 specification, sections 3.1
 SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships": homologous and analogous structures, and molecular comparisons of DNA used to build phylogenies | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
 
 ## Human activity and the threat to biodiversity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Over more than three billion years, life has branched into millions of species, yet species are now being lost far faster than in most of Earth's history. This lesson explains how the variety of life grew so extensive, the main ways human activity is threatening it, and how scientists judge how serious the threat is.
 LV: A level · AS and A level
 O: Explain how the variety of life on Earth became extensive over geological time
@@ -25155,7 +25155,7 @@ SRC: OpenStax, Biology 2e, section 47.3 "Threats to Biodiversity" (habitat loss,
 SRC: OpenStax, Biology 2e, section 47.1 "The Biodiversity Crisis" (types of biodiversity, past mass extinctions and present extinction rates) | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis
 
 ## Genetic inheritance
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Two brown mice can have a white baby. This lesson explains the words geneticists use, from alleles to phenotype, then shows how to use a Punnett square to predict the offspring of a cross, express the result as a ratio or probability, and read a family tree.
 LV: GCSE · Foundation and Higher
 O: Explain what is meant by allele, gene, chromosome, gamete, dominant and recessive, heterozygous and homozygous, phenotype and genotype
@@ -25331,7 +25331,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, section
 SRC: OpenStax, Biology 2e, section 32.2 "Pollination and Fertilization": pollen tube growth and double fertilisation in angiosperms | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization
 
 ## Inherited disorders and sex determination
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some disorders are passed down through families by alleles, and whether a baby is a boy or a girl is decided by one pair of chromosomes. This lesson covers polydactyly and cystic fibrosis, how to use crosses to predict them and to show sex inheritance, and the economic, social and ethical issues of screening embryos.
 LV: GCSE · Foundation and Higher
 O: Describe polydactyly and cystic fibrosis as inherited disorders caused by a dominant and a recessive allele
@@ -25439,7 +25439,7 @@ SRC: NHS, "Cystic fibrosis: causes": a faulty gene inherited from both parents; 
 SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders": sex chromosomes, XX and XY | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
 
 ## Variation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: No two people, dogs or daisies are exactly alike. This lesson looks at where those differences come from: the genes an organism inherits, the conditions it grows up in, or both together. It also explains why variation in a population is so large, and how new variants appear through mutation.
 LV: GCSE · Foundation and Higher
 O: Describe variation and explain that it can have genetic causes, environmental causes or both
@@ -25531,7 +25531,7 @@ SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genet
 SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations and their consequences | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
 
 ## Evolution by natural selection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: All living things today descend from simple cells that lived over three billion years ago. This lesson explains how that happened: variation, a struggle to survive, and the passing on of the alleles that helped. It ends with how one species can split into two.
 LV: GCSE · Foundation and Higher
 O: Describe evolution as inherited characteristics of a population changing over time, driven by natural selection
@@ -25620,7 +25620,7 @@ SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": natural selec
 SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": reproductive isolation and allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
 
 ## Selective breeding
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Modern maize, Friesian cows and Labradors were all shaped by people choosing which animals and plants to breed. This lesson explains how selective breeding works, what people breed for, how it has changed our food, and why too much of it can harm a breed.
 LV: GCSE · Foundation and Higher
 O: Describe selective breeding as people choosing which plants and animals breed, to bring out chosen characteristics
@@ -25707,7 +25707,7 @@ SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": artificial se
 SRC: Smithsonian National Museum of Natural History, "Teosinte to maize": domestication of maize by selection | secondary | 2026-12-06 | https://naturalhistory.si.edu/education/teaching-resources/life-science/teosinte-maize
 
 ## Genetic engineering
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Diabetics once injected insulin taken from pigs' pancreases. Today almost all of it is made by bacteria carrying a human gene. This lesson explains what genetic engineering is, how a gene is moved, what it is used for in farming and medicine, and why some people are worried about it.
 LV: GCSE · Foundation and Higher
 O: Describe genetic engineering as changing an organism's genome by adding a gene from another organism
@@ -25817,7 +25817,7 @@ SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": gene cloning with plasm
 SRC: National Academies of Sciences, Engineering, and Medicine, "Genetically Engineered Crops: Experiences and Prospects" (2016) | secondary | 2016-05-17 | https://nap.nationalacademies.org/catalog/23395/genetically-engineered-crops-experiences-and-prospects
 
 ## Cloning
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In 1996 a sheep called Dolly was born with no father: she was a clone of an adult ewe. This lesson covers four ways of making clones, from a gardener's cuttings to adult cell cloning, and weighs up the benefits and risks of cloning plants and animals.
 LV: GCSE · Foundation and Higher
 O: Describe how plants are cloned by tissue culture and by cuttings
@@ -25919,7 +25919,7 @@ SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": reproductive cloning by
 SRC: The Roslin Institute, University of Edinburgh, "Dolly the sheep" | secondary | 2026-12-06 | https://www.ed.ac.uk/roslin/about/dolly
 
 ## Darwin and the theory of evolution
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In 1859 Charles Darwin published a book that changed biology for ever. This lesson follows how he reached the theory of evolution by natural selection, how it differs from Lamarck's earlier idea, and why so many people took decades to accept it.
 LV: GCSE · Foundation and Higher
 O: Describe how Darwin developed the theory of evolution by natural selection and summarise its main ideas
@@ -26014,7 +26014,7 @@ SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": Darwin, the G
 SRC: Natural History Museum, London, "Charles Darwin: history's most famous biologist" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html
 
 ## Wallace and speciation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Darwin wasn't the only person to think of natural selection. This lesson tells the story of Alfred Russel Wallace, who reached the same idea on the other side of the world, his work on warning colours and on how new species form, and the steps by which one species can become two.
 LV: GCSE · Foundation and Higher
 O: Describe Wallace's work and how it led Darwin to publish the theory of natural selection
@@ -26084,7 +26084,7 @@ SRC: Natural History Museum, London, "Who was Alfred Russel Wallace?" | secondar
 SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
 
 ## Understanding genetics
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Today we know genes are sections of DNA on chromosomes. Working that out took about a hundred years and many scientists. This lesson follows the story from Mendel's pea plants to the structure of DNA, and asks why Mendel's discovery was ignored in his lifetime.
 LV: GCSE · Foundation and Higher
 O: Describe Mendel's breeding experiments and what he concluded about inheritance
@@ -26229,7 +26229,7 @@ SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": evidence of e
 SRC: Natural History Museum, London, "What is a fossil?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-are-fossils.html
 
 ## Extinction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: More than 99% of all species that have ever lived are now extinct. This lesson explains what extinction means, the factors that can wipe a species out, from new predators to asteroid strikes, and why the rate of extinction today worries scientists.
 LV: GCSE · Foundation and Higher
 O: Define extinction
@@ -26293,7 +26293,7 @@ SRC: Natural History Museum, London, "What happened to the dodo?" | secondary | 
 SRC: OpenStax, Biology 2e, section 47.2 "Biodiversity, Mass Extinctions and Human Impact" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
 
 ## Antibiotic-resistant bacteria
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Antibiotics once turned deadly infections into minor illnesses. Now some bacteria shrug them off. This lesson explains how bacteria evolve resistance so fast, why resistant strains like MRSA spread, and what doctors, patients and farmers can do to slow it down.
 LV: GCSE · Foundation and Higher
 O: Explain why bacteria can evolve rapidly and how an antibiotic-resistant strain develops and spreads
@@ -26501,7 +26501,7 @@ SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth": taxonomic le
 SRC: Natural History Museum, London, "What is taxonomy?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-is-taxonomy.html
 
 ## New models of classification
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Linnaeus could only sort organisms by what he could see. Better microscopes and chemical analysis of DNA changed that. This lesson explains how new evidence led to Carl Woese's three-domain system, and how evolutionary trees show the relationships between living and extinct organisms.
 LV: GCSE · Foundation and Higher
 O: Describe how improvements in microscopes and biochemistry led to new models of classification
@@ -26586,7 +26586,7 @@ SRC: Woese, C. R., Kandler, O. and Wheelis, M. L., "Towards a natural system of 
 SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
 
 ## Pathogens, parasites and portals of entry
-TIER: AI-checked
+TIER: Expert-reviewed
 S: To cause disease, a pathogen first has to get into the body. This lesson looks at the routes pathogens use to get in, then at examples of bacterial diseases, a fungal disease (histoplasmosis), protozoan diseases, and parasites that live on or inside us, such as ticks, mites and worms.
 LV: Level 3 · Cambridge Advanced National in Human Biology and BTEC National in Applied Human Biology
 O: Describe the portals of entry that pathogens use to get into the body
@@ -26692,7 +26692,7 @@ SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, se
 SRC: NHS, "Tuberculosis (TB)" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/tuberculosis-tb/
 
 ## Biodiversity as a source of medicines
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many of the medicines in a hospital pharmacy were first found in a mould, a soil bacterium or a forest plant. This lesson gives examples of medicines from microorganisms and plants, explains why this is a reason to keep biodiversity, and introduces personalised medicine.
 LV: A level · Biology
 O: Give examples of medicines that come from microorganisms and plants
@@ -26750,7 +26750,7 @@ SRC: OCR, A Level Biology A (H420) specification, module 4.2.2 "Biodiversity" | 
 SRC: OpenStax, Biology 2e, section 47.2 "The Importance of Biodiversity to Human Life": medicines from plants and microorganisms | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/47-2-the-importance-of-biodiversity-to-human-life
 
 ## Infection, hosts and disease patterns
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body carries trillions of microorganisms, nearly all harmless, yet a few can sweep round the world in months. This lesson sets out the language of infectious disease: hosts and agents, how infections pass on, the terms used to describe immunity and treatment, and how disease can be endemic, epidemic or pandemic.
 LV: A level · Year 2
 O: Describe the human body as a host for other organisms, and the main types of infectious agent
@@ -26843,7 +26843,7 @@ SRC: OpenStax, Microbiology, section 16.1 "The Language of Epidemiologists": end
 SRC: OpenStax, Microbiology, section 16.2 "Tracking Infectious Diseases" and 16.3 on transmission routes: contact, vehicle and vector transmission | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/16-2-tracking-infectious-diseases
 
 ## Virulence factors of pathogens
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some bacteria cause a mild sore throat while close relatives can kill within days. This lesson explains the virulence factors that let bacteria, fungi, protists, viruses and prions get into a host, damage it and avoid its immune system, and how protists are classified.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the virulence factors of bacteria, including adhesins, endotoxins and exotoxins, immune evasion and incubation periods
@@ -26921,7 +26921,7 @@ SRC: OpenStax, Microbiology, section 15.3 "Virulence Factors of Bacterial and Vi
 SRC: OpenStax, Microbiology, section 15.4 "Virulence Factors of Eukaryotic Pathogens": fungal proteases and protozoan antigenic variation | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/15-4-virulence-factors-of-eukaryotic-pathogens
 
 ## Tuberculosis and Lyme disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Tuberculosis still kills over a million people a year, and Lyme disease is spreading as ticks move into new areas. This lesson describes what causes each disease, how each is passed on, and how the risk can be reduced.
 LV: A level · Year 1
 O: Describe the cause and transmission of tuberculosis, and how its spread is controlled
@@ -26976,7 +26976,7 @@ SRC: OpenStax, Microbiology, section 22.2 "Bacterial Infections of the Respirato
 SRC: OpenStax, Microbiology, section 25.2 "Bacterial Infections of the Circulatory and Lymphatic Systems": Lyme disease is caused by Borrelia burgdorferi and transmitted by ticks | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/25-2-bacterial-infections-of-the-circulatory-and-lymphatic-systems
 
 ## Cholera
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cholera can kill a healthy adult within a day, simply by draining water out of the body. This lesson looks at the bacterium behind it, Vibrio cholerae, how it passes from person to person in dirty water and food, how its toxin makes the gut lose so much water, and how the disease is treated and prevented.
 LV: A level
 O: Describe the bacterium that causes cholera and how cholera is transmitted
@@ -27047,7 +27047,7 @@ SRC: Cambridge International, AS & A Level Biology (9700) syllabus, topic 10.1 "
 SRC: OpenStax, Microbiology, section 24.4 "Bacterial Infections of the Gastrointestinal Tract": Vibrio cholerae is spread in contaminated water and food, and cholera toxin causes loss of electrolytes and water, treated by oral rehydration | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/24-4-bacterial-infections-of-the-gastrointestinal-tract
 
 ## Protist and fungal structure
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Protists and fungi are eukaryotes, so their cells look much more like ours than bacteria do. This lesson looks at the structure of single-celled protists and how they are grouped by the way they move, and at how fungi are built, from single-celled yeasts to networks of threads.
 LV: Level 3 · BTEC National
 O: Describe the eukaryotic structure of protists and classify them by how they move
@@ -27111,7 +27111,7 @@ SRC: OpenStax, Microbiology, section 5.1 "Unicellular Eukaryotic Parasites": pro
 SRC: OpenStax, Microbiology, section 5.3 "Fungi": fungi have chitin cell walls; yeasts are unicellular and bud, and moulds form hyphae and mycelia and produce spores | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/5-3-fungi
 
 ## Parasitic diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A parasite lives on or in another organism and harms it to survive. This lesson looks at three kinds that infect humans: single-celled protozoa such as Giardia and the amoeba behind dysentery, parasitic worms such as roundworms and tapeworms, and parasites that live on the outside of the body, such as head lice.
 LV: Level 3 · BTEC National
 O: Describe protozoal diseases, including giardiasis and amoebic dysentery, and how they spread
@@ -27179,7 +27179,7 @@ SRC: OpenStax, Microbiology, section 25.6 "Protozoan Infections of the Gastroint
 SRC: OpenStax, Microbiology, section 5.2 "Parasitic Helminths": nematodes such as Ascaris and cestodes such as Taenia, with tapeworms attaching by hooks and suckers | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/5-2-parasitic-helminths
 
 ## Septate fungal hyphae
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many fungi that infect people, such as the ones behind athlete's foot, grow as threads divided by cross-walls. This lesson covers how a fungus is built from hyphae, how the perforated cross-walls let substances move yet can seal off damage, and how this structure helps identify a fungal infection.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the structure of fungal hyphae and a mycelium
@@ -27246,7 +27246,7 @@ SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, sect
 SRC: OpenStax, Biology 2e, section 24.1 "Characteristics of Fungi": hyphae, mycelium, chitin cell walls, and septate and coenocytic hyphae with perforated septa | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi
 
 ## Sources of pathogens
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some infections only ever pass between people; others come from animals, or from soil and water. This lesson classifies infectious diseases by where the pathogen lives, as anthroponoses, zoonoses and sapronoses, and explains why the source decides how a disease can be controlled.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Classify infectious diseases by the source of the pathogen as anthroponoses, zoonoses or sapronoses, with examples
@@ -27296,7 +27296,7 @@ SRC: Pearson, BTEC Level 3 National in Applied Human Biology specification, Unit
 SRC: OpenStax, Microbiology, section 16.3 "Modes of Disease Transmission": reservoirs, zoonoses and transmission routes | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission
 
 ## Prion diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most infections are caused by living things or viruses, but one group of brain diseases is passed on by a protein. This lesson explains what prions are, how they damage the brain, and how Creutzfeldt-Jakob disease and kuru are caught.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Explain what a prion is and how prions damage the brain
@@ -27360,7 +27360,7 @@ SRC: OpenStax, Biology 2e, section 21.4 "Other Acellular Entities: Prions and Vi
 SRC: NHS, "Creutzfeldt-Jakob disease (CJD)": types of CJD and how it is caught | secondary | 2026-12-08 | https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/
 
 ## Fungal, protozoan and tapeworm infections
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Not all infections are caused by bacteria and viruses. This lesson looks at three other kinds of pathogen: the fungus that causes histoplasmosis, protozoans spread in water and food, and the tapeworm that causes hydatid disease. It covers how each is spread, the damage it does, and how it is treated and prevented.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how histoplasmosis and protozoan infections are spread, including by water and food
@@ -27412,7 +27412,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: WHO, "Echinococcosis" fact sheet: cystic echinococcosis is caused by Echinococcus granulosus larvae; dogs are definitive hosts, people are infected by swallowing eggs, and cysts form mainly in the liver and lungs; treatment includes surgery and albendazole, and prevention includes deworming dogs | secondary | 2026-12-08 | https://www.who.int/news-room/fact-sheets/detail/echinococcosis
 
 ## Lyme disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Lyme disease is a bacterial infection spread by tick bites. This lesson describes its cause, how it spreads and its symptoms, then weighs up the advantages and disadvantages of the ways it is treated and prevented.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the cause, spread and symptoms of Lyme disease
@@ -27464,7 +27464,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Lyme disease": a bacterial infection spread by infected ticks, often causing a circular red rash; it is treated with antibiotics, and tick bites are reduced by covering skin, using repellent and removing ticks quickly | secondary | 2026-12-08 | https://www.nhs.uk/conditions/lyme-disease/
 
 ## Medications for health and wellbeing
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Medicines support patients' physical and mental health, but every medicine has risks as well as benefits. This lesson describes the main types of medication and how they work, then explains how benefits and risks are weighed and how patients are supported to take medicines safely.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the main types of medication and how they work
@@ -27518,7 +27518,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: NHS, "Antibiotics": antibiotics treat bacterial infections but not viruses; overusing them makes bacteria more likely to become resistant | secondary | 2026-12-08 | https://www.nhs.uk/conditions/antibiotics/
 
 ## Classifying pharmaceutical drugs
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Caffeine keeps you awake, a sleeping pill calms you down and some drugs change what you see and hear. This lesson sorts pharmaceutical drugs into groups by what they do to the body, explains what each group is used for, and shows the other ways drugs are classified.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the main types of pharmaceutical drug by their effect, and the purpose of each type
@@ -27623,7 +27623,7 @@ SRC: OCR, A Level Biology A (H420) specification, section 4.2.2 "Classification 
 SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
 
 ## Communicable diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Colds, food poisoning and athlete's foot are all caused by living things too small to see, which pass from one person to the next. This lesson introduces the four kinds of microorganism that cause infectious disease, how bacteria and viruses make you ill, how pathogens spread between animals and plants, and the ways we can stop them spreading.
 LV: GCSE · Foundation and Higher
 O: Name the four types of pathogen, and explain how bacteria and viruses make us ill
@@ -27753,7 +27753,7 @@ SRC: OpenStax, Microbiology, sections 6.1 "Viruses" and 6.2 "The Viral Life Cycl
 SRC: OpenStax, Microbiology, section 13.3 "Using Chemicals to Control Microorganisms": handwashing with soap carries microorganisms away and is critical for public health | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms
 
 ## Viral diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Viruses cause some of the most serious diseases in humans and plants. This lesson looks at three that you need to know: measles, spread through the air; HIV, which attacks the immune system itself; and tobacco mosaic virus, which damages crops. For each, you'll learn the symptoms, how it spreads and how its spread is controlled.
 LV: GCSE · Foundation and Higher
 O: Describe the symptoms of measles, how it spreads and why children are vaccinated against it
@@ -27844,7 +27844,7 @@ SRC: OpenStax, Microbiology, section 25.3 "Viral Infections of the Circulatory a
 SRC: OpenStax, Microbiology, section 6.2 "The Viral Life Cycle": most plant viruses are transmitted by contact between plants and can enter through wounds | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle
 
 ## Fungal hyphae and nutrition
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The mould on old bread, the mushroom in a wood and the fungus behind athlete's foot are all built from the same microscopic threads. This lesson explains how hyphae and mycelium are organised, how fungi digest food outside themselves, and how some fungi live on human skin.
 LV: Level 3 · Cambridge Advanced National Human Biology
 O: Describe the structure of hyphae and mycelium and the role of spores
@@ -27918,7 +27918,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: OpenStax, Biology 2e, section 24.1 "Characteristics of Fungi": hyphae, mycelium, chitin cell walls, extracellular digestion and absorption, and reproduction by spores | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi
 
 ## Bacterial diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some bacteria make us ill by multiplying inside the body and releasing toxins. This lesson covers two bacterial diseases you need to know: Salmonella food poisoning, caught from food, and gonorrhoea, a sexually transmitted disease. For each, you'll learn its symptoms, how it spreads, and how its spread is controlled, including why gonorrhoea has become harder to treat.
 LV: GCSE · Foundation and Higher
 O: Describe how Salmonella food poisoning is spread, its symptoms, and how its spread is controlled
@@ -28008,7 +28008,7 @@ SRC: OpenStax, Microbiology, section 24.3 "Bacterial Infections of the Gastroint
 SRC: OpenStax, Microbiology, section 13.2 "Using Physical Methods to Control Microorganisms": heat kills microbes by damaging membranes and denaturing proteins | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms
 
 ## Fungi: structure and function
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Fungi cause infections from athlete's foot to life-threatening lung disease, yet they also give us bread, antibiotics and medicines. This lesson looks at what fungi look like down a microscope and how their chitin walls, hyphae and spores suit the way they live.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Identify the key structures of fungi in photomicrographs and drawings
@@ -28076,7 +28076,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: OpenStax, Biology 2e, section 24.1 "Characteristics of Fungi" (chitin walls; hyphae and mycelium; spores) | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi
 
 ## Fungal and protist diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Two more types of pathogen complete the set: fungi and protists. This lesson covers rose black spot, a fungal disease that gardeners know well, and malaria, a disease caused by a protist and carried by mosquitoes, which kills many people every year. For each, you'll learn the symptoms, how it spreads and how it is controlled.
 LV: GCSE · Foundation and Higher
 O: Describe the symptoms of rose black spot, how it spreads and how it is treated
@@ -28166,7 +28166,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.3.1.4 "Fung
 SRC: OpenStax, Microbiology, section 25.4 "Parasitic Infections of the Circulatory and Lymphatic Systems": malaria is transmitted by Anopheles mosquitoes, causes cycles of fever and chills and can be fatal; insecticide-treated bed nets limit its spread | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
 
 ## Targeted cancer therapies
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chemotherapy kills any rapidly dividing cell, which is why it causes hair loss and sickness. This lesson explains three newer approaches that aim more precisely: monoclonal antibody therapy, angiogenesis inhibitors and T-cell therapy.
 LV: Level 3 · BTEC National
 O: Explain how monoclonal antibody therapy targets cancer cells
@@ -28225,7 +28225,7 @@ SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 
 SRC: National Cancer Institute, "Angiogenesis Inhibitors" | secondary | 2026-12-08 | https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/angiogenesis-inhibitors-fact-sheet
 
 ## Human defence systems
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your body meets millions of microorganisms every day, yet you are rarely ill. This lesson covers the two lines of defence that keep most pathogens out or destroy them: the barriers that stop pathogens getting in, and the immune system, whose white blood cells attack pathogens that do get inside.
 LV: GCSE · Foundation and Higher
 O: Describe how the skin, nose, trachea and bronchi, and stomach stop pathogens entering the body
@@ -28315,7 +28315,7 @@ SRC: OpenStax, Biology 2e, section 42.1 "Innate Immune Response": the skin is a 
 SRC: OpenStax, Microbiology, section 18.1 "Overview of Specific Adaptive Immunity": antibodies are specific to one antigen, and can neutralise toxins | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity
 
 ## Vaccination
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A vaccine trains your immune system before you ever meet the real disease. This lesson explains what a vaccine contains, why a vaccinated person's white blood cells respond so much faster when the real pathogen arrives, and why vaccinating most of a population protects even the people who aren't vaccinated.
 LV: GCSE · Foundation and Higher
 O: Describe what a vaccine contains and how it makes white blood cells produce antibodies
@@ -28399,7 +28399,7 @@ SRC: OpenStax, Microbiology, section 18.5 "Vaccines": vaccines contain weakened 
 SRC: OpenStax, Microbiology, section 18.1 "Overview of Specific Adaptive Immunity": the secondary response is faster and stronger than the primary response | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity
 
 ## The chain of infection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An infection spreads only when a series of steps all happen. This lesson describes the six links in the chain of infection and how breaking any one of them stops disease spreading.
 LV: Level 3 · BTEC National
 O: Describe the six links in the chain of infection
@@ -28446,7 +28446,7 @@ SRC: Pearson BTEC National in Applied Human Biology specification, Unit 1 | stan
 SRC: OpenStax, Microbiology, 16.3 "Modes of Disease Transmission" | secondary | 2026-12-07 | https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission
 
 ## Antibiotics and painkillers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When you are ill, a doctor might prescribe an antibiotic, or tell you to take a painkiller and rest. These medicines do very different jobs. This lesson explains what antibiotics do and why they don't work on colds, what painkillers can and can't do, why drugs against viruses are so hard to make, and why bacteria that resist antibiotics worry doctors.
 LV: GCSE · Foundation and Higher
 O: Explain how antibiotics treat bacterial diseases, and why the right antibiotic must be used for each bacterium
@@ -28546,7 +28546,7 @@ SRC: OpenStax, Microbiology, section 14.4 "Mechanisms of Other Antimicrobial Dru
 SRC: OpenStax, Microbiology, section 14.5 "Drug Resistance": resistant bacteria survive and reproduce under antibiotic selective pressure, and overuse accelerates resistance | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-5-drug-resistance
 
 ## Discovering and testing new drugs
-TIER: AI-checked
+TIER: Expert-reviewed
 S: It can take more than ten years to turn a promising chemical into a medicine you can buy. This lesson looks at where drugs come from, from foxgloves, willow trees and mould to the chemistry lab, and at the careful series of tests every new drug must pass to show it is safe and that it works.
 LV: GCSE · Foundation and Higher
 O: Describe how some drugs were first found in plants and microorganisms, and how most new drugs are made today
@@ -28658,7 +28658,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.9 "Disco
 SRC: OpenStax, Microbiology, section 14.1 "History of Chemotherapy and Antimicrobial Discovery": Alexander Fleming discovered penicillin from Penicillium mould | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery
 
 ## Monoclonal antibodies
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Antibodies are so precise that each one sticks to just one kind of molecule. Scientists have learned to make huge amounts of a single antibody and use it as a tool: in pregnancy tests, in the lab, in research and to treat cancer. This lesson explains what monoclonal antibodies are, how they are made using hybridoma cells, what they are used for, and why they haven't lived up to every early hope.
 LV: GCSE · Higher (biology only)
 O: Explain what monoclonal antibodies are and why each one targets a single molecule
@@ -28766,7 +28766,7 @@ SRC: OpenStax, Microbiology, section 20.1 "Polyclonal and Monoclonal Antibody Pr
 SRC: OpenStax, Microbiology, section 20.2 "Detecting Antigen-Antibody Complexes": fluorescent labelling of antibodies identifies the location of a specific protein | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/20-2-detecting-antigen-antibody-complexes
 
 ## Detecting and identifying plant diseases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Plants get ill too, and a farmer or gardener who spots the problem early can save a crop. This lesson covers the signs that a plant is diseased, the ways of finding out exactly what is wrong, the kinds of pathogen and pest that attack plants, and two problems that aren't caused by pathogens at all: shortages of mineral ions.
 LV: GCSE · Higher (biology only)
 O: Describe the signs that show a plant may be diseased
@@ -28870,7 +28870,7 @@ SRC: OCR, GCSE (9-1) Gateway Science Biology A (J247) specification, topic B6.3 
 SRC: Royal Horticultural Society, "Rose black spot": a fungal disease causing black spots on leaves | guidance | 2026-12-08 | https://www.rhs.org.uk/disease/rose-black-spot
 
 ## Plant defences
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A plant can't run from a hungry animal or a spreading fungus, yet most plants survive. This lesson covers the three ways plants defend themselves: physical barriers that keep microorganisms out, chemicals that kill bacteria or poison herbivores, and mechanical adaptations such as thorns that put animals off.
 LV: GCSE · Foundation and Higher (biology only)
 O: Describe the physical barriers that stop microorganisms getting into plants
@@ -28953,7 +28953,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.3.2 "Plant
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", "Defense Responses against Herbivores and Pathogens": bark and the waxy cuticle protect plants; thorns deter animals; many metabolites are toxic | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
 ## Liver fluke infection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A parasite the size of a leaf can live in the bile ducts of sheep, cattle and sometimes people. This lesson describes the liver fluke and the disease it causes, fasciolosis, and how it is spread.
 LV: Level 3 · Cambridge Advanced National Human Biology
 O: Describe the liver fluke and how it is transmitted
@@ -28995,7 +28995,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: CDC, DPDx Fascioliasis | secondary | 2026-12-07 | https://www.cdc.gov/dpdx/fascioliasis/index.html
 
 ## Powdery mildew of barley and crown gall
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Plants get infectious diseases just as people do. Some are caused by fungi, and some by bacteria. This lesson looks at two: powdery mildew of barley, a fungal disease, and crown gall, a bacterial disease that makes lumps on plant stems. It follows on from tobacco mosaic virus, the viral plant disease you have met.
 LV: GCSE · Foundation and Higher
 O: Describe the symptoms and spread of barley powdery mildew, a fungal disease of plants
@@ -29062,7 +29062,7 @@ SRC: OCR, GCSE (9-1) Biology A (Gateway Science) (J247) specification, topic B6.
 SRC: Wikipedia, Powdery mildew | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Powdery_mildew
 
 ## Neutrophils, basophils and mast cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Within minutes of a cut becoming infected, the area turns red and swollen, and white blood cells flood in. This lesson looks at three of the cells that do this work: neutrophils, which engulf bacteria, and basophils and mast cells, which release histamine and set off inflammation.
 LV: Level 3 · Cambridge Advanced National
 O: Describe the structure and role of neutrophils in the innate immune response
@@ -29125,7 +29125,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, uni
 SRC: OpenStax, Biology 2e, section 42.2 "Innate Immune Response": neutrophils, mast cells, basophils and inflammation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/42-2-innate-immune-response
 
 ## Randomised controlled trials
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a new treatment seems to work, how can doctors be sure it was the treatment and not chance, hope or the way patients were picked? The randomised controlled trial (RCT) is the design built to answer that question. This lesson explains each feature of an RCT and what bias it removes, and shows how to evaluate a trial's strengths and limitations.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the key features of a randomised controlled trial and explain how each one reduces bias
@@ -29197,7 +29197,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, top
 SRC: NHS, "Clinical trials": what clinical trials are, randomisation, placebo and blinding, informed consent and safety checks | secondary | 2026-12-10 | https://www.nhs.uk/conditions/clinical-trials/
 
 ## People and phases in drug development
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A new medicine is the work of hundreds of people over many years: scientists who find a target, others who model molecules on computers, test their safety, and run trials in patients, along with companies, regulators and patients themselves. This lesson explains what each type of researcher does and when, how the phases of clinical research set a safe dose and find side effects, and how the different stakeholders work together.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the role of each type of researcher in drug development and the phases in which each is most involved
@@ -29273,7 +29273,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, top
 SRC: NHS, "Clinical trials": phases of clinical trials, testing safety and side effects, randomisation, informed consent | secondary | 2026-12-10 | https://www.nhs.uk/conditions/clinical-trials/
 
 ## The ethics of vaccination programmes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A vaccination programme decides who is vaccinated, when, and whether it is required. This lesson explains how vaccinating enough of a population protects people who can't be vaccinated, and then looks at the ethical questions that have to be weighed when a programme is designed: how vaccines are tested, the risk of side effects, consent and compulsion, and who gets a vaccine first when supplies are limited.
 LV: A level · AS and A level
 O: Explain how a vaccination programme protects a population through herd immunity
@@ -29336,7 +29336,7 @@ SRC: Eduqas, GCE A Level Biology specification, Option A "Immunology and disease
 SRC: OpenStax, Microbiology, section 18.5 "Vaccines": how vaccines produce immunity, herd immunity, and concerns about vaccine safety | secondary | 2026-12-10 | https://openstax.org/books/microbiology/pages/18-5-vaccines
 
 ## Biosafety levels, cabinets and PPE
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Scientists who handle bacteria, viruses and human samples must protect themselves, their colleagues and the public. This lesson explains the biosafety classification levels, how biosafety cabinets work, and how to use personal protective equipment.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the biosafety classification levels and the containment each needs
@@ -29383,7 +29383,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 1 biosa
 SRC: Wikipedia, "Biosafety level": the four levels of containment precautions used to isolate dangerous biological agents in a laboratory | secondary | 2026-12-10 | https://en.wikipedia.org/wiki/Biosafety_level
 
 ## Malaria: cause, spread and control
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Malaria kills hundreds of thousands of people every year, most of them young children in Africa. It is caused not by a virus or a bacterium but by a single-celled protist carried by mosquitoes. This lesson explains what causes malaria, how it spreads and affects the body, how its spread can be stopped, and how it compares with HIV/AIDS and chlamydia.
 LV: GCSE · Foundation and Higher
 O: Describe the cause of malaria and how it is spread by mosquitoes
@@ -29456,7 +29456,7 @@ SRC: WJEC, GCSE Biology specification, statement 2.8.10 (HIV/AIDS, chlamydia and
 SRC: NHS, "Malaria": symptoms, how malaria is spread by mosquitoes, and how to prevent it | secondary | 2026-12-10 | https://www.nhs.uk/conditions/malaria/
 
 ## The value of species to people
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Why should anyone care if a small plant in a rainforest dies out? This lesson explains three reasons species matter to people: they are beautiful and enrich our lives, they are a source of medicines, and they support the crops and animals we farm.
 LV: A level · Biology
 O: Explain the aesthetic importance of species and biodiversity
@@ -29516,7 +29516,7 @@ SRC: OCR, A Level Biology B (Advancing Biology) H422 specification, module 4.3.2
 SRC: OpenStax, Biology 2e, 47.2 "The Importance of Biodiversity to Human Life": medicines, crop genetic diversity and pollination depend on wild species | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/47-2-the-importance-of-biodiversity-to-human-life
 
 ## Designing and optimising new drug compounds
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Before a new medicine can be tested, someone has to find a molecule worth testing. This lesson explains how new understanding of a disease reveals drug targets, how computer modelling is used to design compounds that fit those targets, and how a chemical found in nature is isolated, purified and improved into a medicine.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain how new insights into a disease lead to the identification of new drug targets
@@ -29575,7 +29575,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 5 | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 
 ## Eukaryotes and prokaryotes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every living thing is built from cells, and cells come in two basic designs. Eukaryotic cells, such as plant and animal cells, keep their DNA inside a nucleus; prokaryotic cells, such as bacteria, have no nucleus and are far smaller. Telling the two apart, and getting a feel for just how small cells are, underpins the rest of cell biology.
 LV: GCSE · Foundation and Higher
 O: Describe the features that plant and animal (eukaryotic) cells share
@@ -29717,7 +29717,7 @@ SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells": structure, and cell 
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": red blood cell about 8 µm across | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
 ## Animal and plant cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Animal and plant cells are both eukaryotic, so they share a basic set of parts: a nucleus, a cell membrane, cytoplasm, ribosomes and mitochondria. Plant cells add three more: a cellulose cell wall, chloroplasts and a permanent vacuole. Each part has a structure that suits its job, and a quick estimate from a picture tells you how big the parts are compared with each other.
 LV: GCSE · Foundation and Higher
 O: Name the parts of an animal cell and a plant cell, and say which ones only plant cells have
@@ -29820,7 +29820,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.2 "Anima
 SRC: OpenStax, Biology 2e, section 4.3 "Eukaryotic Cells": functions of the nucleus, plasma membrane, cytoplasm, ribosomes, mitochondria, chloroplasts, central vacuole and cellulose cell wall | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
 
 ## Cell specialisation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A human body has many different kinds of cell, and so does a plant. Most of them are specialised: their shape and the parts they contain suit one particular job. Sperm, nerve and muscle cells in animals, and root hair, xylem and phloem cells in plants, are the classic examples. Learning why each one is built the way it is lets you explain any specialised cell you are shown, even one you have never met.
 LV: GCSE · Foundation and Higher
 O: Explain how sperm cells, nerve cells and muscle cells are adapted to their functions
@@ -29928,7 +29928,7 @@ SRC: OpenStax, Biology 2e, section 43.6 "Fertilization and Early Embryonic Devel
 SRC: OpenStax, Anatomy and Physiology 2e, section 27.1 "Anatomy and Physiology of the Testicular Reproductive System": mitochondria fill the mid-piece and power the flagellum; the acrosome caps the head | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
 
 ## Cell differentiation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You began as a single fertilised egg. Its cells divided again and again, and then, one by one, they changed: some became nerve cells, some muscle cells, some blood cells. This change is called differentiation. Most animal cells differentiate early in life and stay as they are, while many plant cells can still differentiate as long as the plant lives. Differentiation is what lets a living thing made of many cells share out its jobs.
 LV: GCSE · Foundation and Higher
 O: Describe what cell differentiation is, and how a cell gains new parts as it becomes specialised
@@ -30023,7 +30023,7 @@ SRC: OpenStax, Biology 2e, section 32.3 "Asexual Reproduction": plants propagate
 SRC: OpenStax, Anatomy and Physiology 2e, sections 18.3 "Erythrocytes" (red blood cells live up to 120 days; more than 2 million made per second) and 5.1 "Layers of the Skin" (basal cells divide; surface cells shed and replaced) | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
 
 ## Microscopy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Almost everything you know about cells was discovered through microscopes. Light microscopes revealed cells in the 1600s; electron microscopes, much later, revealed the small structures inside them. This lesson compares the two kinds of microscope, explains why electron microscopes show so much more, and shows you how to calculate magnification, real size and image size.
 LV: GCSE · Foundation and Higher
 O: Describe how microscopes have developed over time, and explain how electron microscopes have increased our understanding of the parts inside cells
@@ -30130,7 +30130,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.5 "Micro
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": Hooke (1665) and van Leeuwenhoek (1670s); lenses and staining; light microscopes about ×400 (×1000 with oil), resolution about 200 nm; electron microscopes about ×100000, resolution 50 pm; specimens killed, vacuum, no living cells; bulkier and more expensive | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
 ## Culturing microorganisms
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Bacteria multiply astonishingly fast: in good conditions, one cell can become millions overnight. To study them, for example to test how well an antibiotic or a disinfectant works, scientists grow pure cultures, with no other microorganisms mixed in. This lesson covers how bacteria multiply, how to grow them safely without contamination and why each step matters, and the calculations that go with them.
 LV: GCSE · Foundation and Higher (biology only)
 O: Describe how bacteria multiply, and calculate how many bacteria there will be after a given time
@@ -30271,7 +30271,7 @@ SRC: OpenStax, Microbiology, section 9.4 "Temperature and Microbial Growth": hum
 SRC: OpenStax, Microbiology, sections 13.1 "Controlling Microbial Growth" (sterilisation; incineration of inoculating loops) and 13.4 "Testing the Effectiveness of Antiseptics and Disinfectants" (clear zones of inhibition around discs; larger zones usually mean more effective) | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-4-testing-the-effectiveness-of-antiseptics-and-disinfectants
 
 ## Chromosomes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Almost every cell in your body carries a full copy of the instructions for building you. Those instructions are written in DNA, packed into chromosomes inside the nucleus, and divided into thousands of genes. This lesson shows how DNA, genes and chromosomes fit together, and why the chromosomes in your body cells come in matching pairs.
 LV: GCSE · Foundation and Higher
 O: Describe how DNA, genes and chromosomes are related, and where they are found in a cell
@@ -30329,7 +30329,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.1 "Chrom
 SRC: OpenStax, Biology 2e, section 10.1 "Cell Division": human body cells have 46 chromosomes and gametes 23; homologous pairs, one set from each parent; genes are segments of DNA on a chromosome | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/10-1-cell-division
 
 ## Mitosis and the cell cycle
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You started life as a single cell. Today you are made of an enormous number of them, and almost all were made by one cell dividing into two. This lesson follows the cell cycle, the series of stages a cell goes through to divide, explains why the two new cells are identical, and shows how to spot where mitosis is happening.
 LV: GCSE · Foundation and Higher
 O: Describe the three stages of the cell cycle, including mitosis
@@ -30417,7 +30417,7 @@ SRC: OpenStax, Biology 2e, section 30.1 "The Plant Body": meristems at the tips 
 SRC: National Institutes of Health, "Stem Cell Basics": adult stem cells generate replacements for cells lost through wear and tear, injury or disease | secondary | 2026-12-06 | https://stemcells.nih.gov/info/basics/stc-basics
 
 ## Stem cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most of your cells are specialised: a nerve cell can't turn into a muscle cell. Stem cells are different, because they haven't specialised yet, and they can make new cells of other kinds. This lesson covers where stem cells are found in embryos, adults and plants, how they might treat diseases, the risks and objections, and how plant stem cells are used to clone plants.
 LV: GCSE · Foundation and Higher
 O: Describe what a stem cell is, and what stem cells do in embryos, in adult animals and in plant meristems
@@ -30526,7 +30526,7 @@ SRC: NHS, "Why a stem cell or bone marrow transplant is done": used to treat som
 SRC: OpenStax, Biology 2e, section 30.1 "The Plant Body": meristems are regions of continuous cell division and growth, whose cells are undifferentiated or incompletely differentiated | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
 
 ## Diffusion and exchange surfaces
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every cell needs a steady supply of oxygen and food, and must get rid of waste. Much of that traffic across the cell membrane happens by diffusion, with no energy needed from the cell. This lesson explains diffusion and what speeds it up, why big organisms can't rely on their outer surface alone, and how lungs, gills, intestines, roots and leaves are built for exchange.
 LV: GCSE · Foundation and Higher
 O: Describe diffusion, and give examples of substances that move into and out of cells by diffusion
@@ -30843,7 +30843,7 @@ SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": moving a substance ag
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion and osmosis move substances down their concentration gradients without the cell's energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 
 ## Identifying bacteria
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a patient has an infection, knowing which bacterium is responsible decides which antibiotic will work. Microbiologists narrow it down step by step: the shape of the cells, what their colonies look like, how they take up Gram stain, and which growth media they can live on and change.
 LV: A level and Level 3
 O: Describe how to carry out a Gram stain and explain why Gram-positive and Gram-negative bacteria stain differently
@@ -31015,7 +31015,7 @@ SRC: OpenStax, Microbiology, section 2.4 "Staining Microscopic Specimens" | seco
 SRC: OpenStax, Microbiology, section 9.5 "Media Used for Bacterial Growth" | secondary | 2026-12-07 | https://openstax.org/books/microbiology/pages/9-5-media-used-for-bacterial-growth
 
 ## Blood smears and white cell identification
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A single drop of blood holds millions of cells, but they are colourless and pile on top of each other. Spread the drop into a thin film and stain it, and the different cells stand out clearly. This lesson shows how to make and stain a blood smear, and how to tell the types of white blood cell apart.
 LV: A level
 O: Prepare a thin blood smear, stain it with Leishman's stain and observe it safely with a light microscope
@@ -31323,7 +31323,7 @@ SRC: OpenStax, Microbiology, section 13.1 "Controlling Microbial Growth": antise
 SRC: OpenStax, Microbiology, section 13.4 "Testing the Effectiveness of Antiseptics and Disinfectants": the disk-diffusion method; larger zones of inhibition usually mean greater effectiveness, but zone size also depends on solubility and diffusion through the agar | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-4-testing-the-effectiveness-of-antiseptics-and-disinfectants
 
 ## Dissecting stems to see xylem
-TIER: AI-checked
+TIER: Expert-reviewed
 S: You can see where water travels in a plant with nothing more than a celery stalk, a razor blade and a microscope. This lesson shows how to cut thin sections of a stem across and along its length, how to stain them so the xylem shows up, and how to record and measure what you see, which are skills the A-level practical endorsement expects.
 LV: A level · Year 1
 O: Cut and stain transverse and longitudinal sections of a plant stem so that the xylem can be seen
@@ -31510,7 +31510,7 @@ SRC: AQA, GCSE Biology (8461) Required practical handbook, "Osmosis": method wit
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": osmosis is the movement of water across a semipermeable membrane from where solutes are less concentrated to where they are more concentrated | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 
 ## Microbial growth in a closed culture
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Put a few bacteria in a flask of broth and within a day there may be billions, until the growth suddenly stops. This lesson describes the four phases of the standard growth curve in a closed culture, explains what causes each phase, and shows how to investigate the factors that affect microbial growth.
 LV: A level · Biology
 O: Describe the four phases of the growth curve when microorganisms grow in a closed culture
@@ -31576,7 +31576,7 @@ SRC: OCR, A Level Biology A (H420) specification, module 6.2.1 "Cloning and biot
 SRC: OpenStax, Microbiology, section 9.1 "How Microbes Grow": growth curve phases in a closed culture and methods of measuring growth | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
 
 ## Serial dilution and plate counts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A single drop of milk or pond water can hold millions of bacteria, far too many to count one by one. This lesson shows how microbiologists dilute a sample step by step, spread it on agar plates, count the colonies that grow and work back to the number of living cells in the original sample.
 LV: Level 3 · BTEC National
 O: Explain how a serial dilution is made and how to work out the dilution factor
@@ -31809,7 +31809,7 @@ SRC: WJEC, A level Biology specification, section B, statement on cell theory | 
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells" (cell theory) | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
 ## Tissue culture, organoids and stem cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Scientists can now grow human tissues, and even tiny versions of organs, in a dish. This lesson explains how tissues and organoids are grown and kept alive, weighs up their benefits and limits for research, and looks at how stem cells are already used in medicine.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how human tissues and organoids are grown and maintained in vitro, and evaluate their use in research
@@ -31918,7 +31918,7 @@ SRC: WJEC A level Biology specification, option "Neurology and behaviour" | stan
 SRC: OpenStax, Biology 2e, section 45.7 "Behavioral Biology: Proximate and Ultimate Causes of Behavior" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior
 
 ## Dominance hierarchies and social structure
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many vertebrates live in groups where each animal has a rank. This lesson explains how dominance hierarchies give a group its social structure, and why they only work if animals can recognise one another and learn from earlier encounters.
 LV: A level · AS and A level
 O: Describe how dominance hierarchies give social structure to groups of vertebrates
@@ -31982,7 +31982,7 @@ SRC: WJEC Eduqas A level Biology specification, option "Neurology and behaviour"
 SRC: WJEC A level Biology specification, option "Neurology and behaviour" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Fick's law and the rate of diffusion
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Gas exchange surfaces look very different in a fish, an insect and a human, but they share the same features because they all obey the same physical law. This lesson describes the properties of gas exchange surfaces and uses Fick's law to show how each affects the rate of diffusion.
 LV: A level · AS and A level
 O: Describe the properties of gas exchange surfaces
@@ -32032,7 +32032,7 @@ SRC: Pearson Edexcel A level Biology A (Salters-Nuffield) (9BN0) specification, 
 SRC: Pearson Edexcel AS level Biology A (Salters-Nuffield) (8BN0) specification, topic 2.5 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930908_GCE2015_AS_BioA_spec.pdf
 
 ## Blood tests: cell counts, films and typing
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A small blood sample can reveal anaemia, infection, leukaemia or the right blood for a transfusion. This lesson describes blood cell counts, how a blood film is made and stained, iron tests and blood typing, and how to choose the right test.
 LV: Level 3 · Cambridge Advanced National
 REQ: ocr-cambridge-advanced-national-human-biology-h049:2.3.2.i @1,2,3
@@ -32093,7 +32093,7 @@ SRC: NHS, "Blood tests" | secondary | 2026-12-08 | https://www.nhs.uk/conditions
 SRC: NHS, "Blood groups" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/blood-groups/
 
 ## Cell therapy: uses and risks
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some diseases happen because cells are damaged or missing. This lesson explains how putting healthy cells into a patient can treat them, and how to weigh up the risks.
 LV: GCSE · OCR Twenty First Century Science
 O: Describe uses of cell therapy
@@ -32312,7 +32312,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Uni
 SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations arising from replication errors | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
 
 ## Antibiotic age and inhibition results
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A laboratory tests a new strain of bacteria against a set of antibiotic discs. One disc gives no clear zone at all, and the report says the bacteria are resistant. But the disc had been at the back of a warm cupboard for two years. Was the strain resistant, or was the antibiotic simply no longer working? The age of an antibiotic is one of the variables that can change the result of a susceptibility test.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Explain how the age and storage of an antibiotic change the size of a zone of inhibition
@@ -32369,7 +32369,7 @@ SRC: Pearson, BTEC National in Applied Human Biology, Unit 1 specification: anti
 SRC: NHS, Antibiotics: how they work and why resistance matters | secondary | 2026-12-05 | https://www.nhs.uk/conditions/antibiotics/
 
 ## Batch and continuous fermentation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A fermenter is a huge vessel where microorganisms make medicines, enzymes and food. This lesson explains how aseptic technique keeps cultures pure and how the choice between batch and continuous fermentation, and careful control of growing conditions, maximises the yield of product.
 LV: A level · OCR A
 O: Describe aseptic techniques used when culturing microorganisms
@@ -32521,7 +32521,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.8 "Key idea
 SRC: OpenStax, Biology 2e, sections 8.1 "Overview of Photosynthesis" (photosynthesis is essential to almost all life; carbon dioxide and water used, oxygen released, using light absorbed by chlorophyll) and 46.3 "Biogeochemical Cycles" (consumers take in carbon by eating producers; respiration and decomposition return carbon dioxide) | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
 
 ## Enhancing athletic performance
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Athletes search for any edge: new training methods, special diets, supplements, and sometimes banned drugs. This lesson explains how legal and illegal methods of improving performance work in the body, their risks, and the arguments about whether they are fair.
 LV: A level · AS and A level
 O: Explain how legal methods, such as altitude training, carbohydrate loading and supplements, can improve performance
@@ -32578,7 +32578,7 @@ SRC: OCR, A level Biology B (Advancing Biology) H422 specification, module 4.1.2
 SRC: UK Anti-Doping, information on prohibited substances and methods | guidance | 2026-12-06 | https://www.ukad.org.uk/
 
 ## Training and aerobic fitness
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An endurance runner's heart may beat only 45 times a minute at rest, yet pump enough blood to supply the whole body. This lesson explains how regular training changes the heart, lungs and muscles, how to investigate the F.I.T.T. factors of a training plan, and why VO2 max is used to measure aerobic fitness.
 LV: A level · Year 1
 O: Explain how regular endurance training improves aerobic fitness
@@ -32655,7 +32655,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 19.4 "Cardiac Physiology": car
 SRC: OpenStax, Anatomy and Physiology 2e, section 10.8 "Exercise and Muscle Performance": endurance training increases mitochondria, myoglobin and capillaries in muscle | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/10-8-exercise-and-muscle-performance
 
 ## Photosynthesis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Almost every food chain on Earth starts with photosynthesis. This lesson gives the word and symbol equations for photosynthesis, explains why it is an endothermic reaction powered by light, and follows the glucose it makes into respiration, storage, cell walls and proteins.
 LV: GCSE · Foundation and Higher
 O: Write the word and symbol equations for photosynthesis
@@ -32727,7 +32727,7 @@ SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": light energ
 SRC: OpenStax, Biology 2e, section 8.3 "Using Light Energy to Make Organic Molecules": glucose is used to make starch, cellulose and other molecules | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules
 
 ## The rate of photosynthesis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: On a cold, bright morning a plant may photosynthesise slowly even with plenty of light. This lesson explains how light intensity, temperature, the amount of chlorophyll and carbon dioxide concentration affect the rate of photosynthesis, how to tell which is the limiting factor from a graph, how light intensity follows the inverse square law, and how growers use all this in greenhouses.
 LV: GCSE · Foundation and Higher
 O: Explain how light intensity, temperature, chlorophyll and carbon dioxide concentration affect the rate of photosynthesis
@@ -32860,7 +32860,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.1.2 "Rate 
 SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis needs light, carbon dioxide and water, and is controlled by enzymes in the chloroplasts | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
 
 ## Aerobic and anaerobic respiration
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every living cell in your body is releasing energy right now, without stopping. This lesson describes respiration as an exothermic reaction, explains what organisms need the energy for, and compares aerobic respiration with anaerobic respiration in muscles, plants and yeast, including fermentation in making bread and alcoholic drinks.
 LV: GCSE · Foundation and Higher
 O: Describe respiration as an exothermic reaction that happens all the time in living cells, and what the energy is used for
@@ -32987,7 +32987,7 @@ SRC: OpenStax, Biology 2e, section 7.1 "Energy in Living Systems": cells release
 SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen": lactic acid fermentation in muscle cells; alcohol fermentation in yeast produces ethanol and carbon dioxide; fermentation yields far less energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
 
 ## Respiration and exercise
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Sprint up a flight of stairs and you'll be out of breath with burning legs, and still panting a minute after you stop. This lesson explains how the body responds to the demand for energy during exercise, what happens when muscles run short of oxygen, and how the oxygen debt is repaid afterwards.
 LV: GCSE · Foundation and Higher
 O: Describe how heart rate, breathing rate and breath volume change during exercise, and why
@@ -33062,7 +33062,7 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.2 "Respo
 SRC: OpenStax, Anatomy and Physiology 2e, section 10.3 "Muscle Fiber Contraction and Relaxation": without enough oxygen, pyruvic acid becomes lactic acid, which may contribute to fatigue; intense activity creates an oxygen debt; the liver converts lactic acid into glucose | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
 
 ## Metabolism
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your cells are building and breaking down thousands of molecules every second. This lesson defines metabolism, shows how energy from respiration drives the enzyme-controlled reactions that make new molecules, and explains how sugars, amino acids, fatty acids and glycerol are used to build and break down carbohydrates, proteins and lipids.
 LV: GCSE · Foundation and Higher
 O: Define metabolism and explain how it is powered by respiration
@@ -33123,7 +33123,7 @@ SRC: OpenStax, Biology 2e, section 6.1 "Energy and Metabolism": metabolism is al
 SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": glycogen, triglycerides of glycerol and fatty acids, and proteins are broken down to feed respiration; amino acids are deaminated and the nitrogen excreted as urea | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
 
 ## Urine tests in diagnosis and sport
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your kidneys filter about 180 litres of fluid a day, and what ends up in your urine is a record of what is happening in your body. This lesson explains how excretory products and other substances in urine are used in medical diagnosis and drug testing, and the ethical debate about performance-enhancing substances in sport.
 LV: A level · AS and A level
 O: Explain why the composition of urine can reveal kidney disease, diabetes and pregnancy
@@ -33182,7 +33182,7 @@ SRC: OCR A Level Biology A (H420) specification, section 5.1.2 "Excretion as an 
 SRC: Pearson Edexcel A Level Biology A (Salters-Nuffield) (9BN0) specification, topic 7 "Run for your life" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
 
 ## Hyperplasia, hypertrophy, atrophy and metaplasia
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cells respond when demands on them change: they can grow, multiply, shrink or even change type. This lesson explains these adaptations and when they help or harm.
 LV: Level 3 · BTEC National
 O: Describe hyperplasia, hypertrophy, atrophy and metaplasia
@@ -33621,7 +33621,7 @@ SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": glucose, galactose and f
 SRC: AQA, AS and A-level Biology 7401/1 mark scheme, June 2023: sucrose is transported into the phloem | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
 
 ## Starch, glycogen and cellulose
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Plants and animals store glucose in huge polysaccharide molecules, and plant cell walls are made of another. This lesson shows how starch and glycogen are built from α-glucose and cellulose from β-glucose, and how the structure of each suits its job in the cell.
 LV: A level · AS and A level
 O: Describe how glycogen, starch and cellulose are formed by condensation of α-glucose or β-glucose
@@ -33727,7 +33727,7 @@ SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": amylose and amylopectin 
 SRC: AQA, A-level Biology Paper 1 (7402/1) specimen mark scheme, version 1.1, questions 04.1–04.3: starch insoluble, no effect on water potential, helical, compact, large; cellulose long straight chains, hydrogen bonds, fibrils, strength | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74021-SMS.PDF
 
 ## Biochemical tests for biological molecules
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Simple chemical tests show which biological molecules a sample contains. This lesson covers the four you need: Benedict's solution for sugars, reducing and non-reducing; iodine for starch; ethanol and water for lipids; and biuret reagent for proteins. For each: what to do and what a positive result looks like.
 LV: A level · AS and A level
 O: Describe how to use Benedict's solution to test for reducing sugars, and how to adapt the test for non-reducing sugars
@@ -34651,7 +34651,7 @@ SRC: OpenStax, Biology 2e, section 39.4 "Transport of Gases in Human Bodily Flui
 SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": co-transport of glucose and amino acids with sodium ions | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
 
 ## Enzymes and inhibitors in medicine
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The same enzyme properties you study in the lab, specificity and inhibition, are behind blood glucose meters and many of the most prescribed medicines. This lesson explains how enzymes are used in medical diagnosis, how enzyme inhibitors treat disease, and how enzymes themselves can be given as treatment.
 LV: A level · AS and A level
 O: Explain how enzymes are used in medical diagnosis
@@ -34713,7 +34713,7 @@ SRC: OCR A Level Biology B (Advancing Biology) (H422) specification, section 2.1
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 ## Compact bone and bone remodelling
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Bone feels like dead stone, but it is living tissue that is broken down and rebuilt all the time. This lesson explains what the matrix of compact bone is made of, why it needs both an organic and an inorganic part, and how osteoblasts and osteoclasts keep remodelling it.
 LV: A level · AS and A level
 O: Describe the organic and inorganic components of the matrix of compact bone and what each contributes
@@ -34787,7 +34787,7 @@ SRC: WJEC GCE AS/A level Biology specification, unit 5 option "Musculoskeletal a
 SRC: OpenStax, Anatomy and Physiology 2e, section 6.3 "Bone Structure": compact bone, matrix composition, osteoblasts, osteocytes and osteoclasts | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure
 
 ## Temperature and the development of organisms
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Seeds sown in a cold spring grow slowly, and brine shrimp eggs hatch faster in a warm tank. This lesson explains why temperature affects development, how to plan a valid investigation using seedlings or brine shrimp, and how to analyse the results.
 LV: A level · Pearson Biology A (9BN0)
 O: Explain how temperature affects the rate of development of organisms
@@ -34992,7 +34992,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: OpenStax, Anatomy and Physiology 2e, section 6.6 "Fractures: Bone Repair" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/6-6-fractures-bone-repair
 
 ## Elements in biological compounds
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Living things are built from a surprisingly small number of chemical elements. This lesson sets out which elements make up carbohydrates, lipids and proteins, where other elements such as phosphorus, sulfur, iron and magnesium come in, and how small molecules made from these elements are joined by condensation reactions into the large biological compounds that cells need. It gives an overview of what every organism is composed of: a few elements that are fundamental to life and essential to the functioning of its cells.
 LV: A level · AS and A level
 O: State the chemical elements found in carbohydrates, lipids and proteins, and name other elements found in biological molecules
@@ -35229,7 +35229,7 @@ SRC: WJEC, A Level Biology specification, Unit 1, enzymes | standard | 2026-12-1
 SRC: OpenStax, Biology 2e, 6.5 Enzymes | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 ## Eukaryotic cell structure and organelles
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every animal, plant, fungus and protist is built from eukaryotic cells, each divided into membrane-bound compartments with separate jobs. This lesson goes organelle by organelle, then shows how cells specialise and are organised into tissues, organs and systems.
 LV: A level · AS and A level
 O: Describe the structure and function of the organelles of eukaryotic cells
@@ -35333,7 +35333,7 @@ SRC: OpenStax, Biology 2e, section 4.3 "Eukaryotic Cells" | secondary | 2026-12-
 SRC: OpenStax, Biology 2e, section 4.4 "The Endomembrane System and Proteins" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins
 
 ## Prokaryotic cells and virus particles
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Bacteria are the most numerous cells on Earth, yet they have no nucleus at all, and viruses are not cells. This lesson compares prokaryotic and eukaryotic cells and describes the structure of a virus particle.
 LV: A level · AS and A level
 O: Describe how prokaryotic cells differ from eukaryotic cells
@@ -35457,7 +35457,7 @@ SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells" | secondary | 2026-12
 SRC: OpenStax, Biology 2e, section 21.1 "Viral Evolution, Morphology, and Classification" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification
 
 ## Microscopes, magnification and cell fractionation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How do we know what is inside a cell, when most organelles are far too small to see with the eye? This lesson covers the three kinds of microscope, how to measure and calculate size, and how cells are broken open and their organelles separated by spinning.
 LV: A level · AS and A level
 O: Compare the principles and limitations of optical, transmission electron and scanning electron microscopes
@@ -35674,7 +35674,7 @@ SRC: OpenStax, Biology 2e, section 10.2 "The Cell Cycle" | secondary | 2026-12-0
 SRC: Alberts B. et al., Molecular Biology of the Cell, 4th edition, "An Overview of the Cell Cycle" (NCBI Bookshelf) | secondary | 2002-01-01 | https://www.ncbi.nlm.nih.gov/books/NBK26869/
 
 ## Cancer, binary fission and virus replication
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Mitosis is tightly controlled, and when that control fails a tumour can form. This lesson covers how cancer treatments target cell division, how bacteria divide by binary fission, and how viruses, which cannot divide at all, are copied by the cells they infect.
 LV: A level · AS and A level
 O: Explain how uncontrolled cell division causes tumours and how cancer treatments target cell division
@@ -35965,7 +35965,7 @@ SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport" | secondary | 2026-12
 SRC: Royal Society of Biology, "Practical Biology: Investigating the effect of temperature on plant cell membranes" | guidance | 2026-12-07 | https://www.rsb.org.uk/education/teaching-resources
 
 ## Active transport, co-transport and transport rates
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your gut lining absorbs almost all the glucose you eat, even when there is more glucose inside its cells than in the gut. This lesson covers active transport and co-transport, and how cells are adapted to move substances quickly across their membranes.
 LV: A level · AS and A level
 O: Compare simple diffusion, facilitated diffusion, osmosis, active transport and co-transport
@@ -36070,7 +36070,7 @@ SRC: OpenStax, Biology 2e, section 5.3 "Active Transport" | secondary | 2026-12-
 SRC: Wright E.M. et al., "Biology of human sodium glucose transporters", Physiological Reviews 91, 733–794 | primary | 2011-04-01 | https://doi.org/10.1152/physrev.00055.2009
 
 ## Antigens and phagocytosis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your immune system must attack a bacterium yet ignore your own cells, so it has to tell the two apart. This lesson explains how surface molecules identify cells, what antigens are and why changing antigens cause trouble, and how phagocytes destroy pathogens.
 LV: A level · AS and A level
 O: Explain how molecules on cell surfaces allow the immune system to identify pathogens, foreign cells, abnormal cells and toxins
@@ -36264,7 +36264,7 @@ SRC: OpenStax, Biology 2e, section 42.2 "Adaptive Immune Response" | secondary |
 SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-3-antibodies
 
 ## Vaccines and active and passive immunity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Vaccines have wiped out smallpox and pushed polio to the brink of extinction, by giving the immune system a safe rehearsal. This lesson explains how vaccines protect individuals and whole populations, and how active and passive immunity differ.
 LV: A level · AS and A level
 O: Explain how vaccines protect individuals and populations, including herd immunity
@@ -36390,7 +36390,7 @@ SRC: World Health Organization, "Smallpox" | guidance | 2026-12-07 | https://www
 SRC: UK Health Security Agency, "Immunisation against infectious disease (the Green Book)", chapter 1 | guidance | 2026-12-07 | https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book
 
 ## HIV, AIDS and antibiotics
-TIER: AI-checked
+TIER: Expert-reviewed
 S: HIV infects the very cells that coordinate the immune response, so over years the body loses its ability to fight anything. This lesson describes the structure of HIV, how it replicates in helper T cells, how it leads to AIDS, and why antibiotics can't treat it.
 LV: A level · AS and A level
 O: Describe HIV's structure and how it replicates inside helper T cells
@@ -36546,7 +36546,7 @@ SRC: UNAIDS, "Global HIV and AIDS statistics: fact sheet" | guidance | 2026-12-0
 SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system
 
 ## Monoclonal antibodies and the ELISA test
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Because an antibody binds only one antigen, identical antibodies can be used to find one molecule among millions, or carry a drug to one type of cell. This lesson covers medical uses of monoclonal antibodies, the ELISA test, and the ethics of vaccines and monoclonal antibodies.
 LV: A level · AS and A level
 O: Explain how monoclonal antibodies are used to target medication to specific cells and in medical diagnosis
@@ -36624,7 +36624,7 @@ SRC: The Editors of The Lancet, "Retraction: Ileal-lymphoid-nodular hyperplasia,
 SRC: Suntharalingam G. et al., "Cytokine storm in a phase 1 trial of the anti-CD28 monoclonal antibody TGN1412", New England Journal of Medicine 355, 1018–1028 | primary | 2006-09-07 | https://doi.org/10.1056/NEJMoa063842
 
 ## Separating biological molecules
-TIER: AI-checked
+TIER: Expert-reviewed
 S: To study the molecules and parts of cells, biologists first have to separate them. This lesson explains the principles behind chromatography, gel electrophoresis, centrifugation, flow cytometry and high-performance liquid chromatography, and how each one is carried out.
 LV: A level · AS and A level
 O: Explain how chromatography separates biological molecules such as amino acids and sugars
@@ -36724,7 +36724,7 @@ SRC: Eduqas, A level Biology specification, component 3 | standard | 2026-12-10 
 SRC: WJEC, AS and A level Biology specification, unit 5 | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Treatments, antibiotic misuse and Koch's postulates
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A broken leg, a tumour and a failing kidney all need very different treatments. This lesson looks at the main ways doctors treat injury and disease, how careless use of antibiotics is making them stop working, and how Robert Koch's postulates show which microbe causes a disease.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how plaster, chemotherapy, dietary programmes, surgery and transplants are used to treat injury and disease
@@ -36847,7 +36847,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
 
 ## Smooth and rough endoplasmic reticulum
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A network of flattened sacs and tubes runs through the cytoplasm of every animal cell. This lesson describes the structure of rough and smooth endoplasmic reticulum, what each kind does, and why some cells, such as those in the pancreas or liver, have so much of one type.
 LV: Level 3 · Cambridge Advanced National
 O: Describe the structure of rough and smooth endoplasmic reticulum
@@ -36896,7 +36896,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: OpenStax, Biology 2e, section 4.4 "The Endomembrane System and Proteins" | secondary | 2018-03-28 | https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins
 
 ## Structure of the hepatocyte
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The liver carries out hundreds of jobs, from storing glucose to breaking down toxins, and almost all of them happen inside one cell type: the hepatocyte. This lesson describes where hepatocytes sit in the liver and links their organelles to their many functions.
 LV: Level 3 · Cambridge Advanced National
 O: Describe how hepatocytes are arranged in the liver and how they exchange substances with the blood
@@ -36941,7 +36941,7 @@ SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sec
 SRC: OpenStax, Anatomy and Physiology 2e, section 23.6 "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder" | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
 
 ## How antimicrobial drugs work
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Antibiotics, antifungals and antivirals each attack a different weak point of the pathogen. This lesson explains how each type works and why one type cannot treat every infection.
 LV: Level 3 · BTEC National
 O: Explain how antibiotics kill or stop the growth of bacteria
@@ -37023,7 +37023,7 @@ SRC: Pearson BTEC National in Applied Human Biology specification, Unit 1 | stan
 SRC: OpenStax, Microbiology, 14.3 "Mechanisms of Antibacterial Drugs" | secondary | 2026-12-07 | https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
 
 ## Centrioles and microtubule organisation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a cell divides, its chromosomes must be pulled to opposite ends in an orderly way. Tiny structures called centrioles help to organise the fibres that do the pulling. This lesson describes what centrioles are, how they work as a microtubule-organising centre, and what happens to them during cell division.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Describe the structure and position of centrioles and microtubules
@@ -37489,7 +37489,7 @@ SRC: Pearson, BTEC National in Applied Human Biology, Unit 6 specification: geno
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": plasmids, DNA extraction and gel electrophoresis | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 
 ## Tissues under the microscope
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cut a thin slice from almost any organ, stain it and look under a microscope, and a pattern appears. Cells are not scattered at random but grouped into a small number of kinds of tissue. In animals these fall into four main kinds, and three of them, epithelial, muscle and connective tissue, can be recognised on a prepared slide once you know what to look for.
 LV: A level · Biology
 O: Describe how cells are organised into tissues, organs and organ systems
@@ -37548,7 +37548,7 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 4.1 "Types of Tissues": epithe
 SRC: WJEC, A level Biology specification, section on levels of organisation and examining prepared slides | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Cytotoxic T cells and cell-mediated immunity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Antibodies cannot reach a virus once it is hidden inside one of your own cells. This lesson explains how T cells recognise infected and cancerous cells by direct contact and destroy them, which is called cell-mediated immunity.
 LV: A level · Year 2
 O: Describe how T cells recognise infected and cancerous cells by direct contact
@@ -37605,7 +37605,7 @@ SRC: WJEC, A Level Biology specification, Unit 4, immunology | standard | 2026-1
 SRC: OpenStax, Biology 2e, 42.2 Adaptive Immune Response | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response
 
 ## Antibody structure and function
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Antibodies are proteins that recognise and help destroy pathogens. This lesson describes the structure of an antibody and explains the ways antibodies protect the body.
 LV: A level · OCR Biology A
 O: Describe the structure of an antibody and relate it to its function
@@ -37651,7 +37651,7 @@ SRC: OCR, A Level Biology A (H420) specification, section 4.1.1 Communicable dis
 SRC: OCR, A Level Biology B (Advancing Biology) (H422) specification, section 3.2.2 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 
 ## How pathogens cause disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A bacterium, a parasite and a virus can all make you ill, but each does it in its own way. This lesson takes one organism from each subgroup of pathogen, a prokaryote (the cholera bacterium), a eukaryote (the malaria parasite) and an acellular pathogen (HIV), and explains how each one causes disease, including how some viruses can lie hidden inside host cells for years. To explain any pathogen coherently, link each feature of its structure or life cycle to a step in the disease.
 LV: Level 3 · BTEC National Applied Human Biology
 O: Explain how a prokaryotic pathogen causes disease, using the toxin made by the cholera bacterium
@@ -38021,7 +38021,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 14.3 "Basics of DNA Replication" and 14.2 "DNA Structure and Sequencing" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
 
 ## Genes, loci and the triplet code
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A gene is a stretch of DNA with a job to do: it holds the code for a polypeptide or for an RNA molecule. This lesson defines genes and loci, explains how three bases code for one amino acid, and shows that much of our DNA codes for nothing at all.
 LV: A level · AS and A level
 O: Define a gene and a locus
@@ -38222,7 +38222,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 15.3 "Eukaryotic Transcription" and 15.4 "RNA Processing in Eukaryotes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes
 
 ## Translation at the ribosome
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Translation turns the codons on mRNA into a chain of amino acids. This lesson follows ribosomes and tRNA through translation, shows where ATP is needed, and uses the genetic code to work out amino acid sequences from data.
 LV: A level · AS and A level
 O: Describe translation, including the roles of ribosomes, tRNA and ATP
@@ -38299,7 +38299,7 @@ SRC: Nirenberg, M. W. and Matthaei, J. H. (1961) "The dependence of cell-free pr
 SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
 
 ## Gene mutations and non-disjunction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: DNA is copied with remarkable accuracy, but not perfectly. This lesson looks at changes to the base sequence of a gene, what raises their rate, and what happens when whole chromosomes are shared out wrongly in meiosis.
 LV: A level · AS and A level
 O: Describe base substitution and base deletion, and explain their effects on the polypeptide
@@ -38385,7 +38385,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair" and 13.2 "Chromosomal Basis of Inherited Disorders" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
 
 ## Meiosis and genetic variation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Meiosis makes gametes with half the chromosome number, and it makes every one of them different. This lesson follows the two divisions of meiosis and explains the three sources of variation: independent segregation, crossing over and random fertilisation.
 LV: A level · AS and A level
 O: Describe how meiosis produces four haploid daughter cells from one diploid cell
@@ -38593,7 +38593,7 @@ SRC: Karn, M. N. and Penrose, L. S. (1951) "Birth weight and gestation time in r
 SRC: OpenStax, Microbiology, section 14.5 "Testing the Effectiveness of Antimicrobials" | secondary | 2026-12-07 | https://openstax.org/books/microbiology/pages/14-5-testing-the-effectiveness-of-antimicrobials
 
 ## Species, courtship and phylogenetic classification
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Biologists sort living things into groups that reflect their evolutionary history. This lesson defines a species, explains the role of courtship, and describes the hierarchy of taxa, binomial names and the evidence used to work out relationships.
 LV: A level · AS and A level
 O: Define a species and explain the role of courtship behaviour
@@ -38674,7 +38674,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
 
 ## Biodiversity and the index of diversity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Biodiversity is not just how many species live somewhere, but how evenly the individuals are shared among them. This lesson defines species richness and the index of diversity, shows how to calculate the index, and looks at how farming affects biodiversity.
 LV: A level · AS and A level
 O: Describe biodiversity at scales from a local habitat to the Earth
@@ -39011,7 +39011,7 @@ SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorder
 SRC: NHS, "Amniocentesis" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/amniocentesis/
 
 ## Gene mutations and disease: albinism and sickle cell anaemia
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A single faulty gene can change how a person looks or how well their blood carries oxygen. This lesson follows two genes from DNA to phenotype: TYR, which codes for the enzyme tyrosinase, and HBB, which codes for part of haemoglobin, and explains how mutations in them cause albinism and sickle cell anaemia.
 LV: A level · Cambridge International
 O: Explain how the TYR gene codes for tyrosinase, and how mutant alleles of TYR cause albinism
@@ -39213,7 +39213,7 @@ SRC: OCR, GCSE (9–1) Biology A (Gateway Science) J247 specification, topic B1.
 SRC: OpenStax, Biology 2e, section 15.3 "Eukaryotic Transcription" (RNA polymerase copies a gene into mRNA in the nucleus using complementary base pairing) | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription
 
 ## Plant growth factors, IAA and tropisms
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Plants cannot walk towards light or water, but they can grow towards them. This lesson explains why responding to the environment helps survival, and how a growth factor called IAA bends shoots and roots.
 LV: A level · AS and A level
 O: Explain why responding to changes in the environment improves survival
@@ -39457,7 +39457,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 36.5 "Vision" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/36-5-vision
 
 ## Myogenic heartbeat and control of heart rate
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The heart beats by itself, even when removed from the body. This lesson explains how its conducting tissues coordinate each beat and how the brain speeds it up or slows it down.
 LV: A level · AS and A level
 O: Explain what is meant by myogenic and describe how a wave of excitation spreads through the heart
@@ -39627,7 +39627,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
 
 ## Action potentials and their conduction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An action potential is a brief reversal of the charge across the membrane that travels along the axon. This lesson explains how it is produced, why it is all-or-nothing, how it travels, and what makes it faster.
 LV: A level · AS and A level
 O: Explain how changes in membrane permeability produce an action potential, and the all-or-nothing principle
@@ -39714,7 +39714,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
 
 ## Cholinergic synapses and the neuromuscular junction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Neurones do not touch each other: an impulse has to cross a tiny gap using a chemical. This lesson follows transmission across a cholinergic synapse, explains summation and inhibition, compares it with a neuromuscular junction, and predicts how drugs act.
 LV: A level · AS and A level
 O: Describe how a synapse and a neuromuscular junction are built
@@ -39966,7 +39966,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 38.4 "Muscle Contraction and Locomotion" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion
 
 ## The sliding filament model of contraction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a muscle contracts, its protein filaments do not shorten: they slide past each other. This lesson follows the cross-bridge cycle and explains the roles of calcium ions, tropomyosin, ATP and phosphocreatine.
 LV: A level · AS and A level
 O: Describe the sliding filament model and how the bands of a sarcomere change during contraction
@@ -40369,7 +40369,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
 
 ## Osmoregulation and the nephron
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Your kidneys filter about 180 litres of fluid a day but produce only about 1.5 litres of urine. This lesson follows the nephron from filtration to the collecting duct and explains how ADH controls the water potential of the blood.
 LV: A level · AS and A level
 O: Describe the structure of the nephron and how glomerular filtrate is formed
@@ -40645,7 +40645,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 11 (glucose calibration curve) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 
 ## Nociceptors and pain
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Pain warns us of damage. This lesson explains what nociceptors are, their structure and where they are found, and how their activity at the cellular level, from ion channels to the spinal cord and brain, produces the sensation of pain.
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the structure and locations of nociceptors and the stimuli they detect
@@ -40774,7 +40774,7 @@ SRC: Eduqas, A Level Biology specification, option "Neurobiology and behaviour" 
 SRC: WJEC, A Level Biology specification, option "Neurobiology and behaviour" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Dissecting the kidney and viewing its sections
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A pig or sheep kidney from a butcher looks like a smooth bean, but cut it open and you can see the cortex, medulla and pelvis. This lesson covers how to dissect a kidney safely, what you see under the microscope in a prepared section, and what electron micrographs show.
 LV: A level
 O: Describe how to dissect a kidney safely and identify the structures you can see
@@ -40828,7 +40828,7 @@ SRC: Eduqas, A Level Biology specification, section "Transport and excretion" | 
 SRC: WJEC, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Loop of Henle adaptations in different habitats
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A kangaroo rat can live its whole life in the desert without drinking, while a beaver has water all around it. Their kidneys differ, and the difference lies largely in the loop of Henle. This lesson links excretory products and loop length to habitat.
 LV: A level
 O: Explain why different animals excrete different nitrogenous waste products
@@ -40988,7 +40988,7 @@ SRC: WJEC, GCE AS and A Level Biology specification, "Homeostasis and the kidney
 SRC: OpenStax, Biology 2e, section 41.5 "Hormonal Control of Osmoregulatory Functions": ADH is released from the posterior pituitary and increases water reabsorption by inserting aquaporins in the collecting duct | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/41-5-hormonal-control-of-osmoregulatory-functions
 
 ## Drugs, pesticides and synaptic transmission
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many pesticides, medicines and recreational drugs work by changing what happens at synapses. This lesson explains how organophosphate pesticides stop acetylcholine from being broken down, and how psychoactive drugs can copy, block or prolong the action of neurotransmitters, making the transmission of impulses stronger or weaker.
 LV: A level · AS and A level
 O: Explain how organophosphate pesticides affect the transmission of impulses at cholinergic synapses
@@ -41107,7 +41107,7 @@ SRC: Cambridge International AS & A Level Biology (9700) syllabus, section 14.1 
 SRC: OpenStax, Biology 2e, section 9.2 "Propagation of the Signal" | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal
 
 ## Digestive and excretory systems
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The digestive system breaks food down and absorbs it; the excretory system removes the waste the body makes. This lesson links the structure of each organ to its function, and shows how disorders of these systems affect health.
 LV: Level 3 · BTEC National in Applied Human Biology
 O: Relate the structure of the organs of the digestive system to digestion and absorption
@@ -41164,7 +41164,7 @@ SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 1 learn
 SRC: NHS, "Coeliac disease": a condition where your immune system attacks your own tissues when you eat gluten, damaging the gut | secondary | 2026-12-10 | https://www.nhs.uk/conditions/coeliac-disease/
 
 ## The structure of the retina
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The retina is a sheet of nerve tissue less than half a millimetre thick, yet it turns light into nerve impulses with layers of very different cells. This lesson describes the cell layers of the retina, compares rods and cones, and explains what you can see when you look at a section through the eye under a microscope.
 LV: A level · AS and A level
 O: Describe the layers of cells in the retina and the path light takes through them
@@ -41229,7 +41229,7 @@ SRC: OCR, A level Biology B (Advancing Biology) H422 specification, section 5.2.
 SRC: OpenStax, Biology 2e, section 36.5 "Vision": the layers of the retina, rods and cones, and the fovea | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/36-5-vision
 
 ## Genotype, phenotype and monohybrid inheritance
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Why do two plants with the same alleles sometimes look different, and why do some offspring look like neither parent? This lesson sets out the language of inheritance and uses genetic diagrams to predict the results of monohybrid crosses, including codominance and multiple alleles.
 LV: A level · AS and A level
 O: Define genotype and phenotype and explain how the environment affects phenotype
@@ -41454,7 +41454,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 13.1 "Chromosomal Theory and Genetic Linkage" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage
 
 ## Autosomal linkage and epistasis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Sometimes a dihybrid cross gives a ratio nowhere near 9 : 3 : 3 : 1. This lesson explains two common reasons: genes that are linked on the same autosome, and epistasis, where one gene masks another.
 LV: A level · AS and A level
 O: Explain how autosomal linkage changes the outcome of a dihybrid cross
@@ -41506,7 +41506,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 12.3 "Laws of Inheritance" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
 
 ## The chi-squared test in genetics
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Real counts never match a ratio exactly. Is the difference just chance, or is something else going on? The chi-squared test answers that question. This lesson shows how to state a null hypothesis, calculate χ², and use the table to decide.
 LV: A level · AS and A level
 O: State a null hypothesis for a genetic cross and calculate expected numbers
@@ -41573,7 +41573,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Introductory Statistics 2e, section 11.2 "Goodness-of-Fit Test" | secondary | 2026-12-07 | https://openstax.org/books/introductory-statistics-2e/pages/11-2-goodness-of-fit-test
 
 ## Populations, gene pools and the Hardy–Weinberg principle
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How common is the allele for cystic fibrosis in the UK? You can work it out just from how many babies are born with the condition. This lesson explains populations, gene pools and the Hardy–Weinberg principle, and how to use its equations.
 LV: A level · AS and A level
 O: Explain what a population, gene pool and allele frequency are
@@ -41634,7 +41634,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
 
 ## Variation, natural selection and types of selection
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Why does a population vary so much, and how does natural selection change it over time? This lesson traces variation back to its sources, explains differential survival and reproduction, and compares stabilising, directional and disruptive selection.
 LV: A level · AS and A level
 O: Explain why individuals in a population show a wide range of phenotypes
@@ -41710,7 +41710,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
 
 ## Speciation and genetic drift
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How does one species become two? This lesson explains how reproductive isolation lets gene pools drift apart, compares allopatric and sympatric speciation, and shows why chance matters most in small populations.
 LV: A level · AS and A level
 O: Explain how reproductive isolation and natural selection can produce a new species
@@ -41786,7 +41786,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
 
 ## Ecosystems, niches and carrying capacity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: What stops a population growing for ever? This lesson defines communities and ecosystems, explains niches, and shows how abiotic factors, competition and predation set the size of a population around the carrying capacity.
 LV: A level · AS and A level
 O: Define population, community and ecosystem
@@ -42111,7 +42111,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 12 (distribution of a species) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 
 ## Incomplete dominance and codominance
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In many crosses one allele is dominant and hides the other. But not every pair of alleles behaves like that. This lesson covers incomplete dominance, where the heterozygote is in between, and codominance, where both alleles show up in full, using Tay-Sachs disease and the ABO blood groups as examples.
 LV: A level
 O: Explain incomplete dominance, using Tay-Sachs disease as an example

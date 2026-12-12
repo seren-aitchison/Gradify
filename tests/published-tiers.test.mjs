@@ -20,10 +20,9 @@ const units = readdirSync(ROOT).flatMap((course) => {
 });
 const practical = (P, id) => (P.lessons[id].reqs || []).some((r) => /\.RP\d+[a-z]?$/i.test(r)) || /required practical/i.test(P.ids?.[id] || "");
 
-// required-practical lessons published as AI-checked before this check existed (found 12 Dec 2026), awaiting review
-const AWAITING_EXPERT = {
-  chemistry: ["u21-31", "u21-33", "u21-35", "u21-37", "u21-41", "u21-55", "u21-58", "u21-66"],
-};
+// required-practical lessons that went live before this check and are still waiting for a named reviewer. Empty
+// since 12 Dec 2026, when the last of them (8 AQA GCSE Chemistry practicals) were reviewed; it may only shrink.
+const AWAITING_EXPERT = {};
 
 test("expert-reviewed lessons name their reviewer, and their text is what was approved", async () => {
   let n = 0;
@@ -39,7 +38,7 @@ test("expert-reviewed lessons name their reviewer, and their text is what was ap
       assert.equal(fp(t), l.approvedHash, `${course} ${id} "${P.ids[id]}" changed after ${l.approvedBy} approved it on ${l.approvedOn}: have it reviewed again, or set its tier back to AI-checked`);
     }
   }
-  assert.ok(n >= 30, "the 30 biology practicals approved on 12 Dec 2026 are expert-reviewed");
+  assert.ok(n >= 534, "the 534 high-risk lessons approved on 12 Dec 2026 are expert-reviewed");
 });
 
 test("required practicals go live only once an expert has reviewed them (rule 7)", () => {
