@@ -6,7 +6,7 @@ The work runs in **agent mode**: Claude Code sessions on your subscription do th
 
 ## The loop, per topic
 
-A topic is one section of a specification (AQA 4.1.1.1 *Eukaryotes and prokaryotes*). Its requirements are the statements no existing lesson teaches. A statement is left out only when a person has confirmed, for that statement, that an existing lesson teaches all of it (see Mapping). Everything else is written, including matches the matcher or an AI check thinks are taught.
+A topic is one section of a specification (AQA 4.1.1.1 *Eukaryotes and prokaryotes*). Its requirements are the statements no existing lesson teaches. A statement is left out only when a person has confirmed, for that statement, that an existing lesson teaches all of it (see Mapping). Everything else is written, including matches the matcher or an AI check thinks are taught. A statement is also left out when the subject's published unit (`kit/courses/<subject>/published.js`) already has a lesson written for it, whichever route published it (this engine, the boards pipeline or the content factory), so nothing is written twice. That decides only what to write next; what counts as covered is still decision H.
 
 1. **Research** (`prompts/research.md`, web search): one cited brief per topic at `content/research/<subject>/<topic>.txt`, with at least 3 independent sources. A brief is reused by every board and level that shares the topic, and redone only when its requirements or the research prompt change (the `# fp=` line).
    - **Source allowlist** (`kit/curriculum/sources.js`): the request lists the publications that may be cited (`ALLOW` lines), and a brief citing anything else is refused. Each source's licence class is taken from its row, whatever the Researcher wrote. A row may say `adapt` only if its licence allows commercial reuse of the text, and it counts as `adapt` only once a named person has confirmed it (`confirmedBy`, `confirmedOn`); until then it's `facts`. The three independent sources must come from three different publishers on the list.
@@ -157,6 +157,8 @@ node scripts/gradify.mjs fixlist               # fix lists for everything that f
 node scripts/gradify.mjs status --write        # regenerates knowledge-engine/CORE/STATUS.json, NEXT_TASK.json, HANDOVER.md
 node scripts/gradify.mjs approve biology/microscopy "Magnification" --by "Dr A. Reviewer"
 node scripts/gradify.mjs signals               # repair queue from learners' answers and reports
+node scripts/gradify.mjs review-queue [course…] [--out file]   # live high-risk lessons no expert has reviewed (rule 7), most urgent first
+node scripts/gradify.mjs approve-live <course> <ids…|--queue> --by "<reviewer>" [--on YYYY-MM-DD]   # record a named review of published lessons, as they read now
 node scripts/gradify.mjs bench [--review] [--save]   # prompt changes must match or beat the saved score
 node scripts/gradify.mjs pr [--out file]       # the rolling PR's description, from the ledgers as they are now
 node scripts/gradify.mjs run | batch           # the paid API loop: only with "provider": "api" or --provider api

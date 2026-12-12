@@ -161,9 +161,11 @@ const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
  * phrases in `notKeywords` ("amino acid") are removed first, so molecule names aren't hazards. */
 export function riskKeywords(text, hr = CONFIG.highRisk) {
   // diagram references are file names and render specs, not teaching text ("D: bio-amino-acids" isn't about acids)
-  let t = String(text).split("\n").filter((l) => !/^(D|DIA):/.test(l)).join("\n").toLowerCase();
-  for (const n of hr.notKeywords || []) t = t.replace(new RegExp(`\\b${escRe(n.toLowerCase())}`, "g"), " ");
-  return hr.keywords.filter((k) => new RegExp(`\\b${escRe(k.toLowerCase())}`).test(t));
+  // "amino-acids" is "amino acids": hyphens read as spaces, so the exclusions below match either spelling
+  let t = String(text).split("\n").filter((l) => !/^(D|DIA):/.test(l)).join("\n").toLowerCase().replace(/(\w)-(\w)/g, "$1 $2");
+  const norm = (k) => k.toLowerCase().replace(/(\w)-(\w)/g, "$1 $2");   // keywords too: "self-harm" is "self harm"
+  for (const n of hr.notKeywords || []) t = t.replace(new RegExp(`\\b${escRe(norm(n))}`, "g"), " ");
+  return hr.keywords.filter((k) => new RegExp(`\\b${escRe(norm(k))}`).test(t));
 }
 const normUrl = (u) => String(u || "").trim().toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/[/#?]+$/, "");
 /**

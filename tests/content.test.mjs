@@ -1074,3 +1074,70 @@ test("a published lesson becomes a provisional link, never coverage, and the spe
   assert.equal(rv.status, "ai-confirmed"); assert.equal(rv.revoked.length, 1, "the revocation stays on record");
   assert.ok(!confirmedTaught(loadStore(fw), "4.1.2.3.a", hash("4.1.2.3.a")), "publishing never restores a verification");
 });
+
+test("high-risk keywords: hyphenated and spaced spellings match alike, and molecule names aren't hazards", async () => {
+  const { riskKeywords } = await import("../scripts/content/loop.mjs");
+  assert.deepEqual(riskKeywords("Proteins are chains of amino-acids."), []);
+  assert.deepEqual(riskKeywords("Phloem carries dissolved sugars and amino acids."), []);
+  assert.deepEqual(riskKeywords("Dilute hydrochloric acid is an irritant."), ["acid"]);
+  assert.deepEqual(riskKeywords("Where to find self harm support"), ["self-harm"]);
+  assert.deepEqual(riskKeywords("Self-harm support"), ["self-harm"]);
+  assert.deepEqual(riskKeywords("Keep a first-aid kit by the sink"), ["first aid"]);
+});
+
+test("the queue doesn't write again a requirement the published unit already has a lesson for", async () => {
+  const { writeFileSync, mkdirSync, existsSync, readFileSync: rf, rmSync } = await import("node:fs");
+  const { publishedReqs } = await import("../scripts/content/queue.mjs");
+  const dir = join(process.env.GRADIFY_OUT, "kit/courses/biology"), f = join(dir, "published.js");
+  const before = existsSync(f) ? rf(f, "utf8") : null;
+  mkdirSync(dir, { recursive: true });
+  try {
+    // the baseline: an empty published unit (earlier tests may have published lessons into the test folder)
+    writeFileSync(f, "export const PUBLISHED = {};\n");
+    const all = topicsFor("aqa-gcse-biology").flatMap((t) => t.reqs.map((r) => r.id)), [a, b] = all;
+    // a lesson from another production route lists a requirement, and one lists a part of another
+    writeFileSync(f, `export const PUBLISHED = ${JSON.stringify({ id: "u99", lessons: { "u99-01": { tier: "AI-checked", reqs: [a] }, "u99-02": { tier: "AI-checked", reqs: [`${b}.ii`] } } })};\n`);
+    assert.ok(publishedReqs("biology").has(a));
+    const left = topicsFor("aqa-gcse-biology").flatMap((t) => t.reqs.map((r) => r.id));
+    assert.ok(!left.includes(a) && !left.includes(b), "published requirements (and a requirement with a published part) aren't queued");
+    assert.equal(left.length, all.length - 2, "everything else still is");
+  } finally { if (before === null) rmSync(f, { force: true }); else writeFileSync(f, before); }
+});
+
+test("review queue: live high-risk lessons no expert has reviewed, most urgent first, with why", async () => {
+  const { writeFileSync, mkdirSync, rmSync } = await import("node:fs");
+  const { reviewQueue, reviewQueueMd } = await import("../scripts/content/report.mjs");
+  const dir = join(process.env.GRADIFY_OUT, "kit/courses/rq-test"); mkdirSync(join(dir, "notes"), { recursive: true });
+  const L = (title, extra = "") => `## ${title}\nTIER: AI-checked\nS: ${title} explained for the test, long enough to count as a lead line here.\n${extra}\nP: Plain text.`;
+  writeFileSync(join(dir, "notes/u01.js"), `export default \`\n${[L("Stomach and digestion", "P: Stomach acid kills microbes."), L("Neutralisation", "P: Wear goggles: dilute acid is an irritant."), L("Growth rates", "NUM2@1: Rate? | 4 | 0 | per hour | 8 ÷ 2 = 4"), L("Making salts"), L("Seasons"), L("Approved one", "P: Wear goggles.")].join("\n\n")}\n\`;\n`);
+  const lessons = { "u01-01": { tier: "AI-checked", reqs: [] }, "u01-02": { tier: "AI-checked", reqs: [] }, "u01-03": { tier: "AI-checked", reqs: [] }, "u01-04": { tier: "AI-checked", reqs: ["x:4.4.2.3.RP1"] }, "u01-05": { tier: "AI-checked", reqs: [] }, "u01-06": { tier: "Expert-reviewed", reqs: ["x:1.RP2"] } };
+  const ids = { "u01-01": "Stomach and digestion", "u01-02": "Neutralisation", "u01-03": "Growth rates", "u01-04": "Making salts", "u01-05": "Seasons", "u01-06": "Approved one" };
+  writeFileSync(join(dir, "published.js"), `export const PUBLISHED = ${JSON.stringify({ id: "u01", ids, lessons })};\n`);
+  try {
+    const q = await reviewQueue({ courses: ["rq-test"] });
+    assert.deepEqual(q.map((x) => [x.title, x.why[0]]), [["Making salts", "required practical"], ["Neutralisation", "lab safety"], ["Growth rates", "calculation"], ["Stomach and digestion", "other keyword"]], "stomach acid isn't lab safety; nothing high-risk and nothing reviewed isn't listed");
+    assert.match(reviewQueueMd(q), /## Required practical \(1\)[\s\S]*## Lab safety \(1\)/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test("approve-live: a named reviewer approves published lessons as they read now", async () => {
+  const { writeFileSync, mkdirSync, rmSync, readFileSync: rf } = await import("node:fs");
+  const { approveLive, reviewQueue } = await import("../scripts/content/report.mjs");
+  const { pathToFileURL } = await import("node:url");
+  const { fp } = await import("../scripts/content/lib.mjs");
+  const dir = join(process.env.GRADIFY_OUT, "kit/courses/al-test"); mkdirSync(join(dir, "notes"), { recursive: true });
+  writeFileSync(join(dir, "notes/u01.js"), "export default `\n## Neutralisation\nTIER: AI-checked\nS: Neutralisation for the test, long enough to count as a lead line here.\nP: Wear goggles: dilute acid is an irritant. Costs \\`\\${x}\\`.\n\n## Seasons\nTIER: AI-checked\nP: Plain.\n`;\n");
+  writeFileSync(join(dir, "published.js"), `export const PUBLISHED = ${JSON.stringify({ id: "u01", ids: { "u01-01": "Neutralisation", "u01-02": "Seasons" }, lessons: { "u01-01": { tier: "AI-checked", reqs: [] }, "u01-02": { tier: "AI-checked", reqs: [] } } })};\n`);
+  try {
+    await assert.rejects(approveLive("al-test", ["u01-01"], ""), /reviewer's name/);
+    await assert.rejects(approveLive("al-test", ["u01-09"], "A Reviewer"), /not published lessons/);
+    const done = await approveLive("al-test", (await reviewQueue({ courses: ["al-test"] })).map((x) => x.id), "A Reviewer", "2026-12-12");
+    assert.deepEqual(done, ["al-test u01-01 Neutralisation"], "only the queued (high-risk) lesson");
+    const P = JSON.parse(rf(join(dir, "published.js"), "utf8").match(/PUBLISHED = (\{[\s\S]*\});/)[1]), L = P.lessons["u01-01"];
+    assert.deepEqual([L.tier, L.approvedBy, L.approvedOn], ["Expert-reviewed", "A Reviewer", "2026-12-12"]);
+    const { splitUnit } = await import("../scripts/content/shorthand.mjs");
+    const live = splitUnit((await import(`${pathToFileURL(join(dir, "notes/u01.js")).href}?t=${Date.now()}`)).default);
+    assert.equal(L.approvedHash, fp(live[0].text)); assert.match(live[0].text, /^TIER: Expert-reviewed$/m); assert.match(live[1].text, /^TIER: AI-checked$/m);
+    assert.equal((await reviewQueue({ courses: ["al-test"] })).length, 0);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
