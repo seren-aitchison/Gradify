@@ -7,6 +7,7 @@
 //   faq           [question, answer] pairs (plain text; answers may hold a link)
 // Facts only from well-established sources; name the source where a claim depends on one. Keep the text HTML-safe.
 import { TERM_EXTRAS_2 } from "./term-extras-2.mjs";
+import { TERM_EXTRAS_3 } from "./term-extras-3.mjs";
 
 export const TERM_EXTRAS = {
   "prevention-paradox": {
@@ -7227,4 +7228,4 @@ export const TERM_EXTRAS = {
   },
 };
 // held-back terms given depth later (term-extras-2.mjs); an entry here wins if both exist
-for (const [k, v] of Object.entries(TERM_EXTRAS_2)) if (!TERM_EXTRAS[k]) TERM_EXTRAS[k] = v;
+for (const [k, v] of Object.entries({ ...TERM_EXTRAS_2, ...TERM_EXTRAS_3 })) if (!TERM_EXTRAS[k]) TERM_EXTRAS[k] = v;
