@@ -40,6 +40,9 @@ export const COMPARE = [
     rows: [["Anki", "Serious memorisation, medicine, languages", "Free except on iPhone"], ["Gradify", "Turning your lecture notes into checked flashcards and a revision plan", "Free"], ["RemNote", "Writing notes that become flashcards", "Free tier"], ["Knowt", "Importing Quizlet-style sets and notes", "Free tier"], ["Brainscape", "Confidence-based repetition, pre-made classes", "Free tier"]],
     head: ["Tool", "Best for", "Free?"],
     wins: "If what you like about Quizlet is its shared sets, none of these fully replaces it; Anki's shared decks come closest for medicine and languages.",
+    // Search Console, Nov–Dec 2026: "websites like quizlet that are free", "study websites like quizlet" and "websites like quizlet" all land here
+    extra: [["What are some free websites like Quizlet?", "Free websites like Quizlet that work in a browser: <a href=\"https://ankiweb.net/\" rel=\"nofollow\">AnkiWeb</a> (the web version of Anki), Gradify, RemNote, Knowt and Brainscape. All five let you make and study flashcards without paying; Anki and Gradify also schedule reviews with spaced repetition. If you want cards made for you, <a href=\"/pdf-to-flashcards/\">Gradify turns a PDF into flashcards</a> or <a href=\"/notes-to-flashcards/\">your typed notes into flashcards</a> with no sign-up."],
+      ["Which study website like Quizlet is best for exams?", "For exams, pick one that uses spaced repetition and tests you rather than showing answers: Anki or Gradify. Gradify also paces reviews to your exam date. See <a href=\"/guides/active-recall/\">active recall</a> for why testing beats rereading."]],
   },
 ];
 
@@ -54,8 +57,10 @@ export function comparePages() {
     <div class="scroll"><table><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${c.rows.map((r) => `<tr>${r.map((x, i) => i ? `<td>${x}</td>` : `<th scope="row">${x}</th>`).join("")}</tr>`).join("")}</tbody></table></div>
     <p class="note">We make Gradify, so we've tried hard to be fair: features and prices of other tools change, so check their sites before you decide. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>
     <h2>Where the other tool is better</h2><p>${c.wins}</p>
+    ${(c.extra || []).map(([h, p]) => `<h2>${h}</h2><p>${p}</p>`).join("\n    ")}
+    <h2>Try Gradify with no sign-up</h2><p>Upload a lecture PDF and get flashcards in about a minute, each linked to the line it came from: <a href="/pdf-to-flashcards/">PDF to flashcards</a>.</p>
     <h2>Using both</h2><p>Many students use Gradify to get from a lecture PDF to checked cards fast, and keep a long-term tool alongside. Whatever you choose, the method matters most: <a href="/guides/active-recall/">active recall</a> plus <a href="/glossary/spaced-repetition/">spaced repetition</a>.</p>
-    ${f.html}${related("More comparisons", COMPARE.filter((x) => x.slug !== c.slug).map((x) => [`compare/${x.slug}/`, x.name, ""]).concat([["guides/best-study-tools-for-university-students/", "The 7 best study tools for university students", ""]]))}`,
+    ${f.html}${related("More comparisons", COMPARE.filter((x) => x.slug !== c.slug).map((x) => [`compare/${x.slug}/`, x.name, ""]).concat(ALTS.map((x) => [`compare/${x.slug}/`, x.name, ""]), [["guides/best-study-tools-for-university-students/", "The 7 best study tools for university students", ""]]))}`,
     };
   });
   pages.push({ path: "compare/index.html", title: "Compare Study Tools: Gradify vs Quizlet, Anki and More · Gradify", description: "Honest comparisons of Gradify with Quizlet, Anki and other study tools, with where each one wins.", crumbs: [["Compare", "compare/"]], ogType: "website",
