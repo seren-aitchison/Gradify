@@ -40,6 +40,12 @@ export const SOURCES = [
   openstax("microbiology", "Microbiology", "by-nc-sa"),
   openstax("biology", "Biology (1st edition, retired)", "by", { note: "Retired by OpenStax in favour of Biology 2e, so some content may be out of date: check facts against a current source too.", hold: FIRST_EDITION_HOLD }),
   openstax("chemistry-2e", "Chemistry 2e", "by-nc-sa"),
+  // physics (checked in OpenStax's catalogue on 13 Dec 2026)
+  openstax("university-physics-volume-1", "University Physics Volume 1", "by-nc-sa"),
+  openstax("university-physics-volume-2", "University Physics Volume 2", "by-nc-sa"),
+  openstax("university-physics-volume-3", "University Physics Volume 3", "by-nc-sa"),
+  openstax("college-physics-2e", "College Physics 2e", "by-nc-sa"),
+  openstax("physics", "Physics", "by", { note: "A high-school text, live. Adaptable under CC BY 4.0 once a named person confirms the licence; facts-only until then." }),
   openstax("chemistry", "Chemistry (1st edition, retired)", "by", { note: "Retired by OpenStax in favour of Chemistry 2e: check facts against a current source too.", hold: FIRST_EDITION_HOLD }),
   {
     id: "ncbi-bookshelf", title: "NCBI Bookshelf", owner: "National Library of Medicine (NCBI)", urls: ["https://www.ncbi.nlm.nih.gov/books"],
