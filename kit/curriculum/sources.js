@@ -62,6 +62,20 @@ export const SOURCES = [
     note: "Facts-only until a named person confirms the licence for the resources used. Isaac Computer Science was considered too, but its licence page couldn't be read from the engine's environment, so it isn't listed.",
   },
   {
+    id: "nasa", title: "NASA (nasa.gov and NASA Science)", owner: "NASA", urls: ["https://www.nasa.gov", "https://science.nasa.gov"],
+    use: "adapt", commercial: true, text: true, figures: false,
+    licence: { name: "US government work: generally not subject to copyright in the United States", url: "https://www.nasa.gov/nasa-brand-center/images-and-media/", text: "\"NASA content – images, audio, video, and media files used in the rendition of 3-dimensional models […] – generally are not subject to copyright in the United States\"; \"The NASA Insignia, Logotype, identifiers, and imagery are not in the public domain\" (NASA Images and Media Usage Guidelines).", checkedOn: "2026-12-13" },
+    confirmedBy: null, confirmedOn: null,
+    note: "Facts-only until a named person confirms it. Material on NASA sites that belongs to someone else (partners, universities, JPL's Caltech pages) keeps its own rights, and logos are never reusable, so figures are not assumed reusable.",
+  },
+  {
+    id: "iop", title: "Institute of Physics", owner: "Institute of Physics", urls: ["https://www.iop.org", "https://spark.iop.org"],
+    use: "facts-only", commercial: false, text: false, figures: false,
+    licence: { name: "IOP copyright (reproduction for non-commercial purposes only)", url: "https://www.iop.org/copyright", text: "\"reasonable amounts of IOP copyright-protected material (other than logos) may be reproduced […] for the purposes of research for a non commercial purpose or for private study […] Any other proposed use of IOP material will be subject to a copyright licence available from IOP. Systematic downloading of files is prohibited.\" (IOP copyright statement, updated 11 January 2021)", checkedOn: "2026-12-13" },
+    confirmedBy: null, confirmedOn: null,
+    note: "Use only to check facts, a page at a time (no systematic downloading). IOPSpark (spark.iop.org) refuses automated requests, so in practice researchers can open only www.iop.org pages.",
+  },
+  {
     id: "bbc-bitesize", title: "BBC Bitesize", owner: "BBC", urls: ["https://www.bbc.co.uk/bitesize"],
     use: "facts-only", commercial: false, text: false, figures: false,
     licence: { name: "BBC terms of use (all rights reserved)", url: "https://www.bbc.co.uk/usingthebbc/terms/can-i-share-things-from-the-bbc/", text: "\"You'll need to get our permission first for any business use\" (BBC, Can I share things from the BBC?).", checkedOn: "2026-11-25" },
