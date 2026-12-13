@@ -7,6 +7,8 @@
 //        a file other than the registered PDF also needs --version <v> --source <url> --checked <YYYY-MM-DD>
 //   node scripts/curriculum/engine.mjs propose <specId>        suggest lessons for unreviewed statements (never verified)
 //   node scripts/curriculum/engine.mjs review <specId>         a review sheet (CSV, local: it holds the statement text)
+//   node scripts/curriculum/engine.mjs review-links <specId>   the same review, grouped by lesson from the courses' reqs.js
+//                                                              links (faster: one lesson, then each statement it's linked to)
 //   node scripts/curriculum/engine.mjs apply <specId> <file.csv>   record a reviewer's decisions from a review sheet
 //   node scripts/curriculum/engine.mjs inventory <subject>     every lesson with objectives, diagrams and questions
 //   node scripts/curriculum/engine.mjs refresh <specId>        rewrite everything derived from the map (reports, pages)
@@ -284,6 +286,49 @@ export function reviewSheet(st, map, lessonsById) {
   return `${[REVIEW_COLUMNS, ...rows].map((r) => r.map(cell).join(",")).join("\n")}\n`;
 }
 
+export const LINK_COLUMNS = ["lesson", "lesson_title", "unit", "level", "objectives", "ref", "section_title", "statement", "aqa_limits", "decision", "lessons", "note", "reviewer", "reviewed_on"];
+/**
+ * A review sheet for confirming existing links lesson by lesson: the links a course's reqs.js makes from each lesson to
+ * this specification's statements (matcher proposals checked against titles, not coverage), grouped by lesson so a
+ * reviewer opens one lesson and decides each statement it's linked to. `lessons` is filled in with that lesson; the
+ * reviewer fills decision (full | partial | missing), note (always: for full, which part of the lesson teaches it; for
+ * partial, what isn't taught; for missing, what a lesson would need), reviewer and reviewed_on,
+ * and `apply` records the rows exactly as it records the per-statement sheet. Statements a person has already verified
+ * are left out. Holds the specification's text, so it stays local (data/curriculum/review/<id>-by-lesson.csv).
+ * `links`: Map of lesson id → [statement refs of this specification].
+ */
+export function linkSheet(st, map, links, lessonsById) {
+  const titles = new Map((st.sections || []).map((x) => [x.ref, x.title])), byRef = new Map(st.statements.map((x) => [x.ref, x]));
+  const rows = [];
+  for (const [id, refs] of [...links].sort(([a], [b]) => a.localeCompare(b, "en", { numeric: true }))) {
+    const L = lessonsById.get(id) || {};
+    for (const ref of refs) {
+      const x = byRef.get(ref); if (!x || map?.links?.[ref]?.status === "verified") continue;
+      rows.push([id, L.title || "", L.unit || "", L.level || "", (L.objectives || []).map((o, i) => `${i + 1}. ${o}`).join(" "), ref, titles.get(x.section) || "", x.text || "", (x.scope || []).join(" "), "", id, "", "", ""]);
+    }
+  }
+  return { csv: `${[LINK_COLUMNS, ...rows].map((r) => r.map(cell).join(",")).join("\n")}\n`, rows: rows.length, lessons: new Set(rows.map((r) => r[0])).size };
+}
+
+/**
+ * A by-lesson sheet's rows, one per statement: a statement linked to several lessons has a row for each, and each
+ * row judges only its lesson. Merged: full if any lesson teaches all of it (that lesson marked =full), else partial if
+ * any teaches part, else missing; notes joined. Rows of one statement must share the reviewer and the date, or they
+ * stay separate so apply reports the clash. Rows without a decision are dropped. Per-statement sheets pass through.
+ */
+export function mergeLinkRows(rows) {
+  if (!rows.length || !("lesson" in rows[0])) return rows;
+  const by = new Map(), rank = { full: 3, partial: 2, missing: 1 }, out = [];
+  for (const r of rows) { const d = (r.decision || "").trim().toLowerCase(); if (!d) continue; const k = r.ref; if (!by.has(k)) by.set(k, []); by.get(k).push({ ...r, decision: d }); }
+  for (const [ref, rs] of by) {
+    if (rs.some((r) => !rank[r.decision]) || new Set(rs.map((r) => `${(r.reviewer || "").trim()}|${(r.reviewed_on || "").trim()}`)).size > 1) { out.push(...rs); continue; }
+    const best = rs.reduce((a, r) => (rank[r.decision] > rank[a.decision] ? r : a));
+    const lessons = rs.filter((r) => r.decision !== "missing").map((r) => `${(r.lessons || r.lesson).trim()}${r.decision === "full" ? "=full" : ""}`);
+    out.push({ ref, decision: best.decision, lessons: lessons.join(" "), note: rs.filter((r) => (r.note || "").trim()).map((r) => (rs.length > 1 ? `${r.lesson}: ${r.note.trim()}` : r.note.trim())).join("; "), reviewer: rs[0].reviewer, reviewed_on: rs[0].reviewed_on });
+  }
+  return out;
+}
+
 /**
  * Apply a reviewer's decisions (rows of a review sheet) to a map. Rows without a decision are left as they are.
  * Every decision is checked: a known statement, known lessons, a reviewer and a date, a note for partial and missing.
@@ -524,12 +569,23 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       const s = SPECS.find((x) => x.id === a), inv = await inventory(s.subject);
       write(reviewPath(a), reviewSheet(st, loadMap(a), new Map(inv.map((l) => [l.id, l]))));
       console.log(`data/curriculum/review/${a}.csv (local: it holds the specification's text). Fill in decision, lessons, note, reviewer, reviewed_on; then engine.mjs apply ${a} <file>.`);
+    } else if (cmd === "review-links") {
+      const st = load(statementsPath(a)); if (!st) throw new Error(`no statement text for ${a} here: fetch and import it first`);
+      const s = SPECS.find((x) => x.id === a), inv = await inventory(s.subject), links = new Map();
+      for (const course of COURSE_OF[s.subject] || [s.subject]) {
+        const f = new URL(`kit/courses/${course}/reqs.js`, root); if (!existsSync(f)) continue;
+        const { REQS } = await import(f.href);
+        for (const [id, v] of Object.entries(REQS || {})) { const refs = (v.reqs || []).filter((r) => r.startsWith(`${a}:`)).map((r) => r.slice(a.length + 1)); if (refs.length) links.set(id, [...(links.get(id) || []), ...refs]); }
+      }
+      const sheet = linkSheet(st, loadMap(a), links, new Map(inv.map((l) => [l.id, l])));
+      const outFile = new URL(`data/curriculum/review/${a}-by-lesson.csv`, root); mkdirSync(new URL("./", outFile), { recursive: true }); writeFileSync(outFile, sheet.csv);
+      console.log(`data/curriculum/review/${a}-by-lesson.csv (local: it holds the specification's text): ${sheet.rows} links across ${sheet.lessons} lessons. Fill in decision (full | partial | missing), a note (for full: which part of the lesson teaches it), reviewer and reviewed_on; then engine.mjs apply ${a} <file>.`);
     } else if (cmd === "apply") {
       // decisions need each statement's ref and fingerprint, which the committed index has: the text (local only) isn't
       // needed, so a review can be recorded anywhere, CI included
       const st = loadStatements(a) || loadIndex(a), s = SPECS.find((x) => x.id === a), inv = await inventory(s.subject);
       if (!st) throw new Error(`${a} has no statement index: import it first`);
-      const res = applyReview(st, loadMap(a) || { spec: a, specVersion: st.version, links: {} }, parseTable(readText(readFileSync(b))), new Set(inv.map((l) => l.id)));
+      const res = applyReview(st, loadMap(a) || { spec: a, specVersion: st.version, links: {} }, mergeLinkRows(parseTable(readText(readFileSync(b)))), new Set(inv.map((l) => l.id)));
       if (res.problems.length) { console.error(`Nothing applied. ${res.problems.length} problems:\n  ${res.problems.join("\n  ")}`); process.exit(1); }
       write(mapPath(a), res.map); console.log(`${res.applied} decisions recorded in kit/curriculum/maps/${a}.json.`);
       // every view derived from the map is rewritten in the same step, so a verification or a revocation never leaves

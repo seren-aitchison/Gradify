@@ -98,6 +98,16 @@ Only a person's confirmation counts as coverage (owner, 26 Nov 2026). A false "a
 
 Decisions are recorded in the mapping store, `kit/curriculum/maps/<framework>.json` (`scripts/content/mapstore.mjs`).
 
+
+**Confirming existing lessons, lesson by lesson.** Most AQA requirements that aren't covered yet already have an existing lesson linked to them in its course's `reqs.js` (`gradify status` counts these as "linked, unconfirmed"). To confirm them quickly:
+
+```
+node scripts/curriculum/engine.mjs review-links <spec>      # data/curriculum/review/<spec>-by-lesson.csv (local: it holds the spec text)
+node scripts/curriculum/engine.mjs apply <spec> <file.csv>  # records the decisions
+```
+
+The sheet groups the links by lesson: one lesson's title, level and objectives, then a row for each requirement it's linked to, with the lesson filled in. For each row the reviewer writes `full`, `partial` or `missing`, a note (for full, which part of the lesson teaches it), their name and the date. A requirement linked to several lessons has a row per lesson, and `apply` merges them: full if any lesson teaches all of it. Only a person's "full" counts as taught.
+
 ## Evidence and approval (owner's decisions A–D and P0, 26 Nov 2026)
 
 **Governance rules (owner, 26 Nov 2026).** These are hard requirements, not recommendations. Later work must not weaken them, and only the owner can change them.
