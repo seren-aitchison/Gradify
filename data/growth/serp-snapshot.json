@@ -5,7 +5,7 @@
  ],
  "ambassadors.html": [
   "Gradify Campus Ambassadors",
-  "Become a Gradify Campus Ambassador: share a free study tool with your course and societies, get free Gradify Pro, an official title for your CV and…"
+  "Become a Gradify Campus Ambassador: share a free study tool with your course and societies, get free Gradify Pro."
  ],
  "app.html": [
   "Gradify App: Make Flashcards From Your Notes (Free)",
@@ -33,7 +33,7 @@
  ],
  "checklists/critical-analysis/index.html": [
   "Critical Analysis Checklist: From Descriptive to First-Class",
-  "Check each paragraph for critical analysis: a claim, evidence, evaluation of that evidence, comparison with other sources, and a link back to your…"
+  "Check each paragraph for critical analysis: a claim, evidence, evaluation of that evidence, comparison with other sources."
  ],
  "checklists/exam-day/index.html": [
   "Exam Day Checklist: What to Bring and Do · Gradify",
@@ -53,7 +53,7 @@
  ],
  "checklists/peer-review/index.html": [
   "Peer Review Checklist: Give Useful Feedback on a Draft",
-  "Give a coursemate useful feedback instead of 'looks good': prompts for essays, lab reports, presentations and code or data projects, with a summary to…"
+  "Give a coursemate useful feedback instead of 'looks good': prompts for essays, lab reports, presentations and code or data projects."
  ],
  "checklists/proofreading/index.html": [
   "Proofreading Checklist for Essays and Reports · Gradify",
@@ -67,6 +67,14 @@
   "STEM Practical Exam Checklist (Lab Assessments) · Gradify",
   "Prepare for a science practical exam or required practicals: techniques, safety, recording results, uncertainty and the write-up questions examiners ask."
  ],
+ "compare/anki-alternatives/index.html": [
+  "Anki Alternatives (2026, Honest List) · Gradify",
+  "Anki is the most powerful free flashcard app, but every card is typed by you and the settings take time to learn."
+ ],
+ "compare/brainscape-alternatives/index.html": [
+  "Brainscape Alternatives (2026, Honest List) · Gradify",
+  "Brainscape lets you make your own flashcards for free and rate your confidence from 1 to 5 on each."
+ ],
  "compare/gizmo-alternatives/index.html": [
   "Gizmo AI Alternatives (2026, Honest List) · Gradify",
   "Gizmo turns notes into AI quizzes with a game-style 'lives' system on its free plan, and sells an unlimited plan."
@@ -77,7 +85,7 @@
  ],
  "compare/gradify-vs-quizlet/index.html": [
   "Gradify vs Quizlet (2026): Which Is Better for Your Notes?",
-  "An honest Gradify vs Quizlet comparison: making flashcards from your own notes, checking them, spaced repetition, shared sets and price, and who each one…"
+  "An honest Gradify vs Quizlet comparison: making flashcards from your notes, checking them, spaced repetition, shared sets, price, and who each suits."
  ],
  "compare/index.html": [
   "Compare Study Tools: Gradify vs Quizlet, Anki and More",
@@ -87,17 +95,25 @@
   "Knowt Alternatives (2026, Honest List) · Gradify",
   "Knowt's free plan covers flashcards, Learn mode, spaced repetition and Quizlet import, with AI features capped and a paid plan for more."
  ],
+ "compare/notebooklm-alternatives/index.html": [
+  "NotebookLM Alternatives for Studying (2026) · Gradify",
+  "Google NotebookLM is free and answers questions about the sources you upload, with summaries, audio overviews and study aids."
+ ],
  "compare/quizlet-alternatives/index.html": [
   "Best Free Quizlet Alternatives in 2026 · Gradify",
-  "Free alternatives to Quizlet for 2026: Anki, Gradify, RemNote, Knowt and Brainscape, compared on making cards from notes, spaced repetition and what's…"
+  "Free alternatives to Quizlet for 2026: Anki, Gradify, RemNote, Knowt and Brainscape, compared on making cards from notes and spaced repetition."
  ],
  "compare/quizlet-plus-alternatives/index.html": [
   "Free Quizlet Plus Alternatives (2026, Honest List) · Gradify",
   "Quizlet's free plan limits some study modes, and Quizlet Plus (and Plus Unlimited) are paid."
  ],
+ "compare/remnote-alternatives/index.html": [
+  "RemNote Alternatives (2026, Honest List) · Gradify",
+  "RemNote combines notes and spaced-repetition flashcards in one app, with a free tier and a paid Pro plan for things like PDF annotation and more AI."
+ ],
  "compare/turbolearn-studyfetch-alternatives/index.html": [
   "StudyFetch and TurboLearn Alternatives · Gradify",
-  "StudyFetch and TurboLearn both turn lectures and PDFs into notes, flashcards and quizzes, with free plans that limit uploads or AI use each month and…"
+  "StudyFetch and TurboLearn turn lectures and PDFs into notes, flashcards and quizzes, with free plans that limit uploads or AI use. The alternatives."
  ],
  "creategradify/course/index.html": [
   "Free Design Thinking and Creativity Course · CreateGradify",
@@ -145,7 +161,7 @@
  ],
  "features/3d-visuals-on-demand/index.html": [
   "See Any Science Concept in 3D, on Demand | Gradify",
-  "Visualise lets you ask to see a concept, such as benzene, an electric field or the heart, and shows the best visual Gradify already has: a 3D molecule, a…"
+  "Visualise lets you ask to see a concept, such as benzene, an electric field or the heart, and shows the best visual Gradify already has: a 3D molecule."
  ],
  "features/adaptive-difficulty/index.html": [
   "Adaptive Revision Quizzes That Adjust | Gradify",
@@ -173,7 +189,7 @@
  ],
  "features/confidence-ratings/index.html": [
   "Flashcards with Confidence Ratings (FSRS) | Gradify",
-  "After each flashcard you rate how well you knew it, and Gradify's spaced repetition (FSRS) brings the card back just before you'd forget it, paced to…"
+  "After each flashcard you rate how well you knew it, and Gradify's spaced repetition (FSRS) brings the card back just before you'd forget it."
  ],
  "features/dictionaries-and-thesauruses/index.html": [
   "Subject Dictionary of Key Terms | Gradify",
@@ -265,7 +281,7 @@
  ],
  "features/story-posters/index.html": [
   "Revision Story Posters with Cloze Mode | Gradify",
-  "Story posters tell a topic as a picture story, one panel at a time. Free: use it 5 times on the free plan, then Gradify Pro (£10 a month) for unlimited…"
+  "Story posters tell a topic as a picture story, one panel at a time. Free: use it 5 times on the free plan."
  ],
  "features/student-mentors/index.html": [
   "Student Mentors: Advice from Students Ahead | Gradify",
@@ -305,7 +321,7 @@
  ],
  "glossary/active-recall/index.html": [
   "What Is Active Recall? Definition and How to Use It",
-  "Active recall is studying by retrieving information from memory, for example answering a flashcard or writing what you know on a blank page, instead of re-"
+  "Active recall is studying by retrieving information from memory, for example answering a flashcard or writing what you know on a blank page."
  ],
  "glossary/cornell-notes/index.html": [
   "What Are Cornell Notes? Definition and How to Use It",
@@ -313,7 +329,7 @@
  ],
  "glossary/desirable-difficulties/index.html": [
   "What Are Desirable Difficulties? Definition",
-  "Desirable difficulties are study conditions that make learning feel harder in the moment but improve long-term memory, such as testing, spacing and interle"
+  "Desirable difficulties make learning feel harder in the moment but improve long-term memory: testing, spacing and interleaving, explained."
  ],
  "glossary/dual-coding/index.html": [
   "What Is Dual Coding? Definition and How to Use It",
@@ -325,7 +341,7 @@
  ],
  "glossary/feynman-technique/index.html": [
   "What Is the Feynman Technique? Definition and How to Use It",
-  "The Feynman technique is learning by explaining a topic in simple words, as if teaching a beginner, then going back to the source wherever the explanation"
+  "The Feynman technique is learning by explaining a topic in simple words, as if teaching a beginner."
  ],
  "glossary/forgetting-curve/index.html": [
   "What Is the Forgetting Curve? Definition and How to Use It",
@@ -333,19 +349,19 @@
  ],
  "glossary/fsrs/index.html": [
   "What Is FSRS? Definition and How to Use It",
-  "FSRS is an open-source spaced repetition algorithm that predicts how likely you are to remember each card and schedules the next review for when that chanc"
+  "FSRS is an open-source spaced repetition algorithm that predicts how likely you are to remember each card and schedules reviews to match. How to use it."
  ],
  "glossary/index.html": [
   "Study Methods A to Z: Active Recall, Spaced Repetition",
-  "Study methods and learning-science terms explained in plain English: active recall, spaced repetition, interleaving, the Feynman technique, Pomodoro and…"
+  "Study methods and learning-science terms explained in plain English: active recall, spaced repetition, interleaving, the Feynman technique."
  ],
  "glossary/interleaving/index.html": [
   "What Is Interleaving? Definition and How to Use It",
-  "Interleaving is mixing different topics or problem types in one study session (A, B, C, A, C, B) instead of practising one type at a time (A, A, A, B, B, B"
+  "Interleaving is mixing different topics or problem types in one study session (A, B, C, A, C, B) instead of practising one type at a time."
  ],
  "glossary/leitner-system/index.html": [
   "What Is the Leitner System? Definition and How to Use It",
-  "The Leitner system is a paper flashcard method using numbered boxes: a card you answer correctly moves up a box and is reviewed less often; a card you miss"
+  "The Leitner system is a paper flashcard method using numbered boxes: a card you answer correctly moves up a box and is reviewed less often."
  ],
  "glossary/metacognition/index.html": [
   "What Is Metacognition? Definition and How to Use It",
@@ -357,7 +373,7 @@
  ],
  "glossary/retrieval-practice/index.html": [
   "What Is Retrieval Practice? Definition and How to Use It",
-  "Retrieval practice is the research term for learning by recalling information, also called the testing effect: being tested on material improves later memo"
+  "Retrieval practice is the research term for learning by recalling information, also called the testing effect."
  ],
  "glossary/spaced-repetition/index.html": [
   "What Is Spaced Repetition? Definition and How to Use It",
@@ -365,7 +381,7 @@
  ],
  "glossary/spacing-effect/index.html": [
   "What Is the Spacing Effect? Definition and How to Use It",
-  "The spacing effect is the finding that we remember more when study is spread over several sessions than when the same time is spent in one block (cramming)"
+  "The spacing effect: we remember more when study is spread over several sessions than when the same time is spent in one block. How to use it."
  ],
  "guides/active-recall-for-science/index.html": [
   "Active Recall for Science: Biology, Chemistry and Physics",
@@ -373,19 +389,19 @@
  ],
  "guides/active-recall-schedule-before-finals/index.html": [
   "Active Recall Revision Schedule: 6-Week Plan Before Finals",
-  "A week-by-week active recall and spaced repetition schedule for the six weeks before university finals or A levels, with what to do each day and how to…"
+  "A week-by-week active recall and spaced repetition schedule for the six weeks before university finals or A levels."
  ],
  "guides/active-recall-vs-rereading/index.html": [
   "Active Recall vs Re-reading Notes: Which Works Better?",
-  "Re-reading feels productive but fades fast. Here's what the research says about active recall vs re-reading, and how to switch a re-reading habit to…"
+  "Re-reading feels productive but fades fast. Here's what the research says about active recall vs re-reading."
  ],
  "guides/active-recall/index.html": [
   "Active Recall: The Complete Guide for University Exams",
-  "What active recall is, the research behind it, and a step-by-step method for using it with flashcards, blank pages and past papers to revise for…"
+  "What active recall is, the research behind it, and a step-by-step method for using it with flashcards."
  ],
  "guides/best-study-tools-for-university-students/index.html": [
   "7 Best Study Tools for University Students in 2026 · Gradify",
-  "An honest comparison of the best study tools for university students in 2026: Anki, Quizlet, Notion, RemNote, Forest, Google NotebookLM and Gradify, with…"
+  "An honest comparison of the best study tools for university students in 2026: Anki, Quizlet, Notion, RemNote, Forest, Google NotebookLM and Gradify."
  ],
  "guides/blurting-method/index.html": [
   "Blurting Method: How to Do It, With a Free Template",
@@ -405,7 +421,7 @@
  ],
  "guides/exam-technique/index.html": [
   "Exam Technique: Timing, Planning and Checking for Marks",
-  "Exam technique that adds marks without more content: time per mark, the order to answer in, how to break down multi-part questions and what to check at…"
+  "Exam technique that adds marks without more content: time per mark, the order to answer in, multi-part questions and what to check at the end."
  ],
  "guides/export-quizlet-sets/index.html": [
   "How to Export Quizlet Sets and Study Them Elsewhere",
@@ -413,7 +429,7 @@
  ],
  "guides/free-alternatives-to-paid-study-apps/index.html": [
   "Free Alternatives to Paid Study Apps (No Sign-Up Needed)",
-  "Free ways to do what paid study subscriptions charge for: AI flashcards from notes, spaced repetition, mind maps, study planners and timers, some with no…"
+  "Free ways to do what paid study subscriptions charge for: AI flashcards from notes, spaced repetition, mind maps, study planners and timers."
  ],
  "guides/freshers-study-system/index.html": [
   "How to Study at University: A First-Year Study System",
@@ -433,15 +449,15 @@
  ],
  "guides/how-to-make-good-flashcards/index.html": [
   "How to Make Good Flashcards: 9 Rules That Actually Work",
-  "Nine rules for making effective flashcards: one idea per card, questions not topics, cloze deletions, images, and why your cards must match your own…"
+  "Nine rules for making effective flashcards: one idea per card, questions not topics, cloze deletions, images."
  ],
  "guides/how-to-revise-in-two-weeks/index.html": [
   "How to Revise in 2 Weeks: Day-by-Day Plan (When It's Late)",
-  "Two weeks until your exam? A realistic day-by-day plan: triage topics, turn notes into flashcards fast, use active recall and past papers, and protect…"
+  "Two weeks until your exam? A realistic day-by-day plan: triage topics, turn notes into flashcards fast, use active recall and past papers."
  ],
  "guides/index.html": [
   "Study Guides: Active Recall, Flashcards and Revision Plans",
-  "Free, research-backed study guides: active recall, spaced repetition, making flashcards, revision schedules before finals and the best study tools for…"
+  "Free, research-backed study guides: active recall, spaced repetition, making flashcards, revision schedules before finals and the best study tools."
  ],
  "guides/long-answer-questions/index.html": [
   "How to Answer 6-Mark and 8-Mark Exam Questions · Gradify",
@@ -449,11 +465,11 @@
  ],
  "guides/mcq-traps/index.html": [
   "Multiple-Choice Exam Tips: 4 Traps and How to Spot Them",
-  "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, absolutes like always or never, and…"
+  "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, absolutes like always or never."
  ],
  "guides/medicinal-chemistry-labs-survival/index.html": [
   "Medicinal Chemistry Labs: A First-Year Survival Guide",
-  "How to survive first-year medicinal chemistry and pharmacology labs: pre-lab prep, lab books, calculations, write-ups and revising mechanisms and drug…"
+  "How to survive first-year medicinal chemistry and pharmacology labs: pre-lab prep, lab books, calculations."
  ],
  "guides/notion-study-template/index.html": [
   "Free Notion Study Template (Revision Dashboard) · Gradify",
@@ -461,11 +477,11 @@
  ],
  "guides/open-book-exams/index.html": [
   "Open-Book Exam Tips: How to Prepare for Take-Home Exams",
-  "Open-book exams still need revision. Build a one-page rapid-lookup index of formulas, definitions and where to find worked examples, and practise under…"
+  "Open-book exams still need revision. Build a one-page rapid-lookup index of formulas, definitions and where to find worked examples."
  ],
  "guides/organic-mechanisms-revision/index.html": [
   "How to Revise Organic Chemistry Mechanisms Without Rote",
-  "Revise organic mechanisms by understanding electron flow: nucleophiles, electrophiles, curly arrows and a handful of patterns, then drawing them from…"
+  "Revise organic mechanisms by understanding electron flow: nucleophiles, electrophiles, curly arrows and a handful of patterns."
  ],
  "guides/question-stems/index.html": [
   "Exam Question Stems and How to Answer Each One · Gradify",
@@ -477,11 +493,11 @@
  ],
  "guides/study-methods/index.html": [
   "Study Methods Compared: Active Recall, Blurting, Pomodoro",
-  "Active recall vs spaced repetition vs Leitner vs blurting vs Pomodoro vs time-blocking: what each is best for, setup time, the main pitfall and how to…"
+  "Active recall vs spaced repetition vs Leitner vs blurting vs Pomodoro vs time-blocking: what each is best for, setup time."
  ],
  "guides/study-myths/index.html": [
   "7 Study Myths That Waste Your Revision Time · Gradify",
-  "Highlighting, re-reading, learning styles, multitasking and trusting unchecked AI notes: what the research says about common study myths, and what to do…"
+  "Highlighting, re-reading, learning styles, multitasking and trusting unchecked AI notes: what the research says about common study myths."
  ],
  "guides/unit-conversion/index.html": [
   "Unit Conversion Mistakes in Science Exams (and the Fix)",
@@ -489,7 +505,7 @@
  ],
  "guides/variables-and-controls/index.html": [
   "Independent, Dependent and Control Variables Explained",
-  "Independent vs dependent vs control variables, with 'naming vs controlling' examples: the difference between losing and getting the mark in practicals…"
+  "Independent vs dependent vs control variables, with naming vs controlling examples: the difference between losing and getting the mark in practicals."
  ],
  "guides/winter-revision-plan/index.html": [
   "Winter Break Revision Plan for January Exams and Resits",
@@ -565,7 +581,7 @@
  ],
  "lecture-notes-to-mind-map/index.html": [
   "Lecture Notes to Mind Map: Free Mind Map Maker from Notes",
-  "Paste lecture notes or upload a PDF and get a mind map of the topic, free: main ideas, processes, concepts and examples, editable and exportable as PNG…"
+  "Paste lecture notes or upload a PDF and get a mind map of the topic, free: main ideas, processes, concepts and examples."
  ],
  "litgradify/course/index.html": [
   "Free English Literature Course Online: Notes and Flashcards",
@@ -673,7 +689,7 @@
  ],
  "scigradify/biology/index.html": [
   "Free Biology Course Online: Notes and Flashcards",
-  "Free online Biology course for science students: 953 lessons with revision notes, flashcards, practice questions and practice exams."
+  "Free online Biology course for science students: 956 lessons with revision notes, flashcards, practice questions and practice exams."
  ],
  "scigradify/chemistry/index.html": [
   "Free Chemistry Course Online: Notes and Flashcards",
@@ -765,7 +781,7 @@
  ],
  "tools/chi-squared-calculator/index.html": [
   "Chi-Squared Calculator: χ² Test With Critical Value",
-  "Free chi-squared calculator: enter observed and expected counts to get χ², degrees of freedom, the critical value at p = 0.05 and whether to reject the…"
+  "Free chi-squared calculator: enter observed and expected counts to get χ², degrees of freedom, the critical value at p = 0.05 and your conclusion."
  ],
  "tools/citation-helper/index.html": [
   "Free Citation Generator: APA, MLA, Chicago and Harvard",
@@ -793,19 +809,19 @@
  ],
  "tools/drug-calculation-practice/index.html": [
   "Drug Calculations for Nurses",
-  "Practise nursing drug calculations: tablets, oral liquids, IV pump rates, drip rates and weight-based doses, with mg, g and microgram conversions, worked…"
+  "Practise nursing drug calculations: tablets, oral liquids, IV pump rates, drip rates and weight-based doses, with mg, g and microgram conversions."
  ],
  "tools/empirical-formula-calculator/index.html": [
   "Empirical Formula Calculator: Step-by-Step Working",
-  "Free empirical formula calculator: enter the mass or percentage of each element to get the empirical formula, and the molecular formula when you know the…"
+  "Free empirical formula calculator: enter the mass or percentage of each element to get the empirical formula."
  ],
  "tools/essay-outline-helper/index.html": [
   "Essay Outline Generator: Paragraph Plan with Word Counts",
-  "Enter your essay question, word count and argument. Get a paragraph-by-paragraph plan (introduction, points, counter-argument, conclusion) with word…"
+  "Enter your essay question, word count and argument. Get a paragraph-by-paragraph plan, from introduction to conclusion, with word counts."
  ],
  "tools/exam-countdown/index.html": [
-  "Exam Countdown & Revision Hours Calculator · Free · Gradify",
-  "How many days until your exam, and how many real revision hours do you have? Free exam countdown with study-hours planning, an embeddable widget and a…"
+  "Exam Countdown: Days Until Your Exam and Revision Hours Left",
+  "How many days until your exam, and how many real revision hours do you have? Free exam countdown with study-hours planning."
  ],
  "tools/exam-timetable-planner/index.html": [
   "Exam Timetable Planner: Revise for Back-to-Back Exams",
@@ -813,7 +829,7 @@
  ],
  "tools/final-grade-calculator/index.html": [
   "What Do I Need on My Final? Final Grade Calculator · Gradify",
-  "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score you need for each letter…"
+  "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score you need for each grade."
  ],
  "tools/focus-room/index.html": [
   "Shared Study Timer: Focus Room for Study Groups · Gradify",
@@ -825,7 +841,7 @@
  ],
  "tools/gpa-calculator/index.html": [
   "GPA Calculator: Weighted, Unweighted and Cumulative",
-  "Free GPA calculator on the 4.0 scale: add letter grades and credit hours for your semester GPA, mark honors and AP classes for weighted GPA, and add your…"
+  "Free GPA calculator on the 4.0 scale: add letter grades and credit hours for your semester GPA, mark honors and AP classes for weighted GPA."
  ],
  "tools/grade-boundaries/index.html": [
   "Grade Boundary Checker for Past Papers · Free · Gradify",
@@ -833,7 +849,7 @@
  ],
  "tools/group-project-planner/index.html": [
   "Group Project Planner: Split Tasks Fairly · Free · Gradify",
-  "Enter your group members, tasks with rough hours and the deadline. Get a balanced task split and three internal check-ins, ready to paste into the group…"
+  "Enter your group members, tasks with rough hours and the deadline. Get a balanced task split and three internal check-ins."
  ],
  "tools/hardy-weinberg-calculator/index.html": [
   "Hardy-Weinberg Calculator: p, q, Carriers (With Working)",
@@ -845,7 +861,7 @@
  ],
  "tools/lincoln-index-calculator/index.html": [
   "Lincoln Index Calculator: Mark-Release-Recapture",
-  "Free Lincoln index calculator: enter your first sample, second sample and marked recaptures to estimate the population size, with the formula and…"
+  "Free Lincoln index calculator: enter your first sample, second sample and marked recaptures to estimate the population size."
  ],
  "tools/lit-review-helper/index.html": [
   "Literature Review Helper: Group Sources into Themes",
@@ -901,7 +917,7 @@
  ],
  "tools/quadratic-equation-solver/index.html": [
   "Quadratic Equation Solver: Roots, Discriminant and Working",
-  "Free quadratic equation solver: enter a, b and c in ax² + bx + c = 0 to get the roots (as fractions or surds where exact), the discriminant and the…"
+  "Free quadratic equation solver: enter a, b and c in ax² + bx + c = 0 to get the roots (as fractions or surds where exact)."
  ],
  "tools/question-deconstructor/index.html": [
   "Exam Question Breakdown: Command Words and Marks · Gradify",
@@ -925,7 +941,7 @@
  ],
  "tools/seminar-prep-helper/index.html": [
   "Seminar Prep Helper: Talking Points from a Reading · Gradify",
-  "Enter a reading, its main claim and one limitation. Get three seminar talking points and two questions to ask the group, so you're never silent in a…"
+  "Enter a reading, its main claim and one limitation. Get three seminar talking points and two questions to ask the group."
  ],
  "tools/significant-figures-calculator/index.html": [
   "Significant Figures Calculator: Round to Any Sig Fig",
@@ -937,7 +953,7 @@
  ],
  "tools/spaced-repetition-schedule/index.html": [
   "Spaced Repetition Schedule: When to Review (Free Tool)",
-  "Free spaced repetition schedule: enter when you learn a topic and your exam date, get review dates at 1, 3, 7, 14 and 30 days, and download them to your…"
+  "Free spaced repetition schedule: enter when you learn a topic and your exam date, get review dates at 1, 3, 7, 14 and 30 days."
  ],
  "tools/specific-heat-capacity-calculator/index.html": [
   "Specific Heat Capacity Calculator: Q = mcΔT Solved",
@@ -949,7 +965,7 @@
  ],
  "tools/standard-deviation-calculator/index.html": [
   "Standard Deviation Calculator: Sample and Population SD",
-  "Free standard deviation calculator: paste your numbers to get the sample and population SD, mean, median, variance and standard error, with when to use…"
+  "Free standard deviation calculator: paste your numbers to get the sample and population SD, mean, median, variance and standard error."
  ],
  "tools/study-hours-calculator/index.html": [
   "Study Hours Calculator: How Long Should I Revise? · Gradify",
@@ -957,7 +973,7 @@
  ],
  "tools/study-timer/index.html": [
   "Pomodoro Timer for Studying: Free, With Brown Noise",
-  "A free, distraction-free study timer: 25/5 or 50/10 Pomodoro, brown noise or rain made in your browser, break ideas, and a one-line reflection after each…"
+  "A free, distraction-free study timer: 25/5 or 50/10 Pomodoro, brown noise or rain made in your browser, break ideas."
  ],
  "tools/syllabus-checker/index.html": [
   "Syllabus Coverage Checker: Have I Revised Everything?",
@@ -965,11 +981,11 @@
  ],
  "tools/titration-calculator/index.html": [
   "Titration Calculator: Mean Titre to Concentration",
-  "Free titration calculator: enter your titres, the titrant's concentration and the mole ratio to get the concordant mean titre and the unknown…"
+  "Free titration calculator: enter your titres, the titrant's concentration and the mole ratio to get the concordant mean titre and the concentration."
  ],
  "tools/topic-prioritiser/index.html": [
   "Topic Prioritiser: What Should I Revise First? · Gradify",
-  "List up to 10 topics with how much they're worth and how confident you are. Get them sorted: urgent and high-yield first, build confidence next, polish…"
+  "List up to 10 topics with how much they're worth and how confident you are. Get them sorted: urgent and high-yield first, build confidence next."
  ],
  "tools/ucas-points-calculator/index.html": [
   "UCAS Points Calculator 2027: A Level, T Level, BTEC, Highers",
@@ -977,7 +993,7 @@
  ],
  "tools/uni-finals-countdown/index.html": [
   "Uni Finals Countdown 2027: Days Until Your Exams",
-  "How many days until University finalss? A free countdown from an estimated 2027 start date (change it to yours), with revision hours left."
+  "How many days until University finals? A free countdown from an estimated 2027 start date (change it to yours), with revision hours left."
  ],
  "tools/unit-converter/index.html": [
   "Science Unit Converter: mg, µg, mol, dm³, kJ · Gradify",
@@ -989,7 +1005,7 @@
  ],
  "tools/weighted-grade-calculator/index.html": [
   "Weighted Grade Calculator: Work Out Your Module Mark",
-  "Free weighted grade calculator: add each assessment's score and weight to see your current module average, the marks banked so far, and how much is left…"
+  "Free weighted grade calculator: add each assessment's score and weight to see your current module average, the marks banked so far."
  ],
  "tools/winter-revision-planner/index.html": [
   "Winter Break Revision Planner for January Exams · Gradify",
@@ -1021,7 +1037,7 @@
  ],
  "vs/aerobic-vs-anaerobic-respiration/index.html": [
   "Aerobic vs Anaerobic Respiration: What's the Difference?",
-  "Aerobic respiration uses oxygen and releases much more energy per glucose; anaerobic respiration doesn't use oxygen, releases far less, and in human…"
+  "Aerobic respiration uses oxygen and releases much more energy per glucose; anaerobic respiration doesn't use oxygen and releases far less. Compared."
  ],
  "vs/blurting-vs-flashcards/index.html": [
   "Blurting vs Flashcards: What's the Difference?",
@@ -1037,15 +1053,15 @@
  ],
  "vs/index.html": [
   "Concept Comparisons: X vs Y, Explained Simply · Gradify",
-  "Closely related ideas students mix up, side by side: active recall vs spaced repetition, molarity vs molality, correlation vs causation, mitosis vs…"
+  "Closely related ideas students mix up, side by side: active recall vs spaced repetition, molarity vs molality, correlation vs causation."
  ],
  "vs/mitosis-vs-meiosis/index.html": [
   "Mitosis vs Meiosis: What's the Difference? (Simple Table)",
-  "Mitosis is one division that makes two genetically identical diploid cells, for growth and repair; meiosis is two divisions that make four genetically…"
+  "Mitosis makes two identical diploid cells for growth and repair; meiosis makes four genetically different haploid gametes. The differences side by side."
  ],
  "vs/molarity-vs-molality/index.html": [
   "Molarity vs Molality: What's the Difference? (Simple Table)",
-  "Molarity is moles of solute per litre (dm³) of solution, so it changes slightly with temperature; molality is moles of solute per kilogram of solvent, so…"
+  "Molarity is moles of solute per litre (dm³) of solution, so it changes slightly with temperature; molality is moles of solute per kilogram of solvent."
  ],
  "vs/pomodoro-vs-time-blocking/index.html": [
   "Pomodoro vs Time-blocking: What's the Difference?",

@@ -371,7 +371,9 @@ test("search wording: qualifications only where coverage.js claims them, content
     // a topic or lesson may be named after a qualification ("A Level Historical Investigation"): that's the course's own
     // data, not a claim made by the wording, so the page's own name is left out of the check
     const own = (html.match(/<h1[^>]*>([^<]*)/)?.[1] || "").replace(/: revision notes$/, "");
-    const words = own ? head(html).split(own).join(" ").split(own.replace(/\b\w/g, (x) => x.toUpperCase())).join(" ") : head(html), claimed = quals(m[1]);
+    // a title writes a name with its own colon with a dash instead ("Everyday Life – GCSE Themes: Revision Notes")
+    const dashed = own.replace(/: /, " – ");
+    const words = own ? head(html).split(dashed).join(" ").split(own).join(" ").split(own.replace(/\b\w/g, (x) => x.toUpperCase())).join(" ") : head(html), claimed = quals(m[1]);
     for (const q of words.match(new RegExp(QUAL, "g")) || []) assert.ok(claimed.includes(q), `${path}: "${q}" in title or description, but coverage.js doesn't claim it for ${m[1]}`);
     if (!path.startsWith("lessons/")) continue;
     lessonsSeen++;

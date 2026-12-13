@@ -1,6 +1,6 @@
 import { actionCard } from "../../kit/core/action-card.js";
 // Comparison pages, the study glossary, printable templates, and the About and Ambassadors pages.
-import { faq, related, optIn, esc, ORG } from "./shell.mjs";
+import { faq, related, optIn, esc, ORG, fitDesc } from "./shell.mjs";
 import { founderNode } from "./entity.mjs";
 import { titleCase, firstFit } from "./serp.mjs";
 /** "What Is the Feynman Technique? Definition and How to Use It": title case, "the" before a named method, ≤ 60 */
@@ -91,7 +91,7 @@ export function glossaryPages() {
   const name = Object.fromEntries(TERMS.map(([s, n]) => [s, n]));
   const set = { "@type": "DefinedTermSet", "@id": "https://getgradify.com/glossary/#set", name: "Gradify study glossary" };
   const pages = TERMS.map(([slug, term, def, more, inGradify, rel]) => ({
-    path: `glossary/${slug}/index.html`, title: glossaryTitle(term), description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
+    path: `glossary/${slug}/index.html`, title: glossaryTitle(term), description: fitDesc(def), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
     schema: [{ "@type": "DefinedTerm", name: term, description: def, url: `https://getgradify.com/glossary/${slug}/`, inDefinedTermSet: set }],
     body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p>${actionCard({ kicker: "Try it now", title: "Put it into practice with your own notes", why: "Paste or upload your notes: Gradify makes flashcards and practice questions from them and schedules your reviews. Free.", art: false, cls: "compact", actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: 'data-cta="glossary-notes"' }, { label: "Try sample notes", icon: "sparkles", href: "/app.html#/new/sample", soft: true, attrs: 'data-cta="glossary-sample"' }] })}<h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
     ${related("Related terms", rel.map((r) => [`glossary/${r}/`, name[r], ""]).concat([["guides/active-recall/", "The complete guide to active recall", ""]]))}`,

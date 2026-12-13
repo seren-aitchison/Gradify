@@ -37,7 +37,7 @@ function quotesPage(slug) {
   const title = `${short} Quotes by Theme and Character, With Analysis`.length <= 60 ? `${short} Quotes by Theme and Character, With Analysis` : `${short} Quotes by Theme, With Analysis`;
   return {
     path, title, updated: U,
-    description: `${t.quotes.length} key ${short} quotes, grouped by theme (${byTheme.slice(0, 3).map(([, n]) => n.toLowerCase()).join(", ")} and more), each with who says it, where, and what it shows.`.slice(0, 155),
+    description: `${t.quotes.length} key ${short} quotes, grouped by theme (${byTheme.slice(0, 3).map(([, n]) => n.toLowerCase()).join(", ")} and more), each with who says it, where, and what it shows.`.length <= 155 ? `${t.quotes.length} key ${short} quotes, grouped by theme (${byTheme.slice(0, 3).map(([, n]) => n.toLowerCase()).join(", ")} and more), each with who says it, where, and what it shows.` : `${t.quotes.length} key ${short} quotes grouped by theme, each with who says it, where, and what it shows.`,
     crumbs: [["Set texts", "set-texts/"], [short, `set-texts/${slug}/quotes/`]],
     body: `<h1>${esc(short)} quotes by theme</h1>
     <p class="answer">The ${t.quotes.length} most useful quotes from ${esc(t.author)}'s ${esc(t.name)} (${esc(t.year)}), grouped by theme, each with who says it, where it comes from, and a short analysis you can build on. Every quotation is checked word for word against the Project Gutenberg text.</p>

@@ -38,6 +38,7 @@ import { ws13Pages } from "./seo/ws13.mjs";
 import { clusterPages } from "./seo/clusters.mjs";
 import { libraryIndex, libraryRules } from "./seo/library-pages.mjs";
 import { registry, applySeo } from "./seo/registry.mjs";
+import { PAGE_SERP, applyPageSerp } from "./seo/page-serp.mjs";
 import { applyAudience } from "./seo/audience.mjs";
 import { featurePages, FEATURE_PAGES, FEATURE_MOVES, movedPage } from "./seo/features.mjs";
 import { FEATURES, featureSlug } from "../kit/data/features.js";
@@ -280,6 +281,11 @@ export async function outputs() {
   for (const [p, entry] of registry()) {
     const html = files.get(p) ?? await readFile(new URL(p, root), "utf8").catch(() => null); if (html === null) continue;
     const next = applyAudience(applySeo(html, entry), p.split("/")[0]); if (next !== html || files.has(p)) files.set(p, next);
+  }
+  // hand-written search snippets for single pages, applied last (scripts/seo/page-serp.mjs)
+  for (const [p, x] of Object.entries(PAGE_SERP)) {
+    const html = files.get(p) ?? await readFile(new URL(p, root), "utf8").catch(() => null); if (html === null) continue;
+    files.set(p, applyPageSerp(html, x));
   }
   return files;
 }

@@ -81,7 +81,9 @@ function unitPage(c, u) {
   // search wording (scripts/seo/serp.mjs): "<topic> revision notes", "flashcards", "quiz". The subject goes in only
   // when another course has a unit with the same name, so titles never repeat it ("Foundations of Biology: Biology…")
   // and never share one; "flashcards" only when the unit has some
-  const T = u.title, S = SHARED_UNIT_TITLES.has(T.toLowerCase()) ? ` (${c.name})` : "";
+  const T0 = u.title, S = SHARED_UNIT_TITLES.has(T0.toLowerCase()) ? ` (${c.name})` : "";
+  // a unit title with its own colon ("Music History: Medieval to Classical") takes a dash before the rest, never a second colon
+  const T = T0.includes(": ") ? T0.replace(/: /, " – ") : T0;
   const title = firstFit([...(cards ? [`${T}${S}: Revision Notes, Flashcards and Quiz`, `${T}${S}: Free Revision Notes and Flashcards`, `${T}${S}: Revision Notes and Flashcards`] : []), `${T}${S}: Free Revision Notes and Quiz`, `${T}${S}: Revision Notes and Quiz`, `${T}${S}: Revision Notes`, `${T}${S} Revision`, `${T.slice(0, 56 - S.length).replace(/\s+\S*$/, "")}…${S}`]);
   const q = qualPhrase(c.slug, c.name);
   const who = audience(c.site);
@@ -294,7 +296,7 @@ function planPage(c, p) {
   // title case ("A level" → "A Level"), "revision timetable" (searched alongside "study plan"), and the plan's own name
   // without its course when no other course has a plan with that name, rather than cutting it off
   const P = titleCase(p.name).replace(/\bA level\b/i, "A Level"), own = p.name.toLowerCase().includes(c.name.toLowerCase().split(" ")[0]);
-  const named = own ? P : `${c.name}: ${P}`, alone = !own && !SHARED_PLAN_NAMES.has(p.name.toLowerCase()) ? P : null;
+  const named = (own ? P.replace(/: /, " – ") : `${c.name} – ${P}`).replace(/ Study$/, ""), alone = !own && !SHARED_PLAN_NAMES.has(p.name.toLowerCase()) ? P : null;
   const title = firstFit([`${named} Study Plan: Free ${weeks}-Week Revision Timetable`, `${named} Study Plan: ${weeks}-Week Revision Timetable`, `${named} Revision Timetable (${weeks} Weeks)`, `${named} Study Plan (${weeks} Weeks)`, `${named} Study Plan`,
     ...(alone ? [`${alone} Study Plan: ${weeks}-Week Revision Timetable`, `${alone} Study Plan (${weeks} Weeks)`, `${alone} Study Plan`] : []), named.length <= 60 ? named : `${named.slice(0, 57).replace(/\s+\S*$/, "")}…`]);
   const description = `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`;

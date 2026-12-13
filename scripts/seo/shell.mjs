@@ -70,6 +70,14 @@ export function fitDesc(d, max = 155) {
   const x = String(d).replace(/\s+/g, " ").trim(); if (x.length <= max) return x;
   const cut = x.slice(0, max), end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! "), cut.lastIndexOf("? "));
   if (end >= 80) return cut.slice(0, end + 1);
+  // else end at the last whole list item or clause ("..., comparison with other sources.") rather than "and a link back to
+  // your…", never inside brackets left open
+  const body = cut.slice(0, max - 1);
+  for (let i = body.length; i >= 90; i--) {
+    if (!/[,;:]/.test(body[i]) || body[i + 1] !== " ") continue;
+    const clause = body.slice(0, i).replace(/\s+(and|or|the|a|an|with|for|to|of)$/i, "");
+    if (clause.length >= 90 && (clause.match(/\(/g) || []).length === (clause.match(/\)/g) || []).length) return `${clause}.`;
+  }
   return `${cut.slice(0, max - 1).replace(/[\s,;:·–-]+\S*$/, "")}…`;
 }
 

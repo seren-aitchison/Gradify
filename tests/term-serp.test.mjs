@@ -15,7 +15,7 @@ test("term SERP overrides: lengths, safe text, real pages and real lead subjects
     assert.doesNotMatch(x.title + x.desc, /[<>&]/);
     assert.ok(!titles.has(x.title)); titles.add(x.title);
     const html = readFileSync(f, "utf8");
-    assert.ok(html.includes(`<title>${x.title}`), `${slug}: built with its title`);
+    assert.ok(html.includes(`<title>${x.title.replace(/'/g, "&#39;")}`) || html.includes(`<title>${x.title}`), `${slug}: built with its title`);
     if (x.first) assert.match(html, new RegExp(`in ${x.first.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`), `${slug}: has ${x.first}`);
   }
 });
