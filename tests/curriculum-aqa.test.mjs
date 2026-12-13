@@ -299,3 +299,13 @@ test("a derived output that fails to regenerate is named, with how to redo it, a
   assert.match(warned[0], /coverage reports: disk full/); assert.match(warned[0], /engine\.mjs refresh aqa-gcse-biology/);
   assert.equal(await refreshDerived("aqa-gcse-biology", "biology", "2026-11-26", { log: () => {}, warn: () => {}, steps: [["x", async () => {}]] }), true);
 });
+
+test("AQA science indexes: no statement sits directly under a top-level section (contents lists and assessment overviews aren't requirements)", async () => {
+  const { readdirSync, readFileSync: rf } = await import("node:fs");
+  const dir = new URL("../kit/curriculum/specs/", import.meta.url);
+  for (const f of readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+    const s = JSON.parse(rf(new URL(f, dir), "utf8")); if (!/curriculum\/aqa\.mjs/.test(s.extractedBy || "")) continue;
+    const top = s.statements.filter((x) => (x.topic || []).length <= 1).map((x) => x.ref);
+    assert.deepEqual(top, [], `${f}: statements straight under a top-level section, probably a contents list or "What's assessed"`);
+  }
+});
