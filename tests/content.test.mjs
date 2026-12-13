@@ -1141,3 +1141,19 @@ test("approve-live: a named reviewer approves published lessons as they read now
     assert.equal((await reviewQueue({ courses: ["al-test"] })).length, 0);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test("status: requirements still at 'spec imported' that an existing lesson is linked to are counted apart, not as mapped", async () => {
+  const { writeFileSync, mkdirSync, rmSync, existsSync: ex } = await import("node:fs");
+  const { ladder } = await import("../scripts/content/report.mjs");
+  const f = join(process.env.GRADIFY_OUT, "kit/courses/biology/reqs.js"), had = ex(f);
+  const before = ladder(), imported = Object.entries(before.requirements["aqa-gcse-biology"]).find(([r]) => r === "spec imported")[1];
+  const idx = JSON.parse(readFileSync(new URL("../kit/curriculum/specs/aqa-gcse-biology.json", import.meta.url), "utf8"));
+  const refs = idx.statements.map((x) => x.ref).slice(-2);   // late statements, untouched by the other tests
+  mkdirSync(join(f, ".."), { recursive: true });
+  writeFileSync(f, `export const REQS = { "u09-01": { reqs: [${refs.map((r) => `"aqa-gcse-biology:${r}"`).join(",")}] } };\n`);
+  try {
+    const after = ladder();
+    assert.deepEqual(after.requirements["aqa-gcse-biology"], before.requirements["aqa-gcse-biology"], "a link moves nothing up the ladder");
+    assert.equal(after.linked["aqa-gcse-biology"], Math.min(2, imported));
+  } finally { if (!had) rmSync(f, { force: true }); }
+});
