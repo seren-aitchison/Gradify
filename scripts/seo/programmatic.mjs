@@ -7,6 +7,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 // The course pages themselves are an app (hash routes); these are static HTML that search engines and AI crawlers read
 // without JavaScript, each linking into the live lesson.
 import { readFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
@@ -281,6 +282,26 @@ const TIPS = {
 };
 const familyOf = (slug) => Object.keys(FAMILY).find((k) => FAMILY[k].includes(slug)) || "general";
 
+// AQA's June 2027 exams for the study plans that have them (data/exams/aqa-2027.json, scripts/exams/aqa-exams.mjs):
+// dates from AQA's final timetables, marks and weightings from its specifications, each source linked on the page
+const EXAMS = JSON.parse(readFileSync(new URL("data/exams/aqa-2027.json", root), "utf8")).plans;
+const longDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+function examsBlock(key) {
+  const e = EXAMS[key]; if (!e) return "";
+  // a tiered paper (1F and 1H) is one row: same paper, same date
+  const rows = [];
+  for (const x of e.papers) {
+    const base = x.code.replace(/[FH]$/, ""), same = rows.find((r) => r.base === base && r.date === x.date);
+    if (same) { same.codes.push(x.code); continue; }
+    rows.push({ ...x, base, codes: [x.code] });
+  }
+  const tiers = rows.some((r) => r.codes.length > 1);
+  return `<h2 id="exams">If you sit ${esc(e.qualification)}: your exams in June 2027</h2>
+    <p>Each paper's date and length are from AQA's timetable, and its marks and weighting from AQA's specification. Other exam boards (Pearson Edexcel, OCR, WJEC Eduqas) set different papers on different dates: check your own board's timetable.</p>
+    <div class="scroll"><table class="exam-table"><thead><tr><th>Paper</th><th>Date</th><th>Length</th><th>Marks</th><th>Of the grade</th>${rows.some((r) => r.assesses) ? "<th>What's assessed</th>" : ""}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.name)}<br><small>${esc(r.codes.join(", "))}${tiers && r.codes.length > 1 ? " (Foundation, Higher)" : ""}</small></th><td>${esc(longDay(r.date))}, ${r.session === "am" ? "morning" : "afternoon"}</td><td>${esc(r.duration)}</td><td>${r.marks ?? "–"}</td><td>${r.weight ? `${esc(String(r.weight))}%` : "–"}</td>${rows.some((x) => x.assesses) ? `<td>${esc(r.assesses || "")}</td>` : ""}</tr>`).join("")}</tbody></table></div>
+    <p class="exam-src"><small>Sources: ${e.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.what)}</a>`).join("; ")}; read ${esc(longDay(e.sources[0].read).replace(/^\w+ /, ""))}. Timetables can change: check <a href="${esc(e.sources[0].page)}" rel="noopener">AQA's dates and timetables</a> before your exam.</small></p>`;
+}
+
 function planPage(c, p) {
   const byN = new Map(c.allUnits.map((u) => [u.n, u])), parsed = new Map(c.units.map((u) => [u.n, u]));
   const units = (p.units || []).map((n) => byN.get(n)).filter(Boolean).map((u) => {
@@ -303,13 +324,14 @@ function planPage(c, p) {
     ...(alone ? [`${alone} Study Plan: ${weeks}-Week Revision Timetable`, `${alone} Study Plan (${weeks} Weeks)`, `${alone} Study Plan`] : []), named.length <= 60 ? named : `${named.slice(0, 57).replace(/\s+\S*$/, "")}…`]);
   const description = `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`;
   return {
-    path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: "2026-11-23", crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], [p.name, `study-plan/${c.slug}-${p.id}/`]],
+    path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: EXAMS[`${c.slug}-${p.id}`]?.sources[0].read || "2026-11-23", crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], [p.name, `study-plan/${c.slug}-${p.id}/`]],
     schema: [{ "@type": "Course", name: p.name, description: p.sub || description, url: `https://getgradify.com${c.page}#/paths`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: `P${weeks}W` }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } }],
     body: `<h1>${esc(p.name)} study plan</h1>
     <p class="answer">${esc(p.sub || `A path through ${c.name}.`)} At four lessons a study day, five days a week, the ${plural(total, "lesson")} in this plan take about ${plural(weeks, "week")}, with flashcards and practice questions in every lesson.</p>
     <p><a class="btn btn-primary lg" href="${c.page}#/paths"><span>Start this plan free</span> <span aria-hidden="true">→</span></a></p>
     <h2>Week by week</h2><div class="scroll"><table><thead><tr><th>Week</th><th>Topics</th></tr></thead><tbody>${plan.map((w, i) => `<tr><th>${i + 1}</th><td>${w.map(esc).join("<br>")}</td></tr>`).join("")}</tbody></table></div>
     <p>Each day, do the reviews that are due before any new lesson. Keep the last week before an exam for past papers: see <a href="/guides/active-recall-schedule-before-finals/">the 6-week schedule before finals</a>.</p>
+    ${examsBlock(`${c.slug}-${p.id}`)}
     <h2>Topics in this plan</h2><ul>${units.map((u) => `<li>${u.live ? `<a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a>` : esc(u.title)} · ${plural(u.count, "lesson")}</li>`).join("")}</ul>
     <h2>Three revision tips for ${esc(c.name)}</h2><ol>${tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>
     ${related("Other plans in " + c.name, c.paths.filter((x) => x.id !== p.id).slice(0, 6).map((x) => [`study-plan/${c.slug}-${x.id}/`, x.name, x.sub || ""]))}`,

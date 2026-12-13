@@ -1,0 +1,405 @@
+{
+ "about": "AQA's June 2027 exams for Gradify's study plans: dates from AQA's final timetables, marks and weightings from AQA's specifications (scripts/exams/aqa-exams.mjs). Check the board's own documents before the exam: timetables can change.",
+ "plans": {
+  "biology-gcse": {
+   "qualification": "AQA GCSE Biology 8461",
+   "board": "AQA",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "8461/1F",
+     "name": "Paper 1",
+     "duration": "1h 45m",
+     "date": "2027-05-11",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": null
+    },
+    {
+     "code": "8461/1H",
+     "name": "Paper 1",
+     "duration": "1h 45m",
+     "date": "2027-05-11",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": null
+    },
+    {
+     "code": "8461/2F",
+     "name": "Paper 2",
+     "duration": "1h 45m",
+     "date": "2027-06-10",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": null
+    },
+    {
+     "code": "8461/2H",
+     "name": "Paper 2",
+     "duration": "1h 45m",
+     "date": "2027-06-10",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": null
+    }
+   ],
+   "sources": [
+    {
+     "what": "AQA exam timetable, May/June 2027 (GCSE), version 1.3",
+     "url": "https://www.aqa.org.uk/files/449f89fe-eb10-43c4-9f7f-d94906b16007/7e84a1d0831354cf3946b90ad0ce80bc06741ef0.pdf",
+     "page": "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+     "read": "2026-12-13"
+    },
+    {
+     "what": "AQA GCSE Biology specification, version 1.0",
+     "url": "https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF",
+     "read": "2026-12-13"
+    }
+   ]
+  },
+  "chemistry-gcse": {
+   "qualification": "AQA GCSE Chemistry 8462",
+   "board": "AQA",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "8462/1F",
+     "name": "Paper 1",
+     "duration": "1h 45m",
+     "date": "2027-05-17",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": "Topics 1–5: Atomic structure and the periodic table; Bonding, structure, and the properties of matter; Quantitative chemistry, Chemical changes; and Energy changes."
+    },
+    {
+     "code": "8462/1H",
+     "name": "Paper 1",
+     "duration": "1h 45m",
+     "date": "2027-05-17",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": "Topics 1–5: Atomic structure and the periodic table; Bonding, structure, and the properties of matter; Quantitative chemistry, Chemical changes; and Energy changes."
+    },
+    {
+     "code": "8462/2F",
+     "name": "Paper 2",
+     "duration": "1h 45m",
+     "date": "2027-06-15",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": null
+    },
+    {
+     "code": "8462/2H",
+     "name": "Paper 2",
+     "duration": "1h 45m",
+     "date": "2027-06-15",
+     "session": "am",
+     "marks": 100,
+     "weight": "50",
+     "assesses": null
+    }
+   ],
+   "sources": [
+    {
+     "what": "AQA exam timetable, May/June 2027 (GCSE), version 1.3",
+     "url": "https://www.aqa.org.uk/files/449f89fe-eb10-43c4-9f7f-d94906b16007/7e84a1d0831354cf3946b90ad0ce80bc06741ef0.pdf",
+     "page": "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+     "read": "2026-12-13"
+    },
+    {
+     "what": "AQA GCSE Chemistry specification, version 1.1",
+     "url": "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF",
+     "read": "2026-12-13"
+    }
+   ]
+  },
+  "maths-gcse": {
+   "qualification": "AQA GCSE Mathematics 8300",
+   "board": "AQA",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "8300/1F",
+     "name": "Written (non-calculator)",
+     "duration": "1h 30m",
+     "date": "2027-05-14",
+     "session": "am",
+     "marks": 80,
+     "weight": "33⅓",
+     "assesses": null
+    },
+    {
+     "code": "8300/1H",
+     "name": "Written (non-calculator)",
+     "duration": "1h 30m",
+     "date": "2027-05-14",
+     "session": "am",
+     "marks": 80,
+     "weight": "33⅓",
+     "assesses": null
+    },
+    {
+     "code": "8300/2F",
+     "name": "Written (calculator)",
+     "duration": "1h 30m",
+     "date": "2027-05-27",
+     "session": "am",
+     "marks": 80,
+     "weight": "33⅓",
+     "assesses": null
+    },
+    {
+     "code": "8300/2H",
+     "name": "Written (calculator)",
+     "duration": "1h 30m",
+     "date": "2027-05-27",
+     "session": "am",
+     "marks": 80,
+     "weight": "33⅓",
+     "assesses": null
+    },
+    {
+     "code": "8300/3F",
+     "name": "Written (calculator)",
+     "duration": "1h 30m",
+     "date": "2027-06-14",
+     "session": "am",
+     "marks": 80,
+     "weight": "33⅓",
+     "assesses": null
+    },
+    {
+     "code": "8300/3H",
+     "name": "Written (calculator)",
+     "duration": "1h 30m",
+     "date": "2027-06-14",
+     "session": "am",
+     "marks": 80,
+     "weight": "33⅓",
+     "assesses": null
+    }
+   ],
+   "sources": [
+    {
+     "what": "AQA exam timetable, May/June 2027 (GCSE), version 1.3",
+     "url": "https://www.aqa.org.uk/files/449f89fe-eb10-43c4-9f7f-d94906b16007/7e84a1d0831354cf3946b90ad0ce80bc06741ef0.pdf",
+     "page": "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+     "read": "2026-12-13"
+    },
+    {
+     "what": "AQA GCSE Mathematics specification, version 1.0",
+     "url": "https://filestore.aqa.org.uk/resources/mathematics/specifications/AQA-8300-SP-2015.PDF",
+     "read": "2026-12-13"
+    }
+   ]
+  },
+  "biology-alevel": {
+   "qualification": "AQA Biology A-level 7402",
+   "board": "AQA",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "7402/1",
+     "name": "Paper 1",
+     "duration": "2h",
+     "date": "2027-06-07",
+     "session": "pm",
+     "marks": 91,
+     "weight": "35",
+     "assesses": "Any content from topics 1–4, including relevant practical skills"
+    },
+    {
+     "code": "7402/2",
+     "name": "Paper 2",
+     "duration": "2h",
+     "date": "2027-06-14",
+     "session": "pm",
+     "marks": 91,
+     "weight": "35",
+     "assesses": "Any content from topics 5–8, including relevant practical skills"
+    },
+    {
+     "code": "7402/3",
+     "name": "Paper 3",
+     "duration": "2h",
+     "date": "2027-06-18",
+     "session": "am",
+     "marks": 78,
+     "weight": "30",
+     "assesses": null
+    }
+   ],
+   "sources": [
+    {
+     "what": "AQA exam timetable, May/June 2027 (AS and A-level), version 1.2",
+     "url": "https://www.aqa.org.uk/files/f8837da9-1846-4e7f-89a3-fb265c42f2e5/0ada6c345d4c272c8a4a42e48a5986983bfb0d56.pdf",
+     "page": "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+     "read": "2026-12-13"
+    },
+    {
+     "what": "AQA A level Biology specification, version 1.5",
+     "url": "https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF",
+     "read": "2026-12-13"
+    }
+   ]
+  },
+  "chemistry-alevel": {
+   "qualification": "AQA Chemistry A-level 7405",
+   "board": "AQA",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "7405/1",
+     "name": "Inorganic and Physical Chemistry",
+     "duration": "2h",
+     "date": "2027-05-28",
+     "session": "am",
+     "marks": 105,
+     "weight": "35",
+     "assesses": "Relevant physical chemistry topics (sections 3.1.1 to 3.1.4, 3.1.6 to 3.1.8 and 3.1.10 to 3.1.12) Inorganic chemistry (section 3.2) Relevant practical skills"
+    },
+    {
+     "code": "7405/2",
+     "name": "Organic and Physical Chemistry",
+     "duration": "2h",
+     "date": "2027-06-10",
+     "session": "am",
+     "marks": 105,
+     "weight": "35",
+     "assesses": "Relevant physical chemistry topics (sections 3.1.2 to 3.1.6 and 3.1.9) Organic chemistry (section 3.3) Relevant practical skills"
+    },
+    {
+     "code": "7405/3",
+     "name": "Paper 3",
+     "duration": "2h",
+     "date": "2027-06-17",
+     "session": "am",
+     "marks": 90,
+     "weight": "30",
+     "assesses": null
+    }
+   ],
+   "sources": [
+    {
+     "what": "AQA exam timetable, May/June 2027 (AS and A-level), version 1.2",
+     "url": "https://www.aqa.org.uk/files/f8837da9-1846-4e7f-89a3-fb265c42f2e5/0ada6c345d4c272c8a4a42e48a5986983bfb0d56.pdf",
+     "page": "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+     "read": "2026-12-13"
+    },
+    {
+     "what": "AQA A level Chemistry specification, version 1.1",
+     "url": "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF",
+     "read": "2026-12-13"
+    }
+   ]
+  },
+  "physics-alevel": {
+   "qualification": "AQA Physics A-level 7408",
+   "board": "AQA",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "7408/1",
+     "name": "Paper 1",
+     "duration": "2h",
+     "date": "2027-05-21",
+     "session": "am",
+     "marks": 85,
+     "weight": "34",
+     "assesses": "Sections 1 - 5 and 6.1 (Periodic motion)"
+    },
+    {
+     "code": "7408/2",
+     "name": "Paper 2",
+     "duration": "2h",
+     "date": "2027-05-27",
+     "session": "pm",
+     "marks": 85,
+     "weight": "34",
+     "assesses": "Sections 6.2 (Thermal Physics), 7 and 8 Assumed knowledge from sections 1 to 6.1"
+    },
+    {
+     "code": "7408/3",
+     "name": "Paper 3",
+     "duration": "2h",
+     "date": "2027-06-08",
+     "session": "am",
+     "marks": 80,
+     "weight": "32",
+     "assesses": null
+    }
+   ],
+   "sources": [
+    {
+     "what": "AQA exam timetable, May/June 2027 (AS and A-level), version 1.2",
+     "url": "https://www.aqa.org.uk/files/f8837da9-1846-4e7f-89a3-fb265c42f2e5/0ada6c345d4c272c8a4a42e48a5986983bfb0d56.pdf",
+     "page": "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+     "read": "2026-12-13"
+    },
+    {
+     "what": "AQA A level Physics specification, version 1.3",
+     "url": "https://filestore.aqa.org.uk/resources/physics/specifications/AQA-7407-7408-SP-2015.PDF",
+     "read": "2026-12-13"
+    }
+   ]
+  },
+  "maths-a-level": {
+   "qualification": "AQA Mathematics A-level 7357",
+   "board": "AQA",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "7357/1",
+     "name": "Paper 1",
+     "duration": "2h",
+     "date": "2027-05-26",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓",
+     "assesses": "Any content from: A: Proof B: Algebra and functions C: Coordinate geometry D: Sequences and series E: Trigonometry F: Exponentials and logarithms G: Differentiation H: Integration I: Numerical methods"
+    },
+    {
+     "code": "7357/2",
+     "name": "Paper 2",
+     "duration": "2h",
+     "date": "2027-06-09",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓",
+     "assesses": "Any content from Paper 1 and content from: J: Vectors P: Quantities and units in mechanics Q: Kinematics R: Forces and Newton’s laws S: Moments"
+    },
+    {
+     "code": "7357/3",
+     "name": "Paper 3",
+     "duration": "2h",
+     "date": "2027-06-16",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓",
+     "assesses": null
+    }
+   ],
+   "sources": [
+    {
+     "what": "AQA exam timetable, May/June 2027 (AS and A-level), version 1.2",
+     "url": "https://www.aqa.org.uk/files/f8837da9-1846-4e7f-89a3-fb265c42f2e5/0ada6c345d4c272c8a4a42e48a5986983bfb0d56.pdf",
+     "page": "https://www.aqa.org.uk/exams-administration/dates-and-timetables",
+     "read": "2026-12-13"
+    },
+    {
+     "what": "AQA A level Mathematics specification, version 1.3",
+     "url": "https://filestore.aqa.org.uk/resources/mathematics/specifications/AQA-7357-SP-2017.PDF",
+     "read": "2026-12-13"
+    }
+   ]
+  }
+ }
+}

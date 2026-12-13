@@ -879,3 +879,8 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 .founder-note p { margin: 0 0 10px; line-height: 1.6; }
 .founder-note .founder-sig { margin: 0; font-weight: 600; color: var(--mute, #6b6b75); }
 main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7); }
+
+/* study plans: the exam board's papers (scripts/seo/programmatic.mjs, examsBlock) */
+.exam-table th[scope="row"] { white-space: nowrap; }
+.exam-table th[scope="row"] small { font-weight: 500; opacity: .75; }
+.exam-src { margin-top: 10px; }
