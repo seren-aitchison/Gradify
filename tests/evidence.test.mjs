@@ -23,6 +23,11 @@ const SPEC_TEXT = { "4.1.2.1.a": "The nucleus of a cell contains chromosomes mad
 const specFile = join(OUT, "data/curriculum/specs/aqa-gcse-biology.json");
 mkdirSync(join(specFile, ".."), { recursive: true });
 writeFileSync(specFile, JSON.stringify({ ...IDX, statements: IDX.statements.map((x) => (SPEC_TEXT[x.ref] ? { ...x, text: SPEC_TEXT[x.ref] } : x)) }));
+// ...and Chemistry pinned to its committed index, which has no text: GRADIFY_OUT overlays the repository, so without
+// this a locally imported data/curriculum/specs/aqa-gcse-chemistry.json would turn the NOT RUN cases into passes
+const NO_TEXT = "aqa-gcse-chemistry", noTextFile = join(OUT, `data/curriculum/specs/${NO_TEXT}.json`);
+const NO_TEXT_IDX = JSON.parse(readFileSync(new URL(`../kit/curriculum/specs/${NO_TEXT}.json`, import.meta.url), "utf8"));
+writeFileSync(noTextFile, JSON.stringify({ ...NO_TEXT_IDX, statements: NO_TEXT_IDX.statements.map(({ text, ...x }) => x) }));
 
 const FW = "aqa-gcse-biology", REQ_A = `${FW}:4.1.2.1.a`, CTX = { reqIds: [REQ_A], fw: FW };
 const URL_ = { ncbi: "https://www.ncbi.nlm.nih.gov/books/NBK1/", ncbi2: "https://www.ncbi.nlm.nih.gov/books/NBK2/", bbc: "https://www.bbc.co.uk/bitesize/guides/x1", aqa: "https://www.aqa.org.uk/subjects/biology/x", ostx: "https://openstax.org/books/biology-2e/pages/10-1-cell-division", other: "https://example.com/biology" };
