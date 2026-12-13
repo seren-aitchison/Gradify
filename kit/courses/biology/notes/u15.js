@@ -35335,7 +35335,7 @@ SRC: OpenStax, Biology 2e, section 4.4 "The Endomembrane System and Proteins" | 
 SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 03.2: lysosomes and hydrolytic enzymes | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74011-MS-NOV21.PDF
 
 ## Prokaryotic cells and virus particles
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Bacteria are the most numerous cells on Earth, yet they have no nucleus at all, and viruses are not cells. This lesson compares prokaryotic and eukaryotic cells and describes the structure of a virus particle.
 LV: A level · AS and A level
 O: Describe how prokaryotic cells differ from eukaryotic cells
@@ -35368,7 +35368,7 @@ P: Many prokaryotic cells also have:
 P: The picture also shows the plasma membrane and **pili**, short hair-like threads used for attachment. You need to know these structures are there, not their detailed structure.
 !: "Bacteria have no DNA because they have no nucleus." They do have DNA: a circular molecule free in the cytoplasm, plus plasmids.
 M1@1: What is the main component of a bacterial cell wall? | Murein, a glycoprotein | Cellulose, a polysaccharide | Chitin, a polysaccharide | Phospholipid only | Bacterial walls are made of murein (peptidoglycan); cellulose walls are found in plants and algae.
-M2@1: Which feature is found in prokaryotic cells but not in eukaryotic cells? | Circular DNA not bound to histones | Ribosomes in the cytoplasm | A cell-surface membrane | Cytoplasm containing enzymes | Both cell types have ribosomes, membranes and cytoplasm; prokaryotic DNA is circular and not associated with proteins.
+M2@1: Which feature is found in prokaryotic cells but not in eukaryotic cells? | Circular DNA not bound to histones | Ribosomes in the cytoplasm | A cell-surface membrane | Cytoplasm containing many enzymes | Both cell types have ribosomes, membranes and cytoplasm; prokaryotic DNA is circular and not associated with proteins.
 MS2@1: Which of these are found in many prokaryotic cells? | Plasmids ; Capsule ; Flagella | Mitochondria ; Nucleolus | Plasmids, a capsule and flagella are common in prokaryotes; mitochondria and nucleoli are found only in eukaryotic cells.
 K: Prokaryotes: **much smaller**; **no membrane-bound organelles**; **smaller (70S) ribosomes**; **no nucleus**, with a **single circular DNA** molecule free in the cytoplasm and not bound to proteins; a **murein** cell wall. Many have **plasmids**, a **capsule** and **flagella**.
 H: Virus particles @2
@@ -35379,9 +35379,9 @@ P: A **virus particle** contains:
 - **attachment proteins**, which stick out from the surface and bind to complementary receptors on the host cell. These decide which cells a virus can infect.
 P: Some viruses, such as HIV, also have a **lipid envelope** taken from the membrane of the last host cell.
 D: bio-virus-particle-al
-M2@2: Why can a virus infect only certain types of cell? | Its attachment proteins bind only to complementary receptors | Its capsid dissolves in only some types of cell | Its DNA matches the host cell's DNA exactly | It is too large to enter most cells | Infection starts when the attachment proteins bind to a receptor of complementary shape on the host cell's surface.
-M3@2: Which statement best explains why viruses are described as non-living? | They cannot reproduce or respire outside a host cell | They contain genetic material made of RNA | They are smaller than prokaryotic cells | They have a protein coat called a capsid | Viruses are acellular and have no metabolism of their own; they can be copied only by a host cell.
-SA3@2: Compare the structure of a virus particle with that of a bacterium. | Both contain genetic material. A bacterium has a cell-surface membrane, cytoplasm, 70S ribosomes and a murein cell wall; a virus particle has none of these. Instead the virus has a protein capsid and attachment proteins. The bacterium's DNA is circular; a virus may have DNA or RNA. | Both contain nucleic acid ; Only bacteria have cytoplasm, ribosomes and a cell wall ; Viruses have a capsid and attachment proteins
+M2@2: Why can a virus infect only certain types of cell? | Its attachment proteins bind only to complementary receptors | Its capsid can dissolve only in certain types of host cell | Its DNA matches the host cell's DNA exactly | It is too large to enter most cells | Infection starts when the attachment proteins bind to a receptor of complementary shape on the host cell's surface.
+M3@2: Which statement best explains why viruses are described as non-living? | They cannot reproduce or respire outside a host cell | Their genetic material can be made of RNA instead of DNA | They are smaller than prokaryotic cells | They have a protein coat called a capsid | Viruses are acellular and have no metabolism of their own; they can be copied only by a host cell.
+SA3@2: Compare the structure of a virus particle with that of a bacterium. | Both contain genetic material. A bacterium has a cell-surface membrane, cytoplasm, 70S ribosomes and a murein cell wall; a virus particle has none of these. Instead the virus has a protein capsid and attachment proteins. The bacterium's DNA is circular; a virus may have DNA or RNA. | Both contain genetic material ; Only bacteria have cytoplasm, ribosomes and a cell wall ; Viruses have a capsid and attachment proteins
 K: Viruses are **acellular** and **non-living**. A virus particle has **genetic material** (DNA or RNA), a protein **capsid** and **attachment proteins**.
 H: Bacteria, viruses and prions in detail @3
 HOOK: A single bacterium can become millions overnight, yet a virus can't make anything on its own, and a prion isn't even alive. How do they each multiply?
@@ -35422,8 +35422,8 @@ M1@5: Which observation does not fit cell theory? | Viruses are not made of cell
 K: **Cell theory**: living things are made of **cells**, the cell is the **basic unit** of life, and cells come from **pre-existing cells**; **viruses** and multinucleate cells are exceptions.
 EXAM4#biology-u15-106-e1@1: Give four differences between a prokaryotic cell and a eukaryotic cell. | 4 | A prokaryotic cell is much smaller. It has no nucleus; its DNA is circular and not bound to proteins. It has no membrane-bound organelles such as mitochondria. Its ribosomes are smaller. Its cell wall contains murein. | Much smaller ; No nucleus or circular DNA not bound to proteins ; No membrane-bound organelles ; Smaller ribosomes ; Cell wall contains murein | Saying prokaryotes have no DNA ; Saying prokaryotes have no ribosomes ; Saying prokaryotes have no cell wall |  | Any four; each difference must be a comparison or clearly about prokaryotes.
 EXAM2#biology-u15-106-e2@2: Describe the structure of a virus particle. | 2 | It has genetic material, which is DNA or RNA, inside a protein coat called a capsid. Attachment proteins on the surface bind to receptors on host cells. | Genetic material in a capsid ; Attachment proteins | Saying a virus has a cell wall ; Saying a virus has ribosomes ; Saying a virus has a nucleus |  | Credit "protein coat" for capsid.
-EXAM3#biology-u15-106-e3@4: State three differences between the ultrastructure of a palisade mesophyll cell and a bacterial cell. | 3 | The palisade cell has a nucleus, but bacterial DNA is circular and free in the cytoplasm. The palisade cell has a cellulose wall, but the bacterial wall is made of murein. The palisade cell has membrane-bound organelles present, such as chloroplasts, but they are absent in the bacterium. | nucleus versus free circular DNA ; cellulose versus murein wall ; membrane-bound organelles present versus absent | Saying the bacterium has no ribosomes |  | One mark for each correct difference, up to three.
-EV: established | Prokaryotes lack a nucleus and membrane-bound organelles; their chromosome is usually a single circular DNA molecule in the nucleoid, and their ribosomes are 70S.
+EXAM3#biology-u15-106-e3@4: State three differences between the ultrastructure of a palisade mesophyll cell and a bacterial cell. | 3 | The palisade cell has a nucleus, but bacterial DNA is circular and free in the cytoplasm. The palisade cell has a cellulose wall, but the bacterial wall is made of murein. The palisade cell has membrane-bound organelles such as chloroplasts, but the bacterium has none. | nucleus versus free circular DNA ; cellulose versus murein wall ; membrane-bound organelles such as chloroplasts | Saying the bacterium has no ribosomes |  | One mark for each correct difference, up to three.
+EV: established | In a question on bacterial cell structure, AQA marking points include: circular DNA in the cytoplasm; a murein (peptidoglycan) cell wall; and smaller 70S ribosomes (7401/1 mark scheme, June 2022, question 03.5).
 EV: established | Virions consist of a nucleic acid genome inside a protein capsid, sometimes with a lipid envelope; surface proteins bind host receptors and determine host range.
 T: Prokaryotic cell | A cell with no nucleus and no membrane-bound organelles, such as a bacterium
 T: Murein | A glycoprotein found in bacterial cell walls (also called peptidoglycan)
@@ -35457,6 +35457,7 @@ SUM: Cell theory grew from the work of Hooke, Schleiden, Schwann and Virchow and
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.1.2 "Structure of prokaryotic cells and of viruses" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
 SRC: OpenStax, Biology 2e, section 21.1 "Viral Evolution, Morphology, and Classification" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification
+SRC: AQA, AS Biology 7401/1 mark scheme, June 2022, question 03.5: structure of a bacterial cell | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74011-MS-JUN22.PDF
 
 ## Microscopes, magnification and cell fractionation
 TIER: Expert-reviewed
@@ -36285,7 +36286,7 @@ SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | 
 SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 09.3: helper T cells, B cells and plasma cells | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74011-MS-NOV21.PDF
 
 ## Vaccines and active and passive immunity
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Vaccines have wiped out smallpox and pushed polio to the brink of extinction, by giving the immune system a safe rehearsal. This lesson explains how vaccines protect individuals and whole populations, and how active and passive immunity differ.
 LV: A level · AS and A level
 O: Explain how vaccines protect individuals and populations, including herd immunity
@@ -36321,7 +36322,7 @@ D: bio-active-passive-al
 - **Passive immunity** needs no exposure to the antigen; protection is **immediate**; no memory cells are made, and the **antibodies from another source** are broken down, so protection is **short-term**.
 M2@2: A baby receives antibodies in breast milk. What type of immunity is this? | Natural passive immunity | Natural active immunity | Artificial active immunity | Artificial passive immunity | The antibodies come from the mother, not the baby's own B cells, and arrive naturally, so this is natural passive immunity.
 M3@2: Why is passive immunity short-lived? | No memory cells are made and the antibodies break down | The antibodies are made too slowly | Passive immunity produces too many memory cells | The antigen is not recognised by the antibodies | Received antibodies are broken down over weeks, and with no memory cells there is nothing to replace them.
-SA3@2: Explain why an injection of antibodies is used to treat a person bitten by a venomous snake, rather than a vaccine. | The venom acts quickly. A vaccine would cause a primary response, which takes days to make antibodies. An injection of antibodies gives passive immunity, which neutralises the venom immediately. | Venom acts quickly ; A vaccine needs time for a primary response ; Injected antibodies work immediately
+SA3@2: Explain why an injection of antibodies is used to treat a person bitten by a venomous snake, rather than a vaccine. | The venom acts quickly. A vaccine would cause a primary response, which takes days to make antibodies. Injected antibodies work immediately, giving passive immunity that neutralises the venom. | Venom acts quickly ; A vaccine needs time for a primary response ; Injected antibodies work immediately
 K: **Active**: your own antibodies, **memory cells**, slow to develop, **long-term**. **Passive**: antibodies from outside, **immediate**, no memory cells, **short-term**.
 H: Types of vaccine and booster doses @3
 P: Vaccines differ in the **form the antigen takes**, which affects how safe they are and how strong a response they give:
@@ -36347,7 +36348,7 @@ H: Allergy @5
 P: An **allergy** is a **hypersensitive** immune response to a substance that is usually **harmless**, such as pollen, peanut protein or dust mite droppings. This substance is called an **allergen**. On first exposure, B cells make antibodies against it and memory cells form, so the person is **sensitised**.
 P: On later exposure, the allergen binds to these antibodies on **mast cells**, which release **histamine**. Histamine causes inflammation: swelling, itching, a runny nose or, in asthma, narrowed airways. A severe, whole-body reaction is **anaphylaxis**, which can be fatal and is treated with adrenaline.
 D: bio-active-passive-al
-M1@5: What is an allergen? | A usually harmless substance that triggers an immune response | A pathogen that always causes disease in the body | An antibody made by plasma cells after infection | A drug that is used to reduce inflammation | The immune system wrongly treats an allergen as a threat.
+M1@5: What is an allergen? | A usually harmless substance that triggers an immune response | A pathogen that always causes disease when it enters the body | An antibody made by plasma cells after infection | A drug that is used to reduce inflammation | The immune system wrongly treats an allergen as a threat.
 K: An **allergy** is **hypersensitivity** to a harmless **allergen**: after **sensitisation**, the allergen makes **mast cells** release **histamine**, causing **inflammation**.
 H: Sterilising equipment @6
 P: **Sterilisation** kills all microorganisms, including resistant **spores**. **Disinfection** only reduces their numbers to a safe level, so it is not enough for instruments that enter the body or for culture media. Common methods of sterilisation:
@@ -36369,7 +36370,8 @@ EXAM3#biology-u15-115-e1@1: Explain how vaccination of a large proportion of a p
 EXAM4#biology-u15-115-e2@2: Compare active and passive immunity. | 4 | In active immunity the person's own immune system makes antibodies after exposure to an antigen; in passive immunity antibodies are received from another source. Active immunity produces memory cells; passive does not. Active is long-term, but passive is short-term. Passive immunity is immediate, but active takes time to develop. | Own antibodies versus antibodies received ; Memory cells only in active ; Active long-term, passive short-term ; Passive immediate, active takes time | Saying passive immunity makes memory cells ; Saying vaccines give passive immunity ; Describing only one type |  | Each mark needs a comparison.
 EXAM3#biology-u15-115-e3@6: Explain why growth media are sterilised in an autoclave before use. | 3 | Steam at high pressure and about 121 degrees Celsius kills all microorganisms, including spores. This stops unwanted microbes growing in the medium and contaminating the culture being studied. | Steam under pressure at high temperature ; Kills all microorganisms including spores ; Prevents contamination of the culture | Saying disinfectant is used in the autoclave ; Saying it only reduces numbers |  | Accept about 121 degrees Celsius.
 EV: established | Smallpox was certified eradicated by the WHO in 1980 after a global vaccination programme; the last naturally occurring case was in 1977.
-EV: established | The herd immunity threshold depends on transmissibility; for measles about 95% population immunity is needed to interrupt transmission.
+EV: established | AQA credits vaccinating against measles because it gives herd immunity, reducing spread, whereas tetanus vaccination gives no herd immunity and only protects the individual (7401/1 mark scheme, June 2022, question 09.3).
+EV: established | For protection of a fetus, AQA credits: antibodies from the mother cross the placenta and bind specifically to antigens, giving passive immunity and immediate protection (7401/1 mark scheme, June 2022, question 09.2).
 T: Vaccine | A preparation of antigens that causes a primary response and memory cells
 T: Herd immunity | Protection of unvaccinated people when most of a population is immune
 T: Active immunity | Immunity in which the body makes its own antibodies and memory cells
@@ -36409,9 +36411,10 @@ SUM: Immunisation is most effective against pathogens with stable antigens and n
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: World Health Organization, "Smallpox" | guidance | 2026-12-07 | https://www.who.int/health-topics/smallpox
 SRC: UK Health Security Agency, "Immunisation against infectious disease (the Green Book)", chapter 1 | guidance | 2026-12-07 | https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book
+SRC: AQA, AS Biology 7401/1 mark scheme, June 2022, questions 09.2 and 09.3: passive immunity and herd immunity | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74011-MS-JUN22.PDF
 
 ## HIV, AIDS and antibiotics
-TIER: Expert-reviewed
+TIER: AI-checked
 S: HIV infects the very cells that coordinate the immune response, so over years the body loses its ability to fight anything. This lesson describes the structure of HIV, how it replicates in helper T cells, how it leads to AIDS, and why antibiotics can't treat it.
 LV: A level · AS and A level
 O: Describe HIV's structure and how it replicates inside helper T cells
@@ -36466,7 +36469,7 @@ P: **Antibiotics** kill bacteria, or stop them growing, by targeting structures 
 D: bio-antibiotic-virus-al
 P: Viruses have none of these targets: no murein cell wall, no 70S ribosomes and no metabolic enzymes of their own. A **virus inside host cell**s is copied by the host's own ribosomes and enzymes, so the antibiotic has **nothing to target**. Antiviral drugs exist, but they work differently: for HIV, some inhibit reverse transcriptase.
 M3@3: Why is penicillin ineffective against HIV? | HIV has no cell wall for penicillin to act on | HIV is too large for penicillin to reach | HIV is resistant to all antibiotics by mutation | Penicillin is broken down by reverse transcriptase | Penicillin targets murein cell wall synthesis; viruses have no cell wall and use host machinery.
-SA3@3: Explain why antibiotics are effective against bacteria but not against viruses. | Antibiotics target structures or processes found in bacteria, such as murein cell wall synthesis or 70S ribosomes. Viruses have no cell wall, no ribosomes and no metabolism of their own. They are replicated inside host cells by the host's own enzymes, so there is nothing for the antibiotic to act on. | Antibiotics target bacterial structures such as the cell wall or ribosomes ; Viruses lack these ; Viruses are copied by host machinery inside cells
+SA3@3: Explain why antibiotics are effective against bacteria but not against viruses. | Antibiotics target structures or processes found in bacteria, such as murein cell wall synthesis or 70S ribosomes. Viruses lack these: they have no cell wall, no ribosomes and no metabolism of their own. They are replicated inside host cells by the host's own enzymes, so there is nothing for the antibiotic to act on. | Antibiotics target bacterial structures such as the cell wall or ribosomes ; Viruses lack these ; Viruses are copied by host machinery inside cells
 K: **Antibiotics** target bacterial features (**murein cell wall**, 70S ribosomes, enzymes). Viruses lack them and are copied by the host cell, so antibiotics have **nothing to target**.
 H: Tuberculosis and other immunodeficiencies @4
 HOOK: Most people infected with TB never fall ill. So why is TB so often the infection that kills people with HIV?
@@ -36523,8 +36526,8 @@ EXAM5#biology-u15-116-e1@1: Describe how HIV is replicated after it infects a he
 EXAM3#biology-u15-116-e2@2: Explain how infection with HIV leads to the symptoms of AIDS. | 3 | HIV infects and destroys helper T cells. With fewer helper T cells, B cells and cytotoxic T cells are not stimulated, so the immune system cannot respond to pathogens. → So opportunistic infections develop, which cause the symptoms. | HIV destroys helper T cells ; B cells and cytotoxic T cells are not stimulated ; → So opportunistic infections cause the symptoms | Saying HIV causes the symptoms directly ; Saying HIV destroys all white blood cells ; Saying HIV makes antibodies ineffective |  | The last mark needs the link to opportunistic infections.
 EXAM3#biology-u15-116-e3@7: Explain why a patient who has had an organ transplant is more likely to catch infections. | 3 | Immunosuppressant drugs are given after a transplant. They prevent rejection of the organ. This weakens the immune response so the patient is less able to fight pathogens. | Immunosuppressant drugs are given ; prevent rejection of the organ ; weakens the immune response so less able to fight pathogens | Saying the new organ carries infection ; Saying antibiotics are given instead of immunosuppressants |  | Accept suppress the immune system.
 EXAM3#biology-u15-116-e4@8: Explain why penicillin kills growing bacteria but tetracycline only stops them multiplying. | 3 | Penicillin prevents the murein cell wall being cross-linked, so the weak wall cannot resist water entering by osmosis and the cell bursts, which kills it. Tetracycline binds to the bacterial ribosome and stops protein synthesis, so the cell cannot grow or divide, but it is not burst. | Penicillin stops cross-linking of the murein wall ; Wall weakened so cell bursts by osmosis ; Tetracycline binds to the ribosome and stops protein synthesis | Saying penicillin attacks the ribosome ; Saying tetracycline attacks the cell wall ; Saying penicillin works on viruses |  | Credit "70S ribosome" for the ribosome points.
-EV: established | HIV-1 binds CD4 via its envelope glycoprotein gp120; reverse transcriptase copies the RNA genome into DNA, which integrase inserts into the host genome.
-EV: established | AIDS is defined by a CD4+ T-cell count below 200 cells per µL or an AIDS-defining opportunistic illness.
+EV: established | In a question on virus structure, AQA credits a capsid, reverse transcriptase, an RNA genome and an envelope (7401/1 mark scheme, June 2022, question 03.6).
+EV: established | Explaining antibiotic resistance in bacteria, AQA credits: some bacteria have alleles for resistance; exposure to antibiotics is the selection pressure, so non-resistant bacteria die and resistant bacteria survive and reproduce; and it rejects the idea that antibiotics cause the resistance allele to be produced (7402/1 mark scheme, June 2022, question 02.1).
 T: HIV | Human immunodeficiency virus, a retrovirus that infects helper T cells
 T: Reverse transcriptase | An enzyme that makes DNA from an RNA template
 T: AIDS | Acquired immune deficiency syndrome, when the immune system has failed
@@ -36565,6 +36568,8 @@ SUM: Penicillin stops murein cross-linking; tetracycline blocks the ribosome; th
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: UNAIDS, "Global HIV and AIDS statistics: fact sheet" | guidance | 2026-12-07 | https://www.unaids.org/en/resources/fact-sheet
 SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 02.1: antibiotic resistance and selection | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
+SRC: AQA, AS Biology 7401/1 mark scheme, June 2022, question 03.6: virus structure | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74011-MS-JUN22.PDF
 
 ## Monoclonal antibodies and the ELISA test
 TIER: Expert-reviewed
@@ -40304,10 +40309,10 @@ SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | seconda
 SRC: OpenStax, Biology 2e, section 37.2 "How Hormones Work" | standard | 2026-12-12 | https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work
 
 ## Diabetes and measuring glucose concentration
-TIER: Expert-reviewed
+TIER: AI-checked
 S: When blood glucose control fails, the result is diabetes. This lesson compares the two types and how they are treated, weighs up who is responsible for rising type II diabetes, and shows how to find a glucose concentration with a colorimeter.
 LV: A level · AS and A level
-O: Describe the causes of type I and type II diabetes and how each is controlled
+O: Describe what causes type I and type II diabetes and how each type is controlled
 O: Weigh up what health advisers and the food industry say about rising type II diabetes
 O: Use a dilution series and colorimetry to make a calibration curve and find an unknown glucose concentration
 O: Describe how a team of health professionals shares the care of a person with diabetes, using evidence-based practice
@@ -40353,9 +40358,9 @@ P: You can estimate the glucose concentration of an unknown "urine" sample by co
 D: bio-glucose-colorimeter-al
 P: **Choosing the wavelength.** Use the **filter** (or set the wavelength) that the coloured solution **absorbs most strongly**: the colour complementary to the solution's own colour. For the blue solution left after Benedict's reagent reacts, a **red** filter gives the biggest change in reading between concentrations.
 P: **Blanks.** Before any readings, put a cuvette of **distilled water** (or of the reagents with no glucose) in the colorimeter and set it to **zero absorbance**. This blank removes the effect of the cuvette and solvent, so only the substance being measured affects the reading. Re-check the zero between samples, and use the same cuvette and wavelength throughout.
-M1@3: Why is a colorimeter first set to zero with a cuvette of distilled water? | So that only the substance being measured affects the reading | So that the glucose reacts faster | So that the filter changes colour | So that the calibration curve is a straight line | The blank cancels out absorbance by the cuvette and solvent, so readings reflect only the coloured substance.
+M1@3: Why is a colorimeter first set to zero with a cuvette of distilled water? | So only the substance being measured affects the reading | So that the glucose reacts faster | So that the coloured filter does not change colour | So that the calibration curve is a straight line | The blank cancels out absorbance by the cuvette and solvent, so readings reflect only the coloured substance.
 P: Zero the colorimeter with distilled water, and keep the volumes, temperature and heating time the same for every tube.
-M3@3: Why is a calibration curve needed in this practical? | To convert a colorimeter reading into a glucose concentration | To check that Benedict's reagent has been heated | To measure the volume of each solution | To make the dilution series more accurate | The curve links known concentrations to readings, so an unknown reading can be converted to a concentration.
+M3@3: Why is a calibration curve needed in this practical? | To convert a colorimeter reading into a concentration | To check that the Benedict's reagent has been heated enough | To measure the volume of each solution | To make the dilution series more accurate | The curve links known concentrations to readings, so an unknown reading can be converted to a concentration.
 NUM@3: To make 10 cm³ of 4 mmol dm⁻³ glucose from a 10 mmol dm⁻³ stock, what volume of stock is needed in cm³? | 4 | 0 | cm³ | Volume of stock = final concentration ÷ stock concentration × final volume = 4 ÷ 10 × 10 = 4
 SA3@3: Describe how you would use a calibration curve to find the glucose concentration of an unknown solution. | Make a dilution series of glucose solutions of known concentration. Heat each with Benedict's reagent, remove the precipitate and measure each with a colorimeter. Plot readings against concentration to draw a calibration curve, then read off the concentration of the unknown from its reading. | Make a dilution series of known concentrations ; Heat with Benedict's reagent and measure with a colorimeter ; Plot a calibration curve and read off the unknown
 K: A **dilution series** heated with **Benedict's reagent** and read in a **colorimeter** gives a **calibration curve** to find an unknown concentration.
@@ -40404,7 +40409,8 @@ K: **Hypoglycaemia** (glucose too low): shaking, sweating, confusion, possible u
 EXAM3#biology-u15-149-e1@1: Explain why people with type I diabetes are treated with insulin injections but many people with type II diabetes are not. | 3 | In type I the beta cells are destroyed, so no insulin is made → insulin must be injected to replace it → in type II insulin is still made but cells respond less, so diet and exercise can control glucose. | In type I no insulin is made → insulin must be injected ; In type II insulin is still made but cells respond less ; Diet and exercise can control glucose in type II | Saying type II is caused by eating sugar alone ; Saying insulin can be taken as a tablet |  | One mark per point; the type I and type II contrast must be clear.
 EXAM2#biology-u15-149-e2@3: Suggest two variables that must be controlled when making a calibration curve for glucose with Benedict's reagent. | 2 | The volume of Benedict's reagent added to each tube, and the time and temperature of heating. | Volume of Benedict's reagent ; Time and temperature of heating | Glucose concentration ; Colour of the solution |  | Accept volume of glucose solution.
 EXAM3#biology-u15-149-e3@5: Describe how a glucose tolerance test is carried out and how the result shows that a person has diabetes. | 3 | The person fasts, then drinks a glucose solution. Blood samples are taken at intervals over about two hours and the glucose concentration measured. In a person with diabetes the concentration rises higher than normal and stays high instead of falling back. | Fast, then drink glucose solution ; Blood samples taken at intervals and glucose measured ; Concentration stays high / does not return to normal | Saying insulin is drunk ; Saying urine is tested only |  | Accept a description of a graph that stays above the healthy curve.
-EV: established | Type 1 diabetes results from autoimmune destruction of pancreatic beta cells; type 2 diabetes involves insulin resistance and is strongly associated with obesity; its prevalence has risen markedly worldwide.
+EV: established | Distinguishing type II from type I diabetes, AQA credits: in type II, insulin is still produced; cells or receptors are less sensitive to insulin; and pancreatic cells are not destroyed (7402/2 mark scheme, June 2022, question 08.4).
+EV: established | Explaining glucose in urine, AQA credits: a high glucose concentration in the blood and filtrate; not all the glucose is reabsorbed in the proximal convoluted tubule; because the carrier or co-transport proteins are saturated (7402/2 mark scheme, November 2021, question 05.3).
 T: Type I diabetes | Diabetes caused by destruction of beta cells, so no insulin is made
 T: Type II diabetes | Diabetes in which target cells respond less to insulin
 T: Dilution series | Solutions of known concentration made by diluting a stock
@@ -40439,6 +40445,8 @@ SUM: Rising obesity and ageing mean more type II diabetes, more complications an
 SUM: Hypoglycaemia is glucose too low, hyperglycaemia too high, and lifestyle changes help keep it in range.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.2 "Control of blood glucose concentration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
+SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 08.4: type I and type II diabetes | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
+SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 05.3: glucose in urine | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
 
 ## Osmoregulation and the nephron
 TIER: Expert-reviewed
