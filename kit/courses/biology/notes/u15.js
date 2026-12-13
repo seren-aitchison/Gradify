@@ -11788,7 +11788,7 @@ EXAM4#biology-u15-199-e4@4: Describe how intermediates of the Calvin cycle are u
 EXAM2#biology-u15-199-e5@4: Explain why a plant needs both nitrate ions and sulfate ions to make all its proteins. | 2 | All amino acids contain nitrogen, which the plant gets from nitrate ions. Some amino acids, such as cysteine and methionine, contain sulfur, which comes from sulfate ions. | Nitrate supplies nitrogen for all amino acids ; Sulfate supplies sulfur for some amino acids (cysteine or methionine) | Saying nitrogen is taken from the air ; Saying sulfate is needed for starch |  | Link each ion to the element it supplies.
 EV: established | The light-independent reactions in the stroma use the ATP and NADPH made in the light-dependent reactions; the enzyme RuBisCO catalyses the reaction between CO₂ and RuBP, a five-carbon molecule with two phosphates, forming two molecules of 3-PGA (glycerate 3-phosphate); ATP and NADPH reduce 3-PGA to G3P (triose phosphate); five of every six G3P regenerate RuBP, using more ATP, and one leaves the cycle; one CO₂ is fixed per turn, so three turns make one G3P and six turns make one glucose; G3P can be converted into glucose, sucrose and other sugars (OpenStax Biology 2e 8.3).
 EV: established | Mark points: faster production of ATP and reduced NADP gives a faster light-independent reaction, producing more sugars (AQA A-level Biology 7402/2 specimen mark scheme).
-EV: established | Plants obtain nitrogen for amino acids mainly as nitrate ions and sulfur for cysteine and methionine as sulfate ions from the soil.
+EV: established | Plants take mineral elements such as nitrogen and sulfur from the soil solution; nitrogen is part of proteins and nucleic acids, and sulfur is part of certain amino acids, such as cysteine and methionine (OpenStax Biology 2e, section 31.1).
 T: Light-independent reaction | The stage of photosynthesis in the stroma that makes sugars from carbon dioxide, using ATP and reduced NADP
 T: RuBP | Ribulose bisphosphate: the 5-carbon compound that combines with carbon dioxide
 T: Rubisco | The enzyme that catalyses the reaction of carbon dioxide with RuBP
@@ -11817,6 +11817,7 @@ SRC: Eduqas, A level Biology specification, section B | standard | 2026-12-08 | 
 SRC: WJEC, A level Biology specification, section B | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OCR, A level Biology B (Advancing Biology) (H422) specification, 4.3.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: OpenStax, Biology 2e, section 31.2 "Nutritional Requirements of Plants": plants take up nitrogen, sulfur and phosphorus as mineral ions from the soil to make proteins, nucleic acids and other molecules | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/31-2-nutritional-requirements-of-plants
+SRC: OpenStax, Biology 2e, section 31.1 "Nutritional Requirements of Plants" | secondary | 2026-12-13 | https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants
 
 ## Limiting factors and agricultural practices
 TIER: AI-checked
@@ -35856,7 +35857,7 @@ EXAM4#biology-u15-110-e1@2: Describe the structure of a cell-surface membrane, a
 EXAM2#biology-u15-110-e2@2: Explain the role of cholesterol in cell-surface membranes. | 2 | Cholesterol binds to the fatty acid tails of the phospholipids. → So it restricts their movement, making the membrane less fluid and more stable. | Binds to the phospholipid tails ; → So it restricts movement, making the membrane less fluid or more stable | Saying cholesterol increases fluidity ; Saying cholesterol transports substances ; No link to movement |  | The second mark needs the effect on movement or fluidity.
 EXAM3#biology-u15-110-e3@3: Explain how new evidence led to the Davson–Danielli model being replaced by the fluid-mosaic model. | 3 | The Davson–Danielli model placed a phospholipid bilayer between two continuous layers of protein. But freeze-fracture images showed proteins embedded within the bilayer, and some proteins were found to span it. Experiments fusing cells with labelled proteins showed the proteins mixed quickly → so the membrane must be fluid. | Davson–Danielli: bilayer between two continuous layers of protein ; Freeze-fracture images showed proteins embedded within the bilayer ; Labelled proteins mixed quickly → the membrane must be fluid | Saying electron micrographs disproved the old model ; Saying the bilayer was discovered in 1972 |  | Explain means give reasons. One mark for each point.
 EV: established | AQA explains why phospholipids, but not triglycerides, form a bilayer: a phospholipid is both hydrophobic and hydrophilic, as its phosphate group is charged; a triglyceride is only hydrophobic; and the hydrophilic phosphate groups attract water on either side of the bilayer (7401/1 mark scheme, June 2023, question 03.3). Cholesterol stabilises a membrane by restricting the movement of the phospholipids, making it less fluid (7402/1 mark scheme, June 2022, question 03.5).
-EV: established | Cholesterol interacts with phospholipid fatty acid chains, restricting their movement and reducing membrane permeability to small water-soluble molecules.
+EV: established | Explaining the role of cholesterol, AQA credits that it stabilises the membrane, making it less fluid or more rigid, and restricts the movement of the phospholipids or their fatty acid tails (7402/1 mark scheme, June 2022, question 03.5).
 T: Phospholipid bilayer | Two layers of phospholipids with heads outwards and tails inwards
 T: Hydrophilic | Attracted to water
 T: Hydrophobic | Repelled by water
@@ -35880,6 +35881,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: Singer S.J. and Nicolson G.L., "The fluid mosaic model of the structure of cell membranes", Science 175, 720–731 | primary | 1972-02-18 | https://doi.org/10.1126/science.175.4023.720
 SRC: OpenStax, Biology 2e, section 5.1 "Components and Structure" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
 SRC: AQA, AS Biology 7401/1 mark scheme, June 2023, question 03.3: phospholipids and the bilayer | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 03.5: cholesterol in membranes | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 03.5: cholesterol in membranes | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
 
 ## Diffusion, osmosis and water potential
@@ -36257,7 +36259,7 @@ EXAM5#biology-u15-114-e1@2: Describe the role of B cells in the humoral response
 EXAM3#biology-u15-114-e2@1: Explain the role of helper T cells in the immune response. | 3 | A helper T cell with a complementary receptor binds to an antigen on an antigen-presenting cell. It divides to form clones. → These stimulate cytotoxic T cells, B cells and phagocytes. | Binds to an antigen on an antigen-presenting cell ; Divides to form clones ; → Stimulates cytotoxic T cells, B cells and phagocytes | Saying helper T cells make antibodies ; Saying helper T cells kill infected cells ; Naming only one cell type stimulated |  | The last mark needs at least two of the three cell types.
 EXAM3#biology-u15-114-e3@3: Describe the structure of an antibody. | 3 | It has four polypeptide chains: two long heavy chains and two short light chains, held together by disulfide bridges. The variable region at the tip of each arm has a different amino acid sequence in each type of antibody, giving the antigen-binding site its specific shape. The constant region is the same in all antibodies of a type. | Four polypeptide chains: two heavy and two light ; Held together by disulfide bridges ; Variable region gives the antigen-binding site its specific shape | Saying an antibody is a carbohydrate ; Saying the constant region binds the antigen |  | Describe means give the main features. Accept a labelled diagram.
 EV: established | For making antibodies against a human protein in mice, AQA credits: the antigen displayed on antigen-presenting cells, phagocytes or B cells; a specific helper T cell stimulating a B cell to divide; and plasma cells secreting antibody (7401/1 mark scheme, November 2021, question 09.3).
-EV: established | IgG antibodies consist of two heavy and two light chains linked by disulfide bonds, with two antigen-binding sites formed by the variable regions.
+EV: established | The B cell receptor, a membrane-bound form of antibody, has two heavy chains and two light chains joined by disulfide linkages; each chain has a constant region and a variable region, and the variable region binds the antigen (OpenStax Biology 2e, section 42.2).
 T: Antibody | A protein made by plasma cells with binding sites complementary to one antigen
 T: Helper T cell | A T lymphocyte that binds antigen on an antigen-presenting cell and stimulates other cells
 T: Cytotoxic T cell | A T lymphocyte that kills infected body cells using perforin
@@ -36284,6 +36286,7 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 42.2 "Adaptive Immune Response" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response
 SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-3-antibodies
 SRC: AQA, AS Biology 7401/1 mark scheme, November 2021, question 09.3: helper T cells, B cells and plasma cells | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74011-MS-NOV21.PDF
+SRC: OpenStax, Biology 2e, section 42.2 "Adaptive Immune Response" | secondary | 2026-12-13 | https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response
 
 ## Vaccines and active and passive immunity
 TIER: AI-checked
@@ -38029,7 +38032,7 @@ EXAM3#biology-u15-121-e1@1: Describe how the DNA of a prokaryotic cell differs f
 EXAM2#biology-u15-121-e2@2: Define the term chromosome. | 2 | A chromosome is one DNA molecule, associated with histones that it is wound round. | One DNA molecule ; Associated with histones | Saying a chromosome is a gene ; Saying a chromosome is a protein |  | Accept "proteins" for histones.
 EXAM3#biology-u15-121-e3@3: Describe two ways in which mitochondrial DNA is similar to prokaryotic DNA, and explain what these similarities suggest. | 3 | Mitochondrial DNA is short and circular, like prokaryotic DNA. It has no proteins bound to it, so no histones. These similarities are evidence that mitochondria came from prokaryotes that were taken into an ancestral eukaryotic cell long ago. | Short and circular ; No proteins bound to it (no histones) ; Evidence that mitochondria came from prokaryotes taken into an ancestral eukaryotic cell | Saying mitochondrial DNA is found in chromosomes ; Saying mitochondria are bacteria living in cells today |  | Accept the endosymbiotic theory for the third point.
 EV: established | For a difference between prokaryotic DNA and eukaryotic nuclear DNA, AQA credits that prokaryotic DNA is circular, not linear, or is not associated with proteins or histones, or has no introns (7401/1 mark scheme, June 2023, question 02.2).
-EV: established | Mitochondria and chloroplasts carry small circular genomes without histones and 70S-type ribosomes, consistent with their endosymbiotic origin.
+EV: established | Mitochondria and chloroplasts contain their own DNA and ribosomes, as bacteria do, and the chloroplast genome is a single circular chromosome (OpenStax Biology 2e, section 4.3).
 T: Histones | Proteins that eukaryotic nuclear DNA is wound round
 T: Chromosome | One DNA molecule together with its associated proteins
 T: Nucleoid | The region of a prokaryotic cell's cytoplasm where its DNA lies
@@ -38050,6 +38053,7 @@ SUM: Mitochondria and chloroplasts probably evolved from prokaryotes taken into 
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.1 "DNA, genes and chromosomes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 14.3 "Basics of DNA Replication" and 14.2 "DNA Structure and Sequencing" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
 SRC: AQA, AS Biology 7401/1 mark scheme, June 2023, question 02.2: prokaryotic DNA | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
+SRC: OpenStax, Biology 2e, section 4.3 "Eukaryotic Cells" | secondary | 2026-12-13 | https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
 
 ## Genes, loci and the triplet code
 TIER: Expert-reviewed
@@ -38518,7 +38522,7 @@ REQ: aqa-a-level-biology:3.4.4.e @3
 REQ: aqa-a-level-biology:3.4.4.f @2,3
 PRE: Meiosis and genetic variation
 H: Genetic diversity @1
-HOOK: Cheetahs are so alike genetically that skin grafts between unrelated cheetahs are not rejected, a sign of very low genetic diversity.
+HOOK: An earthquake that kills a large, random part of a population can wipe out much of its gene pool at once: the alleles of the few survivors become the alleles of the whole population.
 P: **Genetic diversity** is **how many different alleles** of each gene exist in a population. A population with many alleles of its genes shows **high genetic diversity**; a small or isolated one with few alleles shows **low genetic diversity**.
 D: bio-genetic-diversity-al
 P: Genetic diversity is what **natural selection** works on. If every individual had the same alleles, none would have an advantage, and nothing could be selected. A population with low genetic diversity is less able to adapt if its environment changes.
@@ -38551,7 +38555,7 @@ EXAM4#biology-u15-128-e1@2: Explain how a new allele could become common in a po
 EXAM2#biology-u15-128-e2@1: Explain why a population with low genetic diversity may not survive a change in its environment. | 2 | It has few different alleles → so it is less likely that any individual has an allele that gives an advantage in the new conditions, and natural selection cannot occur. | Few different alleles ; → less likely to have an advantageous allele for selection | Saying all individuals are the same species ; Saying the population mutates too slowly |  | The second mark needs the link to selection.
 EXAM3#biology-u15-128-e3@3: Describe the three kinds of adaptation, giving one example of each. | 3 | Anatomical adaptations are structural features, such as the spines and thick, water-storing stem of a cactus. Physiological adaptations are processes inside the body, such as a desert rat's kidney producing very concentrated urine. Behavioural adaptations are what the organism does, such as woodlice moving towards damp, dark places. | Anatomical: structural features, such as the spines of a cactus ; Physiological: processes inside the body, such as a desert rat's kidney producing very concentrated urine ; Behavioural: what the organism does, such as woodlice moving towards damp, dark places | Calling a behaviour an anatomical adaptation ; Giving examples with no kind named |  | One mark for each kind with a correct example.
 EV: established | Natural selection acts on a population's heritable traits: it selects for beneficial alleles that allow adaptation to the environment, so their frequency rises, and selects against harmful alleles, so their frequency falls. This process is adaptive evolution (OpenStax Biology 2e, section 19.3).
-EV: established | Low genetic diversity, as in cheetahs, reduces the capacity of populations to respond to environmental change.
+EV: established | A natural disaster that kills a large, random part of a population causes a bottleneck: much of the gene pool is lost at once, and the survivors' genetic structure becomes the whole population's (OpenStax Biology 2e, section 19.2).
 T: Genetic diversity | How many different alleles of each gene a population has
 T: Natural selection | Differential survival and reproduction that changes allele frequencies over generations
 T: Reproductive success | The number of offspring an individual leaves
@@ -38569,6 +38573,7 @@ SUM: Adaptations can be anatomical, physiological or behavioural.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.4 "Genetic diversity and adaptation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
 SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | standard | 2026-12-12 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
+SRC: OpenStax, Biology 2e, section 19.2 "Population Genetics" | secondary | 2026-12-13 | https://openstax.org/books/biology-2e/pages/19-2-population-genetics
 
 ## Directional and stabilising selection
 TIER: Expert-reviewed
@@ -38875,7 +38880,7 @@ EXAM2#biology-u15-132-e1@3: Explain why a random sample should be used when inve
 EXAM3#biology-u15-132-e2@1: Explain how gene technology has changed the way genetic diversity is investigated. | 3 | Genetic diversity used to be inferred from observable characteristics. Gene technology allows DNA base sequences to be read directly → so differences in DNA are measured rather than inferred, which is more precise. | Previously inferred from observable characteristics ; DNA base sequences can now be read directly ; → differences measured rather than inferred | Saying gene technology creates genetic diversity ; Saying characteristics are no longer studied at all |  | The third mark needs the link between direct reading and measuring.
 EXAM3#biology-u15-132-e3@2: Explain how comparing the base sequence of the same gene in several species can show which are most closely related. | 3 | The sequences are lined up and the differences counted. The fewer the differences, the more recently they shared a common ancestor → so the more closely related they are. Base sequences are more sensitive than amino acid sequences, because the code is degenerate. | Line up the sequences and count the differences ; Fewer differences → more recently shared a common ancestor, so more closely related ; More sensitive than amino acid sequences, because the code is degenerate | Saying more differences means closer relationship ; Saying identical sequences mean the same species |  | Explain means give reasons. One mark for each point.
 EV: established | To make conclusions about relationships between rhinoceros species from one gene (cytochrome b) more reliable, AQA credits using a different gene or protein, using more than one gene, or comparing DNA base, amino acid or mRNA sequences directly rather than percentage differences (7401/2 mark scheme, June 2022, question 05.5).
-EV: established | For normally distributed data, about 68% of values fall no more than one standard deviation from the mean, and about 95% no more than two.
+EV: established | In a normal distribution, about 68% of values are no more than one standard deviation from the mean, and about 95% no more than two (OpenStax Introductory Statistics 2e, section 6.1, the empirical rule).
 T: Random sample | A sample chosen so that every individual has an equal chance of being included
 T: Mean | The sum of the values divided by the number of values
 T: Standard deviation | A measure of the spread of values about the mean
@@ -38902,6 +38907,7 @@ SUM: Convergent evolution makes physical features misleading, so DNA fingerprint
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 05.5: comparing sequences to find relationships | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
+SRC: OpenStax, Introductory Statistics 2e, section 6.1 "The Standard Normal Distribution" | secondary | 2026-12-13 | https://openstax.org/books/introductory-statistics-2e/pages/6-1-the-standard-normal-distribution
 
 ## Required practical 6: antimicrobial substances
 TIER: Expert-reviewed

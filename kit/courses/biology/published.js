@@ -2401,7 +2401,7 @@ export const PUBLISHED = {
    "topic": "biology/the-fluid-mosaic-model-of-membranes",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "262f3dd43ed8029d",
+   "hash": "5408bbbe1a180cc9",
    "reqs": [
     "aqa-a-level-biology:3.2.3.a",
     "aqa-a-level-biology:3.2.3.b"
@@ -2457,7 +2457,7 @@ export const PUBLISHED = {
    "topic": "biology/t-cells-b-cells-and-antibodies",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "903c634e8d5b1647",
+   "hash": "cbe00475ca0bd333",
    "reqs": [
     "aqa-a-level-biology:3.2.4.d",
     "aqa-a-level-biology:3.2.4.e"
@@ -2568,7 +2568,7 @@ export const PUBLISHED = {
    "topic": "biology/dna-in-prokaryotes-eukaryotes-and-organelles",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "3263584bfbbad032",
+   "hash": "9ca899607e239dd9",
    "reqs": [
     "aqa-a-level-biology:3.4.1.a",
     "aqa-a-level-biology:3.4.1.b",
@@ -2661,7 +2661,7 @@ export const PUBLISHED = {
    "topic": "biology/genetic-diversity-and-natural-selection",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "8729353b9e94798a",
+   "hash": "5a15357b773b7bd5",
    "reqs": [
     "aqa-a-level-biology:3.4.4.a",
     "aqa-a-level-biology:3.4.4.b",
@@ -2724,7 +2724,7 @@ export const PUBLISHED = {
    "topic": "biology/investigating-genetic-diversity",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "953efee12618f418",
+   "hash": "c2493caacfc9fb79",
    "reqs": [
     "aqa-a-level-biology:3.4.7.a",
     "aqa-a-level-biology:3.4.7.b",
@@ -3714,7 +3714,7 @@ export const PUBLISHED = {
    "topic": "biology/the-light-independent-reaction",
    "module": "Energy transfers in and between organisms",
    "tier": "AI-checked",
-   "hash": "ea1efe789aee3124",
+   "hash": "8c5b1b08154894c7",
    "reqs": [
     "aqa-a-level-biology:3.5.1.b",
     "aqa-a-level-biology:3.5.1.c",
