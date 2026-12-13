@@ -2330,8 +2330,8 @@ export const PUBLISHED = {
   "u15-106": {
    "topic": "biology/prokaryotic-cells-and-virus-particles",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "acf09baff2a4f2dd",
+   "tier": "AI-checked",
+   "hash": "4fa3a1cf1108e6ca",
    "reqs": [
     "aqa-a-level-biology:3.2.1.2.a",
     "aqa-a-level-biology:3.2.1.2.b",
@@ -2341,10 +2341,7 @@ export const PUBLISHED = {
     "eduqas-a-level-biology:section-b.78",
     "wjec-a-level-biology:section-b.98"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "ce0b6aac119d3e09"
+   "publishedOn": "2026-12-07"
   },
   "u15-107": {
    "topic": "biology/microscopes-magnification-and-cell-fractionation",
@@ -2470,8 +2467,8 @@ export const PUBLISHED = {
   "u15-115": {
    "topic": "biology/vaccines-and-active-and-passive-immunity",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "3d3d69135c5839da",
+   "tier": "AI-checked",
+   "hash": "fb06670f29629d82",
    "reqs": [
     "aqa-a-level-biology:3.2.4.f",
     "aqa-a-level-biology:3.2.4.g",
@@ -2480,16 +2477,13 @@ export const PUBLISHED = {
     "eduqas-a-level-biology:section-b.466",
     "wjec-a-level-biology:section-b.481"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "5438c7160a3d3499"
+   "publishedOn": "2026-12-07"
   },
   "u15-116": {
    "topic": "biology/hiv-aids-and-antibiotics",
    "module": "Cells",
-   "tier": "Expert-reviewed",
-   "hash": "b8eab773a9e365f8",
+   "tier": "AI-checked",
+   "hash": "ba1e2589e1e3b485",
    "reqs": [
     "aqa-a-level-biology:3.2.4.h",
     "aqa-a-level-biology:3.2.4.i",
@@ -2499,10 +2493,7 @@ export const PUBLISHED = {
     "eduqas-a-level-biology:section-b.455",
     "wjec-a-level-biology:section-b.470"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "2506fe276b982e54"
+   "publishedOn": "2026-12-07"
   },
   "u15-117": {
    "topic": "biology/monoclonal-antibodies-and-the-elisa-test",
@@ -2984,8 +2975,8 @@ export const PUBLISHED = {
   "u15-149": {
    "topic": "biology/diabetes-and-measuring-glucose-concentration",
    "module": "Organisms respond to changes in their internal and external environments",
-   "tier": "Expert-reviewed",
-   "hash": "a340cd245969cf82",
+   "tier": "AI-checked",
+   "hash": "46e656e646477cda",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.g",
     "aqa-a-level-biology:3.6.4.2.h",
@@ -2995,10 +2986,7 @@ export const PUBLISHED = {
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.16",
     "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.4"
    ],
-   "publishedOn": "2026-12-07",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "085c0b97093bf99c"
+   "publishedOn": "2026-12-07"
   },
   "u15-150": {
    "topic": "biology/osmoregulation-and-the-nephron",
