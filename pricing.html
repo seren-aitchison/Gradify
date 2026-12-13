@@ -111,8 +111,6 @@
   <link rel="modulepreload" href="/gradify.config.js">
   <link rel="modulepreload" href="/kit/data/waitlist.js">
   <link rel="modulepreload" href="/kit/data/billing.js">
-  <link rel="modulepreload" href="/kit/data/compare.js">
-  <link rel="modulepreload" href="/kit/data/limits.js">
   <link rel="modulepreload" href="/kit/core/analytics.js">
   <link rel="modulepreload" href="/kit/data/plan.js">
   <link rel="modulepreload" href="/kit/data/offer.js">
@@ -177,7 +175,7 @@
           </div>
           <div class="price"><span class="amt">£0</span><span class="per">forever</span></div>
           <p class="price-note">No card needed.</p>
-          <ul id="free-list"></ul>
+          <ul id="free-list"><!-- pricing:free --><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>10 lessons in each course you start<small>On every Gradify site, with their worked examples, labs and practice questions</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>5 flashcard sets<small>With spaced repetition</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>5 mind maps</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Tools: each 5 times<small>Lesson search, the mind map and flashcard creators, and the notes converter</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Basic revision and progress<small>Due cards, Momentum, personal bests, XP and the Gradify road</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Manual study planning</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>One study device<small>Your work is kept in your account and you can look at it anywhere; you study on one device at a time, and can move it once a week</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>A taste of Gradify AI, when it launches<small>5 AI tutor conversations · 5 explanations · 1 study pack from your notes · 2 AI-written quizzes a month</small></span></li><!-- /pricing:free --></ul>
           <div class="cta" id="free-cta"></div>
         </article>
 
@@ -186,9 +184,9 @@
             <span class="tag">Gradify organises, optimises and manages your learning</span>
             <h2 id="plus-h">Gradify Pro <span class="current" id="plus-current" hidden>Your plan</span></h2>
           </div>
-          <div class="price"><span class="amt" id="plus-amt"></span><span class="per">a month</span></div>
+          <div class="price"><span class="amt" id="plus-amt"><!-- pricing:plus-amt -->£10<!-- /pricing:plus-amt --></span><span class="per">a month</span></div>
           <p class="price-note">Everything in Free, plus:</p>
-          <div id="plus-list"></div>
+          <div id="plus-list"><!-- pricing:plus --><h3>No limits</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every lesson in every course</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every flashcard set and mind map</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every tool, as often as you like<small>Lesson search, the mind map and flashcard creators, and the notes converter</small></span></li></ul><h3>Gradify Intelligence</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Smart Plan autopilot<small>Your week planned and kept on track for you</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Readiness forecasts</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Cards ordered by Gradify<small>What matters most and is fading comes first</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Adaptive card suggestions and revision recommendations</span></li></ul><h3>Exam preparation</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Timed exams<small>Over each part of a course and the whole course, with weak areas identified</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>The complete question bank for every course</span></li></ul><h3>Calendar and productivity</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Calendar import<small>Plan around a calendar file from Google, Apple, Outlook or your timetable, and export your plan to them</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Reminders, even when Gradify is closed</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Automatic study-block scheduling</span></li></ul><h3>Every device</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Study on all your devices<small>Notes, flashcards, mind maps, progress and revision history, up to date everywhere</small></span></li></ul><!-- /pricing:plus --></div>
           <div class="cta" id="plus-cta"></div>
         </article>
 
@@ -197,9 +195,9 @@
             <span class="tag">Coming next: everything in Pro, with Gradify AI</span>
             <h2 id="pro-h">Gradify Ultra <span class="soon" id="pro-soon">Coming soon</span><span class="current" id="pro-current" hidden>Your plan</span></h2>
           </div>
-          <div class="price"><span class="amt" id="pro-amt"></span><span class="per">a month</span></div>
+          <div class="price"><span class="amt" id="pro-amt"><!-- pricing:pro-amt -->£15<!-- /pricing:pro-amt --></span><span class="per">a month</span></div>
           <p class="price-note">Everything in Pro, plus:</p>
-          <ul id="pro-list"></ul>
+          <ul id="pro-list"><!-- pricing:pro --><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>Gradify AI<small>Coming soon</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>40 AI tutor conversations<small>a month, instead of 5</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>25 explanations<small>a month, instead of 5</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>5 study packs from your notes<small>a month, instead of 1</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>8 AI-written quizzes<small>a month, instead of 2</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg><span>More AI-powered learning as it arrives</span></li><!-- /pricing:pro --></ul>
           <div class="cta" id="pro-cta"></div>
         </article>
       </div>
@@ -210,7 +208,7 @@
         <div class="table-wrap" tabindex="0" role="region" aria-label="What's missing without Pro, scrolls sideways">
           <table class="missing">
             <thead><tr><th scope="col">What</th><th scope="col">Free</th><th scope="col">Gradify Pro</th></tr></thead>
-            <tbody id="missing-rows"></tbody>
+            <tbody id="missing-rows"><!-- pricing:missing --><tr><th scope="row">Flashcards checked against your notes</th><td>Included</td><td>Included</td></tr><tr><th scope="row">Lessons</th><td>10 in each course you start</td><td>Every lesson in every course</td></tr><tr><th scope="row">Flashcard sets</th><td>5 in all</td><td>Every set</td></tr><tr><th scope="row">Mind maps</th><td>5 in all</td><td>Every map</td></tr><tr><th scope="row">Tools (search, creators, converter)</th><td>5 uses of each</td><td>As often as you like</td></tr><tr><th scope="row">Study planning</th><td>Manual: you plan your own week</td><td>Smart Plan autopilot plans and keeps your week on track</td></tr><tr><th scope="row">Readiness forecasts</th><td>Not included</td><td>How ready you are for your exam</td></tr><tr><th scope="row">Order of your cards</th><td>Due cards</td><td>Ordered by what matters most and is fading first</td></tr><tr><th scope="row">Timed exams and question bank</th><td>Not included</td><td>Timed exams over each part of a course and the whole course, and the complete question bank</td></tr><tr><th scope="row">Calendar and reminders</th><td>Not included</td><td>Plan around a Google, Apple or Outlook calendar file, export your plan, and get reminders even when Gradify is closed</td></tr><tr><th scope="row">Study devices</th><td>One at a time; your work is readable on every device</td><td>Study on all your devices</td></tr><!-- /pricing:missing --></tbody>
           </table>
         </div>
       </section>
@@ -221,7 +219,7 @@
         <div class="table-wrap" tabindex="0" role="region" aria-label="Plan comparison, scrolls sideways">
           <table>
             <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Gradify Pro</th><th scope="col">Gradify Ultra</th></tr></thead>
-            <tbody id="allow-rows"></tbody>
+            <tbody id="allow-rows"><!-- pricing:allow --><tr><th scope="row">AI tutor conversations</th><td class="n">5</td><td class="n">5</td><td class="n">40</td></tr><tr><th scope="row">Explanations</th><td class="n">5</td><td class="n">5</td><td class="n">25</td></tr><tr><th scope="row">Study packs from your notes</th><td class="n">1</td><td class="n">1</td><td class="n">5</td></tr><tr><th scope="row">AI-written quizzes</th><td class="n">2</td><td class="n">2</td><td class="n">8</td></tr><!-- /pricing:allow --></tbody>
           </table>
         </div>
       </section>
@@ -233,7 +231,7 @@
       <section class="more" aria-labelledby="faq-h">
         <h2 id="faq-h">How billing works</h2>
         <p>Payments are handled by Stripe. Gradify never sees or stores your card number.</p>
-        <div class="faq" id="faq"></div>
+        <div class="faq" id="faq"><!-- pricing:faq --><details class="glass"><summary>When am I charged?</summary><p>Straight away when you subscribe, then on the same date each month: £10 a month for Gradify Pro, £15 a month for Gradify Ultra. Your Account page shows the next renewal date.</p></details><details class="glass"><summary>Can I switch between Pro and Ultra?</summary><p>Yes, from Manage billing on your Account page, once Gradify Ultra opens. Stripe adjusts the price for the time left in your current month.</p></details><details class="glass"><summary>How do I cancel?</summary><p>From Manage billing on your Account page, any time, in two clicks. You keep your plan until the end of the month you&#39;ve already paid for, then move to Free. Nothing you&#39;ve made is deleted.</p></details><details class="glass"><summary>What happens when Pro ends?</summary><p>You move to Free. Every note, flashcard, mind map and bit of progress stays in your account. You study on one device again, and can choose which; the others can still open everything.</p></details><details class="glass"><summary>What if a payment fails?</summary><p>Stripe tries your card again over the next few days and emails you. You keep your plan for 3 days after a renewal date while it does. Update your card in Manage billing to keep it going.</p></details><details class="glass"><summary>Can I change my mind after subscribing?</summary><p>Yes. You can cancel within 14 days of subscribing for a refund. If you&#39;ve already used your plan in that time, the refund is reduced for the days you used. Ask from Manage billing or email hello@getgradify.com. The terms page has the details.</p></details><details class="glass"><summary>Is there a fair-use limit on Gradify AI?</summary><p>Yes. As well as the allowances above, each account has a monthly fair-use limit on how much Gradify AI it can use. If you reach it, Gradify AI pauses until your allowance resets; everything else keeps working.</p></details><details class="glass"><summary>Do the prices include VAT?</summary><p>Yes. Prices are in pounds sterling and include VAT.</p></details><!-- /pricing:faq --></div>
       </section>
 
       <aside class="g-action next-step" aria-label="Your next step"><span class="g-sq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg></span><div class="g-action-text"><span class="g-kicker">Your next step</span><b>Start free, and upgrade only if you need it</b><p>Every course, lesson and lab is free. Bring one set of notes and see your study pack in about a minute.</p><div class="g-action-buttons"><a class="g-act" href="/app.html#/new"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Try it with your notes</span></a><a class="g-act soft" href="/explore.html"><svg class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg><span>Explore every course</span></a></div></div></aside>
@@ -260,9 +258,7 @@
   <script type="module">
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { joinWaitlist, PRO_LIST, PLUS_LIST } from "/kit/data/waitlist.js";
-    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, AI_ALLOWANCES, uses, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE } from "/kit/data/billing.js";
-    import { withoutPro } from "/kit/data/compare.js";
-    import { FREE } from "/kit/data/limits.js";
+    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE } from "/kit/data/billing.js";
     import { track } from "/kit/core/analytics.js";
     // the Plus funnel: this page opened (anonymous count; kit/core/analytics.js)
     track("pricing_view", "Gradify");
@@ -274,9 +270,6 @@
 
     const $ = (s) => document.querySelector(s);
     const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-    const tick = `<svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg>`;
-    const spark = `<svg viewBox="0 0 24 24" fill="none" stroke="#f055dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>`;
-    const li = (ic, t, sub) => `<li>${ic}<span>${t}${sub ? `<small>${sub}</small>` : ""}</span></li>`;
     const tester = new URLSearchParams(location.search).has("tester");
     const canBuy = { plus: PLUS_ON_SALE || tester, pro: PRO_ON_SALE || tester };
     let store = null, sub = null, signedIn = false, examDate = null;
@@ -287,47 +280,9 @@
     // the launch offer is retired (no blanket discounts): clear any copy kept from the old campaign (kit/data/offer.js)
     retireOffer();
 
-    // ---------- the parts that don't depend on the learner ----------
-    $("#plus-amt").textContent = pounds(PLAN_PRICES.plus.month);
-    $("#pro-amt").textContent = pounds(PLAN_PRICES.pro.month);
-    $("#free-list").innerHTML = [
-      li(tick, `${FREE.lesson} lessons in each course you start`, "On every Gradify site, with their worked examples, labs and practice questions"),
-      li(tick, `${FREE.flashcards} flashcard sets`, "With spaced repetition"),
-      li(tick, `${FREE.map} mind maps`),
-      li(tick, `Tools: each ${FREE.tool} times`, "Lesson search, the mind map and flashcard creators, and the notes converter"),
-      li(tick, "Basic revision and progress", "Due cards, Momentum, personal bests, XP and the Gradify road"),
-      li(tick, "Manual study planning"),
-      li(tick, "One study device", "Your work is kept in your account and you can look at it anywhere; you study on one device at a time, and can move it once a week"),
-      li(spark, "A taste of Gradify AI, when it launches", AI_ALLOWANCES.map((a) => uses(a, a.free)).join(" · ") + " a month"),
-    ].join("");
-    const group = (title, items) => `<h3>${esc(title)}</h3><ul>${items.map(([t, sub]) => li(tick, esc(t), sub ? esc(sub) : "")).join("")}</ul>`;
-    $("#plus-list").innerHTML = [
-      group("No limits", [["Every lesson in every course"], ["Every flashcard set and mind map"], ["Every tool, as often as you like", "Lesson search, the mind map and flashcard creators, and the notes converter"]]),
-      group("Gradify Intelligence", [["Smart Plan autopilot", "Your week planned and kept on track for you"], ["Readiness forecasts"], ["Cards ordered by Gradify", "What matters most and is fading comes first"], ["Adaptive card suggestions and revision recommendations"]]),
-      group("Exam preparation", [["Timed exams", "Over each part of a course and the whole course, with weak areas identified"], ["The complete question bank for every course"]]),
-      group("Calendar and productivity", [["Calendar import", "Plan around a calendar file from Google, Apple, Outlook or your timetable, and export your plan to them"], ["Reminders, even when Gradify is closed"], ["Automatic study-block scheduling"]]),
-      group("Every device", [["Study on all your devices", "Notes, flashcards, mind maps, progress and revision history, up to date everywhere"]]),
-    ].join("");
-    $("#pro-list").innerHTML = [
-      li(spark, "Gradify AI", "Coming soon"),
-      ...AI_ALLOWANCES.map((a) => li(spark, uses(a, a.pro), `a month, instead of ${a.free}`)),
-      li(spark, "More AI-powered learning as it arrives"),
-    ].join("");
-    // what's missing without Pro (kit/data/compare.js): the real Free limits (kit/data/limits.js) and the Pro features
-    $("#missing-rows").innerHTML = withoutPro().map(([what, free, pro]) => `<tr><th scope="row">${esc(what)}</th><td>${esc(free)}</td><td>${esc(pro)}</td></tr>`).join("");
-    $("#allow-rows").innerHTML = AI_ALLOWANCES.map((a) => `<tr><th scope="row">${esc(a.label)}</th><td class="n">${a.free}</td><td class="n">${a.free}</td><td class="n">${a.pro}</td></tr>`).join("");
+    // the plans' prices and lists, the two tables and the billing questions are in the HTML above, written from
+    // kit/data/pricing-page.js by scripts/build-pricing.mjs (so nothing moves as the page loads, and crawlers see them)
 
-    const faq = [
-      ["When am I charged?", `Straight away when you subscribe, then on the same date each month: ${pounds(PLAN_PRICES.plus.month)} a month for Gradify Pro, ${pounds(PLAN_PRICES.pro.month)} a month for Gradify Ultra. Your Account page shows the next renewal date.`],
-      ["Can I switch between Pro and Ultra?", "Yes, from Manage billing on your Account page, once Gradify Ultra opens. Stripe adjusts the price for the time left in your current month."],
-      ["How do I cancel?", "From Manage billing on your Account page, any time, in two clicks. You keep your plan until the end of the month you've already paid for, then move to Free. Nothing you've made is deleted."],
-      ["What happens when Pro ends?", "You move to Free. Every note, flashcard, mind map and bit of progress stays in your account. You study on one device again, and can choose which; the others can still open everything."],
-      ["What if a payment fails?", "Stripe tries your card again over the next few days and emails you. You keep your plan for 3 days after a renewal date while it does. Update your card in Manage billing to keep it going."],
-      ["Can I change my mind after subscribing?", "Yes. You can cancel within 14 days of subscribing for a refund. If you've already used your plan in that time, the refund is reduced for the days you used. Ask from Manage billing or email hello@getgradify.com. The terms page has the details."],
-      ["Is there a fair-use limit on Gradify AI?", "Yes. As well as the allowances above, each account has a monthly fair-use limit on how much Gradify AI it can use. If you reach it, Gradify AI pauses until your allowance resets; everything else keeps working."],
-      ["Do the prices include VAT?", "Yes. Prices are in pounds sterling and include VAT."],
-    ];
-    $("#faq").innerHTML = faq.map(([q, a]) => `<details class="glass"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
 
     function notice(tone, title, text) {
       $("#status").innerHTML = `<div class="notice ${tone}" role="status"><span class="ic" aria-hidden="true">${tone === "ok" ? "✓" : tone === "warn" ? "!" : "i"}</span><p><b>${esc(title)}</b> ${esc(text)}</p></div>`;

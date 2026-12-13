@@ -158,5 +158,8 @@ test("pricing: 'What's missing without Pro' comes from the real Free limits, and
   const pricing = read("pricing.html");
   assert.ok(pricing.includes(`<p class="brand-line" data-brand-line>${BRAND_LINE}</p>`));
   assert.match(pricing, /<h2 id="missing-h">What's missing without Pro<\/h2>/);
-  assert.match(pricing, /withoutPro\(\)/);
+  // the rows are written into the page at build time from withoutPro() (kit/data/pricing-page.js, scripts/build-pricing.mjs;
+  // tests/pricing-page.test.mjs checks the page is current)
+  assert.match(pricing, /<tbody id="missing-rows"><!-- pricing:missing -->/);
+  assert.match(read("kit/data/pricing-page.js"), /withoutPro\(\)/);
 });

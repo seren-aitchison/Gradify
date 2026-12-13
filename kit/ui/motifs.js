@@ -28,7 +28,7 @@ export const TONES = {
   red:    { light: ["#e8173a", "#f2457e", "#c4124b", "#ff7a8f", "#d8204a", "#f06a8c"], dark: ["#ff1f45", "#ff4f8b", "#e8173a", "#ff9fb8", "#ff3d7f", "#ffb3c4"] },
 };
 export const TONE_NAMES = Object.keys(TONES);
-export const MIN_WIDTH = 768; // narrower than this, no motifs (kit/core/theme-boot.js doesn't even load this file)
+export const MIN_WIDTH = 1100; // narrower than this there are no real gutters: no motifs (kit/core/theme-boot.js doesn't even load this file)
 const MAX = 7;          // at most this many on a page
 const EVERY = 1.7;      // one per this many screen heights, at most
 const TEXT = "h1,h2,h3,h4,h5,h6,p,li,dt,dd,label,blockquote,figcaption,td,th,summary,a,button,small,b,strong,em,span,input,textarea,select";
@@ -49,9 +49,10 @@ function cycle(cols, h) {
  * slide across them, so they crowd into bright folds; the colour shimmers through the tone's cycle along and across the
  * band (thin-film light), a soft haze glows beneath it, and its edges and ends fade away. `seed` picks the shape.
  */
-export function drawRibbon(size, { light = true, seed = 1, tone = light ? "iris" : "red", lines = 96 } = {}) {
+export function drawRibbon(size, { light = true, seed = 1, tone = light ? "iris" : "red", lines = 96, canvas = null } = {}) {
   const cols = (TONES[tone] || TONES.iris)[light ? "light" : "dark"].map(hex), r = rng(seed * 7919 + 13);
-  const cv = document.createElement("canvas"); cv.width = cv.height = size;
+  // a page canvas, or the OffscreenCanvas kit/ui/motifs-worker.js passes in
+  const cv = canvas || document.createElement("canvas"); cv.width = cv.height = size;
   const g = cv.getContext("2d"); if (!g) return cv;
   // the shape: a band crossing the square at an angle, meandering (two slow waves), with ripples that drift across it
   const ang = (-0.7 + r() * 1.4) + (r() < 0.5 ? 0 : Math.PI / 2), ca = Math.cos(ang), sa = Math.sin(ang);
@@ -116,9 +117,15 @@ function boxedBy(el, memo) {
   return res;
 }
 
-/** The rectangles (page coordinates) of text that isn't inside a box: where a motif must not go. */
-export function bareText() {
-  const memo = new Map(), out = [], sx = scrollX, sy = scrollY;
+// how far in from each side of the viewport a motif's visible part can reach (placements: the inner 70% of the 60% on screen)
+const sizeFor = (vw) => Math.round(vw < 700 ? vw * 0.95 : Math.min(760, Math.max(380, vw * 0.4)));
+export const gutterFor = (vw) => Math.ceil(sizeFor(vw) * 0.45) + 16;
+
+/** The rectangles (page coordinates) of text that isn't inside a box: where a motif must not go. With `gutter`, text
+ *  that sits wholly in the middle of the viewport, more than `gutter` px in from both sides, is skipped before the
+ *  expensive part (reading its styles): a motif can never reach it. */
+export function bareText({ gutter = 0 } = {}) {
+  const memo = new Map(), out = [], sx = scrollX, sy = scrollY, vw = document.documentElement.clientWidth;
   for (const el of document.body.querySelectorAll(TEXT)) {
     if (el.closest(".g-motifs, [hidden], [aria-hidden='true']")) continue;
     let own = false;
@@ -126,6 +133,7 @@ export function bareText() {
     if (!own && !/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)) continue;
     const r = el.getBoundingClientRect();
     if (!r.width || !r.height) continue;
+    if (gutter && r.left > gutter && r.right < vw - gutter) continue;
     if (boxedBy(el, memo)) continue;
     out.push({ l: r.left + sx, t: r.top + sy, r: r.right + sx, b: r.bottom + sy });
   }
@@ -136,7 +144,7 @@ const hits = (a, list, pad) => list.some((b) => a.l < b.r + pad && a.r > b.l - p
 
 /** Where the motifs go: page-coordinate squares, at most MAX, alternating sides, clear of bare text. */
 export function placements({ vw, vh, docH, text, seed = 1 }) {
-  const phone = vw < 700, S = Math.round(phone ? vw * 0.95 : Math.min(760, Math.max(380, vw * 0.4)));
+  const phone = vw < 700, S = sizeFor(vw);
   const show = phone ? 0.38 : 0.6;            // how much of the square is on screen
   const out = [], r = rng(seed);
   let side = r() < 0.5 ? 0 : 1, y = vh * (0.35 + r() * 0.3);
@@ -160,7 +168,7 @@ const allowed = () => {
   const h = document.documentElement, mq = (q) => window.matchMedia && matchMedia(q).matches;
   if (h.getAttribute("data-a-contrast") === "high" || mq("(prefers-contrast: more)") || mq("(prefers-reduced-transparency: reduce)") || mq("(forced-colors: active)")) return false;
   if (navigator.connection && navigator.connection.saveData) return false;
-  // phones and small tablets: no room at the edges, and placing them costs the most main-thread time there
+  // phones, tablets and small laptops: no gutters to put them in
   if (mq(`(max-width: ${MIN_WIDTH - 1}px)`)) return false;
   if (h.classList.contains("embed") || document.querySelector("meta[name='gradify-motifs'][content='off']")) return false;
   return true;
@@ -168,15 +176,39 @@ const allowed = () => {
 
 // drawn once per tone, theme and shape, then copied onto each motif's own canvas. Canvases, not image backgrounds:
 // a large background image painted after load would count as the page's "largest contentful paint" and make every
-// page look slow to Core Web Vitals (scripts/perf-check.cjs caught it); a canvas never does
+// page look slow to Core Web Vitals (scripts/perf-check.cjs caught it); a canvas never does.
+// Drawing is the expensive part (about 14,000 strokes a ribbon), so it happens in a worker (kit/ui/motifs-worker.js)
+// where the browser has OffscreenCanvas and module workers, and the page only copies the finished bitmap. Without
+// them, or if the worker fails, it's drawn here instead, one ribbon per task.
+let worker = null, workerOk = typeof Worker === "function" && typeof OffscreenCanvas === "function", asked = 0;
+const waiting = new Map();
+function drawHere(k, args) { cache[k] = drawRibbon(...args); return cache[k]; }
+function useWorker() {
+  if (worker || !workerOk) return worker;
+  try {
+    worker = new Worker(new URL("./motifs-worker.js", import.meta.url), { type: "module" });
+    worker.onmessage = ({ data }) => { const w = waiting.get(data.id); if (!w) return; waiting.delete(data.id); w.done(data.bmp ? (cache[w.k] = data.bmp) : drawHere(w.k, w.args)); };
+    // a worker that can't start (no module workers, blocked): everything waiting, and everything after, is drawn here
+    worker.onerror = () => { workerOk = false; worker?.terminate(); worker = null; for (const w of waiting.values()) w.done(drawHere(w.k, w.args)); waiting.clear(); };
+  } catch { workerOk = false; worker = null; }
+  return worker;
+}
 function sourceFor(light, seed, tone) {
   const k = `${light ? "l" : "d"}${tone}${seed % 5}`;
-  if (!cache[k]) cache[k] = drawRibbon(Math.round(Math.min(1.5, devicePixelRatio || 1) * 760), { light, seed: (seed % 5) + 1, tone });
-  return cache[k];
+  if (cache[k]) return Promise.resolve(cache[k]);
+  const size = Math.round(Math.min(1.5, devicePixelRatio || 1) * 760), opts = { light, seed: (seed % 5) + 1, tone };
+  const w = useWorker();
+  if (!w) return Promise.resolve(drawHere(k, [size, opts]));
+  return new Promise((done) => { const id = ++asked; waiting.set(id, { k, args: [size, opts], done }); w.postMessage({ id, size, ...opts }); });
 }
 
-function place() {
+// one drawing at a time, each in its own task: drawing a ribbon is the expensive part (hundreds of lines on a canvas),
+// and all of them in one go blocked the page for 200-300 ms on a desktop. A newer placing stops an older one midway.
+const nextTask = () => new Promise((go) => setTimeout(go, 0));
+let generation = 0;
+async function place() {
   timer = 0;
+  const gen = ++generation;
   if (!allowed()) { layer?.remove(); layer = null; return; }
   if (!layer) {
     layer = document.createElement("div"); layer.className = "g-motifs"; layer.setAttribute("aria-hidden", "true");
@@ -185,24 +217,27 @@ function place() {
   }
   layer.style.height = "0px";
   const vw = document.documentElement.clientWidth, vh = innerHeight, docH = document.documentElement.scrollHeight, light = lightMode();
-  const text = bareText();
+  const text = bareText({ gutter: gutterFor(vw) });
   const key = `${vw}x${docH}:${light}:${text.length}:${Math.round(text.reduce((s, t) => s + t.t, 0) / 50)}`;
   layer.style.height = `${docH}px`;
   if (key === lastKey) return;
-  lastKey = key;
   const seed = [...location.pathname].reduce((s, c) => s * 31 + c.charCodeAt(0), 7) >>> 0;
   const spots = placements({ vw, vh, docH, text, seed });
   const rr = rng(seed + 99), order = [...TONE_NAMES].sort(() => rr() - 0.5);
   layer.textContent = "";
-  spots.forEach((p, n) => {
-    const tone = order[n % order.length], src = sourceFor(light, p.seed, tone);
+  for (const [n, p] of spots.entries()) {
+    await nextTask();
+    if (gen !== generation || !layer) return;
+    const tone = order[n % order.length], src = await sourceFor(light, p.seed, tone);
+    if (gen !== generation || !layer) return;
     const fade = p.side ? "radial-gradient(closest-side at 62% 50%, #000 38%, transparent 100%)" : "radial-gradient(closest-side at 38% 50%, #000 38%, transparent 100%)";
     const cv = document.createElement("canvas");
     cv.width = src.width; cv.height = src.height;
     cv.style.cssText = `position:absolute;left:${p.x}px;top:${p.y}px;width:${p.size}px;height:${p.size}px;-webkit-mask:${fade};mask:${fade}`;
     cv.getContext("2d")?.drawImage(src, 0, 0);
     layer.append(cv);
-  });
+  }
+  lastKey = key;   // only once every ribbon is drawn: an interrupted placing is redone by the one that interrupted it
 }
 
 const soon = (ms = 400) => { clearTimeout(timer); timer = setTimeout(() => ("requestIdleCallback" in window ? requestIdleCallback(place, { timeout: 1200 }) : place()), ms); };
