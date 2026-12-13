@@ -4,7 +4,7 @@ import { readdirSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { CONFIG, at, out, load, save, today, fp, loadLedger, saveLedger } from "./lib.mjs";
 import { splitUnit } from "./shorthand.mjs";
-import { topicsFor, frameworksFor, subjectsInRun, nextTopics, staleLessons } from "./queue.mjs";
+import { topicsFor, frameworksFor, subjectsInRun, nextTopics, staleLessons, lessonLinks } from "./queue.mjs";
 import { mapCandidates } from "./agent.mjs";
 import { loadStore, confirmedTaught } from "./mapstore.mjs";
 import { SPECS } from "../../kit/curriculum/uk.js";
@@ -22,16 +22,6 @@ const TIER_RUNG = { "gates-passed": "gates passed", "ai-verified": "AI-verified"
  * registry yet, so everything there is "not researched"), and requirements by rung for each imported specification.
  * Unknown stays unknown: a subject with no registry row is counted as not researched, never as covered.
  */
-/** every requirement id an existing course lesson is linked to in its course's reqs.js (matcher proposals checked
- * against titles, not coverage): "<framework>:<ref>" strings, read without running the file */
-export function lessonLinks() {
-  const root = out("kit/courses/"), ids = new Set();
-  for (const c of existsSync(root) ? readdirSync(root) : []) {
-    const f = new URL(`${c}/reqs.js`, root); if (!existsSync(f)) continue;
-    for (const m of readFileSync(f, "utf8").matchAll(/"([a-z0-9-]+:[0-9A-Za-z.]+)"/g)) ids.add(m[1]);
-  }
-  return ids;
-}
 export function ladder() {
   const subjects = CONFIG.waves[0].subjects;
   const frameworks = COUNTRIES.map(([iso, name]) => {

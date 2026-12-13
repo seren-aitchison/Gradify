@@ -1180,3 +1180,24 @@ test("review by lesson: existing links grouped by lesson, and one statement's ro
   const clash = mergeLinkRows([{ ...rows[1], decision: "full" }, { ...rows[2], decision: "missing", reviewer: "Someone Else", note: "x" }]);
   assert.equal(clash.length, 2);
 });
+
+test("the queue writes gaps first: topics with requirements no lesson is linked to, most gaps first", async () => {
+  const { writeFileSync, mkdirSync, rmSync, existsSync: ex, readFileSync: rf } = await import("node:fs");
+  const { nextTopics } = await import("../scripts/content/queue.mjs");
+  const f = join(process.env.GRADIFY_OUT, "kit/courses/biology/reqs.js"), before = ex(f) ? rf(f, "utf8") : null;
+  const order = (o) => o.map((t) => t.id);
+  mkdirSync(join(f, ".."), { recursive: true }); writeFileSync(f, "export const REQS = {};\n");
+  try {
+    const base = nextTopics("biology", { limit: 10_000 });
+    // link every requirement of the first queued topic but one, and all of every other topic
+    const [first, ...rest] = base, keep = first.reqs.slice(1).map((r) => r.id).concat(rest.flatMap((t) => t.reqs.map((r) => r.id)));
+    writeFileSync(f, `export const REQS = { "u99-01": { reqs: ${JSON.stringify(keep)} } };\n`);
+    const ordered = nextTopics("biology", { limit: 10_000 });
+    assert.equal(ordered.length, base.length, "nothing is dropped");
+    if (first.reqs.length) assert.equal(ordered[0].id, first.id, "the topic with a gap comes first");
+    // a topic with no gaps keeps document order among the others
+    const doc = topicsFor("aqa-gcse-biology").map((t) => t.id), rank = new Map(doc.map((id, i) => [id, i]));
+    const others = order(ordered).filter((id) => id !== first.id);
+    assert.deepEqual(others, [...others].sort((a, b) => rank.get(a) - rank.get(b)));
+  } finally { if (before === null) rmSync(f, { force: true }); else writeFileSync(f, before); }
+});

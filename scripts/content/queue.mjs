@@ -89,9 +89,27 @@ export const frameworksFor = (subject) => CONFIG.frameworks.filter((id) => SPECS
 export const subjectsInRun = () => waveOrder([...new Set(CONFIG.frameworks.map((id) => SPECS.find((s) => s.id === id)?.subject).filter(Boolean))]);
 
 /** the next topics to work on for a subject: not filed, not blocked (failed in `repairs` runs), document order */
+/** every requirement id an existing course lesson is linked to in its course's reqs.js (matcher proposals checked
+ * against titles, not coverage): "<framework>:<ref>" strings, read without running the file */
+export function lessonLinks() {
+  const root = out("kit/courses/"), ids = new Set();
+  for (const c of existsSync(root) ? readdirSync(root) : []) {
+    const f = new URL(`${c}/reqs.js`, root); if (!existsSync(f)) continue;
+    for (const m of readFileSync(f, "utf8").matchAll(/"([a-z0-9-]+:[0-9A-Za-z.]+)"/g)) ids.add(m[1]);
+  }
+  return ids;
+}
+/**
+ * The next topics to write for a subject: not filed, not blocked, gaps first. A topic with requirements no existing
+ * lesson is even linked to (a course's reqs.js) comes before one whose requirements all have a lesson waiting for a
+ * person to confirm it, most such gaps first, then in document order. Everything is still written in the end (owner,
+ * 26 Nov 2026: a duplicate can be merged later; a hidden gap can't); this only puts the work nothing covers first.
+ */
 export function nextTopics(subject, { limit = CONFIG.topicsPerRun, titles } = {}) {
-  const led = loadLedger(subject), out = [];
-  for (const fw of frameworksFor(subject)) for (const t of topicsFor(fw, { titles })) {
+  const led = loadLedger(subject), out = [], links = lessonLinks();
+  const gaps = (t) => t.reqs.filter((r) => !links.has(r.id)).length;
+  const all = frameworksFor(subject).flatMap((fw) => topicsFor(fw, { titles })).map((t, i) => ({ t, i, g: gaps(t) }));
+  for (const { t } of all.sort((a, b) => (b.g > 0) - (a.g > 0) || b.g - a.g || a.i - b.i)) {
     const e = led.topics[t.id];
     const same = e?.reqHash === reqHash(t);
     // lessons built from inputs that have since changed (brief, prompts, models, template) are rebuilt: their
