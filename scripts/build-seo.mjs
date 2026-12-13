@@ -161,7 +161,10 @@ export function withHeadTags(html, href) {
     [/rel="icon"[^>]*image\/png/, '<link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">'],
   ].filter(([re, tag]) => tag && !re.test(html)).map(([, tag]) => tag);
   if (!want.length) return html;
-  return html.replace(/(\n?)(\s*)<title>[^<]*<\/title>/, (m, nl, sp) => `${m}\n${sp.replace(/^\n/, "") || "  "}<!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->\n${want.map((t) => `${sp.replace(/^\n/, "") || "  "}${t}`).join("\n")}`);
+  // the marker comment goes in once: a page that already has it (from an earlier run) gets the new tags without another
+  const MARK = "<!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->";
+  const marked = html.includes(MARK);
+  return html.replace(/(\n?)(\s*)<title>[^<]*<\/title>/, (m, nl, sp) => `${m}\n${marked ? "" : `${sp.replace(/^\n/, "") || "  "}${MARK}\n`}${want.map((t) => `${sp.replace(/^\n/, "") || "  "}${t}`).join("\n")}`);
 }
 const COURSE_PAGES = new Set(coursePagePaths());
 async function headTagged() {

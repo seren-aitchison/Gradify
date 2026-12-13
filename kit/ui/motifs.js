@@ -28,6 +28,7 @@ export const TONES = {
   red:    { light: ["#e8173a", "#f2457e", "#c4124b", "#ff7a8f", "#d8204a", "#f06a8c"], dark: ["#ff1f45", "#ff4f8b", "#e8173a", "#ff9fb8", "#ff3d7f", "#ffb3c4"] },
 };
 export const TONE_NAMES = Object.keys(TONES);
+export const MIN_WIDTH = 768; // narrower than this, no motifs (kit/core/theme-boot.js doesn't even load this file)
 const MAX = 7;          // at most this many on a page
 const EVERY = 1.7;      // one per this many screen heights, at most
 const TEXT = "h1,h2,h3,h4,h5,h6,p,li,dt,dd,label,blockquote,figcaption,td,th,summary,a,button,small,b,strong,em,span,input,textarea,select";
@@ -159,6 +160,8 @@ const allowed = () => {
   const h = document.documentElement, mq = (q) => window.matchMedia && matchMedia(q).matches;
   if (h.getAttribute("data-a-contrast") === "high" || mq("(prefers-contrast: more)") || mq("(prefers-reduced-transparency: reduce)") || mq("(forced-colors: active)")) return false;
   if (navigator.connection && navigator.connection.saveData) return false;
+  // phones and small tablets: no room at the edges, and placing them costs the most main-thread time there
+  if (mq(`(max-width: ${MIN_WIDTH - 1}px)`)) return false;
   if (h.classList.contains("embed") || document.querySelector("meta[name='gradify-motifs'][content='off']")) return false;
   return true;
 };
@@ -210,7 +213,9 @@ export function mountMotifs() {
   soon(0);
   addEventListener("resize", () => soon(300));
   addEventListener("hashchange", () => soon(700));
-  new MutationObserver(() => soon(900)).observe(document.body, { childList: true, subtree: true });
+  // re-place only when elements were added (a route, a panel), not for every text or attribute change, and at most
+  // every two seconds: each placing measures the page's text, which is the expensive part
+  new MutationObserver((list) => { if (list.some((m) => [...m.addedNodes].some((n) => n.nodeType === 1 && n !== layer))) soon(2000); }).observe(document.body, { childList: true, subtree: true });
   new MutationObserver(() => { lastKey = ""; soon(50); }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "data-a-contrast"] });
   addEventListener("beforeprint", () => layer && (layer.style.display = "none"));
   addEventListener("afterprint", () => layer && (layer.style.display = ""));

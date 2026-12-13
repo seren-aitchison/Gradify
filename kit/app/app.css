@@ -1669,7 +1669,8 @@ body.side-open body.side-open /* phones: set-up's Continue stays in reach at the
 html.onb .lo-side, html.onb .app-bar, html.onb .tabbar, html.onb .sec-screens, html.onb .lo-tabs { display: none !important; }
 html.onb #view { max-width: none; }
 html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with the sidebar */
-.onb-screen { max-width: 880px; margin: 0 auto; padding: 24px 0 140px; display: grid; gap: 28px; }
+/* room at the bottom for the Continue bar (Continue and two skip links), lifted by the cookie banner while it shows */
+.onb-screen { max-width: 880px; margin: 0 auto; padding: 24px 0 calc(190px + var(--gc-h, 0px)); display: grid; gap: 28px; }
 .onb-top { display: flex; align-items: center; gap: 16px; }
 .onb-back { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; color: var(--fg); flex: none; }
 .onb-back svg { width: 24px; height: 24px; }
@@ -1701,7 +1702,10 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
 /* the question as the mascot's speech bubble */
 .onb-say { position: relative; padding: 16px 20px; border-radius: 12px; background: var(--g-tile); color: var(--g-ink); border: 1px solid var(--g-edge); box-shadow: var(--g-shadow); }
 .onb-say::before { content: ""; position: absolute; left: -8px; top: 50%; width: 16px; height: 16px; margin-top: -8px; transform: rotate(45deg); background: inherit; border-left: inherit; border-bottom: inherit; }
-.onb-foot { position: fixed; left: 0; right: 0; bottom: 0; display: grid; justify-items: center; gap: 6px; padding: 16px max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: linear-gradient(transparent, var(--bg, #fff) 35%); }
+.onb-foot { position: fixed; left: 0; right: 0; bottom: var(--gc-h, 0px); display: grid; justify-items: center; gap: 6px; padding: 16px max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: linear-gradient(transparent, var(--bg, #fff) 35%); }
+/* during onboarding nothing else floats over the Continue bar: no quick-tools dock, and no breadcrumb bar with its Pin and
+   ••• menu (there's nothing to pin or rename yet). The cookie banner lifts the bar instead (--gc-h, kit/core/consent.js). */
+html.onb .qd, html.onb .lo-crumbs, body:has(.onb-foot) .qd, body:has(.onb-foot) .lo-crumbs { display: none; }
 .onb-go { width: min(700px, 100%); min-height: 56px; border-radius: 99px; justify-content: center; font-size: 17px; }
 .onb-go:disabled { opacity: .4; cursor: not-allowed; }
 .onb-skip { background: none; border: 0; color: var(--mute, #5b6478); font: inherit; font-size: 14px; min-height: 40px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }

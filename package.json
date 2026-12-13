@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "pretest": "node -e \"require('fs').existsSync('node_modules')||(console.error('Run npm ci first: the tests need the dev dependencies (PGlite, bcryptjs).'),process.exit(1))\"",
     "test": "node --test tests/*.mjs",
     "a11y": "node scripts/a11y/learn.cjs",
     "eval": "node scripts/eval-notes.mjs",
