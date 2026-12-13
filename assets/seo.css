@@ -710,25 +710,25 @@ main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: 72ch; 
 main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .unit-nav, .related) { max-width: var(--ll-measure, 46rem); }
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: var(--ll-measure, 46rem); }
 /* exam practice on the free lesson pages (scripts/seo/lessons.mjs) */
-main.seo .lesson-page .exambank > li::before { content: none !important; }
-main.seo .lesson-page .ex-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 8px; }
-main.seo .lesson-page .ex-marks { display: inline-flex; align-items: center; min-height: 26px; padding: 0 10px; border-radius: 980px; font-size: 13px; font-weight: 750; color: var(--bg); background: var(--fg); }
-main.seo .lesson-page .ex-cmd { font-size: 14px; color: rgba(var(--ink-rgb), .78); }
-main.seo .lesson-page .ex-cmd b { display: inline; color: var(--fg); font-size: 14px; }
-main.seo .lesson-page .exambank details > :not(summary) { margin: 6px 0 0; }
-main.seo .lesson-page .exambank details[open] { padding: 12px 14px 10px; margin-top: 10px; border-radius: 12px; background: var(--lp-panel, #f2f2f4); }
-main.seo .lesson-page .exambank details[open] > summary { margin-bottom: 4px; }
-main.seo .lesson-page .ex-k { font-size: 13px !important; font-weight: 650; color: rgba(var(--ink-rgb), .74); margin-top: 12px !important; }
-main.seo .lesson-page .ex-points li { font-weight: 600; }
-main.seo .lesson-page .ex-prov { font-size: 12.5px !important; color: rgba(var(--ink-rgb), .7); }
-main.seo .lesson-page .exambank details > p:not(.ex-k):not(.ex-prov) { padding: 0; background: none; }
-main.seo .lesson-page .exambank details > p { background: none !important; padding: 0 !important; border-radius: 0 !important; }
+main.seo .lesson-page .exambank > li::before, main.seo .topic-exam .exambank > li::before { content: none !important; }
+main.seo .lesson-page .ex-meta, main.seo .topic-exam .ex-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 8px; }
+main.seo .lesson-page .ex-marks, main.seo .topic-exam .ex-marks { display: inline-flex; align-items: center; min-height: 26px; padding: 0 10px; border-radius: 980px; font-size: 13px; font-weight: 750; color: var(--bg); background: var(--fg); }
+main.seo .lesson-page .ex-cmd, main.seo .topic-exam .ex-cmd { font-size: 14px; color: rgba(var(--ink-rgb), .78); }
+main.seo .lesson-page .ex-cmd b, main.seo .topic-exam .ex-cmd b { display: inline; color: var(--fg); font-size: 14px; }
+main.seo .lesson-page .exambank details > :not(summary), main.seo .topic-exam .exambank details > :not(summary) { margin: 6px 0 0; }
+main.seo .lesson-page .exambank details[open], main.seo .topic-exam .exambank details[open] { padding: 12px 14px 10px; margin-top: 10px; border-radius: 12px; background: var(--lp-panel, #f2f2f4); }
+main.seo .lesson-page .exambank details[open] > summary, main.seo .topic-exam .exambank details[open] > summary { margin-bottom: 4px; }
+main.seo .lesson-page .ex-k, main.seo .topic-exam .ex-k { font-size: 13px !important; font-weight: 650; color: rgba(var(--ink-rgb), .74); margin-top: 12px !important; }
+main.seo .lesson-page .ex-points li, main.seo .topic-exam .ex-points li { font-weight: 600; }
+main.seo .lesson-page .ex-prov, main.seo .topic-exam .ex-prov { font-size: 12.5px !important; color: rgba(var(--ink-rgb), .7); }
+main.seo .lesson-page .exambank details > p:not(.ex-k):not(.ex-prov), main.seo .topic-exam .exambank details > p:not(.ex-k):not(.ex-prov) { padding: 0; background: none; }
+main.seo .lesson-page .exambank details > p, main.seo .topic-exam .exambank details > p { background: none !important; padding: 0 !important; border-radius: 0 !important; }
 /* one exam question card on both pages: the answer box before the scheme, no arrows on the open scheme, a link to mark it */
-main.seo .lesson-page .exambank details > summary::after { content: none !important; }
-main.seo .lesson-page .ex-text { display: block; width: 100%; margin: 12px 0 0; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(var(--ink-rgb), .22); background: var(--bg); color: var(--fg); font: 15.5px/1.5 var(--sans, inherit); resize: vertical; }
-main.seo .lesson-page .ex-text:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
-main.seo .lesson-page .ex-link { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; }
-main.seo .lesson-page .ex-try { display: inline-flex; margin-top: 12px; font-size: 14.5px; font-weight: 650; color: var(--accent); }
+main.seo .lesson-page .exambank details > summary::after, main.seo .topic-exam .exambank details > summary::after { content: none !important; }
+main.seo .lesson-page .ex-text, main.seo .topic-exam .ex-text { display: block; width: 100%; margin: 12px 0 0; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(var(--ink-rgb), .22); background: var(--bg); color: var(--fg); font: 15.5px/1.5 var(--sans, inherit); resize: vertical; }
+main.seo .lesson-page .ex-text:focus-visible, main.seo .topic-exam .ex-text:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
+main.seo .lesson-page .ex-link, main.seo .topic-exam .ex-link { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; }
+main.seo .lesson-page .ex-try, main.seo .topic-exam .ex-try { display: inline-flex; margin-top: 12px; font-size: 14.5px; font-weight: 650; color: var(--accent); }
 /* full width again (lesson-layout.css "the look, restored") */
 main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .lesson-exam, .unit-nav, .related) { max-width: none; }
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: none; }
@@ -868,3 +868,14 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 [data-verified-join] select { font: inherit; color: var(--fg); background: var(--inset); border: 1px solid var(--line-strong); border-radius: 10px; padding: 10px 12px; flex: 1 1 180px; }
 [data-verified-join] .optin-row + .optin-row { margin-top: 8px; }
 .table-scroll { overflow-x: auto; }
+
+/* who checked this lesson and when (data/quality/checks.json), how lessons are checked, and reporting a mistake */
+.lesson-check { margin: 28px 0 0; font-size: 14px; color: var(--mute, #6b6b75); }
+.lesson-check a { color: inherit; font-weight: 600; }
+.lesson-checked { color: var(--fg, #151826); font-weight: 600; }
+
+/* about.html: the founder's own note */
+.founder-note { margin: 12px 0 0; padding: 16px 20px; border-left: 3px solid var(--accent, #4641ff); background: var(--group, rgba(127,127,127,.06)); border-radius: 0 12px 12px 0; }
+.founder-note p { margin: 0 0 10px; line-height: 1.6; }
+.founder-note .founder-sig { margin: 0; font-weight: 600; color: var(--mute, #6b6b75); }
+main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7); }

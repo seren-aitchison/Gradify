@@ -2051,7 +2051,7 @@ export function mountCourse(root, cfg) {
     main.querySelector("[data-done]")?.addEventListener("click", async (e) => {
       if (S.done[id]) return;
       if (untried(F.prove.map((q) => N.items[q.n].key), S.attempts, id).length) { location.hash = href(steps.findIndex((x) => x.kind === "prove")); return; }
-      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); flowSignal({ k: "learn", coursePath, lesson: id });
+      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); import("../ui/rate-prompt.js").then((m) => m.noteLessonDone()).catch(() => {}); flowSignal({ k: "learn", coursePath, lesson: id });
       ledger({ event: "lesson_completed", concept: `${cfg.slug}:${id}`, source: "course", detail: { mode: "learn", seconds: Math.round((lt.current()?.ms || 0) / 1000) + (S.time?.[id]?.s || 0) } });
       await award(XP.lesson, "lesson", id, `${cfg.name}: ${l.title}`); shareProgress(l);
       e.currentTarget.remove(); viewStep(id, n);
@@ -2345,7 +2345,7 @@ export function mountCourse(root, cfg) {
         q?.closest(".co-qn")?.scrollIntoView({ behavior: "smooth", block: "center" }); q?.querySelector("input, button")?.focus({ preventScroll: true });
         return;
       }
-      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); flowSignal({ k: "learn", coursePath, lesson: id });
+      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); import("../ui/rate-prompt.js").then((m) => m.noteLessonDone()).catch(() => {}); flowSignal({ k: "learn", coursePath, lesson: id });
       // put into the plan from its ••• menu: the plan block is ticked off too
       for (const b of scheduledFor(lessonRes(l).rid)) store().then(async (st) => { const blk = (await st.listBlocks(b.day, b.day)).find((x) => x.id === b.id); if (blk && !blk.done) { await st.saveBlock({ ...blk, done: true }); toast("Ticked off in your plan too.", { key: "plan-tick", icon: "check" }); } if (!blk) unschedule(b.id); }).catch(() => {});
       ledger({ event: "lesson_completed", concept: `${cfg.slug}:${id}`, source: "course", detail: { seconds: Math.round((lt.current()?.ms || 0) / 1000) + (S.time?.[id]?.s || 0) } }); e.currentTarget.disabled = true; e.currentTarget.querySelector("span").textContent = "Completed ✓";

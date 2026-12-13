@@ -12,6 +12,7 @@ import { qualPhrase, firstFit, contents, titleCase, caseName } from "./serp.mjs"
 import { parseNotes, lessonHtml, lessonFrame, lessonText, inline } from "../../kit/course/notes.js";
 import { COMMANDS } from "../../kit/assess/types.js";
 import { courses as courseData, termIndex, termKey } from "./programmatic.mjs";
+import { checkFor, checkLine, reportHref } from "../../kit/data/checks.js";
 
 const root = new URL("../../", import.meta.url);
 // course slug → units in the pilot (a spread of content: diagrams and structures, equations and worked examples,
@@ -94,6 +95,8 @@ export function questionsFor(L, skip = new Set()) {
 
 export async function lessonPages() {
   const diagrams = await json("kit/diagrams/manifest.json"), cat = (await json("kit/api/v1/catalogue.json")).courses, pages = [];
+  // who checked each unit, and when (data/quality/checks.json, scripts/record-check.mjs); a page says so only with a record
+  const checks = await json("data/quality/checks.json");
   // the key-term pages (terms/…), so each lesson links the terms it teaches
   const TERMS = termIndex(await courseData());
   for (const [slug, unitIds] of Object.entries(PILOT)) {
@@ -132,6 +135,7 @@ export async function lessonPages() {
     ${mcq.length ? `<section><h2>Check your understanding</h2><ol class="qbank">${mcq.map((m) => `<li><b>${inline(m.q)}</b><ul class="opts">${[m.right, ...m.wrong].sort((a, b) => a.localeCompare(b)).map((o) => `<li>${inline(o)}</li>`).join("")}</ul><details><summary>Show the answer</summary><p><b>${inline(m.right)}.</b> ${inline(m.why || "")}</p></details></li>`).join("")}</ol></section>` : ""}
     ${exam.length ? `<section class="lesson-exam"><h2 id="exam-practice">Exam practice</h2><p>Write your answer as you would in the exam, then open the mark scheme and count the points you made.</p><ol class="qbank exambank">${exam.map((q) => `<li><p class="ex-meta"><span class="ex-marks">${q.marks} mark${q.marks === 1 ? "" : "s"}</span>${q.command ? `<span class="ex-cmd"><b>${esc(q.command)}</b> ${esc(COMMANDS[q.command.toLowerCase()])}</span>` : ""}</p><b>${inline(q.q)}</b><label class="sr-only" for="ex-${meta.id}-${q.id || q.marks}">Your answer</label><textarea class="ex-text" id="ex-${meta.id}-${q.id || q.marks}" rows="4" placeholder="Write your answer first, then open the mark scheme."></textarea><details><summary>Show the mark scheme</summary><p class="ex-k">One mark for each point, up to ${q.marks}${q.links?.length ? "; full marks need the linking point" : ""}:</p><ul class="ex-points">${q.points.map((p, i) => `<li>${inline(p)}${q.links?.includes(i) ? ` <em class="ex-link">linking mark</em>` : ""}</li>`).join("")}</ul><p class="ex-k">Model answer</p><p>${inline(q.model)}</p>${q.lost.length ? `<p class="ex-k">How marks are lost</p><ul>${q.lost.map((x) => `<li>${inline(x)}</li>`).join("")}</ul>` : ""}<p class="ex-prov">Written by Gradify${q.checked ? ` · checked by ${esc(q.checked)}` : " · not yet checked by a teacher"}</p></details><a class="ex-try" href="${c.page}#/lesson/${meta.id}/co-exam">Try it with marking <span aria-hidden="true">→</span></a></li>`).join("")}</ol></section>` : ""}
     ${frame(f.refs)}
+    ${(() => { const chk = checkFor(checks, slug, uid); return `<p class="lesson-check">${chk ? `<span class="lesson-checked">${esc(checkLine(chk))}</span> · ` : ""}<a href="/quality.html">How lessons are checked</a> · <a href="${esc(reportHref(meta.title, `https://getgradify.com/lessons/${slug}/${meta.id}/`))}">Report a mistake</a></p>`; })()}
     <nav class="unit-nav" aria-label="Previous and next lessons">${prev ? `<a href="/lessons/${slug}/${prev.id}/">← ${esc(prev.title)}</a>` : `<a href="/topics/${slug}/${uid}/">← ${esc(unit.title)} overview</a>`}${next ? `<a href="/lessons/${slug}/${next.id}/">Next: ${esc(next.title)} →</a>` : `<a href="${c.page}">Back to the ${esc(api.name)} course →</a>`}</nav>
     ${(() => { const linked = [...new Map(L.terms.map(([t]) => [termKey(t), TERMS.get(termKey(t))]).filter(([, e]) => e?.indexed)).values()].slice(0, 12); return linked.length ? `<section class="related" aria-label="Key terms in this lesson"><h2>Key terms in this lesson</h2><ul class="cards">${linked.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul></section>` : ""; })()}
     ${related("Keep going", [[`topics/${slug}/${uid}/`, `${unit.title}: topic overview`, "key terms, a quick quiz and a mind map"], [`${c.page.slice(1)}`, `The ${api.name} course`, `${api.site}, free`], [`topics/${slug}/`, `All ${api.name} topics`, ""]])}

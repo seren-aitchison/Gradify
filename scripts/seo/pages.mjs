@@ -12,7 +12,14 @@ import { ALTS } from "./guides2.mjs";
 
 const U = "2026-11-23";
 // the founder's own words for the About page, and their LinkedIn profile (also the Person's sameAs). Empty = not shown.
-export const FOUNDER = { bio: "", linkedin: "" };
+// story: the founder's own words for about.html, as Seren wrote them (December 2026); edit only with Seren
+export const FOUNDER = {
+  bio: "", linkedin: "",
+  story: [
+    "I studied Medicinal Chemistry and built Gradify because students shouldn't have to guess whether revision material actually matches their specification or waste hours piecing scattered notes together.",
+    "Every qualification only goes live once its lessons are checked against the official specification, with a clear path from free core learning into structured practice and spaced recall. When something needs fixing or updating, I check it personally and make sure accuracy stays ahead of hype.",
+  ],
+};
 
 // ---------- comparisons: honest, table first, saying where the other tool wins ----------
 export const COMPARE = [
@@ -127,7 +134,7 @@ export function aboutPages() {
     schema: [{ "@type": "AboutPage", name: "About Gradify", about: { "@id": "https://getgradify.com/#org" } }, ORG, founderNode(FOUNDER)],
     body: `<h1>About Gradify</h1><p class="answer">Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules your revision with spaced repetition. It also has free courses in more than 30 subjects, from GCSE to postgraduate study.</p>
     <h2>Why we built it</h2><p>Students spend hours making study material and then revise it the least effective way: re-reading. AI tools can make cards in seconds, but they invent things that aren't in your course. Gradify does the making for you and shows you the evidence for every card, so you can trust what you revise and spend your time on recall.</p>
-    <h2>Who builds Gradify</h2><p>Gradify was started by <b>Seren Aitchison</b> and is built by a small team in the UK. The same team makes BioFrontier, Eirova, Erya and Vizeon.</p>${FOUNDER.bio ? `<p>${esc(FOUNDER.bio)}</p>` : ""}${FOUNDER.linkedin ? `<p><a href="${esc(FOUNDER.linkedin)}" rel="me noopener">Seren on LinkedIn</a></p>` : ""}
+    <h2>Who builds Gradify</h2><p>Gradify was started by <b>Seren Aitchison</b> and is built by a small team in the UK. The same team makes BioFrontier, Eirova, Erya and Vizeon.</p>${FOUNDER.bio ? `<p>${esc(FOUNDER.bio)}</p>` : ""}${FOUNDER.story?.length ? `<h2 id="from-the-founder">From the founder</h2><blockquote class="founder-note">${FOUNDER.story.map((t) => `<p>${esc(t)}</p>`).join("")}<p class="founder-sig">Seren Aitchison, founder</p></blockquote>` : ""}${FOUNDER.linkedin ? `<p><a href="${esc(FOUNDER.linkedin)}" rel="me noopener">Seren on LinkedIn</a></p>` : ""}
     <h2>Checked, not generated</h2><p>That's the line we hold ourselves to. Plenty of tools can generate study material; the hard part is knowing it's right. So nothing in Gradify asks for your trust on its own say-so: a card shows the line of your notes it came from, a lesson shows the specification point it teaches, and a reference page shows the document it was taken from. When we can't show the evidence, we say so.</p>
     <h2>How lessons and cards are checked</h2><ul><li>Every flashcard made from your notes links to the line it came from; cards that don't fully match are marked <em>to check</em>.</li><li>Every course lesson is audited on nine dimensions of teaching quality on every change: see <a href="/quality.html">Quality and coverage</a>.</li><li>A course is <a href="/verified/">Verified</a> only when a qualified expert has signed off every unit. That page shows where every course is, counted from our files.</li><li>We only claim to cover a qualification after checking it against the official specification, outcome by outcome.</li><li><b>Exam and reference pages.</b> Exam dates, paper formats, formula sheets and UCAS points come from the exam boards, JCQ, Ofqual, GOV.UK, UCAS and College Board. Science data such as atomic weights comes from IUPAC's CIAAW and PubChem. Each page links to the documents it uses and shows when it was last updated. Where a board's own document is the only reliable source, we link to it rather than copy it. If you find an error, email <a href="mailto:hello@getgradify.com">hello@getgradify.com</a> and we'll correct it.</li></ul>
     <h2>Contact</h2><p><a href="mailto:hello@getgradify.com">hello@getgradify.com</a>. Every message is read.</p>`,
