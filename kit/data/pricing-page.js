@@ -3,8 +3,10 @@
 // compare.js. scripts/build-pricing.mjs writes these into pricing.html, so they're in the page before any script runs
 // (nothing moves as it loads, and search and AI crawlers read them); tests/pricing-page.test.mjs keeps them current.
 //
-//   pricingParts()   { "plus-amt", "pro-amt", free, plus, pro, missing, allow, faq }: an HTML string for each marker
-import { PLAN_PRICES, AI_ALLOWANCES, uses } from "./billing.js";
+//   pricingParts()    { "plus-amt", "pro-amt", free, plus, pro, missing, allow, faq }: an HTML string for each marker
+//   pricingSchema()   the page's JSON-LD: Gradify as a Product (and SoftwareApplication) with an Offer for each plan
+//                     you can buy today (Free, Pro once PLUS_ON_SALE, Ultra only once PRO_ON_SALE)
+import { PLAN_PRICES, AI_ALLOWANCES, PLUS_ON_SALE, PRO_ON_SALE, uses } from "./billing.js";
 import { withoutPro } from "./compare.js";
 import { FREE } from "./limits.js";
 import { pounds } from "./plan.js";
@@ -56,5 +58,25 @@ export function pricingParts() {
     missing: withoutPro().map(([what, free, pro]) => `<tr><th scope="row">${esc(what)}</th><td>${esc(free)}</td><td>${esc(pro)}</td></tr>`).join(""),
     allow: AI_ALLOWANCES.map((a) => `<tr><th scope="row">${esc(a.label)}</th><td class="n">${a.free}</td><td class="n">${a.free}</td><td class="n">${a.pro}</td></tr>`).join(""),
     faq: FAQ().map(([q, a]) => `<details class="glass"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join(""),
+  };
+}
+
+const SITE = "https://getgradify.com";
+/** The structured data for pricing.html: only plans on sale, at their real prices (tests/trust-surface.test.mjs). */
+export function pricingSchema() {
+  const offer = (name, pence, description, monthly) => ({
+    "@type": "Offer", name, price: (pence / 100).toFixed(pence ? 2 : 0), priceCurrency: "GBP", availability: "https://schema.org/InStock",
+    url: `${SITE}/pricing.html`, seller: { "@id": `${SITE}/#org` },
+    ...(monthly ? { priceSpecification: { "@type": "UnitPriceSpecification", price: (pence / 100).toFixed(2), priceCurrency: "GBP", valueAddedTaxIncluded: true, billingDuration: "P1M", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } } } : {}),
+    description,
+  });
+  const offers = [offer("Free", 0, "Flashcards and mind maps from your notes, spaced-repetition revision and every course, free with no card.")];
+  if (PLUS_ON_SALE) offers.push(offer("Gradify Pro", PLAN_PRICES.plus.month, "Gradify organises, optimises and manages your learning. Cancel any time.", true));
+  if (PRO_ON_SALE) offers.push(offer("Gradify Ultra", PLAN_PRICES.pro.month, "Everything in Gradify Pro, with Gradify AI. Cancel any time.", true));
+  return {
+    "@context": "https://schema.org", "@type": ["Product", "SoftwareApplication"], "@id": `${SITE}/pricing.html#app`,
+    name: "Gradify", description: "Exam-board courses checked against the official specification, with flashcards, mind maps and spaced-repetition revision.",
+    url: `${SITE}/app.html`, image: `${SITE}/assets/og.png`, brand: { "@type": "Brand", name: "Gradify" },
+    applicationCategory: "EducationalApplication", operatingSystem: "Web", publisher: { "@id": `${SITE}/#org` }, offers,
   };
 }

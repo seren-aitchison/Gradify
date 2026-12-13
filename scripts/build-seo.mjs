@@ -22,6 +22,7 @@ import { comparePages, COMPARE, glossaryPages, TERMS, templatePages, TEMPLATES, 
 import { programmaticPages, courses as courseData } from "./seo/programmatic.mjs";
 import { coursePageOutputs, coursePagePaths } from "./seo/coursepages.mjs";
 import { lessonPages } from "./seo/lessons.mjs";
+import { prerenderLesson } from "./seo/prerender-lesson.mjs";
 import { TOOLS2, tools2Pages } from "./seo/tools2.mjs";
 import { CHECKLISTS, checklistPages } from "./seo/checklists.mjs";
 import { GUIDES2, GROUPS, VS, ALTS, guides2Pages } from "./seo/guides2.mjs";
@@ -263,6 +264,8 @@ export async function outputs() {
   }
   for (const [p, html] of files) if (p.endsWith(".html") && html.includes("<main")) files.set(p, headingIds(html));
   for (const [p, html] of files) if (/^(guides|topics|vs|checklists|terms|compare)\/.+\.html$/.test(p) && !html.startsWith("<!doctype html>\n<html lang=\"en-GB\"><head><meta charset")) files.set(p, autoLink(html, `/${p.replace(/index\.html$/, "")}`));
+  // revision-note lessons arrive folded and laid out, as the browser would leave them, so nothing moves as they load
+  for (const [p, html] of files) if (/^lessons\/.+\/index\.html$/.test(p)) files.set(p, await prerenderLesson(html));
   // each page lists the modules it loads, like every other page (scripts/preload-modules.mjs)
   for (const [p, html] of files) if (p.endsWith(".html")) files.set(p, withPreloads(fileURLToPath(new URL(p, root)), html));
   for (const [from, to, name] of FEATURE_MOVES) files.set(`features/${from}/index.html`, movedPage(to, name));

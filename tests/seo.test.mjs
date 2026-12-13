@@ -67,10 +67,11 @@ test("pilot lesson pages: the lesson's own notes, one h1, canonical to itself, o
   assert.deepEqual(Object.keys(PILOT), ["biology", "chemistry", "law"]);
   for (const [p, h] of pages) {
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, p);
-    assert.match(h, /class="lesson-notes"><section/, `${p}: notes rendered`);
+    assert.match(h, /class="lesson-notes">(?:<div class="ll-box ll-callbox ll-bigidea">[\s\S]*?)?<section/, `${p}: notes rendered`);
     assert.match(h, /Open this lesson in the course/, p);
   }
-  assert.match(files.get("lessons/biology/u02-04/index.html"), /<img src="\/kit\/diagrams\/svg\/bio-animal-cell\.wide\.svg" alt="[^"]{20,}"/);
+  // drawn inline when the page is built (both widths), described for screen readers
+  assert.match(files.get("lessons/biology/u02-04/index.html"), /<figure class="lesson-dg" data-src="\/kit\/diagrams\/svg\/bio-animal-cell\.wide\.svg"><div class="ll-figbody"><svg [^>]*role="img" aria-label="[^"]{20,}"/);
   assert.ok(pages.filter(([, h]) => /noindex/.test(h)).length <= 3, "the quality floor only catches the odd short lesson");
   assert.match(files.get("scigradify/biology/index.html"), /href="\/lessons\/biology\/u02-04\/"/);
   assert.ok(MIN_WORDS >= 200);
@@ -412,7 +413,8 @@ test("lesson pages answer questions the way students ask them, each a heading wi
     pages++;
     const sec = html.match(/<section class="lesson-qa">([\s\S]*?)<\/section>/)?.[1];
     assert.ok(sec, `${path}: a "Questions this page answers" section`);
-    const qs = [...sec.matchAll(/<h3 id="([^"]+)">([^<]+)<\/h3><p>/g)];
+    // as built: each question a fold you open (scripts/seo/prerender-lesson.mjs), its answer inside it
+    const qs = [...sec.matchAll(/<details class="lp-fold" id="([^"]+)"><summary><span class="lp-ft"><b>([^<]+)<\/b><\/span>[\s\S]*?<div class="lp-fb"><p>/g)];
     assert.ok(qs.length >= 3, `${path}: at least three questions, each with its answer`);
     assert.equal(new Set(qs.map((m) => m[1])).size, qs.length, `${path}: each question has its own anchor`);
     for (const [, , q] of qs) assert.doesNotMatch(q, /^What is (a |the )?[A-Z][a-z]+\?$|“[A-Z][a-z]+” mean/, `${path}: "${q}" reads as a student would type it`);
@@ -420,7 +422,7 @@ test("lesson pages answer questions the way students ask them, each a heading wi
   }
   assert.ok(pages >= 80 && total >= 500, `${pages} lesson pages, ${total} questions`);
   const law = files.get("lessons/law/u01-12/index.html");
-  assert.match(law, /<h3 id="q-what-happened-in-pepper-v-hart">What happened in Pepper v Hart\?<\/h3>/);
+  assert.match(law, /<details class="lp-fold" id="q-what-happened-in-pepper-v-hart"><summary><span class="lp-ft"><b>What happened in Pepper v Hart\?<\/b>/);
   assert.match(files.get("lessons/biology/u02-04/index.html"), /<li id="lysosomes"><b>Lysosomes<\/b>/);
 });
 

@@ -4,7 +4,7 @@
 //   node scripts/build-pricing.mjs --check   exit 1 if pricing.html is out of date (tests/pricing-page.test.mjs runs the same check)
 // Run it after changing a price, a Free limit, an allowance or the plan lists.
 import { readFileSync, writeFileSync } from "node:fs";
-import { pricingParts } from "../kit/data/pricing-page.js";
+import { pricingParts, pricingSchema } from "../kit/data/pricing-page.js";
 
 const file = new URL("../pricing.html", import.meta.url);
 
@@ -15,7 +15,10 @@ export function buildPricing(html = readFileSync(file, "utf8")) {
     if (!re.test(html)) throw new Error(`pricing.html has no <!-- pricing:${name} --> marker`);
     html = html.replace(re, (m, open, close) => `${open}${part}${close}`);
   }
-  return html;
+  // the structured data, from the same prices and on-sale switches
+  const ld = /(<script type="application\/ld\+json" data-pricing-schema>)[\s\S]*?(<\/script>)/;
+  if (!ld.test(html)) throw new Error("pricing.html has no <script data-pricing-schema>");
+  return html.replace(ld, (m, open, close) => `${open}${JSON.stringify(pricingSchema()).replace(/</g, "\\u003c")}${close}`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
