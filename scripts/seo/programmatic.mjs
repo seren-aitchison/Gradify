@@ -370,6 +370,15 @@ export function termDesc(name, def, courseNames = []) {
   ], 155);
   return fit.length <= 155 ? fit : fitDesc(`${N}: ${d}.`);
 }
+// a page with hand-written depth (scripts/seo/term-extras*.mjs) leads its snippet with the plain-English definition and
+// says what's on the page that a dictionary doesn't have: a worked example, the common mistake and what exams ask
+export function termDepthDesc(name, x, def, courseNames = []) {
+  if (!x?.example || !x.mistake) return termDesc(name, def, courseNames);
+  const lead = String(x.lead || "").trim(), N = titleCase(name), d = String(def).trim().replace(/\.+$/, "");
+  const tails = ["With a worked example, the common mistake and exam tips.", "With an example, the common mistake and exam tips.", "With an example and exam tips.", "With examples."];
+  const fit = firstFit([...(lead ? tails.map((t) => `${lead} ${t}`) : []), ...(d ? tails.map((t) => `${N}: ${d}. ${t}`) : []), ...(lead ? [lead] : [])], 155);
+  return fit && fit.length <= 155 && fit.length >= 70 ? fit : termDesc(name, def, courseNames);
+}
 // straight after the definition: the lesson the term comes from, so a searcher who wants more than a definition can
 // start revising it in one tap (search visitors land on term pages far more than on any other page type)
 // a term that's calculated has its free calculator one tap away (only where the term's meaning matches the tool)
@@ -397,8 +406,8 @@ function termPage(e, terms) {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
-    title: S.title || X.title || termTitle(name, first.d),
-    description: S.desc || X.desc || termDesc(name, first.d, courseNames),
+    title: S.title || X.title || termTitle(name, new RegExp(`^(an?) ${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")} (is|was|means|describes)\\b`, "i").test(X.lead || "") ? X.lead : first.d),
+    description: S.desc || X.desc || termDepthDesc(name, X, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
     body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
