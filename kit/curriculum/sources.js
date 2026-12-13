@@ -40,6 +40,12 @@ export const SOURCES = [
   openstax("microbiology", "Microbiology", "by-nc-sa"),
   openstax("biology", "Biology (1st edition, retired)", "by", { note: "Retired by OpenStax in favour of Biology 2e, so some content may be out of date: check facts against a current source too.", hold: FIRST_EDITION_HOLD }),
   openstax("chemistry-2e", "Chemistry 2e", "by-nc-sa"),
+  // physics (checked in OpenStax's catalogue on 13 Dec 2026)
+  openstax("university-physics-volume-1", "University Physics Volume 1", "by-nc-sa"),
+  openstax("university-physics-volume-2", "University Physics Volume 2", "by-nc-sa"),
+  openstax("university-physics-volume-3", "University Physics Volume 3", "by-nc-sa"),
+  openstax("college-physics-2e", "College Physics 2e", "by-nc-sa"),
+  openstax("physics", "Physics", "by", { note: "A high-school text, live. Adaptable under CC BY 4.0 once a named person confirms the licence; facts-only until then." }),
   openstax("chemistry", "Chemistry (1st edition, retired)", "by", { note: "Retired by OpenStax in favour of Chemistry 2e: check facts against a current source too.", hold: FIRST_EDITION_HOLD }),
   {
     id: "ncbi-bookshelf", title: "NCBI Bookshelf", owner: "National Library of Medicine (NCBI)", urls: ["https://www.ncbi.nlm.nih.gov/books"],
@@ -47,6 +53,27 @@ export const SOURCES = [
     licence: { name: "Varies by publication", url: "https://www.ncbi.nlm.nih.gov/books/about/copyright/", text: null, checkedOn: null },
     confirmedBy: null, confirmedOn: null,
     note: "Each book on Bookshelf has its own copyright and licence. The copyright page could not be read from the engine's environment (it returns a reCAPTCHA to automated requests), so this row stays facts-only until a person checks it. Promote a single book to its own row only after checking that book's licence.",
+  },
+  {
+    id: "teach-computing", title: "Teach Computing (National Centre for Computing Education)", owner: "National Centre for Computing Education", urls: ["https://teachcomputing.org"],
+    use: "adapt", commercial: true, text: true, figures: false,
+    licence: { name: "Open Government Licence v3.0", url: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", text: "\"The teaching resources accessed via the website are published under the Open Government License v 3\" (Teach Computing, terms and conditions, section 4). The same page says licence references are \"a guide only\", so check each resource's own licence before adapting it.", checkedOn: "2026-12-13" },
+    confirmedBy: null, confirmedOn: null, evidence: "https://teachcomputing.org/terms-conditions",
+    note: "Facts-only until a named person confirms the licence for the resources used. Isaac Computer Science was considered too, but its licence page couldn't be read from the engine's environment, so it isn't listed.",
+  },
+  {
+    id: "nasa", title: "NASA (nasa.gov and NASA Science)", owner: "NASA", urls: ["https://www.nasa.gov", "https://science.nasa.gov"],
+    use: "adapt", commercial: true, text: true, figures: false,
+    licence: { name: "US government work: generally not subject to copyright in the United States", url: "https://www.nasa.gov/nasa-brand-center/images-and-media/", text: "\"NASA content – images, audio, video, and media files used in the rendition of 3-dimensional models […] – generally are not subject to copyright in the United States\"; \"The NASA Insignia, Logotype, identifiers, and imagery are not in the public domain\" (NASA Images and Media Usage Guidelines).", checkedOn: "2026-12-13" },
+    confirmedBy: null, confirmedOn: null,
+    note: "Facts-only until a named person confirms it. Material on NASA sites that belongs to someone else (partners, universities, JPL's Caltech pages) keeps its own rights, and logos are never reusable, so figures are not assumed reusable.",
+  },
+  {
+    id: "iop", title: "Institute of Physics", owner: "Institute of Physics", urls: ["https://www.iop.org", "https://spark.iop.org"],
+    use: "facts-only", commercial: false, text: false, figures: false,
+    licence: { name: "IOP copyright (reproduction for non-commercial purposes only)", url: "https://www.iop.org/copyright", text: "\"reasonable amounts of IOP copyright-protected material (other than logos) may be reproduced […] for the purposes of research for a non commercial purpose or for private study […] Any other proposed use of IOP material will be subject to a copyright licence available from IOP. Systematic downloading of files is prohibited.\" (IOP copyright statement, updated 11 January 2021)", checkedOn: "2026-12-13" },
+    confirmedBy: null, confirmedOn: null,
+    note: "Use only to check facts, a page at a time (no systematic downloading). IOPSpark (spark.iop.org) refuses automated requests, so in practice researchers can open only www.iop.org pages.",
   },
   {
     id: "bbc-bitesize", title: "BBC Bitesize", owner: "BBC", urls: ["https://www.bbc.co.uk/bitesize"],

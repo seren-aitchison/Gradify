@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-13",
  "ladder": {
   "frameworks": [
    {
@@ -517,10 +517,40 @@
     "published": 253,
     "needs update": 0
    }
+  },
+  "linked": {
+   "aqa-gcse-biology": 0,
+   "aqa-gcse-chemistry": 0,
+   "aqa-a-level-chemistry": 0,
+   "aqa-a-level-accounting": 323,
+   "aqa-gcse-art-and-design": 304,
+   "aqa-a-level-art-and-design": 186,
+   "aqa-gcse-business": 392,
+   "aqa-gcse-computer-science": 214,
+   "aqa-gcse-design-and-technology": 351,
+   "aqa-a-level-design-and-technology": 467,
+   "aqa-a-level-environmental-science": 1441,
+   "aqa-gcse-engineering": 332,
+   "aqa-gcse-english-literature": 28,
+   "aqa-gcse-history": 352,
+   "aqa-a-level-law": 184,
+   "aqa-gcse-music": 251,
+   "aqa-gcse-psychology": 76,
+   "aqa-gcse-sociology": 189,
+   "aqa-gcse-physical-education": 496,
+   "aqa-a-level-physical-education": 138,
+   "aqa-gcse-spanish": 178,
+   "aqa-a-level-spanish": 128,
+   "aqa-gcse-food-preparation-and-nutrition": 126,
+   "aqa-gcse-maths": 97,
+   "aqa-a-level-maths": 105,
+   "aqa-gcse-physics": 372,
+   "aqa-a-level-physics": 462,
+   "aqa-a-level-biology": 0
   }
  },
  "branch": "claude/determined-clarke-y76qwz",
- "commit": "4665527ec4",
+ "commit": "53957b8c80",
  "dirty": true,
  "briefs": 0,
  "drafts": 0,

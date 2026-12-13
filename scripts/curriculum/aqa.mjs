@@ -123,6 +123,12 @@ export function extractAqa(pages, { first = "4.1", stop = /^4\.\d+\s+Key ideas\b
         const raw = tidy(para), t = clean(raw);
         if (!t) continue;
         if (/^This section assumes/.test(t)) { sec.assumes = t; continue; }   // prior knowledge, not a statement
+        // a section's contents list ("3.1.1 Atomic structure (page 13) 3.1.2 Amount of substance (page 15) …") and a
+        // paper's assessment overview ("Paper 1 What's assessed …") aren't statements (A level Chemistry 3.1–3.3)
+        if (!/^Students should/.test(t) && ((t.match(/\b\d+(?:\.\d+)+\s[^()]{2,80}\(page \d+\)/g) || []).length >= 2 || /^(?:\d+(?:\.\d+)+\s[^()]{2,80}\(page \d+\)\s*)+$/.test(t))) continue;   // incl. a list's tail after a page break
+        // a paper's assessment overview ("Paper 1", "What's assessed", "Assessed", marks) runs to the next heading
+        if (/^Paper \d+\b/.test(t) && (t.length < 12 || /What[’']s assessed/.test(t))) sec.overview = true;
+        if (sec.overview) continue;
         if (/^All of these aspects are covered in more detail/.test(t) || /^[A-Z][\w ,-]* (is|are) covered in section \d/.test(t)) { sec.note = t; continue; }   // a cross-reference
         // a scope limit belongs to the statement before it
         // A level: a required practical in the content column, and a bullet that carries on the statement above it

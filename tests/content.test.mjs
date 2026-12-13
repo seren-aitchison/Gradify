@@ -1141,3 +1141,63 @@ test("approve-live: a named reviewer approves published lessons as they read now
     assert.equal((await reviewQueue({ courses: ["al-test"] })).length, 0);
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
+
+test("status: requirements still at 'spec imported' that an existing lesson is linked to are counted apart, not as mapped", async () => {
+  const { writeFileSync, mkdirSync, rmSync, existsSync: ex } = await import("node:fs");
+  const { ladder } = await import("../scripts/content/report.mjs");
+  const f = join(process.env.GRADIFY_OUT, "kit/courses/biology/reqs.js"), had = ex(f);
+  const before = ladder(), imported = Object.entries(before.requirements["aqa-gcse-biology"]).find(([r]) => r === "spec imported")[1];
+  const idx = JSON.parse(readFileSync(new URL("../kit/curriculum/specs/aqa-gcse-biology.json", import.meta.url), "utf8"));
+  const refs = idx.statements.map((x) => x.ref).slice(-2);   // late statements, untouched by the other tests
+  mkdirSync(join(f, ".."), { recursive: true });
+  writeFileSync(f, `export const REQS = { "u09-01": { reqs: [${refs.map((r) => `"aqa-gcse-biology:${r}"`).join(",")}] } };\n`);
+  try {
+    const after = ladder();
+    assert.deepEqual(after.requirements["aqa-gcse-biology"], before.requirements["aqa-gcse-biology"], "a link moves nothing up the ladder");
+    assert.equal(after.linked["aqa-gcse-biology"], Math.min(2, imported));
+  } finally { if (!had) rmSync(f, { force: true }); }
+});
+
+test("review by lesson: existing links grouped by lesson, and one statement's rows merged before they're applied", async () => {
+  const { linkSheet, mergeLinkRows, applyReview } = await import("../scripts/curriculum/engine.mjs");
+  const { parseTable } = await import("../scripts/growth/sources.mjs");
+  const st = { spec: "x", version: "1", sections: [{ ref: "1.1", title: "Forces" }], statements: [{ ref: "1.1.a", section: "1.1", text: "Forces are pushes or pulls." }, { ref: "1.1.b", section: "1.1", text: "Weight depends on gravity." }, { ref: "1.1.c", section: "1.1", text: "Done already." }] };
+  const map = { spec: "x", specVersion: "1", links: { "1.1.c": { status: "verified", reviewer: "A Reviewer", reviewedOn: "2026-12-01", lessons: [{ id: "u01-02", coverage: "full" }] } } };
+  const lessons = new Map([["u01-02", { title: "Forces", unit: "u01: Mechanics", level: "GCSE", objectives: ["Define a force"] }], ["u01-10", { title: "Weight", unit: "u01: Mechanics", objectives: [] }]]);
+  const sheet = linkSheet(st, map, new Map([["u01-10", ["1.1.b"]], ["u01-02", ["1.1.a", "1.1.b", "1.1.c"]]]), lessons);
+  const rows = parseTable(sheet.csv);
+  assert.deepEqual(rows.map((r) => [r.lesson, r.ref, r.lessons]), [["u01-02", "1.1.a", "u01-02"], ["u01-02", "1.1.b", "u01-02"], ["u01-10", "1.1.b", "u01-10"]], "grouped by lesson in id order; already verified left out; the lesson filled in");
+  assert.equal(rows[0].objectives, "1. Define a force"); assert.equal(rows[0].statement, "Forces are pushes or pulls.");
+  // a reviewer's decisions: 1.1.b is partly taught by one lesson and fully by the other
+  const R = { reviewer: "A Reviewer", reviewed_on: "2026-12-13" };
+  Object.assign(rows[0], { decision: "full", note: "section 1", ...R }); Object.assign(rows[1], { decision: "partial", note: "no weight equation", ...R }); Object.assign(rows[2], { decision: "full", note: "the W = mg section", ...R });
+  const merged = mergeLinkRows(rows);
+  assert.deepEqual(merged.map((r) => [r.ref, r.decision, r.lessons]), [["1.1.a", "full", "u01-02=full"], ["1.1.b", "full", "u01-02 u01-10=full"]]);
+  const res = applyReview(st, map, merged, new Set(["u01-02", "u01-10"]));
+  assert.deepEqual(res.problems, []); assert.equal(res.applied, 2);
+  assert.deepEqual(res.map.links["1.1.b"].lessons.map((l) => [l.id, l.coverage]), [["u01-02", "partial"], ["u01-10", "full"]]);
+  // rows of one statement by different reviewers stay apart, so the clash is reported rather than merged away
+  const clash = mergeLinkRows([{ ...rows[1], decision: "full" }, { ...rows[2], decision: "missing", reviewer: "Someone Else", note: "x" }]);
+  assert.equal(clash.length, 2);
+});
+
+test("the queue writes gaps first: topics with requirements no lesson is linked to, most gaps first", async () => {
+  const { writeFileSync, mkdirSync, rmSync, existsSync: ex, readFileSync: rf } = await import("node:fs");
+  const { nextTopics } = await import("../scripts/content/queue.mjs");
+  const f = join(process.env.GRADIFY_OUT, "kit/courses/biology/reqs.js"), before = ex(f) ? rf(f, "utf8") : null;
+  const order = (o) => o.map((t) => t.id);
+  mkdirSync(join(f, ".."), { recursive: true }); writeFileSync(f, "export const REQS = {};\n");
+  try {
+    const base = nextTopics("biology", { limit: 10_000 });
+    // link every requirement of the first queued topic but one, and all of every other topic
+    const [first, ...rest] = base, keep = first.reqs.slice(1).map((r) => r.id).concat(rest.flatMap((t) => t.reqs.map((r) => r.id)));
+    writeFileSync(f, `export const REQS = { "u99-01": { reqs: ${JSON.stringify(keep)} } };\n`);
+    const ordered = nextTopics("biology", { limit: 10_000 });
+    assert.equal(ordered.length, base.length, "nothing is dropped");
+    if (first.reqs.length) assert.equal(ordered[0].id, first.id, "the topic with a gap comes first");
+    // a topic with no gaps keeps document order among the others
+    const doc = topicsFor("aqa-gcse-biology").map((t) => t.id), rank = new Map(doc.map((id, i) => [id, i]));
+    const others = order(ordered).filter((id) => id !== first.id);
+    assert.deepEqual(others, [...others].sort((a, b) => rank.get(a) - rank.get(b)));
+  } finally { if (before === null) rmSync(f, { force: true }); else writeFileSync(f, before); }
+});
