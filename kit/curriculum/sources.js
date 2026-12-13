@@ -49,6 +49,13 @@ export const SOURCES = [
     note: "Each book on Bookshelf has its own copyright and licence. The copyright page could not be read from the engine's environment (it returns a reCAPTCHA to automated requests), so this row stays facts-only until a person checks it. Promote a single book to its own row only after checking that book's licence.",
   },
   {
+    id: "teach-computing", title: "Teach Computing (National Centre for Computing Education)", owner: "National Centre for Computing Education", urls: ["https://teachcomputing.org"],
+    use: "adapt", commercial: true, text: true, figures: false,
+    licence: { name: "Open Government Licence v3.0", url: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", text: "\"The teaching resources accessed via the website are published under the Open Government License v 3\" (Teach Computing, terms and conditions, section 4). The same page says licence references are \"a guide only\", so check each resource's own licence before adapting it.", checkedOn: "2026-12-13" },
+    confirmedBy: null, confirmedOn: null, evidence: "https://teachcomputing.org/terms-conditions",
+    note: "Facts-only until a named person confirms the licence for the resources used. Isaac Computer Science was considered too, but its licence page couldn't be read from the engine's environment, so it isn't listed.",
+  },
+  {
     id: "bbc-bitesize", title: "BBC Bitesize", owner: "BBC", urls: ["https://www.bbc.co.uk/bitesize"],
     use: "facts-only", commercial: false, text: false, figures: false,
     licence: { name: "BBC terms of use (all rights reserved)", url: "https://www.bbc.co.uk/usingthebbc/terms/can-i-share-things-from-the-bbc/", text: "\"You'll need to get our permission first for any business use\" (BBC, Can I share things from the BBC?).", checkedOn: "2026-11-25" },
