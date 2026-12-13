@@ -19,10 +19,9 @@ test("the 3D island (three.js) and the Earth globe wait until they're on screen"
   assert.doesNotMatch(earth, /globe\.(zoomBy|reset)\(/);   // the buttons work before the globe exists
 });
 
-test("the homepage only loads the LifeOS tour's scripts when the tour is shown", async () => {
+test("the homepage never loads the LifeOS tour's scripts (the tour left the homepage in December 2026)", async () => {
   const html = await read("index.html");
-  assert.doesNotMatch(html, /<script type="module" src="kit\/lifeos\/(lifeos|os)\.js">/);
-  assert.match(html, /if \(os && !os\.hidden\) go\(\)/);
+  assert.doesNotMatch(html, /kit\/lifeos\/(lifeos|os)\.js/);
 });
 
 test("the glass copies into the floating bars only when they'd look different, not on every scroll frame", async () => {

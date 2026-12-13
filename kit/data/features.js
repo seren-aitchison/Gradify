@@ -1,4 +1,4 @@
-// Every Gradify feature: the one list the homepage showcase (assets/features.js) and the feature pages
+// Every Gradify feature: the one list the feature pages
 // (getgradify.com/features/<slug>/, scripts/seo/features.mjs) are both made from. Add a feature here, and its
 // public page in scripts/seo/features.mjs (FEATURE_PAGES): tests/seo-registry.test.mjs fails until both exist.
 // No DOM here, so Node can read it.

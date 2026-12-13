@@ -80,7 +80,7 @@ they hold on every device; signed out, the browser counts.
 
 ## Every homepage feature, live (November 2026)
 
-Each bubble in the homepage's feature showcase (`assets/features.js`) has an `href` to where it works. The ones added in
+Each feature in `kit/data/features.js` (the feature pages, /features/) has an `href` to where it works; the homepage showcase that first listed them was retired in December 2026. The ones added in
 this round:
 
 | Feature | Where | Code |
