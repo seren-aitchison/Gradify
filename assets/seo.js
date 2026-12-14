@@ -4,7 +4,7 @@
 //     Embed (?embed=1), pin to the tools page; the tool's own code lives in the module named by data-mod
 //   - embed mode, focus mode, recently used pages, the study streak and "(2 due)" in the tab title
 //   - copy buttons ([data-copy]), privacy-first counts of views and actions, and Microsoft Clarity when configured
-import { remember, togglePin, pins, studied, badgeTitle, resumeHtml } from "./memory.js";
+import { remember, togglePin, pins, studied, badgeTitle, resumeHtml, backHtml } from "./memory.js";
 import { esc } from "../kit/core/text.js";
 
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -218,8 +218,27 @@ for (const b of $$("[data-pin]")) {
   sync(pins().some((x) => x.path === path));
   b.addEventListener("click", () => sync(togglePin(path, title())));
 }
+// read before this page is remembered, so "where you left off" is the page before this one
+const resumers = $$("[data-resume]");
+for (const el of resumers) el.innerHTML = resumeHtml(esc, location.pathname);
+// every other free page: a small "pick up where you left off", for returning visitors only. It goes before the first
+// section heading below the screen (else before the page's own next steps), so it's met early but nothing the visitor
+// can already see moves.
+if (!resumers.length && !html.classList.contains("embed")) {
+  const h = backHtml(esc, location.pathname);
+  const fold = innerHeight || 800, top = (el) => el.getBoundingClientRect().top;
+  const below = h && $$("main h2").find((el) => top(el) > fold && !el.closest("details, .related, aside, .where-next"));
+  const at = (below && (below.parentElement.matches("section") ? below.parentElement : below))
+    || document.querySelector("main .where-next, main section.related, main .g-cta, main .hub-back");
+  if (h && at) at.insertAdjacentHTML("beforebegin", h);
+}
+// which kind of next step a visitor follows (Google Analytics, with consent): kit/core/analytics.js "next_click"
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("main a[href^='/']"); if (!a) return;
+  const block = a.closest(".resume") ? "resume" : a.closest(".where-next") ? "where_next" : a.closest("nav.crumbs") ? "crumbs" : a.closest("section.related") ? "related" : "";
+  if (block) counts().then((m) => m?.track("next_click", "Gradify", { page_type: pageType, block }));
+});
 if (!html.classList.contains("embed")) remember(location.pathname, title());
-for (const el of $$("[data-resume]")) el.innerHTML = resumeHtml(esc, location.pathname);
 badgeTitle();
 
 // ---------- topic pages ----------

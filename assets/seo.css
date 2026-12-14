@@ -98,7 +98,8 @@ main.seo h2.h3 { font-size: 18px; margin: 26px 0 6px; }
 span.chip { cursor: default; display: inline-block; margin: 2px 0; font-size: 13px; padding: 3px 10px; }
 [data-cat-sec][hidden], .pinned[hidden] { display: none; }
 .resume { border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 12px 16px; margin: 16px 0; background: var(--panel); }
-.resume p { margin: 4px 0; font-size: 15px; } .resume-streak { color: var(--fg) !important; font-weight: 600; }
+.resume p { margin: 4px 0; font-size: 15px; }
+.resume-back { margin: 24px 0 8px; } .resume-back p { font-size: 14px; } .resume-streak { color: var(--fg) !important; font-weight: 600; }
 .toc { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 16px 0; font-size: 14px; }
 .toc span { color: var(--faint); } .toc a { border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; text-decoration: none; }
 .takeaway { border-radius: 12px; background: var(--panel); padding: 10px 14px; margin: 14px 0; border: 1px solid var(--line); }

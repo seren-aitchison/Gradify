@@ -360,6 +360,17 @@ function examsBlock(key) {
     ${list.map(examTable).join("\n    ")}`;
 }
 
+// a study plan's first steps: week 1's first topic, its quiz, then the subject's practice questions
+function planNext(c, u) {
+  const out = [];
+  if (u) {
+    out.push([`topics/${c.slug}/${u.id}/`, `Start week 1: ${u.title}`, "notes, key terms, flashcards and a mind map"]);
+    const n = unitQuiz(u); if (n) out.push([`topics/${c.slug}/${u.id}/#quiz`, `Quiz yourself on ${u.title}`, `${n} questions, with the answers`]);
+  }
+  if (c.hasQ) out.push([`questions/${c.slug}/`, `${c.name} practice questions`, "exam-style, with answers"]);
+  else if (c.hasTraps) out.push([`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]);
+  return whereNext(out.slice(0, 3));
+}
 function planPage(c, p) {
   const byN = new Map(c.allUnits.map((u) => [u.n, u])), parsed = new Map(c.units.map((u) => [u.n, u]));
   const units = (p.units || []).map((n) => byN.get(n)).filter(Boolean).map((u) => {
@@ -395,6 +406,7 @@ function planPage(c, p) {
     <p>Each day, do the reviews that are due before any new lesson. Keep the last week before an exam for past papers: see <a href="/guides/active-recall-schedule-before-finals/">the 6-week schedule before finals</a>.</p>
     ${examsBlock(`${c.slug}-${p.id}`)}
     <h2>Topics in this plan</h2><ul>${units.map((u) => `<li>${u.live ? `<a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a>` : esc(u.title)} · ${plural(u.count, "lesson")}</li>`).join("")}</ul>
+    ${planNext(c, units.map((u) => parsed.get(u.n)).find((u) => u && unitIndexed(u)))}
     <h2>Three revision tips for ${esc(c.name)}</h2><ol>${tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>
     ${related("Other plans in " + c.name, c.paths.filter((x) => x.id !== p.id).slice(0, 6).map((x) => [`study-plan/${c.slug}-${x.id}/`, x.name, x.sub || ""]))}`,
   };

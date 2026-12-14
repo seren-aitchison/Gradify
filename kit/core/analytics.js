@@ -64,7 +64,9 @@ export function eventRow(event, site, env = globalThis, path = null) {
 
 // the same learning and action events go to Google Analytics too, only when the visitor accepted analytics
 // (kit/core/consent.js decides; it does nothing otherwise). Page views aren't forwarded: GA4 counts those itself.
-export const GOOGLE_EVENTS = ["lesson_complete", "exam_finish", "tutor", "tool_use", "quiz_finish", "cta_click", "share", "print", "export"];
+// next_click: Google Analytics only (not page_events): a click on one of a free page's next steps, with block = where_next,
+// resume, related or crumbs, so it's clear which kind of link takes visitors deeper into the site
+export const GOOGLE_EVENTS = ["lesson_complete", "exam_finish", "tutor", "tool_use", "quiz_finish", "cta_click", "share", "print", "export", "next_click"];
 export function googleEvent(name, params, env = globalThis) { try { env.gradifyConsent?.event(name, params); } catch { /* never breaks the page */ } }
 
 // params go to Google Analytics only (short strings and numbers, e.g. the page type a click came from); the anonymous
