@@ -27,7 +27,7 @@ export const APP_STORE = { ios: "", mac: "" };
 // the project ID from clarity.microsoft.com to switch it on. It runs only where the anonymous usage counts may run (not
 // with Do Not Track, Global Privacy Control or the privacy-page opt-out), and Clarity is told the visitor hasn't
 // consented to cookies, so it sets none. Leave it empty and nothing loads.
-export const CLARITY_ID = "";
+export const CLARITY_ID = "zsymkz5w15";
 
 // The Local Skills Exchange (kit/exchange/, docs/strategy/BACKWARDS.md): offer or ask for a practical skill, show it,
 // and have a Gradify reviewer check the evidence so it lands in the wallet as a signed credential. Gradify verifies the
