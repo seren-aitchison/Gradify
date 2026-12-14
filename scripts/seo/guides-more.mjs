@@ -1,0 +1,87 @@
+// What the most-linked guides were missing (December 2026): a worked example, a self-check and the research named in
+// the text. Added to the guides in scripts/seo/guides.mjs and guides2.mjs at render time, after their own sections.
+// Research claims say only what the cited study found. Exam-board definitions are quoted from the boards' own documents.
+//   slug: { updated, sections: [{ h, html, test?: [question, answer] }] }
+const AQA_CW = "https://www.aqa.org.uk/files/9865100f-6b2e-4569-876c-0f065d507671/5b5f440d0cad26cab859b09df2658c9be19ee163.pdf";
+const PEARSON_CW = "https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf";
+const OCR_CW = "https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf";
+const D = "2026-12-14";
+
+export const GUIDE_MORE = {
+  "active-recall": { updated: D, sections: [
+    { h: "How strong is the evidence?", html: `<p>The testing effect has been studied for more than a century, so the conclusion doesn't rest on one experiment. Rowland's 2014 meta-analysis in <i>Psychological Bulletin</i> pooled the published studies and found that practice tests beat restudying, with the biggest benefit when the practice asked people to recall an answer rather than recognise it. Adesope, Trevisan and Sundararajan's 2017 review in <i>Review of Educational Research</i> found the same advantage in real classrooms, not only laboratories, from school pupils to university students.</p><p>Two limits are worth knowing. The benefit shows up days later, not minutes later, and it depends on checking your answers: practising a wrong answer can strengthen it.</p>`,
+      test: ["You've just re-read a chapter and feel you know it. What's the quickest honest check?", "Close the book and write everything you can on a blank page, then check it against the chapter. The gaps are what you don't yet know, however familiar the page felt."] },
+  ] },
+  "active-recall-schedule-before-finals": { updated: D, sections: [
+    { h: "A worked example: one topic across six weeks", html: `<div class="scroll"><table><thead><tr><th>When</th><th>What you do</th></tr></thead><tbody>${[
+      ["Week 6, Monday", "Learn membrane transport from the lecture notes and make 20 flashcards."],
+      ["Week 6, Tuesday", "First recall: a blank page, then the cards. You miss 6 of the 20."],
+      ["Week 6, Friday", "Second recall: the 6 you missed, plus a fresh blank page. You miss 2."],
+      ["Week 5, Friday", "Third recall: all 20 cards."],
+      ["Week 3, Friday", "Fourth recall: all the cards, then two exam questions on the topic."],
+      ["Week 2", "A past paper includes a transport question; any mark you drop becomes a new card."],
+      ["Final week", "Only the cards you're still getting wrong."],
+    ].map(([a, b]) => `<tr><th scope="row">${a}</th><td>${b}</td></tr>`).join("")}</tbody></table></div><p>That's six recalls on separate days, each gap longer than the one before, with the last fortnight spent on the exam's own questions. Every topic in your course runs on the same pattern, staggered by the day you first learn it.</p>` },
+    { h: "Why the gaps grow: the research", html: `<p>In a 2008 study in <i>Psychological Science</i>, Cepeda and colleagues taught more than a thousand people a set of facts, varied the gap between two study sessions, and tested them at delays of up to a year. The best gap depended on how long the memory had to last: for a test a week later it was about a day, and for a test a year later it was weeks. Short gaps suit a near exam; longer gaps suit material you need for months. With six weeks to go, that points to gaps of a day or two at first, growing to a week or two, as in the example above.</p>`,
+      test: ["Your exam is in ten days and you learned a topic today. Should your next recall be tomorrow or in nine days?", "Tomorrow, then a few days later, then once more before the exam. One review after nine days leaves no time to fix what you've forgotten, and a near exam suits short gaps."] },
+  ] },
+  "command-words": { updated: D, sections: [
+    { h: "What the exam boards say explain and evaluate mean", html: `<div class="scroll"><table><thead><tr><th>Board</th><th>Explain</th><th>Evaluate</th></tr></thead><tbody>
+      <tr><th scope="row"><a href="${AQA_CW}" rel="noopener">AQA</a><br><small>GCSE sciences</small></th><td>"Students should make something clear, or state the reasons for something happening."</td><td>"Students should use the information supplied, as well as their knowledge and understanding, to consider evidence for and against when making a judgement."</td></tr>
+      <tr><th scope="row"><a href="${PEARSON_CW}" rel="noopener">Pearson Edexcel</a><br><small>A level Biology A</small></th><td>"An explanation requires a justification/exemplification of a point. The answer must contain some element of reasoning/justification, this can include mathematical explanations."</td><td>"Review information then bring it together to form a conclusion, drawing on evidence including strengths, weaknesses, alternative actions, relevant data or information. Come to a supported judgement of a subject's qualities and relation to its context."</td></tr>
+      <tr><th scope="row"><a href="${OCR_CW}" rel="noopener">OCR</a><br><small>GCSE Gateway Biology A</small></th><td>"Set out reasons and/or mechanisms to address why and/or how something happens."</td><td>"Make a qualitative judgement taking into account different factors and using available knowledge / experience / evidence."</td></tr>
+    </tbody></table></div><p>The wording differs but the demand is the same. Explain wants reasons: why or how. Evaluate wants a judgement, reached by weighing evidence on more than one side. Quoted from each board's own document, read December 2026; other subjects' lists can add words of their own.</p>` },
+    { h: "A worked example: one topic, three command words", html: `<p>The topic is antibiotic resistance. Watch how the same knowledge is used differently.</p><ul>
+      <li><b>State</b> (1 mark): "Name the process by which a population of bacteria becomes resistant to an antibiotic." <i>Natural selection.</i> One fact; no reasons needed.</li>
+      <li><b>Explain</b> (3 marks): "Explain how a population of bacteria becomes resistant to an antibiotic." <i>A random mutation makes one bacterium resistant. When the antibiotic is used, the bacteria without the mutation die but the resistant one survives, so it reproduces and passes the resistance on, and the resistant population grows.</i> Each step is linked to the next by "so" or "but".</li>
+      <li><b>Evaluate</b> (6 marks): "Evaluate the routine use of antibiotics in farm animals." For: fewer infections and deaths in the animals, and cheaper food. Against: it selects for resistant bacteria, which can spread to people and make infections harder to treat. <i>Judgement: overall, routine use isn't justified, because the risk to human medicine outweighs the gain; treating only sick animals keeps most of the benefit.</i></li>
+    </ul><p>These are the kinds of points a mark scheme credits; your board's own mark schemes show the exact wording it rewards.</p>`,
+      test: ["'Explain why the rate of photosynthesis increases as light intensity increases.' Is 'the rate goes up as the light gets brighter' enough?", "No: that describes the pattern. Explain needs the reason: light provides the energy for photosynthesis, so more light means a faster rate, until another factor such as carbon dioxide or temperature limits it."] },
+  ] },
+  "mcq-traps": { updated: D, sections: [
+    { h: "A worked example: four options, three traps", html: `<p><b>Why does the rate of an enzyme-controlled reaction fall above the optimum temperature?</b></p><ol type="A">
+      <li>Enzymes are proteins made of amino acids. <i>Trap 1: true, but it doesn't answer the question.</i></li>
+      <li>The active site changes shape, so fewer enzyme–substrate complexes form. <i>Correct.</i></li>
+      <li>Enzymes are always destroyed by heat. <i>Trap 3: an absolute, and "destroyed" isn't what happens; the enzyme is denatured.</i></li>
+      <li>Fewer enzyme–substrate complexes form, which makes the active site change shape. <i>Trap 2: the right words with cause and effect reversed.</i></li>
+    </ol><p>Answer it before you read the options, and B is the only one that matches what you'd have written.</p>` },
+    { h: "Can practising multiple-choice questions backfire?", html: `<p>A little, if you never check your answers. Roediger and Marsh (2005) found that students who took a multiple-choice test on passages they'd read answered more questions correctly on a later test, but they also sometimes gave a wrong option they had seen as their answer, and more often when the questions had more options. Butler and Roediger (2008) then showed that giving the correct answer straight after the test removed most of that cost. So mark every practice question as soon as you finish, and make a card for each one you got wrong.</p>`,
+      test: ["Which trap is the option 'Smoking is caused by lung cancer'?", "Reversed cause and effect: the right words in the wrong order. Smoking causes lung cancer."] },
+  ] },
+  "graph-reading": { updated: D, sections: [
+    { h: "A worked example: calculating a rate from a graph", html: `<p>A graph shows the volume of gas given off (cm³) against time (s). The line is straight between 2 s, where the volume is 6.0 cm³, and 10 s, where it is 22.0 cm³.</p><p><b>Rate = change in y ÷ change in x = (22.0 − 6.0) ÷ (10 − 2) = 16.0 ÷ 8 = 2.0 cm³ s⁻¹</b></p><p>The slips that cost the marks:</p><ul>
+      <li><b>Dividing one point's values:</b> 22.0 ÷ 10 = 2.2, which is wrong here because the line doesn't pass through the origin. Always use a change between two points.</li>
+      <li><b>Misreading the scale:</b> check what one small square is worth on each axis before reading a value.</li>
+      <li><b>A tiny triangle:</b> pick points far apart on the line; reading errors matter less.</li>
+      <li><b>No units:</b> the unit is the y unit per x unit, here cm³ s⁻¹.</li>
+      <li><b>A curve:</b> draw a tangent at the time asked about and find the gradient of the tangent.</li>
+    </ul>`,
+      test: ["A straight line passes through (5 s, 10 cm³) and (25 s, 50 cm³). What's the rate?", "(50 − 10) ÷ (25 − 5) = 40 ÷ 20 = 2.0 cm³ s⁻¹."] },
+  ] },
+  "exam-technique": { updated: D, sections: [
+    { h: "A worked example: a time plan for a real paper", html: `<p>AQA A-level Biology Paper 1 (7402/1) is 2 hours for 91 marks (from <a href="/study-plan/biology-alevel/#exams">the June 2027 exams on the Biology study plan</a>). Keep 5 minutes at the end to check, and you have 115 minutes for 91 marks: about 1.3 minutes a mark.</p><ul>
+      <li>A 6-mark question: about 8 minutes.</li>
+      <li>A 15-mark set of questions: about 19 minutes.</li>
+      <li>Halfway through the time (an hour in), you should be past about 47 marks. If the paper starts at 1:30 pm, write "2:30 → 47 marks" in the margin before you begin.</li>
+    </ul><p>The same sum works for any paper: subtract your checking time, then divide the minutes left by the total marks.</p>`,
+      test: ["Pearson Edexcel A level Chemistry Paper 1 is 1 hour 45 minutes for 90 marks. Keeping 5 minutes to check, about how long should a 6-mark question take?", "100 minutes ÷ 90 marks ≈ 1.1 minutes a mark, so about 7 minutes."] },
+  ] },
+  "study-methods": { updated: D, sections: [
+    { h: "What the research rates highest", html: `<p>In 2013 Dunlosky and colleagues reviewed the evidence on ten common study techniques for <i>Psychological Science in the Public Interest</i> and rated how useful each is:</p><div class="scroll"><table><thead><tr><th>Rating</th><th>Techniques</th></tr></thead><tbody>
+      <tr><th scope="row">High</th><td>Practice testing (active recall); distributed practice (spacing)</td></tr>
+      <tr><th scope="row">Moderate</th><td>Elaborative interrogation; self-explanation; interleaved practice</td></tr>
+      <tr><th scope="row">Low</th><td>Summarising; highlighting and underlining; the keyword mnemonic; imagery for learning text; rereading</td></tr>
+    </tbody></table></div><p>Low means the evidence was limited or the benefit narrow, not that these never help. The methods in the table above are mostly ways of doing the two high-rated techniques.</p>` },
+    { h: "A worked example: one evening, three methods", html: `<ol>
+      <li><b>Pomodoro 1 (25 min):</b> blurt the cardiac cycle on a blank page for 15 minutes, then check it against your notes in another colour.</li>
+      <li><b>Break (5 min)</b>, away from your phone.</li>
+      <li><b>Pomodoro 2:</b> make flashcards from the parts you wrote in colour, then answer the cards due today.</li>
+      <li><b>Pomodoro 3:</b> two past-paper questions on the topic, marked straight away.</li>
+    </ol><p>Each method does one job: Pomodoro organises the time, blurting and flashcards are the recall, and the spacing happens when the cards come back on later days.</p>`,
+      test: ["A friend highlights and rereads for three hours before each exam. Using the 2013 ratings, what single change would help most?", "Swap the rereading for testing themselves, spread over several days: practice testing and distributed practice were the two techniques rated highly useful."] },
+  ] },
+  "long-answer-questions": { updated: D, sections: [
+    { h: "A worked example: planning a 6-mark answer", html: `<p><b>Explain how blood glucose concentration returns to normal after a meal. (6 marks)</b></p><p><b>The 60-second plan:</b> glucose absorbed → blood glucose rises → pancreas detects it → releases insulin → liver and muscle cells take up glucose → liver stores it as glycogen → concentration falls → negative feedback.</p><p><b>A strong answer:</b> <i>After a meal, glucose is absorbed from the small intestine into the blood, so the blood glucose concentration rises. The pancreas detects the rise and releases insulin into the blood. Insulin causes cells, especially in the liver and muscles, to take up glucose from the blood. In the liver, the glucose is converted to glycogen and stored. As a result the blood glucose concentration falls back towards normal, and as it does, less insulin is released. This is negative feedback.</i></p><p><b>A weaker answer:</b> <i>Insulin is a hormone made by the pancreas. Glucagon raises blood glucose. Diabetes is when you can't control blood sugar.</i> Every sentence is true, but none is linked to the next, glucagon doesn't answer this question, and the key steps are missing: on a typical levels mark scheme it stays in the lowest level.</p>`,
+      test: ["Your answer mentions insulin and glycogen but never says what makes the pancreas release insulin. What's missing?", "The first link in the chain: the pancreas detects the rise in blood glucose. Without it the explanation starts halfway through."] },
+  ] },
+};

@@ -68,6 +68,23 @@ Only weak cards and the topics past papers exposed. No new material after two da
 - Evening: nothing, or a short review
 Print the revision timetable or the 7-day plan, and check your hours with the exam countdown.
 
+## A worked example: one topic across six weeks
+ | | When | What you do
+ | Week 6, Monday | Learn membrane transport from the lecture notes and make 20 flashcards.
+ | Week 6, Tuesday | First recall: a blank page, then the cards. You miss 6 of the 20.
+ | Week 6, Friday | Second recall: the 6 you missed, plus a fresh blank page. You miss 2.
+ | Week 5, Friday | Third recall: all 20 cards.
+ | Week 3, Friday | Fourth recall: all the cards, then two exam questions on the topic.
+ | Week 2 | A past paper includes a transport question; any mark you drop becomes a new card.
+ | Final week | Only the cards you're still getting wrong.
+
+That's six recalls on separate days, each gap longer than the one before, with the last fortnight spent on the exam's own questions. Every topic in your course runs on the same pattern, staggered by the day you first learn it.
+
+## Why the gaps grow: the research
+In a 2008 study in Psychological Science, Cepeda and colleagues taught more than a thousand people a set of facts, varied the gap between two study sessions, and tested them at delays of up to a year. The best gap depended on how long the memory had to last: for a test a week later it was about a day, and for a test a year later it was weeks. Short gaps suit a near exam; longer gaps suit material you need for months. With six weeks to go, that points to gaps of a day or two at first, growing to a week or two, as in the example above.
+Test yourself: Your exam is in ten days and you learned a topic today. Should your next recall be tomorrow or in nine days? Reveal
+Tomorrow, then a few days later, then once more before the exam. One review after nine days leaves no time to fix what you've forgotten, and a near exam suits short gaps.
+
  Related checklists: Final 48 hours checklist · Exam day checklist
 
 ## Questions
@@ -78,9 +95,9 @@ At least three times on separate days, with growing gaps, and more for topics yo
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall-schedule-before-finals/">The best active recall schedule before finals</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). The best active recall schedule before finals. https://getgradify.com/guides/active-recall-schedule-before-finals/ 
+ APA 7: Gradify. (2026, December 14). The best active recall schedule before finals. https://getgradify.com/guides/active-recall-schedule-before-finals/ 
 
- Harvard: Gradify (2026) The best active recall schedule before finals. Available at: https://getgradify.com/guides/active-recall-schedule-before-finals/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) The best active recall schedule before finals. Available at: https://getgradify.com/guides/active-recall-schedule-before-finals/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall-schedule-before-finals/
 
@@ -166,6 +183,12 @@ Recall also shows you what you don't know. Re-reading makes everything look fami
 - Cramming every card the night before instead of spacing them.
 - Making cards from material you never understood: recall needs something to recall.
 
+## How strong is the evidence?
+The testing effect has been studied for more than a century, so the conclusion doesn't rest on one experiment. Rowland's 2014 meta-analysis in Psychological Bulletin pooled the published studies and found that practice tests beat restudying, with the biggest benefit when the practice asked people to recall an answer rather than recognise it. Adesope, Trevisan and Sundararajan's 2017 review in Review of Educational Research found the same advantage in real classrooms, not only laboratories, from school pupils to university students.
+Two limits are worth knowing. The benefit shows up days later, not minutes later, and it depends on checking your answers: practising a wrong answer can strengthen it.
+Test yourself: You've just re-read a chapter and feel you know it. What's the quickest honest check? Reveal
+Close the book and write everything you can on a blank page, then check it against the chapter. The gaps are what you don't yet know, however familiar the page felt.
+
  Related checklists: Final 48 hours checklist
 Related comparisons: Active recall vs spaced repetition
 
@@ -181,9 +204,9 @@ Yes: recall the argument, the key evidence and the counter-arguments for each es
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall/">The complete guide to active recall for exams</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). The complete guide to active recall for exams. https://getgradify.com/guides/active-recall/ 
+ APA 7: Gradify. (2026, December 14). The complete guide to active recall for exams. https://getgradify.com/guides/active-recall/ 
 
- Harvard: Gradify (2026) The complete guide to active recall for exams. Available at: https://getgradify.com/guides/active-recall/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) The complete guide to active recall for exams. Available at: https://getgradify.com/guides/active-recall/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall/
 
@@ -329,6 +352,30 @@ Take five past-paper questions, underline the command word, and write only the f
 Test yourself: What does 'compare' need that 'describe' doesn't? Reveal
 Both things in every sentence, with a linking word such as 'whereas' or 'both', so the similarity or difference is explicit.
 
+## What the exam boards say explain and evaluate mean
+ | | Board | Explain | Evaluate
+
+ | AQAGCSE sciences | "Students should make something clear, or state the reasons for something happening." | "Students should use the information supplied, as well as their knowledge and understanding, to consider evidence for and against when making a judgement."
+
+ | Pearson EdexcelA level Biology A | "An explanation requires a justification/exemplification of a point. The answer must contain some element of reasoning/justification, this can include mathematical explanations." | "Review information then bring it together to form a conclusion, drawing on evidence including strengths, weaknesses, alternative actions, relevant data or information. Come to a supported judgement of a subject's qualities and relation to its context."
+
+ | OCRGCSE Gateway Biology A | "Set out reasons and/or mechanisms to address why and/or how something happens." | "Make a qualitative judgement taking into account different factors and using available knowledge / experience / evidence."
+
+The wording differs but the demand is the same. Explain wants reasons: why or how. Evaluate wants a judgement, reached by weighing evidence on more than one side. Quoted from each board's own document, read December 2026; other subjects' lists can add words of their own.
+
+## A worked example: one topic, three command words
+The topic is antibiotic resistance. Watch how the same knowledge is used differently.
+
+- State (1 mark): "Name the process by which a population of bacteria becomes resistant to an antibiotic." Natural selection. One fact; no reasons needed.
+ 
+- Explain (3 marks): "Explain how a population of bacteria becomes resistant to an antibiotic." A random mutation makes one bacterium resistant. When the antibiotic is used, the bacteria without the mutation die but the resistant one survives, so it reproduces and passes the resistance on, and the resistant population grows. Each step is linked to the next by "so" or "but".
+ 
+- Evaluate (6 marks): "Evaluate the routine use of antibiotics in farm animals." For: fewer infections and deaths in the animals, and cheaper food. Against: it selects for resistant bacteria, which can spread to people and make infections harder to treat. Judgement: overall, routine use isn't justified, because the risk to human medicine outweighs the gain; treating only sick animals keeps most of the benefit.
+ 
+These are the kinds of points a mark scheme credits; your board's own mark schemes show the exact wording it rewards.
+Test yourself: 'Explain why the rate of photosynthesis increases as light intensity increases.' Is 'the rate goes up as the light gets brighter' enough? Reveal
+No: that describes the pattern. Explain needs the reason: light provides the energy for photosynthesis, so more light means a faster rate, until another factor such as carbon dioxide or temperature limits it.
+
  Related checklists: Final 48 hours checklist
 
 ## Questions
@@ -341,9 +388,9 @@ Discuss wants arguments on more than one side; evaluate also wants a final judge
 
  Link (HTML): <a href="https://getgradify.com/guides/command-words/">Exam command words: what each one wants</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Exam command words: what each one wants. https://getgradify.com/guides/command-words/ 
+ APA 7: Gradify. (2026, December 14). Exam command words: what each one wants. https://getgradify.com/guides/command-words/ 
 
- Harvard: Gradify (2026) Exam command words: what each one wants. Available at: https://getgradify.com/guides/command-words/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Exam command words: what each one wants. Available at: https://getgradify.com/guides/command-words/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/command-words/
 
@@ -452,6 +499,19 @@ Skim the paper, then start with a question you're confident on: early marks calm
 - Names, candidate numbers and question numbers.
 - Command words: did you explain where it said explain?
 
+## A worked example: a time plan for a real paper
+AQA A-level Biology Paper 1 (7402/1) is 2 hours for 91 marks (from the June 2027 exams on the Biology study plan). Keep 5 minutes at the end to check, and you have 115 minutes for 91 marks: about 1.3 minutes a mark.
+
+- A 6-mark question: about 8 minutes.
+ 
+- A 15-mark set of questions: about 19 minutes.
+ 
+- Halfway through the time (an hour in), you should be past about 47 marks. If the paper starts at 1:30 pm, write "2:30 → 47 marks" in the margin before you begin.
+ 
+The same sum works for any paper: subtract your checking time, then divide the minutes left by the total marks.
+Test yourself: Pearson Edexcel A level Chemistry Paper 1 is 1 hour 45 minutes for 90 marks. Keeping 5 minutes to check, about how long should a 6-mark question take? Reveal
+100 minutes ÷ 90 marks ≈ 1.1 minutes a mark, so about 7 minutes.
+
  Related checklists: Exam day checklist
 
 ## Questions
@@ -462,9 +522,9 @@ Do one timed past paper, mark it with the mark scheme, and log why you dropped e
 
  Link (HTML): <a href="https://getgradify.com/guides/exam-technique/">Exam technique: how to get the marks you already know</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Exam technique: how to get the marks you already know. https://getgradify.com/guides/exam-technique/ 
+ APA 7: Gradify. (2026, December 14). Exam technique: how to get the marks you already know. https://getgradify.com/guides/exam-technique/ 
 
- Harvard: Gradify (2026) Exam technique: how to get the marks you already know. Available at: https://getgradify.com/guides/exam-technique/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Exam technique: how to get the marks you already know. Available at: https://getgradify.com/guides/exam-technique/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/exam-technique/
 
@@ -640,6 +700,24 @@ The difference may not be significant; you can't confidently say one is higher t
 ## Correlation or cause?
 A graph showing two things rising together shows correlation. Causation needs a mechanism and a controlled comparison: see correlation vs causation.
 
+## A worked example: calculating a rate from a graph
+A graph shows the volume of gas given off (cm³) against time (s). The line is straight between 2 s, where the volume is 6.0 cm³, and 10 s, where it is 22.0 cm³.
+Rate = change in y ÷ change in x = (22.0 − 6.0) ÷ (10 − 2) = 16.0 ÷ 8 = 2.0 cm³ s⁻¹
+The slips that cost the marks:
+
+- Dividing one point's values: 22.0 ÷ 10 = 2.2, which is wrong here because the line doesn't pass through the origin. Always use a change between two points.
+ 
+- Misreading the scale: check what one small square is worth on each axis before reading a value.
+ 
+- A tiny triangle: pick points far apart on the line; reading errors matter less.
+ 
+- No units: the unit is the y unit per x unit, here cm³ s⁻¹.
+ 
+- A curve: draw a tangent at the time asked about and find the gradient of the tangent.
+ 
+Test yourself: A straight line passes through (5 s, 10 cm³) and (25 s, 50 cm³). What's the rate? Reveal
+(50 − 10) ÷ (25 − 5) = 40 ÷ 20 = 2.0 cm³ s⁻¹.
+
  Related checklists: Lab report checklist
 Related comparisons: Correlation vs causation · Accuracy vs precision
 
@@ -651,9 +729,9 @@ State the overall trend, quote specific values with units at key points (start, 
 
  Link (HTML): <a href="https://getgradify.com/guides/graph-reading/">Reading graphs and data: the 4-check scan</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Reading graphs and data: the 4-check scan. https://getgradify.com/guides/graph-reading/ 
+ APA 7: Gradify. (2026, December 14). Reading graphs and data: the 4-check scan. https://getgradify.com/guides/graph-reading/ 
 
- Harvard: Gradify (2026) Reading graphs and data: the 4-check scan. Available at: https://getgradify.com/guides/graph-reading/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Reading graphs and data: the 4-check scan. Available at: https://getgradify.com/guides/graph-reading/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/graph-reading/
 
@@ -797,6 +875,14 @@ Levels marking rewards a linked, logical chain that answers the question; unlink
 ## How long should a 6-mark answer be?
 Usually 120 to 200 words, or about 7 to 9 minutes. Use the lines given as a guide, not a target.
 
+## A worked example: planning a 6-mark answer
+Explain how blood glucose concentration returns to normal after a meal. (6 marks)
+The 60-second plan: glucose absorbed → blood glucose rises → pancreas detects it → releases insulin → liver and muscle cells take up glucose → liver stores it as glycogen → concentration falls → negative feedback.
+A strong answer: After a meal, glucose is absorbed from the small intestine into the blood, so the blood glucose concentration rises. The pancreas detects the rise and releases insulin into the blood. Insulin causes cells, especially in the liver and muscles, to take up glucose from the blood. In the liver, the glucose is converted to glycogen and stored. As a result the blood glucose concentration falls back towards normal, and as it does, less insulin is released. This is negative feedback.
+A weaker answer: Insulin is a hormone made by the pancreas. Glucagon raises blood glucose. Diabetes is when you can't control blood sugar. Every sentence is true, but none is linked to the next, glucagon doesn't answer this question, and the key steps are missing: on a typical levels mark scheme it stays in the lowest level.
+Test yourself: Your answer mentions insulin and glycogen but never says what makes the pancreas release insulin. What's missing? Reveal
+The first link in the chain: the pancreas detects the rise in blood glucose. Without it the explanation starts halfway through.
+
  Related checklists: Critical analysis checklist
 Related comparisons: Essay outline vs mind map
 
@@ -808,9 +894,9 @@ There's no fixed number in levels-marked questions; what matters is a correct, l
 
  Link (HTML): <a href="https://getgradify.com/guides/long-answer-questions/">How to answer 6-mark and 8-mark questions</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to answer 6-mark and 8-mark questions. https://getgradify.com/guides/long-answer-questions/ 
+ APA 7: Gradify. (2026, December 14). How to answer 6-mark and 8-mark questions. https://getgradify.com/guides/long-answer-questions/ 
 
- Harvard: Gradify (2026) How to answer 6-mark and 8-mark questions. Available at: https://getgradify.com/guides/long-answer-questions/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to answer 6-mark and 8-mark questions. Available at: https://getgradify.com/guides/long-answer-questions/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/long-answer-questions/
 
@@ -844,6 +930,24 @@ A unit conversion by a factor of 1,000, such as cm³ to dm³ or mg to g.
 - Check each remaining option for one of the four traps.
 - If you guessed, mark it and log it: a lucky guess is still a gap.
 
+## A worked example: four options, three traps
+Why does the rate of an enzyme-controlled reaction fall above the optimum temperature?
+
+- Enzymes are proteins made of amino acids. Trap 1: true, but it doesn't answer the question.
+ 
+- The active site changes shape, so fewer enzyme–substrate complexes form. Correct.
+ 
+- Enzymes are always destroyed by heat. Trap 3: an absolute, and "destroyed" isn't what happens; the enzyme is denatured.
+ 
+- Fewer enzyme–substrate complexes form, which makes the active site change shape. Trap 2: the right words with cause and effect reversed.
+ 
+Answer it before you read the options, and B is the only one that matches what you'd have written.
+
+## Can practising multiple-choice questions backfire?
+A little, if you never check your answers. Roediger and Marsh (2005) found that students who took a multiple-choice test on passages they'd read answered more questions correctly on a later test, but they also sometimes gave a wrong option they had seen as their answer, and more often when the questions had more options. Butler and Roediger (2008) then showed that giving the correct answer straight after the test removed most of that cost. So mark every practice question as soon as you finish, and make a card for each one you got wrong.
+Test yourself: Which trap is the option 'Smoking is caused by lung cancer'? Reveal
+Reversed cause and effect: the right words in the wrong order. Smoking causes lung cancer.
+
 ## Questions
 Is it better to guess on multiple choice?
 If there's no negative marking, never leave one blank: eliminate what you can and guess. Then treat every guess as a gap to revise, even if it was right.
@@ -852,9 +956,9 @@ If there's no negative marking, never leave one blank: eliminate what you can an
 
  Link (HTML): <a href="https://getgradify.com/guides/mcq-traps/">Multiple-choice traps: how distractors are built</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Multiple-choice traps: how distractors are built. https://getgradify.com/guides/mcq-traps/ 
+ APA 7: Gradify. (2026, December 14). Multiple-choice traps: how distractors are built. https://getgradify.com/guides/mcq-traps/ 
 
- Harvard: Gradify (2026) Multiple-choice traps: how distractors are built. Available at: https://getgradify.com/guides/mcq-traps/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Multiple-choice traps: how distractors are built. Available at: https://getgradify.com/guides/mcq-traps/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/mcq-traps/
 
@@ -1124,6 +1228,32 @@ Yes, and you should: for example Pomodoro blocks, each spent on blurting a topic
 Test yourself: Is Pomodoro an alternative to active recall? Reveal
 No: Pomodoro organises time; active recall is what you do inside the time. Use both.
 
+## What the research rates highest
+In 2013 Dunlosky and colleagues reviewed the evidence on ten common study techniques for Psychological Science in the Public Interest and rated how useful each is:
+ | | Rating | Techniques
+
+ | High | Practice testing (active recall); distributed practice (spacing)
+
+ | Moderate | Elaborative interrogation; self-explanation; interleaved practice
+
+ | Low | Summarising; highlighting and underlining; the keyword mnemonic; imagery for learning text; rereading
+
+Low means the evidence was limited or the benefit narrow, not that these never help. The methods in the table above are mostly ways of doing the two high-rated techniques.
+
+## A worked example: one evening, three methods
+
+- Pomodoro 1 (25 min): blurt the cardiac cycle on a blank page for 15 minutes, then check it against your notes in another colour.
+ 
+- Break (5 min), away from your phone.
+ 
+- Pomodoro 2: make flashcards from the parts you wrote in colour, then answer the cards due today.
+ 
+- Pomodoro 3: two past-paper questions on the topic, marked straight away.
+ 
+Each method does one job: Pomodoro organises the time, blurting and flashcards are the recall, and the spacing happens when the cards come back on later days.
+Test yourself: A friend highlights and rereads for three hours before each exam. Using the 2013 ratings, what single change would help most? Reveal
+Swap the rereading for testing themselves, spread over several days: practice testing and distributed practice were the two techniques rated highly useful.
+
  Related comparisons: Pomodoro vs time-blocking · Blurting vs flashcards
 
 ## Questions
@@ -1134,9 +1264,9 @@ Practice testing (active recall) and distributed practice (spaced repetition) ha
 
  Link (HTML): <a href="https://getgradify.com/guides/study-methods/">Study methods compared: which fits your workload?</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Study methods compared: which fits your workload?. https://getgradify.com/guides/study-methods/ 
+ APA 7: Gradify. (2026, December 14). Study methods compared: which fits your workload?. https://getgradify.com/guides/study-methods/ 
 
- Harvard: Gradify (2026) Study methods compared: which fits your workload?. Available at: https://getgradify.com/guides/study-methods/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Study methods compared: which fits your workload?. Available at: https://getgradify.com/guides/study-methods/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/study-methods/
 

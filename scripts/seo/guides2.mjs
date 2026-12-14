@@ -3,6 +3,7 @@
 // apps (getgradify.com/compare/…). Every guide answers first, uses the questions students actually type as its
 // headings, ends sections with a copyable key takeaway, and has a "test yourself" prompt or two.
 import { faq, related, esc, toc, takeaway, selfTest, slugId, ORG } from "./shell.mjs";
+import { GUIDE_MORE } from "./guides-more.mjs";
 import { GUIDE_EXTRA, VS_EXTRA, toolCallout, pitfallsBox, coreRule, relatedKeys, seriesNav, LINKS } from "./links.mjs";
 
 const U = "2026-11-23";
@@ -367,11 +368,13 @@ function altPage(c) {
 }
 
 export const GROUPS = { exam: "Exam technique", season: "Seasonal plans and recovery", method: "Study methods", survival: "Degree survival guides", switch: "Switching tools" };
-export function guide2Page(g) {
+export function guide2Page(g0) {
+  // a guide's own sections, then any added in scripts/seo/guides-more.mjs (worked example, self-check, research)
+  const more = GUIDE_MORE[g0.slug], g = more ? { ...g0, updated: more.updated, sections: [...g0.sections, ...more.sections.map((s) => T(s.h, s.html, "", s.test || null))] } : g0;
   const f = faq(g.faq), ids = g.sections.map((s) => slugId(s.h));
-  const article = { "@type": "Article", headline: g.h1, description: g.description, dateModified: U, datePublished: U, author: AUTHOR, publisher: { ...ORG }, mainEntityOfPage: `https://getgradify.com/guides/${g.slug}/`, image: "https://getgradify.com/assets/og.png", inLanguage: "en-GB" };
+  const article = { "@type": "Article", headline: g.h1, description: g.description, dateModified: g.updated || U, datePublished: U, author: AUTHOR, publisher: { ...ORG }, mainEntityOfPage: `https://getgradify.com/guides/${g.slug}/`, image: "https://getgradify.com/assets/og.png", inLanguage: "en-GB" };
   return {
-    path: `guides/${g.slug}/index.html`, cite: g.h1.replace(/<[^>]+>/g, ""), title: g.title, description: g.description, updated: U, crumbs: [["Study guides", "guides/"], [g.h1.replace(/:.*$/, ""), `guides/${g.slug}/`]],
+    path: `guides/${g.slug}/index.html`, cite: g.h1.replace(/<[^>]+>/g, ""), title: g.title, description: g.description, updated: g.updated || U, crumbs: [["Study guides", "guides/"], [g.h1.replace(/:.*$/, ""), `guides/${g.slug}/`]],
     schema: [article, f.schema],
     body: `<h1>${g.h1}</h1>${byline}<p class="answer">${g.answer}</p>
     ${coreRule(g.sections.find((s) => s.take)?.take || "")}${toolCallout(GUIDE_EXTRA[g.slug]?.tools || [])}

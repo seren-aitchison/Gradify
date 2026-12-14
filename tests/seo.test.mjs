@@ -284,7 +284,7 @@ test("the speed guard, llms-full.txt and large image previews", async () => {
 test("batch 5: cite this page, self-hosted fonts, speed buckets, deploy retry", async () => {
   const g = files.get("guides/command-words/index.html");
   assert.match(g, /<details class="cite no-print" id="cite">/);
-  assert.match(g, /id="cite-apa">Gradify\. \(2026, November 23\)\. <i>Exam command words: what each one wants<\/i>\. https:\/\/getgradify\.com\/guides\/command-words\//);
+  assert.match(g, /id="cite-apa">Gradify\. \(2026, December 14\)\. <i>Exam command words: what each one wants<\/i>\. https:\/\/getgradify\.com\/guides\/command-words\//);
   assert.doesNotMatch(files.get("tools/index.html"), /id="cite"/, "tools aren't cited");
   for (const [p, h] of files) if (p.endsWith(".html")) assert.doesNotMatch(h, /fonts\.googleapis\.com\/css2\?family=Geist/, `${p}: Geist is self-hosted`);
   assert.match(g, /rel="preload" href="\/assets\/fonts\/Inter-Variable\.woff2" as="font"/);

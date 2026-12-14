@@ -1,7 +1,8 @@
 // Study guides (getgradify.com/guides/…): one pillar guide on active recall and the cluster of shorter guides that link
 // up to it, a balanced "best study tools" comparison, and seasonal guides published ahead of exam season. Each opens
 // with a two-sentence answer, carries a visible "Last updated" date and an author, and links to the glossary.
-import { faq, related, optIn, ORG } from "./shell.mjs";
+import { faq, related, optIn, selfTest, ORG } from "./shell.mjs";
+import { GUIDE_MORE } from "./guides-more.mjs";
 import { GUIDES2, GROUPS } from "./guides2.mjs";
 import { GUIDE_EXTRA, toolCallout, pitfallsBox, relatedKeys, seriesNav, stagesBlock } from "./links.mjs";
 
@@ -121,7 +122,9 @@ export const GUIDES = [
 ];
 
 export function guidePages() {
-  const pages = GUIDES.map((g) => {
+  const pages = GUIDES.map((g0) => {
+    // a guide's own sections, then any added in scripts/seo/guides-more.mjs (worked example, self-check, research)
+    const more = GUIDE_MORE[g0.slug], g = more ? { ...g0, updated: more.updated, sections: [...g0.sections, ...more.sections.map((s) => [s.h, s.html, s.test])] } : g0;
     const f = faq(g.faq);
     const cluster = GUIDES.filter((x) => x.slug !== g.slug && !x.pillar && ["active-recall-vs-rereading", "active-recall-for-science", "active-recall-schedule-before-finals", "how-to-make-good-flashcards"].includes(x.slug));
     const links = g.pillar ? cluster.map((x) => [`guides/${x.slug}/`, x.h1, x.answer.split(". ")[0]]) : [PILLAR, ...cluster.slice(0, 2).map((x) => [`guides/${x.slug}/`, x.h1, ""])];
@@ -133,7 +136,7 @@ export function guidePages() {
       body: `<h1>${g.h1}</h1>${byline}<p class="answer">${g.answer}</p>
     <p><a href="/app.html#/new">Try it on your own notes: Gradify turns a lecture PDF into checked flashcards, free →</a></p>
     ${toolCallout(GUIDE_EXTRA[g.slug]?.tools || [])}
-    ${g.sections.map(([h, html]) => `<h2>${h}</h2>${html}`).join("\n    ")}
+    ${g.sections.map(([h, html, test]) => `<h2>${h}</h2>${html}${test ? selfTest(test[0], test[1]) : ""}`).join("\n    ")}
     ${pitfallsBox(GUIDE_EXTRA[g.slug]?.pitfalls || [])}${relatedKeys("Related checklists", GUIDE_EXTRA[g.slug]?.checks || [])}${relatedKeys("Related comparisons", GUIDE_EXTRA[g.slug]?.vs || [])}${seriesNav(`guides/${g.slug}/`)}
     ${f.html}${optIn()}${related(g.pillar ? "Read next in this series" : "More on active recall", links)}`,
     };
