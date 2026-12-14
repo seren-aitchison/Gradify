@@ -3,6 +3,7 @@
 // with a two-sentence answer, carries a visible "Last updated" date and an author, and links to the glossary.
 import { faq, related, optIn, selfTest, ORG } from "./shell.mjs";
 import { GUIDE_MORE } from "./guides-more.mjs";
+import { FREE_SHORT } from "./compare-shared.mjs";
 import { GUIDES2, GROUPS } from "./guides2.mjs";
 import { GUIDE_EXTRA, toolCallout, pitfallsBox, relatedKeys, seriesNav, stagesBlock } from "./links.mjs";
 
@@ -112,7 +113,7 @@ export const GUIDES = [
       <tr><td><b>RemNote</b></td><td>Taking notes that turn into flashcards as you write</td><td>Free tier</td></tr>
       <tr><td><b>Forest</b></td><td>Staying off your phone during study sessions</td><td>Free on Android; paid on iPhone</td></tr>
       <tr><td><b>Google NotebookLM</b></td><td>Asking questions of your own sources and generating summaries</td><td>Free tier</td></tr>
-      <tr><td><b>Gradify</b></td><td>Turning lecture PDFs into flashcards and mind maps checked against your notes, with a revision schedule paced to your exam; free courses in 30+ subjects</td><td>Yes, no card</td></tr>
+      <tr><td><b>Gradify</b></td><td>Turning lecture PDFs into flashcards and mind maps checked against your notes, with a revision schedule paced to your exam; free courses in 30+ subjects</td><td>${FREE_SHORT}; no card</td></tr>
       </tbody></table></div><p>Prices and plans change; check each tool's own site. We make Gradify, so weigh our view of it accordingly.</p>`],
       ["Which should you choose?", `<ul><li><b>Medicine or a language</b>: Anki, for its shared decks and scheduler. Gradify can make the cards from your own lectures to go alongside.</li><li><b>A class sharing vocab</b>: Quizlet.</li><li><b>Lots of lecture PDFs and little time</b>: Gradify, to get from notes to recall in a minute.</li><li><b>Disorganised across modules</b>: Notion, plus one recall tool.</li><li><b>Distracted</b>: Forest, or your phone's focus mode.</li></ul>`],
       ["What matters more than the tool", `<p>The method. Any of these works if you test yourself and space the reviews; none works if you only re-read. Start with <a href="/guides/active-recall/">active recall</a>.</p>`],
