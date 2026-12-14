@@ -9,6 +9,7 @@ export function glossaryTitle(term) {
   return firstFit([`What ${is} ${the}${T}? Definition and How to Use It`, `What ${is} ${the}${T}? Definition`, `${T}: Definition and How to Use It`, T]);
 }
 import { ALTS } from "./guides2.mjs";
+import { FREE_CELL, FREE_SHORT, FREE_ANSWER, gradifyShots, COMPARE_UPDATED } from "./compare-shared.mjs";
 import { GLOSSARY_MORE, GLOSSARY_TOPICS, TRY_AT } from "./glossary-more.mjs";
 
 const U = "2026-11-23";
@@ -29,7 +30,7 @@ export const COMPARE = [
     title: "Gradify vs Quizlet (2026): Which Is Better for Your Notes?",
     description: "An honest Gradify vs Quizlet comparison: making flashcards from your own notes, checking them, spaced repetition, shared sets and price, and who each one suits.",
     answer: "Use Quizlet if you want ready-made sets other students have shared, or a class set your teacher made. Use Gradify if you want flashcards made from your own lecture notes, checked line by line against them, and scheduled with spaced repetition up to your exam.",
-    rows: [["Flashcards from your own PDF or notes", "Yes, in about a minute, each linked to its source line", "Yes, with its AI tools; some need Quizlet Plus"], ["Cards checked against your notes", "Yes: mismatches marked to check", "No source check"], ["Library of other people's sets", "No: free courses in 30+ subjects instead", "Yes, very large: its biggest strength"], ["Spaced repetition", "FSRS, paced to your exam date", "Learn mode; full features on Plus"], ["Mind maps from notes", "Yes, editable", "No"], ["Classes and sharing", "Share links; class tools are planned", "Mature class features and Quizlet Live"], ["Price", "Free; Gradify Pro £10 a month for planning and no limits", "Free tier; Quizlet Plus is a paid subscription"]],
+    rows: [["Flashcards from your own PDF or notes", "Yes, in about a minute, each linked to its source line", "Yes, with its AI tools; some need Quizlet Plus"], ["Cards checked against your notes", "Yes: mismatches marked to check", "No source check"], ["Library of other people's sets", "No: free courses in 30+ subjects instead", "Yes, very large: its biggest strength"], ["Spaced repetition", "FSRS, paced to your exam date", "Learn mode; full features on Plus"], ["Mind maps from notes", "Yes, editable", "No"], ["Classes and sharing", "Share a pack by link; no live class games", "Mature class features and Quizlet Live"], ["Price", FREE_CELL, "Free tier; Quizlet Plus is a paid subscription"]],
     wins: "Quizlet wins on its library of shared sets, its classroom games and the number of students already using it. If your whole class shares one Quizlet set, use it.",
   },
   {
@@ -37,7 +38,7 @@ export const COMPARE = [
     title: "Gradify vs Anki (2026): Which Flashcard App Is Better?",
     description: "Gradify vs Anki, honestly compared: making cards, scheduling (both use FSRS), shared decks, add-ons, ease of use and price. When to use each, and how to use both.",
     answer: "Anki is the better choice if you want total control, offline use, add-ons and the huge shared decks used in medicine and languages. Gradify is easier if you want cards made from your own lecture notes in a minute, checked against them, with a schedule paced to your exam.",
-    rows: [["Making cards", "Automatic from a PDF or notes, each linked to its source line", "Typed by you (or imported); powerful note types"], ["Scheduler", "FSRS-5, paced to your exam date", "FSRS (optional since 23.10) or SM-2; fully configurable"], ["Shared decks", "Free courses in 30+ subjects", "Thousands of community decks (e.g. AnKing for medicine)"], ["Add-ons and customisation", "Few: built to work out of the box", "Hundreds of add-ons; card templates in HTML"], ["Learning curve", "Minutes", "Steeper: settings, note types, sync"], ["Offline", "Opens offline once installed as an app", "Fully offline"], ["Price", "Free; Gradify Pro £10 a month", "Free on desktop, web and Android; AnkiMobile on iPhone is a one-off purchase"]],
+    rows: [["Making cards", "Automatic from a PDF or notes, each linked to its source line", "Typed by you (or imported); powerful note types"], ["Scheduler", "FSRS-5, paced to your exam date", "FSRS (optional since 23.10) or SM-2; fully configurable"], ["Shared decks", "Free courses in 30+ subjects", "Thousands of community decks (e.g. AnKing for medicine)"], ["Add-ons and customisation", "Few: built to work out of the box", "Hundreds of add-ons; card templates in HTML"], ["Learning curve", "Minutes", "Steeper: settings, note types, sync"], ["Offline", "Opens offline once installed as an app", "Fully offline"], ["Price", FREE_CELL, "Free on desktop, web and Android; AnkiMobile on iPhone is a one-off purchase"]],
     wins: "Anki wins on control, offline use, add-ons and its community decks, and it's free on most platforms. If you already have a big Anki collection that works, keep it.",
   },
   {
@@ -45,7 +46,7 @@ export const COMPARE = [
     title: "Best Free Quizlet Alternatives in 2026 (Honest List) · Gradify",
     description: "Free alternatives to Quizlet for 2026: Anki, Gradify, RemNote, Knowt and Brainscape, compared on making cards from notes, spaced repetition and what's actually free.",
     answer: "The best free Quizlet alternatives are Anki (most powerful, free on desktop and Android), Gradify (flashcards made from and checked against your own notes) and RemNote (notes that become cards). Knowt and Brainscape are worth a look too.",
-    rows: [["Anki", "Serious memorisation, medicine, languages", "Free except on iPhone"], ["Gradify", "Turning your lecture notes into checked flashcards and a revision plan", "Free"], ["RemNote", "Writing notes that become flashcards", "Free tier"], ["Knowt", "Importing Quizlet-style sets and notes", "Free tier"], ["Brainscape", "Confidence-based repetition, pre-made classes", "Free tier"]],
+    rows: [["Anki", "Serious memorisation, medicine, languages", "Free except on iPhone"], ["Gradify", "Turning your lecture notes into checked flashcards and a revision plan", FREE_SHORT], ["RemNote", "Writing notes that become flashcards", "Free tier"], ["Knowt", "Importing Quizlet-style sets and notes", "Free tier"], ["Brainscape", "Confidence-based repetition, pre-made classes", "Free tier"]],
     head: ["Tool", "Best for", "Free?"],
     wins: "If what you like about Quizlet is its shared sets, none of these fully replaces it; Anki's shared decks come closest for medicine and languages.",
   },
@@ -54,14 +55,15 @@ export const COMPARE = [
 export function comparePages() {
   const pages = COMPARE.map((c) => {
     const head = c.head || ["", "Gradify", c.name.split(" vs ")[1] || ""];
-    const f = faq([[`Is Gradify better than ${c.name.split(" vs ")[1] || "Quizlet"}?`, c.answer], ["Is Gradify free?", "Yes. Making flashcards and mind maps from your notes, revising them and every course are free, with no card. Gradify Pro (£10 a month) adds planning and removes limits."]]);
+    const f = faq([[`Is Gradify better than ${c.name.split(" vs ")[1] || "Quizlet"}?`, c.answer], ["Is Gradify free?", FREE_ANSWER]]);
     return {
-      path: `compare/${c.slug}/index.html`, title: c.title, description: c.description, updated: U, crumbs: [["Compare", "compare/"], [c.name, `compare/${c.slug}/`]],
-      schema: [{ "@type": "Article", headline: c.name, dateModified: U, author: { "@id": "https://getgradify.com/#org" }, publisher: ORG, description: c.description }, f.schema],
+      path: `compare/${c.slug}/index.html`, title: c.title, description: c.description, updated: COMPARE_UPDATED, crumbs: [["Compare", "compare/"], [c.name, `compare/${c.slug}/`]],
+      schema: [{ "@type": "Article", headline: c.name, dateModified: COMPARE_UPDATED, author: { "@id": "https://getgradify.com/#org" }, publisher: ORG, description: c.description }, f.schema],
       body: `<h1>${c.name}</h1><p class="answer">${c.answer}</p>
     <div class="scroll"><table><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${c.rows.map((r) => `<tr>${r.map((x, i) => i ? `<td>${x}</td>` : `<th scope="row">${x}</th>`).join("")}</tr>`).join("")}</tbody></table></div>
     <p class="note">We make Gradify, so we've tried hard to be fair: features and prices of other tools change, so check their sites before you decide. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>
     <h2>Where the other tool is better</h2><p>${c.wins}</p>
+    ${gradifyShots()}
     <h2>Using both</h2><p>Many students use Gradify to get from a lecture PDF to checked cards fast, and keep a long-term tool alongside. Whatever you choose, the method matters most: <a href="/guides/active-recall/">active recall</a> plus <a href="/glossary/spaced-repetition/">spaced repetition</a>.</p>
     ${f.html}${related("More comparisons", COMPARE.filter((x) => x.slug !== c.slug).map((x) => [`compare/${x.slug}/`, x.name, ""]).concat([["guides/best-study-tools-for-university-students/", "The 7 best study tools for university students", ""]]))}`,
     };

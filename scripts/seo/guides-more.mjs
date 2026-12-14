@@ -143,4 +143,83 @@ export const GUIDE_MORE = {
     </ul>`,
       test: ["The lamp warms the water as you move it closer. Which variable is no longer controlled, and how would you fix it?", "Temperature, a control variable. Put a water bath or a clear tank of water between the lamp and the beaker, or use an LED lamp that gives off little heat, and monitor the temperature with a thermometer."] },
   ] },
+
+  // ---------- December 2026, batch 3 ----------
+  "unit-conversion": { updated: D, sections: [
+    { h: "A worked example: the ideal gas equation", html: `<p>A question gives 250 cm³ of gas at 25 °C and 101 kPa and asks how many moles. pV = nRT needs SI units, so convert every value before substituting.</p><div class="scroll"><table><thead><tr><th>Quantity</th><th>As given</th><th>In the units pV = nRT needs</th></tr></thead><tbody>${[
+      ["Volume", "250 cm³", "250 × 10⁻⁶ m³ = 2.50 × 10⁻⁴ m³ (1 m³ = 1,000,000 cm³)"],
+      ["Pressure", "101 kPa", "101,000 Pa"],
+      ["Temperature", "25 °C", "25 + 273 = 298 K"],
+    ].map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join("")}</tbody></table></div><p>n = pV ÷ RT = (101,000 × 2.50 × 10⁻⁴) ÷ (8.31 × 298) = 25.25 ÷ 2,476 = 0.0102 mol. Sense check: one mole of gas at room conditions fills about 24 dm³, and 0.25 dm³ is about a hundredth of that. Leaving the volume in cm³ would have given 10,200 mol, which fails that check at once.</p>`,
+      test: ["50.0 g of water warms by 6.0 °C when 0.0250 mol of acid is neutralised (c = 4.18 J g⁻¹ K⁻¹). What is ΔH in kJ mol⁻¹?", "q = 50.0 × 4.18 × 6.0 = 1,254 J = 1.254 kJ. 1.254 ÷ 0.0250 = 50.2, and the water warmed, so the reaction gave out heat: ΔH = −50.2 kJ mol⁻¹. Joules to kilojoules, and the sign, are where the marks go."] },
+    { h: "Doses: the same trap with higher stakes", html: `<p>A prescription is for 250 µg and the tablets are 0.5 mg. Convert to one unit first: 250 µg = 0.25 mg, so the dose is half a tablet. Read 250 µg as 250 mg and you'd give 500 tablets' worth, which is why healthcare courses drill this conversion until it's automatic.</p>` },
+  ] },
+  "definitions-vs-explanations": { updated: D, sections: [
+    { h: "A worked example: one question, two answers", html: `<p><b>Question (3 marks):</b> Explain why a red blood cell placed in pure water bursts.</p><div class="scroll"><table><thead><tr><th>Answer</th><th>Why it scores what it does</th></tr></thead><tbody>
+      <tr><th scope="row">"Water moves into the cell by osmosis, so it bursts."</th><td>Likely 1 mark: it names osmosis, but skips why water moves in and why the cell can't stop it.</td></tr>
+      <tr><th scope="row">"Pure water has a higher water potential than the cytoplasm, so water moves into the cell by osmosis across the partially permeable membrane. The cell swells, and because an animal cell has no cell wall to resist the pressure, the membrane breaks."</th><td>Each step is linked to the next with "so" or "because": the difference in water potential, osmosis across the membrane, and the missing cell wall.</td></tr>
+    </tbody></table></div><p>The second answer contains the definition of osmosis, but it goes on to the consequence and the reason. That's the difference between define and explain.</p>`,
+      test: ["Define activation energy, then say how an explanation of why enzymes speed up reactions would go further.", "Definition: the minimum energy needed for a reaction to happen. An explanation adds the chain: the enzyme's active site binds the substrate, which lowers the activation energy, so more molecules have enough energy to react and the rate increases."] },
+  ] },
+  "organic-mechanisms-revision": { updated: D, sections: [
+    { h: "A worked example: HBr adding to propene", html: `<ol><li>The C=C double bond is electron-rich, and the H in H–Br is δ+. Curly arrow: from the π bond to the H.</li><li>At the same time the H–Br bond breaks heterolytically: curly arrow from the bond to the Br, which leaves as Br⁻.</li><li>The H can join either carbon. Joining the end carbon leaves a secondary carbocation (the positive carbon has two alkyl groups pushing electron density towards it), which is more stable than the primary one, so it forms faster.</li><li>Br⁻ uses a lone pair to attack the positive carbon: curly arrow from the lone pair to the C⁺.</li></ol><p>Major product: 2-bromopropane. Every arrow followed from asking "where are the electrons, and what can accept them?", and the major product followed from carbocation stability. That's the electron logic doing the work memorising would otherwise have to.</p>`,
+      test: ["Cyanide ions react with ethanal. Which atom does CN⁻ attack, what's the product, and why is it a racemic mixture?", "CN⁻ attacks the δ+ carbon of the C=O, and the oxygen then picks up H⁺ to give 2-hydroxypropanenitrile. The carbonyl group is planar, so CN⁻ attacks from above and below equally, giving equal amounts of the two enantiomers."] },
+  ] },
+  "open-book-exams": { updated: D, sections: [
+    { h: "What the research says about expecting an open book", html: `<p>In a 2011 study in <i>Memory</i>, Agarwal and Roediger told some students to expect an open-book test and others a closed-book one. On a later closed-book test, the students who had expected the open book remembered less than those who had expected a closed one. Expecting your notes to be there can lower how much you learn, so revise for an open-book exam as you would for any other.</p>` },
+    { h: "A worked example: one index entry", html: `<div class="scroll"><table><thead><tr><th>Topic</th><th>Formula or definition</th><th>Worked example</th><th>Where</th></tr></thead><tbody>
+      <tr><th scope="row">Present value</th><td>PV = FV ÷ (1 + r)ⁿ</td><td>£1,000 in 3 years at 5%: £863.84</td><td>Lecture 4 PDF, p. 12; seminar 2, Q3</td></tr>
+    </tbody></table></div><p>One line like this per topic sends you straight to the page in seconds. Build the index while you revise, not the night before, and test it with one timed past paper: any time you spend searching shows you an entry that's missing.</p>`,
+      test: ["You have a 3-hour open-book paper with 4 questions. How do you split the time?", "About 40 minutes a question, leaving 20 minutes to read the paper and check. Read all four first and note which index pages each needs, so lookups take seconds rather than minutes."] },
+  ] },
+  "how-to-make-good-flashcards": { updated: D, sections: [
+    { h: "A worked example: from a lecture paragraph to cards", html: `<p><b>Notes:</b> "Glycolysis takes place in the cytoplasm. One glucose is converted into two pyruvate, with a net gain of 2 ATP and 2 reduced NAD."</p><div class="scroll"><table><thead><tr><th>Weak card</th><th>Better cards</th></tr></thead><tbody>
+      <tr><td>Q: Glycolysis?<br>A: (the whole paragraph)</td><td>Where in the cell does glycolysis happen? → The cytoplasm.<br>What is one glucose converted into in glycolysis? → Two pyruvate.<br>What is the net ATP gain from glycolysis per glucose? → 2 ATP.<br>Besides ATP, what else does glycolysis produce per glucose? → 2 reduced NAD.</td></tr>
+    </tbody></table></div><p>Four small cards take seconds each, and when you miss one you know exactly which fact is shaky. The one big card you'd "sort of" know every time.</p>` },
+    { h: "Why one big stack beats several small ones", html: `<p>In a 2009 study in <i>Applied Cognitive Psychology</i>, Kornell had students learn vocabulary with flashcards, either as one large stack (so each card came round less often, with longer gaps) or as several small stacks (each card repeated in quick succession). The large stack produced better recall for most students, yet most of them believed the small stacks had worked better. Quick repetition feels easier, which is why it's easy to mistake for learning.</p>`,
+      test: ["You have 60 cards. Is it better to drill 10 at a time until each is perfect, or go through all 60 in one rotation?", "All 60 in one rotation, repeating the ones you miss: each card comes back after a longer gap, which is harder but leads to better recall later."] },
+  ] },
+  "study-myths": { updated: D, sections: [
+    { h: "The research behind myth 3", html: `<p>In 2008, Pashler, McDaniel, Rohrer and Bjork reviewed the evidence for learning styles in <i>Psychological Science in the Public Interest</i>. To support the idea, a study would need to show that people taught in their preferred style learn better, and those taught in a different style learn worse. They found very few studies designed to test that, and the ones that were didn't support it. What does help, for everyone, is matching the method to the material: diagrams for structures, worked problems for calculations.</p>` },
+    { h: "A worked example: a revision evening, before and after", html: `<div class="scroll"><table><thead><tr><th>Before</th><th>After</th></tr></thead><tbody>
+      <tr><td>Re-read lecture 5 and highlight (1 hour)</td><td>Blank page on lecture 5, then check it against the notes (20 minutes)</td></tr>
+      <tr><td>Phone on the desk, checking messages</td><td>Phone in another room; 25-minute timer</td></tr>
+      <tr><td>Watch a summary video (30 minutes)</td><td>Turn the gaps from the blank page into flashcards (15 minutes)</td></tr>
+      <tr><td>Feel ready</td><td>Two past-paper questions on lecture 5 (25 minutes)</td></tr>
+    </tbody></table></div><p>The "after" evening is shorter, and every part of it makes you retrieve something or shows you what you don't know.</p>`,
+      test: ["A friend says they're a visual learner, so they only watch videos. What would you suggest?", "Keep the videos if they help with understanding, but follow each one with a blank-page recall or questions. The evidence doesn't support learning styles, and testing yourself helps everyone."] },
+  ] },
+  "history-source-essays": { updated: D, sections: [
+    { h: "A worked example: one source, one paragraph", html: `<p><b>Question:</b> How valuable is this source for understanding British attitudes to the First World War in 1915?<br><b>Source:</b> Savile Lumley's 1915 recruiting poster, in which a child asks her father, "Daddy, what did YOU do in the Great War?"</p><div class="scroll"><table><thead><tr><th>Step</th><th>What you write</th></tr></thead><tbody>${[
+      ["Provenance", "Made in 1915 to persuade men to volunteer, before conscription began in 1916: its purpose is persuasion, not description."],
+      ["Content", "It plays on guilt and on how a man will be judged after the war; it shows nothing of the fighting itself."],
+      ["Context", "Voluntary enlistment was falling by 1915, and the government was turning to stronger persuasion, which explains the pressure in the poster."],
+      ["Judgement", "Valuable for what the authorities wanted men to feel and believed would work; limited as evidence of what most people actually felt."],
+    ].map(([a, b]) => `<tr><th scope="row">${a}</th><td>${b}</td></tr>`).join("")}</tbody></table></div><p>Each step answers the question asked, about attitudes in 1915, rather than describing the poster for its own sake. The judgement says what the source is valuable <i>for</i>.</p>`,
+      test: ["A diary entry by a soldier, written at the front in 1916 and never meant to be published. Name one strength and one limit for a question about soldiers' morale.", "Strength: private and written at the time, so less reason to disguise feelings than in a letter home or a published account. Limit: one soldier's view, on one day, in one place, so you can't assume it was typical without other evidence."] },
+  ] },
+  "medicinal-chemistry-labs-survival": { updated: D, sections: [
+    { h: "A worked example: the calculations to do before the lab", html: `<p><b>Dilution:</b> you need 100 cm³ of 0.050 mol dm⁻³ solution from a 1.00 mol dm⁻³ stock. c₁V₁ = c₂V₂, so V₁ = (0.050 × 100) ÷ 1.00 = 5.0 cm³ of stock, made up to 100 cm³ in a volumetric flask.</p><p><b>Percentage yield:</b> 2.00 g of salicylic acid (M = 138.12 g mol⁻¹) makes aspirin (M = 180.16 g mol⁻¹) one-to-one. Moles = 2.00 ÷ 138.12 = 0.01448 mol, so the theoretical yield is 0.01448 × 180.16 = 2.61 g. You recover 1.95 g: 1.95 ÷ 2.61 × 100 = 74.7%.</p><p>Both go in your lab book before you start, so in the lab you're checking numbers against a plan, not working them out with gloves on.</p>`,
+      test: ["Write the four parts of a flashcard for ACE inhibitors.", "Mechanism: block angiotensin-converting enzyme, so less angiotensin II forms. Uses: hypertension and heart failure. Adverse effects: dry cough, hyperkalaemia, low blood pressure after the first dose, and rarely angioedema. Monitoring: kidney function and potassium."] },
+  ] },
+  "winter-revision-plan": { updated: D, sections: [
+    { h: "A worked example: 30 days to a January exam", html: `<div class="scroll"><table><thead><tr><th>Days</th><th>Type</th><th>What you do</th></tr></thead><tbody>${[
+      ["1–4", "Rest", "No revision. Sleep, see people, do something that isn't work."],
+      ["5–18", "Light", "20 minutes of due flashcards a day. Christmas Day and Boxing Day off without guilt."],
+      ["19–30", "Focus", "Two 50-minute blocks: weakest topic first, then timed past-paper questions. Then flashcards."],
+    ].map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join("")}</tbody></table></div><p>That's 12 focus days, about 40% of the break, with the term's material kept alive before them. If you have two exams, split the focus days by date: the nearer exam gets the earlier ones.</p>`,
+      test: ["You missed six light days over the holidays. Do you need to start again?", "No. Do the flashcards that are due now, which catch up on what you've forgotten most, and carry on. Missing a few days costs some extra reviews, not the whole plan."] },
+  ] },
+  "freshers-study-system": { updated: D, sections: [
+    { h: "A worked example: the first-week setup", html: `<div class="scroll"><table><thead><tr><th>Module</th><th>Credits</th><th>Assessments</th><th>Weekly review</th></tr></thead><tbody>${[
+      ["Cell biology", "20", "Lab report (week 8), exam (January)", "Monday, 4–5 pm"],
+      ["Biochemistry", "20", "Problem sheets (fortnightly), exam (January)", "Wednesday, 2–3 pm"],
+      ["Study skills", "10", "Essay (week 10)", "Friday, 11–11.30 am"],
+    ].map((r) => `<tr><th scope="row">${r[0]}</th>${r.slice(1).map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p>Fill one row per module from the module handbook, put each assessment date in your calendar, and give each module a weekly slot sized roughly by its credits. In each slot, file that week's notes, make flashcards from them, and review the cards that are due.</p>`,
+      test: ["It's week 4 and one module's notes are still unfiled. What do you do in this week's slot?", "File and card this week's lecture first, so the backlog stops growing, then work back through the older ones a week or two at a time in the same slot."] },
+  ] },
+  "question-stems": { updated: D, sections: [
+    { h: "A worked example: 'suggest why'", html: `<p><b>Question (2 marks):</b> The rate of photosynthesis stops increasing at high light intensity. Suggest why.</p><ol><li><b>Principle:</b> limiting factors. The rate is limited by whichever factor is in shortest supply.</li><li><b>This context:</b> at high light intensity, light is no longer in short supply; another factor, such as carbon dioxide concentration or temperature, now limits the rate.</li><li><b>Consequence:</b> so increasing the light intensity further doesn't increase the rate.</li></ol><p>The question didn't say which factor, so naming a plausible one and explaining its effect earns the marks.</p>`,
+      test: ["In a titration, the first (rough) titre is 1.5 cm³ higher than the others. Account for the anomaly.", "The rough titration is done quickly to find the approximate end point, so it's easy to add too much solution and overshoot the colour change, giving a titre that's too high. That's why it's left out of the mean."] },
+  ] },
 };

@@ -531,3 +531,21 @@ test("each glossary term sends readers to three indexable topic pages, at a part
   }
   assert.ok(seen.size >= 40, "spread across topics, not the same few");
 });
+
+test("comparison pages state Free's real limits and show the real app", async () => {
+  const { FREE } = await import("../kit/data/limits.js");
+  const slugs = (await readdir(new URL("../compare/", import.meta.url), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name);
+  assert.ok(slugs.length >= 7);
+  for (const s of slugs) {
+    const html = await read(`compare/${s}/index.html`);
+    // Gradify's own row never says just "Free": Free has limits (kit/data/limits.js)
+    assert.doesNotMatch(html, /<th scope="row">Gradify<\/th><td>[^<]*<\/td><td>Free(;[^<]*)?<\/td>/, `${s}: Gradify's row says only Free`);
+    assert.match(html, new RegExp(`${FREE.flashcards} flashcard sets`), `${s} states the Free flashcard limit`);
+    assert.doesNotMatch(html, /every course are free|class tools are planned/, `${s} repeats an old claim`);
+    // the two screenshots, with their real sizes and descriptions
+    for (const [img, w, h] of [["cards", 1664, 1096], ["study", 1480, 1012]]) {
+      assert.match(html, new RegExp(`<img src="/assets/screens/compare/${img}\\.webp" width="${w}" height="${h}"[^>]* alt="[^"]{40,}"`), `${s} shows ${img}`);
+      assert.ok(existsSync(new URL(`../assets/screens/compare/${img}.webp`, import.meta.url)));
+    }
+  }
+});
