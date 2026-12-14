@@ -881,6 +881,16 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7); }
 
 /* study plans: the exam board's papers (scripts/seo/programmatic.mjs, examsBlock) */
-.exam-table th[scope="row"] { white-space: nowrap; }
+.exam-table th[scope="row"] { min-width: 9em; }
+.exam-table td[data-label="Length"] { white-space: nowrap; }
+/* a phone: each paper is a card, its figures labelled */
+@media (max-width: 640px) {
+  .exam-table thead { display: none; }
+  .exam-table, .exam-table tbody, .exam-table tr, .exam-table th[scope="row"], .exam-table td { display: block; }
+  .exam-table tr { padding: 10px 0; border-bottom: 1px solid var(--line, rgba(127,127,127,.2)); }
+  main.seo .exam-table th[scope="row"], main.seo .exam-table td { padding: 2px 0; border: 0; min-width: 0; }
+  .exam-table td::before { content: attr(data-label) ": "; font-weight: 600; }
+  .exam-table td:empty { display: none; }
+}
 .exam-table th[scope="row"] small { font-weight: 500; opacity: .75; }
 .exam-src { margin-top: 10px; }

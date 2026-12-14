@@ -282,12 +282,15 @@ const TIPS = {
 };
 const familyOf = (slug) => Object.keys(FAMILY).find((k) => FAMILY[k].includes(slug)) || "general";
 
-// AQA's June 2027 exams for the study plans that have them (data/exams/aqa-2027.json, scripts/exams/aqa-exams.mjs):
-// dates from AQA's final timetables, marks and weightings from its specifications, each source linked on the page
-const EXAMS = JSON.parse(readFileSync(new URL("data/exams/aqa-2027.json", root), "utf8")).plans;
+// June 2027 exams for the study plans that have them, by board: AQA (data/exams/aqa-2027.json, scripts/exams/aqa-exams.mjs)
+// and Pearson Edexcel (data/exams/edexcel-2027.json, scripts/exams/edexcel-exams.mjs). Dates from each board's final
+// timetable, marks and weightings from its specification, each source linked on the page.
+const examData = (f) => JSON.parse(readFileSync(new URL(`data/exams/${f}`, root), "utf8")).plans;
+const AQA_EXAMS = examData("aqa-2027.json"), EDEXCEL_EXAMS = examData("edexcel-2027.json");
+const examsFor = (key) => [AQA_EXAMS[key], ...(EDEXCEL_EXAMS[key] || [])].filter(Boolean);
+const BOARD_PAGE = { AQA: "AQA's dates and timetables", "Pearson Edexcel": "Pearson's exam timetables" };
 const longDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-function examsBlock(key) {
-  const e = EXAMS[key]; if (!e) return "";
+function examTable(e) {
   // one row per paper: tiers (1F, 1H) and a choice of programming language (1A, 1B …) sit on the same date
   const rows = [];
   for (const x of e.papers) {
@@ -300,10 +303,18 @@ function examsBlock(key) {
     r.note = tiered ? "Foundation or Higher" : "one per programming language";
     if (!tiered) r.name = r.name.replace(/\s*\((?:Option [A-Z] - )?[^)]*\)\s*/, " ").trim().replace(/ On screen$/, " (on screen)");
   }
-  return `<h2 id="exams">If you sit ${esc(e.qualification)}: your exams in June 2027</h2>
-    <p>Each paper's date and length are from AQA's timetable, and its marks and weighting from AQA's specification. Other exam boards (Pearson Edexcel, OCR, WJEC Eduqas) set different papers on different dates: check your own board's timetable.</p>
-    <div class="scroll"><table class="exam-table"><thead><tr><th>Paper</th><th>Date</th><th>Length</th><th>Marks</th><th>Of the grade</th>${rows.some((r) => r.assesses) ? "<th>What's assessed</th>" : ""}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.nea ? "Non-exam assessment" : r.name)}<br><small>${esc(r.codes.join(", "))}${r.note ? ` (${esc(r.note)})` : ""}</small></th><td>${r.nea ? `Coursework: your school sends AQA the marks by ${esc(longDay(r.due))}` : `${esc(longDay(r.date))}, ${r.session === "am" ? "morning" : "afternoon"}`}</td><td>${r.nea ? "–" : esc(r.duration)}</td><td>${r.marks ?? "–"}</td><td>${r.weight ? `${esc(String(r.weight))}%` : "–"}</td>${rows.some((x) => x.assesses) ? `<td>${esc(r.assesses || "")}</td>` : ""}</tr>`).join("")}</tbody></table></div>
-    <p class="exam-src"><small>Sources: ${e.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.what)}</a>`).join("; ")}; read ${esc(longDay(e.sources[0].read).replace(/^\w+ /, ""))}. Timetables can change: check <a href="${esc(e.sources[0].page)}" rel="noopener">AQA's dates and timetables</a> before your exam.</small></p>`;
+  const what = rows.some((r) => r.assesses);
+  return `<h3>If you sit ${esc(e.qualification)}</h3>
+    <div class="scroll"><table class="exam-table"><thead><tr><th>Paper</th><th>Date</th><th>Length</th><th>Marks</th><th>Of the grade</th>${what ? "<th>What's assessed</th>" : ""}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.nea ? "Non-exam assessment" : r.name)}<br><small>${esc(r.codes.join(", "))}${r.note ? ` (${esc(r.note)})` : ""}</small></th><td data-label="Date">${r.nea ? `Coursework: your school sends ${esc(e.board)} the marks by ${esc(longDay(r.due))}` : `${esc(longDay(r.date))}, ${r.session === "am" ? "morning" : "afternoon"}`}</td><td data-label="Length">${r.nea ? "–" : esc(r.duration)}</td><td data-label="Marks">${r.marks ?? "–"}</td><td data-label="Of the grade">${r.weight ? `${esc(String(r.weight))}%` : "–"}</td>${what ? `<td data-label="What's assessed">${esc(r.assesses || "")}</td>` : ""}</tr>`).join("")}</tbody></table></div>
+    <p class="exam-src"><small>Sources: ${e.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.what)}</a>`).join("; ")}; read ${esc(longDay(e.sources[0].read).replace(/^\w+, /, ""))}. Timetables can change: check <a href="${esc(e.sources[0].page)}" rel="noopener">${esc(BOARD_PAGE[e.board] || `${e.board}'s timetable`)}</a> before your exam.</small></p>`;
+}
+function examsBlock(key) {
+  const list = examsFor(key); if (!list.length) return "";
+  const boards = [...new Set(list.map((e) => e.board))], others = ["AQA", "Pearson Edexcel", "OCR", "WJEC Eduqas"].filter((b) => !boards.includes(b));
+  const and = (xs) => xs.length > 1 ? `${xs.slice(0, -1).join(", ")} or ${xs.at(-1)}` : xs[0];
+  return `<h2 id="exams">Your exams in June 2027</h2>
+    <p>Find your exam board below. Each paper's date and length are from the board's final timetable, and its marks and weighting from the board's specification. ${others.length ? `If you sit ${esc(and(others))}, your papers and dates are different: check your own board's timetable.` : ""}</p>
+    ${list.map(examTable).join("\n    ")}`;
 }
 
 function planPage(c, p) {
@@ -328,7 +339,7 @@ function planPage(c, p) {
     ...(alone ? [`${alone} Study Plan: ${weeks}-Week Revision Timetable`, `${alone} Study Plan (${weeks} Weeks)`, `${alone} Study Plan`] : []), named.length <= 60 ? named : `${named.slice(0, 57).replace(/\s+\S*$/, "")}…`]);
   const description = `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`;
   return {
-    path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: EXAMS[`${c.slug}-${p.id}`]?.sources[0].read || "2026-11-23", crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], [p.name, `study-plan/${c.slug}-${p.id}/`]],
+    path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: examsFor(`${c.slug}-${p.id}`).map((e) => e.sources[0].read).sort().at(-1) || "2026-11-23", crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], [p.name, `study-plan/${c.slug}-${p.id}/`]],
     schema: [{ "@type": "Course", name: p.name, description: p.sub || description, url: `https://getgradify.com${c.page}#/paths`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: `P${weeks}W` }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } }],
     body: `<h1>${esc(p.name)} study plan</h1>
     <p class="answer">${esc(p.sub || `A path through ${c.name}.`)} At four lessons a study day, five days a week, the ${plural(total, "lesson")} in this plan take about ${plural(weeks, "week")}, with flashcards and practice questions in every lesson.</p>

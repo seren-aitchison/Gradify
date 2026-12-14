@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { timetableRows, specPapers, PLANS } from "../scripts/exams/aqa-exams.mjs";
+import * as edexcel from "../scripts/exams/edexcel-exams.mjs";
 
 const data = JSON.parse(await readFile(new URL("../data/exams/aqa-2027.json", import.meta.url), "utf8")).plans;
 
@@ -42,7 +43,53 @@ test("every plan in the batch has its papers, dated in the 2027 summer series, w
 test("the study plan pages show their exams and link both sources", async () => {
   for (const plan of Object.keys(data)) {
     const html = await readFile(new URL(`../study-plan/${plan}/index.html`, import.meta.url), "utf8");
-    assert.match(html, /<h2 id="exams">If you sit AQA /, plan);
+    assert.match(html, /<h2 id="exams">Your exams in June 2027<\/h2>[\s\S]*<h3>If you sit AQA /, plan);
     for (const s of data[plan].sources) assert.ok(html.includes(`href="${s.url}"`), `${plan}: links ${s.url}`);
+  }
+});
+
+// ---------- Pearson Edexcel ----------
+const pe = JSON.parse(await readFile(new URL("../data/exams/edexcel-2027.json", import.meta.url), "utf8")).plans;
+
+test("Edexcel timetable rows: the subject view, each paper once, tiers kept, a wrapped name cut cleanly", () => {
+  const t = `Monday 07 June          9BI0 01   Biology B                      Paper 1: Advanced Biochemistry, Microbiology and Genetics      Afternoon    1h 45m
+Biology B                         9BI0 01    Paper 1: Advanced Biochemistry, Microbiology and Genetics      Monday 07 June     Afternoon    1h 45m
+Biology B                         9BI0 03    Paper 3: General and Practical Principles in Biology           Friday 18 June      Morning     2h 30m
+Computer Science      1CP2 02    Paper 2: Application of Computational Thinking (Onscreen using an    Wednesday 19 May    Morning    2h 00m
+Mathematics           1MA1 1F    Paper 1 (Non-Calculator) Foundation Tier       Friday 14 May       Morning     1h 30m`;
+  assert.deepEqual(edexcel.timetableRows(t, "9BI0"), [
+    { code: "9BI0/01", name: "Paper 1: Advanced Biochemistry, Microbiology and Genetics", duration: "1h 45m", date: "2027-06-07", session: "pm" },
+    { code: "9BI0/03", name: "Paper 3: General and Practical Principles in Biology", duration: "2h 30m", date: "2027-06-18", session: "am" },
+  ]);
+  assert.equal(edexcel.timetableRows(t, "1CP2")[0].name, "Paper 2: Application of Computational Thinking (on screen)");
+  assert.deepEqual(edexcel.timetableRows(t, "1MA1").map((r) => [r.code, r.name, r.duration]), [["1MA1/1F", "Paper 1 (Non-Calculator)", "1h 30m"]]);
+});
+
+test("Edexcel spec papers: each paper's box, a shared box for papers listed together, the overview before the details", () => {
+  const raw = "Paper 1: Pure Mathematics 1 (*Paper code: 9MA0/01)\nPaper 2: Pure Mathematics 2 (*Paper code: 9MA0/02)\nEach paper is:\n2-hour written examination\n33.33% of the qualification\n100 marks\nPaper 3: Statistics and Mechanics (*Paper code: 9MA0/03)\n2-hour written examination\n33.33% of the qualification\n100 marks\n"
+    + "Paper 1: Foundations\n*Paper code: 9PS0/01\n35% of the\nSections A–D total 70 marks\nThe assessment consists of 90 marks.\nPaper 1\n*Paper code: 9PS0/01\n50% of the qualification\n10 marks\n";
+  const s = edexcel.specPapers(raw);
+  assert.deepEqual([...s], [["9MA0/01", { marks: 100, weight: "33.33" }], ["9MA0/02", { marks: 100, weight: "33.33" }], ["9MA0/03", { marks: 100, weight: "33.33" }], ["9PS0/01", { marks: 90, weight: "35" }]]);
+});
+
+test("every Edexcel plan has each paper's date, length, marks and weighting, adding to 100%, and two linked Pearson sources", () => {
+  assert.deepEqual(Object.keys(pe).sort(), Object.keys(edexcel.PLANS).sort());
+  for (const [plan, quals] of Object.entries(pe)) for (const e of quals) {
+    assert.ok(e.papers.length >= 2, plan);
+    for (const p of e.papers) { assert.match(p.date, /^2027-0[56]-\d{2}$/, plan); assert.match(p.session, /^(am|pm)$/); assert.match(p.duration, /^\d+h( \d+m)?$|^\d+m$/); assert.ok(p.marks > 0 && p.weight, `${plan} ${p.code}`); }
+    const papers = [...new Map(e.papers.map((p) => [p.code.replace(/[A-Z]$/, ""), p])).values()];
+    const total = papers.reduce((s, p) => s + Number(p.weight), 0);
+    assert.ok(Math.abs(total - 100) < 0.02, `${plan}: weightings add to ${total}`);   // Pearson writes thirds as 33.33%
+    assert.equal(e.sources.length, 2); for (const s of e.sources) assert.match(s.url, /^https:\/\/qualifications\.pearson\.com\/content\/dam\/pdf\//);
+  }
+});
+
+test("the study plan pages show the Edexcel exams and link both sources", async () => {
+  for (const [plan, quals] of Object.entries(pe)) {
+    const html = await readFile(new URL(`../study-plan/${plan}/index.html`, import.meta.url), "utf8");
+    for (const e of quals) {
+      assert.ok(html.includes(`<h3>If you sit ${e.qualification.replace(/&/g, "&amp;")}</h3>`), `${plan}: ${e.qualification}`);
+      for (const s of e.sources) assert.ok(html.includes(`href="${s.url}"`), `${plan}: links ${s.url}`);
+    }
   }
 });
