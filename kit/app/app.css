@@ -1,6 +1,10 @@
 /* The Gradify app. Builds on assets/styles.css (tokens, glass, buttons). */
 @import url("../styles/flashcards.css");
 .app-body main { padding: 28px 0 120px; outline: none; }
+/* the top bar's 10px top margin would otherwise collapse up through .wrap and body, which then sit 10px down until
+   app-nav.js makes .wrap the sidebar's grid (a grid keeps its children's margins in) on wide screens: the body's box
+   jumping up counts as a layout shift. Kept from the start instead; :where() so .lo-shell's grid still wins */
+:where(.app-body > .wrap) { display: flow-root; }
 .app-bar { gap: 12px; }
 .app-nav { display: flex; gap: 2px; margin-left: 12px; padding: 3px; border-radius: 999px; background: var(--inset); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .35); }
 .app-nav a { text-decoration: none; padding: 7px 14px; border-radius: 999px; font-size: 14px; color: var(--mute); }
@@ -1676,7 +1680,7 @@ body.side-open body.side-open /* phones: set-up's Continue stays in reach at the
    Gradify mark; large choice cards; one Continue that lights up once something is chosen. */
 html.onb .lo-side, html.onb .app-bar, html.onb .tabbar, html.onb .sec-screens, html.onb .lo-tabs { display: none !important; }
 html.onb #view { max-width: none; }
-html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with the sidebar */
+html.onb .lo-shell { display: flow-root; }   /* the sidebar's grid column goes with the sidebar */
 .onb-screen { max-width: 880px; margin: 0 auto; padding: 24px 0 140px; display: grid; gap: 28px; }
 .onb-top { display: flex; align-items: center; gap: 16px; }
 .onb-back { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; color: var(--fg); flex: none; }
