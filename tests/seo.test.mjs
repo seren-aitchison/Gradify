@@ -567,3 +567,20 @@ test("note and PDF tool pages state the Free plan's real limit in their search s
   for (const s of ["pdf-to-flashcards", "notes-to-flashcards", "powerpoint-to-flashcards"]) assert.match(files.get(`${s}/index.html`), new RegExp(`<meta name="description" content="[^"]*Free plan: ${FREE.flashcards} flashcard sets`), s);
   for (const s of ["study-guide-maker", "lecture-notes-to-mind-map", "notes-to-cheat-sheet"]) assert.match(files.get(`${s}/index.html`), new RegExp(`<meta name="description" content="[^"]*${FREE.tool} uses`), s);
 });
+
+test("every indexable page is linked from at least two others and is at most three clicks from the homepage", async () => {
+  // the internal link graph over every page in the sitemap, read from the built pages (generated and hand-written)
+  const urls = [...new Set((await sitemapUrls()).map((u) => u.replace("https://getgradify.com/", "")))];
+  const live = new Set(urls), file = (u) => (u === "" || u.endsWith("/") ? `${u}index.html` : u);
+  const out = new Map(), inbound = new Map(urls.map((u) => [u, 0]));
+  for (const u of urls) {
+    const html = await read(file(u)).catch(() => "");
+    const to = new Set([...html.matchAll(/href="\/([^"#?]*)/g)].map((m) => m[1]).filter((x) => x !== u && live.has(x)));
+    out.set(u, to); for (const x of to) inbound.set(x, inbound.get(x) + 1);
+  }
+  const depth = new Map([["", 0]]); let front = [""];
+  while (front.length) { const next = []; for (const u of front) for (const x of out.get(u) || []) if (!depth.has(x)) { depth.set(x, depth.get(u) + 1); next.push(x); } front = next; }
+  const thin = urls.filter((u) => u !== "" && inbound.get(u) < 2), deep = urls.filter((u) => !(depth.get(u) <= 3));
+  assert.deepEqual(thin, [], `linked from fewer than two pages: ${thin.slice(0, 10).join(", ")}`);
+  assert.deepEqual(deep, [], `more than three clicks from the homepage (or unreachable): ${deep.slice(0, 10).join(", ")}`);
+});

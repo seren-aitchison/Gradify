@@ -71,7 +71,7 @@ export const FEATURE_PAGES = {
     what: "Gradify works out which concept you mean and looks through visuals that already exist and have passed their checks. Molecules are built from checked structures and rendered in Blender; computed visuals come straight from the equations. Nothing is generated on the spot without those checks. If nothing fits yet, you can request it, and the new visual goes through the same checks before anyone sees it.",
     steps: ["Open Tools in the Gradify app and choose Visualise.", "Type the concept you want to see, or pick a suggestion.", "Turn and zoom the 3D view, or open the lesson or simulation it comes from."],
     good: ["Picturing molecules and structures you only know as diagrams", "Seeing what a field or wave actually looks like", "Revising for practical and structure questions"],
-    links: [["scigradify/", "SciGradify: biology, chemistry and physics"], ["glossary/dual-coding/", "Dual coding"]] },
+    links: [["scigradify/3d.html", "The cell in 3D"], ["medgradify/3d.html", "The body in 3D"], ["pharmagradify/3d.html", "Drug targets in 3D"], ["vetgradify/3d.html", "The dog in 3D"], ["engineergradify/3d.html", "The engine in 3D"], ["site-map.html#3d-models-by-subject", "3D models for every subject"], ["glossary/dual-coding/", "Dual coding"]] },
   "chant-podcasts": { title: "Revision Chant Podcasts for Every Unit", tool: "podcast", src: "kit/tools/learn.js",
     answer: "Chant podcasts turn every unit of a Gradify course into an episode of short, repeated chants of its key facts, played back to back. You listen hands-free, on a walk or a commute.",
     what: "Each episode is built from the unit's own key terms and facts and read aloud by your device's voice, with repetition so the facts stick. Pick a course and Gradify plays its units one after another, so you can revise without looking at a screen.",
@@ -313,7 +313,9 @@ export function featurePages() {
   for (const [slug, f] of bySlug) {
     const p = FEATURE_PAGES[slug]; if (!p) continue;
     const cat = CATS[f.cat], live = usable(f), owned = Boolean(p.owner), href = f.href?.startsWith("#") ? "/" : `/${f.href}`;
-    const siblings = FEATURES.filter((x) => x.cat === f.cat && x !== f && FEATURE_PAGES[featureSlug(x)]).slice(0, 6).map((x) => [`features/${featureSlug(x)}/`, x.n, firstSentence(FEATURE_PAGES[featureSlug(x)].answer)]);
+    // the next six in the category, wrapping round, so every feature page is listed by six others (not just the first six)
+    const cat6 = FEATURES.filter((x) => x.cat === f.cat && FEATURE_PAGES[featureSlug(x)]), at = cat6.indexOf(f);
+    const siblings = [...cat6.slice(at + 1), ...cat6.slice(0, Math.max(0, at))].slice(0, 6).map((x) => [`features/${featureSlug(x)}/`, x.n, firstSentence(FEATURE_PAGES[featureSlug(x)].answer)]);
     const q = faq([[`Is ${f.n} free?`, availability(f, p)], [`Where can I use ${f.n}?`, `${f.n} works ${WHERE[f.where]}. One Gradify account works on every Gradify site.`]], "Questions");
     const body = `<h1>${esc(f.n)}</h1>
     <p class="answer">${esc(p.answer)}</p>

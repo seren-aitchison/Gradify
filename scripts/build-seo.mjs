@@ -13,9 +13,9 @@
 //   node scripts/build-seo.mjs           rewrite them all
 //   node scripts/build-seo.mjs --check   exit 1 if any is out of date (CI and tests/seo.test.mjs)
 import { readFile, writeFile, mkdir, rm, readdir } from "node:fs/promises";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname } from "node:path";
-import { page, esc } from "./seo/shell.mjs";
+import { page, esc, related } from "./seo/shell.mjs";
 import { toolPages, TOOLS, LANDINGS, landingPages } from "./seo/tools.mjs";
 import { guidePages, GUIDES } from "./seo/guides.mjs";
 import { comparePages, COMPARE, glossaryPages, TERMS, templatePages, TEMPLATES, aboutPages } from "./seo/pages.mjs";
@@ -51,13 +51,32 @@ import { verifiedPages } from "./seo/verified.mjs";
 import { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY } from "./seo/folders.mjs";
 export { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY };
 
+// Pages under the same breadcrumb parent (the AP subjects, the test-prep guides, the set texts' quotes, a topic's
+// lessons…) link to each other: a "More in <section>" block lists the siblings a page doesn't already link to. Only for
+// sections of 2 to 12 indexable pages, so it's a short list of close relatives, never a wall of links.
+const SIBLINGS_MAX = 12;
+export function linkSiblings(specs) {
+  const href = (p) => p.replace(/(^|\/)index\.html$/, "$1");
+  const groups = new Map();
+  for (const s of specs) {
+    if (s.raw || s.noindex || !s.body || !(s.crumbs?.length >= 2)) continue;
+    const parent = s.crumbs.at(-2);
+    if (!groups.has(parent[1])) groups.set(parent[1], { name: parent[0], pages: [] });
+    groups.get(parent[1]).pages.push(s);
+  }
+  for (const { name, pages } of groups.values()) {
+    if (pages.length < 2 || pages.length > SIBLINGS_MAX) continue;
+    for (const s of pages) {
+      const missing = pages.filter((x) => x !== s && !s.body.includes(`href="/${href(x.path)}"`));
+      if (missing.length) s.body += related(`More in ${name}`, missing.map((x) => [href(x.path), x.crumbs.at(-1)[0], ""]));
+    }
+  }
+}
 function siteMapPage(pages, courses) {
   const list = (items) => `<ul>${items.map(([h, l]) => `<li><a href="/${h}">${esc(l)}</a></li>`).join("")}</ul>`;
   const live = SITES.filter((s) => ["live", "beta"].includes(s.status) && s.built);
-  return page({
-    path: "site-map.html", title: "Site Map: Every Gradify Page · Gradify", description: "Every part of Gradify on one page: the app, every subject site, free study tools, guides, comparisons, the glossary, templates, topics and study plans.", crumbs: [["Site map", "site-map.html"]], ogType: "website", share: false, cta: false,
-    body: `<h1>Site map</h1>
-    <h2>Gradify</h2>${list([["", "Home"], ["app.html", "The Gradify app"], ["explore.html", "Explore"], ["journey.html", "Journey"], ["pricing.html", "Pricing"], ["about.html", "About"], ["quality.html", "Quality and coverage"], ["ambassadors.html", "Campus ambassadors"], ["privacy.html", "Privacy"], ["terms.html", "Terms"]])}
+  const body0 = `<h1>Site map</h1>
+    <h2>Gradify</h2>${list([["", "Home"], ["app.html", "The Gradify app"], ["explore.html", "Explore"], ["journey.html", "Journey"], ["pricing.html", "Pricing"], ["about.html", "About"], ["quality.html", "Quality and coverage"], ["ambassadors.html", "Campus ambassadors"], ["library/rules/", "Library rules and reporting"], ["privacy.html", "Privacy"], ["terms.html", "Terms"]])}
     <h2>Features</h2>${list([["features/", "Every Gradify feature"], ...FEATURES.filter((f) => FEATURE_PAGES[featureSlug(f)] && f.plan !== "pro").map((f) => [`features/${featureSlug(f)}/`, f.n])])}
     <h2>Subject sites</h2>${list(live.map((s) => [`${slugOf(s)}/`, s.n]))}
     <h2>Free study tools</h2>${list([...TOOLS.map((t) => [`tools/${t.slug}/`, t.name]), ...TOOLS2.map((t) => [`tools/${t.slug}/`, t.name]), ["tools/bookmarklet/", "Send to Gradify bookmarklet"], ["investorgradify/tools/", "Compound interest and fund fee calculator"], ...LANDINGS.map((l) => [`${l.slug}/`, l.name])])}
@@ -69,7 +88,24 @@ function siteMapPage(pages, courses) {
     <h2>Glossary</h2>${list(TERMS.map(([s, n]) => [`glossary/${s}/`, n]))}
     <h2>Templates</h2>${list(TEMPLATES.map(([s, n]) => [`templates/${s}/`, n]))}
     <h2>Topics by subject</h2>${list(courses.map((p) => [p.path.replace(/index\.html$/, ""), p.title.replace(/ Revision( Notes)?\b.*$/, "")]))}
-    <h2>Study plans</h2>${list([["study-plan/", "All study plans"]])}`,
+    <h2>Study plans</h2>${list([["study-plan/", "All study plans"]])}`;
+  return page({
+    path: "site-map.html", title: "Site Map: Every Gradify Page · Gradify", description: "Every part of Gradify on one page: the app, every subject site, free study tools, guides, comparisons, the glossary, templates, topics and study plans.", crumbs: [["Site map", "site-map.html"]], ogType: "website", share: false, cta: false,
+    body: `${body0}
+    ${(() => {
+      // every section's front page this map doesn't already list (GCSE and A level subjects, AP, test prep, set texts,
+      // poems, reference charts, worksheets…), so no section is more than two clicks from the homepage
+      const listed = new Set([...body0.matchAll(/href="\/([^"#?]*)"/g)].map((m) => m[1]));
+      const hubs = pages.filter((p) => /^[^/]+\/index\.html$/.test(p.path) && !p.noindex && !listed.has(p.path.replace(/index\.html$/, "")))
+        .map((p) => [p.path.replace(/index\.html$/, ""), (p.crumbs?.at(-1)?.[0]) || p.title.replace(/ [·|:].*$/, "")]).sort((x, y) => x[1].localeCompare(y[1]));
+      return hubs.length ? `<h2>More revision</h2>${list(hubs)}` : "";
+    })()}
+    ${(() => {
+      // each subject site's 3D page (and Sport's muscle map), linked from nowhere else that a crawler can follow
+      const shots = live.flatMap((x) => ["3d.html", "body.html"].map((f) => `${slugOf(x)}/${f}`)).filter((f) => existsSync(new URL(f, root)));
+      const name = (f) => readFileSync(new URL(f, root), "utf8").match(/<title>([^<]*)<\/title>/)?.[1].replace(/ [·|:].*$/, "").replace(/&amp;/g, "&") || f;
+      return shots.length ? `<h2>3D models by subject</h2>${list(shots.map((f) => [f, name(f)]))}` : "";
+    })()}`,
   });
 }
 
@@ -252,6 +288,7 @@ export async function outputs() {
   const prog = await programmaticPages();
   const lessons = await lessonPages();
   const specs = [...lessons, ...featurePages(), ...hubPages(), ...ws3Pages(), ...ws5Pages(), ...ws6Pages(), ...ws7Pages(), ...ws8Pages(), ...ws9Pages(), ...ws10Pages(), ...ws11Pages(), ...ws13Pages(), ...clusterPages(), libraryIndex(), libraryRules(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...(await verifiedPages()), ...prog];
+  linkSiblings(specs);
   const files = new Map(specs.map((s) => [s.path, s.raw ? s.html : page(s)]));
   const courses = prog.filter((p) => /^topics\/[^/]+\/index\.html$/.test(p.path));
   files.set("site-map.html", siteMapPage(specs, courses));

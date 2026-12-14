@@ -143,6 +143,7 @@ function hub(slug, s, lv) {
     <p>Or turn your own notes into flashcards: <a href="/pdf-to-flashcards/">from a PDF</a>, <a href="/notes-to-flashcards/">from typed notes</a>, or a <a href="/study-guide-maker/">one-page study guide</a>. Free to try, no sign-up.</p>
     ${tools.length ? `<h2 id="tools">Free ${esc(s.name.toLowerCase())} tools</h2><ul class="link-list">${tools.map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}
     ${f.html}
+    ${slug === "english-literature" ? `<p>Set texts and poems: <a href="/set-texts/">key quotes from each set text</a> · <a href="/poems/">anthology poems explained</a></p>` : ""}
     <p>Also: <a href="${other}">${esc(otherName)}</a> · <a href="/${L.dir}/">every ${esc(L.name)} subject</a> · <a href="/tools/grade-boundaries/">grade boundaries</a></p>
     <h2>Sources</h2><ul class="small">${boardsList.map((x) => `<li><a href="${EXAM_META.sources[x][0]}" rel="noopener">${esc(x)}: ${esc(EXAM_META.sources[x][1])}</a></li>`).join("")}<li>Specification pages linked above, each checked on ${esc(longDate(CHECKED))}.</li></ul>`,
     schema: [article(title, `${name} specifications, past papers and 2027 exam dates by board.`), f.schema],

@@ -7,7 +7,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 // The course pages themselves are an app (hash routes); these are static HTML that search engines and AI crawlers read
 // without JavaScript, each linking into the live lesson.
 import { readFile } from "node:fs/promises";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
@@ -157,7 +157,7 @@ function unitPage(c, u) {
     <h2>How to revise ${esc(u.title)}</h2><p>Test yourself before you re-read: answer the flashcards from memory, review the ones you miss after 1, 3 and 7 days, and finish with the practice questions. <a href="/guides/active-recall/">How active recall works</a>. Got your own lecture notes on this? <a href="/pdf-to-flashcards/">Turn them into flashcards</a> checked against what you wrote.</p>
     <nav class="unit-nav" aria-label="Next and previous topics">${prev ? `<a href="/topics/${c.slug}/${prev.id}/">← Previous: ${esc(prev.title)}</a>` : "<span></span>"}${next ? `<a href="/topics/${c.slug}/${next.id}/">What to study next: ${esc(next.title)} →</a>` : ""}</nav>
     ${plans.length ? related("Study plans that include this topic", plans.slice(0, 6).map((p) => [`study-plan/${c.slug}-${p.id}/`, p.name, p.sub || ""])) : ""}
-    ${related(`More ${c.name}`, [[`topics/${c.slug}/`, `All ${c.name} topics`, ""], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, "with answers"]] : []), ...c.units.filter((x) => x.id !== u.id).slice(Math.max(0, i - 2), Math.max(0, i - 2) + 3).map((x) => [`topics/${c.slug}/${x.id}/`, x.title, plural(x.lessons.length, "lesson")])])}
+    ${related(`More ${c.name}`, [[`topics/${c.slug}/`, `All ${c.name} topics`, ""], ...(siteDir(c) ? [[`${siteDir(c)}/`, c.site || siteDir(c), "the whole subject site"]] : []), ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, "with answers"]] : []), ...c.units.filter((x) => x.id !== u.id).slice(Math.max(0, i - 2), Math.max(0, i - 2) + 3).map((x) => [`topics/${c.slug}/${x.id}/`, x.title, plural(x.lessons.length, "lesson")])])}
     </div>`,
   };
 }
@@ -200,6 +200,7 @@ function coursePage(c) {
     schema: [{ "@type": "Course", name: c.name, description: `Free ${c.name} course on ${c.site}`, url: `https://getgradify.com${c.page}`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online" }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } }],
     body: `<h1>${esc(c.name)} revision notes by topic</h1><p class="answer">${plural(lessons, "free lesson")} in ${plural(c.units.length, c.unitWord.toLowerCase())}, each with flashcards, practice questions and mind maps. Pick a topic to see its lessons, key terms and sample flashcards.</p>
     <p><a class="btn btn-primary lg" href="${c.page}"><span>Open the ${esc(c.name)} course</span></a></p>
+    ${siteLinks(c)}
     ${frontDoor(c)}
     ${starterKit(familyOf(c.slug), c.name)}
     <h2>Topics</h2><ul class="cards">${c.units.map((u) => `<li><a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a><span>${esc(c.unitWord)} ${u.n} · ${plural(u.lessons.length, "lesson")}</span></li>`).join("")}</ul>
@@ -207,6 +208,18 @@ function coursePage(c) {
     ${subjectExtras(c)}
     ${stagesBlock()}`,
   };
+}
+// the subject site the course lives on, and its 3D page where it has one (both linked from few other pages)
+function siteDir(c) {
+  const dir = String(c.page || "").split("/").filter(Boolean)[0];
+  return dir && /gradify$/.test(dir) && existsSync(new URL(`../../${dir}/index.html`, import.meta.url)) ? dir : null;
+}
+function siteLinks(c) {
+  const dir = siteDir(c);
+  if (!dir) return "";
+  const has = (f) => existsSync(new URL(`../../${dir}/${f}`, import.meta.url));
+  const extras = [has("3d.html") && `<a href="/${dir}/3d.html">interactive 3D models</a>`, has("body.html") && `a <a href="/${dir}/body.html">3D muscle map</a>`, has("tools/index.html") && `<a href="/${dir}/tools/">free calculators</a>`].filter(Boolean);
+  return `<p>Part of <a href="/${dir}/">${esc(c.site || dir)}</a>${extras.length ? `, which also has ${extras.length > 1 ? `${extras.slice(0, -1).join(", ")} and ${extras.at(-1)}` : extras[0]}` : ""}.</p>`;
 }
 // the rest of a subject hub, all from what exists: how closely the course matches a qualification (only what
 // kit/curriculum/coverage.js can back up), where to practise, the subject's key terms, and exam preparation
@@ -447,12 +460,41 @@ function termCta(lower, x) {
   return actionCard({ kicker: "Revise it now", title: `Learn ${lower} in a free ${x.c.name} lesson`, why: x.l.title.toLowerCase() === lower.toLowerCase() ? "A short lesson, flashcards and practice questions." : `From the lesson “${x.l.title}”, with flashcards and practice questions.`, art: false, cls: "compact",
     actions: [{ label: "Start the lesson", icon: "book", href: `${x.c.page}#/lesson/${x.l.id}`, attrs: 'data-cta="term-lesson"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true, attrs: 'data-cta="term-notes"' }] });
 }
+// Related terms: the indexed terms that share the most lessons with this one (so every link joins terms taught
+// together). Ties go to terms fewer pages would list. Then any term still linked from fewer than NEAR_MIN term pages is
+// added to the lists of the terms it shares most lessons with, so no key term is left with only the A to Z linking in.
+const NEAR = 12, NEAR_MIN = 6, NEAR_MAX = 18;
+const lessonKeys = (e) => e.uses.flatMap((x) => x.u.lessons.map((l) => [`${x.c.slug}/${l.id}`, l.terms.map(([t]) => termKey(t))]));
+function nearCandidates(e, terms) {
+  const shared = new Map();
+  for (const [, ks] of new Map(lessonKeys(e))) for (const k of new Set(ks)) if (k !== e.key && terms.get(k)?.indexed) shared.set(k, (shared.get(k) || 0) + 1);
+  return shared;
+}
+let NEAR_LISTS = null;
+function nearTerms(e, terms) {
+  if (!NEAR_LISTS) {
+    const cands = new Map([...terms.values()].filter((x) => x.indexed).map((x) => [x.key, nearCandidates(x, terms)]));
+    const degree = new Map(); for (const c of cands.values()) for (const k of c.keys()) degree.set(k, (degree.get(k) || 0) + 1);
+    const rank = (c) => [...c].sort((a, b) => b[1] - a[1] || (degree.get(a[0]) || 0) - (degree.get(b[0]) || 0) || a[0].localeCompare(b[0]));
+    NEAR_LISTS = new Map([...cands].map(([k, c]) => [k, rank(c).slice(0, NEAR).map(([x]) => x)]));
+    const inbound = new Map(); for (const l of NEAR_LISTS.values()) for (const k of l) inbound.set(k, (inbound.get(k) || 0) + 1);
+    for (const [k] of [...cands].sort((a, b) => a[0].localeCompare(b[0]))) {
+      for (const [host] of rank(cands.get(k))) {
+        if ((inbound.get(k) || 0) >= NEAR_MIN) break;
+        const l = NEAR_LISTS.get(host);
+        if (!l || l.includes(k) || l.length >= NEAR_MAX) continue;
+        l.push(k); inbound.set(k, (inbound.get(k) || 0) + 1);
+      }
+    }
+  }
+  return NEAR_LISTS.get(e.key) || [];
+}
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
   // the definition that leads the page (and the snippet): the subject scripts/seo/term-serp.mjs names, else the first
   const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = inSentence(name);
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
-  const near = [...new Set(e.uses.flatMap((x) => x.u.lessons.flatMap((l) => l.terms.map(([t]) => termKey(t)))))].filter((k) => k !== e.key && terms.get(k)?.indexed).slice(0, 10);
+  const near = nearTerms(e, terms);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
   // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
   const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;

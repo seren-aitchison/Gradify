@@ -379,7 +379,7 @@ export function landingPages() {
     <h2>Use it for GCSE, A level, degree or SQE notes</h2><p>Works with notes from any course: GCSE, A level, IB and university modules, from first-year biochemistry to postgraduate law. The cards come only from what you bring, so they follow your course. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
     <p>Find your course: <a href="/gcse/">GCSE subjects</a> · <a href="/a-level/">A level subjects</a> · <a href="/exam-boards/">exam boards and qualifications</a> · <a href="/lawgradify/sqe/">the SQE explained</a></p>
     <h2>What's free</h2><p>${l.cta[0].includes("convert") ? `Free plan: the notes converter ${FREE.tool} times in all; Gradify Pro ${PRO_PRICE} for no limits` : FREE_CELL}. See <a href="/pricing.html">pricing</a>, or how Gradify <a href="/compare/">compares with other study apps</a>.</p>
-    ${f.html}${related("Also useful", LANDINGS.filter((x) => x.slug !== l.slug).map((x) => [`${x.slug}/`, x.name, x.line]).concat([["guides/active-recall/", "The complete guide to active recall", "How to revise from the cards you make"]]))}`,
+    ${f.html}${related("Also useful", LANDINGS.filter((x) => x.slug !== l.slug).map((x) => [`${x.slug}/`, x.name, x.line]).concat([["tools/bookmarklet/", "Send to Gradify bookmarklet", "Highlight text on any web page and make flashcards from it"], ["guides/active-recall/", "The complete guide to active recall", "How to revise from the cards you make"]]))}`,
       cta: false,
     };
   });

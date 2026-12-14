@@ -50,6 +50,7 @@ function examBoards() {
     ${[["gcse", "GCSE"], ["a-level", "A level"]].map(([dir, n]) => `<h3><a href="/${dir}/">${n} subjects</a></h3><ul class="link-list">${Object.entries(WS5_SUBJECTS).map(([slug, s]) => `<li><a href="/${dir}/${slug}/">${n} ${esc(s.name)}</a></li>`).join("")}</ul>`).join("")}
     <p>Also: <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/guides/command-words/">exam command words</a></p>
     <h2>Degree and professional exams</h2><ul class="link-list"><li><a href="/lawgradify/sqe/">The SQE explained</a>: SQE1 and SQE2 fees, dates and pass rates from the SRA</li><li><a href="/tools/degree-classification-calculator/">Uni grade calculator</a>: work out your UK degree classification</li><li><a href="/what-is-a-good-gpa/">What is a good GPA?</a></li></ul>
+    <h2>US exams</h2><ul class="link-list"><li><a href="/ap/">AP exams</a>: each subject, its formulas and an AP score calculator</li><li><a href="/test-prep/">SAT, ACT, MCAT, NCLEX and TEAS</a>: what each test covers and how to prepare</li></ul>
     <h2>Turn your own notes into flashcards</h2><p>Whatever your board, the cards come only from your own notes, so they follow your specification: <a href="/pdf-to-flashcards/">PDF to flashcards</a> · <a href="/notes-to-flashcards/">notes to flashcards</a> · <a href="/study-guide-maker/">study guide maker</a>.</p>
     ${(() => {
       // every body in the specification index, by kind, each with what it publishes and a link to its live page
