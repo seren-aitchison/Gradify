@@ -617,7 +617,7 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 Q: What is the Shockley–Queisser limit? | The maximum efficiency (~33%) of a single-junction solar cell under unconcentrated sunlight.
 Q: What two losses limit single-junction efficiency? | Non-absorption of sub-gap photons and thermalisation of excess photon energy.
 M1#physics-u28-17-q1: The optimal single-junction band gap is about: | 1.34 eV | 3.4 eV | 0.5 eV | 5.5 eV | Shockley–Queisser.
-M2#physics-u28-17-q2: Tandem cells exceed single-junction limits by: | Using multiple band gaps | Larger area | Cooling | Concentrating heat | Spectrum splitting.
+M2#physics-u28-17-q2: Tandem cells exceed single-junction limits by: | Using multiple band gaps | Larger area | Cooling only | Concentrated light only | Spectrum splitting.
 
 ## LEDs
 S: Light-emitting diodes produce light when electrons and holes recombine across a direct band gap in a forward-biased junction. The gap sets the colour; efficient blue LEDs made white LED lighting possible.

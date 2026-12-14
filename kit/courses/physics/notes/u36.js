@@ -372,7 +372,7 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Which nonlinear order occurs in all materials? | Third order, χ^{(3)}.
 Q: What is a fibre soliton? | A pulse whose self-phase modulation balances dispersion, so it travels without changing shape.
-M1#physics-u36-09-q1: Second-harmonic generation requires: | A non-centrosymmetric crystal | Any glass | A metal | Vacuum | χ^{(2)} must be nonzero.
+M1#physics-u36-09-q1: Second-harmonic generation requires: | A non-centrosymmetric crystal | A centrosymmetric glass fibre | A thin polished metal film | A vacuum with a strong field | χ^{(2)} must be nonzero.
 M2#physics-u36-09-q2: Self-focusing arises from: | Positive n_{2} with high central intensity | Absorption | Rayleigh scattering | Diffraction alone | The beam makes its own lens.
 
 ## Frequency conversion
@@ -503,7 +503,7 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 Q: How do frequency combs work as rulers? | Each line is at n × f_{rep} + f_{ceo}; measuring both pins every line's frequency.
 Q: What is pump–probe spectroscopy? | A pump pulse excites a system; a delayed probe pulse records its evolution.
 M1#physics-u36-12-q1: Shorter input pulses broaden in glass: | More | Less | Not at all | Only in vacuum | Broader spectra suffer more dispersion.
-M2#physics-u36-12-q2: Attosecond pulses are made by: | High-harmonic generation | LEDs | Q-switching | Fluorescence | Strong-field ionisation and recollision.
+M2#physics-u36-12-q2: Attosecond pulses are made by: | High-harmonic generation | Mode-locked diodes only | LEDs | Q-switching | Strong-field ionisation and recollision.
 
 ## Quantum optics
 S: Quantum optics treats light as made of photons with quantum states, revealing effects classical waves cannot explain: antibunching, squeezing, entanglement and two-photon interference. These underpin quantum communication, sensing and photonic quantum computing.

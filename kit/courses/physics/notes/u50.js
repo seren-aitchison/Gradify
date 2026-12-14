@@ -553,7 +553,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What is the guidance equation? | The rule giving particle velocities from the wavefunction's phase gradient.
 Q: What is quantum equilibrium? | Particle positions distributed according to |ψ|^{2}, reproducing quantum predictions.
 M1#physics-u50-14-q1: Pilot-wave theory was revived by: | David Bohm | Hugh Everett | Niels Bohr | Erwin Schrödinger | 1952.
-M2#physics-u50-14-q2: Bohmian mechanics is: | Deterministic and nonlocal | Local and random | Classical | Collapse-based | Hidden positions.
+M2#physics-u50-14-q2: Bohmian mechanics is: | Deterministic | Purely random | Classical only | Non-quantum | Hidden positions.
 
 ## Objective collapse theories
 S: Objective collapse theories modify quantum mechanics so that wavefunctions collapse spontaneously and physically, rarely for single particles but rapidly for large objects. They solve the measurement problem with new physics that can be tested experimentally.

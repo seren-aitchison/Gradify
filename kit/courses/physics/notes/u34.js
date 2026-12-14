@@ -902,7 +902,7 @@ SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | se
 SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What is active matter? | Systems made of self-propelled units that consume energy, showing collective motion.
 Q: What is kinetic proofreading? | An energy-consuming mechanism that improves molecular recognition accuracy beyond equilibrium limits.
-M1#physics-u34-24-q1: The Vicsek model describes: | Flocking of self-propelled particles | Protein folding | DNA replication | Muscle contraction | Collective motion.
+M1#physics-u34-24-q1: The Vicsek model describes: | Flocking | Crystal growth | Superconductivity | Radioactive decay | Collective motion.
 M2#physics-u34-24-q2: In population genetics, genetic drift is analogous to: | Temperature (noise) | Energy | Mass | Pressure | Random fluctuations.
 
 ## Computational biophysics
@@ -939,6 +939,6 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What is QM/MM? | Treating a reactive region quantum mechanically and the rest with classical force fields.
 Q: Why are coarse-grained models used? | They group atoms into larger beads, reaching longer times and sizes.
-M1#physics-u34-25-q1: AlphaFold predicts: | Protein structures | Weather | Galaxies | Stock prices | From sequence.
+M1#physics-u34-25-q1: AlphaFold predicts: | Protein structures | Weather | Particle masses | Galaxy shapes | From sequence.
 M2#physics-u34-25-q2: The main limitation of atomistic MD is: | Short accessible timescales | Too few atoms | Too slow computers only for gases | Lack of physics | Femtosecond steps.
 `;

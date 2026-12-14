@@ -149,7 +149,7 @@ M1#sociology-u07-04-q1@1: An everyday comment like "Where are you really from?" 
 NUM2#sociology-u07-04-q2@2: According to Heath and Di Stasio, about how many more applications (%) did minority ethnic applicants need to send for the same callbacks? | 60 | 5 | % | They needed on average about 60% more applications.
 M2#sociology-u07-04-q3@2: Which theory sees racism as dividing the working class to benefit capital? | Marxist | Weberian | Primordial | Psychological | Marxists link racism to economic exploitation.
 TF2#sociology-u07-04-q4@3: Heath and Di Stasio found discrimination in hiring had greatly fallen since the 1960s. | false | Levels were similar to the late 1960s.
-M3#sociology-u07-04-q5@3: Why are field experiments strong evidence of discrimination? | Only ethnicity differs between applications | They rely on self-report | They measure attitudes only | They use small samples | Holding everything else constant isolates the effect of ethnicity.
+M3#sociology-u07-04-q5@3: Why are field experiments strong evidence of discrimination? | Only ethnicity differs between the applications | They rely on employers' self-reported attitudes | They measure stated attitudes rather than hiring | They ask employers directly about their choices | Holding everything else constant isolates the effect of ethnicity.
 SA3#sociology-u07-04-q6@3: Evaluate sociological explanations of racism. | Forms (individual, institutional, structural); evidence (GEMM, EVENS); explanations (psychological, Marxist, Weberian, critical race theory); strengths and limitations of each; interaction of levels. | Forms ; Evidence ; Theories ; Evaluation ; Judgement
 
 ## Institutional racism

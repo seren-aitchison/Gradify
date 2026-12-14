@@ -728,7 +728,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What pressure does light exert on a perfect reflector? | 2I/c.
 Q: What is the Eddington limit? | The luminosity at which radiation pressure balances gravity on ionised gas.
 M1#physics-u18-20-q1: Light reflected from a mirror transfers momentum: | Twice that of absorption | Equal to absorption | None | Half | Reversal doubles Δp.
-M2#physics-u18-20-q2: Optical tweezers were developed by: | Arthur Ashkin | Einstein | Maxwell | Hertz | Nobel 2018.
+M2#physics-u18-20-q2: Optical tweezers were developed by: | Arthur Ashkin | Watson | Rutherford | Planck | Nobel 2018.
 
 ## Waveguides
 S: A waveguide is a structure that confines and guides electromagnetic waves: hollow metal pipes for microwaves, optical fibres for light. Only certain field patterns (modes) can travel, each above its own cut-off frequency.
