@@ -369,8 +369,8 @@ export function landingPages() {
     return {
       path: `${l.slug}/index.html`, title: l.title, description: l.description, crumbs: [["Free study tools", "tools/"], [l.name, `${l.slug}/`]], updated: l.updated || "2026-11-23",
       schema: [{ ...APP(`Gradify ${l.name}`), url: `https://getgradify.com/${l.slug}/` }, { "@type": "HowTo", name: l.h1, step: l.steps.map(([n, t], i) => ({ "@type": "HowToStep", position: i + 1, name: n, text: t })) }, f.schema],
-      body: `<h1>${l.h1}</h1><p class="answer">${l.answer}</p>
-    ${l.tool ? handoffForm(l) : `<p><a class="btn btn-primary lg" href="${l.cta[0]}"><span>${l.cta[1]}</span> <span aria-hidden="true">→</span></a> <small>Free · no account needed to try it</small></p>`}
+      body: `<h1>${l.h1}</h1>${l.tool ? `${handoffForm(l)}<p class="answer">${l.answer}</p>` : `<p class="answer">${l.answer}</p>
+    <p><a class="btn btn-primary lg" href="${l.cta[0]}"><span>${l.cta[1]}</span> <span aria-hidden="true">→</span></a> <small>Free · no account needed to try it</small></p>`}
     ${l.example ? workedExample(l.example) : ""}
     <h2>How it works</h2><ol>${l.steps.map(([n, t]) => `<li><b>${n}.</b> ${t}</li>`).join("")}</ol>
     <h2>Before and after</h2><div class="before-after"><div><b>Before</b><ul><li>60 pages of lecture PDFs</li><li>AI summaries you can't check</li><li>Re-reading and highlighting</li></ul></div><div><b>After</b><ul><li>Flashcards, each linked to the line it came from</li><li>A mind map of the topic</li><li>A 60-second recall drill and reviews timed to your exam</li></ul></div></div>
