@@ -9,9 +9,10 @@ import { actionCard } from "../../kit/core/action-card.js";
 import { readFile } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import { specsFor } from "../../kit/specs/index.js";
-import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz } from "./shell.mjs";
+import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
+import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
@@ -407,26 +408,30 @@ function crossLinks(all) {
     u.cross = [...score.values()].filter((r) => r.n >= 2).sort((a, b) => b.n - a.n).slice(0, 4);
   }
 }
-/** "What Is Zoonosis? Simple Definition and Examples": the words people add to a term when they search for it
- *  (what is, definition, meaning, examples, simple), shortened to fit 60 characters */
-// "meaning" is the word searchers add most often (Search Console, Nov 2026: "nudge meaning", "radian meaning"), and a
-// countable term reads "What Is a Census?", not "What Is Census?": its definition starting with "A"/"An" says so
-export function termTitle(name, def = "") {
-  const N = titleCase(name), m = String(def).trim().match(/^(an?)\s/i);
-  const A = m && !/^(the|a|an)\s/i.test(N) ? `${/^[aeiou]/i.test(N) && !/^(uni|eu|one)/i.test(N) ? "an" : "a"} ` : "";
-  return firstFit([`What Is ${A}${N}? Meaning, Definition and Examples`, `What Is ${A}${N}? Simple Definition and Examples`, `${N}: Meaning, Definition and Examples`, `${N}: Definition and Examples`, `${N}: Definition and Meaning`, `${N} Definition`, N]);
+/** "What Is a Fourier Series? Meaning, Definition and Examples": the words people add to a term when they search for it
+ *  (what is, definition, meaning, examples, simple), shortened to fit 60 characters. "meaning" is the word searchers add
+ *  most often (Search Console, Nov 2026: "nudge meaning", "radian meaning"). The question is grammatical for every term
+ *  (scripts/seo/term-grammar.mjs): "What Is a Gene?", "What Are Isotopes?", "What Is the Bohr Effect?" */
+export function termTitle(name) {
+  const N = titleCase(name), { verb, article, end } = termQuestion(name), Q = `What ${verb} ${article}${N}${end}?`;
+  return firstFit([...(end ? [`${Q} Definition and Examples`, `${Q} Definition`] : [`${Q} Meaning, Definition and Examples`, `${Q} Simple Definition and Examples`, `${Q} Meaning and Examples`]),
+    `${N}: Meaning, Definition and Examples`, `${N}: Definition and Examples`, `${N}: Definition and Meaning`, `${N} Definition`, N]);
 }
+// the definition as Google shows it, then what a dictionary can't offer: every term page links a free lesson with
+// flashcards and practice questions (termCta). The term keeps its own case ("Fourier series", "pKa") and the definition
+// carries on the sentence ("Fourier series, explained simply: a representation of …")
 export function termDesc(name, def, courseNames = []) {
-  const N = titleCase(name), n = courseNames.length, d = String(def).trim().replace(/\.+$/, "");
-  const where = n > 1 ? `See how it's used in ${n} subjects` : n === 1 ? `See how ${courseNames[0]} uses it` : "With examples";
+  const n = courseNames.length, d0 = String(def).trim().replace(/\.+$/, ""), w = d0.split(" ")[0];
+  const d = /^[A-Z][a-z]*$/.test(w) && (w.length === 1 || inSentence(w) !== w) ? d0[0].toLowerCase() + d0.slice(1) : d0;
+  const they = termQuestion(name).verb === "Are", where = n > 1 ? `How ${they ? "they're" : "it's"} used in ${n} subjects` : n === 1 ? `How ${courseNames[0]} uses ${they ? "them" : "it"}` : "Examples";
   const fit = firstFit([
-    `${N}, explained simply: ${d}. ${where}, with tips to remember it.`,
-    `${N}: ${d}. ${where}, with tips to remember it.`,
-    `${N}: ${d}. ${where}, plus memory tips.`,
-    `${N}: ${d}. With examples and memory tips.`,
-    `${N}: ${d}.`,
+    `${name}, explained simply: ${d}. ${where}, plus free flashcards and practice questions.`,
+    `${name}: ${d}. ${where}, plus free flashcards and practice questions.`,
+    `${name}: ${d}. ${where}, plus free flashcards.`,
+    `${name}: ${d}. With free flashcards and practice questions.`,
+    `${name}: ${d}.`,
   ], 155);
-  return fit.length <= 155 ? fit : fitDesc(`${N}: ${d}.`);
+  return fit.length <= 155 ? fit : fitDesc(`${name}: ${d}.`);
 }
 // straight after the definition: the lesson the term comes from, so a searcher who wants more than a definition can
 // start revising it in one tap (search visitors land on term pages far more than on any other page type)
@@ -445,21 +450,21 @@ function termCta(lower, x) {
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
   // the definition that leads the page (and the snippet): the subject scripts/seo/term-serp.mjs names, else the first
-  const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = /^[A-Z][a-z]+(?: [a-z]+)*$/.test(name) ? name.toLowerCase() : name;
+  const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = inSentence(name);
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = [...new Set(e.uses.flatMap((x) => x.u.lessons.flatMap((l) => l.terms.map(([t]) => termKey(t)))))].filter((k) => k !== e.key && terms.get(k)?.indexed).slice(0, 10);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
   // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
   const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
-    path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
+    path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: termHeading(name), updated: "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
-    title: S.title || X.title || termTitle(name, first.d),
+    title: S.title || X.title || termTitle(name),
     description: S.desc || X.desc || termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
-    body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
+    body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
     ${termCta(lower, first)}${termTool(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>

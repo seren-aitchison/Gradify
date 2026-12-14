@@ -43,7 +43,9 @@ export function contents({ diagrams = 0, terms = 0, cards = 0, questions = 0, ca
 }
 /** a title in title case for a lesson heading that may be in sentence case ("Animal cells" → "Animal Cells") */
 const SMALL = new Set(["a", "an", "and", "as", "at", "by", "for", "in", "of", "on", "or", "the", "to", "v", "vs", "with"]);
-export const titleCase = (s) => String(s).split(" ").map((w, i) => (i && SMALL.has(w.toLowerCase()) ? w.toLowerCase() : /^[a-z]/.test(w) ? w[0].toUpperCase() + w.slice(1) : w)).join(" ");
+// a word whose case carries meaning keeps it: pKa, hCG, eGFR, Cohen's d, a t-test, a p-value
+const KEEP_CASE = /^[a-z]+[A-Z]|^[a-z](-|$)/;
+export const titleCase = (s) => String(s).split(" ").map((w, i) => (i && SMALL.has(w.toLowerCase()) ? w.toLowerCase() : KEEP_CASE.test(w) ? w : /^[a-z]/.test(w) ? w[0].toUpperCase() + w.slice(1) : w)).join(" ");
 /** a case name without its citation: "Fisher v Bell [1961] 1 QB 394" → "Fisher v Bell" */
 export const caseName = (s) => String(s).replace(/\s*[[(]\d{4}[\])].*$/, "").trim();
 /** the qualifications as a short title phrase: "GCSE, A Level and Degree", or "" */
