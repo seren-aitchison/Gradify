@@ -8,6 +8,13 @@ import { actionCard } from "../../kit/core/action-card.js";
 
 export const ORIGIN = "https://getgradify.com";
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+// a term as it reads mid-sentence ("What is spaced repetition?"): a plain "Word word" name drops its capital, but a
+// name led by a person, place or other proper noun keeps it ("What is Fourier series?", not "fourier series")
+const PROPER = new Set(("Arrhenius Avogadro Bohr Bolam Bonferroni Boolean Born Casparian Cooper Coriolis Cornell Coulomb Curie Doppler "
+  + "Easterlin English Fermi Feynman Fourier Froude Gantt Gibbs Gillick Gini Gram Hadley Hamiltonian Hawthorne Helicobacter Hilbert "
+  + "Lagrangian Larmor Leitner Lewis Likert London Lyapunov Meissner Metropolis Nash Okazaki Pomodoro Rayleigh Reynolds Rf Soler Swiss "
+  + "Turing Visking Vmax").split(" "));
+export const inSentence = (name) => (/^[A-Z][a-z]+(?: [a-z]+)*$/.test(name) && !PROPER.has(name.split(" ")[0]) ? name.toLowerCase() : name);
 export const url = (path) => `${ORIGIN}/${String(path).replace(/^\//, "").replace(/(^|\/)index\.html$/, "$1")}`;
 import { orgNode } from "./entity.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
