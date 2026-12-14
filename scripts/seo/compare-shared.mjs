@@ -2,6 +2,7 @@
 // and show of it. The Free numbers and the price come from the app's own limits (kit/data/limits.js FREE) and prices
 // (kit/data/billing.js PLAN_PRICES), so a page can't promise more than Free gives. tests/seo.test.mjs checks the pages.
 import { FREE } from "../../kit/data/limits.js";
+import { actionCard } from "../../kit/core/action-card.js";
 import { PLAN_PRICES } from "../../kit/data/billing.js";
 
 /** when these pages last changed (the Free wording and screenshots); the other tools were last checked in November 2026 */
@@ -17,6 +18,9 @@ export const FREE_ANSWER = `Yes, with limits: Free gives you ${FREE.flashcards} 
 
 /** two screenshots of the real app (taken from a local build, December 2026): a pack made from the app's own sample
  *  notes on the cardiac cycle, and one of its cards being revised. Files in assets/screens/compare/. */
+// the way to try Gradify, straight after a comparison table: the reader has just weighed the options
+export const compareCta = (slug) => actionCard({ kicker: "Try it now", title: "Try Gradify free: no sign-up", why: `Upload a PDF or paste your notes and get flashcards in about a minute, each linked to the line it came from. ${FREE.flashcards} free sets, no card.`, art: false, cls: "compact",
+  actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: `data-cta="compare-try" data-from="${slug}"` }, { label: "Browse free courses", icon: "book", href: "/subjects/", soft: true, attrs: 'data-cta="compare-courses"' }] });
 export function gradifyShots() {
   return `<h2>What it looks like in Gradify</h2>
     <p>Gradify's own sample notes on the cardiac cycle, made into a pack. Each card shows the line of the notes it came from.</p>

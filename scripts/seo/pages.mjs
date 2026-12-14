@@ -10,7 +10,7 @@ export function glossaryTitle(term) {
   return firstFit([`What ${is} ${the}${T}? Definition and How to Use It`, `What ${is} ${the}${T}? Definition`, `${T}: Definition and How to Use It`, T]);
 }
 import { ALTS } from "./guides2.mjs";
-import { FREE_CELL, FREE_SHORT, FREE_ANSWER, gradifyShots, COMPARE_UPDATED } from "./compare-shared.mjs";
+import { compareCta, FREE_CELL, FREE_SHORT, FREE_ANSWER, gradifyShots, COMPARE_UPDATED } from "./compare-shared.mjs";
 import { GLOSSARY_MORE, GLOSSARY_TOPICS, TRY_AT } from "./glossary-more.mjs";
 
 const U = "2026-11-23";
@@ -65,7 +65,7 @@ export function comparePages() {
       body: `<h1>${c.name}</h1><p class="answer">${c.answer}</p>
     <h2>${other ? `How do Gradify and ${other} compare?` : "How do the alternatives compare?"}</h2>
     <div class="scroll"><table><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${c.rows.map((r) => `<tr>${r.map((x, i) => i ? `<td>${x}</td>` : `<th scope="row">${x}</th>`).join("")}</tr>`).join("")}</tbody></table></div>
-    <p class="note">We make Gradify, so we've tried hard to be fair: features and prices of other tools change, so check their sites before you decide. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>
+    <p class="note">We make Gradify, so we've tried hard to be fair: features and prices of other tools change, so check their sites before you decide. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>${compareCta(c.slug)}
     <h2>${other ? `Where is ${other} better than Gradify?` : `Where is ${them} still better?`}</h2><p>${c.wins}</p>
     ${gradifyShots()}
     <h2>Can you use Gradify and ${them} together?</h2><p>Many students use Gradify to get from a lecture PDF to checked cards fast, and keep a long-term tool alongside. Whatever you choose, the method matters most: <a href="/guides/active-recall/">active recall</a> plus <a href="/glossary/spaced-repetition/">spaced repetition</a>.</p>

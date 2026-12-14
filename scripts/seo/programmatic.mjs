@@ -527,7 +527,7 @@ function termPage(e, terms) {
   // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
   const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
-    path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: termHeading(name), updated: "2026-11-23",
+    path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: termHeading(name), updated: X.updated || "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),

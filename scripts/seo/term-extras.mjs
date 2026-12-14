@@ -2,6 +2,7 @@
 // 3 months to 29 November 2026): an example, the common mistake, how it's examined and the follow-up questions
 // people search, so the page answers more than a dictionary does. Rendered by termPage() in programmatic.mjs.
 //   title / desc  optional search title (≤ 60) and description (≤ 155) aimed at the longer searches
+//   updated       the date the depth was last changed (YYYY-MM-DD), shown as "Last updated"; default 2026-11-23
 //   lead          one line under the definition (who named it, the law it comes from)
 //   example, mistake, exam   a paragraph each
 //   faq           [question, answer] pairs (plain text; answers may hold a link)
@@ -7226,6 +7227,7 @@ export const TERM_EXTRAS = {
   // round 4 (Search Console, 3 months to 12 December 2026): the 12 most-shown terms that had only a definition, so a
   // title promising examples now has them, and the snippet offers what a dictionary doesn't (a worked example)
   "fourier-series": {
+    updated: "2026-12-14",
     title: "Fourier Series: Formula, Coefficients and a Worked Example",
     desc: "The Fourier series formula, how to find a₀, aₙ and bₙ, and a worked square-wave example step by step. Plus the common mistake and exam tips.",
     lead: "Named after Joseph Fourier, who used these series in his 1822 book on heat conduction, Théorie analytique de la chaleur.",
@@ -7239,6 +7241,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "lyapunov-function": {
+    updated: "2026-12-14",
     title: "Lyapunov Function: Stability Test with a Worked Example",
     desc: "How a Lyapunov function proves stability without solving the equations: the conditions, a worked example with V = x² + y², and how to choose V.",
     lead: "Introduced by the Russian mathematician Aleksandr Lyapunov in his 1892 thesis on the stability of motion.",
@@ -7252,6 +7255,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "conservative-force": {
+    updated: "2026-12-14",
     title: "Conservative Force: Definition, Examples and How to Test It",
     desc: "Why gravity and spring forces are conservative and friction isn't, a worked example showing the work done doesn't depend on the path, and the curl test.",
     lead: "A force is conservative when the work it does around any closed path is zero. That's what lets a potential energy U be defined, with F = −∇U.",
@@ -7265,6 +7269,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "closed-system": {
+    updated: "2026-12-14",
     title: "Closed System: Meaning, Examples and Open vs Isolated",
     desc: "A closed system exchanges energy but not matter. Open vs closed vs isolated with everyday examples, and why GCSE physics uses the term differently.",
     example: "A sealed can of drink warming in the sun is a closed system: heat flows in, but no matter enters or leaves. Open the can and gas escapes, so it becomes an open system. A sealed, perfectly insulated flask would be an isolated system, exchanging neither matter nor energy.",
@@ -7277,6 +7282,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "chemical-potential": {
+    updated: "2026-12-14",
     title: "Chemical Potential: Meaning, Formula and a Worked Example",
     desc: "Chemical potential μ = ∂G/∂n explained: why matter moves from high μ to low μ, the ideal-gas formula μ = μ° + RT ln(p/p°), and a worked example.",
     lead: "Introduced by J. Willard Gibbs in the 1870s: how much the Gibbs free energy rises when a little more of a substance is added, at constant temperature, pressure and amounts of everything else.",
@@ -7290,6 +7296,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "weak-form": {
+    updated: "2026-12-14",
     title: "Weak Form of a PDE: Derivation with a Worked Example",
     desc: "How to turn a PDE into its weak form: multiply by a test function, integrate by parts, use the boundary conditions. A worked example for −u″ = f.",
     lead: "The weak form is the starting point for the finite element method (Galerkin's method) and for weak solutions in Sobolev spaces.",
@@ -7303,6 +7310,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "exchange-interaction": {
+    updated: "2026-12-14",
     title: "Exchange Interaction: Meaning, Ferromagnetism and Examples",
     desc: "Why electron spins line up: the exchange interaction from the Pauli principle and Coulomb repulsion, the Heisenberg model, and ferromagnetism in iron.",
     lead: "Described independently by Werner Heisenberg and Paul Dirac in 1926; Heisenberg used it in 1928 to explain ferromagnetism.",
@@ -7316,6 +7324,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "functional-group": {
+    updated: "2026-12-14",
     title: "Functional Groups: Names, Examples and How to Spot Them",
     desc: "The main functional groups in organic chemistry with formulas and name endings: alkenes, alcohols, aldehydes, ketones, carboxylic acids, esters, amines.",
     example: "Ethanol, CH₃CH₂OH, has the hydroxyl group (–OH), so it's an alcohol and its name ends in -ol. Ethanoic acid, CH₃COOH, has the carboxyl group (–COOH) and ends in -oic acid. Other common groups: C=C in alkenes (-ene), –CHO in aldehydes (-al), C=O within the chain in ketones (-one), –COO– in esters (-oate) and –NH₂ in amines (-amine).",
@@ -7328,6 +7337,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "limit-cycle": {
+    updated: "2026-12-14",
     title: "Limit Cycle: Meaning, Van der Pol Example and Stability",
     desc: "A limit cycle is an isolated closed orbit that trajectories spiral onto or away from. The van der Pol oscillator, stable vs unstable, and how to prove one.",
     example: "The van der Pol oscillator x″ − μ(1 − x²)x′ + x = 0, with μ positive, feeds energy in while |x| is below 1 and takes it out while |x| is above 1. Whether it starts near zero or far out, it settles into the same oscillation: a stable limit cycle, with an amplitude close to 2 when μ is small. Heartbeats and some oscillating chemical reactions are modelled the same way.",
@@ -7340,6 +7350,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "partial-derivative": {
+    updated: "2026-12-14",
     title: "Partial Derivatives: Notation, Rules and Worked Examples",
     desc: "How to find a partial derivative: hold the other variables constant. Worked examples, second and mixed partials, and the chain rule, step by step.",
     example: "For f(x, y) = x²y + 3y³, treat y as a constant to get ∂f/∂x = 2xy, and treat x as a constant to get ∂f/∂y = x² + 9y². The mixed second derivatives agree: differentiating 2xy with respect to y gives 2x, and differentiating x² + 9y² with respect to x also gives 2x.",
@@ -7352,6 +7363,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "continuity-equation": {
+    updated: "2026-12-14",
     title: "Continuity Equation: Formula, Derivation and Examples",
     desc: "The continuity equation A₁v₁ = A₂v₂ with a worked pipe example, and its general form ∂ρ/∂t + ∇·(ρv) = 0 for conservation of mass and charge.",
     lead: "Leonhard Euler wrote it in its modern form for fluids in the 1750s.",
@@ -7365,6 +7377,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "transfer-function": {
+    updated: "2026-12-14",
     title: "Transfer Function: Definition, Poles and a Worked Example",
     desc: "How to find a transfer function G(s) = Y(s)/U(s) from a differential equation, what its poles and zeros tell you, and a worked first-order example.",
     example: "A first-order system τy′ + y = Ku, with zero initial conditions, Laplace-transforms to τsY(s) + Y(s) = KU(s), so G(s) = Y(s)/U(s) = K/(τs + 1). Its one pole, at s = −1/τ, is in the left half-plane, so the system is stable, and after a unit step input the output settles at y = K with time constant τ.",

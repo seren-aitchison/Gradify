@@ -333,6 +333,10 @@ a { color: inherit; }
 .menu .menu-set button:hover { background: rgba(var(--ink-rgb), .1); }
 .menu .menu-set svg { width: 16px; height: 16px; }
 @media (min-width: 641px) { .menu .menu-set, .menu .hub-signin, .menu .hub-open { display: none; } }
+/* phones: "Open Gradify" stays in the bar as a compact button, so the way into the app is never behind the menu
+   (hidden only where there's no room beside the logo, search and menu) */
+@media (max-width: 640px) { .hub-bar .right .hub-open { display: inline-flex; min-height: 36px; height: 36px; padding: 0 12px; font-size: 14px; white-space: nowrap; } }
+@media (max-width: 349px) { .hub-bar .right .hub-open { display: none; } }
 
 /* learner settings (kit/data/profile.js applyPrefs): reduce motion and larger text, on every site */
 html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-motion="reduce"] *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }

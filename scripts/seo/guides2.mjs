@@ -4,7 +4,7 @@
 // headings, ends sections with a copyable key takeaway, and has a "test yourself" prompt or two.
 import { faq, related, esc, toc, takeaway, selfTest, slugId, ORG } from "./shell.mjs";
 import { GUIDE_MORE } from "./guides-more.mjs";
-import { FREE_SHORT, FREE_ANSWER, gradifyShots, COMPARE_UPDATED } from "./compare-shared.mjs";
+import { FREE_SHORT, FREE_ANSWER, gradifyShots, compareCta, COMPARE_UPDATED } from "./compare-shared.mjs";
 import { GUIDE_EXTRA, VS_EXTRA, toolCallout, pitfallsBox, coreRule, relatedKeys, seriesNav, LINKS } from "./links.mjs";
 
 const U = "2026-11-23";
@@ -366,7 +366,7 @@ function altPage(c) {
     body: `<h1>${esc(c.name)}</h1><p class="answer">${c.answer}</p>
     <h2>How do the ${esc(orig)} alternatives compare?</h2>
     <div class="scroll"><table><thead><tr><th>Tool</th><th>Best for</th><th>What's free</th></tr></thead><tbody>${c.rows.map(([a, b, d]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${d}</td></tr>`).join("")}</tbody></table></div>
-    <p class="note">Checked in November 2026. We don't quote other companies' prices because they change often and differ by country and app store: check each tool's own pricing page. We make Gradify, so weigh our view of it accordingly. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>
+    <p class="note">Checked in November 2026. We don't quote other companies' prices because they change often and differ by country and app store: check each tool's own pricing page. We make Gradify, so weigh our view of it accordingly. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>${compareCta(c.slug)}
     <h2>Where ${plural ? "do" : "does"} ${esc(orig)} still win?</h2><p>${c.wins}</p>
     ${gradifyShots()}
     <h2>Can I try Gradify without signing up?</h2><p>Yes. Upload a lecture PDF and get flashcards in about a minute, each linked to the line it came from: <a href="/pdf-to-flashcards/">PDF to flashcards</a>.</p>

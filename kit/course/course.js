@@ -2386,6 +2386,7 @@ export function mountCourse(root, cfg) {
       </div>
       <div class="cx-donelv"><span>Level ${L.n}${ups ? " · level up!" : ""}</span><div class="co-bar"><i style="width:${from * 100}%"></i></div><small>${(L.to - xp).toLocaleString()} XP to level ${L.n + 1}</small></div>
       ${topicStrip(l, { fresh: true })}
+      ${storeMode !== "cloud" && SUPABASE_URL ? `<p class="cx-donesave">${ic("check")}<span>Saved on this device. <a href="${cfg.app || "app.html"}#/account" data-cta="lesson-save">Create a free account</a> to keep your progress on every device. No card needed.</span></p>` : ""}
       <p class="cx-doneunit">${dot(statusOf(l.id))} ${STATUS[statusOf(l.id)].label} · ${U} ${l.unit.n}: ${r.done} of ${r.total} lessons done${comboBest >= 3 ? ` · best run ${comboBest} in a row` : ""}</p>
       ${(() => {
         // one useful next step, not twenty: what this lesson most needs now (kit/learning/workflow.js suggest)
