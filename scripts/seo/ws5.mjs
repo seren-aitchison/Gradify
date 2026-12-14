@@ -6,8 +6,17 @@
 import { readFileSync, existsSync } from "node:fs";
 import { faq, esc, ORG, longDate } from "./shell.mjs";
 import { SHEETS } from "./ws6.mjs";
+import { actionCard } from "../../kit/core/action-card.js";
 
 const CHECKED = "2026-12-07";
+// the Gradify course a hub's topics come from (its most-used course), from the live catalogue: the hub offers it as the
+// way to revise, said plainly to be Gradify's own curriculum rather than any board's
+const CATALOGUE = JSON.parse(readFileSync(new URL("../../kit/api/v1/catalogue.json", import.meta.url), "utf8")).courses;
+function hubCourse(units) {
+  const n = {}; for (const [t] of units) if (t !== "gcse") n[t] = (n[t] || 0) + 1;
+  const slug = Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0], c = CATALOGUE.find((x) => x.slug === slug && ["live", "beta"].includes(x.status) && x.page?.startsWith("/"));
+  return c ? { slug, name: c.name, page: c.page } : null;
+}
 const { meta: EXAM_META, exams: EXAMS } = JSON.parse(readFileSync(new URL("../../data/subjects/exams-2027.json", import.meta.url), "utf8"));
 
 const PAST = {
@@ -105,6 +114,7 @@ function hub(slug, s, lv) {
   }).join("");
   const examRows = d.boards.flatMap((bd) => examsOf(bd).map(([paper, date, sess, len]) => `<tr><td>${esc(bd.board)} ${esc(bd.code)}</td><td>${esc(paper)}</td><td>${esc(day(date))} ${sess}</td><td>${esc(len)}</td></tr>`)).join("");
   const tools = T[s.tools || s.topic] || [];
+  const course = hubCourse(d.units);
   const other = lv === "gcse" ? `/a-level/${slug}/` : `/gcse/${slug}/`, otherName = `${lv === "gcse" ? "A level" : "GCSE"} ${s.name}`;
   const newSpecs = d.boards.map((bd) => NEW_SPEC[`${bd.board} ${bd.code}`]).filter(Boolean);
   const boardsList = [...new Set(d.boards.map((x) => x.board))];
@@ -122,6 +132,8 @@ function hub(slug, s, lv) {
   const codeList = codes.length > 1 ? `${codes.slice(0, -1).join(", ")} and ${codes[codes.length - 1]}` : codes[0];
   return {
     path, title, updated: CHECKED,
+    ...(course ? { cta: { title: `Start revising ${name} today`, why: `Gradify's free ${course.name} course teaches each topic one step at a time, with flashcards and exam-style questions, and plans your revision around your exam date.`,
+      actions: [{ label: "Start the course", icon: "book", href: course.page, attrs: 'data-cta="hub-course"' }, { label: "Make a revision timetable", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] } } : {}),
     description: [`${name} past papers and mark schemes for ${codeList}: the specifications, every 2027 exam date and paper length, and free revision.`, `${name} past papers and mark schemes for ${codeList}, with every 2027 exam date.`, `${name} past papers, mark schemes and 2027 exam dates for ${codeList}.`].find((t) => t.length <= 155) || `${name} past papers, mark schemes and 2027 exam dates by exam board.`,
     crumbs: [[L.name, `${L.dir}/`], [s.name, `${L.dir}/${slug}/`]],
     body: `<h1>${esc(h1)}</h1>
@@ -139,6 +151,8 @@ function hub(slug, s, lv) {
     <p>Test yourself rather than re-reading: answer past paper questions and mark them with the mark scheme, and learn key terms with flashcards spaced over weeks.${lv === "gcse" && existsSync(new URL(`../../how-to-revise/gcse-${slug}/index.html`, import.meta.url)) ? ` A six-week plan: <a href="/how-to-revise/gcse-${slug}/">how to revise for ${esc(name)}</a>.` : ""}</p>
     <p>Free notes, key terms and flashcards for each topic. Gradify's ${esc(s.name.toLowerCase())} course is its own curriculum, not written to any one board's specification, so use your specification to check what you need and skip what you don't.</p>
     <ul class="link-list">${units.map(([t, u, ti]) => `<li><a href="/topics/${t}/${u}/">${esc(ti)}</a></li>`).join("")}</ul>
+    ${course ? actionCard({ kicker: "Revise it with Gradify", title: `The free ${course.name} course: notes, flashcards and exam-style questions`, why: "Learn each topic one step at a time and check yourself as you go. It's Gradify's own curriculum, so match it to your specification. No account needed.", art: false, cls: "compact",
+      actions: [{ label: "Start the course", icon: "book", href: course.page, attrs: 'data-cta="hub-course"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true, attrs: 'data-cta="hub-notes"' }] }) : ""}
     ${(SHEETS[`${L.dir}/${slug}`] || []).map(([h, t]) => `<p><b><a href="${h}">${esc(t)}</a></b></p>`).join("")}
     <p>Or turn your own notes into flashcards: <a href="/pdf-to-flashcards/">from a PDF</a>, <a href="/notes-to-flashcards/">from typed notes</a>, or a <a href="/study-guide-maker/">one-page study guide</a>. Free to try, no sign-up.</p>
     ${tools.length ? `<h2 id="tools">Free ${esc(s.name.toLowerCase())} tools</h2><ul class="link-list">${tools.map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}

@@ -498,5 +498,25 @@
   "field": "title, description and depth",
   "reason": "the 12 most-shown term pages that had only a one-line definition per subject, while their titles promised examples: each now has the formula or key statement, a worked example, the common mistake, how it's examined and three common questions, and a title and description that offer the worked example instead of repeating the definition",
   "evidence": "Search Console, Performance on Search, last 3 months to 2026-12-12 (web): together 11,325 impressions at average positions 7.5 to 11.8 (for example fourier-series 2,665 impressions at 8.1, lyapunov-function 1,257 at 8.2, conservative-force 1,111 at 10.1, closed-system 1,015 at 10.0) and 1 click between them; measure CTR on these pages from 2026-12-15"
+ },
+ {
+  "date": "2026-12-14",
+  "pages": [
+   "terms/transient/index.html",
+   "terms/impulse/index.html",
+   "terms/conservation-law/index.html",
+   "terms/rate-of-reaction/index.html",
+   "terms/greenhouse-gas/index.html",
+   "terms/condensation-reaction/index.html",
+   "terms/coherence-length/index.html",
+   "terms/lagrangian/index.html",
+   "terms/cooperative-binding/index.html",
+   "terms/neutral-axis/index.html",
+   "terms/population-inversion/index.html",
+   "terms/aliasing/index.html"
+  ],
+  "field": "title, description and depth",
+  "reason": "the next 12 most-shown term pages with only a one-line definition per subject, all already on Google's first two pages: each now has a worked example, the common mistake, how it's examined and three common questions, with a title in the words people search (transient response, conservation law, reaction rate) and a description offering the worked example",
+  "evidence": "Search Console, Performance on Search, last 3 months to 2026-12-12 (web): the 12 pages average positions 9.2 to 26.8 with 0 clicks; by search query, for example conservation law 296 impressions at 8.0, transient response 260 at 7.2, condensation reaction 192 at 6.9, coherence length 143 at 10.3; measure CTR and position on these pages from 2026-12-15"
  }
 ]

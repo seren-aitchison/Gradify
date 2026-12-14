@@ -280,3 +280,20 @@ test("every tool lesson link points at a real lesson, and the page shows it", as
     assert.ok(html.includes(`href="/questions/${L.slug}/"`) && existsSync(new URL(`../questions/${L.slug}/index.html`, import.meta.url)), `${slug}: links real practice questions`);
   }
 });
+
+// the reference tables' "Learn it properly" lessons (scripts/seo/ws8.mjs REF_LESSONS) are real, and the pages link them
+test("every reference page lesson link points at a real lesson, and the page shows it", async () => {
+  const { REF_LESSONS } = await import("../scripts/seo/ws8.mjs");
+  const { courses } = await import("../scripts/seo/programmatic.mjs");
+  const { readFileSync, existsSync } = await import("node:fs");
+  const all = await courses();
+  for (const [slug, L] of Object.entries(REF_LESSONS)) {
+    const c = all.find((x) => x.slug === L.slug), u = c?.units.find((x) => x.id === L.unit[0]), l = u?.lessons.find((x) => x.id === L.lesson[0]);
+    assert.ok(l, `${slug}: ${L.slug}/${L.unit[0]}/${L.lesson[0]} exists`);
+    assert.equal(c.page, L.page); assert.equal(c.name, L.course); assert.equal(u.title, L.unit[1]); assert.equal(l.title, L.lesson[1], `${slug}: lesson title`);
+    const html = readFileSync(new URL(`../reference/${slug}/index.html`, import.meta.url), "utf8");
+    assert.ok(html.includes(`href="${L.page}#/lesson/${L.lesson[0]}"`), `${slug}: links its lesson`);
+    assert.ok(html.includes(`href="/topics/${L.slug}/${L.unit[0]}/"`) && existsSync(new URL(`../topics/${L.slug}/${L.unit[0]}/index.html`, import.meta.url)), `${slug}: links its unit`);
+    assert.ok(html.includes(`href="/questions/${L.slug}/"`) && existsSync(new URL(`../questions/${L.slug}/index.html`, import.meta.url)), `${slug}: links real practice questions`);
+  }
+});
