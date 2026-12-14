@@ -10,7 +10,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseQuestion, TAG_LINE, splitParts } from "../../kit/assess/model.js";
-import { cued } from "./mcq-cues.mjs";
+import { cued, shown } from "./mcq-cues.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const [patchFile, flag] = process.argv.slice(2);
@@ -41,7 +41,7 @@ for (const course of readdirSync(join(ROOT, "kit/courses"))) {
       p.wrong.forEach((w, j) => { parts[2 + j] = keep(parts[2 + j], w); });
       const body = parts.join(" | "); const Q2 = parseQuestion(m[1], body);
       if (!Q2 || Q2.options.length !== Q.options.length || Q2.why !== Q.why) { problems.push(`${id}: rewrite does not parse back the same shape`); blocks.delete(id); return; }
-      if (cued(Q2)) problems.push(`${id}: still cued (right option still the stand-out longest)`);
+      if (cued(Q2)) { const L = (t) => shown(t); const r = Q2.options.find((o) => o.correct).text; problems.push(`${id}: still cued: right ${L(r)} chars, longest wrong ${Math.max(...Q2.options.filter((o) => !o.correct).map((o) => L(o.text)))} (needs ≥ ${Math.ceil(L(r) / 1.3)})`); }
       lines[i] = `${m[1]}: ${body}`; changed = true; done++; blocks.delete(id);
     });
     if (changed) files.set(path, lines.join("\n"));
