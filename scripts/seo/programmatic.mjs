@@ -350,7 +350,11 @@ function planPage(c, p) {
   const named = own ? P : `${c.name}: ${P}`, alone = !own && !SHARED_PLAN_NAMES.has(p.name.toLowerCase()) ? P : null;
   const title = firstFit([`${named} Study Plan: Free ${weeks}-Week Revision Timetable`, `${named} Study Plan: ${weeks}-Week Revision Timetable`, `${named} Revision Timetable (${weeks} Weeks)`, `${named} Study Plan (${weeks} Weeks)`, `${named} Study Plan`,
     ...(alone ? [`${alone} Study Plan: ${weeks}-Week Revision Timetable`, `${alone} Study Plan (${weeks} Weeks)`, `${alone} Study Plan`] : []), named.length <= 60 ? named : `${named.slice(0, 57).replace(/\s+\S*$/, "")}…`]);
-  const description = `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`;
+  // the longest description that fits a search snippet whole (155 characters), rather than one cut off mid-phrase
+  const description = [`A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`,
+    `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions.`,
+    `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} in order, with flashcards and practice questions.`,
+    `A free ${weeks}-week ${p.name} study plan, with flashcards and practice questions.`].find((d) => d.length <= 155) || `A free ${weeks}-week ${p.name} study plan.`;
   return {
     path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: examsFor(`${c.slug}-${p.id}`).map((e) => e.sources[0].read).sort().at(-1) || "2026-11-23", crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], [p.name, `study-plan/${c.slug}-${p.id}/`]],
     schema: [{ "@type": "Course", name: p.name, description: p.sub || description, url: `https://getgradify.com${c.page}#/paths`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: `P${weeks}W` }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } }],
@@ -487,7 +491,7 @@ function researchPage(all, terms) {
   return {
     path: "research/index.html", updated: "2026-11-23", cite: "Where students slip up: common mistakes across Gradify's subjects", crumbs: [["Research", "research/"]],
     title: "Where Students Slip Up: Common Mistakes in 30+ Subjects · Gradify",
-    description: `We counted the common-mistake warnings in ${fmt(tot("lessons"))} lessons across ${rows.length} subjects. The subjects with the most traps per lesson, and the terms shared across subjects.`,
+    description: [`We counted the common-mistake warnings in ${fmt(tot("lessons"))} lessons across ${rows.length} subjects. The subjects with the most traps per lesson, and the terms shared across subjects.`, `Common-mistake warnings counted in ${fmt(tot("lessons"))} lessons across ${rows.length} subjects: the subjects with the most traps per lesson, and terms they share.`].find((d) => d.length <= 155) || `Common-mistake warnings counted in ${fmt(tot("lessons"))} lessons across ${rows.length} subjects.`,
     schema: [{ "@type": "Dataset", name: "Common-mistake warnings and key terms in Gradify's courses", description: "Counts of lessons, flashcards, check questions, common-mistake warnings and key terms per subject, from Gradify's course notes.", creator: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by/4.0/", dateModified: "2026-11-23", variableMeasured: ["lessons", "flashcards", "check questions", "common-mistake warnings", "key terms"] }],
     body: `<h1>Where students slip up: common mistakes across ${rows.length} subjects</h1>
     <p class="answer">Gradify's lessons flag the mistakes students commonly make with a "common mistake" warning. We counted them: ${fmt(tot("pits"))} warnings in ${fmt(tot("lessons"))} lessons across ${rows.length} subjects. ${esc(byPit[0].c.name)} has the most per lesson (${dp(byPit[0].pitRate)}), then ${esc(byPit[1].c.name)} and ${esc(byPit[2].c.name)}.</p>
@@ -526,7 +530,7 @@ function trapsPage(c) {
   const items = trapItems(c), byUnit = new Map(); for (const it of items) { if (!byUnit.has(it.u)) byUnit.set(it.u, []); byUnit.get(it.u).push(it); }
   return {
     path: `exam-traps/${c.slug}/index.html`, title: firstFit([`Common ${c.name} Exam Mistakes and How to Avoid Them`, `Common ${c.name} Exam Mistakes and Traps · Gradify`, `Common ${c.name} Exam Mistakes`]), ogType: "website",
-    description: `The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`,
+    description: [`The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic: what students get wrong and the right idea instead.`, `The ${items.length} most common ${c.name} mistakes, topic by topic, and the right idea instead.`].find((d) => d.length <= 155) || `The ${items.length} most common ${c.name} mistakes, topic by topic.`,
     crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], ["Exam traps", `exam-traps/${c.slug}/`]],
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
     ${c.paperTraps?.length ? `<p class="lead">By exam paper: ${c.paperTraps.map(([h, t]) => `<a href="/${h}">${esc(t)}</a>`).join(" · ")}</p>` : ""}

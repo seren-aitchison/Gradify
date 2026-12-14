@@ -15,7 +15,7 @@ export const GUIDES = [
   {
     slug: "active-recall", pillar: true, updated: "2026-11-23",
     title: "Active Recall: The Complete Guide for University Exams (2026) · Gradify",
-    description: "What active recall is, the research behind it, and a step-by-step method for using it with flashcards, blank pages and past papers to revise for university and A level exams.",
+    description: "What active recall is, the research behind it, and a step-by-step method with flashcards, blank pages and past papers for university and A level exams.",
     h1: "The complete guide to active recall for exams",
     answer: "Active recall means testing yourself by pulling information out of memory, instead of reading it again. It's one of the two best-supported revision methods in learning research (the other is spacing), and it works because the effort of retrieving a fact is what makes it stick.",
     sections: [
@@ -31,7 +31,7 @@ export const GUIDES = [
   {
     slug: "active-recall-vs-rereading", updated: "2026-11-23",
     title: "Active Recall vs Re-reading Notes: Which Works Better? · Gradify",
-    description: "Re-reading feels productive but fades fast. Here's what the research says about active recall vs re-reading, and how to switch a re-reading habit to self-testing in one evening.",
+    description: "Re-reading feels productive but fades fast. What the research says about active recall vs re-reading, and how to switch to self-testing in one evening.",
     h1: "Active recall vs re-reading: which actually works?",
     answer: "Active recall works better. Re-reading builds familiarity, which feels like knowing, but self-testing builds memories you can retrieve in an exam, and the gap grows the longer you wait.",
     sections: [
@@ -60,7 +60,7 @@ export const GUIDES = [
   {
     slug: "active-recall-schedule-before-finals", updated: "2026-11-23",
     title: "Active Recall Revision Schedule: 6-Week Plan Before Finals",
-    description: "A week-by-week active recall and spaced repetition schedule for the six weeks before university finals or A levels, with what to do each day and how to fit in past papers.",
+    description: "A week-by-week active recall and spaced repetition schedule for the six weeks before university finals or A levels, with daily tasks and past papers.",
     h1: "The best active recall schedule before finals",
     answer: "Spend the first four weeks covering every topic with active recall and spaced reviews, then use the last two weeks for timed past papers and your weakest topics. Every topic should be recalled at least three times, on different days, before the exam.",
     sections: [
@@ -75,7 +75,7 @@ export const GUIDES = [
   {
     slug: "how-to-make-good-flashcards", updated: "2026-11-23",
     title: "How to Make Good Flashcards: 9 Rules That Actually Work · Gradify",
-    description: "Nine rules for making effective flashcards: one idea per card, questions not topics, cloze deletions, images, and why your cards must match your own course notes.",
+    description: "Nine rules for effective flashcards: one idea per card, questions not topics, cloze deletions, images, and why cards must match your own course notes.",
     h1: "How to make good flashcards: 9 rules",
     answer: "Good flashcards test one idea each, ask a precise question with one right answer, and come from your own course material. Small, specific cards are faster to review and tell you exactly what you don't know.",
     sections: [
@@ -87,7 +87,7 @@ export const GUIDES = [
   {
     slug: "how-to-revise-in-two-weeks", updated: "2026-11-23", season: "Ahead of January and May exams",
     title: "How to Revise in 2 Weeks: Day-by-Day Plan (When It's Late)",
-    description: "Two weeks until your exam? A realistic day-by-day plan: triage topics, turn notes into flashcards fast, use active recall and past papers, and protect your sleep.",
+    description: "Two weeks until your exam? A day-by-day plan: triage topics, turn notes into flashcards fast, use active recall and past papers, and protect your sleep.",
     h1: "How to revise in two weeks",
     answer: "Triage first: list every topic, rank them by how likely they are to come up and how weak you are, and cut what you can't cover. Then spend each day on active recall of the top topics and finish with timed past papers.",
     sections: [
@@ -102,7 +102,7 @@ export const GUIDES = [
   {
     slug: "best-study-tools-for-university-students", updated: "2026-11-23",
     title: "7 Best Study Tools for University Students in 2026 (Honest Comparison) · Gradify",
-    description: "An honest comparison of the best study tools for university students in 2026: Anki, Quizlet, Notion, RemNote, Forest, Google NotebookLM and Gradify, with who each one suits.",
+    description: "Best study tools for university students in 2026, honestly compared: Anki, Quizlet, Notion, RemNote, Forest, NotebookLM and Gradify, and who each suits.",
     h1: "The 7 best study tools for university students in 2026",
     answer: "Anki is best for serious long-term memorisation, Quizlet for quick shared vocabulary sets, Notion for organising a whole degree, and Gradify for turning your own lecture notes into checked flashcards and a revision plan. Most students do well with one note tool and one recall tool.",
     sections: [
@@ -142,7 +142,7 @@ export function guidePages() {
     ${f.html}${optIn()}${related(g.pillar ? "Read next in this series" : "More on active recall", links)}`,
     };
   });
-  pages.push({ path: "guides/index.html", title: "Study Guides: Active Recall, Flashcards and Revision Plans · Gradify", description: "Free, research-backed study guides: active recall, spaced repetition, making flashcards, revision schedules before finals and the best study tools for university.", crumbs: [["Study guides", "guides/"]], ogType: "website",
+  pages.push({ path: "guides/index.html", title: "Study Guides: Active Recall, Flashcards and Revision Plans · Gradify", description: "Free, research-backed study guides: active recall, spaced repetition, making flashcards, revision schedules before finals and study tools for university.", crumbs: [["Study guides", "guides/"]], ogType: "website",
     schema: [{ "@type": "CollectionPage", name: "Study guides", hasPart: [...GUIDES, ...GUIDES2].map((g) => ({ "@type": "Article", headline: g.h1, url: `https://getgradify.com/guides/${g.slug}/` })) }],
     body: `<h1>Study guides</h1><p class="lead">How to revise in less time, from the research on memory. Start with the <a href="/guides/active-recall/">complete guide to active recall</a>.</p><h2>Active recall and revision</h2><ul class="cards">${GUIDES.map((g) => `<li><a href="/guides/${g.slug}/">${g.h1}</a><span>${g.answer.split(". ")[0]}.</span></li>`).join("")}</ul>
     ${Object.entries(GROUPS).map(([k, v]) => `<h2>${v}</h2><ul class="cards">${GUIDES2.filter((g) => g.group === k).map((g) => `<li><a href="/guides/${g.slug}/">${g.h1}</a><span>${g.answer.split(". ")[0]}.</span></li>`).join("")}</ul>`).join("")}

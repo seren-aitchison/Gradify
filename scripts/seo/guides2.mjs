@@ -36,7 +36,7 @@ export const GUIDES2 = [
     ],
     faq: [["What is a question stem?", "The opening phrase of an exam question that sets the task, such as 'suggest why' or 'compare'. Learning a skeleton answer for each common stem saves time and marks."]],
     links: [["guides/command-words/", "Command words"], ["tools/question-deconstructor/", "Question deconstructor"], ["questions/", "Practice questions"]] },
-  { slug: "exam-technique", group: "exam", title: "Exam Technique: Timing, Planning and Checking for Marks · Gradify", description: "Exam technique that adds marks without more content: time per mark, the order to answer in, how to break down multi-part questions and what to check at the end.",
+  { slug: "exam-technique", group: "exam", title: "Exam Technique: Timing, Planning and Checking for Marks · Gradify", description: "Exam technique that adds marks without more content: time per mark, what order to answer in, breaking down multi-part questions and what to check.",
     h1: "Exam technique: how to get the marks you already know", answer: "Good exam technique turns what you know into marks: spend about 1 to 1.5 minutes per mark, read every question's command word and constraints before writing, answer the questions you're surest of first, and keep five minutes to check units, names and missed parts.",
     sections: [
       T("How long should I spend on each question?", `<p>Divide the exam length by the total marks. A 2-hour paper with 100 marks gives 1.2 minutes a mark, so a 6-mark question gets about 7 minutes. Write the finish time for each section on the paper at the start. If a question is taking much longer than its marks justify, move on and come back.</p>`, "Minutes per mark = exam minutes ÷ total marks. Stick to it."),
@@ -63,7 +63,7 @@ export const GUIDES2 = [
     ],
     faq: [["How do I learn definitions for exams?", "Make one flashcard per definition, answer it from memory word for word, and check every key term against the mark scheme or textbook."]],
     links: [["guides/command-words/", "Command words"], ["guides/long-answer-questions/", "Long-answer questions"], ["glossary/", "Study glossary"]] },
-  { slug: "mcq-traps", group: "exam", title: "Multiple-Choice Exam Tips: 4 Traps and How to Spot Them", description: "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, absolutes like always or never, and unit slips.",
+  { slug: "mcq-traps", group: "exam", title: "Multiple-Choice Exam Tips: 4 Traps and How to Spot Them", description: "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, always or never, and unit slips.",
     h1: "Multiple-choice traps: how distractors are built", answer: "Wrong options in a good multiple-choice question are built to catch specific mistakes. The four most common traps are a true statement that doesn't answer the question, reversed cause and effect, extreme absolutes like 'always' or 'never', and a unit or scale slip. Name the trap and the wrong option loses its pull.",
     sections: [
       T("Trap 1: a true statement that doesn't answer the question", `<p>The option is correct science but answers a different question. Re-read the stem after choosing: does your option answer <i>this</i> question?</p>`, "True isn't enough: it has to answer this question."),
@@ -85,7 +85,7 @@ export const GUIDES2 = [
     ],
     faq: [["How do I describe a graph in an exam?", "State the overall trend, quote specific values with units at key points (start, peak, change), and mention any anomaly separately. Only explain reasons if the command word asks."]],
     links: [["guides/variables-and-controls/", "Variables and controls"], ["vs/correlation-vs-causation/", "Correlation vs causation"], ["checklists/lab-report/", "Lab report checklist"]] },
-  { slug: "variables-and-controls", group: "exam", title: "Independent, Dependent and Control Variables Explained · Gradify", description: "Independent vs dependent vs control variables, with 'naming vs controlling' examples: the difference between losing and getting the mark in practicals and exams.",
+  { slug: "variables-and-controls", group: "exam", title: "Independent, Dependent and Control Variables Explained · Gradify", description: "Independent, dependent and control variables, with 'naming vs controlling' examples: the difference between losing and getting the practical mark.",
     h1: "Variables and controls: naming vs controlling", answer: "The independent variable is what you change, the dependent variable is what you measure, and control variables are everything you keep the same. The mark usually goes for saying how you keep a control constant (a water bath at 25 °C), not just naming it (temperature).",
     sections: [
       T("Which variable is which?", `<div class="scroll"><table><thead><tr><th>Variable</th><th>Meaning</th><th>Enzyme example</th></tr></thead><tbody><tr><td>Independent</td><td>What you deliberately change</td><td>Temperature: 20, 30, 40, 50, 60 °C</td></tr><tr><td>Dependent</td><td>What you measure</td><td>Time for the starch to disappear (s)</td></tr><tr><td>Control</td><td>What you keep the same</td><td>pH, enzyme and substrate concentration, volumes</td></tr></tbody></table></div>`, "Change one (independent), measure one (dependent), keep the rest the same (controls)."),
@@ -102,7 +102,7 @@ export const GUIDES2 = [
     ],
     faq: [["How do I convert cm³ to dm³?", "Divide by 1,000. 1 dm³ = 1,000 cm³ = 1 litre."]],
     links: [["tools/unit-converter/", "Unit converter"], ["vs/molarity-vs-molality/", "Molarity vs molality"], ["topics/chemistry/", "Chemistry topics"]] },
-  { slug: "open-book-exams", group: "exam", title: "Open-Book Exam Tips: How to Prepare for Take-Home Exams", description: "Open-book exams still need revision. Build a one-page rapid-lookup index of formulas, definitions and where to find worked examples, and practise under time.",
+  { slug: "open-book-exams", group: "exam", title: "Open-Book Exam Tips: How to Prepare for Take-Home Exams", description: "Open-book exams still need revision. Build a one-page index of formulas, definitions and where to find worked examples, and practise under time.",
     h1: "Open-book and take-home exams: how to prepare", answer: "Open-book exams test understanding and application, not memory, and the clock is the real enemy: students who haven't revised lose time flipping through PDFs. Revise as normal, then build a one-page index of formulas, definitions and where each worked example lives, and practise one timed paper with it.",
     sections: [
       T("Do you need to revise for an open-book exam?", `<p>Yes. Questions are harder because notes are allowed: they ask you to apply and evaluate. If you have to look up the basics, you won't have time to answer.</p>`, "Open book means harder questions, not less revision."),
@@ -150,7 +150,7 @@ export const GUIDES2 = [
     faq: [["Is a resit capped at 40%?", "Often a resit is capped, but not always at 40%: the University of Manchester, for example, caps undergraduate referral marks at 30, and a resit taken as a first sit because of accepted mitigating circumstances is uncapped. Check your own university's regulations."]],
     links: [["guides/exam-resit-recovery/", "Resit recovery plan"], ["tools/module-grade-calculator/", "Module grade calculator"], ["tools/degree-classification-calculator/", "Degree classification calculator"]] },
   // ---------- methods ----------
-  { slug: "study-myths", group: "method", title: "7 Study Myths That Waste Your Revision Time · Gradify", description: "Highlighting, re-reading, learning styles, multitasking and trusting unchecked AI notes: what the research says about common study myths, and what to do instead.",
+  { slug: "study-myths", group: "method", title: "7 Study Myths That Waste Your Revision Time · Gradify", description: "Highlighting, re-reading, learning styles, multitasking and unchecked AI notes: what research says about common study myths, and what to do instead.",
     h1: "Seven study myths that waste revision time", answer: "Many of the most popular study habits (highlighting, re-reading, studying to your 'learning style', multitasking, and trusting AI summaries without checking) feel productive but do little for exam performance. The swaps are simple: test yourself, space your reviews, and check what you study against the source.",
     sections: [
       T("Myth 1: highlighting helps you remember", `<p>A 2013 review by Dunlosky and colleagues rated highlighting as low utility. It feels like work, but it doesn't make you retrieve anything. <b>Swap:</b> turn each highlight into a question and answer it later.</p>`, "Turn highlights into questions."),
@@ -163,7 +163,7 @@ export const GUIDES2 = [
     ],
     faq: [["Is highlighting a good study technique?", "On its own, no: research rates it low utility. It's fine as a first step if you then turn the highlighted points into questions and test yourself."]],
     links: [["guides/active-recall/", "The complete guide to active recall"], ["guides/study-methods/", "Study methods compared"], ["glossary/", "Study glossary"]] },
-  { slug: "study-methods", group: "method", title: "Study Methods Compared: Active Recall, Blurting, Pomodoro · Gradify", description: "Active recall vs spaced repetition vs Leitner vs blurting vs Pomodoro vs time-blocking: what each is best for, setup time, the main pitfall and how to try it free.",
+  { slug: "study-methods", group: "method", title: "Study Methods Compared: Active Recall, Blurting, Pomodoro · Gradify", description: "Active recall, spaced repetition, Leitner, blurting, Pomodoro and time-blocking compared: what each is for, setup time, the main pitfall, how to try it.",
     h1: "Study methods compared: which fits your workload?", answer: "The two methods with the strongest evidence are active recall (testing yourself) and spaced repetition (spreading reviews out). Blurting, flashcards and the Leitner system are ways of doing active recall; Pomodoro and time-blocking are ways of organising your time. Use one of each.",
     sections: [
       T("Which study method is best?", `<div class="scroll"><table><thead><tr><th>Method</th><th>Best for</th><th>Setup</th><th>Main pitfall</th><th>Try it free</th></tr></thead><tbody>${[["Active recall", "Everything: the core method", "None", "Peeking too soon", '<a href="/guides/active-recall/">Guide</a>'], ["Spaced repetition", "Facts and definitions over weeks", "A schedule or app", "Skipping days, then a pile-up", '<a href="/tools/spaced-repetition-schedule/">Schedule</a>'], ["Flashcards", "Definitions, short processes", "Making cards", "Cards too big to mark", '<a href="/pdf-to-flashcards/">From a PDF</a>'], ["Leitner boxes", "Paper flashcards", "Five boxes", "Losing track of boxes", '<a href="/glossary/leitner-system/">How it works</a>'], ["Blurting", "Whole topics, essay plans", "A blank page", "Not checking afterwards", '<a href="/guides/blurting-method/">Guide</a>'], ["Pomodoro", "Starting and staying focused", "A timer", "Breaks on your phone", '<a href="/tools/study-timer/">Timer</a>'], ["Time-blocking", "Busy weeks, many modules", "A calendar", "Over-filling the plan", '<a href="/tools/exam-timetable-planner/">Planner</a>']].map((r) => `<tr>${r.map((x, i) => (i ? `<td>${x}</td>` : `<th scope="row">${x}</th>`)).join("")}</tr>`).join("")}</tbody></table></div>`, "Pick one recall method and one time method: they do different jobs."),
@@ -180,7 +180,7 @@ export const GUIDES2 = [
     ],
     faq: [["Does blurting work?", "Yes: it's a form of retrieval practice, which has strong research support. Checking and correcting afterwards is essential."]],
     links: [["topics/", "Topic pages with blurting sheets"], ["guides/active-recall/", "Active recall guide"], ["vs/blurting-vs-flashcards/", "Blurting vs flashcards"]] },
-  { slug: "free-alternatives-to-paid-study-apps", group: "method", title: "Free Alternatives to Paid Study Apps (No Sign-Up Needed)", description: "Free ways to do what paid study subscriptions charge for: AI flashcards from notes, spaced repetition, mind maps, study planners and timers, some with no sign-up.",
+  { slug: "free-alternatives-to-paid-study-apps", group: "method", title: "Free Alternatives to Paid Study Apps (No Sign-Up Needed)", description: "Free ways to do what paid study apps charge for: AI flashcards from notes, spaced repetition, mind maps, study planners and timers, some with no sign-up.",
     h1: "Free alternatives to paid study apps", answer: "Most of what study subscriptions charge for has a free option: Anki for spaced repetition, Gradify for flashcards and mind maps made from your notes (no account needed to try it), the free calculators and planners on this site, and your phone's built-in focus mode. Paid plans mostly buy convenience and limits removed.",
     sections: [
       T("Is there a free AI flashcard maker without sign-up?", `<p>Gradify's <a href="/pdf-to-flashcards/">PDF to flashcards</a> makes your first pack from a PDF or pasted notes with no account, and links each card to the line it came from. Anki is free (except on iPhone) but you type cards yourself or import them.</p>`, "Try before you pay: most paid features have a free version."),
@@ -190,7 +190,7 @@ export const GUIDES2 = [
     faq: [["What's the best free alternative to Quizlet Plus?", "For shared sets, Anki's community decks; for making cards from your own notes, Gradify; for importing Quizlet sets, Knowt's free plan. See our Quizlet Plus alternatives page."]],
     links: [["compare/quizlet-plus-alternatives/", "Quizlet Plus alternatives"], ["tools/", "Free study tools"], ["compare/", "All comparisons"]] },
   // ---------- survival and migration ----------
-  { slug: "medicinal-chemistry-labs-survival", group: "survival", title: "Medicinal Chemistry Labs: A First-Year Survival Guide", description: "How to survive first-year medicinal chemistry and pharmacology labs: pre-lab prep, lab books, calculations, write-ups and revising mechanisms and drug classes.",
+  { slug: "medicinal-chemistry-labs-survival", group: "survival", title: "Medicinal Chemistry Labs: A First-Year Survival Guide", description: "Survive first-year medicinal chemistry and pharmacology labs: pre-lab prep, lab books, calculations, write-ups, and revising mechanisms and drug classes.",
     h1: "Surviving first-year medicinal chemistry and pharmacology labs", answer: "Labs reward preparation: read the script and do the calculations before you arrive, keep a lab book anyone could follow, and write up within 48 hours while you remember. For the exams, learn drug classes and mechanisms with flashcards and practise the calculations until the units are automatic.",
     sections: [
       T("How do I prepare for a lab?", `<ul><li>Read the script the day before and write a one-line aim.</li><li>Do every calculation in advance (moles, dilutions, yields), with units.</li><li>Note the hazards and what you'd do if something spilled.</li></ul>`, "Do the calculations before the lab, not during it."),
@@ -199,7 +199,7 @@ export const GUIDES2 = [
     ],
     faq: [["How do I get good marks on lab reports?", "Answer the aim, explain how you controlled variables, present data with units and uncertainties, and discuss limitations with their effect on the result."]],
     links: [["checklists/lab-report/", "Lab report checklist"], ["tools/unit-converter/", "Unit converter"], ["guides/organic-mechanisms-revision/", "Revising organic mechanisms"]] },
-  { slug: "organic-mechanisms-revision", group: "survival", title: "How to Revise Organic Chemistry Mechanisms Without Rote Learning · Gradify", description: "Revise organic mechanisms by understanding electron flow: nucleophiles, electrophiles, curly arrows and a handful of patterns, then drawing them from memory.",
+  { slug: "organic-mechanisms-revision", group: "survival", title: "How to Revise Organic Chemistry Mechanisms Without Rote Learning · Gradify", description: "Revise organic mechanisms through electron flow: nucleophiles, electrophiles, curly arrows and a few patterns, then draw them from memory.",
     h1: "How to revise organic mechanisms without rote learning", answer: "Most organic mechanisms are combinations of a few patterns: a nucleophile attacks an electrophile, a leaving group leaves, a proton moves. Learn to spot the nucleophile and electrophile and draw curly arrows from electron-rich to electron-poor, then practise drawing each mechanism from memory on a blank page.",
     sections: [
       T("What's the key to organic mechanisms?", `<p>Curly arrows show electron pairs moving, always from a lone pair or bond (electron-rich) to an atom that can accept them (electron-poor). If you can say why each arrow goes where it goes, you don't need to memorise the mechanism.</p>`, "Arrows go from electron-rich to electron-poor, always."),
@@ -326,10 +326,12 @@ export function vsTitle(a, b) {
   if (wa.length > 1 && wb.length > 1 && wa.at(-1) === wb.at(-1)) { A = wa.slice(0, -1).join(" "); B = B; }
   return [`${A} vs ${B}: What's the Difference? (Simple Table)`, `${A} vs ${B}: What's the Difference?`, `${A} vs ${B}: Differences Explained`, `${A} vs ${B}: Key Differences`, `${A} vs ${B}`].find((t) => t.length <= 60) || `${A} vs ${B}`;
 }
+// a snippet for the pairs whose first sentence is too long for a search result whole
+const VS_DESC = {"aerobic-vs-anaerobic-respiration": "Aerobic respiration uses oxygen and releases far more energy per glucose; anaerobic doesn't use oxygen, releases much less, and in muscle makes lactate.","mitosis-vs-meiosis": "Mitosis: one division, two identical diploid cells, for growth and repair. Meiosis: two divisions, four genetically different haploid gametes.","molarity-vs-molality": "Molarity is moles of solute per litre (dm³) of solution, so it shifts with temperature; molality is moles per kilogram of solvent, so it doesn't."};
 function vsPage([slug, a, b, answer, rows, when, mix, links]) {
   const f = faq([[`What's the difference between ${a.toLowerCase()} and ${b.toLowerCase()}?`, answer]]);
   return {
-    path: `vs/${slug}/index.html`, cite: `${a} vs ${b}`, title: vsTitle(a, b), description: `${answer.split(". ")[0]}. A side-by-side table, when to use each and the common exam mix-ups.`, updated: U,
+    path: `vs/${slug}/index.html`, cite: `${a} vs ${b}`, title: vsTitle(a, b), description: VS_DESC[slug] || `${answer.split(". ")[0]}. A side-by-side table, when to use each and the common exam mix-ups.`, updated: U,
     crumbs: [["Concept comparisons", "vs/"], [`${a} vs ${b}`, `vs/${slug}/`]],
     schema: [{ "@type": "Article", headline: `${a} vs ${b}`, dateModified: U, author: AUTHOR, publisher: ORG, description: answer }, f.schema],
     body: `<h1>${esc(a)} vs ${esc(b)}</h1><p class="answer">${answer}</p>
@@ -356,7 +358,7 @@ export const ALTS = [
 function altPage(c) {
   const f = faq([[`What's the best free ${c.name.replace(/^Free /, "").replace(/ alternatives$/, "")} alternative?`, c.answer], ["Is Gradify free?", FREE_ANSWER]]);
   return {
-    path: `compare/${c.slug}/index.html`, title: `${c.name.replace(/(^|\s)([a-z])/g, (m, s, l) => s + l.toUpperCase()).replace(/ And /g, " and ")} (2026, Honest List) · Gradify`, description: `${c.answer.split(". ")[0]}. Compared on what's free, what each is best for, and where the original still wins.`, updated: COMPARE_UPDATED,
+    path: `compare/${c.slug}/index.html`, title: `${c.name.replace(/(^|\s)([a-z])/g, (m, s, l) => s + l.toUpperCase()).replace(/ And /g, " and ")} (2026, Honest List) · Gradify`, description: [`${c.answer.split(". ")[0]}. Compared on what's free, what each is best for, and where the original still wins.`, `${c.name}, honestly compared: what's free on each, what each is best for, and where the original still wins.`].find((d) => d.length <= 155) || `${c.name}, honestly compared.`, updated: COMPARE_UPDATED,
     crumbs: [["Compare", "compare/"], [c.name, `compare/${c.slug}/`]],
     schema: [{ "@type": "Article", headline: c.name, dateModified: COMPARE_UPDATED, author: AUTHOR, publisher: ORG, description: c.answer }, f.schema],
     body: `<h1>${esc(c.name)}</h1><p class="answer">${c.answer}</p>
@@ -391,7 +393,7 @@ export function guides2Pages() {
   return [
     ...GUIDES2.map(guide2Page),
     ...VS.map(vsPage),
-    { path: "vs/index.html", title: "Concept Comparisons: X vs Y, Explained Simply · Gradify", description: "Closely related ideas students mix up, side by side: active recall vs spaced repetition, molarity vs molality, correlation vs causation, mitosis vs meiosis and more.", crumbs: [["Concept comparisons", "vs/"]], ogType: "website",
+    { path: "vs/index.html", title: "Concept Comparisons: X vs Y, Explained Simply · Gradify", description: "Ideas students mix up, side by side: active recall vs spaced repetition, molarity vs molality, correlation vs causation, mitosis vs meiosis and more.", crumbs: [["Concept comparisons", "vs/"]], ogType: "website",
       body: `<h1>Concept comparisons</h1><p class="answer">The pairs of ideas students mix up most, each answered in two sentences with a side-by-side table and the common exam mix-up.</p><ul class="cards">${VS.map(([s, a, b, ans]) => `<li><a href="/vs/${s}/">${esc(a)} vs ${esc(b)}</a><span>${esc(ans.split(". ")[0])}.</span></li>`).join("")}</ul>` },
     ...ALTS.map(altPage),
     { raw: true, path: "templates/notion-study-dashboard.md", html: NOTION_MD },

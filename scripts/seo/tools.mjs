@@ -109,7 +109,7 @@ export const TOOLS = [
   {
     slug: "final-grade-calculator", updated: "2026-12-06", lang: "en-US", name: "Final exam grade calculator", line: "The score you need on the final to hit your target.",
     title: "What Do I Need on My Final? Final Grade Calculator · Gradify",
-    description: "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score you need for each letter grade. Free.",
+    description: "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score for each letter grade.",
     body: () => `<h1>What do I need on my final exam?</h1>
     <p class="answer">Enter your current grade, how much the final is worth and the grade you want. You'll see the score you need on the final, and what you need for an A, B, C or D. The formula is (target − current × (1 − weight)) ÷ weight.</p>
     <div class="tool" data-tool="needed">
@@ -127,7 +127,7 @@ export const TOOLS = [
   {
     slug: "weighted-grade-calculator", name: "Weighted grade calculator", line: "Your module average from assessments of different weights.",
     title: "Weighted Grade Calculator: Work Out Your Module Mark",
-    description: "Free weighted grade calculator: add each assessment's score and weight to see your current module average, the marks banked so far, and how much is left to play for.",
+    description: "Free weighted grade calculator: add each assessment's score and weight to see your module average so far, the marks banked and how much is left.",
     body: () => `<h1>Weighted grade calculator</h1>
     <p class="answer">Add each assessment's score and its weight. Your weighted average is the sum of score × weight, divided by the total weight you've entered.</p>
     <div class="tool" data-tool="weighted"><div class="rows"></div><div class="actions"><button type="button" class="ghost" data-add>Add an assessment</button></div><div class="result" role="status" aria-live="polite"></div></div>
@@ -138,7 +138,7 @@ export const TOOLS = [
   {
     slug: "gpa-calculator", updated: "2026-12-06", lang: "en-US", name: "GPA calculator (4.0 scale)", line: "Semester, cumulative, weighted and unweighted GPA from letter grades and credits.",
     title: "GPA Calculator: Weighted, Unweighted and Cumulative · Gradify",
-    description: "Free GPA calculator on the 4.0 scale: add letter grades and credit hours for your semester GPA, mark honors and AP classes for weighted GPA, and add your transcript for cumulative GPA.",
+    description: "Free GPA calculator on the 4.0 scale: letter grades and credit hours for semester GPA, honors and AP for weighted GPA, and your transcript for cumulative.",
     body: () => `<h1>GPA calculator: semester, cumulative, weighted and unweighted</h1>
     <p class="answer">Choose each course's letter grade, credit hours and level. Your semester GPA is the total of grade points × credits, divided by total credits, on the 4.0 scale. Mark honors or AP classes to see your weighted GPA too, and add the GPA and credits on your transcript to see your new cumulative GPA.</p>
     <div class="tool" data-tool="gpa"><div class="rows"></div><div class="actions"><button type="button" class="ghost" data-add>Add a course</button></div>
@@ -157,7 +157,7 @@ export const TOOLS = [
   {
     slug: "exam-countdown", name: "Exam countdown and revision hours", line: "Days to go, real study hours left, and a story card to share.",
     title: "Exam Countdown & Revision Hours Calculator · Free · Gradify",
-    description: "How many days until your exam, and how many real revision hours do you have? Free exam countdown with study-hours planning, an embeddable widget and a shareable story card.",
+    description: "How many days until your exam, and how many real revision hours? Free exam countdown with study-hours planning, an embeddable widget and a story card.",
     body: () => `<h1>Exam countdown and revision hours calculator</h1>
     <p class="answer">Enter your exam date and how long you can study each day. You'll see the days left, your study days after rest days, and the total revision hours you actually have.</p>
     <div class="tool" data-tool="countdown">
@@ -175,7 +175,7 @@ export const TOOLS = [
   {
     slug: "spaced-repetition-schedule", name: "Spaced repetition schedule generator", line: "Review dates for any topic, as a calendar file.",
     title: "Spaced Repetition Schedule: When to Review (Free Tool)",
-    description: "Free spaced repetition schedule: enter when you learn a topic and your exam date, get review dates at 1, 3, 7, 14 and 30 days, and download them to your calendar.",
+    description: "Free spaced repetition schedule: enter when you learn a topic and your exam date for review dates at 1, 3, 7, 14 and 30 days, then add them to a calendar.",
     body: () => `<h1>Spaced repetition schedule generator</h1>
     <p class="answer">Pick the day you first learn a topic and your exam date. You get review dates at expanding gaps (1, 3, 7, 14, 30 and 60 days) plus the day before the exam, as a list or a calendar file.</p>
     <div class="tool" data-tool="spaced">

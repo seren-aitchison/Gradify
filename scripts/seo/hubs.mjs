@@ -41,7 +41,7 @@ function examBoards() {
   const name = (slug) => catalogue.find((c) => c.slug === slug)?.name || slug;
   return {
     path: "exam-boards/index.html", title: "Exam Boards and Qualifications Gradify Covers · Gradify", ogType: "website", updated: U,
-    description: "Which qualifications Gradify's free courses are written for (GCSE, A level, degree, SQE, NMC, GPhC, MLA), how strong each claim is, and the exam boards to check against.",
+    description: "GCSE, A level, degree, SQE, NMC, GPhC and MLA: which qualifications Gradify's free courses are written for, how closely, and the exam boards to check.",
     crumbs: [["Exam boards", "exam-boards/"]],
     body: `<h1>Exam boards and qualifications</h1><p class="answer">Gradify's courses say honestly how closely they match each qualification: <b>verified</b> (checked outcome by outcome against the official specification), <b>mapped</b>, <b>aligned</b> (written with it in mind) or Gradify's own curriculum. None is yet verified against an exam board's specification, so always check your own board's spec, for example with the <a href="/tools/syllabus-checker/">syllabus coverage checker</a>.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a></p></div>
@@ -252,7 +252,7 @@ function goodGpa() {
   const f = faq(qs);
   return {
     path: "what-is-a-good-gpa/index.html", lang: "en-US", title: "What Is a Good GPA? High School and College · Gradify", updated: "2026-12-06",
-    description: "What counts as a good GPA in high school, college, and for medical or law school: the national average (3.11), what 3.0 and 3.5 open up, the 2.0 line for financial aid, with sources.",
+    description: "What's a good GPA in high school, college, and for medical or law school: the national average (3.11), what 3.0 and 3.5 open up, and the 2.0 aid line.",
     crumbs: [["What is a good GPA?", "what-is-a-good-gpa/"]],
     body: `<h1>What is a good GPA?</h1>
     <p class="answer">It depends on what it's for. The average high school graduate in 2019 had a 3.11 GPA, so anything above that is above typical. In college, 3.0 (a B average) is the minimum many graduate programs ask for, 3.5 and up is strong, and you need about a 2.0 (a C average) by the end of your second year to keep federal financial aid.</p>
@@ -306,7 +306,7 @@ function takeNotes() {
   const f = faq(qs);
   return {
     path: "how-to-take-notes/index.html", lang: "en-US", title: "How to Take Notes in College: Methods That Work · Gradify", updated: "2026-12-06",
-    description: "How to take notes in lectures and from textbooks: what to write down, the Cornell, outline and mapping methods, laptop or handwriting, and the review that makes notes stick.",
+    description: "How to take notes in lectures and from textbooks: what to write down, the Cornell, outline and mapping methods, laptop or handwriting, and how to review.",
     crumbs: [["How to take notes", "how-to-take-notes/"]],
     body: `<h1>How to take notes</h1>
     <p class="answer">Don't try to write everything down. Note the structure, the examples and whatever the professor stresses, in your own words, and leave space to fill in later. Then, within a day, turn the main points into questions and answer them from memory: notes help most when you test yourself on them, not when you reread them.</p>

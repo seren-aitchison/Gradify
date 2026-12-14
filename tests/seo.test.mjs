@@ -549,3 +549,21 @@ test("comparison pages state Free's real limits and show the real app", async ()
     }
   }
 });
+
+test("no indexable search page has a meta description cut off with an ellipsis", () => {
+  // fitDesc (scripts/seo/shell.mjs) ends a too-long description with "…"; a snippet that stops mid-phrase loses clicks,
+  // so each page's own description fits in 155 characters, or its generator picks the longest version that does
+  const cut = [];
+  for (const [p, html] of files) {
+    if (!p.endsWith(".html") || /<meta name="robots" content="noindex/.test(html)) continue;
+    const d = html.match(/<meta name="description" content="([^"]*)">/)?.[1];
+    if (d?.endsWith("…")) cut.push(p);
+  }
+  assert.deepEqual(cut, [], `descriptions cut off: ${cut.slice(0, 10).join(", ")}`);
+});
+
+test("note and PDF tool pages state the Free plan's real limit in their search snippet", async () => {
+  const { FREE } = await import("../kit/data/limits.js");
+  for (const s of ["pdf-to-flashcards", "notes-to-flashcards", "powerpoint-to-flashcards"]) assert.match(files.get(`${s}/index.html`), new RegExp(`<meta name="description" content="[^"]*Free plan: ${FREE.flashcards} flashcard sets`), s);
+  for (const s of ["study-guide-maker", "lecture-notes-to-mind-map", "notes-to-cheat-sheet"]) assert.match(files.get(`${s}/index.html`), new RegExp(`<meta name="description" content="[^"]*${FREE.tool} uses`), s);
+});

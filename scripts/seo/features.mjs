@@ -67,7 +67,7 @@ export const FEATURE_PAGES = {
     good: ["Seeing a process that's hard to picture from a diagram", "Practical and required-practical style questions", "Testing a prediction before you learn the answer"],
     links: [["scigradify/", "SciGradify: biology, chemistry and physics"], ["guides/active-recall-for-science/", "Active recall for science"], ["guides/variables-and-controls/", "Variables and controls"]] },
   "3d-visuals-on-demand": { title: "See Any Science Concept in 3D, on Demand", tool: "visualise", src: "kit/tools/visualise.js",
-    answer: "Visualise lets you ask to see a concept, such as benzene, an electric field or the heart, and shows the best visual Gradify already has: a 3D molecule, a labelled 3D model, a course simulation or a diagram computed from the physics.",
+    desc: "Ask to see a concept, such as benzene, an electric field or the heart, and Gradify shows its best visual: a 3D molecule or model, a simulation or diagram.", answer: "Visualise lets you ask to see a concept, such as benzene, an electric field or the heart, and shows the best visual Gradify already has: a 3D molecule, a labelled 3D model, a course simulation or a diagram computed from the physics.",
     what: "Gradify works out which concept you mean and looks through visuals that already exist and have passed their checks. Molecules are built from checked structures and rendered in Blender; computed visuals come straight from the equations. Nothing is generated on the spot without those checks. If nothing fits yet, you can request it, and the new visual goes through the same checks before anyone sees it.",
     steps: ["Open Tools in the Gradify app and choose Visualise.", "Type the concept you want to see, or pick a suggestion.", "Turn and zoom the 3D view, or open the lesson or simulation it comes from."],
     good: ["Picturing molecules and structures you only know as diagrams", "Seeing what a field or wave actually looks like", "Revising for practical and structure questions"],
@@ -85,7 +85,7 @@ export const FEATURE_PAGES = {
     good: ["Revising while walking, cooking or travelling", "Tired eyes after a day of screens", "Practising answering out loud for orals and vivas"],
     links: [["glossary/retrieval-practice/", "Retrieval practice"], ["guides/active-recall/", "Active recall: the complete guide"]] },
   "story-posters": { title: "Revision Story Posters with Cloze Mode", tool: "poster", src: "kit/tools/learn.js",
-    answer: "Story posters tell a topic as a picture story, one panel at a time. A cloze mode hides the key words so the poster tests you, and it downloads as PNG or SVG.",
+    desc: "Story posters tell a topic as a picture story, one panel at a time. Cloze mode hides the key words so the poster tests you. Download as PNG or SVG.", answer: "Story posters tell a topic as a picture story, one panel at a time. A cloze mode hides the key words so the poster tests you, and it downloads as PNG or SVG.",
     what: "Gradify builds the poster from a lesson's sections and key terms. Read it once as a story, then switch on the cloze mode and fill in the hidden words from memory. Print it for your wall or save it to your phone.",
     steps: ["Open Tools in the Gradify app and choose Story posters.", "Pick the lesson or unit you're revising.", "Read the story, then turn on hidden key words and test yourself."],
     good: ["Visual learners", "A one-page summary for your wall", "Turning a dense topic into something you can recall as a sequence"],
@@ -157,7 +157,7 @@ export const FEATURE_PAGES = {
     good: ["Five spare minutes", "Replacing social media scrolling with revision", "Mixing subjects (interleaving)"],
     links: [["glossary/interleaving/", "Interleaving"], ["guides/how-to-make-good-flashcards/", "How to make good flashcards"]] },
   "confidence-ratings": { title: "Flashcards with Confidence Ratings (FSRS)", src: "kit/learning/srs.js",
-    answer: "After each flashcard you rate how well you knew it, and Gradify's spaced repetition (FSRS) brings the card back just before you'd forget it, paced to your exam date.",
+    desc: "Rate how well you knew each flashcard, and Gradify's spaced repetition (FSRS) brings it back just before you'd forget it, paced to your exam date.", answer: "After each flashcard you rate how well you knew it, and Gradify's spaced repetition (FSRS) brings the card back just before you'd forget it, paced to your exam date.",
     what: "Your rating changes when a card comes back: one you knew easily waits longer, one you struggled with returns soon. Gradify uses FSRS, a modern spaced repetition scheduler, and paces reviews so you've seen everything in time for your exam.",
     steps: ["Revise a deck in the Gradify app.", "Answer from memory, then reveal.", "Rate how well you knew it; Gradify schedules the next review."],
     good: ["Long courses with a lot to remember", "Not wasting time on cards you already know", "Steady revision up to an exam date"],
@@ -333,7 +333,7 @@ export function featurePages() {
     ${siblings.length ? related(`More ${cat.name.toLowerCase()} features`, siblings) : ""}
     <p><a href="/features/">Every Gradify feature</a></p>`;
     out.push({
-      path: `features/${slug}/index.html`, title: pageTitle(p), description: `${firstSentence(p.answer)}. ${firstSentence(availability(f, p))}.`,
+      path: `features/${slug}/index.html`, title: pageTitle(p), description: p.desc || [`${firstSentence(p.answer)}. ${firstSentence(availability(f, p))}.`, `${firstSentence(p.answer)}.`].find((d) => d.length <= 155) || `${firstSentence(p.answer)}.`,
       crumbs: [["Features", "features/"], [f.n, `features/${slug}/`]], ogType: "website", noindex: !live || owned, body,
       schema: [q.schema, { "@type": "WebPage", name: f.n, url: `${ORIGIN}/features/${slug}/`, about: { "@type": "SoftwareApplication", name: `Gradify: ${f.n}`, applicationCategory: "EducationalApplication", operatingSystem: "Web", ...(live && !f.plan ? { offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" } } : {}) }, isPartOf: { "@id": `${ORIGIN}/#site` } }],
     });
