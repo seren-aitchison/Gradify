@@ -426,12 +426,23 @@ async function route() {
   reserveTabRow(name);
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
+  // the section's tabs (hiding the panes not shown) as soon as the screen writes its page, not once it has finished:
+  // many screens draw, then await more (Plan's calendar), and the browser paints in between, so panes hidden only at
+  // the end would pull everything below them up after the first paint (layout shift). A MutationObserver's callback
+  // runs before the next paint. tabify runs again at the end, for panes that arrived later.
+  const early = new MutationObserver(() => {
+    if (seq !== routeSeq) { early.disconnect(); return; }
+    if (view.querySelector(":scope > .loading")) return;
+    early.disconnect(); tabify(name);
+  });
+  early.observe(view, { childList: true });
   try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) {
     if (seq !== routeSeq) return; console.error(e);
     // the same error state as every tool: what went wrong, and Try again (this screen once more) or back to Today
     view.innerHTML = errorState({ what: `${screenLabel(name) || "This screen"} didn't load`, why: /fetch|network|load failed|import/i.test(String(e?.message)) ? "Gradify couldn't reach it just now: check your connection." : e?.message || "", back: name === "today" ? null : { label: "Back to Today", href: "#/today" } });
     wireEmpty(view, [{ run: () => route() }]);
   }
+  early.disconnect();
   if (seq !== routeSeq) return;
   decorate(view);
   tabify(name);
@@ -2166,11 +2177,12 @@ async function renderPlan(arg) {
   // studying; quick times and lengths; drafts kept; a block made often can be saved as a template (kit/ui/forms.js)
   {
     const form = view.querySelector("#add-block"), toMin = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
-    const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
     const title = form.querySelector("[name=title]");
     // opened from a lesson's Create › Study plan: the block is already named for it, ready for a day and a time
     { const want = new URLSearchParams(location.hash.split("?")[1] || "").get("title"); if (want) { title.value = want.slice(0, 120); setTimeout(() => form.querySelector("[name=from]")?.focus(), 60); } }
-    if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`;
+    // the form is wired without waiting (the quick times it adds under "At" would otherwise move the page after its
+    // first paint); only the placeholder waits for what the learner is studying
+    learningContext(profile, {}, { subjectName: subjectOf }).then((ctx) => { if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`; }).catch(() => {});
     // the day and length are segmented choices (the design system's .gx-seg) writing to hidden fields the form submits
     const syncSegs = () => form.querySelectorAll(".gx-seg").forEach((g) => { const v = form.querySelector(`[name=${g.dataset.seg}]`).value; g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v))); });
     wireSegmented(form, (v, name) => { const el = form.querySelector(`[name=${name}]`); el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); tShort.repaint(); });
