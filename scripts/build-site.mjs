@@ -153,6 +153,9 @@ export async function bundlePages(out, { root = REPO, publish, evalOf = evalTrac
     const result = await esbuild({
       entryPoints: Object.fromEntries(Object.entries(entries).filter(([, e]) => e.group === group).map(([n, e]) => [n, e.entry])),
       bundle: true, splitting: true, format: "esm", minify: true, legalComments: "none", target: "es2020",
+      // a production error reports its bundle line and column (kit/core/errors.js); the map turns that back into the
+      // source file, which the site already serves (so the map leaves the sources out). Browsers only fetch it in devtools.
+      sourcemap: "linked", sourcesContent: false,
       outdir: join(out, BUNDLE_DIR), entryNames: "[name]-[hash]", chunkNames: "c-[hash]", metafile: true, write: true,
       absWorkingDir: root, logLevel: "silent", external: ["node:*"],   // a node: import only runs under Node (tests, scripts)
       plugins: [{
@@ -174,6 +177,15 @@ export async function bundlePages(out, { root = REPO, publish, evalOf = evalTrac
       }],
     });
     Object.assign(outputs, result.metafile.outputs);
+  }
+  // each map names its sources relative to where this build ran; the site serves them at their repository path
+  for (const file of Object.keys(outputs).filter((f) => f.endsWith(".map"))) {
+    const at = resolve(root, file), map = JSON.parse(await readFile(at, "utf8"));
+    map.sources = map.sources.map((src) => {
+      const rel = relative(root, resolve(dirname(at), src)).split(sep).join("/");
+      return rel.startsWith("..") ? `inline:${src.split("/").slice(-2).join("/")}` : `/${rel}`;   // a page's own inline script
+    });
+    await writeFile(at, JSON.stringify(map));
   }
   const made = [];
   for (const [file, o] of Object.entries(outputs)) {

@@ -29,6 +29,7 @@
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
   <link rel="modulepreload" href="/kit/core/hubnav.js">
   <link rel="modulepreload" href="/kit/core/site.js">
+  <link rel="modulepreload" href="/kit/core/analytics.js">
   <link rel="modulepreload" href="/kit/ui/global-nav.js">
   <link rel="modulepreload" href="/kit/core/menu-set.js">
   <link rel="modulepreload" href="/kit/core/text.js">
@@ -96,6 +97,9 @@
   </div>
   <script type="module">
     import { SITES, slugOf } from "/kit/core/site.js";
+    import { track } from "/kit/core/analytics.js";
+    // the address asked for, counted so broken links from other sites can be found and redirected (anonymous, like every count)
+    track("not_found", "Gradify", { path: location.pathname });
     // the live and beta sites, from the same list as the homepage
     const open = SITES.filter((s) => s.built && ["live", "beta"].includes(s.status));
     document.getElementById("sites").innerHTML = open.map((s) => `<li><a href="/${slugOf(s)}/">${s.n}<small>${s.status === "beta" ? "Beta" : "Live"}</small></a></li>`).join("");

@@ -36,6 +36,13 @@ export const PLUS_EVENTS = ["plus_prompt", "plus_click", "pricing_view", "checko
 export const EXAM_LIVE = true;   // applied to the live database on 4 Dec 2026 (supabase/migrations/20261203150000_page_events_exam.sql)
 export const EXAM_EVENTS = ["exam_practice_open", "exam_scheme", "exam_marked", "exam_ai"];
 
+// production errors and missing pages (supabase/migrations/20261214120000_page_events_errors.sql), as anonymous
+// counts in the same table. An error's row says only where it happened: the page, the bundle file, line and column
+// (scripts/build-site.mjs publishes the source maps that turn those back into source), and the error's type. Never
+// its message, which can hold what a learner typed. A missing page's row is the address asked for, so broken links
+// from elsewhere can be redirected. Live once that migration is applied: set ERRORS_LIVE to true then.
+export const ERRORS_LIVE = false;
+export const ERROR_EVENTS = ["js_error", "not_found"];
 export function analyticsAllowed(env = globalThis, configured = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY)) {
   const nav = env.navigator || {}, loc = env.location || {};
   if (!configured) return false;
@@ -66,7 +73,7 @@ export function googleEvent(name, params, env = globalThis) { try { env.gradifyC
 export function track(event, site, params) {
   const { path = null, ...gaParams } = params || {};
   if (GOOGLE_EVENTS.includes(event)) googleEvent(event === "tutor" ? "tutor_open" : event, gaParams);
-  if (!(EVENTS.includes(event) || (RHYTHM_LIVE && RHYTHM_EVENTS.includes(event)) || (ACTIONS_LIVE && ACTION_EVENTS.includes(event)) || (VITALS_LIVE && VITALS_EVENTS.includes(event)) || (PLUS_LIVE && PLUS_EVENTS.includes(event)) || (EXAM_LIVE && EXAM_EVENTS.includes(event))) || !analyticsAllowed()) return;
+  if (!(EVENTS.includes(event) || (RHYTHM_LIVE && RHYTHM_EVENTS.includes(event)) || (ACTIONS_LIVE && ACTION_EVENTS.includes(event)) || (VITALS_LIVE && VITALS_EVENTS.includes(event)) || (PLUS_LIVE && PLUS_EVENTS.includes(event)) || (EXAM_LIVE && EXAM_EVENTS.includes(event)) || (ERRORS_LIVE && ERROR_EVENTS.includes(event))) || !analyticsAllowed()) return;
   const headers = { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json", Prefer: "return=minimal" };
   if (SUPABASE_ANON_KEY.startsWith("eyJ")) headers.Authorization = `Bearer ${SUPABASE_ANON_KEY}`;
   if (countsBlocked()) return;
@@ -85,4 +92,31 @@ function countsBlocked() {
 }
 function blockCounts() { blocked = true; try { sessionStorage.setItem(BLOCKED, "1"); } catch { /* storage blocked */ } }
 let viewed = false;
-export function trackView(site) { if (!viewed) { viewed = true; track("view", site); } }
+export function trackView(site) { if (!viewed) { viewed = true; track("view", site); watchErrors(site); } }
+
+// where an error happened, from its stack's first frame on this site: "/app.html|c-AB12CD34.js:1:20456|TypeError".
+// An error from elsewhere (a browser extension, another site's script) has no frame here and isn't counted.
+export function errorPlace(err, { origin = globalThis.location?.origin, page = globalThis.location?.pathname || "/", file = null, line = 0, col = 0 } = {}) {
+  let at = file && origin && String(file).startsWith(origin) ? { file, line, col } : null;
+  if (!at && origin) {
+    for (const m of String(err?.stack || "").matchAll(/(https?:\/\/[^\s()]+?):(\d+):(\d+)/g)) if (m[1].startsWith(origin)) { at = { file: m[1], line: m[2], col: m[3] }; break; }
+  }
+  if (!at) return null;
+  const path = new URL(at.file).pathname, type = String(err?.name || "Error").replace(/[^\w]/g, "").slice(0, 30) || "Error";
+  return `${page}|${path.split("/").pop()}:${at.line}:${at.col}|${type}`.slice(0, 200);
+}
+// three a page at most, each place once: a loop that throws doesn't send a row a frame
+let watching = false;
+export function watchErrors(site, env = globalThis) {
+  if (watching || !env.addEventListener) return;
+  watching = true;
+  const sent = new Set();
+  const report = (err, where) => {
+    const place = errorPlace(err, where);
+    if (!place || sent.has(place) || sent.size >= 3) return;
+    sent.add(place);
+    track("js_error", site, { path: place });
+  };
+  env.addEventListener("error", (e) => { if (e.error || e.message) report(e.error, { file: e.filename, line: e.lineno, col: e.colno }); });
+  env.addEventListener("unhandledrejection", (e) => report(e.reason));
+}
