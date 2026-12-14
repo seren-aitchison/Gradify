@@ -89,7 +89,7 @@ export const TOOLS = [
       </nav>
       <noscript><p>This calculator needs JavaScript. The method is below if you'd rather work it out by hand.</p></noscript>
     </div>
-    <h2>How UK degree classifications are calculated</h2>
+    <h2>How is a UK degree classification calculated?</h2>
     <p>Most universities take a <b>credit-weighted average</b> of each year that counts. A 40-credit dissertation counts twice as much as a 20-credit module. The year averages are then combined with a weighting: common schemes are 40/60, 33/67, 30/70 and 25/75 between year 2 and the final year, and some universities count the final year only. First year almost never counts.</p>
     <div class="scroll"><table><thead><tr><th>Average</th><th>Classification</th></tr></thead><tbody><tr><td>70% and above</td><td>First-class honours (1st)</td></tr><tr><td>60–69%</td><td>Upper second-class (2:1)</td></tr><tr><td>50–59%</td><td>Lower second-class (2:2)</td></tr><tr><td>40–49%</td><td>Third-class honours (3rd)</td></tr></tbody></table></div>
     <h2>What is a borderline mark?</h2>
@@ -144,12 +144,12 @@ export const TOOLS = [
     <div class="tool" data-tool="gpa"><div class="rows"></div><div class="actions"><button type="button" class="ghost" data-add>Add a course</button></div>
       <div class="grid"><div><label for="aplus">An A+ counts as</label><select id="aplus" name="aplus"><option value="4">4.0 (most schools)</option><option value="4.3">4.3</option></select></div><div><label for="prevGpa">GPA so far (optional)</label><input id="prevGpa" name="prevGpa" type="number" min="0" max="5" step="0.01" inputmode="decimal" placeholder="e.g. 3.42"></div><div><label for="prevCredits">Credits so far</label><input id="prevCredits" name="prevCredits" type="number" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 45"></div><div><label for="prevKind">That GPA is</label><select id="prevKind" name="prevKind"><option value="unweighted">Unweighted</option><option value="weighted">Weighted</option></select></div></div>
       <div class="result" role="status" aria-live="polite"></div></div>
-    <h2>The 4.0 scale</h2>
+    <h2>What is the 4.0 GPA scale?</h2>
     <div class="scroll"><table><thead><tr><th>Grade</th><th>Points</th><th>Grade</th><th>Points</th></tr></thead><tbody><tr><td>A / A+</td><td>4.0</td><td>C+</td><td>2.3</td></tr><tr><td>A−</td><td>3.7</td><td>C</td><td>2.0</td></tr><tr><td>B+</td><td>3.3</td><td>C−</td><td>1.7</td></tr><tr><td>B</td><td>3.0</td><td>D+ / D / D−</td><td>1.3 / 1.0 / 0.7</td></tr><tr><td>B−</td><td>2.7</td><td>F</td><td>0</td></tr></tbody></table></div>
     <p>Some colleges give an A+ 4.3; choose that above if yours does, and check your registrar's scale.</p>
-    <h2>Weighted and unweighted GPA</h2>
+    <h2>What is the difference between weighted and unweighted GPA?</h2>
     <p>An unweighted GPA treats every class the same, on the 4.0 scale. A weighted GPA adds points for harder classes. The most common rule, used here, adds 0.5 for an honors class and 1.0 for AP, IB or dual-enrollment classes, so an A in an AP class counts as 5.0. Many high schools follow this, but not all: some add nothing, some cap the bonus, and most colleges recalculate GPA their own way when you apply. Your school's handbook has its own rule.</p>
-    <h2>Cumulative GPA</h2>
+    <h2>How do I work out my cumulative GPA?</h2>
     <p>Your cumulative GPA covers every graded credit so far. Multiply your current GPA by the credits it covers, add this semester's grade points, and divide by all the credits together. One semester moves a long record less than a short one: a 4.0 semester of 15 credits lifts a 3.0 GPA over 45 credits to 3.25, but a 3.0 over 15 credits to 3.5.</p>
     <p>Wondering where your number stands? See <a href="/what-is-a-good-gpa/">what counts as a good GPA</a>.</p>`,
     faq: [["How is GPA calculated?", "Multiply each course's grade points by its credit hours, add those up, and divide by your total credit hours. A (4.0) in a 3-credit course and B (3.0) in a 4-credit course gives (12 + 12) ÷ 7 = 3.43."], ["What is the difference between weighted and unweighted GPA?", "Unweighted GPA uses the 4.0 scale for every class. Weighted GPA adds points for harder classes, usually 0.5 for honors and 1.0 for AP or IB, so it can go above 4.0. Schools set their own weighting rules."], ["How do I calculate my cumulative GPA?", "Multiply your current GPA by the credits it covers, add this semester's grade points (each grade's points × its credits), and divide by the total credits. A 3.0 over 45 credits plus a 4.0 semester of 15 credits gives (135 + 60) ÷ 60 = 3.25."]],

@@ -55,16 +55,19 @@ export const COMPARE = [
 export function comparePages() {
   const pages = COMPARE.map((c) => {
     const head = c.head || ["", "Gradify", c.name.split(" vs ")[1] || ""];
+    // question headings, as students search them: the other tool by name ("Anki"), or Quizlet on the alternatives list
+    const other = c.name.split(" vs ")[1], them = other || "Quizlet";
     const f = faq([[`Is Gradify better than ${c.name.split(" vs ")[1] || "Quizlet"}?`, c.answer], ["Is Gradify free?", FREE_ANSWER]]);
     return {
       path: `compare/${c.slug}/index.html`, title: c.title, description: c.description, updated: COMPARE_UPDATED, crumbs: [["Compare", "compare/"], [c.name, `compare/${c.slug}/`]],
       schema: [{ "@type": "Article", headline: c.name, dateModified: COMPARE_UPDATED, author: { "@id": "https://getgradify.com/#org" }, publisher: ORG, description: c.description }, f.schema],
       body: `<h1>${c.name}</h1><p class="answer">${c.answer}</p>
+    <h2>${other ? `How do Gradify and ${other} compare?` : "How do the alternatives compare?"}</h2>
     <div class="scroll"><table><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${c.rows.map((r) => `<tr>${r.map((x, i) => i ? `<td>${x}</td>` : `<th scope="row">${x}</th>`).join("")}</tr>`).join("")}</tbody></table></div>
     <p class="note">We make Gradify, so we've tried hard to be fair: features and prices of other tools change, so check their sites before you decide. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>
-    <h2>Where the other tool is better</h2><p>${c.wins}</p>
+    <h2>${other ? `Where is ${other} better than Gradify?` : `Where is ${them} still better?`}</h2><p>${c.wins}</p>
     ${gradifyShots()}
-    <h2>Using both</h2><p>Many students use Gradify to get from a lecture PDF to checked cards fast, and keep a long-term tool alongside. Whatever you choose, the method matters most: <a href="/guides/active-recall/">active recall</a> plus <a href="/glossary/spaced-repetition/">spaced repetition</a>.</p>
+    <h2>Can you use Gradify and ${them} together?</h2><p>Many students use Gradify to get from a lecture PDF to checked cards fast, and keep a long-term tool alongside. Whatever you choose, the method matters most: <a href="/guides/active-recall/">active recall</a> plus <a href="/glossary/spaced-repetition/">spaced repetition</a>.</p>
     ${f.html}${related("More comparisons", COMPARE.filter((x) => x.slug !== c.slug).map((x) => [`compare/${x.slug}/`, x.name, ""]).concat([["guides/best-study-tools-for-university-students/", "The 7 best study tools for university students", ""]]))}`,
     };
   });

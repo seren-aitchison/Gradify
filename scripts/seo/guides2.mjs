@@ -356,17 +356,20 @@ export const ALTS = [
     rows: [["Gradify", "Flashcards and mind maps from PDFs, checked against your notes", FREE_SHORT], ["Google NotebookLM", "Asking questions of your sources, summaries", "Free tier"], ["Anki", "Long-term spaced repetition", "Free except on iPhone"], ["Knowt", "Lecture and video notes, flashcards", "Free plan with AI caps"]], wins: "TurboLearn and StudyFetch win on recording and transcribing live lectures in one app." },
 ];
 function altPage(c) {
+  // the tool being replaced, for the question headings ("Gizmo AI", "StudyFetch and TurboLearn")
+  const orig = c.name.replace(/^Free /, "").replace(/ alternatives$/, ""), plural = / and /.test(orig);
   const f = faq([[`What's the best free ${c.name.replace(/^Free /, "").replace(/ alternatives$/, "")} alternative?`, c.answer], ["Is Gradify free?", FREE_ANSWER]]);
   return {
-    path: `compare/${c.slug}/index.html`, title: `${c.name.replace(/(^|\s)([a-z])/g, (m, s, l) => s + l.toUpperCase()).replace(/ And /g, " and ")} (2026, Honest List) · Gradify`, description: [`${c.answer.split(". ")[0]}. Compared on what's free, what each is best for, and where the original still wins.`, `${c.name}, honestly compared: what's free on each, what each is best for, and where the original still wins.`].find((d) => d.length <= 155) || `${c.name}, honestly compared.`, updated: COMPARE_UPDATED,
+    path: `compare/${c.slug}/index.html`, title: `${c.name.replace(/(^|\s)([a-z])/g, (m, s, l) => s + l.toUpperCase()).replace(/ And /g, " and ")} (2026, Honest List) · Gradify`, description: [`${c.name} for 2026: ${c.rows.map((r) => r[0]).join(", ").replace(/, ([^,]*)$/, " and $1")}, compared on what's free, what each is best for, and where ${orig} still wins.`, `${c.name} for 2026: ${c.rows.map((r) => r[0]).join(", ").replace(/, ([^,]*)$/, " and $1")}, compared on what's free and what each is best for.`, `${c.answer.split(". ")[0]}. Compared on what's free, what each is best for, and where the original still wins.`, `${c.name}, honestly compared: what's free on each, what each is best for, and where the original still wins.`].find((d) => d.length <= 155) || `${c.name}, honestly compared.`, updated: COMPARE_UPDATED,
     crumbs: [["Compare", "compare/"], [c.name, `compare/${c.slug}/`]],
     schema: [{ "@type": "Article", headline: c.name, dateModified: COMPARE_UPDATED, author: AUTHOR, publisher: ORG, description: c.answer }, f.schema],
     body: `<h1>${esc(c.name)}</h1><p class="answer">${c.answer}</p>
+    <h2>How do the ${esc(orig)} alternatives compare?</h2>
     <div class="scroll"><table><thead><tr><th>Tool</th><th>Best for</th><th>What's free</th></tr></thead><tbody>${c.rows.map(([a, b, d]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${d}</td></tr>`).join("")}</tbody></table></div>
     <p class="note">Checked in November 2026. We don't quote other companies' prices because they change often and differ by country and app store: check each tool's own pricing page. We make Gradify, so weigh our view of it accordingly. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>
-    <h2>Where the original still wins</h2><p>${c.wins}</p>
+    <h2>Where ${plural ? "do" : "does"} ${esc(orig)} still win?</h2><p>${c.wins}</p>
     ${gradifyShots()}
-    <h2>Try Gradify with no sign-up</h2><p>Upload a lecture PDF and get flashcards in about a minute, each linked to the line it came from: <a href="/pdf-to-flashcards/">PDF to flashcards</a>.</p>
+    <h2>Can I try Gradify without signing up?</h2><p>Yes. Upload a lecture PDF and get flashcards in about a minute, each linked to the line it came from: <a href="/pdf-to-flashcards/">PDF to flashcards</a>.</p>
     ${f.html}${related("More comparisons", [["compare/", "All comparisons", ""], ["guides/free-alternatives-to-paid-study-apps/", "Free alternatives to paid study apps", ""]])}`,
   };
 }
