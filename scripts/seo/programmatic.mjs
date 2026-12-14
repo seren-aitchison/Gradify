@@ -74,6 +74,22 @@ function mindMap(c, u) {
 }
 
 let SHARED_UNIT_TITLES = new Set(), SHARED_PLAN_NAMES = new Set();
+// whether a unit has its own indexable topic page (unitPage's thin rule), and how many quiz questions it shows
+const unitIndexed = (u) => !(u.lessons.length < MIN_LESSONS || unitWords(u) < MIN_WORDS);
+const unitQuiz = (u) => { const all = u.lessons.flatMap((l) => l.mcq || []); return [1, 2, 3].flatMap((d) => all.filter((m) => m.d === d).slice(0, 3)).slice(0, 9).length; };
+// "Where next?": the next steps someone who landed on this page is most likely to want, deeper into the same topic
+const whereNext = (items) => (items.length ? `<section class="related where-next" aria-label="Where next?"><h2>Where next?</h2><ul class="cards">${items.map(([h, l, d]) => `<li><a href="/${h}">${esc(l)}</a>${d ? `<span>${esc(d)}</span>` : ""}</li>`).join("")}</ul></section>` : "");
+function termNext(x) {
+  const { c, u } = x, out = [];
+  if (u && unitIndexed(u)) {
+    const n = unitQuiz(u);
+    if (n) out.push([`topics/${c.slug}/${u.id}/#quiz`, `Quiz yourself on ${u.title}`, `${n} questions, with the answers`]);
+    out.push([`topics/${c.slug}/${u.id}/`, `Revise the whole topic: ${u.title}`, "notes, key terms, flashcards and a mind map"]);
+  }
+  if (c.hasQ) out.push([`questions/${c.slug}/`, `${c.name} practice questions`, "exam-style, with answers"]);
+  else if (c.hasTraps) out.push([`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]);
+  return whereNext(out.slice(0, 3));
+}
 function unitPage(c, u) {
   const cards = u.lessons.reduce((s, l) => s + l.cards.length, 0), sample = sampleCards(u);
   const terms = u.lessons.flatMap((l) => l.terms.slice(0, 1)).slice(0, 14);
@@ -504,10 +520,11 @@ function termPage(e, terms) {
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),
     description: S.desc || X.desc || termDesc(name, first.d, courseNames),
-    crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
+    // breadcrumbs follow where the term is mainly taught (its subject and topic), so they lead deeper into that topic
+    crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
     body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
-    ${termCta(lower, first)}${termTool(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    ${termCta(lower, first)}${termTool(e.slug)}${termHubs(e.slug)}${termNext(first)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
     ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
