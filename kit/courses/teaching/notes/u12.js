@@ -38,7 +38,7 @@ Q: What is the difference between particularistic and universalistic standards? 
 M1#teaching-u12-13-q1@1: Who described school as a bridge between family and society? | Talcott Parsons | Émile Durkheim | Karl Marx | Paul Willis | Parsons saw school bridging particularistic and universalistic standards.
 M2#teaching-u12-13-q2@2: A country expands university places to boost economic growth. Which theory supports this? | Human capital theory | Correspondence principle | Feminism | Labelling theory | Education is treated as investment in productivity.
 TF2#teaching-u12-13-q3@2: Spence argued qualifications may act as signals of ability rather than direct measures of productivity. | true | Job market signalling theory makes this argument.
-M3#teaching-u12-13-q4@3: Which is the main criticism of functionalist meritocracy? | Background strongly shapes outcomes | Education has no functions | Skills aren't needed | Schools have no rules | Class, ethnicity and gender influence achievement.
+M3#teaching-u12-13-q4@3: Which is the main criticism of functionalist meritocracy? | Background strongly shapes outcomes | Schools teach too few useful skills | Exams do not measure real ability | Pupils reject the school's values | Class, ethnicity and gender influence achievement.
 SA3#teaching-u12-13-q5@3: Evaluate functionalist perspectives on education. | Durkheim (solidarity, skills, society in miniature); Parsons (bridge, universalistic standards, meritocracy); Davis and Moore (role allocation); human capital and signalling; criticisms (inequality, Marxist, interactionist). | Durkheim ; Parsons ; Role allocation ; Criticisms ; Judgement
 
 ## Marxist perspectives on education
@@ -75,7 +75,7 @@ Q: What did Bowles and Gintis mean by the myth of meritocracy? | Success appears
 M1#teaching-u12-14-q1@1: Who described education as an ideological state apparatus? | Louis Althusser | Paul Willis | Émile Durkheim | Talcott Parsons | Louis Althusser described education as an ideological state apparatus in 1971.
 M2#teaching-u12-14-q2@2: Pupils learn to obey bells and teachers, as workers obey managers. This illustrates… | The correspondence principle | Social solidarity | Universalistic standards | Human capital | Obeying bells and teachers mirrors workplace hierarchy: the correspondence principle.
 TF2#teaching-u12-14-q3@2: Willis found the lads accepted school values passively. | false | They actively resisted school.
-M3#teaching-u12-14-q4@3: Why does Willis's study challenge simple Marxist accounts? | Resistance still reproduces class | Pupils always conform | Class doesn't matter | Schools have no culture | Pupils' agency and class reproduction coexist in Willis's account.
+M3#teaching-u12-14-q4@3: Why does Willis's study challenge simple Marxist accounts? | Resistance still reproduces class | Pupils mostly conform to school | Class has little effect on jobs | Schools have no hidden curriculum | Pupils' agency and class reproduction coexist in Willis's account.
 SA3#teaching-u12-14-q5@3: Evaluate Marxist perspectives on education. | Althusser (ISA, reproduction, legitimation); Bowles and Gintis (correspondence, hidden curriculum, myth of meritocracy); Willis (resistance); criticisms (overstated correspondence, small samples, gender, meritocracy debates). | Althusser ; Bowles and Gintis ; Willis ; Criticisms ; Judgement
 
 ## Feminist perspectives on education
@@ -112,7 +112,7 @@ Q: What did Ofsted's 2021 review find? | Sexual harassment and online sexual abu
 M1#teaching-u12-15-q1@1: Who argued boys take up more classroom space and teacher attention? | Dale Spender | Paul Willis | Talcott Parsons | Heidi Mirza | Spender's Invisible Women made this argument.
 M2#teaching-u12-15-q2@2: A school introduces female engineering role models to increase girls' uptake of physics. This reflects… | Liberal feminism | Radical feminism | Marxism | Functionalism | Reform and role models are liberal feminist strategies.
 TF2#teaching-u12-15-q3@2: Ofsted's 2021 review found sexual harassment was rare in schools. | false | It found harassment had become normalised.
-M3#teaching-u12-15-q4@3: Why do Black feminists add to feminist analysis of education? | Experiences differ by ethnicity as well as gender | Gender doesn't matter | All girls have the same experiences | Ethnicity is irrelevant | Racial and gender stereotyping intersect.
+M3#teaching-u12-15-q4@3: Why do Black feminists add to feminist analysis of education? | Experiences differ by ethnicity as well as gender | Gender inequality in schools has now disappeared | All girls face the same barriers in education | Social class matters more than gender or ethnicity | Racial and gender stereotyping intersect.
 SA3#teaching-u12-15-q5@3: Evaluate feminist perspectives on education. | Liberal (progress, policy, achievement); radical (patriarchy, hidden curriculum, Spender, Ofsted 2021, leadership); subject choice; Black feminism (Mirza); girls' achievement debate; judgement. | Liberal ; Radical ; Evidence ; Intersectionality ; Judgement
 
 ## Education, socialisation and social control
@@ -188,7 +188,7 @@ Q: How do Marxists interpret the hidden curriculum? | It teaches obedience and a
 M1#teaching-u12-17-q1@1: Who coined "crowds, praise and power" to describe classroom life? | Philip Jackson | Bowles and Gintis | Paul Willis | Louis Althusser | Jackson's 1968 study described classroom life.
 M2#teaching-u12-17-q2@2: Pupils learn that boys are usually asked to move heavy equipment. A feminist would see this as… | A gendered hidden curriculum | A formal lesson | Universalistic standards | Human capital | Routine tasks assigned by gender teach gender roles through the hidden curriculum.
 TF2#teaching-u12-17-q3@2: The hidden curriculum is always deliberately planned by teachers. | false | Much of it is unintended.
-M3#teaching-u12-17-q4@3: Why do interactionists add to analysis of the hidden curriculum? | Pupils interpret and negotiate messages | Messages are always absorbed | Schools have no culture | Lessons are all that matter | Pupils actively respond to hidden messages.
+M3#teaching-u12-17-q4@3: Why do interactionists add to analysis of the hidden curriculum? | Pupils interpret and negotiate messages | Pupils absorb hidden messages passively | The hidden curriculum serves capitalism | Only formal lessons shape pupils' values | Pupils actively respond to hidden messages.
 SA2#teaching-u12-17-q5@2,3: Apply the concept of the hidden curriculum to analyse a school. | Definition (Jackson); examples (routines, staffing, praise, setting); perspectives (functionalist, Marxist, feminist, interactionist); pupil agency; evaluation. | Concept ; Examples ; Perspectives ; Evaluation
 
 ## Educational achievement and social class
@@ -262,11 +262,11 @@ SRC: Francis B. and Skelton C., Reassessing Gender and Achievement, Routledge | 
 SRC: Jackson C., Lads and Ladettes in School: Gender and a Fear of Failure, Open University Press | primary | 2006
 Q: By how much did the gender gap in grade 5+ English and maths narrow between 2018/19 and 2024/25? | From 6.6 to 3.1 percentage points.
 Q: What is a laddish culture? | A peer culture valuing appearing effortless and rejecting visible academic effort.
-M1#teaching-u12-19-q1@1: Who studied "lads and ladettes" in school? | Carolyn Jackson | Sue Sharpe | Paul Willis | Nell Keddie | Jackson linked laddishness to fear of failure.
+M1#teaching-u12-19-q1@1: Who studied "lads and ladettes" in school? | Carolyn Jackson | Sue Sharpe | Becky Francis | Mac an Ghaill | Jackson linked laddishness to fear of failure.
 NUM2#teaching-u12-19-q2@2: What was the gender gap in grade 5+ English and maths in 2024/25, in percentage points? | 3.1 | 0.1 | percentage points | DfE reported 3.1 points, down from 6.6 in 2018/19.
 M2#teaching-u12-19-q3@2: Girls now aim for careers rather than early marriage. This is an example of… | An external explanation | An internal explanation | Labelling | Selection | Changing ambitions come from wider society.
 TF2#teaching-u12-19-q4@2: The gender gap in achievement is larger than the class gap. | false | Class and ethnicity gaps are larger.
-M3#teaching-u12-19-q5@3: Why might focusing on "failing boys" be misleading? | Many boys succeed and class matters more | All boys fail | Girls never face inequality | Gender is the only factor | Intersections with class and ethnicity are crucial.
+M3#teaching-u12-19-q5@3: Why might focusing on "failing boys" be misleading? | Many boys succeed and class matters more | Boys fail because of a feminised curriculum | Girls now face no inequality in schools | Gender gaps are larger than class gaps | Intersections with class and ethnicity are crucial.
 SA2#teaching-u12-19-q6@2,3: Explain gender differences in educational achievement. | DfE data; external (feminism, family, employment, ambitions); internal (policy, role models, assessment, conformity); laddish cultures (Jackson); intersections; evaluation. | Data ; External ; Internal ; Boys
 
 ## Educational achievement and ethnicity
@@ -302,7 +302,7 @@ Q: Which ethnic group had the highest average Attainment 8 score in 2022 to 2023
 Q: What did Wright (1992) find? | Teachers sometimes excluded Asian pupils from discussions, assuming limited English.
 M1#teaching-u12-20-q1@1: A curriculum focusing mainly on British history and culture may be described as… | Ethnocentric | Universalistic | Meritocratic | Linguistic | A curriculum centred on one culture's perspective is ethnocentric.
 NUM2#teaching-u12-20-q2@2: What was the average Attainment 8 score for White Gypsy and Roma pupils in 2022 to 2023? | 20.3 | 0.1 | points | Ethnicity facts and figures reported 20.3.
-M2#teaching-u12-20-q3@2: Teachers interpret Black pupils' behaviour as more threatening and discipline them more. This supports… | Labelling and institutional explanations | Material deprivation only | Cultural capital only | Meritocracy | Labelling and discipline are school processes that shape outcomes for some groups.
+M2#teaching-u12-20-q3@2: Teachers interpret Black pupils' behaviour as more threatening and discipline them more. This supports… | Labelling and institutional explanations | Material deprivation explanations | Cultural deprivation explanations | Functionalist meritocratic explanations | Labelling and discipline are school processes that shape outcomes for some groups.
 TF2#teaching-u12-20-q4@2: Pupils with English as an additional language always underperform. | false | Many catch up and some outperform.
 M3#teaching-u12-20-q5@3: Why do Archer and Francis's findings matter? | Success held across classes | Chinese pupils face no racism | Class has no effect at all | Language explains everything | Valuing education may offset class disadvantage.
 SA3#teaching-u12-20-q6@3: Evaluate explanations of ethnic differences in educational achievement. | Data (2022/23); external (deprivation, language, family, cultural capital, Archer and Francis); internal (labelling: Gillborn and Youdell, Wright); institutional racism and curriculum (Coard); Sewell's alternative; judgement. | Data ; External ; Internal ; Institutional ; Judgement
@@ -378,7 +378,7 @@ Q: How did Labov challenge deficit views of language? | He showed non-standard E
 M1#teaching-u12-22-q1@1: Speech relying on shared understanding within a close group is the… | Restricted code | Elaborated code | Deficit code | Formal code | Context-bound speech relying on shared understanding is the restricted code.
 M2#teaching-u12-22-q2@2: A child explains a story clearly to a stranger, describing who and where. This uses the… | Elaborated code | Restricted code | Cultural deprivation | Hidden curriculum | Making meaning explicit for someone without shared context uses the elaborated code.
 TF2#teaching-u12-22-q3@2: Bernstein argued the restricted code is inferior to the elaborated code. | false | He argued it is different; schools favour the elaborated code.
-M3#teaching-u12-22-q4@3: What did Romeo et al. find about children's language? | Conversational turns mattered more than total words | Words heard were all that mattered | Class determines language | Talk has no effect | Interaction quality predicted language skills.
+M3#teaching-u12-22-q4@3: What did Romeo et al. find about children's language? | Conversational turns mattered more than total words | Total words heard mattered more than turns | Social class fully explained language skills | Screen time mattered more than adult talk | Interaction quality predicted language skills.
 SA3#teaching-u12-22-q5@3: Evaluate Bernstein's theory of linguistic codes. | Restricted and elaborated codes; class and school; difference not deficit; Labov's challenge to deficit views; Romeo et al. on interaction; measurement problems; schools' expectations. | Codes ; School ; Evidence ; Criticisms ; Judgement
 
 ## Labelling in education
@@ -415,7 +415,7 @@ Q: What are Hargreaves et al.'s stages of typing? | Speculation, elaboration and
 M1#teaching-u12-23-q1@1: Who interviewed Chicago teachers about the ideal pupil? | Howard Becker | Ray Rist | David Hargreaves | Paul Willis | Becker found teachers favoured middle-class conduct.
 M2#teaching-u12-23-q2@2: A teacher forms a view of a new pupil in the first week and becomes confident it is accurate by half-term. This is… | Typing | Selection | Cultural capital | The hidden curriculum | Teachers move from speculation to stabilisation.
 TF2#teaching-u12-23-q3@2: Fuller found pupils always accept teachers' labels. | false | Some pupils rejected and worked to disprove labels.
-M3#teaching-u12-23-q4@3: Why do structuralists criticise labelling theory? | It ignores wider causes such as class and policy | It focuses too much on structure | It denies interaction | It studies only teachers' pay | Teachers' expectations are shaped by wider forces such as class, policy and inequality.
+M3#teaching-u12-23-q4@3: Why do structuralists criticise labelling theory? | It ignores wider causes such as class and policy | It focuses too much on the structure of society | It ignores how teachers interact with pupils | It assumes all labels are accepted by pupils | Teachers' expectations are shaped by wider forces such as class, policy and inequality.
 SA2#teaching-u12-23-q5@2,3: Evaluate labelling theory as an explanation of differential achievement. | Ideal pupil (Becker); typing (Hargreaves et al.); evidence (Rist); effects on setting and treatment; criticisms (determinism, Fuller, structural causes). | Theory ; Evidence ; Effects ; Criticisms
 
 ## Teacher expectations
@@ -449,7 +449,7 @@ SRC: Jussim L. and Harber K. D., "Teacher expectations and self-fulfilling proph
 Q: What did Rosenthal and Jacobson claim? | Pupils randomly labelled as about to "spurt" made larger IQ gains.
 Q: Name Rosenthal's four ways of communicating expectations. | Climate, feedback, input and output.
 M1#teaching-u12-24-q1@1: Improved performance resulting from high expectations is the… | Pygmalion effect | Hawthorne effect | Halo effect | Placebo effect | Higher expectations improving performance is the Pygmalion effect, named after the myth.
-M2#teaching-u12-24-q2@2: A teacher gives some pupils harder work and more chances to answer. Rosenthal would call these… | Input and output | Climate only | Selection | Typing | Challenging material and answering opportunities are input and output.
+M2#teaching-u12-24-q2@2: A teacher gives some pupils harder work and more chances to answer. Rosenthal would call these… | Input and output | Climate and feedback | Selection and streaming | Speculation and typing | Challenging material and answering opportunities are input and output.
 TF2#teaching-u12-24-q3@2: Jussim and Harber concluded teacher expectation effects are usually large. | false | They concluded effects are real but usually small.
 M3#teaching-u12-24-q4@3: Why don't all differences in teacher treatment create inequality? | Expectations are often accurate | Teachers never differ | Expectations have no effect | Pupils ignore teachers | Treatment based on accurate expectations reflects real attainment.
 SA2#teaching-u12-24-q5@2,3: Evaluate research on teacher expectations. | Pygmalion study and criticisms; Rosenthal's four factors; review evidence (Jussim and Harber: small effects, larger for stigmatised groups); accuracy; implications for inequality. | Pygmalion ; Mechanisms ; Evidence ; Evaluation
@@ -562,9 +562,9 @@ Q: What percentage of FSM-eligible pupils had entered higher education by age 25
 Q: What is the London effect? | Disadvantaged pupils in London achieving better than similar pupils elsewhere.
 M1#teaching-u12-27-q1@1: Combining class, gender and ethnicity in analysis is… | Intersectional analysis | Selection by ability | Streaming of pupils | Human capital theory | Intersections show how divisions combine.
 NUM2#teaching-u12-27-q2@2: According to DfE, what percentage of FSM-eligible pupils entered HE by age 25 in the latest cohort? | 35.3 | 0.1 | % | DfE reported 35.3%, 18.3 points below other pupils.
-M2#teaching-u12-27-q3@2: Burgess explained much of the London effect by… | The ethnic composition of pupils | Higher teacher pay only | Smaller classes | Grammar schools | Population composition explained much of the effect.
+M2#teaching-u12-27-q3@2: Burgess explained much of the London effect by… | The ethnic composition of pupils | Higher pay for London teachers | Smaller class sizes in London | More selective grammar schools | Population composition explained much of the effect.
 TF2#teaching-u12-27-q4@2: Educational inequalities appear only at GCSE. | false | They begin before school and continue into HE.
-M3#teaching-u12-27-q5@3: Why might expanding education not reduce relative inequality? | Advantaged groups maintain their relative position | Everyone gains equally | Inequality disappears with expansion | Qualifications become irrelevant | Advantaged families use resources to stay ahead.
+M3#teaching-u12-27-q5@3: Why might expanding education not reduce relative inequality? | Advantaged groups maintain their relative position | Everyone's attainment rises by the same amount | Disadvantaged groups overtake advantaged ones | Qualifications become worth more in the job market | Advantaged families use resources to stay ahead.
 SA3#teaching-u12-27-q6@3: Evaluate whether education reduces or reproduces social inequality. | Dimensions and data (gap index 2025/26, HE entry by FSM); accumulation and intersections; London effect; functionalist vs Marxist/Bourdieu; Bukodi and Goldthorpe; judgement. | Data ; Accumulation ; Example ; Theories ; Judgement
 M2#teaching-u12-27-q7@1: Which factor do sociologists most often link to educational inequality in the UK? | Social class | Height | Birth month only | Handwriting | Class background remains a strong predictor of attainment.
 
@@ -599,11 +599,11 @@ SRC: Sutton Trust and Social Mobility Commission, Elitist Britain 2019 | data | 
 SRC: Green F. and Kynaston D., Engines of Privilege: Britain's Private School Problem, Bloomsbury | primary | 2019
 Q: What percentage of pupils in England attended independent schools in January 2026? | 6.3%.
 Q: When was VAT applied to private school fees? | From January 2025.
-M1#teaching-u12-28-q1@1: A fee-charging school outside the state system is… | An independent school | An academy | A comprehensive | A grammar school | Independent schools charge fees and operate outside the state system.
+M1#teaching-u12-28-q1@1: A fee-charging school outside the state system is… | An independent school | An academy or free school | A voluntary aided school | A selective grammar school | Independent schools charge fees and operate outside the state system.
 NUM2#teaching-u12-28-q2@2: How many pupils attended independent schools in England in January 2026? | 560300 | 1000 | pupils | DfE reported 560,300, down 3.8% from the previous year.
 M2#teaching-u12-28-q3@2: A former private school pupil gets an internship through a school friend's parent. This illustrates… | Social capital | Material deprivation | Linguistic codes | Selection by ability | School networks and contacts that provide opportunities are social capital.
 TF2#teaching-u12-28-q4@2: Privately educated people are under-represented among senior judges. | false | Around two-thirds of senior judges were privately educated in 2019.
-M3#teaching-u12-28-q5@3: Why is it hard to measure the effect of private schooling itself? | Pupils differ in background and prior attainment | All pupils are identical | Private schools publish no results | Fees are irrelevant | Differences in family background and prior attainment confound comparisons.
+M3#teaching-u12-28-q5@3: Why is it hard to measure the effect of private schooling itself? | Pupils differ in background and prior attainment | Private schools do not enter pupils for exams | Private schools publish no exam results at all | Class sizes are the same in both sectors | Differences in family background and prior attainment confound comparisons.
 SA3#teaching-u12-28-q6@3: Evaluate the role of private schools in reproducing inequality. | Scale (2026 data); advantages (resources, social capital); elite over-representation (Elitist Britain 2019); selection effects; VAT policy debate; arguments for choice; judgement. | Scale ; Advantages ; Elites ; Policy ; Judgement
 
 ## Higher education
@@ -640,9 +640,9 @@ Q: What percentage of young people in England had entered HE by age 25 in the la
 Q: What are contextual admissions? | Admissions that take applicants' backgrounds into account.
 M1#teaching-u12-29-q1@1: Qualifications losing value as more people hold them is… | Credential inflation | Cultural capital | Social closure | Labelling | More graduates can reduce the value of a degree.
 NUM2#teaching-u12-29-q2@2: According to DfE, what percentage of females had entered HE by age 25 in the latest cohort? | 57.1 | 0.2 | % | DfE reported 57.1% for females, about 12 points higher than males.
-M2#teaching-u12-29-q3@2: A working-class student at an elite university feels out of place among wealthier peers. Reay et al. described this as… | Feeling like a fish out of water | Credential inflation | Selection | Contextual admissions | Class background shaped working-class students' sense of belonging at elite universities.
+M2#teaching-u12-29-q3@2: A working-class student at an elite university feels out of place among wealthier peers. Reay et al. described this as… | Feeling like a fish out of water | Experiencing credential inflation | Being a victim of selection by mortgage | Benefiting from contextual admissions | Class background shaped working-class students' sense of belonging at elite universities.
 TF2#teaching-u12-29-q4@2: Part-time and mature student numbers rose sharply after the 2012 fee increase. | false | Part-time and mature student numbers fell sharply after the 2012 fee rise.
-M3#teaching-u12-29-q5@3: Why might gaps persist after disadvantaged students enter university? | Differences in completion, classification and earnings remain | All gaps close at entry | Universities treat all students identically | Earnings don't vary | Inequality continues through and after university.
+M3#teaching-u12-29-q5@3: Why might gaps persist after disadvantaged students enter university? | Differences in completion, classification and earnings remain | Universities give disadvantaged students lower marks | Disadvantaged students choose shorter degree courses | Employers cannot see which school a graduate attended | Inequality continues through and after university.
 SA2#teaching-u12-29-q6@2,3: Evaluate access to higher education in England. | Expansion and 2023/24 data; FSM and gender gaps; elite universities and belonging (Reay et al.); tuition fees; widening participation and contextual admissions; credential inflation; judgement. | Expansion ; Access ; Fees ; Widening participation
 M2#teaching-u12-29-q7@1: What is the expansion of higher education often called? | Massification | Globalisation | Secularisation | Urbanisation | Higher education has moved from an elite to a mass system in many countries.
 
@@ -723,7 +723,7 @@ M2#teaching-u12-31-q3@2: A government pays families when their daughters attend 
 TF2#teaching-u12-31-q4@2: Most children enrolled in school worldwide achieve basic literacy. | false | Learning poverty remains high in low- and middle-income countries.
 M3#teaching-u12-31-q5@3: Why do critical theorists question exporting Western education models? | They may not fit local needs and cultures | They are always perfect | Local systems are identical | Education never helps development | Imported Western models may ignore local needs, languages and cultures.
 SA2#teaching-u12-31-q6@2,3: Explain barriers to education globally and evaluate efforts to overcome them. | Patterns (out of school 2023, learning poverty 2022); barriers (poverty, gender, conflict, quality); girls' education and cash transfers; SDG 4; modernisation vs critical views. | Patterns ; Barriers ; Interventions ; Evaluation
-M2#teaching-u12-31-q7@1: What is a common barrier to primary education in low-income countries? | Poverty and the cost of schooling | Too many teachers | Compulsory university | Excess school buildings | Fees, uniforms and the need for children's labour keep some out of school.
+M2#teaching-u12-31-q7@1: What is a common barrier to primary education in low-income countries? | Poverty and the cost of schooling | A shortage of qualified teachers only | Compulsory secondary education laws | Too much time spent on exams | Fees, uniforms and the need for children's labour keep some out of school.
 
 ## Digital learning
 LV: Introductory · Application
@@ -758,7 +758,7 @@ Q: What did Hansen and Reich find about MOOCs? | Participants from more advantag
 M1#teaching-u12-32-q1@1: Software that adjusts tasks to a learner's performance is… | Adaptive learning | A MOOC | A league table | Setting | Adaptive learning software changes tasks according to the learner's performance.
 M2#teaching-u12-32-q2@2: A pupil sharing one phone with siblings struggles to join online lessons. This illustrates… | Unequal digital access | Cultural capital only | Selection by ability | Credential inflation | Sharing one device limits participation, showing unequal digital access.
 TF2#teaching-u12-32-q3@2: The EEF projected that school closures would narrow the disadvantage gap. | false | It projected closures would widen it.
-M3#teaching-u12-32-q4@3: Why might AI widen educational inequality? | Advantaged pupils may use it more effectively | AI is unavailable to everyone | AI always helps the poorest most | Teachers ban it equally | Skills and access shape who benefits most from AI tools.
+M3#teaching-u12-32-q4@3: Why might AI widen educational inequality? | Advantaged pupils may use it more effectively | AI tools are too expensive for any school to use | AI marks disadvantaged pupils' work more harshly | Teachers ban AI only in disadvantaged schools | Skills and access shape who benefits most from AI tools.
 SA2#teaching-u12-32-q5@2,3: Evaluate the impact of digital learning on educational inequality. | Forms; access, skills, space; MOOCs (Hansen and Reich); COVID-19 (EEF); AI opportunities and risks; judgement. | Forms ; Inequality ; Evidence ; AI
 
 ## Educational reform
