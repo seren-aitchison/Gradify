@@ -309,6 +309,7 @@ const SECTION_TABS = {
 const activeTab = new Map();
 function tabify(name) {
   const bar = document.querySelector(".app-nav");
+  bar?.classList.remove("tabs-due");
   const tabs = SECTION_TABS[name], root = view.querySelector(":scope > section") || view;
   const label = screenLabel(name);
   // no tabs on this screen: just its name, and no longer a tablist (a tablist with no tabs misleads screen readers)
@@ -432,6 +433,9 @@ async function route() {
   // app.html guessed before the first paint whether set-up or the welcome opens (html.onb hides the bars): any other
   // screen shows them
   if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
+  // a screen with tabs keeps a row for them in the bar from the start (app.css .tabs-due), until tabify() fills it
+  const tabRow = document.querySelector(".app-nav");
+  if (tabRow && SECTION_TABS[name] && !tabRow.classList.contains("tabs-due")) { tabRow.classList.add("tabs-due"); if (!tabRow.querySelector("[data-tab]")) tabRow.replaceChildren(); }
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();

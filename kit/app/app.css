@@ -1279,10 +1279,14 @@ a.wd-s:hover { transform: translateY(-3px); }
 @media (max-width: 860px) {
   /* a section's tabs take a second row of the bar, so the bar grows to hold them instead of spilling over the page;
      a lone section title is left out, since the page's own heading says the same */
-  .app-bar { flex-wrap: wrap; height: auto; min-height: 56px; }
+  /* :root header… outranks base.css's fixed bar height (:root header.bar.glass), which kept the tabs spilling out */
+  .app-bar, :root header.app-bar.bar.glass { flex-wrap: wrap; height: auto; min-height: 56px; }
   .app-bar .app-nav { order: 3; flex-basis: 100%; margin: 2px -4px 0; }
   .app-bar .app-nav:not(:has([data-tab])) { display: none !important; }
   .app-nav [data-tab] { font-size: 14px; padding: 8px 12px 11px; }
+  /* a screen with tabs holds their row open while it draws (route() in kit/app/main.js), so the screen isn't pushed
+     down once they arrive; 36px is one row of tabs */
+  :root .app-bar .app-nav.tabs-due { display: flex !important; min-height: 36px; }
 }
 
 /* grid, not random sizes: boxes in a row share its height */
