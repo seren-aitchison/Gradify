@@ -1,6 +1,10 @@
 /* The Gradify app. Builds on assets/styles.css (tokens, glass, buttons). */
 @import url("../styles/flashcards.css");
 .app-body main { padding: 28px 0 120px; outline: none; }
+/* the top bar's 10px top margin would otherwise collapse up through .wrap and body, which then sit 10px down until
+   app-nav.js makes .wrap the sidebar's grid (a grid keeps its children's margins in) on wide screens: the body's box
+   jumping up counts as a layout shift. Kept from the start instead; :where() so .lo-shell's grid still wins */
+:where(.app-body > .wrap) { display: flow-root; }
 .app-bar { gap: 12px; }
 .app-nav { display: flex; gap: 2px; margin-left: 12px; padding: 3px; border-radius: 999px; background: var(--inset); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .35); }
 .app-nav a { text-decoration: none; padding: 7px 14px; border-radius: 999px; font-size: 14px; color: var(--mute); }
@@ -1279,14 +1283,10 @@ a.wd-s:hover { transform: translateY(-3px); }
 @media (max-width: 860px) {
   /* a section's tabs take a second row of the bar, so the bar grows to hold them instead of spilling over the page;
      a lone section title is left out, since the page's own heading says the same */
-  /* :root header… outranks base.css's fixed bar height (:root header.bar.glass), which kept the tabs spilling out */
-  .app-bar, :root header.app-bar.bar.glass { flex-wrap: wrap; height: auto; min-height: 56px; }
+  .app-bar { flex-wrap: wrap; height: auto; min-height: 56px; }
   .app-bar .app-nav { order: 3; flex-basis: 100%; margin: 2px -4px 0; }
   .app-bar .app-nav:not(:has([data-tab])) { display: none !important; }
   .app-nav [data-tab] { font-size: 14px; padding: 8px 12px 11px; }
-  /* a screen with tabs holds their row open while it draws (route() in kit/app/main.js), so the screen isn't pushed
-     down once they arrive; 36px is one row of tabs */
-  :root .app-bar .app-nav.tabs-due { display: flex !important; min-height: 36px; }
 }
 
 /* grid, not random sizes: boxes in a row share its height */
@@ -1529,6 +1529,14 @@ section[data-tab] { gap: 16px; }
 @media (max-width: 860px) {
   .app-bar.bar { height: auto; min-height: 58px; }
   .app-bar .app-nav:has(> .tab-title:only-child), .app-bar .app-nav:empty { display: none !important; }
+  /* the row is reserved from the moment a screen with tabs starts opening (reserveTabRow in kit/app/main.js), at the
+     height its tabs will have, so the bar is already tall when the page first draws and nothing below moves when the
+     tabs arrive. base.css fixes every site's bar at 58px, hence the specificity. */
+  :root header.app-bar.bar.glass.tabs-due { height: auto; }
+  :root .app-bar.tabs-due .app-nav { display: flex !important; min-height: 39px; }
+  .app-bar.tabs-due .app-nav > a { display: none; }
+  .app-nav [data-tab] { line-height: 20px; }
+  .app-nav .tab-title { font-size: 14px; line-height: 20px; padding: 8px 6px 11px; }
 }
 
 /* the sidebar's More: the sections not yet used (kit/app/main.js paintSide) */
@@ -1672,7 +1680,7 @@ body.side-open body.side-open /* phones: set-up's Continue stays in reach at the
    Gradify mark; large choice cards; one Continue that lights up once something is chosen. */
 html.onb .lo-side, html.onb .app-bar, html.onb .tabbar, html.onb .sec-screens, html.onb .lo-tabs { display: none !important; }
 html.onb #view { max-width: none; }
-html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with the sidebar */
+html.onb .lo-shell { display: flow-root; }   /* the sidebar's grid column goes with the sidebar */
 /* room at the bottom for the Continue bar (Continue and two skip links), lifted by the cookie banner while it shows */
 .onb-screen { max-width: 880px; margin: 0 auto; padding: 24px 0 calc(190px + var(--gc-h, 0px)); display: grid; gap: 28px; }
 .onb-top { display: flex; align-items: center; gap: 16px; }

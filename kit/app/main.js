@@ -307,9 +307,19 @@ const SECTION_TABS = {
   ai: [["ask", "Ask Gradify", ".i-ask"], ["features", "Gradify AI", ".ai-allow, .ai-tools, .ai-route > p.sub:last-child"]],
 };
 const activeTab = new Map();
+// Phones put a section's tabs on a second row of the top bar. tabify() can only run once the screen has drawn (the
+// tabs depend on which panes it has), so a bar that grew then would push the page down after it was painted (layout
+// shift). Instead the row is reserved as the opening starts, for screens expected to have tabs, and kept for that
+// opening whatever tabify finds; a screen that turned out to have none isn't reserved the next time.
+const tablessScreens = new Set();
+function reserveTabRow(name) {
+  document.querySelector(".app-bar")?.classList.toggle("tabs-due", !!SECTION_TABS[name] && !tablessScreens.has(name));
+}
+// on arrival too, in the same task that builds the shell (mountAppNav, above), so the breadcrumbs and the section's
+// screens are first painted below the reserved row rather than moved down when route() runs
+reserveTabRow((location.hash.replace(/^#\/?/, "").split("?")[0] || "today").split("/")[0]);
 function tabify(name) {
   const bar = document.querySelector(".app-nav");
-  bar?.classList.remove("tabs-due");
   const tabs = SECTION_TABS[name], root = view.querySelector(":scope > section") || view;
   const label = screenLabel(name);
   // no tabs on this screen: just its name, and no longer a tablist (a tablist with no tabs misleads screen readers)
@@ -322,7 +332,8 @@ function tabify(name) {
   };
   const kids = [...root.children].map((el) => ({ el, pane: paneOf(el) }));
   const present = ids.filter((id) => kids.some((k) => k.pane === id));
-  if (present.length < 2) { if (bar) bar.innerHTML = `<span class="tab-title">${esc(label)}</span>`; return; }
+  if (present.length < 2) { tablessScreens.add(name); if (bar) { bar.removeAttribute("role"); bar.innerHTML = `<span class="tab-title">${esc(label)}</span>`; } return; }
+  tablessScreens.delete(name);
   let cur = activeTab.get(name);
   if (!present.includes(cur)) cur = present[0];
   const show = (id) => {
@@ -433,16 +444,24 @@ async function route() {
   // app.html guessed before the first paint whether set-up or the welcome opens (html.onb hides the bars): any other
   // screen shows them
   if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
-  // a screen with tabs keeps a row for them in the bar from the start (app.css .tabs-due), until tabify() fills it
-  const tabRow = document.querySelector(".app-nav");
-  if (tabRow && SECTION_TABS[name] && !tabRow.classList.contains("tabs-due")) { tabRow.classList.add("tabs-due"); if (!tabRow.querySelector("[data-tab]")) tabRow.replaceChildren(); }
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
   const seq = ++routeSeq;
   studySession?.abort();   // a study session stops answering the keyboard as soon as another opening starts
+  reserveTabRow(name);
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
+  // the section's tabs (hiding the panes not shown) as soon as the screen writes its page, not once it has finished:
+  // many screens draw, then await more (Plan's calendar), and the browser paints in between, so panes hidden only at
+  // the end would pull everything below them up after the first paint (layout shift). A MutationObserver's callback
+  // runs before the next paint. tabify runs again at the end, for panes that arrived later.
+  const early = new MutationObserver(() => {
+    if (seq !== routeSeq) { early.disconnect(); return; }
+    if (view.querySelector(":scope > .loading")) return;
+    early.disconnect(); tabify(name);
+  });
+  early.observe(view, { childList: true });
   try {
     if (name !== "welcome" && name !== "start") await loadViews();
     await (routes[name] || renderToday)(arg, more, routeStage);
@@ -452,6 +471,7 @@ async function route() {
     view.innerHTML = errorState({ what: `${screenLabel(name) || "This screen"} didn't load`, why: /fetch|network|load failed|import/i.test(String(e?.message)) ? "Gradify couldn't reach it just now: check your connection." : e?.message || "", back: name === "today" ? null : { label: "Back to Today", href: "#/today" } });
     wireEmpty(view, [{ run: () => route() }]);
   }
+  early.disconnect();
   if (seq !== routeSeq) return;
   // the first screen has drawn: fetch the rest of the views quietly, so the next screen opens without a wait
   if (!viewsP) (globalThis.requestIdleCallback || setTimeout)(() => loadViews().catch(() => {}));
@@ -1463,17 +1483,20 @@ function setupNudgeHtml(why) {
 // ---------- one question at a time, and unfinished forms (docs/FORMS.md) ----------
 // Instead of a long set-up form: the single next thing worth knowing (kit/data/context.js nextQuestion), asked on
 // Today, answerable in one tap, skippable, and changeable later in Settings. Never asked twice once answered or skipped.
-// Today's one quick question, worked out before Today is drawn (contextAskInto(slot, it)), so the card is there in the
-// first paint rather than pushing the page down a moment later
-async function contextAsk() {
-  if (needsSetup(profile)) return { q: null };
+// The question is worked out apart from drawing it: Today works it out alongside its own data and draws the card in
+// the same task as the page, so the card is there at the first paint instead of pushing everything below it down.
+async function contextQuestion() {
+  if (needsSetup(profile)) return null;
   const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
-  return { ctx, q: nextQuestion(ctx, { dismissed: dismissedQuestions() }) };
+  const q = nextQuestion(ctx, { dismissed: dismissedQuestions() });
+  return q ? { q, ctx } : null;
 }
-async function contextAskInto(slot, known = null) {
-  if (!slot || needsSetup(profile)) return;
-  const { ctx, q } = known || await contextAsk();
-  if (!q) { slot.innerHTML = ""; return; }
+// ready: what contextQuestion() gave, when it was worked out beforehand (drawn without waiting)
+async function contextAskInto(slot, ready) {
+  if (!slot) return;
+  const asked = ready === undefined ? await contextQuestion() : ready;
+  if (!asked) { slot.innerHTML = ""; return; }
+  const { q, ctx } = asked;
   // the design system's action card, asking in a sentence, answered in place
   const course = ctx.course?.name || ctx.subject;
   const title = q.key === "examDate" ? (course ? `When's your ${course} exam?` : q.q) : q.key === "board" ? (course ? `Which board is your ${course} exam with?` : q.q) : q.q;
@@ -1543,6 +1566,7 @@ async function renderToday() {
   if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
   // the First Minute (kit/app/studio-views.js): a 2-second breath and one line, once a day, only if turned on
   firstMinute(learnerOf(profile), async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); }).catch((e) => console.warn("First minute", e));
+  const askP = contextQuestion().catch(() => null);   // "One quick question", ready for the first paint (contextAskInto)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1593,7 +1617,7 @@ async function renderToday() {
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
   const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
-  const askNow = await contextAsk().catch(() => ({ q: null }));
+  const asked = await askP;
   if (mine !== routeSeq) return;
   const X = spineContext({ s, m: M, profile, learner: learnerOf(profile), reviews });
   updateFab(X);
@@ -1631,7 +1655,7 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
-  contextAskInto(view.querySelector("#ctx-ask"), askNow).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
+  contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
   wireIntelOffer(view, offerNow, spineCtx(X, { reviews }));
@@ -2184,11 +2208,12 @@ async function renderPlan(arg) {
   // studying; quick times and lengths; drafts kept; a block made often can be saved as a template (kit/ui/forms.js)
   {
     const form = view.querySelector("#add-block"), toMin = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
-    const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
     const title = form.querySelector("[name=title]");
     // opened from a lesson's Create › Study plan: the block is already named for it, ready for a day and a time
     { const want = new URLSearchParams(location.hash.split("?")[1] || "").get("title"); if (want) { title.value = want.slice(0, 120); setTimeout(() => form.querySelector("[name=from]")?.focus(), 60); } }
-    if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`;
+    // the form is wired without waiting (the quick times it adds under "At" would otherwise move the page after its
+    // first paint); only the placeholder waits for what the learner is studying
+    learningContext(profile, {}, { subjectName: subjectOf }).then((ctx) => { if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`; }).catch(() => {});
     // the day and length are segmented choices (the design system's .gx-seg) writing to hidden fields the form submits
     const syncSegs = () => form.querySelectorAll(".gx-seg").forEach((g) => { const v = form.querySelector(`[name=${g.dataset.seg}]`).value; g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v))); });
     wireSegmented(form, (v, name) => { const el = form.querySelector(`[name=${name}]`); el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); tShort.repaint(); });
