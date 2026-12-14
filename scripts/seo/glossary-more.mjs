@@ -94,3 +94,26 @@ export const GLOSSARY_MORE = {
     links: [["/tools/mistake-log/", "Mistake log"], ["/tools/topic-prioritiser/", "Topic prioritiser"], ["/glossary/retrieval-practice/", "Retrieval practice"]],
   },
 };
+
+// "Try it on a topic": each technique on three real topic pages, at the part of the page where you'd use it (the
+// 60-second drill, the flashcards, the quiz, the mind map, the key terms, the confidence check), spread across
+// subjects so the glossary sends readers into the course pages. tests/seo.test.mjs checks each page is indexable,
+// has the anchor, and is still called this.
+export const TRY_AT = { drill: "60-second recall drill", cards: "flashcards", quiz: "quick quiz", map: "mind map", "key-terms": "key terms", "check-in": "confidence check" };
+export const GLOSSARY_TOPICS = {
+  "active-recall": ["drill", [["biology/u02", "Cell Biology"], ["chemistry/u04", "Chemical Bonding and Molecular Structure"], ["history/u11", "The Cold War"]]],
+  "retrieval-practice": ["quiz", [["biology/u04", "Genetics and Molecular Biology"], ["physics/u04", "Classical Mechanics"], ["psychology/u03", "Cognitive Psychology"]]],
+  "spaced-repetition": ["cards", [["chemistry/u03", "Periodic Table and Periodicity"], ["maths/u03", "Algebra"], ["biology/u10", "Immunology"]]],
+  "spacing-effect": ["cards", [["physics/u16", "Electric Circuits"], ["sociology/u10", "Crime and Deviance"], ["chemistry/u13", "Organic Reaction Mechanisms"]]],
+  "forgetting-curve": ["cards", [["psychology/u03", "Cognitive Psychology"], ["history/u03", "Tudor England"], ["maths/u06", "Trigonometry"]]],
+  fsrs: ["cards", [["computing/u02", "Python Programming Fundamentals"], ["biology/u07", "Human Anatomy and Physiology"], ["maths/u12", "Probability"]]],
+  "leitner-system": ["cards", [["computing/u06", "Data Representation"], ["chemistry/u02", "Atomic Structure and Quantum Chemistry"], ["sociology/u09", "Education"]]],
+  interleaving: ["quiz", [["maths/u07", "Calculus"], ["chemistry/u06", "Chemical Energetics and Thermodynamics"], ["physics/u10", "Waves and Wave Motion"]]],
+  "desirable-difficulties": ["quiz", [["computing/u04", "Algorithms"], ["chemistry/u08", "Chemical Equilibrium"], ["biology/u06", "Evolution and Natural Selection"]]],
+  "elaborative-interrogation": ["key-terms", [["biology/u11", "Ecology and Environmental Biology"], ["psychology/u06", "Social Psychology"], ["history/u07", "The First World War"]]],
+  "feynman-technique": ["key-terms", [["physics/u20", "Quantum Mechanics"], ["chemistry/u09", "Acids, Bases and Aqueous Chemistry"], ["computing/u09", "Networks and the Internet"]]],
+  "dual-coding": ["map", [["biology/u05", "Cell Division and Development"], ["computing/u07", "Computer Architecture"], ["physics/u17", "Magnetism and Electromagnetism"]]],
+  "cornell-notes": ["key-terms", [["sociology/u08", "Family and Relationships"], ["psychology/u10", "Research Methods"], ["history/u10", "The Second World War"]]],
+  metacognition: ["check-in", [["maths/u13", "Statistics"], ["psychology/u04", "Learning and Behaviour"], ["chemistry/u10", "Redox and Electrochemistry"]]],
+  "pomodoro-technique": ["drill", [["biology/u08", "Plant Biology"], ["computing/u10", "Databases and SQL"], ["maths/u05", "Geometry"]]],
+};

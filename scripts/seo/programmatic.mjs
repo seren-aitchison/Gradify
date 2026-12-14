@@ -289,6 +289,20 @@ const familyOf = (slug) => Object.keys(FAMILY).find((k) => FAMILY[k].includes(sl
 const examData = (f) => JSON.parse(readFileSync(new URL(`data/exams/${f}`, root), "utf8")).plans;
 const AQA_EXAMS = examData("aqa-2027.json"), EDEXCEL_EXAMS = examData("edexcel-2027.json"), OCR_EXAMS = examData("ocr-2027.json"), EDUQAS_EXAMS = examData("eduqas-2027.json");
 const examsFor = (key) => [AQA_EXAMS[key], ...(EDEXCEL_EXAMS[key] || []), OCR_EXAMS[key], EDUQAS_EXAMS[key]].filter(Boolean);
+/** the study plans with each board's June 2027 exams, board by board (llms.txt lists them this way) */
+export function examsByBoard() {
+  const out = new Map();
+  for (const [plans] of [[AQA_EXAMS], [EDEXCEL_EXAMS], [OCR_EXAMS], [EDUQAS_EXAMS]]) {
+    for (const [plan, v] of Object.entries(plans)) for (const e of [].concat(v)) {
+      if (!out.has(e.board)) out.set(e.board, []);
+      const dates = e.papers.map((x) => x.date).filter(Boolean).sort();
+      // a sitting is a date and session: the tiers (1F, 1H) and language options (1A, 1B …) of one paper share it
+      const sittings = new Set(e.papers.filter((x) => x.date).map((x) => `${x.date} ${x.session}`)).size;
+      out.get(e.board).push({ plan, qualification: e.qualification, series: e.series, sittings, first: dates[0], last: dates.at(-1) });
+    }
+  }
+  return [...out].map(([board, list]) => ({ board, list }));
+}
 const BOARD_PAGE = { AQA: "AQA's dates and timetables", "Pearson Edexcel": "Pearson's exam timetables", OCR: "OCR's key dates and timetables", "WJEC Eduqas": "Eduqas's key dates and timetables" };
 const longDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 function examTable(e) {

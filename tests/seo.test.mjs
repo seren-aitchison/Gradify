@@ -3,7 +3,7 @@
 // AI-assistant referrals being recognised.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import { outputs, withHeadTags } from "../scripts/build-seo.mjs";
 import { fitTitle, fitDesc } from "../scripts/seo/shell.mjs";
 import { existsSync } from "node:fs";
@@ -105,6 +105,17 @@ test("llms.txt and robots.txt welcome AI assistants", async () => {
   const robots = await read("robots.txt");
   for (const bot of ["OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Google-Extended"]) assert.match(robots, new RegExp(`User-agent: ${bot}`));
   assert.equal(files.get(`${INDEXNOW_KEY}.txt`).trim(), INDEXNOW_KEY);
+  // the study plans with real exam dates, board by board, each pointing at the plan's exam table
+  for (const board of ["AQA", "Pearson Edexcel", "OCR", "WJEC Eduqas"]) {
+    const block = llms.match(new RegExp(`\n## ${board}: June 2027 exams\n([\\s\\S]*?)\n\n`))?.[1];
+    assert.ok(block, `llms.txt has a ${board} section`);
+    for (const [, name, path, n] of block.matchAll(/^- \[([^\]]+)\]\(https:\/\/getgradify\.com\/(study-plan\/[\w-]+\/)#exams\): (\d+) exams? /gm)) {
+      assert.ok(name.startsWith(board), `${name} is listed under ${board}`); assert.ok(Number(n) >= 1 && Number(n) <= 4, `${name}: ${n} sittings`);
+      const html = files.get(`${path}index.html`) || await read(`${path}index.html`);
+      assert.match(html, /<h2 id="exams">/, `${path} has its exam table`); assert.ok(html.includes(`If you sit ${name}`) || html.includes(name.replace(/&/g, "&amp;")), `${path} names ${name}`);
+    }
+    assert.ok(block.split("\n").length >= 8, `${board} lists its plans`);
+  }
 });
 
 test("degree classification: credit-weighted years, the weighting and the boundaries", () => {
@@ -499,4 +510,24 @@ test("entity graph on ten sampled generated pages: any full Organization node ca
     const orgs = nodesOf(files.get(p)).flatMap((n) => [n, n.publisher, n.author]).filter((n) => n && n["@id"] === "https://getgradify.com/#org" && n.email);
     for (const o of orgs) { assert.ok(o.areaServed.includes("GB"), p); assert.ok(o.sameAs.length >= 1, p); }
   }
+});
+
+test("each glossary term sends readers to three indexable topic pages, at a part those pages have", async () => {
+  const { GLOSSARY_TOPICS, TRY_AT } = await import("../scripts/seo/glossary-more.mjs");
+  const terms = (await readdir(new URL("../glossary/", import.meta.url), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name);
+  assert.deepEqual(Object.keys(GLOSSARY_TOPICS).sort(), terms.sort(), "every glossary term has its topics");
+  const seen = new Set();
+  for (const [term, [at, topics]] of Object.entries(GLOSSARY_TOPICS)) {
+    assert.ok(TRY_AT[at], `${term}: ${at} is a part of a topic page`); assert.equal(topics.length, 3, term);
+    const page = await read(`glossary/${term}/index.html`);
+    for (const [p, name] of topics) {
+      const html = await read(`topics/${p}/index.html`);
+      assert.doesNotMatch(html, /name="robots" content="noindex/, `${p} is indexable`);
+      assert.match(html, new RegExp(` id="${at}"`), `${p} has #${at}`);
+      assert.ok(html.includes(`<h1>${name.replace(/&/g, "&amp;")}: revision notes`) || html.includes(`>${name}: revision notes`), `${p} is still called ${name}`);
+      assert.ok(page.includes(`href="/topics/${p}/#${at}"`), `glossary/${term} links to ${p}#${at}`);
+      seen.add(p);
+    }
+  }
+  assert.ok(seen.size >= 40, "spread across topics, not the same few");
 });

@@ -19,7 +19,7 @@ import { page, esc } from "./seo/shell.mjs";
 import { toolPages, TOOLS, LANDINGS, landingPages } from "./seo/tools.mjs";
 import { guidePages, GUIDES } from "./seo/guides.mjs";
 import { comparePages, COMPARE, glossaryPages, TERMS, templatePages, TEMPLATES, aboutPages } from "./seo/pages.mjs";
-import { programmaticPages, courses as courseData } from "./seo/programmatic.mjs";
+import { programmaticPages, courses as courseData, examsByBoard } from "./seo/programmatic.mjs";
 import { coursePageOutputs, coursePagePaths } from "./seo/coursepages.mjs";
 import { lessonPages } from "./seo/lessons.mjs";
 import { prerenderLesson } from "./seo/prerender-lesson.mjs";
@@ -73,7 +73,9 @@ function siteMapPage(pages, courses) {
   });
 }
 
-// llms.txt (llmstxt.org): a plain map of the site for AI assistants
+// llms.txt (llmstxt.org): a plain map of the site for AI assistants; the study plans with real exam dates are listed
+// board by board, since that's how a student asks ("AQA GCSE Biology exam dates")
+const shortDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
 function llmsTxt(courses) {
   const l = (h, n, d) => `- [${n}](https://getgradify.com/${h})${d ? `: ${d}` : ""}`;
   return `# Gradify
@@ -90,6 +92,9 @@ ${l("notes-to-cheat-sheet/", "Notes to cheat sheet", "a one-page revision sheet 
 ${l("pricing.html", "Pricing", "Free, Gradify Pro and Gradify Ultra")}
 ${l("quality.html", "Quality and coverage", "how lessons are audited and which qualifications are covered")}
 ${l("about.html", "About Gradify", "who builds it and how content is checked")}
+
+${examsByBoard().map(({ board, list }) => `## ${board}: June 2027 exams
+${list.map((x) => l(`study-plan/${x.plan}/#exams`, x.qualification, `${x.sittings} exam${x.sittings === 1 ? "" : "s"}${x.last !== x.first ? ` between ${shortDay(x.first)} and ${shortDay(x.last)}` : ` on ${shortDay(x.first)}`} 2027, each paper's date and length, with a week-by-week study plan`)).join("\n")}`).join("\n\n")}
 
 ## Features
 ${l("features/", "Every Gradify feature", "what each one does, how to use it and what's free")}
