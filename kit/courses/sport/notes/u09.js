@@ -37,7 +37,7 @@ Q: Which type of reward tended to increase intrinsic motivation in Deci et al.'s
 M1#sport-u09-22-q1@1: Reading a book because you enjoy the story shows… | Intrinsic motivation | Extrinsic motivation | Overjustification | Drive reduction | Enjoyment of the activity itself is intrinsic.
 M2#sport-u09-22-q2@2: Children promised an award for drawing later draw less in free time. This is… | The overjustification effect | Positive reinforcement | Flow | Drive reduction | Expecting an award reduced the children's later free-choice interest in drawing.
 TF2#sport-u09-22-q3@2: Rewards for dull tasks typically undermine intrinsic motivation. | false | The undermining effect applies to tasks that are already interesting.
-M3#sport-u09-22-q4@3: Why might the same reward have different effects? | It can feel controlling or informative | Rewards are always identical | People ignore rewards | Only money matters | Framing determines whether a reward undermines or supports motivation.
+M3#sport-u09-22-q4@3: Why might the same reward have different effects? | It can feel controlling or informative | Rewards always reduce motivation | People ignore rewards they expect | Only money changes motivation | Framing determines whether a reward undermines or supports motivation.
 SA2#sport-u09-22-q5@2,3: Apply research on intrinsic and extrinsic motivation to advise a teacher on using rewards. | Definitions; Lepper et al.'s overjustification; Deci et al.'s meta-analysis (tangible vs praise); interesting vs dull tasks; choice, feedback, purpose; framing rewards as information. | Definitions ; Evidence ; Task type ; Advice
 
 ## Drive theories
@@ -74,7 +74,7 @@ Q: What does the Yerkes–Dodson law describe? | An inverted-U relationship betw
 M1#sport-u09-23-q1@1: Maintaining a stable body temperature is an example of… | Homeostasis | Incentive | Flow | Overjustification | Keeping internal conditions stable is homeostasis.
 M2#sport-u09-23-q2@2: A student performs best in an exam when moderately nervous, but freezes when very anxious. This fits… | The Yerkes–Dodson law | Drive reduction only | Incentive theory | Self-determination | Moderate arousal is optimal for performance, while very high arousal impairs it.
 TF2#sport-u09-23-q3@2: Harlow's monkeys solved puzzles repeatedly without food rewards. | true | This suggested curiosity as a motive.
-M3#sport-u09-23-q4@3: Why do horror films challenge drive-reduction theory? | People seek increased tension | They reduce hunger | They lower arousal | They satisfy thirst | Seeking fear contradicts tension reduction.
+M3#sport-u09-23-q4@3: Why do horror films challenge drive-reduction theory? | People seek increased tension | They reduce boredom drives | They lower overall arousal | They satisfy social needs | Seeking fear contradicts tension reduction.
 SA2#sport-u09-23-q5@2,3: Evaluate drive theories of motivation. | Homeostasis and Hull's drive reduction; optimal arousal and Yerkes–Dodson; evidence (Harlow's monkeys); strengths (biological motives); limitations (curiosity, thrill-seeking, eating when full); later theories. | Drive theory ; Arousal ; Evidence ; Evaluation
 
 ## Incentive theories
@@ -190,7 +190,7 @@ Q: What is an implementation intention? | An if–then plan linking a situation 
 M1#sport-u09-26-q1@1: "If it's 7 pm on Monday, I'll go for a run" is… | An implementation intention | A mastery learning goal | A vague "do your best" goal | A biological drive | It links a specific cue to a planned action.
 M2#sport-u09-26-q2@2: Sales staff falsify figures to hit high targets. Ordóñez et al. would cite this as… | A side effect of goal setting | Proof goals always work | A learning goal | Intrinsic motivation | High-pressure goals can encourage unethical behaviour such as falsifying figures.
 TF2#sport-u09-26-q3@2: "Do your best" goals usually produce higher performance than specific, difficult goals. | false | Specific, difficult goals produce higher performance.
-M3#sport-u09-26-q4@3: Why might learning goals work better for complex new tasks? | They focus on mastering strategies | They are easier to measure | They need no feedback | They remove effort | Focusing on strategies avoids premature pressure on outcomes.
+M3#sport-u09-26-q4@3: Why might learning goals work better for complex new tasks? | They focus on mastering strategies | They are easier to measure quickly | They need less feedback from others | They raise effort through competition | Focusing on strategies avoids premature pressure on outcomes.
 SA2#sport-u09-26-q5@2,3: Apply goal-setting theory to help a student prepare for exams, and identify risks. | Specific, difficult goals; mechanisms; commitment and feedback; implementation intentions (Gollwitzer and Sheeran); learning goals; risks (narrow focus, anxiety, gaming; Ordóñez et al.). | Goals ; Mechanisms ; Planning ; Risks
 
 ## Achievement motivation in context
@@ -262,7 +262,7 @@ SRC: Wagenmakers E.-J. et al., "Registered replication report: Strack, Martin, &
 Q: What does the James–Lange theory propose? | Emotion is the perception of bodily changes triggered by a stimulus.
 Q: Name one of Cannon's criticisms of James–Lange. | Bodily changes are too slow, similar across emotions, or don't produce emotion when induced artificially.
 M1#sport-u09-28-q1@1: "We are afraid because we run" summarises which theory? | James–Lange | Cannon–Bard | Two-factor | Appraisal | Bodily response comes first in James–Lange.
-M2#sport-u09-28-q2@2: Fear and anger both raise heart rate similarly. This supports which criticism? | Arousal is too similar across emotions | Bodily changes are too fast | The thalamus is irrelevant | Emotions have no physiology | Similar arousal can't distinguish emotions alone.
+M2#sport-u09-28-q2@2: Fear and anger both raise heart rate similarly. This supports which criticism? | Arousal is too similar across emotions | Bodily changes happen too quickly | The thalamus produces all emotions | Emotions occur without the cortex | Similar arousal can't distinguish emotions alone.
 TF2#sport-u09-28-q3@2: Wagenmakers et al.'s multi-lab replication found a strong facial feedback effect. | false | It found no significant effect.
 M3#sport-u09-28-q4@3: What does emotion in people with spinal cord injury suggest? | Bodily feedback isn't necessary for emotion | Emotion needs full bodily feedback | Emotions disappear after injury | The cortex is irrelevant | Emotions persist, though some report reduced intensity.
 SA2#sport-u09-28-q5@2,3: Compare and evaluate the James–Lange and Cannon–Bard theories of emotion. | James–Lange sequence; Cannon's criticisms; Cannon–Bard simultaneity; evidence (Levenson's patterns, spinal injury, facial feedback and replications); modern integrated view. | James–Lange ; Cannon–Bard ; Evidence ; Evaluation
@@ -300,7 +300,7 @@ SRC: Marshall G. D. and Zimbardo P. G., "Affective consequences of inadequately 
 Q: What are the two factors in Schachter and Singer's theory? | Physiological arousal and a cognitive label.
 Q: What did Dutton and Aron's bridge study suggest? | Men misattributed fear arousal to attraction.
 M1#sport-u09-29-q1@1: In Schachter and Singer's study, participants were injected with… | Adrenaline | A sedative | Caffeine | Saline only | Most participants received adrenaline (epinephrine), told it was a vitamin.
-M2#sport-u09-29-q2@2: Informed participants didn't take on the confederate's mood. Why? | They attributed arousal to the injection | They received no arousal | They disliked the confederate | They were tired | Knowing the cause removed the need for a situational label.
+M2#sport-u09-29-q2@2: Informed participants didn't take on the confederate's mood. Why? | They attributed arousal to the injection | They received a placebo with no arousal | They disliked and avoided the confederate | They were too tired to feel any emotion | Knowing the cause removed the need for a situational label.
 TF2#sport-u09-29-q3@2: Marshall and Zimbardo successfully replicated the euphoria effect. | false | They found unexplained arousal tended to feel negative.
 M3#sport-u09-29-q4@3: What is an alternative explanation of the bridge study? | Different men chose each bridge | Bridges have no effect | The interviewer was absent | Everyone called her | Thrill-seeking men may have chosen the high bridge.
 SA3#sport-u09-29-q5@3: Evaluate the two-factor theory of emotion. | Theory; adrenaline experiment and limitations; replication failure (Marshall and Zimbardo); misattribution (Dutton and Aron) and alternatives; appraisal theories (Lazarus); judgement. | Theory ; Experiment ; Replication ; Misattribution ; Appraisal
@@ -375,10 +375,10 @@ SRC: Kanner A. D. et al., "Comparison of two modes of stress measurement: daily 
 SRC: Lazarus R. S. and Folkman S., Stress, Appraisal, and Coping, Springer | primary | 1984
 Q: What is the SRRS? | Holmes and Rahe's scale of 43 life events scored in life change units.
 Q: What is secondary appraisal? | Judging whether one has the resources to cope with a stressor.
-M1#sport-u09-31-q1@1: In the SRRS, which event scored 100 life change units? | Death of a spouse | Marriage | Holiday | Moving house | Death of a spouse was the highest-scoring event.
+M1#sport-u09-31-q1@1: In the SRRS, which event scored 100 life change units? | Death of a spouse | Divorce | Marital separation | Jail term | Death of a spouse was the highest-scoring event.
 M2#sport-u09-31-q2@2: Two students face the same exam; one feels threatened, the other challenged. Which model explains this? | The transactional model | The SRRS | Drive reduction | The Yerkes–Dodson law | How each student appraises the exam shapes their stress response.
 TF2#sport-u09-31-q3@2: Kanner et al. found daily hassles predicted psychological symptoms better than major life events. | true | Hassles were stronger predictors in their study.
-M3#sport-u09-31-q4@3: What is a limitation of the SRRS? | It assumes events affect everyone equally | It includes too few events | It measures only hassles | It ignores illness | People appraise the same life event differently, which the SRRS ignores.
+M3#sport-u09-31-q4@3: What is a limitation of the SRRS? | It assumes events affect everyone equally | It includes too few life events to be valid | It measures daily hassles rather than events | It has no link with later physical illness | People appraise the same life event differently, which the SRRS ignores.
 SA2#sport-u09-31-q5@2,3: Evaluate ways of measuring and explaining stress. | Definitions (stressor, acute, chronic); SRRS (Holmes and Rahe) and limitations; hassles and uplifts (Kanner et al.); transactional model (Lazarus and Folkman); social stressors. | Measurement ; Hassles ; Appraisal ; Evaluation
 M2#sport-u09-31-q6@1: Which hormone does the HPA axis release from the adrenal cortex? | Cortisol | Adrenaline | Insulin | Melatonin | The HPA axis ends with cortisol release; the faster SAM pathway releases adrenaline.
 
@@ -417,7 +417,7 @@ M1#sport-u09-32-q1@1: Which pathway releases adrenaline within seconds? | SAM | 
 NUM2#sport-u09-32-q2@2: In Kiecolt-Glaser et al.'s study, about how many days longer did caregivers' wounds take to heal? | 9 | 1 | days | Caregivers' wounds healed about nine days more slowly.
 M2#sport-u09-32-q3@2: People reporting more stress are more likely to catch colds after virus exposure. This supports… | Stress suppressing immunity | Stress improving immunity | No link between stress and health | Drive reduction | Cohen et al. linked stress to susceptibility.
 TF2#sport-u09-32-q4@2: Selye's GAS is now fully accepted without revision. | false | The idea of a single response to all stressors has been revised.
-M3#sport-u09-32-q5@3: Why are short-term stress responses adaptive? | They prepare the body for action | They cause illness | They suppress energy | They are always harmful | Acute arousal helps meet immediate demands.
+M3#sport-u09-32-q5@3: Why are short-term stress responses adaptive? | They prepare the body for action | They boost long-term immunity | They reduce energy available | They help digestion and rest | Acute arousal helps meet immediate demands.
 SA2#sport-u09-32-q6@2,3: Explain the physiology of stress and evaluate its links with illness. | SAM and HPA; Selye's GAS; immune effects (Kiecolt-Glaser et al.; Cohen et al.); acute vs chronic; revisions to Selye; appraisal and individual differences. | Pathways ; GAS ; Evidence ; Evaluation
 
 ## Coping
@@ -455,7 +455,7 @@ M1#sport-u09-33-q1@1: Making a revision timetable to tackle exam stress is… | 
 NUM2#sport-u09-33-q2@2: Holt-Lunstad et al. found stronger social relationships were associated with about what percentage increased likelihood of survival? | 50 | 5 | % | Their meta-analysis found about a 50% increase.
 M2#sport-u09-33-q3@2: After a bereavement, a person focuses on accepting the loss and talking with friends. This is… | Emotion-focused coping | Problem-focused coping | Avoidance | Drive reduction | Managing emotions suits an uncontrollable stressor.
 TF2#sport-u09-33-q4@2: Emotion-focused coping is always less effective than problem-focused coping. | false | It can be best when stressors are uncontrollable.
-M3#sport-u09-33-q5@3: What does the goodness of fit hypothesis propose? | Coping works best when matched to controllability | One strategy suits all stressors | Coping never matters | Avoidance is best | Matching strategy to situation improves outcomes.
+M3#sport-u09-33-q5@3: What does the goodness of fit hypothesis propose? | Coping works best when matched to controllability | One coping strategy works best for all stressors | Problem-focused coping is always the best choice | Avoidance works best when stress is long-lasting | Matching strategy to situation improves outcomes.
 SA2#sport-u09-33-q6@2,3: Evaluate strategies for coping with stress. | Problem vs emotion-focused (Lazarus and Folkman); approach vs avoidance; goodness of fit; social support (Holt-Lunstad et al.); interventions (stress inoculation, CBT, exercise); resources. | Types ; Fit ; Support ; Interventions
 
 ## Resilience
@@ -530,7 +530,7 @@ Q: Name the four ONS personal wellbeing questions. | Life satisfaction, worthwhi
 M1#sport-u09-35-q1@1: A cognitive judgement of life as a whole is… | Life satisfaction | Positive affect | Negative affect | Flow | Life satisfaction is an overall evaluation.
 M2#sport-u09-35-q2@2: A person feels their work is meaningful even though it is often stressful. This reflects… | Eudaimonic wellbeing | Hedonic wellbeing only | Negative affect only | The day reconstruction method | Meaning and purpose, even alongside stress, reflect eudaimonic wellbeing.
 TF2#sport-u09-35-q3@2: The ONS found self-reported health made the largest contribution to wellbeing differences. | true | Self-reported health had the largest contribution.
-M3#sport-u09-35-q4@3: Why might wellbeing self-reports be influenced by context? | Mood and question order affect answers | They are perfectly stable | People never answer honestly | Context has no effect | Current mood and framing can shift ratings.
+M3#sport-u09-35-q4@3: Why might wellbeing self-reports be influenced by context? | Mood and question order affect answers | People rarely answer wellbeing items honestly | Answers stay the same whatever the context | Answers depend only on income and health | Current mood and framing can shift ratings.
 SA2#sport-u09-35-q5@2,3: Evaluate how psychologists and governments measure wellbeing. | SWB components (Diener); hedonic and eudaimonic; ONS four questions and 2023 findings; day reconstruction (Kahneman et al.); reliability and validity; cultural and context effects; use beyond GDP. | Components ; National measures ; Methods ; Evaluation
 
 ## Happiness
@@ -604,7 +604,7 @@ Q: What did Bolier et al.'s meta-analysis find? | Positive psychology interventi
 M1#sport-u09-37-q1@1: Who launched positive psychology as a field in 2000? | Seligman and Csikszentmihalyi | Sigmund Freud and Carl Jung | Abraham Maslow and Carl Rogers | Ed Diener and Richard Lucas | Seligman and Csikszentmihalyi's 2000 article set out the field's agenda.
 M2#sport-u09-37-q2@2: Each evening a person writes down three things that went well and why. This is… | A positive psychology intervention | Expressive suppression | Drive reduction | The day reconstruction method | Writing three good things each day is a classic positive psychology intervention.
 TF2#sport-u09-37-q3@2: The "positivity ratio" claim was retracted after criticism. | true | Brown, Sokal and Friedman exposed its flaws.
-M3#sport-u09-37-q4@3: What is the main social criticism of positive psychology? | It may underplay social causes of unhappiness | It focuses too much on poverty | It rejects research | It studies only illness | Individual exercises can't fix structural problems.
+M3#sport-u09-37-q4@3: What is the main social criticism of positive psychology? | It may underplay social causes of unhappiness | It focuses too much on poverty and inequality | It rejects scientific methods of research | It studies only illness and dysfunction | Individual exercises can't fix structural problems.
 SA3#sport-u09-37-q5@3: Evaluate positive psychology and its interventions. | Origins and aims; character strengths; interventions (Seligman et al.); evidence (Bolier et al.: small effects); criticisms (tyranny of positivity, social causes, positivity ratio, WEIRD samples); second wave. | Aims ; Interventions ; Evidence ; Criticisms ; Judgement
 
 ## Flow
@@ -674,8 +674,8 @@ SRC: Davis D. E. et al., "Thankful for the little things: a meta-analysis of gra
 SRC: Cregg D. R. and Cheavens J. S., "Gratitude interventions: effective self-help? A meta-analysis of the impact on symptoms of depression and anxiety", Journal of Happiness Studies 22(1):413–445 | primary | 2021 | https://doi.org/10.1007/s10902-020-00236-6
 Q: What is the difference between state and trait gratitude? | State is feeling grateful at a moment; trait is a general tendency to appreciate.
 Q: What did Davis et al.'s meta-analysis find? | Small positive effects on wellbeing compared with neutral controls.
-M1#sport-u09-39-q1@1: Writing a thank-you letter to someone who helped you is a… | Gratitude intervention | Drive reduction | Suppression | Flow state | Gratitude letters are a common intervention.
-M2#sport-u09-39-q2@2: Students who wrote weekly about things they were thankful for felt more optimistic. This study was by… | Emmons and McCullough | Csikszentmihalyi | Seligman | Brickman | Emmons and McCullough ran the counting blessings study in 2003.
+M1#sport-u09-39-q1@1: Writing a thank-you letter to someone who helped you is a… | Gratitude intervention | Savouring exercise | Best possible self task | Acts of kindness task | Gratitude letters are a common intervention.
+M2#sport-u09-39-q2@2: Students who wrote weekly about things they were thankful for felt more optimistic. This study was by… | Emmons and McCullough | Csikszentmihalyi | Seligman and Steen | Lyubomirsky | Emmons and McCullough ran the counting blessings study in 2003.
 TF2#sport-u09-39-q3@2: Gratitude interventions have large effects on depression and anxiety. | false | Cregg and Cheavens found small effects.
 M3#sport-u09-39-q4@3: Why might gratitude exercises feel invalidating for some people? | They can dismiss real hardship | They are always comforting | They require money to do | They increase people's income | Being told to feel grateful can ignore genuine suffering.
 SA2#sport-u09-39-q5@2,3: Evaluate gratitude interventions as a way to improve wellbeing. | Definitions; trait gratitude correlates; interventions (Emmons and McCullough); meta-analyses (Davis et al.; Cregg and Cheavens); mechanisms; criticisms and limits. | Definitions ; Evidence ; Mechanisms ; Limits
@@ -714,7 +714,7 @@ Q: What did the MYRIAD trial find? | School-based mindfulness didn't improve pup
 M1#sport-u09-40-q1@1: Who developed mindfulness-based stress reduction? | Jon Kabat-Zinn | Martin Seligman | Hans Selye | Richard Lazarus | Jon Kabat-Zinn developed the eight-week mindfulness-based stress reduction course.
 M2#sport-u09-40-q2@2: A trial compares mindfulness with an active relaxation class and finds similar benefits. This suggests… | Benefits may not be specific | Mindfulness is always harmful | Relaxation is useless | Control groups don't matter | Active control groups test whether benefits are specific to mindfulness.
 TF2#sport-u09-40-q3@2: The MYRIAD trial found strong benefits of universal school mindfulness. | false | It found no evidence of benefit over usual provision.
-M3#sport-u09-40-q4@3: Why did Van Dam et al. warn of "hype"? | Studies often have weak controls and vague definitions | Mindfulness has no effects at all | All studies are flawless | Adverse effects are always reported | Methodological weaknesses risk overstating benefits.
+M3#sport-u09-40-q4@3: Why did Van Dam et al. warn of "hype"? | Studies often have weak controls and vague definitions | Mindfulness has been shown to have no effects | Studies use samples that are much too large | Adverse effects are reported too often in trials | Methodological weaknesses risk overstating benefits.
 SA3#sport-u09-40-q5@3: Evaluate research on mindfulness. | Definition and programmes (MBSR, MBCT); evidence (Goyal et al.; Kuyken et al. 2016 relapse); school trial (MYRIAD); limitations (Van Dam et al.: definitions, controls, self-report, adverse effects); judgement. | Definition ; Evidence ; Schools ; Limitations ; Judgement
 
 ## Flourishing

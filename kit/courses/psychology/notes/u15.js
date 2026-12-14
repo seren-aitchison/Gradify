@@ -72,10 +72,10 @@ SRC: Roberson D., Davies I. and Davidoff J., "Color categories are not universal
 SRC: Hudson W., "Pictorial depth perception in sub-cultural groups in Africa", Journal of Social Psychology 52(2):183–208 | primary | 1960
 Q: What is the carpentered world hypothesis? | Growing up with many right angles teaches people to read angled lines as depth cues.
 Q: What did Roberson et al. find with the Berinmo? | Their colour discrimination followed their own language's colour boundaries.
-M1#psychology-u15-02-q1@1: An illusion in which lines of equal length look different because of arrow-like fins is the… | Müller-Lyer illusion | Ponzo illusion | Ames room | Necker cube | The fins create the Müller-Lyer illusion.
+M1#psychology-u15-02-q1@1: An illusion in which lines of equal length look different because of arrow-like fins is the… | Müller-Lyer illusion | Ponzo illusion | Ebbinghaus illusion | Poggendorff illusion | The fins create the Müller-Lyer illusion.
 M2#psychology-u15-02-q2@2: People raised in a rural area with round huts and few straight lines are less fooled by the Müller-Lyer illusion. This supports… | The carpentered world hypothesis | Universal perception | The WEIRD critique only | Cultural relativism in ethics | Less experience with right angles reduces the illusion.
 TF2#psychology-u15-02-q3@2: Segall et al. found the Müller-Lyer illusion was completely absent in some groups. | false | Susceptibility differed in strength across groups.
-M3#psychology-u15-02-q4@3: Why might cultural differences in illusions not reflect experience alone? | Test methods and biological factors may also differ | Experience never affects perception | All groups were tested identically | Illusions don't exist | Alternative explanations include methods and biology.
+M3#psychology-u15-02-q4@3: Why might cultural differences in illusions not reflect experience alone? | Test methods and biological factors may also differ | Experience has no effect on visual perception | All groups were tested in identical conditions | Illusions are seen the same way in every culture | Alternative explanations include methods and biology.
 SA2#psychology-u15-02-q5@2,3: Explain how culture may influence perception and assess the evidence. | Segall et al. and the Müller-Lyer illusion; carpentered world hypothesis; Hudson; Roberson et al. colour; alternative explanations. | Illusions ; Hypothesis ; Colour ; Evaluation
 
 ## Culture and emotion
@@ -182,7 +182,7 @@ SRC: Phinney J. S., "Stages of ethnic identity development in minority group ado
 SRC: Hong Y., Morris M. W., Chiu C. and Benet-Martínez V., "Multicultural minds: a dynamic constructivist approach to culture and cognition", American Psychologist 55(7):709–720 | primary | 2000 | https://doi.org/10.1037/0003-066X.55.7.709
 Q: What are Phinney's stages of ethnic identity development? | Unexamined identity, exploration and achieved identity.
 Q: What is frame switching? | Bicultural people shifting between cultural frames depending on context.
-M1#psychology-u15-05-q1@1: Seeing one's two cultural identities as compatible is called… | Bicultural identity integration | Acculturative stress | Ethnocentrism | Collectivism | Benet-Martínez described bicultural identity integration.
+M1#psychology-u15-05-q1@1: Seeing one's two cultural identities as compatible is called… | Bicultural identity integration | Acculturative stress | Cultural frame switching | Separation strategy | Benet-Martínez described bicultural identity integration.
 M2#psychology-u15-05-q2@2: A teenager starts reading about her family's history and attending cultural events to learn more about her heritage. Phinney would call this… | Exploration | Unexamined identity | Achieved identity | Assimilation | Searching and learning about one's group is exploration.
 TF2#psychology-u15-05-q3@2: Hong et al. found bicultural participants' explanations shifted after cultural priming. | true | Priming changed their cultural frames.
 M3#psychology-u15-05-q4@3: Why are stage models of ethnic identity criticised? | They may be too linear and US-centred | They describe all cultures perfectly | They ignore development | They focus only on adults | Identity can be non-linear and context-specific.
@@ -221,7 +221,7 @@ Q: What is acculturative stress? | Stress caused by the challenges of adapting t
 M1#psychology-u15-06-q1@1: Maintaining one's heritage culture while engaging with the wider society is… | Integration | Assimilation | Separation | Marginalisation | Integration combines keeping heritage culture with engaging in the wider society.
 M2#psychology-u15-06-q2@2: A migrant stops speaking his first language and avoids contact with his heritage community to fit in. Berry would call this… | Assimilation | Integration | Separation | Marginalisation | Adopting the new culture and dropping the old is assimilation.
 TF2#psychology-u15-06-q3@2: Berry argued individuals can choose acculturation strategies regardless of the host society. | false | He stressed host society attitudes constrain choices.
-M3#psychology-u15-06-q4@3: Why is Berry's model criticised as too static? | People use different strategies in different areas | Everyone uses one strategy for ever | It ignores heritage culture entirely | It has only a single category | People may integrate at work but separate at home, so strategies vary by context.
+M3#psychology-u15-06-q4@3: Why is Berry's model criticised as too static? | People use different strategies in different areas | Everyone uses one strategy for the rest of their life | It ignores people's heritage culture altogether | It includes too many categories to test properly | People may integrate at work but separate at home, so strategies vary by context.
 SA2#psychology-u15-06-q5@2,3: Explain Berry's model of acculturation and assess its usefulness. | Four strategies; integration and adaptation; acculturative stress and gaps; host society role; critiques (static, power, measurement). | Model ; Stress ; Context ; Evaluation
 
 ## Cultural adaptation
@@ -258,7 +258,7 @@ Q: What is the difference between psychological and sociocultural adaptation? | 
 M1#psychology-u15-07-q1@1: The idea that adjustment goes from honeymoon to dip to recovery is the… | U-curve model | Acculturation gap | In-group advantage | Carpentered world | Lysgaard proposed the U-curve of honeymoon, dip and recovery in 1955.
 M2#psychology-u15-07-q2@2: A new arrival quickly learns to use public transport and shops confidently, but still feels lonely and low. This shows… | Better sociocultural than psychological adaptation | Better psychological than sociocultural adaptation | Complete assimilation | Marginalisation | Practical skills can improve before well-being does.
 TF2#psychology-u15-07-q3@2: Research consistently confirms that everyone follows a U-curve of adjustment. | false | Many studies find difficulties are greatest at the start.
-M3#psychology-u15-07-q4@3: Why may student-based adaptation research not generalise? | Refugees and labour migrants face different pressures | Students represent all migrants equally | Adaptation never varies between people | Students never move abroad to study | Sample characteristics limit generalisation.
+M3#psychology-u15-07-q4@3: Why may student-based adaptation research not generalise? | Refugees and labour migrants face different pressures | Students adapt more slowly than any other migrants | Adaptation follows the same path for every migrant | Students rarely report any acculturative stress | Sample characteristics limit generalisation.
 SA2#psychology-u15-07-q5@2,3: Explain how people adapt to a new culture and what affects adaptation. | Culture shock (Oberg); U-curve and critiques; psychological vs sociocultural adaptation (Ward); example; factors (support, language, distance, host attitudes); sample limits. | Shock ; Adaptation ; Factors ; Evaluation
 
 ## Cross-cultural research methods
@@ -295,7 +295,7 @@ Q: What is back-translation? | Translating material into another language and in
 M1#psychology-u15-08-q1@1: Studying a culture from the inside using its own concepts is an… | Emic approach | Etic approach | Imposed etic | Back-translation | Emic research uses concepts that are meaningful to members of the culture itself.
 M2#psychology-u15-08-q2@2: A Western intelligence test is given unchanged to children in a rural community with no schooling, and they score low. This illustrates… | An imposed etic | An emic approach | Back-translation | Conceptual equivalence | Applying one culture's measure elsewhere distorts results.
 TF2#psychology-u15-08-q3@2: Response styles such as avoiding extreme answers can vary between cultures. | true | These differences can distort comparisons.
-M3#psychology-u15-08-q4@3: Why might comparing students in two countries mislead? | Students differ from wider populations in each country | Students are identical to everyone | Culture never affects students | Students can't answer surveys | Samples may not represent national cultures.
+M3#psychology-u15-08-q4@3: Why might comparing students in two countries mislead? | Students differ from wider populations in each country | Students in both countries answer more honestly | Student samples are too large to compare fairly | Students are less affected by culture than others | Samples may not represent national cultures.
 SA3#psychology-u15-08-q5@3: Evaluate the problems of conducting cross-cultural research. | Emic and etic; imposed etic (Berry); equivalence and back-translation (Brislin); sampling; response styles; solutions (indigenous approaches, collaboration, Many Labs); judgement. | Approaches ; Equivalence ; Sampling ; Solutions ; Judgement
 
 ## Ethnocentrism and cultural relativism
@@ -329,10 +329,10 @@ SRC: Gould S. J., The Mismeasure of Man, W. W. Norton | primary | 1981
 SRC: Sumner W. G., Folkways, Ginn | primary | 1906
 Q: What is ethnocentrism? | Judging other cultures by the standards of one's own.
 Q: Why were the 1917 US Army IQ tests criticised? | They relied on culturally specific knowledge, disadvantaging recent immigrants.
-M1#psychology-u15-09-q1@1: Understanding behaviour within its own cultural context is… | Cultural relativism | Ethnocentrism | Imposed etic | Assimilation | Relativism interprets behaviour in context.
+M1#psychology-u15-09-q1@1: Understanding behaviour within its own cultural context is… | Cultural relativism | Ethnocentrism | Imposed etic approach | Cultural universalism | Relativism interprets behaviour in context.
 M2#psychology-u15-09-q2@2: A researcher labels a culture's attachment patterns as "less healthy" because they differ from American norms. This is… | Ethnocentric bias | Cultural relativism | An emic approach | Back-translation | Treating one culture's norm as the standard is ethnocentric.
 TF2#psychology-u15-09-q3@2: Van IJzendoorn and Kroonenberg found secure attachment was the most common type in most countries. | true | Variation existed in insecure types.
-M3#psychology-u15-09-q4@3: Why is extreme cultural relativism criticised? | It can prevent criticism of harmful practices | It always condemns other cultures | It ignores context | It is the same as ethnocentrism | Some shared rights and needs apply across cultures.
+M3#psychology-u15-09-q4@3: Why is extreme cultural relativism criticised? | It can prevent criticism of harmful practices | It judges other cultures by Western standards | It ignores the context of behaviour entirely | It assumes all cultures share the same values | Some shared rights and needs apply across cultures.
 SA3#psychology-u15-09-q5@3: Evaluate the problem of ethnocentrism in psychology. | Definition (Sumner); deficit thinking; IQ tests (Gould); WEIRD; attachment (van IJzendoorn and Kroonenberg); cultural relativism and its limits; judgement. | Definition ; Examples ; Relativism ; Judgement
 
 ## Culture and personality
@@ -367,9 +367,9 @@ SRC: Terracciano A. et al., "National character does not reflect mean personalit
 Q: What did McCrae and Terracciano (2005) find? | The five-factor personality structure was broadly replicated across about 50 cultures.
 Q: What is interpersonal relatedness? | A Chinese personality factor including harmony and face, not well captured by the Big Five.
 M1#psychology-u15-10-q1@1: Openness, conscientiousness, extraversion, agreeableness and neuroticism are the… | Big Five | Basic emotions | Acculturation strategies | Hofstede dimensions | These five broad dimensions make up the Big Five model of personality traits.
-M2#psychology-u15-10-q2@2: Researchers build a personality test from local concepts and find a factor about maintaining harmony. This illustrates… | An emic approach finding culture-specific traits | An imposed etic from the West | Back-translation of a Western test | Ethnocentrism in test design | Local concepts revealed interpersonal relatedness.
+M2#psychology-u15-10-q2@2: Researchers build a personality test from local concepts and find a factor about maintaining harmony. This illustrates… | An emic approach finding culture-specific traits | An imposed etic approach using a Western test | Back-translation confirming a Western factor | A derived etic approach finding universal traits | Local concepts revealed interpersonal relatedness.
 TF2#psychology-u15-10-q3@2: Terracciano et al. found national character stereotypes closely matched measured personality. | false | Stereotypes generally did not match aggregate scores.
-M3#psychology-u15-10-q4@3: Why might questionnaire research overstate the universality of the Big Five? | Translated Western questionnaires may impose a framework | Questionnaires are fully culture-free | Personality never varies between people | All cultures use identical trait words | Imposed measures can find the structure they assume.
+M3#psychology-u15-10-q4@3: Why might questionnaire research overstate the universality of the Big Five? | Translated Western questionnaires may impose a framework | Local researchers translate items too literally | Personality differs too little between cultures | Questionnaires are used too rarely outside the West | Imposed measures can find the structure they assume.
 SA3#psychology-u15-10-q5@3: Evaluate the view that personality structure is universal. | Big Five replication (McCrae and Terracciano); emic findings (Cheung et al.); non-literate samples; national stereotypes (Terracciano et al.); context; judgement. | Universality ; Emic ; Stereotypes ; Judgement
 
 ## Culture and development
@@ -406,7 +406,7 @@ Q: How did Keller distinguish distal and proximal parenting? | Distal uses face-
 M1#psychology-u15-11-q1@1: Childrearing based on body contact and carrying is… | Proximal parenting | Distal parenting | Authoritative parenting | Guided participation | Keller described body contact and carrying as proximal parenting.
 M2#psychology-u15-11-q2@2: A child learns to weave by watching her grandmother and helping with simple steps. Rogoff would call this… | Guided participation | Distal parenting | Formal operations | Imposed etic | Learning through joint activity is guided participation.
 TF2#psychology-u15-11-q3@2: Piaget's stages appear in many cultures, but the timing of formal operations varies with schooling. | true | Schooling affects formal reasoning.
-M3#psychology-u15-11-q4@3: Why are developmental norms said to be culturally shaped? | Milestones and ideal parenting differ across communities | Development is identical everywhere | Culture never affects children | Only biology matters | Practices and expectations about milestones and parenting vary widely between communities.
+M3#psychology-u15-11-q4@3: Why are developmental norms said to be culturally shaped? | Milestones and ideal parenting differ across communities | Development follows the same timetable in every community | Norms are based on large samples from every country | Only biological maturation sets developmental milestones | Practices and expectations about milestones and parenting vary widely between communities.
 SA2#psychology-u15-11-q5@2,3: Explain how culture shapes child development. | Childrearing goals; Keller's distal and proximal; attachment variation; Vygotsky; Rogoff's guided participation and Mayan study; universality of stages. | Childrearing ; Theories ; Evidence ; Evaluation
 
 ## Culture and mental health
@@ -444,7 +444,7 @@ Q: What are explanatory models of illness? | People's beliefs about what caused 
 M1#psychology-u15-12-q1@1: A culturally shared way of expressing suffering is an… | Idiom of distress | Imposed etic | Display rule | Acculturation strategy | Idioms of distress vary between cultures.
 M2#psychology-u15-12-q2@2: A man believes his low mood was caused by a spiritual imbalance and visits a religious healer first. This reflects his… | Explanatory model | Display rules | Big Five profile | Sociocultural adaptation | Beliefs about cause shape where help is sought.
 TF2#psychology-u15-12-q3@2: Kleinman found many patients in China presented distress through bodily symptoms. | true | He described this pattern as somatisation.
-M3#psychology-u15-12-q4@3: Why do critics question exporting Western mental health models? | They may displace local understandings of distress | Western models are culture-free | Local meanings never matter | Distress is identical everywhere | Interventions may fit poorly without local adaptation.
+M3#psychology-u15-12-q4@3: Why do critics question exporting Western mental health models? | They may displace local understandings of distress | They are too expensive for low-income countries | They describe distress in purely social terms | They have never been tested outside the West | Interventions may fit poorly without local adaptation.
 SA3#psychology-u15-12-q5@3: Evaluate the influence of culture on mental health. | Somatisation and idioms of distress (Kleinman); explanatory models and help-seeking; stigma; exporting Western models (Watters); cultural adaptation; stereotyping risk; judgement. | Expression ; Help-seeking ; Global ; Judgement
 
 ## Culture and diagnosis
@@ -482,7 +482,7 @@ Q: What did the AESOP study find? | Higher incidence of psychosis among Black Ca
 M1#psychology-u15-13-q1@1: DSM-5 replaced culture-bound syndromes with… | Cultural concepts of distress | Imposed etic categories | Universal display rules | Big Five personality traits | DSM-5 recognised culture shapes all diagnoses.
 M2#psychology-u15-13-q2@2: A clinician asks a patient how they understand their difficulties and what their community thinks causes them. This uses… | A cultural formulation | The category fallacy | An imposed etic | Somatisation | The Cultural Formulation Interview explores the person's own account.
 TF2#psychology-u15-13-q3@2: DSM-5 states that only non-Western conditions are shaped by culture. | false | It recognises that all diagnoses are shaped by culture.
-M3#psychology-u15-13-q4@3: Why is it hard to interpret ethnic differences in diagnosis? | Real risk differences and service bias may both matter | Diagnosis is always completely unbiased | Risk never differs between any groups | Ethnicity data are never collected | Several explanations can operate together.
+M3#psychology-u15-13-q4@3: Why is it hard to interpret ethnic differences in diagnosis? | Real risk differences and service bias may both matter | Diagnosis is unbiased, so differences reflect real risk | Risk is the same in all groups, so bias explains it all | Ethnicity data are collected too rarely to analyse | Several explanations can operate together.
 SA3#psychology-u15-13-q5@3: Evaluate the view that psychiatric diagnosis is culturally biased. | Category fallacy (Kleinman); culture-bound syndromes and DSM-5 cultural concepts; AESOP and ethnic differences; adversity vs bias; Cultural Formulation Interview; judgement. | Fallacy ; Evidence ; Responses ; Judgement
 
 ## Language and thought
@@ -553,10 +553,10 @@ SRC: Enriquez V. G., From Colonial to Liberation Psychology: The Philippine Expe
 SRC: Durie M., Whaiora: Māori Health Development, Oxford University Press | primary | 1994
 Q: What is indigenous psychology? | Psychology developed from within a culture, using its own concepts, for its people.
 Q: What is kapwa? | A Filipino concept of a shared self with others.
-M1#psychology-u15-15-q1@1: A Māori model of health represented as a house with four walls is… | Te Whare Tapa Whā | Kapwa | Guanxi | The Big Five | Mason Durie proposed Te Whare Tapa Whā as a holistic Māori model of health.
+M1#psychology-u15-15-q1@1: A Māori model of health represented as a house with four walls is… | Te Whare Tapa Whā | Te Pae Mahutonga | Fonofale model | Kapwa psychology | Mason Durie proposed Te Whare Tapa Whā as a holistic Māori model of health.
 M2#psychology-u15-15-q2@2: Researchers in the Philippines develop methods based on informal conversation and shared identity rather than Western questionnaires. This reflects… | Indigenous psychology | An imposed etic | Ethnocentrism | Linguistic determinism | Locally grounded methods reflect indigenous psychology.
 TF2#psychology-u15-15-q3@2: Indigenous psychologies reject scientific methods. | false | They apply scientific inquiry to local concepts and contexts.
-M3#psychology-u15-15-q4@3: How can indigenous psychologies contribute to global psychology? | By testing which ideas generalise and adding local concepts | By replacing all other psychology | By ignoring Western research entirely | By studying only one culture forever | Local findings can test and enrich general theories.
+M3#psychology-u15-15-q4@3: How can indigenous psychologies contribute to global psychology? | By testing which ideas generalise and adding local concepts | By replacing Western psychology with local frameworks | By rejecting all research conducted in Western countries | By studying only their own culture, never comparing others | Local findings can test and enrich general theories.
 SA3#psychology-u15-15-q5@3: Evaluate the contribution of indigenous psychologies. | Definition (Kim, Yang and Hwang); Sikolohiyang Pilipino; Chinese concepts; Te Whare Tapa Whā (Durie); relevance and challenge to Western dominance; fragmentation critique; judgement. | Aims ; Examples ; Contribution ; Judgement
 
 ## Globalisation and psychology
@@ -594,6 +594,6 @@ Q: What is identity confusion? | Uncertainty and conflict when local and global 
 M1#psychology-u15-16-q1@1: A group formed across borders around shared interests is a… | Self-selected culture | National culture | Culture-bound syndrome | Collectivist culture | Arnett described self-selected cultures formed by choice around shared interests.
 M2#psychology-u15-16-q2@2: A teenager in a small town follows global music and fashion online while keeping family traditions at home. Arnett would describe this as… | A bicultural identity | Identity confusion only | Marginalisation | Linguistic determinism | Combining local and global elements is bicultural identity.
 TF2#psychology-u15-16-q3@2: Arnett argued globalisation always produces identity confusion. | false | Some young people develop bicultural or self-selected identities instead.
-M3#psychology-u15-16-q4@3: Why may globalisation not make psychology uniform? | Local cultures adapt, and some people resist | All cultures are merging fully | Cultural values never change | Everyone consumes the same media | Adaptation and resistance preserve differences.
+M3#psychology-u15-16-q4@3: Why may globalisation not make psychology uniform? | Local cultures adapt, and some people resist | All cultures are merging into a single culture | Cultural values do not change over time | Everyone now consumes the same global media | Adaptation and resistance preserve differences.
 SA3#psychology-u15-16-q5@3: Evaluate the impact of globalisation on psychological identity. | Arnett (bicultural identity, confusion, self-selected cultures); hybrid identities and biculturalism; reactions; cultural value change (Greenfield); persistence of difference; judgement. | Arnett ; Hybridity ; Change ; Judgement
 `;

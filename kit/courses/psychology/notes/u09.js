@@ -43,7 +43,7 @@ Q: Name three methods of clinical assessment. | Interviews, questionnaires, obse
 M1#psychology-u09-01-q1@1: A plan agreed with someone for staying safe in a crisis is a… | Safety plan | Formulation | Diagnosis | Questionnaire | Safety plans are developed collaboratively.
 M2#psychology-u09-01-q2@2: A psychologist uses an interview, the PHQ-9 and a conversation with a GP (with consent). This shows… | Combining assessment methods | Relying on one source | Diagnostic overshadowing | Exposure therapy | Combining several sources of information gives a fuller and more reliable picture.
 TF2#psychology-u09-01-q3@2: Asking someone about suicidal thoughts increases their risk. | false | Asking does not increase risk and allows support.
-M3#psychology-u09-01-q4@3: Why is cultural humility important in assessment? | Misreading culture can bias how difficulties are interpreted | Culture never affects any assessment | It replaces the need for questionnaires | It removes the need for interviews | Assessment must understand the person's context.
+M3#psychology-u09-01-q4@3: Why is cultural humility important in assessment? | Misreading culture can bias how difficulties are interpreted | It allows clinicians to skip standardised questionnaires | It means clinicians must share the client's background | It removes the need for a full clinical interview | Assessment must understand the person's context.
 SA2#psychology-u09-01-q5@2,3: Explain the aims and methods of clinical assessment and assess good practice. | Aims and collaboration; interviews, questionnaires (PHQ-9, GAD-7), observation, tests, others' information; risk and safety planning; bias and cultural humility. | Aims ; Methods ; Risk ; Evaluation
 M2#psychology-u09-01-q6@1: In the 5 Ps model, what is a precipitating factor? | Something that triggered the current difficulty | Something that keeps the difficulty going | A strength that protects the client | A long-standing vulnerability | Precipitating factors are recent triggers; perpetuating factors maintain problems.
 
@@ -81,7 +81,7 @@ Q: What is reflecting in interviewing? | Repeating back the essence of what some
 M1#psychology-u09-02-q1@1: An interview with set questions asked in a fixed order is… | Structured | Unstructured | Semi-structured | Projective | Structured interviews standardise questions.
 M2#psychology-u09-02-q2@2: A clinician asks "What has been most difficult for you?" and then "Have you lost weight?" This shows… | Combining open and closed questions | Using only closed questions | Reflecting only | Diagnostic overshadowing | Skilled interviewers mix open questions for depth with closed questions for detail.
 TF2#psychology-u09-02-q3@2: Most clinical practice uses semi-structured interviews. | true | They balance consistency with flexibility.
-M3#psychology-u09-02-q4@3: What is a weakness of fully structured interviews in practice? | They can feel impersonal and miss the person's priorities | They always reduce diagnostic reliability | They allow far too much flexibility | They need no training at all to use | Fixed questions may overlook what matters most.
+M3#psychology-u09-02-q4@3: What is a weakness of fully structured interviews in practice? | They can feel impersonal and miss the person's priorities | They reduce the reliability of diagnoses between clinicians | They allow too much flexibility in the questions asked | They need no training for clinicians to use properly | Fixed questions may overlook what matters most.
 SA2#psychology-u09-02-q5@2,3: Compare types of clinical interview and assess their use. | Unstructured, semi-structured and structured (SCID); reliability; core skills; question types; strengths and weaknesses; practice balance. | Types ; Skills ; Evaluation
 
 ## Mental state assessment
@@ -123,9 +123,9 @@ SRC: Semple D. and Smyth R., Oxford Handbook of Psychiatry, 4th edition, Oxford 
 Q: What is the difference between mood and affect in an MSE? | Mood is the person's own description; affect is the clinician's observation of emotional expression.
 Q: Why is an MSE described as a snapshot? | It describes the person at one point in time, unlike the history.
 M1#psychology-u09-03-q1@1: A person's understanding of their own situation is recorded in the MSE as… | Insight | Affect | Orientation | Speech | Insight concerns understanding of one's situation.
-M2#psychology-u09-03-q2@2: A clinician notes that a person speaks very fast and jumps between topics. These observations belong under… | Speech and thought form | Appearance only | Insight | Orientation | Rate and flow relate to speech and thought form.
+M2#psychology-u09-03-q2@2: A clinician notes that a person speaks very fast and jumps between topics. These observations belong under… | Speech and thought form | Appearance and behaviour | Mood and affect | Perception and insight | Rate and flow relate to speech and thought form.
 TF2#psychology-u09-03-q3@2: The MSE uses descriptive, non-judgemental language. | true | Descriptive language aids clear communication.
-M3#psychology-u09-03-q4@3: Why should the MSE be read alongside history? | It captures one moment that context can affect | It replaces all other information | It describes change over many years | It never varies between visits | A snapshot of one moment needs the longer history to be interpreted properly.
+M3#psychology-u09-03-q4@3: Why should the MSE be read alongside history? | It captures one moment that context can affect | It replaces the need for any history taking | It describes how symptoms change over years | It gives the same result at every visit | A snapshot of one moment needs the longer history to be interpreted properly.
 SA2#psychology-u09-03-q5@2,3: Describe the mental state examination and assess its usefulness. | Domains; snapshot vs history; descriptive language example; communication benefits; context, culture and bias limitations. | Domains ; Use ; Evaluation
 
 ## Psychological testing in clinical practice
@@ -163,10 +163,10 @@ SRC: Kroenke K., Spitzer R. L. and Williams J. B. W., "The PHQ-9: validity of a 
 SRC: British Psychological Society, Psychological Testing Centre: test user standards | guidance | 2026
 Q: What are norms in psychological testing? | Scores from a large reference group used to interpret an individual's result.
 Q: Why must test norms suit the person being tested? | Norms from a different age, language or cultural group may give misleading results.
-M1#psychology-u09-04-q1@1: Administering and scoring a test the same way every time is… | Standardisation | Validity | Formulation | Insight | Standardisation means every person takes the test under the same conditions and scoring.
+M1#psychology-u09-04-q1@1: Administering and scoring a test the same way every time is… | Standardisation | Norm referencing | Test reliability | Construct validity | Standardisation means every person takes the test under the same conditions and scoring.
 M2#psychology-u09-04-q2@2: A memory test normed on young adults is used to assess an 85-year-old. The main concern is… | Inappropriate norms | Too much standardisation | High reliability | Excessive validity | Norms must match the person's age group, or the comparison will mislead.
 TF2#psychology-u09-04-q3@2: A PHQ-9 score on its own is a diagnosis of depression. | false | It indicates symptom severity and supports clinical judgement.
-M3#psychology-u09-04-q4@3: Why can psychological tests be biased? | Tests made in one population may not suit others | Tests are completely culture-free | All norms fit everyone equally well | Test scores never vary at all | Development samples shape what tests measure.
+M3#psychology-u09-04-q4@3: Why can psychological tests be biased? | Tests made in one population may not suit others | Tests become less accurate each time they are used | Clinicians score tests differently in each country | Tests measure mood rather than stable abilities | Development samples shape what tests measure.
 SA2#psychology-u09-04-q5@2,3: Explain the use of psychological tests in clinical practice and assess their limits. | Types of tests; reliability, validity, standardisation, norms; PHQ-9 example; tracking change; bias and over-interpretation. | Types ; Principles ; Use ; Evaluation
 
 ## Formulation
@@ -240,11 +240,11 @@ SRC: NHS England, NHS Talking Therapies, for anxiety and depression, Annual repo
 SRC: Beck J. S., Cognitive Behavior Therapy: Basics and Beyond, 3rd edition, Guilford | secondary | 2020
 Q: What is a thought record? | A worksheet for noticing automatic thoughts and examining evidence for and against them.
 Q: What share of referrals finishing treatment in NHS Talking Therapies moved to recovery in 2024–25? | 50.5%.
-M1#psychology-u09-06-q1@1: Testing a belief in a planned real-life situation is a… | Behavioural experiment | Thought record | Free association | Formulation | Behavioural experiments test beliefs directly.
+M1#psychology-u09-06-q1@1: Testing a belief in a planned real-life situation is a… | Behavioural experiment | Graded exposure task | Thought record exercise | Activity scheduling | Behavioural experiments test beliefs directly.
 NUM2#psychology-u09-06-q2@2: What percentage of NHS Talking Therapies referrals finishing treatment moved to recovery in 2024–25? | 50.5 | 0.2 | % | It rose from 50.1% in 2023–24 to 50.5%.
 M2#psychology-u09-06-q3@2: A therapist asks, "What evidence supports the thought that everyone dislikes you? What evidence doesn't?" This is… | Guided discovery | Free association | Unconditional positive regard | Systematic desensitisation | Questioning that leads people to their own conclusions is guided discovery.
 TF2#psychology-u09-06-q4@2: CBT is usually structured and time-limited. | true | It often lasts around 6 to 20 sessions.
-M3#psychology-u09-06-q5@3: Why do critics question CBT's evidence advantage? | Its structured form fits research trials easily | It has never been tested in trials | It always fails to help anyone | Clinical trials never include CBT | Easily tested therapies may be over-represented in evidence.
+M3#psychology-u09-06-q5@3: Why do critics question CBT's evidence advantage? | Its structured form fits research trials easily | Its trials are usually funded by drug companies | Its effects fade quickly once therapy has ended | Its therapists are more experienced than others | Easily tested therapies may be over-represented in evidence.
 SA3#psychology-u09-06-q6@3: Evaluate CBT as a psychological therapy. | Principles; techniques (thought records, experiments, activation, exposure); Butler et al.; NICE; Talking Therapies data 2024–25; critiques; judgement. | Principles ; Techniques ; Evidence ; Judgement
 
 ## Behavioural therapy
@@ -281,7 +281,7 @@ Q: What did the COBRA trial find? | Behavioural activation was no less effective
 M1#psychology-u09-07-q1@1: Reinforcing successive steps towards a target behaviour is called… | Shaping | Flooding | Formulation | Free association | Shaping builds a new behaviour step by step by reinforcing closer and closer attempts.
 M2#psychology-u09-07-q2@2: A man with low mood plans a 10-minute walk each morning and rates his mood afterwards. This uses… | Behavioural activation | Free association | Exposure and response prevention | Token economy | Scheduling rewarding activity is behavioural activation.
 TF2#psychology-u09-07-q3@2: Jacobson et al. (1996) found behavioural activation alone was as effective as full cognitive therapy. | true | Their component analysis supported BA.
-M3#psychology-u09-07-q4@3: Why do critics raise concerns about token economies? | They raise concerns about control and generalisation | They are always unethical in every case | They never change behaviour at all | They are used in every kind of therapy | Behaviour may not transfer beyond the token system.
+M3#psychology-u09-07-q4@3: Why do critics raise concerns about token economies? | They raise concerns about control and generalisation | They rarely change behaviour in practice | They are too expensive for most services | They rely on punishment more than rewards | Behaviour may not transfer beyond the token system.
 SA2#psychology-u09-07-q5@2,3: Explain behavioural therapies and assess their effectiveness. | Conditioning techniques; shaping and token economies; behavioural activation (Jacobson et al., COBRA); cycle example; strengths and critiques. | Techniques ; Activation ; Evidence ; Evaluation
 
 ## Exposure therapy
@@ -318,7 +318,7 @@ Q: What does the inhibitory learning account of exposure propose? | Exposure cre
 M1#psychology-u09-08-q1@1: Gradual exposure paired with relaxation is… | Systematic desensitisation | Flooding | Behavioural activation | Free association | Wolpe paired relaxation with gradual exposure.
 M2#psychology-u09-08-q2@2: A therapist designs exposure so a person's prediction ("I will faint") is clearly disproved. This reflects… | An inhibitory learning approach | Pure habituation only | Free association | Unconditional positive regard | Violating expectations creates new learning.
 TF2#psychology-u09-08-q3@2: Graded exposure involves facing the most feared situation first. | false | It starts with less feared situations and works upwards.
-M3#psychology-u09-08-q4@3: Why might fear return after successful exposure? | The old fear memory remains and can resurface elsewhere | Exposure completely erases old memories | Fear never returns once it has gone | The context of exposure never matters | Inhibitory learning competes with, rather than erases, fear.
+M3#psychology-u09-08-q4@3: Why might fear return after successful exposure? | The old fear memory remains and can resurface elsewhere | Exposure erases the fear memory, so a new fear forms | Fear returns only if exposure sessions were too long | Exposure works only for fears learned in adulthood | Inhibitory learning competes with, rather than erases, fear.
 SA2#psychology-u09-08-q5@2,3: Explain how exposure therapy works and assess its effectiveness. | Forms (graded, systematic desensitisation, flooding, VR); habituation, emotional processing and inhibitory learning (Craske et al.); hierarchy example; effectiveness and drop-out; return of fear. | Forms ; Mechanisms ; Example ; Evaluation
 
 ## Acceptance and commitment therapy (ACT)
@@ -392,7 +392,7 @@ Q: What is the central dialectic in DBT? | Balancing acceptance of the person's 
 M1#psychology-u09-10-q1@1: Skills for getting through a crisis without making it worse are… | Distress tolerance | Emotion regulation | Interpersonal effectiveness | Cognitive defusion | Distress tolerance targets crisis survival.
 M2#psychology-u09-10-q2@2: A therapist says "It makes sense you felt that way" and then helps the client practise a new way to respond. This shows… | DBT's balance of acceptance and change | Free association about the past | Flooding with a feared situation | A token economy for behaviour | Validation plus change reflects the dialectic.
 TF2#psychology-u09-10-q3@2: Standard DBT includes telephone coaching between sessions. | true | Coaching helps people use skills in daily life.
-M3#psychology-u09-10-q4@3: Why may some DBT trials overstate its advantage? | They compared DBT with weaker control treatments | DBT has never been tested | All trials were identical | Controls always outperform DBT | Weak comparisons inflate apparent superiority.
+M3#psychology-u09-10-q4@3: Why may some DBT trials overstate its advantage? | They compared DBT with weaker control treatments | They used samples that were far too large | They measured outcomes for too long afterwards | They included only clients with mild difficulties | Weak comparisons inflate apparent superiority.
 SA2#psychology-u09-10-q5@2,3: Explain DBT and assess the evidence for it. | Origins; structure (individual, group, coaching, team); four modules; acceptance and change; Linehan et al. and later trials; NICE; cost and control group critiques. | Structure ; Skills ; Evidence ; Evaluation
 
 ## Psychodynamic therapy
@@ -429,7 +429,7 @@ Q: What did Shedler (2010) argue? | Psychodynamic therapy has effect sizes compa
 M1#psychology-u09-11-q1@1: Saying whatever comes to mind without censoring is… | Free association | Cognitive defusion | Behavioural activation | Distress tolerance | Free association is a core psychodynamic technique.
 M2#psychology-u09-11-q2@2: A client becomes angry when the therapist is late, and they explore how this echoes feeling abandoned by a parent. This illustrates… | Transference | Countertransference | Exposure | Shaping | Feelings towards the therapist echo past relationships.
 TF2#psychology-u09-11-q3@2: All psychodynamic therapy lasts for many years. | false | Many forms are short-term and focused.
-M3#psychology-u09-11-q4@3: Why is psychodynamic therapy's evidence base smaller than CBT's? | Fewer large trials, and its concepts are hard to measure | It has never been studied in any research | It always performs worse than every CBT | Clinical trials of it have been banned | Fewer trials and measurement issues limit evidence.
+M3#psychology-u09-11-q4@3: Why is psychodynamic therapy's evidence base smaller than CBT's? | Fewer large trials, and its concepts are hard to measure | It has been tested only in case studies, never in trials | It performs worse than CBT in nearly every trial so far | Its therapists refuse to take part in outcome research | Fewer trials and measurement issues limit evidence.
 SA3#psychology-u09-11-q5@3: Evaluate psychodynamic therapy. | Techniques (free association, interpretation, relationship patterns); transference and countertransference; Shedler; NICE; trial numbers, measurement and cost; judgement. | Techniques ; Process ; Evidence ; Judgement
 
 ## Humanistic and person-centred therapy
@@ -504,7 +504,7 @@ Q: What is circular questioning? | Asking family members how they see each other
 M1#psychology-u09-13-q1@1: Therapy that treats difficulties as arising within relationship patterns is… | Systemic therapy | Exposure therapy | Behavioural activation | Psychodynamic therapy | Systemic therapy focuses on relational patterns.
 M2#psychology-u09-13-q2@2: A therapist asks a teenager, "What do you think your mum worries about most when you go quiet?" This is… | Circular questioning | Free association | Cognitive defusion | Shaping | Asking about others' perspectives is circular questioning.
 TF2#psychology-u09-13-q3@2: NICE recommends family intervention for people with psychosis who are in close contact with their families. | true | Family intervention can reduce relapse.
-M3#psychology-u09-13-q4@3: Why has expressed emotion research been criticised? | It can seem to blame families who are under strain | It found no link with relapse at all | It ignores families completely | It was only ever studied in children | Families caring for someone unwell are often under great strain and need support, not blame.
+M3#psychology-u09-13-q4@3: Why has expressed emotion research been criticised? | It can seem to blame families who are under strain | It found no link between family climate and relapse | It ignores the family's role in the course of illness | It has only ever been studied with young children | Families caring for someone unwell are often under great strain and need support, not blame.
 SA2#psychology-u09-13-q5@2,3: Explain family therapy and assess the evidence for family interventions. | Systemic principles; circular questioning; expressed emotion (Butzlaff and Hooley); NICE recommendations; blame critique; engagement. | Principles ; Evidence ; Use ; Evaluation
 
 ## Group therapy
@@ -578,7 +578,7 @@ Q: How does IPT differ from CBT? | IPT focuses on relationships and mood rather 
 M1#psychology-u09-15-q1@1: A significant life change, such as retirement, is in IPT a… | Role transition | Role dispute | Interpersonal deficit | Grief reaction | Major life changes such as retirement are role transitions in IPT.
 M2#psychology-u09-15-q2@2: A woman's low mood began after repeated arguments with her partner about household responsibilities. IPT would focus on… | A role dispute | Grief | Exposure to feared situations | Free association | Conflicts over expectations are role disputes.
 TF2#psychology-u09-15-q3@2: IPT is usually time-limited, often around 12 to 16 sessions. | true | IPT is structured and time-limited.
-M3#psychology-u09-15-q4@3: Why might IPT's effects partly reflect common factors? | Shared factors such as the alliance operate across therapies | IPT has no relationship element at all | Specific techniques never matter at all | Common factors only apply to CBT | Common factors contribute to many therapies' effects.
+M3#psychology-u09-15-q4@3: Why might IPT's effects partly reflect common factors? | Shared factors such as the alliance operate across therapies | IPT has no relationship element, so effects must be specific | Specific techniques explain all of IPT's effects on depression | Common factors explain the effects of CBT but not of IPT | Common factors contribute to many therapies' effects.
 SA2#psychology-u09-15-q5@2,3: Explain interpersonal therapy and assess its effectiveness. | Origins and structure; four problem areas; mood–relationship link; comparison with CBT and psychodynamic; Cuijpers et al.; NICE; availability and common factors. | Structure ; Mechanism ; Evidence ; Evaluation
 
 ## Trauma-focused therapies
@@ -616,7 +616,7 @@ Q: What does trauma-focused CBT aim to change? | The meaning of the trauma, the 
 M1#psychology-u09-16-q1@1: Repeatedly recounting a trauma memory and approaching avoided reminders is… | Prolonged exposure | EMDR | Interpersonal therapy | Free association | Prolonged exposure is a trauma-focused technique.
 M2#psychology-u09-16-q2@2: A survivor of an assault learns to replace "I should have fought back" with a more accurate understanding of what happened. This reflects… | Updating trauma meanings in trauma-focused CBT | Exposure therapy for a spider phobia | Free association about early childhood | Behavioural activation for low mood | Changing the meaning of trauma is central to trauma-focused CBT.
 TF2#psychology-u09-16-q3@2: NICE recommends trauma-focused CBT for adults and children with PTSD. | true | NICE NG116 recommends it.
-M3#psychology-u09-16-q4@3: Why is the role of eye movements in EMDR debated? | Studies question whether they add to recall's effect | EMDR has no effect on PTSD at all | Eye movements are always harmful | EMDR is never used in the NHS | Benefits may come mainly from processing memories.
+M3#psychology-u09-16-q4@3: Why is the role of eye movements in EMDR debated? | Studies question whether they add to recall's effect | Studies show EMDR has no effect on PTSD symptoms | Studies show eye movements make symptoms worse | Studies show EMDR works only for single traumas | Benefits may come mainly from processing memories.
 SA3#psychology-u09-16-q5@3: Evaluate trauma-focused therapies for PTSD. | Trauma-focused CBT (Ehlers and Clark); prolonged exposure; EMDR; Cochrane review (Bisson et al.); NICE; drop-out and complex trauma; EMDR mechanism debate; judgement. | Approaches ; Evidence ; Limits ; Judgement
 
 ## Psychological treatment of depression
@@ -655,7 +655,7 @@ M1#psychology-u09-17-q1@1: Structured self-help materials supported by a practit
 NUM2#psychology-u09-17-q2@2: How many million referrals did NHS Talking Therapies receive in 2024–25? | 1.81 | 0.02 | million | Referrals fell slightly from 1.83 million in 2023–24.
 M2#psychology-u09-17-q3@2: A meta-analysis finds CBT, IPT and psychodynamic therapy produce similar outcomes for depression. This supports… | The importance of common factors | One therapy being best for all | Therapy having no effect | Only medication working | Similar outcomes suggest shared ingredients matter.
 TF2#psychology-u09-17-q4@2: Cuijpers et al. (2008) found large differences between psychotherapies for depression. | false | They found only small differences.
-M3#psychology-u09-17-q5@3: Why does patient choice matter in treating depression? | Preference improves engagement and fit | Choice never affects outcomes | All therapies suit everyone | Patients can't choose | Engagement and fit support better outcomes.
+M3#psychology-u09-17-q5@3: Why does patient choice matter in treating depression? | Preference improves engagement and fit | Choice reduces the cost of treatment | Choice makes all therapies equally effective | Preference has no effect on outcomes | Engagement and fit support better outcomes.
 SA3#psychology-u09-17-q6@3: Evaluate psychological treatments for depression. | NICE options; comparative evidence (Cuijpers et al.); common factors (Wampold); Talking Therapies data 2024–25; stepped care and choice; access inequalities; judgement. | Options ; Evidence ; Services ; Judgement
 
 ## Psychological treatment of anxiety disorders
@@ -698,9 +698,9 @@ Q: Name three principles shared by effective anxiety treatments. | Psychoeducati
 M1#psychology-u09-18-q1@1: A treatment targeting processes shared across several anxiety disorders is… | Transdiagnostic | Disorder-specific | Psychodynamic | Systemic | Transdiagnostic treatments address shared processes.
 M2#psychology-u09-18-q2@2: A person with panic disorder breathes through a straw during therapy to bring on breathlessness. This is… | Interoceptive exposure | Free association | Circular questioning | Behavioural activation | Bringing on bodily sensations is interoceptive exposure.
 TF2#psychology-u09-18-q3@2: Avoiding anxiety-provoking situations reduces anxiety in the long term. | false | Avoidance maintains anxiety.
-M3#psychology-u09-18-q4@3: What limits access to anxiety treatments? | Waiting lists and shortages of trained therapists | Treatments are ineffective | Anxiety can't be treated | Everyone is treated immediately | The limited supply of trained therapists and long waiting lists restrict access.
+M3#psychology-u09-18-q4@3: What limits access to anxiety treatments? | Waiting lists and shortages of trained therapists | Evidence that most anxiety treatments do not work | Rules that allow only medication for anxiety disorders | A lack of demand for psychological therapy for anxiety | The limited supply of trained therapists and long waiting lists restrict access.
 SA3#psychology-u09-18-q5@3: Evaluate psychological treatments for anxiety disorders. | Treatments for GAD, panic, social anxiety, phobias (NICE); shared principles; interoceptive exposure; transdiagnostic approaches; effectiveness, access and relapse; judgement. | Treatments ; Principles ; Access ; Judgement
-M2#psychology-u09-18-q6@1: What is the aim of a CBT thought record? | To identify and challenge unhelpful automatic thoughts | To uncover repressed childhood memories | To change behaviour by reward only | To reduce symptoms with medication | Thought records help clients test their thoughts against evidence.
+M2#psychology-u09-18-q6@1: What is the aim of a CBT thought record? | To identify and challenge unhelpful automatic thoughts | To uncover repressed memories from early childhood | To reward helpful behaviour with tokens or praise | To record how medication affects daily symptoms | Thought records help clients test their thoughts against evidence.
 
 ## Psychological treatment of OCD
 LV: Intermediate · Application
@@ -733,10 +733,10 @@ SRC: Öst L.-G. et al., "Cognitive behavioral treatments of obsessive–compulsi
 SRC: National Institute for Health and Care Excellence, Obsessive-compulsive disorder and body dysmorphic disorder: treatment (CG31) | guidance | 2005
 Q: What is thought–action fusion? | Believing that thinking about something makes it more likely or is morally as bad as doing it.
 Q: What is family accommodation in OCD? | Family members taking part in or enabling a person's rituals.
-M1#psychology-u09-19-q1@1: Facing triggers while resisting compulsions is called… | Exposure and response prevention | Behavioural activation | Free association | Applied relaxation | ERP combines exposure with resisting compulsions.
+M1#psychology-u09-19-q1@1: Facing triggers while resisting compulsions is called… | Exposure and response prevention | Systematic desensitisation | Behavioural activation | Applied relaxation training | ERP combines exposure with resisting compulsions.
 M2#psychology-u09-19-q2@2: A man believes that thinking about a car crash could make one happen to his family. This belief is… | Thought–action fusion | Catastrophic misinterpretation | Conditions of worth | Expressed emotion | Linking thoughts to real-world consequences is thought–action fusion.
 TF2#psychology-u09-19-q3@2: Öst et al. (2015) found ERP and cognitive therapy had similar overall effectiveness for OCD. | true | Both produced large effects.
-M3#psychology-u09-19-q4@3: Why can repeated reassurance maintain OCD? | It works like a compulsion, bringing short-term relief | It always cures OCD completely | It increases exposure to triggers | It has no effect on anxiety at all | Relief from reassurance reinforces the cycle.
+M3#psychology-u09-19-q4@3: Why can repeated reassurance maintain OCD? | It works like a compulsion, bringing short-term relief | It increases exposure to the thoughts that trigger fear | It cures OCD if it is given consistently by family | It has no effect on anxiety in the short or long term | Relief from reassurance reinforces the cycle.
 SA2#psychology-u09-19-q5@2,3: Explain psychological treatments for OCD and assess their effectiveness. | ERP and NICE; cognitive targets (responsibility, threat, certainty, thought–action fusion); Öst et al. evidence; drop-out; family accommodation; severe OCD. | ERP ; Cognitive ; Evidence ; Evaluation
 
 ## Psychological treatment of PTSD
@@ -811,7 +811,7 @@ Q: What are early intervention in psychosis services? | Services that start comp
 M1#psychology-u09-21-q1@1: Services that start treatment quickly after a first episode of psychosis are… | Early intervention in psychosis | Single-session crisis debriefing | Token economies on wards | Group exposure therapy | Early intervention in psychosis services aim to start support quickly after a first episode.
 M2#psychology-u09-21-q2@2: A therapist helps a man explore when his voices are worse and develop coping strategies, without simply arguing against his beliefs. This is… | CBT for psychosis | Free association | Systematic desensitisation | Thought–action fusion | Collaborative exploration and coping reflect CBTp.
 TF2#psychology-u09-21-q3@2: Wykes et al. (2008) found smaller effects of CBT for schizophrenia in better-controlled trials. | true | Rigorous trials showed smaller benefits.
-M3#psychology-u09-21-q4@3: Why do services for psychosis need to address social needs? | Housing, work and relationships affect recovery | Social needs never matter | Therapy alone meets all needs | Medication solves social issues | Recovery depends on wider circumstances such as housing, work and relationships, not only therapy.
+M3#psychology-u09-21-q4@3: Why do services for psychosis need to address social needs? | Housing, work and relationships affect recovery | Social needs matter less than medication adherence | Therapy alone can meet all of a person's needs | Social needs are the responsibility of families | Recovery depends on wider circumstances such as housing, work and relationships, not only therapy.
 SA3#psychology-u09-21-q5@3: Evaluate psychological interventions for psychosis. | CBTp; family intervention; EIP services; Wykes et al.; NICE; modest effects and access; social needs; hearing voices groups; judgement. | Interventions ; Services ; Evidence ; Judgement
 
 ## Relapse prevention
@@ -846,9 +846,9 @@ SRC: Witkiewitz K. and Marlatt G. A., "Relapse prevention for alcohol and drug p
 Q: What is the difference between a lapse and a relapse? | A lapse is a temporary setback; a relapse is a full return of difficulties.
 Q: What did Kuyken et al. (2016) find about MBCT? | It reduced the risk of depressive relapse compared with usual care.
 M1#psychology-u09-22-q1@1: Thinking "I've blown it" after one drink and then drinking heavily is the… | Abstinence violation effect | Thought–action fusion | Universality | Expressed emotion | Marlatt described the abstinence violation effect, where one lapse is treated as total failure.
-M2#psychology-u09-22-q2@2: Near the end of therapy, a client writes down early warning signs and what to do if low mood returns. This is… | A relapse prevention plan | A fear hierarchy | A formulation only | Free association | Planning for warning signs is relapse prevention.
+M2#psychology-u09-22-q2@2: Near the end of therapy, a client writes down early warning signs and what to do if low mood returns. This is… | A relapse prevention plan | A graded fear hierarchy | A case formulation diagram | A safety behaviour list | Planning for warning signs is relapse prevention.
 TF2#psychology-u09-22-q3@2: MBCT is designed for people who have recovered from recurrent depression. | true | It aims to prevent relapse.
-M3#psychology-u09-22-q4@3: Why might relapse prevention plans fail? | Major stressors can overwhelm plans without support | Relapse prevention plans always work | Nobody ever experiences a relapse | Practising the plan is unnecessary | Plans need regular practice and wider support to hold up under major stress.
+M3#psychology-u09-22-q4@3: Why might relapse prevention plans fail? | Major stressors can overwhelm plans without support | Relapse prevention plans rarely cover warning signs | Most clients never experience any relapse at all | Plans are too detailed for most clients to follow | Plans need regular practice and wider support to hold up under major stress.
 SA2#psychology-u09-22-q5@2,3: Explain relapse prevention approaches and assess their effectiveness. | Relapse prevention plans; lapse vs relapse; MBCT (Kuyken et al.); Marlatt's model and abstinence violation effect; limits. | Plans ; MBCT ; Addiction ; Evaluation
 
 ## The therapeutic relationship
@@ -886,7 +886,7 @@ Q: What is a rupture in therapy? | A strain or breakdown in the therapeutic alli
 M1#psychology-u09-23-q1@1: Agreement on goals and tasks plus an emotional bond describes the… | Working alliance | Transference | Formulation | Fear hierarchy | Bordin defined the working alliance this way.
 M2#psychology-u09-23-q2@2: A client seems withdrawn after a therapist sets homework; the therapist asks how the task felt and adapts it. This is… | Repairing a rupture | Free association | Flooding | Shaping | Noticing and discussing strain repairs the alliance.
 TF2#psychology-u09-23-q3@2: Flückiger et al. (2018) found no link between alliance and outcome. | false | They found a consistent moderate association.
-M3#psychology-u09-23-q4@3: Why can't alliance–outcome correlations prove the alliance causes improvement? | Early improvement may strengthen the alliance | Alliance is never measured | Correlations always show causes | Outcomes are never measured | Direction of influence may run both ways.
+M3#psychology-u09-23-q4@3: Why can't alliance–outcome correlations prove the alliance causes improvement? | Early improvement may strengthen the alliance | The alliance is too hard to measure reliably | Correlations always show the direction of cause | Outcomes are rarely measured in therapy studies | Direction of influence may run both ways.
 SA3#psychology-u09-23-q5@3: Evaluate the importance of the therapeutic relationship. | Bordin's alliance; Flückiger et al.; Norcross and Wampold; ruptures and repair; causation; relationship vs techniques; judgement. | Alliance ; Evidence ; Repair ; Judgement
 
 ## Clinical supervision
@@ -926,7 +926,7 @@ Q: Is clinical supervision only for trainees? | No; qualified practitioners use 
 M1#psychology-u09-24-q1@1: The supervision function concerned with the practitioner's well-being is the… | Restorative function | Normative function | Formative function | Evaluative function | Proctor's restorative function supports well-being.
 M2#psychology-u09-24-q2@2: A supervisor reviews a therapist's case notes to check risk has been assessed properly. This mainly serves the… | Normative function | Restorative function | Formative function only | Transference function | Monitoring quality and safety is normative.
 TF2#psychology-u09-24-q3@2: Strong direct evidence shows supervision always improves client outcomes. | false | Direct evidence on client outcomes is limited.
-M3#psychology-u09-24-q4@3: Why is the effect of supervision on clients hard to study? | Its influence on outcomes is indirect and hard to isolate | Supervision sessions are never recorded | Clients always meet the supervisor | Client outcomes are never measured | Supervision works through the therapist, so effects are indirect.
+M3#psychology-u09-24-q4@3: Why is the effect of supervision on clients hard to study? | Its influence on outcomes is indirect and hard to isolate | Supervision sessions are confidential and never recorded | Clients usually meet the supervisor, which confounds results | Client outcomes are rarely measured in routine services | Supervision works through the therapist, so effects are indirect.
 SA2#psychology-u09-24-q5@2,3: Explain the purposes of clinical supervision and assess its contribution. | Definition (Milne); HCPC expectations; Proctor's functions; example; burnout and safety; limited outcome evidence; quality factors. | Purposes ; Functions ; Evaluation
 
 ## Measuring therapy outcomes
@@ -1001,7 +1001,7 @@ Q: What sits at the top of most evidence hierarchies? | Systematic reviews and m
 M1#psychology-u09-26-q1@1: A study that randomly allocates participants to conditions is a… | Randomised controlled trial | Case study | Cross-sectional survey | Expert opinion | Randomly allocating participants to conditions reduces bias in comparing treatments.
 M2#psychology-u09-26-q2@2: A therapist adapts a recommended therapy for a client with several conditions and different cultural expectations, while monitoring progress. This reflects… | Evidence-based practice using expertise | Ignoring the evidence entirely | Rigid guideline following | Free association | Expertise adapts evidence to the individual.
 TF2#psychology-u09-26-q3@2: Evidence-based practice means following guidelines without considering client preferences. | false | Client preferences and expertise are core components.
-M3#psychology-u09-26-q4@3: Why might RCT findings not apply directly to every client? | Trial samples and protocols may differ from everyday practice | RCTs are always biased against therapy | Trials include every type of client | Results never vary between people at all | Selected samples and strict protocols limit how far results generalise to everyday clients.
+M3#psychology-u09-26-q4@3: Why might RCT findings not apply directly to every client? | Trial samples and protocols may differ from everyday practice | RCTs are usually biased against psychological therapies | Trials include every type of client, so effects are diluted | Results from trials apply equally to every individual client | Selected samples and strict protocols limit how far results generalise to everyday clients.
 SA3#psychology-u09-26-q5@3: Evaluate evidence-based practice in psychological therapy. | Sackett and APA definitions; NICE; evidence hierarchies and RCTs; applying group evidence to individuals; critiques; practice-based evidence; judgement. | Model ; Evidence ; Application ; Judgement
 
 ## Ethics in clinical practice
@@ -1075,6 +1075,6 @@ Q: What is a dual relationship? | Having another role with a client, such as fri
 M1#psychology-u09-28-q1@1: A therapist also employing a client in their business is a… | Dual relationship | Boundary crossing that is harmless | Informed consent | Formulation | Holding two roles creates a dual relationship.
 M2#psychology-u09-28-q2@2: At the last session, a client gives their therapist a small handmade card, which the therapist accepts. This is best described as… | A boundary crossing | A boundary violation | A dual relationship | A safeguarding concern | A small, harmless departure is a crossing.
 TF2#psychology-u09-28-q3@2: A sexual relationship with a client can be acceptable if both consent. | false | It is always a boundary violation.
-M3#psychology-u09-28-q4@3: Why can dual relationships be hard to avoid in rural communities? | Practitioners and clients often share local networks | Rural clients never meet anyone | Boundaries don't apply there | Dual relationships are always helpful | Small communities make overlapping roles likely.
+M3#psychology-u09-28-q4@3: Why can dual relationships be hard to avoid in rural communities? | Practitioners and clients often share local networks | Rural practitioners are less well trained in ethics | Professional boundaries apply only in cities | Rural clients prefer to see friends for therapy | Small communities make overlapping roles likely.
 SA2#psychology-u09-28-q5@2,3: Explain professional boundaries and how they protect clients. | Purpose and power imbalance; HCPC; crossings vs violations (Gutheil and Gabbard); dual relationships; digital boundaries; rigidity and community context; supervision. | Purpose ; Types ; Evaluation
 `;

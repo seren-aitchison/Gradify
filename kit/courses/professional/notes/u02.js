@@ -34,10 +34,10 @@ SRC: Doyen S. et al., "Behavioral priming: it's all in the mind, but whose mind?
 SRC: Spielman R. M. et al., Psychology 2e, OpenStax, section 12.1 "What is social psychology?" | secondary | 2020 | https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology
 Q: What is a script? | A schema for a familiar sequence of events, such as eating at a restaurant.
 Q: What is the spotlight effect? | Overestimating how much other people notice us.
-M1#professional-u02-17-q1@1: Overestimating how many people share your opinions is the… | False consensus effect | Spotlight effect | Halo effect | Primacy effect | We assume others think as we do more often than they do.
+M1#professional-u02-17-q1@1: Overestimating how many people share your opinions is the… | False consensus effect | Spotlight effect | Halo effect | Self-serving bias | We assume others think as we do more often than they do.
 M2#professional-u02-17-q2@2: A new employee assumes meetings will start with small talk, then an agenda. Which concept is this? | A script | A self-schema | The spotlight effect | Controlled thinking | Expectations about event sequences are scripts.
 TF2#professional-u02-17-q3@2: Doyen et al. replicated the finding that old-age primes make people walk slowly. | false | Their replication found no effect when experimenters were blind.
-M3#professional-u02-17-q4@3: Why is the "motivated tactician" view more complete than the "cognitive miser" view? | People switch strategy depending on goals | People never use shortcuts | Shortcuts are always wrong | Thinking is always controlled | People choose effortful or quick thinking as needed.
+M3#professional-u02-17-q4@3: Why is the "motivated tactician" view more complete than the "cognitive miser" view? | People switch strategy depending on goals | People always rely on mental shortcuts | Shortcuts lead to errors in all cases | Thinking is always slow and controlled | People choose effortful or quick thinking as needed.
 SA2#professional-u02-17-q5@2,3: Apply social cognition concepts to explain how a teacher forms a first view of a new class. | Schemas and scripts (what classes are like); automatic impressions; heuristics (false consensus); spotlight effect for nervous pupils; controlled thinking when motivated; risk of bias and correction. | Schemas ; Automatic thinking ; Heuristic ; Controlled thinking ; Bias
 
 ## Social perception and impressions
@@ -74,7 +74,7 @@ Q: What is the halo effect? | One positive trait influencing judgements of unrel
 M1#professional-u02-18-q1@1: In Asch's study, which pair of traits changed impressions most? | Warm and cold | Polite and blunt | Tall and short | Fast and slow | Swapping warm for cold changed the whole impression, so they were central traits.
 M2#professional-u02-18-q2@2: An interviewer rates an attractive candidate as more competent with the same CV. This is the… | Halo effect | Primacy effect | Spotlight effect | False consensus effect | Attractiveness spilled over into competence judgements.
 TF2#professional-u02-18-q3@2: In Asch's research, information given first had more influence on impressions. | true | The primacy effect gave early traits more weight.
-M3#professional-u02-18-q4@3: Which is a fair conclusion about teacher expectancy effects? | They are real but usually small | They are always huge | They don't exist | They only affect adults | Reviews suggest small, real effects, larger in some groups.
+M3#professional-u02-18-q4@3: Which is a fair conclusion about teacher expectancy effects? | They are real but usually small | They are large and lasting | They have been fully disproved | They affect only older pupils | Reviews suggest small, real effects, larger in some groups.
 SA3#professional-u02-18-q5@3: Evaluate research into impression formation. | Asch's central traits and primacy: controlled but artificial trait lists; thin slices and face studies: fast but not necessarily accurate; halo effect: robust; Pygmalion: influential but methodological criticism, small effects. | Central traits ; Speed of impressions ; Halo ; Expectancy ; Evaluation
 
 ## Attribution
@@ -112,9 +112,9 @@ SRC: Spielman R. M. et al., Psychology 2e, OpenStax, section 12.1 "What is socia
 Q: What is the difference between internal and external attributions? | Internal explains behaviour by the person; external by the situation.
 Q: What are Weiner's three dimensions? | Locus, stability and controllability.
 M1#professional-u02-19-q1@1: "He failed because he didn't revise" is an attribution to… | Effort | Luck | Task difficulty | Other people | Effort is internal, unstable and controllable.
-M2#professional-u02-19-q2@2: Everyone dislikes a restaurant, Jo always dislikes it, and Jo likes most restaurants. Kelley's model suggests… | An external attribution to the restaurant | An internal attribution to Jo | No attribution is possible | Jo is lying | High consensus, consistency and distinctiveness point to the restaurant.
+M2#professional-u02-19-q2@2: Everyone dislikes a restaurant, Jo always dislikes it, and Jo likes most restaurants. Kelley's model suggests… | An external attribution to the restaurant | An internal attribution to Jo herself | A mixed attribution to Jo and the restaurant | An attribution to chance circumstances | High consensus, consistency and distinctiveness point to the restaurant.
 TF2#professional-u02-19-q3@2: Attributing failure to stable, uncontrollable causes tends to support persistence. | false | Stable, uncontrollable attributions often lead to giving up.
-M3#professional-u02-19-q4@3: Why might attributional retraining help struggling students? | Effort attributions encourage persistence | It raises ability directly | It removes all failure | It blames teachers | Seeing failure as changeable through effort supports trying again.
+M3#professional-u02-19-q4@3: Why might attributional retraining help struggling students? | Effort attributions encourage persistence | Ability attributions raise confidence | External attributions reduce anxiety | Luck attributions protect self-esteem | Seeing failure as changeable through effort supports trying again.
 SA2#professional-u02-19-q5@2,3: Apply attribution theory to explain how a student might react to a poor exam result. | Internal vs external; Kelley's information (others' results, past performance, other subjects); Weiner's locus, stability and controllability; effort vs ability attributions and motivation; retraining. | Internal or external ; Covariation ; Weiner ; Motivation ; Intervention
 
 ## The fundamental attribution error and self-serving bias
@@ -154,7 +154,7 @@ M2#professional-u02-20-q2@2: A student says "I passed because I'm clever" and "I
 TF2#professional-u02-20-q3@2: In Jones and Harris's study, participants ignored the fact that essay positions were assigned. | true | They inferred attitudes despite knowing writers had no choice.
 M3#professional-u02-20-q4@3: Why does Miller's study suggest the FAE is partly learned? | Children in both cultures were similar | Adults in both cultures were identical | Indian adults made more dispositional attributions | Children made no attributions | Cultural differences appeared in adults, not children.
 SA3#professional-u02-20-q5@3: Evaluate the claim that the fundamental attribution error is "fundamental". | Evidence: Jones and Harris, wide replication in Western samples. Cultural variation: Miller, Morris and Peng; Mezulis on self-serving bias. Situational moderators (motivation, information). Conclusion: robust tendency in some cultures, not universal. | Evidence for ; Cultural evidence ; Moderators ; Related biases ; Judgement
-M2#professional-u02-20-q6@1: What is the fundamental attribution error? | Overestimating personality and underestimating the situation in explaining others' behaviour | Blaming the situation for our own successes | Forgetting the cause of an event | Attributing behaviour to luck alone | Observers tend to underweight situational influences on others.
+M2#professional-u02-20-q6@1: What is the fundamental attribution error? | Overestimating personality and underestimating the situation in explaining others' behaviour | Overestimating the situation and underestimating personality in explaining our own failures | Taking credit for our successes while blaming the situation for our failures | Assuming that other people share our own opinions more than they actually do | Observers tend to underweight situational influences on others.
 
 ## Attitude formation
 LV: Introductory · Foundation
@@ -232,7 +232,7 @@ Q: When do fear appeals work best? | When paired with clear, achievable steps to
 M1#professional-u02-22-q1@1: Persuasion based on a celebrity's attractiveness uses the… | Peripheral route | Central route | Covariation model | Mere exposure effect | A speaker's attractiveness is a peripheral cue, not an argument.
 M2#professional-u02-22-q2@2: Students hear a proposal affecting them next year. What most determines whether they're persuaded? | Argument strength | Speaker attractiveness | Number of slides | Background music | High relevance leads to central route processing.
 TF2#professional-u02-22-q3@2: Attitudes changed via the central route tend to last longer. | true | Central route change is more enduring and resistant.
-M3#professional-u02-22-q4@3: Why do two-sided messages work better with opposed audiences? | They anticipate counter-arguments | They are shorter | They use only emotion | They hide the message | Acknowledging opposing views seems fair and pre-empts objections.
+M3#professional-u02-22-q4@3: Why do two-sided messages work better with opposed audiences? | They anticipate counter-arguments | They are shorter and simpler | They rely mainly on emotion | They come from expert sources | Acknowledging opposing views seems fair and pre-empts objections.
 SA2#professional-u02-22-q5@2,3: Apply persuasion research to design a campaign encouraging young adults to get vaccinated. | Central route for motivated audience: strong evidence, relevance; peripheral cues: credible, relatable sources; message: two-sided, repeated; fear with efficacy (clear steps, easy booking); audience factors; evaluate with outcome measures. | Central route ; Peripheral cues ; Message ; Fear and efficacy ; Evaluation
 
 ## Cognitive dissonance
@@ -343,9 +343,9 @@ SRC: Haslam S. A. and Reicher S. D., "Contesting the 'nature' of conformity: wha
 Q: What percentage of Milgram's participants went to 450 volts? | 65% (26 of 40).
 Q: What is the agentic state? | Seeing yourself as acting for an authority, so not responsible for your actions.
 M1#professional-u02-25-q1@1: In Milgram's original study, how many of 40 participants went to 450 V? | 26 | 4 | 14 | 40 | 26 of 40, or 65%, gave the maximum shock.
-M2#professional-u02-25-q2@2: Obedience fell when orders were given by telephone. Which factor explains this? | Reduced presence of authority | Increased legitimacy | A larger group | More money | Authority at a distance has less influence.
+M2#professional-u02-25-q2@2: Obedience fell when orders were given by telephone. Which factor explains this? | Reduced presence of authority | Increased legitimacy of the setting | Greater proximity to the learner | Support from disobedient peers | Authority at a distance has less influence.
 TF2#professional-u02-25-q3@2: Burger's 2009 replication stopped at 150 volts for ethical reasons. | true | Burger stopped at the point where most who continued went to the end.
-M3#professional-u02-25-q4@3: How do Haslam and Reicher reinterpret Milgram's findings? | Participants identified with the science | Participants were sadistic | Orders always worked | Authority played no role | Engaged followership stresses identification with the goals.
+M3#professional-u02-25-q4@3: How do Haslam and Reicher reinterpret Milgram's findings? | Participants identified with the science | Participants were sadistic by nature | Participants were simply following orders | Participants knew the shocks were fake | Engaged followership stresses identification with the goals.
 SA3#professional-u02-25-q5@3: Evaluate Milgram's research into obedience. | Findings and variations; strengths: controlled, replicated (Burger), real-world relevance. Limitations: ethics (Baumrind), internal validity (did participants believe?), sample; explanations: agentic state vs engaged followership. | Findings ; Variations ; Ethics ; Validity ; Explanations
 
 ## Compliance
@@ -608,7 +608,7 @@ SRC: Tajfel H. and Turner J. C., "An integrative theory of intergroup conflict",
 SRC: Haslam S. A. et al., "Social identity, health and well-being: an emerging agenda for applied psychology", Applied Psychology 58(1):1–23 | primary | 2009 | https://doi.org/10.1111/j.1464-0597.2008.00379.x
 Q: What are the three processes in social identity theory? | Social categorisation, social identification and social comparison.
 Q: What is social creativity? | Achieving a positive identity by comparing on a different dimension or with a different group.
-M1#professional-u02-32-q1@1: Tajfel's minimal groups were formed on the basis of… | Preferences for paintings | Football teams | Religion | Family background | Trivial painting preferences created the groups.
+M1#professional-u02-32-q1@1: Tajfel's minimal groups were formed on the basis of… | Preferences for paintings | Supported football teams | School year groups | Family backgrounds | Trivial painting preferences created the groups.
 M2#professional-u02-32-q2@2: Fans of a losing team say "at least our fans are the most loyal". This is… | Social creativity | Individual mobility | Social competition | Deindividuation | Comparing on a new dimension is social creativity.
 TF2#professional-u02-32-q3@2: In minimal groups, boys sometimes preferred maximising difference over maximising their group's total. | true | Relative advantage mattered more than absolute gain.
 M3#professional-u02-32-q4@3: When is social competition most likely? | When status seems illegitimate | When boundaries are permeable | When groups are equal | When members are alone | Perceived illegitimate, unstable status prompts collective challenge.
@@ -647,7 +647,7 @@ Q: What is the meta-contrast principle? | A category becomes salient when differ
 M1#professional-u02-33-q1@1: Self-categorisation theory was developed by… | John Turner and colleagues | Leon Festinger alone | Irving Janis and colleagues | Stanley Milgram alone | Turner et al. extended social identity theory in 1987.
 M2#professional-u02-33-q2@2: A student from Leeds identifies as "Northern" when talking to Londoners, but as "Leeds" when with Mancunians. This shows… | Changing salience | Social loafing | Groupthink | The halo effect | The salient category changes with the comparison.
 TF2#professional-u02-33-q3@2: Abrams et al. found more conformity when confederates were presented as in-group members. | true | People conformed more to fellow psychology students.
-M3#professional-u02-33-q4@3: How does self-categorisation theory explain group polarisation? | Members conform to a more extreme prototype | Members average their views | Groups ignore norms | Polarisation is random | Comparison with out-groups shifts the in-group prototype.
+M3#professional-u02-33-q4@3: How does self-categorisation theory explain group polarisation? | Members conform to a more extreme prototype | Members average their views to a middle point | Members are persuaded by the most expert member | Members shift towards the leader's opinion | Comparison with out-groups shifts the in-group prototype.
 SA3#professional-u02-33-q5@3: Evaluate self-categorisation theory. | Strengths: explains context-dependent identity, conformity (Abrams et al.), polarisation; builds on social identity theory. Limitations: salience hard to predict in advance, lab focus, individual differences in identification. | Theory ; Evidence ; Applications ; Limitations ; Judgement
 
 ## In-groups and out-groups
@@ -684,7 +684,7 @@ Q: What is the black sheep effect? | Judging a badly behaving in-group member mo
 M1#professional-u02-34-q1@1: A group that a person identifies with is their… | In-group | Out-group | Reference class | Control group | The in-group is the group a person sees as "us" and identifies with.
 M2#professional-u02-34-q2@2: A witness struggles to identify a suspect from another ethnic group. Which effect may explain this? | Own-race bias | Black sheep effect | Social loafing | Spotlight effect | Face recognition is better for one's own group.
 TF2#professional-u02-34-q3@2: Brewer argued in-group favouritism is often more about in-group warmth than out-group hate. | true | Favouritism often reflects preference for "us".
-M3#professional-u02-34-q4@3: Why is the own-race bias relevant to the justice system? | Cross-race identifications are less reliable | It makes all witnesses accurate | It only affects children | It improves line-ups | Mistaken cross-race identifications can contribute to wrongful convictions.
+M3#professional-u02-34-q4@3: Why is the own-race bias relevant to the justice system? | Cross-race identifications are less reliable | Same-race identifications are less reliable | Witness confidence predicts accuracy well | Line-ups are fairer for cross-race suspects | Mistaken cross-race identifications can contribute to wrongful convictions.
 SA2#professional-u02-34-q5@2,3: Apply in-group and out-group research to explain tensions between two departments in a company. | Categorisation into "us" and "them"; in-group favouritism (sharing resources); out-group homogeneity ("they're all the same"); black sheep effect; reduce by shared goals and contact. | Categories ; Favouritism ; Homogeneity ; Black sheep ; Solutions
 
 ## Prejudice, stereotyping and discrimination
@@ -761,7 +761,7 @@ Q: What are Allport's four conditions for contact? | Equal status, common goals,
 M1#professional-u02-36-q1@1: In the Robbers Cave study, what reduced hostility between the groups? | Superordinate goals | Contact alone | More competitions | Separating them | Shared goals requiring cooperation reduced hostility.
 M2#professional-u02-36-q2@2: A school pairs pupils from two rival schools to build a project together, with equal roles and teacher support. Which idea is this based on? | The contact hypothesis | Realistic conflict theory | Groupthink | Stereotype threat | Equal-status cooperative contact with support follows Allport.
 TF2#professional-u02-36-q3@2: Pettigrew and Tropp found contact reduced prejudice on average. | true | Their meta-analysis of 515 studies found reduced prejudice.
-M3#professional-u02-36-q4@3: Why do minimal group findings challenge realistic conflict theory? | Bias appeared without competition | Competition caused bias | Groups were large | No bias was found | In-group favouritism occurred without scarce resources.
+M3#professional-u02-36-q4@3: Why do minimal group findings challenge realistic conflict theory? | Bias appeared without competition | Competition was needed to cause bias | Bias disappeared when groups cooperated | Bias appeared only in large groups | In-group favouritism occurred without scarce resources.
 SA3#professional-u02-36-q5@3: Evaluate explanations and solutions for intergroup conflict. | Realistic conflict theory and Robbers Cave: strengths (field setting, superordinate goals), limitations (sample, ethics, 1953 study). Social identity alternative. Contact hypothesis: strong meta-analytic support, conditions matter, extended contact; real-world applications. | Realistic conflict ; Robbers Cave ; Social identity ; Contact ; Judgement
 
 ## Bystander behaviour
@@ -945,7 +945,7 @@ SRC: Sternberg R. J., "A triangular theory of love", Psychological Review 93(2):
 SRC: Gottman J. M. and Levenson R. W., "The timing of divorce: predicting when a couple will divorce over a 14-year period", Journal of Marriage and Family 62(3):737–745 | primary | 2000 | https://doi.org/10.1111/j.1741-3737.2000.00737.x
 Q: What three factors predict commitment in the investment model? | Satisfaction, quality of alternatives and investment size.
 Q: What are the three components of Sternberg's triangular theory? | Intimacy, passion and commitment.
-M1#professional-u02-41-q1@1: Love with intimacy and commitment but little passion is… | Companionate love | Romantic love | Infatuation | Empty love | Intimacy plus commitment is companionate love.
+M1#professional-u02-41-q1@1: Love with intimacy and commitment but little passion is… | Companionate love | Romantic love | Fatuous love | Consummate love | Intimacy plus commitment is companionate love.
 M2#professional-u02-41-q2@2: A person stays in an unhappy relationship because they share a house and friends. Which model explains this best? | Investment model | Matching hypothesis | Triangular theory | Contact hypothesis | Large investments increase commitment despite low satisfaction.
 TF2#professional-u02-41-q3@2: Gottman and Levenson found contempt was a warning sign for divorce. | true | Contempt strongly predicted later divorce.
 M3#professional-u02-41-q4@3: Why might equity theory struggle to explain some relationships? | Partners often don't keep score | Fairness never matters | It ignores costs | It only applies to friends | In close relationships people may not track exchanges.
@@ -985,6 +985,6 @@ Q: What did Masuda and Nisbett find? | Japanese participants attended more to co
 M1#professional-u02-42-q1@1: A culture emphasising group harmony and obligation is described as… | Collectivist | Individualist | WEIRD | Analytic | Collectivism stresses group goals and harmony.
 M2#professional-u02-42-q2@2: A finding from US undergraduates is assumed to apply worldwide. What is the main problem? | WEIRD samples may not generalise | The sample is too diverse | Culture never matters | Students are always typical | WEIRD populations are unusual on many measures.
 TF2#professional-u02-42-q3@2: Cultural dimensions describe every individual in a country. | false | They describe averages; individuals vary widely.
-M3#professional-u02-42-q4@3: How does Bond and Smith's meta-analysis support cultural explanations? | Conformity was higher in collectivist cultures | Conformity was identical everywhere | It studied only one country | It found no conformity | Cross-cultural variation in Asch-type conformity fits cultural values.
+M3#professional-u02-42-q4@3: How does Bond and Smith's meta-analysis support cultural explanations? | Conformity was higher in collectivist cultures | Conformity was higher in individualist cultures | Conformity was the same in all cultures | Conformity rose steadily over the decades | Cross-cultural variation in Asch-type conformity fits cultural values.
 SA3#professional-u02-42-q5@3: Evaluate the claim that social psychology findings are universal. | Evidence of cultural variation (conformity, FAE, self-enhancement, holistic thinking); WEIRD critique (Henrich et al.); within-culture variation; some findings robust across cultures (e.g. in-group bias); need for cross-cultural replication. | Cultural differences ; WEIRD ; Robust findings ; Within-culture variation ; Judgement
 `;

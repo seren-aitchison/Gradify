@@ -37,7 +37,7 @@ Q: What did Marek et al. (2022) find? | Brain-wide association studies need thou
 M1#psychology-u16-01-q1@1: The probability that a study detects a real effect is its… | Statistical power | Reverse inference | Effect size | Reliability coefficient | Statistical power is the chance of detecting a real effect and depends heavily on sample size.
 M2#psychology-u16-01-q2@2: A news story claims "scientists found the love centre" because one region lit up when people saw partners. This relies on… | Reverse inference | Lesion evidence | Brain stimulation | A large sample | Inferring love from activity is reverse inference.
 TF2#psychology-u16-01-q3@2: Button et al. found many neuroscience studies had high statistical power. | false | They found many had low power because of small samples.
-M3#psychology-u16-01-q4@3: Why has research shifted from brain "centres" to networks? | Functions depend on distributed regions working together | Each function has exactly one region | Brain networks don't exist at all | Imaging can't detect any regions | Distributed activity better explains cognition.
+M3#psychology-u16-01-q4@3: Why has research shifted from brain "centres" to networks? | Functions depend on distributed regions working together | Each function is located in exactly one brain region | Imaging methods can no longer detect individual regions | Brain regions do not differ in what they specialise in | Distributed activity better explains cognition.
 SA3#psychology-u16-01-q5@3: Evaluate the contribution of contemporary cognitive neuroscience. | Methods; shift to networks; large projects; power and sample size (Button, Marek); reverse inference (Poldrack); improvements; judgement. | Methods ; Reliability ; Inference ; Judgement
 
 ## Computational psychology
@@ -75,7 +75,7 @@ M1#psychology-u16-02-q1@1: Describing decisions as evidence accumulating until a
 NUM2#psychology-u16-02-q2@2: A participant expects 4 points and receives 10. With a learning rate of 0.5, what is the new expected value? | 7 | 0 | points | Prediction error is 6; 4 + 0.5 × 6 = 7.
 M2#psychology-u16-02-q3@2: A model with many parameters fits one dataset perfectly but predicts new data poorly. This is… | Overfitting | Reverse inference | Statistical power | Implementational explanation | Fitting noise reduces predictive accuracy.
 TF2#psychology-u16-02-q4@2: Dopamine neurons appear to signal reward prediction errors. | true | Schultz et al. linked dopamine to prediction errors.
-M3#psychology-u16-02-q5@3: Why isn't a good model fit proof that a model is correct? | Other models can fit the same data equally well | Models never fit any real data | A good fit always proves truth | Data can never test any model | Model comparison and new predictions are needed.
+M3#psychology-u16-02-q5@3: Why isn't a good model fit proof that a model is correct? | Other models can fit the same data equally well | Good fits are usually caused by measurement error | A model must fit perfectly to be considered correct | Model fit measures reliability rather than validity | Model comparison and new predictions are needed.
 SA3#psychology-u16-02-q6@3: Evaluate the use of computational models in psychology. | Purpose and precision; Marr's levels; reinforcement learning and prediction errors; drift diffusion; worked example; overfitting and model mimicry; simplification; judgement. | Purpose ; Examples ; Limits ; Judgement
 
 ## Computational psychiatry
@@ -109,10 +109,10 @@ SRC: Huys Q. J. M., Maia T. V. and Frank M. J., "Computational psychiatry as a b
 SRC: Montague P. R., Dolan R. J., Friston K. J. and Dayan P., "Computational psychiatry", Trends in Cognitive Sciences 16(1):72–80 | primary | 2012 | https://doi.org/10.1016/j.tics.2011.11.018
 Q: What is computational psychiatry? | Using computational models of learning and decision-making to understand mental health conditions.
 Q: Name one challenge for computational psychiatry. | Poor test–retest reliability of parameters, small samples or limited clinical use.
-M1#psychology-u16-03-q1@1: Consistency of a measure over time is called… | Test–retest reliability | Statistical power | Reverse inference | Overfitting | Reliability over time is test–retest reliability.
+M1#psychology-u16-03-q1@1: Consistency of a measure over time is called… | Test–retest reliability | Internal consistency | Inter-rater reliability | Construct validity | Reliability over time is test–retest reliability.
 M2#psychology-u16-03-q2@2: Researchers model how quickly people update beliefs after rewards and find different patterns among participants with the same diagnosis. This aims at… | More precise subtyping | Reverse inference | Overfitting | Diagnosis by questionnaire only | Differences in model parameters may reveal subgroups within one diagnosis.
 TF2#psychology-u16-03-q3@2: Computational psychiatry is already routinely used to choose treatments in the NHS. | false | Clinical use has not yet been reliably established.
-M3#psychology-u16-03-q4@3: Why do critics warn about reducing distress to model parameters? | Distress is complex and socially shaped | Parameters capture everything | Models are always reliable | Distress has no mechanisms | Social and personal context matter beyond models.
+M3#psychology-u16-03-q4@3: Why do critics warn about reducing distress to model parameters? | Distress is complex and socially shaped | Parameters are too hard to estimate | Models are too unreliable to publish | Distress has no cognitive mechanisms | Social and personal context matter beyond models.
 SA3#psychology-u16-03-q5@3: Evaluate the promise of computational psychiatry. | Aims (Huys et al.); examples (reward learning, predictive processing); subtyping and treatment prediction; reliability and sample limits; reductionism critique; judgement. | Aims ; Examples ; Limits ; Judgement
 
 ## Artificial intelligence and psychology
@@ -147,9 +147,9 @@ SRC: Rumelhart D. E., McClelland J. L. and the PDP Research Group, Parallel Dist
 Q: What is connectionism? | Modelling cognition with networks of simple, interconnected units.
 Q: What did Binz and Schulz (2023) find when testing GPT-3? | It did well on some tasks but failed on small changes to others and lacked directed exploration.
 M1#psychology-u16-04-q1@1: Attributing human feelings and intentions to a chatbot is… | Anthropomorphism | Connectionism | Overfitting | Reverse inference | Anthropomorphism attributes minds to non-humans.
-M2#psychology-u16-04-q2@2: An AI solves a famous logic puzzle but fails when the names and numbers are changed slightly. This suggests… | It may rely on training data, not understanding | It understands the puzzle deeply | It reasons exactly like a human | The puzzle has no correct answer | Fragility to small changes suggests memorisation.
+M2#psychology-u16-04-q2@2: An AI solves a famous logic puzzle but fails when the names and numbers are changed slightly. This suggests… | It may rely on training data, not understanding | It understands the puzzle better than humans do | It reasons in exactly the same way as humans | It was tested on a puzzle with no correct answer | Fragility to small changes suggests memorisation.
 TF2#psychology-u16-04-q3@2: Lake et al. argued human-like intelligence includes learning from few examples. | true | They listed this among key human abilities.
-M3#psychology-u16-04-q4@3: Why is research on trust in AI important for psychology? | People may over-rely on systems they overestimate | AI systems never make mistakes | Trust has no effect on how AI is used | People never use AI in daily life | Over-trust in AI can lead people to accept errors and cause harm.
+M3#psychology-u16-04-q4@3: Why is research on trust in AI important for psychology? | People may over-rely on systems they overestimate | AI systems are always accurate, so trust is irrelevant | Trust in AI has no effect on how people use it | People avoid using AI because they distrust it | Over-trust in AI can lead people to accept errors and cause harm.
 SA3#psychology-u16-04-q5@3: Evaluate the claim that AI systems think like humans. | Shared history (cognitive science, connectionism); testing LLMs (Binz and Schulz); Lake et al.'s criteria; anthropomorphism; benchmarks and training data; trust; judgement. | History ; Testing ; Differences ; Judgement
 
 ## Digital mental health
@@ -183,7 +183,7 @@ SRC: Firth J. et al., "The efficacy of smartphone-based mental health interventi
 SRC: Andersson G. and Titov N., "Advantages and limitations of Internet-based interventions for common mental disorders", World Psychiatry 13(1):4–11 | primary | 2014 | https://doi.org/10.1002/wps.20083
 Q: What is iCBT? | Cognitive behavioural therapy delivered over the internet.
 Q: What did Firth et al. (2017) find? | Smartphone interventions modestly reduced depressive symptoms compared with controls.
-M1#psychology-u16-05-q1@1: A digital programme supported by a practitioner is a… | Guided intervention | Unguided app | Peer forum | Chatbot only | Support from a practitioner alongside the programme makes it a guided intervention.
+M1#psychology-u16-05-q1@1: A digital programme supported by a practitioner is a… | Guided intervention | Unguided self-help app | Moderated peer forum | Automated chatbot | Support from a practitioner alongside the programme makes it a guided intervention.
 M2#psychology-u16-05-q2@2: A student downloads a mood app, uses it daily for a week, then stops. This illustrates the problem of… | Engagement | Overfitting | Reverse inference | Anthropomorphism | Many users stop within weeks, and this drop-off limits real-world benefit.
 TF2#psychology-u16-05-q3@2: Guided iCBT generally has stronger evidence than many unguided apps. | true | Support improves outcomes and engagement.
 M3#psychology-u16-05-q4@3: Why are many mental health apps a concern? | Many are untested and may collect sensitive data | All apps are approved by the NHS | Apps always replace face-to-face therapy | Apps never collect any personal data | Evidence quality and data privacy vary widely between apps in app stores.
@@ -219,10 +219,10 @@ SRC: Orben A. and Przybylski A. K., "The association between adolescent well-bei
 SRC: Haidt J., The Anxious Generation, Penguin Press | secondary | 2024
 Q: What is upward social comparison? | Comparing oneself with people who seem better off.
 Q: What did Orben and Przybylski (2019) find? | The average association between technology use and adolescent well-being was negative but very small.
-M1#psychology-u16-06-q1@1: Testing many reasonable analysis choices to see how results change is… | Specification curve analysis | Reverse inference | Overfitting | Meta-analysis only | This approach shows how results depend on choices.
-M2#psychology-u16-06-q2@2: A teenager feels worse after scrolling through friends' holiday photos. This illustrates… | Upward social comparison | Social support | Anthropomorphism | Reverse inference | Comparing with better-off others can lower mood.
+M1#psychology-u16-06-q1@1: Testing many reasonable analysis choices to see how results change is… | Specification curve analysis | Sensitivity power analysis | Exploratory factor analysis | Random-effects meta-analysis | This approach shows how results depend on choices.
+M2#psychology-u16-06-q2@2: A teenager feels worse after scrolling through friends' holiday photos. This illustrates… | Upward social comparison | Downward social comparison | Fear of missing out | Social support seeking | Comparing with better-off others can lower mood.
 TF2#psychology-u16-06-q3@2: Most social media research uses experimental designs that show causation. | false | Most studies are correlational.
-M3#psychology-u16-06-q4@3: Why may small average effects hide important harms? | Effects may be larger for some people or types of use | Effects are identical for everyone | Averages show every individual effect | Harms never vary | Averages can mask variation across individuals.
+M3#psychology-u16-06-q4@3: Why may small average effects hide important harms? | Effects may be larger for some people or types of use | Effects are the same size for every person studied | Averages show the size of every individual effect | Small effects cannot be detected in large samples | Averages can mask variation across individuals.
 SA3#psychology-u16-06-q5@3: Evaluate research on social media and young people's well-being. | Processes (presentation, comparison, support); Orben and Przybylski; specific risks; correlational designs and self-report; specification curves; policy; judgement. | Processes ; Evidence ; Methods ; Judgement
 
 ## The psychology of technology
@@ -296,7 +296,7 @@ Q: What is automation bias? | The tendency to over-rely on automated suggestions
 M1#psychology-u16-08-q1@1: A cue showing how to use something, such as a "push" label on a door, is a… | Signifier | Dark pattern | Automation bias | Mapping error | Signifiers are cues, such as labels, that show users how to act.
 M2#psychology-u16-08-q2@2: A website makes it easy to subscribe but hides the cancel button several menus deep. This is… | A dark pattern | Good usability | An affordance | Appropriate trust | Hiding cancellation steers users against their interests.
 TF2#psychology-u16-08-q3@2: Norman argued many user errors are caused by poor design. | true | He stressed design that makes correct actions natural.
-M3#psychology-u16-08-q4@3: Why is appropriate trust a design goal for AI systems? | Over-trust and under-trust both cause errors | Users should trust AI completely | Trust doesn't matter | AI never makes errors | Calibrated trust supports good decisions.
+M3#psychology-u16-08-q4@3: Why is appropriate trust a design goal for AI systems? | Over-trust and under-trust both cause errors | Users should trust AI systems completely | Trust has no effect on how people use AI | Under-trust is the only real danger | Calibrated trust supports good decisions.
 SA2#psychology-u16-08-q5@2,3: Explain how psychology informs technology design. | Norman's principles; recognition over recall; dark patterns and biases; regulation; automation bias; designing for appropriate trust. | Design ; Dark patterns ; AI ; Evaluation
 
 ## Neuroeconomics
@@ -332,7 +332,7 @@ Q: What did Sanfey et al. (2003) find? | Unfair offers activated the anterior in
 M1#psychology-u16-09-q1@1: The personal worth someone places on an option is its… | Subjective value | Market price | Expected loss | Prediction error | Subjective value is the personal worth placed on an option, which varies between people.
 M2#psychology-u16-09-q2@2: A responder rejects £2 out of £10, so both players get nothing. Economic rationality would predict… | Accepting the offer | Rejecting the offer | Splitting evenly | Asking for more time | A purely self-interested responder should accept, since any positive amount beats nothing.
 TF2#psychology-u16-09-q3@2: People in the Ultimatum Game usually accept even very unfair offers. | false | People often reject unfair offers.
-M3#psychology-u16-09-q4@3: Why do critics question the value of neuroeconomics? | Brain data rarely change economic predictions | It has no brain data | It ignores choices | It proves people are rational | Critics doubt imaging adds predictive power.
+M3#psychology-u16-09-q4@3: Why do critics question the value of neuroeconomics? | Brain data rarely change economic predictions | It does not collect any brain data at all | It ignores the choices people actually make | It shows that people are fully rational | Critics doubt imaging adds predictive power.
 SA3#psychology-u16-09-q5@3: Evaluate the contribution of neuroeconomics to understanding decision-making. | Aims and valuation regions; Ultimatum Game and Sanfey et al.; emotion and fairness; critiques (prediction, reverse inference, samples); judgement. | Aims ; Findings ; Critiques ; Judgement
 
 ## Behavioural economics
@@ -370,7 +370,7 @@ Q: What did Maier et al. (2022) argue about nudges? | After adjusting for public
 M1#psychology-u16-10-q1@1: Changing how options are presented without restricting them is a… | Nudge | Tax | Ban | Subsidy | Nudges alter choice architecture without banning options or changing incentives much.
 M2#psychology-u16-10-q2@2: More people choose a surgery described as having a "90% survival rate" than one with a "10% mortality rate". This is… | A framing effect | Loss aversion only | A default effect | Anchoring | Identical options described differently change choices.
 TF2#psychology-u16-10-q3@2: Automatic enrolment in workplace pensions is an example of a default nudge. | true | It changed the default to saving.
-M3#psychology-u16-10-q4@3: Why do critics raise ethical concerns about nudges? | They may steer choices without people noticing | They ban many of people's options | They always fail to work at all | They raise taxes on all consumers | Influencing choices covertly raises autonomy concerns.
+M3#psychology-u16-10-q4@3: Why do critics raise ethical concerns about nudges? | They may steer choices without people noticing | They remove many of people's options by law | They rarely change behaviour in practice | They raise costs for all consumers | Influencing choices covertly raises autonomy concerns.
 SA3#psychology-u16-10-q5@3: Evaluate the contribution of behavioural economics to policy. | Prospect theory and loss aversion; framing (Tversky and Kahneman); choice architecture and nudges; meta-analyses (Mertens, Maier); defaults and pensions; ethics; judgement. | Theory ; Framing ; Effectiveness ; Judgement
 
 ## Decision science
@@ -408,7 +408,7 @@ M1#psychology-u16-11-q1@1: Fast, intuitive thinking is described by Kahneman as�
 NUM2#psychology-u16-11-q2@2: Of 1,000 people, 10 have a condition and 9 of them test positive; 89 of the 990 without it also test positive. About what percentage of positive results are true positives? | 9 | 1 | % | 9 out of 98 positives is about 9%.
 M2#psychology-u16-11-q3@2: A doctor misreads a 9% false-positive rate as meaning most positive tests are correct, but understands when the figures are given as counts. This supports… | Using natural frequencies | System 1 thinking | Loss aversion | Framing effects only | Counts make base rates easier to understand.
 TF2#psychology-u16-11-q4@2: Gigerenzer argued simple heuristics are always inaccurate. | false | He argued they can be accurate when they fit the environment.
-M3#psychology-u16-11-q5@3: Why are dual-process models criticised? | Processes may not divide neatly into two systems | They explain everything perfectly | They ignore intuition | They reject deliberation | Thinking may involve more than two systems.
+M3#psychology-u16-11-q5@3: Why are dual-process models criticised? | Processes may not divide neatly into two systems | They explain decision-making perfectly in all cases | They ignore intuition in favour of deliberation | They treat deliberation as always irrational | Thinking may involve more than two systems.
 SA3#psychology-u16-11-q6@3: Evaluate competing views of human rationality in decision-making. | Heuristics and biases; dual-process (Kahneman); ecological rationality (Gigerenzer); debiasing tools; natural frequencies example; critiques; judgement. | Views ; Tools ; Evidence ; Judgement
 
 ## Predictive processing
@@ -443,9 +443,9 @@ SRC: Powers A. R., Mathys C. and Corlett P. R., "Pavlovian conditioning–induce
 Q: What is a prediction error in predictive processing? | A signal sent when sensory input doesn't match the brain's prediction.
 Q: What did Powers et al. (2017) find? | Pairing a light with a tone led some people to hear the tone when only the light appeared.
 M1#psychology-u16-12-q1@1: Friston's proposal that brains minimise surprise is the… | Free-energy principle | Dual-process theory | Prospect theory | Reverse inference | Friston framed perception as minimising free energy.
-M2#psychology-u16-12-q2@2: In a noisy café, you clearly "hear" a friend say your name because you expected it. Predictive processing explains this by… | Strong priors shaping perception | Prediction errors only | Reverse inference | Loss aversion | Expectations dominate when signals are noisy.
+M2#psychology-u16-12-q2@2: In a noisy café, you clearly "hear" a friend say your name because you expected it. Predictive processing explains this by… | Strong priors shaping perception | Large prediction errors alone | Bottom-up feature detection | Selective attention filters | Expectations dominate when signals are noisy.
 TF2#psychology-u16-12-q3@2: In predictive processing, perception is a passive copy of sensory input. | false | Perception is the brain's best guess, shaped by predictions.
-M3#psychology-u16-12-q4@3: Why is predictive processing criticised as hard to falsify? | Its flexibility lets it explain almost any result | It makes no claims about the brain | It has been fully disproved | It only ever explains vision | Very flexible frameworks are hard to test.
+M3#psychology-u16-12-q4@3: Why is predictive processing criticised as hard to falsify? | Its flexibility lets it explain almost any result | It makes no testable claims about the brain | It has been disproved by brain imaging studies | It explains vision but not other senses | Very flexible frameworks are hard to test.
 SA3#psychology-u16-12-q5@3: Evaluate predictive processing as an account of perception. | Predictions and errors (Clark); free-energy principle (Friston); precision weighting; expectation effects; hallucinations (Powers et al.); falsifiability and mechanisms; judgement. | Framework ; Evidence ; Critiques ; Judgement
 
 ## Embodied cognition
@@ -482,7 +482,7 @@ Q: What did Wagenmakers et al. (2016) find? | A large registered replication fou
 M1#psychology-u16-13-q1@1: The idea that facial expressions influence how we feel is the… | Facial feedback hypothesis | Free-energy principle | Prospect theory | Dual-process theory | Expressions feeding back into emotion is facial feedback.
 M2#psychology-u16-13-q2@2: Reading the word "grasp" activates parts of the brain involved in hand movement. This supports… | Grounded cognition | Abstract symbol processing only | Reverse inference | Loss aversion | Motor activation during reading supports grounding.
 TF2#psychology-u16-13-q3@2: The Many Smiles Collaboration found robust support for the pen-in-mouth technique. | false | It found some support for facial feedback, but not robustly for the pen method.
-M3#psychology-u16-13-q4@3: Why is replication important for embodiment research? | Some striking findings have failed large replications | Replication always confirms findings | Embodiment has never been tested | Small studies are most reliable | Distinguishing robust and fragile claims needs replication.
+M3#psychology-u16-13-q4@3: Why is replication important for embodiment research? | Some striking findings have failed large replications | Replications always confirm embodiment findings | Embodiment has never been tested in experiments | Small studies give the most reliable estimates | Distinguishing robust and fragile claims needs replication.
 SA3#psychology-u16-13-q5@3: Evaluate the evidence for embodied cognition. | Grounded cognition (Barsalou); neuroimaging; facial feedback and its replications (Wagenmakers, Many Smiles); priming failures; vagueness; judgement. | Theory ; Evidence ; Replication ; Judgement
 
 ## Bayesian cognition
@@ -519,7 +519,7 @@ Q: What did Ernst and Banks (2002) find? | People combined vision and touch cues
 M1#psychology-u16-14-q1@1: A belief held before new evidence is the… | Prior | Posterior | Likelihood | Prediction error | A prior is the belief held before new evidence is taken into account.
 M2#psychology-u16-14-q2@2: When a room is dark, a person relies more on touch than sight to judge an object's size. This fits… | Reliability-weighted cue combination | Base-rate neglect in judgement | Loss aversion in choice | Reverse inference from imaging | Bayesian cue combination predicts that more reliable cues get more weight.
 TF2#psychology-u16-14-q3@2: Bowers and Davis argued Bayesian models can be fitted after the fact to explain almost any data. | true | They called these just-so stories.
-M3#psychology-u16-14-q4@3: Why does base-rate neglect challenge Bayesian accounts? | People often ignore priors in probability problems | People always use priors perfectly | Base rates don't exist in real life | Bayesian models ignore priors entirely | Systematic neglect departs from Bayesian updating.
+M3#psychology-u16-14-q4@3: Why does base-rate neglect challenge Bayesian accounts? | People often ignore priors in probability problems | People always weigh priors and evidence correctly | Base rates are rarely available in real problems | Bayesian models ignore prior probabilities | Systematic neglect departs from Bayesian updating.
 SA3#psychology-u16-14-q5@3: Evaluate Bayesian models of cognition. | Priors, likelihoods, posteriors; Bayesian brain (Knill and Pouget); cue combination (Ernst and Banks); learning (Tenenbaum); just-so stories (Bowers and Davis); base-rate neglect; judgement. | Theory ; Evidence ; Critiques ; Judgement
 
 ## Network approaches to mental health
@@ -555,7 +555,7 @@ SRC: Forbes M. K. et al., "Evidence that psychopathology symptom networks have l
 Q: What does network theory say about mental disorders? | They are systems of symptoms that directly influence each other.
 Q: What is a bridge symptom? | A symptom linking clusters of symptoms from different conditions.
 M1#psychology-u16-15-q1@1: How strongly a symptom is connected within a network is its… | Centrality | Prior | Heritability | Precision | Central symptoms have many strong connections.
-M2#psychology-u16-15-q2@2: Poor sleep leads to tiredness, which leads to low mood, which worsens sleep. A network approach sees this as… | Symptoms maintaining each other | A single hidden cause | Reverse inference | Loss aversion | Mutually reinforcing symptoms form a network.
+M2#psychology-u16-15-q2@2: Poor sleep leads to tiredness, which leads to low mood, which worsens sleep. A network approach sees this as… | Symptoms maintaining each other | A single hidden common cause | Three separate disorders | Random symptom fluctuation | Mutually reinforcing symptoms form a network.
 TF2#psychology-u16-15-q3@2: Forbes et al. (2017) found symptom networks replicated perfectly across samples. | false | They found networks often differed between samples.
 M3#psychology-u16-15-q4@3: Why can't most network analyses show causal direction? | They often use cross-sectional data | They always use experiments | Symptoms never change | Networks have no edges | Associations at one time don't show what causes what.
 SA3#psychology-u16-15-q5@3: Evaluate network approaches to mental health. | Common-cause vs network models; Borsboom; nodes, edges, centrality, bridges; comorbidity; replicability (Forbes et al.); cross-sectional limits; clinical use; judgement. | Theory ; Methods ; Critiques ; Judgement
@@ -592,9 +592,9 @@ SRC: Glaser R. and Kiecolt-Glaser J. K., "Stress-induced immune dysfunction: imp
 Q: What is psychoneuroimmunology? | The study of how psychological processes, the nervous system and the immune system interact.
 Q: What did Kiecolt-Glaser et al. (1995) find? | Wounds healed more slowly in dementia caregivers than in matched controls.
 M1#psychology-u16-16-q1@1: A pattern in which more stress produces a larger effect is called… | Dose-response | Centrality | Precision weighting | Cue combination | A dose-response pattern means more exposure produces a larger effect.
-M2#psychology-u16-16-q2@2: Students' wounds heal more slowly during exam periods than during holidays. PNI explains this through… | Stress affecting immune function | Loss aversion | Reverse inference | Ecological rationality | Stress hormones such as cortisol can suppress immune processes and slow healing.
+M2#psychology-u16-16-q2@2: Students' wounds heal more slowly during exam periods than during holidays. PNI explains this through… | Stress affecting immune function | Poor diet slowing tissue repair | Lack of sleep raising blood pressure | Exam anxiety causing infection | Stress hormones such as cortisol can suppress immune processes and slow healing.
 TF2#psychology-u16-16-q3@2: Cohen et al. (1991) deliberately exposed volunteers to cold viruses. | true | Controlled exposure allowed stronger inference.
-M3#psychology-u16-16-q4@3: Why are caregiver studies weaker than Cohen et al.'s study? | Naturally stressed groups may differ in other ways | Caregivers are never actually stressed | They used deliberate virus exposure | They had no comparison group at all | Confounds such as sleep or age may contribute.
+M3#psychology-u16-16-q4@3: Why are caregiver studies weaker than Cohen et al.'s study? | Naturally stressed groups may differ in other ways | Caregivers report too little stress to compare | They deliberately exposed people to a virus | They had no comparison group of non-carers | Confounds such as sleep or age may contribute.
 SA2#psychology-u16-16-q5@2,3: Explain how stress may affect the immune system and assess the evidence. | Stress systems and immunity; Glaser and Kiecolt-Glaser; wound healing; Cohen et al.; experimental vs naturalistic; behavioural pathways; modest effects. | Mechanisms ; Studies ; Evaluation
 
 ## Behavioural genetics
@@ -630,9 +630,9 @@ Q: What is missing heritability? | The gap between twin-based heritability estim
 Q: What did Polderman et al. (2015) find? | An average heritability of about 49% across 17,804 traits.
 M1#psychology-u16-17-q1@1: A combined estimate of many genetic variants' effects on a trait is a… | Polygenic score | Heritability estimate | Concordance rate | Centrality index | Polygenic scores add up many small effects.
 NUM2#psychology-u16-17-q2@2: According to Polderman et al. (2015), what was the average heritability (%) across traits in twin studies? | 49 | 1 | % | Across 17,804 traits, average heritability was about 49%.
-M2#psychology-u16-17-q3@2: A trait is 60% heritable in a population. A student concludes it is 60% caused by genes in each person. This is… | A misinterpretation of heritability | A correct interpretation | Missing heritability | A polygenic score | Heritability describes population variation, not individuals.
+M2#psychology-u16-17-q3@2: A trait is 60% heritable in a population. A student concludes it is 60% caused by genes in each person. This is… | A misinterpretation of heritability | A correct interpretation of heritability | An example of missing heritability | An estimate of shared environment | Heritability describes population variation, not individuals.
 TF2#psychology-u16-17-q4@2: Turkheimer et al. found the heritability of IQ was lower in low-SES families. | true | Environment shaped how much genetic variation mattered.
-M3#psychology-u16-17-q5@3: Why doesn't high heritability mean a trait can't change? | Environments can still shift the trait for everyone | Heritable traits are fixed for life | Genes determine everything about us | The environment never matters at all | Height is heritable but has risen with nutrition.
+M3#psychology-u16-17-q5@3: Why doesn't high heritability mean a trait can't change? | Environments can still shift the trait for everyone | Heritable traits are fixed for life once they appear | Genes determine the trait in each individual person | Heritability is the same in every population studied | Height is heritable but has risen with nutrition.
 SA3#psychology-u16-17-q6@3: Evaluate what behavioural genetics can tell us about behaviour. | Heritability and twin studies (Polderman); polygenic scores and missing heritability (Plomin and von Stumm); Turkheimer; misinterpretations; ethics; judgement. | Heritability ; Genomics ; Misunderstandings ; Judgement
 
 ## Epigenetics and behaviour
@@ -668,7 +668,7 @@ Q: What did Weaver et al. (2004) find? | Rat pups receiving more maternal care h
 M1#psychology-u16-18-q1@1: Changes in gene expression without changes to the DNA sequence are studied in… | Epigenetics | Heritability | Polygenic scoring | Predictive processing | Epigenetics concerns gene expression, not sequence.
 M2#psychology-u16-18-q2@2: Cross-fostered rat pups show stress responses matching their foster mother's care, not their birth mother's. This suggests… | Caregiving shaped gene expression | Genes alone determined behaviour | No epigenetic effect | Inheritance through DNA sequence | The stress response followed the foster mother's caregiving, not the birth mother's genes.
 TF2#psychology-u16-18-q3@2: Epigenetic marks measured in blood always reflect those in the brain. | false | Epigenetic patterns differ between tissues.
-M3#psychology-u16-18-q4@3: Why are popular claims about inherited trauma criticised? | Human evidence for transgenerational effects is limited | It has been proven in all families | Epigenetics doesn't exist at all | Epigenetic marks are never reset at all | Popular claims about inherited trauma often outrun the current human evidence.
+M3#psychology-u16-18-q4@3: Why are popular claims about inherited trauma criticised? | Human evidence for transgenerational effects is limited | It has been shown in large studies of many families | Epigenetic changes cannot occur in humans at all | Epigenetic marks are never passed on in any species | Popular claims about inherited trauma often outrun the current human evidence.
 SA3#psychology-u16-18-q5@3: Evaluate the evidence that experience shapes behaviour through epigenetics. | Mechanisms; Weaver et al.; Dutch Hunger Winter (Heijmans et al.); transgenerational claims; tissue and correlational limits; nature–nurture; judgement. | Mechanisms ; Evidence ; Inheritance ; Judgement
 
 ## Open science and the replication crisis
@@ -708,7 +708,7 @@ M1#psychology-u16-19-q1@1: Recording hypotheses and analysis plans before collec
 NUM2#psychology-u16-19-q2@2: In the Open Science Collaboration (2015), what percentage of replications produced significant results? | 36 | 1 | % | 36% compared with 97% of the original studies.
 M2#psychology-u16-19-q3@2: A researcher keeps adding participants and testing until p falls below .05, then stops. This is… | A questionable research practice | Preregistration of analyses | A Registered Report | A direct replication | Optional stopping inflates false positives.
 TF2#psychology-u16-19-q4@2: Camerer et al. (2018) found all 21 Nature and Science experiments replicated. | false | Significant effects were found in 13 of 21.
-M3#psychology-u16-19-q5@3: Why might some replication failures not mean the original was false? | Differences in context or methods may matter | Replications are always flawed | Originals are always right | Context never matters | Hidden moderators, such as differences in context or samples, can change results.
+M3#psychology-u16-19-q5@3: Why might some replication failures not mean the original was false? | Differences in context or methods may matter | Replication studies are always badly designed | Original studies are always more rigorous | Larger samples always give smaller effects | Hidden moderators, such as differences in context or samples, can change results.
 SA3#psychology-u16-19-q6@3: Evaluate the replication crisis and the open science response. | OSC (2015) and Camerer et al. (2018); QRPs (Simmons et al.); publication bias and small samples; preregistration, Registered Reports, data sharing (Munafò); context debate; judgement. | Evidence ; Causes ; Reforms ; Judgement
 
 ## Current debates in psychology
@@ -745,7 +745,7 @@ Q: What do calls to decolonise psychology argue? | Western theories and methods 
 M1#psychology-u16-20-q1@1: Describing difficulties along continuous spectra rather than categories is a… | Dimensional model | Categorical model | Registered Report | Polygenic score | Dimensional models describe difficulties along continua rather than as categories.
 M2#psychology-u16-20-q2@2: Two people diagnosed with the same condition share only one symptom. This illustrates… | Heterogeneity | Comorbidity | Preregistration | Loss aversion | Different symptom profiles within a diagnosis show heterogeneity.
 TF2#psychology-u16-20-q3@2: RDoC studies dimensions such as threat and reward across levels from genes to behaviour. | true | Insel et al. proposed this research framework.
-M3#psychology-u16-20-q4@3: Why has the replication crisis encouraged caution in psychology-based policy? | Fragile findings may not hold up in practice | All findings are robust | Policy never uses psychology | Replication has no relevance | Unreliable evidence can lead to ineffective policy.
+M3#psychology-u16-20-q4@3: Why has the replication crisis encouraged caution in psychology-based policy? | Fragile findings may not hold up in practice | Policymakers no longer use psychological research | Replication matters only for laboratory studies | All policy-relevant findings have now replicated | Unreliable evidence can lead to ineffective policy.
 SA3#psychology-u16-20-q5@3: Evaluate key debates in contemporary psychology. | Diagnostic classification (DSM/ICD, RDoC, HiTOP); WEIRD and decolonising critiques; psychology in policy; replication; judgement. | Classification ; Representation ; Policy ; Judgement
 
 ## Future directions
@@ -785,6 +785,6 @@ Q: What are passive data? | Data collected automatically from devices without ac
 M1#psychology-u16-21-q1@1: Large collaborations running the same study across many sites are called… | Big team science | Precision psychiatry | Registered Reports | Reverse inference | Big team science pools sites and samples.
 M2#psychology-u16-21-q2@2: A study runs the same experiment in 40 countries to test whether an effect generalises. This illustrates… | Big team science | Reverse inference | Overfitting | Cognitive offloading | Multi-site studies test generalisability.
 TF2#psychology-u16-21-q3@2: Passive data collection from phones raises no ethical concerns. | false | It raises privacy, consent and bias concerns.
-M3#psychology-u16-21-q4@3: Why might big team science risk inequality? | Resources may concentrate in wealthy institutions | It always includes everyone equally | It has no costs | It uses tiny samples | Funding and leadership can remain unequal.
+M3#psychology-u16-21-q4@3: Why might big team science risk inequality? | Resources may concentrate in wealthy institutions | It always includes every country equally | It reduces the sample sizes of studies | It has fewer authors than small studies | Funding and leadership can remain unequal.
 SA3#psychology-u16-21-q5@3: Evaluate the opportunities and risks of future directions in psychology. | Emerging directions; big team science (PSA, Many Labs); computational and AI methods; precision approaches; passive data ethics; equity; judgement. | Directions ; Collaboration ; Ethics ; Judgement
 `;

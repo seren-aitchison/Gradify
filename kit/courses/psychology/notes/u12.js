@@ -34,9 +34,9 @@ SRC: Williams G. C., Adaptation and Natural Selection, Princeton University Pres
 Q: What is an adaptation? | An inherited trait shaped by natural selection because it solved an ancestral problem of survival or reproduction.
 Q: What is an exaptation? | A trait that evolved for one function and was later co-opted for another.
 M1#psychology-u12-01-q1@1: The whiteness of bones is an example of a… | By-product | Adaptation | Exaptation | Mismatch | Colour is a side effect of calcium's use.
-M2#psychology-u12-01-q2@2: A preference for sugary food now contributes to obesity. This illustrates… | Evolutionary mismatch | Exaptation | A just-so story | Noise | An ancestral preference misfits a modern environment.
+M2#psychology-u12-01-q2@2: A preference for sugary food now contributes to obesity. This illustrates… | Evolutionary mismatch | Exaptation of a trait | A just-so story | Frequency-dependent selection | An ancestral preference misfits a modern environment.
 TF2#psychology-u12-01-q3@2: Gould and Lewontin warned against untested adaptive explanations. | true | They criticised "just-so stories".
-M3#psychology-u12-01-q4@3: What counts as evidence of special design? | Efficient, reliable problem-solving | Any plausible story at all | A trait being common | A trait being recent | Williams set criteria of efficient, economical, reliable design.
+M3#psychology-u12-01-q4@3: What counts as evidence of special design? | Efficient, reliable problem-solving | A plausible origin story for the trait | The trait being common in a population | The trait having evolved very recently | Williams set criteria of efficient, economical, reliable design.
 SA2#psychology-u12-01-q5@2,3: Explain how evolutionary psychologists decide whether a trait is an adaptation. | Definition; by-products, exaptations, noise; special design criteria (Williams); universality, development, comparative evidence; just-so stories (Gould and Lewontin); mismatch. | Definition ; Alternatives ; Criteria ; Critique
 
 ## Natural selection
@@ -72,7 +72,7 @@ Q: What does fitness mean in evolutionary biology? | Reproductive success, the n
 M1#psychology-u12-02-q1@1: Who published On the Origin of Species in 1859? | Charles Darwin | Gregor Mendel | Alfred Russel Wallace | Richard Dawkins | Charles Darwin published On the Origin of Species in 1859.
 M2#psychology-u12-02-q2@2: Dark moths became more common when tree bark was darkened by soot. This shows… | Natural selection | Sexual selection | Genetic drift only | Cultural evolution | Birds ate more pale moths on dark bark, so dark moths survived and reproduced more.
 TF2#psychology-u12-02-q3@2: Natural selection plans ahead for future environments. | false | Selection has no foresight.
-M3#psychology-u12-02-q4@3: Why doesn't natural selection produce perfect organisms? | Variation and trade-offs limit it | It aims for perfection | Genes never vary at all | Environments never change | Selection is constrained by variation, trade-offs and time lags.
+M3#psychology-u12-02-q4@3: Why doesn't natural selection produce perfect organisms? | Variation and trade-offs limit it | It works too quickly to be precise | It selects for traits at random | It acts only on whole species | Selection is constrained by variation, trade-offs and time lags.
 SA2#psychology-u12-02-q5@2,3: Explain natural selection and how it can shape behaviour. | Conditions (variation, inheritance, differential reproduction); modern synthesis and fitness; peppered moth example; behaviour (heritability, fitness effects); limits (trade-offs, lags, no foresight). | Conditions ; Fitness ; Example ; Behaviour
 
 ## Sexual selection
@@ -109,7 +109,7 @@ Q: What does parental investment theory predict? | The sex investing more in off
 M1#psychology-u12-03-q1@1: Male deer fighting with antlers is an example of… | Intrasexual selection | Intersexual selection | Kin selection | Natural selection of food | Competition within one sex is intrasexual.
 M2#psychology-u12-03-q2@2: In some seahorses males carry the young and females compete for them. This supports… | Parental investment theory | Social role theory only | Kin selection | Group selection | Role reversal fits investment differences.
 TF2#psychology-u12-03-q3@2: Buss found both sexes rated kindness among the most important mate qualities. | true | Kindness and intelligence ranked highly for both.
-M3#psychology-u12-03-q4@3: Why does social role theory challenge evolutionary accounts of preferences? | Sex differences shrink in gender-equal societies | Preferences are identical everywhere | It denies culture | It supports Buss fully | Variation with gender equality suggests social influence.
+M3#psychology-u12-03-q4@3: Why does social role theory challenge evolutionary accounts of preferences? | Sex differences shrink in gender-equal societies | Sex differences grow in gender-equal societies | Preferences are the same in every culture | Preferences change only through genetic drift | Variation with gender equality suggests social influence.
 SA3#psychology-u12-03-q5@3: Evaluate evolutionary explanations of human mate preferences. | Sexual selection types; parental investment (Trivers); Buss's 37 cultures; strengths: cross-cultural consistency; limitations: social role theory (Eagly and Wood), stated vs actual choices, heteronormative samples; interaction. | Theory ; Evidence ; Alternatives ; Limitations ; Judgement
 
 ## Evolution of cognition
@@ -145,7 +145,7 @@ SRC: Tooby J. and Cosmides L., "The psychological foundations of culture", in Ba
 Q: What is the EEA? | The ancestral environment in which human adaptations evolved.
 Q: What did Cosmides find with the Wason task? | People reason much better when rules are framed as social contracts.
 M1#psychology-u12-04-q1@1: Tooby and Cosmides compared the mind to a… | Swiss army knife | Blank slate | Computer only | Telephone exchange | Many specialised tools, each for a problem.
-M2#psychology-u12-04-q2@2: People easily spot who broke the rule "If you borrow the car, you must fill the tank". Cosmides would explain this by… | A cheater-detection mechanism | General logic only | Random guessing | Cultural gadgets only | Social contract framing activates cheater detection.
+M2#psychology-u12-04-q2@2: People easily spot who broke the rule "If you borrow the car, you must fill the tank". Cosmides would explain this by… | A cheater-detection mechanism | General-purpose logical reasoning | Familiarity with the specific rule | A confirmation bias in reasoning | Social contract framing activates cheater detection.
 TF2#psychology-u12-04-q3@2: Heyes argued imitation and mind-reading may be culturally learned "cognitive gadgets". | true | She argued culture shapes these capacities.
 M3#psychology-u12-04-q4@3: What is the main criticism of strong modularity? | Human cognition is highly flexible | Modules are proven everywhere | The mind has no structure | Culture has no role | Flexibility and general learning challenge many specialised modules.
 SA3#psychology-u12-04-q5@3: Evaluate evolutionary explanations of human cognition. | Evolved mechanisms and modularity (Tooby and Cosmides); evidence (cheater detection, fears, faces); critiques (Cheng and Holyoak, flexibility, Heyes's gadgets); mixed view. | Theory ; Evidence ; Critiques ; Alternatives ; Judgement
@@ -223,7 +223,7 @@ M1#psychology-u12-06-q1@1: Fitness gained by helping relatives reproduce is… |
 NUM2#psychology-u12-06-q2@2: Using Hamilton's rule, if r = 0.5 and B = 4 offspring, what is the maximum cost C (in offspring) for helping to be favoured? | 2 | 0 | offspring | rB = 0.5 × 4 = 2, so helping is favoured if C is less than 2.
 M2#psychology-u12-06-q3@2: Squirrels give alarm calls mostly when relatives are nearby. This supports… | Kin selection | Group selection | Sexual selection | Mismatch | Costly alarm calls benefit nearby relatives, which fits kin selection.
 TF2#psychology-u12-06-q4@3: Kin selection requires animals to consciously calculate relatedness. | false | Selection shapes tendencies without calculation.
-M3#psychology-u12-06-q5@3: Why do adoptive families challenge purely genetic explanations of care? | Strong care occurs without relatedness | Adoptive parents don't care | Genes explain all care | Adoption is rare | Care without genetic ties shows other influences.
+M3#psychology-u12-06-q5@3: Why do adoptive families challenge purely genetic explanations of care? | Strong care occurs without relatedness | Adoptive parents provide less care | Genes explain all differences in care | Adoptive families are too rare to study | Care without genetic ties shows other influences.
 SA2#psychology-u12-06-q6@2,3: Explain kin selection and evaluate its application to humans. | Inclusive fitness; Hamilton's rule with example; animal evidence (Sherman); human evidence (Burnstein et al., inheritance); critiques (culture, adoption, step-families). | Theory ; Rule ; Evidence ; Evaluation
 
 ## Reciprocal altruism
@@ -295,9 +295,9 @@ SRC: Herrmann B., Thöni C. and Gächter S., "Antisocial punishment across socie
 Q: What is tit-for-tat? | Cooperate first, then copy the partner's previous move.
 Q: What is indirect reciprocity? | Helping those who have helped others, sustained by reputation.
 M1#psychology-u12-08-q1@1: Who ran computer tournaments showing tit-for-tat's success? | Robert Axelrod | Ernst Fehr | Martin Nowak | Robert Trivers | Axelrod reported his tournaments in 1984.
-M2#psychology-u12-08-q2@2: In a public goods game, contributions stay high only when players can fine free riders. This shows… | Costly punishment sustains cooperation | Kin selection | Tit-for-tat fails | Reputation is irrelevant | Punishment option maintained contributions.
+M2#psychology-u12-08-q2@2: In a public goods game, contributions stay high only when players can fine free riders. This shows… | Costly punishment sustains cooperation | Kin selection sustains cooperation | Reciprocal altruism sustains cooperation | Reputation alone sustains cooperation | Punishment option maintained contributions.
 TF2#psychology-u12-08-q3@2: Herrmann et al. found willingness to punish varied between societies. | true | Cross-cultural variation in punishment was large.
-M3#psychology-u12-08-q4@3: Why is cultural group selection proposed? | To explain cooperation among strangers | To explain kin helping only | To deny any role for culture | To explain sexual selection | Norms spreading between groups may explain large-scale cooperation.
+M3#psychology-u12-08-q4@3: Why is cultural group selection proposed? | To explain cooperation among strangers | To explain helping among close kin only | To explain competition between individuals | To explain the evolution of sexual selection | Norms spreading between groups may explain large-scale cooperation.
 SA3#psychology-u12-08-q5@3: Evaluate explanations of human cooperation. | Prisoner's Dilemma and tit-for-tat (Axelrod); indirect reciprocity and reputation; costly punishment (Fehr and Gächter); cross-cultural variation (Herrmann et al.); cultural group selection debate; institutions. | Game theory ; Reputation ; Punishment ; Group selection ; Judgement
 
 ## Mating strategies
@@ -371,7 +371,7 @@ Q: What is the Cinderella effect? | Higher risk of abuse to children living with
 M1#psychology-u12-10-q1@1: Who proposed parental investment theory? | Robert Trivers | Martin Daly | Kristen Hawkes | David Haig | Robert Trivers set out parental investment theory in 1972.
 M2#psychology-u12-10-q2@2: A toddler demands more attention than a parent with several children wants to give. This illustrates… | Parent–offspring conflict | The Cinderella effect | The grandmother hypothesis | Kin selection only | Each child seeks more than the parent's optimal share.
 TF2#psychology-u12-10-q3@2: Daly and Wilson's findings mean most step-parents are harmful. | false | Absolute risk is low; most step-parents care well.
-M3#psychology-u12-10-q4@3: Why might women live long after they stop reproducing, according to the grandmother hypothesis? | Grandmothers helped grandchildren survive | Menopause has no function | Men live longer | Grandmothers had more children | Help to grandchildren boosted inclusive fitness.
+M3#psychology-u12-10-q4@3: Why might women live long after they stop reproducing, according to the grandmother hypothesis? | Grandmothers helped grandchildren survive | Menopause has no evolutionary function | Grandmothers had more children of their own | Older women were protected from predators | Help to grandchildren boosted inclusive fitness.
 SA2#psychology-u12-10-q5@2,3: Apply parental investment theory to explain patterns of family care. | Definition and sex differences; parent–offspring conflict (Trivers, Haig); grandmother hypothesis; Cinderella effect and critiques; paternal investment variation (Sarkadi et al.). | Theory ; Conflict ; Applications ; Fathers
 
 ## Attachment in evolutionary perspective
@@ -408,7 +408,7 @@ Q: How do life history approaches view insecure attachment? | As possibly calibr
 M1#psychology-u12-11-q1@1: Bowlby's term for crying and smiling that elicit care is… | Social releasers | Display rules | Exaptations | Mismatch | Bowlby called these social releasers because they trigger caregiving.
 M2#psychology-u12-11-q2@2: Girls from stressful early environments reach puberty earlier. Belsky would interpret this as… | A calibrated strategy | A purely random effect | Kin selection at work | Sexual selection only | Development adjusts to cues about the environment.
 TF2#psychology-u12-11-q3@2: In evolutionary terms, an "adaptive" strategy is always good for well-being. | false | Adaptive concerns reproduction, not well-being.
-M3#psychology-u12-11-q4@3: Why are some practitioners cautious about adaptive accounts of insecure attachment? | They may normalise harmful environments | They deny attachment exists | They reject evolution | They focus only on adults | Calling insecurity adaptive could obscure harm.
+M3#psychology-u12-11-q4@3: Why are some practitioners cautious about adaptive accounts of insecure attachment? | They may normalise harmful environments | They deny that attachment styles exist | They reject any role for evolution | They focus only on adult relationships | Calling insecurity adaptive could obscure harm.
 SA3#psychology-u12-11-q5@3: Evaluate evolutionary explanations of attachment. | Bowlby's evolved system; life history and calibration (Belsky et al.); evidence (earlier puberty); critiques (normalising adversity, modest effects, culture); adaptive vs desirable. | Bowlby ; Life history ; Evidence ; Critiques ; Judgement
 
 ## Aggression in evolutionary perspective
@@ -519,7 +519,7 @@ Q: How does human behavioural ecology differ from evolutionary psychology? | HBE
 M1#psychology-u12-14-q1@1: The model predicting when to leave a depleting food patch is the… | Marginal value theorem | Hamilton's rule | Tit-for-tat | Prisoner's Dilemma | Charnov's marginal value theorem predicts when to leave a depleting patch.
 M2#psychology-u12-14-q2@2: Aché hunters pursue large game that is widely shared, beyond what energy models predict. This suggests… | Additional goals such as status | Optimal foraging always fails | Foraging is random | Energy doesn't matter | Deviations from energy predictions point to social goals such as status and sharing.
 TF2#psychology-u12-14-q3@2: Low fertility in wealthy societies is a challenge for human behavioural ecology. | true | Modern humans often don't maximise reproduction.
-M3#psychology-u12-14-q4@3: Why are optimality models useful even if animals don't calculate? | They predict outcomes of selection to test | They prove animals think | They describe conscious plans | They avoid testing | Optimality models generate testable predictions about the outcomes of selection.
+M3#psychology-u12-14-q4@3: Why are optimality models useful even if animals don't calculate? | They predict outcomes of selection to test | They show that animals plan their behaviour | They describe animals' conscious strategies | They avoid the need for field observation | Optimality models generate testable predictions about the outcomes of selection.
 SA2#psychology-u12-14-q5@2,3: Compare human behavioural ecology and evolutionary psychology as approaches to human behaviour. | Behavioural ecology aims and optimality; optimal foraging (Krebs; Aché); HBE assumptions and methods; evolutionary psychology's ancestral mechanisms and mismatch; critiques of each. | Aims ; Evidence ; Comparison ; Critiques
 
 ## Cultural evolution
@@ -594,9 +594,9 @@ SRC: Newport E. L., "Maturational constraints on language learning", Cognitive S
 Q: What is adaptive immaturity? | Features of immaturity that are adaptive for a child's current stage.
 Q: What did Newport's "less is more" hypothesis propose? | Limited working memory may make language learning easier for children.
 M1#psychology-u12-16-q1@1: Playful fighting and chasing is called… | Rough-and-tumble play | Imaginative pretend play | Quiet solitary play | Side-by-side parallel play | It may practise physical and social skills.
-M2#psychology-u12-16-q2@2: A child keeps trying to ride a bike, believing they are nearly expert despite many falls. Bjorklund might see this as… | Adaptive overestimation of ability | A cognitive failure only | Mismatch | Kin selection | Overestimating ability encourages children to keep practising new skills.
+M2#psychology-u12-16-q2@2: A child keeps trying to ride a bike, believing they are nearly expert despite many falls. Bjorklund might see this as… | Adaptive overestimation of ability | A failure of metacognitive monitoring | An evolutionary mismatch with modern life | A sign of delayed cognitive development | Overestimating ability encourages children to keep practising new skills.
 TF2#psychology-u12-16-q3@2: Play is especially common in species with long juvenile periods. | true | Longer juvenile periods allow more play and learning.
-M3#psychology-u12-16-q4@3: How does evolutionary developmental psychology challenge simple nature–nurture debates? | Evolved predispositions develop through experience | Genes determine everything | Environment determines everything | Development doesn't change | Development is a plastic interaction between evolved predispositions and experience.
+M3#psychology-u12-16-q4@3: How does evolutionary developmental psychology challenge simple nature–nurture debates? | Evolved predispositions develop through experience | Genes fully determine the course of development | The environment fully determines development | Development stops changing after early childhood | Development is a plastic interaction between evolved predispositions and experience.
 SA2#psychology-u12-16-q5@2,3: Explain how evolutionary developmental psychology accounts for children's play and learning. | Aims; long childhood; adaptive immaturity (Bjorklund; Newport); rough-and-tumble and pretend play; cultural reflection in play; plasticity. | Aims ; Immaturity ; Play ; Plasticity
 
 ## Critiques of evolutionary psychology

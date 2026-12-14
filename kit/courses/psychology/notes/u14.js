@@ -36,8 +36,8 @@ SRC: Pashler H. et al., "Learning styles: concepts and evidence", Psychological 
 SRC: Education Endowment Foundation, Teaching and Learning Toolkit | guidance | 2026-11
 Q: What do educational psychologists do? | Assess learning needs, advise schools and families, contribute to EHC assessments and train staff.
 Q: What does cognitive load theory recommend? | Instruction should manage the load on working memory.
-M1#psychology-u14-01-q1@1: Which body regulates practitioner psychologists, including educational psychologists, in the UK? | Health and Care Professions Council | Ofsted | The National Curriculum | The EEF | The HCPC registers practitioner psychologists.
-M2#psychology-u14-01-q2@2: A teacher breaks a complex task into smaller steps with worked examples. This applies… | Cognitive load theory | Learning styles | Drive theory | Psychoanalysis | Reducing working memory load supports learning.
+M1#psychology-u14-01-q1@1: Which body regulates practitioner psychologists, including educational psychologists, in the UK? | Health and Care Professions Council | British Psychological Society | Department for Education | General Medical Council | The HCPC registers practitioner psychologists.
+M2#psychology-u14-01-q2@2: A teacher breaks a complex task into smaller steps with worked examples. This applies… | Cognitive load theory | Learning styles theory | Constructivist discovery learning | Multiple intelligences theory | Reducing working memory load supports learning.
 TF2#psychology-u14-01-q3@2: Strong evidence shows teaching to pupils' learning styles improves learning. | false | Pashler et al. found little evidence for learning styles.
 M3#psychology-u14-01-q4@3: Why does the EEF stress implementation? | Context changes the effect | Approaches never work at all | Research is irrelevant to schools | Context never matters | Effective use depends on how and where it's applied.
 SA2#psychology-u14-01-q5@2,3: Explain how psychological research can inform teaching, and its limits. | Roles of educational psychologists; behaviourist, cognitive (cognitive load, retrieval), constructivist and motivational applications; EEF toolkit; limits (transfer, context, learning styles myth). | Roles ; Theories ; Evidence ; Limits
@@ -112,9 +112,9 @@ SRC: Kellam S. G. et al., "Effects of a universal classroom behavior management 
 Q: What is restorative practice? | Bringing together those involved in an incident to repair harm.
 Q: What is the Good Behaviour Game? | A classroom approach where teams earn rewards when all members follow agreed rules.
 M1#psychology-u14-03-q1@1: Giving pupils points for following rules that can be exchanged for rewards is a… | Token economy | Restorative circle | Trauma-informed approach | Detention | Points exchanged for rewards are tokens that reinforce desired behaviour.
-M2#psychology-u14-03-q2@2: After a fight, both pupils meet with a teacher to discuss the harm and agree how to make amends. This is… | Restorative practice | A token economy | Zero tolerance | Exclusion | Bringing those involved together to repair harm is restorative practice.
+M2#psychology-u14-03-q2@2: After a fight, both pupils meet with a teacher to discuss the harm and agree how to make amends. This is… | Restorative practice | Positive behaviour support | Zero tolerance policy | A behaviour contract | Bringing those involved together to repair harm is restorative practice.
 TF2#psychology-u14-03-q3@2: The EEF trial of the Good Behaviour Game in England found large improvements in reading. | false | It found no overall impact on reading.
-M3#psychology-u14-03-q4@3: Why are zero-tolerance policies debated? | They may increase exclusions for some groups | They never create calm | They always reduce exclusions | They ignore rules | Strictness may disproportionately affect pupils with SEN.
+M3#psychology-u14-03-q4@3: Why are zero-tolerance policies debated? | They may increase exclusions for some groups | They rarely produce calm classrooms | They always reduce exclusions overall | They give pupils too much discretion | Strictness may disproportionately affect pupils with SEN.
 SA2#psychology-u14-03-q5@2,3: Evaluate approaches to managing behaviour in schools. | Behaviourist (routines, praise, tokens); relational, restorative, trauma-informed; EEF guidance; Good Behaviour Game evidence; zero tolerance debate; combining structure and support. | Behaviourist ; Relational ; Evidence ; Debate
 M2#psychology-u14-03-q6@1: In an ABAB design, what does the first A phase measure? | The baseline before any intervention | The effect of the intervention | Behaviour after the study ends | The teacher's behaviour only | A is the baseline; B is the intervention phase.
 
@@ -152,7 +152,7 @@ Q: What is teaching to the test? | Narrowing teaching to what will be tested.
 M1#psychology-u14-04-q1@1: A quick quiz used to adjust tomorrow's lesson is… | Formative assessment | Summative assessment | A high-stakes test | A standardised IQ test | A quick quiz used to adjust teaching during learning is formative assessment.
 M2#psychology-u14-04-q2@2: Two examiners give the same essay different grades. This raises concerns about… | Reliability | Validity only | Retrieval practice | Formative feedback | Inconsistent marking reduces reliability.
 TF2#psychology-u14-04-q3@2: Low-stakes testing can improve long-term retention. | true | Retrieval practice strengthens memory.
-M3#psychology-u14-04-q4@3: Why might high-stakes tests narrow the curriculum? | Teachers focus on tested content | Tests cover everything | Teachers ignore results | Tests have no stakes | Accountability pressure shifts focus to tested material.
+M3#psychology-u14-04-q4@3: Why might high-stakes tests narrow the curriculum? | Teachers focus on tested content | Tests cover the whole curriculum | Teachers stop using test results | Pupils choose which topics to study | Accountability pressure shifts focus to tested material.
 SA2#psychology-u14-04-q5@2,3: Evaluate the use of assessment in schools. | Formative vs summative (Black and Wiliam); reliability and validity (Ofqual marking); testing effect (Roediger and Karpicke); high-stakes effects (teaching to the test, anxiety); exams vs coursework debate. | Types ; Quality ; Learning ; High stakes
 
 ## Individual differences in learning
@@ -223,7 +223,7 @@ SRC: Oliver M., The Politics of Disablement, Macmillan | primary | 1990
 SRC: Department for Education and Department of Health, SEND Code of Practice: 0 to 25 Years | guidance | 2015 | https://www.gov.uk/government/publications/send-code-of-practice-0-to-25
 Q: What is an EHC plan? | A legal document setting out a child's education, health and care needs and the provision to meet them.
 Q: What does the social model of disability argue? | Disability is created by barriers in society rather than by impairment alone.
-M1#psychology-u14-06-q1@1: Which Act set out the current SEND framework in England? | Children and Families Act 2014 | Education Act 1944 | Equality Act 2010 only | Academies Act 2010 | The Children and Families Act 2014 introduced EHC plans and the current SEND framework.
+M1#psychology-u14-06-q1@1: Which Act set out the current SEND framework in England? | Children and Families Act 2014 | Education Act 1996 (SEN sections) | Equality Act 2010 alone | Special Educational Needs Act 1981 | The Children and Families Act 2014 introduced EHC plans and the current SEND framework.
 NUM2#psychology-u14-06-q2@2: What percentage of pupils in England had an EHC plan in January 2026? | 6.0 | 0.1 | % | DfE reported 6.0%, up from 5.3% in 2025.
 M2#psychology-u14-06-q3@2: A school installs ramps and changes teaching to suit a wheelchair user, rather than focusing on their impairment. This reflects… | The social model of disability | The medical model of disability | Exclusion of the pupil | Selection by ability | Removing barriers reflects the social model.
 TF2#psychology-u14-06-q4@2: The number of pupils with EHC plans in England fell between 2025 and 2026. | false | The number of pupils with EHC plans rose by 11.6% between 2025 and 2026.
@@ -263,7 +263,7 @@ Q: What is the Hawthorne effect? | Changes in behaviour because people know they
 M1#psychology-u14-07-q1@1: Who developed scientific management? | Frederick Taylor | Elton Mayo | Abraham Maslow | Douglas McGregor | Taylor published his principles in 1911, timing tasks for efficiency.
 M2#psychology-u14-07-q2@2: Productivity rises when workers know researchers are watching. This is called… | The Hawthorne effect | Scientific management | Burnout | Job enrichment | Behaviour changing under observation is the Hawthorne effect.
 TF2#psychology-u14-07-q3@2: Levitt and List's reanalysis found strong evidence for the original Hawthorne lighting effect. | false | They found the evidence was weaker than commonly claimed in textbooks.
-M3#psychology-u14-07-q4@3: What is a criticism of occupational psychology? | It may favour employers' interests | It ignores productivity | It has no methods | It never studies wellbeing | Critics argue it can prioritise productivity over workers' needs.
+M3#psychology-u14-07-q4@3: What is a criticism of occupational psychology? | It may favour employers' interests | It ignores productivity and performance | It relies only on case studies | It rarely studies employees' wellbeing | Critics argue it can prioritise productivity over workers' needs.
 SA2#psychology-u14-07-q5@2,3: Explain how occupational psychology developed and evaluate its contribution. | Roles (selection, development, wellbeing, design, leadership); scientific management (Taylor); human relations and Hawthorne (and Levitt and List); contributions; criticisms. | Roles ; History ; Evidence ; Evaluation
 
 ## Work motivation
@@ -300,7 +300,7 @@ Q: Name the five core job characteristics. | Skill variety, task identity, task 
 M1#psychology-u14-08-q1@1: In Herzberg's theory, recognition and responsibility are… | Motivators | Hygiene factors | Inputs | Outputs | Herzberg classed these as motivators that increase satisfaction.
 M2#psychology-u14-08-q2@2: An employee reduces effort after learning a colleague doing the same work earns more. This fits… | Equity theory | The job characteristics model | Scientific management | Hygiene theory only | Perceived unfairness in input-output comparisons reduces effort.
 TF2#psychology-u14-08-q3@2: Herzberg argued better pay is a strong motivator. | false | He classed pay as a hygiene factor that prevents dissatisfaction.
-M3#psychology-u14-08-q4@3: What is the main methodological criticism of Herzberg's research? | It relied on biased recollections | It used too many people | It measured pay only | It was an experiment | People may credit themselves for good events and blame circumstances for bad.
+M3#psychology-u14-08-q4@3: What is the main methodological criticism of Herzberg's research? | It relied on biased recollections | It used too large a sample | It measured pay and nothing else | It was a laboratory experiment | People may credit themselves for good events and blame circumstances for bad.
 SA2#psychology-u14-08-q5@2,3: Apply theories of work motivation to improve motivation in a call centre. | Herzberg (motivators and hygiene); equity and organisational justice; job characteristics (variety, autonomy, feedback); evidence (Humphrey et al.); limits (insecure work, individual differences). | Herzberg ; Equity ; Job design ; Limits
 
 ## Leadership at work
@@ -372,7 +372,7 @@ SRC: Schein E. H., Organizational Culture and Leadership, Jossey-Bass | primary 
 Q: What is psychological safety? | A shared belief that it is safe to take interpersonal risks, such as admitting mistakes, in a team.
 Q: What are Schein's three levels of culture? | Artefacts, espoused values and basic assumptions.
 M1#psychology-u14-10-q1@1: A team member feels able to admit a mistake without fear. This reflects… | Psychological safety | Abusive supervision | Groupthink | Refreezing | Edmondson described this shared sense of interpersonal safety.
-M2#psychology-u14-10-q2@2: A company says it values innovation, but staff believe mistakes are punished. Schein would see a gap between… | Espoused values and basic assumptions | Artefacts and climate | Unfreezing and refreezing | Pay and conditions | Stated values can differ from underlying assumptions.
+M2#psychology-u14-10-q2@2: A company says it values innovation, but staff believe mistakes are punished. Schein would see a gap between… | Espoused values and basic assumptions | Artefacts and organisational climate | Unfreezing and refreezing stages | Leadership style and job design | Stated values can differ from underlying assumptions.
 TF2#psychology-u14-10-q3@2: The Francis Report called for a culture of openness, transparency and candour. | true | It followed failures at Mid Staffordshire NHS Foundation Trust.
 M3#psychology-u14-10-q4@3: Why might employees resist organisational change? | Uncertainty and loss of control | They always welcome change | Change has no effects | Communication is too clear | Change threatens security, status and control.
 SA2#psychology-u14-10-q5@2,3: Apply organisational psychology to improve a hospital ward's culture and teamwork. | Psychological safety (Edmondson); culture levels (Schein); speaking up (Francis Report); managing change (Lewin, involvement, communication); evaluation. | Teams ; Culture ; Speaking up ; Change
@@ -411,7 +411,7 @@ M1#psychology-u14-11-q1@1: "Overall, how satisfied are you with your job?" measu
 NUM2#psychology-u14-11-q2@2: What correlation did Judge et al. find between job satisfaction and performance? | 0.30 | 0.05 | correlation | Their meta-analysis of 312 samples found about 0.30.
 M2#psychology-u14-11-q3@2: Adolescents' emotional dispositions predicted their job satisfaction decades later. This supports… | Dispositional influences | Situational influences only | Scientific management | Equity theory | Stable traits shape how people feel about jobs.
 TF2#psychology-u14-11-q4@2: Job satisfaction definitely causes better job performance. | false | The direction is unclear and may run both ways.
-M3#psychology-u14-11-q5@3: Why might performance lead to satisfaction? | Good performance brings rewards and recognition | Performance never affects feelings | Satisfaction is fixed | Rewards reduce satisfaction | Success can produce satisfaction through rewards.
+M3#psychology-u14-11-q5@3: Why might performance lead to satisfaction? | Good performance brings rewards and recognition | Satisfaction is a fixed trait unrelated to work | Performance lowers satisfaction through stress | Rewards always reduce intrinsic satisfaction | Success can produce satisfaction through rewards.
 SA2#psychology-u14-11-q6@2,3: Evaluate research on job satisfaction. | Definitions and measures; situational and dispositional influences (Staw et al.; Judge and Bono); satisfaction–performance link (Judge et al., 2001) and causality; self-report limits; implications. | Measures ; Influences ; Performance ; Evaluation
 
 ## Wellbeing at work
@@ -484,7 +484,7 @@ SRC: Panagioti M. et al., "Controlled interventions to reduce burnout in physici
 SRC: World Health Organization, "Burn-out an 'occupational phenomenon': International Classification of Diseases" | guidance | 2019 | https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
 Q: What are Maslach's three dimensions of burnout? | Emotional exhaustion, depersonalisation (cynicism) and reduced personal accomplishment.
 Q: How does ICD-11 describe burnout? | As an occupational phenomenon resulting from unmanaged chronic workplace stress, not a medical condition.
-M1#psychology-u14-13-q1@1: Which tool measures burnout? | Maslach Burnout Inventory | Rorschach test | NEO-PI-R | Strange Situation | The MBI measures the three dimensions of burnout.
+M1#psychology-u14-13-q1@1: Which tool measures burnout? | Maslach Burnout Inventory | Perceived Stress Scale | General Health Questionnaire | Job Content Questionnaire | The MBI measures the three dimensions of burnout.
 M2#psychology-u14-13-q2@2: A teacher becomes detached and cynical about pupils after years of overwork. This reflects… | Depersonalisation | Psychological safety | Job enrichment | Flow | Detached, cynical attitudes are depersonalisation.
 TF2#psychology-u14-13-q3@2: ICD-11 classifies burnout as a medical condition. | false | It describes burnout as an occupational phenomenon.
 M3#psychology-u14-13-q4@3: Why do critics say burnout is often wrongly treated as individual? | Its main causes are organisational | Individuals cause all burnout | Workload never matters | Burnout is genetic | Workload, control and fairness are workplace factors.
@@ -599,7 +599,7 @@ Q: What is user-centred design? | Designing iteratively around users' needs and 
 M1#psychology-u14-16-q1@1: Showing a loading bar while a file uploads follows the heuristic of… | Visibility of system status | Prevention of user errors | Consistency and standards | Flexibility and efficiency | Users should know what the system is doing.
 M2#psychology-u14-16-q2@2: A subscription is easy to start but the cancel option is hidden several menus deep. This is… | A dark pattern | Good accessibility | A usability heuristic | Error prevention | The design steers users against their interests.
 TF2#psychology-u14-16-q3@2: Accessible design features such as captions can benefit many users, not just disabled people. | true | Captions help in noisy places and for language learners.
-M3#psychology-u14-16-q4@3: Why test interfaces with real users? | Designers can't predict all problems | Designers know everything | Users never make errors | Testing slows nothing | Observing users reveals unexpected difficulties.
+M3#psychology-u14-16-q4@3: Why test interfaces with real users? | Designers can't predict all problems | Users always follow the instructions | Testing is required for legal reasons | Experts find all problems without users | Observing users reveals unexpected difficulties.
 SA2#psychology-u14-16-q5@2,3: Apply HCI principles to evaluate a website or app. | Usability (ISO, Nielsen's heuristics); working memory and mental models; user testing; dark patterns (CMA); accessibility (WCAG); recommendations. | Usability ; Testing ; Dark patterns ; Accessibility
 
 ## Consumer and marketing psychology
@@ -670,7 +670,7 @@ SRC: Horne R. et al., "Understanding patients' adherence-related beliefs about m
 Q: What is the biopsychosocial model? | The view that health results from interacting biological, psychological and social factors.
 Q: What did the WHO estimate about adherence? | Around 50% of people with long-term conditions don't take medicines as prescribed.
 M1#psychology-u14-18-q1@1: Which model contrasts with a purely biomedical view of illness? | The biopsychosocial model | The health belief model | The theory of planned behaviour | The necessity–concerns framework | Engel's 1977 biopsychosocial model adds psychological and social factors to the biomedical view.
-M2#psychology-u14-18-q2@2: A person doesn't get a flu jab because they think they're unlikely to catch flu. The health belief model calls this low… | Perceived susceptibility | Perceived barriers | Cues to action | Self-efficacy | Believing you're unlikely to be affected is low perceived susceptibility.
+M2#psychology-u14-18-q2@2: A person doesn't get a flu jab because they think they're unlikely to catch flu. The health belief model calls this low… | Perceived susceptibility | Perceived severity | Perceived barriers | Self-efficacy beliefs | Believing you're unlikely to be affected is low perceived susceptibility.
 TF2#psychology-u14-18-q3@2: Horne's research found adherence is higher when people believe a medicine is necessary. | true | Necessity beliefs predict higher adherence.
 M3#psychology-u14-18-q4@3: Why is non-adherence not simply carelessness? | Beliefs and barriers matter | People always forget | Medicines have no side effects | Doctors never explain | Beliefs, side effects, costs and understanding give rational or practical reasons.
 SA2#psychology-u14-18-q5@2,3: Apply health psychology to improve medication adherence for a long-term condition. | Biopsychosocial model; health belief model; necessity–concerns (Horne); practical barriers; communication and shared decisions; WHO adherence evidence. | Model ; Beliefs ; Barriers ; Strategies
@@ -859,7 +859,7 @@ Q: What does PEACE stand for? | Planning and preparation, Engage and explain, Ac
 M1#psychology-u14-23-q1@1: Which code governs identification procedures in England and Wales? | PACE Code D | The Equality Act | The Children Act | The SEND Code | PACE Code D covers identification procedures.
 M2#psychology-u14-23-q2@2: A young suspect with a learning disability admits a crime after hours of pressured questioning, but evidence later clears him. This illustrates… | A false confession | A double-blind line-up | The PEACE model | Geographical profiling | Vulnerability and pressure increase false confession risk.
 TF2#psychology-u14-23-q3@2: Thomas (2010) found all-white juries discriminated against Black and Asian defendants in simulated cases. | false | She found they didn't in the simulated cases studied.
-M3#psychology-u14-23-q4@3: Why is mock jury research limited? | Decisions have no real consequences | It uses real trials | It is never controlled | Juries always agree | Decisions without real consequences reduce the ecological validity of mock juries.
+M3#psychology-u14-23-q4@3: Why is mock jury research limited? | Decisions have no real consequences | It relies on real trial transcripts | It uses juries of twelve members | It cannot control the evidence shown | Decisions without real consequences reduce the ecological validity of mock juries.
 SA3#psychology-u14-23-q5@3: Evaluate the contribution of psychology to the legal system. | Eyewitness identification and line-ups (PACE Code D, double-blind); interviewing (PEACE) and false confessions (Kassin et al.); juries (Thomas, mock jury limits); collaboration; evaluation. | Identification ; Interviewing ; Juries ; Evaluation ; Judgement
 
 ## Sport and performance psychology
