@@ -36,6 +36,14 @@ for (const course of readdirSync(join(ROOT, "kit/courses"))) {
       if (p.wrong.length && p.wrong.length !== nWrong) { problems.push(`${id}: ${p.wrong.length} wrong options given, question has ${nWrong}`); blocks.delete(id); return; }
       const bad = [p.right, ...p.wrong].filter(Boolean).find((t) => /\s\|\s|\s::\s/.test(t) || t.includes("`"));
       if (bad) { problems.push(`${id}: option contains a separator or backtick: ${bad}`); blocks.delete(id); return; }
+      // A wrong id would put one question's options on another: the new key
+      // has to share words with the key it replaces.
+      if (p.right) {
+        const words = (t) => new Set(String(t).replace(/<[^>]*>/g, "").toLowerCase().match(/[a-z0-9]+/g) || []);
+        const A = words(p.right), B = words(Q.options.find((o) => o.correct).text);
+        let n = 0; for (const w of A) if (B.has(w)) n++;
+        if (n / Math.max(1, Math.min(A.size, B.size)) < 0.4) { problems.push(`${id}: new right answer does not match the old one; check the id`); blocks.delete(id); return; }
+      }
       const keep = (old, text) => { const k = old.indexOf(" :: "); return k < 0 ? text : `${text}${old.slice(k)}`; };
       if (p.right) parts[1] = keep(parts[1], p.right);
       p.wrong.forEach((w, j) => { parts[2 + j] = keep(parts[2 + j], w); });

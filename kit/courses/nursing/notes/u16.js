@@ -84,8 +84,8 @@ SRC: Wasserstein RL, Lazar NA, The ASA statement on p-values: context, process, 
 Q: What is the difference between reliability and validity? | Reliability is consistency; validity is whether a measure assesses what it claims to.
 Q: What does a 95% confidence interval show? | A range likely to contain the true effect, and how precise the estimate is.
 M1#nursing-u16-02-q1@1: In a trial of a new dressing, healing rate is which variable? | The dependent variable | The independent variable | The control variable | The confounding variable | Healing rate is the outcome being measured, so it is the dependent variable.
-M2#nursing-u16-02-q2@2: A study reports a relative risk of 0.8 with a 95% confidence interval of 0.6 to 1.1. What does this suggest? | The result isn't statistically significant, as the interval includes 1 | The treatment definitely works | The treatment is harmful | The sample was too large | An interval crossing 1 (no effect) means the result isn't statistically significant.
-M3#nursing-u16-02-q3@3: A very large trial finds a statistically significant reduction in blood pressure of 1 mmHg. How should a nurse interpret this? | Statistically significant but probably not clinically important | A major clinical breakthrough | Proof that the study is flawed | A Type II error | Large samples can detect tiny differences; clinical significance matters.
+M2#nursing-u16-02-q2@2: A study reports a relative risk of 0.8 with a 95% confidence interval of 0.6 to 1.1. What does this suggest? | The result isn't statistically significant, as the interval includes 1 | The treatment reduces risk by 20%, so it clearly works for patients | The treatment increases risk, as the upper limit is above 1 | The sample was too large, which makes the interval misleading | An interval crossing 1 (no effect) means the result isn't statistically significant.
+M3#nursing-u16-02-q3@3: A very large trial finds a statistically significant reduction in blood pressure of 1 mmHg. How should a nurse interpret this? | Statistically significant but probably not clinically important | A major clinical breakthrough for treating hypertension | Evidence that the trial must have been badly designed | A Type II error caused by the very large sample size | Large samples can detect tiny differences; clinical significance matters.
 MATCH1#nursing-u16-02-q4@2: Match each term to its meaning. | Type I error = A false positive finding ; Type II error = Missing a real effect ; Internal validity = Results reflect the intervention, not bias ; External validity = Findings apply to other settings | These concepts help judge research findings.
 
 ## Qualitative research
@@ -125,7 +125,7 @@ SRC: Tong A, Sainsbury P, Craig J, Consolidated criteria for reporting qualitati
 Q: What does phenomenology explore? | People's lived experience.
 Q: Name Lincoln and Guba's four criteria for trustworthiness. | Credibility, transferability, dependability and confirmability.
 M1#nursing-u16-03-q1@1: Which qualitative approach develops theory from data? | Grounded theory | Phenomenology | Ethnography | Randomised trial | Grounded theory builds theory inductively from data.
-M2#nursing-u16-03-q2@2: What is purposive sampling? | Selecting participants who can give rich insight into the topic | Selecting participants entirely at random | Recruiting as many people as possible | Using only hospital staff | Qualitative studies select information-rich participants.
+M2#nursing-u16-03-q2@2: What is purposive sampling? | Selecting participants who can give rich insight into the topic | Selecting participants entirely at random from a sampling frame | Recruiting whoever is easiest to reach during the study period | Asking participants to recruit others they know to the study | Qualitative studies select information-rich participants.
 M2#nursing-u16-03-q3@3: A researcher keeps a journal reflecting on how her nursing background shapes her interpretations. What is this? | Reflexivity | Randomisation | Blinding | Statistical analysis | Reflexivity improves the trustworthiness of qualitative research.
 MATCH2#nursing-u16-03-q4@3: Match each trustworthiness criterion to a strategy. | Credibility = Member checking ; Transferability = Thick description ; Dependability = Audit trail ; Confirmability = Reflexive accounts | Specific strategies such as member checking and audit trails support each trustworthiness criterion.
 
@@ -164,7 +164,7 @@ Q: What is an explanatory sequential design? | Quantitative data collected first
 Q: Where does the strength of mixed methods lie? | In the integration of quantitative and qualitative findings.
 M1#nursing-u16-04-q1@1: Which design collects qualitative data first, then quantitative data? | Exploratory sequential | Explanatory sequential | Convergent | Cross-sectional | Exploratory sequential designs build from qualitative findings.
 M2#nursing-u16-04-q2@2: A trial of a falls intervention shows no effect, so researchers interview staff about how it was delivered. Which design is this? | Explanatory sequential | Exploratory sequential | Convergent | Case-control | Qualitative data explains the quantitative results.
-M2#nursing-u16-04-q3@3: What weakens a mixed methods study? | Reporting the two components separately without integration | Combining findings in a joint display | Justifying why both methods are needed | Doing each component well | Without integration, the study adds little.
+M2#nursing-u16-04-q3@3: What weakens a mixed methods study? | Reporting the two components separately without integration | Combining the findings in a joint display table | Explaining why both kinds of method are needed | Collecting the qualitative and quantitative data together | Without integration, the study adds little.
 TF2#nursing-u16-04-q4@3: A qualitative process evaluation can be embedded within a randomised controlled trial. | True | Embedded designs help explain how and why interventions work.
 
 ## Study design
@@ -207,8 +207,8 @@ SRC: Polit DF, Beck CT, Nursing Research, 11th edition, Wolters Kluwer | seconda
 Q: Which design best answers questions about the effectiveness of an intervention? | A randomised controlled trial, or a systematic review of trials.
 Q: What is attrition bias? | Bias from differences in who drops out of a study.
 M1#nursing-u16-05-q1@1: Which design is best for estimating how common a condition is at one point in time? | A cross-sectional survey | A randomised controlled trial | A case-control study | A meta-analysis of treatments | Cross-sectional studies measure prevalence.
-M2#nursing-u16-05-q2@2: Why are harms of smoking studied with cohort or case-control designs rather than trials? | Randomly allocating people to smoke would be unethical | Trials are always cheaper | Cohort studies are always unbiased | Smoking can't be measured | Ethics rule out randomising harmful exposures.
-M3#nursing-u16-05-q3@3: A ward's falls fell after a new initiative, but winter staffing also improved at the same time. What is the main limitation of concluding the initiative worked? | Other changes over time may explain the improvement | The sample was randomised | There was no data at all | Falls can't be measured | Before-and-after designs can't separate the intervention from other changes.
+M2#nursing-u16-05-q2@2: Why are harms of smoking studied with cohort or case-control designs rather than trials? | Randomly allocating people to smoke would be unethical | Trials are too short to measure lung cancer outcomes | Cohort studies are free from confounding and bias | Smoking can't be measured accurately in a trial | Ethics rule out randomising harmful exposures.
+M3#nursing-u16-05-q3@3: A ward's falls fell after a new initiative, but winter staffing also improved at the same time. What is the main limitation of concluding the initiative worked? | Other changes over time may explain the improvement | The wards were randomised, so the groups differed | Falls data are too unreliable to use in any study | The number of falls was too small to measure at all | Before-and-after designs can't separate the intervention from other changes.
 MS2#nursing-u16-05-q4@2: Which are types of bias? | Selection bias ; Attrition bias ; Reporting bias | Randomisation bias ; Saturation bias | These biases can distort study findings.
 
 ## Clinical trials
@@ -249,7 +249,7 @@ Q: What is intention-to-treat analysis? | Analysing participants in their alloca
 Q: What is the purpose of phase I trials? | To test safety and dosing in small numbers of people, often for the first time in humans.
 M1#nursing-u16-06-q1@1: What is the main purpose of randomisation? | To make groups similar in known and unknown factors | To make the trial cheaper | To choose the healthiest participants | To let clinicians pick who gets treatment | Randomisation balances confounding factors.
 M2#nursing-u16-06-q2@2: Which trial phase involves monitoring rare side effects after a medicine is licensed? | Phase IV | Phase I | Phase II | Phase III | Phase IV follows licensing and detects rare or long-term adverse effects in wider use.
-M2#nursing-u16-06-q3@3: A nurse caring for a patient in a drug trial notices a new rash. What should she do? | Report it as a possible adverse event to the research team | Ignore it, as trial staff will notice | Stop the trial medicine herself | Remove the patient from the trial | Adverse events must be reported promptly.
+M2#nursing-u16-06-q3@3: A nurse caring for a patient in a drug trial notices a new rash. What should she do? | Report it as a possible adverse event to the research team | Leave it, as the trial staff will see it at the next visit | Stop the trial medicine herself until the rash settles | Withdraw the patient from the trial on their behalf | Adverse events must be reported promptly.
 MATCH1#nursing-u16-06-q4@1: Match each feature to its purpose. | Randomisation = Balancing groups ; Allocation concealment = Preventing selection bias ; Blinding = Reducing performance and detection bias ; Intention-to-treat = Preserving randomisation | Each feature protects against bias.
 
 ## Cohort studies
@@ -372,7 +372,7 @@ Q: What does GRADE rate? | The certainty of evidence for each outcome, as high, 
 Q: Where are systematic review protocols often registered? | PROSPERO.
 M1#nursing-u16-09-q1@1: What distinguishes a systematic review from a narrative review? | Explicit, reproducible methods | Being longer | Including only one study | Being written by a single author | A systematic review uses a protocol, comprehensive search and explicit methods to reduce bias.
 M2#nursing-u16-09-q2@2: What does a PRISMA flow diagram show? | Records identified, screened and included | The individual results of each study | The funding sources of the review authors | The total cost of conducting the review | It makes the selection process transparent.
-M2#nursing-u16-09-q3@3: Why do two reviewers usually screen studies independently? | To reduce errors and bias in study selection | To finish faster | Because one reviewer can't read | To increase the number of studies | Independent screening improves reliability.
+M2#nursing-u16-09-q3@3: Why do two reviewers usually screen studies independently? | To reduce errors and bias in study selection | To finish screening the studies more quickly | To increase the number of studies included | To meet the journal's word count for methods | Independent screening improves reliability.
 MATCH1#nursing-u16-09-q4@2: Match each review type to its purpose. | Systematic review = Answer a focused question with explicit methods ; Scoping review = Map the extent of evidence ; Umbrella review = Review existing reviews ; Narrative review = Summarise literature without explicit methods | Review types serve different purposes.
 
 ## Meta-analysis
@@ -413,8 +413,8 @@ SRC: Greenhalgh T, How to Read a Paper, 6th edition, Wiley-Blackwell | secondary
 Q: What does the diamond represent on a forest plot? | The pooled estimate and its confidence interval.
 Q: What does I² measure? | The proportion of variation between studies due to heterogeneity rather than chance.
 M1#nursing-u16-10-q1@1: Where is the line of no effect for a relative risk on a forest plot? | At 1 | At 0 | At 100 | At 0.05 | A ratio of 1 means no difference between groups.
-M2#nursing-u16-10-q2@2: The pooled diamond on a forest plot lies entirely to the left of 1, on the side favouring the intervention. What does this suggest? | A statistically significant benefit of the intervention | No effect | Harm from the intervention | The meta-analysis is invalid | A diamond not crossing 1 indicates a significant pooled effect.
-M3#nursing-u16-10-q3@3: A meta-analysis shows an I² of 85%. What should the reader consider? | Substantial heterogeneity, so the pooled estimate should be interpreted cautiously | That all studies agree perfectly | That the result is definitely correct | That no studies were included | High I² suggests important differences between studies.
+M2#nursing-u16-10-q2@2: The pooled diamond on a forest plot lies entirely to the left of 1, on the side favouring the intervention. What does this suggest? | A statistically significant benefit of the intervention | No difference between the intervention and control | Statistically significant harm from the intervention | High heterogeneity, so the result cannot be pooled | A diamond not crossing 1 indicates a significant pooled effect.
+M3#nursing-u16-10-q3@3: A meta-analysis shows an I² of 85%. What should the reader consider? | Substantial heterogeneity, so the pooled estimate should be interpreted cautiously | Very little heterogeneity, so the studies agree closely with each other | A statistically significant effect in 85% of the included trials | That 85% of the studies had a low risk of bias, so the result is reliable | High I² suggests important differences between studies.
 TF2#nursing-u16-10-q4@3: A funnel plot can help detect publication bias. | True | Asymmetry in a funnel plot can suggest missing small studies.
 
 ## Critical appraisal
@@ -455,8 +455,8 @@ SRC: Greenhalgh T, How to Read a Paper, 6th edition, Wiley-Blackwell | secondary
 Q: What are the three core questions of critical appraisal? | Are the results valid? What are the results? Will they help locally?
 Q: What does CASP stand for? | Critical Appraisal Skills Programme.
 M1#nursing-u16-11-q1@1: Which reporting guideline applies to randomised controlled trials? | CONSORT | PRISMA | STROBE | COREQ | CONSORT is the reporting guideline for randomised controlled trials, including a flow diagram.
-M2#nursing-u16-11-q2@2: Which question assesses applicability? | Are the participants and setting similar to mine? | Was the study published recently? | How many authors were there? | Was the paper long? | Applicability asks whether results transfer to your setting.
-M2#nursing-u16-11-q3@3: A trial of a new wound product was funded by its manufacturer. What should a reader do? | Consider the potential conflict of interest while appraising the methods | Reject it automatically | Ignore the funding entirely | Assume it must be biased and stop reading | Funding is a consideration, not an automatic rejection.
+M2#nursing-u16-11-q2@2: Which question assesses applicability? | Are the participants and setting similar to mine? | Were participants randomly allocated to groups? | Was the outcome assessor blinded to allocation? | Was the sample size calculated in advance? | Applicability asks whether results transfer to your setting.
+M2#nursing-u16-11-q3@3: A trial of a new wound product was funded by its manufacturer. What should a reader do? | Consider the potential conflict of interest while appraising the methods | Reject the trial automatically because of the industry funding | Ignore the funding, since all trials are peer reviewed anyway | Assume the results are biased and stop reading the paper | Funding is a consideration, not an automatic rejection.
 MATCH1#nursing-u16-11-q4@1: Match each reporting guideline to its study type. | CONSORT = Randomised trials ; PRISMA = Systematic reviews ; STROBE = Observational studies ; COREQ = Qualitative interviews and focus groups | Reporting guidelines are specific to design.
 
 ## Research ethics
@@ -498,8 +498,8 @@ SRC: Human Tissue Act 2004 | legislation | 2004 | https://www.legislation.gov.uk
 Q: What does the Declaration of Helsinki set out? | Ethical principles for medical research involving human participants.
 Q: Which body oversees health research approvals in England? | The Health Research Authority.
 M1#nursing-u16-12-q1@1: Which code, created after the Second World War, established voluntary consent as essential in research? | The Nuremberg Code | The NMC Code | The Highway Code | The Green Book | The Nuremberg Code responded to unethical wartime experiments.
-M2#nursing-u16-12-q2@2: A nurse wants to evaluate a new ward discharge leaflet using routine data only. What should she check? | Whether it is service evaluation or research, using the HRA decision tool | Nothing, as all projects need full ethics approval | That patients sign research consent forms | That the leaflet is printed in colour | Service evaluations usually don't need REC review, but research does.
-M2#nursing-u16-12-q3@3: What lesson did the Tuskegee study teach research ethics? | Withholding effective treatment and deceiving participants is a grave ethical breach | Research should always use deception | Consent is unnecessary for minority groups | Long studies are always better | It led to major reforms in research protection.
+M2#nursing-u16-12-q2@2: A nurse wants to evaluate a new ward discharge leaflet using routine data only. What should she check? | Whether it is service evaluation or research, using the HRA decision tool | Nothing, as every project of this kind needs full ethics committee approval | That every patient signs a research consent form before receiving the leaflet | That the evaluation is registered as a clinical trial before data are collected | Service evaluations usually don't need REC review, but research does.
+M2#nursing-u16-12-q3@3: What lesson did the Tuskegee study teach research ethics? | Withholding effective treatment and deceiving participants is a grave ethical breach | Studies of untreated disease are acceptable if participants are paid fairly | Consent may be waived when research benefits the wider population | Long observational studies need ethics review only at the start | It led to major reforms in research protection.
 MS2#nursing-u16-12-q4@2: Which are core principles of research ethics? | Respect for persons ; Beneficence ; Justice | Profit maximisation ; Speed above safety | These principles protect participants.
 
 ## Informed consent in research
@@ -541,7 +541,7 @@ Q: What is a consultee in research? | A person consulted about whether someone w
 Q: Can a research participant withdraw without giving a reason? | Yes, at any time, without affecting their care.
 M1#nursing-u16-13-q1@1: Which document explains a study to potential participants? | A participant information sheet | A discharge summary letter | A medicines administration chart | The organisational risk register | The information sheet provides plain-language details.
 M2#nursing-u16-13-q2@2: Which sections of the Mental Capacity Act govern research with people who lack capacity? | Sections 30–34 | Sections 1–6 only | Section 136 | Section 42 | These sections set strict conditions for such research.
-M2#nursing-u16-13-q3@3: Midway through a study, a participant seems reluctant to continue but hasn't said so. What should the nurse do? | Check whether they still wish to take part, reminding them of their right to withdraw | Assume consent continues because they signed | Encourage them to keep going for the study's sake | Withdraw them without discussion | Consent is ongoing and should be checked.
+M2#nursing-u16-13-q3@3: Midway through a study, a participant seems reluctant to continue but hasn't said so. What should the nurse do? | Check whether they still wish to take part, reminding them of their right to withdraw | Assume consent continues, since they signed the consent form at the start | Encourage them to keep going, as dropouts weaken the study's findings | Withdraw them from the study without discussing it, to be safe | Consent is ongoing and should be checked.
 MS2#nursing-u16-13-q4@2: Which are elements of valid informed consent in research? | Clear information ; Voluntariness ; Capacity | Pressure from staff ; Large payments that override judgement | Valid consent is informed, voluntary and capacitous.
 
 ## Evidence-based practice
@@ -581,8 +581,8 @@ SRC: Morris ZS, Wooding S, Grant J, The answer is 17 years, what is the question
 Q: What are the five As of evidence-based practice? | Ask, acquire, appraise, apply and assess.
 Q: What is implementation science? | The study of methods to promote the uptake of research into routine practice.
 M1#nursing-u16-14-q1@1: Which is the first step of evidence-based practice? | Ask a focused clinical question | Apply the evidence to patients | Audit the outcomes of care | Write a new local guideline | Asking a focused (PICO) question comes first because it shapes the search for evidence.
-M2#nursing-u16-14-q2@2: Which framework emphasises evidence, context and facilitation? | i-PARIHS | SBAR | ABCDE | SMART | i-PARIHS explains successful implementation through these elements.
-M2#nursing-u16-14-q3@3: A ward has strong evidence for a new practice but staff aren't using it. Which strategy is most likely to help? | Audit and feedback with local champions and leadership support | Emailing the paper once | Telling staff to read it at home | Waiting for staff to adopt it | Active implementation strategies change practice.
+M2#nursing-u16-14-q2@2: Which framework emphasises evidence, context and facilitation? | i-PARIHS | RE-AIM | PDSA cycle | CFIR 2.0 | i-PARIHS explains successful implementation through these elements.
+M2#nursing-u16-14-q3@3: A ward has strong evidence for a new practice but staff aren't using it. Which strategy is most likely to help? | Audit and feedback with local champions and leadership support | Emailing the paper to all staff with a summary of findings | Asking staff to read the guideline in their own time | Adding the practice to the induction pack for new starters | Active implementation strategies change practice.
 TF2#nursing-u16-14-q4@3: Research often takes many years to be adopted into routine practice. | True | The evidence-practice gap is well documented.
 
 ## Clinical guidelines
@@ -623,7 +623,7 @@ Q: What does AGREE II appraise? | The quality of clinical guidelines.
 Q: What does the word "consider" usually signal in a NICE recommendation? | A weaker recommendation than "offer".
 M1#nursing-u16-15-q1@1: Which body produces clinical guidelines in Scotland? | SIGN | NICE only | The MHRA | The CQC | SIGN develops Scottish national guidelines.
 M2#nursing-u16-15-q2@2: Which is an AGREE II domain? | Editorial independence | Hospital car parking | Staff uniform policy | Number of pages | AGREE II assesses independence from funders and conflicts.
-M2#nursing-u16-15-q3@3: A guideline recommends a treatment, but a patient with multiple conditions and different priorities declines it. What should the nurse do? | Respect the decision, discuss alternatives and record the reasons | Insist the guideline must be followed | Give the treatment anyway | Discharge the patient | Guidelines support, not replace, person-centred decisions.
+M2#nursing-u16-15-q3@3: A guideline recommends a treatment, but a patient with multiple conditions and different priorities declines it. What should the nurse do? | Respect the decision, discuss alternatives and record the reasons | Insist that the guideline must be followed for their safety | Give the treatment, as guidelines reflect the best evidence | Refer them for a capacity assessment before going further | Guidelines support, not replace, person-centred decisions.
 MATCH1#nursing-u16-15-q4@2: Match each NICE product to its purpose. | Guideline = Recommendations on care ; Quality standard = Measurable statements of high-quality care ; Technology appraisal = Recommendations on use of new medicines and technologies | Different products serve different purposes.
 
 ## Quality improvement
@@ -664,7 +664,7 @@ Q: What are the three questions of the Model for Improvement? | What are we tryi
 Q: What does an SPC chart distinguish? | Common cause variation from special cause variation.
 M1#nursing-u16-16-q1@1: What does PDSA stand for? | Plan, Do, Study, Act | Prepare, Deliver, Stop, Assess | Plan, Decide, Start, Audit | Practise, Do, See, Adapt | PDSA cycles test changes on a small scale.
 M2#nursing-u16-16-q2@2: In a project to reduce falls, which is a balancing measure? | Staff time spent on the new checks | The number of falls | The percentage of patients assessed | The aim statement | Balancing measures check for unintended effects.
-M3#nursing-u16-16-q3@3: A run chart shows falls dropping below the median for eight consecutive weeks after a change. What does this suggest? | A non-random shift, suggesting the change may be an improvement | Random variation only | That the data are wrong | That the change caused more falls | A run of points on one side of the median signals a shift.
+M3#nursing-u16-16-q3@3: A run chart shows falls dropping below the median for eight consecutive weeks after a change. What does this suggest? | A non-random shift, suggesting the change may be an improvement | Random variation only, as run charts can't detect change | That the data are wrong, since falls never fall that fast | A trend, which needs at least 20 points to be valid | A run of points on one side of the median signals a shift.
 MATCH1#nursing-u16-16-q4@1: Match each measure type to an example. | Outcome = Number of pressure ulcers ; Process = Percentage of patients repositioned on time ; Balancing = Staff overtime hours | Each measure type answers a different question.
 
 ## Clinical audit
@@ -706,8 +706,8 @@ SRC: NICE, Principles for best practice in clinical audit | guidance | 2002 | ht
 SRC: Health Research Authority, Is my study research? decision tool | guidance | 2024 | https://www.hra-decisiontools.org.uk/research/
 Q: What is the final step of the audit cycle? | Re-audit to check whether changes have improved practice.
 Q: How does audit differ from research? | Audit measures practice against existing standards; research generates new knowledge.
-M1#nursing-u16-17-q1@1: What is clinical audit? | Measuring care against explicit standards and making improvements | Testing a new drug | Interviewing patients about experiences only | Inspecting a hospital for registration | Audit measures current practice against explicit standards and then drives change to close gaps.
-M2#nursing-u16-17-q2@2: Which is a well-written audit standard? | 100% of patients aged 65 or over have lying and standing blood pressure recorded within 24 hours | Patients should be looked after well | Staff should try harder | Falls should be reduced | Standards should be specific and measurable.
+M1#nursing-u16-17-q1@1: What is clinical audit? | Measuring care against explicit standards and making improvements | Testing a new treatment against a control to see if it works | Interviewing patients to explore their experiences of care | Inspecting a hospital to decide whether it can be registered | Audit measures current practice against explicit standards and then drives change to close gaps.
+M2#nursing-u16-17-q2@2: Which is a well-written audit standard? | 100% of patients aged 65 or over have lying and standing blood pressure recorded within 24 hours | All older patients should have their blood pressure checked regularly while on the ward | Staff should make every effort to record lying and standing blood pressure where possible | Falls among older inpatients should be reduced by better blood pressure monitoring | Standards should be specific and measurable.
 M2#nursing-u16-17-q3@3: An audit found 40% compliance. Actions were agreed but nothing was checked afterwards. What is missing? | A re-audit to close the loop | More initial data | A research ethics application | A new topic | Without re-audit the loop isn't closed, so nobody knows whether the agreed actions improved care.
 SEQ1#nursing-u16-17-q4@2: Put the stages of the audit cycle in order. | Select a topic ; Set criteria and standards ; Collect data ; Compare with standards ; Implement change ; Re-audit | The cycle is completed by re-audit.
 
@@ -868,7 +868,7 @@ SRC: Health and Care (Staffing) (Scotland) Act 2019 | legislation | 2019 | https
 Q: What is skill mix? | The combination of grades and roles in a team.
 Q: Which UK nation has a Nurse Staffing Levels Act from 2016? | Wales.
 M1#nursing-u16-21-q1@1: Which tool assesses acuity and dependency to inform ward staffing? | Safer Nursing Care Tool | Waterlow risk score | MUST screening tool | AUDIT-C questionnaire | The Safer Nursing Care Tool measures acuity and dependency to inform ward establishment setting.
-M2#nursing-u16-21-q2@2: Under NICE SG1, which is a nursing red flag event? | Missed vital signs observations | A patient going home | A planned admission | A staff training day | Red flags signal staffing problems affecting care.
+M2#nursing-u16-21-q2@2: Under NICE SG1, which is a nursing red flag event? | Missed vital signs observations | A patient discharged before noon | A planned admission for surgery | A shift with agency staff on it | Red flags signal staffing problems affecting care.
 M2#nursing-u16-21-q3@3: A nurse in charge has too few staff for patient acuity. What should they do? | Escalate, report it and record the impact on care | Say nothing and cope | Leave patients unassessed without telling anyone | Send staff home | Unsafe staffing must be escalated, reported through incident systems and its impact on care recorded.
 MATCH2#nursing-u16-21-q4@2: Match each nation to its staffing legislation or guidance. | Wales = Nurse Staffing Levels (Wales) Act 2016 ; Scotland = Health and Care (Staffing) (Scotland) Act 2019 ; England = National Quality Board guidance | Staffing frameworks differ across the UK.
 
@@ -908,7 +908,7 @@ Q: What are Tuckman's four original stages? | Forming, storming, norming and per
 Q: What is psychological safety? | A shared belief that it's safe to take interpersonal risks in a team.
 M1#nursing-u16-22-q1@1: Who described psychological safety in work teams? | Amy Edmondson | Bruce Tuckman | James Reason | Michael Marmot | Edmondson linked psychological safety to team learning.
 M2#nursing-u16-22-q2@2: A new team is arguing over roles and approaches. Which Tuckman stage is this? | Storming | Forming | Norming | Performing | Storming involves conflict as roles are established.
-M3#nursing-u16-22-q3@3: Junior staff on a unit rarely raise concerns at handover. What should the nurse leader do first? | Invite input and respond appreciatively when concerns are raised | Assume they have no concerns | Criticise those who speak up | Shorten handovers | Leaders build psychological safety through their responses.
+M3#nursing-u16-22-q3@3: Junior staff on a unit rarely raise concerns at handover. What should the nurse leader do first? | Invite input and respond appreciatively when concerns are raised | Assume they have no concerns, as nothing has been reported | Remind them firmly that raising concerns is part of the Code | Shorten handovers so there is less pressure on junior staff | Leaders build psychological safety through their responses.
 TF2#nursing-u16-22-q4@3: Rudeness in teams can reduce clinical performance. | True | Incivility affects information sharing and performance.
 
 ## Delegation
@@ -947,7 +947,7 @@ SRC: Nursing and Midwifery Council, Standards of proficiency for nursing associa
 Q: Who is accountable for the decision to delegate? | The person delegating.
 Q: What is the Care Certificate? | A set of standards for the induction of healthcare support workers.
 M1#nursing-u16-23-q1@1: Which is one of the rights of delegation? | The right person | The right uniform | The right pay grade only | The right time of year | The right person must be competent for the task.
-M3#nursing-u16-23-q2@3: A patient's condition is unstable and needs ongoing assessment. Should the nurse delegate their observations to a new support worker? | No; ongoing assessment needs registered nurse judgement | Yes, as observations are always delegable | Yes, without any checks | Yes, but only at night | Unstable patients need registered nurse assessment.
+M3#nursing-u16-23-q2@3: A patient's condition is unstable and needs ongoing assessment. Should the nurse delegate their observations to a new support worker? | No; ongoing assessment needs registered nurse judgement | Yes, as observations can always be delegated | Yes, if the support worker has done them before | Yes, provided NEWS2 is calculated automatically | Unstable patients need registered nurse assessment.
 M2#nursing-u16-23-q3@2: A support worker reports a task done but the nurse hasn't checked it. Which part of delegation is missing? | Supervising and checking the outcome | Choosing an appropriate task | Giving clear instructions first | Selecting a competent person | Delegators must confirm outcomes meet standards.
 MS2#nursing-u16-23-q4@1: Which should a nurse confirm before delegating? | The person is competent ; The task is appropriate ; Clear instructions are given | The person has the most free time ; The task is unpleasant | Safe delegation checks competence, task and communication.
 
@@ -988,7 +988,7 @@ Q: What are the three functions in Proctor's model? | Normative, formative and r
 Q: What does a Professional Nurse Advocate provide? | Restorative clinical supervision and support for quality improvement.
 M1#nursing-u16-24-q1@1: Which function of Proctor's model focuses on support and wellbeing? | Restorative | Normative | Formative | Summative | The restorative function supports wellbeing.
 M2#nursing-u16-24-q2@2: Who confirms a nursing student's proficiency in practice? | The practice assessor | Any healthcare assistant | The patient | The ward clerk | Practice assessors assess and confirm proficiency.
-M3#nursing-u16-24-q3@3: A newly registered nurse feels overwhelmed after a difficult shift. Which support is most appropriate? | Their preceptor, with access to restorative supervision such as a PNA | A disciplinary meeting | Waiting until annual appraisal | Leaving the profession | Preceptorship and restorative supervision support new registrants.
+M3#nursing-u16-24-q3@3: A newly registered nurse feels overwhelmed after a difficult shift. Which support is most appropriate? | Their preceptor, with access to restorative supervision such as a PNA | A formal capability meeting with the ward manager to review performance | Waiting to raise it at the annual appraisal later in the year | Taking sick leave until they feel ready to return to the ward | Preceptorship and restorative supervision support new registrants.
 TF2#nursing-u16-24-q4@2: The practice assessor and academic assessor for a student can be the same person. | False | NMC standards require them to be different people.
 
 ## Service improvement
@@ -1067,7 +1067,7 @@ Q: Who defined clinical governance in 1998? | Scally and Donaldson.
 Q: How often do nurses revalidate with the NMC? | Every three years.
 M1#nursing-u16-26-q1@1: Which is a pillar of clinical governance? | Risk management | Car parking | Catering contracts | Building maintenance | Risk management sits alongside effectiveness, audit, education and involvement as a governance pillar.
 M2#nursing-u16-26-q2@2: Which body regulates health services in Wales? | Healthcare Inspectorate Wales | The CQC | The RQIA | Healthcare Improvement Scotland | Healthcare Inspectorate Wales regulates services in Wales; the CQC covers England only.
-M2#nursing-u16-26-q3@3: How does a staff nurse contribute to clinical governance? | Reporting incidents and taking part in audit | Only by attending board meetings | By avoiding complaints | By ignoring guidelines | Governance is built from everyday practice.
+M2#nursing-u16-26-q3@3: How does a staff nurse contribute to clinical governance? | Reporting incidents and taking part in audit | Attending trust board meetings each month | Reducing the number of complaints made | Leaving governance to the ward manager | Governance is built from everyday practice.
 MATCH2#nursing-u16-26-q4@2: Match each regulator to its nation. | CQC = England ; RQIA = Northern Ireland ; Healthcare Improvement Scotland = Scotland | Regulation is devolved across the UK.
 
 ## Risk management
@@ -1147,9 +1147,9 @@ SRC: Department of Health and Social Care, Fit for the future: 10 Year Health Pl
 SAFE: Health policy and NHS structures change often. Check the latest official sources before relying on details.
 Q: Which Act created integrated care boards in England? | The Health and Care Act 2022.
 Q: What are the three shifts of the 10 Year Health Plan? | Hospital to community, analogue to digital, and sickness to prevention.
-M1#nursing-u16-28-q1@1: Which describes the policy cycle? | Agenda setting, formulation, decision, implementation and evaluation | Assess, plan, implement, evaluate only | Plan, Do, Study, Act | Forming, storming, norming | The policy cycle describes how policy develops.
+M1#nursing-u16-28-q1@1: Which describes the policy cycle? | Agenda setting, formulation, decision, implementation and evaluation | Assessment, diagnosis, planning, implementation and evaluation | Plan, do, study and act, repeated in short cycles of change | Forming, storming, norming, performing and adjourning | The policy cycle describes how policy develops.
 M2#nursing-u16-28-q2@2: Which body replaced clinical commissioning groups in England? | Integrated care boards | Health boards | Primary care trusts | Strategic health authorities | The Health and Care Act 2022 created ICBs.
-M2#nursing-u16-28-q3@3: A nurse wants to influence a proposed national policy. Which is the most direct route? | Respond to the public consultation, alone or via the RCN | Complain on social media only | Ignore it until it's implemented | Refuse to follow it | Public consultations directly seek professional input, and the RCN collates members' views.
+M2#nursing-u16-28-q3@3: A nurse wants to influence a proposed national policy. Which is the most direct route? | Respond to the public consultation, alone or via the RCN | Post their views on social media to build support | Wait until it is implemented and then complain | Write to the local newspaper about the proposal | Public consultations directly seek professional input, and the RCN collates members' views.
 TF1#nursing-u16-28-q4@2: Health services are organised identically across all four UK nations. | False | Health is devolved and differs between nations.
 
 ## Digital health
@@ -1189,8 +1189,8 @@ SAFE: Digital standards and AI guidance change quickly. Check current national a
 Q: What is a virtual ward? | A service that provides hospital-level monitoring and care at home.
 Q: Which standard covers clinical risk management for organisations deploying health IT? | DCB0160.
 M1#nursing-u16-29-q1@1: Which tool lets patients in England book appointments and view records? | The NHS App | The BNF | The Waterlow score | SBAR | The NHS App is a patient-facing digital tool.
-M2#nursing-u16-29-q2@2: Which role oversees clinical risk management for a health IT system? | Clinical safety officer | Ward clerk | Porter | Data entry clerk | DCB standards require a clinical safety officer.
-M3#nursing-u16-29-q3@3: An older patient without a smartphone is offered only app-based follow-up. What should the nurse do? | Offer a non-digital alternative and support | Insist they buy a phone | Discharge without follow-up | Record them as non-compliant | Services shouldn't exclude people without digital access.
+M2#nursing-u16-29-q2@2: Which role oversees clinical risk management for a health IT system? | Clinical safety officer | Caldicott guardian | Senior information risk owner | Data protection officer | DCB standards require a clinical safety officer.
+M3#nursing-u16-29-q3@3: An older patient without a smartphone is offered only app-based follow-up. What should the nurse do? | Offer a non-digital alternative and support | Advise them to buy a smartphone for the app | Ask a relative to download the app for them | Record them as declining follow-up care | Services shouldn't exclude people without digital access.
 TF2#nursing-u16-29-q4@3: Nurses remain accountable for decisions supported by AI tools. | True | Human accountability continues under the NMC Code.
 
 ## Health informatics

@@ -40,8 +40,8 @@ SRC: Joint Formulary Committee, British National Formulary: prescribing in the e
 SRC: World Health Organization, Decade of Healthy Ageing 2021–2030 | guidance | 2020 | https://www.who.int/initiatives/decade-of-healthy-ageing
 Q: What is homeostenosis? | The progressive narrowing of physiological reserve with ageing.
 Q: Why might creatinine look normal in an older person with reduced kidney function? | Low muscle mass produces less creatinine.
-M1#nursing-u15-01-q1@1: What does "start low, go slow" mean in prescribing for older people? | Begin with low doses and increase gradually | Avoid all medicines in older age | Give the maximum dose immediately | Stop medicines when symptoms ease | Altered pharmacokinetics make older people more sensitive to medicines.
-M2#nursing-u15-01-q2@2: Why do some fat-soluble sedatives last longer in older people? | The proportion of body fat increases with age | Older people have more body water | Kidney function improves with age | They absorb medicines faster | More fat increases the distribution and duration of fat-soluble drugs.
+M1#nursing-u15-01-q1@1: What does "start low, go slow" mean in prescribing for older people? | Begin with low doses and increase gradually | Avoid starting any new medicines in older age | Start at the usual adult dose and reduce if needed | Stop medicines as soon as the symptoms ease | Altered pharmacokinetics make older people more sensitive to medicines.
+M2#nursing-u15-01-q2@2: Why do some fat-soluble sedatives last longer in older people? | The proportion of body fat increases with age | Older people have more total body water | Liver blood flow increases with age | They absorb medicines faster from the gut | More fat increases the distribution and duration of fat-soluble drugs.
 M3#nursing-u15-01-q3@3: A previously independent 88-year-old becomes confused and falls after starting a new sleeping tablet. Which concept best explains this? | Homeostenosis | Normal ageing that needs no action | A sudden psychiatric illness | An unrelated coincidence | Reduced reserve means a small change causes major decline.
 TF2#nursing-u15-01-q4@3: Older people may not mount a fever when they have a serious infection. | True | Reduced thermoregulatory and immune responses can mask infection.
 
@@ -82,7 +82,7 @@ SRC: British Geriatrics Society, Fit for Frailty part 1: consensus best practice
 Q: Name the five criteria of the frailty phenotype. | Unintentional weight loss, exhaustion, weakness, slow walking speed and low physical activity.
 Q: What is the electronic Frailty Index? | A primary care tool that identifies frailty using accumulated health deficits in electronic records.
 M1#nursing-u15-02-q1@1: How many frailty phenotype criteria indicate frailty? | Three or more | One | Two | All five only | Three or more of the five criteria define frailty in Fried's model.
-M2#nursing-u15-02-q2@2: Which intervention has strong evidence for improving frailty? | Progressive resistance and balance exercise | Bed rest | Long-term sedation | Avoiding all protein | Exercise is among the most effective interventions.
+M2#nursing-u15-02-q2@2: Which intervention has strong evidence for improving frailty? | Progressive resistance and balance exercise | Bed rest to conserve energy for recovery | High-calorie supplements on their own | Vitamin B12 injections every three months | Exercise is among the most effective interventions.
 M2#nursing-u15-02-q3@3: Which model underpins the electronic Frailty Index? | The cumulative deficit model | The frailty phenotype | The stages of change | The biopsychosocial model | The electronic Frailty Index counts accumulated deficits in primary care records, following Rockwood's cumulative deficit model.
 TF2#nursing-u15-02-q4@1: People can move between non-frail, pre-frail and frail states. | True | Frailty is dynamic and can improve with intervention.
 
@@ -121,9 +121,9 @@ SRC: Royal College of Physicians, National Audit of Inpatient Falls | primary | 
 SRC: Montero-Odasso M and others, World guidelines for falls prevention and management for older adults, Age and Ageing 51(9) | guidance | 2022
 Q: What blood pressure change on standing suggests orthostatic hypotension? | A fall in systolic of 20 mmHg or more, or diastolic of 10 mmHg or more, within 3 minutes.
 Q: What are the complications of a long lie? | Pressure damage, dehydration, hypothermia, pneumonia and rhabdomyolysis.
-M1#nursing-u15-03-q1@1: Which medicines increase falls risk? | Sedatives and antihypertensives | Vitamin D supplements | Emollient creams | Eye drops for dry eyes | Many medicines cause dizziness, sedation or hypotension.
+M1#nursing-u15-03-q1@1: Which medicines increase falls risk? | Sedatives and antihypertensives | Vitamin D and calcium tablets | Emollient creams and ointments | Proton pump inhibitors | Many medicines cause dizziness, sedation or hypotension.
 M2#nursing-u15-03-q2@2: An older man's blood pressure is 142/80 lying and 116/72 after 3 minutes standing, and he feels dizzy. What does this show? | Orthostatic hypotension | Normal blood pressure response | Hypertension only | Measurement error | A 26 mmHg systolic drop with symptoms indicates orthostatic hypotension.
-M2#nursing-u15-03-q3@3: A woman who lives alone fell and lay on the floor overnight. Which complication should be checked for? | Rhabdomyolysis and pressure damage | A sprained thumb only | Hay fever | Hair loss | Long lies cause muscle breakdown, pressure injury, dehydration and hypothermia.
+M2#nursing-u15-03-q3@3: A woman who lives alone fell and lay on the floor overnight. Which complication should be checked for? | Rhabdomyolysis and pressure damage | Hyperglycaemia and ketoacidosis | Fluid overload and oedema | Hypertension and headache | Long lies cause muscle breakdown, pressure injury, dehydration and hypothermia.
 MS2#nursing-u15-03-q4@3: Which interventions reduce falls in older people? | Strength and balance exercise ; Medication review ; Home hazard modification | Prolonged bed rest ; Routine night sedation | Multifactorial interventions reduce falls.
 
 ## Dementia
@@ -207,7 +207,7 @@ Q: What does the 4AT assess? | Alertness, orientation (AMT4), attention and acut
 Q: Name three delirium subtypes. | Hyperactive, hypoactive and mixed.
 M1#nursing-u15-05-q1@1: What 4AT score suggests possible delirium? | 4 or more | 1 | 0 | Exactly 2 | A score of 4 or more suggests possible delirium.
 M2#nursing-u15-05-q2@2: Which is part of multicomponent delirium prevention? | Making sure glasses and hearing aids are used | Moving the patient between wards often | Routine night sedation | Keeping lights on all night | Addressing sensory impairment reduces delirium risk.
-M3#nursing-u15-05-q3@3: An 84-year-old becomes acutely agitated on day two after admission. Before considering medicines, what should the nurse do? | Look for causes such as pain or retention | Request haloperidol immediately | Restrain her in bed | Tell her family to stay away | Treating the underlying cause is the priority.
+M3#nursing-u15-05-q3@3: An 84-year-old becomes acutely agitated on day two after admission. Before considering medicines, what should the nurse do? | Look for causes such as pain or retention | Ask for haloperidol to settle her quickly | Use bed rails to stop her getting out | Ask her family to leave so she can rest | Treating the underlying cause is the priority.
 MS2#nursing-u15-05-q4@2: Which are risk factors for delirium? | Existing dementia ; Hip fracture ; Severe illness | Being under 40 and well ; Good sleep | These factors increase delirium risk.
 
 ## Polypharmacy
@@ -243,7 +243,7 @@ SRC: Scottish Government, Polypharmacy guidance: realistic prescribing, 3rd edit
 SRC: NICE NG5, Medicines optimisation | guidance | 2015 | https://www.nice.org.uk/guidance/ng5
 Q: What do STOPP/START criteria identify? | Potentially inappropriate medicines to stop and beneficial medicines that may have been omitted.
 Q: What is anticholinergic burden? | The cumulative effect of medicines with anticholinergic properties.
-M1#nursing-u15-06-q1@1: Which effect is associated with a high anticholinergic burden? | Confusion and constipation | Improved memory | Lower falls risk | Increased saliva | Anticholinergic effects include confusion, constipation and urinary retention.
+M1#nursing-u15-06-q1@1: Which effect is associated with a high anticholinergic burden? | Confusion and constipation | Diarrhoea and drooling | A slow heart rate | Pinpoint pupils | Anticholinergic effects include confusion, constipation and urinary retention.
 M2#nursing-u15-06-q2@2: What is deprescribing? | The planned, supervised reduction or stopping of medicines | Prescribing more medicines to treat side effects | Changing to a different brand | Stopping all medicines suddenly | Deprescribing is a deliberate, monitored process.
 M2#nursing-u15-06-q3@3: An older woman on a bladder antimuscarinic, an older antihistamine and amitriptyline is increasingly confused. What should the nurse raise? | Her anticholinergic burden, for a medication review | That confusion is normal at her age | A need for more sedatives | Nothing, as the medicines are prescribed | Several anticholinergic medicines together can cause confusion.
 TF2#nursing-u15-06-q4@2: Some medicines, such as benzodiazepines, need gradual reduction when deprescribed. | True | Stopping suddenly can cause withdrawal or rebound effects.
@@ -284,8 +284,8 @@ SRC: NICE CG49, Faecal incontinence in adults: management | guidance | 2007 | ht
 SRC: NHS England, Excellence in continence care: practical guidance for commissioners and leaders | guidance | 2018 | https://www.england.nhs.uk/publication/excellence-in-continence-care/
 Q: What is prompted voiding? | A toileting programme where people are regularly asked and helped to use the toilet.
 Q: How does incontinence-associated dermatitis differ from pressure damage? | It is caused by moisture from urine or faeces, is usually diffuse and in skin folds, rather than over bony prominences.
-M1#nursing-u15-07-q1@1: What is a bladder diary? | A record of drinks and voiding over days | A list of medicines | A pad changing chart only | A diet plan | Bladder diaries help identify patterns and causes.
-M2#nursing-u15-07-q2@2: Why should indwelling catheters be avoided where possible in older people? | They increase infection risk and reduce function | They improve mobility | They prevent all falls | They are required in hospital | Catheters should be used only when clearly indicated.
+M1#nursing-u15-07-q1@1: What is a bladder diary? | A record of drinks and voiding over days | A list of medicines affecting the bladder | A chart of pad changes over 24 hours | A plan for timing fluids around the day | Bladder diaries help identify patterns and causes.
+M2#nursing-u15-07-q2@2: Why should indwelling catheters be avoided where possible in older people? | They increase infection risk and reduce function | They are needed to monitor fluid balance in all cases | They reduce the risk of pressure damage from wet skin | They prevent falls when getting up to the toilet | Catheters should be used only when clearly indicated.
 M2#nursing-u15-07-q3@3: A man with dementia has new urinary incontinence and hasn't opened his bowels for five days. What should the nurse consider? | Constipation causing urinary symptoms or retention | That incontinence is inevitable in dementia | Fitting a catheter immediately | Using larger pads | Constipation commonly causes urinary problems and should be treated.
 MS2#nursing-u15-07-q4@2: Which reduce incontinence-associated dermatitis? | Prompt cleansing with pH-balanced cleansers ; Barrier products ; Appropriate containment | Leaving pads unchanged ; Scrubbing with soap and water | Gentle cleansing and barriers protect skin.
 
@@ -410,7 +410,7 @@ SRC: British Geriatrics Society, Joining the dots: a blueprint for preventing an
 SRC: Chartered Society of Physiotherapy, Mobility and deconditioning resources | guidance | 2023 | https://www.csp.org.uk/
 Q: What is hospital-associated deconditioning? | Loss of strength and function during a hospital stay.
 Q: What footwear is safest for older people in hospital? | Well-fitting shoes or slippers with a back and non-slip soles.
-M1#nursing-u15-10-q1@1: Which is a consequence of bed rest in older people? | Rapid loss of muscle strength | Increased muscle mass | Lower risk of VTE | Improved continence | Older people lose muscle strength quickly in bed, leading to falls, pressure injuries and loss of independence.
+M1#nursing-u15-10-q1@1: Which is a consequence of bed rest in older people? | Rapid loss of muscle strength | Rising blood pressure at rest | Lower risk of a blood clot | Improved bladder control | Older people lose muscle strength quickly in bed, leading to falls, pressure injuries and loss of independence.
 M2#nursing-u15-10-q2@2: An older man's walking frame is kept across the room so it doesn't get in the way. What is the problem? | He can't reach it, raising falls risk | Nothing, as tidiness matters most | Frames should always be stored away | He should use a wheelchair instead | Aids must be within reach to be used safely.
 M2#nursing-u15-10-q3@3: A woman who walked independently before admission has stayed in bed for three days. What should the nurse do? | Get her up and moving safely | Keep her in bed until discharge | Use a hoist for all transfers | Wait for her to ask to get up | Early mobilisation prevents further decline.
 MS2#nursing-u15-10-q4@3: Which support safe mobility in hospital? | Walking aids within reach ; Non-slip footwear ; Clear pathways to the toilet | Walking in socks ; Cluttered bed spaces | Simple measures reduce falls and support independence.
@@ -452,8 +452,8 @@ SRC: NHS England, Intermediate care framework for rehabilitation, reablement and
 SRC: Care and Support (Charging and Assessment of Resources) Regulations 2014 (intermediate care and reablement) | legislation | 2014 | https://www.legislation.gov.uk/uksi/2014/2672
 Q: What is reablement? | Short-term support to help people relearn daily living skills at home.
 Q: Name three types of intermediate care. | Bed-based, home-based, reablement and crisis response.
-M1#nursing-u15-11-q1@1: What is the main aim of intermediate care? | Short-term recovery support to regain independence | Permanent nursing home placement | Long-term hospital stays | Surgery | Intermediate care is time-limited and recovery-focused.
-M2#nursing-u15-11-q2@2: Which is a person-centred rehabilitation goal? | "Walk to the post box to send letters" | "Mobilise as able" | "Improve function" | "Complete physiotherapy" | Personal, specific goals motivate and guide rehabilitation.
+M1#nursing-u15-11-q1@1: What is the main aim of intermediate care? | Short-term recovery support to regain independence | Permanent placement in a nursing or residential home | Extended stays on an acute hospital ward | Specialist end-of-life care in a hospice | Intermediate care is time-limited and recovery-focused.
+M2#nursing-u15-11-q2@2: Which is a person-centred rehabilitation goal? | "Walk to the post box to send letters" | "Mobilise as able with the frame" | "Improve function and independence" | "Complete the physiotherapy plan" | Personal, specific goals motivate and guide rehabilitation.
 M3#nursing-u15-11-q3@3: A man with mild dementia is recovering from a hip fracture. A colleague suggests he can't benefit from rehabilitation. What is the best response? | Explain that adapted rehab can help | Agree and plan care home placement | Refuse all therapy input | Discharge him without support | Evidence supports rehabilitation for people with dementia.
 TF2#nursing-u15-11-q4@3: Delays waiting for intermediate care can cause further deconditioning in hospital. | True | Timely flow preserves function.
 
@@ -579,7 +579,7 @@ Q: What can advance care planning lead to? | Advance statements, advance decisio
 Q: What is EPaCCS? | Electronic Palliative Care Coordination Systems for sharing end-of-life care preferences.
 M1#nursing-u15-14-q1@1: Who leads advance care planning? | The person, with support | The hospital manager | The GP alone, without the person | The family alone | Advance care planning is voluntary and person-led.
 M2#nursing-u15-14-q2@2: When is a good time to start advance care planning? | Early, after a progressive diagnosis | Only in the last hours of life | Only after the person loses capacity | Never, as it upsets people | Early conversations allow the person to take part fully.
-M2#nursing-u15-14-q3@3: A woman's advance care plan is in a folder at home, but she is admitted to hospital at night. What would help? | Recording plans in shared electronic records accessible to all services | Keeping the plan only at home | Asking staff to guess her wishes | Writing a new plan in the emergency department | Sharing plans makes them usable when needed.
+M2#nursing-u15-14-q3@3: A woman's advance care plan is in a folder at home, but she is admitted to hospital at night. What would help? | Recording plans in shared electronic records accessible to all services | Keeping the plan in its folder at home, where her family can find it | Asking the admitting team to use their judgement about her wishes | Writing a new plan with her in the emergency department that night | Sharing plans makes them usable when needed.
 TF2#nursing-u15-14-q4@3: Wishes recorded in advance care planning can change and should be reviewed. | True | Preferences can change as circumstances change.
 
 ## Palliative care
@@ -616,7 +616,7 @@ SRC: Cicely Saunders Institute, Integrated Palliative care Outcome Scale (IPOS) 
 Q: Name the three illness trajectories. | Short period of evident decline, long-term limitations with intermittent serious episodes, and prolonged dwindling.
 Q: Name two of the six ambitions for palliative and end-of-life care. | Each person is seen as an individual; fair access to care; maximising comfort and wellbeing; coordinated care; all staff prepared to care; each community prepared to help.
 M1#nursing-u15-15-q1@1: Which trajectory is typical of frailty and dementia? | Prolonged dwindling | Short period of evident decline | Sudden recovery | No decline | Frailty and dementia show slow, steady decline.
-M2#nursing-u15-15-q2@2: Which trajectory is typical of heart failure and COPD? | Long-term limitations with intermittent serious episodes | Prolonged dwindling only | Short decline over days | Full recovery | Organ failure such as heart failure and COPD shows gradual decline punctuated by serious exacerbations, any of which may be fatal.
+M2#nursing-u15-15-q2@2: Which trajectory is typical of heart failure and COPD? | Long-term limitations with intermittent serious episodes | Prolonged gradual dwindling over many years | A short, predictable decline over weeks | Steady function until a sudden final decline | Organ failure such as heart failure and COPD shows gradual decline punctuated by serious exacerbations, any of which may be fatal.
 M2#nursing-u15-15-q3@3: Which group has historically had lower access to specialist palliative care? | People with non-cancer conditions | People with cancer | Younger adults with cancer | Hospice staff | Access has been inequitable for non-cancer conditions.
 MATCH1#nursing-u15-15-q4@1: Match each condition to its typical trajectory. | Cancer = Short period of evident decline ; Heart failure = Intermittent serious episodes ; Dementia = Prolonged dwindling | Trajectories help plan care.
 
@@ -663,9 +663,9 @@ SRC: NICE NG31, Care of dying adults in the last days of life | guidance | 2015 
 SAFE: Palliative medicines, including anti-emetics, opioids and sedatives, are prescribed and given according to palliative care guidelines, the prescription and local policy.
 Q: Why should laxatives be prescribed with regular opioids? | Opioids almost always cause constipation.
 Q: Does oxygen relieve breathlessness in people who aren't hypoxic? | Usually not; a fan, positioning and prescribed opioids are often more helpful.
-M1#nursing-u15-16-q1@1: Which simple measure can relieve breathlessness? | A handheld fan directed at the face | Lying flat | Restricting fluids | Turning up the heating | Airflow on the face reduces the sensation of breathlessness.
+M1#nursing-u15-16-q1@1: Which simple measure can relieve breathlessness? | A handheld fan directed at the face | Lying flat with a single pillow | Restricting fluids to reduce sputum | Keeping the room warm and closed | Airflow on the face reduces the sensation of breathlessness.
 M2#nursing-u15-16-q2@2: A patient's nausea is caused by kidney failure (a metabolic cause). Which anti-emetic is often used? | Haloperidol | Cyclizine for vestibular causes only | Metoclopramide for gastric stasis only | None, as nausea can't be treated | Haloperidol acts on the chemoreceptor trigger zone for chemical causes.
-M3#nursing-u15-16-q3@3: A dying man becomes restless and agitated. What should the nurse check before considering sedation? | Reversible causes such as pain, a full bladder or constipation | Nothing, as agitation is normal when dying | His blood pressure only | Whether the family want sedation | Treating reversible causes may relieve agitation without sedation.
+M3#nursing-u15-16-q3@3: A dying man becomes restless and agitated. What should the nurse check before considering sedation? | Reversible causes such as pain, a full bladder or constipation | Nothing further, as agitation is expected when dying | His blood pressure and oxygen saturation only | Whether the family would prefer him to be sedated | Treating reversible causes may relieve agitation without sedation.
 MS2#nursing-u15-16-q4@2: Which are non-drug measures for breathlessness? | A handheld fan ; Positioning upright ; Breathing techniques | Lying flat ; Rushing activities | Non-drug measures are effective and empowering.
 
 ## Pain management
@@ -705,8 +705,8 @@ SRC: Warden V, Hurley AC, Volicer L, Development and psychometric evaluation of 
 SAFE: Opioid prescribing, titration and route conversion follow the prescriber, palliative care formularies and local policy; nurses check doses and report toxicity.
 Q: What is total pain? | Cicely Saunders' concept of combined physical, psychological, social and spiritual suffering.
 Q: Name two observational pain tools for people with dementia. | PAINAD and the Abbey pain scale.
-M1#nursing-u15-17-q1@1: How should analgesia be given for persistent pain? | Regularly, "by the clock", with breakthrough doses available | Only when pain becomes severe | Once a week | Only at night | Regular dosing keeps analgesic levels steady and prevents pain returning, with breakthrough doses for extra pain.
-M2#nursing-u15-17-q2@2: Which sign suggests opioid toxicity? | Myoclonic jerks and increasing drowsiness | Improved alertness | Increased appetite | Lower blood glucose | Myoclonus and drowsiness are signs of toxicity.
+M1#nursing-u15-17-q1@1: How should analgesia be given for persistent pain? | Regularly, "by the clock", with breakthrough doses available | Only when the pain becomes severe, to avoid dependence | As a single long-acting dose once a week by patch only | At night only, so the person is alert during the day | Regular dosing keeps analgesic levels steady and prevents pain returning, with breakthrough doses for extra pain.
+M2#nursing-u15-17-q2@2: Which sign suggests opioid toxicity? | Myoclonic jerks and increasing drowsiness | Improved alertness and better sleep | Diarrhoea and increased appetite | Dilated pupils and a fast heart rate | Myoclonus and drowsiness are signs of toxicity.
 M3#nursing-u15-17-q3@3: A patient on oral morphine can no longer swallow and needs a syringe pump. What should the nurse ensure? | A prescriber-checked dose conversion | The same total dose is given subcutaneously | The morphine is stopped | The family choose the dose | Route changes alter doses and must be calculated and checked.
 TF2#nursing-u15-17-q4@1: Correctly used opioids in palliative care rarely cause addiction or hasten death. | True | Addressing this myth helps people accept effective pain relief.
 
@@ -748,7 +748,7 @@ SRC: General Medical Council, Treatment and care towards the end of life: good p
 SRC: Marie Curie, Talking about dying: resources for professionals | guidance | 2024 | https://www.mariecurie.org.uk/
 Q: What does SPIKES stand for? | Setting, perception, invitation, knowledge, emotions, strategy and summary.
 Q: What is collusion in end-of-life care? | A request, often from family, to withhold information from the person.
-M1#nursing-u15-18-q1@1: What is the first step in SPIKES? | Setting up a private, appropriate environment | Giving the diagnosis immediately | Asking about funeral plans | Leaving the room | A private, uninterrupted setting comes first.
+M1#nursing-u15-18-q1@1: What is the first step in SPIKES? | Setting up a private, appropriate environment | Giving the diagnosis clearly at the start | Asking what the person already knows | Inviting the person to set the agenda | A private, uninterrupted setting comes first.
 M2#nursing-u15-18-q2@2: A patient asks, "Am I dying?" What is the best first response? | "What makes you ask?" | "Don't worry, you'll be fine." | "I can't talk about that." | "Ask the doctor tomorrow." | Exploring the question helps understand what the person wants to know.
 M3#nursing-u15-18-q3@3: A daughter asks the nurse not to tell her father that his cancer has spread. What is the best approach? | Explore her fears and his right to know | Agree and withhold everything | Tell him immediately without involving her | Refuse to speak to the daughter | Addressing collusion respects both the family and the patient's rights.
 MS2#nursing-u15-18-q4@2: Which support good end-of-life conversations? | Allowing silence ; Checking understanding ; Using a professional interpreter | Using medical jargon ; Rushing to finish | These help people understand and feel supported.
@@ -786,9 +786,9 @@ SRC: NICE NG31, Care of dying adults in the last days of life | guidance | 2015 
 SRC: Neuberger J and others, More care, less pathway: a review of the Liverpool Care Pathway | primary | 2013 | https://www.gov.uk/government/publications/review-of-liverpool-care-pathway-for-dying-patients
 Q: Name the five priorities for care of the dying person. | Recognise, communicate, involve, support, and plan and do.
 Q: Why was the Liverpool Care Pathway phased out? | Concerns that it was applied as a tick-box process without individual care or communication.
-M1#nursing-u15-19-q1@1: Which is one of the five priorities for care of the dying person? | Involve the dying person and those important to them | Increase observations to hourly | Stop all communication with families | Transfer to hospital in every case | Involvement in decisions is a core priority.
+M1#nursing-u15-19-q1@1: Which is one of the five priorities for care of the dying person? | Involve the dying person and those important to them | Increase observations to hourly to detect any change | Limit family visits so that the person can rest | Transfer to hospital so that all options are open | Involvement in decisions is a core priority.
 M2#nursing-u15-19-q2@2: A dying person can no longer drink much. What is essential regardless of other hydration decisions? | Regular mouth care | Insisting on oral fluids | Stopping all care | Weighing daily | Mouth care maintains comfort whatever the hydration plan.
-M2#nursing-u15-19-q3@3: A man thought to be dying becomes more alert and asks for food. What should happen? | Review and revise the care plan, as dying is uncertain | Continue the end-of-life plan unchanged | Refuse food because he is dying | Ignore the change | Plans must be reviewed as the situation changes.
+M2#nursing-u15-19-q3@3: A man thought to be dying becomes more alert and asks for food. What should happen? | Review and revise the care plan, as dying is uncertain | Continue the end-of-life plan unchanged, as before | Offer sips only, as food may cause him to aspirate | Restart all his usual medicines and observations | Plans must be reviewed as the situation changes.
 SEQ2#nursing-u15-19-q4@1: Put the five priorities for care in order. | Recognise ; Communicate ; Involve ; Support ; Plan and do | The priorities move from recognition to delivering an individual plan.
 
 ## Bereavement support
@@ -829,7 +829,7 @@ Q: What is the dual process model of grief? | A model in which people oscillate 
 Q: What is prolonged grief disorder? | Persistent, intense grief affecting daily life well beyond expected norms.
 M1#nursing-u15-20-q1@1: Which model describes oscillating between focusing on loss and adjusting to life changes? | The dual process model | The stages of change | The nursing process | The biopsychosocial model | Stroebe and Schut described this oscillation.
 M2#nursing-u15-20-q2@2: A widow says she still talks to her late husband each evening and finds comfort in it. How should this be understood? | As a healthy continuing bond | As a sign of psychosis | As denial needing correction | As prolonged grief disorder | Continuing bonds are a normal part of grieving.
-M2#nursing-u15-20-q3@3: Most bereaved people need which level of support? | Support from family, friends and information | Specialist psychological therapy | Hospital admission | No support at all | Most people cope with general support; fewer need specialist help.
+M2#nursing-u15-20-q3@3: Most bereaved people need which level of support? | Support from family, friends and information | Specialist psychological therapy for grief | Referral to a bereavement counsellor | Antidepressants for the first few months | Most people cope with general support; fewer need specialist help.
 TF2#nursing-u15-20-q4@3: Prolonged grief disorder is recognised in ICD-11. | True | It describes persistent, impairing grief beyond expected norms.
 
 ## Family support
@@ -869,9 +869,9 @@ SRC: Carers UK, State of caring report | primary | 2024 | https://www.carersuk.o
 SRC: Hospice UK, Family meetings in palliative care resources | guidance | 2023 | https://www.hospiceuk.org/
 Q: What is anticipatory grief? | Grief experienced before an expected death.
 Q: What is respite care? | Short-term care that gives carers a break.
-M1#nursing-u15-21-q1@1: What should be checked before sharing information with family? | Who the person wants to receive information | The family's address | The family's occupation | Whether the family drive | Consent governs information sharing where the person has capacity.
+M1#nursing-u15-21-q1@1: What should be checked before sharing information with family? | Who the person wants to receive information | Which relative is recorded as next of kin | Whether the family have power of attorney | Whether the family have visited this week | Consent governs information sharing where the person has capacity.
 M2#nursing-u15-21-q2@2: A wife caring for her husband with advanced dementia says she feels she's "already lost him". What is she describing? | Anticipatory grief | Prolonged grief disorder | Denial | Depression only | Grief before death is common in long illnesses.
-M2#nursing-u15-21-q3@3: Which is a key element of a good family meeting? | Agreeing and recording a plan with clear next steps | Holding it in a busy corridor | Excluding the patient's wishes | Using technical jargon | Clear plans and records make meetings effective.
+M2#nursing-u15-21-q3@3: Which is a key element of a good family meeting? | Agreeing and recording a plan with clear next steps | Letting the family lead and set the whole agenda | Keeping it short by avoiding difficult subjects | Having the consultant explain all the test results | Clear plans and records make meetings effective.
 MS2#nursing-u15-21-q4@1: Which support carers? | Carer's assessments ; Respite care ; Information and contact numbers | Ignoring their own health ; Excluding them from care | Carers need practical and emotional support.
 
 ## Ethical decision-making
@@ -911,7 +911,7 @@ SRC: General Medical Council, Treatment and care towards the end of life: good p
 SRC: British Medical Association, Royal College of Physicians, Clinically-assisted nutrition and hydration (CANH) and adults who lack the capacity to consent: guidance for decision-making in England and Wales | guidance | 2018 | https://www.bma.org.uk/
 Q: What are the four quadrants in clinical ethics? | Medical indications, patient preferences, quality of life and contextual features.
 Q: Are withholding and withdrawing treatment ethically different in UK guidance? | No, they are considered ethically and legally equivalent.
-M1#nursing-u15-22-q1@1: What is a ceiling of care? | An agreed limit on treatment escalation | A limit on visitors | The height of a hospital bed | The maximum length of stay | Ceilings of care guide escalation decisions.
+M1#nursing-u15-22-q1@1: What is a ceiling of care? | An agreed limit on treatment escalation | An agreed limit on visitors at the bedside | The highest dose allowed for a medicine | The maximum length of a hospital stay | Ceilings of care guide escalation decisions.
 M2#nursing-u15-22-q2@2: Which quadrant considers the person's own view of how treatment would affect their life? | Quality of life | Contextual features | Medical indications | Patient preferences about food | Quality of life focuses on the person's own perspective.
 M3#nursing-u15-22-q3@3: A family insists on continuing all treatment for their father, who lacks capacity, but the team believes it is no longer in his best interests. What should happen? | Explore views, seek second opinions, then court | Stop treatment immediately without discussion | Continue indefinitely to avoid conflict | Ask the family to sign a form | Structured steps help resolve disagreement fairly.
 MATCH1#nursing-u15-22-q4@1: Match each quadrant to an example. | Medical indications = Likely benefit of antibiotics ; Patient preferences = Advance statement wishes ; Quality of life = Person's view of living with a feeding tube ; Contextual features = Family and legal considerations | The quadrants organise ethical discussion.

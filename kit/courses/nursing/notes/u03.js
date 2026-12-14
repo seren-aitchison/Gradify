@@ -63,7 +63,7 @@ K: Person-centred care is a core NMC value (Code 1 and 2): treat people as indiv
 !: Diagnostic overshadowing is a known cause of avoidable deaths in people with learning disabilities. Assess new symptoms as new.
 Q: What is diagnostic overshadowing? | Wrongly attributing new symptoms to an existing diagnosis (such as a learning disability or mental illness) instead of assessing them.
 Q: What is a hospital passport? | A document, usually held by a person with a learning disability, setting out their needs, communication and preferences for health staff.
-M1#nursing-u03-02-q1@1: Which question best supports person-centred assessment? | "What matters to you most while you're here?" | "Have you taken your tablets?" | "Is your pain better?" | "Which ward were you on before?" | "Do you understand the rules?" | Asking what matters to the person centres care on their goals.
+M1#nursing-u03-02-q1@1: Which question best supports person-centred assessment? | "What matters to you most while you're here?" | "Have you taken all your tablets this morning?" | "Is your pain better than it was yesterday?" | "Which ward were you on before coming here?" | "Do you understand the visiting rules here?" | Asking what matters to the person centres care on their goals.
 M2#nursing-u03-02-q2@2: A man with a learning disability becomes agitated; staff say "that's just his behaviour". What should the nurse do first? | Assess for a physical cause such as pain or infection | Accept the explanation and give PRN sedation | Ask him firmly to calm down and sit quietly | Record "challenging behaviour" and move on | Wait until his carer visits to discuss it | Behaviour change may signal pain or illness; avoid diagnostic overshadowing.
 
 ## History taking
@@ -184,7 +184,7 @@ P: Before touching anything, take a few seconds at the door or bedside. Look at 
 K: Trust your first impression of "unwell". Mottled skin, confusion and laboured breathing are warning signs.
 Q: Name three colours you might note on general inspection. | Pallor, cyanosis, jaundice, flushing, mottling (any three).
 Q: What does speaking in only short phrases suggest? | Significant breathlessness.
-M1#nursing-u03-06-q1@1: Which finding on inspection suggests central cyanosis? | Blue discolouration of the lips and tongue | Pale fingertips in a cold room | Yellow sclera | Red cheeks | Bruising on the arm | Central cyanosis indicates low oxygen in arterial blood.
+M1#nursing-u03-06-q1@1: Which finding on inspection suggests central cyanosis? | Blue discolouration of the lips and tongue | Pale, cool fingertips in a cold room | Yellow discolouration of the sclera | Flushed red cheeks and warm skin | Blue fingertips with warm lips | Central cyanosis indicates low oxygen in arterial blood.
 M2#nursing-u03-06-q2@2: On entering a bay, a nurse sees a patient sitting forward, using neck muscles to breathe and unable to finish a sentence. What should the nurse do first? | Call for help and start an ABCDE assessment | Complete the admission paperwork | Offer a cup of tea | Wait to record routine observations at the next round | Ask the patient to lie flat | Signs of respiratory distress need an immediate response.
 
 ## Vital signs
@@ -280,8 +280,8 @@ P: Pulse oximeters and blood pressure machines display a heart rate, but can mis
 K: A rising heart rate, especially with a falling blood pressure, suggests shock until proven otherwise.
 Q: How long should you count an irregular pulse? | A full 60 seconds.
 Q: What is a pulse deficit? | The difference between the apical and radial pulse rates, found when some beats don't produce a palpable radial pulse (for example in atrial fibrillation).
-M1#nursing-u03-09-q1@1: What is the normal resting heart rate range for adults? | 60 to 100 beats per minute | 40 to 60 | 100 to 140 | 20 to 40 | 120 to 160 | 60–100 bpm is the usual adult resting range.
-M2#nursing-u03-09-q2@2: A post-operative patient's pulse rises from 80 to 118 over three hours, with blood pressure falling. What should the nurse suspect and do? | Possible bleeding or shock: assess with ABCDE and escalate urgently | Anxiety: reassure and recheck in four hours | Normal post-operative response, no action | Equipment fault, ignore | Give a beta-blocker | Rising heart rate with falling blood pressure is a warning sign of hypovolaemia.
+M1#nursing-u03-09-q1@1: What is the normal resting heart rate range for adults? | 60 to 100 beats per minute | 40 to 60 beats per minute | 100 to 140 beats per minute | 30 to 50 beats per minute | 120 to 160 beats per minute | 60–100 bpm is the usual adult resting range.
+M2#nursing-u03-09-q2@2: A post-operative patient's pulse rises from 80 to 118 over three hours, with blood pressure falling. What should the nurse suspect and do? | Possible bleeding or shock: assess with ABCDE and escalate urgently | Anxiety about the operation: reassure and recheck in four hours | A normal post-operative response, so continue routine observations | A faulty monitor: change the probe and repeat the obs next round | Pain causing a stress response: give analgesia and wait an hour | Rising heart rate with falling blood pressure is a warning sign of hypovolaemia.
 
 ## Respiratory rate
 S: Respiratory rate is the number of breaths per minute. It is one of the most sensitive early signs of deterioration and one of the most poorly recorded.
@@ -367,7 +367,7 @@ K: A normal SpO2 on high-flow oxygen does not mean the person is well. Look at t
 Q: What is the usual target saturation range for acutely ill adults? | 94–98% (BTS guidance).
 Q: Name three limitations of pulse oximetry. | Poor perfusion, movement, nail varnish, carbon monoxide poisoning, overestimation in darker skin, no information about CO2 (any three).
 M1#nursing-u03-12-q1@1: For a patient with known hypercapnic respiratory failure, what target saturation is usually prescribed? | 88–92% | 94–98% | 100% | 80–85% | 92–96% | Lower targets reduce the risk of worsening hypercapnia in at-risk patients.
-M2#nursing-u03-12-q2@2: A patient on 4 L/min oxygen has SpO2 97% but a respiratory rate of 28 and is becoming drowsy. What is the best interpretation? | The patient is deteriorating despite normal saturation; escalate urgently | The patient is stable because saturation is normal | Reduce oxygen and recheck in four hours | Drowsiness means they're comfortable | Remove the oximeter as it's wrong | Rising respiratory rate and drowsiness are warning signs; saturation alone is reassuring only in context.
+M2#nursing-u03-12-q2@2: A patient on 4 L/min oxygen has SpO2 97% but a respiratory rate of 28 and is becoming drowsy. What is the best interpretation? | The patient is deteriorating despite normal saturation; escalate urgently | The patient is stable, because the saturation is within the target range | The oxygen is too high, so reduce it and recheck in four hours' time | Drowsiness shows they are comfortable and resting well on the oxygen | The oximeter reading is wrong, so remove it and count the rate again | Rising respiratory rate and drowsiness are warning signs; saturation alone is reassuring only in context.
 
 ## Pain assessment
 S: Pain is an unpleasant sensory and emotional experience. Accurate, regular assessment, using the right tool for the person, is essential to relieve suffering and to detect complications.
@@ -458,7 +458,7 @@ P: Treat new chest pain as potentially cardiac until assessed. Escalate immediat
 K: Capillary refill time over 2 seconds, cold mottled peripheries and a falling blood pressure are signs of poor perfusion.
 Q: What is a normal capillary refill time? | 2 seconds or less.
 Q: What is orthopnoea? | Breathlessness when lying flat, relieved by sitting up, common in heart failure.
-M1#nursing-u03-15-q1@1: Which finding suggests fluid overload in heart failure? | Bilateral pitting ankle oedema and a rapid weight gain | Capillary refill of 1 second | Bradycardia only | Dry mucous membranes | Low urine specific gravity | Oedema and weight gain reflect fluid retention.
+M1#nursing-u03-15-q1@1: Which finding suggests fluid overload in heart failure? | Bilateral pitting ankle oedema and a rapid weight gain | A capillary refill time of 1 second in the fingers | A slow heart rate with warm, dry peripheries | Dry mucous membranes and a raised heart rate | Dilute urine with a low specific gravity | Oedema and weight gain reflect fluid retention.
 M3#nursing-u03-15-q2@2: A patient complains of central crushing chest pain radiating to the left arm. What should the nurse do first? | Get urgent help, assess ABCDE and record an ECG | Give paracetamol and recheck them later | Ask them to walk to see if it improves | Document it and inform the next shift at handover | Wait for the doctor's round in the morning | Possible acute coronary syndrome needs immediate escalation.
 
 ## Respiratory assessment
@@ -485,7 +485,7 @@ H: Measurements
 K: A quiet chest in a person having an asthma attack is a life-threatening sign, not an improvement.
 Q: What does stridor indicate? | Upper airway obstruction, which is a medical emergency.
 Q: Name two causes of crackles on auscultation. | Pulmonary oedema, pneumonia, pulmonary fibrosis, bronchiectasis (any two).
-M1#nursing-u03-16-q1@1: In acute asthma, what does a "silent chest" suggest? | Life-threatening asthma with very little air movement | Recovery | Normal breathing | A blocked stethoscope | Anxiety | A silent chest means air entry is severely reduced.
+M1#nursing-u03-16-q1@1: In acute asthma, what does a "silent chest" suggest? | Life-threatening asthma with very little air movement | Improving asthma as the airways start to open up | Normal breathing once the wheeze has settled down | A blocked stethoscope that needs to be checked | Anxiety-related breathing with no airway narrowing | A silent chest means air entry is severely reduced.
 M2#nursing-u03-16-q2@2: A patient with pneumonia has respiratory rate 26, SpO2 91% on air and is using accessory muscles. What should the nurse do? | Escalate urgently, give prescribed oxygen, reassess | Encourage a short walk to open the airways | Recheck the observations in four hours | Give a cough linctus from the ward stock | Lie them flat so that they can rest | These are signs of respiratory compromise needing urgent review.
 
 ## Abdominal assessment
@@ -541,7 +541,7 @@ H: Wounds
 K: Check every pressure area on admission and at regular intervals according to the person's risk.
 Q: What is the glass test? | Pressing a clear glass on a rash: if the rash doesn't fade (non-blanching), it may indicate meningococcal disease, which is an emergency.
 Q: How can early pressure damage be detected on darker skin? | Compare colour with surrounding skin and feel for warmth, coolness, firmness, swelling or bogginess; ask about pain or itch.
-M1#nursing-u03-18-q1@1: Which area is a common site for pressure ulcers in a person lying on their back? | Sacrum and heels | Forearms | Thighs | Abdomen | Palms | Bony prominences under pressure, such as the sacrum and heels, are at highest risk.
+M1#nursing-u03-18-q1@1: Which area is a common site for pressure ulcers in a person lying on their back? | Sacrum and heels | Elbows and ears | Hips and knees | Shoulders and ribs | Ankles and toes | Bony prominences under pressure, such as the sacrum and heels, are at highest risk.
 M2#nursing-u03-18-q2@2: A feverish child develops a purple rash that doesn't fade under a glass. What should the nurse do? | Treat as an emergency and escalate immediately | Recheck the rash and observations in an hour | Apply a soothing cream to the rash | Give paracetamol and observe for change | Advise oral fluids and rest overnight | A non-blanching rash with fever can indicate meningococcal sepsis.
 
 ## Hydration assessment
@@ -628,7 +628,7 @@ K: Describe what you see and hear, using the person's own words for mood and tho
 Q: What is the difference between mood and affect? | Mood is the person's own description of their emotional state; affect is the emotional state the observer sees.
 Q: What tool is commonly used to screen for delirium? | The 4AT.
 M1#nursing-u03-21-q1@1: Hearing voices when no one is there is a disturbance of which MSE domain? | Perception | Speech | Mood | Insight | Appearance | Hallucinations are perceptual disturbances.
-M2#nursing-u03-21-q2@2: An older patient becomes suddenly confused and inattentive overnight, after being well yesterday. What should the nurse suspect? | Delirium, which needs urgent assessment to find the cause | Dementia, which needs no action | Normal ageing | Tiredness only | Attention seeking | Acute onset and fluctuating attention suggest delirium.
+M2#nursing-u03-21-q2@2: An older patient becomes suddenly confused and inattentive overnight, after being well yesterday. What should the nurse suspect? | Delirium, which needs urgent assessment to find the cause | Dementia, which needs referral to a memory clinic | Normal ageing, which needs no further action | Tiredness from a poor night, which will settle | Depression, which needs a mental health review | Acute onset and fluctuating attention suggest delirium.
 
 ## Mobility assessment
 S: Mobility assessment considers how a person moves, transfers and walks, and what support they need. It helps maintain independence, prevent falls and pressure ulcers, and plan safe moving and handling.
@@ -657,7 +657,7 @@ K: Refer to physiotherapy and occupational therapy when mobility has changed or 
 Q: Why is early mobilisation important for older inpatients? | Bed rest causes rapid loss of muscle strength and function (deconditioning), increasing dependence and falls risk.
 Q: Which regulations govern manual handling at work in Great Britain? | The Manual Handling Operations Regulations 1992.
 M1#nursing-u03-22-q1@1: Which is an unsafe moving and handling technique? | A drag lift under the person's arms | Using a slide sheet with two trained staff | Using a hoist with the correct sling | Encouraging the person to stand with a frame | Following the moving and handling plan | Drag lifts can injure both the person and staff.
-M2#nursing-u03-22-q2@2: A patient who walked independently before admission now needs two staff to stand. What should the nurse do? | Update the mobility assessment and plan, and refer to physiotherapy and occupational therapy | Keep the patient in bed until discharge | Ask relatives to mobilise them | Ignore it, as it's temporary | Discharge with no change | A significant change in mobility needs reassessment and therapy input.
+M2#nursing-u03-22-q2@2: A patient who walked independently before admission now needs two staff to stand. What should the nurse do? | Update the mobility assessment and plan, and refer to physiotherapy and occupational therapy | Keep the patient in bed until discharge to avoid the risk of a fall on the ward | Ask relatives to help them stand and walk when they visit in the afternoons | Leave the current plan as it is, as the change is likely to be only temporary | Discharge home as planned, since they were independent before admission | A significant change in mobility needs reassessment and therapy input.
 
 ## Falls assessment
 S: Falls are a leading cause of injury in older people and are common in hospitals and care homes. Assessment identifies the factors that increase a person's risk so that they can be reduced.
@@ -755,7 +755,7 @@ K: Clinical reasoning is visible in your documentation and handover: what you fo
 Q: Name four stages of the clinical reasoning cycle. | Consider the situation, collect cues, process information, identify problems, establish goals, take action, evaluate, reflect (any four).
 Q: What is anchoring bias? | Relying too heavily on an initial impression and failing to adjust when new information appears.
 M1#nursing-u03-25-q1@1: Which question helps counter premature closure? | "What else could this be?" | "Is it time for handover?" | "Has the patient eaten?" | "What did the last nurse think?" | "Is this the usual ward?" | Considering alternatives reduces premature closure.
-M2#nursing-u03-25-q2@2: A patient admitted with "anxiety" has a rising heart rate and respiratory rate and new chest pain. What is the main reasoning risk? | Anchoring on the anxiety label and missing a physical cause | Overtreating anxiety | Under-documenting | Too many observations | Asking for help too early | New physiological changes must be assessed afresh, not explained away.
+M2#nursing-u03-25-q2@2: A patient admitted with "anxiety" has a rising heart rate and respiratory rate and new chest pain. What is the main reasoning risk? | Anchoring on the anxiety label and missing a physical cause | Overtreating anxiety with medicines that aren't needed | Documenting too little of the patient's own account | Doing too many observations and unsettling the patient | Escalating too early and distracting the medical team | New physiological changes must be assessed afresh, not explained away.
 
 ## Differential considerations
 S: Differential considerations are the possible explanations for a person's symptoms and signs. Nurses don't make medical diagnoses, but thinking about what could be causing a problem helps them gather the right information, recognise urgency and communicate clearly.
@@ -780,7 +780,7 @@ P: Consider what would be most dangerous to miss, and rule it in or out quickly.
 K: Recognising possibilities helps you ask the right questions and escalate with the right urgency. Leave diagnosis to the appropriate clinician, within agreed roles.
 Q: Name four possible causes of new confusion in an older person. | Infection, dehydration, hypoglycaemia, hypoxia, constipation, urinary retention, pain, medicines, alcohol withdrawal, stroke (any four).
 Q: What does "think worst first" mean? | Consider and rule out the most dangerous possible causes before the more benign ones.
-M1#nursing-u03-26-q1@1: A patient with diabetes becomes sweaty, shaky and confused. What should the nurse check first? | Capillary blood glucose | Temperature only | Weight | Urine dipstick | Bowel chart | Hypoglycaemia is a common, dangerous and quickly treatable cause.
+M1#nursing-u03-26-q1@1: A patient with diabetes becomes sweaty, shaky and confused. What should the nurse check first? | Capillary blood glucose | Tympanic temperature | Blood pressure only | Urine dipstick | Oxygen saturation | Hypoglycaemia is a common, dangerous and quickly treatable cause.
 M3#nursing-u03-26-q2@2: A patient's sudden facial droop and slurred speech began 30 minutes ago. What should the nurse do? | Possible stroke: get emergency help, note onset time | Wait to see if the symptoms resolve by themselves | Give a drink to check whether they can swallow | Lie the patient flat and recheck in an hour | Document it and inform the team at handover | Rapid recognition and escalation of possible stroke is time-critical.
 
 ## Recognising deterioration
@@ -915,6 +915,6 @@ H: Evaluating care
 K: Every intervention needs an evaluation recorded. "Paracetamol given 14:00; pain 7/10 → 3/10 at 14:45" closes the loop.
 Q: Why must interventions be followed by reassessment? | To find out whether they worked, detect deterioration and adjust the plan.
 Q: What should be documented when escalating a concern? | What was found, who was informed, when, what was said and agreed, and the outcome.
-M1#nursing-u03-30-q1@1: Which entry best shows evaluation? | "Salbutamol nebuliser given 10:00. 10:20 RR 22 (was 28), SpO2 95% (was 91%), speaking full sentences." | "Nebuliser given." | "Patient better." | "Obs done." | "Breathing OK at end of shift." | Evaluation compares the effect against baseline with objective data.
-M2#nursing-u03-30-q2@2: A patient's Waterlow score was low on admission, but they have since become immobile after a stroke. What should happen? | Reassess the pressure ulcer risk and update the care plan now | Keep the admission score until discharge | Reassess only if a sore develops | Ask the family to reposition them | Score them weekly regardless | Risk assessments must be repeated when the person's condition changes.
+M1#nursing-u03-30-q1@1: Which entry best shows evaluation? | "Salbutamol nebuliser given 10:00. 10:20 RR 22 (was 28), SpO2 95% (was 91%), speaking full sentences." | "10:00 Salbutamol nebuliser given as prescribed via mask with oxygen. Patient informed and consented." | "Patient seems much better after the nebuliser this morning, breathing easier and more settled now." | "Obs done 10:20 and recorded on chart. Nebuliser given at 10:00. No further concerns at present." | "Breathing OK by the end of the shift. Nebuliser given earlier. To continue current plan of care." | Evaluation compares the effect against baseline with objective data.
+M2#nursing-u03-30-q2@2: A patient's Waterlow score was low on admission, but they have since become immobile after a stroke. What should happen? | Reassess the pressure ulcer risk and update the care plan now | Keep the admission score, as it is valid until discharge | Reassess only if signs of a pressure sore start to develop | Ask the family to reposition them when they visit each day | Wait for the routine weekly reassessment before changing it | Risk assessments must be repeated when the person's condition changes.
 `;
