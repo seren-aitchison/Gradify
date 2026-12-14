@@ -532,6 +532,17 @@ Technique: the fix is reading command words, planning answers and timing, not mo
 ## Where can I get support?
 Your personal tutor, your university's academic skills team and its wellbeing service. If something outside your control affected the exam, ask about extenuating (mitigating) circumstances: deadlines for claims are usually strict.
 
+## A worked example: reading your own regulations first
+Sam, a second-year undergraduate at the University of Manchester, gets 22 in a 20-credit unit. Before planning anything, Sam reads the undergraduate degree regulations (version 2.8):
+
+- Can it be compensated? No: compensation needs a mark in the compensation zone, which starts at 30 (paragraphs 17 and 28).
+- So, a referral: normally in the same academic year (22). A pass will be recorded as 30 (28), so the aim is to pass, and to keep the knowledge for later units.
+- Was illness a factor? If an exam was affected by mitigating circumstances and the claim is approved, it becomes a deferral: an uncapped first sit (25, 31). That's worth knowing before the claim deadline, not after.
+- Can Sam still progress? Only if at least 40 credits at this level were passed at the first attempt (9).
+Then the method: the mistake log shows whether the 22 came from content, technique or time, and the plan targets that.
+Test yourself: Why read the regulations before making a revision plan? Reveal
+They decide what's at stake: when the resit is, whether the mark is capped, whether a mitigating-circumstances claim would make it an uncapped first sit, and whether you can still progress. That changes what to prioritise and which deadlines matter.
+
  Related checklists: Final 48 hours checklist
 
 ## Questions
@@ -542,9 +553,9 @@ Usually yes, at least once. Rules on timing, capped marks and how many attempts 
 
  Link (HTML): <a href="https://getgradify.com/guides/exam-resit-recovery/">Failed an exam? A resit recovery plan</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Failed an exam? A resit recovery plan. https://getgradify.com/guides/exam-resit-recovery/ 
+ APA 7: Gradify. (2026, December 14). Failed an exam? A resit recovery plan. https://getgradify.com/guides/exam-resit-recovery/ 
 
- Harvard: Gradify (2026) Failed an exam? A resit recovery plan. Available at: https://getgradify.com/guides/exam-resit-recovery/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Failed an exam? A resit recovery plan. Available at: https://getgradify.com/guides/exam-resit-recovery/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/exam-resit-recovery/
 
@@ -1379,13 +1390,13 @@ Source: https://getgradify.com/guides/question-stems/
 
 # Resits, capped marks and compensation, explained
 By the Gradify team · Updated for the 2026–27 academic year
-At most UK universities, a failed module can be resat, but the resit mark is often capped at the pass mark (usually 40% for undergraduates). Some universities also compensate or condone a narrowly failed module if your other marks are strong. The rules differ a lot between universities, so treat this as a guide to the questions to ask, and check your own regulations.
+At most UK universities, a failed module can be resat, but the resit mark is often capped: at the pass mark at many universities, and lower at some (the University of Manchester caps undergraduate referral marks at 30). Some universities also compensate or condone a narrowly failed module if your other marks are strong. The rules differ a lot between universities, so treat this as a guide to the questions to ask, and check your own regulations.
 
- Core rule: A resit often counts as 40% however well you do: a first sit is usually uncapped.
+ Core rule: A resit mark is often capped however well you do: a first sit is usually uncapped.
 
 ## What is a capped resit mark?
-If you pass a resit, the module mark recorded is often capped at the pass mark (for example 40%), even if you scored higher. A first sit (granted when extenuating circumstances are accepted) is usually uncapped.
-Key takeaway: A resit often counts as 40% however well you do: a first sit is usually uncapped. 
+If you pass a resit, the module mark recorded is often capped, for example at the pass mark, even if you scored higher. The cap varies: Manchester's undergraduate regulations cap a passed referral at 30. A first sit (granted when extenuating circumstances are accepted) is usually uncapped.
+Key takeaway: A resit mark is often capped however well you do: a first sit is usually uncapped. 
 
 ## What are compensation and condonement?
 Compensation lets a narrowly failed module (for example 30–39%) pass on the strength of your other marks, usually with limits on how many credits. Condonement is similar: the fail stands but you're awarded the credit. Not every university uses them, and professional degrees (medicine, nursing, pharmacy) often don't allow them for core modules.
@@ -1397,20 +1408,35 @@ Compensation lets a narrowly failed module (for example 30–39%) pass on the st
 - When is the resit, and is it the same format?
 - Does it affect progression or my classification?
 - Can I submit extenuating circumstances, and by when?
-Test yourself: Your resit is capped at 40%. Why does how well you do still matter? Reveal
+Test yourself: Your resit mark will be capped. Why does how well you do still matter? Reveal
 You still need to pass, and the knowledge carries into later modules and exams that do count.
+
+## One university's rules in full: Manchester
+Here's how the University of Manchester's undergraduate degree regulations (version 2.8, October 2022) handle it, as an example of the detail to look for in your own. Paragraph numbers are the regulations' own.
+ | | Question | Manchester's answer
+ | Can a failed unit be compensated? | Yes, if its mark is in the compensation zone, for up to 40 credits a level at levels 4 and 5 (usually years 1 and 2). The unit keeps its original mark, which counts in your average (17–19). The Examination Board decides, and a school can make a unit non-compensatable (21).
+ | Below the zone? | You can be reassessed, called a referral, normally in the same academic year, in up to 80 credits a level (22, 27).
+ | Is a passed referral capped? | Yes, at 30, the lowest compensatable mark, unless your first mark was already in the compensation zone, in which case that mark stands (28).
+ | Fail the referral? | Your first mark stands (29). At levels 4 and 5, the board may let you take the whole unit again, in attendance, once, with the mark capped (26, 34): three attempts in all.
+ | Mitigating circumstances? | An approved claim gives a deferral: a first sit, uncapped. Your original mark is annulled and the new one counts, higher or lower (25, 31).
+ | Final year? | No reassessment, unless a professional, statutory or regulatory body requires it (30).
+ | To progress a year? | You must pass at least 40 credits at the first attempt at each level (9).
+
+The regulations also say that a faculty's approved variations, set out in programme handbooks, take precedence, for example where a professional body sets the rules. So check your own programme handbook as well.
+Test yourself: At Manchester, you score 22 in a 20-credit second-year unit, then pass the referral with 55. What mark is recorded? Reveal
+30. 22 is below the compensation zone, so the referral's pass mark is capped at the lowest compensatable mark, 30 (paragraph 28). It would be 55 only if the resit had been a deferral for approved mitigating circumstances.
 
 ## Questions
 Is a resit capped at 40%?
-Often, for undergraduates at UK universities, but not always: it depends on your university's regulations and whether extenuating circumstances were accepted.
+Often a resit is capped, but not always at 40%: the University of Manchester, for example, caps undergraduate referral marks at 30, and a resit taken as a first sit because of accepted mitigating circumstances is uncapped. Check your own university's regulations.
 
  Cite this page
 
  Link (HTML): <a href="https://getgradify.com/guides/resits-and-compensation/">Resits, capped marks and compensation, explained</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Resits, capped marks and compensation, explained. https://getgradify.com/guides/resits-and-compensation/ 
+ APA 7: Gradify. (2026, December 14). Resits, capped marks and compensation, explained. https://getgradify.com/guides/resits-and-compensation/ 
 
- Harvard: Gradify (2026) Resits, capped marks and compensation, explained. Available at: https://getgradify.com/guides/resits-and-compensation/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Resits, capped marks and compensation, explained. Available at: https://getgradify.com/guides/resits-and-compensation/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/resits-and-compensation/
 

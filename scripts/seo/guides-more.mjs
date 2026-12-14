@@ -6,6 +6,9 @@ const AQA_CW = "https://www.aqa.org.uk/files/9865100f-6b2e-4569-876c-0f065d50767
 const PEARSON_CW = "https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf";
 const OCR_CW = "https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf";
 const D = "2026-12-14";
+// The University of Manchester, Undergraduate Degree Regulations for students registered from September 2018 onwards,
+// version 2.8 (October 2022), read on 14 December 2026. Paragraph numbers are the document's own.
+const MAN_UG = "https://documents.manchester.ac.uk/display.aspx?DocID=13147";
 
 export const GUIDE_MORE = {
   "active-recall": { updated: D, sections: [
@@ -252,5 +255,21 @@ export const GUIDE_MORE = {
       ["Friday", "Paper", "One past-paper question on the week's topic, marked against the mark scheme."],
     ].map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join("")}</tbody></table></div><p>Two tools, each with one job. If you already use Anki, keep it as the recall tool: Gradify can export a set as a CSV with front, back and topic columns.</p>`,
       test: ["You use five study apps and still feel behind. What do you cut?", "Keep one place for notes and one tool that tests you; drop the rest. Time spent setting up and switching apps is time not spent recalling."] },
+  ] },
+  "resits-and-compensation": { updated: D, sections: [
+    { h: "One university's rules in full: Manchester", html: `<p>Here's how the <a href="${MAN_UG}" rel="noopener">University of Manchester's undergraduate degree regulations</a> (version 2.8, October 2022) handle it, as an example of the detail to look for in your own. Paragraph numbers are the regulations' own.</p><div class="scroll"><table><thead><tr><th>Question</th><th>Manchester's answer</th></tr></thead><tbody>${[
+      ["Can a failed unit be compensated?", "Yes, if its mark is in the compensation zone, for up to 40 credits a level at levels 4 and 5 (usually years 1 and 2). The unit keeps its original mark, which counts in your average (17–19). The Examination Board decides, and a school can make a unit non-compensatable (21)."],
+      ["Below the zone?", "You can be reassessed, called a referral, normally in the same academic year, in up to 80 credits a level (22, 27)."],
+      ["Is a passed referral capped?", "Yes, at 30, the lowest compensatable mark, unless your first mark was already in the compensation zone, in which case that mark stands (28)."],
+      ["Fail the referral?", "Your first mark stands (29). At levels 4 and 5, the board may let you take the whole unit again, in attendance, once, with the mark capped (26, 34): three attempts in all."],
+      ["Mitigating circumstances?", "An approved claim gives a deferral: a first sit, uncapped. Your original mark is annulled and the new one counts, higher or lower (25, 31)."],
+      ["Final year?", "No reassessment, unless a professional, statutory or regulatory body requires it (30)."],
+      ["To progress a year?", "You must pass at least 40 credits at the first attempt at each level (9)."],
+    ].map(([a, b]) => `<tr><th scope="row">${a}</th><td>${b}</td></tr>`).join("")}</tbody></table></div><p>The regulations also say that a faculty's approved variations, set out in programme handbooks, take precedence, for example where a professional body sets the rules. So check your own programme handbook as well.</p>`,
+      test: ["At Manchester, you score 22 in a 20-credit second-year unit, then pass the referral with 55. What mark is recorded?", "30. 22 is below the compensation zone, so the referral's pass mark is capped at the lowest compensatable mark, 30 (paragraph 28). It would be 55 only if the resit had been a deferral for approved mitigating circumstances."] },
+  ] },
+  "exam-resit-recovery": { updated: D, sections: [
+    { h: "A worked example: reading your own regulations first", html: `<p>Sam, a second-year undergraduate at the University of Manchester, gets 22 in a 20-credit unit. Before planning anything, Sam reads the <a href="${MAN_UG}" rel="noopener">undergraduate degree regulations</a> (version 2.8):</p><ol><li><b>Can it be compensated?</b> No: compensation needs a mark in the compensation zone, which starts at 30 (paragraphs 17 and 28).</li><li><b>So, a referral:</b> normally in the same academic year (22). A pass will be recorded as 30 (28), so the aim is to pass, and to keep the knowledge for later units.</li><li><b>Was illness a factor?</b> If an exam was affected by mitigating circumstances and the claim is approved, it becomes a deferral: an uncapped first sit (25, 31). That's worth knowing before the claim deadline, not after.</li><li><b>Can Sam still progress?</b> Only if at least 40 credits at this level were passed at the first attempt (9).</li></ol><p>Then the method: the mistake log shows whether the 22 came from content, technique or time, and the plan targets that.</p>`,
+      test: ["Why read the regulations before making a revision plan?", "They decide what's at stake: when the resit is, whether the mark is capped, whether a mitigating-circumstances claim would make it an uncapped first sit, and whether you can still progress. That changes what to prioritise and which deadlines matter."] },
   ] },
 };
