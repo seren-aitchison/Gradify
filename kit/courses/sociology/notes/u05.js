@@ -74,7 +74,7 @@ Q: What is legitimation? | Presenting a hierarchy as natural, divine or deserved
 M1#sociology-u05-02-q1@1: Feudal Europe's nobility, clergy and commoners formed… | An estate system | A caste system | A class system | A meritocracy | Estates were groups with different legal rights.
 M2#sociology-u05-02-q2@2: A ruler claims authority comes directly from God. This is an example of… | Legitimation | Social mobility | Intersectionality | Deprivation | Claiming divine authority presents the hierarchy as sacred, which legitimates it.
 TF2#sociology-u05-02-q3@2: The ILO estimated about 50 million people were in modern slavery in 2021. | true | The 2022 estimates counted about 50 million in forced labour or forced marriage.
-M3#sociology-u05-02-q4@3: How does meritocratic ideology legitimate class inequality? | It presents inequality as deserved | It denies classes exist | It bans mobility | It relies on religion | Claiming rewards reflect merit makes inequality seem fair.
+M3#sociology-u05-02-q4@3: How does meritocratic ideology legitimate class inequality? | It presents inequality as deserved | It denies that social classes exist | It prevents any social mobility | It relies on religious justifications | Claiming rewards reflect merit makes inequality seem fair.
 SA2#sociology-u05-02-q5@2,3: Compare caste and class systems of stratification. | Basis (birth and purity vs economic position); openness (closed vs legally open); legitimation (karma and dharma vs meritocracy); persistence (caste discrimination, inherited class advantage); evidence on mobility. | Basis ; Openness ; Legitimation ; Persistence
 
 ## Marxist theories of class
@@ -111,7 +111,7 @@ Q: What is a contradictory class location? | A position combining features of di
 M1#sociology-u05-03-q1@1: In Marx's theory, the class that owns the means of production is the… | Bourgeoisie | Proletariat | Petty bourgeoisie | Lumpenproletariat | The bourgeoisie owns capital; the proletariat sells its labour.
 M2#sociology-u05-03-q2@2: Workers vote for policies that favour employers because they believe it is "common sense". Gramsci would call this… | Hegemony | Class consciousness | Polarisation | Social mobility | Ruling ideas accepted as common sense are hegemonic.
 TF2#sociology-u05-03-q3@2: Marx predicted the middle class would grow larger under capitalism. | false | He predicted polarisation, with the middle shrinking.
-M3#sociology-u05-03-q4@3: Why did Wright develop the idea of contradictory class locations? | Many jobs don't fit a two-class model | Classes had disappeared | Marx studied only managers | Ownership no longer exists | Managers and professionals sit between owners and workers.
+M3#sociology-u05-03-q4@3: Why did Wright develop the idea of contradictory class locations? | Many jobs don't fit a two-class model | Social classes had largely disappeared | Managers own most of the means of production | Marx's model ignored the working class | Managers and professionals sit between owners and workers.
 SA3#sociology-u05-03-q5@3: Evaluate Marxist theories of class. | Ownership, exploitation, surplus value, class consciousness; ideology and hegemony (Gramsci); Wright's locations; strengths: explains concentrated wealth and power; limitations: failed predictions, growth of middle class, neglect of status, gender and ethnicity. | Concepts ; Developments ; Strengths ; Limitations ; Judgement
 
 ## Weberian theories of class
@@ -150,7 +150,7 @@ Q: What does market situation mean? | A group's bargaining power in the labour o
 M1#sociology-u05-04-q1@1: Weber's term for social honour or prestige is… | Status | Class | Party | Capital | Status is social honour, which Weber treated as distinct from economic class.
 M2#sociology-u05-04-q2@2: A doctor earns a good salary because medical skills are scarce. In Weber's terms this reflects… | A strong market situation | Ownership of the means of production | Party power | Low status | Scarce skills give strong bargaining power.
 TF2#sociology-u05-04-q3@2: The NS-SEC is based on Weberian ideas about employment relations. | true | NS-SEC groups occupations by employment relations and conditions.
-M3#sociology-u05-04-q4@3: How does Weber's theory explain the growing middle class better than Marx's? | Skills and qualifications create distinct classes | Weber denied property matters | Marx studied only professionals | Middle classes don't exist | Market situation includes skills, not just ownership.
+M3#sociology-u05-04-q4@3: How does Weber's theory explain the growing middle class better than Marx's? | Skills and qualifications create distinct classes | Property ownership explains all class divisions | Status and class are the same dimension | Class consciousness creates the middle class | Market situation includes skills, not just ownership.
 SA3#sociology-u05-04-q5@3: Compare Weberian and Marxist theories of class. | Marx: ownership, two main classes, exploitation, conflict. Weber: market situation, multiple classes, status and party as separate dimensions, life chances. Evaluation: Weber explains middle class and status; Marx explains concentration of capital; NS-SEC influence. | Marx ; Weber ; Comparison ; Evidence ; Judgement
 
 ## Contemporary class analysis
@@ -224,7 +224,7 @@ Q: What is horizontal mobility? | Changing position at a similar level of the hi
 M1#sociology-u05-06-q1@1: Moving from a routine job to a professional job is… | Upward mobility | Downward mobility | Horizontal mobility | No mobility | Moving up the hierarchy is upward mobility.
 M2#sociology-u05-06-q2@2: In a mobility table, people on the diagonal… | Stayed in their class of origin | Moved up into a higher class | Moved down into a lower class | Were unemployed at the time | The diagonal shows origin and destination classes matching.
 TF2#sociology-u05-06-q3@2: The Oxford Mobility Study surveyed men and women equally. | false | The 1972 survey was of men only, a major criticism.
-M3#sociology-u05-06-q4@3: Why might high mobility still coexist with unequal chances? | Movement can happen while odds stay unequal | Mobility always means equality | Tables can't show chances | Everyone moves equally | Absolute movement and relative chances are different measures.
+M3#sociology-u05-06-q4@3: Why might high mobility still coexist with unequal chances? | Movement can happen while odds stay unequal | High mobility always means equal chances | Mobility tables cannot measure chances | Most mobility is downward, not upward | Absolute movement and relative chances are different measures.
 SA2#sociology-u05-06-q5@2,3: Explain how sociologists measure social mobility and why it matters. | Origins vs destinations; mobility tables and diagonals; class, income, education measures; Oxford Mobility Study; fairness, legitimation, talent, cohesion; Social Mobility Commission. | Measure ; Table ; Example ; Why it matters
 
 ## Absolute and relative mobility
@@ -263,7 +263,7 @@ M1#sociology-u05-07-q1@1: Comparing the odds of working-class and middle-class c
 M2#sociology-u05-07-q2@2: Many working-class children became managers in the 1960s as manufacturing declined. This mainly reflects… | Structural change | Rising relative fluidity | Downward mobility | Meritocracy alone | Expanding white-collar jobs created room at the top.
 NUM2#sociology-u05-07-q3@2: Chetty et al. found about what percentage of Americans born in 1940 earned more than their parents at 30? | 90 | 3 | % | About 90% of the 1940 cohort out-earned their parents.
 TF2#sociology-u05-07-q4@3: Rising absolute mobility proves a society has become fairer. | false | It can rise through structural change without fairer relative chances.
-M3#sociology-u05-07-q5@3: Why did Bukodi and Goldthorpe find more downward mobility for younger cohorts? | Growth of professional jobs levelled off | Relative chances became equal | Education was abolished | Manufacturing expanded | With less room at the top, more people move down.
+M3#sociology-u05-07-q5@3: Why did Bukodi and Goldthorpe find more downward mobility for younger cohorts? | Growth of professional jobs levelled off | Relative mobility chances became equal | Education expanded faster than jobs | Manufacturing jobs expanded rapidly | With less room at the top, more people move down.
 SA3#sociology-u05-07-q6@3: Evaluate the claim that social mobility in Britain has declined. | Distinguish absolute and relative; Goldthorpe 1980 (high absolute, stable relative); Bukodi and Goldthorpe (slowing upward, more downward); income vs class measures; Chetty US comparison; conclusion depends on measure. | Definitions ; Earlier evidence ; Recent evidence ; Measures ; Judgement
 M2#sociology-u05-07-q7@1: What is absolute mobility? | The total amount of movement between classes | The chances of one class reaching another compared with another class | Movement within one generation only | Moving to another country | Absolute mobility can rise simply because more top jobs exist.
 
@@ -341,9 +341,9 @@ Q: What is the class pay gap? | Lower pay for people from working-class backgrou
 M1#sociology-u05-09-q1@1: Young's The Rise of the Meritocracy was written as… | A satirical warning | A government report | A defence of inherited wealth | A statistics textbook | Young warned against a society ruled by measured merit.
 M2#sociology-u05-09-q2@2: Two accountants with equal qualifications earn different salaries, and the one from a privileged background earns more. This illustrates… | A class pay gap | Pure meritocracy | Horizontal mobility | Absolute mobility | Background affects pay within the same occupation.
 TF2#sociology-u05-09-q3@2: Breen and Goldthorpe found origins had no effect once ability was measured. | false | They found origins still had a strong effect.
-M3#sociology-u05-09-q4@3: What is Sandel's main critique of meritocracy? | It fuels arrogance and humiliation | It ignores qualifications | It is too egalitarian | It denies effort | Sandel argues meritocratic beliefs damage the common good.
+M3#sociology-u05-09-q4@3: What is Sandel's main critique of meritocracy? | It fuels arrogance and humiliation | It ignores the role of qualifications | It leads to too much equality of outcome | It rewards effort rather than talent | Sandel argues meritocratic beliefs damage the common good.
 SA3#sociology-u05-09-q5@3: Evaluate the view that Britain is a meritocracy. | Definition and Young's warning; Saunders's evidence; Breen and Goldthorpe's reanalysis; class pay gap (Friedman and Laurison); merit shaped by background; Sandel's critique; conclusion. | Definition ; For ; Against ; Critique ; Judgement
-M2#sociology-u05-09-q6@1: What is a meritocracy? | A society where positions are earned by ability and effort | A society ruled by a monarch | A society with no inequality at all | A society where class is inherited | Critics question how far modern societies are truly meritocratic.
+M2#sociology-u05-09-q6@1: What is a meritocracy? | A society where positions are earned by ability and effort | A society where positions are allocated by election | A society where income is shared out equally | A society where positions are inherited by family | Critics question how far modern societies are truly meritocratic.
 
 ## Life chances
 LV: Introductory · Foundation
@@ -383,7 +383,7 @@ NUM2#sociology-u05-10-q3@2: In 2018–2020, around how many years lower was fema
 TF2#sociology-u05-10-q4@3: Life chances describe fixed outcomes that people can't change. | false | They are probabilities, not certainties.
 M3#sociology-u05-10-q5@3: Why might a material explanation of class gaps in health be stronger than a cultural one? | Resources directly affect health | Culture never matters at all | Health is entirely random | Poorer people choose poor health | Resources and environments shape exposure to risk.
 SA2#sociology-u05-10-q6@2,3: Explain how social class shapes life chances in the UK, using examples. | Weber's definition; health (ONS life expectancy gaps), education (free school meals, higher education), income and housing; mechanisms (resources, environments, networks, cultural capital); intersections. | Definition ; Health ; Education ; Mechanisms
-M2#sociology-u05-10-q7@1: What are life chances? | The opportunities a person has to achieve a good life, shaped by their social position | A person's personal luck | The odds of winning a lottery | Medical prognoses only | Weber's term for how class shapes health, education and income.
+M2#sociology-u05-10-q7@1: What are life chances? | The opportunities a person has to achieve a good life, shaped by their social position | The opportunities a person has to achieve a good life, shaped by their own effort | The chances that a person will move up the class structure during their life | The chances of living to old age, calculated from national mortality statistics | Weber's term for how class shapes health, education and income.
 
 ## Wealth inequality
 LV: Intermediate · Application
@@ -460,7 +460,7 @@ Q: What is the Palma ratio? | The top 10%'s income share divided by the bottom 4
 M1#sociology-u05-12-q1@1: The further a Lorenz curve bows below the line of equality, the… | More unequal the distribution | More equal the distribution | Higher average income | Smaller the population | Distance from the equality line shows inequality.
 M2#sociology-u05-12-q2@2: Country A has a Gini of 25 and Country B a Gini of 40. Which statement is correct? | B is more unequal than A | A is more unequal than B | Both are equally unequal | B has higher average income | A higher Gini value indicates a more unequal distribution of income.
 TF2#sociology-u05-12-q3@2: UK income inequality rose sharply in the 1980s. | true | The IFS shows a sharp rise during the 1980s.
-M3#sociology-u05-12-q4@3: Why do sociologists stress policy and power in explaining inequality? | Similar technologies coexist with different inequality | Technology has no effect | All countries have equal inequality | Policy never changes | Cross-country differences suggest choices matter.
+M3#sociology-u05-12-q4@3: Why do sociologists stress policy and power in explaining inequality? | Similar technologies coexist with different inequality | Technology has no effect on wages or jobs | Inequality is identical across rich countries | Policy rarely changes the distribution of income | Cross-country differences suggest choices matter.
 SA2#sociology-u05-12-q5@2,3: Using the Lorenz and Gini labs, compare income inequality in two countries and explain possible reasons for the difference. | Lorenz curves and Gini values with years; income shares by quintile; possible reasons: taxes and benefits, unions, labour market, welfare regimes; data caveats (survey years, definitions). | Measurement ; Comparison ; Explanation ; Caveats
 
 ## Absolute poverty
@@ -539,7 +539,7 @@ M1#sociology-u05-14-q1@1: Who defined poverty as exclusion from ordinary living 
 M2#sociology-u05-14-q2@2: All incomes in a country fall by 10%. What happens to relative poverty, other things equal? | It stays the same | It doubles | It disappears | It rises sharply | Relative measures compare with the median, which also falls.
 NUM2#sociology-u05-14-q3@2: What percentage of people in the UK were in poverty after housing costs in 2021/22, according to JRF? | 21 | 1 | % | JRF reported 21%, about 14.3 million people.
 TF2#sociology-u05-14-q4@3: Relative poverty can never fall because some people always earn less than others. | false | It falls if low incomes rise relative to the median.
-M3#sociology-u05-14-q5@3: What did the Social Metrics Commission add to poverty measurement? | Assets, debts and inescapable costs | Only the World Bank line | Wealth taxes | Nothing new | Its measure accounts for resources and unavoidable costs.
+M3#sociology-u05-14-q5@3: What did the Social Metrics Commission add to poverty measurement? | Assets, debts and inescapable costs | An absolute line based on basic needs | A measure of subjective wellbeing | A threshold of 60% of mean income | Its measure accounts for resources and unavoidable costs.
 SA3#sociology-u05-14-q6@3: Evaluate relative measures of poverty in the UK. | Townsend's concept; 60% median, equivalisation, BHC and AHC; JRF 2021/22 figure; strengths: captures exclusion, tracks living standards; limitations: measures inequality, ignores assets and costs; Social Metrics Commission and material deprivation. | Concept ; Measurement ; Evidence ; Limitations ; Alternatives
 M2#sociology-u05-14-q7@1: How is relative poverty usually measured in the UK? | Household income below 60% of the median | Income below a fixed cost of basic needs | Having no income at all | Living without a home | Relative poverty compares income with typical living standards.
 
@@ -621,7 +621,7 @@ MATCH2#sociology-u05-16-q3@1: Match each example to an IMD domain. | Rates of be
 TF2#sociology-u05-16-q4@3: Runciman found people's sense of deprivation depends on whom they compare themselves with. | true | Reference groups shape feelings of injustice.
 M3#sociology-u05-16-q5@3: Why might area measures underestimate rural deprivation? | Deprived households are dispersed | Rural areas have no poverty | Rural data are not collected | Cities are excluded | Scattered disadvantage averages out in mixed areas.
 SA2#sociology-u05-16-q6@2,3: Explain how deprivation is measured in England and evaluate area-based measures. | Material deprivation and consensual approach; IMD seven domains and uses; strengths: detailed, multidimensional, targeting; limitations: ecological fallacy, rural dispersion, domain weights, dates of data. | Concepts ; IMD ; Uses ; Limitations
-M2#sociology-u05-16-q7@1: Can relative poverty rise when no one's income falls? | Yes, if median income rises faster than low incomes | No, never | Only during a recession | Only if prices fall | Relative poverty depends on the gap with the median.
+M2#sociology-u05-16-q7@1: Can relative poverty rise when no one's income falls? | Yes, if median income rises faster than low incomes | No, because relative poverty depends on falling incomes | Yes, but only if prices rise faster than incomes | No, because relative poverty is fixed at a set line | Relative poverty depends on the gap with the median.
 
 ## Status
 LV: Introductory · Foundation
@@ -657,7 +657,7 @@ Q: What is conspicuous consumption? | Spending on visible goods to display wealt
 M1#sociology-u05-17-q1@1: Becoming a qualified surgeon is an example of… | Achieved status | Ascribed status | Social closure | Conspicuous consumption | Status earned through qualifications is achieved.
 M2#sociology-u05-17-q2@2: A golf club requires new members to be nominated by two existing members. This is… | Social closure | Conspicuous consumption | Achieved status only | Horizontal mobility | Restricting entry protects a group's status.
 TF2#sociology-u05-17-q3@2: Bennett et al. found an "omnivorous" taste pattern among the UK educated middle class. | true | They combined high and popular culture.
-M3#sociology-u05-17-q4@3: Why did Bourdieu argue taste is not natural? | Tastes are learned and linked to class | Taste is genetic | Everyone has the same taste | Taste has no social meaning | Tastes reflect upbringing and cultural capital.
+M3#sociology-u05-17-q4@3: Why did Bourdieu argue taste is not natural? | Tastes are learned and linked to class | Tastes are inherited from parents' genes | Tastes are freely chosen by individuals | Tastes are shaped by advertising alone | Tastes reflect upbringing and cultural capital.
 SA2#sociology-u05-17-q5@2,3: Apply the concepts of status, closure and distinction to explain how a group maintains its prestige. | Ascribed and achieved status; Weber's status groups; closure methods (marriage, membership, qualifications); conspicuous consumption (Veblen); taste and distinction (Bourdieu); omnivorousness. | Status ; Closure ; Consumption ; Taste
 
 ## Occupational inequality
@@ -774,7 +774,7 @@ Q: Name the four explanations in the Black Report. | Artefact, selection, cultur
 M1#sociology-u05-20-q1@1: Which report in 1980 set out four explanations of health inequalities? | The Black Report | The Marmot Review | The Beveridge Report | The Acheson Report | The Black Report (1980) set out four explanations.
 M2#sociology-u05-20-q2@2: Civil servants in lower grades had higher heart disease mortality after accounting for smoking. Which explanation does this support? | Material and psychosocial factors | Artefact | Cultural explanations only | Natural selection only | Grade differences remained after lifestyle factors.
 TF2#sociology-u05-20-q3@2: Marmot's 2020 follow-up found health inequalities in England had narrowed. | false | It found improvements stalled and inequalities widened.
-M3#sociology-u05-20-q4@3: Why is the cultural explanation incomplete? | Behaviours are shaped by circumstances | Behaviours have no effect | Data are always wrong | Health is random | Smoking and diet relate to income, stress and environment.
+M3#sociology-u05-20-q4@3: Why is the cultural explanation incomplete? | Behaviours are shaped by circumstances | Behaviours have little effect on health | Health data on behaviour are unreliable | Health differences are mainly genetic | Smoking and diet relate to income, stress and environment.
 SA3#sociology-u05-20-q5@3: Evaluate explanations of class inequalities in health. | Patterns (ONS gradient); Black Report's four explanations; Whitehall studies; Marmot social determinants and proportionate universalism; COVID-19 inequalities; judgement favouring material and psychosocial, with behaviours as mediators. | Patterns ; Explanations ; Evidence ; Policy ; Judgement
 
 ## Educational inequality
@@ -855,7 +855,7 @@ M1#sociology-u05-22-q1@1: Differences in what people can do online are the… | 
 NUM2#sociology-u05-22-q2@2: According to the ITU, what percentage of the world's population used the internet in 2023? | 67 | 2 | % | About 67% were online, leaving about 2.6 billion offline.
 M2#sociology-u05-22-q3@2: An older person has a smartphone but can't book a GP appointment online. This illustrates… | A skills divide | Full digital inclusion | An access divide only | Horizontal mobility | Having a device doesn't ensure the skills needed to use online services.
 TF2#sociology-u05-22-q4@2: Digital inequality became more visible during COVID-19 school closures. | true | Children without devices or broadband struggled to learn online.
-M3#sociology-u05-22-q5@3: Why is the third-level divide important? | Similar access can give unequal benefits | Everyone gains equally | It measures device ownership | It concerns only older people | Outcomes from internet use differ by social position.
+M3#sociology-u05-22-q5@3: Why is the third-level divide important? | Similar access can give unequal benefits | Access to devices is now equal for everyone | It measures differences in device ownership | It concerns differences in digital skills only | Outcomes from internet use differ by social position.
 SA2#sociology-u05-22-q6@2,3: Apply digital inequality concepts to explain why moving public services online may widen inequality. | Three levels (access, skills, outcomes); groups affected (older, disabled, low-income); data costs and phone-only access; social exclusion; algorithms (Eubanks); solutions (assisted digital, offline options). | Levels ; Groups ; Consequences ; Solutions
 
 ## Regional inequality
@@ -1015,6 +1015,6 @@ Q: What are Esping-Andersen's three welfare regimes? | Liberal, conservative/cor
 M1#sociology-u05-26-q1@1: Sweden's universal, generous welfare state is an example of the… | Social democratic regime | Liberal regime | Conservative regime | Southern European regime | Universal, generous benefits define the social democratic model.
 M2#sociology-u05-26-q2@2: A benefit is paid only to households below an income threshold. This is… | Means-tested | Universal | Contributory only | Decommodified | A benefit paid only below an income threshold is means-tested.
 TF2#sociology-u05-26-q3@2: Pensions are the largest element of UK benefit spending. | true | Pensions take the largest share of welfare benefit spending.
-M3#sociology-u05-26-q4@3: What did Shildrick et al. find about "cultures of worklessness"? | Little evidence they pass down generations | Strong evidence they exist | Benefits always cause dependency | Work is never valued | They found families valued work despite repeated unemployment.
+M3#sociology-u05-26-q4@3: What did Shildrick et al. find about "cultures of worklessness"? | Little evidence they pass down generations | Strong evidence they pass down generations | Benefits create dependency across families | Young people rarely want paid work | They found families valued work despite repeated unemployment.
 SA3#sociology-u05-26-q5@3: Evaluate the role of the welfare state in reducing inequality. | Beveridge and post-war welfare; Esping-Andersen's regimes and decommodification; ONS effects of taxes and benefits; New Right dependency argument (Murray) vs evidence (Shildrick); feminist critiques; universal vs targeted debate. | Origins ; Regimes ; Redistribution ; Dependency debate ; Judgement
 `;

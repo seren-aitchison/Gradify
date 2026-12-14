@@ -35,7 +35,7 @@ Q: What did Lewontin find about genetic variation? | About 85% of human genetic 
 M1#sociology-u07-01-q1@1: Most human genetic variation is found… | Within groups | Between racial groups | Only in Europe | Only in Africa | Lewontin found about 85% of variation within groups.
 M2#sociology-u07-01-q2@2: A group seen as "non-white" in one century is later seen as "white". This supports the view that… | Categories are constructed | Race is fixed biology | Genes changed very quickly | Census data are simply false | Changing classification reflects social construction.
 TF2#sociology-u07-01-q3@2: The 1991 Census was the first in Great Britain to include an ethnic group question. | true | Ethnic group questions began in 1991.
-M3#sociology-u07-01-q4@3: Why do sociologists still study race if it is socially constructed? | Perceived race shapes treatment and inequality | Race is biological after all | Construction makes it unimportant | It has no effects | Racism operates on perceived race, so studying race helps explain inequality.
+M3#sociology-u07-01-q4@3: Why do sociologists still study race if it is socially constructed? | Perceived race shapes treatment and inequality | Race has been shown to be biological after all | Socially constructed ideas have few real effects | Race explains most differences in attainment | Racism operates on perceived race, so studying race helps explain inequality.
 SA2#sociology-u07-01-q5@2,3: Explain why sociologists describe race as a social construct with real consequences. | Historical race science and its purposes; genetic evidence (Lewontin, clinal variation); changing categories (Census, whiteness); social reality (discrimination, life chances); debate on terminology. | History ; Genetics ; Categories ; Consequences
 
 ## Ethnicity
@@ -109,7 +109,7 @@ Q: What is new or cultural racism? | Racism based on claimed cultural incompatib
 M1#sociology-u07-03-q1@1: Who defined racialisation in his 1989 book Racism? | Robert Miles | Martin Barker | Stuart Hall | Paul Gilroy | Miles shifted focus to the process of racial meaning-making.
 M2#sociology-u07-03-q2@2: A newspaper describes a religious group as having a fixed, incompatible culture. This is an example of… | Cultural racism | Biological race science | Symbolic ethnicity | Instrumental ethnicity | Cultural incompatibility claims are cultural racism.
 TF2#sociology-u07-03-q3@2: Only groups with different skin colour can be racialised. | false | Religion, culture and migration status can be racialised.
-M3#sociology-u07-03-q4@3: Why might a group be racialised at a particular time? | Economic competition, politics or media coverage | Biology changes suddenly | Census categories alone | Groups choose to be racialised | Racialisation responds to social and political conditions.
+M3#sociology-u07-03-q4@3: Why might a group be racialised at a particular time? | Economic competition, politics or media coverage | Sudden changes in the group's own culture | Changes in census categories alone | The group's own choice to be labelled | Racialisation responds to social and political conditions.
 SA2#sociology-u07-03-q5@2,3: Apply the concept of racialisation to explain the experiences of one group in Britain. | Definition (Miles, Omi and Winant); chosen group (Muslims, Gypsies and Travellers, Eastern Europeans); cultural racism (Barker); causes (politics, media, economy); evaluation. | Concept ; Example ; Cultural racism ; Causes
 
 ## Racism
@@ -223,7 +223,7 @@ M1#sociology-u07-06-q1@1: Disadvantage in housing feeding into education and wor
 NUM2#sociology-u07-06-q2@2: What percentage of White British households in England owned their homes in the 2 years to March 2023? | 70 | 1 | % | Ethnicity facts and figures reported 70%.
 M2#sociology-u07-06-q3@2: Lawful long-term residents lose jobs because new immigration checks demand documents they never needed. This illustrates… | Structural effects of policy | Individual prejudice only | Symbolic ethnicity | Cultural racism only | Policy design produced harm across services.
 TF2#sociology-u07-06-q4@2: The Windrush Lessons Learned Review found "ignorance and thoughtlessness" on race in the Home Office. | true | Williams used these words in the 2020 review.
-M3#sociology-u07-06-q5@3: Why do some critics question purely structural explanations? | Outcomes differ between ethnic groups | Racism never exists | Data are unavailable | Institutions don't interact | Variation between groups suggests other factors also matter.
+M3#sociology-u07-06-q5@3: Why do some critics question purely structural explanations? | Outcomes differ between ethnic groups | Institutional racism has been eliminated | Structural data are no longer collected | Structures affect all groups in the same way | Variation between groups suggests other factors also matter.
 SA3#sociology-u07-06-q6@3: Evaluate the concept of structural racism as an explanation of ethnic inequality in Britain. | Definition vs institutional; cumulative disadvantage; home ownership data; Windrush scandal; critiques (group variation, class, geography); interaction of factors; judgement. | Concept ; Evidence ; Example ; Critiques ; Judgement
 
 ## Prejudice and discrimination
@@ -407,7 +407,7 @@ Q: What did Spivak ask? | Whether the most marginalised colonised people (the su
 M1#sociology-u07-11-q1@1: Who wrote Orientalism? | Edward Said | Gayatri Spivak | Homi Bhabha | Gurminder Bhambra | Edward Said published Orientalism in 1978, analysing Western representations of the East.
 M2#sociology-u07-11-q2@2: A film portrays a Middle Eastern society as mysterious, irrational and unchanging. Said would call this… | Orientalism | Hybridity | Transnationalism | Assimilation | Exoticising and inferiorising the East is Orientalism.
 TF2#sociology-u07-11-q3@2: Bhambra argued classical sociology ignored colonialism's role in modernity. | true | She called for connected sociologies.
-M3#sociology-u07-11-q4@3: What is the Marxist criticism of postcolonial theory? | It underplays capitalism and material conditions | It focuses too much on economics | It ignores representation | It supports colonialism | Chibber argued capitalism's dynamics are neglected.
+M3#sociology-u07-11-q4@3: What is the Marxist criticism of postcolonial theory? | It underplays capitalism and material conditions | It focuses too heavily on economics | It ignores representation and discourse | It overstates the role of class conflict | Chibber argued capitalism's dynamics are neglected.
 SA3#sociology-u07-11-q5@3: Evaluate the contribution of postcolonial theory to sociology. | Orientalism (Said); subaltern (Spivak); hybridity (Bhabha); connected sociologies (Bhambra); strengths: power and knowledge, challenging Eurocentrism; limitations: textual focus, material conditions (Chibber), generalisation. | Concepts ; Sociology ; Strengths ; Limitations ; Judgement
 
 ## Decolonisation
@@ -518,7 +518,7 @@ Q: What is an internally displaced person? | Someone forced to flee who remains 
 Q: How many people were forcibly displaced at the end of 2024, according to UNHCR? | 123.2 million.
 M1#sociology-u07-14-q1@1: Someone who has applied for refugee protection and awaits a decision is… | An asylum seeker | An economic migrant | An internally displaced person | A citizen | Asylum seekers await decisions on protection.
 NUM2#sociology-u07-14-q2@2: According to UNHCR, how many million people were forcibly displaced at the end of 2024? | 123.2 | 0.5 | million | UNHCR's Global Trends reported 123.2 million.
-M2#sociology-u07-14-q3@2: A farmer leaves after repeated droughts destroy crops and conflict spreads. This shows… | Forced and voluntary migration overlap | Purely voluntary migration | Chain migration only | Assimilation | Environmental and economic pressures combine.
+M2#sociology-u07-14-q3@2: A farmer leaves after repeated droughts destroy crops and conflict spreads. This shows… | Forced and voluntary migration overlap | Purely voluntary economic migration | Chain migration through family ties | Planned labour migration by contract | Environmental and economic pressures combine.
 TF2#sociology-u07-14-q4@2: Most forcibly displaced people are hosted in Europe. | false | Most remain in their own or neighbouring countries.
 M3#sociology-u07-14-q5@3: Why does the forced/voluntary distinction matter legally? | It determines rights and protection | It has no effect | Everyone has the same rights | It only matters for statistics | Refugee status brings legal protections others lack.
 SA2#sociology-u07-14-q6@2,3: Explain the causes and patterns of forced migration. | Types (refugees, asylum seekers, IDPs, disaster, development); UNHCR 2024 data and hosting patterns; causes (conflict, persecution, climate); forced–voluntary continuum (Castles); legal implications. | Types ; Data ; Causes ; Debate
@@ -557,7 +557,7 @@ Q: What is non-refoulement? | The principle forbidding the return of refugees to
 M1#sociology-u07-15-q1@1: Which agreement defines a refugee in international law? | The 1951 Refugee Convention | The Equality Act 2010 | The Geneva Bible | The Treaty of Rome | The 1951 Convention sets out the definition.
 M2#sociology-u07-15-q2@2: A newspaper repeatedly describes asylum seekers as "illegal". Philo and colleagues would study this as… | Media framing | Non-refoulement | Chain migration | Symbolic ethnicity | The language used in news reports frames issues and shapes public perceptions.
 TF2#sociology-u07-15-q3@2: Asylum seekers in the UK can usually work while waiting for a decision. | false | They usually can't work while waiting.
-M3#sociology-u07-15-q4@3: Why do sociologists study the category "genuine refugee"? | To see how categories are constructed and used | Because it has a fixed meaning | Because it is irrelevant | To decide claims | Categories shape rights and public attitudes.
+M3#sociology-u07-15-q4@3: Why do sociologists study the category "genuine refugee"? | To see how categories are constructed and used | Because the category has a fixed legal meaning | To advise courts on which claims are genuine | Because refugees rarely use the category | Categories shape rights and public attitudes.
 SA2#sociology-u07-15-q5@2,3: Evaluate sociological research on asylum in the UK. | Convention definition and non-refoulement; UK process and recent legislation (2022, 2023); experiences of waiting and dispersal (Mayblin); media framing (Philo et al.); constructed categories; evaluation. | Law ; UK system ; Experiences ; Media
 
 ## Integration and assimilation
@@ -709,7 +709,7 @@ M1#sociology-u07-19-q1@1: Who studied Filipino migrant mothers parenting through
 NUM2#sociology-u07-19-q2@2: According to the World Bank, about how many billion US dollars in remittances went to low- and middle-income countries in 2023? | 656 | 20 | billion US dollars | The World Bank estimated about $656 billion.
 M2#sociology-u07-19-q3@2: A migrant votes in homeland elections and runs a business in both countries. This is… | Transnationalism | Assimilation | Refoulement | Segmented assimilation | Simultaneous political and economic ties across borders are transnational.
 TF2#sociology-u07-19-q4@3: Transnational activity is equally available to all migrants regardless of legal status. | false | It depends on resources, status and ability to travel.
-M3#sociology-u07-19-q5@3: How does transnationalism challenge classic assimilation theory? | Migrants maintain ties in two countries | Migrants always cut ties | Assimilation is impossible | Borders don't exist | It shows migrants live across borders, not simply moving between them.
+M3#sociology-u07-19-q5@3: How does transnationalism challenge classic assimilation theory? | Migrants maintain ties in two countries | Migrants cut ties with their origin | Migrants always return home in time | Migrants assimilate within one generation | It shows migrants live across borders, not simply moving between them.
 SA3#sociology-u07-19-q6@3: Evaluate the transnational perspective on migration. | Definition (Basch et al.); social fields; digital ties (Madianou and Miller); remittances (World Bank 2023); critiques (overstatement, generations, resources); coexistence with assimilation. | Concept ; Evidence ; Technology ; Critiques ; Judgement
 
 ## Borders
@@ -746,7 +746,7 @@ Q: What is border externalisation? | Controlling migration before people reach a
 M1#sociology-u07-20-q1@1: Requiring landlords to check tenants' immigration status is an example of… | Everyday bordering | Externalisation | Chain migration | Transnationalism | Checks in daily life are everyday bordering.
 M2#sociology-u07-20-q2@2: A country pays a neighbouring state to stop migrants leaving its shores. This is… | Externalisation | Assimilation | Everyday bordering | Integration | Controls beyond the territory are externalised.
 TF2#sociology-u07-20-q3@2: Shachar described birthright citizenship as a kind of lottery. | true | Place of birth allocates life chances.
-M3#sociology-u07-20-q4@3: Why are borders said to produce unequal mobility? | Some passports and incomes allow easy travel | Everyone travels equally | Borders affect only the rich | Visas are free for all | Travel freedom depends on nationality and resources.
+M3#sociology-u07-20-q4@3: Why are borders said to produce unequal mobility? | Some passports and incomes allow easy travel | Borders restrict all travellers equally | Borders mainly affect the wealthiest people | Visa rules are the same for every country | Travel freedom depends on nationality and resources.
 SA2#sociology-u07-20-q5@2,3: Explain how borders shape inequality. | Borders as constructions; passport inequality; everyday bordering and hostile environment (Windrush); externalisation and dangerous routes; birthright lottery (Shachar); debate on sovereignty and rights. | Construction ; Everyday ; Externalisation ; Inequality
 
 ## Citizenship
@@ -823,7 +823,7 @@ Q: Why is disaggregated data important? | It reveals differences between groups 
 M1#sociology-u07-22-q1@1: Which government website publishes official data by ethnicity? | Ethnicity facts and figures | The Life in the UK handbook | The UCAS Track service | The NHS Choices website | The Race Disparity Unit runs Ethnicity facts and figures.
 M2#sociology-u07-22-q2@2: A gap in earnings remains between two groups after accounting for qualifications and age. This remaining gap is an… | Ethnic penalty | Assimilation | Externalisation | Symbolic ethnicity | The unexplained remainder is an ethnic penalty.
 TF2#sociology-u07-22-q3@2: The 2021 Commission on Race and Ethnic Disparities was widely praised by race equality researchers. | false | Many researchers and organisations criticised it.
-M3#sociology-u07-22-q4@3: Why can cultural explanations of ethnic inequality be problematic? | They can slide into stereotyping | Culture never matters | They are always proven | They ignore families | Cultural claims can blame groups and ignore structure.
+M3#sociology-u07-22-q4@3: Why can cultural explanations of ethnic inequality be problematic? | They can slide into stereotyping | Culture rarely affects attainment | They rely only on quantitative data | They ignore the role of families | Cultural claims can blame groups and ignore structure.
 SA3#sociology-u07-22-q5@3: Evaluate explanations of ethnic inequality in Britain. | Diverse patterns; explanations (racism, class, migration and human capital, geography, culture); CRED 2021 vs critics; ethnic penalty; measurement issues; judgement on combined causes. | Patterns ; Explanations ; Debate ; Measurement ; Judgement
 
 ## Race and education
@@ -860,9 +860,9 @@ Q: Which ethnic group had the highest average Attainment 8 score in 2022 to 2023
 Q: What did Gillborn and Youdell find? | Teachers perceived Black pupils as more threatening, and the A-to-C economy led to lower setting.
 M1#sociology-u07-23-q1@1: What was the average Attainment 8 score in England in 2022 to 2023? | 46.3 | 65.5 | 20.3 | 90.0 | The national average Attainment 8 score in 2022 to 2023 was 46.3 out of 90.
 NUM2#sociology-u07-23-q2@2: What was the average Attainment 8 score for Indian pupils in 2022 to 2023? | 59.4 | 0.1 | points | Indian pupils averaged 59.4, second to Chinese pupils.
-M2#sociology-u07-23-q3@2: A teacher expects less of a pupil, places them in a low set and they underperform. This is… | A self-fulfilling prophecy | An ethnic penalty | Cultural capital | Transnationalism | The teacher's expectation shaped the outcome: a self-fulfilling prophecy.
+M2#sociology-u07-23-q3@2: A teacher expects less of a pupil, places them in a low set and they underperform. This is… | A self-fulfilling prophecy | An ethnic penalty | A cultural deficit | A subcultural response | The teacher's expectation shaped the outcome: a self-fulfilling prophecy.
 TF2#sociology-u07-23-q4@2: Girls had higher average Attainment 8 scores than boys in every ethnic group in 2022 to 2023. | true | Ethnicity facts and figures reports this pattern.
-M3#sociology-u07-23-q5@3: Why was Sewell's emphasis on peer cultures criticised? | It underplayed racism and school factors | It focused only on schools | It ignored family | It used national data only | Critics argued it shifted blame away from institutions.
+M3#sociology-u07-23-q5@3: Why was Sewell's emphasis on peer cultures criticised? | It underplayed racism and school factors | It overstated the role of school factors | It ignored the role of peer groups | It relied only on national statistics | Critics argued it shifted blame away from institutions.
 SA3#sociology-u07-23-q6@3: Evaluate explanations of ethnic differences in educational achievement. | Data (Attainment 8 by ethnicity 2022/23, exclusions); external (deprivation, cultural capital, Sewell); internal (Gillborn and Youdell, setting, curriculum, Coard); intersections with gender and FSM; judgement. | Data ; External ; Internal ; Intersections ; Judgement
 
 ## Race and employment
@@ -1020,7 +1020,7 @@ SRC: Migration Observatory, A Decade of Immigration in the British Press | prima
 SRC: British Election Study, British Election Study Internet Panel | data | 2026-11
 Q: What did the Migration Advisory Committee conclude in 2018? | EEA migration had little or no overall effect on UK workers' employment and small wage effects.
 Q: What is a fiscal effect? | The balance of taxes paid and public spending used by a group.
-M1#sociology-u07-27-q1@1: Which body advises the UK government on migration evidence? | The Migration Advisory Committee | The Race Disparity Unit | Ofsted | The Electoral Commission | The Migration Advisory Committee reviews evidence on migration for the government.
+M1#sociology-u07-27-q1@1: Which body advises the UK government on migration evidence? | The Migration Advisory Committee | The Race Disparity Unit | The Office for National Statistics | The Home Affairs Select Committee | The Migration Advisory Committee reviews evidence on migration for the government.
 M2#sociology-u07-27-q2@2: A newspaper uses words like "flood" and "swarm" about migrants. Sociologists would study this as… | Media framing | Fiscal effect | Chain migration | Naturalisation | Language choices frame the issue as a threat.
 TF2#sociology-u07-27-q3@2: People often overestimate the share of migrants in the population. | true | This pattern is found across many countries.
 M3#sociology-u07-27-q4@3: Why do migration debates involve values as well as evidence? | People weigh priorities differently | Evidence settles all questions | Values are irrelevant to policy | Everyone agrees on the goals | Even with agreed facts, priorities differ.

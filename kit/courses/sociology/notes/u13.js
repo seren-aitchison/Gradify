@@ -41,7 +41,7 @@ Q: What is Fordism? | Mass production of standard goods on assembly lines by sem
 M1#sociology-u13-01-q1@1: Taylor's method of breaking jobs into simple, timed tasks is called… | Scientific management | Post-Fordism | Flexible specialisation | Emotional labour | Taylor called his approach scientific management.
 M2#sociology-u13-01-q2@2: A factory introduces bells, clocking-in and fines for lateness to replace flexible working rhythms. Thompson would call this… | Imposing time discipline | Flexible specialisation | Deskilling only | Emotional labour | Clock-based control of workers' activity is what Thompson called time discipline.
 TF2#sociology-u13-01-q3@2: Industrialisation separated paid work from the household. | true | Production moved from homes to factories.
-M3#sociology-u13-01-q4@3: Why have feminists criticised classical accounts of industrial work? | They ignored unpaid domestic labour, mostly done by women | They focused only on women's paid work | They denied that factories existed | They studied only agricultural labour | Domestic labour was left out of many accounts.
+M3#sociology-u13-01-q4@3: Why have feminists criticised classical accounts of industrial work? | They ignored unpaid domestic labour, mostly done by women | They focused on women's paid work and ignored men's | They overstated the role of factories in the economy | They studied agricultural labour rather than industry | Domestic labour was left out of many accounts.
 SA2#sociology-u13-01-q5@2,3: Explain the main features of industrial society and assess classical accounts of it. | Features; time discipline (Thompson); Taylorism and Fordism; Marx, Durkheim, Weber; different paths; unpaid domestic labour. | Features ; Changes ; Theories ; Evaluation
 
 ## Post-industrial society
@@ -75,10 +75,10 @@ SRC: Atkinson J., "Manpower strategies for flexible organisations", Personnel Ma
 SRC: Ritzer G., The McDonaldization of Society, Pine Forge Press | primary | 1993
 Q: What is deindustrialisation? | The decline of manufacturing employment and the shift towards services.
 Q: What is the flexible firm model? | A secure, skilled core workforce with a periphery of temporary, part-time and contracted workers.
-M1#sociology-u13-02-q1@1: Flexible production for niche markets using IT and multi-skilled workers is… | Post-Fordism | Fordism | Taylorism | Feudalism | Post-Fordism replaced mass production with flexibility.
+M1#sociology-u13-02-q1@1: Flexible production for niche markets using IT and multi-skilled workers is… | Post-Fordism | Fordism | Taylorism | Neo-Fordism | Post-Fordism replaced mass production with flexibility.
 M2#sociology-u13-02-q2@2: A company keeps a small team of permanent engineers and hires agency staff when demand rises. This illustrates… | The flexible firm | Fordism | Time discipline | Scientific management | Core and periphery workers define the flexible firm.
 TF2#sociology-u13-02-q3@2: Bell argued post-industrial society is centred on theoretical knowledge. | true | He saw knowledge as the key resource.
-M3#sociology-u13-02-q4@3: Why do critics say post-industrial labour markets are polarised? | Growth is at the top and bottom, with fewer middle jobs | All jobs have become highly skilled | Manufacturing jobs have grown again | Service jobs have largely disappeared | Middle-skill jobs have declined relative to others.
+M3#sociology-u13-02-q4@3: Why do critics say post-industrial labour markets are polarised? | Growth is at the top and bottom, with fewer middle jobs | Most new jobs are highly skilled professional roles | Manufacturing jobs have grown again since 2000 | Service jobs have declined in favour of industry | Middle-skill jobs have declined relative to others.
 SA3#sociology-u13-02-q5@3: Evaluate the view that post-industrial society has improved the quality of work. | Deindustrialisation; Bell's thesis; post-Fordism and the flexible firm; examples of service work; McDonaldization; polarisation; judgement. | Shift ; Theories ; Critiques ; Judgement
 
 ## Capitalism
@@ -115,7 +115,7 @@ Q: What is financialisation? | The growing role of financial markets, motives an
 M1#sociology-u13-03-q1@1: The value workers create beyond their wages is, for Marx… | Surplus value | Use value | Cultural capital | Social capital | Marx called this surplus value, the source of profit.
 M2#sociology-u13-03-q2@2: A country relies on flexible labour markets, weak unions and shareholder finance. Hall and Soskice would classify it as… | A liberal market economy | A coordinated market economy | A command economy | A feudal economy | Market coordination defines liberal market economies.
 TF2#sociology-u13-03-q3@2: Hall and Soskice classified Germany as a coordinated market economy. | true | Germany coordinates through firms, unions and banks.
-M3#sociology-u13-03-q4@3: What does the varieties of capitalism approach suggest about economic outcomes? | Institutions and political choices shape them | Capitalism is identical everywhere | Markets always produce equality | Unions have no influence | Different institutions produce different outcomes.
+M3#sociology-u13-03-q4@3: What does the varieties of capitalism approach suggest about economic outcomes? | Institutions and political choices shape them | Capitalism works the same way everywhere | Markets produce similar inequality everywhere | Trade unions have little influence on outcomes | Different institutions produce different outcomes.
 SA3#sociology-u13-03-q5@3: Evaluate sociological views of capitalism. | Core features; Marx vs Smith; varieties (LMEs, CMEs); financialisation and 2008 crisis; benefits and costs; judgement. | Features ; Theories ; Varieties ; Judgement
 
 ## Labour markets
@@ -153,7 +153,7 @@ M1#sociology-u13-04-q1@1: Secure, well-paid jobs with promotion prospects make u
 NUM2#sociology-u13-04-q2@2: What was the UK employment rate (%) for people aged 16 to 64 in June to August 2026? | 75.3 | 0.2 | % | The ONS estimated 75.3%, up 0.2 points on the year.
 M2#sociology-u13-04-q3@2: Unemployment falls, but the number of people too ill to work rises by a similar amount. This suggests… | Rising economic inactivity | Rising employment | A primary sector boom | Falling inactivity | People leaving the labour force can lower unemployment.
 TF2#sociology-u13-04-q4@2: Barron and Norris argued women were more likely to work in the secondary labour market. | true | They linked this to discrimination and assumptions about commitment.
-M3#sociology-u13-04-q5@3: Why are labour market statistics described as socially constructed? | Definitions decide who counts as unemployed | They are invented numbers | Their definitions never change | They include everyone equally | Definitions of unemployment and inactivity shape the picture the statistics produce.
+M3#sociology-u13-04-q5@3: Why are labour market statistics described as socially constructed? | Definitions decide who counts as unemployed | The figures are estimated rather than counted | Definitions have stayed the same for decades | The statistics include every adult equally | Definitions of unemployment and inactivity shape the picture the statistics produce.
 SA2#sociology-u13-04-q6@2,3: Explain how labour markets are measured and why job quality is unequal. | Measures and 2026 data; reading statistics (inactivity, survey quality, payroll data); dual labour market (Barron and Norris); segmentation; evaluation. | Measures ; Data ; Theory ; Evaluation
 
 ## The division of labour
@@ -187,11 +187,11 @@ SRC: Braverman H., Labor and Monopoly Capital, Monthly Review Press | primary | 
 SRC: Fröbel F., Heinrichs J. and Kreye O., The New International Division of Labour, Cambridge University Press | primary | 1980
 Q: What is the technical division of labour? | Splitting production into specialised tasks.
 Q: What did Braverman mean by deskilling? | Management separating planning from doing, reducing the skill in workers' jobs.
-M1#sociology-u13-05-q1@1: Women being concentrated in care work and men in engineering is… | Occupational segregation | Technical division | Organic solidarity | Surplus value | Concentration of groups in jobs is occupational segregation.
+M1#sociology-u13-05-q1@1: Women being concentrated in care work and men in engineering is… | Occupational segregation | Technical division of labour | Vertical segregation | Dual labour market | Concentration of groups in jobs is occupational segregation.
 NUM2#sociology-u13-05-q2@2: What was the UK gender pay gap (%) among all employees in April 2026? | 12.3 | 0.2 | % | ONS reported 12.3%, down from 13.0% in 2025.
 M2#sociology-u13-05-q3@2: Garment design stays in London while sewing moves to factories in Bangladesh. This illustrates… | The international division of labour | Organic solidarity | Time discipline in factories | Occupational closure by professions | Production stages are spread across countries.
 TF2#sociology-u13-05-q4@2: Durkheim argued a forced division of labour breeds conflict. | true | He said divisions ignoring talents undermine solidarity.
-M3#sociology-u13-05-q5@3: How do Marxist and functionalist views of the division of labour differ? | Functionalists stress interdependence, Marxists control | Both stress only control by owners | Both deny that specialisation exists | Marxists stress solidarity, not conflict | They disagree on whether it unites or dominates.
+M3#sociology-u13-05-q5@3: How do Marxist and functionalist views of the division of labour differ? | Functionalists stress interdependence, Marxists control | Marxists stress interdependence, functionalists control | Both stress only the control exercised by owners | Both stress the solidarity created by specialisation | They disagree on whether it unites or dominates.
 SA3#sociology-u13-05-q6@3: Evaluate sociological views of the division of labour. | Types; Durkheim (organic solidarity, forced division); Marx and Braverman; gendered division and 2026 pay gap; international division; judgement. | Types ; Theories ; Gender ; Global ; Judgement
 
 ## Alienation at work
@@ -228,7 +228,7 @@ Q: What is emotional labour? | Managing one's feelings and displays as part of p
 M1#sociology-u13-06-q1@1: Feeling that work has no purpose is, in Blauner's terms… | Meaninglessness | Powerlessness | Isolation | Species-being | Feeling that work lacks purpose is what Blauner called meaninglessness.
 M2#sociology-u13-06-q2@2: A cabin crew member must smile and stay calm with rude passengers because it is part of the job. Hochschild would call this… | Emotional labour | Deskilling | Time discipline | Surplus value | Managing feelings for pay is emotional labour.
 TF2#sociology-u13-06-q3@2: Blauner predicted automation would increase alienation. | false | He predicted automated process work would reduce alienation.
-M3#sociology-u13-06-q4@3: Why do Marxists criticise Blauner's approach? | He treated alienation as attitudes, ignoring ownership | He ignored technology altogether | He studied only craft printing work | He denied that alienation existed | For Marx, alienation stems from ownership and control.
+M3#sociology-u13-06-q4@3: Why do Marxists criticise Blauner's approach? | He treated alienation as attitudes, ignoring ownership | He treated alienation as ownership, ignoring attitudes | He ignored technology when explaining alienation | He studied too many industries to compare them | For Marx, alienation stems from ownership and control.
 SA3#sociology-u13-06-q5@3: Evaluate the view that modern work is less alienating than industrial work. | Marx's dimensions; Blauner's measures and inverted U; automation studies; emotional labour (Hochschild); call centres; resistance; judgement. | Marx ; Blauner ; Service work ; Judgement
 
 ## Workplace hierarchy
@@ -300,7 +300,7 @@ SRC: Blau P. M., The Dynamics of Bureaucracy, University of Chicago Press | prim
 Q: Name Ritzer's four principles of McDonaldization. | Efficiency, calculability, predictability and control.
 Q: What did Blau find about informal practices? | Officials broke rules to help each other and serve clients, making the organisation work better.
 M1#sociology-u13-08-q1@1: Unwritten norms and friendships inside an organisation form its… | Informal structure | Formal structure | Chain of command | Job description | Friendships and unwritten norms make up an organisation's informal structure.
-M2#sociology-u13-08-q2@2: A hospital meets its waiting-time target by reclassifying patients, though care doesn't improve. This illustrates… | The irrationality of rationality | Responsible autonomy | Organic solidarity | Emotional labour | Efficiency measures can produce irrational outcomes.
+M2#sociology-u13-08-q2@2: A hospital meets its waiting-time target by reclassifying patients, though care doesn't improve. This illustrates… | The irrationality of rationality | Responsible autonomy for staff | Bureaucratic control of work | Emotional labour by nurses | Efficiency measures can produce irrational outcomes.
 TF2#sociology-u13-08-q3@2: Ritzer argued McDonaldization is limited to fast-food restaurants. | false | He argued its principles spread across society.
 M3#sociology-u13-08-q4@3: Why do critics doubt claims of post-bureaucracy? | Targets, monitoring and culture still control | Hierarchies have now fully vanished | All workers gain complete autonomy | Written rules have been banned | New forms of control replace formal rules.
 SA3#sociology-u13-08-q5@3: Evaluate the view that modern organisations are becoming less bureaucratic. | Formal and informal structure (Blau); Merton's dysfunctions; McDonaldization; post-bureaucratic claims; continuing control; judgement. | Structure ; Dysfunctions ; Post-bureaucracy ; Judgement
@@ -339,7 +339,7 @@ Q: What is proletarianisation of professionals? | Professionals losing autonomy 
 M1#sociology-u13-09-q1@1: A professional body controlling who can practise is an example of… | Self-regulation | Deskilling | Emotional labour | Technical control | Professions regulate entry and conduct themselves.
 M2#sociology-u13-09-q2@2: A professional association lobbies to limit the number of training places, keeping salaries high. Weberians would call this… | Social closure | Proletarianisation | Responsible autonomy | McDonaldization | Restricting entry to a profession protects its members' rewards and status.
 TF2#sociology-u13-09-q3@2: Functionalists argue professions are rewarded because they provide vital services. | true | Barber linked rewards to vital, knowledge-based services.
-M3#sociology-u13-09-q4@3: Why might patients' online research challenge medical authority? | It narrows the knowledge gap between doctor and patient | It increases doctors' autonomy further | It brings an end to medical diagnosis | It removes the need for credentials | Shared information weakens professional monopoly.
+M3#sociology-u13-09-q4@3: Why might patients' online research challenge medical authority? | It narrows the knowledge gap between doctor and patient | It increases doctors' autonomy over treatment decisions | It makes medical diagnosis by doctors unnecessary | It removes the need for medical qualifications | Shared information weakens professional monopoly.
 SA3#sociology-u13-09-q5@3: Evaluate explanations of the power of the professions. | Characteristics; functionalist (Barber); Weberian closure (Parry and Parry); Marxist proletarianisation; deprofessionalisation pressures; adaptation; judgement. | Features ; Theories ; Change ; Judgement
 
 ## Occupational identity
@@ -373,10 +373,10 @@ SRC: Hughes E. C., Men and Their Work, Free Press | primary | 1958
 SRC: Ashforth B. E. and Kreiner G. E., "'How can you do it?': dirty work and the challenge of constructing a positive identity", Academy of Management Review 24(3):413–434 | primary | 1999 | https://doi.org/10.5465/amr.1999.2202129
 Q: What is dirty work, according to Hughes? | Tasks seen as physically, socially or morally tainted.
 Q: What did Sennett mean by the corrosion of character? | Flexible, short-term work undermining long-term commitment, loyalty and identity.
-M1#sociology-u13-10-q1@1: Learning the norms and language of a new job is… | Occupational socialisation | Deskilling | Social closure | Proletarianisation | New workers learn occupational culture through socialisation.
-M2#sociology-u13-10-q2@2: Refuse collectors stress the skill and public value of their work to counter low status. This illustrates… | Building pride in dirty work | Responsible autonomy | Technical control | McDonaldization | Workers reframe stigmatised work positively.
+M1#sociology-u13-10-q1@1: Learning the norms and language of a new job is… | Occupational socialisation | Secondary socialisation | Professional closure | Anticipatory socialisation | New workers learn occupational culture through socialisation.
+M2#sociology-u13-10-q2@2: Refuse collectors stress the skill and public value of their work to counter low status. This illustrates… | Building pride in dirty work | Responsible autonomy at work | Technical control of labour | Deskilling of manual work | Workers reframe stigmatised work positively.
 TF2#sociology-u13-10-q3@2: Sennett argued flexible work strengthens long-term loyalty. | false | He argued it erodes loyalty and long-term narratives.
-M3#sociology-u13-10-q4@3: Why might insecure workers identify less with their jobs? | Short-term, low-paid work offers little status or continuity | They have no paid jobs at all | They all become senior professionals | Insecure work is always deeply fulfilling | Unstable jobs give fewer grounds for identity.
+M3#sociology-u13-10-q4@3: Why might insecure workers identify less with their jobs? | Short-term, low-paid work offers little status or continuity | Insecure workers have more interesting and varied jobs | Insecure workers are usually senior and well paid | Insecure work is usually more fulfilling than secure work | Unstable jobs give fewer grounds for identity.
 SA2#sociology-u13-10-q5@2,3: Explain how work shapes identity and assess the effects of changing work. | Status and purpose; occupational socialisation; dirty work; occupational communities; Sennett; critiques. | Identity ; Communities ; Flexibility ; Evaluation
 
 ## Work and gender
@@ -417,9 +417,9 @@ M1#sociology-u13-11-q1@1: Women being concentrated in sectors like care and educ
 NUM2#sociology-u13-11-q2@2: What was the UK gender pay gap (%) for full-time employees in April 2026? | 6.8 | 0.1 | % | ONS reported 6.8%, down from 7.2% in April 2025.
 M2#sociology-u13-11-q3@2: A woman's pay falls behind her male colleagues after she returns from maternity leave part-time. This illustrates… | The motherhood penalty | The glass ceiling only | Horizontal segregation | Responsible autonomy | Pay disadvantages linked to children are the motherhood penalty.
 TF2#sociology-u13-11-q4@2: The gender pay gap measures unequal pay for the same job. | false | It compares average hourly earnings across all jobs.
-M3#sociology-u13-11-q5@3: Why is preference theory criticised? | It treats constrained decisions as free choices | It ignores women's choices entirely | It focuses only on men's careers | It denies that a pay gap exists | Childcare costs and norms constrain so-called choices.
+M3#sociology-u13-11-q5@3: Why is preference theory criticised? | It treats constrained decisions as free choices | It ignores the choices women make about work | It focuses on men's careers rather than women's | It overstates the size of the gender pay gap | Childcare costs and norms constrain so-called choices.
 SA3#sociology-u13-11-q6@3: Evaluate explanations of gender inequality in paid work. | 2026 pay gap data; horizontal and vertical segregation; human capital; preference theory; feminist structural explanations; policies (reporting, parental leave, 2025 Act); intersectionality; judgement. | Patterns ; Theories ; Policy ; Judgement
-M2#sociology-u13-11-q7@1: What does the labour force participation rate leave out? | Unpaid work such as caring and housework | People in paid employment | People looking for work | Part-time paid workers | Official labour statistics don't count unpaid domestic work.
+M2#sociology-u13-11-q7@1: What does the labour force participation rate leave out? | Unpaid work such as caring and housework | People who are self-employed | People actively looking for work | People working part-time hours | Official labour statistics don't count unpaid domestic work.
 
 ## Work and class
 LV: Intermediate · Evaluation
@@ -455,7 +455,7 @@ Q: What is the class pay gap? | People from working-class backgrounds earning le
 M1#sociology-u13-12-q1@1: People in insecure work without stable careers were called by Standing… | The precariat | The proletariat | The petty bourgeoisie | The service class | Standing coined the term precariat for workers in insecure, unstable jobs.
 M2#sociology-u13-12-q2@2: Two accountants with the same qualifications earn different amounts, and the one from a working-class background earns less. This illustrates… | The class pay gap | The motherhood penalty | Social closure only | Deskilling | Friedman and Laurison described this class pay gap.
 TF2#sociology-u13-12-q3@2: Higher managerial occupations usually have more autonomy and career prospects. | true | NS-SEC reflects these differences in employment conditions.
-M3#sociology-u13-12-q4@3: Why do critics question whether the precariat is a class? | It groups very different people with little in common | It has a strong shared class identity | It includes only senior professionals | Its members all have secure contracts | Diverse groups may not form a coherent class.
+M3#sociology-u13-12-q4@3: Why do critics question whether the precariat is a class? | It groups very different people with little in common | It has a strong shared class identity and politics | It includes mainly senior professionals and managers | Its members mostly have secure, permanent contracts | Diverse groups may not form a coherent class.
 SA3#sociology-u13-12-q5@3: Evaluate the view that occupation still determines life chances. | NS-SEC; class differences at work; class pay gap (Friedman and Laurison); proletarianisation; precariat (Standing) and critiques; intersections; judgement. | Measurement ; Inequality ; Debates ; Judgement
 
 ## Work and ethnicity
@@ -533,7 +533,7 @@ M1#sociology-u13-14-q1@1: Unemployment caused by the closure of an entire indust
 NUM2#sociology-u13-14-q2@2: What percentage of young people aged 16 to 24 in the UK were NEET in April to June 2026? | 13.0 | 0.2 | % | ONS estimated 13.0%, or about 981,000 young people.
 M2#sociology-u13-14-q3@2: After losing his job, a man stops following a daily routine and loses touch with friends. Jahoda would explain this by the loss of… | Latent functions of work | Surplus value | Responsible autonomy | Occupational closure | Work provides time structure and social contact.
 TF2#sociology-u13-14-q4@2: The Marienthal study found unemployment led to more community activity. | false | It found apathy and withdrawal from community life.
-M3#sociology-u13-14-q5@3: Why do critics reject welfare-dependency explanations of unemployment? | Structural causes like industry decline matter more | Welfare spending creates all jobs | Individual choices never matter at all | Unemployment doesn't really exist | Job loss often reflects economic change, not motivation.
+M3#sociology-u13-14-q5@3: Why do critics reject welfare-dependency explanations of unemployment? | Structural causes like industry decline matter more | Welfare benefits are too low to affect behaviour | Individual attitudes explain most unemployment | Unemployment is mostly voluntary and short term | Job loss often reflects economic change, not motivation.
 SA3#sociology-u13-14-q6@3: Evaluate explanations of unemployment and its effects. | Types and 2026 data; NEET; Marienthal and latent functions; deindustrialised communities; structural vs individual explanations; New Right and Marxist views; judgement. | Types ; Effects ; Explanations ; Judgement
 
 ## Precarity
@@ -570,7 +570,7 @@ Q: How did Kalleberg define precarious work? | Work that is uncertain, unpredict
 M1#sociology-u13-15-q1@1: Flexibility that benefits employers at workers' expense is called… | One-sided flexibility | Responsible autonomy | Flexible specialisation | Social closure | Kalleberg and others use this term for unequal flexibility.
 M2#sociology-u13-15-q2@2: A worker is told each evening whether there is any work the next day and can't plan childcare. This illustrates… | Precarious work | Responsible autonomy | Occupational closure | Organic solidarity | Unpredictable hours make work precarious.
 TF2#sociology-u13-15-q3@2: All workers on flexible contracts would prefer secure, fixed hours. | false | Some value flexibility; others would prefer more security.
-M3#sociology-u13-15-q4@3: Why do some critics say precarity is not new? | Insecure work has long been common for women and migrants | Secure jobs were universal before 1980 | Insecurity began with apps | No one worked insecurely in the past | The secure standard job was limited to some groups.
+M3#sociology-u13-15-q4@3: Why do some critics say precarity is not new? | Insecure work has long been common for women and migrants | Secure, permanent jobs were universal before the 1980s | Insecure work began with the arrival of gig apps | Insecure work was rare before the 2008 financial crash | The secure standard job was limited to some groups.
 SA3#sociology-u13-15-q5@3: Evaluate the causes and consequences of precarious work. | Forms (Kalleberg); causes (globalisation, deregulation, unions, technology); worker preferences; Employment Rights Act 2025; consequences; the precariat; is it new?; judgement. | Forms ; Causes ; Consequences ; Judgement
 
 ## The gig economy
@@ -608,7 +608,7 @@ Q: What is algorithmic management? | Using software to allocate tasks, set price
 M1#sociology-u13-16-q1@1: Work arranged through apps for short, one-off tasks is called… | The gig economy | The primary labour market | Fordism | Occupational closure | Platform-based task work is the gig economy.
 M2#sociology-u13-16-q2@2: A delivery rider's access to jobs drops after low customer ratings, but no person explains why. This illustrates… | Algorithmic management | Responsible autonomy | Social closure | Organic solidarity | Software-driven discipline is algorithmic management.
 TF2#sociology-u13-16-q3@2: The Supreme Court found Uber drivers were self-employed contractors with no worker rights. | false | It ruled they were workers entitled to minimum wage and holiday pay.
-M3#sociology-u13-16-q4@3: Why did the Uber and Deliveroo cases reach different outcomes? | Status depends on control and substitution rights | Courts ignore control by platforms | Both firms operate identically | Employment law never changes | Differences in control and substitution rights mattered.
+M3#sociology-u13-16-q4@3: Why did the Uber and Deliveroo cases reach different outcomes? | Status depends on control and substitution rights | Courts ignore the control that platforms exercise | The two firms operate in exactly the same way | Employment law changed between the two cases | Differences in control and substitution rights mattered.
 SA3#sociology-u13-16-q5@3: Evaluate the view that the gig economy exploits workers. | Platform work and classification; algorithmic management (Rosenblat and Stark); Uber v Aslam and Deliveroo cases; flexibility benefits; worker organising; new or old?; judgement. | Platforms ; Control ; Law ; Judgement
 
 ## Automation and artificial intelligence
@@ -646,7 +646,7 @@ M1#sociology-u13-17-q1@1: The view that technology drives social change in fixed
 NUM2#sociology-u13-17-q2@2: What percentage of jobs at high risk of automation in England in 2017 were held by women? | 70.2 | 0.5 | % | ONS found women held 70.2% of high-risk jobs.
 M2#sociology-u13-17-q3@2: A firm uses AI to help nurses check records faster, keeping staff numbers the same. This illustrates technology that… | Augments workers | Replaces workers | Deskills professions | Ends all routine work | Supporting workers rather than replacing them is augmentation.
 TF2#sociology-u13-17-q4@2: Frey and Osborne estimated that 47% of US employment was at high risk of computerisation. | true | Later task-based studies produced lower estimates.
-M3#sociology-u13-17-q5@3: Why do sociologists stress social choices in automation? | Employers, workers and governments shape its use | Technology alone decides everything | Workers have no influence at all | Regulation has no effect on use | Power, regulation and policy shape how automation affects workers and jobs.
+M3#sociology-u13-17-q5@3: Why do sociologists stress social choices in automation? | Employers, workers and governments shape its use | Technology alone decides how work will change | Workers have little influence over technology | Regulation has no effect on how automation is used | Power, regulation and policy shape how automation affects workers and jobs.
 SA3#sociology-u13-17-q6@3: Evaluate the view that automation and AI threaten employment. | Estimates (Frey and Osborne, ONS 2019) and methods; routine tasks and polarisation; generative AI; replace vs augment; determinism vs social shaping (Wajcman); history; judgement. | Estimates ; Exposure ; Theories ; Judgement
 
 ## Workplace surveillance
@@ -801,7 +801,7 @@ Q: What did Bauman mean by flawed consumers? | Poor people excluded from full pa
 M1#sociology-u13-21-q1@1: Buying a designer handbag mainly to show wealth is… | Conspicuous consumption | Deskilling | Collective bargaining | Social closure | Veblen described status display through spending.
 M2#sociology-u13-21-q2@2: A teenager buys trainers because of what the brand says about her rather than their comfort. Baudrillard would focus on their… | Sign value | Use value | Surplus value | Exchange rate | Baudrillard stressed that goods are consumed as signs that communicate meaning.
 TF2#sociology-u13-21-q3@2: Bourdieu argued taste is unrelated to social class. | false | He argued taste reflects class and cultural capital.
-M3#sociology-u13-21-q4@3: How does Bourdieu's work challenge postmodern views of consumption? | It shows consumption still reflects class | It shows class has vanished | It denies consumption exists | It focuses only on production | Bourdieu showed that taste and consumption map onto class positions and cultural capital.
+M3#sociology-u13-21-q4@3: How does Bourdieu's work challenge postmodern views of consumption? | It shows consumption still reflects class | It shows that class has largely vanished | It shows consumption is freely chosen | It shows production matters more than taste | Bourdieu showed that taste and consumption map onto class positions and cultural capital.
 SA3#sociology-u13-21-q5@3: Evaluate sociological views of consumer society. | Veblen, Marcuse, Baudrillard; identity and lifestyle; Bauman's flawed consumers; Bourdieu and taste; online consumption; critiques; judgement. | Theories ; Identity ; Critiques ; Judgement
 
 ## Economic inequality
@@ -880,7 +880,7 @@ Q: What were Beveridge's "five giants"? | Want, disease, ignorance, squalor and 
 M1#sociology-u13-23-q1@1: Esping-Andersen classified the UK as a… | Liberal welfare regime | Social democratic regime | Conservative regime | Command economy | The UK relies on means-tested, modest benefits.
 M2#sociology-u13-23-q2@2: A country offers generous universal childcare, healthcare and benefits funded by high taxes. Esping-Andersen would call it… | Social democratic | Liberal | Conservative-corporatist | Feudal | Universal generous provision marks social democratic regimes.
 TF2#sociology-u13-23-q3@2: Universal Credit merged six benefits into one payment. | true | It was introduced from 2013.
-M3#sociology-u13-23-q4@3: Why did feminists criticise Esping-Andersen's typology? | It focused on paid work and ignored unpaid care | It ignored paid work entirely | It studied only women's lives | It denied that welfare states exist | Unpaid care and gender relations were left out of the decommodification measure.
+M3#sociology-u13-23-q4@3: Why did feminists criticise Esping-Andersen's typology? | It focused on paid work and ignored unpaid care | It focused on unpaid care and ignored paid work | It studied women's lives but not men's | It overstated the role of the family in welfare | Unpaid care and gender relations were left out of the decommodification measure.
 SA3#sociology-u13-23-q5@3: Evaluate the view that the welfare state reduces inequality. | Three worlds and decommodification; UK history (Beveridge, NHS, Universal Credit); means-testing and conditionality; feminist critiques (Lewis); dependency debate; judgement. | Regimes ; UK ; Gender ; Judgement
 
 ## The future of work
@@ -921,6 +921,6 @@ Q: What did Keynes predict about working hours? | A 15-hour working week by arou
 M1#sociology-u13-24-q1@1: A regular payment to everyone regardless of whether they work is… | Universal basic income | Universal Credit | A minimum wage | Collective bargaining | Universal basic income is paid to everyone, unconditionally, whether or not they work.
 M2#sociology-u13-24-q2@2: Coal-mining regions receive retraining and investment as power stations close. This aims at… | A just transition | Deskilling | Social closure | Conspicuous consumption | Fairness for workers in climate change policy is a just transition.
 TF2#sociology-u13-24-q3@2: Finland's basic income trial was given to every adult in the country. | false | It was a trial with a sample of unemployed people.
-M3#sociology-u13-24-q4@3: Why are sociologists cautious about predictions of the future of work? | Outcomes depend on policy and power; past forecasts failed | Technology alone determines everything | Paid work will certainly disappear | Nothing about work is going to change | Social and political choices, not technology alone, shape what happens to work.
+M3#sociology-u13-24-q4@3: Why are sociologists cautious about predictions of the future of work? | Outcomes depend on policy and power; past forecasts failed | Technology alone will decide the future of work | Paid work is certain to disappear within decades | Forecasts of the future of work are usually accurate | Social and political choices, not technology alone, shape what happens to work.
 SA3#sociology-u13-24-q5@3: Evaluate competing views of the future of work. | Forces (technology, demography, climate, hybrid, platforms); optimist vs pessimist scenarios; UBI and four-day week; Keynes and past predictions; power and policy; judgement. | Forces ; Scenarios ; Policy ; Judgement
 `;

@@ -78,7 +78,7 @@ M1#sociology-u08-02-q1@1: Which family type made up the largest share of UK fami
 NUM2#sociology-u08-02-q2@2: What percentage of UK adults aged 20 to 34 lived with their parents in 2025? | 28.7 | 0.5 | % | ONS reported 28.7%, up from 25.4% in 2015.
 M2#sociology-u08-02-q3@2: Rising rents mean more young adults live with parents. Which explanation does this support? | Economic pressures | Secularisation only | Same-sex marriage law | Murdock's universal family | High housing costs delay leaving home, an economic explanation of family change.
 TF2#sociology-u08-02-q4@2: The rise in cohabiting-couple families from 2015 to 2025 was statistically significant. | false | ONS said the change wasn't statistically significant.
-M3#sociology-u08-02-q5@3: Why should sociologists report uncertainty in survey estimates? | Small changes may be due to chance | Surveys are always exact | Uncertainty never matters | Trends never change | Sampling variation can mimic real change.
+M3#sociology-u08-02-q5@3: Why should sociologists report uncertainty in survey estimates? | Small changes may be due to chance | Surveys give exact population figures | Uncertainty makes surveys worthless | Response rates are always too low | Sampling variation can mimic real change.
 SA2#sociology-u08-02-q6@2,3: Describe and explain changes in family structure in the UK, using recent data. | Main structures; ONS 2025 data (19.9m families, 65.3% married, 3.5m cohabiting, 3.2m lone-parent, young adults at home); uncertainty; explanations (attitudes, secularisation, women's independence, law, housing). | Structures ; Data ; Explanations ; Evaluation
 
 ## Nuclear and extended families
@@ -112,10 +112,10 @@ SRC: Laslett P., Household and Family in Past Time, Cambridge University Press |
 SRC: Brannen J., "The age of beanpole families", Sociology Review 13(1):6–9 | secondary | 2003
 Q: What is a modified extended family? | Relatives who live apart but keep close contact and support.
 Q: What is a beanpole family? | A family with many generations but few members in each generation.
-M1#sociology-u08-03-q1@1: A household of grandparents, parents and children is a… | Vertically extended family | Nuclear family | Lone-parent family | Blended family | It spans three generations under one roof.
+M1#sociology-u08-03-q1@1: A household of grandparents, parents and children is a… | Vertically extended family | Horizontally extended family | Modified extended family | Beanpole nuclear family | It spans three generations under one roof.
 M2#sociology-u08-03-q2@2: Laslett found most pre-industrial English households were nuclear. This challenges… | Parsons's functional fit thesis | Brannen's beanpole family | Morgan's family practices | Feminist theory | Nuclear families existed before industrialisation.
 TF2#sociology-u08-03-q3@2: Young and Willmott found strong extended kin networks in Bethnal Green. | true | Ties centred on mothers and daughters.
-M3#sociology-u08-03-q4@3: Why are beanpole families becoming more common? | People live longer and have fewer children | Families are larger | Divorce has ended | Grandparents live shorter lives | Longer lives and lower fertility create thin, tall families.
+M3#sociology-u08-03-q4@3: Why are beanpole families becoming more common? | People live longer and have fewer children | People have more children and siblings | Divorce rates have fallen sharply | Grandparents live further away | Longer lives and lower fertility create thin, tall families.
 SA2#sociology-u08-03-q5@2,3: Evaluate the view that the nuclear family has replaced the extended family. | Definitions; Parsons's fit thesis; Laslett and Anderson; Young and Willmott; modified extended family; grandparent care; beanpole families; minority ethnic multigenerational households. | Definitions ; Parsons ; Evidence ; Today
 
 ## Lone-parent families
@@ -153,7 +153,7 @@ M1#sociology-u08-04-q1@1: Who argued welfare benefits encourage lone parenthood 
 NUM2#sociology-u08-04-q2@2: What percentage of lone-parent families in 2025 contained non-dependent children? | 38.9 | 0.5 | % | ONS reported 38.9%, up from 34.9% in 2015.
 M2#sociology-u08-04-q3@2: Children of lone parents have lower average outcomes, but the gap shrinks after accounting for income. This suggests… | Poverty explains much of the gap | Structure explains everything | Income is irrelevant | Lone parents are poor parents | Material resources account for much of the difference.
 TF2#sociology-u08-04-q4@2: Lone parenthood is often a phase before re-partnering. | true | Many lone parents later form step-families.
-M3#sociology-u08-04-q5@3: What is the main criticism of the New Right view of lone parents? | It ignores poverty and diversity | It focuses on poverty | It praises welfare | It studies fathers only | Critics argue it blames lone parents for structural problems.
+M3#sociology-u08-04-q5@3: What is the main criticism of the New Right view of lone parents? | It ignores poverty and diversity | It overstates the role of fathers | It praises welfare dependency | It relies only on qualitative data | Critics argue it blames lone parents for structural problems.
 SA2#sociology-u08-04-q6@2,3: Evaluate the view that lone-parent families are a social problem. | Data (2025); reasons for growth; poverty risk (JRF); New Right (Murray); critics (diversity, poverty, processes, Amato); lone parenthood as a phase. | Data ; Growth ; Debate ; Evidence
 
 ## Blended families
@@ -190,7 +190,7 @@ Q: What is role ambiguity in step-families? | Uncertainty about what role a step
 M1#sociology-u08-05-q1@1: Most step-families in the UK involve children living with… | Their mother and a stepfather | Their father and a stepmother | Grandparents | Foster parents | Children more often live with mothers after separation.
 M2#sociology-u08-05-q2@2: A child feels torn between their resident mother and non-resident father. This is… | A loyalty conflict | Role ambiguity | Canalisation | A family practice | Divided loyalty between parents is a loyalty conflict.
 TF2#sociology-u08-05-q3@2: Smart found children actively negotiated arrangements between two homes. | true | Children were active participants, not passive.
-M3#sociology-u08-05-q4@3: Why do Allan and Crow caution against treating step-families as one type? | Step-families are very diverse | They are all identical | They always fail | They don't exist | Different compositions and histories create varied families.
+M3#sociology-u08-05-q4@3: Why do Allan and Crow caution against treating step-families as one type? | Step-families are very diverse | Step-families are mostly unstable | Step-families resemble nuclear families | Step-families are now very rare | Different compositions and histories create varied families.
 SA2#sociology-u08-05-q5@2,3: Evaluate research on blended families. | Definition and growth; challenges (role ambiguity, loyalty, non-resident parents) and strengths; children's perspectives (Smart); outcomes and explanations (transitions, conflict, economics); diversity (Allan and Crow). | Definition ; Challenges ; Children ; Outcomes
 
 ## Same-sex families
@@ -227,7 +227,7 @@ Q: What did Dunne find about lesbian couples? | They shared paid work, housework
 M1#sociology-u08-06-q1@1: Civil partnerships for same-sex couples began in the UK in… | 2005 | 1967 | 2014 | 2020 | The Civil Partnership Act 2004 took effect in 2005.
 M2#sociology-u08-06-q2@2: A gay man's close friends support him more than his biological family. Weeks et al. call this… | A family of choice | A beanpole family | A modified extended family | Role ambiguity | Chosen networks of friends acting as family are what Weeks et al. call families of choice.
 TF2#sociology-u08-06-q3@2: Golombok et al. found differences in psychological adjustment for children of lesbian mothers. | false | They found no differences.
-M3#sociology-u08-06-q4@3: Why do Dunne's findings matter for debates about domestic labour? | They suggest unequal roles reflect gender norms | They prove biology decides roles | They show all couples are equal | They ignore childcare | Equality without gender scripts suggests norms drive inequality.
+M3#sociology-u08-06-q4@3: Why do Dunne's findings matter for debates about domestic labour? | They suggest unequal roles reflect gender norms | They suggest biology decides domestic roles | They suggest most couples are now equal | They suggest childcare is shared equally | Equality without gender scripts suggests norms drive inequality.
 SA2#sociology-u08-06-q5@2,3: Evaluate research on same-sex families. | Legal change (2005, 2014, 2020); children's outcomes (Golombok; processes; stigma); role sharing (Dunne); families of choice (Weeks et al.); sample limitations. | Law ; Children ; Roles ; Evaluation
 
 ## Marriage
@@ -269,7 +269,7 @@ M1#sociology-u08-07-q1@1: Since when have opposite-sex couples been able to form
 NUM2#sociology-u08-07-q2@2: How many marriages and civil partnerships were there in England and Wales in 2023? | 231949 | 100 | partnerships | ONS reported 231,949, an 8.6% fall from 2022.
 M2#sociology-u08-07-q3@2: A couple delays marrying until they can afford a large wedding. Which explanation does this support? | Cost | Secularisation | Same-sex marriage law | The pure relationship | The expense of a wedding can delay marriage, which supports a cost explanation.
 TF2#sociology-u08-07-q4@2: Smart and Shipman argued the individualisation thesis may overstate choice. | true | They stressed class, culture and constraint.
-M3#sociology-u08-07-q5@3: Why might falling religious belief reduce marriage? | Religion has less influence over personal choices | Religion always forbids marriage | Marriage is purely religious | Secular people can't marry | Secularisation weakens religious pressure to marry.
+M3#sociology-u08-07-q5@3: Why might falling religious belief reduce marriage? | Religion has less influence over personal choices | Religious groups now discourage marriage | Marriage is now a purely legal contract | Secular couples face legal barriers to marry | Secularisation weakens religious pressure to marry.
 SA2#sociology-u08-07-q6@2,3: Explain changes in marriage in England and Wales, using recent data. | Trends (2023 numbers, ages, civil partnerships, same-sex marriage); explanations (attitudes, secularisation, independence, cost, divorce fears); individualisation (Beck, Giddens) and critique (Smart and Shipman). | Trends ; Explanations ; Theory ; Critique
 
 ## Cohabitation
@@ -306,7 +306,7 @@ M1#sociology-u08-08-q1@1: Living together as an unmarried couple is… | Cohabit
 NUM2#sociology-u08-08-q2@2: What percentage of UK families were cohabiting-couple families in 2025? | 17.6 | 0.5 | % | ONS reported that 17.6% of UK families were cohabiting couples in 2025.
 M2#sociology-u08-08-q3@2: A couple moves in together intending to marry in two years. Chester would see this as… | A temporary phase before marriage | An alternative to marriage | A pure relationship | A blended family | Chester saw cohabitation as a temporary stage on the way to marriage.
 TF2#sociology-u08-08-q4@2: Cohabiting couples in England and Wales automatically gain marital rights after living together for years. | false | There is no common-law marriage.
-M3#sociology-u08-08-q5@3: Why might cohabiting relationships end more often than marriages? | Those who cohabit may differ in age and income | Cohabitation causes all breakdowns | Married couples never separate | Cohabitants are unhappy | Selection effects may explain differences.
+M3#sociology-u08-08-q5@3: Why might cohabiting relationships end more often than marriages? | Those who cohabit may differ in age and income | Cohabitation itself causes relationship breakdown | Married couples rarely separate in the UK | Cohabiting couples report lower happiness | Selection effects may explain differences.
 SA2#sociology-u08-08-q6@2,3: Evaluate the view that cohabitation is replacing marriage. | Growth (2025 data); meanings (Chester, Coast); many marry later; legal position and myth; stability and selection; conclusion. | Trends ; Meanings ; Law ; Judgement
 
 ## Divorce
@@ -340,7 +340,7 @@ SRC: Amato P. R., "Children of divorce in the 1990s: an update of the Amato and 
 SRC: UK Parliament, Divorce, Dissolution and Separation Act 2020 | primary | 2020 | https://www.legislation.gov.uk/ukpga/2020/11/contents
 Q: When did no-fault divorce come into force in England and Wales? | April 2022.
 Q: How many divorces were there in England and Wales in 2025? | 105,002.
-M1#sociology-u08-09-q1@1: Which Act made irretrievable breakdown the ground for divorce? | Divorce Reform Act 1969 | Equality Act 2010 | Children Act 1989 | Marriage Act 1949 | The Divorce Reform Act 1969 came into force in 1971, introducing irretrievable breakdown.
+M1#sociology-u08-09-q1@1: Which Act made irretrievable breakdown the ground for divorce? | Divorce Reform Act 1969 | Matrimonial Causes Act 1857 | Family Law Act 1996 | Matrimonial Causes Act 1937 | The Divorce Reform Act 1969 came into force in 1971, introducing irretrievable breakdown.
 NUM2#sociology-u08-09-q2@2: What was the opposite-sex divorce rate per 1,000 married people in England and Wales in 2025? | 8.4 | 0.1 | per 1,000 | ONS reported 8.4, down from 14.2 in 1993.
 M2#sociology-u08-09-q3@2: A feminist sees rising divorce as women leaving unequal marriages. This contrasts with… | The New Right view | Postmodernism only | The no-fault law | Individualisation | The New Right sees divorce as harmful to society.
 TF2#sociology-u08-09-q4@2: Falling divorce rates prove fewer relationships are ending. | false | Cohabiting couples separate without divorcing.
@@ -423,7 +423,7 @@ Q: What principle did the Children Act 1989 establish? | The child's welfare is 
 M1#sociology-u08-11-q1@1: Who described "paranoid parenting"? | Frank Furedi | Sharon Hays | Annette Lareau | Val Gillies | Furedi described heightened risk anxiety.
 M2#sociology-u08-11-q2@2: Parents fill children's weeks with tutoring, music and sport and negotiate with teachers. Lareau calls this… | Concerted cultivation | Natural growth | Paranoid parenting | Child protection | Organised activities and negotiation define concerted cultivation.
 TF2#sociology-u08-11-q3@2: Gillies argued working-class parenting is often judged unfairly against middle-class norms. | true | She criticised class bias in judging parenting.
-M3#sociology-u08-11-q4@3: Why have children's independent mobility levels fallen? | Parental risk anxiety and traffic concerns | Children prefer staying home | Schools banned walking | Cities are smaller | Risk anxiety and traffic reduce children's freedom.
+M3#sociology-u08-11-q4@3: Why have children's independent mobility levels fallen? | Parental risk anxiety and traffic concerns | Children's preference for staying at home | School rules banning walking to school | Smaller distances between home and school | Risk anxiety and traffic reduce children's freedom.
 SA2#sociology-u08-11-q5@2,3: Evaluate how parenting has changed and the role of the state. | Child-centredness and fathers; intensive mothering (Hays); class (Lareau, Gillies); paranoid parenting (Furedi) and mobility; state support and regulation (Children Act 1989); critiques. | Change ; Class ; Risk ; State
 
 ## Childhood as a social construction
@@ -457,8 +457,8 @@ SRC: James A. and Prout A. (eds), Constructing and Reconstructing Childhood, Fal
 SRC: Punch S., "Household division of labour: generation, gender, age, birth order and sibling composition", Work, Employment and Society 15(4):803–823 | primary | 2001 | https://doi.org/10.1177/095001701400438279
 Q: What did Ariès argue about medieval childhood? | Children past infancy were seen as "little adults".
 Q: What does the new sociology of childhood emphasise? | Children as active social agents.
-M1#sociology-u08-12-q1@1: Which international agreement set out children's rights in 1989? | UN Convention on the Rights of the Child | England's Children Act 1989 | The 1951 Refugee Convention | The UK's Equality Act 2010 | The UN Convention on the Rights of the Child was adopted in 1989.
-M2#sociology-u08-12-q2@2: A sociologist studies how children negotiate rules and create their own cultures. This reflects… | The new sociology of childhood | The march of progress | Paranoid parenting | Concerted cultivation | Treating children as active agents who shape their lives is the new sociology of childhood.
+M1#sociology-u08-12-q1@1: Which international agreement set out children's rights in 1989? | UN Convention on the Rights of the Child | UN Universal Declaration of Human Rights | European Convention on Human Rights | UN Declaration of the Rights of the Child | The UN Convention on the Rights of the Child was adopted in 1989.
+M2#sociology-u08-12-q2@2: A sociologist studies how children negotiate rules and create their own cultures. This reflects… | The new sociology of childhood | The march of progress view | The toxic childhood thesis | The disappearance of childhood | Treating children as active agents who shape their lives is the new sociology of childhood.
 TF2#sociology-u08-12-q3@2: Pollock argued Ariès overstated the absence of childhood in the medieval period. | true | She found evidence of care for children as children.
 M3#sociology-u08-12-q4@3: What did Postman mean by the "disappearance of childhood"? | Media blur child and adult | Children no longer exist | Birth rates fell sharply | Schools closed down | Media erase boundaries between child and adult knowledge.
 SA3#sociology-u08-12-q5@3: Evaluate the view that childhood is socially constructed. | Ariès and critics (Pollock); modern childhood (laws, education, rights); cross-cultural variation (Punch); march of progress vs conflict views; Postman; new sociology of childhood (James and Prout); judgement. | History ; Modern ; Culture ; Debates ; Judgement
@@ -573,7 +573,7 @@ M1#sociology-u08-15-q1@1: Which law defines domestic abuse in England and Wales?
 NUM2#sociology-u08-15-q2@2: According to the CSEW, about how many men aged 16+ experienced domestic abuse in the year ending March 2023 (thousands)? | 751 | 10 | thousand | ONS estimated about 751,000 men and 1.4 million women.
 M2#sociology-u08-15-q3@2: A researcher finds abuse is more common in households facing unemployment and overcrowding. This supports… | Materialist explanations | Radical feminism only | Pooling | Age patriarchy | Stress from deprivation is a material factor.
 TF2#sociology-u08-15-q4@2: Dobash and Dobash found police were reluctant to intervene in domestic violence. | true | Police historically treated it as private.
-M3#sociology-u08-15-q5@3: Why do self-report surveys capture more abuse than police records? | Many victims don't report to police | Surveys invent cases | Police record everything | Abuse is rare | Self-report surveys reach victims who never report abuse to the police.
+M3#sociology-u08-15-q5@3: Why do self-report surveys capture more abuse than police records? | Many victims don't report to police | Surveys exaggerate the number of cases | Police record every reported incident | Abuse is rare in most households | Self-report surveys reach victims who never report abuse to the police.
 SA3#sociology-u08-15-q6@3: Evaluate sociological explanations of domestic violence. | Definition (2021 Act); extent (CSEW 2023) and dark figure; radical feminist (Dobash and Dobash); materialist; critiques (same-sex, male victims, all classes); combined explanation; policy. | Definition ; Extent ; Feminist ; Materialist ; Judgement
 
 ## Family diversity
@@ -613,7 +613,7 @@ SRC: Smart C., Personal Life: New Directions in Sociological Thinking, Polity Pr
 Q: Name the Rapoports' five types of family diversity. | Organisational, cultural, class, life-stage and generational.
 Q: What is a divorce-extended family? | A family maintaining ties with former partners and in-laws after divorce.
 M1#sociology-u08-16-q1@1: Differences between families with toddlers and families with teenagers are… | Life-stage diversity | Class diversity | Cultural diversity | Organisational diversity | Differences by stage in the family life cycle are life-stage diversity.
-M2#sociology-u08-16-q2@2: A woman stays close to her former mother-in-law after divorce. Stacey calls this… | A divorce-extended family | A beanpole family | A nuclear family | A pure relationship | Ties across divorce form divorce-extended families.
+M2#sociology-u08-16-q2@2: A woman stays close to her former mother-in-law after divorce. Stacey calls this… | A divorce-extended family | A beanpole family | A reconstituted family | A pure relationship | Ties across divorce form divorce-extended families.
 TF2#sociology-u08-16-q3@2: Chester argued the neo-conventional family remained dominant. | true | He argued dual-earner married couples remained the norm.
 M3#sociology-u08-16-q4@3: Why does the personal life perspective include friends and pets? | Relationships matter most | It rejects all families | It measures households only | It follows the ONS definition | Meaningful relationships, not structures, define family life.
 SA2#sociology-u08-16-q5@2,3: Evaluate perspectives on family diversity. | Rapoports' types; functionalist and New Right (problem); postmodern (Stacey, choice); personal life (Smart); Chester's neo-conventional family; constraints (class, gender); judgement. | Types ; Perspectives ; Evidence ; Judgement
@@ -725,7 +725,7 @@ SRC: Department for Work and Pensions, Universal Credit and Child Tax Credit cla
 Q: When was Shared Parental Leave introduced? | 2015.
 Q: What did Donzelot argue about family policy? | It is a form of surveillance, with professionals policing families.
 M1#sociology-u08-19-q1@1: Which perspective argues policy should support the married two-parent family? | New Right | Feminist | Marxist | Postmodern | The New Right favours the traditional family.
-M2#sociology-u08-19-q2@2: A policy assumes mothers will stay home with young children. Land would argue this… | Reinforces gender inequality | Promotes equality | Has no gender effect | Is surveillance only | Feminists criticise policies assuming female care.
+M2#sociology-u08-19-q2@2: A policy assumes mothers will stay home with young children. Land would argue this… | Reinforces gender inequality | Promotes gender equality | Has no effect on gender roles | Encourages fathers' involvement | Feminists criticise policies assuming female care.
 TF2#sociology-u08-19-q3@2: Fathers' take-up of Shared Parental Leave has been high. | false | Take-up has been low.
 M3#sociology-u08-19-q4@3: Why might generous parental leave raise maternal employment? | It helps mothers keep jobs | It forces women out of work | It has no effect | It replaces childcare | Leave and childcare support returning to work.
 SA3#sociology-u08-19-q5@3: Evaluate perspectives on family policy. | Examples (benefits, leave, childcare, two-child limit, Children Act); functionalist, New Right, feminist (Land), Donzelot; shared parental leave evidence; comparative effects; judgement. | Examples ; Perspectives ; Evidence ; Judgement
@@ -762,9 +762,9 @@ SRC: Therborn G., Between Sex and Power: Family in the World, 1900–2000, Routl
 Q: What is a global care chain? | Care flowing from poorer to richer households and countries.
 Q: What did Goode predict? | Family patterns would converge towards the Western nuclear family with industrialisation.
 M1#sociology-u08-20-q1@1: A marriage in which families play a central role in choosing partners is… | An arranged marriage | A civil partnership | Cohabitation | Polyandry | In an arranged marriage, families choose or introduce partners.
-M2#sociology-u08-20-q2@2: A mother works abroad as a nanny while her own children are cared for at home by grandparents. This illustrates… | A global care chain | Convergence | Age patriarchy | Pooling | Care moves from poorer to richer households.
+M2#sociology-u08-20-q2@2: A mother works abroad as a nanny while her own children are cared for at home by grandparents. This illustrates… | A global care chain | The convergence thesis | Age patriarchy at work | Transnational pooling | Care moves from poorer to richer households.
 TF2#sociology-u08-20-q3@2: Therborn argued global family patterns show both change and continuing differences. | true | He stressed religion, law and culture.
-M3#sociology-u08-20-q4@3: Why is the convergence thesis only partly supported? | Some trends converge but diversity persists | All families are identical now | No trends are shared | Industrialisation stopped | Falling fertility is widespread, but forms remain diverse.
+M3#sociology-u08-20-q4@3: Why is the convergence thesis only partly supported? | Some trends converge but diversity persists | All families now follow one Western model | Families share no trends across countries | Industrialisation produces identical families | Falling fertility is widespread, but forms remain diverse.
 SA2#sociology-u08-20-q5@2,3: Explain how globalisation affects families. | Global diversity (polygamy, arranged marriage, extended families); migration and transnational families (Parreñas); global care chains (Hochschild); convergence (Goode vs Therborn). | Diversity ; Transnational ; Care chains ; Convergence
 
 ## Family change

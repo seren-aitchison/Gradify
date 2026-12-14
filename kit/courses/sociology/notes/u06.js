@@ -34,7 +34,7 @@ SRC: Mead M., Sex and Temperament in Three Primitive Societies, William Morrow |
 Q: What is the difference between sex and gender? | Sex refers to biological characteristics; gender to social roles and expectations.
 Q: Why does change in women's employment support the social construction of gender? | Roles changed rapidly within two generations, faster than biology could change.
 M1#sociology-u06-01-q1@1: Who popularised the sex–gender distinction in British sociology? | Ann Oakley | Margaret Mead | Judith Butler | Raewyn Connell | Oakley's 1972 book set out the distinction.
-M2#sociology-u06-01-q2@2: In one society both men and women are expected to be gentle and nurturing. What does this suggest? | Gender expectations are culturally shaped | Gender is purely biological | Sex doesn't exist | All societies are the same | Variation across societies points to social shaping.
+M2#sociology-u06-01-q2@2: In one society both men and women are expected to be gentle and nurturing. What does this suggest? | Gender expectations are culturally shaped | Gender roles are fixed by biological sex | Men and women have identical natures | Nurturing is a purely female trait | Variation across societies points to social shaping.
 NUM2#sociology-u06-01-q3@2: According to ONS Labour Force Survey data, about what percentage of UK women aged 16–64 were employed in 2023? | 72 | 2 | % | Employment rose from about 53% in 1971 to about 72% in 2023.
 TF2#sociology-u06-01-q4@3: Butler argued ideas about biological sex are also shaped by culture. | true | Butler questioned a clean sex–gender divide.
 M3#sociology-u06-01-q5@3: Why has Mead's fieldwork been criticised? | Her findings may be overstated | She studied only one society | She found no differences | She used experiments | Later anthropologists questioned the neatness of her contrasts.
@@ -71,7 +71,7 @@ SRC: Acker J., "Hierarchies, jobs, bodies: a theory of gendered organizations", 
 Q: What does "doing gender" mean? | Producing gender through everyday behaviour, with others holding people accountable to norms.
 Q: What is a gendered organisation? | An institution built around gendered assumptions, such as an ideal worker without caring responsibilities.
 M1#sociology-u06-02-q1@1: Who wrote about "doing gender"? | West and Zimmerman | Ann Oakley | Joan Acker | Raewyn Connell | West and Zimmerman's 1987 article introduced the idea.
-M2#sociology-u06-02-q2@2: A job requiring long, inflexible hours assumes workers have no caring duties. Acker would call this… | A gendered organisation | Doing gender only | Performativity | Canalisation | The "ideal worker" assumption is gendered.
+M2#sociology-u06-02-q2@2: A job requiring long, inflexible hours assumes workers have no caring duties. Acker would call this… | A gendered organisation | Doing gender at work | Gender performativity | Occupational canalisation | The "ideal worker" assumption is gendered.
 TF2#sociology-u06-02-q3@2: Saying gender is socially constructed means it has no real effects. | false | Constructs have real consequences for people's lives.
 M3#sociology-u06-02-q4@3: Which is a criticism of strong social constructionism? | It may underplay biology | It ignores social change | It denies that institutions exist | It explains nothing at all | Critics argue biology also shapes some patterns.
 SA2#sociology-u06-02-q5@2,3: Explain how gender is socially constructed, using examples from interaction, institutions and language. | Doing gender and accountability (West and Zimmerman); gendered organisations (Acker); language; toy marketing example; evaluation with biology. | Interaction ; Institutions ; Language ; Evaluation
@@ -106,7 +106,7 @@ SRC: Smith C. and Lloyd B., "Maternal behavior and perceived sex of infant: revi
 SRC: Oakley A., Sex, Gender and Society, Temple Smith | primary | 1972
 Q: What is manipulation in Oakley's account? | Encouraging or discouraging behaviour according to a child's gender.
 Q: What did Baby X studies show? | Adults treated the same baby differently depending on the gender they believed it to be.
-M1#sociology-u06-03-q1@1: Calling a little girl "pretty" and a boy "strong" is an example of… | Verbal appellations | Canalisation | Doing gender | Performativity | Gendered descriptions are verbal appellations.
+M1#sociology-u06-03-q1@1: Calling a little girl "pretty" and a boy "strong" is an example of… | Verbal appellations | Canalisation | Manipulation | Activity exposure | Gendered descriptions are verbal appellations.
 M2#sociology-u06-03-q2@2: Adults offer a doll to a baby dressed in pink and a hammer to the same baby in blue. This shows… | Expectations shape treatment | Babies choose toys by colour | Biology determines play | Peers socialise babies | The same baby received different treatment.
 TF2#sociology-u06-03-q3@2: Gender schema theory sees children as passive recipients of gender norms. | false | It sees children as actively seeking gender information.
 M3#sociology-u06-03-q4@3: Why might peer policing be powerful in gender socialisation? | Children face mockery for breaking norms | Peers have formal power | Parents never influence children | Peers ignore gender | Fear of being teased by friends encourages children to conform to gender norms.
@@ -182,7 +182,7 @@ SRC: Advertising Standards Authority, Harmful gender stereotypes in ads: rule in
 Q: What is the difference between descriptive and prescriptive stereotypes? | Descriptive say what women and men are like; prescriptive say what they should be like.
 Q: What did Moss-Racusin et al. find? | Faculty rated an identical CV as more competent and offered more pay when it was named John.
 M1#sociology-u06-05-q1@1: The belief that "men should not cry" is a… | Prescriptive stereotype | Descriptive statistic | Legal rule | Social construction only | It prescribes how men should behave rather than describing them, so it is prescriptive.
-M2#sociology-u06-05-q2@2: A company removes names from applications before shortlisting. This strategy aims to… | Reduce stereotype-based bias | Increase stereotyping | Measure backlash | Promote canalisation | Blind recruitment limits bias from names.
+M2#sociology-u06-05-q2@2: A company removes names from applications before shortlisting. This strategy aims to… | Reduce stereotype-based bias | Increase the number of applicants | Measure gender backlash at work | Speed up the shortlisting process | Blind recruitment limits bias from names.
 TF2#sociology-u06-05-q3@2: Bian et al. found gender stereotypes about brilliance appear by about age 6. | true | Girls became less likely to see their gender as really smart.
 M3#sociology-u06-05-q4@3: Why may structural changes work better than awareness training? | They change decisions directly | Training always works perfectly | Stereotypes don't exist | Structures can't change | Changing procedures limits bias regardless of attitudes.
 SA2#sociology-u06-05-q5@2,3: Explain how gender stereotypes affect opportunities and how they might be reduced. | Definitions; effects on children (Bian et al.) and subject choice; judgement bias (Moss-Racusin); backlash; strategies (role models, blind recruitment, ASA rules); effectiveness. | Definitions ; Effects ; Evidence ; Strategies
@@ -219,7 +219,7 @@ SRC: UK Supreme Court, For Women Scotland Ltd v The Scottish Ministers [2025] UK
 Q: What is the difference between gender identity and sexual orientation? | Gender identity is a person's sense of their own gender; sexual orientation is who they are attracted to.
 Q: What does the Gender Recognition Act 2004 allow? | People to obtain a certificate changing their legal sex, subject to conditions.
 M1#sociology-u06-06-q1@1: A person whose gender identity matches their sex registered at birth is… | Cisgender | Transgender | Non-binary | Intersex | Cisgender describes a gender identity that matches the sex registered at birth.
-M2#sociology-u06-06-q2@2: A survey of LGBT people is completed online by volunteers. What is the main limitation? | It may not be representative | It is too large | It has no data | It uses interviews | Self-selecting samples can't represent the whole population.
+M2#sociology-u06-06-q2@2: A survey of LGBT people is completed online by volunteers. What is the main limitation? | It may not be representative | It is too large to analyse | It has a low response rate | It relies on interviews only | Self-selecting samples can't represent the whole population.
 TF2#sociology-u06-06-q3@2: The Census 2021 recorded about 262,000 people in England and Wales whose gender identity differed from their registered sex. | true | ONS reported about 0.5% of those aged 16 and over.
 M3#sociology-u06-06-q4@3: How might a sociologist study debates about gender identity? | As contests over definitions | By deciding who is right | By ignoring the law entirely | By measuring biology only | Sociologists analyse how competing claims are made.
 SA2#sociology-u06-06-q5@2,3: Explain how gender identity is recognised and contested in UK society. | Definitions; law (Gender Recognition Act 2004, Equality Act 2010, 2025 Supreme Court ruling); Census 2021 data and caveats; experiences (National LGBT Survey, limits); perspectives (interactionist, queer theory, feminist debates). | Definitions ; Law ; Data ; Perspectives
@@ -255,7 +255,7 @@ SRC: Nussbaum M. C., "The professor of parody", The New Republic, 22 February | 
 Q: What does Butler mean by performativity? | Gender is produced through repeated acts rather than expressing an inner essence.
 Q: What is the heterosexual matrix? | The assumption that sex, gender and desire line up in a fixed way.
 M1#sociology-u06-07-q1@1: Which book set out Butler's theory of performativity? | Gender Trouble | Masculinities | The Second Sex | The Second Shift | Judith Butler set out performativity in Gender Trouble, published in 1990.
-M2#sociology-u06-07-q2@2: A drag performer exaggerates feminine styles, making audiences see femininity as an imitation. Butler would call this… | Parody that can subvert gender | The heterosexual matrix | Canalisation | Hegemonic masculinity | Parody such as drag can expose gender as performed rather than natural.
+M2#sociology-u06-07-q2@2: A drag performer exaggerates feminine styles, making audiences see femininity as an imitation. Butler would call this… | Parody that can subvert gender | The heterosexual matrix at work | Hegemonic masculinity | Emphasised femininity on stage | Parody such as drag can expose gender as performed rather than natural.
 TF2#sociology-u06-07-q3@2: Butler argued people freely choose their gender each day like a costume. | false | Norms constrain which acts are possible and recognised.
 M3#sociology-u06-07-q4@3: What is Nussbaum's main criticism of Butler? | It neglects material inequality | It is too empirical | It ignores language | It supports biological determinism | Nussbaum argued it diverts attention from practical injustice.
 SA3#sociology-u06-07-q5@3: Evaluate Butler's theory of gender performativity. | Performativity vs performance; repetition and norms; heterosexual matrix; subversion and drag; strengths: influence, instability of categories; limitations: abstraction, testability, material inequality (Nussbaum), agency. | Theory ; Matrix ; Subversion ; Criticisms ; Judgement
@@ -297,7 +297,7 @@ M1#sociology-u06-08-q1@1: Who proposed the idea of inclusive masculinity? | Eric
 M2#sociology-u06-08-q2@2: Young men in a former mining town struggle to find secure work and feel they have lost a role. This links to… | Deindustrialisation | Inclusive masculinity in sport | The heterosexual matrix | Butler's performativity | Loss of manual work changed working-class masculine identities.
 NUM2#sociology-u06-08-q3@2: According to ONS, roughly what share of registered suicides in England and Wales in 2022 were men (percentage)? | 75 | 3 | % | About three-quarters were men in 2022.
 TF2#sociology-u06-08-q4@3: Critics of the crisis of masculinity thesis note men's continuing advantages in pay and power. | true | Critics argue the thesis overgeneralises.
-M3#sociology-u06-08-q5@3: Why might masculine norms affect men's health? | Toughness norms can discourage seeking help | Men never become ill | Health is unrelated to culture | Norms always help health | Reluctance to seek help can delay support.
+M3#sociology-u06-08-q5@3: Why might masculine norms affect men's health? | Toughness norms can discourage seeking help | Men are biologically more prone to illness | Health is unrelated to cultural norms | Masculine norms encourage regular check-ups | Reluctance to seek help can delay support.
 SA2#sociology-u06-08-q6@2,3: Evaluate the claim that there is a crisis of masculinity. | Plural masculinities; changes in work (deindustrialisation, McDowell), education (Mac an Ghaill), health (suicide data); inclusive masculinity (Anderson); critique: men's continuing power, overgeneralisation; judgement. | Concepts ; Evidence ; Change ; Critique ; Judgement
 
 ## Hegemonic masculinity
@@ -453,11 +453,11 @@ SRC: World Economic Forum, Global Gender Gap Report 2024 | data | 2024
 SRC: House of Commons Library, Women in politics and public life (SN01250) | data | 2024
 Q: What is the motherhood penalty? | The fall in mothers' earnings after having children, relative to fathers.
 Q: What did the WEF estimate in 2024 about closing the global gender gap? | It would take 134 years at the current rate of progress.
-M1#sociology-u06-12-q1@1: In which area is the global gender gap largest, according to the WEF? | Political empowerment | Health | Education | Life expectancy | Political empowerment shows the largest gap.
+M1#sociology-u06-12-q1@1: In which area is the global gender gap largest, according to the WEF? | Political empowerment | Health and survival | Educational attainment | Economic participation | Political empowerment shows the largest gap.
 NUM2#sociology-u06-12-q2@2: According to the House of Commons Library, what percentage of MPs were women after the July 2024 election? | 40.5 | 0.5 | % | Women held 40.5% of seats, the highest to date.
 M2#sociology-u06-12-q3@2: A woman's earnings fall after her first child while her partner's continue to rise. This illustrates… | The motherhood penalty | Human capital advantage | Public patriarchy only | Canalisation | Mothers' earnings fall relative to fathers'.
 TF2#sociology-u06-12-q4@2: UK employers with 250 or more staff have had to publish gender pay gap data since 2017. | true | Gender pay gap reporting began in 2017.
-M3#sociology-u06-12-q5@3: Why does women's educational success not close the pay gap? | Care norms and segregation persist | Women earn more than men | Education has no effect | Pay gaps don't exist | Motherhood penalty and segregation outweigh education gains.
+M3#sociology-u06-12-q5@3: Why does women's educational success not close the pay gap? | Care norms and segregation persist | Women choose lower-paid degrees | Education has little effect on pay | Pay gaps now favour women overall | Motherhood penalty and segregation outweigh education gains.
 SA2#sociology-u06-12-q6@2,3: Explain why gender inequality persists in the UK, using data. | Dimensions; pay gap (ONS 2023), politics (2024), global (WEF 2024); explanations: discrimination, motherhood penalty (Costa Dias et al.), segregation, undervalued work, care norms; men's disadvantages. | Data ; Explanations ; Evidence ; Evaluation
 
 ## Gender and work
@@ -497,7 +497,7 @@ M1#sociology-u06-13-q1@1: Who developed preference theory? | Catherine Hakim | A
 M2#sociology-u06-13-q2@2: A receptionist must stay cheerful with rude callers. Hochschild would call this… | Emotional labour | The glass ceiling | Preference theory | Vertical segregation | Managing feelings for work is emotional labour.
 NUM2#sociology-u06-13-q3@2: According to the 2020 Sexual Harassment Survey, what percentage of employed respondents had experienced workplace sexual harassment in the previous 12 months? | 29 | 2 | % | The GEO survey found 29%.
 TF2#sociology-u06-13-q4@3: Crompton and Harris argued women's work choices are constrained by childcare and norms. | true | They criticised preference theory for ignoring constraints.
-M3#sociology-u06-13-q5@3: Why is care work often low-paid despite its skill? | Feminised work is undervalued | It requires no skill | Men dominate it | It is always unpaid | Work associated with women has historically been undervalued.
+M3#sociology-u06-13-q5@3: Why is care work often low-paid despite its skill? | Feminised work is undervalued | It requires little formal training | Men dominate the best-paid roles | It is funded mainly by charities | Work associated with women has historically been undervalued.
 SA2#sociology-u06-13-q6@2,3: Evaluate explanations of gender differences in paid work. | Patterns (part-time, segregation, glass ceiling); preference theory vs constraint (Hakim vs Crompton and Harris); motherhood penalty; undervaluing; emotional labour; harassment data; policies. | Patterns ; Preference ; Constraint ; Evidence ; Judgement
 M2#sociology-u06-13-q7@1: What is the gender pay gap? | The difference between men's and women's average earnings | Paying men and women differently for the same job only | The gap in unemployment rates | The difference in working hours | It reflects occupation, hours and discrimination, not only unequal pay for equal work.
 
@@ -573,10 +573,10 @@ SRC: Duncombe J. and Marsden D., "'Workaholics' and 'whingeing women': theorisin
 Q: What is a symmetrical family? | A family in which partners' roles in paid work, housework and leisure are similar.
 Q: What is the triple shift? | Paid work, domestic work and emotion work combined.
 M1#sociology-u06-15-q1@1: Who argued families were becoming symmetrical? | Young and Willmott | Ann Oakley | Jan Pahl | Arlie Hochschild | Young and Willmott made the argument in 1973.
-M2#sociology-u06-15-q2@2: A partner plans all birthdays, school forms and family emotional support. This is… | Emotion work and responsibility | Symmetry | Instrumental role only | Preference theory | Managing family relationships and planning is emotion work.
+M2#sociology-u06-15-q2@2: A partner plans all birthdays, school forms and family emotional support. This is… | Emotion work and responsibility | A symmetrical division of labour | The instrumental role only | Joint conjugal roles | Managing family relationships and planning is emotion work.
 NUM2#sociology-u06-15-q3@2: In Oakley's study, what percentage of husbands had high participation in housework? | 15 | 1 | % | Only 15% of husbands had high participation in housework.
 TF2#sociology-u06-15-q4@3: Dunne found same-sex couples often had a more equal division of housework. | true | Her research suggests gender scripts shape unequal division.
-M3#sociology-u06-15-q5@3: Why did Oakley criticise Young and Willmott's methods? | They counted minimal help as participation | They studied same-sex couples | They used no interviews | They found inequality | A man helping once a week was counted as participating.
+M3#sociology-u06-15-q5@3: Why did Oakley criticise Young and Willmott's methods? | They counted minimal help as participation | They studied only same-sex couples | They used no interviews at all | They exaggerated women's domestic work | A man helping once a week was counted as participating.
 SA3#sociology-u06-15-q6@3: Evaluate the claim that the family has become symmetrical. | Young and Willmott vs Oakley; time-use data; responsibility and emotion work (Duncombe and Marsden); money and decisions (Pahl, Edgell); diversity and same-sex couples (Dunne); judgement. | Symmetry thesis ; Critique ; Evidence ; Diversity ; Judgement
 
 ## Gender and politics
@@ -842,7 +842,7 @@ M1#sociology-u06-22-q1@1: Which 1977 statement anticipated intersectionality? | 
 NUM2#sociology-u06-22-q2@2: According to MBRRACE-UK, about how many times more likely were Black women to die in pregnancy or soon after than white women in 2018–2020? | 4 | 0.5 | times | Black women were nearly four times more likely.
 M2#sociology-u06-22-q3@2: A study finds the gender pay gap is larger for some ethnic groups than others. This uses… | Intersectional analysis | Single-axis analysis | Preference theory | Queer theory | It examines how gender and ethnicity combine.
 TF2#sociology-u06-22-q4@3: Intersectionality means simply adding up disadvantages. | false | Combined positions can create distinct experiences.
-M3#sociology-u06-22-q5@3: What is a methodological challenge for intersectional research? | Small samples for specific intersections | Too much data on every group | Categories never matter | Surveys can't ask about gender | Subdividing groups leaves few cases to analyse.
+M3#sociology-u06-22-q5@3: What is a methodological challenge for intersectional research? | Small samples for specific intersections | Too much data on each separate group | Categories that rarely affect outcomes | Surveys being unable to ask about gender | Subdividing groups leaves few cases to analyse.
 SA3#sociology-u06-22-q6@3: Evaluate intersectionality as an approach to understanding gender inequality. | Origins (Crenshaw, Combahee, hooks); applications (pay, maternal health, education); strengths: reveals hidden patterns; limitations: list of categories, subdivision, sample sizes; methods. | Origins ; Applications ; Strengths ; Limitations ; Judgement
 
 ## Gender-based violence

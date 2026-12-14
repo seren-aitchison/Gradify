@@ -40,7 +40,7 @@ Q: What is Lukes's third dimension of power? | Shaping people's wants and belief
 M1#sociology-u11-01-q1@1: Power accepted as legitimate is called… | Authority | Coercion | Hegemony only | Non-decision-making | Weber distinguished legitimate authority from coercion.
 M2#sociology-u11-01-q2@2: A government avoids ever debating a proposal for a wealth tax by keeping it out of parliamentary business. This is… | Non-decision-making | Pluralist bargaining | Charismatic authority | Open coercion | Keeping issues off the agenda is the second dimension of power.
 TF2#sociology-u11-01-q3@2: Pluralists argue power is concentrated in a single ruling elite. | false | Pluralists argue power is spread among competing groups.
-M3#sociology-u11-01-q4@3: Why is Lukes's third dimension criticised? | It is hard to observe and assumes false consciousness | It only counts visible decisions | It ignores ideology completely | It denies that power exists at all | Claims of hidden power can be hard to test.
+M3#sociology-u11-01-q4@3: Why is Lukes's third dimension criticised? | It is hard to observe and assumes false consciousness | It counts only visible decisions in public bodies | It ignores ideology and focuses on open conflict | It treats power as shared equally across groups | Claims of hidden power can be hard to test.
 SA3#sociology-u11-01-q5@3: Evaluate sociological views of how power is distributed in society. | Weber's definition; Lukes's three dimensions with examples; pluralism (Dahl); elite theory (Mills); Marxism; critiques; judgement. | Definition ; Dimensions ; Theories ; Judgement
 
 ## Authority: traditional, charismatic and legal-rational
@@ -118,7 +118,7 @@ M1#sociology-u11-03-q1@1: A system where people obey because they believe rulers
 NUM2#sociology-u11-03-q2@2: According to the ONS Trust in Government Survey (2023), what percentage of people trusted the courts and judicial system? | 62 | 1 | % | Courts were the most trusted institution, at 62%.
 M2#sociology-u11-03-q3@2: A government fails to fund public services during a recession and loses public support. Habermas would call this… | A legitimation crisis | Charismatic authority | Routinisation | Pluralism | Failing to meet economic and welfare demands erodes mass loyalty to the state.
 TF2#sociology-u11-03-q4@2: In the 2023 ONS survey, political parties were the least trusted institution. | true | Only 12% trusted political parties.
-M3#sociology-u11-03-q5@3: Why doesn't low trust necessarily mean a crisis of democracy? | Critical citizens may still back democracy itself | Trust in politicians is always high | Democracy needs no public support | Courts are not political institutions | People can distrust politicians but value democracy.
+M3#sociology-u11-03-q5@3: Why doesn't low trust necessarily mean a crisis of democracy? | Critical citizens may still back democracy itself | Trust in politicians has risen in recent decades | Democracy can survive without public support | Low trust only affects courts, not parliaments | People can distrust politicians but value democracy.
 SA3#sociology-u11-03-q6@3: Evaluate the view that UK democracy faces a crisis of legitimacy. | Sources of legitimacy (Beetham); Habermas and Gramsci; ONS 2023 trust data; critical citizens (Norris); populism and disengagement; judgement. | Sources ; Theory ; Evidence ; Judgement
 
 ## The state
@@ -197,7 +197,7 @@ Q: What share voted to stay in the UK in the 2014 Scottish independence referend
 M1#sociology-u11-05-q1@1: A nation whose members imagine a shared bond with millions of strangers is, for Anderson… | An imagined community | A total institution | A power elite | A bureaucracy | Anderson coined the term imagined communities to describe how nations are bonded.
 M2#sociology-u11-05-q2@2: A national flag flies unnoticed outside a post office every day. Billig would call this… | Banal nationalism | Charismatic authority | Legitimation crisis | Ethnic cleansing | Everyday, unnoticed symbols are banal nationalism.
 TF2#sociology-u11-05-q3@2: Gellner linked nationalism to industrialisation and mass education. | true | Industrial society needed shared language and culture.
-M3#sociology-u11-05-q4@3: Why do ethno-symbolists criticise modernist theories? | Modern nations draw on older myths and memories | Nations have no history | Industrialisation never happened | Print had no influence | Smith argues nations have pre-modern roots.
+M3#sociology-u11-05-q4@3: Why do ethno-symbolists criticise modernist theories? | Modern nations draw on older myths and memories | Nations were created by states with no history | Industrialisation had little role in nation-building | Print media had little influence on national identity | Smith argues nations have pre-modern roots.
 SA2#sociology-u11-05-q5@2,3: Explain how nations are formed and assess challenges to the nation state. | Definitions; Gellner, Anderson, Smith; UK devolution and 2014 referendum; globalisation and supranational bodies; Brexit and populism; banal nationalism. | Definitions ; Theories ; UK case ; Challenges
 
 ## Citizenship and rights
@@ -234,7 +234,7 @@ Q: What did the Human Rights Act 1998 do? | It incorporated rights from the Euro
 M1#sociology-u11-06-q1@1: The right to free health care is, in Marshall's terms, a… | Social right | Civil right | Political right | Natural duty | Welfare, education and health care are social rights.
 M2#sociology-u11-06-q2@2: Unemployed people lose benefits if they miss job-search appointments. This illustrates… | Conditionality of social rights | Expansion of civil rights | Political rights | Banal nationalism | Linking benefits to obligations is conditionality.
 TF2#sociology-u11-06-q3@2: Marshall's sequence of rights describes women's history as accurately as men's. | false | Women gained political rights later, so the sequence fits men better.
-M3#sociology-u11-06-q4@3: Why do critics say citizenship can be hollowed out? | Formal status remains while social rights are cut | Citizens gain many more rights | Voting is made compulsory for all | Courts protect every single right | Cutting welfare weakens the substance of citizenship.
+M3#sociology-u11-06-q4@3: Why do critics say citizenship can be hollowed out? | Formal status remains while social rights are cut | Citizens gain new rights faster than duties | Voting becomes compulsory for all citizens | Courts extend rights to non-citizens instead | Cutting welfare weakens the substance of citizenship.
 SA3#sociology-u11-06-q5@3: Evaluate Marshall's account of citizenship. | Civil, political and social rights; social rights and inequality; feminist critique; migrants and exclusion; UK law (HRA, Equality Act, votes at 16); conditionality; judgement. | Marshall ; Exclusion ; UK rights ; Debates ; Judgement
 
 ## Democracy
@@ -309,9 +309,9 @@ SRC: Office for National Statistics, Trust in government, UK: 2023 | data | 2024
 Q: What are the three parts of the civic voluntarism model? | People participate when they can, want to and are asked.
 Q: What did Norris mean by a democratic phoenix? | Cause-oriented participation rising as traditional participation declines.
 M1#sociology-u11-08-q1@1: Joining a consumer boycott of a company is… | Cause-oriented participation | Conventional participation | Non-decision-making | Legal-rational authority | Boycotts are an issue-based form of participation.
-M2#sociology-u11-08-q2@2: A retired professional with free time and contacts in a local party campaigns at elections. The civic voluntarism model explains this by… | Resources and recruitment networks | General political apathy | Banal nationalism | Low political efficacy | Time, skills and being asked encourage participation.
+M2#sociology-u11-08-q2@2: A retired professional with free time and contacts in a local party campaigns at elections. The civic voluntarism model explains this by… | Resources and recruitment networks | General political apathy and distrust | Banal nationalism in everyday life | Low political efficacy and interest | Time, skills and being asked encourage participation.
 TF2#sociology-u11-08-q3@2: UK Parliament petitions can trigger a debate at 100,000 signatures. | true | Petitions reaching 100,000 signatures are considered for debate.
-M3#sociology-u11-08-q4@3: Why might unequal participation matter for democracy? | Groups who participate more may gain more influence | Everyone already participates equally | Voting has no effect on policy | Politicians ignore all voters equally | Unequal voice can lead to unequal policy responsiveness.
+M3#sociology-u11-08-q4@3: Why might unequal participation matter for democracy? | Groups who participate more may gain more influence | Unequal participation has no effect on policy | Everyone already participates at similar rates | Politicians respond equally to all groups | Unequal voice can lead to unequal policy responsiveness.
 SA2#sociology-u11-08-q5@2,3: Explain patterns of political participation and assess whether it is declining. | Forms; civic voluntarism; social capital (Putnam); ONS 2023 data; democratic phoenix (Norris); online activism; reforms. | Forms ; Who ; Trends ; Evaluation
 
 ## Political inequality
@@ -346,9 +346,9 @@ SRC: House of Commons Library, General election 2024 results, CBP-10009 | data |
 Q: What is descriptive representation? | Representatives sharing the characteristics of those they represent.
 Q: What did Gilens and Page (2014) find? | US policy reflected the preferences of economic elites and business groups more than those of average citizens.
 M1#sociology-u11-09-q1@1: Trying to influence ministers directly on behalf of a company is… | Lobbying | Voting | Petitioning | Deliberation | Direct attempts to influence decision-makers are lobbying.
-M2#sociology-u11-09-q2@2: A party uses all-women shortlists to increase the number of women MPs. This aims to improve… | Descriptive representation | Non-decision-making | Political finance | Banal nationalism | Increasing women MPs improves descriptive representation.
+M2#sociology-u11-09-q2@2: A party uses all-women shortlists to increase the number of women MPs. This aims to improve… | Descriptive representation | Substantive representation | Delegate representation | Proportional representation | Increasing women MPs improves descriptive representation.
 TF2#sociology-u11-09-q3@2: Women formed a majority of MPs elected in 2024. | false | A record number were elected, but women remained a minority.
-M3#sociology-u11-09-q4@3: Why do some argue descriptive representation matters? | Backgrounds can shape the issues representatives raise | It replaces the need for voting | It guarantees identical political views | Backgrounds never affect politics | Presence can affect which interests are voiced.
+M3#sociology-u11-09-q4@3: Why do some argue descriptive representation matters? | Backgrounds can shape the issues representatives raise | It guarantees that representatives share voters' views | It replaces the need for competitive elections | It is required by law in the House of Commons | Presence can affect which interests are voiced.
 SA3#sociology-u11-09-q5@3: Evaluate the view that political power is unequally distributed in the UK. | Representation by gender, class, ethnicity; descriptive vs substantive (Phillips); lobbying and money; Gilens and Page; pluralist vs elite views; remedies; judgement. | Representation ; Influence ; Evidence ; Remedies ; Judgement
 
 ## Political ideologies
@@ -387,10 +387,10 @@ SRC: Bell D., The End of Ideology, Free Press | primary | 1960
 SRC: Heywood A., Political Ideologies: An Introduction, 7th edition, Bloomsbury | secondary | 2021
 Q: How did Mudde define populism? | A thin ideology dividing society into the pure people and the corrupt elite.
 Q: What does the liberal–authoritarian dimension cover? | Social issues such as immigration, crime and personal freedom.
-M1#sociology-u11-10-q1@1: An ideology valuing tradition, order and gradual change is… | Conservatism | Socialism | Ecologism | Anarchism | Conservatism prizes tradition and stability.
+M1#sociology-u11-10-q1@1: An ideology valuing tradition, order and gradual change is… | Conservatism | Liberalism | Socialism | Anarchism | Conservatism prizes tradition and stability.
 M2#sociology-u11-10-q2@2: A party claims "ordinary people" are betrayed by "out-of-touch elites" in Westminster. This rhetoric is… | Populist | Pluralist | Deliberative | Technocratic | Opposing the people to elites is populism.
 TF2#sociology-u11-10-q3@2: Fukuyama argued liberal democracy might be the end point of ideological development. | true | He described an "end of history" after the Cold War.
-M3#sociology-u11-10-q4@3: Why do critics reject the end-of-ideology thesis? | Populism and new movements show conflict continues | All ideologies have now merged | Voters no longer hold any views | Parties share every single policy | New ideological divides, such as populism and environmentalism, have emerged since then.
+M3#sociology-u11-10-q4@3: Why do critics reject the end-of-ideology thesis? | Populism and new movements show conflict continues | All the main ideologies have merged into liberalism | Voters no longer hold strong political views | Parties now share almost all of their policies | New ideological divides, such as populism and environmentalism, have emerged since then.
 SA2#sociology-u11-10-q5@2,3: Explain major political ideologies and assess whether ideology still matters. | Core ideologies; left–right and social dimensions; populism (Mudde); end of ideology (Bell, Fukuyama); critiques. | Ideologies ; Dimensions ; Populism ; Debate
 
 ## Social movements
@@ -430,7 +430,7 @@ Q: What does resource mobilisation theory argue? | Movements depend on resources
 M1#sociology-u11-11-q1@1: A movement presenting climate change as a threat to children's futures is using… | Framing | Coercion | Routinisation | Non-decision-making | Framing presents issues so they resonate with the public.
 M2#sociology-u11-11-q2@2: A protest movement grows rapidly when the governing party splits over the issue. This supports… | Political opportunity theory | Resource mobilisation alone | Banal nationalism | Elite theory | Divided elites create political opportunities.
 TF2#sociology-u11-11-q3@2: Old social movements focused mainly on material issues like wages. | true | The labour movement is the classic example.
-M3#sociology-u11-11-q4@3: Why might digital media produce weaker movements despite rapid growth? | They mobilise quickly but build fewer lasting ties | They prevent all mobilisation | They raise organising costs sharply | They require hierarchical parties | Tufekci argued fast growth can leave weak organisation.
+M3#sociology-u11-11-q4@3: Why might digital media produce weaker movements despite rapid growth? | They mobilise quickly but build fewer lasting ties | They prevent people from mobilising offline | They raise the costs of organising sharply | They depend on hierarchical party structures | Tufekci argued fast growth can leave weak organisation.
 SA3#sociology-u11-11-q5@3: Evaluate sociological explanations of social movements. | Old vs new movements; resource mobilisation; political opportunity; framing; historical and recent examples; digital media; judgement. | Types ; Theories ; Examples ; Judgement
 
 ## Collective action
@@ -469,9 +469,9 @@ Q: What did Chenoweth and Stephan find about nonviolent campaigns? | They succee
 M1#sociology-u11-12-q1@1: A union offering cheap insurance only to members is using… | Selective incentives | Free-riding | Non-decision-making | Framing alone | Member-only benefits are selective incentives.
 M2#sociology-u11-12-q2@2: During a riot, crowds target police vehicles but leave local shops untouched. Reicher would explain this by… | Shared social identity | Loss of individuality | Free-riding | Routinisation | Crowd action reflected group norms and identity.
 TF2#sociology-u11-12-q3@2: Le Bon argued people in crowds become more rational. | false | He claimed crowds made people lose individuality and reason.
-M3#sociology-u11-12-q4@3: Why might nonviolent campaigns succeed more often? | They attract wider participation, raising repression costs | They avoid involving ordinary people | They rely on a few trained activists | Governments never respond to violence | Mass participation pressures governments.
+M3#sociology-u11-12-q4@3: Why might nonviolent campaigns succeed more often? | They attract wider participation, raising repression costs | They rely on a small number of trained activists | They avoid involving ordinary members of the public | Governments rarely respond to violent campaigns | Mass participation pressures governments.
 SA3#sociology-u11-12-q5@3: Evaluate explanations of collective action. | Olson and free-riding; Ostrom; Le Bon vs Reicher; Chenoweth and Stephan; rational choice vs identity; judgement. | Free-riding ; Crowds ; Effectiveness ; Judgement
-M2#sociology-u11-12-q6@1: What does resource mobilisation theory stress? | The resources and organisation movements need to act | The emotions of individual protesters | The role of mass media only | Biological drives for protest | Movements succeed when they can mobilise money, members and organisation.
+M2#sociology-u11-12-q6@1: What does resource mobilisation theory stress? | The resources and organisation movements need to act | The emotions and frustrations of individual protesters | The role of mass media in spreading a movement's ideas | The shared identity and values of movement members | Movements succeed when they can mobilise money, members and organisation.
 
 ## Civil society
 LV: Intermediate · Evaluation
@@ -505,9 +505,9 @@ SRC: Gramsci A., Selections from the Prison Notebooks, Lawrence and Wishart | pr
 Q: What is civil society? | The space of voluntary organisation between the state, the market and the family.
 Q: What did Putnam mean by Bowling Alone? | Declining group participation reducing social capital.
 M1#sociology-u11-13-q1@1: Networks and trust that help people cooperate are called… | Social capital | Cultural capital | Hegemony | Legitimacy | Putnam called these networks and the trust they create social capital.
-M2#sociology-u11-13-q2@2: A church and local newspaper promote the idea that inequality is natural and deserved. Gramsci would see this as… | Building hegemony in civil society | Building social capital | Direct democracy | Free-riding | Civil institutions spreading ruling ideas build hegemony.
+M2#sociology-u11-13-q2@2: A church and local newspaper promote the idea that inequality is natural and deserved. Gramsci would see this as… | Building hegemony in civil society | Building bridging social capital | Exercising coercive state power | Promoting false class consciousness only | Civil institutions spreading ruling ideas build hegemony.
 TF2#sociology-u11-13-q3@2: Tocqueville argued voluntary associations taught democratic habits. | true | He saw associations in America as schools of democracy.
-M3#sociology-u11-13-q4@3: Why might civil society reinforce inequality? | Wealthier people join and lead more groups | Everyone joins equally | Groups never exclude | The state controls all groups | Unequal resources such as time, money and contacts shape who joins and leads groups.
+M3#sociology-u11-13-q4@3: Why might civil society reinforce inequality? | Wealthier people join and lead more groups | Everyone joins voluntary groups equally | Voluntary groups rarely exclude anyone | The state controls most voluntary groups | Unequal resources such as time, money and contacts shape who joins and leads groups.
 SA3#sociology-u11-13-q5@3: Evaluate the role of civil society in democracy. | Definition; Tocqueville; Putnam and social capital; Gramsci and hegemony; mutual aid and food banks; inequality and exclusion; judgement. | Definition ; Theories ; Examples ; Judgement
 
 ## Protest
@@ -547,9 +547,9 @@ Q: Name one offence created by the Public Order Act 2023. | "Locking on" (attach
 M1#sociology-u11-14-q1@1: Deliberately breaking an unjust law and accepting the punishment is… | Civil disobedience | Police kettling | Lobbying | Free-riding | Accepting consequences distinguishes civil disobedience.
 M2#sociology-u11-14-q2@2: Police meet march organisers in advance to agree a route and timings. This reflects… | Negotiated management | Escalated force | Kettling | Non-decision-making | Cooperating with organisers is negotiated management.
 TF2#sociology-u11-14-q3@2: Austin v United Kingdom (2012) found kettling always violates human rights. | false | The court upheld its use in the specific circumstances.
-M3#sociology-u11-14-q4@3: Why might disruptive protest tactics be a double-edged sword? | They gain attention but may cut public sympathy | They never gain any media attention | They always win wide public support | They are always fully legal | Disruption raises visibility but can alienate.
+M3#sociology-u11-14-q4@3: Why might disruptive protest tactics be a double-edged sword? | They gain attention but may cut public sympathy | They rarely gain any media attention at all | They reliably win wide public support | They are usually ignored by the police | Disruption raises visibility but can alienate.
 SA2#sociology-u11-14-q5@2,3: Explain repertoires of protest and evaluate the policing of protest. | Repertoires (Tilly) and civil disobedience; policing styles and kettling; Austin v UK; 2022 and 2023 Acts; rights vs order; effectiveness. | Repertoires ; Policing ; Law ; Evaluation
-M2#sociology-u11-14-q6@1: What are new social movements usually concerned with? | Identity, lifestyle and values rather than class | Only wages and working conditions | Restoring traditional monarchy | Increasing state control | Movements such as environmentalism focus on values and identity.
+M2#sociology-u11-14-q6@1: What are new social movements usually concerned with? | Identity, lifestyle and values rather than class | Wages and working conditions in industry | Gaining control of the state through elections | Defending traditional values and institutions | Movements such as environmentalism focus on values and identity.
 
 ## Political institutions
 LV: Introductory · Application
@@ -587,7 +587,7 @@ SRC: UK Parliament, Constitutional Reform Act 2005 | legislation | 2005 | https:
 SRC: Pierson P., Politics in Time, Princeton University Press | primary | 2004
 Q: What is an uncodified constitution? | A constitution drawn from statutes, conventions and court judgments rather than a single document.
 Q: What is path dependence? | Early institutional choices constraining later options.
-M1#sociology-u11-15-q1@1: The principle that Parliament can make or unmake any law is… | Parliamentary sovereignty | Judicial review | Devolution of power | Federalism | Parliament's supreme law-making power is sovereignty.
+M1#sociology-u11-15-q1@1: The principle that Parliament can make or unmake any law is… | Parliamentary sovereignty | The rule of law | Judicial independence | Devolution of power | Parliament's supreme law-making power is sovereignty.
 M2#sociology-u11-15-q2@2: A new civil servant follows unwritten norms about how to brief ministers. March and Olsen would call this… | A logic of appropriateness | Free-riding | Charismatic authority | Coercion | Acting as a role expects is the logic of appropriateness.
 TF2#sociology-u11-15-q3@2: The UK Supreme Court began operating in 2009. | true | It replaced the Appellate Committee of the House of Lords.
 M3#sociology-u11-15-q4@3: Why are institutional approaches criticised? | They underplay agency and sudden change | They ignore formal rules entirely | They deny that institutions exist | They focus only on individuals | Stress on stability can miss agency and rapid change.
@@ -667,7 +667,7 @@ SRC: Held D., Democracy and the Global Order, Polity Press | primary | 1995
 Q: Name three institutions of global governance. | The UN, IMF, World Bank, WTO or EU (any three).
 Q: What is the democratic deficit? | A lack of democratic accountability in institutions such as global or regional bodies.
 M1#sociology-u11-17-q1@1: The organisation that sets rules for international trade is… | The World Trade Organization | The World Health Organization | The International Labour Office | The Council of Europe | The WTO negotiates and enforces the rules that govern international trade.
-M2#sociology-u11-17-q2@2: A realist would explain the Security Council's vetoes for five powerful states as… | Institutions reflecting the power of the strongest | Cosmopolitan democracy at work | Pure global cooperation | A democratic deficit being solved | Realists see institutions as reflecting state power.
+M2#sociology-u11-17-q2@2: A realist would explain the Security Council's vetoes for five powerful states as… | Institutions reflecting the power of the strongest | Cosmopolitan democracy working as designed | Global cooperation between equal states | A democratic deficit being slowly corrected | Realists see institutions as reflecting state power.
 TF2#sociology-u11-17-q3@2: Under the Paris Agreement, countries set their own climate targets. | true | Targets are nationally determined contributions.
 M3#sociology-u11-17-q4@3: Why do critics see a democratic deficit in global governance? | Decisions are distant and dominated by powerful states | Every citizen votes directly on global policy | There are no global institutions at all | All states have exactly equal power | Distance and unequal power weaken accountability.
 SA3#sociology-u11-17-q5@3: Evaluate the effectiveness and legitimacy of global governance. | Institutions; liberal, realist and critical views; Paris Agreement; democratic deficit and Brexit; cosmopolitan democracy (Held); judgement. | Institutions ; Theories ; Case ; Legitimacy ; Judgement
@@ -703,7 +703,7 @@ SRC: Hacking I., The Taming of Chance, Cambridge University Press | primary | 19
 SRC: Mannheim K., Ideology and Utopia, Routledge | primary | 1936
 Q: What is testimonial injustice? | Giving someone's word less credibility because of prejudice about them.
 Q: What is hermeneutical injustice? | When a group lacks shared concepts to make sense of its own experience.
-M1#sociology-u11-18-q1@1: Mannheim's idea that knowledge is shaped by social position is called… | The sociology of knowledge | Epistemic injustice | Routinisation | Path dependence | Mannheim founded the sociology of knowledge.
+M1#sociology-u11-18-q1@1: Mannheim's idea that knowledge is shaped by social position is called… | The sociology of knowledge | Epistemic injustice theory | Standpoint epistemology | Discourse analysis | Mannheim founded the sociology of knowledge.
 M2#sociology-u11-18-q2@2: A doctor dismisses a young Black woman's description of severe pain. Fricker would call this… | Testimonial injustice | Hermeneutical injustice | Banal nationalism | Free-riding | Prejudice lowering credibility is testimonial injustice.
 TF2#sociology-u11-18-q3@2: Hacking argued state counting produced categories that shaped policy and identity. | true | Statistics made populations visible and governable.
 M3#sociology-u11-18-q4@3: Why do critics warn about relativism in power–knowledge approaches? | It may suggest no claim is better than another | It trusts every expert without question | It ignores the role of power completely | It rejects all forms of social analysis | Treating all claims as equal undermines evidence.
@@ -743,7 +743,7 @@ Q: What is the Undercover Policing Inquiry examining? | Undercover police operat
 M1#sociology-u11-19-q1@1: Avoiding a protest because you fear being watched is an example of… | A chilling effect | Free-riding | Civil disobedience | Path dependence | Fear of monitoring deterring activity is a chilling effect.
 M2#sociology-u11-19-q2@2: An environmental group discovers a member was an undercover police officer. This is an example of… | Political surveillance | Routinisation | Deliberative democracy | Banal nationalism | Infiltrating campaign groups is political surveillance.
 TF2#sociology-u11-19-q3@2: The Investigatory Powers Act 2016 sets out powers for bulk data collection. | true | It also created oversight by judicial commissioners.
-M3#sociology-u11-19-q4@3: Why do critics argue oversight of surveillance is weak? | Secrecy limits scrutiny and accountability | All surveillance is public | Courts review every case openly | Surveillance has no effects | Secret powers are hard to hold to account.
+M3#sociology-u11-19-q4@3: Why do critics argue oversight of surveillance is weak? | Secrecy limits scrutiny and accountability | Surveillance is reported publicly each year | Courts review every case in open hearings | Surveillance has few effects on citizens | Secret powers are hard to hold to account.
 SA3#sociology-u11-19-q5@3: Evaluate the impact of political surveillance on democracy. | Justifications; Undercover Policing Inquiry; Snowden and the 2016 Act; chilling effects and facial recognition; synopticon; oversight; judgement. | Reasons ; Cases ; Effects ; Judgement
 
 ## Political sociology
@@ -778,9 +778,9 @@ SRC: Sobolewska M. and Ford R., Brexitland: Identity, Diversity and the Reshapin
 Q: What is class dealignment? | The weakening link between social class and voting.
 Q: What did Pulzer claim about British politics in 1967? | That class was the basis of British party politics.
 M1#sociology-u11-20-q1@1: A lasting social division that structures party politics is a… | Cleavage | Repertoire | Chilling effect | Free-rider | Lipset and Rokkan called these cleavages.
-M2#sociology-u11-20-q2@2: A voter whose parents always voted Labour now chooses differently at each election. This reflects… | Partisan dealignment | Path dependence | Hegemony | Routinisation | Declining lifelong loyalty is partisan dealignment.
+M2#sociology-u11-20-q2@2: A voter whose parents always voted Labour now chooses differently at each election. This reflects… | Partisan dealignment | Class dealignment | Tactical voting | Party identification | Declining lifelong loyalty is partisan dealignment.
 TF2#sociology-u11-20-q3@2: Sobolewska and Ford linked new political divides to identity conflicts over immigration. | true | Brexitland argued identity conflicts reshaped British politics.
-M3#sociology-u11-20-q4@3: Why might class still matter despite dealignment? | It shapes values and turnout, not just party choice | Social class has disappeared entirely | Everyone now votes the same way | Parties have stopped mentioning class | Class can work indirectly through values and participation.
+M3#sociology-u11-20-q4@3: Why might class still matter despite dealignment? | It shapes values and turnout, not just party choice | Class still decides most voters' party choice | Parties now campaign mainly on class issues | Class has disappeared as a social division | Class can work indirectly through values and participation.
 SA3#sociology-u11-20-q5@3: Evaluate the view that social class no longer shapes British politics. | Cleavages (Lipset and Rokkan); Pulzer; class and partisan dealignment; education and age divides (Brexitland); class through values; judgement. | Cleavages ; Dealignment ; New divides ; Judgement
 
 ## Political change
@@ -814,9 +814,9 @@ SRC: Huntington S. P., The Third Wave: Democratization in the Late Twentieth Cen
 SRC: Levitsky S. and Ziblatt D., How Democracies Die, Crown | primary | 2018
 Q: What did Skocpol argue causes revolutions? | State breakdown, often from international and fiscal pressure, combined with peasant revolt.
 Q: What is democratic backsliding? | Elected leaders gradually weakening courts, media and opposition while keeping elections.
-M1#sociology-u11-21-q1@1: Huntington's term for periods when many countries became democracies is… | Waves of democratisation | State breakdown | Class dealignment | Routinisation | Huntington described waves, including a third wave from 1974.
+M1#sociology-u11-21-q1@1: Huntington's term for periods when many countries became democracies is… | Waves of democratisation | The end of history | Democratic consolidation | Political modernisation | Huntington described waves, including a third wave from 1974.
 M2#sociology-u11-21-q2@2: An elected president packs the courts and restricts independent media but still holds elections. This is… | Democratic backsliding | Revolution | Deliberative democracy | Civil disobedience | Gradual erosion from within is backsliding.
 TF2#sociology-u11-21-q3@2: Skocpol's approach emphasised the ideologies of revolutionary leaders. | false | Her structural approach downplayed ideology and leaders.
-M3#sociology-u11-21-q4@3: What does the Arab Spring suggest about political change? | Mass protest alone doesn't guarantee democracy | Protest always produces democracy | Structure never matters | No leaders were removed | Outcomes ranged from democracy to civil war.
+M3#sociology-u11-21-q4@3: What does the Arab Spring suggest about political change? | Mass protest alone doesn't guarantee democracy | Mass protest reliably produces democracy | Structural factors had little influence | Protest failed to remove any leaders | Outcomes ranged from democracy to civil war.
 SA3#sociology-u11-21-q5@3: Evaluate explanations of political change. | Marx; Skocpol's structural theory; waves of democratisation and modernisation; backsliding (Levitsky and Ziblatt); Arab Spring; structure vs agency; judgement. | Revolution ; Democratisation ; Backsliding ; Case ; Judgement
 `;

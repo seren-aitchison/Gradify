@@ -31,7 +31,7 @@ SRC: Ogburn W. F., Social Change with Respect to Culture and Original Nature, B.
 SRC: OpenStax, Introduction to Sociology 3e, section 3.1 "What is culture?" | secondary | 2021 | https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture
 Q: What is the difference between material and non-material culture? | Material culture is physical objects; non-material culture is ideas, beliefs, values and norms.
 Q: What is cultural lag? | A delay between material (technological) change and the adjustment of norms and values.
-M1#sociology-u04-01-q1@1: Which is an example of non-material culture? | A belief in fairness | A smartphone | A cathedral | A pair of jeans | Beliefs are ideas rather than physical objects, so they are non-material culture.
+M1#sociology-u04-01-q1@1: Which is an example of non-material culture? | A belief in fairness | A smartphone | A cathedral building | A pair of designer jeans | Beliefs are ideas rather than physical objects, so they are non-material culture.
 M2#sociology-u04-01-q2@2: Laws on online privacy develop years after social media spreads. This illustrates… | Cultural lag | Material culture only | Socialisation | Counterculture | Norms and laws catching up slowly with new technology is cultural lag.
 TF2#sociology-u04-01-q3@2: The same object can carry different meanings in different cultures. | true | Meaning comes from non-material culture, which varies.
 M3#sociology-u04-01-q4@3: Which is a criticism of Ogburn's idea of cultural lag? | Ideas can drive technological change | Technology never changes | Culture has no material side | Norms always change first | Values and beliefs can also lead change, rather than always lagging behind.
@@ -69,7 +69,7 @@ Q: What are postmaterialist values? | Values emphasising self-expression, partic
 M1#sociology-u04-02-q1@1: A belief that honesty is important is an example of a… | Value | Norm | Sanction | Material object | Values are broad ideas about what is desirable.
 M2#sociology-u04-02-q2@2: Younger people raised in economic security care more about the environment than older generations. Which theory explains this? | Postmaterialism | Cultural lag | Value consensus | Hybridity | Inglehart linked security to postmaterialist values.
 TF2#sociology-u04-02-q3@2: The World Values Survey has measured values in about 100 countries. | true | It has run since 1981 in many countries.
-M3#sociology-u04-02-q4@3: Why do conflict theorists question value consensus? | Dominant values may serve powerful groups | Values never exist | Everyone agrees on everything | Values can't be measured | Shared values may reflect power rather than agreement.
+M3#sociology-u04-02-q4@3: Why do conflict theorists question value consensus? | Dominant values may serve powerful groups | Values are too vague to be studied | Values change too quickly to be shared | Values are learned only within families | Shared values may reflect power rather than agreement.
 SA2#sociology-u04-02-q5@2,3: Explain how values differ between societies and why they change. | Definition; values vs norms; World Values Survey dimensions; postmaterialism (Inglehart) and critique; within-society variation; functionalist and conflict views. | Definition ; Variation ; Change ; Evaluation
 
 ## Norms and sanctions
@@ -107,9 +107,9 @@ SRC: OpenStax, Introduction to Sociology 3e, section 3.2 "Elements of culture" |
 Q: What is the difference between folkways and mores? | Folkways are everyday customs; mores carry strong moral significance.
 Q: Give an example of an informal negative sanction. | A disapproving look, gossip or being laughed at.
 M1#sociology-u04-03-q1@1: A court fine is an example of a… | Formal negative sanction | Informal positive sanction | Folkway | Value | Courts are official bodies applying punishments, so a fine is a formal negative sanction.
-M2#sociology-u04-03-q2@2: A student who pushes into a queue gets tutted at. This is… | An informal negative sanction | A formal sanction | A law | A positive sanction | Tutting is everyday disapproval from ordinary people: an informal negative sanction.
+M2#sociology-u04-03-q2@2: A student who pushes into a queue gets tutted at. This is… | An informal negative sanction | A formal negative sanction | An informal positive sanction | A legal norm being enforced | Tutting is everyday disapproval from ordinary people: an informal negative sanction.
 TF2#sociology-u04-03-q3@2: In Garfinkel's experiments, family members ignored students acting like lodgers. | false | They reacted with confusion and anger.
-M3#sociology-u04-03-q4@3: Why did Garfinkel break norms deliberately? | To reveal hidden rules of interaction | To change laws | To test sanctions in courts | To measure values | Breaching shows norms that usually go unnoticed.
+M3#sociology-u04-03-q4@3: Why did Garfinkel break norms deliberately? | To reveal hidden rules of interaction | To test how quickly laws are enforced | To measure people's political values | To show how norms differ between cultures | Breaching shows norms that usually go unnoticed.
 SA2#sociology-u04-03-q5@2,3: Explain how norms and sanctions maintain social order, using examples. | Types of norms (folkways, mores, laws); sanctions (formal/informal, positive/negative); Garfinkel's breaching experiments; variation and change (smoking ban); functionalist vs conflict view. | Norms ; Sanctions ; Evidence ; Change
 
 ## Subcultures
@@ -183,7 +183,7 @@ Q: What is incorporation? | The mainstream absorbing and neutralising a counterc
 M1#sociology-u04-05-q1@1: Who coined the term counterculture? | Theodore Roszak | Dick Hebdige | Stanley Cohen | Albert Cohen | Roszak described 1960s youth movements in 1969.
 M2#sociology-u04-05-q2@2: Punk-style clothes appear in high street chain stores. This illustrates… | Incorporation | Cultural lag in fashion | Status frustration in youth | A breaching experiment | Selling countercultural style neutralises its challenge.
 TF2#sociology-u04-05-q3@2: The Criminal Justice and Public Order Act 1994 included powers against some outdoor raves. | true | It targeted gatherings with "repetitive beats".
-M3#sociology-u04-05-q4@3: How might a counterculture change the mainstream despite incorporation? | Some of its values become widely accepted | It always disappears | It never affects anyone | Incorporation is impossible | Environmentalism and informality spread from 1960s movements.
+M3#sociology-u04-05-q4@3: How might a counterculture change the mainstream despite incorporation? | Some of its values become widely accepted | Its members leave to join the mainstream | Its style is banned by the authorities | Its values become more extreme over time | Environmentalism and informality spread from 1960s movements.
 SA2#sociology-u04-05-q5@2,3: Compare subcultures and countercultures, using examples. | Definitions; subcultures share core values (e.g. occupational, youth styles); countercultures oppose them (1960s, rave, direct action); responses: incorporation (Hebdige), control (1994 Act), tolerance; legacy. | Definitions ; Examples ; Responses ; Legacy
 
 ## Cultural transmission
@@ -219,7 +219,7 @@ Q: What does the weak version of the Sapir–Whorf hypothesis claim? | Language 
 M1#sociology-u04-06-q1@1: A parent teaching a child a family recipe is… | Vertical transmission | Horizontal transmission | Oblique transmission | Glocalisation | Transmission from parent to child is vertical.
 M2#sociology-u04-06-q2@2: A global fast-food chain sells a vegetarian menu adapted to local tastes in India. This is… | Glocalisation | Homogenisation | Vertical transmission | Cultural lag | Global products adapted to local culture are glocalised.
 TF2#sociology-u04-06-q3@2: The strong version of the Sapir–Whorf hypothesis is widely accepted. | false | The strong version is rejected; weaker effects are supported.
-M3#sociology-u04-06-q4@3: Why might young people's cultural learning differ from earlier generations? | Peers and online sources play a bigger role | Families no longer exist | Schools have closed | Language has stopped changing | Digital media increase horizontal transmission.
+M3#sociology-u04-06-q4@3: Why might young people's cultural learning differ from earlier generations? | Peers and online sources play a bigger role | Families play a larger role than ever before | Schools now teach all cultural knowledge | Religion has become the main cultural source | Digital media increase horizontal transmission.
 SA2#sociology-u04-06-q5@2,3: Explain how culture is transmitted and how digital globalisation is changing this. | Socialisation (primary, secondary); vertical, horizontal, oblique; language (Sapir–Whorf, Winawer et al.); endangered languages; digital and global spread; homogenisation vs glocalisation. | Socialisation ; Language ; Globalisation ; Evaluation
 
 ## The family as an agent of socialisation
@@ -253,8 +253,8 @@ SRC: Oakley A., The Sociology of Housework, Martin Robertson | primary | 1974
 SRC: Golombok S., Modern Families: Parents and Children in New Family Forms, Cambridge University Press | primary | 2015
 Q: What is primary socialisation? | Early learning of language, norms and values, usually within the family.
 Q: What is canalisation? | Steering children towards gender-typed toys and activities.
-M1#sociology-u04-07-q1@1: Parsons argued the family's two basic functions are primary socialisation and… | Stabilising adult personalities | Producing goods | Teaching religion | Providing healthcare | Parsons saw the family stabilising adults as well as socialising children.
-M2#sociology-u04-07-q2@2: Parents enrol their child in music, sport and tutoring and encourage them to negotiate with teachers. Lareau calls this… | Concerted cultivation | Natural growth | Canalisation | Manipulation | Organised activities and negotiation define concerted cultivation.
+M1#sociology-u04-07-q1@1: Parsons argued the family's two basic functions are primary socialisation and… | Stabilising adult personalities | Economic production of goods | Religious and moral instruction | Care of sick and elderly relatives | Parsons saw the family stabilising adults as well as socialising children.
+M2#sociology-u04-07-q2@2: Parents enrol their child in music, sport and tutoring and encourage them to negotiate with teachers. Lareau calls this… | Concerted cultivation | Accomplishment of natural growth | Intensive mothering | Helicopter parenting | Organised activities and negotiation define concerted cultivation.
 TF2#sociology-u04-07-q3@2: Research suggests family processes matter more for child outcomes than family structure. | true | Warmth, stability and conflict matter more than structure.
 M3#sociology-u04-07-q4@3: How would a feminist criticise Parsons's view of family socialisation? | It ignores gender inequality | It overemphasises social class | It denies that children learn | It focuses only on adults | Feminists argue families socialise children into patriarchal roles.
 SA3#sociology-u04-07-q5@3: Evaluate the view that the family is the most important agent of socialisation. | Primary socialisation and isolated children; functionalist (Parsons), Marxist, feminist (Oakley) views; class (Lareau); family diversity; competing agents (peers, media); children's agency. | Primary role ; Perspectives ; Class ; Other agents ; Judgement
@@ -406,7 +406,7 @@ Q: What share described themselves as Christian in England and Wales in 2021? | 
 Q: What is "believing without belonging"? | Holding religious beliefs while rarely taking part in organised religion.
 M1#sociology-u04-11-q1@1: A wedding ceremony marking a change in status is a… | Rite of passage | Sanction | Folkway | Counterculture | Rituals marking status change are rites of passage.
 NUM2#sociology-u04-11-q2@2: What percentage reported "no religion" in the 2021 Census for England and Wales? | 37.2 | 0.2 | % | ONS reported 37.2%, up from 25.2% in 2011.
-M2#sociology-u04-11-q3@2: A person prays privately but never attends church. Davie would describe this as… | Believing without belonging | Secular rationalism | A counterculture | Canalisation | Holding belief without taking part in organised religion is believing without belonging.
+M2#sociology-u04-11-q3@2: A person prays privately but never attends church. Davie would describe this as… | Believing without belonging | Vicarious religion by proxy | Spiritual shopping | Privatised secularisation | Holding belief without taking part in organised religion is believing without belonging.
 TF2#sociology-u04-11-q4@3: Voas and Crockett argued belief was declining as fast as attendance. | true | They argued Britain was neither believing nor belonging.
 M3#sociology-u04-11-q5@3: Which evidence challenges the secularisation thesis? | Vitality in migrant communities | Falling church attendance | Rising "no religion" figures | Fewer religious weddings | Growth in some communities suggests change rather than simple decline.
 SA2#sociology-u04-11-q6@2,3: Evaluate the role of religion as an agent of socialisation in Britain today. | Mechanisms (teachings, rituals, community, faith schools); Durkheim's collective conscience; Census 2021 data; believing without belonging vs decline (Davie vs Voas and Crockett); diversity and migrant communities; judgement. | Mechanisms ; Data ; Debate ; Diversity ; Judgement
@@ -482,7 +482,7 @@ Q: What is banal nationalism? | Everyday reminders of the nation, such as flags 
 M1#sociology-u04-13-q1@1: Who described nations as imagined communities? | Benedict Anderson | Michael Billig | Erving Goffman | Anthony Giddens | Anderson linked nations to print capitalism.
 M2#sociology-u04-13-q2@2: A weather forecast shows a map of "the country" every evening. Billig would call this… | Banal nationalism | Ethnic nationalism | Civic nationalism | Hybridity | Everyday reminders reproduce national identity unnoticed.
 TF2#sociology-u04-13-q3@2: The Census 2021 allowed people in England and Wales to choose more than one national identity. | true | People could tick all that applied.
-M3#sociology-u04-13-q4@3: How does civic national identity differ from ethnic national identity? | It is based on citizenship, not descent | It requires shared ancestry | It excludes migrants by law | It ignores politics | Civic identity is open to anyone who joins the political community.
+M3#sociology-u04-13-q4@3: How does civic national identity differ from ethnic national identity? | It is based on citizenship, not descent | It is based on descent, not citizenship | It is based on a shared religion | It is based on a shared first language | Civic identity is open to anyone who joins the political community.
 SA2#sociology-u04-13-q5@2,3: Apply sociological ideas to explain national identities in the United Kingdom. | Imagined communities and banal nationalism; civic vs ethnic; multiple UK identities and Census 2021 question; devolution and referendums; globalisation debate. | Theory ; Types ; UK example ; Change
 
 ## Ethnic identity
@@ -594,7 +594,7 @@ Q: What did Skeggs find about working-class women? | They worked hard to appear 
 M1#sociology-u04-16-q1@1: Who wrote about the "hidden injuries of class"? | Sennett and Cobb | Beverley Skeggs | Pierre Bourdieu | Mike Savage | Sennett and Cobb interviewed working-class men in Boston.
 M2#sociology-u04-16-q2@2: People say "I'm just ordinary" when asked about class but describe neighbours as "posh". Savage would call this… | Class ambivalence | Class consciousness | Hegemonic masculinity | Reactive ethnicity | People avoid placing themselves while still using class distinctions.
 TF2#sociology-u04-16-q3@2: Class identity always matches a person's current occupation. | false | Many people identify with the class of their upbringing.
-M3#sociology-u04-16-q4@3: How does Bourdieu's work explain class identity? | Class is lived through habitus and taste | Class is only income | Class doesn't exist | Identity is purely chosen | Everyday tastes and dispositions express class.
+M3#sociology-u04-16-q4@3: How does Bourdieu's work explain class identity? | Class is lived through habitus and taste | Class is defined mainly by income | Class is defined by job title alone | Class identity is freely chosen | Everyday tastes and dispositions express class.
 SA2#sociology-u04-16-q5@2,3: Evaluate the view that class is no longer an important source of identity. | Survey evidence on self-identification; Bourdieu (habitus, taste); Skeggs (respectability); Sennett and Cobb (dignity); Pakulski and Waters vs Savage et al. (ambivalence); judgement. | Evidence ; Taste ; Respectability ; Debate ; Judgement
 
 ## Cultural identity
@@ -667,7 +667,7 @@ Q: What is code-switching? | Moving between cultural or linguistic codes dependi
 M1#sociology-u04-18-q1@1: A community dispersed from its homeland that maintains links to it is a… | Diaspora | Counterculture | Subculture | Neo-tribe | Diasporas keep connections to a homeland.
 M2#sociology-u04-18-q2@2: A teenager speaks Punjabi at home, Multicultural London English with friends and standard English at school. This is… | Code-switching | Canalisation | Banal nationalism | Cultural lag | Moving between languages and cultural codes depending on context is code-switching.
 TF2#sociology-u04-18-q3@2: Multicultural London English draws on several cultural influences. | true | It draws on Caribbean, African, South Asian and Cockney influences.
-M3#sociology-u04-18-q4@3: What is one criticism of the concept of hybridity? | It may imply cultures were once pure | It ignores mixing | It denies migration | It only applies to adults | Hybridity can assume earlier "pure" cultures.
+M3#sociology-u04-18-q4@3: What is one criticism of the concept of hybridity? | It may imply cultures were once pure | It overstates how much cultures mix | It ignores the role of migration | It applies only to young people | Hybridity can assume earlier "pure" cultures.
 SA3#sociology-u04-18-q5@3: Evaluate the concept of hybrid identity. | Definitions (hybridity, diaspora); examples (Johal's Brasians, MLE, bhangra); Hall's new ethnicities; strengths: creativity, challenges fixed cultures; limitations: purity assumption, inequality and racism, pressure. | Concept ; Examples ; Strengths ; Limitations ; Judgement
 
 ## Globalised identities
@@ -706,7 +706,7 @@ Q: What is cosmopolitanism? | Seeing oneself as a citizen of the world, open to 
 M1#sociology-u04-19-q1@1: Who coined the term McDonaldization? | George Ritzer | Ulrich Beck | Stuart Hall | Benedict Anderson | George Ritzer described McDonaldization in 1993.
 M2#sociology-u04-19-q2@2: A town's residents respond to rapid change by reviving local festivals and dialect. This illustrates… | Resistance to globalisation | Cultural homogenisation | McDonaldization of the town | Cosmopolitan identity | Reasserting local identity resists global change.
 TF2#sociology-u04-19-q3@2: Cosmopolitan identities are equally available to everyone. | false | They depend on resources, education and mobility.
-M3#sociology-u04-19-q4@3: How does the hybridisation view differ from homogenisation? | Global and local mix into new forms | Cultures become identical | Local culture disappears | Globalisation stops | Hybridisation stresses new mixed forms, while homogenisation predicts sameness.
+M3#sociology-u04-19-q4@3: How does the hybridisation view differ from homogenisation? | Global and local mix into new forms | Global culture replaces local culture | Local cultures resist all global influence | Cultures become more alike everywhere | Hybridisation stresses new mixed forms, while homogenisation predicts sameness.
 SA3#sociology-u04-19-q5@3: Evaluate the impact of globalisation on identity. | Time–space compression; homogenisation (McDonaldization), hybridisation (glocalisation), resistance (nationalism, fundamentalism); cosmopolitanism (Beck) and its unequal distribution; Anywheres and Somewheres debate; judgement. | Globalisation ; Three views ; Cosmopolitanism ; Inequality ; Judgement
 
 ## Consumer culture
@@ -741,7 +741,7 @@ SRC: Elliott R. and Leonard C., "Peer pressure and poverty: exploring fashion br
 Q: What is consumer culture? | A culture in which buying and using goods is central to identity and social life.
 Q: What did Bauman mean by "flawed consumers"? | Poor people excluded from consumer choice and judged for it.
 M1#sociology-u04-20-q1@1: Adorno and Horkheimer described mass-produced culture as the… | Culture industry | Counterculture | Neo-tribe | Hidden curriculum | They criticised standardised mass culture.
-M2#sociology-u04-20-q2@2: A pupil is teased for wearing unbranded trainers. This shows consumption… | Shapes inclusion and exclusion | Has no social meaning | Is purely personal | Reduces inequality | Brands signal status in peer groups, so consumption shapes who is included.
+M2#sociology-u04-20-q2@2: A pupil is teased for wearing unbranded trainers. This shows consumption… | Shapes inclusion and exclusion | Is mainly about personal taste | Reduces inequality between pupils | Matters only to adult consumers | Brands signal status in peer groups, so consumption shapes who is included.
 TF2#sociology-u04-20-q3@2: Postmodernists tend to see consumer culture as a source of freedom to construct identity. | true | They stress choice and self-creation.
 M3#sociology-u04-20-q4@3: What is the main criticism of the postmodern view of consumer freedom? | Choice depends on resources | Everyone has equal money | Advertising has no effect | Consumption is unimportant | Money limits who can choose, so consumer freedom is unequal.
 SA3#sociology-u04-20-q5@3: Evaluate the view that consumption has become the main source of identity. | Consumer culture and lifestyles (Featherstone); Bauman's seduced and repressed; Marxist and Frankfurt critiques; status (Veblen, Bourdieu); evidence on children and brands; postmodern freedom vs constraint; ethical consumption. | Concept ; Critiques ; Evidence ; Freedom debate ; Judgement
@@ -780,7 +780,7 @@ Q: What is a cultural omnivore? | A person who enjoys both high and popular cult
 M1#sociology-u04-21-q1@1: Opera and classical music are traditionally classed as… | High culture | Folk culture | Popular culture | Counterculture | They have been associated with elite artistic value.
 M2#sociology-u04-21-q2@2: Fans write and share their own stories based on a TV series. Jenkins called them… | Textual poachers | Flawed consumers | Folk devils | Cultural dopes | Jenkins described fans who rework material creatively as textual poachers.
 TF2#sociology-u04-21-q3@2: Peterson and Kern found educated groups were becoming more omnivorous in taste. | true | They found a shift from snobbish to omnivorous tastes.
-M3#sociology-u04-21-q4@3: How does the cultural studies view challenge mass culture critiques? | Audiences actively make their own meanings | Popular culture has no audience | Culture is always high | Audiences are passive | Active audiences can resist dominant meanings.
+M3#sociology-u04-21-q4@3: How does the cultural studies view challenge mass culture critiques? | Audiences actively make their own meanings | Popular culture is controlled by the state | Mass culture is superior to high culture | Audiences passively absorb media messages | Active audiences can resist dominant meanings.
 SA2#sociology-u04-21-q5@2,3: Evaluate sociological views of popular culture. | Definitions (high, folk, popular); mass culture critique (Frankfurt School, MacDonald); cultural studies and active audiences (Fiske, Jenkins); neo-Gramscian struggle; blurring and omnivores; judgement. | Definitions ; Mass culture ; Active audiences ; Blurring
 
 ## Cultural change
@@ -819,9 +819,9 @@ Q: Name three sources of cultural change. | Innovation, diffusion, social moveme
 Q: What is cohort replacement? | Value change as younger generations gradually replace older ones.
 M1#sociology-u04-22-q1@1: The spread of a cultural trait from one society to another is… | Diffusion | Innovation | Cohort replacement | Backlash | Diffusion moves culture between societies.
 NUM2#sociology-u04-22-q2@2: According to British Social Attitudes, what percentage said same-sex relationships were "not wrong at all" in 2022? | 67 | 2 | % | The share rose from 17% in 1983 to 67% in 2022.
-M2#sociology-u04-22-q3@2: Older voters react against rapid changes in social values by supporting populist parties. Norris and Inglehart call this… | Cultural backlash | Cultural lag | Diffusion | Glocalisation | Resistance to rapid value change is cultural backlash.
+M2#sociology-u04-22-q3@2: Older voters react against rapid changes in social values by supporting populist parties. Norris and Inglehart call this… | Cultural backlash | Cultural lag | Moral panic | Status anxiety | Resistance to rapid value change is cultural backlash.
 TF2#sociology-u04-22-q4@2: Most long-term value change comes only from individuals changing their minds. | false | Cohort replacement is also a major source.
-M3#sociology-u04-22-q5@3: Why is the cultural backlash explanation of populism debated? | Economic grievances may also explain it | Values never change | Populism doesn't exist | Attitudes are not measured | Economic insecurity is an alternative explanation.
+M3#sociology-u04-22-q5@3: Why is the cultural backlash explanation of populism debated? | Economic grievances may also explain it | Values rarely change across generations | Populist voters are mostly young people | Attitude surveys rarely ask about values | Economic insecurity is an alternative explanation.
 SA3#sociology-u04-22-q6@3: Evaluate explanations of cultural change in Britain. | Sources (innovation, diffusion, movements, demography); evidence from British Social Attitudes (dates and figures); theories (Durkheim, Weber, Inglehart, postmodernism); cohort replacement; backlash (Norris and Inglehart) vs economic explanations. | Sources ; Evidence ; Theories ; Backlash ; Judgement
 
 ## Cultural diversity

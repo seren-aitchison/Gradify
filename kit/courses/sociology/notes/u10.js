@@ -36,11 +36,11 @@ Q: What is the difference between crime and deviance? | Crime breaks the crimina
 Q: Why does the CSEW capture more crime than police records? | It asks people about experiences directly, including crimes they didn't report.
 M1#sociology-u10-01-q1@1: Crime that is never reported or recorded is called… | The dark figure of crime | White-collar crime | Recorded crime | Deviance amplification | It is the hidden crime outside official statistics.
 NUM2#sociology-u10-01-q2@2: According to the CSEW, about how many million fraud incidents were there in the year ending June 2026? | 4.5 | 0.1 | million | ONS estimated 4.5 million fraud incidents, an 11% increase.
-M2#sociology-u10-01-q3@2: Police recorded crime rises after new recording rules are introduced, while the CSEW is stable. What is the likely explanation? | Recording practices changed | Crime doubled | The survey is wrong | Reporting stopped | Changes in recording can raise police figures without more crime.
+M2#sociology-u10-01-q3@2: Police recorded crime rises after new recording rules are introduced, while the CSEW is stable. What is the likely explanation? | Recording practices changed | Crime itself doubled | The survey sample shrank | Victims reported less | Changes in recording can raise police figures without more crime.
 TF2#sociology-u10-01-q4@2: Queue-jumping is deviant but not usually criminal. | true | It breaks social norms but not the criminal law.
 M3#sociology-u10-01-q5@3: Why do sociologists ask whose crimes are counted? | Some crimes are under-recorded | All crimes are counted equally | Statistics are always complete | Only street crime exists | Official data can hide crimes of the powerful.
 SA2#sociology-u10-01-q6@2,3: Compare police recorded crime and the CSEW as measures of crime. | Definitions; police data (reporting, recording practices); CSEW (dark figure, coverage limits); latest trends (2026: 9.7 million, fraud, homicide); hidden crimes. | Definitions ; Police data ; CSEW ; Trends
-M2#sociology-u10-01-q7@1: Why is homicide used to compare crime between countries? | It is defined and recorded more consistently than most crimes | It is the most common crime | It is never under-reported anywhere | It is the only crime recorded | Most crimes are defined and recorded differently, but homicide is usually recorded.
+M2#sociology-u10-01-q7@1: Why is homicide used to compare crime between countries? | It is defined and recorded more consistently than most crimes | It is the most common violent crime in every country studied | It is reported by victims more often than other serious crimes | It is the only crime that international bodies collect data on | Most crimes are defined and recorded differently, but homicide is usually recorded.
 
 ## The social construction of crime
 LV: Intermediate · Application
@@ -79,7 +79,7 @@ M2#sociology-u10-02-q2@2: A campaign group successfully lobbies for a new law ba
 TF2#sociology-u10-02-q3@2: Controlling or coercive behaviour became a criminal offence in England and Wales in 2015. | true | The Serious Crime Act 2015 created the offence.
 M3#sociology-u10-02-q4@3: Which is the main criticism of the social construction approach? | Some harms are near-universal | Laws never change at all | Crime has no definitions | Power is irrelevant | Near-universal condemnation suggests limits to relativism.
 SA2#sociology-u10-02-q5@2,3: Evaluate the view that crime is socially constructed. | Becker's argument; changes over time (1967, 1991, 2015); variation between countries; moral entrepreneurs and power; selective enforcement; criticisms (universal harms, realism). | Concept ; Examples ; Power ; Criticisms
-M2#sociology-u10-02-q6@1: Why are official crime statistics described as socially constructed? | They depend on reporting, recording and policing decisions | They are invented by sociologists | They count every crime that happens | They are fixed by law each year | The dark figure of crime lies outside official records.
+M2#sociology-u10-02-q6@1: Why are official crime statistics described as socially constructed? | They depend on reporting, recording and policing decisions | They are estimated by sociologists rather than counted | They count every crime that is committed in a year | They are fixed in advance by targets set by government | The dark figure of crime lies outside official records.
 
 ## Functionalist theories of crime
 LV: Introductory · Foundation
@@ -227,7 +227,7 @@ Q: What is reintegrative shaming? | Condemning the act but not the person, allow
 M1#sociology-u10-06-q1@1: Who studied deviance amplification among hippie drug users? | Jock Young | Howard Becker | Edwin Lemert | John Braithwaite | Young studied Notting Hill marijuana users in 1971.
 M2#sociology-u10-06-q2@2: A young offender meets the victim and agrees how to make amends, then returns to school. This reflects… | Reintegrative shaming | Disintegrative shaming | Master status | Deviance amplification | Condemning the act while reintegrating the person.
 TF2#sociology-u10-06-q3@2: Labelling theorists claim every labelled person becomes more deviant. | false | Critics note many reject labels; effects vary.
-M3#sociology-u10-06-q4@3: How do left realists criticise labelling theory? | It romanticises offenders and ignores victims | It focuses too much on victims | It denies labels exist | It supports harsh punishment | Left realists stress real harm to working-class victims.
+M3#sociology-u10-06-q4@3: How do left realists criticise labelling theory? | It romanticises offenders and ignores victims | It focuses too heavily on the experience of victims | It overstates the role of poverty in causing crime | It supports harsh punishment for repeat offenders | Left realists stress real harm to working-class victims.
 SA3#sociology-u10-06-q5@3: Evaluate labelling theory as an explanation of crime. | Becker's labels, master status, deviant careers; amplification (Young, Cohen); reintegrative shaming (Braithwaite); evidence on diversion (Petrosino et al.); criticisms (determinism, primary deviance, victims). | Labels ; Amplification ; Shaming ; Evidence ; Criticisms
 
 ## Strain theory
@@ -304,7 +304,7 @@ Q: Name Cloward and Ohlin's three subcultures. | Criminal, conflict and retreati
 M1#sociology-u10-08-q1@1: Vandalism for status rather than money is… | Non-utilitarian crime | Innovation | White-collar crime | Ritualism | Crime without financial gain is non-utilitarian.
 M2#sociology-u10-08-q2@2: Young people in an area with established organised crime learn to steal from older criminals. This is a… | Criminal subculture | Conflict subculture | Retreatist subculture | Focal concern | Organised crime offers an apprenticeship.
 TF2#sociology-u10-08-q3@2: Matza argued delinquents are fully committed to values opposed to the mainstream. | false | He argued they drift in and out and share mainstream values.
-M3#sociology-u10-08-q4@3: Why have subcultural theories been criticised for ignoring girls? | They focused almost entirely on boys | Girls commit most crime | They studied only adults | Girls have no subcultures | Early studies were largely about working-class boys.
+M3#sociology-u10-08-q4@3: Why have subcultural theories been criticised for ignoring girls? | They focused almost entirely on boys | They exaggerated girls' role in gangs | They relied on official statistics alone | They studied adult offenders only | Early studies were largely about working-class boys.
 SA3#sociology-u10-08-q5@3: Evaluate subcultural theories of crime. | Cohen (status frustration, non-utilitarian); Cloward and Ohlin (opportunity, three subcultures); Miller (focal concerns); Matza (drift); criticisms (over-prediction, gender, distinct subcultures). | Cohen ; Cloward and Ohlin ; Miller ; Matza ; Judgement
 
 ## Differential association
@@ -340,7 +340,7 @@ Q: What four dimensions affect the strength of associations? | Frequency, durati
 M1#sociology-u10-09-q1@1: Who coined the term white-collar crime? | Edwin Sutherland | Robert Merton | Albert Cohen | David Matza | Edwin Sutherland coined white-collar crime in 1949 to describe crimes of respectable people.
 M2#sociology-u10-09-q2@2: A new employee learns from colleagues how to fiddle expenses and that "everyone does it". This illustrates… | Differential association | Merton's strain theory | Durkheim's anomie | Miller's focal concerns | Techniques and justifications are learned from others.
 TF2#sociology-u10-09-q3@2: Sutherland argued associations formed early in life have more influence. | true | Priority refers to how early associations occur.
-M3#sociology-u10-09-q4@3: What is a key weakness of differential association? | Many exposed to criminal contacts don't offend | It explains only white-collar crime | It ignores learning | It is easy to measure | Exposure doesn't always lead to offending.
+M3#sociology-u10-09-q4@3: What is a key weakness of differential association? | Many exposed to criminal contacts don't offend | It explains white-collar crime but not street crime | It ignores the role of learning in offending | It overstates the role of poverty and strain | Exposure doesn't always lead to offending.
 SA2#sociology-u10-09-q5@2,3: Evaluate differential association as an explanation of crime. | Learning in groups; techniques and definitions; frequency, duration, priority, intensity; white-collar crime; strengths; criticisms (measurement, selection, individual differences). | Theory ; Dimensions ; Application ; Criticisms
 
 ## Social learning and crime
@@ -375,7 +375,7 @@ SRC: Farrington D. P., "Key results from the first forty years of the Cambridge 
 Q: What does Akers add to Sutherland's theory? | Reinforcement and imitation from learning theory.
 Q: Name three techniques of neutralisation. | Denial of responsibility, denial of injury, denial of the victim, condemning the condemners, appeal to higher loyalties (any three).
 M1#sociology-u10-10-q1@1: "No one got hurt, the shop is insured" is an example of… | Denial of injury | Denial of the victim | Appeal to higher loyalties | Condemning the condemners | Claiming no one was hurt minimises the harm caused: denial of injury.
-M2#sociology-u10-10-q2@2: A teenager steals because friends praise them for it. This mainly shows… | Differential reinforcement | Anomie | Status frustration | Ritualism | Praise from friends rewards stealing, which is differential reinforcement.
+M2#sociology-u10-10-q2@2: A teenager steals because friends praise them for it. This mainly shows… | Differential reinforcement | Anomie and strain | Status frustration | Ritualist adaptation | Praise from friends rewards stealing, which is differential reinforcement.
 TF2#sociology-u10-10-q3@2: Farrington found having a convicted parent predicted later offending. | true | It was among the strongest predictors in the Cambridge Study.
 M3#sociology-u10-10-q4@3: Why might family correlations not prove learning causes crime? | Shared genes may also explain them | Families never share behaviour | Learning doesn't exist | Correlation always proves cause | Genetic and environmental influences are confounded.
 SA2#sociology-u10-10-q5@2,3: Evaluate social learning explanations of crime. | Akers's four elements; Bandura's modelling; Cambridge Study (Farrington); neutralisation (Sykes and Matza); strengths; criticisms (genes, selection, structure). | Theory ; Evidence ; Neutralisation ; Criticisms
@@ -456,7 +456,7 @@ Q: What did Carlen mean by the class deal and gender deal? | Rewards from work a
 M1#sociology-u10-12-q1@1: Who argued women are subject to stronger social control at home, in public and at work? | Frances Heidensohn | Otto Pollak | Pat Carlen | Freda Adler and colleagues | Heidensohn explained women's conformity through control.
 M2#sociology-u10-12-q2@2: A woman receives a harsh sentence partly because she was seen as a "bad mother". Feminists call this… | Double deviance | The chivalry thesis | Durkheim's anomie | Merton's strain | She is punished for the crime and for breaking gender norms.
 TF2#sociology-u10-12-q3@2: The Corston Report found many women in prison had experienced abuse and mental health problems. | true | It called for community-based alternatives to prison.
-M3#sociology-u10-12-q4@3: What is a criticism of early feminist criminology? | It treated women as a single group | It ignored gender | It focused only on men | It denied victimisation | Class and ethnic differences among women were overlooked.
+M3#sociology-u10-12-q4@3: What is a criticism of early feminist criminology? | It treated women as a single group | It ignored the role of gender in crime | It focused only on male offenders | It overstated women's offending rates | Class and ethnic differences among women were overlooked.
 SA3#sociology-u10-12-q5@3: Evaluate feminist contributions to criminology. | Malestream critique (Smart, Heidensohn); social control and women's conformity; Carlen's deals; chivalry vs double deviance; Corston Report; criticisms (homogeneity, liberation thesis). | Critique ; Explanations ; Justice ; Criticisms ; Judgement
 
 ## Critical criminology
@@ -493,7 +493,7 @@ Q: Name Cohen's three forms of denial. | Literal denial, interpretive denial and
 M1#sociology-u10-13-q1@1: Torture by state agents is an example of… | State crime | White-collar crime | Cybercrime | Youth crime | Human rights violations by states are state crime.
 M2#sociology-u10-13-q2@2: A government says "what happened wasn't torture, it was enhanced interrogation". Cohen would call this… | Interpretive denial | Literal denial | Implicatory denial | Neutralisation of victims | Relabelling torture as interrogation reinterprets what happened: interpretive denial.
 TF2#sociology-u10-13-q3@2: Hillyard and Tombs argued criminology should study social harm, not only legally defined crime. | true | They argued many serious harms aren't crimes.
-M3#sociology-u10-13-q4@3: Why do left realists criticise critical criminology? | It may neglect everyday crime affecting ordinary people | It focuses too much on street crime | It ignores the state | It denies inequality | Realists stress victims of everyday crime.
+M3#sociology-u10-13-q4@3: Why do left realists criticise critical criminology? | It may neglect everyday crime affecting ordinary people | It focuses too much on street crime by young men | It ignores the role of the state in defining crime | It underplays the link between inequality and crime | Realists stress victims of everyday crime.
 SA3#sociology-u10-13-q5@3: Evaluate critical criminology. | Aims (power, inequality, state); zemiology (Hillyard and Tombs); state crime (Green and Ward); denial (Cohen); strengths; criticisms (definition of harm, everyday crime, politics vs evidence). | Aims ; Zemiology ; State crime ; Criticisms ; Judgement
 
 ## Realist criminology
@@ -527,7 +527,7 @@ SRC: Lea J. and Young J., What Is to Be Done about Law and Order?, Penguin | pri
 SRC: Clarke R. V. G., "Situational crime prevention: theory and practice", British Journal of Criminology 20(2):136–147 | primary | 1980 | https://doi.org/10.1093/oxfordjournals.bjc.a047153
 Q: What is the broken windows theory? | Visible disorder signals lack of control and invites more crime.
 Q: What are left realism's three causes of crime? | Relative deprivation, subculture and marginalisation.
-M1#sociology-u10-14-q1@1: The view that offenders weigh costs and benefits is… | Rational choice theory | Labelling theory | Strain theory | Zemiology | Offenders are seen as calculating actors.
+M1#sociology-u10-14-q1@1: The view that offenders weigh costs and benefits is… | Rational choice theory | Routine activity theory | Strain theory | Control theory | Offenders are seen as calculating actors.
 M2#sociology-u10-14-q2@2: Someone feels deprived because others around them have more, even though they aren't poor. This is… | Relative deprivation | Absolute poverty | Anomie | Status frustration | Feeling deprived by comparison is relative deprivation.
 TF2#sociology-u10-14-q3@2: Crime fell only in cities that used zero tolerance policing in the 1990s. | false | Crime also fell in many cities without these policies.
 M3#sociology-u10-14-q4@3: What is a criticism of right realism? | It neglects structural causes | It focuses only on structure | It ignores street crime | It denies there are victims | Control-focused policies may neglect causes and powerful offenders.
@@ -603,10 +603,10 @@ SRC: Ministry of Justice, Prisoners' Childhood and Family Backgrounds: Results f
 SRC: Box S., Power, Crime and Mystification, Tavistock | primary | 1983
 Q: What is a self-report study? | A survey asking people about their own offending.
 Q: Why might official statistics overstate working-class crime? | Heavier policing of working-class areas and hidden crimes of the powerful.
-M1#sociology-u10-16-q1@1: Corporate tax evasion is an example of… | Crime of the powerful | Street crime | Youth crime | Cybercrime only | Wealthy organisations commit corporate crime.
+M1#sociology-u10-16-q1@1: Corporate tax evasion is an example of… | Crime of the powerful | Occupational crime | Organised crime | Victimless crime | Wealthy organisations commit corporate crime.
 M2#sociology-u10-16-q2@2: Police patrol a deprived estate much more than a wealthy suburb, so more offences are recorded there. This illustrates… | Selective enforcement | Relative deprivation | Edgework | Chivalry | More patrols in one area mean more offences recorded there, regardless of actual crime levels.
 TF2#sociology-u10-16-q3@2: Self-report studies suggest offending is more widespread across classes than conviction data show. | true | Many offences go undetected, especially among better-off groups.
-M3#sociology-u10-16-q4@3: Why would counting corporate crime change the class pattern? | Corporate crime is mainly committed by the wealthy | Corporate crime doesn't exist | It is mostly committed by the poor | It is always prosecuted | Including it adds many offences by higher classes.
+M3#sociology-u10-16-q4@3: Why would counting corporate crime change the class pattern? | Corporate crime is mainly committed by the wealthy | Corporate crime is mostly committed by junior staff | Corporate crime is rarely recorded by any agency | Corporate crime is prosecuted more often than theft | Including it adds many offences by higher classes.
 SA2#sociology-u10-16-q5@2,3: Evaluate explanations of the relationship between social class and crime. | Pattern (convictions, prisoners' backgrounds, victimisation); structural, subcultural, control explanations; selective enforcement; crimes of the powerful (Box); self-report evidence; judgement. | Pattern ; Explanations ; Hidden crime ; Judgement
 
 ## Crime and gender
@@ -681,7 +681,7 @@ M1#sociology-u10-18-q1@1: Which report found institutional racism in the Metropo
 NUM2#sociology-u10-18-q2@2: How many stop and searches were there for every 1,000 White people in England and Wales in the year ending March 2023? | 5.9 | 0.1 | per 1,000 | Ethnicity facts and figures reported 5.9 per 1,000 White people.
 M2#sociology-u10-18-q3@2: Hall et al. argued the 1970s mugging scare racialised Black youth during an economic crisis. This is a… | Neo-Marxist explanation | Left realist explanation | Functionalist explanation | Control theory | Policing the Crisis offered a neo-Marxist account.
 TF2#sociology-u10-18-q4@3: Ethnic disparities in justice statistics automatically prove bias. | false | Disparities need careful analysis of causes.
-M3#sociology-u10-18-q5@3: Why must explanations avoid treating ethnic groups as uniform? | Different groups have different patterns | All groups have the same rates | Ethnicity never matters | Data are never collected | Asian and Black groups, for example, differ in recorded patterns.
+M3#sociology-u10-18-q5@3: Why must explanations avoid treating ethnic groups as uniform? | Different groups have different patterns | Ethnicity has little effect on offending | Rates are identical across all groups | Official data on ethnicity are not kept | Asian and Black groups, for example, differ in recorded patterns.
 SA3#sociology-u10-18-q6@3: Evaluate explanations of ethnic differences in criminal justice outcomes. | Patterns (stop and search 2022/23, prison); left realism (Lea and Young); neo-Marxism (Hall et al.); Gilroy; evidence of bias (Macpherson, Lammy); group differences; judgement. | Patterns ; Explanations ; Bias ; Evaluation ; Judgement
 
 ## Youth crime
@@ -718,7 +718,7 @@ Q: What is the age of criminal responsibility in England and Wales? | 10.
 M1#sociology-u10-19-q1@1: Stopping offending is called… | Desistance | Recidivism | Diversion | Amplification | Desistance describes ceasing to offend over time.
 M2#sociology-u10-19-q2@2: A 15-year-old caught shoplifting receives a community resolution instead of going to court. This is… | Diversion | Custody | Deviance amplification | Zero tolerance | Keeping young people out of court is diversion.
 TF2#sociology-u10-19-q3@2: Most young people who offend continue offending throughout adulthood. | false | Most desist as they grow older.
-M3#sociology-u10-19-q4@3: Why does evidence on diversion support labelling theory? | Formal processing tended to raise reoffending | Diversion increased recorded crime | Labels have no measurable effect | Courts always reduce later crime | Avoiding formal labels was linked to less reoffending.
+M3#sociology-u10-19-q4@3: Why does evidence on diversion support labelling theory? | Formal processing tended to raise reoffending | Diversion tended to raise reoffending | Formal processing reduced recorded crime | Labels had no effect on later offending | Avoiding formal labels was linked to less reoffending.
 SA2#sociology-u10-19-q5@2,3: Explain youth crime and evaluate responses to it. | Age–crime curve and Moffitt's groups; explanations (peers, strain, subculture, labelling, status gap); desistance and turning points; youth justice system and age of responsibility; diversion evidence (Petrosino et al.). | Patterns ; Explanations ; Desistance ; Responses
 
 ## White-collar crime
@@ -753,9 +753,9 @@ Q: How did Sutherland define white-collar crime? | Crime committed by a person o
 Q: Why is white-collar crime hard to detect? | It is complex, has diffuse victims, happens privately and is handled by regulators.
 M1#sociology-u10-20-q1@1: An employee secretly transferring company money into their own account commits… | Embezzlement | Corporate crime | State crime | Cybercrime only | Theft of entrusted funds is embezzlement.
 NUM2#sociology-u10-20-q2@2: According to the CSEW, about how many million fraud incidents were there in the year ending June 2026? | 4.5 | 0.1 | million | Fraud was the most common crime type, at about 4.5 million incidents.
-M2#sociology-u10-20-q3@2: A manager says falsifying a few expense claims is harmless because "everyone does it". This is… | A technique of neutralisation | Strain | Relative deprivation | Master status | Justifying wrongdoing as normal neutralises guilt.
+M2#sociology-u10-20-q3@2: A manager says falsifying a few expense claims is harmless because "everyone does it". This is… | A technique of neutralisation | Status frustration | Relative deprivation | Differential association | Justifying wrongdoing as normal neutralises guilt.
 TF2#sociology-u10-20-q4@2: White-collar crimes are mostly investigated by regulators rather than the police. | true | Regulators often handle financial and workplace offences.
-M3#sociology-u10-20-q5@3: Why might white-collar offenders face lighter consequences? | Strong legal defence and fines rather than prosecution | They commit no harm at all | Police always target them first | Courts always imprison them for longer | Resources and regulatory routes shape outcomes.
+M3#sociology-u10-20-q5@3: Why might white-collar offenders face lighter consequences? | Strong legal defence and fines rather than prosecution | Their offences are more harmful, so courts take longer | Police target them first, so cases are less thorough | Juries are more sympathetic to younger defendants | Resources and regulatory routes shape outcomes.
 SA2#sociology-u10-20-q6@2,3: Explain why white-collar crime is under-recorded and evaluate explanations of it. | Definitions (white-collar, occupational, corporate); hidden nature (complexity, diffuse victims, regulators); fraud data (2026); explanations (differential association, strain, opportunity, neutralisation, Marxism). | Definitions ; Hidden crime ; Data ; Explanations
 
 ## Corporate crime
@@ -794,9 +794,9 @@ SRC: Box S., Power, Crime and Mystification, Tavistock | primary | 1983
 Q: Name four types of corporate crime. | Financial, consumer, employee and environmental crimes.
 Q: What did the Grenfell Tower Inquiry Phase 2 report find? | The deaths were avoidable, with systematic dishonesty by some manufacturers and failures by government and regulators.
 M1#sociology-u10-21-q1@1: A company secretly agreeing prices with competitors commits… | Price-fixing | Embezzlement | Cybercrime | State crime | Agreeing prices to avoid competition is price-fixing.
-M2#sociology-u10-21-q2@2: Prosecutors struggle to show which senior person knew about safety failures. This illustrates the problem of… | Identifying a directing mind | Diffuse victims only | Relative deprivation | Edgework | Proving what senior managers knew is difficult when responsibility is spread across a company.
+M2#sociology-u10-21-q2@2: Prosecutors struggle to show which senior person knew about safety failures. This illustrates the problem of… | Identifying a directing mind | Proving the harm was caused | Diffuse and unaware victims | Gathering digital evidence | Proving what senior managers knew is difficult when responsibility is spread across a company.
 TF2#sociology-u10-21-q3@2: The Grenfell Tower fire in 2017 killed 72 people. | true | The Inquiry found the deaths were avoidable.
-M3#sociology-u10-21-q4@3: Why do some argue regulation is better than prosecution for corporate harm? | Compliance can prevent harm before it occurs | Corporations never break laws | Prosecution is always easy | Regulation punishes more | Regulation focuses on preventing harm before it happens rather than punishing afterwards.
+M3#sociology-u10-21-q4@3: Why do some argue regulation is better than prosecution for corporate harm? | Compliance can prevent harm before it occurs | Corporations rarely break any criminal law | Prosecution of firms is quick and cheap | Regulation imposes harsher punishments | Regulation focuses on preventing harm before it happens rather than punishing afterwards.
 SA3#sociology-u10-21-q5@3: Evaluate sociological explanations of and responses to corporate crime. | Types; Box's argument; prosecution difficulties and the 2007 Act; Grenfell case; Marxist/critical vs regulatory views; zemiology; judgement. | Types ; Prosecution ; Case ; Responses ; Judgement
 
 ## Organised crime
@@ -829,10 +829,10 @@ SRC: Home Office, Serious and Organised Crime Strategy 2023 to 2028 | guidance |
 SRC: Hobbs D., "Going down the glocal: the local context of organised crime", Howard Journal of Criminal Justice 37(4):407–422 | primary | 1998 | https://doi.org/10.1111/1468-2311.00109
 Q: What is county lines? | Gangs using dedicated phone lines to supply drugs from cities to smaller towns, often exploiting young people.
 Q: Which agency leads the UK response to serious and organised crime? | The National Crime Agency.
-M1#sociology-u10-22-q1@1: Hiding the criminal origins of money is… | Money laundering | Embezzlement | Price-fixing | Edgework | Laundering disguises the criminal origins of profits so they appear legitimate.
-M2#sociology-u10-22-q2@2: A 15-year-old is coerced into carrying drugs to a seaside town to repay a debt. This is an example of… | County lines exploitation | White-collar crime | State crime | Corporate crime | Exploiting children to move drugs is county lines.
+M1#sociology-u10-22-q1@1: Hiding the criminal origins of money is… | Money laundering | Embezzlement | Price-fixing | Insider trading | Laundering disguises the criminal origins of profits so they appear legitimate.
+M2#sociology-u10-22-q2@2: A 15-year-old is coerced into carrying drugs to a seaside town to repay a debt. This is an example of… | County lines exploitation | White-collar crime by adults | Organised fraud network | Youth gang subculture | Exploiting children to move drugs is county lines.
 TF2#sociology-u10-22-q3@2: Hobbs argued organised crime is mainly rigid, hierarchical mafias. | false | He described flexible "glocal" networks.
-M3#sociology-u10-22-q4@3: Why might drug enforcement displace rather than reduce crime? | New suppliers and routes replace removed ones | Drug markets disappear entirely | Demand for drugs falls instantly | Enforcement has no effect at all | Markets adapt when supply is disrupted, so crime may move rather than fall.
+M3#sociology-u10-22-q4@3: Why might drug enforcement displace rather than reduce crime? | New suppliers and routes replace removed ones | Drug markets shrink as supply is cut off | Demand for drugs falls once arrests rise | Users switch to legal alternatives at once | Markets adapt when supply is disrupted, so crime may move rather than fall.
 SA2#sociology-u10-22-q5@2,3: Explain how organised crime operates and evaluate responses to it. | Definition and forms; networks (Hobbs); violence, corruption, laundering; county lines and exploitation; responses (NCA, asset seizure, Modern Slavery Act, prevention); displacement debate. | Forms ; Operation ; County lines ; Responses
 
 ## Cybercrime
@@ -869,7 +869,7 @@ M1#sociology-u10-23-q1@1: Hacking into a computer system is… | Cyber-dependent
 NUM2#sociology-u10-23-q2@2: By what percentage did CSEW computer misuse incidents rise in the year ending June 2026? | 23 | 1 | % | ONS reported a 23% increase to 817,000 incidents.
 M2#sociology-u10-23-q3@2: A scammer uses fake websites to trick thousands of people into paying for non-existent goods. This is… | Cyber-enabled fraud | Cyber-dependent crime only | Corporate crime | State crime | Fraud is a traditional crime expanded online.
 TF2#sociology-u10-23-q4@2: Computer misuse incidents in the year ending June 2026 were higher than in the year ending March 2017. | false | They were still 54% lower than in 2017.
-M3#sociology-u10-23-q5@3: Why is cybercrime hard to police? | Offenders cross borders and can stay anonymous | It never crosses national borders | Digital evidence is always simple | Victims always report it quickly | Cross-border, anonymous, technical crime is hard to investigate.
+M3#sociology-u10-23-q5@3: Why is cybercrime hard to police? | Offenders cross borders and can stay anonymous | Victims usually report it to police at once | Digital evidence is simple to collect and use | It is defined identically in every country | Cross-border, anonymous, technical crime is hard to investigate.
 SA2#sociology-u10-23-q6@2,3: Explain the nature of cybercrime and evaluate responses to it. | Types (dependent, enabled); scale (CSEW 2026); ransomware; Wall's transformation argument; policing challenges; responses (Action Fraud, NCSC, NCA, prevention). | Types ; Scale ; Challenges ; Responses
 
 ## Victimology
@@ -1026,7 +1026,7 @@ M1#sociology-u10-27-q1@1: Goffman called places where every aspect of life is co
 NUM2#sociology-u10-27-q2@2: What proven reoffending rate (%) did MoJ report for adults released from sentences under 12 months (Oct–Dec 2024 cohort)? | 67.2 | 0.5 | % | The rate was 67.2%, compared with 22.6% for longer sentences.
 M2#sociology-u10-27-q3@2: A new prisoner has their clothes, possessions and name replaced by a uniform and number. Goffman calls this… | Mortification of the self | Incapacitation of offenders | General deterrence | Desistance from crime | Stripping identity on entry is mortification of the self.
 TF2#sociology-u10-27-q4@2: Women made up about 4% of the prison population in November 2026. | true | 3,435 of 86,883 prisoners were women.
-M3#sociology-u10-27-q5@3: Why can't the 67.2% vs 22.6% comparison alone show short sentences cause reoffending? | The groups differ in offences and histories | Short sentences are never used | Reoffending isn't measured | The figures are illustrative | Different offender groups make the raw comparison misleading.
+M3#sociology-u10-27-q5@3: Why can't the 67.2% vs 22.6% comparison alone show short sentences cause reoffending? | The groups differ in offences and histories | Short sentences are rarely used in England | Reoffending rates are not recorded reliably | The figures come from different decades | Different offender groups make the raw comparison misleading.
 SA3#sociology-u10-27-q6@3: Evaluate the view that prison is an effective response to crime. | Population and capacity (2026); Goffman, Sykes, Foucault; reoffending data and its limits; 2019 MoJ study; incapacitation and denunciation; costs and harms; Sentencing Review; judgement. | Data ; Theories ; Effectiveness ; Reform ; Judgement
 
 ## Punishment
@@ -1062,7 +1062,7 @@ SRC: Rusche G. and Kirchheimer O., Punishment and Social Structure, Columbia Uni
 Q: Name the five purposes of sentencing in the Sentencing Act 2020. | Punishment, reduction of crime, reform and rehabilitation, protection of the public, and reparation.
 Q: What did Nagin (2013) conclude about deterrence? | The certainty of being caught deters more than the severity of punishment.
 M1#sociology-u10-28-q1@1: Punishing an offender because they deserve it is… | Retribution | Deterrence | Rehabilitation | Incapacitation | Retribution justifies punishment as deserved.
-M2#sociology-u10-28-q2@2: A public outcry after a murder brings a community together to demand justice. Durkheim would say punishment here… | Reinforces the collective conscience | Serves the ruling class | Produces docile bodies | Deters future crime only | Shared outrage strengthens shared values and solidarity.
+M2#sociology-u10-28-q2@2: A public outcry after a murder brings a community together to demand justice. Durkheim would say punishment here… | Reinforces the collective conscience | Serves the interests of the ruling class | Produces docile bodies through discipline | Deters future offenders through fear | Shared outrage strengthens shared values and solidarity.
 TF2#sociology-u10-28-q3@2: Foucault argued punishment shifted from public bodily punishment to disciplinary surveillance. | true | He traced the move from sovereign to disciplinary power.
 M3#sociology-u10-28-q4@3: What policy implication follows from Nagin's review? | Invest in detection over longer sentences | Sentences should always be doubled | Detection doesn't matter for crime | Deterrence never works in practice | If certainty matters most, detection deserves investment.
 SA3#sociology-u10-28-q5@3: Evaluate sociological explanations of punishment. | Aims (Sentencing Act 2020; retributive vs utilitarian); Durkheim; Marxism (Rusche and Kirchheimer); Foucault; Garland's culture of control; deterrence evidence; judgement. | Aims ; Theories ; Evidence ; Judgement
@@ -1099,11 +1099,11 @@ SRC: Strang H., Sherman L. W., Mayo-Wilson E., Woods D. and Ariel B., "Restorati
 SRC: Ministry of Justice, Proven reoffending statistics: October to December 2024 | data | 2026-10 | https://www.gov.uk/government/statistics/proven-reoffending-statistics-october-to-december-2024
 Q: What is the risk-need-responsivity model? | Matching intervention intensity to risk, targeting needs linked to offending, and tailoring delivery to the person.
 Q: What is a redemption script? | Maruna's term for desisters' stories that their "real self" is good despite past offending.
-M1#sociology-u10-29-q1@1: Bringing an offender and victim together to discuss and repair harm is… | Restorative justice | Incapacitation | Deterrence | Retribution | Restorative justice focuses on repairing harm.
+M1#sociology-u10-29-q1@1: Bringing an offender and victim together to discuss and repair harm is… | Restorative justice | Rehabilitation | Reintegrative shaming | Community sentencing | Restorative justice focuses on repairing harm.
 NUM2#sociology-u10-29-q2@2: What was the overall proven reoffending rate (%) for the October to December 2024 cohort? | 30.1 | 0.5 | % | MoJ reported an overall rate of 30.1%.
 M2#sociology-u10-29-q3@2: A former offender says getting a steady job and becoming a father changed everything. This illustrates… | Turning points in desistance | Status frustration | Mortification of the self | Net-widening | Work and relationships act as turning points.
 TF2#sociology-u10-29-q4@2: Martinson's 1974 review was widely read as saying "nothing works". | true | It encouraged a shift away from rehabilitation.
-M3#sociology-u10-29-q5@3: Why do some critics see rehabilitation as limited? | It can individualise problems with social causes | It always increases recorded crime | It ignores offenders' needs entirely | It is never used in the UK | Focusing on individuals can neglect poverty and exclusion.
+M3#sociology-u10-29-q5@3: Why do some critics see rehabilitation as limited? | It can individualise problems with social causes | It ignores offenders' needs and focuses on punishment | It raises reoffending compared with prison sentences | It is used too rarely in the UK to be evaluated | Focusing on individuals can neglect poverty and exclusion.
 SA3#sociology-u10-29-q6@3: Evaluate approaches to rehabilitating offenders. | Nothing works vs what works; RNR; desistance (Sampson and Laub, Maruna); restorative justice evidence; barriers and reoffending data (2024 cohort); critiques; judgement. | Debates ; Desistance ; Restorative ; Barriers ; Judgement
 
 ## Social control
@@ -1139,7 +1139,7 @@ Q: What is net-widening? | Drawing more people into the system of control, for e
 M1#sociology-u10-30-q1@1: A parent grounding a teenager for staying out late is… | Informal social control | Formal social control | Actuarial justice | Incapacitation | Sanctions from family members are informal control, not official rules.
 M2#sociology-u10-30-q2@2: A new community programme for minor offenders draws in people who would previously have received no sanction. Cohen would call this… | Net-widening | Desistance | Diversion only | Retribution | The programme expands the number under control.
 TF2#sociology-u10-30-q3@2: Feeley and Simon argued the new penology focuses on reforming individuals. | false | It manages groups by risk rather than reforming individuals.
-M3#sociology-u10-30-q4@3: Why might critics see electronic tagging as extending control? | It brings surveillance into homes and daily life | It ends all forms of supervision | It is only ever used inside prisons | It increases offenders' freedom | Tagging extends monitoring beyond prison walls.
+M3#sociology-u10-30-q4@3: Why might critics see electronic tagging as extending control? | It brings surveillance into homes and daily life | It removes all supervision from offenders' lives | It is used mainly inside prisons, not in communities | It gives offenders more freedom than probation does | Tagging extends monitoring beyond prison walls.
 SA3#sociology-u10-30-q5@3: Evaluate the view that social control has become more extensive. | Formal and informal control; Cohen's dispersal of discipline; actuarial justice; tagging, civil orders, private security; Garland; functionalist and interactionist views; judgement. | Types ; Theories ; Examples ; Judgement
 
 ## Surveillance
@@ -1181,7 +1181,7 @@ Q: Where did Welsh and Farrington find CCTV worked best? | In car parks, especia
 M1#sociology-u10-31-q1@1: Combining data from phones, cards and cameras into profiles is described as… | A surveillant assemblage | A total institution | A moral panic | Net-widening | Haggerty and Ericson described this as a surveillant assemblage.
 M2#sociology-u10-31-q2@2: Bystanders film police officers during an arrest and share it online. This illustrates… | The synopticon | The panopticon | Actuarial justice | Repeat victimisation | The many watching the powerful is the synopticon.
 TF2#sociology-u10-31-q3@2: Welsh and Farrington found CCTV had its strongest effects on violence in city centres. | false | Effects were strongest in car parks and for vehicle crime.
-M3#sociology-u10-31-q4@3: Why do critics link surveillance to social sorting? | Marginalised groups are watched and classified more | Everyone is watched exactly equally | It ends discrimination in policing | It only ever targets the powerful | Surveillance can intensify scrutiny of already disadvantaged groups.
+M3#sociology-u10-31-q4@3: Why do critics link surveillance to social sorting? | Marginalised groups are watched and classified more | Everyone is watched and classified to the same degree | Surveillance has ended discrimination in policing | Surveillance targets the powerful more than others | Surveillance can intensify scrutiny of already disadvantaged groups.
 SA3#sociology-u10-31-q5@3: Evaluate the role of surveillance in controlling crime. | Panopticon, synopticon, assemblage; forms (CCTV, ANPR, facial recognition, tags); CCTV evidence (Welsh and Farrington); privacy and social sorting (Lyon, Norris and Armstrong); judgement. | Theories ; Forms ; Evidence ; Critiques ; Judgement
 
 ## Moral panics
@@ -1257,9 +1257,9 @@ Q: What is cultivation theory? | The idea that heavy media exposure leads people
 M1#sociology-u10-33-q1@1: A crime that imitates one shown in a film is called… | A copycat crime | A moral panic | A white-collar crime | A status offence | Imitating media content is copycat crime.
 M2#sociology-u10-33-q2@2: A newspaper gives front-page coverage to a rare stranger murder but ignores everyday burglaries. This reflects… | News values | Cultivation only | Desistance | Routine activities | Unusual, violent stories meet news values.
 TF2#sociology-u10-33-q3@2: Media coverage over-represents property crime compared with violent crime. | false | Media over-represent violent and sexual crime.
-M3#sociology-u10-33-q4@3: Why are laboratory studies of media effects criticised? | They may not reflect real-life viewing | They always use real crimes | They only ever study adults | They never show any effects | Artificial laboratory settings limit how far findings apply to everyday viewing.
+M3#sociology-u10-33-q4@3: Why are laboratory studies of media effects criticised? | They may not reflect real-life viewing | They use too many real crime examples | They study adults rather than children | They rarely find any effects at all | Artificial laboratory settings limit how far findings apply to everyday viewing.
 SA2#sociology-u10-33-q5@2,3: Evaluate the view that the media distort public understanding of crime. | News values (Galtung and Ruge, Jewkes); over-representation; causes of crime (imitation, arousal, relative deprivation) and mixed evidence; fear of crime and cultivation; social media and cultural criminology. | Representation ; Effects ; Fear ; New media
-M2#sociology-u10-33-q6@1: What is a moral panic? | An exaggerated public reaction to a group seen as a threat | A rise in crime caused by poverty | A police campaign against fraud | A sudden fall in crime | Stanley Cohen used the term for media-amplified reactions to folk devils.
+M2#sociology-u10-33-q6@1: What is a moral panic? | An exaggerated public reaction to a group seen as a threat | A sharp rise in crime following an economic recession | A police campaign targeting a particular type of crime | A public loss of trust in the criminal justice system | Stanley Cohen used the term for media-amplified reactions to folk devils.
 
 ## Crime prevention
 LV: Intermediate · Evaluation
@@ -1296,6 +1296,6 @@ Q: What did Guerette and Bowers (2009) find about displacement? | It occurred in
 M1#sociology-u10-34-q1@1: Fitting stronger locks and shutters to shops is an example of… | Target hardening | Zero tolerance | Diversion | Desistance | Making targets harder to attack is target hardening.
 M2#sociology-u10-34-q2@2: After CCTV is installed in one car park, theft also falls in a neighbouring car park. This is… | Diffusion of benefits | Crime displacement | Net-widening | Deviance amplification | Benefits spreading beyond the target area is diffusion.
 TF2#sociology-u10-34-q3@2: Broken windows theory argues visible disorder invites more serious crime. | true | Wilson and Kelling linked disorder to rising crime.
-M3#sociology-u10-34-q4@3: Why are social crime prevention programmes harder to evaluate? | Their effects take years to appear | They have no effects | They target only places | They always fail | Long-term outcomes make evaluation slow and complex.
+M3#sociology-u10-34-q4@3: Why are social crime prevention programmes harder to evaluate? | Their effects take years to appear | They target places rather than people | They have no measurable effects at all | They are cheaper than situational methods | Long-term outcomes make evaluation slow and complex.
 SA3#sociology-u10-34-q5@3: Evaluate approaches to crime prevention. | Situational (Clarke, target hardening); environmental (broken windows, zero tolerance); social (Perry Preschool); displacement vs diffusion evidence; strengths and limits; judgement. | Situational ; Environmental ; Social ; Displacement ; Judgement
 `;

@@ -77,7 +77,7 @@ Q: What three features did Wirth link to urbanism as a way of life? | Size, dens
 M1#sociology-u15-02-q1@1: Simmel's term for city dwellers' reserved detachment is… | The blasé attitude | Anomie | Gemeinschaft | Collective effervescence | Simmel described the blasé attitude in the metropolis.
 M2#sociology-u15-02-q2@2: A researcher finds that residents of an inner-city neighbourhood know their neighbours well and rely on extended family. This supports… | The idea of urban villages | Wirth's urbanism thesis | Simmel's blasé attitude | Gesellschaft only | Gans's urban villages show community in cities.
 TF2#sociology-u15-02-q3@2: Tönnies associated Gesellschaft with modern cities. | true | He linked impersonal association to urban, modern life.
-M3#sociology-u15-02-q4@3: How did Fischer challenge Wirth's view of the city? | Urban size allows subcultures to form and thrive | Cities destroy all social ties | City size always reduces diversity | Density prevents any interaction | Fischer saw size enabling, not destroying, community.
+M3#sociology-u15-02-q4@3: How did Fischer challenge Wirth's view of the city? | Urban size allows subcultures to form and thrive | Cities break down social ties and close relationships | City size reduces the variety of groups and lifestyles | Density prevents people from forming friendships | Fischer saw size enabling, not destroying, community.
 SA3#sociology-u15-02-q5@3: Evaluate the view that urban life weakens community. | Tönnies; Simmel; Wirth; Gans and Young and Willmott; Fischer's subcultures; freedom and anonymity; judgement. | Classical ; Evidence ; Subcultures ; Judgement
 
 ## Urban ecology and the Chicago School
@@ -114,7 +114,7 @@ Q: What did Shaw and McKay find about delinquency in the zone in transition? | R
 M1#sociology-u15-03-q1@1: A new group moving into an area and replacing the previous residents is… | Invasion and succession | Gentrification only | Suburbanisation | Counter-urbanisation | Park and Burgess described invasion and succession.
 M2#sociology-u15-03-q2@2: An inner-city area of cheap rented housing near the centre has high population turnover and new migrants. Burgess would call it… | The zone in transition | The commuter zone | The central business district | A suburb | Cheap housing near the centre defines the zone in transition.
 TF2#sociology-u15-03-q3@2: Urban political economy sees urban space as shaped mainly by natural competition. | false | It stresses capital and the state.
-M3#sociology-u15-03-q4@3: Why do critics say the concentric model ignores power? | Planning, markets and racism shape where people live | It focuses only on power and conflict | Real cities have no central districts | All groups choose freely where to live | Residential patterns reflect constraints, not just competition.
+M3#sociology-u15-03-q4@3: Why do critics say the concentric model ignores power? | Planning, markets and racism shape where people live | It focuses too much on power and conflict in cities | Real cities have no central business districts | People choose freely where they live in cities | Residential patterns reflect constraints, not just competition.
 SA3#sociology-u15-03-q5@3: Evaluate the Chicago School's contribution to urban sociology. | Urban ecology; concentric zones; invasion and succession; Shaw and McKay; fieldwork legacy; critiques (Chicago-specific, power, political economy); judgement. | Ecology ; Model ; Evidence ; Judgement
 
 ## Urban inequality
@@ -149,9 +149,9 @@ SRC: Lefebvre H., Le Droit à la ville, Anthropos | primary | 1968
 Q: What does the Index of Multiple Deprivation measure? | Deprivation in small areas across income, employment, health, education, crime, housing and environment.
 Q: What did Chetty et al. (2016) find? | Children who moved to lower-poverty neighbourhoods when young had higher adult earnings.
 M1#sociology-u15-04-q1@1: Lefebvre's idea that residents should shape urban life is… | The right to the city | Collective consumption | Invasion and succession | Urbanism | Lefebvre called for a right to the city, letting residents shape urban life.
-M2#sociology-u15-04-q2@2: Investors demolish council estates to build expensive flats, displacing residents. Harvey would explain this through… | Capital accumulation shaping urban space | Natural ecological competition | Gemeinschaft | The blasé attitude | Urban change driven by profit reflects capital accumulation.
+M2#sociology-u15-04-q2@2: Investors demolish council estates to build expensive flats, displacing residents. Harvey would explain this through… | Capital accumulation shaping urban space | Natural ecological competition for space | Gemeinschaft giving way to Gesellschaft | The blasé attitude of city dwellers | Urban change driven by profit reflects capital accumulation.
 TF2#sociology-u15-04-q3@2: Wilson linked concentrated poverty in US inner cities to the loss of industrial jobs. | true | He argued job loss isolated residents from work.
-M3#sociology-u15-04-q4@3: Why is it hard to measure neighbourhood effects? | Place effects are hard to separate from residents' traits | Neighbourhoods have no available data | Everyone lives in the same type of area | Neighbourhoods never change over time | Selection into areas confounds the effect of place.
+M3#sociology-u15-04-q4@3: Why is it hard to measure neighbourhood effects? | Place effects are hard to separate from residents' traits | Data on neighbourhoods are rarely collected in the UK | Most people live in the same type of neighbourhood | Neighbourhoods change too slowly to be studied | Selection into areas confounds the effect of place.
 SA3#sociology-u15-04-q5@3: Evaluate explanations of urban inequality. | IMD and patterns; Harvey and capital; Castells; Lefebvre; Wilson; Chetty et al.; measurement problems; policy; judgement. | Patterns ; Political economy ; Neighbourhoods ; Judgement
 
 ## Segregation
@@ -261,9 +261,9 @@ Q: What are the three main housing tenures in England? | Owner occupation, priva
 Q: What does the Renters' Rights Act 2025 abolish? | "No-fault" Section 21 evictions in England.
 M1#sociology-u15-07-q1@1: Homes rented from councils or housing associations at below-market rents are… | Social housing | Private rented housing | Owner occupation | Shared ownership | Social landlords provide below-market rents.
 NUM2#sociology-u15-07-q2@2: What percentage of households in England were private renters in 2024–25? | 19 | 1 | % | The English Housing Survey found 19% rented privately.
-M2#sociology-u15-07-q3@2: Two young teachers on the same salary differ in whether they own homes, because one received a deposit from parents. This illustrates… | Housing reproducing wealth inequality | Right to Buy | Social housing allocation | Counter-urbanisation | Family wealth shapes access to ownership.
+M2#sociology-u15-07-q3@2: Two young teachers on the same salary differ in whether they own homes, because one received a deposit from parents. This illustrates… | Housing reproducing wealth inequality | Right to Buy widening ownership | Social housing allocation rules | Counter-urbanisation of young people | Family wealth shapes access to ownership.
 TF2#sociology-u15-07-q4@2: Outright owners have outnumbered mortgagors in England since 2014–15. | true | Many outright owners are older people who have paid off mortgages.
-M3#sociology-u15-07-q5@3: Why do critics see home ownership as a driver of inequality? | Rising prices concentrate wealth among owners | Ownership has no effect on wealth | House prices have fallen steadily | Renters build up more wealth | Owners gain from rising prices; renters don't.
+M3#sociology-u15-07-q5@3: Why do critics see home ownership as a driver of inequality? | Rising prices concentrate wealth among owners | Ownership encourages saving among the poor | House prices have fallen in real terms | Renters build up more wealth than owners | Owners gain from rising prices; renters don't.
 SA3#sociology-u15-07-q6@3: Evaluate the view that housing is a major source of inequality in Britain. | Tenure data 2024–25; affordability and causes; Right to Buy; Saunders vs critics; generational divides; Renters' Rights Act and Awaab's Law; judgement. | Tenure ; Affordability ; Inequality ; Reform ; Judgement
 
 ## Homelessness
@@ -375,7 +375,7 @@ Q: What is the rural idyll? | An idealised image of the countryside as peaceful,
 M1#sociology-u15-10-q1@1: An idealised image of countryside life as peaceful and close-knit is… | The rural idyll | The urban village | Gemeinschaft only | Counter-urbanisation | The rural idyll romanticises the countryside.
 M2#sociology-u15-10-q2@2: Young people born in a village can't afford local houses after many become second homes. This illustrates… | Effects of counter-urbanisation | Gentrification in cities only | The blasé attitude | Invasion and succession | Incomers and second homes raising prices can price out local young people.
 TF2#sociology-u15-10-q3@2: Pahl argued social class matters more than whether a place is rural or urban. | true | He emphasised class and mobility over location.
-M3#sociology-u15-10-q4@3: Why is rural poverty often hidden? | It is scattered rather than concentrated | It doesn't exist | It is measured more often | Rural areas have no low wages | Rural deprivation is scattered among better-off households, so it is harder to see.
+M3#sociology-u15-10-q4@3: Why is rural poverty often hidden? | It is scattered rather than concentrated | It is measured more often than urban poverty | Rural wages are higher than urban wages | Rural housing costs are much lower | Rural deprivation is scattered among better-off households, so it is harder to see.
 SA2#sociology-u15-10-q5@2,3: Explain social change in rural Britain and assess the idea of the rural idyll. | Continuum (Pahl); agricultural change; service loss; counter-urbanisation and second homes; ageing; rural idyll and exclusion (Neal and Agyeman); hidden poverty. | Continuum ; Change ; Idyll ; Evaluation
 
 ## Community
@@ -412,7 +412,7 @@ Q: What is the community liberated argument? | Community now exists as networks 
 M1#sociology-u15-11-q1@1: The argument that urbanisation destroyed close community ties is… | Community lost | Community saved | Community liberated | Imagined community | Tönnies and Wirth represent community lost.
 M2#sociology-u15-11-q2@2: A person's closest friends live in different cities, and they keep in touch by phone and video. Wellman would call this… | Community liberated | Community lost | An urban village | Gemeinschaft | Spatially spread networks illustrate community liberated.
 TF2#sociology-u15-11-q3@2: Putnam argued community life and social capital in the US increased from the 1960s. | false | He argued they declined.
-M3#sociology-u15-11-q4@3: Why can strong community ties have a downside? | In-group loyalty can bring hostility to outsiders | Strong ties never exclude | Community always includes everyone | Ties have no effect | Bonding can exclude those outside the group.
+M3#sociology-u15-11-q4@3: Why can strong community ties have a downside? | In-group loyalty can bring hostility to outsiders | Strong ties make residents move away more often | Strong ties reduce people's trust in each other | Strong ties prevent residents finding work | Bonding can exclude those outside the group.
 SA2#sociology-u15-11-q5@2,3: Explain different meanings of community and assess whether community is declining. | Place, interest, identity; lost, saved, liberated (Wellman); Putnam; online communities; exclusion. | Meanings ; Debates ; Online ; Evaluation
 
 ## Social networks in places
@@ -537,9 +537,9 @@ M1#sociology-u15-14-q1@1: In which stage does rapid population growth occur beca
 NUM2#sociology-u15-14-q2@2: According to the World Bank, what was South Korea's fertility rate in 2024 (births per woman)? | 0.75 | 0.03 | births per woman | It was among the lowest in the world, about 0.75.
 M2#sociology-u15-14-q3@2: A country's birth rate falls sharply after girls' secondary education expands and contraception becomes available. This illustrates… | Causes of falling birth rates | Rising death rates | Stage 1 of the model | Natural increase rising | Education and contraception reduce fertility.
 TF2#sociology-u15-14-q4@2: The demographic transition model includes migration. | false | It focuses on birth and death rates only.
-M3#sociology-u15-14-q5@3: Why is the model criticised as Eurocentric? | It assumes all countries follow the European path | It was based mainly on African data | It ignores European history | It predicts rising death rates | Other countries have followed different paths and timings.
+M3#sociology-u15-14-q5@3: Why is the model criticised as Eurocentric? | It assumes all countries follow the European path | It was based mainly on data from African countries | It ignores the history of European industrialisation | It predicts death rates will rise in rich countries | Other countries have followed different paths and timings.
 SA3#sociology-u15-14-q6@3: Evaluate the usefulness of the demographic transition model. | Stages; causes of falling death and birth rates; British history; 2024 fertility comparisons; Eurocentrism, speed of change, policy, migration; judgement. | Stages ; Causes ; Comparisons ; Judgement
-M2#sociology-u15-14-q7@1: In which stage of the demographic transition does population grow fastest? | Stage 2, when death rates fall but birth rates stay high | Stage 1, with high birth and death rates | Stage 4, with low birth and death rates | Stage 5, with births below deaths | The gap between births and deaths is widest in stage 2.
+M2#sociology-u15-14-q7@1: In which stage of the demographic transition does population grow fastest? | Stage 2, when death rates fall but birth rates stay high | Stage 1, when birth and death rates are both high | Stage 3, when birth rates fall but death rates stay low | Stage 4, when birth and death rates are both low | The gap between births and deaths is widest in stage 2.
 
 ## Fertility
 LV: Intermediate · Evaluation
@@ -615,7 +615,7 @@ M1#sociology-u15-16-q1@1: The average number of years a person is expected to li
 NUM2#sociology-u15-16-q2@2: What was UK life expectancy at birth for females in 2022 to 2024 (years)? | 83.0 | 0.1 | years | ONS reported 83.0 years for females and 79.1 for males.
 M2#sociology-u15-16-q3@2: Residents of a deprived area die on average years earlier than those in a wealthy area a few miles away. This illustrates… | Health inequality | The demographic transition | Net migration | Counter-urbanisation | Life expectancy differs sharply between deprived and affluent areas, a health inequality.
 TF2#sociology-u15-16-q4@2: Improvements in UK life expectancy slowed after about 2011. | true | The slowdown has been linked to several debated causes.
-M3#sociology-u15-16-q5@3: Why is the cause of the life expectancy slowdown debated? | Many overlapping factors make attribution hard | It has one single known cause | Life expectancy hasn't changed | No mortality data are available | Austerity, disease trends and flu all overlap.
+M3#sociology-u15-16-q5@3: Why is the cause of the life expectancy slowdown debated? | Many overlapping factors make attribution hard | It has one cause that has been identified | Life expectancy has continued to rise quickly | Mortality data are not collected in the UK | Austerity, disease trends and flu all overlap.
 SA3#sociology-u15-16-q6@3: Evaluate explanations of inequalities in mortality. | Trends (2022–24 data, global); causes of death; deprivation and social gradient (Marmot); slowdown and austerity debate; judgement. | Trends ; Inequality ; Slowdown ; Judgement
 
 ## Population ageing
@@ -654,7 +654,7 @@ M1#sociology-u15-17-q1@1: The ratio of non-working-age to working-age people is 
 NUM2#sociology-u15-17-q2@2: What percentage of the UK population was aged 65 or over in 2025, according to the World Bank? | 19.7 | 0.2 | % | Worldwide, the figure was 10.4%.
 M2#sociology-u15-17-q3@2: A 63-year-old applicant is rejected because the employer thinks older people can't learn new software. This is… | Ageism | Disengagement | Pronatalism | Counter-urbanisation | Treating someone unfairly because of their age is ageism, here in employment.
 TF2#sociology-u15-17-q4@2: Disengagement theory argues older people naturally withdraw from social roles. | true | Cumming and Henry proposed it in 1961.
-M3#sociology-u15-17-q5@3: Why do critics reject the "demographic time bomb" idea? | Older people contribute; policy shapes costs | Older people never need any care | Population ageing has no costs | State pensions cost nothing | The burden framing ignores contributions and choices.
+M3#sociology-u15-17-q5@3: Why do critics reject the "demographic time bomb" idea? | Older people contribute; policy shapes costs | Older people rarely need health or social care | Population ageing is reversing in the UK | Pension costs are falling as people retire later | The burden framing ignores contributions and choices.
 SA3#sociology-u15-17-q6@3: Evaluate sociological views of population ageing. | 2025 data; causes; dependency ratio and costs; contributions; disengagement vs political economy; ageism; inequality in later life; judgement. | Patterns ; Consequences ; Perspectives ; Judgement
 
 ## Migration and population
@@ -691,7 +691,7 @@ M1#sociology-u15-18-q1@1: Movement between regions within a country is… | Inte
 NUM2#sociology-u15-18-q2@2: What was provisional UK long-term net international migration for the year ending December 2025? | 171000 | 0 | people | ONS estimated 171,000, nearly half the previous year.
 M2#sociology-u15-18-q3@2: A rural area's population ages quickly as young adults leave for cities. This shows migration… | Accelerating ageing in sending areas | Slowing ageing everywhere | Raising fertility | Reducing natural change to zero | Out-migration of the young leaves older populations.
 TF2#sociology-u15-18-q4@2: UK migration estimates are now based mainly on the International Passenger Survey. | false | The ONS now relies mainly on administrative data.
-M3#sociology-u15-18-q5@3: Why are migration statistics labelled provisional? | They are revised as administrative data arrive | They are final on publication | They count every person exactly | They are never updated | Early estimates change as more data come in.
+M3#sociology-u15-18-q5@3: Why are migration statistics labelled provisional? | They are revised as administrative data arrive | They are estimated once and never updated | They count every migrant exactly at the border | They are based only on the ten-yearly census | Early estimates change as more data come in.
 SA2#sociology-u15-18-q6@2,3: Explain the effects of migration on population and assess how well it is measured. | Age structure and growth; internal migration; 2025 net migration and non-UK-born trends; measurement change; uncertainty; debates. | Effects ; Trends ; Measurement ; Evaluation
 
 ## Urban planning
@@ -728,7 +728,7 @@ Q: What did Jacobs argue made streets safe and lively? | Density, mixed uses, di
 M1#sociology-u15-19-q1@1: Ebenezer Howard's planned towns combining town and country were… | Garden cities | Megacities | Edge cities | Global cities | Ebenezer Howard founded the garden city movement, as at Letchworth.
 M2#sociology-u15-19-q2@2: A council holds a public meeting about a new estate but has already signed contracts with a developer. Arnstein would see this as… | Tokenistic participation | Genuine citizen control | Garden city planning | Counter-urbanisation | Consultation without power is tokenism on her ladder.
 TF2#sociology-u15-19-q3@2: Jacobs praised modernist planning for separating homes, shops and workplaces. | false | She criticised it and favoured mixed-use streets.
-M3#sociology-u15-19-q4@3: Why did sociologists criticise post-war slum clearance? | It broke up communities and isolated residents | It increased overcrowding in slums | It built no new homes at all | It brought planning to an end | Rehousing people far away could destroy established social networks and communities.
+M3#sociology-u15-19-q4@3: Why did sociologists criticise post-war slum clearance? | It broke up communities and isolated residents | It increased overcrowding in the remaining slums | It built too few new homes to rehouse anyone | It gave residents too much say over planning | Rehousing people far away could destroy established social networks and communities.
 SA2#sociology-u15-19-q5@2,3: Explain the development of urban planning in Britain and assess sociological critiques of it. | Public health; garden cities; 1947 Act and new towns; Jacobs; slum clearance; political economy; Grenfell; participation (Arnstein). | History ; Critiques ; Case ; Evaluation
 
 ## Sustainable cities
@@ -770,7 +770,7 @@ Q: What is green gentrification? | Environmental improvements raising property v
 M1#sociology-u15-20-q1@1: An area where the most polluting vehicles are charged or banned is a… | Low-emission zone | Green belt | Garden city | Enterprise zone | Low-emission zones target polluting vehicles.
 M2#sociology-u15-20-q2@2: A new riverside park raises nearby rents so that long-term tenants have to move away. This is… | Green gentrification | Counter-urbanisation | Suburbanisation | Slum clearance | Environmental improvement causing displacement is green gentrification.
 TF2#sociology-u15-20-q3@2: The 15-minute city idea has been the subject of misinformation and conspiracy theories. | true | Opponents falsely claimed it would confine residents.
-M3#sociology-u15-20-q4@3: Why must sustainability policies consider fairness? | Costs and benefits can fall unequally on residents | Green policies affect everyone equally | Fairness has no effect on support | Only drivers matter | Unequal impacts undermine justice and support.
+M3#sociology-u15-20-q4@3: Why must sustainability policies consider fairness? | Costs and benefits can fall unequally on residents | Green policies affect all residents in the same way | Fairness has little effect on public support | Only drivers are affected by sustainability policies | Unequal impacts undermine justice and support.
 SA3#sociology-u15-20-q5@3: Evaluate the view that sustainable city policies benefit all residents. | Features; 15-minute city; ULEZ and other policies; health benefits; green gentrification; distributional costs; contestation; judgement. | Features ; Policies ; Justice ; Judgement
 
 ## Global cities
@@ -843,8 +843,8 @@ SRC: Harvey D., Rebel Cities, Verso | primary | 2012
 Q: What is a smart city? | A city using data, sensors and digital technology to manage services.
 Q: What is a resilient city? | A city prepared to withstand and recover from shocks such as floods and heatwaves.
 M1#sociology-u15-22-q1@1: Adjusting cities to cope with flooding and heatwaves is… | Climate adaptation | Gentrification | Counter-urbanisation | Suburbanisation | Climate adaptation adjusts cities to cope with effects such as floods and heat.
-M2#sociology-u15-22-q2@2: A city installs sensors to track traffic and footfall, and a private firm owns the data. Kitchin would raise concerns about… | Surveillance and corporate control of data | Green gentrification of the area | Slum clearance and rehousing | Natural change in population | Smart city data can concentrate power in firms and enable surveillance of residents.
+M2#sociology-u15-22-q2@2: A city installs sensors to track traffic and footfall, and a private firm owns the data. Kitchin would raise concerns about… | Surveillance and corporate control of data | Green gentrification of the city centre | Slum clearance and rehousing of residents | Counter-urbanisation and population loss | Smart city data can concentrate power in firms and enable surveillance of residents.
 TF2#sociology-u15-22-q3@2: Most future urban population growth is expected in Africa and Asia. | true | These regions are urbanising fastest.
-M3#sociology-u15-22-q4@3: Why do sociologists say technology alone won't solve urban problems? | How technology is governed and who benefits matter | Technology has no urban uses at all | Cities don't use data in practice | Urban problems are purely technical | Governance, ownership and fairness shape whether technology helps residents.
+M3#sociology-u15-22-q4@3: Why do sociologists say technology alone won't solve urban problems? | How technology is governed and who benefits matter | Cities have too little data to use technology well | Technology is too expensive for most city councils | Urban problems are caused mainly by technology | Governance, ownership and fairness shape whether technology helps residents.
 SA3#sociology-u15-22-q5@3: Evaluate competing visions of the future city. | Challenges and 2025 data; smart cities and critiques (Kitchin); resilient cities and adaptation; right to the city; governance and participation; judgement. | Challenges ; Visions ; Critiques ; Judgement
 `;

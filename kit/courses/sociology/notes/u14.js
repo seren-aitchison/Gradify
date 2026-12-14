@@ -113,7 +113,7 @@ Q: What did Sassen argue about states and globalisation? | Globalisation works p
 M1#sociology-u14-03-q1@1: Supreme authority within a territory is called… | Sovereignty | Hegemony | Legitimacy | Glocalisation | Sovereignty is supreme territorial authority.
 M2#sociology-u14-03-q2@2: EU members agree to make trade policy jointly through EU institutions. This is an example of… | Pooled sovereignty | Lost sovereignty only | Cultural homogenisation | Hyperglobalism | Sharing decision-making in common institutions pools sovereignty.
 TF2#sociology-u14-03-q3@2: During the Covid-19 pandemic, states were unable to close borders. | false | Many states closed borders quickly, showing continued power.
-M3#sociology-u14-03-q4@3: Why might global civil society be unequal? | Well-funded NGOs from rich countries may dominate | All NGOs have exactly equal resources | Only national governments take part | It has no members or supporters | Money and organisational resources shape whose voices are heard in global debates.
+M3#sociology-u14-03-q4@3: Why might global civil society be unequal? | Well-funded NGOs from rich countries may dominate | All NGOs have broadly equal resources and influence | Only national governments take part in global decisions | Global civil society has too few members to matter | Money and organisational resources shape whose voices are heard in global debates.
 SA3#sociology-u14-03-q5@3: Evaluate the view that globalisation has weakened the nation state. | Forms of political globalisation; sovereignty debates; Sassen; Covid-19; Brexit; global civil society; democratic deficit; judgement. | Forms ; Sovereignty ; Cases ; Judgement
 
 ## Cultural globalisation
@@ -270,7 +270,7 @@ M1#sociology-u14-07-q1@1: The theory that rich countries developed by exploiting
 NUM2#sociology-u14-07-q2@2: What percentage of the world's population lived below $3.00 a day (2021 PPP) in 2024? | 10.1 | 0.2 | % | World Bank data show 10.1%, down from 11.4% in 2020.
 M2#sociology-u14-07-q3@2: A government argues the country must adopt Western business values and attract investment to reach mass consumption. This reflects… | Modernisation theory | Dependency theory | World systems theory | Capabilities approach | Rostow's stages and Western values define modernisation theory.
 TF2#sociology-u14-07-q4@2: Dependency theory easily explains the rapid growth of South Korea. | false | East Asian growth is a major challenge to dependency theory.
-M3#sociology-u14-07-q5@3: What makes Rostow's stages of growth model open to the charge of ethnocentrism? | It treats the Western path as the model for all societies | It ignores Western countries completely | It rejects economic growth | It focuses only on culture | Assuming one Western path ignores other histories.
+M3#sociology-u14-07-q5@3: What makes Rostow's stages of growth model open to the charge of ethnocentrism? | It treats the Western path as the model for all societies | It treats non-Western societies as the model for the West | It rejects economic growth as a goal for poorer countries | It focuses on culture rather than economic investment | Assuming one Western path ignores other histories.
 SA3#sociology-u14-07-q6@3: Evaluate theories of development in explaining why some countries remain poor. | 2024 poverty data; modernisation (Rostow); dependency (Frank); world systems (Wallerstein); capabilities (Sen) and HDI; critiques; judgement. | Data ; Theories ; Capabilities ; Judgement
 
 ## Global capitalism
@@ -305,9 +305,9 @@ SRC: OECD, Statement on a Two-Pillar Solution to Address the Tax Challenges Aris
 Q: What are Sklair's three spheres of transnational practices? | Economic, political and cultural-ideological.
 Q: Who belongs to the transnational capitalist class? | Corporate executives, globalising politicians and officials, professionals, and merchants and media figures.
 M1#sociology-u14-08-q1@1: Sklair's term for the global spread of consumer values is… | The culture-ideology of consumerism | Cultural homogenisation only | The precariat | Glocalisation | Sklair linked consumerism to global capitalism.
-M2#sociology-u14-08-q2@2: Executives from several countries meet regularly to promote open markets regardless of national interests. Sklair would see them as… | Part of the transnational capitalist class | A purely national bourgeoisie | Members of global civil society | Members of the precariat | Shared global interests define this class.
+M2#sociology-u14-08-q2@2: Executives from several countries meet regularly to promote open markets regardless of national interests. Sklair would see them as… | Part of the transnational capitalist class | Members of a national bourgeoisie | Members of global civil society | Part of a global managerial precariat | Shared global interests define this class.
 TF2#sociology-u14-08-q3@2: Over 130 countries agreed a framework for a 15% global minimum corporate tax rate in 2021. | true | The OECD framework aimed to limit profit shifting.
-M3#sociology-u14-08-q4@3: Why do critics question Sklair's idea of a unified global class? | National rivalries such as US–China trade disputes persist | Capitalism has now disappeared | All states are identical in policy | Elites never cooperate across borders | Competition between states challenges the idea of unity.
+M3#sociology-u14-08-q4@3: Why do critics question Sklair's idea of a unified global class? | National rivalries such as US–China trade disputes persist | Global capitalism has been replaced by national economies | All states now follow the same economic policies | Business elites rarely cooperate across national borders | Competition between states challenges the idea of unity.
 SA3#sociology-u14-08-q5@3: Evaluate the view that the world is now organised as a single capitalist system. | Sklair's transnational practices; transnational capitalist class (Sklair, Robinson); consumerism; tax havens and the 2021 OECD deal; national rivalry and varieties of capitalism; judgement. | Theory ; Class ; Case ; Judgement
 
 ## Transnational corporations
@@ -380,7 +380,7 @@ Q: What is reshoring? | Bringing production back to the home country.
 M1#sociology-u14-10-q1@1: The network of firms producing and delivering a product is a… | Supply chain | Welfare regime | Trade union | Social movement | Supply chains link producers across stages.
 M2#sociology-u14-10-q2@2: A car factory halts production because a shortage of chips delays deliveries from overseas suppliers. This shows… | The vulnerability of lean supply chains | Reshoring working as planned | Cultural homogenisation at work | A race to the bottom in wages | Low inventories leave firms exposed to shocks.
 TF2#sociology-u14-10-q3@2: The Ever Given blocked the Suez Canal in 2021. | true | The blockage lasted six days and delayed global shipping.
-M3#sociology-u14-10-q4@3: Why are supply chain audits sometimes criticised? | They can be superficial and shift costs to suppliers | They always uncover every abuse | They are paid for by the workers | They are never used by global brands | Brief, announced audits may miss problems.
+M3#sociology-u14-10-q4@3: Why are supply chain audits sometimes criticised? | They can be superficial and shift costs to suppliers | They usually uncover every abuse in a supply chain | They are paid for directly by factory workers | They are rarely used by large global brands | Brief, announced audits may miss problems.
 SA2#sociology-u14-10-q5@2,3: Explain how global supply chains work and assess their social consequences. | Example chain; lean and just-in-time production; disruptions (Ever Given, Covid-19); reshoring; hidden labour; transparency and certification. | Structure ; Risks ; Labour ; Evaluation
 
 ## Cultural homogenisation
@@ -454,7 +454,7 @@ Q: What did Back find in south London? | Young people creating new ethnicities b
 M1#sociology-u14-12-q1@1: Mixing elements of different cultures to make something new is… | Hybridisation | Homogenisation | Polarisation | Assimilation | Hybridisation produces new cultural forms.
 M2#sociology-u14-12-q2@2: A fashion brand sells clothes using sacred designs from an Indigenous culture without permission. Critics would call this… | Cultural appropriation | Cultural hybridisation as equals | Glocalisation | Cultural defence | Borrowing without credit or permission is appropriation.
 TF2#sociology-u14-12-q3@2: Pieterse argued globalisation is best understood as homogenisation. | false | He described a global mélange of mixing cultures.
-M3#sociology-u14-12-q4@3: Why might hybridity obscure inequality? | Dominant groups can profit from minority styles | All groups profit equally | Hybridity never involves money | Minorities control all media | Unequal power shapes who gains from mixing.
+M3#sociology-u14-12-q4@3: Why might hybridity obscure inequality? | Dominant groups can profit from minority styles | All groups profit equally from cultural mixing | Hybridity has no link with commercial markets | Minority groups control most global media | Unequal power shapes who gains from mixing.
 SA3#sociology-u14-12-q5@3: Evaluate the view that globalisation leads to cultural hybridity. | Definition and examples; Bhabha, Hall, Back; Pieterse; everyday hybridity; appropriation and power; judgement. | Concept ; Theories ; Examples ; Judgement
 
 ## Glocalisation
@@ -490,7 +490,7 @@ Q: Who introduced the term glocalisation in sociology? | Roland Robertson.
 M1#sociology-u14-13-q1@1: A global chain changing its menu to suit local tastes is… | Glocalisation | Homogenisation | Polarisation | Cultural imperialism | Adapting global products locally is glocalisation.
 M2#sociology-u14-13-q2@2: A streaming service funds a Spanish-language drama alongside its US hits. This illustrates… | Glocalisation | Grobalization only | Cultural defence | Brain drain | Producing local content within a global platform is glocalisation.
 TF2#sociology-u14-13-q3@2: Ritzer contrasted glocalisation with grobalization. | true | He argued grobalization often dominates.
-M3#sociology-u14-13-q4@3: Why might glocalisation mask corporate power? | Global firms still control branding and profit | Local firms control everything | Glocalisation ends profit | Brands disappear locally | Local adaptation can be a marketing strategy while global firms keep control of profit.
+M3#sociology-u14-13-q4@3: Why might glocalisation mask corporate power? | Global firms still control branding and profit | Local firms control the global brands | Glocalisation ends corporate profit | Global brands disappear in local markets | Local adaptation can be a marketing strategy while global firms keep control of profit.
 SA2#sociology-u14-13-q5@2,3: Explain glocalisation and assess what it reveals about globalisation. | Definition (Robertson); examples; reasons; two-way exchange; corporate control and grobalization. | Concept ; Examples ; Reasons ; Evaluation
 
 ## Digital society
@@ -527,7 +527,7 @@ Q: What did Noble show about search algorithms? | They could reproduce racist an
 M1#sociology-u14-14-q1@1: Systematic unfairness produced by computer algorithms is called… | Algorithmic bias | Digital literacy | Glocalisation | Cultural hybridity | Algorithms trained on biased data can produce systematically unfair outcomes.
 M2#sociology-u14-14-q2@2: An older person can't book a GP appointment because it is only available through an app. This illustrates… | Digital exclusion | Cultural imperialism | Network society | Glocalisation | Lack of digital access limits use of services.
 TF2#sociology-u14-14-q3@2: Van Dijk argued the digital divide is only about having internet access. | false | He included skills and outcomes as well as access.
-M3#sociology-u14-14-q4@3: Why do sociologists reject the idea that technology is neutral? | Technologies reflect and can reproduce social power | Technology has no social effects | Algorithms are entirely random | Users design every platform themselves | Design and data reflect existing social relations.
+M3#sociology-u14-14-q4@3: Why do sociologists reject the idea that technology is neutral? | Technologies reflect and can reproduce social power | Technologies have no lasting social effects | Algorithms produce entirely random outcomes | Users design the platforms they use themselves | Design and data reflect existing social relations.
 SA2#sociology-u14-14-q5@2,3: Explain features of a digital society and assess its effects on inequality. | Everyday digital life and 2025 data; levels of digital divide (van Dijk); digital exclusion; data and algorithms (Noble); optimistic vs critical views. | Everyday ; Divides ; Power ; Evaluation
 
 ## The network society
@@ -562,9 +562,9 @@ SRC: van Dijk J., The Network Society, 4th edition, Sage | secondary | 2020
 Q: What is the space of flows? | Global networks connecting elites, capital and information regardless of distance.
 Q: What is informational capitalism? | Capitalism in which information and knowledge are the main sources of productivity and power.
 M1#sociology-u14-15-q1@1: Castells's term for a society organised mainly through networks is… | The network society | The risk society | The leisure society | The consumer society | Castells called this the network society.
-M2#sociology-u14-15-q2@2: Traders in London, New York and Hong Kong act on information instantly while nearby residents' lives remain local. Castells would describe this as… | The space of flows versus the space of places | Glocalisation of global finance | Cultural homogenisation in cities | The emergence of the precariat | Elites operate in flows; most people live in places.
+M2#sociology-u14-15-q2@2: Traders in London, New York and Hong Kong act on information instantly while nearby residents' lives remain local. Castells would describe this as… | The space of flows versus the space of places | The glocalisation of global financial markets | Cultural homogenisation across global cities | The time–space distanciation of everyday life | Elites operate in flows; most people live in places.
 TF2#sociology-u14-15-q3@2: Castells argued networks can be used only by elites. | false | He argued movements can use networks to build counter-power.
-M3#sociology-u14-15-q4@3: Why is Castells criticised as technologically determinist? | He may treat technology as the main driver | He ignores technology altogether | He denies that networks exist | He focuses only on nation states | Critics argue social forces shape technology too.
+M3#sociology-u14-15-q4@3: Why is Castells criticised as technologically determinist? | He may treat technology as the main driver | He ignores the role of technology in change | He denies that global networks exist at all | He focuses only on nation states and borders | Critics argue social forces shape technology too.
 SA3#sociology-u14-15-q5@3: Evaluate Castells's theory of the network society. | Informational capitalism; networks and network power; space of flows and timeless time; exclusion; counter-power; critiques (novelty, determinism, states and class); judgement. | Theory ; Space and time ; Power ; Judgement
 
 ## Social media and society
@@ -601,7 +601,7 @@ Q: Which body enforces the Online Safety Act 2023? | Ofcom.
 M1#sociology-u14-16-q1@1: Carefully curating a profile to create a good impression is… | Impression management | Glocalisation | Digital exclusion | Brain drain | Goffman's concept applies to online profiles.
 M2#sociology-u14-16-q2@2: A user's feed shows only posts agreeing with their political views. This illustrates… | A filter bubble | Citizen journalism | Glocalisation | Cultural hybridity | Algorithmic selection of agreeable content creates a filter bubble.
 TF2#sociology-u14-16-q3@2: Research consistently shows large harmful effects of all social media use on young people. | false | Evidence is mixed and effects vary by person and use.
-M3#sociology-u14-16-q4@3: Why do sociologists warn against moral panics about social media? | Fears can exaggerate risks and ignore benefits | Social media have no risks | All research shows harm | Young people don't use social media | Balanced evidence avoids exaggerating risks while still recognising real harms.
+M3#sociology-u14-16-q4@3: Why do sociologists warn against moral panics about social media? | Fears can exaggerate risks and ignore benefits | Social media have been shown to carry no risks | All research shows serious harm to young people | Young people rarely use social media regularly | Balanced evidence avoids exaggerating risks while still recognising real harms.
 SA2#sociology-u14-16-q5@2,3: Explain the effects of social media on society and assess debates about regulating them. | Identity and relationships (Goffman, boyd); public debate (filter bubbles, misinformation); Online Safety Act 2023; well-being evidence; moral panics. | Identity ; Debate ; Regulation ; Evaluation
 
 ## Global social movements
@@ -637,9 +637,9 @@ SRC: Tufekci Z., Twitter and Tear Gas, Yale University Press | primary | 2017
 Q: What is the boomerang pattern? | Activists blocked at home use international allies to pressure their government from outside.
 Q: Name two global social movements. | Global justice, climate, Black Lives Matter, #MeToo (any two).
 M1#sociology-u14-17-q1@1: Low-effort online activism with little real-world effect is called… | Slacktivism | Direct action | Civil disobedience | Glocalisation | Critics use slacktivism for shallow online action.
-M2#sociology-u14-17-q2@2: Activists blocked by their own government contact international NGOs, who lobby foreign governments to apply pressure. This is… | The boomerang pattern | Cultural defence | Brain drain | Glocalisation | Keck and Sikkink described this boomerang pattern.
+M2#sociology-u14-17-q2@2: Activists blocked by their own government contact international NGOs, who lobby foreign governments to apply pressure. This is… | The boomerang pattern | Transnational advocacy | Cultural defence | Diaspora lobbying | Keck and Sikkink described this boomerang pattern.
 TF2#sociology-u14-17-q3@2: Black Lives Matter spread globally after the killing of George Floyd in 2020. | true | Protests spread to many countries.
-M3#sociology-u14-17-q4@3: Why are global movements' effects uneven? | Resources differ between North and South activists | All activists share equal resources | States never respond to movements | Movements have no strategy at all | Inequality among activists shapes outcomes.
+M3#sociology-u14-17-q4@3: Why are global movements' effects uneven? | Resources differ between North and South activists | Activists in all countries share equal resources | States rarely respond to any social movements | Global movements have no shared strategies | Inequality among activists shapes outcomes.
 SA3#sociology-u14-17-q5@3: Evaluate the effectiveness of global social movements. | Examples; transnational advocacy networks and boomerang pattern; digital media and hashtag activism; North–South differences; agenda-setting vs policy change; judgement. | Examples ; Networks ; Digital ; Judgement
 
 ## Climate change and society
@@ -680,7 +680,7 @@ M1#sociology-u14-18-q1@1: Balancing greenhouse gases emitted with those removed 
 NUM2#sociology-u14-18-q2@2: By what percentage were UK net territorial greenhouse gas emissions below 1990 levels in 2025 (provisional)? | 54 | 1 | % | DESNZ estimated 367 MtCO2e, 54% below 1990.
 M2#sociology-u14-18-q3@2: Residents accept that climate change is real but avoid talking about it and carry on as normal. Norgaard would call this… | Socially organised denial | Climate injustice | Ecological modernisation | Degrowth | Collective avoidance keeps the issue at a distance.
 TF2#sociology-u14-18-q4@2: The WMO confirmed 2024 as the warmest year on record. | true | It was about 1.55°C above the pre-industrial level.
-M3#sociology-u14-18-q5@3: Why is climate change described as a social problem? | Human activity, inequality and politics shape it | It is only a natural process | Society plays no role in it at all | Only natural scientists can study it | Social factors shape emissions and vulnerability.
+M3#sociology-u14-18-q5@3: Why is climate change described as a social problem? | Human activity, inequality and politics shape it | It is mainly a natural process of climate cycles | Society has little influence on its causes | It can be studied only by natural scientists | Social factors shape emissions and vulnerability.
 SA3#sociology-u14-18-q6@3: Evaluate sociological explanations of societies' responses to climate change. | Evidence (WMO, DESNZ); climate injustice; Giddens's paradox; Norgaard's denial; interests and politics; ecological modernisation, degrowth, just transition; judgement. | Evidence ; Injustice ; Barriers ; Responses ; Judgement
 
 ## Environmental sociology
@@ -720,9 +720,9 @@ Q: What did Bullard find? | Hazardous waste sites in the US were disproportionat
 M1#sociology-u14-19-q1@1: Reducing environmental harm through green technology while the economy grows is… | Ecological modernisation | The treadmill of production | Metabolic rift | Degrowth | Ecological modernisation combines growth with greener technology.
 M2#sociology-u14-19-q2@2: A poor neighbourhood next to a busy motorway has much higher air pollution than a wealthy suburb. This is an issue of… | Environmental justice | Ecological modernisation | Glocalisation | Cultural hybridity | Unequal exposure to harm is an environmental justice issue.
 TF2#sociology-u14-19-q3@2: Foster's concept of metabolic rift draws on Marx. | true | He used Marx's ideas about soil and natural cycles.
-M3#sociology-u14-19-q4@3: Why do critics question ecological modernisation's evidence? | Some emissions cuts reflect offshoring production | Emissions have never fallen anywhere | Technology has no effect on emissions | Economic growth always stops | Imported goods carry emissions produced elsewhere.
+M3#sociology-u14-19-q4@3: Why do critics question ecological modernisation's evidence? | Some emissions cuts reflect offshoring production | Emissions have not fallen in any rich country | Technology has had no effect on emissions | Economic growth has stopped in rich countries | Imported goods carry emissions produced elsewhere.
 SA3#sociology-u14-19-q5@3: Evaluate sociological theories of the relationship between society and the environment. | Treadmill of production; metabolic rift; ecological modernisation and offshoring; environmental justice (Bullard, Ella Adoo-Kissi-Debrah); judgement. | Critical ; Modernisation ; Justice ; Judgement
-M2#sociology-u14-19-q6@1: What does environmental justice concern? | The unequal distribution of environmental harms and benefits | Laws protecting wildlife only | The cost of renewable energy | Recycling rates in cities | Low-emitting, poorer groups often bear the greatest environmental risk.
+M2#sociology-u14-19-q6@1: What does environmental justice concern? | The unequal distribution of environmental harms and benefits | Laws protecting wildlife and natural habitats from damage | The cost of switching to renewable energy for households | The rates of recycling achieved by cities and councils | Low-emitting, poorer groups often bear the greatest environmental risk.
 
 ## Sustainable development
 LV: Intermediate · Evaluation
@@ -760,7 +760,7 @@ M1#sociology-u14-20-q1@1: The planned reduction of material consumption in rich 
 NUM2#sociology-u14-20-q2@2: How many Sustainable Development Goals did UN member states adopt in 2015? | 17 | 0 | goals | The 17 SDGs set targets for 2030.
 M2#sociology-u14-20-q3@2: A government argues it can expand the economy while cutting emissions through renewable energy. This is… | Green growth | Degrowth | Climate injustice | Metabolic rift | Combining growth with lower emissions is green growth.
 TF2#sociology-u14-20-q4@2: Degrowth advocates argue poorer countries should stop growing. | false | Both sides agree poorer countries need growth to meet basic needs.
-M3#sociology-u14-20-q5@3: Why is sustainable development criticised as vague? | Very different policies can claim the same label | It sets out one precise policy | It ignores the environment entirely | It rejects development of any kind | The broad concept allows conflicting interpretations.
+M3#sociology-u14-20-q5@3: Why is sustainable development criticised as vague? | Very different policies can claim the same label | It sets out one precise policy for all countries | It ignores the environment in favour of growth | It rejects any further economic development | The broad concept allows conflicting interpretations.
 SA3#sociology-u14-20-q6@3: Evaluate the concept of sustainable development. | Brundtland and three pillars; SDGs and progress; Paris Agreement; green growth vs degrowth (Hickel); Global South critiques; vagueness; judgement. | Definition ; SDGs ; Growth debate ; Judgement
 
 ## Consumerism and the environment
@@ -837,7 +837,7 @@ Q: What did Beck mean by "smog is democratic"? | Some risks affect rich and poor
 M1#sociology-u14-22-q1@1: Beck's term for risks returning to those who produced them is… | The boomerang effect | The space of flows | Glocalisation | Metabolic rift | Beck argued manufactured risks can rebound on the people and countries that produce them.
 M2#sociology-u14-22-q2@2: A virus spreads worldwide within weeks through air travel, and governments struggle with uncertain scientific advice. Beck would see this as… | World risk society | Cultural homogenisation | Ecological modernisation | Glocalisation | Global manufactured risk and reflexive doubt fit his thesis.
 TF2#sociology-u14-22-q3@2: Covid-19 affected all social groups in England equally. | false | In earlier waves, death rates were higher for several ethnic minority groups.
-M3#sociology-u14-22-q4@3: Why do critics say Beck underplays inequality? | Poorer people and countries face more risk | Risk affects only the very rich | All groups share risk equally | Inequality has now disappeared | Exposure and protection follow class and global position.
+M3#sociology-u14-22-q4@3: Why do critics say Beck underplays inequality? | Poorer people and countries face more risk | Risk mainly affects wealthy countries | All groups share risks fairly equally | Inequality has disappeared in risk society | Exposure and protection follow class and global position.
 SA3#sociology-u14-22-q5@3: Evaluate the usefulness of the risk society thesis for understanding global problems. | Manufactured and global risk; reflexive modernity; boomerang effect; Covid-19 case; climate injustice; novelty and inequality critiques (Mythen); judgement. | Thesis ; Distribution ; Case ; Judgement
 
 ## Modernity
@@ -878,7 +878,7 @@ Q: What are multiple modernities? | The idea that modernity takes different form
 M1#sociology-u14-23-q1@1: Trusting a pilot or doctor whose knowledge we don't share is trust in… | Expert systems | Charismatic authority | Folk devils | Traditional authority | Giddens called these expert systems, which modern life requires us to trust.
 M2#sociology-u14-23-q2@2: A person regularly rethinks their career, relationships and lifestyle using new information. Giddens would call this… | Reflexivity | Disembedding | Grobalization | Hybridity | Constantly monitoring and revising one's life in light of new knowledge is reflexivity.
 TF2#sociology-u14-23-q3@2: Giddens argued we now live in postmodernity. | false | He argued we live in late or high modernity.
-M3#sociology-u14-23-q4@3: Why do postcolonial critics challenge accounts of modernity? | They ignore colonialism and treat Europe as the model | They focus only on colonialism | They deny modernity exists | They study only non-Western societies | Bhambra argued modernity was shaped by colonial connections.
+M3#sociology-u14-23-q4@3: Why do postcolonial critics challenge accounts of modernity? | They ignore colonialism and treat Europe as the model | They focus on colonialism and ignore Europe's history | They deny that modernity ever took place in Europe | They study only non-Western societies and their cultures | Bhambra argued modernity was shaped by colonial connections.
 SA3#sociology-u14-23-q5@3: Evaluate the view that contemporary societies are best understood as late modern. | Features of modernity; Giddens (disembedding, reflexivity, expert systems); postmodern alternative; multiple modernities and postcolonial critique; judgement. | Modernity ; Late modernity ; Critiques ; Judgement
 
 ## Postmodernity
@@ -919,7 +919,7 @@ Q: How did Jameson explain postmodernism? | As the cultural logic of late capita
 M1#sociology-u14-24-q1@1: A proposed era after modernity, marked by fragmentation and media saturation, is… | Postmodernity | Late modernity | Industrial society | Feudalism | Postmodernists describe this proposed new era as postmodernity.
 M2#sociology-u14-24-q2@2: A person forms their sense of self mainly by mixing styles from music, fashion and online communities. Postmodernists would see this as… | Fragmented, consumer-based identity | Fixed class-based identity | Traditional religious authority | Mechanical solidarity | Pick-and-mix identities fit postmodern accounts.
 TF2#sociology-u14-24-q3@2: Jameson saw postmodernism as a complete break from capitalism. | false | He saw it as the cultural logic of late capitalism.
-M3#sociology-u14-24-q4@3: Why is postmodernism said to contradict itself? | Rejecting all metanarratives is itself one | It accepts every metanarrative | It contains no theory at all | It is purely empirical research | A grand claim against grand claims is self-undermining.
+M3#sociology-u14-24-q4@3: Why is postmodernism said to contradict itself? | Rejecting all metanarratives is itself one | It accepts every metanarrative as equally true | It relies on positivist scientific methods | It offers no account of society at all | A grand claim against grand claims is self-undermining.
 SA3#sociology-u14-24-q5@3: Evaluate the claim that we live in a postmodern society. | Features; Lyotard; Baudrillard and hyperreality; Jameson and Harvey; continuing class, gender and ethnicity; late modernity alternative; judgement. | Features ; Thinkers ; Critiques ; Judgement
 
 ## Social transformation
@@ -957,9 +957,9 @@ SRC: Sztompka P., The Sociology of Social Change, Blackwell | secondary | 1993
 Q: What is Polanyi's double movement? | Market expansion provokes society to demand protection, such as welfare and labour laws.
 Q: How do evolutionary theories explain social change? | Societies become more complex and differentiated over time.
 M1#sociology-u14-25-q1@1: The theory that change is driven by class struggle is… | Conflict theory | Evolutionary theory | Cyclical theory | Glocalisation | Marx saw class struggle as the engine of change.
-M2#sociology-u14-25-q2@2: After rapid market liberalisation causes insecurity, voters demand stronger labour protections. Polanyi would call this… | The double movement | Disembedding | Grobalization | Hyperreality | Society pushes back against market expansion.
+M2#sociology-u14-25-q2@2: After rapid market liberalisation causes insecurity, voters demand stronger labour protections. Polanyi would call this… | The double movement | Disembedding of the market | Creative destruction | Fictitious commodities | Society pushes back against market expansion.
 TF2#sociology-u14-25-q3@2: Evolutionary theories of change imply that societies become more complex over time. | true | Spencer and Parsons stressed growing differentiation.
-M3#sociology-u14-25-q4@3: Why do most sociologists combine several theories of change? | No single theory explains every driver of change | One theory explains everything | Social change never happens | The theories never disagree | Combining approaches captures different drivers.
+M3#sociology-u14-25-q4@3: Why do most sociologists combine several theories of change? | No single theory explains every driver of change | One theory explains all the main drivers of change | Theories of change cannot be tested against evidence | The main theories of change all agree with each other | Combining approaches captures different drivers.
 SA3#sociology-u14-25-q5@3: Evaluate sociological explanations of social transformation. | Evolutionary, conflict, Weberian and cyclical theories; drivers (technology, economy, ideas, movements, crises); Polanyi; strengths and limits; judgement. | Theories ; Drivers ; Polanyi ; Judgement
 
 ## Future societies
@@ -999,8 +999,8 @@ SRC: Baiocchi G., Militants and Citizens: The Politics of Participatory Democrac
 Q: Why do futures researchers use scenarios rather than predictions? | The future is uncertain, so they explore several plausible futures.
 Q: What are real utopias, according to Wright? | Practical institutions that point towards more democratic and equal societies.
 M1#sociology-u14-26-q1@1: Residents deciding how part of a city budget is spent is… | Participatory budgeting | Means-testing | Glocalisation | Collective bargaining | Porto Alegre pioneered participatory budgeting.
-M2#sociology-u14-26-q2@2: A city government sets out three plausible futures for transport by 2050 to plan flexibly. This uses… | Scenario planning | Prediction | Hyperreality | Grobalization | Exploring several plausible futures is scenario planning.
+M2#sociology-u14-26-q2@2: A city government sets out three plausible futures for transport by 2050 to plan flexibly. This uses… | Scenario planning | Trend extrapolation | Forecast modelling | Delphi consensus | Exploring several plausible futures is scenario planning.
 TF2#sociology-u14-26-q3@2: Urry argued powerful actors help shape which futures become likely. | true | He stressed that futures are made, not just forecast.
-M3#sociology-u14-26-q4@3: Why do sociologists reject technological determinism about the future? | Social action, politics and values shape outcomes | Technology alone decides everything | The future is already fixed | People have no influence at all | Choices shape which possibilities become real.
+M3#sociology-u14-26-q4@3: Why do sociologists reject technological determinism about the future? | Social action, politics and values shape outcomes | Technology alone decides future outcomes | The future is already fixed by the economy | People have little influence over change | Choices shape which possibilities become real.
 SA3#sociology-u14-26-q5@3: Evaluate how sociology can help us understand future societies. | Trends; scenarios and futures studies; Urry; Wright's real utopias and participatory budgeting; failed predictions; agency and politics; judgement. | Trends ; Methods ; Alternatives ; Judgement
 `;
