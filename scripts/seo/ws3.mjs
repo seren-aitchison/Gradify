@@ -85,7 +85,7 @@ function dissertation() {
   const f = faq(qs);
   return {
     path: "postgradify/dissertation/index.html", title: "How to Write a Dissertation: Structure, Chapters and Word Counts", updated: U,
-    description: "How to write a dissertation: the structure chapter by chapter, word counts for each, the proposal, methodology and acknowledgements, and a plan from question to submission.",
+    description: "How to write a dissertation: the structure chapter by chapter with word counts, the proposal, methodology and acknowledgements, and a plan to submission.",
     crumbs: [["PostGradify", "postgradify/"], ["How to write a dissertation", "postgradify/dissertation/"]],
     body: `<h1>How to write a dissertation</h1>
     <p class="answer">Start with a focused question, then plan the chapters around it: introduction, literature review, methodology, results, discussion and conclusion, each with its own word budget. Write the methodology and results while the work is fresh, the introduction and abstract last, and leave at least a week to edit.</p>
@@ -227,7 +227,7 @@ function sqe() {
     <p>SQE1's single-best-answer questions reward knowing the rules well enough to apply them to a scenario quickly. Test yourself on short scenarios rather than rereading, and space your review over months. <a href="/lawgradify/">LawGradify</a> has free notes, flashcards and single-best-answer practice mapped to the structure of SQE1 and SQE2; it hasn't yet been checked against the SRA's published specification, so use the SRA's assessment specification to confirm what's tested.</p>
     ${f.html}
     ${sources(SQE_SOURCES)}
-    ${related("Law revision", [["lawgradify/", "LawGradify", "free law notes and practice"], ["questions/law/", "Law practice questions", "with answers"], ["harvard-referencing/", "Harvard referencing", "for law essays, check if your school uses OSCOLA"]])}`,
+    ${related("Law revision", [["lawgradify/", "LawGradify", "free law notes and practice"], ["questions/law/", "Law practice questions", "with answers"], ["harvard-referencing/", "Harvard referencing", "for law essays, check if your school uses OSCOLA"], ["notes-to-flashcards/", "Notes to flashcards", "turn your own SQE notes into cards checked against them"], ["pdf-to-flashcards/", "PDF to flashcards", "from a prep-course PDF with selectable text"], ["exam-boards/", "Exam boards and qualifications", "every qualification Gradify covers"]])}`,
     schema: [article("The SQE explained", "SQE1 and SQE2: format, fees, dates, pass rates and the LPC transition, sourced from the SRA."), f.schema],
   };
 }
@@ -254,7 +254,7 @@ function nmcCode() {
   ];
   return {
     path: "nursegradify/nmc-code/index.html", title: "The NMC Code: Four Themes Explained, and Revalidation", updated: U,
-    description: "The NMC Code for nurses, midwives and nursing associates: the four themes explained, how the Code is used in practice and placements, and what NMC revalidation needs.",
+    description: "The NMC Code for nurses, midwives and nursing associates: the four themes explained, using the Code in practice and on placement, and NMC revalidation.",
     crumbs: [["NurseGradify", "nursegradify/"], ["The NMC Code", "nursegradify/nmc-code/"]],
     body: `<h1>The NMC Code explained</h1>
     <p class="answer">The Code is the Nursing and Midwifery Council's professional standards for every nurse, midwife and nursing associate on the UK register. It's built on four themes: prioritise people, practise effectively, preserve safety, and promote professionalism and trust. Registrants must keep to it, show how they do when they revalidate every three years, and can be investigated if they don't.</p>

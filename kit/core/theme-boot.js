@@ -150,6 +150,8 @@ document.addEventListener("click", function (e) {
 (function () {
   var src = (document.currentScript && document.currentScript.src) || "";
   if (!src || !("noModule" in HTMLScriptElement.prototype)) return;
+  // none below 1100px wide (MIN_WIDTH in motifs.js): no gutters to put them in, so nothing to download or measure
+  if (window.matchMedia && matchMedia("(max-width: 1099px)").matches) return;
   var go = function () { import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/motifs.js")).then(function (m) { m.mountMotifs(); }).catch(function () { /* the plain page is fine */ }); };
   var later = function () { "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2000 }) : setTimeout(go, 400); };
   if (document.readyState === "complete") later(); else addEventListener("load", later);

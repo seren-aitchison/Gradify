@@ -236,6 +236,7 @@ function aiWidget() {
     <h2 id="w-ai" class="widget-title">${icon("sparkles")} Gradify AI</h2>
     <p class="small muted" data-ai-body>Coming soon: reads messy notes, diagrams and scans, writes explain-and-apply questions, and tutors you inside every course.</p>
     <a class="cp-pill" href="#/ai">Open Gradify AI</a>
+    <a class="small" href="/privacy.html#ai">How Gradify uses AI</a>
   </article>`;
 }
 

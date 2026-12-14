@@ -7,11 +7,23 @@
 // Each has a "test yourself" set (visible, and as Quiz schema) and links to the calculators that use it.
 import { readFileSync } from "node:fs";
 import { faq, esc, ORG, flashcardQuiz, related } from "./shell.mjs";
+import { actionCard } from "../../kit/core/action-card.js";
 
 const UPDATED = "2026-12-07";
 const DATA = JSON.parse(readFileSync(new URL("../../data/reference/elements.json", import.meta.url), "utf8"));
 export const ELEMENTS = DATA.elements;
 const article = (headline, description) => ({ "@type": "Article", headline, description, author: ORG, publisher: ORG, dateModified: UPDATED, inLanguage: "en-GB" });
+// the lesson that teaches each table (checked against the course data in tests/seo-tools.test.mjs), shown after the
+// self-test, and the closing box that sends a reader on to exam-style questions in the same course
+export const REF_LESSONS = {
+  "periodic-table": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u03", "Periodic Table and Periodicity"], lesson: ["u03-01", "Development of the periodic table"] },
+  "unit-circle": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u06", "Trigonometry"], lesson: ["u06-07", "Unit Circle"] },
+  "z-table": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u12", "Probability"], lesson: ["u12-31", "Standard Normal Distribution"] },
+};
+const refLesson = (k) => { const L = REF_LESSONS[k]; return actionCard({ kicker: "Learn it properly", title: `${L.lesson[1]}: a free ${L.course.toLowerCase()} lesson`, why: "Step by step, with practice questions and flashcards as you go. No account needed.", art: false, cls: "compact",
+  actions: [{ label: "Start the lesson", icon: "book", href: `${L.page}#/lesson/${L.lesson[0]}`, attrs: 'data-cta="ref-lesson"' }, { label: `Revise ${L.unit[1]}`, icon: "layers", href: `/topics/${L.slug}/${L.unit[0]}/`, soft: true, attrs: 'data-cta="ref-topic"' }] }); };
+const refNext = (k) => { const L = REF_LESSONS[k]; return { title: `Exam-style ${L.course.toLowerCase()} questions, with answers`, why: "Use the table the way the exam asks you to, then check your working against the answer. Free.",
+  actions: [{ label: `${L.course} practice questions`, icon: "target", href: `/questions/${L.slug}/`, attrs: 'data-cta="ref-questions"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true }] }; };
 export const selfTest = (cards) => `<h2 id="test">Test yourself</h2><p>Say the answer out loud, then open the card to check.</p>
     <div class="selftest">${cards.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</div>
     <p>Want these spaced out over the next few weeks? <a href="/pdf-to-flashcards/">Turn this page into flashcards</a>, free.</p>`;
@@ -42,7 +54,7 @@ function periodicTable() {
       <div class="pt-scroll" role="region" aria-label="Periodic table" tabindex="0"><div class="pt">${ELEMENTS.map(cell).join("")}</div></div>
       <p class="pt-note">La and Ac sit in group 3; the lanthanides (Ce–Lu) and actinides (Th–Lr) are the two rows underneath. The number under each symbol is the relative atomic mass; elements with no stable isotopes have none.</p>
       <div class="pt-detail" role="status" aria-live="polite"><p>Tap or select an element to see its details here.</p></div>
-    </div>
+    </div>${refLesson("periodic-table")}
     <h2>Every element</h2>
     <div class="table-wrap" role="region" aria-label="All 118 elements" tabindex="0"><table class="data-table pt-list"><caption>The 118 elements in order of atomic number</caption><thead><tr><th scope="col">Z</th><th scope="col">Element</th><th scope="col">Symbol</th><th scope="col">Relative atomic mass</th><th scope="col">Group</th><th scope="col">Period</th><th scope="col">Category</th><th scope="col">State at 20 °C</th><th scope="col">Electron configuration</th></tr></thead><tbody>${rows}</tbody></table></div>
     ${selfTest(cards)}
@@ -52,7 +64,7 @@ function periodicTable() {
     <h2>Sources</h2>
     <p>Atomic weights and names: <a href="https://ciaaw.org/abridged-atomic-weights.htm" rel="noopener">CIAAW, Abridged Standard Atomic Weights 2024</a>. Categories, states and electron configurations: <a href="https://pubchem.ncbi.nlm.nih.gov/periodic-table/" rel="noopener">PubChem Periodic Table</a>. Properties of the heaviest elements are predicted, not measured. Checked 7 December 2026.</p>
     ${related("More reference pages", [["reference/unit-circle/", "Unit circle", "Exact sin, cos and tan values"], ["reference/z-table/", "Z table", "Standard normal probabilities"], ["gcse/chemistry/", "GCSE chemistry", "Specifications and 2027 exam dates"], ["a-level/chemistry/", "A level chemistry", "Specifications and 2027 exam dates"]])}`;
-  return { path: "reference/periodic-table/index.html", title: "Periodic Table With Atomic Masses (Interactive, Printable)", description: "Interactive periodic table of all 118 elements with relative atomic masses (IUPAC 2024), groups, states and electron configurations. Free and printable.",
+  return { cta: refNext("periodic-table"), path: "reference/periodic-table/index.html", title: "Periodic Table With Atomic Masses (Interactive, Printable)", description: "Interactive periodic table of all 118 elements with relative atomic masses (IUPAC 2024), groups, states and electron configurations. Free and printable.",
     crumbs: [["Reference", "reference/"], ["Periodic table", "reference/periodic-table/"]], updated: UPDATED, body,
     schema: [article("Periodic table of elements", "All 118 elements with relative atomic masses."), f.schema, flashcardQuiz("Element symbols and groups", "Periodic table", cards, "GCSE")] };
 }
@@ -94,11 +106,11 @@ function unitCircle() {
     <ul><li>For 0°, 30°, 45°, 60°, 90°, sin is √0/2, √1/2, √2/2, √3/2, √4/2: that's 0, 1/2, √2/2, √3/2, 1. Cos is the same list backwards.</li>
     <li>Every other angle is a reflection of one of these. Find the reference angle (the acute angle to the x-axis), take its value, and give it the sign for that quadrant.</li>
     <li>1/√3 and √3/3 are the same number; your exam board may accept either.</li></ul>
-    ${selfTest(cards)}
+    ${selfTest(cards)}${refLesson("unit-circle")}
     <p>Related: <a href="/a-level/maths/formulae/">A level maths formulae to learn</a> · <a href="/tools/unit-converter/">unit converter</a></p>
     ${f.html}
     ${related("More reference pages", [["reference/z-table/", "Z table", "Standard normal probabilities"], ["reference/multiplication-chart/", "Multiplication chart", "12 × 12, printable"], ["a-level/maths/", "A level maths", "Specifications and 2027 exam dates"], ["gcse/maths/", "GCSE maths", "Specifications and 2027 exam dates"]])}`;
-  return { path: "reference/unit-circle/index.html", title: "Unit Circle: Exact Values of Sin, Cos and Tan (With Radians)", description: "The unit circle with exact sin, cos and tan values for every standard angle in degrees and radians, an interactive angle explorer and quick self-test.",
+  return { cta: refNext("unit-circle"), path: "reference/unit-circle/index.html", title: "Unit Circle: Exact Values of Sin, Cos and Tan (With Radians)", description: "The unit circle with exact sin, cos and tan values for every standard angle in degrees and radians, an interactive angle explorer and quick self-test.",
     crumbs: [["Reference", "reference/"], ["Unit circle", "reference/unit-circle/"]], updated: UPDATED, body,
     schema: [article("Unit circle exact values", "Exact sin, cos and tan for standard angles."), f.schema, flashcardQuiz("Unit circle exact values", "Trigonometry", cards, "GCSE")] };
 }
@@ -137,11 +149,11 @@ function zPage() {
     <div class="table-wrap" role="region" aria-label="Critical values" tabindex="0"><table class="data-table"><thead><tr><th scope="col">Confidence</th><th scope="col">Two-tailed significance</th><th scope="col">z</th></tr></thead><tbody><tr><th scope="row">90%</th><td>10%</td><td>1.645</td></tr><tr><th scope="row">95%</th><td>5%</td><td>1.960</td></tr><tr><th scope="row">98%</th><td>2%</td><td>2.326</td></tr><tr><th scope="row">99%</th><td>1%</td><td>2.576</td></tr></tbody></table></div>
     <h2>Positive z table</h2><div class="table-wrap" role="region" aria-label="Positive z table" tabindex="0">${zTable(1)}</div>
     <h2>Negative z table</h2><div class="table-wrap" role="region" aria-label="Negative z table" tabindex="0">${zTable(-1)}</div>
-    ${selfTest(cards)}
+    ${selfTest(cards)}${refLesson("z-table")}
     <p>Related: <a href="/tools/standard-deviation-calculator/">standard deviation calculator</a> · <a href="/tools/chi-squared-calculator/">chi-squared calculator</a> · <a href="/a-level/maths/formulae/">A level maths formulae</a></p>
     ${f.html}
     ${related("More reference pages", [["reference/unit-circle/", "Unit circle", "Exact sin, cos and tan values"], ["reference/periodic-table/", "Periodic table", "118 elements with atomic masses"], ["a-level/maths/", "A level maths", "Specifications and 2027 exam dates"], ["a-level/psychology/", "A level psychology", "Specifications and 2027 exam dates"]])}`;
-  return { path: "reference/z-table/index.html", title: "Z Table (Standard Normal Table): Positive and Negative", description: "Free z table of standard normal probabilities P(Z < z) for z from −3.49 to 3.49, with critical values, a z and probability calculator and worked examples.",
+  return { cta: refNext("z-table"), path: "reference/z-table/index.html", title: "Z Table (Standard Normal Table): Positive and Negative", description: "Free z table of standard normal probabilities P(Z < z) for z from −3.49 to 3.49, with critical values, a z and probability calculator and worked examples.",
     crumbs: [["Reference", "reference/"], ["Z table", "reference/z-table/"]], updated: UPDATED, body,
     schema: [article("Z table", "Standard normal cumulative probabilities."), f.schema, flashcardQuiz("Z table values", "Normal distribution", cards, "A level")] };
 }

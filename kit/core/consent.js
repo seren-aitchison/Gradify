@@ -163,7 +163,11 @@
   function style() { if (document.getElementById("gc-style")) return; var s = document.createElement("style"); s.id = "gc-style"; s.textContent = CSS; document.head.appendChild(s); }
   var POLICY = "/privacy.html#analytics";
   var banner = null;
-  function closeBanner() { if (banner) { banner.remove(); banner = null; } }
+  // while the banner shows, its height is published as --gc-h so fixed bars at the bottom (the app's Continue bar) sit
+  // above it instead of under it
+  var sizer = null;
+  function setGap(px) { if (px) document.documentElement.style.setProperty("--gc-h", px + "px"); else document.documentElement.style.removeProperty("--gc-h"); }
+  function closeBanner() { if (banner) { banner.remove(); banner = null; } if (sizer) { sizer.disconnect(); sizer = null; } setGap(0); }
   function showBanner() {
     var p = prefs();
     if (banner || blocked() || (p.analytics !== null && p.ads !== null) || !document.body) return;
@@ -178,6 +182,8 @@
       if (a === "accept") accept(); else if (a === "reject") reject(); else open(b);
     });
     document.body.appendChild(banner);
+    setGap(banner.offsetHeight);
+    if (window.ResizeObserver) { sizer = new ResizeObserver(function () { if (banner) setGap(banner.offsetHeight); }); sizer.observe(banner); }
   }
 
   var REASONS = {

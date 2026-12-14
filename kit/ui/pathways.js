@@ -45,7 +45,7 @@ export function parseRoute(hash) {
 export function hrefOf(n, trail = []) {
   if (!n) return "#/pathways";
   // a site isn't a pathways page: it opens the site itself, as Explore's site cards do
-  if (n.kind === "site") { const site = GROUPS.flatMap((x) => x.items).find((x) => x.n === n.name); return site ? pathOf(site) : "/#find"; }
+  if (n.kind === "site") { const site = GROUPS.flatMap((x) => x.items).find((x) => x.n === n.name); return site ? pathOf(site) : "/explore.html#/sites"; }
   const path = n.kind === "topic" ? `topic/${n.key}` : n.kind === "course" ? `course/${n.key}` : `${n.kind}/${n.key}`;
   const t = trail.filter((x) => x !== n.id).slice(-3);
   return `#/${path}${t.length ? `?from=${t.join(",")}` : ""}`;

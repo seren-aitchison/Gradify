@@ -12,9 +12,9 @@ const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000
 const now = () => new Date().toISOString();
 export const cloudConfigured = () => Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
 
-// The Supabase client (213 KB) is only needed by someone who's signed in. The app pages load it with a <script> tag
-// (signing in happens there); every other page loads it here, on demand, when this browser holds a sign-in or has
-// just come back from one, so a signed-out visitor never downloads it and the page doesn't wait for it. (The service
+// The Supabase client (213 KB) is only needed by someone who's signed in. Every page loads it here, on demand, when this
+// browser holds a sign-in or has just come back from one, or (create({ load: true })) when someone starts signing in, so
+// a signed-out visitor never downloads it and the first screen doesn't wait for it. (The service
 // worker doesn't fetch it at install either: it joins the offline cache later, or the first time a page uses it.)
 const SUPABASE_JS = new URL("../vendor/supabase/supabase.js", import.meta.url).href;
 let supabaseLoading = null;
@@ -147,9 +147,9 @@ export class CloudStore {
     return p.then(copy);
   }
   fresh() { this._shared.clear(); this._cp = null; }
-  static async create() {
+  static async create({ load = false } = {}) {
     if (!cloudConfigured()) return null;
-    if (!window.supabase && !(hasStoredSession() || authReturn())) return null;   // signed out: this device's store
+    if (!load && !window.supabase && !(hasStoredSession() || authReturn())) return null;   // signed out: this device's store
     if (!(await loadSupabase())) return null;
     // once Pro is on sale, every request says which study device it's from (Free studies on one: kit/data/plan.js)
     const device = PLUS_ON_SALE ? deviceId() : null;

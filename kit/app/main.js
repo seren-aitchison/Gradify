@@ -14,27 +14,15 @@ import { claimIfReferred, myCode, myStats, myProgress, linkFor, REWARDS_ON } fro
 const progressLine = (p) => (p ? `${Math.min(p.my_packs, p.needed)} of ${p.needed} checked packs done${p.friends_joined ? ` · ${p.friends_met} of ${p.friends_joined} friends there too` : ""}.` : null);
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
-import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
 import { todayOffer, offerHtml, wireOffer as wireIntelOffer, insightFor, wireInsight } from "./state-views.js";
 import { todaySignals, signalsHtml, oneThingHtml, microGoalHtml, wireSignals } from "./signals-views.js";
 import { framing } from "../intel/goals.js";
-import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
-import { renderQualifications, renderChapter, renderBring } from "./record-views.js";
-import { renderRequest } from "./request-views.js";
-import { renderWork } from "./work-views.js";
-import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
-import { renderPrint } from "./print-views.js";
-import { renderStudio, renderVision, firstMinute } from "./studio-views.js";
-import { renderCareer } from "./career-views.js";
-import { renderExchange } from "./exchange-views.js";
 import { LOCAL_EXCHANGE } from "../../gradify.config.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
-import { SAMPLE, readFile } from "../notes/studio.js";
-import { renderJot, jotStripHtml, wireJotStrip, takePackDraft, exportJots, clearJots } from "../notes/jot.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
 import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
 import { retireOffer } from "../data/offer.js";
@@ -51,7 +39,6 @@ const SITE = currentSite();
 // the Pro launch offer is retired (P06, no blanket discounts): clear any copy this browser kept (kit/data/offer.js)
 retireOffer();
 trackView(SITE || "Gradify app");
-import { generate, regenerateCard, generateQuestions } from "../notes/engine.js";
 import { reviewCard } from "../notes/pack.js";
 import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
 import { focusFromProfiles } from "../learning/focus.js";
@@ -62,7 +49,48 @@ import { topicProfiles, practiceOrder, LEVELS } from "../learning/mastery.js";
 import { sixHtml, calibrationHtml, HOW } from "../learning/mastery-view.js";
 import { levelOf as gameLevelOf } from "../game/engine.js";
 import { loadLearner, COURSES, LIVE_COURSES, leafKind } from "../learning/learner-data.js";
-import { mountJourney, journeySummary } from "../game/journey.js";
+// Screens the first one never needs load when they're opened, not before the app draws: each name below stands in
+// for the module's own export and loads the module on its first call (every one is a route renderer, awaited by
+// route(), whose error state covers a failed load, or a call whose result isn't used)
+// Today's dashboard, the plan, intelligence, support and quick-note views are not needed for the welcome (most
+// visitors' first screen on a phone), so they load once it's on screen: route() and model() wait for them before
+// anything that uses them, and they're fetched in the background as soon as the first screen has drawn.
+let spineContext, updateFab, renderCards, renderWallet, compassCardHtml, renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound, renderJot, jotStripHtml, wireJotStrip, takePackDraft, exportJots, clearJots, runAutopilot, briefingHtml, catchUpHtml, opportunitiesWidget, tellHtml, wireTell, decomposeHtml, wireDecompose, wireAutopilot, modesHtml, boardHtml, wireBoard, DEFAULT_WIDGETS, renderAcademic, academicPanelHtml, wireAcademicPanel, calendarPanelHtml, wireCalendar, intelStripHtml, nextHtml, upcomingHtml, rescheduleHtml, forecastWidget, askWidget, conceptPileWidget, wireIntel, applyMoves, renderIntelPage, renderKnowledgePage, renderRevisePage, askHtml, wireAsk, smartPlanHtml, wireSmartPlan, planWeek;
+let viewsP = null;
+function loadViews() {
+  return (viewsP ||= Promise.all([import("./cards-view.js"), import("./support-views.js"), import("../notes/jot.js"), import("./autopilot-views.js"), import("./widgets.js"), import("./academic-views.js"), import("./intel-views.js")]).then(([m0, m1, m2, m3, m4, m5, m6]) => {
+    ({ spineContext, updateFab, renderCards, renderWallet, compassCardHtml } = m0);
+    ({ renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } = m1);
+    ({ renderJot, jotStripHtml, wireJotStrip, takePackDraft, exportJots, clearJots } = m2);
+    ({ runAutopilot, briefingHtml, catchUpHtml, opportunitiesWidget, tellHtml, wireTell, decomposeHtml, wireDecompose, wireAutopilot, modesHtml } = m3);
+    ({ boardHtml, wireBoard, DEFAULT_WIDGETS } = m4);
+    ({ renderAcademic, academicPanelHtml, wireAcademicPanel } = m5);
+    ({ calendarPanelHtml, wireCalendar, intelStripHtml, nextHtml, upcomingHtml, rescheduleHtml, forecastWidget, askWidget, conceptPileWidget, wireIntel, applyMoves, renderIntelPage, renderKnowledgePage, renderRevisePage, askHtml, wireAsk, smartPlanHtml, wireSmartPlan, planWeek } = m6);
+  }).catch((e) => { viewsP = null; throw e; }));
+}
+function lazyModule(load, names) {
+  let p = null;
+  const get = () => (p ||= load().catch((e) => { p = null; throw e; }));
+  return Object.fromEntries(names.map((n) => [n, (...a) => get().then((m) => m[n](...a))]));
+}
+const { renderQualifications, renderChapter, renderBring } = lazyModule(() => import("./record-views.js"), ["renderQualifications", "renderChapter", "renderBring"]);
+const { renderRequest } = lazyModule(() => import("./request-views.js"), ["renderRequest"]);
+const { renderWork } = lazyModule(() => import("./work-views.js"), ["renderWork"]);
+const { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } = lazyModule(() => import("./social-views.js"), ["renderSocial", "renderId", "renderConnect", "renderPeople", "renderCircles", "renderProofOfDay", "renderSwipe"]);
+const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPrint"]);
+const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
+const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
+const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
+const { renderCollections, tagDialog } = lazyModule(() => import("./collections-view.js"), ["renderCollections", "tagDialog"]);
+const { renderHistory } = lazyModule(() => import("./history-view.js"), ["renderHistory"]);
+// the journey (and through it the year-in-dots view and Life OS, about 300 KB) loads when a screen first needs it,
+// not before the first screen draws: both calls already return promises
+const studioModule = () => import("../notes/studio.js");
+const { readFile } = lazyModule(studioModule, ["readFile"]);
+const { generate, regenerateCard, generateQuestions } = lazyModule(() => import("../notes/engine.js"), ["generate", "regenerateCard", "generateQuestions"]);
+const journeyModule = () => import("../game/journey.js");
+const mountJourney = (...a) => journeyModule().then((m) => m.mountJourney(...a));
+const journeySummary = (...a) => journeyModule().then((m) => m.journeySummary(...a));
 import { momentum } from "../game/self.js";
 import { AREAS, METRICS, PERIODS, HABIT_MODES, validateGoal, goalProgress, focusGoals } from "../learning/goals.js";
 import { goalData } from "../learning/goal-data.js";
@@ -74,11 +102,9 @@ import { complete } from "../core/complete.js";
 import { offerInstall, countVisit } from "../core/install.js";
 import { loadModel } from "../intel/model.js";
 import { intelOf } from "../intel/schedule.js";
-import { runAutopilot, briefingHtml, catchUpHtml, opportunitiesWidget, tellHtml, wireTell, decomposeHtml, wireDecompose, wireAutopilot, modesHtml } from "./autopilot-views.js";
 import { modeOf } from "../intel/autopilot.js";
 import { record, answerEvent, forgotEvent, stageEvents } from "../intel/ledger.js";
 import { learnerMemory } from "../intel/memory.js";
-import { boardHtml, wireBoard, DEFAULT_WIDGETS } from "./widgets.js";
 import { notifyPanelHtml, wireNotify, notifyAskHtml, wireNotifyAsk, startReminders } from "./notify-views.js";
 import { mountIntel3 } from "./intel3-views.js";
 import { plannerHtml, wirePlanner, renderSession, sessionPill } from "./session-views.js";
@@ -86,9 +112,7 @@ import { consent, consentPanelHtml, wireConsent } from "../data/outcomes.js";
 import { orderCards } from "../intel/order.js";
 import { weightedGraph, usable } from "../intel/graph.js";
 import { dependencyGraph } from "../intel/debt.js";
-import { renderAcademic, academicPanelHtml, wireAcademicPanel } from "./academic-views.js";
 import { renderMy, MY_CHILD } from "./my-views.js";
-import { calendarPanelHtml, wireCalendar, intelStripHtml, nextHtml, upcomingHtml, rescheduleHtml, forecastWidget, askWidget, conceptPileWidget, wireIntel, applyMoves, renderIntelPage, renderKnowledgePage, renderRevisePage, askHtml, wireAsk, smartPlanHtml, wireSmartPlan, planWeek } from "./intel-views.js";
 
 const $ = (s, el = document) => el.querySelector(s);
 import { esc } from "../core/text.js";
@@ -98,7 +122,6 @@ import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
 import { LIFE_SCREENS } from "./life-routes.js";
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
-import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
 import { clearSearchMemory } from "../search/memory.js";
@@ -120,7 +143,6 @@ import { pickUp, switchTo, workspace } from "../ui/workspace.js";
 import { thisDevice } from "../ui/responsive.js";
 import { continueItems, continueHtml } from "./continue-view.js";
 import { myCourses } from "../ui/global-nav.js";
-import { renderHistory } from "./history-view.js";
 import { confirmDestructive } from "../ui/overlay.js";
 const DAY = 864e5;
 const dayKey = (d) => { const x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
@@ -285,6 +307,17 @@ const SECTION_TABS = {
   ai: [["ask", "Ask Gradify", ".i-ask"], ["features", "Gradify AI", ".ai-allow, .ai-tools, .ai-route > p.sub:last-child"]],
 };
 const activeTab = new Map();
+// Phones put a section's tabs on a second row of the top bar. tabify() can only run once the screen has drawn (the
+// tabs depend on which panes it has), so a bar that grew then would push the page down after it was painted (layout
+// shift). Instead the row is reserved as the opening starts, for screens expected to have tabs, and kept for that
+// opening whatever tabify finds; a screen that turned out to have none isn't reserved the next time.
+const tablessScreens = new Set();
+function reserveTabRow(name) {
+  document.querySelector(".app-bar")?.classList.toggle("tabs-due", !!SECTION_TABS[name] && !tablessScreens.has(name));
+}
+// on arrival too, in the same task that builds the shell (mountAppNav, above), so the breadcrumbs and the section's
+// screens are first painted below the reserved row rather than moved down when route() runs
+reserveTabRow((location.hash.replace(/^#\/?/, "").split("?")[0] || "today").split("/")[0]);
 function tabify(name) {
   const bar = document.querySelector(".app-nav");
   const tabs = SECTION_TABS[name], root = view.querySelector(":scope > section") || view;
@@ -299,7 +332,8 @@ function tabify(name) {
   };
   const kids = [...root.children].map((el) => ({ el, pane: paneOf(el) }));
   const present = ids.filter((id) => kids.some((k) => k.pane === id));
-  if (present.length < 2) { if (bar) bar.innerHTML = `<span class="tab-title">${esc(label)}</span>`; return; }
+  if (present.length < 2) { tablessScreens.add(name); if (bar) { bar.removeAttribute("role"); bar.innerHTML = `<span class="tab-title">${esc(label)}</span>`; } return; }
+  tablessScreens.delete(name);
   let cur = activeTab.get(name);
   if (!present.includes(cur)) cur = present[0];
   const show = (id) => {
@@ -319,6 +353,7 @@ function tabify(name) {
 // ---------- Gradify Intelligence: one model for every screen ----------
 // In "auto" mode, missed Gradify blocks are moved first (once per visit to a screen), then the model is rebuilt.
 async function model({ autoMove = true } = {}) {
+  await loadViews();
   const L = await learnerAcross().catch(() => null);
   const courseNext = (L?.next || []).filter((x) => x.site);
   let m = await loadModel(store, profile, { courseNext, courses: L?.courses || [] });
@@ -406,20 +441,40 @@ async function route() {
   // Back from a sign-in link made on the welcome's account screen, they carry on where they were.
   if (!location.hash.replace(/^#\/?/, "")) { const back = welcomeResume(); if (back) { location.replace(back); return; } }
   if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace(SITE || welcomeVariant() === "notes-first" ? "#/new" : "#/welcome/1"); return; }
+  // app.html guessed before the first paint whether set-up or the welcome opens (html.onb hides the bars): any other
+  // screen shows them
+  if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
   const seq = ++routeSeq;
   studySession?.abort();   // a study session stops answering the keyboard as soon as another opening starts
+  reserveTabRow(name);
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
-  try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) {
+  // the section's tabs (hiding the panes not shown) as soon as the screen writes its page, not once it has finished:
+  // many screens draw, then await more (Plan's calendar), and the browser paints in between, so panes hidden only at
+  // the end would pull everything below them up after the first paint (layout shift). A MutationObserver's callback
+  // runs before the next paint. tabify runs again at the end, for panes that arrived later.
+  const early = new MutationObserver(() => {
+    if (seq !== routeSeq) { early.disconnect(); return; }
+    if (view.querySelector(":scope > .loading")) return;
+    early.disconnect(); tabify(name);
+  });
+  early.observe(view, { childList: true });
+  try {
+    if (name !== "welcome" && name !== "start") await loadViews();
+    await (routes[name] || renderToday)(arg, more, routeStage);
+  } catch (e) {
     if (seq !== routeSeq) return; console.error(e);
     // the same error state as every tool: what went wrong, and Try again (this screen once more) or back to Today
     view.innerHTML = errorState({ what: `${screenLabel(name) || "This screen"} didn't load`, why: /fetch|network|load failed|import/i.test(String(e?.message)) ? "Gradify couldn't reach it just now: check your connection." : e?.message || "", back: name === "today" ? null : { label: "Back to Today", href: "#/today" } });
     wireEmpty(view, [{ run: () => route() }]);
   }
+  early.disconnect();
   if (seq !== routeSeq) return;
+  // the first screen has drawn: fetch the rest of the views quietly, so the next screen opens without a wait
+  if (!viewsP) (globalThis.requestIdleCallback || setTimeout)(() => loadViews().catch(() => {}));
   decorate(view);
   tabify(name);
   appNav.arrived(name);
@@ -714,7 +769,7 @@ async function renderNew(arg) {
     <h1>Bring your notes</h1>
     <p class="sub"><b>Checked, not generated.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
-    <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
+    <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
       <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF, PowerPoint or text file</span></b><em>PDF, PowerPoint (.pptx), .txt or .md · one lecture or topic works best</em></span></label>
@@ -749,7 +804,7 @@ async function renderNew(arg) {
   drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
   drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); take(e.dataTransfer.files[0]); });
-  $("#sample").addEventListener("click", () => { $("#text").value = SAMPLE; $("#title").value = "Cardiac cycle"; status.textContent = "Sample notes added. Press “Make my study pack”."; });
+  $("#sample").addEventListener("click", async () => { $("#text").value = (await studioModule()).SAMPLE; $("#title").value = "Cardiac cycle"; status.textContent = "Sample notes added. Press “Make my study pack”."; });
   if (arg === "sample") $("#sample").click();
   // the sample, from the top of the page: fill it in and make the pack straight away
   view.querySelector("[data-sample-top]")?.addEventListener("click", () => { $("#sample").click(); $("#upload").requestSubmit(); });
@@ -1158,7 +1213,7 @@ async function renderNotes(view = routeStage) {   // this screen's own view: sta
     const head = document.createElement("div"); head.className = "gx-ms-head"; grid.before(head);
     mountMultiSelect(grid, { item: ".doc", key: (el) => el.dataset.doc, name: (el) => el.querySelector("b")?.textContent || "", toggleHost: head, actions: [
       { id: "save", label: "Save to a folder", icon: "inbox", run: (ids) => saveMany(pick(ids).map(packRes)) },
-      { id: "tag", label: "Tag…", icon: "flag", run: (ids) => tagDialog(pick(ids).map(packRes)) },
+      { id: "tag", label: "Tag…", icon: "flag", run: (ids) => { tagDialog(pick(ids).map(packRes)).catch((e) => console.warn("Tags", e)); } },
       { id: "dup", label: "Duplicate", icon: "copy", run: (ids) => duplicatePacks(pick(ids)) },
       { id: "export", label: "Export", icon: "download", run: async (ids) => { const cs = cards.filter((c) => ids.includes(c.document_id)); download(fileName(ids.length === 1 ? pick(ids)[0].title : "gradify-flashcards", "csv"), cardsCsv(cs), "text/csv"); toast(`Downloaded ${cs.length} cards as a spreadsheet (CSV).`); } },
       { id: "delete", label: "Delete", icon: "trash", run: (ids) => deletePacks(pick(ids)) },
@@ -1428,11 +1483,20 @@ function setupNudgeHtml(why) {
 // ---------- one question at a time, and unfinished forms (docs/FORMS.md) ----------
 // Instead of a long set-up form: the single next thing worth knowing (kit/data/context.js nextQuestion), asked on
 // Today, answerable in one tap, skippable, and changeable later in Settings. Never asked twice once answered or skipped.
-async function contextAskInto(slot) {
-  if (!slot || needsSetup(profile)) return;
+// The question is worked out apart from drawing it: Today works it out alongside its own data and draws the card in
+// the same task as the page, so the card is there at the first paint instead of pushing everything below it down.
+async function contextQuestion() {
+  if (needsSetup(profile)) return null;
   const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
   const q = nextQuestion(ctx, { dismissed: dismissedQuestions() });
-  if (!q) { slot.innerHTML = ""; return; }
+  return q ? { q, ctx } : null;
+}
+// ready: what contextQuestion() gave, when it was worked out beforehand (drawn without waiting)
+async function contextAskInto(slot, ready) {
+  if (!slot) return;
+  const asked = ready === undefined ? await contextQuestion() : ready;
+  if (!asked) { slot.innerHTML = ""; return; }
+  const { q, ctx } = asked;
   // the design system's action card, asking in a sentence, answered in place
   const course = ctx.course?.name || ctx.subject;
   const title = q.key === "examDate" ? (course ? `When's your ${course} exam?` : q.q) : q.key === "board" ? (course ? `Which board is your ${course} exam with?` : q.q) : q.q;
@@ -1501,7 +1565,8 @@ async function renderToday() {
   // Quiet Mode: nothing is expected today, so Today is just that (kit/app/daily-views.js)
   if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
   // the First Minute (kit/app/studio-views.js): a 2-second breath and one line, once a day, only if turned on
-  firstMinute(learnerOf(profile), async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); });
+  firstMinute(learnerOf(profile), async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); }).catch((e) => console.warn("First minute", e));
+  const askP = contextQuestion().catch(() => null);   // "One quick question", ready for the first paint (contextAskInto)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1552,6 +1617,7 @@ async function renderToday() {
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
   const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
+  const asked = await askP;
   if (mine !== routeSeq) return;
   const X = spineContext({ s, m: M, profile, learner: learnerOf(profile), reviews });
   updateFab(X);
@@ -1589,7 +1655,7 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
-  contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
+  contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
   wireIntelOffer(view, offerNow, spineCtx(X, { reviews }));
@@ -2142,11 +2208,12 @@ async function renderPlan(arg) {
   // studying; quick times and lengths; drafts kept; a block made often can be saved as a template (kit/ui/forms.js)
   {
     const form = view.querySelector("#add-block"), toMin = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
-    const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
     const title = form.querySelector("[name=title]");
     // opened from a lesson's Create › Study plan: the block is already named for it, ready for a day and a time
     { const want = new URLSearchParams(location.hash.split("?")[1] || "").get("title"); if (want) { title.value = want.slice(0, 120); setTimeout(() => form.querySelector("[name=from]")?.focus(), 60); } }
-    if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`;
+    // the form is wired without waiting (the quick times it adds under "At" would otherwise move the page after its
+    // first paint); only the placeholder waits for what the learner is studying
+    learningContext(profile, {}, { subjectName: subjectOf }).then((ctx) => { if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`; }).catch(() => {});
     // the day and length are segmented choices (the design system's .gx-seg) writing to hidden fields the form submits
     const syncSegs = () => form.querySelectorAll(".gx-seg").forEach((g) => { const v = form.querySelector(`[name=${g.dataset.seg}]`).value; g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v))); });
     wireSegmented(form, (v, name) => { const el = form.querySelector(`[name=${name}]`); el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); tShort.repaint(); });
@@ -2415,7 +2482,7 @@ async function renderAi(arg) {
   view.innerHTML = `<section class="ai-route">
     <span class="kicker lo-kicker">${icon("sparkles")}Gradify AI</span>
     <h1>An assistant that works from your own notes</h1>
-    <p class="sub">Gradify AI (Claude) only answers from your notes and Gradify's lessons, so you can check every answer against the source.</p>
+    <p class="sub">Gradify AI (Claude) only answers from your notes and Gradify's lessons, so you can check every answer against the source. <a href="/privacy.html#ai">How Gradify uses AI</a></p>
     ${askHtml(arg ? decodeURIComponent(arg) : "")}
     <article class="panel glass ai-allow">
       ${user ? (on.length ? `<div class="panel-head"><h3>This month</h3><a class="see" href="${PRICING}">Plans</a></div><ul class="plan-uses">${on.map((u) => `<li><span>${esc(AI_ALLOWANCES.find((a) => a.feature === u.feature)?.label || u.feature)}</span><b>${u.used} of ${u.allowance}</b></li>`).join("")}</ul>`
@@ -2423,7 +2490,7 @@ async function renderAi(arg) {
       : `<h3>Sign in to use Gradify AI</h3><p class="sub">It's free, with a monthly allowance. Your notes and cards on this device move into your account.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a>`}
     </article>
     <div class="ai-tools">${tools.map(([ic, t, d, href, cta]) => `<a class="panel glass ai-tool" href="${href}"><span class="ai-ico">${icon(ic)}</span><b>${t}</b><span class="sub">${d}</span><span class="see">${cta} →</span></a>`).join("")}</div>
-    <p class="sub">Studying ${esc(s.n)}. Ask Gradify answers from your own evidence in this browser; when you use Gradify AI, the text it needs is sent to Anthropic's Claude API. See <a href="/privacy.html">privacy</a>.</p>
+    <p class="sub">Studying ${esc(s.n)}. Ask Gradify answers from your own evidence in this browser; when you use Gradify AI, the text it needs is sent to Anthropic's Claude API. <a href="/privacy.html#ai">How Gradify uses AI and what it sends</a>.</p>
   </section>`;
   wireAsk(view, M, { store, ai: Boolean(user), signin: store.mode !== "cloud" && cloudConfigured() });
 }
@@ -2541,7 +2608,14 @@ async function start() {
   const local = new LocalStore();
   const cloud = await within(CloudStore.create(), 10000, "Connecting");
   const user = cloud ? await within(cloud.user(), 12000, "Signing in") : null;
-  store = user ? cloud : (cloud && cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => cloud.signInWithEmail(e), signInWithGoogle: () => cloud.signInWithGoogle(), signUpWithPassword: (e, p) => cloud.signUpWithPassword(e, p), signInWithPassword: (e, p) => cloud.signInWithPassword(e, p), resetPassword: (e) => cloud.resetPassword(e) }) : local);
+  // signed out, the Supabase client isn't downloaded until someone starts signing in (kit/data/store.js)
+  let cloudP = null;
+  const signIn = () => (cloudP ||= (cloud ? Promise.resolve(cloud) : CloudStore.create({ load: true })).then((c) => {
+    if (c) { if (c !== cloud) c.onAuth((u) => { if (u) location.reload(); }); return c; }   // signed in: reload into the account
+    cloudP = null;   // let the next try load it again
+    throw new Error("Couldn't reach sign-in. Check your connection and try again.");
+  }));
+  store = user ? cloud : (cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => signIn().then((c) => c.signInWithEmail(e)), signInWithGoogle: () => signIn().then((c) => c.signInWithGoogle()), signUpWithPassword: (e, p) => signIn().then((c) => c.signUpWithPassword(e, p)), signInWithPassword: (e, p) => signIn().then((c) => c.signInWithPassword(e, p)), resetPassword: (e) => signIn().then((c) => c.resetPassword(e)) }) : local);
   // Free studies on one active device: on any other, everything stays readable and nothing is changed (kit/data/plan.js)
   const device = user ? await within(deviceStatus(cloud), 8000, "Checking this device").catch(() => ({ active: true })) : { active: true };
   if (user && device.active && local.hasData() && !localStorage.getItem(`gradify.moved.${user.id}`)) {

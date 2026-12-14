@@ -3,17 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Gradify: Free Flashcard Maker From Your Notes, Checked</title>
+  <title>Gradify: Free GCSE and A-level Courses for Your Exam Board</title>
   <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
-  <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <meta name="robots" content="max-image-preview:large">
-  <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <link rel="alternate" hreflang="en-GB" href="https://getgradify.com/">
   <link rel="alternate" hreflang="x-default" href="https://getgradify.com/">
-  <meta name="description" content="Upload your notes and Gradify turns them into flashcards checked against what you wrote, then schedules your revision around your exam. Free, no card.">
-  <meta property="og:title" content="Gradify: Free Flashcard Maker From Your Notes, Checked">
-  <meta property="og:description" content="Upload a PDF of your notes. Get flashcards checked against what you wrote, and a revision plan for your exam. Free.">
+  <meta name="description" content="Your exact GCSE or A-level course for your exam board, checked against the official specification and taught step by step, with exam-style questions. Free.">
+  <meta property="og:title" content="Gradify: Free GCSE and A-level Courses for Your Exam Board">
+  <meta property="og:description" content="Your exact course for your exam board, checked against the official specification, taught step by step, with exam-style questions and flashcards. Free.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getgradify.com/">
   <meta property="og:site_name" content="Gradify">
@@ -22,8 +20,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Gradify: turn your notes into flashcards checked against what you wrote.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Gradify: Free Flashcard Maker From Your Notes, Checked">
-  <meta name="twitter:description" content="Upload a PDF of your notes. Get flashcards checked against what you wrote, and a revision plan for your exam. Free.">
+  <meta name="twitter:title" content="Gradify: Free GCSE and A-level Courses for Your Exam Board">
+  <meta name="twitter:description" content="Your exact course for your exam board, checked against the official specification, taught step by step, with exam-style questions and flashcards. Free.">
   <meta name="twitter:image" content="https://getgradify.com/assets/og.png">
   <link rel="canonical" href="https://getgradify.com/">
   <!-- structured data: the FAQ part mirrors the visible #faq (tests/seo.test.mjs checks they match) -->
@@ -39,93 +37,44 @@
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="stylesheet" href="kit/styles/system.css">
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
-  <link rel="modulepreload" href="/assets/app.js">
+  <link rel="modulepreload" href="/assets/home.js">
   <link rel="modulepreload" href="/assets/proof.js">
-  <link rel="modulepreload" href="/assets/nav.js">
   <link rel="modulepreload" href="/assets/memory.js">
   <link rel="modulepreload" href="/kit/core/continue.js">
   <link rel="modulepreload" href="/kit/ui/reveal.js">
   <link rel="modulepreload" href="/kit/core/hubnav.js">
-  <link rel="modulepreload" href="/kit/core/sites.js">
-  <link rel="modulepreload" href="/kit/core/icons.js">
-  <link rel="modulepreload" href="/kit/core/colour.js">
-  <link rel="modulepreload" href="/kit/core/site.js">
   <link rel="modulepreload" href="/kit/data/profile.js">
   <link rel="modulepreload" href="/kit/ui/art.js">
   <link rel="modulepreload" href="/kit/core/analytics.js">
   <link rel="modulepreload" href="/kit/core/attribution.js">
   <link rel="modulepreload" href="/kit/core/glass-icons.js">
-  <link rel="modulepreload" href="/kit/data/waitlist.js">
   <link rel="modulepreload" href="/kit/core/text.js">
-  <link rel="modulepreload" href="/kit/core/install.js">
   <link rel="modulepreload" href="/kit/ui/global-nav.js">
   <link rel="modulepreload" href="/kit/ui/store.js">
   <link rel="modulepreload" href="/kit/core/menu-set.js">
   <link rel="modulepreload" href="/gradify.config.js">
-  <link rel="modulepreload" href="/kit/core/subnav.js">
-  <link rel="modulepreload" href="/kit/core/accent.js">
   <link rel="modulepreload" href="/kit/ui/icons.js">
   <link rel="modulepreload" href="/kit/ui/palette.js">
   <link rel="modulepreload" href="/kit/ui/places.js">
   <link rel="modulepreload" href="/kit/ui/feedback.js">
   <link rel="modulepreload" href="/kit/ui/resources.js">
   <link rel="modulepreload" href="/kit/ui/keys.js">
+  <link rel="modulepreload" href="/kit/core/site.js">
   <link rel="modulepreload" href="/kit/ui/shelf.js">
   <link rel="modulepreload" href="/kit/data/learner-state.js">
   <link rel="modulepreload" href="/kit/ui/overlay.js">
+  <link rel="modulepreload" href="/kit/core/sites.js">
+  <link rel="modulepreload" href="/kit/core/subnav.js">
+  <link rel="modulepreload" href="/kit/core/accent.js">
+  <link rel="modulepreload" href="/kit/core/colour.js">
   <!-- /module-preload -->
-  <script type="module" src="assets/app.js"></script>
+  <script type="module" src="assets/home.js"></script>
   <script type="module" src="assets/proof.js"></script>
-  <script type="module" src="assets/nav.js"></script>
   <script type="module">import { resumeHtml } from "/assets/memory.js"; import("/kit/core/vitals.js").then((m) => m.watchVitals("Gradify")).catch(() => {}); const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]); for (const el of document.querySelectorAll("[data-resume]")) el.innerHTML = resumeHtml(esc);</script>
-  <!-- the LifeOS tour (#lifeos) is hidden on the homepage: its scripts (the studio, planner, calendar, globe, 3D island)
-       only load when it's shown, so the homepage doesn't spend a second of main thread on something nobody sees -->
+  <!-- the plan cards' prices and status (assets/pro.js) load once the page has gone idle -->
   <script type="module">
-    const os = document.getElementById("lifeos");
-    const go = () => { import("./kit/lifeos/lifeos.js"); import("./kit/lifeos/os.js"); };
-    if (os && !os.hidden) go();
-    else if (os) new MutationObserver((_, mo) => { if (!os.hidden) { mo.disconnect(); go(); } }).observe(os, { attributes: true, attributeFilter: ["hidden"] });
-  </script>
-  <!-- the feature showcase (#features) and the Ultra comparison (#pro) are far below the first screen: they load when the
-       page has gone idle, or sooner if their section is about to scroll into view or the link opened at one -->
-  <script type="module">
-    // load both once; if pro.js fails to load (a dropped connection), forget the failure so the next try loads it again.
-    // A retry asks for a fresh URL: some browsers (Safari) keep a failed module load and would fail the same URL again
-    let pro = null, tries = 0;
-    const go = () => pro || (import("./assets/features.js").catch(() => {}),
-      pro = import(`./assets/pro.js${tries ? `?retry=${tries}` : ""}`).catch((err) => { pro = null; tries++; throw err; }));
-    // loading ahead of time: a failure here is fine, the next try (or a submit, which reports it) loads again
-    const warm = () => { go().catch(() => {}); };
-    // the Ultra "Notify me" form gets its handler from pro.js: start loading it as soon as someone reaches the form, and
-    // if they submit before it's ready, hold the submit (no page reload, no lost email) and send it again once it is
-    const notify = document.getElementById("notify-pro");
-    let failedSubmits = 0;
-    if (notify) {
-      notify.addEventListener("focusin", warm);
-      notify.addEventListener("submit", (e) => {
-        if (notify.dataset.ready) return;
-        e.preventDefault(); e.stopImmediatePropagation();
-        if (notify.dataset.held) return;   // a second click while waiting sends nothing extra
-        notify.dataset.held = "1";
-        // resubmit on a fresh task: while this submit event is still being dispatched, the browser ignores requestSubmit
-        go().then(() => setTimeout(() => { notify.dataset.ready = "1"; notify.requestSubmit(); })).catch(() => {
-          delete notify.dataset.held;   // the next submit tries again
-          // if a second submit fails too, a part pro.js needs may be what failed: a reload loads everything afresh
-          const msg = document.getElementById("notify-msg"); failedSubmits++;
-          if (msg) msg.textContent = failedSubmits > 1 ? "Sorry, that didn't work. Please reload the page and try again." : "Sorry, that didn't work. Please try again in a moment.";
-        });
-      }, { capture: true });
-    }
-    const secs = ["features", "pro"].map((id) => document.getElementById(id)).filter(Boolean);
-    if (secs.some((s) => location.hash === "#" + s.id)) warm();
-    else {
-      if ("IntersectionObserver" in window) {
-        const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); warm(); } }, { rootMargin: "1200px 0px" });
-        secs.forEach((s) => io.observe(s));
-      }
-      const idle = () => ("requestIdleCallback" in window ? requestIdleCallback(warm, { timeout: 4000 }) : setTimeout(warm, 2000));
-      document.readyState === "complete" ? idle() : addEventListener("load", idle);
-    }
+    const go = () => import("./assets/pro.js").catch(() => {});
+    document.readyState === "complete" ? setTimeout(go, 1) : addEventListener("load", () => ("requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 3000 }) : setTimeout(go, 1500)));
   </script>
   <script type="module">
     // your learning (pins and course cards) and the Gradify-wide search, ⌘K or / from anywhere (kit/ui/global-nav.js)
@@ -136,14 +85,14 @@
     const yours = document.getElementById("continue");
     if (mountContinue(yours, { title: "Welcome back: your shelf", layout: "shelf" })) document.getElementById("top")?.before(yours);
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["EducationalOrganization","Organization"],"@id":"https://getgradify.com/#org","name":"Gradify","alternateName":["GetGradify","Gradify study"],"url":"https://getgradify.com/","logo":"https://getgradify.com/assets/icons/icon-512.png","email":"hello@getgradify.com","areaServed":["GB","Worldwide"],"sameAs":["https://www.tiktok.com/@gradify7"],"founder":{"@id":"https://getgradify.com/#founder"},"description":"Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules revision with spaced repetition. Free courses across 30+ subjects."},{"@type":"Person","@id":"https://getgradify.com/#founder","name":"Seren Aitchison","jobTitle":"Founder","worksFor":{"@id":"https://getgradify.com/#org"}},{"@type":"WebSite","@id":"https://getgradify.com/#site","name":"Gradify","alternateName":["GetGradify"],"url":"https://getgradify.com/","publisher":{"@id":"https://getgradify.com/#org"},"inLanguage":"en-GB"},{"@type":["WebApplication","SoftwareApplication"],"@id":"https://getgradify.com/#app","name":"Gradify","url":"https://getgradify.com/app.html","applicationCategory":"EducationalApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"areaServed":["GB","Worldwide"],"featureList":["Flashcards from your PDF or notes, each linked to its source line","Mind maps from notes","Spaced repetition (FSRS) paced to your exam date","Free courses in 30+ subjects"],"publisher":{"@id":"https://getgradify.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Making flashcards and mind maps from your notes, revising them, every course and planning your own revision are free, with no card. Gradify Pro lets Gradify organise, optimise and manage your learning, and Gradify Ultra adds Gradify AI."}},{"@type":"Question","name":"What is Gradify?","acceptedAnswer":{"@type":"Answer","text":"Gradify is a free study app that turns your notes into flashcards and mind maps checked against what you wrote, then schedules your revision with spaced repetition up to your exam. It also has free courses in more than 30 subjects, from GCSE to postgraduate."}},{"@type":"Question","name":"How does Gradify help with exam revision?","acceptedAnswer":{"@type":"Answer","text":"It turns revision into active recall: you answer flashcards from memory instead of re-reading, and each card comes back just before you'd forget it. Set your exam date and Gradify paces your reviews to it. Our guide to active recall explains why this works."}},{"@type":"Question","name":"What kind of notes work?","acceptedAnswer":{"@type":"Answer","text":"A PDF with selectable text, a .txt or .md file, or notes pasted straight in. One lecture or topic at a time works best. Scanned pages, handwriting and diagrams will need Gradify AI, which isn't switched on yet."}},{"@type":"Question","name":"How do I know the flashcards are right?","acceptedAnswer":{"@type":"Answer","text":"Every card is matched to the line in your notes it came from, and you can see that line. Cards that don't fully match are marked to check, so you can edit, regenerate or delete them before you revise."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"Not to try it. Your first study pack is saved on your device. Make a free account (email link or Google, no password) to keep your packs safe in your account. Anything you made before moves across."}},{"@type":"Question","name":"How does the revision schedule work?","acceptedAnswer":{"@type":"Answer","text":"After each card you say how well you knew it. Gradify uses spaced repetition to bring it back just before you'd forget, and paces everything to your exam date and the time you have each day."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"It's yours. You can download everything or delete it from Account at any time. When you use Gradify AI, the text it needs is sent to Anthropic's Claude API to make your pack. The privacy page has the details."}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["EducationalOrganization","Organization"],"@id":"https://getgradify.com/#org","name":"Gradify","alternateName":["GetGradify","Gradify study"],"url":"https://getgradify.com/","logo":"https://getgradify.com/assets/icons/icon-512.png","email":"hello@getgradify.com","areaServed":["GB","Worldwide"],"sameAs":["https://www.tiktok.com/@gradify7"],"founder":{"@id":"https://getgradify.com/#founder"},"description":"Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules revision with spaced repetition. Free courses across 30+ subjects."},{"@type":"Person","@id":"https://getgradify.com/#founder","name":"Seren Aitchison","jobTitle":"Founder","worksFor":{"@id":"https://getgradify.com/#org"},"url":"https://getgradify.com/about.html#from-the-founder","knowsAbout":["Medicinal chemistry","Exam specifications"]},{"@type":"WebSite","@id":"https://getgradify.com/#site","name":"Gradify","alternateName":["GetGradify"],"url":"https://getgradify.com/","publisher":{"@id":"https://getgradify.com/#org"},"inLanguage":"en-GB"},{"@type":["WebApplication","SoftwareApplication"],"@id":"https://getgradify.com/#app","name":"Gradify","url":"https://getgradify.com/app.html","applicationCategory":"EducationalApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"areaServed":["GB","Worldwide"],"featureList":["Flashcards from your PDF or notes, each linked to its source line","Mind maps from notes","Spaced repetition (FSRS) paced to your exam date","Free courses in 30+ subjects"],"publisher":{"@id":"https://getgradify.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Gradify?","acceptedAnswer":{"@type":"Answer","text":"Gradify teaches your exact course for your exam board, one step at a time. Pick your level, subject and exam board and you see what's on your specification, with lessons for each part, exam-style questions with answers, flashcards and spaced review. Gradify only says it covers a qualification once its lessons are checked against the official specification: how we check them."}},{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every course and lesson, flashcards and mind maps from your own notes, spaced revision and planning your own revision are free, with no card. Gradify Pro lets Gradify organise, optimise and manage your learning for you."}},{"@type":"Question","name":"Which exam boards and courses are covered?","acceptedAnswer":{"@type":"Answer","text":"GCSE and A-level courses from the main exam boards, plus courses from Scottish qualifications to university and professional exams. The course finder at the top of this page shows what's on each specification, and the quality page shows which qualifications are checked and how far."}},{"@type":"Question","name":"How do I know the lessons are right?","acceptedAnswer":{"@type":"Answer","text":"Gradify only says it covers a qualification once its lessons have been checked against the official specification, outcome by outcome, and records when. Spot a mistake? Email hello@getgradify.com and it's fixed."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"Not to start. Your progress is saved on your device. Make a free account (email link or Google, no password) to keep it safe and use it on any device."}},{"@type":"Question","name":"Can I use my own notes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Drop in a PDF or paste your notes and Gradify turns them into flashcards, each matched to the line it came from. Try it with your notes."}},{"@type":"Question","name":"Is Gradify for parents and teachers too?","acceptedAnswer":{"@type":"Answer","text":"Parents: it's free to start with no card, and your child studies their own exam board's course. Teachers and schools: Gradify Admin lets you invite students by code."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"It's yours. You can download everything or delete it from Account at any time. When you use Gradify AI, the text it needs is sent to Anthropic's Claude API. The privacy page has the details."}}]}]}</script>
 </head>
 <body class="ds">
   <div class="aurora" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
 
   <div class="wrap">
     <!-- hub-header: written by scripts/sync-headers.mjs; edit it there -->
-    <a class="skip-link" href="#find">Skip to content</a>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="bar glass hub-bar">
       <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#gg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Gradify</a>
       <nav class="sections" aria-label="Gradify"><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a></nav>
@@ -157,494 +106,94 @@
     <script type="module" src="/kit/core/hubnav.js"></script>
     <!-- /hub-header -->
 
+    <main id="main">
     <section class="hero hero-v2 ds-hero-sec" id="top">
       <div class="hero-copy">
-        <span class="ds-eyebrow accent">Free · GCSE to degree · works on your phone</span>
+        <span class="ds-eyebrow accent">Free · GCSE, A-level and beyond · works on your phone</span>
         <h1 class="ds-hero">Learn your exact course. <span class="ds-spectrum">Step by step, for your exam board.</span></h1>
         <p class="ds-lead">Pick your level, subject and exam board: Gradify shows what's on your specification, teaches it one step at a time, and checks you with exam-style questions.</p>
         <!-- What are you studying? Level → subject → exam board specification (kit/ui/study-picker.js): the hero's main
              action, so a student finds their own course on the first screen -->
         <div class="home-study" id="studying" aria-label="Find your course"><div data-study-picker><p><a href="/explore.html#/pathways">Find your course by subject, exam board or country</a></p></div></div>
-        <div class="ds-actions ds-actions-2">
-          <a class="ds-more" href="app.html#/new">Got your own notes? Turn them into flashcards, checked against what you wrote</a>
+        <div class="ds-actions home-start">
+          <a class="btn btn-primary lg" href="/app.html"><span>Start my course, free</span> <span aria-hidden="true">→</span></a>
+          <a class="ds-more" href="app.html#/new">Got your own notes? Turn them into flashcards</a>
         </div>
-        <p class="hero-who">For students from GCSE to postgraduate, teachers and self-learners. No sign-up to start: <a href="/tools/">free grade calculators and planners</a> · <a href="/topics/">topic quizzes in 30+ subjects</a> · <a href="/tools/study-timer/">a study timer</a></p>
-        <div class="resume-home" data-resume></div>
-        <ul class="hero-proof" aria-label="What's included">
-          <li><span aria-hidden="true">✓</span> Lessons with checks and exam practice</li>
-          <li><span aria-hidden="true">✓</span> Spaced review of what you got wrong</li>
-          <li><span aria-hidden="true">✓</span> No account needed to start</li>
+        <!-- counted from the courses (kit/api/v1/stats.json, kept current by assets/proof.js) -->
+        <ul class="hero-proof home-counts" aria-label="What's on Gradify">
+          <li><b data-stat="lessons">10,811</b> lessons</li>
+          <li><b data-stat="questions">48,542</b> practice questions</li>
+          <li><b data-stat="flashcards">48,433</b> flashcards</li>
+          <li><b data-stat="subjects">34</b> subjects</li>
         </ul>
+        <div class="resume-home" data-resume></div>
       </div>
-      <figure class="ds-shot ds-zoom">
-        <picture><source type="image/webp" srcset="assets/screens/lesson-step.webp"><img src="assets/screens/lesson-step.jpg" width="1376" height="860" alt="A Gradify Biology lesson, step by step: concept 1 of 3, the structures of an animal cell, with a labelled cell diagram." fetchpriority="high"></picture>
-        <figcaption>A real lesson, step by step: Biology, the animal cell.</figcaption>
-      </figure>
     </section>
     <!-- Continue learning: the last lessons opened in any Gradify course on this device (kit/core/continue.js) -->
     <section class="continue-strip" id="continue" hidden></section>
     <script type="module">import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(document.querySelector("#studying [data-study-picker]"), { sub: "Three taps: your level, your subject, your exam board." })).catch(() => {});</script>
 
+    <!-- For parents and teachers -->
+    <aside class="home-who glass" aria-label="For parents and teachers">
+      <p><b>For parents.</b> Free to start, no card. Your child studies their own exam board's course, and you can see how its lessons are checked. <a href="/quality.html">How lessons are checked</a></p>
+      <p><b>For teachers.</b> Invite your class by code with Gradify Admin. <a href="/institution.html">Gradify for schools</a></p>
+    </aside>
+
     <!-- How Gradify works -->
     <section class="how" id="how" aria-labelledby="how-title">
       <div class="sec-head ds-reveal">
         <span class="eyebrow">How it works</span>
-        <h2 id="how-title">Notes in. Flashcards out. <span class="grad">Revision planned.</span></h2>
+        <h2 id="how-title">Your course. One step at a time. <span class="grad">Checked.</span></h2>
       </div>
       <ol class="how-steps ds-reveal">
         <li class="how-step glass">
           <span class="how-n">1</span>
-          <span class="how-g3d" data-g3d="upload notes file" data-g3d-size="60"></span><h3>Bring your notes</h3>
-          <p>Drop in a PDF or paste your notes. One lecture or topic at a time works best. No account needed to try it.</p>
-          <picture><source type="image/webp" srcset="assets/screens/notes-upload.webp"><img src="assets/screens/notes-upload.jpg" width="1376" height="860" loading="lazy" alt="The Bring your notes screen, with notes on the cardiac cycle pasted in, ready to become a study pack."></picture>
+          <span class="how-g3d" data-g3d="layers cards check" data-g3d-size="60"></span><h3>Pick your exact course</h3>
+          <p>Your level, subject and exam board. You see what's on your specification, part by part, with the lessons for each.</p>
+          <picture><source type="image/webp" srcset="assets/screens/mind-map.webp"><img src="assets/screens/mind-map.jpg" width="1376" height="860" loading="lazy" alt="A chemistry lesson as a mind map: topics and key terms branching from the centre."></picture>
         </li>
         <li class="how-step glass">
           <span class="how-n">2</span>
-          <span class="how-g3d" data-g3d="layers cards check" data-g3d-size="60"></span><h3>Get checked flashcards</h3>
-          <p>Every card is matched to the line in your notes it came from. Anything that doesn't match is flagged so you can fix it.</p>
-          <picture><source type="image/webp" srcset="assets/screens/notes-deck.webp"><img src="assets/screens/notes-deck.jpg" width="1376" height="860" loading="lazy" alt="A study pack of 19 flashcards, 100% checked against the notes."></picture>
+          <span class="how-g3d" data-g3d="upload notes file" data-g3d-size="60"></span><h3>Learn it step by step</h3>
+          <p>Each lesson teaches one idea at a time, with diagrams and worked examples, and checks you as you go.</p>
+          <picture><source type="image/webp" srcset="assets/screens/lesson-step.webp"><img src="assets/screens/lesson-step.jpg" width="1376" height="860" loading="lazy" alt="A Gradify Biology lesson, step by step: concept 1 of 3, the structures of an animal cell, with a labelled cell diagram."></picture>
         </li>
         <li class="how-step glass">
           <span class="how-n">3</span>
-          <span class="how-g3d" data-g3d="clock calendar timer" data-g3d-size="60"></span><h3>Revise at the right time</h3>
-          <p>Rate how well you knew each card. Gradify brings it back just before you'd forget, paced to your exam date.</p>
+          <span class="how-g3d" data-g3d="clock calendar timer" data-g3d-size="60"></span><h3>Practise and remember</h3>
+          <p>Exam-style questions with answers, then flashcards that come back just before you'd forget, paced to your exam date.</p>
           <picture><source type="image/webp" srcset="assets/screens/notes-study.webp"><img src="assets/screens/notes-study.jpg" width="1376" height="860" loading="lazy" alt="A flashcard asking: What is the cardiac cycle? with I know it, Not sure and No idea buttons."></picture>
         </li>
       </ol>
-      <p class="how-cta"><a class="btn btn-primary lg" href="app.html#/new"><span>Try it with your notes</span> <span aria-hidden="true">→</span></a></p>
     </section>
 
-    <!-- What's on Gradify: counted from the courses (kit/api/v1/stats.json), a real lesson's mind map, and learners'
-         own words once they've agreed to share them (assets/quotes.json, docs/PROOF.md) -->
+    <!-- A real lesson: its own question and answer, and how lessons are checked -->
     <section class="proof" id="proof" aria-labelledby="proof-title">
       <div class="sec-head ds-reveal">
-        <span class="eyebrow">What's inside</span>
-        <h2 id="proof-title">Every lesson, mapped, carded and <span class="grad">checked.</span></h2>
+        <span class="eyebrow">A real lesson</span>
+        <h2 id="proof-title">Animal cells, <span class="grad">from the Biology course.</span></h2>
       </div>
-      <dl class="proof-nums ds-reveal">
-        <div class="proof-num glass"><dt>Subjects</dt><dd data-stat="subjects">34</dd></div>
-        <div class="proof-num glass"><dt>Lessons written</dt><dd data-stat="lessons">9,979</dd></div>
-        <div class="proof-num glass"><dt>Interactive mind maps</dt><dd data-stat="mindMaps">49,895</dd></div>
-        <div class="proof-num glass"><dt>Flashcards in the lessons</dt><dd data-stat="flashcards">43,690</dd></div>
-        <div class="proof-num glass"><dt>Practice questions</dt><dd data-stat="questions">41,670</dd></div>
-      </dl>
-      <figure class="proof-map glass">
-        <a href="scigradify/chemistry/#/lesson/u01-02/map/1" aria-label="Open this mind map, from the Matter and its classification lesson">
-          <picture><source type="image/webp" srcset="assets/screens/mind-map.webp"><img src="assets/screens/mind-map.jpg" width="1376" height="860" loading="lazy" alt="The mind map viewer showing the chemistry lesson Matter and its classification as a spider map: topics and key terms branch from the centre, with Recall, Memory, Links and Intelligence tools above and a Gradify Intelligence panel offering to practise the map."></picture>
-        </a>
-        <figcaption><b>A real lesson, as one of its five mind maps.</b> Every lesson on Gradify has five, made from its own notes: the whole topic, processes, concepts, examples and exam mastery. <a href="scigradify/chemistry/#/lesson/u01-02/map/1">Open it and explore →</a></figcaption>
-      </figure>
+      <div class="home-sample glass ds-reveal">
+        <p class="home-q"><b>Question from the lesson:</b> Why does a red blood cell burst in pure water?</p>
+        <details class="home-a"><summary>Show the answer</summary><p>Water enters by osmosis and, with no cell wall to resist expansion, the membrane stretches until it ruptures.</p></details>
+        <ul class="home-checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>A course counts as covering a qualification only once its lessons are checked against the official specification, outcome by outcome</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>A labelled diagram, key terms, flashcards and questions with answers</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Its sources, listed at the end</span></li>
+        </ul>
+        <p class="home-sample-links"><a class="btn btn-ghost lg" href="/lessons/biology/u02-04/"><span>Read the whole lesson</span> <span aria-hidden="true">→</span></a> <a href="/quality.html">How every lesson is checked</a></p>
+      </div>
       <div class="proof-quotes" hidden></div>
     </section>
 
-    <!-- One account, every site -->
-    <section class="ecosystem" id="ecosystem" hidden aria-labelledby="eco-title">
-      <div class="eco-copy">
-        <span class="eyebrow">One Gradify</span>
-        <h2 id="eco-title">Specialist sites. <span class="grad">One account.</span></h2>
-        <p class="lede">Every Gradify site keeps its own subject, courses and tools, and they all share one sign-in and one record of you.</p>
-        <ul class="eco-list">
-          <li><b>One level, one Momentum.</b> XP from any site counts towards the same level and achievements, and every day you learn counts towards your Momentum. A missed day never resets anything.</li>
-          <li><b>One progress record.</b> Course progress, answers and flashcard reviews are saved to your account and follow you to every device.</li>
-          <li><b>One plan.</b> Your exam date and daily study time pace every course, and study blocks go into one weekly plan.</li>
-          <li><b>One subscription.</b> Gradify Pro covers every site.</li>
-        </ul>
-      </div>
-      <!-- Featured site carousel -->
-      <article class="spotlight" id="spotlight" aria-roledescription="carousel" aria-label="Featured sites">
-        <div class="spot-art" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="sphere" id="spot-mark"></span></div>
-        <div class="spot-body" id="spot-body" aria-live="polite">
-          <div class="spot-top">
-            <span class="pill-white">★ Featured</span>
-            <span class="pill-dark" id="spot-group"></span>
-          </div>
-          <h2 id="spot-name"></h2>
-          <p id="spot-desc"></p>
-          <div class="spot-actions" id="spot-actions"></div>
-        </div>
-        <div class="spot-dots" id="spot-dots" role="group" aria-label="Choose featured site"></div>
-      </article>
-    </section>
-
-    <!-- Overview panels -->
-    <section class="bento" aria-label="Overview" hidden>
-      <div class="panel glass tiles-panel">
-        <div class="panel-head">
-          <h3>Every site, by colour</h3>
-          <span class="pill-dark"><span><span class="js-count">32</span> sites</span></span>
-        </div>
-        <div class="tiles" id="tiles"></div>
-        <div class="inset tip" id="tile-tip" aria-live="polite"><span class="dot" aria-hidden="true"></span><span>Hover a colour to see its site. Click to jump to it.</span></div>
-      </div>
-
-      <div class="panel glass stats-panel">
-        <div class="panel-head"><h3>At a glance</h3></div>
-        <div class="ring" id="ring">
-          <svg viewBox="0 0 160 160" aria-hidden="true">
-            <circle cx="80" cy="80" r="74" class="ticks"/>
-            <circle cx="80" cy="80" r="60" class="track"/>
-            <g id="ring-segs"></g>
-          </svg>
-          <div class="ring-label"><b id="live-count">30</b><span>live · <span id="beta-count">0</span> in beta<br>of <span class="js-count">32</span> sites</span></div>
-        </div>
-        <div class="bars" id="bars" aria-label="Sites in each group"></div>
-      </div>
-
-      <div class="panel glass start-panel">
-        <div class="panel-head">
-          <h3>Start with your stage</h3>
-          <a class="see" href="#stage">See all</a>
-        </div>
-        <div class="rows" id="start-rows"></div>
-      </div>
-    </section>
-
-
-
-    <!-- Every feature -->
-    <section class="showcase" id="features" aria-labelledby="features-title">
-      <div class="section-head">
-        <span class="badge"><span class="spark" aria-hidden="true"></span><span id="feature-count"></span></span>
-        <h2 id="features-title">Everything that makes Gradify work</h2>
-        <p>The same toolkit runs on every Gradify site and in the app. Pick one to see what it does.</p>
-      </div>
-      <div class="seg bubble-filter" id="bubble-filter" role="group" aria-label="Filter features"></div>
-      <div class="bubble-stage">
-        <div class="bubbles" id="bubbles"></div>
-        <aside class="panel glass bubble-detail" id="bubble-detail" aria-live="polite"></aside>
-      </div>
-      <p class="fold-more"><button type="button" class="btn btn-ghost lg" data-unfold="#features"><span>Show every feature</span></button></p>
-    </section>
-
-
-    <!-- The Gradify road -->
-    <section class="journey" id="journey" hidden aria-labelledby="journey-title">
-      <div class="section-head">
-        <h2 id="journey-title">The Gradify road</h2>
-        <p>From your first lesson to your first job. Scroll to drive it.</p>
-      </div>
-      <div class="road glass" id="road"></div>
-    </section>
-
-    <!-- LifeOS preview (example data; rendered by assets/lifeos.js) -->
-    <section class="lifeos" id="lifeos" hidden aria-labelledby="lifeos-title">
-      <div class="life-head">
-        <span class="badge"><span class="spark" aria-hidden="true"></span>Gradify LifeOS · Interactive tour</span>
-        <h2 id="lifeos-title">Your whole life's progress, <span class="grad">in one place.</span></h2>
-        <p>Health, career, knowledge, fitness, your degree and every course you take. Each Gradify site has its own learning path and heatmap, and every lesson you finish lands here on your life heatmap straight away. Courses you complete become credentials anyone can verify.</p>
-        <p class="example-note">This tour uses example data for one learner, Alex, and shows where Gradify is heading. The parts that already work with your own notes are in the app.</p>
-        <div class="row-actions"><a class="btn btn-primary lg btn-sm" href="app.html"><span>Open the Gradify app</span></a></div>
-      </div>
-
-
-      <div class="os" id="os">
-        <nav class="os-rail glass" role="tablist" aria-label="LifeOS views">
-          <button type="button" class="rail-btn" role="tab" data-view="today" aria-controls="view-today" aria-selected="false"><span class="rail-ico" data-icon="home"></span><span>Today</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="plan" aria-controls="view-plan" aria-selected="false"><span class="rail-ico" data-icon="calendar"></span><span>Plan</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="progress" aria-controls="view-progress" aria-selected="false"><span class="rail-ico" data-icon="trend"></span><span>Progress</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="earth" aria-controls="view-earth" aria-selected="false"><span class="rail-ico" data-icon="globe"></span><span>Earth</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="path" aria-controls="view-path" aria-selected="false"><span class="rail-ico" data-icon="route"></span><span>Path</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="ai" aria-controls="view-ai" aria-selected="false"><span class="rail-ico" data-icon="sparkles"></span><span>Gradify AI</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="learn" aria-controls="view-learn" aria-selected="false"><span class="rail-ico" data-icon="book"></span><span>Learn</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="study" aria-controls="view-study" aria-selected="false"><span class="rail-ico" data-icon="layers"></span><span>Study</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="capture" aria-controls="view-capture" aria-selected="false"><span class="rail-ico" data-icon="upload"></span><span>Notes Studio</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="community" aria-controls="view-community" aria-selected="false"><span class="rail-ico" data-icon="people"></span><span>Community</span></button>
-          <button type="button" class="rail-btn" role="tab" data-view="settings" aria-controls="view-settings" aria-selected="false"><span class="rail-ico" data-icon="cog"></span><span>Settings</span></button>
-        </nav>
-        <div class="os-main">
-        <section class="os-view " data-view="today" id="view-today" aria-label="Today" hidden>
-      <!-- Command: what to do today -->
-      <div class="command" id="command">
-        <div class="panel glass profile">
-          <div class="avatar" aria-hidden="true">AM</div>
-          <div class="who"><b>Alex Morgan</b><span id="level-name"></span></div>
-          <div class="xp">
-            <div class="xp-top"><span id="xp-level"></span><span id="xp-text"></span></div>
-            <div class="xp-bar"><i id="xp-fill"></i></div>
-          </div>
-          <div class="badges" id="badges" aria-label="Achievements"></div>
-          <div class="connected"><span>Connected Gradify sites</span><div id="connected"></div></div>
-        </div>
-
-        <div class="panel glass next" id="next"></div>
-
-        <div class="panel glass goals">
-          <div class="panel-head"><h3>Goals</h3><span class="pill-dark">Linked to activity</span></div>
-          <div class="goal-list" id="goals"></div>
-        </div>
-
-        <div class="panel glass upcoming">
-          <div class="panel-head"><h3>Coming up</h3><span class="pill-dark" id="week-label"></span></div>
-          <div class="week" id="week" aria-hidden="true"></div>
-          <div class="events" id="events"></div>
-        </div>
-      </div>
-
-
-      <div class="panel glass feed-panel">
-        <div class="panel-head"><h3>Activity across Gradify</h3><span class="pill-dark">Live feed</span></div>
-        <ol class="feed" id="feed"></ol>
-      </div>
-        </section>
-        <section class="os-view " data-view="plan" id="view-plan" aria-label="Plan" hidden>
-      <div class="panel glass cal-panel" id="plan-cal">
-        <div class="cal-top">
-          <div><h3>Time blocking</h3><p class="sub" id="cal-title"></p></div>
-          <div class="cal-ctrls">
-            <div class="cal-steps" id="cal-steps"><button type="button" class="icon-btn" data-step="-1" aria-label="Previous day">‹</button><button type="button" class="icon-btn" data-step="1" aria-label="Next day">›</button></div>
-            <div class="seg" role="group" aria-label="Calendar view">
-              <button type="button" class="chip" data-calview="day" aria-pressed="false">Day</button>
-              <button type="button" class="chip" data-calview="week" aria-pressed="true">Week</button>
-            </div>
-            <button type="button" class="btn btn-primary lg btn-sm" id="auto-plan"><span>Auto-plan my week</span></button>
-          </div>
-        </div>
-        <div class="cal-body">
-          <aside class="cal-side">
-            <div class="cal-sum" id="cal-sum"></div>
-            <span class="mini-label">Calendars</span>
-            <div class="cal-list" id="cal-list"></div>
-            <div class="cal-edit inset-card" id="cal-edit"></div>
-          </aside>
-          <div class="cal-scroll" id="cal-scroll"><div class="cal-grid" id="cal-grid"></div></div>
-        </div>
-      </div>
-        </section>
-        <section class="os-view " data-view="progress" id="view-progress" aria-label="Progress" hidden>
-      <div class="panel glass heat-panel" id="life-heat">
-        <div class="panel-head heat-top">
-          <div>
-            <h3>Life progress</h3>
-            <p class="sub" id="heat-sub">Every activity across Gradify in the last year</p>
-          </div>
-          <div class="heat-stats" id="heat-stats"></div>
-        </div>
-        <div class="seg area-filter" id="area-filter" role="group" aria-label="Show one life area"></div>
-        <div class="heat-scroll" id="heat-scroll">
-          <div class="heat" id="heat" role="img" aria-label="Heatmap of daily activity over the last year"></div>
-        </div>
-        <div class="heat-foot">
-          <div class="heat-legend" id="heat-legend"></div>
-          <div class="heat-scale" aria-hidden="true">Less <i></i><i></i><i></i><i></i><i></i> More</div>
-        </div>
-        <div class="heat-tip" id="heat-tip" role="tooltip" hidden></div>
-      </div>
-
-      <div class="areas" id="areas"></div>
-
-      <div class="panel glass tree-panel" id="tree">
-        <div class="panel-head tree-head">
-          <div><h3>Gradify Tree <span class="pill-dark" id="tree-level"></span></h3><p class="sub" id="tree-sub"></p></div>
-          <div class="seg" role="group" aria-label="Tree or forest">
-            <button type="button" class="chip" data-grow="tree" aria-pressed="true">Tree</button>
-            <button type="button" class="chip" data-grow="forest" aria-pressed="false">Forest</button>
-          </div>
-        </div>
-        <div class="grow-body"><div class="tree-wrap" id="tree-svg"></div><aside class="grow-side" id="grow-side"></aside></div>
-      </div>
-
-      <div class="panel glass stats-week" id="study-stats">
-        <div class="panel-head"><div><h3>Study time</h3><p class="sub" id="study-sub"></p></div><span class="pill-dark">Last 8 weeks</span></div>
-        <div class="study-chart" id="study-chart"></div>
-        <div class="heat-legend" id="study-legend"></div>
-      </div>
-        </section>
-        <section class="os-view " data-view="earth" id="view-earth" aria-label="Gradify Earth" hidden>
-      <!-- Gradify Earth: the knowledge map -->
-      <div class="panel glass earth-panel" id="earth">
-        <div class="panel-head earth-top">
-          <div>
-            <h3>Gradify Earth</h3>
-            <p class="sub">Alex's degree as a world. Each module lights up a continent, each topic is a pin, and the arcs are prerequisites. A topic only counts as mastered with evidence: recall, explanation, application, retention and connections.</p>
-          </div>
-          <span class="pill-dark">3D · drag to turn</span>
-        </div>
-        <div class="earth-body">
-          <div class="earth-map" id="earth-map">
-            <canvas id="earth-canvas" tabindex="0" aria-label="Gradify Earth globe. Drag or use the arrow keys to turn it, plus and minus to zoom. Use Jump to topic to choose a topic."></canvas>
-            <div class="earth-tools">
-              <label class="earth-jump"><span class="sr-only">Jump to topic</span><select id="earth-jump"></select></label>
-              <div class="earth-zoom">
-                <button type="button" id="earth-in" aria-label="Zoom in">+</button>
-                <button type="button" id="earth-out" aria-label="Zoom out">−</button>
-                <button type="button" id="earth-reset" aria-label="Reset view">⟲</button>
-              </div>
-            </div>
-            <p class="earth-hint" aria-hidden="true">Drag to turn · tap a pin or city</p>
-          </div>
-          <aside class="inset-card inspector" id="inspector" aria-live="polite"></aside>
-        </div>
-        <div class="earth-legend" id="earth-legend"></div>
-      </div>
-        </section>
-        <section class="os-view " data-view="path" id="view-path" aria-label="Path" hidden>
-        <div class="panel glass plan-panel" id="plan">
-          <div class="panel-head plan-head">
-            <div>
-              <h3>Path</h3>
-              <p class="sub">Choose a goal. LifeOS compares where you are with where you need to be, then shows the routes there.</p>
-            </div>
-          </div>
-          <div class="seg plan-goals" id="plan-goals" role="group" aria-label="Choose a goal"></div>
-          <div id="plan-body"></div>
-        </div>
-        </section>
-        <section class="os-view " data-view="ai" id="view-ai" aria-label="Gradify AI" hidden>
-        <div class="panel glass ai-panel" id="ai">
-          <div class="panel-head">
-            <div class="ai-title"><span class="ai-av" aria-hidden="true"></span><div><h3>Gradify AI</h3><p class="sub">One assistant that knows your progress on every Gradify site</p></div></div>
-            <span class="pill-dark">Scripted preview</span>
-          </div>
-          <div class="ai-log" id="ai-log" aria-live="polite"></div>
-          <div class="ai-suggest" id="ai-suggest" aria-label="Suggested questions"></div>
-          <form class="ai-form" id="ai-form">
-            <label class="sr-only" for="ai-input">Ask Gradify AI</label>
-            <input id="ai-input" class="lg" type="text" placeholder="Ask about Alex's study, exams or plans" autocomplete="off">
-            <button type="submit" class="icon-btn send" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </form>
-        </div>
-        </section>
-        <section class="os-view " data-view="learn" id="view-learn" aria-label="Learn" hidden>
-      <div class="life-split">
-        <div class="panel glass path-panel" id="path-panel">
-          <div class="panel-head">
-            <h3>Learning path</h3>
-            <div class="seg path-tabs" id="path-tabs" role="tablist" aria-label="Choose a site"></div>
-          </div>
-          <div class="unit-banner" id="unit-banner"></div>
-          <ol class="path" id="path" aria-label="Lessons in this unit"></ol>
-          <div class="mini">
-            <div class="mini-head"><span id="mini-title">Site heatmap</span><span class="sync"><span class="dot" aria-hidden="true"></span>Syncs to LifeOS</span></div>
-            <div class="mini-heat" id="mini-heat" aria-hidden="true"></div>
-          </div>
-        </div>
-
-        <div class="panel glass cred-panel">
-          <div class="panel-head">
-            <h3>Credentials</h3>
-            <span class="pill-dark" id="cred-count"></span>
-          </div>
-          <div id="cred-feature"></div>
-          <div class="rows" id="cred-list"></div>
-          <p class="cred-note">Every certificate gets a unique ID and a public page, so an employer or university can check it's genuine in one click.</p>
-        </div>
-      </div>
-        </section>
-        <section class="os-view " data-view="study" id="view-study" aria-label="Study" hidden>
-      <div class="panel glass study-panel" id="study">
-        <div class="panel-head study-head">
-          <div><h3>Flashcard feed</h3><p class="sub">Swipe through cards from all your Gradify sites, mixed with tips and bonus facts. Rate how well you knew each one and it comes back at the right time.</p></div>
-          <div class="study-tools">
-            <div class="seg" role="group" aria-label="View">
-              <button type="button" class="chip" data-mode="feed" aria-pressed="true">Feed</button>
-              <button type="button" class="chip" data-mode="overview" aria-pressed="false">Overview</button>
-            </div>
-            <label class="switch"><input type="checkbox" id="exam-mode" role="switch"><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span><span>Exam mode</span></label>
-          </div>
-        </div>
-        <div class="study-progress"><span id="study-count"></span><span class="goal-bar"><i id="study-bar"></i></span></div>
-        <div id="study-body"></div>
-      </div>
-        </section>
-        <section class="os-view " data-view="capture" id="view-capture" aria-label="Capture" hidden>
-
-      <div class="panel glass studio" id="capture">
-        <div class="panel-head studio-head">
-          <div><h3>Notes Studio</h3><p class="sub">Upload a PDF of your notes, shorthand and all, or paste them. Gradify turns them into a study pack for every way of learning. Try your own notes: this part really works.</p></div>
-          <span class="pill-dark">Runs in your browser</span>
-        </div>
-        <div class="studio-in">
-          <label class="dropzone" id="dropzone"><input type="file" id="notes-file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico" data-icon="upload"></span><span><b>Drop a PDF here or choose a file</b><em>PDF with selectable text, .txt or .md. Scanned or handwritten PDFs need Gradify AI.</em></span></label>
-          <label class="sr-only" for="notes">Your notes</label>
-          <textarea id="notes" rows="7" placeholder="…or paste your notes here, shorthand and all"></textarea>
-          <div class="capture-actions">
-            <button type="button" class="btn btn-primary lg btn-sm" id="make-cards"><span>Make my study pack</span></button>
-            <button type="button" class="btn btn-ghost lg btn-sm" id="sample-notes"><span>Try Alex's notes</span></button>
-            <span class="sub" id="studio-status" aria-live="polite"></span>
-          </div>
-        </div>
-        <div class="studio-tabs" id="studio-tabs" role="tablist" aria-label="Study pack"></div>
-        <div class="studio-out" id="studio-out"></div>
-      </div>
-        </section>
-        <section class="os-view " data-view="community" id="view-community" aria-label="Community" hidden>
-
-      <div class="community">
-        <div class="panel glass group-card" id="group"></div>
-        <div class="panel glass challenge-card" id="challenge"></div>
-        <div class="panel glass board-card" id="board"></div>
-      </div>
-        </section>
-        <section class="os-view " data-view="settings" id="view-settings" aria-label="Settings" hidden>
-
-      <div class="settings">
-        <div class="panel glass" id="set-sites">
-          <div class="panel-head"><div><h3>Connected sites</h3><p class="sub">Choose which Gradify sites share progress with LifeOS. Each site only sees its own data.</p></div></div>
-          <div class="toggles" id="site-toggles"></div>
-        </div>
-        <div class="panel glass" id="set-ai">
-          <div class="panel-head"><div><h3>Gradify AI style</h3><p class="sub">How the assistant talks to you.</p></div></div>
-          <div class="seg" id="ai-style" role="radiogroup" aria-label="AI style"></div>
-          <p class="sub" id="ai-style-note"></p>
-          <div class="panel-head reminders-head"><h3>Reminders</h3></div>
-          <div class="toggles" id="reminders"></div>
-        </div>
-        <div class="panel glass" id="set-data">
-          <div class="panel-head"><div><h3>Your data</h3><p class="sub">Your progress belongs to you.</p></div></div>
-          <button type="button" class="btn btn-light lg btn-sm" id="export"><span>Download my data</span></button>
-          <button type="button" class="btn btn-ghost lg btn-sm danger" id="delete"><span>Delete my account</span></button>
-          <p class="sub">In this preview, the download is Alex's example data as a JSON file.</p>
-        </div>
-      </div>
-        </section>
-        </div>
-      </div>
-    </section>
-
-    <div class="toast lg" id="toast" role="status" aria-live="polite" hidden></div>
-
-    <main id="find" aria-labelledby="find-title">
-      <div class="sec-head find-head">
-        <span class="eyebrow">Gradify sites</span>
-        <h2 id="find-title">Find your Gradify</h2>
-        <p>A site for every stage, profession and subject, all sharing the same app.</p>
-      </div>
-      <!-- pathways: start from a subject, an exam board or a country (explore.html#/pathways, kit/ui/pathways.js) -->
-      <aside class="g-action find-paths"><span class="g-sq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg></span><div class="g-action-text"><span class="g-kicker">Start anywhere</span><b>Find your course by subject, exam board or country</b><p>Start from a subject, a qualification or an exam board, see how closely each course matches it, and go straight to the lessons.</p><div class="g-action-buttons"><a class="g-act" href="/explore.html#/pathways"><span>Explore pathways</span></a><a class="g-act soft" href="/explore.html#/subjects"><span>By subject</span></a><a class="g-act soft" href="/explore.html#/boards"><span>By exam board</span></a><a class="g-act soft" href="/explore.html#/countries"><span>By country</span></a></div></div></aside>
-      <div class="controls glass" role="search">
-        <label class="search lg">
-          <span class="sr-only">Search sites</span>
-          <input id="q" type="search" placeholder="Search by name, subject or job, e.g. doctor, coding" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
-          <span class="search-btn" aria-hidden="true" title="Press / to search">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          </span>
-          <ul class="suggest" id="suggest" role="listbox" aria-label="Suggested sites" hidden></ul>
-        </label>
-        <div class="seg" id="chips" role="group" aria-label="Filter by group">
-          <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-        </div>
-        <label class="switch">
-          <input type="checkbox" id="live-only" role="switch">
-          <span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span>
-          <span>Live only</span>
-        </label>
-      </div>
-
-      <div id="groups"></div>
-      <p class="empty glass" id="empty">No site matches that search. Try a different word.</p>
-    </main>
-
-
-
-    <!-- For organisations -->
-    <!-- Gradify Ultra -->
+    <!-- Plans: the summary; pricing.html has every feature -->
     <section class="pro" id="pro" aria-labelledby="pro-title">
       <div class="pro-hero">
         <span class="pro-badge"><span class="pro-gem" aria-hidden="true"></span>Plans</span>
         <h2 id="pro-title">Learn free. <span class="grad">Let Gradify run the rest.</span></h2>
         <p class="pro-status" id="pro-status" role="status"></p>
       </div>
-      <div class="plans">
+      <div class="plans home-plans">
         <article class="plan glass">
           <h3>Free</h3>
           <p class="plan-price"><b>£0</b></p>
@@ -653,7 +202,6 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Every course, lesson and lab on every Gradify site</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Flashcards and mind maps from your own notes</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Spaced revision, quizzes and basic progress</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Study on one device at a time</span></li>
           </ul>
           <a class="btn btn-ghost lg plan-cta" href="app.html"><span>Start free</span></a>
         </article>
@@ -662,105 +210,14 @@
           <p class="plan-price"><b data-price="plus"></b> a month</p>
           <p class="plan-line">Gradify organises, optimises and manages your learning.</p>
           <ul class="plan-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Everything in Free</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Smart Plan autopilot and readiness forecasts</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Timed exams and the complete question bank</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Calendar import and reminders, on every device</span></li>
           </ul>
           <a class="btn btn-pro lg plan-cta" href="pricing.html"><span class="pro-gem" aria-hidden="true"></span><span>Get Gradify Pro</span></a>
         </article>
-        <article class="plan glass">
-          <h3>Gradify Ultra <span class="tag planned">Coming soon</span></h3>
-          <p class="plan-price"><b data-price="pro"></b> a month</p>
-          <p class="plan-line">Everything in Pro, with Gradify AI.</p>
-          <ul class="plan-list" id="ultra-list">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Everything in Pro</span></li>
-          </ul>
-          <form class="notify-pro" id="notify-pro" novalidate>
-            <label class="sr-only" for="notify-email">Email me when Gradify Ultra opens</label>
-            <div class="notify-row"><input id="notify-email" type="email" autocomplete="email" placeholder="you@example.com" required><button class="btn btn-ghost lg" type="submit"><span>Notify me</span></button></div>
-            <p class="notify-msg" id="notify-msg" role="status" aria-live="polite">One email when it opens. <a href="privacy.html#launch-lists">What we keep</a>.</p>
-          </form>
-        </article>
       </div>
       <p class="plans-foot"><span id="compare-price"></span> <a href="pricing.html">Compare every feature <span aria-hidden="true">→</span></a></p>
-    </section>
-
-    <section class="orgs" id="organisations" hidden aria-labelledby="orgs-title">
-      <div class="section-head">
-        <span class="badge"><span class="spark" aria-hidden="true"></span>Coming in phase 3</span>
-        <h2 id="orgs-title">Gradify for organisations</h2>
-        <p>The same engine, with the right permissions for each kind of organisation. Learners always choose what they share.</p>
-      </div>
-      <div class="org-grid">
-        <article class="panel glass org"><span class="org-ico" data-icon="cap"></span><h3>Universities</h3><p>Paths built around your modules, and a view of how a cohort is progressing.</p></article>
-        <article class="panel glass org"><span class="org-ico" data-icon="board"></span><h3>Teachers and schools</h3><p>Class dashboards, resources and progress for the learners you teach.</p></article>
-        <article class="panel glass org"><span class="org-ico" data-icon="people"></span><h3>Parents</h3><p>See a child's goals and achievements, with privacy controls that suit their age.</p></article>
-        <article class="panel glass org"><span class="org-ico" data-icon="briefcase"></span><h3>Employers</h3><p>Training paths for your team, and verified credentials when hiring.</p></article>
-        <article class="panel glass org"><span class="org-ico" data-icon="route"></span><h3>Developers</h3><p>The Gradify API, for bringing progress and credentials into your own apps.</p></article>
-      </div>
-    </section>
-
-    <!-- Everywhere -->
-    <section class="everywhere" id="everywhere" hidden aria-labelledby="everywhere-title">
-      <div class="section-head">
-        <h2 id="everywhere-title">Gradify everywhere</h2>
-        <p>Start on the web today. Your progress will follow you to every device.</p>
-      </div>
-      <div class="devices">
-        <div class="panel glass device now"><span class="phase-tag">Now</span><h3>Web</h3><p>Every Gradify site, in any browser.</p></div>
-        <div class="panel glass device"><span class="phase-tag">App Store</span><h3>Gradify for iPhone, iPad and Mac</h3><p>The Gradify app, from the App Store. Sign in with the same account and your progress is all there.</p><button type="button" class="btn btn-light lg btn-sm" id="install" hidden><span>View on the App Store</span></button><p class="sub" id="install-help"></p></div>
-        <div class="panel glass device"><span class="phase-tag">Later</span><h3>Android and Windows</h3><p>Apps for Android phones and tablets, and for Windows.</p></div>
-        <div class="panel glass device tablet-card"><span class="phase-tag">Later</span><h3>Gradify Tab</h3><p>A study tablet. Write by hand, turn notes into flashcards, revise in focus mode and explore Gradify Earth, all synced to your account.</p><div class="tablet" aria-hidden="true"><div class="tablet-screen"><i></i><i></i><i></i></div></div></div>
-      </div>
-    </section>
-
-    <!-- Roadmap -->
-    <section class="roadmap" id="roadmap" hidden aria-labelledby="roadmap-title">
-      <div class="section-head">
-        <span class="badge"><span class="spark" aria-hidden="true"></span>Roadmap</span>
-        <h2 id="roadmap-title">Built in three phases</h2>
-        <p>The full vision is big, so Gradify is being built step by step: first a reliable account and dashboard people come back to, then a connected LifeOS, then the wider ecosystem.</p>
-      </div>
-      <div class="phases">
-        <article class="panel glass phase now">
-          <span class="phase-tag">Phase 1 · Now</span>
-          <h3>A working parent platform</h3>
-          <ul>
-            <li class="done">Directory of every Gradify site, with search and filters</li>
-            <li class="done">LifeOS preview: heatmap, goals, Earth, Path and AI</li>
-            <li>Sign up, log in and account settings</li>
-            <li>Real dashboard with XP, goals, Momentum and personal bests</li>
-            <li>TechGradify brought onto Gradify as a sub-site, its computing course unchanged</li>
-            <li>Progress saved and synced across devices</li>
-          </ul>
-        </article>
-        <article class="panel glass phase">
-          <span class="phase-tag">Phase 2 · Next</span>
-          <h3>Connected Gradify LifeOS</h3>
-          <ul>
-            <li>One account across every Gradify site</li>
-            <li>Unified calendar, reminders and daily plan</li>
-            <li>Gradify AI assistant and recommendations</li>
-            <li>Readiness forecasts and learning analytics</li>
-            <li>Achievements, challenges and study groups</li>
-            <li>Subscriptions and verified credentials</li>
-            <li>First Gradify Earth prototype</li>
-          </ul>
-        </article>
-        <article class="panel glass phase">
-          <span class="phase-tag">Phase 3 · Later</span>
-          <h3>The wider ecosystem</h3>
-          <ul>
-            <li>A persistent 3D Gradify Earth</li>
-            <li>AI planning and personal automation, with your permission</li>
-            <li>Portals for universities, teachers, parents and employers</li>
-            <li>A developer API</li>
-            <li>Mobile and desktop apps</li>
-            <li>Gradify Tab, a dedicated study tablet</li>
-          </ul>
-        </article>
-      </div>
     </section>
 
     <!-- FAQ -->
@@ -770,63 +227,56 @@
       </div>
       <div class="faq-list">
         <details class="glass">
-          <summary>Is it really free?</summary>
-          <p>Yes. Making flashcards and mind maps from your notes, revising them, every course and planning your own revision are free, with no card. <a href="pricing.html">Gradify Pro</a> lets Gradify organise, optimise and manage your learning, and Gradify Ultra adds Gradify AI.</p>
-        </details>
-        <details class="glass">
           <summary>What is Gradify?</summary>
-          <p>Gradify is a free study app that turns your notes into flashcards and mind maps checked against what you wrote, then schedules your revision with spaced repetition up to your exam. It also has free courses in more than 30 subjects, from GCSE to postgraduate.</p>
+          <p>Gradify teaches your exact course for your exam board, one step at a time. Pick your level, subject and exam board and you see what's on your specification, with lessons for each part, exam-style questions with answers, flashcards and spaced review. Gradify only says it covers a qualification once its lessons are checked against the official specification: <a href="/quality.html">how we check them</a>.</p>
         </details>
         <details class="glass">
-          <summary>How does Gradify help with exam revision?</summary>
-          <p>It turns revision into active recall: you answer flashcards from memory instead of re-reading, and each card comes back just before you'd forget it. Set your exam date and Gradify paces your reviews to it. Our <a href="/guides/active-recall/">guide to active recall</a> explains why this works.</p>
+          <summary>Is it really free?</summary>
+          <p>Yes. Every course and lesson, flashcards and mind maps from your own notes, spaced revision and planning your own revision are free, with no card. <a href="pricing.html">Gradify Pro</a> lets Gradify organise, optimise and manage your learning for you.</p>
         </details>
         <details class="glass">
-          <summary>What kind of notes work?</summary>
-          <p>A PDF with selectable text, a .txt or .md file, or notes pasted straight in. One lecture or topic at a time works best. Scanned pages, handwriting and diagrams will need Gradify AI, which isn't switched on yet.</p>
+          <summary>Which exam boards and courses are covered?</summary>
+          <p>GCSE and A-level courses from the main exam boards, plus courses from Scottish qualifications to university and professional exams. The course finder at the top of this page shows what's on each specification, and <a href="/quality.html#coverage">the quality page</a> shows which qualifications are checked and how far.</p>
         </details>
         <details class="glass">
-          <summary>How do I know the flashcards are right?</summary>
-          <p>Every card is matched to the line in your notes it came from, and you can see that line. Cards that don't fully match are marked <em>to check</em>, so you can edit, regenerate or delete them before you revise.</p>
+          <summary>How do I know the lessons are right?</summary>
+          <p>Gradify only says it covers a qualification once its lessons have been checked against the official specification, outcome by outcome, and records when. Spot a mistake? Email <a href="mailto:hello@getgradify.com">hello@getgradify.com</a> and it's fixed.</p>
         </details>
         <details class="glass">
           <summary>Do I need an account?</summary>
-          <p>Not to try it. Your first study pack is saved on your device. Make a free account (email link or Google, no password) to keep your packs safe in your account. Anything you made before moves across.</p>
+          <p>Not to start. Your progress is saved on your device. Make a free account (email link or Google, no password) to keep it safe and use it on any device.</p>
         </details>
         <details class="glass">
-          <summary>How does the revision schedule work?</summary>
-          <p>After each card you say how well you knew it. Gradify uses spaced repetition to bring it back just before you'd forget, and paces everything to your exam date and the time you have each day.</p>
+          <summary>Can I use my own notes?</summary>
+          <p>Yes. Drop in a PDF or paste your notes and Gradify turns them into flashcards, each matched to the line it came from. <a href="app.html#/new">Try it with your notes</a>.</p>
+        </details>
+        <details class="glass">
+          <summary>Is Gradify for parents and teachers too?</summary>
+          <p>Parents: it's free to start with no card, and your child studies their own exam board's course. Teachers and schools: <a href="/institution.html">Gradify Admin</a> lets you invite students by code.</p>
         </details>
         <details class="glass">
           <summary>What happens to my data?</summary>
-          <p>It's yours. You can download everything or delete it from Account at any time. When you use Gradify AI, the text it needs is sent to Anthropic's Claude API to make your pack. The <a href="privacy.html">privacy page</a> has the details.</p>
+          <p>It's yours. You can download everything or delete it from Account at any time. When you use Gradify AI, the text it needs is sent to Anthropic's Claude API. The <a href="privacy.html">privacy page</a> has the details.</p>
         </details>
       </div>
-    </section>
-
-    <!-- Free resources: tools, guides and topics anyone can use without an account -->
-    <section class="faq" id="free" aria-labelledby="free-title">
-      <div class="section-head">
-        <h2 id="free-title">Free tools and guides</h2>
-      </div>
-      <p class="lede">No account needed, and nothing you type leaves your browser.</p>
-      <ul class="g-tiles"><li><a href="/tools/degree-classification-calculator/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></svg></span><b>Degree tracker</b><span>Your class so far, and what you need on the rest</span></a></li><li><a href="/tools/final-grade-calculator/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></span><b>Final grade calculator</b><span>The mark you need on the exam</span></a></li><li><a href="/tools/exam-countdown/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>Exam countdown</b><span>Days to go and real revision hours</span></a></li><li><a href="/tools/spaced-repetition-schedule/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><b>Spaced repetition schedule</b><span>Review dates as a calendar file</span></a></li><li><a href="/pdf-to-flashcards/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg></span><b>PDF to flashcards</b><span>Checked cards from your lecture notes</span></a></li><li><a href="/guides/active-recall/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span><b>The complete guide to active recall</b><span>How to revise in less time</span></a></li><li><a href="/topics/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2Z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7Z"/></svg></span><b>Revision topics</b><span>Key terms and sample cards in 30+ subjects</span></a></li><li><a href="/study-plan/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span><b>Study plans</b><span>Week by week through every course</span></a></li><li><a href="/templates/"><span class="g-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 2 2 4-4"/><path d="m3 17 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><b>Printable templates</b><span>Planners and blurting sheets to print</span></a></li></ul>
     </section>
 
     <!-- Closing call to action -->
     <section class="closing glass" aria-labelledby="closing-title">
-      <h2 id="closing-title">Your next lecture, as flashcards. <span class="grad">Free.</span></h2>
-      <p class="lede">Bring one set of notes and see your study pack in about a minute. No account needed to try it.</p>
+      <h2 id="closing-title">Your exact course. <span class="grad">Free.</span></h2>
+      <p class="lede">Pick your level, subject and exam board and start your first lesson. No account needed to start.</p>
       <div class="actions">
-        <a class="btn btn-primary lg" href="app.html#/new"><span>Turn my notes into flashcards</span> <span aria-hidden="true">→</span></a>
+        <a class="btn btn-primary lg" href="/app.html"><span>Start my course, free</span> <span aria-hidden="true">→</span></a>
       </div>
+      <p class="home-more">Looking for something else? <a href="/explore.html#/sites">Every Gradify site</a> · <a href="/tools/">Free study tools</a> · <a href="/guides/">Study guides</a></p>
     </section>
+    </main>
 
     <!-- hub-footer: written by scripts/sync-headers.mjs; edit it there -->
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
         <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> Every flashcard matched to the line of your notes it came from, every course lesson audited. Then you revise them at the right time.</p></div>
-        <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/#find">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
+        <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/explore.html#/sites">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
         <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>

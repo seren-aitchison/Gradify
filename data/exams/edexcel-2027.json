@@ -1,0 +1,529 @@
+{
+ "about": "Pearson Edexcel's June 2027 exams for Gradify's study plans: dates from Pearson's final timetables, marks and weightings from Pearson's specifications (scripts/exams/edexcel-exams.mjs). Check the board's own documents before the exam: timetables can change.",
+ "plans": {
+  "biology-gcse": [
+   {
+    "qualification": "Pearson Edexcel GCSE Biology (1BI0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "1BI0/1F",
+      "name": "Paper 1",
+      "duration": "1h 45m",
+      "date": "2027-05-11",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     },
+     {
+      "code": "1BI0/1H",
+      "name": "Paper 1",
+      "duration": "1h 45m",
+      "date": "2027-05-11",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     },
+     {
+      "code": "1BI0/2F",
+      "name": "Paper 2",
+      "duration": "1h 45m",
+      "date": "2027-06-10",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     },
+     {
+      "code": "1BI0/2H",
+      "name": "Paper 2",
+      "duration": "1h 45m",
+      "date": "2027-06-10",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCSE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-UK-Edexcel-GCSE/gcse-summer-2027final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel GCSE Biology specification, issue 4",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-biology-spec.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "chemistry-gcse": [
+   {
+    "qualification": "Pearson Edexcel GCSE Chemistry (1CH0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "1CH0/1F",
+      "name": "Paper 1",
+      "duration": "1h 45m",
+      "date": "2027-05-17",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     },
+     {
+      "code": "1CH0/1H",
+      "name": "Paper 1",
+      "duration": "1h 45m",
+      "date": "2027-05-17",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     },
+     {
+      "code": "1CH0/2F",
+      "name": "Paper 2",
+      "duration": "1h 45m",
+      "date": "2027-06-15",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     },
+     {
+      "code": "1CH0/2H",
+      "name": "Paper 2",
+      "duration": "1h 45m",
+      "date": "2027-06-15",
+      "session": "am",
+      "marks": 100,
+      "weight": "50"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCSE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-UK-Edexcel-GCSE/gcse-summer-2027final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel GCSE Chemistry specification, issue 4",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-chemistry-spec.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "maths-gcse": [
+   {
+    "qualification": "Pearson Edexcel GCSE Mathematics (1MA1)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "1MA1/1F",
+      "name": "Paper 1 (Non-Calculator)",
+      "duration": "1h 30m",
+      "date": "2027-05-14",
+      "session": "am",
+      "marks": 80,
+      "weight": "33.33"
+     },
+     {
+      "code": "1MA1/1H",
+      "name": "Paper 1 (Non-Calculator)",
+      "duration": "1h 30m",
+      "date": "2027-05-14",
+      "session": "am",
+      "marks": 80,
+      "weight": "33.33"
+     },
+     {
+      "code": "1MA1/2F",
+      "name": "Paper 2 (Calculator)",
+      "duration": "1h 30m",
+      "date": "2027-05-27",
+      "session": "am",
+      "marks": 80,
+      "weight": "33.33"
+     },
+     {
+      "code": "1MA1/2H",
+      "name": "Paper 2 (Calculator)",
+      "duration": "1h 30m",
+      "date": "2027-05-27",
+      "session": "am",
+      "marks": 80,
+      "weight": "33.33"
+     },
+     {
+      "code": "1MA1/3F",
+      "name": "Paper 3 (Calculator)",
+      "duration": "1h 30m",
+      "date": "2027-06-14",
+      "session": "am",
+      "marks": 80,
+      "weight": "33.33"
+     },
+     {
+      "code": "1MA1/3H",
+      "name": "Paper 3 (Calculator)",
+      "duration": "1h 30m",
+      "date": "2027-06-14",
+      "session": "am",
+      "marks": 80,
+      "weight": "33.33"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCSE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-UK-Edexcel-GCSE/gcse-summer-2027final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel GCSE Mathematics specification, issue 2",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/GCSE/mathematics/2015/specification-and-sample-assesment/gcse-maths-2015-specification.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "computing-gcse": [
+   {
+    "qualification": "Pearson Edexcel GCSE Computer Science (1CP2)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "1CP2/01",
+      "name": "Paper 1: Principles of Computer Science",
+      "duration": "1h 30m",
+      "date": "2027-05-10",
+      "session": "am",
+      "marks": 75,
+      "weight": "50"
+     },
+     {
+      "code": "1CP2/02",
+      "name": "Paper 2: Application of Computational Thinking (on screen)",
+      "duration": "2h",
+      "date": "2027-05-19",
+      "session": "pm",
+      "marks": 75,
+      "weight": "50"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCSE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables-for-UK-Edexcel-GCSE/gcse-summer-2027final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel GCSE Computer Science specification, issue 1",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/GCSE/Computer%20Science/2020/specification-and-sample-assessments/GCSE_L1_L2_Computer_Science_2020_Specification.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "biology-alevel": [
+   {
+    "qualification": "Pearson Edexcel A level Biology A (Salters-Nuffield) (9BN0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "9BN0/01",
+      "name": "Paper 1: The Natural Environment and Species Survival",
+      "duration": "2h",
+      "date": "2027-06-07",
+      "session": "pm",
+      "marks": 100,
+      "weight": "33.33"
+     },
+     {
+      "code": "9BN0/02",
+      "name": "Paper 2: Energy, Exercise and Co-ordination",
+      "duration": "2h",
+      "date": "2027-06-14",
+      "session": "pm",
+      "marks": 100,
+      "weight": "33.33"
+     },
+     {
+      "code": "9BN0/03",
+      "name": "Paper 3: General and Practical Applications in Biology",
+      "duration": "2h",
+      "date": "2027-06-18",
+      "session": "am",
+      "marks": 100,
+      "weight": "33.33"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables/gce-summer-2027-final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel A level Biology A (Salters-Nuffield) specification, issue 4",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   },
+   {
+    "qualification": "Pearson Edexcel A level Biology B (9BI0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "9BI0/01",
+      "name": "Paper 1: Advanced Biochemistry, Microbiology and Genetics",
+      "duration": "1h 45m",
+      "date": "2027-06-07",
+      "session": "pm",
+      "marks": 90,
+      "weight": "30"
+     },
+     {
+      "code": "9BI0/02",
+      "name": "Paper 2: Advanced Physiology, Evolution and Ecology",
+      "duration": "1h 45m",
+      "date": "2027-06-14",
+      "session": "pm",
+      "marks": 90,
+      "weight": "30"
+     },
+     {
+      "code": "9BI0/03",
+      "name": "Paper 3: General and Practical Principles in Biology",
+      "duration": "2h 30m",
+      "date": "2027-06-18",
+      "session": "am",
+      "marks": 120,
+      "weight": "40"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables/gce-summer-2027-final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel A level Biology B specification, issue 4",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-b/2015/specification-and-sample-assessment-materials/9781446930892-gce2015-a-biob-spec.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "chemistry-alevel": [
+   {
+    "qualification": "Pearson Edexcel A level Chemistry (9CH0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "9CH0/01",
+      "name": "Paper 1: Advanced Inorganic and Physical Chemistry",
+      "duration": "1h 45m",
+      "date": "2027-05-28",
+      "session": "am",
+      "marks": 90,
+      "weight": "30"
+     },
+     {
+      "code": "9CH0/02",
+      "name": "Paper 2: Advanced Organic and Physical Chemistry",
+      "duration": "1h 45m",
+      "date": "2027-06-10",
+      "session": "am",
+      "marks": 90,
+      "weight": "30"
+     },
+     {
+      "code": "9CH0/03",
+      "name": "Paper 3: General and Practical Principles in Chemistry",
+      "duration": "2h 30m",
+      "date": "2027-06-17",
+      "session": "am",
+      "marks": 120,
+      "weight": "40"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables/gce-summer-2027-final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel A level Chemistry specification, issue 3",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "physics-alevel": [
+   {
+    "qualification": "Pearson Edexcel A level Physics (9PH0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "9PH0/01",
+      "name": "Paper 1: Advanced Physics I",
+      "duration": "1h 45m",
+      "date": "2027-05-21",
+      "session": "am",
+      "marks": 90,
+      "weight": "30"
+     },
+     {
+      "code": "9PH0/02",
+      "name": "Paper 2: Advanced Physics II",
+      "duration": "1h 45m",
+      "date": "2027-05-27",
+      "session": "pm",
+      "marks": 90,
+      "weight": "30"
+     },
+     {
+      "code": "9PH0/03",
+      "name": "Paper 3: General and Practical Principles in Physics",
+      "duration": "2h 30m",
+      "date": "2027-06-08",
+      "session": "am",
+      "marks": 120,
+      "weight": "40"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables/gce-summer-2027-final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel A level Physics specification, issue 3",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Physics/2015/Specification%20and%20sample%20assessments/pearsonedexcel-alevel-physics-spec.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "maths-a-level": [
+   {
+    "qualification": "Pearson Edexcel A level Mathematics (9MA0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "9MA0/01",
+      "name": "Paper 1: Pure Mathematics 1",
+      "duration": "2h",
+      "date": "2027-05-26",
+      "session": "pm",
+      "marks": 100,
+      "weight": "33.33"
+     },
+     {
+      "code": "9MA0/02",
+      "name": "Paper 2: Pure Mathematics 2",
+      "duration": "2h",
+      "date": "2027-06-09",
+      "session": "pm",
+      "marks": 100,
+      "weight": "33.33"
+     },
+     {
+      "code": "9MA0/03",
+      "name": "Paper 3: Statistics & Mechanics",
+      "duration": "2h",
+      "date": "2027-06-16",
+      "session": "pm",
+      "marks": 100,
+      "weight": "33.33"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables/gce-summer-2027-final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel A level Mathematics specification, issue 4",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Mathematics/2017/specification-and-sample-assesment/a-level-l3-mathematics-specification-issue4.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ],
+  "psychology-alevel": [
+   {
+    "qualification": "Pearson Edexcel A level Psychology (9PS0)",
+    "board": "Pearson Edexcel",
+    "series": "May/June 2027",
+    "papers": [
+     {
+      "code": "9PS0/01",
+      "name": "Paper 1: Foundations in Psychology",
+      "duration": "2h 15m",
+      "date": "2027-05-18",
+      "session": "am",
+      "marks": 90,
+      "weight": "35"
+     },
+     {
+      "code": "9PS0/02",
+      "name": "Paper 2: Applications of Psychology",
+      "duration": "2h 15m",
+      "date": "2027-05-25",
+      "session": "am",
+      "marks": 90,
+      "weight": "35"
+     },
+     {
+      "code": "9PS0/03",
+      "name": "Paper 3: Psychological Skills",
+      "duration": "2h",
+      "date": "2027-06-09",
+      "session": "am",
+      "marks": 80,
+      "weight": "30"
+     }
+    ],
+    "sources": [
+     {
+      "what": "Pearson Edexcel GCE Summer 2027 examination timetable (final)",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/Support/Examination-timetables/gce-summer-2027-final.pdf",
+      "page": "https://qualifications.pearson.com/en/support/support-topics/exams/exam-timetables.html",
+      "read": "2026-12-14"
+     },
+     {
+      "what": "Pearson Edexcel A level Psychology specification, issue 4",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Psychology/2015/specification-and-sample-assessments/al-specification-psychology.pdf",
+      "read": "2026-12-14"
+     }
+    ]
+   }
+  ]
+ }
+}

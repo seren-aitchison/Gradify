@@ -13,6 +13,54 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Quality and coverage](https://getgradify.com/quality.html): how lessons are audited and which qualifications are covered
 - [About Gradify](https://getgradify.com/about.html): who builds it and how content is checked
 
+## AQA: June 2027 exams
+- [AQA GCSE Biology 8461](https://getgradify.com/study-plan/biology-gcse/#exams): 2 exams between 11 May and 10 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA GCSE Chemistry 8462](https://getgradify.com/study-plan/chemistry-gcse/#exams): 2 exams between 17 May and 15 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA GCSE Mathematics 8300](https://getgradify.com/study-plan/maths-gcse/#exams): 3 exams between 14 May and 14 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA Biology A-level 7402](https://getgradify.com/study-plan/biology-alevel/#exams): 3 exams between 7 June and 18 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA Chemistry A-level 7405](https://getgradify.com/study-plan/chemistry-alevel/#exams): 3 exams between 28 May and 17 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA Physics A-level 7408](https://getgradify.com/study-plan/physics-alevel/#exams): 3 exams between 21 May and 8 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA Mathematics A-level 7357](https://getgradify.com/study-plan/maths-a-level/#exams): 3 exams between 26 May and 16 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA GCSE Computer Science 8525](https://getgradify.com/study-plan/computing-gcse/#exams): 2 exams between 10 May and 19 May 2027, each paper's date and length, with a week-by-week study plan
+- [AQA Computer Science A-level 7517](https://getgradify.com/study-plan/computing-alevel/#exams): 2 exams between 7 June and 15 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA Psychology A-level 7182](https://getgradify.com/study-plan/psychology-alevel/#exams): 3 exams between 18 May and 9 June 2027, each paper's date and length, with a week-by-week study plan
+- [AQA Sociology A-level 7192](https://getgradify.com/study-plan/sociology-alevel/#exams): 3 exams between 14 May and 10 June 2027, each paper's date and length, with a week-by-week study plan
+
+## Pearson Edexcel: June 2027 exams
+- [Pearson Edexcel GCSE Biology (1BI0)](https://getgradify.com/study-plan/biology-gcse/#exams): 2 exams between 11 May and 10 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel GCSE Chemistry (1CH0)](https://getgradify.com/study-plan/chemistry-gcse/#exams): 2 exams between 17 May and 15 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel GCSE Mathematics (1MA1)](https://getgradify.com/study-plan/maths-gcse/#exams): 3 exams between 14 May and 14 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel GCSE Computer Science (1CP2)](https://getgradify.com/study-plan/computing-gcse/#exams): 2 exams between 10 May and 19 May 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel A level Biology A (Salters-Nuffield) (9BN0)](https://getgradify.com/study-plan/biology-alevel/#exams): 3 exams between 7 June and 18 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel A level Biology B (9BI0)](https://getgradify.com/study-plan/biology-alevel/#exams): 3 exams between 7 June and 18 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel A level Chemistry (9CH0)](https://getgradify.com/study-plan/chemistry-alevel/#exams): 3 exams between 28 May and 17 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel A level Physics (9PH0)](https://getgradify.com/study-plan/physics-alevel/#exams): 3 exams between 21 May and 8 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel A level Mathematics (9MA0)](https://getgradify.com/study-plan/maths-a-level/#exams): 3 exams between 26 May and 16 June 2027, each paper's date and length, with a week-by-week study plan
+- [Pearson Edexcel A level Psychology (9PS0)](https://getgradify.com/study-plan/psychology-alevel/#exams): 3 exams between 18 May and 9 June 2027, each paper's date and length, with a week-by-week study plan
+
+## OCR: June 2027 exams
+- [OCR GCSE Gateway Biology A (J247)](https://getgradify.com/study-plan/biology-gcse/#exams): 2 exams between 11 May and 10 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR GCSE Gateway Chemistry A (J248)](https://getgradify.com/study-plan/chemistry-gcse/#exams): 2 exams between 17 May and 15 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR GCSE Mathematics (J560)](https://getgradify.com/study-plan/maths-gcse/#exams): 3 exams between 14 May and 14 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR GCSE Computer Science (J277)](https://getgradify.com/study-plan/computing-gcse/#exams): 2 exams between 10 May and 19 May 2027, each paper's date and length, with a week-by-week study plan
+- [OCR A Level Biology A (H420)](https://getgradify.com/study-plan/biology-alevel/#exams): 3 exams between 7 June and 18 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR A Level Chemistry A (H432)](https://getgradify.com/study-plan/chemistry-alevel/#exams): 3 exams between 28 May and 17 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR A Level Physics A (H556)](https://getgradify.com/study-plan/physics-alevel/#exams): 3 exams between 21 May and 8 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR A Level Mathematics A (H240)](https://getgradify.com/study-plan/maths-a-level/#exams): 3 exams between 26 May and 16 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR A Level Computer Science (H446)](https://getgradify.com/study-plan/computing-alevel/#exams): 2 exams between 7 June and 15 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR A Level Psychology (H567)](https://getgradify.com/study-plan/psychology-alevel/#exams): 3 exams between 18 May and 9 June 2027, each paper's date and length, with a week-by-week study plan
+- [OCR A Level Sociology (H580)](https://getgradify.com/study-plan/sociology-alevel/#exams): 3 exams between 14 May and 10 June 2027, each paper's date and length, with a week-by-week study plan
+
+## WJEC Eduqas: June 2027 exams
+- [WJEC Eduqas GCSE Mathematics (C300)](https://getgradify.com/study-plan/maths-gcse/#exams): 2 exams between 14 May and 27 May 2027, each paper's date and length, with a week-by-week study plan
+- [WJEC Eduqas GCSE Computer Science (C500)](https://getgradify.com/study-plan/computing-gcse/#exams): 2 exams between 10 May and 19 May 2027, each paper's date and length, with a week-by-week study plan
+- [WJEC Eduqas A Level Biology (A400)](https://getgradify.com/study-plan/biology-alevel/#exams): 3 exams between 7 June and 18 June 2027, each paper's date and length, with a week-by-week study plan
+- [WJEC Eduqas A Level Chemistry (A410)](https://getgradify.com/study-plan/chemistry-alevel/#exams): 3 exams between 28 May and 17 June 2027, each paper's date and length, with a week-by-week study plan
+- [WJEC Eduqas A Level Physics (A420)](https://getgradify.com/study-plan/physics-alevel/#exams): 3 exams between 21 May and 8 June 2027, each paper's date and length, with a week-by-week study plan
+- [WJEC Eduqas A Level Computer Science (A500)](https://getgradify.com/study-plan/computing-alevel/#exams): 2 exams between 7 June and 15 June 2027, each paper's date and length, with a week-by-week study plan
+- [WJEC Eduqas A Level Psychology (A290)](https://getgradify.com/study-plan/psychology-alevel/#exams): 3 exams between 18 May and 9 June 2027, each paper's date and length, with a week-by-week study plan
+- [WJEC Eduqas A Level Sociology (A200)](https://getgradify.com/study-plan/sociology-alevel/#exams): 3 exams between 14 May and 10 June 2027, each paper's date and length, with a week-by-week study plan
+
 ## Features
 - [Every Gradify feature](https://getgradify.com/features/): what each one does, how to use it and what's free
 - [Online courses](https://getgradify.com/features/online-courses/): Gradify has free online courses on every one of its subject sites, from GCSE core and primary to medicine, law and physics
@@ -185,7 +233,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [A winter break revision plan for January exams](https://getgradify.com/guides/winter-revision-plan/): Rest properly first, then keep the term's material alive with 20 minutes of flashcards a day, and save the intensive revision (two 50-minute blocks plus past questions a day) for the last two weeks
 - [A first-year study system: set it up in freshers' week](https://getgradify.com/guides/freshers-study-system/): A simple system beats a perfect one: one folder per module, notes filed the same day, one weekly review session per module, and flashcards made as you go rather than in May
 - [Failed an exam? A resit recovery plan](https://getgradify.com/guides/exam-resit-recovery/): A failed exam is information, not a verdict
-- [Resits, capped marks and compensation, explained](https://getgradify.com/guides/resits-and-compensation/): At most UK universities, a failed module can be resat, but the resit mark is often capped at the pass mark (usually 40% for undergraduates)
+- [Resits, capped marks and compensation, explained](https://getgradify.com/guides/resits-and-compensation/): At most UK universities, a failed module can be resat, but the resit mark is often capped: at the pass mark at many universities, and lower at some (the University of Manchester caps undergraduate referral marks at 30)
 - [Seven study myths that waste revision time](https://getgradify.com/guides/study-myths/): Many of the most popular study habits (highlighting, re-reading, studying to your 'learning style', multitasking, and trusting AI summaries without checking) feel productive but do little for exam performance
 - [Study methods compared: which fits your workload?](https://getgradify.com/guides/study-methods/): The two methods with the strongest evidence are active recall (testing yourself) and spaced repetition (spreading reviews out)
 - [The blurting method: how to do it properly](https://getgradify.com/guides/blurting-method/): Blurting is writing down everything you can remember about a topic on a blank page, without notes, then checking it against your notes in a different colour and filling the gaps

@@ -7,12 +7,9 @@
   <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <meta name="twitter:image" content="https://getgradify.com/assets/og.png">
   <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
-  <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <meta name="robots" content="max-image-preview:large">
-  <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <link rel="alternate" hreflang="en-GB" href="https://getgradify.com/quality.html">
   <link rel="alternate" hreflang="x-default" href="https://getgradify.com/quality.html">
-  <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <meta property="og:title" content="How Gradify Checks Its Lessons: Quality and Coverage">
   <meta property="og:description" content="How Gradify holds its lessons to account: the Quality Constitution, an audit of every lesson on nine dimensions, and the qualifications it can honestly claim.">
   <meta property="og:type" content="website">
@@ -123,7 +120,7 @@
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
         <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> Every flashcard matched to the line of your notes it came from, every course lesson audited. Then you revise them at the right time.</p></div>
-        <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/#find">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
+        <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/explore.html#/sites">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
         <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>
@@ -142,7 +139,7 @@
       const q = await fetch("/kit/api/v1/quality.json").then((r) => r.json());
       const date = new Date(`${q.at}T12:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
       document.getElementById("audit-intro").textContent = `Every one of the ${q.lessons.toLocaleString("en-GB")} written lessons is scored on nine dimensions, on every change to Gradify. A course whose score drops can't be published until it's fixed or explained. Last baseline: ${date}.`;
-      document.getElementById("stats").innerHTML = [[q.overall, "overall, out of 100"], [q.lessons.toLocaleString("en-GB"), "lessons audited"], [q.reviewed, "reviewed by a subject expert"]].map(([v, t]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join("");
+      document.getElementById("stats").innerHTML = [[q.overall, "overall, out of 100"], [q.lessons.toLocaleString("en-GB"), "lessons audited"], [q.reviewed, "reviewed by a subject expert"], ...(q.checkedBy?.checked ? [[`${q.checkedBy.checked} of ${q.checkedBy.units}`, `units checked by ${q.checkedBy.by}${q.checkedBy.latest ? `, latest ${new Date(`${q.checkedBy.latest}T12:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}` : ""}`]] : [])].map(([v, t]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join("");
       document.getElementById("dims").innerHTML = Object.entries(q.dims).map(([k, v]) => `<div class="dim"><span>${NAMES[k]}</span><i style="--v:${v}%" role="img" aria-label="${NAMES[k]}: ${v} out of 100"></i><b>${v}</b></div>`).join("");
       document.getElementById("cov").innerHTML = Object.entries(STATUS).map(([k, s]) => `<div class="stat"><b>${q.coverage[k]}</b><span>${esc(s.name)}: ${esc(s.line)}</span></div>`).join("");
       document.getElementById("courses").innerHTML = q.courses.map((c) => `<tr><td><b>${esc(c.name)}</b></td><td>${c.lessons}</td><td>${c.serves.map((s) => esc(s.q ? QUALIFICATIONS[s.q].name : "Gradify's own curriculum")).join("<br>")}</td><td>${c.serves.map((s) => `<span class="pill ${s.status}">${esc(STATUS[s.status].name)}</span>`).join("<br>")}</td><td>${c.overall}</td></tr>`).join("");

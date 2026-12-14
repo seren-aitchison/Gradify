@@ -128,6 +128,15 @@ if (import.meta.url === `file://${process.argv[1]}`) {
 export async function qualityJson() {
   const sum = summarise(await audit());
   const base = JSON.parse(await readFile(new URL("docs/quality/baseline.json", ROOT), "utf8"));
-  return { api: 1, about: "Gradify's quality audit: structural scores for every written lesson (scripts/quality-audit.mjs). Not proof that students learn; see docs/QUALITY-CONSTITUTION.md.", at: base.at, lessons: sum.lessons, reviewed: sum.reviewed, overall: sum.overall, dims: sum.dims, coverage: sum.coverage,
+  // units a person has checked (data/quality/checks.json, scripts/record-check.mjs), out of the units in these courses
+  const { checkFor } = await import("../kit/data/checks.js");
+  const checks = JSON.parse(await readFile(new URL("data/quality/checks.json", ROOT), "utf8"));
+  let units = 0, checked = 0, latest = null;
+  for (const c of sum.courses) {
+    const api = await readFile(new URL(`kit/api/v1/courses/${c.slug}.json`, ROOT), "utf8").then(JSON.parse, () => null);
+    for (const u of api?.units || []) { units++; const k = checkFor(checks, c.slug, u.id); if (k) { checked++; if (!latest || k.date > latest) latest = k.date; } }
+  }
+  const checkedBy = { units, checked, latest, by: "Seren Aitchison" };
+  return { checkedBy, api: 1, about: "Gradify's quality audit: structural scores for every written lesson (scripts/quality-audit.mjs). Not proof that students learn; see docs/QUALITY-CONSTITUTION.md.", at: base.at, lessons: sum.lessons, reviewed: sum.reviewed, overall: sum.overall, dims: sum.dims, coverage: sum.coverage,
     courses: sum.courses.map((c) => ({ slug: c.slug, name: c.name, lessons: c.lessons, overall: c.overall, dims: c.dims, serves: c.coverage.serves.map((x) => ({ q: x.q, status: x.status })) })) };
 }

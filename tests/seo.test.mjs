@@ -3,7 +3,7 @@
 // AI-assistant referrals being recognised.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import { outputs, withHeadTags } from "../scripts/build-seo.mjs";
 import { fitTitle, fitDesc } from "../scripts/seo/shell.mjs";
 import { existsSync } from "node:fs";
@@ -67,10 +67,11 @@ test("pilot lesson pages: the lesson's own notes, one h1, canonical to itself, o
   assert.deepEqual(Object.keys(PILOT), ["biology", "chemistry", "law"]);
   for (const [p, h] of pages) {
     assert.equal((h.match(/<h1[\s>]/g) || []).length, 1, p);
-    assert.match(h, /class="lesson-notes"><section/, `${p}: notes rendered`);
+    assert.match(h, /class="lesson-notes">(?:<div class="ll-box ll-callbox ll-bigidea">[\s\S]*?)?<section/, `${p}: notes rendered`);
     assert.match(h, /Open this lesson in the course/, p);
   }
-  assert.match(files.get("lessons/biology/u02-04/index.html"), /<img src="\/kit\/diagrams\/svg\/bio-animal-cell\.wide\.svg" alt="[^"]{20,}"/);
+  // drawn inline when the page is built (both widths), described for screen readers
+  assert.match(files.get("lessons/biology/u02-04/index.html"), /<figure class="lesson-dg" data-src="\/kit\/diagrams\/svg\/bio-animal-cell\.wide\.svg"><div class="ll-figbody"><svg [^>]*role="img" aria-label="[^"]{20,}"/);
   assert.ok(pages.filter(([, h]) => /noindex/.test(h)).length <= 3, "the quality floor only catches the odd short lesson");
   assert.match(files.get("scigradify/biology/index.html"), /href="\/lessons\/biology\/u02-04\/"/);
   assert.ok(MIN_WORDS >= 200);
@@ -104,6 +105,17 @@ test("llms.txt and robots.txt welcome AI assistants", async () => {
   const robots = await read("robots.txt");
   for (const bot of ["OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Google-Extended"]) assert.match(robots, new RegExp(`User-agent: ${bot}`));
   assert.equal(files.get(`${INDEXNOW_KEY}.txt`).trim(), INDEXNOW_KEY);
+  // the study plans with real exam dates, board by board, each pointing at the plan's exam table
+  for (const board of ["AQA", "Pearson Edexcel", "OCR", "WJEC Eduqas"]) {
+    const block = llms.match(new RegExp(`\n## ${board}: June 2027 exams\n([\\s\\S]*?)\n\n`))?.[1];
+    assert.ok(block, `llms.txt has a ${board} section`);
+    for (const [, name, path, n] of block.matchAll(/^- \[([^\]]+)\]\(https:\/\/getgradify\.com\/(study-plan\/[\w-]+\/)#exams\): (\d+) exams? /gm)) {
+      assert.ok(name.startsWith(board), `${name} is listed under ${board}`); assert.ok(Number(n) >= 1 && Number(n) <= 4, `${name}: ${n} sittings`);
+      const html = files.get(`${path}index.html`) || await read(`${path}index.html`);
+      assert.match(html, /<h2 id="exams">/, `${path} has its exam table`); assert.ok(html.includes(`If you sit ${name}`) || html.includes(name.replace(/&/g, "&amp;")), `${path} names ${name}`);
+    }
+    assert.ok(block.split("\n").length >= 8, `${board} lists its plans`);
+  }
 });
 
 test("degree classification: credit-weighted years, the weighting and the boundaries", () => {
@@ -283,7 +295,7 @@ test("the speed guard, llms-full.txt and large image previews", async () => {
 test("batch 5: cite this page, self-hosted fonts, speed buckets, deploy retry", async () => {
   const g = files.get("guides/command-words/index.html");
   assert.match(g, /<details class="cite no-print" id="cite">/);
-  assert.match(g, /id="cite-apa">Gradify\. \(2026, November 23\)\. <i>Exam command words: what each one wants<\/i>\. https:\/\/getgradify\.com\/guides\/command-words\//);
+  assert.match(g, /id="cite-apa">Gradify\. \(2026, December 14\)\. <i>Exam command words: what each one wants<\/i>\. https:\/\/getgradify\.com\/guides\/command-words\//);
   assert.doesNotMatch(files.get("tools/index.html"), /id="cite"/, "tools aren't cited");
   for (const [p, h] of files) if (p.endsWith(".html")) assert.doesNotMatch(h, /fonts\.googleapis\.com\/css2\?family=Geist/, `${p}: Geist is self-hosted`);
   assert.match(g, /rel="preload" href="\/assets\/fonts\/Inter-Variable\.woff2" as="font"/);
@@ -412,7 +424,8 @@ test("lesson pages answer questions the way students ask them, each a heading wi
     pages++;
     const sec = html.match(/<section class="lesson-qa">([\s\S]*?)<\/section>/)?.[1];
     assert.ok(sec, `${path}: a "Questions this page answers" section`);
-    const qs = [...sec.matchAll(/<h3 id="([^"]+)">([^<]+)<\/h3><p>/g)];
+    // as built: each question a fold you open (scripts/seo/prerender-lesson.mjs), its answer inside it
+    const qs = [...sec.matchAll(/<details class="lp-fold" id="([^"]+)"><summary><span class="lp-ft"><b>([^<]+)<\/b><\/span>[\s\S]*?<div class="lp-fb"><p>/g)];
     assert.ok(qs.length >= 3, `${path}: at least three questions, each with its answer`);
     assert.equal(new Set(qs.map((m) => m[1])).size, qs.length, `${path}: each question has its own anchor`);
     for (const [, , q] of qs) assert.doesNotMatch(q, /^What is (a |the )?[A-Z][a-z]+\?$|“[A-Z][a-z]+” mean/, `${path}: "${q}" reads as a student would type it`);
@@ -420,7 +433,7 @@ test("lesson pages answer questions the way students ask them, each a heading wi
   }
   assert.ok(pages >= 80 && total >= 500, `${pages} lesson pages, ${total} questions`);
   const law = files.get("lessons/law/u01-12/index.html");
-  assert.match(law, /<h3 id="q-what-happened-in-pepper-v-hart">What happened in Pepper v Hart\?<\/h3>/);
+  assert.match(law, /<details class="lp-fold" id="q-what-happened-in-pepper-v-hart"><summary><span class="lp-ft"><b>What happened in Pepper v Hart\?<\/b>/);
   assert.match(files.get("lessons/biology/u02-04/index.html"), /<li id="lysosomes"><b>Lysosomes<\/b>/);
 });
 
@@ -497,4 +510,77 @@ test("entity graph on ten sampled generated pages: any full Organization node ca
     const orgs = nodesOf(files.get(p)).flatMap((n) => [n, n.publisher, n.author]).filter((n) => n && n["@id"] === "https://getgradify.com/#org" && n.email);
     for (const o of orgs) { assert.ok(o.areaServed.includes("GB"), p); assert.ok(o.sameAs.length >= 1, p); }
   }
+});
+
+test("each glossary term sends readers to three indexable topic pages, at a part those pages have", async () => {
+  const { GLOSSARY_TOPICS, TRY_AT } = await import("../scripts/seo/glossary-more.mjs");
+  const terms = (await readdir(new URL("../glossary/", import.meta.url), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name);
+  assert.deepEqual(Object.keys(GLOSSARY_TOPICS).sort(), terms.sort(), "every glossary term has its topics");
+  const seen = new Set();
+  for (const [term, [at, topics]] of Object.entries(GLOSSARY_TOPICS)) {
+    assert.ok(TRY_AT[at], `${term}: ${at} is a part of a topic page`); assert.equal(topics.length, 3, term);
+    const page = await read(`glossary/${term}/index.html`);
+    for (const [p, name] of topics) {
+      const html = await read(`topics/${p}/index.html`);
+      assert.doesNotMatch(html, /name="robots" content="noindex/, `${p} is indexable`);
+      assert.match(html, new RegExp(` id="${at}"`), `${p} has #${at}`);
+      assert.ok(html.includes(`<h1>${name.replace(/&/g, "&amp;")}: revision notes`) || html.includes(`>${name}: revision notes`), `${p} is still called ${name}`);
+      assert.ok(page.includes(`href="/topics/${p}/#${at}"`), `glossary/${term} links to ${p}#${at}`);
+      seen.add(p);
+    }
+  }
+  assert.ok(seen.size >= 40, "spread across topics, not the same few");
+});
+
+test("comparison pages state Free's real limits and show the real app", async () => {
+  const { FREE } = await import("../kit/data/limits.js");
+  const slugs = (await readdir(new URL("../compare/", import.meta.url), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name);
+  assert.ok(slugs.length >= 7);
+  for (const s of slugs) {
+    const html = await read(`compare/${s}/index.html`);
+    // Gradify's own row never says just "Free": Free has limits (kit/data/limits.js)
+    assert.doesNotMatch(html, /<th scope="row">Gradify<\/th><td>[^<]*<\/td><td>Free(;[^<]*)?<\/td>/, `${s}: Gradify's row says only Free`);
+    assert.match(html, new RegExp(`${FREE.flashcards} flashcard sets`), `${s} states the Free flashcard limit`);
+    assert.doesNotMatch(html, /every course are free|class tools are planned/, `${s} repeats an old claim`);
+    // the two screenshots, with their real sizes and descriptions
+    for (const [img, w, h] of [["cards", 1664, 1096], ["study", 1480, 1012]]) {
+      assert.match(html, new RegExp(`<img src="/assets/screens/compare/${img}\\.webp" width="${w}" height="${h}"[^>]* alt="[^"]{40,}"`), `${s} shows ${img}`);
+      assert.ok(existsSync(new URL(`../assets/screens/compare/${img}.webp`, import.meta.url)));
+    }
+  }
+});
+
+test("no indexable search page has a meta description cut off with an ellipsis", () => {
+  // fitDesc (scripts/seo/shell.mjs) ends a too-long description with "…"; a snippet that stops mid-phrase loses clicks,
+  // so each page's own description fits in 155 characters, or its generator picks the longest version that does
+  const cut = [];
+  for (const [p, html] of files) {
+    if (!p.endsWith(".html") || /<meta name="robots" content="noindex/.test(html)) continue;
+    const d = html.match(/<meta name="description" content="([^"]*)">/)?.[1];
+    if (d?.endsWith("…")) cut.push(p);
+  }
+  assert.deepEqual(cut, [], `descriptions cut off: ${cut.slice(0, 10).join(", ")}`);
+});
+
+test("note and PDF tool pages state the Free plan's real limit in their search snippet", async () => {
+  const { FREE } = await import("../kit/data/limits.js");
+  for (const s of ["pdf-to-flashcards", "notes-to-flashcards", "powerpoint-to-flashcards"]) assert.match(files.get(`${s}/index.html`), new RegExp(`<meta name="description" content="[^"]*Free plan: ${FREE.flashcards} flashcard sets`), s);
+  for (const s of ["study-guide-maker", "lecture-notes-to-mind-map", "notes-to-cheat-sheet"]) assert.match(files.get(`${s}/index.html`), new RegExp(`<meta name="description" content="[^"]*${FREE.tool} uses`), s);
+});
+
+test("every indexable page is linked from at least two others and is at most three clicks from the homepage", async () => {
+  // the internal link graph over every page in the sitemap, read from the built pages (generated and hand-written)
+  const urls = [...new Set((await sitemapUrls()).map((u) => u.replace("https://getgradify.com/", "")))];
+  const live = new Set(urls), file = (u) => (u === "" || u.endsWith("/") ? `${u}index.html` : u);
+  const out = new Map(), inbound = new Map(urls.map((u) => [u, 0]));
+  for (const u of urls) {
+    const html = await read(file(u)).catch(() => "");
+    const to = new Set([...html.matchAll(/href="\/([^"#?]*)/g)].map((m) => m[1]).filter((x) => x !== u && live.has(x)));
+    out.set(u, to); for (const x of to) inbound.set(x, inbound.get(x) + 1);
+  }
+  const depth = new Map([["", 0]]); let front = [""];
+  while (front.length) { const next = []; for (const u of front) for (const x of out.get(u) || []) if (!depth.has(x)) { depth.set(x, depth.get(u) + 1); next.push(x); } front = next; }
+  const thin = urls.filter((u) => u !== "" && inbound.get(u) < 2), deep = urls.filter((u) => !(depth.get(u) <= 3));
+  assert.deepEqual(thin, [], `linked from fewer than two pages: ${thin.slice(0, 10).join(", ")}`);
+  assert.deepEqual(deep, [], `more than three clicks from the homepage (or unreachable): ${deep.slice(0, 10).join(", ")}`);
 });

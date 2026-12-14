@@ -5,6 +5,7 @@
 import { clusterOfTool } from "./clusters.mjs";
 import { faq, related, esc } from "./shell.mjs";
 import { toolExtraHtml, seriesNav } from "./links.mjs";
+import { actionCard } from "../../kit/core/action-card.js";
 
 const U = "2026-11-23";
 export const CATS = { grades: "Grades and marks", plan: "Plan your revision", focus: "Focus and wellbeing", write: "Coursework and writing", exam: "Exam technique", teach: "For teachers", science: "Science and maths calculators" };
@@ -69,7 +70,7 @@ export const TOOLS2 = [
     faq: [["How long does it take to read 30 pages?", "About an hour for light reading, an hour and a half for a textbook, and two hours or more for a dense academic paper, before making notes."]],
     next: [["pdf-to-flashcards/", "PDF to flashcards"], ["notes-to-cheat-sheet/", "Notes to cheat sheet"]] },
   { slug: "topic-prioritiser", cat: "plan", mod: "tools-plan", tool: "prioritise", name: "Topic prioritiser", line: "Which topic first: weight against confidence.", best: "Best when you don't know where to start",
-    title: "Topic Prioritiser: What Should I Revise First? · Gradify", description: "List up to 10 topics with how much they're worth and how confident you are. Get them sorted: urgent and high-yield first, build confidence next, polish later.",
+    title: "Topic Prioritiser: What Should I Revise First? · Gradify", description: "List up to 10 topics with how much each is worth and how confident you are. Get them sorted: urgent, high-yield topics first, then confidence, then polish.",
     answer: "List your topics with an exam weight (1 to 5) and your confidence (1 to 5). Topics worth a lot that you're shaky on go first; anything you're unsure of comes next; topics you're confident in get a quick polish at the end.",
     ui: `${rows("Add a topic")}${RES}`,
     example: { r: [{ topic: "Cardiac cycle", weight: "5", conf: "2" }, { topic: "Renal physiology", weight: "4", conf: "3" }, { topic: "Cell signalling", weight: "2", conf: "2" }, { topic: "Homeostasis", weight: "3", conf: "5" }] },
@@ -110,7 +111,7 @@ export const TOOLS2 = [
     faq: [["Where do I find grade boundaries?", "Exam boards (AQA, OCR, Edexcel/Pearson, WJEC, CCEA, IB) publish them for each paper on their websites after results day. Use the boundaries for the exact paper and year you sat."]],
     next: [["tools/mistake-log/", "Mistake log"], ["guides/exam-technique/", "Exam technique guide"]] },
   { slug: "drug-calculation-practice", updated: "2026-12-06", cat: "exam", mod: "tools-plan", tool: "drugs", name: "Drug calculation practice for nurses", line: "Tablets, liquids, IV and drip rates, mg/kg doses: worked answers and practice questions.", best: "Best before a nursing numeracy test or placement",
-    title: "Drug Calculations for Nurses: Calculator and Practice Questions", description: "Practise nursing drug calculations: tablets, oral liquids, IV pump rates, drip rates and weight-based doses, with mg, g and microgram conversions, worked steps and practice questions.",
+    title: "Drug Calculations for Nurses: Calculator and Practice Questions", description: "Practise nursing drug calculations: tablets, oral liquids, IV pump and drip rates, weight-based doses and unit conversions, with worked steps.",
     answer: "Choose the type of calculation and enter the numbers from the prescription and the stock. You'll get the answer with each step of the working. Then practise with new questions and check your answer against the worked solution. The formulas are the standard ones: what you want ÷ what you have (× the volume, for liquids); volume ÷ hours for a pump; volume × drop factor ÷ minutes for a drip.",
     ui: `<div class="grid">${sel("kind", "Calculation", [["tablets", "Tablets", 1], ["liquid", "Oral liquid or injection volume"], ["pump", "IV rate by pump (mL/h)"], ["drip", "IV drip rate (drops/min)"], ["weight", "Dose by weight (mg/kg)"]])}</div>
       <div class="grid"><div data-for="tablets liquid">${n("want", "Dose prescribed", 1000)}</div><div data-for="tablets liquid">${sel("wantUnit", "Prescribed in", [["g", "g"], ["mg", "mg", 1], ["microgram", "micrograms"]])}</div><div data-for="tablets liquid">${n("have", "Stock strength", 500)}</div><div data-for="tablets liquid">${sel("haveUnit", "Stock in", [["g", "g"], ["mg", "mg", 1], ["microgram", "micrograms"]])}</div><div data-for="liquid">${n("per", "In a volume of (mL)", 5)}</div>
@@ -148,7 +149,7 @@ export const TOOLS2 = [
     faq: [["What does C1V1 = C2V2 mean?", "The amount of solute doesn't change when you dilute: concentration × volume before equals concentration × volume after."], ["Do the units matter in C1V1 = C2V2?", "Use the same concentration units on both sides and the same volume units on both sides; then any unit works, because they cancel."], ["How do I work out how much water to add?", "Water to add = V₂ − V₁: the final volume minus the volume of stock you started with."]],
     next: [["tools/molarity-calculator/", "Molarity calculator"], ["tools/unit-converter/", "Unit converter"], ["checklists/stem-practical/", "STEM practical checklist"]] },
   { slug: "standard-deviation-calculator", cat: "science", mod: "tools-plan", tool: "sd", name: "Standard deviation calculator", line: "Sample and population SD, mean, variance and standard error.", best: "Best for lab data, coursework and statistics questions",
-    title: "Standard Deviation Calculator: Sample and Population SD", description: "Free standard deviation calculator: paste your numbers to get the sample and population SD, mean, median, variance and standard error, with when to use each.",
+    title: "Standard Deviation Calculator: Sample and Population SD", description: "Free standard deviation calculator: paste numbers for the sample and population SD, mean, median, variance and standard error, and when to use each.",
     answer: "Paste or type your numbers, separated by commas, spaces or new lines. You get the mean, median, sample standard deviation (dividing by n − 1), population standard deviation (dividing by n), variance and standard error of the mean, plus which one to use: almost always the sample SD for experimental data.",
     ui: `<div class="grid">${ta("values", "Your numbers", 4, "e.g. 12.1, 11.8, 12.4, 12.0, 11.9")}</div>${RES}`,
     example: { f: { values: "2, 4, 4, 4, 5, 5, 7, 9" } },
@@ -204,7 +205,7 @@ export const TOOLS2 = [
     faq: [["What are the Hardy-Weinberg equations?", "p + q = 1 for the allele frequencies, and p² + 2pq + q² = 1 for the genotype frequencies."], ["Why start from the recessive phenotype?", "Only homozygous recessive individuals show the recessive trait, so their frequency is q², which you can observe directly; the dominant phenotype mixes p² and 2pq."], ["What does Hardy-Weinberg assume?", "A large population, random mating, and no mutation, migration or natural selection, so allele frequencies don't change between generations."]],
     next: [["tools/chi-squared-calculator/", "Chi-squared calculator"], ["terms/natural-selection/", "Natural selection explained"]] },
   { slug: "chi-squared-calculator", cat: "science", mod: "tools-plan", tool: "chi", name: "Chi-squared calculator", line: "χ², degrees of freedom and the critical value at p = 0.05.", best: "Best for biology genetics crosses, ecology and psychology",
-    title: "Chi-Squared Calculator: χ² Test With Critical Value", description: "Free chi-squared calculator: enter observed and expected counts to get χ², degrees of freedom, the critical value at p = 0.05 and whether to reject the null hypothesis.",
+    title: "Chi-Squared Calculator: χ² Test With Critical Value", description: "Free chi-squared calculator: enter observed and expected counts for χ², degrees of freedom, the critical value at p = 0.05 and whether to reject the null.",
     answer: "Enter your observed counts and the expected counts in the same order (or leave expected blank for an equal split). You get χ² = Σ (O − E)² ÷ E, the degrees of freedom (categories − 1), the critical value at p = 0.05, and whether the difference is significant.",
     ui: `<div class="grid">${ta("observed", "Observed counts", 2, "e.g. 315, 108, 101, 32")}${ta("expected", "Expected counts (blank = equal split)", 2, "e.g. 312.75, 104.25, 104.25, 34.75")}</div>${RES}`,
     example: { f: { observed: "315, 108, 101, 32", expected: "312.75, 104.25, 104.25, 34.75" } },
@@ -246,7 +247,7 @@ export const TOOLS2 = [
     faq: [["How do you calculate relative formula mass?", "Multiply the relative atomic mass (Ar) of each element by the number of its atoms in the formula, then add the results. Atoms inside brackets are multiplied by the number after the bracket."], ["What is the difference between Mr and molar mass?", "They're the same number. Mr has no units; molar mass is the mass of one mole, in g/mol."], ["What is the Mr of water?", "18: two hydrogen atoms (2 × 1) plus one oxygen atom (16)."]],
     next: [["tools/molarity-calculator/", "Molarity calculator"], ["tools/empirical-formula-calculator/", "Empirical formula calculator"], ["tools/chemical-equation-balancer/", "Chemical equation balancer"]] },
   { slug: "empirical-formula-calculator", updated: "2026-12-02", cat: "science", mod: "tools-plan", tool: "empirical", name: "Empirical formula calculator", line: "Masses or percentages to the simplest ratio, and the molecular formula.", best: "Best for GCSE and A level chemistry calculation questions",
-    title: "Empirical Formula Calculator: Step-by-Step Working", description: "Free empirical formula calculator: enter the mass or percentage of each element to get the empirical formula, and the molecular formula when you know the Mr.",
+    title: "Empirical Formula Calculator: Step-by-Step Working", description: "Free empirical formula calculator: enter each element's mass or percentage for the empirical formula, and the molecular formula when you know the Mr.",
     answer: "Enter each element's symbol and its mass in grams or its percentage by mass. The calculator divides each by its relative atomic mass to get moles, divides by the smallest to get the ratio, and scales up to whole numbers. Add the Mr to get the molecular formula.",
     ui: `<div class="grid">${[["C", 40], ["H", 6.7], ["O", 53.3], ["", ""]].map(([el, v], k) => i(`el${k + 1}`, `Element ${k + 1} symbol`, `type="text" value="${el}" maxlength="2" autocomplete="off" spellcheck="false"`) + n(`v${k + 1}`, `Element ${k + 1} mass (g) or %`, v, 'min="0" step="any"')).join("")}${n("mr", "Mr of the compound (optional)", 180, 'min="0" step="any"')}</div>${RES}`,
     example: { f: { el1: "Fe", v1: "72.4", el2: "O", v2: "27.6", el3: "", v3: "", el4: "", v4: "", mr: "" } },
@@ -270,7 +271,7 @@ export const TOOLS2 = [
     faq: [["How do you calculate moles?", "Moles = mass in grams ÷ relative formula mass (Mr). Rearranged, mass = moles × Mr."], ["What is the molar volume of a gas?", "At room temperature and pressure (about 20 °C and 1 atmosphere), one mole of any gas occupies 24 dm³ (24,000 cm³). At A level you may use pV = nRT instead."], ["What is a mole?", "The amount of substance containing 6.02 × 10²³ particles (the Avogadro constant)."]],
     next: [["tools/relative-formula-mass-calculator/", "Relative formula mass calculator"], ["tools/molarity-calculator/", "Molarity calculator"], ["tools/titration-calculator/", "Titration calculator"]] },
   { slug: "titration-calculator", updated: "2026-12-02", cat: "science", mod: "tools-plan", tool: "titration", name: "Titration calculator", line: "Concordant mean titre to the unknown concentration.", best: "Best for GCSE and A level titration write-ups and questions",
-    title: "Titration Calculator: Mean Titre to Concentration", description: "Free titration calculator: enter your titres, the titrant's concentration and the mole ratio to get the concordant mean titre and the unknown concentration.",
+    title: "Titration Calculator: Mean Titre to Concentration", description: "Free titration calculator: enter your titres, the titrant's concentration and the mole ratio for the concordant mean titre and unknown concentration.",
     answer: "Enter all your titres; the calculator picks the concordant ones (within 0.10 cm³) and averages them. Add the titrant's concentration, the volume of solution in the flask and the mole ratio from the balanced equation, and you get the unknown concentration in mol/dm³, step by step.",
     ui: `<div class="grid">${ta("titres", "Your titres (cm³)", 2, "e.g. 25.60, 24.45, 24.50, 24.40", "25.60, 24.45, 24.50, 24.40")}${n("cTitrant", "Concentration of the solution in the burette (mol/dm³)", 0.1, 'min="0" step="any"')}${n("vAnalyte", "Volume of solution in the flask (cm³)", 25, 'min="0" step="any"')}${n("ratioAnalyte", "Mole ratio: flask substance", 1, 'min="1" step="1"')}${n("ratioTitrant", "Mole ratio: burette substance", 1, 'min="1" step="1"')}</div>${RES}`,
     example: { f: { titres: "25.60, 24.45, 24.50, 24.40", cTitrant: "0.100", vAnalyte: "25.0", ratioAnalyte: "1", ratioTitrant: "2" } },
@@ -278,7 +279,7 @@ export const TOOLS2 = [
     faq: [["What are concordant results?", "Titres within 0.10 cm³ of each other. Average only those; leave out the rough first run and any that don't agree."], ["How do you calculate concentration from a titration?", "Find the moles in the burette (concentration × mean titre ÷ 1,000), use the mole ratio from the balanced equation to get the moles in the flask, then divide by the flask volume in dm³."], ["Why divide by 1,000?", "Burette and pipette volumes are in cm³, and concentration uses dm³: 1 dm³ = 1,000 cm³."]],
     next: [["tools/chemical-equation-balancer/", "Chemical equation balancer"], ["tools/moles-calculator/", "Moles calculator"], ["tools/molarity-calculator/", "Molarity calculator"]] },
   { slug: "quadratic-equation-solver", updated: "2026-12-02", cat: "science", mod: "tools-plan", tool: "quadratic", name: "Quadratic equation solver", line: "Roots, discriminant and turning point, exact where possible.", best: "Best for GCSE and A level maths",
-    title: "Quadratic Equation Solver: Roots, Discriminant and Working", description: "Free quadratic equation solver: enter a, b and c in ax² + bx + c = 0 to get the roots (as fractions or surds where exact), the discriminant and the turning point.",
+    title: "Quadratic Equation Solver: Roots, Discriminant and Working", description: "Free quadratic equation solver: enter a, b and c in ax² + bx + c = 0 for the roots (as surds or fractions where exact), the discriminant and turning point.",
     answer: "Enter a, b and c from ax² + bx + c = 0. The solver works out the discriminant, b² − 4ac, then the roots with the quadratic formula, x = (−b ± √(b² − 4ac)) ÷ 2a. Roots are shown as whole numbers or fractions when they're exact, in surd form when they aren't, and the turning point of the curve too.",
     ui: `<div class="grid">${n("a", "a (the x² number)", 1, 'step="any"')}${n("b", "b (the x number)", -5, 'step="any"')}${n("c", "c (the number on its own)", 6, 'step="any"')}</div>${RES}`,
     example: { f: { a: "2", b: "3", c: "-2" } },
@@ -294,7 +295,7 @@ export const TOOLS2 = [
     faq: [["How do you do a Punnett square?", "Write one parent's possible gametes along the top and the other's down the side, then fill each box with one allele from each. Count the genotypes and phenotypes to get the ratios."], ["What is the ratio for Aa × Aa?", "Genotypes 1 AA : 2 Aa : 1 aa; phenotypes 3 dominant : 1 recessive."], ["Why might real results not match the ratio?", "Ratios are probabilities, so small samples vary. Linked genes, codominance and lethal alleles also change them; test the fit with a chi-squared test."]],
     next: [["tools/chi-squared-calculator/", "Chi-squared calculator"], ["tools/hardy-weinberg-calculator/", "Hardy–Weinberg calculator"]] },
   { slug: "lincoln-index-calculator", updated: "2026-12-02", cat: "science", mod: "tools-plan", tool: "lincoln", name: "Lincoln index calculator (mark-release-recapture)", line: "Estimate a population from two samples.", best: "Best for GCSE and A level ecology fieldwork",
-    title: "Lincoln Index Calculator: Mark-Release-Recapture", description: "Free Lincoln index calculator: enter your first sample, second sample and marked recaptures to estimate the population size, with the formula and assumptions.",
+    title: "Lincoln Index Calculator: Mark-Release-Recapture", description: "Free Lincoln index calculator: enter your first sample, second sample and marked recaptures to estimate population size, with the formula and assumptions.",
     answer: "Enter how many animals you caught and marked first, how many you caught the second time, and how many of those were already marked. The estimate is population = (first sample × second sample) ÷ marked recaptures, the Lincoln index used in mark-release-recapture.",
     ui: `<div class="grid">${n("first", "Caught and marked in the first sample", 40, 'min="1" step="1"')}${n("second", "Caught in the second sample", 30, 'min="1" step="1"')}${n("marked", "Marked animals in the second sample", 6, 'min="1" step="1"')}</div>${RES}`,
     example: { f: { first: "64", second: "50", marked: "8" } },
@@ -327,7 +328,7 @@ export const TOOLS2 = [
     next: [["tools/speed-distance-time-calculator/", "Speed, distance and time calculator"], ["tools/specific-heat-capacity-calculator/", "Specific heat capacity calculator"], ["tools/unit-converter/", "Unit converter"]] },
   // ---------- focus ----------
   { slug: "study-timer", cat: "focus", mod: "tools-plan", tool: "timer", bar: false, name: "Study timer (Pomodoro, 50/10)", line: "Focus timer with brown noise, break ideas and a reflection log.", best: "Best for long library sessions",
-    title: "Pomodoro Timer for Studying: Free, With Brown Noise", description: "A free, distraction-free study timer: 25/5 or 50/10 Pomodoro, brown noise or rain made in your browser, break ideas, and a one-line reflection after each block.",
+    title: "Pomodoro Timer for Studying: Free, With Brown Noise", description: "A free, distraction-free study timer: 25/5 or 50/10 Pomodoro, brown noise or rain made in your browser, break ideas and a reflection after each block.",
     answer: "Pick 25/5 or 50/10, press Start and switch tabs: the tab title shows the time left. Optional brown noise, rain or white noise is made by your browser (nothing downloads). In each break you get ideas that aren't your phone, and after each block a 20-second reflection: one thing that clicked, one to revisit.",
     ui: `<div class="timer"><p class="goal-banner"></p><p class="timer-phase">Focus block 1</p><p class="timer-face" aria-live="off">25:00</p><div class="actions"><button type="button" class="btn btn-primary" data-start>Start</button><button type="button" class="ghost" data-reset-timer>Reset</button></div><div class="grid">${sel("preset", "Preset", [["25/5", "25 / 5 (Pomodoro)", 1], ["50/10", "50 / 10"], ["90/15", "90 / 15"], ["", "Custom"]])}${n("focus", "Focus minutes", 25, 'min="5" max="120"')}${n("rest", "Break minutes", 5, 'min="1" max="30"')}${sel("sound", "Sound", [["off", "Off", 1], ["brown", "Brown noise"], ["rain", "Rain"], ["white", "White noise"]])}</div><p class="break-ideas" hidden></p><div class="reflect" hidden><h2 class="h3">20-second reflection</h2><div class="grid">${i("clicked", "One thing that clicked", 'maxlength="140"')}${i("revisit", "One thing to revisit", 'maxlength="140"')}</div><div class="actions"><button type="button" class="ghost" data-save-reflect>Save to my log</button></div></div><h2 class="h3">Session log</h2><ul class="reflect-log"></ul><div class="actions"><button type="button" class="ghost" data-copy-log>Copy session log</button></div><h2 class="h3">Study with a friend</h2><div class="grid">${i("goal", "Today's goal", 'maxlength="120" placeholder="e.g. 20 pharmacology cards"')}</div><div class="actions"><button type="button" class="ghost" data-goal-link>Copy my goal link</button></div></div>${RES}`,
     worked: "A 3-hour library session at 50/10 is three focus blocks: 150 minutes of real work and three 10-minute breaks. Spend one break reviewing 3 flashcards and you've done 15 minutes of spaced recall without noticing.",
@@ -404,7 +405,7 @@ export const TOOLS2 = [
     faq: [["What's the difference between Harvard and APA?", "Both are author-date styles. APA puts the year in brackets after the authors and uses an ampersand (&) in brackets; Harvard (Cite Them Right) uses 'and', single quotation marks for article titles and 'Available at:' before links."], ["How is MLA different from APA?", "MLA (9th edition) gives authors' full first names, puts the year near the end of the entry, and cites in the text by surname and page with no comma, as in (Roediger and Karpicke 251). APA uses initials, puts the year straight after the authors, and cites by surname and year, as in (Roediger & Karpicke, 2006). English and other humanities courses tend to use MLA; psychology, education and the social sciences, APA."], ["How do Chicago footnotes work?", "In Chicago's notes and bibliography style, each citation is a numbered footnote. The first note to a source gives it in full (author's name first-name first, title, publication details and the page); later notes are shortened to surname, short title and page. The bibliography at the end lists every source alphabetically, with the first author's surname first. History courses often use it."], ["Which referencing style should I use?", "The one your department, syllabus or module handbook specifies. Medicine often uses Vancouver, engineering IEEE, psychology APA, English MLA, history Chicago and many UK subjects Harvard."]],
     next: [["checklists/proofreading/", "Proofreading checklist"], ["tools/lit-review-helper/", "Literature review helper"]] },
   { slug: "essay-outline-helper", cat: "write", mod: "tools-write", tool: "essay", name: "Essay outline helper", line: "Turn an essay question into a paragraph plan with word counts.", best: "Best before you start writing an essay",
-    title: "Essay Outline Generator: Paragraph Plan with Word Counts · Gradify", description: "Enter your essay question, word count and argument. Get a paragraph-by-paragraph plan (introduction, points, counter-argument, conclusion) with word counts.",
+    title: "Essay Outline Generator: Paragraph Plan with Word Counts · Gradify", description: "Enter your essay question, word count and argument. Get a paragraph-by-paragraph plan (introduction, points, counter-argument, conclusion) with words.",
     answer: "Enter the essay question, the word count, your one-sentence argument and how many main points you'll make. You get a paragraph plan with a word budget for each part and what each paragraph has to do: point, evidence, analysis, evaluation, link back.",
     ui: `<div class="grid">${ta("prompt", "Essay question", 2)}${ta("thesis", "Your argument in one sentence", 2)}</div><div class="grid">${n("words", "Word count", 2000, 'min="300" max="15000" step="100"')}${n("points", "Main points", 3, 'min="2" max="6"')}</div>${RES}`,
     example: { f: { prompt: "To what extent was the Treaty of Versailles responsible for the Second World War?", thesis: "Versailles created the grievances, but the Depression and appeasement turned them into war.", words: "2500", points: "3" } },
@@ -412,7 +413,7 @@ export const TOOLS2 = [
     faq: [["How do I structure an essay?", "An introduction that answers the question, body paragraphs that each make one point with evidence and analysis, a counter-argument, and a conclusion that weighs the points and answers the question directly."]],
     next: [["tools/citation-helper/", "Citation helper"], ["checklists/critical-analysis/", "Critical analysis checklist"], ["guides/command-words/", "Command words"]] },
   { slug: "seminar-prep-helper", cat: "write", mod: "tools-write", tool: "seminar", name: "Seminar prep helper", line: "Three talking points and two questions from a reading.", best: "Best the night before a seminar",
-    title: "Seminar Prep Helper: Talking Points from a Reading · Gradify", description: "Enter a reading, its main claim and one limitation. Get three seminar talking points and two questions to ask the group, so you're never silent in a tutorial.",
+    title: "Seminar Prep Helper: Talking Points from a Reading · Gradify", description: "Enter a reading, its main claim and one limitation. Get three seminar talking points and two questions to ask, so you're never silent in a tutorial.",
     answer: "Enter the reading, its core claim and one tension or limitation you noticed. You get three structured talking points (the argument, where it's strongest, the tension) and two questions to put to the group.",
     ui: `<div class="grid">${i("reading", "Reading (author, title)", 'maxlength="140"')}${ta("claim", "Its main claim", 2)}${ta("tension", "One tension or limitation", 2)}</div>${RES}`,
     example: { f: { reading: "Putnam, Bowling Alone", claim: "American social capital declined from the 1960s, driven largely by generational change and television", tension: "it measures traditional associations and may miss new forms of participation online" } },
@@ -452,7 +453,7 @@ export const TOOLS2 = [
     faq: [["How do I structure a literature review?", "By theme, not by author: group studies that agree, discuss where and why they disagree, and end with the gap your research addresses."]],
     next: [["tools/citation-helper/", "Citation helper"], ["tools/research-question-helper/", "Research question helper"]] },
   { slug: "group-project-planner", cat: "write", mod: "tools-write", tool: "group", name: "Group project planner", line: "Split tasks fairly and set check-ins before the deadline.", best: "Best at the first group meeting",
-    title: "Group Project Planner: Split Tasks Fairly · Free · Gradify", description: "Enter your group members, tasks with rough hours and the deadline. Get a balanced task split and three internal check-ins, ready to paste into the group chat.",
+    title: "Group Project Planner: Split Tasks Fairly · Free · Gradify", description: "Enter your group, tasks with rough hours and the deadline. Get a balanced task split and three check-ins, ready to paste into the group chat.",
     answer: "List the group members and the tasks with rough hours (one per line, like 'Literature review | 6'). The planner gives the biggest tasks out first to whoever has the least so far, so the load stays even, and sets three check-ins before the real deadline.",
     ui: `<div class="grid">${ta("members", "Members (one per line)", 4, "Aisha\nBen\nChloe")}${ta("tasks", "Tasks with hours (task | hours)", 6, "Literature review | 6\nData analysis | 8\nSlides | 4\nIntroduction | 3")}</div><div class="grid">${i("due", "Deadline", 'type="date"')}</div>${RES}`,
     example: { f: { members: "Aisha\nBen\nChloe", tasks: "Literature review | 6\nData analysis | 8\nSlides | 4\nIntroduction | 3\nConclusion | 2\nEditing and references | 3", due: "+28d" } },
@@ -486,13 +487,60 @@ for (const [slug, name, key, date, when] of SEASONS) TOOLS2.push({
   next: [["tools/exam-timetable-planner/", "Exam timetable planner"], ["study-plan/", "Study plans"]],
 });
 
+// Each science and maths calculator's own lesson: someone who has just used the tool is shown the lesson that teaches
+// the method, then that subject's practice questions, instead of the general "turn your notes into flashcards" box.
+// Checked against the live courses by tests/seo-tools.test.mjs (the lesson exists, with this title, in this unit).
+export const TOOL_LESSONS = {
+  "drug-calculation-practice": { course: "Pharmacy", slug: "pharmacy", page: "/pharmagradify/course/", unit: ["u06", "Pharmaceutical Calculations"], lesson: ["u06-09", "Dose calculations"] },
+  "unit-converter": { course: "Physics", slug: "physics", page: "/scigradify/physics/", unit: ["u01", "Foundations of Physics"], lesson: ["u01-05", "Unit conversions and prefixes"] },
+  "molarity-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-26", "Concentration in moles per cubic decimetre"] },
+  "dilution-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u01", "Foundations of Chemistry"], lesson: ["u01-22", "Dilutions"] },
+  "standard-deviation-calculator": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u12", "Probability"], lesson: ["u12-16", "Standard Deviation"] },
+  "magnification-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-107", "Microscopes, magnification and cell fractionation"] },
+  "ph-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-96", "Acids, bases and pH"] },
+  "percentage-yield-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-25", "Percentage yield and atom economy"] },
+  "atom-economy-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-25", "Percentage yield and atom economy"] },
+  "percentage-change-calculator": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u01", "Number and Arithmetic"], lesson: ["u01-29", "Percentage Change and Reverse Percentages"] },
+  "hardy-weinberg-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-176", "Populations, gene pools and the Hardy–Weinberg principle"] },
+  "chi-squared-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-175", "The chi-squared test in genetics"] },
+  "specific-heat-capacity-calculator": { course: "GCSE Core", slug: "gcse", page: "/youthgradify/course/", unit: ["u06", "Physics"], lesson: ["u06-09", "Specific heat capacity and latent heat"] },
+  "significant-figures-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u01", "Foundations of Chemistry"], lesson: ["u01-23", "Significant figures"] },
+  "relative-formula-mass-calculator": { course: "GCSE Core", slug: "gcse", page: "/youthgradify/course/", unit: ["u05", "Chemistry"], lesson: ["u05-06", "Conservation of mass and relative formula mass"] },
+  "empirical-formula-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-78", "The ideal gas equation and empirical formulae"] },
+  "chemical-equation-balancer": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u01", "Foundations of Chemistry"], lesson: ["u01-11", "Balancing equations"] },
+  "moles-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-23", "Moles and reacting masses"] },
+  "titration-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-33", "Titrations and acid strength"] },
+  "quadratic-equation-solver": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u03", "Algebra"], lesson: ["u03-13", "The Quadratic Formula"] },
+  "punnett-square-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-171", "Genotype, phenotype and monohybrid inheritance"] },
+  "lincoln-index-calculator": { course: "Ecology and Environmental Science", slug: "ecology", page: "/ecogradify/course/", unit: ["u02", "Population Ecology"], lesson: ["u02-04", "Estimating population size: mark–release–recapture"] },
+  "simpsons-diversity-index-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-131", "Biodiversity and the index of diversity"] },
+  "speed-distance-time-calculator": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u28", "School and Examination Mathematics"], lesson: ["u28-19", "Speed, Distance and Time"] },
+  "ohms-law-calculator": { course: "Physics", slug: "physics", page: "/scigradify/physics/", unit: ["u16", "Electric Circuits"], lesson: ["u16-03", "Ohm's law"] },
+};
+function toolLesson(slug) {
+  const L = TOOL_LESSONS[slug]; if (!L) return "";
+  const generic = /lessons$/i.test(L.unit[1]);
+  return actionCard({ kicker: "Learn the method", title: `${L.lesson[1]}: a free ${L.course} lesson`, why: "Step by step, with practice questions and flashcards as you go. No account needed.", art: false, cls: "compact",
+    actions: [{ label: "Start the lesson", icon: "book", href: `${L.page}#/lesson/${L.lesson[0]}`, attrs: 'data-cta="tool-lesson"' },
+      generic ? { label: `All ${L.course} topics`, icon: "layers", href: `/topics/${L.slug}/`, soft: true, attrs: 'data-cta="tool-topic"' } : { label: `Revise ${L.unit[1]}`, icon: "layers", href: `/topics/${L.slug}/${L.unit[0]}/`, soft: true, attrs: 'data-cta="tool-topic"' }] });
+}
+const toolNextStep = (slug) => { const L = TOOL_LESSONS[slug]; return L && { title: `Exam-style ${L.course} questions, with answers`, why: `Practise the calculation the way it's asked in the exam, then check your working against the answer.`,
+  actions: [{ label: `${L.course} practice questions`, icon: "target", href: `/questions/${L.slug}/` }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true }] }; };
+// the next step for a tool without its own lesson, by what the tool is for: someone who has worked out the grade they
+// need, or planned their weeks, is shown their course; writing tools and timers keep the general flashcards box
+export const catNextStep = (cat) => ({
+  grades: { title: "Know the grade you need? Plan how to get it", why: "Pick your subject and level, from GCSE to degree. Gradify teaches your course one step at a time and checks you with exam-style questions. Free.",
+    actions: [{ label: "Find your course", icon: "book", href: "/subjects/", attrs: 'data-cta="tool-course"' }, { label: "Revision timetable generator", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] },
+  plan: { title: "Fill your plan with the right topics", why: "Pick your subject and level, from GCSE to degree. Gradify teaches each topic one step at a time and checks you with exam-style questions, so every slot in your plan has something to do. Free.",
+    actions: [{ label: "Find your course", icon: "book", href: "/subjects/", attrs: 'data-cta="tool-course"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true }] },
+})[cat] || null;
 /** the page for one tool */
 export function toolPage(t, all) {
   const f = faq(t.faq), ex = t.example ? ` data-example='${JSON.stringify(t.example).replace(/'/g, "&#39;")}'` : "";
   const nextLinks = (t.next || []).map(([h, l]) => (h.includes("/") ? [h, l] : [`tools/${h}/`, l]));
   const sameCat = all.filter((x) => x.cat === t.cat && x.slug !== t.slug).slice(0, 4).map((x) => [`tools/${x.slug}/`, x.name, x.line]);
   return {
-    ...(t.cta ? { cta: t.cta } : {}),
+    ...(t.cta ? { cta: t.cta } : toolNextStep(t.slug) ? { cta: toolNextStep(t.slug) } : catNextStep(t.cat) ? { cta: catNextStep(t.cat) } : {}),
     path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, updated: t.updated || U, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]],
     schema: [APP(t.name, t.slug), f.schema],
     body: `<h1>${esc(t.name)}</h1><p class="answer">${t.answer}</p>
@@ -501,7 +549,7 @@ export function toolPage(t, all) {
       ${t.ui}
       <noscript><p>This tool runs in your browser and needs JavaScript. The worked example below shows the method.</p></noscript>
     </div>
-    <h2>Worked example</h2><p>${t.worked}</p>${t.example ? '<p class="no-print"><button type="button" class="mini" data-load-example>Load this example into the tool</button></p>' : ""}
+    <h2>Worked example</h2><p>${t.worked}</p>${t.example ? '<p class="no-print"><button type="button" class="mini" data-load-example>Load this example into the tool</button></p>' : ""}${toolLesson(t.slug)}
     ${toolExtraHtml(t.slug)}${(() => { const c = clusterOfTool(t.slug); return c ? `<p class="cluster-link"><b>Revising this topic?</b> <a href="/revision/${c.slug}/" data-cta="tool-cluster">${esc(c.h1)}</a>: the key formulae, common mistakes and ${c.questions.length} practice questions with answers.</p>` : ""; })()}
     <h2>Who it's for</h2><p>${esc(t.best)}. Free, no account, and nothing you type leaves your browser: it's saved on this device so it's here next time.</p>
     ${seriesNav(`tools/${t.slug}/`)}${f.html}${related("What to use next", [...nextLinks.map(([h, l]) => [h, l, ""]), ...sameCat].slice(0, 6))}

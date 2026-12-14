@@ -2,12 +2,12 @@
 //
 //   Explore › group (by stage of life, profession, subject…) › site › course › chapter › topic › lesson
 //
-// Overview (#/): the sites that have courses, grouped as on the Gradify homepage, each with its courses; recently
+// Overview (#/): the sites that have courses, grouped by stage, profession and subject, each with its courses; recently
 // explored; and a search over every course, chapter, topic and lesson. Course (#/course/<slug>[/<unitId>]): stages to
 // filter by, chapters as accordions (remembered; the one you came for opens), and inside each, topic preview cards
 // with their lessons, estimated time, the learner's own progress (from their answers: kit/learning/topic-status.js),
 // what the topic builds on and what it leads to (where the course has a concept graph), and one-click Start / Revise.
-// Nothing is locked: any lesson opens from here.
+// Nothing is locked: any lesson opens from here. Every site (#/sites): all the Gradify sites, with a course or not.
 //
 //   import { mountExplore } from "/kit/ui/explore.js"; mountExplore(document.getElementById("explore"));
 //
@@ -112,8 +112,23 @@ export function mountExplore(root) {
         return `<article class="gx-ex-site"><header>${tileHtml(s)}<div><a href="${esc(pathOf(s))}"><b>${esc(s.n)}</b></a><small>${esc(s.who || "")}</small></div></header>
           <ul>${cs.map((c) => { const p = coursePct(c), n = c.units.reduce((a, u) => a + u[3].length, 0); return `<li><a href="#/course/${esc(c.s)}"><span><b>${esc(c.n)}</b><small>${c.units.length} ${esc(c.U.toLowerCase())}s · ${n} lessons</small></span>${p != null ? `<em class="gx-ex-pct" title="${pc(p)} complete"><i style="width:${Math.max(3, p * 100)}%"></i></em>` : uiIcon("right")}</a></li>`; }).join("")}</ul></article>`;
       }).join("")}</div></section>`).join("")}
-      <p class="gx-ex-foot">Looking for a site without a course yet? <a href="/#find">Every Gradify site</a>.</p></div>`;
+      <p class="gx-ex-foot">Looking for a site without a course yet? <a href="#/sites">Every Gradify site</a>.</p></div>`;
     wireSearch(); studyPicker();
+  }
+
+  // ---------- every Gradify site (#/sites), with or without a course: the directory the homepage used to carry ----------
+  function allSites() {
+    const status = (s) => s.status || (s.built || (s.u && !s.soon) ? "live" : "soon");
+    const LABEL = { live: "Live", beta: "Beta", soon: "Coming soon", development: "In development", archived: "Archived", external: "Live" };
+    const hrefOfSite = (s) => (s.built ? pathOf(s) : s.u && !s.soon ? (/^https?:/.test(s.u) ? s.u : `https://${s.u}`) : "");
+    const count = GROUPS.reduce((a, g) => a + g.items.length, 0);
+    root.innerHTML = `${crumbs([["Gradify", "/"], ["Explore", "#/"], ["Every site", "#/sites"]])}
+      <header class="gx-ex-head"><h1>Every Gradify site</h1><p>${count} sites for every stage, profession and subject, all sharing one account and one app.</p></header>
+      ${GROUPS.map((g) => `<section class="gx-ex-sec"><h2>${esc(g.title)}</h2>${g.blurb ? `<p class="gx-ex-sub">${esc(g.blurb)}</p>` : ""}<div class="gx-ex-sites">${g.items.map((s) => {
+        const h = hrefOfSite(s), st = status(s), out = h && !s.built;
+        const name = h ? `<a href="${esc(h)}"${out ? ' target="_blank" rel="noopener"' : ""}><b>${esc(s.n)}</b></a>` : `<b>${esc(s.n)}</b>`;
+        return `<article class="gx-ex-site"><header>${tileHtml(s)}<div>${name}<small>${esc(s.who || "")} · ${esc(LABEL[st] || "Live")}</small></div></header><p class="gx-ex-sub">${esc(s.d || "")}</p></article>`;
+      }).join("")}</div></section>`).join("")}`;
   }
   // "What are you studying?" (kit/ui/study-picker.js): on the overview and the pathways start page
   const studyPicker = () => { const el = root.querySelector("[data-study-picker]"); if (el) import("./study-picker.js").then((m) => m.mountStudyPicker(el)).catch(() => el.remove()); };
@@ -188,9 +203,9 @@ export function mountExplore(root) {
       scrollTo({ top: 0 }); document.title = `${title} · Explore · Gradify`;
       return;
     }
-    if (view === "course" && slug) course(slug, unit); else overview();
+    if (view === "course" && slug) course(slug, unit); else if (view === "sites") allSites(); else overview();
     if (!unit) scrollTo({ top: 0 });
-    document.title = view === "course" ? `${idx.courses.find((c) => c.s === slug)?.n || "Course"} · Explore · Gradify` : "Explore · Gradify";
+    document.title = view === "sites" ? "Every Gradify site · Explore · Gradify" : view === "course" ? `${idx.courses.find((c) => c.s === slug)?.n || "Course"} · Explore · Gradify` : "Explore · Gradify";
   }
   loadIndex().then((x) => { idx = x; if (!idx.courses?.length) { root.innerHTML = emptyState({ icon: "offline", title: "Explore couldn't load", body: "The course list didn't arrive. Check your connection and try again.", actions: [{ label: "Try again", href: location.href, primary: true }] }); return; } route(); addEventListener("hashchange", route); });
 }
