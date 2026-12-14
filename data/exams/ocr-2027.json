@@ -1,0 +1,526 @@
+{
+ "about": "OCR's June 2027 exams for Gradify's study plans: dates from OCR's final timetables, marks and weightings from OCR's specifications (scripts/exams/ocr-exams.mjs). Check the board's own documents before the exam: timetables can change.",
+ "plans": {
+  "biology-gcse": {
+   "qualification": "OCR GCSE Gateway Biology A (J247)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "J247/01",
+     "name": "Paper 1 (Foundation) or Paper 3 (Higher)",
+     "duration": "1h 45m",
+     "date": "2027-05-11",
+     "session": "am",
+     "codes": [
+      "J247/01",
+      "J247/03"
+     ],
+     "marks": 90,
+     "weight": "50"
+    },
+    {
+     "code": "J247/02",
+     "name": "Paper 2 (Foundation) or Paper 4 (Higher)",
+     "duration": "1h 45m",
+     "date": "2027-06-10",
+     "session": "am",
+     "codes": [
+      "J247/02",
+      "J247/04"
+     ],
+     "marks": 90,
+     "weight": "50"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (GCSE)",
+     "url": "https://www.ocr.org.uk/Images/758618-june-2027-final-exam-timetable-gcse-and-cambridge-nationals.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR GCSE Gateway Biology A specification, version 4.0",
+     "url": "https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "chemistry-gcse": {
+   "qualification": "OCR GCSE Gateway Chemistry A (J248)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "J248/01",
+     "name": "Paper 1 (Foundation) or Paper 3 (Higher)",
+     "duration": "1h 45m",
+     "date": "2027-05-17",
+     "session": "am",
+     "codes": [
+      "J248/01",
+      "J248/03"
+     ],
+     "marks": 90,
+     "weight": "50"
+    },
+    {
+     "code": "J248/02",
+     "name": "Paper 2 (Foundation) or Paper 4 (Higher)",
+     "duration": "1h 45m",
+     "date": "2027-06-15",
+     "session": "am",
+     "codes": [
+      "J248/02",
+      "J248/04"
+     ],
+     "marks": 90,
+     "weight": "50"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (GCSE)",
+     "url": "https://www.ocr.org.uk/Images/758618-june-2027-final-exam-timetable-gcse-and-cambridge-nationals.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR GCSE Gateway Chemistry A specification, version 4.0",
+     "url": "https://www.ocr.org.uk/Images/234598-specification-accredited-gcse-gateway-science-suite-chemistry-a-j248.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "maths-gcse": {
+   "qualification": "OCR GCSE Mathematics (J560)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "J560/01",
+     "name": "Paper 1 (Foundation) or Paper 4 (Higher), calculator",
+     "duration": "1h 30m",
+     "date": "2027-05-14",
+     "session": "am",
+     "codes": [
+      "J560/01",
+      "J560/04"
+     ],
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "J560/02",
+     "name": "Paper 2 (Foundation) or Paper 5 (Higher), non-calculator",
+     "duration": "1h 30m",
+     "date": "2027-05-27",
+     "session": "am",
+     "codes": [
+      "J560/02",
+      "J560/05"
+     ],
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "J560/03",
+     "name": "Paper 3 (Foundation) or Paper 6 (Higher), calculator",
+     "duration": "1h 30m",
+     "date": "2027-06-14",
+     "session": "am",
+     "codes": [
+      "J560/03",
+      "J560/06"
+     ],
+     "marks": 100,
+     "weight": "33⅓"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (GCSE)",
+     "url": "https://www.ocr.org.uk/Images/758618-june-2027-final-exam-timetable-gcse-and-cambridge-nationals.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR GCSE Mathematics specification, version 2.1",
+     "url": "https://www.ocr.org.uk/Images/168982-specification-gcse-mathematics.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "computing-gcse": {
+   "qualification": "OCR GCSE Computer Science (J277)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "J277/01",
+     "name": "Computer systems",
+     "duration": "1h 30m",
+     "date": "2027-05-10",
+     "session": "am",
+     "marks": 80,
+     "weight": "50"
+    },
+    {
+     "code": "J277/02",
+     "name": "Computational thinking, algorithms and programming",
+     "duration": "1h 30m",
+     "date": "2027-05-19",
+     "session": "pm",
+     "marks": 80,
+     "weight": "50"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (GCSE)",
+     "url": "https://www.ocr.org.uk/Images/758618-june-2027-final-exam-timetable-gcse-and-cambridge-nationals.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR GCSE Computer Science specification, version 3.1",
+     "url": "https://www.ocr.org.uk/Images/558027-specification-gcse-computer-science-j277.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "biology-alevel": {
+   "qualification": "OCR A Level Biology A (H420)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "H420/01",
+     "name": "Biological processes",
+     "duration": "2h 15m",
+     "date": "2027-06-07",
+     "session": "pm",
+     "marks": 100,
+     "weight": "37"
+    },
+    {
+     "code": "H420/02",
+     "name": "Biological diversity",
+     "duration": "2h 15m",
+     "date": "2027-06-14",
+     "session": "pm",
+     "marks": 100,
+     "weight": "37"
+    },
+    {
+     "code": "H420/03",
+     "name": "Unified biology",
+     "duration": "1h 30m",
+     "date": "2027-06-18",
+     "session": "am",
+     "marks": 70,
+     "weight": "26"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (AS and A Level)",
+     "url": "https://www.ocr.org.uk/Images/758622-june-2027-final-exam-timetable-as-a-level-core-maths-and-fsmq.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR A Level Biology A specification, version 4.1",
+     "url": "https://www.ocr.org.uk/Images/687834-download-a-level-specification.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "chemistry-alevel": {
+   "qualification": "OCR A Level Chemistry A (H432)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "H432/01",
+     "name": "Periodic table, elements and physical chemistry",
+     "duration": "2h 15m",
+     "date": "2027-05-28",
+     "session": "am",
+     "marks": 100,
+     "weight": "37"
+    },
+    {
+     "code": "H432/02",
+     "name": "Synthesis and analytical techniques",
+     "duration": "2h 15m",
+     "date": "2027-06-10",
+     "session": "am",
+     "marks": 100,
+     "weight": "37"
+    },
+    {
+     "code": "H432/03",
+     "name": "Unified chemistry",
+     "duration": "1h 30m",
+     "date": "2027-06-17",
+     "session": "am",
+     "marks": 70,
+     "weight": "26"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (AS and A Level)",
+     "url": "https://www.ocr.org.uk/Images/758622-june-2027-final-exam-timetable-as-a-level-core-maths-and-fsmq.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR A Level Chemistry A specification, version 3.1",
+     "url": "https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "physics-alevel": {
+   "qualification": "OCR A Level Physics A (H556)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "H556/01",
+     "name": "Modelling physics",
+     "duration": "2h 15m",
+     "date": "2027-05-21",
+     "session": "am",
+     "marks": 100,
+     "weight": "37"
+    },
+    {
+     "code": "H556/02",
+     "name": "Exploring physics",
+     "duration": "2h 15m",
+     "date": "2027-05-27",
+     "session": "pm",
+     "marks": 100,
+     "weight": "37"
+    },
+    {
+     "code": "H556/03",
+     "name": "Unified physics",
+     "duration": "1h 30m",
+     "date": "2027-06-08",
+     "session": "am",
+     "marks": 70,
+     "weight": "26"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (AS and A Level)",
+     "url": "https://www.ocr.org.uk/Images/758622-june-2027-final-exam-timetable-as-a-level-core-maths-and-fsmq.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR A Level Physics A specification, version 3.0",
+     "url": "https://www.ocr.org.uk/Images/171726-specification-accredited-a-level-gce-physics-a-h556.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "maths-a-level": {
+   "qualification": "OCR A Level Mathematics A (H240)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "H240/01",
+     "name": "Pure mathematics",
+     "duration": "2h",
+     "date": "2027-05-26",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "H240/02",
+     "name": "Pure mathematics and statistics",
+     "duration": "2h",
+     "date": "2027-06-09",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "H240/03",
+     "name": "Pure mathematics and mechanics",
+     "duration": "2h",
+     "date": "2027-06-16",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (AS and A Level)",
+     "url": "https://www.ocr.org.uk/Images/758622-june-2027-final-exam-timetable-as-a-level-core-maths-and-fsmq.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR A Level Mathematics A specification, version 3.1",
+     "url": "https://www.ocr.org.uk/Images/308723-specification-accredited-a-level-gce-mathematics-a-h240.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "computing-alevel": {
+   "qualification": "OCR A Level Computer Science (H446)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "H446/01",
+     "name": "Computer systems",
+     "duration": "2h 30m",
+     "date": "2027-06-07",
+     "session": "pm",
+     "marks": 140,
+     "weight": "40"
+    },
+    {
+     "code": "H446/02",
+     "name": "Algorithms and programming",
+     "duration": "2h 30m",
+     "date": "2027-06-15",
+     "session": "am",
+     "marks": 140,
+     "weight": "40"
+    },
+    {
+     "code": "H446/03",
+     "codes": [
+      "H446/03",
+      "H446/04"
+     ],
+     "name": "Programming project",
+     "nea": true,
+     "due": null,
+     "marks": 70,
+     "weight": "20"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (AS and A Level)",
+     "url": "https://www.ocr.org.uk/Images/758622-june-2027-final-exam-timetable-as-a-level-core-maths-and-fsmq.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR A Level Computer Science specification, version 3.0",
+     "url": "https://www.ocr.org.uk/Images/170844-specification-accredited-a-level-gce-computer-science-h446.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "psychology-alevel": {
+   "qualification": "OCR A Level Psychology (H567)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "H567/01",
+     "name": "Research methods",
+     "duration": "2h",
+     "date": "2027-05-18",
+     "session": "am",
+     "marks": 90,
+     "weight": "30"
+    },
+    {
+     "code": "H567/02",
+     "name": "Psychological themes through core studies",
+     "duration": "2h",
+     "date": "2027-05-25",
+     "session": "am",
+     "marks": 105,
+     "weight": "35"
+    },
+    {
+     "code": "H567/03",
+     "name": "Applied psychology",
+     "duration": "2h",
+     "date": "2027-06-09",
+     "session": "am",
+     "marks": 105,
+     "weight": "35"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (AS and A Level)",
+     "url": "https://www.ocr.org.uk/Images/758622-june-2027-final-exam-timetable-as-a-level-core-maths-and-fsmq.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR A Level Psychology specification, version 1.5",
+     "url": "https://www.ocr.org.uk/Images/171732-specification-accredited-a-level-gce-psychology-h567.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "sociology-alevel": {
+   "qualification": "OCR A Level Sociology (H580)",
+   "board": "OCR",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "H580/01",
+     "name": "Socialisation, culture and identity",
+     "duration": "1h 30m",
+     "date": "2027-05-14",
+     "session": "pm",
+     "marks": 90,
+     "weight": "30"
+    },
+    {
+     "code": "H580/02",
+     "name": "Researching and understanding social inequalities",
+     "duration": "2h 15m",
+     "date": "2027-05-21",
+     "session": "am",
+     "marks": 105,
+     "weight": "35"
+    },
+    {
+     "code": "H580/03",
+     "name": "Debates in contemporary society",
+     "duration": "2h 15m",
+     "date": "2027-06-10",
+     "session": "am",
+     "marks": 105,
+     "weight": "35"
+    }
+   ],
+   "sources": [
+    {
+     "what": "OCR June 2027 final exam timetable (AS and A Level)",
+     "url": "https://www.ocr.org.uk/Images/758622-june-2027-final-exam-timetable-as-a-level-core-maths-and-fsmq.pdf",
+     "page": "https://www.ocr.org.uk/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "OCR A Level Sociology specification, version 2.2",
+     "url": "https://www.ocr.org.uk/Images/170212-specification-accredited-a-level-gce-sociology.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  }
+ }
+}

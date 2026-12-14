@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { timetableRows, specPapers, PLANS } from "../scripts/exams/aqa-exams.mjs";
 import * as edexcel from "../scripts/exams/edexcel-exams.mjs";
+import * as ocr from "../scripts/exams/ocr-exams.mjs";
 
 const data = JSON.parse(await readFile(new URL("../data/exams/aqa-2027.json", import.meta.url), "utf8")).plans;
 
@@ -91,5 +92,53 @@ test("the study plan pages show the Edexcel exams and link both sources", async 
       assert.ok(html.includes(`<h3>If you sit ${e.qualification.replace(/&/g, "&amp;")}</h3>`), `${plan}: ${e.qualification}`);
       for (const s of e.sources) assert.ok(html.includes(`href="${s.url}"`), `${plan}: links ${s.url}`);
     }
+  }
+});
+
+// ---------- OCR ----------
+const oc = JSON.parse(await readFile(new URL("../data/exams/ocr-2027.json", import.meta.url), "utf8")).plans;
+
+test("OCR timetable rows: each paper once, Foundation and Higher papers at the same time as one paper", () => {
+  const t = ` J560/01        Paper 1 (Foundation – calculator)                      1 h 30 min        Fri                     14 May am
+ J560/02        Paper 2 (Foundation – non-calculator)                  1 h 30 min        Thu                     27 May am
+ J560/04        Paper 4 (Higher – calculator)                          1 h 30 min        Fri                     14 May am
+J560/01       Mathematics: Paper 1 (Foundation – calculator)               1 h 30 min   Friday      J198/01   Ancient History: Greece and Persia                        2h
+ H240/01         Pure mathematics                                 2h           Wed                     26 May pm`;
+  assert.deepEqual(ocr.timetableRows(t, "J560"), [
+    { code: "J560/01", codes: ["J560/01", "J560/04"], name: "Paper 1 (Foundation) or Paper 4 (Higher), calculator", duration: "1h 30m", date: "2027-05-14", session: "am" },
+    { code: "J560/02", name: "Paper 2 (Foundation – non-calculator)", duration: "1h 30m", date: "2027-05-27", session: "am" },
+  ]);
+  assert.deepEqual(ocr.timetableRows(t, "H240"), [{ code: "H240/01", name: "Pure mathematics", duration: "2h", date: "2027-05-26", session: "pm" }]);
+});
+
+test("OCR spec papers: the overview column's components, marks and shares in order, not marks in the prose", () => {
+  const layout = `Assessment Overview
+        Component 01 assesses content from Pure                         100 marks                      of total
+        Mathematics in a single section of 100 marks.                   Paper 1 (01)                   33⅓%
+        of approximately 50 marks each.                                 100 marks
+                                                                       Paper 2 (02)*                    33 13– %
+ Version 3.1 © Cambridge OCR 2026`;
+  assert.deepEqual(ocr.specPapers(layout), { comps: ["01", "02"], marks: [100, 100], weights: ["33⅓", "33⅓"] });
+});
+
+test("every OCR plan has each paper's date, length, marks and weighting, adding to 100%, and two linked OCR sources", () => {
+  assert.deepEqual(Object.keys(oc).sort(), Object.keys(ocr.PLANS).sort());
+  for (const [plan, e] of Object.entries(oc)) {
+    assert.ok(e.papers.length >= 2, plan);
+    for (const p of e.papers) {
+      if (!p.nea) { assert.match(p.date, /^2027-0[56]-\d{2}$/, plan); assert.match(p.session, /^(am|pm)$/); assert.match(p.duration, /^\d+h( \d+m)?$|^\d+m$/); }
+      assert.ok(p.marks > 0 && p.weight, `${plan} ${p.code}`);
+    }
+    const total = e.papers.reduce((s, p) => s + Number(String(p.weight).replace("⅓", ".3333")), 0);
+    assert.ok(Math.abs(total - 100) < 0.01, `${plan}: weightings add to ${total}`);
+    assert.equal(e.sources.length, 2); for (const s of e.sources) assert.match(s.url, /^https:\/\/www\.ocr\.org\.uk\/Images\//);
+  }
+});
+
+test("the study plan pages show the OCR exams and link both sources", async () => {
+  for (const [plan, e] of Object.entries(oc)) {
+    const html = await readFile(new URL(`../study-plan/${plan}/index.html`, import.meta.url), "utf8");
+    assert.ok(html.includes(`<h3>If you sit ${e.qualification}</h3>`), `${plan}: ${e.qualification}`);
+    for (const s of e.sources) assert.ok(html.includes(`href="${s.url}"`), `${plan}: links ${s.url}`);
   }
 });

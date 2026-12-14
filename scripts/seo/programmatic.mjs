@@ -283,37 +283,36 @@ const TIPS = {
 const familyOf = (slug) => Object.keys(FAMILY).find((k) => FAMILY[k].includes(slug)) || "general";
 
 // June 2027 exams for the study plans that have them, by board: AQA (data/exams/aqa-2027.json, scripts/exams/aqa-exams.mjs)
-// and Pearson Edexcel (data/exams/edexcel-2027.json, scripts/exams/edexcel-exams.mjs). Dates from each board's final
+// Pearson Edexcel (data/exams/edexcel-2027.json, scripts/exams/edexcel-exams.mjs) and OCR (data/exams/ocr-2027.json,
+// scripts/exams/ocr-exams.mjs). Dates from each board's final
 // timetable, marks and weightings from its specification, each source linked on the page.
 const examData = (f) => JSON.parse(readFileSync(new URL(`data/exams/${f}`, root), "utf8")).plans;
-const AQA_EXAMS = examData("aqa-2027.json"), EDEXCEL_EXAMS = examData("edexcel-2027.json");
-const examsFor = (key) => [AQA_EXAMS[key], ...(EDEXCEL_EXAMS[key] || [])].filter(Boolean);
-const BOARD_PAGE = { AQA: "AQA's dates and timetables", "Pearson Edexcel": "Pearson's exam timetables" };
+const AQA_EXAMS = examData("aqa-2027.json"), EDEXCEL_EXAMS = examData("edexcel-2027.json"), OCR_EXAMS = examData("ocr-2027.json");
+const examsFor = (key) => [AQA_EXAMS[key], ...(EDEXCEL_EXAMS[key] || []), OCR_EXAMS[key]].filter(Boolean);
+const BOARD_PAGE = { AQA: "AQA's dates and timetables", "Pearson Edexcel": "Pearson's exam timetables", OCR: "OCR's key dates and timetables" };
 const longDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 function examTable(e) {
   // one row per paper: tiers (1F, 1H) and a choice of programming language (1A, 1B …) sit on the same date
   const rows = [];
   for (const x of e.papers) {
     const base = x.nea ? x.code : x.code.replace(/[A-Z]$/, ""), same = !x.nea && rows.find((r) => r.base === base && r.date === x.date);
-    if (same) { same.codes.push(x.code); continue; }
-    rows.push({ ...x, base, codes: [x.code] });
+    if (same) { same.codes.push(x.code); same.merged = true; continue; }
+    rows.push({ ...x, base, codes: x.codes || [x.code] });
   }
-  for (const r of rows) if (r.codes.length > 1) {
+  for (const r of rows) if (r.merged) {
     const tiered = r.codes.every((c) => /[FH]$/.test(c));
     r.note = tiered ? "Foundation or Higher" : "one per programming language";
     if (!tiered) r.name = r.name.replace(/\s*\((?:Option [A-Z] - )?[^)]*\)\s*/, " ").trim().replace(/ On screen$/, " (on screen)");
   }
   const what = rows.some((r) => r.assesses);
   return `<h3>If you sit ${esc(e.qualification)}</h3>
-    <div class="scroll"><table class="exam-table"><thead><tr><th>Paper</th><th>Date</th><th>Length</th><th>Marks</th><th>Of the grade</th>${what ? "<th>What's assessed</th>" : ""}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.nea ? "Non-exam assessment" : r.name)}<br><small>${esc(r.codes.join(", "))}${r.note ? ` (${esc(r.note)})` : ""}</small></th><td data-label="Date">${r.nea ? `Coursework: your school sends ${esc(e.board)} the marks by ${esc(longDay(r.due))}` : `${esc(longDay(r.date))}, ${r.session === "am" ? "morning" : "afternoon"}`}</td><td data-label="Length">${r.nea ? "–" : esc(r.duration)}</td><td data-label="Marks">${r.marks ?? "–"}</td><td data-label="Of the grade">${r.weight ? `${esc(String(r.weight))}%` : "–"}</td>${what ? `<td data-label="What's assessed">${esc(r.assesses || "")}</td>` : ""}</tr>`).join("")}</tbody></table></div>
+    <div class="scroll"><table class="exam-table"><thead><tr><th>Paper</th><th>Date</th><th>Length</th><th>Marks</th><th>Of the grade</th>${what ? "<th>What's assessed</th>" : ""}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.nea ? "Non-exam assessment" : r.name)}<br><small>${esc(r.codes.join(", "))}${r.note ? ` (${esc(r.note)})` : ""}</small></th><td data-label="Date">${r.nea ? (r.due ? `Coursework: your school sends ${esc(e.board)} the marks by ${esc(longDay(r.due))}` : `Coursework, marked by your school and moderated by ${esc(e.board)}`) : `${esc(longDay(r.date))}, ${r.session === "am" ? "morning" : "afternoon"}`}</td><td data-label="Length">${r.nea ? "–" : esc(r.duration)}</td><td data-label="Marks">${r.marks ?? "–"}</td><td data-label="Of the grade">${r.weight ? `${esc(String(r.weight))}%` : "–"}</td>${what ? `<td data-label="What's assessed">${esc(r.assesses || "")}</td>` : ""}</tr>`).join("")}</tbody></table></div>
     <p class="exam-src"><small>Sources: ${e.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.what)}</a>`).join("; ")}; read ${esc(longDay(e.sources[0].read).replace(/^\w+, /, ""))}. Timetables can change: check <a href="${esc(e.sources[0].page)}" rel="noopener">${esc(BOARD_PAGE[e.board] || `${e.board}'s timetable`)}</a> before your exam.</small></p>`;
 }
 function examsBlock(key) {
   const list = examsFor(key); if (!list.length) return "";
-  const boards = [...new Set(list.map((e) => e.board))], others = ["AQA", "Pearson Edexcel", "OCR", "WJEC Eduqas"].filter((b) => !boards.includes(b));
-  const and = (xs) => xs.length > 1 ? `${xs.slice(0, -1).join(", ")} or ${xs.at(-1)}` : xs[0];
   return `<h2 id="exams">Your exams in June 2027</h2>
-    <p>Find your exam board below. Each paper's date and length are from the board's final timetable, and its marks and weighting from the board's specification. ${others.length ? `If you sit ${esc(and(others))}, your papers and dates are different: check your own board's timetable.` : ""}</p>
+    <p>Find your exam board below. Each paper's date and length are from the board's final timetable, and its marks and weighting from the board's specification. If your board isn't here, its papers and dates are different: check its own timetable.</p>
     ${list.map(examTable).join("\n    ")}`;
 }
 
