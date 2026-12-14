@@ -3,7 +3,7 @@
 // first two sentences, so search snippets and AI assistants can quote it.
 import { faq, related, optIn, esc } from "./shell.mjs";
 import { FREE } from "../../kit/data/limits.js";
-import { FREE_CELL } from "./compare-shared.mjs";
+import { FREE_CELL, PRO_PRICE } from "./compare-shared.mjs";
 import { TOOLS2, CATS } from "./tools2.mjs";
 import { toolExtraHtml, seriesNav, stagesBlock } from "./links.mjs";
 
@@ -229,8 +229,8 @@ const EMBED = `<!doctype html>
 export const LANDINGS = [
   {
     slug: "pdf-to-flashcards", name: "PDF to flashcards", line: "Upload a lecture PDF, get checked flashcards.",
-    title: "PDF to Flashcards: Free, No Sign-Up, Checked Against Notes",
-    description: "Turn a PDF into flashcards free, with no sign-up: upload it and get cards in about a minute, each matched to the line in your notes it came from.",
+    title: "PDF to Flashcards: Free Converter Checked Against Your Notes",
+    description: `Turn a PDF into flashcards, no sign-up: each card is matched to the line of your notes it came from. Free plan: ${FREE.flashcards} flashcard sets; Pro for more.`, how: "How do I turn a PDF into flashcards?",
     h1: "Turn a PDF into flashcards, checked against your notes", cta: ["/app.html#/new", "Upload a PDF"],
     answer: "Choose a PDF of your lecture notes or slides below and Gradify turns it into flashcards in about a minute, free and with no sign-up. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
     updated: "2026-12-05",
@@ -254,7 +254,7 @@ export const LANDINGS = [
   {
     slug: "notes-to-flashcards", name: "Notes to flashcards", line: "Paste any notes, get flashcards checked against them.", updated: "2026-12-06",
     title: "Notes to Flashcards: Free Converter, No Sign-Up",
-    description: "Paste your notes or upload a file and get flashcards free, with no sign-up. Every card is matched to the line of your notes it came from.",
+    description: `Paste notes or upload a file and get flashcards, no sign-up: each card matched to the line it came from. Free plan: ${FREE.flashcards} flashcard sets; Pro for more.`, how: "How do I turn my notes into flashcards?",
     h1: "Turn your notes into flashcards", cta: ["/app.html#/new", "Paste my notes"],
     answer: "Paste your notes below, typed, copied from Notion, Google Docs or OneNote, or in your own shorthand, and Gradify turns them into flashcards in about a minute, free and with no sign-up. Every card shows the line of your notes it came from, so you can check it.",
     tool: { pasteFirst: true, label: "Or choose a file", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "PDF, PowerPoint (.pptx), .txt or .md", button: "Make my flashcards", placeholder: "Paste your notes here: full sentences, “term: definition” lines, bullet points or shorthand" },
@@ -275,8 +275,8 @@ export const LANDINGS = [
   },
   {
     slug: "powerpoint-to-flashcards", name: "PowerPoint to flashcards", line: "Lecture slides and speaker notes into flashcards.", updated: "2026-12-06",
-    title: "PowerPoint to Flashcards: Free, No Sign-Up, From Your Slides",
-    description: "Turn a PowerPoint (.pptx) into flashcards free, with no sign-up: the text on every slide and the speaker notes, read on your device.",
+    title: "PowerPoint to Flashcards: Free, From Your Slides",
+    description: `Turn PowerPoint (.pptx) slides and speaker notes into flashcards, read on your device, no sign-up. Free plan: ${FREE.flashcards} flashcard sets; Pro for more.`, how: "How do I turn PowerPoint slides into flashcards?",
     h1: "Turn PowerPoint slides into flashcards", cta: ["/app.html#/new", "Choose a PowerPoint"],
     answer: "Choose a PowerPoint file (.pptx) below and Gradify reads the text on every slide, and the speaker notes, in your browser, then turns it into flashcards in about a minute. It's free, there's no sign-up, and every card shows the line of the slide it came from.",
     tool: { label: "Choose a PowerPoint or drop it here", accept: ".pptx,.pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/pdf", hint: "A .pptx file (from PowerPoint, Google Slides or Keynote) or a PDF of the slides", button: "Make my flashcards" },
@@ -298,8 +298,8 @@ export const LANDINGS = [
   },
   {
     slug: "study-guide-maker", name: "Study guide maker", line: "Key terms by topic, a mind map and flashcards from your notes.", updated: "2026-12-06",
-    title: "Study Guide Maker: Free, No Sign-Up, From Your Own Notes",
-    description: "Paste notes or upload a PDF or PowerPoint and get a study guide: key terms grouped by topic, a memory hook, a mind map and flashcards. Free.",
+    title: "Study Guide Maker: Free Study Guide From Your Notes",
+    description: `Paste notes or upload a PDF or PowerPoint for a study guide: key terms by topic, a memory hook, a mind map and flashcards. Free plan: ${FREE.tool} uses.`, how: "How do I make a study guide from my notes?",
     h1: "Make a study guide from your notes", cta: ["/app.html#/tools/convert", "Open the study guide maker"],
     answer: "Paste your notes or choose a file below and Gradify makes a study guide from them: key terms and definitions grouped by topic, with a memory hook, plus a mind map and flashcards from the same notes. Free, in your browser, with no sign-up.",
     tool: { pasteFirst: true, label: "Or choose a file", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "PDF, PowerPoint (.pptx), .txt or .md", button: "Make my study guide", placeholder: "Paste the notes for one topic or lecture" },
@@ -320,18 +320,18 @@ export const LANDINGS = [
   },
   {
     slug: "lecture-notes-to-mind-map", name: "Lecture notes to mind map", line: "Paste your notes, get a mind map you can edit.",
-    title: "Lecture Notes to Mind Map: Free Mind Map Maker from Notes · Gradify",
-    description: "Paste lecture notes or upload a PDF and get a mind map of the topic, free: main ideas, processes, concepts and examples, editable and exportable as PNG or SVG.",
+    title: "Lecture Notes to Mind Map: Free Mind Map Maker",
+    description: `Paste lecture notes or upload a PDF for an editable mind map of the topic, exportable as PNG or SVG. No sign-up; the free plan includes ${FREE.tool} uses.`, how: "How do I turn lecture notes into a mind map?",
     h1: "Turn lecture notes into a mind map", cta: ["/app.html#/tools/convert", "Make a mind map"],
     answer: "Paste your lecture notes or upload a PDF and Gradify draws a mind map of the topic: the big ideas in the middle, with processes, concepts and examples branching out. It's free, and you can drag, rename and add ideas, then export it as a PNG or SVG.",
     steps: [["Bring your notes", "Paste notes in any format, or upload a PDF."], ["Get the map", "Gradify groups your facts into the handful of topics a teacher would recognise, each on its own branch."], ["Make it yours", "Drag ideas, rename them (double-click), add a branch (Tab) or a sibling (Enter)."], ["Export or revise", "Download a 4K PNG or SVG, or turn the same notes into flashcards."]],
     why: "A mind map shows how ideas connect, which is what exam questions on processes and causes test. Drawing it from your own notes keeps it to your syllabus. See <a href=\"/glossary/dual-coding/\">dual coding</a> for why words plus a picture help.",
-    faq: [["Is the mind map maker free?", "Yes, making mind maps from your notes is free on Gradify."], ["Can I edit the mind map?", "Yes: move, rename, add and delete ideas, then export as PNG, SVG or Markdown."]],
+    faq: [["Is the mind map maker free?", `Yes, with no sign-up. On the free plan the notes converter can be used ${FREE.tool} times; <a href=\"/pricing.html\">Gradify Pro</a> is for more.`], ["Can I edit the mind map?", "Yes: move, rename, add and delete ideas, then export as PNG, SVG or Markdown."]],
   },
   {
     slug: "notes-to-cheat-sheet", name: "Notes to cheat sheet", line: "Condense your notes into a one-page revision sheet.",
-    title: "Notes to Cheat Sheet: Free One-Page Revision Sheet Maker · Gradify",
-    description: "Paste your notes and get a condensed one-page revision sheet, or a key-terms sheet with the definitions blank to test yourself. Free, printable, no account needed.",
+    title: "Notes to Cheat Sheet: Free One-Page Revision Sheet",
+    description: `Paste notes for a one-page revision sheet, or a key-terms sheet with blank definitions to test yourself. Printable, no sign-up; free plan: ${FREE.tool} uses.`, how: "How do I make a one-page revision sheet?",
     h1: "Turn your notes into a one-page revision sheet", cta: ["/app.html#/tools/convert", "Make a revision sheet"],
     answer: "Paste your notes and Gradify condenses them into a one-page cheat sheet of the key facts, grouped by topic. You can also print a key-terms sheet with the definitions left blank, so you can test yourself instead of re-reading.",
     steps: [["Paste your notes", "Any format: lecture notes, textbook summaries, your own shorthand."], ["Get the sheet", "The key facts are grouped under topic headings, on one page."], ["Print a test version", "A key-terms sheet with blank definitions turns the sheet into a quiz."], ["Revise from it", "Make flashcards from the same notes and let spaced repetition pace them."]],
@@ -373,12 +373,12 @@ export function landingPages() {
       body: `<h1>${l.h1}</h1><p class="answer">${l.answer}</p>
     ${l.tool ? handoffForm(l) : `<p><a class="btn btn-primary lg" href="${l.cta[0]}"><span>${l.cta[1]}</span> <span aria-hidden="true">→</span></a> <small>Free · no account needed to try it</small></p>`}
     ${l.example ? workedExample(l.example) : ""}
-    <h2>How it works</h2><ol>${l.steps.map(([n, t]) => `<li><b>${n}.</b> ${t}</li>`).join("")}</ol>
+    <h2>${l.how || "How it works"}</h2><ol>${l.steps.map(([n, t]) => `<li><b>${n}.</b> ${t}</li>`).join("")}</ol>
     <h2>Before and after</h2><div class="before-after"><div><b>Before</b><ul><li>60 pages of lecture PDFs</li><li>AI summaries you can't check</li><li>Re-reading and highlighting</li></ul></div><div><b>After</b><ul><li>Flashcards, each linked to the line it came from</li><li>A mind map of the topic</li><li>A 60-second recall drill and reviews timed to your exam</li></ul></div></div>
     <h2>Why it's different</h2><p>${l.why}</p>
     <h2>Use it for GCSE, A level, degree or SQE notes</h2><p>Works with notes from any course: GCSE, A level, IB and university modules, from first-year biochemistry to postgraduate law. The cards come only from what you bring, so they follow your course. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
     <p>Find your course: <a href="/gcse/">GCSE subjects</a> · <a href="/a-level/">A level subjects</a> · <a href="/exam-boards/">exam boards and qualifications</a> · <a href="/lawgradify/sqe/">the SQE explained</a></p>
-    ${l.cta[0].includes("convert") ? "" : `<h2>What's free</h2><p>${FREE_CELL}. See <a href="/pricing.html">pricing</a>, or how Gradify <a href="/compare/">compares with other study apps</a>.</p>`}
+    <h2>What's free</h2><p>${l.cta[0].includes("convert") ? `Free plan: the notes converter ${FREE.tool} times in all; Gradify Pro ${PRO_PRICE} for no limits` : FREE_CELL}. See <a href="/pricing.html">pricing</a>, or how Gradify <a href="/compare/">compares with other study apps</a>.</p>
     ${f.html}${related("Also useful", LANDINGS.filter((x) => x.slug !== l.slug).map((x) => [`${x.slug}/`, x.name, x.line]).concat([["guides/active-recall/", "The complete guide to active recall", "How to revise from the cards you make"]]))}`,
       cta: false,
     };
