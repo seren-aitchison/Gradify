@@ -28,8 +28,8 @@
   <link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="kit/styles/base.css">
   <script src="kit/core/theme-boot.js"></script>
-  <link rel="stylesheet" href="kit/styles/components.css">
-  <link rel="stylesheet" href="kit/app/app.css">
+  <!-- set-up and the welcome hide the app's bars (html.onb): decided before the first paint, so the page doesn't draw the
+       bars and then jump when kit/app/main.js opens the welcome (the same test as needsSetup in kit/data/profile.js) -->
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
   <link rel="modulepreload" href="./kit/app/main.js">
   <link rel="modulepreload" href="./kit/data/compare.js">
@@ -264,6 +264,12 @@
   <link rel="modulepreload" href="./kit/game/lifeos.js">
   <link rel="modulepreload" href="./kit/data/catalogue-ids.js">
   <!-- /module-preload -->
+  <script>try{var h=location.hash.replace(/^#\/?/,""),j=function(k){return JSON.parse(localStorage.getItem(k)||"null")},p=(j("gradify.v1")||{}).profile||{},l=p.learner&&Object.keys(p.learner).length?p.learner:j("gradify.learner")||{};if(/^(welcome|start)(\/|$)/.test(h)||!h&&(localStorage.getItem("gradify.welcome.resume")||!p.goal&&!l.skipped_at&&!Object.keys(localStorage).some(function(k){return/^sb-[\w-]+-auth-token$/.test(k)})))document.documentElement.classList.add("onb")}catch(e){}</script>
+  <link rel="stylesheet" href="kit/styles/components.css">
+  <link rel="stylesheet" href="kit/app/app.css">
+  <!-- the shared components' stylesheet, linked here rather than added by kit/ui/store.js once the app runs, so the bar's
+       buttons and the quick dock are styled in the first paint (the id tells ensureStyles it's already here) -->
+  <link rel="stylesheet" id="gx-css" href="kit/styles/ui.css">
   <script src="kit/vendor/supabase/supabase.js" defer></script>
   <script type="module" src="kit/app/main.js"></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gradify", "url": "https://getgradify.com/app.html", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "description": "Upload a PDF of your notes. Get flashcards checked against what you wrote, a mind map and a revision plan for your exam.", "publisher": {"@type": "Organization", "@id": "https://getgradify.com/#org", "name": "Gradify"}}</script>

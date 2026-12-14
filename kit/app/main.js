@@ -406,6 +406,9 @@ async function route() {
   // Back from a sign-in link made on the welcome's account screen, they carry on where they were.
   if (!location.hash.replace(/^#\/?/, "")) { const back = welcomeResume(); if (back) { location.replace(back); return; } }
   if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace(SITE || welcomeVariant() === "notes-first" ? "#/new" : "#/welcome/1"); return; }
+  // app.html guessed before the first paint whether set-up or the welcome opens (html.onb hides the bars): any other
+  // screen shows them
+  if (name !== "welcome" && name !== "start") document.documentElement.classList.remove("onb");
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
@@ -1428,10 +1431,16 @@ function setupNudgeHtml(why) {
 // ---------- one question at a time, and unfinished forms (docs/FORMS.md) ----------
 // Instead of a long set-up form: the single next thing worth knowing (kit/data/context.js nextQuestion), asked on
 // Today, answerable in one tap, skippable, and changeable later in Settings. Never asked twice once answered or skipped.
-async function contextAskInto(slot) {
-  if (!slot || needsSetup(profile)) return;
+// Today's one quick question, worked out before Today is drawn (contextAskInto(slot, it)), so the card is there in the
+// first paint rather than pushing the page down a moment later
+async function contextAsk() {
+  if (needsSetup(profile)) return { q: null };
   const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
-  const q = nextQuestion(ctx, { dismissed: dismissedQuestions() });
+  return { ctx, q: nextQuestion(ctx, { dismissed: dismissedQuestions() }) };
+}
+async function contextAskInto(slot, known = null) {
+  if (!slot || needsSetup(profile)) return;
+  const { ctx, q } = known || await contextAsk();
   if (!q) { slot.innerHTML = ""; return; }
   // the design system's action card, asking in a sentence, answered in place
   const course = ctx.course?.name || ctx.subject;
@@ -1552,6 +1561,7 @@ async function renderToday() {
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
   const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
+  const askNow = await contextAsk().catch(() => ({ q: null }));
   if (mine !== routeSeq) return;
   const X = spineContext({ s, m: M, profile, learner: learnerOf(profile), reviews });
   updateFab(X);
@@ -1589,7 +1599,7 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
-  contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
+  contextAskInto(view.querySelector("#ctx-ask"), askNow).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
   wireIntelOffer(view, offerNow, spineCtx(X, { reviews }));

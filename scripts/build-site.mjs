@@ -14,6 +14,7 @@ import { tmpdir } from "node:os";
 import { join, dirname, resolve, relative, sep, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import { transform, build as esbuild } from "esbuild";
+import { evalTracer } from "./csp-eval.mjs";
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -105,15 +106,15 @@ export function classify(files) {
 export async function build(out, { root = REPO, files = tracked(root) } = {}) {
   const { publish, unclassified } = classify(files);
   if (unclassified.length) throw new Error(`not in the allowlist or the exclusions: ${unclassified.join(", ")}. Add each to PUBLISH or EXCLUDE in scripts/build-site.mjs`);
-  const digests = [];
+  const digests = [], evalOf = evalTracer(root.endsWith(sep) ? root : root + sep);
   for (const f of publish) {
     await mkdir(dirname(join(out, f)), { recursive: true });
     await copyFile(join(root, f), join(out, f));
     await minifyFile(join(out, f), f);
-    if (f.endsWith(".html")) await writeFile(join(out, f), withCsp(await readFile(join(out, f), "utf8"), f));
+    if (f.endsWith(".html")) await writeFile(join(out, f), withCsp(await readFile(join(out, f), "utf8"), f, { evalFree: !evalOf(await readFile(join(root, f), "utf8"), f) }));
     if (f !== "sw.js") digests.push([f, createHash("sha256").update(await readFile(join(out, f))).digest("hex")]);
   }
-  for (const [f, hash] of await bundlePages(out, { root, publish })) digests.push([f, hash]);
+  for (const [f, hash] of await bundlePages(out, { root, publish, evalOf })) digests.push([f, hash]);
   await stampServiceWorker(out, deployVersion(digests));
   return publish;
 }
@@ -130,7 +131,7 @@ export const BUNDLE_DIR = "kit/bundle";
 // pages that are one app module rather than a course: app.html (the dashboard) loads about 160 modules unbundled
 const BUNDLED_APPS = ["kit/app/main.js"];
 const MODULE_SCRIPT = /<script type="module"(?: src="([^"]+)")?>([\s\S]*?)<\/script>\s*/g;
-export async function bundlePages(out, { root = REPO, publish }) {
+export async function bundlePages(out, { root = REPO, publish, evalOf = evalTracer(root.endsWith(sep) ? root : root + sep) }) {
   const entries = {}, sources = {};
   for (const f of publish.filter((x) => x.endsWith(".html"))) {
     const html = await readFile(join(root, f), "utf8"), dir = posix.dirname(f);
@@ -196,7 +197,8 @@ export async function bundlePages(out, { root = REPO, publish }) {
       first = false;
       return `${pre.map((p) => `<link rel="modulepreload" href="${url(p)}">`).join("")}<script type="module" src="${url(rel)}"></script>\n`;
     });
-    await writeFile(join(out, page), withCsp(html, page));
+    // a bundle runs the same modules as the page's sources, so the page keeps the eval decision made from them
+    await writeFile(join(out, page), withCsp(html, page, { evalFree: !evalOf(await readFile(join(root, page), "utf8"), page) }));
   }
   return made;
 }
@@ -220,9 +222,11 @@ async function minifyFile(path, name) {
 // hashes would churn on every edit if they lived in the source. Scripts run only from this site, the three pinned CDN
 // packages loaded on demand (Tesseract for reading images, KaTeX for maths), and the page's own inline scripts and
 // inline event handlers, each allowed by its SHA-256. So markup injected through innerHTML can't run script:
-// <img onerror=…> or javascript: links are refused. 'unsafe-eval' stays because the diagram renderers compile their
-// spec expressions with new Function (kit/diagrams/renderers.js, business-core.js) and pdf.js and Tesseract compile
-// code and WebAssembly. Styles, images and fetches stay broad: the policy is aimed at script injection.
+// <img onerror=…> or javascript: links are refused. 'unsafe-eval' is there only for pages that may need it: the diagram
+// renderers compile their spec expressions with new Function (kit/diagrams/renderers.js, business-core.js) and
+// Tesseract compiles WebAssembly. scripts/csp-eval.mjs follows each page's modules from its source and leaves eval out
+// of every page that can't reach code like that (most of the site). Styles, images and fetches stay broad: the
+// policy is aimed at script injection.
 const { SUPABASE_URL } = await import(new URL("../gradify.config.js", import.meta.url));
 export const CSP_SCRIPT_HOSTS = [
   "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/", // kit/notes/kb/view-blocks.js, kit/tools/handwriting.js
@@ -238,7 +242,7 @@ const sha256 = (s) => `'sha256-${createHash("sha256").update(s, "utf8").digest("
 const decodeAttr = (s) => s.replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 const INLINE_SCRIPT = /<script\b(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/gi;
 
-export function cspFor(html) {
+export function cspFor(html, { evalFree = false } = {}) {
   const scripts = new Set(), handlers = new Set();
   for (const m of html.matchAll(INLINE_SCRIPT)) scripts.add(sha256(m[1]));
   const markup = html.replace(INLINE_SCRIPT, "");
@@ -247,7 +251,7 @@ export function cspFor(html) {
   const supabase = SUPABASE_URL ? ` wss://${new URL(SUPABASE_URL).host}` : "";
   return [
     "default-src 'self'",
-    `script-src 'self' 'unsafe-eval'${handlers.size ? " 'unsafe-hashes'" : ""} ${[...scripts, ...handlers].join(" ")} ${CSP_SCRIPT_HOSTS.join(" ")} ${CSP_ANALYTICS_HOSTS.join(" ")}`.replace(/\s+/g, " "),
+    `script-src 'self'${evalFree ? "" : " 'unsafe-eval'"}${handlers.size ? " 'unsafe-hashes'" : ""} ${[...scripts, ...handlers].join(" ")} ${CSP_SCRIPT_HOSTS.join(" ")} ${CSP_ANALYTICS_HOSTS.join(" ")}`.replace(/\s+/g, " "),
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net/npm/katex@0.16.11/",
     "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net/npm/katex@0.16.11/",
     "img-src 'self' data: blob: https:",
@@ -263,9 +267,9 @@ export function cspFor(html) {
 }
 
 // the page with its CSP <meta> first in <head> (after <meta charset>, which must stay within the first bytes)
-export function withCsp(html, name = "page") {
+export function withCsp(html, name = "page", { evalFree = false } = {}) {
   if (/http-equiv=["']Content-Security-Policy["']/i.test(html)) throw new Error(`${name}: already has a CSP <meta>; the build writes it`);
-  const meta = `<meta http-equiv="Content-Security-Policy" content="${cspFor(html)}">`;
+  const meta = `<meta http-equiv="Content-Security-Policy" content="${cspFor(html, { evalFree })}">`;
   if (/<meta charset[^>]*>/i.test(html)) return html.replace(/<meta charset[^>]*>/i, (m) => `${m}\n  ${meta}`);
   if (/<head\b[^>]*>/i.test(html)) return html.replace(/<head\b[^>]*>/i, (m) => `${m}\n  ${meta}`);
   throw new Error(`${name}: no <head> to put the Content-Security-Policy in`);
@@ -371,11 +375,14 @@ export async function verify(out, { root = REPO, files = tracked(root) } = {}) {
     const text = await readFile(join(out, f), "utf8");
     for (const [name, re] of SECRET_PATTERNS) if (re.test(text)) problems.push(`${f}: looks like a ${name}`);
   }
-  // 6. every page carries a Content-Security-Policy that allows exactly its own inline scripts and handlers
+  // 6. every page carries a Content-Security-Policy that allows exactly its own inline scripts and handlers, and eval
+  // only where its source modules may need it (scripts/csp-eval.mjs)
+  const evalOf = evalTracer(root.endsWith(sep) ? root : root + sep);
   for (const f of built.filter((x) => x.endsWith(".html"))) {
     const html = await readFile(join(out, f), "utf8"), csp = cspOf(html);
+    const source = await readFile(join(root, f), "utf8").catch(() => null), evalFree = source !== null && !evalOf(source, f);
     if (!csp) problems.push(`${f}: no Content-Security-Policy`);
-    else if (csp !== cspFor(html)) problems.push(`${f}: its Content-Security-Policy doesn't match its inline scripts`);
+    else if (csp !== cspFor(html, { evalFree })) problems.push(`${f}: its Content-Security-Policy doesn't match its inline scripts or its need for eval`);
   }
   return { problems, files: built.length };
 }

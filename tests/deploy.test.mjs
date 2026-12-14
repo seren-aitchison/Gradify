@@ -6,6 +6,7 @@ import { mkdtemp, rm, writeFile, mkdir, readFile, readdir } from "node:fs/promis
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { existsSync, readFileSync } from "node:fs";
+import { evalTracer } from "../scripts/csp-eval.mjs";
 import { PUBLISH, EXCLUDE, BUNDLE_DIR, classify, workingTree, build, verify, references, cspFor, cspOf, withCsp, CSP_SCRIPT_HOSTS, CSP_ANALYTICS_HOSTS } from "../scripts/build-site.mjs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -156,7 +157,9 @@ test("every built page carries a CSP that matches its inline scripts, and a page
   try {
     const pages = (await readdir(out, { recursive: true })).filter((f) => f.endsWith(".html"));
     assert.ok(pages.length > 100);
-    for (const f of pages) { const html = await readFile(join(out, f), "utf8"); assert.equal(cspOf(html), cspFor(html), f); }
+    // eval only where the page's source modules may need it (scripts/csp-eval.mjs): decided from the source, as the build does
+    const evalOf = evalTracer();
+    for (const f of pages) { const html = await readFile(join(out, f), "utf8"), source = await readFile(new URL(f, root), "utf8"); assert.equal(cspOf(html), cspFor(html, { evalFree: !evalOf(source, f) }), f); }
     const f = join(out, "index.html");
     await writeFile(f, (await readFile(f, "utf8")).replace("</body>", "<script>alert(1)</script></body>"));
     const { problems } = await verify(out, { files: tracked() });

@@ -69,7 +69,20 @@ export function track(event, site, params) {
   if (!(EVENTS.includes(event) || (RHYTHM_LIVE && RHYTHM_EVENTS.includes(event)) || (ACTIONS_LIVE && ACTION_EVENTS.includes(event)) || (VITALS_LIVE && VITALS_EVENTS.includes(event)) || (PLUS_LIVE && PLUS_EVENTS.includes(event)) || (EXAM_LIVE && EXAM_EVENTS.includes(event))) || !analyticsAllowed()) return;
   const headers = { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json", Prefer: "return=minimal" };
   if (SUPABASE_ANON_KEY.startsWith("eyJ")) headers.Authorization = `Bearer ${SUPABASE_ANON_KEY}`;
-  fetch(`${SUPABASE_URL}/rest/v1/page_events`, { method: "POST", keepalive: true, headers, body: JSON.stringify(eventRow(event, site, globalThis, path)) }).catch(() => {});
+  if (countsBlocked()) return;
+  fetch(`${SUPABASE_URL}/rest/v1/page_events`, { method: "POST", keepalive: true, headers, body: JSON.stringify(eventRow(event, site, globalThis, path)) })
+    .then((r) => { if (r.status === 401 || r.status === 403) blockCounts(); })
+    .catch(() => { if (globalThis.navigator?.onLine !== false) blockCounts(); });
 }
+// a blocker, a firewall or an offline device refuses the first count: send no more this visit, so the
+// console doesn't fill with a failed request per event (the browser logs each one, caught or not)
+const BLOCKED = "gradify-counts-blocked";
+let blocked = false;
+function countsBlocked() {
+  if (blocked) return true;
+  try { blocked = sessionStorage.getItem(BLOCKED) === "1"; } catch { /* storage blocked */ }
+  return blocked;
+}
+function blockCounts() { blocked = true; try { sessionStorage.setItem(BLOCKED, "1"); } catch { /* storage blocked */ } }
 let viewed = false;
 export function trackView(site) { if (!viewed) { viewed = true; track("view", site); } }
