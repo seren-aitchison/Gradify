@@ -229,7 +229,7 @@ const EMBED = `<!doctype html>
 export const LANDINGS = [
   {
     slug: "pdf-to-flashcards", name: "PDF to flashcards", line: "Upload a lecture PDF, get checked flashcards.",
-    title: "PDF to Flashcards: Free Converter Checked Against Your Notes",
+    title: "PDF to Flashcards: Free, No Sign-Up, Checked Against Notes",
     description: `Turn a PDF into flashcards, no sign-up: each card is matched to the line of your notes it came from. Free plan: ${FREE.flashcards} flashcard sets; Pro for more.`, how: "How do I turn a PDF into flashcards?",
     h1: "Turn a PDF into flashcards, checked against your notes", cta: ["/app.html#/new", "Upload a PDF"],
     answer: "Choose a PDF of your lecture notes or slides below and Gradify turns it into flashcards in about a minute, free and with no sign-up. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
