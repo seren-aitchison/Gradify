@@ -68,6 +68,13 @@
     .plan .cta .btn { width: 100%; }
     .plan .cta .btn[aria-disabled="true"] { opacity: .55; cursor: not-allowed; transform: none; }
     .plan .cta p { margin: 0; color: var(--mute); font-size: 13px; text-align: center; line-height: 1.45; }
+    /* under Pro's button: the cancel and refund terms, and a way to send the page to whoever pays */
+    .plan .plan-after { display: grid; gap: 6px; justify-items: center; margin-top: 10px; }
+    .plan .plan-after p { margin: 0; color: var(--mute); font-size: 13px; text-align: center; line-height: 1.45; }
+    .plan .plan-after a { color: inherit; }
+    .plan .plan-after .share-msg:empty { display: none; }
+    .share-parent { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--fg); font: 600 14px var(--sans); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+    .share-parent svg { width: 16px; height: 16px; }
     .notify label { display: block; font-size: 14px; color: var(--mute); margin-bottom: 8px; text-align: center; }
     .notify-row { display: flex; gap: 8px; }
     .notify-row input { flex: 1; min-width: 0; padding: 12px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--inset); color: var(--fg); font: 15px var(--sans); }
@@ -188,6 +195,11 @@
           <p class="price-note">Everything in Free, plus:</p>
           <div id="plus-list"><!-- pricing:plus --><h3>No limits</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every lesson in every course</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every flashcard set and mind map</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Every tool, as often as you like<small>Lesson search, the mind map and flashcard creators, and the notes converter</small></span></li></ul><h3>Gradify Intelligence</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Smart Plan autopilot<small>Your week planned and kept on track for you</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Readiness forecasts</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Cards ordered by Gradify<small>What matters most and is fading comes first</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Adaptive card suggestions and revision recommendations</span></li></ul><h3>Exam preparation</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Timed exams<small>Over each part of a course and the whole course, with weak areas identified</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>The complete question bank for every course</span></li></ul><h3>Calendar and productivity</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Calendar import<small>Plan around a calendar file from Google, Apple, Outlook or your timetable, and export your plan to them</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Reminders, even when Gradify is closed</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Automatic study-block scheduling</span></li></ul><h3>Every device</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="#5fe3a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Study on all your devices<small>Notes, flashcards, mind maps, progress and revision history, up to date everywhere</small></span></li></ul><!-- /pricing:plus --></div>
           <div class="cta" id="plus-cta"></div>
+          <div class="plan-after">
+            <p><b>Cancel any time.</b> Cancel within 14 days of subscribing for a refund, less the days you've used it (<a href="/terms.html#plans">terms</a>).</p>
+            <button class="share-parent" type="button" data-share-parent><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg>Send this to a parent</button>
+            <p class="share-msg" aria-live="polite"></p>
+          </div>
         </article>
 
         <article class="plan glass later" id="pro-plan" aria-labelledby="pro-h">
@@ -204,11 +216,11 @@
 
       <section class="more" aria-labelledby="missing-h">
         <h2 id="missing-h">What's missing without Pro</h2>
-        <p>What Free keeps, and what only Gradify Pro does. Free never runs out of time and never asks for a card.</p>
+        <p>What Free keeps, and what only Gradify Pro does. Free never runs out of time and never asks for a card. Free's limits are totals: they don't reset each month (the Gradify AI allowances below do).</p>
         <div class="table-wrap" tabindex="0" role="region" aria-label="What's missing without Pro, scrolls sideways">
           <table class="missing">
             <thead><tr><th scope="col">What</th><th scope="col">Free</th><th scope="col">Gradify Pro</th></tr></thead>
-            <tbody id="missing-rows"><!-- pricing:missing --><tr><th scope="row">Flashcards checked against your notes</th><td>Included</td><td>Included</td></tr><tr><th scope="row">Lessons</th><td>10 in each course you start</td><td>Every lesson in every course</td></tr><tr><th scope="row">Flashcard sets</th><td>5 in all</td><td>Every set</td></tr><tr><th scope="row">Mind maps</th><td>5 in all</td><td>Every map</td></tr><tr><th scope="row">Tools (search, creators, converter)</th><td>5 uses of each</td><td>As often as you like</td></tr><tr><th scope="row">Study planning</th><td>Manual: you plan your own week</td><td>Smart Plan autopilot plans and keeps your week on track</td></tr><tr><th scope="row">Readiness forecasts</th><td>Not included</td><td>How ready you are for your exam</td></tr><tr><th scope="row">Order of your cards</th><td>Due cards</td><td>Ordered by what matters most and is fading first</td></tr><tr><th scope="row">Timed exams and question bank</th><td>Not included</td><td>Timed exams over each part of a course and the whole course, and the complete question bank</td></tr><tr><th scope="row">Calendar and reminders</th><td>Not included</td><td>Plan around a Google, Apple or Outlook calendar file, export your plan, and get reminders even when Gradify is closed</td></tr><tr><th scope="row">Study devices</th><td>One at a time; your work is readable on every device</td><td>Study on all your devices</td></tr><!-- /pricing:missing --></tbody>
+            <tbody id="missing-rows"><!-- pricing:missing --><tr><th scope="row">Flashcards checked against your notes</th><td>Included</td><td>Included</td></tr><tr><th scope="row">Lessons</th><td>10 in each course you start</td><td>Every lesson in every course</td></tr><tr><th scope="row">Flashcard sets</th><td>5 in all (doesn&#39;t reset)</td><td>Every set</td></tr><tr><th scope="row">Mind maps</th><td>5 in all (doesn&#39;t reset)</td><td>Every map</td></tr><tr><th scope="row">Tools (search, creators, converter)</th><td>5 uses of each, in all (doesn&#39;t reset)</td><td>As often as you like</td></tr><tr><th scope="row">Study planning</th><td>Manual: you plan your own week</td><td>Smart Plan autopilot plans and keeps your week on track</td></tr><tr><th scope="row">Readiness forecasts</th><td>Not included</td><td>How ready you are for your exam</td></tr><tr><th scope="row">Order of your cards</th><td>Due cards</td><td>Ordered by what matters most and is fading first</td></tr><tr><th scope="row">Timed exams and question bank</th><td>Not included</td><td>Timed exams over each part of a course and the whole course, and the complete question bank</td></tr><tr><th scope="row">Calendar and reminders</th><td>Not included</td><td>Plan around a Google, Apple or Outlook calendar file, export your plan, and get reminders even when Gradify is closed</td></tr><tr><th scope="row">Study devices</th><td>One at a time; your work is readable on every device</td><td>Study on all your devices</td></tr><!-- /pricing:missing --></tbody>
           </table>
         </div>
       </section>
@@ -283,6 +295,17 @@
     // the plans' prices and lists, the two tables and the billing questions are in the HTML above, written from
     // kit/data/pricing-page.js by scripts/build-pricing.mjs (so nothing moves as the page loads, and crawlers see them)
 
+
+    // "Send this to a parent": the phone's share sheet where there is one, otherwise the message is copied, otherwise
+    // an email is opened. The words are the student's to send; nothing is sent by Gradify.
+    const parentNote = () => `Could you look at Gradify Pro for my revision? It's ${pounds(PLAN_PRICES.plus.month)} a month: every lesson in every course, unlimited flashcards and mind maps, timed exams, and a plan that keeps my week on track before the exams. It can be cancelled any time, and within 14 days for a refund (less the days used). https://getgradify.com/pricing.html`;
+    document.querySelector("[data-share-parent]")?.addEventListener("click", async () => {
+      const text = parentNote(), msg = $(".share-msg");
+      track("share", "Gradify", { path: "/pricing/parent" });
+      try { if (navigator.share) { await navigator.share({ title: "Gradify Pro", text }); return; } } catch (e) { if (e?.name === "AbortError") return; }
+      try { await navigator.clipboard.writeText(text); msg.textContent = "Copied: paste it into a message to them."; return; } catch { /* no clipboard: email instead */ }
+      location.href = `mailto:?subject=${encodeURIComponent("Gradify Pro for my revision")}&body=${encodeURIComponent(text)}`;
+    });
 
     function notice(tone, title, text) {
       $("#status").innerHTML = `<div class="notice ${tone}" role="status"><span class="ic" aria-hidden="true">${tone === "ok" ? "✓" : tone === "warn" ? "!" : "i"}</span><p><b>${esc(title)}</b> ${esc(text)}</p></div>`;
