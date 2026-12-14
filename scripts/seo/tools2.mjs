@@ -5,6 +5,7 @@
 import { clusterOfTool } from "./clusters.mjs";
 import { faq, related, esc } from "./shell.mjs";
 import { toolExtraHtml, seriesNav } from "./links.mjs";
+import { actionCard } from "../../kit/core/action-card.js";
 
 const U = "2026-11-23";
 export const CATS = { grades: "Grades and marks", plan: "Plan your revision", focus: "Focus and wellbeing", write: "Coursework and writing", exam: "Exam technique", teach: "For teachers", science: "Science and maths calculators" };
@@ -486,13 +487,60 @@ for (const [slug, name, key, date, when] of SEASONS) TOOLS2.push({
   next: [["tools/exam-timetable-planner/", "Exam timetable planner"], ["study-plan/", "Study plans"]],
 });
 
+// Each science and maths calculator's own lesson: someone who has just used the tool is shown the lesson that teaches
+// the method, then that subject's practice questions, instead of the general "turn your notes into flashcards" box.
+// Checked against the live courses by tests/seo-tools.test.mjs (the lesson exists, with this title, in this unit).
+export const TOOL_LESSONS = {
+  "drug-calculation-practice": { course: "Pharmacy", slug: "pharmacy", page: "/pharmagradify/course/", unit: ["u06", "Pharmaceutical Calculations"], lesson: ["u06-09", "Dose calculations"] },
+  "unit-converter": { course: "Physics", slug: "physics", page: "/scigradify/physics/", unit: ["u01", "Foundations of Physics"], lesson: ["u01-05", "Unit conversions and prefixes"] },
+  "molarity-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-26", "Concentration in moles per cubic decimetre"] },
+  "dilution-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u01", "Foundations of Chemistry"], lesson: ["u01-22", "Dilutions"] },
+  "standard-deviation-calculator": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u12", "Probability"], lesson: ["u12-16", "Standard Deviation"] },
+  "magnification-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-107", "Microscopes, magnification and cell fractionation"] },
+  "ph-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-96", "Acids, bases and pH"] },
+  "percentage-yield-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-25", "Percentage yield and atom economy"] },
+  "atom-economy-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-25", "Percentage yield and atom economy"] },
+  "percentage-change-calculator": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u01", "Number and Arithmetic"], lesson: ["u01-29", "Percentage Change and Reverse Percentages"] },
+  "hardy-weinberg-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-176", "Populations, gene pools and the Hardy–Weinberg principle"] },
+  "chi-squared-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-175", "The chi-squared test in genetics"] },
+  "specific-heat-capacity-calculator": { course: "GCSE Core", slug: "gcse", page: "/youthgradify/course/", unit: ["u06", "Physics"], lesson: ["u06-09", "Specific heat capacity and latent heat"] },
+  "significant-figures-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u01", "Foundations of Chemistry"], lesson: ["u01-23", "Significant figures"] },
+  "relative-formula-mass-calculator": { course: "GCSE Core", slug: "gcse", page: "/youthgradify/course/", unit: ["u05", "Chemistry"], lesson: ["u05-06", "Conservation of mass and relative formula mass"] },
+  "empirical-formula-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-78", "The ideal gas equation and empirical formulae"] },
+  "chemical-equation-balancer": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u01", "Foundations of Chemistry"], lesson: ["u01-11", "Balancing equations"] },
+  "moles-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-23", "Moles and reacting masses"] },
+  "titration-calculator": { course: "Chemistry", slug: "chemistry", page: "/scigradify/chemistry/", unit: ["u21", "Chemistry lessons"], lesson: ["u21-33", "Titrations and acid strength"] },
+  "quadratic-equation-solver": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u03", "Algebra"], lesson: ["u03-13", "The Quadratic Formula"] },
+  "punnett-square-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-171", "Genotype, phenotype and monohybrid inheritance"] },
+  "lincoln-index-calculator": { course: "Ecology and Environmental Science", slug: "ecology", page: "/ecogradify/course/", unit: ["u02", "Population Ecology"], lesson: ["u02-04", "Estimating population size: mark–release–recapture"] },
+  "simpsons-diversity-index-calculator": { course: "Biology", slug: "biology", page: "/scigradify/biology/", unit: ["u15", "Biology lessons"], lesson: ["u15-131", "Biodiversity and the index of diversity"] },
+  "speed-distance-time-calculator": { course: "Mathematics", slug: "maths", page: "/mathgradify/course/", unit: ["u28", "School and Examination Mathematics"], lesson: ["u28-19", "Speed, Distance and Time"] },
+  "ohms-law-calculator": { course: "Physics", slug: "physics", page: "/scigradify/physics/", unit: ["u16", "Electric Circuits"], lesson: ["u16-03", "Ohm's law"] },
+};
+function toolLesson(slug) {
+  const L = TOOL_LESSONS[slug]; if (!L) return "";
+  const generic = /lessons$/i.test(L.unit[1]);
+  return actionCard({ kicker: "Learn the method", title: `${L.lesson[1]}: a free ${L.course} lesson`, why: "Step by step, with practice questions and flashcards as you go. No account needed.", art: false, cls: "compact",
+    actions: [{ label: "Start the lesson", icon: "book", href: `${L.page}#/lesson/${L.lesson[0]}`, attrs: 'data-cta="tool-lesson"' },
+      generic ? { label: `All ${L.course} topics`, icon: "layers", href: `/topics/${L.slug}/`, soft: true, attrs: 'data-cta="tool-topic"' } : { label: `Revise ${L.unit[1]}`, icon: "layers", href: `/topics/${L.slug}/${L.unit[0]}/`, soft: true, attrs: 'data-cta="tool-topic"' }] });
+}
+const toolNextStep = (slug) => { const L = TOOL_LESSONS[slug]; return L && { title: `Exam-style ${L.course} questions, with answers`, why: `Practise the calculation the way it's asked in the exam, then check your working against the answer.`,
+  actions: [{ label: `${L.course} practice questions`, icon: "target", href: `/questions/${L.slug}/` }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true }] }; };
+// the next step for a tool without its own lesson, by what the tool is for: someone who has worked out the grade they
+// need, or planned their weeks, is shown their course; writing tools and timers keep the general flashcards box
+export const catNextStep = (cat) => ({
+  grades: { title: "Know the grade you need? Plan how to get it", why: "Pick your subject and level, from GCSE to degree. Gradify teaches your course one step at a time and checks you with exam-style questions. Free.",
+    actions: [{ label: "Find your course", icon: "book", href: "/subjects/", attrs: 'data-cta="tool-course"' }, { label: "Revision timetable generator", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] },
+  plan: { title: "Fill your plan with the right topics", why: "Pick your subject and level, from GCSE to degree. Gradify teaches each topic one step at a time and checks you with exam-style questions, so every slot in your plan has something to do. Free.",
+    actions: [{ label: "Find your course", icon: "book", href: "/subjects/", attrs: 'data-cta="tool-course"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true }] },
+})[cat] || null;
 /** the page for one tool */
 export function toolPage(t, all) {
   const f = faq(t.faq), ex = t.example ? ` data-example='${JSON.stringify(t.example).replace(/'/g, "&#39;")}'` : "";
   const nextLinks = (t.next || []).map(([h, l]) => (h.includes("/") ? [h, l] : [`tools/${h}/`, l]));
   const sameCat = all.filter((x) => x.cat === t.cat && x.slug !== t.slug).slice(0, 4).map((x) => [`tools/${x.slug}/`, x.name, x.line]);
   return {
-    ...(t.cta ? { cta: t.cta } : {}),
+    ...(t.cta ? { cta: t.cta } : toolNextStep(t.slug) ? { cta: toolNextStep(t.slug) } : catNextStep(t.cat) ? { cta: catNextStep(t.cat) } : {}),
     path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, updated: t.updated || U, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]],
     schema: [APP(t.name, t.slug), f.schema],
     body: `<h1>${esc(t.name)}</h1><p class="answer">${t.answer}</p>
@@ -501,7 +549,7 @@ export function toolPage(t, all) {
       ${t.ui}
       <noscript><p>This tool runs in your browser and needs JavaScript. The worked example below shows the method.</p></noscript>
     </div>
-    <h2>Worked example</h2><p>${t.worked}</p>${t.example ? '<p class="no-print"><button type="button" class="mini" data-load-example>Load this example into the tool</button></p>' : ""}
+    <h2>Worked example</h2><p>${t.worked}</p>${t.example ? '<p class="no-print"><button type="button" class="mini" data-load-example>Load this example into the tool</button></p>' : ""}${toolLesson(t.slug)}
     ${toolExtraHtml(t.slug)}${(() => { const c = clusterOfTool(t.slug); return c ? `<p class="cluster-link"><b>Revising this topic?</b> <a href="/revision/${c.slug}/" data-cta="tool-cluster">${esc(c.h1)}</a>: the key formulae, common mistakes and ${c.questions.length} practice questions with answers.</p>` : ""; })()}
     <h2>Who it's for</h2><p>${esc(t.best)}. Free, no account, and nothing you type leaves your browser: it's saved on this device so it's here next time.</p>
     ${seriesNav(`tools/${t.slug}/`)}${f.html}${related("What to use next", [...nextLinks.map(([h, l]) => [h, l, ""]), ...sameCat].slice(0, 6))}

@@ -263,3 +263,20 @@ test("references: an organisation as author is kept whole, in every style", () =
   // people joined with "and" are still two people
   assert.equal(cite("harvard", "book", { authors: "Smith, J and Jones, K", year: "2020", title: "T" }).ref, "Smith, J. and Jones, K. (2020) *T*.");
 });
+
+// each calculator's "Learn the method" lesson (scripts/seo/tools2.mjs TOOL_LESSONS) is a real lesson, with that title, in
+// that unit of that course, and the built tool page links to it and to the subject's practice questions
+test("every tool lesson link points at a real lesson, and the page shows it", async () => {
+  const { TOOL_LESSONS } = await import("../scripts/seo/tools2.mjs");
+  const { courses } = await import("../scripts/seo/programmatic.mjs");
+  const { readFileSync, existsSync } = await import("node:fs");
+  const all = await courses();
+  for (const [slug, L] of Object.entries(TOOL_LESSONS)) {
+    const c = all.find((x) => x.slug === L.slug), u = c?.units.find((x) => x.id === L.unit[0]), l = u?.lessons.find((x) => x.id === L.lesson[0]);
+    assert.ok(l, `${slug}: ${L.slug}/${L.unit[0]}/${L.lesson[0]} exists`);
+    assert.equal(c.page, L.page, `${slug}: course page`); assert.equal(c.name, L.course); assert.equal(u.title, L.unit[1]); assert.equal(l.title, L.lesson[1], `${slug}: lesson title`);
+    const html = readFileSync(new URL(`../tools/${slug}/index.html`, import.meta.url), "utf8");
+    assert.ok(html.includes(`href="${L.page}#/lesson/${L.lesson[0]}"`), `${slug}: links its lesson`);
+    assert.ok(html.includes(`href="/questions/${L.slug}/"`) && existsSync(new URL(`../questions/${L.slug}/index.html`, import.meta.url)), `${slug}: links real practice questions`);
+  }
+});

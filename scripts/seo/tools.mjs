@@ -4,7 +4,7 @@
 import { faq, related, optIn, esc } from "./shell.mjs";
 import { FREE } from "../../kit/data/limits.js";
 import { FREE_CELL, PRO_PRICE } from "./compare-shared.mjs";
-import { TOOLS2, CATS } from "./tools2.mjs";
+import { catNextStep, TOOLS2, CATS } from "./tools2.mjs";
 import { toolExtraHtml, seriesNav, stagesBlock } from "./links.mjs";
 
 const APP = (name) => ({ "@type": "WebApplication", name, applicationCategory: "EducationalApplication", operatingSystem: "Web", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" }, publisher: { "@id": "https://getgradify.com/#org" } });
@@ -197,7 +197,7 @@ export function toolPages() {
     const ex = ` data-example='${JSON.stringify(t.example).replace(/'/g, "&#39;")}'`;
     const body = t.body().replace(/(<div class="tool" data-tool="[a-z]+")/, `<p class="tool-tools no-print"><button type="button" class="mini" data-pin>☆ Pin this tool</button> <button type="button" class="mini" data-focus>Focus mode</button> <span class="best">${esc(t.best)}</span></p>\n    $1${ex}`)
       .replace(/(<h2>Worked example<\/h2>\s*<p>[\s\S]*?<\/p>)/, '$1<p class="no-print"><button type="button" class="mini" data-load-example>Load an example into the calculator</button></p>');
-    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: t.updated || "2026-11-23", ...(t.lang ? { lang: t.lang } : {}),
+    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: t.updated || "2026-11-23", ...(t.lang ? { lang: t.lang } : {}), ...(catNextStep(t.cat) ? { cta: catNextStep(t.cat) } : {}),
       body: `${body}${toolExtraHtml(t.slug)}${seriesNav(`tools/${t.slug}/`)}${f.html}${optIn()}${MORE_TOOLS(t.slug)}<p class="hub-back"><a href="/tools/">← All free study tools</a></p>` };
   });
   const ALL = [...TOOLS, ...TOOLS2];
