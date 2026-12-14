@@ -83,11 +83,11 @@ function termNext(x) {
   const { c, u } = x, out = [];
   if (u && unitIndexed(u)) {
     const n = unitQuiz(u);
-    if (n) out.push([`topics/${c.slug}/${u.id}/#quiz`, `Quiz yourself on ${u.title}`, `${n} questions, with the answers`]);
-    out.push([`topics/${c.slug}/${u.id}/`, `Revise the whole topic: ${u.title}`, "notes, key terms, flashcards and a mind map"]);
+    if (n) out.push([`topics/${c.slug}/${u.id}/#quiz`, `Quiz yourself on ${u.title}`, `${n} questions, with answers`]);
+    out.push([`topics/${c.slug}/${u.id}/`, `Revise the whole topic: ${u.title}`, "Notes, key terms, flashcards and a mind map"]);
   }
-  if (c.hasQ) out.push([`questions/${c.slug}/`, `${c.name} practice questions`, "exam-style, with answers"]);
-  else if (c.hasTraps) out.push([`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]);
+  if (c.hasQ) out.push([`questions/${c.slug}/`, `${c.name} practice questions`, "Exam-style, with answers"]);
+  else if (c.hasTraps) out.push([`exam-traps/${c.slug}/`, `${c.name} exam traps`, "The mistakes that cost marks"]);
   return whereNext(out.slice(0, 3));
 }
 function unitPage(c, u) {
@@ -200,7 +200,7 @@ export function frontDoor(c) {
     ...specs.map((sp) => [`/explore.html#/spec/${encodeURIComponent(sp.id)}`, `${sp.title} specification`, "every point, matched to its lessons"]),
     ["/exam-boards/", "Exam boards and qualifications", "how closely the course matches yours"],
     ...(c.hasQ ? [[`/questions/${c.slug}/`, "Practice questions", "with answers, by topic"]] : []),
-    ...(c.hasTraps ? [[`/exam-traps/${c.slug}/`, "Exam traps", "the mistakes that cost marks"]] : []),
+    ...(c.hasTraps ? [[`/exam-traps/${c.slug}/`, "Exam traps", "The mistakes that cost marks"]] : []),
     ...clusters.map((x) => [`/revision/${x.slug}/`, x.h1.replace(/:.*$/, ""), "revision hub: calculators and questions"]),
     ...(c.paths.length ? [["#study-plans", "Study plans", plural(c.paths.length, "week-by-week plan")]] : []),
     ["/library/", "Student library", "flashcard sets shared by students"],
@@ -259,7 +259,7 @@ function subjectExtras(c) {
   const covHtml = cov.map((x) => x.q ? `<li><b>${esc(QUALIFICATIONS[x.q]?.name || x.q)}</b>: ${esc(STATUS[x.status].name)}. <span>${esc(x.note || STATUS[x.status].line)}</span></li>` : `<li><b>${esc(STATUS.gradify.name)}</b>. <span>${esc(STATUS.gradify.line)}</span></li>`).join("");
   const keyTerms = [...(c.terms?.values() || [])].filter((e) => e.indexed && e.courses.includes(c.slug))
     .sort((a, b) => Number(Boolean(TERM_EXTRAS[b.slug])) - Number(Boolean(TERM_EXTRAS[a.slug])) || b.uses.length - a.uses.length).slice(0, 18);
-  const practise = [[c.page.replace(/^\//, ""), `The ${c.name} course`, "lessons, flashcards and progress"], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, "with answers"]] : []), ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]] : [])];
+  const practise = [[c.page.replace(/^\//, ""), `The ${c.name} course`, "lessons, flashcards and progress"], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, "with answers"]] : []), ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "The mistakes that cost marks"]] : [])];
   return `<h2>How closely it matches your qualification</h2><ul class="coverage">${covHtml}</ul><p class="small">Always check your own specification. <a href="/exam-boards/">How Gradify labels coverage</a>.</p>
     <h2>Practise and check</h2><ul class="cards">${practise.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>
     ${keyTerms.length ? `<h2>Key ${esc(c.name)} terms</h2><ul class="cards">${keyTerms.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul><p><a href="/terms/">Every key term A to Z</a></p>` : ""}
@@ -364,11 +364,11 @@ function examsBlock(key) {
 function planNext(c, u) {
   const out = [];
   if (u) {
-    out.push([`topics/${c.slug}/${u.id}/`, `Start week 1: ${u.title}`, "notes, key terms, flashcards and a mind map"]);
-    const n = unitQuiz(u); if (n) out.push([`topics/${c.slug}/${u.id}/#quiz`, `Quiz yourself on ${u.title}`, `${n} questions, with the answers`]);
+    out.push([`topics/${c.slug}/${u.id}/`, `Start week 1: ${u.title}`, "Notes, key terms, flashcards and a mind map"]);
+    const n = unitQuiz(u); if (n) out.push([`topics/${c.slug}/${u.id}/#quiz`, `Quiz yourself on ${u.title}`, `${n} questions, with answers`]);
   }
-  if (c.hasQ) out.push([`questions/${c.slug}/`, `${c.name} practice questions`, "exam-style, with answers"]);
-  else if (c.hasTraps) out.push([`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]);
+  if (c.hasQ) out.push([`questions/${c.slug}/`, `${c.name} practice questions`, "Exam-style, with answers"]);
+  else if (c.hasTraps) out.push([`exam-traps/${c.slug}/`, `${c.name} exam traps`, "The mistakes that cost marks"]);
   return whereNext(out.slice(0, 3));
 }
 function planPage(c, p) {
@@ -536,11 +536,11 @@ function termPage(e, terms) {
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
     body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
-    ${termCta(lower, first)}${termTool(e.slug)}${termHubs(e.slug)}${termNext(first)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    ${termCta(lower, first)}${termTool(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
     ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
-    ${F ? F.html : ""}
+    ${F ? F.html : ""}${termNext(first)}
     ${near.length ? `<h2>Related terms</h2><ul class="cards">${near.map((k) => `<li><a href="/terms/${terms.get(k).slug}/">${esc(terms.get(k).name)}</a></li>`).join("")}</ul>` : ""}
     <h2>How to remember it</h2><p>Write the definition from memory, then check it word for word: mark schemes reward the exact key terms. Turn it into a flashcard and review it after 1, 3 and 7 days (<a href="/glossary/spaced-repetition/">spaced repetition</a>), or <a href="/pdf-to-flashcards/">make cards from your own notes</a>.</p>`,
   };
@@ -599,7 +599,7 @@ function questionsPage(c) {
     body: `<h1>${esc(c.name)} practice questions with answers</h1><p class="answer">${items.length} questions from Gradify's free ${esc(c.name)} course, with the answer and why behind each reveal. Answer before you open it: that's what makes it stick.</p>
     ${courseCta(c, "questions")}
     ${[...byUnit.entries()].map(([u, list]) => `<h2>${esc(u.title)}</h2><ol class="qbank">${list.map((m) => `<li><b>${inline(m.q)}</b> <small>(${LEVEL[m.d][1]})</small><ul class="opts">${[m.right, ...m.wrong].sort((a, b) => a.localeCompare(b)).map((o) => `<li>${inline(o)}</li>`).join("")}</ul><details><summary>Reveal the answer and mark-scheme reasoning</summary><p><b>${inline(m.right)}.</b> ${inline(m.why || "")} <a href="/topics/${c.slug}/${u.id}/">Revise ${esc(u.title)} →</a></p></details></li>`).join("")}</ol>`).join("")}
-    ${related("Keep going", [[`topics/${c.slug}/`, `${c.name} topics`, "flashcards, quizzes and mind maps"], ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]] : []), ["guides/command-words/", "Exam command words", "what describe, explain and evaluate want"]])}`,
+    ${related("Keep going", [[`topics/${c.slug}/`, `${c.name} topics`, "flashcards, quizzes and mind maps"], ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "The mistakes that cost marks"]] : []), ["guides/command-words/", "Exam command words", "what describe, explain and evaluate want"]])}`,
   };
 }
 function trapsPage(c) {

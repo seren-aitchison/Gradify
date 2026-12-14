@@ -478,5 +478,25 @@
   "reason": "The alternatives pages' description names the tools compared and what each is compared on, rather than only describing the competitor.",
   "evidence": "data/growth/serp-snapshot.json: the published descriptions were only the competitor's own first sentence (92 to 136 characters, e.g. 'Gizmo turns notes into AI quizzes…'), because fitDesc dropped the page's own summary sentence when the two together passed 155 characters; nothing in the snippet said what the page compares.",
   "override": "a defect in the generated text: the description written on 2026-11-30 never appeared whole, so there is nothing of it to measure"
+ },
+ {
+  "date": "2026-12-14",
+  "pages": [
+   "terms/fourier-series/index.html",
+   "terms/lyapunov-function/index.html",
+   "terms/conservative-force/index.html",
+   "terms/closed-system/index.html",
+   "terms/chemical-potential/index.html",
+   "terms/weak-form/index.html",
+   "terms/exchange-interaction/index.html",
+   "terms/functional-group/index.html",
+   "terms/limit-cycle/index.html",
+   "terms/partial-derivative/index.html",
+   "terms/continuity-equation/index.html",
+   "terms/transfer-function/index.html"
+  ],
+  "field": "title, description and depth",
+  "reason": "the 12 most-shown term pages that had only a one-line definition per subject, while their titles promised examples: each now has the formula or key statement, a worked example, the common mistake, how it's examined and three common questions, and a title and description that offer the worked example instead of repeating the definition",
+  "evidence": "Search Console, Performance on Search, last 3 months to 2026-12-12 (web): together 11,325 impressions at average positions 7.5 to 11.8 (for example fourier-series 2,665 impressions at 8.1, lyapunov-function 1,257 at 8.2, conservative-force 1,111 at 10.1, closed-system 1,015 at 10.0) and 1 click between them; measure CTR on these pages from 2026-12-15"
  }
 ]
