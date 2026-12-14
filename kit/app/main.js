@@ -1441,11 +1441,20 @@ function setupNudgeHtml(why) {
 // ---------- one question at a time, and unfinished forms (docs/FORMS.md) ----------
 // Instead of a long set-up form: the single next thing worth knowing (kit/data/context.js nextQuestion), asked on
 // Today, answerable in one tap, skippable, and changeable later in Settings. Never asked twice once answered or skipped.
-async function contextAskInto(slot) {
-  if (!slot || needsSetup(profile)) return;
+// The question is worked out apart from drawing it: Today works it out alongside its own data and draws the card in
+// the same task as the page, so the card is there at the first paint instead of pushing everything below it down.
+async function contextQuestion() {
+  if (needsSetup(profile)) return null;
   const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
   const q = nextQuestion(ctx, { dismissed: dismissedQuestions() });
-  if (!q) { slot.innerHTML = ""; return; }
+  return q ? { q, ctx } : null;
+}
+// ready: what contextQuestion() gave, when it was worked out beforehand (drawn without waiting)
+async function contextAskInto(slot, ready) {
+  if (!slot) return;
+  const asked = ready === undefined ? await contextQuestion() : ready;
+  if (!asked) { slot.innerHTML = ""; return; }
+  const { q, ctx } = asked;
   // the design system's action card, asking in a sentence, answered in place
   const course = ctx.course?.name || ctx.subject;
   const title = q.key === "examDate" ? (course ? `When's your ${course} exam?` : q.q) : q.key === "board" ? (course ? `Which board is your ${course} exam with?` : q.q) : q.q;
@@ -1515,6 +1524,7 @@ async function renderToday() {
   if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
   // the First Minute (kit/app/studio-views.js): a 2-second breath and one line, once a day, only if turned on
   firstMinute(learnerOf(profile), async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); });
+  const askP = contextQuestion().catch(() => null);   // "One quick question", ready for the first paint (contextAskInto)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1565,6 +1575,7 @@ async function renderToday() {
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
   const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
+  const asked = await askP;
   if (mine !== routeSeq) return;
   const X = spineContext({ s, m: M, profile, learner: learnerOf(profile), reviews });
   updateFab(X);
@@ -1602,7 +1613,7 @@ async function renderToday() {
     ${boardHtml(boardD, boardIds)}
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
-  contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
+  contextAskInto(view.querySelector("#ctx-ask"), asked).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
   wireIntelOffer(view, offerNow, spineCtx(X, { reviews }));
