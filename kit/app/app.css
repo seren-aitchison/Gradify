@@ -1525,6 +1525,14 @@ section[data-tab] { gap: 16px; }
 @media (max-width: 860px) {
   .app-bar.bar { height: auto; min-height: 58px; }
   .app-bar .app-nav:has(> .tab-title:only-child), .app-bar .app-nav:empty { display: none !important; }
+  /* the row is reserved from the moment a screen with tabs starts opening (reserveTabRow in kit/app/main.js), at the
+     height its tabs will have, so the bar is already tall when the page first draws and nothing below moves when the
+     tabs arrive. base.css fixes every site's bar at 58px, hence the specificity. */
+  :root header.app-bar.bar.glass.tabs-due { height: auto; }
+  :root .app-bar.tabs-due .app-nav { display: flex !important; min-height: 39px; }
+  .app-bar.tabs-due .app-nav > a { display: none; }
+  .app-nav [data-tab] { line-height: 20px; }
+  .app-nav .tab-title { font-size: 14px; line-height: 20px; padding: 8px 6px 11px; }
 }
 
 /* the sidebar's More: the sections not yet used (kit/app/main.js paintSide) */

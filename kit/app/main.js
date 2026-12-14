@@ -285,6 +285,17 @@ const SECTION_TABS = {
   ai: [["ask", "Ask Gradify", ".i-ask"], ["features", "Gradify AI", ".ai-allow, .ai-tools, .ai-route > p.sub:last-child"]],
 };
 const activeTab = new Map();
+// Phones put a section's tabs on a second row of the top bar. tabify() can only run once the screen has drawn (the
+// tabs depend on which panes it has), so a bar that grew then would push the page down after it was painted (layout
+// shift). Instead the row is reserved as the opening starts, for screens expected to have tabs, and kept for that
+// opening whatever tabify finds; a screen that turned out to have none isn't reserved the next time.
+const tablessScreens = new Set();
+function reserveTabRow(name) {
+  document.querySelector(".app-bar")?.classList.toggle("tabs-due", !!SECTION_TABS[name] && !tablessScreens.has(name));
+}
+// on arrival too, in the same task that builds the shell (mountAppNav, above), so the breadcrumbs and the section's
+// screens are first painted below the reserved row rather than moved down when route() runs
+reserveTabRow((location.hash.replace(/^#\/?/, "").split("?")[0] || "today").split("/")[0]);
 function tabify(name) {
   const bar = document.querySelector(".app-nav");
   const tabs = SECTION_TABS[name], root = view.querySelector(":scope > section") || view;
@@ -299,7 +310,8 @@ function tabify(name) {
   };
   const kids = [...root.children].map((el) => ({ el, pane: paneOf(el) }));
   const present = ids.filter((id) => kids.some((k) => k.pane === id));
-  if (present.length < 2) { if (bar) bar.innerHTML = `<span class="tab-title">${esc(label)}</span>`; return; }
+  if (present.length < 2) { tablessScreens.add(name); if (bar) { bar.removeAttribute("role"); bar.innerHTML = `<span class="tab-title">${esc(label)}</span>`; } return; }
+  tablessScreens.delete(name);
   let cur = activeTab.get(name);
   if (!present.includes(cur)) cur = present[0];
   const show = (id) => {
@@ -411,6 +423,7 @@ async function route() {
   document.querySelector("dialog.plus-prompt")?.close();
   const seq = ++routeSeq;
   studySession?.abort();   // a study session stops answering the keyboard as soon as another opening starts
+  reserveTabRow(name);
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
   try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) {
