@@ -288,17 +288,21 @@ const EXAMS = JSON.parse(readFileSync(new URL("data/exams/aqa-2027.json", root),
 const longDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 function examsBlock(key) {
   const e = EXAMS[key]; if (!e) return "";
-  // a tiered paper (1F and 1H) is one row: same paper, same date
+  // one row per paper: tiers (1F, 1H) and a choice of programming language (1A, 1B …) sit on the same date
   const rows = [];
   for (const x of e.papers) {
-    const base = x.code.replace(/[FH]$/, ""), same = rows.find((r) => r.base === base && r.date === x.date);
+    const base = x.nea ? x.code : x.code.replace(/[A-Z]$/, ""), same = !x.nea && rows.find((r) => r.base === base && r.date === x.date);
     if (same) { same.codes.push(x.code); continue; }
     rows.push({ ...x, base, codes: [x.code] });
   }
-  const tiers = rows.some((r) => r.codes.length > 1);
+  for (const r of rows) if (r.codes.length > 1) {
+    const tiered = r.codes.every((c) => /[FH]$/.test(c));
+    r.note = tiered ? "Foundation or Higher" : "one per programming language";
+    if (!tiered) r.name = r.name.replace(/\s*\((?:Option [A-Z] - )?[^)]*\)\s*/, " ").trim().replace(/ On screen$/, " (on screen)");
+  }
   return `<h2 id="exams">If you sit ${esc(e.qualification)}: your exams in June 2027</h2>
     <p>Each paper's date and length are from AQA's timetable, and its marks and weighting from AQA's specification. Other exam boards (Pearson Edexcel, OCR, WJEC Eduqas) set different papers on different dates: check your own board's timetable.</p>
-    <div class="scroll"><table class="exam-table"><thead><tr><th>Paper</th><th>Date</th><th>Length</th><th>Marks</th><th>Of the grade</th>${rows.some((r) => r.assesses) ? "<th>What's assessed</th>" : ""}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.name)}<br><small>${esc(r.codes.join(", "))}${tiers && r.codes.length > 1 ? " (Foundation, Higher)" : ""}</small></th><td>${esc(longDay(r.date))}, ${r.session === "am" ? "morning" : "afternoon"}</td><td>${esc(r.duration)}</td><td>${r.marks ?? "–"}</td><td>${r.weight ? `${esc(String(r.weight))}%` : "–"}</td>${rows.some((x) => x.assesses) ? `<td>${esc(r.assesses || "")}</td>` : ""}</tr>`).join("")}</tbody></table></div>
+    <div class="scroll"><table class="exam-table"><thead><tr><th>Paper</th><th>Date</th><th>Length</th><th>Marks</th><th>Of the grade</th>${rows.some((r) => r.assesses) ? "<th>What's assessed</th>" : ""}</tr></thead><tbody>${rows.map((r) => `<tr><th scope="row">${esc(r.nea ? "Non-exam assessment" : r.name)}<br><small>${esc(r.codes.join(", "))}${r.note ? ` (${esc(r.note)})` : ""}</small></th><td>${r.nea ? `Coursework: your school sends AQA the marks by ${esc(longDay(r.due))}` : `${esc(longDay(r.date))}, ${r.session === "am" ? "morning" : "afternoon"}`}</td><td>${r.nea ? "–" : esc(r.duration)}</td><td>${r.marks ?? "–"}</td><td>${r.weight ? `${esc(String(r.weight))}%` : "–"}</td>${rows.some((x) => x.assesses) ? `<td>${esc(r.assesses || "")}</td>` : ""}</tr>`).join("")}</tbody></table></div>
     <p class="exam-src"><small>Sources: ${e.sources.map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.what)}</a>`).join("; ")}; read ${esc(longDay(e.sources[0].read).replace(/^\w+ /, ""))}. Timetables can change: check <a href="${esc(e.sources[0].page)}" rel="noopener">AQA's dates and timetables</a> before your exam.</small></p>`;
 }
 

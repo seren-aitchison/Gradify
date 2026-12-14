@@ -17,6 +17,7 @@ test("AQA timetable rows: code, name, length, date and session, stopping at the 
   assert.deepEqual(timetableRows(t, "Biology A-level 7402"), [
     { code: "7402/1", name: "Paper 1", duration: "2h", date: "2027-06-07", session: "pm" },
     { code: "7402/2", name: "Paper 2", duration: "2h", date: "2027-06-14", session: "pm" },
+    { code: "7402/C", name: "Non-exam assessment: Practical Endorsement", nea: true, due: "2027-05-15" },
   ]);
 });
 
@@ -29,11 +30,12 @@ test("every plan in the batch has its papers, dated in the 2027 summer series, w
   assert.deepEqual(Object.keys(data).sort(), Object.keys(PLANS).sort());
   for (const [plan, e] of Object.entries(data)) {
     assert.ok(e.papers.length >= 2, plan);
-    for (const p of e.papers) { assert.match(p.date, /^2027-0[56]-\d{2}$/, plan); assert.match(p.session, /^(am|pm)$/); assert.ok(p.marks > 0, `${plan} ${p.code}: marks`); }
-    const papers = [...new Map(e.papers.map((p) => [p.code.replace(/[FH]$/, ""), p])).values()];
+    for (const p of e.papers.filter((x) => !x.nea)) { assert.match(p.date, /^2027-0[56]-\d{2}$/, plan); assert.match(p.session, /^(am|pm)$/); assert.ok(p.weight, `${plan} ${p.code}: weighting`); }
+    for (const p of e.papers.filter((x) => x.nea)) { assert.match(p.due, /^2027-0[456]-\d{2}$/, plan); assert.ok(p.weight, `${plan} ${p.code}: a non-exam assessment only with its share of the grade`); }
+    const papers = [...new Map(e.papers.map((p) => [p.nea ? p.code : p.code.replace(/[A-Z]$/, ""), p])).values()];
     const total = papers.reduce((s, p) => s + Number(String(p.weight).replace("⅓", ".3333")), 0);
-    assert.ok(Math.abs(total - 100) < 0.1, `${plan}: weightings add to ${total}`);
-    assert.equal(e.sources.length, 2); for (const s of e.sources) assert.match(s.url, /^https:\/\/(www|filestore)\.aqa\.org\.uk\//);
+    assert.ok(Math.abs(total - 100) < 0.2, `${plan}: weightings add to ${total}`);   // AQA writes thirds as 33.3%
+    assert.equal(e.sources.length, 2); for (const s of e.sources) assert.match(s.url, /^https:\/\/((www|filestore)\.aqa\.org\.uk|cdn\.sanity\.io\/files\/p28bar15)\//);   // AQA's sites, and the file store its new site serves documents from
   }
 });
 

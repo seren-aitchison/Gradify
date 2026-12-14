@@ -24,6 +24,11 @@ export const PLANS = {
   "chemistry-alevel": { level: "alevel", qual: "Chemistry A-level 7405", spec: "aqa-a-level-chemistry" },
   "physics-alevel": { level: "alevel", qual: "Physics A-level 7408", spec: "aqa-a-level-physics" },
   "maths-a-level": { level: "alevel", qual: "Mathematics A-level 7357", spec: "aqa-a-level-maths" },
+  "computing-gcse": { level: "gcse", qual: "Computer Science 8525", spec: "aqa-gcse-computer-science" },
+  // A-levels without a spec record in kit/curriculum/specs: the specification PDF directly
+  "computing-alevel": { level: "alevel", qual: "Computer Science A-level 7517", title: "AQA AS and A-level Computer Science", source: "https://filestore.aqa.org.uk/resources/computing/specifications/AQA-7516-7517-SP-2015.PDF" },
+  "psychology-alevel": { level: "alevel", qual: "Psychology A-level 7182", title: "AQA AS and A-level Psychology", source: "https://filestore.aqa.org.uk/resources/psychology/specifications/AQA-7181-7182-SP-2015.PDF" },
+  "sociology-alevel": { level: "alevel", qual: "Sociology A-level 7192", title: "AQA AS and A-level Sociology", source: "https://filestore.aqa.org.uk/resources/sociology/specifications/AQA-7191-7192-SP-2015.PDF" },
 };
 
 const dir = mkdtempSync(join(tmpdir(), "aqa-"));
@@ -43,12 +48,23 @@ export function timetableRows(t, qual) {
   let i = lines.findIndex((l) => head.test(l)); if (i < 0) return rows;
   for (i++; i < lines.length; i++) {
     const l = lines[i];
+    if (!l.trim()) continue;   // a blank line inside a block (between a choice of options and the next paper)
     const m = l.match(/^\s+(?:\S.{0,12}?\s{2,})?(\d{4}[A-Z]?\/\S+)\s{2,}(.+?)\s{2,}(?:(\S[^]*?)\s{2,})?(\d+h(?: \d+m)?|\d+m)\s{2,}(\d{2} [A-Z][a-z]+ \d{4})\s+(am|pm)\s*$/);
     if (m) { rows.push({ code: m[1], name: m[2].trim(), duration: m[4], date: iso(m[5]), session: m[6] }); continue; }
-    if (/^\s+(?:\S.{0,12}?\s{2,})?\d{4}[A-Z]?\/\S+/.test(l)) continue;   // a non-exam component (submit by …)
+    const nea = l.match(/^\s+(?:\S.{0,12}?\s{2,})?(\d{4}[A-Z]?\/\S+)\s{2,}(Non-exam assessment[^\n]*?)\s{2,}.*Submit by\s+(\d{2} [A-Z][a-z]+ \d{4})\s*$/);
+    if (nea) { rows.push({ code: nea[1], name: nea[2].trim(), nea: true, due: iso(nea[3]) }); continue; }
+    if (/^\s+(?:\S.{0,12}?\s{2,})?\d{4}[A-Z]?\/\S+/.test(l)) continue;   // another component without an exam
     if (rows.length || /^\s{4,14}\S/.test(l)) break;                   // the next qualification's heading
   }
   return rows;
+}
+
+/** The non-exam assessment's marks and weighting, when the specification gives it a share of the grade. */
+export function specNea(raw, level) {
+  const lvl = level === "alevel" ? "A-level" : "GCSE";
+  const m = raw.match(new RegExp(`^\\s*Non-exam assessment\\s*$([\\s\\S]{0,1500}?)(\\d+(?:\\.\\d+)?) ?% of (?:the )?${lvl}\\b`, "m"));
+  if (!m || /^\s*Paper \d/m.test(m[1])) return null;
+  return { marks: Number(m[1].match(/(\d+) marks\b/)?.[1]) || null, weight: m[2] };
 }
 
 /** Each paper's marks and weighting from the specification's scheme of assessment (A-level or GCSE, not AS), in paper
@@ -57,21 +73,35 @@ export function timetableRows(t, qual) {
 export function specPapers(raw, layout, level) {
   const lvl = level === "alevel" ? "A-level" : "GCSE";
   const re = new RegExp(`(\\d+) marks[^\\n]*\\n(?:(?![^\\n]*(?:% of|\\d+ marks))[^\\n]*\\n){0,3}?[^\\n]*?(\\d+(?:\\.\\d+)?⅓?|\\d+) ?% of (?:the )?${lvl}\\b`, "g");
-  const hits = [...raw.matchAll(re)];
+  // first, each paper's own box, read in order (a paper may state only its weighting, as AQA A-level Computer Science
+  // does); a paper of the AS (`% of AS`) is skipped. Used when it finds papers 1, 2 … each with its weighting.
+  const pct = new RegExp(`(\\d+(?:\\.\\d+)?⅓?) ?% of (?:the )?${lvl}\\b`), byBox = [];
+  const heads = [...raw.matchAll(/^\s*(?:Paper (\d)|Non-exam assessment|Component \d)\b[^\n]*$/gm)];
+  heads.forEach((h, i) => {
+    if (!h[1]) return;
+    const n = Number(h[1]), start = h.index + h[0].length, box = raw.slice(start, Math.min(heads[i + 1]?.index ?? Infinity, start + 1500));
+    const w = box.match(pct); if (!w || byBox.some((x) => x.n === n)) return;
+    byBox.push({ n, marks: Number(box.match(/(\d+) marks\b/)?.[1]) || null, weight: w[1], assesses: null });
+  });
+  const contiguous = byBox.length >= 2 && byBox.every((x, i) => x.n === i + 1);
+  const hits = contiguous ? [] : [...raw.matchAll(re)];
+  if (contiguous) return byBox.map((x) => ({ ...x, assesses: what(x.n) }));
   if (!hits.length) return [];
   // the scheme of assessment is the first run of them: stop at a gap (later mentions are elsewhere in the document)
   const run = [hits[0]];
   for (const h of hits.slice(1)) { if (h.index - run.at(-1).index > 1500) break; run.push(h); }
-  const what = (n) => {
+  function what(n) {
     // the box for this paper of the full qualification (an A-level spec also has AS papers 1 and 2)
     for (const m of layout.matchAll(new RegExp(`^\\s*Paper ${n}(?::[^\\n]*)?\\n([\\s\\S]{0,900}?)(?=^\\s*Paper \\d|$(?![\\s\\S]))`, "gm"))) {
       if (!new RegExp(`% of (?:the )?${lvl}\\b`).test(m[1])) continue;
       const t = m[1].match(/What's assessed\s*\n([\s\S]*?)\n\s*(?:How it's assessed|Assessed)/)?.[1];
       if (!t || / {6,}\S/.test(t.replace(/^\s+/gm, ""))) return null;   // two papers' columns share these lines
-      return t.replace(/•/g, "").replace(/\s+/g, " ").trim();
+      const out = t.replace(/•/g, "").replace(/\s+/g, " ").trim();
+      return /\babove\b|\bbelow\b|\b\d+\.\d+\.\d+/.test(out) ? null : out;   // "content 1–4 above", "4.1.1": meaningless off the spec's page
     }
     return null;
-  };
+  }
+
   return run.map((h, i) => ({ n: i + 1, marks: Number(h[1]), weight: h[2].replace(/(\\d+)⅓/, "$1⅓"), assesses: what(i + 1) }));
 }
 
@@ -80,18 +110,20 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const tt = Object.fromEntries(Object.entries(TIMETABLES).map(([k, u]) => [k, text(u, k)]));
   const plans = {};
   for (const [plan, p] of Object.entries(PLANS)) {
-    const meta = JSON.parse(readFileSync(new URL(`../../kit/curriculum/specs/${p.spec}.json`, import.meta.url), "utf8"));
-    const pdf = join(dir, `${p.spec}.pdf`); execFileSync("curl", ["-sSfL", "-o", pdf, meta.source]);
+    const meta = p.spec ? JSON.parse(readFileSync(new URL(`../../kit/curriculum/specs/${p.spec}.json`, import.meta.url), "utf8")) : { title: p.title, source: p.source, version: null };
+    const pdf = join(dir, `${plan}.pdf`); execFileSync("curl", ["-sSfL", "-o", pdf, meta.source]);
     const raw = execFileSync("pdftotext", [pdf, "-"], { maxBuffer: 64 << 20 }).toString(), layout = execFileSync("pdftotext", ["-layout", pdf, "-"], { maxBuffer: 64 << 20 }).toString();
+    meta.version ||= raw.match(/\bVersion (\d+(?:\.\d+)+)/)?.[1] || null;
     const structure = specPapers(raw, layout, p.level);
+    const nea = specNea(raw, p.level);   // a non-exam assessment counts only where it's part of the grade
     const rows = timetableRows(tt[p.level], p.qual);
     if (!rows.length) throw new Error(`${plan}: no timetable rows for ${p.qual}`);
     plans[plan] = {
       qualification: `AQA ${p.level === "gcse" ? "GCSE " : ""}${p.qual}`, board: "AQA", series: "May/June 2027",
-      papers: rows.map((r) => { const n = Number(r.code.match(/\/(\d)/)?.[1]); const s = structure.find((x) => x.n === n); return { ...r, ...(s ? { marks: s.marks, weight: s.weight, assesses: s.assesses } : {}) }; }),
+      papers: rows.filter((r) => !r.nea || nea).map((r) => r.nea ? { ...r, ...nea } : r).map((r) => { if (r.nea) return r; const n = Number(r.code.match(/\/(\d)/)?.[1]); const s = structure.find((x) => x.n === n); return { ...r, ...(s ? { marks: s.marks, weight: s.weight, assesses: s.assesses } : {}) }; }),
       sources: [
         { what: `AQA exam timetable, May/June 2027 (${p.level === "gcse" ? "GCSE" : "AS and A-level"}), version ${version(tt[p.level])}`, url: TIMETABLES[p.level], page: TIMETABLE_PAGE, read: today },
-        { what: `${meta.title} specification, version ${meta.version}`, url: meta.source, read: today },
+        { what: `${meta.title} specification${meta.version ? `, version ${meta.version}` : ""}`, url: meta.source, read: today },
       ],
     };
   }
