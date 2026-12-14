@@ -28,7 +28,7 @@ SRC: General Pharmaceutical Council, Standards for the initial education and tra
 SRC: The Misuse of Drugs Regulations 2001 (SI 2001/3998) | legislation | 2001 | https://www.legislation.gov.uk/uksi/2001/3998
 M1#pharmacy-u18-01-q1@1: What must happen before a pharmacist can practise as an independent prescriber? | Annotation on the GPhC register | A letter from their employer only | Ten years' experience | A medical degree | Nothing | The register shows prescribing annotation.
 M2#pharmacy-u18-01-q2@2: What limits what a pharmacist independent prescriber should prescribe? | Their competence and scope of practice | Only the BNF chapter list | The price of the medicine | The patient's preference alone | Nothing at all | The law is broad, but professional standards require competence.
-M2#pharmacy-u18-01-q3@1: How does a supplementary prescriber differ from an independent prescriber? | They prescribe under a clinical management plan with an independent prescriber | They prescribe only medicines on a pharmacy formulary | They prescribe without any clinical responsibility | They prescribe only after a GP has signed each item | They prescribe only in hospital outpatient clinics | Supplementary prescribing works within an agreed plan.
+M2#pharmacy-u18-01-q3@1: How does a supplementary prescriber differ from an independent prescriber? | They prescribe under a clinical management plan with an independent prescriber | They prescribe only medicines that appear on a local pharmacy formulary | They prescribe without taking clinical responsibility for their decisions | They prescribe only after a GP has countersigned each individual item | They prescribe only in hospital outpatient clinics and day units | Supplementary prescribing works within an agreed plan.
 
 ## The RPS competency framework for all prescribers
 S: The Royal Pharmaceutical Society's competency framework sets out what good prescribing looks like for every prescriber, whatever their profession. It underpins training, appraisal and revalidation.
@@ -55,9 +55,9 @@ SUM: The RPS framework describes good prescribing for all professions.
 SUM: Use it for reflection, development and revalidation.
 SRC: Royal Pharmaceutical Society, A competency framework for all prescribers | guidance | 2021 | https://www.rpharms.com/resources/frameworks/prescribing-competency-framework
 SRC: NICE NG197, Shared decision making | guidance | 2021 | https://www.nice.org.uk/guidance/ng197
-M1#pharmacy-u18-02-q1@1: Who publishes the competency framework for all prescribers? | The Royal Pharmaceutical Society | The MHRA | The BMA | The Home Office | NHS Digital | RPS publishes it for all prescribing professions.
-M2#pharmacy-u18-02-q2@2: Which competency falls under the consultation domain? | Present options and reach a shared decision | Prescribe as part of a team | Improve prescribing practice | Prescribe professionally | Prescribe safely | Shared decision-making is part of the consultation domain.
-M2#pharmacy-u18-02-q3@1: How can prescribers use the framework? | For self-assessment, development and revalidation evidence | Only as a one-off checklist at qualification | To decide which medicines are reimbursed | As a replacement for local formularies | Only when a complaint has been made | The framework supports ongoing reflection and development.
+M1#pharmacy-u18-02-q1@1: Who publishes the competency framework for all prescribers? | The Royal Pharmaceutical Society | The General Pharmaceutical Council | The General Medical Council | The Nursing and Midwifery Council | NHS England's workforce team | RPS publishes it for all prescribing professions.
+M2#pharmacy-u18-02-q2@2: Which competency falls under the consultation domain? | Present options and reach a shared decision | Prescribe as part of a multidisciplinary team | Improve prescribing practice through audit | Prescribe professionally within competence | Prescribe safely and report any errors | Shared decision-making is part of the consultation domain.
+M2#pharmacy-u18-02-q3@1: How can prescribers use the framework? | For self-assessment, development and revalidation evidence | Only as a one-off checklist at the point of qualification | To decide which medicines are reimbursed by the NHS | As a replacement for local formularies and guidelines | Only when responding to a complaint about prescribing | The framework supports ongoing reflection and development.
 
 ## Prescribing governance and scope
 S: Safe prescribing needs clear governance: defined scope, supervision, audit and accountability. Pharmacist prescribers must know the limits of their practice and how their organisation supports them.
@@ -144,7 +144,7 @@ SUM: History taking is the foundation of diagnosis.
 SUM: Medication and allergy histories guide safe prescribing.
 SRC: Douglas G, Nicol F, Robertson C, Macleod's Clinical Examination (15th edn, Elsevier 2023) | textbook | 2023 | https://www.elsevier.com/
 SRC: Royal Pharmaceutical Society, Medicines optimisation: helping patients to make the most of medicines | guidance | 2013 | https://www.rpharms.com/
-M1#pharmacy-u18-05-q1@1: In SOCRATES, what does the "R" stand for? | Radiation | Rate | Rash | Rest | Relief | Radiation describes where the pain spreads, such as to the arm or jaw.
+M1#pharmacy-u18-05-q1@1: In SOCRATES, what does the "R" stand for? | Radiation | Recurrence | Rate | Relieving factors | Rash | Radiation describes where the pain spreads, such as to the arm or jaw.
 M3#pharmacy-u18-05-q2@2: Why ask about herbal and recreational drugs? | They cause interactions and adverse effects | They're never relevant to prescribing | Only to complete research records | To decide whether to treat the person | To work out the prescription charge | Unrecorded products cause important interactions.
 M2#pharmacy-u18-05-q3@1: Which history element records smoking and alcohol? | Social history | Family history | Presenting complaint | Systems review | Allergy history | Social history covers lifestyle and circumstances.
 
@@ -176,7 +176,7 @@ SRC: Douglas G, Nicol F, Robertson C, Macleod's Clinical Examination (15th edn, 
 SRC: General Medical Council, Intimate examinations and chaperones | guidance | 2024 | https://www.gmc-uk.org/
 M1#pharmacy-u18-06-q1@1: Which instrument examines the ear canal and drum? | Otoscope | Stethoscope | Sphygmomanometer | Peak flow meter | Thermometer | An otoscope views the ear canal and tympanic membrane.
 M2#pharmacy-u18-06-q2@2: What should a prescriber do with unclear examination findings? | Refer or seek advice | Prescribe anyway | Ignore them | Repeat the examination 10 times | Guess the diagnosis | Working within competence protects patients.
-M2#pharmacy-u18-06-q3@1: What is auscultation? | Listening to body sounds with a stethoscope | Feeling with the hands | Tapping the chest | Looking at the skin | Taking blood | Auscultation detects heart, lung and bowel sounds.
+M2#pharmacy-u18-06-q3@1: What is auscultation? | Listening to body sounds with a stethoscope | Feeling for tenderness and masses with the hands | Tapping the chest to judge what lies beneath | Looking carefully at the skin and posture | Measuring the pulse and blood pressure | Auscultation detects heart, lung and bowel sounds.
 
 ## Vital signs and red flags
 S: Vital signs give an objective picture of how unwell someone is. Interpreting them, together with red flags, helps prescribers decide who needs urgent care.
@@ -205,7 +205,7 @@ SUM: NEWS2 and red flags guide escalation.
 SRC: Royal College of Physicians, National Early Warning Score (NEWS) 2 | guidance | 2017 | https://www.rcp.ac.uk/
 SRC: NICE NG253, Suspected sepsis in people aged 16 or over | guidance | 2024 | https://www.nice.org.uk/guidance/ng253
 M1#pharmacy-u18-07-q1@1: Which tool scores adult vital signs to detect deterioration? | NEWS2 | QRISK3 | CHA2DS2-VASc | Wells score | GAD-7 | NEWS2 adds scores for each vital sign to detect deterioration.
-M2#pharmacy-u18-07-q2@2: What does a NEWS2 score of 7 or more indicate? | An emergency response is needed | Routine observation | Discharge home | No action | A follow-up in a week | A score of 7 or more needs an emergency response from a critical care team.
+M2#pharmacy-u18-07-q2@2: What does a NEWS2 score of 7 or more indicate? | An emergency response is needed | An urgent ward-based review | Hourly observations are needed | A routine review within 12 hours | A review at the next ward round | A score of 7 or more needs an emergency response from a critical care team.
 M3#pharmacy-u18-07-q3@2: Why is respiratory rate so important? | It's often the earliest sign of deterioration | It's the easiest sign to measure accurately | It changes only after blood pressure falls | It matters only in children and babies | It reflects blood sugar control directly | A rising respiratory rate often precedes changes in other vital signs.
 
 ## Interpreting blood tests
@@ -234,7 +234,7 @@ SRC: Specialist Pharmacy Service, Drug monitoring guidance | guidance | 2025 | h
 SRC: Joint Formulary Committee, British National Formulary: monitoring requirements | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u18-08-q1@1: Which test reflects liver cell damage? | ALT | HbA1c | TSH | INR | Troponin | ALT is released into the blood when liver cells are damaged.
 M2#pharmacy-u18-08-q2@2: When is a lithium level measured? | 12 hours after the dose | Immediately after the dose | 1 hour after the dose | Any time | Only at the end of the week | Levels are measured at 12 hours for consistency.
-M2#pharmacy-u18-08-q3@1: Why is a trend in results useful? | It shows change over time, which may matter more than one value | Single values are always enough to act on | Trends replace the need for reference ranges | Only the first result ever matters | Trends are needed only for research | Trends reveal gradual deterioration that a single in-range value can hide.
+M2#pharmacy-u18-08-q3@1: Why is a trend in results useful? | It shows change over time, which may matter more than one value | A single value is enough to act on, so trends add little | A trend replaces the need for reference ranges for a test | Only the first result is used to decide on treatment | Trends are only useful for research, not for patient care | Trends reveal gradual deterioration that a single in-range value can hide.
 
 ## Diagnostic reasoning
 S: Diagnostic reasoning is how clinicians move from symptoms to a diagnosis. Understanding it, and the biases that distort it, makes prescribers safer.
@@ -261,8 +261,8 @@ SUM: Diagnosis combines fast and slow thinking.
 SUM: Cognitive biases cause errors that strategies can reduce.
 SRC: Croskerry P, The importance of cognitive errors in diagnosis and strategies to minimize them, Academic Medicine 78(8) 775 | journal | 2003 | https://doi.org/10.1097/00001888-200308000-00003
 SRC: NICE CKS, Clinical Knowledge Summaries | guidance | 2026 | https://cks.nice.org.uk/
-M1#pharmacy-u18-09-q1@1: What is a differential diagnosis? | A list of possible conditions explaining the presentation | The final diagnosis | A prescription | A blood test | A referral letter | It lists possible conditions to test with history, examination and investigations.
-M2#pharmacy-u18-09-q2@2: What is premature closure? | Stopping the search once a diagnosis seems to fit | Closing the pharmacy early | Ending a consultation politely | Completing a referral | Finishing a course of antibiotics | Premature closure causes missed diagnoses.
+M1#pharmacy-u18-09-q1@1: What is a differential diagnosis? | A list of possible conditions explaining the presentation | The single most likely diagnosis after examination | A list of tests ordered to confirm a diagnosis | The diagnosis recorded in the referral letter | The difference between two test results over time | It lists possible conditions to test with history, examination and investigations.
+M2#pharmacy-u18-09-q2@2: What is premature closure? | Stopping the search once a diagnosis seems to fit | Choosing the diagnosis that comes to mind first | Relying on the diagnosis given by a colleague | Favouring evidence that supports a first idea | Ending a consultation before all questions are asked | Premature closure causes missed diagnoses.
 M3#pharmacy-u18-09-q3@2: Which strategy reduces diagnostic error? | Asking "what else could this be?" | Trusting the first impression | Avoiding follow-up | Ignoring red flags | Never safety netting | Deliberately considering alternatives counters anchoring.
 
 ## Writing a prescription
@@ -326,7 +326,7 @@ SRC: World Health Organization, Medication Without Harm: global patient safety c
 SRC: NHS England, Learn from patient safety events (LFPSE) service | guidance | 2025 | https://www.england.nhs.uk/patient-safety/learn-from-patient-safety-events-service/
 M1#pharmacy-u18-11-q1@1: Which medicine is high-risk? | Insulin | Emollient | Saline nasal spray | Vitamin D | Simple linctus | Insulin errors cause serious hypoglycaemia.
 M2#pharmacy-u18-11-q2@2: What helps prevent errors at transitions of care? | Medicines reconciliation | Faster discharges | Fewer records | Longer prescriptions | Avoiding communication | Reconciliation catches omissions and discrepancies.
-M2#pharmacy-u18-11-q3@1: What is a near miss? | An error caught before it reached the patient | A correct prescription | A missed appointment | A late delivery | A drug interaction | Near misses show where systems can fail before anyone is harmed.
+M2#pharmacy-u18-11-q3@1: What is a near miss? | An error caught before it reached the patient | An error that reached the patient but caused no harm | An error that caused minor harm to the patient | A prescription that was dispensed a day late | A delivery sent to the wrong address | Near misses show where systems can fail before anyone is harmed.
 
 ## Antimicrobial prescribing
 S: Prescribers are central to antimicrobial stewardship. Every antibiotic decision balances the individual's benefit against resistance and harm.
@@ -355,8 +355,8 @@ SUM: Use guidance, document and review.
 SRC: NICE NG15, Antimicrobial stewardship: systems and processes for effective antimicrobial medicine use | guidance | 2015 | https://www.nice.org.uk/guidance/ng15
 SRC: Royal College of General Practitioners, TARGET antibiotics toolkit | guidance | 2025 | https://elearning.rcgp.org.uk/course/view.php?id=553
 M1#pharmacy-u18-12-q1@1: What is a narrow-spectrum antibiotic? | One active against a limited range of bacteria | One taken for the shortest possible time | One that is cheaper than alternatives | One licensed only for use in children | One applied to the skin rather than swallowed | Narrow-spectrum antibiotics reduce collateral damage to normal flora and resistance.
-M2#pharmacy-u18-12-q2@2: A patient expects antibiotics for a cold. What's best? | Explain why they won't help and advise self-care with safety netting | Prescribe an antibiotic to keep them satisfied | Prescribe a broad-spectrum antibiotic just in case | Refuse to discuss antibiotics at all | Refer them to hospital for a second opinion | Explaining and safety netting supports stewardship.
-M2#pharmacy-u18-12-q3@1: What should prescribers do when culture results arrive? | Review and switch or stop as appropriate | Ignore them | Always add another antibiotic | Double the dose | Wait until the course ends | Culture results allow targeted, narrower treatment or stopping.
+M2#pharmacy-u18-12-q2@2: A patient expects antibiotics for a cold. What's best? | Explain why they won't help and advise self-care with safety netting | Prescribe an antibiotic to keep them satisfied with the consultation | Prescribe a broad-spectrum antibiotic just in case it is bacterial | Give a back-up prescription to use if the cold lasts a week | Refer them to their GP for a second opinion on antibiotics | Explaining and safety netting supports stewardship.
+M2#pharmacy-u18-12-q3@1: What should prescribers do when culture results arrive? | Review and switch or stop as appropriate | Ignore them, as treatment has already started | Add a second antibiotic to cover all the organisms | Increase the dose of the current antibiotic | Wait until the course ends before reviewing | Culture results allow targeted, narrower treatment or stopping.
 
 ## Remote prescribing
 S: Prescribing by phone, video or online questionnaire is now common, but it brings risks: you can't examine, identity is harder to confirm, and some medicines are open to misuse. Regulators set clear expectations.
@@ -383,9 +383,9 @@ SUM: Remote prescribing is convenient but risky.
 SUM: Regulatory principles and safeguards protect patients.
 SRC: Multiple UK healthcare regulators, High level principles for good practice in remote consultations and prescribing | guidance | 2019 | https://www.pharmacyregulation.org/
 SRC: General Pharmaceutical Council, Guidance for registered pharmacies providing pharmacy services at a distance, including on the internet | guidance | 2025 | https://www.pharmacyregulation.org/
-M1#pharmacy-u18-13-q1@1: What makes remote prescribing harder than face-to-face? | No physical examination and harder identity checks | It's always faster | Patients are always honest | There are no medicines | Records aren't needed | Remote care limits examination and verification.
+M1#pharmacy-u18-13-q1@1: What makes remote prescribing harder than face-to-face? | No physical examination and harder identity checks | Consultations always take longer than in person | Patients are less honest when not face to face | Remote prescribing is limited to repeat items | Records don't need to be kept for remote care | Remote care limits examination and verification.
 M3#pharmacy-u18-13-q2@2: What did the GPhC require for online weight-loss medicines? | Independent verification of information such as weight | A self-reported weight on an online questionnaire | No checks beyond the person's age | A photo of the person's previous medicine box | A credit check to confirm identity | GPhC guidance requires robust verification for these medicines.
-M2#pharmacy-u18-13-q3@1: When should a remote prescriber arrange face-to-face assessment? | When examination is needed to decide safely | Never | Only for children | Only if the patient pays more | Only on weekends | Remote prescribing should stop where safety requires examination.
+M2#pharmacy-u18-13-q3@1: When should a remote prescriber arrange face-to-face assessment? | When examination is needed to decide safely | Never, as remote assessment is always enough | Only for children under the age of 12 | Only when the patient requests to be seen | Only for controlled drugs and antibiotics | Remote prescribing should stop where safety requires examination.
 
 ## Influences on prescribing
 S: Prescribing decisions are shaped by evidence, but also by patients, colleagues, industry, cost and our own habits. Recognising these influences helps prescribers stay evidence-based and ethical.
@@ -443,9 +443,9 @@ SUM: Monitoring is part of prescribing.
 SUM: Follow up and share care clearly.
 SRC: NHS England, Responsibility for prescribing between primary and secondary/tertiary care | guidance | 2018 | https://www.england.nhs.uk/
 SRC: Joint Formulary Committee, British National Formulary: monitoring requirements | guidance | 2026 | https://bnf.nice.org.uk/
-M1#pharmacy-u18-15-q1@1: What should be checked after starting an ACE inhibitor? | Kidney function and potassium | Eyesight | Hearing | Bone density | Hair growth | ACE inhibitors can affect kidney function and raise potassium.
+M1#pharmacy-u18-15-q1@1: What should be checked after starting an ACE inhibitor? | Kidney function and potassium | Liver function and bilirubin | Full blood count and platelets | Fasting lipids and glucose | Thyroid function tests | ACE inhibitors can affect kidney function and raise potassium.
 M2#pharmacy-u18-15-q2@2: When should a prescriber decline a shared care request? | When it's outside their competence or support isn't in place | Never, because shared care is compulsory | Whenever the medicine is inexpensive | Only when the patient asks them to | Always, because specialists must keep prescribing | Prescribers must be competent to accept responsibility.
-M2#pharmacy-u18-15-q3@1: Why review new medicines early? | To check effectiveness and adverse effects | To increase costs | To change brands | It isn't necessary | To meet sales targets | Early review catches problems and tests benefit.
+M2#pharmacy-u18-15-q3@1: Why review new medicines early? | To check effectiveness and adverse effects | To switch to a cheaper brand if available | To renew the prescription for six months | To meet the practice's prescribing targets | To confirm the person collected the item | Early review catches problems and tests benefit.
 
 ## Prescribing in practice: case reviews
 S: Case reviews bring the prescribing process together: assessment, decision, prescription, monitoring and reflection. Working through cases builds judgement for real practice.

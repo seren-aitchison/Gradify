@@ -27,7 +27,7 @@ SUM: Assess each person before supply.
 SRC: MHRA, Drug Safety Update: diclofenac, new contraindications and warnings | guidance | 2013-06 | https://www.gov.uk/drug-safety-update
 SRC: NICE CKS, NSAIDs: prescribing issues | guidance | 2025 | https://cks.nice.org.uk/topics/nsaids-prescribing-issues/
 M1#pharmacy-u13-01-q1@1: Which COX isoform protects the stomach lining? | COX-1 | COX-2 | COX-3 | Lipoxygenase | Phospholipase | COX-1 produces protective prostaglandins in the stomach.
-M2#pharmacy-u13-01-q2@2: Which person is most at risk of NSAID-induced bleeding? | A 75-year-old taking an SSRI and warfarin | A 25-year-old with a sprain | A teenager with period pain | A runner with knee pain | A 30-year-old with toothache | Age, anticoagulants and SSRIs all increase bleeding risk.
+M2#pharmacy-u13-01-q2@2: Which person is most at risk of NSAID-induced bleeding? | A 75-year-old taking an SSRI and warfarin | A 25-year-old taking it for a sprained ankle | A 16-year-old taking it for period pain | A 40-year-old runner taking it for knee pain | A 30-year-old taking it for toothache | Age, anticoagulants and SSRIs all increase bleeding risk.
 M3#pharmacy-u13-01-q3@2: Which NSAID is associated with the highest cardiovascular risk? | Diclofenac | Naproxen | Low-dose ibuprofen | Topical ibuprofen | Topical diclofenac in small amounts | Diclofenac has cardiovascular risk similar to COX-2 inhibitors.
 
 ## Osteoarthritis
@@ -55,7 +55,7 @@ SUM: Exercise and weight management are core treatments.
 SUM: Topical then oral NSAIDs are the main medicines.
 SRC: NICE NG226, Osteoarthritis in over 16s: diagnosis and management | guidance | 2022 | https://www.nice.org.uk/guidance/ng226
 SRC: Versus Arthritis, Osteoarthritis information | secondary | 2025 | https://www.versusarthritis.org/
-M1#pharmacy-u13-02-q1@1: What is a core treatment for osteoarthritis? | Therapeutic exercise | Strong opioids | Glucosamine | Bed rest | Antibiotics | Exercise reduces pain and improves function.
+M1#pharmacy-u13-02-q1@1: What is a core treatment for osteoarthritis? | Therapeutic exercise | Strong opioids | Glucosamine | Weight gain advice | Rest and splints | Exercise reduces pain and improves function.
 M2#pharmacy-u13-02-q2@2: Which medicine should be tried first for knee osteoarthritis pain? | Topical NSAID | Oral morphine | Glucosamine | Oral corticosteroid | Codeine alone | NICE recommends topical NSAIDs first for knee osteoarthritis, alongside exercise.
 M2#pharmacy-u13-02-q3@1: Which joint symptom needs urgent referral? | A hot, swollen, very painful joint | Morning stiffness for 10 minutes | Knee creaking | Mild ache after walking | Stiffness after sitting | Septic arthritis or gout must be excluded.
 
@@ -84,8 +84,8 @@ SUM: Treat to target and manage cardiovascular risk.
 SRC: NICE NG100, Rheumatoid arthritis in adults: management | guidance | 2020 | https://www.nice.org.uk/guidance/ng100
 SRC: British Society for Rheumatology, Guideline for the prescription and monitoring of non-biologic DMARDs | guidance | 2017 | https://www.rheumatology.org.uk/
 M1#pharmacy-u13-03-q1@1: Which drug is usually first-line DMARD in RA? | Methotrexate | Paracetamol | Allopurinol | Colchicine | Codeine | Methotrexate is the anchor DMARD and usually the first one offered.
-M2#pharmacy-u13-03-q2@2: What typically distinguishes RA from osteoarthritis? | Morning stiffness over 30 minutes and swollen small joints | Pain only on walking | Creaking knees | Age over 80 only | Pain after exercise only | Inflammatory joint disease causes prolonged stiffness and swelling.
-M2#pharmacy-u13-03-q3@1: Why are corticosteroids used early in RA? | To control symptoms while DMARDs take effect | To cure RA | As long-term maintenance | Instead of DMARDs | To prevent infection | DMARDs take weeks to months to work, so short steroid courses bridge the gap.
+M2#pharmacy-u13-03-q2@2: What typically distinguishes RA from osteoarthritis? | Morning stiffness over 30 minutes and swollen small joints | Pain mainly after activity, eased by rest | Creaking in the knees with bony enlargement | Pain in a single large weight-bearing joint | Stiffness lasting under 30 minutes after rest | Inflammatory joint disease causes prolonged stiffness and swelling.
+M2#pharmacy-u13-03-q3@1: Why are corticosteroids used early in RA? | To control symptoms while DMARDs take effect | To cure RA if started within 3 months | As long-term maintenance instead of DMARDs | To reduce the side effects of methotrexate | To prevent infection while on biologics | DMARDs take weeks to months to work, so short steroid courses bridge the gap.
 
 ## Gout
 S: Gout causes sudden severe joint pain from urate crystals. Treating attacks quickly and lowering urate long term prevent damage, and pharmacists check the medicines that trigger gout.
@@ -113,7 +113,7 @@ SRC: NICE NG219, Gout: diagnosis and management | guidance | 2022 | https://www.
 SRC: Joint Formulary Committee, British National Formulary: gout | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u13-04-q1@1: Which joint is most typically affected in gout? | Big toe | Shoulder | Spine | Hip | Jaw | The first metatarsophalangeal joint is classic.
 M2#pharmacy-u13-04-q2@2: Which interaction with allopurinol is dangerous? | Azathioprine | Paracetamol | Emollients | Loratadine | Omeprazole | Allopurinol inhibits azathioprine breakdown, causing bone marrow toxicity.
-M3#pharmacy-u13-04-q3@2: Why is colchicine or an NSAID given when starting allopurinol? | Gout attacks can increase early in urate-lowering therapy | To cure the gout immediately | Because allopurinol has no effect | To reduce allopurinol absorption | To prevent kidney stones only | Changing urate levels mobilise crystals, triggering flares.
+M3#pharmacy-u13-04-q3@2: Why is colchicine or an NSAID given when starting allopurinol? | Gout attacks can increase early in urate-lowering therapy | To cure the current gout attack immediately | Because allopurinol has no effect for months | To reduce the absorption of allopurinol | To prevent kidney stones forming in the first weeks | Changing urate levels mobilise crystals, triggering flares.
 
 ## Disease-modifying antirheumatic drugs
 S: DMARDs control inflammatory disease but need careful monitoring. Methotrexate, in particular, causes serious harm when dosing errors happen, so pharmacists have a central safety role.
@@ -141,7 +141,7 @@ SRC: British Society for Rheumatology, Guideline for the prescription and monito
 SRC: MHRA, Drug Safety Update: methotrexate once-weekly for autoimmune diseases, new measures to reduce risk of fatal overdose | guidance | 2020-09 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u13-05-q1@1: How often is methotrexate usually taken for rheumatoid arthritis? | Once a week | Twice a day | Every 4 hours | Once a month | Once a year | It's taken once weekly; accidental daily dosing has caused fatal toxicity.
 M2#pharmacy-u13-05-q2@2: Which antibiotic should be avoided with methotrexate? | Trimethoprim | Amoxicillin | Flucloxacillin | Nitrofurantoin | Doxycycline | Trimethoprim adds to antifolate effects, causing bone marrow toxicity.
-M3#pharmacy-u13-05-q3@1: Which DMARD needs regular eye screening? | Hydroxychloroquine | Methotrexate | Sulfasalazine | Leflunomide | Allopurinol | Hydroxychloroquine can cause retinal toxicity.
+M3#pharmacy-u13-05-q3@1: Which DMARD needs regular eye screening? | Hydroxychloroquine | Methotrexate | Sulfasalazine | Leflunomide | Mycophenolate mofetil | Hydroxychloroquine can cause retinal toxicity.
 
 ## Eczema
 S: Atopic eczema causes itchy, dry, inflamed skin and is very common in children. Emollients and the right strength of topical corticosteroid, used correctly, control most eczema.
@@ -168,8 +168,8 @@ SUM: Recognise infection and refer eczema herpeticum urgently.
 SRC: NICE CG57, Atopic eczema in under 12s: diagnosis and management | guidance | 2023 | https://www.nice.org.uk/guidance/cg57
 SRC: MHRA, Drug Safety Update: emollients and risk of severe and fatal burns | guidance | 2018-12 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u13-06-q1@1: What is the foundation of eczema treatment? | Emollients | Oral antibiotics | Antihistamines | Oral steroids | Soap | Emollients restore the skin barrier and reduce flares and steroid use.
-M2#pharmacy-u13-06-q2@2: What does a child with eczema, painful clustered blisters and fever need? | Urgent medical assessment for eczema herpeticum | More emollient | An antihistamine | Hydrocortisone cream | A bath | Eczema herpeticum is a herpes infection needing urgent antivirals.
-M2#pharmacy-u13-06-q3@1: Which warning applies to all emollients? | Fabric soaked in emollient is flammable | They cause addiction | They must be used once a week | They stain teeth | They increase blood pressure | Emollient residue on fabric is a fire hazard.
+M2#pharmacy-u13-06-q2@2: What does a child with eczema, painful clustered blisters and fever need? | Urgent medical assessment for eczema herpeticum | A more greasy emollient applied more often | A sedating antihistamine to reduce scratching | Hydrocortisone 1% cream twice daily for a week | Bath additive and wet wraps for the itching | Eczema herpeticum is a herpes infection needing urgent antivirals.
+M2#pharmacy-u13-06-q3@1: Which warning applies to all emollients? | Fabric soaked in emollient is flammable | They stop working if used too often | They must not be used with topical steroids | They should be applied before bathing | They should be rubbed in until fully absorbed | Emollient residue on fabric is a fire hazard.
 
 ## Psoriasis
 S: Psoriasis is a long-term immune-mediated skin disease with raised, scaly plaques. It's linked to arthritis, cardiovascular disease and depression, so care looks beyond the skin.
@@ -197,7 +197,7 @@ SUM: Psoriasis has important comorbidities.
 SRC: NICE CG153, Psoriasis: assessment and management | guidance | 2017 | https://www.nice.org.uk/guidance/cg153
 SRC: MHRA, Drug Safety Update: oral retinoid medicines, revised and simplified pregnancy prevention educational materials | guidance | 2019-06 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u13-07-q1@1: Which topical drug is a vitamin D analogue? | Calcipotriol | Clobetasol | Hydrocortisone | Clotrimazole | Fusidic acid | Calcipotriol is used with steroids in psoriasis.
-M2#pharmacy-u13-07-q2@2: Which condition should be screened for in psoriasis? | Psoriatic arthritis | Glaucoma | Hearing loss | Asthma | Migraine | Up to a third of people develop inflammatory arthritis.
+M2#pharmacy-u13-07-q2@2: Which condition should be screened for in psoriasis? | Psoriatic arthritis | Rheumatoid arthritis | Coeliac disease | Type 1 diabetes | Asthma | Up to a third of people develop inflammatory arthritis.
 M3#pharmacy-u13-07-q3@2: Which psoriasis treatment requires pregnancy prevention for 3 years after stopping? | Acitretin | Calcipotriol | Methotrexate topical | Coal tar | Emollient | Acitretin is teratogenic and persists in the body for a long time.
 
 ## Acne
@@ -225,8 +225,8 @@ SUM: Isotretinoin needs strict safety monitoring.
 SRC: NICE NG198, Acne vulgaris: management | guidance | 2021 | https://www.nice.org.uk/guidance/ng198
 SRC: MHRA, Drug Safety Update: isotretinoin, introduction of new safety measures | guidance | 2023-10 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u13-08-q1@1: Which OTC product treats mild acne? | Benzoyl peroxide | Hydrocortisone | Miconazole | Permethrin | Aciclovir | Benzoyl peroxide is antibacterial and keratolytic.
-M2#pharmacy-u13-08-q2@2: Why shouldn't oral antibiotics be used alone for acne? | It increases resistance; combine with a topical agent | They don't work | They're illegal | They're too cheap | They only work in summer | Combining with benzoyl peroxide or retinoids reduces resistance.
-M2#pharmacy-u13-08-q3@1: Which psychiatric effect is a concern with isotretinoin? | Depression and suicidal thoughts | Mania only | Improved memory | Hallucinations only | None | Depression and suicidal thoughts have been reported, so mood is monitored throughout.
+M2#pharmacy-u13-08-q2@2: Why shouldn't oral antibiotics be used alone for acne? | It increases resistance; combine with a topical agent | They don't work for inflammatory acne lesions | They are only licensed for use in adults over 25 | They must be taken for a minimum of two years | They work only when used with isotretinoin | Combining with benzoyl peroxide or retinoids reduces resistance.
+M2#pharmacy-u13-08-q3@1: Which psychiatric effect is a concern with isotretinoin? | Depression and suicidal thoughts | Mania and grandiosity | Obsessive-compulsive symptoms | Visual hallucinations | Panic attacks | Depression and suicidal thoughts have been reported, so mood is monitored throughout.
 
 ## Skin infections and infestations
 S: Many skin infections and infestations are treated in pharmacies, including fungal infections, cold sores, warts, scabies and head lice. Correct product choice and application make the difference.
@@ -308,5 +308,5 @@ SRC: NICE NG91, Otitis media (acute): antimicrobial prescribing | guidance | 201
 SRC: NICE CKS, Earwax | guidance | 2024 | https://cks.nice.org.uk/topics/earwax/
 M1#pharmacy-u13-11-q1@1: Which drop softens earwax? | Olive oil | Chloramphenicol | Timolol | Hydrocortisone | Permethrin | Olive oil drops soften wax so it can clear from the ear naturally.
 M2#pharmacy-u13-11-q2@2: Which ear symptom needs urgent referral? | Sudden hearing loss | Mild itch after swimming | Wax build-up | Slight blocked feeling after a cold | Itchy ear canal with dry skin | Sudden sensorineural hearing loss needs urgent treatment.
-M2#pharmacy-u13-11-q3@1: How long does acute otitis media usually last? | About 3 days | 6 months | A year | 1 hour | Lifelong | Most cases resolve within about 3 days without antibiotics.
+M2#pharmacy-u13-11-q3@1: How long does acute otitis media usually last? | About 3 days | About 3 weeks | About 10 days | About 1 day | About 6 weeks | Most cases resolve within about 3 days without antibiotics.
 `;

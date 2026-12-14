@@ -104,9 +104,9 @@ SUM: Resistance arises through mutation and gene transfer, and is selected by an
 SUM: Stewardship and infection prevention reduce AMR.
 SRC: Department of Health and Social Care, Confronting antimicrobial resistance 2024 to 2029: UK national action plan | guidance | 2024 | https://www.gov.uk/government/publications/uk-5-year-action-plan-for-antimicrobial-resistance-2024-to-2029
 SRC: World Health Organization, Global action plan on antimicrobial resistance | guidance | 2015 | https://www.who.int/
-M1#pharmacy-u11-03-q1@1: What drives antimicrobial resistance most? | Antibiotic use, especially unnecessary use | Vaccination | Hand washing | Healthy diets | Exercise | Use creates selection pressure for resistant organisms.
-M2#pharmacy-u11-03-q2@2: Which approach reduces AMR? | Narrowest effective spectrum for the shortest effective time | Broad-spectrum antibiotics for everything | Longer courses as standard | Antibiotics for colds | Keeping leftovers | Targeted, short courses reduce selection pressure.
-M2#pharmacy-u11-03-q3@1: What does "One Health" mean in AMR? | Human, animal and environmental health are linked | Only one antibiotic should be used | Health care in one country | Each patient has one antibiotic | A single health record | Resistance spreads between people, animals and the environment.
+M1#pharmacy-u11-03-q1@1: What drives antimicrobial resistance most? | Antibiotic use, especially unnecessary use | Vaccination programmes in children | Poor hand hygiene in the community | Use of antiseptics in hospitals | Use of antivirals for influenza | Use creates selection pressure for resistant organisms.
+M2#pharmacy-u11-03-q2@2: Which approach reduces AMR? | Narrowest effective spectrum for the shortest effective time | Broad-spectrum antibiotics for all infections, to be safe | Longer courses as standard to make sure bacteria are killed | Alternating between two antibiotics on different days | Starting antibiotics early for colds to prevent infection | Targeted, short courses reduce selection pressure.
+M2#pharmacy-u11-03-q3@1: What does "One Health" mean in AMR? | Human, animal and environmental health are linked | Each country manages its own resistance problem | Only one antibiotic should be used per infection | Each patient should take one antibiotic at a time | A single record holds a person's antibiotic history | Resistance spreads between people, animals and the environment.
 Q: What is antimicrobial resistance? | The ability of microorganisms to survive medicines that would normally kill them or stop their growth.
 Q: How do bacteria become resistant? | Through mutation and gene transfer, for example on plasmids.
 Q: Name three resistance mechanisms bacteria use. | Producing enzymes such as beta-lactamases, changing targets, pumping drugs out or blocking entry.
@@ -142,8 +142,8 @@ SUM: Pharmacists lead stewardship across settings.
 SRC: UK Health Security Agency, Start smart then focus: antimicrobial stewardship toolkit for inpatient care settings | guidance | 2023 | https://www.gov.uk/government/publications/antimicrobial-stewardship-start-smart-then-focus
 SRC: Royal College of General Practitioners, TARGET antibiotics toolkit | guidance | 2025 | https://elearning.rcgp.org.uk/course/view.php?id=553
 M1#pharmacy-u11-04-q1@1: When should an IV antibiotic be reviewed in hospital? | At 48 to 72 hours | After 2 weeks | Only at discharge | Never | Only if the patient complains | Start Smart then Focus sets a review at 48 to 72 hours.
-M2#pharmacy-u11-04-q2@2: What is a back-up antibiotic prescription? | One to use only if symptoms don't improve or worsen | A spare course to keep at home | A double dose | A prescription for a family member | A prescription for animals | Back-up prescriptions reduce unnecessary use.
-M2#pharmacy-u11-04-q3@1: What must an antibiotic prescription in hospital document? | The indication and the duration or review date | The patient's income | The price only | The prescriber's mobile number | Nothing else | Documentation supports review and stewardship.
+M2#pharmacy-u11-04-q2@2: What is a back-up antibiotic prescription? | One to use only if symptoms don't improve or worsen | A spare course to keep at home for future infections | A second course to start if the first one runs out | A prescription for a family member with symptoms | A prescription to be taken after the first course | Back-up prescriptions reduce unnecessary use.
+M2#pharmacy-u11-04-q3@1: What must an antibiotic prescription in hospital document? | The indication and the duration or review date | The patient's weight and allergy status only | The price of the antibiotic and the ward budget | The prescriber's bleep number and grade | The results of the culture before it is started | Documentation supports review and stewardship.
 Q: What is antimicrobial stewardship? | A coordinated programme to use antimicrobials well: the right drug, dose, route and duration, reviewed regularly.
 Q: What is Start Smart then Focus? | UKHSA's antimicrobial stewardship toolkit for hospitals.
 Q: What does "start smart" involve? | Starting only with evidence of infection, taking cultures, following local guidelines and documenting indication and duration.
@@ -178,9 +178,9 @@ SUM: Antibiotic choice combines infection, guidelines, patient and drug factors.
 SUM: Accurate allergy assessment widens safe options.
 SRC: NICE NG15, Antimicrobial stewardship: systems and processes for effective antimicrobial medicine use | guidance | 2015 | https://www.nice.org.uk/guidance/ng15
 SRC: British Society for Allergy and Clinical Immunology, Penicillin allergy de-labelling toolkit | guidance | 2022 | https://www.bsaci.org/
-M3#pharmacy-u11-05-q1@2: Which question is most useful when someone reports a penicillin allergy? | What exactly happened and how severe was it? | Which pharmacy did they use? | Do they like the taste? | How much did it cost? | Have they had a flu jab? | The reaction's nature and severity decide whether it's a true allergy.
+M3#pharmacy-u11-05-q1@2: Which question is most useful when someone reports a penicillin allergy? | What exactly happened and how severe was it? | Which penicillin was it, and who prescribed it? | Do any of your relatives have a penicillin allergy? | Do you have any other allergies to medicines? | Have you taken any antibiotics this year? | The reaction's nature and severity decide whether it's a true allergy.
 M2#pharmacy-u11-05-q2@1: Why do local antibiotic guidelines differ between areas? | They reflect local resistance patterns | National guidance doesn't exist | To increase costs | Because bacteria are identical everywhere | Doctors prefer different colours | Resistance patterns vary by area, so local guidance reflects which antibiotics still work locally.
-M3#pharmacy-u11-05-q3@2: Why does a wrong penicillin allergy label matter? | It leads to broader-spectrum, less effective antibiotics | It has no consequences | It makes penicillin cheaper | It improves outcomes | It prevents all infections | Alternatives are often broader and more likely to cause C. difficile and resistance.
+M3#pharmacy-u11-05-q3@2: Why does a wrong penicillin allergy label matter? | It leads to broader-spectrum, less effective antibiotics | It makes future penicillin courses less effective | It has no effect if a suitable alternative exists | It improves outcomes, as it avoids any reactions | It raises the risk of a true allergy developing | Alternatives are often broader and more likely to cause C. difficile and resistance.
 Q: What is empirical treatment based on? | The likely cause of infection and local resistance.
 Q: What infection factors guide antibiotic choice? | Site, severity, likely organisms and whether antibiotics are needed at all.
 Q: Name four patient factors in choosing an antibiotic. | Allergies, renal and hepatic function, pregnancy and breastfeeding, age, interactions, swallowing and previous cultures.
@@ -253,7 +253,7 @@ SUM: Scoring tools guide when antibiotics help.
 SRC: NICE NG84, Sore throat (acute): antimicrobial prescribing | guidance | 2018 | https://www.nice.org.uk/guidance/ng84
 SRC: NICE NG138, Pneumonia (community-acquired): antimicrobial prescribing | guidance | 2019 | https://www.nice.org.uk/guidance/ng138
 M1#pharmacy-u11-07-q1@1: What does the "P" in FeverPAIN stand for? | Purulence | Pain | Pneumonia | Pulse | Penicillin | FeverPAIN: fever, purulence, attend rapidly, inflamed tonsils, no cough.
-M2#pharmacy-u11-07-q2@2: When does NICE suggest antibiotics for sinusitis? | Symptoms lasting more than 10 days or worsening | Any sinus pain on day 1 | Only in summer | Never under any circumstances | Every time the nose is blocked | Most sinusitis is viral and resolves on its own, so antibiotics are reserved for longer or worsening illness.
+M2#pharmacy-u11-07-q2@2: When does NICE suggest antibiotics for sinusitis? | Symptoms lasting more than 10 days or worsening | Any sinus pain within the first 3 days | Coloured nasal discharge on any day | Symptoms that don't improve within 5 days | A blocked nose with sinus tenderness | Most sinusitis is viral and resolves on its own, so antibiotics are reserved for longer or worsening illness.
 M2#pharmacy-u11-07-q3@1: What does the "C" in CRB-65 stand for? | Confusion | Cough | Cyanosis | Chest pain | Culture | Confusion is a marker of severe pneumonia.
 Q: What do the letters of FeverPAIN stand for? | Fever, purulence, attend rapidly, inflamed tonsils, no cough.
 Q: What do the letters of CRB-65 stand for? | Confusion, respiratory rate 30 or more, low blood pressure, age 65 or over.
@@ -289,7 +289,7 @@ SRC: NICE NG153, Impetigo: antimicrobial prescribing | guidance | 2020 | https:/
 SRC: NICE NG141, Cellulitis and erysipelas: antimicrobial prescribing | guidance | 2019 | https://www.nice.org.uk/guidance/ng141
 M1#pharmacy-u11-08-q1@1: Which antibiotic is first line for cellulitis in adults without allergy? | Flucloxacillin | Ciprofloxacin | Trimethoprim | Nitrofurantoin | Metronidazole | Flucloxacillin covers streptococci and staphylococci.
 M2#pharmacy-u11-08-q2@2: Which is first line for an infected dog bite needing antibiotics? | Co-amoxiclav | Trimethoprim | Nitrofurantoin | Fusidic acid cream | Clotrimazole | Co-amoxiclav covers the mixed organisms in bites.
-M2#pharmacy-u11-08-q3@1: Which sign suggests a severe skin infection needing urgent referral? | Pain out of proportion with fever and rapid spread | A small crusted patch | Mild itching | Dry skin | A healed scratch | These suggest necrotising fasciitis or sepsis.
+M2#pharmacy-u11-08-q3@1: Which sign suggests a severe skin infection needing urgent referral? | Pain out of proportion with fever and rapid spread | A small crusted patch around the nostrils | Mild itching and redness around a bite | Dry, scaly skin on the elbows and knees | Weeping blisters in a single dermatome | These suggest necrotising fasciitis or sepsis.
 Q: What is cellulitis? | A bacterial infection of the deeper skin and tissues, usually streptococcal or staphylococcal.
 Q: What is impetigo? | A contagious superficial skin infection with golden crusts, common in children.
 Q: What topical antibiotic is used for impetigo if hydrogen peroxide is unsuitable? | Fusidic acid.
@@ -323,7 +323,7 @@ SUM: Sepsis is a medical emergency needing rapid recognition.
 SUM: Pharmacists support rapid, correct antibiotic treatment.
 SRC: NICE NG253, Suspected sepsis in people aged 16 or over: recognition, assessment and early management | guidance | 2024 | https://www.nice.org.uk/guidance/ng253
 SRC: Royal College of Physicians, National Early Warning Score (NEWS) 2 | guidance | 2017 | https://www.rcp.ac.uk/
-M1#pharmacy-u11-09-q1@1: Which sign could indicate sepsis? | New confusion with an infection | A mild runny nose | A small cold sore | A dry cough for one day | Sneezing | Confusion is a sign of organ dysfunction.
+M1#pharmacy-u11-09-q1@1: Which sign could indicate sepsis? | New confusion with an infection | A mild runny nose and sneezing | A small cold sore on the lip | A dry cough for one or two days | A sore throat with a hoarse voice | Confusion is a sign of organ dysfunction.
 M2#pharmacy-u11-09-q2@2: How quickly do high-risk adults with sepsis need antibiotics in hospital? | Within 1 hour | Within 24 hours | Within 1 week | After culture results | Only if the fever lasts 3 days | NICE sets a 1-hour target because each hour of delay increases the risk of death.
 M2#pharmacy-u11-09-q3@1: What should a pharmacist do for someone with infection, mottled skin and fast breathing? | Call 999 or direct to emergency care | Supply antibiotics | Recommend paracetamol and rest | Book a GP appointment next week | Suggest vitamin C | Mottled skin and fast breathing with an infection are red flags for sepsis needing emergency care.
 Q: What is sepsis? | Life-threatening organ dysfunction caused by a dysregulated response to infection.
@@ -400,7 +400,7 @@ SRC: NICE NG33, Tuberculosis | guidance | 2019 | https://www.nice.org.uk/guidanc
 SRC: Joint Formulary Committee, British National Formulary: tuberculosis | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u11-11-q1@1: Which TB drug turns body fluids orange-red? | Rifampicin | Isoniazid | Pyrazinamide | Ethambutol | Streptomycin | Rifampicin discolours urine, tears and sweat.
 M2#pharmacy-u11-11-q2@2: Which TB drug can affect eyesight? | Ethambutol | Rifampicin | Isoniazid | Pyridoxine | Pyrazinamide | Ethambutol can cause optic neuritis, so vision is checked and changes reported promptly.
-M3#pharmacy-u11-11-q3@2: A woman starting TB treatment uses a combined pill. What's the advice? | Use a contraceptive method unaffected by enzyme inducers | Continue the pill as normal | Take two pills a day | Stop all contraception | Use the pill only at weekends | Rifampicin induces enzymes and makes hormonal contraception unreliable.
+M3#pharmacy-u11-11-q3@2: A woman starting TB treatment uses a combined pill. What's the advice? | Use a contraceptive method unaffected by enzyme inducers | Continue the pill as normal, as the effect is very small | Take two pills a day for the course of TB treatment | Switch to the progestogen-only pill, which is unaffected | Use the pill with condoms only for the first week | Rifampicin induces enzymes and makes hormonal contraception unreliable.
 Q: Which four drugs are used in the first 2 months of TB treatment? | Rifampicin, isoniazid, pyrazinamide and ethambutol.
 Q: Which drugs continue for the last 4 months of standard TB treatment? | Rifampicin and isoniazid.
 Q: Which TB forms need longer treatment? | Some forms, such as TB affecting the brain.
@@ -472,8 +472,8 @@ SUM: Ritonavir boosting causes major interactions.
 SRC: UK Health Security Agency, Guidance on use of antiviral agents for the treatment and prophylaxis of seasonal influenza | guidance | 2024 | https://www.gov.uk/government/publications/influenza-treatment-and-prophylaxis-using-anti-viral-agents
 SRC: University of Liverpool, COVID-19 and HIV drug interaction checkers | secondary | 2026 | https://www.hiv-druginteractions.org/
 M1#pharmacy-u11-13-q1@1: Which drug treats influenza? | Oseltamivir | Aciclovir | Fluconazole | Amoxicillin | Ritonavir alone | Oseltamivir is a neuraminidase inhibitor.
-M3#pharmacy-u11-13-q2@2: Why must nirmatrelvir with ritonavir be checked carefully? | Ritonavir causes major CYP3A4 interactions | It's always given IV | It has no side effects | It's a vaccine | It's only for children | Ritonavir boosts levels of many co-prescribed drugs.
-M2#pharmacy-u11-13-q3@1: Within what time should antivirals for shingles ideally be started? | 72 hours of the rash | 2 weeks | 1 month | 6 months | Any time | Early treatment reduces symptoms and complications.
+M3#pharmacy-u11-13-q2@2: Why must nirmatrelvir with ritonavir be checked carefully? | Ritonavir causes major CYP3A4 interactions | Ritonavir is a strong CYP3A4 inducer | It must be given by intravenous infusion | It needs regular plasma level monitoring | It causes severe hypoglycaemia in diabetes | Ritonavir boosts levels of many co-prescribed drugs.
+M2#pharmacy-u11-13-q3@1: Within what time should antivirals for shingles ideally be started? | 72 hours of the rash | 7 days of the rash | 2 weeks of the rash | 24 hours of the pain | Any time before it crusts | Early treatment reduces symptoms and complications.
 Q: How do neuraminidase inhibitors work? | They stop new virus particles leaving infected cells.
 Q: What is ritonavir boosting? | Using ritonavir to inhibit CYP3A4 and raise levels of another antiviral.
 Q: Which antivirals treat herpes simplex and shingles? | Aciclovir and valaciclovir.
@@ -509,8 +509,8 @@ SUM: ART makes HIV a manageable long-term condition.
 SUM: Interactions and adherence are central to pharmacy care.
 SRC: British HIV Association, Guidelines for the treatment of HIV-1-positive adults with antiretroviral therapy | guidance | 2022 | https://www.bhiva.org/
 SRC: University of Liverpool, HIV drug interactions checker | secondary | 2026 | https://www.hiv-druginteractions.org/
-M1#pharmacy-u11-14-q1@1: What does PrEP do? | Prevents HIV in people at risk | Cures HIV | Treats influenza | Prevents hepatitis C | Treats TB | Pre-exposure prophylaxis prevents infection.
-M3#pharmacy-u11-14-q2@2: Why check antacids with some HIV medicines? | They can reduce absorption of integrase inhibitors | They cause HIV | They increase viral load directly | They're always contraindicated | They have no effect | Polyvalent cations chelate some integrase inhibitors.
+M1#pharmacy-u11-14-q1@1: What does PrEP do? | Prevents HIV in people at risk | Treats HIV once it is diagnosed | Prevents hepatitis B in contacts | Treats HIV after an exposure | Prevents syphilis in people at risk | Pre-exposure prophylaxis prevents infection.
+M3#pharmacy-u11-14-q2@2: Why check antacids with some HIV medicines? | They can reduce absorption of integrase inhibitors | They increase the absorption of protease inhibitors | They induce the liver enzymes that clear the drugs | They cause severe diarrhoea with HIV medicines | They raise viral load directly by blocking immunity | Polyvalent cations chelate some integrase inhibitors.
 M2#pharmacy-u11-14-q3@1: Within what time should PEP be started? | 72 hours | 2 weeks | 1 month | 6 months | Any time | PEP is most effective started as soon as possible.
 Q: What is antiretroviral therapy? | Combination treatment that suppresses HIV replication.
 Q: What life expectancy does effective ART give? | A near-normal life expectancy.

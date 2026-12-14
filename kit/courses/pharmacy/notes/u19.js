@@ -57,7 +57,7 @@ SUM: The framework defines what's assessed.
 SUM: Map revision to it and focus on application.
 SRC: General Pharmaceutical Council, Registration assessment framework | standard | 2025 | https://www.pharmacyregulation.org/
 SRC: General Pharmaceutical Council, Standards for the initial education and training of pharmacists | standard | 2021 | https://www.pharmacyregulation.org/
-M1#pharmacy-u19-02-q1@1: Which document sets out the topics and weightings for the registration assessment? | The registration assessment framework | The BNF | The Drug Tariff | The MEP | The Orange Guide | The GPhC framework defines what's assessed.
+M1#pharmacy-u19-02-q1@1: Which document sets out the topics and weightings for the registration assessment? | The registration assessment framework | The GPhC standards for education | The British National Formulary | The RPS Medicines, Ethics and Practice | The RPS prescribing competency framework | The GPhC framework defines what's assessed.
 M2#pharmacy-u19-02-q2@2: What's the best use of the framework during revision? | Map revision to topics and weightings, focusing on weak areas | Read it once at the start and then set it aside | Revise only the topics you already enjoy most | Memorise its headings and page numbers word for word | Use it only after the exam to check your answers | Planning against the framework covers the whole syllabus.
 M3#pharmacy-u19-02-q3@2: Which question style should you expect most in Part 2? | Applying knowledge to a patient scenario | Reciting drug lists from memory | Drawing chemical structures | Writing essays | Practical dispensing tasks | The assessment tests applied clinical and professional judgement.
 
@@ -88,7 +88,7 @@ SUM: Technique and time management improve scores.
 SRC: General Pharmaceutical Council, Registration assessment: sample questions | guidance | 2025 | https://www.pharmacyregulation.org/
 SRC: Case SM, Swanson DB, Constructing written test questions for the basic and clinical sciences (3rd edn, NBME 2002) | textbook | 2002 | https://www.nbme.org/
 M1#pharmacy-u19-03-q1@1: How many options does a typical SBA question have? | Five | Two | Three | Ten | Twenty | Registration assessment SBAs have five options.
-M2#pharmacy-u19-03-q2@2: Two options seem correct. What's the best approach? | Choose the one that best answers the specific lead-in in this scenario | Pick whichever option is longest and most detailed | Pick the first plausible option to save time | Leave it blank to avoid losing marks | Pick the option you'd use in your own workplace | Context and the lead-in determine the best option.
+M2#pharmacy-u19-03-q2@2: Two options seem correct. What's the best approach? | Choose the one that best answers the specific lead-in in this scenario | Pick whichever option is longest and most detailed in its wording | Pick the first plausible option you read, to save time for later | Leave the question blank to avoid losing any marks for it | Pick the option that matches what you do in your own workplace | Context and the lead-in determine the best option.
 M2#pharmacy-u19-03-q3@1: Why read the lead-in first? | It tells you what to look for in the scenario | It usually repeats the correct answer word for word | It tells you how many marks the question carries | It lists which options to rule out first | It describes the patient's full medical history | Knowing the question focuses your reading.
 
 ## Extended matching questions
@@ -120,7 +120,7 @@ SRC: General Pharmaceutical Council, Registration assessment: sample questions |
 SRC: Case SM, Swanson DB, Extended-matching items: a practical alternative to free-response questions, Teaching and Learning in Medicine 5(2) 107 | journal | 1993 | https://doi.org/10.1080/10401339309539601
 M1#pharmacy-u19-04-q1@1: What do EMQs in a set share? | A theme and an option list | The same correct answer for every scenario | The same patient in every scenario | A shared calculation worked across questions | A single scenario with several lead-ins | Several scenarios in a set use the same theme and option list.
 M2#pharmacy-u19-04-q2@2: In an EMQ set, the answer to question 2 seems to be the same as question 1. What's right? | Choose it: options can be used more than once | Pick a different option, as each is used once | Leave it blank and return to it at the end | Skip the whole set as probably flawed | Choose the option next to it in the list | EMQ options can be used once, more than once, or not at all.
-M2#pharmacy-u19-04-q3@1: Which revision approach suits EMQs best? | Grouping topics by theme, such as adverse effects | Reading the BNF from cover to cover | Memorising BNF chapter numbers | Revising law and ethics only | Avoiding timed practice questions | Themes such as adverse effects mirror how EMQ sets are organised.
+M2#pharmacy-u19-04-q3@1: Which revision approach suits EMQs best? | Grouping topics by theme, such as adverse effects | Reading the BNF from cover to cover in order | Memorising BNF chapter and section numbers | Revising calculations only, as EMQs are numeric | Revising each drug once, in alphabetical order | Themes such as adverse effects mirror how EMQ sets are organised.
 
 ## Using the BNF and resources efficiently
 S: Fast, accurate use of the BNF and other references is essential in practice and in revision. Knowing where information sits saves time and prevents errors.
@@ -236,8 +236,8 @@ SUM: Good evidence is mapped, reflective and collected throughout.
 SRC: General Pharmaceutical Council, Standards for the initial education and training of pharmacists | standard | 2021 | https://www.pharmacyregulation.org/
 SRC: NHS England, Foundation trainee pharmacist assessment strategy | guidance | 2025 | https://www.england.nhs.uk/
 M1#pharmacy-u19-08-q1@1: Which is a GPhC learning outcome domain? | Person-centred care and collaboration | Commercial and retail performance | Wholesale distribution and logistics | Pharmaceutical manufacturing practice | Marketing and product promotion | The four domains cover practice, care, leadership and education.
-M2#pharmacy-u19-08-q2@2: Which makes evidence stronger? | Mapping to outcomes with reflection on feedback | Recording as many tasks as possible | Copying a colleague's portfolio | Writing only about successes | Collecting it all in the last week | Quality and reflection matter more than volume.
-M3#pharmacy-u19-08-q3@1: What is a mini-CEX? | An observed clinical encounter with feedback | A calculation test | A written exam | A dispensing audit | A wholesale check | It's a supervised learning event observing practice.
+M2#pharmacy-u19-08-q2@2: Which makes evidence stronger? | Mapping to outcomes with reflection on feedback | Recording as many tasks as possible in a log | Collecting signatures for each task completed | Writing only about the cases that went well | Collecting it all together in the final week | Quality and reflection matter more than volume.
+M3#pharmacy-u19-08-q3@1: What is a mini-CEX? | An observed clinical encounter with feedback | A timed calculation test with a set pass mark | A written exam on clinical knowledge | An audit of dispensing errors over a month | A case-based discussion without observation | It's a supervised learning event observing practice.
 
 ## Working with your designated supervisor
 S: Your designated supervisor guides, assesses and supports you through the foundation year. A good working relationship, honest feedback and clear expectations make training effective.
@@ -295,7 +295,7 @@ SUM: Plan support for the transition into practice.
 SRC: General Pharmaceutical Council, Applying to register as a pharmacist | guidance | 2026 | https://www.pharmacyregulation.org/
 SRC: Royal Pharmaceutical Society, Post-registration foundation pharmacist curriculum | guidance | 2023 | https://www.rpharms.com/
 M1#pharmacy-u19-10-q1@1: When can a new pharmacist start practising? | When they appear on the GPhC register | When they pass the assessment | When they finish university | When their supervisor says so | When they buy indemnity insurance | Practising as a pharmacist requires your name to be on the register.
-M2#pharmacy-u19-10-q2@2: Which support is designed for newly registered pharmacists? | Post-registration foundation and early careers programmes | Undergraduate lectures only | Wholesaler training | None exists | Marketing courses | Early careers programmes support transition.
+M2#pharmacy-u19-10-q2@2: Which support is designed for newly registered pharmacists? | Post-registration foundation and early careers programmes | Repeating the pre-registration training year | Revalidation through the GPhC's annual review | Independent prescribing courses in the first year | Placement-based learning on undergraduate courses | Early careers programmes support transition.
 M2#pharmacy-u19-10-q3@1: Which charity offers support to pharmacists? | Pharmacist Support | The MHRA | The Home Office | NHS Digital | The CQC | Pharmacist Support offers wellbeing and financial help.
 
 ## GPhC revalidation
@@ -323,6 +323,6 @@ SUM: Meaningful records show learning and impact.
 SRC: General Pharmaceutical Council, Revalidation framework | standard | 2024 | https://www.pharmacyregulation.org/revalidation
 SRC: General Pharmaceutical Council, Standards for pharmacy professionals | standard | 2017 | https://www.pharmacyregulation.org/
 M1#pharmacy-u19-11-q1@1: How many CPD records must pharmacists submit each year? | Four | One | Two | Nine | Twelve | Four CPD records each year, at least two of them planned.
-M2#pharmacy-u19-11-q2@2: Who can you have a peer discussion with? | Someone you trust who understands your work, not necessarily a pharmacist | Only your line manager or superintendent | Only a GPhC inspector or registrant | Only another pharmacist in the same sector | Only your designated supervisor from training | Your peer can be from another profession if they understand your work.
-M3#pharmacy-u19-11-q3@2: Which CPD record is strongest? | One describing learning, a change in practice and its benefit to patients | A list of courses attended | A copied article summary | A record of hours only | A note saying "attended training" | Revalidation focuses on impact on practice and people.
+M2#pharmacy-u19-11-q2@2: Who can you have a peer discussion with? | Someone you trust who understands your work, not necessarily a pharmacist | Only your line manager or superintendent pharmacist at work | Only a GPhC-registered pharmacist working in the same sector | Only another pharmacist with at least five years' experience | Only your designated supervisor from your training year | Your peer can be from another profession if they understand your work.
+M3#pharmacy-u19-11-q3@2: Which CPD record is strongest? | One describing learning, a change in practice and its benefit to patients | A list of the courses and webinars attended during the year | A summary of an article read, copied from its abstract | A record of the total number of hours of learning completed | A note saying "attended training" with the date and provider | Revalidation focuses on impact on practice and people.
 `;

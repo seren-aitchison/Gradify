@@ -28,7 +28,7 @@ SUM: Four parameters drive dose, interval and time to steady state.
 SRC: Rowland M, Tozer TN, Clinical Pharmacokinetics and Pharmacodynamics: Concepts and Applications, 5th edition, Wolters Kluwer | secondary | 2019
 SRC: Ritter JM and others, Rang and Dale's Pharmacology, 10th edition, Elsevier | secondary | 2023
 M1#pharmacy-u03-01-q1@1: Which process removes a drug from the body unchanged? | Excretion | Absorption | Distribution | Dissolution | Ionisation | Excretion (mainly renal or biliary) removes drug from the body; metabolism changes it chemically.
-M2#pharmacy-u03-01-q2@2: Why might two people on the same dose have different drug levels? | Differences in kidney function, age or interactions | Because the tablets differ in colour | Because doses are always rounded | Only because of different diets | Levels never differ between people | Organ function, age, genetics and interactions all change pharmacokinetics.
+M2#pharmacy-u03-01-q2@2: Why might two people on the same dose have different drug levels? | Differences in kidney function, age or interactions | Differences in the colour or brand of the tablets | Differences in the time of day the dose is taken | Differences in diet alone, as all else is the same | Differences in the strength printed on the label | Organ function, age, genetics and interactions all change pharmacokinetics.
 M2#pharmacy-u03-01-q3@1: Which two processes together are called elimination? | Metabolism and excretion | Absorption and distribution | Distribution and excretion | Absorption and metabolism | Dissolution and absorption | Elimination is the irreversible loss of drug by metabolism and excretion.
 
 ## Routes of administration
@@ -84,7 +84,7 @@ SRC: Rowland M, Tozer TN, Clinical Pharmacokinetics and Pharmacodynamics, 5th ed
 SRC: Aulton ME, Taylor KMG (editors), Aulton's Pharmaceutics, 6th edition, Elsevier | secondary | 2021
 M2#pharmacy-u03-03-q1@1: How is oral bioavailability calculated? | Oral AUC compared with IV AUC, adjusted for dose | Peak concentration divided by dose | Half-life multiplied by clearance | Volume of distribution divided by AUC | Urine concentration divided by dose | F = (AUC oral × dose IV) ÷ (AUC IV × dose oral).
 M2#pharmacy-u03-03-q2@2: Why should ciprofloxacin not be taken with an antacid? | Chelation reduces its absorption | The antacid increases toxicity | It makes ciprofloxacin act too fast | The antacid is inactivated | There is no interaction | Multivalent cations bind quinolones in the gut.
-M3#pharmacy-u03-03-q3@1: A slower-dissolving formulation has the same AUC but a lower Cmax. What changed? | The rate, not the extent, of absorption | The extent of absorption | The drug's clearance | The volume of distribution | The drug's half-life | Same AUC means the same extent; a lower, later peak reflects slower absorption.
+M3#pharmacy-u03-03-q3@1: A slower-dissolving formulation has the same AUC but a lower Cmax. What changed? | The rate, not the extent, of absorption | The extent, not the rate, of absorption | The drug's clearance from the body | The drug's volume of distribution | The drug's elimination half-life | Same AUC means the same extent; a lower, later peak reflects slower absorption.
 
 ## First-pass metabolism
 S: Drugs absorbed from the gut pass through the gut wall and liver before reaching the rest of the body, and some are extensively metabolised on the way. This first-pass effect explains low oral bioavailability and why some drugs are given by other routes.
@@ -134,7 +134,7 @@ SUM: Vd describes how widely a drug distributes.
 SUM: It determines the loading dose needed for a target concentration.
 SRC: Rowland M, Tozer TN, Clinical Pharmacokinetics and Pharmacodynamics, 5th edition, Wolters Kluwer | secondary | 2019
 SRC: Winter ME, Basic Clinical Pharmacokinetics, Wolters Kluwer | secondary | 2010
-M1#pharmacy-u03-05-q1@1: What is volume of distribution? | Amount in the body divided by plasma concentration | Total body water | Blood volume | Dose divided by half-life | Clearance multiplied by time | Vd is an apparent volume linking amount to concentration.
+M1#pharmacy-u03-05-q1@1: What is volume of distribution? | Amount in the body divided by plasma concentration | Plasma concentration divided by the amount in the body | The total volume of body water in a typical adult | Dose divided by the drug's elimination half-life | Clearance multiplied by the dosing interval | Vd is an apparent volume linking amount to concentration.
 M2#pharmacy-u03-05-q2@2: Amiodarone has a very large Vd. What does this mean? | It is extensively bound in tissues | It stays mainly in plasma | It is rapidly excreted | It needs only tiny loading doses | It is mostly water-soluble | A large Vd reflects tissue binding, and a long time to reach steady state.
 M3#pharmacy-u03-05-q3@2: Why might an aminoglycoside's Vd rise in a critically ill patient? | Fluid shifts expand the extracellular volume | The drug binds more to fat | Its clearance increases | The kidneys secrete it into tissues | Protein binding becomes complete | Water-soluble drugs distribute into expanded extracellular fluid.
 
@@ -162,7 +162,7 @@ SRC: Rowland M, Tozer TN, Clinical Pharmacokinetics and Pharmacodynamics, 5th ed
 SRC: Joint Formulary Committee, British National Formulary: phenytoin, plasma concentration monitoring | guidance | 2026 | https://bnf.nice.org.uk/
 M2#pharmacy-u03-06-q1@1: Which part of a drug in plasma produces its effect? | The unbound (free) drug | The albumin-bound drug | Both equally | The metabolites only | The drug in red cells | Only free drug can reach targets and be cleared.
 M3#pharmacy-u03-06-q2@2: A patient with low albumin has a total phenytoin level within range but signs of toxicity. Why? | The free fraction is raised | The level was taken too early | Phenytoin is bound to red cells | Albumin makes phenytoin inactive | The kidneys retain phenytoin | Low albumin increases free phenytoin, so the total level underestimates exposure.
-M2#pharmacy-u03-06-q3@2: Why do displacement interactions rarely cause lasting problems alone? | Extra free drug is also cleared faster | Bound drug can't be displaced | Albumin levels always rise | Free drug is inactive | They only occur in children | Clearance of the free drug rises, so free levels return towards normal.
+M2#pharmacy-u03-06-q3@2: Why do displacement interactions rarely cause lasting problems alone? | Extra free drug is also cleared faster | Bound drug can't actually be displaced | Albumin levels rise to bind the drug | Free drug is pharmacologically inactive | Displacement affects only plasma, not tissue | Clearance of the free drug rises, so free levels return towards normal.
 
 ## Drug metabolism: phase I and II
 S: Most drugs are metabolised to more water-soluble compounds that the kidneys can excrete. Phase I reactions change the molecule; phase II reactions attach a polar group. Metabolites may be inactive, active or toxic.
@@ -218,7 +218,7 @@ SRC: Preston CL (editor), Stockley's Drug Interactions, Pharmaceutical Press | s
 SRC: Joint Formulary Committee, British National Formulary: interactions | guidance | 2026 | https://bnf.nice.org.uk/interactions/
 M1#pharmacy-u03-08-q1@2: Which drug is a strong CYP3A4 inhibitor? | Clarithromycin | Rifampicin | Carbamazepine | St John's wort | Phenytoin | Clarithromycin inhibits CYP3A4; the others are inducers.
 M2#pharmacy-u03-08-q2@1: Which enzyme is induced by tobacco smoking? | CYP1A2 | CYP3A4 | CYP2D6 | CYP2C9 | CYP2C19 | Polycyclic hydrocarbons in smoke induce CYP1A2.
-M3#pharmacy-u03-08-q3@2: A smoker on clozapine is admitted to a smoke-free ward. What should happen? | Monitor clozapine levels and side effects closely | Increase the clozapine dose | Nothing changes | Stop clozapine on admission | Start nicotine to block clozapine | Stopping smoking removes CYP1A2 induction, so clozapine levels may rise.
+M3#pharmacy-u03-08-q3@2: A smoker on clozapine is admitted to a smoke-free ward. What should happen? | Monitor clozapine levels and side effects closely | Increase the clozapine dose to cover the change | Continue as before, as smoking doesn't matter | Stop clozapine on admission and restart later | Give nicotine patches to block clozapine metabolism | Stopping smoking removes CYP1A2 induction, so clozapine levels may rise.
 
 ## Renal excretion
 S: The kidneys excrete many drugs and metabolites by filtration, tubular secretion and reabsorption. When renal function falls, renally cleared drugs accumulate, a common cause of toxicity.
@@ -270,7 +270,7 @@ SRC: Faculty of Sexual and Reproductive Healthcare, Drug interactions with hormo
 SRC: UK National Poisons Information Service, TOXBASE: multiple-dose activated charcoal | guidance | 2026 | https://www.toxbase.org/
 M2#pharmacy-u03-10-q1@1: What can enterohepatic recycling cause on a concentration-time curve? | A second peak | No change | A faster decline | An instant peak | A flat line | Reabsorption after biliary excretion can produce a secondary peak.
 M2#pharmacy-u03-10-q2@2: According to FSRH guidance, which antibiotic reduces the effectiveness of combined hormonal contraception? | Rifampicin | Amoxicillin | Doxycycline | Clarithromycin | Nitrofurantoin | Only enzyme-inducing antibiotics such as rifampicin have a clinically important effect.
-M3#pharmacy-u03-10-q3@1: Why might repeated doses of activated charcoal help in some overdoses? | They interrupt enterohepatic recycling | They increase renal excretion | They neutralise stomach acid | They speed up absorption | They bind albumin | Charcoal in the gut binds drug excreted in bile, preventing reabsorption (specialist advice only).
+M3#pharmacy-u03-10-q3@1: Why might repeated doses of activated charcoal help in some overdoses? | They interrupt enterohepatic recycling | They increase the renal excretion of drug | They neutralise stomach acid and slow absorption | They speed the drug through the bowel | They bind the drug to plasma albumin | Charcoal in the gut binds drug excreted in bile, preventing reabsorption (specialist advice only).
 
 ## Clearance
 S: Clearance measures the body's ability to eliminate a drug. It determines the maintenance dose needed to keep a steady concentration, and changes whenever kidney or liver function changes.
@@ -324,8 +324,8 @@ SUM: Half-life depends on both Vd and clearance.
 SUM: It guides dosing intervals, time to steady state and washout.
 SRC: Rowland M, Tozer TN, Clinical Pharmacokinetics and Pharmacodynamics, 5th edition, Wolters Kluwer | secondary | 2019
 M1#pharmacy-u03-12-q1@1: About how much of a drug remains after two half-lives? | 25% | 50% | 12.5% | 6% | 75% | Each half-life halves what remains: 100% → 50% after one, 25% after two.
-M2#pharmacy-u03-12-q2@2: Why does amiodarone have a half-life of weeks? | It has a very large Vd and slow clearance | It is excreted quickly | It isn't metabolised | It is given intravenously | It has low protein binding | t½ rises with Vd and falls with clearance.
-M2#pharmacy-u03-12-q3@1: A drug has t½ = 12 hours. About how long until it's largely eliminated after stopping? | About 2 to 2.5 days | About 12 hours | About 6 hours | About 1 week | About 1 month | About 4 to 5 half-lives are needed: 4 × 12 to 5 × 12 hours, which is 48 to 60 hours.
+M2#pharmacy-u03-12-q2@2: Why does amiodarone have a half-life of weeks? | It has a very large Vd and slow clearance | It has a small Vd and rapid renal clearance | It is not metabolised by the liver at all | It is usually given by slow IV infusion | It has very low plasma protein binding | t½ rises with Vd and falls with clearance.
+M2#pharmacy-u03-12-q3@1: A drug has t½ = 12 hours. About how long until it's largely eliminated after stopping? | About 2 to 2.5 days | About 12 to 24 hours | About 24 hours | About 1 to 2 weeks | About 2 weeks | About 4 to 5 half-lives are needed: 4 × 12 to 5 × 12 hours, which is 48 to 60 hours.
 
 ## Steady state and accumulation
 S: With regular dosing, a drug accumulates until the amount eliminated each interval equals the amount given. This steady state is reached after about 4 to 5 half-lives, whatever the dose.
@@ -351,7 +351,7 @@ SUM: The level reflects dose rate and clearance; fluctuation reflects the interv
 SRC: Rowland M, Tozer TN, Clinical Pharmacokinetics and Pharmacodynamics, 5th edition, Wolters Kluwer | secondary | 2019
 M1#pharmacy-u03-13-q1@1: What decides how long a drug takes to reach steady state? | Its half-life | Its dose | The dosing interval | The tablet strength | The route only | Steady state takes about 4 to 5 half-lives.
 M2#pharmacy-u03-13-q2@2: The dose of a linear drug is doubled. What happens at steady state? | The level doubles, reached in the same time | The level doubles, reached twice as fast | The level stays the same | The time to steady state halves | The level quadruples | Css rises in proportion to dose; time to steady state is unchanged.
-M3#pharmacy-u03-13-q3@2: How does giving the same daily dose in more frequent smaller doses affect levels? | Less fluctuation between peak and trough | Higher average level | Faster time to steady state | Lower average level | No effect at all | Average level is unchanged; the swing is smaller.
+M3#pharmacy-u03-13-q3@2: How does giving the same daily dose in more frequent smaller doses affect levels? | Less fluctuation between peak and trough | A higher average steady-state level | A faster time to reach steady state | A lower average steady-state level | A longer elimination half-life | Average level is unchanged; the swing is smaller.
 
 ## Loading and maintenance doses
 S: A loading dose gets a drug to its effective concentration quickly; maintenance doses keep it there. Which one depends on volume of distribution and which on clearance decides how each is adjusted.
@@ -379,7 +379,7 @@ SRC: Winter ME, Basic Clinical Pharmacokinetics, Wolters Kluwer | secondary | 20
 SRC: Joint Formulary Committee, British National Formulary: digoxin | guidance | 2026 | https://bnf.nice.org.uk/
 M2#pharmacy-u03-14-q1@1: A drug has Vd 400 L, target 1.5 micrograms/L and F 1. What loading dose? | 600 micrograms | 267 micrograms | 60 micrograms | 1,500 micrograms | 6,000 micrograms | Loading dose = 1.5 × 400 = 600 micrograms (illustrative).
 M2#pharmacy-u03-14-q2@2: In renal impairment, which dose usually needs reducing? | The maintenance dose | The loading dose | Both equally | Neither | Only the first dose | Clearance falls, so maintenance doses fall; Vd is usually unchanged.
-M2#pharmacy-u03-14-q3@1: Why is a loading dose used for a drug with a long half-life? | To reach effective levels without waiting 4 to 5 half-lives | To reduce side effects | To shorten its half-life | To increase clearance | To avoid monitoring | Without loading, steady state could take days or weeks.
+M2#pharmacy-u03-14-q3@1: Why is a loading dose used for a drug with a long half-life? | To reach effective levels without waiting 4 to 5 half-lives | To reduce side effects during the first week of treatment | To shorten the half-life so steady state comes sooner | To increase clearance so the drug doesn't accumulate | To avoid the need for monitoring of plasma levels | Without loading, steady state could take days or weeks.
 
 ## Linear and non-linear kinetics
 S: For most drugs, concentration rises in proportion to dose (linear, first-order kinetics). For a few, elimination saturates and small dose increases cause large rises in level. Phenytoin is the classic example.
@@ -486,7 +486,7 @@ SUM: Adjust doses, avoid nephrotoxins and give sick day advice.
 SRC: NICE NG203, Chronic kidney disease: assessment and management | guidance | 2021 | https://www.nice.org.uk/guidance/ng203
 SRC: Joint Formulary Committee, British National Formulary: prescribing in renal impairment | guidance | 2026 | https://bnf.nice.org.uk/
 M2#pharmacy-u03-18-q1@1: Which drug's active metabolite accumulates in renal impairment? | Morphine | Fentanyl | Paracetamol | Salbutamol | Omeprazole | Morphine-6-glucuronide is renally cleared.
-M2#pharmacy-u03-18-q2@2: Which medicines are commonly included in sick day guidance? | Metformin, ACE inhibitors and diuretics | Paracetamol and emollients | Inhaled steroids and spacers | Vitamin D and calcium | Antihistamines | These can worsen kidney injury or cause harm during dehydration.
+M2#pharmacy-u03-18-q2@2: Which medicines are commonly included in sick day guidance? | Metformin, ACE inhibitors and diuretics | Paracetamol, emollients and laxatives | Inhaled steroids, spacers and SABAs | Vitamin D, calcium and iron tablets | Antihistamines and nasal steroid sprays | These can worsen kidney injury or cause harm during dehydration.
 M2#pharmacy-u03-18-q3@1: Which is a nephrotoxic drug? | Gentamicin | Paracetamol at usual doses | Cetirizine | Levothyroxine | Simvastatin | Aminoglycosides can damage the kidney, especially with high or prolonged exposure.
 
 ## Pharmacokinetics in hepatic impairment
@@ -569,5 +569,5 @@ SRC: MHRA, Drug Safety Update: antiepileptic drugs, updated advice on switching 
 SRC: European Medicines Agency, Guideline on the investigation of bioequivalence | guidance | 2010 | https://www.ema.europa.eu/
 M1#pharmacy-u03-21-q1@2: Which drug should be prescribed and supplied by brand? | Tacrolimus | Amoxicillin | Paracetamol | Simvastatin | Omeprazole | Tacrolimus formulations differ and switching can change levels.
 M2#pharmacy-u03-21-q2@1: Which parameters are compared in a bioequivalence study? | AUC and Cmax | Half-life and Vd | Clearance and dose | Tablet weight and colour | Price and pack size | AUC reflects extent, Cmax rate, of absorption.
-M3#pharmacy-u03-21-q3@2: A person stable on carbamazepine is offered a different manufacturer's product. What applies? | MHRA advises keeping category 1 antiepileptics on the same product | Switching is always fine | Switch only if cheaper | Stop carbamazepine during the switch | Halve the dose when switching | Category 1 antiepileptics should be kept on one manufacturer's product.
+M3#pharmacy-u03-21-q3@2: A person stable on carbamazepine is offered a different manufacturer's product. What applies? | MHRA advises keeping category 1 antiepileptics on the same product | Switching between manufacturers is always fine for antiepileptics | Switch only if the new product is cheaper for the NHS | Stop carbamazepine for a few days during the switch | Reduce the dose by half while switching products | Category 1 antiepileptics should be kept on one manufacturer's product.
 `;

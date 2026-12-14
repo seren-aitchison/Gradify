@@ -28,7 +28,7 @@ SRC: NICE NG222, Depression in adults: treatment and management | guidance | 202
 SRC: Joint Formulary Committee, British National Formulary: antidepressant drugs | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u10-01-q1@1: How soon do antidepressants usually start to work? | Within 2 to 4 weeks | Within a few hours | After 6 months | Only after a year | Immediately on the first dose | Benefit builds over weeks, so early review supports adherence.
 M2#pharmacy-u10-01-q2@2: A 22-year-old starts sertraline. When should they be reviewed? | Within about 1 week | After 3 months | Only if they ask | After 1 year | Never, if no problems | Young people are reviewed early because suicide risk can rise at the start.
-M2#pharmacy-u10-01-q3@1: Which first-line option suits less severe depression for most people? | Guided self-help or behavioural activation | Lithium | An antipsychotic | Electroconvulsive therapy | A tricyclic antidepressant | NICE NG222 favours psychological interventions first for less severe depression.
+M2#pharmacy-u10-01-q3@1: Which first-line option suits less severe depression for most people? | Guided self-help or behavioural activation | An SSRI started at a high initial dose | A tricyclic antidepressant at night | Lithium as an augmenting drug alone | Long-term psychodynamic therapy | NICE NG222 favours psychological interventions first for less severe depression.
 Q: What is less severe depression in NICE terms? | Depression with fewer or milder symptoms, covering what was formerly called mild and subthreshold depression.
 Q: What is behavioural activation? | A psychological therapy helping people re-engage with meaningful activities.
 Q: Are antidepressants routinely first line for less severe depression? | No, unless the person prefers them.
@@ -68,7 +68,7 @@ SRC: NICE NG222, Depression in adults: stopping antidepressants | guidance | 202
 SRC: MHRA, Drug Safety Update: citalopram and escitalopram, QT interval prolongation | guidance | 2011-12 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u10-02-q1@1: Which antidepressant is most dangerous in overdose? | Amitriptyline | Sertraline | Mirtazapine | Citalopram at standard doses | Fluoxetine | Tricyclics cause arrhythmias and seizures in overdose.
 M2#pharmacy-u10-02-q2@2: An 80-year-old on sertraline becomes confused and drowsy. What should be checked? | Serum sodium | Lithium level | INR | Thyroid function only | Vitamin D | SSRIs can cause hyponatraemia, especially in older people.
-M3#pharmacy-u10-02-q3@1: How should an SSRI usually be stopped after long-term use? | Gradually tapered over weeks or longer | Stopped abruptly | Swapped for alcohol | Halved once and stopped | Replaced with St John's wort | NICE recommends gradual tapering to reduce discontinuation symptoms.
+M3#pharmacy-u10-02-q3@1: How should an SSRI usually be stopped after long-term use? | Gradually tapered over weeks or longer | Stopped abruptly once mood is better | Halved once, then stopped a week later | Taken every other day for a week, then stopped | Switched to St John's wort to cover withdrawal | NICE recommends gradual tapering to reduce discontinuation symptoms.
 Q: Name three SSRIs. | Sertraline, citalopram and fluoxetine.
 Q: Which SSRIs have QT-related dose limits? | Citalopram and escitalopram, with lower limits in older people.
 Q: What effect can SNRIs have on blood pressure? | They can raise it.
@@ -104,7 +104,7 @@ SUM: SSRIs are the main medicines; avoid long-term benzodiazepines.
 SRC: NICE CG113, Generalised anxiety disorder and panic disorder in adults: management | guidance | 2019 | https://www.nice.org.uk/guidance/cg113
 SRC: NICE NG215, Medicines associated with dependence or withdrawal symptoms | guidance | 2022 | https://www.nice.org.uk/guidance/ng215
 M2#pharmacy-u10-03-q1@1: Which is a first-line medicine for generalised anxiety disorder? | Sertraline | Diazepam long term | Zopiclone | Haloperidol | Promethazine | NICE recommends an SSRI, often sertraline.
-M2#pharmacy-u10-03-q2@2: Why might someone feel more anxious in the first weeks of an SSRI? | SSRIs can briefly increase anxiety when started | The SSRI isn't absorbed | It's always a sign of overdose | It means the dose is too low | SSRIs never affect anxiety | SSRIs can briefly increase anxiety early on: warn people and start at a low dose.
+M2#pharmacy-u10-03-q2@2: Why might someone feel more anxious in the first weeks of an SSRI? | SSRIs can briefly increase anxiety when started | The SSRI isn't absorbed well at first | It's a sign of serotonin syndrome | It means the dose is too low to work | It shows the SSRI is the wrong choice | SSRIs can briefly increase anxiety early on: warn people and start at a low dose.
 M2#pharmacy-u10-03-q3@1: Which statement about pregabalin is correct? | It's a Schedule 3 controlled drug | It's sold on general sale | It has no misuse potential | It's safe with opioids in all doses | It's a benzodiazepine | Pregabalin was controlled in 2019 because of misuse and deaths.
 Q: What is generalised anxiety disorder? | Excessive, persistent worry about everyday matters for at least several months.
 Q: What is stepped care? | Offering the least intensive effective treatment first, stepping up if needed.
@@ -142,9 +142,9 @@ SUM: Lithium is the most effective long-term treatment for bipolar disorder.
 SUM: It needs careful monitoring, interaction checks and counselling.
 SRC: NICE CG185, Bipolar disorder: assessment and management | guidance | 2020 | https://www.nice.org.uk/guidance/cg185
 SRC: MHRA, Drug Safety Update: valproate, new safety and educational materials to support regulatory measures in men and women under 55 years | guidance | 2024-01 | https://www.gov.uk/drug-safety-update
-M2#pharmacy-u10-04-q1@1: Which sign suggests lithium toxicity? | Coarse tremor with vomiting and confusion | Weight loss only | Improved mood | Dry skin only | A fine tremor alone | Coarse tremor, GI upset and confusion suggest toxicity.
+M2#pharmacy-u10-04-q1@1: Which sign suggests lithium toxicity? | Coarse tremor with vomiting and confusion | A fine tremor with increased thirst | Weight gain and mild hypothyroidism | Dry skin and a metallic taste | Passing more urine than usual | Coarse tremor, GI upset and confusion suggest toxicity.
 M2#pharmacy-u10-04-q2@2: Someone on lithium asks for ibuprofen. What's best? | Suggest paracetamol and avoid NSAIDs | Supply ibuprofen as usual | Supply naproxen instead | Supply ibuprofen gel in large amounts daily | Advise double fluids and supply ibuprofen | NSAIDs reduce lithium excretion and raise levels.
-M3#pharmacy-u10-04-q3@2: What are the MHRA restrictions on starting valproate? | Not in new patients under 55 unless two specialists agree | No restrictions in men | Only in children | It can be started by anyone | Only if the person is pregnant | The 2024 MHRA measures restrict new starts in people under 55.
+M3#pharmacy-u10-04-q3@2: What are the MHRA restrictions on starting valproate? | Not in new patients under 55 unless two specialists agree | Not in women under 55, but no restrictions apply to men | Not in anyone under 18, whatever the specialist advice | Only after a single specialist has signed a risk form | Only after a negative pregnancy test, in all patients | The 2024 MHRA measures restrict new starts in people under 55.
 Q: What is a mood stabiliser? | A medicine reducing the frequency and severity of mood episodes, such as lithium.
 Q: What is used to treat acute mania? | An antipsychotic such as olanzapine, quetiapine, risperidone or haloperidol.
 Q: What happens to antidepressants in acute mania? | They are stopped.
@@ -179,8 +179,8 @@ SUM: Treat psychosis early with antipsychotics and psychological therapy.
 SUM: Clozapine needs blood monitoring and attention to constipation and myocarditis.
 SRC: NICE CG178, Psychosis and schizophrenia in adults: prevention and management | guidance | 2014 | https://www.nice.org.uk/guidance/cg178
 SRC: MHRA, Drug Safety Update: clozapine, reminder of potentially fatal risk of intestinal obstruction, faecal impaction and paralytic ileus | guidance | 2020-01 | https://www.gov.uk/drug-safety-update
-M1#pharmacy-u10-05-q1@2: Why is blood monitoring mandatory with clozapine? | Risk of neutropenia and agranulocytosis | To check lithium levels | To measure cholesterol only | To monitor INR | It isn't required | Clozapine can cause severe falls in white cells.
-M2#pharmacy-u10-05-q2@1: Which clozapine side effect can be fatal if missed? | Severe constipation leading to bowel obstruction | Mild drowsiness | Dry skin | Increased appetite only | Vivid dreams | The MHRA warns of fatal intestinal obstruction.
+M1#pharmacy-u10-05-q1@2: Why is blood monitoring mandatory with clozapine? | Risk of neutropenia and agranulocytosis | To check plasma lithium levels as well | To monitor cholesterol and triglycerides | To check the INR is in range | To detect liver damage early on | Clozapine can cause severe falls in white cells.
+M2#pharmacy-u10-05-q2@1: Which clozapine side effect can be fatal if missed? | Severe constipation leading to bowel obstruction | Excess salivation, especially at night | Sedation in the first weeks of treatment | Weight gain and increased appetite | Postural dizziness on standing up | The MHRA warns of fatal intestinal obstruction.
 M2#pharmacy-u10-05-q3@2: A person stable on clozapine stops smoking. What's the risk? | Clozapine levels rise | Clozapine stops working | No change | Blood counts improve | They need a higher dose | Smoking induces CYP1A2; stopping raises clozapine levels.
 Q: What is psychosis? | Losing touch with reality through hallucinations, delusions or disordered thinking.
 Q: What is treatment-resistant schizophrenia? | Schizophrenia not responding to adequate trials of at least two antipsychotics.
@@ -218,7 +218,7 @@ SRC: Joint Formulary Committee, British National Formulary: antipsychotic drugs 
 SRC: Taylor DM, Barnes TRE, Young AH, The Maudsley Prescribing Guidelines in Psychiatry, 14th edition, Wiley-Blackwell | secondary | 2021
 M1#pharmacy-u10-06-q1@1: Which antipsychotic is most likely to cause extrapyramidal side effects? | Haloperidol | Quetiapine | Aripiprazole | Clozapine | Olanzapine at low dose | First-generation antipsychotics cause more EPSEs.
 M2#pharmacy-u10-06-q2@2: What monitoring is needed for olanzapine? | Weight, glucose and lipids | INR only | Lithium levels | Thyroid function only | Bone density only | Olanzapine has significant metabolic effects.
-M2#pharmacy-u10-06-q3@1: Which features suggest neuroleptic malignant syndrome? | Fever, rigidity and confusion | Mild nausea only | A rash and itch | Low blood sugar | Increased appetite | Fever, rigidity and confusion suggest neuroleptic malignant syndrome, a medical emergency.
+M2#pharmacy-u10-06-q3@1: Which features suggest neuroleptic malignant syndrome? | Fever, rigidity and confusion | Restlessness and inner tension | Shuffling gait and tremor | Weight gain and drowsiness | Twisting neck and eye spasms | Fever, rigidity and confusion suggest neuroleptic malignant syndrome, a medical emergency.
 Q: What receptor do antipsychotics block? | Dopamine D2 receptors, among others.
 Q: What are extrapyramidal side effects? | Movement effects of dopamine blockade: dystonia, parkinsonism, akathisia and tardive dyskinesia.
 Q: Which second-generation antipsychotic raises prolactin? | Risperidone.
@@ -253,8 +253,8 @@ SUM: ADHD medicines work best alongside support.
 SUM: CD rules, brand prescribing and monitoring apply.
 SRC: NICE NG87, Attention deficit hyperactivity disorder: diagnosis and management | guidance | 2019 | https://www.nice.org.uk/guidance/ng87
 SRC: Joint Formulary Committee, British National Formulary: methylphenidate hydrochloride | guidance | 2026 | https://bnf.nice.org.uk/
-M1#pharmacy-u10-07-q1@1: What is first-line medicine for ADHD in children? | Methylphenidate | Atomoxetine | Clonidine | Melatonin | Sertraline | NICE NG87 recommends methylphenidate first.
-M2#pharmacy-u10-07-q2@2: Why must modified-release methylphenidate be prescribed by brand? | Release profiles differ between brands | Generics are illegal | All brands are identical | It's only needed for adults | To reduce costs | Different MR profiles change symptom control during the day.
+M1#pharmacy-u10-07-q1@1: What is first-line medicine for ADHD in children? | Methylphenidate | Atomoxetine | Lisdexamfetamine | Guanfacine | Clonidine | NICE NG87 recommends methylphenidate first.
+M2#pharmacy-u10-07-q2@2: Why must modified-release methylphenidate be prescribed by brand? | Release profiles differ between brands | Generic versions aren't licensed in the UK | Brands differ in their active ingredient | It's required only for adult patients | Brand names are needed for CD records | Different MR profiles change symptom control during the day.
 M2#pharmacy-u10-07-q3@1: Which is monitored in children on stimulants? | Height and weight | Bone density | INR | Lithium levels | Hearing | Stimulants reduce appetite and can affect growth.
 Q: How do stimulants work in ADHD? | They increase dopamine and noradrenaline.
 Q: Who diagnoses ADHD and starts medicines? | Specialists.
@@ -328,7 +328,7 @@ SUM: Hypnotics and sedating antihistamines are short term only.
 SRC: NICE CKS, Insomnia | guidance | 2025 | https://cks.nice.org.uk/topics/insomnia/
 SRC: NICE TA922, Daridorexant for treating long-term insomnia | guidance | 2023 | https://www.nice.org.uk/guidance/ta922
 M1#pharmacy-u10-09-q1@1: What is first-line treatment for chronic insomnia? | CBT for insomnia | Zopiclone nightly | Diphenhydramine nightly | Alcohol at bedtime | Diazepam long term | CBT for insomnia has the best long-term evidence and no dependence risk.
-M2#pharmacy-u10-09-q2@2: Why avoid sedating antihistamines in older people? | Confusion, falls and antimuscarinic effects | They're illegal for over-65s | They don't cause drowsiness | They raise blood sugar | They interact with all foods | Older people are more sensitive to these effects.
+M2#pharmacy-u10-09-q2@2: Why avoid sedating antihistamines in older people? | Confusion, falls and antimuscarinic effects | They don't cause drowsiness in older people | They raise blood pressure in older people | They raise blood glucose in older people | They interact with grapefruit juice | Older people are more sensitive to these effects.
 M2#pharmacy-u10-09-q3@1: Which schedule are z-drugs such as zopiclone in? | Schedule 4 | Schedule 2 | Schedule 3 | Schedule 5 | Not controlled | Z-drugs are Schedule 4 (Part 1) controlled drugs.
 Q: What is CBT-I? | A structured psychological treatment for chronic insomnia, and the first-line treatment.
 Q: Name three medicines that may cause insomnia. | Some antidepressants, steroids and diuretics taken late in the day.
@@ -366,9 +366,9 @@ SUM: Pharmacies deliver OST and harm reduction services.
 SUM: Check identity, intoxication and missed doses before supplying OST.
 SRC: Department of Health and Social Care, Drug misuse and dependence: UK guidelines on clinical management | guidance | 2017 | https://www.gov.uk/government/publications/drug-misuse-and-dependence-uk-guidelines-on-clinical-management
 SRC: NICE CG115, Alcohol-use disorders: diagnosis, assessment and management of harmful drinking and alcohol dependence | guidance | 2011 | https://www.nice.org.uk/guidance/cg115
-M1#pharmacy-u10-10-q1@2: What should a pharmacist check before supervising a methadone dose? | That the person isn't intoxicated and is who they say | Their income | Their employment | Their blood group | Nothing at all | Intoxication with other substances increases overdose risk.
+M1#pharmacy-u10-10-q1@2: What should a pharmacist check before supervising a methadone dose? | That the person isn't intoxicated and is who they say | That they have brought their own cup for the dose | That they have a repeat prescription for next week | That they have eaten something before the dose | That their last urine drug screen was negative | Intoxication with other substances increases overdose risk.
 M2#pharmacy-u10-10-q2@1: Which vitamin is given to people at risk of Wernicke's encephalopathy? | Thiamine | Vitamin C | Vitamin D | Folic acid only | Vitamin K | Thiamine deficiency causes Wernicke's encephalopathy.
-M3#pharmacy-u10-10-q3@2: Someone on methadone has missed four days of doses. What should happen? | Contact the prescriber before supplying | Give the usual dose | Give a double dose | Give the missed doses at once | Stop treatment permanently | Tolerance may have fallen, so the usual dose could be dangerous.
+M3#pharmacy-u10-10-q3@2: Someone on methadone has missed four days of doses. What should happen? | Contact the prescriber before supplying | Give the usual dose as prescribed today | Give today's dose plus one missed dose | Give half the usual dose and recheck tomorrow | Supply the missed doses for them to take at home | Tolerance may have fallen, so the usual dose could be dangerous.
 Q: What is opioid substitution therapy? | Treatment of opioid dependence with methadone or buprenorphine.
 Q: How can buprenorphine be given for opioid dependence? | Sublingually or as a long-acting injection.
 Q: How do supervised consumption and instalment dispensing help? | They reduce diversion and overdose.
@@ -481,8 +481,8 @@ SUM: Give doses on time and avoid dopamine antagonists.
 SRC: NICE NG71, Parkinson's disease in adults | guidance | 2017 | https://www.nice.org.uk/guidance/ng71
 SRC: Parkinson's UK, Get It On Time: medicines in hospital | guidance | 2024 | https://www.parkinsons.org.uk/
 M1#pharmacy-u10-13-q1@2: Which antiemetic should be avoided in Parkinson's disease? | Metoclopramide | Domperidone | Ondansetron | Cyclizine | None need avoiding | Metoclopramide blocks central D2 receptors.
-M2#pharmacy-u10-13-q2@1: Which side effect of dopamine agonists needs counselling? | Impulse control disorders such as gambling | Hair loss | Weight loss only | Improved sleep | High blood sugar | Compulsive behaviours are a recognised risk.
-M2#pharmacy-u10-13-q3@2: How soon should a Parkinson's dose be given in hospital? | Within 30 minutes of its scheduled time | Within 4 hours | At the next drug round | When the patient asks | Once daily only | Late or missed doses cause rapid loss of mobility, swallowing problems and other complications.
+M2#pharmacy-u10-13-q2@1: Which side effect of dopamine agonists needs counselling? | Impulse control disorders such as gambling | Hair loss and thinning, especially in women | Weight loss and reduced appetite | Insomnia and vivid dreams only | Raised blood glucose and thirst | Compulsive behaviours are a recognised risk.
+M2#pharmacy-u10-13-q3@2: How soon should a Parkinson's dose be given in hospital? | Within 30 minutes of its scheduled time | Within 2 hours of its scheduled time | At the next routine drug round | When the patient asks for it | Within 4 hours of its scheduled time | Late or missed doses cause rapid loss of mobility, swallowing problems and other complications.
 Q: What causes Parkinson's disease symptoms? | Dopamine loss, causing slowness, stiffness and tremor.
 Q: What is levodopa given with? | A decarboxylase inhibitor, as co-careldopa or co-beneldopa.
 Q: Name three dopamine agonists. | Ropinirole, pramipexole and rotigotine.
@@ -516,7 +516,7 @@ SUM: Treat attacks with triptans and simple analgesics.
 SUM: Prevent overuse headache and refer red flags.
 SRC: NICE CG150, Headaches in over 12s: diagnosis and management | guidance | 2021 | https://www.nice.org.uk/guidance/cg150
 SRC: British Association for the Study of Headache, National headache management system for adults | guidance | 2019 | https://www.bash.org.uk/
-M1#pharmacy-u10-14-q1@1: Which is a recommended acute treatment for migraine? | A triptan with an NSAID or paracetamol | Codeine daily | Diazepam | Propranolol at onset | Antibiotics | NICE recommends combination acute treatment.
+M1#pharmacy-u10-14-q1@1: Which is a recommended acute treatment for migraine? | A triptan with an NSAID or paracetamol | Regular codeine for several days | Propranolol taken at the onset | Amitriptyline taken at the onset | Diazepam to relax the muscles | NICE recommends combination acute treatment.
 M2#pharmacy-u10-14-q2@2: Which condition contraindicates triptans? | Coronary heart disease | Asthma | Hay fever | Mild acne | Previous appendicitis | Triptans cause vasoconstriction, so they're contraindicated in coronary heart disease.
 M3#pharmacy-u10-14-q3@1: Someone uses a triptan on 14 days a month. What's likely? | Medication overuse headache | Triptan allergy | Normal use | Migraine cure | Triptans never cause problems | Triptans on 10 or more days a month can cause overuse headache.
 Q: How do triptans work? | They are 5-HT1B/1D agonists.
@@ -592,8 +592,8 @@ SUM: Pain type guides treatment.
 SUM: Structured assessment and red flags keep people safe.
 SRC: NICE NG193, Chronic pain (primary and secondary) in over 16s | guidance | 2021 | https://www.nice.org.uk/guidance/ng193
 SRC: Faculty of Pain Medicine, Opioids Aware: pain assessment | guidance | 2024 | https://www.fpm.ac.uk/opioids-aware
-M1#pharmacy-u10-16-q1@1: Which describes neuropathic pain? | Burning or shooting pain from nerve damage | Pain from a sprained ankle | Pain from inflammation only | Pain that's always acute | Pain without any cause | Nerve damage causes characteristic burning or shooting pain.
-M2#pharmacy-u10-16-q2@2: Back pain with saddle numbness and new bladder problems suggests what? | Possible cauda equina syndrome needing emergency referral | Simple muscular strain | Kidney stones only | Arthritis | Normal ageing | These are red flags for cauda equina syndrome.
+M1#pharmacy-u10-16-q1@1: Which describes neuropathic pain? | Burning or shooting pain from nerve damage | Throbbing pain from a sprained ankle | Aching pain from joint inflammation | Cramping pain from a hollow organ | Sharp pain from a cut to the skin | Nerve damage causes characteristic burning or shooting pain.
+M2#pharmacy-u10-16-q2@2: Back pain with saddle numbness and new bladder problems suggests what? | Possible cauda equina syndrome needing emergency referral | Simple muscular back strain needing rest and analgesia | Kidney stones, needing fluids and an NSAID | Sciatica, needing physiotherapy and stretches | Osteoarthritis of the spine with normal ageing | These are red flags for cauda equina syndrome.
 M2#pharmacy-u10-16-q3@1: How long does pain last before it's called chronic? | More than 3 months | More than 1 week | More than 1 day | More than 5 years | More than 1 hour | Pain is called chronic when it lasts or recurs for more than 3 months.
 Q: What is nociceptive pain? | Pain from tissue damage, such as injury, inflammation or arthritis.
 Q: What is nociplastic pain? | Pain from altered pain processing without clear tissue or nerve damage, such as fibromyalgia.
@@ -629,8 +629,8 @@ SUM: Chronic primary pain needs non-drug approaches and selected antidepressants
 SRC: NICE NG193, Chronic pain (primary and secondary) in over 16s | guidance | 2021 | https://www.nice.org.uk/guidance/ng193
 SRC: Joint Formulary Committee, British National Formulary: paracetamol and NSAIDs | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u10-17-q1@1: Which simple analgesic is safest for someone with a stomach ulcer? | Paracetamol | Ibuprofen | Naproxen | Aspirin | Diclofenac | NSAIDs and aspirin reduce protective prostaglandins and can worsen ulcers; paracetamol doesn't.
-M2#pharmacy-u10-17-q2@2: What does NICE recommend for chronic primary pain? | Exercise, psychological therapy and possibly an antidepressant | Long-term opioids | Gabapentin for everyone | Benzodiazepines | Paracetamol and NSAIDs together | NG193 advises against starting most analgesics.
-M3#pharmacy-u10-17-q3@2: A customer takes paracetamol tablets and a cold remedy. What should you check? | Whether the cold remedy also contains paracetamol | Their blood group | Whether they have hay fever | Their cholesterol | Nothing | Combination products can lead to accidental overdose.
+M2#pharmacy-u10-17-q2@2: What does NICE recommend for chronic primary pain? | Exercise, psychological therapy and possibly an antidepressant | Long-term opioids, titrated to the lowest effective dose | Gabapentin or pregabalin as first-line medicines | Paracetamol and an NSAID taken regularly together | Benzodiazepines for the muscle tension and anxiety | NG193 advises against starting most analgesics.
+M3#pharmacy-u10-17-q3@2: A customer takes paracetamol tablets and a cold remedy. What should you check? | Whether the cold remedy also contains paracetamol | Whether the cold remedy contains a decongestant | Whether they are taking any antihistamines | Whether they have had a flu vaccine this year | Whether they have been taking it with food | Combination products can lead to accidental overdose.
 Q: What is the WHO analgesic ladder? | A stepwise approach of non-opioid, weak opioid, then strong opioid, originally for cancer pain.
 Q: Is the WHO ladder a model for chronic non-cancer pain? | No; it was designed for cancer pain.
 Q: What is chronic primary pain? | Chronic pain without a clear underlying condition, such as fibromyalgia.
@@ -668,8 +668,8 @@ SUM: Prevent constipation, counsel on harms and use conversion tables.
 SRC: Faculty of Pain Medicine, Opioids Aware | guidance | 2024 | https://www.fpm.ac.uk/opioids-aware
 SRC: MHRA, Drug Safety Update: opioids, risk of dependence and addiction | guidance | 2020-09 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u10-18-q1@1: What should be prescribed with regular opioids? | A laxative | An antacid | An antihistamine | A diuretic | A sleeping tablet | Tolerance doesn't develop to opioid constipation, so a regular laxative is needed.
-M2#pharmacy-u10-18-q2@2: Why is an opioid with gabapentin a concern? | Increased risk of respiratory depression | It cancels the opioid's effect | It causes high blood pressure | It worsens hay fever | No interaction | Both cause CNS and respiratory depression.
-M3#pharmacy-u10-18-q3@1: What is a typical breakthrough dose of an opioid? | About a sixth to a tenth of the 24-hour dose | The whole 24-hour dose | Half the 24-hour dose | Double the 24-hour dose | Any amount | Breakthrough doses are usually a fraction of the regular daily dose.
+M2#pharmacy-u10-18-q2@2: Why is an opioid with gabapentin a concern? | Increased risk of respiratory depression | It reduces the opioid's analgesic effect | It increases the risk of serotonin syndrome | It increases the risk of GI bleeding | No interaction of clinical importance | Both cause CNS and respiratory depression.
+M3#pharmacy-u10-18-q3@1: What is a typical breakthrough dose of an opioid? | About a sixth to a tenth of the 24-hour dose | About a quarter to a third of the 24-hour dose | About half of the 24-hour dose | About a twentieth of the 24-hour dose | The same as one regular dose | Breakthrough doses are usually a fraction of the regular daily dose.
 Q: What is opioid-induced constipation? | Constipation caused by opioids that doesn't wear off and needs preventive laxatives.
 Q: What laxative combination is used with regular opioids? | A stimulant with a softener.
 Q: How should opioids be used in chronic non-cancer pain? | Agree goals, use low doses, review regularly and taper if goals aren't met.
@@ -707,7 +707,7 @@ SUM: Gabapentinoids carry misuse and respiratory risks.
 SRC: NICE CG173, Neuropathic pain in adults: pharmacological management in non-specialist settings | guidance | 2020 | https://www.nice.org.uk/guidance/cg173
 SRC: MHRA, Drug Safety Update: pregabalin, risk of severe respiratory depression | guidance | 2021-02 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u10-19-q1@1: Which is first-line for trigeminal neuralgia? | Carbamazepine | Morphine | Paracetamol | Ibuprofen | Sertraline | NICE recommends carbamazepine first for trigeminal neuralgia, with specialist referral if needed.
-M2#pharmacy-u10-19-q2@2: Which gabapentinoid risk is increased with opioids? | Respiratory depression | Hypertension | Hair loss | Bleeding | Weight loss | The MHRA warns of severe respiratory depression.
+M2#pharmacy-u10-19-q2@2: Which gabapentinoid risk is increased with opioids? | Respiratory depression | Hypertension | Serotonin syndrome | GI bleeding | Hyperkalaemia | The MHRA warns of severe respiratory depression.
 M2#pharmacy-u10-19-q3@1: Which is a first-line option for neuropathic pain? | Duloxetine | Codeine | Aspirin | Diazepam | Prednisolone | Duloxetine is one of NICE's four first-line options.
 Q: What is a gabapentinoid? | Gabapentin or pregabalin, used for neuropathic pain and controlled as Schedule 3 drugs.
 Q: What is trigeminal neuralgia? | Severe attacks of facial pain.
@@ -745,8 +745,8 @@ SUM: Pharmacists ensure availability, compatibility and safe doses.
 SRC: NICE NG31, Care of dying adults in the last days of life | guidance | 2015 | https://www.nice.org.uk/guidance/ng31
 SRC: Wilcock A, Howard P, Charlesworth S (editors), Palliative Care Formulary, 8th edition, Pharmaceutical Press | secondary | 2022
 M1#pharmacy-u10-20-q1@1: Which medicine is used for agitation at the end of life? | Midazolam | Metformin | Atorvastatin | Ramipril | Omeprazole | Midazolam is the usual anticipatory medicine for agitation.
-M2#pharmacy-u10-20-q2@2: What are anticipatory medicines? | Medicines prescribed in advance for likely end-of-life symptoms | Medicines taken before surgery | Medicines for travel | Vaccines | Long-term preventive medicines | Having them ready in the home allows rapid symptom control, including out of hours.
-M2#pharmacy-u10-20-q3@1: Which drug treats noisy respiratory secretions at the end of life? | Hyoscine butylbromide | Salbutamol | Furosemide only | Amoxicillin | Prednisolone | Antimuscarinics such as hyoscine butylbromide reduce respiratory secretions.
+M2#pharmacy-u10-20-q2@2: What are anticipatory medicines? | Medicines prescribed in advance for likely end-of-life symptoms | Medicines given before surgery to prevent complications | Medicines taken before travel to prevent illness abroad | Medicines given to prevent symptoms after chemotherapy | Long-term preventive medicines such as statins | Having them ready in the home allows rapid symptom control, including out of hours.
+M2#pharmacy-u10-20-q3@1: Which drug treats noisy respiratory secretions at the end of life? | Hyoscine butylbromide | Salbutamol nebules | Furosemide injection | Dexamethasone | Haloperidol | Antimuscarinics such as hyoscine butylbromide reduce respiratory secretions.
 Q: What is the aim of palliative and end-of-life care? | Comfort and dignity.
 Q: What are anticipatory medicines? | Medicines prescribed in advance for common end-of-life symptoms.
 Q: Which medicine treats pain and breathlessness at the end of life? | An opioid such as morphine.

@@ -51,9 +51,9 @@ SUM: H. pylori and NSAIDs cause most peptic ulcers.
 SUM: Eradication cures H. pylori ulcers; gastroprotection prevents NSAID ulcers.
 SRC: NICE CG184, Gastro-oesophageal reflux disease and dyspepsia in adults | guidance | 2019 | https://www.nice.org.uk/guidance/cg184
 SRC: UK Health Security Agency, Test and treat for Helicobacter pylori in dyspepsia: quick reference guide for primary care | guidance | 2024 | https://www.gov.uk/government/publications/helicobacter-pylori-diagnosis-and-treatment
-M1#pharmacy-u12-02-q1@1: What is H. pylori eradication therapy? | A PPI plus two antibiotics for 7 days | One antibiotic for 1 day | An antacid for a month | A PPI alone for life | A vaccine | A PPI with two antibiotics for 7 days clears most H. pylori infections.
+M1#pharmacy-u12-02-q1@1: What is H. pylori eradication therapy? | A PPI plus two antibiotics for 7 days | A PPI plus one antibiotic for 14 days | Two antibiotics alone for 3 days | An H2 blocker plus one antibiotic | A PPI alone for 8 weeks | A PPI with two antibiotics for 7 days clears most H. pylori infections.
 M2#pharmacy-u12-02-q2@2: How long should a PPI be stopped before an H. pylori breath test? | 2 weeks | 1 hour | 1 day | 6 months | It doesn't need stopping | PPIs suppress the bacteria and cause false negatives.
-M3#pharmacy-u12-02-q3@1: Which combination most increases the risk of a bleeding ulcer? | An NSAID with an SSRI and a corticosteroid | Paracetamol with an alginate | Amoxicillin with a PPI | Loperamide with fluids | Lactulose with senna | Each adds to gastrointestinal bleeding risk.
+M3#pharmacy-u12-02-q3@1: Which combination most increases the risk of a bleeding ulcer? | An NSAID with an SSRI and a corticosteroid | Paracetamol with an alginate antacid | Amoxicillin with a proton pump inhibitor | Codeine with a stimulant laxative | An SSRI with paracetamol and a PPI | Each adds to gastrointestinal bleeding risk.
 
 ## Nausea and vomiting
 S: Nausea and vomiting have many causes, from infections and pregnancy to medicines and raised intracranial pressure. Choosing an antiemetic means matching it to the cause and its receptor pathway.
@@ -108,7 +108,7 @@ SUM: Change in bowel habit or bleeding needs referral.
 SRC: NICE CKS, Constipation | guidance | 2025 | https://cks.nice.org.uk/topics/constipation/
 SRC: NICE CG99, Constipation in children and young people: diagnosis and management | guidance | 2017 | https://www.nice.org.uk/guidance/cg99
 M1#pharmacy-u12-04-q1@1: Which laxative type is ispaghula husk? | Bulk-forming | Stimulant | Osmotic | Softener | Opioid antagonist | Ispaghula increases stool bulk and needs plenty of fluid.
-M2#pharmacy-u12-04-q2@2: Which laxative should be avoided in opioid-induced constipation? | Bulk-forming laxatives | Macrogol | Senna | Lactulose | Bisacodyl | Bulk-forming laxatives can worsen constipation when gut movement is slowed.
+M2#pharmacy-u12-04-q2@2: Which laxative should be avoided in opioid-induced constipation? | Bulk-forming laxatives | Osmotic macrogols | Stimulant senna | Osmotic lactulose | Stimulant bisacodyl | Bulk-forming laxatives can worsen constipation when gut movement is slowed.
 M3#pharmacy-u12-04-q3@1: Which feature with constipation needs referral? | Rectal bleeding and weight loss | Constipation after a new diet | Short-lived constipation while travelling | Constipation responding to fibre | Hard stools after dehydration | Rectal bleeding with weight loss may indicate colorectal cancer and needs referral.
 
 ## Diarrhoea
@@ -134,7 +134,7 @@ SUM: Rehydration is the priority in diarrhoea.
 SUM: Recognise red flags and medicines that cause or are affected by diarrhoea.
 SRC: NICE CKS, Diarrhoea: adult's assessment | guidance | 2024 | https://cks.nice.org.uk/topics/diarrhoea-adults-assessment/
 SRC: Think Kidneys, Sick day guidance in patients at risk of acute kidney injury | guidance | 2018 | https://www.thinkkidneys.nhs.uk/
-M1#pharmacy-u12-05-q1@1: What is the priority treatment for acute diarrhoea in a child? | Oral rehydration | Loperamide | Antibiotics | Codeine | Fasting | Dehydration is the main danger in children, so rehydration comes first.
+M1#pharmacy-u12-05-q1@1: What is the priority treatment for acute diarrhoea in a child? | Oral rehydration | Loperamide | Antibiotics | Fasting for 24 h | Probiotics | Dehydration is the main danger in children, so rehydration comes first.
 M2#pharmacy-u12-05-q2@2: When should loperamide not be used? | When there's blood in the stool or fever | In uncomplicated adult diarrhoea | When travelling | With oral rehydration | After a takeaway meal without fever | It can worsen infective or inflammatory diarrhoea.
 M3#pharmacy-u12-05-q3@2: A person with diarrhoea for 2 days takes metformin and ramipril. What advice fits? | Follow sick day rules, which may pause both | Double both doses | Stop all medicines permanently | Take loperamide with extra salt only | Nothing changes | Dehydration plus these medicines increases kidney injury and lactic acidosis risk.
 
@@ -162,8 +162,8 @@ SUM: Many IBD medicines need monitoring and infection precautions.
 SRC: NICE NG130, Ulcerative colitis: management | guidance | 2019 | https://www.nice.org.uk/guidance/ng130
 SRC: NICE NG129, Crohn's disease: management | guidance | 2019 | https://www.nice.org.uk/guidance/ng129
 M1#pharmacy-u12-06-q1@1: Which drug is the mainstay of mild to moderate ulcerative colitis? | Mesalazine | Loperamide | Senna | Codeine | Omeprazole | Aminosalicylates induce and maintain remission.
-M2#pharmacy-u12-06-q2@2: What should someone on mesalazine report urgently? | Unexplained bleeding, bruising, sore throat or fever | Mild bloating | Dark urine after beetroot | A good appetite | Better sleep | These may indicate a blood disorder (blood dyscrasia) caused by mesalazine.
-M2#pharmacy-u12-06-q3@1: Why aren't corticosteroids used to maintain IBD remission? | They don't maintain remission and cause long-term harm | They're too cheap | They cure IBD | They're only for children | They're illegal | Steroids induce remission in flares but don't maintain it and cause long-term harm.
+M2#pharmacy-u12-06-q2@2: What should someone on mesalazine report urgently? | Unexplained bleeding, bruising, sore throat or fever | Mild bloating and wind after meals at first | Orange discoloration of the urine and tears | Mild headache during the first week or two | Looser stools for a few days on starting it | These may indicate a blood disorder (blood dyscrasia) caused by mesalazine.
+M2#pharmacy-u12-06-q3@1: Why aren't corticosteroids used to maintain IBD remission? | They don't maintain remission and cause long-term harm | They are ineffective at treating flares of IBD | They worsen inflammation once a flare has settled | They are licensed only for use in children with IBD | They interact with all aminosalicylates | Steroids induce remission in flares but don't maintain it and cause long-term harm.
 
 ## Irritable bowel syndrome
 S: IBS causes abdominal pain with altered bowel habit and bloating, without structural disease. It's diagnosed positively, after red flags are excluded, and managed with diet, lifestyle and symptom-targeted medicines.
@@ -246,7 +246,7 @@ SUM: CKD is classified by eGFR and albuminuria.
 SUM: Slow progression, protect the heart and adjust medicines.
 SRC: NICE NG203, Chronic kidney disease: assessment and management | guidance | 2021 | https://www.nice.org.uk/guidance/ng203
 SRC: Joint Formulary Committee, British National Formulary: prescribing in renal impairment | guidance | 2026 | https://bnf.nice.org.uk/
-M1#pharmacy-u12-09-q1@1: What does ACR measure? | Albumin in the urine | Blood sugar | Liver enzymes | Cholesterol | Heart rate | Albumin to creatinine ratio shows kidney damage.
+M1#pharmacy-u12-09-q1@1: What does ACR measure? | Albumin in the urine | Creatinine in the blood | Glucose in the urine | Red cells in the urine | Protein in the blood | Albumin to creatinine ratio shows kidney damage.
 M2#pharmacy-u12-09-q2@2: Which medicine slows CKD progression in many people? | Dapagliflozin | Ibuprofen | Gentamicin | Lithium | Naproxen | SGLT2 inhibitors reduce progression and cardiovascular events.
 M2#pharmacy-u12-09-q3@1: Which statin is recommended for people with CKD? | Atorvastatin | Simvastatin 80 mg | No statin | Rosuvastatin at the highest dose | Pravastatin only | NICE recommends atorvastatin for primary and secondary prevention.
 
@@ -273,7 +273,7 @@ SUM: Treat severe disturbances as emergencies.
 SRC: UK Kidney Association, Clinical practice guidelines: treatment of acute hyperkalaemia in adults | guidance | 2023 | https://ukkidney.org/
 SRC: Joint Formulary Committee, British National Formulary: fluids and electrolytes | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u12-10-q1@1: Which medicine can cause hyperkalaemia? | Spironolactone | Furosemide | Salbutamol | Insulin | Bendroflumethiazide | Spironolactone is a potassium-sparing diuretic, so it can raise potassium.
-M2#pharmacy-u12-10-q2@2: Why is low potassium dangerous with digoxin? | It increases the risk of digoxin toxicity | It makes digoxin inactive | It causes hyperkalaemia | It has no effect | It cures heart failure | Hypokalaemia makes the heart more sensitive to digoxin.
+M2#pharmacy-u12-10-q2@2: Why is low potassium dangerous with digoxin? | It increases the risk of digoxin toxicity | It reduces digoxin's effect on the heart | It increases digoxin excretion by the kidney | It reduces digoxin absorption from the gut | It causes high potassium with digoxin | Hypokalaemia makes the heart more sensitive to digoxin.
 M2#pharmacy-u12-10-q3@1: Which medicine is a common cause of hyponatraemia in older people? | SSRIs | Paracetamol | Amoxicillin | Emollients | Salbutamol inhaler | SSRIs can cause SIADH and low sodium, especially in older people.
 
 ## Fluid therapy
@@ -303,7 +303,7 @@ SRC: NICE CG174, Intravenous fluid therapy in adults in hospital | guidance | 20
 SRC: NICE NG29, Intravenous fluid therapy in children and young people in hospital | guidance | 2020 | https://www.nice.org.uk/guidance/ng29
 M1#pharmacy-u12-11-q1@1: Which fluid is a crystalloid? | Hartmann's solution | Albumin | Packed red cells | Plasma | Platelets | Crystalloids such as Hartmann's are water with dissolved salts.
 M2#pharmacy-u12-11-q2@2: What risk follows large volumes of hypotonic fluids? | Hyponatraemia | Hyperglycaemia only | Constipation | Hair loss | Hearing loss | Hypotonic fluids dilute the blood's sodium, causing hyponatraemia.
-M2#pharmacy-u12-11-q3@1: Why should potassium be given in pre-mixed bags where possible? | Concentrated potassium can cause fatal arrhythmias | Pre-mixed bags are always cheaper | It improves taste | It isn't a medicine | Concentrate is unavailable | Concentrated potassium is a high-risk medicine.
+M2#pharmacy-u12-11-q3@1: Why should potassium be given in pre-mixed bags where possible? | Concentrated potassium can cause fatal arrhythmias | Pre-mixed bags are cheaper than concentrate | Concentrated potassium is not licensed for IV use | Pre-mixed bags last longer once opened | Concentrate needs refrigerating on the ward | Concentrated potassium is a high-risk medicine.
 
 ## Liver disease and drug handling
 S: The liver metabolises many drugs, so liver disease changes how medicines work and how safe they are. Unlike kidney function, there's no single test to guide doses.
@@ -332,8 +332,8 @@ SUM: Use specialist advice and the BNF; avoid risky drugs.
 SRC: Joint Formulary Committee, British National Formulary: prescribing in hepatic impairment | guidance | 2026 | https://bnf.nice.org.uk/
 SRC: NICE NG50, Cirrhosis in over 16s: assessment and management | guidance | 2023 | https://www.nice.org.uk/guidance/ng50
 M1#pharmacy-u12-12-q1@1: Which drug treats hepatic encephalopathy? | Lactulose | Codeine | Diazepam | Ibuprofen | Loperamide | Lactulose reduces ammonia absorption from the gut, improving confusion.
-M3#pharmacy-u12-12-q2@2: Why can sedatives be dangerous in cirrhosis? | They can precipitate hepatic encephalopathy | They improve liver function | They cure ascites | They raise albumin | They have no effect | Reduced clearance and brain sensitivity increase risks.
-M3#pharmacy-u12-12-q3@1: Why does low albumin matter for some drugs? | More free drug is available for highly protein-bound medicines | It reduces all drug effects | It only affects vitamins | It improves kidney function | It stops absorption entirely | Unbound (free) drug is the active fraction, so effects and toxicity increase.
+M3#pharmacy-u12-12-q2@2: Why can sedatives be dangerous in cirrhosis? | They can precipitate hepatic encephalopathy | They are cleared more quickly in cirrhosis | They worsen ascites by causing salt retention | They cause variceal bleeding directly | They lower albumin by damaging the liver | Reduced clearance and brain sensitivity increase risks.
+M3#pharmacy-u12-12-q3@1: Why does low albumin matter for some drugs? | More free drug is available for highly protein-bound medicines | Less free drug is available for highly protein-bound medicines | Fewer drugs can be absorbed from the gut into the blood | Drugs are cleared faster by the kidneys when albumin is low | It affects only water-soluble drugs that are not bound | Unbound (free) drug is the active fraction, so effects and toxicity increase.
 
 ## Drug-induced liver injury
 S: Many medicines can damage the liver, from paracetamol overdose to idiosyncratic reactions. Recognising symptoms, monitoring the right drugs and acting quickly prevent serious harm.
@@ -359,8 +359,8 @@ SUM: Stop the cause, monitor and report.
 SRC: UK Health Security Agency, TOXBASE: paracetamol | guidance | 2026 | https://www.toxbase.org/
 SRC: MHRA, Yellow Card scheme | guidance | 2026 | https://yellowcard.mhra.gov.uk/
 M1#pharmacy-u12-13-q1@1: Which antibiotic can cause cholestatic jaundice weeks after stopping? | Co-amoxiclav | Amoxicillin alone always | Nitrofurantoin creams | Trimethoprim eye drops | None | Co-amoxiclav cholestasis can appear up to several weeks after the course ends.
-M2#pharmacy-u12-13-q2@2: Which symptom suggests drug-induced liver injury? | Dark urine and pale stools | Runny nose | Dry eyes | Sneezing | Ankle cramps | These signs suggest problems with bile flow.
-M2#pharmacy-u12-13-q3@1: What should a pharmacist do if they suspect a drug caused liver injury? | Advise stopping and assessment, then report via Yellow Card | Increase the dose | Ignore it | Switch to a herbal remedy | Wait a year | Stopping, assessing and reporting reduce harm.
+M2#pharmacy-u12-13-q2@2: Which symptom suggests drug-induced liver injury? | Dark urine and pale stools | Pale urine and dark stools | Itchy, watery eyes | Joint pain and stiffness | Ankle swelling at night | These signs suggest problems with bile flow.
+M2#pharmacy-u12-13-q3@1: What should a pharmacist do if they suspect a drug caused liver injury? | Advise stopping and assessment, then report via Yellow Card | Advise continuing the medicine and recheck LFTs in a month | Advise halving the dose until the symptoms settle down | Advise switching to a herbal remedy for liver support | Report via Yellow Card only if the person is admitted | Stopping, assessing and reporting reduce harm.
 
 ## Alcohol-related liver disease
 S: Alcohol is the commonest cause of liver disease in the UK. Pharmacists help identify harmful drinking, support withdrawal and relapse prevention, and manage complications.
@@ -388,5 +388,5 @@ SRC: NICE CG115, Alcohol-use disorders: diagnosis, assessment and management of 
 SRC: UK Chief Medical Officers, Low risk drinking guidelines | guidance | 2016 | https://www.gov.uk/government/publications/alcohol-consumption-advice-on-low-risk-drinking
 M1#pharmacy-u12-14-q1@1: Which vitamin prevents Wernicke's encephalopathy? | Thiamine | Vitamin C | Vitamin D | Folic acid | Vitamin K | Thiamine deficiency causes Wernicke's encephalopathy.
 M2#pharmacy-u12-14-q2@2: Which medicine is used for medically managed alcohol withdrawal? | Chlordiazepoxide | Disulfiram | Acamprosate alone | Naltrexone | Lactulose | A reducing benzodiazepine prevents seizures and delirium.
-M3#pharmacy-u12-14-q3@2: Why shouldn't a dependent drinker stop alcohol suddenly without support? | Withdrawal can cause seizures and delirium tremens | It always causes liver failure | It increases the hangover only | It's illegal | It causes weight gain | Severe withdrawal can be fatal without treatment.
+M3#pharmacy-u12-14-q3@2: Why shouldn't a dependent drinker stop alcohol suddenly without support? | Withdrawal can cause seizures and delirium tremens | Sudden stopping always causes liver failure | Withdrawal causes low blood sugar and coma | Sudden stopping triggers alcoholic hepatitis | Withdrawal causes Wernicke's within a day | Severe withdrawal can be fatal without treatment.
 `;

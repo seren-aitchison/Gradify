@@ -64,7 +64,7 @@ SUM: Use suitable devices, monitor growth and agree an action plan.
 SRC: NICE, BTS and SIGN NG245, Asthma: diagnosis, monitoring and chronic asthma management | guidance | 2024 | https://www.nice.org.uk/guidance/ng245
 SRC: MHRA, Drug Safety Update: montelukast, reminder of the risk of neuropsychiatric reactions | guidance | 2019-09 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u08-02-q1@2: Which device is most suitable for a 3-year-old with asthma? | Metered-dose inhaler with spacer and face mask | Dry powder inhaler | Breath-actuated inhaler without spacer | Nebuliser at every dose | Soft mist inhaler without spacer | Young children can't coordinate or inhale forcefully enough for other devices.
-M2#pharmacy-u08-02-q2@1: What adverse effects of montelukast should parents be told about? | Sleep disturbance and mood or behaviour changes | Weight gain and hair loss | Low blood sugar | Bleeding gums | Blue urine | The MHRA has highlighted neuropsychiatric reactions with montelukast.
+M2#pharmacy-u08-02-q2@1: What adverse effects of montelukast should parents be told about? | Sleep disturbance and mood or behaviour changes | Weight gain and increased appetite at night | Tremor and a fast heart rate after each dose | Oral thrush and a hoarse voice with use | Headache and abdominal pain on starting | The MHRA has highlighted neuropsychiatric reactions with montelukast.
 M2#pharmacy-u08-02-q3@2: Why monitor height in children on inhaled corticosteroids? | Higher doses can slow growth | Steroids always increase height | It shows inhaler technique | It's required for antibiotics | Height predicts asthma attacks exactly | Growth monitoring detects effects of higher ICS doses.
 Q: Why is asthma diagnosis difficult in young children? | Many young children wheeze with viral infections without having asthma.
 Q: How may suspected asthma be managed in a child under 5? | With a trial of paediatric ICS, then review, referring if uncertain.
@@ -102,7 +102,7 @@ SUM: COPD care starts with smoking cessation, rehabilitation and vaccination.
 SUM: Inhaled therapy depends on asthmatic features and exacerbations.
 SRC: NICE NG115, Chronic obstructive pulmonary disease in over 16s: diagnosis and management | guidance | 2019 | https://www.nice.org.uk/guidance/ng115
 SRC: MHRA, Drug Safety Update: inhaled corticosteroids, pneumonia risk in COPD | guidance | 2016-07 | https://www.gov.uk/drug-safety-update
-M1#pharmacy-u08-03-q1@1: How is COPD confirmed? | Post-bronchodilator spirometry | A chest X-ray alone | A blood test | Peak flow on one day | A sputum sample | Spirometry shows persistent airflow obstruction.
+M1#pharmacy-u08-03-q1@1: How is COPD confirmed? | Post-bronchodilator spirometry | A chest X-ray showing hyperinflation | Peak flow variability over two weeks | A full blood count with eosinophils | An exhaled nitric oxide (FeNO) test | Spirometry shows persistent airflow obstruction.
 M2#pharmacy-u08-03-q2@2: A breathless person with COPD and no asthmatic features needs more than a SABA. What's next? | A LAMA plus a LABA | An ICS alone | Oral prednisolone daily | A LABA plus ICS straight away | Theophylline first | NICE recommends LAMA plus LABA without asthmatic features.
 M2#pharmacy-u08-03-q3@1: Which risk does an inhaled corticosteroid add in COPD? | Pneumonia | Hypertension | Hair loss | Kidney stones | Hyperkalaemia | The MHRA and NICE note increased pneumonia risk with ICS in COPD.
 Q: What usually causes COPD? | Smoking.
@@ -142,7 +142,7 @@ SRC: NICE, Patient decision aid: inhalers for asthma | guidance | 2019 | https:/
 SRC: Asthma + Lung UK, Inhaler videos | guidance | 2026 | https://www.asthmaandlung.org.uk/living-with/inhaler-videos
 M1#pharmacy-u08-04-q1@1: How should someone breathe in through a pMDI? | Slowly and steadily | Quickly and forcefully | Through the nose | In short sniffs | Without closing their lips | A slow, steady breath carries the aerosol into the lungs.
 M2#pharmacy-u08-04-q2@2: Why rinse the mouth after an inhaled corticosteroid? | To reduce oral thrush and hoarseness | To make the dose work faster | To remove the inhaler's taste only | To increase absorption | To prevent tooth decay only | Steroid deposited in the mouth can cause candidiasis and dysphonia.
-M2#pharmacy-u08-04-q3@1: Which inhaler type has the larger carbon footprint? | Pressurised metered-dose inhalers | Dry powder inhalers | Both are the same | Nebulisers only | Soft mist inhalers only | The propellants in pMDIs are potent greenhouse gases.
+M2#pharmacy-u08-04-q3@1: Which inhaler type has the larger carbon footprint? | Pressurised metered-dose inhalers | Dry powder inhalers (DPIs) | Soft mist inhalers (Respimat) | Breath-actuated DPIs | All inhaler types equally | The propellants in pMDIs are potent greenhouse gases.
 Q: How long should the breath be held after using a pMDI? | Up to 10 seconds.
 Q: What are the benefits of using a spacer with a pMDI? | It improves lung delivery and reduces mouth deposition.
 Q: Should a dry powder inhaler be shaken or breathed into? | No; breathe out away from the device and don't shake it.
@@ -177,8 +177,8 @@ SUM: LABAs in asthma need an ICS; theophylline needs monitoring.
 SRC: Joint Formulary Committee, British National Formulary: respiratory system | guidance | 2026 | https://bnf.nice.org.uk/
 SRC: NICE, BTS and SIGN NG245, Asthma | guidance | 2024 | https://www.nice.org.uk/guidance/ng245
 M1#pharmacy-u08-05-q1@1: Which is a long-acting muscarinic antagonist? | Tiotropium | Salbutamol | Formoterol | Beclometasone | Montelukast | Tiotropium is a LAMA used mainly in COPD.
-M2#pharmacy-u08-05-q2@2: Why must a LABA in asthma always be used with an ICS? | LABA alone increases the risk of severe attacks | It reduces the LABA's effect | It's required only for children | It prevents tremor | It makes the inhaler cheaper | LABA monotherapy in asthma is associated with severe exacerbations.
-M3#pharmacy-u08-05-q3@2: A person on theophylline is prescribed ciprofloxacin. What's the concern? | Theophylline levels may rise to toxic levels | Theophylline will stop working | Ciprofloxacin will be inactivated | No interaction exists | Blood glucose will fall | Ciprofloxacin inhibits CYP1A2, raising theophylline levels.
+M2#pharmacy-u08-05-q2@2: Why must a LABA in asthma always be used with an ICS? | LABA alone increases the risk of severe attacks | ICS increases the effect of the LABA on the airways | LABA alone causes tremor and palpitations | The combination is cheaper than separate inhalers | ICS prevents oral thrush caused by the LABA | LABA monotherapy in asthma is associated with severe exacerbations.
+M3#pharmacy-u08-05-q3@2: A person on theophylline is prescribed ciprofloxacin. What's the concern? | Theophylline levels may rise to toxic levels | Theophylline levels may fall below the range | Ciprofloxacin levels may fall, so it fails | The combination may cause hypoglycaemia | The combination may cause hyperkalaemia | Ciprofloxacin inhibits CYP1A2, raising theophylline levels.
 Q: Name two SABAs. | Salbutamol and terbutaline.
 Q: What are the side effects of SABAs at high doses? | Tremor, palpitations and low potassium.
 Q: Name two LABAs. | Salmeterol and formoterol.
@@ -216,7 +216,7 @@ SRC: NHS England, National Patient Safety Alert: steroid emergency card to suppo
 SRC: Joint Formulary Committee, British National Formulary: corticosteroids, inhaled | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u08-06-q1@2: Why should beclometasone inhalers be prescribed by brand? | Products differ in potency | Generics are illegal | All brands are identical | It's required only for children | To reduce the cost | Extra-fine particle products are more potent than others.
 M2#pharmacy-u08-06-q2@1: Which is a local adverse effect of inhaled corticosteroids? | Oral candidiasis | Hyperkalaemia | Tremor | Bradycardia | Hair loss | Steroid deposited in the mouth predisposes to thrush.
-M2#pharmacy-u08-06-q3@2: When asthma has been well controlled for some time, what should happen to the ICS dose? | Consider stepping down to the lowest effective dose | Increase it to prevent attacks | Stop it completely at once | Switch to oral steroids | Double it in winter only | Guidance recommends reducing to the lowest effective dose.
+M2#pharmacy-u08-06-q3@2: When asthma has been well controlled for some time, what should happen to the ICS dose? | Consider stepping down to the lowest effective dose | Keep it the same indefinitely to prevent attacks | Stop it completely and use a SABA when needed | Switch to a LABA alone, without the steroid | Increase it each winter to cover viral infections | Guidance recommends reducing to the lowest effective dose.
 Q: What is an ICS dose band? | The low, moderate or high dose category of an inhaled corticosteroid set by national guidance.
 Q: Why can't ICS doses be compared simply in micrograms? | Potency differs between drugs and devices, so check the bands in the BNF and guidance.
 Q: What are the systemic adverse effects of high-dose ICS? | Adrenal suppression, reduced growth in children, bone loss, cataracts and glaucoma, and pneumonia in COPD.
@@ -290,7 +290,7 @@ SRC: NICE CKS, Allergic rhinitis | guidance | 2024 | https://cks.nice.org.uk/top
 SRC: Scadding GK and others, BSACI guideline for the diagnosis and management of allergic and non-allergic rhinitis, Clinical and Experimental Allergy 47: 856–889 | guidance | 2017
 M1#pharmacy-u08-08-q1@1: Which treatment is most effective for persistent hay fever? | A regular intranasal corticosteroid | A decongestant spray for a month | A sedating antihistamine at night only | An antibiotic | A cough suppressant | Intranasal corticosteroids are most effective when used regularly.
 M2#pharmacy-u08-08-q2@2: What happens with prolonged decongestant spray use? | Rebound congestion (rhinitis medicamentosa) | Permanent loss of smell in all cases | Improved asthma control | Lower blood pressure | Faster healing | Using decongestant sprays for more than about a week causes rebound congestion (rhinitis medicamentosa).
-M2#pharmacy-u08-08-q3@1: Which symptom should prompt referral? | Symptoms only on one side with nosebleeds | Sneezing in spring | Itchy eyes in summer | A runny nose with pollen | Mild congestion after gardening | Unilateral symptoms with bleeding need assessment.
+M2#pharmacy-u08-08-q3@1: Which symptom should prompt referral? | Symptoms only on one side with nosebleeds | Sneezing and itchy eyes each spring | Itchy, watery eyes on sunny days | A clear runny nose when pollen is high | A blocked nose after mowing the lawn | Unilateral symptoms with bleeding need assessment.
 Q: Name three second-generation oral antihistamines for hay fever. | Cetirizine, loratadine and fexofenadine.
 Q: How quickly do intranasal corticosteroids work? | They take days to work fully, so they should be used regularly.
 Q: What is rhinitis medicamentosa? | Rebound nasal congestion from prolonged use of decongestant sprays.
@@ -325,8 +325,8 @@ SUM: Anaphylaxis is an emergency treated first with IM adrenaline.
 SUM: People at risk carry two auto-injectors and call 999 after use.
 SRC: Resuscitation Council UK, Emergency treatment of anaphylaxis: guidelines for healthcare providers | guidance | 2021 | https://www.resus.org.uk/
 SRC: MHRA, Drug Safety Update: adrenaline auto-injectors, advice for patients | guidance | 2017-08 | https://www.gov.uk/drug-safety-update
-M1#pharmacy-u08-09-q1@1: Where is intramuscular adrenaline injected in anaphylaxis? | The outer thigh | The buttock | The abdomen | The forearm | Into a vein | The anterolateral thigh gives reliable absorption.
-M2#pharmacy-u08-09-q2@2: Why call 999 even if symptoms improve after an auto-injector? | Symptoms can return and need hospital monitoring | Because the device must be returned | To report the pharmacy | Only if the person is a child | It isn't necessary | Biphasic reactions can occur after initial improvement.
+M1#pharmacy-u08-09-q1@1: Where is intramuscular adrenaline injected in anaphylaxis? | The outer thigh | The upper arm (deltoid) | The buttock | The abdomen | The forearm | The anterolateral thigh gives reliable absorption.
+M2#pharmacy-u08-09-q2@2: Why call 999 even if symptoms improve after an auto-injector? | Symptoms can return and need hospital monitoring | The used device must be handed in for disposal | Paramedics need to give the second injection | Only children need to be seen after an injector | A prescription for a new device is needed | Biphasic reactions can occur after initial improvement.
 M2#pharmacy-u08-09-q3@1: Someone in anaphylaxis feels faint. How should they be positioned? | Lying flat with legs raised | Standing up and walking | Sitting in a chair upright | Bending forwards | Lying face down | Standing can cause cardiovascular collapse; lie flat with legs raised.
 Q: What is anaphylaxis? | A severe, life-threatening systemic hypersensitivity reaction with airway, breathing or circulation problems.
 Q: What symptoms suggest anaphylaxis? | Sudden swelling of the throat or tongue, wheeze, breathlessness, faintness or collapse, usually with skin changes, after a trigger.
@@ -365,7 +365,7 @@ SRC: NICE NG120, Cough (acute): antimicrobial prescribing | guidance | 2019 | ht
 SRC: NICE NG12, Suspected cancer: recognition and referral | guidance | 2015 | https://www.nice.org.uk/guidance/ng12
 M1#pharmacy-u08-10-q1@2: Which self-care remedy has evidence for acute cough in people over 1 year? | Honey | Antibiotics | Codeine linctus for children | Antifungal tablets | Vitamin K | NICE NG120 lists honey as a self-care option.
 M2#pharmacy-u08-10-q2@1: Which cough needs referral? | A cough with blood in the sputum | A 5-day cough with a cold | A dry tickly cough at night | A cough after a sore throat | A cough during hay fever season | Coughing up blood (haemoptysis) is a red flag needing prompt medical assessment.
-M2#pharmacy-u08-10-q3@2: Does NICE recommend antibiotics for most acute coughs? | No, most are viral and self-limiting | Yes, for every cough | Only for coughs at night | Yes, if the cough is dry | Only in summer | Antibiotics rarely help acute cough and add resistance risk.
+M2#pharmacy-u08-10-q3@2: Does NICE recommend antibiotics for most acute coughs? | No, most are viral and self-limiting | Yes, if the cough has lasted 5 days | Yes, if there is coloured sputum | Yes, if the cough is dry and tickly | Only for coughs that keep people awake | Antibiotics rarely help acute cough and add resistance risk.
 Q: How long does a cold usually last? | About 7 to 10 days.
 Q: From what age can honey be used for cough? | Over 1 year.
 Q: Why are codeine-containing cough medicines restricted? | Because of misuse and toxicity; they aren't for children.
@@ -402,8 +402,8 @@ SUM: Stopping smoking removes CYP1A2 induction, so some drug levels rise.
 SRC: NICE NG209, Tobacco: preventing uptake, promoting quitting and treating dependence | guidance | 2021 | https://www.nice.org.uk/guidance/ng209
 SRC: Joint Formulary Committee, British National Formulary: smoking cessation | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u08-11-q1@1: Which approach is most effective with NRT? | Combining a patch with a short-acting product | Using a patch only when craving | Using gum for one day | Halving the patch daily | Using NRT only after quitting fails | Combination NRT is more effective than a single form.
-M2#pharmacy-u08-11-q2@2: A person on clozapine stops smoking. What should happen? | Monitor clozapine levels and side effects closely | Increase the clozapine dose | Stop clozapine immediately | Nothing changes | Start theophylline | Loss of CYP1A2 induction can raise clozapine levels.
-M3#pharmacy-u08-11-q3@2: Which component of tobacco smoke induces CYP1A2? | Polycyclic aromatic hydrocarbons | Nicotine | Carbon monoxide | Tar-free smoke | Menthol | It's the hydrocarbons, not nicotine, so NRT doesn't maintain induction.
+M2#pharmacy-u08-11-q2@2: A person on clozapine stops smoking. What should happen? | Monitor clozapine levels and side effects closely | Increase the clozapine dose to keep levels steady | Stop clozapine until the person's levels are checked | Nothing, since smoking doesn't affect clozapine | Start nicotine replacement to keep levels stable | Loss of CYP1A2 induction can raise clozapine levels.
+M3#pharmacy-u08-11-q3@2: Which component of tobacco smoke induces CYP1A2? | Polycyclic aromatic hydrocarbons | Nicotine absorbed from the smoke | Carbon monoxide in the smoke | Hydrogen cyanide in the smoke | Menthol added as flavouring | It's the hydrocarbons, not nicotine, so NRT doesn't maintain induction.
 Q: How much does combining behavioural support with medicines improve quit rates? | It more than doubles the chance of quitting.
 Q: How does varenicline help people stop smoking? | As a partial nicotinic agonist it reduces cravings and the reward from smoking.
 Q: When is varenicline started? | Before the quit date, then titrated.

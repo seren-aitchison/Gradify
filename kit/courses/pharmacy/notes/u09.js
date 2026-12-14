@@ -27,8 +27,8 @@ SUM: Type 1 diabetes requires lifelong insulin and structured education.
 SUM: Sick day rules prevent DKA.
 SRC: NICE NG17, Type 1 diabetes in adults: diagnosis and management | guidance | 2022 | https://www.nice.org.uk/guidance/ng17
 SRC: Trend UK and Diabetes UK, Sick day rules for people with diabetes | guidance | 2024 | https://www.diabetes.org.uk/
-M1#pharmacy-u09-01-q1@1: Why is insulin essential in type 1 diabetes? | The pancreas makes little or no insulin | Insulin cures the condition | It replaces dietary sugar | It prevents infection | It only lowers blood pressure | Autoimmune destruction of beta cells removes insulin production.
-M2#pharmacy-u09-01-q2@2: Someone with type 1 diabetes has gastroenteritis and isn't eating. What should they do with their basal insulin? | Continue it and check glucose and ketones more often | Stop it until they eat again | Halve every dose for a week | Switch to tablets | Take it only if glucose is above 20 | Stopping basal insulin risks diabetic ketoacidosis.
+M1#pharmacy-u09-01-q1@1: Why is insulin essential in type 1 diabetes? | The pancreas makes little or no insulin | The body is resistant to its own insulin | Insulin reverses the autoimmune process | It replaces the sugar lost in the urine | The liver stops making glucose without it | Autoimmune destruction of beta cells removes insulin production.
+M2#pharmacy-u09-01-q2@2: Someone with type 1 diabetes has gastroenteritis and isn't eating. What should they do with their basal insulin? | Continue it and check glucose and ketones more often | Stop it until they are eating and drinking normally again | Halve every dose for a week, whatever their glucose readings | Switch to their rapid-acting insulin only until they eat | Take it only if their blood glucose is above 20 mmol/L | Stopping basal insulin risks diabetic ketoacidosis.
 M2#pharmacy-u09-01-q3@1: What does NICE recommend offering adults with type 1 diabetes for monitoring? | Continuous glucose monitoring | Urine glucose tests only | Weekly HbA1c | Monthly finger-prick tests only | No monitoring | NG17 recommends offering CGM to adults with type 1 diabetes.
 Q: What causes type 1 diabetes? | Autoimmune destruction of the insulin-producing beta cells.
 Q: What is continuous glucose monitoring? | A sensor measuring glucose in tissue fluid continuously, with alerts.
@@ -69,7 +69,7 @@ SRC: MHRA, Drug Safety Update: high-strength, fixed-combination and biosimilar i
 SRC: NHS England, Insulin safety: the insulin passport and patient information | guidance | 2011 | https://www.england.nhs.uk/
 M1#pharmacy-u09-02-q1@1: Which is a rapid-acting insulin analogue? | Insulin aspart | Insulin glargine | Insulin degludec | Isophane insulin | Insulin detemir | Rapid-acting analogues are given with meals.
 M2#pharmacy-u09-02-q2@2: Why should high-strength insulin never be drawn up with a syringe? | It risks a large overdose | It damages the syringe | It loses potency | It becomes cloudy | It's only for IV use | Syringes are calibrated for 100 units/mL, so the dose would be multiplied.
-M2#pharmacy-u09-02-q3@1: What causes lipohypertrophy? | Repeatedly injecting into the same site | Storing insulin in the fridge | Using a new needle each time | Injecting into the abdomen | Taking insulin with food | Rotating sites prevents fatty lumps that impair absorption.
+M2#pharmacy-u09-02-q3@1: What causes lipohypertrophy? | Repeatedly injecting into the same site | Storing insulin in the fridge before use | Using a new needle for each injection | Injecting into the abdomen rather than the thigh | Injecting insulin straight after a meal | Rotating sites prevents fatty lumps that impair absorption.
 Q: Name three rapid-acting insulin analogues. | Aspart, lispro and glulisine.
 Q: Name three long-acting insulin analogues. | Glargine, detemir and degludec.
 Q: What is intermediate-acting insulin called? | Isophane insulin.
@@ -104,7 +104,7 @@ SUM: Treatment combines lifestyle, metformin and drugs chosen for risk.
 SUM: HbA1c targets are individualised.
 SRC: NICE NG28, Type 2 diabetes in adults: management | guidance | 2022 | https://www.nice.org.uk/guidance/ng28
 SRC: Joint Formulary Committee, British National Formulary: diabetes mellitus | guidance | 2026 | https://bnf.nice.org.uk/
-M1#pharmacy-u09-03-q1@1: What does HbA1c measure? | Average blood glucose over 2 to 3 months | Today's glucose only | Insulin levels | Kidney function | Cholesterol | Glycated haemoglobin reflects glucose over the red cell lifespan.
+M1#pharmacy-u09-03-q1@1: What does HbA1c measure? | Average blood glucose over 2 to 3 months | Average blood glucose over 1 to 2 weeks | Blood glucose at the time of the test only | The amount of insulin the pancreas makes | Glucose control over the past 12 months | Glycated haemoglobin reflects glucose over the red cell lifespan.
 M2#pharmacy-u09-03-q2@2: A person with type 2 diabetes and heart failure is on metformin. What's recommended next? | Add an SGLT2 inhibitor | Add pioglitazone | Stop metformin | Add a sulfonylurea first | Start insulin immediately | SGLT2 inhibitors reduce heart failure admissions; pioglitazone worsens heart failure.
 M3#pharmacy-u09-03-q3@1: What HbA1c target suits someone on a sulfonylurea? | 53 mmol/mol | 30 mmol/mol | 42 mmol/mol | 75 mmol/mol | 90 mmol/mol | NICE suggests 53 when drugs can cause hypoglycaemia.
 Q: What causes type 2 diabetes? | Insulin resistance and reduced insulin secretion.
@@ -181,8 +181,8 @@ SUM: Prevent with dose review; follow driving rules.
 SRC: Joint British Diabetes Societies, The hospital management of hypoglycaemia in adults with diabetes mellitus | guidance | 2022 | https://abcd.care/joint-british-diabetes-societies-jbds-inpatient-care-group
 SRC: Driver and Vehicle Licensing Agency, Diabetes and driving | guidance | 2025 | https://www.gov.uk/diabetes-driving
 M1#pharmacy-u09-05-q1@1: What glucose level defines hypoglycaemia in diabetes? | Below 4 mmol/L | Below 7 mmol/L | Below 10 mmol/L | Below 1 mmol/L only | Above 11 mmol/L | In diabetes, a glucose below 4 mmol/L is treated as hypoglycaemia: "four is the floor".
-M2#pharmacy-u09-05-q2@2: After treating a hypo with glucose tablets, when should glucose be rechecked? | After 10 to 15 minutes | After 1 hour | Next morning | Immediately only | After 2 days | Recheck at 10 to 15 minutes and repeat treatment if still low.
-M3#pharmacy-u09-05-q3@2: Someone on insulin has a glucose of 4.6 mmol/L before driving. What's the advice? | Have a snack and recheck before driving | Drive as normal | Drive but slowly | Take extra insulin first | Drive only on motorways | The DVLA advises not driving below 5 mmol/L without treating it first.
+M2#pharmacy-u09-05-q2@2: After treating a hypo with glucose tablets, when should glucose be rechecked? | After 10 to 15 minutes | After 30 to 45 minutes | After 1 hour | After 2 hours | At the next meal | Recheck at 10 to 15 minutes and repeat treatment if still low.
+M3#pharmacy-u09-05-q3@2: Someone on insulin has a glucose of 4.6 mmol/L before driving. What's the advice? | Have a snack and recheck before driving | Drive as normal, as the level is above 4 | Drive, but stop for a snack within an hour | Take a small dose of insulin, then drive | Drive, as long as the journey is short | The DVLA advises not driving below 5 mmol/L without treating it first.
 Q: What are the early symptoms of hypoglycaemia? | Shaking, sweating, hunger and palpitations.
 Q: What symptoms follow as hypoglycaemia worsens? | Confusion, irritability and drowsiness, then fits or unconsciousness.
 Q: How much fast-acting carbohydrate treats a hypo? | 15 to 20 g, such as glucose tablets or a small glass of non-diet fruit juice.
@@ -217,8 +217,8 @@ SUM: Special situations need planned medicine and monitoring changes.
 SUM: Individualise plans with specialist support.
 SRC: NICE NG3, Diabetes in pregnancy: management from preconception to the postnatal period | guidance | 2020 | https://www.nice.org.uk/guidance/ng3
 SRC: International Diabetes Federation and DAR International Alliance, Diabetes and Ramadan: practical guidelines | guidance | 2021 | https://www.daralliance.org/
-M2#pharmacy-u09-06-q1@1: Which situation raises glucose, often later in the day? | A morning corticosteroid dose | Exercise | Fasting | Missing a meal | Taking metformin | Steroids increase glucose, peaking hours after the dose.
-M2#pharmacy-u09-06-q2@2: What should a person with diabetes planning to fast during Ramadan do? | Have a risk assessment and plan medicine changes | Stop all diabetes medicines | Fast without changes | Double their sulfonylurea | Avoid all fluids for weeks | Pre-Ramadan assessment reduces hypo and hyperglycaemia risks.
+M2#pharmacy-u09-06-q1@1: Which situation raises glucose, often later in the day? | A morning corticosteroid dose | A brisk walk after breakfast | Fasting for a blood test | Missing the evening meal | Taking metformin with food | Steroids increase glucose, peaking hours after the dose.
+M2#pharmacy-u09-06-q2@2: What should a person with diabetes planning to fast during Ramadan do? | Have a risk assessment and plan medicine changes | Stop all diabetes medicines for the whole month | Fast as usual, with no change to any medicines | Take a double dose of sulfonylurea at the evening meal | Take all daily medicines together before dawn | Pre-Ramadan assessment reduces hypo and hyperglycaemia risks.
 M2#pharmacy-u09-06-q3@1: Which medicine is commonly continued or used in pregnancy with diabetes? | Insulin | Atorvastatin | Ramipril | Gliclazide | Dapagliflozin | Insulin (and metformin) are used; statins and ACE inhibitors are reviewed.
 Q: What is steroid-induced hyperglycaemia? | Raised glucose caused by corticosteroids, typically in the afternoon and evening after a morning dose.
 Q: Which medicines are stopped or reviewed when planning pregnancy with diabetes? | Statins are stopped and ACE inhibitors reviewed.
@@ -295,8 +295,8 @@ SUM: Carbimazole needs agranulocytosis counselling and contraception.
 SRC: NICE NG145, Thyroid disease: assessment and management | guidance | 2019 | https://www.nice.org.uk/guidance/ng145
 SRC: MHRA, Drug Safety Update: carbimazole, increased risk of congenital malformations; strengthened advice on contraception | guidance | 2019-02 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u09-08-q1@1: Which test monitors levothyroxine treatment? | TSH | HbA1c | INR | Creatine kinase | Serum lithium | TSH reflects whether replacement is adequate.
-M2#pharmacy-u09-08-q2@2: Someone on carbimazole has a sore throat and fever. What should happen? | Urgent blood count to check for agranulocytosis | Lozenges and rest | An antibiotic from the pharmacy | Double the carbimazole | Wait a week | Agranulocytosis is a rare but serious risk.
-M2#pharmacy-u09-08-q3@1: How should levothyroxine be taken? | On an empty stomach, before breakfast | With a calcium supplement | With a large meal | Only at bedtime with milk | With iron tablets | Food, calcium and iron reduce absorption.
+M2#pharmacy-u09-08-q2@2: Someone on carbimazole has a sore throat and fever. What should happen? | Urgent blood count to check for agranulocytosis | Lozenges, fluids and rest for a few days | A course of antibiotics from the pharmacy | Increase the dose of carbimazole | Review at the next thyroid clinic | Agranulocytosis is a rare but serious risk.
+M2#pharmacy-u09-08-q3@1: How should levothyroxine be taken? | On an empty stomach, before breakfast | With a calcium supplement at breakfast | With a large meal to reduce nausea | At bedtime with a glass of warm milk | With iron tablets to aid absorption | Food, calcium and iron reduce absorption.
 Q: How should levothyroxine be started in older people or those with heart disease? | At a lower dose.
 Q: How often is TSH checked once levothyroxine is stable? | At least yearly.
 Q: How long before breakfast or caffeine should levothyroxine be taken? | About 30 to 60 minutes.
@@ -332,7 +332,7 @@ SUM: Adrenal insufficiency needs steroid replacement and emergency planning.
 SUM: Steroid cards and sick day rules prevent adrenal crisis.
 SRC: NHS England, National Patient Safety Alert: steroid emergency card to support early recognition and treatment of adrenal crisis in adults | guidance | 2020 | https://www.england.nhs.uk/
 SRC: Society for Endocrinology, Adrenal crisis: emergency management guidance | guidance | 2020 | https://www.endocrinology.org/
-M1#pharmacy-u09-09-q1@2: What should someone with Addison's disease do during a feverish illness? | Follow sick day rules and increase hydrocortisone as advised | Stop hydrocortisone | Take paracetamol only | Halve the fludrocortisone | Nothing different | Illness increases the body's cortisol needs, so sick day rules increase the dose to prevent adrenal crisis.
+M1#pharmacy-u09-09-q1@2: What should someone with Addison's disease do during a feverish illness? | Follow sick day rules and increase hydrocortisone as advised | Stop the hydrocortisone until the fever has settled down | Take paracetamol for the fever and keep doses the same | Halve the fludrocortisone dose until they feel better | Increase the fludrocortisone dose and keep hydrocortisone the same | Illness increases the body's cortisol needs, so sick day rules increase the dose to prevent adrenal crisis.
 M2#pharmacy-u09-09-q2@1: Which card should people on long-term oral steroids carry? | A steroid emergency card | An anticoagulant alert card | An insulin passport | A lithium record book | A methotrexate booklet | The card alerts clinicians to the risk of adrenal crisis.
 M2#pharmacy-u09-09-q3@2: What are the features of adrenal crisis? | Vomiting, low blood pressure and collapse | High blood pressure and headache only | Rash and itch | Weight gain | Increased appetite | Adrenal crisis is a life-threatening emergency.
 Q: What is adrenal crisis? | A life-threatening emergency from cortisol deficiency, with vomiting, low blood pressure and collapse.
@@ -372,7 +372,7 @@ SUM: Treat according to fracture risk, with bisphosphonates first line.
 SUM: Correct administration and review are essential.
 SRC: National Osteoporosis Guideline Group, Clinical guideline for the prevention and treatment of osteoporosis | guidance | 2022 | https://www.nogg.org.uk/
 SRC: MHRA, Drug Safety Update: denosumab, increased risk of multiple vertebral fractures after stopping or delaying treatment | guidance | 2020-08 | https://www.gov.uk/drug-safety-update
-M1#pharmacy-u09-10-q1@1: How should alendronic acid be taken? | On an empty stomach with plain water | With breakfast and coffee | At bedtime lying down | With a calcium tablet | With orange juice | Food, drinks and calcium prevent absorption.
+M1#pharmacy-u09-10-q1@1: How should alendronic acid be taken? | On an empty stomach with plain water | With breakfast and a cup of coffee | At bedtime, lying down afterwards | With a calcium tablet for better effect | With orange juice to aid absorption | Food, drinks and calcium prevent absorption.
 M2#pharmacy-u09-10-q2@2: Why must denosumab injections not be delayed? | Rebound fractures can occur | It causes kidney failure | It interacts with all foods | It loses potency in the fridge | It increases blood sugar | Stopping or delaying causes rapid bone loss and vertebral fractures.
 M2#pharmacy-u09-10-q3@1: Which rare adverse effect needs a dental check before bisphosphonates? | Osteonecrosis of the jaw | Tooth discolouration only | Gum hypertrophy | Mouth ulcers from thrush | Dry mouth | Dental work during treatment can increase the risk.
 Q: What is a fragility fracture? | A fracture from a fall from standing height or less.
@@ -416,7 +416,7 @@ SRC: Faculty of Sexual and Reproductive Healthcare, UK Medical Eligibility Crite
 SRC: Faculty of Sexual and Reproductive Healthcare, Emergency contraception | guidance | 2023 | https://www.fsrh.org/
 M1#pharmacy-u09-11-q1@1: What is the most effective form of emergency contraception? | A copper IUD | Levonorgestrel | Ulipristal | Doubling a combined pill | A condom after the event | The copper IUD is the most effective method.
 M2#pharmacy-u09-11-q2@2: Which condition makes combined hormonal contraception UKMEC 4? | Migraine with aura | Acne | Heavy periods | Age 25 | Previous ectopic pregnancy only | Migraine with aura increases stroke risk with oestrogen.
-M3#pharmacy-u09-11-q3@1: A woman taking carbamazepine needs contraception. What's best? | A method unaffected by enzyme inducers, such as an IUD | A combined pill at standard dose | A desogestrel pill | A contraceptive patch | Condoms are never needed | Enzyme inducers reduce hormonal contraceptive levels.
+M3#pharmacy-u09-11-q3@1: A woman taking carbamazepine needs contraception. What's best? | A method unaffected by enzyme inducers, such as an IUD | A combined pill at a standard dose, taken every day | A progestogen-only (desogestrel) pill taken daily | A contraceptive patch, which avoids the liver | A progestogen implant, which is unaffected | Enzyme inducers reduce hormonal contraceptive levels.
 Q: What is UKMEC? | The UK Medical Eligibility Criteria, giving categories 1 to 4 for each contraceptive method and condition.
 Q: Why is LARC the most effective contraception? | It doesn't depend on daily use.
 Q: What are the forms of LARC? | Implants, intrauterine devices or systems, and injections.
@@ -490,9 +490,9 @@ SUM: Assess obesity with BMI and waist-to-height ratio, using adjusted threshold
 SUM: Use weight-loss medicines within NICE criteria and safe supply.
 SRC: NICE NG246, Overweight and obesity management | guidance | 2025 | https://www.nice.org.uk/guidance/ng246
 SRC: General Pharmaceutical Council, Guidance for registered pharmacies providing pharmacy services at a distance, including on the internet | guidance | 2025 | https://www.pharmacyregulation.org/
-M1#pharmacy-u09-13-q1@1: How is BMI calculated? | Weight in kg divided by height in metres squared | Height divided by weight | Waist divided by hip | Weight times height | Weight minus height | BMI is weight in kilograms divided by the square of height in metres.
+M1#pharmacy-u09-13-q1@1: How is BMI calculated? | Weight in kg divided by height in metres squared | Height in metres divided by weight in kg squared | Waist circumference divided by hip circumference | Weight in kg divided by height in centimetres | Weight in kg multiplied by height in metres | BMI is weight in kilograms divided by the square of height in metres.
 M2#pharmacy-u09-13-q2@2: Why are lower BMI thresholds used for some ethnic groups? | Health risks occur at lower BMI | Their scales are different | To reduce prescribing | Because BMI is irrelevant | They need higher doses | Risks of diabetes and cardiovascular disease rise at lower BMI in some groups.
-M2#pharmacy-u09-13-q3@1: Which adverse effects are common with semaglutide? | Nausea, vomiting and constipation | Hair growth | Low blood pressure only | Hearing loss | Bruising | GI effects such as nausea, vomiting and constipation are the commonest, especially when doses increase.
+M2#pharmacy-u09-13-q3@1: Which adverse effects are common with semaglutide? | Nausea, vomiting and constipation | Weight gain and fluid retention | Hypoglycaemia when used alone | Dry cough and angioedema | Muscle pain and raised CK | GI effects such as nausea, vomiting and constipation are the commonest, especially when doses increase.
 Q: What BMI defines obesity in general? | 30 or above, with lower thresholds for some ethnic groups.
 Q: Which measures assess obesity besides BMI? | Waist-to-height ratio.
 Q: How does orlistat work? | It reduces fat absorption.

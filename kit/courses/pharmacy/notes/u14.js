@@ -56,7 +56,7 @@ SUM: Blood products carry risks and need careful use.
 SUM: Know the reversal agents for anticoagulants.
 SRC: NICE NG24, Blood transfusion | guidance | 2015 | https://www.nice.org.uk/guidance/ng24
 SRC: Joint Formulary Committee, British National Formulary: anticoagulant reversal | guidance | 2026 | https://bnf.nice.org.uk/
-M1#pharmacy-u14-02-q1@1: Which product reverses warfarin in major bleeding? | Prothrombin complex concentrate | Protamine | Idarucizumab | Tranexamic acid alone | Platelets | PCC rapidly replaces vitamin K-dependent clotting factors.
+M1#pharmacy-u14-02-q1@1: Which product reverses warfarin in major bleeding? | Prothrombin complex concentrate | Protamine sulfate injection | Idarucizumab (Praxbind) | Tranexamic acid on its own | Fresh frozen plasma alone | PCC rapidly replaces vitamin K-dependent clotting factors.
 M2#pharmacy-u14-02-q2@2: What should happen if a person develops fever and breathlessness during a transfusion? | Stop the transfusion and get urgent assessment | Speed it up | Give paracetamol and continue | Ignore it | Switch to another bag without telling anyone | These may be signs of a serious transfusion reaction.
 M2#pharmacy-u14-02-q3@1: What does filgrastim do? | Stimulates white cell production to shorten neutropenia | Reverses the anticoagulant effect of warfarin | Stimulates platelet production to stop bleeding | Replaces missing clotting factors in plasma | Stimulates red cell production in kidney disease | Filgrastim is G-CSF, which stimulates neutrophil production after chemotherapy.
 
@@ -84,9 +84,9 @@ SUM: Cancer treatment is planned by MDTs according to intent.
 SUM: Pharmacists ensure SACT is safe and correct.
 SRC: British Oncology Pharmacy Association, Standards for clinical pharmacy verification of prescriptions for cancer medicines | guidance | 2023 | https://www.bopa.org.uk/
 SRC: NICE NG12, Suspected cancer: recognition and referral | guidance | 2025 | https://www.nice.org.uk/guidance/ng12
-M1#pharmacy-u14-03-q1@1: What does neoadjuvant therapy mean? | Treatment given before the main treatment | Treatment after relapse | Palliative care only | A placebo | Treatment for side effects | It shrinks tumours before surgery or radiotherapy.
-M2#pharmacy-u14-03-q2@2: Why do pharmacists check blood counts before chemotherapy? | To ensure it's safe to give the next cycle | To check cholesterol | For research only | To decide the price | It isn't needed | Low neutrophils or platelets may require delay or dose change.
-M3#pharmacy-u14-03-q3@2: What is the main risk of treating oral SACT as routine? | Errors and toxicity are as serious as with IV chemotherapy | Oral treatment has no meaningful toxicity | Tablets are less effective than infusions | Oral treatment needs no blood monitoring | Only IV treatment needs a protocol check | Oral SACT needs the same checks as IV treatment.
+M1#pharmacy-u14-03-q1@1: What does neoadjuvant therapy mean? | Treatment given before the main treatment | Treatment given after the main treatment | Treatment given alongside radiotherapy | Treatment given only to relieve symptoms | Treatment given to prevent relapse later | It shrinks tumours before surgery or radiotherapy.
+M2#pharmacy-u14-03-q2@2: Why do pharmacists check blood counts before chemotherapy? | To ensure it's safe to give the next cycle | To check for drug interactions with SACT | To decide the dose from the haemoglobin | To confirm the cancer is responding well | To screen for infections before treatment | Low neutrophils or platelets may require delay or dose change.
+M3#pharmacy-u14-03-q3@2: What is the main risk of treating oral SACT as routine? | Errors and toxicity are as serious as with IV chemotherapy | Oral treatment has little toxicity compared with infusions | Tablets are less effective than the same drug given IV | Oral treatment needs blood monitoring only every 6 months | Only IV treatment needs a check against the protocol | Oral SACT needs the same checks as IV treatment.
 
 ## Cytotoxic chemotherapy
 S: Cytotoxic drugs kill rapidly dividing cells, including healthy ones, causing predictable toxicities. Pharmacists help prevent, recognise and manage them.
@@ -111,7 +111,7 @@ SUM: Neutropenic sepsis is an emergency.
 SRC: NICE CG151, Neutropenic sepsis: prevention and management in people with cancer | guidance | 2012 | https://www.nice.org.uk/guidance/cg151
 SRC: MHRA, Drug Safety Update: 5-fluorouracil, capecitabine, tegafur, DPD testing recommended before initiation | guidance | 2020-10 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u14-04-q1@1: Which chemotherapy drug is fatal if given intrathecally? | Vincristine | Methotrexate | Cytarabine | Hydrocortisone | Saline | Vincristine is given only IV, in a mini-bag.
-M2#pharmacy-u14-04-q2@2: What should someone on chemotherapy with a temperature do? | Contact their acute oncology helpline immediately | Take paracetamol and wait | Go to bed | Visit the pharmacy next week | Stop eating | Neutropenic sepsis needs urgent IV antibiotics.
+M2#pharmacy-u14-04-q2@2: What should someone on chemotherapy with a temperature do? | Contact their acute oncology helpline immediately | Take paracetamol and recheck in four hours | Rest at home and drink plenty of fluids | Mention it at their next chemotherapy visit | Ask the community pharmacist for advice | Neutropenic sepsis needs urgent IV antibiotics.
 M2#pharmacy-u14-04-q3@1: Which anthracycline toxicity limits the total lifetime dose? | Cardiotoxicity | Hair loss | Taste change | Constipation | Dry skin | Anthracyclines cause cumulative heart damage.
 
 ## Targeted therapies and immunotherapy
@@ -138,7 +138,7 @@ SUM: Immune-related effects can occur anywhere and at any time.
 SRC: UK Oncology Nursing Society, Acute oncology initial management guidelines | guidance | 2023 | https://www.ukons.org/
 SRC: European Society for Medical Oncology, Management of toxicities from immunotherapy | guidance | 2022 | https://www.esmo.org/
 M1#pharmacy-u14-05-q1@1: Which drug is a TKI? | Imatinib | Pembrolizumab | Rituximab | Trastuzumab | Cyclophosphamide | Imatinib is an oral tyrosine kinase inhibitor.
-M2#pharmacy-u14-05-q2@2: A person on nivolumab develops new diarrhoea. What's right? | Urgent contact with their oncology team | Loperamide and wait | Ignore it as a virus | Stop eating | Double the next dose | Diarrhoea may be immune-related colitis needing steroids.
+M2#pharmacy-u14-05-q2@2: A person on nivolumab develops new diarrhoea. What's right? | Urgent contact with their oncology team | Loperamide and fluids, then wait 48 hours | Treat as a viral gastroenteritis at home | Oral rehydration salts and a light diet | Delay the next dose by a week themselves | Diarrhoea may be immune-related colitis needing steroids.
 M2#pharmacy-u14-05-q3@1: Which herbal product interacts with many TKIs? | St John's wort | Peppermint tea | Chamomile | Ginger biscuits | Honey | St John's wort induces CYP3A4, reducing TKI levels.
 
 ## Supportive care in cancer
@@ -166,7 +166,7 @@ SRC: NICE NG234, Spinal metastases and metastatic spinal cord compression | guid
 SRC: Multinational Association of Supportive Care in Cancer, Antiemetic guidelines | guidance | 2023 | https://mascc.org/
 M1#pharmacy-u14-06-q1@1: Which drug is an NK1 receptor antagonist antiemetic? | Aprepitant | Ondansetron | Metoclopramide | Cyclizine | Haloperidol | Aprepitant prevents acute and delayed CINV.
 M2#pharmacy-u14-06-q2@2: Which symptoms suggest metastatic spinal cord compression? | Back pain with leg weakness and bladder problems | Mild cough with a sore throat for 2 days | Gradual hair thinning after chemotherapy | Dry mouth and altered taste after treatment | Itchy skin over the injection site | MSCC needs urgent imaging and treatment to prevent paralysis.
-M2#pharmacy-u14-06-q3@1: Which side effect is linked to capecitabine? | Hand-foot syndrome | Hearing loss | Orange urine | Weight gain | Hair growth | Capecitabine causes painful redness of palms and soles.
+M2#pharmacy-u14-06-q3@1: Which side effect is linked to capecitabine? | Hand-foot syndrome | Peripheral neuropathy | Cardiotoxicity | Ototoxicity | Haemorrhagic cystitis | Capecitabine causes painful redness of palms and soles.
 
 ## Safe handling of cytotoxic medicines
 S: Cytotoxic medicines can harm staff and others through exposure. Safe handling, preparation, transport and disposal protect everyone, under health and safety law.
@@ -194,7 +194,7 @@ SRC: Health and Safety Executive, Safe handling of cytotoxic drugs in the workpl
 SRC: Department of Health and Social Care, Health Technical Memorandum 07-01: safe and sustainable management of healthcare waste | guidance | 2023 | https://www.england.nhs.uk/
 M1#pharmacy-u14-07-q1@1: What colour lid identifies cytotoxic sharps bins? | Purple | Yellow | Orange | Blue | Black | Purple identifies cytotoxic and cytostatic waste.
 M2#pharmacy-u14-07-q2@2: What advice suits a carer giving oral chemotherapy at home? | Wear gloves or wash hands, don't crush tablets, and store safely | Crush the tablets into food to make swallowing easier | Keep leftover tablets for other family members | Put unused tablets in household waste | No precautions are needed with tablets | Carers need protection from exposure, so they avoid direct contact and return unused tablets.
-M2#pharmacy-u14-07-q3@1: Where should cytotoxic injections be prepared? | In aseptic units using isolators or cabinets | On a ward bench | In the patient's home | In a dispensary without controls | Anywhere convenient | Controlled preparation protects staff and products.
+M2#pharmacy-u14-07-q3@1: Where should cytotoxic injections be prepared? | In aseptic units using isolators or cabinets | On a clean ward bench by trained nurses | In a fume cupboard in the dispensary | In a Grade C cleanroom on an open bench | In the day unit just before administration | Controlled preparation protects staff and products.
 
 ## Immunosuppressants
 S: Immunosuppressants prevent transplant rejection and treat autoimmune disease, but carry risks of infection, cancer and toxicity. Many have narrow therapeutic ranges and major interactions.
@@ -250,7 +250,7 @@ SUM: Pharmacists support adherence and safety.
 SRC: NHS Blood and Transplant, Organ donation and transplantation information | guidance | 2025 | https://www.nhsbt.nhs.uk/
 SRC: NICE TA481, Immunosuppressive therapy for kidney transplant in adults | guidance | 2017 | https://www.nice.org.uk/guidance/ta481
 M1#pharmacy-u14-09-q1@1: What is a typical maintenance immunosuppressive regimen after kidney transplant? | Tacrolimus, mycophenolate and a corticosteroid | Paracetamol, ibuprofen and a laxative | Aspirin and a statin alone | Long-term antibiotics alone | No medicines once the organ settles | Combination immunosuppression prevents rejection with lower doses of each drug.
-M2#pharmacy-u14-09-q2@2: Why should transplant recipients avoid St John's wort? | It reduces immunosuppressant levels, risking rejection | It increases weight | It treats rejection | It's only a food | It has no interactions | St John's wort induces CYP3A4, lowering immunosuppressant levels and risking rejection.
+M2#pharmacy-u14-09-q2@2: Why should transplant recipients avoid St John's wort? | It reduces immunosuppressant levels, risking rejection | It raises immunosuppressant levels, risking toxicity | It causes hypertension with calcineurin inhibitors | It increases the risk of skin cancer after transplant | It causes hyperkalaemia with tacrolimus | St John's wort induces CYP3A4, lowering immunosuppressant levels and risking rejection.
 M2#pharmacy-u14-09-q3@1: Which antiviral prevents cytomegalovirus after transplant? | Valganciclovir | Aciclovir cream | Oseltamivir | Fluconazole | Amoxicillin | Valganciclovir is used for CMV prophylaxis.
 
 ## Biologics in inflammatory disease
@@ -278,6 +278,6 @@ SUM: Biosimilars give similar benefit at lower cost.
 SRC: MHRA, Guidance on the licensing of biosimilar products | guidance | 2022 | https://www.gov.uk/government/publications/guidance-on-the-licensing-of-biosimilar-products
 SRC: British Society for Rheumatology, Guideline on safety of biologic DMARDs | guidance | 2019 | https://www.rheumatology.org.uk/
 M1#pharmacy-u14-10-q1@1: Which drug is a TNF inhibitor? | Adalimumab | Methotrexate | Prednisolone | Allopurinol | Paracetamol | Adalimumab blocks tumour necrosis factor.
-M2#pharmacy-u14-10-q2@2: Why screen for TB before a TNF inhibitor? | TNF inhibitors can reactivate latent TB | To check vaccine status only | It's a cost check | Because TB causes arthritis | It isn't needed | TNF is important in containing latent TB, so blocking it can cause reactivation.
-M2#pharmacy-u14-10-q3@1: Why record the brand of a biologic? | For pharmacovigilance and traceability | For the price only | It isn't needed | Because generics don't exist | For advertising | Brand and batch help link adverse reactions to products.
+M2#pharmacy-u14-10-q2@2: Why screen for TB before a TNF inhibitor? | TNF inhibitors can reactivate latent TB | TNF inhibitors are less effective if TB is present | TB vaccination is needed before starting treatment | TB and TNF inhibitors cause similar side effects | TB screening is a condition of NHS funding only | TNF is important in containing latent TB, so blocking it can cause reactivation.
+M2#pharmacy-u14-10-q3@1: Why record the brand of a biologic? | For pharmacovigilance and traceability | So the cheapest brand is always supplied | Because biosimilars can't be prescribed | So the dose can be adjusted by brand | Because all brands have different doses | Brand and batch help link adverse reactions to products.
 `;

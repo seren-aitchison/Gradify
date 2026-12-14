@@ -55,8 +55,8 @@ SUM: Tiny doses demand rigorous checks.
 SRC: NICE NG195, Neonatal infection: antibiotics for prevention and treatment | guidance | 2024 | https://www.nice.org.uk/guidance/ng195
 SRC: Joint Formulary Committee and RCPCH, BNF for Children: neonates | guidance | 2026 | https://bnfc.nice.org.uk/
 M1#pharmacy-u15-02-q1@1: How long is the neonatal period? | The first 28 days of life | The first year | The first 6 months | The first 7 days only | Until walking | A neonate is a baby in the first 28 days of life.
-M2#pharmacy-u15-02-q2@2: Why do neonates need longer dosing intervals for gentamicin? | Immature kidneys clear it more slowly | They metabolise it faster | It's not used in neonates | To reduce costs | They have no kidneys | Reduced clearance causes accumulation and toxicity.
-M3#pharmacy-u15-02-q3@2: Why are tenfold errors more likely in neonatal care? | Very small doses and volumes make decimal errors easy | Neonates need large doses | Calculations aren't used | Standard concentrations are banned | Neonates don't need weight-based doses | Small volumes and decimals make errors common, so double checks are used.
+M2#pharmacy-u15-02-q2@2: Why do neonates need longer dosing intervals for gentamicin? | Immature kidneys clear it more slowly | Neonates metabolise it more quickly | Neonates absorb it poorly from the gut | Neonates have a smaller volume of distribution | Neonates are less sensitive to ototoxicity | Reduced clearance causes accumulation and toxicity.
+M3#pharmacy-u15-02-q3@2: Why are tenfold errors more likely in neonatal care? | Very small doses and volumes make decimal errors easy | Neonates need larger doses per kg than older children | Neonatal doses are calculated from body surface area | Standard concentrations aren't used in neonatal units | Neonates are weighed only once, at birth | Small volumes and decimals make errors common, so double checks are used.
 
 ## Pregnancy
 S: Medicines in pregnancy can affect the fetus, but untreated illness also causes harm. Pharmacists balance risks using reliable information and support women to make informed choices.
@@ -84,7 +84,7 @@ SRC: UK Teratology Information Service, Best Use of Medicines in Pregnancy (BUMP
 SRC: Joint Formulary Committee, British National Formulary: prescribing in pregnancy | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u15-03-q1@1: Which vitamin should be taken before and in early pregnancy? | Folic acid | Vitamin A | Vitamin K | Vitamin E | Vitamin C | Folic acid before conception and in early pregnancy reduces neural tube defects.
 M2#pharmacy-u15-03-q2@2: Which painkiller is generally preferred in pregnancy? | Paracetamol | Ibuprofen in the third trimester | Codeine long term | Aspirin at high doses | Naproxen | Paracetamol is the preferred analgesic when needed.
-M2#pharmacy-u15-03-q3@1: Why are NSAIDs avoided in the third trimester? | They can affect the fetal kidneys and ductus arteriosus | They have no risks | They improve labour | They're too expensive | They reduce morning sickness | NSAIDs can cause premature closure of the ductus arteriosus.
+M2#pharmacy-u15-03-q3@1: Why are NSAIDs avoided in the third trimester? | They can affect the fetal kidneys and ductus arteriosus | They can cause neural tube defects in the fetus | They can cause gestational diabetes in the mother | They can trigger premature labour and bleeding | They can cause fetal growth to slow in the womb | NSAIDs can cause premature closure of the ductus arteriosus.
 
 ## Breastfeeding
 S: Most medicines are compatible with breastfeeding, and stopping breastfeeding unnecessarily has harms. Pharmacists help mothers continue safely by checking evidence and monitoring infants.
@@ -112,7 +112,7 @@ SRC: Specialist Pharmacy Service, Safety in breastfeeding | guidance | 2026 | ht
 SRC: MHRA, Drug Safety Update: codeine, not to be used by breastfeeding mothers | guidance | 2013-07 | https://www.gov.uk/drug-safety-update
 M1#pharmacy-u15-04-q1@1: Which analgesic is generally compatible with breastfeeding? | Paracetamol | Codeine | High-dose aspirin | Tramadol long term | Dihydrocodeine | Paracetamol passes into milk in small amounts.
 M2#pharmacy-u15-04-q2@2: Which drug property increases transfer into breast milk? | High lipid solubility | High protein binding | Large molecular size | Short half-life | Ionisation | Lipid-soluble drugs cross into milk more readily.
-M2#pharmacy-u15-04-q3@1: What should a mother on a new medicine watch for in her baby? | Drowsiness or poor feeding | Rapid hair growth | Taller height | Better sleep only | Nothing | These may signal drug effects in the infant.
+M2#pharmacy-u15-04-q3@1: What should a mother on a new medicine watch for in her baby? | Drowsiness or poor feeding | Rapid weight gain | A raised temperature | Teething pain | Dry skin or eczema | These may signal drug effects in the infant.
 
 ## Older people
 S: Older people take the most medicines and are most vulnerable to their harms. Age-related changes, multiple conditions and frailty make careful review essential.
@@ -140,7 +140,7 @@ SUM: Use structured tools to review medicines.
 SRC: O'Mahony D et al, STOPP/START criteria for potentially inappropriate prescribing in older people: version 3 | journal | 2023 | https://doi.org/10.1007/s41999-023-00777-y
 SRC: NICE NG56, Multimorbidity: clinical assessment and management | guidance | 2016 | https://www.nice.org.uk/guidance/ng56
 M1#pharmacy-u15-05-q1@1: Which medicine type increases confusion in older people? | Anticholinergics | Emollients | Vitamin D | Paracetamol at normal doses | Saline eye drops | Anticholinergics impair memory and cause confusion.
-M2#pharmacy-u15-05-q2@2: Why may creatinine clearance be preferred to eGFR in older people? | eGFR can overestimate function in low body weight | eGFR is illegal to use | Creatinine clearance is always lower | They're identical | eGFR only applies to children | Cockcroft-Gault accounts for weight and is used for narrow-margin drugs.
+M2#pharmacy-u15-05-q2@2: Why may creatinine clearance be preferred to eGFR in older people? | eGFR can overestimate function in low body weight | eGFR underestimates function in older people | Creatinine clearance is always more accurate | eGFR can't be calculated for people over 80 | eGFR includes body weight, which is unreliable | Cockcroft-Gault accounts for weight and is used for narrow-margin drugs.
 M3#pharmacy-u15-05-q3@2: Which combination raises the risk of falls in older people? | Zopiclone and an antihypertensive | Paracetamol and emollient | Vitamin D and calcium | Saline nasal spray and an eye lubricant | A statin and aspirin | Sedation plus low blood pressure increases falls.
 
 ## Prescribing in renal impairment
@@ -248,8 +248,8 @@ SUM: Frailty changes the balance of benefit and harm.
 SUM: Review and simplify medicines with the person.
 SRC: British Geriatrics Society, Fit for Frailty | guidance | 2014 | https://www.bgs.org.uk/
 SRC: NHS England, Toolkit for general practice in supporting older people living with frailty | guidance | 2017 | https://www.england.nhs.uk/
-M1#pharmacy-u15-09-q1@1: What is frailty? | Reduced physiological reserve making people vulnerable to minor stresses | A normal part of ageing in everyone | A type of cancer | A mental illness only | A broken bone | Frailty is reduced reserve; it's common in older age but not inevitable.
-M2#pharmacy-u15-09-q2@2: What medicines approach suits a person with severe frailty? | Relaxed targets and stopping low-benefit medicines | Intensive targets for everything | Adding medicines for every reading | Never reviewing medicines | Doubling preventive medicines | Benefits of preventive medicines often fall in frailty.
+M1#pharmacy-u15-09-q1@1: What is frailty? | Reduced physiological reserve making people vulnerable to minor stresses | The expected loss of function that happens to everyone after the age of 80 | Living with three or more long-term conditions at the same time | Reduced mobility and strength following a hip fracture or stroke | A loss of muscle mass that is caused by poor nutrition alone | Frailty is reduced reserve; it's common in older age but not inevitable.
+M2#pharmacy-u15-09-q2@2: What medicines approach suits a person with severe frailty? | Relaxed targets and stopping low-benefit medicines | Tight targets for blood pressure and HbA1c | Adding a medicine for each new abnormal reading | Continuing every medicine to avoid any risk | Increasing preventive medicines to reduce events | Benefits of preventive medicines often fall in frailty.
 M3#pharmacy-u15-09-q3@1: Which tool lists medicines to consider stopping in frail older people? | STOPPFrail | CHA2DS2-VASc | FeverPAIN | Wells score | QRISK3 | STOPPFrail identifies potentially inappropriate medicines near end of life.
 
 ## People with learning disabilities
@@ -277,8 +277,8 @@ SUM: STOMP reduces inappropriate psychotropic use.
 SRC: NHS England, STOMP: stopping over-medication of people with a learning disability, autism or both | guidance | 2016 | https://www.england.nhs.uk/learning-disabilities/improving-health/stomp/
 SRC: King's College London, LeDeR: learning from lives and deaths of people with a learning disability and autistic people | report | 2024 | https://www.kcl.ac.uk/research/leder
 M1#pharmacy-u15-10-q1@1: Which Act requires reasonable adjustments? | Equality Act 2010 | Medicines Act 1968 | Misuse of Drugs Act 1971 | Health Act 2006 | Poisons Act 1972 | The Equality Act 2010 requires reasonable adjustments.
-M2#pharmacy-u15-10-q2@2: What does STOMP aim to reduce? | Inappropriate use of psychotropic medicines | Use of all medicines | Vaccination | Physical health checks | Use of easy-read information | Psychotropics are often used for behaviour without a mental illness.
-M2#pharmacy-u15-10-q3@1: Which adjustment helps someone with a learning disability understand their medicines? | Easy-read information with pictures | Speaking faster | Using medical jargon | Shorter appointments | Written information only | Accessible formats improve understanding.
+M2#pharmacy-u15-10-q2@2: What does STOMP aim to reduce? | Inappropriate use of psychotropic medicines | Use of positive behaviour support plans | Uptake of annual health checks | Use of easy-read information materials | Use of antiepileptic medicines in epilepsy | Psychotropics are often used for behaviour without a mental illness.
+M2#pharmacy-u15-10-q3@1: Which adjustment helps someone with a learning disability understand their medicines? | Easy-read information with pictures | Detailed written leaflets to take away | A full explanation using correct terms | Speaking only to the support worker | Shorter appointments to keep focus | Accessible formats improve understanding.
 
 ## Swallowing difficulties and covert administration
 S: Many people struggle to swallow tablets, and some lack capacity to agree to medicines. Pharmacists advise on safe alternatives and on the legal and practical rules for covert administration.
@@ -305,7 +305,7 @@ SUM: Covert administration has strict legal and practical requirements.
 SRC: NICE SC1, Managing medicines in care homes | guidance | 2014 | https://www.nice.org.uk/guidance/sc1
 SRC: NEWT Guidelines, Guidance for the administration of medication to patients with enteral feeding tubes or swallowing difficulties | secondary | 2026 | https://www.newtguidelines.com/
 M1#pharmacy-u15-11-q1@1: What is dysphagia? | Difficulty swallowing | Difficulty speaking | Indigestion | Low mood | Poor eyesight | Dysphagia affects swallowing medicines and food.
-M2#pharmacy-u15-11-q2@2: What must happen before covert administration? | A capacity assessment and best interests decision | A pharmacist's signature only | Nothing; carers decide | A court order every time | The person's written agreement | The Mental Capacity Act sets the process.
+M2#pharmacy-u15-11-q2@2: What must happen before covert administration? | A capacity assessment and best interests decision | A pharmacist's signature on the care plan only | Agreement from the family on the person's behalf | A Court of Protection order in every case | The care home manager's written authorisation | The Mental Capacity Act sets the process.
 M2#pharmacy-u15-11-q3@1: Which formulation should usually not be crushed? | Modified-release tablets | Plain paracetamol tablets | Dispersible aspirin | Effervescent tablets | Licensed liquids | Crushing destroys the release mechanism and can deliver the whole dose at once.
 
 ## Care homes
@@ -333,7 +333,7 @@ SUM: Care home residents are vulnerable to medication errors.
 SUM: Pharmacists strengthen systems and reviews.
 SRC: NICE SC1, Managing medicines in care homes | guidance | 2014 | https://www.nice.org.uk/guidance/sc1
 SRC: Barber ND et al, Care homes' use of medicines study (CHUMS) | journal | 2009 | https://doi.org/10.1136/qshc.2009.034231
-M1#pharmacy-u15-12-q1@1: What does a MAR chart record? | Each dose given, refused or omitted | The pharmacy's profits | Staff rotas | Visitor times | Residents' diets | The MAR is the administration record for each dose given, refused or omitted.
-M2#pharmacy-u15-12-q2@2: What is required for a care home to keep homely remedies? | A written protocol agreed with a GP or pharmacist | Nothing | A controlled drugs licence | A wholesale licence | A court order | Protocols define which products, doses and when to refer.
-M3#pharmacy-u15-12-q3@2: What should happen when a resident returns from hospital? | Medicines reconciliation against the discharge information and MAR | Restart all previous medicines automatically | Wait for the next monthly cycle | Stop all medicines | Rely on memory | Transfers cause discrepancies that reconciliation catches.
+M1#pharmacy-u15-12-q1@1: What does a MAR chart record? | Each dose given, refused or omitted | Each medicine ordered from the pharmacy | The stock of medicines held in the home | The times residents choose to get up | Each change to the resident's care plan | The MAR is the administration record for each dose given, refused or omitted.
+M2#pharmacy-u15-12-q2@2: What is required for a care home to keep homely remedies? | A written protocol agreed with a GP or pharmacist | A separate homely remedies licence from the CQC | A prescription for each resident, renewed monthly | A controlled drugs register for the remedies | Agreement from each resident's next of kin | Protocols define which products, doses and when to refer.
+M3#pharmacy-u15-12-q3@2: What should happen when a resident returns from hospital? | Medicines reconciliation against the discharge information and MAR | Restart all of the resident's previous medicines automatically | Wait for the next monthly cycle to update the MAR chart | Use only the medicines sent with the resident from hospital | Ask the resident which medicines they were given in hospital | Transfers cause discrepancies that reconciliation catches.
 `;

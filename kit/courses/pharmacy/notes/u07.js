@@ -65,8 +65,8 @@ SUM: NICE steps choose drugs by age, ethnicity and diabetes.
 SUM: Each class has specific adverse effects and monitoring.
 SRC: NICE NG136, Hypertension in adults: diagnosis and management | guidance | 2023 | https://www.nice.org.uk/guidance/ng136
 SRC: Joint Formulary Committee, British National Formulary: hypertension | guidance | 2026 | https://bnf.nice.org.uk/
-M2#pharmacy-u07-02-q1@1: What is NICE's first step for a 62-year-old woman with hypertension and no diabetes? | A calcium channel blocker | An ACE inhibitor | A beta-blocker | A loop diuretic | Spironolactone | A CCB is first line at 55 and over without type 2 diabetes.
-M2#pharmacy-u07-02-q2@2: Which check is needed after starting an ACE inhibitor? | Renal function and potassium | Liver function only | INR | Thyroid function | Blood glucose only | ACE inhibitors can cause AKI and hyperkalaemia.
+M2#pharmacy-u07-02-q1@1: What is NICE's first step for a 62-year-old woman with hypertension and no diabetes? | A calcium channel blocker | An ACE inhibitor | An angiotensin II blocker | A thiazide-like diuretic | A beta-blocker | A CCB is first line at 55 and over without type 2 diabetes.
+M2#pharmacy-u07-02-q2@2: Which check is needed after starting an ACE inhibitor? | Renal function and potassium | Liver function and bilirubin | INR and full blood count | Thyroid function tests | Fasting glucose and HbA1c | ACE inhibitors can cause AKI and hyperkalaemia.
 M3#pharmacy-u07-02-q3@2: Someone on amlodipine develops ankle swelling. A diuretic is suggested. What's best? | Review the amlodipine first | Add the diuretic straight away | Double the amlodipine | Add a second CCB | Add a potassium supplement | CCB oedema doesn't respond well to diuretics; adding one risks a prescribing cascade.
 Q: What is first-line antihypertensive for someone with type 2 diabetes? | An ACE inhibitor or an angiotensin receptor blocker (ARB).
 Q: What is first-line antihypertensive for a person of Black African family origin without diabetes? | A calcium channel blocker.
@@ -141,8 +141,8 @@ SUM: Explain risk in absolute terms to support decisions.
 SRC: NICE NG238, Cardiovascular disease: risk assessment and reduction | guidance | 2023 | https://www.nice.org.uk/guidance/ng238
 SRC: Hippisley-Cox J and others, Development and validation of QRISK3, BMJ 357: j2099 | primary | 2017
 M1#pharmacy-u07-04-q1@2: Which group shouldn't have QRISK3 used to decide on statins? | People who have had a stroke | People aged 50 | People who smoke | People with high blood pressure | People with a family history | Established cardiovascular disease means secondary prevention.
-M2#pharmacy-u07-04-q2@1: What does QRISK3 estimate? | 10-year risk of heart attack or stroke | Lifetime risk of cancer | Current blood pressure | Risk of diabetes next year | Cholesterol level | It estimates 10-year cardiovascular risk.
-M2#pharmacy-u07-04-q3@2: Which explanation of statin benefit is clearest? | "Of 100 people like you, about 3 or 4 fewer will have a heart attack or stroke" | "It cuts your risk by a third" | "It's very effective" | "Everyone should take one" | "It removes your risk" | Absolute numbers help people weigh benefits.
+M2#pharmacy-u07-04-q2@1: What does QRISK3 estimate? | 10-year risk of heart attack or stroke | Lifetime risk of cardiovascular death | 10-year risk of developing diabetes | 5-year risk of heart failure admission | Current level of arterial stiffness | It estimates 10-year cardiovascular risk.
+M2#pharmacy-u07-04-q3@2: Which explanation of statin benefit is clearest? | "Of 100 people like you, about 3 or 4 fewer will have a heart attack or stroke" | "Taking it cuts your risk of a heart attack or stroke by about a third overall" | "It's a very effective medicine that most people like you take without problems" | "Your cholesterol will fall by about 40%, so your heart will be much healthier" | "It removes most of your risk of a heart attack or stroke over the next ten years" | Absolute numbers help people weigh benefits.
 Q: Name five factors included in QRISK3. | Age, sex, ethnicity, smoking, blood pressure, cholesterol ratio, BMI, diabetes, family history and kidney disease, among others.
 Q: Why isn't QRISK3 used for someone with eGFR below 60? | People with CKD are managed directly rather than by a risk score.
 Q: In which groups may QRISK3 underestimate risk? | Some groups, such as people with HIV or on antipsychotics; use clinical judgement.
@@ -215,7 +215,7 @@ SUM: DAPT for up to 12 months, then lifelong aspirin and secondary prevention.
 SRC: NICE NG185, Acute coronary syndromes | guidance | 2020 | https://www.nice.org.uk/guidance/ng185
 SRC: Joint Formulary Committee, British National Formulary: acute coronary syndromes | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u07-06-q1@1: What should someone with crushing chest pain do? | Call 999 | Book a GP appointment | Take an antacid | Rest at home overnight | Visit the pharmacy next day | A suspected heart attack is an emergency: call 999 for urgent assessment and reperfusion.
-M2#pharmacy-u07-06-q2@2: How long is DAPT usually continued after ACS? | Up to 12 months | 1 week | Lifelong | 3 days | 5 years | NICE recommends DAPT for up to 12 months in most people.
+M2#pharmacy-u07-06-q2@2: How long is DAPT usually continued after ACS? | Up to 12 months | Up to 1 month | Lifelong | Up to 3 months | Up to 5 years | NICE recommends DAPT for up to 12 months in most people.
 M3#pharmacy-u07-06-q3@2: A person on clopidogrel needs a PPI. Which is the best choice? | Lansoprazole | Omeprazole | Esomeprazole | Either omeprazole or esomeprazole | None can be used | Omeprazole and esomeprazole reduce clopidogrel activation via CYP2C19.
 Q: Which conditions make up acute coronary syndromes? | Unstable angina and heart attacks (NSTEMI and STEMI).
 Q: What is a STEMI? | An ST-elevation heart attack with complete coronary occlusion, needing urgent reperfusion.
@@ -293,7 +293,7 @@ SRC: NICE NG106, Chronic heart failure in adults: diagnosis and management | gui
 SRC: NICE TA679, Dapagliflozin for treating chronic heart failure with reduced ejection fraction | guidance | 2021 | https://www.nice.org.uk/guidance/ta679
 M2#pharmacy-u07-08-q1@1: Which drug relieves breathlessness in heart failure but doesn't improve survival? | Furosemide | Bisoprolol | Ramipril | Spironolactone | Dapagliflozin | Loop diuretics relieve fluid congestion and breathlessness but, unlike the others, don't improve survival.
 M2#pharmacy-u07-08-q2@2: Which combination needs close potassium monitoring? | Ramipril with spironolactone | Furosemide with paracetamol | Bisoprolol with atorvastatin | Aspirin with lansoprazole | Dapagliflozin with metformin | ACE inhibitors and MRAs both raise potassium.
-M3#pharmacy-u07-08-q3@1: Someone with heart failure gains 2.5 kg in three days. What should they do? | Contact their heart failure team or GP promptly | Stop all their medicines | Drink more fluid | Wait for their annual review | Take extra salt | Rapid weight gain suggests fluid retention needing review.
+M3#pharmacy-u07-08-q3@1: Someone with heart failure gains 2.5 kg in three days. What should they do? | Contact their heart failure team or GP promptly | Stop their diuretic until the weight settles | Drink more fluid to flush out the extra weight | Wait and mention it at their annual review | Halve their salt intake and reweigh in a week | Rapid weight gain suggests fluid retention needing review.
 Q: What ejection fraction defines HFrEF? | A left ventricular ejection fraction of 40% or less.
 Q: What are the first-line drugs for HFrEF? | An ACE inhibitor (or ARB) and a beta-blocker licensed for heart failure.
 Q: Which beta-blockers are licensed for heart failure? | Bisoprolol, carvedilol and nebivolol.
@@ -368,8 +368,8 @@ SUM: Antiarrhythmics are grouped by mechanism and can cause proarrhythmia.
 SUM: Amiodarone has wide-ranging toxicity and interactions needing monitoring.
 SRC: Joint Formulary Committee, British National Formulary: amiodarone | guidance | 2026 | https://bnf.nice.org.uk/
 SRC: NICE NG196, Atrial fibrillation: rhythm control | guidance | 2021 | https://www.nice.org.uk/guidance/ng196
-M2#pharmacy-u07-10-q1@1: Which monitoring is needed for amiodarone? | Thyroid and liver function every 6 months | INR weekly | Lithium levels | Blood glucose daily | Bone density yearly | Amiodarone affects the thyroid and liver.
-M2#pharmacy-u07-10-q2@2: Amiodarone is started in someone on warfarin. What's expected? | The INR rises, so monitor and reduce warfarin | The INR falls sharply | No interaction | Warfarin must be stopped | Amiodarone becomes inactive | Amiodarone inhibits warfarin metabolism, raising the INR for weeks to months: monitor and reduce warfarin.
+M2#pharmacy-u07-10-q1@1: Which monitoring is needed for amiodarone? | Thyroid and liver function every 6 months | INR every week for the first month | Plasma amiodarone levels each month | Fasting glucose and HbA1c yearly | Bone density scan every two years | Amiodarone affects the thyroid and liver.
+M2#pharmacy-u07-10-q2@2: Amiodarone is started in someone on warfarin. What's expected? | The INR rises, so monitor and reduce warfarin | The INR falls, so the warfarin dose must rise | No interaction, so no extra monitoring is needed | Warfarin must be stopped and switched to a DOAC | The INR is unaffected, but bleeding risk falls | Amiodarone inhibits warfarin metabolism, raising the INR for weeks to months: monitor and reduce warfarin.
 M3#pharmacy-u07-10-q3@1: Which antiarrhythmic should be avoided in someone with a previous heart attack? | Flecainide | Bisoprolol | Digoxin | Amiodarone under specialist care | Diltiazem in rate control | Class Ic drugs increase mortality in structural heart disease.
 Q: What is proarrhythmia? | An arrhythmia caused or worsened by an antiarrhythmic drug.
 Q: What does the Vaughan Williams classification group? | Antiarrhythmic drugs by their main mechanism, in classes I to IV.
@@ -407,7 +407,7 @@ SRC: NICE NG158, Venous thromboembolic diseases: diagnosis, management and throm
 SRC: NICE NG89, Venous thromboembolism in over 16s: reducing the risk of hospital-acquired DVT or PE | guidance | 2019 | https://www.nice.org.uk/guidance/ng89
 M1#pharmacy-u07-11-q1@1: What is the minimum usual anticoagulation for a provoked DVT? | 3 months | 1 week | 2 weeks | Lifelong | 10 years | NICE NG158 recommends at least 3 months of anticoagulation, then review.
 M2#pharmacy-u07-11-q2@2: Which is first-line treatment for most people with VTE? | Apixaban or rivaroxaban | Aspirin | Clopidogrel | Ibuprofen | Unfractionated heparin long term | NICE NG158 recommends a DOAC (apixaban or rivaroxaban) first line for most people.
-M2#pharmacy-u07-11-q3@1: What must happen for everyone admitted to hospital? | VTE and bleeding risk assessment | Routine LMWH for all | Routine warfarin | A chest X-ray | Leg ultrasound | NICE NG89 requires risk assessment on admission.
+M2#pharmacy-u07-11-q3@1: What must happen for everyone admitted to hospital? | VTE and bleeding risk assessment | Prophylactic LMWH for every patient | A routine D-dimer on admission | Anti-embolism stockings for all | A leg ultrasound for those over 60 | NICE NG89 requires risk assessment on admission.
 Q: What is a deep vein thrombosis? | A clot in a deep vein, usually of the leg.
 Q: What is a pulmonary embolism? | A clot blocking a pulmonary artery, often from a DVT.
 Q: Which tools assess suspected DVT or PE? | The Wells score, D-dimer and imaging.
@@ -481,7 +481,7 @@ SRC: Joint Formulary Committee, British National Formulary: warfarin | guidance 
 SRC: Keeling D and others, Guidelines on oral anticoagulation with warfarin, British Journal of Haematology 154: 311–324 | guidance | 2011
 M1#pharmacy-u07-13-q1@1: What is the usual target INR for VTE treatment? | 2.5 | 1.0 | 3.5 | 5.0 | 1.5 | Most indications target 2.5 (range 2.0 to 3.0).
 M2#pharmacy-u07-13-q2@2: What dietary advice is right for warfarin? | Keep vitamin K intake consistent | Avoid all green vegetables | Eat as many greens as possible | Avoid all fruit | Drink cranberry juice daily | Keeping vitamin K intake consistent keeps the INR stable; cutting greens out isn't needed.
-M3#pharmacy-u07-13-q3@2: Someone on warfarin starts St John's wort. What's the likely effect? | The INR falls as warfarin metabolism is induced | The INR rises sharply | No change | Warfarin becomes toxic immediately | St John's wort replaces warfarin | St John's wort induces enzymes, reducing warfarin's effect.
+M3#pharmacy-u07-13-q3@2: Someone on warfarin starts St John's wort. What's the likely effect? | The INR falls as warfarin metabolism is induced | The INR rises as warfarin metabolism is inhibited | No change, as herbal remedies don't interact | The INR rises because of extra vitamin K intake | Bleeding risk rises without any change in INR | St John's wort induces enzymes, reducing warfarin's effect.
 Q: What does the INR measure? | How long blood takes to clot, used to monitor warfarin.
 Q: Which warfarin indications may target a higher INR? | Some, such as recurrent VTE on warfarin or some mechanical valves, as specialists advise.
 Q: What colour is a 5 mg warfarin tablet? | Pink.
@@ -518,8 +518,8 @@ SUM: They're unsuitable for mechanical valves and some other conditions.
 SRC: MHRA, Drug Safety Update: direct-acting oral anticoagulants, increased risk of recurrent thrombotic events in antiphospholipid syndrome | guidance | 2019-06 | https://www.gov.uk/drug-safety-update
 SRC: Joint Formulary Committee, British National Formulary: apixaban | guidance | 2026 | https://bnf.nice.org.uk/
 M1#pharmacy-u07-14-q1@1: Which DOAC is taken with food at treatment doses? | Rivaroxaban | Apixaban | Dabigatran | Edoxaban | None of them | Rivaroxaban's absorption at higher doses is improved by food.
-M2#pharmacy-u07-14-q2@2: Why is adherence especially important with DOACs? | Their short half-lives mean protection is lost quickly | They need weekly injections | Missed doses cause toxicity | They're only taken monthly | They work for weeks after stopping | Missing doses quickly removes anticoagulant effect.
-M3#pharmacy-u07-14-q3@2: A person with a mechanical mitral valve asks about switching to apixaban. What's right? | DOACs aren't suitable for mechanical valves | Switch them straight away | Switch if they prefer | Switch at half the dose | Add apixaban to warfarin | Warfarin remains the anticoagulant for mechanical valves.
+M2#pharmacy-u07-14-q2@2: Why is adherence especially important with DOACs? | Their short half-lives mean protection is lost quickly | Their long half-lives make missed doses build up | Missed doses cause rebound bleeding the next day | They need regular INR checks to adjust the dose | They keep working for weeks after the last dose | Missing doses quickly removes anticoagulant effect.
+M3#pharmacy-u07-14-q3@2: A person with a mechanical mitral valve asks about switching to apixaban. What's right? | DOACs aren't suitable for mechanical valves | Switch straight away at the standard dose | Switch if the patient prefers fewer blood tests | Switch at a reduced dose to limit bleeding | Switch, as long as the INR has been stable | Warfarin remains the anticoagulant for mechanical valves.
 Q: Which factors determine a DOAC dose? | Indication, renal function (CrCl), age and weight, against the SPC criteria.
 Q: Which blood tests are checked for people on DOACs? | Renal function, full blood count and liver function at baseline and regularly.
 Q: Who needs more frequent DOAC monitoring? | Older people and those with renal impairment.
@@ -595,7 +595,7 @@ SUM: Stroke is an emergency; time to treatment matters.
 SUM: Secondary prevention includes antiplatelets or anticoagulants, statins and BP control.
 SRC: NICE NG128, Stroke and transient ischaemic attack in over 16s | guidance | 2019 | https://www.nice.org.uk/guidance/ng128
 SRC: Intercollegiate Stroke Working Party, National clinical guideline for stroke for the UK and Ireland | guidance | 2023 | https://www.strokeguideline.org/
-M1#pharmacy-u07-16-q1@1: What does the "T" in FAST stand for? | Time to call 999 | Temperature | Tablets | Tiredness | Tingling | Time: call 999 at once, because the speed of treatment decides how much brain can be saved.
+M1#pharmacy-u07-16-q1@1: What does the "T" in FAST stand for? | Time to call 999 | Temperature check | Test blood glucose | Tingling in limbs | Treat with aspirin | Time: call 999 at once, because the speed of treatment decides how much brain can be saved.
 M2#pharmacy-u07-16-q2@2: What's the usual long-term antiplatelet after an ischaemic stroke? | Clopidogrel | Ticagrelor | Prasugrel | No antiplatelet | Aspirin plus warfarin | NICE NG128 recommends clopidogrel first for long-term prevention after ischaemic stroke.
 M2#pharmacy-u07-16-q3@1: How soon should someone with a suspected TIA be assessed by a specialist? | Within 24 hours | Within 4 weeks | Within 3 months | Only if it recurs | At their next GP review | NICE NG128 recommends specialist assessment within 24 hours.
 Q: What is a TIA? | Stroke-like symptoms that resolve within 24 hours, signalling high stroke risk.
@@ -633,7 +633,7 @@ SUM: PAD needs full cardiovascular risk reduction.
 SUM: Rest pain, ulcers or gangrene need urgent referral.
 SRC: NICE CG147, Peripheral arterial disease: diagnosis and management | guidance | 2020 | https://www.nice.org.uk/guidance/cg147
 SRC: Joint Formulary Committee, British National Formulary: naftidrofuryl | guidance | 2026 | https://bnf.nice.org.uk/
-M1#pharmacy-u07-17-q1@1: What is intermittent claudication? | Leg pain on walking, relieved by rest | Pain only at night in bed | Chest pain on exertion | Numbness from diabetes | Muscle cramps after statins | It reflects reduced blood flow to the leg muscles during exercise.
+M1#pharmacy-u07-17-q1@1: What is intermittent claudication? | Leg pain on walking, relieved by rest | Leg pain at night, relieved by walking | Chest pain on exertion, relieved by rest | Burning feet from diabetic neuropathy | Muscle aches all over after statins | It reflects reduced blood flow to the leg muscles during exercise.
 M2#pharmacy-u07-17-q2@2: A person with PAD develops pain at rest and a toe ulcer. What's needed? | Urgent vascular referral | A stronger analgesic only | Exercise programme | Routine review in 6 months | Topical antibiotic only | These suggest chronic limb-threatening ischaemia.
 M2#pharmacy-u07-17-q3@1: Which intervention has most impact on PAD progression? | Stopping smoking | Taking vitamin E | Wearing compression stockings | Avoiding walking | Taking aspirin and warfarin together | Smoking cessation is the key modifiable factor.
 Q: What is chronic limb-threatening ischaemia? | Severe PAD with rest pain, ulcers or gangrene, needing urgent referral.
