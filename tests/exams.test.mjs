@@ -4,6 +4,7 @@ import { readFile } from "node:fs/promises";
 import { timetableRows, specPapers, PLANS } from "../scripts/exams/aqa-exams.mjs";
 import * as edexcel from "../scripts/exams/edexcel-exams.mjs";
 import * as ocr from "../scripts/exams/ocr-exams.mjs";
+import * as eduqas from "../scripts/exams/eduqas-exams.mjs";
 
 const data = JSON.parse(await readFile(new URL("../data/exams/aqa-2027.json", import.meta.url), "utf8")).plans;
 
@@ -137,6 +138,51 @@ test("every OCR plan has each paper's date, length, marks and weighting, adding 
 
 test("the study plan pages show the OCR exams and link both sources", async () => {
   for (const [plan, e] of Object.entries(oc)) {
+    const html = await readFile(new URL(`../study-plan/${plan}/index.html`, import.meta.url), "utf8");
+    assert.ok(html.includes(`<h3>If you sit ${e.qualification}</h3>`), `${plan}: ${e.qualification}`);
+    for (const s of e.sources) assert.ok(html.includes(`href="${s.url}"`), `${plan}: links ${s.url}`);
+  }
+});
+
+// ---------- WJEC Eduqas ----------
+const eq = JSON.parse(await readFile(new URL("../data/exams/eduqas-2027.json", import.meta.url), "utf8")).plans;
+
+test("Eduqas timetable rows: components by code, a Higher paper beside its Foundation one as one paper", () => {
+  const grid = [
+    { code: "C300UA0-1", duration: "2h 15m", day: 14, month: "May", session: "am" },
+    { code: "C300U10-1", duration: "2h 15m", day: 14, month: "May", session: "am" },
+    { code: "C300U20-1", duration: "2h 15m", day: 27, month: "May", session: "am" },
+    { code: "A400U20-1", duration: "2h", day: 14, month: "June", session: "pm" },
+    { code: "A400U10-1", duration: "2h", day: 7, month: "June", session: "pm" },
+  ];
+  assert.deepEqual(eduqas.timetableRows(grid, "C300"), [
+    { code: "C300U10-1", codes: ["C300U10-1", "C300UA0-1"], name: "Component 1 (Foundation or Higher tier)", duration: "2h 15m", date: "2027-05-14", session: "am" },
+    { code: "C300U20-1", name: "Component 2", duration: "2h 15m", date: "2027-05-27", session: "am" },
+  ]);
+  assert.deepEqual(eduqas.timetableRows(grid, "A400").map((r) => [r.code, r.date]), [["A400U10-1", "2027-06-07"], ["A400U20-1", "2027-06-14"]]);
+});
+
+test("Eduqas spec papers: each component's weighting in order, with its marks only where printed beside it", () => {
+  const raw = "Component 1: Physical\nWritten examination\n: 2 hours 30 minutes (120 marks)\n40% of qualification\nSection A: short answer questions – 15 marks\nComponent 2\nWritten examination: 2 hours\n33⅓ % of qualification\n100 marks\nComponent 3\n20% of qualification\nCandidates discuss a problem.\nLater: 40% of qualification\n";
+  assert.deepEqual(eduqas.specPapers(raw, 3), [{ weight: "40", marks: 120 }, { weight: "33⅓", marks: 100 }, { weight: "20", marks: null }]);
+});
+
+test("every Eduqas plan has each paper's date, length and weighting, adding to 100%, and two linked Eduqas sources", () => {
+  assert.deepEqual(Object.keys(eq).sort(), Object.keys(eduqas.PLANS).sort());
+  for (const [plan, e] of Object.entries(eq)) {
+    assert.ok(e.papers.length >= 2, plan);
+    for (const p of e.papers) {
+      if (!p.nea) { assert.match(p.date, /^2027-0[56]-\d{2}$/, plan); assert.match(p.session, /^(am|pm)$/); assert.match(p.duration, /^\d+h( \d+m)?$|^\d+m$/); }
+      assert.ok(p.weight, `${plan} ${p.code}`);
+    }
+    const total = e.papers.reduce((s, p) => s + Number(String(p.weight).replace("⅓", ".3333")), 0);
+    assert.ok(Math.abs(total - 100) < 0.01, `${plan}: weightings add to ${total}`);
+    assert.equal(e.sources.length, 2); for (const s of e.sources) assert.match(s.url, /^https:\/\/www\.eduqas\.co\.uk\/media\//);
+  }
+});
+
+test("the study plan pages show the Eduqas exams and link both sources", async () => {
+  for (const [plan, e] of Object.entries(eq)) {
     const html = await readFile(new URL(`../study-plan/${plan}/index.html`, import.meta.url), "utf8");
     assert.ok(html.includes(`<h3>If you sit ${e.qualification}</h3>`), `${plan}: ${e.qualification}`);
     for (const s of e.sources) assert.ok(html.includes(`href="${s.url}"`), `${plan}: links ${s.url}`);

@@ -283,13 +283,13 @@ const TIPS = {
 const familyOf = (slug) => Object.keys(FAMILY).find((k) => FAMILY[k].includes(slug)) || "general";
 
 // June 2027 exams for the study plans that have them, by board: AQA (data/exams/aqa-2027.json, scripts/exams/aqa-exams.mjs)
-// Pearson Edexcel (data/exams/edexcel-2027.json, scripts/exams/edexcel-exams.mjs) and OCR (data/exams/ocr-2027.json,
-// scripts/exams/ocr-exams.mjs). Dates from each board's final
+// Pearson Edexcel (data/exams/edexcel-2027.json, scripts/exams/edexcel-exams.mjs), OCR (data/exams/ocr-2027.json,
+// scripts/exams/ocr-exams.mjs) and WJEC Eduqas (data/exams/eduqas-2027.json, scripts/exams/eduqas-exams.mjs). Dates from each board's final
 // timetable, marks and weightings from its specification, each source linked on the page.
 const examData = (f) => JSON.parse(readFileSync(new URL(`data/exams/${f}`, root), "utf8")).plans;
-const AQA_EXAMS = examData("aqa-2027.json"), EDEXCEL_EXAMS = examData("edexcel-2027.json"), OCR_EXAMS = examData("ocr-2027.json");
-const examsFor = (key) => [AQA_EXAMS[key], ...(EDEXCEL_EXAMS[key] || []), OCR_EXAMS[key]].filter(Boolean);
-const BOARD_PAGE = { AQA: "AQA's dates and timetables", "Pearson Edexcel": "Pearson's exam timetables", OCR: "OCR's key dates and timetables" };
+const AQA_EXAMS = examData("aqa-2027.json"), EDEXCEL_EXAMS = examData("edexcel-2027.json"), OCR_EXAMS = examData("ocr-2027.json"), EDUQAS_EXAMS = examData("eduqas-2027.json");
+const examsFor = (key) => [AQA_EXAMS[key], ...(EDEXCEL_EXAMS[key] || []), OCR_EXAMS[key], EDUQAS_EXAMS[key]].filter(Boolean);
+const BOARD_PAGE = { AQA: "AQA's dates and timetables", "Pearson Edexcel": "Pearson's exam timetables", OCR: "OCR's key dates and timetables", "WJEC Eduqas": "Eduqas's key dates and timetables" };
 const longDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 function examTable(e) {
   // one row per paper: tiers (1F, 1H) and a choice of programming language (1A, 1B …) sit on the same date
