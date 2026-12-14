@@ -84,4 +84,63 @@ export const GUIDE_MORE = {
     { h: "A worked example: planning a 6-mark answer", html: `<p><b>Explain how blood glucose concentration returns to normal after a meal. (6 marks)</b></p><p><b>The 60-second plan:</b> glucose absorbed → blood glucose rises → pancreas detects it → releases insulin → liver and muscle cells take up glucose → liver stores it as glycogen → concentration falls → negative feedback.</p><p><b>A strong answer:</b> <i>After a meal, glucose is absorbed from the small intestine into the blood, so the blood glucose concentration rises. The pancreas detects the rise and releases insulin into the blood. Insulin causes cells, especially in the liver and muscles, to take up glucose from the blood. In the liver, the glucose is converted to glycogen and stored. As a result the blood glucose concentration falls back towards normal, and as it does, less insulin is released. This is negative feedback.</i></p><p><b>A weaker answer:</b> <i>Insulin is a hormone made by the pancreas. Glucagon raises blood glucose. Diabetes is when you can't control blood sugar.</i> Every sentence is true, but none is linked to the next, glucagon doesn't answer this question, and the key steps are missing: on a typical levels mark scheme it stays in the lowest level.</p>`,
       test: ["Your answer mentions insulin and glycogen but never says what makes the pancreas release insulin. What's missing?", "The first link in the chain: the pancreas detects the rise in blood glucose. Without it the explanation starts halfway through."] },
   ] },
+
+  // ---------- batch 2 ----------
+  "active-recall-vs-rereading": { updated: D, sections: [
+    { h: "The study behind it", html: `<p>In Roediger and Karpicke's 2006 study in <i>Psychological Science</i>, students read short prose passages and then either read them again or practised writing down everything they could remember. Tested five minutes later, the rereaders did slightly better. Tested two days or a week later, the students who had practised recall remembered more, even though the rereaders had predicted they would do better. In a 2009 survey by Karpicke, Butler and Roediger, rereading was the study strategy students reported most often, and few said they tested themselves.</p>` },
+    { h: "A worked example: one page of notes, switched", html: `<p>Notes on the causes of the First World War say: long-term causes were militarism, alliances, imperialism and nationalism (MAIN); the trigger was the assassination of Archduke Franz Ferdinand in Sarajevo on 28 June 1914. Instead of reading that again, turn it into questions:</p><ol>
+      <li>Which four long-term causes does MAIN stand for?</li>
+      <li>What event triggered the war, and when?</li>
+      <li>How did the alliance system turn a regional crisis into a European war?</li>
+      <li>Which cause would you argue mattered most, and why?</li>
+    </ol><p>The first two check facts; the last two make you use them, which is what an essay asks. Answer all four from memory, then check the notes.</p>`,
+      test: ["You read your notes twice and score 9 out of 10 on a quiz straight afterwards. Why might that overstate what you'll remember next week?", "Straight after reading, familiarity props up your score: in the 2006 study rereading even came out ahead at five minutes. Test yourself again in a few days for an honest measure."] },
+  ] },
+  "blurting-method": { updated: D, sections: [
+    { h: "A worked example: blurting the cardiac cycle", html: `<p><b>Written from memory (10 minutes):</b> the atria contract and push blood into the ventricles; the ventricles contract and blood leaves through the arteries; valves stop blood flowing backwards; the heart relaxes and fills again.</p><p><b>Added in another colour after checking the notes:</b></p><ul>
+      <li>The atrioventricular valves close when the ventricles contract (the first heart sound).</li>
+      <li>The semilunar valves open when pressure in the ventricles rises above pressure in the arteries, and close as it falls (the second sound).</li>
+      <li>Diastole: the whole heart relaxes and the atria fill from the veins.</li>
+      <li>At 75 beats a minute, one cycle lasts 0.8 seconds.</li>
+    </ul><p>The outline was right; the detail an exam asks for (which valves, and why they open and close) was missing. Those four coloured lines become four flashcards, and the topic gets blurted again in three days.</p>` },
+    { h: "Is there research on blurting?", html: `<p>Not under that name. Blurting is what researchers call free recall: writing down everything you remember without prompts. It was the practice format in Roediger and Karpicke's 2006 study, where it beat rereading a week later. The checking step matters as much as the writing: Pashler and colleagues (2005) found that being told the correct answer after a mistake greatly improved what people remembered later, while feedback on answers they'd got right made little difference. That's why you add the corrections in colour.</p>`,
+      test: ["Your second blurt of a topic has no corrections at all. What should you do with it now?", "Leave it longer, a week or more, before the next blurt, and move on to exam questions on it. Re-blurting it daily would spend time on what you already know."] },
+  ] },
+  "how-to-revise-in-two-weeks": { updated: D, sections: [
+    { h: "A worked example: triaging eight topics", html: `<p>An example for a GCSE Biology paper, after checking three past papers:</p><div class="scroll"><table><thead><tr><th>Topic</th><th>Came up</th><th>How well you know it</th><th>Decision</th></tr></thead><tbody>${[
+      ["Genetics", "3 of 3 papers", "Red", "Days 2–3, first"],
+      ["Enzymes", "3 of 3", "Amber", "Day 4"],
+      ["Homeostasis", "2 of 3", "Amber", "Day 5"],
+      ["Ecology", "2 of 3", "Red", "Days 6–7"],
+      ["Plant transport", "2 of 3", "Green", "Reviews only"],
+      ["Cells", "3 of 3", "Green", "Reviews only"],
+      ["Evolution", "1 of 3", "Amber", "Day 8 if on track"],
+      ["Immunity", "1 of 3", "Red", "Skip unless time is left"],
+    ].map((r) => `<tr>${r.map((x, i) => (i ? `<td>${x}</td>` : `<th scope="row">${x}</th>`)).join("")}</tr>`).join("")}</tbody></table></div><p>The rule: frequent and weak first, frequent and strong as reviews only, rare and weak last. Skipping a topic is a decision you make on day 1, not something that happens to you on day 13.</p>` },
+    { h: "What two weeks can and can't do", html: `<p>Spacing still works over a short horizon. In Cepeda and colleagues' 2008 study, for a test a week away the best gap between study sessions was about a day, so even in a fortnight each topic should come back on two or three separate days rather than in one long session. What two weeks can't give you is long-lasting memory: material learned in a rush fades faster after the exam than material spaced over months. If a later exam or module builds on this one, plan to review it again afterwards.</p>`,
+      test: ["It's day 9. Two red topics that each came up once in three papers are still untouched. Start them, or do a past paper?", "Do the past paper. Practising the topics that come up most, under exam conditions, is worth more marks than starting rare topics this late."] },
+  ] },
+  "active-recall-for-science": { updated: D, sections: [
+    { h: "A worked example: a calculation as recall", html: `<p><b>Calculate the mass of 0.25 mol of calcium carbonate, CaCO₃.</b></p><ol>
+      <li>From memory, write the relationship: moles = mass ÷ M<sub>r</sub>, so mass = moles × M<sub>r</sub>.</li>
+      <li>Work out M<sub>r</sub> from the relative atomic masses: 40 + 12 + (3 × 16) = 100.</li>
+      <li>Mass = 0.25 × 100 = <b>25 g</b>.</li>
+    </ol><p>The recall is step 1: writing the relationship before you look anything up. Then mix in a different type, such as a rate or an energy change, so you practise choosing the method as well as using it.</p>` },
+    { h: "Does retrieval work for science, or only for facts?", html: `<p>It works for understanding too. In Karpicke and Blunt's 2011 study in <i>Science</i>, students learned from science texts either by practising retrieval or by making concept maps, a method designed for building understanding. A week later the retrieval group did better, including on questions that asked them to make inferences rather than repeat facts.</p>`,
+      test: ["How many moles are in 5.6 g of iron (relative atomic mass 56)?", "Moles = mass ÷ A<sub>r</sub> = 5.6 ÷ 56 = 0.1 mol."] },
+  ] },
+  "variables-and-controls": { updated: D, sections: [
+    { h: "How AQA defines the three variables", html: `<p>From <a href="https://filestore.aqa.org.uk/resources/science/AQA-SCIENCE-GCSE-SUBJECT-VOCAB.PDF" rel="noopener">AQA's GCSE science vocabulary</a>:</p><ul>
+      <li><b>Independent variable:</b> "the variable for which values are changed or selected by the investigator."</li>
+      <li><b>Dependent variable:</b> "the variable of which the value is measured for each and every change in the independent variable."</li>
+      <li><b>Control variable:</b> "one which may, in addition to the independent variable, affect the outcome of the investigation and therefore has to be kept constant or at least monitored."</li>
+    </ul><p>The same document defines a fair test as "one in which only the independent variable has been allowed to affect the dependent variable".</p>` },
+    { h: "A worked example: planning the photosynthesis practical", html: `<p><b>Investigate the effect of light intensity on the rate of photosynthesis in pondweed.</b></p><ul>
+      <li><b>Independent:</b> the distance of the lamp from the pondweed, at 10, 20, 30, 40 and 50 cm. Light intensity falls as the distance increases.</li>
+      <li><b>Dependent:</b> the volume of oxygen collected in 5 minutes, or the bubbles counted per minute.</li>
+      <li><b>Controls, and how:</b> temperature, by standing the beaker in a water bath and checking it with a thermometer; carbon dioxide, by using the same concentration of sodium hydrogencarbonate solution throughout; the same piece of pondweed; and the same 5 minutes to adjust at each new distance before measuring.</li>
+      <li><b>Repeats:</b> three readings at each distance, a mean, and any anomalous reading repeated rather than included.</li>
+    </ul>`,
+      test: ["The lamp warms the water as you move it closer. Which variable is no longer controlled, and how would you fix it?", "Temperature, a control variable. Put a water bath or a clear tank of water between the lamp and the beaker, or use an LED lamp that gives off little heat, and monitor the temperature with a thermometer."] },
+  ] },
 };

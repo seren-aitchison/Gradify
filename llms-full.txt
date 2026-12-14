@@ -23,6 +23,22 @@ List each practical's method, variables, risks and sources of error from memory.
 ## Ready-made science courses
 Gradify's free biology, chemistry and physics courses come with flashcards and practice questions for every lesson, and topic pages show what each unit covers.
 
+## A worked example: a calculation as recall
+Calculate the mass of 0.25 mol of calcium carbonate, CaCO₃.
+
+- From memory, write the relationship: moles = mass ÷ Mr, so mass = moles × Mr.
+ 
+- Work out Mr from the relative atomic masses: 40 + 12 + (3 × 16) = 100.
+ 
+- Mass = 0.25 × 100 = 25 g.
+ 
+The recall is step 1: writing the relationship before you look anything up. Then mix in a different type, such as a rate or an energy change, so you practise choosing the method as well as using it.
+
+## Does retrieval work for science, or only for facts?
+It works for understanding too. In Karpicke and Blunt's 2011 study in Science, students learned from science texts either by practising retrieval or by making concept maps, a method designed for building understanding. A week later the retrieval group did better, including on questions that asked them to make inferences rather than repeat facts.
+Test yourself: How many moles are in 5.6 g of iron (relative atomic mass 56)? Reveal
+Moles = mass ÷ Ar = 5.6 ÷ 56 = 0.1 mol.
+
  Related checklists: STEM practical checklist
 Related comparisons: Accuracy vs precision
 
@@ -34,9 +50,9 @@ Draw the process from memory on a blank page, check it against your notes, corre
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall-for-science/">How to use active recall for science subjects</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to use active recall for science subjects. https://getgradify.com/guides/active-recall-for-science/ 
+ APA 7: Gradify. (2026, December 14). How to use active recall for science subjects. https://getgradify.com/guides/active-recall-for-science/ 
 
- Harvard: Gradify (2026) How to use active recall for science subjects. Available at: https://getgradify.com/guides/active-recall-for-science/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to use active recall for science subjects. Available at: https://getgradify.com/guides/active-recall-for-science/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall-for-science/
 
@@ -126,6 +142,24 @@ When one group re-reads and another practises recall for the same time, the reca
 ## Is re-reading ever useful?
 Yes: a first read to understand a topic, and a quick re-read of a card's source after you get it wrong. The mistake is using re-reading as the revision itself.
 
+## The study behind it
+In Roediger and Karpicke's 2006 study in Psychological Science, students read short prose passages and then either read them again or practised writing down everything they could remember. Tested five minutes later, the rereaders did slightly better. Tested two days or a week later, the students who had practised recall remembered more, even though the rereaders had predicted they would do better. In a 2009 survey by Karpicke, Butler and Roediger, rereading was the study strategy students reported most often, and few said they tested themselves.
+
+## A worked example: one page of notes, switched
+Notes on the causes of the First World War say: long-term causes were militarism, alliances, imperialism and nationalism (MAIN); the trigger was the assassination of Archduke Franz Ferdinand in Sarajevo on 28 June 1914. Instead of reading that again, turn it into questions:
+
+- Which four long-term causes does MAIN stand for?
+ 
+- What event triggered the war, and when?
+ 
+- How did the alliance system turn a regional crisis into a European war?
+ 
+- Which cause would you argue mattered most, and why?
+ 
+The first two check facts; the last two make you use them, which is what an essay asks. Answer all four from memory, then check the notes.
+Test yourself: You read your notes twice and score 9 out of 10 on a quiz straight afterwards. Why might that overstate what you'll remember next week? Reveal
+Straight after reading, familiarity props up your score: in the 2006 study rereading even came out ahead at five minutes. Test yourself again in a few days for an honest measure.
+
  Related checklists: Final 48 hours checklist
 Related comparisons: Active recall vs spaced repetition
 
@@ -137,9 +171,9 @@ Re-reading creates familiarity without practising retrieval, so the memory isn't
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall-vs-rereading/">Active recall vs re-reading: which actually works?</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Active recall vs re-reading: which actually works?. https://getgradify.com/guides/active-recall-vs-rereading/ 
+ APA 7: Gradify. (2026, December 14). Active recall vs re-reading: which actually works?. https://getgradify.com/guides/active-recall-vs-rereading/ 
 
- Harvard: Gradify (2026) Active recall vs re-reading: which actually works?. Available at: https://getgradify.com/guides/active-recall-vs-rereading/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Active recall vs re-reading: which actually works?. Available at: https://getgradify.com/guides/active-recall-vs-rereading/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall-vs-rereading/
 
@@ -290,6 +324,25 @@ Blurting tests whole topics and how ideas connect; flashcards test individual fa
 Test yourself: You blurted a topic and half the page is in correction colour. What next? Reveal
 Make flashcards for the corrections, review them over the next few days, and blurt the topic again in 2 or 3 days.
 
+## A worked example: blurting the cardiac cycle
+Written from memory (10 minutes): the atria contract and push blood into the ventricles; the ventricles contract and blood leaves through the arteries; valves stop blood flowing backwards; the heart relaxes and fills again.
+Added in another colour after checking the notes:
+
+- The atrioventricular valves close when the ventricles contract (the first heart sound).
+ 
+- The semilunar valves open when pressure in the ventricles rises above pressure in the arteries, and close as it falls (the second sound).
+ 
+- Diastole: the whole heart relaxes and the atria fill from the veins.
+ 
+- At 75 beats a minute, one cycle lasts 0.8 seconds.
+ 
+The outline was right; the detail an exam asks for (which valves, and why they open and close) was missing. Those four coloured lines become four flashcards, and the topic gets blurted again in three days.
+
+## Is there research on blurting?
+Not under that name. Blurting is what researchers call free recall: writing down everything you remember without prompts. It was the practice format in Roediger and Karpicke's 2006 study, where it beat rereading a week later. The checking step matters as much as the writing: Pashler and colleagues (2005) found that being told the correct answer after a mistake greatly improved what people remembered later, while feedback on answers they'd got right made little difference. That's why you add the corrections in colour.
+Test yourself: Your second blurt of a topic has no corrections at all. What should you do with it now? Reveal
+Leave it longer, a week or more, before the next blurt, and move on to exam questions on it. Re-blurting it daily would spend time on what you already know.
+
  Related comparisons: Blurting vs flashcards
 
 ## Questions
@@ -300,9 +353,9 @@ Yes: it's a form of retrieval practice, which has strong research support. Check
 
  Link (HTML): <a href="https://getgradify.com/guides/blurting-method/">The blurting method: how to do it properly</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). The blurting method: how to do it properly. https://getgradify.com/guides/blurting-method/ 
+ APA 7: Gradify. (2026, December 14). The blurting method: how to do it properly. https://getgradify.com/guides/blurting-method/ 
 
- Harvard: Gradify (2026) The blurting method: how to do it properly. Available at: https://getgradify.com/guides/blurting-method/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) The blurting method: how to do it properly. Available at: https://getgradify.com/guides/blurting-method/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/blurting-method/
 
@@ -837,6 +890,25 @@ Review weak cards only. Go to bed at a normal time.
 ## How many hours do you actually have?
 Check with the exam countdown: at 5 hours a day with one rest day, two weeks is about 60 hours. That's enough for a lot, if every hour is recall.
 
+## A worked example: triaging eight topics
+An example for a GCSE Biology paper, after checking three past papers:
+ | | Topic | Came up | How well you know it | Decision
+ | Genetics | 3 of 3 papers | Red | Days 2–3, first
+ | Enzymes | 3 of 3 | Amber | Day 4
+ | Homeostasis | 2 of 3 | Amber | Day 5
+ | Ecology | 2 of 3 | Red | Days 6–7
+ | Plant transport | 2 of 3 | Green | Reviews only
+ | Cells | 3 of 3 | Green | Reviews only
+ | Evolution | 1 of 3 | Amber | Day 8 if on track
+ | Immunity | 1 of 3 | Red | Skip unless time is left
+
+The rule: frequent and weak first, frequent and strong as reviews only, rare and weak last. Skipping a topic is a decision you make on day 1, not something that happens to you on day 13.
+
+## What two weeks can and can't do
+Spacing still works over a short horizon. In Cepeda and colleagues' 2008 study, for a test a week away the best gap between study sessions was about a day, so even in a fortnight each topic should come back on two or three separate days rather than in one long session. What two weeks can't give you is long-lasting memory: material learned in a rush fades faster after the exam than material spaced over months. If a later exam or module builds on this one, plan to review it again afterwards.
+Test yourself: It's day 9. Two red topics that each came up once in three papers are still untouched. Start them, or do a past paper? Reveal
+Do the past paper. Practising the topics that come up most, under exam conditions, is worth more marks than starting rare topics this late.
+
  Related checklists: Final 48 hours checklist
 
 ## Questions
@@ -847,9 +919,9 @@ For most single exams, yes, if you prioritise the most likely topics and spend t
 
  Link (HTML): <a href="https://getgradify.com/guides/how-to-revise-in-two-weeks/">How to revise in two weeks</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to revise in two weeks. https://getgradify.com/guides/how-to-revise-in-two-weeks/ 
+ APA 7: Gradify. (2026, December 14). How to revise in two weeks. https://getgradify.com/guides/how-to-revise-in-two-weeks/ 
 
- Harvard: Gradify (2026) How to revise in two weeks. Available at: https://getgradify.com/guides/how-to-revise-in-two-weeks/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to revise in two weeks. Available at: https://getgradify.com/guides/how-to-revise-in-two-weeks/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/how-to-revise-in-two-weeks/
 
@@ -1387,6 +1459,31 @@ Keep the lamp at a fixed, measured distance (e.g. 20 cm) and use the same bulb; 
 ## What's a control group?
 A control group (or control experiment) is identical except it doesn't get the independent variable, for example boiled enzyme or a placebo. It shows that the effect is caused by the independent variable and not something else.
 
+## How AQA defines the three variables
+From AQA's GCSE science vocabulary:
+
+- Independent variable: "the variable for which values are changed or selected by the investigator."
+ 
+- Dependent variable: "the variable of which the value is measured for each and every change in the independent variable."
+ 
+- Control variable: "one which may, in addition to the independent variable, affect the outcome of the investigation and therefore has to be kept constant or at least monitored."
+ 
+The same document defines a fair test as "one in which only the independent variable has been allowed to affect the dependent variable".
+
+## A worked example: planning the photosynthesis practical
+Investigate the effect of light intensity on the rate of photosynthesis in pondweed.
+
+- Independent: the distance of the lamp from the pondweed, at 10, 20, 30, 40 and 50 cm. Light intensity falls as the distance increases.
+ 
+- Dependent: the volume of oxygen collected in 5 minutes, or the bubbles counted per minute.
+ 
+- Controls, and how: temperature, by standing the beaker in a water bath and checking it with a thermometer; carbon dioxide, by using the same concentration of sodium hydrogencarbonate solution throughout; the same piece of pondweed; and the same 5 minutes to adjust at each new distance before measuring.
+ 
+- Repeats: three readings at each distance, a mean, and any anomalous reading repeated rather than included.
+ 
+Test yourself: The lamp warms the water as you move it closer. Which variable is no longer controlled, and how would you fix it? Reveal
+Temperature, a control variable. Put a water bath or a clear tank of water between the lamp and the beaker, or use an LED lamp that gives off little heat, and monitor the temperature with a thermometer.
+
  Related checklists: STEM practical checklist · Lab report checklist
 Related comparisons: Validity vs reliability
 
@@ -1398,9 +1495,9 @@ A variable kept the same throughout an experiment so it can't affect the results
 
  Link (HTML): <a href="https://getgradify.com/guides/variables-and-controls/">Variables and controls: naming vs controlling</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Variables and controls: naming vs controlling. https://getgradify.com/guides/variables-and-controls/ 
+ APA 7: Gradify. (2026, December 14). Variables and controls: naming vs controlling. https://getgradify.com/guides/variables-and-controls/ 
 
- Harvard: Gradify (2026) Variables and controls: naming vs controlling. Available at: https://getgradify.com/guides/variables-and-controls/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Variables and controls: naming vs controlling. Available at: https://getgradify.com/guides/variables-and-controls/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/variables-and-controls/
 
