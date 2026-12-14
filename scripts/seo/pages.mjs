@@ -9,6 +9,7 @@ export function glossaryTitle(term) {
   return firstFit([`What ${is} ${the}${T}? Definition and How to Use It`, `What ${is} ${the}${T}? Definition`, `${T}: Definition and How to Use It`, T]);
 }
 import { ALTS } from "./guides2.mjs";
+import { GLOSSARY_MORE } from "./glossary-more.mjs";
 
 const U = "2026-11-23";
 // the founder's own words for the About page, and their LinkedIn profile (also the Person's sameAs). Empty = not shown.
@@ -89,18 +90,22 @@ export const TERMS = [
   ["metacognition", "Metacognition", "Metacognition is thinking about your own thinking: judging what you know, planning how to learn and checking whether it's working.", "Students often overrate how well they know material they've re-read. Testing yourself gives honest feedback and improves those judgements.", "Gradify's Progress screen shows what you really know, from your answers, not from what you've read.", ["retrieval-practice", "desirable-difficulties", "active-recall"]],
 ];
 
+const moreBody = (m) => `<h2>How to do it</h2><ol>${m.steps.map((t) => `<li>${esc(t)}</li>`).join("")}</ol><h2>Common mistakes</h2><ul>${m.mistakes.map((t) => `<li>${esc(t)}</li>`).join("")}</ul><h2>What the research says</h2><p>${esc(m.research)}</p>`;
 export function glossaryPages() {
   const name = Object.fromEntries(TERMS.map(([s, n]) => [s, n]));
   const set = { "@type": "DefinedTermSet", "@id": "https://getgradify.com/glossary/#set", name: "Gradify study glossary" };
   const pages = TERMS.map(([slug, term, def, more, inGradify, rel]) => ({
     path: `glossary/${slug}/index.html`, title: glossaryTitle(term), description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
     schema: [{ "@type": "DefinedTerm", name: term, description: def, url: `https://getgradify.com/glossary/${slug}/`, inDefinedTermSet: set }],
-    body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p>${actionCard({ kicker: "Try it now", title: "Put it into practice with your own notes", why: "Paste or upload your notes: Gradify makes flashcards and practice questions from them and schedules your reviews. Free.", art: false, cls: "compact", actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: 'data-cta="glossary-notes"' }, { label: "Try sample notes", icon: "sparkles", href: "/app.html#/new/sample", soft: true, attrs: 'data-cta="glossary-sample"' }] })}<h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
-    ${related("Related terms", rel.map((r) => [`glossary/${r}/`, name[r], ""]).concat([["guides/active-recall/", "The complete guide to active recall", ""]]))}`,
+    body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p>${actionCard({ kicker: "Try it now", title: "Put it into practice with your own notes", why: "Paste or upload your notes: Gradify makes flashcards and practice questions from them and schedules your reviews. Free.", art: false, cls: "compact", actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: 'data-cta="glossary-notes"' }, { label: "Try sample notes", icon: "sparkles", href: "/app.html#/new/sample", soft: true, attrs: 'data-cta="glossary-sample"' }] })}<h2>Why it matters</h2><p>${more}</p>${moreBody(GLOSSARY_MORE[slug])}<h2>How to use it in Gradify</h2><p>${inGradify}</p>
+    ${related("Related terms", rel.map((r) => [`glossary/${r}/`, name[r], ""]))}${related("Put it to work", GLOSSARY_MORE[slug].links.map(([h, l]) => [h.slice(1), l, ""]))}`,
   }));
   pages.push({ path: "glossary/index.html", title: "Study Methods A to Z: Active Recall, Spaced Repetition", description: "Study methods and learning-science terms explained in plain English: active recall, spaced repetition, interleaving, the Feynman technique, Pomodoro and more.", crumbs: [["Study methods", "glossary/"]], ogType: "website",
     schema: [{ ...set, hasDefinedTerm: TERMS.map(([s, n, d]) => ({ "@type": "DefinedTerm", name: n, description: d, url: `https://getgradify.com/glossary/${s}/` })) }],
-    body: `<h1>Study methods A to Z</h1><p class="lead">The study methods and learning-science terms behind good revision, in plain English, each with how to use it.</p><dl>${[...TERMS].sort((a, b) => a[1].localeCompare(b[1])).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>` });
+    body: `<h1>Study methods A to Z</h1><p class="lead">The study methods and learning-science terms behind good revision, in plain English, each with how to use it.</p>
+    <p>Most of these ideas come from a few decades of memory research, and they point the same way: you remember more by pulling information out of your head than by putting it back in. That's why <a href="/glossary/active-recall/">active recall</a> and <a href="/glossary/retrieval-practice/">retrieval practice</a> come first. Rereading and highlighting feel productive, but in Dunlosky and colleagues' 2013 review of ten study techniques, practice testing and spaced practice were the only two rated highly useful.</p>
+    <p>The terms fall into four groups:</p><ul><li><b>Testing yourself:</b> active recall, retrieval practice, the Leitner system and Cornell notes.</li><li><b>Timing:</b> the forgetting curve, the spacing effect, spaced repetition and FSRS, which decide when to review.</li><li><b>Understanding:</b> the Feynman technique, elaborative interrogation, dual coding and interleaving, which make ideas connect.</li><li><b>Managing yourself:</b> metacognition, desirable difficulties and the Pomodoro technique.</li></ul>
+    <p>The term students most often miss is <a href="/glossary/desirable-difficulties/">desirable difficulties</a>: the methods that work best tend to feel slow and hard, so it's easy to drop them for ones that only feel good. Each page below says how to do the method, the common mistakes and what the research found, with the study named. To start, try the <a href="/tools/spaced-repetition-schedule/">spaced repetition schedule generator</a> or read <a href="/guides/study-methods/">study methods that work</a>.</p><dl>${[...TERMS].sort((a, b) => a[1].localeCompare(b[1])).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>` });
   return pages;
 }
 
