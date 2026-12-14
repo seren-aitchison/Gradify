@@ -134,7 +134,7 @@ function hub(slug, s, lv) {
     <p>Free notes, key terms and flashcards for each topic. Gradify's ${esc(s.name.toLowerCase())} course is its own curriculum, not written to any one board's specification, so use your specification to check what you need and skip what you don't.</p>
     <ul class="link-list">${units.map(([t, u, ti]) => `<li><a href="/topics/${t}/${u}/">${esc(ti)}</a></li>`).join("")}</ul>
     ${(SHEETS[`${L.dir}/${slug}`] || []).map(([h, t]) => `<p><b><a href="${h}">${esc(t)}</a></b></p>`).join("")}
-    <p>Or <a href="/pdf-to-flashcards/">turn your own notes into flashcards</a>: free, no sign-up.</p>
+    <p>Or turn your own notes into flashcards: <a href="/pdf-to-flashcards/">from a PDF</a>, <a href="/notes-to-flashcards/">from typed notes</a>, or a <a href="/study-guide-maker/">one-page study guide</a>. Free to try, no sign-up.</p>
     ${tools.length ? `<h2 id="tools">Free ${esc(s.name.toLowerCase())} tools</h2><ul class="link-list">${tools.map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}
     ${f.html}
     <p>Also: <a href="${other}">${esc(otherName)}</a> · <a href="/${L.dir}/">every ${esc(L.name)} subject</a> · <a href="/tools/grade-boundaries/">grade boundaries</a></p>
@@ -157,7 +157,8 @@ function index(lv) {
     body: `<h1>${esc(L.name)} subjects</h1>
     <p class="answer">Pick your subject for its specifications and past papers by exam board, the date and length of every 2027 paper, and free revision. Dates are from the boards' final June 2027 timetables, checked ${esc(longDate(CHECKED))}.</p>
     <ul class="link-list">${rows}</ul>
-    <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/${lv}/results-day/">${lv === "gcse" ? "GCSE" : "A level"} results day 2027</a>${lv === "a-level" ? ` · <a href="/a-level/clearing/">Clearing 2027</a>` : ""}</p>`,
+    <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/${lv}/results-day/">${lv === "gcse" ? "GCSE" : "A level"} results day 2027</a>${lv === "a-level" ? ` · <a href="/a-level/clearing/">Clearing 2027</a>` : ""}</p>
+    <p>Turn your own class notes into flashcards: <a href="/pdf-to-flashcards/">PDF to flashcards</a> · <a href="/notes-to-flashcards/">notes to flashcards</a> · <a href="/study-guide-maker/">study guide maker</a></p>`,
     schema: [{ "@type": "CollectionPage", name: title, dateModified: CHECKED, publisher: ORG }],
   };
 }

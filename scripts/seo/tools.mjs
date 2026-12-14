@@ -3,6 +3,7 @@
 // first two sentences, so search snippets and AI assistants can quote it.
 import { faq, related, optIn, esc } from "./shell.mjs";
 import { FREE } from "../../kit/data/limits.js";
+import { FREE_CELL } from "./compare-shared.mjs";
 import { TOOLS2, CATS } from "./tools2.mjs";
 import { toolExtraHtml, seriesNav, stagesBlock } from "./links.mjs";
 
@@ -375,7 +376,9 @@ export function landingPages() {
     <h2>How it works</h2><ol>${l.steps.map(([n, t]) => `<li><b>${n}.</b> ${t}</li>`).join("")}</ol>
     <h2>Before and after</h2><div class="before-after"><div><b>Before</b><ul><li>60 pages of lecture PDFs</li><li>AI summaries you can't check</li><li>Re-reading and highlighting</li></ul></div><div><b>After</b><ul><li>Flashcards, each linked to the line it came from</li><li>A mind map of the topic</li><li>A 60-second recall drill and reviews timed to your exam</li></ul></div></div>
     <h2>Why it's different</h2><p>${l.why}</p>
-    <h2>Built for your course</h2><p>Works with notes from any course: GCSE, A level, IB and university modules, from first-year biochemistry to postgraduate law. The cards come only from what you bring, so they follow your course. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
+    <h2>Use it for GCSE, A level, degree or SQE notes</h2><p>Works with notes from any course: GCSE, A level, IB and university modules, from first-year biochemistry to postgraduate law. The cards come only from what you bring, so they follow your course. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
+    <p>Find your course: <a href="/gcse/">GCSE subjects</a> · <a href="/a-level/">A level subjects</a> · <a href="/exam-boards/">exam boards and qualifications</a> · <a href="/lawgradify/sqe/">the SQE explained</a></p>
+    ${l.cta[0].includes("convert") ? "" : `<h2>What's free</h2><p>${FREE_CELL}. See <a href="/pricing.html">pricing</a>, or how Gradify <a href="/compare/">compares with other study apps</a>.</p>`}
     ${f.html}${related("Also useful", LANDINGS.filter((x) => x.slug !== l.slug).map((x) => [`${x.slug}/`, x.name, x.line]).concat([["guides/active-recall/", "The complete guide to active recall", "How to revise from the cards you make"]]))}`,
       cta: false,
     };

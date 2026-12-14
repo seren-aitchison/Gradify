@@ -227,7 +227,7 @@ function sqe() {
     <p>SQE1's single-best-answer questions reward knowing the rules well enough to apply them to a scenario quickly. Test yourself on short scenarios rather than rereading, and space your review over months. <a href="/lawgradify/">LawGradify</a> has free notes, flashcards and single-best-answer practice mapped to the structure of SQE1 and SQE2; it hasn't yet been checked against the SRA's published specification, so use the SRA's assessment specification to confirm what's tested.</p>
     ${f.html}
     ${sources(SQE_SOURCES)}
-    ${related("Law revision", [["lawgradify/", "LawGradify", "free law notes and practice"], ["questions/law/", "Law practice questions", "with answers"], ["harvard-referencing/", "Harvard referencing", "for law essays, check if your school uses OSCOLA"]])}`,
+    ${related("Law revision", [["lawgradify/", "LawGradify", "free law notes and practice"], ["questions/law/", "Law practice questions", "with answers"], ["harvard-referencing/", "Harvard referencing", "for law essays, check if your school uses OSCOLA"], ["notes-to-flashcards/", "Notes to flashcards", "turn your own SQE notes into cards checked against them"], ["pdf-to-flashcards/", "PDF to flashcards", "from a prep-course PDF with selectable text"], ["exam-boards/", "Exam boards and qualifications", "every qualification Gradify covers"]])}`,
     schema: [article("The SQE explained", "SQE1 and SQE2: format, fees, dates, pass rates and the LPC transition, sourced from the SRA."), f.schema],
   };
 }

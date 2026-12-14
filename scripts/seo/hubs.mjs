@@ -9,6 +9,7 @@ import { QUALIFICATIONS, COURSES, STATUS, SYSTEMS } from "../../kit/curriculum/c
 import { readFileSync } from "node:fs";
 import { BOARDS as WB_BOARDS, QUALS as WB_QUALS, SPEC_ROWS } from "../../kit/curriculum/catalogue.js";
 import { LEVELS } from "../../kit/curriculum/levels.js";
+import { WS5_SUBJECTS } from "./ws5.mjs";
 
 const U = "2026-11-23";
 const stats = JSON.parse(readFileSync(new URL("../../kit/api/v1/stats.json", import.meta.url), "utf8"));
@@ -45,6 +46,11 @@ function examBoards() {
     body: `<h1>Exam boards and qualifications</h1><p class="answer">Gradify's courses say honestly how closely they match each qualification: <b>verified</b> (checked outcome by outcome against the official specification), <b>mapped</b>, <b>aligned</b> (written with it in mind) or Gradify's own curriculum. None is yet verified against an exam board's specification, so always check your own board's spec, for example with the <a href="/tools/syllabus-checker/">syllabus coverage checker</a>.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a></p></div>
     ${SUBJECT_FIRST}
+    <h2>GCSE and A level by subject and exam board</h2><p>Each subject page lists every board's specification and past papers, with the date and length of every 2027 paper.</p>
+    ${[["gcse", "GCSE"], ["a-level", "A level"]].map(([dir, n]) => `<h3><a href="/${dir}/">${n} subjects</a></h3><ul class="link-list">${Object.entries(WS5_SUBJECTS).map(([slug, s]) => `<li><a href="/${dir}/${slug}/">${n} ${esc(s.name)}</a></li>`).join("")}</ul>`).join("")}
+    <p>Also: <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/guides/command-words/">exam command words</a></p>
+    <h2>Degree and professional exams</h2><ul class="link-list"><li><a href="/lawgradify/sqe/">The SQE explained</a>: SQE1 and SQE2 fees, dates and pass rates from the SRA</li><li><a href="/tools/degree-classification-calculator/">Uni grade calculator</a>: work out your UK degree classification</li><li><a href="/what-is-a-good-gpa/">What is a good GPA?</a></li></ul>
+    <h2>Turn your own notes into flashcards</h2><p>Whatever your board, the cards come only from your own notes, so they follow your specification: <a href="/pdf-to-flashcards/">PDF to flashcards</a> · <a href="/notes-to-flashcards/">notes to flashcards</a> · <a href="/study-guide-maker/">study guide maker</a>.</p>
     ${(() => {
       // every body in the specification index, by kind, each with what it publishes and a link to its live page
       const KIND = [["exam-board", "Exam boards"], ["government", "National curricula and subject content"], ["higher-education", "University subject benchmarks"], ["regulator", "Professional regulators"]];
