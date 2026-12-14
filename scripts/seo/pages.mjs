@@ -82,6 +82,32 @@ export const TERMS = [
   ["metacognition", "Metacognition", "Metacognition is thinking about your own thinking: judging what you know, planning how to learn and checking whether it's working.", "Students often overrate how well they know material they've re-read. Testing yourself gives honest feedback and improves those judgements.", "Gradify's Progress screen shows what you really know, from your answers, not from what you've read.", ["retrieval-practice", "desirable-difficulties", "active-recall"]],
 ];
 
+// where each study method goes next: a tool, template, guide or subject page that exists, so a reader (and a crawler) can act on it.
+// scripts/seo/pages.mjs checks nothing here against the build: tests/seo.test.mjs fails on any broken internal link.
+const METHOD_LINKS = {
+  "active-recall": [["templates/active-recall-tracker/", "Active recall tracker", "tick off each recall session over spaced days"], ["guides/blurting-method/", "The blurting method", "recall a topic from a blank page"], ["guides/active-recall-for-science/", "Active recall for science", "how to use it in biology, chemistry and physics"], ["guides/active-recall-vs-rereading/", "Active recall vs rereading", "why testing beats highlighting"]],
+  "retrieval-practice": [["guides/how-to-make-good-flashcards/", "How to make good flashcards", "cards that force retrieval"], ["questions/", "Free practice questions", "answer first, then reveal"], ["guides/active-recall/", "The complete guide to active recall", ""]],
+  "spaced-repetition": [["tools/spaced-repetition-schedule/", "Spaced repetition schedule generator", "review dates for any topic"], ["guides/active-recall-schedule-before-finals/", "The 6-week schedule before finals", ""], ["templates/revision-timetable/", "Weekly revision timetable", "print it and fit your reviews in"]],
+  "spacing-effect": [["tools/spaced-repetition-schedule/", "Spaced repetition schedule generator", "turn the spacing effect into dates"], ["guides/how-to-revise-in-two-weeks/", "How to revise in two weeks", "spacing when time is short"], ["tools/cram-planner/", "Cram planner", "what to revise first when you're short of days"]],
+  "forgetting-curve": [["tools/spaced-repetition-schedule/", "Spaced repetition schedule generator", "reviews placed on the curve"], ["guides/study-myths/", "Study myths", "what research says about re-reading and cramming"]],
+  "leitner-system": [["guides/how-to-make-good-flashcards/", "How to make good flashcards", "what to write on each card"], ["tools/spaced-repetition-schedule/", "Spaced repetition schedule generator", "the digital version of the boxes"]],
+  "feynman-technique": [["guides/blurting-method/", "The blurting method", "explain it from memory, then check"], ["guides/definitions-vs-explanations/", "Definitions vs explanations", "what an exam wants when it says explain"]],
+  "interleaving": [["how-to-revise/gcse-maths/", "How to revise GCSE maths", "mixing question types"], ["topics/maths/", "Maths revision topics", "lessons with mixed practice"], ["guides/study-methods/", "Study methods compared", ""]],
+  "pomodoro-technique": [["tools/study-timer/", "Study timer", "focus blocks and breaks, free"], ["templates/revision-timetable/", "Weekly revision timetable", "slot your blocks into the week"]],
+  "cornell-notes": [["templates/cornell-notes/", "Cornell notes template", "free printable page"], ["how-to-take-notes/", "How to take notes", "methods compared"], ["notes-to-flashcards/", "Notes to flashcards", "turn your cue column into cards"]],
+  "dual-coding": [["lecture-notes-to-mind-map/", "Lecture notes to mind map", "make a mind map from your notes"], ["guides/goodnotes-notion-pdf-to-mind-map/", "PDF to mind map from GoodNotes or Notion", ""]],
+  "fsrs": [["tools/spaced-repetition-schedule/", "Spaced repetition schedule generator", "see review dates for a topic"], ["guides/study-methods/", "Study methods compared", ""]],
+  "elaborative-interrogation": [["guides/long-answer-questions/", "Long-answer questions", "explain why and how, for marks"], ["guides/definitions-vs-explanations/", "Definitions vs explanations", ""]],
+  "desirable-difficulties": [["guides/study-myths/", "Study myths", "why easy revision feels better and works worse"], ["guides/active-recall-vs-rereading/", "Active recall vs rereading", ""]],
+  "metacognition": [["guides/study-myths/", "Study myths", "judging what you really know"], ["tools/cram-planner/", "Cram planner", "plan around your weak topics"]],
+};
+// the glossary hub groups the methods by what they do for you
+const METHOD_GROUPS = [
+  ["Remember it for the exam", "Methods that make a fact stick, and keep it from fading before the paper.", ["active-recall", "retrieval-practice", "spaced-repetition", "spacing-effect", "forgetting-curve", "leitner-system", "fsrs"]],
+  ["Understand it, not just recite it", "Methods for building the connections that long-answer questions reward.", ["feynman-technique", "elaborative-interrogation", "dual-coding", "cornell-notes"]],
+  ["Plan and protect your revision", "Methods for what to study when, and how to keep yourself honest.", ["interleaving", "desirable-difficulties", "metacognition", "pomodoro-technique"]],
+];
+
 export function glossaryPages() {
   const name = Object.fromEntries(TERMS.map(([s, n]) => [s, n]));
   const set = { "@type": "DefinedTermSet", "@id": "https://getgradify.com/glossary/#set", name: "Gradify study glossary" };
@@ -89,11 +115,15 @@ export function glossaryPages() {
     path: `glossary/${slug}/index.html`, title: glossaryTitle(term), description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
     schema: [{ "@type": "DefinedTerm", name: term, description: def, url: `https://getgradify.com/glossary/${slug}/`, inDefinedTermSet: set }],
     body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p>${actionCard({ kicker: "Try it now", title: "Put it into practice with your own notes", why: "Paste or upload your notes: Gradify makes flashcards and practice questions from them and schedules your reviews. Free.", art: false, cls: "compact", actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: 'data-cta="glossary-notes"' }, { label: "Try sample notes", icon: "sparkles", href: "/app.html#/new/sample", soft: true, attrs: 'data-cta="glossary-sample"' }] })}<h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
+    ${(METHOD_LINKS[slug] || []).length ? `<h2>Use ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))} in your revision</h2><ul class="link-list">${METHOD_LINKS[slug].map(([h, n, d]) => `<li><a href="/${h}">${esc(n)}</a>${d ? `: ${esc(d)}` : ""}</li>`).join("")}</ul>` : ""}
     ${related("Related terms", rel.map((r) => [`glossary/${r}/`, name[r], ""]).concat([["guides/active-recall/", "The complete guide to active recall", ""]]))}`,
   }));
   pages.push({ path: "glossary/index.html", title: "Study Methods A to Z: Active Recall, Spaced Repetition", description: "Study methods and learning-science terms explained in plain English: active recall, spaced repetition, interleaving, the Feynman technique, Pomodoro and more.", crumbs: [["Study methods", "glossary/"]], ogType: "website",
     schema: [{ ...set, hasDefinedTerm: TERMS.map(([s, n, d]) => ({ "@type": "DefinedTerm", name: n, description: d, url: `https://getgradify.com/glossary/${s}/` })) }],
-    body: `<h1>Study methods A to Z</h1><p class="lead">The study methods and learning-science terms behind good revision, in plain English, each with how to use it.</p><dl>${[...TERMS].sort((a, b) => a[1].localeCompare(b[1])).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>` });
+    body: `<h1>Study methods A to Z</h1><p class="lead">The study methods and learning-science terms behind good revision, in plain English, each with how to use it.</p>
+    <p>Start with <a href="/glossary/active-recall/">active recall</a> and <a href="/glossary/spaced-repetition/">spaced repetition</a>: together they do most of the work. Then add what your course needs. Every method below links to a free tool, template or guide to try it on.</p>
+    ${METHOD_GROUPS.map(([h, intro, slugs]) => `<h2>${h}</h2><p>${intro}</p><dl>${slugs.map((x) => TERMS.find((t) => t[0] === x)).filter(Boolean).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>`).join("")}
+    <h2>Put them to work</h2><ul class="link-list"><li><a href="/notes-to-flashcards/">Notes to flashcards</a>: active recall and spaced repetition from your own notes</li><li><a href="/tools/spaced-repetition-schedule/">Spaced repetition schedule generator</a></li><li><a href="/tools/study-timer/">Study timer</a></li><li><a href="/templates/">Printable revision templates</a></li><li><a href="/guides/">Study guides</a></li><li><a href="/terms/">Key terms A to Z</a>: the subject vocabulary these methods help you learn</li></ul>` });
   return pages;
 }
 

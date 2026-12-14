@@ -291,6 +291,11 @@ function planPage(c, p) {
   const plan = []; let wk = 1, load = 0;
   for (const u of units) { let left = u.count; while (left > 0) { const take = Math.min(left, perWeek - load); (plan[wk - 1] ||= []).push(`${u.title}${take < u.count ? ` (${take} lessons)` : ""}`); left -= take; load += take; if (load >= perWeek) { wk++; load = 0; } } }
   const fam = familyOf(c.slug), tips = TIPS[fam];
+  // what the plan really covers, from the lessons in it: flashcards, practice questions, and the key terms that recur (linked when the term has a page)
+  const planLessons = (p.units || []).map((n) => parsed.get(n)).filter(Boolean).flatMap((u) => { const pick = p.select?.[u.n]; return pick ? u.lessons.filter((l) => pick.includes(l.module)) : u.lessons; });
+  const nCards = planLessons.reduce((s, l) => s + (l.cards?.length || 0), 0), nQs = planLessons.reduce((s, l) => s + (l.mcq?.length || 0), 0);
+  const termCount = new Map(); for (const l of planLessons) for (const k of new Set((l.terms || []).map(([t]) => termKey(t)))) termCount.set(k, (termCount.get(k) || 0) + 1);
+  const planTerms = [...termCount].filter(([k]) => c.terms?.get(k)?.indexed).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 12).map(([k]) => c.terms.get(k));
   // title case ("A level" → "A Level"), "revision timetable" (searched alongside "study plan"), and the plan's own name
   // without its course when no other course has a plan with that name, rather than cutting it off
   const P = titleCase(p.name).replace(/\bA level\b/i, "A Level"), own = p.name.toLowerCase().includes(c.name.toLowerCase().split(" ")[0]);
@@ -307,6 +312,9 @@ function planPage(c, p) {
     <h2>Week by week</h2><div class="scroll"><table><thead><tr><th>Week</th><th>Topics</th></tr></thead><tbody>${plan.map((w, i) => `<tr><th>${i + 1}</th><td>${w.map(esc).join("<br>")}</td></tr>`).join("")}</tbody></table></div>
     <p>Each day, do the reviews that are due before any new lesson. Keep the last week before an exam for past papers: see <a href="/guides/active-recall-schedule-before-finals/">the 6-week schedule before finals</a>.</p>
     <h2>Topics in this plan</h2><ul>${units.map((u) => `<li>${u.live ? `<a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a>` : esc(u.title)} · ${plural(u.count, "lesson")}</li>`).join("")}</ul>
+    ${nCards || nQs ? `<p>Across the plan you get ${nCards ? plural(nCards, "flashcard") : ""}${nCards && nQs ? " and " : ""}${nQs ? plural(nQs, "practice question") : ""}, so every week ends with a self-test, not just reading.</p>` : ""}
+    ${planTerms.length ? `<h2>Key terms you'll meet</h2><p>These come up most in this plan. Learn each one in your own words before you move on.</p><ul class="cards">${planTerms.map((t) => `<li><a href="/terms/${t.slug}/">${esc(t.name)}</a></li>`).join("")}</ul>` : ""}
+    <h2>Practise as you go</h2><ul class="link-list"><li><a href="/topics/${c.slug}/">All ${esc(c.name)} revision topics</a></li>${c.hasQ ? `<li><a href="/questions/${c.slug}/">${esc(c.name)} practice questions with answers</a></li>` : ""}${c.hasTraps ? `<li><a href="/exam-traps/${c.slug}/">${esc(c.name)}: common exam mistakes</a></li>` : ""}<li><a href="/tools/exam-timetable-planner/">Exam timetable planner</a></li><li><a href="/notes-to-flashcards/">Turn your own notes into flashcards</a></li></ul>
     <h2>Three revision tips for ${esc(c.name)}</h2><ol>${tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>
     ${related("Other plans in " + c.name, c.paths.filter((x) => x.id !== p.id).slice(0, 6).map((x) => [`study-plan/${c.slug}-${x.id}/`, x.name, x.sub || ""]))}`,
   };
