@@ -16072,6 +16072,7 @@ REQ: cambridge-igcse-biology-9-1-0970:19.3.5 @5
 REQ: cambridge-igcse-biology-0610:19.3.5 @5
 REQ: cambridge-o-level-biology-5090:19.2.4 @5
 REQ: pearson-gcse-biology-1bi0:9.5.8 @6
+REQ: pearson-gcse-biology-1bi0:9.5.9.i @4
 PRE: Food chains and predator–prey cycles
 PRE: Aerobic and anaerobic respiration
 H: Nothing is wasted @1
@@ -16115,6 +16116,7 @@ P: Living things need **nitrogen** to make proteins and DNA. The air is about 78
 - **Nitrogen-fixing bacteria** turn nitrogen gas into nitrogen compounds. Some live free in the soil (*Azotobacter*); others (*Rhizobium*) live in **root nodules** of plants such as peas and clover. Lightning also fixes some nitrogen.
 - **Denitrifying bacteria** turn nitrates back into nitrogen gas. They thrive in waterlogged soil, where there is little oxygen.
 P: Human activity changes these cycles. Farmers add **fertiliser** to replace nitrates removed in crops, but excess runs off into water. Burning fossil fuels and clearing forests add carbon dioxide to the air; planting trees and protecting peat bogs help take it back out. Where fresh water is scarce, **desalination** can remove salt from seawater to make drinkable water.
+- Crops take nitrates out of the soil, and when they are harvested those nitrates leave the field. Farmers put them back in three ways: **artificial fertilisers**, which contain nitrates or ammonium compounds that plants can absorb quickly; **manure** or compost, which decomposers and nitrifying bacteria slowly turn into nitrates; and **crop rotation**, growing a different crop in a field each year, including **legumes** such as peas, beans or clover. The nitrogen-fixing bacteria in the legumes' root nodules add nitrogen compounds to the soil, and ploughing the plants in afterwards releases more.
 D: bio-gcse-decomposers-return
 !: "Plants take nitrogen gas straight from the air." Plants absorb nitrogen as nitrate ions through their roots; only some bacteria can use nitrogen gas.
 M1@4: Which bacteria convert nitrogen gas into compounds that plants can use? | Nitrogen-fixing bacteria | Denitrifying bacteria | Decomposers | Nitrifying bacteria | Nitrogen-fixing bacteria, such as Rhizobium in root nodules, turn nitrogen gas into nitrogen compounds. Denitrifying bacteria do the reverse.
@@ -16162,6 +16164,7 @@ Q: What are fossil fuels? | Coal, oil and gas, formed from remains buried millio
 Q: Why are peas and clover able to grow well in soil low in nitrates? | Their root nodules contain nitrogen-fixing bacteria that supply nitrogen compounds.
 Q: Name two ways nitrogen gas is fixed. | Lightning and nitrogen-fixing bacteria.
 Q: What is desalination? | Removing salt from sea water to make potable water.
+Q: How does crop rotation keep nitrates in the soil? | It includes legumes, whose root nodule bacteria fix nitrogen; ploughing them in adds nitrogen compounds that become nitrates.
 SUM: Materials cycle through living and non-living parts of ecosystems.
 SUM: Photosynthesis takes in carbon dioxide; respiration, decay and combustion return it.
 SUM: The water cycle provides fresh water on land through evaporation and precipitation.
@@ -24059,6 +24062,8 @@ P: A **flowering plant** has these features:
 - Its flowers produce **seeds**, and the seeds are held inside a **fruit**.
 - It has **veins** (vascular bundles) in the leaves and stems that carry water and food.
 P: Flowering plants split into two groups. A **monocotyledon** (monocot) has one seed leaf, leaves with parallel veins and narrow blades, such as grass. A **dicotyledon** (dicot) has two seed leaves and leaves with a branching network of veins, such as a rose.
+P: Ferns and flowering plants both belong to the **plant kingdom**, so the features used to tell them apart are those of reproduction and structure, not simply being green.
+P: The **flowers** help too. In a monocot, the petals and other flower parts usually come in **threes** or multiples of three, as in a lily or tulip. In a dicot, they usually come in **fours or fives**, as in a buttercup or rose.
 DNEED: Side-by-side leaf drawings of a grass leaf with parallel veins and a rose leaf with branching veins, each labelled
 !: "Flowers are only for decoration." A flower is the plant's reproductive organ, and it is how a flowering plant makes seeds.
 M2@2: A plant has flowers, and its seeds develop inside fruits. What is it? | A flowering plant | A fern plant | A moss plant | An algal plant | Flowers that make seeds inside fruits are the defining feature of flowering plants.
@@ -24096,8 +24101,9 @@ SUM: Ferns have fronds, make spores and have no flowers or seeds.
 SUM: Flowering plants make flowers, and seeds inside fruits.
 SUM: Monocots have one seed leaf and parallel veins; dicots have two seed leaves and branching veins.
 SUM: To classify a plant, look for flowers, fruits, fronds and spores.
-SRC: Cambridge IGCSE Biology (0610) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
-SRC: Cambridge IGCSE (9-1) Biology (0970) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
+SRC: Cambridge IGCSE Biology (0610) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-10 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
+SRC: Cambridge IGCSE (9-1) Biology (0970) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-10 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
+SRC: Cambridge International, Cambridge O Level Biology (5090) syllabus, section 2.2 "Classification" | standard | 2026-12-10 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
 
 ## Apoptosis: programmed cell death
 TIER: Expert-reviewed
@@ -35229,6 +35235,58 @@ SRC: WJEC Eduqas, A Level Biology specification, Component 1, enzymes | standard
 SRC: WJEC, A Level Biology specification, Unit 1, enzymes | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Biology 2e, 6.5 Enzymes | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
+## Enzymes inside and outside cells
+TIER: AI-checked
+S: Every enzyme is made inside a cell, but not every enzyme stays there. This lesson compares enzymes that do their job within the cell that made them with enzymes that are released to work somewhere else, and gives examples of each.
+LV: A level · Eduqas / WJEC
+O: Distinguish intracellular from extracellular enzymes and give examples of intracellular enzymes
+O: Describe how extracellular enzymes are made and released, and give examples of where they work
+REQ: eduqas-a-level-biology:section-b.100 @1,2
+REQ: wjec-a-level-biology:section-b.120 @1,2
+H: Intracellular enzymes @1
+HOOK: Your liver cells break down hydrogen peroxide thousands of times a second, yet none of the enzyme doing it ever leaves the cell. Why do some enzymes stay at home while others are sent out?
+P: All enzymes are proteins made on **ribosomes**. An **intracellular enzyme** catalyses reactions **inside the cell** that made it. It may be free in the **cytoplasm**, bound to a membrane, or held inside an organelle such as a mitochondrion or chloroplast.
+- **Catalase** inside peroxisomes breaks down **hydrogen peroxide**, a toxic by-product of metabolism, into water and oxygen.
+- The enzymes of **respiration**, such as those of glycolysis in the cytoplasm and of the Krebs cycle in the mitochondrial matrix, stay in the cell where the ATP is needed.
+- **DNA polymerase** works in the **nucleus**, joining nucleotides during DNA replication.
+- **Rubisco** works in the **stroma** of chloroplasts, fixing carbon dioxide in the Calvin cycle.
+DNEED: Liver cell with peroxisomes in which catalase converts hydrogen peroxide into water and oxygen bubbles
+P: Enzymes acting intracellularly in this way keep their substrates and products where the cell can use them, and reactions in different compartments can be kept apart.
+DNEED: Cell diagram showing catalase in a peroxisome, DNA polymerase in the nucleus, respiratory enzymes in the cytoplasm and mitochondrion, and secretory vesicles carrying an enzyme out of the cell by exocytosis
+!: "Intracellular enzymes are made inside the cell; extracellular enzymes are made outside it." Both kinds are made on ribosomes inside cells. The difference is where they work.
+M1@1: Which of these is an intracellular enzyme? | Catalase breaking down hydrogen peroxide in a liver cell | Amylase digesting starch in the mouth | Trypsin digesting protein in the small intestine | Enzymes released by a fungus onto bread | Catalase works inside the cell that made it. The others are secreted and act outside cells.
+K: **Intracellular enzymes** work **inside** the cell that made them, e.g. **catalase**, **respiratory enzymes**, **DNA polymerase**, **Rubisco**.
+H: Extracellular enzymes @2
+P: An **extracellular enzyme** is made in one cell, released, and catalyses reactions **outside** that cell. Many break large molecules into small ones that can then be absorbed.
+P: The route out of the cell runs through the **secretory pathway**: the enzyme is made on ribosomes of the **rough endoplasmic reticulum**, packed into vesicles, modified in the **Golgi apparatus**, and carried in **secretory vesicles** that fuse with the cell surface membrane, releasing it by **exocytosis**.
+- **Salivary amylase** is secreted into the mouth and hydrolyses starch to maltose.
+- **Trypsin** is secreted by the pancreas into the small intestine and hydrolyses proteins to peptides.
+DNEED: Fungal hyphae on bread secreting enzymes outwards and absorbing the small soluble products back into the hyphae
+- **Saprotrophic fungi** and bacteria secrete enzymes such as cellulases and proteases onto dead material, then absorb the soluble products.
+P: Enzymes acting extracellularly could also digest the tissues that release them. Some are therefore secreted in an inactive form, e.g. trypsin starts as **trypsinogen**, so they do not digest the cells that make them.
+ALT: analogy | An intracellular enzyme is a cook working in the kitchen. An extracellular enzyme is a meal kit sent out of the kitchen to be finished at the customer's table.
+M1@2: Which organelle packages an extracellular enzyme into vesicles before it leaves the cell? | Golgi apparatus | Mitochondrion | Nucleus | Lysosome | The Golgi apparatus modifies the enzyme and packages it into secretory vesicles, which release it by exocytosis.
+SA2@2: Explain why a saprotrophic fungus releases its digestive enzymes outside its hyphae. | Its food is large insoluble molecules in dead material, which cannot enter the cells. The secreted enzymes hydrolyse them into small soluble molecules that the hyphae can absorb. | Food molecules too large / insoluble to enter ; Enzymes hydrolyse them into small soluble products that are absorbed
+K: **Extracellular enzymes** are made on the **RER**, packaged by the **Golgi** and released by **exocytosis**; they act **outside** the cell, e.g. **amylase**, **trypsin**, fungal enzymes in **saprotrophic** nutrition.
+EXAM2#biology-u15-571-e1@1: Explain the difference between an intracellular enzyme and an extracellular enzyme. | 2 | An intracellular enzyme catalyses reactions inside the cell that made it. An extracellular enzyme is secreted by the cell and catalyses reactions outside it. | Intracellular: acts inside the cell that made it ; Extracellular: released, acts outside the cell | Saying extracellular enzymes are made outside cells ; Defining only one type |  | Explain the difference means define both. One mark each.
+EXAM3#biology-u15-571-e2@2: Describe how a cell in the pancreas produces and releases a digestive enzyme. | 3 | The enzyme is made on ribosomes on the rough endoplasmic reticulum. It is carried in vesicles to the Golgi apparatus, where it is modified and packaged into secretory vesicles. These fuse with the cell surface membrane and release the enzyme by exocytosis. | Made on ribosomes of the RER ; Modified and packaged in the Golgi ; Vesicles fuse with membrane, exocytosis | Saying the enzyme is made in the Golgi ; Naming organelles with no sequence |  | Describe means give the steps in order. One mark for each stage.
+EXAM2#biology-u15-571-e3@1: Give one example of an intracellular enzyme and one of an extracellular enzyme, and state where each works. | 2 | Catalase is an intracellular enzyme that works inside peroxisomes. Amylase is an extracellular enzyme that works in the mouth. | Catalase, inside peroxisomes ; Amylase, in the mouth | Examples with no location ; Giving two of the same kind |  | Credit any valid example, such as DNA polymerase or trypsin.
+EV: established | Intracellular enzymes such as catalase and respiratory enzymes act inside the cell that produced them, while extracellular enzymes such as amylase and trypsin are secreted by exocytosis and act outside it.
+T: Intracellular enzyme | An enzyme that catalyses reactions inside the cell that made it
+T: Extracellular enzyme | An enzyme that is released from the cell that made it and works outside that cell
+T: Catalase | An intracellular enzyme that breaks down hydrogen peroxide into water and oxygen
+T: Exocytosis | Release of substances from a cell when a vesicle fuses with the cell surface membrane
+T: Secretory vesicle | A vesicle from the Golgi apparatus that carries a product to the cell surface for release
+Q: What is an intracellular enzyme? | An enzyme that works inside the cell that made it.
+Q: Name an extracellular enzyme and where it works. | Trypsin, in the small intestine (or amylase, in the mouth).
+Q: How are extracellular enzymes released? | By exocytosis, when secretory vesicles fuse with the cell surface membrane.
+SUM: All enzymes are made on ribosomes inside cells.
+SUM: Intracellular enzymes, such as catalase and DNA polymerase, work inside the cell that made them.
+SUM: Extracellular enzymes, such as amylase and trypsin, pass through the RER and Golgi and are released by exocytosis to work outside the cell.
+SRC: Eduqas, A level Biology specification, component 1 "Biological molecules and enzymes" | standard | 2026-12-10 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, A level Biology specification, unit 1 "Enzymes" | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": enzymes as protein catalysts and where they act | secondary | 2026-12-15 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
 ## Eukaryotic cell structure and organelles
 TIER: Expert-reviewed
 S: Every animal, plant, fungus and protist is built from eukaryotic cells, each divided into membrane-bound compartments with separate jobs. This lesson goes organelle by organelle, then shows how cells specialise and are organised into tissues, organs and systems.
@@ -40325,6 +40383,7 @@ O: Describe how a team of health professionals shares the care of a person with 
 O: Describe how the fasting blood glucose test, the glucose tolerance test and biosensors are used to diagnose and monitor diabetes
 O: Discuss how rising numbers of people with diabetes are likely to affect populations and health services in the future
 O: Describe the features of hypoglycaemia and hyperglycaemia, and how lifestyle affects blood glucose control
+O: Describe how synthetic insulin is made by genetically modified microorganisms and how it is used to treat diabetes
 REQ: aqa-a-level-biology:3.6.4.2.g @1
 REQ: aqa-a-level-biology:3.6.4.2.h @2
 REQ: aqa-a-level-biology:3.6.4.2.RP11 @3
@@ -40332,6 +40391,7 @@ REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.32 @4
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.13 @5
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.16 @6
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.2.4 @7
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.1.7 @8
 PRE: Insulin, glucagon, adrenaline and the liver
 H: Two types of diabetes @1
 HOOK: Before insulin injections were first used in 1922, children with type I diabetes usually survived only months after diagnosis.
@@ -40412,6 +40472,15 @@ P: Water matters too. The extra urine of hyperglycaemia removes water, and **osm
 D: bio-glucose-factors-al
 M1@7: A person with type I diabetes becomes shaky and confused after skipping lunch. What is most likely? | Hypoglycaemia | Hyperglycaemia | Dehydration only | Too little insulin | Missing a meal after injecting insulin lets blood glucose fall too low.
 K: **Hypoglycaemia** (glucose too low): shaking, sweating, confusion, possible unconsciousness. **Hyperglycaemia** (too high): **thirst**, much **urine**, tiredness, long-term vessel damage. **Diet**, **exercise**, **weight** and **hydration** all affect control.
+H: Making and using synthetic insulin @8
+P: Insulin for injections was once taken from the pancreases of slaughtered pigs and cattle. Today almost all of it is **synthetic insulin** (human insulin made outside the body), produced using **recombinant DNA** technology.
+- The human gene that codes for insulin is cut out, or made from its mRNA using **reverse transcriptase**, and inserted into a **plasmid**.
+- The plasmid is taken up by bacteria (such as *E. coli*) or yeast, which are grown in large **fermenters**. Each cell reads the human gene and makes the insulin protein.
+- The insulin is extracted and purified, then may be altered slightly to make **fast-acting** or **long-acting** forms.
+P: People with type I diabetes inject synthetic insulin under the skin with a pen or deliver it with a pump, matching the dose to meals and exercise. Compared with animal insulin it is identical to the human hormone, so it causes fewer allergic reactions, it can be made in any quantity, and it raises fewer ethical and religious objections.
+DNEED: Flow diagram showing the human insulin gene inserted into a plasmid, taken up by bacteria, grown in a fermenter and the insulin purified
+M1@8: Why is insulin made by genetically modified bacteria preferred to insulin from pigs? | It matches human insulin, so causes fewer allergies | It can be swallowed as a tablet instead | It no longer needs to be injected at all | It permanently cures type I diabetes | Bacteria carrying the human gene make a protein the same as human insulin, so the immune system rarely reacts to it.
+K: **Synthetic insulin** is made by inserting the human insulin gene into a **plasmid**, putting it into bacteria or yeast and growing them in **fermenters**; it is purified and injected, with fewer reactions than animal insulin.
 EXAM3#biology-u15-149-e1@1: Explain why people with type I diabetes are treated with insulin injections but many people with type II diabetes are not. | 3 | In type I the beta cells are destroyed, so no insulin is made → insulin must be injected to replace it → in type II insulin is still made but cells respond less, so diet and exercise can control glucose. | In type I no insulin is made → insulin must be injected ; In type II insulin is still made but cells respond less ; Diet and exercise can control glucose in type II | Saying type II is caused by eating sugar alone ; Saying insulin can be taken as a tablet |  | One mark per point; the type I and type II contrast must be clear.
 EXAM2#biology-u15-149-e2@3: Suggest two variables that must be controlled when making a calibration curve for glucose with Benedict's reagent. | 2 | The volume of Benedict's reagent added to each tube, and the time and temperature of heating. | Volume of Benedict's reagent ; Time and temperature of heating | Glucose concentration ; Colour of the solution |  | Accept volume of glucose solution.
 EXAM3#biology-u15-149-e3@5: Describe how a glucose tolerance test is carried out and how the result shows that a person has diabetes. | 3 | The person fasts, then drinks a glucose solution. Blood samples are taken at intervals over about two hours and the glucose concentration measured. In a person with diabetes the concentration rises higher than normal and stays high instead of falling back. | Fast, then drink glucose solution ; Blood samples taken at intervals and glucose measured ; Concentration stays high / does not return to normal | Saying insulin is drunk ; Saying urine is tested only |  | Accept a description of a graph that stays above the healthy curve.
@@ -40430,6 +40499,8 @@ T: Biosensor | A device that uses a biological molecule, such as an enzyme, to p
 T: Diabetes complications | Long-term damage caused by high blood glucose, such as heart disease, kidney failure, sight loss and foot ulcers
 T: Hypoglycaemia | A blood glucose concentration that is too low
 T: Hyperglycaemia | A blood glucose concentration that is too high
+T: Synthetic insulin | Human insulin made by genetically modified microorganisms rather than taken from animals
+T: Recombinant DNA | DNA made by joining DNA from two different sources, such as a human gene and a bacterial plasmid
 Q: Why can insulin not be taken by mouth? | It is a protein, so it would be digested by protease enzymes in the gut.
 Q: Which type of diabetes is linked to obesity? | Type II diabetes, in which cells become less responsive to insulin.
 Q: Why is the Benedict's precipitate removed before using the colorimeter? | So the reading measures only the blue solution left, not the suspended solid.
@@ -40439,6 +40510,7 @@ Q: Why does a person with diabetes see a podiatrist? | To check the feet for poo
 Q: What does the enzyme in a glucose biosensor do? | It reacts with glucose to produce an electrical signal.
 Q: Why is preventing type II diabetes a priority for health services? | Treating its long-term complications is very costly, and the number of cases is projected to keep rising.
 Q: Give two signs of hyperglycaemia. | Any two: great thirst, passing a lot of urine, tiredness, blurred vision, glucose in the urine.
+Q: How do bacteria come to make human insulin? | The human insulin gene is put into a plasmid that the bacteria take up, so they make the insulin protein.
 SUM: Type I diabetes: beta cells destroyed; treated with insulin injections.
 SUM: Type II diabetes: cells respond less to insulin; linked to obesity; controlled by diet and exercise.
 SUM: Health advisers and the food industry take different positions on rising type II diabetes.
@@ -40449,6 +40521,7 @@ SUM: A multidisciplinary team (nurse, dietitian, retinal screener, podiatrist) s
 SUM: Fasting tests, tolerance tests and biosensors measure blood glucose to diagnose and monitor diabetes.
 SUM: Rising obesity and ageing mean more type II diabetes, more complications and higher health costs.
 SUM: Hypoglycaemia is glucose too low, hyperglycaemia too high, and lifestyle changes help keep it in range.
+SUM: Synthetic insulin is made by genetically modified bacteria or yeast in fermenters and is injected to treat diabetes.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.2 "Control of blood glucose concentration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
 SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 08.4: type I and type II diabetes | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
@@ -40965,8 +41038,10 @@ LV: A level · Eduqas and WJEC
 O: Interpret an oscilloscope trace of an action potential
 O: Describe how a prepared transverse section of spinal cord is observed
 O: Use a computer model to predict how changes affect an action potential
+O: Explain how ion movements produce the resting potential and action potential, and how an impulse is conducted along an axon
 REQ: eduqas-a-level-biology:section-b.424 @1,2,3
 REQ: wjec-a-level-biology:section-b.365 @1,2,3
+REQ: ocr-a-level-biology-a-h020-h420-2:5.1.2.14 @4
 H: Reading an oscilloscope trace @1
 HOOK: A nerve impulse lasts about a millisecond, far too quick to see, until an oscilloscope draws it.
 P: An **oscilloscope** shows **potential difference** (vertical axis) against **time** (horizontal axis). A trace of an **action potential** shows the **resting potential** (about −70 mV), a rapid **depolarisation** to about +40 mV, **repolarisation** and a short **hyperpolarisation** before the resting level returns.
@@ -40986,6 +41061,15 @@ DNEED: Diagram comparing impulse jumping between nodes of Ranvier in a myelinate
 M3@3: Why should predictions from a computer model be checked against real data? | The model is based on assumptions | Computers cannot do calculations | Real data always matches the model | Models cannot change factors | A model simplifies reality, so its results may not match living nerve tissue.
 SA3@3: Evaluate the use of a computer model to study nerve impulses. | Models allow factors such as myelination to be changed quickly without harming living tissue. However they depend on assumptions, so predictions must be checked against real oscilloscope data. | Factors changed easily without harm ; Based on assumptions ; Check against real data
 K: Models let you **change one factor** at a time and compare with real traces, but depend on **assumptions**.
+H: What causes the trace @4
+P: In mammals, the generation of a nerve impulse and its transmission along an axon both depend on ions crossing the axon membrane, and these movements give the trace its shape.
+- **Resting potential**: the **sodium-potassium pump** uses ATP to move 3 Na⁺ out for every 2 K⁺ in. The membrane is more permeable to K⁺, which diffuses back out, so the inside stays about 70 mV negative.
+- **Depolarisation**: a stimulus opens **voltage-gated sodium channels**. Na⁺ floods in, and once the **threshold** is passed more channels open, so the inside becomes positive.
+- **Repolarisation**: the sodium channels close and **voltage-gated potassium channels** open; K⁺ diffuses out and the inside becomes negative again. Too much K⁺ leaves, giving hyperpolarisation, while the **refractory period** stops a new impulse straight away.
+P: The impulse travels because Na⁺ entering one region spreads sideways as **local currents**, depolarising the next region to threshold. The refractory region behind stops it going backwards. In a **myelinated** axon this happens only at the nodes of Ranvier, so the impulse jumps between them and travels much faster.
+DNEED: Section of axon membrane showing the sodium-potassium pump and voltage-gated sodium and potassium channels during an action potential
+M1@4: What causes the rapid depolarisation seen on the trace? | Sodium ions diffuse in through voltage-gated channels | Potassium ions diffuse out through open channels | The sodium-potassium pump moves sodium ions out | Chloride ions leave the axon | Opening voltage-gated sodium channels lets Na+ flood in, so the inside becomes positive.
+K: **Resting potential**: Na⁺/K⁺ pump and K⁺ leaking out. **Depolarisation**: Na⁺ in through **voltage-gated channels** past **threshold**. **Repolarisation**: K⁺ out. **Local currents** carry the impulse along, one way because of the **refractory period**.
 EXAM3#biology-u15-512-e1@1: Describe what an oscilloscope trace of an action potential shows. | 3 | The potential difference rises quickly from the resting potential as depolarisation occurs. It then falls during repolarisation, dips below resting potential in hyperpolarisation, then returns to rest. | depolarisation ; repolarisation ; hyperpolarisation | Saying the trace shows sodium concentration |  | Accept numerical values near -70 mV and +40 mV.
 EXAM2#biology-u15-512-e2@2: Describe the appearance of a transverse section of spinal cord under a low-power microscope. | 2 | An H-shaped area of grey matter lies in the centre. It is surrounded by white matter. | Central H-shaped grey matter ; Surrounded by white matter | Saying grey matter is outside |  | Accept a central canal being mentioned.
 EXAM3#biology-u15-512-e3@3: Explain how a computer model could be used to predict the effect of myelination on the speed of nerve impulses. | 3 | The model would be run with and without myelin, keeping other factors the same. In the myelinated case impulses jump between nodes of Ranvier, so conduction is faster. Predictions would be compared with real traces. | run with and without myelin ; jump between nodes of Ranvier ; compared with real traces | Saying myelin slows impulses |  | Any three of these points earn the three marks.
@@ -40996,15 +41080,19 @@ T: Depolarisation | The rapid rise in potential across a membrane as an impulse 
 T: Grey matter | Nervous tissue rich in cell bodies, found at the centre of the spinal cord
 T: White matter | Nervous tissue made mostly of myelinated axons
 T: Model | A simplified representation used to make predictions
+T: Refractory period | The short time after an action potential when that region of membrane cannot fire again
+T: Local currents | Sideways movements of ions that depolarise the next region of the axon membrane
 Q: What two quantities does an oscilloscope trace plot? | Potential difference against time.
 Q: What is the approximate resting potential of a neurone? | About -70 millivolts, inside relative to outside.
 Q: Which part of the spinal cord is rich in cell bodies? | The grey matter, found at the centre.
 Q: Why does myelination speed up conduction? | The impulse jumps between nodes of Ranvier.
 Q: Why must models be checked against real data? | They depend on assumptions and may not match living tissue.
+Q: Why does an impulse travel in only one direction along an axon? | The region behind it is in its refractory period and cannot be depolarised again.
 SUM: An oscilloscope trace plots potential difference against time during an action potential.
 SUM: Spinal cord has central grey matter surrounded by white matter.
 SUM: Computer models let one factor be changed but depend on assumptions.
-SRC: WJEC Eduqas, A Level Biology specification, section on practical and investigative techniques | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SUM: Na+ entering through voltage-gated channels depolarises the axon; K+ leaving repolarises it, and local currents pass the impulse along.
+SRC: WJEC Eduqas, A Level Biology specification, section on practical and investigative techniques | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
 
 ## ADH and water reabsorption in the kidney
