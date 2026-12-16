@@ -3,6 +3,7 @@
 // the account screen says plainly that it creates a free account, and comes only after the first win. Pro isn't
 // offered here at all: it's offered after a first study pack, about that pack (kit/app/pro-preview.js).
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
+import { GROUPS as SITES } from "../core/sites.js";
 import { EXPERIMENTS, assign } from "../core/experiments.js";
 import { STEPS, WHEN, ONE_PICKS, FOCUS_MAX, matchCourse, recallFor, cleanAnswers, studySetup, profilePatch, answerEvent } from "./welcome.js";
 
@@ -68,10 +69,13 @@ export async function renderWelcome(stepArg, d) {
 
   const card = (group, [v, t, desc, ic], on) => `<button type="button" class="onb-card" data-g="${group}" data-v="${esc(v)}" aria-pressed="${on ? "true" : "false"}">${ic ? `<span class="onb-ic">${icon(ic)}</span>` : ""}<b>${esc(t)}</b>${desc ? `<span>${esc(desc)}</span>` : ""}</button>`;
   const picks = ONE_PICKS.map((s) => cat.find((c) => c.slug === s)).filter(Boolean);
+  // each subject in its own Gradify site's colour, as the Subjects menu shows it
+  const siteC = new Map(SITES.flatMap((g) => g.items).map((x) => [x.n, "#" + x.c]));
+  const hue = (c) => siteC.get(c.site) || c.accent || "#4641ff";
 
   const S = {
     one: ["What's the one thing you want to make progress on this week?", "Just one. Gradify builds your week around it, and you can change it any time.",
-      `<div class="wel-chips wel-chips-solo" role="group" aria-label="Subjects">${picks.map((c) => `<button type="button" class="wel-chip" data-pick="${esc(c.slug)}" aria-pressed="${ans.subjects[0] === c.slug ? "true" : "false"}">${esc(c.name)}</button>`).join("")}</div>
+      `<div class="wel-chips wel-chips-solo" role="group" aria-label="Subjects">${picks.map((c) => `<button type="button" class="wel-chip" style="--sc:${esc(hue(c))}" data-pick="${esc(c.slug)}" aria-pressed="${ans.subjects[0] === c.slug ? "true" : "false"}">${esc(c.name)}</button>`).join("")}</div>
        <div class="onb-date wel-own"><label><span>Or say it in your own words</span><input type="text" id="wel-focus" maxlength="${FOCUS_MAX}" autocomplete="off" value="${esc(ans.focus)}" placeholder="e.g. Biology Paper 1, or my driving theory test"></label></div>`],
     when: ["When do you want it done by?", ans.focus || course ? `For ${esc(ans.focus || course.name)}.` : "Gradify paces your week from this.",
       `<div class="onb-cards">${WHEN.map((x) => card("when", x, ans.when === x[0])).join("")}</div>`

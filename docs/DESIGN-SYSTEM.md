@@ -140,6 +140,10 @@ white, white on black), with a glint that runs round it, still when motion is re
   Topic pages show real superscripts in formulas (aᵐ⁺ⁿ, not am+n).
   A subject site's home on a phone: steps you swipe, topics and features two to a row, the day in a 2 x 2
   (end of `kit/styles/subsite.css`). Course banners on subject-site homes are one or two lines.
+- *Subjects in their own colours.* In the header's Subjects menu each subject has its Gradify site's colour (a dot
+  on desktop; on a phone a pale chip in that colour, 12px corners, no border) under group headings in the group's
+  colour; the app's set-up chips match. The study picker's "Or browse" links are small tinted 12px buttons. A
+  lesson's first step shows where it sits as a tag in the lesson's colour, and its time and concepts as coloured pills.
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are

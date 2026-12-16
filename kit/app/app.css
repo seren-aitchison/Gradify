@@ -2831,3 +2831,14 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root body .tabbar a[aria-current="true"] { color: var(--g-accent) !important; background: color-mix(in srgb, var(--g-accent) 13%, transparent) !important; box-shadow: none !important; }
 :root body .tabbar a[aria-current="true"] svg { color: var(--g-accent); }
 @media (max-width: 1099px) { :root body.app-body header.app-bar.bar.glass { border-color: var(--gl-sheet-edge) !important; box-shadow: none !important; } }
+
+/* ---------- set-up, December 2026: subjects in their own colours, quieter skips, a lighter placeholder ---------- */
+:root:not(#gl) .wel-chip[style*="--sc"] { border-radius: 12px; border: 2px solid transparent; background: color-mix(in srgb, var(--sc) 16%, var(--bg, #fff)); color: color-mix(in srgb, var(--sc) 30%, #15151f); font-weight: 650; transition: transform .15s, background .15s; }
+:root:not(#gl) .wel-chip[style*="--sc"]:hover { background: color-mix(in srgb, var(--sc) 22%, var(--bg, #fff)); transform: translateY(-1px); }
+:root:not(#gl) .wel-chip[style*="--sc"]:active { transform: translateY(1px); }
+:root:not(#gl) .wel-chip[style*="--sc"][aria-pressed="true"] { border-color: color-mix(in srgb, var(--sc) 70%, #15151f); background: color-mix(in srgb, var(--sc) 26%, var(--bg, #fff)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sc) 45%, transparent); }
+:root[data-theme="dark"]:not(#gl) .wel-chip[style*="--sc"] { background: color-mix(in srgb, var(--sc) 22%, #16161f); color: color-mix(in srgb, var(--sc) 35%, #fff); }
+:root:not(#gl) .onb-skip { min-height: 36px; padding: 0 14px; border-radius: 12px; text-decoration: none; font-weight: 600; }
+:root:not(#gl) .onb-skip:hover { background: color-mix(in srgb, var(--fg) 7%, transparent); color: var(--fg); }
+:root:not(#gl) .onb input::placeholder, :root:not(#gl) .wel-own input::placeholder { font-weight: 400; color: color-mix(in srgb, var(--fg) 45%, transparent); }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) .wel-chip[style*="--sc"] { transition: none; transform: none !important; } }

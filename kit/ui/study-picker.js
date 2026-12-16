@@ -72,6 +72,13 @@ const CSS = `
 .sp-lv .sp-ic svg{width:22px;height:22px}
 .sp-lv b{align-self:end;font-size:16px;font-weight:650}.sp-lv small{align-self:start}
 :root[data-theme="dark"] .sp-lv .sp-ic{color:color-mix(in srgb,var(--k) 55%,#fff);background:color-mix(in srgb,var(--k) 26%,transparent)}
+.sp-browse{gap:8px;margin-top:16px}.sp-browse span{margin-right:4px;color:var(--mute,#555);font-size:13.5px;font-weight:600}
+.sp-browse a{min-height:34px;padding:0 13px;border-radius:12px;background:color-mix(in srgb,var(--g-accent,#4641ff) 9%,transparent);color:color-mix(in srgb,var(--g-accent,#4641ff) 82%,#111);font-size:13.5px;font-weight:650;text-decoration:none;transition:background .15s,transform .15s}
+.sp-browse a:hover{background:color-mix(in srgb,var(--g-accent,#4641ff) 16%,transparent);transform:translateY(-1px)}.sp-browse a:active{transform:translateY(1px)}
+.sp-browse a:focus-visible{outline:3px solid var(--g-accent,#4641ff);outline-offset:2px}
+.sp-browse a:nth-of-type(2){background:color-mix(in srgb,#0f8a6b 11%,transparent);color:#0b6b53}.sp-browse a:nth-of-type(3){background:color-mix(in srgb,#c4490a 11%,transparent);color:#9a3a08}.sp-browse a:nth-of-type(4){background:color-mix(in srgb,#c22a63 10%,transparent);color:#a3204f}
+:root[data-theme="dark"] .sp-browse a{color:#c9c7ff}:root[data-theme="dark"] .sp-browse a:nth-of-type(2){color:#7fe0c3}:root[data-theme="dark"] .sp-browse a:nth-of-type(3){color:#ffb48a}:root[data-theme="dark"] .sp-browse a:nth-of-type(4){color:#ff9cc0}
+@media (prefers-reduced-motion:reduce){.sp-browse a{transition:none}.sp-browse a:hover,.sp-browse a:active{transform:none}}
 @media (min-width:900px){.sp-pane>.sp-grid:has(.sp-lv){grid-template-columns:repeat(4,1fr);gap:12px}}
 @media (max-width:640px){.sp-pane>.sp-grid:has(.sp-lv){grid-template-columns:1fr 1fr;gap:8px}.sp-lv{grid-template-columns:1fr;grid-template-rows:auto;row-gap:6px;align-items:start;min-height:0;padding:12px}.sp-lv .sp-ic{grid-row:auto;width:34px;height:34px;border-radius:10px}.sp-lv .sp-ic svg{width:18px;height:18px}.sp-lv b{font-size:15px;line-height:1.2}.sp-lv small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:12.5px;line-height:1.35}}
 @media (prefers-reduced-motion:reduce){.sp-opt{transition:none}.sp-opt:hover,.sp-opt:active{transform:none}}`;
@@ -82,7 +89,7 @@ export function mountStudyPicker(el, { title = "What are you studying?", sub = "
   let level = null, subject = null, subjectName = "";
   const mine = () => { const list = studying(); return list.length ? `<div class="sp-mine" aria-label="Your courses">${list.map((x) => `<a href="${esc(specHref(x.spec))}">${esc(x.name)}<button type="button" data-forget="${esc(x.spec)}" aria-label="Remove ${esc(x.name)} from your courses">×</button></a>`).join("")}</div>` : ""; };
   const crumbs = () => level ? `<nav class="sp-crumbs" aria-label="Your choices"><button type="button" data-to="levels">All levels</button>›${subject ? `<button type="button" data-to="subjects">${esc(LEVELS.find((l) => l.key === level).name)}</button>›<span aria-current="step">${esc(subjectName)}</span>` : `<span aria-current="step">${esc(LEVELS.find((l) => l.key === level).name)}</span>`}</nav>` : "";
-  const moreHtml = more ? `<p class="sp-more">Or browse: <a href="/explore.html#/subjects">by subject</a><a href="/explore.html#/boards">by exam board</a><a href="/explore.html#/countries">by country</a><a href="/explore.html#/pathways">everything</a></p>` : "";
+  const moreHtml = more ? `<p class="sp-more sp-browse"><span>Or browse</span><a href="/explore.html#/subjects">By subject</a><a href="/explore.html#/boards">By exam board</a><a href="/explore.html#/countries">By country</a><a href="/explore.html#/pathways">Everything</a></p>` : "";
   const frame = (inner, step) => {
     el.innerHTML = `<section class="sp" aria-labelledby="sp-h"><h2 id="sp-h">${esc(title)}</h2><p>${esc(sub)}</p>${mine()}${crumbs()}<div class="sp-pane" aria-live="polite" data-step="${step}">${inner}</div>${moreHtml}</section>`;
     el.querySelectorAll("[data-forget]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); forget(b.dataset.forget); draw(); }));

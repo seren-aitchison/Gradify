@@ -6,6 +6,13 @@
 //   import { mountJump } from "kit/ui/jump.js";   mountJump(headerElement);   // idempotent
 
 import { esc } from "../core/text.js";
+import { GROUPS as SITES } from "../core/sites.js";
+
+/** the colours the groups take in turn (violet, teal, orange, pink, blue, green), as the free pages' sections do */
+export const GROUP_HUES = ["#7a3fd1", "#0f8a6b", "#c4490a", "#c22a63", "#1c6dd0", "#2b8a3e"];
+const SITE_C = new Map(SITES.flatMap((g) => g.items).map((x) => [x.n.toLowerCase(), "#" + x.c]));
+/** a subject's colour: its Gradify site's own (from its course's address), else its group's */
+export const hueOf = (s, gi = 0) => SITE_C.get((s.course || "").split("/")[1]) || GROUP_HUES[gi % GROUP_HUES.length];
 
 /**
  * The subjects on the Subjects page, by group: [{ group, items: [{ name, href, course }] }]. `doc` is the parsed
@@ -37,8 +44,8 @@ const load = () => (cache ||= fetch("/subjects/", { credentials: "same-origin" }
   .then((t) => subjectGroups(new DOMParser().parseFromString(t, "text/html")))
   .catch(() => []));
 
-const panelHTML = (groups) => `<div class="gj-cols">${groups.map((g) => `<section><h3>${esc(g.group)}</h3><ul>${g.items.map((s) =>
-  `<li><a href="${esc(s.href)}">${esc(s.name)}</a>${s.course ? `<a class="gj-course" href="${esc(s.course)}" aria-label="${esc(s.name)} course">Course</a>` : ""}</li>`).join("")}</ul></section>`).join("")}</div>
+const panelHTML = (groups) => `<div class="gj-cols">${groups.map((g, gi) => `<section style="--gc:${GROUP_HUES[gi % GROUP_HUES.length]}"><h3>${esc(g.group)}</h3><ul>${g.items.map((s) =>
+  `<li style="--sc:${hueOf(s, gi)}"><a href="${esc(s.href)}"><i aria-hidden="true"></i>${esc(s.name)}</a>${s.course ? `<a class="gj-course" href="${esc(s.course)}" aria-label="${esc(s.name)} course">Course</a>` : ""}</li>`).join("")}</ul></section>`).join("")}</div>
   <p class="gj-foot"><a href="/subjects/">All subjects</a><a href="/exam-boards/">By exam board</a><a href="/explore.html">Explore everything</a></p>`;
 
 let mounted = false;
@@ -87,7 +94,7 @@ export function mountJump(bar = document.querySelector("header.hub-bar")) {
       d.dataset.filled = "1";
       load().then((g) => {
         d.querySelector(".gj-m-list").innerHTML = g.length
-          ? g.map((x) => `<p>${esc(x.group)}</p>${x.items.map((s) => `<a href="${esc(s.href)}">${esc(s.name)}</a>`).join("")}`).join("") + '<a class="gj-all" href="/subjects/">All subjects</a>'
+          ? g.map((x, gi) => `<section style="--gc:${GROUP_HUES[gi % GROUP_HUES.length]}"><p>${esc(x.group)}</p><div>${x.items.map((s) => `<a href="${esc(s.href)}" style="--sc:${hueOf(s, gi)}">${esc(s.name)}</a>`).join("")}</div></section>`).join("") + '<a class="gj-all" href="/subjects/">All subjects</a>'
           : '<a href="/subjects/">See every subject</a>';
       });
     });
@@ -104,26 +111,32 @@ const CSS = `
 @keyframes gj-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .gj-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px 22px}
 .gj-cols h3{margin:4px 0 6px;font:800 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--fg) 58%,transparent)}
-.gj-cols section:nth-child(6n+1) h3{color:#7a3fd1}.gj-cols section:nth-child(6n+2) h3{color:#0f8a6b}.gj-cols section:nth-child(6n+3) h3{color:#c4490a}.gj-cols section:nth-child(6n+4) h3{color:#c22a63}.gj-cols section:nth-child(6n+5) h3{color:#1c6dd0}.gj-cols section:nth-child(6n) h3{color:#2b8a3e}
+.gj-cols h3{color:color-mix(in srgb,var(--gc) 78%,#111)}
 .gj-cols ul{list-style:none;margin:0 0 10px;padding:0}
 .gj-cols li{display:flex;align-items:center;gap:6px}
+.gj-cols li>a:first-child i{display:inline-block;width:8px;height:8px;margin-right:9px;border-radius:3px;vertical-align:1px;background:var(--sc)}
 .gj-cols li>a:first-child{flex:1;min-width:0;padding:6px 8px;margin-left:-8px;border-radius:8px;color:var(--fg);font:600 14.5px/1.25 var(--sans);text-decoration:none}
-.gj-cols li>a:first-child:hover,.gj-cols li>a:first-child:focus-visible{background:color-mix(in srgb,var(--g-accent,#4641ff) 9%,transparent);outline:none}
+.gj-cols li>a:first-child:hover,.gj-cols li>a:first-child:focus-visible{background:color-mix(in srgb,var(--sc,var(--g-accent,#4641ff)) 12%,transparent);outline:none}
 .gj-course{flex:none;padding:3px 8px;border-radius:999px;border:1px solid color-mix(in srgb,var(--g-accent,#4641ff) 30%,transparent);color:var(--g-accent,#4641ff);font:700 11.5px/1.2 var(--sans);text-decoration:none;opacity:0;transition:opacity .12s}
 .gj-cols li:hover .gj-course,.gj-course:focus-visible{opacity:1}
 .gj-foot{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--fg) 10%,transparent)}
 .gj-foot a{padding:7px 12px;border-radius:999px;background:color-mix(in srgb,var(--g-accent,#4641ff) 9%,transparent);color:var(--g-accent,#4641ff);font:700 13.5px/1 var(--sans);text-decoration:none}
 .gj-wait{margin:6px 2px;color:color-mix(in srgb,var(--fg) 60%,transparent)}
-:root[data-theme="dark"] .gj-cols section h3{filter:brightness(1.6)}:root[data-theme="dark"] .gj-course,:root[data-theme="dark"] .gj-foot a{color:#b9b6ff}
+:root[data-theme="dark"] .gj-course,:root[data-theme="dark"] .gj-foot a{color:#b9b6ff}
 .hub-bar #menu:has(.gj-m[open]){max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
 .gj-m>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between}
 .gj-m>summary::-webkit-details-marker{display:none}
 .gj-m>summary::after{content:"";width:8px;height:8px;margin-right:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s}
 .gj-m[open]>summary::after{transform:rotate(-135deg)}
-.gj-m-list{display:flex;flex-wrap:wrap;gap:2px 4px;padding:4px 0 10px}
-.gj-m-list p{flex-basis:100%;margin:10px 0 2px;font:800 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--fg) 58%,transparent)}
-.gj-m-list a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--fg) 14%,transparent);font-size:14.5px}
-.gj-m-list a.gj-all{border-color:transparent;color:var(--g-accent,#4641ff);font-weight:700}
+.gj-m-list{padding:2px 0 10px}
+.gj-m-list section+section{margin-top:12px}
+.gj-m-list p{margin:6px 0 8px;font:800 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--gc) 78%,#111)}
+.gj-m-list section>div{display:flex;flex-wrap:wrap;gap:6px}
+.gj-m-list section a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border:0;border-radius:12px;background:color-mix(in srgb,var(--sc) 16%,var(--bg,#fff));color:color-mix(in srgb,var(--sc) 30%,#15151f);font:650 14.5px/1.2 var(--sans);text-decoration:none}
+.gj-m-list section a:active{background:color-mix(in srgb,var(--sc) 24%,var(--bg,#fff))}
+:root[data-theme="dark"] .gj-m-list section a{background:color-mix(in srgb,var(--sc) 22%,#16161f);color:color-mix(in srgb,var(--sc) 35%,#fff)}
+:root[data-theme="dark"] .gj-m-list p,:root[data-theme="dark"] .gj-cols h3{filter:none;color:color-mix(in srgb,var(--gc) 45%,#fff)}
+.gj-m-list a.gj-all{display:inline-flex;align-items:center;min-height:38px;margin-top:12px;padding:0 14px;border-radius:12px;background:color-mix(in srgb,var(--g-accent,#4641ff) 10%,transparent);color:var(--g-accent,#4641ff);font-weight:700;text-decoration:none}
 @media (max-width:900px){.gj-btn{display:none}}
 @media (prefers-reduced-motion:reduce){.gj-panel{animation:none}.gj-btn svg,.gj-m>summary::after{transition:none}}
 @media print{.gj-panel,.gj-btn{display:none}}

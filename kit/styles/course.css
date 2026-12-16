@@ -4109,3 +4109,17 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   :root:not(#gl) .co .cx-days .co-mo { gap: 2px; height: 6px; margin-top: 6px; }
 }
 :root:not(#gl) .co .cx-lbar .cx-bc { -webkit-mask: linear-gradient(90deg, #000 calc(100% - 36px), transparent); mask: linear-gradient(90deg, #000 calc(100% - 36px), transparent); }
+
+/* ---------- a lesson's first step, December 2026: the facts as coloured pills ----------
+   Where it sits is a soft tag in the lesson's colour; time and concepts are pills with their own colours; the
+   objectives' numbers take the lesson's colour. */
+:root:not(#gl) .ls-body .ls-kicker { display: inline-flex; align-items: center; min-height: 28px; padding: 0 11px; border-radius: 12px; background: color-mix(in srgb, var(--la, var(--g-accent, #4641ff)) 11%, transparent); color: color-mix(in srgb, var(--la, var(--g-accent, #4641ff)) 50%, #15151f); font-size: 12px; font-weight: 700; letter-spacing: .04em; }
+:root:not(#gl) .ls-body .ls-meta { display: flex; flex-wrap: wrap; gap: 8px; }
+:root:not(#gl) .ls-body .ls-meta > span { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 0 11px; border-radius: 12px; border: 1.5px solid color-mix(in srgb, var(--pc, #e8590c) 30%, transparent); background: color-mix(in srgb, var(--pc, #e8590c) 8%, transparent); color: color-mix(in srgb, var(--pc, #e8590c) 55%, #15151f); font-size: 13.5px; font-weight: 650; }
+:root:not(#gl) .ls-body .ls-meta > span:nth-child(2) { --pc: #7a3fd1; }
+:root:not(#gl) .ls-body .ls-meta > span:nth-child(3) { --pc: #0f8a6b; }
+:root:not(#gl) .ls-body .ls-meta > span:nth-child(4) { --pc: #1c6dd0; }
+:root:not(#gl) .ls-body .ls-meta .co-ic { width: 15px; height: 15px; }
+:root:not(#gl) .ls-card .ls-ob { background: color-mix(in srgb, var(--la, var(--g-accent, #4641ff)) 14%, transparent); color: color-mix(in srgb, var(--la, var(--g-accent, #4641ff)) 55%, #15151f); font-weight: 750; }
+:root[data-theme="dark"]:not(#gl) .ls-body .ls-kicker, :root[data-theme="dark"]:not(#gl) .ls-card .ls-ob { color: color-mix(in srgb, var(--la, #8b87ff) 45%, #fff); }
+:root[data-theme="dark"]:not(#gl) .ls-body .ls-meta > span { color: color-mix(in srgb, var(--pc, #e8590c) 40%, #fff); }
