@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { fromLesson, fromDeck, fromNotes, termQuestions, lessonMaterial, unitMaterial, catalogue } from "../kit/tools/material.js";
 import { scenesOf, episodeOf, audioQuestions, posterOf, posterSvg, lookup, sheetHtml } from "../kit/tools/learn.js";
-import { feedBatch, quizQuestions, adaptiveNext, nextLevel, hideLetters, HACKS } from "../kit/tools/practise.js";
+import { feedBatch, quizQuestions, adaptiveNext, nextLevel, hideLetters, hideMask, showMask, revealOne, checkTyped, gameXp, HACKS } from "../kit/tools/practise.js";
 import { linksIn, backlinks, lineToCard, notebookDeckText, pageHtml, continueList, toggleCheck, relink, suggestTitles, cardsFromPage, wordCount } from "../kit/tools/notebook.js";
 import { tidyText, otsu } from "../kit/tools/handwriting.js";
 import { chaptersOf, parseTranscript, answerFrom, clock, videoIdOf, cleanSpeech, chapterTitle, notesMarkdown, findInNotes, askIdeas, bestSentence } from "../kit/tools/youtube.js";
@@ -337,4 +337,24 @@ test("answers from captions without full stops show a short window, not the whol
   assert.ok(out.includes("osmosis") && out.split(" ").length <= 34, out);
   assert.equal(bestSentence("Osmosis moves water. Mitosis divides cells.", "mitosis"), "Mitosis divides cells.");
   assert.equal(chapterTitle("so today we're going to look at mitosis and how it works"), "Mitosis and how it works");
+});
+
+test("games: typed answers allow one slip in longer words, hints reveal letters, XP follows what was achieved", () => {
+  assert.equal(checkTyped("Mitochondria", "mitochondria"), "right");
+  assert.equal(checkTyped("mitochondira", "Mitochondria"), "almost");   // two swapped
+  assert.equal(checkTyped("mitochondra", "Mitochondria"), "almost");    // one missing
+  assert.equal(checkTyped("mitochondriaa", "Mitochondria"), "almost");  // one extra
+  assert.equal(checkTyped("mitochandria", "Mitochondria"), "almost");   // one wrong
+  assert.equal(checkTyped("osmosus", "Osmosis"), "almost");
+  assert.equal(checkTyped("cat", "cot"), "wrong");                      // short words must be exact
+  assert.equal(checkTyped("", "anything"), "wrong");
+  assert.equal(checkTyped("enzymes", "Photosynthesis"), "wrong");
+  const rand = () => 0.99;                                              // nothing hidden by chance
+  const mask = hideMask("enzyme", rand); assert.ok(mask.some(Boolean) && !mask[0]);
+  const shown = showMask("enzyme", mask); assert.ok(shown.includes("_") && shown[0] === "e");
+  const more = revealOne(mask); assert.equal(more.filter(Boolean).length, mask.filter(Boolean).length - 1);
+  assert.deepEqual(revealOne([false, false]), [false, false]);
+  assert.equal(gameXp("match", { misses: 0 }), 15); assert.equal(gameXp("match", { misses: 20 }), 5);
+  assert.equal(gameXp("speed", { score: 0 }), 0); assert.equal(gameXp("speed", { score: 50 }), 30);
+  assert.equal(gameXp("letters", { score: 8, of: 8 }), 20); assert.equal(gameXp("letters", { score: 0, of: 8 }), 0);
 });

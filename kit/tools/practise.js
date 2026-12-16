@@ -253,49 +253,118 @@ async function bank(view, ctx) {
 export function hideLetters(term, rand = Math.random) {
   return [...term].map((ch, i) => (/[a-z]/i.test(ch) && i > 0 && rand() < 0.5 ? "_" : ch)).join("");
 }
+/** Which letters of a term are hidden (true = hidden): about half, never the first, and at least one. Pure. */
+export function hideMask(term, rand = Math.random) {
+  const m = [...term].map((ch, i) => /[a-z]/i.test(ch) && i > 0 && rand() < 0.5);
+  if (!m.some(Boolean)) { const i = [...term].findIndex((ch, k) => k > 0 && /[a-z]/i.test(ch)); if (i > 0) m[i] = true; }
+  return m;
+}
+export const showMask = (term, mask) => [...term].map((ch, i) => (mask[i] ? "_" : ch)).join("");
+/** One more letter shown: the first hidden one. Pure. */
+export const revealOne = (mask) => { const i = mask.indexOf(true); return i < 0 ? mask : mask.map((x, k) => (k === i ? false : x)); };
+const squash = (x) => plain(x).toLowerCase().replace(/[^a-z0-9]/g, "");
+/** How a typed term compares with the answer: "right", "almost" (one slip in a word of six or more letters) or "wrong". Pure. */
+export function checkTyped(typed, answer) {
+  const a = squash(typed), b = squash(answer);
+  if (!a) return "wrong"; if (a === b) return "right";
+  if (b.length < 6 || Math.abs(a.length - b.length) > 1) return "wrong";
+  let i = 0; while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  const ra = a.slice(i), rb = b.slice(i);
+  // one letter wrong, missing, extra, or two swapped
+  const one = a.length === b.length ? ra.slice(1) === rb.slice(1) || (ra[0] === rb[1] && ra[1] === rb[0] && ra.slice(2) === rb.slice(2)) : a.length > b.length ? ra.slice(1) === rb : ra === rb.slice(1);
+  return one ? "almost" : "wrong";
+}
+/** XP for a game: only for what was achieved, so replaying a lost game earns nothing. Pure. */
+export function gameXp(game, { score = 0, of = 0, misses = 0, done = true } = {}) {
+  if (game === "match") return done ? Math.max(5, 15 - misses * 2) : 0;
+  if (game === "speed") return Math.min(30, score * 2);
+  return Math.min(24, score * 2 + (of && score === of ? 4 : 0));
+}
+function saveTerms(pairs) {
+  const T = "Saved from the games", d = decks().find((x) => x.title === T), have = new Set((d?.text || "").split("\n"));
+  const clean = (x) => String(x).replace(/\s+/g, " ").replace(/>>|::|<>|<</g, "›").trim();
+  const lines = pairs.map(([t, def]) => `${clean(t)} :: ${clean(def)}`).filter((l) => !have.has(l));
+  if (lines.length) saveDeck(d ? { ...d, text: `${d.text.replace(/\s*$/, "")}\n${lines.join("\n")}\n` } : { id: uid("d"), title: T, text: `# ${T}\n${lines.join("\n")}\n`, style: "card" });
+  return { n: lines.length, title: T };
+}
 async function games(view, ctx) {
-  view.innerHTML = `<div class="tl">${head("Practise", "Key-term games", "Quick games for learning the key terms of any topic. <b>Match</b>: pair each term with its meaning against the clock. <b>Speed round</b>: as many as you can in 60 seconds. <b>Missing letters</b>: spell the term from its meaning.")}<div class="tl-pickbox"></div><div class="tl-out"></div></div>`;
+  view.innerHTML = `<div class="tl">${head("Practise", "Key-term games", "Quick games for learning the key terms of any topic. <b>Match</b>: pair each term with its meaning against the clock. <b>Speed round</b>: as many as you can in 60 seconds. <b>Missing letters</b>: spell the term from its meaning. The terms you miss can be saved as flashcards.")}<div class="tl-pickbox"></div><div class="tl-out"></div></div>`;
   await mountPicker(view.querySelector(".tl-pickbox"), { label: "Play", onPick: async (m, src = {}) => {
     const terms = (m.terms.length >= 4 ? m.terms : m.cards.filter(([q, a]) => q.length < 70 && a.length < 160)).filter(([t, d]) => t && d);
     const out = view.querySelector(".tl-out");
     if (terms.length < 4) { out.innerHTML = `<p class="sub">That has fewer than four key terms. Pick a whole unit, or another lesson.</p>`; return; }
     if (!(await useTool("games", m.title, ctx))) return;
-    const best = read("gradify.games.best", {});
-    out.innerHTML = `<div class="seg-chips gm-pick"><button type="button" class="chip" data-g="match" aria-pressed="true">Match</button><button type="button" class="chip" data-g="speed" aria-pressed="false">Speed round</button><button type="button" class="chip" data-g="letters" aria-pressed="false">Missing letters</button></div><div class="gm panel glass"></div>`;
-    const stage = out.querySelector(".gm");
-    let timer = 0;
-    const end = (game, score, line) => { clearInterval(timer); const key = `${game}:${m.title}`, prev = best[key]; const better = game === "match" ? !prev || score < prev : !prev || score > prev; if (better) { best[key] = score; write("gradify.games.best", best); } stage.innerHTML = `<h2>${line}</h2><p class="sub">${better ? "A new best!" : `Your best: ${game === "match" ? `${prev} s` : prev}`}</p><button type="button" class="btn btn-primary lg btn-sm" data-again><span>Play again</span></button>`; stage.querySelector("[data-again]").addEventListener("click", () => play(game)); xp(ctx, "game", 15, { game, title: m.title }); };
+    const best = read("gradify.games.best", {}), bestOf = (g) => best[`${g}:${m.title}`];
+    const bestText = (g) => (bestOf(g) == null ? "" : g === "match" ? `Best ${bestOf(g)} s` : `Best ${bestOf(g)}`);
+    const NAMES = { match: "Match", speed: "Speed round", letters: "Missing letters" };
+    const chips = () => Object.entries(NAMES).map(([k, n]) => `<button type="button" class="chip" data-g="${k}" aria-pressed="false">${n}${bestOf(k) == null ? "" : ` <small class="gm-best">${bestText(k)}</small>`}</button>`).join("");
+    out.innerHTML = `<div class="seg-chips gm-pick"></div><div class="gm panel glass"></div>`;
+    const pickBar = out.querySelector(".gm-pick"), stage = out.querySelector(".gm");
+    let timer = 0, weak = new Map(), size = +read("gradify.games.size", 6);
+    const stopAll = () => { clearInterval(timer); timer = 0; view.onkeydown = null; };
+    const end = (game, score, line, { of = 0, misses = 0, done = true } = {}) => {
+      stopAll();
+      const key = `${game}:${m.title}`, prev = best[key], better = game === "match" ? done && (prev == null || score < prev) : score > 0 && (prev == null || score > prev);
+      if (better) { best[key] = score; write("gradify.games.best", best); }
+      const weakList = [...weak.values()], gain = gameXp(game, { score, of, misses, done });
+      stage.innerHTML = `<span class="tl-k">${NAMES[game]}</span><h2>${line}</h2><p class="sub">${better ? (prev == null ? "Your first score on this topic." : "A new best!") : prev != null ? `Your best: ${game === "match" ? `${prev} s` : prev}.` : ""} ${gain ? `+${gain} XP` : ""}</p>
+        <div class="row-actions"><button type="button" class="btn btn-primary lg btn-sm" data-again><span>Play again</span></button>${weakList.length ? `<button type="button" class="btn btn-light lg btn-sm" data-save><span>Save the ${weakList.length} I missed as flashcards</span></button>` : ""}</div>
+        ${weakList.length ? `<h3>Worth another look</h3><ul class="gm-weak">${weakList.map(([t, d]) => `<li><b>${esc(t)}</b><span>${esc(d.length > 140 ? `${d.slice(0, 138)}…` : d)}</span></li>`).join("")}</ul>` : `<p class="sub">No slips. Try another game, or a bigger topic.</p>`}`;
+      pickBar.innerHTML = chips(); pickBar.querySelectorAll("[data-g]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === game)));
+      stage.querySelector("[data-again]").addEventListener("click", () => play(game));
+      stage.querySelector("[data-save]")?.addEventListener("click", (e) => { const r = saveTerms(weakList); e.currentTarget.disabled = true; e.currentTarget.querySelector("span").textContent = r.n ? `✓ Saved to "${r.title}"` : "✓ Already saved"; });
+      if (gain) xp(ctx, "game", gain, { game, title: m.title, score });
+    };
     const play = (game) => {
-      clearInterval(timer);
-      out.querySelectorAll(".gm-pick .chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === game)));
+      stopAll(); weak = new Map();
+      pickBar.innerHTML = chips(); pickBar.querySelectorAll("[data-g]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === game)));
       if (game === "match") {
-        const set = shuffle(terms).slice(0, 6), left = shuffle(set.map(([t], i) => ({ t, i }))), right = shuffle(set.map(([, d], i) => ({ t: d.length > 90 ? `${d.slice(0, 88)}…` : d, i })));
+        const n = Math.min(size, terms.length), set = shuffle(terms).slice(0, n), left = shuffle(set.map(([t], i) => ({ t, i }))), right = shuffle(set.map(([, d], i) => ({ t: d.length > 90 ? `${d.slice(0, 88)}…` : d, i })));
         let pick = null, pairs = 0, misses = 0; const t0 = Date.now();
-        stage.innerHTML = `<div class="gm-top"><span class="tl-k">Match the pairs</span><span class="gm-clock">0 s</span></div><div class="gm-match"><div>${left.map((x) => `<button type="button" class="gm-tile" data-side="l" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div><div>${right.map((x) => `<button type="button" class="gm-tile def" data-side="r" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div></div>`;
+        stage.innerHTML = `<div class="gm-top"><span class="tl-k">Match the pairs · <span class="gm-n">0</span> of ${n}</span><span class="gm-clock">0 s</span></div>
+          <div class="gm-size" role="group" aria-label="Number of pairs">${[4, 6, 8].filter((x) => x <= terms.length).map((x) => `<button type="button" class="tl-mini" data-size="${x}" aria-pressed="${x === n}">${x} pairs</button>`).join("")}</div>
+          <div class="gm-match"><div>${left.map((x) => `<button type="button" class="gm-tile" data-side="l" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div><div>${right.map((x) => `<button type="button" class="gm-tile def" data-side="r" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div></div>`;
         timer = setInterval(() => { stage.querySelector(".gm-clock").textContent = `${Math.round((Date.now() - t0) / 1000)} s`; }, 500);
+        stage.querySelector(".gm-size").addEventListener("click", (e) => { const b = e.target.closest("[data-size]"); if (!b) return; size = +b.dataset.size; write("gradify.games.size", size); play("match"); });
         stage.querySelector(".gm-match").addEventListener("click", (e) => {
           const b = e.target.closest(".gm-tile"); if (!b || b.disabled) return;
           if (!pick || pick.dataset.side === b.dataset.side) { pick?.classList.remove("on"); pick = b; b.classList.add("on"); return; }
-          if (pick.dataset.i === b.dataset.i) { [pick, b].forEach((x) => { x.disabled = true; x.classList.remove("on"); x.classList.add("done"); }); pairs++; if (pairs === set.length) { const s = Math.round((Date.now() - t0) / 1000) + misses * 2; setTimeout(() => end("match", s, `All matched in ${s} s${misses ? ` (including ${misses * 2} s for ${misses} miss${misses === 1 ? "" : "es"})` : ""}`), 300); } }
-          else { misses++; [pick, b].forEach((x) => { x.classList.add("miss"); setTimeout(() => x.classList.remove("miss", "on"), 450); }); }
+          if (pick.dataset.i === b.dataset.i) { [pick, b].forEach((x) => { x.disabled = true; x.classList.remove("on"); x.classList.add("done"); }); pairs++; stage.querySelector(".gm-n").textContent = pairs; if (pairs === n) { const s = Math.round((Date.now() - t0) / 1000) + misses * 2; setTimeout(() => end("match", s, `All matched in ${s} s${misses ? ` (including ${misses * 2} s for ${misses} miss${misses === 1 ? "" : "es"})` : ""}`, { misses }), 300); } }
+          else { misses++; const l = pick.dataset.side === "l" ? pick : b; weak.set(l.dataset.i, set[+l.dataset.i]); [pick, b].forEach((x) => { x.classList.add("miss"); setTimeout(() => x.classList.remove("miss", "on"), 450); }); }
           pick = null;
         });
       } else if (game === "speed") {
-        const qs = termQuestions(terms); let k = 0, score = 0; const t0 = Date.now();
-        const ask = () => { const q = qs[k % qs.length], opts = shuffle([q.right, ...q.wrong]); stage.innerHTML = `<div class="gm-top"><span class="tl-k">Score ${score}</span><span class="gm-clock"></span></div><h2>${esc(q.term)}</h2><div class="qz-opts">${opts.map((o) => `<button type="button" class="qz-opt" data-right="${o === q.right}">${esc(o.length > 110 ? `${o.slice(0, 108)}…` : o)}</button>`).join("")}</div>`;
-          stage.querySelector(".qz-opts").addEventListener("click", (e) => { const b = e.target.closest(".qz-opt"); if (!b) return; if (b.dataset.right === "true") { score++; k++; ask(); } else { b.classList.add("wrong"); b.disabled = true; score = Math.max(0, score - 1); stage.querySelector(".tl-k").textContent = `Score ${score}`; } }); tickS(); };
-        const tickS = () => { const left = 60 - Math.round((Date.now() - t0) / 1000), c = stage.querySelector(".gm-clock"); if (c) c.textContent = `${Math.max(0, left)} s`; if (left <= 0) end("speed", score, `${score} in 60 seconds`); };
+        const qs = termQuestions(terms); let k = 0, score = 0, streak = 0, tries = 0; const t0 = Date.now();
+        const ask = () => { const q = qs[k % qs.length], opts = shuffle([q.right, ...q.wrong]);
+          stage.innerHTML = `<div class="gm-top"><span class="tl-k"><span class="gm-score">Score ${score}</span>${streak > 1 ? ` · streak ${streak}` : ""}</span><span class="gm-clock"></span></div><h2>${esc(q.term)}</h2><div class="qz-opts">${opts.map((o, i) => `<button type="button" class="qz-opt" data-o="${i}" data-right="${o === q.right}"><b>${i + 1}</b> ${esc(o.length > 110 ? `${o.slice(0, 108)}…` : o)}</button>`).join("")}</div><p class="qz-keys sub" aria-hidden="true">Press 1–${opts.length} to answer · a wrong answer costs a point</p>`;
+          stage.querySelector(".qz-opts").addEventListener("click", (e) => { const b = e.target.closest(".qz-opt"); if (!b || b.disabled) return; tries++;
+            if (b.dataset.right === "true") { score++; streak++; k++; b.classList.add("right"); stage.querySelectorAll(".qz-opt").forEach((x) => (x.disabled = true)); setTimeout(ask, 220); }
+            else { b.classList.add("wrong"); b.disabled = true; streak = 0; score = Math.max(0, score - 1); weak.set(q.term, [q.term, q.right]); stage.querySelector(".gm-score").textContent = `Score ${score}`; } });
+          tickS(); };
+        view.onkeydown = (e) => { if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return; const i = "1234".indexOf(e.key); if (i >= 0) { stage.querySelector(`.qz-opt[data-o="${i}"]`)?.click(); e.preventDefault(); } };
+        const tickS = () => { const left = 60 - Math.round((Date.now() - t0) / 1000), c = stage.querySelector(".gm-clock"); if (c) { c.textContent = `${Math.max(0, left)} s`; c.classList.toggle("low", left <= 10); } if (left <= 0) end("speed", score, `${score} in 60 seconds`, { of: tries }); };
         ask(); timer = setInterval(tickS, 500);
       } else {
         const set = shuffle(terms).slice(0, 8); let k = 0, score = 0;
-        const ask = () => { if (k >= set.length) return end("letters", score, `${score} of ${set.length} spelled right`); const [t, d] = set[k]; stage.innerHTML = `<div class="gm-top"><span class="tl-k">${k + 1} of ${set.length} · ${score} right</span></div><p class="gm-def">${esc(d)}</p><p class="gm-word" aria-label="The term, with letters missing">${esc(hideLetters(t))}</p><form class="tl-search gm-form"><input aria-label="Type the term" autocomplete="off" autocapitalize="off"><button class="btn btn-primary lg btn-sm"><span>Check</span></button></form><p class="sub gm-res" aria-live="polite"></p>`;
-          const f = stage.querySelector("form"), inp = f.querySelector("input"); inp.focus();
-          f.addEventListener("submit", (e) => { e.preventDefault(); const ok = plain(inp.value).toLowerCase().replace(/[^a-z0-9]/g, "") === plain(t).toLowerCase().replace(/[^a-z0-9]/g, ""); if (ok) score++; stage.querySelector(".gm-res").innerHTML = ok ? "<b>Right!</b>" : `It's <b>${esc(t)}</b>.`; inp.disabled = true; k++; setTimeout(ask, ok ? 700 : 1600); }); };
+        const ask = () => {
+          if (k >= set.length) return end("letters", score, `${score} of ${set.length} spelled right`, { of: set.length });
+          const [t, d] = set[k]; let mask = hideMask(t), hinted = false;
+          stage.innerHTML = `<div class="gm-top"><span class="tl-k">${k + 1} of ${set.length} · ${score} right</span></div><p class="gm-def">${esc(d)}</p><p class="gm-word" aria-label="The term, with letters missing">${esc(showMask(t, mask))}</p><form class="tl-search gm-form"><input aria-label="Type the term" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn btn-primary lg btn-sm"><span>Check</span></button></form><div class="tl-bar"><button type="button" class="btn btn-ghost lg btn-sm" data-hint><span>Show a letter</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-skip><span>Skip</span></button></div><p class="sub gm-res" aria-live="polite"></p>`;
+          const f = stage.querySelector("form"), inp = f.querySelector("input"), word = stage.querySelector(".gm-word"); inp.focus();
+          let over = false;
+          const next = (ms) => { over = true; inp.disabled = true; k++; setTimeout(ask, ms); };
+          stage.querySelector("[data-hint]").addEventListener("click", () => { mask = revealOne(mask); hinted = true; word.textContent = showMask(t, mask); inp.focus(); });
+          stage.querySelector("[data-skip]").addEventListener("click", () => { if (over) return; weak.set(t, [t, d]); stage.querySelector(".gm-res").innerHTML = `It's <b>${esc(t)}</b>.`; next(1500); });
+          f.addEventListener("submit", (e) => { e.preventDefault(); if (over) return; const r = checkTyped(inp.value, t), res = stage.querySelector(".gm-res");
+            if (r === "wrong") { weak.set(t, [t, d]); res.innerHTML = `It's <b>${esc(t)}</b>.`; next(1600); return; }
+            if (!hinted) score++; else weak.set(t, [t, d]);
+            res.innerHTML = r === "almost" ? `<b>Almost.</b> It's spelled <b>${esc(t)}</b>.` : hinted ? `<b>Right</b>, with a hint, so it doesn't score.` : "<b>Right!</b>"; next(r === "almost" || hinted ? 1500 : 700); });
+        };
         ask();
       }
     };
-    out.querySelector(".gm-pick").addEventListener("click", (e) => { const b = e.target.closest("[data-g]"); if (b) play(b.dataset.g); });
-    addEventListener("hashchange", () => clearInterval(timer), { once: true });
+    pickBar.addEventListener("click", (e) => { const b = e.target.closest("[data-g]"); if (b) play(b.dataset.g); });
+    addEventListener("hashchange", stopAll, { once: true });
     play("match");
   } });
 }
