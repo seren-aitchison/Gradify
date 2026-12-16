@@ -7,8 +7,8 @@ import { scenesOf, episodeOf, audioQuestions, posterOf, posterSvg, lookup, sheet
 import { feedBatch, quizQuestions, adaptiveNext, nextLevel, hideLetters, HACKS } from "../kit/tools/practise.js";
 import { linksIn, backlinks, lineToCard, notebookDeckText, pageHtml, continueList, toggleCheck, relink, suggestTitles, cardsFromPage, wordCount } from "../kit/tools/notebook.js";
 import { tidyText, otsu } from "../kit/tools/handwriting.js";
-import { chaptersOf, parseTranscript, answerFrom, clock, videoIdOf } from "../kit/tools/youtube.js";
-import { PROJECTS, progressOf } from "../kit/tools/projects.js";
+import { chaptersOf, parseTranscript, answerFrom, clock, videoIdOf, cleanSpeech, chapterTitle, notesMarkdown, findInNotes, askIdeas, bestSentence } from "../kit/tools/youtube.js";
+import { PROJECTS, progressOf, statusOf, filterProjects, portfolioMarkdown, portfolioHtml } from "../kit/tools/projects.js";
 import { matchOpportunities, OPPORTUNITIES } from "../kit/app/community.js";
 import { parseDeck } from "../kit/tools/cards.js";
 import { SAMPLE } from "../kit/notes/studio.js";
@@ -294,4 +294,47 @@ test("dictionary: multi-word and plural look-ups, and spelling suggestions", asy
   assert.ok(sheetHtml(m, { sort: true }).indexOf("Apple") < sheetHtml(m, { sort: true }).indexOf("Zebra"));
   assert.match(sheetHtml(m, { tick: true }), /Got it/);
   assert.match(sheetHtml(m, { reverse: true }), /Write the term/);
+});
+
+test("captions are tidied: sound tags, fillers, stutters and a capital letter", () => {
+  assert.equal(cleanSpeech("[Music] um so the the cell divides, uh, into two"), "So the cell divides, into two");
+  assert.equal(cleanSpeech(">> this kind of reaction is exothermic"), "This kind of reaction is exothermic");
+  assert.equal(cleanSpeech("[Applause]"), "");
+});
+test("chapter titles are short, whole-phrase headings", () => {
+  assert.equal(chapterTitle("Mitosis is how a cell copies itself. It has four stages."), "Mitosis is how a cell copies itself");
+  const long = chapterTitle("The first thing to understand about enzymes is that they are proteins and the shape matters a lot");
+  assert.ok(long.endsWith("…") && long.split(" ").length <= 9, long);
+  assert.ok(!/\b(and|the|of)…$/i.test(chapterTitle("We look at the structure of the cell and the")));
+});
+test("video notes: chapters carry titles, Markdown links each moment, search and question ideas work", () => {
+  const segs = [{ t: 0, text: "Mitosis is how a cell copies itself." }, { t: 70, text: "Then the chromosomes line up." }, { t: 150, text: "Osmosis moves water across a membrane." }];
+  const ch = chaptersOf(segs, 60);
+  assert.ok(ch.every((c) => c.title));
+  const md = notesMarkdown("Cells", "abcdefghijk", ch);
+  assert.match(md, /\[0:00\]\(https:\/\/youtu\.be\/abcdefghijk\?t=0\)/); assert.match(md, /\?t=150/);
+  assert.equal(findInNotes(ch, "water membrane").length, 1);
+  assert.equal(findInNotes(ch, "").length, ch.length);
+  const ideas = askIdeas({ topics: [{ facts: [{ term: "Osmosis" }] }] }, ch);
+  assert.equal(ideas[0], "What is Osmosis?"); assert.ok(ideas.length >= 2);
+});
+test("projects: state, search and the portfolio text", () => {
+  const p0 = PROJECTS[0], p1 = PROJECTS[1];
+  const all = { [p0.id]: { steps: [true], evidence: "" }, [p1.id]: { steps: [], evidence: "https://example.com/x my guide", learned: "Layout matters", finishedAt: "2026-03-04T10:00:00Z" } };
+  assert.equal(statusOf(p0, all[p0.id]), "doing"); assert.equal(statusOf(p1, all[p1.id]), "done"); assert.equal(statusOf(PROJECTS[2], undefined), "todo");
+  assert.deepEqual(filterProjects(PROJECTS, all, { state: "done" }).map((x) => x.id), [p1.id]);
+  assert.ok(filterProjects(PROJECTS, all, { q: "experiment" }).some((x) => x.id === "lab-report"));
+  assert.ok(filterProjects(PROJECTS, all, { area: "Computing" }).every((x) => x.area === "Computing"));
+  const md = portfolioMarkdown([p1], all, "Sam");
+  assert.match(md, /# Sam: Project portfolio/); assert.match(md, /What I learned:\*\* Layout matters/); assert.match(md, /March 2026/);
+  const html = portfolioHtml([p1], all, "<b>");
+  assert.ok(!html.includes("<b>Project") && html.includes("&lt;b&gt;")); assert.match(html, /<a href="https:\/\/example.com\/x"/);
+});
+
+test("answers from captions without full stops show a short window, not the whole passage; titles skip the throat-clearing", () => {
+  const long = "so today we look at cells " + "filler words go here ".repeat(12) + "osmosis is the movement of water across a partially permeable membrane " + "and more filler ".repeat(12);
+  const out = bestSentence(long, "what is osmosis");
+  assert.ok(out.includes("osmosis") && out.split(" ").length <= 34, out);
+  assert.equal(bestSentence("Osmosis moves water. Mitosis divides cells.", "mitosis"), "Mitosis divides cells.");
+  assert.equal(chapterTitle("so today we're going to look at mitosis and how it works"), "Mitosis and how it works");
 });
