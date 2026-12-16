@@ -1689,7 +1689,7 @@ em.up { color: #178a6f; font-style: normal; font-weight: 600; } em.dn { color: #
 body:not(:has(.dt-dock.on)) .dt-sharebar { bottom: calc(16px + env(safe-area-inset-bottom)); }
 /* sound as atmospheric cards, peeking in a row */
 .dt-ambs { display: grid; grid-auto-flow: column; grid-auto-columns: 46%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; scrollbar-width: none; }
-.dt-amb:not(.theme-tokens-skip) { scroll-snap-align: start; position: relative; display: grid; align-content: space-between; gap: 10px; min-height: 176px; padding: 12px; border-radius: 22px; color: #fff; background: var(--bg); overflow: hidden; isolation: isolate; }
+.dt-amb:not(.theme-tokens-skip) { scroll-snap-align: start; position: relative; display: grid; align-content: space-between; gap: 10px; min-height: 176px; padding: 12px; border-radius: 12px; color: #fff; background: var(--bg); overflow: hidden; isolation: isolate; }
 .dt-amb::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(120% 70% at 50% 110%, rgb(255 255 255 / 28%), transparent 60%); }
 .dt-amb.on { box-shadow: 0 0 0 2px #fff inset, 0 0 0 1px rgb(0 0 0 / 10%); }
 .dt-ambtag { justify-self: start; padding: 3px 9px; border-radius: 999px; font: 600 11px var(--sans); background: rgb(255 255 255 / 18%); backdrop-filter: blur(6px); }
@@ -1708,12 +1708,12 @@ body:not(:has(.dt-dock.on)) .dt-sharebar { bottom: calc(16px + env(safe-area-ins
 .dt-checks li > .ico, .dt-checks li > svg.ico { box-sizing: border-box; width: 36px; height: 36px; padding: 8px; border-radius: 11px; color: var(--acc); background: linear-gradient(160deg, color-mix(in srgb, var(--hue) 16%, var(--dt-card)), color-mix(in srgb, var(--hue) 6%, var(--dt-card))); box-shadow: inset 0 1px 2px rgb(0 0 0 / 10%), inset 0 -1px 0 rgb(255 255 255 / 50%), 0 0 0 1px color-mix(in srgb, var(--hue) 18%, transparent); }
 .dt-board[data-dark="1"] .dt-checks li > .ico { box-shadow: inset 0 1px 3px rgb(0 0 0 / 45%), 0 0 0 1px color-mix(in srgb, var(--hue) 28%, transparent), 0 0 14px -6px var(--hue); }
 .dt-checks li.dt-qpick { padding-left: 48px; }
-.dt-well { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; color: var(--hue, var(--dt-accent)); background: linear-gradient(160deg, color-mix(in srgb, var(--hue, var(--dt-accent)) 18%, var(--dt-card, #fff)), color-mix(in srgb, var(--hue, var(--dt-accent)) 6%, var(--dt-card, #fff))); box-shadow: inset 0 1px 3px rgb(0 0 0 / 12%), 0 0 0 1px color-mix(in srgb, var(--hue, var(--dt-accent)) 20%, transparent); }
-.dt-well.big { width: 52px; height: 52px; border-radius: 16px; } .dt-well .ico, .dt-well svg { width: 22px; height: 22px; }
+.dt-well { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; color: var(--hue, var(--dt-accent)); background: linear-gradient(160deg, color-mix(in srgb, var(--hue, var(--dt-accent)) 18%, var(--dt-card, #fff)), color-mix(in srgb, var(--hue, var(--dt-accent)) 6%, var(--dt-card, #fff))); box-shadow: inset 0 1px 3px rgb(0 0 0 / 12%), 0 0 0 1px color-mix(in srgb, var(--hue, var(--dt-accent)) 20%, transparent); }
+.dt-well.big { width: 52px; height: 52px; border-radius: 12px; } .dt-well .ico, .dt-well svg { width: 22px; height: 22px; }
 /* run my stack */
 .dt-tool.stack { color: var(--dt-ink); background: color-mix(in srgb, var(--dt-accent) 9%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dt-accent) 24%, transparent); }
 .dt-stackstep { display: grid; justify-items: center; gap: 6px; margin: 6px 0 16px; text-align: center; } .dt-stackstep b { font: 700 22px var(--sans); } .dt-stackstep small { color: var(--dt-mute); }
-.dt-stackstep .dt-well { --hue: var(--acc); width: 64px; height: 64px; border-radius: 20px; } .dt-stackstep .dt-well svg, .dt-stackstep .dt-well .ico { width: 28px; height: 28px; }
+.dt-stackstep .dt-well { --hue: var(--acc); width: 64px; height: 64px; border-radius: 12px; } .dt-stackstep .dt-well svg, .dt-stackstep .dt-well .ico { width: 28px; height: 28px; }
 .dt-qpick2 { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 18px; }
 .dt-stacknav { display: flex; align-items: center; justify-content: space-between; gap: 10px; } .dt-stacknav .dt-btn .ico { width: 16px; height: 16px; margin-left: 4px; }
 .dt-stackdots { display: flex; justify-content: center; gap: 6px; margin-top: 14px; } .dt-stackdots i { width: 7px; height: 7px; border-radius: 50%; background: var(--dt-track); } .dt-stackdots i.d { background: #1fae8c; } .dt-stackdots i.on { background: var(--dt-accent); }

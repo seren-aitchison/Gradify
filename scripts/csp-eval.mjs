@@ -31,7 +31,7 @@ const courseApps = (root) => readdirSync(root + "kit/courses/", { withFileTypes:
 export const DYNAMIC = {
   "assets/seo.js": () => [],   // /assets/<data-mod>.js for each [data-tool]: added per page in evalReason
   "kit/core/glass-icons.js": (root) => files(root, "kit/icons3d/"),
-  "kit/core/theme-boot.js": () => ["kit/core/access-panel.js", "kit/ui/tips.js", "kit/ui/responsive.js", "kit/ui/liquid-gl.js", "kit/ui/motifs.js", "kit/ui/join.js", "kit/ui/trail.js", "kit/ui/play.js"],
+  "kit/core/theme-boot.js": () => ["kit/core/access-panel.js", "kit/ui/tips.js", "kit/ui/responsive.js", "kit/ui/liquid-gl.js", "kit/ui/motifs.js", "kit/ui/join.js", "kit/ui/trail.js", "kit/ui/play.js", "kit/ui/jump.js"],
   "kit/learning/learner-data.js": courseApps,
 };
 

@@ -409,7 +409,7 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-pw-minebtn:hover { border-style: solid; border-color: var(--fg); }
 .gx-pw-minetag { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: rgba(106, 168, 79, .16); font-weight: 700; }
 /* progress: a ring, a bar split by topic in each topic's colour, and one clear next step */
-.gx-pw-progress { display: grid; gap: 14px; padding: 18px; border-radius: 16px; border: 1.5px solid var(--line-strong, var(--line)); margin: 0 0 14px; background: rgba(var(--ink-rgb), .02); }
+.gx-pw-progress { display: grid; gap: 14px; padding: 18px; border-radius: 12px; border: 1.5px solid var(--line-strong, var(--line)); margin: 0 0 14px; background: rgba(var(--ink-rgb), .02); }
 .gx-pw-progtop { display: flex; align-items: center; gap: 14px; }
 .gx-pw-progtop b { display: block; font-size: 18px; letter-spacing: -.01em; }
 .gx-pw-progtop small { color: var(--mute); font-size: 13.5px; }
@@ -427,7 +427,7 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 /* the topic map: one coloured tile per topic */
 .gx-pw-map { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 @media (max-width: 900px) { .gx-pw-map { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.gx-pw-tile { position: relative; width: 100%; height: 100%; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: 10px; align-items: center; text-align: left; padding: 12px; border-radius: 14px; border: 1.5px solid color-mix(in srgb, var(--hue) 35%, transparent); background: color-mix(in srgb, var(--hue) 9%, var(--bg, transparent)); color: var(--fg); font: inherit; cursor: pointer; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.gx-pw-tile { position: relative; width: 100%; height: 100%; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: 10px; align-items: center; text-align: left; padding: 12px; border-radius: 12px; border: 1.5px solid color-mix(in srgb, var(--hue) 35%, transparent); background: color-mix(in srgb, var(--hue) 9%, var(--bg, transparent)); color: var(--fg); font: inherit; cursor: pointer; transition: transform .15s, box-shadow .15s, border-color .15s; }
 .gx-pw-tile:hover { transform: translateY(-1px); border-color: var(--hue); }
 .gx-pw-tile.on { border-color: var(--hue); box-shadow: 0 0 0 2px var(--hue) inset; }
 .gx-pw-tile:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
@@ -1109,7 +1109,7 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
 .gx-pw-illo svg { width: 100%; height: 100%; }
 /* a big start button at the top of every open topic */
 .gx-pw-topicgo { display: grid; gap: 6px; padding: 14px 14px 4px; }
-.gx-pw-bigstart { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 64px; padding: 10px 20px; border-radius: 16px; background: var(--hue); color: #fff; text-decoration: none; font-size: 18px; font-weight: 800; letter-spacing: -.01em; box-shadow: 0 6px 18px -8px var(--hue); transition: transform .15s, filter .15s; }
+.gx-pw-bigstart { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 64px; padding: 10px 20px; border-radius: 12px; background: var(--hue); color: #fff; text-decoration: none; font-size: 18px; font-weight: 800; letter-spacing: -.01em; box-shadow: 0 6px 18px -8px var(--hue); transition: transform .15s, filter .15s; }
 .gx-pw-bigstart small { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .85; }
 .gx-pw-bigstart b { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: color-mix(in srgb, var(--hue) 70%, #fff); font-size: 22px; }
 .gx-pw-bigstart:hover { filter: brightness(1.08); transform: translateY(-1px); }
@@ -1134,4 +1134,17 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
   .gx-pw-sec1 { grid-template-columns: minmax(0, 1fr); }
   .gx-pw-secgo { grid-column: 1; grid-row: auto; justify-self: start; margin: 8px 0 2px; min-height: 40px; padding: 0 16px; font-size: 14px; }
   .gx-pw-art.gx-pw-illo { height: 76px; padding: 4px 6px; }
+}
+
+/* ---------- Explore on a phone (December 2026): the Gradify sites two to a row ----------
+   Name, its course and lessons; who it's for and the arrow are left out, so a whole family fits on a screen or two. */
+@media (max-width: 640px) {
+  :root:not(#gl) .gx-ex-sites { grid-template-columns: 1fr 1fr; gap: 8px; }
+  :root:not(#gl) .gx-ex-site { padding: 12px; }
+  :root:not(#gl) .gx-ex-site header { flex-direction: column; align-items: flex-start; gap: 8px; margin-bottom: 6px; }
+  :root:not(#gl) .gx-ex-site header b { font-size: 15px; line-height: 1.2; }
+  :root:not(#gl) .gx-ex-site header small, :root:not(#gl) .gx-ex-site li .gx-ic { display: none; }
+  :root:not(#gl) .gx-ex-site li a { padding: 6px 8px; margin: 0 -8px; }
+  :root:not(#gl) .gx-ex-site li b { font-size: 13.5px; line-height: 1.25; }
+  :root:not(#gl) .gx-ex-site li small { font-size: 11.5px; }
 }

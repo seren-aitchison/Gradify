@@ -130,6 +130,14 @@ white, white on black), with a glint that runs round it, still when motion is re
   finger, cards further down rising in as they scroll into view, and on the free pages (`main.seo`) each h2 section
   takes the next hue (`paintSections`, `--sk`): a coloured marker, coloured edges and ledges, ticked takeaways, red
   mistakes, numbered lesson cards (end of `assets/seo.css`). All still for reduced motion and high contrast.
+- *Sixth pass: shorter pages, fewer clicks, one shape.* Every box has 12px corners (pills stay pills). Long lists
+  fold to their first few with **Show all N** (`foldLong` in `kit/ui/play.js`: lessons, key terms, takeaways, FAQs,
+  card and link lists; fewer on a phone; the rest stay findable with find-in-page). Key-term cards and takeaways sit
+  two to a row; the footer is one row of columns (words that wrap on a phone); on a phone the study picker is two to a
+  row, the homepage's How it works is a row you swipe, and Explore's sites are two to a row. `kit/ui/jump.js`: the
+  header's **Subjects** opens every subject (read from the Subjects page) with its course beside it, a fold-out in
+  the phone menu, so any subject is one click from any page. Headings are 700 / 650 / 630 (a course's titles 650).
+  Topic pages show real superscripts in formulas (aᵐ⁺ⁿ, not am+n).
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are

@@ -15,12 +15,16 @@ import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
+import { notation } from "./coursepages.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
 
 const root = new URL("../../", import.meta.url);
 const json = async (p) => JSON.parse(await readFile(new URL(p, root), "utf8"));
-const plain = (s) => String(s ?? "").replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
+// x^{2} and v_{0} as real superscripts and subscripts (as the course pages show them), then any stray markup dropped
+// the same without the superscripts: for keys and addresses, which stay as they were (vo2-max, not vo₂-max)
+const flat = (s) => String(s ?? "").replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
+const plain = (s) => notation(String(s ?? "")).replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
 const firstSentence = (s) => { const m = plain(s).match(/^.{20,220}?[.!?](\s|$)/); return m ? m[0].trim() : plain(s).slice(0, 200); };
 const plural = (n, w) => `${n.toLocaleString("en-GB")} ${w}${n === 1 ? "" : "s"}`;
 
@@ -413,7 +417,7 @@ function planPage(c, p) {
 }
 
 // ---------- key terms across every course: term pages (getgradify.com/terms/…) and "same topic elsewhere" links ----------
-export const termKey = (t) => plain(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
+export const termKey = (t) => flat(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
 export const termSlug = (k) => k.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s-]+/g, "-").slice(0, 60).replace(/-$/, "");
 // study methods with their own /glossary/ page: the override above mustn't add a second page competing for the same search
 const GLOSSARY_TWIN = new Set(["dual-coding", "forgetting-curve", "metacognition", "retrieval-practice", "spaced-repetition", "spacing-effect", "active-recall", "interleaving", "feynman-technique", "leitner-system", "cornell-notes", "desirable-difficulties", "elaborative-interrogation", "pomodoro-technique", "fsrs"]);

@@ -72,7 +72,7 @@
 .l-split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .l-split h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); display: flex; gap: 6px; align-items: center; }
 .l-split ul { margin: 0; padding-left: 16px; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
-.l-next { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 14px; border: 1px solid var(--line-strong); background: rgba(var(--sink-rgb), .25); }
+.l-next { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--sink-rgb), .25); }
 .l-next b { font-size: 18px; letter-spacing: -.01em; }
 .l-why { font-size: 12px; color: var(--mute); }
 .l-pulse { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -121,7 +121,7 @@
 .l-focus .row-actions { justify-content: center; }
 
 /* ---------- graph, timeline, forms ---------- */
-.l-graph { width: 100%; height: auto; display: block; border-radius: 14px; background: rgba(var(--sink-rgb), .25); }
+.l-graph { width: 100%; height: auto; display: block; border-radius: 12px; background: rgba(var(--sink-rgb), .25); }
 .l-graph line { stroke: rgba(var(--ink-rgb), .22); stroke-width: 1.2; }
 .l-graph circle { stroke: var(--bg); stroke-width: 2; }
 .l-graph text { fill: var(--fg); font-size: 11px; font-family: var(--sans); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
@@ -137,7 +137,7 @@
 .l-form textarea { min-height: 90px; resize: vertical; }
 .l-form :is(input, select, textarea):focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 .l-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.l-pick { display: flex; align-items: center; gap: 10px; padding: 14px; border-radius: 14px; border: 1px solid var(--line); background: none; color: var(--fg); font: inherit; text-align: left; cursor: pointer; min-height: 56px; }
+.l-pick { display: flex; align-items: center; gap: 10px; padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: none; color: var(--fg); font: inherit; text-align: left; cursor: pointer; min-height: 56px; }
 .l-pick[aria-pressed="true"] { border-color: var(--fg); background: rgba(var(--ink-rgb), .08); }
 .l-pick .ico { width: 18px; height: 18px; flex: none; }
 .l-pick small { display: block; color: var(--mute); font-size: 12px; }
@@ -176,7 +176,7 @@
   --life-warm: #faf8f3; --life-charcoal: #17181a;
   --life-amber: var(--life-warn); --life-red: var(--life-bad); --life-blue: var(--life-info); --life-grey: var(--life-mute);
   --life-accent: var(--life-forest);
-  --life-r: 14px;                                     /* the one radius (pills stay pills) */
+  --life-r: 12px;                                     /* the one radius (pills stay pills) */
   --life-s1: 4px; --life-s2: 8px; --life-s3: 12px; --life-s4: 16px; --life-s5: 24px; --life-s6: 32px;
   --life-t1: 12px; --life-t2: 14px; --life-t3: 15px; --life-t4: 20px; --life-t5: 30px;
   --life-ease: cubic-bezier(.2, .8, .2, 1); --life-dur: .22s;

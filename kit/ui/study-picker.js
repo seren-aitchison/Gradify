@@ -73,6 +73,7 @@ const CSS = `
 .sp-lv b{align-self:end;font-size:16px;font-weight:650}.sp-lv small{align-self:start}
 :root[data-theme="dark"] .sp-lv .sp-ic{color:color-mix(in srgb,var(--k) 55%,#fff);background:color-mix(in srgb,var(--k) 26%,transparent)}
 @media (min-width:900px){.sp-pane>.sp-grid:has(.sp-lv){grid-template-columns:repeat(4,1fr);gap:12px}}
+@media (max-width:640px){.sp-pane>.sp-grid:has(.sp-lv){grid-template-columns:1fr 1fr;gap:8px}.sp-lv{grid-template-columns:1fr;grid-template-rows:auto;row-gap:6px;align-items:start;min-height:0;padding:12px}.sp-lv .sp-ic{grid-row:auto;width:34px;height:34px;border-radius:10px}.sp-lv .sp-ic svg{width:18px;height:18px}.sp-lv b{font-size:15px;line-height:1.2}.sp-lv small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:12.5px;line-height:1.35}}
 @media (prefers-reduced-motion:reduce){.sp-opt{transition:none}.sp-opt:hover,.sp-opt:active{transform:none}}`;
 
 export function mountStudyPicker(el, { title = "What are you studying?", sub = "Pick your level, subject and exam board to see exactly what's on your specification, and the lessons for each part.", more = true } = {}) {

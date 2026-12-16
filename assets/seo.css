@@ -929,14 +929,14 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 :root:not(#gl) main.seo .faq-block[data-gs] summary::after { color: var(--sk); }
 /* takeaways: a tick in the section's colour; mistakes: a small warning tile; both rows with room */
 :root:not(#gl) main.seo ul.keys[data-gs], :root:not(#gl) main.seo ul.pits[data-gs] { list-style: none; padding: 0; display: grid; gap: 8px; }
-:root:not(#gl) main.seo ul.keys[data-gs] li, :root:not(#gl) main.seo ul.pits[data-gs] li { position: relative; margin: 0; padding: 10px 14px 10px 44px; border-radius: 14px; background: color-mix(in srgb, var(--sk) 6%, var(--tile, var(--panel))); border: 1.5px solid color-mix(in srgb, var(--sk) 24%, transparent); line-height: 1.5; }
+:root:not(#gl) main.seo ul.keys[data-gs] li, :root:not(#gl) main.seo ul.pits[data-gs] li { position: relative; margin: 0; padding: 10px 14px 10px 44px; border-radius: 12px; background: color-mix(in srgb, var(--sk) 6%, var(--tile, var(--panel))); border: 1.5px solid color-mix(in srgb, var(--sk) 24%, transparent); line-height: 1.5; }
 :root:not(#gl) main.seo ul.keys[data-gs] li::before, :root:not(#gl) main.seo ul.pits[data-gs] li::before { position: absolute; left: 12px; top: 10px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; background: var(--sk); color: #fff; font: 800 12px/1 var(--sans); }
 :root:not(#gl) main.seo ul.keys[data-gs] li::before { content: "✓"; }
 :root:not(#gl) main.seo ul.pits[data-gs] li::before { content: "!"; }
 :root:not(#gl) main.seo ul.pits[data-gs] li::marker { content: none; }
 /* a list of lessons: numbered cards in two columns, the number in the section's colour */
 :root:not(#gl) main.seo #lessons[data-gs] ol { list-style: none; counter-reset: gl; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; }
-:root:not(#gl) main.seo #lessons[data-gs] li { counter-increment: gl; position: relative; margin: 0; padding: 12px 14px 12px 52px; border-radius: 16px; background: var(--tile, var(--panel)); border: 1.5px solid color-mix(in srgb, var(--sk) 30%, var(--tile-edge, #e3e3ee)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 18%, transparent); font-size: 14.5px; line-height: 1.45; color: var(--sub, var(--mute)); transition: transform .15s, box-shadow .15s, border-color .15s; }
+:root:not(#gl) main.seo #lessons[data-gs] li { counter-increment: gl; position: relative; margin: 0; padding: 12px 14px 12px 52px; border-radius: 12px; background: var(--tile, var(--panel)); border: 1.5px solid color-mix(in srgb, var(--sk) 30%, var(--tile-edge, #e3e3ee)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 18%, transparent); font-size: 14.5px; line-height: 1.45; color: var(--sub, var(--mute)); transition: transform .15s, box-shadow .15s, border-color .15s; }
 :root:not(#gl) main.seo #lessons[data-gs] li::before { content: counter(gl); position: absolute; left: 12px; top: 12px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: color-mix(in srgb, var(--sk) 14%, transparent); color: color-mix(in srgb, var(--sk) 80%, var(--fg)); font: 800 13px/1 var(--sans); }
 :root:not(#gl) main.seo #lessons[data-gs] li:hover { transform: translateY(-2px); border-color: var(--sk); box-shadow: 0 5px 0 color-mix(in srgb, var(--sk) 30%, transparent); }
 :root:not(#gl) main.seo #lessons[data-gs] li a { color: var(--fg); text-decoration: none; font-size: 15.5px; }
@@ -944,7 +944,7 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 :root:not(#gl) main.seo #lessons[data-gs] li br { display: block; content: ""; margin-bottom: 2px; }
 /* a glossary list (dt then dd): a two-column table on a wide screen, the term in colour */
 @media (min-width: 700px) {
-  :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; gap: 0; border: 1.5px solid color-mix(in srgb, var(--sk) 28%, var(--tile-edge, #e3e3ee)); border-radius: 18px; overflow: hidden; background: var(--tile, var(--panel)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 18%, transparent); }
+  :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; gap: 0; border: 1.5px solid color-mix(in srgb, var(--sk) 28%, var(--tile-edge, #e3e3ee)); border-radius: 12px; overflow: hidden; background: var(--tile, var(--panel)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 18%, transparent); }
   :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > dt, :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > dd { margin: 0; padding: 10px 16px; border-top: 1px solid color-mix(in srgb, var(--sk) 14%, transparent); }
   :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > dt { font-weight: 700; background: color-mix(in srgb, var(--sk) 6%, transparent); }
   :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > :is(dt, dd):nth-child(-n+2) { border-top: 0; }
@@ -962,3 +962,34 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 /* mistakes are always the warning colour, whatever hue their section took */
 :root:not(#gl) main.seo ul.pits[data-gs] li { --sk: #d6336c; }
 :root:not(#gl) main.seo h2[data-gs]:has(+ ul.pits)::before { background: #d6336c; box-shadow: 0 0 0 .2em color-mix(in srgb, #d6336c 22%, transparent); }
+
+/* ---------- shorter pages (December 2026) ----------
+   Key-term cards two to a row on a wide screen; long lists fold to their first few (kit/ui/play.js foldLong). */
+@media (min-width: 760px) {
+  :root:not(#gl) main.seo .glance dl { grid-template-columns: 1fr 1fr; }
+  :root:not(#gl) main.seo .glance dl > div[hidden] { display: none; }
+  :root:not(#gl) main.seo ul.keys[data-gs] { grid-template-columns: 1fr 1fr; }
+}
+:root:not(#gl) main.seo [hidden="until-found"] { display: none; }
+/* one padding scale for boxes: 14px 18px for a box of text, 12px 16px for a row in a list, 20px for a panel */
+:root:not(#gl) main.seo :is(.core-rule, .tool-callout, .resume, .note, .takeaway) { padding: 14px 18px; }
+:root:not(#gl) main.seo .pitfalls { padding: 12px 18px; }
+:root:not(#gl) main.seo .glance dl > div { padding: 12px 16px; }
+:root:not(#gl) main.seo :is(.quiz-live, .drill) { padding: 18px 20px; }
+:root:not(#gl) main.seo .cta-box { padding: 20px 22px; }
+@media (max-width: 640px) {
+  :root:not(#gl) main.seo :is(.core-rule, .tool-callout, .resume, .note, .takeaway, .pitfalls) { padding: 12px 14px; }
+  :root:not(#gl) main.seo .answer { padding: 14px 16px 14px 20px; font-size: 16.5px; }
+  :root:not(#gl) main.seo :is(.quiz-live, .drill, .cta-box) { padding: 16px; }
+  :root:not(#gl) main.seo ul.keys[data-gs] li, :root:not(#gl) main.seo ul.pits[data-gs] li { padding: 10px 12px 10px 42px; }
+}
+/* on a phone a card's description is two lines at most: the title says what it is, the page says the rest */
+@media (max-width: 640px) {
+  :root:not(#gl) main.seo ul.cards li > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  :root:not(#gl) main.seo ul.cards li > small { display: none; }
+}
+@media (max-width: 640px) {
+  /* cards that are only a name (key terms, topics) sit two to a row */
+  :root:not(#gl) main.seo ul.cards:not(:has(li > span)) { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  :root:not(#gl) main.seo ul.cards:not(:has(li > span)) li { margin: 0; }
+}

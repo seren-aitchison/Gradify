@@ -51,3 +51,30 @@ test("section hues are distinct colours, and the card list is a valid list of se
   for (const h of HUES) assert.match(h, /^#[0-9a-f]{6}$/);
   for (const s of CARDS.split(", ")) assert.ok(s.trim() && !/[{};]/.test(s), s);
 });
+
+test("the header's subject list is read from the Subjects page: each subject with its course, by group", async () => {
+  const { JSDOM } = await import("jsdom");
+  const { subjectGroups } = await import("../kit/ui/jump.js");
+  const html = readFileSync(new URL("../subjects/index.html", import.meta.url), "utf8");
+  const groups = subjectGroups(new JSDOM(html).window.document);
+  assert.ok(groups.length >= 4, "groups");
+  const all = groups.flatMap((g) => g.items);
+  assert.ok(all.length >= 20, "subjects");
+  const maths = all.find((s) => s.href === "/topics/maths/");
+  assert.ok(maths && maths.name === "Mathematics" && /course/.test(maths.course || ""), JSON.stringify(maths));
+  for (const s of all) assert.match(s.href, /^\/topics\/[a-z0-9-]+\/$/);
+  assert.ok(!groups.some((g) => /flashcards/i.test(g.group)), "the sign-up box is not a group");
+});
+
+test("long lists fold on every free page: limits leave something to show, fewer on a phone", async () => {
+  const { FOLDS } = await import("../kit/ui/play.js");
+  for (const [sel, wide, narrow] of FOLDS) {
+    assert.ok(typeof sel === "string" && sel.length, sel);
+    assert.ok(wide >= 4 && narrow >= 3 && narrow <= wide, sel);
+  }
+});
+
+test("the header loads the subject list, and the CSP and offline lists know it", () => {
+  assert.match(readFileSync(new URL("../kit/core/hubnav.js", import.meta.url), "utf8"), /ui\/jump\.js/);
+  for (const f of ["../scripts/csp-eval.mjs", "../sw.js"]) assert.match(readFileSync(new URL(f, import.meta.url), "utf8"), /kit\/ui\/jump\.js/, f);
+});

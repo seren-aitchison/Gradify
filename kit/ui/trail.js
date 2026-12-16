@@ -220,7 +220,7 @@ export function mountTrail(doc = document) {
 const CSS = `
 .gt{position:fixed;left:0;right:0;top:0;z-index:140;padding:calc(6px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 6px max(12px,env(safe-area-inset-left,0px));pointer-events:none}
 .gt[hidden]{display:none}
-.gt-in{position:relative;pointer-events:auto;display:flex;align-items:center;gap:10px;max-width:1080px;margin:0 auto;min-height:46px;padding:4px 6px 4px 8px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--g-accent,#4641ff) 45%,transparent);background:color-mix(in srgb,var(--bg,#fff) 90%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 3px 0 color-mix(in srgb,var(--g-accent,#4641ff) 20%,transparent),0 18px 40px -24px rgba(20,20,60,.5);animation:gt-in .28s cubic-bezier(.2,.9,.25,1.1)}
+.gt-in{position:relative;pointer-events:auto;display:flex;align-items:center;gap:10px;max-width:1080px;margin:0 auto;min-height:46px;padding:4px 6px 4px 8px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--g-accent,#4641ff) 45%,transparent);background:color-mix(in srgb,var(--bg,#fff) 90%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 3px 0 color-mix(in srgb,var(--g-accent,#4641ff) 20%,transparent),0 18px 40px -24px rgba(20,20,60,.5);animation:gt-in .28s cubic-bezier(.2,.9,.25,1.1)}
 @keyframes gt-in{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
 .gt-path{flex:1;min-width:0;display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;-webkit-mask:linear-gradient(90deg,transparent,#000 14px);mask:linear-gradient(90deg,transparent,#000 14px)}
 .gt-path::-webkit-scrollbar{display:none}
@@ -233,7 +233,7 @@ const CSS = `
 .gt-acts{display:flex;gap:4px;flex:none}
 .gt-b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:0;background:none;color:var(--fg);cursor:pointer}
 .gt-b:hover{background:color-mix(in srgb,var(--fg) 8%,transparent)}.gt-b svg{width:19px;height:19px}
-.gt-menu{position:absolute;left:8px;top:calc(100% + 8px);width:min(360px,calc(100vw - 32px));max-height:min(60vh,440px);overflow:auto;padding:8px;border-radius:20px;border:1.5px solid color-mix(in srgb,var(--g-accent,#4641ff) 40%,transparent);background:var(--gl-sheet,#fff);box-shadow:0 4px 0 color-mix(in srgb,var(--g-accent,#4641ff) 18%,transparent),0 30px 60px -30px rgba(20,20,60,.55);animation:gt-in .2s ease}
+.gt-menu{position:absolute;left:8px;top:calc(100% + 8px);width:min(360px,calc(100vw - 32px));max-height:min(60vh,440px);overflow:auto;padding:8px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--g-accent,#4641ff) 40%,transparent);background:var(--gl-sheet,#fff);box-shadow:0 4px 0 color-mix(in srgb,var(--g-accent,#4641ff) 18%,transparent),0 30px 60px -30px rgba(20,20,60,.55);animation:gt-in .2s ease}
 .gt-menu[hidden]{display:none}
 .gt-menu p{margin:4px 10px 6px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:color-mix(in srgb,var(--fg) 60%,transparent)}
 .gt-menu a{display:flex;align-items:center;min-height:42px;padding:0 12px;border-radius:12px;color:var(--fg);font:600 15px/1.25 var(--sans);text-decoration:none}

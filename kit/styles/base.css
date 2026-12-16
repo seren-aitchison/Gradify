@@ -1069,3 +1069,35 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 :root:not(#gl) .co .cx-crumbs a:hover { background: color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); }
 :root:not(#gl) .co .cx-crumbs a:first-child { color: var(--g-accent, #4641ff); font-weight: 650; }
 :root:not(#gl) .co .cx-crumbs [aria-current] { font-weight: 750; }
+
+/* ---------- a shorter footer (December 2026): four link columns in one row, the long one in two ----------
+   On a phone the links wrap as rows of words instead of one tall list. */
+:root:not(#gl) .hub-foot-cols { grid-template-columns: minmax(200px, 1.3fr) .8fr 1.7fr .9fr .8fr; gap: 24px 28px; }
+:root:not(#gl) .hub-foot nav[aria-label="Free resources"] { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; align-content: start; }
+:root:not(#gl) .hub-foot nav[aria-label="Free resources"] > b { grid-column: 1 / -1; }
+:root:not(#gl) .hub-foot nav a { padding: 3px 0; line-height: 1.35; }
+@media (max-width: 1000px) {
+  :root:not(#gl) .hub-foot-cols { grid-template-columns: 1fr 1fr 1fr; }
+  :root:not(#gl) .hub-foot-brand { grid-column: 1 / -1; }
+  :root:not(#gl) .hub-foot nav[aria-label="Free resources"] { grid-row: span 2; }
+}
+@media (max-width: 640px) {
+  :root:not(#gl) .hub-foot-cols { grid-template-columns: 1fr; gap: 18px; }
+  :root:not(#gl) .hub-foot nav, :root:not(#gl) .hub-foot nav[aria-label="Free resources"] { display: flex; flex-flow: row wrap; gap: 0 4px; }
+  :root:not(#gl) .hub-foot nav > b { flex-basis: 100%; margin-bottom: 2px; }
+  :root:not(#gl) .hub-foot nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 10px; margin-left: -10px; margin-right: 6px; border-radius: 12px; }
+  :root:not(#gl) .hub-foot nav a:active { background: color-mix(in srgb, var(--fg) 7%, transparent); }
+}
+
+/* ---------- one type scale (December 2026): calmer weights, the Apple feel ----------
+   Headings were 680 to 800 from page to page; now 700 for a page's title, 650 for a section, 630 below that, so
+   size does the shouting and weight stays even. Kickers and labels set their own small caps weight after this. */
+:root:not(#gl) h1 { font-weight: 700; }
+:root:not(#gl) h2 { font-weight: 650; }
+:root:not(#gl) :is(h3, h4) { font-weight: 630; }
+:root:not(#gl) main.seo h1 { letter-spacing: -.025em; line-height: 1.08; }
+:root:not(#gl) main.seo h2 { letter-spacing: -.015em; }
+@media (max-width: 640px) { :root:not(#gl) main.seo h1 { font-size: clamp(30px, 8.4vw, 36px); } :root:not(#gl) main.seo h2 { font-size: 21px; } }
+/* a course keeps its lighter titles (650), and its section headings come down from 800 */
+:root:not(#gl) #course :is(h1, h2) { font-weight: 650; }
+:root:not(#gl) #course :is(h3, h4) { font-weight: 640; }
