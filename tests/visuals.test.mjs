@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, statSync } from "node:fs";
-import { describe, questionsFor, molarMass } from "../kit/visuals/molecule.js";
+import { describe, questionsFor, molarMass, bestView, relatedMolecules, atomDistance, quickFacts, moleculeCards } from "../kit/visuals/molecule.js";
 import { field, fieldLine, projectile, resultant, wave, K } from "../kit/visuals/procedural.js";
 import { findVisuals } from "../kit/visuals/find.js";
 import { WORLD, check, stats, qualifications } from "../kit/curriculum/world.js";
@@ -119,4 +119,20 @@ test("visual search: plurals, spelling, names that beat descriptions, and the od
   const c = kindCounts(ix); assert.equal(c.molecule + c.model + c.interactive + c.procedural, ix.length);
   assert.deepEqual(cardMeta({ kind: "model", sub: "The dog in 3D · VetGradify" }), { from: "VetGradify", what: "The dog in 3D" });
   assert.deepEqual(cardMeta({ kind: "interactive", sub: "Experiment · Art · Find the orange one" }), { from: "Experiment · Art", what: "Find the orange one" });
+});
+
+test("molecule viewer helpers: best view, related, distance, facts, cards", () => {
+  // a flat sheet of points in the x-y plane should be viewed along z
+  const flat = [[0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0.01], [0.5, 2, 0], [2, 0.5, 0]];
+  const n = bestView(flat);
+  assert.ok(Math.abs(n[2]) > 0.95, `normal ${n}`);
+  assert.ok(Math.abs(Math.hypot(...n) - 1) < 1e-6);
+  const m = mols.find((x) => x.id === "caffeine") || mols[0];
+  const rel = relatedMolecules(mols, m);
+  assert.ok(rel.length <= 4 && !rel.includes(m));
+  assert.ok(atomDistance(m, 0, 1) > 0 && Math.abs(atomDistance(m, 0, 1) - atomDistance(m, 1, 0)) < 1e-9);
+  const facts = quickFacts(m);
+  assert.ok(facts.some(([k, v]) => k === "Formula" && v));
+  const cards = moleculeCards(m);
+  assert.ok(cards.length >= 2 && cards.every((c) => c.length === 2 && c[0] && c[1]));
 });

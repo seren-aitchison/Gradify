@@ -796,3 +796,18 @@
 @media (prefers-reduced-motion: reduce) { .vz-card { transition: none; } .vz-card:hover { transform: none; } }
 .vz-kinds .chip small, .gm-pick .chip small { opacity: 1; color: var(--mute); }
 .vz-kinds .chip[aria-pressed="true"] small, .gm-pick .chip[aria-pressed="true"] small { color: inherit; }
+
+/* molecule viewer: facts, navigation, score */
+.mv3-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 0; }
+.mv3-facts > div { padding: 8px 10px; border-radius: 12px; border: 1px solid var(--tl-edge, var(--line)); background: var(--tl-soft, transparent); min-width: 0; }
+.mv3-facts dt { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+.mv3-facts dd { margin: 2px 0 0; font-size: 14px; font-weight: 600; color: var(--ink, var(--fg)); overflow-wrap: anywhere; }
+.mv3-more { grid-column: 1 / -1; display: grid; gap: 10px; padding: 14px; border-radius: 16px; border: 1px solid var(--tl-edge, var(--line)); background: var(--tl-soft, transparent); }
+.mv3-more h3 { margin: 0; font-size: 15px; }
+.mv3-rel, .mv3-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.mv3-rel .sub { color: var(--mute); }
+.mv3-jump { display: inline-flex; align-items: center; gap: 6px; color: var(--mute); font-size: 13px; }
+.mv3-jump select { padding: 6px 10px; border-radius: 12px; border: 1px solid var(--tl-edge, var(--line)); background: var(--panel); color: var(--fg); font: inherit; max-width: 200px; }
+.mv3-score { margin: 4px 0 0; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--tl-edge, var(--line)); background: var(--tl-soft, transparent); color: var(--ink, var(--fg)); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.mv3-dist { margin: 6px 0 0; font-size: 14px; color: var(--ink, var(--fg)); }
+.mv3 .tl-mini, .mv3-more .tl-mini { opacity: 1; }
