@@ -9,7 +9,7 @@
 //   #/tools/feed, quiz[/practice|timed|adaptive|bank], games                   practise (practise.js)
 // On Free each tool can be used 5 times (kit/data/limits.js), once Pro is on sale.
 import { esc } from "../core/text.js";
-import { searchLessons, loadLesson, factsOf, loadIndex } from "./search.js";
+import { searchInfo, loadLesson, factsOf, loadIndex } from "./search.js";
 import { decks, maps, connect, status } from "./store.js";
 import { gate, lockedHtml, toolUsage, limited, TOOLS } from "../data/limits.js";
 export { TOOLS };
@@ -118,17 +118,35 @@ const countNodes = (n) => (n ? 1 + (n.children || []).reduce((a, c) => a + count
  */
 export function lessonPicker(el, o) {
   el.innerHTML = `<form class="tl-search" role="search"><input type="search" placeholder="Search every lesson: mitosis, contract offer, Tudors…" aria-label="Search lessons" autocomplete="off"><select aria-label="Subject"><option value="">Every subject</option></select></form>
-    <p class="tl-hint sub">Search by a lesson's title, key terms or headings.</p><ol class="tl-results" aria-live="polite"></ol>`;
+    <p class="tl-hint sub">Search by a lesson's title, key terms or headings.</p>
+    <div class="tl-try"><span class="tl-k">Try</span>${TRY.map((t) => `<button type="button" class="tl-mini" data-try="${esc(t)}">${esc(t)}</button>`).join("")}</div>
+    <p class="tl-said" aria-live="polite" hidden></p><ol class="tl-results" aria-live="polite"></ol>`;
   const input = el.querySelector("input"), sel = el.querySelector("select"), list = el.querySelector(".tl-results"), hint = el.querySelector(".tl-hint");
   loadIndex().then((ix) => { sel.innerHTML += ix.courses.map((c) => `<option value="${esc(c.slug)}">${esc(c.name)}</option>`).join(""); hint.textContent = `${ix.lessons.length.toLocaleString("en-GB")} lessons in ${ix.courses.length} subjects. Search by title, key terms or headings.`; }).catch((e) => { hint.textContent = e.message; });
   let timer = 0, hits = [];
+  const said = el.querySelector(".tl-said"), tryRow = el.querySelector(".tl-try");
   const run = async () => {
     const q = input.value.trim();
-    if (q.length < 2) { list.innerHTML = ""; return; }
-    hits = await searchLessons(q, { course: sel.value || null, limit: 25 });
-    list.innerHTML = hits.length ? hits.map((h, i) => `<li class="tl-hit" data-i="${i}"><button type="button" class="tl-open" aria-expanded="false"><span class="tl-c" style="--c:${esc(h.c.accent || "#8b3dff")}">${esc(h.c.name)}</span><b>${esc(h.title)}</b><span class="sub">${esc([h.module, h.unitTitle].filter(Boolean).join(" · "))}</span>${h.terms.length ? `<span class="tl-terms">${h.terms.slice(0, 4).map(esc).join(" · ")}</span>` : ""}</button><div class="tl-facts" hidden></div></li>`).join("")
-      : `<li class="sub tl-none">No lesson matches "${esc(q)}". Try fewer or different words.</li>`;
+    if (q.length < 2) { list.innerHTML = ""; said.hidden = true; tryRow.hidden = false; return; }
+    tryRow.hidden = true;
+    const r = await searchInfo(q, { course: sel.value || null, limit: 25 });
+    hits = r.hits;
+    // what was searched for, when it isn't what was typed; the key terms that matched are marked
+    const words = (r.corrected || q).toLowerCase().split(/\s+/).filter((w) => w.length > 1);
+    const mark = (t) => { const e = esc(t); return words.some((w) => t.toLowerCase().includes(w)) ? `<mark>${e}</mark>` : e; };
+    said.hidden = !hits.length && !r.corrected;
+    said.innerHTML = r.corrected ? `Showing results for <b>${esc(r.corrected)}</b>` : hits.length ? `${hits.length === 25 ? "25+" : hits.length} ${hits.length === 1 ? "lesson" : "lessons"}` : "";
+    list.innerHTML = hits.length ? hits.map((h, i) => `<li class="tl-hit" data-i="${i}"><button type="button" class="tl-open" aria-expanded="false"><span class="tl-c" style="--c:${esc(h.c.accent || "#8b3dff")}">${esc(h.c.name)}</span><b>${esc(h.title)}</b><span class="sub">${esc([h.module, h.unitTitle].filter(Boolean).join(" · "))}</span>${h.terms.length ? `<span class="tl-terms">${[...h.terms].sort((a, b) => words.some((w) => b.toLowerCase().includes(w)) - words.some((w) => a.toLowerCase().includes(w))).slice(0, 4).map(mark).join(" · ")}</span>` : ""}</button><div class="tl-facts" hidden></div></li>`).join("")
+      : `<li class="tl-none"><b>No lesson matches "${esc(q)}".</b><span class="sub">Check the spelling, or try one or two key words, such as the topic's name. You can also pick a single subject above.</span></li>`;
   };
+  tryRow.addEventListener("click", (e) => { const b = e.target.closest("[data-try]"); if (b) { input.value = b.dataset.try; run(); input.focus(); } });
+  // the keyboard: Down from the box into the results, Up and Down between them, Escape back to the box
+  el.addEventListener("keydown", (e) => {
+    const opens = [...list.querySelectorAll(".tl-open")], i = opens.indexOf(document.activeElement);
+    if (e.key === "ArrowDown" && (document.activeElement === input || i >= 0)) { e.preventDefault(); opens[Math.min(opens.length - 1, i + 1)]?.focus(); }
+    else if (e.key === "ArrowUp" && i >= 0) { e.preventDefault(); (i ? opens[i - 1] : input).focus(); }
+    else if (e.key === "Escape" && i >= 0) { input.focus(); }
+  });
   input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 160); });
   sel.addEventListener("change", run);
   el.querySelector("form").addEventListener("submit", (e) => { e.preventDefault(); run(); });
@@ -150,14 +168,17 @@ export function lessonPicker(el, o) {
     }
     const t = e.target.closest("input[data-f]");
     if (t) { const [gi, fi] = t.dataset.f.split(":").map(Number); o.onToggle(h, h.groups[gi], h.groups[gi].facts[fi], t.checked); return; }
+    const whole = e.target.closest("[data-whole]");
+    if (whole) { h.groups.forEach((g) => g.facts.forEach((f) => { if (!o.isOn(factKey(h, f))) o.onToggle(h, g, f, true); })); paintFacts(box, h); return; }
     const all = e.target.closest("[data-all]");
     if (all) { const g = h.groups[+all.dataset.all]; g.facts.forEach((f) => { if (!o.isOn(factKey(h, f))) o.onToggle(h, g, f, true); }); paintFacts(box, h); }
   });
   const paintFacts = (box, h) => {
-    box.innerHTML = `${o.actions ? `<div class="tl-acts">${o.actions(h)}</div>` : ""}${h.groups.map((g, gi) => `<fieldset><legend>${esc(g.section)} <button type="button" class="tl-mini" data-all="${gi}">Add all</button></legend>${g.facts.map((f, fi) => `<label class="tl-fact"><input type="checkbox" class="tl-switch" data-f="${gi}:${fi}" ${o.isOn(factKey(h, f)) ? "checked" : ""}><span><span class="tl-kind">${esc(KINDS[f.kind] || "")}</span>${esc(f.text)}</span></label>`).join("")}</fieldset>`).join("")}`;
+    box.innerHTML = `<div class="tl-acts"><button type="button" class="tl-mini" data-whole>Add the whole lesson (${h.groups.reduce((a, g) => a + g.facts.length, 0)} facts)</button>${o.actions ? o.actions(h) : ""}</div>${h.groups.map((g, gi) => `<fieldset><legend>${esc(g.section)} <button type="button" class="tl-mini" data-all="${gi}">Add all</button></legend>${g.facts.map((f, fi) => `<label class="tl-fact"><input type="checkbox" class="tl-switch" data-f="${gi}:${fi}" ${o.isOn(factKey(h, f)) ? "checked" : ""}><span><span class="tl-kind">${esc(KINDS[f.kind] || "")}</span>${esc(f.text)}</span></label>`).join("")}</fieldset>`).join("")}`;
   };
   return { refresh: () => list.querySelectorAll(".tl-hit").forEach((li) => { const box = li.querySelector(".tl-facts"); if (!box.hidden && hits[+li.dataset.i].groups) paintFacts(box, hits[+li.dataset.i]); }), focus: () => input.focus() };
 }
+const TRY = ["Mitosis", "Supply and demand", "Macbeth", "WW1", "Pythagoras"];
 const KINDS = { term: "Term", formula: "Formula", example: "Example", mistake: "Mistake", key: "Key", safety: "Safety", point: "" };
 
 // ---------- the search page ----------

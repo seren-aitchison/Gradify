@@ -125,3 +125,43 @@ test("projects and internships", () => {
   const m = matchOpportunities(["veterinary"]);
   assert.ok(m[0].tags.includes("veterinary") && m[0].score === 1 && m.at(-1).score === 0);
 });
+
+import { branchesOf, isOutline, countIdeas } from "../kit/tools/outline.js";
+import { searchInfo } from "../kit/tools/search.js";
+import { markdownOf } from "../kit/tools/mapmaker.js";
+
+test("an outline keeps its shape; running notes are read for topics and facts", () => {
+  const outline = `# Cells\n## Organelles\n- Nucleus\n  - holds the DNA\n- Mitochondria\n## Transport\n- Osmosis\n- Diffusion`;
+  assert.ok(isOutline(outline));
+  const b = branchesOf(outline);
+  assert.deepEqual(b.map((x) => x.topic), ["Organelles", "Transport"], "the single # title is the map's own");
+  assert.deepEqual(b[0].children.map((x) => x.topic), ["Nucleus", "Mitochondria"]);
+  assert.equal(b[0].children[0].children[0].topic, "holds the DNA");
+  assert.equal(countIdeas(b), 7);
+  const ids = []; const collect = (x) => { ids.push(x.id); x.children.forEach(collect); }; b.forEach(collect);
+  assert.equal(new Set(ids).size, ids.length, "every idea has its own id");
+  const notes = "Photosynthesis is the process by which plants make glucose using light energy. It takes place in the chloroplasts.\n\nRespiration releases energy from glucose. Aerobic respiration needs oxygen.";
+  assert.ok(!isOutline(notes));
+  assert.ok(branchesOf(notes).length >= 2);
+  assert.deepEqual(branchesOf("   "), []);
+});
+
+test("a map's Markdown export reads back as the same map", () => {
+  const md = markdownOf({ topic: "Cells", children: [{ topic: "Organelles", children: [{ topic: "Nucleus", children: [] }, { topic: "Ribosome", children: [] }] }, { topic: "Transport", children: [{ topic: "Osmosis", children: [] }] }] });
+  const b = branchesOf(md);
+  assert.deepEqual(b.map((x) => x.topic), ["Organelles", "Transport"]);
+  assert.deepEqual(b[0].children.map((x) => x.topic), ["Nucleus", "Ribosome"]);
+});
+
+test("search forgives typos, spells out short forms, and says what it did", async () => {
+  const typo = await searchInfo("mitocondria");
+  assert.equal(typo.corrected, "mitochondria");
+  assert.ok(typo.hits.some((h) => /mitochondria/i.test(h.title)));
+  const ww = await searchInfo("WW1");
+  assert.equal(ww.corrected, "first world war");
+  assert.ok(ww.hits[0].title.includes("First World War"));
+  assert.equal((await searchInfo("pythagoras")).hits[0].title, "Pythagorean Theorem");
+  const plain = await searchInfo("enzymes");
+  assert.equal(plain.corrected, null);
+  assert.deepEqual((await searchInfo("qqqzzz")).hits, []);
+});

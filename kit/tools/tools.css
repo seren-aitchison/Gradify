@@ -530,3 +530,31 @@
 .tl-t-again { border-color: rgba(229, 72, 72, .8); } .tl-t-good { border-color: rgba(19, 163, 122, .8); } .tl-t-hard { border-color: rgba(217, 140, 0, .8); } .tl-t-easy { border-color: rgba(70, 120, 255, .8); }
 .tl-card small { opacity: .92; font-size: 12.5px; }
 .tl-card .tl-back { justify-self: center; width: 100%; }
+
+/* lesson search and the map creator */
+.tl-try { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tl-try[hidden], .tl-said[hidden], .tl-paste[hidden] { display: none; }
+.tl-said { margin: 0 4px; font-size: 14px; color: var(--tl-quiet); }
+.tl-said b { color: var(--fg); }
+.tl-terms mark { background: color-mix(in srgb, #ffc002 38%, transparent); color: var(--fg); border-radius: 4px; padding: 0 3px; font-weight: 650; }
+.tl-none { display: grid; gap: 4px; padding: 20px 16px; border: 1px dashed var(--tl-edge); border-radius: 14px; list-style: none; }
+.tl-open { border-radius: 12px; }
+.tl-open:hover, .tl-open:focus-visible { background: var(--tl-soft); }
+.tl-open:focus-visible { outline: 2px solid var(--tl-accent); outline-offset: -2px; }
+.tl-hit[data-open], .tl-hit:has(.tl-open[aria-expanded="true"]) { border-color: var(--tl-accent); }
+.tl-open .sub { color: var(--tl-quiet); }
+.tl-acts { flex-wrap: wrap; align-items: center; }
+.tl-fact { padding: 8px 6px; }
+.tl-switch { background: color-mix(in srgb, var(--fg) 34%, transparent); }
+.tl-sidetabs { width: 100%; }
+.tl-sidetabs button { flex: 1; padding: 8px 10px; color: var(--tl-quiet); }
+.tl-sidetabs button[aria-selected="true"] { color: #fff; background: var(--tl-grad); }
+.tl-paste { display: grid; gap: 10px; }
+.tl-paste-text { min-height: 220px; font-size: 13.5px; }
+.tl-zoom button { min-width: 34px; padding: 6px 10px; border: 0; background: transparent; color: var(--fg); font: inherit; font-weight: 700; border-radius: 99px; cursor: pointer; }
+.tl-zoom button:hover { background: var(--tl-soft); }
+.tl-help { color: var(--tl-quiet); }
+.tl-picked { border: 1px solid var(--tl-edge); }
+.tl-picked { flex-direction: row; align-items: center; padding: 10px 14px; border-radius: 16px; }
+.tl-picked .btn { width: auto; flex: none; }
+.tl-picked .tl-pn { margin-right: auto; font-size: 15px; }

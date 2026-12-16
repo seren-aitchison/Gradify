@@ -6,6 +6,7 @@ import { lessonPicker, factKey, useTool, backLink, takePicked, esc } from "./too
 import { map as loadMap, saveMap, deleteMap, uid } from "./store.js";
 import { mindElixir, elixirTheme, scene, toSvg, toPng, PALETTE } from "../maps/view.js";
 import { split } from "../maps/build.js";
+import { branchesOf, countIdeas } from "./outline.js";
 import { link, unlink, retitle } from "../data/links.js";
 import { resource, rid } from "../core/resource.js";
 import { loadIndex as lessonIndex } from "./search.js";
@@ -32,13 +33,17 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
   }
   view.innerHTML = `<div class="tl tl-wide">${backLink()}${fromBanner(m.from)}
     <div class="tl-mhead"><input class="tl-title" value="${esc(m.title)}" aria-label="Map title"><div class="tl-bar">
-      <button type="button" class="btn btn-ghost lg btn-sm" data-act="fit"><span>Fit</span></button>
+      <span class="tl-seg tl-zoom" role="group" aria-label="View"><button type="button" data-act="undo" title="Undo (Ctrl+Z)" aria-label="Undo">↶</button><button type="button" data-act="redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo">↷</button><button type="button" data-act="out" title="Zoom out" aria-label="Zoom out">−</button><button type="button" data-act="in" title="Zoom in" aria-label="Zoom in">+</button><button type="button" data-act="fit" title="Fit the map to the screen">Fit</button></span>
       <button type="button" class="btn btn-ghost lg btn-sm" data-act="add"><span>+ Idea</span></button>
       <button type="button" class="btn btn-ghost lg btn-sm" data-act="png"><span>4K image</span></button>
       <button type="button" class="btn btn-ghost lg btn-sm" data-act="svg"><span>SVG</span></button>
       <button type="button" class="btn btn-ghost lg btn-sm" data-act="md"><span>Markdown</span></button>
       <button type="button" class="btn btn-ghost lg btn-sm" data-act="delete"><span>Delete</span></button></div></div>
-    <div class="tl-split"><aside class="tl-side panel glass"><h3>Add facts from lessons</h3><div class="tl-pick"></div></aside>
+    <div class="tl-split"><aside class="tl-side panel glass"><div class="tl-seg tl-sidetabs" role="tablist" aria-label="Add to the map"><button type="button" role="tab" aria-selected="true" data-side="lessons">From lessons</button><button type="button" role="tab" aria-selected="false" data-side="paste">Paste notes</button></div>
+      <div class="tl-pick" data-pane="lessons"></div>
+      <div class="tl-paste" data-pane="paste" hidden><p class="sub">Paste an outline (Markdown headings and bullets, or indented lines) to keep its shape, or running notes to get a branch for each topic.</p>
+        <textarea class="tl-text tl-paste-text" aria-label="Notes or an outline to add" placeholder="# Cells&#10;## Organelles&#10;- Nucleus&#10;  - holds the DNA&#10;- Mitochondria"></textarea>
+        <div class="tl-sh"><button type="button" class="btn btn-primary lg btn-sm" data-act="paste-add" disabled><span>Add to the map</span></button><span class="tl-paste-n sub" aria-live="polite"></span></div></div></aside>
       <div class="tl-stage"><div class="tl-map mm-canvas" tabindex="0" aria-label="Your mind map. Double-click an idea to rename it, Tab adds a child, Enter a sibling, Delete removes it."></div>
       <p class="tl-help sub">Double-click to rename · Tab: add a child · Enter: add a sibling · Delete: remove · drag to move</p></div></div></div>`;
   const MindElixir = await mindElixir();
@@ -88,7 +93,25 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
     }
     mind.refresh(d); save();
   };
-  lessonPicker(view.querySelector(".tl-pick"), { isOn: has, onToggle: toggle });
+  lessonPicker(view.querySelector('[data-pane="lessons"]'), { isOn: has, onToggle: toggle });
+  // the side panel's two ways to add: facts from lessons, or notes and outlines of your own
+  const pasteText = view.querySelector(".tl-paste-text"), pasteGo = view.querySelector('[data-act="paste-add"]'), pasteN = view.querySelector(".tl-paste-n");
+  const pasteCount = () => { const bs = pasteText.value.trim() ? branchesOf(pasteText.value) : []; pasteGo.disabled = !bs.length; pasteN.textContent = pasteText.value.trim() ? (bs.length ? `${countIdeas(bs)} ideas found` : "Nothing to add yet: write a few lines.") : ""; };
+  pasteText.addEventListener("input", pasteCount);
+  pasteGo.addEventListener("click", () => {
+    const bs = branchesOf(pasteText.value); if (!bs.length) return;
+    // through the map's own addChild, so Undo takes the whole paste back; under the selected idea, or the centre
+    const at = mind.currentNode || mind.findEle("root"), under = at.nodeObj?.topic ?? "";
+    for (const x of bs) mind.addChild(at, x);
+    save(); pasteText.value = ""; pasteCount();
+    ctx.toast?.(`${countIdeas(bs)} ideas added${at.nodeObj?.id === "root" ? "" : ` under "${under}"`}.`);
+    requestAnimationFrame(fit);
+  });
+  view.querySelector(".tl-sidetabs").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-side]"); if (!b) return;
+    view.querySelectorAll("[data-side]").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+    view.querySelectorAll("[data-pane]").forEach((p) => { p.hidden = p.dataset.pane !== b.dataset.side; });
+  });
   // facts sent from the search page
   const picked = takePicked();
   if (picked.length) {
@@ -102,6 +125,9 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
     const b = e.target.closest("[data-act]"); if (!b) return;
     const act = b.dataset.act;
     if (act === "fit") fit();
+    else if (act === "undo") { mind.undo?.(); save(); requestAnimationFrame(fit); }
+    else if (act === "redo") { mind.redo?.(); save(); requestAnimationFrame(fit); }
+    else if (act === "in" || act === "out") { mind.scale(Math.max(0.15, Math.min(3, (mind.scaleVal || 1) * (act === "in" ? 1.2 : 1 / 1.2)))); }
     else if (act === "add") { const sel = mind.currentNode || mind.findEle("root"); mind.addChild(sel); }
     else if (act === "svg") download(new Blob([toSvg(shot())], { type: "image/svg+xml" }), "svg");
     else if (act === "png") { b.disabled = true; try { download(await toPng(shot()), "png"); } finally { b.disabled = false; } }
