@@ -601,3 +601,4 @@
 .gm-tile.on { border-color: var(--tl-accent); box-shadow: 0 0 0 2px var(--tl-accent) inset; }
 .gm-tile.miss { border-color: var(--tl-bad); }
 @media (prefers-reduced-motion: reduce) { .qz-opt { transition: none; } .qz-opt:hover:not([disabled]) { transform: none; } }
+.qz-modes .chip .qz-plan, .chip small.qz-plan { opacity: 1; color: var(--mute); }
