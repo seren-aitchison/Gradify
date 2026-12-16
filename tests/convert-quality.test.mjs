@@ -99,3 +99,10 @@ test("cards from Quizlet, Anki and CSV exports come in as this deck's syntax", (
   assert.deepEqual(importCards("Cell - the basic unit of life\njust a stray line"), { lines: ["Cell :: the basic unit of life"], skipped: 1 });
   assert.deepEqual(importCards("   "), { lines: [], skipped: 0 });
 });
+
+test("markdown # headings become section names, without the hashes", () => {
+  const p = packOf("# Photosynthesis\nPhotosynthesis is the process by which plants make glucose using light energy.\n# Limiting factors\nLight intensity, carbon dioxide concentration and temperature limit the rate of photosynthesis.");
+  const names = p.topics.map((t) => t.name).join(" | ");
+  assert.ok(!names.includes("#"), names);
+  assert.ok(/limiting factors/i.test(names), names);
+});

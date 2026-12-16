@@ -192,3 +192,32 @@ test("a feed card saved to a deck is one line the deck reads back as one card", 
   assert.equal(parseDeck(line)[0].front, "What does › mean? here");
   assert.equal(parseDeck(line)[0].back, "It splits › the sides");
 });
+
+import { gist, speakable, durationOf, srtOf, scriptOf } from "../kit/tools/learn.js";
+test("gist ends at a sentence or clause, never on a dangling word or an ellipsis, and drops markdown", () => {
+  const long = "Cell theory says that every living thing is made of cells, that the cell is the basic unit of life, and that all cells arise from pre-existing cells by division in every organism on Earth.";
+  const g = gist(long, 18);
+  assert.ok(g.split(" ").length <= 19 && g.endsWith("."), g);
+  assert.ok(!/…|\.\.\./.test(g) && !/\b(and|that|the|of|which)\.$/.test(g), g);
+  assert.equal(gist("Short and sweet.", 22), "Short and sweet.");
+  assert.equal(gist("Hooke described *Micrographia* in **1665**: he saw cork cells.", 22), "Hooke described Micrographia in 1665: he saw cork cells.");
+  const noBreak = gist("one two three four five six seven eight nine ten eleven twelve thirteen with the", 12);
+  assert.ok(!/\bwith\.$|\bthe\.$/.test(noBreak) && noBreak.endsWith("."), noBreak);
+});
+test("speakable spells out symbols and units for the voice", () => {
+  assert.equal(speakable("magnification = image size / actual size"), "magnification equals image size divided by actual size");
+  assert.equal(speakable("Most cells are 1–100 µm across"), "Most cells are 1–100 micrometres across");
+  assert.equal(speakable("a photo at ×500, 25 °C, 40%"), "a photo at times 500, 25 degrees Celsius, 40 percent");
+  assert.equal(speakable("light and/or dark"), "light and/or dark");
+  assert.equal(speakable("glucose → pyruvate"), "glucose gives pyruvate");
+});
+test("the explainer's captions are a valid SRT in order, and the script lists every scene", () => {
+  const scenes = [{ h: "Intro", say: ["Hello there.", "This is the topic."] }, { h: "Next", say: ["A second scene with more words in it."] }];
+  const srt = srtOf(scenes, 1);
+  const cues = srt.trim().split("\n\n");
+  assert.equal(cues.length, 3);
+  assert.match(cues[0], /^1\n00:00:00,000 --> 00:00:01,\d{3}\nHello there\.$/);
+  let last = ""; for (const c of cues) { const [, a, b] = c.match(/(\d\d:\d\d:\d\d,\d{3}) --> (\d\d:\d\d:\d\d,\d{3})/); assert.ok(a < b && a > last, c); last = a; }
+  assert.match(scriptOf(scenes), /^1\. Intro\n {3}Hello there\.\n {3}This is the topic\.\n\n2\. Next/);
+  assert.ok(durationOf(["one two three four five six"], 1) > durationOf(["one two three four five six"], 1.2));
+});

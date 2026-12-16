@@ -16,6 +16,48 @@ const head = (kicker, title, line) => `${backLink()}<div class="deck-head"><div>
 const words = (s, n) => { const w = plain(s).split(" "); return w.length <= n ? w.join(" ") : `${w.slice(0, n).join(" ")}…`; };
 const download = (name, blob) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
 const slug = (s) => plain(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "gradify";
+const TAIL = new Set("a an the and or but that which who of to in on at by for with from into is are was were be as than so if when while because also its their this these those".split(" "));
+// text as plain words: markdown emphasis and links off
+const bare = (x) => plain(x).replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s).,;:!?]|$)/g, "$1$2").replace(/(^|[\s(])_([^_\n]+)_(?=[\s).,;:!?]|$)/g, "$1$2").replace(/\s+/g, " ").trim();
+/**
+ * A point cut to about `n` words at a place that still makes sense: the end of a sentence, else of a clause, else the
+ * last whole phrase, never on a dangling "and that" and never with an ellipsis (it is read aloud and shown on screen). Pure.
+ */
+export function gist(text, n = 22) {
+  const s = bare(text), w = s.split(" ");
+  if (w.length <= n) return s;
+  const cut = w.slice(0, n).join(" ");
+  const sentence = [...cut.matchAll(/[.!?](?=\s|$)/g)].pop();
+  if (sentence && cut.slice(0, sentence.index).split(" ").length >= 6) return cut.slice(0, sentence.index + 1);
+  const clause = [...cut.matchAll(/[;:,](?=\s)/g)].pop();
+  if (clause && cut.slice(0, clause.index).split(" ").length >= 7) return `${cut.slice(0, clause.index)}.`;
+  const t = cut.split(" "); while (t.length > 4 && (TAIL.has(t[t.length - 1].toLowerCase().replace(/[^a-z]/g, "")) || /[,;:]$/.test(t[t.length - 1]))) t.pop();
+  return `${t.join(" ").replace(/[,;:]+$/, "")}.`;
+}
+/** A line as it should be said: symbols and units spelled out, so "image size / actual size" is not read as "slash". Pure. */
+export function speakable(text) {
+  const eq = /=/.test(text);
+  return bare(text)
+    .replace(/\s\/\s/g, eq ? " divided by " : " or ").replace(/×/g, " times ").replace(/÷/g, " divided by ").replace(/\s=\s|=/g, " equals ")
+    .replace(/→|->/g, " gives ").replace(/±/g, " plus or minus ").replace(/≈/g, " approximately ").replace(/\^2\b/g, " squared").replace(/\^3\b/g, " cubed")
+    .replace(/(\d)\s?µm\b/g, "$1 micrometres").replace(/(\d)\s?nm\b/g, "$1 nanometres").replace(/(\d)\s?°C\b/g, "$1 degrees Celsius").replace(/(\d)\s?%/g, "$1 percent")
+    .replace(/\bµm\b/g, "micrometres").replace(/\s+/g, " ").trim();
+}
+/** Seconds to say some lines at `rate`, with a short breath between them. Pure. */
+export const durationOf = (lines, rate = 1) => lines.reduce((t, l) => t + Math.max(1.2, (String(l).split(/\s+/).length * 0.38) / rate) + 0.35, 0);
+const stamp = (t) => { const ms = Math.round(t * 1000), p = (n, w = 2) => String(n).padStart(w, "0"); return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`; };
+/** The explainer's captions as an SRT file, timed as it plays. Pure. */
+export function srtOf(scenes, rate = 1) {
+  let t = 0, n = 0; const out = [];
+  for (const sc of scenes) {
+    for (const line of sc.say) { const d = Math.max(1.2, (line.split(/\s+/).length * 0.38) / rate); out.push(`${++n}\n${stamp(t)} --> ${stamp(t + d)}\n${line}\n`); t += d + 0.35; }
+    t += 0.5;
+  }
+  return out.join("\n");
+}
+/** The explainer's script as plain text, scene by scene, to read or paste into notes. Pure. */
+export const scriptOf = (scenes) => scenes.map((sc, i) => `${i + 1}. ${sc.h}\n${sc.say.map((l) => `   ${l}`).join("\n")}`).join("\n\n");
+
 // stop any voice when the learner leaves the screen
 if (typeof addEventListener === "function") addEventListener("hashchange", () => stop());
 
@@ -24,12 +66,12 @@ if (typeof addEventListener === "function") addEventListener("hashchange", () =>
 export function scenesOf(m) {
   const scenes = [{ kind: "title", h: m.title, points: [m.from || "A Gradify explainer"], say: [`${m.title}.`, m.from ? `An explainer from ${m.from}.` : ""] }];
   for (const s of m.sections.slice(0, 8)) {
-    const pts = s.facts.filter((f) => f.length > 12).slice(0, 4).map((f) => words(f, 22));
-    if (pts.length) scenes.push({ kind: "section", h: s.h === "Overview" ? m.title : s.h, points: pts, say: [s.h === "Overview" ? "" : `${s.h}.`, ...pts] });
+    const pts = s.facts.filter((f) => f.length > 12).slice(0, 4).map((f) => gist(f, 22));
+    if (pts.length) scenes.push({ kind: "section", h: s.h === "Overview" ? m.title : s.h, points: pts, say: [s.h === "Overview" ? "" : `${speakable(s.h)}.`, ...pts.map(speakable)] });
   }
-  if (m.terms.length) { const t = m.terms.slice(0, 5); scenes.push({ kind: "terms", h: "Key terms", points: t.map(([a, b]) => `${a}: ${words(b, 12)}`), say: ["The key terms.", ...t.map(([a, b]) => `${a}: ${words(b, 12)}`)] }); }
-  const recap = (m.cards.slice(0, 3).map(([q]) => q));
-  if (recap.length) scenes.push({ kind: "recap", h: "Can you answer these?", points: recap, say: ["Before you go, can you answer these?", ...recap] });
+  if (m.terms.length) { const t = m.terms.slice(0, 5), line = ([a, b]) => `${bare(a)}: ${gist(b, 14)}`; scenes.push({ kind: "terms", h: "Key terms", points: t.map(line), say: ["The key terms.", ...t.map((x) => speakable(line(x)))] }); }
+  const recap = m.cards.slice(0, 3).map(([q]) => gist(q, 24));
+  if (recap.length) scenes.push({ kind: "recap", h: "Can you answer these?", points: recap, say: ["Before you go, can you answer these?", ...recap.map(speakable)] });
   return scenes.map((s) => ({ ...s, say: s.say.filter(Boolean) }));
 }
 const GRADS = [["#4641ff", "#8b3dff"], ["#f055dd", "#ff6aa8"], ["#ff5a4d", "#ff8a00"], ["#1fae8c", "#3c78d8"], ["#8b3dff", "#f055dd"]];
@@ -71,39 +113,61 @@ async function explain(view, ctx) {
     const scenes = scenesOf(m), out = view.querySelector(".tl-out");
     out.innerHTML = `<div class="ex panel glass"><canvas class="ex-stage" width="1280" height="720" aria-label="Explainer: ${esc(m.title)}"></canvas>
       <p class="ex-cap" aria-live="polite"></p>
+      <ol class="ex-scenes" aria-label="Scenes">${scenes.map((sc, i) => `<li><button type="button" data-scene="${i}" ${i ? "" : 'aria-current="true"'}><span class="ex-n">${i + 1}</span>${esc(sc.h.length > 28 ? `${sc.h.slice(0, 26)}…` : sc.h)}</button></li>`).join("")}</ol>
+      <p class="ex-meta sub"><span data-len></span> · Space plays and pauses, ← → change scene</p>
       <div class="tl-bar"><button type="button" class="btn btn-primary lg btn-sm" data-play><span>Play</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-prev aria-label="Previous scene">‹</button><button type="button" class="btn btn-ghost lg btn-sm" data-next aria-label="Next scene">›</button>
-      <button type="button" class="btn btn-light lg btn-sm" data-rec><span>Download video</span></button>
+      <button type="button" class="btn btn-light lg btn-sm" data-rec title="A silent video with the captions on screen: a browser can't record its own voice"><span>Download video</span></button>
+      <button type="button" class="btn btn-ghost lg btn-sm" data-srt title="Captions to add to any video editor or player"><span>Captions (.srt)</span></button>
+      <button type="button" class="btn btn-ghost lg btn-sm" data-txt title="The words of the explainer, scene by scene"><span>Script (.txt)</span></button>
       <details class="tl-adv"><summary>Voice and speed</summary><div><label class="tl-sel">Speed <select data-rate><option value=".85">Slower</option><option value="1" selected>Normal</option><option value="1.2">Faster</option></select></label><label class="tl-sel">Voice <select data-voice></select></label></div></details></div>
-      ${canSpeak() ? "" : `<p class="sub">This browser can't read aloud, so the captions carry the explainer.</p>`}</div>`;
+      <p class="sub ex-note">${canSpeak() ? "The video you download is silent, with the captions on screen: a browser can't record its own voice. Play it here to hear it narrated." : "This browser can't read aloud, so the captions carry the explainer."}</p></div>`;
     const cv = out.querySelector("canvas"), c2 = cv.getContext("2d"), cap = out.querySelector(".ex-cap"), btn = out.querySelector("[data-play]");
     voicePicker(out.querySelector("[data-voice]"));
-    let at = 0, playing = false, recorder = null;
+    let at = 0, playing = false, recorder = null, run = 0;
+    const rate = () => +out.querySelector("[data-rate]").value;
+    const lenEl = out.querySelector("[data-len]");
+    const lenText = () => { const t = Math.round(scenes.reduce((a, sc) => a + durationOf(sc.say, rate()) + 0.5, 0)); return `${scenes.length} scenes · about ${t >= 60 ? `${Math.floor(t / 60)} min ${t % 60} s` : `${t} s`}`; };
+    lenEl.textContent = lenText(); out.querySelector("[data-rate]").addEventListener("change", () => { lenEl.textContent = lenText(); });
     const show = (i, shown, t = 0) => drawScene(c2, scenes[i], i, scenes.length, shown, t);
+    const mark = () => out.querySelectorAll("[data-scene]").forEach((b) => b.toggleAttribute("aria-current", +b.dataset.scene === at));
+    // one place that stops whatever is playing: every loop checks its own run number, so a stopped loop never moves the scene on
+    const halt = () => { run++; playing = false; stop(); btn.querySelector("span").textContent = "Play"; };
+    const jump = (i, andPlay = false) => { halt(); at = Math.max(0, Math.min(scenes.length - 1, i)); show(at, 9); cap.textContent = ""; mark(); if (andPlay) play(); };
     show(0, 9);
     const play = async (silent = false) => {
-      playing = true; btn.querySelector("span").textContent = "Pause";
-      for (; at < scenes.length && playing; at++) {
-        const sc = scenes[at];
-        for (let k = 0; k < sc.say.length && playing; k++) {
+      const my = ++run; playing = true; btn.querySelector("span").textContent = "Pause";
+      while (at < scenes.length && run === my) {
+        const sc = scenes[at]; mark();
+        for (let k = 0; k < sc.say.length && run === my; k++) {
           // the scene's heading is said first, then each point appears as it's said
           const shown = sc.kind === "title" ? 9 : Math.max(0, k - (sc.say.length - sc.points.length) + 1);
           show(at, shown, k / sc.say.length); cap.textContent = sc.say[k];
-          const ok = silent ? await wait(Math.max(1500, sc.say[k].split(" ").length * 330)) : await speak(sc.say[k], { rate: +out.querySelector("[data-rate]").value });
-          if (!ok) { playing = false; break; }
+          if (silent) await wait(Math.max(1500, sc.say[k].split(" ").length * 330)); else await speak(sc.say[k], { rate: rate() });
         }
-        if (playing) { show(at, 9, 1); await wait(500); }
+        if (run !== my) return;   // paused or moved on: stay on this scene
+        show(at, 9, 1); await wait(500);
+        if (run !== my) return;
+        at++;
       }
-      if (at >= scenes.length) { at = 0; playing = false; cap.textContent = "The end. Play again, or download it."; }
-      btn.querySelector("span").textContent = "Play";
+      if (run !== my) return;
+      at = 0; playing = false; mark(); cap.textContent = "The end. Play again, or download it."; btn.querySelector("span").textContent = "Play";
     };
-    btn.addEventListener("click", () => { if (playing) { playing = false; stop(); } else play(); });
-    out.querySelector("[data-prev]").addEventListener("click", () => { playing = false; stop(); at = Math.max(0, at - 1); show(at, 9); });
-    out.querySelector("[data-next]").addEventListener("click", () => { playing = false; stop(); at = Math.min(scenes.length - 1, at + 1); show(at, 9); });
+    btn.addEventListener("click", () => { if (playing) halt(); else play(); });
+    out.querySelector("[data-prev]").addEventListener("click", () => jump(at - 1, playing));
+    out.querySelector("[data-next]").addEventListener("click", () => jump(at + 1, playing));
+    out.querySelector(".ex-scenes").addEventListener("click", (e) => { const b = e.target.closest("[data-scene]"); if (b) jump(+b.dataset.scene, playing); });
+    view.onkeydown = (e) => {
+      const tag = e.target.tagName;
+      if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (e.key === " " && /^(BUTTON|SUMMARY|A)$/.test(tag))) return;
+      if (e.key === " ") { e.preventDefault(); btn.click(); } else if (e.key === "ArrowRight") jump(at + 1, playing); else if (e.key === "ArrowLeft") jump(at - 1, playing);
+    };
+    out.querySelector("[data-srt]").addEventListener("click", () => download(`${slug(m.title)}-captions.srt`, new Blob([srtOf(scenes, rate())], { type: "text/plain" })));
+    out.querySelector("[data-txt]").addEventListener("click", () => download(`${slug(m.title)}-script.txt`, new Blob([`${m.title}\n\n${scriptOf(scenes)}\n`], { type: "text/plain" })));
     out.querySelector("[data-rec]").addEventListener("click", async (e) => {
       if (!cv.captureStream || !window.MediaRecorder) { ctx.toast("This browser can't make video files. Try Chrome, Edge or Firefox."); return; }
       if (recorder) return;
       const b = e.currentTarget; b.disabled = true; b.querySelector("span").textContent = "Recording… (plays through once)";
-      playing = false; stop(); at = 0;
+      halt(); at = 0;
       const type = ["video/mp4", "video/webm;codecs=vp9", "video/webm"].find((t) => MediaRecorder.isTypeSupported(t)) || "";
       const chunks = []; recorder = new MediaRecorder(cv.captureStream(30), type ? { mimeType: type } : {});
       recorder.ondataavailable = (ev) => ev.data.size && chunks.push(ev.data);
@@ -125,11 +189,11 @@ export function episodeOf(m) {
   for (const s of m.sections.slice(0, 10)) {
     const pts = s.facts.filter((f) => f.length > 12).slice(0, 3);
     if (!pts.length) continue;
-    if (s.h !== "Overview") lines.push({ text: `${s.h}.`, part: s.h });
-    pts.forEach((p) => lines.push({ text: words(p, 16), part: s.h }));
+    if (s.h !== "Overview") lines.push({ text: `${speakable(s.h)}.`, part: s.h });
+    pts.forEach((p) => lines.push({ text: speakable(gist(p, 16)), part: s.h }));
   }
   const terms = m.terms.slice(0, 8);
-  terms.forEach(([t, d]) => { lines.push({ text: `${t}: ${words(d, 9)}`, part: "Key terms" }); lines.push({ text: `${t}! ${t}!`, part: "Key terms" }); });
+  terms.forEach(([t, d]) => { lines.push({ text: `${t}: ${speakable(gist(d, 10)).replace(/\.$/, "")}`, part: "Key terms" }); lines.push({ text: `${t}! ${t}!`, part: "Key terms" }); });
   if (terms.length > 1) {
     const hook = terms.slice(0, 5).map(([t]) => t[0].toUpperCase()).join("-");
     lines.push({ text: `Remember: ${hook}. ${terms.slice(0, 5).map(([t]) => t).join(", ")}.`, part: "Chorus" });
@@ -145,36 +209,59 @@ async function podcast(view, ctx) {
       <details class="tl-adv"><summary>Voice, speed and beat</summary><div><label class="tl-sel">Voice <select data-voice></select></label><label class="tl-sel">Speed <select data-rate><option value=".9">Steady</option><option value="1.05" selected>Normal</option><option value="1.2">Quick</option></select></label>
       <label class="tl-sel"><input type="checkbox" data-beat checked> Beat</label></div></details></div></div>
     <div class="pod panel glass"><div class="pod-now"><span class="pod-art" aria-hidden="true"></span><div><span class="tl-k">Now playing</span><b class="pod-t">Choose an episode</b><span class="sub pod-l" aria-live="polite"></span></div>
-      <div class="tl-bar"><button type="button" class="btn btn-ghost lg btn-sm" data-back aria-label="Previous episode">⏮</button><button type="button" class="btn btn-primary lg btn-sm" data-play><span>Play</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-fwd aria-label="Next episode">⏭</button></div></div>
+      <div class="tl-bar"><button type="button" class="btn btn-ghost lg btn-sm" data-back aria-label="Previous episode" title="Previous episode">⏮</button><button type="button" class="btn btn-ghost lg btn-sm" data-skipb aria-label="Back a section" title="Back a section (←)">‹ Section</button><button type="button" class="btn btn-primary lg btn-sm" data-play><span>Play</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-skipf aria-label="Forward a section" title="Forward a section (→)">Section ›</button><button type="button" class="btn btn-ghost lg btn-sm" data-fwd aria-label="Next episode" title="Next episode">⏭</button></div></div>
+      <div class="pod-prog"><div class="pod-bar" aria-hidden="true"><i></i></div><span class="pod-n sub"></span><label class="tl-sel">Sleep timer <select data-sleep><option value="0">Off</option><option value="15">15 min</option><option value="30">30 min</option><option value="60">60 min</option></select></label></div>
       <ol class="pod-list"></ol></div></div>`;
   voicePicker(view.querySelector("[data-voice]"));
   const sel = view.querySelector("[data-c]"), list = view.querySelector(".pod-list"), btn = view.querySelector("[data-play]");
-  let eps = [], cur = -1, playing = false, ac = null;
+  let eps = [], cur = -1, playing = false, ac = null, run = 0, loaded = null, at = 0, sleepAt = 0;
   const click = () => { if (!view.querySelector("[data-beat]").checked) return; try { ac ||= new (window.AudioContext || window.webkitAudioContext)(); const t = ac.currentTime + 0.02; for (let b = 0; b < 4; b++) { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = b ? 880 : 1320; g.gain.setValueAtTime(b ? 0.06 : 0.12, t + b * 0.32); g.gain.exponentialRampToValueAtTime(0.0001, t + b * 0.32 + 0.06); o.connect(g).connect(ac.destination); o.start(t + b * 0.32); o.stop(t + b * 0.32 + 0.07); } } catch { /* no audio */ } };
   const paintList = () => { list.innerHTML = eps.map((e, i) => `<li><button type="button" class="pod-ep ${i === cur ? "now" : ""}" data-i="${i}"><span class="tl-k">Episode ${i + 1}</span><b>${esc(e.title)}</b><span class="sub">${e.lessons} lessons</span></button></li>`).join(""); };
   const load = () => { const c = cat.find((x) => x.slug === sel.value); eps = c.units.map((u) => ({ slug: c.slug, unit: u.id, title: u.title, lessons: u.lessons.length })); cur = -1; paintList(); try { localStorage.setItem("gradify.podcast.course", c.slug); } catch { /* fine */ } };
-  sel.addEventListener("change", () => { playing = false; stop(); load(); });
+  const label = (t) => { btn.querySelector("span").textContent = t; };
+  // one place that stops the episode: its loop checks its own run number and leaves `at` where it was, so Play carries on from that line
+  const halt = () => { run++; playing = false; stop(); label("Play"); };
+  sel.addEventListener("change", () => { halt(); loaded = null; at = 0; load(); bar(0, 1); view.querySelector(".pod-l").textContent = ""; });
   load();
-  const playFrom = async (i) => {
+  const bar = (i, n) => { view.querySelector(".pod-bar i").style.width = `${n ? (i / n) * 100 : 0}%`; view.querySelector(".pod-n").textContent = n ? `Line ${Math.min(i + 1, n)} of ${n}` : ""; };
+  const playFrom = async (i, from = 0) => {
     if (!(await useTool("podcast", `${eps[i].slug}/${eps[i].unit}`, ctx))) return;
-    stop(); playing = true; cur = i; paintList(); btn.querySelector("span").textContent = "Pause";
+    halt(); const my = ++run; playing = true; cur = i; paintList(); label("Pause");
     const e = eps[i]; view.querySelector(".pod-t").textContent = e.title;
-    if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: e.title, artist: "Gradify chant podcast", album: sel.selectedOptions[0].textContent }); navigator.mediaSession.setActionHandler("nexttrack", () => i + 1 < eps.length && playFrom(i + 1)); navigator.mediaSession.setActionHandler("previoustrack", () => playFrom(Math.max(0, i - 1))); } catch { /* fine */ } }
-    let m; try { m = await unitMaterial(e.slug, e.unit); } catch (err) { view.querySelector(".pod-l").textContent = err.message; if (i + 1 < eps.length) return playFrom(i + 1); return; }
-    const lines = episodeOf(m), rate = () => +view.querySelector("[data-rate]").value;
-    for (const [k, l] of lines.entries()) {
-      if (!playing || cur !== i) return;
-      view.querySelector(".pod-l").textContent = `${l.part}: ${l.text}`;
-      click();
-      if (!(await speak(l.text, { rate: rate(), pitch: l.part === "Chorus" ? 1.25 : [1, 1.15, 1.05, 0.95][k % 4] }))) return;
-      if (!(await wait(250))) return;
+    if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = new MediaMetadata({ title: e.title, artist: "Gradify chant podcast", album: sel.selectedOptions[0].textContent }); navigator.mediaSession.setActionHandler("nexttrack", () => i + 1 < eps.length && playFrom(i + 1)); navigator.mediaSession.setActionHandler("previoustrack", () => playFrom(Math.max(0, i - 1))); navigator.mediaSession.setActionHandler("pause", () => halt()); navigator.mediaSession.setActionHandler("play", () => playFrom(i, at)); } catch { /* fine */ } }
+    if (loaded?.key !== `${e.slug}/${e.unit}`) {
+      view.querySelector(".pod-l").textContent = "Loading the episode…";
+      try { loaded = { key: `${e.slug}/${e.unit}`, lines: episodeOf(await unitMaterial(e.slug, e.unit)) }; }
+      catch (err) { if (run !== my) return; view.querySelector(".pod-l").textContent = err.message; if (i + 1 < eps.length) return playFrom(i + 1); return; }
+      if (run !== my) return;
     }
-    if (playing && cur === i && i + 1 < eps.length) playFrom(i + 1); else { playing = false; btn.querySelector("span").textContent = "Play"; }
+    const lines = loaded.lines, rate = () => +view.querySelector("[data-rate]").value;
+    for (at = Math.min(from, lines.length - 1); at < lines.length; at++) {
+      if (run !== my) return;
+      const l = lines[at];
+      view.querySelector(".pod-l").textContent = `${l.part}: ${l.text}`; bar(at, lines.length);
+      click();
+      if (!(await speak(l.text, { rate: rate(), pitch: l.part === "Chorus" ? 1.25 : [1, 1.15, 1.05, 0.95][at % 4] })) || run !== my) return;
+      if (!(await wait(250)) || run !== my) return;
+      if (sleepAt && Date.now() > sleepAt) { sleepAt = 0; view.querySelector("[data-sleep]").value = "0"; halt(); at++; view.querySelector(".pod-l").textContent = "Sleep timer finished. Goodnight."; return; }
+    }
+    at = 0; bar(0, 1);
+    if (run === my && i + 1 < eps.length) playFrom(i + 1); else if (run === my) { playing = false; label("Play"); }
   };
-  list.addEventListener("click", (e) => { const b = e.target.closest("[data-i]"); if (b) playFrom(+b.dataset.i); });
-  btn.addEventListener("click", () => { if (playing) { playing = false; stop(); btn.querySelector("span").textContent = "Play"; } else playFrom(Math.max(0, cur)); });
-  view.querySelector("[data-fwd]").addEventListener("click", () => playFrom(Math.min(eps.length - 1, cur + 1)));
-  view.querySelector("[data-back]").addEventListener("click", () => playFrom(Math.max(0, cur - 1)));
+  // skip by section: the next place the episode changes part (a new section, the key terms, the chorus)
+  const skip = (dir) => {
+    const lines = loaded?.lines; if (!lines || cur < 0) return;
+    let j = at; if (dir > 0) { while (j < lines.length - 1 && lines[j].part === lines[at].part) j++; } else { j = Math.max(0, at - 1); while (j > 0 && lines[j - 1].part === lines[j].part) j--; if (j === at) j = 0; }
+    if (playing) playFrom(cur, j); else { at = j; bar(at, lines.length); view.querySelector(".pod-l").textContent = `${lines[at].part}: ${lines[at].text}`; }
+  };
+  list.addEventListener("click", (e) => { const b = e.target.closest("[data-i]"); if (b) { at = 0; loaded = loaded?.key === `${eps[+b.dataset.i].slug}/${eps[+b.dataset.i].unit}` ? loaded : null; playFrom(+b.dataset.i); } });
+  btn.addEventListener("click", () => { if (playing) halt(); else playFrom(Math.max(0, cur), cur >= 0 ? at : 0); });
+  view.querySelector("[data-fwd]").addEventListener("click", () => { at = 0; loaded = null; playFrom(Math.min(eps.length - 1, cur + 1)); });
+  view.querySelector("[data-back]").addEventListener("click", () => { at = 0; loaded = null; playFrom(Math.max(0, cur - 1)); });
+  view.querySelector("[data-skipf]").addEventListener("click", () => skip(1));
+  view.querySelector("[data-skipb]").addEventListener("click", () => skip(-1));
+  view.querySelector("[data-sleep]").addEventListener("change", (e) => { sleepAt = +e.target.value ? Date.now() + +e.target.value * 60000 : 0; });
+  view.onkeydown = (e) => { const tag = e.target.tagName; if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (e.key === " " && /^(BUTTON|SUMMARY|A)$/.test(tag))) return; if (e.key === " ") { e.preventDefault(); btn.click(); } else if (e.key === "ArrowRight") skip(1); else if (e.key === "ArrowLeft") skip(-1); };
 }
 
 // ======================= Audio questions =======================
@@ -193,41 +280,57 @@ async function audio(view, ctx) {
     if (!qs.length) { out.innerHTML = `<p class="sub">There are no questions in that yet. Try another lesson.</p>`; return; }
     out.innerHTML = `<div class="aq panel glass"><span class="tl-k aq-n"></span><h2 class="aq-q"></h2><p class="aq-a" hidden></p><p class="sub aq-heard" aria-live="polite"></p>
       <div class="aq-ring" aria-hidden="true"><i></i></div>
-      <div class="tl-bar"><button type="button" class="btn btn-primary lg btn-sm" data-go><span>Start</span></button>
+      <div class="tl-bar"><button type="button" class="btn btn-primary lg btn-sm" data-go><span>Start</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-skip hidden title="Skip to the next question">Skip ›</button>
       <details class="tl-adv"><summary>Timing and voice</summary><div><label class="tl-sel">Pause to answer <select data-gap><option value="4000">4 s</option><option value="6000" selected>6 s</option><option value="10000">10 s</option></select></label>
       ${SR ? `<label class="tl-sel"><input type="checkbox" data-listen checked> Listen to my answer</label>` : ""}<label class="tl-sel">Voice <select data-voice></select></label></div></details></div>
-      <p class="aq-score sub"></p></div>`;
+      <p class="aq-score sub"></p><div class="aq-summary" hidden></div></div>`;
     voicePicker(out.querySelector("[data-voice]"));
-    let running = false, right = 0, asked = 0;
+    let running = false, right = 0, asked = 0, rec = null, skipped = false;
+    const missed = [];
     const $ = (s) => out.querySelector(s), btn = $("[data-go]");
     const listen = (ms) => new Promise((ok) => {
       if (!SR || !$("[data-listen]")?.checked) { wait(ms).then(() => ok(null)); return; }
-      const r = new SR(); r.lang = "en-GB"; r.interimResults = true; let said = "";
+      const r = rec = new SR(); r.lang = "en-GB"; r.interimResults = true; let said = "";
       r.onresult = (e) => { said = [...e.results].map((x) => x[0].transcript).join(" "); $(".aq-heard").textContent = `You said: ${said}`; };
       const end = () => { try { r.stop(); } catch { /* fine */ } ok(said); };
       r.onerror = () => end(); const t = setTimeout(end, ms); r.onend = () => { clearTimeout(t); ok(said); };
       try { r.start(); } catch { clearTimeout(t); wait(ms).then(() => ok(null)); }
     });
     const run = async () => {
-      running = true; btn.querySelector("span").textContent = "Stop";
+      running = true; btn.querySelector("span").textContent = "Stop"; $("[data-skip]").hidden = false; $(".aq-summary").hidden = true; missed.length = 0;
       for (const [i, x] of qs.entries()) {
         if (!running) break;
+        skipped = false;
         $(".aq-n").textContent = `Question ${i + 1} of ${qs.length}`; $(".aq-q").textContent = x.q; $(".aq-a").hidden = true; $(".aq-heard").textContent = "";
-        if (!(await speak(x.q))) break;
+        await speak(x.q); if (!running) break; if (skipped) continue;
         $(".aq-ring").classList.add("on"); $(".aq-ring i").style.animationDuration = `${$("[data-gap]").value}ms`;
         const said = await listen(+$("[data-gap]").value); $(".aq-ring").classList.remove("on");
-        if (!running) break;
+        if (!running) break; if (skipped) continue;
         $(".aq-a").hidden = false; $(".aq-a").textContent = x.a; asked++;
         let verdict = "";
-        if (said) { const ok = close(said, x.a); if (ok) right++; verdict = ok ? "That's right. " : "Not quite. "; $(".aq-heard").textContent = `${verdict}You said: ${said}`; }
-        if (!(await speak(`${verdict}The answer: ${x.a}`))) break;
+        if (said) { const ok = close(said, x.a); if (ok) right++; else missed.push(x); verdict = ok ? "That's right. " : "Not quite. "; $(".aq-heard").textContent = `${verdict}You said: ${said}`; }
+        await speak(`${verdict}The answer: ${x.a}`); if (!running) break;
         $(".aq-score").textContent = said !== null && SR ? `${right} of ${asked} right so far` : `${asked} asked`;
         await wait(700);
       }
       if (running && asked) { await ctx.store.logActivity?.({ kind: "audio-questions", xp: Math.min(60, asked * 2), detail: { title: m.title, asked, right } }).catch(() => {}); speak(`Done. ${asked} questions.`); }
-      running = false; btn.querySelector("span").textContent = "Start again";
+      running = false; btn.querySelector("span").textContent = "Start again"; $("[data-skip]").hidden = true;
+      if (asked) summary();
     };
-    btn.addEventListener("click", () => { if (running) { running = false; stop(); btn.querySelector("span").textContent = "Start again"; } else { right = asked = 0; run(); } });
+    // what was asked, and the questions you missed, to keep as flashcards
+    const summary = () => {
+      const el = $(".aq-summary"); el.hidden = false;
+      el.innerHTML = `<h3>${SR && $("[data-listen]")?.checked ? `${right} of ${asked} right` : `${asked} asked`}</h3>${missed.length ? `<p class="sub">Worth another look:</p><ul class="aq-missed">${missed.map((x) => `<li><b>${esc(x.q)}</b><span>${esc(x.a)}</span></li>`).join("")}</ul><button type="button" class="btn btn-light lg btn-sm" data-keep><span>Save these ${missed.length} as flashcards</span></button>` : `<p class="sub">${SR ? "None missed." : "Say the answers out loud next time and Gradify will listen and keep the ones you miss."}</p>`}`;
+      el.querySelector("[data-keep]")?.addEventListener("click", async (e) => {
+        const keep = e.currentTarget;
+        const { decks, saveDeck, uid } = await import("./store.js"), { feedSaveLine } = await import("./practise.js");
+        const title = "Missed in audio questions", d = decks().find((x) => x.title === title), lines = missed.map((x) => feedSaveLine(x.q, x.a)).filter((l) => !d?.text.split("\n").includes(l));
+        if (lines.length) saveDeck(d ? { ...d, text: `${d.text.replace(/\s*$/, "")}\n${lines.join("\n")}\n` } : { id: uid("d"), title, text: `# ${title}\n${lines.join("\n")}\n`, style: "card" });
+        keep.disabled = true; keep.querySelector("span").textContent = `✓ Saved to "${title}"`;
+      });
+    };
+    $("[data-skip]").addEventListener("click", () => { skipped = true; stop(); try { rec?.stop(); } catch { /* fine */ } });
+    btn.addEventListener("click", () => { if (running) { running = false; stop(); try { rec?.stop(); } catch { /* fine */ } btn.querySelector("span").textContent = "Start again"; $("[data-skip]").hidden = true; if (asked) summary(); } else { right = asked = 0; run(); } });
   } });
 }
 

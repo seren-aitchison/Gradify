@@ -49,6 +49,7 @@ const words = (s) => (s.toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => w
 // ---------- 1. Clean up ----------
 function normalise(raw) {
   return raw.replace(/\r/g, "")
+    .replace(/^[ \t]*#{1,6}[ \t]+/gm, "")
     .replace(/-\n(?=[a-z])/g, "")
     .replace(/[•▪◦●·]\s*/g, "\n- ")
     .replace(/\bw\/o\b/gi, "without").replace(/\bw\/\s*/gi, "with ").replace(/\bb\/c\b/gi, "because")

@@ -602,3 +602,25 @@
 .gm-tile.miss { border-color: var(--tl-bad); }
 @media (prefers-reduced-motion: reduce) { .qz-opt { transition: none; } .qz-opt:hover:not([disabled]) { transform: none; } }
 .qz-modes .chip .qz-plan, .chip small.qz-plan { opacity: 1; color: var(--mute); }
+
+/* ---- Explainers, podcasts, audio questions: polish ---- */
+.ex-scenes { list-style: none; padding: 0; display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0 4px; }
+.ex-scenes li { margin: 0; padding: 0; list-style: none; }
+.ex-scenes li::marker { content: none; }
+.ex-scenes .ex-n { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 8px; border-radius: 6px; background: var(--tl-soft); font-size: 11px; }
+.ex-scenes button[aria-current]:not([aria-current="false"]) .ex-n { background: rgba(255,255,255,.25); }
+.ex-scenes button { display: inline-flex; align-items: center; min-width: 34px; height: 34px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--tl-edge); background: var(--tl-field); color: var(--ink); font: 600 13px/1 inherit; cursor: pointer; }
+.ex-scenes button:hover { border-color: var(--tl-accent); }
+.ex-scenes button[aria-current]:not([aria-current="false"]) { background: var(--tl-grad); color: #fff; border-color: transparent; }
+.ex-scenes button:focus-visible, .pod-prog select:focus-visible { outline: 2px solid var(--tl-accent); outline-offset: 2px; }
+.ex-meta, .pod-n { color: var(--mute); font-size: 13px; }
+.ex-note { margin: 8px 0 0; padding: 10px 12px; border: 1px dashed var(--tl-edge); border-radius: 10px; color: var(--mute); font-size: 13px; }
+.pod-prog { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
+.pod-bar { flex: 1 1 160px; height: 8px; border-radius: 99px; background: var(--tl-soft); border: 1px solid var(--tl-edge); overflow: hidden; }
+.pod-bar i { display: block; height: 100%; background: var(--tl-grad); border-radius: 99px; transition: width .25s; }
+.pod-prog select { height: 34px; border-radius: 10px; border: 1px solid var(--tl-edge); background: var(--tl-field); color: var(--ink); padding: 0 8px; font: inherit; }
+.aq-summary { margin-top: 16px; padding: 16px; border: 1px solid var(--tl-edge); border-radius: 14px; background: var(--tl-soft); }
+.aq-summary h3 { margin: 0 0 6px; }
+.aq-missed { list-style: none; margin: 8px 0 12px; padding: 0; display: grid; gap: 8px; }
+.aq-missed li { display: grid; gap: 2px; padding: 10px 12px; border: 1px solid var(--tl-edge); border-radius: 10px; background: var(--tl-field); }
+.aq-missed li span { color: var(--tl-ok); font-weight: 600; }
