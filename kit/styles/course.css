@@ -4108,3 +4108,4 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   :root:not(#gl) .co .cx-heror .cx-flame .co-ic { width: 22px; height: 22px; }
   :root:not(#gl) .co .cx-days .co-mo { gap: 2px; height: 6px; margin-top: 6px; }
 }
+:root:not(#gl) .co .cx-lbar .cx-bc { -webkit-mask: linear-gradient(90deg, #000 calc(100% - 36px), transparent); mask: linear-gradient(90deg, #000 calc(100% - 36px), transparent); }
