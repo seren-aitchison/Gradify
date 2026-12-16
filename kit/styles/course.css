@@ -3997,3 +3997,114 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root:not(#gl) .co .cx-rcard .co-kicker { color: var(--rk); font-weight: 800; }
 :root[data-theme="dark"]:not(#gl) .co .cx-rcard .co-kicker { color: color-mix(in srgb, var(--rk) 55%, #fff); }
 :root:not(#gl) .co .cx-rcard .cx-rgo { font-weight: 800; }
+
+/* ---------- modules, December 2026 (fourth pass): each block its own card with a thin coloured edge that pops ----------
+   Hues: --mk is the module's colour. The edge is 1.5px of it, the ledge under the card a softer shade of it. */
+:root:not(#gl) .co { --mk: var(--g-accent, #4641ff); --mk-edge: color-mix(in srgb, var(--mk) 58%, transparent); --mk-ledge: color-mix(in srgb, var(--mk) 30%, transparent); }
+:root:not(#gl) .co :is(.cx-herol, .cx-heror .cx-habit, .cx-sess:not(.off), .cx-panel, .qx-prompt, .co-side > .co-card, .cx-rcard, .cx-sylhead, .cx-ucard, .co-panel, .cx-fcard) {
+  --mk-edge: color-mix(in srgb, var(--mk) 58%, transparent); --mk-ledge: color-mix(in srgb, var(--mk) 30%, transparent);
+  border: 1.5px solid var(--mk-edge) !important; box-shadow: 0 4px 0 var(--mk-ledge) !important; }
+:root[data-theme="dark"]:not(#gl) .co :is(.cx-herol, .cx-heror .cx-habit, .cx-sess:not(.off), .cx-panel, .qx-prompt, .co-side > .co-card, .cx-rcard, .cx-sylhead, .cx-ucard, .co-panel, .cx-fcard) { --mk-edge: color-mix(in srgb, var(--mk) 70%, transparent); --mk-ledge: color-mix(in srgb, var(--mk) 40%, transparent); }
+:root:not(#gl) .co .cx-rcard { --mk: var(--rk); }
+:root:not(#gl) .co .qx-prompt { --mk: #4641ff; }
+/* the course home's top: no longer one full-width slab. The lesson is its own card; level, goal and days stand beside it */
+:root:not(#gl) .co .cx-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 300px); gap: 16px; padding: 0; border: 0 !important; background: none !important; box-shadow: none; overflow: visible; }
+:root:not(#gl) .co .cx-herol { --mk: var(--a); border-radius: 26px; background: radial-gradient(60% 90% at 100% 50%, color-mix(in srgb, var(--a) 12%, transparent), transparent 70%), var(--lx-paper); min-height: 0; }
+:root:not(#gl) .co .cx-heror { grid-template-columns: 1fr; align-content: start; gap: 12px; padding: 0; border: 0; background: none; }
+:root:not(#gl) .co .cx-heror .cx-habit:nth-child(1) { --mk: #7a3fd1; }
+:root:not(#gl) .co .cx-heror .cx-habit:nth-child(2) { --mk: #0f8a6b; }
+:root:not(#gl) .co .cx-heror .cx-habit:nth-child(3) { --mk: #e8590c; }
+:root:not(#gl) .co .cx-herol h2 { font-weight: 700; letter-spacing: -.035em; font-size: clamp(32px, 3.6vw, 46px); }
+@media (min-width: 901px) { :root:not(#gl) .co .cx-herol { padding-right: calc(clamp(160px, 15vw, 220px) + 56px); } :root:not(#gl) .co .cx-herol > .co-heroart { width: clamp(160px, 15vw, 220px); right: 32px; } }
+@media (max-width: 1100px) { :root:not(#gl) .co .cx-hero { grid-template-columns: 1fr; } :root:not(#gl) .co .cx-heror { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { :root:not(#gl) .co .cx-heror { grid-template-columns: 1fr; } }
+/* each module on the home in its own hue */
+:root:not(#gl) .co .cx-sess:nth-child(4n + 1) { --mk: #e8366f; } :root:not(#gl) .co .cx-sess:nth-child(4n + 2) { --mk: #d6336c; }
+:root:not(#gl) .co .cx-sess:nth-child(4n + 2) { --mk: #c2570c; } :root:not(#gl) .co .cx-sess:nth-child(4n + 3) { --mk: #0a7fa8; } :root:not(#gl) .co .cx-sess:nth-child(4n + 4) { --mk: #7a3fd1; }
+:root:not(#gl) .co .cx-sess.off { border-color: color-mix(in srgb, var(--fg) 22%, transparent) !important; }
+:root:not(#gl) .co .cx-cols > :nth-child(odd) .cx-panel:nth-child(3n + 1), :root:not(#gl) .co .cx-panel:nth-of-type(5n + 1) { --mk: #4641ff; }
+:root:not(#gl) .co .cx-panel:nth-of-type(5n + 2) { --mk: #d63384; } :root:not(#gl) .co .cx-panel:nth-of-type(5n + 3) { --mk: #0f8a6b; }
+:root:not(#gl) .co .cx-panel:nth-of-type(5n + 4) { --mk: #c2570c; } :root:not(#gl) .co .cx-panel:nth-of-type(5n + 5) { --mk: #0a7fa8; }
+:root:not(#gl) .co .cx-panel .cx-sech h3 .co-ic { color: var(--mk); }
+:root:not(#gl) .co .co-side > .co-card:nth-child(5n + 1) { --mk: #7a3fd1; } :root:not(#gl) .co .co-side > .co-card:nth-child(5n + 2) { --mk: #0f8a6b; }
+:root:not(#gl) .co .co-side > .co-card:nth-child(5n + 3) { --mk: #e8590c; } :root:not(#gl) .co .co-side > .co-card:nth-child(5n + 4) { --mk: #4641ff; } :root:not(#gl) .co .co-side > .co-card:nth-child(5n + 5) { --mk: #d63384; }
+:root:not(#gl) .co .co-side > .co-card .co-kicker .co-ic { color: var(--mk); }
+:root:not(#gl) .co .cx-fcard { --mk: var(--a); }
+:root:not(#gl) .co .co-tabs { border: 1.5px solid color-mix(in srgb, var(--g-accent, #4641ff) 40%, transparent) !important; box-shadow: 0 4px 0 color-mix(in srgb, var(--g-accent, #4641ff) 18%, transparent) !important; }
+
+/* ---------- a lesson's top: lighter title, everything the width of the lesson, a coloured edge on its cards ---------- */
+:root:not(#gl) .co.co-reading > .co-notice { max-width: 720px; margin-inline: auto; }
+:root:not(#gl) .co .ls-title { font-weight: 650; letter-spacing: -.03em; }
+:root:not(#gl) .co .ls-card { --mk: var(--la, #4641ff); border: 1.5px solid color-mix(in srgb, var(--mk) 55%, transparent) !important; border-radius: 20px; box-shadow: 0 4px 0 color-mix(in srgb, var(--mk) 24%, transparent) !important; background: var(--lx-paper); }
+:root:not(#gl) .co .ls-card h2 { color: color-mix(in srgb, var(--mk) 70%, var(--fg)); }
+:root:not(#gl) .co .ls-card ol > li::before, :root:not(#gl) .co .ls-card .ls-n { background: color-mix(in srgb, var(--mk) 16%, var(--lx-paper)); color: color-mix(in srgb, var(--mk) 70%, var(--fg)); }
+
+/* ---------- iPhone ---------- */
+/* the footer is a card: give its words room */
+:root:not(#gl) body .sub-foot { padding: 18px 20px; border-radius: 20px; }
+@media (max-width: 760px) {
+  /* a lesson on a phone starts with the lesson: the subject's note is one short line, the title a size that fits */
+  :root:not(#gl) .co.co-reading > .co-notice { font-size: 12.5px; padding: 6px 6px 6px 12px; margin-block: 6px 4px; }
+  :root:not(#gl) .co.co-reading > .co-notice .co-notice-more { min-height: 30px; font-size: 12px; padding: 0 10px; }
+  :root:not(#gl) .co .ls-title { font-size: clamp(30px, 8.4vw, 36px); }
+  :root:not(#gl) .co .cx-herol h2 { font-size: clamp(30px, 8.6vw, 38px); }
+  :root:not(#gl) .co .cx-herol .co-row { flex-direction: column; align-items: stretch; }
+  :root:not(#gl) .co .cx-herol .co-row .btn { justify-content: center; width: 100%; }
+  :root:not(#gl) body .sub-foot { margin-inline: 0; }
+}
+/* a lesson on a phone is the whole screen, like a study app: no site bar (the lesson's own back arrow and the
+   progress row stay at the top, under the notch), and the first words are near the top */
+@media (max-width: 760px) {
+  body:has(.co.co-reading.co-stepmode) .sub-nav { display: none; }
+  :root:not(#gl) .co.co-reading.co-stepmode .ls-bar { position: sticky; top: 0; z-index: 5; margin-inline: -16px; padding: calc(8px + env(safe-area-inset-top, 0px)) 16px 8px; background: color-mix(in srgb, var(--bg, #fff) 92%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  :root:not(#gl) .co.co-reading.co-stepmode > .co-notice { margin-top: calc(10px + env(safe-area-inset-top, 0px)); }
+  :root:not(#gl) .co .ls-bar button, :root:not(#gl) .co .ls-bar a { min-width: 44px; min-height: 44px; }
+  :root:not(#gl) .co .ls-lead { font-size: 17px; line-height: 1.55; }
+}
+.ls-exit { display: none; }
+@media (max-width: 760px) { :root:not(#gl) .co .ls-exit { display: grid; place-items: center; order: 9; color: var(--fg); } :root:not(#gl) .co .ls-exit .co-ic { width: 20px; height: 20px; } }
+/* a full lesson's head: a lighter title, and its facts as small pills with thin coloured edges (they wrapped badly
+   as a dotted line on a phone) */
+:root:not(#gl) .co .co-lhead :is(h1, h2) { font-weight: 650 !important; letter-spacing: -.03em; }
+:root:not(#gl) .co .co-lhead { --mk: var(--la, var(--a, #4641ff)); border: 1.5px solid color-mix(in srgb, var(--mk) 50%, transparent) !important; box-shadow: 0 4px 0 color-mix(in srgb, var(--mk) 22%, transparent) !important; border-radius: 24px !important; }
+:root:not(#gl) .co.co-reading .co-lhead .mv-chips { gap: 8px; }
+:root:not(#gl) .co.co-reading .co-lhead .mv-chips > * { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px !important; border-radius: 999px !important; border: 1.5px solid var(--ck, color-mix(in srgb, var(--fg) 20%, transparent)) !important; background: var(--lx-paper) !important; color: var(--fg); font: 600 13px var(--sans); }
+:root:not(#gl) .co.co-reading .co-lhead .mv-chips > * + *::before { content: none; }
+:root:not(#gl) .co.co-reading .co-lhead .mv-chips > :nth-child(4n + 1) { --ck: color-mix(in srgb, #c2570c 55%, transparent); }
+:root:not(#gl) .co.co-reading .co-lhead .mv-chips > :nth-child(4n + 2) { --ck: color-mix(in srgb, #7a3fd1 55%, transparent); }
+:root:not(#gl) .co.co-reading .co-lhead .mv-chips > :nth-child(4n + 3) { --ck: color-mix(in srgb, #0a7fa8 55%, transparent); }
+:root:not(#gl) .co.co-reading .co-lhead .mv-chips > :nth-child(4n + 4) { --ck: color-mix(in srgb, #4641ff 55%, transparent); }
+@media (max-width: 760px) {
+  :root:not(#gl) .co .co-lhead { padding: 20px 18px 22px !important; }
+  :root:not(#gl) .co .co-lhead .co-licon { width: 72px; margin: -4px -4px 8px 12px; }
+  :root:not(#gl) .co .co-lhead :is(h1, h2) { font-size: clamp(30px, 8.4vw, 36px) !important; }
+}
+/* the lesson's own blocks: each a card with a thin coloured edge (folds, the big idea, recap, check) */
+:root:not(#gl) .co .co-lhead :is(h1, h2) { font-weight: 600 !important; }
+:root:not(#gl) .co .co-read :is(.cx-fold, .ll-bigidea, .co-recap, .co-check, .ll-files) { --mk: #4641ff; border: 1.5px solid color-mix(in srgb, var(--mk) 45%, transparent) !important; border-radius: 20px !important; box-shadow: 0 3px 0 color-mix(in srgb, var(--mk) 20%, transparent) !important; }
+:root:not(#gl) .co .co-read .cx-fold:nth-of-type(3n + 1) { --mk: #0a7fa8; }
+:root:not(#gl) .co .co-read .cx-fold:nth-of-type(3n + 2) { --mk: #0f8a6b; }
+:root:not(#gl) .co .co-read .cx-fold:nth-of-type(3n + 3) { --mk: #c2570c; }
+:root:not(#gl) .co .co-read .ll-bigidea { --mk: #7a3fd1; }
+:root:not(#gl) .co .co-read .co-recap { --mk: #0f8a6b; }
+:root:not(#gl) .co .co-read .co-check { --mk: #d63384; }
+/* the lesson's right-hand column and its callouts: the same coloured edges */
+:root:not(#gl) .co .cx-widgets > .cx-widget { --mk: #4641ff; border: 1.5px solid color-mix(in srgb, var(--mk) 50%, transparent) !important; border-radius: 20px !important; box-shadow: 0 3px 0 color-mix(in srgb, var(--mk) 22%, transparent) !important; }
+:root:not(#gl) .co .cx-widgets > .cx-widget:nth-child(4n + 1) { --mk: #0a7fa8; } :root:not(#gl) .co .cx-widgets > .cx-widget:nth-child(4n + 2) { --mk: #4641ff; }
+:root:not(#gl) .co .cx-widgets > .cx-widget:nth-child(4n + 3) { --mk: #0f8a6b; } :root:not(#gl) .co .cx-widgets > .cx-widget:nth-child(4n + 4) { --mk: #e8590c; }
+:root:not(#gl) .co .co-read .co-pit { border: 1.5px solid color-mix(in srgb, #c2570c 45%, transparent) !important; border-radius: 18px !important; }
+:root[data-theme="dark"]:not(#gl) .co .cx-herol > .co-heroart { --art-ink: #1b1b26; --art-bg: transparent; }
+/* phones: level, goal and days as one row of three small tiles, not three tall cards */
+@media (max-width: 760px) {
+  :root:not(#gl) .co .cx-heror { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  :root:not(#gl) .co .cx-heror .cx-habit { flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 12px 6px 10px; border-radius: 18px; }
+  :root:not(#gl) .co .cx-heror .cx-habit > div:last-child { justify-items: center; width: 100%; }
+  :root:not(#gl) .co .cx-heror .cx-habit b { font-size: 16px; }
+  :root:not(#gl) .co .cx-heror .cx-habit small { font-size: 10.5px; letter-spacing: .03em; }
+  :root:not(#gl) .co .cx-heror .cx-habit .co-bar { display: none; }
+  :root:not(#gl) .co .cx-heror :is(.co-lvbadge, .cx-flame) { width: 40px; height: 40px; border-radius: 13px; }
+  :root:not(#gl) .co .cx-heror .co-lvbadge b { font-size: 17px; } :root:not(#gl) .co .cx-heror .co-lvbadge small { display: none; }
+  :root:not(#gl) .co .cx-heror .cx-habit > svg { width: 40px; height: 40px; }
+  :root:not(#gl) .co .cx-heror .cx-flame .co-ic { width: 22px; height: 22px; }
+  :root:not(#gl) .co .cx-days .co-mo { gap: 2px; height: 6px; margin-top: 6px; }
+}

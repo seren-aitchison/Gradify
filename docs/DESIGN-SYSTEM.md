@@ -113,6 +113,13 @@ white, white on black), with a glint that runs round it, still when motion is re
 - *Nothing sits on text.* Floating buttons keep a right-hand gutter from 720px up (`kit/styles/ui.css`); on phones the
   quick-tools button stays off course pages, which have their own dock. The page ribbons (`kit/ui/motifs.js`) count a
   card as a box only if its background is close to solid (`alphaOf`, `solidImage`).
+- *Fourth pass: modules with coloured edges.* Each block is its own card with a 1.5px edge in its own hue and a ledge in
+  a softer shade (`--mk` per module, end of `kit/styles/course.css`). The course home's top is a lesson card with
+  level, goal and days in their own column beside it (a row of three small tiles on a phone). Lesson titles are
+  lighter (600 to 650); a lesson's notice is the lesson's width; its facts are small pills with coloured edges.
+- *iPhone.* A step-by-step lesson on a phone fills the screen: no site bar, the progress row sticks under the notch,
+  and a close button leaves the lesson from any step. Fields are 16px on touch screens (no zoom on tap), taps don't
+  flash or wait, hover lifts don't stick, and Safari's bar matches the white page (`theme-color`).
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are

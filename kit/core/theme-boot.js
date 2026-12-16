@@ -17,7 +17,7 @@
     var t = resolved(choice());
     root.dataset.theme = t;
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "light" ? "#f6f6fb" : "#000000");
+    if (meta) meta.setAttribute("content", t === "light" ? "#ffffff" : "#000000");
     var btns = document.querySelectorAll(".theme-btn");
     for (var i = 0; i < btns.length; i++) { btns[i].setAttribute("aria-pressed", String(t === "light")); btns[i].setAttribute("aria-label", t === "light" ? "Switch to dark mode" : "Switch to light mode"); btns[i].title = btns[i].getAttribute("aria-label"); }
     try { document.dispatchEvent(new CustomEvent("gradify:theme", { detail: { theme: t, choice: choice() } })); } catch (e) { /* old browser */ }

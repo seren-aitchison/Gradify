@@ -1038,3 +1038,13 @@ body.ds { font-family: var(--ds-font-text); }
 }
 :root:not([data-theme="dark"]):not([data-a-contrast="high"]) { --g-sub: #3a3a52; --g-edge: rgba(22, 22, 48, .14); --ds-fg-2: #4a4a52; --ds-line: #b9b9c2; }
 :root[data-theme="dark"]:not([data-a-contrast="high"]) { --g-edge: rgba(255, 255, 255, .14); --ds-fg-2: #c0c0c6; --ds-line: #56565c; }
+
+/* ---------- iPhone, December 2026 ----------
+   Safari zooms into any field under 16px when you tap it: fields are 16px on touch screens. Taps answer at once (no
+   double-tap zoom wait) and don't flash grey. Lifts that are hover effects don't stick after a tap. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+:root :is(a, button, summary, label, [role="button"], [role="tab"]) { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+@media (hover: none) and (pointer: coarse) {
+  :root:not(#gl) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea) { font-size: max(16px, 1em); }
+  :root:not(#gl) :is(.cx-sess, .qx-prompt, .g-tiles a, .ds-card, .sp-opt, .how-step):hover { transform: none; }
+}
