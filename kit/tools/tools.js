@@ -10,7 +10,7 @@
 // On Free each tool can be used 5 times (kit/data/limits.js), once Pro is on sale.
 import { esc } from "../core/text.js";
 import { searchInfo, loadLesson, factsOf, loadIndex } from "./search.js";
-import { decks, maps, connect, status } from "./store.js";
+import { decks, maps, pages, connect, status } from "./store.js";
 import { gate, lockedHtml, toolUsage, limited, TOOLS } from "../data/limits.js";
 export { TOOLS };
 import { split } from "../maps/build.js";
@@ -26,7 +26,7 @@ export const parts = () => location.hash.replace(/^#\/?tools\/?/, "").split(/[/?
 export const factKey = (hit, f) => `${hit.c.slug}/${hit.lesson}/${f.id}`;
 const fmt = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
-const TOOL_LIST = [
+export const TOOL_LIST = [
   { id: "search", href: "#/tools/search", name: "Lesson search", g3d: "search find library explore", line: "Find any lesson on Gradify, in every subject, by its title, key terms or headings. Pick the facts you want." },
   { id: "map", href: "#/tools/map/new", name: "Mind map creator", g3d: "map network branch idea", line: "Build your own mind map: toggle facts on from any lesson, then move, rename and add ideas of your own." },
   { id: "cards", href: "#/tools/cards/new", name: "Flashcard creator", g3d: "cards layers notebook memory", line: "Type cards with >>, :: and {{cloze}}, add images, and review them with spaced repetition, as cards or inline." },
@@ -51,7 +51,46 @@ const TOOL_LIST = [
   // progress
   { id: "projects", group: "progress", href: "#/tools/projects", name: "Projects for XP", g3d: "briefcase project portfolio", line: "Real projects, step by step, for XP and a portfolio to show." },
 ];
-const GROUPS = [[undefined, "Make your own"], ["create", "Notes and creation"], ["learn", "Learn"], ["practise", "Practise"], ["progress", "Projects"]];
+const GROUPS = [[undefined, "Make your own", "Build revision material from lessons or your own notes."], ["create", "Notes and creation", "Write, scan and collect."], ["learn", "Learn", "See it, hear it, look it up."], ["practise", "Practise", "Test what you know."], ["progress", "Projects", "Real work for XP and a portfolio."]];
+// what people want to do, and the tool for it
+const GOALS = [
+  { href: "#/tools/convert", t: "Turn my notes into revision", d: "Cards, a map, a quiz and a chant from anything you paste", id: "convert" },
+  { href: "#/tools/quiz", t: "Test myself", d: "A quiz on any lesson, unit or your own notes", id: "quiz" },
+  { href: "#/tools/podcast", t: "Listen on the go", d: "Whole units as chant episodes", id: "podcast" },
+  { href: "#/tools/cards/new", t: "Write flashcards", d: "Cards with cloze, images and spaced repetition", id: "cards" },
+];
+const RECENT = "gradify.tools.recent";
+const readRecent = () => { try { const v = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(v) ? v : []; } catch { return []; } };
+/** Note that a tool was opened (newest first, once each, the last six). */
+export function recordRecent(id) {
+  if (!TOOL_LIST.some((t) => t.id === id)) return;
+  try { localStorage.setItem(RECENT, JSON.stringify([id, ...readRecent().filter((x) => x !== id)].slice(0, 6))); } catch { /* fine */ }
+}
+/** The tools named in a list of ids, in that order, skipping any that no longer exist. Pure. */
+export const recentTools = (ids, list = TOOL_LIST, n = 4) => ids.map((id) => list.find((t) => t.id === id)).filter(Boolean).slice(0, n);
+/** Tools that match every word typed (in the name, the description or the keywords). Pure. */
+export function filterTools(list, q) {
+  const ws = String(q ?? "").toLowerCase().split(/\s+/).filter(Boolean);
+  const stem = (w) => w.replace(/(ies)$/, "y").replace(/(s)$/, "");
+  return ws.length ? list.filter((t) => { const hay = `${t.name} ${t.line} ${t.g3d}`.toLowerCase(); return ws.every((w) => hay.includes(w) || hay.includes(stem(w))); }) : list;
+}
+/** Everything the learner has made, newest first, as { kind, href, title, sub, at }. Pure. */
+export function madeItems(ms = [], ds = [], ps = []) {
+  const cards = (d) => String(d.text || "").split("\n").filter((l) => />>|<<|::|<>|\{\{/.test(l)).length;
+  return [
+    ...ms.map((m) => ({ kind: "Mind map", href: `#/tools/map/${m.id}`, title: m.title || "Untitled map", sub: fmt(Math.max(0, countNodes(m.data?.nodeData) - 1), "idea", "ideas"), at: m.updated || 0 })),
+    ...ds.map((d) => ({ kind: "Flashcards", href: `#/tools/cards/${d.id}`, title: d.title || "Untitled deck", sub: d.summary || fmt(cards(d), "card", "cards"), at: d.updated || 0 })),
+    ...ps.map((n) => ({ kind: "Notebook page", href: `#/tools/notebook/${n.id}`, title: n.title || "Untitled", sub: `${(String(n.text || "").match(/[\p{L}\p{N}'’-]+/gu) || []).length} words`, at: n.updated || 0 })),
+  ].sort((a, b) => b.at - a.at);
+}
+/** "just now", "5 min ago", "3 days ago", or a date for older things. Pure. */
+export function ago(ts, now = Date.now()) {
+  if (!ts) return "";
+  const s = Math.max(0, (now - ts) / 1000);
+  if (s < 60) return "just now"; if (s < 3600) return `${Math.floor(s / 60)} min ago`; if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
+  if (s < 86400 * 30) { const d = Math.floor(s / 86400); return `${d} day${d === 1 ? "" : "s"} ago`; }
+  return new Date(ts).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+}
 
 /**
  * Draw the Tools screen for the current hash.
@@ -63,6 +102,7 @@ export async function renderTools(view, ctx) {
   await Promise.race([connect(ctx.store).catch(() => {}), new Promise((r) => setTimeout(r, 2500))]);
   const [tool, ...rest] = parts();
   if (!tool) return hub(view, ctx);
+  recordRecent(tool);
   if (tool === "search") return searchPage(view, ctx);
   if (tool === "map") return (await import("./mapmaker.js")).renderMapMaker(view, ctx, rest);
   if (tool === "cards") return (await import("./cardmaker.js")).renderCardMaker(view, ctx, rest);
@@ -89,18 +129,29 @@ export const backLink = (to = "#/tools", label = "Tools") => `<a class="back tl-
 
 async function hub(view, ctx) {
   const lim = await limited(ctx.store);
-  const ds = decks(), ms = maps();
-  view.innerHTML = `<div class="tl">
+  const made = madeItems(maps(), decks(), pages()), recent = recentTools(readRecent());
+  const tile = (t) => { const u = lim && TOOLS[t.id] ? toolUsage(t.id) : null;
+    return `<a class="tl-tile panel glass" href="${t.href}"><span class="tl-ico" data-g3d="${esc(t.g3d)}" data-g3d-size="64" data-g3d-unique></span><b>${esc(t.name)}</b><span class="sub">${esc(t.line)}</span>${u ? `<span class="tl-left">${u.left ? `${fmt(u.left, "use", "uses")} left on Free` : "Free uses used: Pro for more"}</span>` : ""}<span class="go" aria-hidden="true">→</span></a>`; };
+  const madeHtml = (all) => all.map((x) => `<a class="tl-item panel glass" href="${esc(x.href)}"><span class="tl-k">${esc(x.kind)}</span><b>${esc(x.title)}</b><span class="sub">${esc(x.sub)}${x.at ? ` · ${esc(ago(x.at))}` : ""}</span></a>`).join("");
+  view.innerHTML = `<div class="tl tl-hub">
     <div class="deck-head"><div><span class="kicker lo-kicker">Tools</span><h1>Tools</h1><p class="sub">Make, learn, practise and build: every tool works with Gradify's lessons, your own flashcards or your own notes.</p><p class="tl-where">${whereHtml()}</p></div></div>
-    ${GROUPS.map(([g, label]) => `<h2 class="lo-h">${label}</h2><div class="tl-grid">${TOOL_LIST.filter((t) => t.group === g).map((t) => {
-      const u = lim && TOOLS[t.id] ? toolUsage(t.id) : null;
-      return `<a class="tl-tile panel glass" href="${t.href}"><span class="tl-ico" data-g3d="${esc(t.g3d)}" data-g3d-size="64" data-g3d-unique></span><b>${esc(t.name)}</b><span class="sub">${esc(t.line)}</span>${u ? `<span class="tl-left">${u.left ? `${fmt(u.left, "use", "uses")} left on Free` : "Free uses used: Pro for more"}</span>` : ""}<span class="go" aria-hidden="true">→</span></a>`;
-    }).join("")}</div>`).join("")}
-    ${ms.length || ds.length ? `<h2 class="lo-h">What you've made</h2><div class="tl-made">
-      ${ms.map((m) => `<a class="tl-item panel glass" href="#/tools/map/${esc(m.id)}"><span class="tl-k">Mind map</span><b>${esc(m.title || "Untitled map")}</b><span class="sub">${fmt(countNodes(m.data?.nodeData) - 1, "idea", "ideas")}</span></a>`).join("")}
-      ${ds.map((d) => `<a class="tl-item panel glass" href="#/tools/cards/${esc(d.id)}"><span class="tl-k">Flashcards</span><b>${esc(d.title || "Untitled deck")}</b><span class="sub">${esc(d.summary || "")}</span></a>`).join("")}
-    </div>` : ""}
-  </div>`;
+    <div class="tl-hubbar"><input type="search" class="tl-filter" placeholder="Find a tool: quiz, map, podcast, print…" aria-label="Find a tool" autocomplete="off"><span class="sub tl-count" aria-live="polite"></span></div>
+    <div class="tl-all">
+      ${recent.length ? `<section class="tl-sec"><h2 class="lo-h">Jump back in</h2><div class="tl-grid tl-recent">${recent.map(tile).join("")}</div></section>` : `<section class="tl-sec"><h2 class="lo-h">What do you want to do?</h2><div class="tl-goals">${GOALS.map((g) => `<a class="tl-goal panel glass" href="${g.href}"><b>${esc(g.t)}</b><span class="sub">${esc(g.d)}</span></a>`).join("")}</div></section>`}
+      ${made.length ? `<section class="tl-sec tl-mine"><h2 class="lo-h">What you've made <span class="tl-n">${made.length}</span></h2><div class="tl-made">${madeHtml(made.slice(0, 6))}</div>${made.length > 6 ? `<button type="button" class="btn btn-ghost lg btn-sm tl-more"><span>Show all ${made.length}</span></button>` : ""}</section>` : ""}
+      ${GROUPS.map(([g, label, line]) => `<section class="tl-sec" data-group="${g || ""}"><h2 class="lo-h">${label}</h2><p class="sub tl-gline">${line}</p><div class="tl-grid">${TOOL_LIST.filter((t) => t.group === g).map((t) => `<span class="tl-slot" data-id="${t.id}">${tile(t)}</span>`).join("")}</div></section>`).join("")}
+    </div><div class="empty-state panel glass tl-nomatch" hidden><h3>No tool matches that</h3><p class="sub">Try one word, like "cards", "audio" or "print".</p></div></div>`;
+  const input = view.querySelector(".tl-filter"), count = view.querySelector(".tl-count"), none = view.querySelector(".tl-nomatch");
+  view.querySelector(".tl-more")?.addEventListener("click", (e) => { view.querySelector(".tl-mine .tl-made").innerHTML = madeHtml(made); e.currentTarget.remove(); });
+  const apply = () => {
+    const q = input.value.trim(), ok = new Set(filterTools(TOOL_LIST, q).map((t) => t.id));
+    view.querySelectorAll(".tl-slot").forEach((el) => { el.hidden = !ok.has(el.dataset.id); });
+    view.querySelectorAll(".tl-sec[data-group]").forEach((sec) => { sec.hidden = !sec.querySelector(".tl-slot:not([hidden])"); });
+    view.querySelectorAll(".tl-sec:not([data-group])").forEach((sec) => { sec.hidden = Boolean(q); });
+    none.hidden = ok.size > 0; count.textContent = q ? `${ok.size} of ${TOOL_LIST.length} tools` : "";
+  };
+  input.addEventListener("input", apply);
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter") view.querySelector(".tl-slot:not([hidden]) a")?.click(); if (e.key === "Escape") { input.value = ""; apply(); } });
 }
 // where what you make is kept
 function whereHtml() {

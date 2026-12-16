@@ -358,3 +358,18 @@ test("games: typed answers allow one slip in longer words, hints reveal letters,
   assert.equal(gameXp("speed", { score: 0 }), 0); assert.equal(gameXp("speed", { score: 50 }), 30);
   assert.equal(gameXp("letters", { score: 8, of: 8 }), 20); assert.equal(gameXp("letters", { score: 0, of: 8 }), 0);
 });
+
+test("the Tools hub: find a tool by what it does, order what you made, say how long ago", async () => {
+  const { TOOL_LIST, filterTools, madeItems, ago, recentTools } = await import("../kit/tools/tools.js");
+  assert.equal(filterTools(TOOL_LIST, "").length, TOOL_LIST.length);
+  assert.ok(filterTools(TOOL_LIST, "quiz").some((t) => t.id === "quiz"));
+  assert.ok(filterTools(TOOL_LIST, "podcasts").some((t) => t.id === "podcast"));      // a plural still finds it
+  assert.ok(filterTools(TOOL_LIST, "print sheet").some((t) => t.id === "sheets"));    // every word must match
+  assert.equal(filterTools(TOOL_LIST, "zzzqq").length, 0);
+  const items = madeItems([{ id: "m1", title: "Map", updated: 10, data: { nodeData: { children: [{}, {}] } } }], [{ id: "d1", title: "Deck", updated: 30, text: "a >> b\nplain\nc :: d" }], [{ id: "n1", title: "Page", updated: 20, text: "one two three" }]);
+  assert.deepEqual(items.map((x) => x.kind), ["Flashcards", "Notebook page", "Mind map"]);
+  assert.equal(items[0].sub, "2 cards"); assert.equal(items[1].sub, "3 words"); assert.equal(items[2].sub, "2 ideas");
+  const now = 1_000_000_000_000;
+  assert.equal(ago(now - 5_000, now), "just now"); assert.equal(ago(now - 5 * 60_000, now), "5 min ago"); assert.equal(ago(now - 3 * 86400_000, now), "3 days ago"); assert.equal(ago(0, now), "");
+  assert.deepEqual(recentTools(["quiz", "gone", "map"]).map((t) => t.id), ["quiz", "map"]);
+});
