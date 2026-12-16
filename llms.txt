@@ -265,6 +265,9 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Knowt alternatives](https://getgradify.com/compare/knowt-alternatives/)
 - [Gizmo AI alternatives](https://getgradify.com/compare/gizmo-alternatives/)
 - [StudyFetch and TurboLearn alternatives](https://getgradify.com/compare/turbolearn-studyfetch-alternatives/)
+- [Brainscape alternatives](https://getgradify.com/compare/brainscape-alternatives/)
+- [Cram alternatives](https://getgradify.com/compare/cram-alternatives/)
+- [Chegg Study alternatives](https://getgradify.com/compare/chegg-study-alternatives/)
 
 ## Reference
 - [Study glossary](https://getgradify.com/glossary/): active recall, spaced repetition, FSRS and more

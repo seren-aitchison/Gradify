@@ -44,8 +44,10 @@ export const COMPARE = [
   },
   {
     slug: "quizlet-alternatives", name: "Best free Quizlet alternatives",
-    title: "Best Free Quizlet Alternatives in 2026 (Honest List) · Gradify",
-    description: "Free Quizlet alternatives for 2026: Anki, Gradify, RemNote, Knowt and Brainscape, compared on cards from notes, spaced repetition and what's free.",
+    title: "Free Websites Like Quizlet: 5 Best Alternatives (2026)",
+    h1: "Free websites like Quizlet: the best Quizlet alternatives",
+    description: "The best free websites like Quizlet in 2026: Anki, Gradify, RemNote, Knowt and Brainscape, compared on cards from notes, spaced repetition and what's free.",
+    faqExtra: [["What are the best free websites like Quizlet?", "The best free websites like Quizlet are Anki (free on desktop, web and Android), Knowt (free flashcards and Learn mode), RemNote (notes that become cards), Brainscape (confidence-based repetition) and Gradify (cards made from and checked against your own notes, with a free plan)."], ["Is there a free version of Quizlet?", "Quizlet has a free plan, but some study modes and AI tools need a paid Quizlet Plus plan. If you want everything free, Anki has no paywalled features on desktop, and Knowt and Gradify both have free plans with limits."], ["What is the best Quizlet alternative for studying?", "It depends what you like about Quizlet. For shared sets, Anki's decks come closest; for turning your own lecture notes into cards fast, Gradify or Knowt; for long-term memorisation, Anki."]],
     answer: "The best free Quizlet alternatives are Anki (most powerful, free on desktop and Android), Gradify (flashcards made from and checked against your own notes) and RemNote (notes that become cards). Knowt and Brainscape are worth a look too.",
     rows: [["Anki", "Serious memorisation, medicine, languages", "Free except on iPhone"], ["Gradify", "Turning your lecture notes into checked flashcards and a revision plan", FREE_SHORT], ["RemNote", "Writing notes that become flashcards", "Free tier"], ["Knowt", "Importing Quizlet-style sets and notes", "Free tier"], ["Brainscape", "Confidence-based repetition, pre-made classes", "Free tier"]],
     head: ["Tool", "Best for", "Free?"],
@@ -58,11 +60,11 @@ export function comparePages() {
     const head = c.head || ["", "Gradify", c.name.split(" vs ")[1] || ""];
     // question headings, as students search them: the other tool by name ("Anki"), or Quizlet on the alternatives list
     const other = c.name.split(" vs ")[1], them = other || "Quizlet";
-    const f = faq([[`Is Gradify better than ${c.name.split(" vs ")[1] || "Quizlet"}?`, c.answer], ["Is Gradify free?", FREE_ANSWER]]);
+    const f = faq([[`Is Gradify better than ${c.name.split(" vs ")[1] || "Quizlet"}?`, c.answer], ...(c.faqExtra || []), ["Is Gradify free?", FREE_ANSWER]]);
     return {
       path: `compare/${c.slug}/index.html`, title: c.title, description: c.description, updated: COMPARE_UPDATED, crumbs: [["Compare", "compare/"], [c.name, `compare/${c.slug}/`]],
       schema: [{ "@type": "Article", headline: c.name, dateModified: COMPARE_UPDATED, author: { "@id": "https://getgradify.com/#org" }, publisher: ORG, description: c.description }, f.schema],
-      body: `<h1>${c.name}</h1><p class="answer">${c.answer}</p>
+      body: `<h1>${c.h1 || c.name}</h1><p class="answer">${c.answer}</p>
     <h2>${other ? `How do Gradify and ${other} compare?` : "How do the alternatives compare?"}</h2>
     <div class="scroll"><table><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${c.rows.map((r) => `<tr>${r.map((x, i) => i ? `<td>${x}</td>` : `<th scope="row">${x}</th>`).join("")}</tr>`).join("")}</tbody></table></div>
     <p class="note">We make Gradify, so we've tried hard to be fair: features and prices of other tools change, so check their sites before you decide. Spotted something out of date? <a href="mailto:hello@getgradify.com?subject=Comparison">Tell us</a>.</p>${compareCta(c.slug)}
