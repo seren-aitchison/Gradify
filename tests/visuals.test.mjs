@@ -104,3 +104,19 @@ test("the evidence a learner sees matches the checks", async () => {
   assert.match(evidence(mols.find((m) => m.id === "carbon-dioxide")).join(" "), /Experimental geometry/);
   for (const m of mols) assert.ok(m.fingerprint && m.tools?.blender?.startsWith("Blender"), `${m.id}: build recorded`);
 });
+
+test("visual search: plurals, spelling, names that beat descriptions, and the odd shorthand", async () => {
+  const { findVisuals, correctQuery, kindCounts, cardMeta } = await import("../kit/visuals/find.js");
+  const ix = JSON.parse(readFileSync(new URL("../kit/api/v1/visuals.json", import.meta.url), "utf8")).visuals;
+  assert.ok(findVisuals(ix, "lungs").some((v) => /lung/i.test(v.title)));
+  assert.equal(findVisuals(ix, "heart")[0].title, "Heart");
+  assert.equal(findVisuals(ix, "benzine").length, 0);
+  assert.equal(correctQuery(ix, "benzine"), "benzene");
+  assert.equal(correctQuery(ix, "benzene"), null);
+  assert.equal(correctQuery(ix, "qwertyuiop"), null);
+  assert.equal(findVisuals(ix, "dna")[0].title, "Double helix");
+  assert.ok(findVisuals(ix, "heart", 400, "interactive").every((v) => v.kind === "interactive"));
+  const c = kindCounts(ix); assert.equal(c.molecule + c.model + c.interactive + c.procedural, ix.length);
+  assert.deepEqual(cardMeta({ kind: "model", sub: "The dog in 3D · VetGradify" }), { from: "VetGradify", what: "The dog in 3D" });
+  assert.deepEqual(cardMeta({ kind: "interactive", sub: "Experiment · Art · Find the orange one" }), { from: "Experiment · Art", what: "Find the orange one" });
+});
