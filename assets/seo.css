@@ -905,3 +905,60 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 }
 .exam-table th[scope="row"] small { font-weight: 500; opacity: .75; }
 .exam-src { margin-top: 10px; }
+
+/* ---------- modules in colour (December 2026): each section of a free page takes its own hue ----------
+   kit/ui/play.js paints --sk on every h2 and what it heads (violet, teal, orange, pink, blue, green in turn), so a long
+   page reads as separate modules, the way a course's do: a coloured marker on the heading, thin coloured edges and a
+   ledge on its cards, its bullets and numbers in the same colour. Without the script the page is as it was. */
+:root:not(#gl) main.seo h2 { scroll-margin-top: 84px; }
+:root:not(#gl) main.seo h2[data-gs]::before, :root:not(#gl) main.seo [data-gs] > h2:first-child::before {
+  content: ""; display: inline-block; width: .5em; height: .5em; margin: 0 .55em .1em 0; border-radius: .16em; vertical-align: middle;
+  background: var(--sk); box-shadow: 0 0 0 .2em color-mix(in srgb, var(--sk) 22%, transparent);
+}
+:root:not(#gl) main.seo [data-gs] :is(.glance dl > div, .flash, .quiz-live, .drill, .self-test, .core-rule, .pitfalls, .tool-callout, .takeaway, .note),
+:root:not(#gl) main.seo [data-gs]:is(.glance dl > div, .flash, .quiz-live, .drill, .self-test, .core-rule, .pitfalls, .tool-callout, .takeaway, .note) {
+  border: 1.5px solid color-mix(in srgb, var(--sk) 38%, var(--tile-edge, #e3e3ee)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 22%, transparent);
+}
+:root:not(#gl) main.seo [data-gs] .glance dl > div, :root:not(#gl) main.seo .glance[data-gs] dl > div { transition: transform .15s, box-shadow .15s; }
+:root:not(#gl) main.seo .glance[data-gs] dl > div:hover { transform: translateY(-1px); box-shadow: 0 4px 0 color-mix(in srgb, var(--sk) 34%, transparent); }
+:root:not(#gl) main.seo .glance[data-gs] dt, :root:not(#gl) main.seo [data-gs] > dt, :root:not(#gl) main.seo dl[data-gs] dt { color: color-mix(in srgb, var(--sk) 72%, var(--fg)); }
+:root:not(#gl) main.seo [data-gs] .flash summary::marker, :root:not(#gl) main.seo [data-gs] details > summary::marker { color: var(--sk); }
+:root:not(#gl) main.seo [data-gs] .flash[open] { background: color-mix(in srgb, var(--sk) 5%, var(--tile, var(--panel))); }
+:root:not(#gl) main.seo [data-gs] .faq-block details, :root:not(#gl) main.seo .faq-block[data-gs] details { border-color: color-mix(in srgb, var(--sk) 30%, var(--tile-edge, #e3e3ee)); }
+:root:not(#gl) main.seo .faq-block[data-gs] details:last-of-type { box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 22%, transparent); }
+:root:not(#gl) main.seo .faq-block[data-gs] summary::after { color: var(--sk); }
+/* takeaways: a tick in the section's colour; mistakes: a small warning tile; both rows with room */
+:root:not(#gl) main.seo ul.keys[data-gs], :root:not(#gl) main.seo ul.pits[data-gs] { list-style: none; padding: 0; display: grid; gap: 8px; }
+:root:not(#gl) main.seo ul.keys[data-gs] li, :root:not(#gl) main.seo ul.pits[data-gs] li { position: relative; margin: 0; padding: 10px 14px 10px 44px; border-radius: 14px; background: color-mix(in srgb, var(--sk) 6%, var(--tile, var(--panel))); border: 1.5px solid color-mix(in srgb, var(--sk) 24%, transparent); line-height: 1.5; }
+:root:not(#gl) main.seo ul.keys[data-gs] li::before, :root:not(#gl) main.seo ul.pits[data-gs] li::before { position: absolute; left: 12px; top: 10px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; background: var(--sk); color: #fff; font: 800 12px/1 var(--sans); }
+:root:not(#gl) main.seo ul.keys[data-gs] li::before { content: "✓"; }
+:root:not(#gl) main.seo ul.pits[data-gs] li::before { content: "!"; }
+:root:not(#gl) main.seo ul.pits[data-gs] li::marker { content: none; }
+/* a list of lessons: numbered cards in two columns, the number in the section's colour */
+:root:not(#gl) main.seo #lessons[data-gs] ol { list-style: none; counter-reset: gl; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; }
+:root:not(#gl) main.seo #lessons[data-gs] li { counter-increment: gl; position: relative; margin: 0; padding: 12px 14px 12px 52px; border-radius: 16px; background: var(--tile, var(--panel)); border: 1.5px solid color-mix(in srgb, var(--sk) 30%, var(--tile-edge, #e3e3ee)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 18%, transparent); font-size: 14.5px; line-height: 1.45; color: var(--sub, var(--mute)); transition: transform .15s, box-shadow .15s, border-color .15s; }
+:root:not(#gl) main.seo #lessons[data-gs] li::before { content: counter(gl); position: absolute; left: 12px; top: 12px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: color-mix(in srgb, var(--sk) 14%, transparent); color: color-mix(in srgb, var(--sk) 80%, var(--fg)); font: 800 13px/1 var(--sans); }
+:root:not(#gl) main.seo #lessons[data-gs] li:hover { transform: translateY(-2px); border-color: var(--sk); box-shadow: 0 5px 0 color-mix(in srgb, var(--sk) 30%, transparent); }
+:root:not(#gl) main.seo #lessons[data-gs] li a { color: var(--fg); text-decoration: none; font-size: 15.5px; }
+:root:not(#gl) main.seo #lessons[data-gs] li a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+:root:not(#gl) main.seo #lessons[data-gs] li br { display: block; content: ""; margin-bottom: 2px; }
+/* a glossary list (dt then dd): a two-column table on a wide screen, the term in colour */
+@media (min-width: 700px) {
+  :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; gap: 0; border: 1.5px solid color-mix(in srgb, var(--sk) 28%, var(--tile-edge, #e3e3ee)); border-radius: 18px; overflow: hidden; background: var(--tile, var(--panel)); box-shadow: 0 3px 0 color-mix(in srgb, var(--sk) 18%, transparent); }
+  :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > dt, :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > dd { margin: 0; padding: 10px 16px; border-top: 1px solid color-mix(in srgb, var(--sk) 14%, transparent); }
+  :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > dt { font-weight: 700; background: color-mix(in srgb, var(--sk) 6%, transparent); }
+  :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > :is(dt, dd):nth-child(-n+2) { border-top: 0; }
+}
+/* a comparison table: the header row in the section's colour */
+:root:not(#gl) main.seo [data-gs] table thead th, :root:not(#gl) main.seo [data-gs] > table thead th, :root:not(#gl) main.seo [data-gs] table tr:first-child th { color: color-mix(in srgb, var(--sk) 78%, var(--fg)); }
+:root:not(#gl) main.seo .scroll[data-gs] table, :root:not(#gl) main.seo [data-gs] .scroll table { border-top: 3px solid var(--sk); }
+/* link lists at the bottom: the arrow tiles take the section's colour */
+:root:not(#gl) main.seo .related[data-gs] li a { transition: color .15s; }
+:root:not(#gl) main.seo .related[data-gs] li:hover { border-color: color-mix(in srgb, var(--sk) 55%, transparent); }
+:root[data-theme="dark"]:not(#gl) main.seo .glance[data-gs] dt, :root[data-theme="dark"]:not(#gl) main.seo dl[data-gs] dt { color: color-mix(in srgb, var(--sk) 45%, #fff); }
+:root[data-theme="dark"]:not(#gl) main.seo #lessons[data-gs] li::before { color: color-mix(in srgb, var(--sk) 40%, #fff); }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) main.seo #lessons[data-gs] li, :root:not(#gl) main.seo .glance[data-gs] dl > div { transition: none; } }
+@media print { :root:not(#gl) main.seo [data-gs] * { box-shadow: none !important; } :root:not(#gl) main.seo h2::before { display: none !important; } }
+/* mistakes are always the warning colour, whatever hue their section took */
+:root:not(#gl) main.seo ul.pits[data-gs] li { --sk: #d6336c; }
+:root:not(#gl) main.seo h2[data-gs]:has(+ ul.pits)::before { background: #d6336c; box-shadow: 0 0 0 .2em color-mix(in srgb, #d6336c 22%, transparent); }

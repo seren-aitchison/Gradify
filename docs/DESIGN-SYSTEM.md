@@ -120,6 +120,16 @@ white, white on black), with a glint that runs round it, still when motion is re
 - *iPhone.* A step-by-step lesson on a phone fills the screen: no site bar, the progress row sticks under the notch,
   and a close button leaves the lesson from any step. Fields are 16px on touch screens (no zoom on tap), taps don't
   flash or wait, hover lifts don't stick, and Safari's bar matches the white page (`theme-color`).
+- *Fifth pass: the trail, and pages that answer your hand.* One way around on every page (`kit/ui/trail.js`): once
+  the page's own breadcrumb (or a subject site's header, or a course's) has scrolled away, a slim bar keeps it at the
+  top. Each step goes back up; the last opens a menu of this page's sections (**On this page**, the one you're reading
+  marked) and the pages beside it (**Near here**); the section you're in shows after the page's name, in its colour; a
+  thin line shows how far down you are; search and back-to-top sit at the end. The static breadcrumbs (`nav.crumbs`)
+  are pills with chevrons, where you are on a tint, one scrolling line on a phone that starts at the end.
+  `kit/ui/play.js` makes cards respond everywhere: a glow in the card's own colour under the pointer, a press under a
+  finger, cards further down rising in as they scroll into view, and on the free pages (`main.seo`) each h2 section
+  takes the next hue (`paintSections`, `--sk`): a coloured marker, coloured edges and ledges, ticked takeaways, red
+  mistakes, numbered lesson cards (end of `assets/seo.css`). All still for reduced motion and high contrast.
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are

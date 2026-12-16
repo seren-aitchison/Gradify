@@ -1048,3 +1048,24 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   :root:not(#gl) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea) { font-size: max(16px, 1em); }
   :root:not(#gl) :is(.cx-sess, .qx-prompt, .g-tiles a, .ds-card, .sp-opt, .how-step):hover { transform: none; }
 }
+
+/* ---------- breadcrumbs, one look everywhere (December 2026): the same steps as the trail (kit/ui/trail.js) ----------
+   Each step a soft pill you can see is a link, the chevron between them, where you are in bold on a tint. */
+:root:not(#gl) nav.crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; margin: 0 0 10px; padding: 0; list-style: none; font-size: 13.5px; }
+:root:not(#gl) nav.crumbs li { display: inline-flex; align-items: center; color: var(--fg); }
+:root:not(#gl) nav.crumbs li + li::before { content: none; }
+:root:not(#gl) nav.crumbs li:not(:last-child)::after { content: ""; flex: none; width: 7px; height: 7px; margin: 0 10px 0 6px; border-right: 2px solid color-mix(in srgb, var(--fg) 35%, transparent); border-top: 2px solid color-mix(in srgb, var(--fg) 35%, transparent); transform: rotate(45deg); }
+:root:not(#gl) nav.crumbs a { display: inline-flex; align-items: center; min-height: 30px; padding: 0 10px; border-radius: 999px; color: color-mix(in srgb, var(--fg) 74%, transparent); font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
+:root:not(#gl) nav.crumbs a:hover { background: color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); color: var(--fg); }
+:root:not(#gl) nav.crumbs li:first-child a { color: var(--g-accent, #4641ff); padding-left: 2px; }
+:root:not(#gl) nav.crumbs li:first-child a:hover { padding-left: 10px; }
+:root:not(#gl) nav.crumbs li[aria-current] { min-height: 30px; padding: 0 12px; border-radius: 999px; background: color-mix(in srgb, var(--g-accent, #4641ff) 12%, transparent); font-weight: 750; }
+@media (max-width: 640px) {
+  /* one line that scrolls on a phone, ending where you are */
+  :root:not(#gl) nav.crumbs ol { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; white-space: nowrap; -webkit-mask: linear-gradient(90deg, #000 88%, transparent); mask: linear-gradient(90deg, #000 88%, transparent); }
+  :root:not(#gl) nav.crumbs ol::-webkit-scrollbar { display: none; }
+}
+:root:not(#gl) .co .cx-crumbs a { border-radius: 999px; padding: 4px 8px; margin: -4px -2px; transition: background .15s; }
+:root:not(#gl) .co .cx-crumbs a:hover { background: color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); }
+:root:not(#gl) .co .cx-crumbs a:first-child { color: var(--g-accent, #4641ff); font-weight: 650; }
+:root:not(#gl) .co .cx-crumbs [aria-current] { font-weight: 750; }

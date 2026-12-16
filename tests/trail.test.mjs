@@ -1,0 +1,53 @@
+// The trail (kit/ui/trail.js) and the pages that answer your hand (kit/ui/play.js): their logic, and that every page
+// loads them.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { nearby, shortHead } from "../kit/ui/trail.js";
+import { HUES, CARDS } from "../kit/ui/play.js";
+
+const O = "https://getgradify.com";
+
+test("the pages beside this one: one level under the parent, not this page, each once", () => {
+  const links = [
+    { href: `${O}/topics/maths/u02/`, label: "Algebra" },
+    { href: `${O}/topics/maths/u01/`, label: "Number and Arithmetic" },
+    { href: `${O}/topics/maths/u02/#cards`, label: "Algebra again" },
+    { href: `${O}/topics/maths/u02/x/`, label: "Too deep" },
+    { href: `${O}/topics/biology/`, label: "Elsewhere" },
+    { href: `${O}/topics/maths/`, label: "The parent itself" },
+    { href: `${O}/topics/maths/u03/`, label: "  Geometry \n and  measures " },
+  ];
+  const out = nearby(links, `${O}/topics/maths/u01/`, `${O}/topics/maths/`);
+  assert.deepEqual(out.map((l) => l.label), ["Algebra", "Geometry and measures"]);
+  assert.deepEqual(nearby(links, `${O}/topics/maths/u01/`, `${O}/topics/maths/`, 1).length, 1);
+  assert.deepEqual(nearby(links, `${O}/x/`, ""), []);
+});
+
+test("section headings are short in the trail: the page's name and the tail after a colon taken out", () => {
+  const p = "Number and Arithmetic";
+  assert.equal(shortHead("Number and Arithmetic mind map", p), "Mind map");
+  assert.equal(shortHead("Quick quiz: test yourself on Number and Arithmetic", p), "Quick quiz");
+  assert.equal(shortHead("Common mistakes in Number and Arithmetic", p), "Common mistakes");
+  assert.equal(shortHead("How confident are you on Number and Arithmetic?", p), "How confident are you?");
+  assert.equal(shortHead("Number and Arithmetic: questions students ask", p), "Questions students ask");
+  assert.equal(shortHead("Key terms and formulas at a glance", p), "Key terms and formulas at a glance");
+  assert.ok(shortHead("A very long heading that goes on and on well past where any bar has room", p).length <= 36);
+});
+
+test("every page loads the trail and the card behaviour, and the CSP and offline lists know them", () => {
+  const boot = readFileSync(new URL("../kit/core/theme-boot.js", import.meta.url), "utf8");
+  assert.match(boot, /ui\/trail\.js/);
+  assert.match(boot, /ui\/play\.js/);
+  for (const f of ["../scripts/csp-eval.mjs", "../sw.js"]) {
+    const t = readFileSync(new URL(f, import.meta.url), "utf8");
+    assert.match(t, /kit\/ui\/trail\.js/, f);
+    assert.match(t, /kit\/ui\/play\.js/, f);
+  }
+});
+
+test("section hues are distinct colours, and the card list is a valid list of selectors", () => {
+  assert.equal(new Set(HUES).size, HUES.length);
+  for (const h of HUES) assert.match(h, /^#[0-9a-f]{6}$/);
+  for (const s of CARDS.split(", ")) assert.ok(s.trim() && !/[{};]/.test(s), s);
+});

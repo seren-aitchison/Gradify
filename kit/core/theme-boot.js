@@ -157,6 +157,18 @@ document.addEventListener("click", function (e) {
   if (document.readyState === "complete") later(); else addEventListener("load", later);
 })();
 
+// The trail (kit/ui/trail.js): where you are, pinned to the top once the page's own breadcrumb scrolls away, with the
+// pages beside this one and reading progress; and play (kit/ui/play.js): cards that glow under the pointer, press
+// down and rise into view. Once the page is quiet.
+(function () {
+  var src = (document.currentScript && document.currentScript.src) || "";
+  if (!src || !("noModule" in HTMLScriptElement.prototype) || window.top !== window) return;
+  var go = function () { import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/trail.js")).then(function (m) { m.mountTrail(); }).catch(function () { /* no trail */ });
+    import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/play.js")).then(function (m) { m.mountPlay(); }).catch(function () { /* still cards */ }); };
+  var later = function () { "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2500 }) : setTimeout(go, 500); };
+  if (document.readyState === "complete") later(); else addEventListener("load", later);
+})();
+
 // "Make your free account" (kit/ui/join.js): the sign-up screen a signed-out visitor sees after 30 seconds on Gradify.
 // Its module (and everything it needs) loads only for someone signed out, once the page is quiet.
 (function () {
