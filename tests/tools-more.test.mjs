@@ -5,7 +5,8 @@ import assert from "node:assert/strict";
 import { fromLesson, fromDeck, fromNotes, termQuestions, lessonMaterial, unitMaterial, catalogue } from "../kit/tools/material.js";
 import { scenesOf, episodeOf, audioQuestions, posterOf, posterSvg, lookup, sheetHtml } from "../kit/tools/learn.js";
 import { feedBatch, quizQuestions, adaptiveNext, nextLevel, hideLetters, HACKS } from "../kit/tools/practise.js";
-import { linksIn, backlinks, lineToCard, notebookDeckText, pageHtml } from "../kit/tools/notebook.js";
+import { linksIn, backlinks, lineToCard, notebookDeckText, pageHtml, continueList, toggleCheck, relink, suggestTitles, cardsFromPage, wordCount } from "../kit/tools/notebook.js";
+import { tidyText, otsu } from "../kit/tools/handwriting.js";
 import { chaptersOf, parseTranscript, answerFrom, clock, videoIdOf } from "../kit/tools/youtube.js";
 import { PROJECTS, progressOf } from "../kit/tools/projects.js";
 import { matchOpportunities, OPPORTUNITIES } from "../kit/app/community.js";
@@ -220,4 +221,52 @@ test("the explainer's captions are a valid SRT in order, and the script lists ev
   let last = ""; for (const c of cues) { const [, a, b] = c.match(/(\d\d:\d\d:\d\d,\d{3}) --> (\d\d:\d\d:\d\d,\d{3})/); assert.ok(a < b && a > last, c); last = a; }
   assert.match(scriptOf(scenes), /^1\. Intro\n {3}Hello there\.\n {3}This is the topic\.\n\n2\. Next/);
   assert.ok(durationOf(["one two three four five six"], 1) > durationOf(["one two three four five six"], 1.2));
+});
+
+test("Enter continues a list, numbers it, keeps checkboxes, and an empty item ends the list", () => {
+  assert.deepEqual(continueList("- one", 5), { value: "- one\n- ", pos: 8 });
+  assert.equal(continueList("1. a\n2. b", 9).value, "1. a\n2. b\n3. ");
+  assert.equal(continueList("- [x] done", 10).value, "- [x] done\n- [ ] ");
+  assert.equal(continueList("  - nested", 10).value, "  - nested\n  - ");
+  assert.deepEqual(continueList("- one\n- ", 8), { value: "- one\n", pos: 6 });
+  assert.equal(continueList("plain text", 10), null);
+});
+test("a checkbox is ticked and unticked by its line", () => {
+  const t = "# Plan\n- [ ] read\n- [x] write";
+  assert.equal(toggleCheck(t, 1), "# Plan\n- [x] read\n- [x] write");
+  assert.equal(toggleCheck(t, 2), "# Plan\n- [ ] read\n- [ ] write");
+  assert.equal(toggleCheck(t, 0), t);
+});
+test("the preview ticks are live and lists, quotes and rules render", () => {
+  const h = pageHtml("- [ ] a\n1. one\n2. two\n> wise\n---");
+  assert.match(h, /<input type="checkbox" data-line="0"/);
+  assert.match(h, /<ol><li>one<\/li><li>two<\/li><\/ol>/);
+  assert.match(h, /<blockquote>wise<\/blockquote>/);
+  assert.match(h, /<hr>/);
+});
+test("renaming a page rewrites the links to it, and only those", () => {
+  const all = [{ id: "a", text: "see [[Cells]] and [[cells]] and [[Other]]" }, { id: "b", text: "nothing" }];
+  const ch = relink(all, "Cells", "Cell biology");
+  assert.equal(ch.length, 1);
+  assert.equal(ch[0].text, "see [[Cell biology]] and [[Cell biology]] and [[Other]]");
+});
+test("link suggestions put pages starting with the typing first and skip the page itself", () => {
+  const all = [{ title: "Respiration" }, { title: "Cell respiration notes" }, { title: "Osmosis" }, { title: "Resp" }];
+  assert.deepEqual(suggestTitles(all, "resp", "Resp"), ["Respiration", "Cell respiration notes"]);
+  assert.equal(suggestTitles(all, "").length, 4 - 0);
+});
+test("suggested cards come from the plain notes and never repeat a card already there", () => {
+  const text = "Mitosis: cell division that makes two identical cells.\nAtom >> smallest unit\nOsmosis is the movement of water across a membrane.";
+  const lines = cardsFromPage(text);
+  assert.ok(lines.length >= 1);
+  assert.ok(!lines.some((l) => /^Atom/.test(l)));
+  assert.equal(wordCount("Two words, plus 3 more."), 5);
+});
+test("OCR text is tidied: bullets, a lone bar for I, stray marks and spacing", () => {
+  const out = tidyText("« Mitochondria make  ATP\n|\n~\n| think it is vital .\n\n\n- done");
+  assert.equal(out, "- Mitochondria make ATP\nI think it is vital.\n\n- done");
+});
+test("Otsu finds the gap between dark ink and light paper", () => {
+  const h = new Array(256).fill(0); h[30] = 500; h[40] = 400; h[220] = 9000; h[235] = 3000;
+  const t = otsu(h); assert.ok(t >= 40 && t < 220, String(t));
 });
