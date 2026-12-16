@@ -149,3 +149,26 @@ test("computed visuals: exact trig values and beat frequency", () => {
   for (const d of [0, 30, 45, 60, 90, 135, 150, 180, 210, 300, 330]) { const e = exactTrig(d); assert.ok(Math.abs(+num(e.sin) - Math.sin((d * Math.PI) / 180)) < 1e-9, `sin ${d}`); assert.ok(Math.abs(+num(e.cos) - Math.cos((d * Math.PI) / 180)) < 1e-9, `cos ${d}`); }
   assert.equal(beatFrequency(1, 1.15).toFixed(2), "0.15");
 });
+
+test("Visualise cards without a still foreshadow what they show: a lesson diagram, a topic picture or a sketch", async () => {
+  const { diagramFor, topicKeyFor, sketchFor } = await import("../kit/visuals/preview.js");
+  const { topicArtScores, topicArt } = await import("../kit/ui/topic-art.js");
+  const rows = JSON.parse(readFileSync(new URL("../kit/visuals/diagrams.json", import.meta.url), "utf8"));
+  const index = JSON.parse(readFileSync(new URL("../kit/api/v1/visuals.json", import.meta.url), "utf8")).visuals.filter((v) => !v.still);
+  assert.ok(index.length > 50);
+  const bare = index.filter((v) => !diagramFor(v, rows) && !topicKeyFor(v, topicArtScores) && !sketchFor(v));
+  assert.deepEqual(bare.map((v) => v.id), [], "these have nothing to show on their card");
+  // a diagram is only offered when most of the title's words are in its title or lesson, and its file exists
+  for (const v of index) { const r = diagramFor(v, rows); if (r) assert.ok(existsSync(new URL(`../kit/diagrams/svg/${r[0]}.wide.svg`, import.meta.url)), r[0]); }
+  assert.equal(diagramFor({ title: "Zebra migration across the Serengeti" }, rows), null);
+  assert.equal(diagramFor({ title: "Projectile motion" }, rows)?.[1], "A projectile's path");
+  // topic pictures only when the title says so
+  assert.equal(topicKeyFor({ title: "Sleep pressure and the body clock" }, topicArtScores), null);
+  assert.equal(topicKeyFor({ title: "Statistics workspace: describing data" }, topicArtScores), null);
+  assert.equal(topicKeyFor({ title: "Population ecology" }, topicArtScores), "ecosystem");
+  assert.ok(topicArt("ecosystem").startsWith("<svg"));
+  // every sketch is a complete, drawn-for-Gradify SVG
+  const svgs = [...new Set(index.map((v) => sketchFor(v)).filter(Boolean))];
+  assert.ok(svgs.length >= 30);
+  for (const s of svgs) { assert.match(s, /^<svg viewBox="0 0 200 100"[^>]*aria-hidden="true"/); assert.ok(s.endsWith("</svg>")); assert.ok(!/NaN|undefined/.test(s)); assert.equal((s.match(/<svg/g) || []).length, 1); }
+});

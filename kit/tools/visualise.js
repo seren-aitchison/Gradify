@@ -10,10 +10,22 @@
 //   #/tools/visualise/procedural/<id>   a computed visual
 import { findVisuals, correctQuery, kindCounts, cardMeta } from "../visuals/find.js";
 import { backLink, esc, toolIcon } from "./tools.js";
+import { diagramFor, topicKeyFor, sketchFor } from "../visuals/preview.js";
+import { topicArt, topicArtScores } from "../ui/topic-art.js";
 
 const here = new URL(".", import.meta.url);
 let indexP = null;
 const index = () => (indexP ||= fetch(new URL("../api/v1/visuals.json", here)).then((r) => r.json()).then((d) => d.visuals).catch((e) => { indexP = null; throw e; }));
+// the checked lesson diagrams (kit/visuals/diagrams.json), to foreshadow a simulation on its card; loaded once, optional
+let diagramsP = null, DIAGRAMS = [];
+const loadDiagrams = () => (diagramsP ||= fetch(new URL("../visuals/diagrams.json", here)).then((r) => r.json()).then((d) => { DIAGRAMS = d; }).catch(() => {}));
+/** What a card with no still shows: the lesson diagram on the same idea, else a topic picture, else a sketch, else nothing. */
+export function previewHtml(v) {
+  const row = diagramFor(v, DIAGRAMS);
+  if (row) return `<span class="vz-prev vz-prev-d"><img src="${esc(new URL(`../diagrams/svg/${row[0]}.wide.svg`, here).href)}" alt="" loading="lazy"><small>Diagram: ${esc(row[1])}</small></span>`;
+  const key = topicKeyFor(v, topicArtScores), art = key ? topicArt(key) : sketchFor(v);
+  return art ? `<span class="vz-prev vz-prev-t" aria-hidden="true">${art}</span>` : "";
+}
 const KIND = { molecule: "3D molecule", model: "3D model", interactive: "Simulation", procedural: "Computed visual" };
 const REVIEW = { pending: "Checks passed · expert review pending", computed: "Computed from the equations", reviewed: "Expert reviewed" };
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -46,7 +58,7 @@ export async function renderVisualise(view, ctx, [kind, id, extra]) {
     if (!error) write("gradify.visual.requests", waiting.slice(10));
   }
   let ix = [];
-  try { ix = await index(); } catch { out.innerHTML = `<p class="sub">The visual library didn't load. Check your connection.</p>`; return; }
+  try { ix = await index(); await loadDiagrams(); } catch { out.innerHTML = `<p class="sub">The visual library didn't load. Check your connection.</p>`; return; }
   const grid = view.querySelector(".vz-grid"), kindsEl = view.querySelector(".vz-kinds"), title = view.querySelector(".vz-browse-h");
   const KINDS = [["", "All"], ["molecule", "3D molecules"], ["model", "3D models"], ["interactive", "Simulations"], ["procedural", "Computed"]];
   let kindSel = "", shown = 24, last = null;
@@ -88,22 +100,4 @@ export async function renderVisualise(view, ctx, [kind, id, extra]) {
     f.outerHTML = `<p><b>Thanks.</b> ${saved ? "Your request is in the queue." : signedIn ? "It's saved on this device for now, and Gradify's queue will pick it up once it's open." : "It's saved on this device; sign in so it reaches Gradify's queue."} New visuals are checked and reviewed before they appear here, so it won't be instant.</p>`;
   });
 }
-// which glass symbol suits a visual: the first subject whose words appear in its title or description (names from kit/icons3d/gradify.js)
-const ICON_RULES = [
-  [/heart|cardiac|blood|pulse|ecg/i, "heart"], [/neuron|nerve|brain|cognit|memory|psycholog|illusion|percept|attention|reaction time|conduction/i, "brain"],
-  [/ecolog|food web|population|photosynth|plant|nature|biodivers|evolution|natural selection|drift|gene|dna|inherit/i, "leaf"],
-  [/lens|optic|light|ray|reflect|refract|colour|spectrum|contrast/i, "sun"], [/orbit|planet|gravit|space|star|satellite|solar/i, "orbit"],
-  [/atom|molecul|chemi|reaction|bond|electron|periodic|nuclear/i, "atom"], [/electric|circuit|current|voltage|magnet|charge|field/i, "zap"],
-  [/regression|correlation|statistic|data|probab|distribution|graph|chart/i, "chart column"], [/equation|algebra|calculus|function|trig|sine|cosine|vector|maths?\b|geometry/i, "infinity"],
-  [/heat|energy|temperature|thermo|combust|fire/i, "flame"], [/wave|sound|frequency|oscillat|pendulum|spring/i, "repeat loop"],
-  [/force|motion|projectile|velocity|momentum|speed|kinematic|acceleration/i, "gauge dashboard"], [/market|econom|money|financ|supply|demand|price/i, "trending up"],
-  [/climate|geograph|plate|earth|tectonic|ocean|weather|map/i, "globe"], [/histor|timeline|war|empire/i, "calendar days"], [/law|ethic|right|justice/i, "shield check"],
-  [/language|word|grammar|text|poem|novel/i, "book open"], [/time|clock|period|rate|half-life/i, "clock"],
-];
-/** The words that make the glass-icon picker choose a symbol that fits this visual. */
-export function iconWords(v, m = {}) {
-  const text = `${v.title || ""} ${m.what || ""}`;
-  for (const [re, w] of ICON_RULES) if (re.test(text)) return w;
-  return v.kind === "procedural" ? "chart column" : v.kind === "interactive" ? "puzzle piece" : "atom particle";
-}
-const card = (v) => { const m = cardMeta(v); return `<a class="vz-card panel glass vz-${v.kind}" href="${esc(v.href)}">${v.still ? `<img src="${esc(v.still)}" alt="" loading="lazy">` : `<span class="vz-ico" aria-hidden="true"><span data-g3d="${esc(iconWords(v, m))}" data-g3d-size="68"></span><small>${esc((m.from.split(" · ")[1] || KIND[v.kind]))}</small></span>`}<span class="tl-k">${KIND[v.kind]}</span><b>${esc(v.title)}</b>${m.from && v.kind !== "interactive" ? `<span class="vz-from">${esc(m.from)}</span>` : v.kind === "interactive" && m.from ? `<span class="vz-from">${esc(m.from)}</span>` : ""}${m.what ? `<span class="sub vz-what">${esc(m.what)}</span>` : ""}<span class="vz-rev">${REVIEW[v.review] || ""}</span></a>`; };
+const card = (v) => { const m = cardMeta(v); return `<a class="vz-card panel glass vz-${v.kind}" href="${esc(v.href)}">${v.still ? `<img src="${esc(v.still)}" alt="" loading="lazy">` : `${previewHtml(v) || `<span class="vz-ico" aria-hidden="true"><small>${esc((m.from.split(" · ")[1] || KIND[v.kind]))}</small></span>`}`}<span class="tl-k">${KIND[v.kind]}</span><b>${esc(v.title)}</b>${m.from && v.kind !== "interactive" ? `<span class="vz-from">${esc(m.from)}</span>` : v.kind === "interactive" && m.from ? `<span class="vz-from">${esc(m.from)}</span>` : ""}${m.what ? `<span class="sub vz-what">${esc(m.what)}</span>` : ""}<span class="vz-rev">${REVIEW[v.review] || ""}</span></a>`; };

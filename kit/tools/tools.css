@@ -835,3 +835,11 @@
 .deck-head.tl-headrow { flex-wrap: nowrap; justify-content: flex-start; align-items: center; }
 .deck-head.tl-headrow > div:not(.tl-hico) { flex: 1 1 0; min-width: 0; }
 :root[data-a-focus="on"] :is(.tl-hico, .tl-gico, .tl-mico, .vz-ico .g3d) { display: none !important; }
+
+/* Visualise cards: the diagram that foreshadows a simulation, on a paper-white plate so it reads in either theme */
+.vz-prev { display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: 12px; background: #fff; border: 1px solid var(--tl-edge, var(--line)); overflow: hidden; position: relative; }
+.vz-prev img, .vz-prev svg { width: 100%; height: 100%; object-fit: contain; display: block; padding: 6px; box-sizing: border-box; }
+.vz-prev-d small { position: absolute; left: 6px; right: 6px; bottom: 6px; padding: 2px 7px; border-radius: 8px; background: rgba(17, 24, 39, .86); color: #fff; font-size: 11px; font-weight: 600; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vz-prev-t svg { padding: 14px; }
+.vz-ico { place-content: end start; padding: 10px; }
+.vz-prev img { background: #fff; }
