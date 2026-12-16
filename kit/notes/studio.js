@@ -52,7 +52,7 @@ function normalise(raw) {
     .replace(/-\n(?=[a-z])/g, "")
     .replace(/[•▪◦●·]\s*/g, "\n- ")
     .replace(/\bw\/o\b/gi, "without").replace(/\bw\/\s*/gi, "with ").replace(/\bb\/c\b/gi, "because")
-    .replace(/\s\+\s/g, " and ").replace(/\s&\s/g, " and ").replace(/\be\.g\.?/gi, "for example").replace(/\bi\.e\.?/gi, "that is")
+    .replace(/^(?![^\n]*(?:->|→|=|⇌))([^\n]*)$/gm, (l) => l.replace(/\s\+\s/g, " and ")).replace(/\s&\s/g, " and ").replace(/\be\.g\.?/gi, "for example").replace(/\bi\.e\.?/gi, "that is")
     .replace(/\bin 1\b/g, "in one").replace(/\ball 4\b/g, "all four").replace(/\bvs\.?\b/gi, "versus")
     .replace(/([!?])\1+/g, "$1").replace(/[ \t]+/g, " ")
     .split("\n").map((l) => l.replace(/^\s*[-*–>]+\s*/, "").replace(/^\(?\d{1,2}[.)]\s+/, "").trim()).filter(Boolean);
@@ -63,6 +63,9 @@ function findDate(text) {
   const re = new RegExp(`\\b(?:on |by |due |this )?(?:(\\d{1,2})(?:st|nd|rd|th)? (${MONTHS.join("|")})|(${WEEKDAYS.join("|")}))\\b`, "i");
   const m = text.match(re);
   if (!m) return null;
+  // "28 June 1914" is history, not something to put in a calendar: it stays a fact in the notes
+  const yr = text.slice(m.index + m[0].length).match(/^,?\s*(\d{4})\b/);
+  if (yr && +yr[1] < ctx.today.getFullYear()) return null;
   let when;
   if (m[1]) {
     when = new Date(ctx.today.getFullYear(), MONTHS.indexOf(m[2].toLowerCase()), +m[1]);
@@ -88,6 +91,13 @@ function isDefinition(term, verb, article, rest) {
   return !(PARTICIPLE.has(first) || ADVERB.has(first) || /(ed|ly)$/.test(first) || (/ing$/.test(first) && !/(thing|string|spring|meaning|building|feeling)$/.test(first)));
 }
 
+// A definition starts lower-case ("Systole: Phase when…" reads "phase when…") unless it opens with a name: a capitalised
+// pair ("Triple Entente"), a place, nationality, month or day, or a word the notes capitalise in the middle of a sentence.
+const NAMES = new RegExp(`^(?:${["january", "february", "march", "april", "june", "july", "august", "september", "october", "november", "december", ...WEEKDAYS,
+  "britain", "british", "england", "english", "scotland", "scottish", "wales", "welsh", "ireland", "irish", "france", "french", "germany", "german", "russia", "russian", "spain", "spanish", "italy", "italian", "america", "american", "united", "europe", "european", "africa", "african", "asia", "asian", "china", "chinese", "japan", "japanese", "india", "indian", "serbia", "serbian", "austria", "austrian", "hungary", "bosnia", "poland", "polish", "greece", "greek", "rome", "roman", "egypt", "egyptian", "london", "paris", "berlin", "christian", "muslim", "jewish", "catholic", "protestant", "victorian", "tudor", "norman", "saxon", "viking", "nazi", "soviet"].join("|")})\\b`, "i");
+let midCaps = new Set();
+const keepsCapital = (def) => /^[A-Z]{2}/.test(def) || (/^[A-Z]/.test(def) && (/^[A-Z][a-z]+\s+[A-Z]/.test(def) || NAMES.test(def) || midCaps.has(def.split(/\W/)[0])));
+
 function readFact(p, abbr) {
   p = strip(p);
   if (p.split(" ").length < 2) return null;
@@ -106,7 +116,7 @@ function readFact(p, abbr) {
   if (ab) abbr[term.toLowerCase()] = ab;
   // "heart rate (HR)" inside a definition: remember the abbreviation, keep the words
   def = strip(def.replace(/([A-Za-z][A-Za-z ]{1,40}?)\s*\(([A-Z][A-Za-z0-9]{0,5})\)/g, (_, t, a) => { abbr[strip(t).toLowerCase().split(/\b(?:by|of|and|the|with)\b/).pop().trim()] = a; return t; }));
-  def = /^[A-Z]{2}/.test(def) ? def : def[0].toLowerCase() + def.slice(1);
+  def = keepsCapital(def) ? def : def[0].toLowerCase() + def.slice(1);
   const text = kind === "cause" ? `${term}${ab ? ` (${ab})` : ""} is ${def}.` : kind === "eq" ? `${term} equals ${def}.` : `${term}${ab ? ` (${ab})` : ""}: ${def}.`;
   return { term, ab, def, kind, text };
 }
@@ -140,6 +150,9 @@ function clozeKey(text, added, known) {
   const body = text.slice(added);
   const list = body.match(/\b(?:include|includes|including|such as|are|:)\s+[^.]*,[^.]*?(?:,|\band)\s+([A-Za-z][\w-]*(?: [A-Za-z][\w-]*)?)\.?$/i);
   if (list && !STOP.has(list[1].toLowerCase())) return list[1];
+  // a year is what a history or politics card is really asking for
+  const year = body.match(/\b(1[0-9]{3}|20[0-2][0-9])\b/);
+  if (year) return year[1];
   let best = null;
   for (const m of body.matchAll(/[A-Za-z][A-Za-z0-9-]*[A-Za-z0-9]/g)) {
     const w = m[0], lw = w.toLowerCase(), i = m.index, before = body.slice(0, i);
@@ -156,26 +169,44 @@ function clozeKey(text, added, known) {
     if (VERBISH.test(w) || PARTICIPLE.has(lw) || /(ed|ing)$/.test(lw) && !known.has(lw)) s -= 4;
     if (GENERIC.has(lw.replace(/s$/, ""))) s -= 3;
     if (i === 0) s -= 1;
-    if (!best || s > best.s) best = { w, s };
+    if (!best || s > best.s) best = { w, s, i };
   }
   if (!best || best.s <= 0) return null;
+  // a name is hidden whole: "Gavrilo Princip", not just "Gavrilo"
+  if (/^[A-Z]/.test(best.w) && best.i > 0) {
+    for (const m of body.matchAll(/[A-Z][\w-]*(?:\s+[A-Z][\w-]*)+/g)) if (best.i >= m.index && best.i < m.index + m[0].length && m.index > 0 && body[m.index - 1] !== "(") return m[0];
+  }
   // a short term in brackets is hidden whole: "(mirror image rule)", not just "mirror"
   const paren = body.match(new RegExp(`\\((${best.w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?: [A-Za-z][\\w-]*){0,2})\\)`));
   return paren && !/\sv\s/.test(paren[1]) ? paren[1] : best.w;
 }
 
+// Sentences end at . ! ? but not at "esp.", "approx.", "etc." or "Dr.": those are held back while the line is split
+const ABBREV = /\b(esp|approx|etc|dr|mr|mrs|ms|prof|st|fig|figs|eq|no|cf|ca|inc|ltd|est|resp|incl|avg|max|min|vol|ch|pp|ref)\.(?=\s)/gi;
+const splitClauses = (line) => line.replace(ABBREV, "$1\u0001").split(/(?<=[.!?])\s+|!\s*/).map((c) => c.replace(/\u0001/g, "."));
+
+// A heading is a short line on its own, with no sentence punctuation, that sits above the lines it names
+const isHeading = (line, next) => line.split(" ").length <= 6 && !/[.!?;,]\s*$/.test(line) && !/\b(is|are|was|were|has|have|equals?|means)\b/i.test(line) && !!next && (next.split(" ").length > 3 || /[:=]/.test(next));
+
 function analyse(raw) {
-  const lines = normalise(raw);
+  // blank lines between paragraphs are kept as section breaks: each line remembers its paragraph
+  const blocks = String(raw).replace(/\r/g, "").split(/\n\s*\n+/), lineBlock = [];
+  const lines = blocks.flatMap((b, bi) => normalise(b).map((l) => { lineBlock.push(bi); return l; }));
+  midCaps = new Set(lines.flatMap((l) => [...l.matchAll(/(?<=[a-z,;(]\s)[A-Z][a-z]{2,}/g)].map((m) => m[0])));
   let title = "My notes";
   if (lines.length && lines[0].split(" ").length <= 8 && !/[=:]| is | are /.test(lines[0])) {
+    lineBlock.shift();
     title = strip(lines.shift().split(/\s[-–]\s|:/)[0].replace(/\b(lecture|lec|week|wk)\s*\d+\b|\bnotes?\b/gi, ""))
       .replace(/\b[A-Z]{3,}\b/g, (w) => w[0] + w.slice(1).toLowerCase());
     title = cap(title.split(" ").map((w, i) => (i && /^[A-Z][a-z]+$/.test(w) ? w.toLowerCase() : w)).join(" ")) || "My notes";
   }
   const facts = [], dates = [], abbr = {};
   let subject = null;   // what "it" or "they" in the next sentence refers to
-  for (const line of lines) {
-    for (let clause of line.split(/(?<=[.!?])\s+|!\s*/)) {
+  let heading = null, headBlock = -1;   // the notes' own heading the next facts sit under
+  for (const [li, line] of lines.entries()) {
+    const block = lineBlock[li];
+    if (block !== headBlock) { heading = null; headBlock = block; }
+    for (let clause of splitClauses(line)) {
       clause = strip(clause);
       if (!clause) continue;
       const d = findDate(clause);
@@ -190,7 +221,7 @@ function analyse(raw) {
       const head = clause.match(/^([A-Za-z ]{2,20}):\s*(.+=.+,.+=.+)$/);
       const pieces = head ? head[2].split(/,\s*/) : (clause.match(/=/g) || []).length > 1 ? clause.split(/,\s*/) : [clause];
       if (pieces.length > 1) {
-        for (const p of pieces) { const f = readFact(p, abbr); if (f) { f.src = strip(p); facts.push(f); } }
+        for (const p of pieces) { const f = readFact(p, abbr); if (f) { f.src = strip(p); f.block = block; f.head = heading; facts.push(f); } }
         subject = null;
         continue;
       }
@@ -199,7 +230,10 @@ function analyse(raw) {
       if (!f) { subject = null; continue; }   // a one-word heading
       // a loose fragment of a few words ("Respiration", "2 stages") is a heading: it starts a new context, so "it" in
       // the next sentence mustn't borrow the subject from before it
-      if (!f.term && !r.added && clause.split(" ").length < 4) { subject = null; continue; }
+      if (!f.term && !r.added && clause.split(" ").length < 4) { subject = null; if (isHeading(line, lines[li + 1])) heading = cap(clause.replace(/[.:]+$/, "")); continue; }
+      // a longer line with no full stop and no verb in it ("Causes of WW1") is a heading too
+      if (!f.term && !r.added && isHeading(line, lines[li + 1])) { subject = null; heading = cap(clause.replace(/[.:]+$/, "")); continue; }
+      f.block = block; f.head = heading;
       f.src = clause;          // the notes' own words, for checking the card against them
       f.added = r.added;       // how many characters at the start came from the sentence before
       f.vague = r.vague;       // starts with "it" or a verb, and there's nothing to say what it is
@@ -221,7 +255,22 @@ function analyse(raw) {
   termed.forEach((f) => new Set(words(`${f.term} ${f.def}`)).forEach((w) => { df[w] = (df[w] || 0) + 1; }));
   const idf = (w) => (df[w] / termed.length > 0.34 ? 0 : Math.log(1 + termed.length / df[w]));
   const groups = [];
-  for (const f of termed) {
+  // sections: each fact sits under the notes' own heading, or else in its paragraph. Two or more sections make topics.
+  const secKey = (f) => f.head || `¶${f.block}`;
+  const keys = new Set(facts.map(secKey));
+  const bySection = keys.size >= 2 && keys.size <= 10;
+  if (bySection) {
+    const nameOf = {};
+    for (const f of facts) { const k = secKey(f); if (!(k in nameOf)) nameOf[k] = f.head || f.term || subjectOf(f.text) || null; }
+    for (const f of facts) f.sec = nameOf[secKey(f)];
+    for (const f of termed) {
+      const key = f.sec || "Key terms";
+      let g = groups.find((x) => x.name === key);
+      if (!g) groups.push((g = { facts: [], bag: new Set(), terms: new Set(), name: key }));
+      g.facts.push(f);
+    }
+  }
+  for (const f of bySection ? [] : termed) {
     const tw = new Set(words(f.term)), bag = new Set(words(`${f.term} ${f.def}`));
     let best = null, score = 0;
     for (const g of groups) {
@@ -232,7 +281,7 @@ function analyse(raw) {
     else groups.push({ facts: [f], bag, terms: tw });
   }
   // fold singletons into their closest group when there are too many groups
-  while (groups.length > 5) {
+  while (!bySection && groups.length > 5) {
     const i = groups.findIndex((g) => g.facts.length === 1);
     if (i < 0) break;
     const [single] = groups.splice(i, 1);
@@ -242,7 +291,7 @@ function analyse(raw) {
   }
   // lots of unrelated one-fact groups read better as a single "Key terms" group
   const singles = groups.filter((g) => g.facts.length === 1);
-  if (singles.length >= 3) {
+  if (!bySection && singles.length >= 3) {
     const merged = { facts: singles.flatMap((g) => g.facts), bag: new Set(), terms: new Set(), name: "Key terms" };
     groups.splice(0, groups.length, ...groups.filter((g) => g.facts.length > 1), merged);
   }
@@ -691,11 +740,16 @@ export function browserPack(text, title = "My notes", today = new Date()) {
     name: g.label, theme: g.theme, mnemonic: g.facts.length > 1 ? g.acronym : null,
     facts: g.facts.map(fact),
   }));
-  const loose = a.facts.filter((f) => !f.term && f.card);
-  if (loose.length) topics.push({ name: "Other points", theme: "Other", mnemonic: null, questions: [], facts: loose.map(fact) });
+  // facts with no term of their own (a sentence with a gap to fill) join the topic of the heading or paragraph they sit in
+  for (const f of a.facts.filter((x) => !x.term && x.card)) {
+    const name = f.sec || "Other points";
+    let t = topics.find((x) => x.name === name);
+    if (!t) topics.push((t = { name, theme: name === "Other points" ? "Other" : name, mnemonic: null, questions: [], facts: [] }));
+    t.facts.push(fact(f));
+  }
   return {
     title: a.title === "My notes" ? title : a.title,
-    summary: `${a.facts.length} facts in ${a.groups.length} topics.`,
+    summary: `${a.facts.length} ${a.facts.length === 1 ? "fact" : "facts"} in ${topics.length} ${topics.length === 1 ? "topic" : "topics"}.`,
     topics, equations: a.equations.map((e) => ({ symbolic: e, spoken: e })),
     dates: a.dates.map((d) => ({ what: d.what, date: localDay(d.when), kind: /exam|quiz|test/i.test(d.what) ? "exam" : "deadline" })),
     unclear: [],
