@@ -64,12 +64,13 @@ function lineOf(f) {
 }
 
 async function editor(view, ctx, d) {
-  view.innerHTML = `<div class="tl tl-wide">${backLink()}${fromBanner(d.from)}
+  view.innerHTML = `<div class="tl tl-wide tl-cc">${backLink()}${fromBanner(d.from)}
     <div class="tl-mhead"><input class="tl-title" value="${esc(d.title)}" aria-label="Deck title">
       <div class="tl-bar"><span class="tl-seg" role="radiogroup" aria-label="How to review">${["card", "inline"].map((s) => `<button type="button" role="radio" aria-checked="${d.style === s}" data-style="${s}">${s === "card" ? "Card" : "Inline"}</button>`).join("")}</span>
         <a class="btn btn-primary lg btn-sm" href="#/tools/cards/${esc(d.id)}/review"><span>Review</span></a>
         <button type="button" class="btn btn-ghost lg btn-sm" data-act="delete"><span>Delete</span></button></div></div>
-    <div class="tl-split tl-cards">
+    <div class="tl-mtab" role="tablist" aria-label="Write or check your cards"><button type="button" role="tab" aria-selected="true" data-pane-tab="write">Write</button><button type="button" role="tab" aria-selected="false" data-pane-tab="cards">Cards <span class="tl-mtab-n">0</span></button></div>
+    <div class="tl-split tl-cards" data-show="write">
       <div class="tl-edit panel glass">
         <div class="tl-tools2">
           <div class="tl-tg"><span class="tl-tgl">Write</span><button type="button" class="tl-mini" data-act="cloze" title="Make the selected words a cloze gap (Ctrl+Shift+C)">{{ }} Cloze</button>
@@ -82,6 +83,11 @@ async function editor(view, ctx, d) {
           <div class="tl-tg"><span class="tl-tgl">Take out</span><button type="button" class="tl-mini" data-act="copy" title="Copy the deck's text">Copy</button>
             <button type="button" class="tl-mini" data-act="anki" title="Download the cards as a CSV that Anki imports">Anki (.csv)</button></div></div>
         <div class="tl-photo" hidden></div>
+        <form class="tl-quick" aria-label="Add one card">
+          <div class="tl-quick-row"><input type="text" name="front" placeholder="Front: a question or term" aria-label="Front of the card" autocomplete="off" enterkeyhint="next"><input type="text" name="back" placeholder="Back: the answer" aria-label="Back of the card" autocomplete="off" enterkeyhint="done"></div>
+          <div class="tl-quick-row"><label class="tl-both"><input type="checkbox" name="both"> Both ways</label><button type="submit" class="btn btn-primary lg btn-sm"><span>Add card</span></button></div>
+          <div class="tl-keysrow" role="group" aria-label="Insert a symbol into your notes"><span class="tl-tgl">Insert</span>${[[" >> ", ">>"], [" :: ", "::"], [" <> ", "<>"], ["{{}}", "{{ }}"], [" >>>\n  ", ">>>"]].map(([v, l]) => `<button type="button" class="tl-key" data-ins="${esc(v)}">${esc(l)}</button>`).join("")}</div>
+        </form>
         <textarea class="tl-text" spellcheck="true" aria-label="Your notes and cards">${esc(d.text)}</textarea>
         <p class="tl-syntax">${HELP.map(([k, v]) => `<span><code>${esc(k)}</code> ${esc(v)}</span>`).join("")}</p>
         <div class="tl-sugg" hidden></div><div class="tl-lessons" hidden></div>
@@ -107,6 +113,7 @@ async function editor(view, ctx, d) {
     lint.hidden = !issues.length;
     lint.innerHTML = issues.length ? `<b>${fmt(issues.length, "line needs", "lines need")} a look</b><ul>${issues.map((x) => `<li><button type="button" class="tl-mini" data-goto="${x.line}">Line ${x.line}</button><span>${esc(x.msg)}</span></li>`).join("")}</ul>` : "";
     const now = Date.now(), st = deckStats(cards, sch, now, recallNow), TYPE = { basic: "Card", reverse: "Reverse", concept: "Concept", cloze: "Cloze", multi: "Multi-line" };
+    view.querySelector(".tl-mtab-n").textContent = cards.length;
     health.hidden = !cards.length;
     health.innerHTML = cards.length ? [["New", st.fresh, "new"], ["Learning", st.learning, "learning"], ["Mature", st.mature, "mature"], ["Due now", st.due, "due"], ["Needs work", st.leeches, "leech"]].map(([l, n, k]) => `<span class="tl-hs tl-hs-${k}${n ? "" : " zero"}"><b>${n}</b>${l}</span>`).join("") + (st.retention != null ? `<span class="tl-hs tl-hs-ret" title="The average chance you'd recall the cards you've already learned, right now"><b>${st.retention}%</b>Remembered</span>` : "") : "";
     list.innerHTML = cards.map((c) => {
@@ -192,6 +199,24 @@ async function editor(view, ctx, d) {
     }
   });
   view.querySelector('[data-act="delete"]').addEventListener("click", async () => { if (await confirmDestructive({ title: `Delete "${d.title}"?`, body: "The deck and its review history go for good.", confirm: "Delete the deck" })) { deleteDeck(d.id); location.hash = "#/tools"; } });
+  // one card at a time without typing the symbols (they are awkward on a phone keyboard), and symbol keys for the notes box
+  const quick = view.querySelector(".tl-quick");
+  quick.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const f = quick.front.value.trim(), b = quick.back.value.trim();
+    if (!f || !b) { ctx.toast?.("Fill in both the front and the back."); (f ? quick.back : quick.front).focus(); return; }
+    ta.value = `${ta.value.replace(/\s*$/, "")}\n${f} ${quick.both.checked ? "<>" : ">>"} ${b}\n`; save();
+    quick.front.value = quick.back.value = ""; quick.front.focus(); ctx.toast?.("Card added.");
+  });
+  quick.addEventListener("click", (e) => {
+    const k = e.target.closest("[data-ins]"); if (!k) return;
+    const v = k.dataset.ins, a = ta.selectionStart; insert(v); if (v === "{{}}") ta.selectionStart = ta.selectionEnd = a + 2;
+  });
+  const split = view.querySelector(".tl-cards");
+  view.querySelector(".tl-mtab").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-pane-tab]"); if (!b) return;
+    split.dataset.show = b.dataset.paneTab; view.querySelectorAll("[data-pane-tab]").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+  });
   paint();
 }
 
@@ -277,7 +302,7 @@ async function review(view, ctx, d) {
   const next = () => {
     const c = queue.shift(); cur = c || null; if (!c) return finish();
     const slip = isLeech(sch[c.id]), canType = typing && c.type !== "cloze";
-    view.innerHTML = `<div class="tl tl-review">${top()}
+    view.innerHTML = `<div class="tl tl-review tl-cc">${top()}
       <div class="tl-card" role="button" tabindex="0" aria-live="polite" aria-label="Card: activate to reveal the answer"><div class="tl-c2h"><span class="tl-type">${TYPE[c.type]}</span><span class="tl-c2d">${esc(d.title)}</span></div>
         <span class="tl-face tl-front">${cardHtml(c.front, src)}<small>${canType ? "Type your answer below" : isTouch() ? "Tap the card to reveal the answer" : "Tap or press Space to reveal · H for a hint · 1–4 to rate"}</small></span>
         <p class="tl-hintline" hidden></p>
