@@ -81,10 +81,11 @@ async function app(b, opts = { viewport: { width: 1440, height: 950 } }) {
     await pg.locator(".tl-text").fill(await pg.evaluate(async () => (await import("/kit/notes/studio.js")).SAMPLE));
     for (const v of ["chant", "sheet"]) await pg.locator(`.tl-outs input[value=${v}]`).check({ force: true });
     await pg.locator('[data-act="go"]').click(); await pg.waitForTimeout(2500);
-    check(await pg.locator('[data-out="map"] .me-tpc').count() >= 10, "converter: a mind map");
+    const tab = async (re) => { await pg.locator(".tl-out button", { hasText: re }).first().click(); await pg.waitForTimeout(1200); };   // each output is on its own tab
+    await tab(/^Mind map/); check(await pg.locator('[data-out="map"] .me-tpc').count() >= 10, "converter: a mind map");
     check(await pg.locator('[data-out="cards"] .tl-pv').count() >= 5, "converter: flashcards");
-    check(await pg.locator(".tl-chant li").count() >= 10 && await pg.locator('[data-out="chant"] [data-play]').count() === 1, "converter: a chant with a voice player");
-    check(await pg.locator(".tl-stile").count() >= 3 && await pg.locator(".tl-stile .gd").count() >= 1, "converter: a cheatsheet of glass tiles, with diagrams");
+    await tab(/^Chant/); check(await pg.locator(".tl-chant li").count() >= 10 && await pg.locator('[data-out="chant"] [data-play]').count() === 1, "converter: a chant with a voice player");
+    await tab(/^Cheatsheet/); check(await pg.locator(".tl-stile").count() >= 3 && await pg.locator(".tl-stile .gd").count() >= 1, "converter: a cheatsheet of glass tiles, with diagrams");
     check(!errs.length, `Tools: no page errors ${errs.join("; ")}`);
     await ctx.close();
   }
