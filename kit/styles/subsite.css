@@ -321,3 +321,18 @@ body.map-embedded .aurora { display: none; }
 .aud-pro li { margin-bottom: 6px; }
 .aud-pro .aud-small { color: var(--mute); font-size: 14px; margin: 0; }
 .aud-pro a { color: var(--fg); }
+
+/* ---------- a subject site's home on a phone (December 2026): half the scrolling ----------
+   The steps are a row you swipe; topics and features two to a row with their words kept short; the day in a 2 x 2. */
+@media (max-width: 640px) {
+  :root:not(#gl) .sm-steps { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: -16px; padding: 2px 16px 12px; scroll-padding-inline: 16px; }
+  :root:not(#gl) .sm-steps::-webkit-scrollbar { display: none; }
+  :root:not(#gl) .sm-steps > li { flex: 0 0 80%; scroll-snap-align: start; }
+  :root:not(#gl) .sm-topics, :root:not(#gl) .sm-features { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  :root:not(#gl) .sm-topic, :root:not(#gl) .sm-feature { padding: 12px; min-height: 0; }
+  :root:not(#gl) :is(.sm-topic, .sm-feature) :is(h3, b) { font-size: 15px; line-height: 1.2; }
+  :root:not(#gl) :is(.sm-topic, .sm-feature) p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: 4px; font-size: 13px; line-height: 1.35; }
+  :root:not(#gl) :is(.sm-topic, .sm-feature) :is(img, svg, .g3d, [class*="ic"]):not(svg *) { max-width: 36px; max-height: 36px; }
+  :root:not(#gl) .sm-day { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; }
+  :root:not(#gl) .sm-sec { padding-top: 36px; }
+}

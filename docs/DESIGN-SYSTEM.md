@@ -138,6 +138,8 @@ white, white on black), with a glint that runs round it, still when motion is re
   header's **Subjects** opens every subject (read from the Subjects page) with its course beside it, a fold-out in
   the phone menu, so any subject is one click from any page. Headings are 700 / 650 / 630 (a course's titles 650).
   Topic pages show real superscripts in formulas (aᵐ⁺ⁿ, not am+n).
+  A subject site's home on a phone: steps you swipe, topics and features two to a row, the day in a 2 x 2
+  (end of `kit/styles/subsite.css`). Course banners on subject-site homes are one or two lines.
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are
