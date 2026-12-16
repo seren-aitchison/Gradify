@@ -1020,3 +1020,21 @@ body.ds { font-family: var(--ds-font-text); }
 :root:not(#gl) .start-card.primary span:last-child { color: color-mix(in srgb, var(--calm-on-solid) 82%, transparent); }
 :root:not(#gl) .start-card.primary:active { transform: translateY(4px); box-shadow: none; }
 @media (prefers-reduced-motion: reduce) { :root:not(#gl) :is(.dt-btn, .start-card.primary):active { transform: none; } }
+
+/* ---------- more contrast, December 2026 (owner: "much more contrast"): grey text darker, hairlines firmer ----------
+   Pages that set their own tones on an element (the dark-on-light art, the course's reading mode) keep them: these
+   are only the page-wide defaults. High contrast mode still wins (it sets them to the text colour). */
+:root:not([data-theme="dark"]):not([data-a-contrast="high"]) {
+  --mute: #3e3e52;     /* 10:1 on white */
+  --faint: #55556a;    /* 7.4:1 */
+  --line: rgba(22, 22, 48, .14);
+  --line-strong: rgba(22, 22, 48, .3);
+}
+:root[data-theme="dark"]:not([data-a-contrast="high"]) {
+  --mute: #c2c2cc;
+  --faint: #a2a2ae;
+  --line: rgba(255, 255, 255, .15);
+  --line-strong: rgba(255, 255, 255, .32);
+}
+:root:not([data-theme="dark"]):not([data-a-contrast="high"]) { --g-sub: #3a3a52; --g-edge: rgba(22, 22, 48, .14); --ds-fg-2: #4a4a52; --ds-line: #b9b9c2; }
+:root[data-theme="dark"]:not([data-a-contrast="high"]) { --g-edge: rgba(255, 255, 255, .14); --ds-fg-2: #c0c0c6; --ds-line: #56565c; }

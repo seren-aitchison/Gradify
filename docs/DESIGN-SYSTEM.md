@@ -103,6 +103,16 @@ white, white on black), with a glint that runs round it, still when motion is re
   Every subject site's course tabs and lesson filters mark the open one with the accent tint, like the app's sidebar;
   the last solid-ink buttons (Your Year's board, the welcome's upload tile) are the indigo on its ledge. Homepage rules
   are at the end of `assets/styles.css` (lifted with `:not(#gl)`, since older rules there carry an id).
+- *Third pass: contrast, colour, short words.* Grey text and hairlines are firmer site-wide (`--mute`, `--faint`,
+  `--line`, `--line-strong`, `--g-sub`, `--g-edge`, `--ds-fg-2`, `--ds-line`, at the end of `kit/styles/base.css`).
+  Course pages (end of `kit/styles/course.css`): every sheet has a 2px edge and a ledge (`--cs-edge`, `--cs-ledge`);
+  the home hero is white with the subject's colour on the drawing's disc and the words kept clear of it; level, daily
+  goal and 14 days are three chunky tiles, the 14-day strip under its number; Up next cards are bright with dark
+  words, their arrows outside them; the subject's note is one line that opens in full; Revise tiles each have a
+  colour. Headings and blurbs are a few words: say it in one short line or leave it out.
+- *Nothing sits on text.* Floating buttons keep a right-hand gutter from 720px up (`kit/styles/ui.css`); on phones the
+  quick-tools button stays off course pages, which have their own dock. The page ribbons (`kit/ui/motifs.js`) count a
+  card as a box only if its background is close to solid (`alphaOf`, `solidImage`).
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are
