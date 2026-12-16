@@ -23,7 +23,7 @@ const loadDiagrams = () => (diagramsP ||= fetch(new URL("../visuals/diagrams.jso
 /** What a card with no still shows: the lesson diagram on the same idea, else a topic picture, else a sketch, else nothing. */
 export function previewHtml(v) {
   const row = diagramFor(v, DIAGRAMS);
-  if (row) return `<span class="vz-prev vz-prev-d"><img src="${esc(new URL(`../diagrams/svg/${row[0]}.wide.svg`, here).href)}" alt="" loading="lazy"><small>Diagram: ${esc(row[1])}</small></span>`;
+  if (row) return `<span class="vz-prev vz-prev-d"><img src="${esc(new URL(`../diagrams/svg/${row[0]}.wide.svg`, here).href)}" alt="" loading="lazy"></span>`;
   const key = topicKeyFor(v, topicArtScores), art = key ? topicArt(key) : sketchFor(v);
   return art ? `<span class="vz-prev vz-prev-t" aria-hidden="true">${art}</span>` : "";
 }
