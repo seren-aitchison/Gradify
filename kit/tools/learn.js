@@ -8,11 +8,11 @@
 import { mountPicker } from "./pick.js";
 import { catalogue, unitMaterial, loadUnit, fromLesson, shuffle, termQuestions, plain } from "./material.js";
 import { speak, wait, stop, canSpeak, voicePicker } from "./voice.js";
-import { backLink, esc, useTool } from "./tools.js";
+import { backLink, esc, useTool, toolIcon } from "./tools.js";
 import { loadIndex } from "./search.js";
 import { toast } from "../ui/feedback.js";
 
-const head = (kicker, title, line) => `${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">${esc(kicker)}</span><h1>${esc(title)}</h1><p class="sub">${line}</p></div></div>`;
+const head = (kicker, title, line) => `${backLink()}<div class="deck-head tl-headrow">${toolIcon(title, 72)}<div><span class="kicker lo-kicker">${esc(kicker)}</span><h1>${esc(title)}</h1><p class="sub">${line}</p></div></div>`;
 const words = (s, n) => { const w = plain(s).split(" "); return w.length <= n ? w.join(" ") : `${w.slice(0, n).join(" ")}…`; };
 const download = (name, blob) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); };
 /** Add question/answer pairs to a saved deck of that name (no repeats), as flashcards. Returns how many were new. */

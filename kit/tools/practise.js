@@ -7,12 +7,12 @@
 import { mountPicker } from "./pick.js";
 import { catalogue, sampleMaterial, fromDeck, shuffle, termQuestions, plain } from "./material.js";
 import { decks, saveDeck, uid } from "./store.js";
-import { backLink, esc, useTool } from "./tools.js";
+import { backLink, esc, useTool, toolIcon } from "./tools.js";
 import { access, plusPanelHtml } from "../data/plan.js";
 import { createContext, takeContext, fromBanner } from "../ui/create.js";
 import { flowSignal } from "../ui/workflow.js";
 
-const head = (kicker, title, line) => `${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">${esc(kicker)}</span><h1>${esc(title)}</h1><p class="sub">${line}</p></div></div>`;
+const head = (kicker, title, line) => `${backLink()}<div class="deck-head tl-headrow">${toolIcon(title, 72)}<div><span class="kicker lo-kicker">${esc(kicker)}</span><h1>${esc(title)}</h1><p class="sub">${line}</p></div></div>`;
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* fine */ } };
 const xp = (ctx, kind, n, detail) => ctx.store.logActivity?.({ kind, xp: Math.max(0, Math.min(200, Math.round(n))), detail }).catch(() => {});

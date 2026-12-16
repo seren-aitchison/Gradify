@@ -4,7 +4,7 @@
 // ChromeOS: navigator.createHandwritingRecognizer, which reads the strokes), and otherwise Tesseract OCR
 // (tesseract.js, loaded on first use), which reads the picture. Nothing is sent to Gradify.
 import { savePage, saveDeck } from "./store.js";
-import { backLink, esc, useTool } from "./tools.js";
+import { backLink, esc, useTool, toolIcon } from "./tools.js";
 
 const TESSERACT = "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js";
 let tessP = null;
@@ -35,7 +35,7 @@ export function otsu(hist) {
 
 export async function renderHandwriting(view, ctx) {
   const native = "createHandwritingRecognizer" in navigator;
-  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">Notes and creation</span><h1>Handwriting to text</h1><p class="sub">Write by hand with your finger, a pen or a stylus, or upload, drop or paste a photo of handwritten notes, and Gradify turns it into text you can search, keep in your Notebook or make into flashcards. It's read on your device. Clear, joined-up-free writing reads best.</p></div></div>
+  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head tl-headrow">${toolIcon("handwriting", 72)}<div><span class="kicker lo-kicker">Notes and creation</span><h1>Handwriting to text</h1><p class="sub">Write by hand with your finger, a pen or a stylus, or upload, drop or paste a photo of handwritten notes, and Gradify turns it into text you can search, keep in your Notebook or make into flashcards. It's read on your device. Clear, joined-up-free writing reads best.</p></div></div>
     <div class="hw panel glass"><div class="tl-bar"><button type="button" class="chip" data-tool="pen" aria-pressed="true">Pen</button><button type="button" class="chip" data-tool="erase" aria-pressed="false">Eraser</button>
       <label class="tl-sel">Size <input type="range" min="2" max="10" value="4" data-size aria-label="Pen size"></label><button type="button" class="btn btn-ghost lg btn-sm" data-undo><span>Undo</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-clear><span>Clear</span></button>
       <label class="btn btn-ghost lg btn-sm hw-up"><span>Upload a photo</span><input type="file" accept="image/*" hidden></label></div>

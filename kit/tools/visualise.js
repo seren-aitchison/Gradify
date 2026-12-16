@@ -9,7 +9,7 @@
 //   #/tools/visualise/molecule/<id>     a molecule
 //   #/tools/visualise/procedural/<id>   a computed visual
 import { findVisuals, correctQuery, kindCounts, cardMeta } from "../visuals/find.js";
-import { backLink, esc } from "./tools.js";
+import { backLink, esc, toolIcon } from "./tools.js";
 
 const here = new URL(".", import.meta.url);
 let indexP = null;
@@ -29,10 +29,10 @@ export async function renderVisualise(view, ctx, [kind, id, extra]) {
   if (kind === "procedural" && id) {
     const { PROCEDURAL, mountProcedural } = await import("../visuals/procedural.js");
     const p = PROCEDURAL.find((x) => x.id === id);
-    view.innerHTML = `<div class="tl">${backLink("#/tools/visualise", "Visualise")}<div class="deck-head"><div><span class="kicker lo-kicker">Computed visual</span><h1>${esc(p?.title || "Visual")}</h1><p class="sub">${esc(p?.sub || "")}</p></div></div><div class="panel glass pv"></div></div>`;
+    view.innerHTML = `<div class="tl">${backLink("#/tools/visualise", "Visualise")}<div class="deck-head tl-headrow">${toolIcon("visualise", 72)}<div><span class="kicker lo-kicker">Computed visual</span><h1>${esc(p?.title || "Visual")}</h1><p class="sub">${esc(p?.sub || "")}</p></div></div><div class="panel glass pv"></div></div>`;
     return mountProcedural(view.querySelector(".pv"), id);
   }
-  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">Learn</span><h1>Visualise</h1><p class="sub">Ask to see any concept. Gradify finds the best checked visual it has: a 3D molecule built from a verified structure and rendered in Blender, a part of one of its 3D models, a course simulation, or a diagram computed from the physics itself. If it hasn't got one, ask for it and it joins the queue to be made, checked and reviewed.</p></div></div>
+  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head tl-headrow">${toolIcon("visualise", 72)}<div><span class="kicker lo-kicker">Learn</span><h1>Visualise</h1><p class="sub">Ask to see any concept. Gradify finds the best checked visual it has: a 3D molecule built from a verified structure and rendered in Blender, a part of one of its 3D models, a course simulation, or a diagram computed from the physics itself. If it hasn't got one, ask for it and it joins the queue to be made, checked and reviewed.</p></div></div>
     <form class="tl-search panel glass vz-form" role="search"><input type="search" placeholder="What do you want to see? caffeine, electric field, the heart…" aria-label="Concept to visualise" autocomplete="off"><button class="btn btn-primary lg btn-sm"><span>Visualise</span></button></form>
     <p class="sub vz-try">Try: ${SUGGEST.map((s) => `<button type="button" class="tl-mini" data-s="${esc(s)}">${esc(s)}</button>`).join(" ")}</p>
     <div class="seg-chips vz-kinds" role="group" aria-label="Kind of visual"></div>
@@ -88,4 +88,22 @@ export async function renderVisualise(view, ctx, [kind, id, extra]) {
     f.outerHTML = `<p><b>Thanks.</b> ${saved ? "Your request is in the queue." : signedIn ? "It's saved on this device for now, and Gradify's queue will pick it up once it's open." : "It's saved on this device; sign in so it reaches Gradify's queue."} New visuals are checked and reviewed before they appear here, so it won't be instant.</p>`;
   });
 }
-const card = (v) => { const m = cardMeta(v); return `<a class="vz-card panel glass vz-${v.kind}" href="${esc(v.href)}">${v.still ? `<img src="${esc(v.still)}" alt="" loading="lazy">` : `<span class="vz-ico" aria-hidden="true"><i>${v.kind === "procedural" ? "∿" : "▶"}</i><small>${esc((m.from.split(" · ")[1] || KIND[v.kind]))}</small></span>`}<span class="tl-k">${KIND[v.kind]}</span><b>${esc(v.title)}</b>${m.from && v.kind !== "interactive" ? `<span class="vz-from">${esc(m.from)}</span>` : v.kind === "interactive" && m.from ? `<span class="vz-from">${esc(m.from)}</span>` : ""}${m.what ? `<span class="sub vz-what">${esc(m.what)}</span>` : ""}<span class="vz-rev">${REVIEW[v.review] || ""}</span></a>`; };
+// which glass symbol suits a visual: the first subject whose words appear in its title or description (names from kit/icons3d/gradify.js)
+const ICON_RULES = [
+  [/heart|cardiac|blood|pulse|ecg/i, "heart"], [/neuron|nerve|brain|cognit|memory|psycholog|illusion|percept|attention|reaction time|conduction/i, "brain"],
+  [/ecolog|food web|population|photosynth|plant|nature|biodivers|evolution|natural selection|drift|gene|dna|inherit/i, "leaf"],
+  [/lens|optic|light|ray|reflect|refract|colour|spectrum|contrast/i, "sun"], [/orbit|planet|gravit|space|star|satellite|solar/i, "orbit"],
+  [/atom|molecul|chemi|reaction|bond|electron|periodic|nuclear/i, "atom"], [/electric|circuit|current|voltage|magnet|charge|field/i, "zap"],
+  [/regression|correlation|statistic|data|probab|distribution|graph|chart/i, "chart column"], [/equation|algebra|calculus|function|trig|sine|cosine|vector|maths?\b|geometry/i, "infinity"],
+  [/heat|energy|temperature|thermo|combust|fire/i, "flame"], [/wave|sound|frequency|oscillat|pendulum|spring/i, "repeat loop"],
+  [/force|motion|projectile|velocity|momentum|speed|kinematic|acceleration/i, "gauge dashboard"], [/market|econom|money|financ|supply|demand|price/i, "trending up"],
+  [/climate|geograph|plate|earth|tectonic|ocean|weather|map/i, "globe"], [/histor|timeline|war|empire/i, "calendar days"], [/law|ethic|right|justice/i, "shield check"],
+  [/language|word|grammar|text|poem|novel/i, "book open"], [/time|clock|period|rate|half-life/i, "clock"],
+];
+/** The words that make the glass-icon picker choose a symbol that fits this visual. */
+export function iconWords(v, m = {}) {
+  const text = `${v.title || ""} ${m.what || ""}`;
+  for (const [re, w] of ICON_RULES) if (re.test(text)) return w;
+  return v.kind === "procedural" ? "chart column" : v.kind === "interactive" ? "puzzle piece" : "atom particle";
+}
+const card = (v) => { const m = cardMeta(v); return `<a class="vz-card panel glass vz-${v.kind}" href="${esc(v.href)}">${v.still ? `<img src="${esc(v.still)}" alt="" loading="lazy">` : `<span class="vz-ico" aria-hidden="true"><span data-g3d="${esc(iconWords(v, m))}" data-g3d-size="68"></span><small>${esc((m.from.split(" · ")[1] || KIND[v.kind]))}</small></span>`}<span class="tl-k">${KIND[v.kind]}</span><b>${esc(v.title)}</b>${m.from && v.kind !== "interactive" ? `<span class="vz-from">${esc(m.from)}</span>` : v.kind === "interactive" && m.from ? `<span class="vz-from">${esc(m.from)}</span>` : ""}${m.what ? `<span class="sub vz-what">${esc(m.what)}</span>` : ""}<span class="vz-rev">${REVIEW[v.review] || ""}</span></a>`; };

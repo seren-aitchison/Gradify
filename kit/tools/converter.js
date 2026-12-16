@@ -1,7 +1,7 @@
 // The notes converter (Tools): notes in any format (typed, pasted, a .txt, .md or PDF file, or a Gradify lesson)
 // into any of: a mind map, flashcards, a chant to say along to (read aloud in the device's own voice, on a beat),
 // and a cheatsheet of Liquid Glass tiles. Built by kit/tools/convert.js from the learner's own words.
-import { useTool, backLink, lessonPicker, factKey, esc } from "./tools.js";
+import { useTool, backLink, lessonPicker, factKey, esc, toolIcon } from "./tools.js";
 import { packOf, mapOf, deckOf, chantOf, chantLines, cheatsheetOf, quizOf, notesMarkdown, ankiCsv } from "./convert.js";
 import { parseDeck, cardHtml } from "./cards.js";
 import { saveDeck, saveMap, uid } from "./store.js";
@@ -27,7 +27,7 @@ let player = null;
 
 export async function renderConverter(view, ctx) {
   view.innerHTML = `<div class="tl tl-wide">${backLink()}
-    <div class="deck-head"><div><span class="kicker lo-kicker">Tools</span><h1>Notes converter</h1><p class="sub">Paste notes in any format, upload a file or pick facts from a lesson, then choose what to make.</p></div></div>
+    <div class="deck-head tl-headrow">${toolIcon("convert", 72)}<div><span class="kicker lo-kicker">Tools</span><h1>Notes converter</h1><p class="sub">Paste notes in any format, upload a file or pick facts from a lesson, then choose what to make.</p></div></div>
     <div class="tl-split tl-conv"><div class="tl-edit panel glass">
       <input class="tl-title" placeholder="Title (optional)" aria-label="Title">
       <textarea class="tl-text" placeholder="Paste your notes: bullet points, headings, 'term: definition' lines, paragraphs or a mix." aria-label="Your notes"></textarea>

@@ -6,7 +6,7 @@
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { packOf, deckOf, mapOf } from "./convert.js";
 import { saveDeck, saveMap } from "./store.js";
-import { backLink, esc, useTool } from "./tools.js";
+import { backLink, esc, useTool, toolIcon } from "./tools.js";
 
 const STOP = new Set("a an the and or but of to in on at by for with from into is are was were be been it its this that these those i you he she we they what which who how why does do did so as if then than there here about just like um uh yeah okay really very can will would could should".split(" "));
 const wordsOf = (s) => (String(s).toLowerCase().match(/[a-z0-9']+/g) || []).filter((w) => w.length > 2 && !STOP.has(w)).map((w) => w.replace(/(ies)$/, "y").replace(/(s|ing|ed)$/, ""));
@@ -97,7 +97,7 @@ async function fetchCaptions(url) {
 }
 
 export async function renderYouTube(view, ctx) {
-  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">Notes and creation</span><h1>YouTube to notes</h1><p class="sub">Paste a YouTube link (or the video's transcript) and Gradify makes notes in chapters, flashcards and a mind map, and you can ask questions about it: every answer comes from what's said in the video, with the moment it's said. YouTube doesn't always let Gradify read a video; when it doesn't, paste the transcript below.</p></div></div>
+  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head tl-headrow">${toolIcon("youtube", 72)}<div><span class="kicker lo-kicker">Notes and creation</span><h1>YouTube to notes</h1><p class="sub">Paste a YouTube link (or the video's transcript) and Gradify makes notes in chapters, flashcards and a mind map, and you can ask questions about it: every answer comes from what's said in the video, with the moment it's said. YouTube doesn't always let Gradify read a video; when it doesn't, paste the transcript below.</p></div></div>
     <form class="tl-search panel glass yt-form"><input type="url" placeholder="https://www.youtube.com/watch?v=…" aria-label="YouTube link" required><button class="btn btn-primary lg btn-sm"><span>Make notes</span></button></form>
     <details class="panel glass yt-paste"><summary>Paste the transcript instead</summary><p class="sub">On YouTube, open the video's description, press <b>Show transcript</b>, select it all and paste it here.</p><textarea rows="6" aria-label="Transcript"></textarea><button type="button" class="btn btn-light lg btn-sm" data-paste><span>Use this transcript</span></button></details>
     <p class="sub yt-msg" aria-live="polite"></p><div class="yt-out"></div></div>`;

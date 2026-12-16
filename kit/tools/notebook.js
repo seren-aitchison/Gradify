@@ -8,7 +8,7 @@
 import { pages, page, savePage, deletePage, deck, saveDeck } from "./store.js";
 import { parseDeck } from "./cards.js";
 import { packOf, deckOf } from "./convert.js";
-import { backLink, esc } from "./tools.js";
+import { backLink, esc, toolIcon } from "./tools.js";
 import { confirmDestructive } from "../ui/overlay.js";
 
 const NOTEBOOK_DECK = "dnotebook";
@@ -105,7 +105,7 @@ export async function renderNotebook(view, ctx, [act, arg]) {
   let cur = act && act !== "new" ? page(act) : null;
   if (act === "new") { cur = savePage({ title: "Untitled", text: TEMPLATES[arg]?.text || "", colour: COLOURS[all.length % COLOURS.length], emoji: "📄" }); location.replace(`#/tools/notebook/${cur.id}`); return; }
   if (!cur && all.length) { location.replace(`#/tools/notebook/${all[0].id}`); return; }
-  view.innerHTML = `<div class="tl tl-wide">${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">Notes and creation</span><h1>Notebook</h1><p class="sub">Your own notes, as linked pages. Type <code>[[</code> a page name <code>]]</code> to link pages. Any line can become a flashcard: write <code>Front &gt;&gt; Back</code> or <code>Term :: Definition</code>, or put the cursor on a line and press <b>Make a card</b>.</p></div></div>
+  view.innerHTML = `<div class="tl tl-wide">${backLink()}<div class="deck-head tl-headrow">${toolIcon("notebook", 72)}<div><span class="kicker lo-kicker">Notes and creation</span><h1>Notebook</h1><p class="sub">Your own notes, as linked pages. Type <code>[[</code> a page name <code>]]</code> to link pages. Any line can become a flashcard: write <code>Front &gt;&gt; Back</code> or <code>Term :: Definition</code>, or put the cursor on a line and press <b>Make a card</b>.</p></div></div>
     <div class="nb">
       <aside class="nb-side panel glass"><input type="search" class="nb-find" placeholder="Search your notebook" aria-label="Search your notebook">
         <div class="nb-new"><select aria-label="Template">${Object.entries(TEMPLATES).map(([k, t]) => `<option value="${k}">${t.name}</option>`).join("")}</select><button type="button" class="btn btn-primary lg btn-sm" data-new><span>+ New page</span></button></div>

@@ -819,3 +819,19 @@
 .pv-out { color: var(--ink, var(--fg)); line-height: 1.55; }
 .pv-out b { font-weight: 700; }
 .pv-cv { border: 1px solid var(--tl-edge, var(--line)); }
+
+/* glass icons across the tools: page heads, goals, things you've made, visual cards */
+.tl-headrow { display: flex; align-items: center; gap: 18px; }
+.tl-headrow > div { min-width: 0; }
+.tl-hico { flex: none; display: inline-flex; align-self: flex-start; margin-top: 2px; }
+.tl-goal { position: relative; }
+.tl-gico, .tl-mico { display: inline-flex; margin-bottom: 4px; }
+.tl-item { align-content: start; }
+.vz-ico { position: relative; }
+.vz-ico > span[data-g3d] { display: inline-flex; }
+.vz-ico small { margin-top: 4px; }
+@media (max-width: 560px) { .tl-headrow { gap: 12px; } .tl-hico { transform: scale(.82); transform-origin: top left; margin-right: -10px; } }
+@media (prefers-reduced-motion: reduce) { .tl-hico .g3d, .tl-gico .g3d, .tl-mico .g3d, .vz-ico .g3d { animation: none; } }
+.deck-head.tl-headrow { flex-wrap: nowrap; justify-content: flex-start; align-items: center; }
+.deck-head.tl-headrow > div:not(.tl-hico) { flex: 1 1 0; min-width: 0; }
+:root[data-a-focus="on"] :is(.tl-hico, .tl-gico, .tl-mico, .vz-ico .g3d) { display: none !important; }

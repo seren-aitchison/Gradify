@@ -18,6 +18,7 @@ export { esc };
 const here = new URL(".", import.meta.url);
 let cssDone = false;
 export function toolsCss() {
+  glassify();
   if (cssDone) return; cssDone = true;
   const l = document.createElement("link"); l.rel = "stylesheet"; l.href = new URL("tools.css", here).href; document.head.append(l);
 }
@@ -27,29 +28,29 @@ export const factKey = (hit, f) => `${hit.c.slug}/${hit.lesson}/${f.id}`;
 const fmt = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
 export const TOOL_LIST = [
-  { id: "search", href: "#/tools/search", name: "Lesson search", g3d: "search find library explore", line: "Find any lesson on Gradify, in every subject, by its title, key terms or headings. Pick the facts you want." },
-  { id: "map", href: "#/tools/map/new", name: "Mind map creator", g3d: "map network branch idea", line: "Build your own mind map: toggle facts on from any lesson, then move, rename and add ideas of your own." },
-  { id: "cards", href: "#/tools/cards/new", name: "Flashcard creator", g3d: "cards layers notebook memory", line: "Type cards with >>, :: and {{cloze}}, add images, and review them with spaced repetition, as cards or inline." },
-  { id: "convert", href: "#/tools/convert", name: "Notes converter", g3d: "sparkles magic transform music", line: "Paste notes in any format and get a mind map, flashcards, a chant to say along to, or a cheatsheet." },
+  { id: "search", href: "#/tools/search", name: "Lesson search", g3d: "search find magnifier", line: "Find any lesson on Gradify, in every subject, by its title, key terms or headings. Pick the facts you want." },
+  { id: "map", href: "#/tools/map/new", name: "Mind map creator", g3d: "map location navigation", line: "Build your own mind map: toggle facts on from any lesson, then move, rename and add ideas of your own." },
+  { id: "cards", href: "#/tools/cards/new", name: "Flashcard creator", g3d: "stack pile pages sheets", line: "Type cards with >>, :: and {{cloze}}, add images, and review them with spaced repetition, as cards or inline." },
+  { id: "convert", href: "#/tools/convert", name: "Notes converter", g3d: "wand wizard magic", line: "Paste notes in any format and get a mind map, flashcards, a chant to say along to, or a cheatsheet." },
   // notes and creation
-  { id: "notebook", group: "create", href: "#/tools/notebook", name: "Notebook", g3d: "notebook feather pages", line: "Linked pages of your own notes, with templates. Any line can become a flashcard." },
-  { id: "handwriting", group: "create", href: "#/tools/handwriting", name: "Handwriting to text", g3d: "pencil write hand", line: "Write by hand on a phone or tablet, or upload a photo, and get searchable text." },
-  { id: "youtube", group: "create", href: "#/tools/youtube", name: "YouTube to notes", g3d: "video play share", line: "Paste a YouTube link: notes in chapters, flashcards, a mind map and a chat about the video." },
+  { id: "notebook", group: "create", href: "#/tools/notebook", name: "Notebook", g3d: "notebook pen notepad", line: "Linked pages of your own notes, with templates. Any line can become a flashcard." },
+  { id: "handwriting", group: "create", href: "#/tools/handwriting", name: "Handwriting to text", g3d: "file txt document pdf", line: "Write by hand on a phone or tablet, or upload a photo, and get searchable text." },
+  { id: "youtube", group: "create", href: "#/tools/youtube", name: "YouTube to notes", g3d: "globe world browser", line: "Paste a YouTube link: notes in chapters, flashcards, a mind map and a chat about the video." },
   // learn
-  { id: "visualise", group: "learn", href: "#/tools/visualise", name: "Visualise", g3d: "atom molecule 3d", line: "Ask to see any concept: 3D molecules rendered in Blender, 3D models, simulations and computed diagrams." },
-  { id: "explain", group: "learn", href: "#/tools/explain", name: "Explainer videos", g3d: "video film sparkles", line: "Any lesson, unit or your notes as a short narrated explainer video you can download." },
-  { id: "podcast", group: "learn", href: "#/tools/podcast", name: "Chant podcasts", g3d: "music headphones podcast", line: "Every unit of a course as a chant episode, back to back, for a walk or a commute." },
-  { id: "audio", group: "learn", href: "#/tools/audio", name: "Audio questions", g3d: "bell sound voice", line: "Questions read aloud, a pause to answer out loud, then the answer. Hands-free." },
-  { id: "poster", group: "learn", href: "#/tools/poster", name: "Story posters", g3d: "palette poster art", line: "A topic told as a picture story, with a mode that hides the key words to test you." },
-  { id: "dictionary", group: "learn", href: "#/tools/dictionary", name: "Dictionaries and thesaurus", g3d: "book dictionary words", line: "Every key term on Gradify, defined, by subject. And a thesaurus for writing." },
-  { id: "sheets", group: "learn", href: "#/tools/sheets", name: "Key-terms sheets", g3d: "checklist sheet print", line: "A printable key-terms sheet for any lesson, with or without the definitions." },
-  { id: "downloads", group: "learn", href: "#/tools/downloads", name: "Downloadable resources", g3d: "download print files", line: "Notes, sheets, questions, posters and flashcards for Anki, to download and print." },
+  { id: "visualise", group: "learn", href: "#/tools/visualise", name: "Visualise", g3d: "atom particle physics", line: "Ask to see any concept: 3D molecules rendered in Blender, 3D models, simulations and computed diagrams." },
+  { id: "explain", group: "learn", href: "#/tools/explain", name: "Explainer videos", g3d: "lightbulb idea bright", line: "Any lesson, unit or your notes as a short narrated explainer video you can download." },
+  { id: "podcast", group: "learn", href: "#/tools/podcast", name: "Chant podcasts", g3d: "repeat loop arrows", line: "Every unit of a course as a chant episode, back to back, for a walk or a commute." },
+  { id: "audio", group: "learn", href: "#/tools/audio", name: "Audio questions", g3d: "bell alarm sound", line: "Questions read aloud, a pause to answer out loud, then the answer. Hands-free." },
+  { id: "poster", group: "learn", href: "#/tools/poster", name: "Story posters", g3d: "star bookmark favorite", line: "A topic told as a picture story, with a mode that hides the key words to test you." },
+  { id: "dictionary", group: "learn", href: "#/tools/dictionary", name: "Dictionaries and thesaurus", g3d: "book open reading", line: "Every key term on Gradify, defined, by subject. And a thesaurus for writing." },
+  { id: "sheets", group: "learn", href: "#/tools/sheets", name: "Key-terms sheets", g3d: "list checks todo tick", line: "A printable key-terms sheet for any lesson, with or without the definitions." },
+  { id: "downloads", group: "learn", href: "#/tools/downloads", name: "Downloadable resources", g3d: "upload file", line: "Notes, sheets, questions, posters and flashcards for Anki, to download and print." },
   // practise
-  { id: "feed", group: "practise", href: "#/tools/feed", name: "Flashcard feed", g3d: "layers feed scroll", line: "An endless scroll of flashcards with bonus facts and study hacks. Boost the ones you miss." },
-  { id: "quiz", group: "practise", href: "#/tools/quiz", name: "Quizzes and question bank", g3d: "flame clock quiz", line: "Practice, timed and adaptive quizzes, and every practice question on Gradify in one bank." },
-  { id: "games", group: "practise", href: "#/tools/games", name: "Key-term games", g3d: "trophy game play", line: "Match, Speed round and Missing letters, for the key terms of any topic." },
+  { id: "feed", group: "practise", href: "#/tools/feed", name: "Flashcard feed", g3d: "flame fire spark", line: "An endless scroll of flashcards with bonus facts and study hacks. Boost the ones you miss." },
+  { id: "quiz", group: "practise", href: "#/tools/quiz", name: "Quizzes and question bank", g3d: "target bullseye deadline", line: "Practice, timed and adaptive quizzes, and every practice question on Gradify in one bank." },
+  { id: "games", group: "practise", href: "#/tools/games", name: "Key-term games", g3d: "puzzle piece component", line: "Match, Speed round and Missing letters, for the key terms of any topic." },
   // progress
-  { id: "projects", group: "progress", href: "#/tools/projects", name: "Projects for XP", g3d: "briefcase project portfolio", line: "Real projects, step by step, for XP and a portfolio to show." },
+  { id: "projects", group: "progress", href: "#/tools/projects", name: "Projects for XP", g3d: "rocket launch boost", line: "Real projects, step by step, for XP and a portfolio to show." },
 ];
 const GROUPS = [[undefined, "Make your own", "Build revision material from lessons or your own notes."], ["create", "Notes and creation", "Write, scan and collect."], ["learn", "Learn", "See it, hear it, look it up."], ["practise", "Practise", "Test what you know."], ["progress", "Projects", "Real work for XP and a portfolio."]];
 // what people want to do, and the tool for it
@@ -59,6 +60,23 @@ const GOALS = [
   { href: "#/tools/podcast", t: "Listen on the go", d: "Whole units as chant episodes", id: "podcast" },
   { href: "#/tools/cards/new", t: "Write flashcards", d: "Cards with cloze, images and spaced repetition", id: "cards" },
 ];
+/** The glass icon for a tool, by its id or its title: a rounded glass square with a symbol that fits it. Filled in by
+ *  `glassify` (hydrated for anything added to the page, now or later). */
+const TITLE_ID = { "explainer videos": "explain", "chant podcasts": "podcast", "audio questions": "audio", "story posters": "poster", "dictionaries and thesaurus": "dictionary", "key-terms sheets": "sheets", "downloadable resources": "downloads", "flashcard feed": "feed", "quizzes and question bank": "quiz", "key-term games": "games", "handwriting to text": "handwriting", "youtube to notes": "youtube", "notes converter": "convert", "lesson search": "search", "project portfolio": "projects", tools: "visualise" };
+export function toolIcon(idOrTitle, size = 64, cls = "tl-hico") {
+  const key = String(idOrTitle || "").toLowerCase(), id = TOOL_LIST.find((t) => t.id === key || t.name.toLowerCase() === key)?.id || TITLE_ID[key] || TOOL_LIST.find((t) => key.startsWith(t.name.toLowerCase().split(" ")[0]))?.id;
+  const t = TOOL_LIST.find((x) => x.id === id);
+  return `<span class="${cls}" data-g3d="${esc(t ? t.g3d : key === "tools" ? "compass direction north" : key)}" data-g3d-size="${size}" data-g3d-label="${esc(t ? t.name : String(idOrTitle || "Tool"))}"></span>`;
+}
+let glassOn = false;
+/** Keep every `[data-g3d]` glass icon on the page filled in, including ones a tool adds later (results, lists). */
+export function glassify() {
+  if (glassOn || typeof document === "undefined") return; glassOn = true;
+  let busy = 0;
+  const run = () => { clearTimeout(busy); busy = setTimeout(() => import("../core/glass-icons.js").then((m) => m.hydrate(document)).catch(() => {}), 40); };
+  new MutationObserver(run).observe(document.body, { childList: true, subtree: true });
+  run();
+}
 const RECENT = "gradify.tools.recent";
 const readRecent = () => { try { const v = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(v) ? v : []; } catch { return []; } };
 /** Note that a tool was opened (newest first, once each, the last six). */
@@ -132,12 +150,12 @@ async function hub(view, ctx) {
   const made = madeItems(maps(), decks(), pages()), recent = recentTools(readRecent());
   const tile = (t) => { const u = lim && TOOLS[t.id] ? toolUsage(t.id) : null;
     return `<a class="tl-tile panel glass" href="${t.href}"><span class="tl-ico" data-g3d="${esc(t.g3d)}" data-g3d-size="64" data-g3d-unique></span><b>${esc(t.name)}</b><span class="sub">${esc(t.line)}</span>${u ? `<span class="tl-left">${u.left ? `${fmt(u.left, "use", "uses")} left on Free` : "Free uses used: Pro for more"}</span>` : ""}<span class="go" aria-hidden="true">→</span></a>`; };
-  const madeHtml = (all) => all.map((x) => `<a class="tl-item panel glass" href="${esc(x.href)}"><span class="tl-k">${esc(x.kind)}</span><b>${esc(x.title)}</b><span class="sub">${esc(x.sub)}${x.at ? ` · ${esc(ago(x.at))}` : ""}</span></a>`).join("");
+  const madeHtml = (all) => all.map((x) => `<a class="tl-item panel glass" href="${esc(x.href)}">${toolIcon(/map/i.test(x.kind) ? "map" : /page|note/i.test(x.kind) ? "notebook" : "cards", 40, "tl-mico")}<span class="tl-k">${esc(x.kind)}</span><b>${esc(x.title)}</b><span class="sub">${esc(x.sub)}${x.at ? ` · ${esc(ago(x.at))}` : ""}</span></a>`).join("");
   view.innerHTML = `<div class="tl tl-hub">
-    <div class="deck-head"><div><span class="kicker lo-kicker">Tools</span><h1>Tools</h1><p class="sub">Make, learn, practise and build: every tool works with Gradify's lessons, your own flashcards or your own notes.</p><p class="tl-where">${whereHtml()}</p></div></div>
+    <div class="deck-head tl-headrow">${toolIcon("tools", 72)}<div><span class="kicker lo-kicker">Tools</span><h1>Tools</h1><p class="sub">Make, learn, practise and build: every tool works with Gradify's lessons, your own flashcards or your own notes.</p><p class="tl-where">${whereHtml()}</p></div></div>
     <div class="tl-hubbar"><input type="search" class="tl-filter" placeholder="Find a tool: quiz, map, podcast, print…" aria-label="Find a tool" autocomplete="off"><span class="sub tl-count" aria-live="polite"></span></div>
     <div class="tl-all">
-      ${recent.length ? `<section class="tl-sec"><h2 class="lo-h">Jump back in</h2><div class="tl-grid tl-recent">${recent.map(tile).join("")}</div></section>` : `<section class="tl-sec"><h2 class="lo-h">What do you want to do?</h2><div class="tl-goals">${GOALS.map((g) => `<a class="tl-goal panel glass" href="${g.href}"><b>${esc(g.t)}</b><span class="sub">${esc(g.d)}</span></a>`).join("")}</div></section>`}
+      ${recent.length ? `<section class="tl-sec"><h2 class="lo-h">Jump back in</h2><div class="tl-grid tl-recent">${recent.map(tile).join("")}</div></section>` : `<section class="tl-sec"><h2 class="lo-h">What do you want to do?</h2><div class="tl-goals">${GOALS.map((g) => `<a class="tl-goal panel glass" href="${g.href}">${toolIcon(g.id, 44, "tl-gico")}<b>${esc(g.t)}</b><span class="sub">${esc(g.d)}</span></a>`).join("")}</div></section>`}
       ${made.length ? `<section class="tl-sec tl-mine"><h2 class="lo-h">What you've made <span class="tl-n">${made.length}</span></h2><div class="tl-made">${madeHtml(made.slice(0, 6))}</div>${made.length > 6 ? `<button type="button" class="btn btn-ghost lg btn-sm tl-more"><span>Show all ${made.length}</span></button>` : ""}</section>` : ""}
       ${GROUPS.map(([g, label, line]) => `<section class="tl-sec" data-group="${g || ""}"><h2 class="lo-h">${label}</h2><p class="sub tl-gline">${line}</p><div class="tl-grid">${TOOL_LIST.filter((t) => t.group === g).map((t) => `<span class="tl-slot" data-id="${t.id}">${tile(t)}</span>`).join("")}</div></section>`).join("")}
     </div><div class="empty-state panel glass tl-nomatch" hidden><h3>No tool matches that</h3><p class="sub">Try one word, like "cards", "audio" or "print".</p></div></div>`;
@@ -236,7 +254,7 @@ const KINDS = { term: "Term", formula: "Formula", example: "Example", mistake: "
 // picked facts travel to the map or card creator through sessionStorage
 export const PICK = "gradify.tools.pick";
 async function searchPage(view, ctx) {
-  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">Tools</span><h1>Lesson search</h1><p class="sub">Every lesson on Gradify in one search. Open a lesson to see its facts, pick the ones you want, and send them to a mind map or flashcards.</p></div></div>
+  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head tl-headrow">${toolIcon("search", 72)}<div><span class="kicker lo-kicker">Tools</span><h1>Lesson search</h1><p class="sub">Every lesson on Gradify in one search. Open a lesson to see its facts, pick the ones you want, and send them to a mind map or flashcards.</p></div></div>
     <div class="tl-picked panel glass" hidden><b class="tl-pn"></b><a class="btn btn-primary lg btn-sm" data-send="map" href="#/tools/map/new"><span>Make a mind map</span></a><a class="btn btn-light lg btn-sm" data-send="cards" href="#/tools/cards/new"><span>Make flashcards</span></a><button type="button" class="btn btn-ghost lg btn-sm" data-clear><span>Clear</span></button></div>
     <div class="tl-pick"></div></div>`;
   const picked = new Map();

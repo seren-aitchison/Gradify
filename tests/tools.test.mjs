@@ -244,3 +244,15 @@ test("the Gradify Tree's leaves are the learner's real lessons, flashcard sessio
   assert.deepEqual(day.leaves.LawGradify, { lesson: 1, flashcard: 0, quiz: 1 }, "a pack of notes isn't a leaf");
   assert.equal(day.counts.LawGradify, 3, "but every activity still counts towards the day");
 });
+
+test("every tool has its own glass icon, and the symbol exists in the icon set", async () => {
+  const { TOOL_LIST, toolIcon } = await import("../kit/tools/tools.js");
+  const { pickIcon } = await import("../kit/core/glass-icons.js");
+  const set = (await import("../kit/icons3d/gradify.js")).default;
+  const picks = TOOL_LIST.filter((t, i, a) => a.findIndex((x) => x.id === t.id) === i).map((t) => [t.id, pickIcon(set, t.g3d)]);
+  assert.ok(picks.every(([, n]) => set[n]));
+  assert.equal(new Set(picks.map(([, n]) => n)).size, picks.length, "two tools share a symbol: " + JSON.stringify(picks));
+  assert.match(toolIcon("quiz"), /data-g3d="target/);
+  assert.match(toolIcon("Key-term games"), /puzzle/);
+  assert.match(toolIcon("Flashcard feed"), /flame/);
+});
