@@ -124,6 +124,8 @@ export function wireProPreview(root, d) {
     const b = e.currentTarget; b.disabled = true; ev("upgrade_prompt_click", { offer: "trial" });
     try {
       const { data, error } = await d.store.db.rpc("start_trial");
+      // the free week isn't set up on this server yet (migration not applied): offer Gradify Pro itself rather than a dead end
+      if (error?.code === "PGRST202" || error?.code === "42883") { d.toast("Opening Stripe…"); await d.startCheckout(d.store, "plus", "month", "/pricing.html"); return; }
       if (error) throw error;
       if (!data?.started) { d.toast(data?.reason === "used" ? "You've already had your free week of Pro." : "The free week isn't available on this account."); b.disabled = false; return; }
       ev("pro_trial_started", { plan: "plus", trial: "reverse" });
