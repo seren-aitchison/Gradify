@@ -402,3 +402,18 @@ test("mind map: stats, find, fold, flashcards and starters read a finished map",
   assert.ok(lines.every((l) => (l.match(/ >> | :: /g) || []).length === 1), "one separator a line");
   for (const k of Object.keys(STARTERS)) { const b = starterBranches(k); assert.ok(b.length >= 3 && b.every((x) => x.id && x.topic)); }
 });
+
+import { PALETTE, PALETTE_LIGHT, PALETTE_DARK, themedColour, recolour } from "../kit/maps/view.js";
+test("branch colours follow the theme and keep their hue slot", () => {
+  assert.equal(themedColour(PALETTE[2], false), PALETTE_LIGHT[2]);
+  assert.equal(themedColour(PALETTE_LIGHT[4], true), PALETTE_DARK[4]);
+  assert.equal(themedColour("#123456", true), "#123456");
+  const n = recolour({ id: "r", branchColor: PALETTE[0], children: [{ id: "a", branchColor: PALETTE[1] }] }, true);
+  assert.equal(n.branchColor, PALETTE_DARK[0]); assert.equal(n.children[0].branchColor, PALETTE_DARK[1]);
+});
+test("light and dark branch colours all reach 3:1 against their node", () => {
+  const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4)); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
+  const cr = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+  for (const c of PALETTE_LIGHT) assert.ok(cr(c, "#ffffff") >= 3, c);
+  for (const c of PALETTE_DARK) assert.ok(cr(c, "#17171f") >= 3, c);
+});

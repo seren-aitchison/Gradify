@@ -18,6 +18,22 @@ const vendor = (p) => new URL(`../vendor/${p}`, here).href;
 import { esc } from "../core/text.js";
 // a branch colour for each main branch: Gradify's spectrum, readable on light and dark
 export const PALETTE = ["#4641ff", "#e5307a", "#ff6a00", "#13a37a", "#8c27ca", "#2f7fd8", "#d99a00", "#e04848"];
+// the same eight hues tuned so a branch's line and edge keep 3:1 against the node behind it: deeper on white, lighter on dark
+export const PALETTE_LIGHT = ["#3b35e0", "#cf2468", "#c24e00", "#0b7d5c", "#7a1fb5", "#1f64b8", "#8f6200", "#c93030"];
+export const PALETTE_DARK = ["#8b87ff", "#ff6aa8", "#ff8a3d", "#2fd1a0", "#c27bff", "#5fa2ff", "#ffc233", "#ff7a7a"];
+export const paletteFor = (dark) => (dark ? PALETTE_DARK : PALETTE_LIGHT);
+/** A saved branch colour in the current theme's tone (the same hue, whichever palette it was saved from). Pure. */
+export function themedColour(c, dark) {
+  const q = String(c || "").toLowerCase();
+  for (const set of [PALETTE, PALETTE_LIGHT, PALETTE_DARK]) { const i = set.findIndex((x) => x.toLowerCase() === q); if (i >= 0) return paletteFor(dark)[i]; }
+  return c;
+}
+/** Every branch colour in a map's data, in the current theme's tone. Mutates and returns the node. */
+export function recolour(node, dark) {
+  if (node.branchColor) node.branchColor = themedColour(node.branchColor, dark);
+  (node.children || []).forEach((c) => recolour(c, dark));
+  return node;
+}
 const KIND = { gap: "Not in the notes yet", term: "Term", step: "Step", example: "Example", equation: "Formula", key: "Key point", pitfall: "Common mistake", case: "Case", law: "Legislation",
   drug: "Medicine", objective: "Objective", summary: "Summary", question: "Test yourself", compare: "Compare", cause: "Cause and effect", concept: "Concept",
   principle: "Principle", fact: "Detail", field: "Detail", mechanism: "Mechanism", safety: "Safe practice", prereq: "Builds on", lab: "Lab", section: "Section", group: "Group",
@@ -166,12 +182,18 @@ function branchHtml(n) {
 }
 /** Gradify's Mind Elixir theme (also used by the mind map creator in Tools). */
 export function elixirTheme(dark) {
-  return { name: "Gradify", type: dark ? "dark" : "light", palette: PALETTE, generateSubBranch: strand, cssVar: dark
+  return { name: "Gradify", type: dark ? "dark" : "light", palette: paletteFor(dark), generateSubBranch: strand, cssVar: dark
       ? { "--main-color": "#f3f3f7", "--main-bgcolor": "#17171f", "--color": "#e4e4ec", "--bgcolor": "transparent", "--root-color": "#0b0b10", "--root-bgcolor": "#ffffff", "--root-border-color": "transparent", "--selected": "#f055dd", "--accent-color": "#f055dd", "--panel-color": "#fff", "--panel-bgcolor": "#17171f", "--main-radius": "14px", "--root-radius": "18px", "--topic-padding": "4px 6px" }
       : { "--main-color": "#16162a", "--main-bgcolor": "#ffffff", "--color": "#2a2a3c", "--bgcolor": "transparent", "--root-color": "#ffffff", "--root-bgcolor": "#14141f", "--root-border-color": "transparent", "--selected": "#d0249b", "--accent-color": "#d0249b", "--panel-color": "#14141f", "--panel-bgcolor": "#fff", "--main-radius": "14px", "--root-radius": "18px", "--topic-padding": "4px 6px" } };
 }
 /** Mind Elixir, loaded once, with its stylesheet and the viewer's (also used by Tools). */
 export const mindElixir = () => loadLibs().then((x) => x.MindElixir);
+/** Just the editor: Mind Elixir and the map styles, without the viewer's Liquid Glass controls (about 50 KB less). */
+let leanP = null;
+export const mindElixirLean = () => (leanP ||= libs ? libs.then((x) => x.MindElixir) : (async () => {
+  await Promise.all([css(vendor("mind-elixir/MindElixir.css")), css(new URL("maps.css", here).href)]);
+  return (await import(vendor("mind-elixir/MindElixir.js"))).default;
+})());
 export { strand };
 
 function toElixir(n, depth, color, big, parent = null) {
