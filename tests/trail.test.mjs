@@ -78,3 +78,9 @@ test("the header loads the subject list, and the CSP and offline lists know it",
   assert.match(readFileSync(new URL("../kit/core/hubnav.js", import.meta.url), "utf8"), /ui\/jump\.js/);
   for (const f of ["../scripts/csp-eval.mjs", "../sw.js"]) assert.match(readFileSync(new URL(f, import.meta.url), "utf8"), /kit\/ui\/jump\.js/, f);
 });
+
+test("tables stack on a phone: the card behaviour exports the helper and its styles", async () => {
+  const src = readFileSync(new URL("../kit/ui/play.js", import.meta.url), "utf8");
+  assert.match(src, /export function stackTables/);
+  assert.match(src, /\.gp-stack td\[data-label\]::before\{content:attr\(data-label\)/);
+});

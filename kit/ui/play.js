@@ -85,6 +85,22 @@ export function foldLong(doc = document) {
   return n;
 }
 
+/**
+ * Tables that read on a phone: each cell is given its column's heading (data-label), so on a narrow screen a row can
+ * be a small card (the first cell its title, the rest labelled) instead of columns too thin to read. Returns how many.
+ */
+export function stackTables(doc = document) {
+  let n = 0;
+  for (const t of doc.querySelectorAll("main table, #main table")) {
+    if (t.dataset.stack || t.closest(".no-stack, .exam-table") || t.classList.contains("exam-table")) continue;
+    const heads = [...(t.tHead?.rows[0]?.cells || [])].map((c) => c.textContent.replace(/\s+/g, " ").trim());
+    if (heads.length < 3) continue;
+    for (const row of t.tBodies[0]?.rows || []) [...row.cells].forEach((c, i) => { if (i && heads[i]) c.dataset.label = heads[i]; });
+    t.dataset.stack = "1"; t.classList.add("gp-stack"); n++;
+  }
+  return n;
+}
+
 let mounted = false;
 export function mountPlay(doc = document) {
   if (mounted || window.top !== window) return;
@@ -92,6 +108,7 @@ export function mountPlay(doc = document) {
   if (!doc.getElementById("gp-css")) { const st = doc.createElement("style"); st.id = "gp-css"; st.textContent = CSS; doc.head.append(st); }
   paintSections(doc);
   foldLong(doc);
+  stackTables(doc);
   // printing shows every item of a folded list
   addEventListener("beforeprint", () => doc.querySelectorAll('[hidden="until-found"]').forEach((el) => el.removeAttribute("hidden")));
   // printing shows every card, whether or not it has scrolled into view
@@ -150,6 +167,16 @@ const CSS = `
 .gp-more:focus-visible{outline:3px solid var(--g-accent,#4641ff);outline-offset:2px}
 :root[data-theme="dark"] .gp-more{color:color-mix(in srgb,var(--sk,var(--g-accent,#5b55ff)) 50%,#fff)}
 @media print{.gp-more{display:none}}
+@media (max-width:640px){
+.gp-stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.gp-stack,.gp-stack tbody{display:block;width:100%}
+.gp-stack tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:4px 12px;padding:12px 2px;border-bottom:1px solid color-mix(in srgb,var(--fg) 10%,transparent)}
+.gp-stack tr>:first-child{grid-column:1/-1;padding:0;border:0;font-weight:700}
+.gp-stack td[data-label]{padding:0;border:0;font-size:14px}
+.gp-stack td[data-label]::before{content:attr(data-label);display:block;margin-bottom:1px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:color-mix(in srgb,var(--fg) 55%,transparent)}
+.gp-stack td[data-label]:nth-child(3)::before{color:color-mix(in srgb,var(--g-accent,#4641ff) 80%,#111)}
+:root[data-theme="dark"] .gp-stack td[data-label]:nth-child(3)::before{color:#b9b6ff}
+}
 .gp-rise{opacity:0;transform:translateY(18px)}
 .gp-rise.gp-in{opacity:1;transform:none;transition:opacity .5s cubic-bezier(.2,.8,.2,1),transform .5s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){.gp-glow{display:none}:is(${PRESS}):active{transform:none}.gp-rise{opacity:1;transform:none}}

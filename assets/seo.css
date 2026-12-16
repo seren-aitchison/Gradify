@@ -950,7 +950,7 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
   :root:not(#gl) main.seo dl[data-gs]:not(.glance dl) > :is(dt, dd):nth-child(-n+2) { border-top: 0; }
 }
 /* a comparison table: the header row in the section's colour */
-:root:not(#gl) main.seo [data-gs] table thead th, :root:not(#gl) main.seo [data-gs] > table thead th, :root:not(#gl) main.seo [data-gs] table tr:first-child th { color: color-mix(in srgb, var(--sk) 78%, var(--fg)); }
+:root:not(#gl) main.seo [data-gs] table thead th, :root:not(#gl) main.seo [data-gs] > table thead th { color: color-mix(in srgb, var(--sk) 78%, var(--fg)); }
 :root:not(#gl) main.seo .scroll[data-gs] table, :root:not(#gl) main.seo [data-gs] .scroll table { border-top: 3px solid var(--sk); }
 /* link lists at the bottom: the arrow tiles take the section's colour */
 :root:not(#gl) main.seo .related[data-gs] li a { transition: color .15s; }

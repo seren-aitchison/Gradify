@@ -144,6 +144,10 @@ white, white on black), with a glint that runs round it, still when motion is re
   on desktop; on a phone a pale chip in that colour, 12px corners, no border) under group headings in the group's
   colour; the app's set-up chips match. The study picker's "Or browse" links are small tinted 12px buttons. A
   lesson's first step shows where it sits as a tag in the lesson's colour, and its time and concepts as coloured pills.
+- *Tables on a phone.* Any table in a page's main content with three or more columns becomes a list of small rows
+  on a phone: the first cell is the row's title, the others carry their column's heading (`stackTables` in
+  `kit/ui/play.js`, which copies the headings into `data-label`). Pricing's Ultra card is one column on a phone, and
+  the Pro list's groups are small coloured labels with room above.
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are
