@@ -936,3 +936,74 @@ body.ds { font-family: var(--ds-font-text); }
    One base colour the learner picked: the main action and the accent take its solid for this theme, checked to 4.5:1. */
 :root[data-studio="on"] { --calm-solid: var(--studio-l); --calm-on-solid: var(--studio-l-on); --g-accent: var(--studio-l); --g-btn: var(--studio-l); }
 :root[data-studio="on"][data-theme="dark"] { --calm-solid: var(--studio-d); --calm-on-solid: var(--studio-d-on); --g-accent: var(--studio-d); --g-btn: var(--studio-d); }
+
+/* =====================================================================================================================
+   The Gradify look, December 2026: friendlier and more tactile, closer to Duolingo, knowt and Proton Mail, on the same
+   Apple base (Inter, hairline borders, 12px corners, generous space). docs/DESIGN-SYSTEM.md, "The Gradify look (December
+   2026)". Every rule starts at :root (scripts/theme-tokens.mjs leaves them alone) and :not(#gl) lifts it past the
+   older layers, the way :not(#calm) does above.
+   - Buttons press (Duolingo): the main action is Gradify indigo standing on a darker ledge, and sinks onto it when
+     pressed; every other button is the outline with a ledge in the line colour. The learner's Studio colour still leads.
+   - Tiles answer the pointer (knowt): a clickable tile's hairline turns the accent colour and it lifts a little.
+   - Labels and chips are soft tints of their colour; progress bars are thick and rounded, with a highlight.
+   ===================================================================================================================== */
+:root {
+  --gl-ink-btn: #5b55ff; --gl-ledge: #3a35c4; --gl-on: #fff;
+  --gl-line-ledge: rgba(255, 255, 255, .16);
+  --gl-canvas: #0b0b10; --gl-sheet: #000; --gl-sheet-edge: rgba(255, 255, 255, .09);
+  --gl-hover-tint: rgba(91, 85, 255, .14);
+    --gl-track: rgba(255, 255, 255, .1);
+}
+:root:not([data-theme="dark"]) {
+  --gl-ink-btn: #4641ff; --gl-ledge: #2f2ab8; --gl-on: #fff;
+  --gl-line-ledge: rgba(22, 22, 48, .16);
+  --gl-canvas: #f4f4f8; --gl-sheet: #fff; --gl-sheet-edge: rgba(22, 22, 48, .08);
+  --gl-hover-tint: rgba(70, 65, 255, .08);
+  --gl-track: rgba(22, 22, 48, .08);
+}
+/* the main action takes Gradify indigo (it was ink); a Studio colour still wins, with its own ledge */
+:root:not([data-studio="on"]) { --calm-solid: var(--gl-ink-btn); --calm-on-solid: var(--gl-on); --g-btn: var(--gl-ink-btn); }
+:root[data-studio="on"] { --gl-ledge: color-mix(in oklab, var(--calm-solid) 72%, #000); }
+
+/* ---- buttons that press ---- */
+:root:not(#gl) :is(.btn, .ds-btn, .g-act) {
+  position: relative; border-radius: 999px; transition: transform .12s cubic-bezier(.3, .7, .4, 1), box-shadow .12s, background-color .15s, border-color .15s, filter .15s;
+}
+:root:not(#gl) :is(.btn.btn-primary, .btn.btn-light, .ds-btn:not(.secondary), .g-act:not(.soft)) {
+  background: var(--calm-solid); color: var(--calm-on-solid); border: 1px solid var(--calm-solid);
+  box-shadow: 0 3px 0 var(--gl-ledge); opacity: 1;
+}
+:root:not(#gl) :is(.btn.btn-primary, .btn.btn-light, .ds-btn:not(.secondary), .g-act:not(.soft)):hover { background: var(--calm-solid); filter: brightness(1.08); opacity: 1; transform: none; }
+:root:not(#gl) :is(.btn.btn-primary, .btn.btn-light, .ds-btn:not(.secondary), .g-act:not(.soft)):active { transform: translateY(3px); box-shadow: 0 0 0 var(--gl-ledge); }
+/* the outline: the same hairline, standing on a ledge of the line colour */
+:root:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary) {
+  background: rgb(var(--surface-rgb)); color: var(--fg); border: 1px solid var(--line-strong); box-shadow: 0 2px 0 var(--gl-line-ledge);
+}
+:root[data-theme="dark"]:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary) { background: rgba(var(--ink-rgb), .06); }
+:root:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary):hover { background: var(--gl-hover-tint); color: var(--fg); border-color: color-mix(in srgb, var(--g-accent) 45%, var(--line-strong)); transform: none; }
+:root:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary):active { transform: translateY(2px); box-shadow: 0 0 0 var(--gl-line-ledge); }
+:root:not(#gl) .g-act.soft { box-shadow: none; }
+:root:not(#gl) .g-act.soft:active { transform: translateY(1px); }
+:root:not(#gl) :is(.btn, .ds-btn, .g-act):is([disabled], [aria-disabled="true"]) { filter: saturate(.3); opacity: .55; box-shadow: none; transform: none; cursor: not-allowed; }
+/* the top bar's buttons stay compact: a smaller ledge */
+:root:not(#gl) :is(header.bar, header.sub-nav) :is(.btn.btn-primary, .btn.btn-light) { box-shadow: 0 2px 0 var(--gl-ledge) !important; }
+:root:not(#gl) :is(header.bar, header.sub-nav) :is(.btn.btn-primary, .btn.btn-light):active { transform: translateY(2px); box-shadow: none !important; }
+
+/* ---- tiles that answer the pointer (link tiles, the action card's own tiles, design-system cards) ---- */
+:root:not(#gl) .g-tiles a, :root:not(#gl) .ds-card:has(.ds-card-link) { transition: transform .2s cubic-bezier(.3, .7, .4, 1), border-color .2s, box-shadow .2s; }
+:root:not(#gl) .g-tiles a:hover, :root:not(#gl) .ds-card:has(.ds-card-link):hover { border-color: color-mix(in srgb, var(--k, var(--g-accent)) 55%, transparent); transform: translateY(-2px); box-shadow: 0 2px 0 color-mix(in srgb, var(--k, var(--g-accent)) 30%, transparent), var(--g-shadow); }
+
+/* ---- labels and chips: soft tints ---- */
+:root:not(#gl) .ds-badge { border-radius: 999px; }
+:root:not(#gl) .g-kicker { letter-spacing: .06em; }
+
+/* ---- progress bars: thick, rounded, with a highlight along the fill (Duolingo) ---- */
+:root:not(#gl) .goal-bar { display: block; height: 14px; border-radius: 99px; background: var(--gl-track); overflow: hidden; }
+:root:not(#gl) .goal-bar > i { position: relative; display: block; height: 100%; min-width: 14px; border-radius: inherit; transition: width .35s cubic-bezier(.3, .7, .4, 1); }
+:root:not(#gl) .goal-bar > i::after { content: ""; position: absolute; left: 8px; right: 8px; top: 3px; height: 4px; border-radius: 99px; background: rgba(255, 255, 255, .35); }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) :is(.btn, .ds-btn, .g-act, .g-tiles a, .goal-bar > i) { transition: none; } :root:not(#gl) :is(.btn, .ds-btn, .g-act):active, :root:not(#gl) .g-tiles a:hover { transform: none; } }
+:root[data-motion="reduce"]:not(#gl) :is(.btn, .ds-btn, .g-act):active, :root[data-motion="reduce"]:not(#gl) .g-tiles a:hover { transform: none; }
+:root[data-a-contrast="high"]:not(#gl) :is(.btn, .ds-btn, .g-act) { box-shadow: none; }
+
+/* ---- headings: a little heavier, Duolingo and knowt's friendly weight, still Inter ---- */
+:root :where(.app-body h1, .ds-title, .ds-hero) { font-weight: 800; }

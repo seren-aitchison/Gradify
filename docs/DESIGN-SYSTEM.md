@@ -83,6 +83,22 @@ in a box (a tile, card, sheet or bar) wherever a motif could reach it. The Gradi
 mode's colour with a hairline. The action card's edge gleams in pink, yellow, orange and the mode's contrast (black on
 white, white on black), with a glint that runs round it, still when motion is reduced.
 
+**The Gradify look (December 2026): Duolingo, knowt and Proton Mail on the Apple base.** Inter, hairline borders and
+12px corners stay; the interface gets friendlier and more tactile. Shared rules are at the end of `kit/styles/base.css`
+(tokens `--gl-*`, rules lifted with `:not(#gl)`), the study app's at the end of `kit/app/app.css`.
+- *Buttons press (Duolingo).* The main action is Gradify indigo (it was ink) standing on a darker ledge
+  (`--gl-ledge`) and sinks onto it when pressed; outline buttons stand on a ledge of the line colour. A Studio colour
+  still leads, with a ledge mixed from it. Still for reduced motion; no ledge in high contrast.
+- *Tiles answer the pointer (knowt).* A clickable tile's hairline turns its colour (`--k`, else the accent) and it
+  lifts. The home page's level tiles each have a coloured squircle icon (`LOOK` in `kit/ui/study-picker.js`).
+- *The app is shaped like Proton Mail.* Top bar and sidebar sit flat on a soft canvas (`--gl-canvas`); the open screen
+  is one white (dark: black) sheet (`--gl-sheet`), breadcrumb on top. The sidebar opens with **New** (the create menu,
+  key C), section labels are sentence case, and the open screen, the phone's section pills and the tab bar are all
+  marked with the accent tint.
+- *Study sessions feel like Duolingo.* A thick progress bar, and Again / Hard / Good / Easy (and the "How sure?" row)
+  as chunky buttons in their colour on a ledge. Progress bars everywhere are thicker and rounded with a highlight;
+  each keeps its own colour.
+
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are
 reviewed and approved. Next: subject site homepages (`kit/core/subsite-home.js`),
 pricing, Explore and Journey, then the study app and courses, one surface at a time. The same tokens become the

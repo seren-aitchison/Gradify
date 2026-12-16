@@ -2763,3 +2763,71 @@ ul.sup-list:not(.work-list) > li::before { content: "· "; color: var(--mute); }
 
 /* Life Admin: a suggested time from the Rhythm Map (kit/intel/rhythm.js adminSlot) */
 .adm-slot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; font-size: 15px; }
+
+/* =====================================================================================================================
+   The Gradify look, December 2026, in the study app: Proton Mail's shape. The app's chrome (top bar and sidebar) sits
+   flat on a soft canvas, and the open screen is one white sheet (dark: black) with a hairline, so where you are and
+   what you're working on are two clearly different places. The sidebar opens with a New button, like Compose, and its
+   section labels are quiet sentence case. Shared tokens (--gl-*) are at the end of kit/styles/base.css.
+   ===================================================================================================================== */
+:root body.app-body { background: var(--gl-canvas); }
+@media (min-width: 1100px) {
+  /* the top bar: flat on the canvas, no frame of its own */
+  :root body.app-body header.app-bar.bar.glass { background: color-mix(in srgb, var(--gl-canvas) 88%, transparent) !important; border-color: transparent !important; box-shadow: none !important; border-radius: 0; margin-top: 0; top: 0; height: 64px; padding-inline: 8px 0; }
+  /* the sidebar: flush on the canvas, no tile */
+  :root body.app-body .lo-side { background: none; border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; padding: 4px 4px 16px 0; top: 72px; margin-top: 8px; max-height: calc(100vh - 80px); }
+  /* the open screen: one sheet. The breadcrumb is its top edge and the screen its body, so they read as one surface */
+  .app-body .lo-shell { column-gap: 20px; }
+  .app-body .lo-shell > .gx-ws { margin-top: 8px; }
+  .app-body .lo-shell > .lo-crumbs { margin: 8px 0 0; padding: 14px 32px 0; min-height: 52px; background: var(--gl-sheet); border: 1px solid var(--gl-sheet-edge); border-bottom: 0; border-radius: 16px 16px 0 0; }
+  .app-body .lo-shell > #view { padding: 22px 32px 64px; margin-bottom: 24px; min-height: calc(100vh - 150px); background: var(--gl-sheet); border: 1px solid var(--gl-sheet-edge); border-top: 0; border-radius: 0 0 16px 16px; box-shadow: 0 1px 2px rgba(22, 22, 48, .04), 0 12px 40px -24px rgba(22, 22, 48, .18); }
+  :root[data-theme="dark"] .app-body .lo-shell > #view { box-shadow: none; }
+}
+@media (max-width: 1099px) {
+  :root body.app-body header.app-bar.bar.glass { background: color-mix(in srgb, var(--gl-canvas) 90%, transparent) !important; }
+  .app-body main#view { margin-top: 14px; padding: 20px 18px 120px; background: var(--gl-sheet); border: 1px solid var(--gl-sheet-edge); border-radius: 16px; }
+}
+@media (max-width: 560px) { .app-body main#view { margin-inline: -8px; padding-inline: 14px; } }
+html.onb .app-body main#view, html.onb body.app-body main#view { background: none; border: 0; box-shadow: none; }
+
+/* ---- the sidebar, row by row ---- */
+.lo-new { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin: 6px 0 10px; padding: 0 18px; border: 1px solid var(--calm-solid); border-radius: 999px;
+  background: var(--calm-solid); color: var(--calm-on-solid); font: 650 15px var(--sans); letter-spacing: -.005em; cursor: pointer; box-shadow: 0 3px 0 var(--gl-ledge); transition: transform .12s, box-shadow .12s, filter .15s; }
+.lo-new svg { width: 18px; height: 18px; flex: none; }
+.lo-new:hover { filter: brightness(1.08); }
+.lo-new:active { transform: translateY(3px); box-shadow: none; }
+.lo-new:focus-visible { outline: 3px solid var(--g-accent); outline-offset: 3px; }
+.lo-railed .lo-new { width: 44px; height: 44px; padding: 0; } .lo-railed .lo-new span { display: none; }
+:root .lo-side .lo-find { background: var(--gl-sheet); border-color: var(--gl-sheet-edge); }
+:root .lo-side .lo-find:hover { border-color: color-mix(in srgb, var(--g-accent) 40%, var(--line-strong)); }
+:root .lo-side .lo-sec + .lo-sec { border-top: 0; }
+:root .lo-side .lo-sec { padding: 8px 0 2px; }
+:root .lo-side .lo-sec-label { padding: 4px 12px; font-size: 12.5px; font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--faint); }
+:root .lo-side .lo-sec.open .lo-sec-label { color: var(--mute); }
+:root .lo-side-title { text-transform: none; letter-spacing: -.01em; font-size: 13px; font-weight: 600; }
+:root .lo-side .lo-sec a, :root .lo-side .lo-more { min-height: 38px; padding: 7px 12px; border-radius: 12px; font-size: 14.5px; color: var(--fg); }
+:root .lo-side .lo-sec a svg { color: var(--mute); }
+:root .lo-side a:hover { background: rgba(var(--ink-rgb), .06); color: var(--fg); }
+:root .lo-side a[aria-current="page"] { color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 13%, var(--gl-sheet)); font-weight: 650; }
+:root .lo-side a[aria-current="page"] svg { color: var(--g-accent); }
+:root[data-theme="dark"] .lo-side a[aria-current="page"] { background: color-mix(in srgb, var(--g-accent) 22%, transparent); }
+
+/* ---- the study session: Duolingo's tactile answers. Thick progress along the top, chunky rating buttons in their
+   colour that press onto a ledge, and a bright verdict when a typed answer is checked ---- */
+.study-session .sess-top { gap: 14px; align-items: center; }
+.study-session .sess-top .back { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 50%; font-weight: 600; }
+:root:not(#gl) .study-session .sess-top .goal-bar { flex: 1; height: 16px; }
+:root .study-session :is(.sure button:not(.sure-skip), .rate4 button) { border: 2px solid var(--fs-edge) !important; border-top-width: 2px !important; border-radius: 16px !important; box-shadow: 0 4px 0 var(--fs-edge) !important; transition: transform .1s, box-shadow .1s, background-color .15s !important; }
+:root .study-session :is(.rate4 button.r-again, .rate4 button) { border-color: color-mix(in srgb, var(--rk) 40%, var(--fs-edge)) !important; box-shadow: 0 4px 0 color-mix(in srgb, var(--rk) 40%, var(--fs-edge)) !important; }
+:root .study-session :is(.rate4 button, .sure button:not(.sure-skip)):hover { transform: none !important; background: color-mix(in srgb, var(--rk, var(--g-accent)) 7%, var(--fs-paper)) !important; }
+:root .study-session :is(.rate4 button, .sure button:not(.sure-skip)):active { transform: translateY(4px) !important; box-shadow: 0 0 0 transparent !important; }
+:root .study-session :is(.rate4 button.suggested.r-again, .rate4 button.suggested) { background: color-mix(in srgb, var(--rk) 12%, var(--fs-paper)) !important; border-color: var(--rk) !important; box-shadow: 0 4px 0 var(--rk) !important; }
+.study-session .rate4 button b { font-weight: 750; text-transform: uppercase; letter-spacing: .04em; font-size: 15px; }
+@media (prefers-reduced-motion: reduce) { .study-session :is(.rate4 button, .sure button):active { transform: none !important; } }
+
+/* ---- phones: the section's screens and the tab bar mark where you are the same way the sidebar does ---- */
+:root .sec-screens .chip { background: var(--gl-sheet); border-color: var(--gl-sheet-edge); color: var(--fg); box-shadow: none !important; }
+:root .sec-screens .chip[aria-current="page"] { color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 13%, var(--gl-sheet)) !important; border-color: color-mix(in srgb, var(--g-accent) 35%, transparent); font-weight: 650; box-shadow: none !important; }
+:root body .tabbar a[aria-current="true"] { color: var(--g-accent) !important; background: color-mix(in srgb, var(--g-accent) 13%, transparent) !important; box-shadow: none !important; }
+:root body .tabbar a[aria-current="true"] svg { color: var(--g-accent); }
+@media (max-width: 1099px) { :root body.app-body header.app-bar.bar.glass { border-color: var(--gl-sheet-edge) !important; box-shadow: none !important; } }

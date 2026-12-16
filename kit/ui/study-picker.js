@@ -9,6 +9,7 @@
 import { LEVELS } from "../curriculum/levels.js";
 import { studying, choose, forget } from "../core/studying.js";
 import { esc } from "../core/text.js";
+import { icon } from "../core/icons.js";
 
 
 const specHref = (key) => `/explore.html#/spec/${encodeURIComponent(key)}`;
@@ -38,6 +39,10 @@ export function pickerOptions(g, { level, subject = null }) {
   return [...by.values()].sort((a, b) => order[a.kind] - order[b.kind] || a.board.localeCompare(b.board));
 }
 
+// each level's icon and colour on the first step (knowt-style tiles; the word carries the meaning, the colour only helps)
+const LOOK = { gcse: ["pencil", "#4641ff"], "a-level": ["book", "#c2338f"], scotland: ["landmark", "#0a7fa8"], international: ["globe", "#0f8a5f"],
+  vocational: ["cog", "#c2570c"], university: ["cap", "#7a3fd1"], professional: ["briefcase", "#a8650a"], school: ["backpack", "#d13b4c"] };
+
 const CSS = `
 .sp{border:1.5px solid var(--line-strong,var(--line,#ddd));border-radius:12px;padding:18px;background:rgba(var(--surface-rgb,255,255,255),.92);text-align:left;margin:0 0 20px}
 .sp h2{margin:0 0 4px;font-size:clamp(20px,4.6vw,26px);letter-spacing:-.01em}
@@ -58,7 +63,17 @@ const CSS = `
 .sp-more{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:14px 0 0;font-size:14px}.sp-more a{display:inline-flex;align-items:center;min-height:24px;padding:2px 0}
 .sp-more a{color:var(--fg,#111)}
 .sp-wait{color:var(--mute,#666);font-size:14px;padding:8px 0}
-:root[data-theme="dark"] .sp-tag{color:#9fd88a}`;
+:root[data-theme="dark"] .sp-tag{color:#9fd88a}
+.sp-opt{background:rgb(var(--surface-rgb,255,255,255));border-width:1px;box-shadow:0 2px 0 var(--gl-line-ledge,rgba(0,0,0,.08));transition:transform .15s,border-color .15s,box-shadow .15s}
+.sp-opt:hover,.sp-opt:focus-visible{border-color:var(--k,var(--a,#4641ff));transform:translateY(-2px);box-shadow:0 4px 0 color-mix(in srgb,var(--k,#4641ff) 35%,transparent)}
+.sp-opt:active{transform:translateY(1px);box-shadow:0 0 0 transparent}
+.sp-lv{grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;min-height:76px;padding:14px 16px}
+.sp-lv .sp-ic{grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--k);background:color-mix(in srgb,var(--k) 13%,transparent)}
+.sp-lv .sp-ic svg{width:22px;height:22px}
+.sp-lv b{align-self:end;font-size:16px;font-weight:650}.sp-lv small{align-self:start}
+:root[data-theme="dark"] .sp-lv .sp-ic{color:color-mix(in srgb,var(--k) 55%,#fff);background:color-mix(in srgb,var(--k) 26%,transparent)}
+@media (min-width:900px){.sp-pane>.sp-grid:has(.sp-lv){grid-template-columns:repeat(4,1fr);gap:12px}}
+@media (prefers-reduced-motion:reduce){.sp-opt{transition:none}.sp-opt:hover,.sp-opt:active{transform:none}}`;
 
 export function mountStudyPicker(el, { title = "What are you studying?", sub = "Pick your level, subject and exam board to see exactly what's on your specification, and the lessons for each part.", more = true } = {}) {
   if (!el) return;
@@ -75,7 +90,7 @@ export function mountStudyPicker(el, { title = "What are you studying?", sub = "
   const focusPane = () => el.querySelector(".sp-pane .sp-opt, .sp-pane input")?.focus({ preventScroll: true });
   async function draw(moved = false) {
     if (!level) {
-      frame(`<div class="sp-grid">${LEVELS.map((l) => `<button type="button" class="sp-opt" data-level="${l.key}"><b>${esc(l.name)}</b><small>${esc(l.sub)}</small></button>`).join("")}</div>`, "level");
+      frame(`<div class="sp-grid">${LEVELS.map((l) => `<button type="button" class="sp-opt sp-lv" data-level="${l.key}" style="--k:${(LOOK[l.key] || ["", "#4641ff"])[1]}">${LOOK[l.key] ? `<span class="sp-ic">${icon(LOOK[l.key][0])}</span>` : ""}<b>${esc(l.name)}</b><small>${esc(l.sub)}</small></button>`).join("")}</div>`, "level");
       el.querySelectorAll("[data-level]").forEach((b) => b.addEventListener("click", () => { level = b.dataset.level; draw(true); }));
       // warm the catalogue as soon as the student shows interest
       el.querySelector(".sp-grid").addEventListener("pointerover", () => loadGraph(), { once: true });

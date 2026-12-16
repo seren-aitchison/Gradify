@@ -33,7 +33,7 @@ import { logEvent, history } from "../ui/history.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { continueItems } from "./continue-view.js";
 import { mountResourceActions } from "../ui/resource-actions.js";
-import { pageOps } from "../ui/quick-actions.js";
+import { pageOps, openCreate } from "../ui/quick-actions.js";
 import { mountSyncStatus } from "../ui/sync-status.js";
 import { resourceFromPlace } from "../core/resource.js";
 import { mistakes } from "../data/links.js";
@@ -175,6 +175,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     side.innerHTML = `<div class="lo-side-head"><span class="lo-side-title">${esc(appName)}</span>
         <button type="button" class="lo-rail" data-rail aria-pressed="${rail}" aria-label="${rail ? "Expand the sidebar" : "Collapse the sidebar to icons"}" title="${rail ? "Expand" : "Collapse"} sidebar ([)">${uiIcon(rail ? "right" : "left")}</button>
         <button type="button" class="lo-close" data-close aria-label="Close menu">${uiIcon("close")}</button></div>
+      <button type="button" class="lo-new" data-new title="Create something new (C)">${uiIcon("plus")}<span>New</span></button>
       <button type="button" class="lo-find" data-find title="Search (${isMac() ? "⌘K" : "Ctrl+K"})">${uiIcon("search")}<span>Search or jump to…</span><kbd>${isMac() ? "⌘K" : "/"}</kbd></button>
       ${mine.length ? group("pinned", "Pinned", mine.map((p, i) => placeRow(p, "pin", i)).join(""), { open: !folded.has("pinned"), cls: "lo-mine" }) : ""}
       ${seen.length ? group("recent", "Recent", seen.map((p) => placeRow(p, "recent")).join(""), { open: !folded.has("recent"), cls: "lo-mine" }) : ""}
@@ -246,6 +247,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     }
     if (e.target.closest("[data-close]")) { closeDrawer(true); return; }
     if (e.target.closest("[data-find]")) { closeDrawer(); pal.open(); return; }
+    if (e.target.closest("[data-new]")) { closeDrawer(); openCreate({ app: appPath, store }); return; }
     const un = e.target.closest("[data-unpin]");
     if (un) {
       const i = Number(un.dataset.unpin), item = pins()[i]; if (!item) return;
