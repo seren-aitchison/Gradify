@@ -35,6 +35,14 @@ export const COMPARE = [
     wins: "Quizlet wins on its library of shared sets, its classroom games and the number of students already using it. If your whole class shares one Quizlet set, use it.",
   },
   {
+    slug: "gradify-vs-knowt", name: "Gradify vs Knowt",
+    title: "Gradify vs Knowt (2026): Which Is Better for UK Exams?",
+    description: "Gradify vs Knowt, honestly compared: UK exam boards (GCSE, A level), cards checked against your notes, AI tools, AP and SAT prep, and price.",
+    answer: "Use Knowt if you're studying for AP, SAT or ACT, or want an all-in-one AI app with lecture recording, voice tutoring and an exam predictor. Use Gradify if you're revising for GCSEs, A levels or a UK degree: lessons checked against the specification, and flashcards made from your own notes and checked against them.",
+    rows: [["Built for", "UK exams: GCSE, A level, Scottish qualifications and UK degrees, by exam board", "US exams: its homepage features AP, SAT and ACT prep"], ["Flashcards from your own notes or PDF", "Yes, each linked to the line it came from", "Yes: upload up to 30 files and its AI makes notes and flashcards"], ["Cards checked against your notes", "Yes: mismatches marked to check, and never a paid feature", "Not described on its homepage"], ["Courses and lessons", "Free lessons in 30+ subjects, checked against the official specification before they go live", "Mostly user-made sets, plus its AP, SAT and ACT materials"], ["Lecture recording, voice tutor, podcasts", "No", "Yes: its main selling points"], ["Exam predictor and study plan", "Study plan paced to your exam date, built from what you're forgetting", "Yes: predicts exam content from your course files"], ["Quizlet import", "No", "Yes, plus Kahoot and YouTube"], ["Price", FREE_CELL, "Free flashcards and Learn mode; AI features are capped on the free plan, with a paid plan for more"]],
+    wins: "Knowt wins on breadth (lecture recording, voice tutoring, podcasts), on importing Quizlet sets, and on AP, SAT and ACT prep, where it's far bigger than Gradify. If you're a US student, use Knowt. Gradify is for students whose exams are set by AQA, Edexcel, OCR, WJEC, Eduqas or SQA.",
+  },
+  {
     slug: "gradify-vs-anki", name: "Gradify vs Anki",
     title: "Gradify vs Anki (2026): Which Flashcard App Is Better?",
     description: "Gradify vs Anki, honestly compared: making cards, scheduling (both use FSRS), shared decks, add-ons, ease of use and price. When to use each, and how to use both.",
