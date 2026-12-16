@@ -318,7 +318,7 @@
       if (current === "pro" && plan === "plus") return `<p>Included in your Gradify Ultra.</p>`;
       if (!canBuy[plan]) return notifyForm(`notify-${plan}`, plan === "plus" ? PLUS_LIST : PRO_LIST);
       const trial = plan === "plus" ? trialFor(sub) : 0;
-      if (!signedIn) return `<a class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" href="/app.html#/account">${trial ? `Sign in to start your ${trial}-day free trial` : `Sign in to get ${name}`}</a><p>Sign in first so ${name} is added to your account.</p>`;
+      if (!signedIn) return `<a class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-signin-back href="/app.html#/account">${trial ? `Sign in to start your ${trial}-day free trial` : `Sign in to get ${name}`}</a><p>Sign in first so ${name} is added to your account.</p>`;
       const yearly = plan === "plus" && PLUS_YEAR_PENCE ? `<button class="btn btn-ghost lg" data-buy="plus" data-interval="year" type="button">Or ${pounds(PLUS_YEAR_PENCE)} a year${PLAN_PRICES.plus.month * 12 > PLUS_YEAR_PENCE ? ` (save ${pounds(PLAN_PRICES.plus.month * 12 - PLUS_YEAR_PENCE)})` : ""}</button>` : "";
       if (trial) return `<button class="btn btn-primary lg" data-buy="plus" type="button">Start your ${trial}-day free trial</button>${yearly}<p>Free for ${trial} days, then ${pounds(PLAN_PRICES.plus.month)} a month. Stripe asks for a card; cancel before the trial ends and you won't be charged.</p>`;
       return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${pounds(PLAN_PRICES[plan].month)} a month</button>${yearly}<p>Secure checkout by Stripe. Cancel any time.</p>`;
@@ -341,7 +341,7 @@
       if (PRO_ON_SALE) { $("#pro-plan").classList.remove("later"); $(".plans").classList.add("three"); $("#pro-plan .tag").textContent = "Everything in Pro, with Gradify AI"; }
       $("#free-cta").innerHTML = signedIn
         ? `<a class="btn btn-ghost lg" href="/app.html">${plan === "free" ? "Keep learning" : "Open Gradify"}</a>`
-        : `<a class="btn btn-ghost lg" href="/app.html#/account">Start free</a><p>Sign in with email or Google. No card needed.</p>`;
+        : `<a class="btn btn-ghost lg" href="/app.html#/account">Start free</a><p>Sign in with an email link or a password. No card needed.</p>`;
       $("#plus-cta").innerHTML = ctaFor("plus", plan);
       $("#pro-cta").innerHTML = ctaFor("pro", plan);
       document.querySelectorAll("form.notify").forEach((f) => f.addEventListener("submit", async (e) => {
@@ -352,6 +352,8 @@
         catch (err) { msg.textContent = err.invalid ? err.message : "Sorry, that didn't work. Please try again in a moment."; input.focus(); }
         finally { btn.disabled = false; }
       }));
+      // after signing in (the email link may open in this same browser later), come straight back here to pay
+      document.querySelectorAll("[data-signin-back]").forEach((a) => a.addEventListener("click", () => { try { localStorage.setItem("gradify.after-signin", "/pricing.html"); } catch { /* storage blocked */ } }));
       document.querySelectorAll("[data-buy]").forEach((b) => b.addEventListener("click", (e) => go(e.currentTarget, () => (track("checkout_start", "Gradify", { path: `/plus/checkout/${b.dataset.buy}` }), startCheckout(store, b.dataset.buy, b.dataset.interval === "year" ? "year" : "month", "/pricing.html")))));
       document.querySelectorAll("[data-manage]").forEach((b) => b.addEventListener("click", (e) => go(e.currentTarget, () => openPortal(store, "/pricing.html"))));
     }

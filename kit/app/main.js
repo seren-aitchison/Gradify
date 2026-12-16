@@ -2630,6 +2630,8 @@ async function start() {
   }
   // goals made on this device move into the account; retried on every signed-in visit until they're all there
   if (user) { try { const r = await cloud.moveGoals(local); if (r.moved) toast(`Moved ${r.moved} goal${r.moved === 1 ? "" : "s"} from this device into your account.`); } catch (e) { console.warn("Goals stay on this device for now", e?.message); } }
+  // someone who chose "Sign in to get Gradify Pro" on the pricing page goes straight back to pay (set by pricing.html; one hop, same-site paths only)
+  if (user) { try { const back = localStorage.getItem("gradify.after-signin"); if (back) { localStorage.removeItem("gradify.after-signin"); if (/^\/[a-z0-9\-./]*$/i.test(back) && !back.startsWith("//")) { location.replace(back); return; } } } catch { /* storage blocked */ } }
   if (user) recordFirstTouch(cloud.db, user).then(() => recordSavePrompt(cloud.db, user));
   if (user) claimIfReferred(cloud, user).catch(() => {});   // a friend's invite link (kit/data/referrals.js)
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
