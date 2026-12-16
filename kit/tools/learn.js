@@ -8,7 +8,7 @@
 import { mountPicker } from "./pick.js";
 import { catalogue, unitMaterial, loadUnit, fromLesson, shuffle, termQuestions, plain } from "./material.js";
 import { speak, wait, stop, canSpeak, voicePicker } from "./voice.js";
-import { backLink, esc, useTool, toolIcon } from "./tools.js";
+import { backLink, esc, useTool, toolIcon, isTouch } from "./tools.js";
 import { loadIndex } from "./search.js";
 import { toast } from "../ui/feedback.js";
 
@@ -123,7 +123,7 @@ async function explain(view, ctx) {
     out.innerHTML = `<div class="ex panel glass"><canvas class="ex-stage" width="1280" height="720" aria-label="Explainer: ${esc(m.title)}"></canvas>
       <p class="ex-cap" aria-live="polite"></p>
       <ol class="ex-scenes" aria-label="Scenes">${scenes.map((sc, i) => `<li><button type="button" data-scene="${i}" ${i ? "" : 'aria-current="true"'}><span class="ex-n">${i + 1}</span>${esc(sc.h.length > 28 ? `${sc.h.slice(0, 26)}…` : sc.h)}</button></li>`).join("")}</ol>
-      <p class="ex-meta sub"><span data-len></span> · Space plays and pauses, ← → change scene</p>
+      <p class="ex-meta sub"><span data-len></span> · ${isTouch() ? "Tap a scene to jump to it" : "Space plays and pauses, ← → change scene"}</p>
       <div class="tl-bar"><button type="button" class="btn btn-primary lg btn-sm" data-play><span>Play</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-prev aria-label="Previous scene">‹</button><button type="button" class="btn btn-ghost lg btn-sm" data-next aria-label="Next scene">›</button>
       <button type="button" class="btn btn-light lg btn-sm" data-rec title="A silent video with the captions on screen: a browser can't record its own voice"><span>Download video</span></button>
       <button type="button" class="btn btn-ghost lg btn-sm" data-srt title="Captions to add to any video editor or player"><span>Captions (.srt)</span></button>

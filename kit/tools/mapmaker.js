@@ -4,6 +4,7 @@
 // browser as it changes. Exports as a 4K PNG, SVG or Markdown, like the lesson maps.
 import { lessonPicker, factKey, useTool, backLink, takePicked, esc } from "./tools.js";
 import { map as loadMap, saveMap, deleteMap, uid } from "./store.js";
+import { isTouch } from "./tools.js";
 import { mindElixirLean, elixirTheme, scene, toSvg, toPng, paletteFor, recolour } from "../maps/view.js";
 import { split } from "../maps/build.js";
 import { branchesOf, countIdeas, statsOf, findIdeas, setExpanded, cardLines, starterBranches, STARTERS } from "./outline.js";
@@ -45,7 +46,8 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
       <span class="tl-seg" role="group" aria-label="Show"><button type="button" data-act="fold" title="Fold every branch so only the main ideas show">Main ideas</button><button type="button" data-act="unfold" title="Open every branch">Show all</button></span>
       <span class="tl-seg" role="group" aria-label="Study this map"><button type="button" data-act="recall" aria-pressed="false" title="Hide the details and click each to check you remember it">Test myself</button><button type="button" data-act="cards" title="Turn the map into flashcards">Make flashcards</button></span>
       <button type="button" class="tl-mini" data-act="panel" aria-pressed="true" title="Show or hide the panel that adds ideas">Side panel</button>
-      <span class="tl-seg" role="group" aria-label="View tools"><button type="button" data-act="layout" title="Spread the branches both sides of the centre, or all to the right">Layout: both sides</button><button type="button" data-act="focus" title="Zoom to the selected idea and its branch">Focus</button><button type="button" data-act="copy" title="Copy the map as an indented outline">Copy outline</button><button type="button" data-act="full" aria-pressed="false" title="Fill the screen">Full screen</button><button type="button" data-act="keys" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts">?</button></span>
+      <span class="tl-seg" role="group" aria-label="View tools"><button type="button" data-act="layout" title="Spread the branches both sides of the centre, or all to the right">Both sides</button><button type="button" data-act="focus" title="Zoom to the selected idea and its branch">Focus</button><button type="button" data-act="copy" title="Copy the map as an indented outline">Copy outline</button><button type="button" data-act="full" aria-pressed="false" title="Fill the screen">Full screen</button><button type="button" data-act="keys" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts" class="tl-kbd">?</button></span>
+      <span class="tl-seg" role="group" aria-label="Edit the selected idea"><button type="button" data-edit="child" title="Add a sub-idea to the selected idea">+ Child</button><button type="button" data-edit="sibling" title="Add an idea beside the selected one">+ Sibling</button><button type="button" data-edit="rename" title="Rename the selected idea">Rename</button><button type="button" data-edit="remove" title="Remove the selected idea">Remove</button></span>
       <span class="tl-swatches" role="group" aria-label="Colour the selected branch">${paletteFor(document.documentElement.dataset.theme !== "light").map((c, i) => `<button type="button" class="tl-sw" data-colour="${i}" style="--c:${c}" aria-label="Colour ${i + 1}" title="Colour the selected branch"></button>`).join("")}</span></div>
     <div class="tl-keys" hidden role="note"><b>Keyboard</b><span><kbd>Tab</kbd> child</span><span><kbd>Enter</kbd> sibling</span><span><kbd>F2</kbd> or double-click rename</span><span><kbd>Del</kbd> remove</span><span><kbd>Ctrl</kbd>+<kbd>Z</kbd> undo</span><span><kbd>Ctrl</kbd>+<kbd>C</kbd>/<kbd>V</kbd> copy, paste</span><span><kbd>Space</kbd> fold</span><span>Arrows move around</span><span>Scroll to pan, pinch or <kbd>Ctrl</kbd>+scroll to zoom</span></div>
     <div class="tl-split"><aside class="tl-side panel glass"><div class="tl-seg tl-sidetabs" role="tablist" aria-label="Add to the map"><button type="button" role="tab" aria-selected="true" data-side="lessons">From lessons</button><button type="button" role="tab" aria-selected="false" data-side="paste">Paste notes</button></div>
@@ -54,7 +56,7 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
         <textarea class="tl-text tl-paste-text" aria-label="Notes or an outline to add" placeholder="# Cells&#10;## Organelles&#10;- Nucleus&#10;  - holds the DNA&#10;- Mitochondria"></textarea>
         <div class="tl-sh"><button type="button" class="btn btn-primary lg btn-sm" data-act="paste-add" disabled><span>Add to the map</span></button><span class="tl-paste-n sub" aria-live="polite"></span></div></div></aside>
       <div class="tl-stage"><div class="tl-loading" role="status">Loading your map…</div><div class="tl-start" hidden><b>Start your map</b><span class="sub">Pick a way in. You can mix them, and move everything afterwards.</span><div class="tl-start-row"><button type="button" class="btn btn-primary lg btn-sm" data-start="lessons"><span>Pick facts from lessons</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-start="paste"><span>Paste notes</span></button></div><div class="tl-start-row"><span class="sub">Or start from a shape:</span>${Object.entries(STARTERS).map(([k, v]) => `<button type="button" class="tl-mini" data-start="${k}">${esc(v.name)}</button>`).join("")}</div></div><div class="tl-map mm-canvas" tabindex="0" aria-label="Your mind map. Double-click an idea to rename it, Tab adds a child, Enter a sibling, Delete removes it."></div>
-      <p class="tl-help sub">Double-click to rename · Tab: add a child · Enter: add a sibling · Delete: remove · drag to move</p></div></div></div>`;
+      <p class="tl-help sub">${isTouch() ? "Tap an idea, then use Child, Sibling, Rename or Remove above · drag to move · pinch to zoom" : "Double-click to rename · Tab: add a child · Enter: add a sibling · Delete: remove · drag to move"}</p></div></div></div>`;
   const stageEl = view.querySelector(".tl-stage"), loadingEl = stageEl.querySelector(".tl-loading");
   const MindElixir = await libP;
   const dark = document.documentElement.dataset.theme !== "light";
@@ -179,7 +181,7 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
     else if (act === "fold") foldAll(true);
     else if (act === "unfold") foldAll(false);
     else if (act === "layout") {
-      const right = b.dataset.dir !== "right"; b.dataset.dir = right ? "right" : "side"; b.textContent = right ? "Layout: to the right" : "Layout: both sides";
+      const right = b.dataset.dir !== "right"; b.dataset.dir = right ? "right" : "side"; b.textContent = right ? "Right only" : "Both sides";
       const d = mind.getData(); mind.direction = right ? MindElixir.RIGHT : MindElixir.SIDE; mind.refresh(d); save(); settle();
     } else if (act === "focus") {
       const t = mind.currentNode; if (t) { mind.scrollIntoView?.(t); mind.scale(Math.min(1.6, Math.max(mind.scaleVal || 1, 1))); mind.scrollIntoView?.(t); } else ctx.toast?.("Click an idea first.");
@@ -203,6 +205,18 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
       ctx.toast?.(fresh.length ? `${fresh.length} ${fresh.length === 1 ? "card" : "cards"} saved to "${title}" in your flashcards.` : "Those cards are already in your flashcards.");
     }
   });
+  // the same edits as the keyboard (Tab, Enter, F2, Delete), as buttons a finger can reach
+  view.querySelector('[aria-label="Edit the selected idea"]').addEventListener("click", (e) => {
+    const b = e.target.closest("[data-edit]"); if (!b) return;
+    const t = mind.currentNode || (b.dataset.edit === "child" ? mind.findEle("root") : null);
+    if (!t) { ctx.toast?.("Tap an idea first."); return; }
+    const root = t.nodeObj?.id === "root";
+    if (b.dataset.edit === "child") mind.addChild(t);
+    else if (b.dataset.edit === "sibling") { if (root) mind.addChild(t); else mind.addSibling(t); }
+    else if (b.dataset.edit === "rename") mind.beginEdit(t);
+    else if (b.dataset.edit === "remove") { if (root) { ctx.toast?.("The centre idea stays: rename it instead."); return; } mind.removeNodes([t]); }
+    save(); settle();
+  });
   // colour the selected idea's whole branch: its own colour, and the ones beneath it inherit
   view.querySelector(".tl-swatches").addEventListener("click", (e) => {
     const b = e.target.closest("[data-colour]"); if (!b) return;
@@ -222,7 +236,7 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
       (view.querySelector(k === "lessons" ? '[data-pane="lessons"] input' : ".tl-paste-text") || {}).focus?.();
     } else {
       const root = mind.findEle("root"); for (const x of starterBranches(k)) mind.addChild(root, x);
-      save(); settle(); ctx.toast?.("Shape added: double-click any idea to rename it.");
+      save(); settle(); ctx.toast?.(`Shape added: ${isTouch() ? "tap an idea, then Rename" : "double-click any idea to rename it"}.`);
     }
   });
   mind.bus.addListener("operation", () => { refreshUi(); });

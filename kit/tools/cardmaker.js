@@ -3,7 +3,7 @@
 // every card with FSRS spaced repetition (kit/learning/srs.js, the same scheduler as the rest of Gradify).
 // Two ways to review: Card (a rectangular card that flips) or Inline (the notes themselves, with the answers hidden
 // where they are, to reveal in place).
-import { useTool, backLink, takePicked, lessonPicker, factKey, esc } from "./tools.js";
+import { useTool, backLink, takePicked, lessonPicker, factKey, esc, isTouch } from "./tools.js";
 import { parseDeck, cardHtml, suggestCards, clozeAt, imagesIn, lintDeck, importCards, cardIssues, autoCloze, checkAnswer, hintFor, isLeech, deckStats, smartOrder } from "./cards.js";
 import { deck as loadDeck, saveDeck, deleteDeck, schedules, saveSchedule, clearSchedule, addImage, imageUrls, uid } from "./store.js";
 import { schedule, preview, isDue, fmtInterval, recallNow, RATINGS } from "../learning/srs.js";
@@ -278,8 +278,8 @@ async function review(view, ctx, d) {
     const c = queue.shift(); cur = c || null; if (!c) return finish();
     const slip = isLeech(sch[c.id]), canType = typing && c.type !== "cloze";
     view.innerHTML = `<div class="tl tl-review">${top()}
-      <div class="tl-card" role="button" tabindex="0" aria-live="polite" aria-label="Card: press Space to reveal the answer"><div class="tl-c2h"><span class="tl-type">${TYPE[c.type]}</span><span class="tl-c2d">${esc(d.title)}</span></div>
-        <span class="tl-face tl-front">${cardHtml(c.front, src)}<small>${canType ? "Type your answer below" : "Tap or press Space to reveal · H for a hint · 1–4 to rate"}</small></span>
+      <div class="tl-card" role="button" tabindex="0" aria-live="polite" aria-label="Card: activate to reveal the answer"><div class="tl-c2h"><span class="tl-type">${TYPE[c.type]}</span><span class="tl-c2d">${esc(d.title)}</span></div>
+        <span class="tl-face tl-front">${cardHtml(c.front, src)}<small>${canType ? "Type your answer below" : isTouch() ? "Tap the card to reveal the answer" : "Tap or press Space to reveal · H for a hint · 1–4 to rate"}</small></span>
         <p class="tl-hintline" hidden></p>
         <span class="tl-face tl-back" hidden><i class="tl-c2l">Answer</i>${cardHtml(c.back, src)}</span></div>
       ${slip ? `<p class="tl-slip">You've forgotten this one ${sch[c.id].lapses} times. After this, try rewriting it as a clearer question or splitting it: <a href="#/tools/cards/${esc(d.id)}">edit the deck</a>.</p>` : ""}
@@ -292,7 +292,8 @@ async function review(view, ctx, d) {
       if (revealed) return; revealed = true;
       card.classList.add("flipped"); card.querySelector(".tl-back").hidden = false; card.querySelector(".tl-front small").hidden = true; after.hidden = false; view.querySelector(".tl-hintrow")?.remove(); form?.remove();
       if (suggest) after.querySelector(`[data-rate=${suggest}]`).classList.add("suggested");
-      after.querySelector(`[data-rate=${suggest || "good"}]`).focus();
+      after.querySelector(`[data-rate=${suggest || "good"}]`).focus({ preventScroll: true });
+      if (isTouch()) setTimeout(() => after.scrollIntoView({ block: "end", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }), 30);   // the answer and the ratings together, without the keyboard
     };
     const hint = () => { if (revealed) return; hintEl.hidden = false; hintEl.textContent = hintFor(c.type === "cloze" ? (c.back.match(/\*\*([^*]+)\*\*/)?.[1] || c.back) : c.back); };
     card.addEventListener("click", () => { if (!canType) flip(); else form.querySelector("input").focus(); });

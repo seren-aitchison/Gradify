@@ -994,3 +994,16 @@ html:not([data-theme="light"]) .tl-slip { color: #ffd166; }
 .tl-r { position: relative; }
 @media (prefers-reduced-motion: reduce) { .tl-review .tl-card .tl-back { animation: none; } .tl-pv { transition: none; } }
 @media (max-width: 640px) { .tl-review .tl-card { min-height: 230px; padding: 44px 18px 22px; font-size: 20px; } .tl-c2h { left: 16px; right: 16px; top: 12px; } }
+
+/* touch: no keyboard shortcuts on show, rating buttons stay reachable above the app's bottom bar */
+@media (hover: none) and (pointer: coarse) {
+  .tl-kbd, .tl-keys { display: none !important; }
+  .tl-review .tl-after { margin-top: 12px; scroll-margin-bottom: calc(env(safe-area-inset-bottom, 0px) + 190px); }
+  .tl-review .tl-after[hidden] { display: none; }
+  .tl-mtools .tl-seg { flex-wrap: wrap; } .tl-seg button { white-space: nowrap; }
+  .tl-r kbd, .tl-rate kbd { display: none; }
+  .tl-rate { grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 0; }
+  .tl-r { min-height: 56px; }
+  .tl-typed input, .tl-find input { font-size: 16px; }
+  .tl-mini, .tl-seg button { min-height: 40px; }
+}

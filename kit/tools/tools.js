@@ -143,6 +143,8 @@ export async function useTool(tool, key, ctx, view) {
   if (!ok && view) view.innerHTML = `${backLink()}${lockedHtml("tool", { pricing: ctx.pricing, tool: TOOLS[tool] })}`;
   return ok;
 }
+/** A phone or tablet (a finger, no hover): shortcuts that need a keyboard are not shown there, and touch controls are. */
+export const isTouch = () => { try { return matchMedia("(hover: none) and (pointer: coarse)").matches; } catch { return false; } };
 export const backLink = (to = "#/tools", label = "Tools") => `<a class="back tl-back" href="${to}">← ${label}</a>`;
 
 async function hub(view, ctx) {
