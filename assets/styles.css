@@ -658,3 +658,29 @@ body.ds .ds-hero-sec .home-start { margin-top: 18px; display: flex; flex-wrap: w
 .home-more { margin: 18px 0 0; color: var(--mute); font-size: 14px; }
 .home-more a { color: var(--fg); font-weight: 600; }
 @media (max-width: 739px) { .home-who, .plans.home-plans { grid-template-columns: 1fr; } }
+
+/* ---------- The Gradify look, December 2026, on the homepage (docs/DESIGN-SYSTEM.md): knowt's colour panels and
+   Duolingo's buttons. Each "How it works" step is its own soft colour; the sample lesson and the plans are white cards
+   with a hairline that stand off the page; every button stands on its ledge. ---------- */
+:root body.ds:not(#gl) .how-step { --k: #4641ff; background: color-mix(in srgb, var(--k) 8%, #fff) !important; border-radius: 24px !important; }
+:root body.ds:not(#gl) .how-step:nth-child(2) { --k: #d63384; }
+:root body.ds:not(#gl) .how-step:nth-child(3) { --k: #0f8a6b; }
+:root[data-theme="dark"] body.ds:not(#gl) .how-step { background: color-mix(in srgb, var(--k) 16%, #0b0b10) !important; }
+:root body.ds:not(#gl) .how-n { width: 40px; height: 40px; font-size: 17px; background: var(--k) !important; color: #fff !important; box-shadow: 0 3px 0 color-mix(in oklab, var(--k) 70%, #000) !important; }
+:root body.ds:not(#gl) .how-step img { box-shadow: 0 0 0 1px color-mix(in srgb, var(--k) 22%, transparent), 0 18px 40px -24px color-mix(in srgb, var(--k) 60%, transparent); }
+:root body.ds:not(#gl) :is(.home-sample, .plan) { background: var(--gl-sheet) !important; border: 1px solid var(--line-strong) !important; border-radius: 24px !important; box-shadow: 0 4px 0 var(--gl-line-ledge), 0 24px 48px -32px rgba(22, 22, 48, .25) !important; }
+:root body.ds:not(#gl) .plan.plan-pro { border: 2px solid var(--g-accent) !important; box-shadow: 0 4px 0 var(--gl-ledge), 0 24px 48px -28px color-mix(in srgb, var(--g-accent) 50%, transparent) !important;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--g-accent) 7%, var(--gl-sheet)), var(--gl-sheet) 45%) !important; }
+:root body.ds:not(#gl) .home-plans { gap: var(--ds-space-5); }
+:root body.ds:not(#gl) .home-a summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line-strong); box-shadow: 0 2px 0 var(--gl-line-ledge); font-weight: 600; cursor: pointer; list-style: none; }
+:root body.ds:not(#gl) .home-a summary::-webkit-details-marker { display: none; }
+:root body.ds:not(#gl) .home-a summary::before { content: "+"; font-size: 18px; line-height: 1; color: var(--g-accent); }
+:root body.ds:not(#gl) .home-a[open] summary::before { content: "–"; }
+:root body.ds:not(#gl) .home-a[open] > p { margin: 14px 0 0; padding: 14px 18px; border-radius: 16px; background: color-mix(in srgb, #0f8a6b 10%, transparent); border-left: 4px solid #0f8a6b; }
+:root body.ds:not(#gl) .home-a summary:active { transform: translateY(2px); box-shadow: none; }
+/* the plans' and the closing's buttons keep their colours, on a ledge */
+:root body.ds:not(#gl) .plan-cta.btn-pro { box-shadow: 0 3px 0 var(--gl-ledge) !important; }
+:root body.ds:not(#gl) .plan-cta.btn-ghost { box-shadow: 0 3px 0 color-mix(in srgb, var(--ds-accent) 35%, transparent) !important; }
+:root body.ds:not(#gl) :is(#closing, .closing) .btn-primary { box-shadow: 0 4px 0 rgba(0, 0, 0, .18) !important; }
+:root body.ds:not(#gl) :is(.plan-cta, .closing .btn-primary):active { transform: translateY(3px); box-shadow: none !important; }
+@media (prefers-reduced-motion: reduce) { :root body.ds:not(#gl) :is(.plan-cta, .closing .btn-primary, .home-a summary):active { transform: none; } }

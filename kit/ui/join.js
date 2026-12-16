@@ -230,7 +230,7 @@ const CSS = `
 .gj-rb svg{width:28px;height:28px}.gj-rb:hover{transform:translateY(-2px)}.gj-rb:active{transform:translateY(3px);box-shadow:none}
 .gj-or{display:flex;align-items:center;gap:14px;margin:22px 0 18px;color:var(--mute);font-size:14px}.gj-or::before,.gj-or::after{content:"";flex:1;height:1px;background:var(--line-strong)}
 .gj-f{display:grid}
-.gj-input{box-sizing:border-box;width:100%;min-height:54px;margin:0 0 18px;padding:0 22px;border-radius:999px;border:1.5px solid transparent;background:rgba(var(--ink-rgb),.06);color:var(--fg);font:inherit;font-size:17px;transition:border-color .15s,background .15s,box-shadow .15s}
+.gj-input{box-sizing:border-box;width:100%;min-height:54px;margin:0 0 18px;padding:0 22px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--fg) 42%,transparent);background:rgba(var(--ink-rgb),.05);color:var(--fg);font:inherit;font-size:17px;transition:border-color .15s,background .15s,box-shadow .15s}
 .gj-input::placeholder{color:var(--faint)}
 .gj-input:focus{outline:none;border-color:var(--g-accent,#4641ff);background:var(--gl-sheet,#fff);box-shadow:0 0 0 4px color-mix(in srgb,var(--g-accent,#4641ff) 18%,transparent)}
 .gj-input[aria-invalid="true"]{border-color:#d13b4c}
