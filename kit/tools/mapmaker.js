@@ -74,7 +74,8 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
   requestAnimationFrame(fit);
   const split0 = view.querySelector(".tl-split"), panelBtn = view.querySelector('[data-act="panel"]'), startBox = view.querySelector(".tl-start");
   const setPanel = (on) => { split0.classList.toggle("tl-split-solo", !on); panelBtn.setAttribute("aria-pressed", String(on)); try { localStorage.setItem("gradify.tools.mapPanel", on ? "1" : "0"); } catch { /* fine */ } setTimeout(fit, 140); };
-  if ((() => { try { return localStorage.getItem("gradify.tools.mapPanel") === "0"; } catch { return false; } })()) { split0.classList.add("tl-split-solo"); panelBtn.setAttribute("aria-pressed", "false"); }
+  // the panel gives way to the map once there is one, unless the person chose to keep it open
+  if ((() => { try { const v = localStorage.getItem("gradify.tools.mapPanel"); return v === "0" || (v === null && statsOf(m.data.nodeData).ideas >= 3); } catch { return false; } })()) { split0.classList.add("tl-split-solo"); panelBtn.setAttribute("aria-pressed", "false"); }
   // the status line, and the starting choices while the map is empty
   let savedWord = "Saved", recalling = false;
   const refreshUi = () => {
@@ -266,7 +267,8 @@ export function fitTo(mind, stage) {
   try {
     const box = stage.getBoundingClientRect(), visibleH = Math.min(box.height, Math.max(200, innerHeight - Math.max(0, box.top) - 20));
     let e = extent(mind); if (!e || !e.w) return;
-    const k = mind.scaleVal || 1, want = Math.max(0.2, Math.min(1.3, (k * (box.width - 60)) / e.w, (k * (visibleH - 70)) / e.h));
+    const k = mind.scaleVal || 1, n = mind.nodes.querySelectorAll(".me-tpc").length, floor = n <= 25 ? 0.6 : 0.2,
+      want = Math.max(floor, Math.min(1.3, (k * (box.width - 60)) / e.w, (k * (visibleH - 70)) / e.h));
     mind.scale(want); e = extent(mind);
     mind.move(box.left + box.width / 2 - (e.x + e.w / 2), Math.max(box.top, 0) + visibleH / 2 - (e.y + e.h / 2));
   } catch { /* an empty map */ }

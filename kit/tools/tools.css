@@ -927,3 +927,9 @@
 .tl-map .me-main > .me-wrapper > .me-parent > .me-tpc { border-radius: 9px !important; }
 .tl-map .me-children .me-tpc { border-radius: 8px !important; }
 .tl-map .me-root .me-tpc { border-radius: 10px !important; }
+/* readable at the size a small map settles at */
+.tl-map .me-tpc { font-size: 15px; }
+.tl-map .me-children .me-tpc { font-size: 14.5px; font-weight: 450; padding: 7px 14px; }
+.tl-map .me-main > .me-wrapper > .me-parent > .me-tpc { font-size: 15px; font-weight: 500; padding: 8px 16px; }
+.tl-map .me-root .me-tpc { font-size: 20px; }
+.tl-map .me-tpc.selected { outline: 2px solid var(--tl-accent, #4641ff); outline-offset: 2px; box-shadow: none; }
