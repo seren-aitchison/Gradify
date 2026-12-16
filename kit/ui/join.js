@@ -63,17 +63,19 @@ export function mountJoin() {
 const LOGO = `<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="gj-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#gj-g)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const GOOGLE = `<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>`;
 const EYE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>`;
-// what Gradify does, one tile each (true of the free account; no reviews, no numbers that could go stale)
-const TILES = [
-  ["cards", "#4641ff", "Flashcards from your notes", "Each one matched to the line it came from."],
-  ["target", "#c2338f", "Your exact specification", "GCSE, A level and beyond, by exam board."],
-  ["plan", "#0f8a5f", "A plan for your exam date", "Revision spaced out so it sticks."],
-  ["upload", "#c2570c", "PDFs, slides or pasted notes", "One lecture in, a study pack out."],
-  ["progress", "#0a7fa8", "See what's sticking", "Mastery for every topic, not just a score."],
-  ["lesson", "#7a3fd1", "Lessons, one step at a time", "Worked examples and exam-style questions."],
-  ["path", "#a8650a", "Pick up anywhere", "Your phone, your laptop, the library computer."],
-  ["done", "#d13b4c", "Free, for good", "No card needed. Pro only if you want it."],
-];
+// the right-hand side: Gradify's loop played out once, on a real note (no reviews, no numbers that could go stale).
+// A line of notes is picked out, becomes a flashcard that flips, gets its check mark from the line it came from, and
+// the topic's mastery ring fills. Decorative (aria-hidden): the form says everything a screen reader needs.
+const CHECK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>`;
+const DEMO = `<div class="gj-glow"></div>
+      <p class="gj-tag">Notes in.<br><span>Checked flashcards out.</span></p>
+      <div class="gj-demo">
+        <div class="gj-note"><small>Your notes · Biology</small><p>Aerobic respiration happens in the <mark>mitochondria</mark>. It releases energy from glucose.</p><i></i><i></i><i></i></div>
+        <div class="gj-card"><div class="gj-flip"><div class="gj-face"><small>Question</small><b>Where does aerobic respiration happen?</b></div><div class="gj-face gj-back"><small>Answer</small><b>In the mitochondria.</b></div></div>
+          <span class="gj-check">${CHECK}Checked against line 1</span></div>
+        <div class="gj-meter"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="gj-fill" cx="22" cy="22" r="18" pathLength="100"/></svg><span><b>Cell biology</b><small>Mastery rising</small></span></div>
+      </div>
+      <ul class="gj-boards"><li>GCSE</li><li>A level</li><li>Highers</li><li>IB</li><li>University</li></ul>`;
 
 const MODE = {
   up: { h: "Make your free account", sub: "Keep your notes, flashcards and progress, and carry on from any device. <b>We check, we don't guess.</b>", go: "Create free account", auto: "new-password", sw: "Already have an account?", swGo: "Sign in" },
@@ -85,7 +87,7 @@ let open = false;
 export async function openJoin({ reason = "asked" } = {}) {
   if (open) return null;
   open = true;
-  const [{ art }, store] = await Promise.all([import("./art.js"), import("../data/store.js")]);
+  const store = await import("../data/store.js");
   if (!document.getElementById("gj-css")) { const st = document.createElement("style"); st.id = "gj-css"; st.textContent = CSS; document.head.append(st); }
   const id = "gj";
   const root = document.createElement("div");
@@ -117,8 +119,7 @@ export async function openJoin({ reason = "asked" } = {}) {
       </div>
     </div>
     <div class="gj-show" aria-hidden="true">
-      <div class="gj-tiles">${TILES.map(([a, k, t, s], i) => `<div class="gj-tile" style="--k:${k};--i:${i}">${art(a, { size: 72 })}<b>${esc(t)}</b><span>${esc(s)}</span></div>`).join("")}</div>
-      <div class="gj-spot"><div class="gj-hero">${art("course", { size: 220, gleam: true })}<p>Your exact course, <span class="gj-spec">step by step.</span></p></div></div>
+      ${DEMO}
     </div>`;
 
   // everything else on the page goes quiet behind the screen: not clickable, not focusable, not read out, not scrolling
@@ -223,7 +224,7 @@ const CSS = `
 .gj-brand{display:inline-flex;align-items:center;gap:10px;margin-bottom:28px;font-size:22px;letter-spacing:-.02em}
 .gj-brand svg{width:40px;height:40px}.gj-brand b{font-weight:750}
 .gj-h{margin:0;font-size:clamp(34px,4.4vw,52px);line-height:1.04;letter-spacing:-.035em;font-weight:800;outline:none;text-wrap:balance}
-.gj-sub{margin:14px 0 30px;font-size:17px;line-height:1.5;color:var(--mute);text-wrap:pretty}.gj-sub b{color:var(--fg);font-weight:600}
+.gj-sub{margin:14px 0 30px;font-size:17px;line-height:1.5;color:color-mix(in srgb,var(--fg) 76%,transparent);text-wrap:pretty}.gj-sub b{color:var(--fg);font-weight:600}
 .gj-label{display:block;margin:0 0 8px;font-size:15px;font-weight:650;letter-spacing:-.01em}
 .gj-round{display:flex;gap:14px}
 .gj-rb{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;border:1px solid var(--line-strong);background:var(--gl-sheet,#fff);cursor:pointer;box-shadow:0 3px 0 var(--gl-line-ledge,rgba(0,0,0,.1));transition:transform .12s,box-shadow .12s}
@@ -237,43 +238,57 @@ const CSS = `
 .gj-pw{position:relative;display:block}.gj-pw .gj-input{padding-right:58px}
 .gj-eye{position:absolute;right:8px;top:7px;display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:none;color:var(--fg);cursor:pointer}
 .gj-eye svg{width:20px;height:20px}.gj-eye:hover{background:rgba(var(--ink-rgb),.07)}.gj-eye[aria-pressed="true"]{color:var(--g-accent,#4641ff)}
-.gj-hint{margin:-10px 0 14px 22px;font-size:13px;color:var(--mute)}
+.gj-hint{margin:-10px 0 14px 22px;font-size:13px;color:color-mix(in srgb,var(--fg) 68%,transparent)}
 .gj-forgot{justify-self:end;margin:-8px 0 12px;padding:6px 4px;border:0;background:none;color:var(--g-accent,#4641ff);font:600 15px var(--sans);cursor:pointer}
 .gj-err{margin:0 0 12px;min-height:0;color:#c8102e;color:light-dark(#c8102e,#ff6b7d);font-size:14.5px;font-weight:500}.gj-err:empty{display:none}
 .gj-go{min-height:56px;border-radius:999px;border:1px solid var(--calm-solid,#4641ff);background:var(--calm-solid,#4641ff);color:var(--calm-on-solid,#fff);font:700 17px var(--sans);letter-spacing:-.01em;cursor:pointer;box-shadow:0 4px 0 var(--gl-ledge,#2f2ab8);transition:transform .12s,box-shadow .12s,filter .15s}
 .gj-go:hover{filter:brightness(1.08)}.gj-go:active{transform:translateY(4px);box-shadow:none}.gj-go:disabled{opacity:.6;cursor:progress}
-.gj-switch{margin:20px 0 0;text-align:center;font-size:16px;color:var(--mute)}
+.gj-switch{margin:20px 0 0;text-align:center;font-size:16px;color:color-mix(in srgb,var(--fg) 72%,transparent)}
 .gj-switch button{border:0;background:none;padding:6px 2px;color:var(--fg);font:700 16px var(--sans);cursor:pointer}.gj-switch button:hover{text-decoration:underline;text-underline-offset:3px}
-.gj-skip{margin-top:28px;min-height:52px;border-radius:999px;border:1px solid var(--line-strong);background:none;color:var(--fg);font:600 16px var(--sans);cursor:pointer;box-shadow:0 3px 0 var(--gl-line-ledge,rgba(0,0,0,.1));transition:transform .12s,box-shadow .12s,background .15s}
+.gj-skip{margin-top:28px;min-height:52px;border-radius:999px;border:2px solid color-mix(in srgb,var(--fg) 22%,transparent);background:none;color:var(--fg);font:600 16px var(--sans);cursor:pointer;box-shadow:0 3px 0 var(--gl-line-ledge,rgba(0,0,0,.1));transition:transform .12s,box-shadow .12s,background .15s}
 .gj-skip:hover{background:rgba(var(--ink-rgb),.04)}.gj-skip:active{transform:translateY(3px);box-shadow:none}
 .gj-done{outline:none}.gj-done h2{margin:0 0 8px;font-size:26px;letter-spacing:-.02em}.gj-done p{margin:0;color:var(--mute);font-size:17px;line-height:1.5}.gj-done b{color:var(--fg)}
 .gj :is(button,input):focus-visible{outline:3px solid var(--g-accent,#4641ff);outline-offset:3px}
-.gj-show{position:relative;overflow:hidden;border-radius:28px;background:#e9e9f1;isolation:isolate}
-.gj-tiles{position:absolute;inset:-6% 2%;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:28px;align-content:center;transform:rotate(-4deg)}
-.gj-tile{display:grid;justify-items:center;gap:8px;padding:22px 18px;border-radius:20px;background:#fff;text-align:center;box-shadow:0 2px 0 rgba(22,22,48,.06);opacity:0;transform:translateY(16px) scale(.96);transition:opacity .5s cubic-bezier(.2,.8,.2,1),transform .5s cubic-bezier(.2,.8,.2,1);transition-delay:calc(.25s + var(--i) * 70ms)}
-.gj-tile:nth-child(3n+2){margin-top:46px}
-.gj-tile .g-art{--accent:var(--k);width:72px;height:auto}
-.gj-tile b{font-size:15px;line-height:1.25;letter-spacing:-.01em;color:#0d0d18}.gj-tile span{font-size:13px;line-height:1.4;color:#545466}
-.gj.in .gj-tile{opacity:1;transform:none}
-.gj-show::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(22,22,48,.28);pointer-events:none}
-.gj-spot{position:absolute;inset:0;z-index:2;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,#fff 0 31%,rgba(255,255,255,.92) 37%,rgba(255,255,255,0) 54%)}
-.gj-hero{display:grid;justify-items:center;gap:6px;text-align:center;opacity:0;transform:scale(.88);transition:opacity .6s cubic-bezier(.2,.8,.2,1) .15s,transform .6s cubic-bezier(.2,.8,.2,1) .15s}
-.gj.in .gj-hero{opacity:1;transform:none}
-.gj-hero .g-art{--art-ink:#1b1b26;width:min(220px,30vh);height:auto}
-.gj-hero p{margin:0;max-width:12em;text-wrap:balance;font-size:clamp(22px,2.3vw,30px);font-weight:750;letter-spacing:-.025em;color:#0d0d18}
-.gj-spec{background:linear-gradient(90deg,#4641ff,#8c27ca 30%,#c233b0 60%,#d9480f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gj-show{position:relative;overflow:hidden;border-radius:28px;isolation:isolate;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(28px,4vw,56px);color:#fff;background:linear-gradient(160deg,#120f3d 0%,#231a86 48%,#4641ff 100%)}
+.gj-glow{position:absolute;inset:0;z-index:-1;background:radial-gradient(40% 35% at 85% 12%,rgba(240,85,221,.55),transparent 70%),radial-gradient(45% 40% at 10% 95%,rgba(255,122,47,.42),transparent 70%),radial-gradient(30% 30% at 60% 60%,rgba(64,212,177,.22),transparent 70%)}
+.gj-glow::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.4px);background-size:22px 22px;-webkit-mask:linear-gradient(180deg,#000,transparent 70%);mask:linear-gradient(180deg,#000,transparent 70%)}
+.gj-tag{margin:0;font-size:clamp(30px,3.4vw,46px);line-height:1.04;font-weight:800;letter-spacing:-.04em;text-wrap:balance}
+.gj-tag span{background:linear-gradient(90deg,#ffd1f4,#ff9ad5 35%,#ffb36b 75%,#ffe08a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gj-demo{position:relative;align-self:center;justify-self:center;width:min(100%,470px);height:clamp(300px,44vh,400px);margin:18px 0}
+.gj-note,.gj-card,.gj-meter{position:absolute;color:#12122a;background:#fff;border-radius:22px;box-shadow:0 5px 0 rgba(10,8,60,.35),0 30px 60px -30px rgba(0,0,0,.6)}
+.gj-note{left:0;top:4%;width:62%;padding:18px 20px 20px;transform:rotate(-5deg)}
+.gj-note small,.gj-face small{display:block;margin-bottom:8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5b5b72}
+.gj-note p{margin:0 0 12px;font-size:15.5px;line-height:1.45;font-weight:600}
+.gj-note mark{color:inherit;padding:0 3px;border-radius:5px;background:linear-gradient(#ffe066,#ffe066) no-repeat 0 0/0% 100%;animation:gj-mark .7s cubic-bezier(.2,.8,.2,1) .7s forwards}
+.gj-note i{display:block;height:8px;margin-top:8px;border-radius:9px;background:#e7e7ef}.gj-note i:nth-of-type(2){width:82%}.gj-note i:nth-of-type(3){width:58%}
+.gj-card{right:0;top:38%;width:60%;min-height:150px;padding:0;background:none;box-shadow:none;perspective:900px;transform:rotate(4deg);opacity:0;animation:gj-in .55s cubic-bezier(.2,.9,.25,1.2) 1.3s forwards}
+.gj-flip{position:relative;min-height:150px;transform-style:preserve-3d;animation:gj-turn 7s cubic-bezier(.6,0,.2,1) 2.6s infinite}
+.gj-face{position:absolute;inset:0;padding:18px 20px;border-radius:22px;background:#fff;-webkit-backface-visibility:hidden;backface-visibility:hidden;box-shadow:0 5px 0 rgba(10,8,60,.35),0 30px 60px -30px rgba(0,0,0,.6)}
+.gj-face b{display:block;font-size:19px;line-height:1.22;font-weight:800;letter-spacing:-.02em}
+.gj-back{transform:rotateY(180deg);background:#f0fff8;box-shadow:inset 0 0 0 2px #19b37a,0 5px 0 rgba(10,8,60,.35)}
+.gj-back small{color:#0b7a52}
+.gj-check{position:absolute;left:16px;bottom:-18px;display:inline-flex;align-items:center;gap:6px;padding:8px 13px 8px 9px;border-radius:999px;background:#0b7650;color:#fff;font-size:13px;font-weight:800;box-shadow:0 3px 0 #064a32;opacity:0;transform:scale(.6);animation:gj-pop .45s cubic-bezier(.2,.9,.25,1.4) 2.1s forwards}
+.gj-check svg{width:16px;height:16px;padding:2px;border-radius:50%;background:rgba(255,255,255,.22)}
+.gj-meter{left:6%;bottom:0;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 12px;transform:rotate(-2deg);opacity:0;animation:gj-in .5s cubic-bezier(.2,.9,.25,1.2) 2.5s forwards}
+.gj-meter svg{width:48px;height:48px;transform:rotate(-90deg)}.gj-meter circle{fill:none;stroke:#e7e7ef;stroke-width:6}
+.gj-meter .gj-fill{stroke:#4641ff;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:gj-ring 1.4s cubic-bezier(.2,.8,.2,1) 2.9s forwards}
+.gj-meter b{display:block;font-size:15px;font-weight:800}.gj-meter small{font-size:12.5px;font-weight:700;color:#5b5b72}
+.gj-boards{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.gj-boards li{padding:7px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.4);font-size:13.5px;font-weight:700;color:#fff;background:rgba(255,255,255,.08)}
+@media (max-height:820px){.gj-meter{display:none}.gj-demo{height:clamp(260px,40vh,340px)}}
+@keyframes gj-mark{to{background-size:100% 100%}}
+@keyframes gj-in{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+@keyframes gj-pop{to{opacity:1;transform:none}}
+@keyframes gj-ring{to{stroke-dashoffset:22}}
+@keyframes gj-turn{0%,38%{transform:rotateY(0)}46%,88%{transform:rotateY(180deg)}96%,100%{transform:rotateY(360deg)}}
 .gj-pop{opacity:0;transform:translateY(10px);transition:opacity .45s cubic-bezier(.2,.8,.2,1),transform .45s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d) * 60ms)}
 .gj.in .gj-pop{opacity:1;transform:none}
-:root[data-theme="dark"] .gj-show{background:#15151c}
-:root[data-theme="dark"] .gj-tile{background:#1f1f29;box-shadow:none}
-:root[data-theme="dark"] .gj-tile b{color:#f5f5f7}:root[data-theme="dark"] .gj-tile span{color:#a9a9b8}
-:root[data-theme="dark"] .gj-tile .g-art{--art-ink:#e9e9f1;--art-bg:#1f1f29}
-:root[data-theme="dark"] .gj-show::after{background:rgba(0,0,0,.45)}
-:root[data-theme="dark"] .gj-spot{background:radial-gradient(circle at 50% 50%,#000 0 31%,rgba(0,0,0,.92) 37%,rgba(0,0,0,0) 54%)}
-:root[data-theme="dark"] .gj-hero .g-art{--art-ink:#e9e9f1;--art-bg:#000}
-:root[data-theme="dark"] .gj-hero p{color:#f5f5f7}
-:root[data-theme="dark"] .gj-spec{background-image:linear-gradient(90deg,#8f8cff,#c77dff 30%,#f055dd 60%,#ff8a4c)}
 @media (max-width:900px){.gj{grid-template-columns:1fr;padding:0}.gj-show{display:none}.gj-form{align-items:start;padding:32px 22px 0}.gj-in{padding-bottom:110px}.gj-brand{margin-bottom:20px}.gj-sub{margin-bottom:22px}.gj-skip{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:3;margin:0;background:var(--gl-sheet,#fff)}.gj-in::after{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(92px + env(safe-area-inset-bottom,0px));background:linear-gradient(to top,var(--gl-sheet,#fff) 70%,transparent);z-index:2;pointer-events:none}}
-@media (prefers-reduced-motion:reduce){.gj,.gj-pop,.gj-tile,.gj-hero,.gj-go,.gj-skip,.gj-rb{transition:none}.gj-pop,.gj-tile,.gj-hero{opacity:1;transform:none}}
-:root[data-motion="reduce"] :is(.gj-pop,.gj-tile,.gj-hero){transition:none;opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.gj,.gj-pop,.gj-go,.gj-skip,.gj-rb{transition:none}.gj-pop{opacity:1;transform:none}.gj-show *{animation:none!important}.gj-card,.gj-meter,.gj-check{opacity:1;transform:none}.gj-check{transform:none}.gj-note mark{background-size:100% 100%}.gj-meter .gj-fill{stroke-dashoffset:22}}
+:root[data-motion="reduce"] :is(.gj-pop){transition:none;opacity:1;transform:none}
+:root[data-motion="reduce"] .gj-show *{animation:none!important}
+:root[data-motion="reduce"] :is(.gj-card,.gj-meter,.gj-check){opacity:1}
+:root[data-motion="reduce"] .gj-check{transform:none}
+:root[data-motion="reduce"] .gj-note mark{background-size:100% 100%}
+:root[data-motion="reduce"] .gj-meter .gj-fill{stroke-dashoffset:22}
 @media print{.gj{display:none}}`;
