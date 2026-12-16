@@ -82,7 +82,7 @@
     <script type="module" src="/kit/core/hubnav.js"></script>
     <!-- /hub-header -->
   </div>
-  <main id="main">
+  <main id="main" hidden>
     <h1>Gradify AI usage</h1>
     <p class="lede">For Gradify's owners: requests, tokens and estimated Anthropic spend this month, against the budgets and caps that the server enforces. Learners are shown by the start of their account id, never by email. Read-only: settings change in the Supabase SQL editor (docs/AI.md).</p>
     <div class="actions"><button class="btn btn-primary btn-sm lg" id="refresh" type="button">Refresh</button><a class="btn btn-ghost btn-sm lg" href="/app.html#/account">Account</a></div>
@@ -167,12 +167,17 @@
       hover(o.by_day);
     }
 
+    const main = document.getElementById("main");
     async function load() {
-      if (!SUPABASE_URL || !window.supabase) { out.innerHTML = `<p class="note">Gradify accounts aren't configured on this site.</p>`; return; }
+      if (!SUPABASE_URL || !window.supabase) { main.hidden = false; out.innerHTML = `<p class="note">Gradify accounts aren't configured on this site.</p>`; return; }
       const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
       const { data: { session } } = await sb.auth.getSession();
-      if (!session) { out.innerHTML = `<p class="note">Sign in on the <a href="/app.html#/account">Account</a> page with an owner's account, then come back.</p>`; return; }
+      // owners only: anyone not signed in, or signed in but not on the owners list, goes to the home page
+      // (the data is protected by the database either way: ai_admin_overview refuses anyone else)
+      if (!session) { location.replace("/"); return; }
       const { data, error } = await sb.rpc("ai_admin_overview");
+      if (error?.code === "42501") { location.replace("/"); return; }
+      main.hidden = false;
       if (error) { out.innerHTML = `<p class="note">${error.code === "42501" ? "This page is for Gradify's owners. Your account isn't on the owners list (docs/AI.md says how to add it)." : `The usage couldn't be loaded: ${esc(error.message)}`}</p>`; return; }
       render(data);
     }
