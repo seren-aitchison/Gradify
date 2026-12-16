@@ -373,3 +373,32 @@ test("the Tools hub: find a tool by what it does, order what you made, say how l
   assert.equal(ago(now - 5_000, now), "just now"); assert.equal(ago(now - 5 * 60_000, now), "5 min ago"); assert.equal(ago(now - 3 * 86400_000, now), "3 days ago"); assert.equal(ago(0, now), "");
   assert.deepEqual(recentTools(["quiz", "gone", "map"]).map((t) => t.id), ["quiz", "map"]);
 });
+
+test("mind map: stats, find, fold, flashcards and starters read a finished map", async () => {
+  const { statsOf, findIdeas, setExpanded, cardLines, starterBranches, STARTERS } = await import("../kit/tools/outline.js");
+  const root = { id: "r", topic: "Cells", children: [
+    { id: "a", topic: "Organelles", children: [{ id: "a1", topic: "Nucleus", children: [{ id: "a1x", topic: "holds the DNA" }] }, { id: "a2", topic: "Mitochondria", note: "site of aerobic respiration" }] },
+    { id: "b", topic: "Membranes", children: [{ id: "b1", topic: "Osmosis" }] },
+  ] };
+  assert.deepEqual(statsOf(root), { ideas: 6, branches: 2, depth: 3 });
+  assert.deepEqual(statsOf({ topic: "x", children: [] }), { ideas: 0, branches: 0, depth: 0 });
+  assert.deepEqual(findIdeas(root, "DNA"), ["a1x"]);
+  assert.deepEqual(findIdeas(root, "aerobic respiration"), ["a2"]);   // notes count
+  assert.deepEqual(findIdeas(root, ""), []);
+  assert.deepEqual(findIdeas(root, "cells"), [], "the centre isn't an idea");
+  // fold everything below the branches, then open it again
+  const folded = structuredClone(root);
+  assert.equal(setExpanded(folded, 2, false), 1);   // only Nucleus (depth 2) has sub-ideas; the branches stay open
+  assert.equal(folded.children[0].children[0].expanded, false);
+  assert.equal(folded.children[0].expanded, undefined);
+  assert.equal(setExpanded(folded, 1, true), 1);
+  assert.equal(folded.children[0].children[0].expanded, true);
+  // flashcards: parents list their children; notes make term/definition cards
+  const lines = cardLines(root);
+  assert.ok(lines.includes("Cells: the main branches >> Organelles; Membranes"));
+  assert.ok(lines.includes("Cells: Organelles >> Nucleus; Mitochondria"));
+  assert.ok(lines.includes("Organelles: Nucleus >> holds the DNA"));
+  assert.ok(lines.includes("Mitochondria :: site of aerobic respiration"));
+  assert.ok(lines.every((l) => (l.match(/ >> | :: /g) || []).length === 1), "one separator a line");
+  for (const k of Object.keys(STARTERS)) { const b = starterBranches(k); assert.ok(b.length >= 3 && b.every((x) => x.id && x.topic)); }
+});

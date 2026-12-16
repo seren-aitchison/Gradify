@@ -52,3 +52,51 @@ export function branchesOf(text) {
 
 /** How many ideas a set of branches holds (so the button can say "Add 12 ideas"). */
 export const countIdeas = (bs) => bs.reduce((a, b) => a + 1 + countIdeas(b.children || []), 0);
+
+// ---------- reading a finished map (the editor's status line, find, collapse, study tools) ----------
+/** How big a map is: ideas (without the centre), branches off the centre, and how deep it goes. Pure. */
+export function statsOf(root) {
+  let ideas = 0, depth = 0;
+  const walk = (n, d) => { if (d > 0) ideas++; depth = Math.max(depth, d); (n.children || []).forEach((c) => walk(c, d + 1)); };
+  walk(root || { children: [] }, 0);
+  return { ideas, branches: (root?.children || []).length, depth };
+}
+/** The ids of ideas whose words (or note) contain every word of `q`, in map order. Pure. */
+export function findIdeas(root, q) {
+  const ws = String(q || "").toLowerCase().split(/\s+/).filter(Boolean), out = [];
+  if (!ws.length) return out;
+  const walk = (n, d) => { const t = `${n.topic || ""} ${n.note || ""}`.toLowerCase(); if (d > 0 && ws.every((w) => t.includes(w))) out.push(n.id); (n.children || []).forEach((c) => walk(c, d + 1)); };
+  walk(root, 0);
+  return out;
+}
+/** Fold (or unfold) every idea at depth `from` or deeper that has sub-ideas (1 = the branches themselves, so folding shows only branches). Mutates; returns how many changed. */
+export function setExpanded(root, from, on) {
+  let n = 0;
+  const walk = (x, d) => { if (d >= from && (x.children || []).length && (x.expanded !== false) === !on) { x.expanded = on; n++; } (x.children || []).forEach((c) => walk(c, d + 1)); };
+  walk(root, 0);
+  return n;
+}
+const flat = (s) => String(s || "").replace(/\s+/g, " ").replace(/\s*(>>|::)\s*/g, " ").trim();
+/** Flashcard lines from a map: an idea with sub-ideas becomes "idea >> a; b; c", a leaf with a note becomes "idea :: note". Pure. */
+export function cardLines(root) {
+  const out = [];
+  const walk = (n, trail) => {
+    const kids = (n.children || []).filter((c) => flat(c.topic));
+    if (trail.length && kids.length) out.push(`${`${flat(trail[trail.length - 1])}: `}${flat(n.topic)} >> ${kids.map((c) => flat(c.topic)).join("; ")}`);
+    else if (trail.length && n.note && flat(n.note) !== flat(n.topic)) out.push(`${flat(n.topic)} :: ${flat(n.note)}`);
+    if (!trail.length && kids.length) out.push(`${flat(n.topic)}: the main branches >> ${kids.map((c) => flat(c.topic)).join("; ")}`);
+    kids.forEach((c) => walk(c, [...trail, n.topic]));
+  };
+  walk(root, []);
+  return out;
+}
+/** Starter shapes for an empty map: branches ready to add. */
+export const STARTERS = {
+  topic: { name: "A topic and its parts", branches: ["Definition", "Key terms", "How it works", "Examples", "Common mistakes"] },
+  compare: { name: "Compare two things", branches: [{ t: "Thing A", c: ["What it is", "Strengths", "Weaknesses"] }, { t: "Thing B", c: ["What it is", "Strengths", "Weaknesses"] }, { t: "Similarities", c: [] }, { t: "Differences", c: [] }] },
+  cause: { name: "Causes and effects", branches: [{ t: "Causes", c: ["Cause 1", "Cause 2", "Cause 3"] }, { t: "The event", c: [] }, { t: "Effects", c: ["Short term", "Long term"] }] },
+};
+export function starterBranches(kind) {
+  const s = STARTERS[kind]; if (!s) return [];
+  return s.branches.map((b) => (typeof b === "string" ? node(b) : node(b.t, b.c.map((x) => node(x)))));
+}
