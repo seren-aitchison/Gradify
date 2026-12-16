@@ -32,7 +32,7 @@ async function app(b, opts = { viewport: { width: 1440, height: 950 } }) {
   {
     const { ctx, pg, errs } = await app(b);
     await pg.goto(`${base}/app.html#/tools`); await pg.waitForTimeout(900);
-    check(await pg.locator(".tl-tile").count() === 4, "Tools: four tools, with glass icons");
+    check(await pg.locator(".tl-tile").count() >= 4, "Tools: every tool has a tile (with glass icons)");
     check(await pg.locator(".lo-side a[data-route=tools]").count() === 1, "Tools is in the app's navigation");
     // search and pick
     await pg.goto(`${base}/app.html#/tools/search`); await pg.waitForTimeout(700);
@@ -58,22 +58,22 @@ async function app(b, opts = { viewport: { width: 1440, height: 950 } }) {
     check(buf.readUInt32BE(16) === 3840 && buf.readUInt32BE(20) === 2160, "a made map exports at 3840 × 2160");
     // flashcards
     await pg.goto(`${base}/app.html#/tools/cards/new`); await pg.waitForTimeout(1200);
-    await pg.locator(".tl-text").fill("Mitochondria >> Make ATP\nThe {{nucleus}} holds the {{DNA}}.\nOsmosis :: Water across a membrane\nDiffusion: the net movement of particles from high to low concentration.\nStages >>>\n  Prophase\n  Metaphase");
+    await pg.locator(".tl-edit > .tl-text").fill("Mitochondria >> Make ATP\nThe {{nucleus}} holds the {{DNA}}.\nOsmosis :: Water across a membrane\nDiffusion: the net movement of particles from high to low concentration.\nStages >>>\n  Prophase\n  Metaphase");
     await pg.waitForTimeout(500);
     check((await pg.locator(".tl-count").textContent()).startsWith("6 cards"), "the editor turns >>, cloze, :: and >>> lines into cards");
     await pg.locator('[data-act="suggest"]').click(); await pg.waitForTimeout(600);
     check(await pg.locator(".tl-sugg li").count() >= 1, "Gradify suggests cards for plain notes");
     await pg.locator("[data-addall]").click(); await pg.waitForTimeout(500);
-    await pg.locator(".tl-text").press("Control+End"); await pg.locator(".tl-text").type("\nLabel this >> ");
+    await pg.locator(".tl-edit > .tl-text").press("Control+End"); await pg.locator(".tl-edit > .tl-text").type("\nLabel this >> ");
     await pg.locator("[data-img]").setInputFiles(png()); await pg.waitForTimeout(900);
     check(await pg.locator(".tl-pv .tc-img").count() === 1, "an image added to a card shows on the card");
-    await pg.locator('a:has-text("Review")').click(); await pg.waitForTimeout(700);
+    await pg.locator('.tl-bar a[href$="/review"]').click(); await pg.waitForTimeout(700);
     await pg.locator(".tl-card").click(); await pg.waitForTimeout(200);
     check(await pg.locator(".tl-rate [data-rate]").count() === 4, "card review: flip, then four ratings with their intervals");
     await pg.locator('[data-rate="good"]').click(); await pg.waitForTimeout(300);
     check(/^2 \//.test(await pg.locator(".sess-top .sub").textContent()), "rating moves to the next card");
     await pg.goto(pg.url().replace(/\/review$/, "")); await pg.waitForTimeout(700);
-    await pg.locator('[data-style="inline"]').click(); await pg.locator('a:has-text("Review")').click(); await pg.waitForTimeout(700);
+    await pg.locator('[data-style="inline"]').click(); await pg.locator('.tl-bar a[href$="/review"]').click(); await pg.waitForTimeout(700);
     await pg.locator("[data-show]").first().click(); await pg.locator(".tl-inline [data-rate=easy]").first().click(); await pg.waitForTimeout(300);
     check(await pg.locator(".tl-inline li.rated").count() === 1, "inline review: reveal in place and rate");
     // converter

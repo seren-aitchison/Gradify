@@ -4,9 +4,9 @@
 // Two ways to review: Card (a rectangular card that flips) or Inline (the notes themselves, with the answers hidden
 // where they are, to reveal in place).
 import { useTool, backLink, takePicked, lessonPicker, factKey, esc } from "./tools.js";
-import { parseDeck, cardHtml, suggestCards, clozeAt, imagesIn, lintDeck, importCards } from "./cards.js";
+import { parseDeck, cardHtml, suggestCards, clozeAt, imagesIn, lintDeck, importCards, cardIssues, autoCloze, checkAnswer, hintFor, isLeech, deckStats, smartOrder } from "./cards.js";
 import { deck as loadDeck, saveDeck, deleteDeck, schedules, saveSchedule, clearSchedule, addImage, imageUrls, uid } from "./store.js";
-import { schedule, preview, isDue, fmtInterval, RATINGS } from "../learning/srs.js";
+import { schedule, preview, isDue, fmtInterval, recallNow, RATINGS } from "../learning/srs.js";
 import { takeContext, fromBanner } from "../ui/create.js";
 import { flowSignal } from "../ui/workflow.js";
 import { confirmDestructive } from "../ui/overlay.js";
@@ -15,7 +15,7 @@ import { ankiCsv } from "./convert.js";
 const slug = (t) => String(t).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "deck";
 const download = (name, text, type) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
 const shuffled = (a) => { const o = [...a]; for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; } return o; };
-const SHUF = "gradify.tools.shuffle";
+const SHUF = "gradify.tools.shuffle", ORDER = "gradify.tools.order", TYPED = "gradify.tools.typed";
 
 const STARTER = `# My flashcards
 Type a card on each line. Notes without a card are fine too: Gradify can suggest cards for them.
@@ -71,14 +71,16 @@ async function editor(view, ctx, d) {
         <button type="button" class="btn btn-ghost lg btn-sm" data-act="delete"><span>Delete</span></button></div></div>
     <div class="tl-split tl-cards">
       <div class="tl-edit panel glass">
-        <div class="tl-tools"><button type="button" class="tl-mini" data-act="cloze" title="Make the selected words a cloze gap (Ctrl+Shift+C)">{{ }} Cloze</button>
-          <label class="tl-mini">Add image<input type="file" accept="image/*" hidden data-img></label>
-          <button type="button" class="tl-mini" data-act="suggest">Suggest cards</button>
-          <button type="button" class="tl-mini" data-act="lessons">From lessons</button>
-          <button type="button" class="tl-mini" data-act="import" title="Bring cards in from Quizlet, Anki or a spreadsheet">Import</button>
-          <button type="button" class="tl-mini" data-act="copy" title="Copy the deck's text">Copy</button>
-          <button type="button" class="tl-mini" data-act="anki" title="Download the cards as a CSV that Anki imports">Anki (.csv)</button>
-          <label class="tl-mini tl-pro" title="Gradify AI, part of Gradify Ultra">Photo of notes <span class="tl-pro-tag">Ultra</span><input type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/*" multiple hidden data-photo></label></div>
+        <div class="tl-tools2">
+          <div class="tl-tg"><span class="tl-tgl">Write</span><button type="button" class="tl-mini" data-act="cloze" title="Make the selected words a cloze gap (Ctrl+Shift+C)">{{ }} Cloze</button>
+            <button type="button" class="tl-mini" data-act="autocloze" title="Hide the key terms in the selected lines, or the line you're on (Ctrl+Shift+A)">Auto-cloze</button>
+            <label class="tl-mini">Add image<input type="file" accept="image/*" hidden data-img></label></div>
+          <div class="tl-tg"><span class="tl-tgl">Add cards</span><button type="button" class="tl-mini" data-act="suggest">Suggest cards</button>
+            <button type="button" class="tl-mini" data-act="lessons">From lessons</button>
+            <button type="button" class="tl-mini" data-act="import" title="Bring cards in from Quizlet, Anki or a spreadsheet">Import</button>
+            <label class="tl-mini tl-pro" title="Gradify AI, part of Gradify Ultra">Photo of notes <span class="tl-pro-tag">Ultra</span><input type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/*" multiple hidden data-photo></label></div>
+          <div class="tl-tg"><span class="tl-tgl">Take out</span><button type="button" class="tl-mini" data-act="copy" title="Copy the deck's text">Copy</button>
+            <button type="button" class="tl-mini" data-act="anki" title="Download the cards as a CSV that Anki imports">Anki (.csv)</button></div></div>
         <div class="tl-photo" hidden></div>
         <textarea class="tl-text" spellcheck="true" aria-label="Your notes and cards">${esc(d.text)}</textarea>
         <p class="tl-syntax">${HELP.map(([k, v]) => `<span><code>${esc(k)}</code> ${esc(v)}</span>`).join("")}</p>
@@ -87,15 +89,16 @@ async function editor(view, ctx, d) {
           <textarea class="tl-text tl-import-text" aria-label="Cards to import" placeholder="mitosis&#9;cell division&#10;osmosis&#9;movement of water"></textarea>
           <div class="tl-sh"><label class="tl-mini">Choose a file<input type="file" accept=".csv,.tsv,.txt,text/plain,text/csv" hidden data-ifile></label><button type="button" class="btn btn-primary lg btn-sm" data-act="do-import" disabled><span>Add cards</span></button><span class="tl-imp-n sub" aria-live="polite"></span></div></div>
       </div>
-      <div class="tl-preview"><h3 class="tl-count"></h3><div class="tl-lint" hidden></div><ol class="tl-list"></ol></div>
+      <div class="tl-preview"><div class="tl-health" aria-live="polite"></div><h3 class="tl-count"></h3><div class="tl-lint" hidden></div><ol class="tl-list"></ol></div>
     </div></div>`;
-  const ta = view.querySelector(".tl-text"), list = view.querySelector(".tl-list"), count = view.querySelector(".tl-count"), lint = view.querySelector(".tl-lint");
-  lint.addEventListener("click", (e) => {
-    const g = e.target.closest("[data-goto]"); if (!g) return;
+  const ta = view.querySelector(".tl-text"), list = view.querySelector(".tl-list"), count = view.querySelector(".tl-count"), lint = view.querySelector(".tl-lint"), health = view.querySelector(".tl-health");
+  const gotoLine = (e) => {
+    const g = e.target.closest("[data-goto]"); if (!g || (e.type === "keydown" && e.key !== "Enter")) return;
     const ls = ta.value.split("\n"), n = +g.dataset.goto - 1, a = ls.slice(0, n).join("\n").length + (n ? 1 : 0);
     ta.focus(); ta.setSelectionRange(a, a + ls[n].length);
     ta.scrollTop = Math.max(0, (n - 3) * parseFloat(getComputedStyle(ta).lineHeight || 22));
-  });
+  };
+  lint.addEventListener("click", gotoLine); list.addEventListener("click", gotoLine); list.addEventListener("keydown", gotoLine);
   let timer = 0;
   const paint = async () => {
     const cards = parseDeck(ta.value), src = await imageUrls(imagesIn(ta.value)), sch = schedules(d.id);
@@ -103,14 +106,29 @@ async function editor(view, ctx, d) {
     const issues = lintDeck(ta.value);
     lint.hidden = !issues.length;
     lint.innerHTML = issues.length ? `<b>${fmt(issues.length, "line needs", "lines need")} a look</b><ul>${issues.map((x) => `<li><button type="button" class="tl-mini" data-goto="${x.line}">Line ${x.line}</button><span>${esc(x.msg)}</span></li>`).join("")}</ul>` : "";
-    list.innerHTML = cards.map((c) => `<li class="tl-pv tl-${c.type}"><span class="tl-type">${{ basic: "Card", reverse: "Reverse", concept: "Concept", cloze: "Cloze", multi: "Multi-line" }[c.type]}</span><div class="tl-f">${cardHtml(c.front, src)}</div><div class="tl-b">${cardHtml(c.back, src)}</div></li>`).join("") || '<li class="sub">No cards yet. Write <code>Front &gt;&gt; Back</code> on a line.</li>';
+    const now = Date.now(), st = deckStats(cards, sch, now, recallNow), TYPE = { basic: "Card", reverse: "Reverse", concept: "Concept", cloze: "Cloze", multi: "Multi-line" };
+    health.hidden = !cards.length;
+    health.innerHTML = cards.length ? [["New", st.fresh, "new"], ["Learning", st.learning, "learning"], ["Mature", st.mature, "mature"], ["Due now", st.due, "due"], ["Needs work", st.leeches, "leech"]].map(([l, n, k]) => `<span class="tl-hs tl-hs-${k}${n ? "" : " zero"}"><b>${n}</b>${l}</span>`).join("") + (st.retention != null ? `<span class="tl-hs tl-hs-ret" title="The average chance you'd recall the cards you've already learned, right now"><b>${st.retention}%</b>Remembered</span>` : "") : "";
+    list.innerHTML = cards.map((c) => {
+      const s1 = sch[c.id], issues = cardIssues(c), status = !s1?.reps ? ["New", "new"] : isLeech(s1) ? ["Keeps slipping", "leech"] : isDue(s1) ? ["Due", "due"] : (s1.interval_days || 0) >= 21 ? ["Mature", "mature"] : ["Learning", "learning"];
+      return `<li class="tl-pv tl-${c.type}${issues.length || isLeech(s1) ? " tl-flagged" : ""}" data-goto="${c.line + 1}" tabindex="0" title="Show this card in your notes"><div class="tl-pvh"><span class="tl-type">${TYPE[c.type]}</span><span class="tl-st tl-st-${status[1]}">${status[0]}</span>${issues.map((x) => `<span class="tl-warn" title="${esc(x.msg)}">${esc({ leak: "Gives it away", list: "A list", long: "Long answer", thin: "Vague front", gap: "Weak gap" }[x.kind])}</span>`).join("")}</div><div class="tl-pvb"><div class="tl-f">${cardHtml(c.front, src)}</div><div class="tl-b">${cardHtml(c.back, src)}</div></div>${issues.length ? `<p class="tl-why">${esc(issues[0].msg)}</p>` : isLeech(s1) ? `<p class="tl-why">You've forgotten this ${s1.lapses} times. Try rewriting it as a clearer question, or splitting it in two.</p>` : ""}</li>`;
+    }).join("") || '<li class="sub">No cards yet. Write <code>Front &gt;&gt; Back</code> on a line.</li>';
   };
   const save = () => { clearTimeout(timer); timer = setTimeout(() => { const cards = parseDeck(ta.value); d = saveDeck({ ...d, title: view.querySelector(".tl-title").value.trim() || "My flashcards", text: ta.value, summary: summaryOf(cards, schedules(d.id)) }); paint(); }, 250); };
   ta.addEventListener("input", save);
   view.querySelector(".tl-title").addEventListener("input", save);
   const insert = (s) => { const a = ta.selectionStart, b = ta.selectionEnd; ta.value = ta.value.slice(0, a) + s + ta.value.slice(b); ta.selectionStart = ta.selectionEnd = a + s.length; ta.focus(); save(); };
   const cloze = () => { const a = ta.selectionStart, b = ta.selectionEnd; if (a === b) { ctx.toast?.("Select the words to hide first."); return; } ta.value = clozeAt(ta.value, a, b); ta.selectionStart = ta.selectionEnd = b + 4; ta.focus(); save(); };
-  ta.addEventListener("keydown", (e) => { if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "c") { e.preventDefault(); cloze(); } });
+  // hide the key terms in the selected lines (or the line the caret is on): plain sentences only, cards and gaps already there stay as they are
+  const autoGap = () => {
+    const v = ta.value, a = v.lastIndexOf("\n", Math.max(0, ta.selectionStart - 1)) + 1, e0 = v.indexOf("\n", ta.selectionEnd), b = e0 < 0 ? v.length : e0;
+    const lines = v.slice(a, b).split("\n"); let n = 0;
+    const out = lines.map((l) => { if (!l.trim() || /^\s*#/.test(l) || /^\s/.test(l)) return l; const g = autoCloze(l.replace(/^[-•*]\s+/, "")); if (g === l.replace(/^[-•*]\s+/, "")) return l; n++; return g; });
+    if (!n) { ctx.toast?.("Nothing to hide there: put the caret on a plain sentence, such as \"Osmosis is the movement of water\"."); return; }
+    ta.value = v.slice(0, a) + out.join("\n") + v.slice(b); ta.selectionStart = ta.selectionEnd = a + out.join("\n").length; ta.focus(); save();
+    ctx.toast?.(`${fmt(n, "line", "lines")} turned into cloze cards. Not the words you'd hide? Edit the {{ }} and the card follows.`);
+  };
+  ta.addEventListener("keydown", (e) => { if ((e.ctrlKey || e.metaKey) && e.shiftKey) { const k = e.key.toLowerCase(); if (k === "c") { e.preventDefault(); cloze(); } else if (k === "a") { e.preventDefault(); autoGap(); } } });
   // images: from the button, or pasted or dropped straight into the notes
   const addImages = async (files) => { for (const f of files) { try { const id = await addImage(f); insert(`![${(f.name || "image").replace(/\.[a-z0-9]+$/i, "").replace(/[\]\[]/g, "")}](img:${id}) `); } catch (err) { ctx.toast?.(esc(err.message)); } } };
   view.querySelector("[data-img]").addEventListener("change", (e) => addImages([...e.target.files]));
@@ -152,6 +170,7 @@ async function editor(view, ctx, d) {
   view.querySelector(".tl-edit").addEventListener("click", async (e) => {
     const b = e.target.closest("[data-act], [data-add], [data-addall]"); if (!b) return;
     if (b.dataset.act === "cloze") cloze();
+    else if (b.dataset.act === "autocloze") autoGap();
     else if (b.dataset.act === "copy") { try { await navigator.clipboard.writeText(ta.value); ctx.toast?.("Deck copied."); } catch { ctx.toast?.("Couldn't copy: select the text and copy it."); } }
     else if (b.dataset.act === "anki") { const n = parseDeck(ta.value); if (!n.length) ctx.toast?.("No cards to export yet."); else download(`${slug(d.title)}-anki.csv`, ankiCsv(ta.value, parseDeck), "text/csv"); }
     else if (b.dataset.act === "import") { imp.hidden = !imp.hidden; if (!imp.hidden) impText.focus(); }
@@ -192,12 +211,15 @@ async function review(view, ctx, d) {
   const practice = !queue.length;
   if (practice) queue = [...all];
   if (!all.length) { view.innerHTML = `<div class="tl">${backLink(`#/tools/cards/${esc(d.id)}`, d.title)}<article class="panel glass"><h3>No cards yet</h3><p class="sub">Write a card on a line, such as <code>Front &gt;&gt; Back</code>.</p></article></div>`; return; }
+  // the order: "smart" (what you're likeliest to have forgotten first, new cards spread through), mixed up, or as written
+  const lsGet = (k) => { try { return localStorage.getItem(k); } catch { return null; } }, lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch { /* fine */ } };
+  let order = lsGet(ORDER) || (lsGet(SHUF) === "0" ? "written" : lsGet(SHUF) === "1" ? "shuffle" : "smart");
+  let typing = lsGet(TYPED) === "1";
+  const pos = new Map(all.map((c, i) => [c.id, i]));
+  const arrange = (cap = 20) => { queue = order === "shuffle" ? shuffled(queue) : order === "written" ? [...queue].sort((a, b) => pos.get(a.id) - pos.get(b.id)) : smartOrder(queue, sch, Date.now(), { recall: recallNow, newCap: practice ? Infinity : cap }); };
+  if (d.style !== "inline") arrange();
   const total = queue.length; let done = 0, cur = null;
   const tally = { again: 0, hard: 0, good: 0, easy: 0 }, hist = [];
-  let shuf = (() => { try { return localStorage.getItem(SHUF) !== "0"; } catch { return true; } })();
-  const order = new Map(all.map((c, i) => [c.id, i]));
-  const arrange = () => { queue = shuf ? shuffled(queue) : [...queue].sort((a, b) => order.get(a.id) - order.get(b.id)); };
-  if (d.style !== "inline" && shuf) arrange();
   const rate = (c, r) => {
     hist.push({ c, prev: sch[c.id], r }); tally[r]++;
     const st = schedule({ ...(sch[c.id] || {}), due_at: sch[c.id]?.due_at || new Date().toISOString() }, r);
@@ -216,9 +238,11 @@ async function review(view, ctx, d) {
     return true;
   };
   const buttons = (c) => { const p = preview({ ...(sch[c.id] || {}), due_at: sch[c.id]?.due_at || new Date().toISOString() }); return `<div class="tl-rate">${RATINGS.map((r) => `<button type="button" class="tl-r tl-r-${r}" data-rate="${r}"><b>${r[0].toUpperCase()}${r.slice(1)}</b><span>${fmtInterval(p[r])}</span><kbd aria-hidden="true">${RATINGS.indexOf(r) + 1}</kbd></button>`).join("")}</div>`; };
-  const top = (ended) => `<div class="sess-top"><a href="#/tools/cards/${esc(d.id)}" class="back">✕ End</a><span class="goal-bar"><i style="width:${Math.min(100, (done / Math.max(total, 1)) * 100)}%"></i></span><span class="sub">${Math.min(done + 1, total)} / ${total}${practice ? " · practice" : ""}</span>${d.style === "inline" ? "" : `<button type="button" class="tl-mini" data-undo ${hist.length ? "" : "disabled"} title="Take back your last answer (U)">↶ Undo</button>${ended ? "" : `<button type="button" class="tl-mini" data-shuffle aria-pressed="${shuf}" title="Mix the order of the cards">Shuffle ${shuf ? "on" : "off"}</button>`}`}</div>`;
+  const ORDERS = { smart: "Smart order", shuffle: "Shuffled", written: "As written" };
+  const top = (ended) => `<div class="sess-top"><a href="#/tools/cards/${esc(d.id)}" class="back">✕ End</a><span class="goal-bar"><i style="width:${Math.min(100, (done / Math.max(total, 1)) * 100)}%"></i></span><span class="sub">${Math.min(done + 1, total)} / ${total}${practice ? " · practice" : ""}</span>${d.style === "inline" ? "" : `<button type="button" class="tl-mini" data-undo ${hist.length ? "" : "disabled"} title="Take back your last answer (U)">↶ Undo</button>${ended ? "" : `<button type="button" class="tl-mini" data-order title="Smart puts the cards you're likeliest to have forgotten first. Click to change.">${ORDERS[order]}</button><button type="button" class="tl-mini" data-typed aria-pressed="${typing}" title="Type each answer and Gradify checks it (T)">Type answers</button>`}`}</div>`;
   const nextDue = () => { const t = Object.values(schedules(d.id)).map((x) => +new Date(x.due_at)).filter(Boolean).sort((x, y) => x - y)[0]; if (!t) return ""; const h = (t - Date.now()) / 36e5; return h <= 1 ? "in the next hour" : h < 24 ? `in ${Math.round(h)} hours` : h < 48 ? "tomorrow" : `in ${Math.round(h / 24)} days`; };
   const finish = () => {
+    view.onkeydown = null;
     saveDeck({ ...d, summary: summaryOf(all, schedules(d.id)) });
     const parts = RATINGS.map((r) => [r, tally[r]]);
     view.innerHTML = `<div class="tl">${top(true)}<article class="panel glass tl-done"><span class="tl-k">Session complete</span><h2>${fmt(done, "answer", "answers")}</h2>
@@ -249,17 +273,51 @@ async function review(view, ctx, d) {
     return paint();
   }
   // Card: one rectangular card at a time, flipped to see the answer
+  const TYPE = { basic: "Card", reverse: "Reverse", concept: "Concept", cloze: "Cloze", multi: "Multi-line" };
   const next = () => {
     const c = queue.shift(); cur = c || null; if (!c) return finish();
-    view.innerHTML = `<div class="tl tl-review">${top()}<button type="button" class="tl-card" aria-live="polite"><span class="tl-face tl-front">${cardHtml(c.front, src)}<small>Tap or press Space to reveal · 1–4 to rate · U to undo</small></span><span class="tl-face tl-back" hidden>${cardHtml(c.back, src)}</span></button><div class="tl-after" hidden>${buttons(c)}</div></div>`;
-    const card = view.querySelector(".tl-card"), after = view.querySelector(".tl-after");
-    const flip = () => { card.classList.add("flipped"); card.querySelector(".tl-back").hidden = false; card.querySelector(".tl-front small").hidden = true; after.hidden = false; after.querySelector("[data-rate=good]").focus(); };
-    card.addEventListener("click", flip);
+    const slip = isLeech(sch[c.id]), canType = typing && c.type !== "cloze";
+    view.innerHTML = `<div class="tl tl-review">${top()}
+      <div class="tl-card" role="button" tabindex="0" aria-live="polite" aria-label="Card: press Space to reveal the answer"><div class="tl-c2h"><span class="tl-type">${TYPE[c.type]}</span><span class="tl-c2d">${esc(d.title)}</span></div>
+        <span class="tl-face tl-front">${cardHtml(c.front, src)}<small>${canType ? "Type your answer below" : "Tap or press Space to reveal · H for a hint · 1–4 to rate"}</small></span>
+        <p class="tl-hintline" hidden></p>
+        <span class="tl-face tl-back" hidden><i class="tl-c2l">Answer</i>${cardHtml(c.back, src)}</span></div>
+      ${slip ? `<p class="tl-slip">You've forgotten this one ${sch[c.id].lapses} times. After this, try rewriting it as a clearer question or splitting it: <a href="#/tools/cards/${esc(d.id)}">edit the deck</a>.</p>` : ""}
+      ${canType ? `<form class="tl-typed"><input type="text" autocomplete="off" spellcheck="true" placeholder="Your answer" aria-label="Type your answer"><button type="submit" class="btn btn-primary lg btn-sm"><span>Check</span></button><button type="button" class="tl-mini" data-hint>Hint</button></form>` : `<div class="tl-hintrow"><button type="button" class="tl-mini" data-hint>Hint (H)</button></div>`}
+      <p class="tl-verdict" hidden role="status"></p>
+      <div class="tl-after" hidden>${buttons(c)}</div></div>`;
+    const card = view.querySelector(".tl-card"), after = view.querySelector(".tl-after"), verdict = view.querySelector(".tl-verdict"), form = view.querySelector(".tl-typed"), hintEl = view.querySelector(".tl-hintline");
+    let revealed = false;
+    const flip = (suggest) => {
+      if (revealed) return; revealed = true;
+      card.classList.add("flipped"); card.querySelector(".tl-back").hidden = false; card.querySelector(".tl-front small").hidden = true; after.hidden = false; view.querySelector(".tl-hintrow")?.remove(); form?.remove();
+      if (suggest) after.querySelector(`[data-rate=${suggest}]`).classList.add("suggested");
+      after.querySelector(`[data-rate=${suggest || "good"}]`).focus();
+    };
+    const hint = () => { if (revealed) return; hintEl.hidden = false; hintEl.textContent = hintFor(c.type === "cloze" ? (c.back.match(/\*\*([^*]+)\*\*/)?.[1] || c.back) : c.back); };
+    card.addEventListener("click", () => { if (!canType) flip(); else form.querySelector("input").focus(); });
+    view.querySelector("[data-hint]")?.addEventListener("click", hint);
+    form?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const r = checkAnswer(form.querySelector("input").value, c.back);
+      verdict.hidden = false; verdict.className = `tl-verdict tl-v-${r.verdict}`;
+      verdict.textContent = r.verdict === "right" ? "That's it." : r.verdict === "close" ? `Close. Missing: ${r.missing.slice(0, 5).join(", ")}.` : form.querySelector("input").value.trim() ? `Not quite. Look for: ${r.missing.slice(0, 5).join(", ")}.` : "Nothing typed: here is the answer.";
+      flip(r.rating);
+    });
     after.addEventListener("click", (e) => { const r = e.target.closest("[data-rate]"); if (r) { rate(c, r.dataset.rate); next(); } });
     view.querySelector("[data-undo]")?.addEventListener("click", () => { if (undo()) next(); });
-    view.querySelector("[data-shuffle]")?.addEventListener("click", () => { shuf = !shuf; try { localStorage.setItem(SHUF, shuf ? "1" : "0"); } catch { /* fine */ } queue.unshift(cur); arrange(); next(); });
-    view.onkeydown = (e) => { if (/^u$/i.test(e.key) && !e.ctrlKey && !e.metaKey) { if (undo()) next(); } else if (e.key === " " && after.hidden) { e.preventDefault(); flip(); } else if (!after.hidden && /^[1-4]$/.test(e.key)) { rate(c, RATINGS[+e.key - 1]); next(); } };
-    card.focus();
+    view.querySelector("[data-order]")?.addEventListener("click", () => { order = order === "smart" ? "shuffle" : order === "shuffle" ? "written" : "smart"; lsSet(ORDER, order); queue.unshift(cur); arrange(Infinity); next(); });
+    view.querySelector("[data-typed]")?.addEventListener("click", () => { typing = !typing; lsSet(TYPED, typing ? "1" : "0"); queue.unshift(cur); next(); });
+    view.onkeydown = (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const inInput = e.target.matches?.("input");
+      if (!inInput && /^u$/i.test(e.key)) { if (undo()) next(); }
+      else if (!inInput && /^h$/i.test(e.key)) hint();
+      else if (!inInput && /^t$/i.test(e.key)) view.querySelector("[data-typed]")?.click();
+      else if (!inInput && (e.key === " " || e.key === "Enter") && !revealed && !canType) { e.preventDefault(); flip(); }
+      else if (revealed && /^[1-4]$/.test(e.key)) { rate(c, RATINGS[+e.key - 1]); next(); }
+    };
+    if (canType) form.querySelector("input").focus(); else card.focus();
   };
   next();
 }

@@ -171,3 +171,128 @@ export function importCards(raw) {
   }
   return { lines, skipped };
 }
+
+// ───────── what a good card is: quality checks, automatic clozes, typed-answer marking, leeches and deck health ─────────
+// All pure, so Node tests them (tests/flashcards.test.mjs).
+
+const FILLER = new Set(("a an the and or of to in on at by for with from into is are was were be been being this that these those it its as per when which who whom whose what why how can may might will would should could does do did has have had not no than then there their they them he she his her we our you your also very more most some any each other such only just so if but because about over under between through during within without up down out off one two").split(" "));
+/** The meaningful words of a string, lower-case, with a little stemming so "mitochondria"/"mitochondrion" meet. */
+export const contentWords = (s) => (String(s ?? "").toLowerCase().replace(/\*\*|\{\{|\}\}|…/g, " ").match(/[a-z0-9][a-z0-9'-]*/g) || []).filter((w) => w.length > 1 && !FILLER.has(w)).map(stem);
+const stem = (w) => { w = w.replace(/'s$/, ""); if (w.length > 4 && /ies$/.test(w)) return `${w.slice(0, -3)}y`; if (w.length > 4 && /[^suiy]s$/.test(w)) w = w.slice(0, -1); if (w.length > 5 && /(ing|ed)$/.test(w)) w = w.replace(/(ing|ed)$/, ""); return w; };
+
+/**
+ * What would make this card hard to learn from. Each issue: { kind, msg }.
+ *   leak      the front already contains the answer
+ *   list      the answer is a list of several things (one card each, or a cloze, remembers better)
+ *   long      the answer runs on (over 30 words)
+ *   thin      the front is a single bare word with a long answer, so it says little about what is being asked
+ *   gap       a cloze that hides a filler word, or most of the sentence
+ */
+export function cardIssues(card) {
+  const out = [], flag = (kind, msg) => out.push({ kind, msg });
+  const front = String(card.front ?? ""), back = String(card.back ?? "");
+  if (card.type === "cloze") {
+    const hidden = back.match(/\*\*([^*]+)\*\*/)?.[1] || "";
+    const hw = hidden.toLowerCase().match(/[a-z0-9]+/g) || [], all = back.replace(/\*\*/g, "").split(/\s+/).filter(Boolean);
+    if (hw.length && hw.every((w) => FILLER.has(w))) flag("gap", `The hidden word "${hidden}" isn't worth testing: hide a key term instead.`);
+    else if (all.length && hw.length / all.length > 0.6 && all.length > 2) flag("gap", "Most of the sentence is hidden, so there is little left to go on.");
+    else if (all.length < 4) flag("gap", "This sentence is too short for a gap to mean much.");
+    return out;
+  }
+  const fw = new Set(contentWords(front)), bw = contentWords(back);
+  if (card.type !== "multi" && bw.length && bw.length <= 6 && bw.every((w) => fw.has(w))) flag("leak", "The question already contains the answer.");
+  const items = back.split(/\n|;|,\s+(?:and\s+)?/).map((x) => x.trim()).filter(Boolean);
+  if (items.length >= 4 && items.every((x) => x.split(/\s+/).length <= 6)) flag("list", `The answer is ${items.length} separate things: try one card each, or a cloze, so one slip doesn't fail them all.`);
+  const nWords = back.split(/\s+/).filter(Boolean).length;
+  if (nWords > 30) flag("long", `The answer is ${nWords} words: a card works best when the answer fits in a breath.`);
+  if (/^\S+$/.test(front) && nWords > 11 && card.type === "basic") flag("thin", "The front is a single word with a long answer: ask a question instead, such as \"What is …?\".");
+  return out;
+}
+
+const PROPER = /\b[A-Z][a-z]{3,}(?:\s[A-Z][a-z]{3,})*\b/g;
+/**
+ * The words in a sentence most worth hiding, best first: the bold ones, the term after "called", "known as" or "known as the",
+ * numbers with their units, capitalised terms inside the sentence, then the longest uncommon words.
+ */
+export function clozeCandidates(sentence) {
+  const s = String(sentence ?? "").replace(/\{\{(?:c\d+::)?([^}]+)\}\}/g, "$1"), found = new Map(), add = (w, score) => {
+    w = w.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9%°)]+$/g, "");
+    if (!w || FILLER.has(w.toLowerCase()) || w.length < 3 && !/\d/.test(w)) return;
+    found.set(w, Math.max(found.get(w) || 0, score));
+  };
+  for (const m of s.matchAll(/\*\*([^*]+)\*\*/g)) add(m[1], 100);
+  for (const m of s.matchAll(/\b(?:called|known as|termed|named|referred to as)\s+(?:the\s+|a\s+|an\s+)?([A-Za-z][\w-]*)(?:\s+([A-Za-z][\w-]*))?/gi)) add(m[2] && !FILLER.has(m[2].toLowerCase()) && /^[A-Z]/.test(m[2]) ? `${m[1]} ${m[2]}` : m[1], 90);
+  // a definition's subject: "Osmosis is …", "The Calvin cycle refers to …"
+  const subj = s.match(/^\s*(?:The\s+|An?\s+)?([A-Za-z][\w-]*(?:\s[A-Za-z][\w-]*){0,2}?)\s+(?:is|are|refers to|means|describes|can be defined as)\b/);
+  if (subj && !FILLER.has(subj[1].toLowerCase())) add(subj[1], 95);
+  for (const m of s.matchAll(/\b\d[\d.,]*\s?(?:%|°C|°|K|kg|g|mg|m|cm|mm|km|s|ms|Hz|J|N|W|V|A|mol|dm3|years?|days?|hours?|minutes?)?\b/g)) if (/\d/.test(m[0])) add(m[0].trim(), 80);
+  const rest = s.replace(/^\W+/, "");
+  for (const m of rest.matchAll(new RegExp(`${PROPER.source}(?:\\s(?:cycle|reaction|equation|law|theory|effect|process|principle|model|rule|diagram|curve|test|scale|number|constant|pathway|period|war|act|treaty)\\b)?`, "g"))) if (m.index > 0 && !/[.!?]\s*$/.test(rest.slice(0, m.index))) add(m[0], 70);
+  for (const w of rest.match(/[A-Za-z][A-Za-z-]{6,}/g) || []) if (!/ly$/i.test(w)) add(w, 20 + Math.min(20, w.length));
+  return [...found].sort((a, b) => b[1] - a[1]).map(([w]) => w);
+}
+/** A sentence with its best one or two key terms turned into {{gaps}}; unchanged if it already has gaps or has nothing worth hiding. */
+export function autoCloze(sentence, max = 2) {
+  const s = String(sentence ?? "");
+  if (/\{\{/.test(s) || /(>>|<<|::|<>)/.test(s)) return s;
+  const c = clozeCandidates(s).slice(0, max);
+  if (!c.length || s.trim().split(/\s+/).length < 4) return s;
+  let out = s.replace(/\*\*/g, "");
+  for (const w of c) if (!/\{\{[^}]*$/.test(out.slice(0, out.indexOf(w) + 0)) && !new RegExp(`\\}\\}\\s*${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}|${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*\\{\\{`).test(out)) out = out.replace(new RegExp(`(?<![\\w{])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w}])`), `{{${w}}}`);
+  return out;
+}
+
+const lev = (a, b) => { const m = a.length, n = b.length; if (!m || !n) return Math.max(m, n); let prev = Array.from({ length: n + 1 }, (_, j) => j); for (let i = 1; i <= m; i++) { const cur = [i]; for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; } return prev[n]; };
+const same = (x, y) => x === y || (Math.min(x.length, y.length) >= 4 && lev(x, y) <= (Math.max(x.length, y.length) >= 8 ? 2 : 1));
+/**
+ * Mark a typed answer against the real one, forgiving of typos, word order, plurals and small words.
+ * @returns {{ verdict: "right"|"close"|"wrong", score: number, missing: string[], rating: "easy"|"good"|"hard"|"again" }}
+ */
+export function checkAnswer(typed, expected) {
+  const raw = new Map(); for (const w of String(expected ?? "").toLowerCase().replace(/\*\*|\{\{|\}\}|…/g, " ").match(/[a-z0-9][a-z0-9'-]*/g) || []) if (!FILLER.has(w) && w.length > 1) raw.set(stem(w), w);
+  const want = [...new Set(contentWords(expected))], got = contentWords(typed);
+  if (!want.length) return { verdict: "wrong", score: 0, missing: [], rating: "again" };
+  if (!got.length) return { verdict: "wrong", score: 0, missing: want.map((w) => raw.get(w) || w), rating: "again" };
+  const missing = want.filter((w) => !got.some((g) => same(g, w)));
+  const shown = missing.map((w) => raw.get(w) || w);
+  const score = (want.length - missing.length) / want.length;
+  const verdict = score >= 0.85 ? "right" : score >= 0.5 ? "close" : "wrong";
+  return { verdict, score: Math.round(score * 100) / 100, missing: shown, rating: verdict === "right" ? "good" : verdict === "close" ? "hard" : "again" };
+}
+/** The answer's shape, as a nudge: "Where aerobic respiration releases" becomes "W____ a______ r__________ r_______". */
+export const hintFor = (back) => String(back ?? "").replace(/\*\*/g, "").split(/\s+/).filter(Boolean).slice(0, 12).map((w) => w.replace(/^([^A-Za-z0-9]*[A-Za-z0-9])(.*)$/, (_, head, rest) => head + rest.replace(/[A-Za-z0-9]/g, "_"))).join(" ");
+
+/** A card that keeps being forgotten: failed three or more times. */
+export const isLeech = (st) => (st?.lapses || 0) >= 3;
+
+/**
+ * Where a deck stands: new, learning (seen but not yet settled), mature (a month or more between reviews), due,
+ * leeches, and the average chance of recalling the cards already learned.
+ */
+export function deckStats(cards, sch, now = Date.now(), recall = () => null) {
+  let fresh = 0, learning = 0, mature = 0, due = 0, leeches = 0, sum = 0, n = 0;
+  for (const c of cards) {
+    const s = sch[c.id];
+    if (!s || !s.reps) { fresh++; due++; continue; }
+    if (new Date(s.due_at).getTime() <= now) due++;
+    if ((s.interval_days || 0) >= 21) mature++; else learning++;
+    if (isLeech(s)) leeches++;
+    const r = recall(s, now); if (r != null) { sum += r; n++; }
+  }
+  return { total: cards.length, fresh, learning, mature, due, leeches, retention: n ? Math.round((sum / n) * 100) : null };
+}
+
+/**
+ * The order to review a due queue in: what is most likely to have been forgotten first (the lowest chance of recall,
+ * leeches earlier), brand-new cards spread through the session instead of all at once, and at most `newCap` of them.
+ */
+export function smartOrder(cards, sch, now = Date.now(), { recall = () => null, newCap = 20 } = {}) {
+  const seen = [], fresh = [];
+  for (const c of cards) (sch[c.id]?.reps ? seen : fresh).push(c);
+  seen.sort((a, b) => ((recall(sch[a.id], now) ?? 1) - (isLeech(sch[a.id]) ? 0.15 : 0)) - ((recall(sch[b.id], now) ?? 1) - (isLeech(sch[b.id]) ? 0.15 : 0)));
+  const news = fresh.slice(0, newCap), out = [], step = news.length ? Math.max(2, Math.floor(seen.length / news.length) + 1) : Infinity;
+  let ni = 0;
+  seen.forEach((c, i) => { out.push(c); if ((i + 1) % step === 0 && ni < news.length) out.push(news[ni++]); });
+  while (ni < news.length) out.push(news[ni++]);
+  return out;
+}
