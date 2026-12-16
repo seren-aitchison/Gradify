@@ -1007,3 +1007,38 @@ html:not([data-theme="light"]) .tl-slip { color: #ffd166; }
   .tl-typed input, .tl-find input { font-size: 16px; }
   .tl-mini, .tl-seg button { min-height: 40px; }
 }
+
+/* phones and tablets: finger-sized controls (44px, as Apple's guidance), nothing under 12px */
+@media (hover: none) and (pointer: coarse) {
+  .tl .btn, .tp .btn, .cm .btn, .pj-ev .btn { min-height: 44px; }
+  .tl-mini, .tl-seg button, .tl-chip span { min-height: 44px; min-width: 44px; }
+  .tl-back, .tl a.back { display: inline-flex; align-items: center; min-height: 44px; padding-right: 12px; }
+  .tl summary { display: flex; align-items: center; min-height: 44px; }
+  .tl input[type="range"] { height: 32px; min-height: 32px; accent-color: var(--tl-accent, #4641ff); }
+  .tl input[type="checkbox"], .tl input[type="radio"] { width: 22px; height: 22px; accent-color: var(--tl-accent, #4641ff); }
+  .tl-pro-tag, .tl-tgl, .tl-pv .tl-type, .tl-st, .tl-warn, .tl-k, .tl-help, .qz-plan, .tl small, .tl-c2l, .vz-card small, .chip small { font-size: 12px; }
+  .tl-sw { width: 32px; height: 32px; }
+  .tl-zoom button { min-width: 44px; }
+  .tl-find { height: 44px; }
+}
+@media (hover: none) and (pointer: coarse) { .tl select, .tp select { min-height: 44px; } .tl-sw { width: 38px; height: 38px; } .tl-swatches { gap: 8px; flex-wrap: wrap; } }
+
+/* small screens: the work comes first. Tool rows scroll sideways instead of stacking down the page, the map or
+   editor sits above its side panel, and a long intro shrinks to two lines. */
+@media (max-width: 640px) {
+  .tl, .tl > *, .tl-split, .tl-split > *, .tl-mhead, .tl-mtools { min-width: 0; max-width: 100%; }
+  .tl-split { grid-template-columns: minmax(0, 1fr); }
+  .tl-mhead { gap: 6px; }
+  .tl-mhead .tl-title { flex-basis: 100%; font-size: 24px; }
+  .tl-mhead .tl-bar, .tl-mtools { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 4px; }
+  .tl-mhead .tl-bar::-webkit-scrollbar, .tl-mtools::-webkit-scrollbar { display: none; }
+  .tl-mhead .tl-bar > *, .tl-mtools > * { flex: none; }
+  .tl-mtools .tl-find { flex: 0 0 auto; }
+  .tl-mtools .tl-mstat { white-space: nowrap; }
+  .tl-split > .tl-stage, .tl-split .tl-stage { order: -1; }
+  .tl-headrow p, .tl-headrow .sub { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+  .tl-headrow .tl-hico, .tl-headrow > :first-child:not(div) { transform: scale(.8); transform-origin: left top; }
+  .tl-stage { min-height: 62vh; }
+  .tl-pv { font-size: 14px; }
+}
+@media (max-width: 640px) { .tl-start { inset: 10px; bottom: 10px; left: 10px; transform: none; width: auto; align-content: center; overflow: auto; background: var(--panel, #fff); } .tl-start .sub { font-size: 14px; } }

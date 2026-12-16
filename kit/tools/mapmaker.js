@@ -281,7 +281,7 @@ export function fitTo(mind, stage) {
   try {
     const box = stage.getBoundingClientRect(), visibleH = Math.min(box.height, Math.max(200, innerHeight - Math.max(0, box.top) - 20));
     let e = extent(mind); if (!e || !e.w) return;
-    const k = mind.scaleVal || 1, n = mind.nodes.querySelectorAll(".me-tpc").length, floor = n <= 25 ? 0.6 : 0.2,
+    const k = mind.scaleVal || 1, n = mind.nodes.querySelectorAll(".me-tpc").length, floor = n <= 25 && box.width >= 520 ? 0.6 : 0.2,
       want = Math.max(floor, Math.min(1.3, (k * (box.width - 60)) / e.w, (k * (visibleH - 70)) / e.h));
     mind.scale(want); e = extent(mind);
     mind.move(box.left + box.width / 2 - (e.x + e.w / 2), Math.max(box.top, 0) + visibleH / 2 - (e.y + e.h / 2));
