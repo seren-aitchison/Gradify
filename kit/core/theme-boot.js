@@ -157,6 +157,17 @@ document.addEventListener("click", function (e) {
   if (document.readyState === "complete") later(); else addEventListener("load", later);
 })();
 
+// "Make your free account" (kit/ui/join.js): the sign-up screen a signed-out visitor sees after 30 seconds on Gradify.
+// Its module (and everything it needs) loads only for someone signed out, once the page is quiet.
+(function () {
+  var src = (document.currentScript && document.currentScript.src) || "";
+  if (!src || !("noModule" in HTMLScriptElement.prototype) || window.top !== window) return;
+  try { if (Object.keys(localStorage).some(function (k) { return /^sb-[\w-]+-auth-token$/.test(k); })) return; } catch (e) { return; }
+  var go = function () { import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/join.js")).then(function (m) { m.mountJoin(); }).catch(function () { /* no sign-up screen */ }); };
+  var later = function () { "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 3000 }) : setTimeout(go, 600); };
+  if (document.readyState === "complete") later(); else addEventListener("load", later);
+})();
+
 // Analytics consent and Google Analytics (kit/core/consent.js): the cookie banner, and Google Analytics only after
 // "Accept analytics". Loaded from here so every page that has this script gets it.
 (function () {
