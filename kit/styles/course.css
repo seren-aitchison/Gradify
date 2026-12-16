@@ -3897,3 +3897,103 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 .cx-wint b { font-weight: 600; font-size: 14.5px; overflow-wrap: anywhere; }
 .cx-wingo { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 14px; border-radius: 12px; font: 600 13.5px var(--sans); color: var(--bg); background: var(--fg); }
 .cx-wingo svg { width: 16px; height: 16px; }
+
+/* ---------- the course home, December 2026: Brilliant's clarity, Duolingo's chunky cards, knowt's colour ----------
+   One sheet per idea, a 2px edge with a ledge underneath, short words, big numbers. Text never sits on a picture:
+   the drawing has its own coloured disc and the words keep clear of it. */
+:root:not(#gl) .co { --cs-edge: color-mix(in srgb, var(--fg) 17%, transparent); --cs-ledge: color-mix(in srgb, var(--fg) 13%, transparent); }
+/* the subject's note: one line, opens in full (the full note is also at the foot of the page) */
+:root:not(#gl) .co .co-notice { display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 16px; border: 1.5px solid var(--cs-edge) !important; border-radius: 16px; color: color-mix(in srgb, var(--fg) 80%, transparent); font-size: 13.5px; }
+:root:not(#gl) .co .co-notice:not(.open) > p { flex: 1; min-width: 0; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; -webkit-line-clamp: unset; line-clamp: unset; }
+:root:not(#gl) .co .co-notice.open { flex-direction: column; align-items: flex-start; padding: 12px 16px; }
+:root:not(#gl) .co .co-notice-more { display: inline-flex; flex: none; align-items: center; min-height: 32px; margin: 0; padding: 0 12px; border: 0; border-radius: 999px; background: color-mix(in srgb, var(--fg) 8%, transparent); color: var(--fg); font: 700 12.5px/1 var(--sans); text-decoration: none; cursor: pointer; }
+:root:not(#gl) .co .co-notice-more:hover { background: color-mix(in srgb, var(--fg) 13%, transparent); }
+/* "Studying for an exam?": a chunky card with a coloured icon */
+:root:not(#gl) .co .qx-prompt { gap: 14px; padding: 12px 16px 12px 12px; border-radius: 20px; border: 2px solid var(--cs-edge); background: var(--lx-paper); box-shadow: 0 4px 0 var(--cs-ledge); transition: transform .15s, box-shadow .15s; }
+:root:not(#gl) .co .qx-prompt:hover { transform: translateY(-1px); box-shadow: 0 5px 0 var(--cs-ledge); }
+:root:not(#gl) .co .qx-prompt:active { transform: translateY(4px); box-shadow: none; }
+:root:not(#gl) .co .qx-prompt > .co-ic:first-child { box-sizing: content-box; width: 22px; height: 22px; padding: 11px; border-radius: 14px; background: color-mix(in srgb, var(--g-accent, #4641ff) 14%, var(--lx-paper)); color: var(--g-accent, #4641ff); }
+:root:not(#gl) .co .qx-prompt b { font-size: 16px; font-weight: 800; letter-spacing: -.01em; }
+:root:not(#gl) .co .qx-prompt small { font-size: 13.5px; color: color-mix(in srgb, var(--fg) 68%, transparent); }
+/* the hero: a white sheet, the subject's colour on the drawing's disc, the numbers in a row underneath */
+:root:not(#gl) .co .cx-hero { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0; border-radius: 28px; border: 2px solid var(--cs-edge) !important; background: var(--lx-paper) !important; box-shadow: 0 5px 0 var(--cs-ledge); overflow: hidden; }
+:root:not(#gl) .co .cx-hero.g-gleam::before, :root:not(#gl) .co .cx-hero.g-gleam::after { display: none; }
+:root:not(#gl) .co .cx-herol { padding: clamp(22px, 2.8vw, 38px); min-height: 280px; background: radial-gradient(60% 90% at 100% 50%, color-mix(in srgb, var(--a) 12%, transparent), transparent 70%); }
+:root:not(#gl) .co .cx-herol .cx-path { border-top: 0; padding: 0; margin-top: 14px; }
+@media (max-width: 900px) { :root:not(#gl) .co .cx-herol > .co-heroart { transform: translateX(50%) rotate(-4deg); width: 150px; top: 14px; } :root:not(#gl) .co .cx-herol { padding-top: 186px; } }
+@media (max-width: 600px) { :root:not(#gl) .co .cx-herol { padding-top: 22px; } }
+:root:not(#gl) .co .cx-herol > .co-heroart { right: clamp(24px, 3.2vw, 48px); width: clamp(190px, 21vw, 290px); aspect-ratio: 1; box-sizing: border-box; padding: clamp(6px, 1vw, 14px); border-radius: 38%; background: radial-gradient(circle at 28% 22%, rgba(255, 255, 255, .55), transparent 55%), linear-gradient(140deg, color-mix(in srgb, var(--a) 78%, var(--lx-paper)), color-mix(in srgb, var(--b) 82%, var(--lx-paper))); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .35), 0 6px 0 color-mix(in srgb, var(--b) 45%, transparent), 0 26px 50px -24px var(--a); transform: translateY(-50%) rotate(-4deg); }
+@media (min-width: 901px) { :root:not(#gl) .co .cx-herol { padding-right: calc(clamp(190px, 21vw, 290px) + clamp(48px, 6vw, 96px)); } }
+:root:not(#gl) .co .cx-herol > .co-kicker:first-of-type { display: inline-flex; align-items: center; min-height: 30px; padding: 0 12px; border-radius: 999px; background: color-mix(in srgb, var(--a) 16%, var(--lx-paper)); color: var(--fg); font-size: 13px; font-weight: 700; letter-spacing: 0; text-transform: none; }
+:root:not(#gl) .co .cx-herol h2 { margin: 10px 0 6px; font-size: clamp(36px, 4.4vw, 58px); font-weight: 800; letter-spacing: -.045em; line-height: 1; }
+:root:not(#gl) .co .cx-herol .cx-path { font-size: 13.5px; font-weight: 600; color: color-mix(in srgb, var(--fg) 72%, transparent); }
+:root:not(#gl) .co .cx-herometa { font-size: 15px; font-weight: 600; color: color-mix(in srgb, var(--fg) 72%, transparent); }
+:root:not(#gl) .co .cx-heroprog { height: 14px; max-width: 440px; background: color-mix(in srgb, var(--fg) 10%, transparent); position: relative; }
+:root:not(#gl) .co .cx-heroprog i { min-width: 14px; }
+:root:not(#gl) .co .cx-herounit { font-size: 13px; font-weight: 600; color: color-mix(in srgb, var(--fg) 66%, transparent); }
+:root:not(#gl) .co .cx-herol .co-row .btn { min-height: 52px; font-size: 16px; }
+/* the three numbers: level, today's goal, last 14 days */
+:root:not(#gl) .co .cx-heror { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 16px clamp(16px, 2.2vw, 28px) 20px; border-top: 2px solid var(--cs-edge); background: color-mix(in srgb, var(--a) 6%, var(--lx-paper)); }
+:root:not(#gl) .co .cx-heror .cx-habit { gap: 14px; padding: 14px 16px; border-radius: 20px; border: 2px solid var(--cs-edge) !important; background: var(--lx-paper) !important; box-shadow: 0 4px 0 var(--cs-ledge); }
+:root:not(#gl) .co .cx-heror .cx-habit b { font-size: 21px; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+:root:not(#gl) .co .cx-heror .cx-habit small { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: color-mix(in srgb, var(--fg) 62%, transparent); }
+:root:not(#gl) .co .cx-heror .cx-habit .co-bar { height: 10px; margin: 6px 0 4px; }
+:root:not(#gl) .co .cx-flame { width: 52px; height: 52px; border-radius: 16px; color: #e8590c; background: color-mix(in srgb, #ff7a2f 16%, var(--lx-paper)); }
+:root:not(#gl) .co .cx-flame .co-ic { width: 28px; height: 28px; }
+:root[data-theme="dark"]:not(#gl) .co .cx-flame { color: #ff9a57; }
+/* the 14 days as a row of pills under the number, never beside the words */
+:root:not(#gl) .co .cx-days .co-mo { display: flex; width: 100%; height: 10px; gap: 3px; margin-top: 8px; align-items: stretch; }
+:root:not(#gl) .co :is(.cx-days, .co-streak) .co-mo i { flex: 1; height: auto; min-width: 0; border-radius: 99px; background: color-mix(in srgb, var(--fg) 13%, transparent); }
+:root:not(#gl) .co :is(.cx-days, .co-streak) .co-mo i.on { height: auto; background: #ff7a2f; }
+:root:not(#gl) .co .co-streak { display: grid; gap: 6px; margin: 6px 0 10px; }
+:root:not(#gl) .co .co-streak .co-mo { display: flex; height: 8px; gap: 3px; align-items: stretch; }
+:root:not(#gl) .co .co-streak > span { line-height: 1.4; }
+@media (max-width: 1100px) { :root:not(#gl) .co .cx-heror { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { :root:not(#gl) .co .cx-heror { grid-template-columns: 1fr; } :root:not(#gl) .co .cx-herol { min-height: 0; } }
+/* sections and cards: bold short headings, chunky sheets */
+:root:not(#gl) .co .cx-sech h3 { font-size: 21px; font-weight: 800; letter-spacing: -.025em; }
+:root:not(#gl) .co .cx-sech p { font-size: 14px; font-weight: 600; color: color-mix(in srgb, var(--fg) 62%, transparent); }
+:root:not(#gl) .co :is(.cx-panel, .cx-sess:not(.off)) { border: 2px solid var(--cs-edge) !important; border-radius: 22px; box-shadow: 0 4px 0 var(--cs-ledge); }
+:root:not(#gl) .co .cx-sess:not(.off):hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--cs-ledge); }
+:root:not(#gl) .co .cx-sess:not(.off):active { transform: translateY(4px); box-shadow: none; }
+:root:not(#gl) .co .cx-sess.off { border: 2px dashed var(--cs-edge) !important; border-radius: 22px; background: transparent !important; }
+:root:not(#gl) .co .cx-sess b { font-size: 17px; font-weight: 800; }
+:root:not(#gl) .co .co-tabs { border: 2px solid var(--cs-edge) !important; border-radius: 20px; box-shadow: 0 4px 0 var(--cs-ledge); }
+:root:not(#gl) .co .co-tabs > a { font-weight: 700; }
+/* the side column on Revise and other pages: the same sheets */
+:root:not(#gl) .co .co-side > .co-card { border: 2px solid var(--cs-edge) !important; border-radius: 22px; box-shadow: 0 4px 0 var(--cs-ledge); background: var(--lx-paper) !important; }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) .co :is(.qx-prompt, .cx-sess) { transition: none; } :root:not(#gl) .co :is(.qx-prompt, .cx-sess):is(:hover, :active) { transform: none; } }
+:root[data-a-contrast="high"]:not(#gl) .co { --cs-edge: var(--fg); --cs-ledge: var(--fg); }
+/* up next: bright sheets with the subject's colour on top, dark words; the arrows sit outside the cards, never on them */
+:root:not(#gl) .co .cx-flowwrap { padding-inline: 56px; }
+:root:not(#gl) .co .cx-flowbtn { border: 2px solid var(--cs-edge); background: var(--lx-paper); box-shadow: 0 3px 0 var(--cs-ledge); -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root:not(#gl) .co .cx-flowbtn.prev { left: 0; } :root:not(#gl) .co .cx-flowbtn.next { right: 0; }
+:root:not(#gl) .co .cx-flow { -webkit-mask: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); mask: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); }
+:root:not(#gl) .co .cx-fcard { padding: 84px 20px 18px; border-radius: 22px; color: var(--fg); border: 2px solid var(--cs-edge); box-shadow: 0 5px 0 var(--cs-ledge);
+  background: linear-gradient(140deg, var(--a), var(--b)) top / 100% 64px no-repeat, var(--lx-paper); }
+:root:not(#gl) .co .cx-fcard::after { content: ""; position: absolute; left: 0; right: 0; top: 62px; height: 2px; background: var(--cs-edge); }
+:root:not(#gl) .co .cx-fcard .co-kicker { position: absolute; top: 18px; left: 18px; display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: rgba(255, 255, 255, .94); color: #14142b; text-shadow: none; font-size: 12.5px; font-weight: 800; letter-spacing: 0; text-transform: none; }
+:root:not(#gl) .co .cx-fcard b { font-size: 20px; font-weight: 800; text-shadow: none; }
+:root:not(#gl) .co .cx-fcard small { color: color-mix(in srgb, var(--fg) 66%, transparent); font-weight: 600; text-shadow: none; }
+:root:not(#gl) .co .cx-fstat { background: color-mix(in srgb, var(--fg) 8%, transparent); color: var(--fg); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; font-weight: 700; }
+@media (max-width: 760px) { :root:not(#gl) .co .cx-flowwrap { padding-inline: 0; } :root:not(#gl) .co .cx-flow { -webkit-mask: none; mask: none; } }
+:root:not(#gl) .co .co-empty { font-size: 15px; font-weight: 600; color: color-mix(in srgb, var(--fg) 74%, transparent); }
+/* page intros: a big short heading, one short line */
+:root:not(#gl) .co .co-intro h2 { font-weight: 800; letter-spacing: -.035em; }
+:root:not(#gl) .co .co-intro p { font-size: 17px; font-weight: 500; color: color-mix(in srgb, var(--fg) 74%, transparent); }
+/* phones: a course has its own dock, so the quick-tools button (still on C) stays off the lesson and the hero */
+@media (max-width: 719px) { body:has(.cx-dock) .qd { display: none; } }
+/* every course sheet: the same 2px edge and ledge (syllabus head, revise tiles, unit cards, progress panels) */
+:root:not(#gl) .co :is(.cx-sylhead, .cx-ucard, .cx-rcard, .co-panel, .cx-kc, .co-pcard) { border: 2px solid var(--cs-edge) !important; border-radius: 22px !important; box-shadow: 0 4px 0 var(--cs-ledge) !important; background: var(--lx-paper) !important; }
+:root:not(#gl) .co :is(.cx-sylhead, .co-panel) h2 { font-weight: 800; letter-spacing: -.035em; }
+:root:not(#gl) .co :is(.cx-rcard, .cx-ucard) b { font-weight: 800; }
+/* revise tiles: each its own colour (indigo, pink, teal, amber), like the homepage's steps */
+:root:not(#gl) .co .cx-rcard { --rk: #4641ff; }
+:root:not(#gl) .co .cx-rcard:nth-of-type(4n + 2) { --rk: #d63384; }
+:root:not(#gl) .co .cx-rcard:nth-of-type(4n + 3) { --rk: #0f8a6b; }
+:root:not(#gl) .co .cx-rcard:nth-of-type(4n + 4) { --rk: #c2570c; }
+:root:not(#gl) .co .cx-rcard .cx-rci { width: 48px; height: 48px; border-radius: 16px; background: color-mix(in srgb, var(--rk) 15%, var(--lx-paper)); color: var(--rk); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--rk) 22%, transparent); }
+:root[data-theme="dark"]:not(#gl) .co .cx-rcard .cx-rci { color: color-mix(in srgb, var(--rk) 55%, #fff); }
+:root:not(#gl) .co .cx-rcard .co-kicker { color: var(--rk); font-weight: 800; }
+:root[data-theme="dark"]:not(#gl) .co .cx-rcard .co-kicker { color: color-mix(in srgb, var(--rk) 55%, #fff); }
+:root:not(#gl) .co .cx-rcard .cx-rgo { font-weight: 800; }

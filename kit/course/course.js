@@ -1112,7 +1112,7 @@ export function mountCourse(root, cfg) {
       <section class="co-card co-goal">
         <svg viewBox="0 0 76 76" class="co-ring"><circle cx="38" cy="38" r="${R}" class="bg"/><circle cx="38" cy="38" r="${R}" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - goalP)}"/></svg>
         <div><span class="co-kicker">Daily goal</span><b>${tx} / ${S.goal} XP</b>
-          <small class="co-streak">${moChip(st)} ${esc(st.line)}</small>
+          <small class="co-streak">${moChip(st)}<span>${esc(st.line)}</span></small>
           <select aria-label="Daily goal">${[20, 30, 50, 100].map((g) => `<option value="${g}" ${g === S.goal ? "selected" : ""}>${g} XP a day</option>`).join("")}</select></div>
       </section>
       ${syncWarn ? `<section class="co-card co-syncwarn" role="status"><p>${esc(syncWarn)}</p></section>` : ""}
@@ -1292,14 +1292,14 @@ export function mountCourse(root, cfg) {
   }
   function qualPrompt() {
     const m = studyingNow(cfg.slug), t = m && QUAL.tracks.find((x) => x.spec === m.spec);
-    return `<a class="qx-prompt" href="#/qual${t ? `/${esc(t.id)}` : ""}">${ic("target")}<span><b>${t ? `You're studying ${esc(t.short)}` : "Studying for an exam?"}</b><small>${t ? "Follow its course here: its topics, in the order to learn them." : "Choose your qualification and exam board, and this course follows its topics."}</small></span>${ic("right")}</a>`;
+    return `<a class="qx-prompt" href="#/qual${t ? `/${esc(t.id)}` : ""}">${ic("target")}<span><b>${t ? `You're studying ${esc(t.short)}` : "Studying for an exam?"}</b><small>${t ? "Its topics, in the order to learn them." : "Pick your exam board and we follow its topics."}</small></span>${ic("right")}</a>`;
   }
   function viewSyllabus(focus) {
     const path = S.path && cfg.paths.find((p) => p.id === S.path), all = roll(lessons.map((l) => l.id)), f = S.sylFilter || "all", cur = resumeLesson();
     const open = new Set([cur?.unit.id, focus, ...(S.treeOpen || [])].filter(Boolean));
     const unitHasMatch = (u) => f === "all" || u.lessons.some((l) => statusOf(l.id) === f);
     main.innerHTML = `<header class="cx-sylhead">
-        <div><span class="co-kicker">Syllabus</span><h2>${esc(cfg.name)}</h2><p>${units.length} ${u1}s · ${lessons.length.toLocaleString()} lessons, in the order to learn them. Open a ${u1} to see its modules and lessons; every lesson shows where you stand.</p></div>
+        <div><span class="co-kicker">Syllabus</span><h2>${esc(cfg.name)}</h2><p>${units.length} ${u1}s · ${lessons.length.toLocaleString()} lessons, in order.</p></div>
         <div class="cx-sylstats">${ring(all.coverage, 64, 7)}<div><b>${pc(all.coverage)}</b><small>complete</small></div><div><b>${all.counts.mastered}</b><small>mastered</small></div><div class="${all.counts.revise ? "warn" : ""}"><b>${all.counts.revise}</b><small>to revise</small></div></div>
       </header>
       <div class="cx-sylbar">${viewSwitch()}<div class="cx-chips" role="group" aria-label="Show lessons">${FILTERS.map(([k, t]) => `<button type="button" data-sf="${k}" aria-pressed="${f === k}">${k === "all" ? "" : dot(k)}${t}${k === "all" ? "" : ` <small>${all.counts[k]}</small>`}</button>`).join("")}</div>
@@ -1413,7 +1413,7 @@ export function mountCourse(root, cfg) {
       return `<a class="cx-wday${w.today ? " today" : ""}${w.future ? " future" : ""}${w.p >= 1 ? " met" : ""}" href="#/me" style="--p:${w.p}" aria-label="${dt.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}: ${w.v} XP${w.p >= 1 ? ", daily goal reached" : ""}"><small>${w.today ? "Today" : esc(wd)}</small><b>${dt.getDate()}</b><em>${w.future ? "" : `${w.v} XP`}</em>${w.p >= 1 ? `<i class="cx-wok" aria-hidden="true">${ic("check")}</i>` : ""}</a>`; }).join("")}</nav>`;
     // what's next, as a row of cards you can flick through (cover-flow): the one in the middle stands forward
     const flowList = nl ? [nl, ...lessons.slice(lessons.indexOf(nl) + 1).filter((l) => !S.done[l.id]).slice(0, 9)] : [];
-    const flowHtml = flowList.length > 1 ? `<section class="cx-sec cx-flowsec"><div class="cx-sech"><h3>${ic("play")} Up next</h3><p>Swipe or use the arrows: the card in the middle is the next lesson.</p></div>
+    const flowHtml = flowList.length > 1 ? `<section class="cx-sec cx-flowsec"><div class="cx-sech"><h3>${ic("play")} Up next</h3></div>
       <div class="cx-flowwrap"><button type="button" class="cx-flowbtn prev" data-flow="-1" aria-label="Previous lessons">${ic("left")}</button>
       <div class="cx-flow" tabindex="0" aria-label="Your next lessons">${flowList.map((l, k) => { const t = trackOf(l.unit); return `<a class="cx-fcard" href="${k === 0 ? resumeHref(l) : `#/lesson/${l.id}`}" style="--a:${t.from};--b:${t.to}"><span class="co-kicker">${k === 0 ? "Next" : `Then · ${k}`}</span><b>${esc(l.title)}</b><small>${U} ${l.unit.n} · ${esc(l.module || l.unit.title)}</small><span class="cx-fstat">${dot(statusOf(l.id))}${STATUS[statusOf(l.id)].label}</span></a>`; }).join("")}</div>
       <button type="button" class="cx-flowbtn next" data-flow="1" aria-label="Next lessons">${ic("right")}</button></div></section>` : "";
@@ -1439,23 +1439,23 @@ export function mountCourse(root, cfg) {
         </div>
         <div class="cx-heror">
           <div class="cx-habit"><div class="co-lvbadge"><b>${L.n}</b><small>level</small></div><div><b>${xp.toLocaleString()} XP</b><div class="co-bar"><i style="width:${((xp - L.from) / (L.to - L.from)) * 100}%"></i></div><small>${(L.to - xp).toLocaleString()} XP to level ${L.n + 1}</small></div></div>
-          <div class="cx-habit">${ring(Math.min(1, tx / S.goal), 58, 7, "goal")}<div><b>${tx} / ${S.goal} XP</b><small>${tx >= S.goal ? "Daily goal reached" : "today's goal"}</small></div></div>
-          <div class="cx-habit"><span class="cx-flame ${sk.today ? "lit" : ""}">${moChip(sk)}</span><div><b>${sk.n} of ${sk.of} days</b><small>${esc(sk.line)}</small></div></div>
+          <div class="cx-habit">${ring(Math.min(1, tx / S.goal), 58, 7, "goal")}<div><b>${tx} / ${S.goal} XP</b><small>${tx >= S.goal ? "Goal reached" : "Daily goal"}</small></div></div>
+          <div class="cx-habit cx-days" title="${esc(sk.line)}"><span class="cx-flame ${sk.today ? "lit" : ""}">${ic("flame")}</span><div><b>${sk.n} of ${sk.of} days</b>${moChip(sk)}</div></div>
         </div>
       </section>
       ${booksHtml}
       ${flowHtml}
-      <section class="cx-sec"><div class="cx-sech"><h3>How long have you got?</h3><p>Pick a session and Gradify chooses the most useful thing to do with it.</p></div>
+      <section class="cx-sec"><div class="cx-sech"><h3>${ic("clock")} How long have you got?</h3><p>We pick the most useful thing.</p></div>
         <div class="cx-sessions">${sessions().map((x) => x.href ? `<a class="cx-sess" href="${x.href}"><span class="cx-sessi">${ic(x.icon)}</span><b>${x.t}</b><em>${x.m}</em><small>${esc(x.d)}</small></a>` : `<div class="cx-sess off"><span class="cx-sessi">${ic(x.icon)}</span><b>${x.t}</b><em>${x.m}</em><small>${esc(x.d)}</small></div>`).join("")}</div></section>
       <div class="cx-cols">
         <div class="cx-col">
           <section class="cx-panel"><div class="cx-sech"><h3>${ic("sparkles")} Recommended for you</h3></div>
             ${recs.length ? `<ul class="cx-recs">${recs.map((r, i) => `<li class="${r.tone || ""}"><span class="cx-reci">${ic(r.icon)}</span><div><b>${esc(r.t)}</b><p>${esc(r.d)}</p><div class="co-row"><a class="btn btn-light lg btn-sm" href="${r.href}" data-rec="${i}"><span>${esc(r.cta)}</span></a>${r.alt ? `<a class="btn btn-ghost lg btn-sm" href="${r.alt[0]}"><span>${esc(r.alt[1])}</span></a>` : ""}</div></div></li>`).join("")}</ul>`
-              : `<div class="co-emptyart">${spotArt("tutor")}<p class="co-empty">${started ? "Nothing urgent. Carry on with your next lesson; recommendations appear as your answers show what needs work." : "Recommendations appear once you've done a lesson and answered its questions. They come from your own answers, never guesses."}</p></div>`}</section>
+              : `<div class="co-emptyart">${spotArt("tutor")}<p class="co-empty">${started ? "Nothing urgent. Carry on with your next lesson." : "Do a lesson and we'll suggest what's next, from your own answers."}</p></div>`}</section>
           <section class="cx-panel"><div class="cx-sech"><h3>${ic("chart")} Strengths and weaknesses</h3><a href="#/me">Full picture →</a></div>
             ${weak.length || strong.length ? `<div class="cx-sw"><div><span class="co-kicker">Needs work</span>${weak.length ? `<ul>${weak.slice(0, 4).filter((w2) => byId[w2.id]).map((w2) => `<li><a href="#/lesson/${w2.id}">${esc(byId[w2.id].title)}</a>${bar(w2.latestMean)}<small>${pc(w2.latestMean)} · ${w2.questions} question${w2.questions === 1 ? "" : "s"}</small></li>`).join("")}</ul><a class="btn btn-ghost btn-sm" href="#/target/${encodeTest({ minutes: 10, scope: "weak" })}"><span>${ic("target")} Practise these</span></a>` : `<p class="co-empty">Nothing measured as weak. Good.</p>`}</div>
               <div><span class="co-kicker">Strong</span>${strong.length ? `<ul>${strong.slice(0, 4).filter((w2) => byId[w2.id]).map((w2) => `<li><a href="#/lesson/${w2.id}">${esc(byId[w2.id].title)}</a>${bar(w2.latestMean)}<small>${pc(w2.latestMean)} · ${w2.questions} questions</small></li>`).join("")}</ul>` : `<p class="co-empty">Mastery shows here once you're right across three or more questions on a lesson.</p>`}</div></div>`
-              : `<div class="co-emptyart">${spotArt("progress")}<p class="co-empty">Answer the check questions in your lessons and Gradify works out, topic by topic, what you know and what needs another look.</p></div>`}</section>
+              : `<div class="co-emptyart">${spotArt("progress")}<p class="co-empty">Answer a few questions and we'll show what you know.</p></div>`}</section>
           <section class="cx-panel"><div class="cx-sech"><h3>${ic("book")} Your course</h3><a href="#/learn">Syllabus →</a></div>
             <div class="cx-course">${ring(all.coverage, 84, 9)}<div><b>${pc(all.coverage)}</b><small>of the course complete</small></div>
               <dl>${[["mastered", "Mastered"], ["practised", "Practised"], ["revise", "Needs revision"]].map(([k, t]) => `<div><dt>${dot(k)}${t}</dt><dd>${all.counts[k]}</dd></div>`).join("")}<div><dt><i class="cx-st s-learned"></i>Measured accuracy</dt><dd>${all.mastery == null ? "–" : pc(all.mastery)}</dd></div></dl></div>
@@ -2674,12 +2674,12 @@ export function mountCourse(root, cfg) {
   // back soon, right ones at growing gaps. Answers here are recorded in the "review" context.
   async function viewRetrieval() {
     const due = revisionQueue(S.attempts || [], { limit: 10 });
-    if (!due.length) { main.innerHTML = `<div class="co-panel"><span class="co-kicker">Revisit</span><h2>No questions due</h2><p>Questions you got wrong come back after a few hours, and ones you got right return after 1, 3, 7, 21 and 60 days, so that what you know lasts.</p><a class="btn btn-light lg btn-sm" href="#/review"><span>Flashcard review</span></a></div>`; return; }
+    if (!due.length) { main.innerHTML = `<div class="co-panel"><span class="co-kicker">Revisit</span><h2>No questions due</h2><p>Wrong answers come back in hours; right ones after 1, 3, 7, 21 and 60 days.</p><a class="btn btn-light lg btn-sm" href="#/review"><span>Flashcard review</span></a></div>`; return; }
     main.innerHTML = `<div class="co-panel">${skeleton("list", 6, "Loading your questions")}</div>`;
     const need = new Set(due.map((q) => q.unit));
     const notes = Object.assign({}, ...(await Promise.all(units.filter((u) => need.has(u.id)).map(unitNotes))));
     const items = due.map((q) => ({ q, it: notes[q.lesson]?.items?.find((i) => i.key === q.id) })).filter((x) => x.it);
-    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revisit</span><h2>${items.length} ${items.length === 1 ? "question" : "questions"} to bring back</h2><p>Answer without looking at the notes first. Recalling something just as it starts to fade is what makes it last. These answers count as retention evidence in My progress.</p></div>
+    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revisit</span><h2>${items.length} ${items.length === 1 ? "question" : "questions"} to bring back</h2><p>Answer before you look at the notes. That's what makes it stick.</p></div>
       <div class="co-plist">${items.map(({ q, it }) => `<div class="co-prob"><div class="co-pmeta"><a href="#/lesson/${it.l.id}">${U} ${it.l.unit.n} · ${esc(it.l.title)}</a><span>${returnLabel(q, it)}</span></div>${qHtml(it)}</div>`).join("")}</div>`;
     wirePractice(main.querySelector(".co-plist"), "review", "retrieval");
   }
@@ -2689,7 +2689,7 @@ export function mountCourse(root, cfg) {
   async function viewWeak() {
     flowSignal({ k: "gaps", coursePath });
     const targets = weakTargets();
-    if (!targets.length) { main.innerHTML = `<div class="co-panel"><span class="co-kicker">Target my weaknesses</span><h2>No weak spots measured yet</h2><p>Gradify only calls something weak when your own answers show it: a lesson where you've got most questions wrong, one whose recent answers are worse than before, or a lab challenge you've tried and not met. Answer a few more check questions and come back.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Continue learning</span></a></div>`; return; }
+    if (!targets.length) { main.innerHTML = `<div class="co-panel"><span class="co-kicker">Target my weaknesses</span><h2>No weak spots measured yet</h2><p>Only your own answers can mark something weak. Answer a few more questions and come back.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Continue learning</span></a></div>`; return; }
     main.innerHTML = `<div class="co-panel"><p>Building your practice set…</p></div>`;
     const need = new Set(targets.map((t) => byId[t.lesson]?.unit.id).filter(Boolean));
     const notes = Object.assign({}, ...(await Promise.all(units.filter((u) => need.has(u.id)).map(unitNotes))));
@@ -2827,7 +2827,7 @@ export function mountCourse(root, cfg) {
     const ready = units.filter((u) => unitDone(u) === u.lessons.length && !S.quiz[u.id]?.pass), written = units.filter(isWritten);
     const T = S.ttPrefs || { minutes: 10, focus: "mixed", scope: w.length ? "weak" : studied ? "studied" : "units", units: [] };
     const card = (icon, kick, h, d, href, cta, n, off) => `<${off ? "div" : `a href="${href}"`} class="cx-rcard ${off ? "off" : ""}${icon === "cards" && n ? " cx-deck" : ""}" style="--n:${Math.min(3, Math.max(0, (n || 0) - 1))}"><span class="cx-rci">${ic(icon)}${n ? `<i>${n}</i>` : ""}</span><span class="co-kicker">${kick}</span><b>${h}</b><p>${d}</p><span class="cx-rgo">${cta} ${ic("right")}</span></${off ? "div" : "a"}>`;
-    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revise</span><h2>Revise what matters most</h2><p>Learn → recall → apply → review → improve. Everything here comes from your own answers: what's due, what you got wrong, and what's slipping.</p></div>
+    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revise</span><h2>Revise what matters most</h2><p>What's due, what you got wrong, what's slipping.</p></div>
       ${pocketsHtml()}
       <div class="cx-rgrid">
         ${card("cards", "Spaced review", due ? `${due} flashcard${due === 1 ? "" : "s"} due` : total ? "All caught up" : "No cards yet", total ? `${Object.keys(S.cards).length} of ${total} cards seen. Each comes back just before you'd forget it.` : "Complete lessons and their flashcards join your review queue.", "#/review", due ? "Review now" : "Open", due, !due && !total)}
@@ -2944,7 +2944,7 @@ export function mountCourse(root, cfg) {
   const pathLessons = (p, u) => { if (p?.lessons) return u.lessons.filter((l) => p.lessons.includes(l.id)); const pick = p?.select?.[u.n]; return pick ? u.lessons.filter((l) => pick.includes(l.module)) : u.lessons; };
   const unitPct = (n, p) => { const u = units.find((x) => x.n === n); const ls = u ? pathLessons(p, u) : []; return ls.length ? ls.filter((l) => S.done[l.id]).length / ls.length : 0; };
   function viewPaths() {
-    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Paths</span><h2>Choose a route through ${esc(cfg.name)}</h2><p>Each path picks the ${u1}s for one goal, in the order to learn them. Follow one and the Learn page and your next milestone follow it too.</p></div>
+    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Paths</span><h2>Choose a route</h2><p>Each path picks the ${u1}s for one goal.</p></div>
       <div class="co-grid">${cfg.paths.filter((p) => !p.hidden).map((p) => { const pct = p.units.reduce((a, n) => a + unitPct(n, p), 0) / p.units.length, ls = p.units.reduce((a, n) => { const u = units.find((x) => x.n === n); return a + (u ? pathLessons(p, u).length : 0); }, 0);
         const t = trackOf(units.find((u) => u.n === p.units[0]));
         return `<div class="co-pcard ${S.path === p.id ? "on" : ""}" style="--a:${t.from};--b:${t.to}"><h3>${esc(p.name)}</h3><p>${esc(p.sub)}</p><small>${p.units.length} ${u1}s · ${ls} lessons · ${Math.round(pct * 100)}% done</small><div class="co-bar"><i style="width:${pct * 100}%"></i></div>
@@ -2971,7 +2971,7 @@ export function mountCourse(root, cfg) {
     const groups = QUAL?.groups || [];
     const t = id && QUAL?.tracks.find((x) => x.id === id);
     if (!t) {
-      main.innerHTML = `<div class="co-intro"><span class="co-kicker">Qualification</span><h2>What are you studying?</h2><p>Choose your qualification and exam board. Its course follows the specification's topics in the order to learn them, and everything you do counts across all of ${esc(cfg.name)}.</p></div>
+      main.innerHTML = `<div class="co-intro"><span class="co-kicker">Qualification</span><h2>What are you studying?</h2><p>Pick your qualification and exam board.</p></div>
         <div class="qx-groups">${groups.map((g) => `<section class="qx-group"><h3>${esc(g.name)}</h3><div class="qx-boards">${g.boards.map((b) => b.track
           ? `<a class="qx-board on" href="#/qual/${esc(b.track)}"><b>${esc(b.name)}</b><small>${b.code ? `${esc(b.code)} · ` : ""}Course on Gradify</small></a>`
           : `<a class="qx-board" href="/explore.html#/spec/${encodeURIComponent(b.spec)}"><b>${esc(b.name)}</b><small>${b.code ? `${esc(b.code)} · ` : ""}Not a course here yet: see what it covers</small></a>`).join("")}</div></section>`).join("")}</div>
@@ -3188,7 +3188,7 @@ export function mountCourse(root, cfg) {
     const weeks = 18, start = weekStart(), at = (n) => { const d = new Date(start); d.setDate(d.getDate() + n - (weeks - 1) * 7); return d.getTime(); };
     const cells = Array.from({ length: weeks * 7 }, (_, i) => { const t = at(i), d = day(t), v = byDay[d] || 0; return t > Date.now() ? "<i class=future></i>" : `<button style="--v:${Math.min(1, v / Math.max(S.goal, 1))}" data-day="${d}" title="${d}: ${v} XP"></button>`; }).join("");
     const last14 = Array.from({ length: 14 }, (_, i) => { const d = day(Date.now() - (13 - i) * DAY); return [d, byDay[d] || 0]; }), mx = Math.max(S.goal, ...last14.map((x) => x[1]));
-    main.innerHTML = `<div class="co-intro"><span class="co-kicker">My progress</span><h2>Your ${esc(cfg.name)}</h2><p>Everything you've done here, and what's saved to your Gradify account. Your quests, achievements and progress in every subject are on <a href="/journey.html">your journey</a>.</p></div>
+    main.innerHTML = `<div class="co-intro"><span class="co-kicker">My progress</span><h2>Your ${esc(cfg.name)}</h2><p>Everything you've done here. Every subject is on <a href="/journey.html">your journey</a>.</p></div>
       <div class="co-tiles">${[["Level", L.n], ["Total XP", xp.toLocaleString()], ["Last 14 days", `${sk.n} of ${sk.of}`], ["Learning days", days().length], ["Lessons", `${st.lessons} / ${lessons.length}`], ["Units cleared", st.units], ["Quizzes passed", st.quizzes], ["Problems solved", st.solved]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>
       <section class="co-panel cx-mmwrap" id="mastery-map"></section>
       ${SPECS.length ? LZ.sv.specSummaryHtml(specModel()) : ""}
