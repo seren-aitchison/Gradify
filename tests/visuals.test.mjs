@@ -172,3 +172,12 @@ test("Visualise cards without a still foreshadow what they show: a lesson diagra
   assert.ok(svgs.length >= 30);
   for (const s of svgs) { assert.match(s, /^<svg viewBox="0 0 200 100"[^>]*aria-hidden="true"/); assert.ok(s.endsWith("</svg>")); assert.ok(!/NaN|undefined/.test(s)); assert.equal((s.match(/<svg/g) || []).length, 1); }
 });
+
+test("each simulation card names its subject site and takes that site's colour", async () => {
+  const { siteOf, SITE_ACCENT } = await import("../kit/visuals/sites.js");
+  assert.deepEqual(siteOf({ href: "/artgradify/course/#/practice/lens" }), { name: "ARTGRADIFY", accent: "#f055dd" });
+  assert.deepEqual(siteOf({ href: "#/tools/visualise/procedural/waves" }), { name: "GRADIFY", accent: "#4641ff" });
+  const index = JSON.parse(readFileSync(new URL("../kit/api/v1/visuals.json", import.meta.url), "utf8")).visuals.filter((v) => v.kind === "interactive");
+  const missing = [...new Set(index.map((v) => (v.href.match(/^\/([a-z]+gradify)\//) || [])[1]))].filter((s) => !s || !SITE_ACCENT[s]);
+  assert.deepEqual(missing, [], "a site with no colour");
+});

@@ -10,6 +10,7 @@
 //   #/tools/visualise/procedural/<id>   a computed visual
 import { findVisuals, correctQuery, kindCounts, cardMeta } from "../visuals/find.js";
 import { backLink, esc, toolIcon } from "./tools.js";
+import { siteOf } from "../visuals/sites.js";
 import { diagramFor, topicKeyFor, sketchFor } from "../visuals/preview.js";
 import { topicArt, topicArtScores } from "../ui/topic-art.js";
 
@@ -100,4 +101,4 @@ export async function renderVisualise(view, ctx, [kind, id, extra]) {
     f.outerHTML = `<p><b>Thanks.</b> ${saved ? "Your request is in the queue." : signedIn ? "It's saved on this device for now, and Gradify's queue will pick it up once it's open." : "It's saved on this device; sign in so it reaches Gradify's queue."} New visuals are checked and reviewed before they appear here, so it won't be instant.</p>`;
   });
 }
-const card = (v) => { const m = cardMeta(v); return `<a class="vz-card panel glass vz-${v.kind}" href="${esc(v.href)}">${v.still ? `<img src="${esc(v.still)}" alt="" loading="lazy">` : `${previewHtml(v) || `<span class="vz-ico" aria-hidden="true"><small>${esc((m.from.split(" · ")[1] || KIND[v.kind]))}</small></span>`}`}<span class="tl-k">${KIND[v.kind]}</span><b>${esc(v.title)}</b>${m.from && v.kind !== "interactive" ? `<span class="vz-from">${esc(m.from)}</span>` : v.kind === "interactive" && m.from ? `<span class="vz-from">${esc(m.from)}</span>` : ""}${m.what ? `<span class="sub vz-what">${esc(m.what)}</span>` : ""}<span class="vz-rev">${REVIEW[v.review] || ""}</span></a>`; };
+const card = (v) => { const m = cardMeta(v); return `<a class="vz-card panel glass vz-${v.kind}" href="${esc(v.href)}" style="--gc:${siteOf(v).accent}">${v.still ? `<img src="${esc(v.still)}" alt="" loading="lazy">` : `${previewHtml(v) || `<span class="vz-ico" aria-hidden="true"><small>${esc((m.from.split(" · ")[1] || KIND[v.kind]))}</small></span>`}`}<span class="tl-k vz-site">${v.kind === "interactive" ? esc(siteOf(v).name) : KIND[v.kind]}</span><b>${esc(v.title)}</b>${m.from && v.kind !== "interactive" ? `<span class="vz-from">${esc(m.from)}</span>` : v.kind === "interactive" && m.from ? `<span class="vz-from">${esc(m.from)}</span>` : ""}${m.what ? `<span class="sub vz-what">${esc(m.what)}</span>` : ""}<span class="vz-rev">${REVIEW[v.review] || ""}</span></a>`; };

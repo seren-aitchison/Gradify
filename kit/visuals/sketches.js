@@ -2,11 +2,17 @@
 // picture covers (200 × 100, drawn for Gradify, decoration: the card's own text names the visual, so each is aria-hidden).
 // sketchFor(visual) → svg markup | "": chosen by the visual's id or title. Pure; tested in tests/visuals.test.mjs.
 const I = "#4f46e5", M = "#c026d3", T = "#0d9488", A = "#d97706", R = "#dc2626", K = "#334155", G = "#cbd5e1", L = "#eef2ff";
-const S = (body) => `<svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
-const axes = (x0 = 22, y0 = 82, x1 = 188, y1 = 12) => `<path d="M${x0} ${y1}V${y0}H${x1}" stroke="${K}" stroke-width="2"/>`;
+// shared gradients (the same ids on every card hold the same definition, so repeats on a page are harmless)
+const DEFS = `<defs>${[["vzI", "#e0e7ff", "#a5b4fc"], ["vzM", "#fae8ff", "#f0abfc"], ["vzT", "#ccfbf1", "#5eead4"], ["vzA", "#fef3c7", "#fcd34d"], ["vzW", "#ffffff", "#e2e8f0"]].map(([id, a, b]) => `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`).join("")}<radialGradient id="vzD" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
+const S = (body) => `<svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round">${DEFS}${body}</svg>`;
+const axes = (x0 = 22, y0 = 82, x1 = 188, y1 = 12) => {
+  let g = ""; for (let i = 1; i <= 4; i++) { const y = y0 - ((y0 - y1) * i) / 5, x = x0 + ((x1 - x0) * i) / 5; g += `<path d="M${x0} ${y.toFixed(1)}H${x1}M${x.toFixed(1)} ${y1}V${y0}" stroke="#e2e8f0" stroke-width="1"/><path d="M${x.toFixed(1)} ${y0}v4M${x0} ${y.toFixed(1)}h-4" stroke="${K}" stroke-width="1.4"/>`; }
+  return `${g}<path d="M${x0} ${y1}V${y0}H${x1}" stroke="${K}" stroke-width="2.2"/><path d="M${x1 - 5} ${y0 - 3}l5 3-5 3M${x0 - 3} ${y1 + 5}l3-5 3 5" stroke="${K}" stroke-width="2"/>`;
+};
 const arrow = (x1, y1, x2, y2, c = K, w = 2.4) => { const a = Math.atan2(y2 - y1, x2 - x1), h = 6; return `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="${w}"/><path d="M${x2 - h * Math.cos(a - 0.5)} ${y2 - h * Math.sin(a - 0.5)}L${x2} ${y2}L${x2 - h * Math.cos(a + 0.5)} ${y2 - h * Math.sin(a + 0.5)}" stroke="${c}" stroke-width="${w}"/>`; };
-const box = (x, y, w, h, fill = L, stroke = I) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${fill}" stroke="${stroke}" stroke-width="2.2"/>`;
-const dot = (x, y, r = 3.5, c = I) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const FILL = { [I]: "vzI", [M]: "vzM", [T]: "vzT", [A]: "vzA", [R]: "vzM", [K]: "vzW", [G]: "vzW" };
+const box = (x, y, w, h, fill = L, stroke = I) => `<rect x="${x}" y="${y + 2}" width="${w}" height="${h}" rx="6" fill="#0f172a" fill-opacity=".1"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${fill === L || fill === "#fae8ff" || fill === "#ccfbf1" ? `url(#${FILL[stroke] || "vzI"})` : fill === "#fff" ? "url(#vzW)" : fill}" stroke="${stroke}" stroke-width="2.2"/><path d="M${x + 5} ${y + 3.5}h${Math.max(0, w - 10)}" stroke="#fff" stroke-opacity=".7" stroke-width="1.4"/>`;
+const dot = (x, y, r = 3.5, c = I) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>${r >= 4 ? `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#vzD)"/>` : ""}`;
 const bell = (x0, x1, base, h, c = I) => { let d = ""; for (let i = 0; i <= 40; i++) { const t = (i / 40) * 2 - 1, x = x0 + ((x1 - x0) * (t + 1)) / 2, y = base - h * Math.exp(-t * t * 4.2); d += `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`; } return `<path d="${d}" stroke="${c}" stroke-width="2.6"/>`; };
 const wavePath = (x0, x1, y, amp, cycles, phase = 0, decay = 0) => { let d = ""; for (let i = 0; i <= 80; i++) { const t = i / 80, x = x0 + (x1 - x0) * t, yy = y - amp * Math.exp(-decay * t) * Math.sin(2 * Math.PI * cycles * t + phase); d += `${i ? "L" : "M"}${x.toFixed(1)} ${yy.toFixed(1)}`; } return d; };
 const grid = (cols, rows, x, y, w, h, cell) => { let o = ""; for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) o += cell(c, r, x + (c * w) / (cols - 1 || 1), y + (r * h) / (rows - 1 || 1)); return o; };

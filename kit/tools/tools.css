@@ -843,3 +843,17 @@
 .vz-prev-t svg { padding: 14px; }
 .vz-ico { place-content: end start; padding: 10px; }
 .vz-prev img { background: #fff; }
+
+/* Visualise cards: a still gleam edge in the colour of the subject site, and a plate with some depth */
+.vz-interactive, .vz-procedural { position: relative; --gc: #4641ff; box-shadow: 0 1px 0 rgba(255, 255, 255, .55) inset, 0 14px 30px -22px color-mix(in srgb, var(--gc) 70%, transparent); }
+.vz-interactive::before, .vz-procedural::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.6px; pointer-events: none;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--gc) 45%, #fff) 0%, var(--gc) 22%, color-mix(in srgb, var(--gc) 18%, transparent) 52%, transparent 70%, color-mix(in srgb, var(--gc) 55%, transparent) 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.vz-interactive:hover, .vz-procedural:hover { border-color: transparent; }
+.vz-site { display: inline-flex; align-items: center; gap: 6px; color: var(--ink, var(--fg)); font-weight: 700; letter-spacing: .08em; }
+.vz-site::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gc, #4641ff); box-shadow: 0 0 0 2px color-mix(in srgb, var(--gc, #4641ff) 25%, transparent); }
+.vz-prev { background: radial-gradient(120% 90% at 20% 0%, #fff 30%, color-mix(in srgb, var(--gc, #4641ff) 12%, #fff) 100%); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7), inset 0 -10px 18px -14px color-mix(in srgb, var(--gc, #4641ff) 45%, transparent); }
+.vz-prev::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(color-mix(in srgb, var(--gc, #4641ff) 22%, transparent) 1px, transparent 1.4px); background-size: 12px 12px; opacity: .55; pointer-events: none; }
+.vz-prev img, .vz-prev svg { position: relative; filter: drop-shadow(0 3px 5px rgba(15, 23, 42, .16)); }
+.vz-prev img { background: transparent; mix-blend-mode: multiply; }
+.vz-ico { background: linear-gradient(135deg, color-mix(in srgb, var(--gc, #4641ff) 70%, #111), color-mix(in srgb, var(--gc, #4641ff) 35%, #111)); }
