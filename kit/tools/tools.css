@@ -794,3 +794,5 @@
 .vz-procedural .vz-ico { background: linear-gradient(135deg, #c02eb0, #4641ff); }
 .vz-more { margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { .vz-card { transition: none; } .vz-card:hover { transform: none; } }
+.vz-kinds .chip small, .gm-pick .chip small { opacity: 1; color: var(--mute); }
+.vz-kinds .chip[aria-pressed="true"] small, .gm-pick .chip[aria-pressed="true"] small { color: inherit; }
