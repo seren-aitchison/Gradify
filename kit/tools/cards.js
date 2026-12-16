@@ -95,3 +95,79 @@ export async function suggestCards(text) {
 
 /** Wrap the selection [a, b) of `text` in a cloze. */
 export const clozeAt = (text, a, b) => (a < b ? `${text.slice(0, a)}{{${text.slice(a, b)}}}${text.slice(b)}` : text);
+
+/**
+ * What's wrong with a deck's text, line by line, so a typo isn't silently a missing card.
+ * Plain notes and "#" headings are fine; only a line that tried to be a card can be wrong.
+ * @returns {{ line: number, kind: string, msg: string }[]}  line is 1-based
+ */
+export function lintDeck(text) {
+  const lines = String(text ?? "").replace(/\r\n?/g, "\n").split("\n"), out = [], fronts = new Map();
+  const flag = (i, kind, msg) => out.push({ line: i + 1, kind, msg });
+  for (let i = 0; i < lines.length; i++) {
+    const t = lines[i].trim();
+    if (!t || (/^#/.test(t) && !/>>|<<|::|<>|\{\{/.test(t))) continue;
+    if (INDENTED.test(lines[i]) && !/>>|<<|::|<>|\{\{/.test(t)) continue;
+    const body = t.replace(/^[-•*]\s+/, "");
+    const open = (body.match(/\{\{/g) || []).length, close = (body.match(/\}\}/g) || []).length;
+    if (open !== close) { flag(i, "cloze", "A {{ gap }} isn't closed."); continue; }
+    if (/\{\{\s*\}\}/.test(body)) { flag(i, "cloze", "This {{ }} gap is empty."); continue; }
+    let m;
+    if ((m = body.match(/^(.*?)\s*>>>\s*$/))) {
+      if (!m[1]) flag(i, "front", "The question is missing before >>>.");
+      else if (!(i + 1 < lines.length && lines[i + 1].trim() && INDENTED.test(lines[i + 1]))) flag(i, "back", "Indent the answer lines under this question.");
+      continue;
+    }
+    const pair = body.match(/^(.*?)\s*(<>|::|>>|<<)\s*(.*)$/);
+    if (pair && !/\{\{/.test(body)) {
+      const [, a, op, b] = pair;
+      if (!a.trim()) flag(i, "front", `Nothing before ${op}.`);
+      else if (!b.trim()) flag(i, "back", `Nothing after ${op}: this line makes no card.`);
+      else {
+        const key = (op === "<<" ? b : a).trim().toLowerCase();
+        if (fronts.has(key) && fronts.get(key) !== (op === "<<" ? a : b).trim().toLowerCase()) flag(i, "dupe", `"${(op === "<<" ? b : a).trim().slice(0, 40)}" is asked twice with different answers (line ${fronts.get(key + "|line")}).`);
+        else { fronts.set(key, (op === "<<" ? a : b).trim().toLowerCase()); fronts.set(key + "|line", i + 1); }
+        if ((op === "<<" ? a : b).trim().length > 280) flag(i, "long", "A long answer is hard to recall: try splitting it into smaller cards.");
+      }
+    }
+  }
+  return out;
+}
+
+// one CSV/TSV row set, with "quoted, fields" and "quoted\nnewlines"
+function table(raw, sep) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < raw.length; i++) {
+    const c = raw[i];
+    if (q) { if (c === '"') { if (raw[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"' && !cell) q = true;
+    else if (c === sep) { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && raw[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+    else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+/**
+ * Cards from another app, in this deck's syntax: a Quizlet or Anki export (tab between the sides), a CSV, or
+ * "term - definition" lines. Short fronts become two-way concept cards; anything else goes front to back.
+ * @returns {{ lines: string[], skipped: number }}
+ */
+export function importCards(raw) {
+  raw = String(raw ?? "").replace(/^﻿/, "").trim();
+  if (!raw) return { lines: [], skipped: 0 };
+  const rowsOf = raw.split("\n").filter((l) => l.trim());
+  const sep = rowsOf.filter((l) => l.includes("\t")).length >= rowsOf.length / 2 ? "\t" : rowsOf.filter((l) => /,/.test(l)).length >= rowsOf.length * 0.5 && !rowsOf.some((l) => /::|>>/.test(l)) ? "," : null;
+  const clean = (s) => String(s).replace(/<br\s*\/?>/gi, " / ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  let pairs;
+  if (sep) pairs = table(raw, sep).map((r) => [clean(r[0] ?? ""), clean(r.slice(1).join(sep === "," ? ", " : " "))]);
+  else pairs = rowsOf.map((l) => { const m = l.match(/^(.+?)\s+(?:[-–—]|:)\s+(.+)$/) || l.match(/^(.+?)\s*[:=]\s*(.+)$/); return m ? [clean(m[1]), clean(m[2])] : [clean(l), ""]; });
+  // a header row ("Front,Back", "Term,Definition")
+  if (pairs.length > 1 && /^(front|term|question|word)$/i.test(pairs[0][0]) && /^(back|definition|answer|meaning)$/i.test(pairs[0][1])) pairs.shift();
+  const lines = []; let skipped = 0;
+  for (const [a, b] of pairs) {
+    if (!a || !b) { skipped++; continue; }
+    lines.push(a.split(" ").length <= 5 && a.length <= 40 && !/[?]$/.test(a) && !/^(define|what|why|how|explain|describe|state|name|list|give|outline|compare|when|which|who)\b/i.test(a) ? `${a} :: ${b}` : `${a} >> ${b}`);
+  }
+  return { lines, skipped };
+}

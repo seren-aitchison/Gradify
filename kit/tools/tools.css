@@ -506,3 +506,27 @@
 
 @media (max-width: 860px) { .tl-empty { padding: 36px 20px; } .tl-res .tl-stage { height: 60vh; } .tl-tabs { top: 4px; } }
 @media (prefers-reduced-motion: reduce) { .tl-tile, .tl-item, .tl-opt, .tl-bar-track i { transition: none; } .tl-tile:hover, .tl-item:hover, .tl-opt:not(:disabled):hover { transform: none; } }
+
+/* flashcard creator: line checks, import, review */
+.tl-lint { padding: 14px 16px; border-radius: 14px; border: 1.5px solid #d99a00; background: color-mix(in srgb, #ffb400 14%, transparent); display: grid; gap: 8px; }
+.tl-lint ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; max-height: 190px; overflow: auto; }
+.tl-lint li { display: flex; gap: 10px; align-items: center; font-size: 14px; line-height: 1.4; }
+.tl-lint .tl-mini { flex: none; }
+.tl-import { display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid var(--tl-soft); }
+.tl-import[hidden], .tl-lint[hidden] { display: none; }
+.tl-import-text { min-height: 130px; }
+.tl-r { position: relative; padding-top: 12px; }
+.tl-r kbd { position: absolute; top: 6px; right: 8px; font: 700 10px var(--mono, monospace); padding: 1px 5px; border-radius: 5px; border: 1px solid var(--tl-edge); color: var(--tl-quiet); }
+.tl-r:hover { border-color: var(--fg); }
+.tl-r-hard { border-color: rgba(217, 140, 0, .75); } .tl-r-easy { border-color: rgba(70, 120, 255, .75); }
+.sess-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.sess-top .goal-bar { flex: 1 1 120px; }
+.sess-top .tl-mini[disabled] { opacity: .45; cursor: default; }
+.tl-done { text-align: center; justify-items: center; padding: 44px 24px; display: grid; gap: 14px; }
+.tl-done h2 { margin: 0; font-size: 40px; letter-spacing: -.03em; }
+.tl-tally { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.tl-t { display: grid; gap: 2px; min-width: 76px; padding: 10px 14px; border-radius: 14px; border: 1.5px solid var(--tl-edge); font-size: 12px; color: var(--tl-quiet); }
+.tl-t b { font-size: 24px; color: var(--fg); }
+.tl-t-again { border-color: rgba(229, 72, 72, .8); } .tl-t-good { border-color: rgba(19, 163, 122, .8); } .tl-t-hard { border-color: rgba(217, 140, 0, .8); } .tl-t-easy { border-color: rgba(70, 120, 255, .8); }
+.tl-card small { opacity: .92; font-size: 12.5px; }
+.tl-card .tl-back { justify-self: center; width: 100%; }

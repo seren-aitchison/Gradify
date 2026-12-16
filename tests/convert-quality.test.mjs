@@ -73,3 +73,29 @@ test("the notes come back as Markdown and the cards as an Anki CSV", () => {
   assert.ok(csv.split("\n").every((l) => /^".*","[\s\S]*"$/.test(l)));
   assert.match(csv, /\[…\]/);
 });
+
+import { lintDeck, importCards } from "../kit/tools/cards.js";
+test("a line that tried to be a card but isn't one is flagged, with its line number", () => {
+  const issues = lintDeck(`# Heading is fine
+plain notes are fine
+Osmosis >>
+>> no front
+The {{nucleus holds DNA
+Empty {{ }} gap
+What are the phases? >>>
+Capital of France >> Paris
+Capital of France >> Lyon
+Good :: card`);
+  assert.deepEqual(issues.map((i) => [i.line, i.kind]), [[3, "back"], [4, "front"], [5, "cloze"], [6, "cloze"], [7, "back"], [9, "dupe"]]);
+  assert.deepEqual(lintDeck("A >> B\n  an indented note\n- bullet card :: works"), []);
+});
+
+test("cards from Quizlet, Anki and CSV exports come in as this deck's syntax", () => {
+  assert.deepEqual(importCards("mitosis\tcell division\nWhat is osmosis?\tMovement of water").lines, ["mitosis :: cell division", "What is osmosis? >> Movement of water"]);
+  const csv = importCards('Front,Back\n"Define ""ATP""","Energy, the cell\'s currency"\nTerm,"Line one\nline two"');
+  assert.equal(csv.lines.length, 2);
+  assert.match(csv.lines[0], /Define "ATP" >> Energy, the cell's currency/);
+  assert.equal(importCards("<b>Heart</b><br>pumps\tblood &amp; oxygen").lines[0], "Heart / pumps :: blood & oxygen");
+  assert.deepEqual(importCards("Cell - the basic unit of life\njust a stray line"), { lines: ["Cell :: the basic unit of life"], skipped: 1 });
+  assert.deepEqual(importCards("   "), { lines: [], skipped: 0 });
+});

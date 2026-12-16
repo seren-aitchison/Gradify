@@ -35,6 +35,12 @@ export const saveSchedule = (id, cardId, st) => {
   const n = !d && page(id); if (n) put(KEY.notes, { ...n, updated: Date.now(), dirty: true });
 };
 
+/** Forget one card's schedule (an undone first review puts the card back to new). */
+export function clearSchedule(id, cardId) {
+  const all = schedules(id); delete all[cardId]; write(KEY.srs(id), all);
+  const d = deck(id); if (d) put(KEY.decks, { ...d, updated: Date.now(), dirty: true });
+}
+
 // ---------- mind maps ----------
 export const maps = () => read(KEY.maps, []).sort((a, b) => (b.updated || 0) - (a.updated || 0));
 export const map = (id) => maps().find((m) => m.id === id) || null;
