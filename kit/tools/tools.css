@@ -811,3 +811,11 @@
 .mv3-score { margin: 4px 0 0; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--tl-edge, var(--line)); background: var(--tl-soft, transparent); color: var(--ink, var(--fg)); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .mv3-dist { margin: 6px 0 0; font-size: 14px; color: var(--ink, var(--fg)); }
 .mv3 .tl-mini, .mv3-more .tl-mini { opacity: 1; }
+
+/* computed visuals: presets and readable controls */
+.pv-pre { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.pv-ctl .tl-mini { opacity: 1; }
+.pv-s b { color: var(--ink, var(--fg)); }
+.pv-out { color: var(--ink, var(--fg)); line-height: 1.55; }
+.pv-out b { font-weight: 700; }
+.pv-cv { border: 1px solid var(--tl-edge, var(--line)); }

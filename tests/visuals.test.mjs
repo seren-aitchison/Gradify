@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import { describe, questionsFor, molarMass, bestView, relatedMolecules, atomDistance, quickFacts, moleculeCards } from "../kit/visuals/molecule.js";
-import { field, fieldLine, projectile, resultant, wave, K } from "../kit/visuals/procedural.js";
+import { field, fieldLine, projectile, resultant, wave, K, exactTrig, beatFrequency } from "../kit/visuals/procedural.js";
 import { findVisuals } from "../kit/visuals/find.js";
 import { WORLD, check, stats, qualifications } from "../kit/curriculum/world.js";
 import { claimFor } from "../kit/app/curriculum-views.js";
@@ -135,4 +135,17 @@ test("molecule viewer helpers: best view, related, distance, facts, cards", () =
   assert.ok(facts.some(([k, v]) => k === "Formula" && v));
   const cards = moleculeCards(m);
   assert.ok(cards.length >= 2 && cards.every((c) => c.length === 2 && c[0] && c[1]));
+});
+
+test("computed visuals: exact trig values and beat frequency", () => {
+  assert.deepEqual(exactTrig(30), { sin: "1/2", cos: "√3/2" });
+  assert.deepEqual(exactTrig(120), { sin: "√3/2", cos: "−1/2" });
+  assert.deepEqual(exactTrig(225), { sin: "−√2/2", cos: "−√2/2" });
+  assert.deepEqual(exactTrig(270), { sin: "−1", cos: "0" });
+  assert.deepEqual(exactTrig(360), { sin: "0", cos: "1" });
+  assert.equal(exactTrig(50), null);
+  // each exact value agrees with the numbers
+  const num = (t) => t.replace("−", "-").replace(/√(\d)\/2/, (_, n) => Math.sqrt(+n) / 2).replace(/^(-?)1\/2$/, "$10.5");
+  for (const d of [0, 30, 45, 60, 90, 135, 150, 180, 210, 300, 330]) { const e = exactTrig(d); assert.ok(Math.abs(+num(e.sin) - Math.sin((d * Math.PI) / 180)) < 1e-9, `sin ${d}`); assert.ok(Math.abs(+num(e.cos) - Math.cos((d * Math.PI) / 180)) < 1e-9, `cos ${d}`); }
+  assert.equal(beatFrequency(1, 1.15).toFixed(2), "0.15");
 });
