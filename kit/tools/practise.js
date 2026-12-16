@@ -6,7 +6,7 @@
 //   games   key-term games: Match, Speed round and Missing letters
 import { mountPicker } from "./pick.js";
 import { catalogue, sampleMaterial, fromDeck, shuffle, termQuestions, plain } from "./material.js";
-import { decks } from "./store.js";
+import { decks, saveDeck, uid } from "./store.js";
 import { backLink, esc, useTool } from "./tools.js";
 import { access, plusPanelHtml } from "../data/plan.js";
 import { createContext, takeContext, fromBanner } from "../ui/create.js";
@@ -32,7 +32,16 @@ export const HACKS = [
   ["Reminder", "Drink some water and roll your shoulders. Then carry on."],
   ["Reminder", "Comparing is the thief of joy. Beat yesterday's you."],
 ];
-const BOOST = "gradify.feed.boost", SEEN = "gradify.feed.seen";
+const BOOST = "gradify.feed.boost", SEEN = "gradify.feed.seen", SAVED = "Saved from the feed";
+/** A feed card as a line of a flashcard deck (kit/tools/cards.js): the deck's own syntax can't appear inside it. Pure. */
+export const feedSaveLine = (q, a) => `${String(q).replace(/\s+/g, " ").replace(/>>|::|<>|<</g, "›").trim()} >> ${String(a).replace(/\s+/g, " ").replace(/>>|::|<>|<</g, "›").trim()}`;
+/** Add a card to the "Saved from the feed" deck (made on the first save). Returns false if it was already there. */
+function saveToDeck(c) {
+  const line = feedSaveLine(c.q, c.a), d = decks().find((x) => x.title === SAVED);
+  if (d?.text.split("\n").includes(line)) return false;
+  saveDeck(d ? { ...d, text: `${d.text.replace(/\s*$/, "")}\n${line}\n` } : { id: uid("d"), title: SAVED, text: `# ${SAVED}\n${line}\n`, style: "card" });
+  return true;
+}
 /** A feed batch: cards (boosted ones three times as likely), a bonus fact every 5 cards, a hack or reminder every 7. Pure. */
 export function feedBatch(cards, facts, { boosted = new Set(), rand = Math.random, n = 20, start = 0 } = {}) {
   const pool = cards.flatMap((c) => (boosted.has(c.key) ? [c, c, c] : [c]));
@@ -76,6 +85,7 @@ async function feed(view, ctx) {
   const item = (x, i) => x.type === "card"
     ? `<article class="fd-card panel glass ${boosted.has(x.key) ? "boosted" : ""}" data-i="${i}" data-key="${esc(x.key)}"><span class="tl-k">${esc(x.from)}</span><button type="button" class="fd-flip" aria-expanded="false"><span class="fd-q">${esc(x.q)}</span><span class="fd-a" hidden>${esc(x.a)}</span><span class="fd-hint sub">Tap to flip</span></button>
         <div class="fd-rate" hidden><button type="button" data-r="again">No idea</button><button type="button" data-r="hard">Not sure</button><button type="button" data-r="good">I knew it</button></div>
+        <button type="button" class="fd-save" title="Save this card to your own flashcards">＋ Save</button>
         <button type="button" class="fd-boost" aria-pressed="${boosted.has(x.key)}" title="Boost: see this card more often">⚡ ${boosted.has(x.key) ? "Boosted" : "Boost"}</button></article>`
     : x.type === "fact" ? `<article class="fd-fact panel glass"><span class="tl-k">✨ Bonus fact · ${esc(x.from)}</span><p>${esc(x.text)}</p></article>`
       : `<article class="fd-hack panel glass"><span class="tl-k">${esc(x.kind)}</span><p>${esc(x.text)}</p></article>`;
@@ -94,6 +104,8 @@ async function feed(view, ctx) {
       write(SEEN, (read(SEEN, 0) || 0) + 1);
       if (seen % 10 === 0) xp(ctx, "feed", 10, { seen });
     }
+    const sv = e.target.closest(".fd-save");
+    if (sv) { const c = cards.find((x) => x.key === card.dataset.key); if (c) { const added = saveToDeck(c); sv.textContent = added ? "✓ Saved" : "✓ Already saved"; sv.disabled = true; ctx.toast?.(added ? `Saved to "${SAVED}" in the flashcard creator.` : "That card is already saved."); } return; }
     const b = e.target.closest(".fd-boost");
     if (b) { const k = card.dataset.key, on = !boosted.has(k); if (on) boosted.add(k); else boosted.delete(k); write(BOOST, [...boosted].slice(-500)); b.setAttribute("aria-pressed", String(on)); b.textContent = `⚡ ${on ? "Boosted" : "Boost"}`; card.classList.toggle("boosted", on); }
   });
@@ -137,9 +149,11 @@ async function quiz(view, ctx) {
   if (mode0 === "bank") return bank(view, ctx);
   await mountPicker(view.querySelector(".tl-pickbox"), { label: "Start the quiz", auto: false, onPick: async (m, src = {}) => {
     if (!(await useTool("quiz", `${mode0}:${m.title}`, ctx))) return;
-    const pool = quizQuestions(m), out = view.querySelector(".tl-out");
+    let pool = quizQuestions(m);
+    const out = view.querySelector(".tl-out"), fullPool = [...pool];
     if (pool.length < 3) { out.innerHTML = `<p class="sub">There aren't enough questions in that for a quiz. Try a whole unit, or a lesson with key terms.</p>`; return; }
-    const total = Math.min(mode0 === "adaptive" ? 15 : 12, pool.length), asked = new Set(), log = [];
+    let total = Math.min(mode0 === "adaptive" ? 15 : 12, pool.length);
+    const asked = new Set(), log = [];
     let level = 2, streak = 0, k = 0, t0 = Date.now(), timer = 0, limit = total * 60;
     if (mode0 === "timed") out.innerHTML = `<div class="panel glass tp"><label class="tl-sel">Time <select data-lim><option value="${total * 30}">${Math.round(total / 2)} min (fast)</option><option value="${total * 60}" selected>${total} min</option><option value="${total * 90}">${Math.round(total * 1.5)} min</option></select></label><button type="button" class="btn btn-primary lg btn-sm" data-start><span>Start the clock</span></button></div>`;
     const next = () => {
@@ -148,14 +162,22 @@ async function quiz(view, ctx) {
       if (!q) return finish();
       asked.add(q);
       const opts = shuffle([q.right, ...q.wrong.slice(0, 3)]);
-      out.innerHTML = `<div class="qz panel glass"><div class="qz-top"><span class="tl-k">Question ${k + 1} of ${total}${mode0 === "adaptive" ? ` · level ${["", "foundation", "intermediate", "advanced"][level]}` : ""}</span>${mode0 === "timed" ? `<span class="qz-clock" aria-live="off"></span>` : ""}</div><div class="goal-bar"><i style="width:${(k / total) * 100}%"></i></div>
-        <h2>${esc(q.q)}</h2><div class="qz-opts">${opts.map((o, i) => `<button type="button" class="qz-opt" data-o="${i}"><b>${"ABCD"[i]}</b> ${esc(o)}</button>`).join("")}</div><div class="qz-why" hidden></div></div>`;
+      out.innerHTML = `<div class="qz panel glass"><div class="qz-top"><span class="tl-k">Question ${k + 1} of ${total} · ${log.filter((x) => x.right).length} right${mode0 === "adaptive" ? ` · level ${["", "foundation", "intermediate", "advanced"][level]}` : ""}</span>${mode0 === "timed" ? `<span class="qz-clock" aria-live="off"></span>` : ""}</div><div class="goal-bar"><i style="width:${(k / total) * 100}%"></i></div>
+        <h2>${esc(q.q)}</h2><div class="qz-opts">${opts.map((o, i) => `<button type="button" class="qz-opt" data-o="${i}"><b>${"ABCD"[i]}</b> ${esc(o)}</button>`).join("")}</div><p class="qz-keys sub" aria-hidden="true">Press 1–4 or A–D to answer</p><div class="qz-why" hidden></div></div>`;
+      // focus stays inside the quiz (the button that was clicked is gone), so the keys below always reach it
+      const qbox = out.querySelector(".qz"); qbox.tabIndex = -1; qbox.focus({ preventScroll: true });
+      // the keyboard: a letter or number answers, Enter goes on
+      view.onkeydown = (e) => {
+        if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+        const i = "1234".indexOf(e.key) >= 0 ? "1234".indexOf(e.key) : "abcd".indexOf(e.key.toLowerCase());
+        if (e.key.length === 1 && i >= 0 && i < opts.length) { out.querySelector(`.qz-opt[data-o="${i}"]`)?.click(); e.preventDefault(); }
+      };
       out.querySelector(".qz-opts").addEventListener("click", (e) => {
         const b = e.target.closest(".qz-opt"); if (!b || out.querySelector(".qz-opt[disabled]")) return;
         const right = opts[+b.dataset.o] === q.right;
         out.querySelectorAll(".qz-opt").forEach((x) => { x.disabled = true; if (opts[+x.dataset.o] === q.right) x.classList.add("right"); });
         if (!right) b.classList.add("wrong");
-        log.push({ q, right, level }); streak = right ? streak + 1 : 0;
+        log.push({ q, right, level, said: opts[+b.dataset.o] }); streak = right ? streak + 1 : 0;
         if (mode0 === "adaptive") level = nextLevel(level, right, streak);
         const why = out.querySelector(".qz-why"); why.hidden = false;
         why.innerHTML = `<p><b>${right ? "Right." : `Not quite. The answer is: ${esc(q.right)}`}</b> ${esc(q.why || "")}</p><button type="button" class="btn btn-light lg btn-sm" data-next><span>${k + 1 < total ? "Next question →" : "See your score"}</span></button>`;
@@ -163,18 +185,25 @@ async function quiz(view, ctx) {
       });
     };
     const tick = () => { const left = limit - Math.round((Date.now() - t0) / 1000), c = out.querySelector(".qz-clock"); if (c) { c.textContent = `${Math.floor(Math.max(0, left) / 60)}:${String(Math.max(0, left) % 60).padStart(2, "0")}`; c.classList.toggle("low", left < 30); } if (left <= 0) finish(true); };
+    const BEST = "gradify.quiz.best";
     const finish = (timeUp = false) => {
-      clearInterval(timer); timer = 0;
-      const right = log.filter((x) => x.right).length, secs = Math.round((Date.now() - t0) / 1000);
-      const weak = [...new Set(log.filter((x) => !x.right).map((x) => x.q.term || x.q.q))].slice(0, 6);
+      clearInterval(timer); timer = 0; view.onkeydown = null;
+      const right = log.filter((x) => x.right).length, secs = Math.round((Date.now() - t0) / 1000), unanswered = Math.max(0, total - log.length);
+      // a quiz that ran out of time is marked out of every question, so the ones not reached count as missed
+      const of = Math.max(total, log.length), pct = of ? Math.round((right / of) * 100) : 0;
+      const missed = log.filter((x) => !x.right).map((x) => x.q);
+      const best = read(BEST, {}), key = `${mode0}:${m.title}`, prev = best[key], isBest = log.length && (prev == null || pct > prev);
+      if (isBest) { best[key] = pct; write(BEST, best); }
       // a quiz on the lesson it was opened from counts towards that lesson's pathway
-      if (from && src.kind === "lesson" && src.lesson === from.lesson && src.slug === from.slug && log.length) { takeContext("quiz"); flowSignal({ k: "quiz", coursePath: from.coursePath, lesson: from.lesson, score: right / log.length }); }
-      out.innerHTML = `<div class="qz panel glass qz-done"><span class="tl-k">${timeUp ? "Time's up" : "Finished"}</span><h2>${right} / ${log.length} right${log.length ? ` · ${Math.round((right / log.length) * 100)}%` : ""}</h2>
-        <p class="sub">${mode0 === "timed" ? `In ${Math.floor(secs / 60)} min ${secs % 60} s. ` : ""}${mode0 === "adaptive" ? `You finished at <b>${["", "foundation", "intermediate", "advanced"][level]}</b> level. ` : ""}+${right * 5} XP</p>
-        ${weak.length ? `<h3>Look at these again</h3><ul>${weak.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : ""}
-        <button type="button" class="btn btn-primary lg btn-sm" data-again><span>Another quiz</span></button></div>`;
-      out.querySelector("[data-again]").addEventListener("click", () => { k = 0; log.length = 0; asked.clear(); level = 2; streak = 0; shuffle(pool); t0 = Date.now(); if (mode0 === "timed") { timer = setInterval(tick, 1000); } next(); });
-      xp(ctx, `quiz-${mode0}`, right * 5, { title: m.title, right, of: log.length });
+      if (from && src.kind === "lesson" && src.lesson === from.lesson && src.slug === from.slug && log.length) { takeContext("quiz"); flowSignal({ k: "quiz", coursePath: from.coursePath, lesson: from.lesson, score: right / of }); }
+      out.innerHTML = `<div class="qz panel glass qz-done"><span class="tl-k">${timeUp ? "Time's up" : "Finished"}</span><h2>${right} / ${of} right · ${pct}%</h2>
+        <p class="sub">${mode0 === "timed" ? `In ${Math.floor(secs / 60)} min ${secs % 60} s. ` : ""}${unanswered ? `${unanswered} not reached, counted as missed. ` : ""}${mode0 === "adaptive" ? `You finished at <b>${["", "foundation", "intermediate", "advanced"][level]}</b> level. ` : ""}${isBest && prev != null ? `A new best (before: ${prev}%). ` : prev != null ? `Your best: ${prev}%. ` : ""}+${right * 5} XP</p>
+        <div class="row-actions">${missed.length ? `<button type="button" class="btn btn-primary lg btn-sm" data-retry><span>Retry the ${missed.length} I missed</span></button>` : ""}<button type="button" class="btn ${missed.length ? "btn-light" : "btn-primary"} lg btn-sm" data-again><span>Another quiz</span></button></div>
+        ${missed.length ? `<h3>What to look at again</h3><ol class="qz-review">${log.filter((x) => !x.right).map((x) => `<li><b>${esc(x.q.q)}</b><span class="qz-yours">You said: ${esc(x.said)}</span><span class="qz-ans">Answer: ${esc(x.q.right)}</span>${x.q.why ? `<span class="sub">${esc(x.q.why)}</span>` : ""}</li>`).join("")}</ol>` : `<p class="sub">Every question answered right. Try the timed quiz, or a harder unit.</p>`}</div>`;
+      const restart = (qs) => { pool = qs; total = Math.min(mode0 === "adaptive" ? 15 : 12, pool.length); k = 0; log.length = 0; asked.clear(); level = 2; streak = 0; t0 = Date.now(); if (mode0 === "timed") { limit = total * 60; timer = setInterval(tick, 1000); } next(); };
+      out.querySelector("[data-again]").addEventListener("click", () => restart(shuffle(fullPool)));
+      out.querySelector("[data-retry]")?.addEventListener("click", () => restart(shuffle(missed)));
+      xp(ctx, `quiz-${mode0}`, right * 5, { title: m.title, right, of });
     };
     if (mode0 === "timed") out.querySelector("[data-start]").addEventListener("click", () => { limit = +out.querySelector("[data-lim]").value; t0 = Date.now(); timer = setInterval(tick, 1000); next(); tick(); });
     else next();
@@ -189,7 +218,7 @@ async function bank(view, ctx) {
     <label><span class="sub">Difficulty</span><select data-d><option value="">Any</option><option value="1">Foundation</option><option value="2">Intermediate</option><option value="3">Advanced</option></select></label><label><span class="sub">Search</span><input type="search" data-q placeholder="Words in the question"></label></div><p class="sub bk-msg" aria-live="polite"></p></div>`;
   const s = box.querySelector("[data-s]"), u = box.querySelector("[data-u]"), d = box.querySelector("[data-d]"), q = box.querySelector("[data-q]"), msg = box.querySelector(".bk-msg");
   s.value = read("gradify.bank.course", "") || s.value;
-  let all = [], done = read("gradify.bank.done", {});
+  let all = [], done = read("gradify.bank.done", {}), shown = 40;
   const load = async () => {
     write("gradify.bank.course", s.value);
     const c = cat.find((x) => x.slug === s.value);
@@ -203,10 +232,11 @@ async function bank(view, ctx) {
     const list = all.filter((x) => (!u.value || x.unit === u.value) && (!d.value || String(x.d) === d.value) && (!words || x.q.toLowerCase().includes(words)));
     const solved = list.filter((x) => done[x.id]).length;
     msg.textContent = `${list.length.toLocaleString("en-GB")} questions · ${solved} answered right`;
-    out.innerHTML = `<div class="bk-list">${list.slice(0, 40).map((x, i) => { const opts = shuffle([x.right, ...x.wrong]); return `<article class="qz panel glass bk ${done[x.id] ? "solved" : ""}" data-i="${i}"><span class="tl-k">${esc(x.lesson)} · ${["", "Foundation", "Intermediate", "Advanced"][x.d] || ""}${done[x.id] ? " · ✓" : ""}</span><h3>${esc(x.q)}</h3><div class="qz-opts">${opts.map((o) => `<button type="button" class="qz-opt" data-right="${o === x.right}">${esc(o)}</button>`).join("")}</div><p class="qz-why" hidden>${esc(x.why || "")}</p></article>`; }).join("")}</div>${list.length > 40 ? `<p class="sub">Showing 40 of ${list.length}. Narrow it down with the filters.</p>` : ""}`;
+    out.innerHTML = `<div class="bk-list">${list.slice(0, shown).map((x, i) => { const opts = shuffle([x.right, ...x.wrong]); return `<article class="qz panel glass bk ${done[x.id] ? "solved" : ""}" data-i="${i}"><span class="tl-k">${esc(x.lesson)} · ${["", "Foundation", "Intermediate", "Advanced"][x.d] || ""}${done[x.id] ? " · ✓" : ""}</span><h3>${esc(x.q)}</h3><div class="qz-opts">${opts.map((o) => `<button type="button" class="qz-opt" data-right="${o === x.right}">${esc(o)}</button>`).join("")}</div><p class="qz-why" hidden>${esc(x.why || "")}</p></article>`; }).join("")}</div>${list.length > shown ? `<div class="bk-more"><span class="sub">Showing ${shown} of ${list.length.toLocaleString("en-GB")}.</span><button type="button" class="btn btn-light lg btn-sm" data-more><span>Show 40 more</span></button></div>` : ""}`;
     out.querySelectorAll(".bk").forEach((el) => { el._x = list[+el.dataset.i]; });
   };
   out.addEventListener("click", (e) => {
+    if (e.target.closest("[data-more]")) { const was = out.querySelectorAll(".bk").length; shown += 40; paint(); out.querySelectorAll(".bk")[was]?.scrollIntoView({ block: "start" }); return; }
     const b = e.target.closest(".qz-opt"), card = b?.closest(".bk"); if (!b || card.querySelector(".qz-opt[disabled]")) return;
     const right = b.dataset.right === "true";
     card.querySelectorAll(".qz-opt").forEach((x) => { x.disabled = true; if (x.dataset.right === "true") x.classList.add("right"); });
@@ -214,7 +244,7 @@ async function bank(view, ctx) {
     const why = card.querySelector(".qz-why"); why.hidden = false; why.innerHTML = `<b>${right ? "Right." : "Not quite."}</b> ${why.textContent}`;
     if (right && !done[card._x.id]) { done[card._x.id] = 1; write("gradify.bank.done", done); xp(ctx, "question-bank", 5, { q: card._x.q.slice(0, 80) }); }
   });
-  s.addEventListener("change", load); [u, d].forEach((x) => x.addEventListener("change", paint)); q.addEventListener("input", paint);
+  s.addEventListener("change", load); [u, d].forEach((x) => x.addEventListener("change", () => { shown = 40; paint(); })); q.addEventListener("input", () => { shown = 40; paint(); });
   load();
 }
 

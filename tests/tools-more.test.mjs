@@ -165,3 +165,30 @@ test("search forgives typos, spells out short forms, and says what it did", asyn
   assert.equal(plain.corrected, null);
   assert.deepEqual((await searchInfo("qqqzzz")).hits, []);
 });
+
+import { distractors } from "../kit/tools/material.js";
+test("wrong answers are the close ones, not the obviously different ones", () => {
+  const right = "the movement of water across a partially permeable membrane";
+  const others = ["the movement of particles down a concentration gradient across a membrane", "movement of ions against a gradient using ATP", "a very long unrelated description of the sequence of events that happens in the cardiac cycle during one heartbeat in humans", "the engulfing of material by the cell membrane", "water", right, right.toUpperCase()];
+  for (let k = 0; k < 20; k++) {
+    const w = distractors(right, others, Math.random);
+    assert.equal(w.length, 3);
+    assert.ok(!w.some((x) => x.toLowerCase() === right), "never the right answer, or a copy of it");
+    assert.ok(!w.includes("a very long unrelated description of the sequence of events that happens in the cardiac cycle during one heartbeat in humans") || !w.includes("water"), "not both of the odd ones out");
+  }
+  assert.deepEqual(distractors("x", ["x"]), []);
+});
+test("termQuestions go both ways round, and every question has one right answer among its options", () => {
+  const terms = [["Osmosis", "water across a membrane"], ["Diffusion", "net movement down a gradient"], ["Active transport", "against a gradient, using ATP"], ["Endocytosis", "taking in by engulfing"], ["Exocytosis", "releasing by vesicles"], ["Mitosis", "division into two identical cells"]];
+  let rev = 0, fwd = 0;
+  for (let run = 0; run < 30; run++) for (const q of termQuestions(terms, Math.random)) { if (q.q.startsWith("Which term")) { rev++; assert.ok(terms.some(([t]) => t === q.right)); } else fwd++; assert.ok(q.wrong.length >= 1 && !q.wrong.includes(q.right)); }
+  assert.ok(rev >= 1 && fwd >= 1, `${rev} reverse, ${fwd} forward`);
+});
+
+import { feedSaveLine } from "../kit/tools/practise.js";
+test("a feed card saved to a deck is one line the deck reads back as one card", () => {
+  const line = feedSaveLine("What does >> mean?\n  here", "It splits :: the sides");
+  assert.equal(parseDeck(line).length, 1);
+  assert.equal(parseDeck(line)[0].front, "What does › mean? here");
+  assert.equal(parseDeck(line)[0].back, "It splits › the sides");
+});

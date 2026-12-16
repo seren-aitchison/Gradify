@@ -558,3 +558,46 @@
 .tl-picked { flex-direction: row; align-items: center; padding: 10px 14px; border-radius: 16px; }
 .tl-picked .btn { width: auto; flex: none; }
 .tl-picked .tl-pn { margin-right: auto; font-size: 15px; }
+
+/* quizzes, feed and games: real edges, readable status colours (the old green, amber and red failed on a light page) */
+.tl { --tl-ok: #4fe0b8; --tl-bad: #ff8a80; --tl-warn: #ffc002; }
+:root[data-theme="light"] .tl { --tl-ok: #0a6e57; --tl-bad: #b3261e; --tl-warn: #8a5a00; }
+.fd-a, .aq-a { color: var(--tl-ok); }
+.qz-clock.low { color: var(--tl-bad); }
+.fd-boost[aria-pressed="true"] { border-color: var(--tl-warn); color: var(--tl-warn); }
+.fd-card.boosted { box-shadow: 0 0 0 2px var(--tl-warn) inset; }
+.fd-rate button, .fd-boost, .fd-save { border: 1.5px solid var(--tl-edge); min-height: 36px; padding: 8px 14px; border-radius: 99px; background: transparent; color: var(--fg); font: inherit; font-size: 13px; cursor: pointer; }
+.fd-rate button:hover, .fd-boost:hover, .fd-save:hover:not([disabled]) { background: var(--tl-soft); border-color: var(--fg); }
+.fd-save { justify-self: start; } .fd-save[disabled] { color: var(--tl-ok); border-color: var(--tl-ok); cursor: default; }
+.fd-card, .fd-fact, .fd-hack, .qz, .gm { border: 1px solid var(--tl-soft); }
+.qz-opt, .gm-tile { border: 1.5px solid var(--tl-edge); background: var(--tl-field); transition: border-color .15s, background .15s, transform .15s; }
+.qz-opt { display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; font-size: 16px; }
+.qz-opt b { flex: none; display: inline-grid; place-items: center; width: 26px; height: 26px; margin: 0; border-radius: 50%; border: 1.5px solid var(--tl-edge); font: 800 12px var(--mono, monospace); }
+.qz-opt:hover:not([disabled]) { border-color: var(--tl-accent); background: var(--tl-soft); transform: translateX(3px); }
+.qz-opt[disabled] { cursor: default; color: var(--tl-quiet); }
+.qz-opt.right { color: var(--fg); border-color: var(--tl-ok); background: color-mix(in srgb, var(--tl-ok) 18%, transparent); }
+.qz-opt.right b { background: var(--tl-ok); border-color: var(--tl-ok); color: var(--bg, #000); }
+.qz-opt.wrong { color: var(--fg); border-color: var(--tl-bad); background: color-mix(in srgb, var(--tl-bad) 16%, transparent); }
+.qz-opt.wrong b { background: var(--tl-bad); border-color: var(--tl-bad); color: var(--bg, #000); }
+.qz-opt.right::after { content: "✓ Right"; margin-left: auto; font-size: 12px; font-weight: 700; color: var(--tl-ok); }
+.qz-opt.wrong::after { content: "✕ Your answer"; margin-left: auto; font-size: 12px; font-weight: 700; color: var(--tl-bad); }
+.qz h2 { font-size: clamp(19px, 2.4vw, 25px); line-height: 1.35; letter-spacing: -.015em; }
+.qz-keys { margin: 0; font-size: 12px; }
+.qz-why { padding: 12px 14px; border-radius: 12px; background: var(--tl-soft); line-height: 1.55; display: grid; gap: 10px; justify-items: start; }
+.qz-why[hidden] { display: none; }
+.qz-why p { margin: 0; }
+.qz-done { text-align: center; justify-items: center; padding: 36px 20px; }
+.qz-done h2 { font-size: clamp(28px, 5vw, 40px); }
+.qz-done h3 { margin-top: 10px; }
+.qz-review { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; text-align: left; width: 100%; counter-reset: q; }
+.qz-review li { counter-increment: q; display: grid; gap: 3px; padding: 14px 16px; border-radius: 14px; border: 1.5px solid var(--tl-soft); border-left: 4px solid var(--tl-bad); }
+.qz-review li b::before { content: counter(q) ". "; color: var(--tl-quiet); }
+.qz-yours { color: var(--tl-bad); font-size: 14px; }
+.qz-ans { color: var(--tl-ok); font-size: 14px; font-weight: 650; }
+.qz-modes .chip { border: 1.5px solid var(--tl-edge); }
+.qz-plan { color: var(--mute); opacity: 1; font-size: 10px; }
+.bk-more { display: flex; gap: 12px; align-items: center; justify-content: center; padding: 8px; }
+.gm-tile.done { opacity: .6; border-color: var(--tl-ok); text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--tl-ok) 70%, transparent); }
+.gm-tile.on { border-color: var(--tl-accent); box-shadow: 0 0 0 2px var(--tl-accent) inset; }
+.gm-tile.miss { border-color: var(--tl-bad); }
+@media (prefers-reduced-motion: reduce) { .qz-opt { transition: none; } .qz-opt:hover:not([disabled]) { transform: none; } }

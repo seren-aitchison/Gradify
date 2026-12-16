@@ -60,13 +60,33 @@ export function fromNotes(text, title = "My notes") {
   };
 }
 
-/** Multiple-choice questions made from terms when material has none of its own: the definition, and three others. */
+const wordsOf = (s) => new Set(String(s).toLowerCase().match(/[a-z0-9]{4,}/g) || []);
+/**
+ * Wrong answers that are worth choosing between: the ones closest to the right answer in length and in the words
+ * they use, so it can't be picked out by being the longest or the only one that mentions the topic. Three of the
+ * closest few, in a random order.
+ */
+export function distractors(right, others, rand = Math.random, n = 3) {
+  const rw = wordsOf(right), seen = new Set([String(right).trim().toLowerCase()]);
+  const pool = others.filter((x) => { const k = String(x).trim().toLowerCase(); return k && !seen.has(k) && seen.add(k); });
+  const near = pool.map((x) => { const xw = wordsOf(x); let shared = 0; xw.forEach((w) => { if (rw.has(w)) shared++; }); return { x, score: shared * 2 - Math.abs(String(x).length - String(right).length) / 25 }; })
+    .sort((a, b) => b.score - a.score).slice(0, Math.max(n + 1, Math.ceil(pool.length / 3))).map((o) => o.x);
+  return shuffle(near, rand).slice(0, n);
+}
+/**
+ * Multiple-choice questions made from terms when material has none of its own, one a term. Both ways round: "Which of these
+ * describes X?" (the definition among three close ones) and "Which term fits this?" (the term among three others).
+ */
 export function termQuestions(terms, rand = Math.random) {
   if (terms.length < 4) return [];
   return terms.map(([t, d], i) => {
-    const others = terms.filter((_, j) => j !== i).map(([, x]) => x).filter((x) => x !== d);
-    const wrong = shuffle(others, rand).slice(0, 3);
-    return { q: `Which of these describes "${t}"?`, right: d, wrong, why: `${t}: ${d}`, d: 1, term: t };
+    const rest = terms.filter((_, j) => j !== i);
+    // about two in five go the other way round (a definition, pick the term), for short terms that make a fair answer
+    if (String(t).length <= 48 && rand() < 0.4) {
+      const ts = distractors(t, rest.map(([x]) => x), rand);
+      if (ts.length >= 3) return { q: `Which term fits this? ${String(d).length > 160 ? `${String(d).slice(0, 158)}…` : d}`, right: t, wrong: ts, why: `${t}: ${d}`, d: 2, term: t };
+    }
+    return { q: `Which of these describes "${t}"?`, right: d, wrong: distractors(d, rest.map(([, x]) => x), rand), why: `${t}: ${d}`, d: 1, term: t };
   });
 }
 export function shuffle(a, rand = Math.random) { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
