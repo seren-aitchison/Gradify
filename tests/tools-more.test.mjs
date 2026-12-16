@@ -270,3 +270,28 @@ test("Otsu finds the gap between dark ink and light paper", () => {
   const h = new Array(256).fill(0); h[30] = 500; h[40] = 400; h[220] = 9000; h[235] = 3000;
   const t = otsu(h); assert.ok(t >= 40 && t < 220, String(t));
 });
+
+test("poster: light and hidden versions change the picture, and long key words wrap inside it", async () => {
+  const { posterSvg, wrapLines, blankTerms, didYouMean } = await import("../kit/tools/learn.js");
+  const p = { title: "Photosynthesis", from: "Biology", panels: [{ cap: "Then", text: "Plants make glucose using light energy in the chloroplasts." }], terms: [["Chlorophyll", "the green pigment that absorbs light for photosynthesis in the leaves of every plant"], ["Stomata", "pores"]], moral: "" };
+  const dark = posterSvg(p), light = posterSvg(p, { light: true }), hid = posterSvg(p, { hide: true });
+  assert.match(dark, /#0c0b12/); assert.match(light, /#fbfaff/); assert.notEqual(dark, light);
+  assert.ok(!hid.includes("Chlorophyll</tspan>")); assert.match(hid, /_____/);
+  assert.ok(!/…/.test(posterSvg({ ...p, terms: [["a", "short"]] })));
+  const cut = wrapLines("one two three four five six", 9, 2); assert.equal(cut.length, 2); assert.ok(cut[1].endsWith("…"));
+  assert.equal(wrapLines("aaa bbb ccc", 7).join("|"), "aaa bbb|ccc");
+  assert.equal(blankTerms("Chlorophyll absorbs light", [["chlorophyll", "x"]]), "_____ absorbs light");
+});
+test("dictionary: multi-word and plural look-ups, and spelling suggestions", async () => {
+  const { lookup, didYouMean, sheetHtml } = await import("../kit/tools/learn.js");
+  const rows = [{ term: "Mitochondria", def: "organelles that release energy" }, { term: "Cell membrane", def: "controls what enters the cell" }, { term: "Osmosis", def: "movement of water across a membrane" }, { term: "Enzyme", def: "a biological catalyst" }];
+  assert.equal(lookup(rows, "enzymes")[0].term, "Enzyme");
+  assert.equal(lookup(rows, "membrane cell")[0].term, "Cell membrane");
+  assert.equal(lookup(rows, "water membrane")[0].term, "Osmosis");
+  assert.deepEqual(didYouMean(rows, "mitocondria"), ["Mitochondria"]);
+  assert.deepEqual(didYouMean(rows, "xyz"), []);
+  const m = { title: "T", from: "", terms: [["Zebra", "z"], ["Apple", "a"]], cards: [] };
+  assert.ok(sheetHtml(m, { sort: true }).indexOf("Apple") < sheetHtml(m, { sort: true }).indexOf("Zebra"));
+  assert.match(sheetHtml(m, { tick: true }), /Got it/);
+  assert.match(sheetHtml(m, { reverse: true }), /Write the term/);
+});
