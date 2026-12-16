@@ -1105,3 +1105,20 @@ html:not([data-theme="light"]) .tl-cc { --c-basic: #8b87ff; --c-reverse: #c27bff
 .tl-review.tl-cc .tl-card { background: linear-gradient(180deg, color-mix(in srgb, var(--c-basic) 5%, var(--panel, #fff)), var(--panel, #fff) 40%); }
 .tl-review.tl-cc .tl-card .tl-type { color: var(--c-basic); background: color-mix(in srgb, var(--c-basic) 13%, transparent); padding: 2px 8px; border-radius: 6px; }
 .tl-review.tl-cc .tl-goal-bar i, .tl-cc .goal-bar i { background: var(--tl-grad, linear-gradient(90deg, #4641ff, #f055dd)); }
+
+/* notes converter on a phone */
+.tl-wc { margin-left: auto; font-size: 13px; color: var(--tl-quiet, var(--mute)); }
+@media (hover: none) and (pointer: coarse) {
+  .tl-tabs button { min-height: 44px; }
+  .tl-res .tl-mini, .tl-out .tl-mini { min-height: 44px; }
+}
+@media (max-width: 640px) {
+  .tl-conv .tl-text { min-height: 34vh; font-size: 16px; }
+  .tl-conv .tl-title { font-size: 20px; }
+  .tl-outs { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tl-outs .tl-chip span { padding: 0 14px; display: inline-flex; align-items: center; }
+  .tl-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; top: 96px; }
+  .tl-tabs::-webkit-scrollbar { display: none; }
+  .tl-empty { padding: 22px 16px; }
+  .tl-empty .tl-empty-ico { transform: scale(.8); }
+}

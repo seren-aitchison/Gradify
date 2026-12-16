@@ -26,18 +26,29 @@ const fmt = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 let player = null;
 
 export async function renderConverter(view, ctx) {
-  view.innerHTML = `<div class="tl tl-wide">${backLink()}
+  view.innerHTML = `<div class="tl tl-wide tl-cc">${backLink()}
     <div class="deck-head tl-headrow">${toolIcon("convert", 72)}<div><span class="kicker lo-kicker">Tools</span><h1>Notes converter</h1><p class="sub">Paste notes in any format, upload a file or pick facts from a lesson, then choose what to make.</p></div></div>
     <div class="tl-split tl-conv"><div class="tl-edit panel glass">
       <input class="tl-title" placeholder="Title (optional)" aria-label="Title">
       <textarea class="tl-text" placeholder="Paste your notes: bullet points, headings, 'term: definition' lines, paragraphs or a mix." aria-label="Your notes"></textarea>
-      <div class="tl-tools"><label class="tl-mini">Upload a file<input type="file" accept=".txt,.md,.markdown,.pdf,.pptx,text/plain,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation" hidden data-file></label><button type="button" class="tl-mini" data-act="lessons">From lessons</button></div>
+      <div class="tl-tools"><label class="tl-mini">Upload a file<input type="file" accept=".txt,.md,.markdown,.pdf,.pptx,text/plain,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation" hidden data-file></label><button type="button" class="tl-mini" data-act="lessons">From lessons</button><button type="button" class="tl-mini" data-act="paste" title="Paste what you copied">Paste</button><button type="button" class="tl-mini" data-act="clear" hidden>Clear</button><span class="tl-wc sub" aria-live="polite"></span></div>
       <div class="tl-lessons" hidden></div>
       <fieldset class="tl-outs"><legend>Make</legend>${OUTPUTS.map(([k, v]) => `<label class="tl-chip"><input type="checkbox" value="${k}" ${DEFAULT_ON.has(k) ? "checked" : ""}><span>${v}</span></label>`).join("")}</fieldset>
       <button type="button" class="btn btn-primary lg" data-act="go"><span>Convert my notes</span></button>
       <p class="tl-fine">Made on your device from your own words. Nothing is uploaded.</p>
     </div><div class="tl-out"><div class="tl-empty panel glass"><span class="tl-empty-ico" data-g3d="sparkles magic" data-g3d-size="64" data-g3d-unique></span><h2>Your study material appears here</h2><p class="sub">Paste notes on the left, or start with an example to see what Gradify makes: flashcards, tidy revision notes, a quiz, a mind map and more, all from the same notes.</p><button type="button" class="btn btn-light lg" data-act="example"><span>Try an example</span></button></div></div></div></div>`;
   const ta = view.querySelector(".tl-text"), out = view.querySelector(".tl-out");
+  // a count under the notes, Paste (from the clipboard: quicker than long-pressing on a phone) and Clear
+  const wc = view.querySelector(".tl-wc"), clearBtn = view.querySelector('[data-act="clear"]');
+  const tally = () => { const n = (ta.value.match(/\S+/g) || []).length; wc.textContent = n ? `${n.toLocaleString()} ${n === 1 ? "word" : "words"}` : ""; clearBtn.hidden = !n; };
+  ta.addEventListener("input", tally); tally();
+  view.querySelector(".tl-tools").addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-act]"); if (!b) return;
+    if (b.dataset.act === "paste") {
+      try { const t = await navigator.clipboard.readText(); if (!t.trim()) { ctx.toast?.("Your clipboard is empty: copy some notes first."); return; } ta.value = `${ta.value.replace(/\s*$/, "")}${ta.value.trim() ? "\n\n" : ""}${t}`; ta.dispatchEvent(new Event("input")); tally(); }
+      catch { ctx.toast?.("Your browser blocked pasting: press and hold in the box, then choose Paste."); ta.focus(); }
+    } else if (b.dataset.act === "clear") { ta.value = ""; ta.dispatchEvent(new Event("input")); tally(); ta.focus(); }
+  });
   view.querySelector("[data-file]").addEventListener("change", async (e) => {
     const f = e.target.files[0]; if (!f) return;
     try { const { readFile } = await import("../notes/studio.js"); ta.value = await readFile(f); if (!view.querySelector(".tl-title").value) view.querySelector(".tl-title").value = f.name.replace(/\.[a-z0-9]+$/i, ""); }
