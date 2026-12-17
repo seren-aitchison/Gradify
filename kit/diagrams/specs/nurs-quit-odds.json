@@ -1,0 +1,48 @@
+{
+ "id": "nurs-quit-odds",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Smoking cessation",
+ "title": "What helps people stop smoking",
+ "caption": "Behavioural support combined with medicines roughly triples the chance of quitting compared with going it alone.",
+ "alt": "Three layers from least to most effective: willpower alone; medicines or e-cigarettes alone; a stop smoking service combining behavioural support with medicines (about three times the success of going it alone).",
+ "description": [
+  "Stop smoking services: behavioural support with medicines roughly triples the chance of quitting.",
+  "Combination NRT, varenicline, bupropion, cytisine.",
+  "E-cigarettes for adults."
+ ],
+ "terms": [
+  "Stop smoking services",
+  "behavioural support",
+  "roughly triples",
+  "nicotine replacement therapy",
+  "varenicline",
+  "e-cigarettes"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Willpower alone",
+  "A product alone",
+  "Support plus medicines"
+ ],
+ "arrowLabel": "more likely to quit",
+ "items": [
+  {
+   "label": "Willpower alone",
+   "detail": "the lowest success",
+   "colour": "bad"
+  },
+  {
+   "label": "A product alone",
+   "detail": "NRT, varenicline, e-cigarette",
+   "colour": "a4"
+  },
+  {
+   "label": "Support plus medicines",
+   "detail": "stop smoking service: about 3× the success",
+   "colour": "good"
+  }
+ ]
+}

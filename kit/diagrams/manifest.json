@@ -118168,7 +118168,13 @@
   ],
   "course": "nursing",
   "lesson": "Nutritional assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Nutrition",
+    "unit": "u14"
+   }
+  ],
   "renderer": "bands",
   "status": "validated",
   "review": null,
@@ -118181,6 +118187,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Nutrition",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -120051,6 +120062,11 @@
     "course": "nursing",
     "lesson": "Standard precautions",
     "unit": "u08"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Infection control in communities",
+    "unit": "u14"
    }
   ],
   "renderer": "blocks",
@@ -120070,6 +120086,11 @@
     "name": "also placed in nursing: Standard precautions",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u08.js"
+   },
+   {
+    "name": "also placed in nursing: Infection control in communities",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121147,6 +121168,11 @@
     "course": "nursing",
     "lesson": "Palliative and end-of-life conditions",
     "unit": "u05"
+   },
+   {
+    "course": "nursing",
+    "lesson": "District nursing",
+    "unit": "u14"
    }
   ],
   "renderer": "radial",
@@ -121166,6 +121192,11 @@
     "name": "also placed in nursing: Palliative and end-of-life conditions",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u05.js"
+   },
+   {
+    "name": "also placed in nursing: District nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -122112,7 +122143,13 @@
   ],
   "course": "nursing",
   "lesson": "Consent and parental responsibility",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "School nursing",
+    "unit": "u14"
+   }
+  ],
   "renderer": "decision-tree",
   "status": "validated",
   "review": null,
@@ -122125,6 +122162,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: School nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -125684,6 +125726,11 @@
     "course": "nursing",
     "lesson": "Cohort studies",
     "unit": "u16"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Epidemiology",
+    "unit": "u14"
    }
   ],
   "renderer": "blocks",
@@ -125703,6 +125750,11 @@
     "name": "also placed in nursing: Cohort studies",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u16.js"
+   },
+   {
+    "name": "also placed in nursing: Epidemiology",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134869,7 +134921,13 @@
   ],
   "course": "nursing",
   "lesson": "Individualised care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Health inequalities",
+    "unit": "u14"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -134882,6 +134940,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Health inequalities",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -135578,7 +135641,13 @@
   ],
   "course": "nursing",
   "lesson": "Health promotion",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Smoking cessation",
+    "unit": "u14"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -135591,6 +135660,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Smoking cessation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -140089,6 +140163,11 @@
     "course": "nursing",
     "lesson": "Reflective learning and case studies in children's nursing",
     "unit": "u11"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in mental health nursing",
+    "unit": "u12"
    }
   ],
   "renderer": "process",
@@ -140108,6 +140187,11 @@
     "name": "also placed in nursing: Reflective learning and case studies in children's nursing",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u11.js"
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in mental health nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -140770,7 +140854,13 @@
   ],
   "course": "nursing",
   "lesson": "Developmental assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Health visiting",
+    "unit": "u14"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -140783,6 +140873,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Health visiting",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -144110,6 +144205,1230 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-caseload-cycle": {
+  "title": "Managing a district nursing caseload",
+  "caption": "Prioritise by clinical need and risk, not geography. The caseload is reviewed regularly as people's needs change.",
+  "alt": "A cycle: assess needs; prioritise by need and risk; allocate visits and delegate to the right team member; supervise and support; review the caseload; back to assessment.",
+  "description": [
+   "Assessing, prioritising and allocating visits based on need and risk.",
+   "Delegation and supervision.",
+   "Reviewing the caseload regularly."
+  ],
+  "course": "nursing",
+  "lesson": "District nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: District nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Review → Assess"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-community-assessment": {
+  "title": "A community health needs assessment",
+  "caption": "Statistics alone miss what matters to people. Combine data with community voices and assets.",
+  "alt": "A chain: define the community (a place or a community of interest); gather quantitative data; gather qualitative views; identify needs and assets; agree priorities; plan action with SMART objectives and evaluate.",
+  "description": [
+   "Define the community.",
+   "Quantitative data.",
+   "Qualitative data: people's views.",
+   "Assets.",
+   "Priorities.",
+   "SMART objectives, partnership plans, evaluation."
+  ],
+  "course": "nursing",
+  "lesson": "Community assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Community assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-community-data-sources": {
+  "title": "Where community data comes from",
+  "caption": "In England, the Joint Strategic Needs Assessment pulls these together to inform the joint local health and wellbeing strategy.",
+  "alt": "Five quantitative sources: census and ONS data; the Index of Multiple Deprivation; public health profiles (Fingertips); local health, school, police and housing data; community nursing caseload profiles. Beneath: engagement through focus groups, surveys, community walks and participatory mapping.",
+  "description": [
+   "Census and Office for National Statistics.",
+   "Index of Multiple Deprivation.",
+   "Public health profiles (Fingertips).",
+   "Local health and service data.",
+   "Caseload profiles.",
+   "Focus groups, surveys, community walks, participatory mapping."
+  ],
+  "course": "nursing",
+  "lesson": "Community assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Community assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-community-ipc": {
+  "title": "Infection control across community settings",
+  "caption": "Standard precautions apply everywhere. What changes is who is at risk and who you report to.",
+  "alt": "Four settings. Homes and clinics: standard precautions, sharps bins and clinical waste collection, teaching patients and carers. Care homes: vaccination, early recognition (RESTORE2), isolation, report outbreaks. Schools and childcare: exclusion periods such as 48 hours after diarrhoea and vomiting. Prisons and hostels: TB, blood-borne viruses, targeted screening.",
+  "description": [
+   "Homes: standard precautions, sharps bins, clinical waste collection.",
+   "Care homes: vaccination, early recognition, isolation, outbreaks reported.",
+   "Schools: exclusion periods (48 hours after diarrhoea and vomiting stops).",
+   "Prisons and hostels: tuberculosis, blood-borne viruses."
+  ],
+  "course": "nursing",
+  "lesson": "Infection control in communities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Infection control in communities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-community-roles": {
+  "title": "Community nursing roles",
+  "caption": "Community nurses don't all do the same job. Health visitors, school nurses and occupational health nurses register on a separate SCPHN part of the NMC register.",
+  "alt": "Six boxes: district nurses (care at home, SPQ); practice nurses; specialist nurses (diabetes, respiratory, tissue viability); community children's, mental health and learning disability nurses; inclusion health nurses (prison, homeless, sexual health); and SCPHN roles (health visitors, school nurses, occupational health nurses).",
+  "description": [
+   "District nurses.",
+   "Practice nurses.",
+   "Specialist nurses.",
+   "Community children's, mental health and learning disability nurses.",
+   "Prison, sexual health, homeless and inclusion health nurses.",
+   "SCPHN: health visitors, school nurses, occupational health nurses."
+  ],
+  "course": "nursing",
+  "lesson": "Community nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Community nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-confounding": {
+  "title": "Confounding",
+  "caption": "Coffee drinkers seemed to get more lung cancer, because coffee drinkers were more likely to smoke. Smoking was linked to both, and created a false association.",
+  "alt": "Smoking at the top, as the confounder linked to both factors below it. Bottom left: coffee drinking, which is more common in smokers. Bottom right: lung cancer, which smoking causes. A bar beneath: coffee and lung cancer look linked, but the link is smoking; correlation isn't causation.",
+  "description": [
+   "Confounding: a third factor linked to both exposure and outcome distorts the association.",
+   "Example: smoking confounding a link between coffee and lung cancer.",
+   "Correlation isn't causation; Bradford Hill considerations."
+  ],
+  "course": "nursing",
+  "lesson": "Epidemiology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Epidemiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-contraception-methods": {
+  "title": "Contraception, from most to least effective in typical use",
+  "caption": "LARC is the most effective in typical use because it doesn't depend on remembering anything. Only condoms also protect against STIs.",
+  "alt": "Three layers. Most effective: long-acting reversible contraception (implant, copper and hormonal IUDs, injection). Then user-dependent hormonal methods: the combined pill, patch and ring, and progestogen-only pills. Then barrier methods such as condoms, which also protect against STIs.",
+  "description": [
+   "LARC: implants, IUDs, injections; most effective in typical use.",
+   "Combined hormonal and progestogen-only pills.",
+   "Barrier methods; condoms also protect against STIs.",
+   "UK Medical Eligibility Criteria."
+  ],
+  "course": "nursing",
+  "lesson": "Reproductive health",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Reproductive health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "LARC > Hormonal, user-dependent > Barrier"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-core20plus5": {
+  "title": "Core20PLUS5",
+  "caption": "NHS England's approach to reducing healthcare inequalities: a target population and five clinical areas where faster improvement would narrow the gap.",
+  "alt": "Top row: Core20, the most deprived 20% of the population, and PLUS, locally identified groups. Bottom row: five clinical areas for adults: maternity, severe mental illness, chronic respiratory disease, early cancer diagnosis, and hypertension and lipid management.",
+  "description": [
+   "Core20: the most deprived 20% of the population.",
+   "PLUS: locally identified groups.",
+   "5: maternity, severe mental illness, chronic respiratory disease, early cancer diagnosis, hypertension and lipid management."
+  ],
+  "course": "nursing",
+  "lesson": "Health inequalities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Health inequalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-daily-targets": {
+  "title": "Daily targets for adults",
+  "caption": "Two limits and two targets to remember.",
+  "alt": "Four boxes: at least 5 portions of fruit and vegetables; no more than about 6 g of salt; free sugars no more than 5% of energy; around 30 g of fibre.",
+  "description": [
+   "At least 5 portions of fruit and vegetables.",
+   "No more than about 6 g of salt.",
+   "Free sugars no more than 5% of energy.",
+   "Around 30 g of fibre."
+  ],
+  "course": "nursing",
+  "lesson": "Nutrition",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Nutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dn-scope": {
+  "title": "What district nurses do",
+  "caption": "District nursing helps people stay at home, and die at home if they wish, rather than being admitted to hospital.",
+  "alt": "District nursing in the centre with six areas: complex wound care and compression; long-term conditions and medicines such as insulin; catheters, enteral feeding and IV therapy; palliative and end-of-life care; prescribing (V100, V150, V300); and admission avoidance through care homes, virtual wards and urgent community response.",
+  "description": [
+   "Complex wound care, compression.",
+   "Long-term conditions, insulin and injections.",
+   "Catheter and continence care, enteral feeding, IV therapy.",
+   "Palliative and end-of-life care.",
+   "Prescribing: V100, V150, V300.",
+   "Care homes, virtual wards, urgent community response."
+  ],
+  "course": "nursing",
+  "lesson": "District nursing",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: District nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Wounds, Long-term conditions, Devices, End of life, Prescribing, Avoiding admission"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-eatwell": {
+  "title": "The Eatwell Guide",
+  "caption": "The box sizes roughly reflect the proportions: fruit, vegetables and starchy foods make up most of the plate.",
+  "alt": "Five food groups, sized by proportion: fruit and vegetables (at least 5 a day) and starchy carbohydrates (wholegrain) take the largest share; protein foods; dairy or alternatives; and small amounts of unsaturated oils.",
+  "description": [
+   "Fruit and vegetables: at least 5 portions a day.",
+   "Starchy carbohydrates, wholegrain where possible.",
+   "Some protein foods.",
+   "Some dairy or alternatives.",
+   "Small amounts of unsaturated oils."
+  ],
+  "course": "nursing",
+  "lesson": "Nutrition",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Nutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-emergency-contraception": {
+  "title": "Emergency contraception",
+  "caption": "It isn't only for the morning after. The copper IUD is the most effective option and can be fitted up to five days after unprotected sex in many cases.",
+  "alt": "Two boxes. Copper IUD: most effective; up to five days after unprotected sex in many cases. Oral methods: as soon as possible. Underneath: check the UK Medical Eligibility Criteria and offer ongoing contraception.",
+  "description": [
+   "Copper IUD: most effective, up to five days in many cases.",
+   "Oral methods, as soon as possible."
+  ],
+  "course": "nursing",
+  "lesson": "Reproductive health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Reproductive health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-health-protection": {
+  "title": "Getting outbreaks and notifiable diseases to health protection",
+  "caption": "The registered medical practitioner notifies; nurses make it happen by recognising and escalating.",
+  "alt": "A chain: recognise a possible outbreak or notifiable disease; escalate to the doctor or infection prevention team; the registered medical practitioner notifies; the UKHSA health protection team advises on control measures and contact tracing.",
+  "description": [
+   "Nurses recognise and escalate.",
+   "Notifiable diseases are reported by the registered medical practitioner.",
+   "UKHSA health protection teams respond to notifiable diseases, outbreaks and contact tracing."
+  ],
+  "course": "nursing",
+  "lesson": "Infection control in communities",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Infection control in communities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hiv-prevention": {
+  "title": "Preventing HIV",
+  "caption": "England aims to end new HIV transmissions by 2030. People on effective treatment with an undetectable viral load don't pass HIV on sexually.",
+  "alt": "Five prevention methods around stopping HIV transmission: condoms; PrEP (medicines taken by HIV-negative people at risk); PEP (after an exposure, as soon as possible); testing for early diagnosis; and treatment as prevention (undetectable means untransmittable).",
+  "description": [
+   "Condoms.",
+   "Pre-exposure prophylaxis (PrEP).",
+   "Post-exposure prophylaxis (PEP), started as soon as possible.",
+   "Testing.",
+   "Treatment as prevention: undetectable viral load."
+  ],
+  "course": "nursing",
+  "lesson": "Sexual health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Sexual health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Condoms, PrEP, PEP, Testing, Treatment"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hv-levels": {
+  "title": "Health visiting service levels",
+  "caption": "Health visiting is for every family, with more help where needed: proportionate universalism in practice.",
+  "alt": "Four levels from broadest to most intensive: community (work with the local community); universal (every family, five mandated contacts in England); universal plus (extra help for specific needs); universal partnership plus (ongoing multi-agency support for complex needs).",
+  "description": [
+   "Community-level work.",
+   "Universal: all families.",
+   "Universal plus: extra help for specific needs.",
+   "Universal partnership plus: ongoing multi-agency support for complex needs."
+  ],
+  "course": "nursing",
+  "lesson": "Health visiting",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Health visiting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Community > Universal > Universal plus > Universal partnership plus"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-incidence-prevalence": {
+  "title": "Incidence fills, prevalence is what's in the pool",
+  "caption": "Prevalence reflects incidence and duration: a long-lasting condition builds up a high prevalence even if new cases are few.",
+  "alt": "A chain: new cases flow in (incidence); they join the existing cases (prevalence); people leave the pool by recovery or death. Longer duration means a fuller pool.",
+  "description": [
+   "Incidence: new cases over a period.",
+   "Prevalence: existing cases at a point or over a period.",
+   "Prevalence reflects incidence and duration."
+  ],
+  "course": "nursing",
+  "lesson": "Epidemiology",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Epidemiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-inequality-concepts": {
+  "title": "Four ideas behind health inequalities",
+  "caption": "Inequalities are not just about the poorest: health worsens at every step down the social ladder, and care tends to be least available where it is most needed.",
+  "alt": "Four boxes: social gradient (health worsens at each step down the social ladder); inverse care law (Tudor Hart, 1971: good care varies inversely with need); proportionate universalism (universal action scaled to disadvantage); health equity (fairness, not identical treatment).",
+  "description": [
+   "Social gradient: health worsens at each step down the social ladder.",
+   "Inverse care law (Tudor Hart, 1971).",
+   "Proportionate universalism.",
+   "Health equity: fairness, not identical treatment."
+  ],
+  "course": "nursing",
+  "lesson": "Health inequalities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Health inequalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-maternal-warning-signs": {
+  "title": "Warning signs in pregnancy and after birth",
+  "caption": "Use the maternity early warning score, not NEWS2, for pregnant and recently pregnant people, and involve the maternity team early.",
+  "alt": "Pregnancy and the year after birth in the centre with six warning signs: pre-eclampsia (raised BP with protein, headache, visual disturbance); bleeding or postpartum haemorrhage; sepsis; venous thromboembolism; reduced fetal movements; postpartum psychosis and suicide risk.",
+  "description": [
+   "Pre-eclampsia: raised BP with protein in the urine; headache, visual disturbance, upper abdominal pain, swelling.",
+   "Bleeding, postpartum haemorrhage.",
+   "Sepsis.",
+   "Venous thromboembolism.",
+   "Reduced fetal movements.",
+   "Postpartum psychosis."
+  ],
+  "course": "nursing",
+  "lesson": "Maternal health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Maternal health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pre-eclampsia, Bleeding, Sepsis, VTE, Reduced fetal movements, Mental health"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-quit-medicines": {
+  "title": "Stop smoking medicines",
+  "caption": "Combining a long-acting patch with a short-acting product works best. Carbon monoxide monitoring motivates and checks progress.",
+  "alt": "Four boxes: combination NRT (patch plus short-acting); varenicline; bupropion; cytisine (in some areas). A fifth: nicotine e-cigarettes for adults, much less harmful than smoking but not risk-free. Beneath: carbon monoxide monitoring.",
+  "description": [
+   "NRT: combining a long-acting patch with a short-acting product works best.",
+   "Varenicline.",
+   "Bupropion.",
+   "Cytisine.",
+   "E-cigarettes for adults.",
+   "Carbon monoxide monitoring."
+  ],
+  "course": "nursing",
+  "lesson": "Smoking cessation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Smoking cessation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-quit-odds": {
+  "title": "What helps people stop smoking",
+  "caption": "Behavioural support combined with medicines roughly triples the chance of quitting compared with going it alone.",
+  "alt": "Three layers from least to most effective: willpower alone; medicines or e-cigarettes alone; a stop smoking service combining behavioural support with medicines (about three times the success of going it alone).",
+  "description": [
+   "Stop smoking services: behavioural support with medicines roughly triples the chance of quitting.",
+   "Combination NRT, varenicline, bupropion, cytisine.",
+   "E-cigarettes for adults."
+  ],
+  "course": "nursing",
+  "lesson": "Smoking cessation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Smoking cessation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Willpower alone > A product alone > Support plus medicines"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-relative-absolute": {
+  "title": "Relative risk versus absolute risk",
+  "caption": "A doubling of a very rare risk is still a very small risk. Always ask for the absolute numbers before deciding how much a risk matters.",
+  "alt": "A worked example. Unexposed: 1 in 10,000. Exposed: 2 in 10,000. The relative risk is 2 (twice as likely), but the absolute risk rises by only 1 in 10,000, so 10,000 people would need the exposure for one extra case.",
+  "description": [
+   "Relative risk: how many times more likely.",
+   "Absolute risk: the actual chance.",
+   "A large relative risk can mean a small absolute risk if the outcome is rare."
+  ],
+  "course": "nursing",
+  "lesson": "Epidemiology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Epidemiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-school-nurse-role": {
+  "title": "The school nurse's role",
+  "caption": "School nurses lead the Healthy Child Programme 5–19. Explain the limits of confidentiality at the start: information is shared if there is a risk of serious harm.",
+  "alt": "The Healthy Child Programme 5–19 in the centre with seven activities: health needs assessment and promotion; emotional health and wellbeing; safeguarding; long-term conditions and individual healthcare plans; immunisations; the National Child Measurement Programme; confidential drop-ins and digital services.",
+  "description": [
+   "Health needs assessment and promotion.",
+   "Emotional health and wellbeing.",
+   "Safeguarding.",
+   "Long-term conditions: individual healthcare plans.",
+   "Immunisations.",
+   "National Child Measurement Programme.",
+   "Drop-ins and digital services."
+  ],
+  "course": "nursing",
+  "lesson": "School nursing",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: School nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Health promotion, Emotional health, Safeguarding, Long-term conditions, Immunisations, NCMP, Drop-ins"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sti-key": {
+  "title": "Key sexually transmitted infections",
+  "caption": "Many STIs cause no symptoms, so testing, partner notification and treatment are what break the chain of transmission.",
+  "alt": "Three main bacterial STIs: chlamydia (most common, often no symptoms, PID and infertility); gonorrhoea (antimicrobial resistance); syphilis (rising, serious complications, affects pregnancy). Beneath: test, notify partners, treat.",
+  "description": [
+   "Chlamydia: most common bacterial STI, often no symptoms.",
+   "Gonorrhoea: antimicrobial resistance.",
+   "Syphilis: rising, affects pregnancy.",
+   "Testing, partner notification and treatment break chains of transmission."
+  ],
+  "course": "nursing",
+  "lesson": "Sexual health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Sexual health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

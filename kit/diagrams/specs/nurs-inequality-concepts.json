@@ -1,0 +1,58 @@
+{
+ "id": "nurs-inequality-concepts",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Health inequalities",
+ "title": "Four ideas behind health inequalities",
+ "caption": "Inequalities are not just about the poorest: health worsens at every step down the social ladder, and care tends to be least available where it is most needed.",
+ "alt": "Four boxes: social gradient (health worsens at each step down the social ladder); inverse care law (Tudor Hart, 1971: good care varies inversely with need); proportionate universalism (universal action scaled to disadvantage); health equity (fairness, not identical treatment).",
+ "description": [
+  "Social gradient: health worsens at each step down the social ladder.",
+  "Inverse care law (Tudor Hart, 1971).",
+  "Proportionate universalism.",
+  "Health equity: fairness, not identical treatment."
+ ],
+ "terms": [
+  "Social gradient",
+  "Inverse care law",
+  "Tudor Hart",
+  "Proportionate universalism",
+  "Health equity",
+  "Marmot"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Social gradient",
+   "col": 0,
+   "row": 0,
+   "note": "health worsens at every step down, not only for the poorest",
+   "colour": "a1"
+  },
+  {
+   "label": "Inverse care law",
+   "col": 1,
+   "row": 0,
+   "note": "Tudor Hart 1971: good care is least available where need is greatest",
+   "colour": "bad"
+  },
+  {
+   "label": "Proportionate universalism",
+   "col": 0,
+   "row": 1,
+   "note": "for everyone, scaled to disadvantage",
+   "colour": "good"
+  },
+  {
+   "label": "Health equity",
+   "col": 1,
+   "row": 1,
+   "note": "fairness, not identical treatment",
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "nurs-hv-levels",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Health visiting",
+ "title": "Health visiting service levels",
+ "caption": "Health visiting is for every family, with more help where needed: proportionate universalism in practice.",
+ "alt": "Four levels from broadest to most intensive: community (work with the local community); universal (every family, five mandated contacts in England); universal plus (extra help for specific needs); universal partnership plus (ongoing multi-agency support for complex needs).",
+ "description": [
+  "Community-level work.",
+  "Universal: all families.",
+  "Universal plus: extra help for specific needs.",
+  "Universal partnership plus: ongoing multi-agency support for complex needs."
+ ],
+ "terms": [
+  "universal",
+  "universal plus",
+  "universal partnership plus",
+  "proportionate universalism",
+  "community-level"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Community",
+  "Universal",
+  "Universal plus",
+  "Universal partnership plus"
+ ],
+ "arrowLabel": "more support where need is greater",
+ "items": [
+  {
+   "label": "Community",
+   "detail": "community-level work",
+   "colour": "a1"
+  },
+  {
+   "label": "Universal",
+   "detail": "every family; mandated contacts",
+   "colour": "good"
+  },
+  {
+   "label": "Universal plus",
+   "detail": "extra help for specific needs",
+   "colour": "a3"
+  },
+  {
+   "label": "Universal partnership plus",
+   "detail": "multi-agency support, complex needs",
+   "colour": "a5"
+  }
+ ]
+}

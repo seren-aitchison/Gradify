@@ -1,0 +1,46 @@
+{
+ "id": "nurs-caseload-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "District nursing",
+ "title": "Managing a district nursing caseload",
+ "caption": "Prioritise by clinical need and risk, not geography. The caseload is reviewed regularly as people's needs change.",
+ "alt": "A cycle: assess needs; prioritise by need and risk; allocate visits and delegate to the right team member; supervise and support; review the caseload; back to assessment.",
+ "description": [
+  "Assessing, prioritising and allocating visits based on need and risk.",
+  "Delegation and supervision.",
+  "Reviewing the caseload regularly."
+ ],
+ "terms": [
+  "Caseload management",
+  "prioritising",
+  "allocating",
+  "need and risk",
+  "Delegation and supervision",
+  "reviewing the caseload"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "each person's needs"
+  },
+  {
+   "label": "Prioritise",
+   "note": "by need and risk, not geography"
+  },
+  {
+   "label": "Allocate",
+   "note": "delegate to the right person"
+  },
+  {
+   "label": "Supervise",
+   "note": "across a wide area"
+  },
+  {
+   "label": "Review",
+   "note": "the whole caseload"
+  }
+ ]
+}

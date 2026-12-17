@@ -1,0 +1,76 @@
+{
+ "id": "nurs-community-roles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Community nursing",
+ "title": "Community nursing roles",
+ "caption": "Community nurses don't all do the same job. Health visitors, school nurses and occupational health nurses register on a separate SCPHN part of the NMC register.",
+ "alt": "Six boxes: district nurses (care at home, SPQ); practice nurses; specialist nurses (diabetes, respiratory, tissue viability); community children's, mental health and learning disability nurses; inclusion health nurses (prison, homeless, sexual health); and SCPHN roles (health visitors, school nurses, occupational health nurses).",
+ "description": [
+  "District nurses.",
+  "Practice nurses.",
+  "Specialist nurses.",
+  "Community children's, mental health and learning disability nurses.",
+  "Prison, sexual health, homeless and inclusion health nurses.",
+  "SCPHN: health visitors, school nurses, occupational health nurses."
+ ],
+ "terms": [
+  "District nurses",
+  "Practice nurses",
+  "Specialist nurses",
+  "Community children's nurses",
+  "inclusion health nurses",
+  "SCPHN",
+  "health visitors",
+  "school nurses"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "District nurses",
+   "col": 0,
+   "row": 0,
+   "note": "care at home; SPQ",
+   "colour": "a1"
+  },
+  {
+   "label": "Practice nurses",
+   "col": 1,
+   "row": 0,
+   "note": "general practice",
+   "colour": "a2"
+  },
+  {
+   "label": "Specialist nurses",
+   "col": 2,
+   "row": 0,
+   "note": "diabetes, respiratory, tissue viability",
+   "colour": "a3"
+  },
+  {
+   "label": "Field community nurses",
+   "col": 0,
+   "row": 1,
+   "note": "children's, mental health, learning disability",
+   "colour": "a4"
+  },
+  {
+   "label": "Inclusion health",
+   "col": 1,
+   "row": 1,
+   "note": "prison, sexual health, homeless",
+   "colour": "a5"
+  },
+  {
+   "label": "SCPHN register",
+   "col": 2,
+   "row": 1,
+   "note": "health visitors, school, occupational health",
+   "colour": "good"
+  }
+ ]
+}

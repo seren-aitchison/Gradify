@@ -23,14 +23,14 @@
  ],
  "start": "age",
  "nodes": {
+  "16": {
+   "outcome": "16 or 17: presumed to have capacity to consent",
+   "tone": "good"
+  },
   "age": {
    "q": "Is the young person under 16?",
    "yes": "gillick",
    "no": "16"
-  },
-  "16": {
-   "outcome": "16 or 17: presumed to have capacity to consent",
-   "tone": "good"
   },
   "gillick": {
    "q": "Are they Gillick competent for this decision?",
@@ -45,5 +45,12 @@
    "outcome": "A person with parental responsibility consents, in the child's best interests",
    "tone": "warn"
   }
- }
+ },
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "School nursing",
+   "unit": "u14"
+  }
+ ]
 }

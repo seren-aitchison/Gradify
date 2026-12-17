@@ -1,0 +1,66 @@
+{
+ "id": "nurs-dn-scope",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "District nursing",
+ "title": "What district nurses do",
+ "caption": "District nursing helps people stay at home, and die at home if they wish, rather than being admitted to hospital.",
+ "alt": "District nursing in the centre with six areas: complex wound care and compression; long-term conditions and medicines such as insulin; catheters, enteral feeding and IV therapy; palliative and end-of-life care; prescribing (V100, V150, V300); and admission avoidance through care homes, virtual wards and urgent community response.",
+ "description": [
+  "Complex wound care, compression.",
+  "Long-term conditions, insulin and injections.",
+  "Catheter and continence care, enteral feeding, IV therapy.",
+  "Palliative and end-of-life care.",
+  "Prescribing: V100, V150, V300.",
+  "Care homes, virtual wards, urgent community response."
+ ],
+ "terms": [
+  "Complex wound care",
+  "Long-term condition management",
+  "Catheter and continence care",
+  "Palliative and end-of-life care",
+  "V150",
+  "V300",
+  "Virtual wards",
+  "urgent community response"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "District nursing",
+  "note": "care at home"
+ },
+ "arms": [
+  {
+   "label": "Wounds",
+   "note": "leg ulcers, compression",
+   "dir": 0
+  },
+  {
+   "label": "Long-term conditions",
+   "note": "insulin, injections",
+   "dir": 60
+  },
+  {
+   "label": "Devices",
+   "note": "catheters, feeding, IV",
+   "dir": 120
+  },
+  {
+   "label": "End of life",
+   "note": "syringe pumps, families",
+   "dir": 180
+  },
+  {
+   "label": "Prescribing",
+   "note": "V100, V150, V300",
+   "dir": 240
+  },
+  {
+   "label": "Avoiding admission",
+   "note": "care homes, virtual wards",
+   "dir": 300
+  }
+ ]
+}

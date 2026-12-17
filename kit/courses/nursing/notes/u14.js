@@ -131,11 +131,14 @@ H: Key concepts
 - **Inverse care law** (Tudor Hart, 1971): the availability of good medical care tends to vary inversely with the need for it in the population served.
 - **Proportionate universalism**: actions should be universal but with a scale and intensity proportionate to the level of disadvantage.
 - **Health equity**: fairness, not identical treatment.
+D: nurs-equality-equity
+D: nurs-inequality-concepts
 H: Reducing inequalities
 - **Core20PLUS5** (NHS England): focus on the most deprived 20% of the population, plus locally identified groups, and five clinical areas for adults (maternity, severe mental illness, chronic respiratory disease, early cancer diagnosis, hypertension and lipid management), with a children's version.
 - Data on inequalities, targeted outreach, and making services accessible.
 - Action on the social determinants through partnerships.
 - The **Equality Act 2010** public sector equality duty and the NHS's legal duties to consider inequalities.
+D: nurs-core20plus5
 H: In nursing practice
 P: Nurses reduce inequalities by recognising barriers, making reasonable adjustments, providing interpreters, outreach to underserved groups, and challenging discrimination. Inclusion health requires flexible, trauma-informed approaches.
 K: Health inequalities are unfair, avoidable and follow a social gradient; use proportionate universalism, address the inverse care law and target groups such as through Core20PLUS5.
@@ -178,14 +181,17 @@ H: Measures
 - **Prevalence**: the number of **existing** cases at a point or over a period; prevalence reflects incidence and duration.
 - **Mortality rate**: deaths in a population over a period; **age-standardised** rates allow fair comparison between populations with different age structures.
 - **Life expectancy** and **healthy life expectancy**.
+D: nurs-incidence-prevalence
 H: Risk
 - **Relative risk**: how many times more (or less) likely an outcome is in an exposed group compared with an unexposed group.
 - **Absolute risk**: the actual chance of the outcome; the **absolute risk reduction** and **number needed to treat** help communicate benefit.
 - A large relative risk can mean a small absolute risk if the outcome is rare.
+D: nurs-relative-absolute
 H: Bias and confounding
 - **Confounding**: a third factor linked to both exposure and outcome distorts the association (for example, smoking confounding a link between coffee and lung cancer).
 - **Selection bias** and **information bias** (such as recall bias).
 - **Correlation isn't causation**; criteria such as the **Bradford Hill** considerations help assess causality (strength, consistency, temporality, dose-response and others).
+D: nurs-confounding
 H: Study designs
 - **Descriptive**: describe patterns by person, place and time.
 - **Cross-sectional**: a snapshot (prevalence).
@@ -193,6 +199,7 @@ H: Study designs
 - **Cohort**: follow exposed and unexposed people forward to see who develops disease (incidence and relative risk).
 - **Randomised controlled trials**: test interventions.
 - **Systematic reviews and meta-analyses** combine studies.
+D: nurs-cohort-vs-case-control
 K: Epidemiology uses incidence, prevalence and standardised rates; interpret relative risk alongside absolute risk, watch for confounding and bias, and match study design to the question.
 !: Being persuaded by a large relative risk without checking the absolute risk. A doubling of a very rare risk may still be small.
 T: Incidence | The number of new cases of a condition in a population over a period
@@ -499,6 +506,7 @@ H: Sexually transmitted infections (STIs)
 - **Syphilis**: rising in recent years; can have serious complications and affect pregnancy.
 - **Genital herpes**, **genital warts** (HPV), **trichomoniasis**, **Mycoplasma genitalium**, and **hepatitis B**.
 - Testing (including self-sampling kits and online services), partner notification and treatment break chains of transmission.
+D: nurs-sti-key
 H: HIV prevention
 - **Condoms**.
 - **Pre-exposure prophylaxis (PrEP)**: HIV medicines taken by HIV-negative people at risk, available through sexual health services.
@@ -506,6 +514,7 @@ H: HIV prevention
 - **Testing** to diagnose HIV early.
 - **Treatment as prevention**: people with HIV on effective treatment with an undetectable viral load don't pass it on sexually.
 - England aims to end new HIV transmissions by 2030.
+D: nurs-hiv-prevention
 H: Sexual history and communication
 - Use private settings, explain confidentiality and its limits, and use inclusive, non-judgemental language.
 - Ask about partners, practices, contraception, previous STIs, symptoms and risks.
@@ -552,6 +561,7 @@ H: Contraception
 - **Barrier methods** (condoms also protect against STIs).
 - **Emergency contraception**: copper IUD (most effective) or oral methods, as soon as possible after unprotected sex.
 - Use the **UK Medical Eligibility Criteria** to check safety for each person.
+D: nurs-contraception-methods
 H: Preconception health
 - **Folic acid**: 400 micrograms daily before conception and until 12 weeks of pregnancy (a higher dose, 5 mg, for those at higher risk of neural tube defects, as prescribed).
 - Stopping smoking and alcohol, healthy weight, reviewing medicines (such as valproate), managing long-term conditions, and vaccination status.
@@ -564,6 +574,7 @@ H: Abortion law
 - **England, Wales and Scotland**: the **Abortion Act 1967** sets the conditions for lawful abortion (usually up to 24 weeks, with exceptions).
 - **Northern Ireland**: abortion was decriminalised in 2019 and a legal framework introduced in 2020; services have been developing.
 - Nurses provide non-judgemental care and information; conscientious objection applies only to direct participation, not to emergency care or providing information about where to go.
+D: nurs-emergency-contraception
 K: Support informed contraceptive choice (LARC is most effective), preconception health including folic acid, reproductive conditions and menopause, and know the abortion law in each nation.
 !: Assuming emergency contraception only works the "morning after". The copper IUD is the most effective option and can be fitted up to five days after unprotected sex in many cases.
 T: LARC | Long-acting reversible contraception, such as implants and intrauterine devices
@@ -610,6 +621,7 @@ H: Warning signs
 - **Venous thromboembolism**: a leading direct cause of maternal death in the UK.
 - **Reduced fetal movements**: always need prompt assessment.
 - Use the **maternity early warning score**, not NEWS2, for pregnant and recently pregnant people.
+D: nurs-maternal-warning-signs
 H: Inequalities
 P: The **MBRRACE-UK** confidential enquiries have repeatedly found that Black women are several times more likely to die in pregnancy and after birth than white women, with higher risks also for Asian women and women in deprived areas. Reasons include racism, bias, barriers to care and social disadvantage. Listening to women and acting on their concerns is essential.
 H: Perinatal mental health and feeding
@@ -654,11 +666,14 @@ H: Harms and benefits
 - Smoking causes cancers, heart disease, stroke, COPD and many other conditions, and harms pregnancy and children through second-hand smoke.
 - Smoking rates are much higher in deprived areas and among people with serious mental illness, contributing to inequalities.
 - **Benefits of stopping** begin quickly (carbon monoxide levels fall within days) and continue for years (lower heart disease and cancer risk), at any age.
+D: nurs-very-brief-advice
 H: Effective support
 - **Very brief advice** at every contact.
 - **Stop smoking services**: behavioural support combined with medicines roughly triples the chance of quitting compared with going it alone.
 - **Medicines**: **nicotine replacement therapy** (combining a long-acting patch with a short-acting product works best), **varenicline** and **bupropion**, and in some areas **cytisine**.
 - **Carbon monoxide monitoring** motivates and checks progress.
+D: nurs-quit-medicines
+D: nurs-quit-odds
 H: E-cigarettes
 - NICE recognises **nicotine-containing e-cigarettes** as an option to help adults stop smoking, alongside behavioural support.
 - They are much less harmful than smoking but not risk-free; they aren't recommended for non-smokers or young people.
@@ -755,11 +770,14 @@ H: Healthy eating guidance
 - The **Eatwell Guide** shows proportions of food groups: plenty of fruit and vegetables (at least 5 portions a day), starchy carbohydrates (wholegrain where possible), some protein foods, some dairy or alternatives, and small amounts of unsaturated oils.
 - Limit foods high in fat, salt and sugar; aim for no more than about **6 g of salt** a day for adults; **free sugars** to no more than 5% of energy; and around **30 g of fibre** a day.
 - Drink plenty of fluids (around 6–8 glasses a day).
+D: nurs-daily-targets
+D: nurs-eatwell
 H: Obesity
 - Measured in adults by **BMI** (25–29.9 overweight, 30 or above obesity; lower thresholds may be used for some ethnic groups) and waist measures; in children by BMI centiles.
 - Linked to type 2 diabetes, heart disease, some cancers and joint problems.
 - Causes are complex: food environments, marketing, poverty, genetics, sleep, stress and activity.
 - Interventions range from population measures (such as the soft drinks industry levy and restrictions on promotions) to weight management services and medicines.
+D: nurs-must-bmi
 H: Malnutrition and food insecurity
 - **Malnutrition** (undernutrition) is common in older people, people with long-term conditions and in hospital; screen with MUST.
 - **Food insecurity**: not having reliable access to enough affordable, nutritious food; linked to poverty and increased use of food banks.
@@ -861,6 +879,7 @@ H: Community nursing roles
 - **Community children's nurses**, **community mental health nurses** and **community learning disability nurses**.
 - **Specialist nurses** (such as diabetes, respiratory, tissue viability, continence, palliative care).
 - **Occupational health nurses**, **prison nurses**, **sexual health nurses** and **homeless and inclusion health nurses**.
+D: nurs-community-roles
 H: Specialist Community Public Health Nursing (SCPHN)
 - A separate part of the NMC register for nurses and midwives who complete an approved SCPHN programme: **health visitors**, **school nurses**, **occupational health nurses** and other public health nurses.
 - The NMC published new SCPHN standards of proficiency in 2022.
@@ -912,6 +931,7 @@ H: Leadership and caseload management
 - **Caseload management**: assessing, prioritising and allocating visits based on need and risk; reviewing the caseload regularly.
 - **Delegation and supervision** of team members, often across a wide area.
 - Working with GPs, social care, therapists and hospital teams.
+D: nurs-caseload-cycle
 H: Clinical scope
 - **Complex wound care**, including leg ulcers with compression.
 - **Long-term condition management** and **medication administration** (such as insulin and injections).
@@ -919,10 +939,12 @@ H: Clinical scope
 - **Palliative and end-of-life care**: syringe pumps, anticipatory medicines, supporting families.
 - **Assessment for equipment and care packages**.
 - Many district nurses are **independent or community practitioner prescribers** (V100 or V150 community practitioner prescribing, or V300 independent prescribing).
+D: nurs-dn-scope
 H: Care homes and admission avoidance
 - Support to residential care homes (which don't employ nurses) with nursing needs.
 - **Virtual wards**, **urgent community response** and **anticipatory care** to prevent avoidable admissions.
 - Proactive care planning for people with frailty and long-term conditions.
+D: nurs-anticipatory-medicines
 H: End-of-life care at home
 P: Many people wish to die at home. District nurses coordinate end-of-life care with GPs and palliative care teams, ensure anticipatory medicines and equipment are in place, support families, verify expected deaths where authorised, and offer bereavement support.
 K: District nurses lead teams, manage caseloads, deliver complex care including palliative care and prescribing, support care homes and help people stay and die at home.
@@ -970,8 +992,10 @@ H: Key activities
 - **Immunisations**: school-aged programmes such as HPV, teenage boosters and influenza (delivered by school-aged immunisation services).
 - **National Child Measurement Programme** (England): measuring height and weight in Reception and Year 6.
 - **Drop-ins and digital services** (such as text messaging services) for confidential advice.
+D: nurs-school-nurse-role
 H: Confidentiality and safeguarding
 P: Young people value confidential advice, which encourages them to seek help. School nurses explain confidentiality and its limits; information is shared when there is a risk of serious harm. Gillick competence and the Fraser guidelines apply to under-16s.
+D: nurs-child-consent
 H: Partnerships
 P: Effective school nursing depends on partnership with teachers, special educational needs coordinators, GPs, mental health support teams, social care and families.
 K: School nurses lead the 5–19 programme, promoting health, emotional wellbeing, safeguarding and long-term condition support, with confidential services for young people.
@@ -1013,6 +1037,8 @@ H: The service model
 - In **England**, five **mandated contacts**: antenatal (from around 28 weeks of pregnancy), new birth visit (around 10–14 days), 6–8 weeks, 9–12 months and 2–2½ years.
 - **Scotland's Universal Health Visiting Pathway** includes more home visits, and **Wales** has the **Healthy Child Wales Programme**; Northern Ireland has its own programme.
 - Service levels: universal, universal plus (extra help for specific needs) and universal partnership plus (ongoing multi-agency support for complex needs), alongside community-level work.
+D: nurs-hv-levels
+D: nurs-hcp-reviews
 H: Key areas
 - **Parenting and attachment**, including responsive parenting.
 - **Infant feeding**, including breastfeeding support.
@@ -1117,6 +1143,7 @@ PRE: Outbreak management (School 8)
 H: Homes and community clinics
 - Standard precautions apply in every setting: hand hygiene (carry alcohol rub and use the person's facilities appropriately), PPE, safe sharps and waste disposal (sharps bins and clinical waste collection), and cleaning of reusable equipment.
 - Teach patients and carers infection prevention, such as catheter care, wound care and hand hygiene.
+D: nurs-sicps
 H: Care homes
 - Residents are often frail and live closely together, so infections spread easily.
 - Key measures: vaccination of residents and staff, early recognition of illness (soft signs and NEWS2 or RESTORE2), isolation where needed, staff training, antimicrobial stewardship and support from community infection prevention teams.
@@ -1124,12 +1151,14 @@ H: Care homes
 H: Health protection teams
 - In England, **UKHSA health protection teams** respond to notifiable diseases, outbreaks, incidents and contact tracing (such as for tuberculosis, meningococcal disease and measles); equivalent teams operate in the other nations.
 - **Notifiable diseases** must be reported by the registered medical practitioner; nurses help by recognising and escalating them.
+D: nurs-health-protection
 H: Schools and childcare
 - National guidance sets **exclusion periods** for common infections (such as staying off for 48 hours after diarrhoea and vomiting stops).
 - Good hand hygiene, respiratory hygiene, cleaning and up-to-date immunisations reduce spread.
 - Schools report outbreaks to health protection teams for advice.
 H: Prisons and other settings
 P: Prisons, hostels and homeless settings face high risks of tuberculosis, blood-borne viruses and outbreaks; targeted screening, vaccination and outreach services protect these populations.
+D: nurs-community-ipc
 K: Apply standard precautions in every community setting, protect care home residents, report outbreaks and notifiable diseases through health protection teams, and follow exclusion guidance in schools.
 !: Leaving clinical waste or used sharps in a patient's home without proper containers. Use sharps bins and arrange clinical waste collection.
 T: Health protection team | A public health team responding to infections, outbreaks and environmental hazards
@@ -1277,6 +1306,7 @@ H: What community assessment involves
 - Gathering **qualitative data** (people's views, experiences and priorities).
 - Identifying **assets**: people, groups, organisations, spaces and services that support health.
 - Analysing needs, priorities and gaps, and planning action.
+D: nurs-community-assessment
 H: Data sources
 - **Census** and **Office for National Statistics** data.
 - **Index of Multiple Deprivation**.
@@ -1287,6 +1317,7 @@ H: Engagement
 - Talking with residents, community leaders, voluntary groups and service users.
 - Focus groups, surveys, community walks ("windshield surveys"), participatory mapping.
 - Including seldom-heard groups.
+D: nurs-community-data-sources
 H: The Joint Strategic Needs Assessment (JSNA)
 P: In England, local authorities and integrated care boards must jointly assess current and future health and social care needs through the **JSNA**, which informs the **joint local health and wellbeing strategy** and commissioning decisions. Other nations have equivalent population needs assessments. Nurses can contribute data and insights from practice.
 H: Using the assessment

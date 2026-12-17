@@ -1,0 +1,41 @@
+{
+ "id": "nurs-emergency-contraception",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Reproductive health",
+ "title": "Emergency contraception",
+ "caption": "It isn't only for the morning after. The copper IUD is the most effective option and can be fitted up to five days after unprotected sex in many cases.",
+ "alt": "Two boxes. Copper IUD: most effective; up to five days after unprotected sex in many cases. Oral methods: as soon as possible. Underneath: check the UK Medical Eligibility Criteria and offer ongoing contraception.",
+ "description": [
+  "Copper IUD: most effective, up to five days in many cases.",
+  "Oral methods, as soon as possible."
+ ],
+ "terms": [
+  "Emergency contraception",
+  "copper IUD",
+  "five days",
+  "oral methods",
+  "as soon as possible"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Copper IUD",
+   "col": 0,
+   "row": 0,
+   "note": "most effective; up to 5 days in many cases",
+   "colour": "good"
+  },
+  {
+   "label": "Oral methods",
+   "col": 1,
+   "row": 0,
+   "note": "as soon as possible after unprotected sex",
+   "colour": "a1"
+  }
+ ]
+}

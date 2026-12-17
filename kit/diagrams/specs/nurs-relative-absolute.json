@@ -1,0 +1,55 @@
+{
+ "id": "nurs-relative-absolute",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Epidemiology",
+ "title": "Relative risk versus absolute risk",
+ "caption": "A doubling of a very rare risk is still a very small risk. Always ask for the absolute numbers before deciding how much a risk matters.",
+ "alt": "A worked example. Unexposed: 1 in 10,000. Exposed: 2 in 10,000. The relative risk is 2 (twice as likely), but the absolute risk rises by only 1 in 10,000, so 10,000 people would need the exposure for one extra case.",
+ "description": [
+  "Relative risk: how many times more likely.",
+  "Absolute risk: the actual chance.",
+  "A large relative risk can mean a small absolute risk if the outcome is rare."
+ ],
+ "terms": [
+  "Relative risk",
+  "Absolute risk",
+  "number needed to treat",
+  "rare"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Unexposed: 1 in 10,000",
+   "col": 0,
+   "row": 0,
+   "note": "0.01%",
+   "colour": "a1"
+  },
+  {
+   "label": "Exposed: 2 in 10,000",
+   "col": 1,
+   "row": 0,
+   "note": "0.02%",
+   "colour": "a4"
+  },
+  {
+   "label": "Relative risk = 2",
+   "col": 0,
+   "row": 1,
+   "note": "'doubles the risk' sounds alarming",
+   "colour": "bad"
+  },
+  {
+   "label": "Absolute increase = 0.01%",
+   "col": 1,
+   "row": 1,
+   "note": "1 extra case per 10,000 people",
+   "colour": "good"
+  }
+ ]
+}

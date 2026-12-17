@@ -1,0 +1,57 @@
+{
+ "id": "nurs-hiv-prevention",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Sexual health",
+ "title": "Preventing HIV",
+ "caption": "England aims to end new HIV transmissions by 2030. People on effective treatment with an undetectable viral load don't pass HIV on sexually.",
+ "alt": "Five prevention methods around stopping HIV transmission: condoms; PrEP (medicines taken by HIV-negative people at risk); PEP (after an exposure, as soon as possible); testing for early diagnosis; and treatment as prevention (undetectable means untransmittable).",
+ "description": [
+  "Condoms.",
+  "Pre-exposure prophylaxis (PrEP).",
+  "Post-exposure prophylaxis (PEP), started as soon as possible.",
+  "Testing.",
+  "Treatment as prevention: undetectable viral load."
+ ],
+ "terms": [
+  "Condoms",
+  "Pre-exposure prophylaxis",
+  "Post-exposure prophylaxis",
+  "Testing",
+  "Treatment as prevention",
+  "undetectable",
+  "2030"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "No new HIV transmissions",
+  "note": "England's aim for 2030"
+ },
+ "arms": [
+  {
+   "label": "Condoms",
+   "dir": 0
+  },
+  {
+   "label": "PrEP",
+   "note": "before exposure, if at risk",
+   "dir": 72
+  },
+  {
+   "label": "PEP",
+   "note": "after exposure, ASAP",
+   "dir": 144
+  },
+  {
+   "label": "Testing",
+   "note": "early diagnosis",
+   "dir": 216
+  },
+  {
+   "label": "Treatment",
+   "note": "undetectable = untransmittable",
+   "dir": 288
+  }
+ ]
+}

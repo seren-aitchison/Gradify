@@ -31,7 +31,7 @@
   },
   {
    "min": 18.5,
-   "max": 20.0,
+   "max": 20,
    "label": "18.5–20",
    "value": 1,
    "tone": "a3"
@@ -55,6 +55,13 @@
   {
    "x": 23,
    "value": 0
+  }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Nutrition",
+   "unit": "u14"
   }
  ]
 }

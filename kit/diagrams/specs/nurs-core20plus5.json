@@ -1,0 +1,79 @@
+{
+ "id": "nurs-core20plus5",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Health inequalities",
+ "title": "Core20PLUS5",
+ "caption": "NHS England's approach to reducing healthcare inequalities: a target population and five clinical areas where faster improvement would narrow the gap.",
+ "alt": "Top row: Core20, the most deprived 20% of the population, and PLUS, locally identified groups. Bottom row: five clinical areas for adults: maternity, severe mental illness, chronic respiratory disease, early cancer diagnosis, and hypertension and lipid management.",
+ "description": [
+  "Core20: the most deprived 20% of the population.",
+  "PLUS: locally identified groups.",
+  "5: maternity, severe mental illness, chronic respiratory disease, early cancer diagnosis, hypertension and lipid management."
+ ],
+ "terms": [
+  "Core20PLUS5",
+  "most deprived 20%",
+  "locally identified groups",
+  "maternity",
+  "severe mental illness",
+  "chronic respiratory disease",
+  "early cancer diagnosis",
+  "hypertension"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Core20",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "note": "the most deprived 20% of the population",
+   "colour": "a5"
+  },
+  {
+   "label": "PLUS",
+   "col": 3,
+   "row": 0,
+   "cs": 2,
+   "note": "locally identified groups",
+   "colour": "a1"
+  },
+  {
+   "label": "Maternity",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Severe mental illness",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Respiratory",
+   "col": 2,
+   "row": 1,
+   "note": "chronic disease",
+   "colour": "a3"
+  },
+  {
+   "label": "Early cancer diagnosis",
+   "col": 3,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hypertension",
+   "col": 4,
+   "row": 1,
+   "note": "and lipids",
+   "colour": "a3"
+  }
+ ]
+}

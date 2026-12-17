@@ -1,0 +1,64 @@
+{
+ "id": "nurs-maternal-warning-signs",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Maternal health",
+ "title": "Warning signs in pregnancy and after birth",
+ "caption": "Use the maternity early warning score, not NEWS2, for pregnant and recently pregnant people, and involve the maternity team early.",
+ "alt": "Pregnancy and the year after birth in the centre with six warning signs: pre-eclampsia (raised BP with protein, headache, visual disturbance); bleeding or postpartum haemorrhage; sepsis; venous thromboembolism; reduced fetal movements; postpartum psychosis and suicide risk.",
+ "description": [
+  "Pre-eclampsia: raised BP with protein in the urine; headache, visual disturbance, upper abdominal pain, swelling.",
+  "Bleeding, postpartum haemorrhage.",
+  "Sepsis.",
+  "Venous thromboembolism.",
+  "Reduced fetal movements.",
+  "Postpartum psychosis."
+ ],
+ "terms": [
+  "Pre-eclampsia",
+  "postpartum haemorrhage",
+  "Sepsis",
+  "Venous thromboembolism",
+  "Reduced fetal movements",
+  "postpartum psychosis",
+  "maternity early warning score"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Maternity early warning score",
+  "note": "not NEWS2; call maternity"
+ },
+ "arms": [
+  {
+   "label": "Pre-eclampsia",
+   "note": "BP, protein, headache, vision",
+   "dir": 0
+  },
+  {
+   "label": "Bleeding",
+   "note": "postpartum haemorrhage",
+   "dir": 60
+  },
+  {
+   "label": "Sepsis",
+   "dir": 120
+  },
+  {
+   "label": "VTE",
+   "note": "a leading direct cause of death",
+   "dir": 180
+  },
+  {
+   "label": "Reduced fetal movements",
+   "note": "assess promptly",
+   "dir": 240
+  },
+  {
+   "label": "Mental health",
+   "note": "postpartum psychosis, suicide",
+   "dir": 300
+  }
+ ]
+}

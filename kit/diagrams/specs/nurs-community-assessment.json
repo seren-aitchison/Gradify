@@ -1,0 +1,53 @@
+{
+ "id": "nurs-community-assessment",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Community assessment",
+ "title": "A community health needs assessment",
+ "caption": "Statistics alone miss what matters to people. Combine data with community voices and assets.",
+ "alt": "A chain: define the community (a place or a community of interest); gather quantitative data; gather qualitative views; identify needs and assets; agree priorities; plan action with SMART objectives and evaluate.",
+ "description": [
+  "Define the community.",
+  "Quantitative data.",
+  "Qualitative data: people's views.",
+  "Assets.",
+  "Priorities.",
+  "SMART objectives, partnership plans, evaluation."
+ ],
+ "terms": [
+  "community",
+  "quantitative data",
+  "qualitative data",
+  "assets",
+  "priorities",
+  "SMART objectives",
+  "evaluation"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Define",
+   "note": "place or interest"
+  },
+  {
+   "label": "Numbers",
+   "note": "demographics, deprivation"
+  },
+  {
+   "label": "Voices",
+   "note": "views, experiences"
+  },
+  {
+   "label": "Needs and assets"
+  },
+  {
+   "label": "Priorities",
+   "note": "agreed"
+  },
+  {
+   "label": "Plan and evaluate",
+   "note": "SMART objectives"
+  }
+ ]
+}

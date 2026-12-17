@@ -1,0 +1,77 @@
+{
+ "id": "nurs-eatwell",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Nutrition",
+ "title": "The Eatwell Guide",
+ "caption": "The box sizes roughly reflect the proportions: fruit, vegetables and starchy foods make up most of the plate.",
+ "alt": "Five food groups, sized by proportion: fruit and vegetables (at least 5 a day) and starchy carbohydrates (wholegrain) take the largest share; protein foods; dairy or alternatives; and small amounts of unsaturated oils.",
+ "description": [
+  "Fruit and vegetables: at least 5 portions a day.",
+  "Starchy carbohydrates, wholegrain where possible.",
+  "Some protein foods.",
+  "Some dairy or alternatives.",
+  "Small amounts of unsaturated oils."
+ ],
+ "terms": [
+  "Eatwell Guide",
+  "fruit and vegetables",
+  "5 portions",
+  "starchy carbohydrates",
+  "protein foods",
+  "dairy or alternatives",
+  "unsaturated oils"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Fruit and vegetables",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "note": "at least 5 portions a day",
+   "colour": "good"
+  },
+  {
+   "label": "Starchy carbohydrates",
+   "col": 3,
+   "row": 0,
+   "cs": 3,
+   "note": "wholegrain where possible",
+   "colour": "a4"
+  },
+  {
+   "label": "Protein foods",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "beans, fish, eggs, meat",
+   "colour": "a5"
+  },
+  {
+   "label": "Dairy or alternatives",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Oils",
+   "col": 4,
+   "row": 1,
+   "note": "small, unsaturated",
+   "colour": "a3"
+  },
+  {
+   "label": "Fluids",
+   "col": 5,
+   "row": 1,
+   "note": "6–8 glasses",
+   "colour": "a2"
+  }
+ ]
+}

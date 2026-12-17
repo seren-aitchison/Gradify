@@ -1,0 +1,60 @@
+{
+ "id": "nurs-community-ipc",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Infection control in communities",
+ "title": "Infection control across community settings",
+ "caption": "Standard precautions apply everywhere. What changes is who is at risk and who you report to.",
+ "alt": "Four settings. Homes and clinics: standard precautions, sharps bins and clinical waste collection, teaching patients and carers. Care homes: vaccination, early recognition (RESTORE2), isolation, report outbreaks. Schools and childcare: exclusion periods such as 48 hours after diarrhoea and vomiting. Prisons and hostels: TB, blood-borne viruses, targeted screening.",
+ "description": [
+  "Homes: standard precautions, sharps bins, clinical waste collection.",
+  "Care homes: vaccination, early recognition, isolation, outbreaks reported.",
+  "Schools: exclusion periods (48 hours after diarrhoea and vomiting stops).",
+  "Prisons and hostels: tuberculosis, blood-borne viruses."
+ ],
+ "terms": [
+  "Standard precautions",
+  "sharps bins",
+  "clinical waste collection",
+  "Care homes",
+  "RESTORE2",
+  "exclusion periods",
+  "48 hours",
+  "tuberculosis"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Homes and clinics",
+   "col": 0,
+   "row": 0,
+   "note": "standard precautions; sharps bins; waste collection; teach carers",
+   "colour": "a1"
+  },
+  {
+   "label": "Care homes",
+   "col": 1,
+   "row": 0,
+   "note": "vaccinate; soft signs, RESTORE2; isolate; report outbreaks",
+   "colour": "a4"
+  },
+  {
+   "label": "Schools, childcare",
+   "col": 0,
+   "row": 1,
+   "note": "exclusion: 48 h after diarrhoea and vomiting stop",
+   "colour": "a3"
+  },
+  {
+   "label": "Prisons, hostels",
+   "col": 1,
+   "row": 1,
+   "note": "TB, blood-borne viruses; screening, outreach",
+   "colour": "a5"
+  }
+ ]
+}

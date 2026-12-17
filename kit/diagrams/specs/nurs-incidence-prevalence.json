@@ -1,0 +1,38 @@
+{
+ "id": "nurs-incidence-prevalence",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Epidemiology",
+ "title": "Incidence fills, prevalence is what's in the pool",
+ "caption": "Prevalence reflects incidence and duration: a long-lasting condition builds up a high prevalence even if new cases are few.",
+ "alt": "A chain: new cases flow in (incidence); they join the existing cases (prevalence); people leave the pool by recovery or death. Longer duration means a fuller pool.",
+ "description": [
+  "Incidence: new cases over a period.",
+  "Prevalence: existing cases at a point or over a period.",
+  "Prevalence reflects incidence and duration."
+ ],
+ "terms": [
+  "Incidence",
+  "new",
+  "Prevalence",
+  "existing",
+  "duration"
+ ],
+ "kind": "chain",
+ "end": "prevalence ≈ incidence × duration: long illnesses build a full pool",
+ "steps": [
+  {
+   "label": "Incidence",
+   "note": "new cases flowing in"
+  },
+  {
+   "label": "Prevalence",
+   "note": "all existing cases"
+  },
+  {
+   "label": "Leaving",
+   "note": "recovery or death"
+  }
+ ]
+}

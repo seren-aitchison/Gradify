@@ -1,0 +1,50 @@
+{
+ "id": "nurs-contraception-methods",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Reproductive health",
+ "title": "Contraception, from most to least effective in typical use",
+ "caption": "LARC is the most effective in typical use because it doesn't depend on remembering anything. Only condoms also protect against STIs.",
+ "alt": "Three layers. Most effective: long-acting reversible contraception (implant, copper and hormonal IUDs, injection). Then user-dependent hormonal methods: the combined pill, patch and ring, and progestogen-only pills. Then barrier methods such as condoms, which also protect against STIs.",
+ "description": [
+  "LARC: implants, IUDs, injections; most effective in typical use.",
+  "Combined hormonal and progestogen-only pills.",
+  "Barrier methods; condoms also protect against STIs.",
+  "UK Medical Eligibility Criteria."
+ ],
+ "terms": [
+  "Long-acting reversible contraception",
+  "implants",
+  "intrauterine devices",
+  "Combined hormonal",
+  "progestogen-only pills",
+  "Barrier methods",
+  "UK Medical Eligibility Criteria"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "LARC",
+  "Hormonal, user-dependent",
+  "Barrier"
+ ],
+ "arrowLabel": "less effective in typical use",
+ "items": [
+  {
+   "label": "LARC",
+   "detail": "implant, IUD (copper or hormonal), injection",
+   "colour": "good"
+  },
+  {
+   "label": "Hormonal, user-dependent",
+   "detail": "combined pill, patch, ring; progestogen-only pill",
+   "colour": "a1"
+  },
+  {
+   "label": "Barrier",
+   "detail": "condoms: also protect against STIs",
+   "colour": "a4"
+  }
+ ]
+}

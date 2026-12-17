@@ -1,0 +1,41 @@
+{
+ "id": "nurs-health-protection",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Infection control in communities",
+ "title": "Getting outbreaks and notifiable diseases to health protection",
+ "caption": "The registered medical practitioner notifies; nurses make it happen by recognising and escalating.",
+ "alt": "A chain: recognise a possible outbreak or notifiable disease; escalate to the doctor or infection prevention team; the registered medical practitioner notifies; the UKHSA health protection team advises on control measures and contact tracing.",
+ "description": [
+  "Nurses recognise and escalate.",
+  "Notifiable diseases are reported by the registered medical practitioner.",
+  "UKHSA health protection teams respond to notifiable diseases, outbreaks and contact tracing."
+ ],
+ "terms": [
+  "recognising and escalating",
+  "Notifiable diseases",
+  "registered medical practitioner",
+  "health protection team",
+  "contact tracing"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Recognise",
+   "note": "outbreak or notifiable disease"
+  },
+  {
+   "label": "Escalate",
+   "note": "doctor, IPC team"
+  },
+  {
+   "label": "Notify",
+   "note": "registered medical practitioner"
+  },
+  {
+   "label": "Health protection team",
+   "note": "control measures, contact tracing"
+  }
+ ]
+}

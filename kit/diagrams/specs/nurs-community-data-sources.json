@@ -1,0 +1,75 @@
+{
+ "id": "nurs-community-data-sources",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Community assessment",
+ "title": "Where community data comes from",
+ "caption": "In England, the Joint Strategic Needs Assessment pulls these together to inform the joint local health and wellbeing strategy.",
+ "alt": "Five quantitative sources: census and ONS data; the Index of Multiple Deprivation; public health profiles (Fingertips); local health, school, police and housing data; community nursing caseload profiles. Beneath: engagement through focus groups, surveys, community walks and participatory mapping.",
+ "description": [
+  "Census and Office for National Statistics.",
+  "Index of Multiple Deprivation.",
+  "Public health profiles (Fingertips).",
+  "Local health and service data.",
+  "Caseload profiles.",
+  "Focus groups, surveys, community walks, participatory mapping."
+ ],
+ "terms": [
+  "Census",
+  "Office for National Statistics",
+  "Index of Multiple Deprivation",
+  "Fingertips",
+  "Caseload profiles",
+  "Focus groups",
+  "community walks",
+  "JSNA"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Census, ONS",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Deprivation",
+   "col": 1,
+   "row": 0,
+   "note": "Index of Multiple Deprivation",
+   "colour": "a1"
+  },
+  {
+   "label": "Fingertips",
+   "col": 2,
+   "row": 0,
+   "note": "public health profiles",
+   "colour": "a1"
+  },
+  {
+   "label": "Local data",
+   "col": 3,
+   "row": 0,
+   "note": "services, schools, police, housing",
+   "colour": "a1"
+  },
+  {
+   "label": "Caseloads",
+   "col": 4,
+   "row": 0,
+   "note": "community nursing",
+   "colour": "a1"
+  },
+  {
+   "label": "Plus voices: focus groups · surveys · community walks · participatory mapping",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "a5"
+  }
+ ]
+}

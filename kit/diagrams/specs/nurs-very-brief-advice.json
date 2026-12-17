@@ -41,5 +41,12 @@
    "label": "Act",
    "note": "offer referral or treatment"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Smoking cessation",
+   "unit": "u14"
+  }
  ]
 }

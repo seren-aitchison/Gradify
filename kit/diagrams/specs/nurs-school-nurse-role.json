@@ -1,0 +1,71 @@
+{
+ "id": "nurs-school-nurse-role",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "School nursing",
+ "title": "The school nurse's role",
+ "caption": "School nurses lead the Healthy Child Programme 5–19. Explain the limits of confidentiality at the start: information is shared if there is a risk of serious harm.",
+ "alt": "The Healthy Child Programme 5–19 in the centre with seven activities: health needs assessment and promotion; emotional health and wellbeing; safeguarding; long-term conditions and individual healthcare plans; immunisations; the National Child Measurement Programme; confidential drop-ins and digital services.",
+ "description": [
+  "Health needs assessment and promotion.",
+  "Emotional health and wellbeing.",
+  "Safeguarding.",
+  "Long-term conditions: individual healthcare plans.",
+  "Immunisations.",
+  "National Child Measurement Programme.",
+  "Drop-ins and digital services."
+ ],
+ "terms": [
+  "Healthy Child Programme 5–19",
+  "Health needs assessment",
+  "Emotional health and wellbeing",
+  "Safeguarding",
+  "individual healthcare plans",
+  "Immunisations",
+  "National Child Measurement Programme",
+  "Drop-ins"
+ ],
+ "count": 8,
+ "inward": false,
+ "centre": {
+  "label": "Healthy Child Programme",
+  "note": "5–19"
+ },
+ "arms": [
+  {
+   "label": "Health promotion",
+   "note": "needs assessment",
+   "dir": 0
+  },
+  {
+   "label": "Emotional health",
+   "note": "anxiety, low mood, self-harm",
+   "dir": 51
+  },
+  {
+   "label": "Safeguarding",
+   "dir": 103
+  },
+  {
+   "label": "Long-term conditions",
+   "note": "healthcare plans",
+   "dir": 154
+  },
+  {
+   "label": "Immunisations",
+   "note": "HPV, boosters, flu",
+   "dir": 206
+  },
+  {
+   "label": "NCMP",
+   "note": "Reception and Year 6",
+   "dir": 257
+  },
+  {
+   "label": "Drop-ins",
+   "note": "confidential, digital",
+   "dir": 309
+  }
+ ]
+}

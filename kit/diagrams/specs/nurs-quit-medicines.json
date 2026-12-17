@@ -1,0 +1,73 @@
+{
+ "id": "nurs-quit-medicines",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Smoking cessation",
+ "title": "Stop smoking medicines",
+ "caption": "Combining a long-acting patch with a short-acting product works best. Carbon monoxide monitoring motivates and checks progress.",
+ "alt": "Four boxes: combination NRT (patch plus short-acting); varenicline; bupropion; cytisine (in some areas). A fifth: nicotine e-cigarettes for adults, much less harmful than smoking but not risk-free. Beneath: carbon monoxide monitoring.",
+ "description": [
+  "NRT: combining a long-acting patch with a short-acting product works best.",
+  "Varenicline.",
+  "Bupropion.",
+  "Cytisine.",
+  "E-cigarettes for adults.",
+  "Carbon monoxide monitoring."
+ ],
+ "terms": [
+  "nicotine replacement therapy",
+  "long-acting patch",
+  "varenicline",
+  "bupropion",
+  "cytisine",
+  "e-cigarettes",
+  "Carbon monoxide monitoring"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "NRT combination",
+   "col": 0,
+   "row": 0,
+   "note": "patch + short-acting",
+   "colour": "a1"
+  },
+  {
+   "label": "Varenicline",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Bupropion",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Cytisine",
+   "col": 3,
+   "row": 0,
+   "note": "some areas",
+   "colour": "a2"
+  },
+  {
+   "label": "E-cigarettes",
+   "col": 4,
+   "row": 0,
+   "note": "adults; not risk-free",
+   "colour": "a3"
+  },
+  {
+   "label": "Carbon monoxide monitoring: motivates and checks progress",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "nurs-confounding",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Epidemiology",
+ "title": "Confounding",
+ "caption": "Coffee drinkers seemed to get more lung cancer, because coffee drinkers were more likely to smoke. Smoking was linked to both, and created a false association.",
+ "alt": "Smoking at the top, as the confounder linked to both factors below it. Bottom left: coffee drinking, which is more common in smokers. Bottom right: lung cancer, which smoking causes. A bar beneath: coffee and lung cancer look linked, but the link is smoking; correlation isn't causation.",
+ "description": [
+  "Confounding: a third factor linked to both exposure and outcome distorts the association.",
+  "Example: smoking confounding a link between coffee and lung cancer.",
+  "Correlation isn't causation; Bradford Hill considerations."
+ ],
+ "terms": [
+  "Confounding",
+  "smoking",
+  "coffee",
+  "lung cancer",
+  "Correlation isn't causation",
+  "Bradford Hill"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Smoking: the confounder",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "note": "linked to both the exposure and the outcome",
+   "colour": "a5"
+  },
+  {
+   "label": "Coffee drinking",
+   "col": 0,
+   "row": 1,
+   "note": "the exposure: more common in smokers",
+   "colour": "a1"
+  },
+  {
+   "label": "Lung cancer",
+   "col": 1,
+   "row": 1,
+   "note": "the outcome: caused by smoking",
+   "colour": "a4"
+  },
+  {
+   "label": "Coffee and lung cancer look linked, but the link is smoking: correlation isn't causation",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "bad"
+  }
+ ]
+}

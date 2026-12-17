@@ -1,0 +1,58 @@
+{
+ "id": "nurs-sti-key",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Sexual health",
+ "title": "Key sexually transmitted infections",
+ "caption": "Many STIs cause no symptoms, so testing, partner notification and treatment are what break the chain of transmission.",
+ "alt": "Three main bacterial STIs: chlamydia (most common, often no symptoms, PID and infertility); gonorrhoea (antimicrobial resistance); syphilis (rising, serious complications, affects pregnancy). Beneath: test, notify partners, treat.",
+ "description": [
+  "Chlamydia: most common bacterial STI, often no symptoms.",
+  "Gonorrhoea: antimicrobial resistance.",
+  "Syphilis: rising, affects pregnancy.",
+  "Testing, partner notification and treatment break chains of transmission."
+ ],
+ "terms": [
+  "Chlamydia",
+  "pelvic inflammatory disease",
+  "Gonorrhoea",
+  "antimicrobial resistance",
+  "Syphilis",
+  "partner notification"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Chlamydia",
+   "col": 0,
+   "row": 0,
+   "note": "most common; often silent; PID, infertility",
+   "colour": "a1"
+  },
+  {
+   "label": "Gonorrhoea",
+   "col": 1,
+   "row": 0,
+   "note": "rising antimicrobial resistance",
+   "colour": "a4"
+  },
+  {
+   "label": "Syphilis",
+   "col": 2,
+   "row": 0,
+   "note": "rising; serious; affects pregnancy",
+   "colour": "bad"
+  },
+  {
+   "label": "Test → notify partners → treat: breaks the chain",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "good"
+  }
+ ]
+}

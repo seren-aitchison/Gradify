@@ -1,0 +1,57 @@
+{
+ "id": "nurs-daily-targets",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Nutrition",
+ "title": "Daily targets for adults",
+ "caption": "Two limits and two targets to remember.",
+ "alt": "Four boxes: at least 5 portions of fruit and vegetables; no more than about 6 g of salt; free sugars no more than 5% of energy; around 30 g of fibre.",
+ "description": [
+  "At least 5 portions of fruit and vegetables.",
+  "No more than about 6 g of salt.",
+  "Free sugars no more than 5% of energy.",
+  "Around 30 g of fibre."
+ ],
+ "terms": [
+  "5 portions",
+  "6 g of salt",
+  "free sugars",
+  "5% of energy",
+  "30 g of fibre"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "5+ a day",
+   "col": 0,
+   "row": 0,
+   "note": "fruit and vegetables",
+   "colour": "good"
+  },
+  {
+   "label": "≤ 6 g salt",
+   "col": 1,
+   "row": 0,
+   "note": "a limit",
+   "colour": "bad"
+  },
+  {
+   "label": "≤ 5% free sugars",
+   "col": 2,
+   "row": 0,
+   "note": "of energy: a limit",
+   "colour": "bad"
+  },
+  {
+   "label": "30 g fibre",
+   "col": 3,
+   "row": 0,
+   "note": "a target",
+   "colour": "good"
+  }
+ ]
+}
