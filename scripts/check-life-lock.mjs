@@ -4,7 +4,7 @@
 // checks that private content on show goes when Life locks, without navigating: a record page and the journal (a screen
 // outside #/life…) after the idle lock, and a record after the panic lock. Then, with a stand-in speech recogniser, that
 // dictation stops on navigation and when Voice is turned off. Nothing reaches a live account: every Supabase request
-// is answered here.
+// is answered here. It also checks a Life action runs once after moving between screens.
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
@@ -70,6 +70,21 @@ const basic = async (p) => { if (await p.locator("#l-basic").count()) { await p.
   await unlock();
   await go("#/lifesecurity"); await p.click("#sc-panic"); await p.waitForTimeout(800);
   await go(href, 1200); ok(!/headache/i.test(await text()), "panic lock: the record is hidden");
+  ok(!errors.length, `no page errors${errors.length ? `: ${errors.join(" | ")}` : ""}`);
+  await ctx.close();
+}
+
+// ---------- actions run once, however the screen was reached ----------
+// (the router hands each screen a stand-in for #view; a Life click handler left over from an earlier screen would
+// open every dialog, and do every action, once for each screen visited)
+{
+  const { p, ctx, errors, go } = await page();
+  await go("#/life", 2000); await basic(p);
+  await p.fill("#l-ask input", "log £45 spent groceries"); await p.press("#l-ask input", "Enter"); await p.waitForTimeout(600);
+  if (await btn(p, "Yes, turn on").count()) { await btn(p, "Yes, turn on").click(); await p.waitForTimeout(500); }
+  for (const h of ["#/life", "#/life/finance", "#/lifetasks/today", "#/life/finance"]) { await p.evaluate((x) => { location.hash = x; }, h); await p.waitForTimeout(1200); }
+  await p.locator('[data-life="add"][data-domain="finance"]').first().click(); await p.waitForTimeout(700);
+  ok(await p.locator(".gx-modal").count() === 1, `after visiting four screens, + Add opens one dialog (${await p.locator(".gx-modal").count()})`);
   ok(!errors.length, `no page errors${errors.length ? `: ${errors.join(" | ")}` : ""}`);
   await ctx.close();
 }
