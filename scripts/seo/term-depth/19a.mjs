@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  thermocline: {
+    e: "In a deep lake in summer, the top 5 m of water may be 20 °C and the water below 10 m only 8 °C, with a sharp drop between them. That boundary is the thermocline, and it stops nutrients from the bottom mixing upward until autumn turnover.",
+    m: "Thinking the thermocline is permanent everywhere. In temperate lakes it forms in summer and breaks down in autumn, when surface water cools, sinks and mixes the lake.",
+    x: "Explain how stratification and the thermocline affect oxygen and nutrient levels, and link autumn and spring mixing to plankton blooms.",
+    q: [["Why does the thermocline limit productivity?", "It prevents nutrients from deep water reaching the sunlit surface, where phytoplankton grow."],
+      ["What happens to oxygen below the thermocline?", "It can run low, because decomposition uses it and mixing with the air is blocked."]],
+  },
+  aim: {
+    e: "A research aim might be: to investigate whether sleep length affects exam performance in sixth-form students. It is broader than a hypothesis. On the stock market, AIM lists smaller companies such as many young technology firms with lighter rules than the Main Market.",
+    m: "Writing an aim that is really a method or a hypothesis. The aim states what you want to find out; the hypothesis is a testable prediction; the method is how you will do it.",
+    x: "Write clear aims and objectives for a project or study, then derive hypotheses from them; in finance, compare AIM with the Main Market on risk and regulation.",
+    q: [["How are aims different from objectives?", "An aim is the overall goal; objectives are specific, measurable steps towards it."],
+      ["Are AIM shares riskier?", "Generally yes: companies are smaller, rules are lighter and shares can be harder to sell."]],
+  },
+  "angular-acceleration": {
+    e: "A wheel speeding up from rest to 20 rad/s in 4 s has an angular acceleration of 5 rad/s². A torque of 10 N m on a flywheel with moment of inertia 2 kg m² gives α = τ/I = 5 rad/s².",
+    m: "Mixing up angular acceleration with centripetal acceleration. A wheel turning at constant speed has zero angular acceleration but still has centripetal acceleration at its rim.",
+    x: "Use the rotational equations of motion, τ = Iα, and the link a = rα between linear and angular acceleration.",
+    q: [["What is the unit of angular acceleration?", "Radians per second squared, rad/s²."],
+      ["How does it link to linear acceleration?", "Tangential acceleration equals radius multiplied by angular acceleration, a = rα."]],
+  },
+  "angular-frequency": {
+    e: "UK mains electricity at 50 Hz has an angular frequency of 2π × 50 ≈ 314 rad/s, so the voltage is written V = 325 sin(314t). A mass on a spring has ω = √(k/m).",
+    m: "Using f where ω is needed, or the reverse. Equations such as x = A cos(ωt) need ω in rad/s; forgetting the factor 2π gives an answer about six times too big or small.",
+    x: "Convert between f, T and ω, use ω in SHM and AC equations, and find ω from spring constant and mass or from pendulum length.",
+    q: [["How are ω and period related?", "ω = 2π/T."],
+      ["Why use angular frequency?", "It simplifies the equations for oscillations and waves by absorbing the 2π."]],
+  },
+  "back-emf": {
+    e: "When a motor starts, it has no back emf, so a large current flows. As it speeds up, the spinning coil generates an emf opposing the supply, and the current falls. If the motor jams, back emf vanishes and the current can overheat the windings.",
+    m: "Thinking back emf is a fault. It is a natural consequence of a coil moving in a magnetic field, and it limits current and lets the motor regulate its speed.",
+    x: "Use V = E + IR for a motor, explain why starting current is high, and link back emf to Lenz's law and energy conservation.",
+    q: [["Why do motors burn out when stalled?", "With no rotation there is no back emf, so a large current flows and heats the coils."],
+      ["How does back emf relate to Lenz's law?", "The induced emf opposes the change causing it, so it opposes the supply driving the motor."]],
+  },
+  "centre-of-gravity": {
+    e: "A racing car has a very low centre of gravity, so it can corner hard without tipping. A high jumper doing the Fosbury flop arches over the bar while their centre of gravity may pass just below it.",
+    m: "Thinking the centre of gravity must lie inside the object. For a ring or a curved high jumper, it can be in empty space.",
+    x: "Find centres of gravity by suspension or calculation, use them in moments problems, and explain stability in terms of base area and the height of the centre of gravity.",
+    q: [["When does an object topple?", "When the line of action of its weight falls outside its base."],
+      ["Is centre of gravity the same as centre of mass?", "Yes in a uniform gravitational field, which is the usual assumption."]],
+  },
+  centroid: {
+    e: "The centroid of a triangle is where its medians meet, a third of the way up from each side. Engineers find the centroid of an I-beam's cross-section to locate its neutral axis in bending.",
+    m: "Assuming the centroid of a composite shape is the average of the parts' centroids. Each part must be weighted by its area.",
+    x: "Find the centroid of composite shapes using Σ(Ax̄)/ΣA, including holes as negative areas, and use it to find second moments of area.",
+    q: [["How do you handle a hole?", "Treat it as a negative area in the sum."],
+      ["Why does the centroid matter for beams?", "The neutral axis passes through it, where bending stress is zero."]],
+  },
+  consideration: {
+    e: "When you pay 2 pounds for a coffee, the money is your consideration and the coffee is the seller's. In Chappell v Nestlé, chocolate wrappers sent in with money counted as part of the consideration, even though they were thrown away.",
+    m: "Thinking consideration must be adequate or fair. It must be sufficient (something of value in law) but need not match the market price; a peppercorn rent is valid.",
+    x: "Apply the rules: consideration must move from the promisee, past consideration is not good consideration, and performing an existing duty is usually not enough, except under Williams v Roffey.",
+    q: [["What is past consideration?", "Something done before the promise was made, which generally cannot support it."],
+      ["What did Williams v Roffey decide?", "Performing an existing contractual duty can be good consideration if it gives the other side a practical benefit."]],
+  },
+  "continuing-professional-development": {
+    e: "A chartered engineer logs 30 hours a year of CPD, including a course on new safety standards, reading journals and mentoring juniors, with reflections on what they learned. Nurses must record CPD to revalidate with the NMC every three years.",
+    m: "Treating CPD as attending courses to collect hours. Good CPD is planned around needs, includes reflection, and changes practice.",
+    x: "Plan CPD from a skills gap, record activities with reflection, and explain why professional bodies require it.",
+    q: [["How much CPD do nurses need?", "35 hours over three years, including 20 hours of participatory learning, for NMC revalidation."],
+      ["What counts as CPD?", "Courses, reading, conferences, mentoring, research and reflective learning from work."]],
+  },
+  couple: {
+    e: "Turning a steering wheel with both hands applies a couple: equal and opposite forces that rotate the wheel without pushing it sideways. Two 20 N forces 0.4 m apart give a torque of 8 N m.",
+    m: "Calculating the moment of a couple about a particular point and getting different answers. A couple's moment is the same about any point: force × perpendicular distance between the forces.",
+    x: "Calculate the torque of a couple, show the net force is zero, and apply couples to examples such as taps, screwdrivers and motor coils.",
+    q: [["What is the resultant force of a couple?", "Zero, so it causes rotation without translation."],
+      ["How is the torque of a couple found?", "Multiply one force by the perpendicular distance between the two forces."]],
+  },
+};

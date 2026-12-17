@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  projectile: {
+    e: "A ball kicked at 20 m/s at 30° has a horizontal velocity of 17.3 m/s that stays constant, and a vertical velocity of 10 m/s that falls by 9.8 m/s each second. It reaches its peak after about 1 s and lands after about 2 s, roughly 35 m away.",
+    m: "Treating horizontal and vertical motion as linked. They are independent: gravity changes only the vertical velocity, and time is the only quantity shared between them.",
+    x: "Resolve the launch velocity, use SUVAT separately in each direction, find time of flight, range and maximum height, and discuss how air resistance changes the path.",
+    q: [["What angle gives maximum range?", "45° on level ground without air resistance."],
+      ["Does a dropped ball land at the same time as one fired horizontally?", "Yes, without air resistance, because vertical motion is the same for both."]],
+  },
+  redundancy: {
+    e: "Aircraft have several hydraulic systems, so if one fails the plane can still be controlled. In employment law, a worker made redundant after two years' service is entitled to statutory redundancy pay. In writing, phrases like past history and free gift are redundant.",
+    m: "In engineering, adding redundant parts that share a common failure point, such as two pumps on one power supply. True redundancy needs independent backups.",
+    x: "Explain redundancy in reliability design, calculate system reliability for parallel components, and in law apply fair redundancy procedures and the statutory pay rules.",
+    q: [["How does redundancy improve reliability?", "If parts are independent, the system only fails when all backups fail, which is much less likely."],
+      ["Who qualifies for redundancy pay?", "Employees with at least two years' continuous service who are dismissed by reason of redundancy."]],
+  },
+  "scope-creep": {
+    e: "A website project agreed at ten pages gains a blog, then a booking system, then a shop, each requested as a small addition. The deadline and budget stay the same, so the project overruns and quality drops.",
+    m: "Accepting every new request to keep the client happy. Changes should go through a change control process that assesses their impact on time, cost and quality.",
+    x: "Explain causes of scope creep, describe controls such as a clear scope statement and change requests, and in a dissertation keep the research question focused.",
+    q: [["How can scope creep be prevented?", "A clear scope statement agreed at the start, and formal change control for any additions."],
+      ["Is all scope change bad?", "No. Planned, approved changes with adjusted time and budget can improve a project."]],
+  },
+  "simple-harmonic-motion": {
+    e: "A mass on a spring with k = 40 N/m and m = 0.4 kg oscillates with period T = 2π√(m/k) ≈ 0.63 s, whatever its amplitude. A pendulum swinging through small angles is also close to simple harmonic.",
+    m: "Assuming all oscillations are simple harmonic. SHM needs acceleration exactly proportional to displacement; a pendulum only approximates it for small angles.",
+    x: "Use a = −ω²x and x = A cos(ωt), find maximum speed and acceleration, sketch graphs of displacement, velocity and acceleration, and analyse energy changes.",
+    q: [["Where is speed greatest in SHM?", "At the equilibrium position."],
+      ["Does period depend on amplitude?", "No, for true SHM the period is independent of amplitude."]],
+  },
+  "thermal-resistance": {
+    e: "A brick wall layer has thermal resistance 0.2 K/W and an insulation layer 1.0 K/W. In series they total 1.2 K/W, so a 20 K temperature difference drives about 17 W of heat flow. Heat sinks for computer chips are designed to have low thermal resistance.",
+    m: "Adding resistances of layers in parallel when they are stacked in series. Layers through which heat flows one after another add directly, like series resistors.",
+    x: "Use R = L/(κA) and P = ΔT/R, combine layers in series and parallel, and relate thermal resistance to U-values and insulation design.",
+    q: [["What is the analogy with electricity?", "Temperature difference acts like voltage, heat flow like current and thermal resistance like electrical resistance."],
+      ["How do you reduce heat loss through a wall?", "Add layers with high thermal resistance, such as insulation."]],
+  },
+  "time-of-flight": {
+    e: "A ball thrown upward at 15 m/s stays in the air for 2 × 15 ÷ 9.8 ≈ 3.1 s. Lidar and phone face sensors send light pulses and time their return; a 20 ns return time means the object is 3 m away (R = ct/2).",
+    m: "In ranging, forgetting to halve the distance. The pulse travels to the object and back, so the distance is half of speed × time.",
+    x: "Calculate projectile time of flight from vertical motion, and use R = ct/2 for radar, sonar and lidar, choosing the right wave speed.",
+    q: [["Why does ranging divide by 2?", "The signal makes a round trip, out and back."],
+      ["What decides a projectile's time of flight?", "Its vertical motion only: initial vertical velocity, height and g."]],
+  },
+  "u-value": {
+    e: "Single glazing has a U-value around 5.0 W/m² K and modern triple glazing about 0.8. A 2 m² window with a 20 °C difference loses about 200 W through single glazing but only about 32 W through triple glazing.",
+    m: "Thinking a higher U-value is better. A lower U-value means less heat lost per square metre per degree, so it indicates better insulation.",
+    x: "Calculate heat loss using P = UAΔT, compare building materials, and explain how Building Regulations set maximum U-values.",
+    q: [["How is U-value related to R-value?", "U is the reciprocal of total thermal resistance per unit area."],
+      ["What U-value do new UK walls need?", "Building Regulations set a maximum, currently about 0.26 W/m² K for new walls in England."]],
+  },
+  "balance-of-probabilities": {
+    e: "In a negligence claim, the judge must decide whether it is more likely than not, over 50%, that the driver's speed caused the crash. In criminal cases, the higher standard is beyond reasonable doubt.",
+    m: "Applying the criminal standard to civil cases. A civil claimant only has to tip the scales slightly, which is why someone acquitted of a crime can still lose a civil case on the same facts.",
+    x: "Explain the burden and standard of proof in civil and criminal cases, and apply them to scenarios, including cases such as Re B on a single civil standard.",
+    q: [["What did Re B (2008) decide?", "There is one civil standard, the balance of probabilities, even for serious allegations."],
+      ["Who bears the burden in a civil case?", "Usually the claimant, who must prove the case on the balance of probabilities."]],
+  },
+  "conceptual-framework": {
+    e: "The IASB Conceptual Framework defines an asset as a present economic resource controlled by an entity as a result of past events, and standard setters use it when writing new standards. In research, a framework might link screen time, sleep and wellbeing with arrows showing expected relationships.",
+    m: "In research, confusing a conceptual framework with a theory. A framework is the researcher's own map of concepts for this study, often drawing on several theories.",
+    x: "In accounting, apply the Framework's definitions and qualitative characteristics; in a dissertation, present and justify a framework that guides the research questions and methods.",
+    q: [["What are the fundamental qualitative characteristics?", "Relevance and faithful representation."],
+      ["Does the Conceptual Framework override IFRS standards?", "No. Standards take priority; the Framework guides where no standard applies."]],
+  },
+  credit: {
+    e: "When a business takes a 5,000 pound bank loan, it debits cash and credits loans, increasing a liability. In research, CRediT roles let a paper state that one author did data curation and another did formal analysis.",
+    m: "Thinking credit always means an increase. In double entry, a credit increases liabilities, capital and income but decreases assets and expenses.",
+    x: "Record transactions with debits and credits, balance accounts and prepare a trial balance; in research ethics, describe how CRediT clarifies authorship contributions.",
+    q: [["What does DEAD CLIC stand for?", "Debits increase Expenses, Assets and Drawings; Credits increase Liabilities, Income and Capital."],
+      ["Why was CRediT introduced?", "To make individual contributions to research outputs transparent and fairly recognised."]],
+  },
+};
