@@ -1700,3 +1700,18 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 .pp-act { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .pp-go { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 12px; font: 600 14px var(--sans); text-decoration: none; color: var(--invert-fg, #fff); background: var(--invert-bg, #4641ff); }
 .pp-later { min-height: 40px; padding: 0 14px; border-radius: 12px; font: 500 14px var(--sans); color: var(--mute); background: none; border: 1px solid var(--line); cursor: pointer; }
+
+/* ---------- Bring your notes: the sources added so far, and the YouTube link ---------- */
+.src-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.src-item { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel); }
+.src-item img, .src-ic { flex: none; width: 36px; height: 36px; border-radius: 10px; object-fit: cover; }
+.src-ic { display: grid; place-items: center; background: color-mix(in oklab, var(--accent) 12%, var(--panel)); color: var(--accent); }
+.src-ic svg { width: 18px; height: 18px; }
+.src-name { flex: 1; min-width: 0; display: grid; }
+.src-name b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.src-name em { font-style: normal; font-size: 13px; color: var(--mute); }
+.src-x { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border: 0; border-radius: 10px; background: none; color: var(--mute); cursor: pointer; }
+.src-x:hover, .src-x:focus-visible { background: color-mix(in oklab, var(--fg) 8%, transparent); color: var(--fg); }
+.src-x svg { width: 16px; height: 16px; }
+.yt-add { display: flex; gap: 8px; margin: 12px 0 0; }
+.yt-add input { flex: 1; min-width: 0; font: inherit; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); }

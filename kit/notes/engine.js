@@ -10,19 +10,19 @@ import { cardsFromPack, packStats, questionCards } from "./pack.js";
 // Only a refusal about the request itself (notes too long, bad input) or a sign-in problem is passed on.
 const usable = (err) => !err?.expired && !err?.signin && !(err?.status >= 400 && err?.status < 500 && !["allowance", "fair_use", "rate"].includes(err?.reason));
 
-export async function generate({ text, pdfBase64, title, site, level, store, focus = [] }) {
+export async function generate({ text, pdfBase64, images = [], title, site, level, store, focus = [] }) {
   const session = store.mode === "cloud" ? await store.session().catch(() => null) : null;
   let notice = null;
   if (session) {
     try {
-      const body = await callFunction(store, "study-pack", { mode: "pack", text, pdfBase64, title, site, level, focus }, { fallback: "Gradify AI couldn't make a pack from these notes." });
+      const body = await callFunction(store, "study-pack", { mode: "pack", text, pdfBase64, images: images.length ? images : undefined, title, site, level, focus }, { fallback: "Gradify AI couldn't make a pack from these notes." });
       return { engine: "claude", model: body.model || null, packId: body.packId, pack: body.pack, cards: body.cards, stats: body.stats };
     } catch (err) {
       if (!text.trim() || !usable(err)) throw err;
       notice = `${err.message} This pack was made on your device instead.`;
     }
   }
-  if (!text.trim()) throw new Error("This PDF has no text Gradify can read on this device (it's probably scanned or handwritten). Try a PDF with selectable text, or paste your notes in.");
+  if (!text.trim()) throw new Error(images.length || pdfBase64 ? "Photos and scanned pages need Gradify AI to read them, and it isn't available for this pack right now. Paste the text in, or try again later." : "This PDF has no text Gradify can read on this device (it's probably scanned or handwritten). Try a PDF with selectable text, or paste your notes in.");
   const pack = browserPack(text, title);
   const cards = cardsFromPack(pack, normaliseNotes(text));
   return { engine: "browser", model: null, pack, cards, stats: packStats(pack, cards), notice };

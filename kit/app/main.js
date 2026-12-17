@@ -773,43 +773,77 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub"><b>Checked, not generated.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
+    <p class="sub"><b>Checked, not generated.</b> Add PDFs, slides, photos of your notes or a YouTube link, as many as you like, or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF, PowerPoint or text file</span></b><em>PDF, PowerPoint (.pptx), .txt or .md · one lecture or topic works best</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, PowerPoints, text files and photos of notes · several at once</em></span></label>
+      <ul class="src-list" id="srcs" hidden aria-label="Sources added"></ul><p class="sub" id="srcs-sum" aria-live="polite"></p>
+      <div class="yt-add"><label class="sr-only" for="yt-url">YouTube link</label><input id="yt-url" type="url" inputmode="url" placeholder="…or add a YouTube link" autocomplete="off"><button type="button" class="btn btn-ghost" id="yt-go"><span>Add video</span></button></div>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
       <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
       <div class="row-actions"><button class="btn btn-primary lg" type="submit" id="go"><span>Make my study pack</span></button><button type="button" class="btn btn-ghost lg" id="sample"><span>Try sample notes</span></button></div>
       <p class="sub" id="status" aria-live="polite"></p>
     </form></section>`;
-  let pdfBase64 = null, pages = null, fileName = null;
+  // several sources at once: files, photos of notes, YouTube videos (kit/notes/sources.js); the typed notes are one more
+  const SRC = await import("../notes/sources.js");
+  const sources = []; let pages = null, serial = 0;
   const status = $("#status");
-  async function take(file) {
-    if (!file) return;
-    status.textContent = `Reading ${file.name}…`;
-    fileName = file.name;
-    try {
-      const text = await readFile(file);
-      $("#text").value = text.trim();
-      if (!$("#title").value) $("#title").value = file.name.replace(/\.[a-z]+$/i, "").replace(/[_-]+/g, " ");
-      pdfBase64 = null;
-      if (/pdf$/i.test(file.name) && text.trim().length < 200 && file.size < 20e6) {
-        const buf = new Uint8Array(await file.arrayBuffer());
-        let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
-        pdfBase64 = btoa(bin);
-      }
-      pages = (text.match(/\f/g) || []).length || null;
-      status.textContent = text.trim() ? `Read ${text.trim().split(/\s+/).length.toLocaleString("en-GB")} words from ${file.name}.` : "This PDF has no selectable text, so Gradify can't read it on this device. Paste your notes in instead.";
-    } catch (err) { status.textContent = /pptx|\.ppt\b/i.test(file.name) && err?.message ? err.message : "Couldn't read that file. Try a PDF with selectable text, a .pptx, or a .txt file."; }
+  const paintSources = () => {
+    const box = $("#srcs"); box.hidden = !sources.length;
+    box.innerHTML = sources.map((x) => `<li class="src-item">${x.thumb ? `<img src="${esc(x.thumb)}" alt="" width="36" height="36">` : `<span class="src-ic">${icon(x.kind === "video" ? "play" : x.kind === "image" ? "upload" : "book")}</span>`}<span class="src-name"><b>${esc(x.name)}</b><em>${esc(x.note || "")}</em></span><button type="button" class="src-x" data-rm="${x.id}" aria-label="Remove ${esc(x.name)}">${icon("x")}</button></li>`).join("");
+    const sum = SRC.summary(sources); $("#srcs-sum").textContent = sum ? `${sum} added` : "";
+    if (sources.length === 1 && !$("#title").value) $("#title").value = sources[0].name.replace(/\.[a-z]+$/i, "").replace(/[_-]+/g, " ");
+  };
+  async function addFile(file) {
+    const kind = SRC.kindOf(file);
+    if (kind === "other") return `${file.name}: Gradify reads PDFs, PowerPoints, text files and JPEG, PNG or WebP photos. (iPhone photos: set Camera to “Most Compatible”, or screenshot the page.)`;
+    if (file.size > SRC.LIMITS.fileMB * 1e6) return `${file.name} is over ${SRC.LIMITS.fileMB} MB. Split it and add the parts one at a time.`;
+    const src = { id: ++serial, kind, name: file.name, key: `${file.name}:${file.size}` };
+    if (kind === "image") { const im = await SRC.fitImage(file); src.image = { type: im.type, data: im.data }; src.thumb = im.url; src.note = "Photo: Gradify AI will read it"; }
+    else {
+      const text = (await readFile(file)).trim(); src.text = text; src.pages = (text.match(/\f/g) || []).length || null;
+      src.note = `${text.split(/\s+/).filter(Boolean).length.toLocaleString("en-GB")} words`;
+      if (kind === "pdf" && text.length < 200) {
+        const buf = new Uint8Array(await file.arrayBuffer()); let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
+        src.pdf = btoa(bin); src.scanned = true; src.note = "Scanned pages: Gradify AI will read them";
+      } else if (!text) return `${file.name} has no text to read. Paste your notes in instead.`;
+    }
+    const why = SRC.whyNot(sources, src); if (why) return why;
+    sources.push(src); return "";
   }
-  $("#file").addEventListener("change", (e) => take(e.target.files[0]));
+  async function take(list) {
+    const files = [...(list?.length === undefined ? [list] : list)].filter(Boolean); if (!files.length) return;
+    const problems = [];
+    for (const file of files) {
+      status.textContent = `Reading ${file.name}…`;
+      try { const why = await addFile(file); if (why) problems.push(why); }
+      catch (err) { problems.push(/pptx|\.ppt\b/i.test(file.name) && err?.message ? err.message : `Couldn't read ${file.name}. Try a PDF, a .pptx, a .txt file or a photo.`); }
+    }
+    paintSources();
+    status.textContent = [sources.length ? `${SRC.summary(sources)} ready.` : "", ...problems].filter(Boolean).join(" ");
+  }
+  $("#srcs").addEventListener("click", (e) => { const x = e.target.closest("[data-rm]"); if (!x) return; const i = sources.findIndex((v) => String(v.id) === x.dataset.rm); if (i >= 0) sources.splice(i, 1); paintSources(); status.textContent = ""; });
+  // a YouTube link: its captions come through the youtube-notes function (as in Tools → YouTube to notes)
+  $("#yt-go").addEventListener("click", async () => {
+    const url = $("#yt-url").value.trim(); if (!url) return;
+    status.textContent = "Reading the video…";
+    try {
+      const { fetchCaptions } = await import("../tools/youtube.js"), d = await fetchCaptions(url), text = SRC.transcriptText(d);
+      if (!text) throw new Error("That video has no captions to read. Open its transcript on YouTube, paste it into the notes box, and add it that way.");
+      const src = { id: ++serial, kind: "video", name: d.title || "YouTube video", key: `yt:${d.id || url}`, text, note: `${d.auto ? "Automatic captions, so a few words may be wrong" : "Video captions"} · ${text.split(/\s+/).length.toLocaleString("en-GB")} words` };
+      const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; }
+      sources.push(src); $("#yt-url").value = ""; paintSources(); status.textContent = `${SRC.summary(sources)} ready.`;
+    } catch (err) { status.textContent = err.message || "Couldn't read that video."; }
+  });
+  $("#yt-url").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("#yt-go").click(); } });
+  $("#file").addEventListener("change", (e) => { take(e.target.files); e.target.value = ""; });
   const drop = $("#drop");
   drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
-  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); take(e.dataTransfer.files[0]); });
+  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); take(e.dataTransfer.files); });
   $("#sample").addEventListener("click", async () => { $("#text").value = (await studioModule()).SAMPLE; $("#title").value = "Cardiac cycle"; status.textContent = "Sample notes added. Press “Make my study pack”."; });
   if (arg === "sample") $("#sample").click();
   // the sample, from the top of the page: fill it in and make the pack straight away
@@ -822,7 +856,7 @@ async function renderNew(arg) {
     if (h.file) await take(h.file);
     else if (h.text) { $("#text").value = h.text; status.textContent = "Your notes are ready. Press “Make my study pack”."; }
     if (h.title && !$("#title").value) $("#title").value = h.title;
-    if (h.file && $("#text").value.trim()) status.textContent += " Press “Make my study pack”.";
+    if (h.file && sources.length) status.textContent += " Press “Make my study pack”.";
     $("#go")?.scrollIntoView({ block: "center" });
   }).catch(() => {});
   // working sent from a free calculator (/tools/…): #/new?title=…&text=… (assets/tools-plan.js, "turn this working into flashcards")
@@ -835,9 +869,10 @@ async function renderNew(arg) {
   let again = false;
   $("#upload").addEventListener("submit", async (e) => {
     e.preventDefault();
-    const text = $("#text").value.trim();
+    const text = SRC.combine(sources, $("#text").value);
     const title = $("#title").value.trim() || "My notes";
-    if (!text && !pdfBase64) { status.textContent = "Add a file or paste some notes first."; $("#text").focus(); return; }
+    const { images, pdfBase64 } = SRC.attachments(sources);
+    if (!text && !pdfBase64 && !images.length) { status.textContent = "Add a file, a photo or a video, or paste some notes first."; $("#text").focus(); return; }
     const fp = text.length > 40 ? fingerprint(text) : null, made = fp ? readJsonSafe("gradify.made", {})[fp] : null;
     if (made && !again) {
       const still = (await store.listDocuments().catch(() => [])).some((d) => d.id === made.id);
@@ -854,9 +889,9 @@ async function renderNew(arg) {
     try {
       // what the learner's own results say this pack should contain more of (Gradify AI only; fixed values, never free text)
       const focus = ai ? await store.listCards().then(async (cards) => focusFromProfiles(topicProfiles(cards, await store.listReviews(400)))).catch(() => []) : [];
-      const out = await generate({ text, pdfBase64, title, site: profile.site, level: profile.level, store, focus });
+      const out = await generate({ text, pdfBase64, images, title, site: profile.site, level: profile.level, store, focus });
       if (!out.cards.length) throw new Error("No flashcards could be made from these notes. Try notes written in full sentences, or as “term: definition” lines.");
-      const doc = await store.addDocument({ title: out.pack.title || title, site: profile.site, file_name: fileName, pages, text });
+      const doc = await store.addDocument({ title: out.pack.title || title, site: profile.site, file_name: sources.length === 1 ? sources[0].name : sources.length ? `${sources.length} sources` : null, pages: sources.length === 1 ? sources[0].pages ?? null : null, text });
       if (out.engine === "claude" && store.linkPack) await store.linkPack(out.packId, doc.id);
       else await store.addPack({ document_id: doc.id, engine: out.engine, model: out.model, pack: out.pack, stats: out.stats });
       await store.addCards(out.cards.map((c) => ({ document_id: doc.id, topic: c.topic, front: c.front, back: c.back, kind: c.kind, source_quote: c.sourceQuote, source_page: c.sourcePage, grounded: c.grounded })));
