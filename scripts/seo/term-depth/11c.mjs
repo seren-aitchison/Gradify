@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "white-matter": {
+    e: "In multiple sclerosis, the immune system damages myelin in the white matter of the brain and spinal cord, slowing or blocking signals between areas.",
+    m: "Thinking white matter does no processing. It doesn't contain many cell bodies, but it connects brain regions, and damage to it disrupts thinking and movement.",
+    x: "Compare white and grey matter, explaining the colour difference (fatty myelin) and the location in brain and spinal cord.",
+    q: [["Where is white matter in the spinal cord?", "On the outside, surrounding the butterfly-shaped grey matter."],
+      ["What does myelin do?", "It insulates axons and speeds up nerve impulses by saltatory conduction."]],
+  },
+  "wildlife-corridor": {
+    e: "Hedgerows connecting small woods let dormice move between them. Green bridges over motorways in the Netherlands let deer and badgers cross safely.",
+    m: "Assuming corridors always help. Badly designed corridors can spread disease or invasive species, or be too narrow for wary animals to use.",
+    x: "Explain how corridors reduce the effects of fragmentation by allowing gene flow and recolonisation.",
+    q: [["What is a green bridge?", "A vegetated bridge built over a road or railway for wildlife to cross."],
+      ["How do corridors help genetic diversity?", "They let individuals move between populations and interbreed."]],
+  },
+  "x-ray-crystallography": {
+    e: "Rosalind Franklin's X-ray image, Photo 51, showed DNA was a helix and helped Watson and Crick build their model in 1953. Today crystallography maps enzyme active sites for drug design.",
+    m: "Thinking it photographs molecules directly. It records a diffraction pattern, from which the structure is worked out mathematically.",
+    x: "Explain how X-ray diffraction revealed DNA's structure, and its use in determining protein shapes.",
+    q: [["What was Photo 51?", "An X-ray diffraction image of DNA taken in Rosalind Franklin's lab in 1952."],
+      ["Why does crystallography need crystals?", "Many molecules in a regular pattern amplify the diffraction signal."]],
+  },
+  yield: {
+    e: "A student expects 10.0 g of product but collects 7.5 g, a percentage yield of 75%. In farming, yield is the crop produced per hectare.",
+    m: "Confusing percentage yield with atom economy. Yield is what you actually got; atom economy is the proportion of reactant atoms that end up in the useful product.",
+    x: "Calculate percentage yield (actual ÷ theoretical × 100) and explain why it's less than 100%: incomplete reactions, side reactions and losses during separation.",
+    q: [["Why is yield never 100% in practice?", "Some product is lost in transfers and purification, reactions may be reversible and side reactions occur."],
+      ["How do farmers increase crop yield?", "With fertilisers, pest control, irrigation and better varieties."]],
+  },
+  "zona-pellucida": {
+    e: "In fertilisation, the sperm's acrosome releases enzymes to digest through the zona pellucida. After one sperm enters, the cortical reaction hardens the zona so no other sperm can get through.",
+    m: "Confusing the zona pellucida with the egg's cell membrane. The zona is a glycoprotein layer outside the membrane.",
+    x: "Describe the events of fertilisation in order, including how the zona pellucida prevents polyspermy.",
+    q: [["What is the zona pellucida made of?", "Glycoproteins, including the ZP proteins that sperm bind to."],
+      ["What is assisted hatching in IVF?", "Thinning or opening the zona pellucida to help the embryo implant."]],
+  },
+  "zone-of-inhibition": {
+    e: "Paper discs soaked in different antibiotics are placed on a lawn of bacteria. After incubation, the disc with the biggest clear area is the most effective against that bacterium.",
+    m: "Measuring the radius but calculating area wrongly. Area = πr², using the radius of the clear zone.",
+    x: "Describe the practical with aseptic technique and controls, calculate the area, and explain factors such as how fast each antibiotic diffuses.",
+    q: [["Why is a control disc used?", "To show that the paper disc alone doesn't stop bacterial growth."],
+      ["Why incubate at 25 °C in schools?", "To reduce the risk of growing human pathogens."]],
+  },
+  zwitterion: {
+    e: "In water at its isoelectric point, glycine exists as ⁺H₃N–CH₂–COO⁻: the amino group gains a proton and the carboxyl group loses one.",
+    m: "Thinking a zwitterion has an overall charge. It has both positive and negative charges that balance out.",
+    x: "Draw amino acids as zwitterions, and show how they act as buffers by accepting or donating protons when pH changes.",
+    q: [["What is an isoelectric point?", "The pH at which an amino acid exists mainly as a zwitterion with no overall charge."],
+      ["Why do amino acids have high melting points?", "Zwitterions attract each other strongly, like ions in a lattice."]],
+  },
+  zygote: {
+    e: "When a human sperm nucleus fuses with an egg nucleus, they form a diploid zygote with 46 chromosomes, which divides by mitosis into an embryo.",
+    m: "Confusing zygote and embryo. The zygote is the single cell; once it starts dividing it's an embryo.",
+    x: "Explain how fertilisation restores the diploid number and creates genetic variation.",
+    q: [["How many chromosomes does a human zygote have?", "46: 23 from the egg and 23 from the sperm."],
+      ["What are identical twins?", "Twins from one zygote that splits into two embryos."]],
+  },
+  administration: {
+    e: "When a high-street retailer can't pay its debts, an insolvency practitioner is appointed as administrator. They try to rescue the company, sell the business as a going concern, or get a better result for creditors than liquidation.",
+    m: "Confusing administration with liquidation. Administration aims first to rescue the company; liquidation ends it and sells its assets.",
+    x: "Set out the statutory objectives of administration (Insolvency Act 1986, Schedule B1) in order, and explain the moratorium that protects the company from creditors.",
+    q: [["What is a pre-pack administration?", "A sale of the business agreed before the administrator is appointed and completed immediately after."],
+      ["What happens to employees in administration?", "Some may be kept on to keep the business running; others may be made redundant."]],
+  },
+  "balanced-scorecard": {
+    e: "A hotel chain measures profit per room (financial), guest satisfaction scores (customer), check-in times (internal processes) and staff training hours (learning and growth).",
+    m: "Listing measures without linking them to strategy. The scorecard should show how each perspective drives the others towards the organisation's goals.",
+    x: "Name Kaplan and Norton's four perspectives, give a measure for each in the case, and evaluate: it widens focus beyond profit but can create too many measures.",
+    q: [["Who created the balanced scorecard?", "Robert Kaplan and David Norton, in 1992."],
+      ["What is a strategy map?", "A diagram showing how objectives in the four perspectives link together."]],
+  },
+};
