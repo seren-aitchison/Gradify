@@ -1,0 +1,58 @@
+{
+ "id": "nurs-chime",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Recovery-oriented practice",
+ "title": "CHIME: what personal recovery involves",
+ "caption": "Personal recovery is living a satisfying, hopeful life with or without symptoms. CHIME names the processes people describe; services support them rather than define them.",
+ "alt": "Personal recovery in the centre with five processes around it: connectedness, hope, identity, meaning and empowerment.",
+ "description": [
+  "Connectedness: relationships and community.",
+  "Hope and optimism about the future.",
+  "Identity: rebuilding a positive sense of self beyond illness.",
+  "Meaning in life: purpose, roles and spirituality.",
+  "Empowerment: personal responsibility, control and strengths."
+ ],
+ "terms": [
+  "CHIME",
+  "Connectedness",
+  "Hope",
+  "Identity",
+  "Meaning",
+  "Empowerment"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Personal recovery",
+  "note": "CHIME"
+ },
+ "arms": [
+  {
+   "label": "Connectedness",
+   "note": "relationships, community",
+   "dir": 0
+  },
+  {
+   "label": "Hope",
+   "note": "optimism about the future",
+   "dir": 72
+  },
+  {
+   "label": "Identity",
+   "note": "a self beyond illness",
+   "dir": 144
+  },
+  {
+   "label": "Meaning",
+   "note": "purpose, roles, spirituality",
+   "dir": 216
+  },
+  {
+   "label": "Empowerment",
+   "note": "control, strengths",
+   "dir": 288
+  }
+ ]
+}

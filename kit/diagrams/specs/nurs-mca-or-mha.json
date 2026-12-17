@@ -1,0 +1,50 @@
+{
+ "id": "nurs-mca-or-mha",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Mental Capacity Act",
+ "title": "Mental Capacity Act or Mental Health Act?",
+ "caption": "Detention under the MHA authorises treatment for the mental disorder, not everything. A detained person's physical treatment still needs their consent, or the MCA if they lack capacity, unless it treats the disorder or its direct consequences.",
+ "alt": "A decision. Is this assessment or treatment of mental disorder, or its direct consequences? If not, it is a physical health or care decision: the person's consent, or the MCA if they lack capacity. If so, does the person need detention in hospital and meet the MHA criteria? If yes, the MHA applies, with or without capacity; if no, the MHA does not: seek consent, or use the MCA if they lack capacity.",
+ "description": [
+  "The Mental Health Act is used for assessing or treating mental disorder in hospital when a person, with or without capacity, needs detention and the criteria are met.",
+  "The Mental Capacity Act applies to physical health decisions for people who lack capacity, such as treating a chest infection in someone with dementia.",
+  "Detention doesn't authorise physical treatment without consent unless it is for the mental disorder or its direct consequences."
+ ],
+ "terms": [
+  "Mental Health Act",
+  "mental disorder",
+  "detention",
+  "criteria",
+  "Mental Capacity Act",
+  "physical health",
+  "lack capacity",
+  "direct consequences"
+ ],
+ "start": "md",
+ "nodes": {
+  "md": {
+   "q": "Is it assessment or treatment of mental disorder, or its direct consequences?",
+   "yes": "det",
+   "no": "phys"
+  },
+  "phys": {
+   "outcome": "Physical health or care decision: consent, or the MCA if they lack capacity",
+   "tone": "neutral"
+  },
+  "det": {
+   "q": "Does the person need detention in hospital, and are the MHA criteria met?",
+   "yes": "mha",
+   "no": "nomha"
+  },
+  "mha": {
+   "outcome": "The MHA applies, with or without capacity",
+   "tone": "warn"
+  },
+  "nomha": {
+   "outcome": "Not the MHA: consent, or the MCA if they lack capacity",
+   "tone": "good"
+  }
+ }
+}

@@ -125,6 +125,7 @@ H: Components
 - **Cognition**: orientation, attention, memory; use a cognitive screen where indicated.
 - **Insight**: the person's understanding of their difficulties and need for help.
 - **Judgement**, where relevant.
+D: nurs-mse
 H: Recording well
 - Describe what you see and hear, not your interpretation: "speaking rapidly, difficult to interrupt" rather than "manic".
 - Use the person's own words in quotation marks for mood and beliefs.
@@ -171,10 +172,12 @@ PRE: Professional boundaries (School 17)
 H: Peplau's interpersonal relations
 - **Hildegard Peplau** described nursing as an interpersonal process with phases: **orientation** (getting to know each other, building trust), **working** (identification and exploitation of resources to address problems) and **resolution** (ending, with growing independence).
 - Nurses take roles such as stranger, resource person, teacher, counsellor, surrogate and leader.
+D: nurs-peplau-phases
 H: Core conditions (Rogers)
 - **Empathy**: understanding the person's experience from their perspective and communicating that understanding.
 - **Congruence** (genuineness): being authentic, not hiding behind a professional façade.
 - **Unconditional positive regard**: accepting the person without judgement.
+D: nurs-rogers-core-conditions
 H: Qualities
 - Reliability (doing what you say), consistency, honesty, warmth, hope, respect and collaboration.
 - Recognising power imbalances, especially where people are detained or under restrictions.
@@ -281,6 +284,7 @@ H: Principles
 - **Collaboration**: working with the person, not doing to them.
 - **Empowerment**: recognising strengths and building skills.
 - **Cultural, historical and gender considerations**: recognising the impact of discrimination, racism and gender-based violence.
+D: nurs-trauma-informed-principles
 H: Avoiding re-traumatisation
 - Restraint, seclusion, forced medication, searches, being observed, loss of control, and power imbalances can echo past abuse.
 - Minimise restrictive practices, explain what is happening and why, offer choices (such as the gender of staff for personal care) and debrief after incidents.
@@ -382,6 +386,7 @@ H: Lithium
 - **Toxicity** signs: coarse tremor, diarrhoea and vomiting, unsteadiness, slurred speech, confusion, drowsiness, seizures. Escalate urgently.
 - **Raised levels** with dehydration, vomiting, diarrhoea, and interacting medicines such as **NSAIDs, ACE inhibitors and diuretics**.
 - People should carry a lithium record book and know about toxicity, hydration and interactions.
+D: nurs-lithium-safety
 H: Other mood stabilisers
 - **Valproate** must not be used in women and girls of childbearing potential unless the strict pregnancy prevention requirements are met, because of the high risk of birth defects and developmental disorders; national safety rules have tightened over time, so check the current MHRA requirements.
 - Antipsychotics and lamotrigine are also used.
@@ -428,6 +433,7 @@ H: Types
 - **Social anxiety disorder**: intense fear of social situations and being judged.
 - **Specific phobias**: intense fear of particular objects or situations.
 - **Health anxiety**: persistent worry about having a serious illness.
+D: nurs-anxiety-types
 H: Understanding anxiety
 P: Anxiety is a normal response to threat (the "fight or flight" response). In anxiety disorders it is triggered too easily or for too long. Avoidance and safety behaviours give short-term relief but maintain anxiety in the long term.
 H: Treatment
@@ -481,6 +487,7 @@ H: Obsessions and compulsions
 - Intrusive thoughts about harm are **ego-dystonic**: the person finds them abhorrent, and they don't indicate a wish or risk to act on them.
 H: How OCD is maintained
 P: Compulsions reduce anxiety briefly, reinforcing the cycle: obsession, anxiety, compulsion, relief, then the obsession returns stronger. Reassurance-seeking works in the same way.
+D: nurs-ocd-cycle
 H: Treatment
 - **CBT with exposure and response prevention (ERP)**: gradually facing feared situations without performing compulsions, so anxiety reduces naturally.
 - **SSRIs** (sometimes at higher doses) or clomipramine.
@@ -530,6 +537,7 @@ H: Symptoms
 - **Hyperarousal**: hypervigilance, exaggerated startle, irritability, poor sleep and concentration.
 - **Negative changes in mood and thinking**: guilt, shame, detachment, emotional numbing.
 - **Complex PTSD** (in ICD-11) adds difficulties in emotional regulation, self-identity and relationships, often after prolonged or repeated trauma (such as childhood abuse).
+D: nurs-ptsd-clusters
 H: Who is affected
 P: PTSD can follow assault, abuse, accidents, combat, disasters, traumatic childbirth, and life-threatening illness, including intensive care stays. Healthcare staff can also develop PTSD after traumatic events at work.
 H: Treatment
@@ -581,6 +589,7 @@ H: Symptoms
 - **Negative symptoms**: reduced motivation, emotional expression, speech and social withdrawal.
 - **Cognitive difficulties**: attention, memory and planning.
 - A **prodrome** of gradual changes (withdrawal, declining function, unusual ideas) may come first.
+D: nurs-psychosis-symptoms
 H: Causes
 - Psychosis can occur in schizophrenia, bipolar disorder, severe depression, and postpartum psychosis.
 - It can also be caused by **substances** (cannabis, especially high-potency forms; stimulants), **medicines** (such as steroids) and **physical illness** (delirium, infection, brain injury, epilepsy, autoimmune conditions).
@@ -740,6 +749,7 @@ H: Types
 - **Binge eating disorder**: recurrent binges without compensation.
 - **Avoidant restrictive food intake disorder (ARFID)**: restriction for reasons other than weight or shape (such as sensory sensitivity or fear of choking).
 - Eating disorders affect all genders, ages, ethnicities and body sizes; weight isn't the only indicator of risk.
+D: nurs-eating-disorder-types
 H: Physical risk
 - Monitor: BMI or percentage median BMI, rate of weight loss, heart rate, blood pressure (including postural changes), temperature, blood tests (electrolytes including potassium, phosphate and magnesium; glucose), ECG, muscle strength (such as the sit-up-squat-stand test).
 - **Purging** causes low potassium and arrhythmias.
@@ -798,6 +808,7 @@ H: Alcohol withdrawal
 - Severe withdrawal: **seizures** and **delirium tremens** (confusion, hallucinations, agitation, autonomic instability), a medical emergency.
 - Use a structured scale (such as CIWA-Ar) and give medicines (usually a benzodiazepine) as prescribed.
 - **Thiamine** (often parenteral) is given to prevent and treat **Wernicke's encephalopathy** (confusion, ataxia, eye movement abnormalities), which can lead to permanent memory damage (Korsakoff's syndrome).
+D: nurs-alcohol-withdrawal
 H: Opioids
 - **Overdose**: reduced consciousness, slow or shallow breathing, pinpoint pupils.
 - Give **naloxone** as per protocol and call for help; naloxone may wear off before the opioid, so monitor.
@@ -1009,6 +1020,7 @@ H: Crisis intervention principles
 - **Explore options and coping**: what has helped before, supports available.
 - **Agree a plan**: short-term actions, safety plan, follow-up.
 - Involve the person's **crisis plan** or advance statement if they have one.
+D: nurs-crisis-intervention
 H: Police and places of safety
 - Under **section 136** of the Mental Health Act, police can take a person who appears to have a mental disorder and need immediate care or control from a public place to a **place of safety** (usually a health-based place of safety, not a police cell) for assessment, for up to 24 hours (extendable in limited circumstances).
 - **Section 135** allows entry to private premises with a warrant.
@@ -1055,6 +1067,7 @@ H: Main classes
 - **Mood stabilisers** (lithium, valproate, lamotrigine): narrow therapeutic range (lithium), pregnancy risks (valproate), and rash (lamotrigine, including serious skin reactions).
 - **Anxiolytics and hypnotics** (benzodiazepines, Z-drugs): sedation, falls, dependence; short-term use only.
 - **ADHD medicines** (stimulants): appetite, sleep, heart rate and blood pressure.
+D: nurs-psych-med-classes
 H: Shared decisions and adherence
 - Discuss benefits, side effects and alternatives honestly, and respect people's views; the person is the expert in their own experience of side effects.
 - Explore reasons for stopping medicines (side effects, beliefs, stigma, practical issues).
@@ -1161,6 +1174,7 @@ H: MCA or MHA?
 - The **Mental Capacity Act** applies to **physical health** decisions for people who lack capacity (for example, treating a chest infection in someone with dementia), and to many care decisions.
 - People detained under the MHA can't be given **physical** treatment without consent just because they are detained, unless the treatment is for the mental disorder or its direct consequences; otherwise, the MCA applies if they lack capacity.
 - The interface between DoLS and the MHA is complex; seek specialist advice.
+D: nurs-mca-or-mha
 H: Supporting decisions and planning ahead
 - Use **supported decision-making**: timing, information in accessible forms, involving trusted people.
 - **Advance statements** (sometimes called advance choice documents) record preferences about future treatment and care; they aren't binding but must be considered.
@@ -1261,6 +1275,7 @@ H: De-escalation techniques
 - **One person leads** the conversation; others give space.
 - **Reduce stimulation**: quieter area, fewer people.
 - Look for and address the **cause**: pain, hunger, waiting, misunderstanding.
+D: nurs-de-escalation
 H: Restrictive interventions
 - Physical restraint, seclusion, rapid tranquillisation and mechanical restraint are a **last resort**, used only when necessary and proportionate to prevent harm, for the shortest time.
 - **Prone (face-down) restraint** should be avoided because of the risk of death; if unavoidable, it must be for the shortest possible time.
@@ -1312,6 +1327,7 @@ H: CHIME framework
 - **Identity**: rebuilding a positive sense of self beyond illness.
 - **Meaning** in life: purpose, roles and spirituality.
 - **Empowerment**: personal responsibility, control and focusing on strengths.
+D: nurs-chime
 H: Recovery-oriented practice
 - **Strengths-based** assessment and care planning, with the person's own goals.
 - **Shared decision-making** and **choice**.
@@ -1419,6 +1435,7 @@ H: Therapeutic observation and engagement
 - Observation should be **therapeutic engagement**, not just watching: talk with the person, explain why, and review the level regularly.
 - Consider dignity, privacy and gender; balance safety with the intrusiveness of observation.
 - Remember the risk of **ligatures** and other environmental hazards.
+D: nurs-observation-levels
 H: Therapeutic environment
 - Meaningful activities, therapeutic groups and one-to-one time with a named nurse.
 - **Safewards** interventions and a calm, predictable environment.

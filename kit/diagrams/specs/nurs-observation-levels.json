@@ -1,0 +1,55 @@
+{
+ "id": "nurs-observation-levels",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Inpatient mental health care",
+ "title": "Levels of therapeutic observation",
+ "caption": "Higher levels are more intrusive, so the level is the least needed for safety and is reviewed regularly. At every level observation should be engagement: talking with the person, not just watching.",
+ "alt": "Four layers from least to most intensive: general observation; intermittent checks at set intervals; within eyesight; within arm's length. Names vary locally.",
+ "description": [
+  "General observation.",
+  "Intermittent: checks at set intervals.",
+  "Within eyesight.",
+  "Within arm's length.",
+  "Observation should be therapeutic engagement, reviewed regularly, balancing safety with intrusiveness."
+ ],
+ "terms": [
+  "general",
+  "intermittent",
+  "within eyesight",
+  "within arm's length",
+  "therapeutic engagement"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "General",
+  "Intermittent",
+  "Within eyesight",
+  "Within arm's length"
+ ],
+ "arrowLabel": "more intensive, and more intrusive",
+ "items": [
+  {
+   "label": "General",
+   "detail": "knowing where the person is",
+   "colour": "good"
+  },
+  {
+   "label": "Intermittent",
+   "detail": "checks at set intervals",
+   "colour": "a1"
+  },
+  {
+   "label": "Within eyesight",
+   "detail": "continuous",
+   "colour": "a3"
+  },
+  {
+   "label": "Within arm's length",
+   "detail": "the highest level",
+   "colour": "bad"
+  }
+ ]
+}

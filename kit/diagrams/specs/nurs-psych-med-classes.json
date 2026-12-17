@@ -1,0 +1,75 @@
+{
+ "id": "nurs-psych-med-classes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Psychiatric medication",
+ "title": "Psychiatric medicines and what to monitor",
+ "caption": "Each class has its own signature risks. Knowing them tells you what to ask about, what to measure and which rare reactions to escalate at once.",
+ "alt": "Five boxes: antidepressants (nausea, sexual dysfunction, hyponatraemia; serotonin syndrome); antipsychotics (movement and metabolic effects, prolactin, QTc; neuroleptic malignant syndrome); mood stabilisers (lithium's range, valproate in pregnancy, lamotrigine rash); anxiolytics and hypnotics (sedation, falls, dependence); ADHD stimulants (appetite, sleep, heart rate, blood pressure).",
+ "description": [
+  "Antidepressants: nausea, sexual dysfunction, hyponatraemia, discontinuation symptoms; serotonin syndrome is rare but serious.",
+  "Antipsychotics: movement side effects, metabolic effects, raised prolactin, QTc prolongation; neuroleptic malignant syndrome.",
+  "Mood stabilisers: lithium's narrow range, valproate's pregnancy risks, lamotrigine rash.",
+  "Anxiolytics and hypnotics: sedation, falls, dependence; short-term use only.",
+  "ADHD stimulants: appetite, sleep, heart rate and blood pressure."
+ ],
+ "terms": [
+  "Antidepressants",
+  "hyponatraemia",
+  "serotonin syndrome",
+  "Antipsychotics",
+  "metabolic",
+  "prolactin",
+  "QTc",
+  "neuroleptic malignant syndrome",
+  "Mood stabilisers",
+  "valproate",
+  "lamotrigine",
+  "Anxiolytics",
+  "dependence",
+  "ADHD"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Antidepressants",
+   "col": 0,
+   "row": 0,
+   "note": "nausea, sexual dysfunction, hyponatraemia; serotonin syndrome",
+   "colour": "a1"
+  },
+  {
+   "label": "Antipsychotics",
+   "col": 1,
+   "row": 0,
+   "note": "movement, metabolic, prolactin, QTc; NMS",
+   "colour": "a3"
+  },
+  {
+   "label": "Mood stabilisers",
+   "col": 2,
+   "row": 0,
+   "note": "lithium's range; valproate in pregnancy; lamotrigine rash",
+   "colour": "a5"
+  },
+  {
+   "label": "Anxiolytics and hypnotics",
+   "col": 0,
+   "row": 1,
+   "note": "sedation, falls, dependence: short-term only",
+   "colour": "a4"
+  },
+  {
+   "label": "ADHD stimulants",
+   "col": 1,
+   "row": 1,
+   "note": "appetite, sleep, heart rate, blood pressure",
+   "colour": "a2",
+   "cs": 2
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "nurs-rogers-core-conditions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Therapeutic relationships",
+ "title": "Rogers' core conditions",
+ "caption": "Rogers argued that these three conditions, offered consistently, are what make a relationship therapeutic. They are attitudes shown in behaviour, not techniques.",
+ "alt": "Three boxes: empathy, understanding the person's experience from their perspective and communicating it; congruence, being genuine; unconditional positive regard, accepting the person without judgement.",
+ "description": [
+  "Empathy: understanding the person's experience from their perspective and communicating that understanding.",
+  "Congruence (genuineness): being authentic, not hiding behind a professional façade.",
+  "Unconditional positive regard: accepting the person without judgement."
+ ],
+ "terms": [
+  "Empathy",
+  "Congruence",
+  "genuineness",
+  "Unconditional positive regard",
+  "without judgement"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 116,
+ "expect": [
+  "Empathy",
+  "Congruence",
+  "Unconditional positive regard"
+ ],
+ "blocks": [
+  {
+   "label": "Empathy",
+   "col": 0,
+   "row": 0,
+   "note": "understand their experience from their perspective, and show it",
+   "colour": "a1"
+  },
+  {
+   "label": "Congruence",
+   "col": 1,
+   "row": 0,
+   "note": "genuine; no professional façade",
+   "colour": "a5"
+  },
+  {
+   "label": "Unconditional positive regard",
+   "col": 2,
+   "row": 0,
+   "note": "accept the person without judgement",
+   "colour": "a4"
+  }
+ ]
+}

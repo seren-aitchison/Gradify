@@ -1,0 +1,53 @@
+{
+ "id": "nurs-alcohol-withdrawal",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Substance misuse",
+ "title": "Alcohol withdrawal",
+ "caption": "Withdrawal can kill. Severe withdrawal needs medical treatment, and thiamine is given because Wernicke's encephalopathy can leave permanent memory damage.",
+ "alt": "A chain from the last drink: withdrawal usually begins 6 to 24 hours later with tremor, sweating, anxiety, nausea and tachycardia; severe withdrawal brings seizures and delirium tremens; it is managed with a structured scale such as CIWA-Ar and prescribed benzodiazepines; thiamine prevents and treats Wernicke's encephalopathy.",
+ "description": [
+  "Withdrawal usually begins 6–24 hours after the last drink: tremor, sweating, anxiety, nausea, tachycardia.",
+  "Severe withdrawal: seizures and delirium tremens (confusion, hallucinations, agitation, autonomic instability), a medical emergency.",
+  "Use a structured scale such as CIWA-Ar and give medicines, usually a benzodiazepine, as prescribed.",
+  "Thiamine prevents and treats Wernicke's encephalopathy, which can lead to Korsakoff's syndrome."
+ ],
+ "terms": [
+  "6–24 hours",
+  "tremor",
+  "seizures",
+  "delirium tremens",
+  "CIWA-Ar",
+  "benzodiazepine",
+  "Thiamine",
+  "Wernicke's encephalopathy",
+  "Korsakoff's syndrome"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Last drink",
+  "6–24 hours",
+  "Severe",
+  "Manage"
+ ],
+ "steps": [
+  {
+   "label": "Last drink",
+   "note": ""
+  },
+  {
+   "label": "6–24 hours",
+   "note": "tremor, sweating, anxiety, nausea, tachycardia"
+  },
+  {
+   "label": "Severe",
+   "note": "seizures; delirium tremens: an emergency"
+  },
+  {
+   "label": "Manage",
+   "note": "CIWA-Ar scale; benzodiazepine as prescribed"
+  }
+ ],
+ "end": "Thiamine: prevents Wernicke's encephalopathy (and Korsakoff's syndrome)"
+}

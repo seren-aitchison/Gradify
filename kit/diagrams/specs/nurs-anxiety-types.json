@@ -1,0 +1,69 @@
+{
+ "id": "nurs-anxiety-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Anxiety disorders",
+ "title": "Types of anxiety disorder",
+ "caption": "The core of each is the same, fear or worry out of proportion that disrupts life; what differs is what triggers it and its shape.",
+ "alt": "Five boxes: generalised anxiety disorder (persistent worry about many things); panic disorder (unexpected panic attacks and fear of more); social anxiety disorder (fear of being judged); specific phobias (particular objects or situations); health anxiety (worry about serious illness).",
+ "description": [
+  "Generalised anxiety disorder: persistent, excessive worry about many things, with restlessness, tension, poor sleep and concentration.",
+  "Panic disorder: recurrent, unexpected panic attacks and worry about further attacks; may lead to agoraphobia.",
+  "Social anxiety disorder: intense fear of social situations and being judged.",
+  "Specific phobias: intense fear of particular objects or situations.",
+  "Health anxiety: persistent worry about having a serious illness."
+ ],
+ "terms": [
+  "Generalised anxiety disorder",
+  "GAD",
+  "Panic disorder",
+  "panic attacks",
+  "agoraphobia",
+  "Social anxiety disorder",
+  "Specific phobias",
+  "Health anxiety"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Generalised anxiety",
+   "col": 0,
+   "row": 0,
+   "note": "persistent worry about many things",
+   "colour": "a1"
+  },
+  {
+   "label": "Panic disorder",
+   "col": 1,
+   "row": 0,
+   "note": "unexpected attacks; fear of more; may lead to agoraphobia",
+   "colour": "a3"
+  },
+  {
+   "label": "Social anxiety",
+   "col": 2,
+   "row": 0,
+   "note": "fear of social situations and judgement",
+   "colour": "a5"
+  },
+  {
+   "label": "Specific phobias",
+   "col": 0,
+   "row": 1,
+   "note": "particular objects or situations",
+   "colour": "a4"
+  },
+  {
+   "label": "Health anxiety",
+   "col": 1,
+   "row": 1,
+   "note": "worry about having a serious illness",
+   "colour": "a2",
+   "cs": 2
+  }
+ ]
+}

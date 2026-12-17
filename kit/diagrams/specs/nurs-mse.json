@@ -1,0 +1,104 @@
+{
+ "id": "nurs-mse",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Mental state examination",
+ "title": "The mental state examination",
+ "caption": "The MSE is a snapshot of what you observe and what the person tells you now, recorded in their own words where possible. It sits alongside the history; it doesn't replace it.",
+ "alt": "Nine boxes: appearance and behaviour; speech; mood and affect; thought form; thought content; perception; cognition; insight; judgement.",
+ "description": [
+  "Appearance and behaviour: self-care, eye contact, posture, movements, agitation, rapport.",
+  "Speech: rate, volume, tone, quantity.",
+  "Mood (the sustained emotional state, subjective and objective) and affect (the observed expression: flat, blunted, labile, incongruent).",
+  "Thought form: the flow of ideas, such as flight of ideas or thought block.",
+  "Thought content: preoccupations, obsessions, delusions, thoughts of harm.",
+  "Perception: hallucinations and illusions.",
+  "Cognition: orientation, attention, memory.",
+  "Insight: understanding of their difficulties and need for help.",
+  "Judgement, where relevant."
+ ],
+ "terms": [
+  "Appearance and behaviour",
+  "Speech",
+  "Mood",
+  "affect",
+  "Thought form",
+  "Thought content",
+  "delusions",
+  "Perception",
+  "hallucinations",
+  "Cognition",
+  "Insight",
+  "Judgement"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Appearance and behaviour",
+   "col": 0,
+   "row": 0,
+   "note": "self-care, eye contact, agitation, rapport",
+   "colour": "a1"
+  },
+  {
+   "label": "Speech",
+   "col": 1,
+   "row": 0,
+   "note": "rate, volume, tone, quantity",
+   "colour": "a1"
+  },
+  {
+   "label": "Mood and affect",
+   "col": 2,
+   "row": 0,
+   "note": "mood: sustained state; affect: observed expression",
+   "colour": "a5"
+  },
+  {
+   "label": "Thought form",
+   "col": 0,
+   "row": 1,
+   "note": "flight of ideas, thought block",
+   "colour": "a4"
+  },
+  {
+   "label": "Thought content",
+   "col": 1,
+   "row": 1,
+   "note": "obsessions, delusions, thoughts of harm",
+   "colour": "a4"
+  },
+  {
+   "label": "Perception",
+   "col": 2,
+   "row": 1,
+   "note": "hallucinations, illusions",
+   "colour": "a4"
+  },
+  {
+   "label": "Cognition",
+   "col": 0,
+   "row": 2,
+   "note": "orientation, attention, memory",
+   "colour": "a3"
+  },
+  {
+   "label": "Insight",
+   "col": 1,
+   "row": 2,
+   "note": "understanding of difficulties and need for help",
+   "colour": "a3"
+  },
+  {
+   "label": "Judgement",
+   "col": 2,
+   "row": 2,
+   "note": "where relevant",
+   "colour": "a3"
+  }
+ ]
+}

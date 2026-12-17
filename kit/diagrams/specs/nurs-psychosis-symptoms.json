@@ -1,0 +1,59 @@
+{
+ "id": "nurs-psychosis-symptoms",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Psychosis",
+ "title": "Symptoms of psychosis",
+ "caption": "Positive symptoms are added experiences, negative symptoms are things taken away. Negative and cognitive symptoms are less obvious but often affect daily life the most.",
+ "alt": "Three boxes: positive symptoms (hallucinations, delusions, disorganised thinking and speech); negative symptoms (reduced motivation, expression and speech, social withdrawal); cognitive difficulties (attention, memory, planning).",
+ "description": [
+  "Positive symptoms: hallucinations (often voices), delusions, disorganised thinking and speech, unusual behaviour.",
+  "Negative symptoms: reduced motivation, emotional expression and speech, social withdrawal.",
+  "Cognitive difficulties: attention, memory and planning.",
+  "A prodrome of gradual changes may come first."
+ ],
+ "terms": [
+  "Positive symptoms",
+  "hallucinations",
+  "delusions",
+  "disorganised thinking",
+  "Negative symptoms",
+  "motivation",
+  "social withdrawal",
+  "Cognitive difficulties",
+  "prodrome"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "expect": [
+  "Positive",
+  "Negative",
+  "Cognitive"
+ ],
+ "blocks": [
+  {
+   "label": "Positive",
+   "col": 0,
+   "row": 0,
+   "note": "added: hallucinations, delusions, disorganised thinking and speech",
+   "colour": "a3"
+  },
+  {
+   "label": "Negative",
+   "col": 1,
+   "row": 0,
+   "note": "taken away: motivation, expression, speech; social withdrawal",
+   "colour": "a1"
+  },
+  {
+   "label": "Cognitive",
+   "col": 2,
+   "row": 0,
+   "note": "attention, memory, planning",
+   "colour": "a5"
+  }
+ ]
+}

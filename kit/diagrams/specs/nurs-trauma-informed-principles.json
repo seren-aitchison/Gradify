@@ -1,0 +1,62 @@
+{
+ "id": "nurs-trauma-informed-principles",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Trauma-informed care",
+ "title": "Principles of trauma-informed care",
+ "caption": "Trauma-informed care assumes that anyone may have experienced trauma, and organises care so it doesn't repeat the loss of safety, trust and control that trauma involves.",
+ "alt": "Trauma-informed care in the centre with six principles around it: safety; trustworthiness and transparency; choice; collaboration; empowerment; and cultural, historical and gender considerations.",
+ "description": [
+  "Safety: physical and emotional.",
+  "Trustworthiness and transparency: clear, consistent, honest communication.",
+  "Choice: options and control wherever possible.",
+  "Collaboration: working with the person, not doing to them.",
+  "Empowerment: recognising strengths and building skills.",
+  "Cultural, historical and gender considerations."
+ ],
+ "terms": [
+  "Safety",
+  "Trustworthiness and transparency",
+  "Choice",
+  "Collaboration",
+  "Empowerment",
+  "Cultural, historical and gender considerations"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Trauma-informed care",
+  "note": "avoid re-traumatising"
+ },
+ "arms": [
+  {
+   "label": "Safety",
+   "note": "physical and emotional",
+   "dir": 0
+  },
+  {
+   "label": "Trust and transparency",
+   "dir": 60
+  },
+  {
+   "label": "Choice",
+   "note": "options and control",
+   "dir": 120
+  },
+  {
+   "label": "Collaboration",
+   "note": "with, not to",
+   "dir": 180
+  },
+  {
+   "label": "Empowerment",
+   "note": "build on strengths",
+   "dir": 240
+  },
+  {
+   "label": "Culture, history, gender",
+   "dir": 300
+  }
+ ]
+}

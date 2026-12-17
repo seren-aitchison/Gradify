@@ -1,0 +1,52 @@
+{
+ "id": "nurs-ocd-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "OCD",
+ "title": "How OCD keeps itself going",
+ "caption": "The compulsion brings relief, but only briefly, and the relief teaches the brain that the compulsion was needed. Reassurance-seeking works the same way, which is why ERP aims to break the loop.",
+ "alt": "A cycle of four stages: an obsession, which raises anxiety, which drives a compulsion, which brings brief relief; the obsession then returns stronger.",
+ "description": [
+  "Obsession.",
+  "Anxiety.",
+  "Compulsion.",
+  "Brief relief, which reinforces the cycle: the obsession returns stronger.",
+  "Reassurance-seeking works in the same way."
+ ],
+ "terms": [
+  "obsession",
+  "anxiety",
+  "compulsion",
+  "relief",
+  "returns stronger",
+  "Reassurance-seeking"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "relief reinforces the cycle",
+ "expect": [
+  "Obsession",
+  "Anxiety",
+  "Compulsion",
+  "Relief"
+ ],
+ "steps": [
+  {
+   "label": "Obsession",
+   "note": "an intrusive thought or urge"
+  },
+  {
+   "label": "Anxiety",
+   "note": "rises"
+  },
+  {
+   "label": "Compulsion",
+   "note": "or reassurance-seeking"
+  },
+  {
+   "label": "Relief",
+   "note": "brief; the obsession returns stronger"
+  }
+ ]
+}

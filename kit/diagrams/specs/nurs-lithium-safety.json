@@ -1,0 +1,59 @@
+{
+ "id": "nurs-lithium-safety",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Bipolar disorder",
+ "title": "Lithium: a narrow therapeutic range",
+ "caption": "Small changes push lithium from effective to toxic. Dehydration and common medicines raise the level, so the person needs to know the warning signs as well as the staff do.",
+ "alt": "Three boxes. Monitoring: serum level about 12 hours after the last dose, kidney and thyroid function, weight and calcium. Levels rise with dehydration, vomiting, diarrhoea, NSAIDs, ACE inhibitors and diuretics. Toxicity: coarse tremor, diarrhoea and vomiting, unsteadiness, slurred speech, confusion, drowsiness, seizures: escalate urgently.",
+ "description": [
+  "Monitoring: serum lithium usually 12 hours after the last dose, with kidney and thyroid function, weight and calcium.",
+  "Raised levels with dehydration, vomiting, diarrhoea and interacting medicines such as NSAIDs, ACE inhibitors and diuretics.",
+  "Toxicity: coarse tremor, diarrhoea and vomiting, unsteadiness, slurred speech, confusion, drowsiness and seizures. Escalate urgently."
+ ],
+ "terms": [
+  "narrow therapeutic range",
+  "12 hours",
+  "kidney and thyroid function",
+  "dehydration",
+  "NSAIDs",
+  "ACE inhibitors",
+  "diuretics",
+  "Toxicity",
+  "coarse tremor",
+  "slurred speech"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Monitor",
+  "What raises the level",
+  "Toxicity"
+ ],
+ "blocks": [
+  {
+   "label": "Monitor",
+   "col": 0,
+   "row": 0,
+   "note": "level 12 hours after the last dose; kidneys, thyroid, weight, calcium",
+   "colour": "a1"
+  },
+  {
+   "label": "What raises the level",
+   "col": 1,
+   "row": 0,
+   "note": "dehydration, vomiting, diarrhoea; NSAIDs, ACE inhibitors, diuretics",
+   "colour": "a3"
+  },
+  {
+   "label": "Toxicity",
+   "col": 2,
+   "row": 0,
+   "note": "coarse tremor, D&V, unsteady, slurred speech, confusion, seizures: escalate",
+   "colour": "bad"
+  }
+ ]
+}

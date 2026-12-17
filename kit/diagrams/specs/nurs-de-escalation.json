@@ -1,0 +1,93 @@
+{
+ "id": "nurs-de-escalation",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "De-escalation",
+ "title": "De-escalation techniques",
+ "caption": "De-escalation comes first, every time; restrictive interventions are a last resort, used only when necessary and proportionate, for the shortest time, and always followed by a debrief.",
+ "alt": "Seven boxes: stay calm; give space; listen and acknowledge; offer choices; one person leads; reduce stimulation; address the cause. An eighth box notes that restrictive interventions are a last resort.",
+ "description": [
+  "Stay calm: slow, low voice, relaxed posture, open hands.",
+  "Give space: respect personal space, avoid blocking exits, stand at an angle.",
+  "Listen and acknowledge.",
+  "Offer choices and solutions; be honest about what is possible.",
+  "One person leads the conversation.",
+  "Reduce stimulation: a quieter area, fewer people.",
+  "Look for and address the cause: pain, hunger, waiting, misunderstanding.",
+  "Restrictive interventions are a last resort; avoid prone restraint."
+ ],
+ "terms": [
+  "Stay calm",
+  "Give space",
+  "Listen and acknowledge",
+  "Offer choices",
+  "One person leads",
+  "Reduce stimulation",
+  "cause",
+  "last resort",
+  "Prone"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Stay calm",
+   "col": 0,
+   "row": 0,
+   "note": "low voice, open hands",
+   "colour": "a1"
+  },
+  {
+   "label": "Give space",
+   "col": 1,
+   "row": 0,
+   "note": "don't block exits; stand at an angle",
+   "colour": "a1"
+  },
+  {
+   "label": "Listen and acknowledge",
+   "col": 2,
+   "row": 0,
+   "note": "\"I can see you're frustrated\"",
+   "colour": "a5"
+  },
+  {
+   "label": "Offer choices",
+   "col": 3,
+   "row": 0,
+   "note": "be honest about what's possible",
+   "colour": "a5"
+  },
+  {
+   "label": "One person leads",
+   "col": 0,
+   "row": 1,
+   "note": "others give space",
+   "colour": "a4"
+  },
+  {
+   "label": "Reduce stimulation",
+   "col": 1,
+   "row": 1,
+   "note": "quieter area, fewer people",
+   "colour": "a4"
+  },
+  {
+   "label": "Address the cause",
+   "col": 2,
+   "row": 1,
+   "note": "pain, hunger, waiting",
+   "colour": "a4"
+  },
+  {
+   "label": "Last resort only",
+   "col": 3,
+   "row": 1,
+   "note": "restrictive interventions; never prone if avoidable",
+   "colour": "bad"
+  }
+ ]
+}

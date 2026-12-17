@@ -122366,5 +122366,961 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "nurs-alcohol-withdrawal": {
+  "title": "Alcohol withdrawal",
+  "caption": "Withdrawal can kill. Severe withdrawal needs medical treatment, and thiamine is given because Wernicke's encephalopathy can leave permanent memory damage.",
+  "alt": "A chain from the last drink: withdrawal usually begins 6 to 24 hours later with tremor, sweating, anxiety, nausea and tachycardia; severe withdrawal brings seizures and delirium tremens; it is managed with a structured scale such as CIWA-Ar and prescribed benzodiazepines; thiamine prevents and treats Wernicke's encephalopathy.",
+  "description": [
+   "Withdrawal usually begins 6–24 hours after the last drink: tremor, sweating, anxiety, nausea, tachycardia.",
+   "Severe withdrawal: seizures and delirium tremens (confusion, hallucinations, agitation, autonomic instability), a medical emergency.",
+   "Use a structured scale such as CIWA-Ar and give medicines, usually a benzodiazepine, as prescribed.",
+   "Thiamine prevents and treats Wernicke's encephalopathy, which can lead to Korsakoff's syndrome."
+  ],
+  "course": "nursing",
+  "lesson": "Substance misuse",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Substance misuse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Last drink → 6–24 hours → Severe → Manage"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-anxiety-types": {
+  "title": "Types of anxiety disorder",
+  "caption": "The core of each is the same, fear or worry out of proportion that disrupts life; what differs is what triggers it and its shape.",
+  "alt": "Five boxes: generalised anxiety disorder (persistent worry about many things); panic disorder (unexpected panic attacks and fear of more); social anxiety disorder (fear of being judged); specific phobias (particular objects or situations); health anxiety (worry about serious illness).",
+  "description": [
+   "Generalised anxiety disorder: persistent, excessive worry about many things, with restlessness, tension, poor sleep and concentration.",
+   "Panic disorder: recurrent, unexpected panic attacks and worry about further attacks; may lead to agoraphobia.",
+   "Social anxiety disorder: intense fear of social situations and being judged.",
+   "Specific phobias: intense fear of particular objects or situations.",
+   "Health anxiety: persistent worry about having a serious illness."
+  ],
+  "course": "nursing",
+  "lesson": "Anxiety disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Anxiety disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-chime": {
+  "title": "CHIME: what personal recovery involves",
+  "caption": "Personal recovery is living a satisfying, hopeful life with or without symptoms. CHIME names the processes people describe; services support them rather than define them.",
+  "alt": "Personal recovery in the centre with five processes around it: connectedness, hope, identity, meaning and empowerment.",
+  "description": [
+   "Connectedness: relationships and community.",
+   "Hope and optimism about the future.",
+   "Identity: rebuilding a positive sense of self beyond illness.",
+   "Meaning in life: purpose, roles and spirituality.",
+   "Empowerment: personal responsibility, control and strengths."
+  ],
+  "course": "nursing",
+  "lesson": "Recovery-oriented practice",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Recovery-oriented practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Connectedness, Hope, Identity, Meaning, Empowerment"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-crisis-intervention": {
+  "title": "Crisis intervention",
+  "caption": "Safety comes first, but listening comes before problem-solving: a person who feels heard is more able to look at options and agree a plan.",
+  "alt": "A chain of five steps: safety first; listen and stabilise; understand the crisis and why now; explore options and coping; agree a plan with a safety plan and follow-up. Use the person's own crisis plan if they have one.",
+  "description": [
+   "Safety first: assess immediate risks to the person and others.",
+   "Listen and stabilise: a calm, non-judgemental presence.",
+   "Understand the crisis: what has happened and why now.",
+   "Explore options and coping: what has helped before, what support is available.",
+   "Agree a plan: short-term actions, a safety plan, follow-up.",
+   "Involve the person's crisis plan or advance statement if they have one."
+  ],
+  "course": "nursing",
+  "lesson": "Crisis intervention",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Crisis intervention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Safety first → Listen and stabilise → Understand → Explore options → Agree a plan"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-de-escalation": {
+  "title": "De-escalation techniques",
+  "caption": "De-escalation comes first, every time; restrictive interventions are a last resort, used only when necessary and proportionate, for the shortest time, and always followed by a debrief.",
+  "alt": "Seven boxes: stay calm; give space; listen and acknowledge; offer choices; one person leads; reduce stimulation; address the cause. An eighth box notes that restrictive interventions are a last resort.",
+  "description": [
+   "Stay calm: slow, low voice, relaxed posture, open hands.",
+   "Give space: respect personal space, avoid blocking exits, stand at an angle.",
+   "Listen and acknowledge.",
+   "Offer choices and solutions; be honest about what is possible.",
+   "One person leads the conversation.",
+   "Reduce stimulation: a quieter area, fewer people.",
+   "Look for and address the cause: pain, hunger, waiting, misunderstanding.",
+   "Restrictive interventions are a last resort; avoid prone restraint."
+  ],
+  "course": "nursing",
+  "lesson": "De-escalation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: De-escalation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-eating-disorder-types": {
+  "title": "Types of eating disorder",
+  "caption": "They differ in the pattern of eating and in what drives it. Weight isn't the only measure of risk: people with bulimia are often at normal weight but at risk from purging.",
+  "alt": "Four boxes: anorexia nervosa (restriction, low weight, fear of weight gain); bulimia nervosa (binges with compensatory behaviours, often at normal weight); binge eating disorder (binges without compensation); ARFID (restriction for reasons other than weight or shape).",
+  "description": [
+   "Anorexia nervosa: restriction leading to low weight, intense fear of weight gain, disturbed body image.",
+   "Bulimia nervosa: recurrent binge eating with compensatory behaviours, often at normal weight.",
+   "Binge eating disorder: recurrent binges without compensation.",
+   "ARFID: restriction for reasons other than weight or shape.",
+   "Weight isn't the only indicator of risk; purging causes low potassium and arrhythmias."
+  ],
+  "course": "nursing",
+  "lesson": "Eating disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Eating disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "ARFID, Anorexia nervosa, Binge eating disorder, Bulimia nervosa"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-lithium-safety": {
+  "title": "Lithium: a narrow therapeutic range",
+  "caption": "Small changes push lithium from effective to toxic. Dehydration and common medicines raise the level, so the person needs to know the warning signs as well as the staff do.",
+  "alt": "Three boxes. Monitoring: serum level about 12 hours after the last dose, kidney and thyroid function, weight and calcium. Levels rise with dehydration, vomiting, diarrhoea, NSAIDs, ACE inhibitors and diuretics. Toxicity: coarse tremor, diarrhoea and vomiting, unsteadiness, slurred speech, confusion, drowsiness, seizures: escalate urgently.",
+  "description": [
+   "Monitoring: serum lithium usually 12 hours after the last dose, with kidney and thyroid function, weight and calcium.",
+   "Raised levels with dehydration, vomiting, diarrhoea and interacting medicines such as NSAIDs, ACE inhibitors and diuretics.",
+   "Toxicity: coarse tremor, diarrhoea and vomiting, unsteadiness, slurred speech, confusion, drowsiness and seizures. Escalate urgently."
+  ],
+  "course": "nursing",
+  "lesson": "Bipolar disorder",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Bipolar disorder"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Monitor, Toxicity, What raises the level"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mca-or-mha": {
+  "title": "Mental Capacity Act or Mental Health Act?",
+  "caption": "Detention under the MHA authorises treatment for the mental disorder, not everything. A detained person's physical treatment still needs their consent, or the MCA if they lack capacity, unless it treats the disorder or its direct consequences.",
+  "alt": "A decision. Is this assessment or treatment of mental disorder, or its direct consequences? If not, it is a physical health or care decision: the person's consent, or the MCA if they lack capacity. If so, does the person need detention in hospital and meet the MHA criteria? If yes, the MHA applies, with or without capacity; if no, the MHA does not: seek consent, or use the MCA if they lack capacity.",
+  "description": [
+   "The Mental Health Act is used for assessing or treating mental disorder in hospital when a person, with or without capacity, needs detention and the criteria are met.",
+   "The Mental Capacity Act applies to physical health decisions for people who lack capacity, such as treating a chest infection in someone with dementia.",
+   "Detention doesn't authorise physical treatment without consent unless it is for the mental disorder or its direct consequences."
+  ],
+  "course": "nursing",
+  "lesson": "Mental Capacity Act",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Mental Capacity Act"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-mse": {
+  "title": "The mental state examination",
+  "caption": "The MSE is a snapshot of what you observe and what the person tells you now, recorded in their own words where possible. It sits alongside the history; it doesn't replace it.",
+  "alt": "Nine boxes: appearance and behaviour; speech; mood and affect; thought form; thought content; perception; cognition; insight; judgement.",
+  "description": [
+   "Appearance and behaviour: self-care, eye contact, posture, movements, agitation, rapport.",
+   "Speech: rate, volume, tone, quantity.",
+   "Mood (the sustained emotional state, subjective and objective) and affect (the observed expression: flat, blunted, labile, incongruent).",
+   "Thought form: the flow of ideas, such as flight of ideas or thought block.",
+   "Thought content: preoccupations, obsessions, delusions, thoughts of harm.",
+   "Perception: hallucinations and illusions.",
+   "Cognition: orientation, attention, memory.",
+   "Insight: understanding of their difficulties and need for help.",
+   "Judgement, where relevant."
+  ],
+  "course": "nursing",
+  "lesson": "Mental state examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Mental state examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-observation-levels": {
+  "title": "Levels of therapeutic observation",
+  "caption": "Higher levels are more intrusive, so the level is the least needed for safety and is reviewed regularly. At every level observation should be engagement: talking with the person, not just watching.",
+  "alt": "Four layers from least to most intensive: general observation; intermittent checks at set intervals; within eyesight; within arm's length. Names vary locally.",
+  "description": [
+   "General observation.",
+   "Intermittent: checks at set intervals.",
+   "Within eyesight.",
+   "Within arm's length.",
+   "Observation should be therapeutic engagement, reviewed regularly, balancing safety with intrusiveness."
+  ],
+  "course": "nursing",
+  "lesson": "Inpatient mental health care",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Inpatient mental health care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "General > Intermittent > Within eyesight > Within arm's length"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ocd-cycle": {
+  "title": "How OCD keeps itself going",
+  "caption": "The compulsion brings relief, but only briefly, and the relief teaches the brain that the compulsion was needed. Reassurance-seeking works the same way, which is why ERP aims to break the loop.",
+  "alt": "A cycle of four stages: an obsession, which raises anxiety, which drives a compulsion, which brings brief relief; the obsession then returns stronger.",
+  "description": [
+   "Obsession.",
+   "Anxiety.",
+   "Compulsion.",
+   "Brief relief, which reinforces the cycle: the obsession returns stronger.",
+   "Reassurance-seeking works in the same way."
+  ],
+  "course": "nursing",
+  "lesson": "OCD",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: OCD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Obsession → Anxiety → Compulsion → Relief"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Relief → Obsession"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-peplau-phases": {
+  "title": "Peplau's phases of the nurse–person relationship",
+  "caption": "Peplau saw nursing itself as an interpersonal process. The relationship has a beginning, a middle and a planned end, and the end is part of the therapy, not an afterthought.",
+  "alt": "A chain of three phases: orientation (getting to know each other, building trust); working (identifying and using resources to address problems); resolution (ending, with growing independence).",
+  "description": [
+   "Orientation: getting to know each other and building trust.",
+   "Working: identification and exploitation of resources to address problems.",
+   "Resolution: ending, with growing independence.",
+   "Nurses take roles such as stranger, resource person, teacher, counsellor, surrogate and leader."
+  ],
+  "course": "nursing",
+  "lesson": "Therapeutic relationships",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Therapeutic relationships"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Orientation → Working → Resolution"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-psych-med-classes": {
+  "title": "Psychiatric medicines and what to monitor",
+  "caption": "Each class has its own signature risks. Knowing them tells you what to ask about, what to measure and which rare reactions to escalate at once.",
+  "alt": "Five boxes: antidepressants (nausea, sexual dysfunction, hyponatraemia; serotonin syndrome); antipsychotics (movement and metabolic effects, prolactin, QTc; neuroleptic malignant syndrome); mood stabilisers (lithium's range, valproate in pregnancy, lamotrigine rash); anxiolytics and hypnotics (sedation, falls, dependence); ADHD stimulants (appetite, sleep, heart rate, blood pressure).",
+  "description": [
+   "Antidepressants: nausea, sexual dysfunction, hyponatraemia, discontinuation symptoms; serotonin syndrome is rare but serious.",
+   "Antipsychotics: movement side effects, metabolic effects, raised prolactin, QTc prolongation; neuroleptic malignant syndrome.",
+   "Mood stabilisers: lithium's narrow range, valproate's pregnancy risks, lamotrigine rash.",
+   "Anxiolytics and hypnotics: sedation, falls, dependence; short-term use only.",
+   "ADHD stimulants: appetite, sleep, heart rate and blood pressure."
+  ],
+  "course": "nursing",
+  "lesson": "Psychiatric medication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Psychiatric medication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-psychosis-symptoms": {
+  "title": "Symptoms of psychosis",
+  "caption": "Positive symptoms are added experiences, negative symptoms are things taken away. Negative and cognitive symptoms are less obvious but often affect daily life the most.",
+  "alt": "Three boxes: positive symptoms (hallucinations, delusions, disorganised thinking and speech); negative symptoms (reduced motivation, expression and speech, social withdrawal); cognitive difficulties (attention, memory, planning).",
+  "description": [
+   "Positive symptoms: hallucinations (often voices), delusions, disorganised thinking and speech, unusual behaviour.",
+   "Negative symptoms: reduced motivation, emotional expression and speech, social withdrawal.",
+   "Cognitive difficulties: attention, memory and planning.",
+   "A prodrome of gradual changes may come first."
+  ],
+  "course": "nursing",
+  "lesson": "Psychosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Psychosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Cognitive, Negative, Positive"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ptsd-clusters": {
+  "title": "PTSD: four symptom clusters",
+  "caption": "Each cluster is the mind continuing to respond as if the trauma were still happening. Complex PTSD adds problems with emotional regulation, self-identity and relationships.",
+  "alt": "Four boxes: re-experiencing (flashbacks, nightmares); avoidance (of reminders); hyperarousal (hypervigilance, startle, poor sleep); negative changes in mood and thinking (guilt, shame, numbing).",
+  "description": [
+   "Re-experiencing: flashbacks, nightmares and intrusive memories.",
+   "Avoidance of reminders, places, people or thoughts.",
+   "Hyperarousal: hypervigilance, exaggerated startle, irritability, poor sleep and concentration.",
+   "Negative changes in mood and thinking: guilt, shame, detachment, emotional numbing.",
+   "Complex PTSD adds difficulties in emotional regulation, self-identity and relationships."
+  ],
+  "course": "nursing",
+  "lesson": "PTSD",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: PTSD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Avoidance, Hyperarousal, Mood and thinking, Re-experiencing"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rogers-core-conditions": {
+  "title": "Rogers' core conditions",
+  "caption": "Rogers argued that these three conditions, offered consistently, are what make a relationship therapeutic. They are attitudes shown in behaviour, not techniques.",
+  "alt": "Three boxes: empathy, understanding the person's experience from their perspective and communicating it; congruence, being genuine; unconditional positive regard, accepting the person without judgement.",
+  "description": [
+   "Empathy: understanding the person's experience from their perspective and communicating that understanding.",
+   "Congruence (genuineness): being authentic, not hiding behind a professional façade.",
+   "Unconditional positive regard: accepting the person without judgement."
+  ],
+  "course": "nursing",
+  "lesson": "Therapeutic relationships",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Therapeutic relationships"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Congruence, Empathy, Unconditional positive regard"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-trauma-informed-principles": {
+  "title": "Principles of trauma-informed care",
+  "caption": "Trauma-informed care assumes that anyone may have experienced trauma, and organises care so it doesn't repeat the loss of safety, trust and control that trauma involves.",
+  "alt": "Trauma-informed care in the centre with six principles around it: safety; trustworthiness and transparency; choice; collaboration; empowerment; and cultural, historical and gender considerations.",
+  "description": [
+   "Safety: physical and emotional.",
+   "Trustworthiness and transparency: clear, consistent, honest communication.",
+   "Choice: options and control wherever possible.",
+   "Collaboration: working with the person, not doing to them.",
+   "Empowerment: recognising strengths and building skills.",
+   "Cultural, historical and gender considerations."
+  ],
+  "course": "nursing",
+  "lesson": "Trauma-informed care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Trauma-informed care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Safety, Trust and transparency, Choice, Collaboration, Empowerment, Culture, history, gender"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

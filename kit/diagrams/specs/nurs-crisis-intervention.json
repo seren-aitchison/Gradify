@@ -1,0 +1,58 @@
+{
+ "id": "nurs-crisis-intervention",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Crisis intervention",
+ "title": "Crisis intervention",
+ "caption": "Safety comes first, but listening comes before problem-solving: a person who feels heard is more able to look at options and agree a plan.",
+ "alt": "A chain of five steps: safety first; listen and stabilise; understand the crisis and why now; explore options and coping; agree a plan with a safety plan and follow-up. Use the person's own crisis plan if they have one.",
+ "description": [
+  "Safety first: assess immediate risks to the person and others.",
+  "Listen and stabilise: a calm, non-judgemental presence.",
+  "Understand the crisis: what has happened and why now.",
+  "Explore options and coping: what has helped before, what support is available.",
+  "Agree a plan: short-term actions, a safety plan, follow-up.",
+  "Involve the person's crisis plan or advance statement if they have one."
+ ],
+ "terms": [
+  "Safety first",
+  "Listen and stabilise",
+  "Understand the crisis",
+  "why now",
+  "Explore options and coping",
+  "Agree a plan",
+  "safety plan",
+  "crisis plan"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Safety first",
+  "Listen and stabilise",
+  "Understand",
+  "Explore options",
+  "Agree a plan"
+ ],
+ "steps": [
+  {
+   "label": "Safety first",
+   "note": "immediate risks to them and others"
+  },
+  {
+   "label": "Listen and stabilise",
+   "note": "calm, non-judgemental"
+  },
+  {
+   "label": "Understand",
+   "note": "what happened, and why now"
+  },
+  {
+   "label": "Explore options",
+   "note": "what has helped before"
+  },
+  {
+   "label": "Agree a plan",
+   "note": "short-term actions, safety plan, follow-up"
+  }
+ ]
+}

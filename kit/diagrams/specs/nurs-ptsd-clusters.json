@@ -1,0 +1,67 @@
+{
+ "id": "nurs-ptsd-clusters",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "PTSD",
+ "title": "PTSD: four symptom clusters",
+ "caption": "Each cluster is the mind continuing to respond as if the trauma were still happening. Complex PTSD adds problems with emotional regulation, self-identity and relationships.",
+ "alt": "Four boxes: re-experiencing (flashbacks, nightmares); avoidance (of reminders); hyperarousal (hypervigilance, startle, poor sleep); negative changes in mood and thinking (guilt, shame, numbing).",
+ "description": [
+  "Re-experiencing: flashbacks, nightmares and intrusive memories.",
+  "Avoidance of reminders, places, people or thoughts.",
+  "Hyperarousal: hypervigilance, exaggerated startle, irritability, poor sleep and concentration.",
+  "Negative changes in mood and thinking: guilt, shame, detachment, emotional numbing.",
+  "Complex PTSD adds difficulties in emotional regulation, self-identity and relationships."
+ ],
+ "terms": [
+  "Re-experiencing",
+  "flashbacks",
+  "Avoidance",
+  "Hyperarousal",
+  "hypervigilance",
+  "startle",
+  "Negative changes in mood and thinking",
+  "Complex PTSD"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "expect": [
+  "Re-experiencing",
+  "Avoidance",
+  "Hyperarousal",
+  "Mood and thinking"
+ ],
+ "blocks": [
+  {
+   "label": "Re-experiencing",
+   "col": 0,
+   "row": 0,
+   "note": "flashbacks, nightmares, intrusive memories",
+   "colour": "bad"
+  },
+  {
+   "label": "Avoidance",
+   "col": 1,
+   "row": 0,
+   "note": "of reminders, places, people, thoughts",
+   "colour": "a3"
+  },
+  {
+   "label": "Hyperarousal",
+   "col": 2,
+   "row": 0,
+   "note": "hypervigilance, startle, irritability, poor sleep",
+   "colour": "a5"
+  },
+  {
+   "label": "Mood and thinking",
+   "col": 3,
+   "row": 0,
+   "note": "guilt, shame, detachment, numbing",
+   "colour": "a1"
+  }
+ ]
+}

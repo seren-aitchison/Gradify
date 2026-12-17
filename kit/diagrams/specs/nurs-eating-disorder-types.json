@@ -1,0 +1,66 @@
+{
+ "id": "nurs-eating-disorder-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Eating disorders",
+ "title": "Types of eating disorder",
+ "caption": "They differ in the pattern of eating and in what drives it. Weight isn't the only measure of risk: people with bulimia are often at normal weight but at risk from purging.",
+ "alt": "Four boxes: anorexia nervosa (restriction, low weight, fear of weight gain); bulimia nervosa (binges with compensatory behaviours, often at normal weight); binge eating disorder (binges without compensation); ARFID (restriction for reasons other than weight or shape).",
+ "description": [
+  "Anorexia nervosa: restriction leading to low weight, intense fear of weight gain, disturbed body image.",
+  "Bulimia nervosa: recurrent binge eating with compensatory behaviours, often at normal weight.",
+  "Binge eating disorder: recurrent binges without compensation.",
+  "ARFID: restriction for reasons other than weight or shape.",
+  "Weight isn't the only indicator of risk; purging causes low potassium and arrhythmias."
+ ],
+ "terms": [
+  "Anorexia nervosa",
+  "Bulimia nervosa",
+  "compensatory behaviours",
+  "normal weight",
+  "Binge eating disorder",
+  "ARFID",
+  "weight or shape"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Anorexia nervosa",
+  "Bulimia nervosa",
+  "Binge eating disorder",
+  "ARFID"
+ ],
+ "blocks": [
+  {
+   "label": "Anorexia nervosa",
+   "col": 0,
+   "row": 0,
+   "note": "restriction, low weight, fear of weight gain",
+   "colour": "bad"
+  },
+  {
+   "label": "Bulimia nervosa",
+   "col": 1,
+   "row": 0,
+   "note": "binges plus vomiting, laxatives or exercise; often normal weight",
+   "colour": "a3"
+  },
+  {
+   "label": "Binge eating disorder",
+   "col": 2,
+   "row": 0,
+   "note": "binges without compensation",
+   "colour": "a5"
+  },
+  {
+   "label": "ARFID",
+   "col": 3,
+   "row": 0,
+   "note": "restriction not about weight or shape: sensory, fear of choking",
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,4 +1,21 @@
 // nursing visual plan, u12: written by scripts/diagrams/nursing/u12.py (see kit/diagrams/plans/nursing.mjs).
 export const PLAN = [
+  ["u12-03", "blocks", "nurs-mse", "The mental state examination"],
+  ["u12-04", "process", "nurs-peplau-phases", "Peplau's phases of the nurse–person relationship"],
+  ["u12-04", "blocks", "nurs-rogers-core-conditions", "Rogers' three core conditions"],
+  ["u12-06", "radial", "nurs-trauma-informed-principles", "Principles of trauma-informed care"],
+  ["u12-08", "blocks", "nurs-lithium-safety", "Lithium: a narrow therapeutic range"],
+  ["u12-09", "blocks", "nurs-anxiety-types", "Types of anxiety disorder"],
+  ["u12-10", "process", "nurs-ocd-cycle", "How OCD keeps itself going"],
+  ["u12-11", "blocks", "nurs-ptsd-clusters", "PTSD: four symptom clusters"],
+  ["u12-12", "blocks", "nurs-psychosis-symptoms", "Symptoms of psychosis"],
+  ["u12-15", "blocks", "nurs-eating-disorder-types", "Types of eating disorder"],
+  ["u12-16", "process", "nurs-alcohol-withdrawal", "Alcohol withdrawal"],
   ["u12-17", "process", "nurs-cycle-of-change", "The cycle of change"],
+  ["u12-20", "process", "nurs-crisis-intervention", "Crisis intervention"],
+  ["u12-21", "blocks", "nurs-psych-med-classes", "Psychiatric medicines and what to monitor"],
+  ["u12-23", "decision-tree", "nurs-mca-or-mha", "Mental Capacity Act or Mental Health Act?"],
+  ["u12-25", "blocks", "nurs-de-escalation", "De-escalation techniques"],
+  ["u12-26", "radial", "nurs-chime", "CHIME: what personal recovery involves"],
+  ["u12-28", "layers", "nurs-observation-levels", "Levels of therapeutic observation"],
 ];

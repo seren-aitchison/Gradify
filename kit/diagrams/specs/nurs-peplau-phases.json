@@ -1,0 +1,44 @@
+{
+ "id": "nurs-peplau-phases",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Therapeutic relationships",
+ "title": "Peplau's phases of the nurse–person relationship",
+ "caption": "Peplau saw nursing itself as an interpersonal process. The relationship has a beginning, a middle and a planned end, and the end is part of the therapy, not an afterthought.",
+ "alt": "A chain of three phases: orientation (getting to know each other, building trust); working (identifying and using resources to address problems); resolution (ending, with growing independence).",
+ "description": [
+  "Orientation: getting to know each other and building trust.",
+  "Working: identification and exploitation of resources to address problems.",
+  "Resolution: ending, with growing independence.",
+  "Nurses take roles such as stranger, resource person, teacher, counsellor, surrogate and leader."
+ ],
+ "terms": [
+  "Peplau",
+  "orientation",
+  "working",
+  "resolution",
+  "trust",
+  "independence"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Orientation",
+  "Working",
+  "Resolution"
+ ],
+ "steps": [
+  {
+   "label": "Orientation",
+   "note": "getting to know each other; building trust"
+  },
+  {
+   "label": "Working",
+   "note": "identifying and using resources to address problems"
+  },
+  {
+   "label": "Resolution",
+   "note": "ending, with growing independence"
+  }
+ ]
+}
