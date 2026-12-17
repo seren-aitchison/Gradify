@@ -35,190 +35,139 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-97 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **28 strong** (a lesson that very likely teaches it), **48 moderate** (a related lesson, which may teach all or part of it) and **21 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+0 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **0 strong** (a lesson that very likely teaches it), **0 moderate** (a related lesson, which may teach all or part of it) and **0 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Maths course is written at university level, not to this specification. Many lessons match statements by topic but go further, or lack the examples and practicals the specification names. Reviewers decide whether a lesson teaches the statement in a way a student on this specification can use; "partial" with a note is the honest answer when it doesn't.
 
 ## AI check (evidence, not coverage)
 
-No statement has an AI check yet.
+97 of 97 statements have an AI check of the named lesson's objectives: **74** taught, **21** taught in part (the note says what's missing) and **2** not taught by any lesson (content backlog). An AI check is not a review: learners see these as "Mapped, not independently verified", and none of them counts as coverage until a person verifies it.
 
 | Topic | Statements | Verified | AI: taught | AI: not taught | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|---|---|
-| 3.1 Number | 16 | 0 | 0 | 0 | 5 | 9 | 2 |
-| 3.2 Algebra | 25 | 0 | 0 | 0 | 5 | 14 | 6 |
-| 3.3 Ratio, proportion and rates of change | 16 | 0 | 0 | 0 | 5 | 7 | 4 |
-| 3.4 Geometry and measures | 25 | 0 | 0 | 0 | 8 | 12 | 5 |
-| 3.5 Probability | 9 | 0 | 0 | 0 | 5 | 3 | 1 |
-| 3.6 Statistics | 6 | 0 | 0 | 0 | 0 | 3 | 3 |
+| 3.1 Number | 16 | 0 | 16 | 0 | 0 | 0 | 0 |
+| 3.2 Algebra | 25 | 0 | 25 | 0 | 0 | 0 | 0 |
+| 3.3 Ratio, proportion and rates of change | 16 | 0 | 16 | 0 | 0 | 0 | 0 |
+| 3.4 Geometry and measures | 25 | 0 | 25 | 0 | 0 | 0 | 0 |
+| 3.5 Probability | 9 | 0 | 8 | 1 | 0 | 0 | 0 |
+| 3.6 Statistics | 6 | 0 | 5 | 1 | 0 | 0 | 0 |
 
-### Likely gaps (21)
+### Likely gaps (0)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 3.1.1.N2 | Structure and calculation | content | 9 | u29-05 VAT Calculations |
-| 3.1.1.N6 | Structure and calculation | content | 10 | u01-21 Roots and Radicals |
-| 3.2.1.A1 | Notation, vocabulary and manipulation | content | 13 | u01-17 Decimals |
-| 3.2.1.A2 | Notation, vocabulary and manipulation | content | 14 | u03-03 Algebraic Expressions |
-| 3.2.2.A8 | Graphs | content | 15 | u06-07 Unit Circle |
-| 3.2.2.A14 | Graphs | content | 17 | u06-15 Cosecant |
-| 3.2.2.A15 | Graphs | content | 17 | u28-17 Graph Interpretation |
-| 3.2.3.A20 | Solving equations and inequalities | content | 18 | u03-16 Inequalities |
-| 3.3.R3 | Ratio, proportion and rates of change | content | 20 | u01-18 Percentages |
-| 3.3.R8 | Ratio, proportion and rates of change | content | 21 | u28-04 GCSE Mathematics |
-| 3.3.R11 | Ratio, proportion and rates of change | content | 22 | u12-12 Probability Density Functions |
-| 3.3.R15 | Ratio, proportion and rates of change | content | 23 | u07-06 Differential Calculus |
-| 3.4.1.G1 | Properties and constructions | content | 24 | u05-14 Constructions |
-| 3.4.1.G3 | Properties and constructions | content | 25 | u05-05 Parallel and Perpendicular Lines |
-| 3.4.1.G4 | Properties and constructions | content | 26 | u05-08 Quadrilaterals |
-| 3.4.2.G15 | Mensuration and calculation | content | 28 | u05-16 Bearings |
-| 3.4.2.G19 | Mensuration and calculation | content | 29 | u05-07 Congruence and Similarity |
-| 3.5.P5 | Probability | content | 32 | u13-17 Statistical Power |
-| 3.6.S2 | Statistics | content | 34 | u13-03 Data Interpretation |
-| 3.6.S4 | Statistics | content | 35 | u13-01 Descriptive Statistics |
-| 3.6.S6 | Statistics | content | 35 | u12-17 Covariance |
 
-### Lessons proposed for several statements (32)
+
+### Lessons proposed for several statements (0)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u29-21 Scaling and Proportions | 9 | 2 | 3.3.R1, 3.3.R2, 3.3.R5, 3.3.R6, 3.3.R7, 3.3.R10, 3.3.R12, 3.3.R13, 3.3.R14 |
-| u05-12 Chords and Tangents | 5 | 1 | 3.2.2.A9, 3.2.2.A16, 3.4.1.G9, 3.4.1.G10, 3.4.1.G11 |
-| u05-23 Volume | 5 | 1 | 3.3.R1, 3.4.1.G12, 3.4.2.G14, 3.4.2.G16, 3.4.2.G17 |
-| u28-20 Probability Problems | 5 | 2 | 3.1.1.N5, 3.5.P1, 3.5.P4, 3.5.P6, 3.5.P9 |
-| u01-18 Percentages | 4 | 2 | 3.1.2.N11, 3.1.2.N12, 3.3.R6, 3.3.R9 |
-| u01-19 Ratios and Proportions | 4 | 2 | 3.3.R2, 3.3.R6, 3.3.R7, 3.3.R10 |
-| u06-02 Trigonometric Ratios | 4 | 2 | 3.4.2.G20, 3.4.2.G21, 3.4.2.G22, 3.4.2.G23 |
-| u01-06 Rational Numbers | 3 | 0 | 3.1.1.N1, 3.1.2.N10, 3.1.2.N11 |
-| u03-17 Simultaneous Inequalities | 3 | 1 | 3.2.3.A19, 3.2.3.A21, 3.2.3.A22 |
-| u05-07 Congruence and Similarity | 3 | 2 | 3.3.R12, 3.4.1.G5, 3.4.1.G7 |
-| u05-22 Surface Area | 3 | 1 | 3.4.1.G12, 3.4.2.G16, 3.4.2.G17 |
-| u05-24 Geometric Transformations | 3 | 0 | 3.4.1.G7, 3.4.1.G8, 3.4.3.G24 |
-| u29-17 Unit Conversion | 3 | 2 | 3.1.3.N13, 3.3.R1, 3.4.2.G14 |
-| u01-23 Rounding and Estimation | 2 | 0 | 3.1.3.N14, 3.1.3.N15 |
-| u01-25 Sequences of Numbers | 2 | 0 | 3.2.4.A23, 3.2.4.A25 |
-| u03-05 Expanding Brackets | 2 | 0 | 3.2.1.A4, 3.2.1.A7 |
-| u03-06 Factorisation | 2 | 0 | 3.2.1.A4, 3.2.1.A7 |
-| u03-07 Algebraic Manipulation | 2 | 0 | 3.2.1.A5, 3.2.1.A6 |
-| u03-11 Quadratic Equations | 2 | 1 | 3.2.3.A18, 3.2.3.A19 |
-| u03-12 Completing the Square | 2 | 0 | 3.2.2.A11, 3.2.3.A18 |
-| u03-37 Transformations of Functions | 2 | 1 | 3.2.2.A13, 3.4.3.G24 |
-| u05-13 Circle Theorems | 2 | 0 | 3.4.1.G6, 3.4.1.G10 |
-| u05-19 Arc Length | 2 | 2 | 3.4.1.G9, 3.4.2.G18 |
-| u05-20 Solid Geometry | 2 | 2 | 3.4.1.G12, 3.4.1.G13 |
-| u05-27 Coordinate Geometry | 2 | 1 | 3.2.2.A9, 3.4.1.G11 |
-| u05-29 Vectors in Geometry | 2 | 0 | 3.4.3.G24, 3.4.3.G25 |
-| u06-17 Cotangent | 2 | 0 | 3.2.2.A10, 3.2.2.A12 |
-| u11-21 Linear Transformations | 2 | 0 | 3.4.1.G8, 3.4.3.G25 |
-| u12-01 Probability Theory | 2 | 2 | 3.5.P2, 3.5.P7 |
-| u12-03 Independent Events | 2 | 1 | 3.5.P4, 3.5.P8 |
-| u12-04 Conditional Probability | 2 | 1 | 3.5.P6, 3.5.P8 |
-| u13-30 Kolmogorov–Smirnov Test | 2 | 0 | 3.6.S1, 3.6.S5 |
 
-1006 of 1077 Maths lessons aren't proposed for any statement (the matcher's proposals only; AI-checked links are listed statement by statement below).
+
+1012 of 1077 Maths lessons aren't proposed for any statement (the matcher's proposals only; AI-checked links are listed statement by statement below).
 
 ## Statement by statement
 
 | Ref | Section | Kind | PDF page | Status | Matcher | Lessons |
 |---|---|---|---|---|---|---|
-| 3.1.1.N1 | Structure and calculation | content | 9 | Awaiting verification | moderate | u01-06, u01-05 |
-| 3.1.1.N2 | Structure and calculation | content | 9 | Awaiting verification | likely gap | none (nearest u29-05) |
-| 3.1.1.N3 | Structure and calculation | content | 10 | Awaiting verification | moderate | u01-02 |
-| 3.1.1.N4 | Structure and calculation | content | 10 | Awaiting verification | strong | u01-13, u01-15 |
-| 3.1.1.N5 | Structure and calculation | content | 10 | Awaiting verification | moderate | u28-20, u14-03 |
-| 3.1.1.N6 | Structure and calculation | content | 10 | Awaiting verification | likely gap | none (nearest u01-21) |
-| 3.1.1.N7 | Structure and calculation | content | 11 | Awaiting verification | strong | u01-20, u01-21 |
-| 3.1.1.N8 | Structure and calculation | content | 11 | Awaiting verification | moderate | u03-20 |
-| 3.1.1.N9 | Structure and calculation | content | 11 | Awaiting verification | moderate | u28-24 |
-| 3.1.2.N10 | Fractions, decimals and percentages | content | 11 | Awaiting verification | moderate | u01-06 |
-| 3.1.2.N11 | Fractions, decimals and percentages | content | 12 | Awaiting verification | moderate | u01-18, u01-06 |
-| 3.1.2.N12 | Fractions, decimals and percentages | content | 12 | Awaiting verification | strong | u01-18, u28-18, u01-29 |
-| 3.1.3.N13 | Measures and accuracy | content | 12 | Awaiting verification | strong | u29-17 |
-| 3.1.3.N14 | Measures and accuracy | content | 12 | Awaiting verification | moderate | u01-23 |
-| 3.1.3.N15 | Measures and accuracy | content | 13 | Awaiting verification | moderate | u01-23 |
-| 3.1.3.N16 | Measures and accuracy | content | 13 | Awaiting verification | strong | u29-16 |
-| 3.2.1.A1 | Notation, vocabulary and manipulation | content | 13 | Awaiting verification | likely gap | none (nearest u01-17) |
-| 3.2.1.A2 | Notation, vocabulary and manipulation | content | 14 | Awaiting verification | likely gap | none (nearest u03-03) |
-| 3.2.1.A3 | Notation, vocabulary and manipulation | content | 14 | Awaiting verification | moderate | u03-02 |
-| 3.2.1.A4 | Notation, vocabulary and manipulation | content | 14 | Awaiting verification | moderate | u03-06, u03-05 |
-| 3.2.1.A5 | Notation, vocabulary and manipulation | content | 15 | Awaiting verification | moderate | u03-07 |
-| 3.2.1.A6 | Notation, vocabulary and manipulation | content | 15 | Awaiting verification | moderate | u03-07 |
-| 3.2.1.A7 | Notation, vocabulary and manipulation | content | 15 | Awaiting verification | moderate | u03-06, u03-05 |
-| 3.2.2.A8 | Graphs | content | 15 | Awaiting verification | likely gap | none (nearest u06-07) |
-| 3.2.2.A9 | Graphs | content | 16 | Awaiting verification | strong | u05-27, u05-05, u05-12 |
-| 3.2.2.A10 | Graphs | content | 16 | Awaiting verification | moderate | u06-05, u07-09, u06-17 |
-| 3.2.2.A11 | Graphs | content | 16 | Awaiting verification | moderate | u03-12 |
-| 3.2.2.A12 | Graphs | content | 16 | Awaiting verification | moderate | u06-17 |
-| 3.2.2.A13 | Graphs | content; HT | 17 | Awaiting verification | strong | u03-37 |
-| 3.2.2.A14 | Graphs | content | 17 | Awaiting verification | likely gap | none (nearest u06-15) |
-| 3.2.2.A15 | Graphs | content | 17 | Awaiting verification | likely gap | none (nearest u28-17) |
-| 3.2.2.A16 | Graphs | content | 17 | Awaiting verification | moderate | u05-12 |
-| 3.2.3.A17 | Solving equations and inequalities | content | 18 | Awaiting verification | strong | u03-09 |
-| 3.2.3.A18 | Solving equations and inequalities | content | 18 | Awaiting verification | strong | u03-11, u03-12 |
-| 3.2.3.A19 | Solving equations and inequalities | content | 18 | Awaiting verification | strong | u03-17, u03-10, u03-11 |
-| 3.2.3.A20 | Solving equations and inequalities | content | 18 | Awaiting verification | likely gap | none (nearest u03-16) |
-| 3.2.3.A21 | Solving equations and inequalities | content | 19 | Awaiting verification | moderate | u03-17 |
-| 3.2.3.A22 | Solving equations and inequalities | content | 19 | Awaiting verification | moderate | u03-16, u03-17 |
-| 3.2.4.A23 | Sequences | content | 19 | Awaiting verification | moderate | u01-25 |
-| 3.2.4.A24 | Sequences | content | 20 | Awaiting verification | moderate | u01-26 |
-| 3.2.4.A25 | Sequences | content | 20 | Awaiting verification | moderate | u01-25 |
-| 3.3.R1 | Ratio, proportion and rates of change | content | 20 | Awaiting verification | moderate | u29-17, u05-23, u29-21 |
-| 3.3.R2 | Ratio, proportion and rates of change | content | 20 | Awaiting verification | strong | u29-21, u01-19 |
-| 3.3.R3 | Ratio, proportion and rates of change | content | 20 | Awaiting verification | likely gap | none (nearest u01-18) |
-| 3.3.R4 | Ratio, proportion and rates of change | content | 21 | Awaiting verification | moderate | u24-22 |
-| 3.3.R5 | Ratio, proportion and rates of change | content | 21 | Awaiting verification | moderate | u29-21 |
-| 3.3.R6 | Ratio, proportion and rates of change | content | 21 | Awaiting verification | strong | u01-18, u01-19, u29-21 |
-| 3.3.R7 | Ratio, proportion and rates of change | content | 21 | Awaiting verification | strong | u01-19, u29-21, u29-20 |
-| 3.3.R8 | Ratio, proportion and rates of change | content | 21 | Awaiting verification | likely gap | none (nearest u28-04) |
-| 3.3.R9 | Ratio, proportion and rates of change | content | 22 | Awaiting verification | moderate | u01-18 |
-| 3.3.R10 | Ratio, proportion and rates of change | content | 22 | Awaiting verification | strong | u29-21, u01-19 |
-| 3.3.R11 | Ratio, proportion and rates of change | content | 22 | Awaiting verification | likely gap | none (nearest u12-12) |
-| 3.3.R12 | Ratio, proportion and rates of change | content | 23 | Awaiting verification | strong | u05-07, u29-21 |
-| 3.3.R13 | Ratio, proportion and rates of change | content | 23 | Awaiting verification | moderate | u29-21 |
-| 3.3.R14 | Ratio, proportion and rates of change | content | 23 | Awaiting verification | moderate | u29-21 |
-| 3.3.R15 | Ratio, proportion and rates of change | content | 23 | Awaiting verification | likely gap | none (nearest u07-06) |
-| 3.3.R16 | Ratio, proportion and rates of change | content | 24 | Awaiting verification | moderate | u29-11, u21-02, u21-03 |
-| 3.4.1.G1 | Properties and constructions | content | 24 | Awaiting verification | likely gap | none (nearest u05-14) |
-| 3.4.1.G2 | Properties and constructions | content | 25 | Awaiting verification | strong | u05-14 |
-| 3.4.1.G3 | Properties and constructions | content | 25 | Awaiting verification | likely gap | none (nearest u05-05) |
-| 3.4.1.G4 | Properties and constructions | content | 26 | Awaiting verification | likely gap | none (nearest u05-08) |
-| 3.4.1.G5 | Properties and constructions | content | 26 | Awaiting verification | strong | u05-07 |
-| 3.4.1.G6 | Properties and constructions | content | 26 | Awaiting verification | moderate | u05-13 |
-| 3.4.1.G7 | Properties and constructions | content | 27 | Awaiting verification | moderate | u05-07, u05-24 |
-| 3.4.1.G8 | Properties and constructions | content | 27 | Awaiting verification | moderate | u05-24, u11-21 |
-| 3.4.1.G9 | Properties and constructions | content | 27 | Awaiting verification | strong | u05-12, u05-11, u05-19 |
-| 3.4.1.G10 | Properties and constructions | content | 27 | Awaiting verification | moderate | u05-13, u05-12 |
-| 3.4.1.G11 | Properties and constructions | content | 28 | Awaiting verification | moderate | u05-12, u05-27 |
-| 3.4.1.G12 | Properties and constructions | content | 28 | Awaiting verification | strong | u05-22, u05-20, u05-23 |
-| 3.4.1.G13 | Properties and constructions | content | 28 | Awaiting verification | strong | u05-20 |
-| 3.4.2.G14 | Mensuration and calculation | content | 28 | Awaiting verification | moderate | u29-22, u05-23, u29-17 |
-| 3.4.2.G15 | Mensuration and calculation | content | 28 | Awaiting verification | likely gap | none (nearest u05-16) |
-| 3.4.2.G16 | Mensuration and calculation | content | 29 | Awaiting verification | moderate | u05-23, u05-22 |
-| 3.4.2.G17 | Mensuration and calculation | content | 29 | Awaiting verification | moderate | u05-22, u05-23 |
-| 3.4.2.G18 | Mensuration and calculation | content | 29 | Awaiting verification | strong | u05-19, u07-37 |
-| 3.4.2.G19 | Mensuration and calculation | content | 29 | Awaiting verification | likely gap | none (nearest u05-07) |
-| 3.4.2.G20 | Mensuration and calculation | content | 30 | Awaiting verification | moderate | u06-02, u06-01 |
-| 3.4.2.G21 | Mensuration and calculation | content | 30 | Awaiting verification | strong | u06-02 |
-| 3.4.2.G22 | Mensuration and calculation | content | 30 | Awaiting verification | moderate | u06-02 |
-| 3.4.2.G23 | Mensuration and calculation | content; HT | 31 | Awaiting verification | strong | u06-11, u06-02, u06-09 |
-| 3.4.3.G24 | Vectors | content | 31 | Awaiting verification | moderate | u05-29, u05-24, u03-37 |
-| 3.4.3.G25 | Vectors | content | 31 | Awaiting verification | moderate | u05-29, u11-21 |
-| 3.5.P1 | Probability | content | 31 | Awaiting verification | moderate | u28-20 |
-| 3.5.P2 | Probability | content | 32 | Awaiting verification | strong | u12-01 |
-| 3.5.P3 | Probability | content | 32 | Awaiting verification | moderate | u29-27, u12-19 |
-| 3.5.P4 | Probability | content | 32 | Awaiting verification | strong | u28-20, u12-03 |
-| 3.5.P5 | Probability | content | 32 | Awaiting verification | likely gap | none (nearest u13-17) |
-| 3.5.P6 | Probability | content | 33 | Awaiting verification | strong | u28-20, u12-04 |
-| 3.5.P7 | Probability | content | 33 | Awaiting verification | strong | u12-01 |
-| 3.5.P8 | Probability | content | 33 | Awaiting verification | strong | u12-04, u12-03 |
-| 3.5.P9 | Probability | content | 33 | Awaiting verification | moderate | u28-20 |
-| 3.6.S1 | Statistics | content | 34 | Awaiting verification | moderate | u13-08, u13-30, u13-07 |
-| 3.6.S2 | Statistics | content | 34 | Awaiting verification | likely gap | none (nearest u13-03) |
-| 3.6.S3 | Statistics | content | 34 | Awaiting verification | moderate | u12-13 |
-| 3.6.S4 | Statistics | content | 35 | Awaiting verification | likely gap | none (nearest u13-01) |
-| 3.6.S5 | Statistics | content | 35 | Awaiting verification | moderate | u13-05, u13-30, u13-24 |
-| 3.6.S6 | Statistics | content | 35 | Awaiting verification | likely gap | none (nearest u12-17) |
+| 3.1.1.N1 | Structure and calculation | content | 9 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-05 (part) |
+| 3.1.1.N2 | Structure and calculation | content | 9 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-01 |
+| 3.1.1.N3 | Structure and calculation | content | 10 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-02 |
+| 3.1.1.N4 | Structure and calculation | content | 10 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-13 |
+| 3.1.1.N5 | Structure and calculation | content | 10 | Provisionally mapped — awaiting verification | AI-checked: yes | u14-03 |
+| 3.1.1.N6 | Structure and calculation | content | 10 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-21 |
+| 3.1.1.N7 | Structure and calculation | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-20 |
+| 3.1.1.N8 | Structure and calculation | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-20 |
+| 3.1.1.N9 | Structure and calculation | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-22 |
+| 3.1.2.N10 | Fractions, decimals and percentages | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-06 |
+| 3.1.2.N11 | Fractions, decimals and percentages | content | 12 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-19 (part) |
+| 3.1.2.N12 | Fractions, decimals and percentages | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-29 |
+| 3.1.3.N13 | Measures and accuracy | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u29-17 |
+| 3.1.3.N14 | Measures and accuracy | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-23 |
+| 3.1.3.N15 | Measures and accuracy | content | 13 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-23 (part) |
+| 3.1.3.N16 | Measures and accuracy | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u29-16 |
+| 3.2.1.A1 | Notation, vocabulary and manipulation | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-03 |
+| 3.2.1.A2 | Notation, vocabulary and manipulation | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-03 |
+| 3.2.1.A3 | Notation, vocabulary and manipulation | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-02 |
+| 3.2.1.A4 | Notation, vocabulary and manipulation | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-05 |
+| 3.2.1.A5 | Notation, vocabulary and manipulation | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-07 |
+| 3.2.1.A6 | Notation, vocabulary and manipulation | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-07 |
+| 3.2.1.A7 | Notation, vocabulary and manipulation | content | 15 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u03-35 (part) |
+| 3.2.2.A8 | Graphs | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-27 |
+| 3.2.2.A9 | Graphs | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-27 |
+| 3.2.2.A10 | Graphs | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-27 |
+| 3.2.2.A11 | Graphs | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-12 |
+| 3.2.2.A12 | Graphs | content | 16 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u03-24 (part) |
+| 3.2.2.A13 | Graphs | content; HT | 17 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-37 |
+| 3.2.2.A14 | Graphs | content | 17 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u29-25 (part) |
+| 3.2.2.A15 | Graphs | content | 17 | Provisionally mapped — awaiting verification | AI-checked: yes | u28-17 |
+| 3.2.2.A16 | Graphs | content | 17 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-28 |
+| 3.2.3.A17 | Solving equations and inequalities | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-09 |
+| 3.2.3.A18 | Solving equations and inequalities | content | 18 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u03-11 (part) |
+| 3.2.3.A19 | Solving equations and inequalities | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-10 |
+| 3.2.3.A20 | Solving equations and inequalities | content | 18 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u03-41 (part) |
+| 3.2.3.A21 | Solving equations and inequalities | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u28-16 |
+| 3.2.3.A22 | Solving equations and inequalities | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-16 |
+| 3.2.4.A23 | Sequences | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-25 |
+| 3.2.4.A24 | Sequences | content | 20 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-26 (part) |
+| 3.2.4.A25 | Sequences | content | 20 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-25 (part) |
+| 3.3.R1 | Ratio, proportion and rates of change | content | 20 | Provisionally mapped — awaiting verification | AI-checked: yes | u29-17 |
+| 3.3.R2 | Ratio, proportion and rates of change | content | 20 | Provisionally mapped — awaiting verification | AI-checked: yes | u29-21 |
+| 3.3.R3 | Ratio, proportion and rates of change | content | 20 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-18 (part) |
+| 3.3.R4 | Ratio, proportion and rates of change | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-19 |
+| 3.3.R5 | Ratio, proportion and rates of change | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-19 |
+| 3.3.R6 | Ratio, proportion and rates of change | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-19 |
+| 3.3.R7 | Ratio, proportion and rates of change | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-19 |
+| 3.3.R8 | Ratio, proportion and rates of change | content | 21 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-19 (part) |
+| 3.3.R9 | Ratio, proportion and rates of change | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-18 |
+| 3.3.R10 | Ratio, proportion and rates of change | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u29-21 |
+| 3.3.R11 | Ratio, proportion and rates of change | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u28-19 |
+| 3.3.R12 | Ratio, proportion and rates of change | content | 23 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-07 |
+| 3.3.R13 | Ratio, proportion and rates of change | content | 23 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u29-21 (part) |
+| 3.3.R14 | Ratio, proportion and rates of change | content | 23 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u28-17 (part) |
+| 3.3.R15 | Ratio, proportion and rates of change | content | 23 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-06 |
+| 3.3.R16 | Ratio, proportion and rates of change | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u29-11 |
+| 3.4.1.G1 | Properties and constructions | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-02 |
+| 3.4.1.G2 | Properties and constructions | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-14 |
+| 3.4.1.G3 | Properties and constructions | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-05 |
+| 3.4.1.G4 | Properties and constructions | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-08 |
+| 3.4.1.G5 | Properties and constructions | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-07 |
+| 3.4.1.G6 | Properties and constructions | content | 26 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u05-07 (part) |
+| 3.4.1.G7 | Properties and constructions | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-24 |
+| 3.4.1.G8 | Properties and constructions | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-24 |
+| 3.4.1.G9 | Properties and constructions | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-11 |
+| 3.4.1.G10 | Properties and constructions | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-13 |
+| 3.4.1.G11 | Properties and constructions | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-27 |
+| 3.4.1.G12 | Properties and constructions | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-20 |
+| 3.4.1.G13 | Properties and constructions | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-20 |
+| 3.4.2.G14 | Mensuration and calculation | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u29-16 |
+| 3.4.2.G15 | Mensuration and calculation | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-16 |
+| 3.4.2.G16 | Mensuration and calculation | content | 29 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-18 |
+| 3.4.2.G17 | Mensuration and calculation | content | 29 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u05-23 (part) |
+| 3.4.2.G18 | Mensuration and calculation | content | 29 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-19 |
+| 3.4.2.G19 | Mensuration and calculation | content | 29 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-07 |
+| 3.4.2.G20 | Mensuration and calculation | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-02 |
+| 3.4.2.G21 | Mensuration and calculation | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-02 |
+| 3.4.2.G22 | Mensuration and calculation | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-09 |
+| 3.4.2.G23 | Mensuration and calculation | content; HT | 31 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u06-10 (part) |
+| 3.4.3.G24 | Vectors | content | 31 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u05-29 (part) |
+| 3.4.3.G25 | Vectors | content | 31 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-29 |
+| 3.5.P1 | Probability | content | 31 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-01 (part) |
+| 3.5.P2 | Probability | content | 32 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-01 |
+| 3.5.P3 | Probability | content | 32 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-01 |
+| 3.5.P4 | Probability | content | 32 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-02 |
+| 3.5.P5 | Probability | content | 32 | Awaiting verification | AI-checked: not taught (the law of large numbers isn't taught at this level) | none (nearest u13-17) |
+| 3.5.P6 | Probability | content | 33 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-01 (part) |
+| 3.5.P7 | Probability | content | 33 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-01 |
+| 3.5.P8 | Probability | content | 33 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-04 |
+| 3.5.P9 | Probability | content | 33 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-04 |
+| 3.6.S1 | Statistics | content | 34 | Provisionally mapped — awaiting verification | AI-checked: yes | u13-05 |
+| 3.6.S2 | Statistics | content | 34 | Provisionally mapped — awaiting verification | AI-checked: yes | u13-03 |
+| 3.6.S3 | Statistics | content | 34 | Awaiting verification | AI-checked: not taught (histograms and cumulative frequency graphs aren't taught) | none (nearest –) |
+| 3.6.S4 | Statistics | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u13-01 |
+| 3.6.S5 | Statistics | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u13-01 |
+| 3.6.S6 | Statistics | content | 35 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u13-02 (part) |
