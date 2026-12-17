@@ -35,757 +35,527 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-478 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **249 strong** (a lesson that very likely teaches it), **205 moderate** (a related lesson, which may teach all or part of it) and **24 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+0 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-12-09): **0 strong** (a lesson that very likely teaches it), **0 moderate** (a related lesson, which may teach all or part of it) and **0 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Physics course is written at university level, not to this specification. Many lessons match statements by topic but go further, or lack the examples and practicals the specification names. Reviewers decide whether a lesson teaches the statement in a way a student on this specification can use; "partial" with a note is the honest answer when it doesn't.
 
 ## AI check (evidence, not coverage)
 
-No statement has an AI check yet.
+478 of 478 statements have an AI check of the named lesson's objectives: **313** taught, **114** taught in part (the note says what's missing) and **51** not taught by any lesson (content backlog). An AI check is not a review: learners see these as "Mapped, not independently verified", and none of them counts as coverage until a person verifies it.
 
 | Topic | Statements | Verified | AI: taught | AI: not taught | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|---|---|
-| 3.1 Measurements and their errors | 14 | 0 | 0 | 0 | 13 | 1 | 0 |
-| 3.2 Particles and radiation | 55 | 0 | 0 | 0 | 38 | 15 | 2 |
-| 3.3 Waves | 31 | 0 | 0 | 0 | 19 | 11 | 1 |
-| 3.4 Mechanics and materials | 49 | 0 | 0 | 0 | 27 | 19 | 3 |
-| 3.5 Electricity | 19 | 0 | 0 | 0 | 12 | 7 | 0 |
-| 3.6 Further mechanics and thermal physics | 30 | 0 | 0 | 0 | 19 | 11 | 0 |
-| 3.7 Fields and their consequences | 63 | 0 | 0 | 0 | 38 | 23 | 2 |
-| 3.8 Nuclear physics | 38 | 0 | 0 | 0 | 22 | 14 | 2 |
-| 3.9 Astrophysics | 38 | 0 | 0 | 0 | 11 | 25 | 2 |
-| 3.10 Medical physics | 36 | 0 | 0 | 0 | 11 | 22 | 3 |
-| 3.11 Engineering physics | 23 | 0 | 0 | 0 | 11 | 11 | 1 |
-| 3.12 Turning points in physics | 28 | 0 | 0 | 0 | 13 | 15 | 0 |
-| 3.13 Electronics | 54 | 0 | 0 | 0 | 15 | 31 | 8 |
+| 3.1 Measurements and their errors | 14 | 0 | 14 | 0 | 0 | 0 | 0 |
+| 3.2 Particles and radiation | 55 | 0 | 52 | 3 | 0 | 0 | 0 |
+| 3.3 Waves | 31 | 0 | 31 | 0 | 0 | 0 | 0 |
+| 3.4 Mechanics and materials | 49 | 0 | 47 | 2 | 0 | 0 | 0 |
+| 3.5 Electricity | 19 | 0 | 18 | 1 | 0 | 0 | 0 |
+| 3.6 Further mechanics and thermal physics | 30 | 0 | 27 | 3 | 0 | 0 | 0 |
+| 3.7 Fields and their consequences | 63 | 0 | 63 | 0 | 0 | 0 | 0 |
+| 3.8 Nuclear physics | 38 | 0 | 35 | 3 | 0 | 0 | 0 |
+| 3.9 Astrophysics | 38 | 0 | 30 | 8 | 0 | 0 | 0 |
+| 3.10 Medical physics | 36 | 0 | 32 | 4 | 0 | 0 | 0 |
+| 3.11 Engineering physics | 23 | 0 | 22 | 1 | 0 | 0 | 0 |
+| 3.12 Turning points in physics | 28 | 0 | 23 | 5 | 0 | 0 | 0 |
+| 3.13 Electronics | 54 | 0 | 33 | 21 | 0 | 0 | 0 |
 
-### Likely gaps (24)
+### Likely gaps (0)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 3.2.1.5.l | Classification of particles | content | 15 | u24-15 Conservation laws in particle reactions |
-| 3.2.2.4.c | Wave-particle duality | content | 17 | u20-05 Wave-particle duality |
-| 3.3.2.1.e | Interference | content | 20 | u44-06 Laser systems |
-| 3.4.1.3.RP3 | Motion along a straight line | practical | 23 | u35-03 Computed tomography |
-| 3.4.1.6.g | Momentum | content | 25 | u01-13 Conservation laws |
-| 3.4.2.1.d | Bulk properties of solids | content | 26 | u09-08 Elastic energy |
-| 3.7.4.4.d | Capacitor charge and discharge | content | 38 | u16-11 Capacitor charging and discharging |
-| 3.7.5.4.a | Electromagnetic induction | content | 40 | u17-10 Electromagnetic induction |
-| 3.8.1.2.b | α, β and γ radiation | content | 42 | u23-21 Radiation shielding |
-| 3.8.1.3.b | Radioactive decay | content | 42 | u06-04 Mass-spring systems |
-| 3.9.1.1.c | Astronomical telescope consisting of two converging lenses | content | 45 | u19-06 Thin lenses |
-| 3.9.3.4.c | Detection of exoplanets | content | 49 | u23-04 Nuclear binding energy |
-| 3.10.1.2.c | Defects of vision and their correction using lenses | content | 50 | u51-13 Public engagement with physics |
-| 3.10.4.1.d | Ultrasound imaging | content | 51 | u11-15 Ultrasound |
-| 3.10.4.1.f | Ultrasound imaging | content | 51 | u35-09 Doppler ultrasound |
-| 3.11.1.4.a | Torque and angular acceleration | content | 55 | u05-07 Conservation of angular momentum |
-| 3.13.1.4.b | Hall effect sensor | content | 64 | u27-17 Hall effect |
-| 3.13.2.1.a | Difference between analogue and digital signals | content | 64 | u37-08 Quantum teleportation |
-| 3.13.2.1.d | Difference between analogue and digital signals | skill | 64 | u03-23 Data acquisition systems |
-| 3.13.4.2.a | non-inverting amplifier configuration | content | 66 | u16-27 Operational amplifiers |
-| 3.13.4.3.b | summing amplifier configuration | content | 66 | u28-12 Bipolar junction transistors |
-| 3.13.5.3.c | Astables | content | 67 | u48-19 Spacecraft propulsion physics |
-| 3.13.6.2.c | Transmission media | skill | 68 | u36-19 Optical communications |
-| 3.13.6.2.d | Transmission media | content | 68 | u10-11 Reflection and transmission |
 
-### Lessons proposed for several statements (208)
+
+### Lessons proposed for several statements (0)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u04-04 Motion in one dimension | 12 | 3 | 3.4.1.3.a, 3.4.1.3.b, 3.4.1.3.c, 3.4.1.3.d, 3.4.1.6.d, 3.4.1.7.b, 3.5.1.2.d, 3.6.1.2.c, 3.7.2.3.g, 3.7.3.3.e, 3.7.4.3.a, 3.7.4.4.b |
-| u07-02 Gravitational fields | 10 | 3 | 3.4.1.2.b, 3.4.1.2.f, 3.4.1.2.g, 3.7.1.a, 3.7.1.b, 3.7.1.d, 3.7.2.1.b, 3.7.2.2.a, 3.7.3.1.b, 3.7.3.1.c |
-| u24-12 Hadrons, baryons and mesons | 10 | 9 | 3.2.1.5.a, 3.2.1.5.b, 3.2.1.5.c, 3.2.1.5.d, 3.2.1.5.e, 3.2.1.5.g, 3.2.1.6.a, 3.2.1.6.b, 3.2.1.6.c, 3.2.1.6.d |
-| u24-15 Conservation laws in particle reactions | 9 | 7 | 3.2.1.5.c, 3.2.1.5.d, 3.2.1.5.i, 3.2.1.5.k, 3.2.1.5.m, 3.2.1.5.n, 3.2.1.6.a, 3.2.1.7.b, 3.2.1.7.c |
-| u51-07 Interpreting graphs and experimental data | 9 | 3 | 3.2.1.1.f, 3.4.1.6.d, 3.6.1.2.c, 3.7.2.3.g, 3.7.3.3.e, 3.7.4.3.a, 3.7.4.4.b, 3.8.1.3.c, 3.11.2.3.b |
-| u03-26 Lock-in amplifiers | 8 | 2 | 3.13.4.4.b, 3.13.6.4.a, 3.13.6.4.b, 3.13.6.4.c, 3.13.6.4.d, 3.13.6.4.e, 3.13.6.4.f, 3.13.6.4.g |
-| u07-04 Gravitational potential and potential energy | 8 | 7 | 3.7.2.3.a, 3.7.2.3.b, 3.7.2.3.c, 3.7.2.3.d, 3.7.2.3.e, 3.7.3.3.a, 3.7.3.3.b, 3.7.3.3.c |
-| u12-10 Isothermal processes | 8 | 2 | 3.6.2.1.a, 3.6.2.1.b, 3.6.2.2.a, 3.6.2.2.b, 3.6.2.2.c, 3.6.2.2.d, 3.6.2.2.RP8, 3.11.2.2.a |
-| u15-05 Electric fields | 7 | 2 | 3.7.3.1.b, 3.7.3.2.a, 3.7.3.2.b, 3.7.3.2.c, 3.7.3.2.d, 3.12.1.4.b, 3.12.1.4.d |
-| u15-06 Electric field lines | 7 | 3 | 3.7.1.d, 3.7.3.2.a, 3.7.3.2.b, 3.7.3.2.d, 3.7.3.3.b, 3.7.5.2.b, 3.12.1.4.b |
-| u16-11 Capacitor charging and discharging | 7 | 3 | 3.7.4.4.a, 3.7.4.4.b, 3.7.4.4.c, 3.7.4.4.e, 3.7.4.4.f, 3.7.4.4.RP9, 3.13.1.2.b |
-| u16-27 Operational amplifiers | 7 | 2 | 3.13.3.2.a, 3.13.3.2.b, 3.13.3.2.c, 3.13.4.1.a, 3.13.4.3.a, 3.13.4.4.a, 3.13.4.4.b |
-| u19-26 Fibre optics | 7 | 4 | 3.3.2.3.b, 3.3.2.3.c, 3.3.2.3.d, 3.3.2.3.e, 3.10.4.2.a, 3.10.4.2.b, 3.13.6.3.a |
-| u24-05 Electromagnetic interaction | 7 | 2 | 3.2.1.3.d, 3.2.1.3.e, 3.2.1.4.b, 3.2.1.4.c, 3.2.1.4.d, 3.2.1.4.e, 3.2.1.4.f |
-| u02-12 Integration | 6 | 3 | 3.4.1.6.d, 3.4.1.7.b, 3.7.2.3.g, 3.7.3.3.e, 3.7.4.3.a, 3.11.2.3.b |
-| u06-02 Simple harmonic motion | 6 | 4 | 3.4.1.3.c, 3.4.1.3.d, 3.6.1.2.a, 3.6.1.2.b, 3.6.1.2.d, 3.6.1.3.b |
-| u07-06 Orbital velocity | 6 | 5 | 3.6.1.1.d, 3.7.2.4.a, 3.7.2.4.b, 3.7.2.4.c, 3.7.2.4.d, 3.7.2.4.e |
-| u10-08 Interference | 6 | 3 | 3.3.2.1.a, 3.3.2.1.b, 3.3.2.1.c, 3.3.2.1.d, 3.3.2.1.f, 3.3.2.1.RP2 |
-| u13-10 Classical ideal gases | 6 | 2 | 3.6.2.2.b, 3.6.2.2.c, 3.6.2.3.b, 3.6.2.3.c, 3.6.2.3.f, 3.6.2.3.g |
-| u17-09 Magnetic flux | 6 | 5 | 3.7.5.1.c, 3.7.5.3.a, 3.7.5.3.b, 3.7.5.3.c, 3.7.5.3.RP11, 3.7.5.4.c |
-| u23-09 Alpha, beta and gamma decay | 6 | 4 | 3.2.1.2.b, 3.2.1.2.c, 3.2.1.2.d, 3.8.1.4.b, 3.8.1.4.c, 3.10.6.5.a |
-| u35-05 Nuclear medicine | 6 | 1 | 3.8.1.2.d, 3.8.1.2.RP12, 3.8.1.4.e, 3.10.6.1.a, 3.10.6.1.b, 3.10.6.2.a |
-| u46-08 Nuclear fission energy | 6 | 5 | 3.8.1.6.d, 3.8.1.6.e, 3.8.1.6.g, 3.8.1.7.a, 3.8.1.7.b, 3.8.1.7.d |
-| u49-12 Nuclear physics and the atomic age | 6 | 4 | 3.2.1.1.b, 3.8.1.6.b, 3.8.1.6.d, 3.8.1.6.e, 3.8.1.6.h, 3.8.1.7.a |
-| u51-02 Scientific diagrams and representations | 6 | 2 | 3.7.2.3.f, 3.7.3.2.a, 3.7.3.3.d, 3.8.1.4.d, 3.10.1.1.a, 3.11.2.3.a |
-| u01-05 Unit conversions and prefixes | 5 | 4 | 3.1.1.a, 3.1.1.c, 3.1.1.d, 3.1.1.f, 3.8.1.6.c |
-| u03-14 Linearisation of experimental relationships | 5 | 3 | 3.1.2.e, 3.1.2.f, 3.6.1.2.c, 3.6.2.2.a, 3.6.2.3.b |
-| u04-05 Motion in two and three dimensions | 5 | 1 | 3.4.1.1.b, 3.4.1.1.e, 3.4.1.1.f, 3.4.1.3.b, 3.4.1.4.a |
-| u04-07 Projectile motion | 5 | 2 | 3.4.1.4.a, 3.4.1.4.d, 3.4.1.4.e, 3.4.1.4.f, 3.4.1.4.g |
-| u05-04 Moment of inertia | 5 | 3 | 3.4.1.2.e, 3.4.1.2.f, 3.4.1.2.g, 3.11.1.1.a, 3.11.1.1.b |
-| u10-10 Standing waves | 5 | 2 | 3.3.1.3.a, 3.3.1.3.b, 3.3.1.3.c, 3.3.1.3.e, 3.3.1.3.RP1 |
-| u13-18 Blackbody radiation | 5 | 4 | 3.9.2.3.a, 3.9.2.3.b, 3.9.2.3.e, 3.12.2.4.a, 3.12.2.4.b |
-| u16-02 Resistance and resistivity | 5 | 4 | 3.5.1.3.a, 3.5.1.3.b, 3.5.1.3.c, 3.5.1.3.d, 3.5.1.3.RP5 |
-| u16-03 Ohm's law | 5 | 3 | 3.5.1.2.a, 3.5.1.2.b, 3.5.1.2.d, 3.13.1.2.a, 3.13.1.2.b |
-| u16-20 Resonance in AC circuits | 5 | 1 | 3.13.3.1.a, 3.13.3.1.b, 3.13.3.1.e, 3.13.3.1.f, 3.13.6.4.a |
-| u18-06 Radio waves | 5 | 2 | 3.3.1.3.e, 3.3.2.1.f, 3.13.2.1.c, 3.13.6.4.a, 3.13.6.4.c |
-| u19-13 Young's double-slit experiment | 5 | 4 | 3.3.2.1.a, 3.3.2.1.c, 3.3.2.1.d, 3.3.2.1.RP2, 3.12.2.2.a |
-| u20-03 Photoelectric effect | 5 | 4 | 3.2.2.1.a, 3.2.2.1.b, 3.2.2.1.c, 3.8.1.5.e, 3.12.2.4.c |
-| u21-02 Rutherford scattering | 5 | 1 | 3.7.3.1.b, 3.8.1.1.a, 3.8.1.1.b, 3.8.1.5.a, 3.8.1.5.e |
-| u23-04 Nuclear binding energy | 5 | 4 | 3.8.1.6.a, 3.8.1.6.b, 3.8.1.6.d, 3.8.1.6.f, 3.8.1.6.g |
-| u23-05 Mass defect | 5 | 1 | 3.8.1.6.a, 3.8.1.6.b, 3.8.1.6.c, 3.8.1.6.e, 3.8.1.6.f |
-| u23-08 Radioactive decay | 5 | 2 | 3.8.1.3.a, 3.8.1.3.c, 3.8.1.4.b, 3.8.1.4.c, 3.10.6.5.a |
-| u25-04 Postulates of special relativity | 5 | 3 | 3.12.3.1.a, 3.12.3.1.b, 3.12.3.1.c, 3.12.3.2.b, 3.12.3.3.a |
-| u30-27 Active galactic nuclei | 5 | 4 | 3.9.2.6.c, 3.9.3.1.b, 3.9.3.3.a, 3.9.3.3.b, 3.9.3.3.c |
-| u44-11 Electronics and signal processing | 5 | 1 | 3.13.2.1.b, 3.13.3.1.f, 3.13.5.2.a, 3.13.5.2.b, 3.13.5.2.d |
-| u49-10 Origins of quantum theory | 5 | 4 | 3.2.2.1.c, 3.2.2.3.a, 3.12.2.4.a, 3.12.2.4.b, 3.12.2.4.c |
-| u52-04 Drawing free-body and field diagrams | 5 | 0 | 3.4.1.1.c, 3.4.1.1.d, 3.4.1.1.g, 3.4.1.1.h, 3.7.1.d |
-| u01-13 Conservation laws | 4 | 2 | 3.2.1.7.c, 3.4.1.8.a, 3.6.2.3.e, 3.11.1.5.a |
-| u04-16 Circular motion | 4 | 3 | 3.6.1.1.a, 3.6.1.1.b, 3.6.1.1.c, 3.6.1.1.d |
-| u04-30 Terminal velocity | 4 | 1 | 3.4.1.1.b, 3.4.1.4.e, 3.12.1.4.b, 3.12.1.4.c |
-| u05-03 Torque and moment of force | 4 | 3 | 3.4.1.2.a, 3.4.1.2.b, 3.4.1.2.d, 3.4.1.2.e |
-| u09-02 Young's modulus | 4 | 4 | 3.4.2.1.b, 3.4.2.1.f, 3.4.2.2.a, 3.4.2.2.RP4 |
-| u10-02 Transverse and longitudinal waves | 4 | 1 | 3.3.1.2.a, 3.3.1.2.b, 3.3.1.2.c, 3.3.1.2.d |
-| u10-12 Refraction | 4 | 1 | 3.3.2.3.a, 3.3.2.3.b, 3.3.2.3.c, 3.13.6.2.a |
-| u12-03 Heat and internal energy | 4 | 0 | 3.4.1.7.a, 3.6.2.1.a, 3.6.2.1.c, 3.11.2.1.a |
-| u12-09 Pressure-volume diagrams | 4 | 0 | 3.11.2.3.b, 3.11.2.3.c, 3.11.2.4.a, 3.11.2.4.b |
-| u12-28 Equations of state | 4 | 0 | 3.1.1.b, 3.6.2.2.a, 3.6.2.2.c, 3.6.2.2.d |
-| u16-05 Series and parallel circuits | 4 | 2 | 3.5.1.4.a, 3.5.1.5.a, 3.5.1.5.b, 3.13.5.2.c |
-| u19-06 Thin lenses | 4 | 1 | 3.9.1.1.a, 3.9.1.1.b, 3.10.1.2.a, 3.10.1.2.b |
-| u19-12 Physical optics | 4 | 2 | 3.3.2.1.a, 3.3.2.1.b, 3.12.2.1.a, 3.12.2.1.b |
-| u23-01 Nuclear structure | 4 | 1 | 3.2.1.1.a, 3.2.1.1.c, 3.2.1.1.d, 3.2.1.1.e |
-| u23-07 Nuclear stability | 4 | 2 | 3.2.1.2.a, 3.8.1.4.a, 3.8.1.4.b, 3.8.1.4.d |
-| u24-06 Weak interaction | 4 | 2 | 3.2.1.4.e, 3.2.1.5.h, 3.2.1.5.k, 3.2.1.7.a |
-| u24-13 Antimatter and antiparticles | 4 | 2 | 3.2.1.3.a, 3.2.1.3.b, 3.2.1.3.c, 3.2.1.3.e |
-| u24-14 Particle decay | 4 | 2 | 3.2.1.4.e, 3.2.1.5.g, 3.2.1.5.j, 3.2.1.5.k |
-| u28-13 Field-effect transistors | 4 | 1 | 3.13.1.1.a, 3.13.1.1.b, 3.13.1.1.c, 3.13.1.1.d |
-| u30-06 Stellar spectra and classification | 4 | 0 | 3.9.2.1.c, 3.9.2.4.a, 3.9.2.5.a, 3.9.2.5.b |
-| u35-02 X-ray production and imaging | 4 | 1 | 3.10.5.1.a, 3.10.5.1.b, 3.10.5.2.b, 3.12.1.1.a |
-| u35-18 Medical detector systems | 4 | 1 | 3.10.1.1.b, 3.10.5.2.a, 3.10.5.4.a, 3.13.1.3.c |
-| u01-03 SI base and derived units | 3 | 2 | 3.1.1.a, 3.1.1.c, 3.1.1.d |
-| u01-06 Scalar and vector quantities | 3 | 1 | 3.4.1.1.a, 3.4.1.1.e, 3.4.1.1.f |
-| u01-18 Uncertainty and measurement limitations | 3 | 2 | 3.1.2.a, 3.1.2.b, 3.1.2.d |
-| u03-25 Oscilloscopes and signal generators | 3 | 1 | 3.7.5.5.c, 3.13.6.4.b, 3.13.6.4.e |
-| u04-10 Newton's laws of motion | 3 | 2 | 3.4.1.2.c, 3.4.1.5.a, 3.4.1.5.b |
-| u04-17 Centripetal acceleration and force | 3 | 2 | 3.6.1.1.a, 3.6.1.1.c, 3.6.1.1.d |
-| u04-19 Kinetic and potential energy | 3 | 1 | 3.4.1.8.a, 3.4.1.8.b, 3.4.2.1.e |
-| u05-01 Angular displacement, velocity and acceleration | 3 | 1 | 3.6.1.1.a, 3.9.1.4.c, 3.11.1.3.a |
-| u05-05 Rotational kinetic energy | 3 | 2 | 3.11.1.2.a, 3.11.1.2.b, 3.11.1.2.c |
-| u06-04 Mass-spring systems | 3 | 2 | 3.6.1.3.a, 3.6.1.3.RP7, 3.13.3.1.b |
-| u07-03 Gravitational field strength | 3 | 0 | 3.3.1.3.RP1, 3.7.2.2.a, 3.7.2.3.f |
-| u07-05 Escape velocity | 3 | 1 | 3.7.2.4.c, 3.9.2.6.a, 3.12.3.5.a |
-| u07-09 Satellite motion | 3 | 1 | 3.7.2.4.d, 3.7.2.4.e, 3.13.6.1.a |
-| u09-01 Stress and strain | 3 | 2 | 3.4.2.1.b, 3.4.2.1.c, 3.4.2.1.f |
-| u10-11 Reflection and transmission | 3 | 1 | 3.10.4.1.a, 3.10.4.1.e, 3.13.6.2.b |
-| u10-13 Diffraction | 3 | 1 | 3.3.2.2.b, 3.3.2.2.d, 3.9.1.4.b |
-| u10-15 Polarisation | 3 | 2 | 3.3.1.2.d, 3.3.1.2.e, 3.3.1.2.f |
-| u11-04 Pitch, loudness and timbre | 3 | 1 | 3.10.2.1.a, 3.10.2.2.a, 3.10.2.2.b |
-| u11-15 Ultrasound | 3 | 0 | 3.10.4.1.b, 3.10.4.1.c, 3.10.6.6.a |
-| u12-13 Heat engines | 3 | 0 | 3.11.2.5.a, 3.11.2.5.b, 3.11.2.5.c |
-| u12-27 Thermodynamic cycles | 3 | 1 | 3.11.2.4.a, 3.11.2.5.a, 3.11.2.5.b |
-| u14-07 Wien's displacement law | 3 | 1 | 3.9.2.3.a, 3.9.2.3.b, 3.9.2.3.c |
-| u15-10 Electric dipoles | 3 | 2 | 3.4.1.2.a, 3.4.1.2.c, 3.4.1.2.e |
-| u15-14 Conductors in electrostatic equilibrium | 3 | 2 | 3.7.3.1.c, 3.7.3.3.b, 3.7.3.3.c |
-| u16-08 Internal resistance | 3 | 1 | 3.5.1.2.d, 3.5.1.6.a, 3.5.1.6.RP6 |
-| u16-14 RLC circuits | 3 | 2 | 3.13.3.1.b, 3.13.3.1.c, 3.13.3.1.d |
-| u16-24 Electrical measurement | 3 | 0 | 3.5.1.1.b, 3.5.1.2.c, 3.5.1.3.RP5 |
-| u17-01 Magnetic fields | 3 | 1 | 3.7.1.a, 3.7.1.c, 3.7.5.1.c |
-| u17-02 Magnetic forces on charges | 3 | 2 | 3.7.1.c, 3.7.5.2.a, 3.7.5.2.b |
-| u17-04 Magnetic forces on current-carrying wires | 3 | 2 | 3.7.5.1.a, 3.7.5.1.b, 3.7.5.1.RP10 |
-| u17-10 Electromagnetic induction | 3 | 3 | 3.5.1.3.e, 3.7.5.4.b, 3.7.5.6.a |
-| u18-01 Electromagnetic wave propagation | 3 | 1 | 3.3.1.2.b, 3.3.1.2.c, 3.12.2.3.a |
-| u18-11 X-rays | 3 | 1 | 3.10.5.3.b, 3.10.6.4.a, 3.12.1.1.a |
-| u18-12 Gamma rays | 3 | 1 | 3.2.1.3.e, 3.10.6.1.c, 3.12.1.1.a |
-| u18-18 Electromagnetic wave intensity | 3 | 1 | 3.9.2.1.d, 3.9.2.1.e, 3.9.2.3.d |
-| u19-09 Microscopes and telescopes | 3 | 1 | 3.9.1.2.a, 3.9.1.4.a, 3.9.3.3.a |
-| u19-16 Single-slit and multiple-slit diffraction | 3 | 3 | 3.3.2.1.RP2, 3.3.2.2.a, 3.3.2.2.d |
-| u19-17 Diffraction gratings | 3 | 1 | 3.3.2.2.b, 3.3.2.2.c, 3.3.2.2.d |
-| u20-06 de Broglie wavelength | 3 | 1 | 3.2.2.4.b, 3.12.1.2.b, 3.12.2.5.a |
-| u21-08 Hydrogen and hydrogen-like atoms | 3 | 2 | 3.2.1.1.a, 3.2.1.1.c, 3.12.1.3.a |
-| u23-02 Protons, neutrons and nucleons | 3 | 3 | 3.2.1.1.a, 3.2.1.1.c, 3.2.1.6.d |
-| u23-03 Nuclear size and density | 3 | 2 | 3.8.1.5.b, 3.8.1.5.c, 3.8.1.5.d |
-| u23-06 Nuclear forces | 3 | 1 | 3.2.1.2.a, 3.2.1.4.b, 3.2.1.5.f |
-| u23-10 Decay chains and half-life | 3 | 0 | 3.8.1.3.c, 3.8.1.3.d, 3.8.1.4.c |
-| u23-17 Nuclear reactors | 3 | 2 | 3.8.1.7.b, 3.8.1.7.d, 3.8.1.8.a |
-| u23-25 Nuclear waste and radiation safety | 3 | 2 | 3.8.1.2.f, 3.8.1.8.b, 3.8.1.8.c |
-| u26-15 Black holes and event horizons | 3 | 2 | 3.9.2.6.a, 3.9.2.6.c, 3.9.2.6.d |
-| u27-23 Superconductivity | 3 | 2 | 3.5.1.3.d, 3.5.1.3.e, 3.5.1.3.f |
-| u28-10 Diodes | 3 | 0 | 3.13.1.2.a, 3.13.1.2.b, 3.13.1.2.c |
-| u30-28 Quasars | 3 | 2 | 3.9.3.1.b, 3.9.3.3.a, 3.9.3.3.b |
-| u35-01 Physics of diagnostic imaging | 3 | 2 | 3.10.1.1.b, 3.10.5.1.b, 3.10.6.6.a |
-| u35-08 Ultrasound imaging | 3 | 1 | 3.10.4.1.a, 3.10.4.1.b, 3.10.4.1.c |
-| u36-07 Optical waveguides | 3 | 2 | 3.3.2.3.d, 3.10.4.2.a, 3.10.4.2.b |
-| u37-04 Quantum circuits | 3 | 0 | 3.13.5.1.a, 3.13.5.1.c, 3.13.5.2.c |
-| u43-11 Particle identification | 3 | 2 | 3.2.1.3.c, 3.2.1.5.g, 3.2.1.5.j |
-| u44-22 Laboratory safety and risk assessment | 3 | 0 | 3.8.1.2.a, 3.8.1.2.e, 3.8.1.2.f |
-| u45-14 Superconductors | 3 | 1 | 3.5.1.3.d, 3.5.1.3.e, 3.5.1.3.f |
-| u47-01 Mechanical vibration analysis | 3 | 1 | 3.6.1.4.a, 3.6.1.4.b, 3.6.1.4.c |
-| u47-03 Resonance and damping | 3 | 3 | 3.13.3.1.a, 3.13.3.1.e, 3.13.3.1.f |
-| u47-13 Impact mechanics | 3 | 3 | 3.4.1.6.c, 3.4.1.6.e, 3.11.1.5.b |
-| u52-05 Applying conservation laws | 3 | 1 | 3.6.2.3.e, 3.11.1.5.a, 3.11.1.5.b |
-| u52-06 Deriving equations from fundamental laws | 3 | 1 | 3.4.1.5.a, 3.4.1.5.b, 3.9.2.3.c |
-| u53-06 Physics and medicine | 3 | 0 | 3.8.1.2.d, 3.10.4.1.b, 3.10.4.1.c |
-| u01-08 Estimation and order-of-magnitude calculations | 2 | 2 | 3.1.3.a, 3.1.3.b |
-| u02-07 Vectors and vector decomposition | 2 | 0 | 3.4.1.1.e, 3.11.1.6.a |
-| u02-20 Laplace transforms | 2 | 0 | 3.13.5.1.a, 3.13.5.1.b |
-| u03-05 Absolute and relative uncertainty | 2 | 2 | 3.1.2.c, 3.1.2.d |
-| u03-08 Error bars and confidence intervals | 2 | 2 | 3.1.2.e, 3.1.2.f |
-| u03-10 Experimental controls | 2 | 0 | 3.3.1.3.d, 3.8.1.2.e |
-| u03-20 Instrument response and sensitivity | 2 | 0 | 3.10.1.1.a, 3.13.1.3.a |
-| u04-02 Speed and velocity | 2 | 1 | 3.4.1.3.a, 3.6.1.3.b |
-| u04-03 Acceleration | 2 | 2 | 3.4.1.1.b, 3.4.1.3.c |
-| u04-14 Friction and drag | 2 | 0 | 3.4.1.4.b, 3.4.1.4.c |
-| u04-18 Work and energy | 2 | 1 | 3.4.1.7.a, 3.11.2.1.a |
-| u04-22 Momentum and impulse | 2 | 1 | 3.4.1.6.c, 3.11.1.5.b |
-| u04-25 Elastic and inelastic collisions | 2 | 2 | 3.4.1.6.a, 3.4.1.6.f |
-| u04-26 Centre of mass | 2 | 2 | 3.4.1.2.f, 3.4.1.2.g |
-| u06-03 Amplitude, frequency, period and phase | 2 | 0 | 3.3.1.1.a, 3.13.5.3.b |
-| u06-15 Anharmonic oscillations | 2 | 0 | 3.6.1.3.c, 3.13.5.3.a |
-| u07-01 Newton's law of universal gravitation | 2 | 1 | 3.7.2.1.a, 3.7.2.1.b |
-| u07-08 Kepler's laws | 2 | 0 | 3.7.2.1.b, 3.8.1.2.c |
-| u09-05 Hooke's law | 2 | 1 | 3.4.2.1.a, 3.4.2.1.e |
-| u10-01 Wave properties | 2 | 0 | 3.2.2.4.a, 3.3.1.1.a |
-| u10-04 Wave equations | 2 | 1 | 3.3.1.3.RP1, 3.12.2.1.a |
-| u11-02 Sound pressure and intensity | 2 | 1 | 3.10.2.2.b, 3.10.2.2.c |
-| u11-03 Decibel scale | 2 | 1 | 3.10.2.1.a, 3.10.2.2.b |
-| u12-07 First law of thermodynamics | 2 | 1 | 3.11.2.1.a, 3.11.2.1.b |
-| u12-08 Work done by thermodynamic systems | 2 | 1 | 3.11.1.6.a, 3.11.2.2.a |
-| u12-14 Refrigerators and heat pumps | 2 | 2 | 3.11.2.6.a, 3.11.2.6.b |
-| u15-02 Conservation and quantisation of charge | 2 | 1 | 3.2.1.7.a, 3.12.1.4.d |
-| u15-04 Coulomb's law | 2 | 0 | 3.7.3.1.a, 3.7.3.1.c |
-| u15-07 Electric potential | 2 | 2 | 3.5.1.1.a, 3.7.3.3.a |
-| u15-15 Capacitance | 2 | 1 | 3.7.4.1.a, 3.13.3.1.d |
-| u16-07 Electromotive force | 2 | 1 | 3.5.1.6.a, 3.5.1.6.RP6 |
-| u16-17 Root-mean-square values | 2 | 2 | 3.7.5.5.a, 3.7.5.5.b |
-| u16-21 Transformers | 2 | 1 | 3.7.5.6.a, 3.7.5.6.b |
-| u16-23 Filters and frequency response | 2 | 0 | 3.13.1.3.a, 3.13.4.4.b |
-| u17-05 Motion of charged particles in magnetic fields | 2 | 2 | 3.7.5.2.b, 3.7.5.2.c |
-| u17-11 Faraday's law | 2 | 2 | 3.7.5.4.b, 3.7.5.4.c |
-| u18-05 Electromagnetic spectrum | 2 | 1 | 3.3.2.1.f, 3.9.1.3.a |
-| u18-13 Polarisation | 2 | 2 | 3.3.1.2.d, 3.3.1.2.f |
-| u18-15 Refraction | 2 | 1 | 3.3.2.3.a, 3.3.2.3.c |
-| u19-05 Mirrors and image formation | 2 | 1 | 3.9.1.1.a, 3.9.1.2.a |
-| u20-02 Blackbody radiation | 2 | 1 | 3.2.1.3.d, 3.9.2.3.d |
-| u20-05 Wave-particle duality | 2 | 0 | 3.2.2.4.a, 3.2.2.4.b |
-| u21-07 Atomic energy levels | 2 | 0 | 3.2.2.2.b, 3.13.1.3.a |
-| u23-21 Radiation shielding | 2 | 1 | 3.8.1.2.RP12, 3.10.5.3.a |
-| u24-02 Quarks and leptons | 2 | 1 | 3.2.1.5.a, 3.2.1.5.h |
-| u24-07 Strong interaction | 2 | 1 | 3.2.1.4.c, 3.2.1.5.a |
-| u24-08 Gravitational interaction | 2 | 2 | 3.2.1.4.c, 3.7.2.1.a |
-| u24-10 Particle generations | 2 | 1 | 3.2.1.5.h, 3.2.1.7.a |
-| u24-16 Feynman diagrams | 2 | 1 | 3.2.1.3.f, 3.2.1.4.f |
-| u25-03 Inertial reference frames | 2 | 2 | 3.12.3.2.a, 3.12.3.2.b |
-| u25-08 Time dilation | 2 | 2 | 3.12.3.3.a, 3.12.3.3.b |
-| u25-17 Relativistic energy | 2 | 1 | 3.12.3.5.a, 3.12.3.5.b |
-| u26-02 Accelerated reference frames | 2 | 1 | 3.4.1.3.d, 3.12.1.2.b |
-| u27-16 Electrical resistivity | 2 | 1 | 3.5.1.3.a, 3.5.1.3.RP5 |
-| u28-16 Photodiodes | 2 | 1 | 3.13.1.3.b, 3.13.1.3.c |
-| u28-19 Semiconductor lasers | 2 | 1 | 3.13.6.4.c, 3.13.6.4.f |
-| u29-02 Ionisation and recombination | 2 | 0 | 3.2.2.2.a, 3.2.2.2.b |
-| u30-07 Main-sequence stars | 2 | 0 | 3.9.2.5.a, 3.9.2.5.c |
-| u30-08 Red giants and supergiants | 2 | 1 | 3.9.2.5.a, 3.9.2.5.c |
-| u30-12 Black holes | 2 | 2 | 3.9.2.6.c, 3.9.3.3.c |
-| u30-17 Exoplanets | 2 | 1 | 3.9.3.4.a, 3.9.3.4.b |
-| u30-30 High-energy astrophysics | 2 | 1 | 3.9.2.6.b, 3.10.6.4.a |
-| u31-05 Redshift and distance measurements | 2 | 0 | 3.9.2.1.b, 3.9.2.1.e |
-| u31-07 Big Bang cosmology | 2 | 0 | 3.9.3.2.a, 3.9.3.2.b |
-| u35-03 Computed tomography | 2 | 1 | 3.10.5.3.a, 3.10.5.3.b |
-| u35-04 Magnetic resonance imaging | 2 | 0 | 3.10.4.3.a, 3.10.4.3.b |
-| u36-06 Photonic integrated circuits | 2 | 0 | 3.13.5.1.c, 3.13.5.2.c |
-| u43-05 Photomultiplier tubes | 2 | 1 | 3.10.6.3.a, 3.13.1.3.c |
-| u43-16 Radiation spectroscopy | 2 | 0 | 3.8.1.2.d, 3.8.1.2.RP12 |
-| u45-11 Optical properties | 2 | 0 | 3.3.2.3.a, 3.3.2.3.d |
-| u45-12 Dielectric materials | 2 | 1 | 3.7.4.2.a, 3.7.4.2.b |
-| u47-07 Sound propagation in structures | 2 | 0 | 3.3.1.2.b, 3.3.1.2.c |
-| u48-17 Exoplanet detection | 2 | 1 | 3.9.3.4.a, 3.9.3.4.b |
-| u49-08 Electromagnetism and Maxwell | 2 | 1 | 3.12.2.3.a, 3.12.2.3.b |
-| u51-05 Estimation and order-of-magnitude reasoning | 2 | 2 | 3.1.3.a, 3.1.3.b |
-| u52-01 Identifying relevant physical principles | 2 | 1 | 3.4.1.6.b, 3.4.1.8.a |
 
-926 of 1308 Physics lessons aren't proposed for any statement (the matcher's proposals only; AI-checked links are listed statement by statement below).
+
+1087 of 1308 Physics lessons aren't proposed for any statement (the matcher's proposals only; AI-checked links are listed statement by statement below).
 
 ## Statement by statement
 
 | Ref | Section | Kind | PDF page | Status | Matcher | Lessons |
 |---|---|---|---|---|---|---|
-| 3.1.1.a | Use of SI units and their prefixes | content | 11 | Awaiting verification | strong | u01-03, u01-05 |
-| 3.1.1.b | Use of SI units and their prefixes | content | 11 | Awaiting verification | strong | u01-04, u12-28 |
-| 3.1.1.c | Use of SI units and their prefixes | content | 11 | Awaiting verification | strong | u01-03, u01-05 |
-| 3.1.1.d | Use of SI units and their prefixes | content | 11 | Awaiting verification | strong | u01-05, u01-03 |
-| 3.1.1.e | Use of SI units and their prefixes | content | 11 | Awaiting verification | moderate | u10-23 |
-| 3.1.1.f | Use of SI units and their prefixes | skill | 11 | Awaiting verification | strong | u01-05 |
-| 3.1.2.a | Limitation of physical measurements | content | 12 | Awaiting verification | strong | u01-18 |
-| 3.1.2.b | Limitation of physical measurements | content | 12 | Awaiting verification | strong | u01-18 |
-| 3.1.2.c | Limitation of physical measurements | content | 12 | Awaiting verification | strong | u03-05 |
-| 3.1.2.d | Limitation of physical measurements | content | 12 | Awaiting verification | strong | u03-05, u01-18 |
-| 3.1.2.e | Limitation of physical measurements | content | 12 | Awaiting verification | strong | u03-08, u03-14 |
-| 3.1.2.f | Limitation of physical measurements | content | 12 | Awaiting verification | strong | u03-14, u03-08 |
-| 3.1.3.a | Estimation of physical quantities | content | 12 | Awaiting verification | strong | u51-05, u01-08 |
-| 3.1.3.b | Estimation of physical quantities | content | 12 | Awaiting verification | strong | u51-05, u01-08 |
-| 3.2.1.1.a | Constituents of the atom | content | 13 | Awaiting verification | strong | u23-02, u21-08, u23-01 |
-| 3.2.1.1.b | Constituents of the atom | content | 13 | Awaiting verification | moderate | u49-12 |
-| 3.2.1.1.c | Constituents of the atom | content | 13 | Awaiting verification | strong | u21-08, u23-02, u23-01 |
-| 3.2.1.1.d | Constituents of the atom | content | 13 | Awaiting verification | strong | u23-01 |
-| 3.2.1.1.e | Constituents of the atom | content | 13 | Awaiting verification | moderate | u23-01 |
-| 3.2.1.1.f | Constituents of the atom | content | 13 | Awaiting verification | moderate | u21-01, u23-22, u51-07 |
-| 3.2.1.2.a | Stable and unstable nuclei | content | 13 | Awaiting verification | moderate | u23-07, u23-06 |
-| 3.2.1.2.b | Stable and unstable nuclei | content | 13 | Awaiting verification | strong | u23-09 |
-| 3.2.1.2.c | Stable and unstable nuclei | content | 13 | Awaiting verification | strong | u23-09 |
-| 3.2.1.2.d | Stable and unstable nuclei | content | 13 | Awaiting verification | moderate | u23-09 |
-| 3.2.1.3.a | Particles, antiparticles and photons | content | 14 | Awaiting verification | strong | u24-13 |
-| 3.2.1.3.b | Particles, antiparticles and photons | content | 14 | Awaiting verification | moderate | u24-13 |
-| 3.2.1.3.c | Particles, antiparticles and photons | skill | 14 | Awaiting verification | moderate | u24-13, u43-11 |
-| 3.2.1.3.d | Particles, antiparticles and photons | content | 14 | Awaiting verification | strong | u43-08, u24-05, u20-02 |
-| 3.2.1.3.e | Particles, antiparticles and photons | content | 14 | Awaiting verification | strong | u24-13, u18-12, u24-05 |
-| 3.2.1.3.f | Particles, antiparticles and photons | content | 14 | Awaiting verification | moderate | u24-16 |
-| 3.2.1.4.a | Particle interactions | content | 14 | Awaiting verification | strong | u24-04 |
-| 3.2.1.4.b | Particle interactions | content | 14 | Awaiting verification | moderate | u24-05, u23-06, u49-14 |
-| 3.2.1.4.c | Particle interactions | content | 14 | Awaiting verification | strong | u24-08, u24-07, u24-05 |
-| 3.2.1.4.d | Particle interactions | content | 14 | Awaiting verification | strong | u24-05, u42-05 |
-| 3.2.1.4.e | Particle interactions | content | 14 | Awaiting verification | strong | u24-05, u24-14, u24-06 |
-| 3.2.1.4.f | Particle interactions | content | 14 | Awaiting verification | strong | u24-16, u40-18, u24-05 |
-| 3.2.1.5.a | Classification of particles | content | 15 | Awaiting verification | strong | u24-07, u24-02, u24-12 |
-| 3.2.1.5.b | Classification of particles | content | 15 | Awaiting verification | strong | u24-12 |
-| 3.2.1.5.c | Classification of particles | content | 15 | Awaiting verification | strong | u24-12, u24-15 |
-| 3.2.1.5.d | Classification of particles | content | 15 | Awaiting verification | strong | u24-12, u24-15 |
-| 3.2.1.5.e | Classification of particles | content | 15 | Awaiting verification | strong | u24-12 |
-| 3.2.1.5.f | Classification of particles | content | 15 | Awaiting verification | strong | u23-06 |
-| 3.2.1.5.g | Classification of particles | content | 15 | Awaiting verification | strong | u24-12, u43-11, u24-14 |
-| 3.2.1.5.h | Classification of particles | content | 15 | Awaiting verification | strong | u24-10, u24-06, u24-02 |
-| 3.2.1.5.i | Classification of particles | content | 15 | Awaiting verification | strong | u24-15, u24-01 |
-| 3.2.1.5.j | Classification of particles | content | 15 | Awaiting verification | strong | u24-14, u43-11 |
-| 3.2.1.5.k | Classification of particles | content | 15 | Awaiting verification | strong | u24-14, u24-06, u24-15 |
-| 3.2.1.5.l | Classification of particles | content | 15 | Awaiting verification | likely gap | none (nearest u24-15) |
-| 3.2.1.5.m | Classification of particles | content | 15 | Awaiting verification | strong | u24-15 |
-| 3.2.1.5.n | Classification of particles | content | 15 | Awaiting verification | strong | u24-15 |
-| 3.2.1.5.o | Classification of particles | content | 15 | Awaiting verification | moderate | u54-12 |
-| 3.2.1.6.a | Quarks and antiquarks | content | 16 | Awaiting verification | strong | u24-12, u24-15 |
-| 3.2.1.6.b | Quarks and antiquarks | content | 16 | Awaiting verification | strong | u24-12 |
-| 3.2.1.6.c | Quarks and antiquarks | content | 16 | Awaiting verification | strong | u24-12 |
-| 3.2.1.6.d | Quarks and antiquarks | content | 16 | Awaiting verification | strong | u24-12, u23-02 |
-| 3.2.1.7.a | Applications of conservation laws | content | 16 | Awaiting verification | moderate | u24-06, u24-10, u15-02 |
-| 3.2.1.7.b | Applications of conservation laws | content | 16 | Awaiting verification | strong | u24-15 |
-| 3.2.1.7.c | Applications of conservation laws | skill | 16 | Awaiting verification | strong | u24-15, u01-13 |
-| 3.2.2.1.a | The photoelectric effect | content | 16 | Awaiting verification | strong | u20-03 |
-| 3.2.2.1.b | The photoelectric effect | content | 16 | Awaiting verification | strong | u20-03 |
-| 3.2.2.1.c | The photoelectric effect | content | 16 | Awaiting verification | strong | u20-03, u49-10 |
-| 3.2.2.2.a | Collisions of electrons with atoms | content | 17 | Awaiting verification | moderate | u29-02 |
-| 3.2.2.2.b | Collisions of electrons with atoms | content | 17 | Awaiting verification | moderate | u29-02, u21-09, u21-07 |
-| 3.2.2.2.c | Collisions of electrons with atoms | content | 17 | Awaiting verification | strong | u24-30 |
-| 3.2.2.3.a | Energy levels and photon emission | content | 17 | Awaiting verification | strong | u49-10, u21-16, u21-19 |
-| 3.2.2.4.a | Wave-particle duality | skill | 17 | Awaiting verification | moderate | u20-05, u10-01 |
-| 3.2.2.4.b | Wave-particle duality | content | 17 | Awaiting verification | moderate | u20-06, u20-05 |
-| 3.2.2.4.c | Wave-particle duality | content | 17 | Awaiting verification | likely gap | none (nearest u20-05) |
-| 3.2.2.4.d | Wave-particle duality | content | 17 | Awaiting verification | strong | u49-18, u54-14 |
-| 3.3.1.1.a | Progressive waves | content | 18 | Awaiting verification | moderate | u06-03, u10-01 |
-| 3.3.1.2.a | Longitudinal and transverse waves | content | 18 | Awaiting verification | strong | u10-02 |
-| 3.3.1.2.b | Longitudinal and transverse waves | content | 18 | Awaiting verification | moderate | u10-02, u47-07, u18-01 |
-| 3.3.1.2.c | Longitudinal and transverse waves | content | 18 | Awaiting verification | strong | u18-01, u10-02, u47-07 |
-| 3.3.1.2.d | Longitudinal and transverse waves | content | 18 | Awaiting verification | strong | u10-15, u18-13, u10-02 |
-| 3.3.1.2.e | Longitudinal and transverse waves | content | 18 | Awaiting verification | moderate | u10-15, u19-20 |
-| 3.3.1.2.f | Longitudinal and transverse waves | content | 18 | Awaiting verification | strong | u10-15, u18-13 |
-| 3.3.1.3.a | Principle of superposition of waves and formation of stationary waves | content | 19 | Awaiting verification | moderate | u40-03, u10-10, u02-34 |
-| 3.3.1.3.b | Principle of superposition of waves and formation of stationary waves | content | 19 | Awaiting verification | strong | u10-10 |
-| 3.3.1.3.c | Principle of superposition of waves and formation of stationary waves | content | 19 | Awaiting verification | strong | u10-10 |
-| 3.3.1.3.d | Principle of superposition of waves and formation of stationary waves | content | 19 | Awaiting verification | moderate | u03-10 |
-| 3.3.1.3.e | Principle of superposition of waves and formation of stationary waves | content | 19 | Awaiting verification | moderate | u10-10, u18-06 |
-| 3.3.1.3.f | Principle of superposition of waves and formation of stationary waves | content | 19 | Awaiting verification | strong | u11-06 |
-| 3.3.1.3.RP1 | Principle of superposition of waves and formation of stationary waves | practical | 19 | Awaiting verification | strong | u10-04, u10-10, u07-03 |
-| 3.3.2.1.a | Interference | content | 20 | Awaiting verification | strong | u19-12, u10-08, u19-13 |
-| 3.3.2.1.b | Interference | content | 20 | Awaiting verification | strong | u19-12, u10-08, u36-13 |
-| 3.3.2.1.c | Interference | content | 20 | Awaiting verification | strong | u19-13, u10-08 |
-| 3.3.2.1.d | Interference | content | 20 | Awaiting verification | strong | u10-08, u19-13 |
-| 3.3.2.1.e | Interference | content | 20 | Awaiting verification | likely gap | none (nearest u44-06) |
-| 3.3.2.1.f | Interference | content | 20 | Awaiting verification | moderate | u10-08, u18-05, u18-06 |
-| 3.3.2.1.g | Interference | content | 20 | Awaiting verification | moderate | u17-27 |
-| 3.3.2.1.RP2 | Interference | practical | 20 | Awaiting verification | strong | u19-13, u10-08, u19-16 |
-| 3.3.2.2.a | Diffraction | content | 21 | Awaiting verification | strong | u19-16 |
-| 3.3.2.2.b | Diffraction | content | 21 | Awaiting verification | strong | u18-14, u19-17, u10-13 |
-| 3.3.2.2.c | Diffraction | content | 21 | Awaiting verification | moderate | u19-17 |
-| 3.3.2.2.d | Diffraction | content | 21 | Awaiting verification | strong | u19-17, u10-13, u19-16 |
-| 3.3.2.3.a | Refraction at a plane surface | content | 21 | Awaiting verification | moderate | u10-12, u18-15, u45-11 |
-| 3.3.2.3.b | Refraction at a plane surface | content | 21 | Awaiting verification | strong | u10-12, u19-26 |
-| 3.3.2.3.c | Refraction at a plane surface | content | 21 | Awaiting verification | strong | u18-15, u10-12, u19-26 |
-| 3.3.2.3.d | Refraction at a plane surface | content | 21 | Awaiting verification | strong | u19-26, u36-07, u45-11 |
-| 3.3.2.3.e | Refraction at a plane surface | content | 21 | Awaiting verification | moderate | u18-17, u19-26 |
-| 3.4.1.1.a | Scalars and vectors | content | 22 | Awaiting verification | strong | u01-06, u41-01, u02-26 |
-| 3.4.1.1.b | Scalars and vectors | content | 22 | Awaiting verification | strong | u04-30, u04-03, u04-05 |
-| 3.4.1.1.c | Scalars and vectors | content | 22 | Awaiting verification | moderate | u52-04, u17-26 |
-| 3.4.1.1.d | Scalars and vectors | content | 22 | Awaiting verification | moderate | u52-04 |
-| 3.4.1.1.e | Scalars and vectors | content | 22 | Awaiting verification | moderate | u01-06, u04-05, u02-07 |
-| 3.4.1.1.f | Scalars and vectors | content | 22 | Awaiting verification | strong | u04-15, u01-06, u04-05 |
-| 3.4.1.1.g | Scalars and vectors | content | 22 | Awaiting verification | moderate | u52-04 |
-| 3.4.1.1.h | Scalars and vectors | content | 22 | Awaiting verification | moderate | u04-12, u52-04 |
-| 3.4.1.2.a | Moments | content | 22 | Awaiting verification | strong | u05-03, u15-10, u04-31 |
-| 3.4.1.2.b | Moments | content | 22 | Awaiting verification | strong | u05-03, u07-02 |
-| 3.4.1.2.c | Moments | content | 22 | Awaiting verification | strong | u04-10, u15-10 |
-| 3.4.1.2.d | Moments | content | 22 | Awaiting verification | strong | u05-03 |
-| 3.4.1.2.e | Moments | content | 22 | Awaiting verification | moderate | u05-03, u05-04, u15-10 |
-| 3.4.1.2.f | Moments | content | 22 | Awaiting verification | strong | u05-04, u04-26, u07-02 |
-| 3.4.1.2.g | Moments | content | 22 | Awaiting verification | strong | u05-04, u07-02, u04-26 |
-| 3.4.1.3.a | Motion along a straight line | content | 23 | Awaiting verification | strong | u04-02, u04-04 |
-| 3.4.1.3.b | Motion along a straight line | content | 23 | Awaiting verification | moderate | u04-04, u04-05 |
-| 3.4.1.3.c | Motion along a straight line | content | 23 | Awaiting verification | strong | u04-04, u06-02, u04-03 |
-| 3.4.1.3.d | Motion along a straight line | content | 23 | Awaiting verification | moderate | u04-04, u06-02, u26-02 |
-| 3.4.1.3.RP3 | Motion along a straight line | practical | 23 | Awaiting verification | likely gap | none (nearest u35-03) |
-| 3.4.1.4.a | Projectile motion | content | 24 | Awaiting verification | strong | u49-05, u04-07, u04-05 |
-| 3.4.1.4.b | Projectile motion | content | 24 | Awaiting verification | moderate | u04-14 |
-| 3.4.1.4.c | Projectile motion | content | 24 | Awaiting verification | moderate | u04-14 |
-| 3.4.1.4.d | Projectile motion | content | 24 | Awaiting verification | moderate | u08-14, u04-07, u04-29 |
-| 3.4.1.4.e | Projectile motion | content | 24 | Awaiting verification | moderate | u04-07, u04-30 |
-| 3.4.1.4.f | Projectile motion | content | 24 | Awaiting verification | strong | u04-07 |
-| 3.4.1.4.g | Projectile motion | content | 24 | Awaiting verification | strong | u04-07 |
-| 3.4.1.5.a | Newton’s laws of motion | content | 24 | Awaiting verification | moderate | u04-10, u14-05, u52-06 |
-| 3.4.1.5.b | Newton’s laws of motion | content | 24 | Awaiting verification | strong | u04-10, u52-06, u26-07 |
-| 3.4.1.6.a | Momentum | content | 25 | Awaiting verification | strong | u04-25, u08-06, u02-11 |
-| 3.4.1.6.b | Momentum | content | 25 | Awaiting verification | moderate | u08-03, u51-06, u52-01 |
-| 3.4.1.6.c | Momentum | content | 25 | Awaiting verification | strong | u04-22, u47-13 |
-| 3.4.1.6.d | Momentum | content | 25 | Awaiting verification | strong | u02-12, u04-04, u51-07 |
-| 3.4.1.6.e | Momentum | content | 25 | Awaiting verification | strong | u47-13 |
-| 3.4.1.6.f | Momentum | content | 25 | Awaiting verification | strong | u04-24, u04-25 |
-| 3.4.1.6.g | Momentum | content | 25 | Awaiting verification | likely gap | none (nearest u01-13) |
-| 3.4.1.7.a | Work, energy and power | content | 25 | Awaiting verification | moderate | u12-03, u04-18 |
-| 3.4.1.7.b | Work, energy and power | content | 25 | Awaiting verification | moderate | u02-12, u04-21, u04-04 |
-| 3.4.1.8.a | Conservation of energy | content | 26 | Awaiting verification | strong | u52-01, u04-19, u01-13 |
-| 3.4.1.8.b | Conservation of energy | content | 26 | Awaiting verification | moderate | u04-19 |
-| 3.4.2.1.a | Bulk properties of solids | content | 26 | Awaiting verification | strong | u09-05, u09-14 |
-| 3.4.2.1.b | Bulk properties of solids | content | 26 | Awaiting verification | strong | u09-02, u09-01 |
-| 3.4.2.1.c | Bulk properties of solids | content | 26 | Awaiting verification | moderate | u09-06, u45-07, u09-01 |
-| 3.4.2.1.d | Bulk properties of solids | content | 26 | Awaiting verification | likely gap | none (nearest u09-08) |
-| 3.4.2.1.e | Bulk properties of solids | content | 26 | Awaiting verification | strong | u04-19, u09-05, u09-08 |
-| 3.4.2.1.f | Bulk properties of solids | content | 26 | Awaiting verification | strong | u34-17, u09-01, u09-02 |
-| 3.4.2.1.g | Bulk properties of solids | content | 26 | Awaiting verification | moderate | u53-17 |
-| 3.4.2.2.a | The Young modulus | content | 27 | Awaiting verification | strong | u09-02 |
-| 3.4.2.2.RP4 | The Young modulus | practical | 27 | Awaiting verification | strong | u09-02 |
-| 3.5.1.1.a | Basics of electricity | content | 27 | Awaiting verification | strong | u15-09, u15-07 |
-| 3.5.1.1.b | Basics of electricity | content | 27 | Awaiting verification | moderate | u16-24 |
-| 3.5.1.2.a | Current–voltage characteristics | content | 27 | Awaiting verification | strong | u16-03 |
-| 3.5.1.2.b | Current–voltage characteristics | content | 27 | Awaiting verification | strong | u16-03 |
-| 3.5.1.2.c | Current–voltage characteristics | content | 27 | Awaiting verification | moderate | u16-24 |
-| 3.5.1.2.d | Current–voltage characteristics | content | 27 | Awaiting verification | moderate | u16-03, u16-08, u04-04 |
-| 3.5.1.3.a | Resistivity | content | 28 | Awaiting verification | strong | u16-02, u27-16 |
-| 3.5.1.3.b | Resistivity | content | 28 | Awaiting verification | strong | u16-02 |
-| 3.5.1.3.c | Resistivity | content | 28 | Awaiting verification | strong | u16-02 |
-| 3.5.1.3.d | Resistivity | content | 28 | Awaiting verification | strong | u27-23, u16-02, u45-14 |
-| 3.5.1.3.e | Resistivity | content | 28 | Awaiting verification | moderate | u27-23, u45-14, u17-10 |
-| 3.5.1.3.f | Resistivity | content | 28 | Awaiting verification | strong | u27-23, u45-14 |
-| 3.5.1.3.RP5 | Resistivity | practical | 28 | Awaiting verification | moderate | u16-24, u16-02, u27-16 |
-| 3.5.1.4.a | Circuits | content | 28 | Awaiting verification | strong | u16-05, u15-17, u16-19 |
-| 3.5.1.4.b | Circuits | content | 28 | Awaiting verification | strong | u16-06 |
-| 3.5.1.5.a | Potential divider | content | 29 | Awaiting verification | moderate | u16-05 |
-| 3.5.1.5.b | Potential divider | content | 29 | Awaiting verification | strong | u16-05 |
-| 3.5.1.6.a | Electromotive force and internal resistance | content | 29 | Awaiting verification | moderate | u16-07, u16-08 |
-| 3.5.1.6.RP6 | Electromotive force and internal resistance | practical | 29 | Awaiting verification | strong | u16-07, u16-08 |
-| 3.6.1.1.a | Circular motion | content | 30 | Awaiting verification | strong | u04-16, u04-17, u05-01 |
-| 3.6.1.1.b | Circular motion | content | 30 | Awaiting verification | strong | u04-16 |
-| 3.6.1.1.c | Circular motion | content | 30 | Awaiting verification | strong | u04-17, u04-16 |
-| 3.6.1.1.d | Circular motion | content | 30 | Awaiting verification | strong | u04-16, u04-17, u07-06 |
-| 3.6.1.2.a | Simple harmonic motion (SHM) | content | 30 | Awaiting verification | strong | u06-02 |
-| 3.6.1.2.b | Simple harmonic motion (SHM) | content | 30 | Awaiting verification | strong | u06-02 |
-| 3.6.1.2.c | Simple harmonic motion (SHM) | content | 30 | Awaiting verification | moderate | u51-07, u04-04, u03-14 |
-| 3.6.1.2.d | Simple harmonic motion (SHM) | content | 30 | Awaiting verification | strong | u06-02 |
-| 3.6.1.3.a | Simple harmonic systems | content | 31 | Awaiting verification | moderate | u06-04 |
-| 3.6.1.3.b | Simple harmonic systems | content | 31 | Awaiting verification | strong | u06-06, u04-02, u06-02 |
-| 3.6.1.3.c | Simple harmonic systems | content | 31 | Awaiting verification | strong | u06-07, u29-07, u06-15 |
-| 3.6.1.3.RP7 | Simple harmonic systems | practical | 31 | Awaiting verification | strong | u06-04 |
-| 3.6.1.4.a | Forced vibrations and resonance | content | 31 | Awaiting verification | moderate | u47-01 |
-| 3.6.1.4.b | Forced vibrations and resonance | content | 31 | Awaiting verification | strong | u47-01, u06-10 |
-| 3.6.1.4.c | Forced vibrations and resonance | content | 31 | Awaiting verification | moderate | u47-01 |
-| 3.6.2.1.a | Thermal energy transfer | content | 32 | Awaiting verification | moderate | u12-03, u12-10 |
-| 3.6.2.1.b | Thermal energy transfer | content | 32 | Awaiting verification | moderate | u12-10, u12-31 |
-| 3.6.2.1.c | Thermal energy transfer | content | 32 | Awaiting verification | strong | u12-05, u12-04, u12-03 |
-| 3.6.2.2.a | Ideal gases | content | 32 | Awaiting verification | moderate | u12-10, u12-28, u03-14 |
-| 3.6.2.2.b | Ideal gases | content | 32 | Awaiting verification | strong | u13-10, u12-26, u12-10 |
-| 3.6.2.2.c | Ideal gases | content | 32 | Awaiting verification | moderate | u12-10, u12-28, u13-10 |
-| 3.6.2.2.d | Ideal gases | content | 32 | Awaiting verification | strong | u13-05, u12-10, u12-28 |
-| 3.6.2.2.RP8 | Ideal gases | practical | 32 | Awaiting verification | strong | u12-10 |
-| 3.6.2.3.a | Molecular kinetic theory model | content | 33 | Awaiting verification | moderate | u34-07, u22-18 |
-| 3.6.2.3.b | Molecular kinetic theory model | content | 33 | Awaiting verification | strong | u50-02, u13-10, u03-14 |
-| 3.6.2.3.c | Molecular kinetic theory model | skill | 33 | Awaiting verification | moderate | u13-10, u50-03 |
-| 3.6.2.3.d | Molecular kinetic theory model | content | 33 | Awaiting verification | strong | u51-03 |
-| 3.6.2.3.e | Molecular kinetic theory model | content | 33 | Awaiting verification | strong | u25-15, u01-13, u52-05 |
-| 3.6.2.3.f | Molecular kinetic theory model | content | 33 | Awaiting verification | strong | u13-10 |
-| 3.6.2.3.g | Molecular kinetic theory model | content | 33 | Awaiting verification | moderate | u13-10, u12-01 |
-| 3.7.1.a | Fields | content | 34 | Awaiting verification | moderate | u07-02, u17-01 |
-| 3.7.1.b | Fields | skill | 34 | Awaiting verification | moderate | u07-02, u24-03 |
-| 3.7.1.c | Fields | content | 34 | Awaiting verification | strong | u17-02, u17-01 |
-| 3.7.1.d | Fields | content | 34 | Awaiting verification | moderate | u07-02, u52-04, u15-06 |
-| 3.7.2.1.a | Newton's law | content | 34 | Awaiting verification | strong | u07-01, u24-08, u49-06 |
-| 3.7.2.1.b | Newton's law | content | 34 | Awaiting verification | moderate | u07-01, u07-02, u07-08 |
-| 3.7.2.2.a | Gravitational field strength | content | 34 | Awaiting verification | moderate | u07-03, u07-02 |
-| 3.7.2.3.a | Gravitational potential | content | 35 | Awaiting verification | strong | u07-04 |
-| 3.7.2.3.b | Gravitational potential | content | 35 | Awaiting verification | strong | u07-04 |
-| 3.7.2.3.c | Gravitational potential | content | 35 | Awaiting verification | strong | u07-04 |
-| 3.7.2.3.d | Gravitational potential | content | 35 | Awaiting verification | strong | u07-04 |
-| 3.7.2.3.e | Gravitational potential | content | 35 | Awaiting verification | moderate | u07-04, u52-15 |
-| 3.7.2.3.f | Gravitational potential | content | 35 | Awaiting verification | moderate | u07-03, u40-11, u51-02 |
-| 3.7.2.3.g | Gravitational potential | content | 35 | Awaiting verification | moderate | u04-04, u51-07, u02-12 |
-| 3.7.2.4.a | Orbits of planets and satellites | content | 35 | Awaiting verification | strong | u07-06 |
-| 3.7.2.4.b | Orbits of planets and satellites | content | 35 | Awaiting verification | strong | u07-06 |
-| 3.7.2.4.c | Orbits of planets and satellites | content | 35 | Awaiting verification | strong | u07-06, u07-05 |
-| 3.7.2.4.d | Orbits of planets and satellites | content | 35 | Awaiting verification | moderate | u07-06, u07-09 |
-| 3.7.2.4.e | Orbits of planets and satellites | content | 35 | Awaiting verification | strong | u07-06, u07-09 |
-| 3.7.3.1.a | Coulomb's law | content | 36 | Awaiting verification | moderate | u15-04 |
-| 3.7.3.1.b | Coulomb's law | content | 36 | Awaiting verification | moderate | u07-02, u15-05, u21-02 |
-| 3.7.3.1.c | Coulomb's law | content | 36 | Awaiting verification | moderate | u15-04, u15-14, u07-02 |
-| 3.7.3.2.a | Electric field strength | content | 36 | Awaiting verification | strong | u15-06, u51-02, u15-05 |
-| 3.7.3.2.b | Electric field strength | content | 36 | Awaiting verification | strong | u15-05, u15-06 |
-| 3.7.3.2.c | Electric field strength | content | 36 | Awaiting verification | moderate | u15-05 |
-| 3.7.3.2.d | Electric field strength | content | 36 | Awaiting verification | moderate | u15-05, u15-06 |
-| 3.7.3.3.a | Electric potential | content | 37 | Awaiting verification | strong | u15-07, u07-04, u15-08 |
-| 3.7.3.3.b | Electric potential | content | 37 | Awaiting verification | strong | u15-06, u07-04, u15-14 |
-| 3.7.3.3.c | Electric potential | content | 37 | Awaiting verification | strong | u15-14, u07-04, u02-23 |
-| 3.7.3.3.d | Electric potential | content | 37 | Awaiting verification | moderate | u51-02 |
-| 3.7.3.3.e | Electric potential | content | 37 | Awaiting verification | moderate | u04-04, u51-07, u02-12 |
-| 3.7.4.1.a | Capacitance | content | 37 | Awaiting verification | strong | u15-15 |
-| 3.7.4.2.a | Parallel plate capacitor | content | 37 | Awaiting verification | strong | u15-03, u27-20, u45-12 |
-| 3.7.4.2.b | Parallel plate capacitor | skill | 37 | Awaiting verification | moderate | u19-22, u45-12 |
-| 3.7.4.3.a | Energy stored by a capacitor | content | 38 | Awaiting verification | strong | u02-12, u51-07, u04-04 |
-| 3.7.4.3.b | Energy stored by a capacitor | content | 38 | Awaiting verification | strong | u15-18, u46-13, u03-29 |
-| 3.7.4.4.a | Capacitor charge and discharge | content | 38 | Awaiting verification | strong | u16-11 |
-| 3.7.4.4.b | Capacitor charge and discharge | content | 38 | Awaiting verification | strong | u51-07, u04-04, u16-11 |
-| 3.7.4.4.c | Capacitor charge and discharge | content | 38 | Awaiting verification | strong | u16-11 |
-| 3.7.4.4.d | Capacitor charge and discharge | content | 38 | Awaiting verification | likely gap | none (nearest u16-11) |
-| 3.7.4.4.e | Capacitor charge and discharge | content | 38 | Awaiting verification | moderate | u16-11 |
-| 3.7.4.4.f | Capacitor charge and discharge | content | 38 | Awaiting verification | moderate | u16-11 |
-| 3.7.4.4.RP9 | Capacitor charge and discharge | practical | 38 | Awaiting verification | moderate | u16-11 |
-| 3.7.5.1.a | Magnetic flux density | content | 39 | Awaiting verification | strong | u17-04 |
-| 3.7.5.1.b | Magnetic flux density | content | 39 | Awaiting verification | strong | u17-04 |
-| 3.7.5.1.c | Magnetic flux density | content | 39 | Awaiting verification | strong | u17-09, u18-03, u17-01 |
-| 3.7.5.1.RP10 | Magnetic flux density | practical | 39 | Awaiting verification | moderate | u17-04 |
-| 3.7.5.2.a | Moving charges in a magnetic field | content | 39 | Awaiting verification | strong | u17-02, u17-03 |
-| 3.7.5.2.b | Moving charges in a magnetic field | content | 39 | Awaiting verification | moderate | u17-02, u17-05, u15-06 |
-| 3.7.5.2.c | Moving charges in a magnetic field | content | 39 | Awaiting verification | strong | u17-05 |
-| 3.7.5.3.a | Magnetic flux and flux linkage | content | 39 | Awaiting verification | strong | u17-09 |
-| 3.7.5.3.b | Magnetic flux and flux linkage | content | 39 | Awaiting verification | strong | u17-09 |
-| 3.7.5.3.c | Magnetic flux and flux linkage | content | 39 | Awaiting verification | strong | u17-09 |
-| 3.7.5.3.RP11 | Magnetic flux and flux linkage | practical | 39 | Awaiting verification | strong | u17-09 |
-| 3.7.5.4.a | Electromagnetic induction | content | 40 | Awaiting verification | likely gap | none (nearest u17-10) |
-| 3.7.5.4.b | Electromagnetic induction | content | 40 | Awaiting verification | strong | u17-10, u17-11, u17-12 |
-| 3.7.5.4.c | Electromagnetic induction | content | 40 | Awaiting verification | strong | u17-11, u17-09 |
-| 3.7.5.5.a | Alternating currents | content | 40 | Awaiting verification | strong | u16-17 |
-| 3.7.5.5.b | Alternating currents | content | 40 | Awaiting verification | strong | u16-17, u16-16 |
-| 3.7.5.5.c | Alternating currents | content | 40 | Awaiting verification | strong | u03-25 |
-| 3.7.5.6.a | The operation of a transformer | content | 41 | Awaiting verification | strong | u16-21, u17-10 |
-| 3.7.5.6.b | The operation of a transformer | content | 41 | Awaiting verification | moderate | u16-21 |
-| 3.7.5.6.c | The operation of a transformer | content | 41 | Awaiting verification | strong | u16-09 |
-| 3.8.1.1.a | Rutherford scattering | content | 41 | Awaiting verification | strong | u21-02 |
-| 3.8.1.1.b | Rutherford scattering | content | 41 | Awaiting verification | strong | u49-09, u21-02 |
-| 3.8.1.2.a | α, β and γ radiation | content | 42 | Awaiting verification | moderate | u44-22, u11-16 |
-| 3.8.1.2.b | α, β and γ radiation | content | 42 | Awaiting verification | likely gap | none (nearest u23-21) |
-| 3.8.1.2.c | α, β and γ radiation | content | 42 | Awaiting verification | moderate | u07-08, u39-26, u52-16 |
-| 3.8.1.2.d | α, β and γ radiation | content | 42 | Awaiting verification | moderate | u43-16, u53-06, u35-05 |
-| 3.8.1.2.e | α, β and γ radiation | content | 42 | Awaiting verification | moderate | u44-22, u03-10 |
-| 3.8.1.2.f | α, β and γ radiation | content | 42 | Awaiting verification | strong | u23-25, u44-22, u35-22 |
-| 3.8.1.2.RP12 | α, β and γ radiation | practical | 42 | Awaiting verification | moderate | u23-21, u43-16, u35-05 |
-| 3.8.1.3.a | Radioactive decay | content | 42 | Awaiting verification | strong | u23-08 |
-| 3.8.1.3.b | Radioactive decay | content | 42 | Awaiting verification | likely gap | none (nearest u06-04) |
-| 3.8.1.3.c | Radioactive decay | content | 42 | Awaiting verification | moderate | u23-10, u23-08, u51-07 |
-| 3.8.1.3.d | Radioactive decay | content | 42 | Awaiting verification | moderate | u23-10 |
-| 3.8.1.4.a | Nuclear instability | content | 43 | Awaiting verification | strong | u23-07 |
-| 3.8.1.4.b | Nuclear instability | content | 43 | Awaiting verification | strong | u23-08, u23-09, u23-07 |
-| 3.8.1.4.c | Nuclear instability | content | 43 | Awaiting verification | strong | u23-09, u23-08, u23-10 |
-| 3.8.1.4.d | Nuclear instability | content | 43 | Awaiting verification | moderate | u49-19, u51-02, u23-07 |
-| 3.8.1.4.e | Nuclear instability | content | 43 | Awaiting verification | moderate | u35-05 |
-| 3.8.1.5.a | Nuclear radius | content | 43 | Awaiting verification | moderate | u21-02 |
-| 3.8.1.5.b | Nuclear radius | content | 43 | Awaiting verification | moderate | u23-03 |
-| 3.8.1.5.c | Nuclear radius | content | 43 | Awaiting verification | strong | u23-03 |
-| 3.8.1.5.d | Nuclear radius | content | 43 | Awaiting verification | strong | u23-03 |
-| 3.8.1.5.e | Nuclear radius | skill | 43 | Awaiting verification | strong | u20-03, u21-02, u19-03 |
-| 3.8.1.6.a | Mass and energy | content | 44 | Awaiting verification | moderate | u23-05, u23-04 |
-| 3.8.1.6.b | Mass and energy | content | 44 | Awaiting verification | strong | u23-04, u49-12, u23-05 |
-| 3.8.1.6.c | Mass and energy | content | 44 | Awaiting verification | strong | u01-05, u23-05, u46-01 |
-| 3.8.1.6.d | Mass and energy | content | 44 | Awaiting verification | strong | u23-04, u49-12, u46-08 |
-| 3.8.1.6.e | Mass and energy | content | 44 | Awaiting verification | strong | u23-05, u49-12, u46-08 |
-| 3.8.1.6.f | Mass and energy | content | 44 | Awaiting verification | strong | u23-04, u23-05 |
-| 3.8.1.6.g | Mass and energy | content | 44 | Awaiting verification | strong | u23-04, u46-08 |
-| 3.8.1.6.h | Mass and energy | content | 44 | Awaiting verification | strong | u49-12, u51-13 |
-| 3.8.1.7.a | Induced fission | content | 44 | Awaiting verification | strong | u23-16, u46-08, u49-12 |
-| 3.8.1.7.b | Induced fission | content | 44 | Awaiting verification | strong | u23-17, u46-08 |
-| 3.8.1.7.c | Induced fission | skill | 44 | Awaiting verification | strong | u23-18 |
-| 3.8.1.7.d | Induced fission | content | 44 | Awaiting verification | strong | u46-08, u23-17 |
-| 3.8.1.8.a | Safety aspects | content | 45 | Awaiting verification | moderate | u23-17 |
-| 3.8.1.8.b | Safety aspects | content | 45 | Awaiting verification | moderate | u23-25 |
-| 3.8.1.8.c | Safety aspects | content | 45 | Awaiting verification | strong | u23-25 |
-| 3.9.1.1.a | Astronomical telescope consisting of two converging lenses | content | 45 | Awaiting verification | moderate | u19-06, u19-05 |
-| 3.9.1.1.b | Astronomical telescope consisting of two converging lenses | content | 45 | Awaiting verification | moderate | u19-06, u19-07 |
-| 3.9.1.1.c | Astronomical telescope consisting of two converging lenses | content | 45 | Awaiting verification | likely gap | none (nearest u19-06) |
-| 3.9.1.2.a | Reflecting telescopes | content | 45 | Awaiting verification | moderate | u19-05, u19-09 |
-| 3.9.1.3.a | Single dish radio telescopes, I-R, U-V and X-ray telescopes | content | 46 | Awaiting verification | moderate | u18-05 |
-| 3.9.1.4.a | Advantages of large diameter telescopes | content | 46 | Awaiting verification | strong | u19-09 |
-| 3.9.1.4.b | Advantages of large diameter telescopes | content | 46 | Awaiting verification | moderate | u10-13 |
-| 3.9.1.4.c | Advantages of large diameter telescopes | skill | 46 | Awaiting verification | strong | u05-01 |
-| 3.9.1.4.d | Advantages of large diameter telescopes | content | 46 | Awaiting verification | moderate | u43-04 |
-| 3.9.2.1.a | Classification by luminosity | content | 46 | Awaiting verification | moderate | u32-14, u32-11 |
-| 3.9.2.1.b | Classification by luminosity | content | 46 | Awaiting verification | moderate | u31-05 |
-| 3.9.2.1.c | Classification by luminosity | content | 46 | Awaiting verification | moderate | u30-06 |
-| 3.9.2.1.d | Classification by luminosity | content | 46 | Awaiting verification | moderate | u18-18, u32-05 |
-| 3.9.2.1.e | Classification by luminosity | content | 46 | Awaiting verification | moderate | u31-05, u18-18 |
-| 3.9.2.2.a | Absolute magnitude, M | content | 46 | Awaiting verification | moderate | u45-13, u39-16 |
-| 3.9.2.3.a | Classification by temperature, black-body radiation | content | 47 | Awaiting verification | strong | u13-18, u14-07 |
-| 3.9.2.3.b | Classification by temperature, black-body radiation | content | 47 | Awaiting verification | moderate | u14-07, u13-18 |
-| 3.9.2.3.c | Classification by temperature, black-body radiation | content | 47 | Awaiting verification | moderate | u14-07, u52-06 |
-| 3.9.2.3.d | Classification by temperature, black-body radiation | content | 47 | Awaiting verification | strong | u18-18, u20-02 |
-| 3.9.2.3.e | Classification by temperature, black-body radiation | content | 47 | Awaiting verification | strong | u14-06, u13-18 |
-| 3.9.2.4.a | Principles of the use of stellar spectral classes | content | 47 | Awaiting verification | moderate | u30-06 |
-| 3.9.2.5.a | The Hertzsprung-Russell (HR) diagram | content | 48 | Awaiting verification | moderate | u30-07, u30-08, u30-06 |
-| 3.9.2.5.b | The Hertzsprung-Russell (HR) diagram | content | 48 | Awaiting verification | moderate | u30-06 |
-| 3.9.2.5.c | The Hertzsprung-Russell (HR) diagram | skill | 48 | Awaiting verification | moderate | u30-02, u30-07, u30-08 |
-| 3.9.2.6.a | Supernovae, neutron stars and black holes | content | 48 | Awaiting verification | moderate | u26-15, u07-05, u30-10 |
-| 3.9.2.6.b | Supernovae, neutron stars and black holes | content | 48 | Awaiting verification | moderate | u30-30 |
-| 3.9.2.6.c | Supernovae, neutron stars and black holes | skill | 48 | Awaiting verification | strong | u30-12, u26-15, u30-27 |
-| 3.9.2.6.d | Supernovae, neutron stars and black holes | content | 48 | Awaiting verification | strong | u26-15, u26-10 |
-| 3.9.3.1.a | Doppler effect | content | 48 | Awaiting verification | moderate | u07-11 |
-| 3.9.3.1.b | Doppler effect | content | 48 | Awaiting verification | strong | u25-20, u30-28, u30-27 |
-| 3.9.3.2.a | Hubble's law | content | 49 | Awaiting verification | moderate | u31-04, u26-20, u31-07 |
-| 3.9.3.2.b | Hubble's law | content | 49 | Awaiting verification | moderate | u31-07 |
-| 3.9.3.3.a | Quasars | content | 49 | Awaiting verification | moderate | u30-28, u30-27, u19-09 |
-| 3.9.3.3.b | Quasars | content | 49 | Awaiting verification | strong | u30-28, u30-27 |
-| 3.9.3.3.c | Quasars | content | 49 | Awaiting verification | strong | u30-27, u30-12 |
-| 3.9.3.4.a | Detection of exoplanets | content | 49 | Awaiting verification | strong | u48-17, u30-17 |
-| 3.9.3.4.b | Detection of exoplanets | content | 49 | Awaiting verification | moderate | u48-17, u30-17 |
-| 3.9.3.4.c | Detection of exoplanets | content | 49 | Awaiting verification | likely gap | none (nearest u23-04) |
-| 3.10.1.1.a | Physics of vision | content | 49 | Awaiting verification | moderate | u03-20, u36-04, u51-02 |
-| 3.10.1.1.b | Physics of vision | content | 49 | Awaiting verification | strong | u19-08, u35-18, u35-01 |
-| 3.10.1.2.a | Defects of vision and their correction using lenses | content | 50 | Awaiting verification | strong | u19-06 |
-| 3.10.1.2.b | Defects of vision and their correction using lenses | content | 50 | Awaiting verification | moderate | u19-06 |
-| 3.10.1.2.c | Defects of vision and their correction using lenses | content | 50 | Awaiting verification | likely gap | none (nearest u51-13) |
-| 3.10.2.1.a | Ear as a sound detection system | content | 50 | Awaiting verification | strong | u11-20, u11-03, u11-04 |
-| 3.10.2.2.a | Sensitivity and frequency response | content | 50 | Awaiting verification | moderate | u11-04, u10-17 |
-| 3.10.2.2.b | Sensitivity and frequency response | content | 50 | Awaiting verification | moderate | u11-03, u11-04, u11-02 |
-| 3.10.2.2.c | Sensitivity and frequency response | content | 50 | Awaiting verification | strong | u11-02 |
-| 3.10.2.3.a | Defects of hearing | content | 50 | Awaiting verification | moderate | u11-19 |
-| 3.10.3.1.a | Simple ECG machines and the normal ECG waveform | content | 51 | Awaiting verification | moderate | u51-01, u50-19 |
-| 3.10.4.1.a | Ultrasound imaging | content | 51 | Awaiting verification | strong | u35-08, u11-11, u10-11 |
-| 3.10.4.1.b | Ultrasound imaging | content | 51 | Awaiting verification | moderate | u35-08, u11-15, u53-06 |
-| 3.10.4.1.c | Ultrasound imaging | content | 51 | Awaiting verification | moderate | u11-15, u35-08, u53-06 |
-| 3.10.4.1.d | Ultrasound imaging | content | 51 | Awaiting verification | likely gap | none (nearest u11-15) |
-| 3.10.4.1.e | Ultrasound imaging | content | 51 | Awaiting verification | moderate | u10-11 |
-| 3.10.4.1.f | Ultrasound imaging | content | 51 | Awaiting verification | likely gap | none (nearest u35-09) |
-| 3.10.4.2.a | Fibre optics and endoscopy | content | 51 | Awaiting verification | strong | u19-26, u36-07 |
-| 3.10.4.2.b | Fibre optics and endoscopy | content | 51 | Awaiting verification | moderate | u19-26, u36-07, u35-19 |
-| 3.10.4.3.a | Magnetic resonance (MR) scanner | content | 52 | Awaiting verification | moderate | u35-04 |
-| 3.10.4.3.b | Magnetic resonance (MR) scanner | content | 52 | Awaiting verification | moderate | u35-04, u23-23 |
-| 3.10.5.1.a | The physics of diagnostic X-rays | content | 52 | Awaiting verification | strong | u35-02 |
-| 3.10.5.1.b | The physics of diagnostic X-rays | content | 52 | Awaiting verification | moderate | u35-02, u34-18, u35-01 |
-| 3.10.5.2.a | Image detection and enhancement | content | 52 | Awaiting verification | moderate | u35-18, u23-20 |
-| 3.10.5.2.b | Image detection and enhancement | content | 52 | Awaiting verification | moderate | u35-02 |
-| 3.10.5.3.a | Absorption of X-rays | content | 53 | Awaiting verification | strong | u35-03, u23-21 |
-| 3.10.5.3.b | Absorption of X-rays | content | 53 | Awaiting verification | moderate | u35-03, u18-11 |
-| 3.10.5.4.a | CT scanner | content | 53 | Awaiting verification | moderate | u18-22, u35-18 |
-| 3.10.6.1.a | Imaging techniques | content | 53 | Awaiting verification | moderate | u35-05 |
-| 3.10.6.1.b | Imaging techniques | content | 53 | Awaiting verification | moderate | u35-05 |
-| 3.10.6.1.c | Imaging techniques | content | 53 | Awaiting verification | moderate | u18-12, u35-07, u35-20 |
-| 3.10.6.2.a | Half-life | content | 53 | Awaiting verification | strong | u35-05 |
-| 3.10.6.3.a | Gamma camera | content | 54 | Awaiting verification | strong | u43-05 |
-| 3.10.6.4.a | Use of high-energy X-rays | content | 54 | Awaiting verification | strong | u30-30, u18-11 |
-| 3.10.6.5.a | Use of radioactive implants | content | 54 | Awaiting verification | moderate | u23-09, u35-14, u23-08 |
-| 3.10.6.6.a | Imaging comparisons | content | 54 | Awaiting verification | moderate | u35-01, u11-15 |
-| 3.11.1.1.a | Concept of moment of inertia | content | 54 | Awaiting verification | strong | u05-04 |
-| 3.11.1.1.b | Concept of moment of inertia | content | 54 | Awaiting verification | moderate | u05-04, u48-10 |
-| 3.11.1.2.a | Rotational kinetic energy | content | 55 | Awaiting verification | strong | u05-05 |
-| 3.11.1.2.b | Rotational kinetic energy | content | 55 | Awaiting verification | strong | u05-05 |
-| 3.11.1.2.c | Rotational kinetic energy | content | 55 | Awaiting verification | moderate | u05-05 |
-| 3.11.1.3.a | Rotational motion | content | 55 | Awaiting verification | moderate | u05-01 |
-| 3.11.1.4.a | Torque and angular acceleration | content | 55 | Awaiting verification | likely gap | none (nearest u05-07) |
-| 3.11.1.5.a | Angular momentum | content | 55 | Awaiting verification | strong | u52-05, u05-07, u01-13 |
-| 3.11.1.5.b | Angular momentum | content | 55 | Awaiting verification | strong | u47-13, u04-22, u52-05 |
-| 3.11.1.6.a | Work and power | content | 56 | Awaiting verification | moderate | u02-07, u05-13, u12-08 |
-| 3.11.2.1.a | First law of thermodynamics | content | 56 | Awaiting verification | strong | u04-18, u12-07, u12-03 |
-| 3.11.2.1.b | First law of thermodynamics | content | 56 | Awaiting verification | strong | u12-07, u12-16, u12-02 |
-| 3.11.2.2.a | Non-flow processes | content | 56 | Awaiting verification | strong | u12-10, u12-08 |
-| 3.11.2.3.a | The p–V diagram | content | 56 | Awaiting verification | strong | u51-02 |
-| 3.11.2.3.b | The p–V diagram | content | 56 | Awaiting verification | moderate | u12-09, u02-12, u51-07 |
-| 3.11.2.3.c | The p–V diagram | content | 56 | Awaiting verification | moderate | u12-09 |
-| 3.11.2.4.a | Engine cycles | content | 57 | Awaiting verification | moderate | u12-09, u12-27 |
-| 3.11.2.4.b | Engine cycles | content | 57 | Awaiting verification | moderate | u12-09 |
-| 3.11.2.5.a | Second Law and engines | content | 58 | Awaiting verification | moderate | u12-13, u12-27, u12-19 |
-| 3.11.2.5.b | Second Law and engines | content | 58 | Awaiting verification | moderate | u12-13, u12-27 |
-| 3.11.2.5.c | Second Law and engines | content | 58 | Awaiting verification | moderate | u12-13 |
-| 3.11.2.6.a | Reversed heat engines | content | 59 | Awaiting verification | strong | u12-14 |
-| 3.11.2.6.b | Reversed heat engines | content | 59 | Awaiting verification | strong | u12-14, u46-15 |
-| 3.12.1.1.a | Cathode rays | content | 59 | Awaiting verification | moderate | u35-02, u18-12, u18-11 |
-| 3.12.1.2.a | Thermionic emission of electrons | content | 59 | Awaiting verification | moderate | u20-08, u36-02, u20-31 |
-| 3.12.1.2.b | Thermionic emission of electrons | content | 59 | Awaiting verification | strong | u20-06, u47-18, u26-02 |
-| 3.12.1.3.a | Specific charge of the electron | content | 60 | Awaiting verification | moderate | u21-08, u21-03 |
-| 3.12.1.4.a | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Awaiting verification | moderate | u15-16 |
-| 3.12.1.4.b | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Awaiting verification | moderate | u15-05, u04-30, u15-06 |
-| 3.12.1.4.c | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Awaiting verification | moderate | u08-19, u08-10, u04-30 |
-| 3.12.1.4.d | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Awaiting verification | strong | u15-02, u15-05 |
-| 3.12.2.1.a | Newton’s corpuscular theory of light | content | 60 | Awaiting verification | moderate | u19-12, u10-04 |
-| 3.12.2.1.b | Newton’s corpuscular theory of light | content | 60 | Awaiting verification | moderate | u19-12 |
-| 3.12.2.2.a | Significance of Young’s double slits experiment | content | 60 | Awaiting verification | moderate | u19-13 |
-| 3.12.2.3.a | Electromagnetic waves | content | 61 | Awaiting verification | strong | u49-08, u18-01 |
-| 3.12.2.3.b | Electromagnetic waves | content | 61 | Awaiting verification | moderate | u49-08 |
-| 3.12.2.4.a | The discovery of photoelectricity | content | 61 | Awaiting verification | strong | u13-18, u49-10, u01-16 |
-| 3.12.2.4.b | The discovery of photoelectricity | content | 61 | Awaiting verification | strong | u13-18, u49-10, u20-01 |
-| 3.12.2.4.c | The discovery of photoelectricity | content | 61 | Awaiting verification | moderate | u49-10, u18-04, u20-03 |
-| 3.12.2.5.a | Wave–particle duality | content | 61 | Awaiting verification | moderate | u20-06 |
-| 3.12.2.6.a | Electron microscopes | content | 61 | Awaiting verification | strong | u20-23 |
-| 3.12.3.1.a | The Michelson-Morley experiment | content | 62 | Awaiting verification | moderate | u19-18, u25-04 |
-| 3.12.3.1.b | The Michelson-Morley experiment | content | 62 | Awaiting verification | moderate | u54-05, u25-04 |
-| 3.12.3.1.c | The Michelson-Morley experiment | content | 62 | Awaiting verification | strong | u25-05, u25-04 |
-| 3.12.3.2.a | Einstein’s theory of special relativity | content | 62 | Awaiting verification | strong | u25-03, u04-09 |
-| 3.12.3.2.b | Einstein’s theory of special relativity | content | 62 | Awaiting verification | strong | u25-03, u25-04, u25-06 |
-| 3.12.3.3.a | Time dilation | content | 62 | Awaiting verification | strong | u25-04, u25-08, u49-11 |
-| 3.12.3.3.b | Time dilation | content | 62 | Awaiting verification | strong | u25-08 |
-| 3.12.3.4.a | Length contraction | content | 62 | Awaiting verification | strong | u25-09 |
-| 3.12.3.5.a | Mass and energy | content | 63 | Awaiting verification | moderate | u25-17, u25-16, u07-05 |
-| 3.12.3.5.b | Mass and energy | content | 63 | Awaiting verification | strong | u25-17 |
-| 3.13.1.1.a | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Awaiting verification | moderate | u28-13 |
-| 3.13.1.1.b | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Awaiting verification | moderate | u28-13, u28-14 |
-| 3.13.1.1.c | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Awaiting verification | moderate | u28-13 |
-| 3.13.1.1.d | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Awaiting verification | strong | u28-13 |
-| 3.13.1.2.a | Zener diode | content | 63 | Awaiting verification | moderate | u28-10, u46-11, u16-03 |
-| 3.13.1.2.b | Zener diode | content | 63 | Awaiting verification | strong | u16-03, u28-10, u16-11 |
-| 3.13.1.2.c | Zener diode | content | 63 | Awaiting verification | moderate | u28-10, u16-22 |
-| 3.13.1.3.a | Photodiode | content | 64 | Awaiting verification | moderate | u03-20, u21-07, u16-23 |
-| 3.13.1.3.b | Photodiode | content | 64 | Awaiting verification | strong | u28-16 |
-| 3.13.1.3.c | Photodiode | content | 64 | Awaiting verification | moderate | u28-16, u35-18, u43-05 |
-| 3.13.1.4.a | Hall effect sensor | content | 64 | Awaiting verification | moderate | u27-17 |
-| 3.13.1.4.b | Hall effect sensor | content | 64 | Awaiting verification | likely gap | none (nearest u27-17) |
-| 3.13.2.1.a | Difference between analogue and digital signals | content | 64 | Awaiting verification | likely gap | none (nearest u37-08) |
-| 3.13.2.1.b | Difference between analogue and digital signals | content | 64 | Awaiting verification | moderate | u03-23, u44-11 |
-| 3.13.2.1.c | Difference between analogue and digital signals | content | 64 | Awaiting verification | moderate | u18-06 |
-| 3.13.2.1.d | Difference between analogue and digital signals | skill | 64 | Awaiting verification | likely gap | none (nearest u03-23) |
-| 3.13.3.1.a | LC resonance filters | content | 65 | Awaiting verification | strong | u16-20, u47-03 |
-| 3.13.3.1.b | LC resonance filters | content | 65 | Awaiting verification | strong | u16-14, u16-20, u06-04 |
-| 3.13.3.1.c | LC resonance filters | content | 65 | Awaiting verification | moderate | u16-14, u17-13 |
-| 3.13.3.1.d | LC resonance filters | content | 65 | Awaiting verification | strong | u16-14, u15-15 |
-| 3.13.3.1.e | LC resonance filters | content | 65 | Awaiting verification | strong | u47-03, u16-20, u34-12 |
-| 3.13.3.1.f | LC resonance filters | content | 65 | Awaiting verification | strong | u47-03, u16-20, u44-11 |
-| 3.13.3.2.a | The ideal operational amplifier | content | 65 | Awaiting verification | moderate | u16-27 |
-| 3.13.3.2.b | The ideal operational amplifier | content | 65 | Awaiting verification | moderate | u16-27 |
-| 3.13.3.2.c | The ideal operational amplifier | content | 65 | Awaiting verification | strong | u16-27 |
-| 3.13.4.1.a | inverting amplifier configuration | content | 65 | Awaiting verification | moderate | u16-27 |
-| 3.13.4.2.a | non-inverting amplifier configuration | content | 66 | Awaiting verification | likely gap | none (nearest u16-27) |
-| 3.13.4.3.a | summing amplifier configuration | content | 66 | Awaiting verification | strong | u28-12, u21-06, u16-27 |
-| 3.13.4.3.b | summing amplifier configuration | content | 66 | Awaiting verification | likely gap | none (nearest u28-12) |
-| 3.13.4.4.a | Real operational amplifiers | content | 66 | Awaiting verification | strong | u16-27 |
-| 3.13.4.4.b | Real operational amplifiers | content | 66 | Awaiting verification | moderate | u16-27, u03-26, u16-23 |
-| 3.13.5.1.a | Combinational logic | content | 66 | Awaiting verification | moderate | u37-04, u02-20 |
-| 3.13.5.1.b | Combinational logic | content | 66 | Awaiting verification | moderate | u02-20 |
-| 3.13.5.1.c | Combinational logic | content | 66 | Awaiting verification | moderate | u36-06, u37-24, u37-04 |
-| 3.13.5.2.a | Sequential logic | content | 67 | Awaiting verification | moderate | u43-02, u44-11, u44-19 |
-| 3.13.5.2.b | Sequential logic | content | 67 | Awaiting verification | moderate | u44-11 |
-| 3.13.5.2.c | Sequential logic | content | 67 | Awaiting verification | moderate | u16-05, u37-04, u36-06 |
-| 3.13.5.2.d | Sequential logic | content | 67 | Awaiting verification | moderate | u44-11 |
-| 3.13.5.3.a | Astables | content | 67 | Awaiting verification | moderate | u21-21, u19-28, u06-15 |
-| 3.13.5.3.b | Astables | content | 67 | Awaiting verification | moderate | u06-03 |
-| 3.13.5.3.c | Astables | content | 67 | Awaiting verification | likely gap | none (nearest u48-19) |
-| 3.13.6.1.a | Principles of communication systems | content | 67 | Awaiting verification | moderate | u07-09, u37-09 |
-| 3.13.6.2.a | Transmission media | content | 68 | Awaiting verification | moderate | u10-12 |
-| 3.13.6.2.b | Transmission media | content | 68 | Awaiting verification | strong | u18-26, u10-11, u29-05 |
-| 3.13.6.2.c | Transmission media | skill | 68 | Awaiting verification | likely gap | none (nearest u36-19) |
-| 3.13.6.2.d | Transmission media | content | 68 | Awaiting verification | likely gap | none (nearest u10-11) |
-| 3.13.6.3.a | Time-division multiplexing | content | 68 | Awaiting verification | moderate | u19-26 |
-| 3.13.6.4.a | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | strong | u18-06, u03-26, u16-20 |
-| 3.13.6.4.b | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | moderate | u03-26, u03-25, u16-12 |
-| 3.13.6.4.c | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | moderate | u03-26, u18-06, u28-19 |
-| 3.13.6.4.d | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | strong | u03-26 |
-| 3.13.6.4.e | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | moderate | u03-25, u03-26 |
-| 3.13.6.4.f | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | strong | u36-19, u28-19, u03-26 |
-| 3.13.6.4.g | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | moderate | u03-26, u36-11 |
+| 3.1.1.a | Use of SI units and their prefixes | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-03 |
+| 3.1.1.b | Use of SI units and their prefixes | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-03 |
+| 3.1.1.c | Use of SI units and their prefixes | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-03 |
+| 3.1.1.d | Use of SI units and their prefixes | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-05 |
+| 3.1.1.e | Use of SI units and their prefixes | content | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-03 |
+| 3.1.1.f | Use of SI units and their prefixes | skill | 11 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-05 |
+| 3.1.2.a | Limitation of physical measurements | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-03 |
+| 3.1.2.b | Limitation of physical measurements | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-18 |
+| 3.1.2.c | Limitation of physical measurements | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-05 |
+| 3.1.2.d | Limitation of physical measurements | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-05 |
+| 3.1.2.e | Limitation of physical measurements | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-08 |
+| 3.1.2.f | Limitation of physical measurements | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-08 |
+| 3.1.3.a | Estimation of physical quantities | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-08 |
+| 3.1.3.b | Estimation of physical quantities | content | 12 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-08 |
+| 3.2.1.1.a | Constituents of the atom | content | 13 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-02 (part) |
+| 3.2.1.1.b | Constituents of the atom | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-05 |
+| 3.2.1.1.c | Constituents of the atom | content | 13 | Awaiting verification | AI-checked: not taught (specific charge (charge/mass) of particles, nuclei and ions isn't taught) | none (nearest –) |
+| 3.2.1.1.d | Constituents of the atom | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-01 |
+| 3.2.1.1.e | Constituents of the atom | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-01 |
+| 3.2.1.1.f | Constituents of the atom | content | 13 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-01 (part) |
+| 3.2.1.2.a | Stable and unstable nuclei | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-06 |
+| 3.2.1.2.b | Stable and unstable nuclei | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-09 |
+| 3.2.1.2.c | Stable and unstable nuclei | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-09 |
+| 3.2.1.2.d | Stable and unstable nuclei | content | 13 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-09 |
+| 3.2.1.3.a | Particles, antiparticles and photons | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-13 |
+| 3.2.1.3.b | Particles, antiparticles and photons | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-13 |
+| 3.2.1.3.c | Particles, antiparticles and photons | skill | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-13 |
+| 3.2.1.3.d | Particles, antiparticles and photons | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-01 |
+| 3.2.1.3.e | Particles, antiparticles and photons | content | 14 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u24-13 (part) |
+| 3.2.1.3.f | Particles, antiparticles and photons | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-13 |
+| 3.2.1.4.a | Particle interactions | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-04 |
+| 3.2.1.4.b | Particle interactions | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-04 |
+| 3.2.1.4.c | Particle interactions | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-04 |
+| 3.2.1.4.d | Particle interactions | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-05 |
+| 3.2.1.4.e | Particle interactions | content | 14 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u24-06 (part) |
+| 3.2.1.4.f | Particle interactions | content | 14 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-16 |
+| 3.2.1.5.a | Classification of particles | content | 15 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u24-07 (part) |
+| 3.2.1.5.b | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-12 |
+| 3.2.1.5.c | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.1.5.d | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.1.5.e | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-12 |
+| 3.2.1.5.f | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-06 |
+| 3.2.1.5.g | Classification of particles | content | 15 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u24-14 (part) |
+| 3.2.1.5.h | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-02 |
+| 3.2.1.5.i | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.1.5.j | Classification of particles | content | 15 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u24-14 (part) |
+| 3.2.1.5.k | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-14 |
+| 3.2.1.5.l | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.1.5.m | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.1.5.n | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.1.5.o | Classification of particles | content | 15 | Provisionally mapped — awaiting verification | AI-checked: yes | u54-12 |
+| 3.2.1.6.a | Quarks and antiquarks | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-02 |
+| 3.2.1.6.b | Quarks and antiquarks | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-12 |
+| 3.2.1.6.c | Quarks and antiquarks | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-12 |
+| 3.2.1.6.d | Quarks and antiquarks | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-02 |
+| 3.2.1.7.a | Applications of conservation laws | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-06 |
+| 3.2.1.7.b | Applications of conservation laws | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.1.7.c | Applications of conservation laws | skill | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u24-15 |
+| 3.2.2.1.a | The photoelectric effect | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-03 |
+| 3.2.2.1.b | The photoelectric effect | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-03 |
+| 3.2.2.1.c | The photoelectric effect | content | 16 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-03 |
+| 3.2.2.2.a | Collisions of electrons with atoms | content | 17 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u29-02 (part) |
+| 3.2.2.2.b | Collisions of electrons with atoms | content | 17 | Awaiting verification | AI-checked: not taught (the electron volt isn't defined in a lesson) | none (nearest –) |
+| 3.2.2.2.c | Collisions of electrons with atoms | content | 17 | Awaiting verification | AI-checked: not taught (converting between eV and J isn't practised) | none (nearest –) |
+| 3.2.2.3.a | Energy levels and photon emission | content | 17 | Provisionally mapped — awaiting verification | AI-checked: yes | u21-07 |
+| 3.2.2.4.a | Wave-particle duality | skill | 17 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-05 |
+| 3.2.2.4.b | Wave-particle duality | content | 17 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-06 |
+| 3.2.2.4.c | Wave-particle duality | content | 17 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u20-05 (part) |
+| 3.2.2.4.d | Wave-particle duality | content | 17 | Provisionally mapped — awaiting verification | AI-checked: yes | u54-14 |
+| 3.3.1.1.a | Progressive waves | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-01 |
+| 3.3.1.2.a | Longitudinal and transverse waves | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-02 |
+| 3.3.1.2.b | Longitudinal and transverse waves | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-02 |
+| 3.3.1.2.c | Longitudinal and transverse waves | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-01 |
+| 3.3.1.2.d | Longitudinal and transverse waves | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-15 |
+| 3.3.1.2.e | Longitudinal and transverse waves | content | 18 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u10-15 (part) |
+| 3.3.1.2.f | Longitudinal and transverse waves | content | 18 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-15 |
+| 3.3.1.3.a | Principle of superposition of waves and formation of stationary waves | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-10 |
+| 3.3.1.3.b | Principle of superposition of waves and formation of stationary waves | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-10 |
+| 3.3.1.3.c | Principle of superposition of waves and formation of stationary waves | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-10 |
+| 3.3.1.3.d | Principle of superposition of waves and formation of stationary waves | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-10 |
+| 3.3.1.3.e | Principle of superposition of waves and formation of stationary waves | content | 19 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u10-10 (part) |
+| 3.3.1.3.f | Principle of superposition of waves and formation of stationary waves | content | 19 | Provisionally mapped — awaiting verification | AI-checked: yes | u11-06 |
+| 3.3.1.3.RP1 | Principle of superposition of waves and formation of stationary waves | practical | 19 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u10-04 (part) |
+| 3.3.2.1.a | Interference | content | 20 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-08 |
+| 3.3.2.1.b | Interference | content | 20 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-08 |
+| 3.3.2.1.c | Interference | content | 20 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-13 |
+| 3.3.2.1.d | Interference | content | 20 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-13 (part) |
+| 3.3.2.1.e | Interference | content | 20 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u44-22 (part) |
+| 3.3.2.1.f | Interference | content | 20 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-08 |
+| 3.3.2.1.g | Interference | content | 20 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u49-08 (part) |
+| 3.3.2.1.RP2 | Interference | practical | 20 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-13 (part) |
+| 3.3.2.2.a | Diffraction | content | 21 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-16 (part) |
+| 3.3.2.2.b | Diffraction | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-17 |
+| 3.3.2.2.c | Diffraction | content | 21 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-17 (part) |
+| 3.3.2.2.d | Diffraction | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-17 |
+| 3.3.2.3.a | Refraction at a plane surface | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-15 |
+| 3.3.2.3.b | Refraction at a plane surface | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u10-12 |
+| 3.3.2.3.c | Refraction at a plane surface | content | 21 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-26 |
+| 3.3.2.3.d | Refraction at a plane surface | content | 21 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-26 (part) |
+| 3.3.2.3.e | Refraction at a plane surface | content | 21 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u18-17 (part) |
+| 3.4.1.1.a | Scalars and vectors | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-06 |
+| 3.4.1.1.b | Scalars and vectors | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-06 |
+| 3.4.1.1.c | Scalars and vectors | content | 22 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u01-06 (part) |
+| 3.4.1.1.d | Scalars and vectors | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u01-06 |
+| 3.4.1.1.e | Scalars and vectors | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u02-07 |
+| 3.4.1.1.f | Scalars and vectors | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-15 |
+| 3.4.1.1.g | Scalars and vectors | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u52-04 |
+| 3.4.1.1.h | Scalars and vectors | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-31 |
+| 3.4.1.2.a | Moments | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-03 |
+| 3.4.1.2.b | Moments | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-03 |
+| 3.4.1.2.c | Moments | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-03 |
+| 3.4.1.2.d | Moments | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-03 |
+| 3.4.1.2.e | Moments | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-31 |
+| 3.4.1.2.f | Moments | content | 22 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-26 |
+| 3.4.1.2.g | Moments | content | 22 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u04-26 (part) |
+| 3.4.1.3.a | Motion along a straight line | content | 23 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-02 |
+| 3.4.1.3.b | Motion along a straight line | content | 23 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-04 |
+| 3.4.1.3.c | Motion along a straight line | content | 23 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-04 |
+| 3.4.1.3.d | Motion along a straight line | content | 23 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-06 |
+| 3.4.1.3.RP3 | Motion along a straight line | practical | 23 | Awaiting verification | AI-checked: not taught (no lesson measures g by free fall) | none (nearest u35-03) |
+| 3.4.1.4.a | Projectile motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-07 |
+| 3.4.1.4.b | Projectile motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-14 |
+| 3.4.1.4.c | Projectile motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-14 |
+| 3.4.1.4.d | Projectile motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u08-14 |
+| 3.4.1.4.e | Projectile motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-30 |
+| 3.4.1.4.f | Projectile motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-14 |
+| 3.4.1.4.g | Projectile motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-07 |
+| 3.4.1.5.a | Newton’s laws of motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-10 |
+| 3.4.1.5.b | Newton’s laws of motion | content | 24 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-10 |
+| 3.4.1.6.a | Momentum | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-23 |
+| 3.4.1.6.b | Momentum | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-23 |
+| 3.4.1.6.c | Momentum | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-22 |
+| 3.4.1.6.d | Momentum | content | 25 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u02-12 (part) |
+| 3.4.1.6.e | Momentum | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-22 |
+| 3.4.1.6.f | Momentum | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-24 |
+| 3.4.1.6.g | Momentum | content | 25 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u04-22 (part) |
+| 3.4.1.7.a | Work, energy and power | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-18 |
+| 3.4.1.7.b | Work, energy and power | content | 25 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-21 |
+| 3.4.1.8.a | Conservation of energy | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-19 |
+| 3.4.1.8.b | Conservation of energy | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-19 |
+| 3.4.2.1.a | Bulk properties of solids | content | 26 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u09-05 (part) |
+| 3.4.2.1.b | Bulk properties of solids | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u09-01 |
+| 3.4.2.1.c | Bulk properties of solids | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u09-06 |
+| 3.4.2.1.d | Bulk properties of solids | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u09-08 |
+| 3.4.2.1.e | Bulk properties of solids | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-19 |
+| 3.4.2.1.f | Bulk properties of solids | content | 26 | Provisionally mapped — awaiting verification | AI-checked: yes | u09-01 |
+| 3.4.2.1.g | Bulk properties of solids | content | 26 | Awaiting verification | AI-checked: not taught (energy conservation in ethical transport design isn't discussed) | none (nearest –) |
+| 3.4.2.2.a | The Young modulus | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u09-02 |
+| 3.4.2.2.RP4 | The Young modulus | practical | 27 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u09-02 (part) |
+| 3.5.1.1.a | Basics of electricity | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-09 |
+| 3.5.1.1.b | Basics of electricity | content | 27 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u15-09 (part) |
+| 3.5.1.2.a | Current–voltage characteristics | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-03 |
+| 3.5.1.2.b | Current–voltage characteristics | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-03 |
+| 3.5.1.2.c | Current–voltage characteristics | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-24 |
+| 3.5.1.2.d | Current–voltage characteristics | content | 27 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-03 |
+| 3.5.1.3.a | Resistivity | content | 28 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-02 (part) |
+| 3.5.1.3.b | Resistivity | content | 28 | Awaiting verification | AI-checked: not taught (ntc thermistors aren't taught) | none (nearest –) |
+| 3.5.1.3.c | Resistivity | content | 28 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-05 (part) |
+| 3.5.1.3.d | Resistivity | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u27-23 |
+| 3.5.1.3.e | Resistivity | content | 28 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u45-14 (part) |
+| 3.5.1.3.f | Resistivity | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u27-23 |
+| 3.5.1.3.RP5 | Resistivity | practical | 28 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-02 (part) |
+| 3.5.1.4.a | Circuits | content | 28 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-05 (part) |
+| 3.5.1.4.b | Circuits | content | 28 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-06 |
+| 3.5.1.5.a | Potential divider | content | 29 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-05 |
+| 3.5.1.5.b | Potential divider | content | 29 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-05 |
+| 3.5.1.6.a | Electromotive force and internal resistance | content | 29 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-08 |
+| 3.5.1.6.RP6 | Electromotive force and internal resistance | practical | 29 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-08 |
+| 3.6.1.1.a | Circular motion | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-16 |
+| 3.6.1.1.b | Circular motion | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-16 |
+| 3.6.1.1.c | Circular motion | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-17 |
+| 3.6.1.1.d | Circular motion | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-17 |
+| 3.6.1.2.a | Simple harmonic motion (SHM) | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-02 |
+| 3.6.1.2.b | Simple harmonic motion (SHM) | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-02 |
+| 3.6.1.2.c | Simple harmonic motion (SHM) | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-04 |
+| 3.6.1.2.d | Simple harmonic motion (SHM) | content | 30 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-02 |
+| 3.6.1.3.a | Simple harmonic systems | content | 31 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u06-04 (part) |
+| 3.6.1.3.b | Simple harmonic systems | content | 31 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u06-06 (part) |
+| 3.6.1.3.c | Simple harmonic systems | content | 31 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-07 |
+| 3.6.1.3.RP7 | Simple harmonic systems | practical | 31 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u06-04 (part) |
+| 3.6.1.4.a | Forced vibrations and resonance | content | 31 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-09 |
+| 3.6.1.4.b | Forced vibrations and resonance | content | 31 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-10 |
+| 3.6.1.4.c | Forced vibrations and resonance | content | 31 | Provisionally mapped — awaiting verification | AI-checked: yes | u06-10 |
+| 3.6.2.1.a | Thermal energy transfer | content | 32 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-03 |
+| 3.6.2.1.b | Thermal energy transfer | content | 32 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-04 (part) |
+| 3.6.2.1.c | Thermal energy transfer | content | 32 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-05 |
+| 3.6.2.2.a | Ideal gases | content | 32 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-28 (part) |
+| 3.6.2.2.b | Ideal gases | content | 32 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-01 |
+| 3.6.2.2.c | Ideal gases | content | 32 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-28 |
+| 3.6.2.2.d | Ideal gases | content | 32 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-08 (part) |
+| 3.6.2.2.RP8 | Ideal gases | practical | 32 | Awaiting verification | AI-checked: not taught (no Boyle's or Charles's law practical) | none (nearest –) |
+| 3.6.2.3.a | Molecular kinetic theory model | content | 33 | Awaiting verification | AI-checked: not taught (Brownian motion as evidence for atoms isn't taught) | none (nearest –) |
+| 3.6.2.3.b | Molecular kinetic theory model | content | 33 | Provisionally mapped — awaiting verification | AI-checked: yes | u13-10 |
+| 3.6.2.3.c | Molecular kinetic theory model | skill | 33 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u50-03 (part) |
+| 3.6.2.3.d | Molecular kinetic theory model | content | 33 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u13-10 (part) |
+| 3.6.2.3.e | Molecular kinetic theory model | content | 33 | Awaiting verification | AI-checked: not taught (the momentum derivation of gas pressure isn't taught) | none (nearest –) |
+| 3.6.2.3.f | Molecular kinetic theory model | content | 33 | Provisionally mapped — awaiting verification | AI-checked: yes | u13-10 |
+| 3.6.2.3.g | Molecular kinetic theory model | content | 33 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-01 |
+| 3.7.1.a | Fields | content | 34 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-02 |
+| 3.7.1.b | Fields | skill | 34 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-02 |
+| 3.7.1.c | Fields | content | 34 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u17-01 (part) |
+| 3.7.1.d | Fields | content | 34 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u24-08 (part) |
+| 3.7.2.1.a | Newton's law | content | 34 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-01 |
+| 3.7.2.1.b | Newton's law | content | 34 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-01 |
+| 3.7.2.2.a | Gravitational field strength | content | 34 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-03 |
+| 3.7.2.3.a | Gravitational potential | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-04 |
+| 3.7.2.3.b | Gravitational potential | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-04 |
+| 3.7.2.3.c | Gravitational potential | content | 35 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u07-04 (part) |
+| 3.7.2.3.d | Gravitational potential | content | 35 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u07-04 (part) |
+| 3.7.2.3.e | Gravitational potential | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-04 |
+| 3.7.2.3.f | Gravitational potential | content | 35 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u07-03 (part) |
+| 3.7.2.3.g | Gravitational potential | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-04 |
+| 3.7.2.4.a | Orbits of planets and satellites | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-06 |
+| 3.7.2.4.b | Orbits of planets and satellites | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-10 |
+| 3.7.2.4.c | Orbits of planets and satellites | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-05 |
+| 3.7.2.4.d | Orbits of planets and satellites | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-06 |
+| 3.7.2.4.e | Orbits of planets and satellites | content | 35 | Provisionally mapped — awaiting verification | AI-checked: yes | u07-09 |
+| 3.7.3.1.a | Coulomb's law | content | 36 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-04 |
+| 3.7.3.1.b | Coulomb's law | content | 36 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u15-05 (part) |
+| 3.7.3.1.c | Coulomb's law | content | 36 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-04 |
+| 3.7.3.2.a | Electric field strength | content | 36 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-06 |
+| 3.7.3.2.b | Electric field strength | content | 36 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-05 |
+| 3.7.3.2.c | Electric field strength | content | 36 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-05 |
+| 3.7.3.2.d | Electric field strength | content | 36 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-05 |
+| 3.7.3.3.a | Electric potential | content | 37 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-07 |
+| 3.7.3.3.b | Electric potential | content | 37 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-06 |
+| 3.7.3.3.c | Electric potential | content | 37 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-06 |
+| 3.7.3.3.d | Electric potential | content | 37 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u15-07 (part) |
+| 3.7.3.3.e | Electric potential | content | 37 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-07 |
+| 3.7.4.1.a | Capacitance | content | 37 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-15 |
+| 3.7.4.2.a | Parallel plate capacitor | content | 37 | Provisionally mapped — awaiting verification | AI-checked: yes | u45-12 |
+| 3.7.4.2.b | Parallel plate capacitor | skill | 37 | Provisionally mapped — awaiting verification | AI-checked: yes | u45-12 |
+| 3.7.4.3.a | Energy stored by a capacitor | content | 38 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u15-18 (part) |
+| 3.7.4.3.b | Energy stored by a capacitor | content | 38 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-18 |
+| 3.7.4.4.a | Capacitor charge and discharge | content | 38 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-11 |
+| 3.7.4.4.b | Capacitor charge and discharge | content | 38 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-11 |
+| 3.7.4.4.c | Capacitor charge and discharge | content | 38 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-11 |
+| 3.7.4.4.d | Capacitor charge and discharge | content | 38 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-11 |
+| 3.7.4.4.e | Capacitor charge and discharge | content | 38 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-11 |
+| 3.7.4.4.f | Capacitor charge and discharge | content | 38 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-11 |
+| 3.7.4.4.RP9 | Capacitor charge and discharge | practical | 38 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-11 (part) |
+| 3.7.5.1.a | Magnetic flux density | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-04 |
+| 3.7.5.1.b | Magnetic flux density | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-04 |
+| 3.7.5.1.c | Magnetic flux density | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-01 |
+| 3.7.5.1.RP10 | Magnetic flux density | practical | 39 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u17-04 (part) |
+| 3.7.5.2.a | Moving charges in a magnetic field | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-02 |
+| 3.7.5.2.b | Moving charges in a magnetic field | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-02 |
+| 3.7.5.2.c | Moving charges in a magnetic field | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-05 |
+| 3.7.5.3.a | Magnetic flux and flux linkage | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-09 |
+| 3.7.5.3.b | Magnetic flux and flux linkage | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-09 |
+| 3.7.5.3.c | Magnetic flux and flux linkage | content | 39 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-09 |
+| 3.7.5.3.RP11 | Magnetic flux and flux linkage | practical | 39 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u17-09 (part) |
+| 3.7.5.4.a | Electromagnetic induction | content | 40 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-10 |
+| 3.7.5.4.b | Electromagnetic induction | content | 40 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u17-11 (part) |
+| 3.7.5.4.c | Electromagnetic induction | content | 40 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-11 |
+| 3.7.5.5.a | Alternating currents | content | 40 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-17 |
+| 3.7.5.5.b | Alternating currents | content | 40 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-17 |
+| 3.7.5.5.c | Alternating currents | content | 40 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-25 |
+| 3.7.5.6.a | The operation of a transformer | content | 41 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-21 |
+| 3.7.5.6.b | The operation of a transformer | content | 41 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-21 |
+| 3.7.5.6.c | The operation of a transformer | content | 41 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-09 |
+| 3.8.1.1.a | Rutherford scattering | content | 41 | Provisionally mapped — awaiting verification | AI-checked: yes | u21-02 |
+| 3.8.1.1.b | Rutherford scattering | content | 41 | Provisionally mapped — awaiting verification | AI-checked: yes | u21-01 |
+| 3.8.1.2.a | α, β and γ radiation | content | 42 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-09 (part) |
+| 3.8.1.2.b | α, β and γ radiation | content | 42 | Awaiting verification | AI-checked: not taught (thickness gauging with beta sources isn't covered) | none (nearest u23-21) |
+| 3.8.1.2.c | α, β and γ radiation | content | 42 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u18-18 (part) |
+| 3.8.1.2.d | α, β and γ radiation | content | 42 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-21 |
+| 3.8.1.2.e | α, β and γ radiation | content | 42 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u03-10 (part) |
+| 3.8.1.2.f | α, β and γ radiation | content | 42 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-22 (part) |
+| 3.8.1.2.RP12 | α, β and γ radiation | practical | 42 | Awaiting verification | AI-checked: not taught (no inverse-square-law practical for gamma radiation) | none (nearest –) |
+| 3.8.1.3.a | Radioactive decay | content | 42 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-08 |
+| 3.8.1.3.b | Radioactive decay | content | 42 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-08 |
+| 3.8.1.3.c | Radioactive decay | content | 42 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u02-05 (part) |
+| 3.8.1.3.d | Radioactive decay | content | 42 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-10 (part) |
+| 3.8.1.4.a | Nuclear instability | content | 43 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-07 |
+| 3.8.1.4.b | Nuclear instability | content | 43 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-07 |
+| 3.8.1.4.c | Nuclear instability | content | 43 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-09 |
+| 3.8.1.4.d | Nuclear instability | content | 43 | Awaiting verification | AI-checked: not taught (nuclear energy-level diagrams aren't used) | none (nearest –) |
+| 3.8.1.4.e | Nuclear instability | content | 43 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-05 (part) |
+| 3.8.1.5.a | Nuclear radius | content | 43 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u21-02 (part) |
+| 3.8.1.5.b | Nuclear radius | content | 43 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-03 |
+| 3.8.1.5.c | Nuclear radius | content | 43 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-03 |
+| 3.8.1.5.d | Nuclear radius | content | 43 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-03 |
+| 3.8.1.5.e | Nuclear radius | skill | 43 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-03 (part) |
+| 3.8.1.6.a | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-05 |
+| 3.8.1.6.b | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-05 |
+| 3.8.1.6.c | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-05 |
+| 3.8.1.6.d | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-04 |
+| 3.8.1.6.e | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-05 |
+| 3.8.1.6.f | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-04 |
+| 3.8.1.6.g | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-04 |
+| 3.8.1.6.h | Mass and energy | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-19 |
+| 3.8.1.7.a | Induced fission | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-16 |
+| 3.8.1.7.b | Induced fission | content | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u46-08 |
+| 3.8.1.7.c | Induced fission | skill | 44 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-18 |
+| 3.8.1.7.d | Induced fission | content | 44 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-18 (part) |
+| 3.8.1.8.a | Safety aspects | content | 45 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-17 (part) |
+| 3.8.1.8.b | Safety aspects | content | 45 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-25 |
+| 3.8.1.8.c | Safety aspects | content | 45 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-19 |
+| 3.9.1.1.a | Astronomical telescope consisting of two converging lenses | content | 45 | Awaiting verification | AI-checked: not taught (the telescope ray diagram in normal adjustment isn't drawn) | none (nearest –) |
+| 3.9.1.1.b | Astronomical telescope consisting of two converging lenses | content | 45 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-09 |
+| 3.9.1.1.c | Astronomical telescope consisting of two converging lenses | content | 45 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-09 |
+| 3.9.1.2.a | Reflecting telescopes | content | 45 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-09 (part) |
+| 3.9.1.3.a | Single dish radio telescopes, I-R, U-V and X-ray telescopes | content | 46 | Awaiting verification | AI-checked: not taught (radio telescopes aren't compared with optical ones) | none (nearest –) |
+| 3.9.1.4.a | Advantages of large diameter telescopes | content | 46 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-09 |
+| 3.9.1.4.b | Advantages of large diameter telescopes | content | 46 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-09 (part) |
+| 3.9.1.4.c | Advantages of large diameter telescopes | skill | 46 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-01 |
+| 3.9.1.4.d | Advantages of large diameter telescopes | content | 46 | Awaiting verification | AI-checked: not taught (the eye and CCD aren't compared as detectors) | none (nearest –) |
+| 3.9.2.1.a | Classification by luminosity | content | 46 | Awaiting verification | AI-checked: not taught (apparent magnitude isn't taught) | none (nearest –) |
+| 3.9.2.1.b | Classification by luminosity | content | 46 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.9.2.1.c | Classification by luminosity | content | 46 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.9.2.1.d | Classification by luminosity | content | 46 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.9.2.1.e | Classification by luminosity | content | 46 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.9.2.2.a | Absolute magnitude, M | content | 46 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u31-18 (part) |
+| 3.9.2.3.a | Classification by temperature, black-body radiation | content | 47 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u14-06 (part) |
+| 3.9.2.3.b | Classification by temperature, black-body radiation | content | 47 | Provisionally mapped — awaiting verification | AI-checked: yes | u14-07 |
+| 3.9.2.3.c | Classification by temperature, black-body radiation | content | 47 | Provisionally mapped — awaiting verification | AI-checked: yes | u14-07 |
+| 3.9.2.3.d | Classification by temperature, black-body radiation | content | 47 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-18 |
+| 3.9.2.3.e | Classification by temperature, black-body radiation | content | 47 | Provisionally mapped — awaiting verification | AI-checked: yes | u14-06 |
+| 3.9.2.4.a | Principles of the use of stellar spectral classes | content | 47 | Provisionally mapped — awaiting verification | AI-checked: yes | u30-06 |
+| 3.9.2.5.a | The Hertzsprung-Russell (HR) diagram | content | 48 | Provisionally mapped — awaiting verification | AI-checked: yes | u30-07 |
+| 3.9.2.5.b | The Hertzsprung-Russell (HR) diagram | content | 48 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u30-07 (part) |
+| 3.9.2.5.c | The Hertzsprung-Russell (HR) diagram | skill | 48 | Provisionally mapped — awaiting verification | AI-checked: yes | u30-02 |
+| 3.9.2.6.a | Supernovae, neutron stars and black holes | content | 48 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u30-13 (part) |
+| 3.9.2.6.b | Supernovae, neutron stars and black holes | content | 48 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u30-13 (part) |
+| 3.9.2.6.c | Supernovae, neutron stars and black holes | skill | 48 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u30-12 (part) |
+| 3.9.2.6.d | Supernovae, neutron stars and black holes | content | 48 | Provisionally mapped — awaiting verification | AI-checked: yes | u26-15 |
+| 3.9.3.1.a | Doppler effect | content | 48 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u07-11 (part) |
+| 3.9.3.1.b | Doppler effect | content | 48 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-20 |
+| 3.9.3.2.a | Hubble's law | content | 49 | Provisionally mapped — awaiting verification | AI-checked: yes | u31-04 |
+| 3.9.3.2.b | Hubble's law | content | 49 | Provisionally mapped — awaiting verification | AI-checked: yes | u31-07 |
+| 3.9.3.3.a | Quasars | content | 49 | Provisionally mapped — awaiting verification | AI-checked: yes | u30-28 |
+| 3.9.3.3.b | Quasars | content | 49 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u30-28 (part) |
+| 3.9.3.3.c | Quasars | content | 49 | Provisionally mapped — awaiting verification | AI-checked: yes | u30-27 |
+| 3.9.3.4.a | Detection of exoplanets | content | 49 | Provisionally mapped — awaiting verification | AI-checked: yes | u30-17 |
+| 3.9.3.4.b | Detection of exoplanets | content | 49 | Provisionally mapped — awaiting verification | AI-checked: yes | u30-17 |
+| 3.9.3.4.c | Detection of exoplanets | content | 49 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u30-17 (part) |
+| 3.10.1.1.a | Physics of vision | content | 49 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-08 (part) |
+| 3.10.1.1.b | Physics of vision | content | 49 | Awaiting verification | AI-checked: not taught (the spatial resolution of the eye (rods and cones) isn't taught) | none (nearest –) |
+| 3.10.1.2.a | Defects of vision and their correction using lenses | content | 50 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-08 (part) |
+| 3.10.1.2.b | Defects of vision and their correction using lenses | content | 50 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-08 (part) |
+| 3.10.1.2.c | Defects of vision and their correction using lenses | content | 50 | Awaiting verification | AI-checked: not taught (astigmatism prescriptions aren't covered) | none (nearest u51-13) |
+| 3.10.2.1.a | Ear as a sound detection system | content | 50 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u11-20 (part) |
+| 3.10.2.2.a | Sensitivity and frequency response | content | 50 | Awaiting verification | AI-checked: not taught (equal-loudness curves aren't covered) | none (nearest –) |
+| 3.10.2.2.b | Sensitivity and frequency response | content | 50 | Provisionally mapped — awaiting verification | AI-checked: yes | u11-03 |
+| 3.10.2.2.c | Sensitivity and frequency response | content | 50 | Provisionally mapped — awaiting verification | AI-checked: yes | u11-03 |
+| 3.10.2.3.a | Defects of hearing | content | 50 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u11-19 (part) |
+| 3.10.3.1.a | Simple ECG machines and the normal ECG waveform | content | 51 | Awaiting verification | AI-checked: not taught (the ECG isn't covered) | none (nearest –) |
+| 3.10.4.1.a | Ultrasound imaging | content | 51 | Provisionally mapped — awaiting verification | AI-checked: yes | u11-11 |
+| 3.10.4.1.b | Ultrasound imaging | content | 51 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-08 |
+| 3.10.4.1.c | Ultrasound imaging | content | 51 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u11-15 (part) |
+| 3.10.4.1.d | Ultrasound imaging | content | 51 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-08 (part) |
+| 3.10.4.1.e | Ultrasound imaging | content | 51 | Provisionally mapped — awaiting verification | AI-checked: yes | u11-15 |
+| 3.10.4.1.f | Ultrasound imaging | content | 51 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-08 |
+| 3.10.4.2.a | Fibre optics and endoscopy | content | 51 | Provisionally mapped — awaiting verification | AI-checked: yes | u19-26 |
+| 3.10.4.2.b | Fibre optics and endoscopy | content | 51 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-19 (part) |
+| 3.10.4.3.a | Magnetic resonance (MR) scanner | content | 52 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-04 |
+| 3.10.4.3.b | Magnetic resonance (MR) scanner | content | 52 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-04 |
+| 3.10.5.1.a | The physics of diagnostic X-rays | content | 52 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-02 |
+| 3.10.5.1.b | The physics of diagnostic X-rays | content | 52 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-02 (part) |
+| 3.10.5.2.a | Image detection and enhancement | content | 52 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-18 (part) |
+| 3.10.5.2.b | Image detection and enhancement | content | 52 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-02 (part) |
+| 3.10.5.3.a | Absorption of X-rays | content | 53 | Provisionally mapped — awaiting verification | AI-checked: yes | u23-21 |
+| 3.10.5.3.b | Absorption of X-rays | content | 53 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-21 (part) |
+| 3.10.5.4.a | CT scanner | content | 53 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-03 |
+| 3.10.6.1.a | Imaging techniques | content | 53 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-05 |
+| 3.10.6.1.b | Imaging techniques | content | 53 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u35-05 (part) |
+| 3.10.6.1.c | Imaging techniques | content | 53 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-06 |
+| 3.10.6.2.a | Half-life | content | 53 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-05 |
+| 3.10.6.3.a | Gamma camera | content | 54 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u43-05 (part) |
+| 3.10.6.4.a | Use of high-energy X-rays | content | 54 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-13 |
+| 3.10.6.5.a | Use of radioactive implants | content | 54 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-14 |
+| 3.10.6.6.a | Imaging comparisons | content | 54 | Provisionally mapped — awaiting verification | AI-checked: yes | u35-01 |
+| 3.11.1.1.a | Concept of moment of inertia | content | 54 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-04 |
+| 3.11.1.1.b | Concept of moment of inertia | content | 54 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-04 |
+| 3.11.1.2.a | Rotational kinetic energy | content | 55 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-05 |
+| 3.11.1.2.b | Rotational kinetic energy | content | 55 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-05 |
+| 3.11.1.2.c | Rotational kinetic energy | content | 55 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u05-05 (part) |
+| 3.11.1.3.a | Rotational motion | content | 55 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-01 |
+| 3.11.1.4.a | Torque and angular acceleration | content | 55 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-08 |
+| 3.11.1.5.a | Angular momentum | content | 55 | Provisionally mapped — awaiting verification | AI-checked: yes | u05-07 |
+| 3.11.1.5.b | Angular momentum | content | 55 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u05-06 (part) |
+| 3.11.1.6.a | Work and power | content | 56 | Awaiting verification | AI-checked: not taught (rotational work W = Tθ and power P = Tω aren't taught) | none (nearest –) |
+| 3.11.2.1.a | First law of thermodynamics | content | 56 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-07 |
+| 3.11.2.1.b | First law of thermodynamics | content | 56 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-07 |
+| 3.11.2.2.a | Non-flow processes | content | 56 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-11 (part) |
+| 3.11.2.3.a | The p–V diagram | content | 56 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-09 |
+| 3.11.2.3.b | The p–V diagram | content | 56 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-09 |
+| 3.11.2.3.c | The p–V diagram | content | 56 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-09 |
+| 3.11.2.4.a | Engine cycles | content | 57 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-27 (part) |
+| 3.11.2.4.b | Engine cycles | content | 57 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-27 (part) |
+| 3.11.2.5.a | Second Law and engines | content | 58 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-13 |
+| 3.11.2.5.b | Second Law and engines | content | 58 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-19 |
+| 3.11.2.5.c | Second Law and engines | content | 58 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u12-15 (part) |
+| 3.11.2.6.a | Reversed heat engines | content | 59 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-14 |
+| 3.11.2.6.b | Reversed heat engines | content | 59 | Provisionally mapped — awaiting verification | AI-checked: yes | u12-14 |
+| 3.12.1.1.a | Cathode rays | content | 59 | Awaiting verification | AI-checked: not taught (cathode rays and discharge tubes aren't taught) | none (nearest –) |
+| 3.12.1.2.a | Thermionic emission of electrons | content | 59 | Awaiting verification | AI-checked: not taught (thermionic emission isn't taught) | none (nearest –) |
+| 3.12.1.2.b | Thermionic emission of electrons | content | 59 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-06 |
+| 3.12.1.3.a | Specific charge of the electron | content | 60 | Awaiting verification | AI-checked: not taught (Thomson's measurement of e/m isn't taught) | none (nearest –) |
+| 3.12.1.4.a | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Awaiting verification | AI-checked: not taught (the oil-drop balance condition isn't taught) | none (nearest –) |
+| 3.12.1.4.b | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u04-30 (part) |
+| 3.12.1.4.c | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-30 |
+| 3.12.1.4.d | Principle of Millikan’s determination of the electronic charge, e | content | 60 | Provisionally mapped — awaiting verification | AI-checked: yes | u15-02 |
+| 3.12.2.1.a | Newton’s corpuscular theory of light | content | 60 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u10-24 (part) |
+| 3.12.2.1.b | Newton’s corpuscular theory of light | content | 60 | Awaiting verification | AI-checked: not taught (why Newton's corpuscular theory was preferred isn't covered) | none (nearest –) |
+| 3.12.2.2.a | Significance of Young’s double slits experiment | content | 60 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u19-13 (part) |
+| 3.12.2.3.a | Electromagnetic waves | content | 61 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-01 |
+| 3.12.2.3.b | Electromagnetic waves | content | 61 | Provisionally mapped — awaiting verification | AI-checked: yes | u17-24 |
+| 3.12.2.4.a | The discovery of photoelectricity | content | 61 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-02 |
+| 3.12.2.4.b | The discovery of photoelectricity | content | 61 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-02 |
+| 3.12.2.4.c | The discovery of photoelectricity | content | 61 | Provisionally mapped — awaiting verification | AI-checked: yes | u20-03 |
+| 3.12.2.5.a | Wave–particle duality | content | 61 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u20-06 (part) |
+| 3.12.2.6.a | Electron microscopes | content | 61 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u44-14 (part) |
+| 3.12.3.1.a | The Michelson-Morley experiment | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-01 |
+| 3.12.3.1.b | The Michelson-Morley experiment | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-01 |
+| 3.12.3.1.c | The Michelson-Morley experiment | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-04 |
+| 3.12.3.2.a | Einstein’s theory of special relativity | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u04-09 |
+| 3.12.3.2.b | Einstein’s theory of special relativity | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-04 |
+| 3.12.3.3.a | Time dilation | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-08 |
+| 3.12.3.3.b | Time dilation | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-08 |
+| 3.12.3.4.a | Length contraction | content | 62 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-09 |
+| 3.12.3.5.a | Mass and energy | content | 63 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u25-17 (part) |
+| 3.12.3.5.b | Mass and energy | content | 63 | Provisionally mapped — awaiting verification | AI-checked: yes | u25-17 |
+| 3.13.1.1.a | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Provisionally mapped — awaiting verification | AI-checked: yes | u28-14 |
+| 3.13.1.1.b | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Provisionally mapped — awaiting verification | AI-checked: yes | u28-14 |
+| 3.13.1.1.c | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u28-14 (part) |
+| 3.13.1.1.d | MOSFET (metal-oxide semiconducting field-effect transistor) | content | 63 | Provisionally mapped — awaiting verification | AI-checked: yes | u28-14 |
+| 3.13.1.2.a | Zener diode | content | 63 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u28-10 (part) |
+| 3.13.1.2.b | Zener diode | content | 63 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-22 (part) |
+| 3.13.1.2.c | Zener diode | content | 63 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-22 (part) |
+| 3.13.1.3.a | Photodiode | content | 64 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u28-16 (part) |
+| 3.13.1.3.b | Photodiode | content | 64 | Provisionally mapped — awaiting verification | AI-checked: yes | u28-16 |
+| 3.13.1.3.c | Photodiode | content | 64 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u23-20 (part) |
+| 3.13.1.4.a | Hall effect sensor | content | 64 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u27-17 (part) |
+| 3.13.1.4.b | Hall effect sensor | content | 64 | Awaiting verification | AI-checked: not taught (Hall-effect tachometers aren't covered) | none (nearest u27-17) |
+| 3.13.2.1.a | Difference between analogue and digital signals | content | 64 | Awaiting verification | AI-checked: not taught (bits and bytes aren't taught) | none (nearest u37-08) |
+| 3.13.2.1.b | Difference between analogue and digital signals | content | 64 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-23 |
+| 3.13.2.1.c | Difference between analogue and digital signals | content | 64 | Awaiting verification | AI-checked: not taught (pulse code modulation isn't taught) | none (nearest –) |
+| 3.13.2.1.d | Difference between analogue and digital signals | skill | 64 | Provisionally mapped — awaiting verification | AI-checked: yes | u03-24 |
+| 3.13.3.1.a | LC resonance filters | content | 65 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-14 (part) |
+| 3.13.3.1.b | LC resonance filters | content | 65 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-14 |
+| 3.13.3.1.c | LC resonance filters | content | 65 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-14 |
+| 3.13.3.1.d | LC resonance filters | content | 65 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-14 |
+| 3.13.3.1.e | LC resonance filters | content | 65 | Awaiting verification | AI-checked: not taught (the energy response curve of an LC circuit isn't drawn) | none (nearest –) |
+| 3.13.3.1.f | LC resonance filters | content | 65 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u06-11 (part) |
+| 3.13.3.2.a | The ideal operational amplifier | content | 65 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-27 |
+| 3.13.3.2.b | The ideal operational amplifier | content | 65 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u16-27 (part) |
+| 3.13.3.2.c | The ideal operational amplifier | content | 65 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-27 |
+| 3.13.4.1.a | inverting amplifier configuration | content | 65 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-27 |
+| 3.13.4.2.a | non-inverting amplifier configuration | content | 66 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-27 |
+| 3.13.4.3.a | summing amplifier configuration | content | 66 | Awaiting verification | AI-checked: not taught (summing and difference amplifiers aren't taught) | none (nearest –) |
+| 3.13.4.3.b | summing amplifier configuration | content | 66 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest u28-12) |
+| 3.13.4.4.a | Real operational amplifiers | content | 66 | Provisionally mapped — awaiting verification | AI-checked: yes | u16-27 |
+| 3.13.4.4.b | Real operational amplifiers | content | 66 | Provisionally mapped — awaiting verification | AI-checked: yes | u44-11 |
+| 3.13.5.1.a | Combinational logic | content | 66 | Awaiting verification | AI-checked: not taught (logic gates and Boolean algebra aren't taught) | none (nearest –) |
+| 3.13.5.1.b | Combinational logic | content | 66 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.13.5.1.c | Combinational logic | content | 66 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.13.5.2.a | Sequential logic | content | 67 | Awaiting verification | AI-checked: not taught (counting circuits aren't taught) | none (nearest –) |
+| 3.13.5.2.b | Sequential logic | content | 67 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.13.5.2.c | Sequential logic | content | 67 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.13.5.2.d | Sequential logic | content | 67 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.13.5.3.a | Astables | content | 67 | Awaiting verification | AI-checked: not taught (the astable clock isn't taught) | none (nearest –) |
+| 3.13.5.3.b | Astables | content | 67 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.13.5.3.c | Astables | content | 67 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest u48-19) |
+| 3.13.6.1.a | Principles of communication systems | content | 67 | Awaiting verification | AI-checked: not taught (the block diagram of a communication system isn't taught) | none (nearest –) |
+| 3.13.6.2.a | Transmission media | content | 68 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-06 |
+| 3.13.6.2.b | Transmission media | content | 68 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u18-07 (part) |
+| 3.13.6.2.c | Transmission media | skill | 68 | Awaiting verification | AI-checked: not taught (uplink and downlink frequencies aren't covered) | none (nearest u36-19) |
+| 3.13.6.2.d | Transmission media | content | 68 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u36-08 (part) |
+| 3.13.6.3.a | Time-division multiplexing | content | 68 | Awaiting verification | AI-checked: not taught (time-division multiplexing isn't taught) | none (nearest –) |
+| 3.13.6.4.a | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-06 |
+| 3.13.6.4.b | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-06 |
+| 3.13.6.4.c | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Provisionally mapped — awaiting verification | AI-checked: yes | u18-06 |
+| 3.13.6.4.d | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u18-06 (part) |
+| 3.13.6.4.e | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | AI-checked: not taught (not taught at this level) | none (nearest –) |
+| 3.13.6.4.f | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Provisionally mapped in part — awaiting verification | AI-checked: in part | u36-19 (part) |
+| 3.13.6.4.g | Amplitude (AM) and frequency modulation (FM) techniques | content | 68 | Awaiting verification | AI-checked: not taught (bandwidths of different media aren't compared) | none (nearest –) |
