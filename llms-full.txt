@@ -2878,7 +2878,6 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Phase: A physically distinct form of matter, such as solid, liquid, gas or aqueous solution (https://getgradify.com/terms/phase/)
 - Phenol: A compound with –OH bonded directly to a benzene ring (https://getgradify.com/terms/phenol/)
 - Phenomenology: A qualitative approach exploring people's lived experience (https://getgradify.com/terms/phenomenology/)
-- Phenoxide ion: C₆H₅O⁻, the ion formed when phenol loses H⁺ (https://getgradify.com/terms/phenoxide-ion/)
 - Phishing: Fraudulent messages designed to trick people into revealing information or making payments (https://getgradify.com/terms/phishing/)
 - Phloem: Tissue transporting sugars and organic substances (https://getgradify.com/terms/phloem/)
 - Phosphorylation: Adding a phosphate group to a molecule, which can switch a protein on or off (https://getgradify.com/terms/phosphorylation/)

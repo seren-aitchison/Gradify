@@ -609,7 +609,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.1.2.1 "The periodic tab
 SRC: OpenStax, Chemistry 2e, section 2.5 "The Periodic Table" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table
 
 ## Metals, non-metals and the noble gases
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Most elements are metals, and they fill the left of the periodic table and its lower part, while non-metals gather in the upper right. The divide comes down to what atoms do with their electrons: metal atoms give up outer electrons to make positive ions, but non-metal atoms do not. That one difference lies behind the physical properties, such as conduction, and the chemical behaviour, such as the kind of oxide formed. The noble gases of Group 0 stand apart, because their full outer shells make them unreactive, and their boiling points rise steadily down the group.
 LV: GCSE · Foundation and Higher
 O: Define metals and non-metals by what their atoms do with electrons, and say where each kind is found in the periodic table
@@ -617,6 +617,7 @@ O: Explain the differences in physical and chemical properties between metals an
 O: Explain why the noble gases are unreactive, using the electrons in their outer shells
 O: Describe how boiling points change down Group 0, and predict values from the trend
 O: Explain how the uses of helium, neon and argon depend on their properties
+O: Identify which elements in the periodic table are solid, liquid or gaseous at room temperature and pressure
 REQ: aqa-gcse-chemistry:4.1.2.3.a @1
 REQ: aqa-gcse-chemistry:4.1.2.3.b @1
 REQ: aqa-gcse-chemistry:4.1.2.3.c @1
@@ -626,6 +627,7 @@ REQ: aqa-gcse-chemistry:4.1.2.4.b @4
 REQ: aqa-gcse-chemistry:4.1.2.4.c @3,4
 REQ: pearson-gcse-chemistry-1ch0:topic-6.16 @5
 REQ: wjec-gcse-chemistry:1.2.28 @5
+REQ: ccea-gcse-chemistry:3.1.75 @6
 H: Metals, non-metals and ions @1
 HOOK: A copper pan carries heat from the hob into your food, yet its plastic handle stays cool, and a lump of sulfur will not carry electricity at all. Before you read on, think: could the difference be something that the atoms themselves do when they react?
 P: An **ion** is a charged particle made when an atom gains or loses electrons. A neutral atom has equal numbers of protons and electrons. If it loses an electron, it is left with one more proton than electrons, so it carries a positive charge. A sodium atom has 11 protons and 11 electrons; after losing one electron it becomes an Na⁺ ion, with 11 protons and 10 electrons. The nucleus is untouched, and only electrons move.
@@ -684,6 +686,16 @@ P: Because the noble gases are so unreactive, they are useful wherever a reactio
 - **Argon** is inert, so it fills filament light bulbs, where the hot filament would otherwise burn in oxygen, and it is used to shield hot metal from the air during welding.
 M1@5: Why is argon used in filament light bulbs? | It is inert | It has a very low density | It is flammable | It conducts electricity well | The filament is very hot; in air it would react with oxygen, but argon is unreactive, so the filament lasts.
 K: Noble gases are used because they are **inert**: **helium** (low density, non-flammable) in balloons, **neon** in glowing signs, and **argon** in light bulbs and welding.
+H: Solids, liquids and gases in the periodic table @6
+P: At **room temperature and pressure** (about 20 °C and 1 atmosphere) an element's state depends on its melting and boiling points. If both are above 20 °C it is a solid, if it melts below 20 °C but boils above it is a liquid, and if it boils below 20 °C it is a gas. Most elements are solids, and the exceptions are easy to learn by their places in the table:
+- **Gases (11 elements)**: hydrogen, nitrogen, oxygen, fluorine and chlorine, plus all six noble gases of Group 0 (helium, neon, argon, krypton, xenon and radon). All are non-metals on the right of the table, apart from hydrogen at the top left.
+- **Liquids (2 elements)**: bromine, a non-metal in Group 7, and mercury, a transition metal. Bromine is a red-brown liquid and mercury is a shiny silver one.
+- **Solids**: every other element, including all the metals except mercury and non-metals such as carbon, phosphorus, sulfur and iodine.
+P: The pattern links to bonding. Metals have strong metallic bonding and giant structures such as carbon have strong covalent bonds throughout, so they are solids. The gases are small molecules or single atoms with weak forces between them. Down Group 7 the molecules get larger and the forces between them stronger, so the state changes from gas (fluorine, chlorine) to liquid (bromine) to solid (iodine).
+!: "All metals are solids and all non-metals are gases." Mercury is a liquid metal, and many non-metals, such as carbon, sulfur and iodine, are solids; bromine is a liquid non-metal.
+M1@6: Which element is a liquid at room temperature and pressure? | Bromine | Chlorine | Iodine | Sodium | Bromine melts at −7 °C and boils at 59 °C, so it is a liquid at 20 °C. Chlorine boils at −34 °C, so it is a gas, while iodine and sodium melt above 20 °C, so they are solids.
+MS1@6: Which of these elements are gases at room temperature and pressure? | Nitrogen ; Argon | Mercury ; Sulfur | Nitrogen and argon both boil far below 20 °C, so they are gases. Mercury is a liquid metal and sulfur is a solid non-metal.
+K: At room temperature and pressure only **11 elements are gases** (H, N, O, F, Cl and the noble gases) and only **bromine** and **mercury** are liquids; all the rest are solids.
 EXAM3#chemistry-u21-07-e1@1: Describe where metals and non-metals are found in the periodic table and what happens to their atoms when they react. | 3 | Metals lie on the left and in the lower part of the table, while non-metals lie in the upper right. Metal atoms lose electrons to form positive ions. Non-metal atoms do not form positive ions: they gain or share electrons instead. | Metals on the left and lower in the table, non-metals in the upper right ; Metal atoms lose electrons to form positive ions ; Non-metals do not form positive ions (they gain or share electrons) | Saying metal atoms gain electrons ; Saying that metals form negative ions ; Placing the non-metals on the left of the table |  | Three separate marks: position, what metals do, and what non-metals do. The commonest slip is to say that metal atoms gain electrons, when they lose them.
 EXAM3#chemistry-u21-07-e2@2: Explain why copper conducts electricity but sulfur does not. | 3 | Copper is a metal, so its atoms lose outer electrons and these become delocalised. The delocalised electrons are free to move through the structure and carry charge. Sulfur is a non-metal, so its electrons are shared in bonds and none are free to move. | Copper atoms lose outer electrons, which become delocalised ; Delocalised electrons free to move and carry charge ; Sulfur electrons shared in bonds, none free to move | Saying copper conducts because its ions are free to move ; Saying sulfur has no electrons ; Giving only the fact that copper is a metal |  | The answer needs the idea of free electrons in the metal and a contrast with sulfur, whose electrons are fixed in bonds. Saying that ions carry the current in a solid metal loses the first two marks.
 EXAM4#chemistry-u21-07-e3@3,4: Explain why argon is unreactive, and predict how the boiling point of xenon compares with that of argon. | 4 | An argon atom has a full outer shell of eight electrons. → This is a stable arrangement, so its atoms do not gain, lose or share electrons, and argon is unreactive. Boiling points rise down Group 0. Xenon is below argon, so it has the higher boiling point. | Argon has a full outer shell of eight electrons ; → Stable arrangement, so atoms do not gain, lose or share electrons ; Boiling points rise down Group 0 ; Xenon is below argon so has the higher boiling point | Saying argon has only two outer electrons ; Saying that boiling points fall down Group 0 ; Saying argon is unreactive without giving a reason |  | Link the full outer shell to the lack of electron transfer and sharing. The second part needs the direction of the trend and the positions of the two elements, so it is a prediction from the trend, not a guess.
@@ -697,6 +709,7 @@ T: Noble gases | The unreactive elements of Group 0, whose atoms have full outer
 T: Full outer shell | An outer shell holding as many electrons as it can: eight, or two for helium
 T: Boiling point | The temperature at which a liquid turns into a gas
 T: Inert | Not reacting with other substances
+T: Room temperature and pressure | About 20 °C and 1 atmosphere, the standard conditions for stating a substance's state
 Q: What is a metal, in terms of ions? | An element whose atoms form positive ions when they react.
 Q: Where are non-metals in the periodic table? | Towards the upper right.
 Q: Why do metals conduct electricity? | Their delocalised outer electrons are free to move and carry charge.
@@ -706,6 +719,7 @@ Q: How many outer electrons does helium have? | Two, which is a full first shell
 Q: How do boiling points change down Group 0? | They increase.
 Q: Which noble gas has the higher boiling point, argon or xenon? | Xenon, as it is lower in the group.
 Q: Why is helium used in balloons instead of hydrogen? | Helium has a low density and, unlike hydrogen, does not burn.
+Q: Which two elements are liquids at room temperature and pressure? | Bromine (a non-metal) and mercury (a metal).
 SUM: Metals form positive ions by losing electrons; non-metals do not form positive ions.
 SUM: Most elements are metals, lying on the left and lower in the table, while non-metals lie in the upper right.
 SUM: Metals conduct, have high melting points and form basic oxides, because their outer electrons are delocalised.
@@ -713,6 +727,7 @@ SUM: Non-metals share electrons in molecules, so they are poor conductors with l
 SUM: The noble gases are unreactive because they have full outer shells, eight electrons or two for helium.
 SUM: Boiling points of the noble gases increase down Group 0, so you can predict values between neighbours.
 SUM: The uses of helium, neon and argon depend on their inertness, together with low density or non-flammability.
+SUM: At room temperature and pressure most elements are solids; only bromine and mercury are liquids, and hydrogen, nitrogen, oxygen, fluorine, chlorine and the noble gases are gases.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.1.2.3 "Metals and non-metals" and section 4.1.2.4 "Group 0" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 18.1 "Periodicity" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-1-periodicity
 
@@ -3594,14 +3609,22 @@ SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, topic 0 "Key concepts
 SRC: Health and Safety Executive, "Hazard symbols and hazard pictograms" | secondary | 2026-12-16 | https://www.hse.gov.uk/chemical-classification/labelling-packaging/hazard-symbols-hazard-pictograms.htm
 
 ## Hydrated and anhydrous salts
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Many salts form crystals that have water molecules locked inside their structure. This water, called water of crystallisation, is part of the crystal and is shown in its formula. A salt that holds this water is hydrated; heating drives the water off and leaves the anhydrous salt, often with a different colour. The colour change of copper(II) sulfate when water is added back gives a simple chemical test for water.
 LV: GCSE · Foundation and Higher
 O: Define hydrated and anhydrous substances and water of crystallisation, and read the formula of a hydrated salt
 O: Describe the effect of heating hydrated salts, and use anhydrous copper(II) sulfate and cobalt(II) chloride to test for water
+O: Describe the practical that finds the mass of water in hydrated crystals by heating them to constant mass
+O: Use the masses from the practical to work out the number of water molecules in the formula of a hydrated salt
 REQ: cambridge-igcse-chemistry-9-1-0971:7.3.19 @1
 REQ: cambridge-igcse-chemistry-0620:7.3.19 @1
 REQ: cambridge-o-level-chemistry-5070:7.3.13 @1
+REQ: cambridge-igcse-chemistry-9-1-0971:7.3.17 @1
+REQ: cambridge-igcse-chemistry-0620:7.3.17 @1
+REQ: cambridge-igcse-chemistry-9-1-0971:7.3.18 @1
+REQ: cambridge-igcse-chemistry-0620:7.3.18 @1
+REQ: ccea-gcse-chemistry:3.1.120 @3,4
+REQ: ccea-gcse-chemistry:3.3.32 @3
 PRE: Mixtures and how to separate them
 H: Water inside crystals @1
 HOOK: Blue copper(II) sulfate crystals feel completely dry, yet if you heat them gently, drops of water appear at the cool end of the test tube and the blue crystals crumble to a white powder. Before you read on, think: where could the water have been hiding?
@@ -3611,6 +3634,7 @@ P: The formula of a hydrated salt shows the water after a dot. The number before
 - **CuSO₄·5H₂O**, hydrated copper(II) sulfate: five water molecules for each CuSO₄ (blue crystals)
 - **CoCl₂·6H₂O**, hydrated cobalt(II) chloride: six water molecules for each CoCl₂ (pink)
 - **Na₂CO₃·10H₂O**, hydrated sodium carbonate (washing soda): ten water molecules for each Na₂CO₃
+- **MgSO₄·7H₂O**, hydrated magnesium sulfate (Epsom salts): seven water molecules for each MgSO₄
 DNEED: Side-by-side particle diagrams of a hydrated salt crystal (ions in a lattice with water molecules held in fixed positions between them) and the anhydrous salt (the same ions with no water), labelled "water of crystallisation", "hydrated" and "anhydrous"
 !: "Hydrated crystals are just wet crystals." Hydrated crystals can be perfectly dry to touch. Their water is bonded inside the crystal in a fixed ratio, so it is part of the compound and appears in its formula; surface dampness is not.
 M1@1: What is meant by an anhydrous substance? | A substance that contains no water | A substance that has been dissolved in water | A substance whose crystals contain water of crystallisation | A substance that is dry to touch but may hold water inside its crystals | Anhydrous means without water. A substance with water of crystallisation in its crystals is hydrated, even when it feels dry.
@@ -3631,61 +3655,7 @@ X: A student heats 2.50 g of blue hydrated copper(II) sulfate until it is all wh
 M2@2: A few drops of a colourless liquid are added to white anhydrous copper(II) sulfate, and it turns blue. What can you conclude? | The liquid contains water | The liquid is pure water | The liquid is an acid | The liquid contains copper ions | The white-to-blue change shows water is present, because the anhydrous salt takes in water to form blue hydrated copper(II) sulfate. It cannot show the water is pure; a boiling point of 100 °C would be needed for that.
 SA3@2: Describe how you could show that a colourless liquid contains water, and then how you could show whether it is pure water. | Add a few drops of the liquid to white anhydrous copper(II) sulfate; if it turns blue, water is present. To find out if it is pure, measure its boiling point: pure water boils at exactly 100 °C. | Add to anhydrous copper(II) sulfate (or cobalt(II) chloride paper) ; White to blue (blue to pink) shows water is present ; Pure water boils at exactly 100 °C (freezes at 0 °C)
 K: Heating a hydrated salt drives off its water and leaves the anhydrous salt; adding water reverses it, so anhydrous copper(II) sulfate (**white to blue**) and cobalt(II) chloride (**blue to pink**) test for water.
-EXAM3#chemistry-u21-142-e1@1: Explain what is meant by water of crystallisation, and what the formula of copper(II) sulfate crystals, CuSO₄·5H₂O, tells you about it. | 3 | Water of crystallisation is water that is chemically bonded (combined) within the crystal structure. It is present in a fixed ratio, so the crystal is hydrated. The formula shows that there are five water molecules for every CuSO₄ unit in the crystal. | Water chemically bonded (combined) within the crystal structure ; It is present in a fixed ratio (the crystal is hydrated) ; Five water molecules for each CuSO₄ | Describing it as water on the surface of the crystals ; Saying the crystals are dissolved in five water molecules ; Saying CuSO₄·5H₂O contains five copper atoms |  | Be precise: the water is part of the crystal, bonded in a fixed ratio. The number in front of H₂O counts water molecules for each formula unit, not atoms of copper.
-EXAM3#chemistry-u21-142-e2@2: Describe how anhydrous copper(II) sulfate is used to test for water. Give the result and explain the change. | 3 | Add a few drops of the liquid to white anhydrous copper(II) sulfate. If water is present it turns blue, because the anhydrous salt takes in water to form hydrated copper(II) sulfate, CuSO₄·5H₂O. | Add the liquid to anhydrous copper(II) sulfate ; White turns blue if water is present ; → Water combines with the anhydrous salt to form hydrated copper(II) sulfate | Getting the colours the wrong way round (blue to white) ; Saying the test shows the water is pure ; Confusing it with the cobalt(II) chloride colours |  | Learn both colour changes in the right direction: copper(II) sulfate goes white to blue, cobalt(II) chloride blue to pink. Neither tells you the water is pure.
-EXAM3#chemistry-u21-142-e3@2: Describe what you would see when blue hydrated copper(II) sulfate is heated strongly in a test tube, and write an equation for the change. | 3 | The blue crystals turn to a white powder, and condensation (drops of colourless liquid, water) forms at the cool end of the tube. CuSO₄·5H₂O → CuSO₄ + 5H₂O. | Blue to white ; Condensation (colourless liquid) at the cool end of the tube ; CuSO₄·5H₂O → CuSO₄ + 5H₂O | Saying the solid melts or dissolves ; Saying a gas other than steam is given off ; Leaving out the 5 in front of H₂O |  | Give both observations: the colour change of the solid and the water that condenses. In the equation, the 5 in front of H₂O must match the 5 in the hydrated formula.
-EV: established | Many salts crystallise with water molecules bonded in their crystal structure in a fixed ratio, shown after a dot in the formula.
-EV: established | Heating a hydrated salt removes its water of crystallisation; adding water to the anhydrous salt reverses this and releases energy.
-T: Water of crystallisation | Water molecules chemically bonded within a crystal, in a fixed ratio
-T: Hydrated | Describes a substance whose crystals contain water of crystallisation
-T: Anhydrous | Describes a substance that contains no water
-T: Reversible reaction | A reaction that can go in either direction, such as removing and adding water of crystallisation
-Q: What is water of crystallisation? | Water chemically bonded within a crystal, in a fixed ratio to the salt.
-Q: What is an anhydrous substance? | A substance that contains no water.
-Q: What colour change shows water with anhydrous copper(II) sulfate? | White to blue.
-Q: What colour change shows water with anhydrous cobalt(II) chloride? | Blue to pink.
-Q: How many water molecules are there for each CuSO₄ in CuSO₄·5H₂O? | Five.
-SUM: Water of crystallisation is water chemically bonded within a crystal in a fixed ratio; the formula shows it after a dot, as in CuSO₄·5H₂O.
-SUM: A hydrated substance contains water of crystallisation; an anhydrous substance contains no water.
-SUM: Heating a hydrated salt drives off the water as steam and leaves the anhydrous salt; adding water reverses the change and gives out heat.
-SUM: Anhydrous copper(II) sulfate turns white to blue and cobalt(II) chloride blue to pink with water; a boiling point of 100 °C shows the water is pure.
-SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 7.3 "Preparation of salts" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf
-SRC: Cambridge, O Level Chemistry (5070) syllabus, section 7.3 "Preparation of salts" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
-
-## Hydrated salts and water of crystallisation
-TIER: Expert-reviewed
-S: Many salts crystallise with water molecules locked into their crystals. These salts are hydrated, and the water they hold is called water of crystallisation. Heating drives the water off and leaves the anhydrous salt, often with a change of colour. By weighing a sample before and after heating it to constant mass, you can find how much water the crystals held and work out the formula of the hydrated salt.
-LV: GCSE · Foundation and Higher
-O: Explain what hydrated and anhydrous salts are, and what is meant by water of crystallisation
-O: Describe the practical that finds the mass of water in hydrated crystals by heating them to constant mass
-O: Use the masses from the practical to work out the number of water molecules in the formula of a hydrated salt
-REQ: cambridge-igcse-chemistry-9-1-0971:7.3.17 @1
-REQ: cambridge-igcse-chemistry-0620:7.3.17 @1
-REQ: cambridge-igcse-chemistry-9-1-0971:7.3.18 @1
-REQ: cambridge-igcse-chemistry-0620:7.3.18 @1
-REQ: ccea-gcse-chemistry:3.1.120 @2,3
-REQ: ccea-gcse-chemistry:3.3.32 @2
-H: Hydrated and anhydrous salts @1
-HOOK: Heat some blue copper(II) sulfate crystals and they crumble to a white powder, while droplets of liquid gather near the cool top of the tube. Drip water back onto the white powder and it turns blue again and warms up. Before you read on, think: where did the liquid come from, when the crystals looked completely dry?
-P: When many salts crystallise from water, water molecules become part of the crystal itself, in a fixed ratio to the ions. A salt like this is **hydrated**, and the water that is chemically combined in it is called **water of crystallisation**. When all of that water has been removed, the salt is **anhydrous**.
-P: The formula shows the water after a dot. CuSO₄·5H₂O means five water molecules for every CuSO₄ unit. Some common examples:
-- hydrated copper(II) sulfate, CuSO₄·5H₂O, forms blue crystals; anhydrous copper(II) sulfate is white
-- hydrated cobalt(II) chloride, CoCl₂·6H₂O, is pink; anhydrous cobalt(II) chloride is blue
-- washing soda is hydrated sodium carbonate, Na₂CO₃·10H₂O
-- Epsom salts are hydrated magnesium sulfate, MgSO₄·7H₂O
-P: Heating removes the water of crystallisation, and adding water reverses the change:
-- CuSO₄·5H₂O(s) ⇌ CuSO₄(s) + 5H₂O(l)
-P: The forward reaction takes in heat and the reverse gives it out, which is why the white powder warms up when water is added. Both colour changes are used as tests for water: white anhydrous copper(II) sulfate turns blue, and blue cobalt(II) chloride paper turns pink.
-DNEED: Two piles of crystals side by side, joined by a double arrow. Left: blue crystals labelled "CuSO₄·5H₂O, hydrated, blue". Right: white powder labelled "CuSO₄, anhydrous, white". The upper arrow, pointing right, is labelled "heat: water of crystallisation driven off"; the lower arrow, pointing left, is labelled "add water: turns blue and gets hot".
-X: A student heats a sample of washing soda, Na₂CO₃·10H₂O, until no more water is given off. What is left, and how many water molecules were lost for each Na₂CO₃ unit?
-> The dot in the formula shows ten molecules of water of crystallisation for each Na₂CO₃ unit.
-> Heating until no more water comes off removes all of it, leaving anhydrous sodium carbonate, Na₂CO₃.
-> So 10 water molecules were lost per Na₂CO₃ unit: Na₂CO₃·10H₂O → Na₂CO₃ + 10H₂O.
-!: "Hydrated crystals are wet." The water is part of the crystal structure, chemically combined with the ions, so hydrated crystals look and feel dry. The water only appears when heating breaks the crystal down.
-M1@1: What is water of crystallisation? | Water that is chemically combined in the crystals of a salt | Water left on the surface of crystals after filtering | Water made when an acid neutralises a base | Water that a salt dissolves in | Water of crystallisation is built into the crystal structure in a fixed ratio, as in CuSO₄·5H₂O. Surface water is just dampness and is not part of the formula.
-MS1@1: Which of these are formulae of hydrated salts? | CuSO₄·5H₂O ; MgSO₄·7H₂O | CuSO₄ ; NaCl | A hydrated salt has water of crystallisation, shown after a dot in its formula. CuSO₄ is anhydrous copper(II) sulfate, and NaCl crystals hold no water.
-K: A **hydrated** salt has **water of crystallisation** chemically combined in its crystals; heating removes it to leave the **anhydrous** salt, and adding water reverses the change.
-H: Finding the mass of water in hydrated crystals @2
+H: Finding the mass of water in hydrated crystals @3
 P: In this practical you heat a weighed sample of hydrated crystals until all of the water has gone, then weigh what is left. The steps are:
 - weigh a clean, dry crucible
 - add about 2 g of hydrated crystals and weigh again
@@ -3699,10 +3669,10 @@ X: Results: empty crucible 20.50 g; crucible and hydrated crystals 23.00 g; afte
 > Mass of hydrated crystals = 23.00 − 20.50 = 2.50 g. Mass of water = 23.00 − 22.10 = 0.90 g.
 > Percentage of water = 0.90 ÷ 2.50 × 100 = 36%.
 !: "One heating is enough to drive off the water." Some water may still be left after one heating. Only when two weighings in a row agree can you be sure that all the water has gone.
-M2@2: Why are the crystals heated, cooled and weighed repeatedly until two readings agree? | To make sure all the water of crystallisation has been removed | To make sure the crucible has been weighed correctly | To let the anhydrous salt take up water from the air | To make the salt melt completely | If the mass stops changing, no more water is being lost, so all of it has gone. Stopping earlier would give too small a mass of water.
-SA2@2: During the practical, some crystals spit out of the crucible. Explain how this affects the mass of water calculated. | The mass of water would be too high, because the lost solid makes the mass decrease more than it would from losing water alone, and all of the decrease is counted as water. | The calculated mass of water is too high ; All of the loss in mass is counted as water, including the lost solid
+M3@3: Why are the crystals heated, cooled and weighed repeatedly until two readings agree? | To make sure all the water of crystallisation has been removed | To make sure the crucible has been weighed correctly | To let the anhydrous salt take up water from the air | To make the salt melt completely | If the mass stops changing, no more water is being lost, so all of it has gone. Stopping earlier would give too small a mass of water.
+SA2@3: During the practical, some crystals spit out of the crucible. Explain how this affects the mass of water calculated. | The mass of water would be too high, because the lost solid makes the mass decrease more than it would from losing water alone, and all of the decrease is counted as water. | The calculated mass of water is too high ; All of the loss in mass is counted as water, including the lost solid
 K: Heat a weighed sample in a crucible, then cool and weigh, repeating until the mass is **constant**; the loss in mass is the mass of water.
-H: Working out the formula of a hydrated salt @3
+H: Working out the formula of a hydrated salt @4
 DNEED: A three-column table headed "Finding x in CuSO₄·xH₂O". Rows: "mass (g)": CuSO₄ 1.60, H₂O 0.90; "Mr": 159.5, 18; "moles": 0.0100, 0.0500; "÷ smallest": 1, 5. Below the table: "x = 5, so the formula is CuSO₄·5H₂O".
 P: The results tell you how many molecules of water of crystallisation there are for each formula unit, the x in a formula such as CuSO₄·xH₂O:
 - find the mass of anhydrous salt and the mass of water
@@ -3713,26 +3683,36 @@ X: 2.50 g of hydrated copper(II) sulfate, CuSO₄·xH₂O, is heated to constant
 > Moles of CuSO₄ = 1.60 ÷ 159.5 = 0.0100 mol. Moles of H₂O = 0.90 ÷ 18 = 0.0500 mol.
 > x = 0.0500 ÷ 0.0100 = 5, so the formula is CuSO₄·5H₂O.
 !: "Divide the mass of water by the mass of anhydrous salt to get x." The ratio must be in moles, not grams, because x counts molecules. Convert each mass to moles first.
-NUM3@3: 4.92 g of hydrated magnesium sulfate, MgSO₄·xH₂O, is heated to constant mass, leaving 2.40 g of anhydrous MgSO₄. What is x? (Mr: MgSO₄ = 120, H₂O = 18) | 7 | 0 |  | Mass of water = 4.92 − 2.40 = 2.52 g. Moles of MgSO₄ = 2.40 ÷ 120 = 0.0200 mol; moles of water = 2.52 ÷ 18 = 0.140 mol. x = 0.140 ÷ 0.0200 = 7.
+NUM3@4: 4.92 g of hydrated magnesium sulfate, MgSO₄·xH₂O, is heated to constant mass, leaving 2.40 g of anhydrous MgSO₄. What is x? (Mr: MgSO₄ = 120, H₂O = 18) | 7 | 0 |  | Mass of water = 4.92 − 2.40 = 2.52 g. Moles of MgSO₄ = 2.40 ÷ 120 = 0.0200 mol; moles of water = 2.52 ÷ 18 = 0.140 mol. x = 0.140 ÷ 0.0200 = 7.
 K: To find x, change the masses of **anhydrous salt** and **water** into moles, then divide the moles of water by the moles of salt.
-EXAM2#chemistry-u21-153-e1@1: Explain the difference between hydrated copper(II) sulfate and anhydrous copper(II) sulfate. | 2 | Hydrated copper(II) sulfate contains water of crystallisation chemically combined in its crystals, CuSO₄·5H₂O, and is blue. Anhydrous copper(II) sulfate, CuSO₄, contains no water and is white. | Hydrated contains water of crystallisation (chemically combined water) ; Anhydrous contains no water | Saying hydrated means dissolved in water ; Saying the hydrated crystals are wet |  | Use the term water of crystallisation. Colours (blue and white) are good detail, but each mark needs the idea of water being present or absent.
-EXAM4#chemistry-u21-153-e2@2: Describe how you would find the mass of water in a sample of hydrated crystals. | 4 | Weigh an empty crucible, then weigh it again with the crystals in it. Heat the crystals, gently at first. Let them cool and weigh again. Repeat the heating, cooling and weighing until the mass stays the same, then subtract the final mass from the starting mass. | Weigh the crucible empty and with the crystals ; Heat (gently at first) ; Cool and reweigh, repeating until the mass is constant ; Mass of water = mass before heating − final mass | Heating only once ; Not weighing the empty crucible ; Weighing while still hot |  | The mark for constant mass needs the idea of repeating until two readings agree, not just heating for a long time.
-EXAM3#chemistry-u21-153-e3@3: Calculate x in hydrated barium chloride, BaCl₂·xH₂O, given that 3.66 g of it was heated to constant mass, leaving 3.12 g of anhydrous BaCl₂. (Mr: BaCl₂ = 208, H₂O = 18) | 3 | Mass of water = 3.66 − 3.12 = 0.54 g. Moles of BaCl₂ = 3.12 ÷ 208 = 0.0150 mol; moles of water = 0.54 ÷ 18 = 0.0300 mol. 0.0300 ÷ 0.0150 = 2, so the value of x is 2. | Mass of water = 0.54 g ; Moles of BaCl₂ = 0.0150 and moles of water = 0.0300 ; The value of x is 2 | Using the hydrated mass to find moles of BaCl₂ ; Dividing masses instead of moles ; Giving x as 0.5 by dividing the wrong way |  | Always divide moles of water by moles of anhydrous salt. A whole number answer is a useful check.
-EV: established | Hydrated salts contain water of crystallisation in a fixed ratio, which is removed by heating to leave the anhydrous salt.
+EXAM3#chemistry-u21-142-e1@1: Explain what is meant by water of crystallisation, and what the formula of copper(II) sulfate crystals, CuSO₄·5H₂O, tells you about it. | 3 | Water of crystallisation is water that is chemically bonded (combined) within the crystal structure. It is present in a fixed ratio, so the crystal is hydrated. The formula shows that there are five water molecules for every CuSO₄ unit in the crystal. | Water chemically bonded (combined) within the crystal structure ; It is present in a fixed ratio (the crystal is hydrated) ; Five water molecules for each CuSO₄ | Describing it as water on the surface of the crystals ; Saying the crystals are dissolved in five water molecules ; Saying CuSO₄·5H₂O contains five copper atoms |  | Be precise: the water is part of the crystal, bonded in a fixed ratio. The number in front of H₂O counts water molecules for each formula unit, not atoms of copper.
+EXAM3#chemistry-u21-142-e2@2: Describe how anhydrous copper(II) sulfate is used to test for water. Give the result and explain the change. | 3 | Add a few drops of the liquid to white anhydrous copper(II) sulfate. If water is present it turns blue, because the anhydrous salt takes in water to form hydrated copper(II) sulfate, CuSO₄·5H₂O. | Add the liquid to anhydrous copper(II) sulfate ; White turns blue if water is present ; → Water combines with the anhydrous salt to form hydrated copper(II) sulfate | Getting the colours the wrong way round (blue to white) ; Saying the test shows the water is pure ; Confusing it with the cobalt(II) chloride colours |  | Learn both colour changes in the right direction: copper(II) sulfate goes white to blue, cobalt(II) chloride blue to pink. Neither tells you the water is pure.
+EXAM3#chemistry-u21-142-e3@2: Describe what you would see when blue hydrated copper(II) sulfate is heated strongly in a test tube, and write an equation for the change. | 3 | The blue crystals turn to a white powder, and condensation (drops of colourless liquid, water) forms at the cool end of the tube. CuSO₄·5H₂O → CuSO₄ + 5H₂O. | Blue to white ; Condensation (colourless liquid) at the cool end of the tube ; CuSO₄·5H₂O → CuSO₄ + 5H₂O | Saying the solid melts or dissolves ; Saying a gas other than steam is given off ; Leaving out the 5 in front of H₂O |  | Give both observations: the colour change of the solid and the water that condenses. In the equation, the 5 in front of H₂O must match the 5 in the hydrated formula.
+EXAM4#chemistry-u21-142-e4@3: Describe how you would find the mass of water in a sample of hydrated crystals. | 4 | Weigh an empty crucible, then weigh it again with the crystals in it. Heat the crystals, gently at first. Let them cool and weigh again. Repeat the heating, cooling and weighing until the mass stays the same, then subtract the final mass from the starting mass. | Weigh the crucible empty and with the crystals ; Heat (gently at first) ; Cool and reweigh, repeating until the mass is constant ; Mass of water = mass before heating − final mass | Heating only once ; Not weighing the empty crucible ; Weighing while still hot |  | The mark for constant mass needs the idea of repeating until two readings agree, not just heating for a long time.
+EXAM3#chemistry-u21-142-e5@4: Calculate x in hydrated barium chloride, BaCl₂·xH₂O, given that 3.66 g of it was heated to constant mass, leaving 3.12 g of anhydrous BaCl₂. (Mr: BaCl₂ = 208, H₂O = 18) | 3 | Mass of water = 3.66 − 3.12 = 0.54 g. Moles of BaCl₂ = 3.12 ÷ 208 = 0.0150 mol; moles of water = 0.54 ÷ 18 = 0.0300 mol. 0.0300 ÷ 0.0150 = 2, so the value of x is 2. | Mass of water = 0.54 g ; Moles of BaCl₂ = 0.0150 and moles of water = 0.0300 ; The value of x is 2 | Using the hydrated mass to find moles of BaCl₂ ; Dividing masses instead of moles ; Giving x as 0.5 by dividing the wrong way |  | Always divide moles of water by moles of anhydrous salt. A whole number answer is a useful check.
+EV: established | Many salts crystallise with water molecules bonded in their crystal structure in a fixed ratio, shown after a dot in the formula.
+EV: established | Heating a hydrated salt removes its water of crystallisation; adding water to the anhydrous salt reverses this and releases energy.
 EV: established | Heating to constant mass and weighing gives the mass of water, and converting masses to moles gives the number of water molecules in the formula.
-T: Hydrated | Describes a salt whose crystals contain water of crystallisation
-T: Anhydrous | Describes a salt that contains no water of crystallisation
-T: Water of crystallisation | Water molecules chemically combined in the crystal structure of a salt in a fixed ratio
+T: Water of crystallisation | Water molecules chemically bonded within a crystal, in a fixed ratio
+T: Hydrated | Describes a substance whose crystals contain water of crystallisation
+T: Anhydrous | Describes a substance that contains no water
+T: Reversible reaction | A reaction that can go in either direction, such as removing and adding water of crystallisation
 T: Constant mass | The point at which repeated heating no longer changes the mass, so all the water has gone
-Q: What is water of crystallisation? | Water chemically combined in a salt's crystals, in a fixed ratio.
-Q: What colour change shows water reacting with anhydrous copper(II) sulfate? | White to blue.
+Q: What is water of crystallisation? | Water chemically bonded within a crystal, in a fixed ratio to the salt.
+Q: What is an anhydrous substance? | A substance that contains no water.
+Q: What colour change shows water with anhydrous copper(II) sulfate? | White to blue.
+Q: What colour change shows water with anhydrous cobalt(II) chloride? | Blue to pink.
+Q: How many water molecules are there for each CuSO₄ in CuSO₄·5H₂O? | Five.
 Q: Why heat to constant mass? | To be sure all the water of crystallisation has gone.
 Q: How do you find x in CuSO₄·xH₂O? | Divide the moles of water by the moles of anhydrous CuSO₄.
-SUM: Hydrated salts contain water of crystallisation in a fixed ratio, shown after a dot; anhydrous salts contain none.
-SUM: Heating removes the water and adding water puts it back, which is why anhydrous copper(II) sulfate tests for water.
+SUM: Water of crystallisation is water chemically bonded within a crystal in a fixed ratio; the formula shows it after a dot, as in CuSO₄·5H₂O.
+SUM: A hydrated substance contains water of crystallisation; an anhydrous substance contains no water.
+SUM: Heating a hydrated salt drives off the water as steam and leaves the anhydrous salt; adding water reverses the change and gives out heat.
+SUM: Anhydrous copper(II) sulfate turns white to blue and cobalt(II) chloride blue to pink with water; a boiling point of 100 °C shows the water is pure.
 SUM: Heat, cool and weigh until the mass is constant; the loss in mass is the mass of water.
 SUM: Convert the masses of anhydrous salt and water into moles and divide to find x.
 SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 7.3 "Preparation of salts" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf
+SRC: Cambridge, O Level Chemistry (5070) syllabus, section 7.3 "Preparation of salts" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
 SRC: CCEA, GCSE Chemistry specification, Unit 1 "Structures, Trends, Chemical Reactions, Quantitative Chemistry and Analysis", prescribed practical C1 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
 
 ## Solubility rules for common salts
@@ -3821,7 +3801,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 7.3 "Preparation of sal
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Solubility product and the common ion effect
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Even an "insoluble" salt dissolves a tiny amount, and in a saturated solution the solid is in equilibrium with its ions. The solubility product, Ksp, is the equilibrium constant for that balance, and it lets you calculate how much of the salt dissolves. If the solution already contains one of the salt's ions, the common ion, the salt dissolves even less, and Ksp lets you work out exactly how much.
 LV: A level · Year 2
 O: Write the expression and units for the solubility product, Ksp, of a sparingly soluble salt, and use it to calculate solubility in water
@@ -3842,6 +3822,11 @@ X: Ksp of lead(II) iodide is 7.1 × 10⁻⁹ mol³ dm⁻⁹. Calculate its solub
 > If s mol dm⁻³ dissolves, [Pb²⁺] = s and [I⁻] = 2s.
 > Ksp = s × (2s)² = 4s³ = 7.1 × 10⁻⁹, so s³ = 1.78 × 10⁻⁹.
 > s = ∛(1.78 × 10⁻⁹) = 1.2 × 10⁻³ mol dm⁻³.
+X: A saturated solution of calcium fluoride, CaF₂, contains 2.1 × 10⁻⁴ mol dm⁻³ of the dissolved salt at 298 K. Calculate Ksp.
+> Each CaF₂ that dissolves gives one Ca²⁺ and two F⁻, so [Ca²⁺] = 2.1 × 10⁻⁴ mol dm⁻³ and [F⁻] = 4.2 × 10⁻⁴ mol dm⁻³.
+> Ksp = [Ca²⁺][F⁻]² = 2.1 × 10⁻⁴ × (4.2 × 10⁻⁴)² = 2.1 × 10⁻⁴ × 1.76 × 10⁻⁷.
+> Ksp = 3.7 × 10⁻¹¹ mol³ dm⁻⁹.
+NUM2@1: The solubility of barium sulfate in water at 298 K is 1.05 × 10⁻⁵ mol dm⁻³. Its Ksp is a × 10⁻¹⁰ mol² dm⁻⁶. What is a? | 1.1 | 0.05 |  | Each BaSO₄ gives one Ba²⁺ and one SO₄²⁻, so both concentrations are 1.05 × 10⁻⁵ mol dm⁻³. Ksp = (1.05 × 10⁻⁵)², and the number part is 1.05 × 1.05 = 1.1, with 10⁻⁵ × 10⁻⁵ giving 10⁻¹⁰, so Ksp = 1.1 × 10⁻¹⁰ mol² dm⁻⁶ and a = 1.1.
 !: "For PbI₂, Ksp = s × 2s." The iodide concentration is 2s and it is squared in the expression, so Ksp = s × (2s)² = 4s³.
 M1@1: What are the units of Ksp for lead(II) iodide, PbI₂? | mol³ dm⁻⁹ | mol² dm⁻⁶ | mol dm⁻³ | mol⁻³ dm⁹ | Ksp = [Pb²⁺][I⁻]², which multiplies three concentration terms: (mol dm⁻³)³ = mol³ dm⁻⁹.
 K: The **solubility product**, Ksp, is the product of the ion concentrations in a saturated solution, each raised to the power of its number in the equation; it gives the solubility of a sparingly soluble salt.
@@ -3876,10 +3861,12 @@ Q: Write Ksp for AgCl. | Ksp = [Ag⁺][Cl⁻]
 Q: What changes the value of Ksp? | Only temperature.
 Q: What is a common ion? | An ion already in the solution that is also in the dissolving salt.
 Q: How does a common ion affect solubility? | It lowers it, by shifting the equilibrium to the left.
+Q: How do you find Ksp for a salt MX₂ from its solubility, s? | [M²⁺] = s and [X⁻] = 2s, so Ksp = s × (2s)² = 4s³.
 SUM: Ksp is the product of the ion concentrations in a saturated solution, each raised to its power; the solid is left out.
 SUM: From Ksp, solubility in water follows by writing each ion concentration in terms of s, for example 4s³ for PbI₂.
 SUM: A common ion shifts the equilibrium left and lowers the solubility, while Ksp stays the same.
 SUM: To calculate solubility with a common ion, take its concentration from the added solution and divide Ksp by that term.
+SUM: Ksp can be worked out from the solubility of a salt by finding each ion concentration and putting them into the Ksp expression.
 SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 25.1 | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
 SRC: OpenStax, Chemistry 2e, section 15.1 "Precipitation and Dissolution" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution
 
@@ -5780,7 +5767,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.2.4 "The pH scale and
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
 
 ## Titrations and acid strength
-TIER: Expert-reviewed
+TIER: AI-checked
 S: A titration is a careful way to measure exactly how much acid solution is needed to neutralise a known volume of alkali solution, with an indicator showing the moment the two have just cancelled out. When one of the solutions has a known concentration, the results let you work out the concentration of the other. Acids also differ in strength: a strong acid ionises fully in water while a weak acid ionises only a little, and that is a separate idea from how concentrated the solution is. At Higher tier you link strength to pH, where each step of one pH unit means a tenfold change in hydrogen ion concentration.
 LV: GCSE · Foundation and Higher
 O: Describe how to carry out a titration with a strong acid and a strong alkali so that the reacting volumes are measured accurately
@@ -5810,6 +5797,7 @@ P: The method, step by step:
 - **Do accurate runs**: with fresh alkali, add acid quickly until about 2 cm³ before the rough value, then drop by drop, stopping at the first permanent colour change.
 - **Record and repeat**: the **titre** is the final reading minus the starting reading. Repeat until you have **concordant** results, meaning titres within 0.10 cm³ of each other, and average only those.
 P: Choose an indicator that changes colour sharply. Methyl orange is red in acid and yellow in alkali, and phenolphthalein is colourless in acid and pink in alkali. Universal indicator changes through many colours gradually, so it cannot show one exact end-point.
+P: Small habits make the titre accurate. Rinse the burette with a little of the acid and the pipette with a little of the alkali before filling them, so that leftover water does not dilute either solution. The conical flask can be rinsed with distilled water, because that does not change the number of moles of alkali in it. Remove the funnel from the burette before reading it, and read each volume at eye level from the bottom of the meniscus.
 P: The diagram plots pH against the volume of alkali run in to 25.0 cm³ of acid when both solutions are 0.100 mol/dm³. For a strong acid with a strong alkali the pH creeps up slowly, then jumps steeply when 25.0 cm³ has been added, which is why a single drop is enough to flip the indicator. Equal concentrations reacting in equal volumes show that the acid and alkali react in a 1 : 1 ratio here.
 D: chem-titration-curves
 X: A student's titres are: rough 26.10 cm³, then 24.70, 24.60 and 24.65 cm³. Find the mean titre.
@@ -7705,7 +7693,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.4 "Cracking and alk
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Structure and reactions of alkenes
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Alkenes contain a carbon–carbon double bond, and that bond makes them far more reactive than the alkanes. They share one general formula, and the smallest is ethene. Since the double bond is where reactions happen, every alkene burns and adds atoms in much the same way. You will learn what hydrogen, steam and the halogens do to alkenes, and draw the products.
 LV: GCSE · Foundation and Higher
 O: Describe the structure and general formula of alkenes, name the first four members and write them as formulae
@@ -7730,6 +7718,10 @@ P: The alkenes form a **homologous series**, a family of compounds with the same
 - **Pentene**: C₅H₁₀, written CH₃CH₂CH₂CH=CH₂ (with the double bond at the end of the chain)
 P: Alkenes may be represented in the following forms: a molecular formula such as C₃H₆ (typed C3H6), a structural formula, or a fully displayed formula. Names of individual alkenes beyond these four are not needed.
 P: The name tells you the chain: eth- is two carbons, prop- three, but- four and pent- five, and the ending **-ene** shows a C=C. Every carbon atom in a fully displayed formula has four bonds, counting the double bond twice, and the two carbons of the C=C each carry two other atoms.
+X: Draw the displayed formula of propene, C₃H₆.
+> Draw a chain of three carbon atoms and put a double bond between the first two: C=C–C.
+> Each carbon needs four bonds. The end carbon of the C=C has two bonds left, so give it two H atoms; the middle carbon has one left, so give it one H atom.
+> The third carbon has only one single bond so far, so give it three H atoms. Count: 2 + 1 + 3 = 6 hydrogens, matching C₃H₆.
 D: chem-alkenes
 P: Hydrocarbons with only single bonds hold the largest possible number of hydrogens and are **saturated**: the alkanes, with general formula CₙH₂ₙ₊₂. The double bond makes alkenes **unsaturated**. An alkene holds two hydrogens fewer than its alkane partner of equal chain length: ethene is C₂H₄ and ethane is C₂H₆.
 D: chem-hydrocarbon-families
@@ -8775,7 +8767,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.8.1.3 "Chromatography" 
 SRC: OpenStax, Chemistry 2e, section 1.2 "Phases and Classification of Matter" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter
 
 ## Tests for common gases
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Four common gases can each be recognised with a quick, simple test. Hydrogen and oxygen are identified with a wooden splint, hydrogen by a squeaky pop and oxygen by a splint that bursts back into flame. Carbon dioxide turns clear limewater cloudy, and chlorine bleaches damp litmus paper. Knowing the result of each test lets you work out which gas is in an unlabelled tube.
 LV: GCSE · Foundation and Higher
 O: Describe and carry out the splint tests for hydrogen and oxygen, and give the positive result of each
@@ -8827,6 +8819,8 @@ P: Each test gives a clear result for one gas, so you can combine them. The resu
 - **Oxygen**: glowing splint inside the tube, relights
 - **Carbon dioxide**: limewater, turns cloudy
 - **Chlorine**: damp litmus paper, bleached white
+- **Ammonia**: damp red litmus turns blue, and a rod dipped in concentrated hydrochloric acid gives white smoke
+- **Hydrogen chloride**: damp blue litmus turns red, and a rod dipped in concentrated ammonia solution gives white smoke
 DNEED: Four test tubes side by side, each labelled with its gas and test. Tube 1, labelled "hydrogen": an upright test tube with a burning splint at its open mouth, with the label "lit splint" and the result "squeaky pop". Tube 2, labelled "oxygen": an upright test tube with a splint pushed inside, with the label "glowing splint" and the result "splint relights". Tube 3, labelled "carbon dioxide": an upright test tube half full of clear limewater with the gas bubbling in, with the result "limewater turns cloudy (milky)". Tube 4, labelled "chlorine": an upright test tube with a piece of damp litmus paper hanging inside, with the result "litmus paper bleached white" and the label "do in a fume cupboard".
 X: A technician has four colourless gases in tubes A, B, C and D. A lit splint at the mouth of tube A makes a squeaky pop. A glowing splint put into tube B bursts into flame. Limewater shaken with tube C turns cloudy. Damp litmus paper put into tube D turns white. Name each gas.
 > Match each result to the test. A squeaky pop with a lit splint is the test for hydrogen, so A is hydrogen.
@@ -12933,7 +12927,7 @@ SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" and section 5.3 "Enthalpy
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Hess's law and bond enthalpies
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Some enthalpy changes are very hard to measure directly, because the reaction is slow, or gives a mixture of products, or cannot be carried out in a calorimeter. Hess's law lets you find them by adding up enthalpy changes that are known, along any route that links the same start and finish. A second approach estimates the enthalpy change of a gas-phase reaction by counting the energy needed to break bonds and the energy released when new ones form. The two methods give similar but not identical answers, and the differences can be explained.
 LV: A level · AS and A level
 O: State Hess's law and use enthalpy cycles to find enthalpy changes from combustion data and from formation data
@@ -12947,6 +12941,7 @@ REQ: aqa-a-level-chemistry:3.1.4.4.a @2
 REQ: aqa-a-level-chemistry:3.1.4.4.b @2,3
 REQ: cambridge-cambridge-a-level-chemistry-9701:3.4.21 @4
 REQ: eduqas-a-level-chemistry:c2.2.10 @5
+REQ: cambridge-cambridge-a-level-chemistry-9701:5.1.3 @2
 H: Hess's law @1
 HOOK: Burn carbon in a limited supply of air and you get a mixture of carbon monoxide and carbon dioxide, so no experiment can easily give the enthalpy change for making only carbon monoxide. Before you read on, think: how could you find that value without ever making pure CO from carbon?
 P: **Hess's law** says that the enthalpy change of a reaction is the same whichever route is taken from the reactants to the products, as long as the starting and finishing conditions are the same. It is a consequence of the conservation of energy: if two routes gave different totals, you could go round a loop and create energy from nothing.
@@ -12985,6 +12980,7 @@ K: With formation data, **ΔrH = ΣΔfH(products) − ΣΔfH(reactants)**; eleme
 H: Mean bond enthalpies @2
 HOOK: Striking a match gives out heat, yet the first thing that happens to the chemicals is that bonds are torn apart, and tearing bonds apart costs energy. Before you read on, think: how can a reaction that starts by breaking bonds still give out heat overall?
 P: Breaking a bond always needs energy, so it is endothermic, and making a bond always releases energy, so it is exothermic. A reaction is exothermic overall when the energy released in making the new bonds is greater than the energy needed to break the old ones. The **mean bond enthalpy** of a bond is the average enthalpy change needed to break one mole of that type of bond in gaseous molecules, averaged over a range of different compounds. It is an average because, for example, a C–H bond is slightly different in methane, in ethanol and in ethene.
+P: So the enthalpy change of a reaction, ΔrH, is the balance of two energy transfers: energy taken in to break the bonds in the reactants and energy given out as the bonds in the products form. If more is taken in than given out, the reaction is endothermic and ΔrH is positive.
 P: Because the values are for gaseous molecules, bond enthalpies are used to estimate ΔH for reactions in which every species is a gas. Add up the enthalpies of all the bonds broken, add up the enthalpies of all the bonds made, and take away the second from the first: **ΔH = Σ(bonds broken) − Σ(bonds made)**. This is the opposite order to the formation and combustion rules, because it is energy in minus energy out.
 D: chem-bond-enthalpy-cycle
 X: Estimate ΔH for CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) using mean bond enthalpies in kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464.
@@ -14769,7 +14765,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.12.1 "Brønsted�
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
 
 ## Weak acids, titrations and buffers
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Weak acids ionise only partly, so their pH depends on an equilibrium constant, Ka, as well as on concentration. The same equilibrium thinking explains the shapes of titration curves, which show which indicator will signal the end point, and it explains buffer solutions, which hold the pH almost steady when small amounts of acid or alkali are added. You will calculate the pH of weak acids and of buffers, and analyse titration results quantitatively.
 LV: A level · AS and A level
 O: Write expressions for Ka and calculate the pH of a weak acid, converting between Ka and pKa
@@ -14839,6 +14835,7 @@ D: chem-titration-curves
 P: The flat part of the weak acid curve is a buffer region: as alkali is added, the acid HA is turned into its anion A⁻, and the mixture of the two resists the change in pH. At the half-equivalence point (12.5 cm³ here) half of the acid has been converted, so [HA] = [A⁻], and Ka = [H⁺]; the pH equals the pKa, 4.76 for ethanoic acid. The steep section appears near equivalence because a single drop then changes the amount of acid left by a very large fraction, so [H⁺] falls by several powers of ten.
 D: chem-buffer-region
 P: An **indicator** is itself a weak acid whose acid and anion forms have different colours. It changes colour over about two pH units around its pKin, so it signals the end point only if that range lies inside the steep section of the curve. Methyl orange changes at about pH 3.1 to 4.4 and phenolphthalein at about pH 8 to 10. For a strong acid with a strong base either works, as one drop changes the pH across both colour ranges. Phenolphthalein suits a weak acid with a strong base, and methyl orange suits a strong acid with a weak base. For a weak acid with a weak base, neither works and a pH meter is needed.
+P: Because an indicator is a weak acid, it also reacts with the titrant. Add only two or three drops, so that the small amount it uses does not change the titre noticeably. A pH meter can replace the indicator when a solution is coloured, or when no indicator has a range that fits the steep section, as for a weak acid with a weak base.
 D: chem-indicator-ranges
 X: Choose an indicator for titrating 0.100 mol dm⁻³ ethanoic acid with sodium hydroxide, and justify the choice.
 > The curve for a weak acid with a strong base has its steep section from about pH 7 to about pH 10, with equivalence at about 8.7.
@@ -16089,17 +16086,20 @@ SRC: Eduqas, A level Chemistry specification, topic PI2.11 | standard | 2026-12-
 SRC: OpenStax, Chemistry 2e, section 18.3 "Structure and General Properties of the Metalloids" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-3-structure-and-general-properties-of-the-metalloids
 
 ## General properties of transition metals
-TIER: Expert-reviewed
+TIER: AI-checked
 S: The transition metals form the central block of the periodic table, and they behave very differently from the metals of Groups 1 and 2. Their ions are often coloured, they have more than one oxidation state, they form complexes and many act as catalysts. All of these properties follow from an incomplete d sub-level in their atoms or ions. The lesson defines the transition metals and the vocabulary of complexes: ligand, complex, coordinate bond and coordination number.
 LV: A level · AS and A level
 O: Use electron configurations to decide whether an element from titanium to copper, or one of its ions, shows transition metal behaviour
 O: State the characteristic properties of transition metals and link them to the d sub-level
 O: Define ligand, complex and coordination number, and work out the coordination number and charge of a complex
+O: Plan and interpret a practical investigation of the shapes of transition metal complexes, using models and a ligand change
 REQ: aqa-a-level-chemistry:3.2.5.1.a @1
 REQ: aqa-a-level-chemistry:3.2.5.1.b @2
 REQ: aqa-a-level-chemistry:3.2.5.1.c @3
 REQ: aqa-a-level-chemistry:3.2.5.1.d @3
 REQ: aqa-a-level-chemistry:3.2.5.1.e @3
+REQ: ccea-a-level-chemistry:3.5.6 @4
+REQ: pearson-a-level-chemistry-9ch0:topic-15.2 @4
 H: What makes an element a transition metal @1
 HOOK: Zinc and copper sit next to each other in the periodic table. Copper(II) salts give a bright blue solution, while zinc salts give a colourless one, and copper forms a range of coloured complexes that zinc does not. Before you read on, think: what could be different about the electrons in their ions?
 P: A level only: the transition metals studied here are the elements from titanium to copper in the fourth period. A transition metal forms at least one ion with an incomplete d sub-level, and the characteristic properties of these elements arise from that partly filled 3d sub-level.
@@ -16151,6 +16151,22 @@ M1@3: Which of these species can act as a ligand? | Ammonia, NH₃ | Sodium ion,
 NUM2@3: What is the oxidation number of iron in the complex ion [Fe(CN)₆]³⁻? | 3 | 0 |  | Each cyanide ligand is CN⁻, so six of them give 6 × (−1) = −6. The overall charge is −3, so iron plus (−6) equals −3, giving iron = −3 + 6 = +3.
 SA2@3: Define the term ligand. | A molecule or ion with a lone pair of electrons that it donates to a central metal ion, forming a coordinate bond. | Molecule or ion with a lone pair ; Donates it to the metal ion, forming a coordinate bond
 K: A **ligand** donates a lone pair to form a **coordinate bond** with a metal ion; a **complex** is the central ion plus its ligands; the **coordination number** counts the coordinate bonds, which is twice the number of ligands for bidentate ones.
+H: Investigating the shapes of complexes @4
+P: A level only: the shape of a complex cannot be seen directly in a school laboratory, so an investigation combines two approaches. First, build models: with a molecular model kit, put a metal atom at the centre and attach the right number of ligand "arms" for the coordination number. Moving the arms as far apart as possible shows that six ligands give an octahedral shape (90°), four give a tetrahedral shape (109.5°) or, for platinum(II), a square planar shape (90°), and two give a linear shape (180°).
+P: A level only: second, change the ligands in a test tube and watch the colour, which signals a new complex with a new geometry. Typical observations:
+- Add concentrated hydrochloric acid drop by drop to blue aqueous copper(II) sulfate. The solution turns yellow-green as six water ligands are replaced by four larger chloride ligands, so octahedral [Cu(H₂O)₆]²⁺ becomes tetrahedral [CuCl₄]²⁻.
+- Add water to the yellow-green solution and the blue colour returns, because the change is reversible and the octahedral aqua complex forms again.
+- Repeat with pink cobalt(II) chloride solution: concentrated HCl gives blue tetrahedral [CoCl₄]²⁻, and dilution restores pink octahedral [Co(H₂O)₆]²⁺.
+D: chem-coordination-numbers
+P: A level only: concentrated hydrochloric acid is corrosive and gives off irritant fumes, so work in a fume cupboard, wear goggles and gloves, and add it slowly. Record the colour before and after each addition against a white background, and write a balanced equation for every ligand change you see.
+X: A student adds concentrated HCl to aqueous copper(II) sulfate and sees blue turn yellow-green. Explain what has happened to the geometry and coordination number.
+> The blue complex is [Cu(H₂O)₆]²⁺, with six small water ligands, so it is octahedral with coordination number 6.
+> Chloride ions are larger, so only four fit round the copper(II) ion: [Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O.
+> The new complex is tetrahedral with coordination number 4, and the colour change is the evidence that the geometry has changed.
+!: "A colour change shows that the metal has been oxidised or reduced." Here copper stays +2 throughout. The colour changes because the ligands, the coordination number and the shape have changed.
+M1@4: What is seen when concentrated hydrochloric acid is added to aqueous copper(II) sulfate? | Blue solution turns yellow-green | Blue solution turns colourless | Blue solution gives a brown precipitate | Blue solution turns deep purple | Chloride ligands replace water, forming tetrahedral [CuCl₄]²⁻, which is yellow-green. The copper stays in the +2 state.
+MS1@4: Which statements about the change from [Co(H₂O)₆]²⁺ to [CoCl₄]²⁻ are correct? | The coordination number falls from 6 to 4 ; The shape changes from octahedral to tetrahedral | The oxidation state of cobalt changes from +2 to +4 ; The change cannot be reversed by adding water | Four large chloride ligands replace six water ligands, so the shape becomes tetrahedral. Cobalt stays +2, and adding water reverses the change.
+K: A **practical investigation** of complex shapes uses **models** to show that 6 ligands give octahedral, 4 give tetrahedral or square planar and 2 give linear, and a **ligand change** (e.g. conc. HCl turning blue [Cu(H₂O)₆]²⁺ into yellow-green [CuCl₄]²⁻) whose colour change signals the new **geometry**.
 EXAM3#chemistry-u21-103-e1@1: Explain why copper is a transition metal even though a copper atom has a full 3d sub-level. | 3 | The copper atom is [Ar] 3d¹⁰ 4s¹, so its 3d sub-level is full. Copper forms the Cu²⁺ ion, with electron configuration [Ar] 3d⁹, which has an incomplete d sub-level. A transition metal need only have one ion with an incomplete d sub-level, so copper qualifies. | The atom is [Ar] 3d¹⁰ 4s¹, a full d sub-level ; Cu²⁺ is [Ar] 3d⁹, an incomplete d sub-level ; → A transition metal has at least one ion with an incomplete d sub-level, so copper qualifies | Saying copper is a transition metal because it is a d-block element ; Giving Cu²⁺ as 3d¹⁰ ; Saying 3d electrons are lost first |  | The definition is about ions as well as atoms. Show the atom does not qualify, show the ion that does, and then link them with the definition. The last mark is for the link.
 EXAM3#chemistry-u21-103-e2@2: Give three characteristic properties of transition metals, with an example of each. | 3 | Transition metals form complexes, for example [Cu(H₂O)₆]²⁺. They form coloured ions, for example blue Cu²⁺(aq). They show variable oxidation states, for example Fe²⁺ and Fe³⁺, or act as catalysts, for example iron in the Haber process. | Complex formation, for example [Cu(H₂O)₆]²⁺ ; Coloured ions, with an example such as blue Cu²⁺ ; Variable oxidation state or catalytic activity, with an example such as Fe²⁺ and Fe³⁺, or iron in the Haber process | Property with no example given ; Giving a physical property such as high density ; Using Zn²⁺ as an example of a coloured ion |  | One mark per property that comes with a correct example. Name the properties that come from the d sub-level, not general metal properties such as conducting electricity.
 EXAM3#chemistry-u21-103-e3@3: Explain why the complex [Co(en)₃]³⁺, which has only three ligands, has a coordination number of 6. | 3 | The coordination number is the number of coordinate bonds from the ligands to the central cobalt ion. Ethane-1,2-diamine is a bidentate ligand, donating two lone pairs and forming two coordinate bonds. Three ligands × 2 bonds each gives 6, so the coordination number is 6. | Coordination number is the number of coordinate bonds to the central ion ; en is bidentate, forming two coordinate bonds (two lone pairs donated) ; → 3 ligands × 2 bonds each = 6 | Saying the coordination number is the number of ligands ; Saying en is monodentate ; Not stating the number of bonds per ligand |  | A coordination number counts bonds and not ligands. Say that, say how many bonds each ligand makes and why, then multiply. The last mark is for the multiplication.
@@ -16166,6 +16182,7 @@ T: Coordination number | The number of coordinate bonds from ligands to the cent
 T: Monodentate | Describing a ligand that forms one coordinate bond
 T: Bidentate | Describing a ligand that forms two coordinate bonds
 T: Variable oxidation state | The ability to form ions with different charges
+T: Geometry | The three-dimensional arrangement of the ligands around the central metal ion in a complex
 Q: What is a transition metal? | An element that forms at least one ion with an incomplete d sub-level.
 Q: Why is zinc not a transition metal? | Its only common ion, Zn²⁺, is [Ar] 3d¹⁰, with a full d sub-level.
 Q: What is the electron configuration of Fe³⁺? | [Ar] 3d⁵.
@@ -16174,17 +16191,19 @@ Q: What is a ligand? | A molecule or ion that donates a lone pair to a metal ion
 Q: What is a complex? | A central metal ion surrounded by ligands.
 Q: What is a coordination number? | The number of coordinate bonds from ligands to the central metal ion.
 Q: What is the coordination number of [Fe(C₂O₄)₃]³⁻? | 6, because each of the three bidentate ligands forms two coordinate bonds.
+Q: What colour change shows octahedral [Cu(H₂O)₆]²⁺ turning into tetrahedral [CuCl₄]²⁻? | Blue to yellow-green, on adding concentrated hydrochloric acid.
 SUM: Transition metals, titanium to copper, form at least one ion with an incomplete d sub-level.
 SUM: Atoms lose 4s electrons before 3d, so Zn²⁺ is 3d¹⁰ and Sc³⁺ is 3d⁰, and neither shows transition metal behaviour.
 SUM: Transition metals form complexes and coloured ions, show variable oxidation states and act as catalysts.
 SUM: A ligand donates a lone pair to a metal ion to form a coordinate bond.
 SUM: A complex is a central metal ion with ligands around it, written in square brackets with its overall charge.
 SUM: The coordination number counts the coordinate bonds, which is twice the number of ligands for bidentate ligands.
+SUM: The shapes of complexes can be investigated with models and by changing ligands, where a colour change marks a new geometry.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.2.5.1 "General properties of transition metals" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Ligand substitution and the chelate effect
-TIER: Expert-reviewed
+TIER: AI-checked
 S: A complex ion is a metal ion surrounded by ligands, each held by a coordinate bond. In solution the ligands can be swapped for others, and what happens depends on the size and charge of the newcomer and on how many bonds it makes to the metal. A ligand that grips the metal at two or more points can push out single-point ligands, a trend called the chelate effect that is explained by entropy. The same ideas show how haemoglobin carries oxygen round the body and why carbon monoxide is such a dangerous gas.
 LV: A level · AS and A level
 O: Describe monodentate ligands, and explain why swapping water and ammonia ligands leaves the co-ordination number unchanged, even when the swap is only partial
@@ -16206,6 +16225,7 @@ REQ: aqa-a-level-chemistry:3.2.5.2.k @4
 REQ: aqa-a-level-chemistry:3.2.5.2.l @4
 REQ: eduqas-a-level-chemistry:topic-pi2.23 @2
 REQ: ocr-a-level-chemistry-a-h032-h432-2:i.21 @3
+REQ: cambridge-cambridge-a-level-chemistry-9701:28.5.1.i @5
 REQ: cambridge-cambridge-a-level-chemistry-9701:28.5.1.i @5
 H: Monodentate ligands and ligand exchange @1
 HOOK: Pale blue copper(II) sulfate solution turns a deep, inky blue the moment ammonia solution is added, yet no new metal has been put in. Before you read on, think: what could have changed inside the copper ion's surroundings to alter its colour so much?
@@ -16283,6 +16303,10 @@ X: Kstab for [Cu(NH₃)₄]²⁺ is 1.2 × 10¹³ mol⁻⁴ dm¹², and for [CuC
 > [Cu(NH₃)₄]²⁺ has the larger Kstab, so it is more stable.
 > Ammonia therefore replaces the chloride ligands.
 > [CuCl₄]²⁻ + 4NH₃ → [Cu(NH₃)₄]²⁺ + 4Cl⁻, with the colour changing from yellow-green to deep blue.
+X: A solution at equilibrium has [NH₃] = 0.10 mol dm⁻³. Kstab for [Cu(NH₃)₄]²⁺ is 1.2 × 10¹³ mol⁻⁴ dm¹². Find the ratio of [[Cu(NH₃)₄]²⁺] to [Cu²⁺].
+> Rearrange the Kstab expression: [[Cu(NH₃)₄]²⁺] ÷ [Cu²⁺] = Kstab × [NH₃]⁴.
+> [NH₃]⁴ = (0.10)⁴ = 1.0 × 10⁻⁴, so the ratio is 1.2 × 10¹³ × 1.0 × 10⁻⁴ = 1.2 × 10⁹.
+> For every free Cu²⁺ ion there are about a billion complex ions, so almost all the copper is in the ammonia complex.
 !: "Water is included in the Kstab expression." Water is the solvent and its concentration is almost constant, so it is left out.
 M1@5: What does a very large Kstab tell you about a complex? | It is very stable and forms readily | It is coloured | It has a high co-ordination number | It reacts quickly | Kstab measures the position of equilibrium for forming the complex, not its colour, shape or rate.
 K: The **stability constant**, Kstab, is the equilibrium constant for forming a complex from the aqueous metal ion and ligands (water left out); a ligand giving a larger Kstab replaces one giving a smaller Kstab.
@@ -16310,6 +16334,7 @@ Q: How does haemoglobin carry oxygen? | Oxygen forms a reversible coordinate bon
 Q: Why is carbon monoxide toxic? | It binds more strongly than oxygen to the Fe²⁺ in haemoglobin, so oxygen cannot be carried.
 Q: Why does the chelate effect happen? | Replacing monodentate ligands by bidentate or multidentate ligands increases the number of particles, so entropy increases while ΔH is about zero.
 Q: Write Kstab for Ni²⁺ + 6NH₃ ⇌ [Ni(NH₃)₆]²⁺. | Kstab = [[Ni(NH₃)₆]²⁺] ÷ ([Ni²⁺][NH₃]⁶).
+Q: What does a large Kstab mean for the ratio of complex to free metal ion? | Almost all of the metal ion is present as the complex.
 SUM: Ligands donate lone pairs to metal ions through coordinate bonds, and the co-ordination number counts those bonds.
 SUM: Water and ammonia are similar in size and uncharged, so they swap without changing the co-ordination number, sometimes only in part.
 SUM: Chloride is larger, so replacing water by chloride can reduce the co-ordination number from 6 to 4.
@@ -17666,7 +17691,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.1.3 "Isomerism" | 
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Crude oil and cracking
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Crude oil is the starting point for most fuels and for much of the chemical industry. It is a mixture of hydrocarbons, mostly alkanes of many different chain lengths, and it has to be separated before it is useful. A refinery then changes some of the separated molecules by cracking, because the oil does not contain the amounts of each fraction that customers want. Understanding both processes shows how a refinery turns a mixture into fuels and raw materials for plastics.
 LV: A level · AS and A level
 O: Describe alkanes as saturated hydrocarbons and use the general formula
@@ -17731,6 +17756,8 @@ X: Complete the equation C₁₂H₂₆ → C₈H₁₈ + ? if the only other pr
 > Each C₂H₄ has 2 carbons, so 4 ÷ 2 = 2 molecules of ethene are formed.
 > Check the hydrogens: 18 in C₈H₁₈ plus 2 × 4 = 8 in the ethene gives 26, the same as on the left. The equation is C₁₂H₂₆ → C₈H₁₈ + 2C₂H₄.
 !: "Catalytic cracking is just thermal cracking with a catalyst added, so the products are the same." The conditions differ: catalytic cracking uses only a slight pressure, and its main products are motor fuels and aromatic hydrocarbons, while thermal cracking gives a high percentage of alkenes.
+P: A level only: cracking can be done in the laboratory using an **artificial crude oil**, such as liquid paraffin, soaked into mineral wool at the closed end of a boiling tube. A catalyst of broken porcelain or aluminium oxide in the middle of the tube is heated strongly, and the paraffin is warmed so its vapour passes over the hot catalyst. The gaseous products are collected over water, and shaking a tube of the gas with bromine water turns it from orange to colourless, which shows that an alkene has formed.
+- Before the heating stops, the delivery tube is lifted out of the water, so that cold water is not sucked back into the hot boiling tube.
 M2@3: Which conditions are used for catalytic cracking? | Slight pressure, high temperature and a zeolite catalyst | High pressure, high temperature and no catalyst | High pressure, low temperature and a zeolite catalyst | Slight pressure, low temperature and an iron catalyst | Catalytic cracking uses a zeolite catalyst, a slight pressure and a high temperature. The second option describes thermal cracking, and the other two do not match either method.
 MS2@3: Which statements about cracking are correct? | It breaks C–C bonds in alkanes ; It makes at least one alkene ; Thermal cracking gives a high proportion of alkenes | It joins small alkanes into long chains ; It separates molecules by boiling point ; Catalytic cracking needs a high pressure | Cracking breaks long-chain alkanes into shorter molecules, including alkenes, and thermal cracking gives mostly alkenes. It does not join molecules or separate them by boiling point, and catalytic cracking needs only a slight pressure.
 NUM2@3: Decane, C₁₀H₂₂ (Mr = 142.0), is cracked by C₁₀H₂₂ → C₈H₁₈ + C₂H₄. Calculate the mass in g of ethene (Mr = 28.0) formed from 71.0 g of decane, assuming complete reaction. | 14.0 | 0.1 | g | The ratio is 1 : 1. Moles of decane = 71.0 ÷ 142.0 = 0.500 mol, so 0.500 mol of ethene forms, and 0.500 × 28.0 = 14.0 g.
@@ -17795,6 +17822,7 @@ Q: What are the conditions for thermal cracking? | High temperature and high pre
 Q: What are the conditions and main products of catalytic cracking? | Slight pressure, high temperature and a zeolite catalyst; mainly motor fuels and aromatic hydrocarbons.
 Q: Give two economic reasons for cracking. | Demand for short-chain fuels exceeds supply, and the alkenes made are valuable feedstocks for polymers.
 Q: Why does branching lower the boiling point of an alkane? | Branched molecules are more compact, touch less and have weaker London forces between them.
+Q: Why is the delivery tube taken out of the water before heating stops when paraffin is cracked? | So that cold water is not sucked back into the hot tube, which could crack it.
 SUM: Alkanes are saturated hydrocarbons with only single bonds and the formula CₙH₂ₙ₊₂.
 SUM: Petroleum is a mixture of hydrocarbons, mostly alkanes, separated by fractional distillation into fractions.
 SUM: Longer chains have stronger London forces and higher boiling points, so they condense lower in the column.
@@ -20144,13 +20172,15 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.11.3 "Nucleophilic
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Phenol as an acid
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Phenol, C₆H₅OH, has an OH group joined directly to a benzene ring. It looks like an alcohol, but it is a weak acid: it reacts with sodium hydroxide, which ethanol does not. Both sodium hydroxide and sodium metal turn phenol into sodium phenoxide, and the reason lies in the benzene ring.
 LV: A level · Year 2
 O: Describe the reactions of phenol with sodium hydroxide and with sodium, and write equations for them
 O: Explain why phenol is more acidic than water and ethanol but less acidic than carboxylic acids
+O: Use pKa values to place phenol between ethanol and carboxylic acids, and use sodium hydroxide and carbonates to tell ethanol, phenol and carboxylic acids apart
 REQ: cambridge-cambridge-a-level-chemistry-9701:32.2.3 @1
 REQ: cambridge-cambridge-a-level-chemistry-9701:32.2.4 @1
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.16 @1,2,3
 H: Phenol's reactions as an acid @1
 P: Phenol is a **weak acid**. In water a small fraction of molecules give up the hydrogen of the OH group: C₆H₅OH ⇌ C₆H₅O⁻ + H⁺. The ion formed is the **phenoxide ion**.
 P: Phenol reacts with aqueous sodium hydroxide in a neutralisation, forming sodium phenoxide and water: C₆H₅OH + NaOH → C₆H₅O⁻Na⁺ + H₂O. Phenol is only slightly soluble in water, but it dissolves in sodium hydroxide because the ionic sodium phenoxide is soluble. Ethanol does not react with sodium hydroxide.
@@ -20172,88 +20202,57 @@ M3@2: Why is phenol a stronger acid than ethanol? | The negative charge of the p
 SA2@2: Explain why phenol does not react with sodium carbonate, although it reacts with sodium hydroxide. | Phenol is a weak acid: strong enough to react with a strong base such as sodium hydroxide, but weaker than carbonic acid and carboxylic acids, so it cannot release carbon dioxide from carbonates. | Phenol is a weak acid that reacts with a strong base ; Too weak an acid to release carbon dioxide from carbonates
 MS1@2: Which statements about phenol are correct? | It reacts with NaOH(aq) to form sodium phenoxide ; It is a stronger acid than ethanol | It reacts with sodium carbonate to give CO₂ ; It is a stronger acid than ethanoic acid | Phenol is a weak acid, stronger than ethanol and water because the phenoxide ion is stabilised, but weaker than carboxylic acids, so it does not release CO₂ from carbonates.
 K: **Delocalisation** of the phenoxide ion's charge into the ring makes phenol more acidic than water and ethanol, but it is weaker than carboxylic acids.
-EXAM2#chemistry-u21-150-e1@1: Give equations for the reactions of phenol with sodium hydroxide and with sodium. | 2 | With sodium hydroxide, phenol gives sodium phenoxide and water: C₆H₅OH + NaOH → C₆H₅O⁻Na⁺ + H₂O. With sodium, phenol gives sodium phenoxide and hydrogen: 2C₆H₅OH + 2Na → 2C₆H₅O⁻Na⁺ + H₂. | With sodium hydroxide, phenol gives sodium phenoxide and water ; With sodium, phenol gives sodium phenoxide and hydrogen (balanced 2 : 2 : 2 : 1) | Giving hydrogen as a product with NaOH ; Not balancing the sodium equation |  | Both reactions give sodium phenoxide; the other product is water with the base and hydrogen with the metal.
-EXAM3#chemistry-u21-150-e2@2: Explain why phenol is a stronger acid than ethanol. | 3 | When phenol loses H⁺ it forms the phenoxide ion. A lone pair on the oxygen overlaps with the delocalised π system of the benzene ring, so the negative charge is spread over the ring. This stabilises the phenoxide ion compared with the ethoxide ion, where the charge stays on oxygen, so phenol ionises more readily. | Phenoxide ion formed ; Charge delocalised into the benzene ring (oxygen lone pair overlaps π system) ; → Phenoxide more stable than ethoxide, so phenol ionises more | Saying the ring donates electrons to make O–H stronger ; Saying phenol is a strong acid |  | The argument is about the stability of the anion. Compare it directly with ethoxide.
-EXAM3#chemistry-u21-150-e3@1,2: Describe how sodium hydroxide can be used to tell solid phenol from ethanol, and explain the result. | 3 | Add each to sodium hydroxide solution. Phenol reacts, forming soluble sodium phenoxide and water, so the solid dissolves much more than it would in water. Ethanol does not react with sodium hydroxide, because it is a weaker acid than phenol. | Phenol reacts with NaOH to form sodium phenoxide (and water) ; Ethanol does not react with NaOH ; Because ethanol is a weaker acid than phenol | Saying ethanol forms sodium ethoxide with NaOH ; Saying both give hydrogen |  | Both liquids are colourless, so the difference is whether a reaction happens. Explain using the relative acid strengths.
-EV: established | Phenol is a weak acid that forms sodium phenoxide with sodium hydroxide and with sodium, the latter also giving hydrogen.
-EV: established | Phenol is more acidic than ethanol because the phenoxide ion's charge is delocalised into the benzene ring.
-T: Phenol | C₆H₅OH, a compound with an OH group joined directly to a benzene ring
-T: Phenoxide ion | C₆H₅O⁻, the ion formed when phenol loses H⁺
-T: Sodium phenoxide | C₆H₅O⁻Na⁺, the salt formed when phenol reacts with sodium or sodium hydroxide
-T: Weak acid | An acid that only partly ionises in water
-T: Delocalisation | The spreading of electrons or charge over several atoms
-Q: What forms when phenol reacts with NaOH? | Sodium phenoxide and water.
-Q: What forms when phenol reacts with sodium? | Sodium phenoxide and hydrogen.
-Q: Why is phenol more acidic than ethanol? | The phenoxide ion's charge is delocalised into the benzene ring, stabilising it.
-Q: Does phenol react with carbonates? | No, it is too weak an acid.
-SUM: Phenol is a weak acid, forming the phenoxide ion when it loses H⁺.
-SUM: Phenol reacts with sodium hydroxide to form sodium phenoxide and water; ethanol does not.
-SUM: Phenol reacts with sodium to form sodium phenoxide and hydrogen.
-SUM: The phenoxide ion is stabilised by delocalisation of its charge into the ring, so phenol is more acidic than water and ethanol but less acidic than carboxylic acids.
-SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 32.2 "Phenol" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
-SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
-
-## Phenol as a weak acid
-TIER: Expert-reviewed
-S: Phenol, C₆H₅OH, has an –OH group joined directly to a benzene ring. Unlike ethanol, it passes a hydrogen ion to water to a small extent, so it is a weak acid. It is acidic enough to be neutralised by sodium hydroxide, giving sodium phenoxide and water, but too weak to release carbon dioxide from carbonates, and that difference is what tells phenol apart from a carboxylic acid.
-LV: A level · Year 2
-O: Explain why phenol is a weak acid, and place its strength between that of ethanol and of carboxylic acids
-O: Describe the neutralisation of phenol by sodium hydroxide, and explain why phenol does not react with carbonates
-REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.16 @1,2
-H: Why phenol is weakly acidic @1
-HOOK: Phenol was the first antiseptic used in operating theatres, sold as "carbolic acid", yet it has no carboxyl group. Before you read on, think: what could make an –OH group on a benzene ring act as an acid when the –OH group in ethanol does not?
-P: In water, a small fraction of phenol molecules lose the hydrogen ion from their –OH group, forming a **phenoxide ion**:
-- C₆H₅OH(aq) ⇌ C₆H₅O⁻(aq) + H⁺(aq)
-P: The equilibrium lies far to the left, so phenol is a **weak acid**: it only partly dissociates. Its Ka is about 1.0 × 10⁻¹⁰ mol dm⁻³ (pKa about 10), so a 0.10 mol dm⁻³ solution has a pH of only about 5.5.
-P: The reason lies in the stability of the phenoxide ion. A lone pair on the oxygen overlaps with the π system of the ring, so the negative charge is **delocalised** over the ring instead of sitting on the oxygen alone. A spread-out charge makes the ion more stable and less ready to take back an H⁺. In the ethoxide ion, C₂H₅O⁻, the charge stays on the oxygen, so ethanol barely dissociates at all.
+H: Comparing acid strengths and telling the compounds apart @3
 P: The acids in order of strength (a larger pKa means a weaker acid):
 - ethanol, C₂H₅OH: pKa about 16, neutral to indicators
 - phenol, C₆H₅OH: pKa about 10, a very weak acid
 - carbonic acid (carbon dioxide dissolved in water): pKa about 6.4
 - ethanoic acid, CH₃COOH: pKa about 4.8, still weak, but far stronger than phenol
-DNEED: A phenoxide ion drawn as a benzene ring (hexagon with a circle) with an O⁻ attached. One lone pair on the oxygen is shown as a p orbital overlapping the ring's π electron cloud, and shading spreads from the oxygen around the ring, labelled "negative charge delocalised over the ring". Beside it, an ethoxide ion CH₃CH₂–O⁻ with the charge shown on the oxygen only, labelled "charge stays on the oxygen".
-X: A 0.10 mol dm⁻³ solution of phenol has Ka = 1.0 × 10⁻¹⁰ mol dm⁻³. Calculate its pH.
-> Phenol is a weak acid, so take [H⁺] = [C₆H₅O⁻] and assume [C₆H₅OH] stays at 0.10 mol dm⁻³. Then Ka = [H⁺]² ÷ 0.10.
-> [H⁺]² = 1.0 × 10⁻¹⁰ × 0.10 = 1.0 × 10⁻¹¹, so [H⁺] = 3.2 × 10⁻⁶ mol dm⁻³.
-> pH = −log(3.2 × 10⁻⁶) = 5.5. A 0.10 mol dm⁻³ solution of ethanoic acid has a pH near 2.9, which shows how much weaker phenol is.
-!: "Phenol has an –OH group, so it is neutral, like ethanol." The –OH in phenol is attached to a benzene ring, and the ring stabilises the phenoxide ion, so phenol does release some H⁺ ions and its solution is weakly acidic.
-M2@1: Why is phenol a stronger acid than ethanol? | The negative charge on the phenoxide ion is delocalised over the benzene ring | Phenol has more hydrogen atoms that it can release | The O–H bond in phenol is stronger than the O–H bond in ethanol | The ethoxide ion is stabilised by the ethyl group | When phenol loses H⁺, a lone pair on the oxygen overlaps with the ring's π electrons, spreading the charge and stabilising the ion. The ethoxide ion has no such spreading, so ethanol hardly dissociates.
-MS1@1: Which of these are stronger acids than phenol? | Ethanoic acid ; Carbonic acid | Ethanol ; Water | Ethanoic acid (pKa about 4.8) and carbonic acid (pKa about 6.4) both have smaller pKa values than phenol (about 10). Ethanol and water are weaker acids than phenol.
-K: Phenol is a **weak acid** because it only partly dissociates; delocalising the charge of the **phenoxide ion** into the ring makes phenol more acidic than ethanol but much less acidic than carboxylic acids.
-H: Reacting with sodium hydroxide but not with carbonates @2
-P: Sodium hydroxide is a strong base, and it neutralises phenol to give a salt, **sodium phenoxide**, and water:
-- C₆H₅OH + NaOH → C₆H₅O⁻Na⁺ + H₂O
-P: You can watch this happen. Phenol is only slightly soluble in water, so a mixture with extra phenol looks cloudy or forms two layers. Add sodium hydroxide solution and it becomes a single clear solution, because the ionic salt dissolves well. Add hydrochloric acid and the cloudiness comes back, as the stronger acid turns phenoxide ions back into phenol.
-P: Phenol does **not** react with sodium carbonate or sodium hydrogencarbonate. To make carbon dioxide, an acid has to give H⁺ ions to carbonate or hydrogencarbonate ions, and only an acid stronger than carbonic acid can do that. Phenol (pKa about 10) is weaker than carbonic acid (pKa about 6.4), so no carbon dioxide forms and nothing fizzes. Carboxylic acids are stronger than carbonic acid, so they do fizz:
+P: With a Ka of about 1.0 × 10⁻¹⁰ mol dm⁻³, a 0.10 mol dm⁻³ solution of phenol has a pH of only about 5.5.
+P: You can watch phenol react with sodium hydroxide. Phenol is only slightly soluble in water, so a mixture with extra phenol looks cloudy or forms two layers. Add sodium hydroxide solution and it becomes a single clear solution, because the ionic salt dissolves well. Add hydrochloric acid and the cloudiness comes back, as the stronger acid turns phenoxide ions back into phenol.
+P: To make carbon dioxide, an acid has to give H⁺ ions to carbonate or hydrogencarbonate ions, and only an acid stronger than carbonic acid can do that. Phenol (pKa about 10) is weaker than carbonic acid (pKa about 6.4), so no carbon dioxide forms and nothing fizzes. Carboxylic acids are stronger than carbonic acid, so they do fizz:
 - 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂
 P: So the three compounds behave differently: ethanol is neutralised by neither reagent, phenol is neutralised by sodium hydroxide only, and a carboxylic acid is neutralised by sodium hydroxide and by carbonates.
 DNEED: Two test tubes side by side. Left: a cloudy mixture of phenol and water with an oily lower layer, labelled "phenol + water: cloudy, two layers". An arrow labelled "add NaOH(aq)" leads to a right-hand tube with a clear, colourless single layer, labelled "sodium phenoxide solution: clear". Below, a third tube labelled "add HCl(aq)" shows the cloudiness returning.
 DNEED: A flow chart headed "Ethanol, phenol or a carboxylic acid?". First box: "Add sodium carbonate solution". Arrow "fizzes, gas turns limewater cloudy" leads to "carboxylic acid". Arrow "no fizzing" leads to a second box: "Add NaOH(aq) / test with indicator". From it, "reacts, weakly acidic (pH about 5 to 6)" leads to "phenol" and "no reaction, neutral (pH 7)" leads to "ethanol".
+X: A 0.10 mol dm⁻³ solution of phenol has Ka = 1.0 × 10⁻¹⁰ mol dm⁻³. Calculate its pH.
+> Phenol is a weak acid, so take [H⁺] = [C₆H₅O⁻] and assume [C₆H₅OH] stays at 0.10 mol dm⁻³. Then Ka = [H⁺]² ÷ 0.10.
+> [H⁺]² = 1.0 × 10⁻¹⁰ × 0.10 = 1.0 × 10⁻¹¹, so [H⁺] = 3.2 × 10⁻⁶ mol dm⁻³.
+> pH = −log(3.2 × 10⁻⁶) = 5.5. A 0.10 mol dm⁻³ solution of ethanoic acid has a pH near 2.9, which shows how much weaker phenol is.
 X: Three unlabelled bottles hold dilute aqueous solutions of ethanol, phenol and ethanoic acid. Describe two simple tests to identify them.
 > Add sodium carbonate solution to a sample of each. Only ethanoic acid fizzes; the gas turns limewater cloudy, so it is carbon dioxide.
 > Phenol and ethanol show no change with the carbonate. Test the remaining two with universal indicator.
 > The phenol solution is weakly acidic (a pH of about 5 to 6), while the ethanol solution is neutral (pH 7).
 !: "Phenol is an acid, so it fizzes with sodium carbonate like any other acid." Only acids stronger than carbonic acid release carbon dioxide from carbonates. Phenol is weaker, so there is no fizzing, even though it does neutralise sodium hydroxide.
-M2@2: What forms when phenol reacts with aqueous sodium hydroxide? | Sodium phenoxide and water | Sodium phenoxide and hydrogen | Sodium phenoxide, water and carbon dioxide | Sodium benzoate and water | This is a neutralisation: the base removes H⁺ from the –OH group, giving the salt sodium phenoxide, C₆H₅O⁻Na⁺, and water. Hydrogen forms with a reactive metal, and carbon dioxide only comes from a carbonate.
-SA3@2: Explain why ethanoic acid gives bubbles of gas with sodium hydrogencarbonate solution but phenol does not. | Ethanoic acid is a stronger acid than carbonic acid, so it can give H⁺ to hydrogencarbonate ions and carbon dioxide is released. Phenol is a weaker acid than carbonic acid, so it cannot do this and no gas forms. | Ethanoic acid is stronger than carbonic acid, so it releases carbon dioxide ; Phenol is weaker than carbonic acid, so no carbon dioxide forms (no fizzing)
-NUM2@2: Phenol has Mr = 94.0. What mass of phenol, in g, is neutralised exactly by 25.0 cm³ of 0.200 mol dm⁻³ sodium hydroxide? | 0.470 | 0.005 | g | Moles of NaOH = 0.200 × 25.0 ÷ 1000 = 0.00500 mol. Phenol reacts 1 : 1 with NaOH, so 0.00500 mol of phenol, and 0.00500 × 94.0 = 0.470 g.
-K: Phenol is **neutralised** by sodium hydroxide to give **sodium phenoxide** and water, but it is too weak an acid to release carbon dioxide from carbonates, so it does not fizz with them.
-EXAM3#chemistry-u21-151-e1@1: Explain why phenol is a stronger acid than ethanol. | 3 | When phenol loses H⁺ it forms the phenoxide ion. A lone pair on the oxygen overlaps with the π electrons of the ring, so the negative charge is delocalised over the ring. This stabilises the phenoxide ion, so phenol dissociates more than ethanol, whose ethoxide ion keeps its charge on the oxygen. | Phenol loses H⁺ to form the phenoxide ion ; The oxygen lone pair overlaps with the ring's π system, delocalising the negative charge ; → The phenoxide ion is more stable, so phenol dissociates more than ethanol | Saying phenol has more hydrogen atoms ; Saying the charge is on the ring with no mention of the oxygen lone pair ; Saying phenol is a strong acid |  | Link the delocalisation to the stability of the ion, and that to the greater dissociation. Phenol is still a weak acid.
-EXAM2#chemistry-u21-151-e2@2: Give the equation for the reaction of phenol with aqueous sodium hydroxide, and name the organic product. | 2 | C₆H₅OH + NaOH → C₆H₅O⁻Na⁺ + H₂O, a balanced equation with water as the other product. The organic product is sodium phenoxide. | Balanced equation, with water as the other product ; Sodium phenoxide | Giving hydrogen as a product ; Naming the product sodium benzoate ; Writing the sodium on the ring |  | This is a neutralisation, so the products are a salt and water. The sodium ion is ionically bonded to the oxygen, not to the ring.
-EXAM3#chemistry-u21-151-e3@1,2: Describe and explain what a student sees when sodium carbonate solution is added to separate samples of phenol and of ethanoic acid. | 3 | Ethanoic acid fizzes, giving off carbon dioxide. Phenol shows no fizzing. Ethanoic acid is a stronger acid than carbonic acid, so it can release carbon dioxide from carbonate, but phenol is a weaker acid than carbonic acid, so it cannot. | Ethanoic acid fizzes (carbon dioxide given off) ; No fizzing with phenol ; → Ethanoic acid is stronger than carbonic acid but phenol is weaker | Saying phenol fizzes because it is an acid ; Naming the gas as hydrogen ; Saying phenol does not react because it is not an acid |  | The last mark needs the comparison with carbonic acid, not just "phenol is a weak acid", since ethanoic acid is a weak acid too.
-EV: established | Phenol is a weak acid (pKa about 10) because its conjugate base, the phenoxide ion, is stabilised by delocalisation of the negative charge into the benzene ring.
-EV: established | Phenol is neutralised by sodium hydroxide to give sodium phenoxide, but it is weaker than carbonic acid and does not release carbon dioxide from carbonates.
-T: Phenol | C₆H₅OH, an aromatic compound with an –OH group joined directly to a benzene ring
-T: Phenoxide ion | C₆H₅O⁻, the ion formed when phenol loses a hydrogen ion
-T: Weak acid | An acid that only partly dissociates into ions in water
-T: Delocalisation | The spreading of electrons, and so of charge, over several atoms rather than one
-Q: Why is phenol only a weak acid? | It only partly dissociates into phenoxide ions and H⁺ ions.
-Q: What makes phenol more acidic than ethanol? | The phenoxide ion's charge is delocalised into the ring, which stabilises it.
-Q: What forms when phenol reacts with sodium hydroxide? | Sodium phenoxide and water.
+MS1@3: Which of these are stronger acids than phenol? | Ethanoic acid ; Carbonic acid | Ethanol ; Water | Ethanoic acid (pKa about 4.8) and carbonic acid (pKa about 6.4) both have smaller pKa values than phenol (about 10). Ethanol and water are weaker acids than phenol.
+SA3@3: Explain why ethanoic acid gives bubbles of gas with sodium hydrogencarbonate solution but phenol does not. | Ethanoic acid is a stronger acid than carbonic acid, so it can give H⁺ to hydrogencarbonate ions and carbon dioxide is released. Phenol is a weaker acid than carbonic acid, so it cannot do this and no gas forms. | Ethanoic acid is stronger than carbonic acid, so it releases carbon dioxide ; Phenol is weaker than carbonic acid, so no carbon dioxide forms (no fizzing)
+NUM2@3: Phenol has Mr = 94.0. What mass of phenol, in g, is neutralised exactly by 25.0 cm³ of 0.200 mol dm⁻³ sodium hydroxide? | 0.470 | 0.005 | g | Moles of NaOH = 0.200 × 25.0 ÷ 1000 = 0.00500 mol. Phenol reacts 1 : 1 with NaOH, so 0.00500 mol of phenol, and 0.00500 × 94.0 = 0.470 g.
+K: Phenol (pKa about 10) is weaker than **carbonic acid**, so it is neutralised by sodium hydroxide but does not fizz with carbonates; carboxylic acids do both and ethanol does neither.
+EXAM2#chemistry-u21-150-e1@1: Give equations for the reactions of phenol with sodium hydroxide and with sodium. | 2 | With sodium hydroxide, phenol gives sodium phenoxide and water: C₆H₅OH + NaOH → C₆H₅O⁻Na⁺ + H₂O. With sodium, phenol gives sodium phenoxide and hydrogen: 2C₆H₅OH + 2Na → 2C₆H₅O⁻Na⁺ + H₂. | With sodium hydroxide, phenol gives sodium phenoxide and water ; With sodium, phenol gives sodium phenoxide and hydrogen (balanced 2 : 2 : 2 : 1) | Giving hydrogen as a product with NaOH ; Not balancing the sodium equation |  | Both reactions give sodium phenoxide; the other product is water with the base and hydrogen with the metal.
+EXAM3#chemistry-u21-150-e2@2: Explain why phenol is a stronger acid than ethanol. | 3 | When phenol loses H⁺ it forms the phenoxide ion. A lone pair on the oxygen overlaps with the delocalised π system of the benzene ring, so the negative charge is spread over the ring. This stabilises the phenoxide ion compared with the ethoxide ion, where the charge stays on oxygen, so phenol ionises more readily. | Phenoxide ion formed ; Charge delocalised into the benzene ring (oxygen lone pair overlaps π system) ; → Phenoxide more stable than ethoxide, so phenol ionises more | Saying the ring donates electrons to make O–H stronger ; Saying phenol is a strong acid |  | The argument is about the stability of the anion. Compare it directly with ethoxide.
+EXAM3#chemistry-u21-150-e3@1,2: Describe how sodium hydroxide can be used to tell solid phenol from ethanol, and explain the result. | 3 | Add each to sodium hydroxide solution. Phenol reacts, forming soluble sodium phenoxide and water, so the solid dissolves much more than it would in water. Ethanol does not react with sodium hydroxide, because it is a weaker acid than phenol. | Phenol reacts with NaOH to form sodium phenoxide (and water) ; Ethanol does not react with NaOH ; Because ethanol is a weaker acid than phenol | Saying ethanol forms sodium ethoxide with NaOH ; Saying both give hydrogen |  | Both liquids are colourless, so the difference is whether a reaction happens. Explain using the relative acid strengths.
+EXAM3#chemistry-u21-150-e4@3: Describe and explain what a student sees when sodium carbonate solution is added to separate samples of phenol and of ethanoic acid. | 3 | Ethanoic acid fizzes, giving off carbon dioxide. Phenol shows no fizzing. Ethanoic acid is a stronger acid than carbonic acid, so it can release carbon dioxide from carbonate, but phenol is a weaker acid than carbonic acid, so it cannot. | Ethanoic acid fizzes (carbon dioxide given off) ; No fizzing with phenol ; → Ethanoic acid is stronger than carbonic acid but phenol is weaker | Saying phenol fizzes because it is an acid ; Naming the gas as hydrogen ; Saying phenol does not react because it is not an acid |  | The last mark needs the comparison with carbonic acid, not just "phenol is a weak acid", since ethanoic acid is a weak acid too.
+EV: established | Phenol is a weak acid that forms sodium phenoxide with sodium hydroxide and with sodium, the latter also giving hydrogen.
+EV: established | Phenol is more acidic than ethanol because the phenoxide ion's charge is delocalised into the benzene ring.
+EV: established | Phenol is a weak acid (pKa about 10), weaker than carbonic acid, so it does not release carbon dioxide from carbonates.
+T: Phenol | C₆H₅OH, a compound with an OH group joined directly to a benzene ring
+T: Phenoxide ion | C₆H₅O⁻, the ion formed when phenol loses H⁺
+T: Sodium phenoxide | C₆H₅O⁻Na⁺, the salt formed when phenol reacts with sodium or sodium hydroxide
+T: Weak acid | An acid that only partly ionises in water
+T: Delocalisation | The spreading of electrons or charge over several atoms
+T: Carbonic acid | H₂CO₃, the weak acid formed when carbon dioxide dissolves in water (pKa about 6.4)
+Q: What forms when phenol reacts with NaOH? | Sodium phenoxide and water.
+Q: What forms when phenol reacts with sodium? | Sodium phenoxide and hydrogen.
+Q: Why is phenol more acidic than ethanol? | The phenoxide ion's charge is delocalised into the benzene ring, stabilising it.
+Q: Does phenol react with carbonates? | No, it is too weak an acid.
 Q: Does phenol fizz with sodium carbonate? | No: it is a weaker acid than carbonic acid, so no carbon dioxide forms.
-SUM: Phenol partly dissociates into phenoxide ions and H⁺ ions, so it is a weak acid, with a pKa of about 10.
-SUM: Delocalising the phenoxide ion's charge into the ring makes phenol more acidic than ethanol, but it is far weaker than carboxylic acids.
-SUM: Sodium hydroxide neutralises phenol to give sodium phenoxide and water; carbonates do not react, which separates phenol from carboxylic acids.
+SUM: Phenol is a weak acid, forming the phenoxide ion when it loses H⁺.
+SUM: Phenol reacts with sodium hydroxide to form sodium phenoxide and water; ethanol does not.
+SUM: Phenol reacts with sodium to form sodium phenoxide and hydrogen.
+SUM: The phenoxide ion is stabilised by delocalisation of its charge into the ring, so phenol is more acidic than water and ethanol but less acidic than carboxylic acids.
+SUM: Phenol (pKa about 10) is weaker than carbonic acid, so sodium hydroxide neutralises it but carbonates do not react, which separates phenol from carboxylic acids.
+SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 32.2 "Phenol" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 SRC: OCR, A Level Chemistry A (H432) specification, section 6.1.1 "Aromatic compounds" | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
 SRC: OpenStax, Chemistry 2e, section 14.3 "Relative Strengths of Acids and Bases" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases
 
@@ -20363,15 +20362,17 @@ SRC: Eduqas, A level Chemistry specification, topic OA2 | standard | 2026-12-16 
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Halogenoalkanes from alcohols
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Alcohols are easy to make and store, and turning the OH group into a halogen opens the way to many other compounds, because halogenoalkanes react readily with nucleophiles. Different reagents are used for different halogens. Phosphorus(V) chloride gives chloroalkanes at room temperature, while a bromide salt with sulfuric acid gives bromoalkanes.
 LV: A level · AS and A level
 O: Describe how phosphorus(V) chloride converts an alcohol into a chloroalkane
 O: Describe how potassium bromide and sulfuric acid convert an alcohol into a bromoalkane, and explain the choice of acid strength
+O: Describe the reaction of alcohols with sodium, and use test tube reactions with sodium, hydrogen bromide and phosphorus(V) chloride to show an alcohol group
 REQ: pearson-a-level-chemistry-9ch0:topic-6e.3 @1
 REQ: pearson-a-level-chemistry-as-8ch0:topic-6e.3 @1
 REQ: pearson-a-level-chemistry-9ch0:topic-6e.4 @2
 REQ: pearson-a-level-chemistry-as-8ch0:topic-6e.4 @2
+REQ: ccea-a-level-chemistry:3.3.20 @1,2,3
 H: Chloroalkanes with phosphorus(V) chloride @1
 P: **Phosphorus(V) chloride**, PCl₅, is a solid that reacts with alcohols at room temperature. The OH group is replaced by a chlorine atom, and phosphorus trichloride oxide and hydrogen chloride form as well:
 - ROH + PCl₅ → RCl + POCl₃ + HCl
@@ -20401,6 +20402,13 @@ M2@2: Why is 50% sulfuric acid used rather than concentrated acid when making br
 SA2@2: Explain how potassium bromide and 50% sulfuric acid convert propan-1-ol into 1-bromopropane, and why the acid is not concentrated. | KBr reacts with the acid to make HBr in situ: KBr + H₂SO₄ → KHSO₄ + HBr. The HBr replaces the OH group: CH₃CH₂CH₂OH + HBr → CH₃CH₂CH₂Br + H₂O. Concentrated acid would oxidise HBr to bromine, lowering the yield. | HBr made from KBr and sulfuric acid ; HBr substitutes for the OH group ; Correct equation for the alcohol ; Concentrated acid oxidises HBr to Br₂, lowering the yield
 MS2@2: Which statements about making bromoethane from ethanol are correct? | HBr is made in the flask from KBr and H₂SO₄ ; The bromoethane is distilled off ; Diluted acid reduces the formation of bromine | The bromine comes from the sulfuric acid ; Concentrated acid gives the best yield ; PCl₅ is needed as a catalyst | HBr forms from KBr and the acid and then substitutes for the OH group, and the volatile product distils off. The bromine comes from KBr, concentrated acid lowers the yield, and no PCl₅ is used.
 K: Warming an alcohol with **potassium bromide** and **50% sulfuric acid** makes HBr in situ, which gives a **bromoalkane**; concentrated acid would oxidise HBr to bromine.
+H: Alcohols with sodium @3
+P: A level only: an alcohol reacts with **sodium** in a similar way to water, but more gently. The O–H bond breaks, hydrogen gas is given off and a **sodium alkoxide** is left in solution: 2CH₃CH₂OH + 2Na → 2CH₃CH₂O⁻Na⁺ + H₂. The sodium sinks, fizzes steadily and slowly disappears; it does not melt or dart about as it does on water, because ethanol gives up its O–H proton less easily than water does. Alcohols with longer chains react more slowly still.
+- The **ethoxide ion**, CH₃CH₂O⁻, is a strong base. Evaporating off the excess ethanol leaves sodium ethoxide as a white solid, and adding water turns it back into ethanol and sodium hydroxide.
+P: A level only: together, three test tube reactions show an –OH group. Sodium gives bubbles of hydrogen, which burns with a squeaky pop. Phosphorus(V) chloride gives steamy fumes of HCl, which turn damp blue litmus red. Warming with potassium bromide and 50% sulfuric acid gives a dense, oily bromoalkane. Water and carboxylic acids also react with sodium and with PCl₅, so these tests point to an alcohol only when the sample is dry and does not fizz with sodium carbonate.
+!: "Sodium reacts with ethanol more vigorously than with water, because ethanol is organic." The reverse is true: ethanol is a weaker acid than water, so it releases hydrogen with sodium more slowly.
+M2@3: What are the products when sodium reacts with ethanol? | Sodium ethoxide and hydrogen | Sodium hydroxide and hydrogen | Sodium ethoxide and water | Ethene and sodium hydroxide | The O–H bond breaks and the hydrogen atoms pair up as H₂, leaving the ethoxide ion with Na⁺. No water or hydroxide forms unless water is added afterwards.
+K: **Sodium** reacts steadily with alcohols, giving hydrogen and a **sodium alkoxide**, more gently than with water; sodium, PCl₅ and KBr with 50% sulfuric acid together test for an –OH group.
 EXAM2#chemistry-u21-201-e1@1: Give a balanced equation for the reaction of butan-1-ol with phosphorus(V) chloride and state what is observed. | 2 | The balanced equation is CH₃CH₂CH₂CH₂OH + PCl₅ → CH₃CH₂CH₂CH₂Cl + POCl₃ + HCl. Misty or steamy fumes of hydrogen chloride are given off. | Correct balanced equation ; → Steamy (misty) fumes | Giving H₂O as a product ; Saying a white precipitate forms |  | Balance the equation with POCl₃ and HCl, and describe what is seen rather than naming the gas only.
 EXAM3#chemistry-u21-201-e2@2: Describe how bromoethane can be prepared from ethanol using potassium bromide, with equations. | 3 | Ethanol is warmed with potassium bromide and 50% sulfuric acid. HBr forms: KBr + H₂SO₄ → KHSO₄ + HBr. Ethanol then reacts with HBr to give bromoethane and water, C₂H₅OH + HBr → C₂H₅Br + H₂O, and the bromoethane is distilled off. | Warm ethanol with KBr and 50% sulfuric acid ; KBr + H₂SO₄ → KHSO₄ + HBr ; → Ethanol reacts with HBr to give bromoethane and water | Saying concentrated acid ; Using bromine water as the reagent ; Missing the HBr step |  | Give both equations and the reagents with the acid strength.
 EXAM2#chemistry-u21-201-e3@2: Explain why the sulfuric acid used to make bromoalkanes is diluted to about 50%. | 2 | Concentrated sulfuric acid is a strong oxidising agent and would oxidise HBr to bromine, so less HBr is available and the yield of bromoalkane is lower. | Concentrated acid oxidises HBr (or Br⁻) to Br₂ ; → Less HBr available, so lower yield | Saying dilute acid reacts faster ; Saying concentrated acid is too weak an acid |  | Name the side reaction and link it to the yield.
@@ -20410,13 +20418,16 @@ T: Phosphorus(V) chloride | PCl₅, a solid that replaces OH groups with Cl atom
 T: Chloroalkane | A halogenoalkane in which the halogen is chlorine
 T: Bromoalkane | A halogenoalkane in which the halogen is bromine
 T: In situ | Made in the reaction flask as it is needed, rather than added separately
+T: Sodium alkoxide | An ionic salt, RO⁻Na⁺, formed when sodium reacts with an alcohol
 Q: What does an alcohol give with PCl₅? | A chloroalkane, POCl₃ and steamy fumes of HCl.
 Q: Which reagents convert an alcohol into a bromoalkane? | Potassium bromide and 50% sulfuric acid, warmed.
 Q: Why is concentrated sulfuric acid not used to make bromoalkanes? | It oxidises HBr to bromine, lowering the yield.
+Q: What forms when sodium is added to ethanol? | Hydrogen gas and sodium ethoxide, CH₃CH₂O⁻Na⁺.
 SUM: PCl₅ converts an alcohol into a chloroalkane at room temperature, with POCl₃ and HCl.
 SUM: The steamy HCl fumes with PCl₅ are a test for an OH group.
 SUM: KBr and sulfuric acid make HBr, which converts an alcohol into a bromoalkane.
 SUM: The acid is about 50% because concentrated acid oxidises HBr to bromine.
+SUM: Sodium reacts with alcohols to give hydrogen and a sodium alkoxide, more gently than with water; with PCl₅ and HBr it is one of the test tube reactions that show an –OH group.
 SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 6E | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
@@ -20881,7 +20892,7 @@ SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 32
 SRC: OpenStax, Organic Chemistry, section 17.2 "Properties of Alcohols and Phenols" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols
 
 ## Condensation polymers and the disposal of polymers
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Condensation polymers form when monomers with two reactive groups join in repeated reactions, each of which gives off a small molecule such as water. Diacids join with diols to make polyesters and with diamines to make polyamides, while amino acids make polyamides on their own. Polyesters and polyamides are used for fibres, bottles and protective clothing, and, unlike polyalkenes, their links can be broken by hydrolysis, so they can break down in the environment. Disposing of all polymers involves a trade-off between landfill, burning and recycling.
 LV: A level · AS and A level
 O: Describe how polyesters and polyamides are formed from diacids, diols, diamines and amino acids, and state their typical uses
@@ -20941,6 +20952,7 @@ H: Hydrolysis and biodegradability @3
 P: A level only: **polyalkenes** such as poly(ethene) and poly(propene) have a backbone of carbon–carbon single bonds and carbon–hydrogen bonds. These bonds are strong and non-polar, so no part of the chain has a partial positive charge for a nucleophile to attack. Polyalkenes therefore resist acids, alkalis and the enzymes of microorganisms: they are chemically inert and **non-biodegradable**, and they can stay in landfill and in the sea for a very long time.
 D: chem-polymers
 P: A level only: **polyesters and polyamides** have polar links. In the ester link and the amide link, the carbonyl carbon carries a δ+ charge, so a nucleophile such as water or hydroxide can attack it. This breaks the link by **hydrolysis**, giving back the acid and the alcohol (or amine): –COO– + H₂O → –COOH + HO– for an ester, and –CONH– + H₂O → –COOH + H₂N– for an amide, though in acid the amine part is present as an ammonium salt. Hydrolysis is slow in plain water but is speeded up by acids and alkalis, and the enzymes of microorganisms can also catalyse it. Polyesters and polyamides are therefore **biodegradable**, although in practice a bottle of PET can take many years to break down.
+- The products depend on the conditions. Heating a polyester with aqueous acid gives back the dicarboxylic acid and the diol, while a polyamide gives the dicarboxylic acid and the ammonium salt of the diamine. Heating either with aqueous alkali, such as sodium hydroxide, gives the carboxylate salt of the acid, for example the disodium salt, together with the diol or the free diamine.
 !: "Biodegradable means it vanishes quickly." Biodegradable means that microorganisms can break the polymer down by reactions such as hydrolysis, and how fast this happens depends on temperature, moisture and the polymer. It does not mean the polymer will disappear in days.
 M2@3: Why can nylon be hydrolysed but poly(ethene) cannot? | Nylon has polar amide links that water can attack | Nylon has a smaller relative molecular mass than poly(ethene) | Poly(ethene) has C–C bonds that are stronger than any bond in nylon | Poly(ethene) has C=C bonds that block attack by water | Hydrolysis needs a polar bond that a nucleophile can attack, which nylon has in its amide link and poly(ethene) lacks. Poly(ethene) has no C=C once formed, and the size of the molecule does not decide whether hydrolysis occurs.
 SA3@3: Explain why polyesters can be hydrolysed but polyalkenes cannot. | The ester link contains a polar C=O group, and its carbon is δ+, so nucleophiles such as water or hydroxide can attack it and break the link by hydrolysis. Polyalkenes have only non-polar C–C and C–H bonds, so they have no δ+ site to attack, which makes them inert. | Ester link has a polar C=O with a δ+ carbon ; Attacked by a nucleophile such as water or hydroxide, so hydrolysed ; Polyalkenes have only non-polar C–C and C–H bonds, so no site to attack
@@ -20994,6 +21006,7 @@ Q: Why can polyesters be hydrolysed? | Their ester link has a δ+ carbon that wa
 Q: Why are polyalkenes not biodegradable? | They have only non-polar C–C and C–H bonds, so they are inert.
 Q: Give one advantage and one disadvantage of incineration. | Advantage: energy is recovered. Disadvantage: toxic gases, such as hydrogen chloride from PVC, can form.
 Q: Why does burning PVC need gas scrubbing? | It contains chlorine, so it forms toxic, acidic HCl, which a base such as CaO neutralises.
+Q: What does hot aqueous alkali turn a polyester into? | The salt of the dicarboxylic acid (a carboxylate) and the diol.
 SUM: Condensation polymers form from monomers with two functional groups, with a small molecule lost at each link.
 SUM: A diacid and a diol make a polyester (Terylene); a diacid and a diamine make a polyamide (nylon-6,6, Kevlar); amino acids also make polyamides.
 SUM: To find a repeating unit, join the monomers and remove the small molecule; to find monomers, break each ester or amide link and add –OH and H.
@@ -21005,7 +21018,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.12.1 "Condensatio
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Amino acids and proteins
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Proteins do much of the work in living things, from carrying oxygen to speeding up reactions, and every one is built from amino acids. An amino acid has an amine group and a carboxylic acid group on the same carbon, so it can behave as both a base and an acid. Amino acids join end to end through peptide links, and the way the resulting chain folds decides what the protein can do. In the laboratory a protein can be broken back into its amino acids, which chromatography then separates and identifies.
 LV: A level · AS and A level
 O: Explain why amino acids are both acidic and basic, and draw them as zwitterions and as the ions formed in acid and in alkaline solution
@@ -21014,6 +21027,7 @@ O: Describe primary, secondary and tertiary structure, and explain how hydrogen 
 O: Use thin-layer chromatography to split up a mixture of amino acids and name them, including Rf calculations
 O: Explain why most amino acids are optically active and how their solutions affect plane-polarised light
 O: Explain the isoelectric point and use it to predict how amino acids move in electrophoresis at different pH values
+O: Describe what happens when an amino acid is added to sodium carbonate, to copper(II) sulfate solution and to nitrous acid
 REQ: aqa-a-level-chemistry:3.3.13.1.a @1
 REQ: aqa-a-level-chemistry:3.3.13.1.b @1
 REQ: aqa-a-level-chemistry:3.3.13.2.a @2
@@ -21026,6 +21040,7 @@ REQ: aqa-a-level-chemistry:3.3.13.2.g @2,3,4
 REQ: ccea-a-level-chemistry:5.8.6 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-18b.9 @5
 REQ: cambridge-cambridge-a-level-chemistry-9701:34.4.1 @6
+REQ: ccea-a-level-chemistry:5.8.9 @7
 H: Amino acids and zwitterions @1
 HOOK: Glycine is a white crystalline solid that dissolves readily in water and behaves far more like a salt than like most small organic molecules. Before you read on, think: what feature of its molecule could account for that?
 P: A level only: An **amino acid** carries two functional groups, an amine group, –NH₂, and a carboxylic acid group, –COOH. In the amino acids found in proteins both are attached to the same carbon, so the general formula is H₂N–CHR–COOH, where R is a side group that differs from one amino acid to the next. In glycine R is H, and in alanine R is CH₃.
@@ -21113,6 +21128,14 @@ X: Glycine has an isoelectric point of 6.0. Predict how it moves in electrophore
 !: "At its isoelectric point an amino acid has no charged groups." It is a zwitterion with one positive and one negative group, which cancel to give no overall charge.
 M1@6: An amino acid has an isoelectric point of 5.7. In electrophoresis at pH 3, what happens to it? | It moves to the negative electrode | It moves to the positive electrode | It stays where it was placed | It splits into two spots | At pH 3, below its isoelectric point, the amino acid gains H⁺ and is positive, so it is attracted to the negative electrode.
 K: At its **isoelectric point** an amino acid has no overall charge; in **electrophoresis** it moves to the negative electrode below that pH and to the positive electrode above it.
+H: Test tube reactions of amino acids @7
+P: A level only: each functional group of an amino acid gives its own reaction, shown here for glycine, H₂NCH₂COOH:
+- **Sodium carbonate**: the –COOH group reacts as an acid and carbon dioxide fizzes off, leaving the sodium salt: 2H₂NCH₂COOH + Na₂CO₃ → 2H₂NCH₂COO⁻Na⁺ + H₂O + CO₂.
+- **Copper(II) sulfate**: the amino acid ion acts as a bidentate ligand, bonding to Cu²⁺ through the lone pair on the nitrogen of –NH₂ and an oxygen of –COO⁻. Two glycinate ions bind to each Cu²⁺, and the pale blue solution turns deep blue as this copper(II) complex forms.
+- **Nitrous acid** (made in the cold from sodium nitrite and dilute hydrochloric acid): the –NH₂ group is replaced by –OH and nitrogen gas bubbles off: H₂NCH₂COOH + HNO₂ → HOCH₂COOH + N₂ + H₂O. Glycine gives 2-hydroxyethanoic acid, and the volume of nitrogen can be measured to find how much amino acid was present.
+!: "The gas given off with nitrous acid is carbon dioxide from the acid group." The gas is nitrogen, and it comes from the amine group; carbon dioxide forms only with a carbonate.
+M1@7: Which gas is given off when glycine reacts with nitrous acid? | Nitrogen | Carbon dioxide | Hydrogen | Ammonia | Nitrous acid replaces the –NH₂ group with –OH, and the nitrogen of the amine group leaves as N₂ gas.
+K: Amino acids fizz with **sodium carbonate** (CO₂, from –COOH), give a deep blue complex with **copper(II) ions** (bidentate through N and O), and give nitrogen and a hydroxy acid with **nitrous acid** (from –NH₂).
 EXAM3#chemistry-u21-128-e1@1: Explain why an amino acid exists as a zwitterion in the solid state, and describe how its charge changes when it is dissolved in alkali. | 3 | An amino acid has an acidic –COOH group and a basic –NH₂ group, and an H⁺ transfers from the –COOH to the –NH₂ in the same molecule. This gives the zwitterion ⁺H₃N–CHR–COO⁻, which has a positive and a negative charge but no overall charge. In alkali, OH⁻ removes an H⁺ from the –NH₃⁺ group, giving the anion H₂N–CHR–COO⁻ with an overall charge of 1−. | H⁺ transfers from –COOH to –NH₂ (acid group to basic group) ; → zwitterion has –NH₃⁺ and –COO⁻ so no overall charge ; In alkali OH⁻ removes H⁺ from –NH₃⁺, giving an anion with 1− charge | Saying the amino acid is uncharged overall because it has no charges at all ; Giving the ion in alkali as ⁺H₃N–CHR–COOH ; Describing H⁺ lost from the –COO⁻ group in alkali |  | The transfer of H⁺ within the molecule is the first mark, the two charges with no net charge the second, and the correct ion in alkali the third. In alkali the H⁺ is lost from the –NH₃⁺ end, not from –COO⁻, which has no H left.
 EXAM2#chemistry-u21-128-e2@2: Give the structural formula of the dipeptide formed when glycine, H₂N–CH₂–COOH, reacts with alanine, H₂N–CH(CH₃)–COOH, so that glycine keeps its free amine group. | 2 | H₂N–CH₂–CO–NH–CH(CH₃)–COOH, with a peptide link –CO–NH– between the two amino acids, joining the carbonyl carbon of glycine to the nitrogen of alanine. Glycine keeps its free –NH₂ and alanine keeps its free –COOH. | Peptide link –CO–NH– between the two amino acids ; Correct order, with glycine –NH₂ free and alanine –COOH free | Joining the amine groups of the two amino acids together ; Reversing the order so that alanine has the free –NH₂ ; Drawing –COO–NH– instead of –CO–NH– |  | One mark is for the peptide link and one for the order. The –COOH of glycine reacts with the –NH₂ of alanine, so glycine ends up with the free amine group and alanine with the free carboxylic acid group.
 EXAM4#chemistry-u21-128-e3@4: Describe how thin-layer chromatography can be used to identify the amino acids in a sample of a protein. | 4 | The protein is first hydrolysed by heating with aqueous acid to give its amino acids. A spot of the mixture is placed on the baseline of a silica plate next to spots of known amino acids, and the plate is stood in a solvent, which rises up it and separates the amino acids. The plate is sprayed with ninhydrin, or viewed under ultraviolet light, to make the colourless spots visible. Rf values are calculated from the distances moved by the spot and by the solvent front, and are compared with the Rf values of the known amino acids. | Hydrolyse the protein by heating with aqueous acid to give amino acids ; Spot on a silica plate beside known amino acids and let the solvent rise ; Spray with ninhydrin or use ultraviolet light to show the colourless spots ; Calculate Rf values and compare with those of known amino acids | Saying the protein is separated without hydrolysing it first ; Using ink for the baseline ; Stating Rf as a distance in cm ; Forgetting the amino acids are colourless |  | Four steps earn four marks: hydrolysis, separation on the plate with known samples, a developing agent, and identification by Rf values. Without hydrolysis the protein is still a long chain, not amino acids.
@@ -21131,6 +21154,7 @@ T: Ninhydrin | A developing agent that turns the spots of colourless amino acids
 T: Chiral centre | A carbon atom bonded to four different groups, giving two mirror-image forms
 T: Isoelectric point | The pH at which an amino acid has no overall charge
 T: Electrophoresis | Separating charged particles by making them move through a gel in an electric field
+T: Nitrous acid | HNO₂, an unstable acid made in the cold from sodium nitrite and dilute hydrochloric acid
 Q: What is a zwitterion? | A particle with a positive and a negative charge and no overall charge, such as ⁺H₃N–CHR–COO⁻.
 Q: What is the general formula of an amino acid in a protein? | H₂N–CHR–COOH.
 Q: What is the form of an amino acid in acid and in alkaline solution? | In acid ⁺H₃N–CHR–COOH, and in alkali H₂N–CHR–COO⁻.
@@ -21140,6 +21164,7 @@ Q: Which bonds hold the α-helix and β-pleated sheet together? | Hydrogen bonds
 Q: What is an S–S bond in a protein? | A covalent disulfide bridge between the side chains of two cysteine residues, holding the tertiary structure.
 Q: How is an Rf value calculated? | Distance moved by the spot ÷ distance moved by the solvent front, both from the baseline.
 Q: What is the isoelectric point of an amino acid? | The pH at which it exists as a zwitterion with no overall charge, so it does not move in electrophoresis.
+Q: What does glycine form with nitrous acid? | 2-Hydroxyethanoic acid, HOCH₂COOH, with nitrogen gas and water.
 SUM: An amino acid, H₂N–CHR–COOH, is both basic and acidic, exists as a zwitterion near neutral pH, forms a cation in acid and an anion in alkali.
 SUM: Amino acids join by condensation to make peptide links, –CO–NH–, and hydrolysis breaks each link to give the amino acids back.
 SUM: Primary structure is the order of amino acids, held by peptide links.
@@ -21147,6 +21172,7 @@ SUM: Secondary structure, the α-helix and β-pleated sheet, is held by hydrogen
 SUM: Tertiary structure is held by hydrogen bonds between side groups, S–S bonds between cysteines and other attractions.
 SUM: Thin-layer chromatography separates amino acids, ninhydrin or ultraviolet light locates them, and Rf = distance moved by spot ÷ distance moved by solvent front identifies them.
 SUM: Chiral amino acids rotate plane-polarised light, and their charge at a given pH, compared with the isoelectric point, decides how they move in electrophoresis.
+SUM: Amino acids give CO₂ with sodium carbonate, a deep blue complex with copper(II) ions, and nitrogen gas and a hydroxy acid with nitrous acid.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.13 "Amino acids, proteins and DNA" (3.3.13.1 Amino acids and 3.3.13.2 Proteins) | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
