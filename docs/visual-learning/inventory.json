@@ -18,7 +18,7 @@
   "withBoth": 307,
   "withAny": 2394,
   "plannedNotDelivered": 0,
-  "placements": 2976,
+  "placements": 2984,
   "withInteractiveDiagram": 276,
   "withSimulation": 402,
   "withLabActivity": 235
@@ -26,7 +26,7 @@
  "diagrams": {
   "manifest": 1871,
   "uniquePlaced": 1871,
-  "placements": 2976,
+  "placements": 2984,
   "reused": 518,
   "byStatus": {"ai-reviewed":4,"approved":11,"validated":1856},
   "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1856},
@@ -283,6 +283,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-carbon-geometries in u21 Alkenes and electrophilic addition"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-carbon-geometries in u21 Alkenes and electrophilic addition"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-carbonyl-reactivity in u21 Acylation"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-carbonyl-reactivity in u21 Acylation"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-carbonyl-reactivity in u21 Amines as nucleophiles"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-carbonyl-reactivity in u21 Amines as nucleophiles"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-catalysed-profile in u21 Collision theory and catalysts"},
@@ -382,6 +383,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-electrolysis-brine in u21 Uses of chlorine and chlorate(I)"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-electrolytic-cell in u21 Electroplating"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-electrolytic-cell in u21 Extracting metals and electrolysis of solutions"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-electrolytic-cell in u21 Extracting metals and electrolysis of solutions"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-electrolytic-cell in u21 Half equations at the electrodes"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-electrolytic-cell in u21 Phytomining and bioleaching"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-electrolytic-cell in u21 The process of electrolysis"},
@@ -423,6 +425,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-equivalence-point in u21 Concentration in moles per cubic decimetre"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-ester-hydrolysis in u21 Carboxylic acids and esters"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-esters in u21 Carboxylic acids"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-esters in u21 Carboxylic acids and esters"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-esters in u21 Carboxylic acids and esters"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-exo-endo-profiles in u21 Cracking and alkenes"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-exo-endo-profiles in u21 Enthalpy changes and calorimetry"},
@@ -475,6 +478,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-group18-bp in u21 Metals, non-metals and the noble gases"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-group2-ie in u21 Electron configuration and ionisation energy"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-group2-ie in u21 Group 2 and its compounds"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-group2-solubility in u21 Group 2 and its compounds"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-group2-solubility in u21 Group 2 and its compounds"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-h-nmr-ethanol in u21 Nuclear magnetic resonance spectroscopy"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-h-nmr-ethanol in u21 Nuclear magnetic resonance spectroscopy"},
@@ -598,6 +602,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-optical-activity in u21 Optical isomerism"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-optical-activity in u21 Optical isomerism"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-organic-formulae in u21 Alcohols"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-organic-formulae in u21 Alcohols"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-organic-formulae in u21 Isomerism"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-organic-formulae in u21 Organic formulae, naming and mechanisms"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-organic-formulae in u21 Properties and combustion of hydrocarbons"},
@@ -670,10 +675,12 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-rusting in u21 Transition metals"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-sacrificial in u21 Corrosion and how to prevent it"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-she in u21 Electrode potentials and electrochemical cells"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-she in u21 Electrode potentials and electrochemical cells"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-shells-period3 in u21 Relative atomic mass and electronic structure"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-shells-period3 in u21 The alkali metals of Group 1"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-shift-ranges in u21 Nuclear magnetic resonance spectroscopy"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-sigma-pi in u21 Isomerism"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-sn2-mechanism in u21 Halogenoalkanes and the ozone layer"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-sn2-mechanism in u21 Halogenoalkanes and the ozone layer"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-solid-types in u21 Covalent and metallic bonding"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-solid-types in u21 Diamond and graphite"},
@@ -723,6 +730,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-titration-curves in u21 Titrations and acid strength"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-titration-curves in u21 Weak acids, titrations and buffers"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-tlc in u21 Amino acids and proteins"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-tlc in u21 Chromatography at A level: TLC, column and gas"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-tlc in u21 Chromatography at A level: TLC, column and gas"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-tm-configs in u21 General properties of transition metals"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-transition-ions in u21 General properties of transition metals"},
@@ -1300,7 +1308,7 @@
     "withBoth": 247,
     "withAny": 1434,
     "plannedNotDelivered": 0,
-    "placements": 2476,
+    "placements": 2484,
     "withInteractiveDiagram": 89,
     "withSimulation": 233,
     "withLabActivity": 46
@@ -8338,7 +8346,7 @@
     "withBoth": 125,
     "withAny": 546,
     "plannedNotDelivered": 0,
-    "placements": 923,
+    "placements": 931,
     "withInteractiveDiagram": 55,
     "withSimulation": 57,
     "withLabActivity": 38
@@ -10945,7 +10953,7 @@
       "withBoth": 1,
       "withAny": 170,
       "plannedNotDelivered": 0,
-      "placements": 557,
+      "placements": 565,
       "withInteractiveDiagram": 1,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -11305,7 +11313,12 @@
        "id": "u21-35",
        "title": "Extracting metals and electrolysis of solutions",
        "written": true,
-       "diagrams": [{"id":"chem-electrolytic-cell","status":"validated"},{"id":"chem-aluminium-extraction","status":"validated"},{"id":"chem-electrolysis-brine","status":"validated"}],
+       "diagrams": [
+        {"id":"chem-electrolytic-cell","status":"validated"},
+        {"id":"chem-aluminium-extraction","status":"validated"},
+        {"id":"chem-electrolysis-brine","status":"validated"},
+        {"id":"chem-electrolytic-cell","status":"validated"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -11446,7 +11459,7 @@
        "id": "u21-50",
        "title": "Alcohols",
        "written": true,
-       "diagrams": [{"id":"chem-functional-groups","status":"validated"},{"id":"chem-organic-formulae","status":"validated"}],
+       "diagrams": [{"id":"chem-functional-groups","status":"validated"},{"id":"chem-organic-formulae","status":"validated"},{"id":"chem-organic-formulae","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -11934,7 +11947,7 @@
        "id": "u21-94",
        "title": "Electrode potentials and electrochemical cells",
        "written": true,
-       "diagrams": [{"id":"chem-she","status":"validated"},{"id":"chem-electrochemical-series","status":"validated"},{"id":"chem-cell-potential","status":"validated"}],
+       "diagrams": [{"id":"chem-she","status":"validated"},{"id":"chem-electrochemical-series","status":"validated"},{"id":"chem-cell-potential","status":"validated"},{"id":"chem-she","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -11993,7 +12006,12 @@
        "id": "u21-99",
        "title": "Group 2 and its compounds",
        "written": true,
-       "diagrams": [{"id":"chem-group2-ie","status":"validated"},{"id":"chem-group2-solubility","status":"validated"},{"id":"chem-qualitative-tests","status":"validated"}],
+       "diagrams": [
+        {"id":"chem-group2-ie","status":"validated"},
+        {"id":"chem-group2-solubility","status":"validated"},
+        {"id":"chem-qualitative-tests","status":"validated"},
+        {"id":"chem-group2-solubility","status":"validated"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -12207,7 +12225,13 @@
        "id": "u21-113",
        "title": "Halogenoalkanes and the ozone layer",
        "written": true,
-       "diagrams": [{"id":"chem-sn2-mechanism","status":"approved"},{"id":"chem-e2-mechanism","status":"ai-reviewed"},{"id":"chem-organohalogens","status":"validated"},{"id":"chem-ozone-cycle","status":"validated"}],
+       "diagrams": [
+        {"id":"chem-sn2-mechanism","status":"approved"},
+        {"id":"chem-e2-mechanism","status":"ai-reviewed"},
+        {"id":"chem-organohalogens","status":"validated"},
+        {"id":"chem-ozone-cycle","status":"validated"},
+        {"id":"chem-sn2-mechanism","status":"approved"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -12323,7 +12347,7 @@
        "id": "u21-122",
        "title": "Carboxylic acids and esters",
        "written": true,
-       "diagrams": [{"id":"chem-esters","status":"validated"},{"id":"chem-condensation-ester","status":"validated"},{"id":"chem-ester-hydrolysis","status":"validated"}],
+       "diagrams": [{"id":"chem-esters","status":"validated"},{"id":"chem-condensation-ester","status":"validated"},{"id":"chem-ester-hydrolysis","status":"validated"},{"id":"chem-esters","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -12336,7 +12360,8 @@
         {"id":"chem-acyl-chloride-water","status":"validated"},
         {"id":"chem-anhydride-acylation","status":"validated"},
         {"id":"chem-recrystallisation","status":"validated"},
-        {"id":"chem-melting-range","status":"validated"}
+        {"id":"chem-melting-range","status":"validated"},
+        {"id":"chem-carbonyl-reactivity","status":"validated"}
        ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
@@ -12503,7 +12528,7 @@
        "id": "u21-134",
        "title": "Chromatography at A level: TLC, column and gas",
        "written": true,
-       "diagrams": [{"id":"chem-tlc","status":"validated"},{"id":"chem-gas-chromatogram","status":"validated"},{"id":"chem-gcms","status":"validated"}],
+       "diagrams": [{"id":"chem-tlc","status":"validated"},{"id":"chem-gas-chromatogram","status":"validated"},{"id":"chem-gcms","status":"validated"},{"id":"chem-tlc","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       }

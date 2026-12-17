@@ -4924,6 +4924,8 @@ LV: GCSE · Foundation and Higher
 O: Explain why a few metals are found uncombined but most occur in compounds, and how a metal below carbon is extracted from its oxide using carbon
 O: Identify what is oxidised and what is reduced in terms of oxygen, and interpret or evaluate extraction processes from given information
 O: Explain oxidation and reduction in terms of electrons, and write ionic equations and half equations for displacement reactions (Higher tier)
+O: Identify oxidation and reduction as loss or gain of hydrogen
+O: Describe how iron is extracted from hematite in a blast furnace, including the formation of slag, with equations
 REQ: aqa-gcse-chemistry:4.4.1.3.a @1
 REQ: aqa-gcse-chemistry:4.4.1.3.b @1
 REQ: aqa-gcse-chemistry:4.4.1.3.c @2
@@ -4931,6 +4933,13 @@ REQ: aqa-gcse-chemistry:4.4.1.3.d @1
 REQ: aqa-gcse-chemistry:4.4.1.3.e @2
 REQ: aqa-gcse-chemistry:4.4.1.4.a @3
 REQ: aqa-gcse-chemistry:4.4.1.4.b @3
+REQ: ccea-gcse-chemistry:3.2.22 @4
+REQ: cambridge-igcse-chemistry-9-1-0971:9.6.1 @5
+REQ: cambridge-igcse-chemistry-0620:9.6.1 @5
+REQ: cambridge-igcse-chemistry-9-1-0971:9.6.2 @5
+REQ: cambridge-igcse-chemistry-0620:9.6.2 @5
+REQ: cambridge-igcse-chemistry-9-1-0971:9.6.17 @5
+REQ: cambridge-igcse-chemistry-0620:9.6.17 @5
 H: Where metals come from @1
 HOOK: Gold stays bright for centuries, while an iron nail left outside turns into flaky orange rust in a matter of months. Before you read on, think: why do a few metals turn up in the ground as pure metal when almost all the others never do?
 P: A few very unreactive metals, such as gold, do not react with the oxygen or water around them, so they lie in the rocks as the metal itself, called **native** metal. Nearly every other metal is more reactive. Over geological time these metals joined with other elements, usually oxygen or sulfur, so they occur in rocks as compounds such as oxides, sulfides and carbonates.
@@ -4988,6 +4997,26 @@ M2@3: In the half equation Zn → Zn²⁺ + 2e⁻, what happens to zinc? | It is
 MS1@3: Which of these changes are reductions? | Cu²⁺ + 2e⁻ → Cu ; Ag⁺ + e⁻ → Ag ; Cl₂ + 2e⁻ → 2Cl⁻ | Mg → Mg²⁺ + 2e⁻ ; Na → Na⁺ + e⁻ ; 2Br⁻ → Br₂ + 2e⁻ | Reduction is gain of electrons, and the first three each gain electrons. The other three each lose electrons, so they are oxidations.
 SA2@3: Write the ionic equation for zinc displacing silver from silver nitrate solution, and state what is oxidised. | Zn + 2Ag⁺ → Zn²⁺ + 2Ag. Zinc is oxidised because its atoms lose electrons to form Zn²⁺ ions. | Correct ionic equation Zn + 2Ag⁺ → Zn²⁺ + 2Ag ; Zinc is oxidised because it loses electrons
 K: **Oxidation** is loss of electrons and **reduction** is gain of electrons (OIL RIG); an **ionic equation** leaves out spectator ions and balances atoms and charge.
+H: Oxidation and reduction with hydrogen @4
+P: Some redox reactions involve hydrogen instead of oxygen, so the definitions widen. **Oxidation** can also be the loss of hydrogen, and **reduction** the gain of hydrogen. In each reaction, look at what every substance gains or loses.
+- Hydrogen sulfide and chlorine: H₂S + Cl₂ → 2HCl + S. H₂S loses hydrogen, so it is oxidised; chlorine gains hydrogen, so it is reduced
+- Ethene and hydrogen: C₂H₄ + H₂ → C₂H₆. Ethene gains hydrogen, so it is reduced
+- Copper oxide and hydrogen: CuO + H₂ → Cu + H₂O. Copper oxide loses oxygen (reduced) and hydrogen gains oxygen (oxidised)
+!: "Hydrogen is always the substance that is reduced." In CuO + H₂ → Cu + H₂O hydrogen gains oxygen, so it is oxidised.
+M1@4: In H₂S + Cl₂ → 2HCl + S, which substance is oxidised? | Hydrogen sulfide, because it loses hydrogen | Chlorine, because it gains hydrogen | Sulfur, because it is formed as an element | Hydrogen chloride, because it contains chlorine | Oxidation is loss of hydrogen, and H₂S loses its hydrogen to become sulfur. Chlorine gains hydrogen, so it is the substance reduced.
+K: **Oxidation** is gain of oxygen or loss of hydrogen; **reduction** is loss of oxygen or gain of hydrogen.
+H: Iron from the blast furnace @5
+P: Iron is extracted from **hematite**, an ore of iron(III) oxide, Fe₂O₃, in a **blast furnace**. Iron is below carbon in the reactivity series, so carbon can be used. Hematite, **coke** (nearly pure carbon) and **limestone** (calcium carbonate) are added at the top, and hot air is blown in near the bottom. The reactions are:
+- Coke burns, heating the furnace: C + O₂ → CO₂
+- Carbon dioxide reacts with more coke to make carbon monoxide: CO₂ + C → 2CO
+- Carbon monoxide reduces the ore: Fe₂O₃ + 3CO → 2Fe + 3CO₂
+P: Molten iron trickles to the bottom. The ore contains sand, silicon dioxide, which would clog the furnace, so limestone is added to remove it. The heat breaks down limestone into calcium oxide, which reacts with the silicon dioxide to make calcium silicate, called **slag**:
+- CaCO₃ → CaO + CO₂
+- CaO + SiO₂ → CaSiO₃
+P: The molten slag is less dense than molten iron, so it floats on top and is run off separately; it is used in road building. Aluminium, extracted from its main ore bauxite, is too reactive to be made this way and is extracted by electrolysis instead.
+!: "Carbon itself reduces most of the iron oxide." Most of the reduction is done by carbon monoxide, which is made from the coke.
+M1@5: Why is limestone added to a blast furnace? | Its calcium oxide removes silicon dioxide as slag | It reduces the iron(III) oxide in the ore to iron | It burns in the hot air to provide most of the heat | It is the main ore that the iron is extracted from | Limestone breaks down to calcium oxide, which reacts with the sandy impurity silicon dioxide to make calcium silicate slag. Carbon monoxide reduces the ore, and coke burns to give the heat.
+K: In the **blast furnace**, coke burns and makes carbon monoxide, which reduces hematite (Fe₂O₃ + 3CO → 2Fe + 3CO₂); limestone gives calcium oxide that removes silicon dioxide as **slag**.
 EXAM3#chemistry-u21-29-e1@1: Explain why iron can be extracted from iron(III) oxide using carbon, but aluminium cannot be extracted from aluminium oxide in this way. | 3 | Iron is less reactive than carbon, so carbon can take the oxygen from iron(III) oxide, which reduces it to iron. Aluminium is more reactive than carbon, so it holds on to its oxygen. → Carbon cannot remove the oxygen from aluminium oxide. | Iron is less reactive than carbon (below carbon in the series) ; Carbon takes oxygen from iron oxide, so it is reduced to iron ; → Aluminium is more reactive than carbon so carbon cannot remove its oxygen | Saying carbon is stronger than aluminium without mentioning reactivity ; Saying aluminium oxide has a higher melting point only ; Saying carbon reduces both metals |  | Link the position in the reactivity series to what carbon can do. Iron is below carbon, so reduction works; aluminium is above carbon, so it does not. The last mark is for the link.
 EXAM3#chemistry-u21-29-e2@2: Identify the substance that is oxidised and the substance that is reduced in the reaction 2Fe₂O₃ + 3C → 4Fe + 3CO₂, giving a reason for each. | 3 | Iron(III) oxide is reduced because it loses oxygen. Carbon is oxidised because it gains oxygen. | Iron(III) oxide is reduced ; Because it loses oxygen ; Carbon is oxidised because it gains oxygen | Saying carbon is reduced because it is used up ; Saying iron is oxidised ; Giving the substances with no reason |  | Both substances need naming with a reason in terms of oxygen. Reduction is loss of oxygen and oxidation is gain of oxygen.
 EXAM4#chemistry-u21-29-e3@3: Explain, in terms of electrons, why the displacement of copper by iron from copper(II) sulfate solution is a redox reaction. Include the ionic equation. | 4 | Iron atoms lose electrons to form Fe²⁺ ions, so iron is oxidised. Copper ions, Cu²⁺, gain electrons to form copper atoms, so they are reduced. Both happen in the same reaction, so it is a redox reaction. The ionic equation is Fe + Cu²⁺ → Fe²⁺ + Cu. | Iron atoms lose electrons, so iron is oxidised ; Copper ions gain electrons, so they are reduced ; → Oxidation and reduction happen together, so it is a redox reaction ; Ionic equation Fe + Cu²⁺ → Fe²⁺ + Cu | Saying iron gains electrons ; Leaving the sulfate ions in the ionic equation ; Naming only one of oxidation and reduction |  | Four marks: oxidation of iron, reduction of copper ions, the link that they occur together, and the ionic equation, balanced for atoms and charge (2+ on each side).
@@ -5002,6 +5031,9 @@ T: Redox reaction | A reaction in which oxidation and reduction happen together
 T: Ionic equation | An equation showing only the ions and other particles that change in a reaction
 T: Half equation | An equation showing the electrons lost or gained by one species
 T: Spectator ion | An ion that is the same on both sides of a reaction and takes no part
+T: Hematite | The main ore of iron, containing iron(III) oxide, Fe₂O₃
+T: Blast furnace | A tall furnace in which iron ore is reduced by carbon monoxide made from coke
+T: Slag | Calcium silicate, formed from calcium oxide and silicon dioxide, that floats on molten iron
 Q: Why is gold often found uncombined? | It is very unreactive, so it does not combine with other substances.
 Q: What is an ore? | A rock containing enough of a metal compound to be worth extracting the metal from.
 Q: Which metals can be extracted from their oxides using carbon? | Metals less reactive than carbon, such as zinc, iron and copper.
@@ -5010,12 +5042,16 @@ Q: In 2CuO + C → 2Cu + CO₂, which substance is oxidised? | Carbon, because i
 Q: Higher tier: what are oxidation and reduction in terms of electrons? | Oxidation is loss of electrons; reduction is gain of electrons (OIL RIG).
 Q: Higher tier: write the ionic equation for magnesium displacing copper. | Mg + Cu²⁺ → Mg²⁺ + Cu.
 Q: Why does carbon fail to extract aluminium from aluminium oxide? | Aluminium is more reactive than carbon, so it holds on to its oxygen more strongly.
+Q: What is oxidation in terms of hydrogen? | Loss of hydrogen.
+Q: Which substance reduces iron(III) oxide in the blast furnace? | Carbon monoxide.
 SUM: A few unreactive metals, such as gold, occur uncombined; most metals occur in ores as compounds.
 SUM: Extracting a metal from its ore needs a chemical reaction.
 SUM: A metal less reactive than carbon is extracted by heating its oxide with carbon, which takes the oxygen away.
 SUM: Reduction is loss of oxygen and oxidation is gain of oxygen; in extraction the metal oxide is reduced and carbon is oxidised.
 SUM: Higher tier: oxidation is loss of electrons and reduction is gain of electrons.
 SUM: Higher tier: ionic equations leave out spectator ions and balance atoms and charge, as in Mg + Cu²⁺ → Mg²⁺ + Cu.
+SUM: Oxidation is also loss of hydrogen and reduction is gain of hydrogen.
+SUM: In the blast furnace carbon monoxide from coke reduces hematite to iron, and limestone removes silicon dioxide as slag.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.1 "Reactivity of metals" (4.4.1.3 Extraction of metals and reduction; 4.4.1.4 Oxidation and reduction in terms of electrons) | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 19.1 "Occurrence, Preparation, and Properties of Transition Metals and Their Compounds" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds
 
@@ -5651,13 +5687,14 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.4.3.1 "The process of 
 SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
 
 ## Extracting metals and electrolysis of solutions
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Some metals are too reactive to be removed from their ores by heating with carbon, so they are extracted by electrolysing the molten compound, which uses a lot of energy. Aluminium is the main example: aluminium oxide is dissolved in molten cryolite and electrolysed between carbon electrodes. Electrolysing a water solution is different, because water also supplies ions, H⁺ and OH⁻, and the choice of which ion is discharged depends on reactivity. This lets you predict the products when the solution holds a single ionic compound.
 LV: GCSE · Foundation and Higher
 O: Explain why electrolysis is used to extract some metals and why it needs so much energy
 O: Describe how aluminium is extracted, explaining the mixture used as the electrolyte and why the anode must be replaced
 O: Explain which ions are discharged at each electrode when an aqueous solution is electrolysed
 O: Predict the products of electrolysing aqueous solutions of single ionic compounds, and plan an investigation of them
+O: Describe the electrolysis of copper(II) sulfate with copper electrodes and its use to purify copper, and the uses of electrolysis in electroplating and making sodium hydroxide
 REQ: aqa-gcse-chemistry:4.4.3.3.a @1
 REQ: aqa-gcse-chemistry:4.4.3.3.b @2
 REQ: aqa-gcse-chemistry:4.4.3.3.c @2
@@ -5667,6 +5704,9 @@ REQ: aqa-gcse-chemistry:4.4.3.4.c @3
 REQ: aqa-gcse-chemistry:4.4.3.4.d @3
 REQ: aqa-gcse-chemistry:4.4.3.4.e @4
 REQ: aqa-gcse-chemistry:4.4.3.4.RP3 @4
+REQ: cambridge-o-level-chemistry-5070:4.1.13.i @5
+REQ: pearson-gcse-chemistry-1ch0:3.17.19 @5
+REQ: wjec-gcse-chemistry:2.3.21 @5
 H: Why electrolysis is used for some metals @1
 HOOK: Not so long ago aluminium was a luxury metal, because nobody could separate it from its ore cheaply. Today a drinks can made of it costs almost nothing. What changed was not the metal but the method used to get it out.
 P: Most metals occur in ores as compounds, usually oxides, and must be **extracted**. A metal less reactive than carbon, such as iron, zinc or lead, is extracted by heating its oxide with carbon, which takes the oxygen away in a **reduction**. Carbon cannot do this for metals above it in the **reactivity series**, such as potassium, sodium, calcium, magnesium and aluminium, because they hold on to oxygen too strongly. Some metals also react with carbon, forming unwanted compounds that spoil the metal.
@@ -5740,6 +5780,24 @@ M2@4: What forms at the cathode and anode when aqueous copper(II) chloride is el
 M3@4: Which solution gives hydrogen at the cathode and oxygen at the anode when electrolysed with inert electrodes? | Potassium sulfate solution | Copper(II) sulfate solution | Potassium chloride solution | Silver nitrate solution | Potassium is more reactive than hydrogen, giving hydrogen, and sulfate is not a halide, giving oxygen. Copper sulfate gives copper, potassium chloride gives chlorine, and silver nitrate gives silver.
 SA2@4: Describe how to test the gas formed at the cathode when an aqueous solution of potassium sulfate is electrolysed. | Collect the gas in a test tube and hold a lit splint to the mouth of the tube. Hydrogen burns with a squeaky pop. | Lit splint held at the mouth of the tube ; Squeaky pop shows hydrogen
 K: Predict by listing the ions, then apply the cathode rule (hydrogen or the metal, by reactivity) and the anode rule (halogen or oxygen); test gases with a lit or glowing splint and damp litmus paper.
+H: Copper electrodes and purifying copper @5
+P: With inert electrodes made of graphite (carbon) or platinum, copper(II) sulfate solution gives copper at the cathode and oxygen at the anode. With **copper electrodes**, the anode reaction changes. Copper atoms in the anode itself lose electrons and go into the solution as ions, so no oxygen forms:
+- At the anode: Cu → Cu²⁺ + 2e⁻ (the anode gets thinner)
+- At the cathode: Cu²⁺ + 2e⁻ → Cu (pink-brown copper coats the cathode)
+P: Copper ions enter the solution at the anode as fast as they leave it at the cathode, so the blue colour stays the same and there is no fizzing. The mass lost by the anode equals the mass gained by the cathode.
+P: This is how copper is **purified**. The anode is a block of impure copper and the cathode is a thin sheet of pure copper. Only copper moves across to the cathode, so it builds up as very pure copper. The impurities fall to the bottom under the anode as a sludge, which can contain valuable silver and gold. Copper for electrical wiring is purified this way, because impurities lower its conductivity.
+D: chem-electrolytic-cell
+!: "With copper electrodes the solution slowly loses its blue colour." That happens with inert electrodes. With copper electrodes, the anode replaces the Cu²⁺ ions as fast as they are removed.
+M1@5: Copper(II) sulfate solution is electrolysed using copper electrodes. What is seen at the anode? | It gets smaller, with no gas given off | Bubbles of oxygen form | A pink-brown coating of copper forms | Bubbles of hydrogen form | The copper anode loses electrons and dissolves as Cu²⁺ ions, so it shrinks and no gas forms. Copper is deposited at the cathode, not the anode, and oxygen forms only with inert electrodes.
+K: With **copper electrodes**, the copper anode dissolves (Cu → Cu²⁺ + 2e⁻) and copper deposits on the cathode, so the solution stays blue; using an impure copper anode and a pure copper cathode **purifies** copper.
+H: Electroplating and the chlor-alkali industry @5
+P: **Electroplating** coats an object with a thin layer of metal, to stop it corroding or to make it look better. The object is made the **cathode**, the anode is a piece of the plating metal, and the electrolyte is a solution of that metal's ions. Cutlery is plated with silver this way, and steel taps with chromium or nickel.
+P: Electrolysis of **brine**, concentrated sodium chloride solution, is the basis of the chlor-alkali industry. Hydrogen forms at the cathode and chlorine at the anode, while sodium ions and hydroxide ions stay behind as **sodium hydroxide** solution. All three products are useful:
+- **Chlorine**: bleach, PVC and killing microbes in drinking water
+- **Hydrogen**: making ammonia and margarine, and as a fuel
+- **Sodium hydroxide**: making soap, paper and bleach
+MS1@5: Which are needed to silver-plate a spoon? | The spoon as the cathode ; A solution containing silver ions | The spoon as the anode ; A solution of sodium chloride | Silver ions in the solution gain electrons at the cathode, so the spoon must be the cathode. The anode is silver, and a sodium chloride solution would not give silver.
+K: In **electroplating** the object is the cathode in a solution of the plating metal's ions; electrolysing **brine** gives hydrogen, chlorine and **sodium hydroxide**, all used in industry.
 EXAM3#chemistry-u21-35-e1@1: Explain why aluminium is extracted by electrolysis and not by heating its oxide with carbon. | 3 | Aluminium is more reactive than carbon, so carbon cannot reduce aluminium oxide. The aluminium must therefore be extracted by electrolysis of the molten compound. → This needs large amounts of energy to melt the compound and to provide the electric current. | Aluminium is more reactive than carbon, so carbon cannot reduce its oxide ; Extracted by electrolysis of the molten compound instead ; → Needs large amounts of energy to melt the compound and provide the current | Saying aluminium is less reactive than carbon ; Saying electrolysis is cheaper than using carbon ; Saying aluminium oxide cannot be melted |  | The reason has to be reactivity: aluminium is above carbon in the reactivity series. The last mark links the choice of method to the large amounts of energy that electrolysis uses.
 EXAM3#chemistry-u21-35-e2@2: Explain why the carbon anodes have to be changed again and again in the extraction of aluminium. | 3 | Oxygen forms at the positive electrode, the anode. The oxygen reacts with the hot carbon of the anode to make carbon dioxide. → The anode burns away and gets smaller, so it must be replaced. | Oxygen forms at the positive electrode (anode) ; The oxygen reacts with the hot carbon to make carbon dioxide ; → The anode burns away, so it has to be replaced | Saying the aluminium reacts with the anode ; Saying the anode melts in the cryolite ; Saying the carbon dissolves in the electrolyte |  | Link the three steps: oxygen is made at the anode, it reacts with the hot carbon, and so the anode wears away.
 EXAM4#chemistry-u21-35-e3@3,4: Predict the products at the cathode and at the anode when aqueous sodium sulfate is electrolysed using inert electrodes, and explain each prediction. | 4 | Hydrogen forms at the cathode, because sodium is more reactive than hydrogen, so the hydrogen ions are discharged. Oxygen forms at the anode, because the solution contains no halide ions, so the hydroxide ions are discharged. | Hydrogen forms at the cathode ; Because sodium is more reactive than hydrogen ; Oxygen forms at the anode ; Because there are no halide ions (sulfate is not a halide) | Giving sodium as the product at the cathode ; Giving sulfur or sulfur dioxide at the anode ; Giving a prediction with no reason |  | Each product needs its reason. The cathode reason is reactivity compared with hydrogen, and the anode reason is that sulfate is not a halide, so oxygen forms.
@@ -5753,6 +5811,8 @@ T: Cryolite | A compound that dissolves aluminium oxide and lowers the melting p
 T: Inert electrode | An electrode, such as graphite or platinum, that does not react
 T: Halide ion | A negative ion of a halogen, such as chloride, bromide or iodide
 T: Hypothesis | A testable prediction that an investigation is designed to check
+T: Electroplating | Using electrolysis to coat an object, made the cathode, with a thin layer of metal
+T: Brine | A concentrated solution of sodium chloride in water
 Q: Which metals are extracted by electrolysis? | Those more reactive than carbon, or that react with carbon.
 Q: Why is electrolysis expensive? | It uses large amounts of energy to melt the compound and to supply the electric current.
 Q: Why is aluminium oxide dissolved in cryolite? | The mixture melts at about 950 °C instead of about 2070 °C, so less energy is needed.
@@ -5761,12 +5821,16 @@ Q: What forms at the cathode in an aqueous solution of a reactive metal compound
 Q: When does the anode give a halogen instead of oxygen? | When the solution contains halide ions.
 Q: What forms when copper(II) sulfate solution is electrolysed with inert electrodes? | Copper at the cathode and oxygen at the anode.
 Q: How do you test for hydrogen? | A lit splint gives a squeaky pop.
+Q: How is copper purified by electrolysis? | An impure copper anode dissolves and pure copper deposits on a pure copper cathode.
+Q: What three products come from electrolysing brine? | Hydrogen, chlorine and sodium hydroxide.
 SUM: Metals above carbon in the reactivity series, or that react with carbon, are extracted by electrolysis of a molten compound.
 SUM: Electrolysis needs large amounts of energy to melt the compound and to provide the electric current.
 SUM: Aluminium oxide is dissolved in molten cryolite to lower the working temperature to about 950 °C, and aluminium forms at the cathode.
 SUM: The carbon anodes burn away in the oxygen made there, so they are continually replaced.
 SUM: In aqueous electrolysis, water adds H⁺ and OH⁻ ions; the cathode gives hydrogen if the metal ranks above hydrogen in reactivity, and the anode gives oxygen unless halide ions are present.
 SUM: To investigate aqueous electrolysis, form a hypothesis, keep other variables the same, and identify each product with a test.
+SUM: With copper electrodes the anode dissolves and copper deposits on the cathode, which is used to purify copper.
+SUM: Electroplating makes the object the cathode, and electrolysing brine gives hydrogen, chlorine and sodium hydroxide.
 SRC: AQA, GCSE Chemistry (8462) specification, sections 4.4.3.3 "Using electrolysis to extract metals" and 4.4.3.4 "Electrolysis of aqueous solutions" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 18.2 "Occurrence and Preparation of the Representative Metals" and section 17.7 "Electrolysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals
 
@@ -7344,12 +7408,13 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.7.2.1 "Structure and f
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Alcohols
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Alcohols are organic compounds whose molecules contain an –OH group on a carbon chain, and that group decides how they react. Four family members to know are methanol, ethanol, propanol and butanol, the shortest chains. Alcohols fizz with sodium, burn cleanly, dissolve in water and can be oxidised, and they are used as solvents, fuels and drinks. Ethanol for drinks is made by fermenting sugar with yeast, which gives a dilute aqueous solution.
 LV: GCSE · Foundation and Higher
 O: Describe the –OH functional group, name the first four alcohols and recognise alcohols from names and formulae
 O: Describe how methanol, ethanol, propanol and butanol behave with sodium, in a flame, in water and with oxidising agents, and recall their main uses
 O: Describe how ethanol is made by fermenting sugar with yeast, and the conditions that fermentation needs
+O: Describe how bacteria oxidise ethanol to make vinegar, and name alcohols that are positional isomers
 REQ: aqa-gcse-chemistry:4.7.2.3.a @1
 REQ: aqa-gcse-chemistry:4.7.2.3.b @1
 REQ: aqa-gcse-chemistry:4.7.2.3.c @1,2
@@ -7357,6 +7422,11 @@ REQ: aqa-gcse-chemistry:4.7.2.3.d @3
 REQ: aqa-gcse-chemistry:4.7.2.3.e @3
 REQ: aqa-gcse-chemistry:4.7.2.3.f @1
 REQ: aqa-gcse-chemistry:4.7.2.3.g @1
+REQ: cambridge-igcse-chemistry-9-1-0971:11.7.8 @4
+REQ: cambridge-igcse-chemistry-0620:11.7.8 @4
+REQ: cambridge-o-level-chemistry-5070:11.7.7 @4
+REQ: wjec-gcse-chemistry:2.5.26 @4
+REQ: wjec-gcse-chemistry:2.5.27 @4
 H: The alcohol family @1
 HOOK: The sharp smell of hand gel, the drink in a bottle of wine and the fuel in some racing cars all come from substances whose names end in -ol. Before you read on, think: what might that ending tell you about how their molecules are built?
 P: An **alcohol** is an organic compound that has the **hydroxyl group**, –OH, as its functional group. The group is a single oxygen atom joined to a hydrogen atom, and the oxygen is bonded to a carbon atom of the chain. The –OH is part of the molecule, not a separate hydroxide ion.
@@ -7420,6 +7490,23 @@ M1@3: Which gas is made as well as ethanol when sugar solution ferments? | Carbo
 SA2@3: Explain why fermentation is kept at about 30 °C instead of 5 °C or 60 °C. | The enzymes in yeast work well at about 30 °C. At 5 °C the reaction is too slow, and at 60 °C the enzymes are denatured so fermentation stops. | Enzymes in yeast work best at a warm temperature of about 30 °C ; Too cold is too slow and too hot denatures the enzymes
 NUM2@3: Calculate the relative formula mass of ethanol, C₂H₅OH. (Relative atomic masses: C = 12, H = 1, O = 16) | 46 | 0 |  | Carbon: 2 × 12 = 24. Hydrogen: 6 × 1 = 6, because C₂H₅OH has 6 hydrogens in all. Oxygen: 1 × 16 = 16. The total is 24 + 6 + 16 = 46.
 K: **Fermentation** uses yeast to turn a sugar solution into aqueous ethanol and carbon dioxide, at about 30 °C and with no oxygen.
+H: Vinegar from ethanol @4
+P: Ethanol can be oxidised by living things as well as by chemicals. If wine or cider is left open to the air, bacteria called acetic acid bacteria use oxygen from the air to turn the ethanol into **ethanoic acid**, the carboxylic acid that gives **vinegar** its sour taste and sharp smell. This is a **microbial oxidation**: enzymes inside the bacteria do the job that acidified potassium dichromate(VI) does in the lab.
+P: Vinegar makers use this bacterial oxidation on purpose. A dilute ethanol solution, such as wine or cider, is kept warm, at about 25–30 °C, while air is bubbled through it. Unlike fermentation, which must be kept free of oxygen, this step needs plenty of air, because oxygen is one of the reactants:
+- ethanol + oxygen → ethanoic acid + water
+- C₂H₅OH + O₂ → CH₃COOH + H₂O
+!: "Vinegar is made by fermentation, so it needs no oxygen." Yeast turns sugar into ethanol without oxygen, but turning ethanol into ethanoic acid is an oxidation, so the bacteria need air.
+M1@4: Why does an opened bottle of wine slowly turn sour? | Bacteria use oxygen from the air to oxidise ethanol to ethanoic acid | Yeast turns the ethanol back into glucose and carbon dioxide | The ethanol evaporates and leaves only water behind | The ethanol reacts with sodium in the glass of the bottle | Bacteria oxidise ethanol to ethanoic acid using oxygen from the air, and ethanoic acid tastes sour. Fermentation goes the other way, from sugar to ethanol, and needs no oxygen.
+K: Bacteria use oxygen from the air to oxidise ethanol to **ethanoic acid**; this **microbial oxidation** is how vinegar is made.
+H: Positional isomers of alcohols @4
+P: From propanol onwards, the –OH group can sit on different carbon atoms of the chain. Molecules with the same molecular formula but the –OH on a different carbon are **positional isomers**. A number in the name shows which carbon carries the –OH, counting from the end of the chain nearer to it:
+- **Propan-1-ol**: CH₃CH₂CH₂OH, with the –OH on an end carbon
+- **Propan-2-ol**: CH₃CH(OH)CH₃, with the –OH on the middle carbon
+- **Butan-1-ol**: CH₃CH₂CH₂CH₂OH, and **butan-2-ol**: CH₃CH₂CH(OH)CH₃
+P: Both propanols have the molecular formula C₃H₈O, so they contain the same atoms, but their structural formulae differ. Methanol and ethanol have no positional isomers: the two carbons of ethanol are equivalent, so an –OH on either one gives the same molecule.
+D: chem-organic-formulae
+MS1@4: Which pairs are positional isomers? | propan-1-ol and propan-2-ol ; butan-1-ol and butan-2-ol | ethanol and propan-1-ol ; methanol and ethanol | Positional isomers share a molecular formula and differ only in where the –OH sits. Ethanol and propan-1-ol differ by CH₂, so they are neighbours in the homologous series, not isomers.
+K: **Positional isomers** have the same molecular formula with the –OH on a different carbon, shown by the number in the name, as in propan-1-ol and propan-2-ol.
 EXAM3#chemistry-u21-50-e1@1: Describe what the first four alcohols have in common. | 3 | Each contains the –OH functional group. They are methanol, ethanol, propanol and butanol. They form a homologous series, with similar chemical reactions. | Each contains the –OH functional group ; They are methanol, ethanol, propanol and butanol ; They form a homologous series with similar chemical reactions | Saying they all contain the –COOH group ; Saying they all contain a C=C double bond ; Saying every compound with OH in its formula is an alcohol |  | Name the shared group, –OH, and the four members, and say they form a series with similar reactions. –COOH is the group in acids, and C=C is the group in alkenes.
 EXAM3#chemistry-u21-50-e2@2: Describe what you would see when a small piece of sodium is added to ethanol. | 3 | There is fizzing, with bubbles of hydrogen gas. The sodium slowly dissolves. The reaction is slower than the reaction of sodium with water. | Fizzing with bubbles of hydrogen gas ; Sodium slowly dissolves ; Reaction is slower than the reaction of sodium with water | Describing a flame or the sodium melting and whizzing about ; Saying the mixture turns orange then green ; Saying that carbon dioxide is given off |  | Observations must be things you can see: bubbles, and the sodium disappearing. The gas is hydrogen, not carbon dioxide, and the reaction is gentler than the one in water.
 EXAM4#chemistry-u21-50-e3@3: Describe how ethanol is produced from a sugar solution by fermentation. | 4 | Yeast is added to the sugar solution. The mixture is kept warm, at about 30 °C. Oxygen is kept out, so the reaction happens without oxygen. The products are an aqueous solution of ethanol and carbon dioxide. | Yeast added to the sugar solution ; Kept warm at about 30 °C ; Oxygen is kept out ; Aqueous solution of ethanol and carbon dioxide produced | Saying that air must be bubbled through the mixture ; Heating the mixture to 100 °C ; Using a zeolite catalyst or steam as for cracking |  | Four marks, four conditions or results: yeast, about 30 °C, no oxygen, and the products. Too much heat damages the enzymes in yeast, and air would let the ethanol oxidise.
@@ -7435,6 +7522,8 @@ T: Oxidising agent | A substance that oxidises another substance, such as acidif
 T: Carboxylic acid | A compound with the –COOH group, made when an alcohol is oxidised
 T: Fermentation | The change of sugar into ethanol and carbon dioxide by yeast
 T: Yeast | A single-celled fungus whose enzymes catalyse fermentation
+T: Microbial oxidation | Oxidation carried out by microorganisms such as bacteria, for example of ethanol to ethanoic acid
+T: Positional isomers | Compounds with the same molecular formula whose functional group is on a different carbon atom
 Q: What is the functional group of an alcohol? | The –OH group.
 Q: Name the first four alcohols. | Methanol, ethanol, propanol and butanol.
 Q: What happens when ethanol reacts with sodium? | It fizzes, hydrogen gas is given off and the sodium dissolves.
@@ -7443,12 +7532,16 @@ Q: What is the colour change when an alcohol is oxidised with acidified potassiu
 Q: Name two uses of ethanol. | Alcoholic drinks and as a solvent or fuel.
 Q: What conditions does fermentation need? | Yeast, about 30 °C and no oxygen.
 Q: What is the equation for the fermentation of glucose? | C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.
+Q: How is ethanol turned into vinegar? | Bacteria use oxygen from the air to oxidise it to ethanoic acid.
+Q: Name the two positional isomers of propanol. | Propan-1-ol and propan-2-ol.
 SUM: Alcohols contain the –OH functional group, and their names end in -ol.
 SUM: The four shortest alcohols are methanol, ethanol, propanol and butanol, with formulae CH₃OH, C₂H₅OH, C₃H₇OH and C₄H₉OH.
 SUM: Alcohols react with sodium to give hydrogen, burn to give carbon dioxide and water, and dissolve in water to give neutral solutions.
 SUM: An oxidising agent turns an alcohol into a carboxylic acid, and acidified potassium dichromate(VI) changes colour from orange to green.
 SUM: Alcohols are used as solvents and fuels, and ethanol is the alcohol in drinks.
 SUM: Fermenting sugar solution with yeast at about 30 °C, without oxygen, gives aqueous ethanol and carbon dioxide.
+SUM: Bacteria oxidise ethanol to ethanoic acid, using oxygen from the air, to make vinegar.
+SUM: From propanol onwards the –OH can sit on different carbons, giving positional isomers such as propan-1-ol and propan-2-ol.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.2.3 "Alcohols" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
@@ -10080,18 +10173,23 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.10.3.1 "Corrosion and i
 SRC: OpenStax, Chemistry 2e, section 17.5 "Corrosion" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-5-corrosion
 
 ## Alloys and their uses
-TIER: Expert-reviewed
+TIER: AI-checked
 S: A pure metal is often too soft or too weak for the job, so metals are usually mixed with other elements to make alloys. Bronze, brass, jewellery gold, steels and aluminium alloys are all examples, and each has properties chosen for what it will be used for. Knowing the make-up of an alloy lets you work out what it is good for.
 LV: GCSE · Foundation and Higher
 O: Explain what an alloy is, why it is harder than a pure metal, and recall uses of bronze and brass
 O: Use carats to find the proportion of gold in an alloy and the mass of gold in an object
 O: Describe steels and aluminium alloys, recall their uses, and judge alloys from information about their composition
+O: Explain why iron and pure copper suit particular uses, and investigate how an alloy's properties differ from those of its pure metal
 REQ: aqa-gcse-chemistry:4.10.3.2.a @1
 REQ: aqa-gcse-chemistry:4.10.3.2.b @1
 REQ: aqa-gcse-chemistry:4.10.3.2.c @2
 REQ: aqa-gcse-chemistry:4.10.3.2.d @3
 REQ: aqa-gcse-chemistry:4.10.3.2.e @3
 REQ: aqa-gcse-chemistry:4.10.3.2.f @1,2,3
+REQ: cambridge-igcse-chemistry-9-1-0971:9.2.5 @4
+REQ: cambridge-igcse-chemistry-0620:9.2.5 @4
+REQ: cambridge-o-level-chemistry-5070:9.2.5 @4
+REQ: pearson-gcse-chemistry-1ch0:topic-5.5 @4
 H: What alloys are @1
 HOOK: A copper pipe bends in your hand, and a pure gold ring would dent when you knocked it on a table, yet the taps and rings in shops are hard enough to last for decades. Before you read on, think: what could be done to a soft metal to make it tougher?
 P: An **alloy** is a mixture of a metal with at least one other element, which may be another metal or sometimes a non-metal such as carbon. Look around you at car bodies, coins, cutlery, taps and tools: nearly all of them are alloys rather than pure metals, because alloys can be made to suit a job.
@@ -10149,6 +10247,23 @@ X: A stainless steel contains 18% chromium and 8% nickel, and the rest is iron. 
 NUM2@3: A stainless steel is 18% chromium and 8% nickel, and the rest is iron. What mass of iron, in kg, is in 2000 kg of this steel? | 1480 | 0 | kg | The iron is 100 − 18 − 8 = 74% of the steel. The mass of iron is 0.74 × 2000 = 1480 kg.
 SA2@3: A data sheet shows an alloy that is 95% aluminium and 5% copper. Suggest why it is more useful for aircraft parts than pure copper. | Aluminium alloys have a low density, so the alloy is much lighter than copper, and the alloy is stronger than pure aluminium. | Mostly aluminium so low density (light) ; Stronger than pure metal
 K: To judge an alloy, read its **composition**, link each element to a property, and match those properties to the use.
+H: Choosing metals for structures and wiring @4
+P: **Iron** is used for bridges, buildings, railway lines and the rods that reinforce concrete because of its great **strength**. It is nearly always used as steel, and it is also cheap, because iron is common and is easily extracted from its ore with carbon.
+P: Electrical wiring is made of **copper**. It is an excellent **electrical conductor**, it is **ductile**, so it can be drawn out into long thin wires, and it is unreactive enough not to corrode. Here the pure metal is chosen, not an alloy: other atoms in the lattice disrupt the flow of delocalised electrons, so even a little impurity lowers the conductivity.
+- Iron (as steel): strong and cheap, so it is used in bridges and frameworks
+- Copper: conducts electricity well and is ductile, so it is used in wiring
+- Aluminium alloys: low density, so they are used in aircraft
+!: "Alloys are always better than pure metals." Alloying makes a metal harder, but it lowers the conductivity, so wires are made of very pure copper.
+M1@4: Why is very pure copper used for electrical wiring? | It is ductile and conducts electricity very well | It is very hard and too brittle to bend | It is cheap and has a very high density | It corrodes quickly and is strongly magnetic | Wiring needs a metal that can be drawn into wires and conducts well. Impurities would disrupt the flow of electrons and lower the conductivity.
+K: Iron, as steel, is used in bridges and structures for its **strength**; pure copper is used in wiring because it is a good **electrical conductor** and **ductile**.
+H: Investigating an alloy @4
+P: In the lab you can compare the hardness of a pure metal with an alloy of it, such as a strip of copper and a strip of brass of the same thickness. Rest a ball bearing on each strip and drop the same mass onto it from the same height. Measure the width of the dent with a ruler or calipers; the smaller the dent, the harder the material. Repeat each test several times and find the mean.
+P: Another way is to make an alloy. A copper coin coated with zinc and then heated in a Bunsen flame turns gold in colour, because the zinc and copper mix to form a surface layer of brass. Compare the hardness of the coated and uncoated coins by trying to scratch them.
+- Independent variable: the material (pure metal or alloy)
+- Dependent variable: the width of the dent
+- Control variables: the dropped mass, the drop height and the thickness of the strip
+MS1@4: Which must be kept the same to compare the hardness of copper and brass fairly? | The height the mass is dropped from ; The thickness of the strips | The kind of metal being tested ; The width of the dent formed | The material is the variable being changed and the dent width is what is measured. The drop height and the thickness of each strip must be controlled for a fair test.
+K: Compare an alloy with its pure metal by a fair dent or scratch test: the alloy makes a smaller dent because it is harder.
 EXAM3#chemistry-u21-70-e1@1: Explain why bronze is harder than pure copper. | 3 | In pure copper the atoms are all the same size and are arranged in regular layers. The layers can slide over each other easily, so copper is soft. In bronze, tin atoms of a different size disrupt the layers, so the layers cannot slide so easily and bronze is harder. | Pure copper has layers of atoms of the same size ; The layers can slide over each other easily ; → In bronze the tin atoms are a different size and disrupt the layers, so they cannot slide easily | Saying bronze is a compound of copper and tin ; Saying the layers of atoms react with each other ; Mentioning that tin is harder without the structure |  | Explain what the structure of pure copper is like, why that lets layers slide, and what the different-sized tin atoms do to the layers. The last mark is the link to hardness.
 EXAM2#chemistry-u21-70-e2@2: Calculate the mass of gold in a ring of mass 16 g made from 18 carat gold. | 2 | 18 carat is 18 ÷ 24 = 0.75, or 75%, gold. The mass of gold is 0.75 × 16 = 12 g. | Fraction of gold = 18 ÷ 24 = 0.75 (75%) ; Mass of gold = 0.75 × 16 = 12 g | Using 18% instead of 75% ; Dividing the mass by 0.75 instead of multiplying ; Forgetting the unit g |  | The first mark is for turning carats into a proportion, 18 ÷ 24. The second is for applying it to the mass: 0.75 × 16 = 12 g.
 EXAM3#chemistry-u21-70-e3@3: Suggest why stainless steel is a better material than low carbon steel for making cutlery. | 3 | Stainless steel contains chromium and nickel, so it resists corrosion and does not rust in contact with water and food. It is also hard, so it keeps its shape and edge. Low carbon steel is softer and would rust. | Stainless steel contains chromium and nickel and resists corrosion ; So it does not rust when wet or in contact with food ; → It is hard, whereas low carbon steel is softer and rusts | Saying stainless steel is a pure metal ; Saying low carbon steel is brittle ; Giving only a use with no property |  | A suggest question wants properties linked to use. Chromium and nickel make stainless steel resist corrosion, the cutlery is wet, and the hardness is the other reason. The last mark compares with low carbon steel.
@@ -10164,6 +10279,8 @@ T: High carbon steel | An iron alloy with more carbon that is strong but brittle
 T: Stainless steel | An iron alloy containing chromium and nickel that is hard and resists corrosion
 T: Brittle | Breaking or snapping easily instead of bending
 T: Density | The mass of a material in each unit of volume
+T: Ductile | Able to be drawn out into thin wires
+T: Electrical conductor | A material that lets an electric current pass through it
 Q: What is an alloy? | A mixture of a metal with at least one other element.
 Q: Why is an alloy harder than a pure metal? | The different-sized atoms disrupt the layers, so the layers cannot slide easily.
 Q: What are bronze and brass made from? | Bronze is copper and tin, and brass is copper and zinc.
@@ -10172,12 +10289,16 @@ Q: Why is jewellery gold usually an alloy? | Pure gold is soft, so it is mixed w
 Q: What is high carbon steel like? | Strong but brittle.
 Q: What is added to iron to make stainless steel? | Chromium and nickel.
 Q: Why are aluminium alloys used in aircraft? | They have a low density and are strong.
+Q: Why is iron used in bridges? | It is strong, especially as steel, and cheap.
+Q: How can you show brass is harder than copper? | Drop the same mass onto each from the same height: brass gets a smaller dent.
 SUM: Most everyday metals are alloys, which are mixtures of a metal with another element.
 SUM: The different-sized atoms in an alloy disrupt the layers, making it harder than the pure metal.
 SUM: Bronze is copper and tin; brass is copper and zinc.
 SUM: Gold purity is measured in carats: 24 carat is 100% gold and 18 carat is 75% gold.
 SUM: High carbon steel is strong yet brittle; the low carbon kind is soft and shapeable; stainless steel resists corrosion.
 SUM: Aluminium alloys have a low density, and you can judge any alloy from its composition and properties.
+SUM: Iron is used for structures because it is strong, and pure copper is used for wiring because it is a good conductor and ductile.
+SUM: A fair dent or scratch test shows an alloy is harder than its pure metal.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.10.3.2 "Alloys as useful materials" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 23.1 "Occurrence, Preparation, and Properties of Transition Metals and Their Compounds" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/23-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds
 
@@ -13621,12 +13742,14 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.10 "Equilibrium co
 SRC: OpenStax, Chemistry 2e, section 13.2 "Equilibrium Constants" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants
 
 ## Electrode potentials and electrochemical cells
-TIER: Expert-reviewed
+TIER: AI-checked
 S: When a metal is placed in a solution of its own ions, a balance sets up between metal atoms and ions, and the metal takes on a potential that shows how readily its ions gain electrons. A single electrode potential cannot be measured alone, so each one is measured against the standard hydrogen electrode, which is defined as 0 V, under standard conditions. The values are collected in an electrochemical series that shows which species are the strongest oxidising and reducing agents. Subtracting two values gives the EMF of a cell and shows whether a redox reaction should go.
 LV: A level · AS and A level
 O: Write electrode half-equations in the IUPAC convention and represent cells with the conventional notation
 O: Explain how standard electrode potentials are measured against the hydrogen electrode, why the conditions matter, and how the values form the electrochemical series
 O: Calculate the EMF of a cell and decide from E° data which way a simple redox reaction goes
+O: Explain how concentration changes an electrode potential, and why kinetics and non-standard conditions limit predictions made from E° values
+O: Describe how to build electrochemical cells and measure Ecell, including half-cells for gases and for two ions of one element
 REQ: aqa-a-level-chemistry:3.1.11.1.a @1
 REQ: aqa-a-level-chemistry:3.1.11.1.b @1
 REQ: aqa-a-level-chemistry:3.1.11.1.c @2
@@ -13635,6 +13758,11 @@ REQ: aqa-a-level-chemistry:3.1.11.1.e @2
 REQ: aqa-a-level-chemistry:3.1.11.1.f @2
 REQ: aqa-a-level-chemistry:3.1.11.1.g @1,3
 REQ: aqa-a-level-chemistry:3.1.11.1.h @2
+REQ: ccea-a-level-chemistry:5.6.3 @4
+REQ: cambridge-cambridge-a-level-chemistry-9701:24.2.7.i @4
+REQ: ocr-a-level-chemistry-a-h032-h432-2:i.15 @4
+REQ: pearson-a-level-chemistry-9ch0:topic-14.17 @4
+REQ: pearson-a-level-chemistry-9ch0:topic-14.11 @5
 H: Half-equations and cell diagrams @1
 HOOK: A zinc nail and a copper coin pushed into a lemon make a battery that can run a tiny clock. Before you read on, think: why does the zinc become the negative terminal and the copper the positive one, and not the other way round?
 P: A level only: a half-equation shows what happens at one electrode. The IUPAC convention writes it as a reduction, with the electrons on the left: oxidised form + ne⁻ ⇌ reduced form. For zinc this is Zn²⁺(aq) + 2e⁻ ⇌ Zn(s). The electrode potential, E, refers to this direction, and the more positive E is, the more readily the oxidised form gains electrons. In a working cell one half-equation runs forwards and the other runs backwards.
@@ -13696,6 +13824,33 @@ P: A positive E°cell shows only that a reaction is feasible under standard cond
 NUM2@3: E°(Cu²⁺/Cu) = +0.34 V and E°(Mg²⁺/Mg) = −2.37 V. Calculate the EMF of a standard cell made from these two half-cells. | 2.71 | 0.01 | V | The copper electrode is the more positive one. EMF = E°(positive) − E°(negative) = 0.34 − (−2.37) = 2.71 V.
 M3@3: E°(Fe³⁺/Fe²⁺) = +0.77 V, E°(I₂/I⁻) = +0.54 V and E°(Br₂/Br⁻) = +1.07 V. Which prediction is correct for standard conditions? | Fe³⁺ oxidises iodide ions but does not oxidise bromide ions | Fe³⁺ oxidises bromide ions but does not oxidise iodide ions | Fe³⁺ oxidises both iodide ions and bromide ions | Fe³⁺ oxidises neither iodide ions nor bromide ions | With iodide, E°cell = 0.77 − 0.54 = +0.23 V, which is feasible. With bromide, E°cell = 0.77 − 1.07 = −0.30 V, which is not feasible.
 K: **E°cell** = E°(positive electrode) − E°(negative electrode); a reaction is predicted to be feasible when this is positive, and the E° values are never multiplied by the equation's coefficients.
+H: Concentration and electrode potential @4
+P: Every half-cell is an equilibrium, such as Zn²⁺(aq) + 2e⁻ ⇌ Zn(s). If the concentration of Zn²⁺ is raised above 1.00 mol dm⁻³, the equilibrium shifts to the right, taking up electrons, so the electrode releases fewer electrons and its potential becomes more positive. Lowering the ion concentration shifts the equilibrium to the left and makes the potential more negative.
+- More of the oxidised form (on the left of the half-equation): E becomes more positive
+- More of the reduced form (on the right): E becomes more negative
+- Example: a Cu²⁺/Cu half-cell with 0.010 mol dm⁻³ Cu²⁺ has a potential a little below +0.34 V
+M1@4: The concentration of Ag⁺ in an Ag⁺/Ag half-cell is lowered from 1.00 to 0.10 mol dm⁻³. What happens to its electrode potential? | It becomes less positive | It becomes more positive | It stays at +0.80 V | It becomes 0 V | With less Ag⁺, the equilibrium Ag⁺ + e⁻ ⇌ Ag shifts left, so the electrode gives up electrons more readily and its potential falls below +0.80 V.
+K: An electrode potential depends on concentration: increasing the oxidised species shifts the half-cell equilibrium to the right and makes E more positive, while lowering it makes E more negative.
+H: Limits of predictions from E° @4
+P: A positive E°cell says a reaction is feasible under standard conditions, but two things can make the prediction fail. The first is **kinetics**. E° values say nothing about the rate, and a reaction with a high activation energy may be too slow to see. Aluminium should react with water, but a thin oxide layer stops it, and hydrogen and oxygen do not react at room temperature without a catalyst or a spark.
+P: The second is **concentration**. Real solutions are seldom 1.00 mol dm⁻³, and the conditions may be at other temperatures or pressures. When two E° values are close, a change in concentration can reverse the predicted direction. E° for MnO₂/Mn²⁺ is +1.23 V and for Cl₂/Cl⁻ is +1.36 V, so manganese(IV) oxide should not oxidise chloride, yet it does oxidise concentrated hydrochloric acid to chlorine, because the high concentrations shift both potentials.
+- Predictions are most reliable when E°cell is large, roughly above 0.3 V
+- A feasible reaction may still be kinetically inhibited
+- Non-standard concentrations or temperature can alter which way a reaction goes
+!: "A positive E°cell means the reaction will happen quickly." E°cell shows only whether the reaction is feasible; its rate depends on the activation energy.
+MS1@4: Why might a reaction with a positive E°cell not be observed? | Its activation energy is so high that it is very slow ; The concentrations are far from 1.00 mol dm⁻³ | The E° values must be multiplied by the coefficients first ; The standard hydrogen electrode is not 0 V | A large activation energy can make a feasible reaction too slow to see, and non-standard concentrations change the potentials. E° values are never multiplied by coefficients, and the hydrogen electrode is 0 V by definition.
+K: E° predictions can fail because of **kinetics** (a feasible reaction may be very slow) and because real **concentrations** and conditions differ from standard, which can reverse a reaction when two E° values are close.
+H: Building cells and measuring Ecell @5
+P: To build a cell from two metal half-cells, clean each metal strip with emery paper and stand it in a 1.00 mol dm⁻³ solution of its own ions. Join the solutions with a **salt bridge**, a strip of filter paper soaked in saturated potassium nitrate solution, and connect the metals through a high-resistance voltmeter, so almost no current flows and the reading is the EMF. Keep the temperature at 298 K and record the reading once it is steady.
+P: How a half-cell is made depends on what the redox pair contains:
+- **A metal and its ions**: the metal itself is the electrode, dipped in its ion solution, as in Cu²⁺/Cu
+- **A non-metal gas and its ions**: an inert **platinum** electrode sits in the ion solution with the gas bubbled over it at 100 kPa, as in the hydrogen electrode
+- **Two ions of the same element in different oxidation states**: a platinum electrode dips into a solution containing both ions at 1.00 mol dm⁻³ each, as in Fe³⁺/Fe²⁺
+P: Platinum is used because it conducts electrons to and from the ions but does not take part in the reaction itself.
+D: chem-she
+!: "A salt bridge carries electrons between the beakers." Electrons flow through the wire; the salt bridge lets ions move to keep each solution electrically neutral.
+M1@5: How is a half-cell for the Fe³⁺/Fe²⁺ couple set up? | Platinum dipping into a solution of both ions | An iron rod dipping into Fe³⁺ solution only | An iron rod dipping into Fe²⁺ solution only | Platinum with hydrogen gas bubbled over it | Neither ion is a solid, so an inert platinum electrode transfers electrons between Fe³⁺ and Fe²⁺ in one solution. An iron rod would set up the Fe²⁺/Fe or Fe³⁺/Fe couple instead.
+K: Measure Ecell with a **high-resistance voltmeter** and a potassium nitrate **salt bridge**; a metal acts as its own electrode, while gases and pairs of ions of one element use an inert **platinum** electrode.
 EXAM3#chemistry-u21-94-e1@1: Give the half-equation, written in the IUPAC convention, for the Fe³⁺/Fe²⁺ electrode, and state what a single vertical line and a double vertical line show in a cell diagram. | 3 | Fe³⁺(aq) + e⁻ ⇌ Fe²⁺(aq), written as a reduction with the electron on the left. A single vertical line shows a phase boundary, and a double vertical line shows the salt bridge. | Fe³⁺(aq) + e⁻ ⇌ Fe²⁺(aq), written as a reduction ; Single vertical line is a phase boundary ; Double vertical line is the salt bridge | Writing the electron on the right-hand side ; Saying the double line is a wire ; Giving the single line as the salt bridge |  | The convention is oxidised form plus electrons on the left. One mark is for the half-equation and one for each line, and the lines are often swapped.
 EXAM4#chemistry-u21-94-e2@2: Describe how the standard electrode potential of the Cu²⁺/Cu couple is measured, including the conditions used. | 4 | A copper electrode is dipped into 1.00 mol dm⁻³ Cu²⁺(aq) to make the copper half-cell. This is connected to the standard hydrogen electrode, a platinum electrode in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa bubbled over it. The two are joined by a salt bridge, and a high-resistance voltmeter is connected in the circuit. At 298 K the voltmeter reading is the E° of Cu²⁺/Cu, because the hydrogen electrode is defined as 0 V. | Copper half-cell: copper in 1.00 mol dm⁻³ Cu²⁺(aq) ; Hydrogen electrode: platinum in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa ; Salt bridge joins the half-cells, with a high-resistance voltmeter ; At 298 K the reading is E° (as the hydrogen electrode is 0 V) | Leaving out the concentration of the solutions ; Omitting the salt bridge ; Giving a temperature of 273 K or a pressure of 1 kPa |  | Each mark is a separate piece of the set-up. Give the concentration, the gas pressure and the temperature, because the standard conditions are what make the value E°.
 EXAM3#chemistry-u21-94-e3@3: Predict, using the data below, whether Ag⁺(aq) can oxidise Fe²⁺(aq) under standard conditions, and calculate the EMF. E°(Ag⁺/Ag) = +0.80 V and E°(Fe³⁺/Fe²⁺) = +0.77 V. | 3 | The Ag⁺/Ag couple is the more positive, so Ag⁺ is reduced to Ag and Fe²⁺ is oxidised to Fe³⁺. E°cell = 0.80 − 0.77 = +0.03 V. This is positive, so the reaction Ag⁺ + Fe²⁺ → Ag + Fe³⁺ is feasible, although the EMF is small. | Ag⁺/Ag is more positive, so Ag⁺ is reduced and Fe²⁺ is oxidised ; E°cell = 0.80 − 0.77 = +0.03 V ; Positive EMF, so the reaction is feasible (Ag⁺ + Fe²⁺ → Ag + Fe³⁺) | Subtracting the other way and getting −0.03 V ; Doubling E° of silver ; Concluding the reaction cannot happen because the value is small |  | Take the more positive couple minus the less positive one. A positive answer, even a small one, means the reaction is feasible, although feasibility says nothing about the rate.
@@ -13709,6 +13864,8 @@ T: Standard electrode potential | The electrode potential measured at 298 K, wit
 T: Electrochemical series | A list of half-equations arranged in order of their standard electrode potentials
 T: EMF | The voltage of a cell when no current is drawn, equal to the E° of the positive electrode minus the E° of the negative one
 T: Oxidising agent | A species that accepts electrons and is itself reduced
+T: Kinetic inhibition | When a reaction predicted to be feasible is too slow to observe, because of a high activation energy
+T: Platinum electrode | An inert electrode used where the redox couple has no solid metal
 Q: How is a half-equation written in the IUPAC convention? | As a reduction, with the oxidised form and the electrons on the left.
 Q: What do a single and a double vertical line show in a cell diagram? | A single line shows a phase boundary and a double line shows the salt bridge.
 Q: What is the potential of the standard hydrogen electrode? | 0 V, by definition.
@@ -13717,12 +13874,18 @@ Q: Why does the electrode potential depend on concentration? | The half-equation
 Q: What does a very positive E° tell you? | The oxidised form is easily reduced, so it is a strong oxidising agent.
 Q: How do you calculate the EMF of a cell? | E°(positive electrode) − E°(negative electrode).
 Q: What does a positive E°cell tell you about a reaction? | The reaction is feasible under standard conditions, though it may be slow.
+Q: How does raising the concentration of Cu²⁺ change the Cu²⁺/Cu electrode potential? | It becomes more positive.
+Q: Give two reasons why an E° prediction may not match what is seen. | The reaction may be too slow (kinetics), and the concentrations may not be standard.
+Q: Why is a platinum electrode used for the Fe³⁺/Fe²⁺ half-cell? | Neither ion is a solid metal, so an inert conductor is needed.
 SUM: A half-equation is written as a reduction with electrons on the left, and a cell diagram puts the negative electrode on the left.
 SUM: Electrode potentials are measured against the standard hydrogen electrode, which is defined as 0 V.
 SUM: Standard conditions are 298 K, 100 kPa for gases and 1.00 mol dm⁻³ for ions, and changing them changes the potential.
 SUM: An electrochemical series lists E° values, with strong oxidising agents at the positive end and strong reducing agents at the negative end.
 SUM: EMF = E°(positive) − E°(negative), and the E° values are not multiplied by the coefficients in the equation.
 SUM: A positive E°cell predicts that a reaction is feasible, but it says nothing about the rate.
+SUM: Raising the concentration of the oxidised species makes an electrode potential more positive.
+SUM: E° predictions are limited by kinetics and by non-standard concentrations, which can reverse close reactions.
+SUM: Cells are built with a salt bridge and high-resistance voltmeter, using platinum electrodes for gases and for ions of one element.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.1.11.1 "Electrode potentials and cells" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 17.2 "Galvanic Cells" and section 17.3 "Electrode and Cell Potentials" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials
 
@@ -14223,13 +14386,15 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.2.1.1 "Classificati
 SRC: OpenStax, Chemistry 2e, section 6.5 "Periodic Variations in Element Properties" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties
 
 ## Group 2 and its compounds
-TIER: Expert-reviewed
+TIER: AI-checked
 S: The Group 2 metals, from magnesium down to barium, each lose two outer s electrons to form 2+ ions. How easily they do this changes down the group, and it shapes their reactions with water as well as the solubility of their hydroxides and sulfates. These patterns have practical uses, from antacid medicines and soil treatment to cleaning flue gases and X-ray scans, and one of the compounds gives a laboratory test for sulfate ions.
 LV: A level · AS and A level
 O: Explain how the size of the atoms, the first ionisation energy and the melting point change down Group 2
 O: Describe the reactions of the Group 2 metals with water, and how magnesium is used to make titanium
 O: Describe how the solubilities of the hydroxides and sulfates change, and the uses of Mg(OH)₂, Ca(OH)₂, CaO, CaCO₃ and BaSO₄
 O: Carry out and explain the sulfate test with acidified barium chloride solution
+O: Describe the reactions of Group 2 metals with oxygen and dilute acids, why Group 1 and 2 metal oxides and hydroxides act as bases, and the pH of their solutions
+O: Explain the use of magnesium oxide and carbonates as antacids, and of calcium carbonate in toothpaste
 REQ: aqa-a-level-chemistry:3.2.2.a @1,2,3
 REQ: aqa-a-level-chemistry:3.2.2.b @3
 REQ: aqa-a-level-chemistry:3.2.2.c @3
@@ -14239,6 +14404,11 @@ REQ: aqa-a-level-chemistry:3.2.2.f @3
 REQ: aqa-a-level-chemistry:3.2.2.g @4
 REQ: aqa-a-level-chemistry:3.2.2.h @3
 REQ: aqa-a-level-chemistry:3.2.2.i @4
+REQ: ccea-a-level-chemistry:3.3.23 @5
+REQ: eduqas-a-level-chemistry:c1.6.16 @5
+REQ: ocr-a-level-chemistry-a-h032-h432-2:3.1.2.10 @5
+REQ: ccea-a-level-chemistry:2.11.6 @6
+REQ: ccea-a-level-chemistry:5.11.2 @6
 H: Trends down Group 2 @1
 HOOK: A strip of magnesium sits safely in a tin on the laboratory shelf, but barium has to be stored under oil. Both lose two electrons to form a 2+ ion, so what changes as you go down the group to make barium so much more reactive?
 P: The Group 2 elements are in the s block: each atom has two electrons in its outer s sub-shell (magnesium 3s², calcium 4s², strontium 5s², barium 6s²). Going down, each element has one more full electron shell than the one above it, so the **atomic radius** increases from magnesium to barium.
@@ -14289,6 +14459,25 @@ X: A white precipitate forms when barium chloride is added to a solution, but it
 !: "Sulfuric acid is a good choice for acidifying the sample because it is a strong acid." It supplies sulfate ions, which would form barium sulfate with the reagent and give a false positive result for any sample.
 M2@4: Why is the sample acidified before barium chloride solution is added? | To remove carbonate ions, which would otherwise form a white barium carbonate precipitate | To make barium sulfate more soluble so that the precipitate forms faster | To add extra sulfate ions so that the precipitate is easier to see | To stop barium chloride reacting with the chloride ions in the sample | Carbonate ions would give a white precipitate with barium ions that mimics sulfate. The acid destroys them first, while barium sulfate remains insoluble. The acid does not supply sulfate, and chloride does not react with barium chloride.
 K: Add dilute HCl or HNO₃ first to remove carbonate, then barium chloride: a white precipitate of insoluble BaSO₄ shows sulfate; sulfuric acid is never used because it would give a false positive.
+H: Oxygen, water and acids @5
+P: The Group 2 metals burn in oxygen to give white ionic oxides, 2M(s) + O₂(g) → 2MO(s). Magnesium burns with a dazzling white flame. Group 1 metals form oxides too, such as 4Li + O₂ → 2Li₂O.
+P: Every Group 1 and Group 2 metal oxide and hydroxide is **basic**: the oxide ion, O²⁻, and the hydroxide ion, OH⁻, accept protons. The oxides react with water to make hydroxides, such as CaO(s) + H₂O(l) → Ca(OH)₂(s), and the solution is alkaline. The pH depends on how much hydroxide dissolves, so alkalinity rises down Group 2:
+- MgO with water: about pH 9 to 10, because Mg(OH)₂ is only sparingly soluble
+- CaO with water: about pH 12
+- SrO and BaO with water: about pH 13, as their hydroxides are more soluble
+- Group 1 oxides dissolve fully and give about pH 14
+P: The metals react with dilute acids to give a salt and hydrogen, M + 2HCl → MCl₂ + H₂, and the oxides and hydroxides neutralise acids, as in MgO + 2HCl → MgCl₂ + H₂O. In the lab you can burn a weighed piece of magnesium in a crucible and weigh the oxide formed, or add a weighed strip to excess acid and collect the hydrogen in a gas syringe. Each mole of a Group 2 metal gives one mole of hydrogen, 24.0 dm³ at room temperature and pressure.
+!: "BaO gives a lower pH than MgO because barium is less reactive." Barium is more reactive, and Ba(OH)₂ is more soluble, so it gives more OH⁻ ions and a higher pH.
+NUM2@5: 0.060 g of magnesium (Ar 24.3) reacts with excess hydrochloric acid. Calculate the volume of hydrogen formed, in cm³, at room temperature and pressure (24000 cm³ per mole). | 59.3 | 0.5 | cm³ | Moles of Mg = 0.060 ÷ 24.3 = 0.002469 mol. Each mole of Mg gives one mole of H₂, so the volume is 0.002469 × 24000 = 59.3 cm³.
+K: Group 1 and 2 oxides and hydroxides are **basic**; Group 2 oxides react with water to give alkaline solutions whose pH rises down the group as the hydroxides get more soluble, and the metals give hydrogen with dilute acids.
+H: Antacids and toothpaste @6
+P: The stomach makes hydrochloric acid, and too much of it causes indigestion. **Antacids** are bases that neutralise the excess. Magnesium oxide and carbonates such as calcium carbonate and magnesium carbonate are common, alongside hydroxides:
+- MgO + 2HCl → MgCl₂ + H₂O
+- CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂
+P: These compounds are insoluble or only sparingly soluble, so they neutralise acid without making the stomach strongly alkaline. Carbonates also release carbon dioxide, which can cause wind. **Calcium carbonate** is also used in toothpaste: it is a mild abrasive that scrubs plaque from teeth, and as a base it neutralises the acids made by bacteria in the mouth.
+D: chem-group2-solubility
+M1@6: Why can calcium carbonate cause wind when it is taken as an antacid? | It reacts with stomach acid to give carbon dioxide | It reacts with water to give hydrogen | It is too soluble and makes the stomach alkaline | It decomposes at body temperature to give oxygen | CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂, and the carbon dioxide gas causes wind. Calcium carbonate is insoluble and stable at body temperature.
+K: **Antacids** such as magnesium oxide and calcium carbonate neutralise excess stomach acid, and **calcium carbonate** in toothpaste acts as a mild abrasive and neutralises mouth acids.
 EXAM3#chemistry-u21-99-e1@1: Explain why the first ionisation energy decreases down Group 2 from magnesium to barium. | 3 | The atoms get larger because each element has an extra electron shell, so the outer electrons are further from the nucleus. There is also more shielding from the inner shells, which outweighs the increased nuclear charge, so the attraction is weaker and less energy is needed to remove the outer electron. | Atomic radius increases (extra shell), so outer electron is further from the nucleus ; More shielding by inner shells (outweighs the increased nuclear charge) ; → Weaker attraction, so less energy needed to remove the outer electron | Saying the nuclear charge decreases ; Saying the atoms lose electron shells ; Describing bonds between atoms breaking |  | Give the distance, then the shielding, then link them to a weaker attraction and a lower energy. The extra protons must be mentioned as outweighed, not ignored.
 EXAM3#chemistry-u21-99-e2@4: Explain why a solution is acidified before barium chloride is added in the test for sulfate ions. | 3 | Barium ions react with sulfate ions to form a white precipitate of insoluble barium sulfate. Carbonate ions would also form a white precipitate, barium carbonate, which could be mistaken for sulfate. The acid, dilute hydrochloric acid and not sulfuric acid, reacts with carbonate ions and removes them, so a white precipitate shows that sulfate is present. | Barium ions form a white precipitate of barium sulfate (insoluble) ; Carbonate ions would also give a white precipitate (barium carbonate), a false positive ; → Acid (not sulfuric) removes the carbonate ions, so only sulfate gives the precipitate | Saying the acid dissolves barium sulfate ; Using sulfuric acid to acidify the sample ; Saying the acid makes barium chloride react faster |  | The precipitate is barium sulfate, the problem is carbonate, and the acid is the solution. The last mark is for linking the acid's removal of carbonate to a reliable result.
 EXAM3#chemistry-u21-99-e3@3: Explain why barium sulfate can be swallowed in a barium meal, even though soluble barium compounds are poisonous. | 3 | Barium sulfate is insoluble in water, so it does not dissolve in the digestive fluids. Barium ions are therefore not released and absorbed into the body, so it passes through harmlessly. Barium atoms absorb X-rays strongly, so the gut shows up clearly on the scan. | Barium sulfate is insoluble in water or digestive fluids ; No barium ions released or absorbed, so it is not toxic ; → Barium absorbs X-rays, so the gut is visible on the scan | Saying barium sulfate is soluble and harmless ; Saying barium is not toxic ; Giving the sulfate test as the reason |  | Link the insolubility to the safety, and then give the reason the compound is useful. Without the X-ray point you have explained only why it is safe, not why it is used.
@@ -14303,6 +14492,8 @@ T: Flue gas | The waste gas from a furnace or power station, which can contain s
 T: Precipitate | An insoluble solid that forms when two solutions are mixed
 T: Barium meal | A suspension of barium sulfate swallowed so that the gut shows up on an X-ray
 T: Delocalised electrons | Outer electrons in a metal that move freely through the lattice of ions
+T: Basic oxide | A metal oxide that reacts with acids to form a salt and water
+T: Antacid | A base taken to neutralise excess acid in the stomach
 Q: Why does first ionisation energy fall down Group 2? | The outer electrons are further from the nucleus and more shielded, which outweighs the extra protons.
 Q: Write the equation for magnesium reacting with steam. | Mg(s) + H₂O(g) → MgO(s) + H₂(g).
 Q: How is titanium made from TiCl₄? | By heating it with magnesium under argon: TiCl₄ + 2Mg → Ti + 2MgCl₂.
@@ -14311,12 +14502,16 @@ Q: Why is Mg(OH)₂ suitable as an antacid? | It neutralises stomach acid and is
 Q: How do CaO and CaCO₃ clean flue gases? | They are bases that react with acidic SO₂ to make calcium sulfite: CaO + SO₂ → CaSO₃.
 Q: How does the solubility of the sulfates change down Group 2? | It decreases, from soluble MgSO₄ to insoluble BaSO₄.
 Q: Why is the sample acidified in the sulfate test? | To remove carbonate ions, which would otherwise give a white precipitate of barium carbonate.
+Q: How does the pH of the solution change down Group 2 when the oxides are added to water? | It increases, because the hydroxides become more soluble.
+Q: Why is calcium carbonate added to toothpaste? | It is a mild abrasive and neutralises acids in the mouth.
 SUM: Down Group 2 the atoms get larger, first ionisation energy falls and melting point generally falls, because the outer electrons are further away and more shielded.
 SUM: Reactivity with water increases down the group: magnesium reacts slowly with cold water and burns in steam to give MgO, and calcium to barium form M(OH)₂ and hydrogen.
 SUM: Magnesium reduces TiCl₄ to titanium under argon: TiCl₄ + 2Mg → Ti + 2MgCl₂.
 SUM: Hydroxides become more soluble down the group; sparingly soluble Mg(OH)₂ is an antacid and Ca(OH)₂ treats acidic soil, while CaO or CaCO₃ remove SO₂ from flue gases.
 SUM: Sulfates become less soluble down the group, and insoluble BaSO₄ is safe to swallow in a barium meal because barium absorbs X-rays.
 SUM: Acidified barium chloride gives a white BaSO₄ precipitate with sulfate; the acid removes carbonate and must not be sulfuric acid.
+SUM: Group 1 and 2 oxides and hydroxides are basic, and Group 2 oxides give more alkaline solutions down the group.
+SUM: Magnesium oxide and carbonates are antacids, and calcium carbonate is used in toothpaste.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.2.2 "Group 2, the alkaline earth metals" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 18.2 "Occurrence and Preparation of the Representative Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals
 
@@ -16833,13 +17028,16 @@ SRC: CCEA, GCE Chemistry specification, unit A2 2, section 5.11 statement 5 | st
 SRC: Wikipedia, "Neonatal conjunctivitis" | secondary | 2026-12-16 | https://en.wikipedia.org/wiki/Neonatal_conjunctivitis
 
 ## Halogenoalkanes and the ozone layer
-TIER: Expert-reviewed
+TIER: AI-checked
 S: A halogenoalkane is an alkane in which a halogen atom has taken the place of a hydrogen atom, and its carbon–halogen bond is polar. The slightly positive carbon attracts nucleophiles, which swap places with the halogen in substitution reactions, while a strong base can instead strip out hydrogen halide to leave an alkene. How fast these reactions go depends on how strong the carbon–halogen bond is. The same kind of bond in chlorofluorocarbons (CFCs) breaks in sunlight high in the atmosphere and starts a radical chain that destroys ozone, which is why the world agreed to ban them.
 LV: A level · AS and A level
 O: Explain why the carbon–halogen bond is polar and outline the mechanisms by which hydroxide, cyanide and ammonia substitute halogenoalkanes
 O: Explain how the strength of the carbon–halogen bond affects how fast substitution happens
 O: Outline elimination from a halogenoalkane and explain the dual role of hydroxide as a nucleophile and as a base
 O: Use equations to explain how chlorine atoms from CFCs break down ozone, and why research evidence led to a ban
+O: Link the rate equations for the hydrolysis of primary and tertiary halogenoalkanes to the SN2 and SN1 mechanisms
+O: Compare rates of hydrolysis by experiment with aqueous silver nitrate in ethanol, and identify the halogen from the precipitate
+O: Describe the uses of halogenoalkanes as solvents, anaesthetics and refrigerants, and why their use is tightly regulated
 REQ: aqa-a-level-chemistry:3.3.3.1.a @1
 REQ: aqa-a-level-chemistry:3.3.3.1.b @1,2
 REQ: aqa-a-level-chemistry:3.3.3.2.a @3
@@ -16849,6 +17047,11 @@ REQ: aqa-a-level-chemistry:3.3.3.3.b @4
 REQ: aqa-a-level-chemistry:3.3.3.3.c @4
 REQ: aqa-a-level-chemistry:3.3.3.3.d @4
 REQ: aqa-a-level-chemistry:3.3.3.3.e @4
+REQ: ccea-a-level-chemistry:4.3.10 @5
+REQ: cambridge-cambridge-a-level-chemistry-9701:15.1.8.i @5,6
+REQ: pearson-a-level-chemistry-9ch0:topic-6d.4 @6
+REQ: pearson-a-level-chemistry-as-8ch0:topic-6d.4 @6
+REQ: eduqas-a-level-chemistry:c3.3.8 @7
 H: Polar bonds, nucleophiles and substitution @1
 HOOK: Methane will sit unchanged in a bottle of alkali, yet bromomethane can be turned into methanol just by warming it with aqueous sodium hydroxide. Before you read on, think: what has swapping one hydrogen for one bromine atom done to the carbon it is attached to?
 P: A **halogenoalkane** is an alkane in which one or more hydrogen atoms have been swapped for halogen atoms, as in chloroethane, CH₃CH₂Cl, and 2-bromopropane, CH₃CHBrCH₃. The halogen is the functional group, and it is the part of the molecule that reacts.
@@ -16919,6 +17122,34 @@ MS1@4: Which statements about CFCs and ozone are correct? | UV in the stratosphe
 SA2@4: Explain why a chlorine radical is described as a catalyst in the breakdown of ozone. | The chlorine radical is used up in the first step, Cl• + O₃ → ClO• + O₂, and made again in the second, ClO• + O₃ → 2O₂ + Cl•. It is unchanged overall, so one chlorine atom can destroy many ozone molecules. | Cl• is used in step 1 (reacting with O₃) ; Cl• is regenerated in step 2 ; Unchanged overall, so it speeds up ozone breakdown and destroys many molecules
 M3@4: Which best explains why CFCs were banned worldwide? | Independent research groups produced consistent evidence linking CFCs to ozone loss | A single laboratory showed that CFCs were toxic to people at low doses | Chemists proved that CFCs were the main cause of global warming | Governments wanted to stop the use of refrigerators altogether | The ban followed agreement between measurements and laboratory studies from different groups, which gave governments strong evidence. CFCs were non-toxic, they are not the main cause of warming, and refrigeration continued with chlorine-free replacements.
 K: UV breaks C–Cl bonds in CFCs to give **chlorine radicals**, which catalyse ozone breakdown (Cl• + O₃ → ClO• + O₂, then ClO• + O₃ → 2O₂ + Cl•); consistent evidence from many research groups led to the ban, and chlorine-free replacements.
+H: SN1 and SN2 @5
+P: Hydroxide ions substitute halogenoalkanes by two different mechanisms, and the rate equation shows which one is used. For the primary halogenoalkane bromoethane, rate = k[CH₃CH₂Br][OH⁻]. Both species appear, so both are in the rate-determining step: the hydroxide ion attacks the δ+ carbon from the side opposite the bromine while the C–Br bond breaks, in one step. This is **SN2**: substitution, nucleophilic, with two species in the slow step.
+P: For the tertiary halogenoalkane 2-bromo-2-methylpropane, rate = k[(CH₃)₃CBr]. Hydroxide does not appear, so it is not in the slow step. The mechanism has two steps:
+- Slow: the C–Br bond breaks heterolytically, giving a **carbocation**, (CH₃)₃C⁺, and Br⁻
+- Fast: OH⁻ attacks the carbocation to give 2-methylpropan-2-ol
+P: This is **SN1**, with one species in the slow step. Tertiary halogenoalkanes use it because the three alkyl groups push electrons towards the positive carbon and stabilise the carbocation, and they crowd the carbon so a nucleophile cannot easily reach it from behind. Secondary halogenoalkanes can react by either route.
+D: chem-sn2-mechanism
+M1@5: The hydrolysis of a halogenoalkane has the rate equation rate = k[RBr]. Which statement is correct? | It goes by SN1 through a carbocation | It goes by SN2 in one step | Hydroxide is in the rate-determining step | The halogenoalkane is most likely primary | Only RBr is in the rate equation, so the slow step is the C–Br bond breaking alone to form a carbocation, the SN1 route. This is typical of tertiary halogenoalkanes.
+K: **SN2** (primary): rate = k[RX][OH⁻], one step; **SN1** (tertiary): rate = k[RX], with a slow step forming a stabilised **carbocation**, then fast attack by OH⁻.
+H: Comparing rates with silver nitrate @6
+P: Halogenoalkanes do not mix with water, so they are dissolved in **ethanol**, which acts as a shared solvent. Warm equal amounts of each halogenoalkane in ethanol in a water bath at about 50 °C, then add the same volume of warm aqueous **silver nitrate** to each and start a timer. Water acts as the nucleophile, releasing halide ions, which form a silver halide precipitate. The faster the hydrolysis, the sooner the precipitate appears.
+- R–X + H₂O → R–OH + H⁺ + X⁻, then Ag⁺(aq) + X⁻(aq) → AgX(s)
+- Precipitate colour identifies the halogen: AgCl white, AgBr cream, AgI yellow; bromoethane gives a cream precipitate
+- Chloro-, bromo- and iodoalkanes: iodo fastest, chloro slowest, following the C–X bond enthalpy
+- Primary, secondary and tertiary (same halogen): tertiary fastest, primary slowest, because tertiary reacts by SN1 through a stable carbocation
+P: The silver halide can be confirmed with ammonia: silver chloride dissolves in dilute ammonia, silver bromide only in concentrated ammonia, and silver iodide in neither.
+!: "Iodoalkanes react fastest because iodine is the most electronegative halogen." Iodine is the least electronegative; the C–I bond is the weakest, so it breaks most easily.
+MS1@6: In a silver nitrate test at 50 °C, which halogenoalkanes give a precipitate fastest? | 2-iodo-2-methylpropane (tertiary iodo) ; 1-iodobutane rather than 1-chlorobutane | 1-chlorobutane rather than 1-bromobutane ; 1-bromobutane rather than 2-bromo-2-methylpropane | The weakest C–X bond, C–I, breaks fastest, and tertiary halogenoalkanes react faster than primary by SN1. A chloroalkane reacts more slowly than a bromoalkane, and a primary bromoalkane more slowly than a tertiary one.
+K: Aqueous **silver nitrate** in ethanol compares hydrolysis rates by timing the precipitate (white AgCl, cream AgBr, yellow AgI): iodo > bromo > chloro and tertiary > secondary > primary.
+H: Uses and regulation of halogenoalkanes @7
+P: Halogenoalkanes are volatile, unreactive and often non-flammable, and they dissolve non-polar substances well, so they have many uses:
+- **Solvents**: dichloromethane strips paint and has been used to decaffeinate coffee; tetrachloromethane was once used in dry cleaning
+- **Anaesthetics**: halothane, CF₃CHBrCl, and newer fluorinated compounds such as sevoflurane are breathed in during surgery
+- **Refrigerants**: CFCs were used in fridges and aerosols, then replaced by HCFCs and now by HFCs such as CH₂FCF₃
+P: Their use is now tightly controlled. Some are **toxic**: tetrachloromethane damages the liver, and dichloromethane is harmful to breathe. CFCs release chlorine radicals that destroy stratospheric ozone, so the Montreal Protocol banned them. HFCs do not harm ozone but are powerful greenhouse gases, so they are being phased down under the 2016 Kigali Amendment.
+!: "HFCs are completely harmless replacements for CFCs." They contain no chlorine, so they spare ozone, but they still trap heat as greenhouse gases.
+M1@7: Why are HFCs now being phased down, even though they do not damage the ozone layer? | They are powerful greenhouse gases | They release chlorine radicals in the stratosphere | They are highly flammable | They are too reactive to store | HFCs contain no C–Cl bonds, so they do not release chlorine radicals, but they absorb infrared radiation strongly and so add to global warming.
+K: Halogenoalkanes are used as **solvents**, **anaesthetics** and **refrigerants**, but their use is regulated because some are toxic, CFCs destroy ozone and HFCs are greenhouse gases.
 EXAM3#chemistry-u21-113-e1@1: Outline the mechanism for the reaction of bromoethane with aqueous potassium hydroxide. | 3 | The hydroxide ion is a nucleophile: a lone pair on its oxygen is donated to the δ⁺ carbon of the C–Br bond (curly arrow from the lone pair to the carbon). The C–Br bond breaks as the new bond forms, the bonding pair moving to the bromine, which leaves as a bromide ion (curly arrow from the bond to the Br). Ethanol, CH₃CH₂OH, is formed, so the overall change is nucleophilic substitution. | Hydroxide is a nucleophile and donates a lone pair from oxygen to the δ⁺ carbon ; The C–Br bond breaks, the bonding pair going to bromine, which leaves as a bromide ion ; Ethanol is formed, so the overall change is nucleophilic substitution | Drawing the curly arrow from the hydrogen of OH⁻ instead of from the lone pair on oxygen ; Saying that the hydroxide ion attacks the bromine atom ; Giving ethene as the product and calling the reaction elimination |  | Three marks: the nucleophile donating its lone pair to the δ⁺ carbon, the breaking of C–Br with the pair moving to bromine, and the product with the type of reaction. A curly arrow must start at a lone pair or a bond and end at an atom or a bond.
 EXAM2#chemistry-u21-113-e2@2: Explain why 1-iodopropane reacts faster than 1-chloropropane with aqueous hydroxide ions. | 2 | The C–I bond has a lower bond enthalpy than the C–Cl bond, so it is weaker. Less energy is needed to break C–I, so 1-iodopropane reacts faster, even though C–Cl is the more polar bond. | C–I has a lower bond enthalpy than C–Cl (it is weaker) ; → Less energy is needed to break C–I, so it reacts faster | Saying that C–I is more polar than C–Cl ; Saying that iodine is a better nucleophile ; Stating that iodoalkanes react faster without giving a reason |  | One mark for the bond enthalpy comparison and one for the link to the rate. Polarity is a trap: C–Cl is the more polar bond, but the energy needed to break the bond decides how fast substitution happens.
 EXAM4#chemistry-u21-113-e3@4: Explain how chlorine atoms formed from CFCs destroy ozone in the stratosphere. Include equations in your answer. | 4 | Ultraviolet radiation breaks a C–Cl bond in a CFC, forming chlorine radicals, Cl•. A chlorine radical reacts with ozone: Cl• + O₃ → ClO• + O₂. The ClO• then reacts with a second ozone molecule: ClO• + O₃ → 2O₂ + Cl•. The chlorine radical is regenerated, so it acts as a catalyst and one chlorine atom can destroy many ozone molecules. | UV breaks the C–Cl bond in a CFC to form chlorine radicals, Cl• ; Cl• + O₃ → ClO• + O₂ ; ClO• + O₃ → 2O₂ + Cl• ; → Cl• is regenerated, so it is a catalyst and destroys many ozone molecules | Writing Cl₂ or Cl⁻ as the species that attacks ozone ; Giving only the overall equation 2O₃ → 3O₂ instead of the two steps ; Saying that the chlorine atom is used up in the reaction |  | One mark for the source of the radicals, one for each propagation step, and a linking mark for regeneration, which is what makes chlorine a catalyst. Both equations must balance, with the radical dot on Cl• and ClO•.
@@ -16933,6 +17164,10 @@ T: Bond enthalpy | The energy needed to break one mole of a covalent bond in gas
 T: Radical | A species with an unpaired electron, such as Cl•
 T: Homolytic fission | Breaking of a covalent bond so that each atom takes one electron from the shared pair
 T: CFC | A compound containing only carbon, chlorine and fluorine, once used as a refrigerant and propellant
+T: SN1 | Nucleophilic substitution with one species in the rate-determining step, through a carbocation
+T: SN2 | Nucleophilic substitution in one step, with two species in the rate-determining step
+T: Carbocation | An ion with a positively charged carbon atom
+T: Refrigerant | A volatile liquid used to carry heat away in a fridge or air conditioner
 Q: Why is the C–Br bond polar? | Bromine is more electronegative than carbon, so carbon is δ⁺ and bromine is δ⁻.
 Q: What is a nucleophile? | A species that donates a lone pair of electrons to an electron-deficient atom, such as the δ⁺ carbon of a halogenoalkane.
 Q: What does cyanide do to a carbon chain in substitution? | It replaces the halogen with CN, making a nitrile with one more carbon.
@@ -16941,12 +17176,18 @@ Q: What conditions favour elimination from a halogenoalkane? | Heating with hydr
 Q: What does hydroxide do as a base in elimination? | It accepts an H⁺ from a carbon next to the C–halogen carbon, so a C=C bond forms.
 Q: What are the two propagation steps of ozone breakdown by chlorine? | Cl• + O₃ → ClO• + O₂ and ClO• + O₃ → 2O₂ + Cl•.
 Q: Why were CFCs banned? | Consistent evidence from different research groups showed that chlorine radicals from CFCs were destroying stratospheric ozone.
+Q: What is the rate equation for the SN1 hydrolysis of 2-bromo-2-methylpropane? | rate = k[(CH₃)₃CBr].
+Q: What colour precipitate does a bromoalkane give with silver nitrate in ethanol? | Cream (silver bromide).
+Q: Give three uses of halogenoalkanes. | Solvents, anaesthetics and refrigerants.
 SUM: Halogens are more electronegative than carbon, so the C–X bond is polar and the carbon is δ⁺.
 SUM: Nucleophiles such as OH⁻, CN⁻ and NH₃ donate a lone pair to the δ⁺ carbon and replace the halogen.
 SUM: Weaker C–X bonds break more easily, so the order of reactivity is R–I > R–Br > R–Cl > R–F, regardless of polarity.
 SUM: With hot ethanolic hydroxide, a halogenoalkane loses HBr to form an alkene, and hydroxide acts as a base.
 SUM: UV breaks C–Cl bonds in CFCs, and the chlorine radicals catalyse the breakdown of ozone in two steps.
 SUM: Consistent evidence from independent research led to the ban on CFCs and to chlorine-free replacements.
+SUM: Primary halogenoalkanes react by SN2 (rate = k[RX][OH⁻]) and tertiary ones by SN1 through a carbocation (rate = k[RX]).
+SUM: Silver nitrate in ethanol compares hydrolysis rates and identifies the halogen from the colour of the precipitate.
+SUM: Halogenoalkanes are used as solvents, anaesthetics and refrigerants, but are regulated for toxicity and environmental harm.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.3 "Halogenoalkanes" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
@@ -18100,13 +18341,16 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.8 "Aldehydes and k
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Carboxylic acids and esters
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Carboxylic acids and esters are two linked families of organic compounds, and both contain a carbon atom joined to two oxygen atoms, one of them by a double bond. Acids such as the ethanoic acid in vinegar are only weakly acidic, yet they still react with carbonates, and an acid can be joined to an alcohol to make an ester, which often smells sweet. Esters are used as solvents, plasticisers, perfumes and flavourings, and natural fats and oils are esters as well. Splitting an ester with water, acid or alkali gives soap from fats, and a related reaction with methanol gives biodiesel.
 LV: A level · AS and A level
 O: Draw and name the structures of carboxylic acids and esters
 O: Explain why carboxylic acids are weak acids that still react with carbonates, and how an acid and an alcohol combine to make an ester
 O: Describe the uses of esters and the structure of vegetable oils and animal fats
 O: Describe how esters, fats and oils are hydrolysed, how soap is made, and how biodiesel is produced
+O: Explain how hydrogen bonding affects the boiling points and solubility of carboxylic acids, and compare their acidity with that of phenol
+O: Describe the reactions of carboxylic acids with bases, lithium tetrahydridoaluminate(III) and phosphorus(V) chloride
+O: Describe how vegetable oils are hardened into spreads by catalytic hydrogenation
 REQ: aqa-a-level-chemistry:3.3.9.1.a @1
 REQ: aqa-a-level-chemistry:3.3.9.1.b @2
 REQ: aqa-a-level-chemistry:3.3.9.1.c @3
@@ -18115,6 +18359,13 @@ REQ: aqa-a-level-chemistry:3.3.9.1.e @4
 REQ: aqa-a-level-chemistry:3.3.9.1.f @4
 REQ: aqa-a-level-chemistry:3.3.9.1.g @4
 REQ: aqa-a-level-chemistry:3.3.9.1.h @4
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.3.3 @5
+REQ: pearson-a-level-chemistry-9ch0:topic-17c.2 @5
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.3.1.12 @5
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.3.1.29 @5
+REQ: ccea-a-level-chemistry:4.8.8 @6
+REQ: pearson-a-level-chemistry-9ch0:topic-17c.4 @6
+REQ: ccea-a-level-chemistry:4.9.9 @7
 H: Structures of carboxylic acids and esters @1
 HOOK: Vinegar stings your nose with a sharp sourness, while a ripe banana smells sweet and fruity. Yet the acid in the vinegar and the compound behind the banana smell both contain the same pair of oxygen atoms on one carbon. What small change to that group could turn a sour acid into a sweet-smelling liquid?
 P: A **carboxylic acid** contains the **carboxyl group**, –COOH: one carbon atom with a double bond to an oxygen atom (C=O) and a single bond to an –OH group. The carboxyl carbon is always at the end of the chain and counts as carbon 1, so the name is the parent alkane with the ending **-oic acid**. CH₃COOH is ethanoic acid (two carbons) and CH₃CH₂CH₂COOH is butanoic acid (four carbons).
@@ -18184,6 +18435,38 @@ X: A triglyceride has three octadecanoate chains, (C₁₇H₃₅COO)₃C₃H₅
 M2@4: What is the other product when a vegetable oil is converted to biodiesel using methanol? | Propane-1,2,3-triol | Water, by hydrolysis of the ester | Methanoic acid, from the methanol | Propan-1-ol, from the methanol | Each triglyceride is an ester of propane-1,2,3-triol (glycerol). Methanol replaces the glycerol part, so glycerol is released alongside the three methyl esters. Water is not formed because this is not hydrolysis.
 NUM2@4: Calculate the moles of methanol needed to convert 0.40 mol of a triglyceride completely to methyl esters, in mol. | 1.2 | 0.01 | mol | Each triglyceride has three ester links and each takes one methanol, so the ratio is 1 : 3. The moles of methanol are 3 × 0.40 = 1.2 mol.
 K: **Biodiesel** is a blend of methyl esters formed from long-chain acids, made by reacting a vegetable oil with methanol and a catalyst, which also gives glycerol as a by-product.
+H: Hydrogen bonding in carboxylic acids @5
+P: The –COOH group has a polar O–H bond and a C=O oxygen with lone pairs, so carboxylic acid molecules form **hydrogen bonds** with each other. In the pure liquid, and in non-polar solvents, pairs of molecules join through two hydrogen bonds to form a **dimer**, which behaves like one particle twice the size.
+P: Separating the molecules needs a lot of energy, so boiling temperatures are high. Ethanoic acid (Mr 60) boils at 118 °C, well above propan-1-ol (Mr 60, 97 °C), whose molecules form only one hydrogen bond each way. The short-chain acids, methanoic to butanoic, mix with water in all proportions, because the –COOH group hydrogen bonds to water molecules. As the hydrocarbon chain grows, more of each molecule cannot hydrogen bond, so solubility falls; hexadecanoic acid is almost insoluble.
+- Boiling temperature: higher than alcohols of similar Mr, and rising with chain length as London forces increase
+- Solubility in water: high for short chains, falling as the chain gets longer
+!: "Ethanoic acid boils high because its molecules are heavy." Its Mr is the same as propan-1-ol's; the difference comes from the stronger hydrogen bonding between –COOH groups.
+M1@5: Why does ethanoic acid (Mr 60) boil at a higher temperature than propan-1-ol (Mr 60)? | Its molecules form more hydrogen bonds, pairing up as dimers | Its molecules have stronger covalent bonds inside them | Its molecules have much larger London forces | It is ionic, so it has strong electrostatic forces | Boiling separates whole molecules, so covalent bonds are not broken. The two compounds have similar London forces, but pairs of ethanoic acid molecules join by two hydrogen bonds, so more energy is needed.
+K: **Hydrogen bonding** between –COOH groups, often as **dimers**, gives carboxylic acids high boiling temperatures; short-chain acids dissolve in water by hydrogen bonding to it, but solubility falls as the chain lengthens.
+H: Carboxylic acids and phenol compared @5
+P: Phenol, C₆H₅OH, is also a weak acid: its O–H can release H⁺, and the negative charge on the phenoxide ion left behind spreads into the ring. It is much weaker than a carboxylic acid, though, with a pKa of about 10 compared with 4.8 for ethanoic acid. Phenol therefore reacts with sodium hydroxide to give sodium phenoxide and water, but it is too weak to react with carbonates, so no carbon dioxide forms.
+- Carboxylic acids react with sodium hydroxide and with carbonates (fizzing, CO₂ given off)
+- Phenol reacts with sodium hydroxide but not with carbonates
+- Alcohols react with neither in this way
+P: This gives a test to tell them apart. Add sodium carbonate solution: fizzing shows a carboxylic acid. A compound that dissolves in sodium hydroxide solution but gives no fizz with carbonate is likely to be a phenol.
+MS1@5: Which observations are expected for phenol? | It dissolves in aqueous sodium hydroxide ; It gives no gas with sodium carbonate solution | It fizzes with sodium carbonate solution ; It turns limewater cloudy via the gas it makes with carbonate | Phenol is a weak enough acid that it reacts with a strong base but not with carbonate ions. Fizzing with carbonate, and the CO₂ that turns limewater cloudy, show a carboxylic acid.
+K: Phenol is a much weaker acid than a carboxylic acid: both react with sodium hydroxide, but only the carboxylic acid releases CO₂ from a carbonate.
+H: Reducing carboxylic acids and making acyl chlorides @6
+P: Carboxylic acids react with bases to give salts, just as inorganic acids do: CH₃COOH + NaOH → CH₃COONa + H₂O gives sodium ethanoate. They can also be reduced. **Lithium tetrahydridoaluminate(III)**, LiAlH₄, often called **lithal** or lithium aluminium hydride, reduces a carboxylic acid to a primary alcohol. It must be used in **dry ether**, because it reacts violently with water; dilute acid is added only afterwards. Sodium tetrahydridoborate(III), NaBH₄, is not a strong enough reducing agent for acids.
+- CH₃COOH + 4[H] → CH₃CH₂OH + H₂O
+P: **Phosphorus(V) chloride**, PCl₅, also called phosphorus pentachloride, replaces the –OH of the acid with Cl to make an acyl chloride. The reaction happens at room temperature and gives off steamy fumes of hydrogen chloride, which is used as a test for an –OH group (alcohols react in the same way).
+- CH₃COOH + PCl₅ → CH₃COCl + POCl₃ + HCl
+!: "Sodium tetrahydridoborate(III) will reduce ethanoic acid to ethanol." It reduces aldehydes and ketones but not carboxylic acids; the stronger LiAlH₄ is needed.
+M1@6: Which reagent reduces propanoic acid to propan-1-ol? | LiAlH₄ in dry ether | NaBH₄ in water | PCl₅ at room temperature | Acidified potassium dichromate(VI) | LiAlH₄ is a strong enough reducing agent for carboxylic acids and is used in dry ether. NaBH₄ is too weak, PCl₅ makes an acyl chloride, and dichromate is an oxidising agent.
+K: Carboxylic acids give salts with bases, are reduced to primary alcohols by **LiAlH₄** in dry ether, and are converted into **acyl chlorides** by **PCl₅**, which gives off steamy HCl fumes.
+H: Hardening oils into spreads @7
+P: Vegetable oils are liquid because their fatty acid chains contain C=C double bonds, which put kinks in the chains, so the molecules cannot pack closely. In **catalytic hydrogenation** the oil is heated, at about 150 °C, with hydrogen and **finely divided nickel**, which adds H₂ across some of the C=C bonds. Nickel in powder form gives a large surface area for the reaction. The straighter, more saturated chains pack together better and have stronger London forces, so the melting point rises and the oil becomes a soft solid: a margarine or spread.
+- Fewer C=C bonds means straighter chains, closer packing and a higher melting point
+- The reaction is stopped part-way (partial hydrogenation) so the product stays soft enough to spread
+- Partial hydrogenation can turn some remaining double bonds into the trans form, and trans fats are linked to heart disease
+D: chem-esters
+M1@7: Why does hydrogenating a vegetable oil turn it into a solid spread? | Removing C=C bonds straightens the chains so they pack closer | Adding hydrogen makes the molecules ionic so they form a lattice | The nickel catalyst stays in the product and makes it solid | Hydrogen breaks the ester bonds so glycerol crystallises out | Adding H₂ across C=C bonds removes the kinks, so the chains pack closer with stronger London forces, raising the melting point. The ester links are untouched and the catalyst is filtered off.
+K: Margarines and spreads are made by **catalytic hydrogenation** of oils with H₂ and **finely divided nickel**, which removes C=C bonds so the chains pack closer and the melting point rises.
 EXAM3#chemistry-u21-122-e1@2: Explain why ethanoic acid is classed as a weak acid but still reacts with sodium carbonate to give carbon dioxide. | 3 | Ethanoic acid is a weak acid because it only partially dissociates in water, so just a small proportion of its molecules release H⁺ ions. The H⁺ ions it does supply react with carbonate ions to form carbon dioxide and water. As the H⁺ is used up, the equilibrium shifts and more acid dissociates, so the reaction continues until the carbonate is used up. | Weak acid because it only partially dissociates in water (a small proportion of molecules release H⁺ ions) ; The H⁺ ions react with carbonate ions to form carbon dioxide and water ; → As the H⁺ is used up the equilibrium shifts and more acid dissociates, so the reaction continues | Saying weak means dilute ; Saying a weak acid cannot react with carbonates ; Saying ethanoic acid is fully ionised in water |  | Weak refers to partial dissociation, not concentration. Carbonate removes H⁺ ions, which shifts the equilibrium and makes more acid dissociate. The final mark is for this linked idea.
 EXAM2#chemistry-u21-122-e2@4: Give the products formed when methyl propanoate is heated with aqueous sodium hydroxide, and write the balanced equation. | 2 | The products are sodium propanoate, CH₃CH₂COONa, as the salt of the acid part, and methanol, CH₃OH, shown in the balanced equation CH₃CH₂COOCH₃ + NaOH → CH₃CH₂COONa + CH₃OH. | Sodium propanoate, CH₃CH₂COONa, as the salt of the acid part ; Methanol, CH₃OH, in a correct balanced equation | Giving propanoic acid instead of its sodium salt ; Giving ethanol as the alcohol ; Forgetting that sodium hydroxide is used up in the equation |  | In alkaline hydrolysis the acid part forms its sodium salt, not the free acid. The alcohol part comes from the group on the singly bonded oxygen, which here is methyl, so the alcohol is methanol.
 EXAM3#chemistry-u21-122-e3@4: Describe how biodiesel is made from a vegetable oil. | 3 | A vegetable oil, which is a triglyceride and an ester of glycerol, is reacted with methanol. A catalyst such as sodium hydroxide is used. The methanol replaces the glycerol in the ester links, giving glycerol as a by-product and a mixture of methyl esters, which is the biodiesel. | A vegetable oil (a triglyceride, an ester of glycerol) is reacted with methanol ; A catalyst such as sodium hydroxide is used ; → Methanol replaces the glycerol in the ester links, giving glycerol and a mixture of methyl esters (biodiesel) | Saying the oil is hydrolysed with water to make biodiesel ; Giving ethanol as the alcohol ; Saying biodiesel is a single compound |  | Name the oil as the starting ester, methanol as the second reagent and a catalyst. The last mark links the swap of glycerol for methanol to the products. Biodiesel is a mixture, not a single compound.
@@ -18198,6 +18481,10 @@ T: Triglyceride | A fat or oil molecule: glycerol joined by three ester groups t
 T: Hydrolysis | The breaking of a compound by reaction with water, such as splitting an ester into an alcohol and an acid or its salt
 T: Soap | A sodium salt of a long-chain carboxylic acid, made by hydrolysing a fat or oil with alkali
 T: Biodiesel | A fuel made of methyl esters of long-chain acids, produced from vegetable oil and methanol
+T: Dimer | A pair of molecules held together, as in carboxylic acids joined by two hydrogen bonds
+T: Phenol | C₆H₅OH, a compound with –OH on a benzene ring, a weaker acid than carboxylic acids
+T: Lithium tetrahydridoaluminate(III) | LiAlH₄, a strong reducing agent used in dry ether
+T: Catalytic hydrogenation | Adding hydrogen across C=C bonds using a catalyst such as nickel
 Q: What functional group do carboxylic acids contain? | The carboxyl group, –COOH.
 Q: How do you name an ester such as CH₃COOCH₂CH₃? | Alcohol part first, then acid part: ethyl ethanoate.
 Q: What is seen when a carboxylic acid is added to sodium carbonate? | Fizzing as carbon dioxide forms, which turns limewater cloudy.
@@ -18206,28 +18493,43 @@ Q: What are fats and oils? | Triglycerides: glycerol (propane-1,2,3-triol) joine
 Q: Why does alkaline hydrolysis of an ester go to completion? | The carboxylic acid formed is converted into its salt, so the reaction cannot reverse.
 Q: What are the products of boiling a fat with aqueous sodium hydroxide? | Glycerol and soap, the sodium salts of long-chain carboxylic acids.
 Q: What is biodiesel and how is it made? | A blend of methyl esters formed from long-chain acids, made by reacting vegetable oil with methanol and a catalyst.
+Q: Why do short-chain carboxylic acids dissolve in water? | The –COOH group forms hydrogen bonds with water molecules.
+Q: What does phenol fail to react with that carboxylic acids do react with? | Carbonates: phenol gives no carbon dioxide.
+Q: What forms when ethanoic acid reacts with PCl₅? | Ethanoyl chloride, POCl₃ and hydrogen chloride.
+Q: What catalyst is used to harden vegetable oils? | Finely divided nickel.
 SUM: A carboxylic acid contains –COOH; an ester contains –COO– between two chains and is named alcohol part first, then acid part.
 SUM: Carboxylic acids are weak acids but react with carbonates to give a salt, water and carbon dioxide.
 SUM: An acid and an alcohol react reversibly, with a strong acid catalyst, to make an ester and water.
 SUM: Esters are used as solvents, plasticisers, perfumes and flavourings; fats and oils are triglycerides, esters of glycerol.
 SUM: Esters are hydrolysed by acid (reversible) or alkali (complete, giving a carboxylate salt); alkaline hydrolysis of fats gives glycerol and soap.
 SUM: Biodiesel is a mixture of methyl esters made from vegetable oil, methanol and a catalyst, with glycerol as a by-product.
+SUM: Hydrogen bonding gives carboxylic acids high boiling temperatures, and short-chain acids dissolve in water.
+SUM: Phenol is a weaker acid than a carboxylic acid: it reacts with sodium hydroxide but not with carbonates.
+SUM: LiAlH₄ in dry ether reduces carboxylic acids to primary alcohols, and PCl₅ turns them into acyl chlorides.
+SUM: Oils are hardened into spreads by hydrogenation with a nickel catalyst, which raises their melting point.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.9.1 "Carboxylic acids and esters" | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Acylation
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Acylation means adding an acyl group, R–CO–, to another molecule, and it is how chemists build esters, amides and many medicines. Acyl chlorides and acid anhydrides are far more reactive than carboxylic acids because their carbonyl carbon is very short of electrons, so nucleophiles such as water, alcohols, ammonia and amines attack it by addition followed by elimination. Aspirin is made industrially by acylation, and the choice of ethanoic anhydride over ethanoyl chloride shows cost and safety driving industrial chemistry. Preparing and purifying organic solids and liquids puts these reactions into practice in the laboratory.
 LV: A level · AS and A level
 O: Draw and name acyl chlorides, acid anhydrides and amides, and explain why the first two are so reactive
 O: Give the products of acyl chlorides and acid anhydrides with water, alcohols, ammonia and primary amines
 O: Outline the addition–elimination mechanism and explain why ethanoic anhydride is preferred industrially for making aspirin
 O: Describe how to prepare and purify an organic solid and an organic liquid, and how to test their purity
+O: Compare how easily acyl, alkyl and aryl chlorides are hydrolysed, and describe how acyl chlorides turn phenol into esters
+O: Prepare and purify organic liquids such as a halogenoalkane and an ester, using reflux, washing, solvent extraction, drying and distillation
 REQ: aqa-a-level-chemistry:3.3.9.2.a @1
 REQ: aqa-a-level-chemistry:3.3.9.2.b @2
 REQ: aqa-a-level-chemistry:3.3.9.2.c @3
 REQ: aqa-a-level-chemistry:3.3.9.2.d @3
 REQ: aqa-a-level-chemistry:3.3.9.2.e @4
+REQ: cambridge-cambridge-a-level-chemistry-9701:33.3.5 @5
+REQ: cambridge-cambridge-a-level-chemistry-9701:33.3.7 @5
+REQ: ccea-a-level-chemistry:3.3.16 @6
+REQ: eduqas-a-level-chemistry:c3.4.13 @6
+REQ: pearson-a-level-chemistry-9ch0:topic-18c.5 @6
 H: Acyl chlorides, acid anhydrides and amides @1
 HOOK: Open a bottle of ethanoyl chloride in damp air and it fumes, because it reacts with the moisture in the air to make clouds of acidic mist. Ethanoic acid, which has the same carbon skeleton, just sits in the bottle. What must be different about the carbon atom that makes the chloride so much more eager to react?
 P: All three compounds are derived from a carboxylic acid and keep its C=O group. An **acyl chloride** has the group –COCl, where the carbonyl carbon is bonded directly to chlorine. Its name is the parent acid name with **-oyl chloride**: CH₃COCl is ethanoyl chloride and CH₃CH₂COCl is propanoyl chloride.
@@ -18304,6 +18606,30 @@ M2@4: Why is the minimum volume of hot solvent used in recrystallisation? | So t
 MS2@4: Which are steps in purifying a liquid such as cyclohexene? | Washing the distillate in a separating funnel ; Drying with an anhydrous salt ; Redistilling and collecting at the known boiling point | Recrystallising from a hot solvent ; Measuring a melting point ; Filtering under reduced pressure | The crude liquid is washed in a separating funnel, dried with an anhydrous salt and redistilled, keeping only the fraction at the known boiling point. Recrystallisation, melting point and reduced pressure filtration are for solids.
 M3@4: A student's aspirin melts from 128 °C to 133 °C, but the data book value is 135 °C. What does this show? | The sample is impure, because it melts lower and over a wider range | The sample is pure, because it is within 10 °C of the data book value | The sample is not aspirin, because it melts below 135 °C | The sample is pure, but the thermometer is inaccurate | A pure sample melts sharply at the data book value. A wider, lower range, here 5 °C wide, means impurities are present. The range cannot show it is a different compound, and a single reading does not show the thermometer is wrong.
 K: Prepare a pure solid by filtering, **recrystallising** from the minimum hot solvent and testing its **melting point**; prepare a pure liquid by distilling, washing in a separating funnel, drying and redistilling at its known boiling point.
+H: Acyl, alkyl and aryl chlorides compared @5
+P: Three kinds of organic chloride hydrolyse at very different rates. An **acyl chloride** such as ethanoyl chloride, CH₃COCl, fumes in moist air and reacts at once with cold water. An **alkyl chloride** such as 1-chlorobutane must be warmed with aqueous alkali, and even then reacts slowly. An **aryl chloride** such as chlorobenzene, C₆H₅Cl, is not hydrolysed even by hot aqueous sodium hydroxide.
+P: The acyl chloride is fastest because its carbon is bonded to both oxygen and chlorine, so it is strongly δ+, and the flat C=O lets water add before chloride leaves. The carbon in an alkyl chloride is less δ+, and the C–Cl bond must break as the nucleophile arrives. In chlorobenzene a lone pair on chlorine overlaps with the delocalised ring, giving the C–Cl bond some double-bond character, so it is stronger, and the ring's electron cloud repels nucleophiles.
+- Ease of hydrolysis: acyl chloride > alkyl chloride > aryl chloride
+- With aqueous silver nitrate: ethanoyl chloride gives white AgCl at once, 1-chlorobutane only slowly on warming, chlorobenzene none at all
+D: chem-carbonyl-reactivity
+M1@5: Which order lists the chlorides from most easily to least easily hydrolysed? | CH₃COCl, then CH₃CH₂CH₂CH₂Cl, then C₆H₅Cl | C₆H₅Cl, then CH₃COCl, then CH₃CH₂CH₂CH₂Cl | CH₃CH₂CH₂CH₂Cl, then CH₃COCl, then C₆H₅Cl | CH₃COCl, then C₆H₅Cl, then CH₃CH₂CH₂CH₂Cl | The acyl chloride has a very δ+ carbonyl carbon and reacts with cold water. The alkyl chloride needs warm alkali. In chlorobenzene the C–Cl bond is strengthened by overlap with the ring, so it does not hydrolyse.
+K: Ease of hydrolysis: **acyl chloride** (cold water, instantly) > **alkyl chloride** (warm alkali, slowly) > **aryl chloride** (no reaction), because of the very δ+ carbonyl carbon and the strengthened C–Cl bond on a ring.
+H: Acylating phenol @5
+P: Phenol's –OH is joined directly to a benzene ring, and a lone pair on its oxygen is partly drawn into the ring. This makes phenol a weaker nucleophile than an alcohol, so heating it with a carboxylic acid and an acid catalyst gives very little ester. An acyl chloride is reactive enough: ethanoyl chloride reacts with phenol at room temperature to give the ester **phenyl ethanoate** and hydrogen chloride.
+- CH₃COCl + C₆H₅OH → CH₃COOC₆H₅ + HCl
+P: Benzoyl chloride, C₆H₅COCl, reacts with phenol in the same way to give phenyl benzoate. The reaction is often run in aqueous alkali, which turns phenol into the phenoxide ion, a better nucleophile, and also removes the HCl. The mechanism is the nucleophilic addition–elimination met earlier, with the phenol oxygen as the nucleophile.
+!: "Phenol makes esters with carboxylic acids just as ethanol does." The ring makes phenol's oxygen a poor nucleophile, so an acyl chloride or acid anhydride is needed instead.
+M1@5: What are the products when ethanoyl chloride reacts with phenol at room temperature? | Phenyl ethanoate and hydrogen chloride | Ethanoic acid and chlorobenzene | Phenyl ethanoate and water | Benzoic acid and chloroethane | Phenol's oxygen attacks the carbonyl carbon and chloride is eliminated, so the ester phenyl ethanoate forms with HCl. Water is the by-product only when a carboxylic acid is used, which barely reacts with phenol.
+K: Phenol is esterified with an **acyl chloride**, not a carboxylic acid: ethanoyl chloride and phenol give **phenyl ethanoate** and HCl at room temperature.
+H: Preparing organic liquids: a halogenoalkane and an ester @6
+P: Many organic liquids are made by the same chain of steps. To make 1-bromobutane, heat butan-1-ol with sodium bromide and concentrated sulfuric acid under **reflux**, which together make hydrogen bromide in the flask. Distil off the crude product, then pour it into a separating funnel and keep the dense lower organic layer. Shake it with sodium hydrogencarbonate solution to remove acid impurities, opening the tap often to let out carbon dioxide; this is purification by washing. Run off the organic layer, add anhydrous sodium sulfate or calcium chloride until the liquid turns clear (drying), then redistil it, collecting what comes over close to 102 °C.
+P: An ester such as ethyl ethanoate is made the same way: heat ethanoic acid and ethanol with a little concentrated sulfuric acid under reflux, then distil off the ester, which boils at 77 °C. Wash the distillate with sodium carbonate solution to remove leftover acid, dry it and redistil it. Two further techniques are used when distilling straight from the mixture is not suitable:
+- **Solvent extraction**: shake the aqueous mixture with an immiscible organic solvent in which the product dissolves better, separate the layers, then evaporate off the solvent
+- **Steam distillation**: pass steam through the mixture so that a volatile product that does not mix with water distils below 100 °C, without being heated enough to decompose; it is used for plant oils
+- **Boiling point**: a pure liquid boils over a narrow range at its data book value, so it is a check on purity, just as melting point is for a solid that has been purified by recrystallisation
+!: "The washing step removes water from the product." Washing with sodium hydrogencarbonate removes acid; it actually adds water, which the drying agent then takes out.
+MS1@6: Which steps remove impurities from a crude halogenoalkane? | Shaking with sodium hydrogencarbonate solution ; Adding anhydrous sodium sulfate | Heating under reflux with more acid ; Adding more butan-1-ol | Sodium hydrogencarbonate neutralises acid impurities, and the anhydrous salt removes water. Refluxing with acid or adding alcohol is part of making the product, not purifying it.
+K: Liquids are made under **reflux**, separated in a funnel, washed with sodium hydrogencarbonate, dried and redistilled; **solvent extraction** and **steam distillation** separate products that cannot simply be distilled, and the boiling point checks purity.
 EXAM4#chemistry-u21-123-e1@3: Outline the mechanism of the reaction between ethanoyl chloride and ammonia. | 4 | A lone pair on the nitrogen of ammonia attacks the δ+ carbonyl carbon, in nucleophilic attack. The C=O π electrons move onto oxygen, forming a tetrahedral intermediate. The C=O bond re-forms and chloride leaves, which is the elimination step. A second ammonia removes H⁺ from the nitrogen, giving ethanamide and ammonium chloride. | Lone pair on the nitrogen of ammonia attacks the δ+ carbonyl carbon (nucleophilic attack) ; C=O π electrons move onto oxygen, forming a tetrahedral intermediate ; C=O bond re-forms and chloride leaves (elimination) ; A second ammonia removes H⁺ from the nitrogen, giving ethanamide and ammonium chloride | Drawing the arrow from the carbon to the nitrogen ; Missing the intermediate, so showing one step only ; Giving an amine as the product |  | Each stage earns a mark: attack by the nitrogen lone pair, the intermediate, the elimination of chloride, and loss of H⁺ to give the amide and ammonium chloride. Arrows must start at the lone pair or bond that donates electrons.
 EXAM3#chemistry-u21-123-e2@3: Explain why ethanoic anhydride is used instead of ethanoyl chloride in the industrial manufacture of aspirin. | 3 | Ethanoic anhydride is cheaper than ethanoyl chloride. It makes ethanoic acid as the by-product, whereas ethanoyl chloride makes corrosive hydrogen chloride gas. The anhydride also reacts less vigorously and reacts more slowly with water, so it is safer and easier to handle. | Ethanoic anhydride is cheaper ; It makes ethanoic acid as the by-product, not corrosive hydrogen chloride gas ; It reacts less vigorously and more slowly with water, so it is safer and easier to handle | Saying the chloride does not acylate the –OH group ; Saying the anhydride gives a higher yield, with no reason ; Saying water is the by-product |  | Give three separate advantages: cost, a less hazardous by-product, and safer handling. A bare statement such as safer earns no credit unless it is explained.
 EXAM4#chemistry-u21-123-e3@4: Describe how a crude sample of an organic solid is purified by recrystallisation and how its purity is then checked. | 4 | The crude solid is dissolved in the minimum volume of hot solvent, and the hot solution is filtered to remove insoluble impurities. The solution is cooled so the crystals form, and these are filtered off, washed with cold solvent and dried. The melting point of the dry crystals is then measured. A pure sample melts sharply at the data book value, while an impure sample melts lower and over a wider range. | Dissolve in the minimum volume of hot solvent and filter hot to remove insoluble impurities ; Cool so the crystals form, filter them off, wash with cold solvent and dry ; Measure the melting point of the dry crystals ; Pure: melts sharply at the data book value; impure: lower and over a wider range | Using a large volume of solvent ; Saying impurities raise the melting point ; Testing purity by the colour of the solid |  | The four marks follow the sequence: dissolve and filter hot, crystallise and collect, measure the melting point, and interpret it. Impurities lower and widen the melting range.
@@ -18318,6 +18644,10 @@ T: Addition–elimination | A mechanism in which a nucleophile adds to a C=O car
 T: Acylation | A reaction that adds an acyl group, R–CO–, to a molecule
 T: Recrystallisation | Purifying a solid by dissolving it in the minimum volume of hot solvent, then cooling so pure crystals form
 T: Melting point range | The temperatures from the start to the end of melting; a pure solid has a narrow range at a known value
+T: Aryl chloride | A compound with a chlorine atom bonded directly to a benzene ring, such as chlorobenzene
+T: Reflux | Heating a mixture with a vertical condenser so vapours condense and return to the flask
+T: Solvent extraction | Separating a product by shaking it into an immiscible solvent in which it dissolves better
+T: Steam distillation | Distilling a volatile, water-insoluble product with steam so it comes over below 100 °C
 Q: What is the formula of ethanoyl chloride? | CH₃COCl.
 Q: What are the products of ethanoyl chloride and water? | Ethanoic acid and hydrogen chloride.
 Q: What does an acyl chloride make with an alcohol? | An ester, and hydrogen chloride.
@@ -18326,11 +18656,17 @@ Q: Why is the carbonyl carbon of an acyl chloride very δ+? | It is bonded to tw
 Q: Why is ethanoic anhydride preferred to ethanoyl chloride for making aspirin? | It is cheaper, makes no corrosive HCl and reacts less violently with water.
 Q: Why use the minimum volume of hot solvent in recrystallisation? | To get a saturated solution, so the most solid crystallises on cooling.
 Q: How does a melting point show a solid is impure? | It melts lower than the data book value and over a wider range.
+Q: Which hydrolyses most easily: ethanoyl chloride, 1-chlorobutane or chlorobenzene? | Ethanoyl chloride; chlorobenzene does not hydrolyse at all.
+Q: What forms when ethanoyl chloride reacts with phenol? | Phenyl ethanoate and hydrogen chloride.
+Q: Why is a crude organic liquid shaken with sodium hydrogencarbonate solution? | To neutralise and remove acid impurities.
 SUM: Acyl chlorides (–COCl), acid anhydrides (RCO–O–COR) and amides (–CONH₂) all contain C=O; acyl chlorides are the most reactive.
 SUM: Acyl chlorides and anhydrides react with water, alcohols, ammonia and primary amines to give acids, esters, amides and N-substituted amides.
 SUM: The mechanism is nucleophilic addition–elimination: the nucleophile adds to the δ+ carbonyl carbon, then chloride (or a carboxylate) is eliminated.
 SUM: Ethanoic anhydride is preferred industrially for aspirin because it is cheaper, gives no HCl and is safer to handle.
 SUM: A pure solid is made by recrystallisation and tested by its melting point; a pure liquid is made by distilling, washing, drying and redistilling.
+SUM: Acyl chlorides hydrolyse fastest, alkyl chlorides slowly and aryl chlorides not at all.
+SUM: Phenol is turned into an ester by an acyl chloride, such as ethanoyl chloride giving phenyl ethanoate and HCl.
+SUM: Organic liquids are made under reflux, then washed, dried and redistilled, with solvent extraction and steam distillation as other separation methods.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.9.2 "Acylation" | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
@@ -20242,19 +20578,26 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.15 "Nuclear magnet
 SRC: OpenStax, Chemistry 2e, section 6.1 "Electromagnetic Energy" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/6-1-electromagnetic-energy
 
 ## Chromatography at A level: TLC, column and gas
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Many mixtures hold substances so alike that filtering or distilling cannot part them. Chromatography splits such a mixture by letting it travel through or over a solid while a fluid carries it along, and each substance moves at its own pace. Chemists then use how far, or how long, each one travelled to work out what it is. In this lesson you meet thin-layer, column and gas chromatography, calculate Rf values, and see how gas chromatography joins forces with mass spectrometry.
 LV: A level · AS and A level
 O: Describe thin-layer, column and gas chromatography, naming the stationary and mobile phase in each
 O: Explain how substances separate, using solubility in the mobile phase and retention by the stationary phase
 O: Calculate Rf values and use them, and retention times, to identify substances by comparing with standards
 O: Explain how GC-MS identifies the components of a mixture, and describe how to run a TLC separation safely and accurately
+O: Carry out and interpret one-way and two-way paper chromatography, and describe how HPLC separates mixtures
+O: Find the percentage composition of a mixture from gas chromatogram peak areas, and use an external calibration curve to find a concentration
 REQ: aqa-a-level-chemistry:3.3.16.a @1
 REQ: aqa-a-level-chemistry:3.3.16.b @2
 REQ: aqa-a-level-chemistry:3.3.16.c @3
 REQ: aqa-a-level-chemistry:3.3.16.d @4
 REQ: aqa-a-level-chemistry:3.3.16.e @3
 REQ: aqa-a-level-chemistry:3.3.16.f @3,4
+REQ: ccea-a-level-chemistry:5.3.6 @5,6
+REQ: ccea-a-level-chemistry:5.3.8 @5
+REQ: eduqas-a-level-chemistry:topic-oa4.13 @5,6
+REQ: ccea-a-level-chemistry:5.3.7 @6
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.3.1.5 @6
 H: Three types of chromatography @1
 HOOK: A forensic lab is handed a drop of ink from a forged cheque. The ink looks like plain black, but a strip of paper dipped in a solvent can unravel it into several coloured bands. How can one dot of ink contain so many hidden dyes, and why do they not all travel together?
 P: Every chromatography method has two parts. The **stationary phase** stays in place: it is a solid, or a liquid held on the surface of a solid. The **mobile phase** is a fluid that moves past it and carries the sample along. A mixture is placed on the stationary phase, the mobile phase flows through, and the components are pulled apart because they travel at different speeds.
@@ -20319,6 +20662,31 @@ P: The solvents are often flammable and harmful, so work in a well-ventilated ar
 MS2@3: Which are correct procedures when running a TLC plate? | Draw the baseline in pencil ; Keep the baseline above the solvent ; Mark the solvent front as soon as the plate is removed | Draw the baseline in ink ; Put the baseline below the solvent ; Mark the solvent front once the plate has dried | Pencil does not dissolve, so it does not add spots. A baseline above the solvent stops the sample washing off. The solvent front is invisible once the plate dries, so mark it straight away.
 M1@3: Why is a lid placed on the beaker during TLC? | To keep the air saturated with solvent vapour | To stop the silica reacting with oxygen | To make the solvent move up the plate faster | To keep the plate from sticking to the beaker | The lid keeps the atmosphere in the beaker full of solvent vapour, so solvent does not evaporate from the plate and the solvent front moves evenly. It is not there to prevent a reaction or speed up movement.
 K: In the TLC practical, spot the sample on a **pencil baseline** above the solvent, cover the beaker, mark the **solvent front** straight away, show colourless spots with a **locating agent** or UV, then calculate Rf values and compare them with standards.
+H: One-way and two-way paper chromatography @5
+P: In **paper chromatography** the stationary phase is the paper, made of cellulose fibres that hold water, and the mobile phase is a solvent. In **one-way** chromatography the sample is spotted on a pencil line, the paper is stood in one solvent, and each spot gets one Rf value.
+P: Some mixtures, such as the amino acids from a protein, contain substances with very similar Rf values in any one solvent. In **two-way** chromatography the sample is spotted near one corner of a square sheet. It is run in a first solvent, dried, turned through 90°, and run in a second solvent. Spots that overlapped after the first run separate in the second, because each substance moves differently in the two solvents. The same method works on a TLC plate.
+- Each spot ends up with two Rf values, one for each solvent
+- A substance is identified only if both values match those of a known standard
+- Colourless spots, such as amino acids, are shown up with a locating agent such as ninhydrin
+D: chem-tlc
+M1@5: Why is two-way chromatography used for a mixture of amino acids? | Spots that overlap in one solvent separate in a second solvent | It makes every Rf value larger than 1 | It removes the need for a locating agent | It lets the solvent front travel further than the spots | Some amino acids have nearly equal Rf values in one solvent. Running at 90° in a second solvent pulls those spots apart, and each one can then be identified by its pair of Rf values.
+K: **Two-way chromatography** runs a sample in one solvent, then at 90° in a second, separating spots that overlap in the first; each spot has two Rf values to compare with standards.
+H: High-performance liquid chromatography @5
+P: In **high-performance liquid chromatography (HPLC)** a liquid mobile phase is pumped at high pressure through a narrow steel column packed with very small particles, often silica coated with hydrocarbon chains, which form the stationary phase. The tiny particles give a huge surface area, so the separation is better and faster than in ordinary column chromatography.
+P: A detector, often one that measures ultraviolet absorption, records each substance as it leaves, giving a chromatogram of peaks with **retention times**, just as in GC. HPLC is used for substances that are not volatile or that break down when heated, such as medicines, sugars and food dyes, which GC cannot handle.
+M1@5: Why is HPLC used instead of GC to analyse a heat-sensitive medicine? | HPLC does not need the sample to be vaporised | HPLC uses a gas as the mobile phase | HPLC has no stationary phase | HPLC works only at very high temperatures | GC needs the sample as a vapour in a hot oven, which would decompose the medicine. HPLC uses a pressurised liquid at moderate temperature, so the sample stays intact.
+K: **HPLC** pumps a liquid at high pressure through a column of tiny particles, giving fast, sharp separations with retention times, and suits substances that cannot be vaporised.
+H: Peak areas and calibration curves @6
+P: The area under each peak of a gas chromatogram is proportional to the amount of that component. If the detector responds about equally to each compound, the **percentage composition** of a mixture is found from the peak areas:
+- percentage of a component = area of its peak ÷ total area of all peaks × 100
+X: A GC trace shows three peaks with areas of 18, 42 and 60 units. Find the percentage of the component with area 42.
+> Total area = 18 + 42 + 60 = 120 units.
+> Percentage = 42 ÷ 120 × 100 = 35%.
+> The component makes up about 35% of the mixture.
+P: To find an actual concentration, chemists use **external calibration**. They run a set of standard solutions of known concentration under the same conditions and plot peak area against concentration to make a **calibration curve**. The unknown is run in the same way, and its concentration is read from the curve using its peak area. Readings are reliable only within the range of the standards. Blood alcohol levels and pesticides in water are measured this way.
+!: "The tallest peak is always the largest component." Amount depends on the peak area, not its height; a short, wide peak can hold more than a tall, narrow one.
+NUM2@6: A gas chromatogram has peaks with areas of 25, 50 and 125 units. What percentage of the mixture is the component with the largest peak? | 62.5 | 0.5 | % | Total area = 25 + 50 + 125 = 200 units, so the percentage is 125 ÷ 200 × 100 = 62.5%.
+K: Each component's **percentage** = its peak area ÷ total peak area × 100; an **external calibration curve** of peak area against known concentrations gives the concentration of an unknown.
 EXAM3#chemistry-u21-134-e1@1,2: Explain how thin-layer chromatography separates the dyes in a mixture. | 3 | The plate is coated with a solid stationary phase and the solvent is the mobile phase, which rises up the plate. Each dye has its own balance between solubility in the solvent and retention by the stationary phase. A dye that is more soluble and less retained travels further, so the dyes end up at different heights. | Stationary phase is a solid coating on the plate and the mobile phase is the solvent ; Each dye has a different balance between solubility in the mobile phase and retention by the stationary phase ; → A dye more soluble and less retained travels further, so the dyes end up at different heights | Saying the solvent pushes the dyes with different forces ; Saying the dyes separate because they have different sizes only ; Describing the method steps with no explanation of why spots differ |  | The first mark is for naming both phases. The second is for the idea of a balance between solubility and retention. The third is the linking mark: that balance decides how far each dye travels.
 EXAM2#chemistry-u21-134-e2@3: Calculate the Rf value of a spot that moved 4.2 cm while the solvent front moved 7.0 cm. | 2 | Rf = distance moved by spot ÷ distance moved by solvent front, so the correct answer is 4.2 ÷ 7.0 = 0.60. | Rf is the distance moved by the spot divided by the distance moved by the solvent front ; Correct answer 4.2 ÷ 7.0 = 0.60 | Dividing the solvent front distance by the spot distance ; Giving the answer as a percentage or with a unit ; Measuring the distances from the bottom of the plate |  | One mark is for the correct ratio, spot over solvent front, and one for the right value. The Rf is 0.60 and has no unit.
 EXAM3#chemistry-u21-134-e3@4: Explain why GC-MS identifies the components of a mixture more reliably than gas chromatography alone. | 3 | Gas chromatography separates the mixture, so each component leaves the column at its own retention time. The mass spectrometer then records a mass spectrum for each component, with its molecular ion and fragments. Matching this spectrum against a library can identify a compound even when two compounds have similar retention times. | Gas chromatography separates the components, each with its own retention time ; Mass spectrometer gives a mass spectrum (molecular ion and fragmentation pattern) for each component ; → Matching the spectrum with a library identifies it even when retention times are similar | Saying the mass spectrometer separates the mixture ; Saying the retention time is always unique ; Describing what GC-MS is used for without explaining how it identifies |  | The command word is explain, so link the ideas: GC separates, MS gives a spectrum for each, and a library match identifies a compound that a retention time alone could not.
@@ -20334,6 +20702,9 @@ T: Rf value | The distance moved by a spot divided by the distance moved by the 
 T: Retention time | The time from injection of a sample to the moment its peak reaches the detector in GC
 T: Locating agent | A chemical sprayed on a TLC plate to make colourless spots visible
 T: GC-MS | Gas chromatography joined to a mass spectrometer, which records a spectrum for each separated component
+T: Two-way chromatography | Running a chromatogram in one solvent, then at 90° in a second, to separate overlapping spots
+T: HPLC | High-performance liquid chromatography, with a liquid pumped at high pressure through a column of tiny particles
+T: Calibration curve | A graph of a measured signal against known concentrations, used to find an unknown concentration
 Q: What are the two phases in chromatography? | A stationary phase that stays in place and a mobile phase that carries the sample.
 Q: What is the mobile phase in gas chromatography? | An unreactive carrier gas such as helium or nitrogen.
 Q: Why do substances separate in chromatography? | Each has its own balance between solubility in the mobile phase and retention by the stationary phase.
@@ -20342,12 +20713,18 @@ Q: Between which values must an Rf lie? | Between 0 and 1, and it has no unit.
 Q: What is a retention time? | The time between injection and the peak appearing at the detector in GC.
 Q: Why is the baseline in TLC drawn in pencil? | Pencil does not dissolve in the solvent, so it does not run up the plate or add extra spots.
 Q: What does GC-MS add to gas chromatography? | A mass spectrum for each separated component, which can be matched with a library.
+Q: How is a two-way chromatogram run? | In one solvent, then dried, turned through 90° and run in a second solvent.
+Q: When is HPLC used instead of GC? | For substances that are not volatile or decompose on heating.
+Q: How is the percentage of a component found from a gas chromatogram? | Its peak area divided by the total area of all peaks, times 100.
 SUM: Chromatography uses a stationary phase and a mobile phase; TLC, CC and GC differ in which phases they use.
 SUM: Substances separate because each has its own balance between solubility in the mobile phase and retention by the stationary phase.
 SUM: Rf is the distance moved by a spot divided by the distance moved by the solvent front, and is always between 0 and 1.
 SUM: Rf values and retention times are matched against standards run under identical conditions, and a match is suggestive rather than proof.
 SUM: GC-MS separates by GC then identifies each component from its mass spectrum, using the molecular ion and fragmentation pattern.
 SUM: In TLC, draw the baseline in pencil above the solvent, cover the beaker, mark the solvent front and use a locating agent or UV light.
+SUM: Two-way chromatography uses two solvents at right angles to separate spots that overlap in one.
+SUM: HPLC pumps a liquid at high pressure through tiny particles and suits substances that cannot be vaporised.
+SUM: Percentage composition comes from peak areas, and an external calibration curve gives the concentration of an unknown.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.16 "Chromatography" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 1.2 "Phases and Classification of Matter" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter
 `;

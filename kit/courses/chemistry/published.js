@@ -694,7 +694,7 @@ export const PUBLISHED = {
    "topic": "chemistry/extracting-metals",
    "module": "Chemical changes",
    "tier": "AI-checked",
-   "hash": "25d6ef909473dc30",
+   "hash": "a3c908dda077d43f",
    "reqs": [
     "aqa-gcse-chemistry:4.4.1.3.a",
     "aqa-gcse-chemistry:4.4.1.3.b",
@@ -702,7 +702,14 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.4.1.3.d",
     "aqa-gcse-chemistry:4.4.1.3.e",
     "aqa-gcse-chemistry:4.4.1.4.a",
-    "aqa-gcse-chemistry:4.4.1.4.b"
+    "aqa-gcse-chemistry:4.4.1.4.b",
+    "ccea-gcse-chemistry:3.2.22",
+    "cambridge-igcse-chemistry-9-1-0971:9.6.1",
+    "cambridge-igcse-chemistry-0620:9.6.1",
+    "cambridge-igcse-chemistry-9-1-0971:9.6.2",
+    "cambridge-igcse-chemistry-0620:9.6.2",
+    "cambridge-igcse-chemistry-9-1-0971:9.6.17",
+    "cambridge-igcse-chemistry-0620:9.6.17"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -792,8 +799,8 @@ export const PUBLISHED = {
   "u21-35": {
    "topic": "chemistry/extracting-metals-and-electrolysis-of-solutions",
    "module": "Chemical changes",
-   "tier": "Expert-reviewed",
-   "hash": "cb7c83e61c425a7d",
+   "tier": "AI-checked",
+   "hash": "5dac8825bcc54ec2",
    "reqs": [
     "aqa-gcse-chemistry:4.4.3.3.a",
     "aqa-gcse-chemistry:4.4.3.3.b",
@@ -803,12 +810,12 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.4.3.4.c",
     "aqa-gcse-chemistry:4.4.3.4.d",
     "aqa-gcse-chemistry:4.4.3.4.e",
-    "aqa-gcse-chemistry:4.4.3.4.RP3"
+    "aqa-gcse-chemistry:4.4.3.4.RP3",
+    "cambridge-o-level-chemistry-5070:4.1.13.i",
+    "pearson-gcse-chemistry-1ch0:3.17.19",
+    "wjec-gcse-chemistry:2.3.21"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "257c9ef59656dadb"
+   "publishedOn": "2026-12-08"
   },
   "u21-36": {
    "topic": "chemistry/half-equations-at-the-electrodes",
@@ -1071,8 +1078,8 @@ export const PUBLISHED = {
   "u21-50": {
    "topic": "chemistry/alcohols",
    "module": "Organic chemistry",
-   "tier": "Expert-reviewed",
-   "hash": "a79ffecd527f8ba1",
+   "tier": "AI-checked",
+   "hash": "2540f573535f5b7a",
    "reqs": [
     "aqa-gcse-chemistry:4.7.2.3.a",
     "aqa-gcse-chemistry:4.7.2.3.b",
@@ -1080,12 +1087,14 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.7.2.3.d",
     "aqa-gcse-chemistry:4.7.2.3.e",
     "aqa-gcse-chemistry:4.7.2.3.f",
-    "aqa-gcse-chemistry:4.7.2.3.g"
+    "aqa-gcse-chemistry:4.7.2.3.g",
+    "cambridge-igcse-chemistry-9-1-0971:11.7.8",
+    "cambridge-igcse-chemistry-0620:11.7.8",
+    "cambridge-o-level-chemistry-5070:11.7.7",
+    "wjec-gcse-chemistry:2.5.26",
+    "wjec-gcse-chemistry:2.5.27"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "f962e7562172e108"
+   "publishedOn": "2026-12-08"
   },
   "u21-51": {
    "topic": "chemistry/carboxylic-acids",
@@ -1422,20 +1431,21 @@ export const PUBLISHED = {
   "u21-70": {
    "topic": "chemistry/alloys-and-their-uses",
    "module": "Using resources",
-   "tier": "Expert-reviewed",
-   "hash": "972d118c9dc2fa79",
+   "tier": "AI-checked",
+   "hash": "555615d668064560",
    "reqs": [
     "aqa-gcse-chemistry:4.10.3.2.a",
     "aqa-gcse-chemistry:4.10.3.2.b",
     "aqa-gcse-chemistry:4.10.3.2.c",
     "aqa-gcse-chemistry:4.10.3.2.d",
     "aqa-gcse-chemistry:4.10.3.2.e",
-    "aqa-gcse-chemistry:4.10.3.2.f"
+    "aqa-gcse-chemistry:4.10.3.2.f",
+    "cambridge-igcse-chemistry-9-1-0971:9.2.5",
+    "cambridge-igcse-chemistry-0620:9.2.5",
+    "cambridge-o-level-chemistry-5070:9.2.5",
+    "pearson-gcse-chemistry-1ch0:topic-5.5"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "40715adb9ee1f1b3"
+   "publishedOn": "2026-12-08"
   },
   "u21-71": {
    "topic": "chemistry/ceramics-polymers-and-composites",
@@ -1874,8 +1884,8 @@ export const PUBLISHED = {
   "u21-94": {
    "topic": "chemistry/electrode-potentials-and-electrochemical-cells",
    "module": "Electrode potentials and electrochemical cells",
-   "tier": "Expert-reviewed",
-   "hash": "0ea7ef40966d91dc",
+   "tier": "AI-checked",
+   "hash": "acb96371c2387764",
    "reqs": [
     "aqa-a-level-chemistry:3.1.11.1.a",
     "aqa-a-level-chemistry:3.1.11.1.b",
@@ -1884,12 +1894,14 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.1.11.1.e",
     "aqa-a-level-chemistry:3.1.11.1.f",
     "aqa-a-level-chemistry:3.1.11.1.g",
-    "aqa-a-level-chemistry:3.1.11.1.h"
+    "aqa-a-level-chemistry:3.1.11.1.h",
+    "ccea-a-level-chemistry:5.6.3",
+    "cambridge-cambridge-a-level-chemistry-9701:24.2.7.i",
+    "ocr-a-level-chemistry-a-h032-h432-2:i.15",
+    "pearson-a-level-chemistry-9ch0:topic-14.17",
+    "pearson-a-level-chemistry-9ch0:topic-14.11"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "d259a6f677ef52f3"
+   "publishedOn": "2026-12-08"
   },
   "u21-95": {
    "topic": "chemistry/commercial-electrochemical-cells",
@@ -1969,8 +1981,8 @@ export const PUBLISHED = {
   "u21-99": {
    "topic": "chemistry/group-2-and-its-compounds",
    "module": "Group 2, the alkaline earth metals",
-   "tier": "Expert-reviewed",
-   "hash": "4d412bbd8bb3e25f",
+   "tier": "AI-checked",
+   "hash": "dc3ac77307f657e1",
    "reqs": [
     "aqa-a-level-chemistry:3.2.2.a",
     "aqa-a-level-chemistry:3.2.2.b",
@@ -1980,12 +1992,14 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.2.2.f",
     "aqa-a-level-chemistry:3.2.2.g",
     "aqa-a-level-chemistry:3.2.2.h",
-    "aqa-a-level-chemistry:3.2.2.i"
+    "aqa-a-level-chemistry:3.2.2.i",
+    "ccea-a-level-chemistry:3.3.23",
+    "eduqas-a-level-chemistry:c1.6.16",
+    "ocr-a-level-chemistry-a-h032-h432-2:3.1.2.10",
+    "ccea-a-level-chemistry:2.11.6",
+    "ccea-a-level-chemistry:5.11.2"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "b1110bcc6993c7a4"
+   "publishedOn": "2026-12-08"
   },
   "u21-100": {
    "topic": "chemistry/the-halogens-and-halide-ions",
@@ -2234,8 +2248,8 @@ export const PUBLISHED = {
   "u21-113": {
    "topic": "chemistry/halogenoalkanes-and-the-ozone-layer",
    "module": "Halogenoalkanes",
-   "tier": "Expert-reviewed",
-   "hash": "b8570784c77a5757",
+   "tier": "AI-checked",
+   "hash": "6152686e9f314281",
    "reqs": [
     "aqa-a-level-chemistry:3.3.3.1.a",
     "aqa-a-level-chemistry:3.3.3.1.b",
@@ -2245,12 +2259,14 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.3.3.3.b",
     "aqa-a-level-chemistry:3.3.3.3.c",
     "aqa-a-level-chemistry:3.3.3.3.d",
-    "aqa-a-level-chemistry:3.3.3.3.e"
+    "aqa-a-level-chemistry:3.3.3.3.e",
+    "ccea-a-level-chemistry:4.3.10",
+    "cambridge-cambridge-a-level-chemistry-9701:15.1.8.i",
+    "pearson-a-level-chemistry-9ch0:topic-6d.4",
+    "pearson-a-level-chemistry-as-8ch0:topic-6d.4",
+    "eduqas-a-level-chemistry:c3.3.8"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "a175c6e3698c0c3a"
+   "publishedOn": "2026-12-08"
   },
   "u21-114": {
    "topic": "chemistry/alkenes-and-electrophilic-addition",
@@ -2396,8 +2412,8 @@ export const PUBLISHED = {
   "u21-122": {
    "topic": "chemistry/carboxylic-acids-and-esters",
    "module": "Carboxylic acids and derivatives",
-   "tier": "Expert-reviewed",
-   "hash": "2b201502c4217aa7",
+   "tier": "AI-checked",
+   "hash": "ec57297b95f4c531",
    "reqs": [
     "aqa-a-level-chemistry:3.3.9.1.a",
     "aqa-a-level-chemistry:3.3.9.1.b",
@@ -2406,29 +2422,35 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.3.9.1.e",
     "aqa-a-level-chemistry:3.3.9.1.f",
     "aqa-a-level-chemistry:3.3.9.1.g",
-    "aqa-a-level-chemistry:3.3.9.1.h"
+    "aqa-a-level-chemistry:3.3.9.1.h",
+    "ocr-a-level-chemistry-a-h032-h432-2:6.1.3.3",
+    "pearson-a-level-chemistry-9ch0:topic-17c.2",
+    "ocr-a-level-chemistry-a-h032-h432-2:6.3.1.12",
+    "ocr-a-level-chemistry-a-h032-h432-2:6.3.1.29",
+    "ccea-a-level-chemistry:4.8.8",
+    "pearson-a-level-chemistry-9ch0:topic-17c.4",
+    "ccea-a-level-chemistry:4.9.9"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "90f5c8d0628fba32"
+   "publishedOn": "2026-12-08"
   },
   "u21-123": {
    "topic": "chemistry/acylation",
    "module": "Carboxylic acids and derivatives",
-   "tier": "Expert-reviewed",
-   "hash": "236df94bc31de82a",
+   "tier": "AI-checked",
+   "hash": "b8d66139bb3679c2",
    "reqs": [
     "aqa-a-level-chemistry:3.3.9.2.a",
     "aqa-a-level-chemistry:3.3.9.2.b",
     "aqa-a-level-chemistry:3.3.9.2.c",
     "aqa-a-level-chemistry:3.3.9.2.d",
-    "aqa-a-level-chemistry:3.3.9.2.e"
+    "aqa-a-level-chemistry:3.3.9.2.e",
+    "cambridge-cambridge-a-level-chemistry-9701:33.3.5",
+    "cambridge-cambridge-a-level-chemistry-9701:33.3.7",
+    "ccea-a-level-chemistry:3.3.16",
+    "eduqas-a-level-chemistry:c3.4.13",
+    "pearson-a-level-chemistry-9ch0:topic-18c.5"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "978df5a08f38902a"
+   "publishedOn": "2026-12-08"
   },
   "u21-124": {
    "topic": "chemistry/benzene-and-electrophilic-substitution",
@@ -2620,20 +2642,22 @@ export const PUBLISHED = {
   "u21-134": {
    "topic": "chemistry/chromatography-at-a-level-tlc-column-and-gas",
    "module": "Chromatography",
-   "tier": "Expert-reviewed",
-   "hash": "b2c1eaa7347c0df0",
+   "tier": "AI-checked",
+   "hash": "454e936c49ae0a31",
    "reqs": [
     "aqa-a-level-chemistry:3.3.16.a",
     "aqa-a-level-chemistry:3.3.16.b",
     "aqa-a-level-chemistry:3.3.16.c",
     "aqa-a-level-chemistry:3.3.16.d",
     "aqa-a-level-chemistry:3.3.16.e",
-    "aqa-a-level-chemistry:3.3.16.f"
+    "aqa-a-level-chemistry:3.3.16.f",
+    "ccea-a-level-chemistry:5.3.6",
+    "ccea-a-level-chemistry:5.3.8",
+    "eduqas-a-level-chemistry:topic-oa4.13",
+    "ccea-a-level-chemistry:5.3.7",
+    "ocr-a-level-chemistry-a-h032-h432-2:6.3.1.5"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "a24e72d2fa967fe6"
+   "publishedOn": "2026-12-08"
   },
   "u21-135": {
    "topic": "chemistry/nitrogen-an-unreactive-gas",
