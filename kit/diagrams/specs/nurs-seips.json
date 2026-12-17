@@ -1,0 +1,45 @@
+{
+ "id": "nurs-seips",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Human factors",
+ "title": "The SEIPS model",
+ "caption": "Outcomes come from processes, and processes are shaped by the whole work system. To change outcomes safely, change the system, not just the person at the sharp end.",
+ "alt": "A chain of three parts: the work system (person, tasks, tools and technology, physical environment, organisation, external environment) shapes processes (care and other work), which produce outcomes for patients, staff and organisations.",
+ "description": [
+  "The work system: person, tasks, tools and technology, physical environment, organisation and external environment.",
+  "It shapes processes: care and other work.",
+  "Which produce outcomes for patients, staff and organisations."
+ ],
+ "terms": [
+  "SEIPS",
+  "work system",
+  "tasks",
+  "tools and technology",
+  "physical environment",
+  "organisation",
+  "processes",
+  "outcomes"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Work system",
+  "Processes",
+  "Outcomes"
+ ],
+ "steps": [
+  {
+   "label": "Work system",
+   "note": "person, tasks, tools, environment, organisation"
+  },
+  {
+   "label": "Processes",
+   "note": "care and other work"
+  },
+  {
+   "label": "Outcomes",
+   "note": "for patients, staff, organisations"
+  }
+ ]
+}

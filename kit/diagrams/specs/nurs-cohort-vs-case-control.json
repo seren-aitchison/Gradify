@@ -1,0 +1,52 @@
+{
+ "id": "nurs-cohort-vs-case-control",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Case-control studies",
+ "title": "Cohort and case-control designs compared",
+ "caption": "The two designs run in opposite directions. A cohort starts from exposure and waits for outcomes; a case-control study starts from the outcome and looks back for exposures, which makes it efficient for rare diseases.",
+ "alt": "Two boxes. Cohort: start with people without the outcome, classify by exposure, follow forward to see who develops it (prospective, or retrospective from records); example, the British Doctors Study. Case-control: start with cases who have the outcome and controls who don't, compare past exposures; controls may be matched.",
+ "description": [
+  "Cohort: start with people without the outcome, classify them by exposure, and follow them to see who develops it; prospective or retrospective.",
+  "Case-control: identify cases with the outcome and controls without it, and compare their past exposures; controls may be matched on age and sex."
+ ],
+ "terms": [
+  "cases",
+  "controls",
+  "exposures",
+  "matched",
+  "confounding"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "expect": [
+  "Cohort: exposure → outcome",
+  "Case-control: outcome → past exposure"
+ ],
+ "blocks": [
+  {
+   "label": "Cohort: exposure → outcome",
+   "col": 0,
+   "row": 0,
+   "note": "people without the outcome, grouped by exposure, followed forward (British Doctors Study)",
+   "colour": "a1"
+  },
+  {
+   "label": "Case-control: outcome → past exposure",
+   "col": 1,
+   "row": 0,
+   "note": "cases and matched controls compared for past exposures; good for rare outcomes",
+   "colour": "a5"
+  }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Cohort studies",
+   "unit": "u16"
+  }
+ ]
+}

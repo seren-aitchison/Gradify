@@ -1,0 +1,45 @@
+{
+ "id": "nurs-lewin-change",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Service improvement",
+ "title": "Lewin's three-step model of change",
+ "caption": "Change fails most often at the ends: without unfreezing, people see no reason to change; without refreezing, they drift back to old ways.",
+ "alt": "A chain of three steps: unfreeze (create readiness and show why change is needed); change (move to new ways of working); refreeze (embed and stabilise).",
+ "description": [
+  "Unfreeze: create readiness, show why change is needed.",
+  "Change: move to new ways of working.",
+  "Refreeze: embed and stabilise.",
+  "Force field analysis: strengthen driving forces or reduce restraining forces."
+ ],
+ "terms": [
+  "Lewin",
+  "unfreeze",
+  "change",
+  "refreeze",
+  "force field analysis",
+  "driving",
+  "restraining"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Unfreeze",
+  "Change",
+  "Refreeze"
+ ],
+ "steps": [
+  {
+   "label": "Unfreeze",
+   "note": "create readiness; why change?"
+  },
+  {
+   "label": "Change",
+   "note": "move to new ways of working"
+  },
+  {
+   "label": "Refreeze",
+   "note": "embed and stabilise"
+  }
+ ]
+}

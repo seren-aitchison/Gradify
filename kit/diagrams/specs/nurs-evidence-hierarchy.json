@@ -1,0 +1,62 @@
+{
+ "id": "nurs-evidence-hierarchy",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Research literacy",
+ "title": "A hierarchy of evidence for effectiveness",
+ "caption": "A guide, not a rule: it applies to questions about whether something works, and a well-conducted study lower down can be more trustworthy than a poor one higher up.",
+ "alt": "A pyramid from top to bottom: systematic reviews and meta-analyses of randomised controlled trials; individual RCTs; cohort studies; case-control studies; case series; expert opinion.",
+ "description": [
+  "For questions about effectiveness: systematic reviews and meta-analyses of RCTs at the top, then individual RCTs, cohort studies, case-control studies, case series and expert opinion.",
+  "The best design depends on the question: qualitative studies are best for understanding experiences."
+ ],
+ "terms": [
+  "systematic reviews",
+  "meta-analyses",
+  "randomised controlled trials",
+  "cohort studies",
+  "case-control studies",
+  "case series",
+  "expert opinion",
+  "effectiveness"
+ ],
+ "shape": "pyramid",
+ "count": 6,
+ "expect": [
+  "Systematic reviews of RCTs",
+  "RCTs",
+  "Cohort studies",
+  "Case-control studies",
+  "Case series",
+  "Expert opinion"
+ ],
+ "items": [
+  {
+   "label": "Systematic reviews of RCTs",
+   "detail": "and meta-analyses",
+   "colour": "good"
+  },
+  {
+   "label": "RCTs",
+   "detail": "individual trials",
+   "colour": "good"
+  },
+  {
+   "label": "Cohort studies",
+   "colour": "a1"
+  },
+  {
+   "label": "Case-control studies",
+   "colour": "a1"
+  },
+  {
+   "label": "Case series",
+   "colour": "a3"
+  },
+  {
+   "label": "Expert opinion",
+   "colour": "a3"
+  }
+ ]
+}

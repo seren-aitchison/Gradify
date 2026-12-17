@@ -1,0 +1,69 @@
+{
+ "id": "nurs-kotter",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Service improvement",
+ "title": "Kotter's eight steps",
+ "caption": "Kotter's steps expand Lewin's: the first four unfreeze, the next three make the change, and the last refreezes it in the culture.",
+ "alt": "A chain of eight steps: create urgency; build a guiding coalition; form a vision; communicate it; empower action and remove barriers; generate short-term wins; sustain acceleration; anchor changes in culture.",
+ "description": [
+  "Create urgency.",
+  "Build a guiding coalition.",
+  "Form a vision.",
+  "Communicate it.",
+  "Empower action and remove barriers.",
+  "Generate short-term wins.",
+  "Sustain acceleration.",
+  "Anchor changes in culture."
+ ],
+ "terms": [
+  "Kotter",
+  "urgency",
+  "guiding coalition",
+  "vision",
+  "communicate",
+  "remove barriers",
+  "short-term wins",
+  "sustain acceleration",
+  "culture"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Create urgency",
+  "Guiding coalition",
+  "Form a vision",
+  "Communicate it",
+  "Empower action",
+  "Short-term wins",
+  "Sustain acceleration",
+  "Anchor in culture"
+ ],
+ "steps": [
+  {
+   "label": "Create urgency"
+  },
+  {
+   "label": "Guiding coalition"
+  },
+  {
+   "label": "Form a vision"
+  },
+  {
+   "label": "Communicate it"
+  },
+  {
+   "label": "Empower action",
+   "note": "remove barriers"
+  },
+  {
+   "label": "Short-term wins"
+  },
+  {
+   "label": "Sustain acceleration"
+  },
+  {
+   "label": "Anchor in culture"
+  }
+ ]
+}

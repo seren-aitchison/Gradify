@@ -53,4 +53,170 @@ B.mk("u16-17", "nurs-audit-cycle", "process", "The audit cycle",
             {"label": "Collect data", "note": "on current practice"}, {"label": "Compare", "note": "against the standard"},
             {"label": "Implement change", "note": "address the gaps"}, {"label": "Re-audit", "note": "close the loop"}])
 
+B.reuse("u16-07", "nurs-cohort-vs-case-control", "Cohort and case-control designs compared")
+
+B.mk("u16-01", "nurs-pico", "blocks", "PICO: building a focused question",
+     "Each element becomes part of the search and decides which studies are relevant. A vague question finds thousands of papers; a PICO question finds the few that answer it.",
+     "Four boxes with a worked example. Population: adults with venous leg ulcers. Intervention: four-layer compression. Comparison: short-stretch bandaging. Outcome: healing at 12 weeks.",
+     ["Population or problem: adults with venous leg ulcers.", "Intervention: four-layer compression.", "Comparison: short-stretch bandaging.", "Outcome: healing at 12 weeks.", "SPIDER suits qualitative questions."],
+     terms=["Population", "Intervention", "Comparison", "Outcome", "venous leg ulcers", "four-layer compression", "short-stretch bandaging", "healing at 12 weeks", "SPIDER"],
+     cols=4, rows=1, cover=True, rowH=130, expect=["P: Population", "I: Intervention", "C: Comparison", "O: Outcome"],
+     blocks=[{"label": "P: Population", "col": 0, "row": 0, "note": "adults with venous leg ulcers", "colour": "a1"}, {"label": "I: Intervention", "col": 1, "row": 0, "note": "four-layer compression", "colour": "a5"},
+             {"label": "C: Comparison", "col": 2, "row": 0, "note": "short-stretch bandaging", "colour": "a4"}, {"label": "O: Outcome", "col": 3, "row": 0, "note": "healing at 12 weeks", "colour": "a3"}])
+
+B.mk("u16-01", "nurs-evidence-hierarchy", "layers", "A hierarchy of evidence for effectiveness",
+     "A guide, not a rule: it applies to questions about whether something works, and a well-conducted study lower down can be more trustworthy than a poor one higher up.",
+     "A pyramid from top to bottom: systematic reviews and meta-analyses of randomised controlled trials; individual RCTs; cohort studies; case-control studies; case series; expert opinion.",
+     ["For questions about effectiveness: systematic reviews and meta-analyses of RCTs at the top, then individual RCTs, cohort studies, case-control studies, case series and expert opinion.",
+      "The best design depends on the question: qualitative studies are best for understanding experiences."],
+     terms=["systematic reviews", "meta-analyses", "randomised controlled trials", "cohort studies", "case-control studies", "case series", "expert opinion", "effectiveness"],
+     shows="A hierarchy of evidence for effectiveness",
+     shape="pyramid", count=6, expect=["Systematic reviews of RCTs", "RCTs", "Cohort studies", "Case-control studies", "Case series", "Expert opinion"],
+     items=[{"label": "Systematic reviews of RCTs", "detail": "and meta-analyses", "colour": "good"}, {"label": "RCTs", "detail": "individual trials", "colour": "good"},
+            {"label": "Cohort studies", "colour": "a1"}, {"label": "Case-control studies", "colour": "a1"}, {"label": "Case series", "colour": "a3"}, {"label": "Expert opinion", "colour": "a3"}])
+
+B.mk("u16-03", "nurs-qual-approaches", "blocks", "Qualitative approaches",
+     "Each approach asks a different kind of question about experience, culture or process, and shapes how data are collected and analysed.",
+     "Five boxes: phenomenology (lived experience); grounded theory (theory from data); ethnography (cultures, through observation); narrative inquiry (people's stories); descriptive qualitative (describes experience without a specific tradition).",
+     ["Phenomenology: lived experience, such as living with chronic pain.", "Grounded theory: develops theory from data, such as how nurses decide to escalate.", "Ethnography: cultures and groups through observation, such as the culture of a ward.",
+      "Narrative inquiry: people's stories.", "Descriptive qualitative: describes experiences without a specific philosophical tradition."],
+     terms=["Phenomenology", "lived experience", "Grounded theory", "theory from data", "Ethnography", "observation", "Narrative inquiry", "Descriptive qualitative"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Phenomenology", "col": 0, "row": 0, "note": "lived experience: living with chronic pain", "colour": "a1"}, {"label": "Grounded theory", "col": 1, "row": 0, "note": "builds theory from data: how nurses escalate", "colour": "a5"},
+             {"label": "Ethnography", "col": 2, "row": 0, "note": "culture, by observation: a ward's culture", "colour": "a4"}, {"label": "Narrative inquiry", "col": 0, "row": 1, "note": "people's stories", "colour": "a3"},
+             {"label": "Descriptive qualitative", "col": 1, "row": 1, "note": "describes experience without a specific tradition", "colour": "a2", "cs": 2}])
+
+B.mk("u16-06", "nurs-trial-phases", "process", "Phases of medicine trials",
+     "Each phase answers a bigger question in more people. Rare side effects often appear only after licensing, which is why phase IV surveillance and Yellow Card reporting matter.",
+     "A chain of four phases: phase I, first in humans, small numbers, safety and dosing; phase II, effectiveness and side effects in people with the condition; phase III, larger trials against standard treatment that support licensing; phase IV, post-marketing surveillance.",
+     ["Phase I: first in humans, small numbers, safety and dosing.", "Phase II: effectiveness and side effects in people with the condition.", "Phase III: larger trials comparing with standard treatment; supports licensing.", "Phase IV: post-marketing surveillance of long-term effects and rare side effects."],
+     terms=["Phase I", "safety and dosing", "Phase II", "Phase III", "standard treatment", "licensing", "Phase IV", "post-marketing surveillance", "rare side effects"],
+     kind="chain", expect=["Phase I", "Phase II", "Phase III", "Phase IV"],
+     steps=[{"label": "Phase I", "note": "first in humans; safety and dosing"}, {"label": "Phase II", "note": "effectiveness and side effects"},
+            {"label": "Phase III", "note": "larger, vs standard treatment; licensing"}, {"label": "Phase IV", "note": "after licensing: long-term and rare effects"}])
+
+B.mk("u16-08", "nurs-cohort-vs-case-control", "blocks", "Cohort and case-control designs compared",
+     "The two designs run in opposite directions. A cohort starts from exposure and waits for outcomes; a case-control study starts from the outcome and looks back for exposures, which makes it efficient for rare diseases.",
+     "Two boxes. Cohort: start with people without the outcome, classify by exposure, follow forward to see who develops it (prospective, or retrospective from records); example, the British Doctors Study. Case-control: start with cases who have the outcome and controls who don't, compare past exposures; controls may be matched.",
+     ["Cohort: start with people without the outcome, classify them by exposure, and follow them to see who develops it; prospective or retrospective.", "Case-control: identify cases with the outcome and controls without it, and compare their past exposures; controls may be matched on age and sex."],
+     terms=["cases", "controls", "exposures", "matched", "confounding"],
+     cols=2, rows=1, cover=True, rowH=160, expect=["Cohort: exposure → outcome", "Case-control: outcome → past exposure"],
+     blocks=[{"label": "Cohort: exposure → outcome", "col": 0, "row": 0, "note": "people without the outcome, grouped by exposure, followed forward (British Doctors Study)", "colour": "a1"},
+             {"label": "Case-control: outcome → past exposure", "col": 1, "row": 0, "note": "cases and matched controls compared for past exposures; good for rare outcomes", "colour": "a5"}])
+
+B.mk("u16-08", "nurs-odds-ratio", "blocks", "Working out an odds ratio",
+     "A worked example: 100 cases and 100 controls. The odds of exposure are 60 to 40 among cases and 30 to 70 among controls, so the odds ratio is 1.5 ÷ 0.43 = 3.5: exposure is associated with the outcome.",
+     "A table. Cases: 60 exposed, 40 not, odds of exposure 1.5. Controls: 30 exposed, 70 not, odds 0.43. Odds ratio 1.5 divided by 0.43 is 3.5, above 1, suggesting an association.",
+     ["Compare the odds of exposure among cases with the odds of exposure among controls.", "Here: cases 60 exposed to 40 not (odds 1.5); controls 30 to 70 (odds 0.43); odds ratio 3.5.",
+      "An odds ratio above 1 suggests an association; below 1 a protective association; 1 no association."],
+     terms=["odds of exposure", "cases", "controls", "odds ratio above 1", "protective", "no association"],
+     shows="A worked odds ratio",
+     cols=2, rows=2, cover=True, rowH=92, expect=["Cases: odds 60 ÷ 40 = 1.5", "Controls: odds 30 ÷ 70 = 0.43", "Odds ratio = 1.5 ÷ 0.43 = 3.5"],
+     blocks=[{"label": "Cases: odds 60 ÷ 40 = 1.5", "col": 0, "row": 0, "note": "100 with the outcome: 60 exposed, 40 not", "colour": "a3"},
+             {"label": "Controls: odds 30 ÷ 70 = 0.43", "col": 1, "row": 0, "note": "100 without it: 30 exposed, 70 not", "colour": "a1"},
+             {"label": "Odds ratio = 1.5 ÷ 0.43 = 3.5", "col": 0, "row": 1, "note": "above 1: exposure associated with the outcome (1 = none; below 1 = protective)", "colour": "a5", "cs": 2}])
+
+B.mk("u16-09", "nurs-sr-stages", "process", "Stages of a systematic review",
+     "What makes a review systematic is that every stage is planned in advance and reported, so another team could repeat it and the risk of cherry-picking is reduced.",
+     "A chain of seven stages: define the question and register a protocol; search comprehensively; screen, usually by two reviewers; extract data; assess risk of bias; synthesise, with meta-analysis where appropriate; rate certainty and conclude.",
+     ["Define the question (PICO) and register a protocol, such as on PROSPERO.", "Comprehensive search of multiple databases and grey literature.", "Screening against inclusion criteria, usually by two reviewers independently.", "Data extraction.",
+      "Risk of bias assessment.", "Synthesis: narrative and, where appropriate, meta-analysis.", "Rating certainty of evidence and drawing conclusions."],
+     terms=["protocol", "PROSPERO", "Comprehensive search", "grey literature", "Screening", "two reviewers", "Data extraction", "Risk of bias", "Synthesis", "meta-analysis", "certainty"],
+     kind="chain", expect=["Question and protocol", "Search", "Screen", "Extract", "Risk of bias", "Synthesise", "Rate certainty"],
+     steps=[{"label": "Question and protocol", "note": "PICO; register (PROSPERO)"}, {"label": "Search", "note": "many databases and grey literature"}, {"label": "Screen", "note": "two reviewers, independently"},
+            {"label": "Extract", "note": "data from each study"}, {"label": "Risk of bias", "note": "e.g. the Cochrane tool"}, {"label": "Synthesise", "note": "narrative; meta-analysis where appropriate"},
+            {"label": "Rate certainty", "note": "and draw conclusions"}])
+
+B.mk("u16-10", "nurs-forest-plot", "graph", "Reading a forest plot",
+     "Four illustrative trials, each with an odds ratio and 95% confidence interval. Each trial's interval crosses 1, but pooling them (inverse-variance weighting on the log scale) gives 0.81 (0.68 to 0.95): a diamond that doesn't cross the line of no effect.",
+     "A forest plot. Study A: odds ratio 0.70, interval 0.45 to 1.10. Study B: 0.80, 0.60 to 1.05. Study C: 0.60, 0.35 to 1.02. Study D: 0.90, 0.70 to 1.15. Each interval crosses the vertical line of no effect at 1. The pooled diamond at the bottom is centred on 0.81 and runs from 0.68 to 0.95, entirely left of 1, favouring the intervention.",
+     ["Each study is a point estimate with a horizontal line for its confidence interval.", "The pooled estimate is a diamond: its centre is the combined effect and its width the confidence interval.",
+      "The vertical line of no effect is at 1 for ratios.", "If the diamond doesn't cross the line of no effect, the pooled result is statistically significant."],
+     terms=["point estimate", "confidence interval", "pooled estimate", "diamond", "line of no effect", "statistically significant"],
+     labelHalo=True, range={"x": [0.2, 1.6], "y": [0, 6]}, ticks=[[0.25, 0.5, 0.75, 1, 1.25, 1.5], []], height=[340, 330], xLabelBelow=True,
+     axisLabels=["odds ratio (log-pooled); left of 1 favours the intervention", ""],
+     marks=[{"x": 1, "to": 6, "label": "line of no effect"}],
+     series=[{"points": [[0.45, 5], [1.10, 5]], "colour": "a1", "label": "A 0.70", "labelAt": [1.16, 5]},
+             {"points": [[0.60, 4], [1.05, 4]], "colour": "a1", "label": "B 0.80", "labelAt": [1.16, 4]},
+             {"points": [[0.35, 3], [1.02, 3]], "colour": "a1", "label": "C 0.60", "labelAt": [1.16, 3]},
+             {"points": [[0.70, 2], [1.15, 2]], "colour": "a1", "label": "D 0.90", "labelAt": [1.2, 2]},
+             {"points": [[0.684, 0.9], [0.805, 1.2], [0.948, 0.9], [0.805, 0.6], [0.684, 0.9]], "colour": "good", "width": 3, "label": "pooled 0.81 (0.68–0.95)", "labelAt": [1.0, 0.9]}],
+     checks=[{"type": "forest", "studies": [[0.70, 0.45, 1.10], [0.80, 0.60, 1.05], [0.60, 0.35, 1.02], [0.90, 0.70, 1.15]], "pooled": [0.805, 0.684, 0.948],
+              "name": "the diamond (0.81, 0.68 to 0.95) is the inverse-variance pool of the four studies"},
+             {"type": "forest", "studies": [[0.70, 0.45, 1.10]], "pooled": [0.70, 0.45, 1.10], "name": "a single study pools to itself (the check's own sanity test)"}],
+     points=[{"x": 0.70, "y": 5, "colour": "a1"}, {"x": 0.80, "y": 4, "colour": "a1"}, {"x": 0.60, "y": 3, "colour": "a1"}, {"x": 0.90, "y": 2, "colour": "a1"}])
+
+B.mk("u16-11", "nurs-appraisal-questions", "process", "Three core questions of critical appraisal",
+     "In order: there is no point judging the size of a result that isn't valid, and no point applying a valid, important result to patients it doesn't fit.",
+     "A chain of three questions: are the results valid; what are the results; will the results help locally?",
+     ["Are the results valid? Appropriate design, bias minimised, participants and outcomes well defined.", "What are the results? How large and precise is the effect; statistically and clinically significant?",
+      "Will the results help locally? Similar participants and setting; benefits worth harms and costs; feasible."],
+     terms=["Are the results valid?", "What are the results?", "Will the results help locally?", "bias", "precise", "clinically significant"],
+     kind="chain", expect=["Valid?", "Results?", "Help locally?"],
+     steps=[{"label": "Valid?", "note": "design, bias, definitions"}, {"label": "Results?", "note": "size, precision, clinical significance"}, {"label": "Help locally?", "note": "similar patients; benefits vs harms; feasible"}])
+
+B.mk("u16-18", "nurs-error-types", "blocks", "Types of error and the right response",
+     "Blaming people for slips doesn't prevent them; redesigning the system does. Each type of error needs a different response.",
+     "Three boxes: slips and lapses, execution failures such as picking up the wrong vial while distracted, answered by system redesign; mistakes, planning failures, answered by training for knowledge gaps; violations, deliberate deviations often from workarounds, answered by understanding why they occur.",
+     ["Slips and lapses: execution failures, such as picking up the wrong vial while distracted.", "Mistakes: planning failures (a wrong decision).", "Violations: deliberate deviations from rules, often from workarounds in poorly designed systems.",
+      "Responses differ: system redesign for slips, training for knowledge gaps, and understanding why violations occur."],
+     terms=["Slips and lapses", "execution failures", "Mistakes", "planning failures", "Violations", "workarounds", "system redesign", "training"],
+     cols=3, rows=1, cover=True, rowH=150, expect=["Slips and lapses", "Mistakes", "Violations"],
+     blocks=[{"label": "Slips and lapses", "col": 0, "row": 0, "note": "execution failures (wrong vial, distracted) → redesign the system", "colour": "a1"},
+             {"label": "Mistakes", "col": 1, "row": 0, "note": "planning failures (wrong decision) → training for knowledge gaps", "colour": "a5"},
+             {"label": "Violations", "col": 2, "row": 0, "note": "deliberate deviations, often workarounds → understand why", "colour": "a3"}])
+
+B.mk("u16-19", "nurs-seips", "process", "The SEIPS model",
+     "Outcomes come from processes, and processes are shaped by the whole work system. To change outcomes safely, change the system, not just the person at the sharp end.",
+     "A chain of three parts: the work system (person, tasks, tools and technology, physical environment, organisation, external environment) shapes processes (care and other work), which produce outcomes for patients, staff and organisations.",
+     ["The work system: person, tasks, tools and technology, physical environment, organisation and external environment.", "It shapes processes: care and other work.", "Which produce outcomes for patients, staff and organisations."],
+     terms=["SEIPS", "work system", "tasks", "tools and technology", "physical environment", "organisation", "processes", "outcomes"],
+     kind="chain", expect=["Work system", "Processes", "Outcomes"],
+     steps=[{"label": "Work system", "note": "person, tasks, tools, environment, organisation"}, {"label": "Processes", "note": "care and other work"}, {"label": "Outcomes", "note": "for patients, staff, organisations"}])
+
+B.mk("u16-22", "nurs-tuckman", "process", "Tuckman's stages of team development",
+     "Conflict in the storming stage is normal, not a sign of failure. Healthcare teams re-form often as staff rotate, so they pass through these stages repeatedly.",
+     "A chain of five stages: forming, storming, norming, performing and adjourning.",
+     ["Forming.", "Storming.", "Norming.", "Performing.", "Adjourning (added later).", "Teams change often in healthcare, so they frequently re-form."],
+     terms=["Tuckman", "forming", "storming", "norming", "performing", "adjourning", "re-form"],
+     kind="chain", expect=["Forming", "Storming", "Norming", "Performing", "Adjourning"],
+     steps=[{"label": "Forming", "note": "polite; finding roles"}, {"label": "Storming", "note": "conflict over roles and ways"}, {"label": "Norming", "note": "agreed ways of working"},
+            {"label": "Performing", "note": "effective, interdependent"}, {"label": "Adjourning", "note": "the team disbands"}])
+
+B.mk("u16-25", "nurs-lewin-change", "process", "Lewin's three-step model of change",
+     "Change fails most often at the ends: without unfreezing, people see no reason to change; without refreezing, they drift back to old ways.",
+     "A chain of three steps: unfreeze (create readiness and show why change is needed); change (move to new ways of working); refreeze (embed and stabilise).",
+     ["Unfreeze: create readiness, show why change is needed.", "Change: move to new ways of working.", "Refreeze: embed and stabilise.", "Force field analysis: strengthen driving forces or reduce restraining forces."],
+     terms=["Lewin", "unfreeze", "change", "refreeze", "force field analysis", "driving", "restraining"],
+     kind="chain", expect=["Unfreeze", "Change", "Refreeze"],
+     steps=[{"label": "Unfreeze", "note": "create readiness; why change?"}, {"label": "Change", "note": "move to new ways of working"}, {"label": "Refreeze", "note": "embed and stabilise"}])
+
+B.mk("u16-25", "nurs-kotter", "process", "Kotter's eight steps",
+     "Kotter's steps expand Lewin's: the first four unfreeze, the next three make the change, and the last refreezes it in the culture.",
+     "A chain of eight steps: create urgency; build a guiding coalition; form a vision; communicate it; empower action and remove barriers; generate short-term wins; sustain acceleration; anchor changes in culture.",
+     ["Create urgency.", "Build a guiding coalition.", "Form a vision.", "Communicate it.", "Empower action and remove barriers.", "Generate short-term wins.", "Sustain acceleration.", "Anchor changes in culture."],
+     terms=["Kotter", "urgency", "guiding coalition", "vision", "communicate", "remove barriers", "short-term wins", "sustain acceleration", "culture"],
+     shows="Kotter's eight steps",
+     kind="chain", expect=["Create urgency", "Guiding coalition", "Form a vision", "Communicate it", "Empower action", "Short-term wins", "Sustain acceleration", "Anchor in culture"],
+     steps=[{"label": "Create urgency"}, {"label": "Guiding coalition"}, {"label": "Form a vision"}, {"label": "Communicate it"}, {"label": "Empower action", "note": "remove barriers"},
+            {"label": "Short-term wins"}, {"label": "Sustain acceleration"}, {"label": "Anchor in culture"}])
+
+B.mk("u16-26", "nurs-governance-pillars", "radial", "The pillars of clinical governance",
+     "Clinical governance is the framework through which organisations are accountable for improving quality and safeguarding standards. Openness and transparency run through every pillar.",
+     "Clinical governance in the centre with five pillars around it: clinical effectiveness, clinical audit, risk management, education and training, and patient and public involvement.",
+     ["Clinical effectiveness: evidence-based practice and guidelines.", "Clinical audit: measuring against standards.", "Risk management: identifying and reducing risks, incident reporting and learning.", "Education and training.",
+      "Patient and public involvement: experience, feedback and complaints.", "Information and staffing are also commonly included; openness and transparency run through all of them."],
+     terms=["Clinical effectiveness", "Clinical audit", "Risk management", "Education and training", "Patient and public involvement", "Openness and transparency"],
+     count=6, inward=True, centre={"label": "Clinical governance", "note": "openness throughout"},
+     arms=[{"label": "Clinical effectiveness", "note": "evidence, guidelines", "dir": 0}, {"label": "Clinical audit", "note": "against standards", "dir": 72}, {"label": "Risk management", "note": "incidents, learning", "dir": 144},
+           {"label": "Education and training", "dir": 216}, {"label": "Patient and public involvement", "dir": 288}])
+
+B.mk("u16-27", "nurs-risk-matrix", "blocks", "The 5×5 risk matrix",
+     "Score = likelihood (L1 rare to L5 almost certain) × consequence (C1 negligible to C5 catastrophic), from 1 to 25. The bands shown (1–3 low, 4–6 moderate, 8–12 high, 15–25 extreme) are a common scheme; organisations set their own, and the score decides priority and who manages the risk.",
+     "A grid with likelihood (L) from 5, almost certain, at the top to 1, rare, at the bottom, and consequence (C) from 1, negligible, to 5, catastrophic, across. Each cell is the product: the top-right cell is 25, the bottom-left 1. Low scores are green, then moderate, high and extreme in red.",
+     ["A common 5×5 matrix scores likelihood (1 rare to 5 almost certain) and consequence (1 negligible to 5 catastrophic).", "Risk score = likelihood × consequence (1 to 25), usually rated low, moderate, high or extreme.", "Scores guide priority and the level at which the risk is managed."],
+     terms=["5×5 matrix", "likelihood", "consequence", "rare", "almost certain", "negligible", "catastrophic", "low, moderate, high or extreme"],
+     cols=6, rows=6, cover=True, rowH=52, narrowGrid=True, narrowRowH=46,
+     blocks=[{'label': 'L × C', 'col': 0, 'row': 0, 'colour': 'a5'}, {'label': 'C1', 'col': 1, 'row': 0, 'colour': 'a5'}, {'label': 'C2', 'col': 2, 'row': 0, 'colour': 'a5'}, {'label': 'C3', 'col': 3, 'row': 0, 'colour': 'a5'}, {'label': 'C4', 'col': 4, 'row': 0, 'colour': 'a5'}, {'label': 'C5', 'col': 5, 'row': 0, 'colour': 'a5'}, {'label': 'L5', 'col': 0, 'row': 1, 'colour': 'a5'}, {'label': '5', 'col': 1, 'row': 1, 'colour': 'a4'}, {'label': '10', 'col': 2, 'row': 1, 'colour': 'a3'}, {'label': '15', 'col': 3, 'row': 1, 'colour': 'bad'}, {'label': '20', 'col': 4, 'row': 1, 'colour': 'bad'}, {'label': '25', 'col': 5, 'row': 1, 'colour': 'bad'}, {'label': 'L4', 'col': 0, 'row': 2, 'colour': 'a5'}, {'label': '4', 'col': 1, 'row': 2, 'colour': 'a4'}, {'label': '8', 'col': 2, 'row': 2, 'colour': 'a3'}, {'label': '12', 'col': 3, 'row': 2, 'colour': 'a3'}, {'label': '16', 'col': 4, 'row': 2, 'colour': 'bad'}, {'label': '20', 'col': 5, 'row': 2, 'colour': 'bad'}, {'label': 'L3', 'col': 0, 'row': 3, 'colour': 'a5'}, {'label': '3', 'col': 1, 'row': 3, 'colour': 'good'}, {'label': '6', 'col': 2, 'row': 3, 'colour': 'a4'}, {'label': '9', 'col': 3, 'row': 3, 'colour': 'a3'}, {'label': '12', 'col': 4, 'row': 3, 'colour': 'a3'}, {'label': '15', 'col': 5, 'row': 3, 'colour': 'bad'}, {'label': 'L2', 'col': 0, 'row': 4, 'colour': 'a5'}, {'label': '2', 'col': 1, 'row': 4, 'colour': 'good'}, {'label': '4', 'col': 2, 'row': 4, 'colour': 'a4'}, {'label': '6', 'col': 3, 'row': 4, 'colour': 'a4'}, {'label': '8', 'col': 4, 'row': 4, 'colour': 'a3'}, {'label': '10', 'col': 5, 'row': 4, 'colour': 'a3'}, {'label': 'L1', 'col': 0, 'row': 5, 'colour': 'a5'}, {'label': '1', 'col': 1, 'row': 5, 'colour': 'good'}, {'label': '2', 'col': 2, 'row': 5, 'colour': 'good'}, {'label': '3', 'col': 3, 'row': 5, 'colour': 'good'}, {'label': '4', 'col': 4, 'row': 5, 'colour': 'a4'}, {'label': '5', 'col': 5, 'row': 5, 'colour': 'a4'}])
+
 B.save()

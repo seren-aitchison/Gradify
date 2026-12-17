@@ -1,0 +1,69 @@
+{
+ "id": "nurs-qual-approaches",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Qualitative research",
+ "title": "Qualitative approaches",
+ "caption": "Each approach asks a different kind of question about experience, culture or process, and shapes how data are collected and analysed.",
+ "alt": "Five boxes: phenomenology (lived experience); grounded theory (theory from data); ethnography (cultures, through observation); narrative inquiry (people's stories); descriptive qualitative (describes experience without a specific tradition).",
+ "description": [
+  "Phenomenology: lived experience, such as living with chronic pain.",
+  "Grounded theory: develops theory from data, such as how nurses decide to escalate.",
+  "Ethnography: cultures and groups through observation, such as the culture of a ward.",
+  "Narrative inquiry: people's stories.",
+  "Descriptive qualitative: describes experiences without a specific philosophical tradition."
+ ],
+ "terms": [
+  "Phenomenology",
+  "lived experience",
+  "Grounded theory",
+  "theory from data",
+  "Ethnography",
+  "observation",
+  "Narrative inquiry",
+  "Descriptive qualitative"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Phenomenology",
+   "col": 0,
+   "row": 0,
+   "note": "lived experience: living with chronic pain",
+   "colour": "a1"
+  },
+  {
+   "label": "Grounded theory",
+   "col": 1,
+   "row": 0,
+   "note": "builds theory from data: how nurses escalate",
+   "colour": "a5"
+  },
+  {
+   "label": "Ethnography",
+   "col": 2,
+   "row": 0,
+   "note": "culture, by observation: a ward's culture",
+   "colour": "a4"
+  },
+  {
+   "label": "Narrative inquiry",
+   "col": 0,
+   "row": 1,
+   "note": "people's stories",
+   "colour": "a3"
+  },
+  {
+   "label": "Descriptive qualitative",
+   "col": 1,
+   "row": 1,
+   "note": "describes experience without a specific tradition",
+   "colour": "a2",
+   "cs": 2
+  }
+ ]
+}

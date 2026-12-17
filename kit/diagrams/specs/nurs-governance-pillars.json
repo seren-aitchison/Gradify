@@ -1,0 +1,57 @@
+{
+ "id": "nurs-governance-pillars",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Clinical governance",
+ "title": "The pillars of clinical governance",
+ "caption": "Clinical governance is the framework through which organisations are accountable for improving quality and safeguarding standards. Openness and transparency run through every pillar.",
+ "alt": "Clinical governance in the centre with five pillars around it: clinical effectiveness, clinical audit, risk management, education and training, and patient and public involvement.",
+ "description": [
+  "Clinical effectiveness: evidence-based practice and guidelines.",
+  "Clinical audit: measuring against standards.",
+  "Risk management: identifying and reducing risks, incident reporting and learning.",
+  "Education and training.",
+  "Patient and public involvement: experience, feedback and complaints.",
+  "Information and staffing are also commonly included; openness and transparency run through all of them."
+ ],
+ "terms": [
+  "Clinical effectiveness",
+  "Clinical audit",
+  "Risk management",
+  "Education and training",
+  "Patient and public involvement",
+  "Openness and transparency"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Clinical governance",
+  "note": "openness throughout"
+ },
+ "arms": [
+  {
+   "label": "Clinical effectiveness",
+   "note": "evidence, guidelines",
+   "dir": 0
+  },
+  {
+   "label": "Clinical audit",
+   "note": "against standards",
+   "dir": 72
+  },
+  {
+   "label": "Risk management",
+   "note": "incidents, learning",
+   "dir": 144
+  },
+  {
+   "label": "Education and training",
+   "dir": 216
+  },
+  {
+   "label": "Patient and public involvement",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "nurs-trial-phases",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Clinical trials",
+ "title": "Phases of medicine trials",
+ "caption": "Each phase answers a bigger question in more people. Rare side effects often appear only after licensing, which is why phase IV surveillance and Yellow Card reporting matter.",
+ "alt": "A chain of four phases: phase I, first in humans, small numbers, safety and dosing; phase II, effectiveness and side effects in people with the condition; phase III, larger trials against standard treatment that support licensing; phase IV, post-marketing surveillance.",
+ "description": [
+  "Phase I: first in humans, small numbers, safety and dosing.",
+  "Phase II: effectiveness and side effects in people with the condition.",
+  "Phase III: larger trials comparing with standard treatment; supports licensing.",
+  "Phase IV: post-marketing surveillance of long-term effects and rare side effects."
+ ],
+ "terms": [
+  "Phase I",
+  "safety and dosing",
+  "Phase II",
+  "Phase III",
+  "standard treatment",
+  "licensing",
+  "Phase IV",
+  "post-marketing surveillance",
+  "rare side effects"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Phase I",
+  "Phase II",
+  "Phase III",
+  "Phase IV"
+ ],
+ "steps": [
+  {
+   "label": "Phase I",
+   "note": "first in humans; safety and dosing"
+  },
+  {
+   "label": "Phase II",
+   "note": "effectiveness and side effects"
+  },
+  {
+   "label": "Phase III",
+   "note": "larger, vs standard treatment; licensing"
+  },
+  {
+   "label": "Phase IV",
+   "note": "after licensing: long-term and rare effects"
+  }
+ ]
+}

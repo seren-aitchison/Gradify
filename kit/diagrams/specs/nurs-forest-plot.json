@@ -1,0 +1,238 @@
+{
+ "id": "nurs-forest-plot",
+ "renderer": "graph",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Meta-analysis",
+ "title": "Reading a forest plot",
+ "caption": "Four illustrative trials, each with an odds ratio and 95% confidence interval. Each trial's interval crosses 1, but pooling them (inverse-variance weighting on the log scale) gives 0.81 (0.68 to 0.95): a diamond that doesn't cross the line of no effect.",
+ "alt": "A forest plot. Study A: odds ratio 0.70, interval 0.45 to 1.10. Study B: 0.80, 0.60 to 1.05. Study C: 0.60, 0.35 to 1.02. Study D: 0.90, 0.70 to 1.15. Each interval crosses the vertical line of no effect at 1. The pooled diamond at the bottom is centred on 0.81 and runs from 0.68 to 0.95, entirely left of 1, favouring the intervention.",
+ "description": [
+  "Each study is a point estimate with a horizontal line for its confidence interval.",
+  "The pooled estimate is a diamond: its centre is the combined effect and its width the confidence interval.",
+  "The vertical line of no effect is at 1 for ratios.",
+  "If the diamond doesn't cross the line of no effect, the pooled result is statistically significant."
+ ],
+ "terms": [
+  "point estimate",
+  "confidence interval",
+  "pooled estimate",
+  "diamond",
+  "line of no effect",
+  "statistically significant"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0.2,
+   1.6
+  ],
+  "y": [
+   0,
+   6
+  ]
+ },
+ "ticks": [
+  [
+   0.25,
+   0.5,
+   0.75,
+   1,
+   1.25,
+   1.5
+  ],
+  []
+ ],
+ "height": [
+  340,
+  330
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "odds ratio (log-pooled); left of 1 favours the intervention",
+  ""
+ ],
+ "marks": [
+  {
+   "x": 1,
+   "to": 6,
+   "label": "line of no effect"
+  }
+ ],
+ "series": [
+  {
+   "points": [
+    [
+     0.45,
+     5
+    ],
+    [
+     1.1,
+     5
+    ]
+   ],
+   "colour": "a1",
+   "label": "A 0.70",
+   "labelAt": [
+    1.16,
+    5
+   ]
+  },
+  {
+   "points": [
+    [
+     0.6,
+     4
+    ],
+    [
+     1.05,
+     4
+    ]
+   ],
+   "colour": "a1",
+   "label": "B 0.80",
+   "labelAt": [
+    1.16,
+    4
+   ]
+  },
+  {
+   "points": [
+    [
+     0.35,
+     3
+    ],
+    [
+     1.02,
+     3
+    ]
+   ],
+   "colour": "a1",
+   "label": "C 0.60",
+   "labelAt": [
+    1.16,
+    3
+   ]
+  },
+  {
+   "points": [
+    [
+     0.7,
+     2
+    ],
+    [
+     1.15,
+     2
+    ]
+   ],
+   "colour": "a1",
+   "label": "D 0.90",
+   "labelAt": [
+    1.2,
+    2
+   ]
+  },
+  {
+   "points": [
+    [
+     0.684,
+     0.9
+    ],
+    [
+     0.805,
+     1.2
+    ],
+    [
+     0.948,
+     0.9
+    ],
+    [
+     0.805,
+     0.6
+    ],
+    [
+     0.684,
+     0.9
+    ]
+   ],
+   "colour": "good",
+   "width": 3,
+   "label": "pooled 0.81 (0.68–0.95)",
+   "labelAt": [
+    1.0,
+    0.9
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "forest",
+   "studies": [
+    [
+     0.7,
+     0.45,
+     1.1
+    ],
+    [
+     0.8,
+     0.6,
+     1.05
+    ],
+    [
+     0.6,
+     0.35,
+     1.02
+    ],
+    [
+     0.9,
+     0.7,
+     1.15
+    ]
+   ],
+   "pooled": [
+    0.805,
+    0.684,
+    0.948
+   ],
+   "name": "the diamond (0.81, 0.68 to 0.95) is the inverse-variance pool of the four studies"
+  },
+  {
+   "type": "forest",
+   "studies": [
+    [
+     0.7,
+     0.45,
+     1.1
+    ]
+   ],
+   "pooled": [
+    0.7,
+    0.45,
+    1.1
+   ],
+   "name": "a single study pools to itself (the check's own sanity test)"
+  }
+ ],
+ "points": [
+  {
+   "x": 0.7,
+   "y": 5,
+   "colour": "a1"
+  },
+  {
+   "x": 0.8,
+   "y": 4,
+   "colour": "a1"
+  },
+  {
+   "x": 0.6,
+   "y": 3,
+   "colour": "a1"
+  },
+  {
+   "x": 0.9,
+   "y": 2,
+   "colour": "a1"
+  }
+ ]
+}

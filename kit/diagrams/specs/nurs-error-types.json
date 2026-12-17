@@ -1,0 +1,58 @@
+{
+ "id": "nurs-error-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Patient safety",
+ "title": "Types of error and the right response",
+ "caption": "Blaming people for slips doesn't prevent them; redesigning the system does. Each type of error needs a different response.",
+ "alt": "Three boxes: slips and lapses, execution failures such as picking up the wrong vial while distracted, answered by system redesign; mistakes, planning failures, answered by training for knowledge gaps; violations, deliberate deviations often from workarounds, answered by understanding why they occur.",
+ "description": [
+  "Slips and lapses: execution failures, such as picking up the wrong vial while distracted.",
+  "Mistakes: planning failures (a wrong decision).",
+  "Violations: deliberate deviations from rules, often from workarounds in poorly designed systems.",
+  "Responses differ: system redesign for slips, training for knowledge gaps, and understanding why violations occur."
+ ],
+ "terms": [
+  "Slips and lapses",
+  "execution failures",
+  "Mistakes",
+  "planning failures",
+  "Violations",
+  "workarounds",
+  "system redesign",
+  "training"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Slips and lapses",
+  "Mistakes",
+  "Violations"
+ ],
+ "blocks": [
+  {
+   "label": "Slips and lapses",
+   "col": 0,
+   "row": 0,
+   "note": "execution failures (wrong vial, distracted) → redesign the system",
+   "colour": "a1"
+  },
+  {
+   "label": "Mistakes",
+   "col": 1,
+   "row": 0,
+   "note": "planning failures (wrong decision) → training for knowledge gaps",
+   "colour": "a5"
+  },
+  {
+   "label": "Violations",
+   "col": 2,
+   "row": 0,
+   "note": "deliberate deviations, often workarounds → understand why",
+   "colour": "a3"
+  }
+ ]
+}

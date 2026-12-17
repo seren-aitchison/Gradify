@@ -1,0 +1,57 @@
+{
+ "id": "nurs-tuckman",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Teamwork",
+ "title": "Tuckman's stages of team development",
+ "caption": "Conflict in the storming stage is normal, not a sign of failure. Healthcare teams re-form often as staff rotate, so they pass through these stages repeatedly.",
+ "alt": "A chain of five stages: forming, storming, norming, performing and adjourning.",
+ "description": [
+  "Forming.",
+  "Storming.",
+  "Norming.",
+  "Performing.",
+  "Adjourning (added later).",
+  "Teams change often in healthcare, so they frequently re-form."
+ ],
+ "terms": [
+  "Tuckman",
+  "forming",
+  "storming",
+  "norming",
+  "performing",
+  "adjourning",
+  "re-form"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Forming",
+  "Storming",
+  "Norming",
+  "Performing",
+  "Adjourning"
+ ],
+ "steps": [
+  {
+   "label": "Forming",
+   "note": "polite; finding roles"
+  },
+  {
+   "label": "Storming",
+   "note": "conflict over roles and ways"
+  },
+  {
+   "label": "Norming",
+   "note": "agreed ways of working"
+  },
+  {
+   "label": "Performing",
+   "note": "effective, interdependent"
+  },
+  {
+   "label": "Adjourning",
+   "note": "the team disbands"
+  }
+ ]
+}

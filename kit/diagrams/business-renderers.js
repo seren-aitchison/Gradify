@@ -438,18 +438,19 @@ function blocks(spec, W, narrow) {
   const size = SZ(narrow, 13);
   let s = title(spec, W);
   const y0 = pad(spec);
-  if (narrow) {
+  // narrowGrid keeps the grid on a phone, for short cells whose position is the meaning (a risk matrix)
+  if (narrow && !spec.narrowGrid) {
     let y = y0;
     const order = spec.narrowOrder ? spec.narrowOrder.map((l) => spec.blocks.find((b) => b.label === l) || spec.blocks[0]) : [...spec.blocks].sort((a, b) => a.row - b.row || a.col - b.col);
     for (const b of order) { const c = card(8, y, W - 16, b.label, b.note, { size, colour: b.colour || "a1", align: "start" }); s += c.s; y += c.h + 8; }
     return { s, H: y + 4 };
   }
-  const cw = (W - 16 - 8 * (spec.cols - 1)) / spec.cols, rh = spec.rowH || 112;
+  const gap = narrow ? 4 : 8, cw = (W - 16 - gap * (spec.cols - 1)) / spec.cols, rh = (narrow && spec.narrowRowH) || spec.rowH || 112;
   for (const b of spec.blocks) {
-    const x = 8 + b.col * (cw + 8), y = y0 + b.row * (rh + 8), w = cw * (b.cs || 1) + 8 * ((b.cs || 1) - 1), h = rh * (b.rs || 1) + 8 * ((b.rs || 1) - 1);
+    const x = 8 + b.col * (cw + gap), y = y0 + b.row * (rh + gap), w = cw * (b.cs || 1) + gap * ((b.cs || 1) - 1), h = rh * (b.rs || 1) + gap * ((b.rs || 1) - 1);
     s += card(x, y, w, b.label, b.note, { size, colour: b.colour || "a1", h, align: "start" }).s;
   }
-  return { s, H: y0 + spec.rows * (rh + 8) };
+  return { s, H: y0 + spec.rows * (rh + gap) };
 }
 function blocksChecks(spec, lessonText) {
   const out = [], cells = new Map();

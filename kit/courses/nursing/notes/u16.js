@@ -21,6 +21,7 @@ H: Asking a focused question: PICO
 - **C**omparison (such as short-stretch bandaging).
 - **O**utcome (such as healing at 12 weeks).
 - Variations add **T**ime or **S**tudy type; **SPIDER** suits qualitative questions (sample, phenomenon of interest, design, evaluation, research type).
+D: nurs-pico
 H: Searching
 - Databases: **CINAHL** (nursing and allied health), **MEDLINE/PubMed**, **Embase**, **PsycINFO**, the **Cochrane Library**, and NICE Evidence resources.
 - Use keywords and subject headings, synonyms, **Boolean operators** (AND narrows, OR widens, NOT excludes), truncation and filters.
@@ -28,6 +29,7 @@ H: Searching
 H: Hierarchies of evidence
 - For **questions about effectiveness**, a common hierarchy places systematic reviews and meta-analyses of randomised controlled trials at the top, then individual RCTs, cohort studies, case-control studies, case series, and expert opinion.
 - Hierarchies are a guide only: the best design depends on the question (qualitative studies are best for understanding experiences), and a well-conducted study lower in the hierarchy can be more trustworthy than a poor one higher up.
+D: nurs-evidence-hierarchy
 K: Research literacy means asking focused PICO questions, searching systematically, and judging evidence by design and quality rather than hierarchy alone.
 !: Assuming any published study is trustworthy. Publication doesn't guarantee quality; appraise it.
 T: PICO | Population, intervention, comparison, outcome: a framework for focused clinical questions
@@ -100,6 +102,7 @@ H: Approaches
 - **Ethnography**: studies cultures and groups through observation (such as the culture of a ward).
 - **Narrative inquiry**: explores people's stories.
 - **Descriptive qualitative** studies describe experiences without a specific philosophical tradition.
+D: nurs-qual-approaches
 H: Data collection and sampling
 - **Interviews** (semi-structured or in-depth), **focus groups**, **observation**, and documents.
 - **Purposive sampling** selects people who can give rich insights; **theoretical sampling** is used in grounded theory.
@@ -230,6 +233,7 @@ H: Phases of medicine trials
 - **Phase II**: effectiveness and side effects in people with the condition.
 - **Phase III**: larger trials comparing with standard treatment; supports licensing.
 - **Phase IV**: post-marketing surveillance of long-term effects and rare side effects.
+D: nurs-trial-phases
 H: Regulation
 - Clinical trials of medicines in the UK are regulated by the **MHRA** under the Medicines for Human Use (Clinical Trials) Regulations, with ethical approval from a **research ethics committee** and **Health Research Authority** approval in England and Wales.
 - **Good Clinical Practice (GCP)** training is required for staff involved in trials.
@@ -264,6 +268,7 @@ H: Design
 - **Prospective**: participants are followed forward from now.
 - **Retrospective** (historical): uses existing records to look back at exposures and forward from that point to outcomes.
 - Famous examples include the British Doctors Study (smoking and lung cancer) and birth cohort studies such as the Millennium Cohort Study.
+D: nurs-cohort-vs-case-control
 H: Measures
 - **Incidence** in exposed and unexposed groups.
 - **Relative risk** = incidence in the exposed divided by incidence in the unexposed. For example, if 30 of 1,000 smokers and 10 of 1,000 non-smokers develop a disease, the relative risk is 3.
@@ -305,10 +310,12 @@ H: Design
 - Compare their past **exposures**.
 - Controls may be **matched** on factors such as age and sex to reduce confounding.
 - Classic examples include studies linking smoking to lung cancer, and many outbreak investigations.
+D: nurs-cohort-vs-case-control
 H: The odds ratio
 - Compare the **odds of exposure** among cases with the odds of exposure among controls.
 - An **odds ratio above 1** suggests the exposure is associated with the outcome; below 1 suggests a protective association; 1 suggests no association.
 - For rare diseases, the odds ratio approximates the relative risk.
+D: nurs-odds-ratio
 H: Strengths
 - Efficient and relatively quick for **rare diseases** or diseases with long latency.
 - Can study multiple exposures for one outcome.
@@ -353,6 +360,7 @@ H: Stages
 - **Risk of bias assessment** (such as the Cochrane risk of bias tool for trials).
 - **Synthesis**: narrative and, where appropriate, meta-analysis.
 - **Rating certainty** of evidence and drawing conclusions.
+D: nurs-sr-stages
 H: Reporting and certainty
 - **PRISMA** guides reporting, including a flow diagram showing records identified, screened, excluded and included.
 - **GRADE** rates the certainty of evidence for each outcome as high, moderate, low or very low, considering risk of bias, inconsistency, indirectness, imprecision and publication bias.
@@ -391,6 +399,7 @@ H: Forest plots
 - The **vertical line of no effect** is at 1 for ratios (such as relative risk or odds ratio) or 0 for differences (such as mean difference).
 - If the diamond doesn't cross the line of no effect, the pooled result is statistically significant.
 - Labels show which side favours the intervention.
+D: nurs-forest-plot
 H: Heterogeneity
 - Variation in results between studies beyond chance.
 - Assessed by looking at the plot and with statistics such as **I²** (roughly, the percentage of variation due to heterogeneity rather than chance; higher values indicate more heterogeneity).
@@ -428,6 +437,7 @@ H: Three core questions
 - **Are the results valid?** Was the design appropriate, was bias minimised, were participants and outcomes well defined?
 - **What are the results?** How large and precise is the effect? Are results statistically and clinically significant?
 - **Will the results help locally?** Are the participants and setting similar to mine? Are benefits worth harms and costs? Is it feasible?
+D: nurs-appraisal-questions
 H: Tools
 - **CASP** (Critical Appraisal Skills Programme) checklists for RCTs, systematic reviews, cohort, case-control, qualitative studies and others.
 - **JBI** critical appraisal tools.
@@ -736,6 +746,7 @@ H: Types of error
 - **Mistakes**: planning failures (wrong decision).
 - **Violations**: deliberate deviations from rules, often from workarounds in poorly designed systems.
 - Responses differ: system redesign for slips, training for knowledge gaps, and understanding why violations occur.
+D: nurs-error-types
 H: Safety culture
 P: A good safety culture is open, just and learning. Staff feel safe to report and speak up; patients and families are listened to; leaders act on concerns. Involving patients (for example in medicines checks and handovers) adds an extra layer of defence.
 K: Avoidable harm is common; the NHS strategy focuses on insight, involvement and improvement; use the Swiss cheese model and Safety-II thinking, and build an open, just culture.
@@ -769,6 +780,7 @@ H: What human factors means
 H: The SEIPS model
 - **Systems Engineering Initiative for Patient Safety**: the **work system** (person, tasks, tools and technology, physical environment, organisation, and external environment) shapes **processes** (care and other work), which produce **outcomes** for patients, staff and organisations.
 - SEIPS helps teams analyse incidents and design changes that address the whole system.
+D: nurs-seips
 H: Designing for safety
 - **Hierarchy of controls**: stronger interventions remove or design out hazards (forcing functions, such as connectors that can't fit the wrong route); weaker ones rely on people (training, policies, warnings).
 - **Standardisation**: common equipment, layouts and processes reduce cognitive load.
@@ -887,6 +899,7 @@ H: Team development
 - **Tuckman**: forming, storming, norming, performing (and later adjourning).
 - Teams change often in healthcare, with rotating staff, so teams frequently "re-form".
 - **Teaming** (Edmondson): working together effectively in fluid, temporary groups.
+D: nurs-tuckman
 H: Team roles
 - **Belbin** described team roles (such as coordinator, plant, implementer, completer-finisher, team worker and specialist); balanced teams draw on different strengths.
 - In clinical teams, clear roles and responsibilities (especially in emergencies) reduce confusion.
@@ -1008,6 +1021,8 @@ H: Change models
 - **Lewin's three-step model**: **unfreeze** (create readiness, show why change is needed), **change** (move to new ways of working), **refreeze** (embed and stabilise).
 - **Lewin's force field analysis**: identify driving and restraining forces, and strengthen drivers or reduce restraints.
 - **Kotter's eight steps**: create urgency, build a guiding coalition, form a vision, communicate it, empower action and remove barriers, generate short-term wins, sustain acceleration, and anchor changes in culture.
+D: nurs-kotter
+D: nurs-lewin-change
 H: Diffusion of innovations
 - **Rogers**: adopters fall into **innovators**, **early adopters**, **early majority**, **late majority** and **laggards**.
 - Innovations spread faster when they have **relative advantage**, **compatibility**, low **complexity**, **trialability** and **observability**.
@@ -1053,6 +1068,7 @@ H: Components (often called the pillars)
 - **Patient and public involvement**: experience, feedback and complaints.
 - **Information** and **staffing and staff management** are also commonly included.
 - Openness and transparency run through all of them.
+D: nurs-governance-pillars
 H: Structures
 - Board-level accountability, quality and safety committees, ward-to-board reporting, and quality dashboards.
 - External regulation: the **CQC** in England, **Healthcare Inspectorate Wales**, **Healthcare Improvement Scotland**, and the **RQIA** in Northern Ireland.
@@ -1093,6 +1109,7 @@ H: Risk scoring
 - A common **5×5 matrix** scores likelihood (1 rare to 5 almost certain) and consequence (1 negligible to 5 catastrophic).
 - Risk score = likelihood × consequence (1 to 25), usually rated as low, moderate, high or extreme.
 - Scores guide priority and the level at which the risk is managed.
+D: nurs-risk-matrix
 H: Risk registers
 - A record of identified risks, their scores, controls, actions, owners and review dates.
 - Risks escalate from ward to directorate to board registers depending on severity.

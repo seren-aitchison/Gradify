@@ -16499,6 +16499,11 @@
     "course": "chemistry",
     "unit": "u19",
     "lesson": "Thin-layer chromatography"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 7: chromatography of leaf pigments"
    }
   ],
   "renderer": "apparatus",
@@ -16523,6 +16528,11 @@
     "name": "also placed in chemistry: Thin-layer chromatography",
     "ok": true,
     "detail": "kit/courses/chemistry/notes/u19.js"
+   },
+   {
+    "name": "also placed in biology: Required practical 7: chromatography of leaf pigments",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28206,6 +28216,11 @@
     "course": "medicine",
     "lesson": "Acute inflammation",
     "unit": "u01"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Inflammation",
+    "unit": "u05"
    }
   ],
   "renderer": "flow",
@@ -28230,6 +28245,11 @@
     "name": "also placed in medicine: Acute inflammation",
     "ok": true,
     "detail": "kit/courses/medicine/notes/u01.js"
+   },
+   {
+    "name": "also placed in nursing: Inflammation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -125106,6 +125126,879 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-appraisal-questions": {
+  "title": "Three core questions of critical appraisal",
+  "caption": "In order: there is no point judging the size of a result that isn't valid, and no point applying a valid, important result to patients it doesn't fit.",
+  "alt": "A chain of three questions: are the results valid; what are the results; will the results help locally?",
+  "description": [
+   "Are the results valid? Appropriate design, bias minimised, participants and outcomes well defined.",
+   "What are the results? How large and precise is the effect; statistically and clinically significant?",
+   "Will the results help locally? Similar participants and setting; benefits worth harms and costs; feasible."
+  ],
+  "course": "nursing",
+  "lesson": "Critical appraisal",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Critical appraisal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Valid? → Results? → Help locally?"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cohort-vs-case-control": {
+  "title": "Cohort and case-control designs compared",
+  "caption": "The two designs run in opposite directions. A cohort starts from exposure and waits for outcomes; a case-control study starts from the outcome and looks back for exposures, which makes it efficient for rare diseases.",
+  "alt": "Two boxes. Cohort: start with people without the outcome, classify by exposure, follow forward to see who develops it (prospective, or retrospective from records); example, the British Doctors Study. Case-control: start with cases who have the outcome and controls who don't, compare past exposures; controls may be matched.",
+  "description": [
+   "Cohort: start with people without the outcome, classify them by exposure, and follow them to see who develops it; prospective or retrospective.",
+   "Case-control: identify cases with the outcome and controls without it, and compare their past exposures; controls may be matched on age and sex."
+  ],
+  "course": "nursing",
+  "lesson": "Case-control studies",
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Cohort studies",
+    "unit": "u16"
+   }
+  ],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Case-control studies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in nursing: Cohort studies",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Case-control: outcome → past exposure, Cohort: exposure → outcome"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-error-types": {
+  "title": "Types of error and the right response",
+  "caption": "Blaming people for slips doesn't prevent them; redesigning the system does. Each type of error needs a different response.",
+  "alt": "Three boxes: slips and lapses, execution failures such as picking up the wrong vial while distracted, answered by system redesign; mistakes, planning failures, answered by training for knowledge gaps; violations, deliberate deviations often from workarounds, answered by understanding why they occur.",
+  "description": [
+   "Slips and lapses: execution failures, such as picking up the wrong vial while distracted.",
+   "Mistakes: planning failures (a wrong decision).",
+   "Violations: deliberate deviations from rules, often from workarounds in poorly designed systems.",
+   "Responses differ: system redesign for slips, training for knowledge gaps, and understanding why violations occur."
+  ],
+  "course": "nursing",
+  "lesson": "Patient safety",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Patient safety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Mistakes, Slips and lapses, Violations"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-evidence-hierarchy": {
+  "title": "A hierarchy of evidence for effectiveness",
+  "caption": "A guide, not a rule: it applies to questions about whether something works, and a well-conducted study lower down can be more trustworthy than a poor one higher up.",
+  "alt": "A pyramid from top to bottom: systematic reviews and meta-analyses of randomised controlled trials; individual RCTs; cohort studies; case-control studies; case series; expert opinion.",
+  "description": [
+   "For questions about effectiveness: systematic reviews and meta-analyses of RCTs at the top, then individual RCTs, cohort studies, case-control studies, case series and expert opinion.",
+   "The best design depends on the question: qualitative studies are best for understanding experiences."
+  ],
+  "course": "nursing",
+  "lesson": "Research literacy",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Research literacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Systematic reviews of RCTs > RCTs > Cohort studies > Case-control studies > Case series > Expert opinion"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-forest-plot": {
+  "title": "Reading a forest plot",
+  "caption": "Four illustrative trials, each with an odds ratio and 95% confidence interval. Each trial's interval crosses 1, but pooling them (inverse-variance weighting on the log scale) gives 0.81 (0.68 to 0.95): a diamond that doesn't cross the line of no effect.",
+  "alt": "A forest plot. Study A: odds ratio 0.70, interval 0.45 to 1.10. Study B: 0.80, 0.60 to 1.05. Study C: 0.60, 0.35 to 1.02. Study D: 0.90, 0.70 to 1.15. Each interval crosses the vertical line of no effect at 1. The pooled diamond at the bottom is centred on 0.81 and runs from 0.68 to 0.95, entirely left of 1, favouring the intervention.",
+  "description": [
+   "Each study is a point estimate with a horizontal line for its confidence interval.",
+   "The pooled estimate is a diamond: its centre is the combined effect and its width the confidence interval.",
+   "The vertical line of no effect is at 1 for ratios.",
+   "If the diamond doesn't cross the line of no effect, the pooled result is statistically significant."
+  ],
+  "course": "nursing",
+  "lesson": "Meta-analysis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Meta-analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the diamond (0.81, 0.68 to 0.95) is the inverse-variance pool of the four studies",
+    "ok": true,
+    "detail": "0.805, 0.684, 0.948"
+   },
+   {
+    "name": "a single study pools to itself (the check's own sanity test)",
+    "ok": true,
+    "detail": "0.700, 0.448, 1.094"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-governance-pillars": {
+  "title": "The pillars of clinical governance",
+  "caption": "Clinical governance is the framework through which organisations are accountable for improving quality and safeguarding standards. Openness and transparency run through every pillar.",
+  "alt": "Clinical governance in the centre with five pillars around it: clinical effectiveness, clinical audit, risk management, education and training, and patient and public involvement.",
+  "description": [
+   "Clinical effectiveness: evidence-based practice and guidelines.",
+   "Clinical audit: measuring against standards.",
+   "Risk management: identifying and reducing risks, incident reporting and learning.",
+   "Education and training.",
+   "Patient and public involvement: experience, feedback and complaints.",
+   "Information and staffing are also commonly included; openness and transparency run through all of them."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical governance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Clinical governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Clinical effectiveness, Clinical audit, Risk management, Education and training, Patient and public involvement"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-kotter": {
+  "title": "Kotter's eight steps",
+  "caption": "Kotter's steps expand Lewin's: the first four unfreeze, the next three make the change, and the last refreezes it in the culture.",
+  "alt": "A chain of eight steps: create urgency; build a guiding coalition; form a vision; communicate it; empower action and remove barriers; generate short-term wins; sustain acceleration; anchor changes in culture.",
+  "description": [
+   "Create urgency.",
+   "Build a guiding coalition.",
+   "Form a vision.",
+   "Communicate it.",
+   "Empower action and remove barriers.",
+   "Generate short-term wins.",
+   "Sustain acceleration.",
+   "Anchor changes in culture."
+  ],
+  "course": "nursing",
+  "lesson": "Service improvement",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Service improvement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "8 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Create urgency → Guiding coalition → Form a vision → Communicate it → Empower action → Short-term wins → Sustain acceleration → Anchor in culture"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-lewin-change": {
+  "title": "Lewin's three-step model of change",
+  "caption": "Change fails most often at the ends: without unfreezing, people see no reason to change; without refreezing, they drift back to old ways.",
+  "alt": "A chain of three steps: unfreeze (create readiness and show why change is needed); change (move to new ways of working); refreeze (embed and stabilise).",
+  "description": [
+   "Unfreeze: create readiness, show why change is needed.",
+   "Change: move to new ways of working.",
+   "Refreeze: embed and stabilise.",
+   "Force field analysis: strengthen driving forces or reduce restraining forces."
+  ],
+  "course": "nursing",
+  "lesson": "Service improvement",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Service improvement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Unfreeze → Change → Refreeze"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-odds-ratio": {
+  "title": "Working out an odds ratio",
+  "caption": "A worked example: 100 cases and 100 controls. The odds of exposure are 60 to 40 among cases and 30 to 70 among controls, so the odds ratio is 1.5 ÷ 0.43 = 3.5: exposure is associated with the outcome.",
+  "alt": "A table. Cases: 60 exposed, 40 not, odds of exposure 1.5. Controls: 30 exposed, 70 not, odds 0.43. Odds ratio 1.5 divided by 0.43 is 3.5, above 1, suggesting an association.",
+  "description": [
+   "Compare the odds of exposure among cases with the odds of exposure among controls.",
+   "Here: cases 60 exposed to 40 not (odds 1.5); controls 30 to 70 (odds 0.43); odds ratio 3.5.",
+   "An odds ratio above 1 suggests an association; below 1 a protective association; 1 no association."
+  ],
+  "course": "nursing",
+  "lesson": "Case-control studies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Case-control studies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Cases: odds 60 ÷ 40 = 1.5, Controls: odds 30 ÷ 70 = 0.43, Odds ratio = 1.5 ÷ 0.43 = 3.5"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pico": {
+  "title": "PICO: building a focused question",
+  "caption": "Each element becomes part of the search and decides which studies are relevant. A vague question finds thousands of papers; a PICO question finds the few that answer it.",
+  "alt": "Four boxes with a worked example. Population: adults with venous leg ulcers. Intervention: four-layer compression. Comparison: short-stretch bandaging. Outcome: healing at 12 weeks.",
+  "description": [
+   "Population or problem: adults with venous leg ulcers.",
+   "Intervention: four-layer compression.",
+   "Comparison: short-stretch bandaging.",
+   "Outcome: healing at 12 weeks.",
+   "SPIDER suits qualitative questions."
+  ],
+  "course": "nursing",
+  "lesson": "Research literacy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Research literacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "C: Comparison, I: Intervention, O: Outcome, P: Population"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-qual-approaches": {
+  "title": "Qualitative approaches",
+  "caption": "Each approach asks a different kind of question about experience, culture or process, and shapes how data are collected and analysed.",
+  "alt": "Five boxes: phenomenology (lived experience); grounded theory (theory from data); ethnography (cultures, through observation); narrative inquiry (people's stories); descriptive qualitative (describes experience without a specific tradition).",
+  "description": [
+   "Phenomenology: lived experience, such as living with chronic pain.",
+   "Grounded theory: develops theory from data, such as how nurses decide to escalate.",
+   "Ethnography: cultures and groups through observation, such as the culture of a ward.",
+   "Narrative inquiry: people's stories.",
+   "Descriptive qualitative: describes experiences without a specific philosophical tradition."
+  ],
+  "course": "nursing",
+  "lesson": "Qualitative research",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Qualitative research"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-risk-matrix": {
+  "title": "The 5×5 risk matrix",
+  "caption": "Score = likelihood (L1 rare to L5 almost certain) × consequence (C1 negligible to C5 catastrophic), from 1 to 25. The bands shown (1–3 low, 4–6 moderate, 8–12 high, 15–25 extreme) are a common scheme; organisations set their own, and the score decides priority and who manages the risk.",
+  "alt": "A grid with likelihood (L) from 5, almost certain, at the top to 1, rare, at the bottom, and consequence (C) from 1, negligible, to 5, catastrophic, across. Each cell is the product: the top-right cell is 25, the bottom-left 1. Low scores are green, then moderate, high and extreme in red.",
+  "description": [
+   "A common 5×5 matrix scores likelihood (1 rare to 5 almost certain) and consequence (1 negligible to 5 catastrophic).",
+   "Risk score = likelihood × consequence (1 to 25), usually rated low, moderate, high or extreme.",
+   "Scores guide priority and the level at which the risk is managed."
+  ],
+  "course": "nursing",
+  "lesson": "Risk management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Risk management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "36 of 36 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-seips": {
+  "title": "The SEIPS model",
+  "caption": "Outcomes come from processes, and processes are shaped by the whole work system. To change outcomes safely, change the system, not just the person at the sharp end.",
+  "alt": "A chain of three parts: the work system (person, tasks, tools and technology, physical environment, organisation, external environment) shapes processes (care and other work), which produce outcomes for patients, staff and organisations.",
+  "description": [
+   "The work system: person, tasks, tools and technology, physical environment, organisation and external environment.",
+   "It shapes processes: care and other work.",
+   "Which produce outcomes for patients, staff and organisations."
+  ],
+  "course": "nursing",
+  "lesson": "Human factors",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Human factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Work system → Processes → Outcomes"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sr-stages": {
+  "title": "Stages of a systematic review",
+  "caption": "What makes a review systematic is that every stage is planned in advance and reported, so another team could repeat it and the risk of cherry-picking is reduced.",
+  "alt": "A chain of seven stages: define the question and register a protocol; search comprehensively; screen, usually by two reviewers; extract data; assess risk of bias; synthesise, with meta-analysis where appropriate; rate certainty and conclude.",
+  "description": [
+   "Define the question (PICO) and register a protocol, such as on PROSPERO.",
+   "Comprehensive search of multiple databases and grey literature.",
+   "Screening against inclusion criteria, usually by two reviewers independently.",
+   "Data extraction.",
+   "Risk of bias assessment.",
+   "Synthesis: narrative and, where appropriate, meta-analysis.",
+   "Rating certainty of evidence and drawing conclusions."
+  ],
+  "course": "nursing",
+  "lesson": "Systematic reviews",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Systematic reviews"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Question and protocol → Search → Screen → Extract → Risk of bias → Synthesise → Rate certainty"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-trial-phases": {
+  "title": "Phases of medicine trials",
+  "caption": "Each phase answers a bigger question in more people. Rare side effects often appear only after licensing, which is why phase IV surveillance and Yellow Card reporting matter.",
+  "alt": "A chain of four phases: phase I, first in humans, small numbers, safety and dosing; phase II, effectiveness and side effects in people with the condition; phase III, larger trials against standard treatment that support licensing; phase IV, post-marketing surveillance.",
+  "description": [
+   "Phase I: first in humans, small numbers, safety and dosing.",
+   "Phase II: effectiveness and side effects in people with the condition.",
+   "Phase III: larger trials comparing with standard treatment; supports licensing.",
+   "Phase IV: post-marketing surveillance of long-term effects and rare side effects."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical trials",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Clinical trials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Phase I → Phase II → Phase III → Phase IV"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-tuckman": {
+  "title": "Tuckman's stages of team development",
+  "caption": "Conflict in the storming stage is normal, not a sign of failure. Healthcare teams re-form often as staff rotate, so they pass through these stages repeatedly.",
+  "alt": "A chain of five stages: forming, storming, norming, performing and adjourning.",
+  "description": [
+   "Forming.",
+   "Storming.",
+   "Norming.",
+   "Performing.",
+   "Adjourning (added later).",
+   "Teams change often in healthcare, so they frequently re-form."
+  ],
+  "course": "nursing",
+  "lesson": "Teamwork",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Teamwork"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Forming → Storming → Norming → Performing → Adjourning"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

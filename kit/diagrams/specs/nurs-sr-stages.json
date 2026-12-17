@@ -1,0 +1,72 @@
+{
+ "id": "nurs-sr-stages",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Systematic reviews",
+ "title": "Stages of a systematic review",
+ "caption": "What makes a review systematic is that every stage is planned in advance and reported, so another team could repeat it and the risk of cherry-picking is reduced.",
+ "alt": "A chain of seven stages: define the question and register a protocol; search comprehensively; screen, usually by two reviewers; extract data; assess risk of bias; synthesise, with meta-analysis where appropriate; rate certainty and conclude.",
+ "description": [
+  "Define the question (PICO) and register a protocol, such as on PROSPERO.",
+  "Comprehensive search of multiple databases and grey literature.",
+  "Screening against inclusion criteria, usually by two reviewers independently.",
+  "Data extraction.",
+  "Risk of bias assessment.",
+  "Synthesis: narrative and, where appropriate, meta-analysis.",
+  "Rating certainty of evidence and drawing conclusions."
+ ],
+ "terms": [
+  "protocol",
+  "PROSPERO",
+  "Comprehensive search",
+  "grey literature",
+  "Screening",
+  "two reviewers",
+  "Data extraction",
+  "Risk of bias",
+  "Synthesis",
+  "meta-analysis",
+  "certainty"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Question and protocol",
+  "Search",
+  "Screen",
+  "Extract",
+  "Risk of bias",
+  "Synthesise",
+  "Rate certainty"
+ ],
+ "steps": [
+  {
+   "label": "Question and protocol",
+   "note": "PICO; register (PROSPERO)"
+  },
+  {
+   "label": "Search",
+   "note": "many databases and grey literature"
+  },
+  {
+   "label": "Screen",
+   "note": "two reviewers, independently"
+  },
+  {
+   "label": "Extract",
+   "note": "data from each study"
+  },
+  {
+   "label": "Risk of bias",
+   "note": "e.g. the Cochrane tool"
+  },
+  {
+   "label": "Synthesise",
+   "note": "narrative; meta-analysis where appropriate"
+  },
+  {
+   "label": "Rate certainty",
+   "note": "and draw conclusions"
+  }
+ ]
+}

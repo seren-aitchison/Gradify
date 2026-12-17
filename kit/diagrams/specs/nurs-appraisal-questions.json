@@ -1,0 +1,43 @@
+{
+ "id": "nurs-appraisal-questions",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Critical appraisal",
+ "title": "Three core questions of critical appraisal",
+ "caption": "In order: there is no point judging the size of a result that isn't valid, and no point applying a valid, important result to patients it doesn't fit.",
+ "alt": "A chain of three questions: are the results valid; what are the results; will the results help locally?",
+ "description": [
+  "Are the results valid? Appropriate design, bias minimised, participants and outcomes well defined.",
+  "What are the results? How large and precise is the effect; statistically and clinically significant?",
+  "Will the results help locally? Similar participants and setting; benefits worth harms and costs; feasible."
+ ],
+ "terms": [
+  "Are the results valid?",
+  "What are the results?",
+  "Will the results help locally?",
+  "bias",
+  "precise",
+  "clinically significant"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Valid?",
+  "Results?",
+  "Help locally?"
+ ],
+ "steps": [
+  {
+   "label": "Valid?",
+   "note": "design, bias, definitions"
+  },
+  {
+   "label": "Results?",
+   "note": "size, precision, clinical significance"
+  },
+  {
+   "label": "Help locally?",
+   "note": "similar patients; benefits vs harms; feasible"
+  }
+ ]
+}

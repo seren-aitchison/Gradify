@@ -196,6 +196,14 @@ function graphChecks(spec) {
         const pct = (100 * 2 * lo) / (4 - 2 * lo); if (Math.abs(pct - y) > 0.05) bad.push(`${P} bar: plotted ${y}, solved ${pct.toFixed(2)}`);
       }
       out.push(check(k.name, !bad.length, bad.join("; ") || `${k.points.length} points match Kp = ${k.Kp.toExponential(2)} bar⁻²`));
+    } else if (k.type === "forest") {
+      // a forest plot's pooled diamond: fixed-effect inverse-variance pooling of the plotted ratios on the log scale,
+      // each standard error recovered from its 95% interval, must give the pooled estimate and interval drawn
+      let sw = 0, swl = 0;
+      for (const [e, lo, hi] of k.studies) { const se = (Math.log(hi) - Math.log(lo)) / (2 * 1.96), w = 1 / se ** 2; sw += w; swl += w * Math.log(e); }
+      const m = swl / sw, se = 1 / Math.sqrt(sw), got = [Math.exp(m), Math.exp(m - 1.96 * se), Math.exp(m + 1.96 * se)];
+      const ok = got.every((g, i) => Math.abs(g - k.pooled[i]) <= (k.tol ?? 0.006));
+      out.push(check(k.name || "the pooled diamond is the inverse-variance pool of the studies", ok, got.map((g) => g.toFixed(3)).join(", ")));
     } else if (k.type === "slope") {
       const f = compile(k.expr), d = (f(k.x + 1e-5) - f(k.x - 1e-5)) / 2e-5;
       out.push(check(k.name || `gradient of ${k.expr} at x = ${k.x} is ${k.value}`, near(d, k.value, 1e-3), `gradient ${d.toFixed(4)}`));

@@ -1,0 +1,56 @@
+{
+ "id": "nurs-odds-ratio",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Case-control studies",
+ "title": "Working out an odds ratio",
+ "caption": "A worked example: 100 cases and 100 controls. The odds of exposure are 60 to 40 among cases and 30 to 70 among controls, so the odds ratio is 1.5 ÷ 0.43 = 3.5: exposure is associated with the outcome.",
+ "alt": "A table. Cases: 60 exposed, 40 not, odds of exposure 1.5. Controls: 30 exposed, 70 not, odds 0.43. Odds ratio 1.5 divided by 0.43 is 3.5, above 1, suggesting an association.",
+ "description": [
+  "Compare the odds of exposure among cases with the odds of exposure among controls.",
+  "Here: cases 60 exposed to 40 not (odds 1.5); controls 30 to 70 (odds 0.43); odds ratio 3.5.",
+  "An odds ratio above 1 suggests an association; below 1 a protective association; 1 no association."
+ ],
+ "terms": [
+  "odds of exposure",
+  "cases",
+  "controls",
+  "odds ratio above 1",
+  "protective",
+  "no association"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "expect": [
+  "Cases: odds 60 ÷ 40 = 1.5",
+  "Controls: odds 30 ÷ 70 = 0.43",
+  "Odds ratio = 1.5 ÷ 0.43 = 3.5"
+ ],
+ "blocks": [
+  {
+   "label": "Cases: odds 60 ÷ 40 = 1.5",
+   "col": 0,
+   "row": 0,
+   "note": "100 with the outcome: 60 exposed, 40 not",
+   "colour": "a3"
+  },
+  {
+   "label": "Controls: odds 30 ÷ 70 = 0.43",
+   "col": 1,
+   "row": 0,
+   "note": "100 without it: 30 exposed, 70 not",
+   "colour": "a1"
+  },
+  {
+   "label": "Odds ratio = 1.5 ÷ 0.43 = 3.5",
+   "col": 0,
+   "row": 1,
+   "note": "above 1: exposure associated with the outcome (1 = none; below 1 = protective)",
+   "colour": "a5",
+   "cs": 2
+  }
+ ]
+}

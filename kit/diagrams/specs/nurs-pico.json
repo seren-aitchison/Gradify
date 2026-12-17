@@ -1,0 +1,68 @@
+{
+ "id": "nurs-pico",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Research literacy",
+ "title": "PICO: building a focused question",
+ "caption": "Each element becomes part of the search and decides which studies are relevant. A vague question finds thousands of papers; a PICO question finds the few that answer it.",
+ "alt": "Four boxes with a worked example. Population: adults with venous leg ulcers. Intervention: four-layer compression. Comparison: short-stretch bandaging. Outcome: healing at 12 weeks.",
+ "description": [
+  "Population or problem: adults with venous leg ulcers.",
+  "Intervention: four-layer compression.",
+  "Comparison: short-stretch bandaging.",
+  "Outcome: healing at 12 weeks.",
+  "SPIDER suits qualitative questions."
+ ],
+ "terms": [
+  "Population",
+  "Intervention",
+  "Comparison",
+  "Outcome",
+  "venous leg ulcers",
+  "four-layer compression",
+  "short-stretch bandaging",
+  "healing at 12 weeks",
+  "SPIDER"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "expect": [
+  "P: Population",
+  "I: Intervention",
+  "C: Comparison",
+  "O: Outcome"
+ ],
+ "blocks": [
+  {
+   "label": "P: Population",
+   "col": 0,
+   "row": 0,
+   "note": "adults with venous leg ulcers",
+   "colour": "a1"
+  },
+  {
+   "label": "I: Intervention",
+   "col": 1,
+   "row": 0,
+   "note": "four-layer compression",
+   "colour": "a5"
+  },
+  {
+   "label": "C: Comparison",
+   "col": 2,
+   "row": 0,
+   "note": "short-stretch bandaging",
+   "colour": "a4"
+  },
+  {
+   "label": "O: Outcome",
+   "col": 3,
+   "row": 0,
+   "note": "healing at 12 weeks",
+   "colour": "a3"
+  }
+ ]
+}
