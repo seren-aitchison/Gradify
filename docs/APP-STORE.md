@@ -32,3 +32,24 @@ App Store listing in `APP_STORE` in `gradify.config.js`, and until that's filled
    and the "Get the app" prompt switch over at once.
 
 Not doable from a cloud session: steps 1, 2 (needs Xcode on a Mac), 5 and 6 need the Apple accounts.
+
+
+## What is already in the repository (17 December 2026)
+
+- `capacitor.config.json` (app id `com.getgradify.app`) and `scripts/build-app.mjs`, which builds the allowlisted website into `app-www/` opening on `app.html` (the marketing home page is kept as `site.html`).
+- `.github/workflows/native.yml`, run by hand from the Actions tab: an **Android debug APK** (installable on a phone to try the app) and an **unsigned iOS simulator build** (proves the project compiles). Both run on GitHub's machines, so no Mac is needed to see whether they build. Neither holds a secret. This workflow has been written but not run: expect to fix a Capacitor or Xcode detail the first time.
+- Links to share (the live quiz QR code, class invites) use `publicOrigin()` (`kit/core/origin.js`): inside the app they point at getgradify.com, not `capacitor://localhost`.
+
+### Two settings the app needs on the server
+
+Supabase functions only answer the origins in `GRADIFY_ALLOWED_ORIGINS`. The apps' pages come from `capacitor://localhost` (iPhone) and `https://localhost` (Android), so add them:
+
+```bash
+supabase secrets set GRADIFY_ALLOWED_ORIGINS="https://getgradify.com,capacitor://localhost,https://localhost"
+```
+
+In Supabase → Authentication → URL configuration, add `com.getgradify.app://login-callback` as a redirect URL when you set up sign-in inside the app. Google and Apple sign-in need their native flows (Sign in with Apple is required by Apple; see step 3 above).
+
+### What still needs you
+
+An Apple Developer account and signing (iOS), a Google Play account (Android release), store listings, and in-app purchase for subscriptions (Apple 3.1.1). Everything else above is ready.

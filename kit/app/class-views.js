@@ -2,6 +2,7 @@
 // done it), #/class (a student's tasks) and #/class/join/<code>. Students need no account, only a nickname.
 // Teachers see nicknames and scores and nothing else; a student's token never leaves their device (kit/data/classes.js).
 import { esc } from "../core/text.js";
+import { publicOrigin, inApp } from "../core/origin.js";
 import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
@@ -15,7 +16,7 @@ const ok = (title, body, confirm) => confirmDestructive({ title, body, confirm }
 
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("people")}${esc(title)}</span></header>`;
-const joinLink = (code) => `${location.origin}${location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
+const joinLink = (code) => `${publicOrigin()}${inApp() ? "/" : location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
 const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes." };
 const say = (r, fallback = "Something went wrong. Try again.") => REASONS[r?.reason] || fallback;
 async function anonClient() {

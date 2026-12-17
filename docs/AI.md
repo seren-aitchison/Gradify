@@ -146,3 +146,14 @@ the owner's view) and `tests/ai-flow.test.mjs` (the functions' request flow, inc
 ## Mock exams: timer and grade
 
 The practice exam (Gradify AI → Practice exam) has an optional timer (about a mark a minute; it checks the answers when it reaches zero) and a "Turn my marks into a grade" panel. The learner pastes the exam board's own grade boundaries for the paper (and what the real paper is out of, so a shorter mock is scaled). Gradify carries no boundaries of its own: they change every series and differ by paper, and guessing them would mislead.
+
+## Recordings to text (`transcribe`)
+
+"Bring your notes" accepts an audio or video file (MP3, M4A, WAV, MP4, MOV, WebM, up to 30 minutes each). The browser decodes it on the learner's device, cuts it into 2-minute pieces and sends each piece to the `transcribe` Edge Function, which turns it into text with a speech-to-text provider and adds it as a source. It is **off** until you switch it on:
+
+```bash
+supabase secrets set TRANSCRIBE_ENABLED=1 OPENAI_API_KEY=sk-... 
+supabase functions deploy transcribe
+```
+
+`TRANSCRIBE_MODEL` (default `whisper-1`) and `TRANSCRIBE_URL` (default OpenAI's transcription endpoint; any compatible one works) are optional. Run migration `20261231140000_transcribe.sql`: it counts seconds, and limits each learner to 30 minutes a day and everyone together to 100 hours a day. Worst case cost is therefore bounded by those two numbers times your provider's per-minute price. Only the sound is sent, for that request; Gradify stores neither the audio nor the text. Until it is switched on, learners are told to paste a transcript instead. Needs a Gradify sign-in.

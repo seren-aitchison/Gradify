@@ -48,6 +48,7 @@ export function summary(sources) {
   if (files) out.push(`${files} file${files === 1 ? "" : "s"}`);
   if (n("image")) out.push(`${n("image")} photo${n("image") === 1 ? "" : "s"}`);
   if (n("video")) out.push(`${n("video")} video${n("video") === 1 ? "" : "s"}`);
+  if (n("audio")) out.push(`${n("audio")} recording${n("audio") === 1 ? "" : "s"}`);
   return out.join(", ");
 }
 

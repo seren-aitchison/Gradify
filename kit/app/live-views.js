@@ -2,6 +2,7 @@
 // The rules and the network are in kit/live/ and tested without a screen. Players need no account: they type a nickname.
 // Nothing is saved when the game ends. The host's browser is the game, so the host has to keep the tab open.
 import { esc } from "../core/text.js";
+import { publicOrigin, inApp } from "../core/origin.js";
 import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
@@ -74,7 +75,7 @@ async function anonClient() {
   if (!cloudConfigured() || !(await loadSupabase())) throw new Error("Live games need Gradify's online service, which isn't available here.");
   return window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } });
 }
-const joinLink = (code) => `${location.origin}${location.pathname.replace(/[^/]*$/, "")}app.html#/live/join/${code}`;
+const joinLink = (code) => `${publicOrigin()}${inApp() ? "/" : location.pathname.replace(/[^/]*$/, "")}app.html#/live/join/${code}`;
 
 export async function renderLive(view, c, arg, more = []) {
   dispose();

@@ -782,7 +782,7 @@ async function renderNew(arg) {
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, PowerPoints, text files and photos of notes · several at once</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,.mp3,.m4a,.wav,.mp4,.mov,.webm,audio/*,video/*,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, PowerPoints, text files and photos of notes · several at once</em></span></label>
       <ul class="src-list" id="srcs" hidden aria-label="Sources added"></ul><p class="sub" id="srcs-sum" aria-live="polite"></p>
       <div class="yt-add"><label class="sr-only" for="yt-url">YouTube or Google Docs link</label><input id="yt-url" type="url" inputmode="url" placeholder="…or add a YouTube or Google Docs link" autocomplete="off"><button type="button" class="btn btn-ghost" id="yt-go"><span>Add link</span></button></div>
       <label class="sr-only" for="text">Or paste your notes</label>
@@ -797,11 +797,13 @@ async function renderNew(arg) {
   const status = $("#status");
   const paintSources = () => {
     const box = $("#srcs"); box.hidden = !sources.length;
-    box.innerHTML = sources.map((x) => `<li class="src-item">${x.thumb ? `<img src="${esc(x.thumb)}" alt="" width="36" height="36">` : `<span class="src-ic">${icon(x.kind === "video" ? "play" : x.kind === "image" ? "upload" : "book")}</span>`}<span class="src-name"><b>${esc(x.name)}</b><em>${esc(x.note || "")}</em></span><button type="button" class="src-x" data-rm="${x.id}" aria-label="Remove ${esc(x.name)}">${icon("x")}</button></li>`).join("");
+    box.innerHTML = sources.map((x) => `<li class="src-item">${x.thumb ? `<img src="${esc(x.thumb)}" alt="" width="36" height="36">` : `<span class="src-ic">${icon(x.kind === "video" || x.kind === "audio" ? "play" : x.kind === "image" ? "upload" : "book")}</span>`}<span class="src-name"><b>${esc(x.name)}</b><em>${esc(x.note || "")}</em></span><button type="button" class="src-x" data-rm="${x.id}" aria-label="Remove ${esc(x.name)}">${icon("x")}</button></li>`).join("");
     const sum = SRC.summary(sources); $("#srcs-sum").textContent = sum ? `${sum} added` : "";
     if (sources.length === 1 && !$("#title").value) $("#title").value = sources[0].name.replace(/\.[a-z]+$/i, "").replace(/[_-]+/g, " ");
   };
   async function addFile(file) {
+    const AUD = await import("../notes/audio.js");
+    if (AUD.isRecording(file)) return addRecording(file, AUD);
     const kind = SRC.kindOf(file);
     if (kind === "other") return `${file.name}: Gradify reads PDFs, PowerPoints, text files and JPEG, PNG or WebP photos. (iPhone photos: set Camera to “Most Compatible”, or screenshot the page.)`;
     if (file.size > SRC.LIMITS.fileMB * 1e6) return `${file.name} is over ${SRC.LIMITS.fileMB} MB. Split it and add the parts one at a time.`;
@@ -815,6 +817,20 @@ async function renderNew(arg) {
         src.pdf = btoa(bin); src.scanned = true; src.note = "Scanned pages: Gradify AI will read them";
       } else if (!text) return `${file.name} has no text to read. Paste your notes in instead.`;
     }
+    const why = SRC.whyNot(sources, src); if (why) return why;
+    sources.push(src); return "";
+  }
+  // a lecture or video file: decoded here, cut into pieces and turned into text by the transcribe function (needs a sign-in)
+  async function addRecording(file, AUD) {
+    if (store.mode !== "cloud" || !(await store.session?.().catch(() => null))) return `Sign in to turn ${file.name} into text, or paste a transcript instead.`;
+    if (file.size > 400e6) return `${file.name} is too big. Cut it shorter and add the parts one at a time.`;
+    status.textContent = `Reading the sound in ${file.name}…`;
+    const { samples, seconds } = await AUD.decode(file);
+    if (seconds > AUD.MAX_MINUTES * 60) return `${file.name} is ${Math.round(seconds / 60)} minutes long. Recordings can be up to ${AUD.MAX_MINUTES} minutes each, and you can turn ${AUD.MAX_MINUTES} minutes into text a day. Cut it shorter, or paste a transcript.`;
+    const { callFunction } = await import("../data/functions.js");
+    const text = await AUD.transcribe(samples, async (blob, secs) => (await callFunction(store, "transcribe", { audio: await AUD.b64(blob), seconds: secs, language: "en" }, { fallback: "Couldn't turn the recording into text.", timeout: 120000 })).text || "", (i, n) => { status.textContent = `Turning ${file.name} into text… ${Math.min(i + 1, n)} of ${n}`; });
+    if (!text) return `Nothing could be heard in ${file.name}.`;
+    const src = { id: ++serial, kind: "audio", name: file.name, key: `${file.name}:${file.size}`, text, note: `Recording · ${Math.round(seconds / 60) || 1} min · ${text.split(/\s+/).length.toLocaleString("en-GB")} words, from speech so a few words may be wrong` };
     const why = SRC.whyNot(sources, src); if (why) return why;
     sources.push(src); return "";
   }
