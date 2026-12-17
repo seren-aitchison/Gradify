@@ -53,7 +53,7 @@ export const DEPTH = {
     e: "For a hydrogen atom at very large n, the frequency of light emitted between neighbouring levels matches the classical orbit frequency. In sociology, Bowles and Gintis argued that school rules and hierarchy mirror the workplace, training obedient workers.",
     m: "In sociology, assuming all pupils passively accept school values. Interactionist studies such as Willis's Learning to Labour show pupils can resist.",
     x: "In physics, show how quantum results approach classical ones at large quantum numbers; in sociology, evaluate the Marxist view of education and the hidden curriculum.",
-    q: [["Who proposed the correspondence principle in physics?", "Niels Bohr, around 1920."],
+    q: [["Who proposed the correspondence principle in physics?", "Niels Bohr, around 1920, while developing early quantum theory."],
       ["What is the hidden curriculum?", "The unwritten lessons of school, such as obedience, punctuality and acceptance of hierarchy."]],
   },
   "curie-temperature": {

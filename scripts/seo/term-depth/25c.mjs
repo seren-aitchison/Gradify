@@ -39,7 +39,7 @@ export const DEPTH = {
     e: "For a planet orbiting the Sun, the effective potential combines gravity with a centrifugal term. The minimum gives a circular orbit, and energies above it give ellipses. In quantum mechanics, the same term keeps p and d electrons away from the nucleus.",
     m: "Forgetting the angular momentum term when analysing orbits. Without it, the radial equation does not explain why orbiting bodies do not fall straight in.",
     x: "Sketch effective potentials, identify circular, bound and unbound orbits from energy levels, and explain the general relativistic correction behind Mercury's precession.",
-    q: [["What does the minimum of the effective potential give?", "A stable circular orbit."],
+    q: [["What does the minimum of the effective potential give?", "A stable circular orbit at that radius."],
       ["How does general relativity change it?", "An extra attractive term makes orbits close to the mass unstable and causes precession."]],
   },
   "fermi-energy": {
