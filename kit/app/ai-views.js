@@ -8,9 +8,8 @@
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { upgradeLink } from "../data/functions.js";
-import { TOOLS, summarise, predict, makeExam, podcast, rewrite, gaps, markExam, examHtml, notesMarkdown, planIcs } from "../ai/tools.js";
+import { TOOLS, summarise, predict, makeExam, podcast, rewrite, gaps, markExam, examHtml, notesMarkdown, planIcs, speechTurns } from "../ai/tools.js";
 import { canListen, canSpeak, Podcast, LectureRecorder, VoiceQuiz, stopSpeaking } from "../ai/voice.js";
-import { speechTurns } from "../../supabase/functions/_shared/tools.js";
 
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, sub, back = "#/ai") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("sparkles")}${esc(title)}</span>${sub ? `<p class="sub">${sub}</p>` : ""}</header>`;

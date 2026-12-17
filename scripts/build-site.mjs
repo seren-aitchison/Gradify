@@ -44,6 +44,7 @@ export const EXCLUDE = {
     ".gitignore": "repository settings",
     ".mcp.json": "Claude Code MCP server settings",
     "README.md": "repository documentation",
+    "extension": "the Chrome extension: packaged and published through the Chrome Web Store, not the website",
     "docs": "internal documentation, plans and audit records",
     "campaign": "marketing: ad copy, video scripts and ad creatives",
     "scripts": "operational and deployment scripts",

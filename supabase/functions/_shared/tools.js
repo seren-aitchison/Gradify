@@ -224,14 +224,3 @@ export function invalid(mode, b) {
   if (mode === "rewrite" && b?.action === "custom" && !String(b?.instruction ?? "").trim()) return "Say what you'd like changed.";
   return null;
 }
-
-/** Podcast turns for the browser's voices: A and B alternate, runs of short lines are merged so speech sounds natural. */
-export function speechTurns(turns, maxLen = 600) {
-  const out = [];
-  for (const t of turns ?? []) {
-    const last = out[out.length - 1];
-    if (last && last.speaker === t.speaker && last.text.length + t.text.length < maxLen) last.text += ` ${t.text}`;
-    else out.push({ speaker: t.speaker, text: t.text });
-  }
-  return out;
-}

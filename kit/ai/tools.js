@@ -28,6 +28,17 @@ export const rewrite = (store, p) => call(store, "rewrite", p);
 export const gaps = (store, p) => call(store, "gaps", p);
 
 // ---------- no AI needed from here ----------
+/** Podcast turns for the browser's voices: A and B alternate, runs of short lines are merged so speech sounds natural. */
+export function speechTurns(turns, maxLen = 600) {
+  const out = [];
+  for (const t of turns ?? []) {
+    const last = out[out.length - 1];
+    if (last && last.speaker === t.speaker && last.text.length + t.text.length < maxLen) last.text += ` ${t.text}`;
+    else out.push({ speaker: t.speaker, text: t.text });
+  }
+  return out;
+}
+
 const norm = (s) => String(s ?? "").toLowerCase().replace(/\s+/g, " ").trim();
 
 /** Mark a learner's answers to an exam result: multiple choice exactly, the rest left for self-marking with the mark scheme.

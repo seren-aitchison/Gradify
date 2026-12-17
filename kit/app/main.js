@@ -824,6 +824,8 @@ async function renderNew(arg) {
   }).catch(() => {});
   // working sent from a free calculator (/tools/…): #/new?title=…&text=… (assets/tools-plan.js, "turn this working into flashcards")
   { const q = new URLSearchParams(location.hash.split("?")[1] || ""), t = q.get("text"); if (t) { $("#text").value = t.slice(0, 4000); $("#title").value = (q.get("title") || "").slice(0, 120); status.textContent = "Your calculation is ready. Press “Make my study pack” to turn it into flashcards."; } }
+  // text sent from the browser extension or bookmarklet (kit/data/clip.js): in the notes box, with its title, ready to make into a pack
+  if (/[?&]clip=1\b/.test(location.hash)) { const { takeClip } = await import("../data/clip.js"); let clip = takeClip(); for (let i = 0; !clip && i < 15; i++) { await new Promise((r) => setTimeout(r, 100)); clip = takeClip(); }   /* the extension hands it over a moment after the page opens */ if (clip) { $("#text").value = clip.text; $("#title").value = clip.title; status.textContent = clip.truncated ? "Your clip was long, so only the first part is here. Press “Make my study pack” when you're ready." : "Your clip is ready. Press “Make my study pack” to turn it into flashcards."; } }
   // pasted notes are kept as a draft (an accidental reload doesn't lose them), and the same notes made into a set before
   // are noticed before making another (kit/ui/forms.js, kit/data/importer.js fingerprint)
   const notesDraft = autosave($("#upload"), "notes:new");
