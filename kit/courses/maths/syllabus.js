@@ -1279,14 +1279,16 @@ export const SYLLABUS = `
 * Estimation and Mental Maths
 `;
 
+// the track colours are MathGradify's colour (#69bbff) and its harmonies (kit/core/harmony.js): each runs from the
+// harmony colour's deep form (white words at 3:1) to the colour itself
 export const TRACKS = [
-  { name: "Foundations", units: [1, 3, 5, 6, 28, 29], from: "#2f7df6", to: "#6fd6ff" },
-  { name: "Calculus and analysis", units: [7, 8, 9, 10], from: "#6a60ff", to: "#b38cff" },
-  { name: "Algebra and structure", units: [2, 4, 11, 16, 17], from: "#f055dd", to: "#ff8ac1" },
-  { name: "Probability and statistics", units: [12, 13, 22], from: "#16c784", to: "#7ee0ff" },
-  { name: "Discrete maths and computing", units: [14, 15, 19, 23, 27], from: "#ffc002", to: "#ff8a3d" },
-  { name: "Applied mathematics", units: [18, 20, 21, 24, 25], from: "#ff3d6e", to: "#ff9f40" },
-  { name: "Reasoning and research", units: [26], from: "#0aa4c9", to: "#40d4b1" },
+  { name: "Foundations", units: [1, 3, 5, 6, 28, 29], from: "#1c98ff", to: "#69bbff" },
+  { name: "Calculus and analysis", units: [7, 8, 9, 10], from: "#6970ff", to: "#a3a7ff" },
+  { name: "Algebra and structure", units: [2, 4, 11, 16, 17], from: "#ff4faf", to: "#ff69bb" },
+  { name: "Probability and statistics", units: [12, 13, 22], from: "#00a69e", to: "#69fff8" },
+  { name: "Discrete maths and computing", units: [14, 15, 19, 23, 27], from: "#ee6c00", to: "#ffad69" },
+  { name: "Applied mathematics", units: [18, 20, 21, 24, 25], from: "#ff5a61", to: "#ffad69" },
+  { name: "Reasoning and research", units: [26], from: "#ad69ff", to: "#d2b0ff" },
 ];
 
 // Paths list schools in study order. `select` limits a shared school to the modules that pathway needs

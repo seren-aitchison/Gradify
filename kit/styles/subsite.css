@@ -355,3 +355,12 @@ body.map-embedded .aurora { display: none; }
    sheen over the site's colour (the scrim behind the words stays, so they keep their contrast) */
 .sub-course::after { background: radial-gradient(55% 90% at 90% 0%, rgba(255, 250, 246, .32), transparent 70%), linear-gradient(105deg, transparent 40%, rgba(255, 250, 246, .12) 48%, transparent 56%); pointer-events: none; }
 :root[data-a-contrast="high"] .sub-course::after { display: none; }
+
+/* ---------- Site harmonies (kit/core/harmony.js): a site with its own palette (harmony: true in kit/core/sites.js)
+   paints its page from its brand colour's harmonies instead of Gradify's indigo-to-orange. The course banner runs
+   through its analogous colours in their deep forms (white words stay readable over the scrim), the primary buttons
+   use its colour at 4.5:1 for white words, and the underline and the closing panel's edge use the light harmony. */
+:root .sub-page.gx-harmony .sub-course { background: linear-gradient(120deg, var(--hx-a1-d), var(--hx-base-d) 50%, var(--hx-a2-d)); box-shadow: 0 30px 70px -35px var(--hx-base); }
+:root .sub-page.gx-harmony { --gl-ledge: var(--hx-800); --gl-ink-btn: var(--hx-ink); --calm-solid: var(--hx-ink); --calm-on-solid: #fff; --g-btn: var(--hx-ink); --g-accent: var(--hx-ink); }
+:root .sub-page.gx-harmony .sub-links a::after { background: linear-gradient(90deg, var(--hx-a1), var(--hx-base), var(--hx-a2)); }
+:root .sub-page.gx-harmony .sm-cta::before { background: linear-gradient(90deg, var(--hx-a1), var(--hx-base), var(--hx-a2), var(--hx-tri1)); }

@@ -52,29 +52,6 @@ function cortex() {
   return { d: d + "Z", notch };
 }
 
-// the sulci of a lobe as an illustrator draws them: short winding creases, each with a side branch or two, spread
-// evenly over the lobe (a jittered grid) and the same every time (a fixed seed)
-function sulcusLines(seed, step = 13) {
-  let r = seed * 7919 + 17;
-  const rnd = () => ((r = (r * 1103515245 + 12345) % 2147483648) / 2147483648);
-  const f = (x, y) => `${r1(x)} ${r1(y)}`;
-  let d = "";
-  for (let y = 30; y < 160; y += step) for (let x = 36 + ((y / step) % 2) * (step / 2); x < 210; x += step * 1.15) {
-    let px = x + (rnd() - 0.5) * step * 0.6, py = y + (rnd() - 0.5) * step * 0.5, a = (rnd() - 0.5) * 1.6 + (rnd() > 0.5 ? 0 : Math.PI);
-    d += `M${f(px, py)}`;
-    const n = 2 + Math.floor(rnd() * 2);
-    for (let k = 0; k < n; k++) {
-      const L = step * (0.5 + rnd() * 0.3), b = (k % 2 ? 1 : -1) * (0.6 + rnd() * 0.5);
-      const qx = px + Math.cos(a + b) * L * 0.7, qy = py + Math.sin(a + b) * L * 0.7;
-      a += (rnd() - 0.5) * 1.2; const nx = px + Math.cos(a) * L, ny = py + Math.sin(a) * L;
-      d += `Q${f(qx, qy)} ${f(nx, ny)}`;
-      if (rnd() > 0.55) { const ba = a + (rnd() > 0.5 ? 1 : -1) * (0.9 + rnd() * 0.5), bl = L * 0.55; d += `M${f(nx, ny)}L${f(nx + Math.cos(ba) * bl, ny + Math.sin(ba) * bl)}M${f(nx, ny)}`; }
-      px = nx; py = ny;
-    }
-  }
-  return d;
-}
-
 function helix() {
   // two strands a little out of phase (the major and minor grooves), each drawn in pieces so the half that faces you
   // passes over the other strand and the base pairs
@@ -148,7 +125,15 @@ const DRAW = {
     const LOBES = [["fr", "M0 0H128C122 18 130 30 122 46 114 62 122 76 114 92 110 100 108 104 106 108L0 200z", "#76a6ff", "#2c5ad0"], ["pa", "M128 0H186C180 18 186 34 178 52 172 68 180 84 172 104L106 108C108 104 110 100 114 92 122 76 114 62 122 46 130 30 122 18 128 0z", "#ffd462", "#e1900c"],
       ["oc", "M186 0H240V200L172 104C180 84 172 68 178 52 186 34 180 18 186 0z", "#ff8a8f", "#cc3346"]];
     const deep = (c) => mix(c, "#0d0a14", 0.45);
-    const crease = (d, c) => `<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(.9 1.6)" filter="url(#${u}B)"/><path d="${d}" fill="none" stroke="${deep(c)}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>`;
+    // the sulci, placed as they lie: in the frontal lobe the precentral sulcus beside the central border and the superior
+    // and inferior frontal sulci running forward; in the parietal the postcentral and the intraparietal; short curves in
+    // the occipital; the superior and inferior temporal sulci along the temporal lobe; each with a few short side branches
+    const SULCI = {
+      fr: "M118 42c-4 5 1 10-2 15s1 10-2 14 1 11-3 15-1 8-4 12M112 55c-5-2-9 1-14 0s-8 3-13 2-9 3-13 5-7 3-11 6M110 79c-5-1-9 2-14 2s-9 3-14 2-9 3-13 5-8 4-12 8M99 38c-2 3-1 6-4 8s-2 6-5 7M88 60c2 4-1 7 1 11s-1 6 1 9M72 48c3 2 3 6 7 8s3 6 7 7M100 63c-2 3-1 6-4 8s-1 5-3 7M76 88c3 0 5 2 8 1s5 2 8 1M57 68c3-1 5 1 8 0s5 2 8 1M93 92c1 3-1 6 1 9s0 6 2 8M49 88c3 1 5-1 8 0s5 2 7 1M64 96c2 3 5 4 6 7M80 72c2 3 5 4 6 7M60 56c3 1 4 4 7 5M104 100c-3 1-5 3-8 3",
+      pa: "M140 40c-3 5 2 10-1 15s2 10-1 15 2 10-2 14 0 9-3 13M146 66c4-2 8 0 11-2s8 0 11-2 7 0 10-3 5-1 8-4M154 42c3 3 4 6 8 8s4 6 8 7M171 46c-2 3 1 7-1 10s1 6-1 9M158 84c3-1 5 0 8-2s5-1 7-4M146 92c3-1 6 1 9 0s6 1 8 0M128 54c3 1 4 4 7 5s4 3 6 3M150 54c2 3 1 6 4 8M164 74c2 2 1 5 4 7M132 80c3 1 6 0 8 2M150 102c2-2 5-2 7-5",
+      oc: "M186 54c2 3 1 7 4 10s1 7 4 10M181 84c3-1 6 0 9-1s6-1 9-3M196 92c-2 2-3 5-5 7s-2 4-5 5M192 66c3 1 5 3 8 3M178 100c3 1 5 3 8 3",
+      te: "M72 124c7-3 15-4 23-6s16-2 24-4 16-3 24-4 14-3 22-5M78 136c8-1 15 0 23-2s15 0 23-2 15-2 22-4 12-4 18-7M90 112c1 3-1 6 1 9M104 110c1 3 0 6 2 8M120 116c-1 3 1 6-1 9M136 112c1 3-1 6 1 9M152 106c2 3 4 4 4 8M100 128c1 3 4 4 5 7M128 128c-1 3 1 5 0 8M150 124c2 2 4 3 5 6M86 128c3 1 5 3 6 6M164 116c2 2 3 5 6 6",
+    };    const crease = (d, c) => `<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(.9 1.6)" filter="url(#${u}B)"/><path d="${d}" fill="none" stroke="${deep(c)}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>`;
     return `<defs><clipPath id="${u}c"><path d="${C}"/></clipPath><clipPath id="${u}t"><path d="${T}"/></clipPath>${LOBES.map(([k, d, hi, lo]) => `<clipPath id="${u}${k}c"><path d="${d}"/></clipPath>${rad(u + k, hi, lo)}`).join("")}${rad(u + "te", "#6fe0a6", "#16935a")}${lin(u + "s", "#ffc9a8", "#d9805a")}${lin(u + "k", "#d58ae6", "#6d2f9e")}</defs>${shadow(62)}
     <path d="M124 124c4 10 6 22 6 34 0 8 2 14 6 20h14c-4-8-5-18-4-28 1-10 4-18 6-26z" fill="url(#${u}s)"/>
     <path d="M134 128c1 12 1 26 4 42M142 126c-1 12-1 26 2 44" fill="none" stroke="#a5532f" stroke-opacity=".35" stroke-width="1.3" stroke-linecap="round"/>
@@ -156,11 +141,11 @@ const DRAW = {
     <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${122 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#3e1066" stroke-opacity=".5" stroke-width="1.2" stroke-linecap="round"/>
     <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${123.2 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#fbe4ff" stroke-opacity=".4" stroke-width=".8" stroke-linecap="round"/>
     <g clip-path="url(#${u}c)">
-      ${LOBES.map(([k, d, hi, lo], i) => `<g clip-path="url(#${u}${k}c)"><path d="${C}" fill="url(#${u}${k})"/>${crease(sulcusLines(31 + i * 7, 14), lo)}<path d="${d}" fill="none" stroke="${deep(lo)}" stroke-width="2.2"/></g>`).join("")}
+      ${LOBES.map(([k, d, hi, lo], i) => `<g clip-path="url(#${u}${k}c)"><path d="${C}" fill="url(#${u}${k})"/>${crease(SULCI[k], lo)}<path d="${d}" fill="none" stroke="${deep(lo)}" stroke-width="2.2"/></g>`).join("")}
       <path d="${C}" fill="url(#${u}V)"/>
     </g>
     <path d="${C}" fill="none" stroke="${deep("#5a4a8c")}" stroke-opacity=".55" stroke-width="1.6"/>
-    <g clip-path="url(#${u}c)"><path d="${T}" fill="url(#${u}te)"/><g clip-path="url(#${u}t)">${crease(sulcusLines(77, 13), "#16935a")}<path d="${T}" fill="url(#${u}V)"/></g>
+    <g clip-path="url(#${u}c)"><path d="${T}" fill="url(#${u}te)"/><g clip-path="url(#${u}t)">${crease(SULCI.te, "#16935a")}<path d="${T}" fill="url(#${u}V)"/></g>
     <path d="${T}" fill="none" stroke="${deep("#16935a")}" stroke-width="2"/></g><path d="${C}" fill="none" stroke="${deep("#5a4a8c")}" stroke-opacity=".55" stroke-width="1.6"/>`; },
 
   dna: helix,
