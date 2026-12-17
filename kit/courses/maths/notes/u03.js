@@ -65,7 +65,7 @@ SUM: Algebra follows the laws of arithmetic.
 SUM: Expressions, equations, formulae and identities are different kinds of statement.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Gelfand IM, Shen A, Algebra (Birkhäuser 1993) | textbook | 1993 | https://link.springer.com/
-M1#maths-u03-02-q1@1: Which is an identity? | 3(x + 2) ≡ 3x + 6 | 3x + 2 = 11 | y = 3x + 2 | 3x + 2 | 3x > 2 | It's true for every value of x, so it's an identity.
+M1#maths-u03-02-q1@1: Which is an identity? | 3(x + 2) ≡ 3x + 6 | 3x + 2 = 2x + 11 | 3(x + 2) = 3x + 2 | y = 3(x + 2) | 3x + 6 > 2x | It's true for every value of x, so it's an identity.
 M2#maths-u03-02-q2@2: Which law justifies 7 × 98 = 7 × 100 − 7 × 2? | The distributive law | The commutative law | The associative law | The law of indices | The inverse law | 7(100 − 2) = 7 × 100 − 7 × 2 multiplies across a bracket.
 
 ## Algebraic Expressions
@@ -98,7 +98,7 @@ SRC: Department for Education, Mathematics GCSE subject content and assessment o
 SRC: National Centre for Excellence in the Teaching of Mathematics, Secondary mastery professional development materials: algebraic expressions | guidance | 2019 | https://www.ncetm.org.uk/
 NUM1#maths-u03-03-q1@1: Evaluate 4x^{2} − 3x when x = −2. | 22 | 0 |  | 4 × (−2)^{2} = 16 and −3 × (−2) = 6, so 16 + 6 = 22.
 M1#maths-u03-03-q2@1: Which pair are like terms? | 5a^{2}b and −a^{2}b | 5ab and 5a^{2}b | 3x and 3y | 4x^{2} and 4x | 2p and 2 | Like terms have the same letters to the same powers: a^{2}b in both.
-M2#maths-u03-03-q3@2: What is the value of −x^{2} + 2x when x = −4? | −24 | 8 | −8 | 24 | 32 | −(−4)^{2} = −16 and 2 × (−4) = −8, giving −24.
+M2#maths-u03-03-q3@2: What is the value of −x^{2} + 2x when x = −4? | −24 | −8 | 8 | 24 | −16 | −(−4)^{2} = −16 and 2 × (−4) = −8, giving −24.
 
 ## Simplifying Expressions
 S: Simplifying an expression means writing it in an equivalent, shorter form by collecting like terms and using index laws. Simple expressions are easier to read, check and use.
@@ -225,7 +225,7 @@ SUM: Algebra proves results for all cases.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Department for Education, Mathematics AS and A level subject content: proof | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 M1#maths-u03-07-q1@1: Make a the subject of v^{2} = u^{2} + 2as. | a = (v^{2} − u^{2})/(2s) | a = v^{2} − u^{2} − 2s | a = (v − u)^{2}/(2s) | a = 2s/(v^{2} − u^{2}) | a = (v^{2} + u^{2})/(2s) | Subtract u^{2} from both sides to get 2as = v^{2} − u^{2}, then divide by 2s.
-M2#maths-u03-07-q2@2: Which expression shows the product of two consecutive integers is even? | n(n + 1), where one of n and n + 1 is even | 2n | 2n + 1 | n + (n + 1) | n^{2} + 1 | Of any two consecutive integers, one is even, so their product n(n + 1) has a factor of 2.
+M2#maths-u03-07-q2@2: Which expression shows the product of two consecutive integers is even? | n(n + 1), where one of n and n + 1 is even | 2n, where n is any integer at all | 2n + 1, where n is any integer at all | n + (n + 1), where n is any integer | n^{2} + 1, where n is any integer at all | Of any two consecutive integers, one is even, so their product n(n + 1) has a factor of 2.
 
 ## Algebraic Fractions
 S: Algebraic fractions have expressions on the top or bottom. They follow the same rules as numerical fractions: simplify by cancelling common factors, and add or subtract over a common denominator.
@@ -358,7 +358,7 @@ SUM: Roots are where the parabola meets the x-axis.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Department for Education, Mathematics AS and A level subject content: algebra and functions | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 M1#maths-u03-11-q1@1: Solve x^{2} + 2x − 15 = 0. | x = 3 or x = −5 | x = −3 or x = 5 | x = 15 or x = −1 | x = 3 only | x = −2 or x = 15 | It factorises as (x + 5)(x − 3) = 0, so x = −5 or x = 3.
-M2#maths-u03-11-q2@2: Solve 2x^{2} = 18. | x = 3 or x = −3 | x = 3 | x = 9 | x = ±9 | x = 4.5 | Divide by 2 to get x^{2} = 9, so x = ±3: both the positive and negative roots count.
+M2#maths-u03-11-q2@2: Solve 2x^{2} = 18. | x = 3 or x = −3 | x = 3 only | x = 9 or x = −9 | x = 3 or x = 9 | x = 4.5 or x = −4.5 | Divide by 2 to get x^{2} = 9, so x = ±3: both the positive and negative roots count.
 M3#maths-u03-11-q3@2: Why is it wrong to solve x^{2} = 5x by dividing both sides by x? | It loses the solution x = 0 | It gives the wrong positive root | Division isn't allowed in equations | It makes the equation linear | It doubles the solutions | Dividing by x assumes x ≠ 0, but x = 0 is a solution.
 NUM1#maths-u03-11-q4@1: What is the larger root of x^{2} − x − 12 = 0? | 4 | 0 |  | (x − 4)(x + 3) = 0 gives x = 4 or x = −3.
 
@@ -522,7 +522,7 @@ SUM: Sketch quadratics to solve quadratic inequalities.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Department for Education, Mathematics AS and A level subject content: algebra and functions | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 M1#maths-u03-16-q1@1: Solve −4x ≥ 20. | x ≤ −5 | x ≥ −5 | x ≤ 5 | x ≥ 5 | x ≤ −80 | Dividing by −4 reverses the inequality: x ≤ −5.
-M2#maths-u03-16-q2@2: Solve x^{2} − 9 > 0. | x < −3 or x > 3 | −3 < x < 3 | x > 3 | x > ±3 | x > 9 | The parabola is above the axis outside its roots, ±3.
+M2#maths-u03-16-q2@2: Solve x^{2} − 9 > 0. | x < −3 or x > 3 | −3 < x < 3 | x > 3 only | x < −9 or x > 9 | x > −3 | The parabola is above the axis outside its roots, ±3.
 M3#maths-u03-16-q3@2: How many integers satisfy −3 ≤ 2x + 1 < 8? | 6 | 5 | 7 | 4 | 11 | −4 ≤ 2x < 7 gives −2 ≤ x < 3.5: the integers −2, −1, 0, 1, 2, 3.
 
 ## Simultaneous Inequalities
@@ -585,7 +585,7 @@ SUM: |x| is distance from zero.
 SUM: Modulus problems split into cases.
 SRC: Department for Education, Mathematics AS and A level subject content: algebra and functions | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 SRC: Gelfand IM, Shen A, Algebra (Birkhäuser 1993) | textbook | 1993 | https://link.springer.com/
-M1#maths-u03-18-q1@1: Solve |2x| = 10. | x = 5 or x = −5 | x = 5 | x = 20 | x = ±20 | x = −5 | The modulus is 10 when 2x = 10 or 2x = −10, giving x = 5 or x = −5.
+M1#maths-u03-18-q1@1: Solve |2x| = 10. | x = 5 or x = −5 | x = 5 only | x = 20 or x = −20 | x = −5 only | x = 10 or x = −10 | The modulus is 10 when 2x = 10 or 2x = −10, giving x = 5 or x = −5.
 M2#maths-u03-18-q2@2: Which describes |x − 1| ≥ 4? | x ≤ −3 or x ≥ 5 | −3 ≤ x ≤ 5 | x ≥ 5 | x ≥ 3 | x ≤ −5 or x ≥ 3 | The distance from 1 is at least 4: x ≤ 1 − 4 or x ≥ 1 + 4.
 
 ## Rational Equations
@@ -788,7 +788,7 @@ SUM: Polynomials use whole-number powers.
 SUM: Degree governs roots, turning points and end behaviour.
 SRC: Department for Education, Mathematics AS and A level subject content: algebra and functions | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 SRC: Gelfand IM, Shen A, Algebra (Birkhäuser 1993) | textbook | 1993 | https://link.springer.com/
-M1#maths-u03-24-q1@1: Which is a polynomial? | 4x^{3} − x + 2 | 2/x + 1 | √x + 3 | 3^{x} | x^{−2} | Every power of x is a whole number in 4x^{3} − x + 2.
+M1#maths-u03-24-q1@1: Which is a polynomial? | 4x^{3} − x + 2 | 2/x + x + 1 | √x + 3x + 1 | 3^{x} + x | x^{−2} + 4x | Every power of x is a whole number in 4x^{3} − x + 2.
 M2#maths-u03-24-q2@2: What is the end behaviour of y = −x^{4} + 3x? | Both ends go down | Both ends go up | Down on the left, up on the right | Up on the left, down on the right | It levels off | Even degree with a negative leading coefficient: both ends go down.
 
 ## Polynomial Algebra
@@ -1013,8 +1013,8 @@ SUM: They reduce to elementary symmetric polynomials.
 SRC: Stewart I, Galois Theory (5th edn, CRC Press 2022) | textbook | 2022 | https://www.routledge.com/
 SRC: Gelfand IM, Shen A, Algebra (Birkhäuser 1993) | textbook | 1993 | https://link.springer.com/
 NUM1#maths-u03-31-q1@1: If x + y = 4 and xy = 1, find (x − y)^{2}. | 12 | 0 |  | (x − y)^{2} = (x + y)^{2} − 4xy = 16 − 4 = 12.
-M1#maths-u03-31-q2@1: Which polynomial is symmetric in x and y? | x^{2} + 3xy + y^{2} | x^{2} − y^{2} | x + 2y | x^{3}y | x − y | Swapping x and y leaves x^{2} + 3xy + y^{2} unchanged.
-M2#maths-u03-31-q3@2: If a + b = 3 and ab = −2, what is a^{2} + b^{2}? | 13 | 5 | 9 | 7 | 1 | Use a^{2} + b^{2} = (a + b)^{2} − 2ab = 9 − 2(−2) = 9 + 4 = 13.
+M1#maths-u03-31-q2@1: Which polynomial is symmetric in x and y? | x^{2} + 3xy + y^{2} | x^{2} + 3xy − y^{2} | x^{2}y + 2xy^{2} | x^{3} + xy + y | x^{2} − 3xy | Swapping x and y leaves x^{2} + 3xy + y^{2} unchanged.
+M2#maths-u03-31-q3@2: If a + b = 3 and ab = −2, what is a^{2} + b^{2}? | 13 | 5 | 9 | 7 | 11 | Use a^{2} + b^{2} = (a + b)^{2} − 2ab = 9 − 2(−2) = 9 + 4 = 13.
 
 ## Partial Fractions
 S: Partial fractions split a complicated algebraic fraction into a sum of simpler ones. This is the reverse of adding fractions, and it's essential for integrating rational functions and for binomial expansions at A level.
@@ -1214,8 +1214,8 @@ SRC: Department for Education, Mathematics AS and A level subject content: algeb
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 M1#maths-u03-37-q1@1: Which transformation maps y = x^{2} to y = (x + 5)^{2}? | Translation 5 to the left | Translation 5 to the right | Translation 5 up | Stretch by 5 | Reflection | f(x + 5) moves the graph 5 units in the negative x direction.
 M2#maths-u03-37-q2@2: (3, −2) lies on y = f(x). Which point lies on y = −f(x) + 4? | (3, 6) | (3, 2) | (−3, 6) | (3, −6) | (7, 2) | Reflecting gives (3, 2), then up 4 gives (3, 6).
-M3#maths-u03-37-q3@2: Which describes y = f(2x + 6) compared with y = f(x)? | Translate 6 left, then stretch by 1/2 parallel to the x-axis | Stretch by 1/2, then translate 6 left | Translate 3 right | Stretch by 2, then translate 6 right | Translate 6 right, then stretch by 1/2 | f(2x + 6) = f(2(x + 3)): it's also "stretch by ½, then translate 3 left"; translating 6 left first, then stretching, gives the same graph.
-M2#maths-u03-37-q4@2: Compared with y = x^{2}, how is y = −2(x + 1)^{2} + 4 transformed? | Shifted 1 left and 4 up, stretched by 2 vertically and reflected in the x-axis | Shifted 1 right and 4 up, then reflected | Shifted 1 left and 4 down, stretched horizontally by 2 | Only reflected in the y-axis | Shifted 2 left and 4 up | The vertex moves to (−1, 4), and the factor −2 stretches by 2 and flips the curve.
+M3#maths-u03-37-q3@2: Which describes y = f(2x + 6) compared with y = f(x)? | Translate 6 left, then stretch by 1/2 parallel to the x-axis | Stretch by 1/2 parallel to the x-axis, then translate 6 left | Translate 3 right, then stretch by 2 parallel to the x-axis | Stretch by 2 parallel to the x-axis, then translate 6 right | Translate 6 right, then stretch by 1/2 parallel to the x-axis | f(2x + 6) = f(2(x + 3)): it's also "stretch by ½, then translate 3 left"; translating 6 left first, then stretching, gives the same graph.
+M2#maths-u03-37-q4@2: Compared with y = x^{2}, how is y = −2(x + 1)^{2} + 4 transformed? | Shifted 1 left and 4 up, stretched by 2 vertically and reflected in the x-axis | Shifted 1 right and 4 up, stretched by 2 vertically and reflected in the x-axis | Shifted 1 left and 4 down, stretched by 2 horizontally and reflected in the y-axis | Shifted 1 left and 4 up, stretched by 1/2 vertically and reflected in the y-axis | Shifted 2 left and 4 up, stretched by 1 vertically and reflected in the x-axis | The vertex moves to (−1, 4), and the factor −2 stretches by 2 and flips the curve.
 
 ## Piecewise Functions
 S: A piecewise function uses different rules on different parts of its domain, like a tax system with bands or a phone tariff. They model real situations and test careful reading of where each rule applies.
@@ -1401,7 +1401,7 @@ SRC: Department for Education, AS and A level further mathematics subject conten
 SRC: Liebeck M, A Concise Introduction to Pure Mathematics (4th edn, CRC Press 2015) | textbook | 2015 | https://www.routledge.com/
 NUM1#maths-u03-43-q1@1: Find the coefficient of x^{2} in (3 + 2x)^{5}. | 1080 | 0 |  | 5C2 × 3^{3} × 2^{2} = 10 × 27 × 4 = 1080.
 M1#maths-u03-43-q2@1: What is the coefficient of x in (1 + x)^{−2}? | −2 | 2 | 1 | −1 | 3 | In (1 + x)^{n} = 1 + nx + …, the coefficient of x is n, which is −2 here.
-M3#maths-u03-43-q3@2: In the inductive step for 1 + 3 + … + (2n − 1) = n^{2}, what must you show? | k^{2} + (2k + 1) = (k + 1)^{2} | k^{2} = (k + 1)^{2} | 1 = 1^{2} | 2k − 1 = k^{2} | (k + 1)^{2} − k^{2} = 1 | Adding the next odd number, 2(k + 1) − 1 = 2k + 1, to k^{2} must give (k + 1)^{2}.
+M3#maths-u03-43-q3@2: In the inductive step for 1 + 3 + … + (2n − 1) = n^{2}, what must you show? | k^{2} + (2k + 1) = (k + 1)^{2} | k^{2} + (2k − 1) = (k + 1)^{2} | k^{2} + 2k = (k + 1)^{2} | (2k − 1) + 1 = k^{2} | (k + 1)^{2} − k^{2} = 1 | Adding the next odd number, 2(k + 1) − 1 = 2k + 1, to k^{2} must give (k + 1)^{2}.
 
 ## Complex Numbers
 S: Complex numbers extend the reals with i, where i^{2} = −1. Every polynomial has all its roots among them, and they're indispensable in electrical engineering, quantum mechanics and signal processing.
@@ -1438,7 +1438,7 @@ NUM1#maths-u03-44-q1@1: Find |6 − 8i|. | 10 | 0 |  | √(36 + 64) = √100 = 1
 M1#maths-u03-44-q2@1: What is (4 + i) − (1 − 3i)? | 3 + 4i | 3 − 2i | 5 − 2i | 3 + 2i | 5 + 4i | Real parts: 4 − 1 = 3; imaginary parts: 1 − (−3) = 4.
 M2#maths-u03-44-q3@2: What are the roots of z^{2} + 9 = 0? | 3i and −3i | 3 and −3 | 9i and −9i | 3 + i and 3 − i | There are none | z^{2} = −9, and √−9 = 3i, so the roots are the conjugate pair z = ±3i.
 M3#maths-u03-44-q4@2: Simplify (5 + 5i)/(2 + i). | 3 + i | 5 + 5i/2 | 2.5 + 5i | 1 + 3i | 3 − i | Multiply by (2 − i)/(2 − i): (10 − 5i + 10i + 5)/5 = (15 + 5i)/5 = 3 + i.
-M2#maths-u03-44-q5@2: On the Argand diagram, what does multiplying a complex number by i do? | Rotates it 90° anticlockwise about the origin, keeping its modulus | Reflects it in the real axis | Doubles its modulus | Rotates it 90° clockwise | Moves it one unit up | i has modulus 1 and argument 90°, so multiplication adds 90° to the argument and leaves the modulus unchanged.
+M2#maths-u03-44-q5@2: On the Argand diagram, what does multiplying a complex number by i do? | Rotates it 90° anticlockwise about the origin, keeping its modulus | Rotates it 90° clockwise about the origin, keeping its modulus | Reflects it in the real axis, keeping its modulus the same | Doubles its modulus without changing its argument at all | Moves it one unit upwards, parallel to the imaginary axis | i has modulus 1 and argument 90°, so multiplication adds 90° to the argument and leaves the modulus unchanged.
 NUM1#maths-u03-44-q6@1: What is the modulus of each solution of z^{4} = −16? | 2 | 0 |  | Each root has modulus 16^{1/4} = 2; the four roots sit at arguments 45°, 135°, 225° and 315°.
 
 ## Boolean Algebra

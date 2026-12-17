@@ -290,7 +290,7 @@ SRC: Department for Education, Mathematics GCSE subject content and assessment o
 SRC: National Centre for Excellence in the Teaching of Mathematics, Secondary mastery professional development materials: angles in polygons | guidance | 2019 | https://www.ncetm.org.uk/
 NUM1#maths-u05-09-q1@1: What is each interior angle of a regular octagon? | 135 | 0 | ° | The exterior angle is 360/8 = 45°, so the interior angle is 135°.
 M1#maths-u05-09-q2@1: What is the sum of the interior angles of a pentagon? | 540° | 360° | 720° | 500° | 900° | A pentagon splits into 3 triangles from one vertex: (5 − 2) × 180 = 540°.
-M3#maths-u05-09-q3@2: Can a regular polygon have interior angles of 145°? | No: the exterior angle 35° doesn't divide 360 exactly | Yes, with 10 sides | Yes, with 35 sides | Yes, with 145 sides | Only if it's irregular | n = 360/35 isn't a whole number, so no regular polygon has that angle.
+M3#maths-u05-09-q3@2: Can a regular polygon have interior angles of 145°? | No: the exterior angle 35° doesn't divide 360 exactly | Yes: it has 10 sides, each with exterior angle 36° | Yes: it has 35 sides, one for each degree of the exterior angle | Yes: it has 145 sides, one for each degree of the angle | Only if the polygon is irregular, with unequal sides | n = 360/35 isn't a whole number, so no regular polygon has that angle.
 
 ## Pythagorean Theorem
 S: Pythagoras' theorem says that in a right-angled triangle, the square on the hypotenuse equals the sum of the squares on the other two sides. It's one of the most used results in mathematics, from building to navigation to distances in coordinates.
@@ -456,7 +456,7 @@ SUM: Constructions use only compasses and a straight edge.
 SUM: Bisectors are loci of equidistant points.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Hartshorne R, Geometry: Euclid and Beyond (Springer 2000) | textbook | 2000 | https://link.springer.com/
-M1#maths-u05-14-q1@1: Which construction finds all points equidistant from two points A and B? | The perpendicular bisector of AB | The angle bisector | A circle centred on A | A line parallel to AB | The midpoint only | Every point on the perpendicular bisector is the same distance from A and B.
+M1#maths-u05-14-q1@1: Which construction finds all points equidistant from two points A and B? | The perpendicular bisector of AB | The bisector of the angle at A | A circle centred on A through B | A line through A parallel to AB | The midpoint of AB and nothing else | Every point on the perpendicular bisector is the same distance from A and B.
 M2#maths-u05-14-q2@2: Which angle can't be constructed with compasses and a straight edge alone by bisecting standard angles? | 20° | 30° | 45° | 15° | 22.5° | Bisecting 60° and 90° gives 30°, 45°, 15° and 22.5°; trisecting 60° to get 20° is impossible with these tools (Wantzel, 1837).
 
 ## Loci
@@ -488,7 +488,7 @@ SUM: Loci are sets of points obeying rules.
 SUM: Intersections of loci solve practical problems.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: National Centre for Excellence in the Teaching of Mathematics, Secondary mastery professional development materials: constructions and loci | guidance | 2019 | https://www.ncetm.org.uk/
-M1#maths-u05-15-q1@1: What is the locus of points 5 m from a straight wall (on one side)? | A line parallel to the wall, 5 m away | A circle of radius 5 m | A perpendicular bisector | An angle bisector | A single point | Every point 5 m from the wall lies on a parallel line at that distance.
+M1#maths-u05-15-q1@1: What is the locus of points 5 m from a straight wall (on one side)? | A line parallel to the wall, 5 m away | A circle of radius 5 m about the wall | The perpendicular bisector of the wall | A line perpendicular to the wall, 5 m long | A single point 5 m from the wall's centre | Every point 5 m from the wall lies on a parallel line at that distance.
 M2#maths-u05-15-q2@2: Points equidistant from (0, 0) and (6, 0) lie on which line? | x = 3 | y = 3 | y = x | x = 6 | y = 0 | That's the perpendicular bisector of the segment, through its midpoint (3, 0).
 
 ## Bearings
@@ -784,7 +784,7 @@ SRC: Department for Education, Mathematics GCSE subject content and assessment o
 SRC: Coxeter HSM, Introduction to Geometry (2nd edn, Wiley 1989) | textbook | 1989 | https://www.wiley.com/
 M1#maths-u05-24-q1@1: Where does (4, 1) go after reflection in the line y = x? | (1, 4) | (−4, 1) | (4, −1) | (−1, −4) | (1, −4) | Reflection in y = x swaps the coordinates.
 M2#maths-u05-24-q2@2: Where does (2, 5) go after a 90° clockwise rotation about the origin? | (5, −2) | (−5, 2) | (−2, 5) | (2, −5) | (−5, −2) | A 90° clockwise rotation maps (x, y) to (y, −x).
-M2#maths-u05-24-q3@2: What does the matrix [[3, 0], [0, 3]] do to shapes? | Enlarges them by scale factor 3 about the origin, multiplying areas by 9 | Rotates them by 3° | Reflects them in y = x | Translates them by 3 | Enlarges by 9 and areas by 3 | Both coordinates triple, so lengths ×3 and areas ×9 = det.
+M2#maths-u05-24-q3@2: What does the matrix [[3, 0], [0, 3]] do to shapes? | Enlarges them by scale factor 3 about the origin, multiplying areas by 9 | Rotates them by 3° anticlockwise about the origin, keeping areas the same | Reflects them in the line y = x and enlarges them by scale factor 3 | Translates them 3 units right and 3 units up, keeping areas the same | Enlarges them by scale factor 9 about the origin, multiplying areas by 3 | Both coordinates triple, so lengths ×3 and areas ×9 = det.
 
 ## Transformations and Symmetry
 S: A shape has symmetry if a transformation maps it onto itself. Line (reflection) and rotational symmetry describe the shapes of letters, logos, crystals and molecules, and lead to group theory.
@@ -814,7 +814,7 @@ SUM: Symmetries form groups.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Armstrong MA, Groups and Symmetry (Springer 1988) | textbook | 1988 | https://link.springer.com/
 M1#maths-u05-25-q1@1: How many lines of symmetry does a regular pentagon have? | 5 | 1 | 2 | 10 | 0 | A regular n-sided polygon has n lines of symmetry.
-M2#maths-u05-25-q2@2: Which shape has rotational symmetry of order 2 but no lines of symmetry? | A (non-rectangular, non-rhombus) parallelogram | A square | A kite | An isosceles trapezium | An equilateral triangle | A general parallelogram looks the same after a half turn, but no mirror line maps it onto itself.
+M2#maths-u05-25-q2@2: Which shape has rotational symmetry of order 2 but no lines of symmetry? | A (non-rectangular, non-rhombus) parallelogram | A square, which has rotational symmetry of order 4 | A kite with two pairs of equal adjacent sides | An isosceles trapezium with one pair of parallel sides | An equilateral triangle with three equal sides | A general parallelogram looks the same after a half turn, but no mirror line maps it onto itself.
 
 ## Tessellations
 S: A tessellation is a pattern of shapes covering a plane with no gaps or overlaps. Tessellations appear in tiling, brickwork, honeycombs and art, and their mathematics explains which shapes can tile.
@@ -1139,7 +1139,7 @@ SUM: Curvature distinguishes them.
 SRC: Greenberg MJ, Euclidean and Non-Euclidean Geometries (4th edn, WH Freeman 2008) | textbook | 2008 | https://www.macmillanlearning.com/
 SRC: Hartshorne R, Geometry: Euclid and Beyond (Springer 2000) | textbook | 2000 | https://link.springer.com/
 M1#maths-u05-35-q1@1: In which geometry do triangles have angle sums less than 180°? | Hyperbolic | Spherical | Euclidean | Projective | Affine | Negative curvature makes triangles "thin", with angle sums below 180°.
-M2#maths-u05-35-q2@2: Who independently developed hyperbolic geometry in the 1820s and 1830s? | Bolyai and Lobachevsky (and Gauss, unpublished) | Euclid and Archimedes | Newton and Leibniz | Descartes and Fermat | Einstein and Minkowski | Bolyai and Lobachevsky published; Gauss had the ideas but didn't publish them.
+M2#maths-u05-35-q2@2: Who independently developed hyperbolic geometry in the 1820s and 1830s? | Bolyai and Lobachevsky (and Gauss, unpublished) | Euclid and Archimedes (and Apollonius, unpublished) | Newton and Leibniz (and Barrow, unpublished) | Descartes and Fermat (and Pascal, unpublished) | Riemann and Klein (and Poincaré, unpublished) | Bolyai and Lobachevsky published; Gauss had the ideas but didn't publish them.
 
 ## Spherical Geometry
 S: Spherical geometry is geometry on the surface of a sphere, where the "straight lines" are great circles. It's the geometry of navigation, flight paths and astronomy, and its triangles have angle sums greater than 180°.
@@ -1170,7 +1170,7 @@ SRC: Greenberg MJ, Euclidean and Non-Euclidean Geometries (4th edn, WH Freeman 2
 SRC: Todhunter I, Spherical Trigonometry (Macmillan 1886) | textbook | 1886 | https://archive.org/
 NUM1#maths-u05-36-q1@1: A spherical triangle on a unit sphere has angles 100°, 80° and 90°. What is its area, as a multiple of π? | 0.5 | 0.001 | π | The excess is 270 − 180 = 90° = π/2, so the area is π/2 = 0.5π.
 M1#maths-u05-36-q2@1: Which of these is a great circle on the Earth? | The equator | The Arctic Circle | The Tropic of Cancer | Latitude 51.5°N | The Tropic of Capricorn | Only the equator, among lines of latitude, has its centre at the Earth's centre.
-M2#maths-u05-36-q3@2: How many points do two distinct great circles share? | Two (antipodal points) | None | One | Infinitely many | Four | Two planes through the centre meet in a line through the centre, which hits the sphere twice.
+M2#maths-u05-36-q3@2: How many points do two distinct great circles share? | Two (antipodal points) | None (they are parallel) | One (a tangent point) | Infinitely many points | Four (two pairs of points) | Two planes through the centre meet in a line through the centre, which hits the sphere twice.
 
 ## Hyperbolic Geometry
 S: Hyperbolic geometry has constant negative curvature: through a point not on a line there are infinitely many parallels, and triangles are "thin", with angle sums less than 180°. It's visualised with models such as the Poincaré disc.
@@ -1200,8 +1200,8 @@ SUM: Area equals the angle defect.
 SRC: Greenberg MJ, Euclidean and Non-Euclidean Geometries (4th edn, WH Freeman 2008) | textbook | 2008 | https://www.macmillanlearning.com/
 SRC: Anderson JW, Hyperbolic Geometry (2nd edn, Springer 2005) | textbook | 2005 | https://link.springer.com/
 NUM1#maths-u05-37-q1@1: A hyperbolic triangle (curvature −1) has angles π/3, π/4 and π/6. Find its area as a multiple of π. | 0.25 | 0.001 | π | The angles sum to 3π/4, so the defect and area are π/4 = 0.25π.
-M1#maths-u05-37-q2@1: What do lines look like in the Poincaré disc model? | Arcs meeting the boundary at right angles, or diameters | Straight chords only | Concentric circles | Spirals | Points | Hyperbolic lines are represented by circular arcs orthogonal to the boundary circle.
-M2#maths-u05-37-q3@2: How does a circle's circumference grow in the hyperbolic plane compared with 2πr? | Faster (exponentially) | Slower | The same | It shrinks | It's constant | Negative curvature makes space "spread out", so circumference grows exponentially with radius.
+M1#maths-u05-37-q2@1: What do lines look like in the Poincaré disc model? | Arcs meeting the boundary at right angles, or diameters | Straight chords joining any two points of the boundary | Circles centred at the centre of the disc | Spirals winding outwards towards the boundary | Arcs meeting the boundary at 45°, or radii | Hyperbolic lines are represented by circular arcs orthogonal to the boundary circle.
+M2#maths-u05-37-q3@2: How does a circle's circumference grow in the hyperbolic plane compared with 2πr? | Faster (exponentially) | Slower (like √r) | The same, exactly 2πr | It shrinks as r grows | It stays constant for large r | Negative curvature makes space "spread out", so circumference grows exponentially with radius.
 
 ## Affine Geometry
 S: Affine geometry studies the properties preserved by affine transformations: those that keep straight lines straight and parallel lines parallel, though not lengths or angles. It's the geometry of shears, stretches and perspective-free drawing.
@@ -1231,7 +1231,7 @@ SRC: Coxeter HSM, Introduction to Geometry (2nd edn, Wiley 1989) | textbook | 19
 SRC: Brannan DA, Esplen MF, Gray JJ, Geometry (2nd edn, Cambridge University Press 2011) | textbook | 2011 | https://www.cambridge.org/
 NUM1#maths-u05-38-q1@1: An affine map has matrix A = [[3, 1], [0, 2]]. By what factor does it scale areas? | 6 | 0 |  | The area scale factor is |det A| = 3 × 2 − 1 × 0 = 6.
 M1#maths-u05-38-q2@1: Which property is preserved by every affine transformation? | Parallelism | Lengths | Angles | Circles | Perpendicularity | Affine maps keep parallel lines parallel but can change lengths and angles.
-M3#maths-u05-38-q3@2: Why can a ratio theorem proved for an equilateral triangle be applied to every triangle? | Any triangle is the affine image of an equilateral triangle, and ratios along lines are preserved | All triangles are similar | All triangles are congruent | Angles are preserved | It can't | Affine maps carry any triangle to any other while keeping ratios along lines.
+M3#maths-u05-38-q3@2: Why can a ratio theorem proved for an equilateral triangle be applied to every triangle? | Any triangle is the affine image of an equilateral triangle, and ratios along lines are preserved | All triangles are similar to an equilateral triangle, so every ratio stays the same | All triangles are congruent to some equilateral triangle once they are rescaled | Affine maps preserve every angle, so the triangle stays equilateral after mapping | It can't: a ratio result proved for one triangle never extends to all triangles | Affine maps carry any triangle to any other while keeping ratios along lines.
 
 ## Projective Geometry
 S: Projective geometry is the geometry of perspective: what stays the same when a scene is projected onto a canvas or a camera. Parallel lines meet "at infinity", and every two lines meet in exactly one point.
@@ -1262,7 +1262,7 @@ SUM: Points at infinity make every pair of lines meet.
 SRC: Coxeter HSM, Projective Geometry (2nd edn, Springer 1987) | textbook | 1987 | https://link.springer.com/
 SRC: Brannan DA, Esplen MF, Gray JJ, Geometry (2nd edn, Cambridge University Press 2011) | textbook | 2011 | https://www.cambridge.org/
 M1#maths-u05-39-q1@1: In the projective plane, how many points do two distinct lines share? | Exactly one | None or one | Two | Infinitely many | It depends | Parallel lines meet at a point at infinity, so every pair of distinct lines meets exactly once.
-M2#maths-u05-39-q2@2: What are the homogeneous coordinates of the Euclidean point (3, 5)? | [3 : 5 : 1] (or any multiple) | [3 : 5 : 0] | [1 : 3 : 5] | [5 : 3 : 1] | [0 : 3 : 5] | Append 1; any non-zero multiple, such as [6 : 10 : 2], is the same point.
+M2#maths-u05-39-q2@2: What are the homogeneous coordinates of the Euclidean point (3, 5)? | [3 : 5 : 1] (or any multiple) | [3 : 5 : 0] (a point at infinity) | [1 : 3 : 5] (or any multiple) | [5 : 3 : 1] (or any multiple) | [0 : 3 : 5] (or any multiple) | Append 1; any non-zero multiple, such as [6 : 10 : 2], is the same point.
 
 ## Fractal Geometry
 S: Fractals are shapes with detail at every scale, often self-similar: zoom in and you see copies of the whole. Coastlines, ferns, clouds and blood vessels are fractal-like, and fractals have dimensions that aren't whole numbers.
@@ -1326,7 +1326,7 @@ SRC: Matoušek J, Lectures on Discrete Geometry (Springer 2002) | textbook | 200
 SRC: Hales TC et al, A formal proof of the Kepler conjecture, Forum of Mathematics, Pi 5 | journal | 2017 | https://doi.org/10.1017/fmp.2017.1
 NUM1#maths-u05-41-q1@1: A lattice polygon has 10 interior points and 6 boundary points. Find its area. | 12 | 0 |  | Pick's theorem: 10 + 6/2 − 1 = 12.
 M1#maths-u05-41-q2@1: What fraction of space do equal spheres fill in the densest packing? | About 74% | About 52% | About 90.7% | 100% | About 50% | Kepler's conjecture, proved by Hales: π/(3√2) ≈ 0.7405.
-M2#maths-u05-41-q3@2: When does Pick's theorem apply? | To polygons whose vertices are all lattice points (no holes) | To any polygon | To circles | To 3D polyhedra | Only to triangles | It needs integer-coordinate vertices and a simple polygon.
+M2#maths-u05-41-q3@2: When does Pick's theorem apply? | To polygons whose vertices are all lattice points (no holes) | To any polygon at all, whatever the positions of its vertices | To circles and ellipses drawn on a square grid of points | To 3D polyhedra whose vertices are all integer points | Only to triangles whose vertices are lattice points | It needs integer-coordinate vertices and a simple polygon.
 
 ## Convex Geometry
 S: A convex set contains the whole segment between any two of its points: discs, triangles and filled polygons are convex; crescents aren't. Convexity makes problems tractable, which is why it's central to optimisation.
@@ -1387,7 +1387,7 @@ SRC: de Berg M, Cheong O, van Kreveld M, Overmars M, Computational Geometry: Alg
 SRC: O'Rourke J, Computational Geometry in C (2nd edn, Cambridge University Press 1998) | textbook | 1998 | https://www.cambridge.org/
 NUM1#maths-u05-43-q1@1: Use the shoelace formula to find the area of the triangle (0, 0), (5, 0), (2, 4). | 10 | 0 |  | ½|0 × 0 − 5 × 0 + 5 × 4 − 2 × 0 + 2 × 0 − 0 × 4| = ½ × 20 = 10.
 M1#maths-u05-43-q2@1: What is the time complexity of the best general convex hull algorithms? | O(n log n) | O(n^{2}) | O(n^{3}) | O(log n) | O(2^{n}) | Sorting the points is the bottleneck, giving O(n log n), which is optimal in general.
-M2#maths-u05-43-q3@2: What is the dual structure of a Voronoi diagram? | The Delaunay triangulation | The convex hull | A spanning tree | A kd-tree | A grid | Joining sites whose Voronoi regions share an edge gives the Delaunay triangulation.
+M2#maths-u05-43-q3@2: What is the dual structure of a Voronoi diagram? | The Delaunay triangulation | The convex hull of the sites | A minimum spanning tree | A kd-tree on the sites | A regular square grid | Joining sites whose Voronoi regions share an edge gives the Delaunay triangulation.
 
 ## Integral Geometry
 S: Integral geometry measures sets of geometric objects (lines, needles, planes) using integrals, often with probability. Its most famous result, Buffon's needle, estimates π by dropping needles on lined paper.
@@ -1448,7 +1448,7 @@ SRC: do Carmo MP, Differential Geometry of Curves and Surfaces (2nd edn, Dover 2
 SRC: Pressley A, Elementary Differential Geometry (2nd edn, Springer 2010) | textbook | 2010 | https://link.springer.com/
 NUM1#maths-u05-45-q1@1: What is the curvature of a circle of radius 0.25 m? | 4 | 0 | m⁻¹ | κ = 1/R = 1/0.25 = 4 m^{−1}.
 M1#maths-u05-45-q2@1: What is the Gaussian curvature of a cylinder? | Zero | Positive | Negative | Infinite | It varies | One principal curvature is zero (along the axis), so their product is zero: a cylinder can be unrolled flat.
-M2#maths-u05-45-q3@2: Which surface has negative Gaussian curvature at its centre? | A saddle (y^{2} − x^{2}) | A sphere | A plane | A cylinder | An egg | At a saddle, the surface curves up in one direction and down in the other.
+M2#maths-u05-45-q3@2: Which surface has negative Gaussian curvature at its centre? | A saddle (y^{2} − x^{2}) | A sphere (x^{2} + y^{2}) | A plane (z = 0) | A cylinder (x^{2} = 1) | An ellipsoid (egg shape) | At a saddle, the surface curves up in one direction and down in the other.
 
 ## Riemannian Geometry
 S: Riemannian geometry studies curved spaces of any dimension using a metric that measures lengths and angles at every point. It's the mathematics of general relativity, where gravity is the curvature of space-time.
@@ -1537,7 +1537,7 @@ SUM: Bézout's theorem counts intersections.
 SRC: Reid M, Undergraduate Algebraic Geometry (Cambridge University Press 1988) | textbook | 1988 | https://www.cambridge.org/
 SRC: Hartshorne R, Algebraic Geometry (Springer 1977) | textbook | 1977 | https://link.springer.com/
 M1#maths-u05-48-q1@1: At most how many points can a line and a cubic curve share? | 3 | 2 | 1 | 6 | 9 | Bézout: degrees 1 and 3 give at most 1 × 3 = 3.
-M2#maths-u05-48-q2@2: Who proved Fermat's Last Theorem? | Andrew Wiles (with Richard Taylor) | Pierre de Fermat | Leonhard Euler | Alexander Grothendieck | Grigori Perelman | Wiles's 1995 proof used elliptic curves and modular forms.
+M2#maths-u05-48-q2@2: Who proved Fermat's Last Theorem? | Andrew Wiles (with Richard Taylor) | Pierre de Fermat (in a margin note) | Leonhard Euler (for every exponent) | Alexander Grothendieck (via schemes) | Grigori Perelman (with Hamilton) | Wiles's 1995 proof used elliptic curves and modular forms.
 
 ## Topological Geometry
 S: Topological geometry studies the properties of shapes that survive stretching and bending without tearing or gluing. To a topologist, a coffee mug and a doughnut are the same shape, because each has one hole.
@@ -1567,8 +1567,8 @@ SUM: Holes and orientability classify surfaces.
 SRC: Armstrong MA, Basic Topology (Springer 1983) | textbook | 1983 | https://link.springer.com/
 SRC: Richeson DS, Euler's Gem: The Polyhedron Formula and the Birth of Topology (Princeton University Press 2008) | textbook | 2008 | https://press.princeton.edu/
 NUM1#maths-u05-49-q1@1: What is the Euler characteristic of a closed orientable surface of genus 3? | -4 | 0 |  | χ = 2 − 2g = 2 − 6 = −4.
-M1#maths-u05-49-q2@1: Which shape is homeomorphic to a doughnut (torus)? | A coffee mug with one handle | A sphere | A disc | A figure eight | A solid ball | Both have one hole, so one can be continuously deformed into the other.
-M2#maths-u05-49-q3@2: Which surface has only one side? | A Möbius strip | A torus | A sphere | A cylinder | A disc | A Möbius strip is non-orientable: you can travel from one "side" to the other without crossing an edge.
+M1#maths-u05-49-q2@1: Which shape is homeomorphic to a doughnut (torus)? | A coffee mug with one handle | A sphere with no holes | A flat disc with no holes | A figure-eight curve | A solid ball with no holes | Both have one hole, so one can be continuously deformed into the other.
+M2#maths-u05-49-q3@2: Which surface has only one side? | A Möbius strip | A torus surface | A hollow sphere | An open cylinder | A flat annulus | A Möbius strip is non-orientable: you can travel from one "side" to the other without crossing an edge.
 
 ## Knot Theory
 S: A mathematical knot is a closed loop in 3D space that can't pass through itself. Knot theory asks when two knots are the same, using invariants that don't change under deformation. It has applications in DNA biology and physics.
@@ -1598,5 +1598,5 @@ SUM: Invariants tell knots apart.
 SRC: Adams CC, The Knot Book (American Mathematical Society 2004) | textbook | 2004 | https://bookstore.ams.org/
 SRC: Lickorish WBR, An Introduction to Knot Theory (Springer 1997) | textbook | 1997 | https://link.springer.com/
 M1#maths-u05-50-q1@1: What is the simplest non-trivial knot? | The trefoil | The figure-eight knot | The unknot | The granny knot | The square knot | The trefoil, with crossing number 3, is the simplest knot that can't be untied.
-M2#maths-u05-50-q2@2: What do Reidemeister moves do? | Change a knot diagram without changing the knot | Cut and rejoin the strands | Count the crossings | Colour the arcs | Turn a knot into a link | Any two diagrams of the same knot are related by a sequence of these three local moves.
+M2#maths-u05-50-q2@2: What do Reidemeister moves do? | Change a knot diagram without changing the knot | Cut the strands and rejoin them to make a new knot | Count the crossings to find the knot's invariant | Colour the arcs of a diagram with three colours | Turn a knot into a link with two components | Any two diagrams of the same knot are related by a sequence of these three local moves.
 `;

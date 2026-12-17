@@ -115,7 +115,7 @@ SUM: Indeterminate forms need algebraic work.
 SRC: Spivak M, Calculus (4th edn, Publish or Perish 2008) | textbook | 2008 | https://www.publishorperish.com/
 SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cengage 2020) | textbook | 2020 | https://www.cengage.co.uk/
 NUM1#maths-u07-03-q1@1: Find lim_{x→2} (x^{3} − 8)/(x − 2). | 12 | 0 |  | x^{3} − 8 = (x − 2)(x^{2} + 2x + 4), so the limit is 4 + 4 + 4 = 12.
-M1#maths-u07-03-q2@1: What is lim_{x→∞} (5x + 2)/(2x − 1)? | 5/2 | 0 | ∞ | −2 | 5 | Divide top and bottom by x: (5 + 2/x)/(2 − 1/x) → 5/2.
+M1#maths-u07-03-q2@1: What is lim_{x→∞} (5x + 2)/(2x − 1)? | 5/2 | 0 | ∞ | −2 | 2/5 | Divide top and bottom by x: (5 + 2/x)/(2 − 1/x) → 5/2.
 M3#maths-u07-03-q3@2: What is lim_{x→0} (sin 3x)/x? | 3 | 1 | 0 | 1/3 | It doesn't exist | (sin 3x)/x = 3 × (sin 3x)/(3x), and (sin u)/u → 1 as u → 0.
 M2#maths-u07-03-q4@2: For f(x) = |x| at x = 0, what do the secant gradients from the right and left approach? | +1 from the right and −1 from the left, so the limit doesn't exist | 0 from both sides, since the graph touches the axis there | +1 from both sides, since |x| = x near 0 | Both grow without bound, since the corner is infinitely steep | −1 from the right and +1 from the left, so the limit is 0 | The one-sided limits differ, so the difference quotient has no limit at 0.
 Q: What does lim_{x→a} f(x) = L mean? | f(x) gets arbitrarily close to L as x gets close to a, but not equal to a.
@@ -246,7 +246,7 @@ SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cen
 NUM1#maths-u07-06-q1@1: Find the gradient of the chord of y = x^{3} from x = 1 to x = 2. | 7 | 0 |  | (8 − 1)/(2 − 1) = 7. (The tangent gradients at the ends are 3 and 12.)
 M1#maths-u07-06-q2@1: What does a negative derivative tell you about a function? | It's decreasing at that point | It's negative at that point | It has a maximum | It's increasing | It's zero | The derivative is the gradient: negative gradient means the function is going down.
 M2#maths-u07-06-q3@2: A chord of y = f(x) from x = 2 to x = 2 + h has gradient 5 + 3h. What is f′(2)? | 5 | 8 | 3 | 5 + 3h | 0 | The derivative is the limit as h → 0: 5 + 3h → 5.
-M2#maths-u07-06-q4@2: What does the derivative measure at a point? | The instantaneous rate of change: the limit of secant gradients as h → 0 | The area under the curve up to that point | The average value of the function over an interval | The value of the function itself at the point | The distance from the point to the x-axis | The derivative is defined as the limit of the difference quotient.
+M2#maths-u07-06-q4@2: What does the derivative measure at a point? | The instantaneous rate of change: the limit of secant gradients as h → 0 | The area under the curve from the origin up to that point on the curve | The average value of the function over a small interval around the point | The value of the function itself at the point, found by substitution | The shortest distance from the point on the curve to the x-axis | The derivative is defined as the limit of the difference quotient.
 Q: What is a derivative? | The instantaneous rate of change of a function, dy/dx or f′(x): the gradient of its graph at a point.
 Q: What is a chord of a curve? | A straight line joining two points on the curve; its gradient approximates the tangent's.
 Q: What is the gradient of the chord from (x, f(x)) to (x + h, f(x + h))? | (f(x + h) − f(x))/h.
@@ -339,7 +339,7 @@ SRC: Department for Education, Mathematics AS and A level subject content: diffe
 SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cengage 2020) | textbook | 2020 | https://www.cengage.co.uk/
 NUM1#maths-u07-08-q1@1: Find the gradient of y = x^{3} − 4x^{2} + 2 at x = 3. | 3 | 0 |  | dy/dx = 3x^{2} − 8x = 27 − 24 = 3.
 M1#maths-u07-08-q2@1: What is the tangent to y = x^{2} at (3, 9)? | y = 6x − 9 | y = 6x + 9 | y = 2x + 3 | y = 9x − 18 | y = 3x | The gradient is 2x = 6, so y − 9 = 6(x − 3), giving y = 6x − 9.
-M2#maths-u07-08-q3@2: For which x is f(x) = 2x^{3} − 6x decreasing? | −1 < x < 1 | x > 1 | x < −1 | x > 0 | All x | f′(x) = 6x^{2} − 6 = 6(x − 1)(x + 1) is negative between −1 and 1.
+M2#maths-u07-08-q3@2: For which x is f(x) = 2x^{3} − 6x decreasing? | −1 < x < 1 | x > 1 | x < −1 | x > 0 | −1 < x < 0 | f′(x) = 6x^{2} − 6 = 6(x − 1)(x + 1) is negative between −1 and 1.
 NUM1#maths-u07-08-q4@1: Where is the tangent to y = x^{2} − 6x horizontal (give x)? | 3 | 0 |  | dy/dx = 2x − 6 = 0 at x = 3.
 Q: What is a tangent to a curve? | The straight line touching the curve at a point with the same gradient as the curve there.
 Q: What is a normal to a curve? | The line through a point on the curve perpendicular to the tangent.
@@ -470,7 +470,7 @@ SUM: Products need the product rule.
 SUM: Factorise to simplify.
 SRC: Department for Education, Mathematics AS and A level subject content: differentiation | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cengage 2020) | textbook | 2020 | https://www.cengage.co.uk/
-M1#maths-u07-11-q1@1: What is d/dx (x ln x)? | ln x + 1 | 1/x | ln x | x/x | 1 | u = x and v = ln x: 1 × ln x + x × 1/x = ln x + 1.
+M1#maths-u07-11-q1@1: What is d/dx (x ln x)? | ln x + 1 | 1/x | ln x | x ln x | 1 + 1/x | u = x and v = ln x: 1 × ln x + x × 1/x = ln x + 1.
 M2#maths-u07-11-q2@2: What is d/dx (x^{3}e^{2x})? | x^{2}e^{2x}(3 + 2x) | 3x^{2}e^{2x} | 6x^{2}e^{2x} | x^{3}e^{2x}(3 + 2x) | 3x^{2} + 2e^{2x} | 3x^{2}e^{2x} + 2x^{3}e^{2x} = x^{2}e^{2x}(3 + 2x).
 Q: State the product rule. | d/dx (uv) = u′v + uv′.
 Q: Why should you factorise after using the product rule? | It simplifies the answer and makes solving f′(x) = 0 for stationary points easy.
@@ -772,7 +772,7 @@ SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cen
 SRC: Spivak M, Calculus (4th edn, Publish or Perish 2008) | textbook | 2008 | https://www.publishorperish.com/
 NUM1#maths-u07-18-q1@1: Find lim_{x→0} (sin 4x)/(2x). | 2 | 0 |  | 0/0, so differentiate: 4 cos 4x/2 → 4/2 = 2.
 M1#maths-u07-18-q2@1: What is lim_{x→∞} ln x/x? | 0 | 1 | ∞ | e | −1 | ∞/∞, so (1/x)/1 → 0: logarithms grow more slowly than x.
-M3#maths-u07-18-q3@2: Why can't L'Hôpital's rule be used for lim_{x→1} (x^{2} + 1)/(x + 1)? | It isn't an indeterminate form: the limit is simply 1 | The functions aren't differentiable | The limit is infinite | x → 1 isn't allowed | It gives the same answer anyway | Substitution gives 2/2 = 1; the rule only applies to 0/0 or ∞/∞.
+M3#maths-u07-18-q3@2: Why can't L'Hôpital's rule be used for lim_{x→1} (x^{2} + 1)/(x + 1)? | It isn't an indeterminate form: the limit is simply 1 | The functions aren't differentiable at x = 1 | The limit is infinite, as the denominator is zero | The limit as x → 1 isn't allowed for fractions | It gives the same answer anyway, so it isn't needed | Substitution gives 2/2 = 1; the rule only applies to 0/0 or ∞/∞.
 Q: What does L'Hôpital's rule state? | If f(x)/g(x) tends to 0/0 or ∞/∞ as x → a, then lim f/g = lim f′/g′, if the latter exists.
 Q: List the indeterminate forms. | 0/0, ∞/∞, 0 × ∞, ∞ − ∞, 1^{∞}, 0^{0} and ∞^{0}.
 Q: What is lim_{x→0} (1 − cos x)/x^{2}? | ½, after applying L'Hôpital's rule twice.
@@ -812,7 +812,7 @@ SRC: Department for Education, Mathematics AS and A level subject content: diffe
 SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cengage 2020) | textbook | 2020 | https://www.cengage.co.uk/
 NUM1#maths-u07-19-q1@1: Find the x-coordinate of the stationary point of y = x^{2} − 10x + 3. | 5 | 0 |  | dy/dx = 2x − 10 = 0 gives x = 5 (a minimum, since d^{2}y/dx^{2} = 2 > 0).
 M1#maths-u07-19-q2@1: At a stationary point, f″(x) = 4. What kind of point is it? | A minimum | A maximum | An inflection | Not stationary | It can't be decided | A positive second derivative means the curve is concave up, so it's a minimum.
-M2#maths-u07-19-q3@2: What kind of stationary point does y = x^{3} have at the origin? | A stationary point of inflection | A maximum | A minimum | It has none | A corner | The gradient 3x^{2} is positive on both sides of 0, so it's an inflection, not a turning point.
+M2#maths-u07-19-q3@2: What kind of stationary point does y = x^{3} have at the origin? | A stationary point of inflection | A local maximum at the origin | A local minimum at the origin | It has no stationary point | A non-stationary point of inflection | The gradient 3x^{2} is positive on both sides of 0, so it's an inflection, not a turning point.
 Q: What is a stationary point? | A point where dy/dx = 0.
 Q: What is a point of inflection? | A point where the concavity changes.
 Q: How do you find stationary points? | Solve f′(x) = 0, then find the y-coordinates.
@@ -973,7 +973,7 @@ SUM: Convexity makes optimisation reliable.
 SRC: Department for Education, Mathematics AS and A level subject content: differentiation | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 SRC: Boyd S, Vandenberghe L, Convex Optimization (Cambridge University Press 2004) | textbook | 2004 | https://web.stanford.edu/~boyd/cvxbook/
 M1#maths-u07-23-q1@1: On which interval is f(x) = x^{3} − 3x^{2} concave? | x < 1 | x > 1 | x < 0 | x > 3 | All x | The curve is concave where f″(x) < 0: f″(x) = 6x − 6 < 0 when x < 1.
-M2#maths-u07-23-q2@2: Which function is convex for all real x? | x^{2} + e^{x} | ln x | −x^{2} | sin x | x^{3} | Both x^{2} and e^{x} have positive second derivatives, so their sum does too.
+M2#maths-u07-23-q2@2: Which function is convex for all real x? | x^{2} + e^{x} | ln x + x | −x^{2} + x | sin x + x | x^{3} + x^{2} | Both x^{2} and e^{x} have positive second derivatives, so their sum does too.
 Q: What is a convex function? | One whose graph lies below its chords; f″ ≥ 0 if twice differentiable.
 Q: What is a concave function? | One whose graph lies above its chords; f″ ≤ 0 if twice differentiable.
 Q: What does f″ > 0 on an interval mean about the gradient? | The gradient is increasing, so the function is convex.
@@ -1105,7 +1105,7 @@ SRC: Department for Education, Mathematics AS and A level subject content: integ
 SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cengage 2020) | textbook | 2020 | https://www.cengage.co.uk/
 NUM1#maths-u07-26-q1@1: A tap's flow rate is r(t) = 2t litres per minute. How many litres flow in the first 5 minutes? | 25 | 0 | litres | ∫_{0}^{5} 2t dt = [t^{2}]_{0}^{5} = 25 litres.
 M1#maths-u07-26-q2@1: Which quantity is found by integrating acceleration with respect to time? | Velocity | Displacement | Force | Jerk | Mass | Acceleration is the derivative of velocity, so integrating it gives velocity.
-M2#maths-u07-26-q3@2: What does ∫_{a}^{b} f(x) dx represent if f is positive? | The area between the curve and the x-axis from a to b | The gradient at b | The average of f(a) and f(b) | The length of the curve | f(b) − f(a) | For a positive function, the definite integral is the area under the curve.
+M2#maths-u07-26-q3@2: What does ∫_{a}^{b} f(x) dx represent if f is positive? | The area between the curve and the x-axis from a to b | The gradient of the curve at the point x = b | The average of the two values f(a) and f(b) | The length of the curve between x = a and x = b | The difference f(b) − f(a) in the function values | For a positive function, the definite integral is the area under the curve.
 M2#maths-u07-26-q4@2: Which rule usually gives the smallest error for a smooth function with the same number of strips? | The midpoint rule (with the trapezium close behind) | The left rectangle rule, using each strip's start | The right rectangle rule, using each strip's end | All four rules give exactly the same error | Whichever rule uses the fewest strips | Midpoint and trapezium rules have O(h^{2}) error, while left and right rules are O(h).
 Q: What are the two meanings of an integral? | An antiderivative (indefinite integral) or an accumulated total over an interval (definite integral).
 Q: Why is ∫ 2x dx = x^{2} + c? | Because d/dx (x^{2}) = 2x.
@@ -1509,7 +1509,7 @@ SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cen
 SRC: Department for Education, AS and A level further mathematics subject content | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics
 NUM1#maths-u07-35-q1@1: Evaluate ∫_{2}^{∞} 4/x^{3} dx. | 0.5 | 0.001 |  | [−2/x^{2}]_{2}^{∞} = 0 − (−2/4) = 1/2.
 M1#maths-u07-35-q2@1: Which integral diverges? | ∫_{1}^{∞} 1/x dx | ∫_{1}^{∞} 1/x^{2} dx | ∫_{0}^{∞} e^{−x} dx | ∫_{0}^{1} 1/√x dx | ∫_{1}^{∞} x^{−1.5} dx | ∫ 1/x = ln x, which grows without bound as x → ∞.
-M3#maths-u07-35-q3@2: What is wrong with computing ∫_{−1}^{1} 1/x^{2} dx = [−1/x]_{−1}^{1} = −2? | The integrand is unbounded at x = 0, and the integral diverges | Nothing: the answer is −2 | The limits should be swapped | The antiderivative should be ln|x| | It should be 2 | A positive integrand can't give a negative area; the asymptote at 0 makes it improper and divergent.
+M3#maths-u07-35-q3@2: What is wrong with computing ∫_{−1}^{1} 1/x^{2} dx = [−1/x]_{−1}^{1} = −2? | The integrand is unbounded at x = 0, and the integral diverges | Nothing is wrong: the value of the integral is −2 | The limits of integration should be swapped to give +2 | The antiderivative of 1/x^{2} should be ln|x| instead | The answer should be +2, as the integrand is positive | A positive integrand can't give a negative area; the asymptote at 0 makes it improper and divergent.
 Q: What is an improper integral? | An integral with an infinite limit, or with an integrand unbounded on the interval.
 Q: How is ∫_{a}^{∞} f(x) dx defined? | As lim_{b→∞} ∫_{a}^{b} f(x) dx.
 Q: What does it mean for an improper integral to converge? | It has a finite limiting value.
@@ -1684,7 +1684,7 @@ SRC: Department for Education, Mathematics AS and A level subject content: seque
 SRC: Department for Education, AS and A level further mathematics subject content | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics
 NUM1#maths-u07-39-q1@1: Find the sum of the arithmetic series 5 + 8 + 11 + … + 62. | 670 | 0 |  | There are 20 terms ((62 − 5)/3 + 1), so S = 20 × (5 + 62)/2 = 670.
 M1#maths-u07-39-q2@1: What is Σ_{r=1}^{4} r^{2}? | 30 | 16 | 10 | 100 | 20 | Square each of 1 to 4 and add: 1 + 4 + 9 + 16 = 30.
-M2#maths-u07-39-q3@2: What is Σ_{r=1}^{n} 1/(r(r + 1))? | 1 − 1/(n + 1) | 1/(n + 1) | n | 1/n | ln n | It telescopes: (1 − ½) + (½ − ⅓) + … + (1/n − 1/(n + 1)).
+M2#maths-u07-39-q3@2: What is Σ_{r=1}^{n} 1/(r(r + 1))? | 1 − 1/(n + 1) | 1/(n + 1) | 1 + 1/(n + 1) | 1 − 1/n | n/(n − 1) | It telescopes: (1 − ½) + (½ − ⅓) + … + (1/n − 1/(n + 1)).
 Q: What is the difference between a sequence and a series? | A sequence is a list of numbers; a series is their sum.
 Q: What does Σ_{r=1}^{n} f(r) mean? | f(1) + f(2) + … + f(n).
 Q: State the sum of an arithmetic series. | S_{n} = n/2 (2a + (n − 1)d).
@@ -1728,8 +1728,8 @@ SUM: Geometric series converge when |r| < 1.
 SRC: Department for Education, Mathematics AS and A level subject content: sequences and series | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 SRC: Spivak M, Calculus (4th edn, Publish or Perish 2008) | textbook | 2008 | https://www.publishorperish.com/
 NUM1#maths-u07-40-q1@1: Find the sum to infinity of 27 − 9 + 3 − 1 + …. | 20.25 | 0.001 |  | a = 27 and r = −1/3, so S = 27/(4/3) = 20.25.
-M1#maths-u07-40-q2@1: For which r does a geometric series converge? | |r| < 1 | r > 1 | r = 1 | r < 0 | All r | The terms shrink to zero fast enough only when |r| < 1.
-M3#maths-u07-40-q3@2: Why does 1 + 1/2 + 1/3 + 1/4 + … diverge although its terms tend to 0? | Its partial sums grow without bound (like ln n) | It doesn't: it converges to 2 | Its terms are negative | It's a geometric series with r = 1 | It converges to π^{2}/6 | Grouping terms shows each block of terms adds at least ½, so the sum is unbounded.
+M1#maths-u07-40-q2@1: For which r does a geometric series converge? | |r| < 1 | r > 1 | r = 1 | r < 0 | |r| > 1 | The terms shrink to zero fast enough only when |r| < 1.
+M3#maths-u07-40-q3@2: Why does 1 + 1/2 + 1/3 + 1/4 + … diverge although its terms tend to 0? | Its partial sums grow without bound (like ln n) | It doesn't diverge: it converges to the value 2 | Its terms are negative, so the sum falls without limit | It is a geometric series with ratio r = 1 | It doesn't diverge: it converges to π^{2}/6 | Grouping terms shows each block of terms adds at least ½, so the sum is unbounded.
 Q: What is a partial sum S_{n}? | The sum of the first n terms of a series.
 Q: What is a sum to infinity? | The limit of the partial sums S_{n} as n → ∞, if it exists.
 Q: What is the sum to infinity of a geometric series? | a/(1 − r), valid only when r is between −1 and 1.
@@ -1769,7 +1769,7 @@ SUM: Convergence tests decide behaviour without summing.
 SUM: Absolute convergence is the safer kind.
 SRC: Spivak M, Calculus (4th edn, Publish or Perish 2008) | textbook | 2008 | https://www.publishorperish.com/
 SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cengage 2020) | textbook | 2020 | https://www.cengage.co.uk/
-M1#maths-u07-41-q1@1: Which series converges? | Σ 1/n^{2} | Σ 1/n | Σ 1/√n | Σ 1 | Σ n | A p-series with p = 2 > 1 converges (to π^{2}/6).
+M1#maths-u07-41-q1@1: Which series converges? | Σ 1/n^{2} | Σ 1/n | Σ 1/√n | Σ n/(n+1) | Σ 1/ln n | A p-series with p = 2 > 1 converges (to π^{2}/6).
 M2#maths-u07-41-q2@2: The ratio test gives L = 3 for a series. What follows? | It diverges | It converges | It's inconclusive | It converges absolutely | It sums to 3 | L > 1 means the terms eventually grow, so the series diverges.
 Q: What is a convergent series? | A series whose partial sums approach a finite limit.
 Q: What is absolute convergence? | The series of absolute values converges; this implies the series itself converges.

@@ -33,8 +33,8 @@ SUM: AER for saving, APR for borrowing.
 SRC: Money and Pensions Service, MoneyHelper: savings and borrowing guides | guidance | 2025 | https://www.moneyhelper.org.uk/
 SRC: Financial Conduct Authority, ScamSmart: avoid investment and pension scams | guidance | 2025 | https://www.fca.org.uk/scamsmart
 NUM1#maths-u29-01-q1@1: A card charges 1.5% interest per month. Find the annual equivalent rate as a percentage, to 1 decimal place. | 19.6 | 0.05 | % | 1.015^{12} − 1 ≈ 0.1956, about 19.6% a year.
-M1#maths-u29-01-q2@1: Which figure should you compare when choosing between two loans? | The APR and the total amount repayable | Only the monthly payment | The length of the advert | The lender's logo | The AER | APR includes fees; the total repayable shows the full cost.
-M2#maths-u29-01-q3@2: Someone has a credit card at 24% APR and savings earning 4%. What's usually wise? | Use spare savings (beyond an emergency fund) to clear the card | Keep both unchanged | Borrow more to save more | Move savings to a 2% account | Pay only the minimum | Debt at 24% costs far more than savings at 4% earn.
+M1#maths-u29-01-q2@1: Which figure should you compare when choosing between two loans? | The APR and the total amount repayable | Only the monthly payment on each loan | The AER and the length of each loan | The lender's advertised headline rate | The arrangement fee and the term only | APR includes fees; the total repayable shows the full cost.
+M2#maths-u29-01-q3@2: Someone has a credit card at 24% APR and savings earning 4%. What's usually wise? | Use spare savings (beyond an emergency fund) to clear the card | Keep both unchanged, since savings interest covers the card interest | Borrow more on the card so that more can be put into savings | Move all the savings into a 2% account and pay the minimum | Pay only the minimum each month and keep the savings growing | Debt at 24% costs far more than savings at 4% earn.
 Q: What does AER stand for and what is it used for? | Annual Equivalent Rate: the yearly interest on savings including compounding, used to compare savings accounts.
 Q: How do you convert a monthly savings rate r into an annual equivalent rate? | Work out (1 + r)^{12} − 1.
 Q: Which figures should you compare when choosing a loan? | The APR and the total amount repayable, not just the monthly payment.
@@ -78,7 +78,7 @@ SRC: Money and Pensions Service, MoneyHelper: budget planner | guidance | 2025 |
 SRC: Warren E, Tyagi AW, All Your Worth: The Ultimate Lifetime Money Plan (Free Press 2005) | textbook | 2005 | https://www.simonandschuster.com/
 NUM1#maths-u29-02-q1@1: A coffee costs £3.20 and is bought 5 days a week. Find the yearly cost in pounds. | 832 | 0 | £ | 3.20 × 5 × 52 = £832.
 M1#maths-u29-02-q2@1: Which is a fixed expense for most people? | Rent | Groceries | Petrol | Eating out | Gifts | Rent stays the same each month; the others vary.
-M2#maths-u29-02-q3@2: Monthly take-home pay is £1,800 and spending is £1,950. What does the budget show? | A £150 monthly deficit that needs cutting back or more income | A £150 surplus | Nothing useful | A £1,950 surplus | A balanced budget | Spending of £1,950 exceeds income of £1,800, a monthly shortfall of £150 to close.
+M2#maths-u29-02-q3@2: Monthly take-home pay is £1,800 and spending is £1,950. What does the budget show? | A £150 monthly deficit that needs cutting back or more income | A £150 monthly surplus that can be put into savings | A £1,950 monthly surplus after all spending is paid | A balanced budget with nothing left over each month | A £3,750 monthly deficit that needs a loan to cover it | Spending of £1,950 exceeds income of £1,800, a monthly shortfall of £150 to close.
 Q: What figure should a personal budget start from? | Take-home pay, after tax and deductions.
 Q: What is a fixed expense? | A cost that's the same each month, such as rent or a phone contract.
 Q: What is a variable expense? | A cost that changes from month to month, such as food or travel.
@@ -124,7 +124,7 @@ SRC: Ofgem, Energy price cap explained | guidance | 2025 | https://www.ofgem.gov
 SRC: GOV.UK, Council Tax: discounts and bands | guidance | 2025 | https://www.gov.uk/council-tax
 NUM1#maths-u29-03-q1@1: Rent of £1,200 is split in proportion to incomes of £30,000 and £20,000. How much does the higher earner pay, in pounds? | 720 | 0 | £ | The ratio is 3:2, so they pay 3/5 × 1,200 = £720.
 M1#maths-u29-03-q2@1: A 100 W light bulb is on for 10 hours. How much energy does it use? | 1 kWh | 10 kWh | 100 kWh | 0.1 kWh | 1,000 kWh | 100 W is 0.1 kW, and energy = power × time = 0.1 kW × 10 h = 1 kWh.
-M2#maths-u29-03-q3@2: Gas use doubles in winter. What happens to the standing charge part of the bill? | It stays the same | It doubles | It halves | It disappears | It quadruples | The standing charge is fixed per day, regardless of use.
+M2#maths-u29-03-q3@2: Gas use doubles in winter. What happens to the standing charge part of the bill? | It stays the same | It doubles as well | It halves | It disappears | It rises by half | The standing charge is fixed per day, regardless of use.
 Q: What is a unit rate on an energy bill? | The price per kilowatt-hour (kWh) of electricity or gas used.
 Q: What is the formula for an energy bill? | Cost = kWh used × unit rate + days × standing charge.
 Q: What does council tax depend on? | The property band and the local authority.
@@ -437,7 +437,7 @@ SRC: Office for National Statistics, Statistical guidance: percentages and perce
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 NUM1#maths-u29-10-q1@1: A value falls from 250 to 210. Find the percentage change. | -16 | 0.01 | % | (210 − 250)/250 = −0.16, a 16% fall.
 M1#maths-u29-10-q2@1: A share price halves. What percentage rise returns it to its original price? | 100% | 50% | 200% | 25% | 150% | From half back to the whole is doubling, a 100% rise.
-M2#maths-u29-10-q3@2: Unemployment rises from 4% to 5%. Which statement is correct? | It rose by 1 percentage point, a 25% relative increase | It rose by 1% | It rose by 25 percentage points | It rose by 5% | It doubled | 5 − 4 = 1 point, and 1/4 = 25% of the starting rate.
+M2#maths-u29-10-q3@2: Unemployment rises from 4% to 5%. Which statement is correct? | It rose by 1 percentage point, a 25% relative increase | It rose by 1%, which is 1 percentage point in relative terms | It rose by 25 percentage points, a 1% relative increase | It rose by 5%, which is 1 percentage point higher | It rose by 20%, which is 1 percentage point higher | 5 − 4 = 1 point, and 1/4 = 25% of the starting rate.
 Q: What is the formula for percentage change? | (new − original) ÷ original × 100%.
 Q: What is a percentage point? | The arithmetic difference between two percentages.
 Q: What is the common mistake in calculating percentage change? | Dividing the change by the new value instead of the original.
@@ -481,7 +481,7 @@ SUM: The nth root gives the average rate.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Money and Pensions Service, MoneyHelper: how compound interest works | guidance | 2025 | https://www.moneyhelper.org.uk/
 NUM1#maths-u29-11-q1@1: Using the rule of 72, roughly how many years does it take to double money at 6% a year? | 12 | 0 | years | 72 ÷ 6 = 12 years.
-M1#maths-u29-11-q2@1: A population of 2,000 grows by 3% a year. What is it after 2 years? | 2,121.8 | 2,120 | 2,060 | 2,180 | 2,006 | Compound growth multiplies each year: 2,000 × 1.03^{2} = 2,121.8.
+M1#maths-u29-11-q2@1: A population of 2,000 grows by 3% a year. What is it after 2 years? | 2,121.8 | 2,120.0 | 2,060.0 | 2,180.0 | 2,118.0 | Compound growth multiplies each year: 2,000 × 1.03^{2} = 2,121.8.
 M2#maths-u29-11-q3@2: Why does starting a pension 10 years earlier make such a difference? | Each early pound compounds for 10 more years | Pensions only grow late | Interest is higher for young people | It doesn't matter | Taxes are lower early | The longer money compounds, the faster its growth accelerates.
 Q: What is the compound growth formula? | A = P(1 + r)^{n}.
 Q: What is CAGR? | Compound annual growth rate: the constant yearly rate giving the same overall growth, (end/start)^{1/n} − 1.
@@ -613,7 +613,7 @@ SRC: Money and Pensions Service, MoneyHelper: mortgage calculator | guidance | 2
 SRC: Financial Conduct Authority, Mortgages and Home Finance: Conduct of Business sourcebook (MCOB) | standard | 2025 | https://www.handbook.fca.org.uk/handbook/MCOB/
 NUM1#maths-u29-14-q1@1: A buyer puts down £30,000 on a £200,000 home. What is the LTV, as a percentage? | 85 | 0 | % | Loan £170,000; 170,000/200,000 = 85%.
 M1#maths-u29-14-q2@1: What is the monthly interest-only payment on £240,000 at 5% a year? | £1,000 | £12,000 | £1,200 | £500 | £2,400 | Interest-only payments cover just the interest: 240,000 × 0.05 ÷ 12 = £1,000.
-M2#maths-u29-14-q3@2: Why do lower-LTV mortgages usually have lower rates? | The lender has more security if prices fall | Lenders like small loans | They're always fixed rates | Deposits earn interest | They're shorter | A larger deposit cushions the lender against losses.
+M2#maths-u29-14-q3@2: Why do lower-LTV mortgages usually have lower rates? | The lender has more security if prices fall | Lenders prefer to lend smaller amounts | They are always on a fixed rate of interest | The borrower's deposit earns interest for them | They always have shorter repayment terms | A larger deposit cushions the lender against losses.
 Q: What is a mortgage? | A long-term loan to buy property, secured on the home.
 Q: What is loan-to-value (LTV)? | The loan as a percentage of the property's value.
 Q: What is an interest-only mortgage? | Monthly payments cover only the interest; the full loan is repaid at the end.
@@ -791,7 +791,7 @@ SUM: Count up through the hours.
 SRC: Department for Education, Mathematics programmes of study: key stages 1 and 2 | standard | 2013 | https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study
 SRC: National Physical Laboratory, Time and frequency: UTC and the UK's time scale | guidance | 2024 | https://www.npl.co.uk/time
 NUM1#maths-u29-18-q1@1: Someone works 7 hours 30 minutes at £12.60 an hour. How much do they earn, in pounds? | 94.5 | 0.01 | £ | 7.5 × 12.60 = £94.50.
-M1#maths-u29-18-q2@1: It's 15:00 in London (GMT). What time is it in Tokyo (UTC+9)? | 00:00 the next day | 06:00 | 18:00 | 09:00 | 24:00 | 15:00 + 9 hours = 24:00, which is midnight, the start of the next day.
+M1#maths-u29-18-q2@1: It's 15:00 in London (GMT). What time is it in Tokyo (UTC+9)? | 00:00 the next day | 06:00 the same day | 18:00 the same day | 09:00 the next day | 24:00 the same day | 15:00 + 9 hours = 24:00, which is midnight, the start of the next day.
 M2#maths-u29-18-q3@2: A film starts at 19:40 and lasts 2 hours 35 minutes. When does it end? | 22:15 | 21:75 | 22:05 | 21:15 | 22:35 | 19:40 + 2 h = 21:40, then + 35 min = 22:15.
 Q: What does the 24-hour clock avoid? | The need for a.m. and p.m.
 Q: What is a time zone? | A region with a common standard time, given as an offset from UTC.
@@ -1194,8 +1194,8 @@ SRC: Spiegelhalter D, The Art of Statistics: Learning from Data (Pelican 2019) |
 SRC: Winton Centre for Risk and Evidence Communication, Communicating risk | guidance | 2022 | https://wintoncentre.maths.cam.ac.uk/
 NUM1#maths-u29-27-q1@1: A £1,200 bike has a 10% chance of theft each year. Insurance has a £100 excess. Find the expected yearly payout, in pounds. | 110 | 0 | £ | 0.1 × (1,200 − 100) = £110.
 M1#maths-u29-27-q2@1: Which is the clearest way to present a 0.2% risk to the public? | 2 in 1,000 people | 0.002 | 0.2% | One-fifth of a per cent | A relative risk of 1.2 | Natural frequencies are easiest to picture.
-M3#maths-u29-27-q3@2: An extended warranty on a £300 washing machine costs £90 for 3 years. The chance of a repair in that time is 15%, and a repair costs £150. Is it good value on average? | No: the expected cost is £22.50, well below £90 | Yes: £90 is less than £300 | Yes: repairs are certain | No: repairs cost nothing | It's exactly fair | 0.15 × £150 = £22.50 expected; the warranty costs four times that.
-M2#maths-u29-27-q4@2: Why can a risk estimated from a small sample be misleading? | Small samples vary a lot by chance, so the observed frequency can be far from the true probability | Small samples are always biased upwards | Probability doesn't apply to small samples | Large samples are always wrong | It can't be misleading | The law of large numbers only guarantees convergence as the sample grows.
+M3#maths-u29-27-q3@2: An extended warranty on a £300 washing machine costs £90 for 3 years. The chance of a repair in that time is 15%, and a repair costs £150. Is it good value on average? | No: the expected cost is £22.50, well below £90 | Yes: the £90 cost is well below the £300 price | Yes: the expected repair cost is £150, above £90 | No: the expected cost is £45, half of the £90 | It's exactly fair: the expected cost is £90 | 0.15 × £150 = £22.50 expected; the warranty costs four times that.
+M2#maths-u29-27-q4@2: Why can a risk estimated from a small sample be misleading? | Small samples vary a lot by chance, so the observed frequency can be far from the true probability | Small samples are always biased upwards, so the estimated risk is always higher than the truth | Probability doesn't apply to small samples, only to large ones with more than 1,000 people | Large samples are always wrong because of measurement errors, so small samples are better | It can't be misleading, provided that every person in the small sample was chosen at random | The law of large numbers only guarantees convergence as the sample grows.
 Q: What is a natural frequency? | A probability expressed as a count, such as "3 in 1,000 people".
 Q: What is expected cost? | Probability × cost summed over outcomes: the long-run average cost.
 Q: What is a micromort? | A one-in-a-million chance of death, used to compare activities.
@@ -1239,7 +1239,7 @@ SRC: National Numeracy, Everyday maths: estimation | guidance | 2024 | https://w
 SRC: Money and Pensions Service, MoneyHelper: everyday money | guidance | 2025 | https://www.moneyhelper.org.uk/
 NUM1#maths-u29-28-q1@1: A restaurant bill is £72 with a 12.5% service charge added. Find the total, in pounds. | 81 | 0 | £ | 12.5% of 72 is 9 (7.20 + 1.80), so the total is £81.
 M1#maths-u29-28-q2@1: Which estimate is closest for £4.95 × 6? | £30 | £24 | £36 | £3 | £300 | Round £4.95 to £5: 5 × 6 = £30 (exact £29.70).
-M2#maths-u29-28-q3@2: A receipt for 3 items around £2 each shows a total of £61.40. What's the most likely problem? | An item was scanned with a misplaced decimal point or wrong quantity | The prices are correct | VAT was added twice | It's a discount | Nothing: receipts are always right | Three items around £2 should total about £6, so the receipt needs checking.
+M2#maths-u29-28-q3@2: A receipt for 3 items around £2 each shows a total of £61.40. What's the most likely problem? | An item was scanned with a misplaced decimal point or wrong quantity | The prices are correct, since the till calculates everything itself | VAT was added twice to every item on the receipt by mistake | It shows a discount that has been applied to the whole shop | Nothing is wrong: printed receipts are always accurate | Three items around £2 should total about £6, so the receipt needs checking.
 Q: What is rounding to friendly numbers? | Choosing nearby values that are easy to work with, such as £2.99 → £3.
 Q: What is a reasonableness check? | Asking whether an answer is about the size you'd expect.
 Q: How do you find 10% of an amount mentally? | Move the decimal point one place.

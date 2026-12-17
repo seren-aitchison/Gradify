@@ -33,7 +33,7 @@ SRC: Rosen KH, Discrete Mathematics and Its Applications (8th edn, McGraw-Hill 2
 SRC: Biggs NL, Discrete Mathematics (2nd edn, Oxford University Press 2002) | textbook | 2002 | https://global.oup.com/
 NUM1#maths-u14-01-q1@1: How many binary strings of length 10 are there? | 1024 | 0 |  | Each position has 2 choices: 2^{10} = 1,024.
 M1#maths-u14-01-q2@1: Which area belongs to discrete rather than continuous mathematics? | Graph theory | Differential equations | Real analysis | Fluid dynamics | Calculus of variations | Graphs consist of separate vertices and edges.
-M2#maths-u14-01-q3@2: Why is discrete mathematics central to computer science? | Computers store and process separate symbols, bits and structures | Computers can only do calculus | It avoids proofs | Continuous maths is incorrect | It isn't central | Data, programs and networks are discrete objects.
+M2#maths-u14-01-q3@2: Why is discrete mathematics central to computer science? | Computers store and process separate symbols, bits and structures | Computers can only carry out calculus on continuous quantities | It avoids the need for proofs about algorithms and programs | Continuous mathematics is incorrect when applied to computers | It isn't central; computer science mainly uses calculus | Data, programs and networks are discrete objects.
 Q: What kind of objects does discrete mathematics study? | Countable, separate objects such as integers, graphs, logical statements, finite sets and algorithms.
 Q: What is a discrete structure? | A set of separate objects with relations between them, such as a graph or a set of strings.
 Q: What does a proof by induction establish once P(1) holds and P(k) implies P(k + 1)? | That P(n) is true for all n ≥ 1.
@@ -396,7 +396,7 @@ SRC: Wilf HS, generatingfunctionology (3rd edn, A K Peters 2006) | textbook | 20
 SRC: Flajolet P, Sedgewick R, Analytic Combinatorics (Cambridge University Press 2009) | textbook | 2009 | https://algo.inria.fr/flajolet/Publications/book.pdf
 NUM1#maths-u14-09-q1@1: In how many ways can 10p be made from 1p, 2p and 5p coins? | 10 | 0 |  | 6 + 3 + 1 = 10 by cases on the number of 5p coins.
 M1#maths-u14-09-q2@1: What is the coefficient of x^{3} in 1/(1 − x)^{2} = Σ (n + 1)xⁿ? | 4 | 3 | 1 | 6 | 8 | The coefficient of xⁿ in Σ (n + 1)xⁿ is n + 1, so for x^{3} it's 4.
-M2#maths-u14-09-q3@2: Why does multiplying generating functions count combined choices? | The coefficient of xⁿ in a product sums over all ways to split n between the factors | Multiplication adds sequences | It squares every term | It only works for Fibonacci | It doesn't count anything | [xⁿ]A(x)B(x) = Σ aₖb_{n−k}, exactly the combined count.
+M2#maths-u14-09-q3@2: Why does multiplying generating functions count combined choices? | The coefficient of xⁿ in a product sums over all ways to split n between the factors | Multiplying generating functions adds the two sequences term by term | Multiplying a generating function by itself squares every coefficient | It only works for the Fibonacci numbers, whose generating function is special | It doesn't count anything; generating functions are only added together | [xⁿ]A(x)B(x) = Σ aₖb_{n−k}, exactly the combined count.
 Q: What is an ordinary generating function? | A power series A(x) = Σ aₙxⁿ whose coefficients are the terms of a sequence.
 Q: What does [xⁿ]A(x) mean? | The coefficient of xⁿ in A(x), which gives aₙ.
 Q: Why does multiplying generating functions help count choices? | Choosing from several independent sources corresponds to multiplying their generating functions.
@@ -528,8 +528,8 @@ SUM: Ramsey numbers are notoriously hard.
 SRC: Graham RL, Rothschild BL, Spencer JH, Ramsey Theory (2nd edn, Wiley 1990) | textbook | 1990 | https://www.wiley.com/
 SRC: Radziszowski SP, Small Ramsey numbers, Electronic Journal of Combinatorics, Dynamic Survey DS1 | journal | 2024 | https://www.combinatorics.org/
 NUM1#maths-u14-12-q1@1: What is R(4, 4)? | 18 | 0 |  | Greenwood and Gleason showed R(4, 4) = 18 in 1955.
-M1#maths-u14-12-q2@1: Why is R(3, 3) greater than 5? | K₅ can be 2-coloured as a red pentagon and blue pentagram with no monochromatic triangle | K₅ has no triangles | Five is odd | Every colouring of K₅ has one | It isn't greater | That colouring avoids monochromatic triangles, so 5 vertices don't suffice.
-M3#maths-u14-12-q3@2: In the R(3, 3) proof, why does one vertex have 3 edges of the same colour? | Its 5 edges in 2 colours force at least ⌈5/2⌉ = 3 of one colour | Every vertex has exactly 3 edges | Colours alternate | Graphs are symmetric | It doesn't | The generalised pigeonhole principle applies to the 5 edges.
+M1#maths-u14-12-q2@1: Why is R(3, 3) greater than 5? | K₅ can be 2-coloured as a red pentagon and blue pentagram with no monochromatic triangle | K₅ has no triangles at all, so no colouring can contain a monochromatic triangle | Five is an odd number, and Ramsey numbers are always greater than odd numbers | Every 2-colouring of K₅ has a monochromatic triangle, so R(3, 3) is at most 5 | It isn't greater: R(3, 3) = 5, because K₅ always has a monochromatic triangle | That colouring avoids monochromatic triangles, so 5 vertices don't suffice.
+M3#maths-u14-12-q3@2: In the R(3, 3) proof, why does one vertex have 3 edges of the same colour? | Its 5 edges in 2 colours force at least ⌈5/2⌉ = 3 of one colour | Every vertex of K₆ has exactly 3 edges of each colour | The colours must alternate around each vertex in turn | Complete graphs are symmetric, so the colours balance | It doesn't: a vertex can have at most 2 of each colour | The generalised pigeonhole principle applies to the 5 edges.
 Q: What is the central message of Ramsey theory? | Complete disorder is impossible: any large enough structure contains an orderly substructure.
 Q: What is the Ramsey number R(s, t)? | The smallest n such that every red/blue colouring of K_{n}'s edges has a red K_{s} or a blue K_{t}.
 Q: What is a monochromatic clique? | A set of vertices all joined by edges of the same colour.
@@ -661,7 +661,7 @@ SRC: Engel A, Problem-Solving Strategies (Springer 1998) | textbook | 1998 | htt
 SRC: Zeitz P, The Art and Craft of Problem Solving (3rd edn, Wiley 2017) | textbook | 2017 | https://www.wiley.com/
 NUM1#maths-u14-15-q1@1: In the example, what is the parity-determining initial sum of 1 to 10? | 55 | 0 |  | 10 × 11/2 = 55, which is odd.
 M1#maths-u14-15-q2@1: A knight moves on a chessboard. What changes with every move? | The colour of its square | The row number's parity only | Nothing | The column number only | Its distance from the corner | Each knight move goes from a light square to a dark one or vice versa.
-M3#maths-u14-15-q3@2: Why can't the 15-puzzle be solved if two tiles are swapped from the solved state? | A permutation-parity invariant combined with the blank's position never changes, but a swap flips it | Tiles can't move | The puzzle has no solutions at all | It can be solved | Only corner tiles can move | Each move preserves the combined parity, while a single swap changes it.
+M3#maths-u14-15-q3@2: Why can't the 15-puzzle be solved if two tiles are swapped from the solved state? | A permutation-parity invariant combined with the blank's position never changes, but a swap flips it | The tiles can't move once two of them have been swapped from the solved state | The 15-puzzle has no solutions at all from any position other than the solved one | It can be solved, because any arrangement of the tiles can be reached by sliding | Only the corner tiles can move, so the swapped tiles can never return | Each move preserves the combined parity, while a single swap changes it.
 Q: What is an invariant? | A property preserved by every allowed move.
 Q: How does an invariant prove that a target can't be reached? | If the start and target differ in the invariant, no sequence of moves can get there.
 Q: Name three common kinds of invariant. | Parity, colourings, remainders, signs of permutations or products.
@@ -705,7 +705,7 @@ SRC: Hamming RW, Error detecting and error correcting codes, Bell System Technic
 SRC: MacWilliams FJ, Sloane NJA, The Theory of Error-Correcting Codes (North-Holland 1977) | textbook | 1977 | https://www.sciencedirect.com/
 NUM1#maths-u14-16-q1@1: How many errors can a code with minimum distance 7 correct? | 3 | 0 |  | ⌊(7 − 1)/2⌋ = 3.
 M1#maths-u14-16-q2@1: What is the Hamming distance between 10110 and 11100? | 2 | 1 | 3 | 5 | 0 | Compare position by position: 10110 and 11100 differ in positions 2 and 4, so the distance is 2.
-M2#maths-u14-16-q3@2: Why are Reed–Solomon codes used on CDs and QR codes? | They correct bursts of errors, such as scratches or smudges | They need no redundancy | They compress data | They encrypt the data | They're the only codes known | Working with symbols rather than bits, they handle clustered damage well.
+M2#maths-u14-16-q3@2: Why are Reed–Solomon codes used on CDs and QR codes? | They correct bursts of errors, such as scratches or smudges | They need no redundancy, so they store more data | They compress the data so that it takes less space | They encrypt the data so that it can't be copied | They are the only error-correcting codes known | Working with symbols rather than bits, they handle clustered damage well.
 Q: What does coding theory aim to do? | Send information reliably over noisy channels by adding structured redundancy.
 Q: What is Hamming distance? | The number of positions in which two strings differ.
 Q: What is the rate of a code that sends n bits carrying k bits of information? | k/n.
@@ -750,7 +750,7 @@ SRC: Rosen KH, Discrete Mathematics and Its Applications (8th edn, McGraw-Hill 2
 SRC: O'Donnell R, Analysis of Boolean Functions (Cambridge University Press 2014) | textbook | 2014 | https://www.cambridge.org/
 NUM1#maths-u14-17-q1@1: How many Boolean functions of 2 variables are there? | 16 | 0 |  | 2^{2^{2}} = 2^{4} = 16.
 M1#maths-u14-17-q2@1: What does XOR output for inputs 1 and 1? | 0 | 1 | 2 | Undefined | It depends on order | XOR is 1 only when exactly one input is 1.
-M2#maths-u14-17-q3@2: Why are Karnaugh maps arranged in Gray code order? | Adjacent cells differ in one variable, so grouping them eliminates that variable | It makes the map square | It sorts outputs numerically | It's a random convention | They aren't | Grouping neighbours that differ in one input lets xy + xy′ = x simplify visually.
+M2#maths-u14-17-q3@2: Why are Karnaugh maps arranged in Gray code order? | Adjacent cells differ in one variable, so grouping them eliminates that variable | It makes the map square, which is needed for any number of variables | It sorts the outputs into numerical order so they are easy to read | It is a random convention with no effect on simplifying the expression | They aren't arranged in Gray code order, but in binary order | Grouping neighbours that differ in one input lets xy + xy′ = x simplify visually.
 Q: What is a Boolean function? | A function f: {0, 1}ⁿ → {0, 1} taking true/false inputs to a true/false output.
 Q: How many Boolean functions of n variables are there? | 2^{2ⁿ}.
 Q: How is a function's disjunctive normal form read from its truth table? | As an OR of ANDs, one for each row where f = 1.
@@ -884,7 +884,7 @@ SRC: Hopcroft JE, Motwani R, Ullman JD, Introduction to Automata Theory, Languag
 SRC: Turing AM, On computable numbers, with an application to the Entscheidungsproblem, Proceedings of the London Mathematical Society s2-42(1), 230 | journal | 1937 | https://doi.org/10.1112/plms/s2-42.1.230
 NUM1#maths-u14-20-q1@1: How many states does a minimal DFA need to test whether a binary number is divisible by 5? | 5 | 0 |  | One state for each possible remainder mod 5.
 M1#maths-u14-20-q2@1: Which language can a finite automaton recognise? | Binary strings ending in 01 | Strings aⁿbⁿ for all n | Balanced brackets of any depth | Palindromes of any length | Prime-length strings | Recognising a fixed ending needs only bounded memory.
-M2#maths-u14-20-q3@2: Why are NFAs no more powerful than DFAs? | The subset construction turns any NFA into an equivalent DFA | NFAs have fewer states | DFAs can guess | NFAs need a stack | They are more powerful | A DFA's states can track the set of states the NFA might be in.
+M2#maths-u14-20-q3@2: Why are NFAs no more powerful than DFAs? | The subset construction turns any NFA into an equivalent DFA | NFAs always have fewer states than the equivalent DFA | DFAs can guess the right path, just as NFAs can | NFAs need a stack to store their choices, like a PDA | They are more powerful: NFAs accept non-regular languages | A DFA's states can track the set of states the NFA might be in.
 Q: What is an automaton? | An abstract machine that reads input and changes state.
 Q: What are the parts of a deterministic finite automaton? | Finitely many states, a start state, accepting states and a transition for each state and symbol.
 Q: When does a DFA accept its input? | When it ends in an accepting state after reading the whole input.
@@ -928,7 +928,7 @@ SRC: Sipser M, Introduction to the Theory of Computation (3rd edn, Cengage 2013)
 SRC: Chomsky N, Three models for the description of language, IRE Transactions on Information Theory 2(3), 113 | journal | 1956 | https://doi.org/10.1109/TIT.1956.1056813
 NUM1#maths-u14-21-q1@1: How many strings of length 3 are there over the alphabet {a, b}? | 8 | 0 |  | 2^{3} = 8.
 M1#maths-u14-21-q2@1: Which string matches the regular expression a(b|c)*a? | abcba | abcab | abac | bca | ab | It starts and ends with a, with only b and c between.
-M3#maths-u14-21-q3@2: Why can't any finite automaton recognise aⁿbⁿ? | It would need to remember n, but has only finitely many states | aⁿbⁿ is infinite | Automata can't read b | It can | The language is empty | By the pumping lemma, long enough strings would let the machine be fooled.
+M3#maths-u14-21-q3@2: Why can't any finite automaton recognise aⁿbⁿ? | It would need to remember n, but has only finitely many states | The language aⁿbⁿ is infinite, and automata accept only finite sets | Finite automata can't read the letter b after reading an a | It can: a DFA with two states recognises aⁿbⁿ | The language aⁿbⁿ is empty, so there is nothing to recognise | By the pumping lemma, long enough strings would let the machine be fooled.
 Q: What is a formal language? | A set of strings over an alphabet, defined by rules.
 Q: What is a grammar? | A set of rules for rewriting symbols that generate the strings of a language.
 Q: What is the order of the Chomsky hierarchy? | Regular ⊂ context-free ⊂ context-sensitive ⊂ recursively enumerable.
@@ -1015,8 +1015,8 @@ SUM: Equilibria needn't be optimal for all.
 SRC: Osborne MJ, An Introduction to Game Theory (Oxford University Press 2004) | textbook | 2004 | https://global.oup.com/
 SRC: Nash JF, Equilibrium points in n-person games, Proceedings of the National Academy of Sciences 36(1), 48 | journal | 1950 | https://doi.org/10.1073/pnas.36.1.48
 NUM1#maths-u14-23-q1@1: What is the nim-sum of heaps 1, 2 and 3? | 0 | 0 |  | 1 XOR 2 = 3, and 3 XOR 3 = 0: the player to move loses.
-M1#maths-u14-23-q2@1: What does Nash's theorem guarantee? | Every finite game has at least one equilibrium in mixed strategies | Every game has a pure equilibrium | Equilibria are always fair | Cooperation always wins | Zero-sum games have no equilibria | Allowing randomised strategies guarantees existence.
-M2#maths-u14-23-q3@2: Why do both players defect in the one-shot prisoner's dilemma? | Defecting is better for each player whatever the other does | They prefer worse outcomes | Cooperation is illegal | They can communicate | They don't defect | Defection is a dominant strategy, even though mutual cooperation pays more.
+M1#maths-u14-23-q2@1: What does Nash's theorem guarantee? | Every finite game has at least one equilibrium in mixed strategies | Every finite game has at least one equilibrium in pure strategies | Equilibria are always fair, giving each player the same payoff | Cooperation always gives the highest payoff in every game | Zero-sum games have no equilibria in mixed or pure strategies | Allowing randomised strategies guarantees existence.
+M2#maths-u14-23-q3@2: Why do both players defect in the one-shot prisoner's dilemma? | Defecting is better for each player whatever the other does | They prefer worse outcomes for both players overall | Cooperation is illegal in the rules of the game | They can communicate and agree to defect together | They don't defect: both cooperate in a one-shot game | Defection is a dominant strategy, even though mutual cooperation pays more.
 Q: What does game theory study? | Strategic decisions where each player's outcome depends on the others' choices.
 Q: What is a Nash equilibrium? | A combination of strategies where no player can gain by changing strategy alone.
 Q: What is the nim-sum? | The XOR (binary sum without carry) of the heap sizes in Nim.

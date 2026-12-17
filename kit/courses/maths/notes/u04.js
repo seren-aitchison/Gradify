@@ -174,7 +174,7 @@ SRC: Gallian JA, Contemporary Abstract Algebra (10th edn, CRC Press 2021) | text
 SRC: Artin M, Algebra (2nd edn, Pearson 2011) | textbook | 2011 | https://www.pearson.com/
 NUM1#maths-u04-05-q1@1: How many groups of order 4 are there, up to isomorphism? | 2 | 0 |  | ℤ₄ and the Klein four-group ℤ₂ × ℤ₂.
 M1#maths-u04-05-q2@1: Which invariant shows ℤ₆ and S₃ aren't isomorphic? | ℤ₆ is abelian but S₃ isn't | They have different orders | Both are cyclic | Neither has an identity | S₃ has no elements of order 2 | Being abelian is preserved by isomorphisms.
-M3#maths-u04-05-q3@2: Is ℤ₂ × ℤ₄ isomorphic to ℤ₈? | No: ℤ₂ × ℤ₄ has no element of order 8 | Yes, since both have order 8 | Yes, because 2 × 4 = 8 | Only if both are cyclic | It can't be decided | ℤ_{m} × ℤ_{n} ≅ ℤ_{mn} only when gcd(m, n) = 1; here the largest element order is lcm(2, 4) = 4.
+M3#maths-u04-05-q3@2: Is ℤ₂ × ℤ₄ isomorphic to ℤ₈? | No: ℤ₂ × ℤ₄ has no element of order 8 | Yes: both groups have order 8 | Yes: because 2 × 4 = 8 exactly | Only if both factors are cyclic | It can't be decided from orders | ℤ_{m} × ℤ_{n} ≅ ℤ_{mn} only when gcd(m, n) = 1; here the largest element order is lcm(2, 4) = 4.
 
 ## Automorphisms
 S: An automorphism is an isomorphism from a structure to itself: a symmetry of the structure. The automorphisms of a group form a group, which measures how symmetric the group is and connects to conjugation and Galois theory.
@@ -312,7 +312,7 @@ SRC: Magnus W, Karrass A, Solitar D, Combinatorial Group Theory (2nd edn, Dover 
 SRC: Hatcher A, Algebraic Topology (Cambridge University Press 2002) | textbook | 2002 | https://pi.math.cornell.edu/~hatcher/AT/ATpage.html
 NUM1#maths-u04-09-q1@1: How many reduced words of length 2 are there in the free group on a and b? | 12 | 0 |  | 4 choices for the first letter (a, a^{−1}, b, b^{−1}), then 3 that don't cancel it: 4 × 3 = 12.
 M1#maths-u04-09-q2@1: Which word is reduced in the free group on a and b? | ab^{−1}ab | abb^{−1}a | a^{−1}ab | baa^{−1} | bb^{−1} | Only ab^{−1}ab has no adjacent pair xx^{−1} or x^{−1}x.
-M2#maths-u04-09-q3@2: Why is every group a quotient of a free group? | Mapping generators to the group's elements extends to a surjective homomorphism from the free group | Every group is itself free, so it is its own quotient | Free groups are finite | Every group is abelian | Only cyclic groups are quotients | The universal property gives the map; the first isomorphism theorem gives the quotient.
+M2#maths-u04-09-q3@2: Why is every group a quotient of a free group? | Mapping generators to the group's elements extends to a surjective homomorphism from the free group | Every group is itself a free group, so it is trivially a quotient of itself by the identity | Free groups are always finite, so every finite group can be reached by quotienting one | Every group is abelian, so it is a quotient of a free abelian group on its elements | Only cyclic groups are quotients of free groups, and every group is a product of these | The universal property gives the map; the first isomorphism theorem gives the quotient.
 
 ## Ring Theory
 S: A ring has addition and multiplication, linked by the distributive law. Rings include the integers, polynomials, matrices and integers mod n, and studying their units, zero divisors and ideals generalises the arithmetic of whole numbers.
@@ -417,7 +417,7 @@ SRC: Dummit DS, Foote RM, Abstract Algebra (3rd edn, Wiley 2004) | textbook | 20
 SRC: Atiyah MF, Macdonald IG, Introduction to Commutative Algebra (Addison-Wesley 1969) | textbook | 1969 | https://www.routledge.com/
 NUM1#maths-u04-12-q1@1: How many elements does the ℤ-module ℤ₂ ⊕ ℤ₃ have? | 6 | 0 |  | 2 × 3 = 6 (it's isomorphic to ℤ₆).
 M1#maths-u04-12-q2@1: Which statement about modules is true? | A module over a field is a vector space | Every module has a basis | Modules never have torsion | Modules need a commutative field | ℤ₂ is a free ℤ-module | Over a field, the module axioms are exactly the vector space axioms.
-M2#maths-u04-12-q3@2: What does the structure theorem give when R = F[x]? | Canonical forms of matrices, such as the Jordan form | The classification of finite fields | Galois groups | Free group presentations | The fundamental theorem of calculus | A linear map makes the space an F[x]-module, and its decomposition gives canonical forms.
+M2#maths-u04-12-q3@2: What does the structure theorem give when R = F[x]? | Canonical forms of matrices, such as the Jordan form | The classification of all finite fields of order pⁿ | The Galois group of each polynomial over F | Presentations of free groups by generators | The fundamental theorem of algebra over F | A linear map makes the space an F[x]-module, and its decomposition gives canonical forms.
 
 ## Algebras
 S: An algebra over a field is a vector space with a compatible multiplication. Matrix algebras, polynomial algebras and Hamilton's quaternions are the classic examples, and only three associative division algebras exist over the reals.
@@ -451,7 +451,7 @@ SUM: Quaternions are the key non-commutative example.
 SRC: Hamilton WR, On quaternions; or on a new system of imaginaries in algebra, Philosophical Magazine 25, 489 | journal | 1844 | https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/OnQuat/
 SRC: Conway JH, Smith DA, On Quaternions and Octonions (A K Peters 2003) | textbook | 2003 | https://www.routledge.com/
 NUM1#maths-u04-13-q1@1: What is the dimension of the algebra M₄(ℝ) of 4 × 4 real matrices? | 16 | 0 |  | An n × n matrix has n^{2} entries: 4^{2} = 16.
-M1#maths-u04-13-q2@1: What is i^{2} in the quaternions? | −1 | 1 | k | 0 | i | Hamilton's rules give i^{2} = j^{2} = k^{2} = −1.
+M1#maths-u04-13-q2@1: What is i^{2} in the quaternions? | −1 | +1 | −k | +k | −i | Hamilton's rules give i^{2} = j^{2} = k^{2} = −1.
 M3#maths-u04-13-q3@2: Why are unit quaternions used for 3D rotations in graphics? | They compose smoothly without gimbal lock | They commute, making rotations order-independent | They need fewer than three numbers | They avoid all floating-point error | They're the same as Euler angles | Quaternions represent rotations without the singularities of angle triples, and interpolate well.
 
 ## Commutative Algebra
@@ -521,7 +521,7 @@ SRC: Stewart I, Galois Theory (5th edn, CRC Press 2022) | textbook | 2022 | http
 SRC: Artin E, Galois Theory (Dover 1998, from the 2nd edn 1944) | textbook | 1998 | https://store.doverpublications.com/
 NUM1#maths-u04-15-q1@1: What is the order of the Galois group of the splitting field of x^{3} − 2 over ℚ? | 6 | 0 |  | The splitting field ℚ(∛2, ω) has degree 6, and its Galois group is S₃.
 M1#maths-u04-15-q2@1: Which polynomial is solvable by radicals? | x^{5} − 2 | x^{5} − x − 1 | x^{5} − 4x + 2 | x^{5} − 6x + 3 | None of them | The roots of x^{5} − 2 are the real fifth root of 2 times the fifth roots of unity, all expressible by radicals.
-M3#maths-u04-15-q3@2: In the fundamental theorem, what does a subgroup of order 2 in a Galois group of order 8 correspond to? | An intermediate field of degree 4 over the base | A field of degree 2 over the base | The base field | The whole extension | Nothing | The fixed field E of H satisfies [K : E] = |H| = 2, so [E : F] = 8/2 = 4.
+M3#maths-u04-15-q3@2: In the fundamental theorem, what does a subgroup of order 2 in a Galois group of order 8 correspond to? | An intermediate field of degree 4 over the base | An intermediate field of degree 2 over the base | The base field itself, of degree 1 over the base | The whole extension, of degree 8 over the base | No intermediate field, as 2 does not divide 8 twice | The fixed field E of H satisfies [K : E] = |H| = 2, so [E : F] = 8/2 = 4.
 
 ## Homological Algebra
 S: Homological algebra studies sequences of algebraic objects and maps, measuring how far they fail to be exact. It grew from algebraic topology and now provides tools (homology, Ext and Tor) used throughout algebra, geometry and topology.
@@ -554,7 +554,7 @@ SUM: Homology turns failure into algebraic invariants.
 SRC: Weibel CA, An Introduction to Homological Algebra (Cambridge University Press 1994) | textbook | 1994 | https://www.cambridge.org/
 SRC: Hatcher A, Algebraic Topology (Cambridge University Press 2002) | textbook | 2002 | https://pi.math.cornell.edu/~hatcher/AT/ATpage.html
 NUM1#maths-u04-16-q1@1: For the complex 0 → ℤ → ℤ → 0 with the middle map multiplication by 3, what is the order of the homology at the second ℤ? | 3 | 0 |  | Kernel of the zero map is ℤ, image of ×3 is 3ℤ, so the homology is ℤ/3ℤ, of order 3.
-M1#maths-u04-16-q2@1: What does it mean for a sequence to be exact at B in A → B → C? | The image of A → B equals the kernel of B → C | The maps are bijections | B is zero | The composite is the identity | A and C are isomorphic | Exactness means image equals kernel at each place.
+M1#maths-u04-16-q2@1: What does it mean for a sequence to be exact at B in A → B → C? | The image of A → B equals the kernel of B → C | Both maps A → B and B → C are bijections | The object B is zero, so both maps are zero | The composite A → C is the identity map | The objects A and C are isomorphic | Exactness means image equals kernel at each place.
 M2#maths-u04-16-q3@2: What is Tor(ℤ₄, ℤ₆)? | ℤ₂ | ℤ₄ | ℤ₆ | ℤ₁₂ | 0 | Tor(ℤ_{m}, ℤ_{n}) ≅ ℤ_{gcd(m, n)}, and gcd(4, 6) = 2.
 
 ## Universal Algebra
@@ -589,7 +589,7 @@ SRC: Burris S, Sankappanavar HP, A Course in Universal Algebra (Springer 1981) |
 SRC: Birkhoff G, On the structure of abstract algebras, Mathematical Proceedings of the Cambridge Philosophical Society 31(4), 433 | journal | 1935 | https://doi.org/10.1017/S0305004100013463
 NUM1#maths-u04-17-q1@1: How many binary operations are there on a 2-element set? | 16 | 0 |  | Each of the 4 ordered pairs can map to either of 2 elements: 2^{4} = 16.
 M1#maths-u04-17-q2@1: Which class is a variety? | Abelian groups | Fields | Integral domains | Finite groups | Division rings | Abelian groups are defined by identities; the others need non-equational conditions.
-M2#maths-u04-17-q3@2: Why can't integral domains be defined by identities alone? | "ab = 0 implies a = 0 or b = 0" isn't an identity, and products of domains have zero divisors | Integral domains can't be described by any axioms at all | Domains are always fields | They have no operations | They're always finite | ℤ × ℤ isn't a domain, so the class isn't closed under products.
+M2#maths-u04-17-q3@2: Why can't integral domains be defined by identities alone? | "ab = 0 implies a = 0 or b = 0" isn't an identity, and products of domains have zero divisors | Integral domains can't be described by any axioms at all, so no definition is possible | Integral domains are always fields, so they need inverses that identities cannot state | They have no binary operations defined on them, so there is nothing to write identities about | They are always finite, and finite structures can never be defined by identities alone | ℤ × ℤ isn't a domain, so the class isn't closed under products.
 
 ## Representation Theory
 S: Representation theory studies abstract algebraic objects by making them act as linear maps on vector spaces. Matrices can be computed with, so representations turn hard questions about groups and algebras into linear algebra, with applications from chemistry to particle physics.
@@ -624,7 +624,7 @@ SRC: James G, Liebeck M, Representations and Characters of Groups (2nd edn, Camb
 SRC: Fulton W, Harris J, Representation Theory: A First Course (Springer 1991) | textbook | 1991 | https://link.springer.com/
 NUM1#maths-u04-18-q1@1: What is the trace of the 90° rotation matrix [[0, −1], [1, 0]]? | 0 | 0 |  | The diagonal entries are 0 and 0, so the trace is 0.
 M1#maths-u04-18-q2@1: What is an irreducible representation? | One with no proper non-zero invariant subspace | One that's injective | One of dimension 1 only | One with real entries only | One whose matrices are all of dimension 1 | Irreducibles can't be broken into smaller invariant pieces.
-M2#maths-u04-18-q3@2: Why does representation theory help with chemistry? | Molecular symmetry groups act on vibrations and orbitals, which decompose into irreducibles | Molecules are groups | Molecules are themselves groups | It predicts reaction rates directly | It replaces quantum mechanics in calculating molecular energies | Symmetry classifies vibrational modes and selection rules in spectroscopy.
+M2#maths-u04-18-q3@2: Why does representation theory help with chemistry? | Molecular symmetry groups act on vibrations and orbitals, which decompose into irreducibles | Molecules are themselves groups, so their properties follow from the group axioms | It predicts reaction rates directly from the symmetry of the reacting molecules | It replaces quantum mechanics when calculating the energies of molecular orbitals | It counts the atoms in a molecule, which determines its bonding and shape | Symmetry classifies vibrational modes and selection rules in spectroscopy.
 
 ## Group Representations
 S: The representations of a finite group are captured by characters: the traces of the representing matrices. Character tables summarise everything about a group's representations in a small square array.
@@ -660,7 +660,7 @@ SRC: James G, Liebeck M, Representations and Characters of Groups (2nd edn, Camb
 SRC: Serre JP, Linear Representations of Finite Groups (Springer 1977) | textbook | 1977 | https://link.springer.com/
 NUM1#maths-u04-19-q1@1: A group of order 12 has irreducible representations of dimensions 1, 1, 1 and d. Find d. | 3 | 0 |  | 1 + 1 + 1 + d^{2} = 12 gives d^{2} = 9, so d = 3 (this is A₄).
 M1#maths-u04-19-q2@1: How many irreducible complex representations does S₃ have? | 3 | 6 | 2 | 1 | 4 | S₃ has three conjugacy classes, so three irreducibles.
-M3#maths-u04-19-q3@2: The standard 2-dimensional character of S₃ takes which value on a 3-cycle? | −1 | 0 | 2 | 1 | 3 | A 3-cycle acts as a 120° rotation on the 2-dimensional space, with trace 2 cos 120° = −1.
+M3#maths-u04-19-q3@2: The standard 2-dimensional character of S₃ takes which value on a 3-cycle? | −1 | 0 | 2 | 1 | −2 | A 3-cycle acts as a 120° rotation on the 2-dimensional space, with trace 2 cos 120° = −1.
 
 ## Ring Representations
 S: A representation of a ring is the same thing as a module: the ring acts on an abelian group by linear maps. Group representations become modules over the group algebra, and the Artin–Wedderburn theorem describes semisimple rings as products of matrix rings.
@@ -693,7 +693,7 @@ SUM: Artin–Wedderburn decomposes semisimple rings.
 SRC: Lam TY, A First Course in Noncommutative Rings (2nd edn, Springer 2001) | textbook | 2001 | https://link.springer.com/
 SRC: Etingof P et al, Introduction to Representation Theory (American Mathematical Society 2011) | textbook | 2011 | https://math.mit.edu/~etingof/repb.pdf
 NUM1#maths-u04-20-q1@1: What is the dimension of the group algebra ℂ[S₄]? | 24 | 0 |  | ℂ[G] has a basis indexed by G, and |S₄| = 24.
-M1#maths-u04-20-q2@1: What does the Artin–Wedderburn theorem describe? | Semisimple rings as products of matrix rings over division rings | All rings as fields | Groups as permutations | Lie algebras by root systems | Every ring as a product of fields of prime order | That's the structure theorem for semisimple rings.
+M1#maths-u04-20-q2@1: What does the Artin–Wedderburn theorem describe? | Semisimple rings as products of matrix rings over division rings | All commutative rings as products of fields of prime order | Finite groups as subgroups of symmetric permutation groups | Simple Lie algebras classified by their root systems | Every ring as a product of fields of prime characteristic | That's the structure theorem for semisimple rings.
 M2#maths-u04-20-q3@2: When is the group algebra F[G] not semisimple? | When the characteristic of F divides |G| | When G is abelian | When F = ℂ | When G is cyclic | Whenever G is abelian, whatever the field | Maschke's theorem fails exactly when char F divides |G|.
 
 ## Lie Groups

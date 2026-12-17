@@ -35,9 +35,9 @@ SUM: Conditions pick out particular solutions.
 SRC: Boyce WE, DiPrima RC, Meade DB, Elementary Differential Equations and Boundary Value Problems (12th edn, Wiley 2022) | textbook | 2022 | https://www.wiley.com/
 SRC: Department for Education, AS and A level further mathematics subject content | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics
 NUM1#maths-u10-01-q1@1: How many arbitrary constants does the general solution of a fourth-order linear ODE contain? | 4 | 0 |  | An nth-order equation needs n constants, one per integration.
-M1#maths-u10-01-q2@1: Which equation is linear? | y″ + x^{2}y′ + y = e^{x} | y′ = y^{2} + 1 | yy″ = 1 | y′ + sin y = 0 | (y′)^{2} = x | y and its derivatives appear only to the first power, multiplied by functions of x.
+M1#maths-u10-01-q2@1: Which equation is linear? | y″ + x^{2}y′ + y = e^{x} | y′ = y^{2} + x^{2} + 1 | yy″ + x^{2}y′ = e^{x} | y″ + sin y = e^{x} | (y′)^{2} + y = x^{2} | y and its derivatives appear only to the first power, multiplied by functions of x.
 M2#maths-u10-01-q3@2: Why does a direction field help even without solving the ODE? | It shows the slope at each point, so solution curves can be sketched | It gives the exact solution formula | It only works for linear equations | It replaces initial conditions | Each arrow points to where the equation has an equilibrium | Each arrow has slope f(x, y); solutions follow the arrows.
-M2#maths-u10-01-q4@2: What does a slope field show for dy/dx = f(x, y)? | The gradient a solution must have at each point | The exact solution formula | Only the equilibrium points | The area under each solution | The second derivative | Each short segment has gradient f(x, y), and solutions follow them.
+M2#maths-u10-01-q4@2: What does a slope field show for dy/dx = f(x, y)? | The gradient a solution must have at each point | The exact formula for the solution through each point | Only the equilibrium points of the differential equation | The area under each solution curve up to that point | The second derivative of the solution at each point | Each short segment has gradient f(x, y), and solutions follow them.
 
 ## First-Order Differential Equations
 S: First-order ODEs y′ = f(x, y) model rates of change: cooling, decay, growth, mixing tanks and simple circuits. Several standard types have reliable solution methods, and recognising the type is the first skill.
@@ -219,8 +219,8 @@ SUM: "Homogeneous" has two meanings.
 SRC: Zill DG, A First Course in Differential Equations with Modeling Applications (11th edn, Cengage 2018) | textbook | 2018 | https://www.cengage.co.uk/
 SRC: Stroud KA, Booth DJ, Engineering Mathematics (8th edn, Bloomsbury 2020) | textbook | 2020 | https://www.bloomsbury.com/
 NUM1#maths-u10-06-q1@1: For y = x ln x + Cx with y(1) = 2, find y(e) to 3 decimal places. | 8.155 | 0.001 |  | C = 2, so y(e) = e × 1 + 2e = 3e ≈ 8.155.
-M1#maths-u10-06-q2@1: Which equation is homogeneous in the y/x sense? | y′ = (2x − y)/(x + y) | y′ = x + y^{2} | y′ = e^{x}y | y′ = x^{2} + 1 | y′ = y + 1 | Dividing top and bottom by x gives (2 − y/x)/(1 + y/x).
-M2#maths-u10-06-q3@2: In "y″ + 4y = 0 is homogeneous", what does homogeneous mean? | The linear equation has zero right-hand side | It can be written as F(y/x) | Its coefficients are all equal | It has constant solutions only | It's separable | For linear ODEs, homogeneous means there's no forcing term.
+M1#maths-u10-06-q2@1: Which equation is homogeneous in the y/x sense? | y′ = (2x − y)/(x + y) | y′ = (x + y^{2})/x | y′ = e^{x}y + x | y′ = (x^{2} + 1)/y | y′ = (y + 1)/(x + 1) | Dividing top and bottom by x gives (2 − y/x)/(1 + y/x).
+M2#maths-u10-06-q3@2: In "y″ + 4y = 0 is homogeneous", what does homogeneous mean? | The linear equation has zero right-hand side | It can be written in the form y′ = F(y/x) | All of its coefficients are equal to each other | It has only constant solutions | It is separable in x and y | For linear ODEs, homogeneous means there's no forcing term.
 
 ## Bernoulli Equations
 S: A Bernoulli equation y′ + P(x)y = Q(x)yⁿ is nonlinear when n ≠ 0, 1, but the substitution v = y^{1−n} turns it into a linear equation. It models logistic growth and some drag and population problems.
@@ -255,7 +255,7 @@ SRC: Boyce WE, DiPrima RC, Meade DB, Elementary Differential Equations and Bound
 SRC: Zill DG, A First Course in Differential Equations with Modeling Applications (11th edn, Cengage 2018) | textbook | 2018 | https://www.cengage.co.uk/
 NUM1#maths-u10-07-q1@1: With y = 1/(1 + Ce^{x}) and y(0) = ½, find y(ln 2) to 4 decimal places. | 0.3333 | 0.0001 |  | y(0) = 1/(1 + C) = ½ gives C = 1; y(ln 2) = 1/(1 + 2) = 1/3.
 M1#maths-u10-07-q2@1: Which substitution linearises y′ − 2y = 3y^{4}? | v = y^{−3} | v = y^{4} | v = y^{3} | v = 1/y | v = ln y | For a Bernoulli equation use v = y^{1−n}; with n = 4 that gives v = y^{−3}.
-M3#maths-u10-07-q3@2: After substituting v = y^{1−n}, what equation does v satisfy? | v′ + (1 − n)P v = (1 − n)Q | v′ + Pv = Qvⁿ | v′ = Qv | v″ + Pv′ = Q | v′ + nPv = nQ | Multiplying the divided equation by (1 − n) gives this linear form.
+M3#maths-u10-07-q3@2: After substituting v = y^{1−n}, what equation does v satisfy? | v′ + (1 − n)P v = (1 − n)Q | v′ + P v = Q vⁿ | v′ + (1 − n)P v = Q | v″ + P v′ = (1 − n)Q | v′ + nP v = nQ | Multiplying the divided equation by (1 − n) gives this linear form.
 
 ## Second-Order Differential Equations
 S: Second-order linear ODEs ay″ + by′ + cy = f(x) describe vibrating springs, swinging pendulums (approximately) and electrical oscillators. Constant-coefficient equations are solved completely using the characteristic equation and a particular integral.
@@ -394,7 +394,7 @@ SRC: Murray JD, Mathematical Biology I: An Introduction (3rd edn, Springer 2002)
 NUM1#maths-u10-11-q1@1: A fish population grows logistically with r = 0.4 per year and K = 1,000. What is the maximum sustainable constant harvest per year? | 100 | 0 | fish | rK/4 = 0.4 × 1,000/4 = 100.
 M1#maths-u10-11-q2@1: For y′ = y^{2} − 4, which equilibrium is stable? | y = −2 | y = 2 | Both | Neither | y = 0 | f′(y) = 2y: f′(−2) = −4 < 0 (stable), f′(2) = 4 > 0 (unstable).
 M2#maths-u10-11-q3@2: Why can't two different solutions of an autonomous ODE cross? | Uniqueness forbids two solutions through the same point | Autonomous equations have only one solution | Solutions are always parallel lines | Crossing would make f negative | They can cross | With f Lipschitz, the solution through any point is unique.
-M2#maths-u10-11-q4@2: For the logistic equation in the lab, what happens to solutions starting between 0 and 3? | They rise towards the stable equilibrium 3 | They fall to 0 | They stay constant | They grow without bound | They oscillate | Between the equilibria dy/dx > 0, and 3 attracts nearby solutions.
+M2#maths-u10-11-q4@2: For the logistic equation in the lab, what happens to solutions starting between 0 and 3? | They rise towards the stable equilibrium 3 | They fall towards the equilibrium at 0 | They stay constant at their starting value | They grow without bound above 3 | They oscillate about the value 3 | Between the equilibria dy/dx > 0, and 3 attracts nearby solutions.
 
 ## Systems of Differential Equations
 S: Systems of ODEs track several interacting quantities: predators and prey, coupled springs, chemical species. Linear systems x′ = Ax are solved with eigenvalues and eigenvectors, and their phase portraits show every possible behaviour at a glance.
@@ -465,8 +465,8 @@ SRC: Teschl G, Ordinary Differential Equations and Dynamical Systems (American M
 SRC: Boyce WE, DiPrima RC, Meade DB, Elementary Differential Equations and Boundary Value Problems (12th edn, Wiley 2022) | textbook | 2022 | https://www.wiley.com/
 NUM1#maths-u10-13-q1@1: Solve y′ = −2y with y(0) = 5 and find y(1), to 4 decimal places. | 0.6767 | 0.0001 |  | y = 5e^{−2x}, so y(1) = 5e^{−2} ≈ 0.6767.
 M1#maths-u10-13-q2@1: Which IVP is guaranteed a unique solution near x = 0? | y′ = x^{2} + y, y(0) = 1 | y′ = 3y^{2/3}, y(0) = 0 | y′ = √|y|, y(0) = 0 | y′ = y^{1/3}, y(0) = 0 | None of them | x^{2} + y is smooth, so Lipschitz in y; the others fail at y = 0.
-M2#maths-u10-13-q3@2: Why does determinism in physics need uniqueness theorems? | Uniqueness means the present state determines one future | It guarantees all solutions are periodic | It makes equations linear | It removes the need for initial conditions | It doesn't need them | Without uniqueness, the same initial state could evolve in different ways.
-M2#maths-u10-13-q4@2: Why does an initial value problem need a starting value? | A first-order ODE has a family of solutions, and the initial value selects one | It doesn't need one | The ODE has no solutions otherwise | It fixes the step size | It makes the solution linear | The general solution has an arbitrary constant fixed by y(x₀).
+M2#maths-u10-13-q3@2: Why does determinism in physics need uniqueness theorems? | Uniqueness means the present state determines one future | It guarantees that all solutions are periodic in time | It makes all of the equations of physics linear | It removes the need to know any initial conditions | It doesn't need them: existence alone is enough | Without uniqueness, the same initial state could evolve in different ways.
+M2#maths-u10-13-q4@2: Why does an initial value problem need a starting value? | A first-order ODE has a family of solutions, and the initial value selects one | It doesn't need one, as a first-order ODE has exactly one solution | The ODE has no solutions at all unless a starting value is given | The starting value fixes the step size used to solve the equation | The starting value makes the solution linear, so it can be found | The general solution has an arbitrary constant fixed by y(x₀).
 
 ## Boundary Value Problems
 S: A boundary value problem specifies conditions at two or more points, such as both ends of a beam or a string. Unlike initial value problems, they may have no solution, exactly one, or infinitely many, and they lead naturally to eigenvalue problems.
@@ -605,7 +605,7 @@ SRC: Stein EM, Shakarchi R, Fourier Analysis: An Introduction (Princeton Univers
 SRC: Strauss WA, Partial Differential Equations: An Introduction (2nd edn, Wiley 2008) | textbook | 2008 | https://www.wiley.com/
 NUM1#maths-u10-17-q1@1: Find the heat kernel's value at x = 0 when k = 1 and t = 1, to 4 decimal places. | 0.2821 | 0.0001 |  | 1/√(4π) ≈ 0.2821.
 M1#maths-u10-17-q2@1: Under the Fourier transform, what does convolution become? | Multiplication | Addition | Differentiation | Integration | Division | The convolution theorem: the transform of f * g is f̂ ĝ.
-M2#maths-u10-17-q3@2: In the transformed heat equation, why do high frequencies disappear first? | They decay like e^{−kξ^{2}t}, faster for larger ξ | They have more energy | They travel faster | They're reflected at boundaries | They don't disappear | The decay rate kξ^{2} grows with frequency.
+M2#maths-u10-17-q3@2: In the transformed heat equation, why do high frequencies disappear first? | They decay like e^{−kξ^{2}t}, faster for larger ξ | They have more energy, so they spread out first | They travel faster, so they leave the rod first | They are reflected at the boundaries and cancel | They don't disappear; low frequencies go first | The decay rate kξ^{2} grows with frequency.
 
 ## Green's Functions
 S: A Green's function is the response of a linear system to a point source. Once you have it, the solution for any source is an integral of the Green's function against that source: superposition in its most powerful form.
@@ -675,7 +675,7 @@ SRC: Zettl A, Sturm–Liouville Theory (American Mathematical Society 2005) | te
 SRC: Haberman R, Applied Partial Differential Equations (5th edn, Pearson 2013) | textbook | 2013 | https://www.pearson.com/
 NUM1#maths-u10-19-q1@1: For L = 1, find the smallest eigenvalue λ₁ = (π/2)^{2}, to 4 decimal places. | 2.4674 | 0.0001 |  | (π/2)^{2} ≈ 2.4674.
 M1#maths-u10-19-q2@1: How many zeros inside the interval does the third eigenfunction have? | 2 | 3 | 1 | 0 | 4 | The nth eigenfunction has n − 1 interior zeros.
-M2#maths-u10-19-q3@2: Why can solutions of the heat equation be written as sine series? | The spatial problem is Sturm–Liouville, so its sine eigenfunctions are complete and orthogonal | Sines are the only functions | The heat equation is linear in time only | Sine series converge for every function pointwise | Temperature is always shaped like a sine wave, whatever the start | Separation gives y″ + λy = 0 with boundary conditions, a Sturm–Liouville problem.
+M2#maths-u10-19-q3@2: Why can solutions of the heat equation be written as sine series? | The spatial problem is Sturm–Liouville, so its sine eigenfunctions are complete and orthogonal | Sines are the only functions that can be used to describe how temperature changes | The heat equation is linear in time only, so a sine series in space is needed | Sine series converge pointwise for every function, so any start can be expanded | Temperature is always shaped like a single sine wave, whatever the starting profile | Separation gives y″ + λy = 0 with boundary conditions, a Sturm–Liouville problem.
 
 ## Partial Differential Equations (PDEs)
 S: Partial differential equations involve functions of several variables and their partial derivatives. They describe heat, waves, fluids, electromagnetism and quantum mechanics, and they fall into three main types with very different behaviour.
@@ -708,7 +708,7 @@ SRC: Evans LC, Partial Differential Equations (2nd edn, American Mathematical So
 SRC: Strauss WA, Partial Differential Equations: An Introduction (2nd edn, Wiley 2008) | textbook | 2008 | https://www.wiley.com/
 NUM1#maths-u10-20-q1@1: Find B^{2} − 4AC for u_{xx} + 2u_{xy} + u_{yy} = 0. | 0 | 0 |  | 4 − 4 = 0, so the equation is parabolic.
 M1#maths-u10-20-q2@1: Which PDE is elliptic? | u_{xx} + u_{yy} = 0 | u_{t} = u_{xx} | u_{tt} = u_{xx} | u_{t} + u_{x} = 0 | u_{xx} − u_{yy} = 0 | Laplace's equation has B^{2} − 4AC = −4 < 0.
-M2#maths-u10-20-q3@2: Why is the backward heat equation ill-posed? | Tiny changes in data cause huge changes in the solution, breaking continuous dependence | It has no solutions ever | Running time backwards turns it into an elliptic equation | It needs no boundary conditions | It's well-posed | Running diffusion backwards amplifies high frequencies by e^{+kξ^{2}t}.
+M2#maths-u10-20-q3@2: Why is the backward heat equation ill-posed? | Tiny changes in data cause huge changes in the solution, breaking continuous dependence | It has no solutions for any starting data, so it cannot even be set up properly | Running time backwards turns it into an elliptic equation with no time variable | It needs no boundary conditions, so its solution is not determined uniquely | It is well-posed, as reversing time does not change the equation's behaviour | Running diffusion backwards amplifies high frequencies by e^{+kξ^{2}t}.
 
 ## Heat Equation
 S: The heat equation u_{t} = ku_{xx} describes how temperature spreads through a material, and more generally any diffusion process. Its solutions smooth out over time and approach a steady state.
@@ -742,7 +742,7 @@ SRC: Haberman R, Applied Partial Differential Equations (5th edn, Pearson 2013) 
 SRC: Fourier J, Théorie analytique de la chaleur (Firmin Didot 1822) | textbook | 1822 | https://archive.org/
 NUM1#maths-u10-21-q1@1: With u = 3e^{−t} sin x + e^{−4t} sin 2x, find u(π/2, 1) to 4 decimal places. | 1.1036 | 0.0001 |  | sin 2x = 0 at π/2, so u = 3e^{−1} ≈ 1.1036.
 M1#maths-u10-21-q2@1: What is the long-term temperature of a rod with both ends held at 0? | 0 everywhere | The initial average | The initial maximum | It oscillates forever | It grows without limit | Each sine mode decays exponentially, so with ends held at 0 the whole rod tends to 0.
-M3#maths-u10-21-q3@2: A rod has insulated ends. What does its temperature approach? | The average of the initial temperature | Zero everywhere | The initial maximum | A linear profile | It never settles | With u_{x} = 0 at the ends, the constant (n = 0) cosine mode survives: the mean.
+M3#maths-u10-21-q3@2: A rod has insulated ends. What does its temperature approach? | The average of the initial temperature | Zero everywhere along the rod | The initial maximum temperature | A linear profile between the ends | It never settles to a steady state | With u_{x} = 0 at the ends, the constant (n = 0) cosine mode survives: the mean.
 
 ## Wave Equation
 S: The wave equation u_{tt} = c^{2}u_{xx} describes vibrating strings, sound, light and water waves. Unlike heat, waves travel at a finite speed and keep their shape, and on a finite string they form standing waves with musical harmonics.
@@ -776,7 +776,7 @@ SRC: Strauss WA, Partial Differential Equations: An Introduction (2nd edn, Wiley
 SRC: Haberman R, Applied Partial Differential Equations (5th edn, Pearson 2013) | textbook | 2013 | https://www.pearson.com/
 NUM1#maths-u10-22-q1@1: Find the fundamental frequency, in Hz, of a 0.5 m string with wave speed 330 m/s. | 330 | 0 | Hz | c/(2L) = 330/1 = 330 Hz.
 M1#maths-u10-22-q2@1: Which function solves u_{tt} = 4u_{xx}? | sin(x − 2t) | sin(x − 4t) | e^{−4t} sin x | sin x + t | sin(2x − t) | Waves move at speed c = 2, so any F(x − 2t) works.
-M2#maths-u10-22-q3@2: How does wave behaviour differ from heat diffusion? | Waves travel at finite speed and keep sharp features | Waves smooth out faster | Both have infinite speed | Heat oscillates and waves don't | They behave the same | Hyperbolic equations propagate shapes; parabolic ones diffuse them.
+M2#maths-u10-22-q3@2: How does wave behaviour differ from heat diffusion? | Waves travel at finite speed and keep sharp features | Waves smooth out sharp features faster than heat does | Both travel at infinite speed and smooth out features | Heat oscillates back and forth, but waves don't | They behave the same, as both equations are linear | Hyperbolic equations propagate shapes; parabolic ones diffuse them.
 
 ## Laplace Equation
 S: Laplace's equation ∇^{2}u = 0 describes steady states: equilibrium temperature, electrostatic potential in empty space, ideal fluid flow. Its solutions (harmonic functions) are as smooth as possible and determined by their boundary values.
@@ -811,7 +811,7 @@ SRC: Evans LC, Partial Differential Equations (2nd edn, American Mathematical So
 SRC: Farlow SJ, Partial Differential Equations for Scientists and Engineers (Dover 1993) | textbook | 1993 | https://store.doverpublications.com/
 NUM1#maths-u10-23-q1@1: Find u at the centre of the square, sinh(π/2)/sinh π, to 3 decimal places. | 0.199 | 0.001 |  | sinh(π/2) ≈ 2.3013 and sinh π ≈ 11.5487, ratio ≈ 0.199.
 M1#maths-u10-23-q2@1: A harmonic function on a disc has boundary values averaging 20. What is its value at the centre? | 20 | 0 | 40 | 10 | It can't be determined | The mean value property: the centre equals the average over the boundary circle.
-M2#maths-u10-23-q3@2: Why is the solution of the Dirichlet problem for Laplace's equation unique? | The difference of two solutions is harmonic with zero boundary values, so it's zero | Laplace's equation is nonlinear | Boundaries are always circles | It isn't unique | Harmonic functions are constant | By the maximum principle, a harmonic function zero on the boundary is zero inside.
+M2#maths-u10-23-q3@2: Why is the solution of the Dirichlet problem for Laplace's equation unique? | The difference of two solutions is harmonic with zero boundary values, so it's zero | Laplace's equation is nonlinear, so only one solution can satisfy the boundary | The boundaries are always circles, and on a circle the solution is fixed | It isn't unique: any constant can be added to a solution of the Dirichlet problem | Harmonic functions are always constant, so there is only one possible solution | By the maximum principle, a harmonic function zero on the boundary is zero inside.
 
 ## Poisson Equation
 S: Poisson's equation ∇^{2}u = f adds a source term to Laplace's equation. It gives the electric potential of charges, the gravitational potential of masses and the steady temperature with internal heating.
@@ -846,7 +846,7 @@ SRC: Evans LC, Partial Differential Equations (2nd edn, American Mathematical So
 SRC: Griffiths DJ, Introduction to Electrodynamics (5th edn, Cambridge University Press 2023) | textbook | 2023 | https://www.cambridge.org/
 NUM1#maths-u10-24-q1@1: Using u = (r^{2} − 1)/4, find u at the centre of the disc. | -0.25 | 0.0001 |  | r = 0 gives −¼.
 M1#maths-u10-24-q2@1: Which source makes ∇^{2}φ = −ρ/ε₀ the right model? | A charge density ρ | A mass density in gravity | A heat flux | A fluid velocity | A magnetic field | It's Gauss's law for electrostatics in potential form.
-M2#maths-u10-24-q3@2: Why must ∫f equal the boundary flux for the Neumann problem ∇^{2}u = f? | The divergence theorem gives ∫∇^{2}u = ∮ ∂u/∂n | Neumann problems have no solutions | f must be zero | The boundary must be circular | It isn't required | Integrating the equation over the region turns the left side into the boundary flux.
+M2#maths-u10-24-q3@2: Why must ∫f equal the boundary flux for the Neumann problem ∇^{2}u = f? | The divergence theorem gives ∫∇^{2}u = ∮ ∂u/∂n | Neumann problems never have any solutions at all | The source term f must be zero everywhere | The boundary of the region must be circular | It isn't required for a Neumann problem | Integrating the equation over the region turns the left side into the boundary flux.
 
 ## Diffusion Equations
 S: Diffusion equations describe how substances spread from high to low concentration: perfume in a room, oxygen in tissue, pollutants in groundwater. They link microscopic random motion to smooth, predictable spreading.
@@ -880,7 +880,7 @@ SRC: Crank J, The Mathematics of Diffusion (2nd edn, Oxford University Press 197
 SRC: Berg HC, Random Walks in Biology (expanded edn, Princeton University Press 1993) | textbook | 1993 | https://press.princeton.edu/
 NUM1#maths-u10-25-q1@1: With D = 10^{−9} m^{2}/s, find the root-mean-square 1D displacement √(2Dt) after 100 s, in millimetres to 3 decimal places. | 0.447 | 0.001 | mm | √(2 × 10^{−9} × 100) = √(2 × 10^{−7}) ≈ 4.47 × 10^{−4} m = 0.447 mm.
 M1#maths-u10-25-q2@1: Which equation describes diffusion? | ∂c/∂t = D∇^{2}c | ∂^{2}c/∂t^{2} = D∇^{2}c | ∇^{2}c = 0 | ∂c/∂t + D∂c/∂x = 0 | ∂c/∂t = Dc | Fick's law plus conservation gives the diffusion (heat) equation.
-M2#maths-u10-25-q3@2: Why do large animals need circulatory systems rather than diffusion alone? | Diffusion time grows with distance squared, far too slow over centimetres | Diffusion stops in large bodies | Oxygen molecules are too large to move by random motion | Large animals have no gradients | They don't need them | Diffusing across centimetres would take hours.
+M2#maths-u10-25-q3@2: Why do large animals need circulatory systems rather than diffusion alone? | Diffusion time grows with distance squared, far too slow over centimetres | Diffusion stops completely inside bodies larger than a few millimetres | Oxygen molecules are too large to move by random motion in tissue | Large animals have no concentration gradients to drive diffusion | They don't need them: diffusion works equally well at any size | Diffusing across centimetres would take hours.
 
 ## Reaction-Diffusion Equations
 S: Reaction–diffusion equations combine local reactions (growth, decay, chemistry) with diffusion. They produce travelling waves, such as the spread of an advantageous gene or an invading species, and Turing's stripes and spots.
@@ -915,7 +915,7 @@ SRC: Murray JD, Mathematical Biology II: Spatial Models and Biomedical Applicati
 SRC: Turing AM, The chemical basis of morphogenesis, Philosophical Transactions of the Royal Society B 237(641), 37 | journal | 1952 | https://doi.org/10.1098/rstb.1952.0012
 NUM1#maths-u10-26-q1@1: An invasion has r = 2 per year and D = 0.5 km^{2}/year. Find the Fisher–KPP speed in km per year. | 2 | 0 | km/yr | 2√(2 × 0.5) = 2.
 M1#maths-u10-26-q2@1: Which term in u_{t} = Du_{xx} + ru(1 − u) represents local growth? | ru(1 − u) | Du_{xx} | u_{t} | D | u(1 − u) only when r = 0 | The logistic reaction term models local population growth.
-M3#maths-u10-26-q3@2: How does Turing's mechanism create patterns? | An inhibitor diffusing faster than an activator destabilises the uniform state at certain wavelengths | Diffusion always smooths patterns away | Random initial noise is frozen in place, with diffusion playing no part | Equal diffusion rates are required | Patterns come from initial conditions only | Short-range activation and long-range inhibition select a characteristic spacing.
+M3#maths-u10-26-q3@2: How does Turing's mechanism create patterns? | An inhibitor diffusing faster than an activator destabilises the uniform state at certain wavelengths | Diffusion always smooths patterns away, so the patterns come from the reactions alone | Random initial noise is frozen in place, with diffusion playing no part in forming patterns | The activator and inhibitor must diffuse at exactly equal rates for patterns to appear | Patterns come only from the initial conditions, which the equations copy unchanged | Short-range activation and long-range inhibition select a characteristic spacing.
 
 ## Transport Equations
 S: Transport equations describe how a quantity is carried and conserved as it moves: traffic along a road, pollutants in a river, particles in a reactor. They come from conservation laws, rate of change plus flux out equals zero.
@@ -948,8 +948,8 @@ SUM: Nonlinear flux creates shocks.
 SRC: Lighthill MJ, Whitham GB, On kinematic waves II: a theory of traffic flow on long crowded roads, Proceedings of the Royal Society A 229(1178), 317 | journal | 1955 | https://doi.org/10.1098/rspa.1955.0089
 SRC: LeVeque RJ, Finite Volume Methods for Hyperbolic Problems (Cambridge University Press 2002) | textbook | 2002 | https://www.cambridge.org/
 NUM1#maths-u10-27-q1@1: With v_{max} = 80 km/h and ρ_{max} = 150 cars/km, find the maximum flow in cars per hour. | 3000 | 0 | cars/h | v_{max}ρ_{max}/4 = 80 × 150/4 = 3,000.
-M1#maths-u10-27-q2@1: What does the conservation law u_{t} + q_{x} = 0 say? | Changes in a region come only from flux through its ends | The quantity is constant everywhere | The flux is zero | The quantity diffuses | Nothing moves | Integrating over [a, b] gives d/dt ∫u = q(a) − q(b).
-M2#maths-u10-27-q3@2: Why do traffic jams form as shocks in the LWR model? | Information from lighter traffic upstream catches up with denser traffic ahead | Drivers brake randomly | The model includes diffusion | Speed increases with density | They don't form | Characteristics move at q′(ρ), which decreases with density, so they converge.
+M1#maths-u10-27-q2@1: What does the conservation law u_{t} + q_{x} = 0 say? | Changes in a region come only from flux through its ends | The quantity is constant everywhere for all time | The flux q is zero everywhere in the region | The quantity spreads out by diffusion only | Nothing moves into or out of any region | Integrating over [a, b] gives d/dt ∫u = q(a) − q(b).
+M2#maths-u10-27-q3@2: Why do traffic jams form as shocks in the LWR model? | Information from lighter traffic upstream catches up with denser traffic ahead | Drivers brake at random, and these random stops build into a queue | The model includes a diffusion term, which piles traffic up in one place | Speed increases with density, so dense traffic catches up with light traffic | They don't form in the LWR model; it only predicts smooth flow | Characteristics move at q′(ρ), which decreases with density, so they converge.
 
 ## Advection Equations
 S: The advection equation u_{t} + cu_{x} = 0 moves a profile along at constant speed c without changing its shape. It's the simplest transport model, and its numerical solution reveals key ideas such as upwinding and the CFL stability condition.
@@ -984,7 +984,7 @@ SRC: LeVeque RJ, Finite Volume Methods for Hyperbolic Problems (Cambridge Univer
 SRC: Courant R, Friedrichs K, Lewy H, Über die partiellen Differenzengleichungen der mathematischen Physik, Mathematische Annalen 100, 32 | journal | 1928 | https://doi.org/10.1007/BF01448839
 NUM1#maths-u10-28-q1@1: With c = 2 and Δx = 0.1, what is the largest time step allowed by the CFL condition? | 0.05 | 0.0001 |  | Δt ≤ Δx/|c| = 0.1/2 = 0.05.
 M1#maths-u10-28-q2@1: In which direction does u_{t} − 4u_{x} = 0 move profiles? | Left, at speed 4 | Right, at speed 4 | Left, at speed ¼ | It doesn't move them | Right, at speed ¼ | The equation is u_{t} + cu_{x} = 0 with c = −4.
-M2#maths-u10-28-q3@2: Why does an upwind scheme smear a sharp step over time? | Its truncation error acts like an added diffusion term | It moves the step too fast | It violates the CFL condition | Exact solutions also smear | It doesn't smear | First-order upwinding introduces numerical diffusion proportional to Δx.
+M2#maths-u10-28-q3@2: Why does an upwind scheme smear a sharp step over time? | Its truncation error acts like an added diffusion term | It moves the step along too fast at each time step | It violates the CFL condition for every step size | The exact solution also smears the step over time | It doesn't smear: upwind schemes are exact for steps | First-order upwinding introduces numerical diffusion proportional to Δx.
 
 ## Fluid Dynamics Equations
 S: The equations of fluid dynamics express conservation of mass, momentum and energy for liquids and gases. Even their simplest consequences, such as Bernoulli's principle and the Reynolds number, explain lift, pipe flow and the onset of turbulence.
@@ -1018,7 +1018,7 @@ SRC: Acheson DJ, Elementary Fluid Dynamics (Oxford University Press 1990) | text
 SRC: Reynolds O, An experimental investigation of the circumstances which determine whether the motion of water shall be direct or sinuous, Philosophical Transactions of the Royal Society 174, 935 | journal | 1883 | https://doi.org/10.1098/rstl.1883.0029
 NUM1#maths-u10-29-q1@1: Water leaves a hole 5 m below the surface of a tank. Using v = √(2gh) with g = 9.8, find v to 2 decimal places. | 9.9 | 0.01 | m/s | √(2 × 9.8 × 5) = √98 ≈ 9.90 m/s.
 M1#maths-u10-29-q2@1: By continuity, what happens to the speed of incompressible flow where a pipe narrows? | It increases | It decreases | It stays the same | It becomes zero | It reverses | A₁v₁ = A₂v₂, so smaller area means higher speed.
-M2#maths-u10-29-q3@2: Why can a small wind-tunnel model predict the flow round a full-size aircraft? | Matching the Reynolds number (and Mach number) makes the flows dynamically similar | Air behaves the same at any size | Models are always accurate | Viscosity is irrelevant | It can't | Dimensionless numbers determine the flow pattern, so equal values give similar flows.
+M2#maths-u10-29-q3@2: Why can a small wind-tunnel model predict the flow round a full-size aircraft? | Matching the Reynolds number (and Mach number) makes the flows dynamically similar | Air behaves in exactly the same way around objects of any size at any speed | Small models are always accurate, as the equations of fluid flow are linear | The viscosity of air is irrelevant, so only the shape of the model matters | It can't: wind-tunnel results never transfer to full-size aircraft | Dimensionless numbers determine the flow pattern, so equal values give similar flows.
 
 ## Navier–Stokes Equations
 S: The Navier–Stokes equations describe the motion of viscous fluids: water, air, blood. They're used in every weather forecast and aircraft design, yet whether smooth solutions always exist in three dimensions is one of the Millennium Prize problems.
@@ -1053,7 +1053,7 @@ SRC: Batchelor GK, An Introduction to Fluid Dynamics (Cambridge University Press
 SRC: Clay Mathematics Institute, Navier–Stokes equation: Millennium Prize problem | guidance | 2000 | https://www.claymath.org/millennium/navier-stokes-equation/
 NUM1#maths-u10-30-q1@1: If a pipe's radius doubles (same pressure gradient and fluid), by what factor does Poiseuille flow increase? | 16 | 0 |  | Q ∝ R^{4}, and 2^{4} = 16.
 M1#maths-u10-30-q2@1: What does the μ∇^{2}v term represent? | Viscous forces | Pressure forces | Gravity | Acceleration | Mass conservation | Viscosity diffuses momentum, smoothing velocity differences.
-M3#maths-u10-30-q3@2: What exactly is the Navier–Stokes Millennium Prize problem? | Prove that smooth solutions exist for all time in 3D, or show they can break down | Solve the equations in closed form | Compute turbulence exactly | Prove the equations are linear | Find a closed-form formula solving the equations in every case | The question is global existence and smoothness of 3D solutions.
+M3#maths-u10-30-q3@2: What exactly is the Navier–Stokes Millennium Prize problem? | Prove that smooth solutions exist for all time in 3D, or show they can break down | Solve the Navier–Stokes equations in closed form for every possible flow | Compute turbulent flows exactly using a computer, with no approximations | Prove that the Navier–Stokes equations are linear in the velocity field | Show that solutions exist in 2D, which has never been proved | The question is global existence and smoothness of 3D solutions.
 
 ## Maxwell's Equations
 S: Maxwell's four equations unify electricity, magnetism and light. They show that changing electric and magnetic fields sustain each other as waves travelling at the speed of light, which is the basis of radio, optics and electrical engineering.
@@ -1088,7 +1088,7 @@ SRC: Griffiths DJ, Introduction to Electrodynamics (5th edn, Cambridge Universit
 SRC: Maxwell JC, A dynamical theory of the electromagnetic field, Philosophical Transactions of the Royal Society 155, 459 | journal | 1865 | https://doi.org/10.1098/rstl.1865.0008
 NUM1#maths-u10-31-q1@1: Give c in units of 10^{8} m/s, to 3 decimal places. | 2.998 | 0.001 | 10^{8} m/s | c ≈ 2.998 × 10^{8} m/s.
 M1#maths-u10-31-q2@1: Which law explains how a generator produces voltage? | Faraday's law | Gauss's law | ∇ · B = 0 | Coulomb's law alone | Ohm's law alone | A changing magnetic flux induces a circulating electric field.
-M2#maths-u10-31-q3@2: Why was Maxwell's displacement current essential? | It made the equations consistent with charge conservation and predicted electromagnetic waves | It removed the need for Faraday's law | It explained magnetism in iron, which the other laws couldn't | It's only a historical curiosity | It made the equations nonlinear | Without it, ∇ · (∇ × B) = 0 would contradict changing charge densities.
+M2#maths-u10-31-q3@2: Why was Maxwell's displacement current essential? | It made the equations consistent with charge conservation and predicted electromagnetic waves | It removed the need for Faraday's law by replacing it with a new current term | It explained magnetism in iron, which the other laws of electromagnetism couldn't | It is only a historical curiosity with no effect on the modern form of the equations | It made the equations nonlinear, which allowed them to describe light | Without it, ∇ · (∇ × B) = 0 would contradict changing charge densities.
 
 ## Schrödinger Equation
 S: The Schrödinger equation governs how quantum states evolve. Its wave function gives probabilities, and solving it for simple systems explains the discrete energy levels of atoms and the behaviour of particles in boxes and wells.
@@ -1160,8 +1160,8 @@ SRC: Iserles A, A First Course in the Numerical Analysis of Differential Equatio
 SRC: Burden RL, Faires JD, Burden AM, Numerical Analysis (10th edn, Cengage 2016) | textbook | 2016 | https://www.cengage.co.uk/
 NUM1#maths-u10-33-q1@1: One Euler step of size 0.1 for y′ = 2y from y(0) = 1 gives what value? | 1.2 | 0.0001 |  | y₁ = 1 + 0.1 × 2 × 1 = 1.2.
 M1#maths-u10-33-q2@1: Halving the step size in RK4 reduces the global error by roughly what factor? | 16 | 2 | 4 | 8 | 32 | RK4 is fourth order, so halving h multiplies the error by (½)^{4} = 1/16.
-M2#maths-u10-33-q3@2: Why does an explicit method struggle with a stiff equation? | Stability forces tiny steps set by the fastest decaying component | Stiff equations have no solutions | Explicit methods can't handle systems | The solution oscillates wildly | It doesn't struggle | Fast-decaying modes impose a step limit long after they've vanished.
-M2#maths-u10-33-q4@2: Why does RK4 beat Euler's method at the same step size? | It samples the slope four times per step, giving fourth-order rather than first-order accuracy | It uses a smaller step automatically | Euler's method is exact | RK4 ignores the slope field | They're equally accurate | RK4's global error is O(h^{4}) compared with Euler's O(h).
+M2#maths-u10-33-q3@2: Why does an explicit method struggle with a stiff equation? | Stability forces tiny steps set by the fastest decaying component | Stiff equations have no solutions that a method can approximate | Explicit methods can't handle systems of more than one equation | The exact solution oscillates wildly, so no method can follow it | It doesn't struggle: explicit methods are best for stiff problems | Fast-decaying modes impose a step limit long after they've vanished.
+M2#maths-u10-33-q4@2: Why does RK4 beat Euler's method at the same step size? | It samples the slope four times per step, giving fourth-order rather than first-order accuracy | It automatically uses a step a quarter of the size, so it takes four times as many steps | Euler's method is exact for linear equations, so RK4 only wins for nonlinear ones | RK4 ignores the slope field and fits a fourth-degree polynomial to the data | They are equally accurate at the same step size, but RK4 is more stable | RK4's global error is O(h^{4}) compared with Euler's O(h).
 
 ## Numerical Solutions of PDEs
 S: Numerical methods for PDEs replace continuous space and time with grids, meshes or basis functions, turning the equation into a large system of algebraic equations. Stability, consistency and convergence decide whether the computed answer can be trusted.
@@ -1196,7 +1196,7 @@ SRC: Morton KW, Mayers DF, Numerical Solution of Partial Differential Equations 
 SRC: LeVeque RJ, Finite Difference Methods for Ordinary and Partial Differential Equations (SIAM 2007) | textbook | 2007 | https://epubs.siam.org/
 NUM1#maths-u10-34-q1@1: With k = 2 and Δx = 0.2, what is the largest stable Δt for the explicit heat scheme? | 0.01 | 0.0001 |  | Δt ≤ Δx^{2}/(2k) = 0.04/4 = 0.01.
 M1#maths-u10-34-q2@1: Which method suits a complicated 3D engine part best? | Finite elements on an unstructured mesh | Finite differences on a square grid | A Fourier spectral method | Euler's method alone | Separation of variables | Unstructured element meshes fit irregular geometry and can be refined where needed.
-M2#maths-u10-34-q3@2: What does the Lax equivalence theorem say? | For consistent schemes on well-posed linear problems, stability ⇔ convergence | All schemes converge | Stability is irrelevant | Implicit schemes are always wrong | Consistency implies stability | It's the basic guarantee linking stability to convergence.
+M2#maths-u10-34-q3@2: What does the Lax equivalence theorem say? | For consistent schemes on well-posed linear problems, stability ⇔ convergence | All consistent schemes converge, whether or not they are stable | Stability is irrelevant to convergence for linear problems | Implicit schemes are never convergent for linear problems | Consistency on its own implies that a scheme is stable | It's the basic guarantee linking stability to convergence.
 
 ## Finite Difference Methods
 S: Finite difference methods approximate derivatives by differences of function values at nearby grid points. They're the simplest way to discretise differential equations and to estimate derivatives from data.
@@ -1230,7 +1230,7 @@ SRC: LeVeque RJ, Finite Difference Methods for Ordinary and Partial Differential
 SRC: Burden RL, Faires JD, Burden AM, Numerical Analysis (10th edn, Cengage 2016) | textbook | 2016 | https://www.cengage.co.uk/
 NUM1#maths-u10-35-q1@1: Use the second difference with h = 0.1 to approximate f″(1) for f = x^{3}. | 6 | 0.0001 |  | (1.331 − 2 + 0.729)/0.01 = 6, exact because the error depends on the fourth derivative.
 M1#maths-u10-35-q2@1: Which formula approximates f′(x) with second-order accuracy? | (f(x + h) − f(x − h))/(2h) | (f(x + h) − f(x))/h | (f(x) − f(x − h))/h | f(x + h)/h | (f(x + 2h) − f(x))/h | Odd error terms cancel in the central difference.
-M2#maths-u10-35-q3@2: Why does making h tiny eventually increase the error of a difference formula? | Subtracting nearly equal values magnifies rounding error | Taylor series stop working | Derivatives become infinite | The formula changes order | It doesn't | Truncation error falls with h but rounding error grows like ε/h.
+M2#maths-u10-35-q3@2: Why does making h tiny eventually increase the error of a difference formula? | Subtracting nearly equal values magnifies rounding error | The Taylor series stops working for very small h | The derivative becomes infinite as h gets smaller | The formula changes its order of accuracy | It doesn't: the error always falls as h falls | Truncation error falls with h but rounding error grows like ε/h.
 
 ## Finite Element Methods
 S: The finite element method splits a domain into small elements and approximates the solution by simple functions on each. Based on the weak form of the equation, it handles complex shapes and is the workhorse of structural engineering and many physics simulations.
@@ -1264,8 +1264,8 @@ SUM: It fits complex geometry.
 SRC: Strang G, Fix G, An Analysis of the Finite Element Method (2nd edn, Wellesley-Cambridge Press 2008) | textbook | 2008 | https://math.mit.edu/~gs/
 SRC: Johnson C, Numerical Solution of Partial Differential Equations by the Finite Element Method (Dover 2009) | textbook | 2009 | https://store.doverpublications.com/
 NUM1#maths-u10-36-q1@1: In the two-element example, find the nodal value u₁. | 0.125 | 0.0001 |  | 4u₁ = 0.5 gives u₁ = 0.125.
-M1#maths-u10-36-q2@1: Why is the finite element method popular in structural engineering? | Element meshes fit complex shapes and refine where stresses are high | It needs no linear algebra | It only works on rectangles | It's exact for every problem | It avoids boundary conditions | Flexible meshes and solid theory suit real geometries.
-M2#maths-u10-36-q3@2: What is the Galerkin method? | Choosing the approximate solution so the residual is orthogonal to the same basis functions | Guessing the solution at random | Using finite differences on a grid | Solving the strong form exactly | Ignoring the boundary | Test and trial functions come from the same space.
+M1#maths-u10-36-q2@1: Why is the finite element method popular in structural engineering? | Element meshes fit complex shapes and refine where stresses are high | It needs no linear algebra, so it is fast to run on any computer | It only works on rectangular domains, which most structures are | It is exact for every problem, so no checking of results is needed | It avoids the need for any boundary conditions on the structure | Flexible meshes and solid theory suit real geometries.
+M2#maths-u10-36-q3@2: What is the Galerkin method? | Choosing the approximate solution so the residual is orthogonal to the same basis functions | Guessing the approximate solution at random and keeping the best of many guesses | Using finite differences on a regular grid to approximate every derivative | Solving the strong form of the equation exactly at every point of the domain | Ignoring the boundary conditions and solving only in the interior | Test and trial functions come from the same space.
 
 ## Finite Volume Methods
 S: Finite volume methods divide a domain into cells and track the average of a conserved quantity in each, updating it by the fluxes through cell faces. They conserve mass, momentum and energy exactly, so they dominate computational fluid dynamics.
@@ -1298,7 +1298,7 @@ SUM: They conserve exactly and handle shocks.
 SRC: Versteeg HK, Malalasekera W, An Introduction to Computational Fluid Dynamics: The Finite Volume Method (2nd edn, Pearson 2007) | textbook | 2007 | https://www.pearson.com/
 SRC: LeVeque RJ, Finite Volume Methods for Hyperbolic Problems (Cambridge University Press 2002) | textbook | 2002 | https://www.cambridge.org/
 NUM1#maths-u10-37-q1@1: A cell average is 5, Δt/Δx = 0.2, F_{i−½} = 4 and F_{i+½} = 2. Find the new average. | 5.4 | 0.0001 |  | 5 − 0.2 × (2 − 4) = 5 + 0.4 = 5.4.
-M1#maths-u10-37-q2@1: Which field relies most heavily on finite volume methods? | Computational fluid dynamics | Number theory | Graph colouring | Cryptography | Combinatorics | Conservation of mass, momentum and energy makes them natural for fluids.
+M1#maths-u10-37-q2@1: Which field relies most heavily on finite volume methods? | Computational fluid dynamics | Analytic number theory | Graph colouring problems | Public-key cryptography | Enumerative combinatorics | Conservation of mass, momentum and energy makes them natural for fluids.
 M2#maths-u10-37-q3@2: Why must schemes for shock problems be conservative? | Otherwise shocks travel at the wrong speed | Shocks don't exist numerically | Conservative schemes are always faster | Non-conservative schemes are unstable for smooth flows | It doesn't matter | The Lax–Wendroff theorem: convergent conservative schemes give correct weak solutions.
 
 ## Spectral Methods
@@ -1334,7 +1334,7 @@ SRC: Trefethen LN, Spectral Methods in MATLAB (SIAM 2000) | textbook | 2000 | ht
 SRC: Boyd JP, Chebyshev and Fourier Spectral Methods (2nd edn, Dover 2001) | textbook | 2001 | https://store.doverpublications.com/
 NUM1#maths-u10-38-q1@1: Find the Chebyshev point x₁ = cos(π/4) for N = 4, to 4 decimal places. | 0.7071 | 0.0001 |  | cos(π/4) = √2/2 ≈ 0.7071.
 M1#maths-u10-38-q2@1: For a very smooth periodic solution, which method usually converges fastest as N grows? | A Fourier spectral method | A first-order finite difference scheme | Euler's method | A finite volume upwind scheme | Linear finite elements | Spectral methods converge exponentially for smooth periodic functions.
-M2#maths-u10-38-q3@2: What limits spectral methods for problems with shocks? | Gibbs oscillations near discontinuities slow convergence | They can't represent smooth functions | They need unstructured meshes | They don't use the FFT | Nothing limits them | Global smooth bases struggle to represent jumps.
+M2#maths-u10-38-q3@2: What limits spectral methods for problems with shocks? | Gibbs oscillations near discontinuities slow convergence | They can't represent smooth functions accurately | They need unstructured meshes around the shock | They don't make use of the fast Fourier transform | Nothing limits them; they handle shocks perfectly | Global smooth bases struggle to represent jumps.
 
 ## Dynamical Systems
 S: Dynamical systems theory studies how states evolve under fixed rules, whether continuous flows from ODEs or discrete maps iterated step by step. It focuses on long-term behaviour: fixed points, cycles, attractors and chaos.
@@ -1368,7 +1368,7 @@ SRC: Strogatz SH, Nonlinear Dynamics and Chaos (2nd edn, CRC Press 2015) | textb
 SRC: May RM, Simple mathematical models with very complicated dynamics, Nature 261, 459 | journal | 1976 | https://doi.org/10.1038/261459a0
 NUM1#maths-u10-39-q1@1: Find the non-zero fixed point of the logistic map with r = 3.2, to 4 decimal places. | 0.6875 | 0.0001 |  | 1 − 1/3.2 = 0.6875.
 M1#maths-u10-39-q2@1: When is a fixed point x* of a map stable? | When |f′(x*)| < 1 | When f′(x*) < 0 | When f(x*) = 0 | When |f′(x*)| > 1 | Always | Small perturbations are multiplied by f′(x*) each step.
-M2#maths-u10-39-q3@2: Why can't trajectories of an autonomous flow cross in phase space? | Uniqueness of solutions means each point has one future | Flows always move in straight lines | Phase space is one-dimensional | Crossing would require a map | They can | Two trajectories through the same point would violate uniqueness.
+M2#maths-u10-39-q3@2: Why can't trajectories of an autonomous flow cross in phase space? | Uniqueness of solutions means each point has one future | Flows always move along straight lines in phase space | Phase space is always one-dimensional for these flows | Crossing would require a discrete map, not a flow | They can cross, as long as the flow is nonlinear | Two trajectories through the same point would violate uniqueness.
 
 ## Stability Analysis
 S: Stability analysis asks whether a system returns to equilibrium after a small disturbance. Linearisation and eigenvalues answer it locally, and Lyapunov functions can prove stability without solving anything.
@@ -1402,7 +1402,7 @@ SRC: Khalil HK, Nonlinear Systems (3rd edn, Prentice Hall 2002) | textbook | 200
 SRC: Strogatz SH, Nonlinear Dynamics and Chaos (2nd edn, CRC Press 2015) | textbook | 2015 | https://www.routledge.com/
 NUM1#maths-u10-40-q1@1: For the Jacobian [[0, 1], [−1, −1]], find the real part of the eigenvalues. | -0.5 | 0.0001 |  | λ = (−1 ± i√3)/2, so the real part is −0.5.
 M1#maths-u10-40-q2@1: Eigenvalues at an equilibrium are −2 and 3. What is it? | An unstable saddle | A stable node | A stable spiral | A centre | An unstable spiral | One positive eigenvalue makes it unstable; opposite signs give a saddle.
-M3#maths-u10-40-q3@2: The linearisation at an equilibrium has eigenvalues ±i. What can you conclude about the nonlinear system? | Nothing definite: it could be a centre or a slow spiral either way | It's certainly a centre | It's certainly stable | It's certainly unstable | It's a saddle | Purely imaginary eigenvalues are non-hyperbolic, so nonlinear terms decide.
+M3#maths-u10-40-q3@2: The linearisation at an equilibrium has eigenvalues ±i. What can you conclude about the nonlinear system? | Nothing definite: it could be a centre or a slow spiral either way | It is certainly a centre, because the eigenvalues are purely imaginary | It is certainly stable, because the real parts of the eigenvalues are zero | It is certainly unstable, because the eigenvalues are complex | It is a saddle, because the eigenvalues have opposite signs | Purely imaginary eigenvalues are non-hyperbolic, so nonlinear terms decide.
 
 ## Bifurcation Theory
 S: Bifurcation theory studies how the qualitative behaviour of a system changes as a parameter varies: equilibria appearing, disappearing or swapping stability, and oscillations being born. It explains tipping points in climate, ecology and engineering.
@@ -1436,7 +1436,7 @@ SRC: Kuznetsov YA, Elements of Applied Bifurcation Theory (3rd edn, Springer 200
 SRC: Strogatz SH, Nonlinear Dynamics and Chaos (2nd edn, CRC Press 2015) | textbook | 2015 | https://www.routledge.com/
 NUM1#maths-u10-41-q1@1: For x′ = r + x^{2} with r = −4, find the stable equilibrium. | -2 | 0 |  | Equilibria ±2; f′(x) = 2x is negative at −2.
 M1#maths-u10-41-q2@1: Which normal form shows a pitchfork bifurcation? | x′ = rx − x^{3} | x′ = r + x^{2} | x′ = rx − x^{2} | x′ = r − x | x′ = x^{2} | Symmetric under x → −x, one equilibrium splits into three as r passes 0.
-M2#maths-u10-41-q3@2: Why do saddle-node bifurcations make tipping points dangerous? | Past the critical value the equilibrium vanishes, causing an abrupt jump that may not reverse | They're always reversible | They slow everything down | They create stable cycles only | Equilibria multiply without limit, making the system unpredictable | Hysteresis means undoing the change needn't restore the old state.
+M2#maths-u10-41-q3@2: Why do saddle-node bifurcations make tipping points dangerous? | Past the critical value the equilibrium vanishes, causing an abrupt jump that may not reverse | They are always reversible, so the system returns as soon as the parameter is reduced | They slow everything down near the critical value, but the equilibrium never disappears | They create stable cycles only, so the system oscillates instead of tipping over | Equilibria multiply without limit, making the system's behaviour unpredictable | Hysteresis means undoing the change needn't restore the old state.
 
 ## Chaos Theory
 S: Chaos is deterministic behaviour that's unpredictable in practice because tiny differences in starting conditions grow exponentially. Weather, dripping taps and population cycles can all be chaotic, and Lorenz's 1963 model made the idea famous.
@@ -1470,7 +1470,7 @@ SRC: Lorenz EN, Deterministic nonperiodic flow, Journal of the Atmospheric Scien
 SRC: Feigenbaum MJ, Quantitative universality for a class of nonlinear transformations, Journal of Statistical Physics 19, 25 | journal | 1978 | https://doi.org/10.1007/BF01020332
 NUM1#maths-u10-42-q1@1: An error of 10^{−3} doubles every hour. After how many hours does it exceed 1 (to the nearest whole hour)? | 10 | 0 | hours | 2^{10} = 1,024 > 1,000, so about 10 hours.
 M1#maths-u10-42-q2@1: What is the minimum dimension for chaos in an autonomous continuous flow? | 3 | 1 | 2 | 4 | 10 | The Poincaré–Bendixson theorem rules out chaos in planar flows.
-M3#maths-u10-42-q3@2: Improving initial measurements by a factor of 1,000 extends a chaotic forecast how much? | By a fixed, modest amount (log of 1,000 over the growth rate) | By a factor of 1,000 | Indefinitely | Not at all | By a factor of 3 | Separation grows like e^{λt}, so the horizon grows like (ln 1,000)/λ.
+M3#maths-u10-42-q3@2: Improving initial measurements by a factor of 1,000 extends a chaotic forecast how much? | By a fixed, modest amount (log of 1,000 over the growth rate) | By a factor of 1,000, in proportion to the improvement | Indefinitely, as the forecast becomes exact | Not at all, as chaos makes measurements useless | By a factor of 3, the number of zeros in 1,000 | Separation grows like e^{λt}, so the horizon grows like (ln 1,000)/λ.
 
 ## Solitons
 S: A soliton is a solitary wave that keeps its shape while travelling and survives collisions with other solitons. First seen by John Scott Russell on a canal in 1834, solitons arise in shallow water, optical fibres and many integrable equations.
@@ -1538,7 +1538,7 @@ SRC: Smith H, An Introduction to Delay Differential Equations with Applications 
 SRC: Mackey MC, Glass L, Oscillation and chaos in physiological control systems, Science 197(4300), 287 | journal | 1977 | https://doi.org/10.1126/science.267326
 NUM1#maths-u10-44-q1@1: In the example, find x(2). | -0.5 | 0.0001 |  | x(2) = −(2 × 2 − 2^{2}/2) + 1.5 = −2 + 1.5 = −0.5.
 M1#maths-u10-44-q2@1: Why are DDEs called infinite-dimensional? | Their state is a whole function over the delay interval | They have infinitely many variables written out | They never have solutions | They involve infinite delays | They aren't | Predicting the future needs the entire recent history, a function.
-M2#maths-u10-44-q3@2: For N′ = rN(1 − N(t − τ)/K), what happens as the delay τ increases past π/(2r)? | The equilibrium K loses stability and oscillations appear | Growth stops | The population becomes negative | Nothing changes | The equation becomes linear | The delayed logistic undergoes a Hopf bifurcation at rτ = π/2.
+M2#maths-u10-44-q3@2: For N′ = rN(1 − N(t − τ)/K), what happens as the delay τ increases past π/(2r)? | The equilibrium K loses stability and oscillations appear | Growth stops completely and the population stays fixed | The population becomes negative and dies out | Nothing changes: the equilibrium K stays stable | The equation becomes linear in N | The delayed logistic undergoes a Hopf bifurcation at rτ = π/2.
 
 ## Stochastic Differential Equations
 S: Stochastic differential equations add random noise to differential equations, modelling share prices, particles jostled by molecules and populations with random environments. They need a new calculus, Itô's, because Brownian paths are too rough for ordinary derivatives.
@@ -1572,7 +1572,7 @@ SUM: Itô calculus handles rough paths.
 SRC: Øksendal B, Stochastic Differential Equations (6th edn, Springer 2003) | textbook | 2003 | https://link.springer.com/
 SRC: Higham DJ, An algorithmic introduction to numerical simulation of stochastic differential equations, SIAM Review 43(3), 525 | journal | 2001 | https://doi.org/10.1137/S0036144500378302
 NUM1#maths-u10-45-q1@1: Using the example, find E(S₁) to 2 decimal places. | 108.33 | 0.01 |  | 100e^{0.08} ≈ 108.33.
-M1#maths-u10-45-q2@1: Which is the Euler–Maruyama step for dX = a dt + b dW? | X + aΔt + b√Δt Z with Z ~ N(0, 1) | X + aΔt + bΔt Z | X + aΔt only | X + b Z only | X × e^{aΔt} | Brownian increments over Δt have standard deviation √Δt.
+M1#maths-u10-45-q2@1: Which is the Euler–Maruyama step for dX = a dt + b dW? | X + aΔt + b√Δt Z with Z ~ N(0, 1) | X + aΔt + bΔt Z with Z ~ N(0, 1) | X + a√Δt + bΔt Z with Z ~ N(0, 1) | X + aΔt + b Z with Z ~ N(0, Δt^{2}) | X × e^{aΔt} + b Z with Z ~ U(0, 1) | Brownian increments over Δt have standard deviation √Δt.
 M3#maths-u10-45-q3@2: Why does Itô's lemma include the term ½f″b^{2}? | Brownian increments satisfy (dW)^{2} = dt, so second-order terms don't vanish | It's a rounding correction | Ordinary calculus always has it | Because b is constant | It corrects rounding errors in numerical simulations of noise | Quadratic variation makes the second-order Taylor term first order in dt.
 
 ## Fractional Differential Equations
@@ -1606,6 +1606,6 @@ SUM: Their decay is slower than exponential.
 SRC: Podlubny I, Fractional Differential Equations (Academic Press 1999) | textbook | 1999 | https://www.sciencedirect.com/
 SRC: Metzler R, Klafter J, The random walk's guide to anomalous diffusion: a fractional dynamics approach, Physics Reports 339(1), 1 | journal | 2000 | https://doi.org/10.1016/S0370-1573(00)00070-3
 NUM1#maths-u10-46-q1@1: For subdiffusion with MSD ∝ t^{0.5}, by what factor does MSD increase when time is quadrupled? | 2 | 0 |  | 4^{0.5} = 2 (normal diffusion would give 4).
-M1#maths-u10-46-q2@1: Which function solves fractional relaxation D^{α}y = −λy? | A Mittag-Leffler function | A pure exponential | A sine wave | A polynomial | A logarithm | y = y₀E_{α}(−λt^{α}), which is exponential only when α = 1.
-M2#maths-u10-46-q3@2: Why are fractional equations expensive to solve numerically? | Each step depends on the entire past history | They have no solutions | They need complex numbers | They're always stiff | They aren't expensive | Non-local operators couple every time step to all earlier ones.
+M1#maths-u10-46-q2@1: Which function solves fractional relaxation D^{α}y = −λy? | A Mittag-Leffler function | A pure exponential decay | A sine or cosine wave | A polynomial in t | A logarithmic function | y = y₀E_{α}(−λt^{α}), which is exponential only when α = 1.
+M2#maths-u10-46-q3@2: Why are fractional equations expensive to solve numerically? | Each step depends on the entire past history | They have no solutions to approximate | They always need complex arithmetic | They are always stiff for any order α | They aren't expensive to solve at all | Non-local operators couple every time step to all earlier ones.
 `;

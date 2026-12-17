@@ -2,6 +2,7 @@
 // progress, notes, flashcards and bookmarks depend on them. To rename a lesson, change its title here and
 // in the syllabus. New lessons are added by npm run qa. To remove a lesson, move its id to RETIRED:
 // retired ids are reserved forever and never given to another lesson.
+// retired ids: { "u07-31": { title, retired: "YYYY-MM-DD", reason } }
 export const IDS = {
   "u01-01": "Arithmetic",
   "u01-02": "Order of Operations",
@@ -31,6 +32,7 @@ export const IDS = {
   "u01-26": "Number Patterns",
   "u01-27": "Number Bases",
   "u01-28": "Binary Arithmetic",
+  "u01-29": "Percentage Change and Reverse Percentages",
   "u02-01": "Elementary Number Theory",
   "u02-02": "Modular Arithmetic",
   "u02-03": "Congruences",
@@ -1079,7 +1081,5 @@ export const IDS = {
   "u29-26": "Reading Tables",
   "u29-27": "Risk and Probability",
   "u29-28": "Estimation and Mental Maths",
-  "u01-29": "Percentage Change and Reverse Percentages"
 };
-// retired ids: { "u07-31": { title, retired: "YYYY-MM-DD", reason } }
 export const RETIRED = {};

@@ -125,7 +125,7 @@ SUM: Congruences explain divisibility tests.
 SRC: Niven I, Zuckerman HS, Montgomery HL, An Introduction to the Theory of Numbers (5th edn, Wiley 1991) | textbook | 1991 | https://www.wiley.com/
 SRC: Burton DM, Elementary Number Theory (7th edn, McGraw-Hill 2011) | textbook | 2011 | https://www.mheducation.com/
 NUM1#maths-u02-03-q1@1: Find the inverse of 7 modulo 26 (between 0 and 25). | 15 | 0 |  | 7 × 15 = 105 = 4 × 26 + 1, so 7 × 15 ≡ 1 (mod 26).
-M1#maths-u02-03-q2@1: Is 918,082 divisible by 11? | Yes: the alternating digit sum is 0 | No: the digit sum is 28 | Yes: it ends in 2 | No: it's even | It can't be decided | 2 − 8 + 0 − 8 + 1 − 9 = −22, a multiple of 11 (918,082 = 11 × 83,462).
+M1#maths-u02-03-q2@1: Is 918,082 divisible by 11? | Yes: the alternating digit sum is 0 | No: the ordinary digit sum is 28 | Yes: it ends in the even digit 2 | No: it is even, so 11 cannot divide it | It cannot be decided without dividing | 2 − 8 + 0 − 8 + 1 − 9 = −22, a multiple of 11 (918,082 = 11 × 83,462).
 M3#maths-u02-03-q3@2: How many solutions does 6x ≡ 9 (mod 15) have modulo 15? | 3 | 1 | 0 | 6 | 15 | gcd(6, 15) = 3 divides 9, so there are 3 solutions: x ≡ 4, 9, 14.
 NUM1#maths-u02-03-q4@1: Using congruences mod 7, what is 17 × 20 reduced mod 7? | 4 | 0 |  | 17 ≡ 3 and 20 ≡ 6, so the product ≡ 18 ≡ 4 (mod 7), the same as 340 mod 7.
 Q: When does the linear congruence ax ≡ b (mod n) have solutions? | Exactly when gcd(a, n) divides b.
@@ -173,7 +173,7 @@ SRC: Euclid, Elements, Book VII, propositions 1 and 2 (c. 300 BCE), ed. Joyce DE
 SRC: Knuth DE, The Art of Computer Programming, vol 2: Seminumerical Algorithms (3rd edn, Addison-Wesley 1997) | textbook | 1997 | https://www-cs-faculty.stanford.edu/~knuth/taocp.html
 NUM1#maths-u02-04-q1@1: Find gcd(1071, 462). | 21 | 0 |  | 1071 = 2 × 462 + 147; 462 = 3 × 147 + 21; 147 = 7 × 21, so the gcd is 21.
 M1#maths-u02-04-q2@1: Which step does the Euclidean algorithm repeat? | Replace (a, b) with (b, a mod b) | Replace (a, b) with (a + b, b) | Halve both numbers | Factorise both numbers completely | Subtract 1 from each | Each step keeps the gcd and shrinks the numbers.
-M2#maths-u02-04-q3@2: Why is the Euclidean algorithm better than factorising to find a gcd of large numbers? | Factorising large numbers is very slow, while the algorithm needs few divisions | Factorising always gives the wrong answer | The algorithm needs prime factors | It isn't better | Factorising only works for primes | Steps grow only with the number of digits, but no fast factoring method is known.
+M2#maths-u02-04-q3@2: Why is the Euclidean algorithm better than factorising to find a gcd of large numbers? | Factorising large numbers is very slow, while the algorithm needs few divisions | Factorising always gives the wrong answer for numbers with many digits | The algorithm needs the prime factors first, so it saves no time at all | It isn't better: factorising is always quicker for numbers of any size | Factorising only works for prime numbers, which have no common factors | Steps grow only with the number of digits, but no fast factoring method is known.
 Q: Define gcd(a, b). | The largest integer dividing both a and b.
 Q: What step does the Euclidean algorithm repeat, and what does it return? | Replace (a, b) by (b, a mod b) until the remainder is 0; the last non-zero remainder is the gcd.
 Q: What identity justifies the Euclidean algorithm? | gcd(a, b) = gcd(b, a − qb), since common divisors of a and b divide the remainder and vice versa.
@@ -216,7 +216,7 @@ SRC: Knuth DE, The Art of Computer Programming, vol 2: Seminumerical Algorithms 
 SRC: Menezes AJ, van Oorschot PC, Vanstone SA, Handbook of Applied Cryptography, chapter 2 (CRC Press 1996) | textbook | 1996 | https://cacr.uwaterloo.ca/hac/
 NUM1#maths-u02-05-q1@1: Find the inverse of 3 modulo 11 (between 0 and 10). | 4 | 0 |  | 3 × 4 = 12 = 11 + 1, so 3 × 4 ≡ 1 (mod 11).
 M1#maths-u02-05-q2@1: The extended algorithm gives 17 × 5 − 12 × 7 = 1. What is the inverse of 17 modulo 12? | 5 | 7 | −7 | 12 | 17 | Reducing mod 12 leaves 17 × 5 ≡ 1, so 5 is the inverse.
-M2#maths-u02-05-q3@2: Why does 6 have no inverse modulo 15? | gcd(6, 15) = 3, so 6x + 15y can't equal 1 | 15 is odd | 6 is even | Every number has an inverse | Inverses only exist mod primes | Any combination 6x + 15y is a multiple of 3, never 1.
+M2#maths-u02-05-q3@2: Why does 6 have no inverse modulo 15? | gcd(6, 15) = 3, so 6x + 15y can't equal 1 | 15 is odd, and even numbers have no inverse | 6 is even, and evens have no inverse mod 15 | Every number has an inverse, including 6 | Inverses only exist modulo a prime number | Any combination 6x + 15y is a multiple of 3, never 1.
 Q: What does the extended Euclidean algorithm find? | Integers x and y with ax + by = gcd(a, b), the Bézout coefficients.
 Q: Define back-substitution in the extended Euclidean algorithm. | Rewriting each remainder from the Euclidean algorithm in terms of a and b.
 Q: Where does back-substitution start? | From the gcd line, substituting each remainder using the line above.
@@ -260,7 +260,7 @@ SRC: Niven I, Zuckerman HS, Montgomery HL, An Introduction to the Theory of Numb
 SRC: Wiles A, Modular elliptic curves and Fermat's Last Theorem, Annals of Mathematics 141(3), 443 | journal | 1995 | https://doi.org/10.2307/2118559
 NUM1#maths-u02-06-q1@1: How many positive integer solutions does 2x + 3y = 20 have? | 3 | 0 |  | y must be even: y = 2, 4, 6 gives x = 7, 4, 1; y = 0 isn't positive.
 M1#maths-u02-06-q2@1: Which equation has integer solutions? | 4x + 6y = 10 | 4x + 6y = 9 | 6x + 9y = 4 | 10x + 15y = 7 | 8x + 12y = 2 | gcd(4, 6) = 2 divides 10; in each other case the gcd doesn't divide the right side.
-M2#maths-u02-06-q3@2: What did Matiyasevich prove about Hilbert's tenth problem? | No algorithm can decide whether every Diophantine equation has integer solutions | Every Diophantine equation is solvable | Fermat's Last Theorem is true | All linear equations have solutions | Pell's equation has finitely many solutions | Building on Davis, Putnam and Robinson, he showed the problem is undecidable.
+M2#maths-u02-06-q3@2: What did Matiyasevich prove about Hilbert's tenth problem? | No algorithm can decide whether every Diophantine equation has integer solutions | Every Diophantine equation has at least one solution in the integers | Fermat's Last Theorem is true for every exponent n greater than 2 | Every linear Diophantine equation has integer solutions, with no exceptions | Pell's equation x^{2} − dy^{2} = 1 has only finitely many solutions | Building on Davis, Putnam and Robinson, he showed the problem is undecidable.
 Q: Define a Diophantine equation. | An equation whose solutions must be integers.
 Q: When is ax + by = c solvable in integers? | Exactly when gcd(a, b) divides c.
 Q: Give the general solution of ax + by = c from one solution (x₀, y₀). | x = x₀ + (b/d)t, y = y₀ − (a/d)t, where d = gcd(a, b) and t is an integer.
@@ -306,7 +306,7 @@ SRC: Hardy GH, Wright EM, An Introduction to the Theory of Numbers (6th edn, Oxf
 SRC: Burton DM, Elementary Number Theory (7th edn, McGraw-Hill 2011) | textbook | 2011 | https://www.mheducation.com/
 NUM1#maths-u02-07-q1@1: Find σ(28). | 56 | 0 |  | 28 = 2^{2} × 7: σ = (1 + 2 + 4)(1 + 7) = 7 × 8 = 56.
 M1#maths-u02-07-q2@1: How many divisors does 2^{4} × 5^{2} have? | 15 | 8 | 6 | 10 | 40 | Add one to each exponent and multiply: d = (4 + 1)(2 + 1) = 15 divisors.
-M2#maths-u02-07-q3@2: What does it mean for a function f to be multiplicative? | f(mn) = f(m)f(n) whenever m and n are coprime | f(mn) = f(m) + f(n) always | f(n) = n always | f(mn) = f(m)f(n) for all m and n | f is increasing | The property only needs to hold for coprime m and n.
+M2#maths-u02-07-q3@2: What does it mean for a function f to be multiplicative? | f(mn) = f(m)f(n) whenever m and n are coprime | f(mn) = f(m) + f(n) for all positive m and n | f(n) = n for every positive integer n | f(mn) = f(m)f(n) for all m and n, coprime or not | f is strictly increasing on the positive integers | The property only needs to hold for coprime m and n.
 Q: Define d(n) and σ(n). | d(n) is the number of positive divisors of n; σ(n) is their sum.
 Q: What is d(n) for n = p₁^{a₁} … p_{k}^{a_{k}}? | (a₁ + 1)(a₂ + 1)…(a_{k} + 1).
 Q: What is σ(p^{a})? | 1 + p + … + p^{a} = (p^{a+1} − 1)/(p − 1).
@@ -439,7 +439,7 @@ SUM: Convergents give best approximations.
 SRC: Khinchin AY, Continued Fractions (Dover 1997, from the 3rd Russian edn 1961) | textbook | 1997 | https://store.doverpublications.com/
 SRC: Hardy GH, Wright EM, An Introduction to the Theory of Numbers (6th edn, Oxford University Press 2008) | textbook | 2008 | https://global.oup.com/
 NUM1#maths-u02-10-q1@1: Evaluate [1; 2, 2, 2] as a decimal, to 4 decimal places. | 1.4167 | 0.0001 |  | [1; 2, 2, 2] = 17/12 ≈ 1.4167, a convergent to √2.
-M1#maths-u02-10-q2@1: Which rational numbers have infinite continued fractions? | None: every rational's expansion terminates | All of them | Those with odd denominators | Those greater than 1 | Fractions in lowest terms only | Expanding a rational repeats the Euclidean algorithm, which always stops.
+M1#maths-u02-10-q2@1: Which rational numbers have infinite continued fractions? | None: every rational's expansion terminates | All of them, as every expansion repeats | Those with odd denominators in lowest terms | Those greater than 1, as their parts repeat | Only fractions that are in lowest terms | Expanding a rational repeats the Euclidean algorithm, which always stops.
 M2#maths-u02-10-q3@2: Why is 355/113 such a good approximation to π? | The next partial quotient, 292, is unusually large | Its denominator 113 is the largest prime below 120 | It's the first convergent | 355 is divisible by 5 | It isn't a convergent | A large next term means the convergent before it is extremely close.
 Q: What does [a₀; a₁, a₂, …] denote? | The continued fraction a₀ + 1/(a₁ + 1/(a₂ + …)).
 Q: Define a convergent of a continued fraction. | A truncation p_{k}/q_{k} of the continued fraction.
@@ -486,8 +486,8 @@ SUM: Their distribution is still not fully understood.
 SRC: Hardy GH, Wright EM, An Introduction to the Theory of Numbers (6th edn, Oxford University Press 2008) | textbook | 2008 | https://global.oup.com/
 SRC: Zhang Y, Bounded gaps between primes, Annals of Mathematics 179(3), 1121 | journal | 2014 | https://doi.org/10.4007/annals.2014.179.3.7
 NUM1#maths-u02-11-q1@1: Estimate π(10^{6}) using x/ln x, to the nearest thousand. | 72000 | 500 |  | 10^{6}/13.8155 ≈ 72,382, about 72,000 (the true value is 78,498).
-M1#maths-u02-11-q2@1: Which statement is Dirichlet's theorem? | Every arithmetic progression a + nd with gcd(a, d) = 1 contains infinitely many primes | Every even number is a sum of two primes | There are infinitely many twin primes | π(x) = x/ln x exactly | All Mersenne numbers are prime | Dirichlet proved it in 1837 using L-functions.
-M2#maths-u02-11-q3@2: Why are the numbers 7! + 2, 7! + 3, …, 7! + 7 all composite? | 7! + k is divisible by k for 2 ≤ k ≤ 7 | They're all even | 7! is prime | They're all perfect squares | They aren't all composite | k divides both 7! and itself, giving a run of 6 composites.
+M1#maths-u02-11-q2@1: Which statement is Dirichlet's theorem? | Every arithmetic progression a + nd with gcd(a, d) = 1 contains infinitely many primes | Every even number greater than 2 can be written as a sum of two primes | There are infinitely many pairs of twin primes p and p + 2 | π(x) = x/ln x exactly for every real number x greater than 1 | Every Mersenne number 2^{p} − 1 with p prime is itself prime | Dirichlet proved it in 1837 using L-functions.
+M2#maths-u02-11-q3@2: Why are the numbers 7! + 2, 7! + 3, …, 7! + 7 all composite? | 7! + k is divisible by k for 2 ≤ k ≤ 7 | They are all even, so 2 divides each one | 7! is prime, so adding k makes them composite | They are all perfect squares of integers | They are not all composite; 7! + 5 is prime | k divides both 7! and itself, giving a run of 6 composites.
 NUM1#maths-u02-11-q4@1: The prime number theorem estimates π(200) ≈ 200/ln 200. To 1 decimal place, what is that estimate? | 37.7 | 0.1 |  | 200/ln 200 ≈ 200/5.298 ≈ 37.7, below the true count of 46: the estimate is asymptotic, not exact for small x.
 Q: Define π(x). | The number of primes up to x.
 Q: State the prime number theorem. | π(x) is asymptotic to x/ln x: their ratio tends to 1.
@@ -629,7 +629,7 @@ SUM: It's the engine of RSA.
 SRC: Ireland K, Rosen M, A Classical Introduction to Modern Number Theory (2nd edn, Springer 1990) | textbook | 1990 | https://link.springer.com/
 SRC: Rivest RL, Shamir A, Adleman L, A method for obtaining digital signatures and public-key cryptosystems, Communications of the ACM 21(2), 120 | journal | 1978 | https://doi.org/10.1145/359340.359342
 NUM1#maths-u02-14-q1@1: Find 5^{100} mod 12. | 1 | 0 |  | φ(12) = 4 and 100 is a multiple of 4, so 5^{100} ≡ 1 (mod 12).
-M1#maths-u02-14-q2@1: Why can't Euler's theorem be used for 6^{10} mod 9? | gcd(6, 9) = 3, not 1 | 9 isn't prime | φ(9) is odd | 10 is too small | It can be used | Euler's theorem needs gcd(a, n) = 1, but 6 and 9 share the factor 3.
+M1#maths-u02-14-q2@1: Why can't Euler's theorem be used for 6^{10} mod 9? | gcd(6, 9) = 3, not 1 | 9 isn't a prime number | φ(9) = 6 is not odd | 10 is less than φ(9) | 6 is larger than φ(9) | Euler's theorem needs gcd(a, n) = 1, but 6 and 9 share the factor 3.
 M3#maths-u02-14-q3@2: The order of 2 modulo 7 is 3. What is 2^{100} mod 7? | 2 | 1 | 4 | 3 | 6 | 100 = 33 × 3 + 1, so 2^{100} ≡ 2^{1} = 2.
 Q: State Euler's theorem. | If gcd(a, n) = 1, then a^{φ(n)} ≡ 1 (mod n).
 Q: Define the order of a modulo n. | The smallest positive k with a^{k} ≡ 1 (mod n).
@@ -898,7 +898,7 @@ SRC: Apostol TM, Introduction to Analytic Number Theory (Springer 1976) | textbo
 SRC: Clay Mathematics Institute, The Riemann hypothesis: Millennium Prize problem | guidance | 2000 | https://www.claymath.org/millennium/riemann-hypothesis/
 NUM1#maths-u02-20-q1@1: Find 6/π^{2} to 4 decimal places. | 0.6079 | 0.0001 |  | 6/9.8696 ≈ 0.6079.
 M1#maths-u02-20-q2@1: Which fact about the primes follows from the divergence of the harmonic series? | There are infinitely many primes | All primes are odd | Primes have bounded gaps | Twin primes exist | There are 25 primes below 100 | If primes were finite, the Euler product at s = 1 would be finite, but Σ 1/n diverges.
-M3#maths-u02-20-q3@2: Why does the Euler product hold? | Unique prime factorisation makes each n^{−s} appear exactly once when the product is expanded | All numbers are prime | ζ(s) is always 1 | It's a definition with no reason | Primes are evenly spaced | Expanding Π(1 + p^{−s} + p^{−2s} + …) produces each n^{−s} from n's factorisation.
+M3#maths-u02-20-q3@2: Why does the Euler product hold? | Unique prime factorisation makes each n^{−s} appear exactly once when the product is expanded | Every positive integer is prime, so each term of the series matches one factor of the product | ζ(s) equals 1 for every s, so the product of the factors must equal 1 as well | It is a definition with no reason behind it, so no proof of it is needed | The primes are evenly spaced, so the geometric series in each factor line up with the terms | Expanding Π(1 + p^{−s} + p^{−2s} + …) produces each n^{−s} from n's factorisation.
 Q: Define the Riemann zeta function. | ζ(s) = Σ 1/n^{s} for real part of s greater than 1, extended to the complex plane.
 Q: State the Euler product for ζ(s). | ζ(s) = Π 1/(1 − p^{−s}) over all primes p.
 Q: What property of the integers does the Euler product encode? | Unique factorisation: expanding the factors gives every 1/n^{s} once.
@@ -943,7 +943,7 @@ SRC: Stewart I, Tall D, Algebraic Number Theory and Fermat's Last Theorem (4th e
 SRC: Ireland K, Rosen M, A Classical Introduction to Modern Number Theory (2nd edn, Springer 1990) | textbook | 1990 | https://link.springer.com/
 NUM1#maths-u02-21-q1@1: Find the norm of 3 + 4i. | 25 | 0 |  | N(3 + 4i) = 3^{2} + 4^{2} = 25.
 M1#maths-u02-21-q2@1: Which prime splits in the Gaussian integers? | 29 | 7 | 11 | 19 | 3 | 29 ≡ 1 (mod 4) and 29 = 4 + 25 = (2 + 5i)(2 − 5i).
-M2#maths-u02-21-q3@2: Why do the two factorisations of 6 in ℤ[√−5] matter? | They show unique factorisation into irreducibles fails there | They prove 6 is prime | They show √−5 is rational | They're the same factorisation | They don't matter | 2, 3 and 1 ± √−5 are irreducible and not associates, so factorisation isn't unique.
+M2#maths-u02-21-q3@2: Why do the two factorisations of 6 in ℤ[√−5] matter? | They show unique factorisation into irreducibles fails there | They prove that 6 is a prime element of ℤ[√−5] | They show that √−5 is a rational number after all | They are the same factorisation written in two ways | They show every element of ℤ[√−5] is irreducible | 2, 3 and 1 ± √−5 are irreducible and not associates, so factorisation isn't unique.
 Q: Define the Gaussian integers and their norm. | Numbers a + bi with a and b integers; N(a + bi) = a^{2} + b^{2}.
 Q: Define an ideal of a ring. | A subset closed under addition and under multiplication by ring elements.
 Q: What is a number field? | The rationals with an algebraic number added, such as ℚ(i) or ℚ(√−5).
@@ -1031,7 +1031,7 @@ SRC: Silverman JH, Tate JT, Rational Points on Elliptic Curves (2nd edn, Springe
 SRC: Washington LC, Elliptic Curves: Number Theory and Cryptography (2nd edn, CRC Press 2008) | textbook | 2008 | https://www.routledge.com/
 NUM1#maths-u02-23-q1@1: By Hasse's theorem, what is the largest possible number of points on an elliptic curve over 𝔽₁₀₁ (including O)? | 122 | 0 |  | N ≤ 101 + 1 + 2√101 ≈ 102 + 20.1, so at most 122.
 M1#maths-u02-23-q2@1: Which condition makes y^{2} = x^{3} + ax + b an elliptic curve? | 4a^{3} + 27b^{2} ≠ 0 | a = b | b = 0 | a > 0 | a and b are primes | The discriminant condition rules out cusps and self-intersections.
-M3#maths-u02-23-q3@2: Why is elliptic curve scalar multiplication suitable for cryptography? | Computing nP is fast by doubling, but finding n from nP is believed hard | It's slow in both directions | Points can't be added | It needs no prime field | Finding n is easy | The elliptic curve discrete logarithm problem has no known efficient classical algorithm.
+M3#maths-u02-23-q3@2: Why is elliptic curve scalar multiplication suitable for cryptography? | Computing nP is fast by doubling, but finding n from nP is believed hard | Computing nP is slow, and finding n from nP is slow as well | Points on the curve cannot be added, so only scalar multiples are used | It needs no finite field, so it avoids any problems with large primes | Finding n from nP is easy, so only the sender can compute nP | The elliptic curve discrete logarithm problem has no known efficient classical algorithm.
 Q: Define an elliptic curve. | y^{2} = x^{3} + ax + b with 4a^{3} + 27b^{2} ≠ 0, plus a point at infinity O.
 Q: Describe the elliptic curve group law. | P + Q is the reflection in the x-axis of the third point where the line through P and Q meets the curve.
 Q: What slope is used for doubling a point? | λ = (3x₁^{2} + a)/(2y₁).
@@ -1075,7 +1075,7 @@ SRC: Hindry M, Silverman JH, Diophantine Geometry: An Introduction (Springer 200
 SRC: Faltings G, Endlichkeitssätze für abelsche Varietäten über Zahlkörpern, Inventiones Mathematicae 73, 349 | journal | 1983 | https://doi.org/10.1007/BF01388432
 NUM1#maths-u02-24-q1@1: Using slope t = 2/3 on the unit circle, the point has x = (1 − t^{2})/(1 + t^{2}). Find x as a decimal, to 4 decimal places. | 0.3846 | 0.0001 |  | (1 − 4/9)/(1 + 4/9) = (5/9)/(13/9) = 5/13 ≈ 0.3846, from the 5-12-13 triangle.
 M1#maths-u02-24-q2@1: How many rational points can a curve of genus 3 have? | Only finitely many | Always infinitely many | Exactly one | None ever | Exactly 3 | Faltings' theorem applies to all curves of genus at least 2.
-M2#maths-u02-24-q3@2: Why does x^{2} + y^{2} = 3 have no rational points? | Clearing denominators gives a^{2} + b^{2} = 3c^{2}, impossible by a mod 3 argument | Its genus is 2, so Faltings rules out any points | Circles never have rational points | It has infinitely many | 3 is odd | Squares mod 3 are 0 or 1, forcing a, b and then c to be divisible by 3 forever.
+M2#maths-u02-24-q3@2: Why does x^{2} + y^{2} = 3 have no rational points? | Clearing denominators gives a^{2} + b^{2} = 3c^{2}, impossible by a mod 3 argument | Its genus is 2, so Faltings' theorem rules out any rational points at all | Circles of any radius never have rational points on them, whatever the equation | It has infinitely many rational points, so the statement is false | 3 is odd, and a sum of two rational squares is never an odd number | Squares mod 3 are 0 or 1, forcing a, b and then c to be divisible by 3 forever.
 Q: Define a rational point. | A solution of a polynomial equation with rational coordinates.
 Q: What is the genus of lines and conics, and of elliptic curves? | 0 for lines and conics, 1 for elliptic curves.
 Q: How many rational points can a conic have? | Either none or infinitely many.
@@ -1120,8 +1120,8 @@ SUM: Modern security rests on mathematics and long keys.
 SRC: Katz J, Lindell Y, Introduction to Modern Cryptography (3rd edn, CRC Press 2020) | textbook | 2020 | https://www.routledge.com/
 SRC: Singh S, The Code Book (Fourth Estate 1999) | textbook | 1999 | https://www.harpercollins.co.uk/
 NUM1#maths-u02-25-q1@1: How many possible keys does a simple substitution cipher on 26 letters have? Give the answer as a power of ten, rounded to the nearest whole exponent. | 26 | 0 |  | 26! ≈ 4.03 × 10^{26}, so about 10^{26} keys, yet frequency analysis breaks it easily.
-M1#maths-u02-25-q2@1: Which method breaks a simple substitution cipher? | Frequency analysis of letters | Trying all 26 shifts | Factorising the key | Reversing the alphabet | It can't be broken | Common letters like E and T show through the substitution.
-M2#maths-u02-25-q3@2: What is the main practical problem with symmetric encryption? | Securely sharing the secret key | It's too slow | It can't encrypt text | Keys are always short | It needs prime numbers | Both parties need the same key before communicating.
+M1#maths-u02-25-q2@1: Which method breaks a simple substitution cipher? | Frequency analysis of letters | Trying all 26 possible shifts | Factorising the key into primes | Reversing the order of the alphabet | It cannot be broken by any method | Common letters like E and T show through the substitution.
+M2#maths-u02-25-q3@2: What is the main practical problem with symmetric encryption? | Securely sharing the secret key | It is far too slow for large files | It cannot be used to encrypt text | Its keys are always very short | It depends on large prime numbers | Both parties need the same key before communicating.
 Q: Define symmetric cryptography. | Encryption where sender and receiver share the same secret key, such as AES.
 Q: Name the three goals of cryptography. | Confidentiality, integrity, and authentication with non-repudiation.
 Q: How does a Caesar shift encrypt a message? | It replaces each letter by the one k places later in the alphabet.
@@ -1210,7 +1210,7 @@ SRC: Knuth DE, The Art of Computer Programming, vol 2: Seminumerical Algorithms 
 SRC: Kocher PC, Timing attacks on implementations of Diffie-Hellman, RSA, DSS, and other systems, CRYPTO '96, LNCS 1109, 104 | journal | 1996 | https://doi.org/10.1007/3-540-68697-5_9
 NUM1#maths-u02-27-q1@1: Compute 5^{6} mod 13. | 12 | 0 |  | 5^{2} = 25 ≡ 12 ≡ −1, so 5^{4} ≡ 1 and 5^{6} = 5^{4} × 5^{2} ≡ 12.
 M1#maths-u02-27-q2@1: How many squarings does square-and-multiply need for an exponent of 1,000 (10 bits)? | About 9 or 10 | 1,000 | 500 | About 500, half the exponent | 100 | One squaring per bit after the first: the cost is logarithmic in e.
-M2#maths-u02-27-q3@2: What is a timing side-channel attack on modular exponentiation? | Measuring how long operations take to infer the secret exponent's bits | Guessing the modulus | Factorising n directly | Changing the public key | Breaking AES | Extra multiplications for 1 bits take extra time, leaking information.
+M2#maths-u02-27-q3@2: What is a timing side-channel attack on modular exponentiation? | Measuring how long operations take to infer the secret exponent's bits | Guessing the modulus n from the size of the ciphertext produced | Factorising the public modulus n directly using a fast computer | Changing the public key so the victim encrypts with the wrong one | Breaking the AES encryption used alongside it with brute force | Extra multiplications for 1 bits take extra time, leaking information.
 NUM1#maths-u02-27-q4@1: Powers of 2 mod 11 repeat every 10 steps. What is 2^{23} mod 11? | 8 | 0 |  | 2^{23} = 2^{20} × 2^{3} ≡ 1 × 8 = 8 (mod 11), since 2^{10} ≡ 1.
 Q: What does modular exponentiation compute? | a^{e} mod n.
 Q: Describe square-and-multiply. | Square for each bit of e and multiply when the bit is 1, reducing mod n throughout.
@@ -1299,7 +1299,7 @@ SRC: Menezes AJ, van Oorschot PC, Vanstone SA, Handbook of Applied Cryptography,
 SRC: Pohlig S, Hellman M, An improved algorithm for computing logarithms over GF(p), IEEE Transactions on Information Theory 24(1), 106 | journal | 1978 | https://doi.org/10.1109/TIT.1978.1055817
 NUM1#maths-u02-29-q1@1: Solve 2^{x} ≡ 9 (mod 11) for x between 1 and 10. | 6 | 0 |  | Powers of 2 mod 11: 2, 4, 8, 5, 10, 9, so x = 6.
 M1#maths-u02-29-q2@1: About how many operations does baby-step giant-step need for a prime p ≈ 10^{12}? | About 10^{6} | About 10^{12} | About 12 | About 10^{24} | About 10^{3} | Baby-step giant-step needs about √p steps, and √(10^{12}) = 10^{6}.
-M2#maths-u02-29-q3@2: Why should p − 1 have a large prime factor in Diffie–Hellman? | Otherwise Pohlig–Hellman reduces the problem to easy small ones | It makes g smaller | It speeds up encryption | p − 1 must be prime | It doesn't matter | The algorithm's cost depends on the largest prime factor of the group order.
+M2#maths-u02-29-q3@2: Why should p − 1 have a large prime factor in Diffie–Hellman? | Otherwise Pohlig–Hellman reduces the problem to easy small ones | It makes the generator g smaller and so faster to use | It speeds up encryption and decryption for both parties | p − 1 must itself be prime for the protocol to work at all | It doesn't matter, as the security only depends on the size of p | The algorithm's cost depends on the largest prime factor of the group order.
 Q: State the discrete logarithm problem. | Given g and h = g^{x} mod p, find x.
 Q: Describe baby-step giant-step. | It finds x in about √p steps using a table of g^{j} and repeated multiplication by g^{−m}.
 Q: How many steps does exhaustive search for a discrete log take? | Up to p − 1 steps.
@@ -1343,7 +1343,7 @@ SRC: Koblitz N, Elliptic curve cryptosystems, Mathematics of Computation 48(177)
 SRC: National Institute of Standards and Technology, Recommendation for key management: part 1 (SP 800-57 Part 1 Rev 5) | standard | 2020 | https://doi.org/10.6028/NIST.SP.800-57pt1r5
 NUM1#maths-u02-30-q1@1: About how many times longer is a 3,072-bit RSA modulus than a 256-bit ECC key of similar strength? | 12 | 0 |  | 3,072/256 = 12.
 M1#maths-u02-30-q2@1: What is the public key in elliptic curve cryptography? | The point Q = nG | The private number n | The prime p only | The curve's discriminant | The nonce | The private scalar n is multiplied by the base point G.
-M2#maths-u02-30-q3@2: What went wrong with the PlayStation 3's ECDSA signatures? | The same nonce was used for every signature, revealing the private key | The curve was too small | RSA was used instead | The hash function was missing | Nothing went wrong | Two signatures with the same nonce let attackers solve for the private key.
+M2#maths-u02-30-q3@2: What went wrong with the PlayStation 3's ECDSA signatures? | The same nonce was used for every signature, revealing the private key | The elliptic curve used was far too small to give any real security | RSA was used instead of ECDSA, with a modulus that was too short | The hash function was missing, so signatures could be copied | Nothing went wrong with the signatures; the attack was on the hardware | Two signatures with the same nonce let attackers solve for the private key.
 Q: State the ECDLP. | Given P and Q = nP on an elliptic curve, find n.
 Q: What does ECDSA stand for? | The Elliptic Curve Digital Signature Algorithm.
 Q: What are the public parameters in ECC? | A curve over 𝔽_{p} and a base point G of large prime order.
@@ -1388,7 +1388,7 @@ SRC: National Institute of Standards and Technology, Secure Hash Standard (FIPS 
 SRC: Stevens M, Bursztein E, Karpman P, Albertini A, Markov Y, The first collision for full SHA-1, CRYPTO 2017, LNCS 10401, 570 | journal | 2017 | https://doi.org/10.1007/978-3-319-63688-7_19
 NUM1#maths-u02-31-q1@1: What is the generic collision security, in bits, of a 512-bit hash function? | 256 | 0 | bits | By the birthday bound, collisions take about 2^{512/2} = 2^{256} work.
 M1#maths-u02-31-q2@1: Which property means it's hard to find any two inputs with the same digest? | Collision resistance | Preimage resistance | The avalanche effect | Compression | Determinism | Collision resistance concerns any pair, not a given target.
-M2#maths-u02-31-q3@2: Why are slow hash functions such as Argon2 recommended for passwords? | They make each guess expensive for an attacker | They produce longer passwords | They're reversible | They avoid salts | They're faster to verify | Legitimate logins check one password; attackers must try billions, so slowness hurts only them.
+M2#maths-u02-31-q3@2: Why are slow hash functions such as Argon2 recommended for passwords? | They make each guess expensive for an attacker | They produce longer, more random passwords | They are reversible, so passwords can be recovered | They avoid the need to store any salts | They are much faster to verify than normal hashes | Legitimate logins check one password; attackers must try billions, so slowness hurts only them.
 Q: Define a hash function. | A function mapping inputs of any length to a fixed-length output, such as SHA-256's 256 bits.
 Q: Define a collision. | Two different inputs with the same hash.
 Q: Define preimage resistance. | Given h, it is hard to find any m with H(m) = h.
@@ -1477,8 +1477,8 @@ SRC: Crandall R, Pomerance C, Prime Numbers: A Computational Perspective (2nd ed
 SRC: Shor PW, Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer, SIAM Journal on Computing 26(5), 1484 | journal | 1997 | https://doi.org/10.1137/S0097539795293172
 NUM1#maths-u02-33-q1@1: Factorise 899 using 899 = 30^{2} − 1^{2}. Give the larger factor. | 31 | 0 |  | 899 = (30 − 1)(30 + 1) = 29 × 31.
 M1#maths-u02-33-q2@1: Why must RSA's primes p and q not be too close together? | Fermat's method would factorise n quickly | They must be equal | n would turn out to be prime, so it couldn't be used | Encryption would fail | It makes no difference | If p ≈ q, then n is close to a square and a − b is small.
-M2#maths-u02-33-q3@2: What would a large quantum computer running Shor's algorithm do to RSA? | Factorise n efficiently, breaking it | Make it twice as secure | Nothing | Only slow it down | Replace primes with squares | Shor's algorithm factorises in polynomial time.
-M2#maths-u02-33-q4@2: Why does trial division only need to test primes up to √n? | If n = ab with both factors above √n, then ab > n, so some factor is at most √n | Primes above √n don't exist | Larger primes always divide n | The sieve can't reach beyond √n | Testing beyond √n gives wrong answers | A composite n always has a prime factor no bigger than √n, so finding none up to √n proves n prime.
+M2#maths-u02-33-q3@2: What would a large quantum computer running Shor's algorithm do to RSA? | Factorise n efficiently, breaking it | Make RSA about twice as secure | Have no effect on RSA's security | Only slow RSA encryption down | Replace its primes with perfect squares | Shor's algorithm factorises in polynomial time.
+M2#maths-u02-33-q4@2: Why does trial division only need to test primes up to √n? | If n = ab with both factors above √n, then ab > n, so some factor is at most √n | Primes larger than √n do not exist, so there is nothing else left to test | Larger primes always divide n exactly, so they do not need to be tested | The sieve of Eratosthenes cannot reach beyond √n, so testing has to stop there | Testing primes beyond √n gives wrong answers because of rounding errors | A composite n always has a prime factor no bigger than √n, so finding none up to √n proves n prime.
 Q: Describe Fermat's factorisation method. | Write n = a^{2} − b^{2} = (a − b)(a + b), searching for a from ⌈√n⌉ upwards.
 Q: Define a semiprime. | A product of two primes, the form of an RSA modulus.
 Q: What asymmetry does RSA's security rest on? | Multiplying primes is easy, but recovering them from a large product appears very hard.
@@ -1520,8 +1520,8 @@ SUM: Choose the method by factor size.
 SRC: Pollard JM, A Monte Carlo method for factorization, BIT Numerical Mathematics 15, 331 | journal | 1975 | https://doi.org/10.1007/BF01933667
 SRC: Lenstra HW, Factoring integers with elliptic curves, Annals of Mathematics 126(3), 649 | journal | 1987 | https://doi.org/10.2307/1971363
 NUM1#maths-u02-34-q1@1: Is 2^{4} × 3^{2} × 7 a 7-smooth number? Enter 1 for yes or 0 for no. | 1 | 0 |  | All its prime factors (2, 3 and 7) are at most 7, so it's 7-smooth.
-M1#maths-u02-34-q2@1: Which method suits finding a 20-digit factor of a 200-digit number? | The elliptic curve method | Trial division | Fermat's method | The quadratic sieve | Guessing | ECM's cost depends on the size of the factor found, not of n.
-M3#maths-u02-34-q3@2: What do the quadratic and number field sieves ultimately look for? | x and y with x^{2} ≡ y^{2} (mod n), giving a factor via gcd(x − y, n) | A prime factor directly by division | Primitive roots | Points on a curve | Pell equation solutions | Such a congruence often splits n when x ≢ ±y.
+M1#maths-u02-34-q2@1: Which method suits finding a 20-digit factor of a 200-digit number? | The elliptic curve method (ECM) | Trial division by small primes | Fermat's difference of squares | The quadratic sieve | Pollard's p − 1 method | ECM's cost depends on the size of the factor found, not of n.
+M3#maths-u02-34-q3@2: What do the quadratic and number field sieves ultimately look for? | x and y with x^{2} ≡ y^{2} (mod n), giving a factor via gcd(x − y, n) | A prime factor of n found directly by dividing n by each candidate | A primitive root modulo n, which reveals the factors of n | Rational points on an elliptic curve defined modulo n | Solutions of the Pell equation x^{2} − ny^{2} = 1 | Such a congruence often splits n when x ≢ ±y.
 Q: Define a B-smooth number. | A number whose prime factors are all at most B.
 Q: Describe Pollard's rho method. | It uses a pseudo-random sequence mod n to find a factor p in about √p steps.
 Q: How does Pollard's p − 1 method work? | Compute gcd(a^{M} − 1, n) with M a product of small primes; it succeeds if p − 1 is smooth.
@@ -1563,8 +1563,8 @@ SUM: Noise makes linear equations hard.
 SRC: Regev O, On lattices, learning with errors, random linear codes, and cryptography, Journal of the ACM 56(6), 34 | journal | 2009 | https://doi.org/10.1145/1568318.1568324
 SRC: National Institute of Standards and Technology, Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203) | standard | 2024 | https://doi.org/10.6028/NIST.FIPS.203
 NUM1#maths-u02-35-q1@1: With q = 13, s = (2, 4), a = (5, 3) and e = −1, compute b = ⟨a, s⟩ + e mod 13. | 8 | 0 |  | ⟨a, s⟩ = 10 + 12 = 22; 22 − 1 = 21 ≡ 8 (mod 13).
-M1#maths-u02-35-q2@1: Why does LWE add small errors to the equations? | Without them, linear algebra would recover the secret easily | To make decryption impossible | To shorten keys | Errors are accidental | To make it faster | Noise turns an easy linear system into a hard problem.
-M2#maths-u02-35-q3@2: What is a lattice? | The set of all integer combinations of some basis vectors | A random set of points | A curve over a finite field | A random scatter of points in n dimensions | A prime field | Lattices are regular grids of points generated by a basis.
+M1#maths-u02-35-q2@1: Why does LWE add small errors to the equations? | Without them, linear algebra would recover the secret easily | To make decryption impossible for anyone, including the owner | To make the keys much shorter than they would otherwise be | The errors are accidental and come from rounding in the computer | To make the encryption run faster on ordinary hardware | Noise turns an easy linear system into a hard problem.
+M2#maths-u02-35-q3@2: What is a lattice? | The set of all integer combinations of some basis vectors | The set of all real combinations of some basis vectors | A curve defined by an equation over a finite field | A random scatter of points in n-dimensional space | A finite field with a prime number of elements | Lattices are regular grids of points generated by a basis.
 Q: Define a lattice. | All integer combinations of a set of basis vectors in ℝ^{n}.
 Q: State the Learning With Errors problem. | Recover a secret vector s from many noisy equations b = ⟨a, s⟩ + e (mod q).
 Q: State the shortest vector problem. | Find the shortest non-zero lattice vector.
@@ -1608,8 +1608,8 @@ SUM: New standards are being deployed now.
 SRC: National Institute of Standards and Technology, Module-Lattice-Based Digital Signature Standard (FIPS 204) | standard | 2024 | https://doi.org/10.6028/NIST.FIPS.204
 SRC: National Cyber Security Centre, Timelines for migration to post-quantum cryptography | guidance | 2025 | https://www.ncsc.gov.uk/
 NUM1#maths-u02-36-q1@1: Against Grover's algorithm, how many bits of security does a 192-bit symmetric key keep? | 96 | 0 | bits | Grover square-roots the search: 2^{192} becomes about 2^{96}.
-M1#maths-u02-36-q2@1: Which cryptographic primitive survives quantum attack with a modest change? | Symmetric encryption, by using longer keys | RSA with the same key size | Diffie–Hellman over prime fields | Elliptic curve cryptography | None of them | Grover only halves the key length's effective strength.
-M3#maths-u02-36-q3@2: Why is "harvest now, decrypt later" a reason to act now? | Secrets with long lifetimes recorded today could be exposed once quantum computers arrive | Quantum computers already break RSA | Old data is never valuable | It only affects passwords | It isn't a real concern | Data that must stay confidential for decades is already at risk.
+M1#maths-u02-36-q2@1: Which cryptographic primitive survives quantum attack with a modest change? | Symmetric encryption, by using longer keys | RSA, by keeping exactly the same key size | Diffie–Hellman over large prime fields | Elliptic curve cryptography on larger curves | None of them survives quantum attack at all | Grover only halves the key length's effective strength.
+M3#maths-u02-36-q3@2: Why is "harvest now, decrypt later" a reason to act now? | Secrets with long lifetimes recorded today could be exposed once quantum computers arrive | Quantum computers can already break RSA, so data being sent today is already exposed | Old data is never valuable, so only messages sent after quantum computers arrive matter | It only affects stored passwords, which can simply be changed once quantum computers arrive | It isn't a real concern, because recorded encrypted data cannot be stored for long | Data that must stay confidential for decades is already at risk.
 Q: Define post-quantum cryptography. | Public-key cryptography designed to resist attacks by large quantum computers.
 Q: What does Shor's algorithm do? | Factorises and solves discrete logarithms in polynomial time on a quantum computer.
 Q: What is harvest now, decrypt later? | Recording encrypted traffic today to decrypt it once quantum computers exist.

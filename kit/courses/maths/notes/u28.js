@@ -34,8 +34,8 @@ SUM: Fluency and reasoning go together.
 SRC: Department for Education, Mathematics programmes of study: key stages 1 and 2 | standard | 2013 | https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study
 SRC: National Centre for Excellence in the Teaching of Mathematics, Teaching for mastery | guidance | 2023 | https://www.ncetm.org.uk/
 NUM1#maths-u28-01-q1@1: Calculate 36 × 24 using long multiplication. | 864 | 0 |  | 36 × 20 = 720 and 36 × 4 = 144; 720 + 144 = 864.
-M1#maths-u28-01-q2@1: Which bar-model picture helps most with "3/5 of 40"? | A bar of 40 split into 5 equal parts, with 3 shaded | A bar of 3 next to a bar of 5 | Forty separate dots | A bar split into 3 parts | A number line from 0 to 5 | Each fifth is 8, so three fifths is 24: the model shows the division and the multiplication.
-M2#maths-u28-01-q3@2: A pupil writes 52 − 37 = 25. What's the likely error? | Taking 2 from 7 in the ones column instead of exchanging | Adding instead of subtracting | Misreading 37 as 27 | Subtracting the tens wrongly only | There's no error | 7 − 2 = 5 in the ones and 5 − 3 = 2 in the tens gives 25; the correct answer is 15.
+M1#maths-u28-01-q2@1: Which bar-model picture helps most with "3/5 of 40"? | A bar of 40 split into 5 equal parts, with 3 shaded | A bar of 40 split into 3 equal parts, with 5 shaded | A bar of 3 next to a bar of 5, both equal length | A bar of 40 split into 8 equal parts, with 3 shaded | A bar of 5 split into 40 parts, with 3 shaded | Each fifth is 8, so three fifths is 24: the model shows the division and the multiplication.
+M2#maths-u28-01-q3@2: A pupil writes 52 − 37 = 25. What's the likely error? | Taking 2 from 7 in the ones column instead of exchanging | Adding the ones digits instead of subtracting them | Misreading 37 as 27 when setting out the columns | Exchanging a ten but forgetting to reduce the tens | Subtracting 3 from 5 wrongly in the tens column | 7 − 2 = 5 in the ones and 5 − 3 = 2 in the tens gives 25; the correct answer is 15.
 
 ## Functional Skills Mathematics
 S: Functional Skills Mathematics is an English qualification in practical maths for work and life, available at Entry Levels 1 to 3, Level 1 and Level 2. Level 2 is widely accepted as an alternative to a GCSE pass for jobs, apprenticeships and further study.
@@ -172,7 +172,7 @@ SRC: Department for Education, Core maths qualifications: technical guidance | g
 SRC: Advisory Committee on Mathematics Education, Core Maths: what's the point? | report | 2017 | https://www.acme-uk.org/
 NUM1#maths-u28-05-q1@1: A £600 annual subscription rises by 4% a year. What will it cost after 2 rises, in pounds? | 648.96 | 0.01 | £ | 600 × 1.04^{2} = 600 × 1.0816 = £648.96.
 M1#maths-u28-05-q2@1: What is Core Maths roughly equivalent to in size? | Half an A level | A full A level | A GCSE | A degree module | Two A levels | It's a Level 3 qualification of about half A level size.
-M2#maths-u28-05-q3@2: In a Fermi estimate, what matters most? | Stating reasonable assumptions and getting the right order of magnitude | Giving an answer to many decimal places | Using a calculator for every step | Avoiding any assumptions | Matching an exact published figure | The aim is a well-reasoned rough estimate, not false precision.
+M2#maths-u28-05-q3@2: In a Fermi estimate, what matters most? | Stating reasonable assumptions and getting the right order of magnitude | Giving the answer to as many decimal places as the calculator shows | Using a calculator for every step so that nothing is rounded | Avoiding any assumptions, since they make the answer less exact | Matching an exact published figure for the quantity estimated | The aim is a well-reasoned rough estimate, not false precision.
 
 ## A-Level Mathematics
 S: A level Mathematics is the main advanced maths qualification for students aged 16 to 18 in England, essential for degrees in mathematics, physics, engineering, economics and computing. It combines pure mathematics with statistics and mechanics.
@@ -206,7 +206,7 @@ SRC: Department for Education, Mathematics AS and A level subject content | stan
 SRC: Ofqual, GCE subject level conditions and requirements for mathematics | standard | 2017 | https://www.gov.uk/government/organisations/ofqual
 NUM1#maths-u28-06-q1@1: Find ∫₀² (3x^{2} + 1) dx. | 10 | 0 |  | [x^{3} + x]₀² = 8 + 2 = 10.
 M1#maths-u28-06-q2@1: Which area makes up the larger part of A level Mathematics? | Pure mathematics | Mechanics | Statistics | Decision mathematics | Further pure | Pure mathematics is about two thirds of the content; statistics and mechanics share the rest.
-M2#maths-u28-06-q3@2: What is the purpose of the large data set? | To give students experience of real data analysed with technology | To replace the statistics exam | To test memorisation of numbers | To provide coursework marks | To set the grade boundaries | Students explore a real data set and are examined on their familiarity with it.
+M2#maths-u28-06-q3@2: What is the purpose of the large data set? | To give students experience of real data analysed with technology | To replace the statistics exam with a piece of assessed coursework | To test students' memorisation of the numbers in the data set | To provide coursework marks that count towards the final grade | To set the grade boundaries for the statistics papers each year | Students explore a real data set and are examined on their familiarity with it.
 
 ## Pure Mathematics
 S: Pure mathematics at A level is the core of algebra, functions, calculus, trigonometry and proof that every applied topic relies on. It develops the ability to reason precisely and to manipulate expressions confidently.
@@ -274,7 +274,7 @@ SRC: Department for Education, Mathematics AS and A level subject content | stan
 SRC: Institute of Physics, Mechanics teaching resources | guidance | 2020 | https://spark.iop.org/
 NUM1#maths-u28-08-q1@1: A 5 kg box is pulled by a 30 N force against 10 N of friction. Find its acceleration in m s^{−2}. | 4 | 0 | m s^{−2} | Resultant 20 N; a = F/m = 20/5 = 4.
 M1#maths-u28-08-q2@1: Which suvat equation finds s from u, a and t? | s = ut + ½at^{2} | v = u + at | v^{2} = u^{2} + 2as | s = vt | a = s/t | s = ut + ½at^{2} contains s, u, a and t but not v, so it needs no final velocity.
-M2#maths-u28-08-q3@2: A uniform 4 m plank rests on a pivot at its centre. A 60 N weight sits 1.5 m left of the pivot. Where must a 45 N weight go to balance it? | 2 m right of the pivot | 1.5 m right | 1 m right | 2 m left | 3 m right | 60 × 1.5 = 90 N m, so 45d = 90 and d = 2 m.
+M2#maths-u28-08-q3@2: A uniform 4 m plank rests on a pivot at its centre. A 60 N weight sits 1.5 m left of the pivot. Where must a 45 N weight go to balance it? | 2 m right of the pivot | 1.5 m right of the pivot | 1 m right of the pivot | 2 m left of the pivot | 3 m right of the pivot | 60 × 1.5 = 90 N m, so 45d = 90 and d = 2 m.
 
 ## Statistics (A level)
 S: The statistics in A level Mathematics teaches sampling, data presentation, probability, the binomial and normal distributions and hypothesis testing, using a real large data set. It builds the statistical reasoning needed across the sciences.
@@ -373,7 +373,7 @@ SRC: International Baccalaureate Organization, Mathematics: analysis and approac
 SRC: International Baccalaureate Organization, Mathematics: applications and interpretation guide | standard | 2019 | https://www.ibo.org/
 NUM1#maths-u28-11-q1@1: For R = u^{2} sin 2θ/g with u = 14 m/s and g = 9.8 m/s^{2}, find the maximum range in metres. | 20 | 0 | m | Maximum at θ = 45°: R = 196/9.8 = 20 m.
 M1#maths-u28-11-q2@1: A student wants to study engineering. Which IB course is usually most suitable? | Analysis and Approaches HL | Applications and Interpretation SL | No maths | Applications and Interpretation SL only | Any course is equally suitable | AA HL has the algebra and calculus engineering degrees expect; check each university's requirements.
-M2#maths-u28-11-q3@2: What makes a strong IB mathematical exploration? | A focused question explored with appropriate mathematics and reflection | A broad survey of a whole field | Copying a textbook proof | Lots of maths beyond understanding | Avoiding personal choices | The criteria reward focus, communication, engagement, reflection and correct use of maths.
+M2#maths-u28-11-q3@2: What makes a strong IB mathematical exploration? | A focused question explored with appropriate mathematics and reflection | A broad survey of a whole field of mathematics, with many examples | A careful reproduction of a textbook proof, with every step explained | Lots of advanced mathematics beyond the course, even if not understood | An impersonal topic chosen to avoid any personal choices or opinions | The criteria reward focus, communication, engagement, reflection and correct use of maths.
 
 ## University Entrance Mathematics
 S: Some universities set extra mathematics admissions tests for competitive courses, such as the MAT (Oxford) and STEP (Cambridge), and the TMUA used by several universities. They test problem solving with A level content in unfamiliar settings.
@@ -407,8 +407,8 @@ SUM: Practise and study solutions.
 SRC: University of Cambridge, STEP support and preparation | guidance | 2024 | https://maths.org/step/
 SRC: Pólya G, How to Solve It (2nd edn, Princeton University Press 1957) | textbook | 1957 | https://press.princeton.edu/
 NUM1#maths-u28-12-q1@1: How many positive integers less than 100 are divisible by 3 or 5? | 46 | 0 |  | 33 multiples of 3, 19 of 5, minus 6 of 15: 33 + 19 − 6 = 46.
-M1#maths-u28-12-q2@1: What do university maths admissions tests mainly assess? | Problem solving with familiar content in unfamiliar ways | Memorised formulas | Speed arithmetic only | Coursework | Programming | They aim to see how candidates think when no method is given.
-M2#maths-u28-12-q3@2: How should you use past paper solutions when preparing? | Study ideas you missed and apply them to new problems | Memorise answers to repeat | Avoid them | Read them before trying problems | Only check final numbers | Learning techniques you didn't think of builds problem-solving skill.
+M1#maths-u28-12-q2@1: What do university maths admissions tests mainly assess? | Problem solving with familiar content in unfamiliar ways | Recall of memorised formulas and standard proofs | Speed and accuracy of mental arithmetic only | Coursework and investigations done during school | Programming and computational thinking skills | They aim to see how candidates think when no method is given.
+M2#maths-u28-12-q3@2: How should you use past paper solutions when preparing? | Study ideas you missed and apply them to new problems | Memorise the model answers so you can repeat them | Avoid them entirely, so that every problem stays fresh | Read the solutions first, before trying any problems | Only check your final numbers against the answers | Learning techniques you didn't think of builds problem-solving skill.
 
 ## SAT Mathematics
 S: The SAT is a US college admissions test with a Reading and Writing section and a Math section, now taken digitally. The Math section covers algebra, advanced algebra, problem solving and data analysis, and geometry and trigonometry.
@@ -443,7 +443,7 @@ SUM: Read the question carefully.
 SRC: College Board, The SAT: Math section overview | guidance | 2024 | https://satsuite.collegeboard.org/sat/whats-on-the-test/math
 SRC: College Board, SAT Suite of Assessments: assessment framework | standard | 2023 | https://satsuite.collegeboard.org/
 NUM1#maths-u28-13-q1@1: A shirt costs $40 after a 20% discount. What was the original price, in dollars? | 50 | 0 | $ | 40 is 80% of the original: 40/0.8 = 50.
-M1#maths-u28-13-q2@1: Which content domain includes ratios, percentages and probability? | Problem solving and data analysis | Algebra | Advanced math | Geometry and trigonometry | Reading and writing | That domain covers quantitative reasoning with data.
+M1#maths-u28-13-q2@1: Which content domain includes ratios, percentages and probability? | Problem solving and data analysis | Algebra and linear equations | Advanced math and nonlinear functions | Geometry and trigonometry | Craft and structure in reading | That domain covers quantitative reasoning with data.
 M2#maths-u28-13-q3@2: If 2(x + 3) = 5x − 9, what is x/5? | 1 | 5 | 3 | 2 | 0.2 | Expanding gives 2x + 6 = 5x − 9, so 3x = 15 and x = 5; the question asks for x/5 = 1.
 
 ## ACT Mathematics
@@ -722,7 +722,7 @@ SUM: Small cases reveal patterns; proof confirms them.
 SRC: Pólya G, How to Solve It (2nd edn, Princeton University Press 1957) | textbook | 1957 | https://press.princeton.edu/
 SRC: Mason J, Burton L, Stacey K, Thinking Mathematically (2nd edn, Pearson 2010) | textbook | 2010 | https://www.pearson.com/
 NUM1#maths-u28-21-q1@1: How many diagonals does a convex 8-sided polygon have? | 20 | 0 |  | Each vertex joins 5 non-adjacent vertices: 8 × 5/2 = 20.
-M3#maths-u28-21-q2@1: A chessboard has two opposite corners removed. Why can't 31 dominoes cover it? | Each domino covers one black and one white square, but the removed corners are the same colour | 62 isn't even | Dominoes can't be rotated | There are too many squares | It can be covered | Colouring gives an invariant: 32 of one colour and 30 of the other can't be paired.
+M3#maths-u28-21-q2@1: A chessboard has two opposite corners removed. Why can't 31 dominoes cover it? | Each domino covers one black and one white square, but the removed corners are the same colour | 62 squares is an odd number, so they can't be split evenly into pairs of squares by dominoes | Dominoes can't be rotated on the board, so they can't fill the rows next to the missing corners | There are too many squares left for 31 dominoes, since each one covers only a single square | It can be covered; a careful arrangement of 31 dominoes always fills the remaining 62 squares | Colouring gives an invariant: 32 of one colour and 30 of the other can't be paired.
 M3#maths-u28-21-q3@2: Thirteen people are in a room. What must be true? | At least two share a birth month | Everyone has a different birth month | At least two share a birthday | Someone was born in January | Exactly one month is shared | Pigeonhole: 13 people into 12 months forces a repeat.
 
 ## Exam Techniques
@@ -827,7 +827,7 @@ SUM: Estimate to catch errors.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Joint Council for Qualifications, Instructions for conducting examinations: calculators | standard | 2024 | https://www.jcq.org.uk/
 NUM1#maths-u28-24-q1@1: Calculate (5.6 − 2.3)^{2}/1.1, to 1 decimal place. | 9.9 | 0.05 |  | 3.3^{2} = 10.89 and 10.89/1.1 = 9.9.
-M1#maths-u28-24-q2@1: A student gets sin 30 = −0.988. What's the likely cause? | The calculator is in radian mode | The calculator is broken | sin 30° is negative | They pressed cos | Rounding error | In radian mode the calculator finds sin(30 radians) ≈ −0.988; in degrees sin 30° = 0.5.
+M1#maths-u28-24-q2@1: A student gets sin 30 = −0.988. What's the likely cause? | The calculator is in radian mode | The calculator is in gradian mode | sin 30° is negative, so it's correct | They pressed cos instead of sin | They pressed sin⁻¹ instead of sin | In radian mode the calculator finds sin(30 radians) ≈ −0.988; in degrees sin 30° = 0.5.
 M2#maths-u28-24-q3@2: How should 12/(3 + 1) be entered on a basic calculator? | 12 ÷ (3 + 1) | 12 ÷ 3 + 1 | 12 + 3 ÷ 1 | (12 ÷ 3) + 1 | 12 ÷ 3 × 1 | Without brackets the calculator divides 12 by 3 first.
 
 ## Estimation and Checking
@@ -863,5 +863,5 @@ SRC: Department for Education, Mathematics GCSE subject content and assessment o
 SRC: National Centre for Excellence in the Teaching of Mathematics, Secondary mastery professional development materials: estimation | guidance | 2019 | https://www.ncetm.org.uk/
 NUM1#maths-u28-25-q1@1: a = 8.4 and b = 2.1, both to 1 decimal place. Find the upper bound of a/b, to 3 decimal places. | 4.122 | 0.001 |  | Divide the upper bound of a by the lower bound of b: 8.45/2.05 ≈ 4.122.
 M1#maths-u28-25-q2@1: Estimate 297 × 0.0198. | 6 | 60 | 0.6 | 600 | 0.06 | Round each number to 1 significant figure: 300 × 0.02 = 6.
-M2#maths-u28-25-q3@2: A calculation gives a car's fuel cost for a 50-mile trip as £742. What should you conclude? | Something has gone wrong: the answer isn't sensible | Fuel is expensive | It's correct | Round it to £740 | Double it | A 50-mile trip costs a few pounds, so check for a decimal place or unit error.
+M2#maths-u28-25-q3@2: A calculation gives a car's fuel cost for a 50-mile trip as £742. What should you conclude? | Something has gone wrong: the answer isn't sensible | Fuel is expensive, so the answer is probably right | It's correct, since the calculator was used throughout | Round it to £740 and give that as the final answer | Double it, since a return journey is usually needed | A 50-mile trip costs a few pounds, so check for a decimal place or unit error.
 `;

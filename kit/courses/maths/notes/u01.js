@@ -235,8 +235,8 @@ SUM: Rational numbers are fractions of integers.
 SUM: Recurring decimals can be written as fractions.
 SRC: Department for Education, Mathematics GCSE subject content and assessment objectives | standard | 2013 | https://www.gov.uk/government/publications/gcse-mathematics-subject-content-and-assessment-objectives
 SRC: Liebeck M, A Concise Introduction to Pure Mathematics (4th edn, CRC Press 2015) | textbook | 2015 | https://www.routledge.com/
-M1#maths-u01-06-q1@1: Which number is rational? | 0.454545… | √2 | π | √3 | e | Any recurring decimal is rational: 0.4545… = 5/11.
-M2#maths-u01-06-q2@2: Which fraction gives a terminating decimal? | 7/40 | 1/3 | 2/7 | 5/6 | 4/9 | 40 = 2^{3} × 5, so 7/40 = 0.175 terminates.
+M1#maths-u01-06-q1@1: Which number is rational? | 0.454545… | √2 ≈ 1.414… | π ≈ 3.14159… | √3 ≈ 1.732… | e ≈ 2.71828… | Any recurring decimal is rational: 0.4545… = 5/11.
+M2#maths-u01-06-q2@2: Which fraction gives a terminating decimal? | 7/40 | 3/70 | 1/30 | 5/60 | 4/90 | 40 = 2^{3} × 5, so 7/40 = 0.175 terminates.
 M3#maths-u01-06-q3@2: What is 0.\\dot{1}\\dot{8} as a fraction in its simplest form? | 2/11 | 18/100 | 9/50 | 1/8 | 18/90 | Let x = 0.1818…; then 100x − x = 18, so x = 18/99, which simplifies to 2/11.
 Q: What is a rational number? | A number that can be written as p/q, where p and q are integers and q ≠ 0, written ℚ.
 Q: What is a recurring decimal? | A decimal with a repeating block of digits, such as 0.272727…
@@ -275,7 +275,7 @@ SUM: The irrationality of √2 is the classic proof by contradiction.
 SRC: Hardy GH, Wright EM, An Introduction to the Theory of Numbers (6th edn, Oxford University Press 2008) | textbook | 2008 | https://global.oup.com/
 SRC: Department for Education, Mathematics AS and A level subject content: proof | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 M1#maths-u01-07-q1@1: Which number is irrational? | √7 | √49 | 0.25 | 3/11 | −4 | 7 isn't a perfect square, so √7 is irrational.
-M2#maths-u01-07-q2@2: In the proof that √2 is irrational, what gives the contradiction? | Both p and q turn out to be even, though p/q was in lowest terms | p turns out to be negative | q turns out to be zero | √2 turns out to equal 1 | p^{2} turns out to be odd | Lowest terms means p and q share no common factor, but both are even.
+M2#maths-u01-07-q2@2: In the proof that √2 is irrational, what gives the contradiction? | Both p and q turn out to be even, though p/q was in lowest terms | p turns out to be negative, though √2 was assumed to be positive | q turns out to be zero, so p/q is not defined as a fraction | p^{2} turns out to be odd, though it was shown to equal 2q^{2} | √2 turns out to equal 1, which contradicts 1^{2} = 1 | Lowest terms means p and q share no common factor, but both are even.
 M3#maths-u01-07-q3@2: Which product is rational? | √8 × √2 | √2 × √3 | π × 2 | √5 × 3 | e × e | √8 × √2 = √16 = 4, a whole number, so it's rational; the others are irrational.
 Q: What is an irrational number? | A real number that can't be written as p/q with integers p and q.
 Q: What is special about the decimal of an irrational number? | It goes on forever without repeating.
@@ -490,7 +490,7 @@ SRC: Hardy GH, Wright EM, An Introduction to the Theory of Numbers (6th edn, Oxf
 SRC: Department for Education, Mathematics programmes of study: key stage 3 | standard | 2013 | https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study
 M1#maths-u01-12-q1@1: Which number is composite? | 119 | 113 | 109 | 107 | 103 | 119 = 7 × 17, so it has factors other than 1 and itself; the others are prime.
 M2#maths-u01-12-q2@2: Why is 6! + 4 composite? | It's divisible by 4 | It's even and greater than 2 only by coincidence | It's a square number | It's divisible by 7 | 6! is prime | 6! = 720 is divisible by 4, so 720 + 4 is too.
-M2#maths-u01-12-q3@2: In the sieve, which prime first crosses out 91? | 7, since 91 = 7 × 13 and 7 is its smallest prime factor | 13, since 91 = 7 × 13 and 13 is larger | 3, since 9 + 1 = 10 isn't prime | 91 is never crossed out because it's prime | 2, since every composite is even | A composite number is first crossed out by its smallest prime factor, which for 91 = 7 × 13 is 7.
+M2#maths-u01-12-q3@2: In the sieve, which prime first crosses out 91? | 7, since 91 = 7 × 13 and 7 is its smallest prime factor | 13, since 91 = 7 × 13 and 13 is the larger factor | 3, since the digit sum 9 + 1 = 10 is not a prime | None: 91 is never crossed out, because 91 is prime | 2, since every composite number has 2 as a factor | A composite number is first crossed out by its smallest prime factor, which for 91 = 7 × 13 is 7.
 Q: What is a composite number? | A natural number greater than 1 with more than two factors.
 Q: What is a proper factor? | A factor other than 1 and the number itself.
 Q: Name three kinds of number that are always composite. | Even numbers greater than 2, multiples of a prime greater than that prime, and squares of whole numbers greater than 1.

@@ -212,7 +212,7 @@ SRC: Department for Education, Mathematics AS and A level subject content: trigo
 SRC: Stewart J, Clegg D, Watson S, Calculus: Early Transcendentals (9th edn, Cengage 2020) | textbook | 2020 | https://www.cengage.co.uk/
 NUM1#maths-u06-06-q1@1: Convert 3π/4 radians to degrees. | 135 | 0 | ° | 3π/4 × 180/π = 135°.
 M1#maths-u06-06-q2@1: What is 270° in radians? | 3π/2 | 3π/4 | 2π/3 | 3π | π/2 | Multiply degrees by π/180: 270 × π/180 = 3π/2, three quarters of a full turn.
-M2#maths-u06-06-q3@2: Why is d/dx sin x = cos x only true in radians? | In degrees the derivative gains a factor of π/180 | It's true in any unit | Degrees aren't real angles | Sine isn't differentiable in degrees | Calculators require it | The limit (sin x)/x = 1 as x → 0 holds only when x is measured in radians.
+M2#maths-u06-06-q3@2: Why is d/dx sin x = cos x only true in radians? | In degrees the derivative gains a factor of π/180 | It's true in any unit, including degrees and gradians | Degrees aren't real angles, so they can't be differentiated | Sine isn't differentiable at all when measured in degrees | Calculators require radians, so the rule is a convention | The limit (sin x)/x = 1 as x → 0 holds only when x is measured in radians.
 
 ## Unit Circle
 S: The unit circle (radius 1, centred at the origin) defines sine and cosine for every angle: the point at angle θ is (cos θ, sin θ). It explains signs, symmetries and identities at a glance.
@@ -522,7 +522,7 @@ SUM: Convert to sine to solve.
 SRC: Department for Education, Mathematics AS and A level subject content: trigonometry | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 SRC: Stroud KA, Booth DJ, Engineering Mathematics (8th edn, Bloomsbury 2020) | textbook | 2020 | https://www.bloomsbury.com/
 M1#maths-u06-15-q1@1: What is the exact value of cosec 30°? | 2 | 1/2 | √3 | 2/√3 | √2 | Cosecant is the reciprocal of sine; sin 30° = 1/2, so cosec 30° = 2.
-M2#maths-u06-15-q2@2: Which value can cosec θ never take? | 0.5 | 1 | −1 | 2 | −3 | |sin θ| ≤ 1, so |cosec θ| ≥ 1: values strictly between −1 and 1 are impossible.
+M2#maths-u06-15-q2@2: Which value can cosec θ never take? | 0.5 | 1.0 | −1.0 | 2.0 | −3.0 | |sin θ| ≤ 1, so |cosec θ| ≥ 1: values strictly between −1 and 1 are impossible.
 
 ## Secant
 S: Secant is the reciprocal of cosine: sec θ = 1/cos θ. It's essential in calculus, where d/dx tan x = sec^{2} x, and in identities linking tan and sec.
@@ -921,7 +921,7 @@ SRC: Department for Education, AS and A level further mathematics subject conten
 SRC: Stroud KA, Booth DJ, Engineering Mathematics (8th edn, Bloomsbury 2020) | textbook | 2020 | https://www.bloomsbury.com/
 NUM1#maths-u06-27-q1@1: Find sinh(ln 3). | 1.3333 | 0.0001 |  | (3 − 1/3)/2 = (8/3)/2 = 4/3 ≈ 1.333.
 M1#maths-u06-27-q2@1: Which identity holds for hyperbolic functions? | cosh^{2} x − sinh^{2} x = 1 | cosh^{2} x + sinh^{2} x = 1 | sinh^{2} x − cosh^{2} x = 1 | tanh^{2} x + 1 = sech^{2} x | cosh x − sinh x = 1 | Expanding the exponentials gives cosh^{2} x − sinh^{2} x = 1.
-M2#maths-u06-27-q3@2: What shape does a uniform cable hanging under its own weight form? | A catenary (a cosh curve) | A parabola | A circle | A sine wave | A hyperbola | Galileo thought it was a parabola; it's y = a cosh(x/a).
+M2#maths-u06-27-q3@2: What shape does a uniform cable hanging under its own weight form? | A catenary (a cosh curve) | A parabola (a quadratic) | A circular arc | A sine wave (sin curve) | A hyperbola (1/x curve) | Galileo thought it was a parabola; it's y = a cosh(x/a).
 
 ## Inverse Hyperbolic Functions
 S: The inverse hyperbolic functions arsinh, arcosh and artanh undo sinh, cosh and tanh. Because hyperbolic functions are made of exponentials, their inverses are logarithms, and they appear as standard integrals.
@@ -988,7 +988,7 @@ SUM: Orthogonality isolates each coefficient.
 SRC: Kreyszig E, Advanced Engineering Mathematics (10th edn, Wiley 2011) | textbook | 2011 | https://www.wiley.com/
 SRC: Körner TW, Fourier Analysis (Cambridge University Press 1988) | textbook | 1988 | https://www.cambridge.org/
 M1#maths-u06-29-q1@1: Which terms does the Fourier series of an even function contain? | Cosines (and a constant) only | Sines only | Both sines and cosines always | Exponentials only | No terms | Even functions are symmetric, matching the even cosine terms.
-M2#maths-u06-29-q2@2: In the square wave series (4/π)(sin x + sin 3x/3 + sin 5x/5 + …), what is the coefficient of sin 5x? | 4/(5π) | 1/5 | 4/π | 5 | 0 | Each term is (4/π) × sin(nx)/n for odd n, so n = 5 gives 4/(5π).
+M2#maths-u06-29-q2@2: In the square wave series (4/π)(sin x + sin 3x/3 + sin 5x/5 + …), what is the coefficient of sin 5x? | 4/(5π) | 1/5 | 4/π | 5/(4π) | 4/5 | Each term is (4/π) × sin(nx)/n for odd n, so n = 5 gives 4/(5π).
 
 ## Fourier Analysis
 S: Fourier analysis decomposes signals into their frequencies. Extending Fourier series to non-periodic functions gives the Fourier transform, the foundation of signal processing, image compression, MRI and quantum mechanics.

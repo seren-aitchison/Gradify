@@ -106,7 +106,7 @@ SRC: Axler S, Linear Algebra Done Right (4th edn, Springer 2024) | textbook | 20
 SRC: Halmos PR, Finite-Dimensional Vector Spaces (Springer 1974) | textbook | 1974 | https://link.springer.com/
 NUM1#maths-u11-03-q1@1: What is the dimension of P₃, the polynomials of degree at most 3? | 4 | 0 |  | A basis is 1, x, x^{2}, x^{3}: four elements.
 M1#maths-u11-03-q2@1: Which set is a vector space under the usual operations? | All polynomials of degree at most 4 | Polynomials of degree exactly 4 | Positive real numbers | Integer pairs over ℝ | Vectors of length 1 | Degree at most 4 is closed under addition and scaling and contains 0.
-M2#maths-u11-03-q3@2: Why aren't polynomials of degree exactly 3 a vector space? | x^{3} + (−x^{3}) = 0 isn't of degree 3, so the set isn't closed | They have too many terms | They can't be scaled | Their degree is odd | They are a vector space | Sums can drop in degree, and the zero polynomial is missing.
+M2#maths-u11-03-q3@2: Why aren't polynomials of degree exactly 3 a vector space? | x^{3} + (−x^{3}) = 0 isn't of degree 3, so the set isn't closed | They have too many terms to form a basis of finite size | They can't be multiplied by a scalar and stay polynomials | Their degree is odd, and odd-degree sets are never spaces | They are a vector space, with basis 1, x, x^{2} and x^{3} | Sums can drop in degree, and the zero polynomial is missing.
 
 ## Subspaces
 S: A subspace is a vector space sitting inside a larger one: a line or plane through the origin, or the solutions of a homogeneous linear system. Subspaces are where solutions, ranges and eigenvectors live.
@@ -141,7 +141,7 @@ SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, 
 SRC: Axler S, Linear Algebra Done Right (4th edn, Springer 2024) | textbook | 2024 | https://linear.axler.net/
 NUM1#maths-u11-04-q1@1: What is the dimension of the plane x + 2y − z = 0 in ℝ^{3}? | 2 | 0 |  | One linear condition on three variables leaves two free parameters.
 M1#maths-u11-04-q2@1: Which subset of ℝ^{2} is a subspace? | The line y = 3x | The line y = 3x + 1 | The circle x^{2} + y^{2} = 1 | The first quadrant | The set {(1, 1)} | Only y = 3x passes through the origin and is closed under both operations.
-M3#maths-u11-04-q3@2: Why is the set of solutions of Ax = b (with b ≠ 0) never a subspace? | A·0 = 0 ≠ b, so the zero vector isn't a solution | It has too many solutions | A must be square | It's always empty | It is a subspace | Every subspace contains 0, which fails Ax = b when b ≠ 0.
+M3#maths-u11-04-q3@2: Why is the set of solutions of Ax = b (with b ≠ 0) never a subspace? | A·0 = 0 ≠ b, so the zero vector isn't a solution | It always has too many solutions to be a subspace | A must be a square matrix for it to be a subspace | The solution set is always empty when b ≠ 0 | It is a subspace, as sums of solutions are solutions | Every subspace contains 0, which fails Ax = b when b ≠ 0.
 
 ## Linear Combinations
 S: A linear combination adds scalar multiples of vectors: c₁v₁ + c₂v₂ + … + c_{k}v_{k}. Asking which vectors can be built this way, and with which coefficients, is the central question behind linear systems, span and bases.
@@ -211,7 +211,7 @@ SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, 
 SRC: Axler S, Linear Algebra Done Right (4th edn, Springer 2024) | textbook | 2024 | https://linear.axler.net/
 NUM1#maths-u11-06-q1@1: What is the dimension of span{(1, 2), (2, 4)}? | 1 | 0 |  | (2, 4) = 2(1, 2), so the span is a single line.
 M1#maths-u11-06-q2@1: What is span{(1, 0, 0), (0, 1, 0)} in ℝ^{3}? | The xy-plane | All of ℝ^{3} | The x-axis | A line through (1, 1, 0) | The z-axis | Combinations (a, b, 0) fill the plane z = 0.
-M2#maths-u11-06-q3@2: Adding a vector w to a set S doesn't change span(S). What does that tell you? | w is already a linear combination of the vectors in S | w is the zero vector only | S spans the whole space | w is perpendicular to S | Nothing | A new vector enlarges the span only if it's outside it.
+M2#maths-u11-06-q3@2: Adding a vector w to a set S doesn't change span(S). What does that tell you? | w is already a linear combination of the vectors in S | w must be the zero vector and nothing else | S must already span the whole vector space | w is perpendicular to every vector in S | Nothing at all can be concluded about w | A new vector enlarges the span only if it's outside it.
 
 ## Linear Independence
 S: Vectors are linearly independent when none of them can be built from the others. Independence means no redundancy, and it's exactly what makes coordinates unique and bases efficient.
@@ -494,7 +494,7 @@ SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, 
 SRC: Department for Education, AS and A level further mathematics subject content | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics
 NUM1#maths-u11-14-q1@1: A has determinant 4. Find det(A^{−1}). | 0.25 | 0.0001 |  | det(A^{−1}) = 1/det A = ¼.
 M1#maths-u11-14-q2@1: Which matrix is singular? | [[2, 4], [1, 2]] | [[1, 2], [3, 4]] | [[1, 0], [0, 1]] | [[0, 1], [1, 0]] | [[3, 1], [1, 3]] | det [[2, 4], [1, 2]] = 2 × 2 − 4 × 1 = 0, so it has no inverse.
-M3#maths-u11-14-q3@2: Why is solving Ax = b by computing A^{−1}b usually avoided numerically? | Elimination is cheaper and less sensitive to rounding | Inverses never exist | It gives the wrong answer exactly | It needs complex numbers | It isn't avoided | Forming A^{−1} costs more and amplifies rounding errors.
+M3#maths-u11-14-q3@2: Why is solving Ax = b by computing A^{−1}b usually avoided numerically? | Elimination is cheaper and less sensitive to rounding | Inverse matrices never exist for real problems | It gives exactly the wrong answer every time | Computing the inverse needs complex numbers | It isn't avoided: it is the standard method | Forming A^{−1} costs more and amplifies rounding errors.
 M2#maths-u11-14-q4@2: Why does a matrix with determinant 0 have no inverse? | Different inputs land on the same output, so the map can't be undone | All of its entries must be zero, so there is nothing to invert | Determinants have no bearing on whether a matrix is invertible | Every square matrix has an inverse, including singular ones | Its inverse is the zero matrix, which undoes nothing useful | Area collapses to zero, so the map isn't one-to-one.
 
 ## Determinants
@@ -608,7 +608,7 @@ SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Pres
 SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, Pearson 2021) | textbook | 2021 | https://www.pearson.com/
 NUM1#maths-u11-17-q1@1: What is the dimension of the column space of a 4 × 6 matrix with rank 3? | 3 | 0 |  | dim col(A) = rank = 3.
 M1#maths-u11-17-q2@1: Which vector is in the column space of [[1, 0], [0, 1], [0, 0]]? | (2, 5, 0) | (0, 0, 1) | (1, 1, 1) | (3, 0, 2) | (0, 1, 4) | Combinations of the columns have third component 0.
-M2#maths-u11-17-q3@2: Why take basis vectors from the original matrix's pivot columns rather than the reduced matrix? | Row operations change the column space but keep column dependencies | The reduced matrix has no columns | The original has fewer columns | They give the same vectors | It doesn't matter | Row operations preserve which columns are independent, not the columns themselves.
+M2#maths-u11-17-q3@2: Why take basis vectors from the original matrix's pivot columns rather than the reduced matrix? | Row operations change the column space but keep column dependencies | The reduced matrix has no columns left after row operations | The original matrix has fewer columns than the reduced matrix | They give exactly the same vectors, so either can be used | It doesn't matter which matrix the columns are taken from | Row operations preserve which columns are independent, not the columns themselves.
 
 ## Row Space
 S: The row space of a matrix is the span of its rows. Row operations don't change it, so the non-zero rows of an echelon form give a basis, and it's the orthogonal complement of the null space.
@@ -675,7 +675,7 @@ SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, 
 SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Press 2023) | textbook | 2023 | https://math.mit.edu/~gs/linearalgebra/
 NUM1#maths-u11-19-q1@1: A is 4 × 7 with rank 4. What is the nullity? | 3 | 0 |  | 7 − 4 = 3 free variables.
 M1#maths-u11-19-q2@1: Which vector is in the null space of [[1, 1], [2, 2]]? | (1, −1) | (1, 1) | (2, 1) | (0, 1) | (1, 2) | Multiplying gives (1 − 1, 2 − 2) = (0, 0), so (1, −1) is in the null space.
-M3#maths-u11-19-q3@2: Ax = b has a solution x_{p}, and null(A) is a line. How many solutions are there? | Infinitely many, forming a line through x_{p} | Exactly one | Exactly two | None | It depends on b only | Every x_{p} + tn (n spanning the null space) solves the system.
+M3#maths-u11-19-q3@2: Ax = b has a solution x_{p}, and null(A) is a line. How many solutions are there? | Infinitely many, forming a line through x_{p} | Exactly one solution, which is x_{p} itself | Exactly two solutions, x_{p} and −x_{p} | None, since the null space is non-trivial | A number that depends only on b, not on A | Every x_{p} + tn (n spanning the null space) solves the system.
 
 ## Systems of Linear Equations
 S: Systems of linear equations appear everywhere: balancing chemical reactions, network flows, economics, circuits and fitting curves. Gaussian elimination solves them systematically and shows whether there are no, one or infinitely many solutions.
@@ -710,7 +710,7 @@ SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, 
 SRC: Department for Education, AS and A level further mathematics subject content | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics
 NUM1#maths-u11-20-q1@1: Solve x + y = 5, x − y = 1. Give x. | 3 | 0 |  | Adding gives 2x = 6, so x = 3 (and y = 2).
 M1#maths-u11-20-q2@1: The system x + y = 2, 2x + 2y = 5 has how many solutions? | None | One | Two | Infinitely many | Three | The second equation would need x + y = 2.5, contradicting the first.
-M2#maths-u11-20-q3@2: Why is partial pivoting used in Gaussian elimination? | Choosing large pivots limits the growth of rounding errors | It reduces the number of equations | It makes matrices symmetric | It avoids back-substitution | It's required for exact arithmetic | Dividing by tiny pivots magnifies errors.
+M2#maths-u11-20-q3@2: Why is partial pivoting used in Gaussian elimination? | Choosing large pivots limits the growth of rounding errors | It reduces the number of equations that need to be solved | It makes the coefficient matrix symmetric before elimination | It avoids the need for back-substitution at the end | It is only required when using exact rational arithmetic | Dividing by tiny pivots magnifies errors.
 
 ## Linear Transformations
 S: A linear transformation is a function between vector spaces that respects addition and scaling. Every linear map between finite-dimensional spaces is given by a matrix, so rotations, reflections, projections and shears can all be computed by multiplication.
@@ -784,7 +784,7 @@ SRC: Axler S, Linear Algebra Done Right (4th edn, Springer 2024) | textbook | 20
 SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, Pearson 2021) | textbook | 2021 | https://www.pearson.com/
 NUM1#maths-u11-22-q1@1: In the example, what is the second new coordinate of v = (4, 3)? | 2 | 0 |  | [v]_{new} = (1, 2).
 M1#maths-u11-22-q2@1: The basis {(1, 0), (0, 2)} is used. What are the coordinates of (3, 4)? | (3, 2) | (3, 4) | (3, 8) | (1, 2) | (4, 3) | Solve a(1, 0) + b(0, 2) = (3, 4): a = 3 and 2b = 4, so the coordinates are (3, 2).
-M2#maths-u11-22-q3@2: Why are orthonormal bases convenient for changing coordinates? | The inverse of the change-of-basis matrix is just its transpose | They have no coordinates | They make every matrix diagonal | They only exist in 2D | They aren't convenient | With orthonormal columns PᵀP = I, so P^{−1} = Pᵀ and no matrix inversion is needed.
+M2#maths-u11-22-q3@2: Why are orthonormal bases convenient for changing coordinates? | The inverse of the change-of-basis matrix is just its transpose | The coordinates of every vector are the same in any such basis | They make every linear map have a diagonal matrix | They only exist in two-dimensional vector spaces | They aren't convenient: the inverse must be computed | With orthonormal columns PᵀP = I, so P^{−1} = Pᵀ and no matrix inversion is needed.
 
 ## Similarity Transformations
 S: Two matrices are similar when they represent the same linear map in different bases: B = P^{−1}AP. Similar matrices share all basis-independent features (eigenvalues, trace, determinant, rank), so similarity is how we find the simplest form of a map.
@@ -855,9 +855,9 @@ SUM: They sum to the trace.
 SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Press 2023) | textbook | 2023 | https://math.mit.edu/~gs/linearalgebra/
 SRC: Department for Education, AS and A level further mathematics subject content | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics
 NUM1#maths-u11-24-q1@1: Find the product of the eigenvalues of [[4, 1], [2, 3]]. | 10 | 0 |  | The product of eigenvalues equals the determinant, 10.
-M1#maths-u11-24-q2@1: A has eigenvalue 3. What is an eigenvalue of A^{2} + I? | 10 | 9 | 4 | 3 | 7 | If Av = 3v, then (A^{2} + I)v = (9 + 1)v.
-M2#maths-u11-24-q3@2: Why does a singular matrix have 0 as an eigenvalue? | Some non-zero v has Av = 0 = 0v | Its trace is zero | Its entries are zero | It has no eigenvalues | It doesn't | Singular means a non-trivial null space, which is the eigenspace for 0.
-M2#maths-u11-24-q4@2: Why does the rotation matrix [[0, −1], [1, 0]] have no real eigenvalues? | It turns every vector 90°, so none is just stretched (λ = ±i) | Its determinant is zero | It has one repeated eigenvalue 1 | All matrices have real eigenvalues | Its eigenvalues are 0 | The characteristic equation λ^{2} + 1 = 0 has no real roots.
+M1#maths-u11-24-q2@1: A has eigenvalue 3. What is an eigenvalue of A^{2} + I? | 10 | 9 | 4 | 16 | 7 | If Av = 3v, then (A^{2} + I)v = (9 + 1)v.
+M2#maths-u11-24-q3@2: Why does a singular matrix have 0 as an eigenvalue? | Some non-zero v has Av = 0 = 0v | Its trace must be equal to zero | All of its entries are zero | It has no eigenvalues at all | It doesn't always have 0 as one | Singular means a non-trivial null space, which is the eigenspace for 0.
+M2#maths-u11-24-q4@2: Why does the rotation matrix [[0, −1], [1, 0]] have no real eigenvalues? | It turns every vector 90°, so none is just stretched (λ = ±i) | Its determinant is zero, so the characteristic equation has no roots | It has one repeated eigenvalue 1, which is not counted as real | It has the real eigenvalues ±1, from the off-diagonal entries | Its eigenvalues are both 0, because its diagonal entries are zero | The characteristic equation λ^{2} + 1 = 0 has no real roots.
 
 ## Eigenvectors
 S: An eigenvector is a direction a linear map doesn't turn: it's only stretched by its eigenvalue. Eigenvectors give the natural axes of a transformation, the modes of a vibrating system and the long-run state of a Markov chain.
@@ -894,7 +894,7 @@ SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Pres
 SRC: Brin S, Page L, The anatomy of a large-scale hypertextual Web search engine, Computer Networks and ISDN Systems 30, 107 | journal | 1998 | https://doi.org/10.1016/S0169-7552(98)00110-X
 NUM1#maths-u11-25-q1@1: The transition matrix [[0.9, 0.2], [0.1, 0.8]] has steady state (p, 1 − p). Find p to 4 decimal places. | 0.6667 | 0.0001 |  | Solve 0.9p + 0.2(1 − p) = p: 0.2 = 0.3p, so p = 2/3.
 M1#maths-u11-25-q2@1: Which is an eigenvector of [[2, 0], [0, 5]]? | (0, 1) | (1, 1) | (1, 2) | (2, 5) | (1, −1) | A diagonal matrix scales each axis: A(0, 1) = (0, 5) = 5(0, 1), an eigenvector for 5.
-M2#maths-u11-25-q3@2: What does the power method compute? | The dominant eigenvector, by repeatedly multiplying by A | All eigenvalues at once | The determinant | The inverse matrix | The smallest eigenvalue directly | Aⁿx aligns with the eigenvector of largest |λ|.
+M2#maths-u11-25-q3@2: What does the power method compute? | The dominant eigenvector, by repeatedly multiplying by A | All of the eigenvalues of A at once, by iteration | The determinant of A, by multiplying its pivots | The inverse matrix, by repeatedly multiplying by A | The smallest eigenvalue directly, by powers of A | Aⁿx aligns with the eigenvector of largest |λ|.
 M2#maths-u11-25-q4@2: What are the eigenvectors of [[2, 0], [0, 3]]? | Multiples of (1, 0) (λ = 2) and of (0, 1) (λ = 3) | Only multiples of (1, 1), with eigenvalue 5 | Every vector in the plane, with eigenvalue 2 | None at all, since the matrix is diagonal already | Only (2, 3), the vector of diagonal entries | A diagonal matrix stretches each axis by its diagonal entry.
 
 ## Eigenspaces
@@ -961,7 +961,7 @@ SRC: Horn RA, Johnson CR, Matrix Analysis (2nd edn, Cambridge University Press 2
 SRC: Axler S, Linear Algebra Done Right (4th edn, Springer 2024) | textbook | 2024 | https://linear.axler.net/
 NUM1#maths-u11-27-q1@1: For [[1, 2], [3, 4]], what is the constant term of λ^{2} − (tr A)λ + det A? | -2 | 0 |  | det A = 4 − 6 = −2.
 M1#maths-u11-27-q2@1: Using A^{2} = 5A + 2I for A = [[1, 2], [3, 4]], which expression equals A^{−1}? | (A − 5I)/2 | (5I − A)/2 | (A + 5I)/2 | 2A − 5I | A/2 | Rearrange A^{2} − 5A = 2I as A(A − 5I) = 2I, so A^{−1} = (A − 5I)/2.
-M3#maths-u11-27-q3@2: Why are large-matrix eigenvalues not computed from the characteristic polynomial? | Polynomial roots are very sensitive to rounding, so direct iterative methods are more accurate | Characteristic polynomials don't exist for large matrices | The roots are always complex | It's faster to use determinants only | They are computed that way | Tiny coefficient errors can move roots a lot; the QR algorithm works on A directly.
+M3#maths-u11-27-q3@2: Why are large-matrix eigenvalues not computed from the characteristic polynomial? | Polynomial roots are very sensitive to rounding, so direct iterative methods are more accurate | Characteristic polynomials don't exist for matrices larger than about 4 × 4 | The roots of the characteristic polynomial are always complex for large matrices | It is faster to compute determinants only, so the polynomial is never needed | They are computed that way, by finding the polynomial's roots numerically | Tiny coefficient errors can move roots a lot; the QR algorithm works on A directly.
 
 ## Diagonalisation
 S: Diagonalising a matrix means writing it as A = PDP^{−1} with D diagonal. In the eigenvector basis the map just scales each axis, so powers, exponentials and long-term behaviour become easy to compute.
@@ -996,7 +996,7 @@ SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Pres
 SRC: Department for Education, AS and A level further mathematics subject content | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-further-mathematics
 NUM1#maths-u11-28-q1@1: For the example, what is the largest eigenvalue of A^{3}? | 125 | 0 |  | 5^{3} = 125.
 M1#maths-u11-28-q2@1: Which matrix is not diagonalisable? | [[2, 1], [0, 2]] | [[2, 0], [0, 3]] | [[1, 2], [2, 1]] | [[0, 1], [1, 0]] | [[4, 1], [2, 3]] | λ = 2 is repeated with only one independent eigenvector.
-M2#maths-u11-28-q3@2: Why does the largest eigenvalue dominate A^{k}x for large k? | Its power grows fastest, swamping the other components | It's always positive | Other eigenvectors vanish immediately | A^{k} becomes diagonal | It doesn't | Writing x in the eigenbasis, each component is multiplied by λ_{i}^{k}.
+M2#maths-u11-28-q3@2: Why does the largest eigenvalue dominate A^{k}x for large k? | Its power grows fastest, swamping the other components | It is always positive, so its powers never change sign | The other eigenvectors vanish after the first multiplication | A^{k} becomes a diagonal matrix for large enough k | It doesn't: the smallest eigenvalue dominates instead | Writing x in the eigenbasis, each component is multiplied by λ_{i}^{k}.
 
 ## Jordan Normal Form
 S: Not every matrix can be diagonalised, but every complex matrix is similar to a Jordan normal form: nearly diagonal, with some 1s just above the diagonal. It completely classifies matrices up to similarity and explains terms like te^{λt} in differential equations.
@@ -1063,7 +1063,7 @@ SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Pres
 SRC: Horn RA, Johnson CR, Matrix Analysis (2nd edn, Cambridge University Press 2013) | textbook | 2013 | https://www.cambridge.org/
 NUM1#maths-u11-30-q1@1: Find the sum of the eigenvalues of [[2, 1], [1, 2]]. | 4 | 0 |  | The trace 2 + 2 = 4 equals the sum (1 + 3).
 M1#maths-u11-30-q2@1: Which quadratic form corresponds to [[1, 3], [3, 4]]? | x^{2} + 6xy + 4y^{2} | x^{2} + 3xy + 4y^{2} | x^{2} + 9xy + 4y^{2} | 4x^{2} + 6xy + y^{2} | x^{2} + 4y^{2} | The off-diagonal 3 appears twice, giving 2 × 3 = 6xy.
-M3#maths-u11-30-q3@2: Why are eigenvectors of a symmetric matrix for different eigenvalues orthogonal? | λ₁ v₁ · v₂ = Av₁ · v₂ = v₁ · Av₂ = λ₂ v₁ · v₂, forcing v₁ · v₂ = 0 | Symmetric matrices have only one eigenvalue | All eigenvectors are unit vectors | It's a coincidence | They aren't | Symmetry lets A move across the dot product, and λ₁ ≠ λ₂.
+M3#maths-u11-30-q3@2: Why are eigenvectors of a symmetric matrix for different eigenvalues orthogonal? | λ₁ v₁ · v₂ = Av₁ · v₂ = v₁ · Av₂ = λ₂ v₁ · v₂, forcing v₁ · v₂ = 0 | Symmetric matrices have only one distinct eigenvalue, so all eigenvectors line up | All eigenvectors are unit vectors, and unit vectors are always orthogonal | It is a coincidence that happens for most, but not all, symmetric matrices | They aren't orthogonal in general; only diagonal matrices have this property | Symmetry lets A move across the dot product, and λ₁ ≠ λ₂.
 
 ## Hermitian Matrices
 S: A Hermitian matrix equals its own conjugate transpose: the complex counterpart of a real symmetric matrix. Hermitian matrices have real eigenvalues and orthonormal eigenvectors, which is why they represent measurable quantities in quantum mechanics.
@@ -1098,7 +1098,7 @@ SRC: Horn RA, Johnson CR, Matrix Analysis (2nd edn, Cambridge University Press 2
 SRC: Nielsen MA, Chuang IL, Quantum Computation and Quantum Information (10th anniversary edn, Cambridge University Press 2010) | textbook | 2010 | https://www.cambridge.org/
 NUM1#maths-u11-31-q1@1: Find the larger eigenvalue of [[2, i], [−i, 2]]. | 3 | 0 |  | (2 − λ)^{2} = 1 gives λ = 1 or 3.
 M1#maths-u11-31-q2@1: Which matrix is Hermitian? | [[1, 2 + i], [2 − i, 3]] | [[1, 2 + i], [2 + i, 3]] | [[i, 0], [0, 1]] | [[1, i], [i, 1]] | [[0, 1], [−1, 0]] | Real diagonal and conjugate off-diagonal pairs.
-M2#maths-u11-31-q3@2: Why must quantum observables be Hermitian? | Their eigenvalues (possible measurements) must be real | Hermitian matrices are always diagonal | They make states unnormalised | Quantum mechanics uses only real matrices | They needn't be | Hermitian operators have real spectra and orthogonal eigenstates.
+M2#maths-u11-31-q3@2: Why must quantum observables be Hermitian? | Their eigenvalues (possible measurements) must be real | Hermitian matrices are always diagonal in every basis | They make quantum states unnormalised after measurement | Quantum mechanics only ever uses real-valued matrices | They needn't be: any matrix can be an observable | Hermitian operators have real spectra and orthogonal eigenstates.
 
 ## Positive Definite Matrices
 S: A symmetric matrix is positive definite when xᵀAx > 0 for every non-zero x. Such matrices describe bowls: energy, covariance and the curvature at a minimum. They're the matrices for which Cholesky factorisation and many optimisation methods work.
@@ -1132,7 +1132,7 @@ SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Pres
 SRC: Horn RA, Johnson CR, Matrix Analysis (2nd edn, Cambridge University Press 2013) | textbook | 2013 | https://www.cambridge.org/
 NUM1#maths-u11-32-q1@1: Find the determinant of [[2, −1], [−1, 2]]. | 3 | 0 |  | 4 − 1 = 3, the second leading minor.
 M1#maths-u11-32-q2@1: Which matrix is positive definite? | [[3, 1], [1, 2]] | [[1, 3], [3, 1]] | [[−1, 0], [0, 2]] | [[0, 0], [0, 1]] | [[2, 3], [3, 2]] | It's symmetric with leading minors 3 > 0 and 3 × 2 − 1 = 5 > 0, so Sylvester's test passes.
-M2#maths-u11-32-q3@2: Why are covariance matrices positive semi-definite? | xᵀΣx is the variance of the combination xᵀX, which can't be negative | They're always diagonal | All covariances are positive | They have unit determinant | They aren't | For any weights x, xᵀΣx is the variance of xᵀX, and a variance can never be negative.
+M2#maths-u11-32-q3@2: Why are covariance matrices positive semi-definite? | xᵀΣx is the variance of the combination xᵀX, which can't be negative | Covariance matrices are always diagonal, with non-negative entries | All covariances between variables are positive numbers | Covariance matrices always have a determinant equal to 1 | They aren't: covariance matrices can have negative eigenvalues | For any weights x, xᵀΣx is the variance of xᵀX, and a variance can never be negative.
 
 ## Inner Product Spaces
 S: An inner product generalises the dot product, giving lengths and angles in any vector space, including spaces of functions. It lets geometric ideas such as orthogonality and projection work for polynomials, signals and data.
@@ -1170,7 +1170,7 @@ SRC: Axler S, Linear Algebra Done Right (4th edn, Springer 2024) | textbook | 20
 SRC: Kreyszig E, Introductory Functional Analysis with Applications (Wiley 1978) | textbook | 1978 | https://www.wiley.com/
 NUM1#maths-u11-33-q1@1: With ⟨f, g⟩ = ∫₀¹ fg dx, find ⟨1, x⟩. | 0.5 | 0.0001 |  | ∫₀¹ x dx = ½.
 M1#maths-u11-33-q2@1: Which formula is an inner product on ℝ^{2}? | ⟨x, y⟩ = 2x₁y₁ + 3x₂y₂ | ⟨x, y⟩ = x₁y₁ − x₂y₂ | ⟨x, y⟩ = x₁y₂ | ⟨x, y⟩ = x₁ + y₁ | ⟨x, y⟩ = |x₁y₁| | Positive weights keep it symmetric, bilinear and positive definite.
-M2#maths-u11-33-q3@2: Why does ⟨x, y⟩ = x₁y₁ − x₂y₂ fail to be an inner product? | ⟨(0, 1), (0, 1)⟩ = −1 < 0, breaking positivity | It isn't symmetric | It isn't linear | It's always zero | It is one | Inner products need ⟨v, v⟩ > 0 for v ≠ 0.
+M2#maths-u11-33-q3@2: Why does ⟨x, y⟩ = x₁y₁ − x₂y₂ fail to be an inner product? | ⟨(0, 1), (0, 1)⟩ = −1 < 0, breaking positivity | It isn't symmetric in its two arguments x and y | It isn't linear in its first argument x | It is always zero for every pair of vectors | It is an inner product on ℝ^{2} after all | Inner products need ⟨v, v⟩ > 0 for v ≠ 0.
 
 ## Norms
 S: A norm measures the size of a vector. Different norms (the Euclidean length, the sum of absolute values, the maximum entry) suit different problems, and matrix norms measure how much a matrix can stretch vectors.
@@ -1242,7 +1242,7 @@ SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Pres
 SRC: Trefethen LN, Bau D, Numerical Linear Algebra (SIAM 1997) | textbook | 1997 | https://epubs.siam.org/
 NUM1#maths-u11-35-q1@1: In the example, find c₁ to 3 decimal places. | 2.828 | 0.001 |  | 2√2 ≈ 2.828.
 M1#maths-u11-35-q2@1: Which matrix is orthogonal? | [[0, 1], [1, 0]] | [[1, 1], [0, 1]] | [[2, 0], [0, 2]] | [[1, 2], [3, 4]] | [[1, 1], [1, 1]] | Its columns are orthonormal: it's a reflection.
-M2#maths-u11-35-q3@2: Why are orthogonal matrices numerically ideal? | They don't amplify errors: ‖Qx‖ = ‖x‖ and their condition number is 1 | They're always diagonal | They have no inverses | Their entries are integers | They aren't ideal | Preserving norms means rounding errors aren't magnified.
+M2#maths-u11-35-q3@2: Why are orthogonal matrices numerically ideal? | They don't amplify errors: ‖Qx‖ = ‖x‖ and their condition number is 1 | They are always diagonal, so no arithmetic is needed to apply them | They have no inverses, so they can't introduce extra rounding errors | Their entries are always integers, so no rounding happens | They aren't ideal: their condition number is always very large | Preserving norms means rounding errors aren't magnified.
 
 ## Orthogonal Projections
 S: An orthogonal projection drops a vector onto a subspace at right angles, giving the closest point in that subspace. Projections are behind least squares, best approximations and the geometry of regression.
@@ -1276,7 +1276,7 @@ SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Pres
 SRC: Lay DC, Lay SR, McDonald JJ, Linear Algebra and Its Applications (6th edn, Pearson 2021) | textbook | 2021 | https://www.pearson.com/
 NUM1#maths-u11-36-q1@1: Find the distance from (1, 2, 3) to the line through (1, 1, 1), to 3 decimal places. | 1.414 | 0.001 |  | The error vector (−1, 0, 1) has length √2 ≈ 1.414.
 M1#maths-u11-36-q2@1: What is the projection of (4, 3) onto the x-axis? | (4, 0) | (0, 3) | (4, 3) | (3, 0) | (5, 0) | Dropping perpendicularly onto the x-axis keeps x and zeroes y.
-M3#maths-u11-36-q3@2: Why is the least squares fit the projection of b onto col(A)? | It minimises ‖Ax − b‖, and the closest point in a subspace is the orthogonal projection | It makes Ax equal to b exactly | It uses the largest eigenvalue | It ignores the columns of A | It isn't | Minimising distance to a subspace gives a perpendicular residual: Aᵀ(b − Ax̂) = 0.
+M3#maths-u11-36-q3@2: Why is the least squares fit the projection of b onto col(A)? | It minimises ‖Ax − b‖, and the closest point in a subspace is the orthogonal projection | It makes Ax equal to b exactly, which is the projection of b onto col(A) | It uses the largest eigenvalue of A to project b onto the column space | It ignores the columns of A and projects b onto the row space instead | It isn't: the least squares fit is the projection of b onto null(A) | Minimising distance to a subspace gives a perpendicular residual: Aᵀ(b − Ax̂) = 0.
 
 ## Gram–Schmidt Process
 S: The Gram–Schmidt process turns any linearly independent set into an orthonormal one spanning the same space. It subtracts each vector's components along earlier ones and normalises, and it's the idea behind the QR decomposition.
@@ -1309,7 +1309,7 @@ SRC: Trefethen LN, Bau D, Numerical Linear Algebra (SIAM 1997) | textbook | 1997
 SRC: Strang G, Introduction to Linear Algebra (6th edn, Wellesley-Cambridge Press 2023) | textbook | 2023 | https://math.mit.edu/~gs/linearalgebra/
 NUM1#maths-u11-37-q1@1: Find ‖u₂‖ = ‖(½, −½, 1)‖ to 4 decimal places. | 1.2247 | 0.0001 |  | √(0.25 + 0.25 + 1) = √1.5 ≈ 1.2247.
 M1#maths-u11-37-q2@1: Applying Gram–Schmidt to (3, 4) gives which first vector? | (0.6, 0.8) | (3, 4) | (0.8, 0.6) | (1, 1) | (0.75, 1) | The first step just normalises: (3, 4) has length 5, giving (0.6, 0.8).
-M2#maths-u11-37-q3@2: Why is modified Gram–Schmidt preferred to the classical version? | It keeps vectors closer to orthogonal in floating-point arithmetic | It uses fewer vectors | It needs no normalisation | It works only on square matrices | It isn't preferred | Subtracting components one at a time reduces the build-up of rounding errors.
+M2#maths-u11-37-q3@2: Why is modified Gram–Schmidt preferred to the classical version? | It keeps vectors closer to orthogonal in floating-point arithmetic | It uses fewer vectors to build the orthonormal basis | It needs no normalisation of the vectors at any stage | It only works on square matrices, where it is exact | It isn't preferred: the classical version is more stable | Subtracting components one at a time reduces the build-up of rounding errors.
 
 ## Matrix Decomposition
 S: A matrix decomposition writes a matrix as a product of simpler matrices: triangular, orthogonal or diagonal. Choosing the right one turns hard problems (solving systems, least squares, eigenvalues, compression) into easy steps.
@@ -1343,8 +1343,8 @@ SUM: Choose by the matrix's structure.
 SRC: Golub GH, Van Loan CF, Matrix Computations (4th edn, Johns Hopkins University Press 2013) | textbook | 2013 | https://www.press.jhu.edu/
 SRC: Anderson E et al, LAPACK Users' Guide (3rd edn, SIAM 1999) | guidance | 1999 | https://www.netlib.org/lapack/lug/
 NUM1#maths-u11-38-q1@1: In the example, find x₁. | 1.5 | 0.0001 |  | Back substitution gives x₁ = (4 − 1)/2 = 1.5.
-M1#maths-u11-38-q2@1: Which decomposition is best for computing a low-rank approximation of an image? | The singular value decomposition | LU decomposition | Cholesky decomposition | Jordan form | Row echelon form | Truncating the SVD gives the best low-rank approximation.
-M2#maths-u11-38-q3@2: Why factorise A once when solving Ax = b for 100 different b? | Factorising costs ~n^{3} once; each extra solve costs only ~n^{2} | Each b needs its own factorisation | Factorisation changes the solution | It's slower overall | It doesn't matter | Reusing L and U turns 100 expensive solves into cheap triangular ones.
+M1#maths-u11-38-q2@1: Which decomposition is best for computing a low-rank approximation of an image? | The singular value decomposition | The LU decomposition with pivoting | The Cholesky decomposition | The Jordan normal form | The reduced row echelon form | Truncating the SVD gives the best low-rank approximation.
+M2#maths-u11-38-q3@2: Why factorise A once when solving Ax = b for 100 different b? | Factorising costs ~n^{3} once; each extra solve costs only ~n^{2} | Each b needs its own new factorisation, so nothing is saved | Factorising changes the solution, so it must be done once only | It is slower overall, but it is more accurate for each b | It doesn't matter: each solve costs ~n^{3} either way | Reusing L and U turns 100 expensive solves into cheap triangular ones.
 
 ## LU Decomposition
 S: LU decomposition writes a square matrix as a lower triangular L times an upper triangular U. It's Gaussian elimination recorded as matrices, and with row pivoting it's the standard way to solve general linear systems.
@@ -1414,7 +1414,7 @@ SRC: Trefethen LN, Bau D, Numerical Linear Algebra (SIAM 1997) | textbook | 1997
 SRC: Householder AS, Unitary triangularization of a nonsymmetric matrix, Journal of the ACM 5(4), 339 | journal | 1958 | https://doi.org/10.1145/320941.320947
 NUM1#maths-u11-40-q1@1: In the example, find r₂₂. | 3 | 0 |  | The remaining component (−2.4, 1.8) has length 3.
 M1#maths-u11-40-q2@1: What kind of matrix is Q in A = QR? | One with orthonormal columns | Upper triangular | Diagonal | Symmetric positive definite | Singular | Q collects an orthonormal basis for col(A).
-M2#maths-u11-40-q3@2: Why is QR preferred to the normal equations for ill-conditioned least squares? | Forming AᵀA squares the condition number, losing accuracy | QR is always faster | The normal equations have no solution | QR needs no arithmetic | It isn't preferred | κ(AᵀA) = κ(A)^{2}, so the normal equations amplify errors.
+M2#maths-u11-40-q3@2: Why is QR preferred to the normal equations for ill-conditioned least squares? | Forming AᵀA squares the condition number, losing accuracy | QR is always faster than solving the normal equations | The normal equations have no solution for ill-conditioned A | QR needs no floating-point arithmetic, so it is exact | It isn't preferred: the normal equations are more accurate | κ(AᵀA) = κ(A)^{2}, so the normal equations amplify errors.
 
 ## Cholesky Decomposition
 S: The Cholesky decomposition writes a symmetric positive definite matrix as LLᵀ, a lower triangular matrix times its transpose. It's about twice as fast as LU, very stable, and doubles as a test for positive definiteness.
@@ -1449,7 +1449,7 @@ SRC: Golub GH, Van Loan CF, Matrix Computations (4th edn, Johns Hopkins Universi
 SRC: Glasserman P, Monte Carlo Methods in Financial Engineering (Springer 2003) | textbook | 2003 | https://link.springer.com/
 NUM1#maths-u11-41-q1@1: For A = [[9, 3], [3, 5]], find l₂₂ in the Cholesky factor. | 2 | 0 |  | l₁₁ = 3, l₂₁ = 1, l₂₂ = √(5 − 1) = 2.
 M1#maths-u11-41-q2@1: Which matrix has a Cholesky decomposition? | [[4, 2], [2, 3]] | [[1, 2], [2, 1]] | [[0, 1], [1, 0]] | [[−1, 0], [0, 1]] | [[1, 3], [2, 1]] | It's symmetric with positive leading minors (4 and 8).
-M2#maths-u11-41-q3@2: Why is Cholesky about twice as fast as LU? | Symmetry means only one triangular factor needs computing | It uses fewer rows | It skips the diagonal | It works only on 2 × 2 matrices | It isn't faster | A = LLᵀ needs only L, half the work of separate L and U.
+M2#maths-u11-41-q3@2: Why is Cholesky about twice as fast as LU? | Symmetry means only one triangular factor needs computing | It works on fewer rows of the matrix than LU does | It skips the diagonal entries of the matrix entirely | It only works on 2 × 2 matrices, which are fast to factorise | It isn't faster: both take exactly the same work | A = LLᵀ needs only L, half the work of separate L and U.
 
 ## Singular Value Decomposition (SVD)
 S: The singular value decomposition writes any matrix as A = UΣVᵀ: a rotation, a stretch and another rotation. It exists for every matrix, reveals rank and conditioning, and gives the best low-rank approximations used in compression, recommendation systems and data analysis.
@@ -1518,7 +1518,7 @@ SRC: Jolliffe IT, Cadima J, Principal component analysis: a review and recent de
 SRC: James G, Witten D, Hastie T, Tibshirani R, An Introduction to Statistical Learning (2nd edn, Springer 2021) | textbook | 2021 | https://www.statlearning.com/
 NUM1#maths-u11-43-q1@1: In the example, what percentage of variance does PC1 explain, to 1 decimal place? | 85.7 | 0.05 | % | 6/7 ≈ 85.7%.
 M1#maths-u11-43-q2@1: How are principal components computed in practice? | From the SVD of the centred data matrix | From the determinant of the data | From the row echelon form | From the mean of each variable | By sorting the data | The right singular vectors of centred data are the principal directions.
-M2#maths-u11-43-q3@2: Two variables have perfect correlation. What does PCA give? | One component with all the variance and one with none | Two equal components | No components | Components along the axes | Negative variance | All points lie on a line, so a single direction carries everything.
+M2#maths-u11-43-q3@2: Two variables have perfect correlation. What does PCA give? | One component with all the variance and one with none | Two components that share the variance equally | No components, since the variables are redundant | Two components lying along the original axes | One component with negative variance | All points lie on a line, so a single direction carries everything.
 
 ## Sparse Matrices
 S: A sparse matrix is mostly zeros. Matrices from networks, finite elements and text data can have millions of rows but only a few non-zeros per row; storing and computing with only the non-zeros makes such problems solvable.
@@ -1552,7 +1552,7 @@ SRC: Davis TA, Direct Methods for Sparse Linear Systems (SIAM 2006) | textbook |
 SRC: Saad Y, Iterative Methods for Sparse Linear Systems (2nd edn, SIAM 2003) | textbook | 2003 | https://www-users.cse.umn.edu/~saad/IterMethBook_2ndEd.pdf
 NUM1#maths-u11-44-q1@1: How many non-zeros does a 10 × 10 tridiagonal matrix have? | 28 | 0 |  | 3 × 10 − 2 = 28.
 M1#maths-u11-44-q2@1: Which method needs only matrix-vector products with A? | The conjugate gradient method | Dense LU decomposition | Computing A^{−1} explicitly | Cramer's rule | Gauss–Jordan on the full matrix | Krylov iterative methods use A only through products Av.
-M2#maths-u11-44-q3@2: Why do sparse direct solvers reorder the matrix first? | A good ordering reduces fill-in, saving memory and time | Reordering changes the solution | It makes the matrix dense | It's required for symmetry | It doesn't help | Elimination order determines how many zeros become non-zero.
+M2#maths-u11-44-q3@2: Why do sparse direct solvers reorder the matrix first? | A good ordering reduces fill-in, saving memory and time | Reordering the rows changes the solution of the system | Reordering makes the sparse matrix dense before solving | Reordering is required to make the matrix symmetric | It doesn't help: the fill-in is the same for any order | Elimination order determines how many zeros become non-zero.
 
 ## Block Matrices
 S: Partitioning a matrix into blocks lets you treat submatrices as single entries. Block multiplication, block triangular structure and the Schur complement simplify proofs, algorithms and the analysis of coupled systems.
@@ -1586,7 +1586,7 @@ SRC: Zhang F (ed), The Schur Complement and Its Applications (Springer 2005) | t
 SRC: Horn RA, Johnson CR, Matrix Analysis (2nd edn, Cambridge University Press 2013) | textbook | 2013 | https://www.cambridge.org/
 NUM1#maths-u11-45-q1@1: In the example, what is the Schur complement S? | 2.5 | 0.0001 |  | 3 − 1 × ½ × 1 = 2.5.
 M1#maths-u11-45-q2@1: What is det [[A, 0], [0, D]] with det A = 3 and det D = 4? | 12 | 7 | 1 | 0 | 34 | Determinants of block diagonal matrices multiply: 3 × 4 = 12.
-M2#maths-u11-45-q3@2: Why must block multiplication keep the order of blocks? | Matrix blocks generally don't commute | Blocks are scalars | Order never matters | It changes the size | It doesn't need to | Each block product is a matrix product, which isn't commutative.
+M2#maths-u11-45-q3@2: Why must block multiplication keep the order of blocks? | Matrix blocks generally don't commute | Each block behaves like a scalar | The order of blocks never matters | Swapping blocks changes the size | It doesn't need to keep the order | Each block product is a matrix product, which isn't commutative.
 
 ## Numerical Linear Algebra
 S: Numerical linear algebra designs fast, accurate algorithms for matrix problems on real computers with finite precision. It underpins scientific computing, machine learning and engineering simulation, where matrices can have millions of rows.
@@ -1619,8 +1619,8 @@ SUM: Conditioning limits what any algorithm can do.
 SRC: Trefethen LN, Bau D, Numerical Linear Algebra (SIAM 1997) | textbook | 1997 | https://epubs.siam.org/
 SRC: Hestenes MR, Stiefel E, Methods of conjugate gradients for solving linear systems, Journal of Research of the National Bureau of Standards 49(6), 409 | journal | 1952 | https://doi.org/10.6028/jres.049.044
 NUM1#maths-u11-46-q1@1: For κ = 100, find the CG reduction factor (√κ − 1)/(√κ + 1) to 3 decimal places. | 0.818 | 0.001 |  | 9/11 ≈ 0.818.
-M1#maths-u11-46-q2@1: What does backward stability guarantee? | The computed answer is exact for slightly perturbed input | The answer is exactly right | The algorithm never rounds | The matrix is well conditioned | The method is iterative | Small backward error plus good conditioning gives accurate answers.
-M3#maths-u11-46-q3@2: An iterative solver converges slowly because κ(A) is huge. What usually helps most? | A good preconditioner that reduces the effective condition number | Using single precision | Removing pivoting | Inverting A explicitly | More digits in the answer | Preconditioning transforms the system so Krylov methods converge in far fewer steps.
+M1#maths-u11-46-q2@1: What does backward stability guarantee? | The computed answer is exact for slightly perturbed input | The computed answer is exactly right for the original input | The algorithm never needs to round any intermediate results | The matrix being used is guaranteed to be well conditioned | The method is iterative and converges for every starting point | Small backward error plus good conditioning gives accurate answers.
+M3#maths-u11-46-q3@2: An iterative solver converges slowly because κ(A) is huge. What usually helps most? | A good preconditioner that reduces the effective condition number | Switching to single-precision arithmetic to speed up each step | Removing pivoting so that fewer operations are needed per step | Computing the inverse of A explicitly and multiplying by it | Asking for more digits of accuracy in the final answer | Preconditioning transforms the system so Krylov methods converge in far fewer steps.
 
 ## Multilinear Algebra
 S: Multilinear algebra studies functions that are linear in each of several vector arguments, such as the dot product, the determinant and bilinear forms. It's the foundation for tensors, which appear across physics, geometry and data science.
@@ -1687,7 +1687,7 @@ SRC: Nielsen MA, Chuang IL, Quantum Computation and Quantum Information (10th an
 SRC: Greub W, Multilinear Algebra (2nd edn, Springer 1978) | textbook | 1978 | https://link.springer.com/
 NUM1#maths-u11-48-q1@1: What is the dimension of ℂ^{2} ⊗ ℂ^{2} ⊗ ℂ^{2} ⊗ ℂ^{2}? | 16 | 0 |  | 2^{4} = 16.
 M1#maths-u11-48-q2@1: Which element of ℝ^{2} ⊗ ℝ^{2} (written in the basis e_{i} ⊗ e_{j}) is elementary? | (1, 2, 3, 6) | (1, 0, 0, 1) | (0, 1, 1, 0) | (1, 0, 0, −1) | (1, 1, 1, −1) | (1, 2, 3, 6) = (1, 3) ⊗ (1, 2); as a 2 × 2 matrix it has rank 1.
-M3#maths-u11-48-q3@2: Why is the Bell state (e₁ ⊗ e₁ + e₂ ⊗ e₂)/√2 entangled? | As a 2 × 2 coefficient matrix it has rank 2, so it isn't a single product u ⊗ v | It has length 1 | It's a sum of two terms | It's in ℂ^{4} | It isn't entangled | Elementary tensors correspond to rank-1 coefficient matrices.
+M3#maths-u11-48-q3@2: Why is the Bell state (e₁ ⊗ e₁ + e₂ ⊗ e₂)/√2 entangled? | As a 2 × 2 coefficient matrix it has rank 2, so it isn't a single product u ⊗ v | It has length 1, and every unit vector in ℂ^{2} ⊗ ℂ^{2} is entangled | It is a sum of two terms, and any sum of two tensor products is entangled | It lies in ℂ^{4}, and every vector of ℂ^{4} is an entangled state | It isn't entangled, since it can be written as a single product u ⊗ v | Elementary tensors correspond to rank-1 coefficient matrices.
 
 ## Tensor Algebra
 S: The tensor algebra collects all tensor powers of a vector space into one algebra, and tensors of each type describe multilinear quantities such as stress, curvature and multiway data. Symmetric and antisymmetric parts give the symmetric and exterior algebras.
@@ -1757,5 +1757,5 @@ SRC: Spivak M, Calculus on Manifolds (W. A. Benjamin 1965) | textbook | 1965 | h
 SRC: Winitzki S, Linear Algebra via Exterior Products (2nd edn, self-published 2020) | textbook | 2020 | https://sites.google.com/site/winitzki/linalg
 NUM1#maths-u11-50-q1@1: What is the dimension of Λ^{2}(ℝ^{4})? | 6 | 0 |  | C(4, 2) = 6.
 M1#maths-u11-50-q2@1: What is e₂ ∧ e₁ in terms of e₁ ∧ e₂? | −e₁ ∧ e₂ | e₁ ∧ e₂ | 0 | 2e₁ ∧ e₂ | e₂ ∧ e₂ | Swapping the factors of a wedge product changes its sign, so e₂ ∧ e₁ = −e₁ ∧ e₂.
-M2#maths-u11-50-q3@2: Why does Λ^{2}(ℝ^{3}) let the cross product be treated as a vector? | It has dimension 3, matching ℝ^{3} itself | It has dimension 9 | Wedges are always vectors | It equals ℝ^{2} | It doesn't | C(3, 2) = 3, so 2-vectors pair with ordinary vectors in three dimensions.
+M2#maths-u11-50-q3@2: Why does Λ^{2}(ℝ^{3}) let the cross product be treated as a vector? | It has dimension 3, matching ℝ^{3} itself | It has dimension 9, matching 3 × 3 matrices | Wedge products are always vectors in ℝ^{3} | It equals ℝ^{2}, the plane of the two vectors | It doesn't: the cross product is never a vector | C(3, 2) = 3, so 2-vectors pair with ordinary vectors in three dimensions.
 `;

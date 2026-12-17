@@ -75,7 +75,7 @@ SRC: Kolmogorov AN, Foundations of the Theory of Probability (2nd English edn, C
 SRC: Grimmett G, Stirzaker D, Probability and Random Processes (4th edn, Oxford University Press 2020) | textbook | 2020 | https://global.oup.com/
 NUM1#maths-u12-02-q1@1: P(A) = 0.6, P(B) = 0.5 and P(A ∪ B) = 0.8. Find P(A ∩ B). | 0.3 | 0.001 |  | Rearrange the addition rule: 0.6 + 0.5 − 0.8 = 0.3.
 M1#maths-u12-02-q2@1: Which follows directly from Kolmogorov's axioms? | P(∅) = 0 | P(A ∩ B) = P(A)P(B) | P(A ∣ B) = P(A) | All outcomes are equally likely | P(A) = 0.5 | Ω and ∅ are mutually exclusive and Ω ∪ ∅ = Ω, so P(∅) must be 0.
-M3#maths-u12-02-q3@2: Can P(A) = 0.7 and P(B) = 0.6 for mutually exclusive events A and B? | No: their probabilities would add to 1.3 | Yes, always | Yes, if they're independent | Only if Ω is infinite | Only if P(A ∩ B) = 0.3 | Mutually exclusive means P(A ∪ B) = P(A) + P(B), which can't exceed 1.
+M3#maths-u12-02-q3@2: Can P(A) = 0.7 and P(B) = 0.6 for mutually exclusive events A and B? | No: their probabilities would add to 1.3 | Yes, mutually exclusive events can have any probabilities | Yes, as long as the events A and B are independent | Only if the sample space Ω is infinite | Only if P(A ∩ B) = 0.3 for the two events | Mutually exclusive means P(A ∪ B) = P(A) + P(B), which can't exceed 1.
 M2#maths-u12-02-q4@2: After 5 heads in a row with a fair coin, what is the probability the next flip is heads? | 0.5, since flips are independent | Less than 0.5, since tails is due | More than 0.5, since heads is on a streak | 0, since six heads is impossible | It depends on earlier flips | Independence means past results don't change the next probability (the gambler's fallacy).
 
 ## Independent Events
@@ -147,7 +147,7 @@ SRC: Ross SM, A First Course in Probability (10th edn, Pearson 2019) | textbook 
 SRC: Department for Education, Mathematics AS and A level subject content: statistics | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 NUM1#maths-u12-04-q1@1: In a class, 60% study French, and 25% study both French and Spanish. What is P(Spanish ∣ French), to 4 decimal places? | 0.4167 | 0.0001 |  | P(S ∣ F) = 0.25/0.6 ≈ 0.4167.
 M1#maths-u12-04-q2@1: Two cards are drawn without replacement from a 52-card pack. What is P(both aces)? | 1/221 | 1/169 | 1/26 | 4/52 | 2/13 | Multiply along the tree, with one fewer ace for the second draw: (4/52) × (3/51) = 1/221.
-M2#maths-u12-04-q3@2: What does the law of total probability calculate? | An overall probability by splitting into cases | A conditional probability only | The probability of independence | The number of outcomes | A variance | P(A) = Σ P(A ∣ Bᵢ)P(Bᵢ) over a partition B₁, B₂, … of the sample space.
+M2#maths-u12-04-q3@2: What does the law of total probability calculate? | An overall probability by splitting into cases | A conditional probability given one case only | Whether two events are independent of each other | The total number of outcomes in the sample space | The variance of a random variable over the cases | P(A) = Σ P(A ∣ Bᵢ)P(Bᵢ) over a partition B₁, B₂, … of the sample space.
 
 ## Joint Probability
 S: A joint probability is the probability that two or more events, or random variables, take particular values together. Joint distributions show how variables relate, and summing them out gives each variable's own (marginal) distribution.
@@ -254,9 +254,9 @@ SUM: Random variables map outcomes to numbers.
 SUM: Discrete variables count; continuous ones measure.
 SRC: Grimmett G, Stirzaker D, Probability and Random Processes (4th edn, Oxford University Press 2020) | textbook | 2020 | https://global.oup.com/
 SRC: Ross SM, A First Course in Probability (10th edn, Pearson 2019) | textbook | 2019 | https://www.pearson.com/
-M1#maths-u12-07-q1@1: Which is a discrete random variable? | The number of emails received in an hour | A person's height | The time to run 100 m | The temperature at noon | The mass of an apple | Counts take separate, countable values, unlike measurements.
+M1#maths-u12-07-q1@1: Which is a discrete random variable? | The number of emails received in an hour | A person's height, measured in centimetres | The time taken to run 100 metres | The air temperature at noon each day | The mass of an apple in grams | Counts take separate, countable values, unlike measurements.
 M2#maths-u12-07-q2@2: Three coins are tossed and X counts heads. What is P(X ≥ 2)? | 1/2 | 3/8 | 1/8 | 7/8 | 3/4 | Add the probabilities of 2 and 3 heads: P(X = 2) + P(X = 3) = 3/8 + 1/8 = 1/2.
-M2#maths-u12-07-q3@2: Why is a sample mean a random variable? | It depends on which values happen to be sampled, so it varies from sample to sample | It is always equal to the population mean | It has no distribution | It is a fixed number | It only varies for normal populations | Each new random sample gives a different mean, with its own distribution.
+M2#maths-u12-07-q3@2: Why is a sample mean a random variable? | It depends on which values happen to be sampled, so it varies from sample to sample | It is always exactly equal to the population mean, whatever the sample | It has no probability distribution, so it can't be treated as a fixed value | It is a fixed number determined by the population, so it never varies | It only varies from sample to sample when the population is normal | Each new random sample gives a different mean, with its own distribution.
 
 ## Discrete Random Variables
 S: A discrete random variable takes a countable set of values, each with a positive probability. Its distribution is a list or formula of probabilities, from which its mean, spread and other probabilities follow.
@@ -326,7 +326,7 @@ SRC: Department for Education, AS and A level further mathematics subject conten
 SRC: Ross SM, A First Course in Probability (10th edn, Pearson 2019) | textbook | 2019 | https://www.pearson.com/
 NUM1#maths-u12-09-q1@1: X has density f(x) = x/2 on 0 ≤ x ≤ 2. Find E(X), to 4 decimal places. | 1.3333 | 0.0001 |  | E(X) = ∫_{0}^{2} x^{2}/2 dx = [x^{3}/6]_{0}^{2} = 8/6 ≈ 1.3333.
 M1#maths-u12-09-q2@1: Why is P(X = 3) zero for a continuous X? | A single point has no width, so its area is zero | Because 3 is outside the support | Because densities are always below 1 | It isn't zero | Because continuous variables can't equal whole numbers | An integral over an interval of length zero is zero.
-M3#maths-u12-09-q3@2: X has density f(x) = 2x on [0, 1]. What is its median? | 1/√2 ≈ 0.707 | 0.5 | 2/3 | 0.25 | 0.75 | The CDF is F(x) = x^{2}; setting F(m) = 0.5 gives m = √0.5 ≈ 0.707.
+M3#maths-u12-09-q3@2: X has density f(x) = 2x on [0, 1]. What is its median? | 1/√2 ≈ 0.707 | 1/2 = 0.500 | 2/3 ≈ 0.667 | 1/4 = 0.250 | 3/4 = 0.750 | The CDF is F(x) = x^{2}; setting F(m) = 0.5 gives m = √0.5 ≈ 0.707.
 
 ## Probability Distributions
 S: A probability distribution describes how probability is spread over the values of a random variable. Standard families, each controlled by a few parameters, model counts, waiting times, measurements and extremes.
@@ -397,7 +397,7 @@ SRC: Ross SM, A First Course in Probability (10th edn, Pearson 2019) | textbook 
 SRC: Department for Education, Mathematics AS and A level subject content: statistics | standard | 2016 | https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics
 NUM1#maths-u12-11-q1@1: p(x) = k(x + 1) for x = 0, 1, 2, 3. Find k. | 0.1 | 0.0001 |  | k(1 + 2 + 3 + 4) = 10k = 1, so k = 0.1.
 M1#maths-u12-11-q2@1: For p(x) = (1/2)^{x}, x = 1, 2, 3, …, what is P(X ≤ 2)? | 3/4 | 1/2 | 1/4 | 7/8 | 1 | P(X ≤ 2) adds the masses at 1 and 2: p(1) + p(2) = 1/2 + 1/4 = 3/4.
-M2#maths-u12-11-q3@2: What does the graph of a discrete CDF look like? | A step function that jumps at each value | A smooth S-shaped curve | A bell curve | A straight line | A set of bars | F only increases at values with positive mass, by the size of that mass.
+M2#maths-u12-11-q3@2: What does the graph of a discrete CDF look like? | A step function that jumps at each value | A smooth S-shaped curve rising to 1 | A symmetric bell-shaped curve | A straight line from 0 up to 1 | A set of separate vertical bars | F only increases at values with positive mass, by the size of that mass.
 
 ## Probability Density Functions
 S: A probability density function (pdf) describes a continuous random variable: probabilities are areas under it. Unlike a pmf, a density can exceed 1, because it measures probability per unit, not probability itself.
@@ -467,7 +467,7 @@ SRC: Grimmett G, Stirzaker D, Probability and Random Processes (4th edn, Oxford 
 SRC: Devroye L, Non-Uniform Random Variate Generation (Springer 1986) | textbook | 1986 | https://luc.devroye.org/rnbookindex.html
 NUM1#maths-u12-13-q1@1: F(x) = x^{2}/16 for 0 ≤ x ≤ 4. Find the upper quartile. | 3.4641 | 0.001 |  | x^{2}/16 = 0.75, so x^{2} = 12 and x = √12 ≈ 3.464.
 M1#maths-u12-13-q2@1: Which property must every CDF have? | It never decreases | It's always continuous | It's always differentiable | It's symmetric about 0 | It can exceed 1 | F(x) = P(X ≤ x) accumulates probability, so it can only stay level or rise.
-M2#maths-u12-13-q3@2: How does inverse transform sampling produce an exponential(λ) value from a uniform U? | X = −ln(1 − U)/λ | X = λU | X = e^{U} | X = U/λ | X = ln U × λ | Solving 1 − e^{−λx} = U for x gives the exponential quantile function.
+M2#maths-u12-13-q3@2: How does inverse transform sampling produce an exponential(λ) value from a uniform U? | X = −ln(1 − U)/λ | X = λU | X = e^{U}/λ | X = (1 − U)/λ | X = λ ln U | Solving 1 − e^{−λx} = U for x gives the exponential quantile function.
 
 ## Expected Value
 S: The expected value of a random variable is its long-run average: the probability-weighted mean of its values. It prices insurance and bets, guides decisions under uncertainty, and is the starting point for every summary of a distribution.
@@ -605,7 +605,7 @@ SRC: Grimmett G, Stirzaker D, Probability and Random Processes (4th edn, Oxford 
 SRC: Markowitz H, Portfolio selection, Journal of Finance 7(1), 77 | journal | 1952 | https://doi.org/10.1111/j.1540-6261.1952.tb01525.x
 NUM1#maths-u12-17-q1@1: Var(X) = 4, Var(Y) = 9 and Cov(X, Y) = 3. Find Var(X + Y). | 19 | 0 |  | Var(X + Y) = 4 + 9 + 2 × 3 = 19.
 M1#maths-u12-17-q2@1: If Cov(X, Y) = 6, σ_{X} = 2 and σ_{Y} = 5, what is the correlation? | 0.6 | 6 | 0.3 | 1.2 | 0.06 | Divide the covariance by both standard deviations: ρ = 6/(2 × 5) = 0.6.
-M3#maths-u12-17-q3@2: X is uniform on {−1, 0, 1} and Y = X^{2}. What is Cov(X, Y)? | 0, even though Y depends on X | 1 | −1 | 2/3 | It's undefined | E(XY) = E(X^{3}) = 0 and E(X) = 0, so Cov = 0 despite total dependence.
+M3#maths-u12-17-q3@2: X is uniform on {−1, 0, 1} and Y = X^{2}. What is Cov(X, Y)? | 0, even though Y depends on X | 1, since Y is a function of X | −1, as Y falls when X rises | 2/3, which equals E(X^{2}) | It's undefined for these values | E(XY) = E(X^{3}) = 0 and E(X) = 0, so Cov = 0 despite total dependence.
 
 ## Moments and Moment-Generating Functions
 S: Moments summarise a distribution's shape: the first gives the mean, the second the spread, the third the skewness, the fourth the tail weight. The moment-generating function packages them all into one function and identifies the distribution.
@@ -675,7 +675,7 @@ SUM: Streaks are diluted, not corrected.
 SRC: Grimmett G, Stirzaker D, Probability and Random Processes (4th edn, Oxford University Press 2020) | textbook | 2020 | https://global.oup.com/
 SRC: Bernoulli J, Ars Conjectandi (Basel 1713), trans. Sylla ED, The Art of Conjecturing (Johns Hopkins University Press 2006) | textbook | 2006 | https://www.press.jhu.edu/
 NUM1#maths-u12-19-q1@1: Each simulation result has variance 4. What is the variance of the mean of 400 results? | 0.01 | 0.0001 |  | Var(X̄) = σ^{2}/n = 4/400 = 0.01.
-M1#maths-u12-19-q2@1: What does the law of large numbers guarantee? | The sample mean approaches the population mean as n grows | Each outcome becomes more predictable | Streaks are followed by opposite streaks | The sample mean equals μ after 30 trials | The distribution becomes normal | It's about averages, not about individual outcomes or the shape of the distribution.
+M1#maths-u12-19-q2@1: What does the law of large numbers guarantee? | The sample mean approaches the population mean as n grows | Each individual outcome becomes more predictable as n grows | A streak of one outcome is followed by a streak of the other | The sample mean equals μ exactly after 30 trials | The distribution of the data becomes normal as n grows | It's about averages, not about individual outcomes or the shape of the distribution.
 M2#maths-u12-19-q3@2: After 100 tosses, a fair coin shows 60 heads. What is the expected number of heads after 1,000 tosses in total? | 510 | 500 | 490 | 600 | 550 | The next 900 tosses are expected to give 450 heads; the earlier excess is diluted, not reversed.
 M2#maths-u12-19-q4@2: As the number of fair coin flips grows, what settles down? | The proportion of heads, towards 0.5 | The difference between heads and tails, towards 0 | The number of heads, towards a fixed value | Nothing settles | The next flip becomes predictable | The law of large numbers concerns averages; the raw difference typically grows like √n.
 
@@ -854,7 +854,7 @@ SUM: It models overdispersed counts.
 SRC: Ross SM, A First Course in Probability (10th edn, Pearson 2019) | textbook | 2019 | https://www.pearson.com/
 SRC: Hilbe JM, Negative Binomial Regression (2nd edn, Cambridge University Press 2011) | textbook | 2011 | https://www.cambridge.org/
 NUM1#maths-u12-24-q1@1: What is the mean number of trials to get 4 successes when p = 0.25? | 16 | 0 |  | E(X) = r/p = 4/0.25 = 16.
-M1#maths-u12-24-q2@1: Why might an analyst choose a negative binomial model over a Poisson for counts? | The counts' variance is well above their mean | The counts are negative | There are only two outcomes | The counts are continuous | The mean is zero | The Poisson forces variance = mean; the negative binomial allows extra variation.
+M1#maths-u12-24-q2@1: Why might an analyst choose a negative binomial model over a Poisson for counts? | The counts' variance is well above their mean | The counts can sometimes take negative values | There are only two possible outcomes each time | The counts are continuous rather than whole numbers | The mean of the counts is equal to zero | The Poisson forces variance = mean; the negative binomial allows extra variation.
 M2#maths-u12-24-q3@2: For trials to the 2nd success with p = 0.5, what is P(X = 2)? | 0.25 | 0.5 | 0.125 | 0.75 | 1 | Both first trials must succeed: 0.5^{2} = 0.25.
 
 ## Hypergeometric Distribution
@@ -890,7 +890,7 @@ SRC: Ross SM, A First Course in Probability (10th edn, Pearson 2019) | textbook 
 SRC: The National Lottery, Lotto: how to play and odds | data | 2025 | https://www.national-lottery.co.uk/games/lotto
 NUM1#maths-u12-25-q1@1: A committee of 3 is chosen at random from 4 women and 6 men. Find P(all 3 are women), to 4 decimal places. | 0.0333 | 0.0001 |  | C(4, 3)/C(10, 3) = 4/120 ≈ 0.0333.
 M1#maths-u12-25-q2@1: Which situation calls for the hypergeometric distribution? | Counting hearts in a 5-card hand | Counting heads in 10 tosses | Counting calls in an hour | Rolling until a six | Measuring a height | Cards are dealt without replacement from a finite pack.
-M3#maths-u12-25-q3@2: How does the variance of a hypergeometric count compare with a binomial of the same n and p = K/N? | It's smaller, by the factor (N − n)/(N − 1) | It's larger | It's the same | It's zero | It's n times larger | Without replacement, each draw gives information about the rest, which reduces variability.
+M3#maths-u12-25-q3@2: How does the variance of a hypergeometric count compare with a binomial of the same n and p = K/N? | It's smaller, by the factor (N − n)/(N − 1) | It's larger, by the factor (N − 1)/(N − n) | It's the same as the binomial variance | It's zero, as sampling is without replacement | It's larger, by a factor of n | Without replacement, each draw gives information about the rest, which reduces variability.
 
 ## Poisson Distribution
 S: The Poisson distribution counts events that happen randomly and independently at a constant average rate: calls per minute, decays per second, accidents per year. Its mean and variance are equal, a quick check on whether it fits.
@@ -926,7 +926,7 @@ SRC: Department for Education, AS and A level further mathematics subject conten
 SRC: Bortkiewicz L von, Das Gesetz der kleinen Zahlen (Teubner 1898) | textbook | 1898 | https://archive.org/
 NUM1#maths-u12-26-q1@1: X ~ Po(4). Find P(X = 0), to 4 decimal places. | 0.0183 | 0.0001 |  | P(X = 0) = e^{−4} ≈ 0.0183.
 M1#maths-u12-26-q2@1: A batch of 2,000 items has a defect rate of 0.1%. Which model approximates the number of defects? | Po(2) | Po(0.001) | B(2000, 0.5) | N(0, 1) | Geo(0.001) | n is large and p small, so Po(np) = Po(2) works well.
-M2#maths-u12-26-q3@2: Observed counts have mean 3.1 and variance 9.4. What does that suggest? | A Poisson model doesn't fit: the data are overdispersed | A Poisson model fits perfectly | The data are binomial | The mean must be wrong | Variance can't exceed the mean | A Poisson needs variance ≈ mean; here it's three times larger.
+M2#maths-u12-26-q3@2: Observed counts have mean 3.1 and variance 9.4. What does that suggest? | A Poisson model doesn't fit: the data are overdispersed | A Poisson model fits perfectly, as the mean is 3.1 | The data must be binomial, as the variance is large | The mean of 3.1 must have been calculated wrongly | Variance can never be larger than the mean for counts | A Poisson needs variance ≈ mean; here it's three times larger.
 
 ## Multinomial Distribution
 S: The multinomial distribution generalises the binomial to more than two outcomes. It describes how n independent trials fall into k categories, such as dice faces, blood groups or votes for several parties.
@@ -994,7 +994,7 @@ SUM: It captures extra-binomial variation.
 SRC: Gelman A, Carlin JB, Stern HS, Dunson DB, Vehtari A, Rubin DB, Bayesian Data Analysis (3rd edn, CRC Press 2013) | textbook | 2013 | https://sites.stat.columbia.edu/gelman/book/
 SRC: Johnson NL, Kemp AW, Kotz S, Univariate Discrete Distributions (3rd edn, Wiley 2005) | textbook | 2005 | https://www.wiley.com/
 NUM1#maths-u12-28-q1@1: A beta-binomial has n = 20, α = 3 and β = 7. Find its mean. | 6 | 0 |  | nα/(α + β) = 20 × 3/10 = 6.
-M1#maths-u12-28-q2@1: Why does a beta-binomial have more variance than a binomial with the same mean? | Its success probability varies as well as the outcomes | It has more trials | It's continuous | Its mean is larger | It doesn't | Variation in p adds to the ordinary binomial variation.
+M1#maths-u12-28-q2@1: Why does a beta-binomial have more variance than a binomial with the same mean? | Its success probability varies as well as the outcomes | It always involves more trials than a binomial does | It is a continuous distribution rather than a discrete one | Its mean is always larger than the binomial mean | It doesn't: the two always have equal variance | Variation in p adds to the ordinary binomial variation.
 M2#maths-u12-28-q3@2: As α + β becomes very large with α/(α + β) fixed, what does the beta-binomial approach? | The binomial | The Poisson | The normal with mean 0 | The uniform | The geometric | The beta distribution concentrates at one value of p, removing the extra variation.
 
 ## Uniform Distribution
@@ -1177,7 +1177,7 @@ SUM: It waits for the kth event.
 SRC: Johnson NL, Kotz S, Balakrishnan N, Continuous Univariate Distributions, vol 1 (2nd edn, Wiley 1994) | textbook | 1994 | https://www.wiley.com/
 SRC: Casella G, Berger RL, Statistical Inference (2nd edn, Duxbury 2002) | textbook | 2002 | https://www.cengage.com/
 NUM1#maths-u12-33-q1@1: X ~ Gamma(4, 0.5) (shape 4, rate 0.5). Find Var(X). | 16 | 0 |  | k/λ^{2} = 4/0.25 = 16.
-M1#maths-u12-33-q2@1: What is the sum of 5 independent Exp(3) variables? | Gamma(5, 3) | Exp(15) | Exp(3/5) | Po(15) | N(5, 3) | Summing k independent exponentials with rate λ gives Gamma(k, λ).
+M1#maths-u12-33-q2@1: What is the sum of 5 independent Exp(3) variables? | Gamma(5, 3) | Exp(15) | Exp(3/5) | Gamma(3, 5) | Po(15) | Summing k independent exponentials with rate λ gives Gamma(k, λ).
 M2#maths-u12-33-q3@2: What is Γ(1/2)? | √π | 1/2 | 1 | π | 0 | A classic result: Γ(1/2) = √π, linked to the normal density's constant.
 
 ## Beta Distribution
@@ -1248,7 +1248,7 @@ SUM: It tests counts and variances.
 SRC: Pearson K, On the criterion that a given system of deviations…, Philosophical Magazine 50(302), 157 | journal | 1900 | https://doi.org/10.1080/14786440009463897
 SRC: NIST/SEMATECH, e-Handbook of Statistical Methods, section 1.3.6.6.6: Chi-square distribution | guidance | 2012 | https://www.itl.nist.gov/div898/handbook/
 NUM1#maths-u12-35-q1@1: What is the variance of a chi-squared variable with 12 degrees of freedom? | 24 | 0 |  | Variance = 2ν = 24.
-M1#maths-u12-35-q2@1: Which statement about χ^{2}_{ν} is correct? | It's the sum of ν squared independent standard normals | It can be negative | It's symmetric | Its mean is 0 | Its variance is ν | A sum of squares is non-negative, with mean ν and variance 2ν.
+M1#maths-u12-35-q2@1: Which statement about χ^{2}_{ν} is correct? | It's the sum of ν squared independent standard normals | It can take negative values when ν is small | It is symmetric about its mean for every ν | Its mean is 0, like the standard normal's | Its variance is ν, the same as its mean | A sum of squares is non-negative, with mean ν and variance 2ν.
 M2#maths-u12-35-q3@2: Independent χ^{2}₃ and χ^{2}₅ variables are added. What is the distribution of the sum? | χ^{2}₈ | χ^{2}₁₅ | χ^{2}₂ | N(8, 16) | χ^{2}₄ | Degrees of freedom add for independent chi-squared variables.
 
 ## Student's T-Distribution
@@ -1317,7 +1317,7 @@ SUM: It's the test statistic of ANOVA.
 SRC: NIST/SEMATECH, e-Handbook of Statistical Methods, section 1.3.6.6.5: F distribution | guidance | 2012 | https://www.itl.nist.gov/div898/handbook/
 SRC: Casella G, Berger RL, Statistical Inference (2nd edn, Duxbury 2002) | textbook | 2002 | https://www.cengage.com/
 NUM1#maths-u12-37-q1@1: What is the mean of an F(5, 12) distribution, to 3 decimal places? | 1.2 | 0.001 |  | d₂/(d₂ − 2) = 12/10 = 1.2.
-M1#maths-u12-37-q2@1: Which test statistic follows an F-distribution under the null hypothesis? | The ratio of two sample variances from normal populations | A sample mean | A sample proportion | A count of successes | A correlation of exactly 1 | Each scaled sample variance is chi-squared, and their ratio is F.
+M1#maths-u12-37-q2@1: Which test statistic follows an F-distribution under the null hypothesis? | The ratio of two sample variances from normal populations | The mean of a single sample from a normal population | The proportion of successes in a large sample | A count of successes in a fixed number of trials | The difference between two sample means | Each scaled sample variance is chi-squared, and their ratio is F.
 M2#maths-u12-37-q3@2: If X ~ F(4, 9), what is the distribution of 1/X? | F(9, 4) | F(4, 9) | t₉ | χ^{2}₄ | F(1, 9) | Inverting the ratio swaps the numerator and denominator degrees of freedom.
 
 ## Weibull Distribution
@@ -1389,7 +1389,7 @@ SUM: It suits products and growth.
 SRC: Limpert E, Stahel WA, Abbt M, Log-normal distributions across the sciences: keys and clues, BioScience 51(5), 341 | journal | 2001 | https://doi.org/10.1641/0006-3568(2001)051[0341:LNDATS]2.0.CO;2
 SRC: Johnson NL, Kotz S, Balakrishnan N, Continuous Univariate Distributions, vol 1 (2nd edn, Wiley 1994) | textbook | 1994 | https://www.wiley.com/
 NUM1#maths-u12-39-q1@1: ln X ~ N(1, 0.4). Find E(X), to 3 decimal places. | 3.32 | 0.002 |  | e^{1 + 0.4/2} = e^{1.2} ≈ 3.320.
-M1#maths-u12-39-q2@1: For a log-normal distribution, how do the mean and median compare? | The mean is larger than the median | The mean equals the median | The median is larger | Either could be larger | Both are zero | Right skew pulls the mean e^{μ + σ^{2}/2} above the median e^{μ}.
+M1#maths-u12-39-q2@1: For a log-normal distribution, how do the mean and median compare? | The mean is larger than the median | The mean equals the median | The median is larger than the mean | Either could be larger, depending on μ | Both are equal to zero | Right skew pulls the mean e^{μ + σ^{2}/2} above the median e^{μ}.
 M2#maths-u12-39-q3@2: Which process naturally produces a log-normal distribution? | Repeated growth by random percentages | Counting rare events | Adding many small errors | Waiting for the first success | Drawing without replacement | Logs turn a product of factors into a sum, which the CLT makes normal.
 
 ## Pareto Distribution
@@ -1461,7 +1461,7 @@ SUM: Averages of Cauchy data don't converge.
 SRC: Johnson NL, Kotz S, Balakrishnan N, Continuous Univariate Distributions, vol 1 (2nd edn, Wiley 1994) | textbook | 1994 | https://www.wiley.com/
 SRC: Grimmett G, Stirzaker D, Probability and Random Processes (4th edn, Oxford University Press 2020) | textbook | 2020 | https://global.oup.com/
 NUM1#maths-u12-41-q1@1: For the standard Cauchy, find P(X < √3), to 4 decimal places. | 0.8333 | 0.0005 |  | F(√3) = 1/2 + arctan(√3)/π = 1/2 + (π/3)/π = 5/6 ≈ 0.8333.
-M1#maths-u12-41-q2@1: What is the distribution of the mean of 100 independent standard Cauchy variables? | Exactly the same as one observation's | Approximately normal | Cauchy with scale 1/10 | Degenerate at 0 | Uniform | Cauchy averages keep the same distribution; the CLT's finite-variance condition fails.
+M1#maths-u12-41-q2@1: What is the distribution of the mean of 100 independent standard Cauchy variables? | Exactly the same as one observation's | Approximately normal, by the CLT | Cauchy with scale 1/10 | Degenerate at 0, by the LLN | Uniform on the interval (−1, 1) | Cauchy averages keep the same distribution; the CLT's finite-variance condition fails.
 M2#maths-u12-41-q3@2: Which estimator of the centre should you use for Cauchy data? | The sample median | The sample mean | The sample maximum | The sample variance | The range | The median is consistent for the location; the mean never settles.
 
 ## Multivariate Normal Distribution
@@ -1532,7 +1532,7 @@ SUM: It models simultaneous extremes.
 SRC: Kotz S, Nadarajah S, Multivariate t Distributions and Their Applications (Cambridge University Press 2004) | textbook | 2004 | https://www.cambridge.org/
 SRC: McNeil AJ, Frey R, Embrechts P, Quantitative Risk Management (revised edn, Princeton University Press 2015) | textbook | 2015 | https://press.princeton.edu/
 NUM1#maths-u12-43-q1@1: A multivariate t has ν = 4 and scale matrix entry Σ₁₁ = 3. Find Var(X₁). | 6 | 0 |  | Var = ν/(ν − 2) × Σ₁₁ = 2 × 3 = 6.
-M1#maths-u12-43-q2@1: Why do risk managers use a multivariate t rather than a normal for asset returns? | It allows more frequent joint extremes | It has lighter tails | It's easier to compute | It ignores correlation | Returns are always positive | Market crashes hit many assets at once, which normal models understate.
+M1#maths-u12-43-q2@1: Why do risk managers use a multivariate t rather than a normal for asset returns? | It allows more frequent joint extremes | It has lighter tails than the normal | It is much easier to compute with | It ignores correlation between assets | It ensures returns are always positive | Market crashes hit many assets at once, which normal models understate.
 M2#maths-u12-43-q3@2: In a multivariate t with diagonal Σ, are the components independent? | No: they share a random scale factor | Yes, always | Only when ν = 1 | Only when the means are zero | Yes, because they're uncorrelated | The common divisor √(W/ν) links their sizes.
 
 ## Dirichlet Distribution
@@ -1570,7 +1570,7 @@ SRC: Gelman A, Carlin JB, Stern HS, Dunson DB, Vehtari A, Rubin DB, Bayesian Dat
 SRC: Blei DM, Ng AY, Jordan MI, Latent Dirichlet allocation, Journal of Machine Learning Research 3, 993 | journal | 2003 | https://www.jmlr.org/papers/v3/blei03a.html
 NUM1#maths-u12-44-q1@1: For Dir(2, 3, 5), find E(p₃). | 0.5 | 0.001 |  | α₃/α₀ = 5/10 = 0.5.
 M1#maths-u12-44-q2@1: Which vectors can a Dirichlet distribution produce? | Non-negative vectors whose entries add to 1 | Any real vectors | Integer vectors | Vectors of length 1 in Euclidean norm | Vectors of zeros | Its support is the probability simplex: non-negative entries with total 1.
-M2#maths-u12-44-q3@2: How does increasing all α_{i} by the same factor change a Dirichlet distribution? | It keeps the mean and reduces the spread | It changes the mean | It increases the spread | It makes it uniform | It has no effect | The mean α_{i}/α₀ is unchanged, but a larger α₀ concentrates the probability.
+M2#maths-u12-44-q3@2: How does increasing all α_{i} by the same factor change a Dirichlet distribution? | It keeps the mean and reduces the spread | It changes the mean towards uniform | It keeps the mean and increases the spread | It makes the distribution exactly uniform | It has no effect on the distribution | The mean α_{i}/α₀ is unchanged, but a larger α₀ concentrates the probability.
 
 ## Wishart Distribution
 S: The Wishart distribution is the distribution of a sample covariance (scatter) matrix from multivariate normal data. It generalises the chi-squared distribution to matrices and is the standard prior for covariance and precision matrices.
@@ -1639,7 +1639,7 @@ SRC: McLachlan G, Peel D, Finite Mixture Models (Wiley 2000) | textbook | 2000 |
 SRC: Dempster AP, Laird NM, Rubin DB, Maximum likelihood from incomplete data via the EM algorithm, Journal of the Royal Statistical Society B 39(1), 1 | journal | 1977 | https://doi.org/10.1111/j.2517-6161.1977.tb01600.x
 NUM1#maths-u12-46-q1@1: A 30:70 mixture of N(10, 4) and N(20, 4). Find the mean. | 17 | 0 |  | 0.3 × 10 + 0.7 × 20 = 17.
 M1#maths-u12-46-q2@1: Which feature often reveals a mixture in a histogram? | Two or more peaks | A perfect bell shape | A flat top | No tails | Negative values | Separate subpopulations create separate modes.
-M3#maths-u12-46-q3@2: A Poisson count has a gamma-distributed rate. What is the resulting mixture? | Negative binomial | Poisson | Normal | Binomial | Exponential | Mixing Poisson over a gamma rate produces the overdispersed negative binomial.
+M3#maths-u12-46-q3@2: A Poisson count has a gamma-distributed rate. What is the resulting mixture? | Negative binomial | Poisson with rate λ | Normal (Gaussian) | Binomial with p = 1/2 | Exponential | Mixing Poisson over a gamma rate produces the overdispersed negative binomial.
 
 ## Empirical Distributions
 S: The empirical distribution puts equal probability on each observed data point. Its CDF is a staircase built straight from the data, and it converges to the true distribution, which justifies the bootstrap and many non-parametric methods.
@@ -1742,7 +1742,7 @@ SRC: Nolan JP, Univariate Stable Distributions (Springer 2020) | textbook | 2020
 SRC: Mandelbrot B, The variation of certain speculative prices, Journal of Business 36(4), 394 | journal | 1963 | https://doi.org/10.1086/294632
 NUM1#maths-u12-49-q1@1: For a stable law with α = 0.5, by what factor is the sum of 4 iid copies scaled relative to one? | 16 | 0 |  | n^{1/α} = 4^{2} = 16.
 M1#maths-u12-49-q2@1: Which value of the stability index gives the normal distribution? | 2 | 1 | 0.5 | 0 | 3 | α = 2 is the only stable case with finite variance: the normal.
-M3#maths-u12-49-q3@2: Sums of iid variables with tail index α = 1.5 are suitably scaled. What is their limit? | A stable law with α = 1.5 | The normal | The Cauchy | No limit exists | The exponential | Infinite variance rules out the normal; the generalised CLT gives a stable limit with the same α.
+M3#maths-u12-49-q3@2: Sums of iid variables with tail index α = 1.5 are suitably scaled. What is their limit? | A stable law with α = 1.5 | The standard normal law | The standard Cauchy law | No limit law exists at all | An exponential law | Infinite variance rules out the normal; the generalised CLT gives a stable limit with the same α.
 
 ## Extreme Value Distributions
 S: Extreme value distributions describe the largest (or smallest) values in a sample: the highest flood, the strongest gust, the biggest daily loss. Just as the normal arises for sums, three types arise for maxima, unified as the generalised extreme value distribution.
@@ -1779,5 +1779,5 @@ SRC: Coles S, An Introduction to Statistical Modeling of Extreme Values (Springe
 SRC: Environment Agency, Flood estimation guidelines (LIT 11832) | guidance | 2022 | https://www.gov.uk/government/organisations/environment-agency
 NUM1#maths-u12-50-q1@1: A 100-year flood has a 1% chance each year. Find the probability of at least one in 30 years, to 3 decimal places. | 0.26 | 0.002 |  | 1 − 0.99^{30} ≈ 1 − 0.740 = 0.260.
 M1#maths-u12-50-q2@1: Which extreme value type arises from maxima of normal data? | Gumbel | Fréchet | Reversed Weibull | Cauchy | Pareto | Light, exponential-type tails give the Gumbel (ξ = 0).
-M2#maths-u12-50-q3@2: Which distribution models exceedances over a high threshold? | Generalised Pareto | Poisson | Normal | Beta | Uniform | The Pickands–Balkema–de Haan theorem gives the generalised Pareto for threshold exceedances.
+M2#maths-u12-50-q3@2: Which distribution models exceedances over a high threshold? | Generalised Pareto | Poisson process | Normal (Gaussian) | Beta distribution | Uniform on [0, 1] | The Pickands–Balkema–de Haan theorem gives the generalised Pareto for threshold exceedances.
 `;

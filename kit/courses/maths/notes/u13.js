@@ -74,7 +74,7 @@ SRC: Anscombe FJ, Graphs in statistical analysis, The American Statistician 27(1
 NUM1#maths-u13-02-q1@1: S_{xy} = 12, S_{xx} = 16 and S_{yy} = 25. Find r. | 0.6 | 0.001 |  | r = 12/√(16 × 25) = 12/20 = 0.6.
 M1#maths-u13-02-q2@1: A correlation of r = 0.8 means a straight line explains what share of the variation in y? | 64% | 80% | 8% | 40% | 89% | The proportion explained is r^{2} = 0.64.
 M3#maths-u13-02-q3@2: The points lie exactly on y = x^{2} for x = −2, −1, 0, 1, 2. What is Pearson's r? | 0 | 1 | −1 | 0.5 | It's undefined | The pattern is a perfect symmetric curve with no linear trend, so r = 0.
-M2#maths-u13-02-q4@2: Data lie exactly on y = x^{2} for x from −3 to 3. What is the Pearson correlation r, and why? | 0, because r measures only linear association and the pattern is symmetric | 1, because the relationship is perfect | −1, because half the points fall | 0.5 | It can't be computed | Pearson's r detects straight-line trends; a symmetric parabola has none.
+M2#maths-u13-02-q4@2: Data lie exactly on y = x^{2} for x from −3 to 3. What is the Pearson correlation r, and why? | 0, because r measures only linear association and the pattern is symmetric | 1, because the points lie exactly on a curve, so the relationship is perfect | −1, because half of the points fall as x increases from −3 to 0 | 0.5, because half of the points rise and the other half of the points fall | It can't be computed, because r is only defined for straight-line data | Pearson's r detects straight-line trends; a symmetric parabola has none.
 
 ## Data Interpretation
 S: Data interpretation is reading charts, tables and statistics critically: what they show, what they hide and how they might mislead. It's an essential skill for citizens, journalists, managers and scientists.
@@ -143,7 +143,7 @@ SUM: Every estimate carries uncertainty.
 SRC: Office for National Statistics, Consumer price inflation, UK: methods and guidance | guidance | 2025 | https://www.ons.gov.uk/economy/inflationandpriceindices
 SRC: British Polling Council, Officers' note on margin of error | guidance | 2024 | https://www.britishpollingcouncil.org/
 NUM1#maths-u13-04-q1@1: For a poll of 2,500 with p = 0.5, find the 95% margin of error in percentage points, to 1 decimal place. | 2 | 0.05 | points | 1.96 × √(0.25/2500) = 1.96 × 0.01 = 0.0196, about 2.0 points.
-M1#maths-u13-04-q2@1: Why do official earnings releases often quote the median rather than the mean? | Earnings are right-skewed by high earners | The median is easier to compute | The mean is always lower | The median includes more people | Law requires it | A few very high salaries pull the mean above what a typical worker earns.
+M1#maths-u13-04-q2@1: Why do official earnings releases often quote the median rather than the mean? | Earnings are right-skewed by high earners | The median is easier to compute from the data | The mean is always lower than the median | The median includes more people in the figure | The law requires the median to be quoted | A few very high salaries pull the mean above what a typical worker earns.
 M2#maths-u13-04-q3@2: A poll's margin of error is ±3 points. Party A has 41% and B 39%. What's the fairest summary? | The race is too close to call from this poll | B is really ahead, after adjusting for error | A is ahead, because 41% is larger than 39% | A leads by 3 points | The poll is wrong | The 2-point gap is within the sampling error.
 
 ## Inferential Statistics
@@ -396,7 +396,7 @@ SUM: It's efficient in large samples.
 SRC: Casella G, Berger RL, Statistical Inference (2nd edn, Duxbury 2002) | textbook | 2002 | https://www.cengage.com/
 SRC: Fisher RA, On the mathematical foundations of theoretical statistics, Philosophical Transactions of the Royal Society A 222, 309 | journal | 1922 | https://doi.org/10.1098/rsta.1922.0009
 NUM1#maths-u13-11-q1@1: Counts of 2, 5, 3 and 6 are modelled as Poisson(λ). Find the MLE of λ. | 4 | 0 |  | For the Poisson, λ̂ = x̄ = 16/4 = 4.
-M1#maths-u13-11-q2@1: Why do we usually maximise the log-likelihood rather than the likelihood? | Logs turn products into sums with the same maximum | The log-likelihood is always larger | Likelihoods can't be maximised | Logs remove the parameter | It gives a different, better answer | ln is increasing, so the maximiser is unchanged and the algebra is simpler.
+M1#maths-u13-11-q2@1: Why do we usually maximise the log-likelihood rather than the likelihood? | Logs turn products into sums with the same maximum | The log-likelihood is always larger than the likelihood | Likelihood functions can never be maximised directly | Taking logs removes the parameter from the function | It gives a different, more accurate estimate | ln is increasing, so the maximiser is unchanged and the algebra is simpler.
 M3#maths-u13-11-q3@2: The MLE of a normal σ^{2} is 9. What is the MLE of σ? | 3 | 9 | 81 | 4.5 | It must be found separately | By invariance, the MLE of √(σ^{2}) is √9 = 3.
 
 ## Method of Moments
@@ -500,7 +500,7 @@ SUM: Effect sizes and design matter more.
 SRC: Wasserstein RL, Lazar NA, The ASA statement on p-values: context, process, and purpose, The American Statistician 70(2), 129 | journal | 2016 | https://doi.org/10.1080/00031305.2016.1154108
 SRC: Open Science Collaboration, Estimating the reproducibility of psychological science, Science 349(6251), aac4716 | journal | 2015 | https://doi.org/10.1126/science.aac4716
 M1#maths-u13-14-q1@1: What is publication bias? | Significant results are more likely to be published than null results | Peer review rejects most studies | Results are always reported accurately | Authors cite their own work | Journals prefer to publish longer, more detailed papers | Selective publication makes the literature overstate effects.
-M2#maths-u13-14-q2@2: Why can a tiny effect be statistically significant? | With a very large sample, the standard error is tiny | Because α is too small | Because p-values are always small | Because the effect is large | It can't be | The test statistic grows with √n for any fixed non-zero effect.
+M2#maths-u13-14-q2@2: Why can a tiny effect be statistically significant? | With a very large sample, the standard error is tiny | Because the significance level α was set too small | Because p-values are always small for any effect | Because the effect is really large after all | It can't be: significant effects are always large | The test statistic grows with √n for any fixed non-zero effect.
 
 ## P-Values
 S: A p-value is the probability, assuming the null hypothesis is true, of getting data at least as extreme as those observed. It measures how surprising the data are under H₀, and it's frequently misinterpreted.
@@ -536,8 +536,8 @@ SUM: It's not the probability H₀ is true.
 SRC: Wasserstein RL, Lazar NA, The ASA statement on p-values: context, process, and purpose, The American Statistician 70(2), 129 | journal | 2016 | https://doi.org/10.1080/00031305.2016.1154108
 SRC: Greenland S et al, Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations, European Journal of Epidemiology 31, 337 | journal | 2016 | https://doi.org/10.1007/s10654-016-0149-3
 NUM1#maths-u13-15-q1@1: A one-tailed z-test gives z = 1.8. Find the p-value, to 4 decimal places. | 0.0359 | 0.0005 |  | P(Z ≥ 1.8) = 1 − 0.9641 = 0.0359.
-M1#maths-u13-15-q2@1: Which statement about p = 0.02 is correct? | Data this extreme would occur 2% of the time if H₀ were true | There's a 2% chance H₀ is true | There's a 98% chance H₁ is true | The effect is large | The result will replicate 98% of the time | That's the definition: a probability computed assuming H₀.
-M3#maths-u13-15-q3@2: Two studies test the same effect: A (n = 20) has p = 0.30, B (n = 2,000) has p = 0.30. Which conclusion is fairest? | Both lack evidence against H₀, but B more strongly suggests any effect is small | Both prove no effect | A proves no effect, while B is inconclusive | B shows a large effect | They contradict each other | Equal p-values with very different n mean different things about plausible effect sizes.
+M1#maths-u13-15-q2@1: Which statement about p = 0.02 is correct? | Data this extreme would occur 2% of the time if H₀ were true | There is a 2% chance that the null hypothesis H₀ is true | There is a 98% chance that the alternative hypothesis H₁ is true | The effect being tested is large and practically important | The result will be replicated in 98% of repeated studies | That's the definition: a probability computed assuming H₀.
+M3#maths-u13-15-q3@2: Two studies test the same effect: A (n = 20) has p = 0.30, B (n = 2,000) has p = 0.30. Which conclusion is fairest? | Both lack evidence against H₀, but B more strongly suggests any effect is small | Both studies prove that there is no effect at all, as both p-values are 0.30 | A proves that there is no effect, while B is inconclusive because it is so large | B shows that there is a large effect, because its sample is a hundred times bigger | They contradict each other, because the same p-value can't come from different n | Equal p-values with very different n mean different things about plausible effect sizes.
 
 ## Type I and Type II Errors
 S: Every test can go wrong in two ways: rejecting a true null hypothesis (a Type I error, a false alarm) or failing to reject a false one (a Type II error, a missed effect). Choosing a test means balancing the two.
@@ -641,7 +641,7 @@ SUM: NNT makes risk reductions concrete.
 SRC: Cohen J, Statistical Power Analysis for the Behavioral Sciences (2nd edn, Lawrence Erlbaum 1988) | textbook | 1988 | https://www.routledge.com/
 SRC: Cook RJ, Sackett DL, The number needed to treat: a clinically useful measure of treatment effect, BMJ 310, 452 | journal | 1995 | https://doi.org/10.1136/bmj.310.6977.452
 NUM1#maths-u13-18-q1@1: Control risk is 12% and treatment risk 8%. Find the NNT. | 25 | 0 |  | ARR = 0.04, so NNT = 1/0.04 = 25.
-M1#maths-u13-18-q2@1: Why report an effect size as well as a p-value? | The p-value doesn't show how large the effect is | Effect sizes replace sample sizes | p-values are always wrong | Effect sizes prove causation | Journals require two numbers | A tiny effect can be significant with enough data; the effect size shows its magnitude.
+M1#maths-u13-18-q2@1: Why report an effect size as well as a p-value? | The p-value doesn't show how large the effect is | Effect sizes replace the need to report sample sizes | p-values are always wrong without an effect size | Effect sizes prove that the effect is causal | Journals require two numbers for every result | A tiny effect can be significant with enough data; the effect size shows its magnitude.
 M2#maths-u13-18-q3@2: By Cohen's rough guide, what is d = 0.8? | Large | Small | Medium | Negligible | Impossible | Cohen suggested 0.2, 0.5 and 0.8 as small, medium and large, with context mattering most.
 
 ## Multiple Testing Correction
@@ -921,7 +921,7 @@ SRC: Fisher RA, The Design of Experiments (Oliver and Boyd 1935) | textbook | 19
 SRC: Agresti A, Categorical Data Analysis (3rd edn, Wiley 2013) | textbook | 2013 | https://www.wiley.com/
 NUM1#maths-u13-26-q1@1: How many ways are there to choose which 4 of 8 cups were milk-first? | 70 | 0 |  | C(8, 4) = 70.
 M1#maths-u13-26-q2@1: When is Fisher's exact test preferred to the chi-squared test? | When expected counts are small | When the table is very large | When data are continuous | When the sample has thousands of observations | Never | The chi-squared approximation is poor for small expected counts.
-M2#maths-u13-26-q3@2: What does Fisher's test hold fixed when computing probabilities? | Both sets of margins (row and column totals) | The difference in proportions | Only the grand total of the table | The cell counts | The odds ratio | Conditioning on the margins makes the table's distribution hypergeometric.
+M2#maths-u13-26-q3@2: What does Fisher's test hold fixed when computing probabilities? | Both sets of margins (row and column totals) | The difference in proportions between rows | Only the grand total of the whole table | Every individual cell count in the table | The odds ratio between the two groups | Conditioning on the margins makes the table's distribution hypergeometric.
 
 ## Mann–Whitney U Test
 S: The Mann–Whitney U test (also called the Wilcoxon rank-sum test) compares two independent groups using ranks. It tests whether values in one group tend to be larger than in the other, without assuming normality.
@@ -1057,7 +1057,7 @@ SRC: Massey FJ, The Kolmogorov–Smirnov test for goodness of fit, Journal of th
 SRC: NIST/SEMATECH, e-Handbook of Statistical Methods, section 1.3.5.16: Kolmogorov–Smirnov goodness-of-fit test | guidance | 2012 | https://www.itl.nist.gov/div898/handbook/
 NUM1#maths-u13-30-q1@1: Find the approximate 5% KS critical value for n = 400, to 3 decimal places. | 0.068 | 0.001 |  | 1.36/√400 = 1.36/20 = 0.068.
 M1#maths-u13-30-q2@1: What is a weakness of the KS test? | It has low power for differences in the tails | It only detects differences in means | It requires normal data | It can't compare two samples | It needs large expected counts | The CDF gap is naturally small in the tails, so tail differences are hard to detect.
-M2#maths-u13-30-q3@2: A KS test for normality uses the sample mean and SD as parameters. What's the problem? | Standard critical values are too large, making the test conservative | The test becomes invalid for every sample size | It needs very large samples | It always rejects | It needs a t-distribution | Fitting parameters to the data shrinks D; Lilliefors' critical values account for that.
+M2#maths-u13-30-q3@2: A KS test for normality uses the sample mean and SD as parameters. What's the problem? | Standard critical values are too large, making the test conservative | The test becomes invalid for every sample size, large or small | It needs very large samples before it can be used at all | It always rejects normality, whatever the data look like | It needs critical values from a t-distribution instead | Fitting parameters to the data shrinks D; Lilliefors' critical values account for that.
 
 ## Analysis of Variance (ANOVA)
 S: Analysis of variance tests whether several group means are equal by comparing the variation between groups with the variation within them. It avoids the inflated error rate of many pairwise t-tests and underlies the analysis of designed experiments.
@@ -1197,7 +1197,7 @@ SRC: Charig CR, Webb DR, Payne SR, Wickham JE, Comparison of treatment of renal 
 SRC: Agresti A, Categorical Data Analysis (3rd edn, Wiley 2013) | textbook | 2013 | https://www.wiley.com/
 NUM1#maths-u13-34-q1@1: A 2 × 2 table with n = 200 gives χ^{2} = 8. Find Cramér's V. | 0.2 | 0.001 |  | V = √(8/(200 × 1)) = √0.04 = 0.2.
 M1#maths-u13-34-q2@1: Of 120 smokers, 30 have a cough; of 80 non-smokers, 8 do. What percentage of smokers have a cough? | 25% | 30% | 15% | 37.5% | 20% | 30/120 = 25%: use the smokers' row total as the denominator.
-M2#maths-u13-34-q3@2: Treatment A beats B within men and within women, but B beats A overall. What's the likely explanation? | Simpson's paradox from different sex mixes in each treatment group | A data entry error | Chance alone, since paradoxes like this are random | The treatments are identical | Men and women can't be combined | Unequal mixes of an influential subgroup can reverse the combined comparison.
+M2#maths-u13-34-q3@2: Treatment A beats B within men and within women, but B beats A overall. What's the likely explanation? | Simpson's paradox from different sex mixes in each treatment group | A data entry error that swapped the labels in the overall table | Chance alone, since reversals like this happen at random in data | The treatments are identical, so the differences cancel overall | Men and women can't be combined, so the overall result is invalid | Unequal mixes of an influential subgroup can reverse the combined comparison.
 
 ## Regression Analysis
 S: Regression analysis models how a response variable depends on one or more predictors. It's used to predict, to estimate effects and to adjust for confounders, and its misuse (extrapolating, confusing association with causation) is just as common.
@@ -1235,7 +1235,7 @@ SRC: Gelman A, Hill J, Vehtari A, Regression and Other Stories (Cambridge Univer
 SRC: Barnett AG, van der Pols JC, Dobson AJ, Regression to the mean: what it is and how to deal with it, International Journal of Epidemiology 34(1), 215 | journal | 2005 | https://doi.org/10.1093/ije/dyh299
 M1#maths-u13-35-q1@1: Patients with the highest blood pressure readings are retested and their average falls, with no treatment. What explains it? | Regression to the mean | A placebo effect only | Measurement fraud | Extrapolation | Overfitting | Extreme readings partly reflect random variation, which tends not to repeat.
 M2#maths-u13-35-q2@2: Which model suits the number of hospital admissions per day? | Poisson (or negative binomial) regression | Linear regression on raw counts only | Logistic regression | Survival analysis | Fisher's exact test | Counts are non-negative integers, suited to count models with a log link.
-M2#maths-u13-35-q3@2: What does a curved pattern in the residuals suggest? | The straight-line model is missing a non-linear relationship | The model fits perfectly | The data have no errors | r must be 1 | Nothing | Residuals should look like random scatter if the model form is right.
+M2#maths-u13-35-q3@2: What does a curved pattern in the residuals suggest? | The straight-line model is missing a non-linear relationship | The straight-line model fits the data perfectly | The data have no measurement errors at all | The correlation coefficient r must be exactly 1 | Nothing at all about the model's suitability | Residuals should look like random scatter if the model form is right.
 
 ## Linear Regression
 S: Simple linear regression fits the straight line ŷ = a + bx that minimises the sum of squared residuals. It's the most widely used statistical model, giving an interpretable slope, predictions and a measure of fit.
@@ -1274,7 +1274,7 @@ SRC: Weisberg S, Applied Linear Regression (4th edn, Wiley 2014) | textbook | 20
 NUM1#maths-u13-36-q1@1: Using ŷ = 2.2 + 0.6x, predict y at x = 3.5. | 4.3 | 0.001 |  | 2.2 + 0.6 × 3.5 = 2.2 + 2.1 = 4.3.
 M1#maths-u13-36-q2@1: A regression of exam mark on hours studied has slope 3.2. What does that mean? | Each extra hour is associated with 3.2 more marks on average | Each mark needs 3.2 hours | The intercept is 3.2 | The correlation between hours and marks | Studying causes exactly 3.2% more marks per hour | The slope is the average change in y per unit of x (an association, not proof of cause).
 M3#maths-u13-36-q3@2: Why is a prediction interval wider than a confidence interval for the mean response at the same x? | It includes the scatter of individual points as well as uncertainty in the line | It uses a larger significance level than the confidence interval | It ignores the slope | It uses fewer data | They're the same width | A new observation varies about the true line, adding σ^{2} to the uncertainty.
-M2#maths-u13-36-q4@2: Why can one outlier change a least-squares line a lot? | Squaring residuals gives a far-away point a very large weight in the sum being minimised | Least squares ignores outliers | Outliers are removed automatically | The gradient never changes | Outliers only affect r | Minimising squared residuals pulls the line strongly towards extreme points.
+M2#maths-u13-36-q4@2: Why can one outlier change a least-squares line a lot? | Squaring residuals gives a far-away point a very large weight in the sum being minimised | Least squares ignores outliers, so the line moves to fit the other points instead | Outliers are removed automatically, so the line is refitted to fewer points | The gradient never changes, but the intercept moves a lot to reach the outlier | Outliers only affect the correlation coefficient r, not the line itself | Minimising squared residuals pulls the line strongly towards extreme points.
 
 ## Multiple Linear Regression
 S: Multiple linear regression models a response using several predictors at once. Each coefficient estimates the effect of one predictor with the others held fixed, which is how regression adjusts for confounders.
@@ -1377,7 +1377,7 @@ SUM: Coefficients are log rate ratios.
 SRC: Agresti A, Categorical Data Analysis (3rd edn, Wiley 2013) | textbook | 2013 | https://www.wiley.com/
 SRC: Hilbe JM, Negative Binomial Regression (2nd edn, Cambridge University Press 2011) | textbook | 2011 | https://www.cambridge.org/
 NUM1#maths-u13-39-q1@1: A Poisson regression has coefficient −0.3 for a safety feature. Find the rate ratio, to 3 decimal places. | 0.741 | 0.001 |  | e^{−0.3} ≈ 0.741: about a 26% lower rate.
-M1#maths-u13-39-q2@1: Why does Poisson regression use a log link? | It keeps predicted counts positive and makes effects multiplicative | Counts are always normal | It removes the need to check overdispersion | It removes the need for data | It makes the model linear in the response y itself | μ = e^{η} is always positive, and coefficients act as rate ratios.
+M1#maths-u13-39-q2@1: Why does Poisson regression use a log link? | It keeps predicted counts positive and makes effects multiplicative | Counts are always normally distributed once the log is taken | It removes the need to check the data for overdispersion | It removes the need to collect data on the predictors | It makes the model linear in the response y itself | μ = e^{η} is always positive, and coefficients act as rate ratios.
 M2#maths-u13-39-q3@2: Hospitals are observed for different lengths of time. How should a Poisson model account for that? | Include log(observation time) as an offset | Divide all counts by 2 to average them | Divide counts by 2 | Use logistic regression | Remove short observations | The offset turns counts into rates per unit time.
 
 ## Nonlinear Regression
@@ -1450,7 +1450,7 @@ SRC: Rousseeuw PJ, Leroy AM, Robust Regression and Outlier Detection (Wiley 1987
 NUM1#maths-u13-41-q1@1: Pairwise slopes between points are 0.8, 1.1, 0.9, 1.0 and 12. Find the Theil–Sen slope. | 1 | 0 |  | The median of 0.8, 0.9, 1.0, 1.1, 12 is 1.0.
 M1#maths-u13-41-q2@1: Why is least squares sensitive to outliers? | Squaring residuals gives large errors huge weight | It ignores large residuals and fits small ones only | It uses medians | It only fits horizontal lines | It isn't sensitive | A residual of 10 contributes 100 to the sum, dominating smaller ones.
 M2#maths-u13-41-q3@2: Which estimator minimises the sum of absolute residuals? | Least absolute deviations (median regression) | Ridge regression | Ordinary least squares with weights | Logistic regression | The method of moments | LAD replaces squares with absolute values, limiting outliers' pull.
-M2#maths-u13-41-q4@2: What problem do robust regression methods address? | Least-squares fits being dragged by a few outliers | Too few data points | Perfect multicollinearity only | Non-numeric data | Negative correlations | Methods like Huber or least absolute deviations down-weight extreme residuals.
+M2#maths-u13-41-q4@2: What problem do robust regression methods address? | Least-squares fits being dragged by a few outliers | Having too few data points to fit a model | Perfect multicollinearity between predictors | Predictors that are non-numeric categories | Negative correlations between the variables | Methods like Huber or least absolute deviations down-weight extreme residuals.
 
 ## Quantile Regression
 S: Quantile regression models how a chosen quantile of the response, such as the median or the 90th percentile, depends on predictors. It reveals effects that differ across the distribution, which mean-based regression averages away.
@@ -1484,7 +1484,7 @@ SUM: It uses an asymmetric loss.
 SRC: Koenker R, Bassett G, Regression quantiles, Econometrica 46(1), 33 | journal | 1978 | https://doi.org/10.2307/1913643
 SRC: Koenker R, Quantile Regression (Cambridge University Press 2005) | textbook | 2005 | https://www.cambridge.org/
 NUM1#maths-u13-42-q1@1: For τ = 0.25, find the check loss for a residual of −4. | 3 | 0 |  | Negative residual: (1 − 0.25) × 4 = 3.
-M1#maths-u13-42-q2@1: What does quantile regression with τ = 0.1 estimate? | The 10th percentile of y given x | The mean of y | The variance of y | The top 10% of x | The probability y > 0.1 | It targets the conditional 10th percentile.
+M1#maths-u13-42-q2@1: What does quantile regression with τ = 0.1 estimate? | The 10th percentile of y given x | The mean of y given x | The variance of y given x | The top 10% of the x values | The probability that y > 0.1 | It targets the conditional 10th percentile.
 M2#maths-u13-42-q3@2: Why might a 90th-percentile regression slope differ from a median regression slope? | The predictor affects the spread as well as the centre | Quantile regression is biased at high quantiles | Quantile slopes are always flatter | They must be equal | Because of rounding | If x widens the distribution, upper quantiles rise faster than the middle.
 
 ## Ridge Regression
@@ -1554,7 +1554,7 @@ SRC: Tibshirani R, Regression shrinkage and selection via the lasso, Journal of 
 SRC: Hastie T, Tibshirani R, Wainwright M, Statistical Learning with Sparsity: The Lasso and Generalizations (CRC Press 2015) | textbook | 2015 | https://hastie.su.domains/StatLearnSparsity/
 NUM1#maths-u13-44-q1@1: With orthonormal predictors and λ = 0.5, a least squares estimate of −2 becomes what lasso estimate? | -1.5 | 0.001 |  | Soft-thresholding: sign(−2) × (2 − 0.5) = −1.5.
 M1#maths-u13-44-q2@1: Why does the lasso produce exact zeros while ridge doesn't? | The absolute-value penalty has a corner at zero | Ridge uses absolute values of coefficients | Ridge ignores the intercept | The lasso deletes data | The lasso uses a larger λ than ridge in practice | The non-differentiable point at 0 lets the optimum sit exactly there.
-M3#maths-u13-44-q3@2: Two predictors are almost perfectly correlated and both matter. What does the plain lasso tend to do? | Keep one and drop the other, somewhat arbitrarily | Keep both with equal coefficients | Drop both | Make both negative | Fail to converge | The lasso picks one from a correlated group; the elastic net tends to keep both.
+M3#maths-u13-44-q3@2: Two predictors are almost perfectly correlated and both matter. What does the plain lasso tend to do? | Keep one and drop the other, somewhat arbitrarily | Keep both with exactly equal coefficients | Drop both predictors from the model | Make both coefficients negative | Fail to converge to any solution | The lasso picks one from a correlated group; the elastic net tends to keep both.
 
 ## Generalised Linear Models (GLMs)
 S: Generalised linear models unify linear, logistic, Poisson and other regressions in one framework: a distribution for the response, a linear predictor and a link function joining them. One theory and one fitting algorithm cover them all.
@@ -1621,8 +1621,8 @@ SUM: Partial pooling borrows strength across groups.
 SRC: Gelman A, Hill J, Data Analysis Using Regression and Multilevel/Hierarchical Models (Cambridge University Press 2007) | textbook | 2007 | https://www.cambridge.org/
 SRC: Bates D, Mächler M, Bolker B, Walker S, Fitting linear mixed-effects models using lme4, Journal of Statistical Software 67(1), 1 | journal | 2015 | https://doi.org/10.18637/jss.v067.i01
 NUM1#maths-u13-46-q1@1: Find the ICC when σ_{u}^{2} = 2 and σ_{e}^{2} = 8. | 0.2 | 0.001 |  | 2/(2 + 8) = 0.2.
-M1#maths-u13-46-q2@1: Pupils are nested in 50 schools. Why use a mixed model rather than ordinary regression? | Pupils in the same school are correlated, so ordinary standard errors are too small | Random effects remove all bias | Mixed models need fewer data | It makes all schools equal | Ordinary regression can't handle more than 20 groups | Clustering violates independence; random effects account for it.
-M2#maths-u13-46-q3@2: How does partial pooling treat a school with only 2 sampled pupils? | Its estimate is shrunk strongly towards the overall mean | It's ignored | It's treated as exact | It gets the largest weight | It's pooled with the largest school | Little data means little evidence that the school differs, so shrinkage is strong.
+M1#maths-u13-46-q2@1: Pupils are nested in 50 schools. Why use a mixed model rather than ordinary regression? | Pupils in the same school are correlated, so ordinary standard errors are too small | Random effects remove all bias from the estimates, whatever the design | Mixed models need far fewer data than ordinary regression to give results | It makes all the schools equal, so school differences can be ignored | Ordinary regression can't handle more than 20 groups in one model | Clustering violates independence; random effects account for it.
+M2#maths-u13-46-q3@2: How does partial pooling treat a school with only 2 sampled pupils? | Its estimate is shrunk strongly towards the overall mean | It is ignored completely in the model | Its estimate is treated as exact | It is given the largest weight of any school | It is pooled with the largest school only | Little data means little evidence that the school differs, so shrinkage is strong.
 
 ## Generalised Additive Models
 S: Generalised additive models (GAMs) replace straight-line terms in a GLM with smooth curves learned from the data. They capture non-linear relationships flexibly while staying interpretable, because each predictor's effect can be plotted on its own.
@@ -1692,7 +1692,7 @@ SUM: Information criteria balance fit and complexity.
 SRC: Burnham KP, Anderson DR, Model Selection and Multimodel Inference (2nd edn, Springer 2002) | textbook | 2002 | https://link.springer.com/
 SRC: Breiman L, Statistical modeling: the two cultures, Statistical Science 16(3), 199 | journal | 2001 | https://doi.org/10.1214/ss/1009213726
 NUM1#maths-u13-48-q1@1: A model has 4 parameters and log-likelihood −50. Find its AIC. | 108 | 0 |  | AIC = 2 × 4 − 2 × (−50) = 8 + 100 = 108.
-M1#maths-u13-48-q2@1: What does George Box's "all models are wrong, but some are useful" mean? | Models simplify reality, and the aim is usefulness, not perfect truth | Only complex models with many parameters are useful | Statistics is useless | Models should never be used | All models are equally good | Every model leaves things out; a good one serves its purpose.
+M1#maths-u13-48-q2@1: What does George Box's "all models are wrong, but some are useful" mean? | Models simplify reality, and the aim is usefulness, not perfect truth | Only complex models with many parameters are ever useful in practice | Statistics is useless, because every model is wrong in some way | Models should never be used, because all of them are wrong | All models are equally good, because they are all equally wrong | Every model leaves things out; a good one serves its purpose.
 M3#maths-u13-48-q3@2: Researchers fit 50 models and report only the one with the best fit and smallest p-value. What's the risk? | The reported fit and significance are overstated | The model will be too simple to be useful | Nothing is wrong with it | The sample becomes biased | AIC becomes negative | Searching many models capitalises on chance, so performance on new data is likely worse.
 
 ## Multivariate Statistics
@@ -1795,7 +1795,7 @@ SUM: It underpins questionnaire measurement.
 SRC: Spearman C, "General intelligence," objectively determined and measured, American Journal of Psychology 15(2), 201 | journal | 1904 | https://doi.org/10.2307/1412107
 SRC: Fabrigar LR, Wegener DT, Exploratory Factor Analysis (Oxford University Press 2012) | textbook | 2012 | https://global.oup.com/
 NUM1#maths-u13-51-q1@1: A standardised variable has loadings 0.6 and 0.3 on two uncorrelated factors. Find its uniqueness. | 0.55 | 0.001 |  | Communality = 0.36 + 0.09 = 0.45, so uniqueness = 0.55.
-M1#maths-u13-51-q2@1: What is the main difference between factor analysis and PCA? | Factor analysis models shared variance through latent factors; PCA summarises total variance | PCA uses latent factors; factor analysis summarises variance | They give identical loadings after rotation | Factor analysis has no loadings | PCA needs rotation | FA posits underlying causes; PCA is a data reduction.
+M1#maths-u13-51-q2@1: What is the main difference between factor analysis and PCA? | Factor analysis models shared variance through latent factors; PCA summarises total variance | PCA models shared variance through latent factors; factor analysis summarises total variance | They always give identical loadings once the factors have been rotated | Factor analysis has no loadings, while PCA gives a loading for every variable | PCA always needs rotation, while factor analysis never uses it | FA posits underlying causes; PCA is a data reduction.
 M2#maths-u13-51-q3@2: A researcher specifies in advance which items load on which factors and tests the fit. What is this? | Confirmatory factor analysis | Exploratory factor analysis | Cluster analysis | PCA | Discriminant analysis | Confirmatory factor analysis tests a structure specified in advance, unlike exploratory analysis.
 
 ## Discriminant Analysis
@@ -1865,7 +1865,7 @@ SUM: Results depend on method, scale and k.
 SRC: Kaufman L, Rousseeuw PJ, Finding Groups in Data: An Introduction to Cluster Analysis (Wiley 1990) | textbook | 1990 | https://www.wiley.com/
 SRC: James G, Witten D, Hastie T, Tibshirani R, An Introduction to Statistical Learning (2nd edn, Springer 2021) | textbook | 2021 | https://www.statlearning.com/
 NUM1#maths-u13-53-q1@1: A cluster contains points 2, 4 and 9. What is its k-means centre? | 5 | 0 |  | The centre is the mean: (2 + 4 + 9)/3 = 5.
-M1#maths-u13-53-q2@1: Why run k-means from several random starts? | It can converge to different local minima | It always gives the same result | To increase k | To standardise the data | To remove outliers | The algorithm only guarantees a local optimum.
+M1#maths-u13-53-q2@1: Why run k-means from several random starts? | It can converge to different local minima | It always gives the same result from any start | To increase the number of clusters k | To standardise the data before clustering | To remove outliers from the data first | The algorithm only guarantees a local optimum.
 M3#maths-u13-53-q3@2: Data are uniformly scattered with no real groups, and k-means is run with k = 3. What happens? | It still returns three clusters | It returns an error | It finds one cluster | It finds no clusters | It finds the true groups | Clustering algorithms always partition; checking stability and validity is up to you.
 
 ## Frequentist Statistics
@@ -1934,7 +1934,7 @@ SUM: It gives direct probability statements.
 SRC: Gelman A, Carlin JB, Stern HS, Dunson DB, Vehtari A, Rubin DB, Bayesian Data Analysis (3rd edn, CRC Press 2013) | textbook | 2013 | https://sites.stat.columbia.edu/gelman/book/
 SRC: Kass RE, Raftery AE, Bayes factors, Journal of the American Statistical Association 90(430), 773 | journal | 1995 | https://doi.org/10.1080/01621459.1995.10476572
 NUM1#maths-u13-55-q1@1: Prior odds are 1:4 for H₁ and the Bayes factor in favour of H₁ is 20. Find the posterior odds for H₁. | 5 | 0 |  | Posterior odds = 20 × 1/4 = 5 (5 to 1).
-M1#maths-u13-55-q2@1: What does a Bayesian 95% credible interval mean? | Given the model and data, the parameter lies in it with probability 0.95 | 95% of repeated intervals cover the parameter | The p-value is 0.05 | The prior is 95% certain | The data are 95% accurate | Bayesian intervals are direct probability statements about the parameter.
+M1#maths-u13-55-q2@1: What does a Bayesian 95% credible interval mean? | Given the model and data, the parameter lies in it with probability 0.95 | 95% of intervals from repeated samples would cover the parameter | The p-value for the parameter being zero is 0.05 | The prior distribution is 95% certain of the parameter | The data are 95% accurate measurements of the parameter | Bayesian intervals are direct probability statements about the parameter.
 M2#maths-u13-55-q3@2: What is the main criticism of Bayesian methods? | Results can depend on the choice of prior | They can't handle data | They never give intervals | They're always identical to frequentist results | They can't compare hypotheses | Priors bring judgement in, so sensitivity analysis is important.
 
 ## Bayesian Inference
@@ -2006,7 +2006,7 @@ SRC: Gelman A, Carlin JB, Stern HS, Dunson DB, Vehtari A, Rubin DB, Bayesian Dat
 SRC: O'Hagan A et al, Uncertain Judgements: Eliciting Experts' Probabilities (Wiley 2006) | textbook | 2006 | https://www.wiley.com/
 NUM1#maths-u13-57-q1@1: A Beta(4, 6) prior is updated with 6 successes in 10 trials. Find the posterior mean. | 0.5 | 0.001 |  | Posterior Beta(10, 10), mean 10/20 = 0.5.
 M1#maths-u13-57-q2@1: Which prior lets the data dominate while excluding absurd values? | A weakly informative prior | A strongly informative prior | A point-mass prior | No prior at all | An improper posterior | Weakly informative priors regularise gently without imposing strong beliefs.
-M2#maths-u13-57-q3@2: Why might a flat prior on a probability p not be "uninformative" about the odds p/(1 − p)? | A flat distribution on one scale isn't flat after transformation | Flat priors are invalid for any probability | It's always uninformative | Odds don't exist | Odds are always 1 | Non-linear transformations reshape a uniform distribution.
+M2#maths-u13-57-q3@2: Why might a flat prior on a probability p not be "uninformative" about the odds p/(1 − p)? | A flat distribution on one scale isn't flat after transformation | Flat priors are invalid for every probability parameter | A flat prior is always uninformative on every scale | The odds p/(1 − p) do not exist when p is uniform | The odds are always equal to 1 under a flat prior | Non-linear transformations reshape a uniform distribution.
 
 ## Bootstrap Methods
 S: The bootstrap estimates the uncertainty of almost any statistic by resampling the data with replacement many times and recalculating the statistic. It replaces difficult formulas with computing power and works for medians, ratios, correlations and model outputs.
@@ -2042,7 +2042,7 @@ SRC: Efron B, Bootstrap methods: another look at the jackknife, Annals of Statis
 SRC: Efron B, Tibshirani RJ, An Introduction to the Bootstrap (Chapman & Hall 1993) | textbook | 1993 | https://www.routledge.com/
 NUM1#maths-u13-58-q1@1: For n = 10, find the probability that a particular observation is absent from a bootstrap resample, to 4 decimal places. | 0.3487 | 0.0005 |  | (1 − 1/10)^{10} = 0.9^{10} ≈ 0.3487.
 M1#maths-u13-58-q2@1: What does the standard deviation of bootstrap replicates estimate? | The standard error of the statistic | The population mean | The sample size | The p-value | The mean of the population being sampled | Replicates mimic repeated sampling, so their spread estimates the sampling SD.
-M3#maths-u13-58-q3@2: Why does the basic bootstrap work poorly for the sample maximum? | Resamples can never exceed the observed maximum, so they understate the uncertainty | It needs normally distributed data | Bootstraps only work for means | The maximum has no sampling distribution at all | Maxima can't be resampled | The replicates pile up at the observed maximum, missing the chance that the true maximum is higher.
+M3#maths-u13-58-q3@2: Why does the basic bootstrap work poorly for the sample maximum? | Resamples can never exceed the observed maximum, so they understate the uncertainty | It needs normally distributed data, and maxima are never normally distributed | The bootstrap only works for means, so it can't be used for any other statistic | The maximum has no sampling distribution at all, so there is nothing to estimate | Maxima can't be resampled, because each value can only be drawn once | The replicates pile up at the observed maximum, missing the chance that the true maximum is higher.
 
 ## Permutation Tests
 S: A permutation test finds a p-value by shuffling group labels many times and seeing how often the shuffled data look as extreme as the real data. It needs only that labels are exchangeable under the null hypothesis, so it's exact and assumption-light.
@@ -2076,7 +2076,7 @@ SUM: They give exact p-values under exchangeability.
 SRC: Good PI, Permutation, Parametric, and Bootstrap Tests of Hypotheses (3rd edn, Springer 2005) | textbook | 2005 | https://link.springer.com/
 SRC: Fisher RA, The Design of Experiments (Oliver and Boyd 1935) | textbook | 1935 | https://archive.org/
 NUM1#maths-u13-59-q1@1: Of 2,000 random shuffles, 37 give a statistic at least as extreme as observed. Estimate the p-value, to 4 decimal places. | 0.0185 | 0.0001 |  | 37/2000 = 0.0185.
-M1#maths-u13-59-q2@1: Why are permutation tests natural for randomised experiments? | Randomisation makes every label assignment equally likely under H₀ | They need normal data | They're always more powerful | They're faster to compute than t-tests on any data | They always reject | The random assignment itself generates the null distribution.
+M1#maths-u13-59-q2@1: Why are permutation tests natural for randomised experiments? | Randomisation makes every label assignment equally likely under H₀ | They need normally distributed data, as in randomised trials | They are always more powerful than any parametric test | They are faster to compute than t-tests on any data | They always reject the null hypothesis in randomised trials | The random assignment itself generates the null distribution.
 M2#maths-u13-59-q3@2: What is the smallest possible exact two-sided p-value with groups of 2 and 2? | 1/3 | 1/6 | 1/24 | 0.05 | 1/12 | With 6 arrangements, the two most extreme (one in each direction) give 2/6 = 1/3.
 
 ## Monte Carlo Methods
@@ -2112,7 +2112,7 @@ SRC: Robert CP, Casella G, Monte Carlo Statistical Methods (2nd edn, Springer 20
 SRC: Metropolis N, Ulam S, The Monte Carlo method, Journal of the American Statistical Association 44(247), 335 | journal | 1949 | https://doi.org/10.1080/01621459.1949.10483310
 NUM1#maths-u13-60-q1@1: A simulation's single-run SD is 5. What is the Monte Carlo standard error of the average of 10,000 runs? | 0.05 | 0.0001 |  | 5/√10000 = 5/100 = 0.05.
 M1#maths-u13-60-q2@1: Why is Monte Carlo integration attractive in high dimensions? | Its error rate doesn't depend on the dimension | It's exact, with no random error at all | It needs no random numbers | Grids are always better | It has zero variance | Grid methods need exponentially many points as dimension grows; Monte Carlo doesn't.
-M2#maths-u13-60-q3@2: What does importance sampling do? | Samples more from the regions that matter most, then reweights | Removes randomness | Doubles the sample | Ignores rare events | Removes the randomness from the simulation | Concentrating draws where the integrand is large, then correcting with weights, reduces variance.
+M2#maths-u13-60-q3@2: What does importance sampling do? | Samples more from the regions that matter most, then reweights | Removes all of the randomness from the simulation | Doubles the sample size without any extra cost | Ignores rare events so that the estimate is stable | Samples evenly everywhere, then discards outliers | Concentrating draws where the integrand is large, then correcting with weights, reduces variance.
 
 ## Markov Chain Monte Carlo (MCMC)
 S: Markov chain Monte Carlo draws samples from complicated distributions, especially Bayesian posteriors, by running a random walk designed to spend time in each region in proportion to its probability. It made realistic Bayesian models practical.
@@ -2146,7 +2146,7 @@ SUM: Diagnostics check that it worked.
 SRC: Metropolis N et al, Equation of state calculations by fast computing machines, Journal of Chemical Physics 21(6), 1087 | journal | 1953 | https://doi.org/10.1063/1.1699114
 SRC: Gelman A, Carlin JB, Stern HS, Dunson DB, Vehtari A, Rubin DB, Bayesian Data Analysis (3rd edn, CRC Press 2013) | textbook | 2013 | https://sites.stat.columbia.edu/gelman/book/
 NUM1#maths-u13-61-q1@1: With a symmetric proposal, π(current) = 0.08 and π(proposed) = 0.02. Find the acceptance probability. | 0.25 | 0.001 |  | min(1, 0.02/0.08) = 0.25.
-M1#maths-u13-61-q2@1: What is burn-in in MCMC? | Early draws discarded before the chain settles into its target distribution | A diagnostic statistic computed at the end | The proposal distribution | The thinning interval | The final draws, kept as the main sample | Starting values may be unrepresentative, so initial draws are dropped.
+M1#maths-u13-61-q2@1: What is burn-in in MCMC? | Early draws discarded before the chain settles into its target distribution | A diagnostic statistic computed at the end to check convergence | The proposal distribution used to suggest each new draw | The thinning interval used to reduce autocorrelation | The final draws of the chain, kept as the main sample | Starting values may be unrepresentative, so initial draws are dropped.
 M2#maths-u13-61-q3@2: Which sampler updates each parameter in turn from its full conditional distribution? | Gibbs sampling | Rejection sampling | Bootstrap | Importance sampling | k-means | Gibbs cycles through conditionals, a special case of Metropolis–Hastings with acceptance 1.
 
 ## Statistical Computing
@@ -2181,7 +2181,7 @@ SRC: R Core Team, R: A language and environment for statistical computing (R Fou
 SRC: Higham NJ, Accuracy and Stability of Numerical Algorithms (2nd edn, SIAM 2002) | textbook | 2002 | https://epubs.siam.org/
 NUM1#maths-u13-62-q1@1: Find the population variance of 1,000,000,001, 1,000,000,002 and 1,000,000,003 by subtracting 1,000,000,000 first, to 4 decimal places. | 0.6667 | 0.0005 |  | The shifted values 1, 2, 3 have variance 2/3; shifting doesn't change variance.
 M1#maths-u13-62-q2@1: What is the log-sum-exp trick for? | Adding exponentials without overflow or underflow | Speeding up sorting | Sorting a list quickly | Inverting matrices | Generating random numbers on a log scale | Factoring out the maximum keeps the exponents in a safe range.
-M2#maths-u13-62-q3@2: Why should a simulation study record its random seed? | So the exact results can be reproduced | To make results more random | Seeds improve accuracy | It's required by law | To speed up the code | Pseudo-random numbers are deterministic given the seed.
+M2#maths-u13-62-q3@2: Why should a simulation study record its random seed? | So the exact results can be reproduced | To make the results more random | Because seeds improve the accuracy | Because it is required by law | To make the code run faster | Pseudo-random numbers are deterministic given the seed.
 
 ## Experimental Design
 S: Experimental design plans how to collect data so that the comparisons of interest are fair and precise. Fisher's principles of randomisation, replication and blocking are still the foundation of agricultural trials, clinical trials and A/B tests.
@@ -2322,7 +2322,7 @@ SRC: Kline RB, Principles and Practice of Structural Equation Modeling (4th edn,
 SRC: Hu L, Bentler PM, Cutoff criteria for fit indexes in covariance structure analysis, Structural Equation Modeling 6(1), 1 | journal | 1999 | https://doi.org/10.1080/10705519909540118
 NUM1#maths-u13-66-q1@1: Paths X → M = 0.6 and M → Y = 0.5, with direct X → Y = 0.1. Find the total effect. | 0.4 | 0.001 |  | Indirect 0.6 × 0.5 = 0.3, plus direct 0.1, gives 0.4.
 M1#maths-u13-66-q2@1: What does the measurement part of an SEM do? | Links latent variables to their observed indicators | Estimates sample size | Draws the structural paths between latent variables | Removes outliers | Estimates the sample size needed | It's a confirmatory factor model for the latent constructs.
-M2#maths-u13-66-q3@2: Two SEMs with opposite causal arrows fit the data equally well. What does that show? | Fit alone can't establish causal direction | The data are wrong | One must have a coding error | Both are proven | SEM is invalid | Equivalent models imply the same covariances, so data can't choose between them.
+M2#maths-u13-66-q3@2: Two SEMs with opposite causal arrows fit the data equally well. What does that show? | Fit alone can't establish causal direction | The data must have been recorded wrongly | One of the models must have a coding error | Both causal directions have been proven | SEM is an invalid method for any data | Equivalent models imply the same covariances, so data can't choose between them.
 
 ## Meta-Analysis
 S: Meta-analysis combines the results of several studies to estimate an overall effect more precisely and to explore why studies differ. Systematic reviews with meta-analyses sit at the top of many evidence hierarchies.
@@ -2428,7 +2428,7 @@ SRC: van Buuren S, Flexible Imputation of Missing Data (2nd edn, CRC Press 2018)
 SRC: Sterne JAC et al, Multiple imputation for missing data in epidemiological and clinical research: potential and pitfalls, BMJ 338, b2393 | journal | 2009 | https://doi.org/10.1136/bmj.b2393
 NUM1#maths-u13-69-q1@1: With m = 10, W̄ = 2 and B = 1, find the total variance T. | 3.1 | 0.001 |  | T = 2 + (1 + 0.1) × 1 = 3.1.
 M1#maths-u13-69-q2@1: Why does single imputation give standard errors that are too small? | It treats imputed values as if they were observed | It drops cases | It always overestimates means | It uses too few variables in the imputation model | It ignores the sample size | No allowance is made for uncertainty in the filled-in values.
-M2#maths-u13-69-q3@2: Which variables should a multiple imputation model include? | All variables in the analysis model, including the outcome | Only complete variables | Only the outcome | None | Only the variable being imputed, alone | Omitting analysis variables (especially the outcome) biases relationships towards zero.
+M2#maths-u13-69-q3@2: Which variables should a multiple imputation model include? | All variables in the analysis model, including the outcome | Only the variables that have no missing values at all | Only the outcome variable from the analysis model | No other variables, so that imputation stays unbiased | Only the variable being imputed, on its own | Omitting analysis variables (especially the outcome) biases relationships towards zero.
 
 ## Survival Analysis
 S: Survival analysis studies the time until an event (death, relapse, machine failure, customer churn), allowing for censoring, where some subjects haven't had the event by the end of follow-up. Kaplan–Meier curves and Cox models are its core tools.
@@ -2462,7 +2462,7 @@ SUM: KM curves and Cox models are the core tools.
 SRC: Kaplan EL, Meier P, Nonparametric estimation from incomplete observations, Journal of the American Statistical Association 53(282), 457 | journal | 1958 | https://doi.org/10.1080/01621459.1958.10501452
 SRC: Cox DR, Regression models and life-tables, Journal of the Royal Statistical Society B 34(2), 187 | journal | 1972 | https://doi.org/10.1111/j.2517-6161.1972.tb00899.x
 NUM1#maths-u13-70-q1@1: A Cox coefficient for a treatment is −0.36. Find the hazard ratio, to 2 decimal places. | 0.7 | 0.005 |  | e^{−0.36} ≈ 0.698, about 0.70: a 30% lower hazard.
-M1#maths-u13-70-q2@1: What does censoring mean in survival data? | The event hadn't occurred by the end of a subject's follow-up | The data were deleted | The subject's data were deleted for errors | The subject had the event during follow-up | The subject was excluded | We know only that the event time exceeds the last observation.
+M1#maths-u13-70-q2@1: What does censoring mean in survival data? | The event hadn't occurred by the end of a subject's follow-up | The subject's data were deleted because of errors in recording | The subject had the event during follow-up, so their time is known | The subject was excluded from the study before follow-up began | The subject's time was rounded to the nearest whole month | We know only that the event time exceeds the last observation.
 M3#maths-u13-70-q3@2: Patients who drop out of a trial are those becoming sicker. What assumption does that violate? | Non-informative censoring | Proportional hazards | Normality | Independence of groups | Equal sample sizes | Censoring linked to prognosis biases survival estimates upwards.
 
 ## Spatial Statistics
@@ -2532,7 +2532,7 @@ SRC: NIST/SEMATECH, e-Handbook of Statistical Methods, chapter 8: Assessing prod
 SRC: Meeker WQ, Escobar LA, Pascual FG, Statistical Methods for Reliability Data (2nd edn, Wiley 2022) | textbook | 2022 | https://www.wiley.com/
 NUM1#maths-u13-72-q1@1: Two independent components with reliabilities 0.8 and 0.7 are in parallel. Find the system reliability. | 0.94 | 0.001 |  | 1 − 0.2 × 0.3 = 1 − 0.06 = 0.94.
 M1#maths-u13-72-q2@1: What happens to a series system's reliability as components are added? | It falls | It rises | It stays the same | It becomes 1 | It becomes 0.5 | Every extra component is another way for the system to fail.
-M2#maths-u13-72-q3@2: Why can redundancy fail to deliver its calculated reliability? | Common-cause failures can disable all copies at once | Parallel systems are always weaker | Redundancy reduces MTTF | Components can't be duplicated | It always delivers | The parallel formula assumes independent failures, which shared causes break.
+M2#maths-u13-72-q3@2: Why can redundancy fail to deliver its calculated reliability? | Common-cause failures can disable all copies at once | Parallel systems are always weaker than single parts | Adding redundancy always reduces the MTTF | Components can never be duplicated exactly | It always delivers its calculated reliability | The parallel formula assumes independent failures, which shared causes break.
 
 ## Extreme Value Theory
 S: Extreme value theory gives the statistical methods for estimating the probabilities of rare, extreme events from limited data: floods higher than any recorded, record winds, market crashes. It extrapolates into the tail on a sound mathematical basis.
@@ -2566,7 +2566,7 @@ SRC: Coles S, An Introduction to Statistical Modeling of Extreme Values (Springe
 SRC: Davison AC, Smith RL, Models for exceedances over high thresholds, Journal of the Royal Statistical Society B 52(3), 393 | journal | 1990 | https://doi.org/10.1111/j.2517-6161.1990.tb01796.x
 NUM1#maths-u13-73-q1@1: Exceedances over u = 20 occur with rate 0.1 and are exponential with σ = 5. Find P(X > 30), to 4 decimal places. | 0.0135 | 0.0002 |  | 0.1 × e^{−10/5} = 0.1 × e^{−2} ≈ 0.0135.
 M1#maths-u13-73-q2@1: What is a weakness of the block maxima method? | It discards all values in each block except the largest | It can't estimate return levels | It can't be used to estimate return levels at all | It ignores extremes | It assumes normality | Only one value per block is used, wasting other large observations.
-M2#maths-u13-73-q3@2: Why are confidence intervals for a 1,000-year return level usually very wide? | Extrapolating far beyond the data magnifies parameter uncertainty | Floods follow a normal law | Extremes are normal | Data are always biased | They're calculated wrongly by standard software | Small changes in the tail shape make huge differences far out in the tail.
+M2#maths-u13-73-q3@2: Why are confidence intervals for a 1,000-year return level usually very wide? | Extrapolating far beyond the data magnifies parameter uncertainty | Floods follow a normal distribution, which has very wide tails | Extreme values are always normally distributed, so they vary a lot | The flood data are always biased by the measuring equipment | They are calculated wrongly by standard statistical software | Small changes in the tail shape make huge differences far out in the tail.
 
 ## Decision Theory
 S: Statistical decision theory chooses actions under uncertainty by weighing the consequences of each action against the probabilities of each state of the world. It links statistics to economics, medicine and machine learning.
@@ -2601,7 +2601,7 @@ SRC: Berger JO, Statistical Decision Theory and Bayesian Analysis (2nd edn, Spri
 SRC: Wald A, Statistical Decision Functions (Wiley 1950) | textbook | 1950 | https://archive.org/
 NUM1#maths-u13-74-q1@1: An action costs 100 if a state with probability 0.15 occurs and 0 otherwise. Find its expected loss. | 15 | 0 |  | 100 × 0.15 = 15.
 M1#maths-u13-74-q2@1: Under absolute-error loss, which posterior summary minimises expected loss? | The posterior median | The posterior mean | The posterior mode | The prior mean | The maximum | The median minimises expected absolute deviation.
-M2#maths-u13-74-q3@2: When is it not worth collecting more data before deciding? | When the expected value of the information is less than its cost | When the prior distribution is uniform | Always | When the sample is already large | When losses are equal | Information is only worth buying if it's expected to improve the decision by more than it costs.
+M2#maths-u13-74-q3@2: When is it not worth collecting more data before deciding? | When the expected value of the information is less than its cost | When the prior distribution for the parameter is uniform | Always, because more data never changes a decision | When the sample collected so far is already large | When the losses from each possible decision are equal | Information is only worth buying if it's expected to improve the decision by more than it costs.
 
 ## Statistical Learning
 S: Statistical learning builds models that learn patterns from data to make predictions or find structure, bridging statistics and machine learning. Its central ideas, the bias–variance trade-off and honest validation, guard against models that fit noise.
@@ -2635,6 +2635,6 @@ SUM: Validation keeps it honest.
 SRC: James G, Witten D, Hastie T, Tibshirani R, An Introduction to Statistical Learning (2nd edn, Springer 2021) | textbook | 2021 | https://www.statlearning.com/
 SRC: Hastie T, Tibshirani R, Friedman J, The Elements of Statistical Learning (2nd edn, Springer 2009) | textbook | 2009 | https://hastie.su.domains/ElemStatLearn/
 NUM1#maths-u13-75-q1@1: A model has squared bias 1.5, variance 2.5 and noise variance 1. Find the expected test MSE. | 5 | 0 |  | 1.5 + 2.5 + 1 = 5.
-M1#maths-u13-75-q2@1: Which is an unsupervised learning task? | Grouping customers by purchasing behaviour without labels | Predicting house prices | Classifying emails as spam | Forecasting sales | Diagnosing disease from labelled scans | No outcome labels are used: it's clustering.
+M1#maths-u13-75-q2@1: Which is an unsupervised learning task? | Grouping customers by purchasing behaviour without labels | Predicting house prices from features such as floor area | Classifying emails as spam or not spam from labelled examples | Forecasting next month's sales from past monthly sales | Diagnosing disease from labelled medical scans | No outcome labels are used: it's clustering.
 M3#maths-u13-75-q3@2: A model's training error keeps falling as complexity grows, but its validation error starts rising. What's happening? | Overfitting: variance now outweighs the drop in bias | Underfitting: the model is still too simple | The data are too simple | The validation set is wrong | Bias is increasing as complexity grows | Beyond the optimum, extra flexibility fits noise.
 `;
