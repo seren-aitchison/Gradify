@@ -1,0 +1,103 @@
+{
+ "id": "nurs-causes-of-disease",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Introduction to disease processes",
+ "title": "Nine causes of disease",
+ "caption": "Most common diseases are multifactorial: genes, environment and behaviour interact, so one person's illness often has causes in several of these boxes.",
+ "alt": "Nine boxes for the causes of disease: genetic, infectious, immune, degenerative, neoplastic, metabolic and endocrine, traumatic, environmental and lifestyle, and iatrogenic.",
+ "description": [
+  "Genetic: inherited or new mutations.",
+  "Infectious.",
+  "Immune.",
+  "Degenerative.",
+  "Neoplastic: cancer.",
+  "Metabolic and endocrine.",
+  "Traumatic.",
+  "Environmental and lifestyle: smoking, diet, alcohol, inactivity.",
+  "Iatrogenic: caused by treatment.",
+  "Most common diseases are multifactorial."
+ ],
+ "terms": [
+  "Genetic",
+  "infectious",
+  "immune",
+  "degenerative",
+  "neoplastic",
+  "metabolic and endocrine",
+  "traumatic",
+  "environmental and lifestyle",
+  "iatrogenic",
+  "multifactorial"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Genetic",
+   "col": 0,
+   "row": 0,
+   "note": "inherited or new mutations",
+   "colour": "a1"
+  },
+  {
+   "label": "Infectious",
+   "col": 1,
+   "row": 0,
+   "note": "bacteria, viruses, fungi",
+   "colour": "a3"
+  },
+  {
+   "label": "Immune",
+   "col": 2,
+   "row": 0,
+   "note": "under-active, over-active, misdirected",
+   "colour": "a5"
+  },
+  {
+   "label": "Degenerative",
+   "col": 0,
+   "row": 1,
+   "note": "wear and decline over time",
+   "colour": "a2"
+  },
+  {
+   "label": "Neoplastic",
+   "col": 1,
+   "row": 1,
+   "note": "cancer",
+   "colour": "bad"
+  },
+  {
+   "label": "Metabolic and endocrine",
+   "col": 2,
+   "row": 1,
+   "note": "such as diabetes",
+   "colour": "a4"
+  },
+  {
+   "label": "Traumatic",
+   "col": 0,
+   "row": 2,
+   "note": "injury",
+   "colour": "a3"
+  },
+  {
+   "label": "Environmental and lifestyle",
+   "col": 1,
+   "row": 2,
+   "note": "smoking, diet, alcohol, inactivity",
+   "colour": "a4"
+  },
+  {
+   "label": "Iatrogenic",
+   "col": 2,
+   "row": 2,
+   "note": "caused by treatment",
+   "colour": "a1"
+  }
+ ]
+}

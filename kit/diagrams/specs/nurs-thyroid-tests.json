@@ -1,0 +1,94 @@
+{
+ "id": "nurs-thyroid-tests",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Thyroid disease",
+ "title": "Reading thyroid function tests",
+ "caption": "TSH comes from the pituitary and rises when thyroid hormone is low, through negative feedback. So in primary thyroid disease TSH moves the opposite way to T4: high in hypothyroidism, low in hyperthyroidism.",
+ "alt": "A table with three columns, the condition, TSH and T4. Primary hypothyroidism: TSH high, T4 low. Primary hyperthyroidism: TSH low, T4 or T3 high.",
+ "description": [
+  "The pituitary's TSH regulates thyroid hormones T4 and T3 by negative feedback.",
+  "Primary hypothyroidism: TSH high, T4 low.",
+  "Primary hyperthyroidism: TSH low, T4 or T3 high.",
+  "Levothyroxine for hypothyroidism is adjusted by TSH."
+ ],
+ "terms": [
+  "TSH",
+  "T4",
+  "T3",
+  "negative feedback",
+  "primary hypothyroidism",
+  "primary hyperthyroidism",
+  "pituitary",
+  "levothyroxine"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Condition",
+   "col": 0,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "TSH",
+   "col": 1,
+   "row": 0,
+   "note": "from the pituitary",
+   "colour": "a5"
+  },
+  {
+   "label": "T4 (and T3)",
+   "col": 2,
+   "row": 0,
+   "note": "from the thyroid",
+   "colour": "a5"
+  },
+  {
+   "label": "Primary hypothyroidism",
+   "col": 0,
+   "row": 1,
+   "note": "Hashimoto's",
+   "colour": "a1"
+  },
+  {
+   "label": "High",
+   "col": 1,
+   "row": 1,
+   "note": "pituitary drives harder",
+   "colour": "a3"
+  },
+  {
+   "label": "Low",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Primary hyperthyroidism",
+   "col": 0,
+   "row": 2,
+   "note": "Graves' disease",
+   "colour": "a3"
+  },
+  {
+   "label": "Low",
+   "col": 1,
+   "row": 2,
+   "note": "suppressed",
+   "colour": "a1"
+  },
+  {
+   "label": "High",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 78
+}

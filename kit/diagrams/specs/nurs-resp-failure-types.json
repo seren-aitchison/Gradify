@@ -51,5 +51,12 @@
    "outcome": "Type 2 (hypercapnic): inadequate ventilation, e.g. COPD, opioids; NIV if acidotic",
    "tone": "bad"
   }
- }
+ },
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Respiratory disease",
+   "unit": "u05"
+  }
+ ]
 }

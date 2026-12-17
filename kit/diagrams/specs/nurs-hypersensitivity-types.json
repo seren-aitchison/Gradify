@@ -1,0 +1,66 @@
+{
+ "id": "nurs-hypersensitivity-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Immune dysfunction",
+ "title": "Four types of hypersensitivity",
+ "caption": "Hypersensitivity is an over-active immune response. The types differ in mechanism and speed: type I is immediate and IgE-mediated; type IV is delayed and T-cell mediated.",
+ "alt": "Four boxes: type I immediate, IgE (allergy, anaphylaxis); type II antibody-mediated (transfusion reactions); type III immune complexes (some vasculitis); type IV delayed, T-cell (contact dermatitis).",
+ "description": [
+  "Type I: immediate, IgE-mediated: allergies and anaphylaxis.",
+  "Type II: antibody-mediated: transfusion reactions.",
+  "Type III: immune complexes: some forms of vasculitis.",
+  "Type IV: delayed, T-cell: contact dermatitis."
+ ],
+ "terms": [
+  "Type I",
+  "immediate",
+  "IgE-mediated",
+  "anaphylaxis",
+  "Type II",
+  "antibody-mediated",
+  "transfusion reactions",
+  "Type III",
+  "immune complexes",
+  "vasculitis",
+  "Type IV",
+  "delayed",
+  "T-cell",
+  "contact dermatitis"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Type I: immediate",
+   "col": 0,
+   "row": 0,
+   "note": "IgE-mediated: allergies, anaphylaxis",
+   "colour": "bad"
+  },
+  {
+   "label": "Type II: antibody",
+   "col": 1,
+   "row": 0,
+   "note": "antibody-mediated: transfusion reactions",
+   "colour": "a3"
+  },
+  {
+   "label": "Type III: immune complexes",
+   "col": 0,
+   "row": 1,
+   "note": "some forms of vasculitis",
+   "colour": "a5"
+  },
+  {
+   "label": "Type IV: delayed",
+   "col": 1,
+   "row": 1,
+   "note": "T-cell: contact dermatitis",
+   "colour": "a1"
+  }
+ ]
+}

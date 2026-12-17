@@ -1,0 +1,58 @@
+{
+ "id": "nurs-copd-pathophysiology",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "COPD",
+ "title": "What COPD does to the lungs",
+ "caption": "COPD combines narrowed, mucus-filled small airways with destroyed alveolar walls. Both trap air, which is why spirometry shows an FEV1/FVC ratio below 0.7 that doesn't fully reverse after a bronchodilator.",
+ "alt": "Two boxes for the two processes: chronic bronchitis, where chronic inflammation narrows small airways and causes mucus hypersecretion; and emphysema, where destroyed alveolar walls reduce gas exchange and elastic recoil. Both lead to a box underneath: air trapping and airflow obstruction, with an FEV1/FVC ratio below 0.7.",
+ "description": [
+  "Chronic bronchitis: chronic inflammation narrows small airways and causes mucus hypersecretion: cough and sputum.",
+  "Emphysema: destruction of alveolar walls reduces gas exchange and elastic recoil.",
+  "Together they trap air: persistent airflow obstruction, with an FEV1/FVC ratio below 0.7 after bronchodilator.",
+  "Smoking is the main cause; stopping is the most effective intervention."
+ ],
+ "terms": [
+  "chronic bronchitis",
+  "emphysema",
+  "Chronic inflammation",
+  "small airways",
+  "mucus hypersecretion",
+  "alveolar walls",
+  "gas exchange",
+  "elastic recoil",
+  "trapping air",
+  "FEV1/FVC",
+  "0.7",
+  "Smoking"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 108,
+ "blocks": [
+  {
+   "label": "Chronic bronchitis",
+   "col": 0,
+   "row": 0,
+   "note": "inflammation narrows small airways; mucus hypersecretion: cough, sputum",
+   "colour": "a3"
+  },
+  {
+   "label": "Emphysema",
+   "col": 1,
+   "row": 0,
+   "note": "alveolar walls destroyed: less gas exchange, less elastic recoil",
+   "colour": "a5"
+  },
+  {
+   "label": "Air trapping",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "persistent obstruction: FEV1/FVC below 0.7 after bronchodilator; smoking is the main cause",
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "nurs-seizure-response",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Epilepsy",
+ "title": "During and after a seizure",
+ "caption": "Timing is the most important thing you do: duration decides whether rescue medicine and an emergency response are needed. A convulsive seizure lasting 5 minutes or more needs emergency help.",
+ "alt": "A chain of five steps: keep the person safe and protect the head; time it and note the features; give rescue medicine per the care plan; recovery position once convulsions stop; then observations, blood glucose, reorientation and documentation.",
+ "description": [
+  "Keep the person safe and protect the head; don't restrain them or put anything in the mouth.",
+  "Time the seizure and note its features.",
+  "Give rescue medicine, such as buccal midazolam, per the individual care plan.",
+  "Recovery position after convulsions stop; monitor airway and breathing.",
+  "Afterwards: observations, blood glucose, reorientation, documentation, review triggers.",
+  "Call for emergency help at 5 minutes or more, repeated seizures without recovery (status epilepticus), a first seizure, injury, or breathing that doesn't recover."
+ ],
+ "terms": [
+  "protect the head",
+  "restrain",
+  "time the seizure",
+  "rescue medicine",
+  "buccal midazolam",
+  "care plan",
+  "recovery position",
+  "airway and breathing",
+  "blood glucose",
+  "reorientation",
+  "5 minutes",
+  "status epilepticus"
+ ],
+ "kind": "chain",
+ "end": "emergency help at 5 minutes, repeated seizures or a first seizure",
+ "expect": [
+  "Keep safe",
+  "Time it",
+  "Rescue medicine",
+  "Recovery position",
+  "Afterwards"
+ ],
+ "steps": [
+  {
+   "label": "Keep safe",
+   "note": "protect the head; nothing in the mouth"
+  },
+  {
+   "label": "Time it",
+   "note": "note the features"
+  },
+  {
+   "label": "Rescue medicine",
+   "note": "e.g. buccal midazolam, per care plan"
+  },
+  {
+   "label": "Recovery position",
+   "note": "once convulsions stop"
+  },
+  {
+   "label": "Afterwards",
+   "note": "obs, glucose, reorient, document"
+  }
+ ]
+}

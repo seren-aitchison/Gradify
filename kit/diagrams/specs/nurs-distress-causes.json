@@ -1,0 +1,98 @@
+{
+ "id": "nurs-distress-causes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Dementia",
+ "title": "Distressed behaviour is communication",
+ "caption": "A person with dementia may not be able to say what is wrong. Before considering medication, look for the unmet need behind the behaviour, and screen for delirium if the change is sudden.",
+ "alt": "Distressed behaviour in the centre row, with seven possible causes to check first: pain, hunger, thirst, constipation, infection, fear and other unmet needs. A sudden change may be delirium: screen with the 4AT.",
+ "description": [
+  "Pain: assess with tools such as PAINAD or Abbey.",
+  "Hunger.",
+  "Thirst.",
+  "Constipation.",
+  "Infection.",
+  "Fear.",
+  "Other unmet needs.",
+  "A sudden change is not 'just the dementia': screen for delirium with the 4AT.",
+  "Antipsychotics only for severe distress or risk."
+ ],
+ "terms": [
+  "Distressed behaviour",
+  "communication",
+  "pain",
+  "hunger",
+  "thirst",
+  "constipation",
+  "infection",
+  "fear",
+  "unmet need",
+  "PAINAD",
+  "Abbey",
+  "delirium",
+  "4AT",
+  "Antipsychotics"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "Distressed behaviour is communication",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "note": "look for the cause before considering medication",
+   "colour": "a5"
+  },
+  {
+   "label": "Pain",
+   "col": 0,
+   "row": 1,
+   "note": "PAINAD or Abbey",
+   "colour": "bad"
+  },
+  {
+   "label": "Hunger, thirst",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Constipation",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Infection",
+   "col": 3,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fear",
+   "col": 0,
+   "row": 2,
+   "note": "unfamiliar place, people",
+   "colour": "a1"
+  },
+  {
+   "label": "Other unmet need",
+   "col": 1,
+   "row": 2,
+   "note": "toilet, noise, boredom",
+   "colour": "a1"
+  },
+  {
+   "label": "Sudden change?",
+   "col": 2,
+   "row": 2,
+   "cs": 2,
+   "note": "possible delirium: screen with the 4AT",
+   "colour": "bad"
+  }
+ ]
+}

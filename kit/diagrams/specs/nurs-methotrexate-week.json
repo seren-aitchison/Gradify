@@ -1,0 +1,85 @@
+{
+ "id": "nurs-methotrexate-week",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Rheumatological conditions",
+ "title": "Methotrexate: once a week, not daily",
+ "caption": "In rheumatology, methotrexate is a once-weekly medicine, with folic acid on a different day as prescribed. Daily dosing errors have caused deaths, so check the day of the week every time.",
+ "alt": "An example week of seven days. Methotrexate is given on one day only; folic acid is given on a different day as prescribed; the other days have neither.",
+ "description": [
+  "Methotrexate is taken once a week, not daily: one day only.",
+  "Folic acid on a different day, as prescribed.",
+  "The day is an example: follow the prescription.",
+  "Daily dosing errors have caused deaths."
+ ],
+ "terms": [
+  "Methotrexate",
+  "once a week",
+  "not daily",
+  "folic acid",
+  "different day",
+  "Daily dosing errors",
+  "day of the week"
+ ],
+ "cols": 7,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Mon",
+   "col": 0,
+   "row": 0,
+   "note": "MTX",
+   "colour": "bad"
+  },
+  {
+   "label": "Tue",
+   "col": 1,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Wed",
+   "col": 2,
+   "row": 0,
+   "note": "folic",
+   "colour": "good"
+  },
+  {
+   "label": "Thu",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Fri",
+   "col": 4,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Sat",
+   "col": 5,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Sun",
+   "col": 6,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Check the day of the week every time",
+   "col": 0,
+   "row": 1,
+   "cs": 7,
+   "note": "MTX: methotrexate, one day only; folic acid on a different day. An example week: the prescription sets the days",
+   "colour": "a4"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 62
+}

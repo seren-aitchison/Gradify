@@ -1,0 +1,82 @@
+{
+ "id": "nurs-cirrhosis-effects",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Liver disease",
+ "title": "Why cirrhosis causes what it does",
+ "caption": "Almost every sign of advanced liver disease comes from one of two problems: the liver losing its functions, or scarring raising the pressure in the portal vein.",
+ "alt": "Two groups of boxes. Loss of function: less albumin (oedema, ascites), fewer clotting factors (bruising, bleeding), less detoxification (encephalopathy) and less bile excretion (jaundice, itching). Portal hypertension: varices, which can bleed, and ascites.",
+ "description": [
+  "Loss of synthetic function: low albumin causes oedema and ascites; fewer clotting factors cause bruising and bleeding.",
+  "Loss of detoxification: hepatic encephalopathy (confusion), treated with lactulose and rifaximin.",
+  "Loss of bile excretion: jaundice and itching.",
+  "Portal hypertension: varices, which can bleed (vomiting blood, black stools), and ascites."
+ ],
+ "terms": [
+  "synthetic function",
+  "albumin",
+  "clotting factors",
+  "ascites",
+  "oedema",
+  "bruising",
+  "detoxification",
+  "encephalopathy",
+  "lactulose",
+  "bile excretion",
+  "jaundice",
+  "itching",
+  "portal hypertension",
+  "varices"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Less albumin",
+   "col": 0,
+   "row": 0,
+   "note": "oedema, ascites",
+   "colour": "a1"
+  },
+  {
+   "label": "Fewer clotting factors",
+   "col": 1,
+   "row": 0,
+   "note": "bruising, bleeding; INR rises",
+   "colour": "a3"
+  },
+  {
+   "label": "Less detoxification",
+   "col": 2,
+   "row": 0,
+   "note": "encephalopathy: lactulose, rifaximin",
+   "colour": "a5"
+  },
+  {
+   "label": "Less bile excretion",
+   "col": 3,
+   "row": 0,
+   "note": "jaundice, itching",
+   "colour": "a4"
+  },
+  {
+   "label": "Portal hypertension",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "scarring raises pressure in the portal vein",
+   "colour": "a2"
+  },
+  {
+   "label": "Varices and ascites",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "note": "varices can bleed: vomiting blood is an emergency",
+   "colour": "bad"
+  }
+ ]
+}

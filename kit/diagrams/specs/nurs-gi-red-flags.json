@@ -1,0 +1,88 @@
+{
+ "id": "nurs-gi-red-flags",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Gastrointestinal disorders",
+ "title": "GI red flags to escalate",
+ "caption": "Most bowel symptoms are not serious, but these are. Record bowel habit with the Bristol Stool Chart so a change can be seen.",
+ "alt": "Seven boxes: vomiting blood or black stools; severe pain with a rigid abdomen; signs of obstruction; unexplained weight loss; iron-deficiency anaemia; rectal bleeding with a change in bowel habit; severe diarrhoea with dehydration.",
+ "description": [
+  "Vomiting blood or black stools: upper GI bleed.",
+  "Severe abdominal pain with a rigid abdomen: possible perforation.",
+  "Signs of obstruction: colicky pain, distension, vomiting, absolute constipation.",
+  "Unexplained weight loss.",
+  "Iron-deficiency anaemia.",
+  "Rectal bleeding with change in bowel habit: possible colorectal cancer.",
+  "Severe diarrhoea with dehydration."
+ ],
+ "terms": [
+  "Vomiting blood",
+  "black stools",
+  "rigid abdomen",
+  "obstruction",
+  "unexplained weight loss",
+  "iron-deficiency anaemia",
+  "rectal bleeding",
+  "change in bowel habit",
+  "severe diarrhoea",
+  "dehydration",
+  "Bristol Stool Chart"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Vomiting blood, black stools",
+   "col": 0,
+   "row": 0,
+   "note": "upper GI bleed",
+   "colour": "bad"
+  },
+  {
+   "label": "Rigid abdomen",
+   "col": 1,
+   "row": 0,
+   "note": "with severe pain: perforation?",
+   "colour": "bad"
+  },
+  {
+   "label": "Obstruction",
+   "col": 2,
+   "row": 0,
+   "note": "colicky pain, distension, vomiting, absolute constipation",
+   "colour": "a3"
+  },
+  {
+   "label": "Severe diarrhoea",
+   "col": 3,
+   "row": 0,
+   "note": "with dehydration",
+   "colour": "a3"
+  },
+  {
+   "label": "Rectal bleeding",
+   "col": 0,
+   "row": 1,
+   "note": "with change in bowel habit",
+   "colour": "a4"
+  },
+  {
+   "label": "Weight loss",
+   "col": 1,
+   "row": 1,
+   "note": "unexplained",
+   "colour": "a4"
+  },
+  {
+   "label": "Iron-deficiency anaemia",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "note": "with rectal bleeding or weight loss: think colorectal cancer",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "nurs-hip-fracture-care",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Musculoskeletal disease",
+ "title": "Hip fracture: the NICE pathway",
+ "caption": "Hip fracture is common in frail older people and carries a high mortality. Each step here reduces it; delay to surgery and delirium both worsen outcomes.",
+ "alt": "A chain of five steps: analgesia including nerve blocks; surgery on the day of or the day after admission; delirium prevention; early mobilisation; and orthogeriatric care, including falls and bone health.",
+ "description": [
+  "Analgesia, including nerve blocks.",
+  "Surgery on the day of or the day after admission.",
+  "Delirium prevention.",
+  "Early mobilisation.",
+  "Orthogeriatric care: falls prevention and bone health (osteoporosis treatment)."
+ ],
+ "terms": [
+  "Hip fracture",
+  "frail older people",
+  "high mortality",
+  "analgesia",
+  "nerve blocks",
+  "surgery on the day of or day after admission",
+  "delirium prevention",
+  "early mobilisation",
+  "orthogeriatric care",
+  "falls prevention"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Analgesia",
+  "Surgery",
+  "Delirium prevention",
+  "Early mobilisation",
+  "Orthogeriatric care"
+ ],
+ "steps": [
+  {
+   "label": "Analgesia",
+   "note": "including nerve blocks"
+  },
+  {
+   "label": "Surgery",
+   "note": "day of or day after admission"
+  },
+  {
+   "label": "Delirium prevention",
+   "note": "from admission"
+  },
+  {
+   "label": "Early mobilisation",
+   "note": "with physiotherapy"
+  },
+  {
+   "label": "Orthogeriatric care",
+   "note": "falls and bone health"
+  }
+ ]
+}

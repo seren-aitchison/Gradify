@@ -1,0 +1,90 @@
+{
+ "id": "nurs-neuro-red-flags",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Neurological disorders",
+ "title": "Neurological red flags",
+ "caption": "Each of these suggests a serious, time-critical problem. Escalate at once and record exactly when the change started: treatment decisions, as in stroke, depend on it.",
+ "alt": "Seven boxes: thunderclap headache (possible bleed); falling GCS; new focal weakness; seizures; fever with neck stiffness or rash (meningitis); worsening weakness with breathing difficulty (such as Guillain-Barré); saddle anaesthesia with bladder or bowel dysfunction (cauda equina).",
+ "description": [
+  "Sudden severe thunderclap headache: may indicate bleeding.",
+  "Falling GCS.",
+  "New focal weakness.",
+  "Seizures.",
+  "Fever with neck stiffness or rash: meningitis.",
+  "Worsening weakness with breathing difficulty: such as Guillain-Barré syndrome; measure forced vital capacity.",
+  "Saddle anaesthesia with bladder or bowel dysfunction: possible cauda equina syndrome."
+ ],
+ "terms": [
+  "thunderclap",
+  "falling GCS",
+  "focal weakness",
+  "seizures",
+  "neck stiffness",
+  "rash",
+  "Meningitis",
+  "breathing difficulty",
+  "Guillain-Barré syndrome",
+  "forced vital capacity",
+  "saddle anaesthesia",
+  "cauda equina syndrome",
+  "time-critical"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Thunderclap headache",
+   "col": 0,
+   "row": 0,
+   "note": "sudden, severe: bleeding?",
+   "colour": "bad"
+  },
+  {
+   "label": "Falling GCS",
+   "col": 1,
+   "row": 0,
+   "note": "repeat neuro obs",
+   "colour": "bad"
+  },
+  {
+   "label": "New focal weakness",
+   "col": 2,
+   "row": 0,
+   "note": "stroke? note the time",
+   "colour": "bad"
+  },
+  {
+   "label": "Seizures",
+   "col": 3,
+   "row": 0,
+   "note": "time them",
+   "colour": "a3"
+  },
+  {
+   "label": "Fever, neck stiffness, rash",
+   "col": 0,
+   "row": 1,
+   "note": "meningitis",
+   "colour": "a3"
+  },
+  {
+   "label": "Weakness with breathing difficulty",
+   "col": 1,
+   "row": 1,
+   "note": "e.g. Guillain-Barré: forced vital capacity",
+   "colour": "a3"
+  },
+  {
+   "label": "Saddle anaesthesia",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "note": "with bladder or bowel dysfunction: cauda equina syndrome",
+   "colour": "a3"
+  }
+ ]
+}

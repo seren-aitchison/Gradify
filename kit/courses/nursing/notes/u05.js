@@ -18,6 +18,7 @@ SRC: Marmot M and others, Health equity in England: the Marmot review 10 years o
 H: Causes of disease
 - **Genetic** (inherited or new mutations), **infectious**, **immune**, **degenerative**, **neoplastic** (cancer), **metabolic and endocrine**, **traumatic**, **environmental and lifestyle** (smoking, diet, alcohol, inactivity), and **iatrogenic** (caused by treatment).
 - Most common diseases are **multifactorial**: genes, environment and behaviour interact.
+D: nurs-causes-of-disease
 H: Key terms
 - **Aetiology**: cause. **Pathogenesis**: how the disease develops.
 - **Acute** (sudden, often short) and **chronic** (long-lasting) disease.
@@ -27,6 +28,7 @@ H: Key terms
 H: The cellular response to injury
 - Cells adapt (hypertrophy, hyperplasia, atrophy, metaplasia), are injured reversibly, or die (necrosis: uncontrolled; apoptosis: programmed).
 - Tissues repair by regeneration or scarring (fibrosis).
+D: nurs-cell-injury-response
 H: Health inequalities
 P: Disease isn't evenly distributed. Deprivation, ethnicity, disability (including learning disability), and access to care strongly affect who gets ill and how they fare. Nurses should consider these in assessment and education.
 K: Linking pathophysiology to signs and symptoms helps you recognise deterioration early: you know what to look for and why.
@@ -142,11 +144,13 @@ H: Immunodeficiency
 - **Primary**: inherited, rare.
 - **Secondary**: much more common: chemotherapy, immunosuppressant medicines, steroids, HIV, malnutrition, diabetes, older age, splenectomy.
 - Risk: frequent, severe or unusual infections. **Neutropenic sepsis** (in people receiving chemotherapy) is an emergency: treat with IV antibiotics within the timeframe set by local pathways (NICE recommends within 1 hour of arrival).
+D: nurs-immune-dysfunction
 H: Hypersensitivity
 - **Type I** (immediate, IgE-mediated): allergies and anaphylaxis.
 - **Type II** (antibody-mediated): transfusion reactions.
 - **Type III** (immune complexes): some forms of vasculitis.
 - **Type IV** (delayed, T-cell): contact dermatitis.
+D: nurs-hypersensitivity-types
 H: Autoimmunity
 - The immune system attacks the body's own tissues: type 1 diabetes, rheumatoid arthritis, coeliac disease, multiple sclerosis, systemic lupus erythematosus, Graves' disease, Hashimoto's thyroiditis.
 - Treatment often includes immunosuppression, which brings infection risk.
@@ -279,8 +283,10 @@ H: Aetiology and risk factors
 H: Pathophysiology
 - Reduced cardiac output triggers compensation (sympathetic activation, the renin-angiotensin-aldosterone system), causing salt and water retention and vasoconstriction, which worsen the strain on the heart over time.
 - **Left-sided** failure: pulmonary congestion (breathlessness, orthopnoea). **Right-sided**: systemic congestion (ankle oedema, raised jugular venous pressure, liver congestion).
+D: nurs-hf-compensation
 H: Signs and symptoms
 - Breathlessness on exertion, orthopnoea, paroxysmal nocturnal dyspnoea, fatigue, ankle and sacral oedema, weight gain, crackles in the lungs, tachycardia.
+D: nurs-left-right-hf
 H: Investigations
 - NT-proBNP blood test, echocardiogram, ECG, chest X-ray, kidney function and electrolytes.
 H: Treatment principles
@@ -377,6 +383,7 @@ H: Aetiology and risk factors
 - Cardiovascular risk factors; cocaine use; spontaneous coronary artery dissection (often in younger women).
 H: Pathophysiology
 - Plaque rupture → platelet aggregation and thrombus → coronary occlusion → myocardial ischaemia → necrosis, which begins within minutes and progresses over hours.
+D: nurs-mi-sequence
 H: Signs and symptoms
 - Central crushing chest pain, often radiating to the arm, jaw or back, lasting more than 15 minutes; sweating, nausea, breathlessness, anxiety, pallor. Women, older people and people with diabetes may present atypically (breathlessness, fatigue, epigastric pain, or no pain).
 H: Investigations
@@ -424,11 +431,13 @@ H: Definition and epidemiology
 - **Tachyarrhythmias** (fast): atrial fibrillation (AF), atrial flutter, supraventricular tachycardia, ventricular tachycardia (VT), ventricular fibrillation (VF).
 - **Bradyarrhythmias** (slow): sinus bradycardia, heart block.
 - AF affects about 2–3% of adults in the UK, rising with age.
+D: nurs-arrhythmia-types
 H: Aetiology and risk factors
 - Ischaemic and valvular heart disease, hypertension, heart failure, thyroid disease, alcohol, infection, electrolyte imbalance (potassium, magnesium), medicines, age.
 H: Pathophysiology
 - Disordered electrical activity: abnormal automaticity, re-entry circuits, or conduction block.
 - In AF, the atria quiver chaotically: an irregularly irregular pulse, loss of atrial contribution to filling, and blood stasis in the atria, which can form clots and cause stroke.
+D: nurs-af-stroke
 H: Signs, symptoms and investigations
 - Palpitations, breathlessness, dizziness, syncope, chest pain, fatigue; or no symptoms. Irregular pulse.
 - 12-lead ECG; continuous monitoring; ambulatory ECG; blood tests (electrolytes, thyroid function); echocardiogram.
@@ -438,6 +447,7 @@ H: Treatment principles
 - **VT/VF**: follow Resuscitation Council UK algorithms (defibrillation for pulseless VT/VF).
 H: Nursing assessment, management and monitoring
 - Manual pulse for a full minute; ECG; observations; signs of adverse features (shock, syncope, myocardial ischaemia, heart failure); electrolytes; anticoagulation education and checks.
+D: nurs-adverse-features
 H: Complications
 - Stroke and systemic embolism (AF), heart failure, cardiac arrest.
 H: Patient education
@@ -531,10 +541,12 @@ H: Main groups
 - **Vascular**: pulmonary embolism, pulmonary hypertension.
 - **Pleural**: pneumothorax, pleural effusion.
 - **Cancer**: lung cancer.
+D: nurs-resp-disease-groups
 H: Key concepts
 - **Ventilation** (moving air), **diffusion** (gas exchange), **perfusion** (blood flow to the lungs). Disease affects one or more.
 - **Type 1 respiratory failure**: low oxygen with normal or low carbon dioxide (for example, pneumonia, PE).
 - **Type 2 respiratory failure**: low oxygen with high carbon dioxide, from inadequate ventilation (for example, severe COPD, neuromuscular disease, opioid toxicity).
+D: nurs-resp-failure-types
 H: Risk factors
 - Smoking (and vaping concerns), air pollution, occupational exposure, infections, genetics, deprivation.
 H: Nursing role
@@ -622,6 +634,7 @@ H: Aetiology and risk factors
 - Smoking (main cause), occupational dusts and fumes, air pollution, biomass smoke, alpha-1 antitrypsin deficiency.
 H: Pathophysiology
 - Chronic inflammation narrows small airways and causes mucus hypersecretion; destruction of alveolar walls (emphysema) reduces gas exchange and elastic recoil, trapping air.
+D: nurs-copd-pathophysiology
 H: Signs, symptoms and investigations
 - Breathlessness on exertion, chronic cough, sputum, frequent chest infections, wheeze; later weight loss and ankle oedema (cor pulmonale).
 - Spirometry (FEV1/FVC ratio below 0.7 after bronchodilator), chest X-ray, full blood count, oxygen saturation, blood gases in exacerbations.
@@ -635,6 +648,7 @@ H: Patient education
 - Smoking cessation, rescue packs and self-management plans, inhaler technique, pulmonary rehabilitation, breathing control, energy conservation, when to seek help, advance care planning in severe disease.
 H: Escalation and safety
 P: Rising CO2 (drowsiness, confusion, flapping tremor, headache) in someone on oxygen may indicate over-oxygenation or worsening ventilation: reduce oxygen to target, get blood gases and escalate.
+D: nurs-copd-rising-co2
 K: In COPD, too much oxygen can be harmful. Prescribe and give to a target, and monitor.
 Q: What spirometry result confirms airflow obstruction in COPD? | A post-bronchodilator FEV1/FVC ratio below 0.7.
 Q: What is the single most effective intervention to slow COPD progression? | Stopping smoking.
@@ -669,9 +683,11 @@ H: Aetiology and risk factors
 - Risk: age, smoking, COPD, immunosuppression, swallowing problems, reduced consciousness, recent hospital stay.
 H: Pathophysiology
 - Organisms reach the alveoli, triggering inflammation; alveoli fill with fluid and cells (consolidation), impairing gas exchange and causing hypoxia.
+D: nurs-pneumonia-process
 H: Signs, symptoms and investigations
 - Cough, sputum, fever, breathlessness, pleuritic chest pain, tachypnoea, tachycardia, crackles; confusion in older people.
 - Chest X-ray, blood tests (full blood count, CRP, urea), blood and sputum cultures, urinary antigens, blood gases if severe. The **CURB-65** score (Confusion, Urea >7, Respiratory rate ≥30, low Blood pressure, age ≥65) helps assess severity in hospital.
+D: nurs-curb65
 H: Treatment principles
 - Antibiotics according to severity and local guidance, oxygen to target, fluids, analgesia, physiotherapy, VTE prophylaxis, and escalation of care if severe.
 H: Nursing assessment, management and monitoring
@@ -816,9 +832,11 @@ H: Definition, epidemiology and aetiology
 - **Hyperthyroidism**: most often Graves' disease (autoimmune), toxic nodular goitre, thyroiditis, medicines.
 H: Pathophysiology
 - Thyroid hormones (T4, T3) control metabolic rate. The pituitary's TSH regulates them through negative feedback: in primary hypothyroidism TSH is high and T4 low; in primary hyperthyroidism TSH is low and T4 or T3 high.
+D: nurs-thyroid-tests
 H: Signs and symptoms
 - **Hypo**: tiredness, weight gain, cold intolerance, constipation, dry skin, low mood, slow pulse, menstrual changes.
 - **Hyper**: weight loss, heat intolerance, anxiety, tremor, palpitations, atrial fibrillation, diarrhoea; eye changes in Graves' disease.
+D: nurs-thyroid-compare
 H: Investigations
 - TSH and free T4 (and T3), thyroid antibodies, ultrasound; eye assessment in Graves'.
 H: Treatment principles
@@ -866,12 +884,14 @@ H: Main conditions
 - **Renal stones**: severe loin-to-groin colicky pain.
 - **Urinary obstruction**: enlarged prostate, stones, tumours.
 - **Polycystic kidney disease** (inherited).
+D: nurs-renal-conditions
 H: Assessing kidney function
 - Serum creatinine and **eGFR**; urea; electrolytes (especially potassium); urine dipstick; urine albumin-creatinine ratio (ACR); urine output; imaging.
 H: Nursing role
 - Accurate fluid balance and daily weights; monitoring urine output; catheter care and reviewing catheter need; recognising urinary retention (bladder scanning per policy); medicines review for nephrotoxic drugs; managing fluid and dietary restrictions; supporting people on dialysis.
 H: Fluid and electrolytes
 P: Kidney disease commonly causes high potassium, fluid overload, acidosis and anaemia. Watch for these and escalate abnormal results, particularly a potassium of 6.0 mmol/L or above.
+D: nurs-kidney-complications
 K: Low urine output is an early sign of kidney stress. Record it accurately and act on it.
 Q: Name four functions of the kidneys. | Filtering waste, fluid and electrolyte balance, acid-base balance, blood pressure regulation, erythropoietin production, vitamin D activation (any four).
 Q: What are the features of nephrotic syndrome? | Heavy proteinuria, low serum albumin and oedema (often with high cholesterol).
@@ -1006,8 +1026,10 @@ H: Definition, epidemiology and aetiology
 - Main causes: **alcohol-related liver disease**, **metabolic dysfunction-associated steatotic liver disease** (MASLD, formerly called non-alcoholic fatty liver disease) linked to obesity and diabetes, and **viral hepatitis** (B and C). Others: autoimmune hepatitis, haemochromatosis, drug-induced injury (including paracetamol overdose).
 H: Pathophysiology
 - Repeated injury causes inflammation, then fibrosis, then **cirrhosis** (scarring with nodules). The liver loses synthetic function (albumin, clotting factors), detoxification and bile excretion; scarring raises pressure in the portal vein (portal hypertension).
+D: nurs-liver-progression
 H: Signs and symptoms
 - Often silent until advanced. Fatigue, jaundice, itching, ascites, oedema, bruising, spider naevi, palmar erythema, confusion (encephalopathy), vomiting blood (varices), muscle wasting.
+D: nurs-cirrhosis-effects
 H: Investigations
 - Liver blood tests, albumin, clotting (INR), platelets, ultrasound and elastography (FibroScan), viral serology, endoscopy for varices.
 H: Treatment principles
@@ -1061,10 +1083,12 @@ H: Lower GI
 - **Appendicitis**: periumbilical pain moving to the right iliac fossa.
 - **Colorectal cancer**: change in bowel habit, rectal bleeding, weight loss, anaemia; faecal immunochemical testing (FIT) in primary care and screening.
 - **Infective diarrhoea**: including C. difficile and norovirus: isolate, stool samples, hydration.
+D: nurs-ibd-compare
 H: Nursing assessment and management
 - Bowel history and Bristol Stool Chart, abdominal assessment, nutrition and hydration, stoma care, fluid balance, infection control, pain.
 H: Red flags (escalate)
 P: Vomiting blood or black stools, severe abdominal pain with a rigid abdomen, signs of obstruction, unexplained weight loss, iron-deficiency anaemia, rectal bleeding with change in bowel habit, and severe diarrhoea with dehydration.
+D: nurs-gi-red-flags
 K: Use the Bristol Stool Chart for every bowel record: "BNO" or "bowels fine" doesn't tell the next nurse enough.
 Q: What are the two main forms of inflammatory bowel disease? | Crohn's disease and ulcerative colitis.
 Q: Name the two commonest causes of peptic ulcers. | Helicobacter pylori infection and NSAIDs.
@@ -1108,6 +1132,7 @@ H: Nursing management
 - Safety (falls, aspiration, pressure areas), communication support, nutrition, continence, positioning, medication timing, emotional support, coordination with the multidisciplinary team, advance care planning in progressive disease.
 H: Red flags (escalate)
 P: Sudden severe ("thunderclap") headache, falling GCS, new focal weakness, seizures, fever with neck stiffness or rash, worsening weakness with breathing difficulty, and saddle anaesthesia with bladder or bowel dysfunction (possible cauda equina syndrome).
+D: nurs-neuro-red-flags
 K: Any acute neurological change is time-critical: record exactly when it started.
 Q: What are the classic features of meningitis? | Fever, headache, neck stiffness, photophobia, and sometimes a non-blanching rash and confusion.
 Q: What are the red flags for cauda equina syndrome? | Saddle anaesthesia, bladder or bowel dysfunction, bilateral sciatica or leg weakness.
@@ -1140,6 +1165,7 @@ H: Aetiology and risk factors
 H: Pathophysiology and seizure types
 - **Focal** seizures start in one area (with or without impaired awareness) and may spread.
 - **Generalised** seizures involve both hemispheres: tonic-clonic, absence, myoclonic, atonic.
+D: nurs-seizure-types
 H: Signs, symptoms and investigations
 - Witness accounts are crucial: what happened before, during and after; duration.
 - EEG, MRI, blood tests, ECG (to exclude cardiac causes of collapse).
@@ -1151,6 +1177,7 @@ H: Nursing assessment, management and monitoring
 - **During a seizure**: keep the person safe, protect the head, don't restrain or put anything in the mouth, time the seizure, note features, give rescue medicine per care plan, recovery position after convulsions stop, monitor airway and breathing, check blood glucose.
 - Afterwards: observations, reorientation, document, review triggers.
 - Give antiseizure medicines on time; ensure seizure precautions and safe bathing.
+D: nurs-seizure-response
 H: Complications
 - Status epilepticus, injury, aspiration, SUDEP, psychosocial impact, side effects of medicines.
 H: Patient education
@@ -1191,6 +1218,7 @@ H: Aetiology and types
 - **Dementia with Lewy bodies**: fluctuating cognition, visual hallucinations, parkinsonism; very sensitive to antipsychotics.
 - **Frontotemporal dementia**: personality and behaviour or language change, often at a younger age.
 - Risk factors: age, genetics, cardiovascular risk factors, hearing loss, inactivity, smoking, head injury, low education.
+D: nurs-dementia-types
 H: Pathophysiology
 - Progressive loss of neurones and their connections. In Alzheimer's disease, amyloid plaques and tau tangles spread from the memory areas (hippocampus) outwards; in vascular dementia, reduced blood supply damages brain tissue; in Lewy body dementia, abnormal alpha-synuclein deposits disrupt cognition and movement. Reduced acetylcholine contributes to memory symptoms.
 H: Signs, symptoms and investigations
@@ -1204,6 +1232,7 @@ H: Nursing assessment, management and monitoring
 - Use "This is me" or similar documents; involve family and carers; assess pain with tools such as PAINAD or Abbey; screen for **delirium** (4AT) as sudden change is not "just the dementia".
 - Support eating and drinking, continence, sleep, mobility and safety; communicate simply and calmly; minimise moves between wards.
 - Assess capacity for specific decisions; act in best interests where needed.
+D: nurs-distress-causes
 H: Complications
 - Delirium, falls, malnutrition, dehydration, infections, pressure ulcers, distress, carer strain.
 H: Patient and carer education
@@ -1242,9 +1271,11 @@ H: Aetiology and risk factors
 - Mostly unknown; age is the main risk factor; some genetic forms; environmental factors are studied.
 H: Pathophysiology
 - Degeneration of dopaminergic neurones in the substantia nigra reduces dopamine in the basal ganglia, disrupting movement control. Lewy bodies are found in affected neurones.
+D: nurs-parkinsons-mechanism
 H: Signs and symptoms
 - **Motor**: bradykinesia (slowness), rigidity, resting tremor, postural instability, shuffling gait, freezing, small handwriting, reduced facial expression.
 - **Non-motor**: constipation, sleep disorder, depression, anxiety, hallucinations, cognitive impairment, postural hypotension, swallowing problems, drooling, pain.
+D: nurs-parkinsons-symptoms
 H: Investigations
 - Clinical diagnosis by a specialist; imaging in some cases.
 H: Treatment principles
@@ -1254,6 +1285,7 @@ H: Nursing assessment, management and monitoring
 - **Give Parkinson's medicines on time**, every time, within the individual's schedule (often outside standard drug round times). If the person can't swallow, escalate immediately for an alternative (for example, a patch or dispersible preparation per specialist advice).
 - **Avoid dopamine-blocking medicines** such as most antipsychotics (haloperidol) and antiemetics like metoclopramide and prochlorperazine; check with a pharmacist.
 - Swallowing assessment, falls prevention, bowel care, mobility, communication, mood.
+D: nurs-parkinsons-medicines
 H: Complications
 - Falls and fractures, aspiration pneumonia, dysphagia, constipation, delirium, hallucinations, motor fluctuations; parkinsonism-hyperpyrexia syndrome if medicines are stopped suddenly.
 H: Patient education
@@ -1293,6 +1325,7 @@ H: Aetiology and risk factors
 H: Pathophysiology
 - Accumulated genetic mutations let cells grow without control, avoid death, form new blood vessels, invade and spread via lymph and blood.
 - Staging (often TNM: tumour, nodes, metastasis) and grading guide treatment.
+D: nurs-cancer-cell-changes
 H: Signs, symptoms and investigations
 - Depends on site: lumps, unexplained weight loss, bleeding, persistent cough, change in bowel habit, difficulty swallowing, non-healing sores, unexplained pain.
 - Urgent suspected cancer referral pathways; imaging, biopsy, blood tests, tumour markers; screening programmes (breast, bowel, cervical, and lung health checks in some areas).
@@ -1302,6 +1335,7 @@ H: Nursing assessment, management and monitoring
 - Symptom assessment and management (pain, nausea, fatigue, mucositis), nutrition, psychological support, infection prevention, safe handling of cytotoxic medicines and waste (trained staff only), communication and information, holistic needs assessment.
 H: Oncological emergencies
 - **Neutropenic sepsis**; **metastatic spinal cord compression** (back pain, leg weakness, sensory changes, bladder or bowel problems); **hypercalcaemia** (confusion, thirst, constipation); **superior vena cava obstruction** (facial swelling, breathlessness); **tumour lysis syndrome**.
+D: nurs-oncology-emergencies
 H: Complications
 - Treatment side effects, infection, thrombosis, malnutrition, distress, late effects.
 H: Patient education
@@ -1339,6 +1373,7 @@ H: Anaemia
 - Low haemoglobin. Causes: iron deficiency (blood loss, diet, malabsorption), vitamin B12 or folate deficiency, chronic disease, kidney disease, haemolysis, bone marrow failure.
 - Symptoms: tiredness, breathlessness, pallor, palpitations, headache.
 - Unexplained iron deficiency in adults needs investigation for GI blood loss.
+D: nurs-anaemia-causes
 H: Sickle cell disease
 - Inherited haemoglobin disorder, more common in people of African and Caribbean heritage. Sickle cells block small vessels, causing severe painful crises, infection risk, acute chest syndrome and stroke.
 - **Painful crisis**: give effective analgesia quickly (NICE: within 30 minutes of arrival), fluids, oxygen if hypoxic; reassess pain frequently; take the person's report of pain seriously.
@@ -1349,6 +1384,7 @@ H: Blood cancers
 H: Blood transfusion safety
 - Only trained, competent staff; positive patient identification at every step (sample, collection, administration); valid prescription and consent; baseline observations, then observations as per policy (typically 15 minutes after starting and at the end), and watching closely in the first 15 minutes.
 - Transfusion reactions: fever, rigors, rash, breathlessness, low blood pressure, back pain: stop the transfusion, keep the line open, call for help. Report incidents (SHOT scheme in the UK).
+D: nurs-transfusion-reaction
 K: Wrong blood transfusions are largely preventable by bedside identity checks: never skip them.
 Q: When should analgesia be given to a person in sickle cell crisis? | Quickly, within 30 minutes of arrival (NICE), with frequent reassessment.
 Q: What should you do if a transfusion reaction is suspected? | Stop the transfusion, keep IV access open, assess ABCDE, call for help and follow the transfusion reaction protocol.
@@ -1380,12 +1416,14 @@ H: Osteoporosis
 - Risk assessment (FRAX or QFracture), bone density scan, calcium and vitamin D, bisphosphonates and other treatments, falls prevention.
 H: Hip fracture
 - Common in frail older people; high mortality. NICE: surgery on the day of or day after admission; analgesia (including nerve blocks); delirium prevention; early mobilisation; orthogeriatric care.
+D: nurs-hip-fracture-care
 H: Osteoarthritis
 - Degeneration of joint cartilage with pain and stiffness; managed with exercise, weight loss, analgesia and joint replacement.
 H: Fractures and orthopaedic care
 - Neurovascular observations (colour, warmth, movement, sensation, pulses, capillary refill, pain) after injury, plaster or surgery.
 - **Compartment syndrome**: pain out of proportion, pain on passive stretch, tightness: an emergency.
 - VTE prophylaxis, pressure area care, mobilisation with physiotherapy.
+D: nurs-neurovascular-obs
 H: Back pain
 - Most back pain is non-specific and improves with activity. Red flags: cauda equina syndrome, cancer history, fever or immunosuppression, trauma, significant neurological deficit.
 K: After a fracture or cast, regular neurovascular observations detect compartment syndrome early.
@@ -1421,10 +1459,12 @@ H: Main conditions
 - **Polymyalgia rheumatica**: shoulder and hip girdle pain and stiffness in older people; responds to steroids.
 - **Giant cell arteritis**: headache, scalp tenderness, jaw pain on chewing, visual disturbance in people over 50: an emergency because of the risk of permanent blindness.
 - **Axial spondyloarthritis** (including ankylosing spondylitis): inflammatory back pain in younger adults.
+D: nurs-rheum-conditions
 H: Treatments and monitoring
 - DMARDs (methotrexate, sulfasalazine, hydroxychloroquine, leflunomide) and biologics: require blood monitoring and increase infection risk.
 - **Methotrexate is taken once a week**, not daily, with folic acid on a different day as prescribed. Daily dosing errors have caused deaths.
 - Steroids: short-term for flares; minimise long-term use.
+D: nurs-methotrexate-week
 H: Nursing role
 - Joint assessment, pain and fatigue management, medicine education and monitoring, infection awareness, psychological support, occupational therapy and physiotherapy referrals.
 K: Methotrexate for rheumatology is a once-weekly medicine. Check the day of the week every time.
@@ -1462,6 +1502,8 @@ H: Common conditions
 - **Skin cancer**: basal cell carcinoma, squamous cell carcinoma, melanoma (use ABCDE: Asymmetry, Border, Colour, Diameter, Evolving).
 - **Infestations**: scabies; infection control.
 - **Severe drug reactions**: Stevens-Johnson syndrome and toxic epidermal necrolysis: emergencies.
+D: nurs-melanoma-abcde
+D: nurs-leg-ulcer-types
 H: Nursing assessment and management
 - Holistic skin assessment, wound assessment and documentation, emollient use (with fire safety advice), dressing selection per formulary, compression only when assessed and trained, infection prevention, itch and sleep, psychological impact.
 H: Red flags
@@ -1605,6 +1647,7 @@ H: Approach (NICE NG56)
 - Find out what matters most to the person, their goals, values and priorities.
 - Review medicines and other treatments for benefits and harms; consider stopping those with limited benefit.
 - Agree an individualised care plan, coordinated by a named professional, with one shared record where possible.
+D: nurs-multimorbidity-approach
 H: Nursing role
 - Holistic assessment across conditions; medicines reconciliation and review prompts; coordinating care between teams; supporting self-management with realistic goals; recognising mental health needs; involving carers.
 K: In multimorbidity, the person's own priorities should guide which treatments are worth the burden.
@@ -1639,11 +1682,14 @@ H: Definition and epidemiology
 H: Recognising frailty
 - **Clinical Frailty Scale** (Rockwood, 1 "very fit" to 9 "terminally ill"), used in hospitals; the electronic Frailty Index in primary care; simple tests such as gait speed.
 - **Frailty syndromes**: falls, immobility, delirium, incontinence, and susceptibility to medicine side effects. These often signal acute illness in a frail person.
+D: nurs-geriatric-syndromes
+D: nurs-clinical-frailty-scale
 H: Pathophysiology
 - Loss of muscle mass (sarcopenia), reduced physiological reserve, chronic inflammation and multiple conditions combine.
 H: Management principles
 - **Comprehensive geriatric assessment**: a multidisciplinary assessment of medical, functional, psychological and social needs, with a coordinated plan.
 - Strength and balance exercise, nutrition, medication review, falls prevention, managing continence, treating reversible causes, advance care planning.
+D: nurs-cga
 H: Nursing assessment and management
 - Early mobilisation, preventing deconditioning, delirium prevention (orientation, hydration, sleep, sensory aids), nutrition, continence and pressure area care, involving family, early discharge planning.
 H: Escalation and safety
@@ -1676,6 +1722,7 @@ SRC: National Institute for Health and Care Excellence, Care of dying adults in 
 SRC: Leadership Alliance for the Care of Dying People, One chance to get it right | guidance | 2014 | https://www.gov.uk/government/publications/liverpool-care-pathway-review-response-to-recommendations
 H: Who needs palliative care
 - People with advanced cancer, organ failure (heart, lung, kidney, liver), neurological disease, dementia and frailty. Many people would benefit from earlier palliative care than they receive.
+D: nurs-illness-trajectories
 H: Advance care planning
 - Conversations about wishes, preferences and priorities; lasting powers of attorney; advance decisions to refuse treatment; recommendations such as **ReSPECT** forms (used in many areas); DNACPR decisions made with the person or those close to them and clearly documented.
 H: Recognising dying
@@ -1686,10 +1733,12 @@ H: Care in the last days of life (NICE NG31; the Five Priorities of Care)
 - Involve them in decisions as far as they want.
 - Support the needs of the family.
 - Agree and deliver an individual plan of care, including food and drink, symptom control and psychological, social and spiritual support.
+D: nurs-five-priorities
 H: Symptom management
 - **Anticipatory ("just in case") medicines** prescribed for pain, breathlessness, nausea and vomiting, agitation and respiratory secretions, often given subcutaneously or by syringe pump, by trained staff following local policy.
 - Mouth care, positioning, pressure area care, continence, comfort, presence.
 - Offer and support oral fluids and food for comfort as the person wishes; decisions about clinically assisted hydration are individual and reviewed.
+D: nurs-anticipatory-medicines
 H: Care after death
 - Verification of death by an appropriately trained professional per local policy; respectful care of the body, considering cultural and religious wishes; support for families; documentation and notifications.
 K: Good end-of-life care is planned, person-centred and communicated: there's only one chance to get it right.

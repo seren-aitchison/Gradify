@@ -66,5 +66,12 @@
    "colour": "a1",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Cancer",
+   "unit": "u05"
+  }
  ]
 }

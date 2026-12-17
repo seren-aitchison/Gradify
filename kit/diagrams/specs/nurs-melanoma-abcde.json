@@ -1,0 +1,69 @@
+{
+ "id": "nurs-melanoma-abcde",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Skin conditions",
+ "title": "ABCDE for a mole that might be melanoma",
+ "caption": "Each letter is a warning feature. A changing mole is a red flag to escalate; the E, evolving, is often the most important.",
+ "alt": "Five boxes: Asymmetry, Border, Colour, Diameter and Evolving.",
+ "description": [
+  "A: asymmetry: the two halves don't match.",
+  "B: border: irregular or ragged.",
+  "C: colour: uneven, several shades.",
+  "D: diameter: larger than usual.",
+  "E: evolving: changing in size, shape or colour.",
+  "A changing mole is a red flag."
+ ],
+ "terms": [
+  "melanoma",
+  "ABCDE",
+  "Asymmetry",
+  "Border",
+  "Colour",
+  "Diameter",
+  "Evolving",
+  "changing mole"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "A: asymmetry",
+   "col": 0,
+   "row": 0,
+   "note": "halves don't match",
+   "colour": "a1"
+  },
+  {
+   "label": "B: border",
+   "col": 1,
+   "row": 0,
+   "note": "irregular, ragged",
+   "colour": "a5"
+  },
+  {
+   "label": "C: colour",
+   "col": 2,
+   "row": 0,
+   "note": "uneven, several shades",
+   "colour": "a4"
+  },
+  {
+   "label": "D: diameter",
+   "col": 3,
+   "row": 0,
+   "note": "larger than usual",
+   "colour": "a3"
+  },
+  {
+   "label": "E: evolving",
+   "col": 4,
+   "row": 0,
+   "note": "changing: escalate",
+   "colour": "bad"
+  }
+ ]
+}

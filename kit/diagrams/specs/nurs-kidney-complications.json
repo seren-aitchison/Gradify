@@ -1,0 +1,54 @@
+{
+ "id": "nurs-kidney-complications",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Renal disease",
+ "title": "Four things failing kidneys cause",
+ "caption": "When the kidneys fail they stop clearing potassium, water and acid, and stop making the hormone that drives red cell production. A potassium of 6.0 mmol/L or above needs escalating.",
+ "alt": "A central box, kidney disease, with four complications around it: high potassium, fluid overload, acidosis and anaemia.",
+ "description": [
+  "High potassium (hyperkalaemia): escalate 6.0 mmol/L or above.",
+  "Fluid overload: fluid balance and daily weights.",
+  "Acidosis.",
+  "Anaemia."
+ ],
+ "terms": [
+  "high potassium",
+  "Hyperkalaemia",
+  "6.0 mmol/L",
+  "fluid overload",
+  "acidosis",
+  "anaemia",
+  "daily weights",
+  "fluid balance"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Kidney disease",
+  "note": "watch for these and escalate"
+ },
+ "arms": [
+  {
+   "label": "High potassium",
+   "note": "escalate 6.0 mmol/L or above",
+   "dir": "top"
+  },
+  {
+   "label": "Fluid overload",
+   "note": "fluid balance, daily weights",
+   "dir": "right"
+  },
+  {
+   "label": "Acidosis",
+   "note": "the kidneys stop clearing acid",
+   "dir": "bottom"
+  },
+  {
+   "label": "Anaemia",
+   "note": "less of the hormone for red cells",
+   "dir": "left"
+  }
+ ]
+}

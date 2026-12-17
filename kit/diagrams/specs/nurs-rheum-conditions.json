@@ -1,0 +1,81 @@
+{
+ "id": "nurs-rheum-conditions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Rheumatological conditions",
+ "title": "Six rheumatological conditions",
+ "caption": "Most are inflammatory or autoimmune and are treated by suppressing inflammation, which raises infection risk. Giant cell arteritis is the emergency among them, because of the risk of permanent blindness.",
+ "alt": "Six boxes: rheumatoid arthritis; gout; systemic lupus erythematosus; polymyalgia rheumatica; giant cell arteritis, marked as an emergency; and axial spondyloarthritis.",
+ "description": [
+  "Rheumatoid arthritis: symmetrical inflammatory arthritis of small joints with morning stiffness; early DMARDs improve outcomes.",
+  "Gout: urate crystal arthritis, often the big toe.",
+  "SLE: multisystem autoimmune disease: joints, skin, kidneys, blood.",
+  "Polymyalgia rheumatica: shoulder and hip girdle pain and stiffness in older people; responds to steroids.",
+  "Giant cell arteritis: headache, scalp tenderness, jaw pain on chewing, visual disturbance, over 50: an emergency because of the risk of permanent blindness.",
+  "Axial spondyloarthritis: inflammatory back pain in younger adults."
+ ],
+ "terms": [
+  "Rheumatoid arthritis",
+  "symmetrical",
+  "morning stiffness",
+  "DMARDs",
+  "Gout",
+  "urate crystal",
+  "big toe",
+  "Systemic lupus erythematosus",
+  "Polymyalgia rheumatica",
+  "Giant cell arteritis",
+  "jaw pain on chewing",
+  "permanent blindness",
+  "Axial spondyloarthritis"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Rheumatoid arthritis",
+   "col": 0,
+   "row": 0,
+   "note": "symmetrical, small joints, morning stiffness; early DMARDs",
+   "colour": "a1"
+  },
+  {
+   "label": "Gout",
+   "col": 1,
+   "row": 0,
+   "note": "urate crystals; hot, swollen big toe",
+   "colour": "a3"
+  },
+  {
+   "label": "SLE",
+   "col": 2,
+   "row": 0,
+   "note": "multisystem: joints, skin, kidneys, blood",
+   "colour": "a5"
+  },
+  {
+   "label": "Polymyalgia rheumatica",
+   "col": 0,
+   "row": 1,
+   "note": "shoulder and hip girdle stiffness; steroids",
+   "colour": "a4"
+  },
+  {
+   "label": "Giant cell arteritis",
+   "col": 1,
+   "row": 1,
+   "note": "headache, jaw pain on chewing, visual change: emergency, blindness risk",
+   "colour": "bad"
+  },
+  {
+   "label": "Axial spondyloarthritis",
+   "col": 2,
+   "row": 1,
+   "note": "inflammatory back pain in younger adults",
+   "colour": "a2"
+  }
+ ]
+}

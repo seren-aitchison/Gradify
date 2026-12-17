@@ -1,0 +1,71 @@
+{
+ "id": "nurs-cga",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Frailty",
+ "title": "Comprehensive geriatric assessment",
+ "caption": "CGA is the evidence-based way to manage frailty: a multidisciplinary team assesses four domains together and agrees one coordinated plan.",
+ "alt": "Four boxes for the domains assessed: medical, functional, psychological and social, all feeding into a coordinated plan underneath.",
+ "description": [
+  "Medical: conditions, medicines, reversible causes.",
+  "Functional: mobility, falls, continence, daily activities.",
+  "Psychological: mood, cognition, delirium.",
+  "Social: home, carers, support.",
+  "A multidisciplinary team agrees a coordinated plan: exercise, nutrition, medication review, falls prevention, advance care planning."
+ ],
+ "terms": [
+  "Comprehensive geriatric assessment",
+  "multidisciplinary",
+  "medical",
+  "functional",
+  "psychological",
+  "social",
+  "coordinated plan",
+  "medication review",
+  "falls prevention",
+  "advance care planning"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Medical",
+   "col": 0,
+   "row": 0,
+   "note": "conditions, medicines, reversible causes",
+   "colour": "a1"
+  },
+  {
+   "label": "Functional",
+   "col": 1,
+   "row": 0,
+   "note": "mobility, falls, continence",
+   "colour": "a4"
+  },
+  {
+   "label": "Psychological",
+   "col": 2,
+   "row": 0,
+   "note": "mood, cognition, delirium",
+   "colour": "a5"
+  },
+  {
+   "label": "Social",
+   "col": 3,
+   "row": 0,
+   "note": "home, carers, support",
+   "colour": "a3"
+  },
+  {
+   "label": "One coordinated plan",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "by the multidisciplinary team: exercise, nutrition, medication review, falls prevention, advance care planning",
+   "colour": "good"
+  }
+ ]
+}

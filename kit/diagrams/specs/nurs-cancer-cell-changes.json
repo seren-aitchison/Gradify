@@ -1,0 +1,80 @@
+{
+ "id": "nurs-cancer-cell-changes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Cancer",
+ "title": "What mutations let cancer cells do",
+ "caption": "Cancer develops as genetic mutations accumulate. Each box is an ability that normal cells don't have; together they let a tumour grow, invade and spread. Staging (TNM) describes how far it has gone.",
+ "alt": "Five boxes for what cancer cells can do: grow without control, avoid death, form new blood vessels, invade, and spread via lymph and blood. Below, TNM staging: tumour, nodes, metastasis.",
+ "description": [
+  "Grow without control.",
+  "Avoid death.",
+  "Form new blood vessels.",
+  "Invade nearby tissue.",
+  "Spread via lymph and blood: metastasis.",
+  "Staging, often TNM (tumour, nodes, metastasis), and grading guide treatment."
+ ],
+ "terms": [
+  "genetic mutations",
+  "grow without control",
+  "avoid death",
+  "new blood vessels",
+  "invade",
+  "spread via lymph and blood",
+  "Metastasis",
+  "Staging",
+  "TNM",
+  "tumour, nodes, metastasis",
+  "grading"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Grow",
+   "col": 0,
+   "row": 0,
+   "note": "without control",
+   "colour": "a1"
+  },
+  {
+   "label": "Avoid death",
+   "col": 1,
+   "row": 0,
+   "note": "no normal cell death",
+   "colour": "a5"
+  },
+  {
+   "label": "New vessels",
+   "col": 2,
+   "row": 0,
+   "note": "form new blood vessels",
+   "colour": "a4"
+  },
+  {
+   "label": "Invade",
+   "col": 3,
+   "row": 0,
+   "note": "nearby tissue",
+   "colour": "a3"
+  },
+  {
+   "label": "Spread",
+   "col": 4,
+   "row": 0,
+   "note": "via lymph and blood",
+   "colour": "bad"
+  },
+  {
+   "label": "TNM staging",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "note": "tumour size, nodes involved, metastasis: with grading, guides treatment",
+   "colour": "a2"
+  }
+ ]
+}

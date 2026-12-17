@@ -1,0 +1,56 @@
+{
+ "id": "nurs-parkinsons-medicines",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Parkinson's disease",
+ "title": "Parkinson's medicines in hospital",
+ "caption": "Three rules protect people with Parkinson's in hospital. A missed or late dose can quickly cause loss of mobility and swallowing, and stopping suddenly risks parkinsonism-hyperpyrexia syndrome.",
+ "alt": "Three boxes: give medicines on time, to the person's own schedule; if they can't swallow, escalate at once for an alternative such as a patch or dispersible form; avoid dopamine-blocking medicines such as haloperidol, metoclopramide and prochlorperazine.",
+ "description": [
+  "On time, every time: to the individual's schedule, often outside standard drug rounds.",
+  "Can't swallow: escalate immediately for an alternative, such as a patch or dispersible preparation, per specialist advice.",
+  "Avoid dopamine-blocking medicines: most antipsychotics (haloperidol) and antiemetics such as metoclopramide and prochlorperazine; check with a pharmacist.",
+  "Stopping suddenly risks parkinsonism-hyperpyrexia syndrome."
+ ],
+ "terms": [
+  "on time",
+  "drug round",
+  "can't swallow",
+  "patch",
+  "dispersible",
+  "dopamine-blocking",
+  "haloperidol",
+  "metoclopramide",
+  "prochlorperazine",
+  "pharmacist",
+  "parkinsonism-hyperpyrexia syndrome"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "On time, every time",
+   "col": 0,
+   "row": 0,
+   "note": "to their own schedule, not the drug round",
+   "colour": "good"
+  },
+  {
+   "label": "Can't swallow?",
+   "col": 1,
+   "row": 0,
+   "note": "escalate at once: patch or dispersible form, per specialist advice",
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid dopamine blockers",
+   "col": 2,
+   "row": 0,
+   "note": "haloperidol, metoclopramide, prochlorperazine; ask a pharmacist",
+   "colour": "bad"
+  }
+ ]
+}

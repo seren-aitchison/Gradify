@@ -1,0 +1,56 @@
+{
+ "id": "nurs-immune-dysfunction",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Immune dysfunction",
+ "title": "Under-active, over-active or misdirected",
+ "caption": "Immune dysfunction comes in three forms. The treatment for one often causes another: immunosuppression for autoimmune disease brings a secondary immunodeficiency and infection risk.",
+ "alt": "Three boxes: immunodeficiency (under-active), hypersensitivity (over-active) and autoimmunity (misdirected against the body's own tissues), each with examples and the main nursing risk.",
+ "description": [
+  "Immunodeficiency: under-active. Primary is inherited and rare; secondary is common (chemotherapy, steroids, HIV). Risk: infection, including neutropenic sepsis.",
+  "Hypersensitivity: over-active, types I to IV. Risk: anaphylaxis.",
+  "Autoimmunity: misdirected against the body's own tissues: type 1 diabetes, rheumatoid arthritis, coeliac disease. Treatment with immunosuppression brings infection risk."
+ ],
+ "terms": [
+  "Immunodeficiency",
+  "Primary",
+  "Secondary",
+  "chemotherapy",
+  "steroids",
+  "HIV",
+  "neutropenic sepsis",
+  "Hypersensitivity",
+  "anaphylaxis",
+  "Autoimmunity",
+  "immunosuppression",
+  "infection risk"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Immunodeficiency",
+   "col": 0,
+   "row": 0,
+   "note": "under-active; secondary is common (chemotherapy, steroids, HIV); risk: neutropenic sepsis",
+   "colour": "a1"
+  },
+  {
+   "label": "Hypersensitivity",
+   "col": 1,
+   "row": 0,
+   "note": "over-active; types I to IV; risk: anaphylaxis",
+   "colour": "bad"
+  },
+  {
+   "label": "Autoimmunity",
+   "col": 2,
+   "row": 0,
+   "note": "misdirected at own tissues; immunosuppression brings infection risk",
+   "colour": "a5"
+  }
+ ]
+}

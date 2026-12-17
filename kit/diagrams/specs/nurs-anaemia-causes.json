@@ -1,0 +1,80 @@
+{
+ "id": "nurs-anaemia-causes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Haematological disorders",
+ "title": "Causes of anaemia",
+ "caption": "Anaemia is a finding, not a diagnosis: the cause matters. Unexplained iron deficiency in an adult needs investigating for blood loss from the gut.",
+ "alt": "Six boxes for the causes of low haemoglobin: iron deficiency (blood loss, diet, malabsorption); vitamin B12 or folate deficiency; chronic disease; kidney disease; haemolysis; and bone marrow failure.",
+ "description": [
+  "Iron deficiency: blood loss, diet, malabsorption. Unexplained iron deficiency needs investigation for GI blood loss.",
+  "Vitamin B12 or folate deficiency.",
+  "Chronic disease.",
+  "Kidney disease.",
+  "Haemolysis.",
+  "Bone marrow failure.",
+  "Symptoms: tiredness, breathlessness, pallor, palpitations, headache."
+ ],
+ "terms": [
+  "Low haemoglobin",
+  "iron deficiency",
+  "blood loss",
+  "malabsorption",
+  "vitamin B12",
+  "folate",
+  "chronic disease",
+  "kidney disease",
+  "haemolysis",
+  "bone marrow failure",
+  "GI blood loss"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Iron deficiency",
+   "col": 0,
+   "row": 0,
+   "note": "blood loss, diet, malabsorption; unexplained: look for GI blood loss",
+   "colour": "bad"
+  },
+  {
+   "label": "B12 or folate",
+   "col": 1,
+   "row": 0,
+   "note": "deficiency",
+   "colour": "a4"
+  },
+  {
+   "label": "Chronic disease",
+   "col": 2,
+   "row": 0,
+   "note": "long-term inflammation",
+   "colour": "a5"
+  },
+  {
+   "label": "Kidney disease",
+   "col": 0,
+   "row": 1,
+   "note": "less of the hormone that drives red cells",
+   "colour": "a1"
+  },
+  {
+   "label": "Haemolysis",
+   "col": 1,
+   "row": 1,
+   "note": "red cells destroyed",
+   "colour": "a3"
+  },
+  {
+   "label": "Bone marrow failure",
+   "col": 2,
+   "row": 1,
+   "note": "too few cells made",
+   "colour": "a2"
+  }
+ ]
+}

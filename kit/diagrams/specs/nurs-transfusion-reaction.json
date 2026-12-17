@@ -48,5 +48,12 @@
    "label": "Call for review",
    "note": "urgent; follow the reaction protocol"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Haematological disorders",
+   "unit": "u05"
+  }
  ]
 }

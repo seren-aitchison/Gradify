@@ -1,0 +1,81 @@
+{
+ "id": "nurs-resp-disease-groups",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Respiratory disease",
+ "title": "Six groups of respiratory disease",
+ "caption": "Grouping lung disease by what it affects helps predict how it will show: obstructive disease limits airflow out; interstitial disease limits expansion and gas exchange; vascular disease limits perfusion.",
+ "alt": "Six boxes: obstructive airway disease, infections, interstitial lung disease, vascular, pleural, and cancer, each with examples.",
+ "description": [
+  "Obstructive airway disease: asthma, COPD, bronchiectasis.",
+  "Infections: pneumonia, influenza, COVID-19, tuberculosis.",
+  "Interstitial lung disease: pulmonary fibrosis (restrictive).",
+  "Vascular: pulmonary embolism, pulmonary hypertension.",
+  "Pleural: pneumothorax, pleural effusion.",
+  "Cancer: lung cancer."
+ ],
+ "terms": [
+  "Obstructive",
+  "asthma",
+  "COPD",
+  "bronchiectasis",
+  "pneumonia",
+  "tuberculosis",
+  "Interstitial lung disease",
+  "pulmonary fibrosis",
+  "pulmonary embolism",
+  "pulmonary hypertension",
+  "pneumothorax",
+  "pleural effusion",
+  "lung cancer"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Obstructive",
+   "col": 0,
+   "row": 0,
+   "note": "asthma, COPD, bronchiectasis: limit airflow out",
+   "colour": "a1"
+  },
+  {
+   "label": "Infections",
+   "col": 1,
+   "row": 0,
+   "note": "pneumonia, influenza, COVID-19, tuberculosis",
+   "colour": "a3"
+  },
+  {
+   "label": "Interstitial",
+   "col": 2,
+   "row": 0,
+   "note": "pulmonary fibrosis: restrictive, limits expansion",
+   "colour": "a5"
+  },
+  {
+   "label": "Vascular",
+   "col": 0,
+   "row": 1,
+   "note": "pulmonary embolism, pulmonary hypertension",
+   "colour": "bad"
+  },
+  {
+   "label": "Pleural",
+   "col": 1,
+   "row": 1,
+   "note": "pneumothorax, pleural effusion",
+   "colour": "a4"
+  },
+  {
+   "label": "Cancer",
+   "col": 2,
+   "row": 1,
+   "note": "lung cancer",
+   "colour": "a2"
+  }
+ ]
+}

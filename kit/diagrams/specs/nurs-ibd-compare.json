@@ -1,0 +1,74 @@
+{
+ "id": "nurs-ibd-compare",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Gastrointestinal disorders",
+ "title": "Crohn's disease and ulcerative colitis",
+ "caption": "Both are inflammatory bowel disease, with flares of diarrhoea, blood, pain and weight loss, but they differ in where and how deeply they affect the gut.",
+ "alt": "Two columns. Crohn's disease: anywhere in the gut, transmural (through the whole wall), patchy. Ulcerative colitis: the colon only, continuous from the rectum. Below, what they share: flares and treatment.",
+ "description": [
+  "Crohn's disease: anywhere in the gut, from mouth to anus; transmural; patchy.",
+  "Ulcerative colitis: the colon only; continuous from the rectum.",
+  "Both: flares with diarrhoea, blood, pain and weight loss; treated with aminosalicylates, steroids, immunomodulators, biologics or surgery."
+ ],
+ "terms": [
+  "Crohn's disease",
+  "anywhere in the gut",
+  "transmural",
+  "patchy",
+  "ulcerative colitis",
+  "colon",
+  "continuous from the rectum",
+  "flares",
+  "aminosalicylates",
+  "steroids",
+  "immunomodulators",
+  "biologics",
+  "surgery"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Crohn's disease",
+   "col": 0,
+   "row": 0,
+   "note": "anywhere in the gut",
+   "colour": "a5"
+  },
+  {
+   "label": "Ulcerative colitis",
+   "col": 1,
+   "row": 0,
+   "note": "the colon only",
+   "colour": "a3"
+  },
+  {
+   "label": "Transmural, patchy",
+   "col": 0,
+   "row": 1,
+   "note": "through the whole wall; skip areas",
+   "colour": "a5"
+  },
+  {
+   "label": "Continuous from the rectum",
+   "col": 1,
+   "row": 1,
+   "note": "the lining, spreading upwards",
+   "colour": "a3"
+  },
+  {
+   "label": "Both: flares",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "note": "diarrhoea, blood, pain, weight loss; aminosalicylates, steroids, immunomodulators, biologics, surgery",
+   "colour": "a1"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 76
+}

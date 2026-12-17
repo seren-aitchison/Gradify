@@ -1,0 +1,54 @@
+{
+ "id": "nurs-multimorbidity-approach",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Multimorbidity",
+ "title": "A tailored approach to multimorbidity (NICE NG56)",
+ "caption": "Following every single-condition guideline at once can do more harm than good. The approach starts from what matters to the person, and uses that to decide which treatments are worth their burden.",
+ "alt": "A chain of four steps: identify who would benefit; find out what matters most to the person; review medicines and treatments for benefits and harms; agree an individualised care plan with a named coordinator.",
+ "description": [
+  "Identify people who would benefit: frailty, polypharmacy, difficulty managing treatments.",
+  "Find out what matters most: goals, values and priorities.",
+  "Review medicines and other treatments for benefits and harms; consider stopping those with limited benefit.",
+  "Agree an individualised care plan, coordinated by a named professional, with one shared record where possible."
+ ],
+ "terms": [
+  "NG56",
+  "frailty",
+  "polypharmacy",
+  "what matters most",
+  "goals, values and priorities",
+  "benefits and harms",
+  "stopping",
+  "individualised care plan",
+  "named professional",
+  "shared record",
+  "treatment burden"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Identify",
+  "What matters",
+  "Review",
+  "Agree a plan"
+ ],
+ "steps": [
+  {
+   "label": "Identify",
+   "note": "frailty, polypharmacy, struggling with treatments"
+  },
+  {
+   "label": "What matters",
+   "note": "the person's goals, values, priorities"
+  },
+  {
+   "label": "Review",
+   "note": "benefits and harms; stop what helps little"
+  },
+  {
+   "label": "Agree a plan",
+   "note": "one named coordinator, one shared record"
+  }
+ ]
+}

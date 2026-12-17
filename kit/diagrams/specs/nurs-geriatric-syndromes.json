@@ -44,5 +44,12 @@
    "label": "Functional decline",
    "dir": 288
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Frailty",
+   "unit": "u05"
+  }
  ]
 }

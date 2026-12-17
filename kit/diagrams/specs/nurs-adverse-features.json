@@ -1,0 +1,55 @@
+{
+ "id": "nurs-adverse-features",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Arrhythmias",
+ "title": "Four adverse features in an arrhythmia",
+ "caption": "Any one of these makes an arrhythmia an emergency, fast or slow. Check for them alongside a full-minute manual pulse and a 12-lead ECG.",
+ "alt": "A central box, arrhythmia, with four adverse features around it: shock, syncope, myocardial ischaemia and heart failure.",
+ "description": [
+  "Shock: low blood pressure, pallor, sweating, confusion.",
+  "Syncope: loss of consciousness.",
+  "Myocardial ischaemia: chest pain or ECG changes.",
+  "Heart failure: pulmonary oedema, raised JVP.",
+  "Any adverse feature needs an emergency response."
+ ],
+ "terms": [
+  "adverse features",
+  "shock",
+  "syncope",
+  "myocardial ischaemia",
+  "heart failure",
+  "emergency response",
+  "12-lead ECG",
+  "full minute"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Arrhythmia",
+  "note": "any one feature: emergency response"
+ },
+ "arms": [
+  {
+   "label": "Shock",
+   "note": "low BP, pale, sweaty, confused",
+   "dir": "top"
+  },
+  {
+   "label": "Syncope",
+   "note": "loss of consciousness",
+   "dir": "right"
+  },
+  {
+   "label": "Myocardial ischaemia",
+   "note": "chest pain, ECG changes",
+   "dir": "bottom"
+  },
+  {
+   "label": "Heart failure",
+   "note": "pulmonary oedema, raised JVP",
+   "dir": "left"
+  }
+ ]
+}

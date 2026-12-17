@@ -1,0 +1,82 @@
+{
+ "id": "nurs-arrhythmia-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Arrhythmias",
+ "title": "Fast and slow arrhythmias",
+ "caption": "Arrhythmias are grouped by rate. Whatever the rhythm, what decides the urgency is whether the person has adverse features; a pulseless rhythm is a cardiac arrest.",
+ "alt": "Two columns. Tachyarrhythmias (fast): atrial fibrillation, atrial flutter, SVT, ventricular tachycardia and ventricular fibrillation. Bradyarrhythmias (slow): sinus bradycardia and heart block.",
+ "description": [
+  "Tachyarrhythmias: atrial fibrillation, atrial flutter, supraventricular tachycardia, ventricular tachycardia, ventricular fibrillation.",
+  "Bradyarrhythmias: sinus bradycardia, heart block.",
+  "Pulseless VT and VF are cardiac arrest rhythms: defibrillate."
+ ],
+ "terms": [
+  "Tachyarrhythmias",
+  "atrial fibrillation",
+  "atrial flutter",
+  "supraventricular tachycardia",
+  "ventricular tachycardia",
+  "ventricular fibrillation",
+  "Bradyarrhythmias",
+  "sinus bradycardia",
+  "heart block",
+  "defibrillation"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "Tachyarrhythmias: fast",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Atrial fibrillation, atrial flutter",
+   "col": 0,
+   "row": 1,
+   "note": "AF: 2–3% of adults",
+   "colour": "a4"
+  },
+  {
+   "label": "Supraventricular tachycardia",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "VT and VF",
+   "col": 0,
+   "row": 3,
+   "note": "pulseless: cardiac arrest, defibrillate",
+   "colour": "bad"
+  },
+  {
+   "label": "Bradyarrhythmias: slow",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sinus bradycardia",
+   "col": 1,
+   "row": 1,
+   "note": "treat the cause",
+   "colour": "a5"
+  },
+  {
+   "label": "Heart block",
+   "col": 1,
+   "row": 2,
+   "rs": 2,
+   "note": "atropine or pacing if compromised",
+   "colour": "a5"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 78
+}

@@ -1,0 +1,55 @@
+{
+ "id": "nurs-copd-rising-co2",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "COPD",
+ "title": "Rising CO2 on oxygen in COPD",
+ "caption": "Some people with COPD rely on a low oxygen level to drive their breathing, and their ventilation may be failing. Too much oxygen can let CO2 climb; the signs are subtle, so watch for them in anyone at risk of hypercapnia.",
+ "alt": "A chain of four steps: oxygen above target or worsening ventilation; CO2 rises; drowsiness, confusion, flapping tremor or headache; act by reducing oxygen to 88–92%, checking blood gases and escalating.",
+ "description": [
+  "Cause: over-oxygenation, or worsening ventilation.",
+  "CO2 rises: type 2 respiratory failure.",
+  "Signs: drowsiness, confusion, flapping tremor, headache.",
+  "Act: reduce oxygen to the target of 88–92% (unless otherwise prescribed), get blood gases and escalate; NIV may be needed for acute hypercapnic respiratory failure."
+ ],
+ "terms": [
+  "over-oxygenation",
+  "worsening ventilation",
+  "Rising CO2",
+  "drowsiness",
+  "confusion",
+  "flapping tremor",
+  "headache",
+  "88–92%",
+  "blood gases",
+  "escalate",
+  "NIV",
+  "hypercapnic"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Too much oxygen",
+  "CO2 rises",
+  "Signs",
+  "Act"
+ ],
+ "steps": [
+  {
+   "label": "Too much oxygen",
+   "note": "or worsening ventilation"
+  },
+  {
+   "label": "CO2 rises",
+   "note": "type 2 respiratory failure"
+  },
+  {
+   "label": "Signs",
+   "note": "drowsy, confused, flapping tremor, headache"
+  },
+  {
+   "label": "Act",
+   "note": "oxygen to 88–92%, blood gases, escalate; NIV"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "nurs-cell-injury-response",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Introduction to disease processes",
+ "title": "How cells respond to injury",
+ "caption": "Depending on how severe and how long the injury is, cells adapt, are injured but recover, or die. Necrosis is uncontrolled and triggers inflammation; apoptosis is programmed and orderly. Tissue then repairs by regeneration or scarring.",
+ "alt": "Three boxes in a row for the cell's response, from mild to severe: adaptation, reversible injury and cell death, which is split into necrosis and apoptosis. A box underneath for tissue repair, by regeneration or fibrosis.",
+ "description": [
+  "Adaptation: hypertrophy, hyperplasia, atrophy, metaplasia.",
+  "Reversible injury: the cell recovers when the cause is removed.",
+  "Cell death: necrosis (uncontrolled) or apoptosis (programmed).",
+  "Repair: regeneration, or scarring (fibrosis)."
+ ],
+ "terms": [
+  "hypertrophy",
+  "hyperplasia",
+  "atrophy",
+  "metaplasia",
+  "reversibly",
+  "necrosis",
+  "apoptosis",
+  "regeneration",
+  "scarring",
+  "fibrosis"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Adapt",
+   "col": 0,
+   "row": 0,
+   "note": "hypertrophy, hyperplasia, atrophy, metaplasia",
+   "colour": "good"
+  },
+  {
+   "label": "Reversible injury",
+   "col": 1,
+   "row": 0,
+   "note": "recovers if the cause is removed",
+   "colour": "a4"
+  },
+  {
+   "label": "Necrosis",
+   "col": 2,
+   "row": 0,
+   "note": "uncontrolled death; triggers inflammation",
+   "colour": "bad"
+  },
+  {
+   "label": "Apoptosis",
+   "col": 3,
+   "row": 0,
+   "note": "programmed, orderly death",
+   "colour": "a5"
+  },
+  {
+   "label": "Tissue repair",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "regeneration (same tissue back) or scarring: fibrosis",
+   "colour": "a1"
+  }
+ ]
+}

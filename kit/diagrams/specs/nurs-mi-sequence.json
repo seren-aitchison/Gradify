@@ -1,0 +1,62 @@
+{
+ "id": "nurs-mi-sequence",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Myocardial infarction",
+ "title": "From plaque rupture to heart muscle death",
+ "caption": "Necrosis begins within minutes of the artery closing and spreads over hours, which is why time is muscle: rapid ECG and reperfusion decide how much heart is saved.",
+ "alt": "A chain of five steps: plaque rupture, platelet aggregation and thrombus, coronary occlusion, myocardial ischaemia, and necrosis, with reperfusion by PCI acting at the occlusion.",
+ "description": [
+  "Plaque rupture.",
+  "Platelet aggregation and thrombus.",
+  "Coronary occlusion: complete in STEMI.",
+  "Myocardial ischaemia.",
+  "Necrosis, which begins within minutes and progresses over hours.",
+  "Reperfusion by primary PCI reopens the artery."
+ ],
+ "terms": [
+  "Plaque rupture",
+  "platelet aggregation",
+  "thrombus",
+  "coronary occlusion",
+  "ischaemia",
+  "necrosis",
+  "within minutes",
+  "over hours",
+  "reperfusion",
+  "primary PCI",
+  "Time is muscle"
+ ],
+ "kind": "chain",
+ "end": "time is muscle: reperfuse fast",
+ "expect": [
+  "Plaque rupture",
+  "Thrombus",
+  "Occlusion",
+  "Ischaemia",
+  "Necrosis"
+ ],
+ "steps": [
+  {
+   "label": "Plaque rupture",
+   "note": "in a coronary artery"
+  },
+  {
+   "label": "Thrombus",
+   "note": "platelets aggregate"
+  },
+  {
+   "label": "Occlusion",
+   "note": "complete in STEMI: PCI reopens it"
+  },
+  {
+   "label": "Ischaemia",
+   "note": "muscle starved of oxygen"
+  },
+  {
+   "label": "Necrosis",
+   "note": "starts in minutes, spreads over hours"
+  }
+ ]
+}

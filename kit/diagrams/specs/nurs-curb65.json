@@ -1,0 +1,76 @@
+{
+ "id": "nurs-curb65",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Pneumonia",
+ "title": "CURB-65: scoring pneumonia severity",
+ "caption": "One point for each feature present, from 0 to 5. A higher score means a higher risk of death and points towards more intensive treatment; it supports, not replaces, clinical judgement.",
+ "alt": "Five boxes, one point each: Confusion; Urea above 7 mmol/L; Respiratory rate 30 or more; low Blood pressure; age 65 or over.",
+ "description": [
+  "C: new confusion.",
+  "U: urea above 7 mmol/L.",
+  "R: respiratory rate 30 or more.",
+  "B: low blood pressure.",
+  "65: age 65 or over.",
+  "One point each: a score from 0 to 5; higher scores mean more severe pneumonia."
+ ],
+ "terms": [
+  "CURB-65",
+  "Confusion",
+  "Urea >7",
+  "Respiratory rate ≥30",
+  "low Blood pressure",
+  "age ≥65",
+  "severity"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "C",
+   "col": 0,
+   "row": 0,
+   "note": "new confusion",
+   "colour": "a1"
+  },
+  {
+   "label": "U",
+   "col": 1,
+   "row": 0,
+   "note": "urea above 7 mmol/L",
+   "colour": "a5"
+  },
+  {
+   "label": "R",
+   "col": 2,
+   "row": 0,
+   "note": "respiratory rate 30 or more",
+   "colour": "a4"
+  },
+  {
+   "label": "B",
+   "col": 3,
+   "row": 0,
+   "note": "low blood pressure",
+   "colour": "a3"
+  },
+  {
+   "label": "65",
+   "col": 4,
+   "row": 0,
+   "note": "age 65 or over",
+   "colour": "a2"
+  },
+  {
+   "label": "1 point each: score 0 to 5",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "note": "the higher the score, the more severe; it supports clinical judgement in hospital",
+   "colour": "bad"
+  }
+ ]
+}

@@ -48,5 +48,12 @@
    "label": "Respiratory secretions",
    "dir": 288
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Palliative and end-of-life conditions",
+   "unit": "u05"
+  }
  ]
 }

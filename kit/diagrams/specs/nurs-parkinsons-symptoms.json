@@ -1,0 +1,93 @@
+{
+ "id": "nurs-parkinsons-symptoms",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Parkinson's disease",
+ "title": "Motor and non-motor symptoms of Parkinson's",
+ "caption": "The movement symptoms are the best known, but the non-motor symptoms often affect quality of life as much and can come first.",
+ "alt": "Two columns. Motor: bradykinesia, rigidity, resting tremor, postural instability, shuffling gait and freezing, small handwriting and reduced facial expression. Non-motor: constipation, sleep disorder, depression and anxiety, hallucinations and cognitive impairment, postural hypotension, swallowing problems and drooling, pain.",
+ "description": [
+  "Motor: bradykinesia, rigidity, resting tremor, postural instability, shuffling gait, freezing, small handwriting, reduced facial expression.",
+  "Non-motor: constipation, sleep disorder, depression, anxiety, hallucinations, cognitive impairment, postural hypotension, swallowing problems, drooling, pain."
+ ],
+ "terms": [
+  "Motor",
+  "bradykinesia",
+  "rigidity",
+  "resting tremor",
+  "postural instability",
+  "shuffling gait",
+  "freezing",
+  "Non-motor",
+  "constipation",
+  "sleep disorder",
+  "depression",
+  "hallucinations",
+  "postural hypotension",
+  "swallowing problems",
+  "drooling"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "Motor",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bradykinesia, rigidity",
+   "col": 0,
+   "row": 1,
+   "note": "slowness and stiffness",
+   "colour": "a1"
+  },
+  {
+   "label": "Resting tremor",
+   "col": 0,
+   "row": 2,
+   "note": "and small handwriting, reduced expression",
+   "colour": "a1"
+  },
+  {
+   "label": "Postural instability",
+   "col": 0,
+   "row": 3,
+   "note": "shuffling gait, freezing: falls",
+   "colour": "a1"
+  },
+  {
+   "label": "Non-motor",
+   "col": 1,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Constipation, swallowing",
+   "col": 1,
+   "row": 1,
+   "note": "and drooling",
+   "colour": "a5"
+  },
+  {
+   "label": "Mood, sleep, thinking",
+   "col": 1,
+   "row": 2,
+   "note": "depression, anxiety, hallucinations, cognitive impairment",
+   "colour": "a5"
+  },
+  {
+   "label": "Postural hypotension",
+   "col": 1,
+   "row": 3,
+   "note": "and pain",
+   "colour": "a5"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 78
+}

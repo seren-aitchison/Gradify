@@ -1,0 +1,55 @@
+{
+ "id": "nurs-hf-compensation",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Heart failure",
+ "title": "Why compensation makes heart failure worse",
+ "caption": "The body's response to a falling cardiac output helps in the short term but adds to the heart's load over time. Most of the medicines that improve survival in HFrEF block this cycle.",
+ "alt": "A cycle of four stages: reduced cardiac output triggers sympathetic and renin-angiotensin-aldosterone activation, which causes salt and water retention and vasoconstriction, which increases the strain on the heart, which reduces output further.",
+ "description": [
+  "Reduced cardiac output.",
+  "Compensation: sympathetic activation and the renin-angiotensin-aldosterone system.",
+  "Salt and water retention and vasoconstriction.",
+  "More strain on the heart, so output falls further.",
+  "Beta-blockers, ACE inhibitors or ARBs and mineralocorticoid receptor antagonists act on this cycle."
+ ],
+ "terms": [
+  "cardiac output",
+  "sympathetic activation",
+  "renin-angiotensin-aldosterone system",
+  "salt and water retention",
+  "vasoconstriction",
+  "strain on the heart",
+  "beta-blocker",
+  "ACE inhibitor",
+  "mineralocorticoid receptor antagonist"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "medicines for HFrEF break the cycle",
+ "expect": [
+  "Reduced cardiac output",
+  "Sympathetic and RAAS",
+  "Salt and water retention",
+  "More strain"
+ ],
+ "steps": [
+  {
+   "label": "Reduced cardiac output",
+   "note": "the heart can't meet demand"
+  },
+  {
+   "label": "Sympathetic and RAAS",
+   "note": "compensation is switched on"
+  },
+  {
+   "label": "Salt and water retention",
+   "note": "plus vasoconstriction"
+  },
+  {
+   "label": "More strain",
+   "note": "on the failing heart"
+  }
+ ]
+}

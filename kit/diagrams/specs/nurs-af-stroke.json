@@ -1,0 +1,59 @@
+{
+ "id": "nurs-af-stroke",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Arrhythmias",
+ "title": "How atrial fibrillation causes stroke",
+ "caption": "In AF the atria quiver instead of contracting, so blood pools. Anticoagulation, chosen by CHA2DS2-VASc and bleeding risk, breaks this chain at the clot.",
+ "alt": "A chain of five steps: chaotic atrial activity, the atria quiver, blood stasis in the atria, a clot forms, and it travels to the brain causing a stroke. Anticoagulation acts at the clot.",
+ "description": [
+  "Chaotic atrial activity: an irregularly irregular pulse.",
+  "The atria quiver: loss of the atrial contribution to filling.",
+  "Blood stasis in the atria.",
+  "A clot forms.",
+  "It embolises to the brain: stroke. Anticoagulation, guided by CHA2DS2-VASc and bleeding risk, prevents this."
+ ],
+ "terms": [
+  "chaotic atrial activity",
+  "quiver",
+  "irregularly irregular",
+  "stasis",
+  "clots",
+  "stroke",
+  "anticoagulation",
+  "CHA2DS2-VASc",
+  "bleeding risk"
+ ],
+ "kind": "chain",
+ "end": "anticoagulate by CHA2DS2-VASc and bleeding risk",
+ "expect": [
+  "Chaotic atria",
+  "Quivering",
+  "Stasis",
+  "Clot",
+  "Stroke"
+ ],
+ "steps": [
+  {
+   "label": "Chaotic atria",
+   "note": "irregularly irregular pulse"
+  },
+  {
+   "label": "Quivering",
+   "note": "no effective atrial contraction"
+  },
+  {
+   "label": "Stasis",
+   "note": "blood pools in the atria"
+  },
+  {
+   "label": "Clot",
+   "note": "anticoagulation prevents it"
+  },
+  {
+   "label": "Stroke",
+   "note": "the clot travels to the brain"
+  }
+ ]
+}

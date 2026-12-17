@@ -1,0 +1,80 @@
+{
+ "id": "nurs-renal-conditions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Renal disease",
+ "title": "The main kidney and urinary conditions",
+ "caption": "Kidney problems can start before, in or after the kidney. Whatever the cause, low urine output is an early sign of kidney stress.",
+ "alt": "Six boxes: acute kidney injury and chronic kidney disease; urinary tract infections and pyelonephritis; glomerular diseases; renal stones; urinary obstruction; and polycystic kidney disease.",
+ "description": [
+  "AKI and CKD.",
+  "Urinary tract infections and pyelonephritis.",
+  "Glomerular diseases: glomerulonephritis; nephrotic syndrome with heavy proteinuria, low albumin and oedema.",
+  "Renal stones: severe loin-to-groin colicky pain.",
+  "Urinary obstruction: enlarged prostate, stones, tumours.",
+  "Polycystic kidney disease: inherited."
+ ],
+ "terms": [
+  "Acute kidney injury",
+  "chronic kidney disease",
+  "Urinary tract infections",
+  "pyelonephritis",
+  "glomerulonephritis",
+  "nephrotic syndrome",
+  "proteinuria",
+  "Renal stones",
+  "loin-to-groin",
+  "Urinary obstruction",
+  "enlarged prostate",
+  "Polycystic kidney disease"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "AKI and CKD",
+   "col": 0,
+   "row": 0,
+   "note": "acute injury and chronic disease",
+   "colour": "bad"
+  },
+  {
+   "label": "UTI, pyelonephritis",
+   "col": 1,
+   "row": 0,
+   "note": "infection of the urinary tract or kidney",
+   "colour": "a3"
+  },
+  {
+   "label": "Glomerular diseases",
+   "col": 2,
+   "row": 0,
+   "note": "nephrotic syndrome: heavy proteinuria, low albumin, oedema",
+   "colour": "a5"
+  },
+  {
+   "label": "Renal stones",
+   "col": 0,
+   "row": 1,
+   "note": "severe loin-to-groin colicky pain",
+   "colour": "a4"
+  },
+  {
+   "label": "Urinary obstruction",
+   "col": 1,
+   "row": 1,
+   "note": "enlarged prostate, stones, tumours",
+   "colour": "a1"
+  },
+  {
+   "label": "Polycystic kidney disease",
+   "col": 2,
+   "row": 1,
+   "note": "inherited",
+   "colour": "a2"
+  }
+ ]
+}

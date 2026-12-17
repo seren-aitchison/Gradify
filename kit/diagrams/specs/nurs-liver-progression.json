@@ -1,0 +1,54 @@
+{
+ "id": "nurs-liver-progression",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Liver disease",
+ "title": "From liver injury to cirrhosis",
+ "caption": "Liver disease is often silent until it is advanced. Treating the cause (stopping alcohol, weight loss, antiviral treatment) can halt the process before cirrhosis.",
+ "alt": "A chain of four steps: repeated injury from alcohol, MASLD or viral hepatitis; inflammation; fibrosis; and cirrhosis, scarring with nodules.",
+ "description": [
+  "Repeated injury: alcohol, MASLD, viral hepatitis B and C.",
+  "Inflammation.",
+  "Fibrosis.",
+  "Cirrhosis: scarring with nodules.",
+  "Treat the cause to stop it progressing."
+ ],
+ "terms": [
+  "Repeated injury",
+  "alcohol",
+  "MASLD",
+  "viral hepatitis",
+  "inflammation",
+  "fibrosis",
+  "cirrhosis",
+  "nodules",
+  "Treat the cause"
+ ],
+ "kind": "chain",
+ "end": "treat the cause: stop alcohol, lose weight, antivirals",
+ "expect": [
+  "Repeated injury",
+  "Inflammation",
+  "Fibrosis",
+  "Cirrhosis"
+ ],
+ "steps": [
+  {
+   "label": "Repeated injury",
+   "note": "alcohol, MASLD, hepatitis B or C"
+  },
+  {
+   "label": "Inflammation",
+   "note": "often silent"
+  },
+  {
+   "label": "Fibrosis",
+   "note": "scar tissue builds up"
+  },
+  {
+   "label": "Cirrhosis",
+   "note": "scarring with nodules"
+  }
+ ]
+}

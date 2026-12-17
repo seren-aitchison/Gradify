@@ -1,0 +1,57 @@
+{
+ "id": "nurs-parkinsons-mechanism",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Parkinson's disease",
+ "title": "Why Parkinson's affects movement",
+ "caption": "Symptoms appear when much of the dopamine supply is already lost. Medicines replace or mimic dopamine, which is why a late or missed dose quickly brings symptoms back.",
+ "alt": "A chain of four steps: dopaminergic neurones in the substantia nigra degenerate; less dopamine reaches the basal ganglia; movement control is disrupted; bradykinesia, rigidity, resting tremor and postural instability.",
+ "description": [
+  "Degeneration of dopaminergic neurones in the substantia nigra, with Lewy bodies.",
+  "Less dopamine in the basal ganglia.",
+  "Movement control is disrupted.",
+  "Motor symptoms: bradykinesia, rigidity, resting tremor, postural instability.",
+  "Levodopa and dopamine agonists replace or mimic dopamine."
+ ],
+ "terms": [
+  "dopaminergic neurones",
+  "substantia nigra",
+  "Lewy bodies",
+  "dopamine",
+  "basal ganglia",
+  "movement control",
+  "bradykinesia",
+  "rigidity",
+  "resting tremor",
+  "postural instability",
+  "Levodopa",
+  "dopamine agonists"
+ ],
+ "kind": "chain",
+ "end": "levodopa and dopamine agonists replace the dopamine",
+ "expect": [
+  "Substantia nigra",
+  "Less dopamine",
+  "Movement control",
+  "Motor symptoms"
+ ],
+ "steps": [
+  {
+   "label": "Substantia nigra",
+   "note": "dopaminergic neurones degenerate"
+  },
+  {
+   "label": "Less dopamine",
+   "note": "in the basal ganglia"
+  },
+  {
+   "label": "Movement control",
+   "note": "is disrupted"
+  },
+  {
+   "label": "Motor symptoms",
+   "note": "slowness, rigidity, tremor, instability"
+  }
+ ]
+}

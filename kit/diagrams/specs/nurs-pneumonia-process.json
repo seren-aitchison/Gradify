@@ -1,0 +1,51 @@
+{
+ "id": "nurs-pneumonia-process",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Pneumonia",
+ "title": "How pneumonia causes hypoxia",
+ "caption": "Consolidation fills alveoli with fluid and cells instead of air, so blood passes through lung that can't exchange gas. That is why respiratory rate climbs and saturation falls, and why sepsis is a common complication.",
+ "alt": "A chain of four steps: organisms reach the alveoli, inflammation, the alveoli fill with fluid and cells (consolidation), and gas exchange fails, causing hypoxia.",
+ "description": [
+  "Organisms reach the alveoli: most commonly Streptococcus pneumoniae; also viruses, or aspirated food, fluid or secretions.",
+  "Inflammation.",
+  "Consolidation: the alveoli fill with fluid and cells.",
+  "Impaired gas exchange: hypoxia, a rising respiratory rate, and a risk of sepsis and respiratory failure."
+ ],
+ "terms": [
+  "alveoli",
+  "Streptococcus pneumoniae",
+  "inflammation",
+  "consolidation",
+  "gas exchange",
+  "hypoxia",
+  "sepsis",
+  "respiratory failure"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Organisms",
+  "Inflammation",
+  "Consolidation",
+  "Hypoxia"
+ ],
+ "steps": [
+  {
+   "label": "Organisms",
+   "note": "reach the alveoli (often S. pneumoniae)"
+  },
+  {
+   "label": "Inflammation",
+   "note": "in the alveoli"
+  },
+  {
+   "label": "Consolidation",
+   "note": "alveoli fill with fluid and cells"
+  },
+  {
+   "label": "Hypoxia",
+   "note": "gas exchange fails; watch for sepsis"
+  }
+ ]
+}

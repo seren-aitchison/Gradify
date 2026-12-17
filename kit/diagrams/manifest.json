@@ -120712,7 +120712,13 @@
   ],
   "course": "nursing",
   "lesson": "Acute respiratory failure",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Respiratory disease",
+    "unit": "u05"
+   }
+  ],
   "renderer": "decision-tree",
   "status": "validated",
   "review": null,
@@ -120725,6 +120731,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Respiratory disease",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -120941,7 +120952,13 @@
   ],
   "course": "nursing",
   "lesson": "End-of-life care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Palliative and end-of-life conditions",
+    "unit": "u05"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -120954,6 +120971,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Palliative and end-of-life conditions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121165,7 +121187,13 @@
   ],
   "course": "nursing",
   "lesson": "Older adult care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Frailty",
+    "unit": "u05"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -121178,6 +121206,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Frailty",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121339,7 +121372,13 @@
   ],
   "course": "nursing",
   "lesson": "Dermatology nursing",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Skin conditions",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -121352,6 +121391,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Skin conditions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121395,7 +121439,13 @@
   ],
   "course": "nursing",
   "lesson": "Musculoskeletal nursing",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Musculoskeletal disease",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -121408,6 +121458,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Musculoskeletal disease",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121448,7 +121503,13 @@
   ],
   "course": "nursing",
   "lesson": "Oncology nursing",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Cancer",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -121461,6 +121522,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Cancer",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121662,7 +121728,13 @@
   ],
   "course": "nursing",
   "lesson": "Endocrine nursing",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Thyroid disease",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -121675,6 +121747,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Thyroid disease",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121720,7 +121797,13 @@
   ],
   "course": "nursing",
   "lesson": "Haematology nursing",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Haematological disorders",
+    "unit": "u05"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -121733,6 +121816,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Haematological disorders",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124470,7 +124558,13 @@
   ],
   "course": "nursing",
   "lesson": "Last days of life",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Palliative and end-of-life conditions",
+    "unit": "u05"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -124483,6 +124577,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Palliative and end-of-life conditions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124744,7 +124843,13 @@
   ],
   "course": "nursing",
   "lesson": "Palliative care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Palliative and end-of-life conditions",
+    "unit": "u05"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -124757,6 +124862,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Palliative and end-of-life conditions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -127498,6 +127608,1982 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-adverse-features": {
+  "title": "Four adverse features in an arrhythmia",
+  "caption": "Any one of these makes an arrhythmia an emergency, fast or slow. Check for them alongside a full-minute manual pulse and a 12-lead ECG.",
+  "alt": "A central box, arrhythmia, with four adverse features around it: shock, syncope, myocardial ischaemia and heart failure.",
+  "description": [
+   "Shock: low blood pressure, pallor, sweating, confusion.",
+   "Syncope: loss of consciousness.",
+   "Myocardial ischaemia: chest pain or ECG changes.",
+   "Heart failure: pulmonary oedema, raised JVP.",
+   "Any adverse feature needs an emergency response."
+  ],
+  "course": "nursing",
+  "lesson": "Arrhythmias",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Arrhythmias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Shock, Syncope, Myocardial ischaemia, Heart failure"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-af-stroke": {
+  "title": "How atrial fibrillation causes stroke",
+  "caption": "In AF the atria quiver instead of contracting, so blood pools. Anticoagulation, chosen by CHA2DS2-VASc and bleeding risk, breaks this chain at the clot.",
+  "alt": "A chain of five steps: chaotic atrial activity, the atria quiver, blood stasis in the atria, a clot forms, and it travels to the brain causing a stroke. Anticoagulation acts at the clot.",
+  "description": [
+   "Chaotic atrial activity: an irregularly irregular pulse.",
+   "The atria quiver: loss of the atrial contribution to filling.",
+   "Blood stasis in the atria.",
+   "A clot forms.",
+   "It embolises to the brain: stroke. Anticoagulation, guided by CHA2DS2-VASc and bleeding risk, prevents this."
+  ],
+  "course": "nursing",
+  "lesson": "Arrhythmias",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Arrhythmias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Chaotic atria → Quivering → Stasis → Clot → Stroke"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-arrhythmia-types": {
+  "title": "Fast and slow arrhythmias",
+  "caption": "Arrhythmias are grouped by rate. Whatever the rhythm, what decides the urgency is whether the person has adverse features; a pulseless rhythm is a cardiac arrest.",
+  "alt": "Two columns. Tachyarrhythmias (fast): atrial fibrillation, atrial flutter, SVT, ventricular tachycardia and ventricular fibrillation. Bradyarrhythmias (slow): sinus bradycardia and heart block.",
+  "description": [
+   "Tachyarrhythmias: atrial fibrillation, atrial flutter, supraventricular tachycardia, ventricular tachycardia, ventricular fibrillation.",
+   "Bradyarrhythmias: sinus bradycardia, heart block.",
+   "Pulseless VT and VF are cardiac arrest rhythms: defibrillate."
+  ],
+  "course": "nursing",
+  "lesson": "Arrhythmias",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Arrhythmias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-causes-of-disease": {
+  "title": "Nine causes of disease",
+  "caption": "Most common diseases are multifactorial: genes, environment and behaviour interact, so one person's illness often has causes in several of these boxes.",
+  "alt": "Nine boxes for the causes of disease: genetic, infectious, immune, degenerative, neoplastic, metabolic and endocrine, traumatic, environmental and lifestyle, and iatrogenic.",
+  "description": [
+   "Genetic: inherited or new mutations.",
+   "Infectious.",
+   "Immune.",
+   "Degenerative.",
+   "Neoplastic: cancer.",
+   "Metabolic and endocrine.",
+   "Traumatic.",
+   "Environmental and lifestyle: smoking, diet, alcohol, inactivity.",
+   "Iatrogenic: caused by treatment.",
+   "Most common diseases are multifactorial."
+  ],
+  "course": "nursing",
+  "lesson": "Introduction to disease processes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Introduction to disease processes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cell-injury-response": {
+  "title": "How cells respond to injury",
+  "caption": "Depending on how severe and how long the injury is, cells adapt, are injured but recover, or die. Necrosis is uncontrolled and triggers inflammation; apoptosis is programmed and orderly. Tissue then repairs by regeneration or scarring.",
+  "alt": "Three boxes in a row for the cell's response, from mild to severe: adaptation, reversible injury and cell death, which is split into necrosis and apoptosis. A box underneath for tissue repair, by regeneration or fibrosis.",
+  "description": [
+   "Adaptation: hypertrophy, hyperplasia, atrophy, metaplasia.",
+   "Reversible injury: the cell recovers when the cause is removed.",
+   "Cell death: necrosis (uncontrolled) or apoptosis (programmed).",
+   "Repair: regeneration, or scarring (fibrosis)."
+  ],
+  "course": "nursing",
+  "lesson": "Introduction to disease processes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Introduction to disease processes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hf-compensation": {
+  "title": "Why compensation makes heart failure worse",
+  "caption": "The body's response to a falling cardiac output helps in the short term but adds to the heart's load over time. Most of the medicines that improve survival in HFrEF block this cycle.",
+  "alt": "A cycle of four stages: reduced cardiac output triggers sympathetic and renin-angiotensin-aldosterone activation, which causes salt and water retention and vasoconstriction, which increases the strain on the heart, which reduces output further.",
+  "description": [
+   "Reduced cardiac output.",
+   "Compensation: sympathetic activation and the renin-angiotensin-aldosterone system.",
+   "Salt and water retention and vasoconstriction.",
+   "More strain on the heart, so output falls further.",
+   "Beta-blockers, ACE inhibitors or ARBs and mineralocorticoid receptor antagonists act on this cycle."
+  ],
+  "course": "nursing",
+  "lesson": "Heart failure",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Heart failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Reduced cardiac output → Sympathetic and RAAS → Salt and water retention → More strain"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "More strain → Reduced cardiac output"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hypersensitivity-types": {
+  "title": "Four types of hypersensitivity",
+  "caption": "Hypersensitivity is an over-active immune response. The types differ in mechanism and speed: type I is immediate and IgE-mediated; type IV is delayed and T-cell mediated.",
+  "alt": "Four boxes: type I immediate, IgE (allergy, anaphylaxis); type II antibody-mediated (transfusion reactions); type III immune complexes (some vasculitis); type IV delayed, T-cell (contact dermatitis).",
+  "description": [
+   "Type I: immediate, IgE-mediated: allergies and anaphylaxis.",
+   "Type II: antibody-mediated: transfusion reactions.",
+   "Type III: immune complexes: some forms of vasculitis.",
+   "Type IV: delayed, T-cell: contact dermatitis."
+  ],
+  "course": "nursing",
+  "lesson": "Immune dysfunction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Immune dysfunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-immune-dysfunction": {
+  "title": "Under-active, over-active or misdirected",
+  "caption": "Immune dysfunction comes in three forms. The treatment for one often causes another: immunosuppression for autoimmune disease brings a secondary immunodeficiency and infection risk.",
+  "alt": "Three boxes: immunodeficiency (under-active), hypersensitivity (over-active) and autoimmunity (misdirected against the body's own tissues), each with examples and the main nursing risk.",
+  "description": [
+   "Immunodeficiency: under-active. Primary is inherited and rare; secondary is common (chemotherapy, steroids, HIV). Risk: infection, including neutropenic sepsis.",
+   "Hypersensitivity: over-active, types I to IV. Risk: anaphylaxis.",
+   "Autoimmunity: misdirected against the body's own tissues: type 1 diabetes, rheumatoid arthritis, coeliac disease. Treatment with immunosuppression brings infection risk."
+  ],
+  "course": "nursing",
+  "lesson": "Immune dysfunction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Immune dysfunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-left-right-hf": {
+  "title": "Left-sided and right-sided heart failure",
+  "caption": "Fluid backs up behind whichever side is failing: behind the left ventricle into the lungs, behind the right into the body. Many people have both.",
+  "alt": "Two boxes side by side. Left-sided failure: pulmonary congestion, with breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea and crackles. Right-sided failure: systemic congestion, with ankle and sacral oedema, raised JVP and liver congestion.",
+  "description": [
+   "Left-sided failure: pulmonary congestion: breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea, crackles in the lungs.",
+   "Right-sided failure: systemic congestion: ankle and sacral oedema, raised jugular venous pressure, liver congestion.",
+   "Monitor both with daily weights."
+  ],
+  "course": "nursing",
+  "lesson": "Heart failure",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Heart failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mi-sequence": {
+  "title": "From plaque rupture to heart muscle death",
+  "caption": "Necrosis begins within minutes of the artery closing and spreads over hours, which is why time is muscle: rapid ECG and reperfusion decide how much heart is saved.",
+  "alt": "A chain of five steps: plaque rupture, platelet aggregation and thrombus, coronary occlusion, myocardial ischaemia, and necrosis, with reperfusion by PCI acting at the occlusion.",
+  "description": [
+   "Plaque rupture.",
+   "Platelet aggregation and thrombus.",
+   "Coronary occlusion: complete in STEMI.",
+   "Myocardial ischaemia.",
+   "Necrosis, which begins within minutes and progresses over hours.",
+   "Reperfusion by primary PCI reopens the artery."
+  ],
+  "course": "nursing",
+  "lesson": "Myocardial infarction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Myocardial infarction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Plaque rupture → Thrombus → Occlusion → Ischaemia → Necrosis"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-resp-disease-groups": {
+  "title": "Six groups of respiratory disease",
+  "caption": "Grouping lung disease by what it affects helps predict how it will show: obstructive disease limits airflow out; interstitial disease limits expansion and gas exchange; vascular disease limits perfusion.",
+  "alt": "Six boxes: obstructive airway disease, infections, interstitial lung disease, vascular, pleural, and cancer, each with examples.",
+  "description": [
+   "Obstructive airway disease: asthma, COPD, bronchiectasis.",
+   "Infections: pneumonia, influenza, COVID-19, tuberculosis.",
+   "Interstitial lung disease: pulmonary fibrosis (restrictive).",
+   "Vascular: pulmonary embolism, pulmonary hypertension.",
+   "Pleural: pneumothorax, pleural effusion.",
+   "Cancer: lung cancer."
+  ],
+  "course": "nursing",
+  "lesson": "Respiratory disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Respiratory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cirrhosis-effects": {
+  "title": "Why cirrhosis causes what it does",
+  "caption": "Almost every sign of advanced liver disease comes from one of two problems: the liver losing its functions, or scarring raising the pressure in the portal vein.",
+  "alt": "Two groups of boxes. Loss of function: less albumin (oedema, ascites), fewer clotting factors (bruising, bleeding), less detoxification (encephalopathy) and less bile excretion (jaundice, itching). Portal hypertension: varices, which can bleed, and ascites.",
+  "description": [
+   "Loss of synthetic function: low albumin causes oedema and ascites; fewer clotting factors cause bruising and bleeding.",
+   "Loss of detoxification: hepatic encephalopathy (confusion), treated with lactulose and rifaximin.",
+   "Loss of bile excretion: jaundice and itching.",
+   "Portal hypertension: varices, which can bleed (vomiting blood, black stools), and ascites."
+  ],
+  "course": "nursing",
+  "lesson": "Liver disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Liver disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-copd-pathophysiology": {
+  "title": "What COPD does to the lungs",
+  "caption": "COPD combines narrowed, mucus-filled small airways with destroyed alveolar walls. Both trap air, which is why spirometry shows an FEV1/FVC ratio below 0.7 that doesn't fully reverse after a bronchodilator.",
+  "alt": "Two boxes for the two processes: chronic bronchitis, where chronic inflammation narrows small airways and causes mucus hypersecretion; and emphysema, where destroyed alveolar walls reduce gas exchange and elastic recoil. Both lead to a box underneath: air trapping and airflow obstruction, with an FEV1/FVC ratio below 0.7.",
+  "description": [
+   "Chronic bronchitis: chronic inflammation narrows small airways and causes mucus hypersecretion: cough and sputum.",
+   "Emphysema: destruction of alveolar walls reduces gas exchange and elastic recoil.",
+   "Together they trap air: persistent airflow obstruction, with an FEV1/FVC ratio below 0.7 after bronchodilator.",
+   "Smoking is the main cause; stopping is the most effective intervention."
+  ],
+  "course": "nursing",
+  "lesson": "COPD",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: COPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-copd-rising-co2": {
+  "title": "Rising CO2 on oxygen in COPD",
+  "caption": "Some people with COPD rely on a low oxygen level to drive their breathing, and their ventilation may be failing. Too much oxygen can let CO2 climb; the signs are subtle, so watch for them in anyone at risk of hypercapnia.",
+  "alt": "A chain of four steps: oxygen above target or worsening ventilation; CO2 rises; drowsiness, confusion, flapping tremor or headache; act by reducing oxygen to 88–92%, checking blood gases and escalating.",
+  "description": [
+   "Cause: over-oxygenation, or worsening ventilation.",
+   "CO2 rises: type 2 respiratory failure.",
+   "Signs: drowsiness, confusion, flapping tremor, headache.",
+   "Act: reduce oxygen to the target of 88–92% (unless otherwise prescribed), get blood gases and escalate; NIV may be needed for acute hypercapnic respiratory failure."
+  ],
+  "course": "nursing",
+  "lesson": "COPD",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: COPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Too much oxygen → CO2 rises → Signs → Act"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-curb65": {
+  "title": "CURB-65: scoring pneumonia severity",
+  "caption": "One point for each feature present, from 0 to 5. A higher score means a higher risk of death and points towards more intensive treatment; it supports, not replaces, clinical judgement.",
+  "alt": "Five boxes, one point each: Confusion; Urea above 7 mmol/L; Respiratory rate 30 or more; low Blood pressure; age 65 or over.",
+  "description": [
+   "C: new confusion.",
+   "U: urea above 7 mmol/L.",
+   "R: respiratory rate 30 or more.",
+   "B: low blood pressure.",
+   "65: age 65 or over.",
+   "One point each: a score from 0 to 5; higher scores mean more severe pneumonia."
+  ],
+  "course": "nursing",
+  "lesson": "Pneumonia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Pneumonia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-gi-red-flags": {
+  "title": "GI red flags to escalate",
+  "caption": "Most bowel symptoms are not serious, but these are. Record bowel habit with the Bristol Stool Chart so a change can be seen.",
+  "alt": "Seven boxes: vomiting blood or black stools; severe pain with a rigid abdomen; signs of obstruction; unexplained weight loss; iron-deficiency anaemia; rectal bleeding with a change in bowel habit; severe diarrhoea with dehydration.",
+  "description": [
+   "Vomiting blood or black stools: upper GI bleed.",
+   "Severe abdominal pain with a rigid abdomen: possible perforation.",
+   "Signs of obstruction: colicky pain, distension, vomiting, absolute constipation.",
+   "Unexplained weight loss.",
+   "Iron-deficiency anaemia.",
+   "Rectal bleeding with change in bowel habit: possible colorectal cancer.",
+   "Severe diarrhoea with dehydration."
+  ],
+  "course": "nursing",
+  "lesson": "Gastrointestinal disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Gastrointestinal disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ibd-compare": {
+  "title": "Crohn's disease and ulcerative colitis",
+  "caption": "Both are inflammatory bowel disease, with flares of diarrhoea, blood, pain and weight loss, but they differ in where and how deeply they affect the gut.",
+  "alt": "Two columns. Crohn's disease: anywhere in the gut, transmural (through the whole wall), patchy. Ulcerative colitis: the colon only, continuous from the rectum. Below, what they share: flares and treatment.",
+  "description": [
+   "Crohn's disease: anywhere in the gut, from mouth to anus; transmural; patchy.",
+   "Ulcerative colitis: the colon only; continuous from the rectum.",
+   "Both: flares with diarrhoea, blood, pain and weight loss; treated with aminosalicylates, steroids, immunomodulators, biologics or surgery."
+  ],
+  "course": "nursing",
+  "lesson": "Gastrointestinal disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Gastrointestinal disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-kidney-complications": {
+  "title": "Four things failing kidneys cause",
+  "caption": "When the kidneys fail they stop clearing potassium, water and acid, and stop making the hormone that drives red cell production. A potassium of 6.0 mmol/L or above needs escalating.",
+  "alt": "A central box, kidney disease, with four complications around it: high potassium, fluid overload, acidosis and anaemia.",
+  "description": [
+   "High potassium (hyperkalaemia): escalate 6.0 mmol/L or above.",
+   "Fluid overload: fluid balance and daily weights.",
+   "Acidosis.",
+   "Anaemia."
+  ],
+  "course": "nursing",
+  "lesson": "Renal disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Renal disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "High potassium, Fluid overload, Acidosis, Anaemia"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-liver-progression": {
+  "title": "From liver injury to cirrhosis",
+  "caption": "Liver disease is often silent until it is advanced. Treating the cause (stopping alcohol, weight loss, antiviral treatment) can halt the process before cirrhosis.",
+  "alt": "A chain of four steps: repeated injury from alcohol, MASLD or viral hepatitis; inflammation; fibrosis; and cirrhosis, scarring with nodules.",
+  "description": [
+   "Repeated injury: alcohol, MASLD, viral hepatitis B and C.",
+   "Inflammation.",
+   "Fibrosis.",
+   "Cirrhosis: scarring with nodules.",
+   "Treat the cause to stop it progressing."
+  ],
+  "course": "nursing",
+  "lesson": "Liver disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Liver disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Repeated injury → Inflammation → Fibrosis → Cirrhosis"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-neuro-red-flags": {
+  "title": "Neurological red flags",
+  "caption": "Each of these suggests a serious, time-critical problem. Escalate at once and record exactly when the change started: treatment decisions, as in stroke, depend on it.",
+  "alt": "Seven boxes: thunderclap headache (possible bleed); falling GCS; new focal weakness; seizures; fever with neck stiffness or rash (meningitis); worsening weakness with breathing difficulty (such as Guillain-Barré); saddle anaesthesia with bladder or bowel dysfunction (cauda equina).",
+  "description": [
+   "Sudden severe thunderclap headache: may indicate bleeding.",
+   "Falling GCS.",
+   "New focal weakness.",
+   "Seizures.",
+   "Fever with neck stiffness or rash: meningitis.",
+   "Worsening weakness with breathing difficulty: such as Guillain-Barré syndrome; measure forced vital capacity.",
+   "Saddle anaesthesia with bladder or bowel dysfunction: possible cauda equina syndrome."
+  ],
+  "course": "nursing",
+  "lesson": "Neurological disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Neurological disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pneumonia-process": {
+  "title": "How pneumonia causes hypoxia",
+  "caption": "Consolidation fills alveoli with fluid and cells instead of air, so blood passes through lung that can't exchange gas. That is why respiratory rate climbs and saturation falls, and why sepsis is a common complication.",
+  "alt": "A chain of four steps: organisms reach the alveoli, inflammation, the alveoli fill with fluid and cells (consolidation), and gas exchange fails, causing hypoxia.",
+  "description": [
+   "Organisms reach the alveoli: most commonly Streptococcus pneumoniae; also viruses, or aspirated food, fluid or secretions.",
+   "Inflammation.",
+   "Consolidation: the alveoli fill with fluid and cells.",
+   "Impaired gas exchange: hypoxia, a rising respiratory rate, and a risk of sepsis and respiratory failure."
+  ],
+  "course": "nursing",
+  "lesson": "Pneumonia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Pneumonia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Organisms → Inflammation → Consolidation → Hypoxia"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-renal-conditions": {
+  "title": "The main kidney and urinary conditions",
+  "caption": "Kidney problems can start before, in or after the kidney. Whatever the cause, low urine output is an early sign of kidney stress.",
+  "alt": "Six boxes: acute kidney injury and chronic kidney disease; urinary tract infections and pyelonephritis; glomerular diseases; renal stones; urinary obstruction; and polycystic kidney disease.",
+  "description": [
+   "AKI and CKD.",
+   "Urinary tract infections and pyelonephritis.",
+   "Glomerular diseases: glomerulonephritis; nephrotic syndrome with heavy proteinuria, low albumin and oedema.",
+   "Renal stones: severe loin-to-groin colicky pain.",
+   "Urinary obstruction: enlarged prostate, stones, tumours.",
+   "Polycystic kidney disease: inherited."
+  ],
+  "course": "nursing",
+  "lesson": "Renal disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Renal disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-thyroid-tests": {
+  "title": "Reading thyroid function tests",
+  "caption": "TSH comes from the pituitary and rises when thyroid hormone is low, through negative feedback. So in primary thyroid disease TSH moves the opposite way to T4: high in hypothyroidism, low in hyperthyroidism.",
+  "alt": "A table with three columns, the condition, TSH and T4. Primary hypothyroidism: TSH high, T4 low. Primary hyperthyroidism: TSH low, T4 or T3 high.",
+  "description": [
+   "The pituitary's TSH regulates thyroid hormones T4 and T3 by negative feedback.",
+   "Primary hypothyroidism: TSH high, T4 low.",
+   "Primary hyperthyroidism: TSH low, T4 or T3 high.",
+   "Levothyroxine for hypothyroidism is adjusted by TSH."
+  ],
+  "course": "nursing",
+  "lesson": "Thyroid disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Thyroid disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-anaemia-causes": {
+  "title": "Causes of anaemia",
+  "caption": "Anaemia is a finding, not a diagnosis: the cause matters. Unexplained iron deficiency in an adult needs investigating for blood loss from the gut.",
+  "alt": "Six boxes for the causes of low haemoglobin: iron deficiency (blood loss, diet, malabsorption); vitamin B12 or folate deficiency; chronic disease; kidney disease; haemolysis; and bone marrow failure.",
+  "description": [
+   "Iron deficiency: blood loss, diet, malabsorption. Unexplained iron deficiency needs investigation for GI blood loss.",
+   "Vitamin B12 or folate deficiency.",
+   "Chronic disease.",
+   "Kidney disease.",
+   "Haemolysis.",
+   "Bone marrow failure.",
+   "Symptoms: tiredness, breathlessness, pallor, palpitations, headache."
+  ],
+  "course": "nursing",
+  "lesson": "Haematological disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Haematological disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cancer-cell-changes": {
+  "title": "What mutations let cancer cells do",
+  "caption": "Cancer develops as genetic mutations accumulate. Each box is an ability that normal cells don't have; together they let a tumour grow, invade and spread. Staging (TNM) describes how far it has gone.",
+  "alt": "Five boxes for what cancer cells can do: grow without control, avoid death, form new blood vessels, invade, and spread via lymph and blood. Below, TNM staging: tumour, nodes, metastasis.",
+  "description": [
+   "Grow without control.",
+   "Avoid death.",
+   "Form new blood vessels.",
+   "Invade nearby tissue.",
+   "Spread via lymph and blood: metastasis.",
+   "Staging, often TNM (tumour, nodes, metastasis), and grading guide treatment."
+  ],
+  "course": "nursing",
+  "lesson": "Cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-distress-causes": {
+  "title": "Distressed behaviour is communication",
+  "caption": "A person with dementia may not be able to say what is wrong. Before considering medication, look for the unmet need behind the behaviour, and screen for delirium if the change is sudden.",
+  "alt": "Distressed behaviour in the centre row, with seven possible causes to check first: pain, hunger, thirst, constipation, infection, fear and other unmet needs. A sudden change may be delirium: screen with the 4AT.",
+  "description": [
+   "Pain: assess with tools such as PAINAD or Abbey.",
+   "Hunger.",
+   "Thirst.",
+   "Constipation.",
+   "Infection.",
+   "Fear.",
+   "Other unmet needs.",
+   "A sudden change is not 'just the dementia': screen for delirium with the 4AT.",
+   "Antipsychotics only for severe distress or risk."
+  ],
+  "course": "nursing",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hip-fracture-care": {
+  "title": "Hip fracture: the NICE pathway",
+  "caption": "Hip fracture is common in frail older people and carries a high mortality. Each step here reduces it; delay to surgery and delirium both worsen outcomes.",
+  "alt": "A chain of five steps: analgesia including nerve blocks; surgery on the day of or the day after admission; delirium prevention; early mobilisation; and orthogeriatric care, including falls and bone health.",
+  "description": [
+   "Analgesia, including nerve blocks.",
+   "Surgery on the day of or the day after admission.",
+   "Delirium prevention.",
+   "Early mobilisation.",
+   "Orthogeriatric care: falls prevention and bone health (osteoporosis treatment)."
+  ],
+  "course": "nursing",
+  "lesson": "Musculoskeletal disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Musculoskeletal disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Analgesia → Surgery → Delirium prevention → Early mobilisation → Orthogeriatric care"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-parkinsons-mechanism": {
+  "title": "Why Parkinson's affects movement",
+  "caption": "Symptoms appear when much of the dopamine supply is already lost. Medicines replace or mimic dopamine, which is why a late or missed dose quickly brings symptoms back.",
+  "alt": "A chain of four steps: dopaminergic neurones in the substantia nigra degenerate; less dopamine reaches the basal ganglia; movement control is disrupted; bradykinesia, rigidity, resting tremor and postural instability.",
+  "description": [
+   "Degeneration of dopaminergic neurones in the substantia nigra, with Lewy bodies.",
+   "Less dopamine in the basal ganglia.",
+   "Movement control is disrupted.",
+   "Motor symptoms: bradykinesia, rigidity, resting tremor, postural instability.",
+   "Levodopa and dopamine agonists replace or mimic dopamine."
+  ],
+  "course": "nursing",
+  "lesson": "Parkinson's disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Parkinson's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Substantia nigra → Less dopamine → Movement control → Motor symptoms"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-parkinsons-medicines": {
+  "title": "Parkinson's medicines in hospital",
+  "caption": "Three rules protect people with Parkinson's in hospital. A missed or late dose can quickly cause loss of mobility and swallowing, and stopping suddenly risks parkinsonism-hyperpyrexia syndrome.",
+  "alt": "Three boxes: give medicines on time, to the person's own schedule; if they can't swallow, escalate at once for an alternative such as a patch or dispersible form; avoid dopamine-blocking medicines such as haloperidol, metoclopramide and prochlorperazine.",
+  "description": [
+   "On time, every time: to the individual's schedule, often outside standard drug rounds.",
+   "Can't swallow: escalate immediately for an alternative, such as a patch or dispersible preparation, per specialist advice.",
+   "Avoid dopamine-blocking medicines: most antipsychotics (haloperidol) and antiemetics such as metoclopramide and prochlorperazine; check with a pharmacist.",
+   "Stopping suddenly risks parkinsonism-hyperpyrexia syndrome."
+  ],
+  "course": "nursing",
+  "lesson": "Parkinson's disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Parkinson's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-parkinsons-symptoms": {
+  "title": "Motor and non-motor symptoms of Parkinson's",
+  "caption": "The movement symptoms are the best known, but the non-motor symptoms often affect quality of life as much and can come first.",
+  "alt": "Two columns. Motor: bradykinesia, rigidity, resting tremor, postural instability, shuffling gait and freezing, small handwriting and reduced facial expression. Non-motor: constipation, sleep disorder, depression and anxiety, hallucinations and cognitive impairment, postural hypotension, swallowing problems and drooling, pain.",
+  "description": [
+   "Motor: bradykinesia, rigidity, resting tremor, postural instability, shuffling gait, freezing, small handwriting, reduced facial expression.",
+   "Non-motor: constipation, sleep disorder, depression, anxiety, hallucinations, cognitive impairment, postural hypotension, swallowing problems, drooling, pain."
+  ],
+  "course": "nursing",
+  "lesson": "Parkinson's disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Parkinson's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "15 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-seizure-response": {
+  "title": "During and after a seizure",
+  "caption": "Timing is the most important thing you do: duration decides whether rescue medicine and an emergency response are needed. A convulsive seizure lasting 5 minutes or more needs emergency help.",
+  "alt": "A chain of five steps: keep the person safe and protect the head; time it and note the features; give rescue medicine per the care plan; recovery position once convulsions stop; then observations, blood glucose, reorientation and documentation.",
+  "description": [
+   "Keep the person safe and protect the head; don't restrain them or put anything in the mouth.",
+   "Time the seizure and note its features.",
+   "Give rescue medicine, such as buccal midazolam, per the individual care plan.",
+   "Recovery position after convulsions stop; monitor airway and breathing.",
+   "Afterwards: observations, blood glucose, reorientation, documentation, review triggers.",
+   "Call for emergency help at 5 minutes or more, repeated seizures without recovery (status epilepticus), a first seizure, injury, or breathing that doesn't recover."
+  ],
+  "course": "nursing",
+  "lesson": "Epilepsy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Epilepsy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Keep safe → Time it → Rescue medicine → Recovery position → Afterwards"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-seizure-types": {
+  "title": "Focal and generalised seizures",
+  "caption": "Seizures are classified by where they start. Focal seizures start in one area and may spread to become generalised; generalised seizures involve both hemispheres from the start.",
+  "alt": "Two groups. Focal: starts in one area, with or without impaired awareness, and may spread. Generalised: both hemispheres, with four types: tonic-clonic, absence, myoclonic and atonic.",
+  "description": [
+   "Focal: starts in one area, with or without impaired awareness; may spread.",
+   "Generalised: involves both hemispheres.",
+   "Tonic-clonic, absence, myoclonic and atonic are generalised types.",
+   "Treatment is tailored to the seizure type."
+  ],
+  "course": "nursing",
+  "lesson": "Epilepsy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Epilepsy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cga": {
+  "title": "Comprehensive geriatric assessment",
+  "caption": "CGA is the evidence-based way to manage frailty: a multidisciplinary team assesses four domains together and agrees one coordinated plan.",
+  "alt": "Four boxes for the domains assessed: medical, functional, psychological and social, all feeding into a coordinated plan underneath.",
+  "description": [
+   "Medical: conditions, medicines, reversible causes.",
+   "Functional: mobility, falls, continence, daily activities.",
+   "Psychological: mood, cognition, delirium.",
+   "Social: home, carers, support.",
+   "A multidisciplinary team agrees a coordinated plan: exercise, nutrition, medication review, falls prevention, advance care planning."
+  ],
+  "course": "nursing",
+  "lesson": "Frailty",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Frailty"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-melanoma-abcde": {
+  "title": "ABCDE for a mole that might be melanoma",
+  "caption": "Each letter is a warning feature. A changing mole is a red flag to escalate; the E, evolving, is often the most important.",
+  "alt": "Five boxes: Asymmetry, Border, Colour, Diameter and Evolving.",
+  "description": [
+   "A: asymmetry: the two halves don't match.",
+   "B: border: irregular or ragged.",
+   "C: colour: uneven, several shades.",
+   "D: diameter: larger than usual.",
+   "E: evolving: changing in size, shape or colour.",
+   "A changing mole is a red flag."
+  ],
+  "course": "nursing",
+  "lesson": "Skin conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Skin conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-methotrexate-week": {
+  "title": "Methotrexate: once a week, not daily",
+  "caption": "In rheumatology, methotrexate is a once-weekly medicine, with folic acid on a different day as prescribed. Daily dosing errors have caused deaths, so check the day of the week every time.",
+  "alt": "An example week of seven days. Methotrexate is given on one day only; folic acid is given on a different day as prescribed; the other days have neither.",
+  "description": [
+   "Methotrexate is taken once a week, not daily: one day only.",
+   "Folic acid on a different day, as prescribed.",
+   "The day is an example: follow the prescription.",
+   "Daily dosing errors have caused deaths."
+  ],
+  "course": "nursing",
+  "lesson": "Rheumatological conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Rheumatological conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "14 of 14 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-multimorbidity-approach": {
+  "title": "A tailored approach to multimorbidity (NICE NG56)",
+  "caption": "Following every single-condition guideline at once can do more harm than good. The approach starts from what matters to the person, and uses that to decide which treatments are worth their burden.",
+  "alt": "A chain of four steps: identify who would benefit; find out what matters most to the person; review medicines and treatments for benefits and harms; agree an individualised care plan with a named coordinator.",
+  "description": [
+   "Identify people who would benefit: frailty, polypharmacy, difficulty managing treatments.",
+   "Find out what matters most: goals, values and priorities.",
+   "Review medicines and other treatments for benefits and harms; consider stopping those with limited benefit.",
+   "Agree an individualised care plan, coordinated by a named professional, with one shared record where possible."
+  ],
+  "course": "nursing",
+  "lesson": "Multimorbidity",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Multimorbidity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Identify → What matters → Review → Agree a plan"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rheum-conditions": {
+  "title": "Six rheumatological conditions",
+  "caption": "Most are inflammatory or autoimmune and are treated by suppressing inflammation, which raises infection risk. Giant cell arteritis is the emergency among them, because of the risk of permanent blindness.",
+  "alt": "Six boxes: rheumatoid arthritis; gout; systemic lupus erythematosus; polymyalgia rheumatica; giant cell arteritis, marked as an emergency; and axial spondyloarthritis.",
+  "description": [
+   "Rheumatoid arthritis: symmetrical inflammatory arthritis of small joints with morning stiffness; early DMARDs improve outcomes.",
+   "Gout: urate crystal arthritis, often the big toe.",
+   "SLE: multisystem autoimmune disease: joints, skin, kidneys, blood.",
+   "Polymyalgia rheumatica: shoulder and hip girdle pain and stiffness in older people; responds to steroids.",
+   "Giant cell arteritis: headache, scalp tenderness, jaw pain on chewing, visual disturbance, over 50: an emergency because of the risk of permanent blindness.",
+   "Axial spondyloarthritis: inflammatory back pain in younger adults."
+  ],
+  "course": "nursing",
+  "lesson": "Rheumatological conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Rheumatological conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

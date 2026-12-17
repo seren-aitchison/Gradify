@@ -1,0 +1,71 @@
+{
+ "id": "nurs-seizure-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Epilepsy",
+ "title": "Focal and generalised seizures",
+ "caption": "Seizures are classified by where they start. Focal seizures start in one area and may spread to become generalised; generalised seizures involve both hemispheres from the start.",
+ "alt": "Two groups. Focal: starts in one area, with or without impaired awareness, and may spread. Generalised: both hemispheres, with four types: tonic-clonic, absence, myoclonic and atonic.",
+ "description": [
+  "Focal: starts in one area, with or without impaired awareness; may spread.",
+  "Generalised: involves both hemispheres.",
+  "Tonic-clonic, absence, myoclonic and atonic are generalised types.",
+  "Treatment is tailored to the seizure type."
+ ],
+ "terms": [
+  "Focal",
+  "one area",
+  "impaired awareness",
+  "spread",
+  "Generalised",
+  "both hemispheres",
+  "tonic-clonic",
+  "absence",
+  "myoclonic",
+  "atonic",
+  "seizure type"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 88,
+ "blocks": [
+  {
+   "label": "Focal",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "note": "starts in one area, with or without impaired awareness; may spread to both sides",
+   "colour": "a1"
+  },
+  {
+   "label": "Generalised: tonic-clonic",
+   "col": 0,
+   "row": 1,
+   "note": "stiffening, then jerking",
+   "colour": "a3"
+  },
+  {
+   "label": "Absence",
+   "col": 1,
+   "row": 1,
+   "note": "brief loss of awareness",
+   "colour": "a5"
+  },
+  {
+   "label": "Myoclonic",
+   "col": 2,
+   "row": 1,
+   "note": "sudden jerks",
+   "colour": "a4"
+  },
+  {
+   "label": "Atonic",
+   "col": 3,
+   "row": 1,
+   "note": "sudden loss of tone",
+   "colour": "a2"
+  }
+ ]
+}

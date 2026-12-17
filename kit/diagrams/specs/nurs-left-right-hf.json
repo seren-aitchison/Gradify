@@ -1,0 +1,57 @@
+{
+ "id": "nurs-left-right-hf",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Heart failure",
+ "title": "Left-sided and right-sided heart failure",
+ "caption": "Fluid backs up behind whichever side is failing: behind the left ventricle into the lungs, behind the right into the body. Many people have both.",
+ "alt": "Two boxes side by side. Left-sided failure: pulmonary congestion, with breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea and crackles. Right-sided failure: systemic congestion, with ankle and sacral oedema, raised JVP and liver congestion.",
+ "description": [
+  "Left-sided failure: pulmonary congestion: breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea, crackles in the lungs.",
+  "Right-sided failure: systemic congestion: ankle and sacral oedema, raised jugular venous pressure, liver congestion.",
+  "Monitor both with daily weights."
+ ],
+ "terms": [
+  "Left-sided",
+  "pulmonary congestion",
+  "breathlessness",
+  "orthopnoea",
+  "paroxysmal nocturnal dyspnoea",
+  "crackles",
+  "Right-sided",
+  "systemic congestion",
+  "ankle oedema",
+  "jugular venous pressure",
+  "liver congestion",
+  "Daily weights"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Left-sided: lungs",
+   "col": 0,
+   "row": 0,
+   "note": "pulmonary congestion: breathlessness, orthopnoea, PND, crackles",
+   "colour": "a1"
+  },
+  {
+   "label": "Right-sided: body",
+   "col": 1,
+   "row": 0,
+   "note": "systemic congestion: ankle and sacral oedema, raised JVP, liver congestion",
+   "colour": "a3"
+  },
+  {
+   "label": "Both: daily weights",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "same time, same scales, same clothing; seek help for more than 2 kg in 3 days",
+   "colour": "a4"
+  }
+ ]
+}
