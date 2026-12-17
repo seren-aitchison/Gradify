@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "dead-time": {
+    e: "A Geiger–Müller tube with a dead time of 100 μs measuring 5,000 counts per second is dead for half of each second, so the true rate is much higher: about 10,000 counts per second after correction.",
+    m: "Ignoring dead time at high count rates. At low rates the effect is small, but at high rates measured counts underestimate the true rate significantly.",
+    x: "Correct measured count rates for dead time using n = m/(1 − mτ), and explain why source distance should be chosen to keep count rates moderate.",
+    q: [["Why does a GM tube have dead time?", "After each pulse, the ionised gas takes time to recover before another event can be detected."],
+      ["How can its effect be reduced?", "Use lower count rates by increasing distance, or apply a correction."]],
+  },
+  "dilution-refrigerator": {
+    e: "Quantum computers using superconducting qubits sit inside dilution refrigerators at about 10 mK, colder than outer space, so that thermal noise does not disturb the qubits.",
+    m: "Thinking it cools by evaporating liquid helium alone. Its key step is helium-3 atoms crossing from a concentrated to a dilute phase in helium-4, which absorbs heat.",
+    x: "Explain the principle of cooling by mixing ³He and ⁴He, and why ultra-low temperatures are needed in quantum computing and condensed matter research.",
+    q: [["Why can't it reach absolute zero?", "Cooling power falls towards zero as temperature drops, as required by the third law."],
+      ["What runs inside a dilution refrigerator?", "Experiments on superconductivity, quantum computing and quantum materials."]],
+  },
+  "doppler-broadening": {
+    e: "Sodium atoms in a hot lamp move randomly, some towards and some away from the observer. Their emission lines are Doppler-shifted by different amounts, broadening the line. The width tells us the gas temperature.",
+    m: "Confusing Doppler broadening with natural broadening. Natural broadening comes from the finite lifetime of excited states; Doppler broadening depends on temperature and mass.",
+    x: "Derive the dependence of line width on √(T/m), use it to estimate temperatures, and explain techniques such as saturated absorption spectroscopy that remove it.",
+    q: [["Why are lighter atoms broadened more?", "They move faster at the same temperature."],
+      ["What shape is the line?", "A Gaussian, reflecting the Maxwell–Boltzmann distribution of velocities."]],
+  },
+  drag: {
+    e: "A cyclist at 40 km/h spends about 90% of their effort overcoming air drag. Since drag rises with speed squared, doubling speed quadruples the drag force. Tucking low reduces the frontal area and drag coefficient.",
+    m: "Assuming drag is proportional to speed at all speeds. At everyday speeds through air, it is closer to proportional to speed squared.",
+    x: "Use the drag equation, explain terminal velocity, and in PE discuss how athletes and equipment reduce drag through position, clothing and streamlining.",
+    q: [["What is terminal velocity?", "The speed at which drag equals weight, so acceleration is zero."],
+      ["How do swimmers reduce drag?", "Through streamlined body positions, swim caps and smooth suits."]],
+  },
+  "drift-velocity": {
+    e: "In a copper wire 1 mm² in area carrying 1 A, electrons drift at only about 0.07 mm/s. The lamp still lights instantly because the electric field travels through the circuit near the speed of light.",
+    m: "Thinking electrons travel round the circuit quickly. They drift slowly; it is the signal (the field) that moves fast.",
+    x: "Use I = nAvq to calculate drift velocity, and explain why it is slow and why semiconductors have higher drift velocities.",
+    q: [["Why is drift velocity so slow?", "There are huge numbers of free electrons, so each only needs to move slowly to carry the current."],
+      ["Why do semiconductors have higher drift velocities?", "They have far fewer charge carriers, so each must move faster for the same current."]],
+  },
+  "effective-potential": {
+    e: "For a planet orbiting the Sun, the effective potential combines gravity with a centrifugal term. The minimum gives a circular orbit, and energies above it give ellipses. In quantum mechanics, the same term keeps p and d electrons away from the nucleus.",
+    m: "Forgetting the angular momentum term when analysing orbits. Without it, the radial equation does not explain why orbiting bodies do not fall straight in.",
+    x: "Sketch effective potentials, identify circular, bound and unbound orbits from energy levels, and explain the general relativistic correction behind Mercury's precession.",
+    q: [["What does the minimum of the effective potential give?", "A stable circular orbit."],
+      ["How does general relativity change it?", "An extra attractive term makes orbits close to the mass unstable and causes precession."]],
+  },
+  "fermi-energy": {
+    e: "In copper, the Fermi energy is about 7 eV, so even at absolute zero the most energetic electrons are moving at about 1.6 million metres per second. Only electrons near the Fermi energy can absorb small amounts of heat.",
+    m: "Thinking electrons in a metal have energies near kT at room temperature. Because of the Pauli exclusion principle, they fill states up to the Fermi energy, far above kT.",
+    x: "Calculate the Fermi energy from electron density, explain why the electronic heat capacity is small, and relate it to the band structure of metals and semiconductors.",
+    q: [["Why is the electronic heat capacity small?", "Only electrons within about kT of the Fermi energy can be excited."],
+      ["What is the Fermi level in semiconductors?", "The energy at which the probability of occupation is one half, lying in the band gap."]],
+  },
+  "field-lines": {
+    e: "Around a bar magnet, field lines leave the north pole and enter the south pole, bunching together near the poles where the field is strongest. Between two parallel charged plates, evenly spaced lines show a uniform field.",
+    m: "Drawing field lines that cross. At any point a field has only one direction, so lines never cross.",
+    x: "Draw field patterns for magnets, charges, wires and plates, and interpret line density and direction.",
+    q: [["Why are field lines closer together near poles?", "Closer lines mean a stronger field."],
+      ["Which way do electric field lines point?", "From positive charges towards negative charges."]],
+  },
+  "figure-of-merit": {
+    e: "Bismuth telluride thermoelectrics have ZT close to 1 at room temperature. Raising ZT means increasing electrical conductivity and Seebeck coefficient while lowering thermal conductivity, which are usually linked.",
+    m: "Comparing devices on one property alone. A figure of merit combines several properties into one number to compare overall performance.",
+    x: "Calculate and interpret figures of merit such as ZT for thermoelectrics and coherence-to-gate time ratios for qubits, and explain the trade-offs involved.",
+    q: [["Why is high ZT hard to achieve?", "Good electrical conductors usually also conduct heat well."],
+      ["What does a qubit figure of merit measure?", "How many operations can be done before coherence is lost."]],
+  },
+  geodynamo: {
+    e: "Molten iron in Earth's outer core convects as it cools and is stirred by Earth's rotation, generating electric currents that sustain the magnetic field. The field has reversed many times, most recently about 780,000 years ago.",
+    m: "Thinking Earth's magnetism comes from a giant permanent magnet in the core. The core is far above the Curie temperature, so the field must be generated continuously.",
+    x: "Explain how convection, rotation and conductivity combine in a dynamo, and link field reversals to evidence for sea-floor spreading.",
+    q: [["Why does the geodynamo need convection?", "Moving conducting fluid generates and sustains electric currents."],
+      ["Does Mars have a dynamo?", "Not today; its core cooled and its global magnetic field disappeared billions of years ago."]],
+  },
+};
