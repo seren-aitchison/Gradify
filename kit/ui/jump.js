@@ -119,13 +119,14 @@ function foldOut(label, open = false) {
 
 /**
  * a subject site's header: its "All Gradify sites" link (under More, and in the phone menu) becomes "Other subjects",
- * the same coloured list as Gradify's own header, so moving from one subject to another is one tap from any page
+ * the same coloured list as Gradify's own header, open from the start, so moving from one subject to another is one tap
+ * once the menu is open
  */
 export function mountSwitch(box) {
   const link = box?.querySelector(':scope > a[href="/"]');
   if (!link || box.querySelector(".gj-m")) return false;
   addCss();
-  link.replaceWith(foldOut("Other subjects"));
+  link.replaceWith(foldOut("Other subjects", true));
   return true;
 }
 
@@ -173,6 +174,9 @@ const CSS = `
 .sub-more-list:has(.gj-m[open]){width:min(440px,calc(100vw - 32px));max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain}
 .sub-more-list .gj-m>summary,.sub-menu .gj-m>summary{padding:8px 12px;font-weight:600}
 .sub-more-list .gj-m-list{padding:4px 10px 10px}
+.sub-menu>.gj-m{margin-top:6px;padding-top:6px;border-top:1px solid color-mix(in srgb,var(--fg) 10%,transparent)}
+@media (max-width:640px){.sub-menu>a:not(.sub-menu-cta):not(.sub-menu-signin),.hub-bar #menu.gj-menu>a:not([class*="btn"]){font-size:15.5px;font-weight:500;letter-spacing:-.01em}
+.sub-menu>.gj-m>summary,.hub-bar #menu.gj-menu>.gj-m>summary{font-size:15.5px;font-weight:600;letter-spacing:-.01em}}
 @media (max-width:900px){.gj-btn{display:none}}
 @media (prefers-reduced-motion:reduce){.gj-panel{animation:none}.gj-btn svg,.gj-m>summary::after{transition:none}}
 @media print{.gj-panel,.gj-btn{display:none}}

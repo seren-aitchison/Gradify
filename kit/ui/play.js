@@ -50,7 +50,7 @@ export const FOLDS = [
   // [the list, how many show, how many show on a phone, which children count]
   ["#lessons ol", 8, 5], [".glance dl", 8, 3], ["main.seo dl[data-gs]:not(.glance dl)", 6, 3], [".related ul", 9, 4],
   ["ul.keys", 6, 2], ["ul.pits", 5, 2], [".faq-block", 5, 3, "details"], ["main.seo ol.steps", 8, 4],
-  ["main.seo ul.cards", 9, 5], [".co-ov-unit ol", 8, 4], ["main.seo ul.link-list", 6, 4], ["main.seo .hub-list", 8, 5],
+  ["main.seo ul.cards", 9, 4], [".co-ov-unit ol", 8, 4], ["main.seo ul.link-list", 6, 4], ["main.seo .hub-list", 8, 5],
   [".aud-links", 8, 3], [".sm-faq", 6, 3, "details"], ["ul.sm-list", 40, 6], [".faq-list", 10, 4, "details"],
   ["main table.gp-stack > tbody", 60, 5],
 ];
@@ -58,6 +58,34 @@ export const FOLDS = [
  * a course's written outline under the course app (.course-overview: every school and its lessons, for search engines
  * and for reading) on a phone: its opening and key facts show; the schools fold behind "Show every school"
  */
+/**
+ * On a phone, a run of small look-alike sections (a heading, one line under it, a short list: the qualifications on
+ * Exam boards, say) shows its first two, then "Show all N": the rest open in place, and find-in-page still reaches them.
+ */
+export function foldRuns(doc = document) {
+  if (!matchMedia("(max-width: 640px)").matches) return 0;
+  const small = (h) => h.matches("main.seo h2") && h.nextElementSibling?.matches("p.small") && h.nextElementSibling.nextElementSibling?.matches("ul, ol") &&
+    (!h.nextElementSibling.nextElementSibling.nextElementSibling || h.nextElementSibling.nextElementSibling.nextElementSibling.matches("h2"));
+  let n = 0;
+  const seen = new Set();
+  for (const h of doc.querySelectorAll("main.seo h2")) {
+    if (seen.has(h) || !small(h)) continue;
+    const run = [];
+    for (let x = h; x && small(x); x = x.nextElementSibling.nextElementSibling.nextElementSibling) { run.push(x); seen.add(x); }
+    if (run.length < 4) continue;
+    const rest = run.slice(2).flatMap((x) => [x, x.nextElementSibling, x.nextElementSibling.nextElementSibling]);
+    rest.forEach((el) => el.setAttribute("hidden", "until-found"));
+    const btn = doc.createElement("button");
+    btn.type = "button"; btn.className = "gp-more"; btn.setAttribute("aria-expanded", "false");
+    const set = (open) => { rest.forEach((el) => (open ? el.removeAttribute("hidden") : el.setAttribute("hidden", "until-found"))); btn.textContent = open ? "Show fewer" : `Show all ${run.length}`; btn.setAttribute("aria-expanded", String(open)); (open ? rest.at(-1) : run[1].nextElementSibling.nextElementSibling).after(btn); };
+    set(false);
+    btn.addEventListener("click", () => { const open = btn.getAttribute("aria-expanded") !== "true"; set(open); if (!open) run[0].scrollIntoView({ block: "nearest" }); });
+    rest.forEach((el) => el.addEventListener("beforematch", () => set(true)));
+    n++;
+  }
+  return n;
+}
+
 export function foldOverview(doc = document) {
   if (!matchMedia("(max-width: 640px)").matches) return 0;
   const ov = doc.querySelector(".course-overview"); if (!ov || ov.dataset.fold) return 0;
@@ -87,7 +115,7 @@ export function foldCards(doc = document) {
     if (run.length < 5) continue;
     const rest = run.slice(3); rest.forEach((el) => el.setAttribute("hidden", "until-found"));
     const btn = doc.createElement("button"); btn.type = "button"; btn.className = "gp-more"; btn.textContent = `Show all ${run.length}`; btn.setAttribute("aria-expanded", "false");
-    const set = (open) => { rest.forEach((el) => (open ? el.removeAttribute("hidden") : el.setAttribute("hidden", "until-found"))); btn.textContent = open ? "Show fewer" : `Show all ${run.length}`; btn.setAttribute("aria-expanded", String(open)); };
+    const set = (open) => { rest.forEach((el) => (open ? el.removeAttribute("hidden") : el.setAttribute("hidden", "until-found"))); btn.textContent = open ? "Show fewer" : `Show all ${run.length}`; btn.setAttribute("aria-expanded", String(open)); (open ? rest.at(-1) : run[1].nextElementSibling.nextElementSibling).after(btn); };
     btn.addEventListener("click", () => set(btn.getAttribute("aria-expanded") !== "true"));
     rest.forEach((el) => el.addEventListener("beforematch", () => set(true)));
     run.at(-1).after(btn); n++;
@@ -181,6 +209,7 @@ export function mountPlay(doc = document) {
   foldIntro(doc);
   foldCards(doc);
   foldOverview(doc);
+  foldRuns(doc);
   // printing shows every item of a folded list
   addEventListener("beforeprint", () => doc.querySelectorAll('[hidden="until-found"]').forEach((el) => el.removeAttribute("hidden")));
   // printing shows every card, whether or not it has scrolled into view
@@ -232,10 +261,10 @@ const CSS = `
 /* a press: the card sinks a little under your finger (the coverflow cards have their own movement) */
 :is(${PRESS}):active{transform:translateY(2px) scale(.985);transition:transform .08s}
 :root[data-theme="dark"] .gp-glow{background:radial-gradient(260px circle at var(--gx,50%) var(--gy,50%),color-mix(in srgb,var(--mk,var(--rk,var(--g-accent,#5b55ff))) 26%,transparent),transparent 70%)}
-.gp-more{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:44px;margin:10px 0 0;padding:0 16px;border-radius:12px;border:1.5px dashed color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 45%,transparent);background:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 5%,transparent);color:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 80%,var(--fg));font:700 14.5px/1 var(--sans);cursor:pointer;transition:background .15s,border-color .15s}
-.gp-more:hover{background:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 11%,transparent);border-style:solid}
-.gp-more::after{content:"";width:7px;height:7px;margin-top:-4px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
-.gp-more[aria-expanded="true"]::after{margin-top:4px;transform:rotate(-135deg)}
+.gp-more{display:flex;align-items:center;gap:7px;width:max-content;max-width:100%;min-height:36px;margin:10px 0 0;padding:0 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 24%,transparent);background:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 6%,transparent);color:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 82%,var(--fg));font:650 13.5px/1 var(--sans);letter-spacing:-.005em;cursor:pointer;transition:background .15s,border-color .15s}
+.gp-more:hover{background:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 11%,transparent);border-color:color-mix(in srgb,var(--sk,var(--g-accent,#4641ff)) 45%,transparent)}
+.gp-more::after{content:"";width:6px;height:6px;margin-top:-3px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg)}
+.gp-more[aria-expanded="true"]::after{margin-top:3px;transform:rotate(-135deg)}
 .gp-more:focus-visible{outline:3px solid var(--g-accent,#4641ff);outline-offset:2px}
 :root[data-theme="dark"] .gp-more{color:color-mix(in srgb,var(--sk,var(--g-accent,#5b55ff)) 50%,#fff)}
 @media print{.gp-more{display:none}}

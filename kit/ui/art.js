@@ -11,6 +11,7 @@
 
 // colour: the page's accent (--art-a, the site's colour) leads, with the Gradify pink, orange, amber and teal
 // (--art-p, --art-o, --art-c, --art-t; kit/styles/base.css) as clear, saturated tints under firm ink lines.
+import { subjectArt } from "./subject-art.js";
 const C = { i: "var(--art-a, #4641ff)", p: "var(--art-p, #ec3f8c)", o: "var(--art-o, #ff7a1a)", a: "var(--art-c, #f5b400)", t: "var(--art-t, #12b5a5)" };
 // a tint (flat fill), an ink line, a filled dot
 const tint = (c, o = 0.22) => `fill="${c}" fill-opacity="${Math.min(0.85, 0.3 + o * 1.2).toFixed(2)}"`;
@@ -193,6 +194,9 @@ export function subjectOf(name) {
  */
 export function heroArt(subject, { cls = "", accent = C.i } = {}) {
   const k = DRAW[subject] ? subject : subjectOf(subject);
+  // a subject gets its full illustration (kit/ui/subject-art.js): opaque, shaded and drawn as a textbook would
+  const full = subjectArt(k);
+  if (full) return `<svg class="g-art g-hero-art g-sart${cls ? ` ${cls}` : ""}" viewBox="0 0 240 200" aria-hidden="true" focusable="false">${full}</svg>`;
   const sat = (name, x, y, sc) => `<g transform="translate(${x} ${y}) scale(${sc})">${DRAW[name].replace(ground, "")}</g>`;
   const sats = { cards: ["cards", "lesson"], lesson: ["cards", "target"] }[k] || ["cards", "lesson"];
   return `<svg class="g-art g-hero-art${cls ? ` ${cls}` : ""}" viewBox="0 0 240 200" aria-hidden="true" focusable="false">

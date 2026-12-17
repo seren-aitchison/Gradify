@@ -1118,3 +1118,23 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   :root:not(#gl) .hub-foot nav a { flex: none; min-height: 36px; margin: 0; padding: 0 12px; border-radius: 12px; background: color-mix(in srgb, var(--fg) 5%, transparent); color: var(--fg); font-size: 14px; white-space: nowrap; }
   :root:not(#gl) .hub-foot-base { margin: 10px 16px 0; padding-top: 10px; gap: 4px 12px; font-size: 12px; }
 }
+
+/* subject illustrations (kit/ui/subject-art.js): full colour, so none of the line-art tints apply. On a dark page a hair of
+   light round the outline keeps the darker objects (a cap, a laptop, a chart) from sinking into the background. */
+:root[data-theme="dark"] .g-sart { filter: drop-shadow(0 0 .7px rgba(255, 255, 255, .55)); }
+.g-sart { animation: g-sart-in .5s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes g-sart-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .g-sart { animation: none; } }
+/* on a subject site's course banner the full illustration fits the banner's height, with room above and below */
+.sub-course .sc-art.g-sart { height: calc(100% - 28px); max-height: 240px; width: auto; aspect-ratio: 240 / 200; z-index: 2; }
+@media (max-width: 760px) { .sub-course .sc-art.g-sart { height: 150px; } }
+/* a narrow banner (several courses side by side): the drawing sits small in the top corner, clear of the words */
+.sub-course:has(> .sc-art.g-sart) { container-type: inline-size; }
+@media (min-width: 761px) { @container (max-width: 620px) { .sub-course .sc-art.g-sart { top: 14px; right: 14px; transform: none; height: 84px; max-height: none; } } }
+
+/* pricing on a phone: Pro's and Ultra's feature names only (the comparison tables below set out every limit); Free keeps
+   its notes, since they say what Free does and doesn't do */
+@media (max-width: 560px) {
+  :root:not(#gl) .plan:is(.plus, .later) li > span > small { display: none; }
+  :root:not(#gl) .plan:is(.plus, .later) li { padding-block: 1px; }
+}

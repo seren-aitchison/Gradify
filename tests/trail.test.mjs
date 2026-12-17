@@ -141,3 +141,24 @@ test("phones: the menu opens on its subject list, and topic pages drop repeats a
   const play = readFileSync(new URL("../kit/ui/play.js", import.meta.url), "utf8");
   assert.match(play, /overflowX === "auto"\) continue;/);
 });
+
+test("subject illustrations: every subject drawing is full colour, with ids unique to each copy", async () => {
+  const { subjectArt, SUBJECT_ART } = await import("../kit/ui/subject-art.js");
+  const { heroArt, subjectOf } = await import("../kit/ui/art.js");
+  assert.ok(SUBJECT_ART.length >= 20);
+  for (const k of SUBJECT_ART) {
+    const a = subjectArt(k), b = subjectArt(k);
+    assert.ok(a.length > 400, k);
+    const ids = (x) => [...x.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
+    for (const id of ids(a)) { assert.ok(!ids(b).includes(id), `${k}: ${id} repeats`); assert.ok(a.includes(`url(#${id})`), `${k}: ${id} unused`); }
+    for (const m of a.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids(a).includes(m[1]), `${k}: ${m[1]} missing`);
+  }
+  assert.match(heroArt("MedGradify Medicine"), /class="g-art g-hero-art g-sart"/);
+  assert.equal(subjectOf("MedGradify Medicine"), "medicine");
+  assert.doesNotMatch(heroArt("streak"), /g-sart/);
+});
+
+test("subject sites open Other subjects; runs of small sections fold on a phone", async () => {
+  assert.match(readFileSync(new URL("../kit/ui/jump.js", import.meta.url), "utf8"), /foldOut\("Other subjects", true\)/);
+  assert.equal(typeof (await import("../kit/ui/play.js")).foldRuns, "function");
+});
