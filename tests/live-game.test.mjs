@@ -229,3 +229,20 @@ test("the join link has a QR code that is the same link; sounds are data, mutabl
   assert.equal(cue("nope"), false); assert.equal(cue("correct"), false, "no audio in this environment: quiet, no error");
   setMuted(true); assert.equal(isMuted(), true); assert.equal(cue("correct"), false); setMuted(false); assert.equal(isMuted(), false);
 });
+
+test("confetti: brand colours only, a burst is made of many pieces, quiet without a screen or when motion is reduced", async () => {
+  const { PALETTE, pieces, confetti } = await import("../kit/live/confetti.js");
+  const ps = pieces(50, Math.random); assert.equal(ps.length, 50);
+  assert.ok(ps.every((p) => PALETTE.includes(p.c) && p.vy < 0), "all brand colours, all thrown upwards");
+  assert.ok(new Set(ps.map((p) => p.c)).size >= 4, "a mix");
+  const keep = globalThis.document; globalThis.document = undefined; assert.equal(confetti(), false); globalThis.document = keep;
+  const { JSDOM } = await import("jsdom"); const dom = new JSDOM("<body></body>");
+  globalThis.document = dom.window.document; globalThis.matchMedia = () => ({ matches: true });
+  assert.equal(confetti(), false, "reduced motion"); delete globalThis.matchMedia; globalThis.document = keep;
+});
+
+test("the game-over screen shows a podium, the correct screen is rich, and every brand colour is in the palette", async () => {
+  const src = (await import("node:fs")).readFileSync(new URL("../kit/app/live-views.js", import.meta.url), "utf8");
+  assert.match(src, /podium\(top\)/); assert.match(src, /confetti\(/);
+  const { PALETTE } = await import("../kit/live/confetti.js"); for (const c of ["#4641ff", "#ec3f8c", "#ff7a1a", "#12b5a5"]) assert.ok(PALETTE.includes(c), c);
+});
