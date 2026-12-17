@@ -11,6 +11,7 @@
 // account and a community profile (a display name, and confirming you're 13 or over). Safety rules are enforced by
 // the database: no links, email addresses or phone numbers in chats or requests, at most 8 messages a minute, and a
 // message reported by three people is hidden for everyone. Blocking someone hides them on this device.
+import { communityOpen, pausedPanel } from "./community-switch.js";
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive, askText } from "../ui/overlay.js";
@@ -62,6 +63,7 @@ export async function renderCommunity(ctx, arg) {
   const body = view.querySelector(".cm-body");
   if (tab === "internships") return internships(body, ctx);
   if (!db) { body.innerHTML = `<article class="panel glass"><h3>Sign in to join the community</h3><p class="sub">Chats, groups, tutors and mentors need a free Gradify account, so everyone is a real learner. Internships work without one.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a></article>`; return; }
+  if (!(await communityOpen(db))) { body.innerHTML = pausedPanel(); return; }   // the owners' switch (kit/app/community-switch.js)
   const { data: me, error } = await db.from("community_profiles").select("*").maybeSingle();
   if (error && /community_profiles|schema cache|42P01/.test(`${error.code} ${error.message}`)) { body.innerHTML = `<article class="panel glass"><h3>Community is being switched on</h3><p class="sub">Try again in a few minutes.</p></article>`; return; }
   if (!me || arg === "profile") return profileForm(body, ctx, db, me, tab);
