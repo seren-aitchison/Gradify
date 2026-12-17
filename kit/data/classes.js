@@ -15,7 +15,10 @@ export const teacher = (store) => ({
   update: (id, name, announcement, locked) => rpc(store, "class_update", { p_class: id, p_name: name, p_announcement: announcement || "", p_locked: !!locked }),
   setGroup: (student, group) => rpc(store, "class_set_group", { p_student: student, p_group: group || "" }),
   taskOptions: (task, group, mode) => rpc(store, "class_task_options", { p_task: task, p_group: group || "", p_mode: mode === "quiz" ? "quiz" : "cards" }),
-  comment: (task, student, text) => rpc(store, "class_feedback_set", { p_task: task, p_student: student, p_comment: text || "" }),
+  feedback: (task, student, text, mark) => rpc(store, "class_feedback_v2", { p_task: task, p_student: student, p_comment: text || "", p_mark: mark || "" }),
+  assignLink: (id, title, url, due, note) => rpc(store, "class_assign_link", { p_class: id, p_title: title, p_url: url, p_due: due || null, p_note: note || "" }),
+  only: (task, student) => rpc(store, "class_task_only", { p_task: task, p_student: student || null }),
+  extend: (task, student, due) => rpc(store, "class_extend", { p_task: task, p_student: student, p_due: due || null }),
   report: (student) => rpc(store, "class_student_report", { p_student: student }),
   newCode: (id) => rpc(store, "class_new_code", { p_class: id }),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
@@ -41,7 +44,7 @@ export function dashboardCsv(d) {
   return [["Student", "Group", ...(d.tasks || []).map((t) => t.title)], ...rows].map((r) => r.map(q).join(",")).join("\r\n");
 }
 /** does this student get this task? (a task for one group is only for that group) */
-export const sees = (s, t) => !t.group || t.group === s.group;
+export const sees = (s, t) => (t.only ? t.only === s.id : !t.group || t.group === s.group);
 /** how many of a class have done each task, and the average score of those who have */
 export function taskStats(d) {
   return (d.tasks || []).map((t) => { const rs = (d.results || []).filter((r) => r.task === t.id); return { id: t.id, done: rs.length, of: (d.students || []).filter((s) => sees(s, t)).length, avg: rs.length ? Math.round((rs.reduce((a, r) => a + r.score / r.total, 0) / rs.length) * 100) : null }; });
@@ -55,9 +58,9 @@ export function taskState(t, today = new Date().toISOString().slice(0, 10)) {
 }
 /** students to look at first: nobody has done anything yet, or they've not done a task past its date, or averaged under half */
 export function needsAttention(d, today = new Date().toISOString().slice(0, 10)) {
-  const by = new Map((d.results || []).map((r) => [`${r.task}|${r.student}`, r]));
+  const by = new Map((d.results || []).map((r) => [`${r.task}|${r.student}`, r])), ext = new Map((d.extensions || []).map((e) => [`${e.task}|${e.student}`, e.due]));
   return (d.students || []).map((s) => {
-    const mine = (d.tasks || []).filter((t) => sees(s, t)).map((t) => ({ t, r: by.get(`${t.id}|${s.id}`) })), done = mine.filter((x) => x.r), late = mine.filter((x) => !x.r && x.t.due && x.t.due < today);
+    const mine = (d.tasks || []).filter((t) => sees(s, t)).map((t) => ({ t, r: by.get(`${t.id}|${s.id}`) })), done = mine.filter((x) => x.r), late = mine.filter((x) => { const due = ext.get(`${x.t.id}|${s.id}`) || x.t.due; return !x.r && due && due < today; });
     const avg = done.length ? done.reduce((a, x) => a + x.r.score / x.r.total, 0) / done.length : null;
     const why = late.length ? `${late.length} task${late.length === 1 ? "" : "s"} overdue` : avg != null && avg < 0.5 ? `averaging ${Math.round(avg * 100)}%` : "";
     return why ? { id: s.id, nick: s.nick, why } : null;

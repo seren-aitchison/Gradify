@@ -1,7 +1,7 @@
 // Teacher classes on the client: the teacher's CSV, per-task stats, and the screens escaping everything a student can type.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { dashboardCsv, taskStats, shuffle, teacher, student, taskState, needsAttention } from "../kit/data/classes.js";
+import { dashboardCsv, taskStats, shuffle, teacher, student, taskState, needsAttention, sees } from "../kit/data/classes.js";
 
 const d = { students: [{ id: "s1", nick: "Ada" }, { id: "s2", nick: "=HYPERLINK(\"x\")" }, { id: "s3", nick: "Bo, Jr" }], tasks: [{ id: "t1", title: "Cells" }, { id: "t2", title: "DNA" }],
   results: [{ task: "t1", student: "s1", score: 4, total: 5 }, { task: "t1", student: "s3", score: 2, total: 5 }, { task: "t2", student: "s1", score: 5, total: 5 }] };
@@ -53,4 +53,10 @@ test("a task for one group is only counted for that group", () => {
   const g = { students: [{ id: "a", nick: "A", group: "Set 2" }, { id: "b", nick: "B" }], tasks: [{ id: "t", group: "Set 2", due: "2020-01-01" }], results: [] };
   assert.deepEqual(taskStats(g), [{ id: "t", done: 0, of: 1, avg: null }]);
   assert.deepEqual(needsAttention(g, "2027-01-10").map((x) => x.nick), ["A"], "B was never set it, so is not overdue");
+});
+
+test("one-student tasks and extensions are respected when finding who needs a word", () => {
+  const g = { students: [{ id: "a", nick: "A" }, { id: "b", nick: "B" }], tasks: [{ id: "t", only: "a", due: "2020-01-01" }, { id: "u", due: "2020-01-01" }], results: [], extensions: [{ task: "u", student: "b", due: "2099-01-01" }] };
+  assert.equal(sees(g.students[0], g.tasks[0]), true); assert.equal(sees(g.students[1], g.tasks[0]), false);
+  assert.deepEqual(needsAttention(g, "2027-01-10"), [{ id: "a", nick: "A", why: "2 tasks overdue" }], "B has more time on u and was never set t");
 });

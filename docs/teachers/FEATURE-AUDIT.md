@@ -27,9 +27,9 @@
 | Note/instructions on a task, editable after setting | ✅ | P0 |
 | Set a quiz (multiple choice from a set) as a task | 🟡 (mock exam, lesson, unit, past paper still missing) | P0 |
 | Set a live game as homework (self-paced mode of the live quiz) | ❌ | P1 |
-| Assign to the whole class or a group | 🟡 (not one student) | P0 |
+| Assign to the whole class, a group or one student | ✅ | P0 |
 | Schedule a task to open later; repeat weekly | ❌ | P1 |
-| Attach links, files, a video; "read this first" | ❌ | P1 |
+| Set a link (lesson, past paper, video) as a task | ✅ (file upload not yet) | P1 |
 | Question bank: tag questions by topic and exam-board spec point; build a quiz from the bank | ❌ | P0 |
 | AI: make a task from a topic, a spec point or an uploaded page; AI-generated variants for differentiation | 🟡 (AI study tools exist, not wired to tasks) | P1 |
 | Templates and a shared library of teacher-made sets (school-wide) | ❌ | P1 |
@@ -43,11 +43,11 @@
 | Hardest cards per task, who needs a word, overdue/due-soon | ✅ | P0 |
 | Per-student page: every task, score, cards missed, group | 🟡 (trend and time spent not yet) | P0 |
 | Per-question analysis across the class and wrong-answer breakdown | 🟡 (cards only) | P0 |
-| Teacher comment per student per task, shown to the student | 🟡 (no mark/grade yet) | P0 |
+| Teacher comment and mark per student per task, shown to the student | ✅ | P0 |
 | Extended-answer marking with AI assist and teacher override (mark scheme aware) | ❌ | P1 |
 | Predicted-grade view from mock exams and boundaries | 🟡 (student-side grades exist) | P1 |
 | Gradebook export to Google Sheets / Excel / MIS | 🟡 (CSV only) | P0 |
-| Late submissions flagged; "excused"; extensions per student | ❌ | P1 |
+| Late work flagged; extensions per student | ✅ ("excused" not yet) | P1 |
 | Cheating / integrity signals (very fast finish, copy-paste) | ❌ | P2 |
 
 ## 4. Live teaching

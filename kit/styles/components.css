@@ -1743,3 +1743,5 @@ html[data-native] { padding-top: env(safe-area-inset-top); }
 .cl-comment { display: block; margin: 2px 0 4px; padding: 6px 10px; border-radius: 10px; background: color-mix(in oklab, var(--accent) 10%, var(--panel)); }
 .cl-opts { display: grid; gap: 10px; margin: 14px 0; } .cl-opt { justify-content: center; text-align: center; white-space: normal; } .cl-opt.right { border-color: #12b5a5; background: color-mix(in oklab, #12b5a5 18%, var(--panel)); } .cl-opt.wrong { border-color: #e52153; background: color-mix(in oklab, #e52153 14%, var(--panel)); }
 .cl-chip { width: fit-content; justify-self: start; align-self: start; }
+.cl-mark { padding: 0 8px; border-radius: 8px; background: var(--accent); color: #fff; }
+.cl-mark { padding: 0 8px; border-radius: 8px; background: var(--accent); color: #fff; }

@@ -140,3 +140,37 @@ test("groups, quiz tasks, comments and the one-student report", async () => {
   assert.equal((await one(anon(`select public.class_mine('${a.token}')`))).tasks.find((t) => t.id === all.id).comment, null, "an empty comment removes it");
   await d.close();
 });
+
+test("one-student tasks, extensions, marks, and link tasks", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('Hist')`));
+  const t = await one(as(TEA, `select public.class_assign('${made.id}', 'Cards', '${cards(4)}'::jsonb, '2020-01-01')`));
+  const a = await one(anon(`select public.class_join('${made.code}', 'Ada')`)), b = await one(anon(`select public.class_join('${made.code}', 'Bo')`));
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`)), ada = dash.students.find((s) => s.nick === "Ada"), bo = dash.students.find((s) => s.nick === "Bo");
+  const titles = async (tok) => (await one(anon(`select public.class_mine('${tok}')`))).tasks.map((x) => x.title).sort();
+  // only one student
+  assert.equal((await one(as(TEA, `select public.class_task_only('${t.id}', '${ada.id}')`))).ok, true);
+  assert.deepEqual(await titles(a.token), ["Cards"]); assert.deepEqual(await titles(b.token), []);
+  assert.equal((await one(as(OTH, `select public.class_task_only('${t.id}', null)`))).reason, "not yours");
+  await one(as(TEA, `select public.class_task_only('${t.id}', null)`)); assert.deepEqual(await titles(b.token), ["Cards"]);
+  // extension changes the student's own date only
+  assert.equal((await one(as(TEA, `select public.class_extend('${t.id}', '${ada.id}', '2030-05-05')`))).ok, true);
+  const due = async (tok) => (await one(anon(`select public.class_mine('${tok}')`))).tasks[0].due;
+  assert.equal(await due(a.token), "2030-05-05"); assert.equal(await due(b.token), "2020-01-01");
+  assert.equal((await one(as(OTH, `select public.class_extend('${t.id}', '${ada.id}', null)`))).reason, "not yours");
+  assert.equal((await one(as(TEA, `select public.class_dashboard('${made.id}')`))).extensions.length, 1);
+  await one(as(TEA, `select public.class_extend('${t.id}', '${ada.id}', null)`)); assert.equal(await due(a.token), "2020-01-01");
+  // a mark, with or without a comment
+  assert.equal((await one(as(TEA, `select public.class_feedback_v2('${t.id}', '${ada.id}', '', '7/10')`))).ok, true);
+  const got = (await one(anon(`select public.class_mine('${a.token}')`))).tasks[0]; assert.equal(got.mark, "7/10"); assert.equal(got.comment, null);
+  await one(as(TEA, `select public.class_feedback_v2('${t.id}', '${ada.id}', '', '')`)); assert.equal((await one(anon(`select public.class_mine('${a.token}')`))).tasks[0].mark, null);
+  // link tasks
+  assert.equal((await one(as(TEA, `select public.class_assign_link('${made.id}', 'Read this', 'javascript:alert(1)', null, '')`))).reason, "url");
+  assert.equal((await one(as(TEA, `select public.class_assign_link('${made.id}', 'Read this', 'http://example.com/x', null, '')`))).reason, "url", "https only");
+  const l = await one(as(TEA, `select public.class_assign_link('${made.id}', 'Past paper', 'https://example.com/paper.pdf', null, 'Do Q1-3')`)); assert.equal(l.ok, true);
+  const mine = (await one(anon(`select public.class_mine('${b.token}')`))).tasks.find((x) => x.id === l.id); assert.equal(mine.mode, "link"); assert.equal(mine.url, "https://example.com/paper.pdf"); assert.equal(mine.note, "Do Q1-3");
+  const sub = (tok, task, s, tt) => one(anon(`select public.class_submit_v2('${tok}', '${task}', ${s}, ${tt}, '{}'::integer[])`));
+  assert.equal((await sub(b.token, l.id, 0, 1)).reason, "score"); assert.equal((await sub(b.token, l.id, 1, 3)).reason, "score"); assert.equal((await sub(b.token, l.id, 1, 1)).ok, true);
+  assert.equal((await one(as(TEA, `select public.class_task_options('${l.id}', null, 'quiz')`))).reason, "not yours", "a link task can't be turned into a quiz");
+  await d.close();
+});

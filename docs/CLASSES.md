@@ -35,3 +35,5 @@ Each submit records which cards the student marked "Not yet" (`class_submit_v2`,
 - A task is **cards** (flip and self-mark) or **quiz** (multiple choice made from the cards, marked by Gradify; scored out of however many questions the set can make, up to 50).
 - Click a student's name for their page: every task, score, the cards they missed, and a comment box per task. Comments show on the student's task list.
 - Teacher tools: message to the class, lock joining, new join code, edit a task's title/note/due date. Names are checked (`kit/core/names.js`) when a student joins.
+- Link tasks (an https page: a past paper, a lesson, a video): the student opens it and taps "I've done it".
+- A task can be set for one student; a teacher can give one student more time (their own due date); a mark (e.g. 7/10) can go with a comment.
