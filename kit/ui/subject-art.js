@@ -1,7 +1,7 @@
 // Subject illustrations: the big drawing for a subject's hero (a subject site's course card, a course home, a lesson
 // header). Drawn as an adult textbook would: an anatomical heart for medicine, a brain with its lobes, a DNA helix with its
-// base pairs, a flask and a molecule, gears, a globe. Opaque fills with a little shading, firm dark outlines and strong
-// colour, so each one reads at a glance in light and dark and on a coloured card. Decorative: the words beside them carry
+// base pairs, a flask and a molecule, gears, a globe. Opaque fills shaded like an emoji (edges in each part's own deeper
+// colour, never black) and strong colour, so each one reads at a glance in light and dark and on a coloured card. Decorative: the words beside them carry
 // the meaning (aria-hidden on the <svg>, set by heroArt in kit/ui/art.js).
 //
 //   import { subjectArt, SUBJECT_ART } from "kit/ui/subject-art.js";
@@ -10,12 +10,17 @@
 // Docs: docs/DESIGN-SYSTEM.md, "Subject illustrations".
 
 let seq = 0;
-const K = 'stroke="#1b1726" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"';
-const KT = 'stroke="#1b1726" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"';
+const K = 'stroke="#1b1726" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"';
+const KT = 'stroke="#1b1726" stroke-width=".85" stroke-linejoin="round" stroke-linecap="round"';
 const r1 = (n) => Math.round(n * 10) / 10;
-const lin = (id, a, b, x2 = 0, y2 = 1) => `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
-const rad = (id, a, b) => `<radialGradient id="${id}" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient>`;
-const shadow = (rx = 76) => `<ellipse cx="120" cy="178" rx="${rx}" ry="6" fill="#000" fill-opacity=".16"/>`;
+// colour helpers: an edge is the part's own darkest colour taken deeper, as an emoji draws it, never a black line
+const hex = (c) => { const h = c.replace("#", ""), f = h.length === 3 ? [...h].map((x) => x + x).join("") : h; return [0, 2, 4].map((i) => parseInt(f.slice(i, i + 2), 16)); };
+const mix = (c, d, t) => "#" + hex(c).map((v, i) => Math.round(v + (hex(d)[i] - v) * t).toString(16).padStart(2, "0")).join("");
+const EDGE = new Map();
+// three stops: the lit colour, the body colour, and a deeper turn at the far edge, so a part looks rounded, not banded
+const lin = (id, a, b, x2 = 0, y2 = 1) => (EDGE.set(id, mix(b, "#0d0a14", 0.34)), `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${mix(a, "#fff", 0.12)}"/><stop offset=".5" stop-color="${mix(a, b, 0.55)}"/><stop offset="1" stop-color="${mix(b, "#0d0a14", 0.12)}"/></linearGradient>`);
+const rad = (id, a, b) => (EDGE.set(id, mix(b, "#0d0a14", 0.34)), `<radialGradient id="${id}" cx=".35" cy=".3" r=".8" fx=".3" fy=".24"><stop offset="0" stop-color="${mix(a, "#fff", 0.18)}"/><stop offset=".55" stop-color="${mix(a, b, 0.6)}"/><stop offset="1" stop-color="${mix(b, "#0d0a14", 0.14)}"/></radialGradient>`);
+const shadow = (rx = 76) => `<ellipse cx="120" cy="179" rx="${rx}" ry="7" fill="#000" fill-opacity=".08"/><ellipse cx="120" cy="178" rx="${Math.round(rx * 0.72)}" ry="4" fill="#000" fill-opacity=".14"/>`;
 const ball = (u, x, y, r, g) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#${u}${g})" ${KT}/>`;
 
 function gear(cx, cy, r, n, depth, rot = 0) {
@@ -49,9 +54,9 @@ function helix() {
     const t = tOf(y), xa = cx + A * Math.sin(t + PH[0]), xb = cx + A * Math.sin(t + PH[1]);
     if (Math.abs(xa - xb) < 12) continue;
     const m = r1((xa + xb) / 2), [p, q] = pairs[i++ % 4], Y = r1(y);
-    rungs += `<path d="M${r1(xa)} ${Y}H${r1(xb)}" stroke="#1b1726" stroke-width="6" stroke-linecap="round"/><path d="M${r1(xa)} ${Y}H${m}" stroke="${p}" stroke-width="3.6" stroke-linecap="round"/><path d="M${m} ${Y}H${r1(xb)}" stroke="${q}" stroke-width="3.6" stroke-linecap="round"/><path d="M${r1(xa)} ${r1(y - 0.8)}H${r1(xb)}" stroke="#fff" stroke-opacity=".35" stroke-width="1" stroke-linecap="round"/><circle cx="${m}" cy="${Y}" r="1.3" fill="#1b1726"/>`;
+    rungs += `<path d="M${r1(xa)} ${Y}H${r1(xb)}" stroke="#2a2340" stroke-width="5.4" stroke-linecap="round"/><path d="M${r1(xa)} ${Y}H${m}" stroke="${p}" stroke-width="3.6" stroke-linecap="round"/><path d="M${m} ${Y}H${r1(xb)}" stroke="${q}" stroke-width="3.6" stroke-linecap="round"/><path d="M${r1(xa)} ${r1(y - 0.8)}H${r1(xb)}" stroke="#fff" stroke-opacity=".35" stroke-width="1" stroke-linecap="round"/><circle cx="${m}" cy="${Y}" r="1.3" fill="#1b1726"/>`;
   }
-  const strand = ([pts, c, d], isFront) => `<path d="M${pts.join("L")}" fill="none" stroke="#1b1726" stroke-width="${isFront ? 12 : 10}" stroke-linecap="round" stroke-linejoin="round"/>` +
+  const strand = ([pts, c, d], isFront) => `<path d="M${pts.join("L")}" fill="none" stroke="${mix(d, "#0d0a14", 0.4)}" stroke-width="${isFront ? 11.4 : 9.6}" stroke-linecap="round" stroke-linejoin="round"/>` +
     `<path d="M${pts.join("L")}" fill="none" stroke="${isFront ? c : d}" stroke-width="${isFront ? 8.6 : 6.6}" stroke-linecap="round" stroke-linejoin="round"/>` +
     (isFront ? `<path d="M${pts.join("L")}" fill="none" stroke="#000" stroke-opacity=".22" stroke-width="3" stroke-linecap="round" transform="translate(1.8 .8)"/><path d="M${pts.join("L")}" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round" transform="translate(-1.8 -.8)"/>` : "");
   return `${shadow(56)}<g transform="rotate(-14 120 95)">${back.map((s) => strand(s, false)).join("")}${rungs}${front.map((s) => strand(s, true)).join("")}</g>`;
@@ -327,17 +332,27 @@ export const SUBJECT_ART = Object.keys(DRAW);
 
 // the finish: every outlined shape gets soft volume (a shade that deepens towards its far edge) and a gloss on its upper
 // half, under its outline, the way a glossy emoji is lit; the outline is drawn last so it stays crisp
-const FINISH = /<(path|rect|circle|ellipse)\b([^>]*?) fill="([^"]+)"([^>]*?) (stroke="#1b1726" stroke-width="1\.[26]" stroke-linejoin="round" stroke-linecap="round")([^>]*)\/>/g;
+const FINISH = /<(path|rect|circle|ellipse)\b([^>]*?) fill="([^"]+)"([^>]*?) (stroke="#1b1726" stroke-width="(?:1\.15|\.85)" stroke-linejoin="round" stroke-linecap="round")([^>]*)\/>/g;
+// the edge for a fill: a gradient's own deep colour, a flat colour taken deeper, or a soft dark line where there is no fill
+const edgeOf = (fill) => { const g = /^url\(#([^)]+)\)$/.exec(fill); if (g) return EDGE.get(g[1]); return /^#[0-9a-f]{3,6}$/i.test(fill) ? mix(fill, "#0d0a14", 0.45) : null; };
 function finish(svg, u) {
-  return svg.replace(FINISH, (m, tag, a, fill, b, stroke, c) => fill === "none" ? m :
-    `<${tag}${a} fill="${fill}"${b}${c}/><${tag}${a} fill="url(#${u}V)"${b}${c}/><${tag}${a} fill="url(#${u}G)"${b}${c}/><${tag}${a} fill="none"${b} ${stroke}${c}/>`);
+  const out = svg.replace(FINISH, (m, tag, a, fill, b, stroke, c) => {
+    const e = edgeOf(fill), line = e ? stroke.replace('"#1b1726"', `"${e}"`) : stroke;
+    return fill === "none" ? m : `<${tag}${a} fill="${fill}"${b}${c}/><${tag}${a} fill="url(#${u}V)"${b}${c}/><${tag}${a} fill="url(#${u}G)"${b}${c}/><${tag}${a} fill="url(#${u}R)"${b}${c}/><${tag}${a} fill="none"${b} ${line}${c}/>`;
+  });
+  // what is left of the ink (detail lines, unfilled strokes) becomes a soft shade rather than a hard black line
+  return out.replace(/stroke="#1b1726"(?! stroke-opacity)/g, 'stroke="#241c33" stroke-opacity=".62"');
 }
-const LIGHT = (u) => `<defs><radialGradient id="${u}V" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#000" stop-opacity=".02"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient><linearGradient id="${u}G" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>`;
+const LIGHT = (u) => `<defs><radialGradient id="${u}V" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#000" stop-opacity=".02"/><stop offset=".82" stop-color="#000" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".34"/></radialGradient><linearGradient id="${u}G" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".16" stop-color="#fff" stop-opacity=".22"/><stop offset=".44" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="${u}R" x1="0" y1="0" x2=".3" y2="1"><stop offset=".78" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".16"/></linearGradient></defs>`;
+
+// a lighting pass over the whole drawing, as a renderer would: each part's tone is read as height, lit from the top left
+// so every crease and rounded edge catches a specular highlight, then a faint grain gives surfaces a material texture
+const RENDER = (u) => `<defs><filter id="${u}F" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" type="luminanceToAlpha" result="h"/><feGaussianBlur in="h" stdDeviation="1.4" result="hb"/><feSpecularLighting in="hb" surfaceScale="3.2" specularConstant=".85" specularExponent="24" lighting-color="#fff" result="sp"><feDistantLight azimuth="235" elevation="52"/></feSpecularLighting><feComposite in="sp" in2="SourceAlpha" operator="in" result="sa"/><feComponentTransfer in="sa" result="hi"><feFuncA type="linear" slope=".5"/></feComponentTransfer><feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="1" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.16 0 0 0 .1" result="g"/><feComposite in="g" in2="SourceAlpha" operator="in" result="gr"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gr"/><feMergeNode in="hi"/></feMerge></filter></defs>`;
 
 /** The inside of a 240 × 200 subject illustration (with its own <defs>), or "" when the subject has none. */
 export function subjectArt(name) {
   const f = DRAW[name];
   if (!f) return "";
   const u = `sa${++seq}-`;
-  return LIGHT(u) + finish(f(u), u);
+  return LIGHT(u) + RENDER(u) + `<g filter="url(#${u}F)">${finish(f(u), u)}</g>`;
 }
