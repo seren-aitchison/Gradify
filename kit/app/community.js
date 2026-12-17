@@ -141,14 +141,15 @@ async function chats(C) {
 }
 
 // the shared week: one total for the group or your circle, and your part of it. Never a ranked list, never anyone
-// else's number (the server still returns rows; only the sum and your own row are shown).
+// else's number (the server returns only your own row and one unnamed row for everyone else).
 async function board(el, C, scope, empty) {
   const { data, error } = await C.db.rpc("leaderboard", { p_scope: scope });
   if (error) { el.innerHTML = `<p class="sub">${esc(error.message)}</p>`; return; }
   const rows = data || [], total = rows.reduce((a, r) => a + (Number(r.xp_week) || 0), 0), mine = Number(rows.find((r) => r.me)?.xp_week) || 0;
-  if (!total || rows.length < 2) { el.innerHTML = `<p class="sub">${esc(empty)}</p>`; return; }
+  // the server returns two rows at most: yours, and everyone else's added together (no names)
+  if (!total || !rows.some((r) => !r.me)) { el.innerHTML = `<p class="sub">${esc(empty)}</p>`; return; }
   const share = Math.round((mine / total) * 100);
-  el.innerHTML = `<div class="cm-shared"><b>${total.toLocaleString("en-GB")} XP</b><span class="sub">together this week, across ${rows.length} people</span>
+  el.innerHTML = `<div class="cm-shared"><b>${total.toLocaleString("en-GB")} XP</b><span class="sub">together this week</span>
     <div class="cm-sharebar" role="img" aria-label="Your part: ${mine.toLocaleString("en-GB")} XP"><i style="width:${share}%"></i></div>
     <span class="sub">${mine ? `You added ${mine.toLocaleString("en-GB")}. Every bit of it counts.` : "Anything you do this week adds to it."}</span></div>`;
 }

@@ -79,3 +79,17 @@ test("the app asks the switch once in a while, and stays open when it can't tell
   assert.equal(await (await fresh()).communityOpen({ rpc: async () => { throw new Error("offline"); } }), true, "offline: open");
   assert.match((await fresh()).pausedPanel(), /Community is paused/);
 });
+
+test("the shared week never names anyone else: a school's learners can't be listed by typing its name", async () => {
+  const x = await db();
+  const C = "00000000-0000-4000-8000-00000000000c";
+  await x.owner(`insert into auth.users (id, email) values ('${C}', 'c@x');
+    update public.community_profiles set school = 'Northmoor Academy' where user_id in ('${A}', '${B}');
+    insert into public.community_profiles (user_id, display_name, over_13, school) values ('${C}', 'Stranger', true, 'northmoor academy');
+    insert into public.activity (user_id, site, kind, xp) values ('${A}', 'SciGradify', 'lesson', 20), ('${B}', 'SciGradify', 'lesson', 30), ('${C}', 'SciGradify', 'lesson', 5);`);
+  const rows = await x.as(C, "select * from public.leaderboard('school')");
+  assert.equal(rows.length, 2);
+  assert.deepEqual(rows.map((r) => r.display_name), ["Stranger", null], "only the caller's own name");
+  assert.equal(Number(rows.find((r) => !r.me).xp_week), 50, "everyone else, added together");
+  await x.close();
+});
