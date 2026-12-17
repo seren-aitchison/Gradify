@@ -1256,6 +1256,75 @@ SUM: Isotopes share an atomic number but differ in mass number; ions differ from
 SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, Topic 1 "Key concepts in chemistry" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-chemistry-spec.pdf
 SRC: OpenStax, Chemistry 2e, section 2.3 "Atomic Structure and Symbolism" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism
 
+## Radiation damage and uses of radioisotopes
+TIER: AI-checked
+S: Radioactive isotopes give out radiation that can kill cells, which makes them dangerous, yet the same property makes them useful. Doctors use them to see inside the body and to destroy tumours, archaeologists use them to date ancient remains, and industry uses them to check thicknesses and find leaks. This lesson explains how ionising radiation damages living cells and how choosing the right isotope, by its type of radiation and its half-life, makes it safe and useful.
+LV: A level · AS and A level
+O: Explain how ionising radiation damages living cells and how exposure is reduced
+O: Describe uses of radioisotopes in medicine, radio-dating, industry and analysis, and use half-life in calculations
+REQ: eduqas-a-level-chemistry:c1.2.8 @1,2
+H: How radiation harms living cells @1
+HOOK: In the 1920s, workers painted watch dials with glowing radium paint and licked their brushes to keep a fine point. Years later many became seriously ill. Before you read on, think: why would radiation from inside the body be so much more harmful than from outside it?
+P: A level only: Alpha (α), beta (β) and gamma (γ) radiation are **ionising**: as they pass through matter they knock electrons out of atoms and molecules, forming ions and highly reactive **free radicals**. In a cell, these can break bonds in DNA directly, or the radicals formed from water can attack it.
+- **Cell death**: heavy damage kills cells; large doses cause radiation sickness.
+- **Mutations**: damaged DNA that is wrongly repaired can lead to cancer, sometimes years later.
+- **Dividing cells**: cells that divide often, such as in bone marrow, the gut and a fetus, are the most sensitive.
+P: The danger depends on the radiation type and where the source is. Alpha particles are the most ionising but are stopped by paper or the dead outer layer of skin, so they are most harmful inside the body, if swallowed or breathed in. Beta particles pass a few millimetres into tissue, and gamma rays pass through the body. Exposure is cut by keeping time short, distance large and using shielding such as lead or concrete.
+X: A worker receives a dose rate of 40 μSv per hour at 1 m from a gamma source. The dose rate falls with the square of distance. Calculate the dose rate at 2 m.
+> Doubling the distance divides the dose rate by 2² = 4.
+> 40 ÷ 4 = 10.
+> The dose rate at 2 m is 10 μSv per hour.
+!: "Alpha radiation is the least dangerous because it is the least penetrating." Outside the body that is true, but an alpha source inside the body deposits all its energy in nearby cells, so it is the most damaging there.
+DNEED: Penetration of alpha, beta and gamma radiation: alpha stopped by paper or skin, beta stopped by a few millimetres of aluminium, gamma reduced by thick lead or concrete
+DNEED: Ionising radiation striking a cell: an electron knocked from a water molecule forming a free radical, which then breaks a bond in a strand of DNA
+M1@1: Why is ionising radiation harmful to living cells? | It forms ions and free radicals that damage DNA | It makes cells radioactive | It raises the temperature of the whole body | It removes neutrons from atoms in the cell | Radiation knocks electrons out of molecules, forming ions and reactive radicals that break bonds in DNA, causing cell death or mutations.
+MS1@1: Which ways reduce exposure to a gamma source? | Spending less time near it ; Moving further away ; Using thick lead shielding | Wearing a paper mask ; Standing closer for a shorter count ; Holding it in a plastic bag | Time, distance and shielding all reduce the dose. Paper and plastic do not stop gamma rays.
+K: **Ionising radiation** forms ions and free radicals that damage DNA, causing cell death or mutations that can lead to cancer; dividing cells are most at risk and exposure is cut by time, distance and **shielding**.
+H: Putting radioisotopes to work @2
+HOOK: A piece of charcoal from an ancient campfire can tell you, to within a century or so, when the fire was lit. Before you read on, think: what could be changing at a steady rate inside the charcoal since the tree died?
+P: A level only: A **radioisotope** is chosen for each job by the radiation it gives out and by its **half-life**, the time taken for half the nuclei in a sample to decay.
+- **Medicine**: technetium-99m, a gamma emitter with a half-life of about 6 hours, is a tracer: it is injected and detected outside the body, then decays quickly. Iodine-131 collects in the thyroid and its beta radiation treats thyroid cancer. Gamma rays from cobalt-60 destroy tumours and sterilise surgical equipment.
+- **Radio-dating**: living things take in carbon-14 while alive. After death the carbon-14 decays with a half-life of about 5730 years, so the fraction left gives the age of the remains.
+- **Industry**: beta sources check the thickness of paper or metal sheet, since thicker sheet absorbs more radiation. Gamma tracers added to pipes reveal leaks, and smoke alarms use an alpha source, americium-241.
+- **Analysis**: compounds labelled with an isotope such as carbon-14 can be followed through a reaction to show which bonds break, and tracers show how much of a substance reaches each part of a system.
+X: A patient is given 400 MBq of technetium-99m, half-life 6.0 hours. Calculate the activity left after 24 hours.
+> Number of half-lives = 24 ÷ 6.0 = 4.
+> Each half-life halves the activity: 400 → 200 → 100 → 50 → 25.
+> The activity after 24 hours is 25 MBq.
+!: "A medical tracer should have a long half-life so it can be detected for longer." A long half-life would keep irradiating the patient for weeks. A half-life of a few hours is long enough for the scan and then the activity quickly falls.
+DNEED: A decay curve of activity against time for a radioisotope, with the activity halving after each half-life marked on the time axis
+M2@2: Why is technetium-99m suitable as a medical tracer? | It emits gamma rays that leave the body and has a half-life of a few hours | It emits alpha particles that are easy to detect | Its half-life of thousands of years gives a steady signal | It is not radioactive, so it is completely safe | Gamma rays pass out of the body to a detector, and a 6 hour half-life lasts long enough for the scan but then decays away.
+NUM2@2: Bone from an ancient site has one quarter of the carbon-14 activity of living material. The half-life of carbon-14 is 5730 years. Calculate the age of the bone in years. | 11460 | 10 | years | One quarter is (½)², so two half-lives have passed: 2 × 5730 = 11 460 years.
+SA2@2: Explain why a beta source, rather than an alpha source, is used to monitor the thickness of paper. | Alpha particles would be stopped completely by the paper, so the reading would not change with thickness. Beta particles partly pass through, and the amount absorbed changes as the thickness changes. | Alpha would be absorbed completely by the paper ; Beta is partly absorbed, so the count changes with thickness
+K: **Radioisotopes** are chosen by radiation type and **half-life**: gamma tracers and radiotherapy in medicine, carbon-14 for **radio-dating**, beta thickness gauges and gamma leak tracers in industry, and labelled compounds in analysis.
+EXAM3#chemistry-u21-209-e7@1: Explain why an alpha emitter is very dangerous inside the body even though alpha radiation cannot pass through skin. | 3 | Alpha particles are strongly ionising. Inside the body there is no dead skin layer to stop them, so they deposit all their energy in nearby living cells. This forms ions and free radicals that damage DNA, which can kill cells or cause mutations that lead to cancer. | Alpha is the most strongly ionising radiation ; Inside the body its energy is absorbed by nearby living cells (no protective layer) ; → Damages DNA, causing cell death or mutations and cancer | Saying alpha passes through the body ; Saying it makes the body radioactive ; Ignoring the location of the source |  | Link ionising power to where the source is. The final mark needs the effect on DNA and its result, not just "it is harmful".
+EXAM4#chemistry-u21-209-e8@2: Discuss the choice of radioisotope for two different uses: a medical tracer and dating archaeological remains. | 4 | A medical tracer should emit gamma rays, which leave the body and can be detected outside it. Its half-life should be short, a few hours, so the patient is not exposed for long, as with technetium-99m. For dating remains, carbon-14 is used because living things take it in and it decays after death. Its long half-life of about 5730 years matches the ages of archaeological remains, so a measurable fraction is left. | Tracer emits gamma rays so it can be detected outside the body ; Tracer has a short half-life (hours) to limit the dose ; Carbon-14 is taken in by living things and decays after death ; Long half-life (about 5730 years) suits the timescale of remains | Saying the tracer should be an alpha emitter ; Giving a tracer a long half-life ; Saying carbon-14 dates rocks millions of years old |  | For each use give the radiation type or source and the half-life, with a reason linked to the use.
+EXAM2#chemistry-u21-209-e9@2: Calculate the activity after 24 days of a sample of iodine-131, half-life 8 days, with a starting activity of 800 kBq. | 2 | 24 ÷ 8 = 3 half-lives. 800 → 400 → 200 → 100, so the activity after 24 days is 100 kBq. | 3 half-lives ; The activity after 24 days is 100 kBq | Dividing 800 by 3 ; Using 24 ÷ 8 = 3 but halving only once |  | Find the number of half-lives first, then halve that many times. Activity does not fall by equal amounts in equal times.
+EV: established | Ionising radiation damages DNA directly and through free radicals, causing cell death and mutations that can lead to cancer.
+EV: established | Radioisotopes such as technetium-99m, iodine-131, cobalt-60, carbon-14 and americium-241 are used in medical imaging, radiotherapy, radiocarbon dating and industrial gauges and detectors.
+T: Ionising radiation | Radiation able to remove electrons from atoms and molecules, forming ions
+T: Free radical | A species with an unpaired electron, which is very reactive
+T: Radioisotope | An isotope with an unstable nucleus that decays, giving out radiation
+T: Half-life | The time taken for half the radioactive nuclei in a sample to decay
+T: Tracer | A radioisotope followed by detecting its radiation, to show where a substance goes
+T: Radio-dating | Finding the age of a material from the fraction of a radioisotope left in it
+T: Shielding | Material such as lead or concrete used to absorb radiation
+Q: How does ionising radiation damage DNA? | It forms ions and free radicals that break bonds in DNA.
+Q: Which cells are most sensitive to radiation? | Cells that divide often, such as bone marrow, gut lining and a fetus.
+Q: Why is an alpha source most harmful inside the body? | It is strongly ionising and all its energy is absorbed by nearby cells.
+Q: What three things reduce exposure to radiation? | Less time, more distance and shielding.
+Q: Why is technetium-99m used as a tracer? | It emits gamma rays and has a short half-life of about 6 hours.
+Q: Which isotope is used to date once-living remains? | Carbon-14, with a half-life of about 5730 years.
+Q: Why is a beta source used in a paper thickness gauge? | Beta is partly absorbed, so the count changes with thickness.
+SUM: Ionising radiation forms ions and free radicals that damage DNA, killing cells or causing mutations that can lead to cancer.
+SUM: Alpha is most harmful inside the body; exposure is reduced by time, distance and shielding.
+SUM: Half-life is the time for half the nuclei to decay, and it guides the choice of radioisotope.
+SUM: In medicine, gamma tracers such as technetium-99m image organs, and iodine-131 and cobalt-60 treat cancer.
+SUM: Carbon-14 dates once-living remains; beta gauges, gamma leak tracers and labelled compounds serve industry and analysis.
+SRC: Eduqas, GCE A level Chemistry specification, component 1 section 1.2 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: OpenStax, Chemistry 2e, section 21.5 "Uses of Radioisotopes" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/21-5-uses-of-radioisotopes
+SRC: OpenStax, Chemistry 2e, section 21.6 "Biological Effects of Radiation" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/21-6-biological-effects-of-radiation
+
 ## Types of chemical bonding
 TIER: AI-checked
 S: The particles in every substance are held together by chemical bonds, and there are three strong kinds: ionic, covalent and metallic. Which kind forms depends on whether the atoms involved are metals or non-metals. In each kind the bond is an electrostatic attraction, between oppositely charged ions or between nuclei and shared electrons. Knowing the type of bonding helps you predict a substance's formula and its properties.
@@ -2601,6 +2670,72 @@ SUM: Cooling a hot saturated solution makes the excess solute form crystals, who
 SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 12.1 "Experimental design" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
+## Solubility and solubility curves
+TIER: AI-checked
+S: There is a limit to how much of a solid will dissolve in water, and the limit changes with temperature. Chemists measure solubility as the mass of solute that dissolves in 100 g of water at a stated temperature. A solubility curve shows how this changes as the water warms up, and it can be used to predict how much solid crystallises when a hot solution cools.
+LV: GCSE · Foundation and Higher
+O: Define solubility in grams per 100 g of water and calculate it from experimental results
+O: Draw and interpret solubility curves, including working out the mass of solid that crystallises on cooling
+REQ: ccea-gcse-chemistry:3.1.184 @1
+REQ: ccea-gcse-chemistry:3.1.188 @2
+REQ: wjec-gcse-chemistry:1.3.38 @2
+H: What solubility means @1
+HOOK: Stir sugar into iced tea and some of it stays at the bottom however long you stir. Add the same sugar to hot tea and it all disappears. Before you read on, think: what does temperature change about dissolving?
+P: When no more solid will dissolve at a given temperature, the solution is **saturated**. The **solubility** of a substance is the greatest mass of it that will dissolve in 100 g of water, at a stated temperature, giving a saturated solution. It is measured in **g per 100 g of water**. The temperature must always be given, because solubility changes with it.
+P: To find solubility, add solid to a known mass of water until no more dissolves, then find the mass that dissolved. Scale the result to 100 g of water:
+- solubility = (mass of solute ÷ mass of water) × 100
+DNEED: A beaker of water at a stated temperature with undissolved crystals at the bottom, labelled saturated solution, beside one with all solid dissolved, labelled unsaturated solution
+X: At 20 °C, 25 g of water dissolves a maximum of 9.0 g of sodium chloride. Calculate the solubility of sodium chloride at 20 °C.
+> Solubility = (9.0 ÷ 25) × 100.
+> = 36 g per 100 g of water.
+> The answer only applies at 20 °C, so the temperature must be stated.
+!: "Solubility is the mass that dissolves in 100 g of solution." It is per 100 g of water, the solvent, not of the whole solution.
+M1@1: What is the solubility of a solid? | Mass that saturates 100 g of water at a stated temperature | The mass of solid present in 100 g of any solution at all | The temperature at which the solid starts to dissolve in water | The volume of water needed to dissolve 1 g of the solid | Solubility is the mass needed to make a saturated solution in 100 g of water, and it depends on temperature.
+NUM2@1: 50 g of water at 40 °C dissolves 32 g of potassium nitrate to make a saturated solution. What is the solubility, in g per 100 g of water? | 64 | 0 | g per 100 g water | (32 ÷ 50) × 100 = 64 g per 100 g of water.
+SA2@1: Explain why the temperature must be stated when giving a solubility. | Solubility changes with temperature; for most solids more dissolves in hotter water, so a value means nothing without its temperature. | Solubility changes with temperature ; So the value only applies at the stated temperature
+K: **Solubility** is the mass of solute that saturates 100 g of water at a stated temperature, found from (mass dissolved ÷ mass of water) × 100.
+H: Solubility curves @2
+P: A **solubility curve** is a graph with temperature, in °C, on the horizontal axis and solubility, in g per 100 g of water, on the vertical axis. To draw one, measure the solubility at several temperatures, plot the points and draw a smooth curve through them.
+P: For most solids the curve rises, because more dissolves in hotter water. The steepness shows how much the solubility changes: potassium nitrate rises steeply from about 32 g at 20 °C to about 110 g at 60 °C, while sodium chloride stays almost flat at about 36–37 g. Gases are different: they become less soluble as the water gets warmer.
+DNEED: Solubility curves (solubility in g per 100 g of water, 0–180, against temperature 0–80 °C) for potassium nitrate (13, 32, 64, 110, 169 at 0, 20, 40, 60, 80 °C) and sodium chloride (about 36–38, nearly flat), showing where they cross near 22 °C
+P: Curves can be used to:
+- read the solubility at any temperature
+- compare substances: the higher curve is the more soluble one at that temperature
+- decide whether a solution is saturated: a point below the curve is unsaturated
+- find the mass that **crystallises** when a saturated solution cools: the solubility at the higher temperature minus the solubility at the lower one
+X: A saturated solution of potassium nitrate in 100 g of water is cooled from 60 °C to 20 °C. Use the values above to find the mass of crystals that form.
+> At 60 °C, 110 g is dissolved in the 100 g of water.
+> At 20 °C, only 32 g can stay dissolved.
+> Mass of crystals = 110 − 32 = 78 g.
+DNEED: The potassium nitrate solubility curve with dashed lines from 60 °C up to 110 g and from 20 °C up to 32 g, and a double-headed arrow between them labelled 78 g crystallises
+!: "If two curves cross, the substances have the same solubility at all temperatures." They have equal solubility only at the temperature where the curves cross. On either side, one is more soluble than the other.
+M2@2: Potassium nitrate has a solubility of 64 g/100 g water at 40 °C and 32 g/100 g water at 20 °C. What mass crystallises when a saturated solution in 100 g of water cools from 40 °C to 20 °C? | 32 g | 64 g | 96 g | 0 g | The mass that crystallises is the difference in solubility: 64 − 32 = 32 g.
+MS1@2: Which can be read from a solubility curve? | the solubility at a given temperature ; which substance is more soluble at a given temperature ; the mass that crystallises on cooling | the boiling point of the solution ; the rate at which the solid dissolves | A solubility curve gives the mass dissolving at each temperature, so it lets you compare substances and find the mass crystallising on cooling. It says nothing about boiling point or rate.
+K: A **solubility curve** plots solubility against temperature; use it to read values, compare substances, spot unsaturated solutions and find the mass that **crystallises** on cooling (the difference in solubility).
+EXAM2#chemistry-u21-194-e1@1: Define the term solubility. | 2 | Solubility is the mass of a solute that dissolves in 100 g of water to make a saturated solution at a stated temperature. | Mass of solute that dissolves in 100 g of water (to saturate it) ; At a stated temperature | Using 100 g of solution ; Leaving out the temperature |  | Both the 100 g of water and the temperature are needed.
+EXAM3#chemistry-u21-194-e2@1: Calculate the solubility at 30 °C of a salt when a maximum of 15 g dissolves in 40 g of water at that temperature. | 3 | Use the correct expression (15 ÷ 40) × 100, which gives 37.5. → The solubility is 37.5, with the unit g per 100 g of water, at 30 °C. | Correct expression (15 ÷ 40) × 100 ; 37.5 ; → Unit g per 100 g of water | Dividing by 55 g of solution ; Giving 0.375 without scaling |  | Scale the result to 100 g of water and give the unit.
+EXAM4#chemistry-u21-194-e3@2: Use the data to describe the solubility curve of potassium nitrate, and calculate the mass that crystallises when a saturated solution in 50 g of water cools from 60 °C to 20 °C. Solubility at 60 °C: 110 g/100 g water; at 20 °C: 32 g/100 g water. | 4 | The solubility of potassium nitrate increases steeply as the temperature rises. For 100 g of water, the mass crystallising is 110 − 32 = 78 g. The solution has only 50 g of water, so the mass is half of this. → 78 ÷ 2 = 39 g of crystals form. | Solubility increases (steeply) with temperature ; Difference 110 − 32 = 78 g per 100 g water ; Halves for 50 g of water ; → 39 g | Giving 78 g without scaling to 50 g ; Adding the two solubilities ; Saying solubility decreases with temperature |  | The curve gives values per 100 g of water, so scale to the actual mass of water used.
+EV: established | Solubility is the mass of solute that saturates 100 g of water at a stated temperature.
+EV: established | The solubility of most solids increases with temperature, while gases become less soluble.
+EV: established | The mass that crystallises on cooling a saturated solution equals the fall in solubility between the two temperatures.
+T: Solubility | The mass of solute that dissolves in 100 g of water to form a saturated solution at a stated temperature
+T: Saturated solution | A solution in which no more solute will dissolve at that temperature
+T: Solubility curve | A graph of solubility in g per 100 g of water plotted against temperature
+T: Crystallisation | The forming of solid crystals from a solution, for example when a saturated solution cools
+T: Solute | The substance that dissolves in a solvent to form a solution
+Q: What is solubility? | The mass of solute that saturates 100 g of water at a stated temperature.
+Q: What is a saturated solution? | One in which no more solute will dissolve at that temperature.
+Q: How do you calculate solubility from results? | (mass of solute ÷ mass of water) × 100.
+Q: How does the solubility of most solids change with temperature? | It increases as the temperature rises.
+Q: How do you find the mass that crystallises on cooling? | Subtract the solubility at the lower temperature from that at the higher temperature.
+SUM: Solubility is the mass of solute that saturates 100 g of water at a stated temperature, in g per 100 g of water.
+SUM: Solubility is calculated as (mass of solute ÷ mass of water) × 100.
+SUM: A solubility curve plots solubility against temperature, and for most solids it rises as the water gets warmer.
+SUM: Solubility curves let you read values, compare substances and find the mass that crystallises when a saturated solution cools.
+SRC: CCEA, GCSE Chemistry specification, unit 1 section 3.1 on solubility | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
+SRC: WJEC, GCSE Chemistry specification, section 1.3 | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
+
 ## Conservation of mass and relative formula mass
 TIER: AI-checked
 S: Atoms are never destroyed or created in a chemical reaction, only rearranged, so the total mass stays the same. This is why a symbol equation has to balance, and why a big number in front of a formula and a small number inside it do different jobs. Adding up the Aᵣ values of every atom shown in a formula gives the relative formula mass, which lets you check that an equation balances in mass and work out how much of a compound is one element.
@@ -2716,6 +2851,73 @@ SUM: Percentage by mass = (Aᵣ × number of atoms of the element) ÷ Mᵣ × 10
 SUM: The formula mass of a hydrated salt adds the mass of its water molecules to that of the salt.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.3.1.1 "Conservation of mass and balanced chemical equations" and section 4.3.1.2 "Relative formula mass" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 3.1 "Formula Mass and the Mole Concept" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept
+
+## Empirical formulae from elemental analysis
+TIER: AI-checked
+S: Before a chemist can interpret an NMR or IR spectrum of a new compound, they need to know which elements it contains and in what ratio. Elemental analysis gives this: a small sample is burned completely and the products are weighed, or the percentage by mass of each element is measured. This lesson shows how to turn those data into an empirical formula, and how the relative molecular mass then gives the molecular formula.
+LV: A level · AS and A level
+O: Calculate an empirical formula from the percentage composition by mass of a compound
+O: Use combustion data and a relative molecular mass to find an empirical and a molecular formula
+REQ: ocr-a-level-chemistry-a-h032-h432-2:4.2.4.17 @1,2
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.3.2.20 @1,2
+H: From percentage composition to empirical formula @1
+HOOK: A new compound from a plant smells of pear drops. All you know is that it is 58.8% carbon, 9.8% hydrogen and 31.4% oxygen by mass. Before you read on, think: why can't you simply say the formula has more carbon atoms than oxygen atoms in the ratio 58.8 to 31.4?
+P: A level only: **Elemental analysis** finds the percentage by mass of each element in a compound. The **empirical formula** is the simplest whole-number ratio of atoms of each element. Because atoms of different elements have different masses, the percentages must be turned into amounts in moles before they can be compared:
+- **Step 1**: take 100 g of compound, so each percentage becomes a mass in grams.
+- **Step 2**: divide each mass by the element's Ar to get an amount in mol.
+- **Step 3**: divide every amount by the smallest one.
+- **Step 4**: if a value is close to 1.5 or 1.33, multiply all values by 2 or 3 to reach whole numbers.
+X: Find the empirical formula of the compound that is 58.8% C, 9.8% H and 31.4% O. Use Ar values: C 12.0, H 1.0, O 16.0.
+> Amounts in 100 g: C 58.8 ÷ 12.0 = 4.90; H 9.8 ÷ 1.0 = 9.8; O 31.4 ÷ 16.0 = 1.96.
+> Divide by the smallest, 1.96: C 2.5, H 5.0, O 1.0.
+> Multiply by 2 for whole numbers: C 5, H 10, O 2, so the empirical formula is C₅H₁₀O₂.
+!: "Divide the percentages by each other to get the formula." The percentages are masses. Each must first be divided by its Ar, because one carbon atom is heavier than one hydrogen atom.
+DNEED: A four-row table showing the steps from percentage by mass to moles to simplest ratio to empirical formula, worked for 58.8% C, 9.8% H, 31.4% O
+M1@1: A compound is 40.0% C, 6.7% H and 53.3% O by mass. What is its empirical formula? | CH₂O | C₂H₄O | CHO | C₄H₆O₅ | Amounts: C 40.0 ÷ 12.0 = 3.33, H 6.7 ÷ 1.0 = 6.7, O 53.3 ÷ 16.0 = 3.33. Dividing by 3.33 gives 1 : 2 : 1, so CH₂O.
+NUM2@1: A hydrocarbon is 85.7% carbon by mass. Find the number of hydrogen atoms for each carbon atom in its empirical formula. Use Ar values: C 12.0, H 1.0. | 2 | 0.05 |  | Hydrogen is 100 − 85.7 = 14.3%. Amounts: C 85.7 ÷ 12.0 = 7.14, H 14.3 ÷ 1.0 = 14.3. Ratio H : C = 14.3 ÷ 7.14 = 2.0, so the empirical formula is CH₂.
+K: To find an **empirical formula** from elemental analysis, convert each percentage to moles by dividing by Ar, divide by the smallest amount and scale to whole numbers.
+H: Combustion analysis and molecular formula @2
+HOOK: A forensic chemist has only 2 mg of an unknown white powder. Before you read on, think: how could burning it, and weighing what comes out, reveal how much carbon and hydrogen it contained?
+P: A level only: In **combustion analysis** a weighed sample of an organic compound is burned in excess oxygen. All its carbon ends up in carbon dioxide and all its hydrogen in water, which are absorbed and weighed.
+- **Carbon**: mass of C = mass of CO₂ × 12.0 ÷ 44.0.
+- **Hydrogen**: mass of H = mass of H₂O × 2.0 ÷ 18.0.
+- **Oxygen**: found by difference, the sample mass minus the masses of C and H.
+P: The empirical formula only gives a ratio. The **molecular formula** is a whole-number multiple of it, found using the **relative molecular mass**, Mr, for example from the m/z value of the molecular ion peak in a mass spectrum. Divide Mr by the empirical formula mass, then multiply the empirical formula by the result. The molecular formula is then the starting point for interpreting the compound's spectra.
+X: Burning 0.880 g of a compound of C, H and O gives 1.760 g of CO₂ and 0.720 g of H₂O. Its mass spectrum has a molecular ion peak at m/z 88. Find its molecular formula.
+> Mass of C = 1.760 × 12.0 ÷ 44.0 = 0.480 g; mass of H = 0.720 × 2.0 ÷ 18.0 = 0.080 g; mass of O = 0.880 − 0.480 − 0.080 = 0.320 g.
+> Amounts: C 0.480 ÷ 12.0 = 0.040; H 0.080 ÷ 1.0 = 0.080; O 0.320 ÷ 16.0 = 0.020. Ratio 2 : 4 : 1, so the empirical formula is C₂H₄O, with mass 44.0.
+> 88 ÷ 44.0 = 2, so the molecular formula is C₄H₈O₂.
+!: "The mass of oxygen in the sample is found from the CO₂ and H₂O." Most of the oxygen in those products came from the air used for burning, so the oxygen in the compound must be found by difference.
+DNEED: A combustion analysis apparatus: a weighed sample burned in a stream of oxygen, with the gases passing first through a tube that absorbs water and then a tube that absorbs carbon dioxide, each weighed before and after
+DNEED: A mass spectrum with the molecular ion peak labelled at the highest m/z value, giving Mr
+M2@2: A compound has empirical formula CH₂O and Mr 180. What is its molecular formula? | C₆H₁₂O₆ | C₃H₆O₃ | CH₂O | C₁₂H₂₄O₁₂ | The empirical formula mass is 12.0 + 2.0 + 16.0 = 30.0. 180 ÷ 30.0 = 6, so the molecular formula is 6 × CH₂O = C₆H₁₂O₆.
+MS2@2: In combustion analysis of a compound of C, H and O, which statements are correct? | All the carbon is collected as CO₂ ; All the hydrogen is collected as H₂O ; The mass of oxygen is found by difference | The oxygen in CO₂ all came from the sample ; Hydrogen is collected as H₂ gas ; The molecular formula can be found without Mr | Carbon and hydrogen are weighed as CO₂ and H₂O. Oxygen also comes from the air, so it is found by difference, and Mr is needed to go from empirical to molecular formula.
+SA2@2: Explain why the mass of oxygen in a compound cannot be found from the masses of CO₂ and H₂O formed in combustion analysis. | Much of the oxygen in the CO₂ and H₂O comes from the oxygen gas used to burn the sample, not from the compound. So the oxygen in the compound is found by difference: the sample mass minus the masses of carbon and hydrogen. | Oxygen in the products also comes from the oxygen gas used for burning ; Oxygen in the compound is found by difference (sample mass minus masses of C and H)
+NUM2@2: Burning a hydrocarbon gives 2.64 g of CO₂. Calculate the mass of carbon in the sample. Use Ar values: C 12.0, O 16.0. | 0.720 | 0.005 | g | Mr of CO₂ = 12.0 + 2 × 16.0 = 44.0. Mass of C = 2.64 × 12.0 ÷ 44.0 = 0.720 g.
+K: In **combustion analysis**, carbon is weighed as CO₂ and hydrogen as H₂O, oxygen is found by difference, and dividing Mr (from the molecular ion peak) by the empirical formula mass gives the **molecular formula**.
+EXAM3#chemistry-u21-210-e10@1: Calculate the empirical formula of a compound that contains 52.2% carbon, 13.0% hydrogen and 34.8% oxygen by mass. Use Ar values: C 12.0, H 1.0, O 16.0. | 3 | Divide each percentage by Ar: C 52.2 ÷ 12.0 = 4.35, H 13.0 ÷ 1.0 = 13.0, O 34.8 ÷ 16.0 = 2.175. Divide by the smallest, 2.175, to get 2 : 6 : 1, so the empirical formula is C₂H₆O. | Divide each percentage by Ar (C 4.35, H 13.0, O 2.175) ; Divide by the smallest to get 2 : 6 : 1 ; Empirical formula C₂H₆O | Dividing by atomic number instead of Ar ; Rounding 2.175 to 2 too early ; Using the percentages as the ratio |  | Keep at least three significant figures until the final ratio, so rounding does not distort it.
+EXAM4#chemistry-u21-210-e11@2: Burning 0.600 g of a compound of C, H and O gives 1.320 g of CO₂ and 0.720 g of H₂O. Its Mr is 60. Find its empirical and molecular formulae. | 4 | Mass of C = 1.320 × 12.0 ÷ 44.0 = 0.360 g and mass of H = 0.720 × 2.0 ÷ 18.0 = 0.080 g, so mass of O = 0.600 − 0.360 − 0.080 = 0.160 g. Amounts: C 0.030, H 0.080, O 0.010, a ratio of 3 : 8 : 1, so the empirical formula is C₃H₈O. Its mass is 60.0, equal to Mr, so the molecular formula is also C₃H₈O. | Mass of C 0.360 g and mass of H 0.080 g ; Mass of O by difference = 0.160 g ; Amounts give a ratio of 3 : 8 : 1, so empirical formula C₃H₈O ; → Empirical formula mass 60 equals Mr, so the molecular formula is C₃H₈O | Using 1.0 ÷ 18.0 for hydrogen in water ; Not finding oxygen by difference ; Doubling the formula without comparing with Mr |  | Each water molecule has two hydrogen atoms, so use 2.0 ÷ 18.0. Always compare the empirical formula mass with Mr before writing the molecular formula.
+EXAM2#chemistry-u21-210-e12@2: Calculate the molecular formula of a compound with empirical formula C₂H₄O whose mass spectrum shows a molecular ion peak at m/z 88. | 2 | The empirical formula mass = 2 × 12.0 + 4 × 1.0 + 16.0 = 44.0. Mr ÷ empirical formula mass = 88 ÷ 44 = 2, so the molecular formula is C₄H₈O₂. | Empirical formula mass = 44.0 ; The molecular formula is C₄H₈O₂ | Taking the base peak instead of the molecular ion peak ; Doubling only the carbon atoms |  | The molecular ion peak is the peak with the highest m/z, and it gives Mr. Multiply every subscript in the empirical formula.
+EV: established | The empirical formula of a compound is found from its percentage composition by mass by converting to amounts in moles and finding the simplest whole-number ratio.
+EV: established | In combustion analysis, carbon and hydrogen are measured as carbon dioxide and water, and the molecular formula follows from the empirical formula and the relative molecular mass.
+T: Elemental analysis | Finding the percentage by mass of each element in a compound
+T: Empirical formula | The simplest whole-number ratio of atoms of each element in a compound
+T: Molecular formula | The actual number of atoms of each element in one molecule
+T: Combustion analysis | Burning a weighed sample and weighing the CO₂ and H₂O formed to find its C and H content
+T: Relative molecular mass | The mass of a molecule relative to one twelfth of the mass of a carbon-12 atom, Mr
+T: Molecular ion peak | The peak at highest m/z in a mass spectrum, which gives Mr
+Q: What is an empirical formula? | The simplest whole-number ratio of atoms of each element in a compound.
+Q: Why divide each percentage by Ar? | To change masses into amounts in moles so atoms can be compared.
+Q: What do you do if a ratio comes out as 1.5? | Multiply all the values by 2.
+Q: How is the mass of carbon found from the mass of CO₂? | Multiply by 12.0 ÷ 44.0.
+Q: How is the mass of oxygen in the sample found in combustion analysis? | By difference: sample mass minus the masses of C and H.
+Q: How is the molecular formula found from the empirical formula? | Divide Mr by the empirical formula mass and multiply the formula by the result.
+SUM: Elemental analysis gives the percentage by mass of each element in a compound.
+SUM: Dividing each percentage by Ar, then by the smallest amount, gives the ratio of atoms in the empirical formula.
+SUM: In combustion analysis, mass of C = mass of CO₂ × 12/44 and mass of H = mass of H₂O × 2/18; oxygen is found by difference.
+SUM: Mr, for example from the molecular ion peak, divided by the empirical formula mass gives the multiple for the molecular formula.
+SRC: OCR, A level Chemistry A (H432) specification, sections 4.2.4 and 6.3.2 | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
+SRC: OpenStax, Chemistry 2e, section 3.2 "Determining Empirical and Molecular Formulas" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas
 
 ## Mass changes and uncertainty
 TIER: Expert-reviewed
@@ -4157,6 +4359,435 @@ SUM: Fluoridation to about 1 ppm reduces tooth decay but removes choice, and too
 SRC: WJEC, GCSE Chemistry specification, section 1.3 statements 34, 37 and 40 | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
 SRC: NHS, "Fluoride" | secondary | 2026-12-16 | https://www.nhs.uk/conditions/fluoride/
 
+## Uses of limestone in industry and farming
+TIER: AI-checked
+S: Limestone is a rock made mostly of calcium carbonate, CaCO₃, and it is quarried in huge amounts. It is crushed to build roads, heated with clay to make cement, added to blast furnaces and steel furnaces to remove impurities, and spread on fields to correct acidic soil. Heating it makes quicklime, which reacts with water to form slaked lime.
+LV: GCSE · Foundation and Higher
+O: Describe what limestone is and how heating it makes quicklime and slaked lime
+O: Explain why limestone is used when making iron and steel
+O: Describe how limestone is used to build roads and to make cement and concrete
+O: Explain how limestone and slaked lime correct acidic soils
+REQ: wjec-gcse-chemistry:1.6.9 @2,3,4
+H: Limestone, quicklime and slaked lime @1
+HOOK: The same grey rock ends up under the tarmac you walk on, inside the concrete of your school, in a blast furnace and on a farmer's field. What is it about calcium carbonate that makes it so useful?
+P: **Limestone** is a sedimentary rock that is mostly **calcium carbonate**, CaCO₃. It is cheap and plentiful, so it is dug from quarries on a huge scale.
+P: When limestone is heated strongly it breaks down. This is **thermal decomposition**, and it makes **quicklime** (calcium oxide) and carbon dioxide:
+- CaCO₃ → CaO + CO₂
+P: Adding water to quicklime makes **slaked lime** (calcium hydroxide), giving out a lot of heat: CaO + H₂O → Ca(OH)₂. Both quicklime and slaked lime are bases.
+X: How much quicklime can be made by heating 50 kg of pure limestone? (Mᵣ: CaCO₃ = 100, CaO = 56)
+> The equation shows 1 mole of CaCO₃ gives 1 mole of CaO.
+> So 100 kg of CaCO₃ gives 56 kg of CaO.
+> 50 kg is half of 100 kg, so it gives half of 56 kg.
+> Mass of quicklime = 56 ÷ 2 = 28 kg.
+!: "Heating limestone just dries it out." Heating breaks the calcium carbonate down into new substances, calcium oxide and carbon dioxide; the mass falls because CO₂ gas escapes.
+NUM2@1: What mass of calcium oxide is made when 200 kg of pure calcium carbonate is heated until it has fully decomposed? (Mᵣ: CaCO₃ = 100, CaO = 56) | 112 | 1 | kg | Every 100 kg of CaCO₃ gives 56 kg of CaO, so mass of CaO = 200 × 56 ÷ 100 = 112 kg.
+M1@1: What is formed when quicklime reacts with water? | Calcium hydroxide (slaked lime) | Calcium carbonate (limestone) | Calcium oxide and hydrogen | Calcium chloride solution | CaO + H₂O → Ca(OH)₂. Calcium carbonate is the starting rock, not the product.
+DNEED: A cycle diagram: limestone (CaCO₃) → heat → quicklime (CaO) + CO₂ gas; quicklime + water → slaked lime (Ca(OH)₂); arrows label each step "heat" and "add water".
+K: **Limestone** is mainly **CaCO₃**; heating it gives **quicklime** (CaO) and CO₂, and adding water to quicklime gives **slaked lime**, Ca(OH)₂.
+H: Limestone in iron and steel making @2
+P: Iron ore contains sandy impurities, mainly **silicon dioxide** (silica, SiO₂), which would stay mixed with the iron. Limestone is fed into the **blast furnace** along with the ore and coke. The heat decomposes it to calcium oxide, a base, which reacts with the acidic silica:
+- CaCO₃ → CaO + CO₂
+- CaO + SiO₂ → CaSiO₃
+P: The calcium silicate, called **slag**, is molten. It is less dense than the molten iron, so it floats on top and is run off separately. Cooled slag is not wasted: it is used in road-building and in making cement.
+P: Iron from the blast furnace still holds too much carbon and other impurities to be strong steel. In steelmaking, oxygen is blown through the molten iron and lime is added. The impurities form acidic oxides, which react with the lime and are removed as more slag.
+DNEED: A blast furnace cut-away: iron ore, coke and limestone go in at the top; hot air is blown in near the bottom; two taps at the base, the lower one labelled "molten iron" and the one above it labelled "molten slag (calcium silicate)", floating on the iron.
+!: "Limestone is added to the blast furnace to make the iron." Limestone does not supply any iron; it removes the silica impurities as slag.
+M2@2: Why is limestone added to a blast furnace? | To remove silica impurities as slag | To reduce the iron oxide to iron | To provide the heat for the furnace | To add calcium to strengthen the iron | The calcium oxide from limestone reacts with silica to form calcium silicate slag. Carbon monoxide reduces the ore, and burning coke provides the heat.
+SA2@2: Describe how limestone removes impurities from iron ore in the blast furnace. | Limestone decomposes in the heat to calcium oxide. This base reacts with the acidic silicon dioxide impurity to form calcium silicate, slag, which floats on the molten iron and is run off. | Limestone decomposes to calcium oxide ; Calcium oxide reacts with silica (SiO₂) ; Forms slag (calcium silicate) that is removed
+K: In the **blast furnace**, limestone gives CaO that reacts with **silica** to form **slag** (CaSiO₃), which floats on the iron and is removed; lime also removes acidic impurities in **steelmaking**.
+H: Roads, cement and concrete @3
+P: The biggest single use of limestone is as **crushed rock**. Graded chips and powder make the firm base layers under roads and are mixed into asphalt for the surface. Limestone is strong, does not need much processing and is found close to where it is needed, which keeps transport costs down.
+P: **Cement** is made by heating powdered limestone with **clay** in a large rotating kiln. Mixing cement with sand and water makes **mortar**, which holds bricks together. Mixing cement with sand, gravel or crushed rock and water makes **concrete**, which sets hard and is used for foundations, bridges and buildings.
+X: A concrete mix is made from cement, sand and crushed rock in the mass ratio 1 : 2 : 4. What mass of cement is needed to make 1400 kg of this dry mix?
+> Total parts = 1 + 2 + 4 = 7.
+> One part = 1400 ÷ 7 = 200 kg.
+> Cement is 1 part, so 200 kg of cement is needed.
+!: "Cement and concrete are the same thing." Cement is the powder made from limestone and clay; concrete is cement mixed with sand, crushed rock and water, which then sets.
+MS1@3: Which of these are made using limestone? | Cement ; Road base stone | Glass fibre made only from sand ; Copper wire | Cement comes from limestone heated with clay, and crushed limestone forms road bases. Copper wire and fibres made only of sand do not use it.
+DNEED: A flow chart from a limestone quarry branching into three routes: crushed rock → road base; limestone + clay → heated in kiln → cement; cement + sand + crushed rock + water → concrete.
+K: Crushed limestone forms **road** bases; limestone heated with **clay** makes **cement**, and cement mixed with sand, rock and water makes **concrete**.
+H: Neutralising acidic soil @4
+P: Many crops grow poorly in **acidic soil**. Farmers spread powdered limestone or **slaked lime** on the fields to raise the pH. Both are bases, and they **neutralise** the acid:
+- CaCO₃ + 2H⁺ → Ca²⁺ + H₂O + CO₂
+- Ca(OH)₂ + 2H⁺ → Ca²⁺ + 2H₂O
+P: Slaked lime is more soluble, so it works faster, but too much can make the soil alkaline. Powdered limestone is cheaper, safer to handle and acts more slowly, so it is harder to overdo. Lime is also added to lakes that have been made acidic by acid rain.
+!: "Adding more lime always makes the soil better." Crops need a suitable pH; overliming leaves the soil too alkaline and some nutrients become harder for plants to take up.
+M1@4: A farmer's soil has a pH of 5. Which substance should be spread on it to raise the pH? | Powdered limestone | Ammonium nitrate | Dilute sulfuric acid | Sodium chloride | Powdered limestone is calcium carbonate, a base that neutralises acid in the soil. The acid would lower the pH further, and the salts do not neutralise acid.
+SA2@4: Explain why farmers spread powdered limestone on acidic fields. | Many crops grow badly in acidic soil. Calcium carbonate is a base that reacts with and neutralises the acid, raising the pH to a level the crops grow well in. | Crops grow poorly in acidic soil ; Calcium carbonate neutralises the acid (raises the pH)
+DNEED: A pH scale from 0 to 14 with an arrow from pH 5 (labelled "acidic soil") up to pH 6.5 to 7 (labelled "after adding limestone"), and a farmer spreading powdered limestone on a field.
+K: Powdered **limestone** and **slaked lime** are bases that **neutralise** acidic soils; slaked lime acts faster but is easier to overuse.
+EXAM2#chemistry-u21-181-e1@1: Give a balanced equation for the thermal decomposition of limestone, and name the solid product. | 2 | CaCO₃ → CaO + CO₂. The solid product is calcium oxide, called quicklime. | CaCO₃ → CaO + CO₂ (balanced) ; Calcium oxide / quicklime | Writing calcium hydroxide as the product ; Leaving out the carbon dioxide ; Writing CaO₂ |  | Thermal decomposition means one substance breaking into simpler ones on heating, so there is only one reactant.
+EXAM3#chemistry-u21-181-e2@2: Explain why limestone is added to the blast furnace when iron is extracted. | 3 | The heat decomposes limestone into calcium oxide. Calcium oxide reacts with silicon dioxide, the sandy impurity in the ore, forming calcium silicate. This slag is molten, floats on the iron and is removed, so the iron is purer. | Limestone decomposes to calcium oxide ; Calcium oxide reacts with silicon dioxide / silica ; → Forms slag (calcium silicate), which is removed from the iron | Saying limestone reduces the iron oxide ; Saying limestone is a fuel ; Saying slag sinks below the iron |  | The chain is limestone → calcium oxide → reacts with silica → slag. The last mark is for saying what happens to the slag.
+EXAM4#chemistry-u21-181-e3@3,4: Describe how limestone is used in building and in farming. | 4 | Crushed limestone is used as the foundation layer for roads. Limestone heated with clay makes cement, which is mixed with sand, rock and water to make concrete. On farms, powdered limestone is spread on acidic soil, where it neutralises the acid and raises the pH so crops grow better. | Crushed limestone for road-building ; Heated with clay to make cement ; Cement mixed with sand, rock and water makes concrete ; → Neutralises acidic soil, raising the pH for crops | Saying limestone makes soil acidic ; Confusing cement with concrete ; Giving uses with no explanation |  | Two uses in building and one in farming are needed. For the farming mark, say that the limestone neutralises the acid, not just that it helps crops.
+EV: established | Limestone is mainly calcium carbonate; heating gives quicklime and water then gives slaked lime.
+EV: established | Limestone removes silica as slag in iron making, forms road bases and cement, and neutralises acidic soils.
+T: Limestone | A sedimentary rock made mostly of calcium carbonate
+T: Thermal decomposition | Breaking a substance down into simpler substances by heating it
+T: Quicklime | Calcium oxide, CaO, made by heating limestone
+T: Slaked lime | Calcium hydroxide, Ca(OH)₂, made by adding water to quicklime
+T: Slag | Molten calcium silicate formed from impurities in the blast furnace
+T: Cement | A powder made by heating limestone with clay
+T: Concrete | A building material of cement, sand, crushed rock and water that sets hard
+Q: What is formed when limestone is heated strongly? | Calcium oxide (quicklime) and carbon dioxide.
+Q: How is slaked lime made? | By adding water to quicklime: CaO + H₂O → Ca(OH)₂.
+Q: Why is limestone added to a blast furnace? | Its calcium oxide reacts with silica impurities to form slag, which is removed.
+Q: How is cement made? | By heating powdered limestone with clay in a kiln.
+Q: What is concrete made from? | Cement, sand, gravel or crushed rock, and water.
+Q: Why do farmers spread limestone on fields? | It is a base that neutralises acidic soil.
+SUM: Limestone is mostly calcium carbonate, which decomposes on heating to quicklime and carbon dioxide; quicklime and water give slaked lime.
+SUM: In the blast furnace, limestone removes silica as calcium silicate slag, and lime removes impurities in steelmaking.
+SUM: Crushed limestone builds roads, and limestone heated with clay makes cement for mortar and concrete.
+SUM: Powdered limestone and slaked lime neutralise acidic soils so that crops grow well.
+SRC: WJEC, GCSE Chemistry specification, section 1.6 | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: OpenStax, Chemistry 2e, section 18.6 "Occurrence, Preparation, and Properties of Carbonates" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-6-occurrence-preparation-and-properties-of-carbonates
+
+## Electrolysis calculations and the Avogadro constant
+TIER: AI-checked
+S: The charge passed during electrolysis tells you how many moles of electrons moved, and the half-equation turns that into the mass or volume of substance liberated at an electrode. Turned the other way, weighing the copper deposited by a measured charge lets you find the Avogadro constant, because the Faraday constant is the charge on one mole of electrons.
+LV: A level · A level only
+O: Use Q = It and the Faraday constant to find the amount of electrons transferred in electrolysis
+O: Calculate the mass and volume of substance liberated at an electrode from the charge passed
+O: Describe how a value of the Avogadro constant is found by electrolysis and calculate it from results
+REQ: cambridge-cambridge-a-level-chemistry-9701:24.1.3 @2,3
+H: Charge, electrons and the Faraday constant @1
+HOOK: Every copper atom plated onto a cathode needed exactly two electrons. If you could count the coulombs going in and weigh the copper coming out, could you count atoms?
+P: The quantity of **charge** passed is **Q = It**, where Q is in coulombs (C), I is the current in amps and t is the time in seconds.
+P: The **Faraday constant**, F, is the charge carried by one mole of electrons, about 96 500 C mol⁻¹. It equals the Avogadro constant multiplied by the charge on one electron, **F = Le**. So the amount of electrons transferred is:
+- moles of electrons = Q ÷ F
+!: "Time can be left in minutes in Q = It." The coulomb is an amp-second, so time must be converted into seconds first.
+M1@1: A current of 2.00 A flows for 5.00 minutes. What charge is passed? | 600 C | 10.0 C | 2.40 C | 0.167 C | 5.00 minutes is 300 s, and Q = It = 2.00 × 300 = 600 C.
+DNEED: A flow chart in boxes: current I (A) × time t (s) → charge Q (C) → ÷ F → moles of electrons → ÷ electrons in half-equation → moles of product → × Aᵣ for mass, or × 24.0 dm³ for gas volume.
+K: **Q = It** with t in seconds; the **Faraday constant** F ≈ 96 500 C mol⁻¹ is the charge on a mole of electrons, F = Le, and moles of electrons = Q ÷ F.
+H: Mass and volume liberated at the electrodes @2
+P: The half-equation gives the ratio of electrons to product. Ag⁺ + e⁻ → Ag needs 1 mole of electrons per mole of silver; Cu²⁺ + 2e⁻ → Cu needs 2; Al³⁺ + 3e⁻ → Al needs 3. For gases, 2H⁺ + 2e⁻ → H₂ needs 2 moles of electrons per mole of hydrogen, and 4OH⁻ → O₂ + 2H₂O + 4e⁻ releases 4 per mole of oxygen. A mole of gas at room conditions takes up 24.0 dm³.
+X: A current of 2.00 A is passed for 1930 s through dilute sulfuric acid. Calculate the volume of hydrogen liberated at room conditions. (F = 96 500 C mol⁻¹)
+> Q = It = 2.00 × 1930 = 3860 C.
+> Moles of electrons = 3860 ÷ 96 500 = 0.0400 mol.
+> 2H⁺ + 2e⁻ → H₂, so moles of H₂ = 0.0400 ÷ 2 = 0.0200 mol.
+> Volume = 0.0200 × 24.0 = 0.480 dm³.
+NUM2@2: The same charge, 3860 C, is passed through molten silver chloride. Calculate the mass of silver deposited. (F = 96 500 C mol⁻¹, Aᵣ Ag = 107.9) | 4.32 | 0.02 | g | 3860 ÷ 96 500 = 0.0400 mol electrons; Ag⁺ + e⁻ → Ag gives 0.0400 mol Ag, and 0.0400 × 107.9 = 4.32 g.
+!: "The same charge always deposits the same number of moles of any metal." The amount depends on the charge on the ion: a mole of electrons gives a mole of silver but only half a mole of copper and a third of a mole of aluminium.
+MS1@2: The same charge is passed through three cells in series. Which statements are correct? | The moles of electrons through each cell are equal ; More moles of silver form than of copper | Equal masses of each metal form ; Equal moles of each metal form | In series the same charge flows through each cell. Ag⁺ needs one electron per atom and Cu²⁺ two, so twice as many moles of silver form, and masses differ.
+DNEED: Three electrolysis cells in series with one ammeter, containing Ag⁺, Cu²⁺ and Al³⁺ solutions; under each cathode a stack of electrons showing 1, 2 and 3 electrons per metal atom deposited.
+K: Moles of product = moles of electrons ÷ electrons in the **half-equation**; then mass = n × Aᵣ or **volume** = n × 24.0 dm³ at room conditions.
+H: Finding the Avogadro constant by electrolysis @3
+P: Electrolyse copper(II) sulfate solution with **copper electrodes**. Clean, dry and weigh the cathode, then pass a steady current measured with an ammeter, keeping it constant with a variable resistor, for a timed period. Wash the cathode with water and then propanone, dry it and weigh it again.
+P: From the results: the charge passed is Q = It; the number of electrons is Q ÷ e, where e = 1.60 × 10⁻¹⁹ C; the moles of copper are the mass gained ÷ 63.5; and Cu²⁺ + 2e⁻ → Cu means the moles of electrons are twice that. The **Avogadro constant** is the number of electrons divided by the moles of electrons.
+DNEED: An electrolysis cell: a beaker of copper(II) sulfate solution with two copper plates dipping in; leads go to a d.c. supply through an ammeter and a variable resistor in series. The plate on the negative side is labelled "cathode: weighed before and after".
+X: A current of 0.500 A is passed for 30.0 minutes, and the cathode gains 0.296 g of copper. Calculate a value of the Avogadro constant. (e = 1.60 × 10⁻¹⁹ C, Aᵣ Cu = 63.5)
+> Q = It = 0.500 × 1800 = 900 C.
+> Number of electrons = 900 ÷ 1.60 × 10⁻¹⁹ = 5.63 × 10²¹.
+> Moles of Cu = 0.296 ÷ 63.5 = 0.00466 mol, so moles of electrons = 2 × 0.00466 = 0.00932 mol.
+> L = 5.63 × 10²¹ ÷ 9.32 × 10⁻³ = 6.04 × 10²³ mol⁻¹.
+!: "The anode should be weighed, because it loses copper." The anode can lose small pieces that fall off without being dissolved, so its loss in mass is less reliable than the cathode's gain.
+M2@3: Why is the cathode rinsed with propanone before it is reweighed? | Propanone evaporates quickly, so the cathode dries fast without heating | Propanone dissolves excess copper from the cathode | Propanone reacts with copper sulfate left on the cathode | Propanone increases the mass of copper deposited | Water washes off the solution, and volatile propanone removes the water so the cathode dries quickly; strong heating could oxidise the copper.
+SA3@3: Explain why the cathode, and not the anode, is weighed when finding the Avogadro constant by electrolysis. | The copper deposited on the cathode stays on it, so its gain in mass is reliable. The anode can lose small pieces of copper that fall off without dissolving, so its loss in mass would be too large. | Copper deposited firmly on the cathode ; Anode loses pieces that fall off ; So anode loss is unreliable
+K: Weigh the **cathode** before and after passing a measured current for a measured time; L = (It ÷ e) ÷ (2 × moles of Cu deposited).
+EXAM3#chemistry-u21-183-e1@1,2: Calculate the mass of aluminium deposited when a current of 0.800 A is passed through molten aluminium oxide for 2.00 hours. (F = 96 500 C mol⁻¹, Aᵣ Al = 27.0) | 3 | Q = 0.800 × 7200 = 5760 C. Moles of electrons = 5760 ÷ 96 500 = 0.0597 mol. Al³⁺ + 3e⁻ → Al, so moles of Al = 0.0199 mol, and mass = 0.0199 × 27.0 = 0.537 g. | Q = 5760 C ; Moles of Al = 0.0597 ÷ 3 = 0.0199 mol ; → Mass = 0.537 g | Using time in hours or minutes ; Forgetting to divide by 3 ; Using 24.0 dm³ for a solid |  | Convert time to seconds first, then use the half-equation ratio. Carry unrounded values to the end.
+EXAM3#chemistry-u21-183-e2@3: Describe how a value for the Avogadro constant can be found by electrolysing copper(II) sulfate solution. | 3 | Weigh cathode before and after the experiment: it must be clean and dry, then rinsed and dried again before reweighing. Measure constant current and time while passing electricity through copper(II) sulfate solution with copper electrodes. The number of electrons is It ÷ e, and the number of electrons divided by twice the moles of copper gives L: L = (It ÷ e) ÷ (2 × mass gained ÷ 63.5). | Weigh cathode before and after ; Measure constant current and time ; → Number of electrons divided by twice the moles of copper gives L | Weighing the anode only ; Leaving out the factor of 2 ; Not measuring the current |  | Say what is measured and how each measurement feeds into the calculation; the factor of 2 comes from Cu²⁺ + 2e⁻ → Cu.
+EXAM2#chemistry-u21-183-e3@1: State the relationship between the Faraday constant, the Avogadro constant and the charge on an electron. | 2 | The Faraday constant equals the Avogadro constant times the electron charge, F = L × e, because it is the Avogadro constant multiplied by the charge on one electron, because it is the charge on one mole of electrons. | Faraday constant equals the Avogadro constant times the electron charge ; Faraday constant is the charge on one mole of electrons | Writing F = L ÷ e ; Saying F is the charge on one electron ; Using the mass of an electron |  | Give the equation and say what each symbol means.
+EV: established | The mass or volume liberated in electrolysis follows from Q = It, the Faraday constant and the half-equation.
+EV: established | Weighing copper deposited by a measured charge gives a value of the Avogadro constant close to 6.02 × 10²³ mol⁻¹.
+T: Charge | The quantity of electricity passed, Q = It, in coulombs
+T: Faraday constant | The charge on one mole of electrons, about 96 500 C mol⁻¹
+T: Avogadro constant | The number of particles in one mole, about 6.02 × 10²³ mol⁻¹
+T: Half-equation | An equation showing the electrons gained or lost at one electrode
+T: Cathode | The negative electrode, where reduction happens
+Q: How is the charge passed in electrolysis calculated? | Q = It, with the current in amps and the time in seconds.
+Q: What is the Faraday constant? | The charge on one mole of electrons, F = Le, about 96 500 C mol⁻¹.
+Q: How many moles of electrons deposit one mole of copper? | Two, because Cu²⁺ + 2e⁻ → Cu.
+Q: How is the Avogadro constant found by electrolysis? | Divide the number of electrons (It ÷ e) by the moles of electrons (2 × moles of copper deposited).
+SUM: The charge passed in electrolysis is Q = It, and moles of electrons = Q ÷ F, where F is about 96 500 C mol⁻¹.
+SUM: The half-equation converts moles of electrons into moles, mass or gas volume of substance liberated.
+SUM: The Faraday constant is the Avogadro constant times the charge on one electron, F = Le.
+SUM: Weighing the copper deposited at a cathode by a measured current and time gives a value of the Avogadro constant.
+SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 24.1 "Electrolysis" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
+
+## Charge and amounts in electrolysis
+TIER: AI-checked
+S: In electrolysis an electric current drives a reaction that would not happen by itself, and every particle that changes at an electrode does so by gaining or losing electrons. Measuring the current and the time tells you how much charge has flowed through the cell. Because a mole of electrons always carries the same charge, that total turns straight into moles of electrons, and the half-equation at each electrode then gives the mass of metal plated or the volume of gas released. Electroplating firms and metal refiners use exactly this arithmetic to control how much metal they deposit.
+LV: A level · AS and A level
+O: Calculate the quantity of charge that flows in electrolysis from the current and the time, using Q = It
+O: Convert a quantity of charge into moles of electrons using the Faraday constant
+O: Use half-equations to calculate the mass or volume of product formed at an electrode
+REQ: cambridge-cambridge-a-level-chemistry-9701:24.1.2 @1
+H: Charge from current and time @1
+HOOK: A battery charger shows a current of 2 A for an hour, while a phone's power meter shows 0.5 A for four hours. Before you read on, think: which one has pushed more electrons through the circuit?
+P: An electric current is a flow of charge. The **quantity of charge**, Q, that passes a point in a circuit is the current multiplied by the time it flows for: **Q = It**. Charge is measured in coulombs (C), current in amperes (A) and time in seconds (s), so one coulomb is the charge carried by a current of one ampere in one second.
+P: In an electrolysis cell the same charge flows through the wires, through the electrolyte as moving ions, and across each electrode as electrons are gained or lost. So Q = It gives the total charge that has driven the reactions at the electrodes. Before you substitute:
+- **Current**: convert milliamperes to amperes by dividing by 1000.
+- **Time**: convert minutes to seconds by multiplying by 60, and hours to seconds by multiplying by 3600.
+- **Answer**: give the charge in coulombs, to the same number of significant figures as the data.
+D: chem-equation-particles
+DNEED: An electrolysis circuit: a d.c. supply, an ammeter and a variable resistor in series with a beaker of copper(II) sulfate solution and two copper electrodes, with arrows showing electrons flowing in the wires and Cu²⁺ ions moving to the cathode, labelled Q = It.
+X: A current of 0.500 A is passed through copper(II) sulfate solution for 30.0 minutes. Calculate the charge that flows.
+> Convert the time: 30.0 × 60 = 1800 s.
+> Q = It = 0.500 × 1800 = 900 C.
+!: "You can put the time in minutes straight into Q = It." The coulomb is defined using seconds, so a time in minutes gives a charge 60 times too small. Always convert first.
+NUM1@1: A current of 0.250 A flows through an electrolysis cell for 40.0 minutes. Calculate the charge passed in coulombs. | 600 | 1 | C | The time is 40.0 × 60 = 2400 s. Then Q = It = 0.250 × 2400 = 600 C.
+M2@1: A current of 3.00 A flows for 2.00 minutes. What quantity of charge passes? | 360 C | 6.00 C | 180 C | 3600 C | The time is 2.00 × 60 = 120 s, so Q = 3.00 × 120 = 360 C. 6.00 C comes from leaving the time in minutes, 180 C from using 60 s, and 3600 C from treating the minutes as hours.
+K: The **quantity of charge** in electrolysis is **Q = It**, with the current in amperes and the time in seconds, giving Q in coulombs.
+H: Charge and moles of electrons @2
+P: Every electron carries the same tiny charge, 1.60 × 10⁻¹⁹ C. A mole of electrons therefore carries 6.02 × 10²³ × 1.60 × 10⁻¹⁹ = 9.65 × 10⁴ C. This value is the **Faraday constant**, F, the charge on one mole of electrons, 96 500 C mol⁻¹.
+P: To change a charge into moles of electrons, divide by the Faraday constant: n(e⁻) = Q ÷ F. This is the step that links an electrical measurement to the mole calculations you already use for reacting quantities.
+X: A current of 2.00 A flows for 965 s. How many moles of electrons pass through the cell?
+> Q = It = 2.00 × 965 = 1930 C.
+> n(e⁻) = Q ÷ F = 1930 ÷ 96 500 = 0.0200 mol.
+!: "One coulomb is one mole of electrons." A coulomb is a very small amount on the mole scale: it takes 96 500 C to deliver a single mole of electrons.
+NUM2@2: A current of 1.20 A flows for 25.0 minutes. Calculate the number of moles of electrons that pass. | 0.0187 | 0.0002 | mol | The time is 25.0 × 60 = 1500 s, so Q = 1.20 × 1500 = 1800 C. Then n(e⁻) = 1800 ÷ 96500 = 0.0187 mol.
+M2@2: What does the Faraday constant represent? | The charge carried by one mole of electrons | The charge carried by one electron | The current needed to deposit one mole of metal | The number of electrons in one coulomb | F is the charge on a mole of electrons, 96 500 C mol⁻¹. The charge on one electron is 1.60 × 10⁻¹⁹ C, and the moles of metal deposited depend on the charge on its ion as well as on F.
+K: The **Faraday constant**, F = 96 500 C mol⁻¹, is the charge on one mole of electrons, so **n(e⁻) = Q ÷ F**.
+H: Mass and volume of products @3
+P: The half-equation at an electrode gives the ratio of moles of electrons to moles of product. Cu²⁺ + 2e⁻ → Cu needs 2 mol of electrons for each mole of copper, while Ag⁺ + e⁻ → Ag needs only 1 mol. At the cathode in acid, 2H⁺ + 2e⁻ → H₂ needs 2 mol of electrons for each mole of hydrogen gas.
+P: The full route is: current and time → charge (Q = It) → moles of electrons (÷ F) → moles of product (half-equation ratio) → mass (× Aᵣ) or gas volume (× 24.0 dm³ mol⁻¹ at room conditions).
+DNEED: A flow chart of five boxes joined by labelled arrows: current I and time t → charge Q (× , Q = It) → moles of electrons (÷ F) → moles of product (× half-equation ratio) → mass (× Aᵣ) or gas volume (× 24.0 dm³ mol⁻¹).
+X: A current of 2.00 A is passed through copper(II) sulfate solution for 965 s. Calculate the mass of copper deposited at the cathode. (Aᵣ: Cu = 63.5)
+> From the section above, n(e⁻) = 0.0200 mol.
+> Cu²⁺ + 2e⁻ → Cu, so n(Cu) = 0.0200 ÷ 2 = 0.0100 mol.
+> Mass of copper = 0.0100 × 63.5 = 0.635 g.
+X: The same charge is passed through dilute sulfuric acid. What volume of hydrogen forms at room conditions?
+> 2H⁺ + 2e⁻ → H₂, so n(H₂) = 0.0200 ÷ 2 = 0.0100 mol.
+> Volume = 0.0100 × 24.0 = 0.240 dm³.
+!: "The same charge always deposits the same number of moles of metal." It depends on the charge on the ion: the charge that deposits 1 mol of silver from Ag⁺ deposits only 0.5 mol of copper from Cu²⁺.
+NUM3@3: A current of 1.50 A is passed through silver nitrate solution for 20.0 minutes. Calculate the mass of silver deposited. (Aᵣ: Ag = 107.9) | 2.01 | 0.02 | g | The time is 20.0 × 60 = 1200 s, so Q = 1.50 × 1200 = 1800 C and n(e⁻) = 1800 ÷ 96500 = 0.01865 mol. Each Ag⁺ takes one electron, so n(Ag) is also 0.01865 mol. Mass of silver = 0.01865 × 107.9 = 2.01 g.
+M2@3: Two cells, one with Ag⁺ ions and one with Cu²⁺ ions, are connected in series so the same charge passes through both. What is the ratio of moles of silver to moles of copper deposited? | 2 : 1 | 1 : 1 | 1 : 2 | 108 : 63.5 | Each Ag⁺ needs one electron but each Cu²⁺ needs two, so the same number of electrons deposits twice as many moles of silver as of copper. The ratio of the Aᵣ values would compare masses, not moles.
+SA2@3: Explain why passing the same charge deposits twice as many moles of silver as of copper. | Each Ag⁺ ion needs one electron to become an atom, but each Cu²⁺ ion needs two electrons. So the same moles of electrons deposit twice as many moles of silver as moles of copper. | Ag⁺ needs one electron per atom but Cu²⁺ needs two electrons per atom ; So the same moles of electrons deposit twice as many moles of silver
+K: Go from **Q = It** to **n(e⁻) = Q ÷ F**, then use the **half-equation** ratio to find moles of product, and finally its mass or gas volume.
+EXAM2#chemistry-u21-188-e1@1: Calculate the quantity of charge that flows when a current of 0.150 A is passed through an electrolyte for 2.00 hours. | 2 | The time is 2.00 × 3600 = 7200 s. Q = It = 0.150 × 7200 = 1080 C. | Time converted to 7200 s ; Q = 0.150 × 7200 = 1080 C | Using the time in hours or minutes ; Giving the answer without the unit C ; Dividing the current by the time |  | One mark for the time in seconds and one for the charge with its unit. An answer of 0.300 C or 18.0 C shows the time was not converted.
+EXAM2#chemistry-u21-188-e2@2: Calculate the number of moles of electrons that pass when a current of 2.50 A flows through a cell for 1930 s. (F = 96 500 C mol⁻¹) | 2 | Q = It = 2.50 × 1930 = 4825 C. n(e⁻) = 4825 ÷ 96 500 = 0.0500 mol. | Q = 2.50 × 1930 = 4825 C ; n(e⁻) = 4825 ÷ 96 500 = 0.0500 mol | Multiplying by F instead of dividing ; Using the charge on one electron instead of F ; Stopping at the charge |  | The second mark can follow from a wrong charge if it is correctly divided by F.
+EXAM3#chemistry-u21-188-e3@3: Calculate the mass of copper deposited at the cathode when a current of 0.800 A is passed through copper(II) sulfate solution for 45.0 minutes. (Aᵣ: Cu = 63.5; F = 96 500 C mol⁻¹) | 3 | Q = 0.800 × 2700 = 2160 C. n(e⁻) = 2160 ÷ 96 500 = 0.0224 mol, and Cu²⁺ + 2e⁻ → Cu gives n(Cu) = 0.0112 mol. Mass of copper = 0.0112 × 63.5 = 0.711 g. | Q = 0.800 × 2700 = 2160 C ; n(e⁻) = 0.0224 mol and n(Cu) = 0.0112 mol ; Mass of copper = 0.711 g | Forgetting to halve the moles of electrons for Cu²⁺ ; Leaving the time in minutes ; Multiplying the moles by 2 instead of dividing |  | The half-equation step is the one most often missed: an answer of 1.42 g shows the moles of electrons were used as moles of copper.
+EV: established | The charge that flows in a circuit equals the current multiplied by the time.
+EV: established | The Faraday constant, about 96 500 C mol⁻¹, is the charge on one mole of electrons, so charge can be converted into moles of electrons.
+EV: established | The amount of product at an electrode is fixed by the charge passed and by the number of electrons in its half-equation.
+T: Quantity of charge | The charge that flows, Q = It, measured in coulombs
+T: Coulomb | The unit of charge: the charge carried by one ampere flowing for one second
+T: Faraday constant | The charge on one mole of electrons, 96 500 C mol⁻¹
+T: Half-equation | An equation showing the electrons gained or lost by one species at an electrode
+Q: How do you calculate the charge passed in electrolysis? | Q = It, with the current in amperes and the time in seconds.
+Q: What is the Faraday constant? | The charge on one mole of electrons, 96 500 C mol⁻¹.
+Q: How do you find moles of electrons from a charge? | Divide the charge in coulombs by the Faraday constant.
+Q: How many moles of electrons deposit one mole of copper from Cu²⁺? | Two, because Cu²⁺ + 2e⁻ → Cu.
+SUM: The charge passed in electrolysis is Q = It, using amperes and seconds to give coulombs.
+SUM: Dividing the charge by the Faraday constant, 96 500 C mol⁻¹, gives the moles of electrons.
+SUM: The half-equation ratio turns moles of electrons into moles of product, and then into a mass or a gas volume.
+SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 24.1 "Electrolysis" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
+
+## Heating solids: sublimation and heating to constant mass
+TIER: AI-checked
+S: Heating a solid can change it in different ways. Some solids, like iodine, skip the liquid state and turn straight into a gas, then turn back into a solid when the gas touches something cold. Other solids lose water or break down into new substances when they are heated, and to be sure that change has finished you keep heating and weighing until the mass stops changing. Both ideas come up in practical work, from purifying a solid to working out how much water is locked inside a crystal.
+LV: GCSE · Foundation and Higher
+O: Describe what you see when solid iodine is heated and explain what sublimation means
+O: Explain how heating to constant mass makes sure that all the water of crystallisation is removed, or that a thermal decomposition is complete
+REQ: ccea-gcse-chemistry:3.1.87 @1
+REQ: ccea-gcse-chemistry:3.1.116 @2
+H: Iodine and sublimation @1
+HOOK: Gently warm a few grey-black crystals of iodine in a test tube and a purple cloud appears, but no liquid ever forms. Before you read on, think: where did the liquid state go?
+P: Most solids melt into a liquid before they boil. **Sublimation** is when a solid turns directly into a gas, without becoming a liquid first. The reverse change, from gas straight back to solid, is called **deposition**.
+P: Iodine is a shiny grey-black solid. When it is heated gently:
+- **Vapour**: a purple vapour forms above the solid and fills the tube.
+- **No liquid**: the solid gets smaller, but little or no liquid is seen.
+- **Crystals return**: where the purple vapour touches a cold surface, such as a test tube of cold water held in the mouth of the tube, shiny grey-black crystals form again.
+P: Iodine vapour is harmful, so the heating is done in a fume cupboard. Solid carbon dioxide, dry ice, also sublimes, which is why it leaves no puddle behind.
+D: chem-solid-types
+DNEED: A boiling tube held at an angle over a gentle Bunsen flame with a few grey-black iodine crystals at the bottom, purple vapour filling the tube, and a test tube of cold water in its mouth with grey-black crystals forming on the outside, labelled sublimation (solid → gas) and deposition (gas → solid).
+!: "The purple vapour is a new substance." It is still iodine, I₂, only as a gas; when it cools it turns back into the same grey-black solid, so sublimation is a physical change.
+M2@1: What is seen when iodine vapour meets a cold surface? | Grey-black crystals form | A purple liquid forms | A white powder forms | Nothing, the vapour stays as a gas | The vapour turns straight back into solid iodine, which is grey-black and shiny. No liquid forms because this is the reverse of sublimation.
+K: **Sublimation** is a solid turning straight into a gas: grey-black iodine gives a **purple vapour** that forms grey-black crystals again on a cold surface.
+H: Heating to constant mass @2
+P: Many salts form crystals that contain water molecules locked into their structure, called **water of crystallisation**. Blue hydrated copper(II) sulfate, CuSO₄·5H₂O, has five water molecules for each CuSO₄. Heating drives the water off, and the solid turns into white **anhydrous** copper(II) sulfate.
+P: To be sure all the water has gone, you **heat to constant mass**:
+- **Weigh**: weigh an empty crucible, then the crucible with the hydrated salt.
+- **Heat**: heat the crucible strongly for a few minutes.
+- **Cool and weigh**: let it cool, ideally in a desiccator so it cannot take water back from the air, then weigh it.
+- **Repeat**: heat, cool and weigh again until two readings in a row are the same. The mass then cannot fall any further, so all the water has been removed.
+DNEED: A flow chart loop for heating to constant mass: weigh crucible and hydrated salt → heat strongly → cool in a desiccator → weigh → decision box "same as last mass?" with "no" looping back to heat and "yes" leading to "all water removed"; beside it, blue CuSO₄·5H₂O turning to white anhydrous CuSO₄.
+P: The same method makes sure a thermal decomposition has finished. Green copper(II) carbonate breaks down to black copper(II) oxide and carbon dioxide, CuCO₃ → CuO + CO₂. Once the mass stops falling, no more carbon dioxide is being given off, so all the carbonate has decomposed.
+X: 2.50 g of hydrated copper(II) sulfate, CuSO₄·xH₂O, is heated to constant mass. 1.60 g of anhydrous CuSO₄ is left. Find x. (Mᵣ: CuSO₄ = 159.5, H₂O = 18)
+> Mass of water lost = 2.50 − 1.60 = 0.90 g.
+> Moles of CuSO₄ = 1.60 ÷ 159.5 = 0.0100 mol. Moles of H₂O = 0.90 ÷ 18 = 0.050 mol.
+> Ratio = 0.050 ÷ 0.0100 = 5, so x = 5 and the formula is CuSO₄·5H₂O.
+!: "Heating once for a long time is enough." You cannot tell the reaction has finished from one weighing; only two equal masses in a row show that nothing more is being lost.
+MS1@2: Which steps help to make sure that all the water of crystallisation has been removed? | Reheat and reweigh until two masses in a row are the same ; Cool the crucible in a desiccator before weighing | Weigh the crucible while it is still hot ; Heat once and record the mass straight away ; Add water to the crucible before reheating | Repeating until the mass is constant shows no more water is being lost, and a desiccator stops the anhydrous salt absorbing water from the air. Weighing hot gives unreliable readings, one heating gives no proof the change is complete, and adding water undoes the experiment.
+NUM2@2: 3.00 g of a hydrated salt is heated to constant mass and 1.92 g of anhydrous salt is left. Calculate the mass of water of crystallisation that was removed. | 1.08 | 0.01 | g | The mass of water lost is the difference between the masses before and after heating: 3.00 − 1.92 = 1.08 g.
+M2@2: What colour change is seen when hydrated copper(II) sulfate is heated to constant mass? | Blue to white | White to blue | Green to black | Blue to black | Losing its water of crystallisation turns blue CuSO₄·5H₂O into white anhydrous CuSO₄. White to blue is the reverse, when water is added, and green to black is copper(II) carbonate decomposing.
+SA2@2: Explain why the crucible is cooled in a desiccator before it is weighed. | A desiccator keeps the air around the crucible dry, so the anhydrous salt cannot absorb water from the air as it cools. Otherwise its mass would rise and the water lost would seem too small. | The desiccator keeps the air dry so the anhydrous salt cannot absorb water ; Otherwise the mass rises and the water lost seems too small
+K: **Heat to constant mass** (heat, cool, weigh, repeat until two masses match) to be sure all the **water of crystallisation** has gone or a thermal decomposition is complete.
+EXAM3#chemistry-u21-190-e1@1: Describe what you would see when a few crystals of iodine are heated gently in a boiling tube with a test tube of cold water held in its mouth, and name the change of state of the heated solid. | 3 | A purple vapour forms in the tube, and shiny grey-black crystals form on the cold surface of the test tube. The change is sublimation, the solid turning directly into a gas. | Purple vapour forms ; Grey-black (shiny) crystals form on the cold surface ; Sublimation, solid turning directly into a gas | Saying the iodine melts into a liquid ; Describing the vapour as brown or colourless ; Calling the change evaporation |  | The name must be sublimation; evaporation or boiling would need a liquid, which does not form.
+EXAM2#chemistry-u21-190-e2@2: Explain why a student heating hydrated magnesium sulfate in a crucible should heat it to constant mass. | 2 | She should heat, cool and reweigh until the mass no longer changes, with two masses in a row the same. This shows that all the water of crystallisation has been driven off. | Heat, cool and reweigh until the mass no longer changes ; Shows that all the water has been removed | Saying "to make it more accurate" with no reason ; Saying the mass should keep increasing ; Weighing only once |  | The second mark needs the reason: no more water is being lost, so the salt is fully anhydrous.
+EXAM3#chemistry-u21-190-e3@2: Calculate the value of x when 4.93 g of hydrated magnesium sulfate, MgSO₄·xH₂O, is heated to constant mass, leaving 2.41 g of anhydrous MgSO₄. (Mᵣ: MgSO₄ = 120, H₂O = 18) | 3 | Mass of water = 4.93 − 2.41 = 2.52 g. Moles of MgSO₄ = 2.41 ÷ 120 = 0.0201 mol and moles of water = 2.52 ÷ 18 = 0.140 mol. Ratio = 0.140 ÷ 0.0201 = 7, so the value of x is 7, so the formula is MgSO₄·7H₂O. | Mass of water = 2.52 g ; Moles of MgSO₄ = 0.0201 and moles of H₂O = 0.140 ; Value of x is 7, so the formula is MgSO₄·7H₂O | Dividing the masses without changing them to moles ; Using 4.93 g as the mass of MgSO₄ ; Giving x as a decimal instead of a whole number |  | The ratio of moles is 6.97, which rounds to 7; x must be a whole number because it counts water molecules.
+EV: established | Iodine sublimes on heating, forming a purple vapour that turns back to solid on a cold surface.
+EV: established | Heating until the mass no longer changes shows that all the water of crystallisation has been lost or a decomposition is complete.
+T: Sublimation | A solid turning directly into a gas without melting
+T: Deposition | A gas turning directly into a solid
+T: Water of crystallisation | Water molecules held within the crystal structure of a salt
+T: Anhydrous | Containing no water of crystallisation
+T: Constant mass | A mass that stays the same over two heatings in a row
+Q: What is sublimation? | A solid changing directly into a gas without melting.
+Q: What do you see when iodine is heated? | A purple vapour forms and grey-black crystals reform on a cold surface.
+Q: What is water of crystallisation? | Water molecules held within the crystals of a salt.
+Q: Why heat to constant mass? | Two equal masses show all the water has gone or the decomposition is complete.
+SUM: Sublimation is a solid turning straight into a gas; heated iodine gives a purple vapour that reforms grey-black crystals on a cold surface.
+SUM: Water of crystallisation is driven off by heating, turning a hydrated salt into the anhydrous salt.
+SUM: Heating to constant mass means heating, cooling and weighing until two masses agree, which shows the change is complete.
+SRC: CCEA, GCSE Chemistry specification, Unit 1 "Structures, Trends, Chemical Reactions, Quantitative Chemistry and Analysis" | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
+SRC: OpenStax, Chemistry 2e, section 10.3 "Phase Transitions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions
+
+## Hard water and how to soften it
+TIER: AI-checked
+S: Water that has run through chalk or limestone picks up dissolved calcium and magnesium ions, and we call it hard water. It is reluctant to lather with soap and it leaves limescale in kettles and pipes. This lesson explains the two kinds of hardness, the three ways of softening water (boiling, adding washing soda and ion exchange), and how to weigh up which method suits a job.
+LV: GCSE · Foundation and Higher
+O: Explain what makes water hard, and tell temporary hardness from permanent hardness
+O: Describe how boiling, adding sodium carbonate and ion exchange each remove hardness from water
+O: Compare the advantages and disadvantages of the different methods of softening water
+REQ: wjec-gcse-chemistry:1.3.41 @2,3
+H: Hard and soft water @1
+HOOK: Shake some soap solution with rain water and you get a thick froth at once. Do the same with tap water in a chalk area and you get a grey, greasy scum with hardly any bubbles. Before you read on, think: what could be in the tap water that the rain water lacks?
+P: Rain water contains almost no dissolved minerals, so it is **soft**. As it trickles through rocks such as limestone and chalk, it dissolves small amounts of calcium and magnesium compounds. Water that contains dissolved **calcium ions**, Ca²⁺, and **magnesium ions**, Mg²⁺, is called **hard water**.
+P: The calcium and magnesium ions react with soap to form an insoluble solid called **scum**, so much more soap is needed before a lather forms. There are two kinds of hardness:
+- **Temporary hardness** is caused by dissolved calcium hydrogencarbonate, Ca(HCO₃)₂, and is removed by boiling
+- **Permanent hardness** is caused by dissolved calcium sulfate (and magnesium salts) and is not removed by boiling
+DNEED: Two test tubes side by side, each half full of water and shaken with soap solution. Left tube labelled "Soft water" with a tall froth of lather on top. Right tube labelled "Hard water (Ca²⁺, Mg²⁺)" with little lather and grey flecks of scum floating in the water, labelled "scum".
+X: Three water samples are boiled, cooled and shaken with the same volume of soap solution. Sample A lathers easily before and after boiling. Sample B needs a lot of soap before boiling but little after. Sample C needs a lot of soap both before and after boiling. What kind of water is each sample?
+> Sample A lathers easily from the start, so it is soft water.
+> Sample B becomes soft when boiled, so it has only temporary hardness.
+> Sample C is still hard after boiling, so it has permanent hardness.
+!: "Hard water is water with bits of solid in it." Hard water looks clear: the calcium and magnesium are dissolved as ions. Solids only appear when the water is heated or reacts with soap.
+M1@1: Which ions make water hard? | Calcium and magnesium ions | Sodium and potassium ions | Chloride and nitrate ions | Hydrogen and hydroxide ions | Dissolved Ca²⁺ and Mg²⁺ ions react with soap to form scum. Sodium, potassium, chloride and nitrate ions do not form scum.
+SA2@1: Explain the difference between temporary and permanent hardness. | Temporary hardness, caused by calcium hydrogencarbonate, is removed by boiling; permanent hardness, caused by calcium sulfate, is not removed by boiling. | Temporary: calcium hydrogencarbonate, removed by boiling ; Permanent: calcium sulfate, not removed by boiling
+K: **Hard water** contains dissolved **calcium** and **magnesium** ions that form scum with soap; **temporary hardness** is removed by boiling but **permanent hardness** is not.
+H: Ways of softening water @2
+HOOK: The white crust inside a kettle in a chalk area is not dirt from the tap. Before you read on, think: where did that solid come from, if the water going in was perfectly clear?
+P: To soften water, the calcium and magnesium ions must be taken out of solution. There are three common ways to do this.
+P: **Boiling.** Heating breaks down calcium hydrogencarbonate into calcium carbonate, which is insoluble: Ca(HCO₃)₂(aq) → CaCO₃(s) + H₂O(l) + CO₂(g). The calcium carbonate forms the **limescale** found in kettles. Boiling cannot touch calcium sulfate, so it removes only temporary hardness.
+P: **Adding washing soda.** Washing soda is sodium carbonate, Na₂CO₃. Its carbonate ions join with calcium ions to make a precipitate of calcium carbonate: Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s). This works whatever the calcium was dissolved as, so it removes both temporary and permanent hardness.
+P: **Ion exchange.** The water passes through a column packed with a resin that holds sodium ions (or hydrogen ions). Calcium and magnesium ions stick to the resin and sodium ions are released in their place, so both kinds of hardness are removed. When the resin is full of calcium ions it is **regenerated** by washing it with concentrated sodium chloride solution.
+DNEED: A vertical ion-exchange column packed with resin beads, each bead labelled Na⁺. An arrow at the top labelled "hard water in: Ca²⁺, Mg²⁺", an arrow at the bottom labelled "soft water out: Na⁺". A side panel shows one bead swapping: Ca²⁺ arrives and 2Na⁺ leave. A note beside the column: "regenerate with concentrated NaCl solution".
+X: A sample of hard water contains 0.0020 mol of calcium ions. What mass of sodium carbonate, Na₂CO₃, is needed to remove them? (A_r: Na 23, C 12, O 16)
+> Ca²⁺ + CO₃²⁻ → CaCO₃, so 1 mol of carbonate removes 1 mol of calcium ions: 0.0020 mol of Na₂CO₃ is needed.
+> M_r of Na₂CO₃ = (2 × 23) + 12 + (3 × 16) = 106.
+> Mass = 0.0020 × 106 = 0.21 g.
+!: "Ion exchange takes all the ions out of the water." It only swaps them: calcium and magnesium ions are replaced by sodium ions, so the softened water still contains dissolved ions.
+M2@2: Which method removes temporary hardness but not permanent hardness? | Boiling | Adding sodium carbonate | Ion exchange | Adding washing soda then filtering | Boiling breaks down calcium hydrogencarbonate but leaves calcium sulfate in solution. Sodium carbonate (washing soda) and ion exchange remove both kinds.
+MS1@2: Which statements about ion exchange are correct? | Calcium ions are held on the resin and sodium ions are released ; The resin is regenerated with concentrated sodium chloride solution | It removes temporary hardness only ; It works by boiling the water inside the column | Ion exchange swaps calcium and magnesium ions for sodium ions, so it removes both kinds of hardness, and salt solution recharges the resin. No heating is involved.
+SA2@2: Give the ionic equation for softening water with washing soda and explain why it removes permanent hardness. | Ca²⁺ + CO₃²⁻ → CaCO₃; the carbonate ions precipitate the calcium ions whatever salt they came from, including calcium sulfate. | Ca²⁺ + CO₃²⁻ → CaCO₃ ; Removes calcium ions from any salt, including calcium sulfate
+K: **Boiling** turns calcium hydrogencarbonate into insoluble calcium carbonate (temporary hardness only); **washing soda** precipitates calcium carbonate and **ion exchange** swaps Ca²⁺ and Mg²⁺ for Na⁺, removing both kinds.
+H: Choosing a method @3
+P: No method is best for every job. Each has gains and drawbacks:
+- **Boiling**: needs no chemicals, but uses a lot of energy, removes only temporary hardness and leaves limescale that clogs kettles and boilers
+- **Washing soda**: cheap and removes both kinds of hardness, so it is used in laundry, but the solid calcium carbonate stays in the water and the water is not fit to drink
+- **Ion exchange**: removes both kinds and runs continuously in a home softener, but the unit costs money, the resin must be regenerated with salt, and the softened water contains extra sodium ions
+DNEED: A comparison table with three columns headed Boiling, Washing soda and Ion exchange, and four rows: "Removes temporary hardness" (tick, tick, tick), "Removes permanent hardness" (cross, tick, tick), "Main advantage" (no chemicals; cheap; continuous, removes both) and "Main drawback" (energy cost and limescale; solid left in water; cost and added Na⁺).
+P: Hard water is not all bad. Its calcium is good for teeth and bones, some people prefer its taste, and the thin layer of limescale inside old lead pipes stops lead dissolving into the water. Because ion-exchanged water contains more sodium, many homes keep one tap of unsoftened water for drinking and for making up baby feed.
+X: A family in a hard-water area wants to stop limescale building up in its hot water system, but still wants water suitable for drinking. Suggest a sensible plan.
+> Boiling would only form more limescale in the system, so it does not help.
+> Washing soda would leave solid in the water and make it unfit to drink.
+> Fit an ion-exchange softener on the supply to the hot water system and keep a separate unsoftened cold tap for drinking, so no extra sodium is drunk.
+!: "Soft water is always better than hard water." Soft water saves soap and stops limescale, but hard water supplies calcium for teeth and bones and can taste better, so the choice depends on what the water is for.
+M1@3: What is a disadvantage of softening drinking water by ion exchange? | It adds sodium ions to the water | It removes only temporary hardness | It leaves calcium carbonate in the water | It needs the water to be boiled first | The resin releases sodium ions in place of calcium and magnesium. It removes both kinds of hardness, leaves no precipitate and needs no boiling.
+SA2@3: Give one advantage and one disadvantage of using washing soda to soften water. | Advantage: it is cheap and removes both temporary and permanent hardness. Disadvantage: the calcium carbonate precipitate stays in the water, so it cannot be used for drinking water. | Cheap or removes both kinds of hardness ; Precipitate stays in the water or not suitable for drinking
+K: **Boiling** is simple but costly in energy and only removes temporary hardness; **washing soda** is cheap but leaves a solid; **ion exchange** removes both kinds but costs more and adds **sodium** ions.
+EXAM3#chemistry-u21-195-e1@1: Explain why hard water forms scum with soap, and why rain water does not. | 3 | Water that has passed through limestone or chalk contains dissolved calcium and magnesium ions. These ions react with soap to form an insoluble scum. Rain water has not passed through rock, so it contains almost none of these ions and lathers easily. | Hard water contains dissolved calcium (or magnesium) ions from rocks such as limestone ; These ions react with soap to form insoluble scum ; → Rain water has almost no dissolved calcium or magnesium, so no scum forms | Saying hard water contains solid particles ; Naming sodium ions as the cause of hardness ; Not saying why rain water is different |  | Name the ions, say what they do to soap, then link back to rain water to earn the final mark.
+EXAM3#chemistry-u21-195-e2@2: Describe how ion exchange softens hard water, and how the resin is made ready to use again. | 3 | The hard water passes through a resin that holds sodium ions. Calcium and magnesium ions are taken up by the resin and sodium ions go into the water instead. When the resin is full, it is washed with concentrated sodium chloride solution, which puts sodium ions back on it. | Water passes through a resin holding sodium (or hydrogen) ions ; Calcium and magnesium ions are swapped for sodium ions ; Resin regenerated with concentrated sodium chloride solution | Saying the resin removes all ions ; Saying ion exchange only removes temporary hardness ; Forgetting to describe regeneration |  | One mark for what the resin holds, one for the swap and one for regeneration with salt solution.
+EXAM3#chemistry-u21-195-e3@3: Evaluate boiling and adding washing soda as ways of softening water. | 3 | Boiling needs no chemicals but uses a lot of energy and removes only temporary hardness, leaving limescale. Washing soda is cheap and removes both kinds of hardness, but the precipitate stays in the water so it cannot be drunk. Washing soda is better for laundry, while boiling is only useful for small amounts of temporarily hard water. | Boiling: no chemicals but uses energy and removes only temporary hardness ; Washing soda: cheap and removes both kinds, but leaves a precipitate and water is not drinkable ; → Judgement: washing soda suits laundry, boiling suits small volumes of temporarily hard water | Describing only one method ; Saying boiling removes permanent hardness ; Making no judgement |  | An evaluate question needs points on both sides and a conclusion that says which method suits which use.
+EV: established | Hard water contains dissolved calcium and magnesium ions that react with soap to form scum.
+EV: established | Boiling removes temporary hardness by forming calcium carbonate; washing soda and ion exchange remove both temporary and permanent hardness.
+EV: established | Ion exchange replaces calcium and magnesium ions with sodium ions, and the resin is regenerated with sodium chloride solution.
+T: Hard water | Water containing dissolved calcium and magnesium ions, which form scum with soap
+T: Soft water | Water that lathers easily with soap because it contains few calcium or magnesium ions
+T: Temporary hardness | Hardness caused by calcium hydrogencarbonate, removed by boiling
+T: Permanent hardness | Hardness caused by calcium sulfate, not removed by boiling
+T: Scum | The insoluble solid formed when soap reacts with calcium or magnesium ions
+T: Limescale | Calcium carbonate deposited when temporarily hard water is heated
+T: Washing soda | Sodium carbonate, Na₂CO₃, used to soften water by precipitating calcium carbonate
+T: Ion exchange | Softening water by passing it through a resin that swaps calcium and magnesium ions for sodium ions
+Q: Which ions make water hard? | Dissolved calcium ions and magnesium ions.
+Q: What causes temporary hardness? | Dissolved calcium hydrogencarbonate, which breaks down on boiling.
+Q: What causes permanent hardness? | Dissolved calcium sulfate, which is not removed by boiling.
+Q: How does washing soda soften water? | Its carbonate ions precipitate calcium ions as calcium carbonate: Ca²⁺ + CO₃²⁻ → CaCO₃.
+Q: How does an ion exchange column soften water? | The resin takes up calcium and magnesium ions and releases sodium ions in their place.
+Q: How is an ion exchange resin regenerated? | By washing it with concentrated sodium chloride solution.
+SUM: Hard water contains dissolved calcium and magnesium ions, which form scum with soap.
+SUM: Temporary hardness (calcium hydrogencarbonate) is removed by boiling; permanent hardness (calcium sulfate) is not.
+SUM: Washing soda precipitates calcium carbonate and removes both kinds of hardness.
+SUM: Ion exchange swaps calcium and magnesium ions for sodium ions; the resin is regenerated with salt solution.
+SUM: Each method has costs and benefits, and hard water has benefits of its own, such as calcium for teeth and bones.
+SRC: WJEC, GCSE Chemistry specification, section 1.3 "Water" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: OpenStax, Chemistry 2e, section 15.1 "Precipitation and Dissolution" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution
+
+## Treating skin exposed to harmful pH and removing warts
+TIER: AI-checked
+S: Acids and alkalis are everywhere, from drain cleaner to car batteries, and a splash on the skin needs the right first aid at once. Some corrosive chemicals are also used on purpose, under control, to destroy unwanted tissue such as a wart. This lesson uses ideas about pH, dilution and the reactions of acids and alkalis to explain both: how to deal with skin that meets a damaging pH, and how a corrosive wart treatment can be used safely.
+LV: A level · AS and A level
+O: Explain how to treat skin exposed to a very low or very high pH, and why plenty of water is used rather than a neutraliser
+O: Explain how corrosive chemicals such as salicylic acid and silver nitrate remove warts, and how healthy skin is protected
+REQ: ccea-a-level-chemistry:5.11.4 @1,2
+H: Acid and alkali on the skin @1
+HOOK: Someone spills oven cleaner on their hand. A friend grabs a bottle of vinegar to "cancel it out". Before you read on, think: is that a good idea, and what would you reach for instead?
+P: A level only: Healthy skin is slightly acidic, with a surface pH of about 5.5, and its outer layer of dead cells and oils gives some protection. A strong acid or alkali overwhelms this. Acids damage skin proteins and cause burns. Alkalis are often worse: they hydrolyse the fats in cell membranes (saponification, as in soap making) and break down proteins, so they soak deeper into the tissue and may at first cause little pain.
+P: The first aid for both is the same:
+- **Remove the chemical**: take off contaminated clothing and brush off any solid.
+- **Rinse with plenty of cool running water**: keep going for at least 20 minutes, longer for alkalis.
+- **Do not neutralise on the skin**: adding an acid to an alkali, or the reverse, is exothermic, so the heat released adds a thermal burn, and judging the amount is impossible.
+- **Get medical help**: for large areas, any burn to the eyes, or pain that continues.
+P: Water works in three ways. It washes the chemical away, it dilutes what remains so the pH moves towards 7, and it cools the skin. Dilution has a big effect: for a strong acid, each tenfold dilution raises the pH by one unit.
+X: A splash of 0.10 mol dm⁻³ hydrochloric acid on the skin is diluted 1000 times by rinsing. Calculate the pH before and after rinsing.
+> HCl is a strong acid, so [H⁺] = 0.10 mol dm⁻³ and pH = −log₁₀(0.10) = 1.0.
+> After a 1000-fold dilution, [H⁺] = 0.10 ÷ 1000 = 0.0001 mol dm⁻³, which is 1.0 × 10⁻⁴ mol dm⁻³.
+> pH = −log₁₀(1.0 × 10⁻⁴) = 4.0, much closer to the pH of healthy skin.
+!: "An alkali splash should be neutralised with an acid as fast as possible." Neutralisation releases heat, which adds to the injury, and the right amount cannot be judged on skin. Large volumes of water are safer and work just as fast.
+DNEED: A pH scale from 0 to 14 marking healthy skin at about 5.5, with arrows showing an acid splash at pH 1 and an alkali splash at pH 13 both moving towards 7 as water is added
+DNEED: A first aid sequence of four labelled panels: remove contaminated clothing, rinse under cool running water for 20 minutes, do not apply a neutraliser, get medical help
+M1@1: What is the best first treatment for sodium hydroxide solution spilt on the skin? | Rinse with plenty of cool running water for a long time | Pour dilute ethanoic acid onto the skin to neutralise it | Wipe the area dry and cover it with a dressing | Apply a thick layer of moisturising cream | Water removes, dilutes and cools. Neutralising releases heat, and wiping or covering leaves the alkali in contact with the skin.
+NUM2@1: A spill of a strong acid has pH 2.0. Rinsing dilutes it 100 times. Calculate the new pH. | 4.0 | 0.1 |  | Each tenfold dilution of a strong acid raises the pH by 1. A 100-fold dilution is two tenfold steps, so the new pH = 2.0 + 2 = 4.0.
+SA2@1: Explain why alkali burns on the skin are often more serious than acid burns. | Alkalis hydrolyse the fats in cell membranes (saponification) and break down proteins, so they penetrate deeper into the tissue. They may cause little pain at first, so they stay on the skin longer. | Alkalis hydrolyse fats (saponification) and proteins, so they penetrate deeper ; Little early pain, so contact lasts longer
+K: Skin meeting a very low or very high pH should be rinsed with **plenty of cool running water**, which removes, dilutes and cools the chemical; **neutralising** on the skin is avoided because it is exothermic.
+H: Corrosive chemicals and warts @2
+HOOK: Most warts vanish on their own within a couple of years, yet people pay to burn them away with acid. Before you read on, think: how could a chemical remove a lump of skin without harming the skin around it?
+P: A level only: A **wart** is a small rough growth caused by a human papillomavirus infecting the outer layer of the skin. The infected cells multiply and build up a thick layer of hard, dead, **keratin**-rich cells. Treatments use a **corrosive** chemical, one that chemically destroys living tissue, to break this layer down a little at a time.
+- **Salicylic acid** (2-hydroxybenzoic acid, C₇H₆O₃): sold as a gel or paint, often 12 to 26% by mass. It is **keratolytic**, meaning it loosens and breaks down keratin, so the dead layers soften and can be filed away. It is applied daily for several weeks.
+- **Silver nitrate**: used as a caustic pencil. Silver ions bind to and denature proteins, killing the surface cells, which turn dark and fall away.
+- **Stronger acids**, such as trichloroacetic acid, are applied only by a doctor or nurse.
+P: Because these chemicals cannot tell infected cells from healthy ones, the surrounding skin must be protected. A ring of petroleum jelly or a plaster keeps the treatment on the wart. They are not used on the face or by people with poor circulation or diabetes, where damaged skin heals badly. Soaking and filing the wart first lets the chemical reach the living infected cells.
+X: A 10.0 g tube of wart gel contains 26% salicylic acid by mass. Calculate the amount, in mol, of salicylic acid, C₇H₆O₃ (Mr 138.0).
+> Mass of salicylic acid = 26 ÷ 100 × 10.0 = 2.6 g.
+> Amount = mass ÷ Mr = 2.6 ÷ 138.0.
+> = 0.0188 mol, about 1.9 × 10⁻² mol.
+!: "A wart remover only attacks the wart." The chemical is corrosive to any tissue, which is why the skin around the wart is protected and the treatment is kept off broken or sensitive skin.
+DNEED: A cross-section of skin with a wart: thickened keratin layer above infected cells, salicylic acid gel on the wart and a ring of petroleum jelly protecting the surrounding healthy skin
+M2@2: Why is petroleum jelly put on the skin around a wart before a salicylic acid treatment? | To stop the corrosive acid damaging the healthy skin | To neutralise any acid that spreads | To make the acid react faster with keratin | To kill the virus that causes the wart | Petroleum jelly is an unreactive, water-repelling barrier. It keeps the acid on the wart and off the healthy skin; it does not neutralise the acid.
+MS2@2: Which statements about corrosive wart treatments are correct? | Salicylic acid breaks down keratin in the thickened skin ; Silver nitrate denatures proteins in the surface cells ; Healthy skin around the wart should be protected | Salicylic acid only attacks virus-infected cells ; Silver nitrate is a strong alkali ; They are recommended for use on the face | Both chemicals damage any tissue they touch, so they work by destroying the wart layer by layer while the surrounding skin is shielded.
+NUM2@2: Calculate the mass of salicylic acid in 5.0 g of a gel that is 12% salicylic acid by mass. | 0.60 | 0.01 | g | Mass = 12 ÷ 100 × 5.0 = 0.60 g.
+K: Warts are removed with **corrosive** chemicals such as **salicylic acid**, which is keratolytic, and silver nitrate, which denatures proteins; the healthy skin around the wart is protected, for example with petroleum jelly.
+EXAM3#chemistry-u21-207-e1@1: Describe and explain the first aid for a worker who splashes concentrated potassium hydroxide solution onto their arm. | 3 | Contaminated clothing should be removed and the arm rinsed under plenty of cool running water for at least 20 minutes. The water washes the alkali away and dilutes what is left, so the pH moves towards neutral, and it also cools the skin. An acid should not be used to neutralise the alkali because the reaction is exothermic and would add a heat burn. | Remove contaminated clothing and rinse with plenty of cool running water for a long time ; Water removes and dilutes the alkali (pH moves towards 7) and cools the skin ; → Do not neutralise with an acid because neutralisation is exothermic and would cause further damage | Recommending vinegar or another acid ; Saying wipe the alkali off and cover the area ; Rinsing for only a few seconds |  | Give the action and then the reason for it. The last mark needs the idea that neutralisation releases heat, not just "don't use acid".
+EXAM3#chemistry-u21-207-e2@2: Explain how salicylic acid is used to remove a wart and why care is needed when applying it. | 3 | Salicylic acid is keratolytic: it breaks down the thick layer of keratin-rich dead cells in the wart, so the softened layers can be filed away, and repeated daily use removes the wart. Salicylic acid is corrosive to all tissue, not just the wart, so the surrounding healthy skin is protected with petroleum jelly or a plaster. | Salicylic acid breaks down keratin (keratolytic) in the wart ; Softened layers are removed by filing, with repeated applications ; Corrosive to healthy skin too, so surrounding skin is protected (for example petroleum jelly) | Saying salicylic acid kills the virus directly ; Saying it attacks only infected cells ; Saying the acid is neutralised by the skin |  | Two marks are for how it works and one for safety. Link the safety step to the reason: the acid is corrosive to all tissue.
+EXAM2#chemistry-u21-207-e3@1: Calculate the pH of a spill of nitric acid, a strong acid, with pH 2, after it is diluted 1000 times by rinsing. | 2 | Each tenfold dilution raises the pH by 1. Diluting 1000 times means [H⁺] reduced 1000 times, so pH rises by 3. The final pH equals 5 | [H⁺] reduced 1000 times, so pH rises by 3 ; The final pH equals 5 | Dividing the pH by 1000 ; Giving a pH of 7 because water is neutral |  | pH is a log scale, so dilution adds to the pH rather than dividing it. A strong acid diluted with water can approach but never pass pH 7.
+EV: established | Chemical splashes on the skin are treated first by rinsing with large amounts of cool running water; neutralising agents are not applied to the skin.
+EV: established | Salicylic acid, a keratolytic agent, and silver nitrate are used as topical treatments that destroy wart tissue, with the surrounding skin protected.
+T: Corrosive | Able to destroy living tissue by chemical reaction
+T: Dilution | Adding water to lower the concentration of a solution
+T: Saponification | Hydrolysis of fats by an alkali, forming soap; it damages cell membranes in alkali burns
+T: Wart | A small rough growth on the skin caused by a human papillomavirus
+T: Keratin | The tough protein that builds up in the outer layer of skin and in warts
+T: Keratolytic | Able to break down keratin so that thickened skin softens and peels
+T: Salicylic acid | 2-hydroxybenzoic acid, C₇H₆O₃, used as a keratolytic wart treatment
+Q: What is the first aid for acid or alkali on the skin? | Remove contaminated clothing and rinse with plenty of cool running water for at least 20 minutes.
+Q: Why is an acid splash not neutralised with an alkali on the skin? | Neutralisation is exothermic, so it adds a heat burn, and the amount cannot be judged.
+Q: By how much does the pH of a strong acid rise when it is diluted tenfold? | By 1 unit.
+Q: Why are alkali burns often worse than acid burns? | Alkalis hydrolyse fats and proteins, so they penetrate deeper.
+Q: How does salicylic acid remove a wart? | It breaks down keratin, so the thickened layers soften and can be filed away.
+Q: How does silver nitrate act on a wart? | Silver ions denature proteins, killing the surface cells.
+Q: How is the skin around a wart protected during treatment? | With a barrier such as petroleum jelly or a plaster.
+SUM: Healthy skin has a pH of about 5.5; strong acids and alkalis damage it, and alkalis penetrate deeper by hydrolysing fats and proteins.
+SUM: First aid is to remove contaminated clothing and rinse with plenty of cool running water, which removes, dilutes and cools.
+SUM: Neutralising on the skin is avoided because the reaction is exothermic.
+SUM: For a strong acid, each tenfold dilution raises the pH by one unit.
+SUM: Warts are removed with corrosive chemicals: salicylic acid breaks down keratin and silver nitrate denatures proteins.
+SUM: The surrounding healthy skin is protected, for example with petroleum jelly, because these chemicals attack any tissue.
+SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
+
 ## The reactivity series of metals
 TIER: AI-checked
 S: Metals differ enormously in how eagerly they react: potassium bursts into flame on water, while gold can sit in the ground unchanged. Most metals combine with oxygen to form oxides, and gaining oxygen is called oxidation, while losing it is called reduction. Watching how metals behave in water and dilute acid lets us rank them in a reactivity series, an order that reflects how easily their atoms form positive ions. The series then predicts which metals can push others out of their compounds.
@@ -5228,6 +5859,63 @@ SUM: A half equation shows one electrode reaction with electrons as e⁻, balanc
 SUM: Examples: 2H⁺ + 2e⁻ → H₂ at the cathode, and 4OH⁻ → O₂ + 2H₂O + 4e⁻ at the anode.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.3.5 "Representation of reactions at electrodes as half equations" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
+
+## Reaction pathway diagrams
+TIER: AI-checked
+S: A reaction pathway diagram is a picture of the energy changes in a reaction. It shows whether the products have more or less energy than the reactants, which tells you whether the reaction is exothermic or endothermic. It also shows the energy hump the particles must get over before they can react, called the activation energy.
+LV: GCSE · Foundation and Higher
+O: Interpret reaction pathway diagrams to decide whether a reaction is exothermic or endothermic
+O: Identify the activation energy and the overall energy change on a reaction pathway diagram, and read values from it
+REQ: cambridge-igcse-chemistry-9-1-0971:5.1.13 @1,2
+REQ: cambridge-igcse-chemistry-0620:5.1.13 @1,2
+H: Exothermic or endothermic? @1
+P: A **reaction pathway diagram** has energy on the vertical axis and the progress of the reaction along the horizontal axis. The reactants are drawn as a line on the left and the products as a line on the right.
+- **Exothermic**: the products are lower than the reactants. Energy has been given out to the surroundings, which warm up.
+- **Endothermic**: the products are higher than the reactants. Energy has been taken in from the surroundings, which cool down.
+D: chem-exo-endo-profiles
+P: The vertical gap between the reactant and product lines is the **enthalpy change**, ΔH. It is negative for an exothermic reaction because the chemicals lose energy, and positive for an endothermic reaction.
+X: On a reaction pathway diagram, the reactants are at 200 kJ and the products are at 120 kJ. Is the reaction exothermic or endothermic, and what is ΔH?
+> The products are lower than the reactants, so energy has been given out: the reaction is exothermic.
+> The gap is 200 − 120 = 80 kJ.
+> The chemicals lose energy, so ΔH = −80 kJ.
+!: "The higher line on the diagram is always the reactants." Reactants are always on the left and products on the right. In an endothermic reaction the products line is the higher one.
+M1@1: On a reaction pathway diagram the products are higher than the reactants. What does this show? | The reaction is endothermic | The reaction is exothermic | The reaction has no activation energy | The reaction gives out heat to the surroundings | The products have more energy than the reactants, so energy was taken in from the surroundings.
+K: If the products are **lower** than the reactants the reaction is **exothermic** (ΔH negative); if they are **higher** it is **endothermic** (ΔH positive).
+H: Activation energy on the diagram @2
+P: Between the reactants and the products the curve rises to a peak. Particles must collide with at least this much energy for bonds to start breaking. The height from the reactant line up to the top of the peak is the **activation energy**, Ea. Every reaction has one, whether it is exothermic or endothermic.
+D: chem-activation-energy
+DNEED: An energy against progress of reaction diagram for an endothermic reaction, with reactants at 50 kJ, a peak at 140 kJ and products at 80 kJ, an upward Ea arrow from reactants to peak (90 kJ) and an upward ΔH arrow from reactants to products (+30 kJ)
+P: When reading values, take care where each arrow starts. The Ea arrow always starts at the reactants and ends at the peak. The ΔH arrow starts at the reactants and ends at the products, pointing down if the reaction is exothermic and up if it is endothermic.
+X: On a diagram the reactants are at 50 kJ, the peak at 140 kJ and the products at 80 kJ. Find the activation energy and ΔH.
+> Activation energy = peak − reactants = 140 − 50 = 90 kJ.
+> ΔH = products − reactants = 80 − 50 = +30 kJ.
+> ΔH is positive, so the reaction is endothermic.
+!: "The activation energy is the height of the peak above the products." It is measured from the reactants, because it is the energy the reacting particles need to get over the hump.
+M2@2: On a reaction pathway diagram, the reactants are at 100 kJ, the peak is at 250 kJ and the products are at 40 kJ. What is the activation energy? | 150 kJ | 210 kJ | 60 kJ | 250 kJ | The activation energy runs from the reactants to the peak: 250 − 100 = 150 kJ. 210 kJ is measured from the products and 60 kJ is ΔH.
+NUM2@2: For the diagram in the last question (reactants 100 kJ, products 40 kJ), what is ΔH, in kJ? | -60 | 0 | kJ | ΔH = products − reactants = 40 − 100 = −60 kJ, so the reaction is exothermic.
+SA2@2: Explain why the activation energy is measured from the reactants and not from the products. | The activation energy is the energy the reacting particles must gain to reach the peak. They start at the reactant level, so the height is measured from the reactant line up to the peak. | Ea is the energy reactants need to reach the peak ; Measured from the reactant line to the peak
+K: The **activation energy** is the height from the reactants to the peak, and ΔH is the gap from reactants to products, negative if the products are lower.
+EXAM3#chemistry-u21-193-e1@1: Describe how a reaction pathway diagram shows that the combustion of methane is exothermic. | 3 | The products, carbon dioxide and water, are drawn lower than the reactants, methane and oxygen. This shows that the products have less energy than the reactants. → The difference has been given out to the surroundings, so the reaction is exothermic and ΔH is negative. | Products drawn lower than reactants ; Products have less energy than reactants ; → Energy given out to the surroundings / ΔH negative | Saying the products are higher ; Confusing the activation energy with ΔH |  | Compare the levels of reactants and products and say where the energy goes.
+EXAM2#chemistry-u21-193-e2@2: Describe how to find the activation energy on a reaction pathway diagram. | 2 | Measure the vertical distance that starts at the reactant line and ends at the highest point (peak) of the curve. | Starts at the reactant line ; Ends at the highest point (peak) of the curve | Measuring from the products ; Measuring the gap between reactants and products |  | Both ends of the arrow must be named for both marks.
+EXAM3#chemistry-u21-193-e3@1,2: Calculate the activation energy and ΔH for a reaction whose reactants are at 30 kJ, peak at 110 kJ and products at 70 kJ, and state whether it is exothermic or endothermic. | 3 | Activation energy = 110 − 30 = 80 kJ. The enthalpy change is positive, +40 kJ, from 70 − 30. The products are higher than the reactants, so the reaction is endothermic. | Activation energy = 80 kJ ; Enthalpy change is positive, +40 kJ ; Endothermic, because the products are higher | Activation energy given as 40 kJ (from the products) ; ΔH without a sign ; Calling it exothermic |  | Read every value from the reactant line, and use the sign of ΔH to decide the type of reaction.
+EV: established | On a reaction pathway diagram, products below the reactants show an exothermic reaction and products above them show an endothermic reaction.
+EV: established | The activation energy is the minimum energy colliding particles need to react, shown as the height from the reactants to the peak.
+EV: established | ΔH is negative for exothermic reactions and positive for endothermic reactions.
+T: Reaction pathway diagram | A diagram showing how the energy of the chemicals changes as a reaction takes place
+T: Exothermic | A reaction that gives out energy to the surroundings
+T: Endothermic | A reaction that takes in energy from the surroundings
+T: Activation energy | The minimum energy that colliding particles need to react
+T: Enthalpy change, ΔH | The overall energy change of a reaction; negative if exothermic, positive if endothermic
+Q: How does a reaction pathway diagram show an exothermic reaction? | The products are lower in energy than the reactants.
+Q: What is activation energy? | The minimum energy colliding particles need to react.
+Q: Where is the activation energy measured on a reaction pathway diagram? | From the reactants up to the top of the peak.
+Q: What is the sign of ΔH for an endothermic reaction? | Positive.
+SUM: A reaction pathway diagram shows energy against the progress of the reaction, with reactants on the left and products on the right.
+SUM: Products below the reactants mean an exothermic reaction (ΔH negative); products above mean an endothermic reaction (ΔH positive).
+SUM: The activation energy is the height from the reactants to the peak, the minimum energy particles need to react.
+SUM: Values are read from the diagram by subtracting energy levels, always starting from the reactants.
+SRC: Cambridge, IGCSE Chemistry 0620 syllabus, section 5.1 "Exothermic and endothermic reactions" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf
+SRC: Cambridge, IGCSE (9–1) Chemistry 0971 syllabus, section 5.1 "Exothermic and endothermic reactions" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697236-2026-2028-syllabus.pdf
 
 ## Exothermic and endothermic reactions
 TIER: Expert-reviewed
@@ -8736,6 +9424,134 @@ SUM: Fuel and energy costs, greenhouse gas emissions and recycling decide how ec
 SRC: WJEC, GCSE Chemistry specification, section 1.6 "Limestone" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
 SRC: WJEC, GCSE Chemistry specification, section 2.3 "Metals and their extraction" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
 
+## Uses of sulfuric acid
+TIER: AI-checked
+S: Sulfuric acid, H₂SO₄, is made in larger amounts than almost any other chemical. It is a strong acid that is cheap to make, it forms sulfate salts, and when concentrated it removes water from other substances. Most of it goes into fertilisers, and the rest helps to make paints, dyes, fibres, plastics, detergents and car batteries.
+LV: GCSE · Foundation and Higher
+O: Describe the properties of sulfuric acid that make it useful and explain why so much is made
+O: Describe the wide range of uses of sulfuric acid, including fertilisers, paints, dyes, fibres, plastics and detergents
+O: Interpret data about how the sulfuric acid a country makes is used
+REQ: wjec-gcse-chemistry:2.6.13 @2
+H: Why sulfuric acid is so useful @1
+HOOK: You will probably never buy a bottle of sulfuric acid, yet it helped to make the food on your plate, the paint on your walls and the battery in a car. How can one chemical turn up in so many places?
+P: **Sulfuric acid** is made from sulfur, air and water, all cheap and plentiful raw materials, so it can be made on a huge scale at low cost. It is so widely used that the amount a country made was once used as a sign of how industrialised it was.
+P: Several properties make it useful:
+- it is a **strong acid**, so it reacts well with bases, ammonia and many minerals
+- it forms **sulfate** salts, such as ammonium sulfate
+- concentrated sulfuric acid is a **dehydrating agent**: it removes water, and even turns sugar into black carbon
+- it can act as a **catalyst** in some reactions
+P: Concentrated sulfuric acid is **corrosive** and gives out a lot of heat when mixed with water, so it is always diluted by adding the acid slowly to water, never water to the acid.
+!: "Sulfuric acid is only used in laboratories." Almost all of it is used in industry, mostly where we never see it, as a step in making other products.
+M1@1: Why is concentrated sulfuric acid called a dehydrating agent? | It removes water from other substances | It adds water to other substances | It dissolves in water without any heat change | It can only react when it is dry | Concentrated sulfuric acid takes water out of substances, for example turning sugar into carbon.
+DNEED: A beaker of sugar beside a second beaker after concentrated sulfuric acid is added, showing a tall column of black carbon and steam rising. Label: concentrated sulfuric acid removes water (dehydrating agent).
+K: **Sulfuric acid** is cheap to make from sulfur, air and water; it is a **strong acid**, forms **sulfates** and, when concentrated, is a **dehydrating agent**.
+H: From fertilisers to detergents @2
+P: The largest use of sulfuric acid is making **fertilisers**. Neutralising it with ammonia makes ammonium sulfate, a source of nitrogen for crops:
+- 2NH₃ + H₂SO₄ → (NH₄)₂SO₄
+P: It is also used to treat phosphate rock so that the phosphate becomes soluble enough for plants to use.
+P: Many other products need sulfuric acid at some stage:
+- **Paints**: making white titanium dioxide pigment from its ore
+- **Dyes**: making many of the coloured compounds used to dye cloth
+- **Fibres**: making artificial fibres such as rayon (viscose)
+- **Plastics**: as a reactant or catalyst in making some polymers
+- **Detergents**: making soapless detergents, which clean well in hard water
+- **Car batteries**: the acid is the electrolyte in lead–acid batteries
+- **Metals**: cleaning rust and scale from steel before it is coated
+DNEED: A central circle labelled "sulfuric acid, H₂SO₄" with arrows out to seven boxes: fertilisers (largest), paints and pigments, dyes, fibres, plastics, detergents, car batteries.
+!: "The sulfuric acid is still inside the paint or the detergent." In most uses the acid is used up or removed while the product is made; the finished product does not contain sulfuric acid.
+MS1@2: Which products need sulfuric acid in their manufacture? | Ammonium sulfate fertiliser ; Soapless detergents | Pure water ; Table salt from sea water | Ammonium sulfate is made from ammonia and sulfuric acid, and sulfuric acid is used to make soapless detergents. Water and sea salt do not need it.
+M2@2: What is the largest single use of sulfuric acid? | Making fertilisers | Making car batteries | Cleaning metals | Making dyes | Fertiliser production uses more sulfuric acid than any other use.
+SA2@2: Write a balanced equation for making ammonium sulfate, and say why it is used as a fertiliser. | 2NH₃ + H₂SO₄ → (NH₄)₂SO₄. It is a soluble salt that supplies nitrogen for plant growth. | 2NH₃ + H₂SO₄ → (NH₄)₂SO₄ ; Soluble source of nitrogen for plants
+K: Sulfuric acid is used most for **fertilisers** such as ammonium sulfate, and also to make **paints**, **dyes**, **fibres**, **plastics**, **detergents** and car batteries.
+H: Reading data on sulfuric acid use @3
+P: Data about the uses of sulfuric acid is often given as a pie chart or a table of percentages. To find the mass for one use, change the percentage to a decimal and multiply by the total mass made. To compare uses, look at which slice is biggest and by how much.
+X: A country makes 2.0 million tonnes of sulfuric acid in a year, and 55% of it is used for fertilisers. These figures are invented, to practise the method. What mass is used for fertilisers?
+> 55% is the same as 0.55.
+> 2.0 × 0.55 = 1.1
+> So 1.1 million tonnes is used for fertilisers, more than all the other uses put together.
+NUM2@3: A plant makes 400 000 tonnes of sulfuric acid a year, and 15% is used to make paints and pigments. What mass is used for paints and pigments? | 60000 | 100 | tonnes | 15% is 0.15, and 400000 × 0.15 = 60000 tonnes.
+!: "If a use is a small percentage, it uses only a small mass." Sulfuric acid is made in such huge amounts that even a few per cent can be many thousands of tonnes.
+M2@3: In a pie chart of sulfuric acid uses, fertilisers take half of the circle. What percentage is used for fertilisers? | 50% | 25% | 75% | 180% | Half of the circle is half of 100%, which is 50%. The 180 is the angle in degrees, not the percentage.
+DNEED: A pie chart of the uses of sulfuric acid with invented values: fertilisers 55%, chemicals and plastics 15%, paints and pigments 10%, detergents 8%, fibres and dyes 7%, other 5%. Title: uses of sulfuric acid (example data).
+K: To read sulfuric acid use data, change the **percentage** to a decimal and multiply by the total mass; **fertilisers** are usually the largest share.
+EXAM2#chemistry-u21-182-e1@1: Give two properties of sulfuric acid that make it useful in industry. | 2 | It is a strong acid that reacts readily with bases such as ammonia. Concentrated sulfuric acid is a dehydrating agent that removes water. | Strong acid / reacts with bases ; Dehydrating agent (or forms sulfate salts, or catalyst) | Saying it is a weak acid ; Saying it is a base ; Giving a use instead of a property |  | A property describes what the acid is or does; a use is what it is made into. Keep the two apart.
+EXAM3#chemistry-u21-182-e2@2: Name the substance that reacts with sulfuric acid to make ammonium sulfate, give a balanced equation for the reaction and explain why the product is useful. | 3 | The other reactant is ammonia. In the balanced equation, two ammonia react with one sulfuric acid to give ammonium sulfate: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄. Ammonium sulfate is used as a fertiliser because it supplies soluble nitrogen to crops. | Ammonia ; Balanced equation: two ammonia react with one sulfuric acid to give ammonium sulfate ; → Used as a fertiliser (source of nitrogen) | Writing NH₄ as the reactant ; Not balancing the ammonia ; Saying it supplies sulfur only |  | It is a neutralisation of an acid by a base, so check that the ammonia is balanced with two in the equation.
+EXAM4#chemistry-u21-182-e3@2,3: A country makes 3.0 million tonnes of sulfuric acid a year; 60% is used for fertilisers and 10% for detergents. Calculate the mass used for each, and name two other products made using sulfuric acid. | 4 | Fertilisers: 3.0 × 0.60 = 1.8 million tonnes. Detergents: 3.0 × 0.10 = 0.30 million tonnes. Other products include paints and dyes. | 1.8 million tonnes for fertilisers ; 0.30 million tonnes for detergents ; One other product (e.g. paints, dyes, fibres, plastics) ; A second other product | Dividing by the percentage ; Naming fertilisers or detergents again ; Leaving out the units |  | Show each calculation. The products must be different from the two already given in the question.
+EV: established | Sulfuric acid is a cheap strong acid and dehydrating agent made in very large amounts.
+EV: established | Its largest use is making fertilisers, and it is also used to make paints, dyes, fibres, plastics and detergents.
+T: Sulfuric acid | A strong acid, H₂SO₄, made from sulfur, air and water
+T: Strong acid | An acid that fully ionises in water
+T: Dehydrating agent | A substance that removes water from other substances
+T: Sulfate | A salt containing the SO₄²⁻ ion, made from sulfuric acid
+T: Soapless detergent | A cleaning agent made using sulfuric acid that works well in hard water
+Q: Why is sulfuric acid made in such large amounts? | Its raw materials are cheap and it is needed for many products, especially fertilisers.
+Q: What is a dehydrating agent? | A substance that removes water, as concentrated sulfuric acid does to sugar.
+Q: How is ammonium sulfate made? | By neutralising sulfuric acid with ammonia: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄.
+Q: Name products made using sulfuric acid. | Fertilisers, paints, dyes, fibres, plastics, detergents and car batteries.
+Q: How do you find the mass of acid for one use from a percentage? | Change the percentage to a decimal and multiply by the total mass made.
+SUM: Sulfuric acid is a cheap strong acid, made in huge amounts, that forms sulfates and is a dehydrating agent when concentrated.
+SUM: Its largest use is making fertilisers such as ammonium sulfate.
+SUM: It is also used to make paints, dyes, fibres, plastics, detergents and car batteries, and to clean metals.
+SUM: Percentage data on uses is turned into masses by multiplying the decimal by the total made.
+SRC: WJEC, GCSE Chemistry specification, section 2.6 | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: OpenStax, Chemistry 2e, section 18.10 "Occurrence, Preparation, and Properties of Sulfur" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-sulfur
+
+## Treating water with activated carbon
+TIER: AI-checked
+S: Water from rivers and reservoirs may look clear and still taste earthy or smell unpleasant. Treatment works use several steps to make it safe and pleasant to drink, and one of them relies on a form of carbon full of tiny holes. Its enormous surface traps the molecules that cause bad tastes and odours, while the water itself passes on.
+LV: GCSE · Chemistry
+O: Describe the main stages in treating water for the public supply
+O: Explain how activated carbon removes tastes and odours from water
+REQ: cambridge-igcse-chemistry-9-1-0971:10.1.16 @2
+REQ: cambridge-igcse-chemistry-0620:10.1.16 @2
+REQ: cambridge-o-level-chemistry-5070:10.1.19 @2
+H: From reservoir to tap @1
+P: Water for drinking must be free of harmful microbes and of anything that makes it unpleasant. A treatment works deals with each problem in a separate stage:
+- **Sedimentation**: the water stands in large tanks so heavy particles settle to the bottom.
+- **Filtration**: it passes through beds of sand and gravel, which remove smaller insoluble particles.
+- **Carbon treatment**: it flows through activated carbon, which removes tastes and odours.
+- **Chlorination**: a small amount of chlorine is added to kill bacteria.
+DNEED: A left-to-right flow diagram of a water treatment works: a river feeding a reservoir, then a settling tank labelled "sedimentation: heavy particles sink", a sand and gravel bed labelled "filtration: small insoluble particles removed", a tank of black granules labelled "activated carbon: tastes and odours removed", a dosing point labelled "chlorine added: bacteria killed", and finally a pipe to a tap labelled "drinking water".
+P: Each stage removes a different thing. Filtration cannot remove substances that are dissolved, which is why the carbon and chlorine stages are needed.
+X: Explain why water that has been filtered through sand may still smell unpleasant.
+> Sand filters remove only insoluble particles that are too large to pass between the grains.
+> The molecules that cause smells are dissolved in the water, so they pass straight through the sand.
+> A separate carbon stage is needed to take these dissolved molecules out.
+!: "Filtration makes the water pure." Filtered water still contains dissolved substances and microbes, so it is not pure, and it is not yet safe to drink.
+M1@1: Which stage of water treatment kills bacteria? | Chlorination | Sedimentation | Filtration through sand | Passing through activated carbon | Chlorine is added to kill microbes. Sedimentation and filtration remove insoluble particles, and carbon removes tastes and odours.
+K: Water is treated by **sedimentation**, **filtration**, **carbon** treatment and **chlorination**, each removing a different kind of impurity.
+H: How activated carbon works @2
+P: **Activated carbon** is carbon that has been treated so that it is riddled with tiny pores. One gram can have a surface area of several hundred square metres. Molecules that cause tastes and odours, often small organic compounds, stick to this surface and are held there, while water molecules pass on. Sticking to a surface in this way is called **adsorption**, which is not the same as absorption, where a substance is taken in throughout a material.
+DNEED: A magnified cross-section of one grain of activated carbon, drawn as a dark solid full of branching channels and tiny pores; small coloured dots labelled "taste and odour molecules" stuck to the walls of the pores, and small blue dots labelled "water molecules" passing through, with a label "huge internal surface: molecules adsorbed onto it".
+DNEED: A two-panel comparison headed "Adsorption" and "Absorption": the left panel shows dots clinging only to the outer surface of a block, and the right panel shows dots spread all through the inside of a sponge-like block, each panel with a one-line caption saying where the particles end up.
+P: Once its surface is covered, the carbon stops working, so it is replaced or heated to drive off the trapped molecules and used again.
+X: Suggest why carbon in the form of a fine, porous powder is used rather than large lumps of solid carbon.
+> Tastes and odours are removed only where the molecules touch the carbon surface.
+> A porous powder has a much larger surface area than the same mass of solid lumps.
+> So far more of the unwanted molecules can be adsorbed, and the water is cleaned faster.
+!: "Activated carbon kills bacteria in the water." Carbon only traps molecules on its surface; chlorine is used to kill bacteria.
+M1@2: Why is activated carbon good at removing tastes and odours? | Its pores give it a huge surface area that adsorbs the molecules | It reacts with the water to make carbon dioxide | It dissolves the unwanted molecules into the water | It kills the bacteria that make the smells | Activated carbon is very porous, so its large surface holds the molecules that cause tastes and odours. It does not react with the water or kill microbes.
+SA2@2: Explain why water treatment needs a carbon stage as well as sand filtration. | Sand filtration removes only insoluble particles. The molecules that cause tastes and odours are dissolved, so they pass through the sand. Activated carbon is very porous, with a huge surface area, and these dissolved molecules are adsorbed onto its surface. | Sand removes only insoluble particles ; Taste and odour molecules are dissolved so pass through ; Activated carbon has a huge surface area ; Molecules are adsorbed onto the carbon surface
+K: **Activated carbon** has a huge surface area that **adsorbs** the dissolved molecules causing tastes and odours.
+EXAM3#chemistry-u21-199-e1@1: Describe the stages used to treat river water so it is fit to drink. | 3 | The water is left to settle so that large particles sink, then it is filtered through sand and gravel to remove smaller insoluble particles. Carbon is used to remove tastes and odours, and chlorine is added to kill bacteria. | Sedimentation and filtration remove insoluble particles ; Carbon removes tastes and odours ; → Chlorination kills bacteria | Saying filtration kills bacteria ; Saying chlorine removes tastes ; Saying the water is distilled |  | Name each stage and say what it removes. A mark is lost if a stage is given the wrong job.
+EXAM2#chemistry-u21-199-e2@2: Explain how activated carbon removes the substances that cause tastes and odours in water. | 2 | Activated carbon is very porous and has a very large surface area. The molecules causing tastes and odours are adsorbed onto this surface and held there as the water flows through. | Very porous, large surface area ; → Molecules are adsorbed (held) on the surface | Saying the carbon kills microbes ; Saying the carbon reacts with water |  | Link the structure (many pores, large surface) to how it works (molecules held on the surface).
+EXAM2#chemistry-u21-199-e3@2: Suggest why a water company's carbon filters work less well after some months, and what can be done. | 2 | The surface of the carbon becomes covered with adsorbed molecules, so there is no space left to trap more. The carbon is replaced or heated to remove the trapped substances. | Surface becomes covered with adsorbed molecules ; → Carbon is replaced or regenerated by heating | Saying the carbon dissolves ; Saying more chlorine is needed |  | The answer must explain why the carbon stops working and give a sensible fix.
+EV: established | Drinking water is treated by settling, filtration, carbon treatment and chlorination.
+EV: established | Activated carbon is very porous and adsorbs the dissolved molecules that cause tastes and odours.
+T: Sedimentation | Letting water stand so heavy insoluble particles settle to the bottom
+T: Chlorination | Adding chlorine to water to kill bacteria
+T: Activated carbon | Very porous carbon with a large surface area, used to remove dissolved substances
+T: Adsorption | The sticking of molecules to the surface of a solid
+Q: What does activated carbon remove from drinking water? | Substances that cause tastes and odours.
+Q: Why does activated carbon work well? | Its many pores give a huge surface area for adsorbing molecules.
+Q: Which stage of water treatment kills bacteria? | Chlorination.
+SUM: Water is treated by sedimentation, filtration, carbon treatment and chlorination.
+SUM: Filtration removes insoluble particles but not dissolved substances or microbes.
+SUM: Activated carbon is very porous and adsorbs the molecules that cause tastes and odours.
+SUM: Chlorine is added to kill bacteria.
+SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 10.1 "Water" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf
+SRC: Cambridge, O Level Chemistry (5070) syllabus, section 10.1 "Water" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
+
 ## Earth's resources and sustainable development
 TIER: Expert-reviewed
 S: Every home, meal, journey and piece of clothing starts with something taken from the planet or grown on it. Some of these resources are finite and will run out, while others are renewable and can be replaced as quickly as we use them. Chemistry turns raw materials into fuels, fabrics, fertilisers and building materials, and it can also find cleaner and less wasteful ways to make them. This is the idea of sustainable development: meeting today's needs while leaving future generations able to meet theirs.
@@ -9585,6 +10401,7 @@ O: Describe how ammonia is used to make ammonium salts and nitric acid, and how 
 O: Describe which fertiliser raw materials are mined, why phosphate rock must be treated, and name the salts made from it
 O: Compare how a fertiliser is made in a factory with how it is prepared in a school laboratory
 O: Explain the benefits of nitrogen fertilisers for crops and the problems caused when they are washed into waterways
+O: Explain how nitrates and phosphates from fertilisers and detergents get into rivers and lakes, and why they starve the water of oxygen
 REQ: aqa-gcse-chemistry:4.10.4.2.a @1
 REQ: aqa-gcse-chemistry:4.10.4.2.b @2
 REQ: aqa-gcse-chemistry:4.10.4.2.c @2
@@ -9592,6 +10409,8 @@ REQ: aqa-gcse-chemistry:4.10.4.2.d @3
 REQ: aqa-gcse-chemistry:4.10.4.2.e @3
 REQ: aqa-gcse-chemistry:4.10.4.2.f @3,4
 REQ: wjec-gcse-chemistry:2.6.17 @5
+REQ: cambridge-o-level-chemistry-5070:10.1.8 @6
+REQ: cambridge-o-level-chemistry-5070:10.1.16 @6
 H: Why crops need nitrogen, phosphorus and potassium @1
 HOOK: A farmer sells a harvest of wheat and drives it away. Every grain holds nitrogen, phosphorus and potassium that came out of that field's soil. Before you read on, think: what happens to next year's crop if nothing puts those nutrients back?
 P: Plants build their bodies from carbon dioxide and water, and they take up the other nutrients they need through their roots as dissolved ions. When a crop is harvested and taken away, those ions go with it. **Fertilisers** replace them, so the same land can keep growing healthy crops. This improves **agricultural productivity**, which means more food from each field.
@@ -9658,6 +10477,18 @@ P: Nitrogen fertilisers help crops make proteins, so plants grow faster and give
 P: Nitrates can also reach drinking water supplies, where high levels are a health concern. Farmers limit the problem by applying only what the crop needs, at the right time, and not spreading fertiliser close to water.
 M1@5: Why do fish die when fertiliser runs into a lake? | Bacteria use up the dissolved oxygen | The fertiliser poisons the fish directly | Algae release toxic gases | The water becomes too acidic | The extra nutrients cause algae to grow and then die; bacteria breaking down the dead material use up the oxygen the fish need.
 K: Nitrogen fertilisers raise **crop yields**, but when they wash into waterways they cause **eutrophication**: algae spread, plants die, and bacteria use up the oxygen so fish die.
+H: Fertilisers, detergents and water pollution @6
+P: Fertiliser salts are made soluble so that plant roots can take them up. That same solubility means rain can wash any fertiliser the crop does not use out of the soil and into streams, rivers and lakes. This washing out is called **leaching** or **runoff**, and the two worst offenders are **nitrates** and **phosphates**. Phosphates also reach rivers from some **detergents**, in the waste water from homes and factories.
+P: In the water the extra nutrients set off **eutrophication**:
+- algae and water plants grow very fast and cover the surface in an **algal bloom**
+- the bloom blocks the light, so plants lower down cannot photosynthesise and die
+- bacteria feed on the dead algae and plants, and their respiration uses up the **dissolved oxygen**
+- this **deoxygenation** leaves so little oxygen that fish and other aquatic animals suffocate and die, and the damage spreads through the whole food web
+P: The harm can be cut by spreading only as much fertiliser as the crop needs, not spreading it just before heavy rain, leaving unfertilised strips beside rivers, choosing phosphate-free detergents and removing phosphates at sewage works.
+DNEED: A flow chart of five boxes joined by arrows: fertiliser and detergent phosphates wash into a lake → algae grow fast and cover the surface → plants below get no light and die → bacteria decompose the dead plants and use up the dissolved oxygen → fish die. Title: eutrophication.
+!: "The fertiliser poisons the fish." The nitrates and phosphates are not what kills them; the fish die because bacteria decomposing the dead plants use up the oxygen in the water.
+M1@6: Why do fish die in a lake where eutrophication has happened? | Decomposing bacteria use up the dissolved oxygen | Nitrates in the water poison the fish directly | The algae eat all of the fishes' food supply | Phosphates make the lake water strongly acidic | The extra nutrients cause a bloom, the plants die, and bacteria respiring as they decompose them remove the oxygen that fish need. The nutrients themselves are not the poison.
+K: **Nitrates** and **phosphates** from fertiliser runoff and detergents cause **eutrophication**: algae bloom, plants die, bacteria use up the **dissolved oxygen**, and fish and other water life die.
 EXAM3#chemistry-u21-73-e1@1,2: Explain why farmers add NPK fertilisers to their fields. | 3 | When crops are harvested, the nitrogen, phosphorus and potassium they took up from the soil are removed. The fertiliser replaces these elements, as soluble compounds that roots can absorb. This lets the next crop grow well, so the yield and agricultural productivity improve. | Harvested crops remove nitrogen, phosphorus and potassium from the soil ; The fertiliser replaces them as soluble compounds ; → so crop growth, yield or productivity is improved | Saying that plants need NPK because they are made of pure nitrogen, phosphorus and potassium ; Saying the fertiliser only makes the soil warmer ; Stating that crops grow better, with no reason given |  | Give a cause and a result: the nutrients leave with the harvest, the fertiliser puts them back, and so the productivity improves. The last mark is for linking the replacement to the better yield.
 EXAM3#chemistry-u21-73-e2@3: Describe how phosphate rock is made into a fertiliser, and name the salts formed when nitric acid is added to it. | 3 | Phosphate rock is insoluble in water, so it cannot be used directly by plants. It is treated with an acid, such as nitric acid, to make soluble salts. With nitric acid the products are phosphoric acid and calcium nitrate. | Phosphate rock is insoluble, so it cannot be used directly ; Treated with an acid (nitric, sulfuric or phosphoric) to make soluble salts ; With nitric acid it gives phosphoric acid and calcium nitrate | Saying the rock is simply ground up and spread on the fields ; Naming calcium sulfate as the product of nitric acid ; Naming only one product of the reaction with nitric acid |  | The first mark is for why treatment is needed, the second for the treatment, and the third for both products. Calcium sulfate comes from sulfuric acid, not nitric acid, and the question asks for the salts, in the plural.
 EXAM4#chemistry-u21-73-e3@4: Compare the preparation of ammonium sulfate in a laboratory with its production in a factory. | 4 | In the laboratory only a few grams are made in one batch, but a factory makes very large amounts in a continuous process. The laboratory uses bought chemicals and adds an indicator to find the neutral point, but a factory makes its own ammonia and acid from air, natural gas and mined materials on the same site. The laboratory crystallises the solution to get pure crystals, whereas the factory uses the heat from the reaction to evaporate the water and makes granules. The factory must keep cost and energy low, but the laboratory does not need to. | Laboratory makes a small batch but a factory makes a very large amount in a continuous process ; Laboratory uses bought chemicals and an indicator but a factory makes its own raw materials on site ; Laboratory crystallises the solution but a factory uses reaction heat to evaporate water ; Factory must keep cost and energy low but the laboratory does not | Describing only the laboratory method without comparing it with the factory ; Saying the factory uses a different reaction to make a different salt ; Saying the laboratory is continuous and the factory is a batch process |  | A compare answer needs both sides in every point, using words such as but, whereas and while. Describe scale, raw materials, method and cost one at a time, and keep the laboratory on one side and the factory on the other.
@@ -9673,6 +10504,8 @@ T: Integrated processes | Linked processes in which the products of one are the 
 T: Batch process | A process that makes one amount of product at a time, as in a laboratory
 T: Continuous process | A process that runs without stopping to make large amounts of one product
 T: Eutrophication | The over-enrichment of water with nutrients, leading to algal growth, loss of oxygen and the death of water animals
+T: Eutrophication | Over-enrichment of water with nutrients, which leads to algal growth and loss of dissolved oxygen
+T: Leaching | Rain washing soluble substances such as fertilisers out of the soil
 Q: What does NPK stand for? | Nitrogen, phosphorus and potassium, the symbols N, P and K.
 Q: Why do farmers need to add fertilisers? | Harvested crops remove nitrogen, phosphorus and potassium from the soil, so fertilisers replace them and improve productivity.
 Q: Which acids does ammonia react with to make ammonium salts? | Nitric acid makes ammonium nitrate and sulfuric acid makes ammonium sulfate.
@@ -9682,6 +10515,7 @@ Q: Why can phosphate rock not be used directly as a fertiliser? | It is insolubl
 Q: What salts form when nitric acid is added to phosphate rock? | Phosphoric acid and calcium nitrate.
 Q: Give two differences between industrial and laboratory production of a fertiliser. | A factory makes huge amounts in a continuous process and makes its own raw materials; a laboratory makes a small batch from bought chemicals.
 Q: What problem arises when nitrogen fertilisers are washed into rivers? | Eutrophication: algae grow, then decomposing bacteria use up the oxygen and fish die.
+Q: How do fertilisers and detergents harm life in rivers and lakes? | Their nitrates and phosphates cause eutrophication: algae grow, plants die and bacteria use up the oxygen, so fish die.
 SUM: Fertilisers replace the nitrogen, phosphorus and potassium that harvested crops remove, and improve agricultural productivity.
 SUM: NPK fertilisers are formulations of salts, blended so that they contain set percentages of the three elements.
 SUM: Ammonia is used to make ammonium salts by neutralising acids, and to make nitric acid by oxidation.
@@ -9689,6 +10523,7 @@ SUM: Phosphate rock and the potassium salts are mined; phosphate rock is insolub
 SUM: Nitric acid gives phosphoric acid and calcium nitrate, sulfuric acid gives calcium sulfate and calcium phosphate, and phosphoric acid gives calcium phosphate.
 SUM: Factories make fertilisers in large, continuous, integrated processes, while laboratories make small batches from bought chemicals.
 SUM: Nitrogen fertilisers increase crop growth, but run-off into waterways causes eutrophication and can pollute drinking water.
+SUM: Nitrates and phosphates washed from fields, and phosphates from detergents, cause eutrophication, which removes dissolved oxygen and kills fish.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.10.4.2 "Production and uses of NPK fertilisers" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 18.8 "Occurrence, Preparation, and Properties of Phosphorus" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-8-occurrence-preparation-and-properties-of-phosphorus
 
@@ -9909,6 +10744,7 @@ O: Define first ionisation energy and write equations for ionisation energies
 O: Use successive ionisation energies as evidence for electron shells and for the group of an element
 O: Explain the trends in first ionisation energy down Group 2 and across Period 3 in terms of shells and sub-shells
 O: Describe the shapes of s and p orbitals, explain how electrons fill orbitals singly before pairing, and use emission spectra as evidence for shells
+O: Explain why the convergence limit of the Lyman series gives the ionisation energy of the hydrogen atom, and use its frequency to calculate it
 REQ: aqa-a-level-chemistry:3.1.1.3.a @1
 REQ: aqa-a-level-chemistry:3.1.1.3.b @2,3
 REQ: aqa-a-level-chemistry:3.1.1.3.c @2,3,4
@@ -9920,6 +10756,7 @@ REQ: pearson-a-level-chemistry-9ch0:topic-1.23 @5
 REQ: pearson-a-level-chemistry-as-8ch0:topic-1.23 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-1.24 @5
 REQ: pearson-a-level-chemistry-as-8ch0:topic-1.24 @5
+REQ: eduqas-a-level-chemistry:c1.2.16 @6
 H: Shells, sub-shells and orbitals @1
 HOOK: Potassium sits directly beneath sodium in the periodic table, but its 19th electron does not go into the third shell with the others, even though that shell has room for more. It goes into the fourth shell instead. Before you read on, think: what could make an electron prefer a shell that is further from the nucleus?
 P: Electrons are arranged in **shells** numbered 1, 2, 3 and 4 outwards from the nucleus. A higher shell is at a higher energy, and on average further from the nucleus. Shell number n can hold up to 2n² electrons: 2, 8, 18 and 32 for shells 1 to 4. For the first 20 elements the shells fill 2, then 8, then 8, with potassium and calcium starting the fourth shell.
@@ -9998,6 +10835,18 @@ D: chem-p-block-config
 M1@5: How many unpaired electrons does an oxygen atom, 1s² 2s² 2p⁴, have? | 2 | 0 | 4 | 6 | The four 2p electrons fill the three p orbitals singly first, then one pairs up, leaving two orbitals with a single electron each.
 MS2@5: Which statements about orbitals are correct? | An s orbital is spherical ; A p orbital is dumbbell shaped ; Two electrons in one orbital have opposite spins | A p sub-shell has two orbitals ; An orbital can hold up to eight electrons ; A d sub-shell holds 6 electrons | s orbitals are spheres and p orbitals dumbbells, three per p sub-shell; any orbital holds two electrons of opposite spin, so a d sub-shell with five orbitals holds 10.
 K: An **s orbital** is spherical and a **p orbital** dumbbell-shaped; each orbital holds two electrons of opposite **spin**, electrons fill orbitals singly before pairing, and the lines of **emission spectra** show electrons have fixed energy levels.
+H: The Lyman series and the ionisation energy of hydrogen @6
+P: When hydrogen atoms are given energy, the electron is promoted to a higher energy level. When it falls back it gives out a photon whose energy equals the gap between the two levels, **ΔE = hν**. Only certain gaps exist, so the **emission spectrum** is a set of separate lines. The **Lyman series** is the set of lines made when the electron falls back to the lowest level, n = 1; these photons are in the ultraviolet.
+P: The levels get closer together as n increases, so the lines of the series crowd together at higher frequency until they merge at the **convergence limit**. That limit matches an electron falling from n = ∞, where it is no longer held by the nucleus, all the way to n = 1. Turned round, it is the energy needed to take the electron completely away from a hydrogen atom in its ground state, which is the **ionisation energy** of hydrogen.
+DNEED: An energy level diagram for hydrogen: horizontal lines labelled n = 1, 2, 3, 4, 5 getting closer together going up, and a top line n = ∞. Downward arrows from each level to n = 1 are labelled "Lyman series"; the longest arrow, from n = ∞ to n = 1, is labelled "convergence limit = ionisation energy".
+X: The convergence limit of the Lyman series is at a frequency of 3.29 × 10¹⁵ Hz. Calculate the ionisation energy of hydrogen in kJ mol⁻¹. (h = 6.63 × 10⁻³⁴ J s, L = 6.02 × 10²³ mol⁻¹)
+> Energy for one atom: E = hν = 6.63 × 10⁻³⁴ × 3.29 × 10¹⁵ = 2.18 × 10⁻¹⁸ J.
+> For a mole of atoms, multiply by L: that gives 1.31 × 10⁶ J mol⁻¹.
+> Divide by 1000: about 1310 kJ mol⁻¹, which matches the measured first ionisation energy of hydrogen.
+!: "The first, lowest-frequency line of the Lyman series gives the ionisation energy." That line is only the jump from n = 2 to n = 1; ionisation needs the electron to go all the way to n = ∞, so it is the convergence limit that counts.
+NUM2@6: The Lyman series converges at 3.29 × 10¹⁵ Hz. Using h = 6.63 × 10⁻³⁴ J s and L = 6.02 × 10²³ mol⁻¹, calculate the ionisation energy of hydrogen. | 1310 | 10 | kJ mol⁻¹ | E = hν gives 2.18 × 10⁻¹⁸ J per atom; multiplying by L gives 1310000 J mol⁻¹, and 1310000 ÷ 1000 = 1310 kJ mol⁻¹.
+M1@6: What does the convergence limit of the Lyman series represent? | An electron moving from n = ∞ to n = 1 | An electron moving from n = 2 to n = 1 | An electron moving from n = 1 to n = 2 | An electron moving from n = ∞ to n = 2 | Lyman lines all end at n = 1, and the limit is where the electron comes from infinitely far away, so its energy equals the ionisation energy.
+K: The **Lyman series** comes from electrons falling to n = 1; its **convergence limit** (n = ∞ → n = 1) gives the **ionisation energy** of hydrogen through E = hν, multiplied by L for a mole.
 EXAM3#chemistry-u21-76-e1@1: Give the electron configuration of a chloride ion and of a calcium ion, and state what the two ions have in common. | 3 | Chloride: 1s² 2s² 2p⁶ 3s² 3p⁶. Calcium ion: 1s² 2s² 2p⁶ 3s² 3p⁶. Both have the same configuration as argon (18 electrons). | Chloride: 1s² 2s² 2p⁶ 3s² 3p⁶ ; Calcium ion: 1s² 2s² 2p⁶ 3s² 3p⁶ ; Both have the same configuration as argon (18 electrons) | Writing the configuration of the chlorine atom, 3p⁵ ; Forgetting that Ca²⁺ has lost two electrons from 4s ; Saying the ions have the same number of protons |  | Chlorine has 17 electrons and gains 1, so 18. Calcium has 20 and loses 2, so 18. Both end up with the argon configuration, which is why the two ions are called isoelectronic.
 EXAM3#chemistry-u21-76-e2@2: Define the term first ionisation energy and write an equation, with state symbols, to represent the first ionisation energy of magnesium. | 3 | The first ionisation energy is the energy needed to remove one electron from each atom in one mole of gaseous atoms. Equation with state symbols, Mg(g) → Mg⁺(g) + e⁻. | Energy to remove one electron from each atom ; In one mole of gaseous atoms ; Equation with state symbols, Mg(g) → Mg⁺(g) + e⁻ | Leaving out gaseous atoms ; Writing Mg(g) → Mg²⁺(g) + 2e⁻ ; Leaving out the state symbols |  | The definition needs one electron, a mole of atoms and the gaseous state. The equation shows a single electron removed, with state symbols (g).
 EXAM3#chemistry-u21-76-e3@4: Explain why the first ionisation energy of sulfur is lower than that of phosphorus. | 3 | Sulfur's outer electrons are 3p⁴, so two electrons are paired in the same 3p orbital, while phosphorus's 3p³ electrons are in separate orbitals. There is repulsion between the paired electrons in sulfur. → So less energy is needed to remove one of them, even though sulfur has the greater nuclear charge. | Sulfur has paired electrons in one 3p orbital (3p⁴), phosphorus has none (3p³) ; Repulsion between the paired electrons ; → So less energy is needed to remove an electron from sulfur | Saying sulfur's outer electron is in a different shell ; Saying sulfur has a smaller nuclear charge ; Saying sulfur has a full 3p sub-shell |  | The two elements have outer electrons in the same shell and sub-shell, and sulfur has more protons. The only reason sulfur is lower is the repulsion between two electrons sharing an orbital.
@@ -10013,6 +10862,8 @@ T: Shielding | The reduction in the pull of the nucleus on outer electrons cause
 T: Nuclear charge | The charge of the nucleus, equal to the number of protons
 T: Electron spin | A property of an electron with two possible directions; two electrons in one orbital must have opposite spins
 T: Emission spectrum | The set of lines of particular frequencies given out when excited electrons fall to lower energy levels
+T: Lyman series | The lines in the hydrogen spectrum made by electrons falling to the n = 1 level
+T: Convergence limit | The frequency at which the lines of a spectral series merge
 Q: How many electrons can the s, p and d sub-shells hold? | s holds 2, p holds 6 and d holds 10.
 Q: Give the configuration of an Fe²⁺ ion. | 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶.
 Q: Which electrons are lost first from a transition metal atom? | The 4s electrons.
@@ -10022,6 +10873,7 @@ Q: Why does first ionisation energy fall down Group 2? | The outer electron is f
 Q: Why is the first ionisation energy of Al lower than that of Mg? | Aluminium's outer electron is in 3p, which is higher in energy than 3s and is shielded by the 3s electrons.
 Q: Why is the first ionisation energy of S lower than that of P? | Sulfur has two electrons paired in one 3p orbital, and their repulsion makes one easier to remove.
 Q: What are the shapes of s and p orbitals? | An s orbital is spherical; a p orbital is dumbbell shaped, with three at right angles in each p sub-shell.
+Q: Why does the Lyman convergence limit give hydrogen's ionisation energy? | It matches an electron going from n = ∞ to n = 1, the energy needed to remove the electron completely from a ground-state atom.
 SUM: Electrons fill shells 1 to 4 in order of energy, with s, p and d sub-shells holding 2, 6 and 10 electrons; 4s fills before 3d.
 SUM: Write configurations for atoms and ions up to Z = 36, remembering that 4s electrons are lost before 3d in positive ions.
 SUM: First ionisation energy is the energy to remove one electron from each atom in a mole of gaseous atoms: X(g) → X⁺(g) + e⁻.
@@ -10029,6 +10881,7 @@ SUM: Successive ionisation energies increase, and a big jump shows a new, inner 
 SUM: First ionisation energy falls down Group 2 because of extra shells and shielding.
 SUM: Across Period 3 the first ionisation energy rises, with dips at Al (3p above 3s) and S (paired electrons), evidence for sub-shells.
 SUM: s orbitals are spherical and p orbitals dumbbell-shaped, electrons fill orbitals singly before pairing with opposite spins, and line emission spectra are evidence for energy levels.
+SUM: The convergence limit of the Lyman series matches n = ∞ → n = 1, so E = hν at that frequency gives the ionisation energy of hydrogen.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.1.1.3 "Electron configuration" | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 6.4 "Electronic Structure of Atoms (Electron Configurations)" and section 6.5 "Periodic Variations in Element Properties" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations
 
@@ -10559,6 +11412,8 @@ O: Recall the formulas of common compound ions and construct formulas for ionic 
 O: Describe single and multiple covalent bonds as shared pairs of electrons and represent them with lines
 O: Explain how a coordinate (dative covalent) bond forms and represent it with an arrow
 O: Explain how ionic radius and charge affect ionic bond strength, and draw dot-and-cross diagrams for expanded octets, radicals, Al₂Cl₆ and donor-acceptor compounds
+O: Explain the trends in ionic radius down a group and across a series of isoelectronic ions
+O: Describe how the movement of coloured ions in an electric field gives evidence that ions exist
 REQ: aqa-a-level-chemistry:3.1.3.1.a @1
 REQ: aqa-a-level-chemistry:3.1.3.1.b @2
 REQ: aqa-a-level-chemistry:3.1.3.1.c @1,2
@@ -10570,6 +11425,10 @@ REQ: cambridge-cambridge-a-level-chemistry-9701:3.7.1 @5
 REQ: eduqas-a-level-chemistry:topic-pi2.7 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-2a.2 @5
 REQ: pearson-a-level-chemistry-as-8ch0:topic-2a.2 @5
+REQ: pearson-a-level-chemistry-9ch0:topic-2a.5 @6
+REQ: pearson-a-level-chemistry-as-8ch0:topic-2a.5 @6
+REQ: pearson-a-level-chemistry-9ch0:topic-2.1 @7
+REQ: pearson-a-level-chemistry-as-8ch0:topic-2.1 @7
 H: Ionic bonding and ion charges @1
 HOOK: Sodium is a soft metal that fizzes violently in water, and chlorine is a poisonous green gas. Put them together and you get the salt you sprinkle on your food. Before you read on, think: what must happen to the atoms for two such dangerous substances to make something so safe?
 P: In **ionic bonding**, atoms of a metal pass electrons to atoms of a non-metal. A metal atom loses its outer electrons and becomes a positively charged **cation**; a non-metal atom gains electrons and becomes a negatively charged **anion**. Each ion usually ends up with the same outer-shell arrangement as a noble gas.
@@ -10649,6 +11508,29 @@ P: Ionic bonding is stronger when the ions are **smaller** and carry **larger ch
 D: chem-lewis-examples
 M1@5: Why does AlCl₃ form the dimer Al₂Cl₆? | Each aluminium accepts a lone pair from a chlorine on the other unit | Aluminium loses electrons to chlorine to form Al³⁺ and Cl⁻ ions | Two AlCl₃ units share their aluminium atoms in a metallic bond | Chlorine atoms form Cl–Cl covalent bonds between the two units | Aluminium in AlCl₃ is electron-deficient, so a chlorine lone pair from the other molecule forms a coordinate bond to it; two such bonds join the units.
 K: Smaller, more highly charged ions give stronger **ionic bonding**; some molecules have **expanded octets** or an **unpaired electron**, and electron-deficient AlCl₃ and BF₃ accept lone pairs to form Al₂Cl₆ and NH₃BF₃.
+H: Ionic radii @6
+P: The **ionic radius** is the size of an ion in a crystal. A positive ion is smaller than the atom it came from, because it has lost its outer shell, while a negative ion is larger than its atom, because the extra electrons repel each other and the same nuclear charge holds more electrons.
+P: **Down a group**, ions with the same charge get larger: Li⁺ 76 pm, Na⁺ 102 pm, K⁺ 138 pm, and F⁻ 133 pm, Cl⁻ 181 pm, Br⁻ 196 pm. Each step down adds a filled shell of electrons, so the outer electrons are further from the nucleus, and the extra inner shells shield them from the growing nuclear charge.
+P: **Isoelectronic** ions have the same number of electrons. N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺ and Al³⁺ each have 10 electrons, arranged 1s² 2s² 2p⁶, but their nuclear charge rises from 7+ to 13+. Across the series:
+- **Same shielding**: the electron arrangement is identical, so shielding is about the same in every ion.
+- **More protons**: each step adds a proton, so the nucleus pulls the same electrons in more strongly.
+- **Smaller ion**: the radius falls steadily, from N³⁻ 146 pm to Al³⁺ 54 pm.
+D: chem-atom-sodium-ion
+X: Explain why Mg²⁺ is smaller than O²⁻ even though both have 10 electrons.
+> Both ions have the arrangement 1s² 2s² 2p⁶, so the shielding is about the same.
+> Mg²⁺ has 12 protons but O²⁻ has only 8, so the nucleus of Mg²⁺ attracts the electrons more strongly.
+> The electrons are pulled closer, so Mg²⁺ (72 pm) is much smaller than O²⁻ (140 pm).
+!: "Ions with more electrons are always bigger." In an isoelectronic series every ion has the same number of electrons; size is decided by the number of protons pulling on them.
+M2@6: Which ion in the isoelectronic series N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺, Al³⁺ has the smallest radius? | Al³⁺ | Mg²⁺ | O²⁻ | N³⁻ | All six ions have 10 electrons, and Al³⁺ has the most protons, 13, so it pulls the electrons in most tightly. N³⁻ has the fewest protons and is the largest.
+MS1@6: Which of these ions are isoelectronic with a neon atom? | O²⁻ ; Na⁺ ; Mg²⁺ | Cl⁻ ; Ca²⁺ ; S²⁻ | Neon has 10 electrons. O²⁻ (8 + 2), Na⁺ (11 − 1) and Mg²⁺ (12 − 2) all have 10. Cl⁻, Ca²⁺ and S²⁻ have 18 electrons, the same as argon.
+K: **Ionic radius** increases down a group as shells are added, and falls across an **isoelectronic** series as the nuclear charge rises with the same number of electrons.
+H: Evidence for ions: ion migration @7
+P: If ionic compounds really contain charged particles, those particles should move in an electric field. Copper(II) chromate solution shows this clearly, because it contains blue Cu²⁺ ions and yellow CrO₄²⁻ ions, so the solution looks green.
+P: The green solution is placed in the bottom of a U-tube, a colourless electrolyte such as dilute acid is layered carefully on top in each arm, and an electrode connected to a d.c. supply is dipped into each arm. After some time a blue colour moves up towards the negative electrode and a yellow colour moves up towards the positive electrode.
+P: The two colours separate because the positive copper ions are attracted to the negative electrode and the negative chromate ions to the positive electrode. This movement, called **ion migration**, shows that the compound is made of separate charged particles that are free to move in solution. A crystal of purple potassium manganate(VII) on damp filter paper between two electrodes gives the same evidence: the purple colour drifts towards the positive electrode, showing that MnO₄⁻ carries a negative charge.
+!: "The colours move because the solution is stirred by the current." Without a voltage the colours stay mixed; they move in opposite directions only when the electrodes are charged, which is what charged particles do.
+M2@7: In the copper(II) chromate experiment, which colour collects near the negative electrode? | Blue, from Cu²⁺ ions | Yellow, from CrO₄²⁻ ions | Green, from whole CuCrO₄ | None, as ions stay still | Positive Cu²⁺ ions, which are blue, are attracted to the negative electrode. The yellow chromate ions are negative and move the other way, so the green colour splits into its two parts.
+K: In **ion migration**, coloured ions move towards the oppositely charged electrode (blue Cu²⁺ to the negative electrode, yellow CrO₄²⁻ to the positive), which is evidence that ionic compounds contain charged particles.
 EXAM3#chemistry-u21-80-e1@1: Describe what is meant by ionic bonding, using magnesium oxide, MgO, as your example. | 3 | Magnesium atoms lose two electrons to form Mg²⁺ ions, and oxygen atoms gain two electrons to form O²⁻ ions, so electrons are transferred. Ionic bonding is the electrostatic attraction between these oppositely charged ions. The ions are held in a giant lattice, a regular repeating arrangement. | Electron transfer: magnesium loses two electrons to form Mg²⁺ and oxygen gains two to form O²⁻ ; Electrostatic attraction between oppositely charged ions ; Ions held in a giant lattice | Describing electrons as shared between magnesium and oxygen ; Saying the attraction is only between one Mg²⁺ and one O²⁻ ; Leaving out the lattice |  | Each mark is a separate idea: the transfer with correct charges, the electrostatic attraction, and the giant lattice. Sharing electrons describes covalent bonding and gains no marks.
 EXAM2#chemistry-u21-80-e2@2: Give the formula of aluminium nitrate and explain how the charges on the ions lead to this formula. | 2 | Aluminium forms Al³⁺ and nitrate is NO₃⁻, so three nitrate ions are needed to balance the 3+ charge. The formula is Al(NO₃)₃, with brackets round nitrate. | Ions Al³⁺ and NO₃⁻ with three nitrate ions to balance the 3+ charge ; Formula Al(NO₃)₃ with brackets round nitrate | Writing AlNO₃₃ or AlNO₃ without brackets ; Using Al⁺ as the aluminium ion ; Changing the small numbers inside the nitrate ion |  | One mark is for the correct ions and the ratio, and one for the formula with its brackets. Three NO₃⁻ ions give 3 × 1 = 3 negative charges to cancel the three positive charges.
 EXAM3#chemistry-u21-80-e3@4,3: Explain how a coordinate bond forms when an ammonia molecule reacts with a hydrogen ion, and describe how it is shown in a diagram. | 3 | Nitrogen in ammonia has a lone pair of electrons, and the hydrogen ion has no electrons, so it has a vacant space. The lone pair is donated, so both electrons in the shared pair come from nitrogen, forming a coordinate bond. In a diagram the bond is drawn as an arrow pointing from the nitrogen (donor) to the hydrogen (acceptor). | Nitrogen has a lone pair and H⁺ has no electrons (vacant space) ; The lone pair is donated, so both electrons in the shared pair come from nitrogen ; → The bond is drawn as an arrow pointing from N (donor) to H (acceptor) | Saying hydrogen donates an electron to nitrogen ; Drawing the arrow from the hydrogen ion to nitrogen ; Saying each atom supplies one electron to the bond |  | Name the donor (a lone pair on nitrogen) and the acceptor (H⁺ with no electrons), say that both electrons come from the donor, and then link this to the arrow, which always points from donor to acceptor.
@@ -10664,6 +11546,9 @@ T: Lone pair | A pair of outer-shell electrons that is not used in bonding
 T: Coordinate bond | A covalent bond in which both shared electrons come from one atom, also called a dative covalent bond
 T: Donor | The atom that supplies both electrons of the pair in a coordinate bond
 T: Expanded octet | More than eight electrons in the outer shell of a bonded atom, possible for elements from Period 3 onwards
+T: Ionic radius | The size of an ion, measured from its centre in a crystal
+T: Isoelectronic | Having the same number of electrons, such as O²⁻, Na⁺ and Mg²⁺
+T: Ion migration | The movement of ions towards the oppositely charged electrode in an electric field
 Q: What holds the ions together in an ionic compound? | Electrostatic attraction between oppositely charged ions, acting in all directions in a giant lattice.
 Q: What ion does a Group 2 element form? | A 2+ ion, formed by losing its two outer electrons, for example Mg²⁺.
 Q: Give the formulas of sulfate, nitrate and ammonium. | SO₄²⁻, NO₃⁻ and NH₄⁺.
@@ -10673,6 +11558,8 @@ Q: What is a coordinate bond? | A covalent bond in which both electrons of the s
 Q: How is a coordinate bond drawn? | As an arrow pointing from the donor atom to the acceptor atom.
 Q: What must a donor atom have? | A lone pair of electrons.
 Q: Why is the ionic bonding in MgO stronger than in NaCl? | Mg²⁺ and O²⁻ have larger charges and are small, so they attract each other more strongly.
+Q: Why does ionic radius fall from N³⁻ to Al³⁺? | The ions have the same electrons but more protons, so the electrons are pulled in closer.
+Q: What does the copper(II) chromate U-tube experiment show? | Blue Cu²⁺ moves to the negative electrode and yellow CrO₄²⁻ to the positive, so ions exist and carry charge.
 SUM: Ionic bonding is the electrostatic attraction between ions of opposite charge, packed in a giant lattice, formed when a metal loses electrons to a non-metal.
 SUM: The charge on a simple ion comes from the group number: Groups 1, 2 and 3 form 1+, 2+ and 3+ ions, and Groups 5, 6 and 7 form 3−, 2− and 1− ions.
 SUM: Compound ions to know are sulfate SO₄²⁻, hydroxide OH⁻, nitrate NO₃⁻, carbonate CO₃²⁻ and ammonium NH₄⁺.
@@ -10680,8 +11567,12 @@ SUM: To construct an ionic formula, balance the total positive and negative char
 SUM: A covalent bond is a shared pair of electrons drawn as a line; double and triple bonds contain two and three pairs.
 SUM: A coordinate bond has both electrons from one atom, drawn as an arrow from donor to acceptor, and is identical to other covalent bonds once formed.
 SUM: Ionic bonds get stronger with smaller, more highly charged ions, and dot-and-cross diagrams can show expanded octets, radicals, Al₂Cl₆ and NH₃BF₃.
+SUM: Ionic radius grows down a group as shells are added and shrinks across an isoelectronic series as the nuclear charge increases.
+SUM: Coloured ions moving to oppositely charged electrodes, as with copper(II) chromate, is evidence that ions exist.
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.3.1 "Ionic bonding" and 3.1.3.2 "Nature of covalent and dative covalent bonds" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 7.1 "Ionic Bonding" and section 7.2 "Covalent Bonding" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 2 "Bonding and Structure" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+SRC: Pearson Edexcel, AS level Chemistry (8CH0) specification, Topic 2 "Bonding and Structure" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/as-chemistry-2015-specification.pdf
 
 ## Metallic bonding, crystal structures and molecular shape
 TIER: AI-checked
@@ -10833,6 +11724,7 @@ O: Explain why some molecules with polar bonds have no permanent dipole
 O: Describe London forces, permanent dipole–dipole forces and hydrogen bonding, and explain when each occurs
 O: Explain how intermolecular forces affect melting and boiling points, including the effects of hydrogen bonding in ice and water
 O: Explain how chain length, functional groups and the hydration of ions affect boiling points, solubility and the choice of solvent
+O: Explain how hydrogen bonding gives water a relatively high surface tension
 REQ: aqa-a-level-chemistry:3.1.3.6.a @1
 REQ: aqa-a-level-chemistry:3.1.3.6.b @1,2
 REQ: aqa-a-level-chemistry:3.1.3.6.c @1,2
@@ -10844,6 +11736,7 @@ REQ: ccea-a-level-chemistry:3.3.7 @2
 REQ: eduqas-a-level-chemistry:c3.1.7 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-2a.22 @5
 REQ: pearson-a-level-chemistry-as-8ch0:topic-2a.22 @5
+REQ: cambridge-cambridge-a-level-chemistry-9701:3.6.4 @6
 H: Electronegativity and polar bonds @1
 HOOK: Rub a plastic comb on your hair and hold it near a thin stream of water from a tap. The stream bends towards the comb. Before you read on, think: water has no overall charge, so why does it respond to a charged object?
 P: **Electronegativity** is a measure of how strongly an atom pulls on the shared electrons in a covalent bond. It rises across a period and falls down a group, so fluorine is the most electronegative element, followed by oxygen, then nitrogen and chlorine. Carbon and hydrogen are much lower.
@@ -10934,6 +11827,21 @@ P: A simple experiment shows whether a liquid's molecules are polar. A thin stre
 D: chem-molecular-polarity
 M1@2: A stream of tetrachloromethane, CCl₄, is not bent by a charged rod. Why? | Its polar bonds are arranged symmetrically, so their dipoles cancel | Its C–Cl bonds are not polar because the atoms are similar | It has no electrons that the charged rod can attract | The rod's charge is too small to affect any liquid | C–Cl bonds are polar, but the tetrahedral shape makes their dipoles cancel, so the molecule is non-polar and is not deflected.
 K: A stream of a **polar** liquid bends towards a charged rod, while a non-polar liquid falls straight.
+H: Surface tension of water @6
+HOOK: A pond skater walks across a pond without sinking, and a steel paper clip laid gently on water stays on top, although steel is about eight times denser than water. Before you read on, think: what is holding them up?
+P: A molecule in the middle of a liquid is pulled equally in all directions by its neighbours. A molecule at the surface has neighbours only beside and below it, so there is a net inward pull. The surface behaves like a stretched skin that resists being broken or enlarged. This effect is **surface tension**.
+P: The stronger the intermolecular forces, the larger the inward pull and the higher the surface tension. Each water molecule can form up to four hydrogen bonds, so the surface molecules are held strongly by the ones beneath and beside them. Water therefore has a high surface tension compared with most liquids of similar-sized molecules:
+- **Water**: about 72 mN/m at 20 °C, with hydrogen bonds
+- **Ethanol**: about 22 mN/m, with fewer hydrogen bonds per molecule (one O–H group)
+- **Hexane**: about 18 mN/m, with London forces only
+D: chem-hydrogen-bond-water
+X: Explain why a drop of water on a waxy leaf forms an almost spherical bead, but a drop of hexane spreads out.
+> Water molecules attract each other strongly through hydrogen bonds, so the surface pulls inwards and the drop takes the shape with the smallest surface, a sphere.
+> Hexane molecules attract each other only by London forces, which are much weaker, so the inward pull at the surface is small.
+> The weaker pull lets the hexane drop flatten and spread over the surface.
+!: "Surface tension means the water surface has a layer of different, solid molecules." The surface molecules are ordinary water molecules. They are pulled inwards more strongly than sideways because there are no water molecules above them.
+M1@6: Why does water have a higher surface tension than hexane? | Water molecules form hydrogen bonds with each other | Water molecules have more electrons than hexane molecules do | The O–H covalent bonds are stronger than the C–H bonds in hexane | Water is less dense than hexane, so its surface is lighter | Surface tension depends on the forces between molecules. Water molecules hydrogen bond to one another, while hexane, with more electrons, still has only London forces, which are weaker overall here.
+K: Molecules at a surface feel a net inward pull, giving **surface tension**; the hydrogen bonds between water molecules make this pull, and so water's surface tension, unusually large.
 EXAM3#chemistry-u21-82-e1@1: Explain why the bond in hydrogen chloride is polar, and show the partial charges. | 3 | Chlorine is more electronegative than hydrogen, so it has a greater power to attract the bonding pair of electrons. The shared electrons are therefore unequally shared, closer to chlorine, which makes the bond polar. The chlorine carries a partial negative charge and the hydrogen a partial positive charge: chlorine is partial negative δ− and hydrogen is partial positive δ+. | Chlorine is more electronegative than hydrogen ; The bonding pair is unsymmetrical (unequally shared, nearer to chlorine) ; Chlorine partial negative (δ−) and hydrogen partial positive (δ+) | Saying chlorine takes an electron from hydrogen to form ions ; Putting δ+ on chlorine ; Saying electronegativity is the attraction of the whole molecule |  | The explanation needs the cause (a difference in electronegativity), the effect on the shared pair, and the partial charges on the correct atoms. Words such as ionic or full charges lose marks.
 EXAM3#chemistry-u21-82-e2@2: Explain why boron trifluoride, BF₃, has no permanent dipole but ammonia, NH₃, has a permanent dipole. | 3 | Both molecules have polar bonds, because fluorine and nitrogen are more electronegative than boron and hydrogen. BF₃ is trigonal planar and symmetrical, so the three dipoles cancel and there is no permanent dipole. NH₃ is pyramidal, so the dipoles do not cancel, giving a permanent dipole. | Both molecules have polar bonds (differences in electronegativity) ; BF₃ is symmetrical (trigonal planar) so the dipoles cancel ; NH₃ is pyramidal (unsymmetrical) so the dipoles do not cancel | Saying BF₃ has non-polar bonds ; Saying BF₃ has no dipole because it has no lone pairs ; Not mentioning the shapes |  | Treat bond polarity and molecular polarity separately. Both molecules have polar bonds, and the shape decides whether the dipoles cancel: planar and symmetrical for BF₃, pyramidal for NH₃.
 EXAM3#chemistry-u21-82-e3@3,4: Explain why the boiling point of water is much higher than that of hydrogen sulfide, H₂S. | 3 | Water molecules form hydrogen bonds because oxygen is highly electronegative and its molecules have an O–H bond and lone pairs on oxygen. Hydrogen sulfide has only weaker permanent dipole–dipole and London forces, as sulfur is less electronegative. → More energy is needed to overcome the hydrogen bonds between water molecules, so water has the higher boiling point. | Water has hydrogen bonds between its molecules (H on O attracted to a lone pair on O) ; H₂S has only weaker permanent dipole–dipole and London forces ; → More energy needed to overcome hydrogen bonds, so higher boiling point | Saying the O–H covalent bonds break when water boils ; Saying water has stronger London forces because oxygen is bigger than sulfur ; Describing hydrogen bonds as bonds within a molecule |  | The comparison needs the force in each substance, and a link to energy. Only the intermolecular forces are overcome on boiling, not the covalent bonds.
@@ -10949,6 +11857,7 @@ T: Hydrogen bond | Attraction between an H atom bonded to N, O or F and a lone p
 T: Intermolecular force | An attraction between separate molecules, much weaker than a covalent bond
 T: Anomalous boiling point | A boiling point that is much higher than the trend in its group predicts, caused by hydrogen bonding
 T: Hydration | The surrounding of ions in solution by water molecules, with their oppositely charged ends facing each ion
+T: Surface tension | The tendency of a liquid surface to resist being stretched, caused by the net inward pull on surface molecules
 Q: What does electronegativity mean? | How strongly an atom pulls the shared pair of electrons towards itself.
 Q: What do δ+ and δ− show? | Partial charges: δ− on the more electronegative atom and δ+ on the other atom.
 Q: Why is CO₂ non-polar when its bonds are polar? | It is linear and symmetrical, so the two bond dipoles cancel.
@@ -10958,6 +11867,7 @@ Q: Why do boiling points rise down the alkanes? | More electrons give stronger L
 Q: Why does ice float on water? | Hydrogen bonds hold ice in an open lattice, so it is less dense than the liquid.
 Q: Why does H₂O boil at a higher temperature than H₂S? | Water has hydrogen bonds between molecules, which need more energy to overcome.
 Q: Why does a stream of water bend towards a charged rod? | Water molecules are polar, so they line up with their oppositely charged end towards the rod and are attracted to it.
+Q: Why does water have a high surface tension? | Hydrogen bonds pull the surface molecules strongly inwards and sideways towards their neighbours.
 SUM: Electronegativity is how strongly an atom pulls the shared pair in a covalent bond, and unequal pulls make a bond polar, shown with δ+ and δ−.
 SUM: A molecule is polar only if its polar bonds do not cancel, so symmetrical molecules such as CO₂, BF₃ and CCl₄ have no permanent dipole.
 SUM: The three intermolecular forces are London forces, permanent dipole–dipole forces and hydrogen bonds, and all are much weaker than covalent bonds.
@@ -10965,8 +11875,10 @@ SUM: Hydrogen bonds need H bonded to N, O or F and a lone pair on N, O or F in a
 SUM: Melting and boiling separate molecules without breaking covalent bonds, so stronger intermolecular forces mean higher melting and boiling points.
 SUM: Hydrogen bonding makes ice less dense than water and gives H₂O, HF and NH₃ anomalously high boiling points.
 SUM: Polar liquids are deflected by a charged rod; ions dissolve in water by hydration, and chain length and functional groups change boiling points and solubility.
+SUM: Hydrogen bonding gives water a relatively high surface tension, so its surface resists being broken more than that of most liquids.
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.3.6 "Bond polarity" and 3.1.3.7 "Forces between molecules" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 10.1 "Intermolecular Forces" and section 7.6 "Molecular Structure and Polarity" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces
+SRC: OpenStax, Chemistry 2e, section 10.2 "Properties of Liquids" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/10-2-properties-of-liquids
 
 ## Enthalpy changes of neutralisation for strong and weak acids
 TIER: AI-checked
@@ -11030,6 +11942,135 @@ SUM: Weak acids give less exothermic values, because the endothermic dissociatio
 SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 12 "Acid-base Equilibria" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
 SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry
 
+## Neutralisation as a reaction between ions
+TIER: AI-checked
+S: When an acid neutralises an alkali, a salt and water form. Whichever acid and alkali you choose, the same thing happens underneath: hydrogen ions from the acid join hydroxide ions from the alkali to make water, and the other ions just stay in solution. Experiments that measure the temperature rise for different pairs give closely matching results, which is the evidence for this idea.
+LV: GCSE · Foundation and Higher
+O: Write the ionic equation for neutralisation and identify spectator ions
+O: Use temperature-rise data from different acid–alkali pairs to show that neutralisation is the same reaction each time, and judge how much confidence the data deserve
+REQ: ocr-gcse-chemistry-b-twenty-first-century-science-j258:s.71.i @1,2
+H: The ionic equation for neutralisation @1
+P: In water, acids release **hydrogen ions**, H⁺(aq), and alkalis release **hydroxide ions**, OH⁻(aq). In **neutralisation** an acid reacts with an alkali to form a salt and water, for example:
+- HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
+P: All of these substances except water are made of ions in solution. Writing them as ions shows that Na⁺ and Cl⁻ are unchanged on both sides. Ions that do not take part are called **spectator ions**, and we leave them out. What is left is the **ionic equation**:
+- **H⁺(aq) + OH⁻(aq) → H₂O(l)**
+DNEED: Two beakers drawn as particle diagrams: HCl(aq) with H⁺ and Cl⁻ ions and NaOH(aq) with Na⁺ and OH⁻ ions, then the mixture with H₂O molecules formed and Na⁺ and Cl⁻ circled as spectator ions
+P: The same ionic equation fits every acid–alkali neutralisation, whether the acid is hydrochloric, nitric or sulfuric acid and the alkali is sodium, potassium or lithium hydroxide. Only the spectator ions, and so the salt, change.
+X: Write the ionic equation for the reaction of nitric acid with potassium hydroxide, and name the spectator ions.
+> Full equation: HNO₃(aq) + KOH(aq) → KNO₃(aq) + H₂O(l).
+> As ions: H⁺ + NO₃⁻ + K⁺ + OH⁻ → K⁺ + NO₃⁻ + H₂O.
+> K⁺ and NO₃⁻ are the spectator ions, so the ionic equation is H⁺(aq) + OH⁻(aq) → H₂O(l).
+!: "The salt is what is made in neutralisation, so it belongs in the ionic equation." The ions of the salt were already present in the acid and the alkali and are not changed, so they are spectators. Only water is newly formed.
+M1@1: What is the ionic equation for neutralisation? | H⁺(aq) + OH⁻(aq) → H₂O(l) | Na⁺(aq) + Cl⁻(aq) → NaCl(aq) | H₂(g) + O₂(g) → H₂O(l) | HCl(aq) → H⁺(aq) + Cl⁻(aq) | Hydrogen ions from the acid react with hydroxide ions from the alkali to make water. The other ions are spectators.
+K: Every acid–alkali **neutralisation** has the **ionic equation** H⁺(aq) + OH⁻(aq) → H₂O(l); the other ions are **spectator ions**.
+H: Evidence from temperature changes @2
+P: Neutralisation is exothermic, so the mixture warms up. A class can mix equal volumes of acids and alkalis of the same concentration in a polystyrene cup and measure the temperature rise for several different pairs. If neutralisation is really the same reaction each time, the temperature rises should be about the same.
+- HCl + NaOH: 6.8 °C
+- HNO₃ + NaOH: 6.7 °C
+- HCl + KOH: 6.9 °C
+- HNO₃ + KOH: 6.8 °C
+DNEED: A bar chart of temperature rise (°C) for HCl + NaOH (6.8), HNO₃ + NaOH (6.7), HCl + KOH (6.9) and HNO₃ + KOH (6.8), with the y-axis from 0 to 8 °C and a bracket marking the 0.2 °C range
+DNEED: Apparatus for measuring a neutralisation temperature rise: a polystyrene cup with a lid in a beaker, a thermometer through the lid, and a measuring cylinder of alkali being added to the acid
+P: These readings are close together: the **range**, from the lowest to the highest value, is only 0.2 °C. When results from several different pairs agree this closely, we can be confident that the same change is happening each time, and we can **generalise**: all of these reactions are hydrogen ions combining with hydroxide ions. If the results had been spread over several degrees, we could not draw that conclusion with confidence.
+X: A student finds temperature rises of 6.5 °C, 6.7 °C, 6.6 °C and 9.1 °C for four acid–alkali pairs. Comment on how far the data support the idea that all four reactions are the same.
+> Three of the readings lie within 0.2 °C of each other, which supports the idea that the same reaction happens.
+> The 9.1 °C reading is far from the others, so it is probably an anomalous result, perhaps from a wrong concentration or volume.
+> That pair should be repeated before drawing a conclusion; leaving it out, the narrow spread supports the generalisation.
+!: "Close results mean the experiment had no errors." Close results show the readings agree with each other. There may still be a systematic error, such as heat loss through the cup, that lowers all of them.
+M2@2: Why can different acid–alkali pairs give the same temperature rise? | The same reaction happens each time | Each pair makes exactly the same salt | The spectator ions release all of the heat | The acids all have the same chemical formula | The temperature rise comes from hydrogen ions forming water with hydroxide ions. The spectator ions differ between pairs but do not react.
+SA2@2: Explain why the temperature rises for different acid–alkali pairs give confidence that neutralisation is one reaction. | The readings are close together with a narrow range, so the same energy is released each time. This fits the same reaction, H⁺ + OH⁻ → H₂O, happening whichever acid and alkali are used. | Readings close together (narrow range) ; Same reaction, H⁺ + OH⁻ → H₂O, each time
+K: Closely matching temperature rises, with a narrow **range**, for different acid–alkali pairs give confidence that all neutralisations are the same reaction between H⁺ and OH⁻.
+EXAM2#chemistry-u21-192-e1@1: Give the ionic equation for the neutralisation of sulfuric acid by sodium hydroxide, including state symbols. | 2 | The sodium and sulfate ions are spectators. Hydrogen ions react with hydroxide ions to form water. With correct state symbols (aq), (aq), (l) it is H⁺(aq) + OH⁻(aq) → H₂O(l). | Hydrogen ions react with hydroxide ions to form water ; Correct state symbols (aq), (aq), (l) | Including Na⁺ or SO₄²⁻ in the equation ; Writing H₂ instead of H⁺ |  | The ionic equation is the same for every acid and alkali; the spectator ions must be left out.
+EXAM3#chemistry-u21-192-e2@2: Explain what temperature rises of 6.8 °C, 6.7 °C, 6.9 °C and 6.8 °C, measured for four different acid–alkali pairs, show about neutralisation. | 3 | The readings are very close together, with a range of only 0.2 °C. There is the same energy change for each pair, whichever acid and alkali are used. → So the same reaction happens each time: hydrogen ions react with hydroxide ions to form water. | Readings close together / narrow range (0.2 °C) ; Same energy change for each pair ; → So the same reaction, H⁺ + OH⁻ → H₂O, happens in all of them | Saying the salts are the same ; Saying the results prove there are no errors ; Not mentioning the ions |  | Link the narrow spread of the data to confidence in the conclusion, and name the reaction between the ions.
+EXAM3#chemistry-u21-192-e3@1,2: Explain what is meant by a spectator ion, using the reaction of hydrochloric acid with potassium hydroxide as an example. | 3 | A spectator ion is present in the solution but is unchanged by the reaction. In this reaction the potassium ions and chloride ions are spectators. Only the hydrogen ions and hydroxide ions react, forming water. | Spectator ion is unchanged by (does not take part in) the reaction ; K⁺ and Cl⁻ are the spectators ; H⁺ and OH⁻ react to form water | Saying spectator ions are used up ; Naming H⁺ or OH⁻ as spectators |  | Give the definition and then name the correct ions for this pair.
+EV: established | Every neutralisation of an acid by an alkali in water can be written as H⁺(aq) + OH⁻(aq) → H₂O(l).
+EV: established | Different acid–alkali pairs at the same concentration give very similar temperature rises, supporting the ionic equation.
+EV: established | Spectator ions are present in solution but are not changed by the reaction.
+T: Neutralisation | A reaction of an acid with a base or alkali to form a salt and water
+T: Hydrogen ion | The H⁺ ion released by acids in water
+T: Hydroxide ion | The OH⁻ ion released by alkalis in water
+T: Spectator ion | An ion present in a reacting mixture that is unchanged by the reaction
+T: Ionic equation | An equation showing only the ions and substances that change in a reaction
+T: Range | The spread of a set of readings, from the lowest to the highest value
+Q: What is the ionic equation for neutralisation? | H⁺(aq) + OH⁻(aq) → H₂O(l).
+Q: What is a spectator ion? | An ion that is present but is not changed by the reaction.
+Q: Name the spectator ions when HCl reacts with NaOH. | Na⁺ and Cl⁻.
+Q: Why do different acid–alkali pairs give similar temperature rises? | The same reaction, H⁺ + OH⁻ → H₂O, happens each time.
+Q: What does a narrow range of readings show? | The results agree closely, so we can be more confident in the conclusion.
+SUM: In neutralisation an acid and an alkali form a salt and water.
+SUM: The ionic equation for every acid–alkali neutralisation is H⁺(aq) + OH⁻(aq) → H₂O(l).
+SUM: Spectator ions are unchanged by the reaction and are left out of the ionic equation.
+SUM: Temperature rises for different acid–alkali pairs are very close, with a narrow range, which supports treating all neutralisations as one reaction.
+SRC: OCR, GCSE (9–1) Chemistry B (Twenty First Century Science) J258 specification, learning outcome on neutralisation s.71.i | standard | 2026-12-16 | https://www.ocr.org.uk/Images/234599-specification-accredited-gcse-twenty-first-century-science-suite-chemistry-b-j258.pdf
+SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
+
+## Measuring the energy released by burning fuels
+TIER: AI-checked
+S: Fuels are chosen partly by how much energy each gram releases when it burns. A simple practical with a spirit burner and a can of water lets you compare fuels such as ethanol, propanol and paraffin in the lab. The water absorbs heat from the flame, and its rise in temperature is used to work out the energy. The answer is always lower than the true value, and seeing why is a large part of the practical.
+LV: GCSE · Chemistry
+O: Describe how to measure the energy released by a burning fuel using a spirit burner and a calorimeter
+O: Calculate the energy released per gram of fuel from the results
+O: Explain why the measured value is lower than the true value and suggest improvements to the method
+REQ: wjec-gcse-chemistry:2.5.10 @1,2
+H: Carrying out the experiment @1
+P: The heat from a burning fuel is caught by a known mass of water in a metal can, called a **calorimeter**. The fuel is in a **spirit burner**, a small bottle with a wick, which is weighed before and after burning so that the mass of fuel used is known.
+- Measure 100 cm³ of water (100 g) into a copper can and clamp it a short distance above the burner.
+- Record the starting temperature of the water.
+- Weigh the spirit burner with its cap on, so the fuel cannot evaporate.
+- Light the wick and stir the water gently while it heats.
+- After a rise of about 20 °C, put out the flame by replacing the cap, and record the highest temperature reached.
+- Weigh the burner again with its cap on.
+DNEED: A labelled side view of the fuel calorimetry apparatus: a spirit burner with a lit wick on the bench, a copper can clamped about 3 cm above the flame on a stand, the can holding water labelled "100 g of water", a thermometer and a stirrer dipping into the water, and a draught shield of heat-proof board round the burner and can; labels "spirit burner (weighed before and after)", "copper calorimeter", "thermometer" and "draught shield".
+P: For a fair comparison between fuels, keep the same volume of water, the same can, the same height of can above the wick and the same temperature rise.
+X: A student burns ethanol and then propanol. Name two things that must stay the same for the comparison to be fair.
+> The mass of water heated must be the same, because more water needs more energy for the same temperature rise.
+> The distance between the wick and the can must be the same, because a larger gap lets more heat escape to the air.
+!: "The mass of fuel burned is the mass of the full burner." Only the fuel that burned counts, so subtract the final mass of the burner from its starting mass.
+M1@1: Why is the spirit burner weighed with its cap on? | To stop fuel evaporating while it is being weighed | To make the burner heavier and easier to read | To stop the water from cooling down | To keep oxygen away from the water | Volatile fuels such as ethanol evaporate from the wick, so the cap stops any loss of mass that is not due to burning.
+K: Burn the fuel in a **spirit burner** under a can of water, record the temperature rise and weigh the burner before and after to find the mass of fuel used.
+H: Working out the energy per gram @2
+P: The energy taken in by the water is found with **Q = m × c × ΔT**, where m is the mass of water in g, c is the specific heat capacity of water (4.2 J/g °C) and ΔT is the rise in temperature in °C. Dividing Q by the mass of fuel burned gives the **energy per gram** of fuel.
+X: 100 g of water is heated from 21 °C to 41 °C by burning 0.80 g of ethanol. Calculate the energy released per gram of ethanol.
+> The temperature rise is 41 − 21 = 20 °C.
+> Energy taken in by the water = 100 × 4.2 × 20 = 8400 J.
+> Energy per gram = 8400 ÷ 0.80 = 10 500 J/g, which is 10.5 kJ/g.
+DNEED: A flow chart of the calculation in three boxes joined by arrows: box 1 "Temperature rise ΔT = final − start (°C)", box 2 "Energy to water Q = m × c × ΔT, with m = mass of water (g) and c = 4.2 J/g °C", box 3 "Energy per gram = Q ÷ mass of fuel burned (g)"; under box 3 the worked figures 8400 J ÷ 0.80 g = 10 500 J/g.
+!: "Use the mass of the fuel in Q = m × c × ΔT." The m in the equation is the mass of the water being heated; the mass of fuel is only used at the end to divide by.
+NUM2@2: Burning 0.50 g of a fuel raises the temperature of 200 g of water by 10 °C. Calculate the energy released per gram of fuel in kJ/g (c = 4.2 J/g °C). | 16.8 | 0.1 | kJ/g | Q = 200 × 4.2 × 10 = 8400 J = 8.4 kJ. Energy per gram = 8.4 ÷ 0.50 = 16.8 kJ/g.
+K: Energy taken in by the water is **Q = m × c × ΔT**; divide by the mass of fuel burned to get the **energy per gram**.
+H: Why the answer is too low @3
+P: The value from this practical is much lower than the value in data books, because not all of the energy from the flame reaches the water.
+- Much of the heat warms the air around the flame and the can instead of the water.
+- Some heat warms the can and the clamp.
+- In a yellow, sooty flame the fuel burns incompletely, so it releases less energy than it would with plenty of oxygen.
+- A little fuel may evaporate from the wick without burning.
+DNEED: The calorimetry apparatus drawn with wavy red arrows showing where energy goes: a thick arrow into the water labelled "heats the water (measured)", and thinner arrows labelled "heats the air around the flame", "heats the can and clamp" and "lost as soot from incomplete combustion", with a note "only the energy reaching the water is measured, so the result is too low".
+P: The method can be improved by putting a draught shield around the burner and can, fitting a lid on the can, keeping the can close to the flame, and using a copper can, which conducts heat well.
+!: "The result is too low because the thermometer is inaccurate." The main error is heat lost to the surroundings, and it makes the answer low every time, however good the thermometer is.
+M2@3: Which change would bring the measured energy per gram closer to the true value? | Putting a draught shield around the burner and can | Raising the can higher above the flame | Using a larger mass of fuel and the same water | Taking the temperature after the water has cooled | A draught shield cuts the heat lost to moving air, so more of the energy from the flame heats the water. Raising the can loses more heat, and reading the temperature late gives a smaller rise.
+SA2@3: Suggest two reasons why the energy per gram measured in a school calorimetry experiment is lower than the data-book value. | Heat is lost to the air and the apparatus instead of heating the water, and incomplete combustion means the fuel releases less energy. | Heat lost to the surroundings or the can ; Incomplete combustion (soot) releases less energy
+K: The measured value is too low mainly because of **heat loss** to the surroundings and **incomplete combustion**; a draught shield, a lid and a short gap reduce the error.
+EXAM4#chemistry-u21-198-e1@1: Describe how a student could find the energy released per gram of ethanol using a spirit burner. | 4 | Weigh the spirit burner of ethanol. Put a measured volume of water in a copper can above the burner and record its starting temperature. Light the burner, stir the water and put out the flame after a temperature rise of about 20 °C, recording the highest temperature. Reweigh the burner and find the mass of ethanol burned, then use Q = m × c × ΔT and divide by that mass. | Weigh the burner before and after burning ; Measure a known mass or volume of water in a can and record the start temperature ; Heat and record the highest temperature reached ; → Use Q = mcΔT and divide by the mass of fuel burned | Using the mass of fuel in Q = mcΔT ; Weighing only once ; Not measuring the water |  | Give the steps in order, include both weighings, and finish with how the readings turn into energy per gram.
+EXAM3#chemistry-u21-198-e2@2: Calculate the energy released per gram of propanol in kJ/g when burning 1.25 g of propanol heats 150 g of water from 20 °C to 45 °C (c = 4.2 J/g °C). | 3 | The temperature rise is 45 − 20 = 25 °C. The energy taken in by the water is 150 × 4.2 × 25 = 15750 J. Energy per gram = 15750 ÷ 1.25 = 12 600 J/g = 12.6 kJ/g. | Temperature rise is 25 °C ; Energy taken in by the water is 15750 J ; → 12.6 kJ/g | Using 1.25 g as m in Q = mcΔT ; Using 45 °C instead of the rise ; Forgetting to divide by the mass of fuel |  | Find the rise first, then the energy taken in by the water, then divide by the mass of fuel burned. Watch the units at the end.
+EXAM2#chemistry-u21-198-e3@3: Explain one improvement to the apparatus that would make the result closer to the data-book value. | 2 | Use a draught shield, a lid or a smaller gap between flame and can. Less heat is lost to the surroundings, so more of the energy released heats the water. | Draught shield, lid or a smaller gap between flame and can ; → Less heat lost to the surroundings, so more heats the water | Saying use a more accurate balance ; Saying repeat the experiment without explaining |  | Name a change and link it to less heat loss. Repeating improves reliability but does not remove the heat loss that makes every result low.
+EV: established | The energy released by a burning fuel can be estimated from the temperature rise of a known mass of water heated by its flame.
+EV: established | Energy taken in by water is m × c × ΔT, with c about 4.2 J/g °C, and dividing by the mass of fuel burned gives energy per gram.
+EV: established | Simple calorimetry gives values below data-book values, mainly because of heat lost to the surroundings and incomplete combustion.
+T: Calorimeter | A container, often a copper can, holding water that absorbs the heat released by a reaction
+T: Spirit burner | A small bottle of liquid fuel with a wick, used to burn the fuel in a controlled way
+T: Specific heat capacity | The energy needed to raise the temperature of 1 g of a substance by 1 °C; 4.2 J/g °C for water
+T: Energy per gram | The energy released when 1 g of fuel burns, found by dividing the energy released by the mass of fuel burned
+Q: How do you find the mass of fuel burned? | Weigh the spirit burner before and after, and subtract.
+Q: What equation gives the energy taken in by the water? | Q = m × c × ΔT, using the mass of water.
+Q: How do you get energy per gram of fuel? | Divide the energy taken in by the water by the mass of fuel burned.
+Q: Why is the measured value lower than the true value? | Heat is lost to the surroundings and some fuel burns incompletely.
+SUM: A spirit burner heats a known mass of water in a can, and the burner is weighed before and after.
+SUM: Energy taken in by the water is Q = m × c × ΔT, using the mass of the water.
+SUM: Dividing Q by the mass of fuel burned gives the energy released per gram.
+SUM: Heat loss and incomplete combustion make the result too low; a draught shield and lid help.
+SRC: WJEC, GCSE Chemistry specification, section 2.5 | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry
+
 ## Enthalpy changes and calorimetry
 TIER: AI-checked
 S: Every chemical reaction moves energy between the chemicals and their surroundings. Some reactions warm their surroundings and some cool them, and chemists measure the heat transferred as an enthalpy change. Standard enthalpy changes are defined under fixed conditions so that values from different reactions can be compared fairly. In the laboratory, the heat transferred can be found from the temperature change of a known mass of water or solution.
@@ -11039,6 +12080,7 @@ O: Define standard enthalpy of combustion and standard enthalpy of formation, an
 O: Use q = mcΔT to find heat changes and molar enthalpy changes, and describe how a calorimetry experiment is carried out
 O: Define standard enthalpy of neutralisation and calculate it from a calorimetry experiment
 O: Use the sign and size of a standard enthalpy of formation to judge how stable a compound is compared with its elements
+O: Draw and interpret reaction pathway diagrams for a reaction with and without a catalyst
 REQ: aqa-a-level-chemistry:3.1.4.1.a @1
 REQ: aqa-a-level-chemistry:3.1.4.1.b @1
 REQ: aqa-a-level-chemistry:3.1.4.1.c @1
@@ -11047,6 +12089,7 @@ REQ: aqa-a-level-chemistry:3.1.4.2.a @3
 REQ: aqa-a-level-chemistry:3.1.4.2.b @3
 REQ: aqa-a-level-chemistry:3.1.4.2.c @3
 REQ: cambridge-cambridge-a-level-chemistry-9701:5.1.3 @2,4
+REQ: cambridge-cambridge-a-level-chemistry-9701:8.3.4 @6
 H: Exothermic and endothermic reactions @1
 HOOK: A hand warmer in your glove gets hot because iron powder is rusting inside it, while an instant cold pack in a first-aid kit gets icy because ammonium nitrate is dissolving in water. Both are just chemicals in a sealed bag. Before you read on, think: what must be different about the energy in each case?
 P: Every substance has energy stored in its bonds and in the motion of its particles. In a reaction, bonds in the reactants are broken and new bonds form in the products, and the total energy stored in the products is almost never the same as in the reactants. The difference passes to or from the **surroundings**, which means everything outside the reacting chemicals: the solution, the container and the air around it.
@@ -11120,6 +12163,19 @@ D: chem-formation-cycle
 !: "A positive ΔfH⦵ means the compound cannot exist." It can, if its decomposition has a large activation energy; it is unstable in energy but may still be kinetically stable.
 M1@5: Which compound is energetically unstable compared with its elements? | Ethyne, ΔfH⦵ = +227 kJ mol⁻¹ | Water, ΔfH⦵ = −286 kJ mol⁻¹ | Sodium chloride, ΔfH⦵ = −411 kJ mol⁻¹ | Carbon dioxide, ΔfH⦵ = −394 kJ mol⁻¹ | Only ethyne has a positive enthalpy of formation, so it is higher in energy than carbon and hydrogen and its breakdown into them would be exothermic.
 K: An **exothermic** (negative) ΔfH⦵ suggests a compound is energetically stable compared with its elements, and an **endothermic** (positive) one suggests it is unstable, though a high activation energy can still make it kinetically stable.
+H: Reaction pathway diagrams and catalysts @6
+P: A **reaction pathway diagram** plots the energy of the chemicals against the progress of the reaction. The reactants and products are drawn as horizontal levels, joined by a curve that rises to a peak. Two arrows are labelled:
+- **ΔH**: from the reactant level to the product level, pointing down for an exothermic reaction and up for an endothermic one
+- **Ea**: from the reactant level up to the top of the peak, the minimum energy colliding particles need to react
+D: chem-activation-energy
+P: A **catalyst** gives the reaction a different route with a lower activation energy. To construct one diagram comparing the catalysed and uncatalysed routes, draw both curves on the same axes: one for the presence of an effective catalyst and one for its absence. The idea applies equally to organic reactions and to inorganic ones across the periodic table. On the diagram, the catalysed route is shown by a second, lower peak drawn between the same reactant and product levels. The two levels do not move, because the catalyst does not change the energies of the reactants or products, so ΔH is the same with or without it. The catalysed route may have more than one peak if it goes through an intermediate, but every peak lies below the uncatalysed one.
+X: For a reaction, ΔH = −90 kJ mol⁻¹. Without a catalyst Ea = +180 kJ mol⁻¹, and with a catalyst Ea = +110 kJ mol⁻¹. Describe how to sketch both pathways on one diagram, and give the activation energy of the reverse reaction without a catalyst.
+> Draw the product level 90 kJ mol⁻¹ below the reactant level, since the reaction is exothermic.
+> Draw one curve whose peak is 180 kJ mol⁻¹ above the reactants, and a second, lower curve between the same levels whose peak is 110 kJ mol⁻¹ above the reactants; label each Ea and the single ΔH arrow.
+> The reverse reaction starts from the products, which are 90 kJ mol⁻¹ lower, so its activation energy without a catalyst is 180 + 90 = 270 kJ mol⁻¹.
+!: "A catalyst lowers ΔH as well as Ea." A catalyst changes only the route between reactants and products. The reactant and product levels stay where they were, so ΔH is unchanged.
+M2@6: How does adding a catalyst change a reaction pathway diagram? | The peak is lower but the reactant and product levels are unchanged | The product level is lower, so ΔH is more negative | The peak is higher, so more particles react | The reactant level is raised, so less energy is needed | A catalyst gives a route with a lower activation energy. It does not change the energies of the reactants or products, so ΔH stays the same.
+K: On a **reaction pathway diagram**, Ea runs from the reactants to the peak and ΔH from reactants to products; a **catalyst** gives a lower peak between the same two levels, so ΔH is unchanged.
 EXAM3#chemistry-u21-83-e1@2: Define the term standard enthalpy of formation. | 3 | The standard enthalpy of formation is the enthalpy change when one mole of a compound is formed from its elements, with the elements and the compound in their standard states, under standard conditions (100 kPa and a stated temperature, usually 298 K). | Enthalpy change when one mole of a compound is formed ; From its elements in their standard states ; Under standard conditions (100 kPa and a stated temperature) | Giving two moles or an unspecified amount of compound ; Forming the compound from other compounds instead of from elements ; Leaving out standard states or standard conditions |  | Each mark is for one precise idea: one mole of the compound, made from its elements in their standard states, under standard conditions. Saying "heat energy released" instead of "enthalpy change" would lose the first mark when the reaction is endothermic.
 EXAM2#chemistry-u21-83-e2@1: Explain why the enthalpy change for an exothermic reaction has a negative sign. | 2 | In an exothermic reaction heat energy is transferred from the reacting chemicals to the surroundings. The products therefore have less enthalpy than the reactants, so ΔH, which is the enthalpy of the products minus the enthalpy of the reactants, is negative. | Heat energy is transferred to the surroundings from the reacting chemicals ; → The products have less enthalpy than the reactants, so ΔH is negative | Saying heat is gained by the reaction ; Saying the surroundings lose energy ; Saying the sign is negative only because the temperature rises |  | The first mark is for the direction of transfer, out of the chemicals into the surroundings. The second mark links this to the products having less enthalpy than the reactants, which is what makes ΔH negative.
 EXAM4#chemistry-u21-83-e3@3: In an experiment, excess zinc powder was added to 50.0 cm³ of 0.200 mol dm⁻³ copper(II) sulfate solution, and the temperature rose by 10.4 K. Calculate the enthalpy change, in kJ mol⁻¹, for Zn + CuSO₄ → ZnSO₄ + Cu. Assume that the solution has a density of 1.00 g cm⁻³ and a specific heat capacity of 4.18 J g⁻¹ K⁻¹. | 4 | The mass of solution is 50.0 g, so q = mcΔT = 50.0 × 4.18 × 10.4 = 2173.6 J, which is 2.1736 kJ. The moles of copper(II) sulfate = 0.0500 × 0.200 = 0.0100 mol. The enthalpy change per mole is q ÷ moles = 2.1736 ÷ 0.0100 = 217.36 kJ mol⁻¹. The temperature rose, so the reaction is exothermic and ΔH = −217 kJ mol⁻¹. | q = mcΔT = 50.0 × 4.18 × 10.4 = 2173.6 J (2.1736 kJ) ; Moles of copper(II) sulfate = 0.0500 × 0.200 = 0.0100 mol ; ΔH = q ÷ moles = 2.1736 ÷ 0.0100 = 217 kJ mol⁻¹ ; Negative sign because the temperature rose (exothermic): ΔH = −217 kJ mol⁻¹ | Using the mass of zinc as m in q = mcΔT ; Forgetting to convert joules to kilojoules ; Leaving the sign out or giving it as positive for a temperature rise |  | The mass in mcΔT is that of the solution (50.0 g), not the zinc. The moles come from concentration × volume in dm³, and the zinc is in excess so the copper(II) sulfate limits the reaction. The final mark is for the sign: a temperature rise means ΔH is negative.
@@ -11136,6 +12192,8 @@ T: Calorimeter | An insulated container in which the heat transferred in a react
 T: Standard enthalpy of neutralisation | The enthalpy change when an acid and an alkali react to form one mole of water under standard conditions
 T: Energetic stability | How much lower in energy a compound is than its elements, judged from the sign and size of its enthalpy of formation
 T: Kinetic stability | Slowness to react or decompose because of a high activation energy
+T: Reaction pathway diagram | A graph of the energy of the chemicals against the progress of a reaction, showing ΔH and the activation energy
+T: Catalyst | A substance that speeds up a reaction by providing a route with a lower activation energy, and is not used up
 Q: What is the sign of ΔH for an exothermic reaction? | Negative, because energy is transferred to the surroundings.
 Q: What are standard conditions for an enthalpy change? | A pressure of 100 kPa, a stated temperature (usually 298 K) and each substance in its normal physical state.
 Q: Define standard enthalpy of combustion. | The enthalpy change when one mole of a substance burns completely in oxygen, with everything in its standard state, under standard conditions.
@@ -11145,6 +12203,7 @@ Q: What are the four steps to a molar enthalpy change from a temperature change?
 Q: Why is a polystyrene cup used as a calorimeter? | It is a good insulator, so heat loss is small and the measured temperature change is close to the true value.
 Q: How can you correct for heat lost while the reaction takes place? | Plot temperature against time and extend the cooling line back to the time of mixing.
 Q: Why is the enthalpy of neutralisation the same for all strong acids with strong alkalis? | Each reaction is really H⁺(aq) + OH⁻(aq) → H₂O(l), so the same energy change happens per mole of water formed.
+Q: What does a catalyst change on a reaction pathway diagram? | It lowers the peak (the activation energy) but leaves the reactant and product levels, and so ΔH, unchanged.
 SUM: Exothermic reactions transfer energy to the surroundings and have a negative ΔH; endothermic reactions take energy in and have a positive ΔH.
 SUM: An enthalpy change is the heat transferred at constant pressure, and standard values use 100 kPa and a stated temperature, usually 298 K.
 SUM: ΔcH⦵ is for one mole of a substance burning completely in oxygen, and ΔfH⦵ is for one mole of a compound forming from its elements, both in standard states.
@@ -11152,8 +12211,10 @@ SUM: The heat change is q = mcΔT, with m the mass of water or solution whose te
 SUM: For a molar enthalpy change, convert q to kJ, divide by the moles that reacted, and give a negative sign if the temperature rose.
 SUM: In the calorimetry practical, insulation and extending the cooling line reduce the effect of heat loss, which is the main source of error.
 SUM: Neutralisation of a strong acid by a strong alkali gives about −57 kJ per mole of water, and the sign of ΔfH⦵ shows whether a compound is energetically stable compared with its elements.
+SUM: A reaction pathway diagram shows ΔH between the reactant and product levels and Ea up to the peak, and a catalyst lowers only the peak.
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.4.1 "Enthalpy change" and 3.1.4.2 "Calorimetry" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" and section 5.3 "Enthalpy" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry
+SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Hess's law and bond enthalpies
 TIER: AI-checked
@@ -11956,6 +13017,8 @@ O: Calculate entropy changes from absolute entropy values
 O: Use ΔG = ΔH − TΔS to decide whether a reaction is feasible and how this varies with temperature
 O: Work out the minimum or maximum temperature for a feasible reaction
 O: Explain why a reaction predicted to be feasible by ΔG may still not happen at a noticeable rate
+O: Calculate the total entropy change from the entropy changes of the system and the surroundings
+O: Relate ΔG and E⦵cell to the equilibrium constant and to the total entropy change
 REQ: aqa-a-level-chemistry:3.1.8.2.a @1
 REQ: aqa-a-level-chemistry:3.1.8.2.b @1
 REQ: aqa-a-level-chemistry:3.1.8.2.c @1
@@ -11964,6 +13027,10 @@ REQ: aqa-a-level-chemistry:3.1.8.2.e @3
 REQ: aqa-a-level-chemistry:3.1.8.2.f @2,3,4
 REQ: ocr-a-level-chemistry-a-h032-h432-2:5.2.2.11 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-13b.11 @5
+REQ: pearson-a-level-chemistry-9ch0:topic-13b.4 @6
+REQ: pearson-a-level-chemistry-9ch0:topic-13b.6 @6
+REQ: pearson-a-level-chemistry-9ch0:topic-13b.9 @7
+REQ: pearson-a-level-chemistry-9ch0:topic-14.16 @7
 H: Why enthalpy change is not enough @1
 HOOK: Leave a tray of ice cubes on a warm kitchen table and they melt without any help, soaking up heat from the room as they go. Melting is endothermic, so if only energy-releasing changes could happen, ice would never melt. Before you read on, think: what could be driving a change that takes in energy?
 P: A level only: A reaction is **feasible** (also called spontaneous) if it can occur without a continuous input of energy from outside. It is natural to guess that feasible changes are the exothermic ones, because the system loses energy to its surroundings. So ΔH, whilst important, is not enough on its own to say whether a change will happen, because the energy term is not sufficient to explain feasibility without something more. Ice melts at room temperature with ΔH = +6.0 kJ mol⁻¹, ammonium nitrate dissolves in water with an endothermic ΔH, and limestone decomposes to quicklime in a hot kiln although ΔH is large and positive.
@@ -12039,6 +13106,31 @@ P: So a ΔG prediction has a limit: a positive value rules a reaction out, but a
 D: chem-spontaneity-signs
 M1@5: ΔG for turning diamond into graphite is negative at 298 K. Why do diamonds not visibly change? | The activation energy is very high | ΔS is negative | ΔG becomes positive in air | Graphite is less stable than diamond | The change is feasible but kinetically inhibited: the energy barrier is so high that the rate at room temperature is negligible.
 K: A negative **ΔG** shows a reaction is feasible, but a high **activation energy** can make it too slow to observe, so feasibility predictions say nothing about **rate**.
+H: Total entropy change: system and surroundings @6
+P: The second law of thermodynamics says that a change is feasible if it increases the **total entropy**. The chemicals taking part are the **system**; everything else is the **surroundings**. The total entropy change is the sum of the two parts:
+- **ΔS(total) = ΔS(system) + ΔS(surroundings)**, often written ΔStotal = ΔSsystem + ΔSsurroundings: the two parts are simply added
+P: ΔS(system) is the entropy change you calculate from absolute entropies. The surroundings change because heat passes into or out of them. An exothermic reaction releases heat, which spreads energy out in the surroundings and increases their entropy; an endothermic reaction takes heat and decreases it. The effect is larger at low temperature, when the surroundings have less disorder to begin with:
+- **ΔS(surroundings) = −ΔH ÷ T**, with ΔH in J mol⁻¹ and T in kelvin; hence ΔStotal can be found from ΔSsystem, ΔH and T
+P: Multiplying ΔS(total) = ΔS(system) − ΔH/T by −T gives −TΔS(total) = ΔH − TΔS(system), which is ΔG. So a negative ΔG and a positive ΔS(total) are two ways of saying the same thing.
+X: For N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −92 kJ mol⁻¹ and ΔS(system) = −199 J K⁻¹ mol⁻¹. Calculate ΔS(total) at 298 K and decide whether the reaction is feasible.
+> Convert ΔH to joules: −92 000 J mol⁻¹.
+> ΔS(surroundings) = −ΔH ÷ T = +92 000 ÷ 298 = +309 J K⁻¹ mol⁻¹.
+> ΔS(total) = −199 + 309 = +110 J K⁻¹ mol⁻¹. This is positive, so the reaction is feasible at 298 K, although the system itself becomes more ordered.
+!: "A reaction with a negative ΔS(system) can never be feasible." Only the total entropy must increase. A strongly exothermic reaction can raise the entropy of the surroundings by more than the system loses.
+NUM2@6: A reaction has ΔH = −50 kJ mol⁻¹. Calculate ΔS(surroundings), in J K⁻¹ mol⁻¹, at 250 K. | 200 | 1 | J K⁻¹ mol⁻¹ | ΔS(surroundings) = −ΔH ÷ T, so 50000 / 250 = 200 J K⁻¹ mol⁻¹.
+K: **ΔS(total) = ΔS(system) + ΔS(surroundings)**, with **ΔS(surroundings) = −ΔH/T** (ΔH in joules); a positive ΔS(total) means the reaction is feasible, and ΔG = −TΔS(total).
+H: Free energy, equilibrium constants and cell emf @7
+P: The free-energy change is linked to the equilibrium constant by **ΔG = −RT ln K**, where R is 8.31 J K⁻¹ mol⁻¹ and T is in kelvin. If ΔG is negative, ln K is positive and K is greater than 1, so products are favoured at equilibrium. A large negative ΔG gives a very large K, while a positive ΔG gives K less than 1, so very little product forms.
+P: Cell emf fits the same picture. For a redox reaction, ΔG = −nFE⦵cell, where n is the number of moles of electrons transferred and F is the Faraday constant. Combining this with the two links above shows that **E⦵cell is directly proportional to ΔS(total) and to ln K**. A positive E⦵cell means a positive total entropy change, a negative ΔG and K greater than 1, so the reaction is feasible.
+- **Feasible**: E⦵cell positive, ΔS(total) positive, ΔG negative, K > 1
+- **Not feasible**: E⦵cell negative, ΔS(total) negative, ΔG positive, K < 1
+X: A reaction has ΔG = −20 kJ mol⁻¹ at 298 K. Calculate its equilibrium constant, K.
+> Rearrange: ln K = −ΔG ÷ RT = 20 000 ÷ (8.31 × 298).
+> ln K = 20 000 ÷ 2476 = 8.08.
+> K = e^8.08 ≈ 3.2 × 10³, much greater than 1, so the equilibrium mixture is mostly products.
+!: "A feasible reaction goes to completion." A negative ΔG gives K greater than 1, but K is finite, so some reactants always remain at equilibrium. Feasible also says nothing about the rate.
+M2@7: A cell has a positive E⦵cell. What does this show about the reaction? | ΔS(total) is positive and K is greater than 1 | ΔS(total) is negative and K is less than 1 | ΔG is positive and the reaction is feasible | The reaction must be fast | E⦵cell is proportional to ΔS(total) and to ln K, so a positive emf means a positive total entropy change and K > 1. The emf says nothing about the rate.
+K: **ΔG = −RT ln K**: a negative ΔG means K > 1; **E⦵cell** is proportional to ΔS(total) and to ln K, so a positive emf signals a feasible reaction with K > 1.
 EXAM3#chemistry-u21-91-e1@1: Explain why ammonium nitrate dissolves in water at room temperature even though the process is endothermic. | 3 | When the solid dissolves, the ordered crystal becomes ions moving freely in solution, so the entropy increases and ΔS is positive. In ΔG = ΔH − TΔS the term TΔS is larger than the positive ΔH at room temperature. So ΔG is negative, and the change is feasible because ΔG, not ΔH, decides feasibility. | Entropy increases because an ordered crystal becomes freely moving ions in solution (ΔS is positive) ; The TΔS term outweighs the positive ΔH in ΔG = ΔH − TΔS at room temperature ; → ΔG is negative (zero or negative), so the dissolving is feasible | Saying that endothermic changes cannot be feasible ; Saying the water supplies energy and so entropy is not needed ; Mentioning ΔS without linking it to ΔG |  | Three linked steps are needed: entropy rises, the TΔS term beats ΔH, and so ΔG is negative. The last mark is for the conclusion that feasibility depends on ΔG, not on ΔH alone.
 EXAM3#chemistry-u21-91-e2@2: Calculate the entropy change for the thermal decomposition NH₄Cl(s) → NH₃(g) + HCl(g), using absolute entropies in J K⁻¹ mol⁻¹: NH₄Cl 94.6, NH₃ 192.8, HCl 186.9. | 3 | ΔS is the total entropy of the products minus the total entropy of the reactants. The products total 192.8 + 186.9 = 379.7. So ΔS = 379.7 − 94.6, and the answer is +285.1 J K⁻¹ mol⁻¹, with its sign and unit. | ΔS = total entropy of products minus total entropy of reactants ; Products total 192.8 + 186.9 = 379.7 ; The answer is +285.1 J K⁻¹ mol⁻¹, with its sign and unit | Subtracting the other way round to give −285.1 ; Leaving out the unit or giving it in kJ ; Using only the entropy of one of the products |  | One mark is for the method (products minus reactants), one for the correct sum of products and one for the answer with sign and unit. The positive sign matches the solid making two moles of gas.
 EXAM4#chemistry-u21-91-e3@3,4: Calculate the temperature above which the decomposition of ammonium chloride becomes feasible, given ΔH = +176 kJ mol⁻¹ and ΔS = +285 J K⁻¹ mol⁻¹, and explain why it is not feasible below this temperature. | 4 | At the changeover ΔG = 0, so ΔH = TΔS and T = ΔH ÷ ΔS. The enthalpy change in joules is 176 × 1000 = 176000 J mol⁻¹. So T = 176000 ÷ 285 = 617.5 K. Below this temperature TΔS is smaller than ΔH, so ΔG is positive and the reaction is not feasible. | At the changeover ΔG = 0, so T = ΔH ÷ ΔS ; Converts ΔH to joules: 176 × 1000 = 176000 J mol⁻¹ ; T = 176000 ÷ 285 = 617.5 K ; → Below this temperature TΔS is smaller than ΔH, so ΔG is positive and the reaction is not feasible | Using ΔH in kJ with ΔS in J, giving 0.6 K ; Giving the answer in °C without converting ; Saying it is not feasible below this temperature without mentioning ΔG |  | Always convert ΔH to joules before dividing by ΔS. The final mark links the temperature to ΔG: below 617.5 K the TΔS term is too small to outweigh the positive ΔH.
@@ -12053,6 +13145,8 @@ T: Gibbs free-energy change, ΔG | The quantity ΔH − TΔS, which must be zero
 T: Physical change | A change of state or dissolving, in which no new substance forms
 T: Chemical change | A change in which atoms rearrange to form new substances
 T: Kinetic barrier | A high activation energy that makes a feasible reaction too slow to observe
+T: Total entropy change, ΔS(total) | The sum of the entropy changes of the system and the surroundings; it must be positive for a feasible change
+T: Entropy change of the surroundings | The entropy change caused by heat passing to or from the surroundings, equal to −ΔH/T
 Q: Why is enthalpy change alone not enough to predict feasibility? | Some endothermic changes are feasible because an increase in entropy outweighs the energy absorbed.
 Q: What does entropy measure? | The disorder of a system: the number of ways its particles and energy can be arranged.
 Q: What are the units of entropy? | J K⁻¹ mol⁻¹.
@@ -12062,6 +13156,7 @@ Q: What value must ΔG have for a feasible reaction? | Zero or negative.
 Q: When is a reaction with positive ΔH and positive ΔS feasible? | Only above the temperature T = ΔH ÷ ΔS, where ΔG becomes negative.
 Q: What conversion is needed when you use ΔG = ΔH − TΔS? | Divide TΔS (in J) by 1000 so it matches ΔH in kJ mol⁻¹.
 Q: Why might a reaction with a negative ΔG not be observed? | Its activation energy is so high that the rate is negligible.
+Q: How do you calculate the entropy change of the surroundings? | ΔS(surroundings) = −ΔH ÷ T, with ΔH in J mol⁻¹ and T in K.
 SUM: ΔH alone cannot decide feasibility; some endothermic changes occur because the entropy increases.
 SUM: Entropy measures disorder, and it rises for melting, boiling, dissolving and reactions that make more moles of gas.
 SUM: ΔS = ΣS(products) − ΣS(reactants), in J K⁻¹ mol⁻¹, using the coefficients in the balanced equation.
@@ -12069,8 +13164,10 @@ SUM: ΔG = ΔH − TΔS, and a reaction is feasible when ΔG is zero or negative
 SUM: The signs of ΔH and ΔS show whether feasibility holds at all, no or only some temperatures.
 SUM: A reaction becomes feasible at T = ΔH ÷ ΔS, using ΔH in joules.
 SUM: Feasible reactions can still be inhibited by kinetic factors, because ΔG says nothing about the activation energy or the rate.
+SUM: ΔS(total) = ΔS(system) − ΔH/T must be positive for a feasible reaction, and ΔG = −RT ln K, so a negative ΔG and a positive E⦵cell both mean K > 1.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.1.8.2 "Gibbs free-energy change, ∆G, and entropy change, ∆S" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 16.4 "Free Energy" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/16-4-free-energy
+SRC: OpenStax, Chemistry 2e, section 17.4 "Potential, Free Energy, and Equilibrium" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium
 
 ## Reaction mechanisms from rate equations
 TIER: AI-checked
@@ -12198,6 +13295,7 @@ O: Work out orders and the rate equation from concentration–time, initial-rate
 O: Explain how temperature changes k, and use k = Ae^(−Ea/RT) and its logarithmic form to calculate k and the activation energy
 O: Choose and justify a method for collecting rate data, including titration, colorimetry, gas volume, mass loss and clock reactions
 O: Use the constant half-life of a first-order reaction, and identify intermediates, catalysts and the rate-determining step in a mechanism
+O: Describe how the orders in the acid-catalysed iodination of propanone are measured, and use them to deduce the rate-determining step
 REQ: aqa-a-level-chemistry:3.1.9.1.a @1
 REQ: aqa-a-level-chemistry:3.1.9.1.b @1
 REQ: aqa-a-level-chemistry:3.1.9.1.c @3
@@ -12217,6 +13315,8 @@ REQ: eduqas-a-level-chemistry:topic-pi3.11 @4
 REQ: pearson-a-level-chemistry-9ch0:topic-16.7 @4
 REQ: pearson-a-level-chemistry-9ch0:topic-16.9 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-16.17 @4
+REQ: pearson-a-level-chemistry-9ch0:topic-16.12 @6
+REQ: pearson-a-level-chemistry-9ch0:topic-16.13 @6
 H: Rate equations and orders @1
 HOOK: Add a little acid to a solution of propanone and iodine and the brown colour fades. Start again with half as much iodine and the colour fades at exactly the same rate. Before you read on, think: how can a reactant be used up and yet have no say in how fast the reaction goes?
 P: A level only: the **rate of reaction** is how quickly a concentration changes, measured in mol dm⁻³ s⁻¹. For a reaction of A with B it is tied to the concentrations by a **rate equation**: Rate = k[A]ᵐ[B]ⁿ. The square brackets mean concentration in mol dm⁻³, and the powers m and n are called the **orders**.
@@ -12301,6 +13401,18 @@ D: chem-rate-vs-conc-orders
 M1@5: A first-order reaction has a half-life of 40 s. The starting concentration is 0.80 mol dm⁻³. What is the concentration after 120 s? | 0.10 mol dm⁻³ | 0.20 mol dm⁻³ | 0.27 mol dm⁻³ | 0.40 mol dm⁻³ | 120 s is three half-lives, so the concentration halves three times: 0.80 → 0.40 → 0.20 → 0.10 mol dm⁻³.
 MS2@5: In a mechanism, step 1 is NO₂ + NO₂ → NO₃ + NO (slow) and step 2 is NO₃ + CO → NO₂ + CO₂ (fast). Which statements are correct? | NO₃ is an intermediate ; The rate equation is rate = k[NO₂]² ; Step 1 is the rate-determining step | CO appears in the rate equation ; NO₃ is a catalyst ; The overall equation contains NO₃ | NO₃ is made in step 1 and used in step 2, so it is an intermediate. Only species in or before the slow step appear in the rate equation, so CO does not.
 K: A first-order reaction has a constant **half-life**, so equal successive half-lives on a graph show first order and k = 0.693 ÷ t½; an **intermediate** is made then used, a **catalyst** is used then remade, and the rate equation matches the slowest step.
+H: Case study: iodination of propanone @6
+P: Propanone reacts with iodine in acidic solution: CH₃COCH₃ + I₂ → CH₃COCH₂I + HI. The hydrogen ions are a catalyst: they speed up the reaction and are not used up, but they still appear in the rate equation.
+P: The progress can be followed in two ways. Samples can be taken at intervals and added to sodium hydrogencarbonate solution, which removes the acid catalyst and stops (quenches) the reaction; the iodine left is then titrated with sodium thiosulfate. Alternatively, a colorimeter tracks the fading brown colour of the iodine continuously. Repeating with different starting concentrations of propanone, iodine and acid gives the order for each.
+P: The results show **Rate = k[CH₃COCH₃][H⁺]**: first order in propanone and in H⁺, and **zero order in iodine**. A plot of [I₂] against time is a straight line, because the rate does not change as iodine is used up. Since iodine is not in the rate equation, it cannot take part in the rate-determining step. A rate equation lets you deduce the slow step, and vice versa: a proposed slow step predicts which species appear in the rate equation. Here the slow step must involve one propanone and one H⁺ (it forms an intermediate, the enol), and iodine reacts with that intermediate in a later, fast step.
+D: chem-rate-vs-conc-orders
+X: In the iodination of propanone, doubling [I₂] leaves the rate unchanged, and doubling [H⁺] doubles it. What do these results show about the mechanism?
+> The rate does not depend on [I₂], so iodine is zero order and is not involved in or before the rate-determining step.
+> The rate is first order in H⁺, so one hydrogen ion is involved in or before the rate-determining step.
+> A mechanism with a slow step between propanone and H⁺, followed by a fast reaction with iodine, matches the rate equation.
+!: "Iodine is a reactant, so it must appear in the rate equation." Only species involved up to and including the slowest step appear. Iodine reacts only after the rate-determining step, so it is zero order.
+M2@6: The rate equation for the iodination of propanone is Rate = k[CH₃COCH₃][H⁺]. What does this show? | Iodine reacts in a step after the rate-determining step | Iodine is the catalyst in the reaction | H⁺ is used up as the reaction proceeds | The rate-determining step involves iodine and propanone | Iodine is zero order, so it is not in the slow step. H⁺ appears because it takes part in the slow step, but it is regenerated, so it is a catalyst.
+K: The acid-catalysed **iodination of propanone** is first order in propanone and H⁺ and zero order in iodine, so the **rate-determining step** involves propanone and H⁺ and iodine reacts only afterwards.
 EXAM3#chemistry-u21-92-e1@1: Define the terms order of reaction (with respect to a reactant) and rate constant, and state what happens to the rate when the concentration of a second-order reactant is doubled. | 3 | The order with respect to a reactant is the power to which its concentration is raised in the rate equation. The rate constant is the constant of proportionality in the rate equation, linking the rate to the concentrations at a given temperature. Doubling the concentration of a second-order reactant makes the rate four times as large. | Order: the power of the reactant's concentration in the rate equation ; Rate constant: the proportionality constant in the rate equation (fixed at a given temperature) ; Doubling a second-order concentration multiplies the rate by four | Defining order as the number of moles in the balanced equation ; Saying the rate constant is the rate itself ; Saying the rate doubles for a second-order reactant |  | Each definition needs its key words: power of the concentration for order, and constant of proportionality for the rate constant. The last mark needs the factor, which is 2² = 4.
 EXAM4#chemistry-u21-92-e2@2: Calculate the order with respect to P, the order with respect to Q, the rate equation and the rate constant, with units, from these initial rate data for the reaction of P with Q. Experiment 1: [P] = 0.10 mol dm⁻³, [Q] = 0.10 mol dm⁻³, rate = 4.0 × 10⁻⁵ mol dm⁻³ s⁻¹. Experiment 2: [P] = 0.20, [Q] = 0.10, rate = 8.0 × 10⁻⁵. Experiment 3: [P] = 0.20, [Q] = 0.20, rate = 3.2 × 10⁻⁴. | 4 | From experiment 1 to 2 the concentration of P doubles and the rate doubles, so the reaction is first order in P. From experiment 2 to 3 the concentration of Q doubles and the rate rises by four times, so it is second order in Q. The rate equation is Rate = k[P][Q]². Using experiment 1, k = 4.0 × 10⁻⁵ ÷ (0.10 × 0.10²) = 0.040 dm⁶ mol⁻² s⁻¹. | P is first order (doubling [P] doubles the rate) ; Q is second order (doubling [Q] makes the rate four times as large) ; Rate equation is Rate = k[P][Q]² ; k = 0.040 with units dm⁶ mol⁻² s⁻¹ | Comparing two experiments in which both concentrations change ; Taking Q as first order because the rate rose in step with the concentration ; Giving k with no units or with the wrong units |  | Compare only experiments in which one concentration changes. Doubling Q while P is constant raises the rate by 3.2 × 10⁻⁴ ÷ (8.0 × 10⁻⁵) = 4, which means second order. The units follow from an overall order of 3.
 EXAM3#chemistry-u21-92-e3@3: Explain why a small rise in temperature increases the rate of a reaction. | 3 | At a higher temperature a larger fraction of the molecules has energy of at least the activation energy. Because k = Ae^(−Ea/RT), the rate constant k increases, and it does so exponentially. The concentrations are unchanged, so the rate in Rate = k[A]ᵐ[B]ⁿ rises because k has risen. | A larger fraction of molecules has energy of at least the activation energy ; k increases with temperature (k = Ae^(−Ea/RT), exponentially) ; → Concentrations unchanged, so the rate increases because k has increased | Saying the molecules collide more often and stopping there ; Saying the activation energy decreases when heated ; Saying the concentrations increase |  | The explain command needs linked reasons. The molecular cause is the fraction of molecules above the activation energy, the equation effect is on k, and the last link is that the rate rises because k rises while the concentrations stay the same.
@@ -12319,6 +13431,7 @@ T: Clock reaction | A reaction timed until a sudden change, such as a colour app
 T: Quenching | Stopping the reaction in a sample, for example by cooling, dilution or neutralising a catalyst, so it can be analysed
 T: Colorimetry | Measuring how much light a coloured solution absorbs to follow the concentration of a coloured species
 T: Intermediate | A species made in one step of a mechanism and used up in a later step, so it is absent from the overall equation
+T: Quenching | Stopping a reaction in a sample, for example by removing the catalyst, so its composition can be measured
 Q: What is the order with respect to a reactant? | The power to which its concentration is raised in the rate equation.
 Q: What are the units of k for an overall second-order reaction? | dm³ mol⁻¹ s⁻¹.
 Q: A reactant is second order. What happens to the rate if its concentration is doubled? | The rate becomes four times as large.
@@ -12328,6 +13441,7 @@ Q: What does a zero order for a reactant tell you about the slow step? | The rea
 Q: What does the Arrhenius equation say about k and temperature? | k = Ae^(−Ea/RT), so k increases exponentially as T increases.
 Q: What are the gradient and intercept of a graph of ln k against 1/T? | The gradient is −Ea/R and the intercept is ln A.
 Q: How can you tell from a concentration–time graph that a reaction is first order? | Successive half-lives are all equal.
+Q: Why is the iodination of propanone zero order in iodine? | Iodine reacts only in a fast step after the rate-determining step.
 SUM: A rate equation, Rate = k[A]ᵐ[B]ⁿ, links the rate to concentrations, with orders m and n of 0, 1 or 2 and a rate constant k.
 SUM: The order is the power of a concentration in the rate equation, and the units of k depend on the overall order.
 SUM: The rate equation is found by experiment, using tangents on concentration–time graphs, initial rates or rate–concentration graphs.
@@ -12335,8 +13449,68 @@ SUM: Orders show which species are in or before the rate-determining step, and r
 SUM: The rate constant increases with temperature because a larger fraction of molecules has at least the activation energy.
 SUM: A plot of ln k against 1/T has gradient −Ea/R, so Ea = −gradient × R.
 SUM: Rate data come from gas volume, mass loss, colorimetry, titration of quenched samples or clock reactions, and a constant half-life marks a first-order reaction; mechanisms show intermediates, catalysts and the slow step.
+SUM: In the acid-catalysed iodination of propanone, Rate = k[CH₃COCH₃][H⁺], so iodine is zero order and joins the mechanism after the slow step.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.1.9 "Rate equations" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 12.3 "Rate Laws" and section 12.5 "Collision Theory" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws
+
+## Partition coefficients and solvent extraction
+TIER: AI-checked
+S: When a solute is shaken with two solvents that do not mix, it spreads itself between them until the ratio of its concentrations settles to a fixed value at that temperature. This ratio is the partition coefficient, Kpc. It lets you calculate how much solute each layer holds, and it explains why several small extractions remove more than one big one.
+LV: A level · A level only
+O: State what is meant by a partition coefficient and write an expression for Kpc
+O: Calculate and use a partition coefficient, including for solvent extraction
+O: Explain how the polarities of the solute and the two solvents affect the value of Kpc
+REQ: cambridge-cambridge-a-level-chemistry-9701:25.2.1 @1,2,3
+H: What a partition coefficient is @1
+HOOK: Shake brown iodine solution in water with a layer of hexane and the colour jumps into the top layer, turning it purple. Why does the iodine choose one solvent, and can you predict how much goes each way?
+P: Two **immiscible** solvents, such as water and hexane, form two separate layers. A solute shaken with both moves between the layers until a **dynamic equilibrium** is reached: it is still crossing in both directions, but at equal rates, so the concentrations stay constant.
+P: The **partition coefficient**, **Kpc**, is the ratio of the concentrations of the solute in the two solvents at equilibrium, at a stated temperature, provided the solute is present in the same form, such as simple dissolved molecules, in each layer:
+- Kpc = [X in solvent 1] ÷ [X in solvent 2]
+P: Because both concentrations have the same units, Kpc has no units. Always say which solvent is on top of the fraction, as the value for the other way round is the reciprocal.
+DNEED: A separating funnel holding two layers, an upper organic layer and a lower aqueous layer, with dots for solute particles in both and double-headed arrows across the boundary. Label: at equilibrium, Kpc = [X]organic ÷ [X]aqueous.
+!: "At equilibrium the concentrations in the two layers are equal." They are constant, not equal; their ratio is Kpc, which can be far from 1.
+M1@1: Which statement about a partition coefficient is correct? | It is a ratio of equilibrium concentrations | It is the mass of solute in one layer | It always equals 1 at equilibrium | It has units of mol dm⁻³ always | Kpc compares the equilibrium concentrations in two immiscible solvents; the units cancel, and it is rarely exactly 1.
+K: **Kpc** = [X in solvent 1] ÷ [X in solvent 2] at **equilibrium** and a fixed temperature, for a solute in the same state in two **immiscible** solvents; it has no units.
+H: Calculating with Kpc @2
+P: To find Kpc from an experiment, shake the solute with both solvents until equilibrium is reached, separate the layers, and find the concentration in each, often by titration. To use Kpc, let the unknown mass or amount in one layer be x, write each concentration as amount ÷ volume, and solve.
+X: 2.00 g of an organic acid is dissolved in 100 cm³ of water and shaken with 50 cm³ of ether. Kpc (ether/water) = 4.0. What mass of acid is extracted into the ether?
+> Let x g go into the ether, leaving (2.00 − x) g in the water.
+> Kpc = (x ÷ 50) ÷ ((2.00 − x) ÷ 100) = 4.0
+> 2x ÷ (2.00 − x) = 4.0, so 2x = 8.00 − 4x and 6x = 8.00.
+> x = 1.33 g extracted into the ether.
+P: Using the same 50 cm³ of ether as two 25 cm³ portions extracts 1.00 g the first time and 0.50 g the second, 1.50 g in all. Several small extractions remove more solute than one large one with the same total volume.
+NUM2@2: A solute is shaken between 50 cm³ of hexane and 50 cm³ of water. At equilibrium the hexane holds 0.0300 mol dm⁻³ and the water 0.0020 mol dm⁻³. Calculate Kpc (hexane/water). | 15 | 0.1 | no units | Kpc = 0.0300 ÷ 0.0020 = 15. The concentrations have the same units, so they cancel.
+!: "You can use masses in the Kpc expression without the volumes." Only when the two volumes are equal; otherwise each mass must be divided by its own volume to give a concentration.
+SA2@2: Explain why two extractions with 25 cm³ of solvent remove more solute than one extraction with 50 cm³. | After the first extraction, the fresh second portion sets up a new equilibrium with the solute left in the water and removes part of it, so the total extracted is greater than from a single equilibrium. | Each fresh portion sets up a new equilibrium ; Total removed is greater than with one portion
+DNEED: Two bar charts side by side for 2.00 g of solute in 100 cm³ of water: one extraction with 50 cm³ of ether removes 1.33 g; two extractions with 25 cm³ remove 1.00 g then 0.50 g, 1.50 g in total. Title: several small extractions remove more.
+K: Write each concentration as amount ÷ **volume**, substitute into **Kpc** and solve for the unknown; repeated small **extractions** remove more than one large one.
+H: What decides the size of Kpc @3
+P: A solute dissolves best in a solvent whose intermolecular forces are like its own: "like dissolves like". A non-polar solute such as iodine or a hydrocarbon dissolves far better in a non-polar solvent such as hexane than in water, so Kpc (hexane/water) is large. A polar solute, or one that can hydrogen bond, such as a small alcohol or ammonia, dissolves better in water, so Kpc (organic/water) is small.
+P: Kpc changes with temperature, because solubility in each solvent changes by a different amount. Changing the amount of solute or the volumes does not change Kpc, only the amounts in each layer.
+!: "Adding more solute increases Kpc." More solute raises both concentrations in the same ratio; only a change of temperature or of solvent changes Kpc.
+M2@3: Which solute would have the largest Kpc for hexane/water? | Iodine, I₂ | Ammonia, NH₃ | Ethanol, C₂H₅OH | Sodium chloride, NaCl | Iodine is non-polar, so it dissolves much better in non-polar hexane. Ammonia and ethanol hydrogen bond with water, and sodium chloride is ionic.
+MS1@3: Which changes alter the value of Kpc for a given solute? | Changing the temperature ; Changing one of the solvents | Adding more solute ; Using a larger volume of each solvent | Kpc is an equilibrium constant, fixed for a given solute and solvent pair at one temperature. Amounts and volumes change the masses in each layer but not the ratio of concentrations.
+DNEED: A table-style picture of three separating funnels with hexane on top and water below: iodine mostly in the hexane layer (large Kpc), ethanol mostly in water (small Kpc), ammonia mostly in water (small Kpc). Caption: like dissolves like.
+K: **Kpc** is large when the solute's polarity matches the organic solvent (non-polar solute, non-polar solvent) and small for polar or hydrogen-bonding solutes; it changes only with **temperature** or solvent.
+EXAM2#chemistry-u21-184-e1@1: State what is meant by the partition coefficient of a solute between two solvents. | 2 | It is the ratio of the concentrations of the solute in the two immiscible solvents when equilibrium has been reached, at a stated temperature. | Ratio of concentrations in the two (immiscible) solvents ; At equilibrium (at a stated temperature) | Using masses instead of concentrations ; Leaving out equilibrium ; Describing a single solvent |  | Both ideas are needed: concentrations, and equilibrium at a fixed temperature.
+EXAM3#chemistry-u21-184-e2@2: Calculate the mass of compound extracted when 1.50 g of it in 100 cm³ of water is shaken with 20 cm³ of trichloromethane. Kpc (trichloromethane/water) = 10. | 3 | Let x g move into the trichloromethane. In the expression each mass is divided by its volume and the result equals 10: (x ÷ 20) ÷ ((1.50 − x) ÷ 100) = 10. This gives 5x = 10(1.50 − x), so 15x = 15.0 and x = 1.00 g extracted. | Expression with each mass divided by its volume equals 10 ; 15x = 15.0 ; → x = 1.00 g extracted | Forgetting the volumes ; Putting water on top of the fraction ; Giving the mass left in water |  | Set up the expression with the solvent named first on top, then solve the simple linear equation.
+EXAM3#chemistry-u21-184-e3@3: Explain why the partition coefficient of iodine between hexane and water is much larger than that of ammonia between hexane and water. | 3 | Iodine is non-polar, with only instantaneous dipole–induced dipole forces, so it dissolves far better in non-polar hexane. Ammonia is polar and forms hydrogen bonds with water, so it stays mostly in the water. So iodine's Kpc is larger than ammonia's: large for iodine and small for ammonia. | Iodine is non-polar, matching hexane ; Ammonia hydrogen bonds with water ; → So iodine's Kpc is larger | Saying iodine reacts with hexane ; Saying ammonia is non-polar ; Explaining with molar mass only |  | Link each solute's intermolecular forces to the solvent it dissolves best in, then state the conclusion about Kpc.
+EV: established | The partition coefficient is the ratio of equilibrium concentrations of a solute in two immiscible solvents at a fixed temperature.
+EV: established | Kpc depends on the polarity of the solute and solvents, and repeated small extractions remove more solute than one large one.
+T: Partition coefficient | The ratio of a solute's equilibrium concentrations in two immiscible solvents, Kpc
+T: Immiscible | Describes liquids that do not mix but form separate layers
+T: Solvent extraction | Removing a solute from one solvent by shaking it with another, immiscible solvent
+T: Dynamic equilibrium | A state where forward and reverse processes continue at equal rates, so concentrations stay constant
+Q: What is a partition coefficient? | The ratio of a solute's concentrations in two immiscible solvents at equilibrium at a stated temperature.
+Q: Why does Kpc have no units? | Both concentrations are in the same units, so they cancel.
+Q: Why are several small extractions better than one large one? | Each fresh portion sets up a new equilibrium, so more solute is removed in total.
+Q: What changes the value of Kpc? | Temperature or a different solvent, not the amount of solute or the volumes.
+SUM: The partition coefficient, Kpc, is the ratio of a solute's equilibrium concentrations in two immiscible solvents at a fixed temperature.
+SUM: Use concentrations (amount ÷ volume) in the Kpc expression and solve for the unknown amount in each layer.
+SUM: Several small extractions remove more solute than one large extraction with the same total volume.
+SUM: Kpc is large when a non-polar solute is shared with a non-polar solvent, and small for polar or hydrogen-bonding solutes.
+SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 25.2 "Partition coefficients" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
 ## The equilibrium constant Kp
 TIER: AI-checked
@@ -13531,6 +14705,74 @@ SUM: Solubility is found by saturating the solvent, pipetting a sample and titra
 SRC: CCEA, GCE Chemistry specification, unit AS 1, section 3.3 statement 9 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
+## Amphoteric behaviour of aluminium and lead
+TIER: AI-checked
+S: Most metal oxides and hydroxides are basic: they react with acids but not with alkalis. Aluminium and lead, two metals from the p-block, break this rule. Their oxides and hydroxides react with acids and with alkalis, and aluminium metal itself dissolves in both. This lesson writes the equations for these reactions and uses them to tell Al³⁺ and Pb²⁺ apart from other metal ions.
+LV: A level · AS and A level
+O: Explain what amphoteric means, and write equations for aluminium, aluminium oxide and aluminium hydroxide reacting with acids and with alkalis
+O: Write equations for lead(II) oxide and lead(II) hydroxide reacting with acids and with alkalis, and use these reactions to identify Al³⁺ and Pb²⁺ ions
+REQ: eduqas-a-level-chemistry:topic-pi2.4 @1,2
+H: Aluminium: a metal that dissolves in alkali @1
+HOOK: Drop a piece of aluminium foil into warm sodium hydroxide solution. After a short pause it fizzes hard and the foil disappears. Before you read on, think: magnesium does nothing in the same solution, so what is different about aluminium?
+P: A substance is **amphoteric** if it reacts both as a base, with acids, and as an acid, with alkalis. The oxides and hydroxides of most metals are only basic, but several elements of the **p-block** near the metal–non-metal boundary, including aluminium and lead, form amphoteric compounds. Their ions are small and highly charged, so the bonding in their oxides has some covalent character.
+P: Aluminium is protected by a thin oxide layer, which explains the pause before it reacts. Once the layer is removed the metal reacts with both acids and alkalis, releasing hydrogen:
+- With hydrochloric acid: 2Al(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂(g)
+- With sodium hydroxide: 2Al(s) + 2NaOH(aq) + 6H₂O(l) → 2Na[Al(OH)₄](aq) + 3H₂(g)
+DNEED: A flow diagram with Al(OH)₃ (white solid) in the centre. An arrow to the left labelled "+ 3H⁺ (acts as a base)" leads to Al³⁺(aq); an arrow to the right labelled "+ OH⁻ (acts as an acid)" leads to [Al(OH)₄]⁻(aq). Above, Al and Al₂O₃ are shown feeding into the same two products.
+P: **Aluminium oxide** and **aluminium hydroxide** behave in the same way. With acid they form Al³⁺ ions: Al₂O₃ + 6H⁺ → 2Al³⁺ + 3H₂O and Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O. With hydroxide ions they form the soluble aluminate ion: Al₂O₃ + 2OH⁻ + 3H₂O → 2[Al(OH)₄]⁻ and Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻.
+P: This explains what happens when sodium hydroxide solution is added a drop at a time to a solution of Al³⁺ ions. First a white precipitate of Al(OH)₃ forms: Al³⁺ + 3OH⁻ → Al(OH)₃(s). With more alkali the precipitate dissolves again to give a colourless solution of [Al(OH)₄]⁻.
+D: chem-qualitative-tests
+X: Show that the reaction of aluminium with sodium hydroxide solution is a redox reaction, using oxidation numbers.
+> Aluminium goes from 0 in Al to +3 in [Al(OH)₄]⁻, so it is oxidised.
+> Hydrogen goes from +1 in H₂O to 0 in H₂, so it is reduced.
+> One species is oxidised and another reduced, so the reaction is redox; water, not hydroxide, supplies the hydrogen gas.
+!: "Aluminium hydroxide dissolves in excess alkali because it is soluble in water." Al(OH)₃ is insoluble in water. It dissolves in excess alkali because it reacts as an acid, forming the soluble [Al(OH)₄]⁻ ion.
+M1@1: What does amphoteric mean? | Able to react with both acids and bases | Able to dissolve in water and in organic solvents | Able to act as both an oxidising and a reducing agent | Able to conduct electricity when solid and molten | An amphoteric substance reacts as a base with acids and as an acid with bases. Acting as both oxidising and reducing agent is a different idea.
+M2@1: Sodium hydroxide solution is added dropwise and then in excess to a solution of Al³⁺ ions. What is seen? | A white precipitate that dissolves in excess | A white precipitate that stays in excess | A blue precipitate that dissolves in excess | No change at any stage | Al(OH)₃ precipitates first and then reacts with more hydroxide to give soluble [Al(OH)₄]⁻.
+SA2@1: Write equations to show that aluminium hydroxide is amphoteric. | With acid: Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O. With alkali: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻. | Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O ; Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻
+K: An **amphoteric** substance reacts with acids and with bases; aluminium, Al₂O₃ and Al(OH)₃ dissolve in acid to give **Al³⁺** and in alkali to give the **aluminate** ion, [Al(OH)₄]⁻.
+H: Lead(II) compounds and identifying the ions @2
+HOOK: Two bottles hold colourless solutions, one of magnesium nitrate and one of lead(II) nitrate. Both give a white precipitate with a few drops of sodium hydroxide. Before you read on, think: what could you do next to tell them apart?
+P: Lead sits in Group 14 of the p-block. Its most stable ion in solution is **Pb²⁺**, and lead(II) oxide, PbO, and lead(II) hydroxide, Pb(OH)₂, are amphoteric. With acids they form Pb²⁺ ions. Nitric acid is used, because lead(II) chloride and lead(II) sulfate are only slightly soluble and coat the solid: PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O.
+P: With excess hydroxide ions the lead compounds dissolve as the plumbate(II) ion: PbO + 2OH⁻ + H₂O → [Pb(OH)₄]²⁻ and Pb(OH)₂ + 2OH⁻ → [Pb(OH)₄]²⁻. So adding sodium hydroxide solution to Pb²⁺ ions behaves like the aluminium test: a white precipitate of Pb(OH)₂ forms, Pb²⁺ + 2OH⁻ → Pb(OH)₂(s), and it dissolves in excess.
+P: These reactions help to identify metal ions:
+- **Mg²⁺**: white precipitate with sodium hydroxide that does **not** dissolve in excess, because Mg(OH)₂ is only basic
+- **Al³⁺**: white precipitate that dissolves in excess sodium hydroxide
+- **Pb²⁺**: white precipitate that dissolves in excess sodium hydroxide; adding potassium iodide gives a bright yellow precipitate of lead(II) iodide, Pb²⁺ + 2I⁻ → PbI₂(s), which tells it apart from aluminium
+DNEED: A decision tree for an unknown colourless solution. Top box: "Add NaOH(aq) dropwise, then in excess". Branch "white precipitate stays" leads to Mg²⁺. Branch "white precipitate dissolves" leads to a second box: "Add KI(aq) to a fresh sample", which branches to "yellow precipitate (PbI₂)" → Pb²⁺ and "no precipitate" → Al³⁺.
+X: A colourless solution gives a white precipitate with a few drops of sodium hydroxide, and the precipitate dissolves in excess. A fresh sample gives a yellow precipitate with potassium iodide solution. Identify the cation and write the equations.
+> The precipitate dissolves in excess alkali, so the hydroxide is amphoteric: Al³⁺ or Pb²⁺.
+> The yellow precipitate with iodide shows lead(II) iodide, so the ion is Pb²⁺.
+> Pb²⁺ + 2OH⁻ → Pb(OH)₂; Pb(OH)₂ + 2OH⁻ → [Pb(OH)₄]²⁻; Pb²⁺ + 2I⁻ → PbI₂.
+!: "Only non-metal oxides react with alkalis." Some metal oxides, such as Al₂O₃ and PbO, are amphoteric and react with alkalis as well as acids.
+MS1@2: Which hydroxides dissolve in excess sodium hydroxide solution? | Al(OH)₃ ; Pb(OH)₂ | Mg(OH)₂ ; Ca(OH)₂ | Aluminium and lead(II) hydroxides are amphoteric and form [Al(OH)₄]⁻ and [Pb(OH)₄]²⁻. The Group 2 hydroxides are basic only and do not dissolve in excess alkali.
+M1@2: Which equation shows lead(II) oxide acting as an acid? | PbO + 2OH⁻ + H₂O → [Pb(OH)₄]²⁻ | PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O | Pb²⁺ + 2I⁻ → PbI₂ | Pb²⁺ + 2OH⁻ → Pb(OH)₂ | Reacting with a base (hydroxide ions) is acidic behaviour. The reaction with nitric acid shows PbO acting as a base, and the other two are precipitation reactions of the ion.
+SA2@2: Explain why nitric acid, rather than hydrochloric or sulfuric acid, is used to dissolve lead(II) oxide. | Lead(II) chloride and lead(II) sulfate are only slightly soluble, so they would coat the oxide and stop the reaction; lead(II) nitrate is soluble. | PbCl₂ and PbSO₄ are only slightly soluble (form a coating) ; Pb(NO₃)₂ is soluble
+K: **PbO** and **Pb(OH)₂** are amphoteric, giving **Pb²⁺** with acid and **[Pb(OH)₄]²⁻** with excess alkali; Al³⁺ and Pb²⁺ give white hydroxides that dissolve in excess NaOH, while Mg²⁺ does not.
+EXAM3#chemistry-u21-196-e1@1: Explain, with equations, why aluminium hydroxide is described as amphoteric. | 3 | Aluminium hydroxide reacts with acid, so it behaves as a base: Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O. It also reacts with alkali, so it behaves as an acid: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻. A substance that reacts as both an acid and a base is amphoteric. | Reacts with acid as a base: Al(OH)₃ + 3H⁺ → Al³⁺ + 3H₂O ; Reacts with alkali as an acid: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻ ; → Reacts as a base and as an acid, so amphoteric | Giving only the reaction with acid ; Writing Al(OH)₃ dissolving in water ; Unbalanced charges in the aluminate equation |  | Two equations and a linking sentence: one equation for each kind of behaviour, then say what that combination is called.
+EXAM3#chemistry-u21-196-e2@2: Describe how sodium hydroxide solution and potassium iodide solution can be used to distinguish solutions of Mg²⁺, Al³⁺ and Pb²⁺ ions. | 3 | Add sodium hydroxide dropwise and then in excess: all three give white precipitates with NaOH. Mg(OH)₂ does not dissolve in excess, Al(OH)₃ and Pb(OH)₂ do. Add potassium iodide to fresh samples of the other two: a yellow precipitate (PbI₂) with KI shows Pb²⁺, none for Al³⁺. | All give white precipitates with NaOH ; Mg(OH)₂ does not dissolve in excess, Al(OH)₃ and Pb(OH)₂ do ; Yellow precipitate (PbI₂) with KI shows Pb²⁺, none for Al³⁺ | Saying Al(OH)₃ stays in excess ; Giving the wrong colour for PbI₂ ; Not adding the alkali in excess |  | Use one reagent to split the three into groups, then a second reagent to separate the two ions that behave the same way.
+EXAM3#chemistry-u21-196-e3@1: Give equations for the reactions of aluminium metal with hydrochloric acid and with sodium hydroxide solution, and name the gas formed in both. | 3 | 2Al + 6HCl → 2AlCl₃ + 3H₂ and 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂. Hydrogen is formed in both reactions. | 2Al + 6HCl → 2AlCl₃ + 3H₂ ; 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂ ; Hydrogen in both | Leaving water out of the alkali equation ; Giving oxygen as the gas ; Writing Al₂O₃ as the product with alkali |  | Balance the alkali equation carefully: water is a reactant and supplies the hydrogen.
+EV: established | Aluminium, aluminium oxide and aluminium hydroxide react with acids to form Al³⁺ and with alkalis to form the aluminate ion.
+EV: established | Lead(II) oxide and lead(II) hydroxide react with acids to form Pb²⁺ and with excess alkali to form plumbate(II) ions.
+EV: established | Al³⁺ and Pb²⁺ give white hydroxide precipitates that dissolve in excess sodium hydroxide, while magnesium hydroxide does not.
+T: Amphoteric | Able to react both as an acid and as a base
+T: p-block | The block of the periodic table, Groups 13 to 18, in which the outer electrons are in p orbitals
+T: Aluminate ion | [Al(OH)₄]⁻, the soluble ion formed when aluminium or its compounds react with excess alkali
+T: Plumbate(II) ion | [Pb(OH)₄]²⁻, the soluble ion formed when lead(II) compounds react with excess alkali
+T: Basic oxide | A metal oxide that reacts with acids but not with alkalis
+T: Precipitate | An insoluble solid formed when two solutions react
+Q: What does amphoteric mean? | It reacts both as a base, with acids, and as an acid, with alkalis.
+Q: What forms when Al(OH)₃ reacts with excess hydroxide ions? | The soluble aluminate ion: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻.
+Q: What gas forms when aluminium reacts with sodium hydroxide solution? | Hydrogen: 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂.
+Q: What forms when Pb(OH)₂ reacts with excess hydroxide ions? | The plumbate(II) ion: Pb(OH)₂ + 2OH⁻ → [Pb(OH)₄]²⁻.
+Q: How can Pb²⁺ be told from Al³⁺? | Add potassium iodide: Pb²⁺ gives a yellow precipitate of PbI₂, Al³⁺ gives none.
+SUM: An amphoteric substance reacts both with acids and with bases.
+SUM: Aluminium and its oxide and hydroxide give Al³⁺ with acids and [Al(OH)₄]⁻ with alkalis.
+SUM: Lead(II) oxide and hydroxide give Pb²⁺ with acids and [Pb(OH)₄]²⁻ with excess alkali.
+SUM: Al³⁺ and Pb²⁺ give white hydroxides that dissolve in excess NaOH; Mg(OH)₂ does not, and iodide gives yellow PbI₂.
+SRC: Eduqas, A level Chemistry specification, section PI2.4 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: OpenStax, Chemistry 2e, section 18.10 "Occurrence, Preparation, and Properties of the Halogens" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-the-halogens
+
 ## Period 3 elements and their oxides
 TIER: AI-checked
 S: Across Period 3, from sodium to sulfur, the elements change from reactive metals through silicon to non-metals, and their oxides change with them. The structure and bonding of each oxide decide its melting point and how it behaves with water, acids and bases. Ionic oxides give alkaline solutions, simple molecular oxides give acidic ones, and the oxides in the middle do not dissolve. This lesson links each of these observations back to bonding and writes the equations.
@@ -13663,6 +14905,67 @@ SUM: Equations for oxides with acids and bases give a salt and water, and alumin
 SUM: The Period 3 elements form chlorides with oxidation numbers from +1 to +5, and only the metals magnesium and aluminium react safely with dilute acids to give hydrogen.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.2.4 "Properties of Period 3 elements and their oxides" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 18.1 "Periodicity" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-1-periodicity
+
+## Bonding and hydrolysis of the Group 4 chlorides
+TIER: AI-checked
+S: Group 4 runs from carbon, a non-metal, to lead, a metal. Their chlorides show the change in bonding down the group: carbon and silicon form covalent, molecular tetrachlorides, while lead forms a mostly ionic dichloride. The chlorides also behave very differently with water. Tetrachloromethane does not react, silicon tetrachloride reacts violently, and lead(II) chloride simply dissolves slightly.
+LV: A level · AS and A level
+O: Describe and explain the change from covalent to ionic bonding in the chlorides CCl₄, SiCl₄ and PbCl₂ down Group 4
+O: Describe and explain the reactions of CCl₄, SiCl₄ and PbCl₂ with water
+REQ: eduqas-a-level-chemistry:topic-pi2.11 @1,2
+H: From covalent to ionic down Group 4 @1
+P: Down Group 4 (carbon, silicon, germanium, tin, lead) the atoms get larger and their outer electrons are lost more easily, so the elements become more metallic. Carbon and silicon are non-metals or metalloids, while tin and lead are metals.
+P: The bonding in the chlorides follows this change. Carbon and silicon share all four outer electrons with chlorine atoms, giving **CCl₄** and **SiCl₄**, which are covalent, simple molecular liquids with low boiling points. Lead prefers the **+2 oxidation state**: its two outer s electrons are held more tightly and are less likely to be used in bonding (the **inert pair effect**). Lead(II) chloride, **PbCl₂**, is a white solid with mainly ionic bonding and a much higher melting point.
+- **CCl₄**: covalent, simple molecular, boils at about 77 °C
+- **SiCl₄**: covalent, simple molecular, boils at about 58 °C
+- **PbCl₂**: mainly ionic, giant lattice, melts at about 500 °C
+D: chem-molecular-polarity
+DNEED: A bar chart of melting points for CCl₄ (−23 °C), SiCl₄ (−69 °C) and PbCl₂ (501 °C), with the bars labelled covalent molecular or mainly ionic
+X: Explain why PbCl₂ has a much higher melting point than SiCl₄.
+> SiCl₄ is made of separate covalent molecules, and melting only needs to overcome the weak London forces between them.
+> PbCl₂ has mainly ionic bonding in a giant lattice, with strong attractions between Pb²⁺ and Cl⁻ ions throughout.
+> Much more energy is needed to overcome the ionic attractions, so PbCl₂ melts at a far higher temperature.
+!: "All Group 4 elements form chlorides with the formula XCl₄." Lead does form PbCl₄, but it is unstable and readily decomposes to PbCl₂ and chlorine, because the +2 state is the stable one for lead.
+M1@1: Which statement about the Group 4 chlorides is correct? | SiCl₄ is covalent and PbCl₂ is mainly ionic | CCl₄ and PbCl₂ are both ionic | SiCl₄ has a giant ionic lattice | PbCl₂ is a simple molecular liquid | Carbon and silicon form covalent molecular tetrachlorides. Lead is a metal that favours the +2 state, so its stable chloride, PbCl₂, is a mainly ionic solid.
+K: Down Group 4 metallic character rises: **CCl₄** and **SiCl₄** are covalent molecules, while lead favours **+2** (the **inert pair effect**) and forms mainly ionic **PbCl₂**.
+H: The chlorides and water @2
+HOOK: A bottle of tetrachloromethane can sit on top of water for years with no reaction, yet a few drops of silicon tetrachloride in water fizz and give off clouds of acidic fumes. Before you read on, think: the molecules have the same shape, so what is different about silicon?
+P: **Hydrolysis** is a reaction in which water breaks up a compound. SiCl₄ is hydrolysed rapidly and exothermically. A lone pair on a water oxygen attacks the δ+ silicon atom, a Si–Cl bond breaks, and the process repeats until all four chlorines are replaced:
+- **SiCl₄(l) + 2H₂O(l) → SiO₂(s) + 4HCl(aq)**
+DNEED: Side-by-side space-filling models of CCl₄ and SiCl₄, with a water molecule's oxygen lone pair approaching the central atom: blocked by the four Cl atoms around the small C, reaching the larger δ+ Si
+P: The products are a white solid of hydrated silicon dioxide and steamy fumes of hydrogen chloride, and the solution becomes strongly acidic (pH about 1). Silicon is larger than carbon, so the water molecule can get close enough to attack it, and silicon has empty 3d orbitals that can accept the lone pair.
+P: **CCl₄** is not hydrolysed. The carbon atom is small and surrounded by four large chlorine atoms, so water cannot reach it, and carbon has no low-energy empty orbitals to accept a lone pair. **PbCl₂** is ionic, so it does not hydrolyse like SiCl₄. It is only slightly soluble in cold water and more soluble in hot water, giving a nearly neutral solution of Pb²⁺ and Cl⁻ ions.
+X: Separate drops of CCl₄ and SiCl₄ are added to water containing universal indicator. Describe and explain what is seen in each case.
+> CCl₄ does not mix or react; it forms a separate dense layer and the indicator stays green, because water cannot attack the small, crowded carbon atom.
+> SiCl₄ reacts vigorously, giving steamy fumes of HCl and a white solid of SiO₂.
+> The HCl dissolves to form an acidic solution, so the indicator turns red.
+!: "CCl₄ does not react with water because the C–Cl bond is not polar." The C–Cl bonds are polar. The reason is that the carbon atom is too small and crowded for water to reach, and it cannot accept a lone pair.
+M2@2: Why is SiCl₄ hydrolysed by water but CCl₄ is not? | Water can reach the larger Si atom but not the crowded C atom | Si–Cl bonds are non-polar but the C–Cl bonds are polar | CCl₄ is ionic, so it dissolves in water instead of reacting | SiCl₄ has a giant covalent structure that water breaks down | Water attacks the δ+ central atom with a lone pair. Silicon is large enough to be reached and has empty orbitals to accept the pair, while carbon is too small and crowded.
+SA2@2: Write an equation for the reaction of silicon tetrachloride with water and give one observation. | SiCl₄ + 2H₂O → SiO₂ + 4HCl. Steamy white fumes of hydrogen chloride are given off, and a white solid forms. | SiCl₄ + 2H₂O → SiO₂ + 4HCl (balanced) ; Steamy fumes or a white solid or an acidic solution
+K: **SiCl₄** is rapidly **hydrolysed** to SiO₂ and HCl (fumes, acidic solution), **CCl₄** does not react because its carbon is small and crowded, and ionic **PbCl₂** only dissolves slightly.
+EXAM3#chemistry-u21-191-e1@1: Describe and explain how the bonding in the chlorides changes from SiCl₄ to PbCl₂. | 3 | Silicon is a non-metal and shares electrons with chlorine, so SiCl₄ is covalent and simple molecular. Lead is a metal that favours the +2 oxidation state because of the inert pair effect. PbCl₂ is therefore mainly ionic, with a giant lattice of Pb²⁺ and Cl⁻ ions. | SiCl₄ is covalent (simple molecular) ; Lead is more metallic and favours the +2 state (inert pair effect) ; PbCl₂ is mainly ionic (giant lattice) | Calling SiCl₄ a giant covalent structure ; Saying PbCl₂ has four chlorine atoms ; Saying the bonding change is caused by chlorine |  | Name the bonding in each chloride, and link the change to the increasing metallic character of the Group 4 element and the stability of lead's +2 state.
+EXAM4#chemistry-u21-191-e2@2: Silicon tetrachloride and tetrachloromethane are both tetrahedral covalent liquids. Explain why only silicon tetrachloride reacts with water, and give the equation. | 4 | Silicon is larger than carbon, so a water molecule can approach it and its lone pair can attack the δ+ silicon atom, which can accept the pair into empty orbitals. Carbon is small and surrounded by chlorine atoms, so water cannot reach it, and it has no available orbitals. SiCl₄ + 2H₂O → SiO₂ + 4HCl. | Water attacks the δ+ Si with a lone pair ; Si is large enough / has empty orbitals to accept the pair ; C is small and shielded by Cl, so no attack ; SiCl₄ + 2H₂O → SiO₂ + 4HCl | Saying the C–Cl bond is non-polar ; Giving Si(OH)₄ with unbalanced HCl ; Saying CCl₄ dissolves in water |  | The marks are for the reason silicon can be attacked, the reason carbon cannot, and a balanced equation; SiO₂ or Si(OH)₄ with 4HCl are both accepted.
+EXAM3#chemistry-u21-191-e3@1,2: Compare the products and the pH when SiCl₄ and PbCl₂ are each added to water. | 3 | SiCl₄ is hydrolysed: SiCl₄ forms SiO₂ and HCl (silicon dioxide and hydrogen chloride), so the solution is strongly acidic, about pH 1. PbCl₂ is ionic and does not hydrolyse; a little dissolves to give Pb²⁺ and Cl⁻ ions. → The PbCl₂ solution is close to neutral, about pH 7. | SiCl₄ forms SiO₂ and HCl ; SiCl₄ solution is strongly acidic (pH about 1) ; PbCl₂ only dissolves slightly to give a nearly neutral solution | Saying PbCl₂ reacts to give HCl fumes ; Saying both solutions are neutral ; Giving pH values without products |  | Link each observation to the bonding: covalent SiCl₄ is hydrolysed, while ionic PbCl₂ dissolves to a small extent.
+EV: established | Down Group 4 the elements become more metallic, so the chlorides change from covalent molecules (CCl₄, SiCl₄) to mainly ionic PbCl₂.
+EV: established | SiCl₄ is rapidly hydrolysed to SiO₂ and HCl, while CCl₄ does not react with water.
+EV: established | Lead favours the +2 oxidation state, so PbCl₂ is its stable chloride.
+T: Group 4 | The group containing carbon, silicon, germanium, tin and lead, whose atoms have four outer electrons
+T: Hydrolysis | A reaction in which water breaks up a compound
+T: Inert pair effect | The reluctance of the outer s electron pair to take part in bonding in heavy elements, making the lower oxidation state more stable
+T: Metallic character | How readily an element behaves as a metal, losing electrons to form positive ions
+T: Tetrachloride | A compound with four chlorine atoms bonded to one atom of another element, such as SiCl₄
+Q: What type of bonding is in SiCl₄? | Covalent; it is a simple molecular liquid.
+Q: What type of bonding is in PbCl₂? | Mainly ionic, in a giant lattice.
+Q: What is the equation for the hydrolysis of SiCl₄? | SiCl₄ + 2H₂O → SiO₂ + 4HCl.
+Q: Why does CCl₄ not react with water? | The carbon atom is small and crowded by chlorine atoms, so water cannot attack it.
+Q: Why is PbCl₂ the stable chloride of lead? | The inert pair effect makes the +2 oxidation state more stable than +4 for lead.
+SUM: Group 4 elements become more metallic down the group, so the bonding in their chlorides changes from covalent to ionic.
+SUM: CCl₄ and SiCl₄ are covalent simple molecular liquids, while PbCl₂ is a mainly ionic solid because lead favours the +2 state.
+SUM: SiCl₄ is hydrolysed by water to SiO₂ and steamy fumes of HCl, giving a strongly acidic solution.
+SUM: CCl₄ does not react with water because its small carbon atom is shielded by chlorine atoms.
+SUM: PbCl₂ is only slightly soluble in water and gives a nearly neutral solution.
+SRC: Eduqas, A level Chemistry specification, topic PI2.11 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: OpenStax, Chemistry 2e, section 18.3 "Structure and General Properties of the Metalloids" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-3-structure-and-general-properties-of-the-metalloids
 
 ## General properties of transition metals
 TIER: Expert-reviewed
@@ -13889,6 +15192,7 @@ O: Explain how transition metal complexes are coloured, and use the relationship
 O: Explain how visible absorption is used in spectroscopy and how a colorimeter finds the concentration of a coloured ion
 O: Describe how d orbitals split in tetrahedral complexes and how the ligand changes the size of the energy gap
 O: Deduce whether a complex is polar from its shape, and explain how the polarity of the two isomers of [Pt(NH₃)₂Cl₂] can be used to tell them apart
+O: Recall the colours of common transition metal ions in aqueous solution, and link the colours of vanadium and chromium species to their oxidation states
 REQ: aqa-a-level-chemistry:3.2.5.3.a @1
 REQ: aqa-a-level-chemistry:3.2.5.3.b @1,2
 REQ: aqa-a-level-chemistry:3.2.5.4.a @3
@@ -13898,6 +15202,8 @@ REQ: aqa-a-level-chemistry:3.2.5.4.d @4
 REQ: aqa-a-level-chemistry:3.2.5.4.e @4
 REQ: cambridge-cambridge-a-level-chemistry-9701:28.3.3.i @5
 REQ: cambridge-cambridge-a-level-chemistry-9701:28.4.3 @6
+REQ: ccea-a-level-chemistry:5.5.13 @7
+REQ: eduqas-a-level-chemistry:c1.2.15 @3
 H: Shapes of complex ions @1
 P: A level only: the ligands round a metal ion repel one another and take up positions as far apart as they can, so the shape of a complex depends on the number of ligands, and the number that fit depends on their size. There are four shapes to know:
 - **Octahedral**: six ligands at 90° to their neighbours. Small ligands such as H₂O and NH₃ commonly give this shape, as in [Cu(H₂O)₆]²⁺ and [Co(NH₃)₆]²⁺.
@@ -13935,6 +15241,7 @@ P: A level only: the energy gap is linked to the light that is absorbed by ΔE =
 - **Co-ordination number**: [Cu(H₂O)₆]²⁺ is blue, [CuCl₄]²⁻ is yellow.
 - **Ligand**: [Cu(H₂O)₆]²⁺ is pale blue, and with ammonia the ion [Cu(NH₃)₄(H₂O)₂]²⁺ is a deep blue.
 D: chem-complex-ions
+P: Since E = hc/λ, shorter wavelengths carry more energy per photon. Infrared radiation (longer than about 700 nm) has the least energy, visible light (about 400–700 nm) comes next, and ultraviolet radiation (shorter than about 400 nm) has the most. The energy gaps between split d orbitals in most complexes match photons of visible light, which is why these complexes are coloured; within the visible range, red light carries the least energy and violet the most.
 P: Because the colour is a property of the whole complex, you can use it as a clue to identify an ion: blue suggests Cu²⁺, pink Co²⁺, pale green Fe²⁺. A colour alone is not proof, since a change of ligand also changes it, so chemical tests are used as well. A d⁰ ion such as Sc³⁺ and a d¹⁰ ion such as Zn²⁺ have no d-d gap to cross, and their solutions are colourless.
 X: A complex absorbs light of wavelength 500 nm. Calculate the energy gap ΔE in kJ mol⁻¹, using hc = 1.989 × 10⁻²⁵ J m and L = 6.02 × 10²³ mol⁻¹.
 > Convert the wavelength: 500 nm = 5.00 × 10⁻⁷ m.
@@ -13981,6 +15288,26 @@ X: Explain which isomer of [Pt(NH₃)₂Cl₂] is the more soluble in water.
 !: "Every complex with polar bonds is polar." The shape decides: if identical bond dipoles point in opposite directions, they cancel and the complex is non-polar.
 M1@6: Which of these complexes has no overall dipole? | trans-[Pt(NH₃)₂Cl₂] | cis-[Pt(NH₃)₂Cl₂] | cis-[Co(NH₃)₄Cl₂]⁺ | [Pt(NH₃)₃Cl]⁺ | In the trans isomer the two Pt–Cl dipoles point in opposite directions and cancel. The cis isomers have their chlorines side by side, and [Pt(NH₃)₃Cl]⁺ has only one chlorine, so its dipole is not balanced.
 K: A complex is **polar** when its bond dipoles do not cancel; cisplatin is polar and the trans isomer is non-polar, so the cis isomer is more soluble in water and has a dipole moment.
+H: Colours of aqueous ions and oxidation states @7
+HOOK: Shake a yellow solution of a vanadium(V) compound with zinc and acid, and in a few minutes it turns blue, then green, then violet. Before you read on, think: the element has not changed, so what has?
+P: The colour of an aqueous transition metal ion depends on the metal, its oxidation state and its ligands. With water as the ligand, these are the colours to learn:
+- **Cr³⁺**: violet [Cr(H₂O)₆]³⁺, though solutions often look green because other ligands such as sulfate or chloride replace some of the water
+- **Cr(VI)**: orange dichromate(VI), Cr₂O₇²⁻, or yellow chromate(VI), CrO₄²⁻
+- **Mn²⁺**: very pale pink
+- **Fe²⁺**: pale green; **Fe³⁺**: pale violet as the hexaaqua ion, but solutions usually look yellow-brown
+- **Co²⁺**: pink; **Ni²⁺**: green; **Cu²⁺**: blue
+- **Vanadium**: V(V) as VO₂⁺ is yellow, V(IV) as VO²⁺ is blue, V³⁺ is green and V²⁺ is violet
+P: Vanadium shows clearly that colour follows oxidation state. Zinc in acid is a strong enough reducing agent to take vanadium from +5 all the way down to +2, one step at a time, and each oxidation state has its own d-electron arrangement and so its own colour.
+D: chem-complex-ions
+X: Zinc and dilute acid are added to a solution of VO₂⁺ ions. Give the order of colours seen, with the vanadium species and its oxidation state at each stage.
+> In VO₂⁺, oxygen is −2 and the ion is +1, so vanadium is +5: the solution is yellow.
+> Reduction gives VO²⁺ (vanadium +4, blue), then V³⁺ (+3, green), then V²⁺ (+2, violet).
+> The green seen between yellow and blue is a mixture of the two, not a separate oxidation state.
+!: "Every chromium(III) solution is violet." The hexaaqua ion is violet, but in many solutions other ligands replace some water molecules, so chromium(III) solutions often look green.
+M1@7: What colour is an aqueous solution of V³⁺ ions? | Green | Yellow | Blue | Violet | V³⁺ is green. Yellow is V(V) as VO₂⁺, blue is V(IV) as VO²⁺ and violet is V²⁺.
+MS1@7: Which ion–colour pairs are correct for aqueous solutions? | Fe²⁺: pale green ; Co²⁺: pink | Ni²⁺: blue ; Mn²⁺: orange | Fe²⁺ is pale green and Co²⁺ is pink. Ni²⁺ is green, not blue, and Mn²⁺ is very pale pink; orange is dichromate(VI).
+SA2@7: Give the formula, oxidation state of chromium and colour of the chromium(VI) ion seen in acidic solution. | Cr₂O₇²⁻, dichromate(VI); chromium is +6; orange. | Cr₂O₇²⁻ with Cr at +6 ; Orange
+K: Learn the aqueous colours: **Cr³⁺** violet (often green), **Cr₂O₇²⁻** orange, **Mn²⁺** pale pink, **Fe²⁺** pale green, **Fe³⁺** yellow-brown, **Co²⁺** pink, **Ni²⁺** green, **Cu²⁺** blue; vanadium goes **yellow (+5), blue (+4), green (+3), violet (+2)**.
 EXAM3#chemistry-u21-105-e1@1: Explain why [Cu(H₂O)₆]²⁺ is octahedral but [CuCl₄]²⁻ is tetrahedral. | 3 | [Cu(H₂O)₆]²⁺ has six water ligands, which are small, so it is octahedral. The chloride ion is a larger ligand, so only four fit round the copper ion. The four ligands repel one another to give a tetrahedral shape, with bond angles of 109.5°. | Water is a small ligand, so six fit round the metal ion (octahedral) ; Chloride is larger so only four fit (co-ordination number 4) ; → So the four ligands repel to form a tetrahedral shape | Saying water is larger than chloride ; Stating the shapes without a reason ; Describing a square planar shape for the chloride complex |  | A shape question needs the number of ligands as the link between the ligand size and the shape. Say how many ligands fit, then name the shape that follows.
 EXAM3#chemistry-u21-105-e2@2: Describe the cis-trans isomerism shown by [Pt(NH₃)₂Cl₂] and state which isomer is the anticancer drug cisplatin. | 3 | The complex is square planar. In the cis isomer the two chloride ligands are next to each other, 90° apart, and in the trans isomer they are on opposite sides, 180° apart. The cis isomer is cisplatin. | Complex is square planar ; Cis has the two chlorides next to each other (90°), trans has them opposite (180°) ; Cisplatin is the cis isomer | Saying that the complex is tetrahedral ; Describing cis and trans the wrong way round ; Naming the trans isomer as the drug |  | One mark is for the shape, one for the arrangement in each isomer and one for the name of the drug isomer. Say what is next to what, not only the words cis and trans.
 EXAM4#chemistry-u21-105-e3@3: Explain why a solution of copper(II) ions in water appears blue, and why the colour changes when ammonia replaces some of the water ligands. | 4 | The ligands split the d orbitals, and d electrons absorb some visible light, rising to a higher d level. The energy absorbed is ΔE = hc/λ, matching the gap, and the blue light that is left passes through. Ammonia is a different ligand, so ΔE changes, so a different wavelength is absorbed and the colour changes. | d electrons absorb visible light and rise to a higher d level ; The energy absorbed equals the gap, ΔE = hc/λ ; The blue light left over passes through (transmitted) ; → A different ligand changes ΔE, so a different wavelength is absorbed and the colour changes | Saying the solution emits blue light ; Saying the blue colour is the colour absorbed ; Linking the colour change to concentration only |  | A four-mark explain needs four steps in order: absorption by d electrons, the energy relationship, what is transmitted, and then why the ligand matters. Do not say the colour seen is the colour absorbed.
@@ -13997,6 +15324,7 @@ T: Absorbance | A measure of how much light of a given wavelength a sample absor
 T: Colorimeter | An instrument that measures the absorbance of a coloured solution to find its concentration
 T: Ligand field splitting | The difference in energy between the two sets of d orbitals in a complex
 T: Dipole moment | A measure of the separation of charge in a molecule; zero when the bond dipoles cancel
+T: Electromagnetic spectrum | The full range of electromagnetic radiation, ordered by wavelength, frequency and energy
 Q: What shape is [Ag(NH₃)₂]⁺? | Linear, with a bond angle of 180°.
 Q: Which ligands usually give tetrahedral complexes? | Larger ligands such as Cl⁻, for example [CuCl₄]²⁻.
 Q: Which isomer of [Pt(NH₃)₂Cl₂] is cisplatin? | The cis isomer, with the two chloride ligands next to each other.
@@ -14006,12 +15334,16 @@ Q: What equation gives the energy gap from the wavelength? | ΔE = hν = hc/λ
 Q: Name three things that change the colour of a complex. | The oxidation state, the co-ordination number and the ligand.
 Q: What graph is needed in colorimetry? | A calibration curve of absorbance against concentration of standard solutions.
 Q: Why is trans-[Pt(NH₃)₂Cl₂] non-polar? | Its two Pt–Cl bond dipoles point in opposite directions and cancel.
+Q: What are the colours of vanadium in oxidation states +5, +4, +3 and +2? | Yellow (VO₂⁺), blue (VO²⁺), green (V³⁺) and violet (V²⁺).
+Q: Put infrared, visible and ultraviolet radiation in order of energy, lowest first. | Infrared, then visible, then ultraviolet: energy rises as wavelength gets shorter.
 SUM: Small ligands give octahedral complexes, larger ligands tetrahedral, platinum(II) square planar, and silver(I) with ammonia gives a linear complex.
 SUM: Cis-trans isomerism occurs in square planar and some octahedral complexes, and cisplatin is the cis isomer of [Pt(NH₃)₂Cl₂].
 SUM: Optical isomerism occurs in octahedral complexes with bidentate ligands, giving non-superimposable mirror images.
 SUM: Colour comes from d electrons absorbing some wavelengths, with ΔE = hν = hc/λ, so oxidation state, co-ordination number and ligand all affect the colour.
 SUM: Spectroscopy measures absorbance of visible light, and a colorimeter uses a calibration curve to find the concentration of a coloured ion.
 SUM: Tetrahedral complexes split their d orbitals two lower and three higher with a smaller gap, and a complex's polarity depends on whether its bond dipoles cancel.
+SUM: Aqueous ions have characteristic colours, and for vanadium and chromium the colour shows the oxidation state.
+SUM: Infrared photons carry less energy than visible ones, and ultraviolet photons carry more, because E = hc/λ.
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.2.5.3 "Shapes of complex ions" and 3.2.5.4 "Formation of coloured ions" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 19.3 "Spectroscopic and Magnetic Properties of Co-ordination Compounds" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-3-spectroscopic-and-magnetic-properties-of-co-ordination-compounds
 
@@ -14405,6 +15737,304 @@ SUM: An oxidising agent is reacted with excess acidified iodide, and the iodine 
 SUM: Hydrogen peroxide reacts 1 : 2 with thiosulfate, iodate(V) 1 : 6 and copper(II) 1 : 1.
 SRC: CCEA, GCE Chemistry specification, section 5.3 "Redox titrations" | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
 SRC: Eduqas, A level Chemistry specification, topic PI1.17 "Redox titrations" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+
+## Iron ions as a homogeneous catalyst
+TIER: AI-checked
+S: The reaction between iodide ions and peroxodisulfate ions is slow because two negative ions repel each other. A little Fe²⁺ or Fe³⁺ speeds it up a great deal. The iron ions are in the same phase as the reactants, so they are a homogeneous catalyst, and they work by changing between their two oxidation states in two fast steps between oppositely charged ions.
+LV: A level · A level only
+O: Describe homogeneous catalysis and explain why the reaction of iodide ions with peroxodisulfate ions is slow without a catalyst
+O: Explain, with equations, how Fe²⁺ or Fe³⁺ ions catalyse the reaction
+O: Use standard electrode potentials to explain why iron ions can catalyse this reaction
+REQ: cambridge-cambridge-a-level-chemistry-9701:26.2.5 @2
+H: Homogeneous catalysis and a slow reaction @1
+HOOK: Mix iodide ions and peroxodisulfate ions and the brown colour of iodine creeps in slowly. Add a single drop of iron(III) solution and the colour floods in. What has one drop of iron done?
+P: A **homogeneous catalyst** is in the same phase as the reactants, usually all dissolved in the same solution. It takes part in the reaction, forming an intermediate, and is re-formed at the end, providing a route with a lower **activation energy**.
+P: Peroxodisulfate ions oxidise iodide ions to iodine:
+- S₂O₈²⁻(aq) + 2I⁻(aq) → 2SO₄²⁻(aq) + I₂(aq)
+P: The reaction is feasible but slow. For it to happen, two **negative ions** must collide, and they **repel** each other, so few collisions have enough energy to succeed. The activation energy is high.
+!: "A homogeneous catalyst is a solid that the reactants touch." That describes a heterogeneous catalyst; a homogeneous catalyst is in the same phase as the reactants, here dissolved ions.
+M1@1: Why is the uncatalysed reaction between S₂O₈²⁻ and I⁻ slow? | Both reactant ions are negative and repel | The reaction is not energetically feasible at all | Iodine forms as a solid that blocks the reaction | Peroxodisulfate ions are too large to move freely | The two anions repel, giving a high activation energy. The reaction is feasible but slow.
+DNEED: An energy profile with two curves from reactants (S₂O₈²⁻ + 2I⁻) to products (2SO₄²⁻ + I₂): a single high hump labelled "uncatalysed, two negative ions repel" and a lower path with two small humps labelled "Fe²⁺/Fe³⁺ catalysed".
+K: A **homogeneous catalyst** is in the same phase as the reactants; the S₂O₈²⁻/I⁻ reaction is slow because two **negative ions repel**, giving a high activation energy.
+H: How iron ions catalyse the reaction @2
+P: Iron can switch between the +2 and +3 oxidation states. With Fe²⁺ added, the reaction goes by two steps, each between oppositely charged ions that attract:
+- S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺
+- 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂
+P: Adding the two steps gives the overall equation, and the Fe²⁺ is re-formed, so it is a catalyst. If Fe³⁺ is added instead, the second step simply happens first and makes the Fe²⁺ for the first step. Either ion works.
+DNEED: A cycle with Fe²⁺ at the top and Fe³⁺ at the bottom. The right-hand arrow, Fe²⁺ → Fe³⁺, is labelled "S₂O₈²⁻ → 2SO₄²⁻"; the left-hand arrow, Fe³⁺ → Fe²⁺, is labelled "2I⁻ → I₂".
+!: "Only Fe²⁺ can be the catalyst, because Fe³⁺ is already oxidised." Fe³⁺ oxidises iodide first, making Fe²⁺, so the cycle can start at either point.
+MS1@2: Which statements about the iron-catalysed reaction are correct? | Each step involves ions of opposite charge ; Either Fe²⁺ or Fe³⁺ can be added | The iron ions are used up overall ; Iron must be added as a solid | Fe²⁺ and Fe³⁺ are positive and attract the negative reactant ions. The iron is regenerated, and it works dissolved in the same solution.
+SA3@2: Write the two equations for the Fe²⁺-catalysed reaction between peroxodisulfate and iodide ions and explain why they are faster. | S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺, then 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂. Each step is between a positive and a negative ion, which attract, so the activation energy is lower than for two repelling negative ions. | S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺ ; 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ ; Oppositely charged ions attract, so lower activation energy
+K: Fe²⁺ is oxidised to Fe³⁺ by **S₂O₈²⁻**, then Fe³⁺ oxidises **I⁻** and is reduced back to Fe²⁺; each step is between oppositely charged ions, and either ion can be added.
+H: Why iron's electrode potential fits @3
+P: A metal ion can catalyse a redox reaction in this way only if its electrode potential lies between those of the two reactions it links. The values are: S₂O₈²⁻/SO₄²⁻ +2.01 V, Fe³⁺/Fe²⁺ +0.77 V, I₂/I⁻ +0.54 V.
+P: Peroxodisulfate (+2.01 V) is a strong enough oxidising agent to oxidise Fe²⁺ (+0.77 V), and Fe³⁺ (+0.77 V) is strong enough to oxidise I⁻ (+0.54 V). Both steps have a positive E⁰cell, so both are feasible.
+X: Use the electrode potentials to show that both catalysed steps are feasible.
+> Step 1, S₂O₈²⁻ oxidises Fe²⁺: E⁰cell = 2.01 − 0.77 = +1.24 V.
+> Step 2, Fe³⁺ oxidises I⁻: E⁰cell = 0.77 − 0.54 = +0.23 V.
+> Both values are positive, so both steps are feasible, and the catalyst is regenerated.
+NUM2@3: Calculate E⁰cell for the step in which Fe³⁺ oxidises iodide ions. (E⁰: Fe³⁺/Fe²⁺ = +0.77 V, I₂/I⁻ = +0.54 V) | 0.23 | 0.01 | V | The reduction is Fe³⁺ → Fe²⁺ and the oxidation is I⁻ → I₂: E⁰cell = 0.77 − 0.54 = +0.23 V.
+!: "Any transition metal ion will catalyse this reaction." The ion's electrode potential must lie between +0.54 V and +2.01 V, so that both steps are feasible.
+M3@3: Why can the Fe³⁺/Fe²⁺ pair catalyse the oxidation of iodide by peroxodisulfate? | Its E⁰ lies between those of S₂O₈²⁻/SO₄²⁻ and I₂/I⁻ | Its E⁰ is more positive than that of S₂O₈²⁻/SO₄²⁻ | Its E⁰ is less positive than that of I₂/I⁻ | Iron ions have no electrode potential | With +0.77 V between +0.54 V and +2.01 V, Fe²⁺ can be oxidised by peroxodisulfate and Fe³⁺ can oxidise iodide.
+DNEED: A vertical E⁰ scale in volts with three marked levels: S₂O₈²⁻/SO₄²⁻ at +2.01 V at the top, Fe³⁺/Fe²⁺ at +0.77 V in the middle and I₂/I⁻ at +0.54 V at the bottom; arrows show Fe²⁺ oxidised by the top pair and Fe³⁺ reducing to oxidise I⁻.
+K: A catalysing ion's **E⁰** must lie between the two half-reactions: Fe³⁺/Fe²⁺ (+0.77 V) lies between I₂/I⁻ (+0.54 V) and S₂O₈²⁻/SO₄²⁻ (+2.01 V), so both steps are **feasible**.
+EXAM3#chemistry-u21-185-e1@1: Explain why the reaction between peroxodisulfate ions and iodide ions has a high activation energy, and state what is meant by a homogeneous catalyst. | 3 | Both reactants are negatively charged ions, so they repel each other and collisions rarely succeed, giving a high activation energy. A homogeneous catalyst is one in the same phase as the reactants. | Both are negative ions ; They repel, so high activation energy ; → Homogeneous catalyst is in the same phase as the reactants | Saying the reaction is endothermic ; Saying the catalyst is a solid ; Saying ions do not collide at all |  | Link the charges to repulsion and then to activation energy, and define homogeneous in terms of phase.
+EXAM3#chemistry-u21-185-e2@2: Give equations for the two steps when Fe³⁺ ions catalyse the reaction S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂, starting with Fe³⁺, and explain why they are faster than the direct reaction. | 3 | First Fe³⁺ oxidises iodide to iodine, forming Fe²⁺: 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂. Then peroxodisulfate oxidises Fe²⁺ back to Fe³⁺: S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺. Each step involves a positive iron ion and a negative ion, which attract, so the activation energy is lower. | Fe³⁺ oxidises iodide to iodine, forming Fe²⁺ ; Peroxodisulfate oxidises Fe²⁺ back to Fe³⁺ ; → Oppositely charged ions attract, so lower activation energy | Writing Fe³⁺ oxidising sulfate ions ; Unbalanced charges ; Saying the iron is used up |  | Starting with Fe³⁺ means it must first be reduced, so it reacts with iodide. Check that each equation balances for charge.
+EXAM4#chemistry-u21-185-e3@3: Use the data to explain why Fe³⁺/Fe²⁺ can catalyse this reaction but a pair with E⁰ = +0.40 V could not. E⁰: S₂O₈²⁻/SO₄²⁻ +2.01 V; Fe³⁺/Fe²⁺ +0.77 V; I₂/I⁻ +0.54 V. | 4 | S₂O₈²⁻ can oxidise Fe²⁺, E⁰cell = +1.24 V, and Fe³⁺ can oxidise I⁻, E⁰cell = +0.23 V, so both steps are feasible and iron is regenerated. A pair at +0.40 V could be oxidised by peroxodisulfate, but its oxidised form could not oxidise iodide, as E⁰cell would be 0.40 − 0.54 = −0.14 V, so the cycle stops. | S₂O₈²⁻ oxidises Fe²⁺, E⁰cell = +1.24 V ; Fe³⁺ oxidises I⁻, E⁰cell = +0.23 V ; For +0.40 V, oxidising I⁻ gives E⁰cell = −0.14 V ; → Not feasible, so the catalyst cannot be regenerated | Subtracting in the wrong order ; Only discussing one step ; Saying the more positive E⁰ always wins |  | A catalyst must be able to do both steps. Show that the second step fails for the +0.40 V pair because its value is below that of I₂/I⁻.
+EV: established | Fe²⁺ and Fe³⁺ ions catalyse the oxidation of iodide by peroxodisulfate in two steps between oppositely charged ions.
+EV: established | Iron can do this because the Fe³⁺/Fe²⁺ electrode potential lies between those of the two reactant pairs.
+T: Homogeneous catalyst | A catalyst in the same phase as the reactants
+T: Peroxodisulfate ion | The S₂O₈²⁻ ion, a strong oxidising agent
+T: Activation energy | The minimum energy colliding particles need to react
+T: Oxidation state | A number showing how many electrons an atom has lost or gained in a compound or ion
+T: Electrode potential | A measure, in volts, of how readily a species is reduced compared with hydrogen
+Q: What is a homogeneous catalyst? | A catalyst in the same phase as the reactants.
+Q: Why is the S₂O₈²⁻ and I⁻ reaction slow? | Both are negative ions, so they repel, giving a high activation energy.
+Q: What are the two steps when Fe²⁺ catalyses the reaction? | S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺, then 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂.
+Q: Why can either Fe²⁺ or Fe³⁺ be used? | The two steps form a cycle, so it can start with either ion.
+Q: What condition must the catalyst's E⁰ meet? | It must lie between the E⁰ values of the two reactant half-reactions.
+SUM: The reaction of peroxodisulfate with iodide is slow because two negative ions repel, giving a high activation energy.
+SUM: Fe²⁺ or Fe³⁺ catalyses it homogeneously in two steps, each between oppositely charged ions, and is regenerated.
+SUM: Iron works because the Fe³⁺/Fe²⁺ electrode potential lies between those of S₂O₈²⁻/SO₄²⁻ and I₂/I⁻.
+SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 26.2 "Homogeneous and heterogeneous catalysts" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
+
+## Back titrations and iodometric titrations
+TIER: AI-checked
+S: Some substances cannot be titrated directly because they are insoluble or react slowly. In a back titration, a known excess of reagent is added and the leftover is titrated, so the amount that reacted is found by subtraction. This finds the purity of Group II oxides and carbonates and the active ingredient in indigestion remedies. Direct titration finds the concentration of aspirin, and iodine–thiosulfate titrations estimate copper in copper(II) salts.
+LV: A level · AS and A level
+O: Explain when a back titration is used, and use back-titration results to find the percentage purity of a Group II oxide or carbonate sample
+O: Use a back titration to find the percentage of active ingredient in an indigestion remedy
+O: Use a titration with sodium hydroxide to find the concentration of aspirin in solution
+O: Describe and calculate an iodometric estimation of copper in copper(II) salts
+REQ: ccea-a-level-chemistry:3.6.16 @1
+REQ: ccea-a-level-chemistry:5.11.3 @2
+REQ: ccea-a-level-chemistry:5.11.8 @3
+REQ: eduqas-a-level-chemistry:topic-pi1.20 @4
+H: The idea of a back titration @1
+HOOK: Magnesium oxide powder does not dissolve in water, and it reacts with acid so slowly that you could never see a sharp end point. How can you still find out how much of it is in a sample?
+P: A **back titration** is used when the substance being analysed is insoluble, reacts slowly, or has no clear end point. The steps are:
+- add a known amount of reagent that is **in excess**, often an acid
+- let the reaction finish, warming if needed
+- titrate the **excess** reagent left over with a standard solution
+- amount that reacted = amount added − amount left over
+P: Group II metal oxides and carbonates are bases that react with hydrochloric acid, for example MgO + 2HCl → MgCl₂ + H₂O and CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. The amount of acid used up tells you how much of the oxide or carbonate the sample held, and so its **purity**.
+D: chem-equivalence-point
+X: 0.400 g of impure magnesium oxide is added to 50.0 cm³ of 0.500 mol dm⁻³ HCl. The excess acid needs 24.0 cm³ of 0.250 mol dm⁻³ NaOH. Calculate the percentage purity of the MgO. (Mᵣ MgO = 40.3)
+> HCl added = 0.0500 × 0.500 = 0.0250 mol.
+> HCl left over = NaOH used = 0.0240 × 0.250 = 0.00600 mol.
+> HCl that reacted = 0.0250 − 0.00600 = 0.0190 mol, so MgO = 0.0190 ÷ 2 = 0.00950 mol.
+> Mass of MgO = 0.00950 × 40.3 = 0.383 g, so purity = 0.383 ÷ 0.400 × 100 = 95.7%.
+!: "The titre gives the amount of the substance being analysed." In a back titration the titre measures the excess left over; you must subtract it from the amount added.
+M1@1: Why is a back titration used to analyse calcium carbonate? | It is insoluble, so cannot be titrated directly | It is a strong acid that reacts too fast | It has no known molar mass to use | It does not react with any acids | Solid calcium carbonate reacts slowly and does not dissolve, so excess acid is added and the leftover acid is titrated.
+K: In a **back titration**, add a known **excess**, titrate what is left, and subtract: reacted = added − left over; this gives the **purity** of Group II oxides and carbonates.
+H: Active ingredient in an indigestion remedy @2
+P: **Indigestion remedies** (antacids) contain bases such as calcium carbonate or magnesium hydroxide that neutralise excess stomach acid. The tablet also contains fillers and flavourings, so the **active ingredient** is only part of its mass. Crush the tablet, add excess standard hydrochloric acid, make the mixture up to a known volume in a volumetric flask, and titrate portions with standard sodium hydroxide.
+X: A 1.20 g antacid tablet containing calcium carbonate reacts with 50.0 cm³ of 1.00 mol dm⁻³ HCl. The mixture is made up to 250 cm³, and 25.0 cm³ portions need 30.0 cm³ of 0.100 mol dm⁻³ NaOH. Calculate the percentage of CaCO₃ in the tablet. (Mᵣ CaCO₃ = 100.1)
+> HCl added = 0.0500 × 1.00 = 0.0500 mol.
+> NaOH in titre = 0.0300 × 0.100 = 0.00300 mol, so excess HCl in 25.0 cm³ = 0.00300 mol, and in 250 cm³ = 0.0300 mol.
+> HCl reacted = 0.0500 − 0.0300 = 0.0200 mol, so CaCO₃ = 0.0100 mol = 1.00 g.
+> Percentage = 1.00 ÷ 1.20 × 100 = 83.4%.
+NUM2@2: A 0.800 g antacid tablet uses up 0.0120 mol of HCl in a back titration. The active ingredient is CaCO₃ (Mᵣ 100.1). Calculate its percentage by mass in the tablet. | 75.1 | 0.3 | % | CaCO₃ + 2HCl, so CaCO₃ = 0.00600 mol = 0.601 g, and 0.601 ÷ 0.800 × 100 = 75.1%.
+!: "The excess acid in the titrated portion is all the excess." If the mixture was made up to 250 cm³ and 25.0 cm³ titrated, multiply by 10 to get the total excess.
+M2@2: In a back titration of an antacid, which amount is found by subtraction? | The moles of acid that reacted with the tablet | The moles of acid first added | The moles of sodium hydroxide in the titre | The volume of the volumetric flask | The acid added is known and the titre gives the leftover acid; the difference is what the active ingredient neutralised.
+DNEED: A flow chart of a back titration: crushed antacid tablet + known excess of HCl → make up to 250 cm³ in a volumetric flask → pipette 25.0 cm³ → titrate with NaOH from a burette; a note reads: reacted = added − left over.
+K: Crush the **indigestion remedy**, add excess acid, make up to volume and titrate portions; scale the titre up to the whole flask, then subtract to find the **active ingredient**.
+H: Concentration of aspirin @3
+P: **Aspirin** (2-ethanoyloxybenzoic acid, Mᵣ 180) is a weak monoprotic acid, so it can be titrated directly with standard sodium hydroxide, using phenolphthalein because the end point is above pH 7. Aspirin dissolves poorly in water, so it is often dissolved in ethanol first, and the titration is done cold so that the ester group is not hydrolysed.
+X: 25.0 cm³ of an aspirin solution needs 14.2 cm³ of 0.0500 mol dm⁻³ NaOH. Calculate the concentration of aspirin in mol dm⁻³ and in g dm⁻³.
+> NaOH = 0.0142 × 0.0500 = 0.000710 mol, and aspirin reacts 1 : 1, so aspirin = 7.10 × 10⁻⁴ mol.
+> Concentration = 7.10 × 10⁻⁴ ÷ 0.0250 = 0.0284 mol dm⁻³.
+> In g dm⁻³: 0.0284 × 180 = 5.11 g dm⁻³.
+P: Aspirin can also be found by back titration: warming it with excess NaOH hydrolyses the ester as well as neutralising the acid, so each mole uses 2 moles of NaOH, and the leftover NaOH is titrated with standard acid.
+!: "Methyl orange is fine for aspirin and sodium hydroxide." A weak acid against a strong base gives an end point above pH 7, which phenolphthalein shows; methyl orange changes too early.
+MS1@3: Which statements about titrating aspirin with sodium hydroxide are correct? | Phenolphthalein is a suitable indicator ; Aspirin reacts 1 : 1 with NaOH in a cold titration | Methyl orange gives the best end point ; Aspirin is a strong diprotic acid | Aspirin is a weak monoprotic acid, so the end point is above pH 7. Only on warming with excess alkali does the ester also react.
+K: **Aspirin** is a weak monoprotic acid titrated cold with NaOH using **phenolphthalein** (1 : 1); warming with excess NaOH also hydrolyses the ester, so back titration uses 2 mol NaOH per mole.
+H: Estimating copper by iodometric titration @4
+P: Copper(II) ions oxidise iodide ions to iodine, and the iodine is then titrated with standard **sodium thiosulfate**:
+- 2Cu²⁺ + 4I⁻ → 2CuI + I₂
+- I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
+P: So 2Cu²⁺ ≡ I₂ ≡ 2S₂O₃²⁻: **one mole of thiosulfate for each mole of copper**. Dissolve a weighed copper(II) salt and add excess potassium iodide; a white CuI precipitate forms in a brown iodine solution. Titrate with thiosulfate until the colour fades to pale straw, then add **starch**, which gives a blue-black colour, and continue until the blue-black just disappears.
+X: 6.00 g of a copper(II) salt is dissolved and made up to 250 cm³. 25.0 cm³ portions, with excess KI, need 23.6 cm³ of 0.100 mol dm⁻³ Na₂S₂O₃. Calculate the percentage of copper in the salt. (Aᵣ Cu = 63.5)
+> Thiosulfate = 0.0236 × 0.100 = 0.00236 mol, so Cu²⁺ in 25.0 cm³ = 2.36 × 10⁻³ mol.
+> In 250 cm³: 2.36 × 10⁻² mol.
+> Mass of Cu = 0.0236 × 63.5 = 1.50 g.
+> Percentage = 1.50 ÷ 6.00 × 100 = 25.0%.
+!: "Starch should be added at the start of the titration." With a lot of iodine present, starch forms a complex that releases iodine slowly and blurs the end point, so it is added near the end.
+M2@4: In the estimation of copper, how many moles of thiosulfate react for each mole of Cu²⁺ ions? | 1 | 2 | 0.5 | 4 | 2 Cu²⁺ make one I₂, and one I₂ reacts with 2 S₂O₃²⁻, so the ratio of Cu²⁺ to thiosulfate is 1 : 1.
+SA2@4: Describe the colour changes during the iodometric titration of copper and say when starch is added. | Brown iodine fades to pale straw as thiosulfate is added; starch is added then, giving blue-black, which disappears at the end point, leaving the white precipitate of CuI. | Brown fades to pale straw, then starch added ; Blue-black disappears at end point
+DNEED: Four conical flasks in a row showing the colours: blue Cu²⁺ solution; brown with a white precipitate after adding KI; pale straw near the end point; blue-black after adding starch, then off-white with the precipitate at the end point.
+K: **Cu²⁺** oxidises I⁻ to I₂, which is titrated with **thiosulfate** using **starch** near the end; Cu²⁺ : S₂O₃²⁻ = 1 : 1.
+EXAM4#chemistry-u21-187-e1@1: 0.500 g of impure calcium carbonate reacts with 50.0 cm³ of 0.200 mol dm⁻³ HCl. The excess acid needs 22.0 cm³ of 0.100 mol dm⁻³ NaOH. Calculate the percentage purity of the calcium carbonate. (Mᵣ CaCO₃ = 100.1) | 4 | HCl added = 0.0100 mol. Excess HCl = 0.00220 mol. HCl reacted = 0.00780 mol, so CaCO₃ = 0.00390 mol = 0.390 g. Purity = 0.390 ÷ 0.500 × 100 = 78.1%. | HCl added 0.0100 mol and excess 0.00220 mol ; HCl reacted = 0.00780 mol ; CaCO₃ = 0.00390 mol = 0.390 g ; → 78.1% | Using the titre as the HCl that reacted ; Forgetting the 1 : 2 ratio ; Dividing by the wrong mass |  | Set out the back titration in order: added, left over, reacted, then use the equation ratio.
+EXAM3#chemistry-u21-187-e2@3: Calculate the concentration of aspirin, in g dm⁻³, in a solution of which 25.0 cm³ needs 18.5 cm³ of 0.0400 mol dm⁻³ NaOH in a cold titration. (Mᵣ aspirin = 180) | 3 | NaOH = 0.0185 × 0.0400 = 7.40 × 10⁻⁴ mol, which equals the aspirin. Concentration = 7.40 × 10⁻⁴ ÷ 0.0250 = 0.0296 mol dm⁻³, and 0.0296 × 180 = 5.33 g dm⁻³. | Moles aspirin = 7.40 × 10⁻⁴ ; 0.0296 mol dm⁻³ ; → 5.33 g dm⁻³ | Using a 1 : 2 ratio in a cold titration ; Not converting cm³ to dm³ ; Leaving the answer in mol dm⁻³ |  | In a cold titration only the acid group reacts, so the ratio is 1 : 1. Convert to g dm⁻³ at the end.
+EXAM4#chemistry-u21-187-e3@4: Describe how the percentage of copper in a copper(II) salt is found by titration, including equations. | 4 | Dissolve a weighed sample and add excess potassium iodide: 2Cu²⁺ + 4I⁻ → 2CuI + I₂. Titrate the iodine with standard sodium thiosulfate: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻. Add starch near the end point, when the colour is pale straw; the end point is when the blue-black colour disappears. Moles of Cu = moles of thiosulfate. | 2Cu²⁺ + 4I⁻ → 2CuI + I₂ ; I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻ ; Starch added near end, blue-black to colourless ; → Cu²⁺ : S₂O₃²⁻ = 1 : 1, used to find % copper | Adding starch at the start ; Writing CuI₂ as the product ; Using a 1 : 2 ratio for Cu to thiosulfate |  | Give both equations, the indicator and when it is added, and the mole ratio that links the titre to the copper.
+EV: established | Back titrations find the amount of an insoluble or slow-reacting base, such as a Group II carbonate or an antacid, by titrating a known excess of acid.
+EV: established | Aspirin is titrated with sodium hydroxide, and copper in copper(II) salts is estimated by liberating iodine and titrating it with thiosulfate.
+T: Back titration | Adding a known excess of reagent and titrating the amount left over
+T: Excess | More reagent than is needed to react completely
+T: Active ingredient | The substance in a medicine that has the effect
+T: Indigestion remedy | A medicine containing a base that neutralises excess stomach acid
+T: Iodometric titration | A titration of iodine, released by an oxidising agent, with sodium thiosulfate
+T: Starch indicator | An indicator that forms a blue-black colour with iodine
+Q: When is a back titration used? | When the substance is insoluble, reacts slowly or gives no clear end point.
+Q: How is the amount that reacted found in a back titration? | Amount added minus the amount left over found by titration.
+Q: How is the active ingredient in an antacid measured? | Excess acid is added and the leftover acid is titrated with sodium hydroxide.
+Q: Which indicator is used for aspirin and sodium hydroxide? | Phenolphthalein, because aspirin is a weak acid.
+Q: What is the Cu²⁺ to thiosulfate ratio in the copper titration? | 1 : 1.
+Q: When is starch added in an iodine–thiosulfate titration? | Near the end point, when the solution is pale straw.
+SUM: A back titration adds a known excess of reagent, titrates what is left, and subtracts to find the amount that reacted.
+SUM: Back titration gives the purity of Group II oxides and carbonates and the active ingredient in indigestion remedies.
+SUM: Aspirin is titrated cold with sodium hydroxide using phenolphthalein, reacting 1 : 1.
+SUM: Copper(II) ions release iodine from iodide, and titrating the iodine with thiosulfate gives the copper content, with Cu²⁺ : S₂O₃²⁻ = 1 : 1.
+SRC: CCEA, GCE Chemistry specification, sections 3.6 and 5.11 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: Eduqas, A Level Chemistry specification, specified practical work PI1.20 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: OpenStax, Chemistry 2e, section 4.5 "Quantitative Chemical Analysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis
+
+## Ligand exchange in copper and cobalt complexes
+TIER: AI-checked
+S: The ligands around a transition metal ion can be swapped for others, and because colour depends on the ligands, each swap brings a change of colour. This lesson follows aqueous copper(II) ions as they react with ammonia and with concentrated hydrochloric acid, and aqueous cobalt(II) ions with chloride ions. It then compares ammonia, ethylene diamine and phenylamine as ligands, using how available each nitrogen lone pair is.
+LV: A level · AS and A level
+O: Describe the ligand exchange reactions of [Cu(H₂O)₆]²⁺ with ammonia, through Cu(OH)₂(H₂O)₄, and with chloride ions, giving the colour changes
+O: Describe the ligand exchange of [Co(H₂O)₆]²⁺ with chloride ions and explain the change in shape and coordination number
+O: Use ammonia, ethylene diamine and phenylamine to explain how the availability of a lone pair affects ligand replacement
+REQ: pearson-a-level-chemistry-9ch0:topic-15b.7 @1,2
+REQ: ccea-a-level-chemistry:3.6.18 @3
+H: Copper(II) with ammonia and with chloride ions @1
+HOOK: Add ammonia solution drop by drop to pale blue copper(II) sulfate solution. A cloudy blue solid appears, and then, as more ammonia goes in, it vanishes into a deep royal-blue solution. Before you read on, think: why does the same reagent first make a solid and then dissolve it?
+P: In **ligand exchange** (or ligand substitution) one ligand around a metal ion is replaced by another. Because the colour of a complex depends on its ligands, the colour usually changes too. Aqueous copper(II) ions exist as the pale blue octahedral complex [Cu(H₂O)₆]²⁺.
+P: **With ammonia.** A little ammonia acts as a base, not a ligand: it removes hydrogen ions from two water ligands, giving a pale blue precipitate of the neutral complex Cu(OH)₂(H₂O)₄: [Cu(H₂O)₆]²⁺ + 2NH₃ → Cu(OH)₂(H₂O)₄(s) + 2NH₄⁺. In excess ammonia, four ammonia ligands replace the hydroxide and two water ligands, giving the deep blue solution of [Cu(NH₃)₄(H₂O)₂]²⁺: Cu(OH)₂(H₂O)₄ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 2OH⁻ + 2H₂O. The overall change is [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O. NH₃ and H₂O are similar in size and both uncharged, so the coordination number stays 6 and the complex stays octahedral.
+P: **With chloride ions.** Adding concentrated hydrochloric acid gives a yellow tetrahedral complex: [Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O. Part way through, the mixture of blue and yellow complexes looks green. Chloride ions are larger than water molecules, so only four fit around the copper ion and the coordination number falls from 6 to 4. The reaction is an equilibrium, so adding water turns the solution blue again.
+D: chem-complex-ions
+X: Explain why the coordination number changes when [Cu(H₂O)₆]²⁺ reacts with chloride ions but not when it reacts with excess ammonia.
+> Ammonia and water are both small, uncharged ligands, so six can still fit around Cu²⁺: [Cu(NH₃)₄(H₂O)₂]²⁺ is octahedral with coordination number 6.
+> Chloride ions are much larger than water molecules, and they repel each other because they are charged.
+> Only four fit round the ion, so [CuCl₄]²⁻ is tetrahedral with coordination number 4.
+!: "The pale blue precipitate in the ammonia test is formed by ammonia acting as a ligand." At first ammonia acts as a base, taking H⁺ from water ligands to give Cu(OH)₂(H₂O)₄. Only in excess does it act as a ligand and replace the other ligands.
+M1@1: What is seen when excess ammonia solution is added to aqueous copper(II) ions? | A pale blue precipitate that dissolves to give a deep blue solution | A pale blue precipitate that stays even when excess ammonia is added | A yellow solution forms at once, with no precipitate at any stage | A green precipitate forms that slowly turns brown on standing in air | Cu(OH)₂(H₂O)₄ precipitates first and then dissolves in excess ammonia as deep blue [Cu(NH₃)₄(H₂O)₂]²⁺.
+SA2@1: Write the equation for the formation of [CuCl₄]²⁻ from [Cu(H₂O)₆]²⁺ and give the colour change. | [Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O; pale blue to yellow (green when both are present). | Correct balanced equation ; Blue to yellow (via green)
+K: With a little ammonia, [Cu(H₂O)₆]²⁺ gives pale blue **Cu(OH)₂(H₂O)₄**; excess ammonia gives deep blue **[Cu(NH₃)₄(H₂O)₂]²⁺** (still octahedral); concentrated HCl gives yellow tetrahedral **[CuCl₄]²⁻**.
+H: Cobalt(II) with chloride ions @2
+P: Aqueous cobalt(II) ions form the pink octahedral complex [Co(H₂O)₆]²⁺. With concentrated hydrochloric acid, chloride ions replace the six water ligands to give the blue tetrahedral complex [CoCl₄]²⁻: [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O. As with copper, the larger chloride ligands lower the coordination number from 6 to 4.
+P: Because the reaction is an equilibrium, its position can be shifted:
+- Adding more concentrated HCl moves it to the right, so the solution turns **blue**
+- Adding water moves it to the left, so the solution turns **pink**
+- The forward reaction is endothermic, so warming the solution turns it blue and cooling turns it pink
+DNEED: An equilibrium diagram: on the left a pink octahedral [Co(H₂O)₆]²⁺ ion with six H₂O ligands; on the right a blue tetrahedral [CoCl₄]²⁻ ion with four Cl⁻ ligands; between them a pair of equilibrium arrows labelled "+ 4Cl⁻ (conc. HCl) or warm" pointing right and "+ water or cool" pointing left, with "coordination number 6" and "coordination number 4" under each ion.
+P: Paper soaked in cobalt chloride is blue when dry and turns pink with water, which is the basis of the test for water.
+X: A pink solution of cobalt(II) chloride is split into three tubes. Predict the colour after (a) adding concentrated hydrochloric acid, (b) adding water and (c) warming.
+> (a) Extra Cl⁻ shifts the equilibrium to the right, so the tube turns blue as [CoCl₄]²⁻ forms.
+> (b) Extra water shifts it to the left, so the tube stays pink, [Co(H₂O)₆]²⁺.
+> (c) The forward reaction is endothermic, so warming shifts it to the right and the tube turns blue.
+!: "Cobalt(II) changes oxidation state when it turns from pink to blue." The oxidation state stays +2. The colour change comes from new ligands and a new shape and coordination number.
+M2@2: What are the shape and coordination number of [CoCl₄]²⁻? | Tetrahedral, 4 | Octahedral, 6 | Square planar, 4 | Linear, 2 | Four large chloride ligands surround the cobalt ion in a tetrahedral arrangement. The hexaaqua ion it forms from is octahedral, with coordination number 6.
+SA2@2: Give the equation and colour change when concentrated hydrochloric acid is added to aqueous cobalt(II) ions. | [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O; pink to blue. | Correct balanced equation ; Pink to blue
+K: Chloride ions turn pink octahedral **[Co(H₂O)₆]²⁺** into blue tetrahedral **[CoCl₄]²⁻**; the reaction is an equilibrium, so water or cooling turns it pink again.
+H: Amines as ligands: lone pair availability @3
+HOOK: Ammonia, ethylene diamine and phenylamine all have a nitrogen atom with a lone pair, yet they are very different at replacing water around a copper ion. Before you read on, think: what could make one nitrogen lone pair more ready to bond than another?
+P: A ligand forms a **coordinate bond** by donating a lone pair to the metal ion, so a ligand whose lone pair is more available is better at replacing water. The same idea explains base strength: the more available the lone pair, the stronger the base and the better the ligand.
+- **Aqueous ammonia**: its lone pair is fully available, so in excess it replaces water around Cu²⁺ to give deep blue [Cu(NH₃)₄(H₂O)₂]²⁺
+- **Ethylene diamine** (ethane-1,2-diamine, H₂NCH₂CH₂NH₂, "en"): each nitrogen has an available lone pair, and the alkyl groups push electron density onto the nitrogens. It is bidentate, so it replaces two ligands at once: [Cu(H₂O)₆]²⁺ + 2en → [Cu(en)₂(H₂O)₂]²⁺ + 4H₂O. It also replaces ammonia: [Cu(NH₃)₄(H₂O)₂]²⁺ + 2en → [Cu(en)₂(H₂O)₂]²⁺ + 4NH₃
+- **Phenylamine**, C₆H₅NH₂: the nitrogen lone pair is partly delocalised into the benzene ring, so it is less available. Phenylamine is a much weaker base than ammonia and replaces water around metal ions far less readily
+P: The replacement of ammonia by ethylene diamine goes almost to completion. Three particles become five, so the entropy increases, and the number of bonds broken and made is about the same, so the enthalpy change is small. This is the **chelate effect**.
+D: chem-ligands-denticity
+X: Rank ammonia, ethylene diamine and phenylamine in order of how readily they replace water ligands around Cu²⁺, and explain the order.
+> Ethylene diamine is the most effective: its lone pairs are fully available, and as a bidentate ligand it replaces two water molecules each, increasing the entropy.
+> Ammonia comes next: its lone pair is fully available but it is monodentate.
+> Phenylamine is least effective, because its nitrogen lone pair is delocalised into the benzene ring and is less available to donate.
+!: "Every amine is a better ligand than ammonia." Delocalisation into a benzene ring makes the lone pair on phenylamine less available, so it is a poorer ligand than ammonia.
+MS1@3: Which statements explain why ethylene diamine replaces ammonia in [Cu(NH₃)₄(H₂O)₂]²⁺? | It is bidentate, so each molecule replaces two ammonia ligands ; The number of particles increases, so entropy increases | Its lone pairs are delocalised into a benzene ring ; It forms ionic bonds instead of coordinate bonds | Two en molecules release four ammonia molecules, so the entropy rises: the chelate effect. Ethylene diamine has no benzene ring, and it bonds through coordinate bonds like other ligands.
+M1@3: Why is phenylamine a poorer ligand than ammonia? | Its nitrogen lone pair is delocalised into the benzene ring | Its nitrogen atom has no lone pair left to donate to a metal ion | It is bidentate, so it needs two free sites on the metal ion | It carries a negative charge that is repelled by water ligands | Overlap with the ring's delocalised electrons makes the lone pair less available to form a coordinate bond. Phenylamine still has a lone pair, is monodentate and is uncharged.
+SA2@3: Write the equation for ethylene diamine replacing the ammonia ligands in [Cu(NH₃)₄(H₂O)₂]²⁺ and explain why the reaction is favoured. | [Cu(NH₃)₄(H₂O)₂]²⁺ + 2en → [Cu(en)₂(H₂O)₂]²⁺ + 4NH₃; three particles become five, so entropy increases while the enthalpy change is small. | Correct balanced equation ; More particles, so entropy increases (chelate effect)
+K: A ligand works by donating a **lone pair**; ethylene diamine (bidentate, the **chelate effect**) replaces ammonia, ammonia replaces water, and **phenylamine** is a poor ligand because its lone pair is delocalised into the ring.
+EXAM4#chemistry-u21-197-e1@1: Describe what is seen when aqueous ammonia is added dropwise, and then in excess, to a solution of copper(II) sulfate, and give equations for both stages. | 4 | A pale blue precipitate forms: [Cu(H₂O)₆]²⁺ + 2NH₃ → Cu(OH)₂(H₂O)₄ + 2NH₄⁺. In excess ammonia the precipitate dissolves to give a deep blue solution: Cu(OH)₂(H₂O)₄ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 2OH⁻ + 2H₂O. | Pale blue precipitate ; [Cu(H₂O)₆]²⁺ + 2NH₃ → Cu(OH)₂(H₂O)₄ + 2NH₄⁺ ; Dissolves to a deep blue solution in excess ; Cu(OH)₂(H₂O)₄ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 2OH⁻ + 2H₂O | Writing [Cu(NH₃)₆]²⁺ as the product ; Missing the precipitate stage ; Colours for the two stages swapped |  | Two observations and two equations: one mark each. Keep the two stages separate.
+EXAM3#chemistry-u21-197-e2@2: Explain why the colour, shape and coordination number change when concentrated hydrochloric acid is added to aqueous cobalt(II) ions. | 3 | Chloride ions replace the water ligands, as shown by the correct equation [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O. Chloride ions are larger than water molecules, so only four fit and the complex changes from octahedral (6) to tetrahedral (4). The new ligands and shape change the d-orbital energy gap, so the colour changes from pink to blue. | Correct equation ; Cl⁻ larger, so coordination number 6 to 4, octahedral to tetrahedral ; → Different ligands and shape change ΔE, so pink to blue | Saying the oxidation state changes ; Giving [CoCl₆]⁴⁻ ; Not linking the colour to the change of ligand |  | Link each change to a cause: size of the ligand for the shape, the new energy gap for the colour.
+EXAM3#chemistry-u21-197-e3@3: Explain, in terms of lone pairs, why phenylamine is a weaker ligand than ammonia but ethylene diamine replaces ammonia ligands around a copper(II) ion. | 3 | In phenylamine the nitrogen lone pair overlaps with the delocalised ring electrons, so it is less available to form a coordinate bond. Ethylene diamine has two available lone pairs and is bidentate. When two en molecules replace four ammonia molecules the number of particles rises, so entropy increases and the substitution is favoured. | Phenylamine lone pair delocalised into the ring, so less available ; Ethylene diamine has two available lone pairs (bidentate) ; → More particles formed, entropy increases (chelate effect) | Saying phenylamine has no lone pair ; Explaining the chelate effect by stronger bonds alone ; Not comparing with ammonia |  | Answer both parts. One uses lone pair availability; the other needs the entropy argument for the final mark.
+EV: established | Aqueous copper(II) forms Cu(OH)₂(H₂O)₄ with a little ammonia and [Cu(NH₃)₄(H₂O)₂]²⁺ in excess, and [CuCl₄]²⁻ with concentrated hydrochloric acid.
+EV: established | Aqueous cobalt(II) forms blue tetrahedral [CoCl₄]²⁻ with concentrated hydrochloric acid in a reversible reaction.
+EV: established | Bidentate ethane-1,2-diamine replaces monodentate ligands because of the chelate effect, and phenylamine is a weak base because its lone pair is delocalised.
+T: Ligand exchange | A reaction in which one ligand in a complex is replaced by another
+T: Ligand | A molecule or ion that donates a lone pair to a metal ion to form a coordinate bond
+T: Coordinate bond | A covalent bond in which both electrons come from the same atom
+T: Coordination number | The number of coordinate bonds from ligands to the central metal ion
+T: Bidentate | A ligand that forms two coordinate bonds to a metal ion
+T: Chelate effect | The tendency of multidentate ligands to replace monodentate ligands, driven by an increase in entropy
+T: Phenylamine | C₆H₅NH₂, an aromatic amine whose nitrogen lone pair is partly delocalised into the benzene ring
+Q: What forms when a little ammonia is added to [Cu(H₂O)₆]²⁺? | A pale blue precipitate of Cu(OH)₂(H₂O)₄.
+Q: What forms with excess ammonia? | Deep blue [Cu(NH₃)₄(H₂O)₂]²⁺.
+Q: What forms when concentrated HCl is added to [Cu(H₂O)₆]²⁺? | Yellow tetrahedral [CuCl₄]²⁻ (green when mixed with the blue complex).
+Q: What colour change occurs when [Co(H₂O)₆]²⁺ forms [CoCl₄]²⁻? | Pink to blue.
+Q: Why does the coordination number fall from 6 to 4 with chloride ligands? | Chloride ions are larger than water molecules, so only four fit round the metal ion.
+Q: Why is phenylamine a poor ligand? | Its nitrogen lone pair is delocalised into the benzene ring, so it is less available.
+SUM: In ligand exchange one ligand replaces another, and the colour usually changes.
+SUM: [Cu(H₂O)₆]²⁺ gives pale blue Cu(OH)₂(H₂O)₄ with a little ammonia and deep blue [Cu(NH₃)₄(H₂O)₂]²⁺ in excess.
+SUM: Concentrated HCl turns [Cu(H₂O)₆]²⁺ into yellow [CuCl₄]²⁻ and pink [Co(H₂O)₆]²⁺ into blue [CoCl₄]²⁻; larger chloride ligands lower the coordination number to 4.
+SUM: More available lone pairs make better ligands: ethylene diamine replaces ammonia (chelate effect), and phenylamine is a poor ligand.
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 15B, point 7 | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+SRC: CCEA, GCE Chemistry specification, section 3.6 "Amines", point 3.6.18 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+
+## EDTA, calcium ions and blood clotting
+TIER: AI-checked
+S: When blood is taken for a test, it must not clot in the tube, or the cells cannot be counted. Many collection tubes contain a small amount of EDTA, a ligand that grips calcium ions so tightly that the clotting process cannot use them. This lesson uses ideas about complex ions, multidentate ligands and entropy to explain why EDTA binds metal ions so strongly and how that stops blood from clotting.
+LV: A level · AS and A level
+O: Describe EDTA⁴⁻ as a hexadentate ligand and explain the stability of its complexes using entropy
+O: Explain how EDTA sequesters calcium ions and why this prevents blood from clotting
+REQ: ccea-a-level-chemistry:5.11.12 @1,2
+H: EDTA, a six-armed ligand @1
+HOOK: A crab grips with its two claws far more tightly than with one. Before you read on, think: why might a ligand that attaches to a metal ion at six points hold on more firmly than six separate water molecules?
+P: A level only: Water and ammonia are **monodentate** ligands: each forms one coordinate bond to a metal ion. **EDTA⁴⁻** (the ion from ethylenediaminetetraacetic acid) is **hexadentate**. It has six atoms with lone pairs that can bond to the same metal ion: two nitrogen atoms and four oxygen atoms from its carboxylate groups. It wraps around the ion, giving an octahedral complex with coordination number 6.
+D: chem-complex-shapes
+P: EDTA⁴⁻ replaces the water ligands around a metal ion such as Ca²⁺: [Ca(H₂O)₆]²⁺ + EDTA⁴⁻ → [Ca(EDTA)]²⁻ + 6H₂O. Six Ca–O bonds are broken and six similar bonds are made, so ΔH is close to zero. But two particles on the left become seven on the right, so the entropy change, ΔS, is large and positive. ΔG = ΔH − TΔS is therefore negative, and the reaction goes almost to completion. This extra stability of complexes with multidentate ligands is the **chelate effect**.
+X: Show that the reaction [Ca(H₂O)₆]²⁺ + EDTA⁴⁻ → [Ca(EDTA)]²⁻ + 6H₂O is balanced for charge.
+> Left side: (+2) + (−4) = −2.
+> Right side: the complex is [Ca(EDTA)]²⁻, which is −2, and water is neutral.
+> Both sides are −2, so the equation is balanced for charge.
+!: "EDTA complexes are stable because EDTA forms much stronger bonds than water." The bonds are similar in strength, so ΔH is small. The driving force is the increase in the number of particles, which makes ΔS positive.
+M1@1: Why is the reaction of [Ca(H₂O)₆]²⁺ with EDTA⁴⁻ feasible? | Particles rise from 2 to 7, so ΔS is positive | EDTA forms bonds far stronger than water's coordinate bonds | The reaction is strongly endothermic, so ΔH is positive | Calcium ions change their oxidation state in the complex | The bonds broken and made are similar, so ΔH is near zero. The large rise in the number of particles makes ΔS positive, and −TΔS makes ΔG negative.
+MS1@1: Which statements about EDTA⁴⁻ are correct? | It is a hexadentate ligand ; It bonds through two nitrogen and four oxygen atoms ; It forms an octahedral complex with Ca²⁺ | It is a monodentate ligand ; It bonds only through nitrogen atoms ; It forms a 4+ complex with Ca²⁺ | One EDTA⁴⁻ gives six lone pairs to one metal ion, so the coordination number is 6 and the shape octahedral. Ca²⁺ with EDTA⁴⁻ gives a 2− complex.
+K: **EDTA⁴⁻** is a **hexadentate** ligand that forms very stable complexes because replacing six water ligands raises the number of particles, so ΔS is positive: the **chelate effect**.
+H: Sequestering calcium to stop clotting @2
+HOOK: Leeches, some snake venoms and a blood test tube all have the same goal: to stop blood from setting. Before you read on, think: if a reaction needs a particular ion, what is the simplest way to stop it?
+P: A level only: Blood **clotting** is a chain of enzyme-controlled reactions. Free calcium ions, Ca²⁺, are needed at several steps, including the conversion of prothrombin into the enzyme thrombin. Thrombin then turns soluble fibrinogen into insoluble fibrin threads, which trap blood cells and form the clot.
+P: To **sequester** an ion is to bind it in a stable complex so it can no longer take part in its usual reactions. EDTA reacts with Ca²⁺ in a 1:1 ratio. Because the complex is so stable, almost no free Ca²⁺ ions remain in the blood sample, the calcium-dependent steps stop, no fibrin forms and the blood stays liquid.
+- **Blood collection tubes**: tubes for counting blood cells contain a salt of EDTA, so the sample stays liquid until it is tested.
+- **Other uses**: EDTA also sequesters metal ions in foods and shampoos, and a calcium salt of EDTA is used to remove toxic lead ions from the body.
+X: Blood contains about 2.5 × 10⁻³ mol dm⁻³ of Ca²⁺. Calculate the minimum amount of EDTA needed to sequester the calcium in a 4.0 cm³ sample.
+> Volume = 4.0 ÷ 1000 = 0.0040 dm³.
+> Amount of Ca²⁺ = 2.5 × 10⁻³ × 4.0 × 10⁻³ = 1.0 × 10⁻⁵ mol.
+> EDTA reacts 1:1 with Ca²⁺, so at least 1.0 × 10⁻⁵ mol of EDTA is needed.
+!: "EDTA removes calcium by making it precipitate out of the blood." The [Ca(EDTA)]²⁻ complex stays dissolved. The calcium is still in the tube, but it is held so tightly that it cannot act in the clotting reactions.
+DNEED: The structure of EDTA⁴⁻ with its two nitrogen atoms and four carboxylate oxygen atoms highlighted as the six lone pair donors, then wrapped octahedrally around a Ca²⁺ ion
+DNEED: A simplified clotting flow chart: prothrombin to thrombin (needs Ca²⁺), fibrinogen to fibrin, fibrin mesh forming a clot, with EDTA shown removing Ca²⁺ and blocking the first step
+M2@2: How does EDTA stop a blood sample from clotting? | It holds Ca²⁺ ions in a stable complex | It breaks down fibrin threads as soon as they form | It destroys the red blood cells in the sample | It precipitates calcium as an insoluble salt | Clotting needs free Ca²⁺ ions. EDTA sequesters them as soluble [Ca(EDTA)]²⁻, so the calcium-dependent steps cannot happen.
+NUM2@2: A tube holds 3.0 cm³ of blood with 2.4 × 10⁻³ mol dm⁻³ Ca²⁺. Calculate the minimum amount of EDTA, in mol, needed to sequester the calcium. | 7.2e-6 | 0.1e-6 | mol | Volume = 3.0 ÷ 1000 = 0.0030 dm³. Amount of Ca²⁺ = 0.0024 × 0.0030 = 0.0000072 mol, which is 7.2 × 10⁻⁶ mol. EDTA reacts 1:1, so 7.2 × 10⁻⁶ mol of EDTA is needed.
+SA2@2: Explain what is meant by sequestering a metal ion. | The metal ion is bound in a stable complex, often by a multidentate ligand, so it is no longer free to take part in its usual reactions. | The ion is bound in a stable complex ; So it can no longer take part in its usual reactions
+K: EDTA **sequesters** Ca²⁺ ions 1:1 in a stable, soluble complex, so the calcium-dependent steps of **clotting** cannot happen and the blood stays liquid.
+EXAM3#chemistry-u21-208-e4@1: Explain why EDTA⁴⁻ readily replaces the water ligands in [Ca(H₂O)₆]²⁺. | 3 | In the reaction [Ca(H₂O)₆]²⁺ + EDTA⁴⁻ → [Ca(EDTA)]²⁻ + 6H₂O, the number of particles increases (2 to 7), so the entropy change is positive. The bonds broken and made are similar, so the enthalpy change is close to zero. As a result ΔG = ΔH − TΔS is negative and the reaction is feasible. | Number of particles increases (2 to 7) ; ΔS is positive and ΔH is approximately zero (similar bonds broken and made) ; → ΔG is negative, so the reaction is feasible | Saying EDTA forms much stronger bonds than water ; Saying the reaction is feasible because it is exothermic ; Not counting the particles |  | Count the particles on each side, then link the entropy change to ΔG. Mention that ΔH is small so that entropy is shown to be the driving force.
+EXAM3#chemistry-u21-208-e5@2: Explain how EDTA is able to keep a blood sample from clotting. | 3 | Calcium ions are needed for blood clotting, for example to convert prothrombin into thrombin. EDTA sequesters the Ca²⁺ ions by forming a very stable complex, [Ca(EDTA)]²⁻. With no free Ca²⁺ ions, the clotting reactions stop, so no fibrin forms and the blood stays liquid. | Ca²⁺ ions are needed for clotting ; EDTA binds Ca²⁺ in a stable complex (sequesters it) ; → No free Ca²⁺, so the clotting reactions cannot occur and the blood stays liquid | Saying EDTA precipitates calcium ; Saying EDTA dissolves the clot ; Not stating that calcium is needed for clotting |  | Start with why calcium matters, then what EDTA does to it, then the consequence. The last mark needs the link: no free Ca²⁺, so no clotting.
+EXAM2#chemistry-u21-208-e6@2: Calculate the minimum amount of EDTA needed to sequester all the calcium in a 5.0 cm³ blood sample containing 2.2 × 10⁻³ mol dm⁻³ of Ca²⁺. | 2 | Amount of Ca²⁺ = 2.2 × 10⁻³ × 5.0 × 10⁻³ = 1.1 × 10⁻⁵ mol. EDTA reacts in a 1:1 ratio, so 1.1 × 10⁻⁵ mol EDTA is needed. | Amount of Ca²⁺ = 1.1 × 10⁻⁵ mol ; 1:1 ratio, so 1.1 × 10⁻⁵ mol EDTA | Not converting cm³ to dm³ ; Using a 1:6 ratio because EDTA is hexadentate |  | One EDTA⁴⁻ ion supplies all six lone pairs to a single metal ion, so the ratio is 1:1, not 1:6.
+EV: established | EDTA⁴⁻ is a hexadentate ligand whose metal complexes are very stable because of the positive entropy change of the chelate effect.
+EV: established | EDTA is used as an anticoagulant in blood collection tubes because it binds calcium ions that are needed for clotting.
+T: EDTA⁴⁻ | A hexadentate ligand that bonds to a metal ion through two nitrogen and four oxygen atoms
+T: Monodentate | A ligand that forms one coordinate bond to a metal ion
+T: Hexadentate | A ligand that forms six coordinate bonds to one metal ion
+T: Chelate effect | The extra stability of complexes of multidentate ligands, caused by a positive entropy change
+T: Sequester | To bind a metal ion in a stable complex so it cannot take part in its usual reactions
+T: Clotting | The formation of a fibrin mesh that turns liquid blood into a solid clot
+T: Fibrin | Insoluble protein threads made from fibrinogen by thrombin during clotting
+Q: How many coordinate bonds does EDTA⁴⁻ form with one metal ion? | Six: two from nitrogen atoms and four from oxygen atoms.
+Q: Write the equation for EDTA⁴⁻ replacing water ligands on Ca²⁺. | [Ca(H₂O)₆]²⁺ + EDTA⁴⁻ → [Ca(EDTA)]²⁻ + 6H₂O
+Q: Why is ΔS positive when EDTA⁴⁻ replaces six water ligands? | The number of particles rises from 2 to 7.
+Q: What is the chelate effect? | The extra stability of complexes of multidentate ligands, due to a positive entropy change.
+Q: Why does blood need calcium ions to clot? | Ca²⁺ is needed for steps such as converting prothrombin into thrombin.
+Q: What does it mean to sequester an ion? | To bind it in a stable complex so it cannot react as usual.
+Q: In what ratio does EDTA react with Ca²⁺? | 1:1
+SUM: EDTA⁴⁻ is a hexadentate ligand, bonding to a metal ion through two nitrogen and four oxygen atoms to give an octahedral complex.
+SUM: Replacing six water ligands with one EDTA⁴⁻ raises the number of particles, so ΔS is positive, ΔG is negative and the complex is very stable.
+SUM: This stability of complexes of multidentate ligands is the chelate effect.
+SUM: Blood clotting needs free Ca²⁺ ions, for example to make thrombin, which turns fibrinogen into fibrin.
+SUM: EDTA sequesters Ca²⁺ 1:1 in a soluble complex, so clotting stops; this is why EDTA is used in blood collection tubes.
+SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Reactions of metal ions in solution
 TIER: AI-checked
@@ -15329,6 +16959,7 @@ O: Outline the mechanisms of electrophilic addition of HBr, H₂SO₄ and Br₂ 
 O: Explain the major and minor products from unsymmetrical alkenes using the stability of carbocation intermediates
 O: Explain how σ and π bonds form by orbital overlap, why rotation about C=C is restricted, and why alkenes act as nucleophiles
 O: Describe the hydrogenation of alkenes, its conditions and its use
+O: Explain how hot, concentrated acidified manganate(VII) splits a C=C bond, and use the products to locate the double bond
 REQ: aqa-a-level-chemistry:3.3.4.1.a @1
 REQ: aqa-a-level-chemistry:3.3.4.1.b @1
 REQ: aqa-a-level-chemistry:3.3.4.2.a @2
@@ -15337,6 +16968,7 @@ REQ: aqa-a-level-chemistry:3.3.4.2.c @2,3
 REQ: ocr-a-level-chemistry-a-h032-h432-2:4.1.3.3 @4
 REQ: cambridge-cambridge-a-level-chemistry-9701:13.2.6 @4
 REQ: cambridge-cambridge-a-level-chemistry-9701:14.2.6 @5
+REQ: cambridge-cambridge-a-level-chemistry-9701:14.2.11 @6
 H: The double bond and unsaturation @1
 HOOK: Butane and but-1-ene both have four carbon atoms, yet shake the alkene with orange bromine water and it turns colourless within seconds, while the alkane leaves the mixture orange. Before you read on, think: what does an alkene have that its alkane cousin does not?
 P: An **alkene** is a hydrocarbon, a compound of only carbon and hydrogen, that contains at least one carbon–carbon double bond, C=C. With one double bond the general formula is CₙH₂ₙ, as in ethene, C₂H₄, and propene, C₃H₆. Alkenes are **unsaturated**: they hold fewer hydrogen atoms than the alkane with the same number of carbons, and they can take on more atoms by opening the double bond. Alkanes, with only single bonds, are **saturated**.
@@ -15412,6 +17044,21 @@ P: The same reaction is used to harden vegetable oils. The oils contain many C=C
 D: chem-alkenes
 M1@5: Which conditions are used to hydrogenate ethene? | Hydrogen gas with a nickel catalyst, heated | Hydrogen gas at room temperature with no catalyst | Steam with a phosphoric acid catalyst | Bromine water in the dark | Hydrogenation needs a metal catalyst such as Ni or Pt and heat. Steam with phosphoric acid makes ethanol, and bromine water is the test for unsaturation.
 K: **Hydrogenation** adds H₂ across C=C using a **nickel** or **platinum** catalyst and heat, turning an alkene into an alkane and hardening vegetable oils.
+H: Splitting the double bond with hot manganate(VII) @6
+P: Cold, dilute manganate(VII) only adds two OH groups across a C=C bond. When acidified potassium manganate(VII) is **hot and concentrated**, the oxidation goes much further: both the σ and the π bond between the two carbons break, and the molecule falls into two pieces. This is called **oxidative cleavage**, and the purple solution turns colourless as MnO₄⁻ is reduced to Mn²⁺.
+P: What each piece becomes depends on what was attached to its end of the double bond:
+- **=CH₂** (a carbon at the end of the chain): oxidised all the way to carbon dioxide and water
+- **=CHR** (one hydrogen and one alkyl group): first an aldehyde, which the hot oxidant turns into a carboxylic acid, RCOOH
+- **=CR₂** (two alkyl groups, no hydrogen): a ketone, R₂C=O, which is not oxidised further
+P: Working backwards from the products tells you where the double bond was. Join the two carbonyl carbons with a C=C bond, and remove the extra oxygens. Carbon dioxide among the products shows that the double bond was at the end of a chain.
+D: chem-alkenes
+X: An alkene C₄H₈ gives propanone and carbon dioxide with hot, concentrated acidified KMnO₄. Identify the alkene.
+> Carbon dioxide comes from a =CH₂ end, so one carbon of the double bond carried two hydrogens.
+> Propanone, (CH₃)₂C=O, comes from a =C(CH₃)₂ end, so the other carbon carried two methyl groups.
+> Joining the two ends gives (CH₃)₂C=CH₂, which is 2-methylpropene, C₄H₈.
+!: "Hot manganate(VII) always gives aldehydes from a =CHR end." Any aldehyde formed is oxidised at once by the hot, concentrated oxidant, so a carboxylic acid is collected instead.
+M1@6: Which products form when but-2-ene, CH₃CH=CHCH₃, is heated with concentrated acidified KMnO₄? | Two molecules of ethanoic acid | Two molecules of ethanal | Propanoic acid and carbon dioxide | Propanone and carbon dioxide | Each carbon of the double bond carries one H and one CH₃, so each half becomes ethanal and is then oxidised on to ethanoic acid. Propanoic acid and CO₂ would come from but-1-ene, and propanone and CO₂ from 2-methylpropene.
+K: Hot, concentrated acidified manganate(VII) causes **oxidative cleavage** of C=C: =CH₂ gives CO₂, =CHR gives a carboxylic acid and =CR₂ gives a ketone, so the products reveal the position of the double bond.
 EXAM3#chemistry-u21-114-e1@1: Describe the bonding in the double bond of ethene and state why it makes ethene reactive. | 3 | The C=C double bond contains one σ bond and one π bond. The π bond is formed by sideways overlap of p orbitals, so its electron density is above and below the plane of the molecule. This region of high electron density attracts electrophiles, so ethene is reactive. | The double bond is made of one σ bond and one π bond ; The π bond is formed by sideways overlap of p orbitals, above and below the plane ; This region of high electron density attracts electrophiles | Saying the double bond is two identical σ bonds ; Describing the π bond as formed by head-on overlap ; Saying the double bond is reactive because it is very strong |  | One mark for the σ plus π description, one for the sideways overlap and position of the π density, and one for the electron-rich region attracting electrophiles. A σ bond is head-on overlap, and the π bond is the weaker, more exposed one.
 EXAM4#chemistry-u21-114-e2@2: Outline the mechanism for the reaction of ethene with bromine, and name the product. | 4 | As Br₂ approaches the C=C bond, the π electrons repel the bonding pair in Br₂, which induces a dipole, so the nearer bromine is δ⁺. The π electrons attack this δ⁺ bromine and the Br–Br bond breaks, forming a carbocation and a bromide ion. A lone pair on the bromide ion attacks the carbocation. The product is 1,2-dibromoethane, CH₂BrCH₂Br. | Induced dipole in Br₂ as it approaches the C=C bond, so one bromine is δ⁺ ; π electrons attack the δ⁺ bromine, and the Br–Br bond breaks to give a carbocation and a bromide ion ; Lone pair on the bromide ion attacks the carbocation ; 1,2-dibromoethane, CH₂BrCH₂Br, is formed | Saying bromine is polar as a molecule before it nears the alkene ; Drawing the first curly arrow from the Br–Br bond to the carbon ; Naming the product as dibromoethane without the numbers 1,2 |  | Four marks follow the mechanism in order: the induced dipole, the attack by the π electrons with the carbocation formed, the attack by the bromide ion, and the product. The first curly arrow starts from the π bond.
 EXAM4#chemistry-u21-114-e3@3: Explain why the reaction of propene with hydrogen bromide gives mainly 2-bromopropane rather than 1-bromopropane. | 4 | Hydrogen can add to either carbon of the C=C bond, giving a secondary carbocation, CH₃CH⁺CH₃, or a primary carbocation, CH₃CH₂CH₂⁺. Alkyl groups push electron density towards the positive carbon (positive inductive effect), so the secondary carbocation, with two alkyl groups, is more stable than the primary one, with one. The more stable intermediate forms faster, so 2-bromopropane is the major product and 1-bromopropane is the minor product. | Two possible carbocations: secondary CH₃CH⁺CH₃ and primary CH₃CH₂CH₂⁺ ; Alkyl groups push electron density towards C⁺ (positive inductive effect) ; The secondary carbocation has two alkyl groups so it is more stable than the primary one ; → The more stable intermediate forms faster, so 2-bromopropane is the major product | Saying that bromine prefers to bond to the carbon with more hydrogens ; Saying alkyl groups withdraw electron density from the carbocation ; Naming the products without explaining the stability of the intermediates |  | The explanation has to go through the carbocations: name both, say why the secondary ion is more stable, and link that to the rate and so to the major product. The inductive effect is a push, not a pull.
@@ -15429,6 +17076,7 @@ T: Major product | The product formed in the greater amount, usually via the mor
 T: Nucleophile | An electron-pair donor attracted to a region of positive charge
 T: Hydrogenation | The addition of hydrogen across a C=C double bond using a metal catalyst
 T: Restricted rotation | The lack of free rotation about a C=C bond, because turning would break the π bond
+T: Oxidative cleavage | Oxidation that breaks a C=C bond completely, splitting the molecule into two carbonyl-containing products
 Q: What is the C=C bond made of? | One σ bond (head-on overlap) and one π bond (sideways overlap of p orbitals).
 Q: Why are alkenes more reactive than alkanes? | The π bond is a region of high electron density, which attracts electrophiles.
 Q: What is the shape and angle at each carbon in ethene? | Trigonal planar, with bond angles of about 120°.
@@ -15438,6 +17086,7 @@ Q: What is the test for a C=C bond, and the result? | Shake with bromine water: 
 Q: Why does a tertiary carbocation form faster than a primary one? | Three alkyl groups push electron density towards C⁺, making it more stable.
 Q: What are the major and minor products from propene and HBr? | The major product is 2-bromopropane (via the secondary carbocation), and the minor product is 1-bromopropane.
 Q: Why is an alkene described as a nucleophile in its reaction with an electrophile? | Its exposed π electrons are donated as a pair to the electrophile.
+Q: What does a =CH₂ end of an alkene become with hot, concentrated acidified KMnO₄? | Carbon dioxide and water.
 SUM: Alkenes are unsaturated hydrocarbons with a C=C bond, which is a σ bond plus a π bond.
 SUM: The π electrons are a region of high electron density, so alkenes are attacked by electrophiles.
 SUM: HBr and H₂SO₄ add by electrophilic addition: the π bond attacks the δ⁺ hydrogen, giving a carbocation that is then attacked by Br⁻ or HSO₄⁻.
@@ -15445,6 +17094,7 @@ SUM: Bromine is polarised as it approaches the C=C bond and adds across it, so b
 SUM: An unsymmetrical alkene gives major and minor products from two different carbocations.
 SUM: Tertiary carbocations are more stable than secondary, and secondary more stable than primary, because alkyl groups push electron density towards the positive carbon.
 SUM: The π bond is sideways p-orbital overlap that stops rotation and donates electrons to electrophiles; hydrogenation with Ni or Pt turns alkenes into alkanes.
+SUM: Hot, concentrated acidified KMnO₄ splits C=C; the products (CO₂, carboxylic acids or ketones) show where the double bond was.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.4 "Alkenes" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
@@ -15571,6 +17221,83 @@ SUM: Rigid PVC is used for pipes and window frames, and a plasticiser makes it f
 SUM: Polyalkenes are non-biodegradable, so disposal by landfill, burning or recycling each has drawbacks.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.4.3 "Addition polymers" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
+
+## Sigma and pi bonds and hybridisation
+TIER: AI-checked
+S: A covalent bond forms where orbitals from two atoms overlap, so that a pair of electrons is shared between both nuclei. The way the orbitals overlap matters: a head-on overlap gives a σ bond, the first bond between any two atoms, while a side-by-side overlap of p orbitals gives a π bond, which only appears in double and triple bonds. Mixing an atom's orbitals into hybrid orbitals explains why carbon forms four equal bonds and why molecules take the shapes and bond angles they do. These ideas explain why ethene is flat and reactive, why nitrogen is so unreactive, and why multiple bonds are shorter than single ones.
+LV: A level · AS and A level
+O: Describe how σ bonds form from head-on overlap of orbitals and π bonds from side-by-side overlap of p orbitals
+O: Describe the σ and π bonds in H₂, C₂H₄, C₂H₆, N₂ and HCN, and relate bond length to the number of shared pairs
+O: Explain the shapes and bond angles of molecules containing sp, sp² and sp³ hybridised atoms
+REQ: cambridge-cambridge-a-level-chemistry-9701:3.4.15 @1
+REQ: cambridge-cambridge-a-level-chemistry-9701:3.4.16 @1
+REQ: cambridge-cambridge-a-level-chemistry-9701:3.4.17 @2
+REQ: cambridge-cambridge-a-level-chemistry-9701:3.4.20 @2
+REQ: cambridge-cambridge-a-level-chemistry-9701:13.3.1 @3
+H: σ and π bonds @1
+HOOK: Ethane can twist freely about its carbon–carbon bond, but ethene cannot twist about its double bond at all. Before you read on, think: what could the second bond in C=C be doing that stops the rotation?
+P: A covalent bond forms when an orbital from each atom, each holding one electron, overlaps with the other so the pair of electrons is shared. When the orbitals overlap head-on, along the line joining the two nuclei, the result is a **sigma (σ) bond**. The shared electron density sits mainly between the nuclei, on that line. A σ bond can form from s orbitals, p orbitals pointing at each other, or hybrid orbitals.
+P: When two parallel p orbitals on neighbouring atoms overlap side by side, they form a **pi (π) bond**. Its electron density lies in two lobes, one above and one below the line of the σ bond, with none on the line itself. Because the p orbitals must stay parallel to overlap, a π bond stops the atoms rotating about the bond.
+P: Every single bond is one σ bond. A double bond is one σ bond plus one π bond, and a triple bond is one σ bond plus two π bonds at right angles to each other. Side-by-side overlap is less effective than head-on overlap, so a π bond is weaker than a σ bond: the C=C bond (612 kJ mol⁻¹) is less than twice as strong as C–C (348 kJ mol⁻¹).
+D: chem-lewis-examples
+DNEED: Two panels side by side: on the left, two orbitals meeting head-on along the line between two nuclei with the shared electron density shaded between them, labelled σ bond; on the right, two parallel dumbbell-shaped p orbitals on neighbouring atoms overlapping above and below the bond line, labelled π bond.
+!: "A double bond is two identical bonds." The two bonds are different: one is a σ bond on the line between the nuclei and the other is a weaker π bond above and below it, which is why alkenes react at the π bond.
+M2@1: How is a π bond formed? | By side-by-side overlap of two parallel p orbitals | By head-on overlap of two s orbitals | By head-on overlap of two p orbitals | By overlap of a hybrid orbital with an s orbital | A π bond needs two parallel p orbitals overlapping above and below the bond axis. All the head-on overlaps listed, including hybrid with s, give σ bonds.
+SA2@1: Explain why ethene cannot rotate about its C=C bond. | The π bond forms from side-by-side overlap of parallel p orbitals on the two carbons. Rotating one end would twist the p orbitals out of line, so they would stop overlapping and the π bond would break. | The π bond forms from side-by-side overlap of parallel p orbitals ; Rotation would twist the p orbitals so they stop overlapping and the π bond breaks
+K: A **σ bond** forms from head-on overlap with electron density between the nuclei; a **π bond** forms from side-by-side overlap of **p orbitals** with density above and below the σ bond, and prevents rotation.
+H: Bonds in simple molecules and bond length @2
+P: Applying these ideas to simple molecules:
+- **H₂**: the 1s orbitals of the two hydrogen atoms overlap head-on to give one σ bond.
+- **C₂H₆**: every bond is single, so there are seven σ bonds (one C–C and six C–H) and no π bonds; the molecule can rotate about the C–C bond.
+- **C₂H₄**: each carbon forms σ bonds to two hydrogens and to the other carbon, and its remaining p orbital overlaps side by side with the p orbital on the other carbon to give a π bond, so there are five σ bonds and one π bond.
+- **HCN**: H–C is a σ bond and C≡N is one σ and two π bonds, giving two σ and two π bonds in total.
+- **N₂**: N≡N is one σ bond and two π bonds, at right angles to each other.
+P: The **bond length** is the distance between the nuclei of two atoms joined by a covalent bond. More shared pairs pull the nuclei closer together, so bonds between the same two atoms get shorter as well as stronger from single to triple: C–C 0.154 nm, C=C 0.134 nm and C≡C 0.120 nm. The N≡N bond, 0.110 nm, is very short and very strong (945 kJ mol⁻¹), which is why nitrogen gas is so unreactive.
+X: Count the σ and π bonds in propene, CH₂=CH–CH₃.
+> Single bonds: one C–C and six C–H, which are seven σ bonds.
+> The C=C double bond adds one σ and one π bond.
+> Total: eight σ bonds and one π bond.
+!: "Bond length is the distance between the outer edges of two atoms." It is measured between the two nuclei, which is why it can be found accurately from X-ray crystallography.
+NUM1@2: How many σ bonds are there in a molecule of ethene, C₂H₄? | 5 | 0 |  | There are four C–H σ bonds and one σ bond within the C=C double bond, so 4 + 1 = 5. The second bond in C=C is a π bond.
+M2@2: Which carbon–carbon bond is the shortest? | The C≡C bond in ethyne | The C=C bond in ethene | The C–C bond in ethane | They are all the same length | Ethyne's triple bond shares three pairs of electrons between the carbon nuclei, pulling them closest together (0.120 nm, compared with 0.134 nm for C=C and 0.154 nm for C–C).
+K: Hydrogen (**H₂**) and ethane (**C₂H₆**) have only σ bonds, ethene (**C₂H₄**) has one π bond, and nitrogen (**N₂**) and hydrogen cyanide (**HCN**) each have two; **bond length**, the distance between bonded nuclei, shortens from single to double to triple bonds.
+H: Hybridisation and molecular shape @3
+P: A carbon atom in its ground state, 1s² 2s² 2p², has only two unpaired electrons, yet it forms four bonds. The idea of **hybridisation** explains this: the 2s orbital and some 2p orbitals mix to give new **hybrid orbitals** of equal energy, which point in the directions that keep them as far apart as possible.
+P: Three kinds of hybridisation are common:
+- **sp³**: one s and three p orbitals give four hybrids pointing to the corners of a tetrahedron, bond angle 109.5°, as in each carbon of ethane and methane. Carbon chains made of sp³ carbons, whether straight-chain, branched or cyclic, have about 109.5° around each carbon, which is why they are zig-zag rather than straight.
+- **sp²**: one s and two p orbitals give three hybrids in a plane at 120°, as in each carbon of ethene; the unused p orbital stands at right angles to the plane and forms the π bond.
+- **sp**: one s and one p orbital give two hybrids in a line at 180°, as in the carbon of HCN or each carbon of ethyne; the two unused p orbitals form two π bonds.
+P: So in ethene all six atoms lie in one plane, because the σ bonds from the sp² carbons are in that plane and the p orbitals must be parallel to overlap. In HCN the σ bonds from the sp carbon lie on one line, so the molecule is linear.
+D: chem-covalent-water
+X: State the hybridisation and the bond angle around each carbon atom in propene, CH₂=CH–CH₃.
+> The two carbons in the C=C bond each form three σ bonds and one π bond, so they are sp² hybridised with bond angles of about 120°.
+> The CH₃ carbon forms four σ bonds and no π bond, so it is sp³ hybridised with bond angles of about 109.5°.
+!: "Every carbon atom in an organic molecule is sp³." Only carbons with four single bonds are sp³; a carbon in a double bond is sp² and a carbon in a triple bond is sp.
+M2@3: What is the bond angle around an sp² hybridised carbon atom? | 120° | 109.5° | 180° | 90° | Three sp² hybrid orbitals spread out in a plane, as far apart as possible, at 120°. 109.5° belongs to sp³ and 180° to sp.
+MS1@3: Which carbon atoms are sp hybridised? | The carbon in HCN ; Each carbon in ethyne, C₂H₂ | Each carbon in ethene, C₂H₄ ; The carbon in methane, CH₄ ; Each carbon in cyclohexane, C₆H₁₂ | A carbon that forms a triple bond uses two sp hybrids for its σ bonds and two p orbitals for its π bonds. Ethene carbons are sp², and the carbons in methane and cyclohexane have four single bonds, so they are sp³.
+K: **sp³** atoms are tetrahedral (109.5°), **sp²** atoms trigonal planar (120°) with one p orbital left for a π bond, and **sp** atoms linear (180°) with two p orbitals left for two π bonds.
+EXAM3#chemistry-u21-189-e1@1: Describe how a σ bond and a π bond differ in the way they are formed and in where their electrons are found. | 3 | A σ bond forms by head-on overlap of orbitals along the line between the two nuclei, so its electron density lies between the nuclei. A π bond forms by side-by-side overlap of two parallel p orbitals, so its electron density lies above and below the line of the σ bond. | σ bond: head-on (end-on) overlap of orbitals between the nuclei ; π bond: side-by-side overlap of p orbitals ; π electron density above and below the σ bond axis | Saying a π bond forms from s orbitals ; Describing a π bond as lying between the nuclei ; Calling the π bond the stronger bond |  | All three points are needed for full marks; "sideways" or "lateral" overlap is accepted, but the p orbitals must be named for the second mark.
+EXAM2#chemistry-u21-189-e2@2: State the number of σ bonds and the number of π bonds in a molecule of hydrogen cyanide, HCN, and in a molecule of nitrogen, N₂. | 2 | Hydrogen cyanide has two sigma bonds and two pi bonds, because H–C is a σ bond and C≡N is one σ and two π bonds. Nitrogen has one sigma bond and two pi bonds, all in its triple bond. | Hydrogen cyanide has two sigma bonds and two pi bonds ; Nitrogen has one sigma bond and two pi bonds | Counting a triple bond as three σ bonds ; Missing the H–C σ bond in HCN ; Counting the lone pairs as bonds |  | Each molecule needs both numbers correct for its mark. The common slip is treating every bond in a triple bond as the same kind.
+EXAM3#chemistry-u21-189-e3@3: State the hybridisation of the carbon atoms in ethene, C₂H₄, give the H–C–H bond angle and explain why the molecule is planar. | 3 | Each carbon is sp² hybridised and the H–C–H angle is about 120°. The three sp² orbitals form σ bonds in one plane, and the unhybridised p orbitals on the two carbons must be parallel to overlap side by side as the π bond, so all six atoms lie in the same plane. | sp² hybridised ; Bond angle about 120° ; σ bonds in one plane and parallel p orbitals overlap to form the π bond, so all atoms are in one plane | Giving sp³ or 109.5° ; Saying it is planar only because "double bonds are flat" ; Placing the π bond in the plane of the molecule |  | The third mark needs the link between the parallel p orbitals and the π bond; a bare statement that the molecule is trigonal planar is not enough.
+EV: established | A σ bond forms from head-on overlap of orbitals and a π bond from side-by-side overlap of parallel p orbitals.
+EV: established | Multiple bonds between the same two atoms are shorter and stronger than single bonds.
+EV: established | Hybridisation of s and p orbitals accounts for the tetrahedral, trigonal planar and linear arrangements around sp³, sp² and sp atoms.
+T: Sigma (σ) bond | A covalent bond formed by head-on overlap of orbitals, with electron density between the nuclei
+T: Pi (π) bond | A covalent bond formed by side-by-side overlap of parallel p orbitals, with density above and below the σ bond
+T: Bond length | The distance between the nuclei of two covalently bonded atoms
+T: Hybridisation | The mixing of an atom's s and p orbitals to give a set of equal-energy hybrid orbitals
+T: Hybrid orbital | One of the equal orbitals made by hybridisation, such as an sp³ orbital
+Q: How does a σ bond form? | By head-on overlap of orbitals, with the shared electrons between the two nuclei.
+Q: How does a π bond form? | By side-by-side overlap of parallel p orbitals, with density above and below the σ bond.
+Q: How many σ and π bonds are in a triple bond? | One σ bond and two π bonds.
+Q: What is bond length? | The distance between the nuclei of two covalently bonded atoms.
+Q: What are the bond angles for sp³, sp² and sp atoms? | 109.5°, 120° and 180°.
+SUM: σ bonds come from head-on overlap of orbitals and π bonds from side-by-side overlap of p orbitals above and below the σ bond.
+SUM: Single bonds are one σ bond, double bonds one σ and one π, and triple bonds one σ and two π, as in ethane, ethene, hydrogen cyanide and nitrogen.
+SUM: Bond length is the distance between bonded nuclei, and it shortens as more pairs are shared.
+SUM: sp³, sp² and sp hybridised atoms give tetrahedral, trigonal planar and linear arrangements of 109.5°, 120° and 180°.
+SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 3.4 "Covalent bonding and coordinate (dative covalent) bonding" and section 13.3 "Shapes of organic molecules; σ and π bonds" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Chemistry 2e, section 8.1 "Valence Bond Theory" and section 8.2 "Hybrid Atomic Orbitals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals
 
 ## Making and oxidising alcohols
 TIER: AI-checked
@@ -16063,15 +17790,18 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.6.3 "Infrared spec
 SRC: OpenStax, Chemistry 2e, section 6.1 "Electromagnetic Energy" and section 7.6 "Molecular Structure and Polarity" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/6-1-electromagnetic-energy
 
 ## Optical isomerism
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Some molecules come in two forms that are mirror images of each other, like a left hand and a right hand, and no amount of turning will make one sit exactly on top of the other. This happens when a carbon atom is joined to four different groups, and the two forms are called enantiomers. They are alike in almost every way, but they twist plane-polarised light in opposite directions. An equal mixture of the two, a racemic mixture, has no effect on the light at all.
 LV: A level · AS and A level
 O: Explain what a chiral centre is and why a molecule with one gives rise to optical isomers
 O: Draw structural and displayed formulae for a pair of enantiomers, and say how plane-polarised light is affected differently by each
 O: Explain what a racemic mixture is, how it forms and why it is optically inactive
+O: Spot chiral centres in 2D and 3D formulae, and use whether a product rotates plane-polarised light to decide between SN1 and SN2 mechanisms
 REQ: aqa-a-level-chemistry:3.3.7.a @1
 REQ: aqa-a-level-chemistry:3.3.7.b @3
 REQ: aqa-a-level-chemistry:3.3.7.c @1,2,3
+REQ: pearson-a-level-chemistry-9ch0:topic-17a.5 @4
+REQ: wjec-a-level-chemistry:3.5.49.i @4
 H: Stereoisomers and chiral centres @1
 HOOK: Try to pull a left-hand glove onto your right hand. However you turn it, it will not fit, yet both gloves are made of identical parts put together in the same way. Before you read on, think: could two molecules be related in the same way?
 P: A level only: **Stereoisomers** are molecules with the same structural formula, so their atoms are joined in the same order, but with a different arrangement of the atoms in space. You have already met one kind, **E/Z isomerism**, which comes from the lack of rotation about a C=C bond. The second kind is **optical isomerism**, and it arises from **chirality**.
@@ -16115,6 +17845,19 @@ M2@3: Why does a racemic mixture not rotate plane-polarised light? | Equal amoun
 NUM2@3: A racemic sample contains 9.0 g of 2-hydroxypropanoic acid, C₃H₆O₃ (relative formula mass 90). Calculate the amount, in mol, of one enantiomer in the sample. | 0.050 | 0.001 | mol | The relative formula mass is 3 × 12 + 6 × 1 + 3 × 16 = 90. The total amount is 9.0 ÷ 90 = 0.10 mol, and half of it is each enantiomer: 0.10 ÷ 2 = 0.050 mol.
 M3@3: Why does a reagent attacking a flat carbonyl group often give a racemic mixture? | It can attack either face equally, so both enantiomers form equally | It destroys one of the two enantiomers as soon as that one forms | It always attacks from the very same face, which gives two products | It reacts only with molecules that are already chiral to start with | A planar C=O has two faces, and attack on either is equally likely when nothing in the reactants is chiral, so equal amounts of the two mirror-image products form. The reagent does not destroy products or need chiral molecules.
 K: A **racemic mixture** has equal amounts of two enantiomers, so it is **optically inactive** as the rotations cancel; it forms when a flat group is attacked equally from both faces.
+H: Optical activity as evidence for SN1 and SN2 @4
+P: To find a chiral centre in any drawing, look at each sp³ carbon in turn and list its four groups, following each chain out until the groups differ. In a 2D displayed or skeletal formula a carbon with a CH₃, an H, an OH and a C₂H₅ is chiral even though it looks flat on paper. In a 3D drawing with wedges and dashes the same rule applies: the wedges only show the arrangement, and a CH₂ or C(CH₃)₂ carbon can never be chiral because two of its groups are the same.
+P: Nucleophilic substitution of a halogenoalkane whose carbon–halogen bond is on a chiral centre lets the mechanism be tested with a polarimeter. Start with a single enantiomer, which is optically active, and measure the product:
+- **SN2**: the nucleophile attacks from the side opposite the halogen in one step, so the arrangement around the carbon is turned inside out like an umbrella. Only one enantiomer of product forms, and the product is **optically active**.
+- **SN1**: the halide leaves first, giving a planar carbocation. The nucleophile attacks either face with equal chance, so a racemic mixture forms and the product is **optically inactive**.
+D: chem-optical-activity
+X: A single enantiomer of 2-bromobutane reacts with hydroxide ions, and the butan-2-ol formed rotates plane-polarised light. Which mechanism does this support?
+> C2 of 2-bromobutane carries H, CH₃, C₂H₅ and Br, four different groups, so it is a chiral centre, and so is C2 of the butan-2-ol.
+> If a flat carbocation had formed, attack from both faces would give equal amounts of each enantiomer, a racemic mixture with no overall rotation.
+> The product does rotate the light, so mainly one enantiomer formed, which fits the one-step SN2 mechanism with attack from the back.
+!: "If the product is optically active, the mechanism must be SN1 because it makes a chiral carbocation." The carbocation is planar and not chiral; it is SN2 that keeps the product optically active, while SN1 gives a racemic, inactive product.
+M1@4: An optically active tertiary halogenoalkane is hydrolysed and the product does not rotate plane-polarised light. What does this show? | The reaction went by SN1 through a planar carbocation | The reaction went by SN2 with inversion | The product has no chiral centre because OH replaced Br | The product is a single enantiomer | A product with no overall rotation is a racemic mixture, made when a planar carbocation is attacked equally from both sides, which is the SN1 route. SN2 would give one enantiomer and an active product.
+K: Starting from one enantiomer, an **SN2** reaction gives an optically active product (inversion), while **SN1** goes through a planar carbocation and gives an optically inactive racemic mixture.
 EXAM3#chemistry-u21-120-e1@1: Explain why butan-2-ol shows optical isomerism but propan-2-ol does not. | 3 | Butan-2-ol has a carbon atom bonded to four different groups (H, OH, CH₃ and C₂H₅), a chiral centre, so it exists as two non-superimposable mirror images. Propan-2-ol has two identical CH₃ groups on its central carbon, so it has no chiral centre. | Butan-2-ol has a carbon bonded to four different groups (H, OH, CH₃ and C₂H₅), a chiral centre ; This gives two non-superimposable mirror images, enantiomers ; → Propan-2-ol has two identical CH₃ groups on its central carbon, so no chiral centre | Saying that butan-2-ol has more carbon atoms ; Calling any carbon with four bonds chiral ; Naming the groups on butan-2-ol without saying that they are all different |  | The first mark needs the four different groups, the second the consequence, which is non-superimposable mirror images, and the third compares with propan-2-ol, where two groups are the same.
 EXAM2#chemistry-u21-120-e2@2: Describe what happens to plane-polarised light passing through solutions of the two enantiomers of a chiral compound. | 2 | They rotate the plane of polarisation in opposite directions, one clockwise and one anticlockwise, and they rotate it by the same angle. | They rotate the plane of polarisation in opposite directions (one clockwise, one anticlockwise) ; They rotate it by the same angle | Saying that only one enantiomer is optically active ; Saying they rotate light in the same direction ; Giving only a difference in melting point |  | One mark is for opposite directions and one for equal angles. Both are needed, since mirror-image molecules give a mirror-image effect.
 EXAM3#chemistry-u21-120-e3@3: Explain why a racemic mixture of 2-hydroxypropanoic acid does not rotate plane-polarised light. | 3 | A racemic mixture contains equal amounts of the two enantiomers. Each enantiomer rotates the plane of polarised light by the same angle in opposite directions. The rotations cancel, so the mixture is optically inactive. | A racemic mixture contains equal amounts of the two enantiomers ; Each enantiomer rotates the plane of polarised light by the same angle in opposite directions ; → The rotations cancel, so the mixture is optically inactive | Saying that the molecules in the mixture are not chiral ; Saying that the mixture contains only one enantiomer ; Saying that the enantiomers react with each other |  | The first mark gives what the mixture contains, the second the effect of each enantiomer, and the last links them to explain cancellation.
@@ -16129,6 +17872,7 @@ T: Optical isomerism | Stereoisomerism arising from a chiral centre
 T: Plane-polarised light | Light whose vibrations are in one plane only
 T: Optically active | Able to rotate the plane of plane-polarised light
 T: Racemic mixture | A mixture of equal amounts of two enantiomers, which is optically inactive; also called a racemate
+T: SN2 | Nucleophilic substitution in one step, with attack from the side opposite the leaving group, giving inversion of configuration
 Q: What is a chiral centre? | A carbon atom bonded to four different atoms or groups.
 Q: What are enantiomers? | Optical isomers that are non-superimposable mirror images of each other.
 Q: Why is propan-2-ol not chiral? | Its central carbon has two identical CH₃ groups, so it does not have four different groups.
@@ -16137,14 +17881,80 @@ Q: What is a racemic mixture? | A mixture of equal amounts of two enantiomers, a
 Q: Why is a racemic mixture optically inactive? | The equal and opposite rotations of the two enantiomers cancel out.
 Q: How are the three dimensions of a chiral carbon shown in a displayed formula? | A wedge shows a bond towards the viewer and a dashed line a bond away from the viewer.
 Q: When does a racemic mixture form in a reaction? | When a chiral product forms from non-chiral reactants, such as attack on a flat carbonyl group from either face with equal probability.
+Q: Why does an SN1 reaction at a chiral centre give an optically inactive product? | The planar carbocation is attacked equally from both faces, giving a racemic mixture.
 SUM: Stereoisomers have the same structural formula but a different arrangement of atoms in space.
 SUM: A carbon bonded to four different groups is a chiral centre, and the molecule has two non-superimposable mirror image forms, enantiomers.
 SUM: Enantiomers are drawn as displayed formulae using wedges and dashes, with the mirror image obtained by swapping two groups.
 SUM: Enantiomers have the same physical properties but rotate plane-polarised light by equal angles in opposite directions.
 SUM: A racemic mixture has equal amounts of the two enantiomers and is optically inactive because the rotations cancel.
 SUM: Racemic mixtures form when a flat group is attacked equally from both faces, giving equal amounts of each enantiomer.
+SUM: An optically active product from one enantiomer supports SN2; a racemic, inactive product supports SN1 through a planar carbocation.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.7 "Optical isomerism" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" and section 20.1 "Hydrocarbons" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
+
+## Chiral catalysts and single optical isomers in drugs
+TIER: AI-checked
+S: Many drug molecules are chiral, and the two optical isomers can act very differently in the body. Ordinary synthesis usually makes a racemic mixture of both. A chiral catalyst steers the reaction so that only one isomer forms, which avoids separating the isomers, halves the waste and lowers the risk of side effects. Molecules can contain more than one chiral centre.
+LV: A level · A level only
+O: Explain why drugs are often made as a single optical isomer rather than a racemic mixture
+O: Describe how chiral catalysts are used to make just one optical isomer, and the advantages of doing so
+O: Identify the chiral centres in molecules that contain more than one
+REQ: cambridge-cambridge-a-level-chemistry-9701:29.4.4 @2
+H: Why one optical isomer matters @1
+HOOK: Your left and right hands are mirror images, but a right-handed glove will not fit the left hand. Receptors and enzymes in the body are like gloves. What happens if a medicine is a mixture of left- and right-handed molecules?
+P: A carbon atom bonded to four different groups is a **chiral centre**, and a molecule with one has two **optical isomers** (enantiomers): non-superimposable mirror images. The body's receptors and enzymes are themselves chiral, so they often fit only one isomer, just as a hand fits only one glove.
+P: As a result one isomer may be the active drug while the other is inactive or, at worst, harmful. A reaction that forms a chiral centre from a flat (planar) group is attacked equally from either side, so ordinary synthesis gives a **racemic mixture**, 50% of each isomer.
+!: "Optical isomers have different chemical properties in every reaction." They react identically with non-chiral reagents; they differ only towards other chiral molecules, such as receptors, and in how they rotate plane-polarised light.
+M1@1: Why do two optical isomers of a drug often have different effects in the body? | Receptors and enzymes are chiral and fit only one isomer | The isomers have different molecular formulae | One isomer is always more soluble in water | The isomers have different boiling points | Biological molecules are chiral, so the mirror-image isomers interact with them differently. The isomers have the same formula and physical properties.
+DNEED: Two mirror-image 3D tetrahedral molecules either side of a dashed mirror line, each a carbon with four different coloured groups; beside them a left and a right hand. Label: optical isomers are non-superimposable mirror images.
+K: A **chiral centre** gives two **optical isomers**; receptors are chiral, so often only one isomer is active, but ordinary synthesis gives a **racemic mixture**.
+H: Chiral catalysts @2
+P: Separating the isomers of a racemic mixture is slow and costly, and half of the product is thrown away. Instead, chemists use a **chiral catalyst**. Because the catalyst is itself chiral, the reactant binds to it in one orientation, so the new chiral centre forms on one side only and a **single pure optical isomer** is produced.
+P: Chiral catalysts are often a metal, such as rhodium or ruthenium, bonded to a chiral organic ligand; enzymes are natural chiral catalysts. The anti-Parkinson's drug L-DOPA was one of the first medicines made this way. Advantages of making a single isomer:
+- no separation step, so less time, energy and cost
+- higher yield of the useful isomer and less waste
+- smaller doses, because all of the drug is active
+- fewer side effects from the unwanted isomer
+X: A company needs 50 kg of the active isomer of a drug. How much product must it make by a racemic route, compared with a chiral catalyst route?
+> A racemic route gives 50% of each isomer, so the product must be 50 ÷ 0.50 = 100 kg.
+> Separating them leaves 50 kg of the wrong isomer as waste, and the separation itself costs time and energy.
+> A chiral catalyst route gives the active isomer only, so 50 kg of product is enough and no separation is needed.
+NUM2@2: A racemic synthesis makes 240 g of a drug. What is the maximum mass of the active isomer that can be separated from it? | 120 | 1 | g | A racemic mixture is 50% of each optical isomer, so at most 240 × 0.50 = 120 g is the active one.
+!: "A chiral catalyst is used up in making the isomer." Like any catalyst it is regenerated; a small amount makes a large amount of product.
+MS1@2: What are the advantages of making a drug with a chiral catalyst? | No separation of isomers is needed ; Smaller doses can be given | It always makes a racemic mixture ; The catalyst is used up in the reaction | A chiral catalyst gives one optical isomer, so there is no separation, less waste and an active dose, and it is regenerated.
+SA2@2: Explain how a chiral catalyst produces a single optical isomer. | The catalyst is chiral, so the reactant can bind to it in only one orientation; the new group is added from one side only, so only one isomer of the chiral centre forms. | Catalyst is chiral / reactant binds one way ; Group added from one side, giving one isomer
+DNEED: Two reaction routes from the same planar reactant: an ordinary route giving a 50:50 mix of the two mirror-image isomers, and a route through a chiral catalyst giving only one isomer. Label the second route "single optical isomer, no separation".
+K: A **chiral catalyst** makes the new chiral centre form one way only, giving a **single optical isomer**: no separation, less waste, smaller doses and fewer **side effects**.
+H: Molecules with more than one chiral centre @3
+P: Many natural products and drugs have **more than one chiral centre**. To find them, look for every carbon atom with four different groups attached; carbons in C=C, CH₂ or CH₃ groups cannot be chiral centres. With n chiral centres a molecule can have up to 2ⁿ stereoisomers, so it is even more important that a synthesis makes only the one that is wanted.
+X: 2,3-dihydroxybutanal is HOCH₂–CH(OH)–CH(OH)–CHO. How many chiral centres does it have, and what is the maximum number of optical isomers?
+> Carbon 2 has H, OH, CHO and CH(OH)CH₂OH: four different groups, so it is chiral.
+> Carbon 3 has H, OH, CH₂OH and CH(OH)CHO: four different groups, so it is chiral.
+> Carbon 1 (CHO) and carbon 4 (CH₂OH) are not chiral.
+> Two chiral centres, so up to 2² = 4 optical isomers.
+!: "Every carbon bonded to an OH group is a chiral centre." A carbon is only chiral if all four groups are different; a CH₂OH carbon has two hydrogens.
+M2@3: How many chiral centres are in 2-hydroxypropanoic acid, CH₃CH(OH)COOH? | 1 | 0 | 2 | 3 | Only the middle carbon has four different groups (CH₃, H, OH, COOH). The CH₃ and COOH carbons are not chiral.
+DNEED: The structure HOCH₂–CH(OH)–CH(OH)–CHO drawn out, with carbons 2 and 3 marked with an asterisk as chiral centres and a note: 2 centres → up to 2² = 4 stereoisomers.
+K: Find each carbon with **four different groups**; a molecule with **n chiral centres** can have up to 2ⁿ stereoisomers.
+EXAM3#chemistry-u21-186-e1@1: Explain why a synthesis that forms a chiral centre usually gives a racemic mixture. | 3 | The chiral centre forms when a reagent attacks a planar group, such as a C=O. Attack is equally likely from above and below the plane, so equal amounts of the two optical isomers form, which is a racemic mixture. | Reactant group is planar ; Attack equally likely from either side ; → Equal amounts of both isomers, a racemic mixture | Saying one isomer is more stable ; Leaving out the planar group ; Confusing racemic with pure |  | Link the planar shape to equal attack from both faces, and finish with the 50:50 mixture.
+EXAM4#chemistry-u21-186-e2@2: Pharmaceutical companies often use chiral catalysts to make drugs. Explain how a chiral catalyst works and give three advantages of making a drug as a single optical isomer. | 4 | The chiral catalyst holds the reactant in one orientation so that the new chiral centre forms on one side only, giving one optical isomer. Advantages: no separation of isomers is needed, the dose is smaller because all of it is active, and there are fewer side effects from the other isomer. | Catalyst is chiral, so only one isomer forms ; No separation needed (less waste, lower cost) ; Smaller dose (all is active) ; Fewer side effects from the other isomer | Saying the catalyst is used up ; Saying both isomers are always harmful ; Listing the same advantage twice |  | One mark explains how the catalyst works; the other three need three different advantages, so avoid repeating "less waste" in different words.
+EXAM2#chemistry-u21-186-e3@3: Identify the chiral centres in HOCH₂–CH(OH)–CH(OH)–CHO and state the maximum number of optical isomers. | 2 | Carbons 2 and 3 each have four different groups, so there are two chiral centres. The maximum number of optical isomers is 2² = 4. | Two chiral centres (C2 and C3) ; → 4 optical isomers | Counting the CH₂OH carbon ; Saying 2 isomers for 2 centres ; Counting the CHO carbon |  | Check each carbon in turn for four different groups, then use 2ⁿ.
+EV: established | Optical isomers of a drug can have different effects because biological receptors are chiral.
+EV: established | Chiral catalysts produce a single optical isomer, avoiding separation and reducing waste, dose and side effects.
+T: Chiral centre | A carbon atom bonded to four different groups
+T: Optical isomers | Non-superimposable mirror-image forms of a chiral molecule
+T: Racemic mixture | A mixture of equal amounts of two optical isomers
+T: Chiral catalyst | A catalyst that is itself chiral and produces mainly one optical isomer
+Q: Why are drugs often needed as a single optical isomer? | Chiral receptors fit only one isomer, so the other may be inactive or harmful.
+Q: Why does ordinary synthesis give a racemic mixture? | A planar group is attacked equally from both sides.
+Q: How does a chiral catalyst help? | It makes the new chiral centre form one way, so only one optical isomer is produced.
+Q: How many optical isomers can a molecule with n chiral centres have? | Up to 2ⁿ.
+SUM: Biological receptors are chiral, so the optical isomers of a drug can have very different effects.
+SUM: Ordinary synthesis of a chiral centre from a planar group gives a racemic mixture.
+SUM: Chiral catalysts give a single optical isomer, avoiding separation and reducing waste, doses and side effects.
+SUM: Molecules can have several chiral centres, giving up to 2ⁿ stereoisomers.
+SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 29.4 "Isomerism: optical" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Organic Chemistry, section 5.8 "Racemic Mixtures and the Resolution of Enantiomers" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/5-8-racemic-mixtures-and-the-resolution-of-enantiomers
 
 ## Aldehydes and ketones
 TIER: AI-checked
@@ -16155,6 +17965,7 @@ O: Write equations for, and outline the nucleophilic addition mechanism of, the 
 O: Write equations for, and outline the mechanism of, the formation of hydroxynitriles from carbonyl compounds using KCN and dilute acid
 O: Explain why some of these additions give a mixture of enantiomers, and describe the hazards of using KCN
 O: Account for how carbonyl compounds boil and dissolve, and use 2,4-DNPH and the melting point of the product to identify one
+O: Use the triiodomethane (iodoform) test to identify CH₃CO– groups and the alcohols that are oxidised to them
 REQ: aqa-a-level-chemistry:3.3.8.a @1
 REQ: aqa-a-level-chemistry:3.3.8.b @1
 REQ: aqa-a-level-chemistry:3.3.8.c @2
@@ -16171,6 +17982,7 @@ REQ: ocr-a-level-chemistry-a-h032-h432-2:i.83 @5
 REQ: ocr-a-level-chemistry-a-h032-h432-2:6.3.1.13 @5
 REQ: ocr-a-level-chemistry-a-h032-h432-2:6.3.1.30 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-17b.3.i @5
+REQ: eduqas-a-level-chemistry:topic-oa2.15 @6
 H: Oxidising aldehydes and testing for them @1
 HOOK: Warm a colourless solution gently in a clean test tube with a drop of an organic compound, and a few minutes later the glass inside is coated with a shiny mirror of silver. Before you read on, think: what must the organic compound have done to the silver ions to make metal appear from a solution?
 P: A level only: The carbonyl group, C=O, is polar, with a δ+ carbon and a δ− oxygen. In an **aldehyde** the carbonyl group is at the end of a carbon chain, so the carbonyl carbon is bonded to a hydrogen atom (RCHO, as in ethanal, CH₃CHO). In a **ketone** the carbonyl carbon is bonded to two carbon groups (RCOR', as in propanone, CH₃COCH₃) and is not bonded to any hydrogen.
@@ -16234,6 +18046,19 @@ D: chem-aldehydes
 !: "A 2,4-DNPH precipitate shows the compound is an aldehyde." Both aldehydes and ketones give the precipitate; use Tollens' reagent, Fehling's solution or acidified dichromate to tell them apart.
 M1@5: Which observation shows that an unknown liquid is a ketone rather than an aldehyde? | An orange precipitate with 2,4-DNPH, but no colour change with warm acidified dichromate(VI) | An orange precipitate with 2,4-DNPH and a green colour with warm acidified dichromate(VI) | No precipitate with 2,4-DNPH | A silver mirror with Tollens' reagent | 2,4-DNPH shows a carbonyl group; a ketone is not oxidised, so dichromate stays orange. An aldehyde turns it green and gives a silver mirror.
 K: Polar C=O gives **dipole–dipole** forces and **hydrogen bonds** to water, so boiling points sit between alkanes and alcohols; **2,4-DNPH** gives an orange **2,4-dinitrophenylhydrazone** with any carbonyl, whose melting point identifies it, and acidified dichromate oxidises only aldehydes.
+H: The triiodomethane test @6
+P: A level only: Warming a compound with **iodine in sodium hydroxide solution** (alkaline iodine) gives a **pale yellow precipitate** of **triiodomethane**, CHI₃, which has a medicinal smell, only when the molecule contains a **CH₃CO– group**. Ethanal, CH₃CHO, and **methyl ketones** such as propanone and butanone give the precipitate; other aldehydes and ketones, such as propanal and pentan-3-one, do not. The three hydrogens of the methyl group are replaced by iodine, and the rest of the molecule leaves as a carboxylate ion with one carbon fewer:
+- RCOCH₃ + 3I₂ + 4OH⁻ → RCOO⁻ + CHI₃ + 3I⁻ + 3H₂O
+P: Alkaline iodine is also a mild oxidising agent, so an alcohol containing the **CH₃CH(OH)– group** gives a positive result as well: it is first oxidised to the matching CH₃CO– compound, which then reacts. Ethanol (oxidised to ethanal) and propan-2-ol (oxidised to propanone) give the yellow precipitate; methanol and propan-1-ol do not.
+P: In practical work the test is a quick way of identifying either a CH₃CO– group or a precursor of one, the CH₃CH(OH)– alcohol group, in an unknown compound. Warm a few drops of the sample with iodine solution, add sodium hydroxide until the brown colour just fades, and look for the yellow solid and its smell.
+D: chem-aldehydes
+X: Which of butanone, butanal, butan-2-ol and butan-1-ol give a pale yellow precipitate when warmed with iodine and sodium hydroxide?
+> Butanone, CH₃COCH₂CH₃, has a methyl group on the carbonyl carbon, so it gives the precipitate.
+> Butan-2-ol, CH₃CH(OH)CH₂CH₃, is oxidised to butanone by the alkaline iodine, so it gives the precipitate too.
+> Butanal, CH₃CH₂CH₂CHO, and butan-1-ol, CH₃CH₂CH₂CH₂OH, have no methyl group next to the C=O or C–OH carbon, so they give no precipitate.
+!: "Every ketone gives triiodomethane with alkaline iodine." Only ketones with a methyl group on the carbonyl carbon do. Pentan-3-one, CH₃CH₂COCH₂CH₃, has an ethyl group on each side and gives no precipitate.
+M1@6: Which compound gives a pale yellow precipitate when warmed with iodine and sodium hydroxide? | Propanone | Propanal | Pentan-3-one | Propan-1-ol | Propanone, CH₃COCH₃, contains the CH₃CO– group. Propanal has an ethyl group on its carbonyl carbon, pentan-3-one has two ethyl groups, and propan-1-ol is oxidised to propanal, so none of these gives triiodomethane.
+K: Warmed with **alkaline iodine**, a compound with a **CH₃CO–** group, or a **CH₃CH(OH)–** group that is oxidised to one, gives a **pale yellow precipitate of CHI₃**.
 EXAM3#chemistry-u21-121-e1@2: Outline the mechanism for the reduction of propanone to propan-2-ol by NaBH₄ in aqueous solution. | 3 | The hydride ion, H⁻, acts as a nucleophile and attacks the δ+ carbonyl carbon, using its lone pair. The C=O π bond breaks and the electrons move onto oxygen, forming an alkoxide intermediate. The oxygen then takes H⁺ from water, forming propan-2-ol, a secondary alcohol. | Hydride ion (nucleophile) attacks the δ+ carbonyl carbon using its lone pair ; C=O π bond breaks, electrons move onto oxygen, forming an alkoxide intermediate ; Oxygen takes H⁺ from water, forming propan-2-ol | Showing H⁺ attacking the carbonyl carbon first ; Drawing the arrow from the carbon to the hydride ; Leaving out the protonation of the alkoxide by water |  | Three steps give three marks: attack by H⁻ on the δ+ carbon, movement of the π electrons onto oxygen, and protonation of the oxygen by water. The arrow starts at the lone pair of H⁻.
 EXAM3#chemistry-u21-121-e2@4: Explain why ethanal reacts with KCN followed by dilute acid to give a racemic mixture. | 3 | The carbonyl group is planar, so the cyanide ion can attack the carbonyl carbon from either face with equal probability. The product, CH₃CH(OH)CN, has a carbon bonded to four different groups, so it is chiral. Equal amounts of the two enantiomers form, which is a racemic mixture. | The carbonyl group is planar and the cyanide ion can attack from either face with equal probability ; The product has a carbon bonded to four different groups (H, OH, CH₃, CN), so it is chiral ; → Equal amounts of the two enantiomers form, a racemic mixture | Saying the cyanide ion attacks only one face ; Saying the product is not chiral ; Describing the mixture as a single compound that is optically active |  | The first mark gives the cause, attack from either side of a planar carbonyl group; the second shows that the product is chiral; and the last links these to equal amounts of the enantiomers.
 EXAM3#chemistry-u21-121-e3@1: Describe how Fehling's solution can be used to distinguish between propanal and propanone. | 3 | Warm each compound separately with Fehling's solution. With propanal, an aldehyde that is oxidised, the blue solution gives a red precipitate. With propanone, a ketone that is not oxidised, the solution stays blue. | Warm each compound with Fehling's solution ; Propanal gives a red precipitate because the aldehyde is oxidised ; Propanone gives no change and the solution stays blue | Describing a silver mirror, which is Tollens' reagent ; Saying the solution turns green ; Not warming the mixture |  | Fehling's solution is warmed with each sample. The aldehyde reduces copper(II) to a red precipitate of copper(I) oxide, while a ketone cannot be oxidised, so no change is seen.
@@ -16251,6 +18076,8 @@ T: Hydroxynitrile | A compound with –OH and –C≡N groups, made from a carbo
 T: Racemic mixture | A mixture of equal amounts of two enantiomers
 T: 2,4-DNPH | 2,4-dinitrophenylhydrazine, a reagent that gives an orange precipitate with aldehydes and ketones
 T: 2,4-Dinitrophenylhydrazone | The orange solid formed from a carbonyl compound and 2,4-DNPH, whose melting point identifies the compound
+T: Triiodomethane test | A test with iodine in alkali that gives a pale yellow precipitate of CHI₃ with CH₃CO– and CH₃CH(OH)– compounds
+T: Methyl ketone | A ketone with a methyl group on the carbonyl carbon, RCOCH₃
 Q: Why are aldehydes oxidised easily but ketones are not? | An aldehyde has a hydrogen on the carbonyl carbon; a ketone has none, so oxidation would mean breaking a C–C bond.
 Q: What is seen when an aldehyde is warmed with Tollens' reagent? | A silver mirror forms.
 Q: What is seen when an aldehyde is warmed with Fehling's solution? | The blue solution gives a red precipitate.
@@ -16260,6 +18087,7 @@ Q: What is the overall equation for propanone with HCN? | CH₃COCH₃ + HCN →
 Q: Why does ethanal with KCN and dilute acid give a racemic mixture? | The planar carbonyl is attacked equally from both faces, giving equal amounts of two enantiomers.
 Q: What are the hazards of KCN? | It is highly toxic and releases poisonous HCN gas with acid.
 Q: How is a carbonyl compound identified from its 2,4-DNPH derivative? | Recrystallise the orange precipitate, measure its melting point and compare it with data for known derivatives.
+Q: Which groups give a positive triiodomethane test? | CH₃CO–, and CH₃CH(OH)–, which alkaline iodine oxidises to CH₃CO–.
 SUM: Aldehydes are readily oxidised to carboxylic acids, and ketones are not.
 SUM: Tollens' reagent gives a silver mirror and Fehling's solution a red precipitate with aldehydes, but no change with ketones.
 SUM: NaBH₄ in aqueous solution reduces aldehydes giving primary alcohols, while ketones give secondary alcohols, by nucleophilic addition of H⁻; the equations use 2[H].
@@ -16267,6 +18095,7 @@ SUM: With KCN then dilute acid, CN⁻ adds to the carbonyl carbon and the alkoxi
 SUM: Attack on the planar carbonyl group from either face gives a racemic mixture with aldehydes and unsymmetrical ketones.
 SUM: KCN is highly toxic and gives poisonous HCN with acid, so it needs careful handling in a fume cupboard.
 SUM: Carbonyl compounds have dipole–dipole forces and hydrogen bond to water, 2,4-DNPH gives an orange derivative whose melting point identifies them, and acidified dichromate oxidises aldehydes only.
+SUM: Alkaline iodine gives a pale yellow precipitate of triiodomethane, CHI₃, with ethanal, methyl ketones and alcohols containing CH₃CH(OH)–.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.8 "Aldehydes and ketones" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
@@ -16515,6 +18344,8 @@ O: Describe electrophilic substitution of benzene and the importance of nitratio
 O: Outline the mechanisms of nitration, including the nitronium ion, and of acylation using aluminium chloride
 O: Outline the mechanisms of halogenation and Friedel–Crafts alkylation of benzene, with equations for forming each electrophile
 O: Explain how groups already on the ring change its reactivity and the position of substitution, and use this to plan syntheses
+O: Describe the chlorination and bromination of benzene using a halogen carrier, and outline how the electrophile forms
+O: Name substituted aromatic compounds systematically, using locant numbers for the positions of the substituents
 REQ: aqa-a-level-chemistry:3.3.10.1.a @1
 REQ: aqa-a-level-chemistry:3.3.10.1.b @1,2
 REQ: aqa-a-level-chemistry:3.3.10.1.c @2
@@ -16535,6 +18366,8 @@ REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.20 @6
 REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.21 @6
 REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.22 @6
 REQ: pearson-a-level-chemistry-9ch0:topic-18a.4 @5
+REQ: cambridge-cambridge-a-level-chemistry-9701:30.1.2 @7
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.5 @8
 H: The structure of benzene @1
 HOOK: Kekulé is said to have pictured the ring of benzene after dreaming of a snake biting its own tail, but his drawing of alternating single and double bonds turned out to be wrong in one important way. Measuring the molecule with X-rays showed something that a ring of alternating bonds could never give. What do you predict the bond lengths turned out to be?
 P: Benzene, C₆H₆, has six carbon atoms in a **planar** hexagon. Each carbon forms three σ bonds, to two neighbouring carbons and to one hydrogen, and these bonds lie in one plane with all bond angles 120°. Each carbon also has one electron in a p orbital that points at right angles to the plane of the ring.
@@ -16617,6 +18450,30 @@ D: chem-nitration
 !: "Every substituent makes benzene react faster." Only electron-donating groups such as –OH and –NH₂ activate the ring; electron-withdrawing groups such as –NO₂ pull electron density out of it and slow electrophilic substitution down.
 M1@6: Nitrobenzene is brominated using bromine and a halogen carrier. What is the main organic product? | 3-bromonitrobenzene | 2-bromonitrobenzene | 4-bromonitrobenzene | 2,4,6-tribromonitrobenzene | The –NO₂ group withdraws electrons and directs the incoming group to the 3-position. The 2- and 4-positions are favoured by donating groups such as –OH.
 K: **Electron-donating groups** (–OH, –NH₂) activate the ring and direct to the 2- and 4-positions, so phenol brominates with no catalyst; **electron-withdrawing groups** (–NO₂, –COOCH₃) deactivate it and direct to the 3-position, which decides the order of steps in a synthesis.
+H: Halogenation of benzene @7
+P: A level only: Unlike an alkene, benzene does not decolourise bromine water: Br₂ is not a strong enough electrophile to disrupt the delocalised ring. Chlorine and bromine react with benzene at room temperature only when a **halogen carrier** is present, usually anhydrous aluminium chloride, AlCl₃, or aluminium bromide, AlBr₃ (iron filings also work, because they form iron(III) bromide with the bromine). One hydrogen atom is replaced and a **halogenoarene** (aryl halide) forms:
+- C₆H₆ + Br₂ → C₆H₅Br + HBr (bromobenzene)
+- C₆H₆ + Cl₂ → C₆H₅Cl + HCl (chlorobenzene)
+P: The halogen carrier accepts a lone pair from one atom of the halogen molecule, which polarises the X–X bond until it breaks to give a positive halogen ion, the electrophile: Br₂ + AlBr₃ → Br⁺ + AlBr₄⁻. The π electrons of the ring attack Br⁺ to give an arenium ion, which loses H⁺ to restore the delocalised ring. The H⁺ then reacts with AlBr₄⁻, H⁺ + AlBr₄⁻ → HBr + AlBr₃, so the carrier is regenerated and acts as a catalyst, just as AlCl₃ does in Friedel–Crafts acylation.
+X: Write equations for the formation of the electrophile and for the overall reaction when benzene reacts with chlorine in the presence of AlCl₃.
+> The carrier takes a chloride from Cl₂: Cl₂ + AlCl₃ → Cl⁺ + AlCl₄⁻.
+> The ring attacks Cl⁺, and the arenium ion loses H⁺, which joins AlCl₄⁻ to give HCl and AlCl₃ again.
+> Overall: C₆H₆ + Cl₂ → C₆H₅Cl + HCl, forming chlorobenzene.
+!: "AlCl₃ is used up when benzene is chlorinated." The H⁺ lost from the arenium ion reacts with AlCl₄⁻ to give HCl and AlCl₃ again, so the carrier is a catalyst and is not consumed.
+M1@7: Which reagents convert benzene into bromobenzene at room temperature? | Bromine with anhydrous AlBr₃ | Bromine water with no catalyst | Hydrogen bromide gas | Sodium bromide and dilute sulfuric acid | A halogen carrier such as AlBr₃ is needed to make the Br⁺ electrophile. Bromine water alone is too weak an electrophile for benzene, and HBr or bromide ions cannot supply a positive bromine species.
+K: With a **halogen carrier** (AlCl₃, AlBr₃ or iron), chlorine or bromine substitutes into benzene; the carrier forms the X⁺ electrophile and is regenerated, giving a **halogenoarene** and HX.
+H: Naming substituted aromatic compounds @8
+P: A level only: In a systematic name the ring carbons are numbered from 1 to 6, and each substituent is given a **locant**, the number of the carbon it is bonded to. The numbering is chosen to give the lowest possible set of locants. Groups such as nitro, chloro, bromo and methyl are written as prefixes in alphabetical order, with di- or tri- when a group appears more than once:
+- C₆H₄(NO₂)₂ with the nitro groups on alternate carbons is 1,3-dinitrobenzene, not 1,5-dinitrobenzene.
+- A ring with Br and Cl on opposite carbons is 1-bromo-4-chlorobenzene (bromo comes first in the alphabet, so it takes carbon 1).
+P: Some groups give the compound its parent name, and then the carbon carrying that group is always carbon 1: methylbenzene (C₆H₅CH₃), phenol (C₆H₅OH), phenylamine (C₆H₅NH₂) and benzoic acid (C₆H₅COOH). So 2,4-dinitromethylbenzene has its CH₃ group on carbon 1 and nitro groups on carbons 2 and 4, and 2,4,6-tribromophenol has bromine on both carbons next to the –OH and on the carbon opposite it. When the ring is itself a substituent on a chain, it is called the **phenyl** group, C₆H₅–, as in phenylethanone, C₆H₅COCH₃.
+X: Name the compound in which a benzene ring carries one CH₃ group and two NO₂ groups, with a nitro group on each of the two carbons next to the CH₃.
+> The parent is methylbenzene, so the carbon bonded to CH₃ is carbon 1.
+> The two neighbouring carbons are numbered 2 and 6, whichever way round the ring is counted.
+> The name is 2,6-dinitromethylbenzene.
+!: "1,5-dichlorobenzene and 1,3-dichlorobenzene are two different compounds." Counting round the ring the other way turns 1,5 into 1,3, so they are the same molecule, and the lower locants, 1,3, are used in the name.
+M1@8: Methylbenzene is nitrated three times, so that each carbon next to the CH₃ and the carbon opposite it carries an NO₂ group. What is the systematic name of the product? | 2,4,6-trinitromethylbenzene | 1,3,5-trinitromethylbenzene | 2,3,4-trinitromethylbenzene | 3,4,5-trinitromethylbenzene | The CH₃ carbon is carbon 1, its neighbours are 2 and 6, and the opposite carbon is 4. The other names either put a nitro group on carbon 1, which carries the CH₃, or describe groups on the wrong carbons.
+K: Number the ring to give each substituent a **locant**, using the lowest set; with methylbenzene, phenol, phenylamine or benzoic acid as parent, the carbon carrying that group is carbon 1, and C₆H₅– as a substituent is **phenyl**.
 EXAM3#chemistry-u21-124-e1@2: Explain, using enthalpy changes of hydrogenation, why benzene is more stable than cyclohexa-1,3,5-triene. | 3 | Hydrogenating one C=C in cyclohexene releases 120 kJ mol⁻¹, so a triene with three C=C bonds should release 360 kJ mol⁻¹. The measured value for benzene is 208 kJ mol⁻¹, which is less exothermic by 152 kJ mol⁻¹. This shows benzene is more stable than the triene because of delocalisation of its π electrons. | Triene would release 360 kJ mol⁻¹ (3 × 120 kJ mol⁻¹ for cyclohexene) ; Measured value for benzene is 208 kJ mol⁻¹, less exothermic by 152 kJ mol⁻¹ ; → Benzene is more stable than the triene because of delocalisation of its π electrons | Comparing benzene with cyclohexane ; Saying benzene has weaker bonds, so it releases less energy ; Quoting the enthalpies with no comparison |  | The first mark is the predicted value for three C=C bonds, the second is the measured value and the difference, and the last links this to extra stability from delocalisation.
 EXAM4#chemistry-u21-124-e2@4: Outline the mechanism for the nitration of benzene, including the formation of the electrophile. | 4 | Concentrated sulfuric acid reacts with nitric acid to form the electrophile: HNO₃ + 2H₂SO₄ → NO₂⁺ + 2HSO₄⁻ + H₃O⁺. A pair of electrons from the delocalised ring is donated to NO₂⁺, forming the arenium ion. The intermediate loses H⁺ from the carbon bearing the nitro group, restoring the delocalised ring and forming nitrobenzene. The H⁺ reacts with HSO₄⁻ to regenerate the sulfuric acid catalyst. | Nitric acid reacts with concentrated sulfuric acid to form NO₂⁺ ; A pair of electrons from the delocalised ring is donated to NO₂⁺, forming the arenium ion ; The intermediate loses H⁺, restoring the delocalised ring and forming nitrobenzene ; H⁺ reacts with HSO₄⁻ to regenerate the sulfuric acid catalyst | Using NO₂ or NO₃⁻ as the electrophile ; Showing the arrow from the nitrogen to the ring ; Saying sulfuric acid is used up |  | One mark for each stage: making NO₂⁺, attack by the ring's π electrons to form the arenium ion, loss of H⁺ to restore the ring, and regeneration of the catalyst. The arrow starts at the ring's π electrons.
 EXAM3#chemistry-u21-124-e3@3: Outline how phenylamine is made from benzene in two steps, giving the reagents and conditions. | 3 | Benzene is nitrated with concentrated nitric acid and concentrated sulfuric acid to form nitrobenzene. The temperature is kept below 55 °C so that only one nitro group is added. The nitrobenzene is then reduced with tin and concentrated hydrochloric acid, followed by sodium hydroxide, to form phenylamine. | Nitration with concentrated nitric acid and concentrated sulfuric acid forms nitrobenzene ; Temperature kept below 55 °C so only one nitro group is added ; Reduction of nitrobenzene with tin and concentrated hydrochloric acid, then sodium hydroxide, forms phenylamine | Trying to add –NH₂ to benzene in one step with ammonia ; Using a temperature above 55 °C ; Reducing with only hydrogen gas and no conditions |  | The first step is nitration, kept below 55 °C so monosubstitution results. The second is reduction of the nitro group, and alkali is then added to free the amine from its salt.
@@ -16635,6 +18492,10 @@ T: Halogen carrier | A catalyst such as AlCl₃, AlBr₃ or FeBr₃ that pulls a
 T: Friedel–Crafts alkylation | Substitution of an alkyl group onto an arene, using a halogenoalkane and anhydrous AlCl₃ to form a carbocation electrophile
 T: Directing effect | The way a group already on a benzene ring decides which ring position the next electrophile substitutes
 T: Electron-donating group | A group such as –OH or –NH₂ that feeds electron density into the ring, activating it and directing to the 2- and 4-positions
+T: Halogen carrier | A catalyst such as AlCl₃, AlBr₃ or FeBr₃ that accepts a lone pair from a halogen molecule to form a positive halogen electrophile
+T: Halogenoarene | A compound with a halogen atom bonded directly to a benzene ring, such as bromobenzene; also called an aryl halide
+T: Locant | A number in a name showing which carbon atom a substituent is bonded to
+T: Phenyl group | The C₆H₅– group, used when a benzene ring is a substituent on a chain
 Q: What is the C–C bond length in benzene? | 0.139 nm, between a single bond (0.154 nm) and a double bond (0.134 nm).
 Q: Why is benzene more stable than cyclohexa-1,3,5-triene? | Its π electrons are delocalised over the whole ring.
 Q: How much more stable is benzene, using hydrogenation data? | 152 kJ mol⁻¹: 3 × 120 = 360, and 360 − 208 = 152.
@@ -16644,6 +18505,8 @@ Q: What is the electrophile in nitration? | The nitronium ion, NO₂⁺.
 Q: What reagents are used in Friedel–Crafts acylation? | An acyl chloride and anhydrous aluminium chloride, AlCl₃.
 Q: Why is nitration important in synthesis? | It makes explosives and, after reduction, amines such as phenylamine.
 Q: Why does phenol react with bromine water when benzene does not? | An oxygen lone pair overlaps into the ring, raising its electron density so it can polarise and attack Br₂ without a catalyst.
+Q: Why is a halogen carrier needed to brominate benzene? | It polarises Br₂ and forms Br⁺, an electrophile strong enough to attack the stable delocalised ring.
+Q: Which carbon is carbon 1 in the name 4-nitrophenol? | The ring carbon bonded to the –OH group; the nitro group is on the carbon opposite it.
 SUM: Benzene is a planar ring with 120° bond angles and equal C–C bonds of 0.139 nm, because its p electrons are delocalised.
 SUM: Benzene's enthalpy of hydrogenation shows it is about 152 kJ mol⁻¹ more stable than cyclohexa-1,3,5-triene.
 SUM: Substitution is preferred to addition because it keeps the delocalised ring and its stability.
@@ -16651,8 +18514,89 @@ SUM: Benzene undergoes electrophilic substitution, replacing one hydrogen at a t
 SUM: Nitration uses NO₂⁺ made from concentrated HNO₃ and H₂SO₄, below 55 °C, and is used for explosives and amines.
 SUM: Friedel–Crafts acylation uses an acyl chloride and AlCl₃, which makes the acylium ion, to form aromatic ketones.
 SUM: Halogen carriers and AlCl₃ make the X⁺ and CH₃⁺ electrophiles for halogenation and alkylation, and groups on the ring change its reactivity and direct new groups to the 2-, 3- or 4-position.
+SUM: Benzene reacts with chlorine or bromine only with a halogen carrier such as AlCl₃ or AlBr₃, which forms the X⁺ electrophile and is regenerated.
+SUM: Substituted arenes are named with locants giving the lowest set of numbers; with a parent such as phenol or methylbenzene, its group sits on carbon 1.
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.10.1 "Bonding" and 3.3.10.2 "Electrophilic substitution" | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
+
+## Phenol and activated aromatic rings
+TIER: AI-checked
+S: Phenol, C₆H₅OH, has an –OH group bonded directly to a benzene ring, and the ring and the oxygen change each other's behaviour. A lone pair on the oxygen spreads into the ring's delocalised system, so the ring is much richer in electrons than benzene and reacts with bromine water and with dilute nitric acid without any catalyst. The –OH group on a ring also gives a violet colour with neutral iron(III) chloride, a quick test that separates phenols from alcohols. Phenylamine behaves the same way with bromine water, because the lone pair on its nitrogen is drawn into the ring too.
+LV: A level · AS and A level
+O: Use neutral iron(III) chloride solution to identify a phenol and tell it apart from an alcohol
+O: Explain why phenol reacts with bromine water far more readily than benzene, and describe how phenylamine reacts with bromine water
+O: Describe the nitration of phenol using dilute nitric acid and compare its conditions with those needed for benzene
+REQ: pearson-a-level-chemistry-9ch0:topic-18a.6 @2
+REQ: cambridge-cambridge-a-level-chemistry-9701:34.2.2 @2
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.19 @3
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.41 @3
+H: The iron(III) chloride test for phenols @1
+HOOK: Add a few drops of a pale orange solution to a colourless liquid taken from an antiseptic, and the mixture turns deep violet at once. Before you read on, think: which part of the antiseptic molecule could be reacting, and why does ethanol, which also has an –OH group, give no colour at all?
+P: A level only: In a **phenol** the –OH group is bonded directly to a carbon atom of a benzene ring, as in phenol itself, C₆H₅OH. In an alcohol the –OH group is on a carbon that is not part of the ring. Phenylmethanol, C₆H₅CH₂OH, has a benzene ring but is an alcohol, because a CH₂ group sits between the ring and the –OH group.
+P: A level only: A phenol is identified by adding a few drops of **neutral iron(III) chloride solution**, FeCl₃(aq), to the sample at room temperature:
+- a phenol gives an intense **violet (purple) colour**, from a complex formed between iron(III) ions and the phenol;
+- an alcohol, including phenylmethanol, gives no violet colour, and only the pale orange of the iron(III) chloride is seen.
+X: A compound with formula C₇H₈O gives a violet colour with neutral iron(III) chloride solution. Is it phenylmethanol or a methylphenol? Explain.
+> Both fit C₇H₈O: phenylmethanol is C₆H₅CH₂OH and a methylphenol is CH₃C₆H₄OH.
+> A violet colour shows an –OH group bonded directly to the ring, which makes the compound a phenol.
+> So it is a methylphenol; phenylmethanol is an alcohol and would give no violet colour.
+!: "Any compound with a benzene ring and an –OH group gives a violet colour with iron(III) chloride." The –OH group must be bonded to a ring carbon. In phenylmethanol it is on a CH₂ group, so the compound behaves as an alcohol and gives no colour.
+M1@1: What is seen when neutral iron(III) chloride solution is added to phenol? | A violet colour forms | A silver mirror forms | A white precipitate forms | Steamy fumes are given off | Phenols form a violet complex with iron(III) ions. A silver mirror is the Tollens' result for an aldehyde, a white precipitate forms when phenol reacts with bromine water, and steamy fumes come from an –OH group reacting with PCl₅.
+DNEED: Two test tubes side by side after adding neutral iron(III) chloride solution: the phenol tube deep violet, the phenylmethanol tube pale orange, each labelled with the structure of the compound
+K: Neutral **iron(III) chloride** solution gives a **violet colour** with a **phenol** (–OH on a ring carbon) but not with an alcohol.
+H: Bromination of phenol and phenylamine @2
+P: A level only: Benzene reacts with bromine only when a halogen carrier is present. Phenol needs no carrier: shaken with **bromine water** at room temperature, it decolourises the orange solution immediately and gives a **white precipitate** of **2,4,6-tribromophenol**, which smells of antiseptic:
+- C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr
+P: The cause is a lone pair on the oxygen atom. A p orbital holding one of its lone pairs overlaps with the π system of the ring, so the lone pair is partly **delocalised** into the ring and the **electron density** of the ring increases, most of all at carbons 2, 4 and 6. This electron-rich ring polarises an approaching Br₂ molecule strongly enough to attack it directly, so no carrier is needed, and all three activated positions are substituted.
+P: **Phenylamine**, C₆H₅NH₂, has a lone pair on its nitrogen atom that is drawn into the ring in the same way. With bromine water at room temperature it also removes the orange colour at once and gives a white precipitate of **2,4,6-tribromophenylamine**: C₆H₅NH₂ + 3Br₂ → C₆H₂Br₃NH₂ + 3HBr.
+D: chem-benzene-structure
+X: Calculate the mass of 2,4,6-tribromophenol that can form from 0.94 g of phenol (M_r of phenol = 94; M_r of 2,4,6-tribromophenol = 331).
+> Amount of phenol = 0.94 ÷ 94 = 0.010 mol.
+> One mole of phenol gives one mole of 2,4,6-tribromophenol, so 0.010 mol of product can form.
+> Mass = 0.010 × 331 = 3.31 g.
+!: "Phenol decolourises bromine water because, like an alkene, it adds bromine across a double bond." The delocalised ring is kept: hydrogen atoms on the ring are replaced by bromine atoms, a substitution, and HBr is the other product.
+M1@2: What is the organic product when phenol is shaken with excess bromine water? | 2,4,6-tribromophenol | Bromobenzene | 3-bromophenol | 1,2-dibromocyclohexanol | The activated ring is substituted at carbons 2, 4 and 6, where the electron density is highest. The –OH group is not replaced, position 3 is not activated, and the ring does not undergo addition.
+NUM2@2: Phenylamine reacts with excess bromine water. Calculate the mass, in g, of 2,4,6-tribromophenylamine formed from 0.93 g of phenylamine (M_r of phenylamine = 93; M_r of 2,4,6-tribromophenylamine = 330). | 3.30 | 0.02 | g | Amount of phenylamine = 0.93 ÷ 93 = 0.010 mol. Each mole gives one mole of product, so the mass is 0.010 × 330 = 3.30 g.
+SA2@2: Explain why phenol reacts with bromine water at room temperature but benzene does not. | A lone pair on the oxygen of phenol is partly delocalised into the ring, which increases the electron density of the ring. The ring can then polarise bromine molecules and attack them without a halogen carrier, whereas benzene's ring is not electron-rich enough. | Oxygen lone pair is partly delocalised into the ring, increasing its electron density ; The electron-rich ring polarises Br₂ and reacts with no halogen carrier
+K: A lone pair on O (phenol) or N (phenylamine) is **delocalised into the ring**, raising its electron density, so bromine water substitutes at carbons 2, 4 and 6 without a carrier, giving a **white precipitate**.
+H: Nitration of phenol @3
+P: A level only: Nitrating benzene needs concentrated nitric and sulfuric acids to make the nitronium ion, NO₂⁺. Because the ring of phenol is activated, much milder conditions work: **dilute nitric acid** at room temperature puts a single nitro group onto the ring, and two isomers form together, **2-nitrophenol** and **4-nitrophenol**:
+- C₆H₅OH + HNO₃ → C₆H₄(OH)NO₂ + H₂O
+P: The nitro group enters at carbon 2 or carbon 4 because the oxygen lone pair raises the electron density most at the carbons next to and opposite the –OH group (carbon 6 is equivalent to carbon 2). With concentrated nitric acid the reactive ring would be substituted three times, giving 2,4,6-trinitrophenol, so dilute acid is used to stop after one nitro group. The two isomers are then separated, for example by chromatography.
+D: chem-nitration
+X: Write an equation for the formation of 4-nitrophenol from phenol, and state how the conditions differ from those for nitrating benzene.
+> C₆H₅OH + HNO₃ → HOC₆H₄NO₂ + H₂O, with the NO₂ group on the carbon opposite the –OH group.
+> Phenol needs only dilute nitric acid at room temperature.
+> Benzene needs concentrated nitric acid and concentrated sulfuric acid, kept below 55 °C, to generate the nitronium ion.
+!: "Phenol needs the same nitrating mixture as benzene." The oxygen lone pair activates its ring, so dilute nitric acid alone is enough; the concentrated mixture would add three nitro groups.
+M1@3: Which conditions are used to nitrate phenol, giving 2-nitrophenol and 4-nitrophenol? | Dilute nitric acid at room temperature | Concentrated nitric and sulfuric acids at 50 °C | Nitric acid with anhydrous aluminium chloride | Sodium nitrate in aqueous sodium hydroxide | Phenol's activated ring reacts with dilute nitric acid alone. The concentrated mixture is needed for benzene and would nitrate phenol three times; AlCl₃ is not used for nitration, and nitrate ions in alkali give no NO₂⁺.
+MS1@3: Which statements about the nitration of phenol are correct? | Dilute nitric acid is enough, with no sulfuric acid ; The products are 2-nitrophenol and 4-nitrophenol | The nitro group goes mainly to carbon 3 ; A halogen carrier is needed as a catalyst | The oxygen lone pair activates carbons 2, 4 and 6, so dilute nitric acid gives a mixture of 2- and 4-nitrophenol. Carbon 3 is not activated, and no halogen carrier is involved in nitration.
+K: Phenol is nitrated by **dilute nitric acid** at room temperature, giving **2-nitrophenol** mixed with **4-nitrophenol**; benzene needs concentrated HNO₃ and H₂SO₄.
+EXAM3#chemistry-u21-203-e1@2: Explain why phenol reacts with bromine water at room temperature but benzene does not. | 3 | One of the lone pairs on the oxygen atom of phenol is partly delocalised into the π system of the ring. This increases the electron density of the ring, especially at carbons 2, 4 and 6. The ring can therefore polarise bromine molecules and attack them without a halogen carrier, which benzene cannot do. | An oxygen lone pair is partly delocalised into the ring's π system ; The electron density of the ring increases, especially at carbons 2, 4 and 6 ; → The ring polarises Br₂ and reacts with no halogen carrier, unlike benzene | Saying the –OH group itself reacts with bromine ; Saying phenol has more double bonds than benzene ; Describing addition of bromine across the ring |  | The first mark is for the source of the extra electrons, the oxygen lone pair; the second for its effect on the ring; and the last links this to bromine reacting without a carrier.
+EXAM3#chemistry-u21-203-e2@1: Describe a chemical test to distinguish phenol from phenylmethanol, C₆H₅CH₂OH. | 3 | Add a few drops of neutral iron(III) chloride solution to each compound. Phenol gives a violet colour. Phenylmethanol, an alcohol, gives no violet colour and the solution stays pale orange. | Add neutral iron(III) chloride solution to each ; Phenol gives a violet (purple) colour ; Phenylmethanol gives no violet colour, staying pale orange | Using Tollens' reagent, which reacts with neither ; Saying phenylmethanol is a phenol because it has a benzene ring ; Giving a result without naming the reagent |  | Iron(III) chloride gives a violet colour only when –OH is bonded to a ring carbon. In phenylmethanol a CH₂ group separates the –OH from the ring, so no colour forms.
+EXAM3#chemistry-u21-203-e3@3: Give the conditions and the organic products when phenol is nitrated with dilute nitric acid, and explain why these conditions are milder than those needed for benzene. | 3 | Phenol reacts with dilute nitric acid at room temperature, giving 2-nitrophenol mixed with 4-nitrophenol. A lone pair on the oxygen is partly delocalised into the ring, so the ring has a higher electron density than benzene and is attacked more easily. | Dilute nitric acid at room temperature ; Products are 2-nitrophenol and 4-nitrophenol ; Oxygen lone pair delocalised into the ring raises its electron density, so it is more reactive than benzene | Giving concentrated nitric and sulfuric acids ; Giving 3-nitrophenol as a product ; Saying the –OH group is replaced by NO₂ |  | One mark each for the conditions, the two isomers, and the reason, which is the activation of the ring by the oxygen lone pair.
+EV: established | Neutral iron(III) chloride solution gives a violet colour with phenols but not with alcohols.
+EV: established | Phenol and phenylamine react with bromine water at room temperature without a catalyst, giving white precipitates of 2,4,6-tribromo products, because a lone pair is delocalised into the ring.
+EV: established | Phenol is nitrated by dilute nitric acid at room temperature, giving 2-nitrophenol and 4-nitrophenol.
+T: Phenol | A compound with an –OH group bonded directly to a carbon atom of a benzene ring
+T: Iron(III) chloride test | Adding neutral FeCl₃(aq), which gives a violet colour with a phenol
+T: Activated ring | A benzene ring with raised electron density, from a lone pair delocalised into it, so it reacts more readily with electrophiles
+T: Phenylamine | C₆H₅NH₂, an amine whose nitrogen is bonded directly to a benzene ring
+T: 2,4,6-tribromophenol | The white precipitate formed when phenol reacts with bromine water
+Q: What colour does a phenol give with neutral iron(III) chloride solution? | Violet (purple).
+Q: Why does phenylmethanol give no colour with iron(III) chloride? | Its –OH group is on a CH₂ group, not on the ring, so it is an alcohol.
+Q: What is seen when phenol is shaken with bromine water? | The orange colour disappears and a white precipitate of 2,4,6-tribromophenol forms.
+Q: Why is the ring of phenol more reactive than benzene? | An oxygen lone pair is partly delocalised into the ring, increasing its electron density.
+Q: What forms when phenylamine reacts with bromine water? | A white precipitate of 2,4,6-tribromophenylamine, and HBr.
+Q: What products form when phenol reacts with dilute nitric acid? | 2-nitrophenol together with 4-nitrophenol.
+SUM: Neutral iron(III) chloride gives a violet colour with a phenol, whose –OH is on a ring carbon, but not with an alcohol.
+SUM: An oxygen lone pair delocalised into the ring makes phenol far more reactive towards electrophiles than benzene.
+SUM: Phenol decolourises bromine water at room temperature, giving a white precipitate of 2,4,6-tribromophenol and HBr.
+SUM: Phenylamine reacts with bromine water in the same way, giving 2,4,6-tribromophenylamine.
+SUM: Dilute nitric acid at room temperature nitrates phenol to 2-nitrophenol mixed with 4-nitrophenol.
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 18A "Arenes – benzene" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 34.2 "Phenylamine and azo compounds" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OCR, A level Chemistry A (H432) specification, section 6.1.1 "Aromatic compounds" | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
 
 ## Preparing amines and their basic properties
 TIER: Expert-reviewed
@@ -16756,12 +18700,16 @@ O: Explain why amines are nucleophiles, and outline the mechanism of their subst
 O: Describe the structure and uses of quaternary ammonium salts as cationic surfactants
 O: Outline how acyl chlorides and acid anhydrides form amides from ammonia and from primary amines, using addition–elimination
 O: Describe how primary amines such as butylamine act as ligands, forming complex ions with copper(II) ions in solution
+O: Describe how amides are reduced to amines by LiAlH₄
+O: Describe how primary amides are dehydrated to nitriles with phosphorus pentoxide
 REQ: aqa-a-level-chemistry:3.3.11.3.a @1
 REQ: aqa-a-level-chemistry:3.3.11.3.b @1
 REQ: aqa-a-level-chemistry:3.3.11.3.c @2
 REQ: aqa-a-level-chemistry:3.3.11.3.d @3
 REQ: aqa-a-level-chemistry:3.3.11.3.e @1,3
 REQ: pearson-a-level-chemistry-9ch0:topic-18b.2 @4
+REQ: cambridge-cambridge-a-level-chemistry-9701:34.1.4 @5
+REQ: ccea-a-level-chemistry:5.8.3 @6
 H: Amines as nucleophiles @1
 HOOK: Ammonia will bond to a proton, to boron trifluoride and to the carbon atom of a halogenoalkane. Before you read on, think: what do these three attacks have in common, and which feature of the ammonia molecule is doing the work each time?
 P: A level only: a **nucleophile** is a species that donates a pair of electrons to form a new covalent bond to an electron-poor atom, most often a carbon with a partial positive charge. Ammonia and every amine have a lone pair on nitrogen, so all of them are nucleophiles. The same lone pair accepts a proton when the amine is acting as a base, and attacks carbon when it is acting as a nucleophile.
@@ -16822,6 +18770,17 @@ D: chem-amine-classes
 !: "The amine bonds to copper through a carbon atom." Only the nitrogen has a lone pair to donate, so the dative bond always runs from nitrogen to the copper ion.
 M1@4: What is seen when excess butylamine is added to copper(II) sulfate solution? | A pale blue precipitate forms, then dissolves to a deep blue solution | A white precipitate forms and stays there, even in excess | The solution turns colourless and a gas is given off steadily | A green precipitate forms, then slowly turns brown in the air | The amine first acts as a base, giving copper(II) hydroxide. In excess it acts as a ligand, replacing water ligands to form a deep blue complex ion that is soluble.
 K: An amine can be a **ligand**: its nitrogen lone pair forms a dative bond to Cu²⁺, so excess butylamine turns the pale blue hydroxide precipitate into a deep blue complex ion.
+H: Reducing amides to amines @5
+P: A level only: an amide can be turned back into an amine by **reduction**. Lithium tetrahydridoaluminate, LiAlH₄, in dry ether, removes the oxygen of the C=O group and replaces it with two hydrogen atoms, so –CONH₂ becomes –CH₂NH₂: CH₃CONH₂ + 4[H] → CH₃CH₂NH₂ + H₂O.
+P: A level only: the carbon chain keeps its length, and whatever was on the nitrogen stays there. A primary amide gives a primary amine, while an N-substituted amide gives a secondary amine: CH₃CONHCH₃ + 4[H] → CH₃CH₂NHCH₃ + H₂O.
+D: chem-carbonyl-reactivity
+M2@5: Which product forms when ethanamide, CH₃CONH₂, is reduced with LiAlH₄ in dry ether? | Ethylamine, CH₃CH₂NH₂ | Methylamine, CH₃NH₂ | Ethanenitrile, CH₃CN | Ethanoic acid, CH₃COOH | Reduction swaps the C=O oxygen for two hydrogens, so –CONH₂ becomes –CH₂NH₂ and the two-carbon chain is kept. A nitrile forms by dehydration, and the acid by hydrolysis.
+K: **LiAlH₄** in dry ether reduces an amide to an amine with the same number of carbons, turning –CONH₂ into –CH₂NH₂.
+H: Dehydrating amides to nitriles @6
+P: A level only: heating a primary amide with **phosphorus pentoxide**, P₄O₁₀ (also called phosphorus(V) oxide), removes a molecule of water from the –CONH₂ group and leaves a nitrile: CH₃CONH₂ → CH₃CN + H₂O. Phosphorus pentoxide is a powerful drying agent that takes up the water, and the nitrile is distilled off as it forms.
+P: A level only: this is a **dehydration** reaction. The carbon chain length is unchanged, so ethanamide gives ethanenitrile, and the nitrile can then be reduced to an amine or hydrolysed to a carboxylic acid.
+M2@6: What forms when propanamide, CH₃CH₂CONH₂, is heated with phosphorus pentoxide? | Propanenitrile, CH₃CH₂CN | Propylamine, CH₃CH₂CH₂NH₂ | Propanoic acid, CH₃CH₂COOH | Ethanenitrile, CH₃CN | Phosphorus pentoxide removes H₂O from the amide group, leaving –C≡N on the same three-carbon chain. The amine needs a reducing agent and the acid needs hydrolysis.
+K: Heating a primary amide with **phosphorus pentoxide** removes water and gives a nitrile with the same number of carbons.
 EXAM3#chemistry-u21-126-e1@1: Explain why heating bromoethane with a limited amount of ammonia gives a mixture of products. | 3 | Ethylamine formed still has a lone pair on nitrogen, so it is also a nucleophile. It attacks more bromoethane, forming secondary and then tertiary amines. Substitution can continue to a quaternary ammonium salt, so a mixture forms. | Ethylamine formed still has a lone pair on nitrogen, so it is also a nucleophile ; It attacks more bromoethane, forming secondary and then tertiary amines ; → Substitution can continue to a quaternary ammonium salt, so a mixture forms | Saying the first product is unstable ; Saying ammonia reacts with itself ; Describing the products without giving a reason |  | The first mark is for why the product reacts again (a lone pair, so a nucleophile), the second for the products formed, and the last for the link to a mixture.
 EXAM3#chemistry-u21-126-e2@2: Describe the structure of a quaternary ammonium cationic surfactant and give one use of such compounds. | 3 | It has a long non-polar hydrocarbon chain. This is joined to a positively charged nitrogen atom bonded to four carbon groups. They are used in fabric conditioners. | Long non-polar hydrocarbon chain ; Positively charged nitrogen bonded to four carbon groups ; Use such as fabric conditioner (or hair conditioner) | Saying the nitrogen is bonded to four hydrogen atoms ; Describing the head as negatively charged ; Giving a use of soap in place of a cationic surfactant |  | A cationic surfactant has two parts: a long hydrocarbon tail and a head with a positive charge, where nitrogen has four carbon bonds. The third mark is for any correct use, such as fabric or hair conditioner.
 EXAM4#chemistry-u21-126-e3@3: Outline the mechanism of the reaction between ethanoyl chloride and ethylamine. | 4 | The lone pair on nitrogen attacks the δ+ carbonyl carbon. The C=O π electrons move onto oxygen, forming an intermediate with O⁻ and N⁺. The C=O bond reforms and chloride leaves. Loss of H⁺ from nitrogen gives N-ethylethanamide. | Lone pair on nitrogen attacks the δ+ carbonyl carbon ; C=O π electrons move onto oxygen, forming an intermediate with O⁻ and N⁺ ; C=O bond reforms and chloride leaves ; Loss of H⁺ from nitrogen gives N-ethylethanamide | Showing the C–Cl bond breaking before nitrogen attacks ; Missing out the intermediate ; Giving ethyl ethanoate as the product |  | There are four steps to credit: attack of the lone pair, the intermediate with a negative oxygen and a positive nitrogen, reformation of C=O with loss of chloride, and loss of H⁺ to give the amide. Curly arrows start at a lone pair or bond and end at an atom or bond.
@@ -16836,6 +18795,8 @@ T: Acyl chloride | A compound with the group R–COCl, which reacts readily with
 T: Acid anhydride | A compound with the group R–CO–O–CO–R, which reacts like an acyl chloride but more gently
 T: Addition–elimination | A two-stage mechanism: a nucleophile adds to C=O, then a leaving group departs
 T: Ligand | A molecule or ion that donates a lone pair to a metal ion to form a dative covalent bond
+T: Lithium tetrahydridoaluminate | LiAlH₄, a reducing agent used in dry ether that reduces amides and nitriles to amines
+T: Dehydration | A reaction that removes a molecule of water from a compound
 Q: Why are amines nucleophiles? | The nitrogen atom has a lone pair that can be donated to an electron-poor atom.
 Q: What forms when ammonia reacts with bromoethane? | Ethylamine, a primary amine, formed with bromide as the ion lost.
 Q: Why can the reaction of ammonia with a halogenoalkane give a mixture? | Each amine formed still has a lone pair, so it can react again.
@@ -16845,6 +18806,8 @@ Q: Name a use of a cationic surfactant. | Fabric conditioner, or hair conditione
 Q: What does ethanoyl chloride form with ammonia? | Ethanamide, CH₃CONH₂, along with hydrogen chloride taken up as NH₄Cl.
 Q: Why is it called addition–elimination? | The nucleophile first adds to C=O, then a leaving group is eliminated as C=O reforms.
 Q: How does butylamine bond to a copper(II) ion? | Through a dative covalent bond, using the lone pair on its nitrogen atom.
+Q: What does LiAlH₄ do to an amide? | It reduces it to an amine with the same carbon chain, turning C=O into CH₂.
+Q: What is made when a primary amide is heated with phosphorus pentoxide? | A nitrile, as water is removed from the –CONH₂ group.
 SUM: Amines are nucleophiles because the lone pair on nitrogen can attack an electron-poor carbon atom.
 SUM: Ammonia reacts with a halogenoalkane by nucleophilic substitution, and each product can react again to give primary, secondary and tertiary amines.
 SUM: The last stage gives a quaternary ammonium salt, whose nitrogen has no lone pair and no hydrogen.
@@ -16852,6 +18815,8 @@ SUM: Quaternary ammonium salts with a long chain are cationic surfactants, used 
 SUM: Ammonia and primary amines react with acyl chlorides and acid anhydrides by addition–elimination to form amides.
 SUM: The mechanism has the nitrogen lone pair attacking C=O, an intermediate with O⁻ and N⁺, then loss of chloride and of H⁺.
 SUM: Amines use the nitrogen lone pair to act as ligands, forming deep blue complex ions with copper(II) ions.
+SUM: Amides are reduced to amines by LiAlH₄ in dry ether, keeping the same number of carbon atoms.
+SUM: Primary amides are dehydrated to nitriles by heating with phosphorus pentoxide, P₄O₁₀.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.11.3 "Nucleophilic properties" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
@@ -17021,6 +18986,426 @@ SUM: The delocalised ring is not oxidised, but the side-chain carbon next to the
 SUM: Any side-chain with a hydrogen on the benzylic carbon is cut back to one COOH, and dimethylbenzenes give dicarboxylic acids.
 SRC: Eduqas, A level Chemistry specification, topic OA2 "Aromatic compounds", statement 22 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 SRC: OpenStax, Organic Chemistry, section 16.8 "Oxidation of Aromatic Compounds" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/16-8-oxidation-of-aromatic-compounds
+
+## Decarboxylation with soda lime
+TIER: AI-checked
+S: A carboxylic acid can be made to lose its COOH group as carbon dioxide, leaving a hydrocarbon one carbon shorter. The reaction is called decarboxylation, and in the lab it is done by heating the acid or its sodium salt with soda lime. It is a useful way to shorten a carbon chain, and it also explains how methane can be made from ethanoic acid.
+LV: A level · AS and A level
+O: Describe the decarboxylation of carboxylic acids and their salts by heating with soda lime
+O: Predict the products of decarboxylation and use the reaction to shorten a carbon chain
+REQ: eduqas-a-level-chemistry:topic-oa2.23 @1,2
+H: Losing carbon dioxide @1
+P: In **decarboxylation** the –COOH group is removed and replaced by a hydrogen atom, so the product has one carbon fewer than the acid. The carbon removed leaves as carbon dioxide, which is trapped by the alkali as a carbonate.
+P: The usual reagent is **soda lime**, a solid mixture of sodium hydroxide and calcium oxide. The sodium salt of the acid is mixed with soda lime and heated strongly:
+- CH₃COONa + NaOH → CH₄ + Na₂CO₃ (sodium ethanoate gives methane)
+- C₆H₅COONa + NaOH → C₆H₆ + Na₂CO₃ (sodium benzoate gives benzene)
+DNEED: The reaction CH₃COONa + NaOH → CH₄ + Na₂CO₃ drawn with displayed formulae: the COO⁻Na⁺ group of sodium ethanoate ringed in red with an arrow to Na₂CO₃ labelled "carboxyl carbon leaves as carbonate", and an H from NaOH shown joining the CH₃ to make CH₄, with the label "one carbon fewer".
+P: The free acid can be used as well: it is first neutralised by the sodium hydroxide, and the salt is then decarboxylated. Overall, RCOOH + 2NaOH → RH + Na₂CO₃ + H₂O.
+D: chem-alkanes-series
+X: Write an equation for the decarboxylation of sodium propanoate with soda lime, and name the organic product.
+> Sodium propanoate is CH₃CH₂COONa, with three carbons.
+> The COONa group is replaced by H, leaving CH₃CH₃, which is ethane, with two carbons.
+> CH₃CH₂COONa + NaOH → CH₃CH₃ + Na₂CO₃.
+!: "Decarboxylation gives an alkane with the same number of carbons as the acid." The carbon in the COOH group is lost as carbonate, so the hydrocarbon has one carbon fewer.
+M1@1: Which organic product forms when sodium butanoate is heated with soda lime? | Propane | Butane | Butanoic acid | Propene | Sodium butanoate, CH₃CH₂CH₂COONa, loses its carboxylate carbon as sodium carbonate, so the product is CH₃CH₂CH₃, propane. The chain gets shorter by one carbon and no double bond forms.
+K: **Decarboxylation** with **soda lime** replaces –COOH by H, giving a hydrocarbon one carbon shorter and sodium carbonate.
+H: Decarboxylation in synthesis @2
+P: Most reactions in organic synthesis add carbons or keep the chain the same length. Decarboxylation is one of the few that removes exactly one carbon, so it can be used to step down from an acid to a shorter hydrocarbon. Combined with oxidation of a primary alcohol to a carboxylic acid, it turns an alcohol into an alkane with one fewer carbon.
+DNEED: A two-step synthesis scheme: propan-1-ol, CH₃CH₂CH₂OH, arrow labelled "acidified K₂Cr₂O₇, heat under reflux" to propanoic acid, CH₃CH₂COOH, then arrow labelled "soda lime, heat strongly" to ethane, CH₃CH₃, with a counter beneath each structure showing 3 C, 3 C and 2 C.
+P: The reaction also helps to identify an unknown acid: the hydrocarbon formed reveals the carbon skeleton that was attached to the COOH group.
+X: Plan a two-step route from propan-1-ol to ethane.
+> Heat propan-1-ol under reflux with excess acidified potassium dichromate(VI) to oxidise it to propanoic acid, CH₃CH₂COOH.
+> Heat propanoic acid strongly with soda lime; the COOH group is lost as sodium carbonate.
+> The product is CH₃CH₃, ethane, which has one carbon fewer than the alcohol.
+!: "Heating a carboxylic acid on its own with acid gives decarboxylation." The common lab method needs a strong base such as soda lime to remove the carbon dioxide as carbonate.
+M2@2: An unknown sodium carboxylate gives 2-methylpropane when heated with soda lime. Which acid was the salt made from? | 3-methylbutanoic acid | 2-methylpropanoic acid | Butanoic acid | Pentanoic acid | The COONa group is replaced by H, so 2-methylpropane, (CH₃)₂CHCH₃, came from (CH₃)₂CHCH₂COONa, the salt of 3-methylbutanoic acid. 2-methylpropanoic acid would give propane.
+SA2@2: State the reagent and conditions for decarboxylating sodium ethanoate, and name the organic product. | Heat strongly with soda lime (a mixture of sodium hydroxide and calcium oxide); the product is methane. | Soda lime (NaOH and CaO), heated strongly ; Methane formed
+K: Decarboxylation shortens a carbon chain by one carbon, and the hydrocarbon formed shows the skeleton of the original acid.
+EXAM2#chemistry-u21-200-e1@1: Give a balanced equation for the reaction of sodium ethanoate with soda lime when heated, and name the organic product. | 2 | The correct balanced equation is CH₃COONa + NaOH → CH₄ + Na₂CO₃. Methane is named as the organic product. | Correct balanced equation ; → Methane named | Giving ethane as the product ; Missing sodium carbonate |  | Remember the carbon in the carboxylate group ends up in sodium carbonate, so the hydrocarbon is one carbon shorter.
+EXAM3#chemistry-u21-200-e2@2: Outline a two-step synthesis of propane from butan-1-ol, giving reagents and conditions. | 3 | Heat butan-1-ol under reflux with excess acidified potassium dichromate(VI) to give butanoic acid. Heat the acid (or its sodium salt) strongly with soda lime. The COOH group is lost as sodium carbonate, so propane is formed, with one carbon fewer. | Acidified potassium dichromate(VI), reflux, gives butanoic acid ; Heat with soda lime ; → Propane formed, one carbon fewer | Using distillation, which stops at the aldehyde ; Giving butane as the product ; Missing soda lime |  | Each step needs a reagent and conditions. Show the intermediate and check the carbon count drops by one only in the second step.
+EXAM2#chemistry-u21-200-e3@1: Explain what is meant by decarboxylation. | 2 | Decarboxylation is the removal of a carboxyl group from a molecule, with the carbon lost as carbon dioxide or carbonate, so the product has one fewer carbon. | Removal of the COOH (carboxyl) group ; → Lost as CO₂ or carbonate, leaving one fewer carbon | Saying an alkene is formed ; Saying a carbon is added |  | Say what is removed and what it becomes.
+EV: established | Heating a carboxylate salt with soda lime removes the carboxyl carbon as carbonate and gives a hydrocarbon one carbon shorter.
+EV: established | Decarboxylation can be used in synthesis to shorten a carbon chain by one carbon.
+T: Decarboxylation | Removal of a carboxyl group, with the carbon lost as carbon dioxide or carbonate
+T: Soda lime | A solid mixture of sodium hydroxide and calcium oxide, used as a strong base
+T: Carboxylate salt | The salt of a carboxylic acid, containing the RCOO⁻ ion
+Q: What is decarboxylation? | Removal of the COOH group, giving a product with one fewer carbon.
+Q: What reagent decarboxylates sodium ethanoate? | Soda lime, heated strongly.
+Q: What does sodium benzoate give with soda lime? | Benzene and sodium carbonate.
+SUM: Decarboxylation removes the –COOH group, so the product has one fewer carbon.
+SUM: Heating a carboxylate salt with soda lime gives a hydrocarbon and sodium carbonate.
+SUM: Sodium ethanoate gives methane, and sodium benzoate gives benzene.
+SUM: Decarboxylation can shorten a carbon chain by one carbon in a synthesis.
+SRC: Eduqas, A level Chemistry specification, topic OA2 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
+
+## Halogenoalkanes from alcohols
+TIER: AI-checked
+S: Alcohols are easy to make and store, and turning the OH group into a halogen opens the way to many other compounds, because halogenoalkanes react readily with nucleophiles. Different reagents are used for different halogens. Phosphorus(V) chloride gives chloroalkanes at room temperature, while a bromide salt with sulfuric acid gives bromoalkanes.
+LV: A level · AS and A level
+O: Describe how phosphorus(V) chloride converts an alcohol into a chloroalkane
+O: Describe how potassium bromide and sulfuric acid convert an alcohol into a bromoalkane, and explain the choice of acid strength
+REQ: pearson-a-level-chemistry-9ch0:topic-6e.3 @1
+REQ: pearson-a-level-chemistry-as-8ch0:topic-6e.3 @1
+REQ: pearson-a-level-chemistry-9ch0:topic-6e.4 @2
+REQ: pearson-a-level-chemistry-as-8ch0:topic-6e.4 @2
+H: Chloroalkanes with phosphorus(V) chloride @1
+P: **Phosphorus(V) chloride**, PCl₅, is a solid that reacts with alcohols at room temperature. The OH group is replaced by a chlorine atom, and phosphorus trichloride oxide and hydrogen chloride form as well:
+- ROH + PCl₅ → RCl + POCl₃ + HCl
+- For example, C₂H₅OH + PCl₅ → C₂H₅Cl + POCl₃ + HCl
+DNEED: The equation C₂H₅OH + PCl₅ → C₂H₅Cl + POCl₃ + HCl drawn with displayed formulae: the O–H group of ethanol ringed in red and an arrow showing a Cl atom taking its place on the carbon, with POCl₃ and HCl shown as the inorganic products and HCl labelled "steamy fumes".
+P: The hydrogen chloride appears as **misty, steamy fumes**. Because any compound with an OH group gives these fumes, the reaction is also used as a test for the OH group in alcohols and carboxylic acids. The reagent must be dry, since PCl₅ also reacts with water.
+X: Write an equation for the reaction of propan-2-ol with PCl₅ and name the organic product.
+> Propan-2-ol is CH₃CH(OH)CH₃; the OH on the middle carbon is replaced by Cl.
+> CH₃CH(OH)CH₃ + PCl₅ → CH₃CHClCH₃ + POCl₃ + HCl.
+> The organic product is 2-chloropropane.
+!: "Misty fumes with PCl₅ prove the compound is an alcohol." The fumes show an OH group, which carboxylic acids and water also have, so other tests are needed to tell them apart.
+M1@1: What are the inorganic products when an alcohol reacts with PCl₅? | POCl₃ and HCl | PCl₃ and H₂O | P₂O₅ and Cl₂ | H₃PO₄ and HCl | The OH group is replaced by Cl, and the oxygen and hydrogen end up in POCl₃ and HCl. The HCl is seen as steamy fumes.
+K: An alcohol reacts with **PCl₅** at room temperature to give a **chloroalkane**, POCl₃ and steamy fumes of HCl.
+H: Bromoalkanes with potassium bromide and sulfuric acid @2
+P: Hydrogen bromide is made in the flask from **potassium bromide** and sulfuric acid, and it reacts at once with the alcohol. The mixture is warmed and the bromoalkane, which is volatile, distils off:
+- KBr + H₂SO₄ → KHSO₄ + HBr
+- ROH + HBr → RBr + H₂O
+DNEED: A labelled distillation set-up for making bromoethane: a round-bottomed flask labelled "ethanol + KBr + 50% H₂SO₄" heated gently, a still head and thermometer, a Liebig condenser with water in at the bottom and out at the top, and a receiving flask standing in ice water with the bromoethane collected under a layer of water.
+DNEED: A two-row reaction scheme: top row KBr + H₂SO₄ → KHSO₄ + HBr labelled "HBr made in situ", then an arrow down to ROH + HBr → RBr + H₂O labelled "substitution"; a side arrow from HBr to Br₂ labelled "concentrated H₂SO₄ oxidises HBr: avoided by using 50% acid".
+P: The sulfuric acid is diluted to about **50%**. Concentrated sulfuric acid is a strong enough oxidising agent to oxidise some HBr to bromine, giving orange-brown fumes and less bromoalkane. Diluting the acid cuts this side reaction, and it also stops the acid dehydrating the alcohol to an alkene.
+X: Explain why using concentrated sulfuric acid instead of 50% acid gives a lower yield of bromoethane.
+> Concentrated sulfuric acid oxidises bromide ions or HBr to bromine, Br₂.
+> HBr that is turned into bromine is no longer available to react with the ethanol.
+> So less bromoethane forms, and the product is contaminated with orange bromine.
+!: "Sulfuric acid supplies the bromine atom." The bromine comes from potassium bromide; the sulfuric acid only provides H⁺ to make HBr.
+M2@2: Why is 50% sulfuric acid used rather than concentrated acid when making bromoalkanes from potassium bromide? | Concentrated acid would oxidise HBr to bromine | Concentrated acid would not react with potassium bromide | 50% acid is a stronger oxidising agent | Concentrated acid would reduce the alcohol to an alkane | Concentrated sulfuric acid oxidises HBr to Br₂, which lowers the yield and colours the product. Diluting the acid makes it a weaker oxidising agent.
+SA2@2: Explain how potassium bromide and 50% sulfuric acid convert propan-1-ol into 1-bromopropane, and why the acid is not concentrated. | KBr reacts with the acid to make HBr in situ: KBr + H₂SO₄ → KHSO₄ + HBr. The HBr replaces the OH group: CH₃CH₂CH₂OH + HBr → CH₃CH₂CH₂Br + H₂O. Concentrated acid would oxidise HBr to bromine, lowering the yield. | HBr made from KBr and sulfuric acid ; HBr substitutes for the OH group ; Correct equation for the alcohol ; Concentrated acid oxidises HBr to Br₂, lowering the yield
+MS2@2: Which statements about making bromoethane from ethanol are correct? | HBr is made in the flask from KBr and H₂SO₄ ; The bromoethane is distilled off ; Diluted acid reduces the formation of bromine | The bromine comes from the sulfuric acid ; Concentrated acid gives the best yield ; PCl₅ is needed as a catalyst | HBr forms from KBr and the acid and then substitutes for the OH group, and the volatile product distils off. The bromine comes from KBr, concentrated acid lowers the yield, and no PCl₅ is used.
+K: Warming an alcohol with **potassium bromide** and **50% sulfuric acid** makes HBr in situ, which gives a **bromoalkane**; concentrated acid would oxidise HBr to bromine.
+EXAM2#chemistry-u21-201-e1@1: Give a balanced equation for the reaction of butan-1-ol with phosphorus(V) chloride and state what is observed. | 2 | The balanced equation is CH₃CH₂CH₂CH₂OH + PCl₅ → CH₃CH₂CH₂CH₂Cl + POCl₃ + HCl. Misty or steamy fumes of hydrogen chloride are given off. | Correct balanced equation ; → Steamy (misty) fumes | Giving H₂O as a product ; Saying a white precipitate forms |  | Balance the equation with POCl₃ and HCl, and describe what is seen rather than naming the gas only.
+EXAM3#chemistry-u21-201-e2@2: Describe how bromoethane can be prepared from ethanol using potassium bromide, with equations. | 3 | Ethanol is warmed with potassium bromide and 50% sulfuric acid. HBr forms: KBr + H₂SO₄ → KHSO₄ + HBr. Ethanol then reacts with HBr to give bromoethane and water, C₂H₅OH + HBr → C₂H₅Br + H₂O, and the bromoethane is distilled off. | Warm ethanol with KBr and 50% sulfuric acid ; KBr + H₂SO₄ → KHSO₄ + HBr ; → Ethanol reacts with HBr to give bromoethane and water | Saying concentrated acid ; Using bromine water as the reagent ; Missing the HBr step |  | Give both equations and the reagents with the acid strength.
+EXAM2#chemistry-u21-201-e3@2: Explain why the sulfuric acid used to make bromoalkanes is diluted to about 50%. | 2 | Concentrated sulfuric acid is a strong oxidising agent and would oxidise HBr to bromine, so less HBr is available and the yield of bromoalkane is lower. | Concentrated acid oxidises HBr (or Br⁻) to Br₂ ; → Less HBr available, so lower yield | Saying dilute acid reacts faster ; Saying concentrated acid is too weak an acid |  | Name the side reaction and link it to the yield.
+EV: established | Phosphorus(V) chloride replaces the OH group of an alcohol with Cl, forming POCl₃ and HCl.
+EV: established | Alcohols give bromoalkanes with HBr made from potassium bromide and moderately diluted sulfuric acid.
+T: Phosphorus(V) chloride | PCl₅, a solid that replaces OH groups with Cl atoms and gives steamy fumes of HCl
+T: Chloroalkane | A halogenoalkane in which the halogen is chlorine
+T: Bromoalkane | A halogenoalkane in which the halogen is bromine
+T: In situ | Made in the reaction flask as it is needed, rather than added separately
+Q: What does an alcohol give with PCl₅? | A chloroalkane, POCl₃ and steamy fumes of HCl.
+Q: Which reagents convert an alcohol into a bromoalkane? | Potassium bromide and 50% sulfuric acid, warmed.
+Q: Why is concentrated sulfuric acid not used to make bromoalkanes? | It oxidises HBr to bromine, lowering the yield.
+SUM: PCl₅ converts an alcohol into a chloroalkane at room temperature, with POCl₃ and HCl.
+SUM: The steamy HCl fumes with PCl₅ are a test for an OH group.
+SUM: KBr and sulfuric acid make HBr, which converts an alcohol into a bromoalkane.
+SUM: The acid is about 50% because concentrated acid oxidises HBr to bromine.
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 6E | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
+
+## Oxidising methanoic and ethanedioic acids, and acid strength
+TIER: AI-checked
+S: Most carboxylic acids resist oxidation, but two simple ones do not. Methanoic acid and ethanedioic acid are both oxidised to carbon dioxide, and this lets them be told apart from other acids. The strength of an acid depends on how stable its anion is, which explains why carboxylic acids are stronger than phenols and alcohols, and why chlorine atoms make an acid stronger still.
+LV: A level · AS and A level
+O: Explain why methanoic acid is oxidised to carbon dioxide and water, and describe its reactions with common oxidising agents
+O: Describe the oxidation of ethanedioic acid by warm acidified manganate(VII)
+O: Compare the acid strengths of carboxylic acids, phenols and alcohols, and explain the effect of chlorine substituents
+REQ: cambridge-cambridge-a-level-chemistry-9701:33.1.3 @1
+REQ: cambridge-cambridge-a-level-chemistry-9701:33.1.4 @2,3
+H: Methanoic acid as a reducing agent @1
+P: Methanoic acid, HCOOH, is unusual: its carbonyl carbon carries a hydrogen atom, so the molecule contains an H–C=O group like an aldehyde. That group can be oxidised, and the product is carbonic acid, which breaks down into carbon dioxide and water: HCOOH + [O] → CO₂ + H₂O.
+P: So methanoic acid gives the same positive results as an aldehyde:
+- **Tollens' reagent**: a silver mirror forms on warming.
+- **Fehling's solution**: the blue solution gives a brick-red precipitate of copper(I) oxide on warming.
+- **Acidified potassium dichromate(VI)**: orange changes to green.
+- **Acidified potassium manganate(VII)**: purple is decolourised.
+DNEED: Displayed formulae of methanoic acid and ethanoic acid side by side; in methanoic acid the H–C=O part is ringed in red and labelled "aldehyde-like group: can be oxidised", and in ethanoic acid the CH₃ attached to C=O is labelled "no H on the carbonyl carbon: not oxidised"; below methanoic acid an arrow to CO₂ + H₂O labelled "[O]".
+P: Ethanoic acid and other carboxylic acids have no H on the carbonyl carbon, so they give none of these results.
+X: How could you tell methanoic acid from ethanoic acid using a chemical test?
+> Both are carboxylic acids, so both fizz with sodium carbonate; that test cannot separate them.
+> Methanoic acid has an H–C=O group, so it reduces Tollens' reagent; ethanoic acid does not.
+> Warm each with Tollens' reagent: a silver mirror forms only with methanoic acid.
+!: "Carboxylic acids cannot be oxidised, so methanoic acid will not react with Tollens' reagent." Methanoic acid is the exception, because of the hydrogen on its carbonyl carbon.
+M1@1: Why does methanoic acid give a silver mirror with Tollens' reagent? | It has an H–C=O group like an aldehyde | It is a stronger acid than ethanoic acid | It contains a C=C double bond | It has two carboxyl groups | The H–C=O group in HCOOH can be oxidised, like an aldehyde, giving CO₂ and water while Ag⁺ is reduced to silver. Acid strength has nothing to do with the test.
+K: **Methanoic acid** contains an H–C=O group, so oxidising agents such as Tollens', Fehling's, dichromate(VI) and manganate(VII) oxidise it to CO₂ and water.
+H: Oxidising ethanedioic acid @2
+P: **Ethanedioic acid**, HOOC–COOH, has two carboxyl groups joined directly. Warm, acidified manganate(VII) breaks the C–C bond and oxidises both carbons to carbon dioxide, while MnO₄⁻ is reduced to colourless Mn²⁺:
+- 5HOOC–COOH + 2MnO₄⁻ + 6H⁺ → 10CO₂ + 2Mn²⁺ + 8H₂O
+DNEED: Displayed formula of ethanedioic acid, HOOC–COOH, with the central C–C bond marked by a dashed red line labelled "broken", and an arrow to two CO₂ molecules; beside it a beaker labelled "warm, about 60 °C" with the purple MnO₄⁻ turning colourless as Mn²⁺ forms.
+P: The solution must be warmed, to about 60 °C, because the reaction is slow at first. Since the purple colour disappears until the acid is used up, the reaction is used in titrations to find the concentration of manganate(VII) solutions.
+X: How many moles of MnO₄⁻ react with 0.0250 mol of ethanedioic acid?
+> The equation shows 5 mol of ethanedioic acid react with 2 mol of MnO₄⁻.
+> Moles of MnO₄⁻ = 0.0250 × 2 ÷ 5 = 0.0100 mol.
+!: "Ethanedioic acid is oxidised to methanoic acid." With warm acidified manganate(VII) both carbons go all the way to carbon dioxide.
+NUM2@2: 25.0 cm³ of 0.0500 mol dm⁻³ ethanedioic acid reacts exactly with acidified KMnO₄ solution. How many moles of MnO₄⁻ react? | 0.000500 | 0.00001 | mol | Moles of acid = 0.0250 × 0.0500 = 0.00125 mol. Ratio 5 : 2, so moles of MnO₄⁻ = 0.00125 × 2 ÷ 5 = 0.000500 mol.
+K: Warm acidified manganate(VII) oxidises **ethanedioic acid** to CO₂, with a 5 : 2 ratio of acid to MnO₄⁻.
+H: Relative acid strength @3
+P: An acid is stronger when its anion is more stable, because the proton is then lost more readily. The order of acidity is:
+- **Carboxylic acids** (strongest): the negative charge of RCOO⁻ is delocalised over two oxygen atoms.
+- **Phenols**: the charge on C₆H₅O⁻ is partly spread into the benzene ring, but only one oxygen carries it.
+- **Water**, then **alcohols** (weakest): the charge on RO⁻ stays on one oxygen, and the alkyl group pushes electrons towards it, making it less stable.
+P: Chlorine atoms on the carbon chain make a carboxylic acid stronger. Chlorine is electronegative and draws electron density away from the COO⁻ group, spreading the charge and stabilising the anion. More chlorine atoms make the acid stronger, so Cl₃CCOOH > Cl₂CHCOOH > ClCH₂COOH > CH₃COOH, and the effect is larger the closer the chlorine is to the COOH group.
+D: chem-carbocation-stability
+X: Explain why 2-chlorobutanoic acid is a stronger acid than 3-chlorobutanoic acid.
+> In both, the electronegative chlorine draws electron density towards itself and away from the carboxylate group.
+> This withdrawal falls off with distance along the chain.
+> In 2-chlorobutanoic acid the Cl is next to the COOH carbon, so it stabilises the anion more, and the acid is stronger.
+!: "Phenol is acidic because it has an OH group, just like an alcohol." Both have OH, but only in phenol can the charge of the anion spread into the ring, which is why phenol is far more acidic.
+M2@3: Which is the correct order of acid strength, strongest first? | Ethanoic acid > phenol > ethanol | Phenol > ethanoic acid > ethanol | Ethanol > phenol > ethanoic acid | Ethanoic acid > ethanol > phenol | The ethanoate ion spreads its charge over two oxygens, the phenoxide ion into the ring, and the ethoxide ion not at all, so the order is ethanoic acid > phenol > ethanol.
+MS2@3: Which statements explain why chloroethanoic acid is stronger than ethanoic acid? | Chlorine is electronegative ; Chlorine withdraws electron density from the carboxylate group ; The anion is stabilised | Chlorine donates electrons to the carboxylate group ; The O–H bond becomes stronger ; Chlorine makes the anion less stable | The electronegative Cl pulls electron density away from COO⁻, spreading the charge and stabilising the anion, so the acid ionises more. It does not donate electrons or strengthen the O–H bond.
+SA2@3: Explain why phenol is a stronger acid than ethanol but a weaker acid than ethanoic acid. | In the phenoxide ion the negative charge is partly delocalised into the benzene ring, which stabilises it, while in the ethoxide ion the charge stays on one oxygen and the alkyl group makes it less stable. In the ethanoate ion the charge is delocalised over two oxygen atoms, which stabilises it more than phenoxide. | Phenoxide charge delocalised into the ring ; Ethoxide charge stays on one oxygen ; Alkyl group destabilises ethoxide ; Ethanoate charge delocalised over two oxygens, more stable
+K: Acid strength follows anion stability: **carboxylic acids** > **phenols** > alcohols, and **chlorine** substituents strengthen an acid more when there are more of them and they are closer to COOH.
+EXAM3#chemistry-u21-202-e1@1: Explain why methanoic acid reacts with acidified potassium dichromate(VI) but ethanoic acid does not, and state the colour change. | 3 | Methanoic acid has a hydrogen on its carbonyl carbon, an H–C=O group like an aldehyde, so it can be oxidised to carbon dioxide and water. Ethanoic acid has no such hydrogen and cannot be oxidised further. The dichromate changes from orange to green. | Methanoic acid has an H on the carbonyl carbon (aldehyde-like) ; Oxidised to CO₂ and H₂O, ethanoic acid cannot be ; → Orange to green | Saying ethanoic acid is too weak an acid ; Saying green to orange ; Saying methanoic acid is a primary alcohol |  | Link the structure of methanoic acid to why it can be oxidised, then give the observation in the right direction.
+EXAM3#chemistry-u21-202-e2@2: Calculate the moles of MnO₄⁻ needed to react with 0.150 g of ethanedioic acid (Mr = 90.0) in acidified solution. | 3 | Moles of acid = 0.150 ÷ 90.0 = 0.00167 mol. Ratio 5 : 2 used, from the equation for acid to MnO₄⁻. Moles of MnO₄⁻ = 0.00167 × 2 ÷ 5 = 0.000667 mol. | Moles of acid = 0.00167 ; Ratio 5 : 2 used ; → 0.000667 mol MnO₄⁻ | Using a 1 : 1 ratio ; Using 2 : 5 the wrong way round ; Using Mr of 88 |  | Find moles from mass first, then apply the ratio from the balanced equation.
+EXAM4#chemistry-u21-202-e3@3: Explain the order of acid strength of ethanoic acid, phenol and ethanol, and why trichloroethanoic acid is stronger than ethanoic acid. | 4 | Ethanoic acid is strongest because the ethanoate ion delocalises its charge over two oxygen atoms. Phenol is next because the phenoxide charge is partly delocalised into the benzene ring. Ethanol is weakest because the charge on ethoxide stays on one oxygen and is increased by the alkyl group. Three electronegative chlorine atoms withdraw electron density from the carboxylate group, stabilising the anion further. | Ethanoate charge delocalised over two oxygens ; Phenoxide charge delocalised into the ring ; Ethoxide charge localised and destabilised by the alkyl group ; → Cl atoms withdraw electron density and stabilise the anion | Explaining in terms of the strength of the acid molecule only ; Saying chlorine donates electrons ; Putting phenol above ethanoic acid |  | Explain every acid through the stability of its anion, then use the same idea for the chlorine atoms.
+EV: established | Methanoic acid contains an aldehyde-like H–C=O group and is oxidised to carbon dioxide and water.
+EV: established | Warm acidified manganate(VII) oxidises ethanedioic acid to carbon dioxide in a 5 : 2 ratio.
+EV: established | Carboxylic acids are stronger than phenols, which are stronger than alcohols, because of the stability of their anions; electron-withdrawing chlorine increases acidity.
+T: Methanoic acid | HCOOH, the simplest carboxylic acid, which has an aldehyde-like H–C=O group
+T: Ethanedioic acid | HOOC–COOH, a dicarboxylic acid oxidised to CO₂ by warm acidified manganate(VII)
+T: Delocalisation | The spreading of charge or electrons over several atoms, which makes an ion more stable
+T: Electron-withdrawing group | An atom or group, such as Cl, that pulls electron density towards itself
+Q: Why can methanoic acid be oxidised? | Its carbonyl carbon carries an H, like an aldehyde.
+Q: What does ethanedioic acid give with warm acidified KMnO₄? | Carbon dioxide, with MnO₄⁻ reduced to Mn²⁺.
+Q: Put ethanol, phenol and ethanoic acid in order of acidity. | Ethanoic acid > phenol > ethanol.
+Q: Why is chloroethanoic acid stronger than ethanoic acid? | Electronegative Cl withdraws electron density and stabilises the anion.
+SUM: Methanoic acid has an H–C=O group, so it is oxidised to CO₂ and water.
+SUM: It gives a silver mirror with Tollens', a red precipitate with Fehling's and decolourises manganate(VII).
+SUM: Warm acidified manganate(VII) oxidises ethanedioic acid to CO₂ in a 5 : 2 ratio.
+SUM: Carboxylic acids are more acidic than phenols, which are more acidic than alcohols.
+SUM: Chlorine atoms near the COOH group stabilise the anion and make the acid stronger.
+SRC: Cambridge International, AS and A Level Chemistry (9701) syllabus, section 33.1 | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
+
+## Making carboxylic acids by hydrolysis and oxidation
+TIER: AI-checked
+S: Carboxylic acids can be made from compounds that already carry the right carbon atom in another form. A nitrile, with its –C≡N group, is hydrolysed by heating with dilute acid, or with dilute alkali and then a strong acid, and the nitrile carbon becomes the –COOH carbon. Amides are hydrolysed in the same way, and they are the halfway stage of nitrile hydrolysis. On a benzene ring, any alkyl side chain can be oxidised by hot alkaline potassium manganate(VII), leaving a single carbon that becomes the –COOH group of benzoic acid.
+LV: A level · AS and A level
+O: Describe the hydrolysis of nitriles by heating with dilute acid, or with dilute alkali and then acidifying, to give carboxylic acids
+O: Describe the hydrolysis of amides with acid or alkali, and link nitriles, amides and carboxylic acids
+O: Describe how hot alkaline potassium manganate(VII), followed by acid, oxidises an alkyl side chain on a benzene ring to give benzoic acid
+REQ: cambridge-cambridge-a-level-chemistry-9701:18.1.3 @1
+REQ: eduqas-a-level-chemistry:topic-oa2.27 @1,2
+REQ: cambridge-cambridge-a-level-chemistry-9701:30.1.6 @3
+H: Hydrolysing nitriles @1
+HOOK: A chemist needs a carboxylic acid with one more carbon atom than the halogenoalkane on the shelf. Before you read on, think: what group could be added in one step, carrying the extra carbon, and then turned into –COOH in a second step?
+P: A level only: A **nitrile** contains the –C≡N group, as in ethanenitrile, CH₃CN. When a nitrile is heated under **reflux** with water, the C≡N bond is broken in a **hydrolysis** reaction, and the carbon of the nitrile group becomes the carbon of a –COOH group. Water alone reacts far too slowly, so an acid or an alkali is added:
+- **Dilute acid**, such as HCl(aq): the carboxylic acid forms directly and the nitrogen ends up in an ammonium salt. CH₃CN + 2H₂O + HCl → CH₃COOH + NH₄Cl
+- **Dilute alkali**, such as NaOH(aq): the sodium salt of the acid forms and ammonia gas is given off. CH₃CN + NaOH + H₂O → CH₃COONa + NH₃. Adding a strong acid afterwards releases the free acid: CH₃COONa + HCl → CH₃COOH + NaCl
+P: A nitrile can be made from a halogenoalkane and KCN, or from an aldehyde or ketone with KCN and dilute acid, so hydrolysis completes a route that adds one carbon to a chain. For example, 2-hydroxypropanenitrile, made from ethanal, is hydrolysed to 2-hydroxypropanoic acid (lactic acid), CH₃CH(OH)COOH.
+DNEED: Reaction scheme from a nitrile RC≡N via the amide RCONH₂ to the carboxylic acid RCOOH, with one branch labelled dilute HCl, reflux (giving RCOOH + NH₄⁺) and the other labelled NaOH(aq), reflux, then dilute HCl (via RCOO⁻ Na⁺, with NH₃ given off)
+X: Give the products when propanenitrile, CH₃CH₂CN, is heated under reflux with (a) dilute hydrochloric acid and (b) aqueous sodium hydroxide.
+> (a) Propanoic acid and ammonium chloride: CH₃CH₂CN + 2H₂O + HCl → CH₃CH₂COOH + NH₄Cl.
+> (b) Sodium propanoate and ammonia: CH₃CH₂CN + NaOH + H₂O → CH₃CH₂COONa + NH₃.
+> In (b) propanoic acid itself is obtained only after acidifying the mixture, for example with dilute HCl.
+!: "Heating a nitrile with sodium hydroxide gives the carboxylic acid." In alkali the acid loses its proton as soon as it forms, so the product is the carboxylate salt; a strong acid must be added afterwards to obtain RCOOH.
+M1@1: Which reagents convert ethanenitrile into ethanoic acid in a single step? | Heating under reflux with dilute hydrochloric acid | Heating under reflux with aqueous sodium hydroxide | Warming with acidified potassium dichromate(VI) | Adding sodium tetrahydridoborate in water | Acid hydrolysis gives the carboxylic acid directly. Sodium hydroxide gives sodium ethanoate, which still needs acidifying; dichromate is an oxidising agent and NaBH₄ a reducing agent, and neither hydrolyses the nitrile.
+SA3@1: Explain how propanoic acid can be made from propanenitrile using sodium hydroxide, and why a second step is needed. | Propanenitrile is heated under reflux with aqueous sodium hydroxide, which hydrolyses it to sodium propanoate and ammonia. In alkali the acid is present as its carboxylate ion, so a strong acid such as dilute hydrochloric acid is added afterwards to protonate it and release propanoic acid. | Heat under reflux with aqueous NaOH ; Sodium propanoate and ammonia form ; Add a strong acid to protonate the carboxylate and release propanoic acid
+K: Heating a **nitrile** under reflux with **dilute acid** gives the carboxylic acid and an ammonium salt; with **dilute alkali** it gives the carboxylate salt and ammonia, and acidifying then gives the acid.
+H: Hydrolysing amides @2
+P: A level only: An **amide** contains the –CONH₂ group, as in ethanamide, CH₃CONH₂. When a nitrile is hydrolysed, water first adds across the C≡N bond to give an amide, which is then hydrolysed further, so an amide is the halfway stage between a nitrile and a carboxylic acid. Amides are hydrolysed by heating under reflux in the same two ways:
+- with dilute acid: CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl
+- with dilute alkali: CH₃CONH₂ + NaOH → CH₃COONa + NH₃, then acidify to obtain CH₃COOH
+P: In alkaline hydrolysis, the ammonia given off turns damp red litmus paper blue, which shows that the nitrogen has left the molecule. In acid hydrolysis no ammonia escapes, because it is protonated at once and stays in solution as ammonium ions.
+DNEED: Structure of ethanamide, CH₃CONH₂, with the C=O and C–N bonds labelled, and arrows showing that hydrolysis breaks the C–N bond to give CH₃COOH and NH₃ (as NH₄⁺ in acid)
+X: Write the equation for the hydrolysis of propanamide, CH₃CH₂CONH₂, by heating with dilute sulfuric acid, and name the organic product.
+> The amide is converted to the carboxylic acid with the same number of carbon atoms, propanoic acid.
+> The nitrogen forms ammonium ions, which with sulfate give ammonium sulfate.
+> 2CH₃CH₂CONH₂ + 2H₂O + H₂SO₄ → 2CH₃CH₂COOH + (NH₄)₂SO₄.
+!: "An amide hydrolysed with acid gives off ammonia gas." In acid the ammonia is protonated as it forms and stays dissolved as ammonium ions; ammonia gas is released only in alkaline hydrolysis.
+M1@2: What are the products when ethanamide is heated under reflux with aqueous sodium hydroxide? | Sodium ethanoate and ammonia | Ethanoic acid and ammonium chloride | Ethanenitrile and water | Ethylamine and carbon dioxide | Alkaline hydrolysis gives the salt of the acid and releases ammonia. Ethanoic acid with ammonium chloride comes from acid hydrolysis, and losing water to form a nitrile or losing CO₂ are different reactions.
+K: **Amides** are the middle stage of nitrile hydrolysis; heating with dilute acid gives RCOOH and an ammonium salt, and heating with alkali gives RCOO⁻ and ammonia, followed by acidifying.
+H: Oxidising side chains to benzoic acid @3
+P: A level only: A benzene ring resists oxidation, but an alkyl group attached to it does not. When an **alkylbenzene** is heated under reflux with **potassium manganate(VII)** in alkaline solution, the side chain is oxidised all the way back to the carbon atom joined to the ring, which becomes a carboxylate group, –COO⁻. The purple manganate(VII) is reduced to a brown precipitate of manganese(IV) oxide. Dilute acid is then added, which turns the benzoate ion into **benzoic acid**, C₆H₅COOH; it dissolves only slightly in cold water, so it crystallises out.
+- methylbenzene: C₆H₅CH₃ + 3[O] → C₆H₅COOH + H₂O
+- ethylbenzene: C₆H₅CH₂CH₃ + 6[O] → C₆H₅COOH + CO₂ + 2H₂O
+P: Because each chain is cut back to one carbon, methylbenzene, ethylbenzene and propylbenzene all give benzoic acid. A ring with two alkyl groups gives a dicarboxylic acid: 1,4-dimethylbenzene gives benzene-1,4-dicarboxylic acid, which is used to make polyesters.
+DNEED: Skeletal structures of methylbenzene, ethylbenzene and propylbenzene each with an arrow labelled hot alkaline KMnO₄, then dilute acid, all pointing to the single product benzoic acid, with the lost carbons shown as CO₂
+X: 2.30 g of methylbenzene (M_r = 92) is oxidised and then acidified, giving 2.44 g of benzoic acid (M_r = 122). Calculate the percentage yield.
+> Amount of methylbenzene = 2.30 ÷ 92 = 0.0250 mol, so at most 0.0250 mol of benzoic acid can form.
+> Maximum mass of benzoic acid = 0.0250 × 122 = 3.05 g.
+> Percentage yield = 2.44 ÷ 3.05 × 100 = 80%.
+!: "Ethylbenzene is oxidised to phenylethanoic acid, keeping both of its side-chain carbons." The chain is cut back to the carbon bonded to the ring, so the product is benzoic acid; the other carbon leaves as carbon dioxide.
+M1@3: What organic product forms when propylbenzene is heated with alkaline KMnO₄ and the mixture is then acidified? | Benzoic acid | Phenylpropanoic acid | Propanoic acid | Phenol | The whole side chain is oxidised back to the carbon on the ring, giving C₆H₅COOH. The chain does not keep its other carbons, the ring is not removed, and no –OH is put on the ring.
+NUM2@3: Calculate the maximum mass, in g, of benzoic acid (M_r = 122) that can be made by oxidising 4.6 g of methylbenzene (M_r = 92). | 6.1 | 0.05 | g | Amount of methylbenzene = 4.6 ÷ 92 = 0.050 mol. One mole gives one mole of benzoic acid, so the mass is 0.050 × 122 = 6.1 g.
+K: Hot alkaline **KMnO₄** oxidises any alkyl side chain on a benzene ring to –COO⁻, and **dilute acid** then gives **benzoic acid**; the purple solution leaves a brown precipitate of MnO₂.
+EXAM3#chemistry-u21-204-e1@1: Describe how ethanoic acid can be made from ethanenitrile using aqueous sodium hydroxide, and give equations. | 3 | Heat ethanenitrile under reflux with aqueous sodium hydroxide, which gives sodium ethanoate and ammonia: CH₃CN + NaOH + H₂O → CH₃COONa + NH₃. Then add a strong acid such as dilute hydrochloric acid, which releases ethanoic acid: CH₃COONa + HCl → CH₃COOH + NaCl. | Heat under reflux with aqueous NaOH ; CH₃CN + NaOH + H₂O → CH₃COONa + NH₃ ; Acidify with a strong acid, CH₃COONa + HCl → CH₃COOH + NaCl | Giving ethanoic acid as the direct product of alkaline hydrolysis ; Leaving out the acidifying step ; Giving ammonium chloride as a product of the alkaline step |  | One mark each for the hydrolysis conditions, the equation for the alkaline step, and the acidifying step that turns the salt into the free acid.
+EXAM3#chemistry-u21-204-e2@3: Describe how benzoic acid is made from ethylbenzene, and state what is seen during the oxidation. | 3 | Heat ethylbenzene under reflux with potassium manganate(VII) in alkaline solution; the purple solution forms a brown precipitate of manganese(IV) oxide. The side chain is oxidised to a carboxylate group on the ring, and the second carbon is lost as carbon dioxide. Adding dilute acid then gives benzoic acid, which crystallises out. | Heat under reflux with alkaline KMnO₄ ; Purple colour gives a brown precipitate ; → Then add dilute acid to give benzoic acid | Giving phenylethanoic acid as the product ; Using acidified KMnO₄ with no later acid step ; Saying the benzene ring is oxidised |  | Marks are for the reagent and conditions, the colour change, and the acidifying step that turns the benzoate into benzoic acid.
+EXAM2#chemistry-u21-204-e3@2: Give the products when ethanamide is heated under reflux with dilute hydrochloric acid, and write the equation. | 2 | Ethanoic acid and ammonium chloride form: CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl. | Ethanoic acid and ammonium chloride ; CH₃CONH₂ + H₂O + HCl → CH₃COOH + NH₄Cl | Giving ammonia gas as a product of acid hydrolysis ; Giving sodium ethanoate |  | In acid the amide gives the carboxylic acid directly, and the nitrogen ends up as ammonium ions, so ammonium chloride forms.
+EV: established | Nitriles are hydrolysed by heating with dilute acid to give carboxylic acids, or with dilute alkali to give carboxylate salts that are then acidified.
+EV: established | Amides are hydrolysed by acid or alkali to carboxylic acids or their salts, and they form part-way through nitrile hydrolysis.
+EV: established | Hot alkaline potassium manganate(VII) oxidises alkyl side chains of arenes to a carboxylate group, giving benzoic acid after acidification.
+T: Nitrile | A compound containing the –C≡N group, such as ethanenitrile, CH₃CN
+T: Amide | A compound containing the –CONH₂ group, such as ethanamide, CH₃CONH₂
+T: Reflux | Heating a mixture with a vertical condenser so that vapour condenses and runs back, letting a slow reaction continue without losing volatile substances
+T: Alkylbenzene | A benzene ring carrying an alkyl side chain, such as methylbenzene or ethylbenzene
+T: Benzoic acid | C₆H₅COOH, the carboxylic acid with the –COOH group bonded directly to a benzene ring
+Q: What forms when a nitrile is heated under reflux with dilute HCl? | The carboxylic acid and ammonium chloride.
+Q: Why must the mixture be acidified after hydrolysing a nitrile with NaOH? | Alkaline hydrolysis gives the carboxylate salt; a strong acid turns it into the carboxylic acid.
+Q: What is the link between nitriles and amides? | An amide is the halfway stage when a nitrile is hydrolysed to a carboxylic acid.
+Q: What gas is given off when an amide is heated with NaOH(aq)? | Ammonia, which turns damp red litmus blue.
+Q: What does ethylbenzene give with hot alkaline KMnO₄ followed by acid? | Benzoic acid, with the second carbon lost as CO₂.
+SUM: Nitriles are hydrolysed under reflux by dilute acid to carboxylic acids and ammonium salts.
+SUM: With dilute alkali, nitriles give carboxylate salts and ammonia, and acidifying then releases the carboxylic acid.
+SUM: Amides form part-way through nitrile hydrolysis and are hydrolysed by acid or alkali in the same way.
+SUM: Hot alkaline KMnO₄ oxidises any alkyl side chain on a benzene ring back to one carbon, and dilute acid then gives benzoic acid.
+SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 18.1 "Carboxylic acids" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 30.1 "Arenes" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+
+## Making halogenoalkanes from alcohols
+TIER: AI-checked
+S: The –OH group of an alcohol can be swapped for a halogen atom, turning the alcohol into a halogenoalkane. Hydrogen halides do this, and they are usually made in the flask from a halide salt and a concentrated acid. Phosphorus halides and thionyl chloride, SOCl₂, also replace the –OH group, and each gives different by-products. Knowing these reagents lets a chemist pick the method that suits the halogen needed and makes the product easiest to separate.
+LV: A level · AS and A level
+O: Describe how an alcohol is converted into a halogenoalkane by a hydrogen halide, or by a halide salt warmed with a concentrated acid
+O: Describe the reactions of alcohols with PCl₅ and with PCl₃, and how bromo- and iodoalkanes are made with phosphorus halides
+O: Describe the reaction of alcohols with SOCl₂ and choose a suitable reagent for making a given halogenoalkane
+REQ: cambridge-cambridge-a-level-chemistry-9701:16.1.9 @1,2,3
+REQ: ocr-a-level-chemistry-a-h032-h432-2:4.2.1.12 @1
+H: Hydrogen halides and halide salts with acid @1
+HOOK: Bromoethane, a dense liquid that sinks in water, can be made from ethanol using only sodium bromide and concentrated sulfuric acid. Before you read on, think: neither reagent contains a C–Br bond, so where does the bromine come from, and which bond in ethanol must break?
+P: A level only: In a **substitution** reaction the –OH group of an alcohol can be replaced by a halogen atom, giving a **halogenoalkane** (haloalkane) and water. A **hydrogen halide** does this: ROH + HX → RX + H₂O. The acid first protonates the –OH group, so it leaves as a water molecule, which departs far more easily than a hydroxide ion would.
+P: Hydrogen halides are usually made in the reaction flask by warming the alcohol with a solid **halide salt** and a concentrated acid:
+- **NaBr or KBr with concentrated H₂SO₄** makes HBr: NaBr + H₂SO₄ → NaHSO₄ + HBr, and then C₂H₅OH + HBr → C₂H₅Br + H₂O. The bromoethane distils off and is collected under water.
+- **KCl or NaCl with concentrated H₂SO₄ or concentrated H₃PO₄** makes HCl, giving a chloroalkane.
+- For an iodoalkane, KI is warmed with concentrated **phosphoric acid**, because concentrated sulfuric acid would oxidise much of the HI to iodine.
+DNEED: Distillation apparatus for preparing bromoethane: a flask containing ethanol, sodium bromide and concentrated sulfuric acid being warmed, a condenser, and the receiver with the bromoethane collected under ice-cold water
+X: 2.30 g of ethanol (M_r = 46) is warmed with sodium bromide and concentrated sulfuric acid, and 3.27 g of bromoethane (M_r = 109) is collected. Calculate the percentage yield.
+> Amount of ethanol = 2.30 ÷ 46 = 0.0500 mol, so at most 0.0500 mol of bromoethane can form.
+> Maximum mass = 0.0500 × 109 = 5.45 g.
+> Percentage yield = 3.27 ÷ 5.45 × 100 = 60%.
+!: "The –OH group leaves as a hydroxide ion when an alcohol reacts with HBr." The acid protonates the oxygen first, and the group leaves as a neutral water molecule; OH⁻ itself is a poor leaving group.
+M1@1: Which pair of reagents is warmed with propan-1-ol to make 1-bromopropane? | Potassium bromide and concentrated sulfuric acid | Potassium bromide dissolved in distilled water | Bromine water shaken at room temperature | Aqueous sodium hydroxide and bromine liquid | KBr and concentrated H₂SO₄ produce HBr, which substitutes for the –OH group. Bromide ions in water have no acid to make HBr, and bromine water and alkaline bromine do not replace an –OH group.
+NUM2@1: 4.60 g of ethanol (M_r = 46) is converted into chloroethane (M_r = 64.5) using HCl, and 3.87 g of chloroethane is collected. Calculate the percentage yield. | 60 | 1 | % | Amount of ethanol = 4.60 ÷ 46 = 0.100 mol, so the maximum mass of chloroethane is 0.100 × 64.5 = 6.45 g. Percentage yield = 3.87 ÷ 6.45 × 100 = 60%.
+K: Alcohols react with a **hydrogen halide** (ROH + HX → RX + H₂O), usually made in the flask from a **halide salt** and concentrated H₂SO₄, or concentrated H₃PO₄ for iodides.
+H: Phosphorus halides @2
+P: A level only: **Phosphorus(V) chloride**, PCl₅, reacts with alcohols at room temperature, giving off **steamy fumes** of hydrogen chloride: ROH + PCl₅ → RCl + POCl₃ + HCl. For example, C₂H₅OH + PCl₅ → C₂H₅Cl + POCl₃ + HCl. The misty fumes, which turn damp blue litmus paper red, are also used as a test for an –OH group, although water and carboxylic acids give them too.
+P: **Phosphorus(III) chloride**, PCl₃, needs heating, and one molecule reacts with three alcohol molecules: 3ROH + PCl₃ → 3RCl + H₃PO₃. Bromo- and iodoalkanes are made in the same way with PBr₃ or PI₃, which are usually formed in the flask by warming red phosphorus with bromine or iodine: 3C₂H₅OH + PI₃ → 3C₂H₅I + H₃PO₃.
+DNEED: Equations for an alcohol ROH reacting with PCl₅ and with PCl₃, side by side, with the by-products POCl₃ + HCl and H₃PO₃ highlighted and the conditions room temperature and heat labelled
+X: Write the equation for the reaction of propan-1-ol with PCl₃ and name the organic product.
+> Three alcohol molecules react with each PCl₃, and the mixture is heated.
+> 3CH₃CH₂CH₂OH + PCl₃ → 3CH₃CH₂CH₂Cl + H₃PO₃.
+> The chlorine replaces –OH on carbon 1, giving 1-chloropropane.
+!: "PCl₅ and PCl₃ give the same by-products." PCl₅ gives POCl₃ and HCl, whereas PCl₃ gives phosphonic acid, H₃PO₃, and reacts with three alcohol molecules.
+M1@2: What is seen when PCl₅ is added to a dry alcohol at room temperature? | Steamy fumes that turn damp blue litmus red | A pale yellow precipitate with a medicinal smell | A deep violet colour throughout the liquid | A silver mirror on the inside of the tube | PCl₅ replaces the –OH group and releases HCl gas, seen as misty fumes. A yellow precipitate is the triiodomethane test, a violet colour the iron(III) chloride test, and a silver mirror the Tollens' test.
+K: **PCl₅** gives RCl, POCl₃ and **steamy fumes of HCl** at room temperature; **PCl₃** needs heat (3ROH + PCl₃ → 3RCl + H₃PO₃); PBr₃ or PI₃, from red phosphorus, give bromo- and iodoalkanes.
+H: Thionyl chloride and choosing a method @3
+P: A level only: **Thionyl chloride**, SOCl₂, converts an alcohol into a chloroalkane: ROH + SOCl₂ → RCl + SO₂ + HCl. Both by-products are gases that leave the mixture, so the chloroalkane is left almost pure and needs little separation. With PCl₅, by contrast, the by-product POCl₃ is a liquid that has to be separated by distillation. Sulfur dioxide and hydrogen chloride are toxic, so the reaction is done in a fume cupboard.
+P: The reagent is chosen to suit the halogen needed:
+- **chloroalkane**: SOCl₂ or PCl₅ at room temperature, PCl₃ with heating, or HCl made from KCl or NaCl and concentrated acid;
+- **bromoalkane**: NaBr or KBr with concentrated H₂SO₄, or PBr₃;
+- **iodoalkane**: KI with concentrated H₃PO₄, or red phosphorus with iodine.
+DNEED: Table choosing a reagent for each halogenoalkane: rows chloro-, bromo- and iodoalkane, columns reagent, conditions and by-products, with SOCl₂ marked as giving only gases
+X: Suggest a reagent to convert butan-2-ol into 2-chlorobutane so that the product is easy to separate, and write the equation.
+> Thionyl chloride, SOCl₂, is suitable because its by-products are both gases.
+> CH₃CH(OH)CH₂CH₃ + SOCl₂ → CH₃CHClCH₂CH₃ + SO₂ + HCl.
+> The SO₂ and HCl escape, leaving 2-chlorobutane with little to remove.
+!: "Concentrated sulfuric acid with a halide salt suits every halogenoalkane." It oxidises some HBr and most HI to the halogen, so concentrated phosphoric acid is used with iodides.
+M1@3: Which reagent converts an alcohol into a chloroalkane with only gaseous by-products? | SOCl₂ | PCl₅ | PCl₃ | KCl and concentrated H₃PO₄ | Thionyl chloride gives SO₂ and HCl, both gases. PCl₅ leaves liquid POCl₃, PCl₃ leaves H₃PO₃, and the salt and acid mixture leaves the inorganic salt and water behind.
+MS1@3: Which reagents are suitable for making iodoethane from ethanol? | KI and concentrated phosphoric acid ; Red phosphorus and iodine | KI and concentrated sulfuric acid ; Iodine solution alone | Phosphoric acid makes HI without oxidising it, and red phosphorus with iodine gives PI₃. Concentrated sulfuric acid oxidises HI to iodine, and iodine on its own cannot replace an –OH group.
+SA3@3: Explain how you would choose reagents to make chloroethane and iodoethane from ethanol. | For chloroethane, thionyl chloride is a good choice because its by-products, SO₂ and HCl, are gases, so the product is easy to separate; PCl₅ also works. For iodoethane, potassium iodide with concentrated phosphoric acid is used, because concentrated sulfuric acid would oxidise the HI to iodine. | SOCl₂ (or PCl₅) for chloroethane ; SOCl₂ gives only gaseous by-products, so separation is easy ; KI with concentrated H₃PO₄ for iodoethane, since H₂SO₄ oxidises HI
+K: **SOCl₂** gives RCl with only gaseous by-products (SO₂ and HCl), so the product is easy to separate; choose the reagent to suit the halogen, using H₃PO₄ rather than H₂SO₄ for iodides.
+EXAM3#chemistry-u21-205-e1@1: Describe how bromoethane is made from ethanol using a halide salt, and give equations. | 3 | Ethanol is warmed with sodium bromide (or potassium bromide) and concentrated sulfuric acid. The acid and salt make hydrogen bromide, NaBr + H₂SO₄ → NaHSO₄ + HBr, and the hydrogen bromide then replaces the –OH group, forming bromoethane and water: C₂H₅OH + HBr → C₂H₅Br + H₂O. | Warm ethanol with NaBr or KBr and concentrated H₂SO₄ ; NaBr + H₂SO₄ → NaHSO₄ + HBr ; HBr replaces the –OH group, forming bromoethane: C₂H₅OH + HBr → C₂H₅Br + H₂O | Using bromine water as the reagent ; Using dilute sulfuric acid ; Giving NaOH as a product |  | One mark is for the reagents and conditions, one for forming HBr from the salt and acid, and one for the substitution of –OH by Br.
+EXAM2#chemistry-u21-205-e2@2: Give the equation for the reaction of ethanol with phosphorus(V) chloride, and state what is seen. | 2 | C₂H₅OH + PCl₅ → C₂H₅Cl + POCl₃ + HCl. Steamy (misty) fumes of hydrogen chloride are given off. | C₂H₅OH + PCl₅ → C₂H₅Cl + POCl₃ + HCl ; Steamy fumes of HCl are seen | Giving H₃PO₃ as a product, which comes from PCl₃ ; Describing a precipitate |  | The equation must show POCl₃ and HCl as the by-products. The observation is the misty fumes of HCl.
+EXAM3#chemistry-u21-205-e3@3: Explain why thionyl chloride is often preferred to phosphorus(V) chloride for converting an alcohol into a chloroalkane, and give the equation for the reaction with SOCl₂. | 3 | ROH + SOCl₂ → RCl + SO₂ + HCl. Both by-products, SO₂ and HCl, are gases that leave the mixture, so the chloroalkane needs little purification. With PCl₅ the by-product POCl₃ is a liquid that must be separated by distillation. | ROH + SOCl₂ → RCl + SO₂ + HCl ; SO₂ and HCl are gases, so they leave the mixture ; → PCl₅ gives liquid POCl₃, which has to be separated | Saying SOCl₂ gives no by-products ; Saying SO₂ and HCl are harmless ; Giving POCl₃ as a product of the SOCl₂ reaction |  | Marks are for the equation, the gaseous by-products, and the comparison with the liquid by-product from PCl₅.
+EV: established | Alcohols react with hydrogen halides, often made from a halide salt and a concentrated acid, to give halogenoalkanes.
+EV: established | PCl₅ reacts with alcohols at room temperature releasing HCl, and PCl₃ reacts on heating, each giving a chloroalkane.
+EV: established | Thionyl chloride converts alcohols into chloroalkanes with sulfur dioxide and hydrogen chloride as gaseous by-products.
+T: Halogenoalkane | A compound in which a halogen atom is bonded to an alkyl carbon, such as bromoethane, C₂H₅Br
+T: Substitution | A reaction in which one atom or group is replaced by another
+T: Hydrogen halide | HCl, HBr or HI
+T: Phosphorus(V) chloride | PCl₅, which turns an –OH group into –Cl with steamy fumes of HCl
+T: Thionyl chloride | SOCl₂, which turns an alcohol into a chloroalkane with gaseous by-products SO₂ and HCl
+Q: What is the general equation for an alcohol reacting with a hydrogen halide? | ROH + HX → RX + H₂O.
+Q: Which reagents make HBr in the flask for preparing bromoethane? | Sodium or potassium bromide and concentrated sulfuric acid.
+Q: Why is phosphoric acid used, not sulfuric acid, for making iodoalkanes? | Concentrated sulfuric acid oxidises HI to iodine.
+Q: What are the products of ROH with PCl₅? | RCl, POCl₃ and HCl.
+Q: What is the equation for an alcohol with PCl₃? | 3ROH + PCl₃ → 3RCl + H₃PO₃.
+Q: Why is SOCl₂ convenient for making chloroalkanes? | Its by-products, SO₂ and HCl, are gases, so the product is easy to separate.
+SUM: Alcohols react with hydrogen halides in substitution reactions, ROH + HX → RX + H₂O.
+SUM: The hydrogen halide is usually made in the flask from a halide salt and concentrated H₂SO₄, or concentrated H₃PO₄ for iodides.
+SUM: PCl₅ reacts at room temperature giving RCl, POCl₃ and steamy fumes of HCl, and PCl₃ reacts on heating giving RCl and H₃PO₃.
+SUM: Bromo- and iodoalkanes can be made with PBr₃ or PI₃, formed from red phosphorus and the halogen.
+SUM: SOCl₂ gives chloroalkanes with only gaseous by-products, SO₂ and HCl, so the product is easy to separate.
+SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 16.1 "Alcohols" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OCR, A level Chemistry A (H432) specification, section 4.2.1 "Alcohols" | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
+
+## Diazonium salts and azo dyes
+TIER: AI-checked
+S: Phenylamine reacts with nitrous acid in the cold to give a diazonium salt, an ion that holds an –N≡N⁺ group on a benzene ring. The diazonium ion is a weak electrophile that attacks electron-rich rings such as phenol in alkali or phenylamine, joining two rings through an –N=N– link to make an azo compound. These azo compounds are coloured because their delocalised electrons spread over both rings, which brings the electronic energy levels close enough together for the molecule to absorb visible light; the same idea explains dyes and acid–base indicators.
+LV: A level · AS and A level
+O: Describe how phenylamine is converted into benzenediazonium chloride and explain why the mixture is kept below 10 °C
+O: Describe how a diazonium ion couples with phenol in alkali and with phenylamine to form an azo compound
+O: Explain why dyes and indicators are coloured in terms of how far their electrons are delocalised
+REQ: ccea-a-level-chemistry:5.7.9 @1,2
+REQ: cambridge-cambridge-a-level-chemistry-9701:32.2.5 @2
+REQ: cambridge-cambridge-a-level-chemistry-9701:34.2.4 @2
+REQ: eduqas-a-level-chemistry:topic-oa3.10 @2
+REQ: ccea-a-level-chemistry:5.7.10 @3
+H: Making a diazonium salt @1
+HOOK: The orange of many sweets, the yellow of some inks and the red of methyl orange all come from molecules with two benzene rings joined by –N=N–. Before you read on, think: phenylamine has one ring and one nitrogen, so where could a second nitrogen come from?
+P: A **diazonium ion** has two nitrogen atoms joined by a triple bond and attached to a benzene ring, written C₆H₅N₂⁺ or C₆H₅–N≡N⁺. With chloride as the counter-ion the salt is **benzenediazonium chloride**, C₆H₅N₂⁺Cl⁻.
+P: A level only: the salt is made by **diazotisation**. Nitrous acid, HNO₂, is unstable, so it is made in the flask by adding sodium nitrite solution to phenylamine dissolved in excess hydrochloric acid: NaNO₂ + HCl → HNO₂ + NaCl. The nitrous acid then reacts with the amine: C₆H₅NH₂ + HNO₂ + HCl → C₆H₅N₂⁺Cl⁻ + 2H₂O.
+P: A level only: the flask sits in ice so the temperature stays below 10 °C, usually around 0–5 °C. Above that the diazonium ion breaks down, losing nitrogen gas and giving phenol: C₆H₅N₂⁺ + H₂O → C₆H₅OH + N₂ + H⁺. An aromatic diazonium ion survives at all only because the π electrons of the N≡N group are delocalised with the ring; aliphatic diazonium ions have no ring to share with and decompose at once.
+D: chem-aromatics
+X: Calculate the mass of sodium nitrite needed to convert 4.65 g of phenylamine into benzenediazonium chloride. (Ar: C = 12.0, H = 1.0, N = 14.0, O = 16.0, Na = 23.0)
+> Mr of phenylamine, C₆H₇N: 72.0 + 7.0 + 14.0 = 93.0. Moles: 4.65 ÷ 93.0 = 0.0500 mol.
+> One NaNO₂ gives one HNO₂, which converts one phenylamine, so 0.0500 mol of sodium nitrite is needed.
+> Mr of NaNO₂: 23.0 + 14.0 + 32.0 = 69.0. Mass: 0.0500 × 69.0 = 3.45 g.
+!: "Warming the mixture speeds up the diazotisation, so it gives more product." Warming does speed things up, but it speeds up the breakdown of the diazonium ion even more, so above about 10 °C you collect phenol and nitrogen gas instead.
+M1@1: Why is benzenediazonium chloride prepared below 10 °C? | It decomposes to phenol and nitrogen at higher temperatures | Nitrous acid only forms above 10 °C | Phenylamine is a gas at room temperature | The reaction is too slow at higher temperatures | The diazonium ion loses N₂ when warm, giving phenol. Nitrous acid forms readily in the cold, phenylamine is a liquid, and a warmer reaction would be faster, not slower.
+NUM2@1: Calculate the mass, in g, of sodium nitrite needed to convert 9.30 g of phenylamine into benzenediazonium chloride. (Ar: C = 12.0, H = 1.0, N = 14.0, O = 16.0, Na = 23.0) | 6.90 | 0.05 | g | Moles of phenylamine: 9.30 ÷ 93.0 = 0.100 mol. One mole of NaNO₂ is needed per mole of amine, and the Mr of NaNO₂ is 69.0, so 0.100 × 69.0 = 6.90 g.
+K: **Benzenediazonium chloride** is made from phenylamine, sodium nitrite and excess hydrochloric acid below 10 °C; when warm it breaks down to phenol and nitrogen.
+H: Coupling to make azo compounds @2
+P: A level only: a diazonium ion is a weak **electrophile**, so it only attacks a benzene ring that has been made very electron-rich. This **coupling reaction** joins the two rings through an –N=N– bridge, the **azo group**, and the attack happens at the 4-position of the second ring, opposite its –OH or –NH₂ group.
+- **With phenol**: phenol is dissolved in sodium hydroxide solution, which turns it into the phenoxide ion, C₆H₅O⁻. Its oxygen feeds even more electron density into the ring. Cold diazonium solution is added and a yellow-orange solid, 4-hydroxyazobenzene, forms: C₆H₅N₂⁺ + C₆H₅OH → C₆H₅–N=N–C₆H₄OH + H⁺.
+- **With phenylamine**: the amine group also pushes electron density into the ring, so it couples in a similar way to give the yellow compound 4-aminoazobenzene, C₆H₅–N=N–C₆H₄NH₂.
+DNEED: Structural equation for coupling: benzenediazonium ion (C₆H₅–N≡N⁺) plus phenoxide ion in NaOH(aq) giving 4-hydroxyazobenzene, with the –N=N– bridge highlighted and the 4-position of the phenol ring marked as the site of attack
+X: Name the organic product when benzenediazonium chloride couples with naphthalen-2-ol in alkali, and state its type.
+> Naphthalen-2-ol behaves like phenol: in NaOH(aq) its –OH group makes the rings electron-rich, so the diazonium ion attacks the ring.
+> The two parts are joined by –N=N–, so the product is an azo compound, an orange-red dye.
+> The reaction is an electrophilic substitution, with the diazonium ion as the electrophile and H⁺ as the group replaced.
+!: "In coupling, the nitrogen atoms are lost as nitrogen gas, just as when the salt is warmed." In coupling both nitrogen atoms stay in the product as the –N=N– link; N₂ is lost only when the ion decomposes.
+MS2@2: Which statements about the coupling of benzenediazonium chloride with phenol are correct? | The phenol is dissolved in sodium hydroxide solution ; The diazonium ion acts as an electrophile ; The product contains an –N=N– group | Nitrogen gas is given off ; The mixture is heated under reflux ; The diazonium ion acts as a nucleophile | In alkali, phenol forms the electron-rich phenoxide ion, which the electrophilic diazonium ion attacks. Both nitrogens stay in the azo product, and heating would destroy the diazonium salt.
+M2@2: Which compound couples with benzenediazonium chloride to form a yellow azo compound? | Phenylamine | Benzene | Ethanol | Chlorobenzene | Phenylamine has an –NH₂ group that makes its ring electron-rich enough to react with the weak diazonium electrophile. Benzene and chlorobenzene are not activated enough, and ethanol has no ring.
+SA2@2: Explain why phenol is dissolved in sodium hydroxide solution before it is coupled with a diazonium salt. | Sodium hydroxide turns phenol into the phenoxide ion, whose oxygen releases more electron density into the ring. The diazonium ion is only a weak electrophile, so it needs this very electron-rich ring to react. | Forms the phenoxide ion, which makes the ring more electron-rich ; The diazonium ion is a weak electrophile, so it needs an activated ring
+K: A **diazonium ion** couples with phenol in NaOH(aq), or with phenylamine, by electrophilic substitution to give a coloured **azo compound** containing –N=N–.
+H: Why azo dyes and indicators are coloured @3
+HOOK: Benzene and phenol are colourless, yet join two rings through –N=N– and the product is bright orange. Before you read on, think: what has changed about the electrons, and why would that change which light is absorbed?
+P: A level only: a compound looks coloured when it absorbs some wavelengths of visible light, and we see the **complementary colour** of what is left. Light is absorbed when an electron is promoted to a higher electronic energy level, and the energy gap fixes the frequency absorbed: ΔE = hf.
+P: A level only: in a molecule with **extended delocalisation** the π electrons spread over many atoms, such as two benzene rings and the azo group between them. The more atoms the electrons spread over, the closer together the electronic energy levels become. A small ring like benzene has a large gap, so it absorbs only ultraviolet light and looks colourless. A large delocalised system has a smaller gap, which matches visible light, so the compound is coloured. A group in the molecule that brings this about is called a **chromophore**.
+DNEED: Two side-by-side electronic energy-level diagrams: benzene with a large gap ΔE and an arrow labelled 'absorbs UV', and an azo dye with a smaller gap and an arrow labelled 'absorbs visible light (blue), looks orange'
+P: A level only: **indicators** such as methyl orange are often azo dyes. Adding or removing H⁺ changes the structure, which changes how far the electrons are delocalised. The energy gap changes, a different wavelength is absorbed, and so the indicator changes colour with pH.
+X: Compound A absorbs at 250 nm and compound B, which has more conjugated double bonds, absorbs at 480 nm. Explain which one is coloured.
+> Visible light runs from about 400 nm to 700 nm, so 250 nm is ultraviolet and 480 nm is visible (blue-green).
+> B has more extended delocalisation, so its energy levels are closer together and it absorbs a longer wavelength of lower energy.
+> B is coloured: it absorbs blue-green light and looks orange-red, the complementary colour. A absorbs only ultraviolet, so it looks colourless.
+!: "A coloured compound has the colour of the light it absorbs." It shows the colour that is left after absorption: an azo dye that absorbs blue light looks orange.
+M3@3: How does extending the delocalised system of a dye molecule affect the light it absorbs? | Levels get closer, so it absorbs longer wavelengths | Levels move apart, so it absorbs longer wavelengths | Levels get closer, so it absorbs shorter wavelengths | Levels stay the same, so the same light is absorbed | Wider delocalisation shrinks the gap between electronic energy levels. A smaller ΔE means lower frequency and longer wavelength, moving absorption from ultraviolet into the visible.
+M2@3: Why does methyl orange change colour when acid is added? | Protonation alters how far electrons are delocalised | The acid breaks the azo group and destroys the dye | The acid itself absorbs the light instead of the dye | Protonation stops the molecule absorbing any light | Gaining H⁺ changes the structure and how far the electrons are delocalised, which changes ΔE and the colour absorbed. The azo group survives, and the acid form is still coloured.
+K: Extended **delocalisation** brings electronic energy levels closer together, so dyes absorb visible light; changing the structure, as when an **indicator** gains H⁺, changes the colour.
+EXAM4#chemistry-u21-206-e1@1: Describe how benzenediazonium chloride is prepared from phenylamine. Give the reagents, conditions and an equation. | 4 | Dissolve phenylamine in excess hydrochloric acid and add sodium nitrite solution, which forms nitrous acid in the mixture. Keep the temperature below 10 °C in an ice bath. C₆H₅NH₂ + HNO₂ + HCl → C₆H₅N₂⁺Cl⁻ + 2H₂O. | Sodium nitrite (to form nitrous acid) ; Hydrochloric acid (in excess) ; Below 10 °C / ice bath ; Equation: C₆H₅NH₂ + HNO₂ + HCl → C₆H₅N₂⁺Cl⁻ + 2H₂O | Heating the mixture under reflux ; Naming nitric acid instead of nitrous acid ; Leaving water out of the equation |  | One mark each for the two reagents, one for the low temperature and one for the balanced equation. Nitrous acid and sodium nitrite are both credited for the first mark, but nitric acid is a different compound and is not.
+EXAM3#chemistry-u21-206-e2@2: Describe how an azo compound is made from benzenediazonium chloride and phenol, and draw or name the product. | 3 | Dissolve the phenol in NaOH(aq). Keep everything cold, below 10 °C, and add the diazonium solution. The product is 4-hydroxyazobenzene, C₆H₅–N=N–C₆H₄OH, a yellow-orange azo compound. | Phenol in NaOH(aq) ; Cold, below 10 °C ; Product 4-hydroxyazobenzene / C₆H₅–N=N–C₆H₄OH | Heating the mixture ; Using phenol in acid ; A product with no –N=N– group |  | The alkali turns phenol into the phenoxide ion, which reacts readily, and the cold keeps the diazonium ion from decomposing. The product mark needs the –N=N– link between the two rings.
+EXAM3#chemistry-u21-206-e3@3: Explain why benzene is colourless but azo dyes are coloured. | 3 | Azo dyes have extended delocalisation over two rings and the –N=N– group. This brings the electronic energy levels closer together. The smaller energy gap matches visible light, which is absorbed, whereas benzene's larger gap matches only ultraviolet. | Azo dye has extended delocalisation over both rings and the azo group ; → Energy levels are closer together / smaller ΔE ; → Absorbs visible light, while benzene absorbs only UV | Saying the dye gives out coloured light ; Saying benzene has no delocalised electrons ; Describing d orbitals splitting |  | Explain needs a chain: delocalisation, then the energy gap, then which light is absorbed. Benzene is delocalised too, so the mark depends on comparing how far the electrons spread.
+EV: established | Phenylamine reacts with nitrous acid below 10 °C to give a diazonium salt, which couples with activated rings such as phenoxide or phenylamine to give azo compounds.
+EV: established | Extended delocalisation lowers the gap between electronic energy levels so that dyes and indicators absorb visible light.
+T: Diazonium ion | An ion containing the –N≡N⁺ group bonded to a carbon atom, such as C₆H₅N₂⁺
+T: Diazotisation | The reaction of an aromatic amine with nitrous acid in the cold to make a diazonium salt
+T: Coupling reaction | The reaction of a diazonium ion with an activated aromatic ring to form an azo compound
+T: Azo group | The –N=N– link that joins two aromatic rings in an azo compound
+T: Electrophile | A species that accepts an electron pair, here the diazonium ion
+T: Extended delocalisation | Electrons spread over many atoms, such as two rings and the bridge between them
+T: Chromophore | The part of a molecule that absorbs visible light and gives it colour
+T: Complementary colour | The colour seen when one colour of light is removed from white light
+Q: What reagents and conditions turn phenylamine into benzenediazonium chloride? | Sodium nitrite and excess hydrochloric acid, kept below 10 °C.
+Q: What forms if a diazonium salt is warmed in water? | Phenol, nitrogen gas and H⁺.
+Q: Why is phenol dissolved in sodium hydroxide before coupling? | It forms the phenoxide ion, whose ring is more electron-rich and reacts with the weak electrophile.
+Q: What product forms when benzenediazonium chloride couples with phenol? | 4-hydroxyazobenzene, a yellow-orange azo compound.
+Q: What type of reaction is diazonium coupling? | Electrophilic substitution, with the diazonium ion as the electrophile.
+Q: Why does extended delocalisation make a compound coloured? | The energy levels move closer, so the smaller gap matches visible light, which is absorbed.
+Q: Why does an indicator change colour with pH? | Gaining or losing H⁺ changes how far the electrons are delocalised, so a different wavelength is absorbed.
+SUM: Phenylamine with sodium nitrite and excess hydrochloric acid below 10 °C gives benzenediazonium chloride.
+SUM: When warmed, a diazonium salt decomposes to phenol and nitrogen gas.
+SUM: Diazonium ions couple with phenol in NaOH(aq), or with phenylamine, to give coloured azo compounds with an –N=N– link.
+SUM: Coupling is electrophilic substitution at the 4-position of the activated ring.
+SUM: Extended delocalisation brings electronic energy levels closer, so dyes absorb visible light and show the complementary colour.
+SUM: Indicators change colour because gaining or losing H⁺ alters the extent of delocalisation.
+SRC: CCEA, GCE Chemistry specification, sections 5.7.9 and 5.7.10 on aromatic amines and colour | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, sections 32.2 and 34.2 | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: Eduqas, A level Chemistry specification, topic OA3 "Aromatic compounds and amines" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## Condensation polymers and the disposal of polymers
 TIER: AI-checked
@@ -17299,12 +19684,14 @@ O: Explain that enzymes are protein catalysts and describe how a substrate binds
 O: Explain why a stereospecific active site can bond to only one enantiomer of a substrate or a drug
 O: Explain how a drug can inhibit an enzyme by blocking its active site, and how computers help to design such drugs
 O: Use the induced fit model to explain how an enzyme catalyses a reaction
+O: Describe how enzymes are used in biological washing powders and explain the economic benefit of washing at lower temperatures
 REQ: aqa-a-level-chemistry:3.3.13.3.a @1
 REQ: aqa-a-level-chemistry:3.3.13.3.b @1
 REQ: aqa-a-level-chemistry:3.3.13.3.c @3
 REQ: aqa-a-level-chemistry:3.3.13.3.d @3
 REQ: aqa-a-level-chemistry:3.3.13.3.e @2
 REQ: ccea-a-level-chemistry:5.9.2 @4
+REQ: ccea-a-level-chemistry:5.9.3 @5
 H: Enzymes as protein catalysts @1
 HOOK: A piece of raw liver dropped into hydrogen peroxide solution fizzes furiously, yet the same solution kept in a flask changes very slowly. Before you read on, think: what does the liver contain that the flask does not?
 P: A level only: **Enzymes** are proteins made by living cells, and they act as biological **catalysts**. A catalyst speeds up a reaction by providing an alternative route with a lower activation energy, and it is not used up. Because an enzyme is a protein, its shape comes from a folded polypeptide chain, held by hydrogen bonds, S–S bonds and other attractions between side groups.
@@ -17362,6 +19749,12 @@ D: chem-heterogeneous-steps
 !: "In induced fit the substrate changes shape to fit the enzyme." It is the active site that moulds around the substrate as it binds; the enzyme itself is not used up and recovers its shape afterwards.
 M1@4: According to the induced fit model, what happens when a substrate binds to an enzyme? | The active site changes shape slightly to fit closely around the substrate | The active site stays rigid and is an exact copy of the substrate shape | The enzyme is permanently changed in shape and is used up in the reaction | The substrate breaks peptide bonds in the enzyme, opening up the active site | The active site moulds around the substrate, straining bonds and lowering the activation energy, then returns to its original shape.
 K: In the **induced fit** model the active site changes shape as the substrate binds, straining its bonds so the reaction has a lower activation energy; the enzyme then returns to its original shape.
+H: Enzymes in washing powders @5
+P: A level only: **biological washing powders** contain enzymes that break down the large molecules in stains. Proteases hydrolyse proteins in blood, egg and grass stains, lipases hydrolyse fats and grease, and amylases hydrolyse starch. The products are small, soluble molecules that wash away.
+P: A level only: because enzymes are catalysts, these powders clean well at about 30–40 °C, where non-biological powders need hot water at 60 °C or more. Heating less water to a lower temperature uses less energy, which saves money on fuel bills and cuts carbon dioxide emissions. Lower temperatures are also gentler on delicate fabrics and colours.
+- **Limit**: above roughly 60 °C most enzymes are denatured, because their folded shape and active site are lost, so a biological powder is not used in a very hot wash. Enzymes from organisms that live in hot springs are more heat-stable and are used in some powders.
+M2@5: What is the main economic advantage of biological washing powders? | They clean effectively at lower temperatures, so less energy is used | They work best in boiling water | They contain no catalysts, so they are cheaper to make | The enzymes are used up, so less powder is needed | The enzymes catalyse the breakdown of stains at about 30–40 °C, so less energy is spent heating water. Boiling would denature them, and enzymes are catalysts that are not used up.
+K: **Biological washing powders** use enzymes such as proteases and lipases to break down stains at lower temperatures, saving energy and money, but high temperatures denature them.
 EXAM3#chemistry-u21-129-e1@1: Explain why enzymes are described as catalysts. | 3 | Enzymes speed up the reaction (increase the rate) without being used up. They provide an alternative route for the reaction with a lower activation energy, because the substrate binds to the active site and reacts there. After the products leave, the enzyme is unchanged and can be used again. | Speed up the reaction (increase the rate) ; Provide an alternative route with a lower activation energy ; → Enzyme is not used up and is unchanged at the end | Saying enzymes give the reaction more energy ; Saying enzymes are used up during the reaction ; Saying enzymes change the products of the reaction |  | A catalyst is defined by its effect on the rate, the lower activation energy route and being unchanged. Saying it adds energy is wrong, because the enzyme only lowers the energy barrier.
 EXAM3#chemistry-u21-129-e2@2: Explain why an enzyme will act on only one enantiomer of a substrate. | 3 | The active site of an enzyme is stereospecific, with a fixed three-dimensional shape built from chiral amino acids. One enantiomer can bind because its groups line up with the binding points of the active site. → Its mirror image has its groups arranged differently, so it cannot fit all the binding points and does not bind. | Active site is stereospecific (specific chiral 3D shape) ; One enantiomer fits and binds ; → Mirror image cannot line up with the binding points so it does not bind | Saying the two enantiomers have different formulae ; Saying one enantiomer is too big for the enzyme ; Saying the enzyme is chiral without linking it to binding |  | Say that the site is chiral and has fixed binding points, that one enantiomer matches them, and that its mirror image cannot. The last mark needs the link from the arrangement of groups to the failure to bind.
 EXAM4#chemistry-u21-129-e3@3: Describe how a drug can act as an enzyme inhibitor, and suggest how a computer can help to design such a drug. | 4 | The drug molecule has a shape and groups that fit the active site of the enzyme, so it binds to the site and blocks it. The substrate cannot bind, so the reaction slows or stops. A computer can model the three-dimensional structure of the active site and predict which candidate molecules will fit and bind, so fewer compounds have to be made and tested. | Drug has a shape that fits the active site and binds there ; Blocks the site so the substrate cannot bind and the reaction slows or stops ; Computer models the active site ; Predicts which molecules fit and bind so fewer need to be made | Saying the drug destroys the enzyme ; Saying the drug binds to the substrate rather than the enzyme ; Saying the computer removes the need for laboratory testing |  | Two marks are for the action of the inhibitor and two for the computer. The computer predicts and narrows the choice, but testing in the laboratory is still needed.
@@ -17377,6 +19770,7 @@ T: Racemic mixture | An equal mixture of the two enantiomers of a chiral compoun
 T: Enzyme inhibitor | A molecule that slows or stops an enzyme, often by blocking the active site
 T: Competitive inhibitor | An inhibitor that binds to the active site and competes with the substrate
 T: Induced fit | A model in which an enzyme's active site changes shape to fit closely around the substrate as it binds
+T: Biological washing powder | A detergent containing enzymes that break down protein, fat and starch stains
 Q: What are enzymes? | Proteins that act as biological catalysts.
 Q: What is the active site? | The pocket in the folded enzyme where the substrate binds and the reaction takes place.
 Q: How does an enzyme speed up a reaction? | It gives an alternative route with a lower activation energy and is unchanged at the end.
@@ -17386,6 +19780,7 @@ Q: How does an inhibitor drug act? | It fits and binds to the active site, block
 Q: Why is a racemic drug half as effective as the pure active enantiomer? | Only half of its molecules are the active enantiomer.
 Q: How do computers help to design enzyme inhibitor drugs? | They model the active site and predict which candidate molecules fit and bind.
 Q: How does induced fit help an enzyme speed up a reaction? | The active site changes shape around the substrate, straining bonds and lowering the activation energy.
+Q: Why is a biological washing powder cheaper to use? | Its enzymes work at lower temperatures, so less energy is needed to heat the water.
 SUM: Enzymes are proteins that act as catalysts, giving a lower activation energy route.
 SUM: The substrate binds to the active site, formed by the folded chain, and the products then leave.
 SUM: Amino acids in proteins are chiral, so the active site is stereospecific and binds only one enantiomer.
@@ -17393,6 +19788,7 @@ SUM: A drug may be active only as one enantiomer because its mirror image cannot
 SUM: A drug can be an enzyme inhibitor by binding to the active site and blocking it.
 SUM: Computer modelling of the active site predicts which candidate drugs fit and bind.
 SUM: Induced fit explains enzyme action: the active site moulds around the substrate, lowering the activation energy.
+SUM: Enzymes in washing powders break down stains at lower temperatures, saving energy, though high temperatures denature them.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.13.3 "Enzymes" | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
@@ -17595,9 +19991,11 @@ O: Explain why making an organic compound can take several steps, and how the yi
 O: Explain why chemists aim for solvent-free processes, safer starting materials, few steps and high atom economy
 O: Devise a route of up to four steps to make a target organic molecule, using reactions you have met
 O: Select and justify practical procedures for organic reactions, including control measures for hazards
+O: Use Grignard reagents to lengthen a carbon chain by reacting them with carbon dioxide and with carbonyl compounds
 REQ: aqa-a-level-chemistry:3.3.14.a @1
 REQ: aqa-a-level-chemistry:3.3.14.b @2,3
 REQ: pearson-a-level-chemistry-9ch0:topic-18c.4 @4
+REQ: pearson-a-level-chemistry-9ch0:topic-18c.3 @5
 H: Why one step is often not enough @1
 HOOK: You want phenylamine, an amine used to make dyes, and the only starting material you have is benzene. No reaction puts an –NH₂ group straight onto a benzene ring. Before you read on, think: what could you do in two steps to get there?
 P: A level only: A **synthesis** is a planned set of reactions that turns available starting materials into a target compound. One step is often not enough. The starting material may lack the right functional group, or its carbon chain may be too short, so the product of one step becomes the reactant for the next. Each **intermediate** is separated and purified before it is used.
@@ -17668,6 +20066,22 @@ D: chem-synthesis-plan
 !: "Eye protection is enough for any organic reaction." A control measure must match the hazard named. A flammable liquid needs no naked flames, a toxic gas needs a fume cupboard, and goggles alone cover neither.
 M1@4: Why is a mixture of ethanol and acidified potassium dichromate(VI) heated under reflux to make ethanoic acid? | Vapours condense and return, so heating can go on until oxidation is complete | It removes the ethanoic acid from the flask as soon as it forms | It lets the oxidation run fully at room temperature, with no heating | It stops the dichromate(VI) oxidising agent from reacting with ethanol | Reflux keeps volatile ethanol and ethanal in the flask, so heating can continue until the full oxidation to the carboxylic acid is complete.
 K: Choose each **procedure** to suit the reaction (reflux for slow reactions of volatile liquids, distillation to remove a product as it forms) and justify each **control measure** by the hazard it reduces.
+H: Grignard reagents add carbon atoms @5
+P: A level only: Most reactions you have met keep the carbon skeleton the same, but a synthesis often needs a longer chain. A **Grignard reagent** does this. It is made by warming a halogenoalkane with magnesium turnings in dry ethoxyethane (ether): CH₃CH₂Br + Mg → CH₃CH₂MgBr. In the C–Mg bond, carbon is far more electronegative than magnesium, so that carbon carries a δ− charge and acts as a strong **nucleophile** that forms a new C–C bond. After the addition step, dilute acid is added to give the final product.
+- **With carbon dioxide**: the product is a carboxylic acid with one more carbon atom, so CH₃CH₂MgBr gives propanoic acid, CH₃CH₂COOH.
+- **With methanal**: the product is a primary alcohol with one extra carbon.
+- **With other aldehydes**: the product is a secondary alcohol, joining the two carbon chains.
+- **With ketones**: the product is a tertiary alcohol.
+- **Water must be kept out**: water destroys the reagent, giving an alkane, so dry apparatus and dry solvent are needed.
+D: chem-synthesis-plan
+X: Plan a two-step route from bromoethane to propanoic acid.
+> Bromoethane has two carbon atoms and propanoic acid has three, so one carbon must be added.
+> Step 1: warm bromoethane with magnesium in dry ether to form the Grignard reagent CH₃CH₂MgBr.
+> Step 2: react it with carbon dioxide (for example solid CO₂), then add dilute acid, giving CH₃CH₂COOH.
+!: "A Grignard reaction gives the same number of carbons as the halogenoalkane." The point of the reagent is that its δ− carbon bonds to the carbon of CO₂ or of a carbonyl group, so the product chain is longer.
+M1@5: Which product forms when CH₃MgBr reacts with propanone, followed by dilute acid? | 2-methylpropan-2-ol, a tertiary alcohol | Butan-2-one, a ketone | Butanoic acid, a carboxylic acid | Propan-2-ol, a secondary alcohol | A ketone gives a tertiary alcohol. The methyl group bonds to the carbonyl carbon, so (CH₃)₂CO becomes (CH₃)₃COH, with four carbons in total.
+MS1@5: Which statements about Grignard reagents are correct? | They are made from a halogenoalkane and magnesium in dry ether ; The carbon bonded to magnesium is δ− ; With carbon dioxide they give a carboxylic acid | They are made in aqueous solution ; The carbon bonded to magnesium is δ+ ; With methanal they give a ketone | Magnesium is less electronegative than carbon, so the carbon is δ− and nucleophilic. Water destroys the reagent, and methanal gives a primary alcohol.
+K: A **Grignard reagent**, RMgX, made from a halogenoalkane and magnesium in dry ether, has a nucleophilic δ− carbon that adds to CO₂ (giving a carboxylic acid) or to carbonyl compounds (giving alcohols), lengthening the carbon chain.
 EXAM3#chemistry-u21-132-e1@2: Explain why chemists try to design syntheses with few steps and a high atom economy. | 3 | Each step has a yield below 100%, so the overall yield falls as steps are added, because the yields multiply. Every extra step also needs more energy, time and reagents, and makes more waste. A high atom economy means more of the reactant atoms end up in the product, so less waste by-product is made, which makes the process cheaper and more sustainable. | Each step has a yield below 100% so the overall yield falls as steps are added ; Every extra step needs more energy, time and reagents and makes more waste ; → High atom economy means more reactant atoms end up in the product, so less waste by-product is made | Saying a high atom economy means a high yield ; Saying more steps give more product ; Mentioning only cost with no link to waste or yield |  | There are three separate ideas: yields multiply (so fewer steps keep more product), each step costs energy and creates waste, and atom economy measures how much of the reactants becomes product. The last mark needs the link to waste.
 EXAM4#chemistry-u21-132-e2@3: Outline a two-step synthesis of butan-1-amine from 1-bromopropane. Give the reagents and conditions for each step and the name of the intermediate. | 4 | Step 1: heat 1-bromopropane under reflux with potassium cyanide, KCN, dissolved in aqueous ethanol, to make the intermediate butanenitrile, CH₃CH₂CH₂CN. Step 2: reduce the butanenitrile using LiAlH₄ in dry ether, or hydrogen with a nickel catalyst, to make butan-1-amine, CH₃CH₂CH₂CH₂NH₂. The chain has gained one carbon atom. | Step 1: KCN dissolved in aqueous ethanol, heated under reflux ; Intermediate: butanenitrile, CH₃CH₂CH₂CN ; Step 2: reduce using LiAlH₄ in dry ether (or H₂ with a nickel catalyst) ; Product: butan-1-amine, CH₃CH₂CH₂CH₂NH₂ | Using ammonia, which gives propylamine with no extra carbon ; Using NaOH to make the nitrile ; Using NaBH₄ to reduce the nitrile |  | The target has four carbons and the starting material three, so the chain must be lengthened, which needs cyanide. The nitrile is then reduced to the amine. Each mark is for one reagent, condition or compound.
 EXAM2#chemistry-u21-132-e3@1: Calculate the overall percentage yield of a three-step synthesis in which the steps have yields of 90%, 80% and 50%. | 2 | Multiply the three step yields: 0.90 × 0.80 = 0.72, then 0.72 × 0.50 = 0.36, so the overall yield is 36%. | Multiplies the three step yields together ; Overall yield 36% | Adding the yields and dividing by three to get 73% ; Giving the answer as 0.36 with no percentage ; Using only the lowest yield, 50% |  | The yields multiply and do not average. Convert each percentage to a fraction, multiply, then convert back: 0.36 is 36%.
@@ -17683,6 +20097,8 @@ T: Solvent | A liquid that dissolves reactants or products, often flammable or t
 T: Reduction | A reaction such as nitro group to amine or nitrile to amine, adding hydrogen
 T: Reflux | Heating a mixture with a vertical condenser so that vapour condenses and returns to the flask
 T: Control measure | A step taken to reduce the risk from a particular hazard
+T: Grignard reagent | An organomagnesium compound, RMgX, made from a halogenoalkane and magnesium in dry ether
+T: Nucleophile | A species with a lone pair or negative charge that attacks an electron-poor carbon
 Q: Why does a synthesis often need several steps? | No single reaction may link the starting material to the target, so each step builds towards it.
 Q: How is the overall yield of a multi-step synthesis found? | Multiply the yields of the steps together.
 Q: How do you get phenylamine from benzene? | Nitrate with concentrated HNO₃ and H₂SO₄ below 55 °C, then reduce the nitrobenzene with tin and concentrated HCl.
@@ -17692,6 +20108,7 @@ Q: Why is atom economy not the same as yield? | Atom economy comes from the equa
 Q: Why do chemists try to avoid solvents? | They are often hazardous, they make most of the waste and recovering them costs energy.
 Q: Why are fewer steps better? | Each step costs energy and reagents, makes waste and loses product.
 Q: Why is a flammable organic liquid heated with a water bath rather than a Bunsen burner? | There is no naked flame, so the vapour cannot catch fire.
+Q: What does a Grignard reagent give with carbon dioxide, then dilute acid? | A carboxylic acid with one more carbon atom than the halogenoalkane.
 SUM: A synthesis is a planned sequence of reactions in which each intermediate becomes the reactant for the next step.
 SUM: Several steps are often needed because one reaction cannot give the right functional group or carbon chain length.
 SUM: Step yields multiply, so the overall yield falls with every step added.
@@ -17699,6 +20116,7 @@ SUM: Plan a route by working back from the target, choosing known reactions and 
 SUM: Atom economy is the Mr of the wanted product divided by the total Mr of reactants, as a percentage, and differs from yield.
 SUM: Greener routes use no solvent, safer starting materials, few steps and high atom economy, to reduce waste, energy use and hazard.
 SUM: Each step of a synthesis needs a practical method justified by the reaction, and control measures matched to its hazards.
+SUM: Grignard reagents, made from halogenoalkanes and magnesium in dry ether, lengthen carbon chains: CO₂ gives carboxylic acids, methanal primary alcohols, other aldehydes secondary and ketones tertiary alcohols.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.14 "Organic synthesis" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 

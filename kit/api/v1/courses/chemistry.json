@@ -2915,6 +2915,11 @@
      "module": "Atomic structure and the periodic table"
     },
     {
+     "id": "u21-209",
+     "title": "Radiation damage and uses of radioisotopes",
+     "module": "Atomic structure and the periodic table"
+    },
+    {
      "id": "u21-11",
      "title": "Types of chemical bonding",
      "module": "Bonding, structure, and the properties of matter"
@@ -2995,8 +3000,18 @@
      "module": "Quantitative chemistry"
     },
     {
+     "id": "u21-194",
+     "title": "Solubility and solubility curves",
+     "module": "Quantitative chemistry"
+    },
+    {
      "id": "u21-21",
      "title": "Conservation of mass and relative formula mass",
+     "module": "Quantitative chemistry"
+    },
+    {
+     "id": "u21-210",
+     "title": "Empirical formulae from elemental analysis",
      "module": "Quantitative chemistry"
     },
     {
@@ -3090,6 +3105,36 @@
      "module": "Chemical changes"
     },
     {
+     "id": "u21-181",
+     "title": "Uses of limestone in industry and farming",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-183",
+     "title": "Electrolysis calculations and the Avogadro constant",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-188",
+     "title": "Charge and amounts in electrolysis",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-190",
+     "title": "Heating solids: sublimation and heating to constant mass",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-195",
+     "title": "Hard water and how to soften it",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-207",
+     "title": "Treating skin exposed to harmful pH and removing warts",
+     "module": "Chemical changes"
+    },
+    {
      "id": "u21-28",
      "title": "The reactivity series of metals",
      "module": "Chemical changes"
@@ -3133,6 +3178,11 @@
      "id": "u21-36",
      "title": "Half equations at the electrodes",
      "module": "Chemical changes"
+    },
+    {
+     "id": "u21-193",
+     "title": "Reaction pathway diagrams",
+     "module": "Energy changes"
     },
     {
      "id": "u21-37",
@@ -3325,6 +3375,16 @@
      "module": "Using resources"
     },
     {
+     "id": "u21-182",
+     "title": "Uses of sulfuric acid",
+     "module": "Using resources"
+    },
+    {
+     "id": "u21-199",
+     "title": "Treating water with activated carbon",
+     "module": "Using resources"
+    },
+    {
      "id": "u21-65",
      "title": "Earth's resources and sustainable development",
      "module": "Using resources"
@@ -3430,6 +3490,16 @@
      "module": "Energetics"
     },
     {
+     "id": "u21-192",
+     "title": "Neutralisation as a reaction between ions",
+     "module": "Energetics"
+    },
+    {
+     "id": "u21-198",
+     "title": "Measuring the energy released by burning fuels",
+     "module": "Energetics"
+    },
+    {
      "id": "u21-83",
      "title": "Enthalpy changes and calorimetry",
      "module": "Energetics"
@@ -3490,6 +3560,11 @@
      "module": "Rate equations"
     },
     {
+     "id": "u21-184",
+     "title": "Partition coefficients and solvent extraction",
+     "module": "Equilibrium constant Kp for homogeneous systems"
+    },
+    {
      "id": "u21-93",
      "title": "The equilibrium constant Kp",
      "module": "Equilibrium constant Kp for homogeneous systems"
@@ -3545,8 +3620,18 @@
      "module": "Group 7(17), the halogens"
     },
     {
+     "id": "u21-196",
+     "title": "Amphoteric behaviour of aluminium and lead",
+     "module": "Group 7(17), the halogens"
+    },
+    {
      "id": "u21-102",
      "title": "Period 3 elements and their oxides",
+     "module": "Properties of Period 3 elements and their oxides"
+    },
+    {
+     "id": "u21-191",
+     "title": "Bonding and hydrolysis of the Group 4 chlorides",
      "module": "Properties of Period 3 elements and their oxides"
     },
     {
@@ -3582,6 +3667,26 @@
     {
      "id": "u21-147",
      "title": "Iodine–thiosulfate titrations",
+     "module": "Transition metals"
+    },
+    {
+     "id": "u21-185",
+     "title": "Iron ions as a homogeneous catalyst",
+     "module": "Transition metals"
+    },
+    {
+     "id": "u21-187",
+     "title": "Back titrations and iodometric titrations",
+     "module": "Transition metals"
+    },
+    {
+     "id": "u21-197",
+     "title": "Ligand exchange in copper and cobalt complexes",
+     "module": "Transition metals"
+    },
+    {
+     "id": "u21-208",
+     "title": "EDTA, calcium ions and blood clotting",
      "module": "Transition metals"
     },
     {
@@ -3635,6 +3740,11 @@
      "module": "Alkenes"
     },
     {
+     "id": "u21-189",
+     "title": "Sigma and pi bonds and hybridisation",
+     "module": "Alkenes"
+    },
+    {
      "id": "u21-116",
      "title": "Making and oxidising alcohols",
      "module": "Alcohols"
@@ -3660,6 +3770,11 @@
      "module": "Optical isomerism"
     },
     {
+     "id": "u21-186",
+     "title": "Chiral catalysts and single optical isomers in drugs",
+     "module": "Optical isomerism"
+    },
+    {
      "id": "u21-121",
      "title": "Aldehydes and ketones",
      "module": "Aldehydes and ketones"
@@ -3677,6 +3792,11 @@
     {
      "id": "u21-124",
      "title": "Benzene and electrophilic substitution",
+     "module": "Aromatic chemistry"
+    },
+    {
+     "id": "u21-203",
+     "title": "Phenol and activated aromatic rings",
      "module": "Aromatic chemistry"
     },
     {
@@ -3702,6 +3822,36 @@
     {
      "id": "u21-174",
      "title": "Oxidation of side-chains on benzene rings",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-200",
+     "title": "Decarboxylation with soda lime",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-201",
+     "title": "Halogenoalkanes from alcohols",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-202",
+     "title": "Oxidising methanoic and ethanedioic acids, and acid strength",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-204",
+     "title": "Making carboxylic acids by hydrolysis and oxidation",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-205",
+     "title": "Making halogenoalkanes from alcohols",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-206",
+     "title": "Diazonium salts and azo dyes",
      "module": "Amines"
     },
     {

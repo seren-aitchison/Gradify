@@ -3135,6 +3135,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Supplementary prescriber: A practitioner who prescribes within an agreed clinical management plan (https://getgradify.com/terms/supplementary-prescriber/)
 - Supply chain: The network of organisations involved in producing and delivering a product (https://getgradify.com/terms/supply-chain/)
 - Surface area to volume ratio: The surface area of an organism or structure divided by its volume (https://getgradify.com/terms/surface-area-to-volume-ratio/)
+- Surface tension: Energy needed to increase a liquid's surface area (https://getgradify.com/terms/surface-tension/)
 - Surfactant: A substance reducing surface tension in alveoli (https://getgradify.com/terms/surfactant/)
 - Surveillance: Collecting and analysing data on disease to spot outbreaks and trends (https://getgradify.com/terms/surveillance/)
 - Sustainable development: Development that meets present needs without compromising future generations' ability to meet theirs (https://getgradify.com/terms/sustainable-development/)
