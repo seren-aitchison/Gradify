@@ -1,0 +1,66 @@
+{
+ "id": "nurs-epidural-emergencies",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Postoperative monitoring",
+ "title": "Epidural warning signs",
+ "caption": "Hypotension is common and follows a protocol. The other three are emergencies: new or worsening leg weakness, especially after the epidural is stopped, needs urgent escalation and imaging.",
+ "alt": "Four boxes. Hypotension: common; follow the protocol. High block: numbness rising towards the chest or arms, difficulty breathing. Local anaesthetic toxicity: tingling around the mouth, tinnitus, confusion, seizures, arrhythmias. Epidural haematoma or abscess: new or worsening leg weakness or numbness, back pain, fever.",
+ "description": [
+  "Hypotension: common; fluids or vasopressors per protocol.",
+  "High block: numbness rising towards chest or arms; breathing difficulty: an emergency.",
+  "Local anaesthetic toxicity: tingling around the mouth, tinnitus, confusion, seizures, arrhythmias: an emergency.",
+  "Haematoma or abscess: new or worsening leg weakness or numbness, back pain, fever: urgent escalation and imaging."
+ ],
+ "terms": [
+  "Hypotension",
+  "High block",
+  "local anaesthetic toxicity",
+  "tinnitus",
+  "Epidural haematoma",
+  "leg weakness",
+  "Bromage score",
+  "sensory block height"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "expect": [
+  "Hypotension",
+  "High block",
+  "Anaesthetic toxicity",
+  "Haematoma or abscess"
+ ],
+ "blocks": [
+  {
+   "label": "Hypotension",
+   "col": 0,
+   "row": 0,
+   "note": "common: follow the protocol",
+   "colour": "a3"
+  },
+  {
+   "label": "High block",
+   "col": 1,
+   "row": 0,
+   "note": "numb towards chest or arms; hard to breathe",
+   "colour": "bad"
+  },
+  {
+   "label": "Anaesthetic toxicity",
+   "col": 0,
+   "row": 1,
+   "note": "tingling lips, tinnitus, confusion, seizures, arrhythmia",
+   "colour": "bad"
+  },
+  {
+   "label": "Haematoma or abscess",
+   "col": 1,
+   "row": 1,
+   "note": "new leg weakness or numbness; back pain; fever",
+   "colour": "bad"
+  }
+ ]
+}

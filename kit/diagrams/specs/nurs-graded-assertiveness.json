@@ -1,0 +1,48 @@
+{
+ "id": "nurs-graded-assertiveness",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Emergency escalation",
+ "title": "Graded assertiveness",
+ "caption": "If a concern isn't acted on, say it again more strongly. Each step makes the risk harder to ignore.",
+ "alt": "Three steps of rising strength: I am concerned; I am uncomfortable; this is unsafe.",
+ "description": [
+  "\"I am concerned...\"",
+  "\"I am uncomfortable...\"",
+  "\"This is unsafe.\"",
+  "Escalate with SBAR; speak up whatever the hierarchy."
+ ],
+ "terms": [
+  "graded assertiveness",
+  "concerned",
+  "uncomfortable",
+  "unsafe",
+  "SBAR"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "I am concerned",
+  "I am uncomfortable",
+  "This is unsafe"
+ ],
+ "arrowLabel": "say it more strongly",
+ "items": [
+  {
+   "label": "I am concerned",
+   "detail": "name the worry and what you've seen",
+   "colour": "a2"
+  },
+  {
+   "label": "I am uncomfortable",
+   "detail": "repeat it more firmly",
+   "colour": "a3"
+  },
+  {
+   "label": "This is unsafe",
+   "detail": "stop: escalate now",
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "nurs-cabcde",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Trauma",
+ "title": "The trauma primary survey: <C>ABCDE",
+ "caption": "Catastrophic external bleeding kills fastest, so in trauma it comes before the airway. Each step is treated as it is found.",
+ "alt": "A chain of six steps: catastrophic haemorrhage, controlled with pressure, haemostatic dressings or a tourniquet; airway with cervical spine protection; breathing, looking for tension pneumothorax and open chest wounds; circulation, finding bleeding and giving blood; disability, GCS, pupils and glucose; exposure, a full look while keeping the patient warm.",
+ "description": [
+  "<C> Catastrophic haemorrhage: direct pressure, haemostatic dressings, tourniquet.",
+  "A: airway with cervical spine protection.",
+  "B: tension pneumothorax, open chest wounds, flail chest.",
+  "C: bleeding into chest, abdomen, pelvis, long bones; IV or IO access; blood products.",
+  "D: GCS, pupils, glucose.",
+  "E: full examination, preventing hypothermia."
+ ],
+ "terms": [
+  "Catastrophic haemorrhage",
+  "tourniquet",
+  "cervical spine protection",
+  "tension pneumothorax",
+  "blood products",
+  "GCS",
+  "hypothermia"
+ ],
+ "kind": "chain",
+ "expect": [
+  "<C>",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "steps": [
+  {
+   "label": "<C>",
+   "note": "stop catastrophic bleeding"
+  },
+  {
+   "label": "A",
+   "note": "airway; protect the C-spine"
+  },
+  {
+   "label": "B",
+   "note": "tension pneumothorax? chest wounds?"
+  },
+  {
+   "label": "C",
+   "note": "find bleeding; blood products"
+  },
+  {
+   "label": "D",
+   "note": "GCS, pupils, glucose"
+  },
+  {
+   "label": "E",
+   "note": "expose; keep warm"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "nurs-remove-remove-remove",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Major incident response",
+ "title": "Remove, Remove, Remove",
+ "caption": "In a chemical incident, removing outer clothing takes away most of the contamination. Staff protect themselves first so they don't become casualties.",
+ "alt": "A chain of three steps: remove yourself from the area; remove outer clothing; remove the substance from the skin.",
+ "description": [
+  "Remove yourself from the affected area.",
+  "Remove outer clothing.",
+  "Remove the substance from the skin.",
+  "Then decontamination, with staff protected."
+ ],
+ "terms": [
+  "Remove, Remove, Remove",
+  "outer clothing",
+  "substance from skin",
+  "decontamination",
+  "CBRN"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Remove yourself",
+  "Remove clothing",
+  "Remove it from skin"
+ ],
+ "steps": [
+  {
+   "label": "Remove yourself",
+   "note": "from the affected area"
+  },
+  {
+   "label": "Remove clothing",
+   "note": "outer layers"
+  },
+  {
+   "label": "Remove it from skin",
+   "note": "then decontaminate"
+  }
+ ]
+}

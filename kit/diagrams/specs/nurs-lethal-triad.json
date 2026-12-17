@@ -1,0 +1,47 @@
+{
+ "id": "nurs-lethal-triad",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Trauma",
+ "title": "The lethal triad of trauma",
+ "caption": "Each makes the others worse: cold blood clots poorly, poor clotting means more bleeding, and bleeding worsens shock and acidosis. Keeping the patient warm breaks the cycle at one point.",
+ "alt": "A cycle of three linked problems: hypothermia impairs clotting; coagulopathy worsens bleeding and shock; acidosis from poor perfusion further impairs clotting and leads back to more cooling and bleeding.",
+ "description": [
+  "Hypothermia: cold impairs the clotting enzymes.",
+  "Coagulopathy: blood fails to clot, so bleeding continues.",
+  "Acidosis: from poor perfusion; it further impairs clotting.",
+  "Break the cycle: warm the patient, stop the bleeding, give blood products and early tranexamic acid."
+ ],
+ "terms": [
+  "lethal triad",
+  "hypothermia",
+  "acidosis",
+  "coagulopathy",
+  "keep the patient warm",
+  "Tranexamic acid",
+  "Major haemorrhage protocols"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "keep warm; stop bleeding",
+ "expect": [
+  "Hypothermia",
+  "Coagulopathy",
+  "Acidosis"
+ ],
+ "steps": [
+  {
+   "label": "Hypothermia",
+   "note": "cold slows clotting"
+  },
+  {
+   "label": "Coagulopathy",
+   "note": "bleeding continues"
+  },
+  {
+   "label": "Acidosis",
+   "note": "poor perfusion; clots worse"
+  }
+ ]
+}

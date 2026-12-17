@@ -28,6 +28,7 @@ H: Situational awareness and human factors
 - **Human factors** approaches (checklists, standardised equipment, structured communication, speaking up, debriefs) reduce error.
 H: Systems
 P: Hospitals use a **chain of prevention**: staff education, monitoring with early warning scores, recognition, a clear call for help, and an effective response (critical care outreach or medical emergency teams). Failures anywhere in the chain lead to avoidable cardiac arrests and deaths.
+D: nurs-chain-of-prevention
 K: Acute nursing means anticipating risk, assessing systematically, reassessing, escalating early and working as a team, supported by human factors and systems such as the chain of prevention.
 !: Fixating on one task while a patient's condition changes around you. Step back regularly and reassess the whole picture.
 T: Situational awareness | Perceiving, understanding and anticipating what is happening in a situation
@@ -61,6 +62,7 @@ H: Physiological signs
 H: Subtle signs ("soft signs")
 - "Not themselves", new reluctance to eat or drink, increased sleepiness, new incontinence, agitation, or new falls.
 - Families and carers often notice these first.
+D: nurs-deterioration-signs
 H: Why deterioration is missed
 - Observations not taken, incomplete, wrongly scored or not acted on.
 - Normalising abnormal values ("always tachycardic").
@@ -157,6 +159,7 @@ H: Different systems
 - **MEWS** or a **maternity early warning score**: pregnant and recently pregnant women (England now has a national MEWS).
 - **NEWTT2**: newborn early warning trigger and track.
 - Community and care home tools such as **RESTORE2** (with soft signs).
+D: nurs-ews-by-population
 H: Making them work
 - Observations must be measured accurately (such as counting respiratory rate for a full minute) and recorded promptly.
 - Scores must be calculated correctly; electronic systems help but can still be wrong if inputs are wrong.
@@ -377,6 +380,7 @@ H: Acute coronary syndromes
 - **STEMI** (ST-elevation myocardial infarction): a complete blockage of a coronary artery; needs **reperfusion**, usually by **primary percutaneous coronary intervention (PCI)** as quickly as possible, or thrombolysis where PCI can't be delivered in time.
 - **NSTEMI** and **unstable angina**: managed with antiplatelets, anticoagulation and risk-stratified angiography.
 - Nursing: rapid ECG, monitoring, pain relief, antiplatelets as prescribed, preparation for the catheter lab, and watching for arrhythmias and heart failure.
+D: nurs-acs-response
 H: Acute heart failure and pulmonary oedema
 - Severe breathlessness, orthopnoea, frothy pink sputum, crackles, hypoxia, anxiety, sometimes hypertension or hypotension.
 - **Sit the patient upright**, oxygen to target, IV diuretics and sometimes nitrates as prescribed, CPAP for persistent hypoxia; strict fluid balance and daily weights.
@@ -386,6 +390,7 @@ H: Arrhythmias with adverse features
 - **Tachyarrhythmias** with adverse features may need synchronised electrical cardioversion; without them, drug treatment and specialist advice.
 - **Bradyarrhythmias** with adverse features: atropine and, if ineffective, pacing (per Resuscitation Council UK algorithms).
 - Continuous cardiac monitoring, 12-lead ECGs, electrolytes (especially potassium and magnesium) and resuscitation equipment nearby.
+D: nurs-adverse-features
 H: Other emergencies
 P: Aortic dissection, cardiac tamponade and pulmonary embolism can mimic other conditions; sudden collapse with chest pain needs urgent senior review.
 K: STEMI needs rapid reperfusion; acute pulmonary oedema needs upright positioning, oxygen, diuretics and sometimes CPAP; arrhythmias with adverse features need urgent peri-arrest management.
@@ -417,6 +422,7 @@ H: Status epilepticus
 - **First line**: a benzodiazepine (such as buccal midazolam in the community or IV lorazepam in hospital), which may be repeated once, per protocol.
 - **Second line**: IV anti-seizure medicines (such as levetiracetam, phenytoin or sodium valproate), with critical care input if seizures continue.
 - Protect the airway, give oxygen, check blood glucose, and time everything.
+D: nurs-status-epilepticus
 H: Raised intracranial pressure
 - Causes: head injury, haemorrhage, tumour, infection, hydrocephalus.
 - Signs: headache, vomiting, falling GCS, pupil changes; late signs are rising blood pressure, slowing heart rate and irregular breathing (Cushing's response), which signal impending brain herniation.
@@ -427,6 +433,7 @@ H: Bacterial meningitis and encephalitis
 - Isolation and contact tracing for meningococcal disease, following public health advice.
 H: Preventing secondary brain injury
 P: After a brain injury, the brain is vulnerable to further damage from hypoxia, hypotension, high or low CO2, fever, hypo- or hyperglycaemia and seizures. Keeping these within target ranges is a core part of neurological critical care.
+D: nurs-secondary-brain-injury
 K: Treat seizures of 5 minutes or more as status epilepticus, recognise raised ICP and meningitis early, give urgent treatment and prevent secondary brain injury.
 !: Waiting for a lumbar puncture before giving antibiotics in suspected meningococcal sepsis. Give antibiotics without delay.
 T: Status epilepticus | A seizure lasting 5 minutes or more, or repeated seizures without recovery
@@ -456,6 +463,7 @@ H: Causes
 - **Life-threatening**: acute coronary syndrome, aortic dissection, pulmonary embolism, tension pneumothorax, cardiac tamponade, oesophageal rupture.
 - **Common, less serious**: musculoskeletal pain, gastro-oesophageal reflux, anxiety, pleurisy, pericarditis, shingles.
 - Always consider the serious causes first.
+D: nurs-chest-pain-red-flags
 H: Initial assessment
 - **ABCDE** and observations.
 - **12-lead ECG** promptly, shown to a clinician immediately.
@@ -589,12 +597,14 @@ H: The bolus
 - Smaller boluses (such as 250 mL) may be used in people at risk of overload, such as with heart failure or frailty.
 - If the patient still needs fluid after about 2,000 mL, seek expert help.
 - Haemorrhage needs **blood products** and control of bleeding, not large volumes of crystalloid.
+D: nurs-fluid-bolus
 H: The 5 Rs
 - **Resuscitation**: restoring circulating volume.
 - **Routine maintenance**: daily needs when people can't drink (roughly 25–30 mL/kg/day of water, with sodium, potassium and glucose, per NICE).
 - **Replacement**: of ongoing losses (vomiting, drains, stomas).
 - **Redistribution**: fluid shifts in sepsis, oedema and other conditions.
 - **Reassessment**: of response, balance and electrolytes.
+D: nurs-five-rs
 H: Monitoring
 - Observations before and after each bolus: heart rate, BP, capillary refill, respiratory rate, urine output, mental state, lactate.
 - Watch for **overload**: rising respiratory rate, falling saturations, crackles, raised jugular venous pressure, oedema.
@@ -628,6 +638,7 @@ H: Oxygen to target
 - In critical illness (such as shock, major trauma, anaphylaxis, cardiac arrest), start high-concentration oxygen via a **reservoir mask at 15 L/min**, then titrate.
 - Devices: nasal cannulae, simple face masks, Venturi masks (fixed concentrations), reservoir masks, high-flow nasal oxygen.
 - Avoid both hypoxaemia and unnecessary hyperoxaemia.
+D: nurs-oxygen-devices
 H: Airway support
 - Simple manoeuvres (head tilt-chin lift, jaw thrust), suction, and adjuncts: **oropharyngeal airways** (only for unconscious patients without a gag reflex) and **nasopharyngeal airways** (avoid in suspected basal skull fracture).
 - Bag-valve-mask ventilation by trained staff.
@@ -635,6 +646,7 @@ H: Tracheostomies and laryngectomies
 - Know whether the patient has a **tracheostomy** (upper airway still connected) or **laryngectomy** (neck breather only; can't be oxygenated via the mouth).
 - Bedside equipment: suction, spare tubes (same size and one size smaller), tracheal dilators, and emergency algorithm (bed-head signs).
 - **Emergency**: if the patient is in respiratory distress, call for help, apply oxygen to the face and the stoma, check patency with a suction catheter, remove the speaking valve or inner tube, and follow the national tracheostomy emergency algorithm.
+D: nurs-trach-vs-laryngectomy
 H: Ventilatory support
 - Patients on **NIV or invasive ventilation** need close monitoring of respiratory rate, tidal volumes (in critical care), saturations, blood gases, comfort and skin.
 - **Ventilator care bundles** (such as head of bed elevated 30–45 degrees, oral care, sedation holds) reduce ventilator-associated pneumonia.
@@ -671,6 +683,8 @@ H: Communicating in emergencies
 - **SBAR**: situation, background, assessment, recommendation.
 - **Closed-loop communication**: the leader gives a clear instruction to a named person, who repeats it and confirms when done.
 - Speak up with **graded assertiveness** if worried: "I am concerned... I am uncomfortable... This is unsafe."
+D: nurs-graded-assertiveness
+D: nurs-closed-loop
 H: Preparing for the team
 - Stay with the patient, start ABCDE and basic treatments.
 - Bring the **resuscitation trolley**, defibrillator, suction and monitoring.
@@ -751,6 +765,7 @@ H: After return of spontaneous circulation (ROSC)
 - **Disability**: glucose control; avoid fever (temperature control) and treat seizures.
 - Transfer to the cardiac catheter lab, intensive care or coronary care as indicated.
 - Keep the family informed.
+D: nurs-post-rosc
 H: Decisions about CPR
 - CPR is a treatment; it isn't appropriate for everyone. **DNACPR** decisions are made by senior clinicians, discussed with the patient (and family where appropriate), and documented.
 - **ReSPECT** records personalised recommendations for emergency care, including CPR.
@@ -792,6 +807,7 @@ H: Levels of care
 - **Level 2**: needs single organ support or more detailed observation (such as high dependency care, post-operative monitoring).
 - **Level 3**: needs advanced respiratory support alone, or support of two or more organ systems (intensive care).
 - These follow the Intensive Care Society's levels of care, which also describe nurse-to-patient ratios (usually 1:1 for level 3 and 1:2 for level 2).
+D: nurs-levels-of-care
 H: Critical care outreach
 P: Outreach teams support ward staff to manage deteriorating patients, help decide on escalation to critical care, and follow up patients discharged from critical care, sharing skills with ward teams.
 H: Monitoring and organ support
@@ -832,10 +848,12 @@ H: The ventilated patient
 - Airway: tube position and security, cuff pressure, suction as needed, humidification.
 - Breathing: ventilator settings, observations, blood gases, chest assessment.
 - **Ventilator care bundle**: head of bed raised 30–45 degrees, oral care (such as toothbrushing), daily sedation holds and readiness-to-wean assessment, and subglottic secretion drainage where available.
+D: nurs-vap-bundle
 H: Sedation and delirium
 - **Sedation**: aim for the lightest safe level; assess with the **Richmond Agitation-Sedation Scale (RASS)** (from +4 combative to −5 unrousable).
 - **Analgesia first**: pain often drives agitation; assess with tools such as the Critical-Care Pain Observation Tool.
 - **Delirium**: common and linked to worse outcomes; screen with the **CAM-ICU**; prevent with orientation, sleep, mobilisation, family presence and minimising sedatives.
+D: nurs-rass
 H: Preventing complications
 - **Infection**: line care bundles, hand hygiene, early removal of devices.
 - **Pressure ulcers**: repositioning, specialist mattresses, device-related pressure checks.
@@ -881,6 +899,7 @@ H: Epidural analgesia
 - **Hypotension** is common; follow the protocol (fluids or vasopressors as prescribed).
 - **High block** (numbness rising towards the chest or arms, breathing difficulty) and **local anaesthetic toxicity** (tingling around the mouth, tinnitus, confusion, seizures, arrhythmias) are emergencies.
 - **Epidural haematoma or abscess**: new or worsening leg weakness or numbness, especially after the epidural is stopped, back pain or fever; needs urgent escalation and imaging.
+D: nurs-epidural-emergencies
 H: Fluid balance and trends
 P: After major surgery, fluid shifts, bleeding and ileus are common. Combine trends in heart rate, blood pressure, urine output, lactate, drain output and weight to judge fluid status, and escalate concerns early.
 K: Higher-risk surgical patients need enhanced monitoring of arterial and central lines, urine output and lactate; monitor epidurals closely and act on hypotension, high block, toxicity and new leg weakness.
@@ -915,11 +934,13 @@ H: Primary survey: <C>ABCDE
 - **C** Circulation: identify bleeding (chest, abdomen, pelvis, long bones, external), IV or IO access, blood products.
 - **D** Disability: GCS, pupils, glucose.
 - **E** Exposure: full examination while preventing hypothermia.
+D: nurs-cabcde
 H: Major haemorrhage
 - **Major haemorrhage protocols** deliver blood products (red cells, plasma, platelets) quickly in ratios set by local policy.
 - **Tranexamic acid** given early (within 3 hours of injury) reduces death from bleeding in trauma.
 - **Permissive hypotension** may be used in some trauma patients until bleeding is controlled, as decided by the team.
 - Avoid the **lethal triad** (trauma triad of death): **hypothermia**, **acidosis** and **coagulopathy**; keep the patient warm.
+D: nurs-lethal-triad
 H: Spinal protection
 - Assess the need using clinical decision rules; immobilise only when indicated.
 - **Log-rolling** with a coordinated team keeps the spine aligned when turning.
@@ -964,6 +985,7 @@ H: The Manchester Triage System
 - **Green: Standard** (120 minutes).
 - **Blue: Non-urgent** (240 minutes).
 - Other systems are used in some areas; children and maternity have their own approaches.
+D: nurs-manchester-triage
 H: Good triage
 - A rapid initial assessment ("eyeballing") on arrival to spot critically ill patients.
 - Observations and early warning scores at triage.
@@ -1009,6 +1031,7 @@ H: METHANE
 - **A**ccess routes and safe approaches.
 - **N**umber and type of casualties.
 - **E**mergency services present and required.
+D: nurs-methane
 H: Major incident triage
 - Prehospital **triage sieve** (rapid, based on ability to walk, breathing, catastrophic haemorrhage and other signs) and **triage sort** (more detailed): priorities **P1 (immediate)**, **P2 (urgent)**, **P3 (delayed)** and dead.
 - NHS England's **Ten Second Triage** tool supports rapid triage by any responder in some incidents.
@@ -1018,6 +1041,7 @@ H: The hospital response
 - Communication with families, media and other agencies.
 - **CBRN** (chemical, biological, radiological, nuclear) incidents: "**Remove, Remove, Remove**" (remove yourself from the area, remove outer clothing, remove the substance from skin), decontamination and protecting staff.
 - **Recovery**: debriefing, psychological support for staff and patients, and learning.
+D: nurs-remove-remove-remove
 K: Major incidents need planned, coordinated responses: use METHANE, triage sieve and sort, follow action cards, and know CBRN principles such as Remove, Remove, Remove.
 !: Self-deploying to the scene or the emergency department during a major incident. Report as directed by the plan and your action card.
 T: METHANE | A structured mnemonic for reporting a major incident

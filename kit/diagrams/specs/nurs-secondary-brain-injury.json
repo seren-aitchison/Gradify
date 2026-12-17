@@ -1,0 +1,60 @@
+{
+ "id": "nurs-secondary-brain-injury",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Acute neurological conditions",
+ "title": "Preventing secondary brain injury",
+ "caption": "After a brain injury, the injured brain is vulnerable to further damage. Keeping each of these within target is a core part of neurological care.",
+ "alt": "Secondary brain injury in the centre, with six causes around it: hypoxia; hypotension; high or low CO2; fever; high or low glucose; and seizures.",
+ "description": [
+  "Hypoxia.",
+  "Hypotension.",
+  "High or low CO2.",
+  "Fever.",
+  "Hypo- or hyperglycaemia.",
+  "Seizures.",
+  "Also for raised ICP: head up about 30 degrees in neutral alignment, nothing tight around the neck."
+ ],
+ "terms": [
+  "hypoxia",
+  "hypotension",
+  "CO2",
+  "fever",
+  "hyperglycaemia",
+  "seizures",
+  "secondary brain injury",
+  "30 degrees"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Secondary brain injury",
+  "note": "keep each within target"
+ },
+ "arms": [
+  {
+   "label": "Hypoxia",
+   "dir": 0
+  },
+  {
+   "label": "Hypotension",
+   "dir": 60
+  },
+  {
+   "label": "CO₂ too high or low",
+   "dir": 120
+  },
+  {
+   "label": "Fever",
+   "dir": 180
+  },
+  {
+   "label": "Glucose too high or low",
+   "dir": 240
+  },
+  {
+   "label": "Seizures",
+   "dir": 300
+  }
+ ]
+}

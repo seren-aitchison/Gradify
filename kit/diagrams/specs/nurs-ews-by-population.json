@@ -1,0 +1,76 @@
+{
+ "id": "nurs-ews-by-population",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Early warning scores",
+ "title": "Which early warning score?",
+ "caption": "Normal physiology differs between groups, so each needs its own score. NEWS2 is not validated in pregnancy or in children.",
+ "alt": "Five boxes, one per population: NEWS2 for adults; PEWS for children, with age-specific charts; a maternity early warning score for pregnant and recently pregnant women; NEWTT2 for newborns; and RESTORE2 for care homes and community settings, with soft signs.",
+ "description": [
+  "Adults: NEWS2.",
+  "Children: PEWS, with age-specific charts (SPOT in England).",
+  "Pregnant and recently pregnant women: a maternity early warning score (MEWS).",
+  "Newborns: NEWTT2.",
+  "Care homes and community: RESTORE2, including soft signs.",
+  "Clinical concern overrides any score."
+ ],
+ "terms": [
+  "NEWS2",
+  "PEWS",
+  "MEWS",
+  "NEWTT2",
+  "RESTORE2",
+  "age-specific",
+  "pregnancy",
+  "Clinical concern overrides the score"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "expect": [
+  "NEWS2",
+  "PEWS",
+  "MEWS",
+  "NEWTT2",
+  "RESTORE2"
+ ],
+ "blocks": [
+  {
+   "label": "NEWS2",
+   "col": 0,
+   "row": 0,
+   "note": "adults",
+   "colour": "a1"
+  },
+  {
+   "label": "PEWS",
+   "col": 1,
+   "row": 0,
+   "note": "children; age-specific charts",
+   "colour": "a4"
+  },
+  {
+   "label": "MEWS",
+   "col": 2,
+   "row": 0,
+   "note": "pregnant and recently pregnant",
+   "colour": "a2"
+  },
+  {
+   "label": "NEWTT2",
+   "col": 3,
+   "row": 0,
+   "note": "newborns",
+   "colour": "a5"
+  },
+  {
+   "label": "RESTORE2",
+   "col": 4,
+   "row": 0,
+   "note": "care homes; with soft signs",
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "nurs-deterioration-signs",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Recognition of deterioration",
+ "title": "Signs of deterioration",
+ "caption": "Respiratory rate is often the first observation to change. Soft signs come before the numbers move, and families often notice them first, so treat their concern as a trigger for review.",
+ "alt": "Two groups. Physiological signs: rising respiratory rate, often first; rising heart rate; falling blood pressure; falling saturations or rising oxygen need; new confusion; less urine; cool, mottled peripheries; temperature change. Soft signs: not themselves, not eating or drinking, sleepier, new incontinence, agitation, new falls.",
+ "description": [
+  "Physiological: rising respiratory rate (often earliest), rising heart rate, falling blood pressure, falling saturations or rising oxygen requirement, new confusion, reduced urine output, cool or mottled peripheries, temperature change.",
+  "Soft signs: \"not themselves\", reluctance to eat or drink, increased sleepiness, new incontinence, agitation, new falls.",
+  "Look at trends, not single values; never normalise an abnormal value without review."
+ ],
+ "terms": [
+  "Rising respiratory rate",
+  "New confusion",
+  "soft signs",
+  "not themselves",
+  "new incontinence",
+  "Families and carers",
+  "trends",
+  "Martha's Rule"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "expect": [
+  "Physiological signs",
+  "Soft signs"
+ ],
+ "blocks": [
+  {
+   "label": "Physiological signs",
+   "col": 0,
+   "row": 0,
+   "note": "respiratory rate up (often first) · heart rate up · BP down · SpO₂ down or more O₂ needed · new confusion · less urine · cool, mottled skin · temperature change",
+   "colour": "bad"
+  },
+  {
+   "label": "Soft signs",
+   "col": 1,
+   "row": 0,
+   "note": "\"not themselves\" · off food and drink · sleepier · new incontinence · agitation · new falls: families often notice first",
+   "colour": "a3"
+  }
+ ]
+}

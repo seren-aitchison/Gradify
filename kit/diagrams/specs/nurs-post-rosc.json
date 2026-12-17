@@ -1,0 +1,67 @@
+{
+ "id": "nurs-post-rosc",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Resuscitation",
+ "title": "Care after return of circulation",
+ "caption": "After ROSC, reassess with ABCDE: the aim is to protect the brain and heart and find the cause, with targets set for oxygen, CO2, blood pressure, glucose and temperature.",
+ "alt": "Four boxes following ABCDE: airway and breathing, secure airway, saturations 94–98%, normal CO2; circulation, 12-lead ECG looking for STEMI, blood pressure targets, IV access; disability, glucose control, avoid fever, treat seizures; then transfer to the catheter lab, intensive care or coronary care, and keep the family informed.",
+ "description": [
+  "Airway and breathing: secure airway; SpO₂ 94–98%; normal CO2.",
+  "Circulation: 12-lead ECG (STEMI needs urgent PCI); blood pressure targets; IV access; bloods.",
+  "Disability: glucose control; avoid fever; treat seizures.",
+  "Transfer: catheter lab, intensive care or coronary care; keep the family informed."
+ ],
+ "terms": [
+  "ROSC",
+  "94–98%",
+  "normal CO2",
+  "12-lead ECG",
+  "STEMI",
+  "glucose control",
+  "avoid fever",
+  "seizures",
+  "catheter lab"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 104,
+ "expect": [
+  "Airway and breathing",
+  "Circulation",
+  "Disability",
+  "Transfer"
+ ],
+ "blocks": [
+  {
+   "label": "Airway and breathing",
+   "col": 0,
+   "row": 0,
+   "note": "secure airway; SpO₂ 94–98%; normal CO₂",
+   "colour": "a1"
+  },
+  {
+   "label": "Circulation",
+   "col": 1,
+   "row": 0,
+   "note": "12-lead ECG: STEMI? BP targets; IV access",
+   "colour": "bad"
+  },
+  {
+   "label": "Disability",
+   "col": 2,
+   "row": 0,
+   "note": "glucose control; avoid fever; treat seizures",
+   "colour": "a5"
+  },
+  {
+   "label": "Transfer",
+   "col": 3,
+   "row": 0,
+   "note": "cath lab, ICU or CCU; tell the family",
+   "colour": "a4"
+  }
+ ]
+}

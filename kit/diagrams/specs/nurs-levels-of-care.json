@@ -1,0 +1,58 @@
+{
+ "id": "nurs-levels-of-care",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Critical care fundamentals",
+ "title": "Levels of care",
+ "caption": "The levels describe the support a patient needs, not where they are. They set staffing: usually one nurse to one patient at level 3, and one to two at level 2.",
+ "alt": "A stack of four levels: level 3, advanced respiratory support or two or more organs supported, intensive care, usually 1:1 nursing; level 2, single organ support or detailed observation, high dependency, usually 1:2; level 1, at risk of deterioration or stepped down, with outreach support; level 0, needs met on a normal ward.",
+ "description": [
+  "Level 3: advanced respiratory support alone, or two or more organs supported; intensive care; usually 1:1.",
+  "Level 2: single organ support or more detailed observation; high dependency; usually 1:2.",
+  "Level 1: at risk of deterioration, or recently stepped down; extra monitoring or outreach.",
+  "Level 0: needs met on a normal ward."
+ ],
+ "terms": [
+  "Level 0",
+  "Level 1",
+  "Level 2",
+  "Level 3",
+  "single organ support",
+  "advanced respiratory support",
+  "1:1",
+  "1:2",
+  "outreach"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Level 3",
+  "Level 2",
+  "Level 1",
+  "Level 0"
+ ],
+ "arrowLabel": "more support",
+ "items": [
+  {
+   "label": "Level 3",
+   "detail": "advanced respiratory support, or 2+ organs: ICU, usually 1:1",
+   "colour": "bad"
+  },
+  {
+   "label": "Level 2",
+   "detail": "single organ support or close observation: HDU, usually 1:2",
+   "colour": "a3"
+  },
+  {
+   "label": "Level 1",
+   "detail": "at risk, or stepped down: ward with outreach",
+   "colour": "a5"
+  },
+  {
+   "label": "Level 0",
+   "detail": "needs met on a normal ward",
+   "colour": "good"
+  }
+ ]
+}

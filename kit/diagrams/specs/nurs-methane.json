@@ -1,0 +1,92 @@
+{
+ "id": "nurs-methane",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Major incident response",
+ "title": "METHANE: reporting a major incident",
+ "caption": "A structured message lets every agency build the same picture quickly. It is repeated as the situation changes.",
+ "alt": "Seven boxes, one per letter: Major incident declared or on standby; Exact location; Type of incident; Hazards, present and potential; Access routes; Number and type of casualties; Emergency services present and required.",
+ "description": [
+  "M: major incident declared (or standby).",
+  "E: exact location.",
+  "T: type of incident.",
+  "H: hazards, present and potential.",
+  "A: access routes and safe approaches.",
+  "N: number and type of casualties.",
+  "E: emergency services present and required."
+ ],
+ "terms": [
+  "METHANE",
+  "xact location",
+  "ype of incident",
+  "azards",
+  "safe approaches",
+  "casualties",
+  "mergency services"
+ ],
+ "cols": 7,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "expect": [
+  "M",
+  "E",
+  "T",
+  "H",
+  "A",
+  "N",
+  "E"
+ ],
+ "blocks": [
+  {
+   "label": "M",
+   "col": 0,
+   "row": 0,
+   "note": "major incident declared or standby",
+   "colour": "bad"
+  },
+  {
+   "label": "E",
+   "col": 1,
+   "row": 0,
+   "note": "exact location",
+   "colour": "a1"
+  },
+  {
+   "label": "T",
+   "col": 2,
+   "row": 0,
+   "note": "type of incident",
+   "colour": "a5"
+  },
+  {
+   "label": "H",
+   "col": 3,
+   "row": 0,
+   "note": "hazards now and potential",
+   "colour": "a3"
+  },
+  {
+   "label": "A",
+   "col": 4,
+   "row": 0,
+   "note": "access routes",
+   "colour": "a4"
+  },
+  {
+   "label": "N",
+   "col": 5,
+   "row": 0,
+   "note": "number and type of casualties",
+   "colour": "a2"
+  },
+  {
+   "label": "E",
+   "col": 6,
+   "row": 0,
+   "note": "emergency services there and needed",
+   "colour": "a1"
+  }
+ ]
+}

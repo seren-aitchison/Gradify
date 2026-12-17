@@ -119851,7 +119851,13 @@
   ],
   "course": "nursing",
   "lesson": "Oxygen therapy",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Oxygenation and ventilation",
+    "unit": "u09"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -119864,6 +119870,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Oxygenation and ventilation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -120922,7 +120933,13 @@
   ],
   "course": "nursing",
   "lesson": "Cardiovascular nursing",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Acute cardiac conditions",
+    "unit": "u09"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -120935,6 +120952,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Acute cardiac conditions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -127693,7 +127715,13 @@
   ],
   "course": "nursing",
   "lesson": "Arrhythmias",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Acute cardiac conditions",
+    "unit": "u09"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -127706,6 +127734,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Acute cardiac conditions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -131082,7 +131115,13 @@
   ],
   "course": "nursing",
   "lesson": "Intravenous therapy principles",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Fluid resuscitation principles",
+    "unit": "u09"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -131095,6 +131134,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Fluid resuscitation principles",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -135102,6 +135146,1138 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cabcde": {
+  "title": "The trauma primary survey: <C>ABCDE",
+  "caption": "Catastrophic external bleeding kills fastest, so in trauma it comes before the airway. Each step is treated as it is found.",
+  "alt": "A chain of six steps: catastrophic haemorrhage, controlled with pressure, haemostatic dressings or a tourniquet; airway with cervical spine protection; breathing, looking for tension pneumothorax and open chest wounds; circulation, finding bleeding and giving blood; disability, GCS, pupils and glucose; exposure, a full look while keeping the patient warm.",
+  "description": [
+   "<C> Catastrophic haemorrhage: direct pressure, haemostatic dressings, tourniquet.",
+   "A: airway with cervical spine protection.",
+   "B: tension pneumothorax, open chest wounds, flail chest.",
+   "C: bleeding into chest, abdomen, pelvis, long bones; IV or IO access; blood products.",
+   "D: GCS, pupils, glucose.",
+   "E: full examination, preventing hypothermia."
+  ],
+  "course": "nursing",
+  "lesson": "Trauma",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Trauma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "<C> → A → B → C → D → E"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-chain-of-prevention": {
+  "title": "The chain of prevention",
+  "caption": "Most in-hospital cardiac arrests follow hours of deterioration. Each link has to hold: a break anywhere, such as observations not taken or a call not answered, leads to avoidable arrests and deaths.",
+  "alt": "A chain of five links: education of staff; monitoring with early warning scores; recognition of deterioration; a clear call for help; and an effective response from outreach or a medical emergency team.",
+  "description": [
+   "Education: staff know what to look for and what to do.",
+   "Monitoring: observations at the right frequency, with early warning scores.",
+   "Recognition: abnormal values and trends are noticed.",
+   "Call for help: a clear, structured escalation.",
+   "Response: critical care outreach or a medical emergency team arrives and acts.",
+   "A failure at any link leads to avoidable cardiac arrests."
+  ],
+  "course": "nursing",
+  "lesson": "Acute nursing principles",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Acute nursing principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Education → Monitoring → Recognition → Call for help → Response"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-chest-pain-red-flags": {
+  "title": "Four chest pain red flags",
+  "caption": "Consider the life-threatening causes first. Their typical features differ, but presentations can be atypical, especially in women, older people and people with diabetes.",
+  "alt": "Four boxes. Acute coronary syndrome: central crushing pain to arm, jaw or back, with sweating and nausea. Aortic dissection: sudden tearing pain to the back, with different blood pressures between arms. Pulmonary embolism: sudden pleuritic pain, breathlessness, tachycardia, hypoxia. Tension pneumothorax: tracheal deviation, absent breath sounds on one side, hypotension.",
+  "description": [
+   "ACS: central crushing or heavy pain radiating to arm, jaw or back; sweating, nausea; often atypical in women, older people and diabetes.",
+   "Aortic dissection: sudden severe tearing pain radiating to the back; blood pressure difference between arms; a surgical emergency.",
+   "PE: sudden pleuritic pain, breathlessness, tachycardia, hypoxia, haemoptysis; recent surgery or immobility.",
+   "Tension pneumothorax: rising breathlessness, tracheal deviation, absent breath sounds on one side, hypotension; immediate decompression."
+  ],
+  "course": "nursing",
+  "lesson": "Chest pain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Chest pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Acute coronary syndrome, Aortic dissection, Pulmonary embolism, Tension pneumothorax"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-closed-loop": {
+  "title": "Closed-loop communication",
+  "caption": "In an emergency, instructions to \"someone\" often go undone. Naming the person, hearing it repeated and hearing it confirmed closes the loop.",
+  "alt": "A cycle of four steps: the leader gives a clear instruction to a named person; that person repeats it back; they carry it out; they confirm to the leader that it is done.",
+  "description": [
+   "Instruct: the leader names the person and gives a clear instruction.",
+   "Repeat back: the person repeats it, so errors are caught.",
+   "Do it.",
+   "Confirm: they tell the leader it is done."
+  ],
+  "course": "nursing",
+  "lesson": "Emergency escalation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Emergency escalation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Instruct → Repeat back → Do → Confirm"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Confirm → Instruct"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-deterioration-signs": {
+  "title": "Signs of deterioration",
+  "caption": "Respiratory rate is often the first observation to change. Soft signs come before the numbers move, and families often notice them first, so treat their concern as a trigger for review.",
+  "alt": "Two groups. Physiological signs: rising respiratory rate, often first; rising heart rate; falling blood pressure; falling saturations or rising oxygen need; new confusion; less urine; cool, mottled peripheries; temperature change. Soft signs: not themselves, not eating or drinking, sleepier, new incontinence, agitation, new falls.",
+  "description": [
+   "Physiological: rising respiratory rate (often earliest), rising heart rate, falling blood pressure, falling saturations or rising oxygen requirement, new confusion, reduced urine output, cool or mottled peripheries, temperature change.",
+   "Soft signs: \"not themselves\", reluctance to eat or drink, increased sleepiness, new incontinence, agitation, new falls.",
+   "Look at trends, not single values; never normalise an abnormal value without review."
+  ],
+  "course": "nursing",
+  "lesson": "Recognition of deterioration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Recognition of deterioration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Physiological signs, Soft signs"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-epidural-emergencies": {
+  "title": "Epidural warning signs",
+  "caption": "Hypotension is common and follows a protocol. The other three are emergencies: new or worsening leg weakness, especially after the epidural is stopped, needs urgent escalation and imaging.",
+  "alt": "Four boxes. Hypotension: common; follow the protocol. High block: numbness rising towards the chest or arms, difficulty breathing. Local anaesthetic toxicity: tingling around the mouth, tinnitus, confusion, seizures, arrhythmias. Epidural haematoma or abscess: new or worsening leg weakness or numbness, back pain, fever.",
+  "description": [
+   "Hypotension: common; fluids or vasopressors per protocol.",
+   "High block: numbness rising towards chest or arms; breathing difficulty: an emergency.",
+   "Local anaesthetic toxicity: tingling around the mouth, tinnitus, confusion, seizures, arrhythmias: an emergency.",
+   "Haematoma or abscess: new or worsening leg weakness or numbness, back pain, fever: urgent escalation and imaging."
+  ],
+  "course": "nursing",
+  "lesson": "Postoperative monitoring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Postoperative monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Anaesthetic toxicity, Haematoma or abscess, High block, Hypotension"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ews-by-population": {
+  "title": "Which early warning score?",
+  "caption": "Normal physiology differs between groups, so each needs its own score. NEWS2 is not validated in pregnancy or in children.",
+  "alt": "Five boxes, one per population: NEWS2 for adults; PEWS for children, with age-specific charts; a maternity early warning score for pregnant and recently pregnant women; NEWTT2 for newborns; and RESTORE2 for care homes and community settings, with soft signs.",
+  "description": [
+   "Adults: NEWS2.",
+   "Children: PEWS, with age-specific charts (SPOT in England).",
+   "Pregnant and recently pregnant women: a maternity early warning score (MEWS).",
+   "Newborns: NEWTT2.",
+   "Care homes and community: RESTORE2, including soft signs.",
+   "Clinical concern overrides any score."
+  ],
+  "course": "nursing",
+  "lesson": "Early warning scores",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Early warning scores"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "MEWS, NEWS2, NEWTT2, PEWS, RESTORE2"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fluid-bolus": {
+  "title": "Giving a fluid bolus",
+  "caption": "Each bolus is a test: if the patient responds, they needed it; if signs of overload appear, stop. Haemorrhage needs blood and bleeding control, not litres of crystalloid.",
+  "alt": "A cycle of three steps: assess for hypovolaemia; give 500 mL of crystalloid over less than 15 minutes (250 mL if at risk of overload); reassess the response and look for overload. If still needed after about 2,000 mL, seek expert help.",
+  "description": [
+   "Assess: systolic BP below about 100, heart rate above about 90, capillary refill over 2 seconds, respiratory rate above 20, NEWS2 of 5 or more.",
+   "Give: 500 mL crystalloid (sodium 130–154 mmol/L) over less than 15 minutes; 250 mL in heart failure or frailty.",
+   "Reassess: heart rate, BP, refill, respiratory rate, urine, mental state, lactate; overload signs: crackles, falling saturations, raised JVP.",
+   "After about 2,000 mL: seek expert help."
+  ],
+  "course": "nursing",
+  "lesson": "Fluid resuscitation principles",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Fluid resuscitation principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Assess → Give 500 mL → Reassess"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Reassess → Assess"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-graded-assertiveness": {
+  "title": "Graded assertiveness",
+  "caption": "If a concern isn't acted on, say it again more strongly. Each step makes the risk harder to ignore.",
+  "alt": "Three steps of rising strength: I am concerned; I am uncomfortable; this is unsafe.",
+  "description": [
+   "\"I am concerned...\"",
+   "\"I am uncomfortable...\"",
+   "\"This is unsafe.\"",
+   "Escalate with SBAR; speak up whatever the hierarchy."
+  ],
+  "course": "nursing",
+  "lesson": "Emergency escalation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Emergency escalation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "I am concerned > I am uncomfortable > This is unsafe"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-lethal-triad": {
+  "title": "The lethal triad of trauma",
+  "caption": "Each makes the others worse: cold blood clots poorly, poor clotting means more bleeding, and bleeding worsens shock and acidosis. Keeping the patient warm breaks the cycle at one point.",
+  "alt": "A cycle of three linked problems: hypothermia impairs clotting; coagulopathy worsens bleeding and shock; acidosis from poor perfusion further impairs clotting and leads back to more cooling and bleeding.",
+  "description": [
+   "Hypothermia: cold impairs the clotting enzymes.",
+   "Coagulopathy: blood fails to clot, so bleeding continues.",
+   "Acidosis: from poor perfusion; it further impairs clotting.",
+   "Break the cycle: warm the patient, stop the bleeding, give blood products and early tranexamic acid."
+  ],
+  "course": "nursing",
+  "lesson": "Trauma",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Trauma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Hypothermia → Coagulopathy → Acidosis"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Acidosis → Hypothermia"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-levels-of-care": {
+  "title": "Levels of care",
+  "caption": "The levels describe the support a patient needs, not where they are. They set staffing: usually one nurse to one patient at level 3, and one to two at level 2.",
+  "alt": "A stack of four levels: level 3, advanced respiratory support or two or more organs supported, intensive care, usually 1:1 nursing; level 2, single organ support or detailed observation, high dependency, usually 1:2; level 1, at risk of deterioration or stepped down, with outreach support; level 0, needs met on a normal ward.",
+  "description": [
+   "Level 3: advanced respiratory support alone, or two or more organs supported; intensive care; usually 1:1.",
+   "Level 2: single organ support or more detailed observation; high dependency; usually 1:2.",
+   "Level 1: at risk of deterioration, or recently stepped down; extra monitoring or outreach.",
+   "Level 0: needs met on a normal ward."
+  ],
+  "course": "nursing",
+  "lesson": "Critical care fundamentals",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Critical care fundamentals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Level 3 > Level 2 > Level 1 > Level 0"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-manchester-triage": {
+  "title": "Manchester Triage System categories",
+  "caption": "Each category has a target time to be seen by a clinician. Triage is a snapshot: patients are reassessed while they wait because conditions change.",
+  "alt": "Five categories from most to least urgent, each with a target time: red, immediate, 0 minutes; orange, very urgent, 10 minutes; yellow, urgent, 60 minutes; green, standard, 120 minutes; blue, non-urgent, 240 minutes.",
+  "description": [
+   "Red: immediate, 0 minutes.",
+   "Orange: very urgent, 10 minutes.",
+   "Yellow: urgent, 60 minutes.",
+   "Green: standard, 120 minutes.",
+   "Blue: non-urgent, 240 minutes.",
+   "Reassess while patients wait."
+  ],
+  "course": "nursing",
+  "lesson": "Emergency triage",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Emergency triage"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Red: immediate > Orange: very urgent > Yellow: urgent > Green: standard > Blue: non-urgent"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-methane": {
+  "title": "METHANE: reporting a major incident",
+  "caption": "A structured message lets every agency build the same picture quickly. It is repeated as the situation changes.",
+  "alt": "Seven boxes, one per letter: Major incident declared or on standby; Exact location; Type of incident; Hazards, present and potential; Access routes; Number and type of casualties; Emergency services present and required.",
+  "description": [
+   "M: major incident declared (or standby).",
+   "E: exact location.",
+   "T: type of incident.",
+   "H: hazards, present and potential.",
+   "A: access routes and safe approaches.",
+   "N: number and type of casualties.",
+   "E: emergency services present and required."
+  ],
+  "course": "nursing",
+  "lesson": "Major incident response",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Major incident response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "7 of 7 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "A, E, E, H, M, N, T"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-post-rosc": {
+  "title": "Care after return of circulation",
+  "caption": "After ROSC, reassess with ABCDE: the aim is to protect the brain and heart and find the cause, with targets set for oxygen, CO2, blood pressure, glucose and temperature.",
+  "alt": "Four boxes following ABCDE: airway and breathing, secure airway, saturations 94–98%, normal CO2; circulation, 12-lead ECG looking for STEMI, blood pressure targets, IV access; disability, glucose control, avoid fever, treat seizures; then transfer to the catheter lab, intensive care or coronary care, and keep the family informed.",
+  "description": [
+   "Airway and breathing: secure airway; SpO₂ 94–98%; normal CO2.",
+   "Circulation: 12-lead ECG (STEMI needs urgent PCI); blood pressure targets; IV access; bloods.",
+   "Disability: glucose control; avoid fever; treat seizures.",
+   "Transfer: catheter lab, intensive care or coronary care; keep the family informed."
+  ],
+  "course": "nursing",
+  "lesson": "Resuscitation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Resuscitation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Airway and breathing, Circulation, Disability, Transfer"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rass": {
+  "title": "The Richmond Agitation-Sedation Scale",
+  "caption": "The aim is the lightest safe level of sedation, often around 0 to −2. Agitation is often pain: assess and treat pain before increasing sedation.",
+  "alt": "A scale from +4 to −5: +4 combative; +3 very agitated; +2 agitated; +1 restless; 0 alert and calm; −1 drowsy; −2 light sedation; −3 moderate sedation; −4 deep sedation; −5 unrousable.",
+  "description": [
+   "+4 combative; +3 very agitated; +2 agitated; +1 restless.",
+   "0 alert and calm.",
+   "−1 drowsy; −2 light sedation; −3 moderate sedation; −4 deep sedation; −5 unrousable.",
+   "Aim for the lightest safe level; treat pain first."
+  ],
+  "course": "nursing",
+  "lesson": "Intensive care",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Intensive care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "+4 > +3 > +2 > +1 > 0 > −1 > −2 > −3 > −4 > −5"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "10 layers"
+   },
+   {
+    "name": "the lesson names 10 layers",
+    "ok": true,
+    "detail": "10 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-remove-remove-remove": {
+  "title": "Remove, Remove, Remove",
+  "caption": "In a chemical incident, removing outer clothing takes away most of the contamination. Staff protect themselves first so they don't become casualties.",
+  "alt": "A chain of three steps: remove yourself from the area; remove outer clothing; remove the substance from the skin.",
+  "description": [
+   "Remove yourself from the affected area.",
+   "Remove outer clothing.",
+   "Remove the substance from the skin.",
+   "Then decontamination, with staff protected."
+  ],
+  "course": "nursing",
+  "lesson": "Major incident response",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Major incident response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Remove yourself → Remove clothing → Remove it from skin"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-secondary-brain-injury": {
+  "title": "Preventing secondary brain injury",
+  "caption": "After a brain injury, the injured brain is vulnerable to further damage. Keeping each of these within target is a core part of neurological care.",
+  "alt": "Secondary brain injury in the centre, with six causes around it: hypoxia; hypotension; high or low CO2; fever; high or low glucose; and seizures.",
+  "description": [
+   "Hypoxia.",
+   "Hypotension.",
+   "High or low CO2.",
+   "Fever.",
+   "Hypo- or hyperglycaemia.",
+   "Seizures.",
+   "Also for raised ICP: head up about 30 degrees in neutral alignment, nothing tight around the neck."
+  ],
+  "course": "nursing",
+  "lesson": "Acute neurological conditions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Acute neurological conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hypoxia, Hypotension, CO₂ too high or low, Fever, Glucose too high or low, Seizures"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-status-epilepticus": {
+  "title": "Treating status epilepticus",
+  "caption": "A seizure lasting 5 minutes or more is status epilepticus. Timing everything from the start lets each step happen on time, and checking glucose catches a reversible cause.",
+  "alt": "A chain of four steps: a seizure of 5 minutes or more, with airway protection, oxygen and a glucose check; first line, a benzodiazepine such as buccal midazolam or IV lorazepam; a repeat dose once if it continues, per protocol; second line, an IV anti-seizure medicine such as levetiracetam, phenytoin or valproate, with critical care input.",
+  "description": [
+   "Status epilepticus: a seizure of 5 minutes or more, or repeated seizures without recovery.",
+   "Protect the airway, give oxygen, check blood glucose, time everything.",
+   "First line: a benzodiazepine (buccal midazolam in the community, IV lorazepam in hospital); may be repeated once.",
+   "Second line: IV levetiracetam, phenytoin or sodium valproate; critical care if seizures continue."
+  ],
+  "course": "nursing",
+  "lesson": "Acute neurological conditions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Acute neurological conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "5 minutes → First line → Repeat once → Second line"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-trach-vs-laryngectomy": {
+  "title": "Tracheostomy or laryngectomy?",
+  "caption": "The difference decides where oxygen goes in an emergency. A laryngectomy patient is a neck breather only: the mouth and nose are no longer connected to the lungs.",
+  "alt": "Two columns. Tracheostomy: the upper airway is still connected to the lungs; in an emergency give oxygen to both the face and the stoma. Laryngectomy: the upper airway is disconnected; the patient breathes only through the neck stoma, so oxygen and ventilation go to the stoma.",
+  "description": [
+   "Tracheostomy: the upper airway is still connected; oxygen to face and stoma in an emergency.",
+   "Laryngectomy: neck breather only; can't be oxygenated via the mouth; oxygen to the stoma.",
+   "Bed-head signs say which the patient has; spare tubes and the emergency algorithm are at the bedside."
+  ],
+  "course": "nursing",
+  "lesson": "Oxygenation and ventilation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Oxygenation and ventilation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Laryngectomy, Tracheostomy"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-vap-bundle": {
+  "title": "The ventilator care bundle",
+  "caption": "Each element reduces the risk of ventilator-associated pneumonia. A bundle works when every element is done for every patient, every day.",
+  "alt": "Ventilator-associated pneumonia prevention in the centre, with four elements: head of bed raised 30 to 45 degrees; oral care such as toothbrushing; a daily sedation hold with a readiness-to-wean assessment; and subglottic secretion drainage where available.",
+  "description": [
+   "Head of bed raised 30–45 degrees.",
+   "Oral care, such as toothbrushing.",
+   "Daily sedation hold and readiness-to-wean assessment.",
+   "Subglottic secretion drainage where available."
+  ],
+  "course": "nursing",
+  "lesson": "Intensive care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Intensive care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Head up 30–45°, Oral care, Daily sedation hold, Subglottic drainage"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

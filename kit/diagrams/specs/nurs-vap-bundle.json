@@ -1,0 +1,52 @@
+{
+ "id": "nurs-vap-bundle",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Intensive care",
+ "title": "The ventilator care bundle",
+ "caption": "Each element reduces the risk of ventilator-associated pneumonia. A bundle works when every element is done for every patient, every day.",
+ "alt": "Ventilator-associated pneumonia prevention in the centre, with four elements: head of bed raised 30 to 45 degrees; oral care such as toothbrushing; a daily sedation hold with a readiness-to-wean assessment; and subglottic secretion drainage where available.",
+ "description": [
+  "Head of bed raised 30–45 degrees.",
+  "Oral care, such as toothbrushing.",
+  "Daily sedation hold and readiness-to-wean assessment.",
+  "Subglottic secretion drainage where available."
+ ],
+ "terms": [
+  "Ventilator care bundle",
+  "30–45 degrees",
+  "oral care",
+  "toothbrushing",
+  "sedation holds",
+  "readiness-to-wean",
+  "subglottic secretion drainage"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Prevent ventilator pneumonia",
+  "note": "every element, every day"
+ },
+ "arms": [
+  {
+   "label": "Head up 30–45°",
+   "dir": "top"
+  },
+  {
+   "label": "Oral care",
+   "note": "toothbrushing",
+   "dir": "right"
+  },
+  {
+   "label": "Daily sedation hold",
+   "note": "ready to wean?",
+   "dir": "bottom"
+  },
+  {
+   "label": "Subglottic drainage",
+   "note": "where available",
+   "dir": "left"
+  }
+ ]
+}

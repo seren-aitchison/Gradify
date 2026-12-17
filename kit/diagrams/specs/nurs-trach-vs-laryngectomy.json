@@ -1,0 +1,47 @@
+{
+ "id": "nurs-trach-vs-laryngectomy",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Oxygenation and ventilation",
+ "title": "Tracheostomy or laryngectomy?",
+ "caption": "The difference decides where oxygen goes in an emergency. A laryngectomy patient is a neck breather only: the mouth and nose are no longer connected to the lungs.",
+ "alt": "Two columns. Tracheostomy: the upper airway is still connected to the lungs; in an emergency give oxygen to both the face and the stoma. Laryngectomy: the upper airway is disconnected; the patient breathes only through the neck stoma, so oxygen and ventilation go to the stoma.",
+ "description": [
+  "Tracheostomy: the upper airway is still connected; oxygen to face and stoma in an emergency.",
+  "Laryngectomy: neck breather only; can't be oxygenated via the mouth; oxygen to the stoma.",
+  "Bed-head signs say which the patient has; spare tubes and the emergency algorithm are at the bedside."
+ ],
+ "terms": [
+  "tracheostomy",
+  "laryngectomy",
+  "neck breather",
+  "stoma",
+  "bed-head signs",
+  "upper airway"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "Tracheostomy",
+  "Laryngectomy"
+ ],
+ "blocks": [
+  {
+   "label": "Tracheostomy",
+   "col": 0,
+   "row": 0,
+   "note": "upper airway still connected: oxygen to the face and the stoma",
+   "colour": "a4"
+  },
+  {
+   "label": "Laryngectomy",
+   "col": 1,
+   "row": 0,
+   "note": "neck breather only: mouth and nose don't reach the lungs; oxygen to the stoma",
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "nurs-status-epilepticus",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Acute neurological conditions",
+ "title": "Treating status epilepticus",
+ "caption": "A seizure lasting 5 minutes or more is status epilepticus. Timing everything from the start lets each step happen on time, and checking glucose catches a reversible cause.",
+ "alt": "A chain of four steps: a seizure of 5 minutes or more, with airway protection, oxygen and a glucose check; first line, a benzodiazepine such as buccal midazolam or IV lorazepam; a repeat dose once if it continues, per protocol; second line, an IV anti-seizure medicine such as levetiracetam, phenytoin or valproate, with critical care input.",
+ "description": [
+  "Status epilepticus: a seizure of 5 minutes or more, or repeated seizures without recovery.",
+  "Protect the airway, give oxygen, check blood glucose, time everything.",
+  "First line: a benzodiazepine (buccal midazolam in the community, IV lorazepam in hospital); may be repeated once.",
+  "Second line: IV levetiracetam, phenytoin or sodium valproate; critical care if seizures continue."
+ ],
+ "terms": [
+  "5 minutes or more",
+  "benzodiazepine",
+  "buccal midazolam",
+  "lorazepam",
+  "repeated once",
+  "levetiracetam",
+  "phenytoin",
+  "sodium valproate",
+  "critical care",
+  "blood glucose"
+ ],
+ "kind": "chain",
+ "end": "time everything from the start",
+ "expect": [
+  "5 minutes",
+  "First line",
+  "Repeat once",
+  "Second line"
+ ],
+ "steps": [
+  {
+   "label": "5 minutes",
+   "note": "airway, oxygen, glucose"
+  },
+  {
+   "label": "First line",
+   "note": "benzodiazepine: midazolam or lorazepam"
+  },
+  {
+   "label": "Repeat once",
+   "note": "if still seizing, per protocol"
+  },
+  {
+   "label": "Second line",
+   "note": "IV levetiracetam, phenytoin, valproate; critical care"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "nurs-fluid-bolus",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Fluid resuscitation principles",
+ "title": "Giving a fluid bolus",
+ "caption": "Each bolus is a test: if the patient responds, they needed it; if signs of overload appear, stop. Haemorrhage needs blood and bleeding control, not litres of crystalloid.",
+ "alt": "A cycle of three steps: assess for hypovolaemia; give 500 mL of crystalloid over less than 15 minutes (250 mL if at risk of overload); reassess the response and look for overload. If still needed after about 2,000 mL, seek expert help.",
+ "description": [
+  "Assess: systolic BP below about 100, heart rate above about 90, capillary refill over 2 seconds, respiratory rate above 20, NEWS2 of 5 or more.",
+  "Give: 500 mL crystalloid (sodium 130–154 mmol/L) over less than 15 minutes; 250 mL in heart failure or frailty.",
+  "Reassess: heart rate, BP, refill, respiratory rate, urine, mental state, lactate; overload signs: crackles, falling saturations, raised JVP.",
+  "After about 2,000 mL: seek expert help."
+ ],
+ "terms": [
+  "500 mL",
+  "crystalloid",
+  "less than 15 minutes",
+  "reassess",
+  "250 mL",
+  "2,000 mL",
+  "overload",
+  "blood products"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "after ~2,000 mL: expert help",
+ "expect": [
+  "Assess",
+  "Give 500 mL",
+  "Reassess"
+ ],
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "BP, pulse, refill, RR, NEWS2"
+  },
+  {
+   "label": "Give 500 mL",
+   "note": "crystalloid in < 15 min (250 mL if at risk)"
+  },
+  {
+   "label": "Reassess",
+   "note": "response? overload?"
+  }
+ ]
+}

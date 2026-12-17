@@ -1,0 +1,60 @@
+{
+ "id": "nurs-chain-of-prevention",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Acute nursing principles",
+ "title": "The chain of prevention",
+ "caption": "Most in-hospital cardiac arrests follow hours of deterioration. Each link has to hold: a break anywhere, such as observations not taken or a call not answered, leads to avoidable arrests and deaths.",
+ "alt": "A chain of five links: education of staff; monitoring with early warning scores; recognition of deterioration; a clear call for help; and an effective response from outreach or a medical emergency team.",
+ "description": [
+  "Education: staff know what to look for and what to do.",
+  "Monitoring: observations at the right frequency, with early warning scores.",
+  "Recognition: abnormal values and trends are noticed.",
+  "Call for help: a clear, structured escalation.",
+  "Response: critical care outreach or a medical emergency team arrives and acts.",
+  "A failure at any link leads to avoidable cardiac arrests."
+ ],
+ "terms": [
+  "chain of prevention",
+  "education",
+  "monitoring",
+  "early warning scores",
+  "recognition",
+  "call for help",
+  "response",
+  "critical care outreach",
+  "medical emergency teams"
+ ],
+ "kind": "chain",
+ "end": "a break at any link: avoidable arrests",
+ "expect": [
+  "Education",
+  "Monitoring",
+  "Recognition",
+  "Call for help",
+  "Response"
+ ],
+ "steps": [
+  {
+   "label": "Education",
+   "note": "staff know the signs"
+  },
+  {
+   "label": "Monitoring",
+   "note": "obs and early warning scores"
+  },
+  {
+   "label": "Recognition",
+   "note": "values and trends noticed"
+  },
+  {
+   "label": "Call for help",
+   "note": "clear and structured"
+  },
+  {
+   "label": "Response",
+   "note": "outreach or emergency team"
+  }
+ ]
+}

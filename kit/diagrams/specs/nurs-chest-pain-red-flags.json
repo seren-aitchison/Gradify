@@ -1,0 +1,67 @@
+{
+ "id": "nurs-chest-pain-red-flags",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Chest pain",
+ "title": "Four chest pain red flags",
+ "caption": "Consider the life-threatening causes first. Their typical features differ, but presentations can be atypical, especially in women, older people and people with diabetes.",
+ "alt": "Four boxes. Acute coronary syndrome: central crushing pain to arm, jaw or back, with sweating and nausea. Aortic dissection: sudden tearing pain to the back, with different blood pressures between arms. Pulmonary embolism: sudden pleuritic pain, breathlessness, tachycardia, hypoxia. Tension pneumothorax: tracheal deviation, absent breath sounds on one side, hypotension.",
+ "description": [
+  "ACS: central crushing or heavy pain radiating to arm, jaw or back; sweating, nausea; often atypical in women, older people and diabetes.",
+  "Aortic dissection: sudden severe tearing pain radiating to the back; blood pressure difference between arms; a surgical emergency.",
+  "PE: sudden pleuritic pain, breathlessness, tachycardia, hypoxia, haemoptysis; recent surgery or immobility.",
+  "Tension pneumothorax: rising breathlessness, tracheal deviation, absent breath sounds on one side, hypotension; immediate decompression."
+ ],
+ "terms": [
+  "Acute coronary syndrome",
+  "Aortic dissection",
+  "Pulmonary embolism",
+  "Tension pneumothorax",
+  "tearing",
+  "pleuritic",
+  "tracheal deviation",
+  "12-lead ECG",
+  "troponin"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "expect": [
+  "Acute coronary syndrome",
+  "Aortic dissection",
+  "Pulmonary embolism",
+  "Tension pneumothorax"
+ ],
+ "blocks": [
+  {
+   "label": "Acute coronary syndrome",
+   "col": 0,
+   "row": 0,
+   "note": "central crushing pain to arm, jaw or back; sweating, nausea",
+   "colour": "bad"
+  },
+  {
+   "label": "Aortic dissection",
+   "col": 1,
+   "row": 0,
+   "note": "sudden tearing pain to the back; BP differs between arms",
+   "colour": "a3"
+  },
+  {
+   "label": "Pulmonary embolism",
+   "col": 0,
+   "row": 1,
+   "note": "sudden pleuritic pain, breathless, fast pulse, hypoxia",
+   "colour": "a5"
+  },
+  {
+   "label": "Tension pneumothorax",
+   "col": 1,
+   "row": 1,
+   "note": "trachea deviated; no breath sounds one side; low BP",
+   "colour": "a1"
+  }
+ ]
+}

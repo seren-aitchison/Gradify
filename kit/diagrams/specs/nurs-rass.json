@@ -1,0 +1,90 @@
+{
+ "id": "nurs-rass",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Intensive care",
+ "title": "The Richmond Agitation-Sedation Scale",
+ "caption": "The aim is the lightest safe level of sedation, often around 0 to −2. Agitation is often pain: assess and treat pain before increasing sedation.",
+ "alt": "A scale from +4 to −5: +4 combative; +3 very agitated; +2 agitated; +1 restless; 0 alert and calm; −1 drowsy; −2 light sedation; −3 moderate sedation; −4 deep sedation; −5 unrousable.",
+ "description": [
+  "+4 combative; +3 very agitated; +2 agitated; +1 restless.",
+  "0 alert and calm.",
+  "−1 drowsy; −2 light sedation; −3 moderate sedation; −4 deep sedation; −5 unrousable.",
+  "Aim for the lightest safe level; treat pain first."
+ ],
+ "terms": [
+  "Richmond Agitation-Sedation Scale",
+  "RASS",
+  "combative",
+  "unrousable",
+  "lightest safe level",
+  "Analgesia first"
+ ],
+ "shape": "stack",
+ "count": 10,
+ "expect": [
+  "+4",
+  "+3",
+  "+2",
+  "+1",
+  "0",
+  "−1",
+  "−2",
+  "−3",
+  "−4",
+  "−5"
+ ],
+ "items": [
+  {
+   "label": "+4",
+   "detail": "combative",
+   "colour": "bad"
+  },
+  {
+   "label": "+3",
+   "detail": "very agitated",
+   "colour": "bad"
+  },
+  {
+   "label": "+2",
+   "detail": "agitated",
+   "colour": "a3"
+  },
+  {
+   "label": "+1",
+   "detail": "restless",
+   "colour": "a3"
+  },
+  {
+   "label": "0",
+   "detail": "alert and calm",
+   "colour": "good"
+  },
+  {
+   "label": "−1",
+   "detail": "drowsy",
+   "colour": "a4"
+  },
+  {
+   "label": "−2",
+   "detail": "light sedation",
+   "colour": "a4"
+  },
+  {
+   "label": "−3",
+   "detail": "moderate sedation",
+   "colour": "a1"
+  },
+  {
+   "label": "−4",
+   "detail": "deep sedation",
+   "colour": "a5"
+  },
+  {
+   "label": "−5",
+   "detail": "unrousable",
+   "colour": "a5"
+  }
+ ]
+}

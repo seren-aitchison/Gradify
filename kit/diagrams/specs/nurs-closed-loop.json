@@ -1,0 +1,50 @@
+{
+ "id": "nurs-closed-loop",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Emergency escalation",
+ "title": "Closed-loop communication",
+ "caption": "In an emergency, instructions to \"someone\" often go undone. Naming the person, hearing it repeated and hearing it confirmed closes the loop.",
+ "alt": "A cycle of four steps: the leader gives a clear instruction to a named person; that person repeats it back; they carry it out; they confirm to the leader that it is done.",
+ "description": [
+  "Instruct: the leader names the person and gives a clear instruction.",
+  "Repeat back: the person repeats it, so errors are caught.",
+  "Do it.",
+  "Confirm: they tell the leader it is done."
+ ],
+ "terms": [
+  "Closed-loop communication",
+  "named person",
+  "repeats",
+  "confirms when done",
+  "leader"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "no instruction to \"someone\"",
+ "expect": [
+  "Instruct",
+  "Repeat back",
+  "Do",
+  "Confirm"
+ ],
+ "steps": [
+  {
+   "label": "Instruct",
+   "note": "\"Sam, give 500 mL saline\""
+  },
+  {
+   "label": "Repeat back",
+   "note": "\"500 mL saline, giving now\""
+  },
+  {
+   "label": "Do",
+   "note": "carry it out"
+  },
+  {
+   "label": "Confirm",
+   "note": "\"500 mL saline is running\""
+  }
+ ]
+}

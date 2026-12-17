@@ -55,5 +55,12 @@
    "note": "primary PCI or coronary care unit"
   }
  ],
- "end": "Reassure throughout: fear and anxiety are common"
+ "end": "Reassure throughout: fear and anxiety are common",
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Acute cardiac conditions",
+   "unit": "u09"
+  }
+ ]
 }

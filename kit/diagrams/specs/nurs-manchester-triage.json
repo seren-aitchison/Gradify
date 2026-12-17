@@ -1,0 +1,66 @@
+{
+ "id": "nurs-manchester-triage",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u09",
+ "lesson": "Emergency triage",
+ "title": "Manchester Triage System categories",
+ "caption": "Each category has a target time to be seen by a clinician. Triage is a snapshot: patients are reassessed while they wait because conditions change.",
+ "alt": "Five categories from most to least urgent, each with a target time: red, immediate, 0 minutes; orange, very urgent, 10 minutes; yellow, urgent, 60 minutes; green, standard, 120 minutes; blue, non-urgent, 240 minutes.",
+ "description": [
+  "Red: immediate, 0 minutes.",
+  "Orange: very urgent, 10 minutes.",
+  "Yellow: urgent, 60 minutes.",
+  "Green: standard, 120 minutes.",
+  "Blue: non-urgent, 240 minutes.",
+  "Reassess while patients wait."
+ ],
+ "terms": [
+  "Manchester Triage System",
+  "Immediate",
+  "Very urgent",
+  "Urgent",
+  "Standard",
+  "Non-urgent",
+  "0 minutes",
+  "240 minutes",
+  "reassessment"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "expect": [
+  "Red: immediate",
+  "Orange: very urgent",
+  "Yellow: urgent",
+  "Green: standard",
+  "Blue: non-urgent"
+ ],
+ "arrowLabel": "less urgent",
+ "items": [
+  {
+   "label": "Red: immediate",
+   "detail": "seen at once (0 minutes)",
+   "colour": "bad"
+  },
+  {
+   "label": "Orange: very urgent",
+   "detail": "within 10 minutes",
+   "colour": "a3"
+  },
+  {
+   "label": "Yellow: urgent",
+   "detail": "within 60 minutes",
+   "colour": "#ca8a04"
+  },
+  {
+   "label": "Green: standard",
+   "detail": "within 120 minutes",
+   "colour": "good"
+  },
+  {
+   "label": "Blue: non-urgent",
+   "detail": "within 240 minutes",
+   "colour": "#2563eb"
+  }
+ ]
+}
