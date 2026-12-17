@@ -1,0 +1,57 @@
+{
+ "id": "nurs-ottawa-charter",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Health promotion",
+ "title": "The Ottawa Charter's five action areas",
+ "caption": "Health promotion is more than advice to individuals: three of the five areas change policy, environments and communities. Practitioners advocate, enable and mediate across all five.",
+ "alt": "Health promotion in the centre, with the three strategies advocate, enable and mediate, and five action areas around it: build healthy public policy, create supportive environments, strengthen community action, develop personal skills, and reorient health services.",
+ "description": [
+  "Build healthy public policy.",
+  "Create supportive environments.",
+  "Strengthen community action.",
+  "Develop personal skills.",
+  "Reorient health services towards prevention.",
+  "Strategies: advocate, enable and mediate."
+ ],
+ "terms": [
+  "Build healthy public policy",
+  "Create supportive environments",
+  "Strengthen community action",
+  "Develop personal skills",
+  "Reorient health services",
+  "advocate",
+  "enable",
+  "mediate"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Health promotion",
+  "note": "advocate, enable, mediate"
+ },
+ "arms": [
+  {
+   "label": "Build healthy public policy",
+   "dir": 0
+  },
+  {
+   "label": "Create supportive environments",
+   "dir": 72
+  },
+  {
+   "label": "Strengthen community action",
+   "dir": 144
+  },
+  {
+   "label": "Develop personal skills",
+   "dir": 216
+  },
+  {
+   "label": "Reorient health services",
+   "note": "towards prevention",
+   "dir": 288
+  }
+ ]
+}

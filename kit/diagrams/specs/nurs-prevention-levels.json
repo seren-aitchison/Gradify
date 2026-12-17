@@ -1,0 +1,59 @@
+{
+ "id": "nurs-prevention-levels",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Preventative care",
+ "title": "Levels of prevention",
+ "caption": "Each level acts at a later point in the course of disease: stopping it starting, finding it early, then limiting its impact. Quaternary prevention protects people from unnecessary or harmful intervention.",
+ "alt": "Four stacked layers from primary to quaternary prevention, each with examples: vaccination and smoking cessation; screening and blood pressure checks; rehabilitation and diabetic foot care; avoiding unnecessary intervention.",
+ "description": [
+  "Primary: preventing disease before it occurs, such as vaccination, smoking cessation, a healthy diet and hand hygiene.",
+  "Secondary: detecting disease early to treat it before it causes harm, such as screening programmes, blood pressure checks and NHS Health Checks.",
+  "Tertiary: reducing the impact of established disease, such as rehabilitation, diabetic foot care and cardiac rehabilitation.",
+  "Quaternary (in some frameworks): protecting people from unnecessary or harmful medical intervention."
+ ],
+ "terms": [
+  "Primary",
+  "Secondary",
+  "Tertiary",
+  "quaternary",
+  "vaccination",
+  "smoking cessation",
+  "screening programmes",
+  "NHS Health Checks",
+  "rehabilitation",
+  "diabetic foot care"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Primary",
+  "Secondary",
+  "Tertiary",
+  "Quaternary"
+ ],
+ "arrowLabel": "later in the course of disease",
+ "items": [
+  {
+   "label": "Primary",
+   "detail": "stop disease starting: vaccination, smoking cessation, hand hygiene",
+   "colour": "good"
+  },
+  {
+   "label": "Secondary",
+   "detail": "find it early: screening, blood pressure checks, NHS Health Checks",
+   "colour": "a1"
+  },
+  {
+   "label": "Tertiary",
+   "detail": "limit its impact: rehabilitation, diabetic foot care",
+   "colour": "a5"
+  },
+  {
+   "label": "Quaternary",
+   "detail": "protect from unnecessary or harmful intervention",
+   "colour": "a3"
+  }
+ ]
+}

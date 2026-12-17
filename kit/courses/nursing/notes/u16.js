@@ -180,6 +180,7 @@ H: Matching question to design
 - **Diagnostic accuracy**: cross-sectional studies comparing a test with a reference standard.
 - **Experiences and meanings**: qualitative studies.
 - **Prognosis**: cohort studies.
+D: nurs-question-design
 H: Types of design
 - **Experimental**: the researcher allocates an intervention, ideally at random (RCTs).
 - **Quasi-experimental**: an intervention without randomisation (such as before-and-after studies or non-randomised comparisons); more vulnerable to bias.
@@ -638,10 +639,12 @@ H: Dimensions of quality
 H: The Model for Improvement
 - Three questions: **What are we trying to accomplish?** (a clear, measurable aim) **How will we know that a change is an improvement?** (measures) **What changes can we make that will result in improvement?** (change ideas).
 - Then test changes using **Plan-Do-Study-Act (PDSA)** cycles: small, rapid tests that build learning before scaling up.
+D: nurs-pdsa
 H: Measures
 - **Outcome measures**: the result for patients (such as fall rates).
 - **Process measures**: whether the change is being done (such as percentage of patients with lying and standing blood pressure).
 - **Balancing measures**: unintended consequences elsewhere (such as staff time).
+D: nurs-qi-measures
 H: Tools
 - **Driver diagrams** link the aim to primary and secondary drivers and change ideas.
 - **Process mapping**, **fishbone diagrams** and **5 whys** explore causes.
@@ -681,6 +684,7 @@ H: The audit cycle
 - **Compare** performance against the standard.
 - **Implement change** to address gaps.
 - **Re-audit** to check improvement and close the loop.
+D: nurs-audit-cycle
 H: Audit, research and service evaluation
 - **Research** generates new, generalisable knowledge and usually needs ethical approval.
 - **Audit** measures practice against existing standards.

@@ -229,6 +229,7 @@ H: Two strategies
 - **High-risk strategy**: identify and treat those at highest risk (such as statins for people with high cardiovascular risk).
 - **Population strategy**: shift the whole population's risk downwards (such as reducing salt in processed food).
 - **Rose's prevention paradox**: a large number of people at small risk may give rise to more cases of disease than the small number at high risk. Measures that bring large benefits to the community may offer little to each participating individual.
+D: nurs-population-strategy
 H: Levels of prevention at population scale
 - **Primary**: immunisation programmes, smoke-free legislation, fluoridation, road safety.
 - **Secondary**: national screening programmes, NHS Health Checks.
@@ -281,6 +282,7 @@ H: Ottawa Charter action areas
 - **Develop personal skills**.
 - **Reorient health services** towards prevention.
 - Strategies: **advocate**, **enable** and **mediate**.
+D: nurs-ottawa-charter
 H: Settings approach
 - Health promotion in the places people live, learn, work and play: **schools**, **workplaces**, **prisons**, **hospitals** (health-promoting hospitals), **communities** and **cities** (WHO Healthy Cities).
 - Changing the setting (policies, environment, culture) as well as individuals.
@@ -1212,6 +1214,7 @@ H: The Behaviour Change Wheel
 - **Intervention functions** around COM-B: education, persuasion, incentivisation, coercion, training, restriction, environmental restructuring, modelling and enablement.
 - **Policy categories** in the outer ring: communication and marketing, guidelines, fiscal measures, regulation, legislation, environmental and social planning, and service provision.
 - Start by diagnosing what needs to change, then choose functions and policies that fit.
+D: nurs-behaviour-change-wheel
 H: Behaviour change techniques
 - **Goal setting** and **action planning**.
 - **Self-monitoring** (such as step counts or food diaries).

@@ -1,0 +1,64 @@
+{
+ "id": "nurs-audit-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Clinical audit",
+ "title": "The audit cycle",
+ "caption": "Audit measures practice against an explicit standard. The loop is only closed by re-audit: without action and re-audit, the effort is wasted.",
+ "alt": "A cycle of six steps: select a topic, set criteria and standards, collect data, compare with the standard, implement change, and re-audit, which leads back to comparing again.",
+ "description": [
+  "Select a topic: important, high-risk, high-volume or a known problem.",
+  "Set criteria and standards from evidence or guidance, such as 100% of patients aged 65 or over having lying and standing blood pressure recorded within 24 hours of admission.",
+  "Collect data on current practice.",
+  "Compare performance against the standard.",
+  "Implement change to address gaps.",
+  "Re-audit to check improvement and close the loop."
+ ],
+ "terms": [
+  "Select a topic",
+  "criteria and standards",
+  "Collect data",
+  "Compare",
+  "Implement change",
+  "Re-audit",
+  "close the loop"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "audit",
+ "expect": [
+  "Select a topic",
+  "Set criteria and standards",
+  "Collect data",
+  "Compare",
+  "Implement change",
+  "Re-audit"
+ ],
+ "steps": [
+  {
+   "label": "Select a topic",
+   "note": "high-risk, high-volume or a known problem"
+  },
+  {
+   "label": "Set criteria and standards",
+   "note": "from evidence or guidance"
+  },
+  {
+   "label": "Collect data",
+   "note": "on current practice"
+  },
+  {
+   "label": "Compare",
+   "note": "against the standard"
+  },
+  {
+   "label": "Implement change",
+   "note": "address the gaps"
+  },
+  {
+   "label": "Re-audit",
+   "note": "close the loop"
+  }
+ ]
+}

@@ -500,6 +500,7 @@ H: Spaulding classification
 - **High risk (critical)**: items that enter sterile tissue or the vascular system (surgical instruments, implants, needles): need **sterilisation**.
 - **Medium risk (semi-critical)**: items in contact with mucous membranes or non-intact skin (some endoscopes, vaginal specula): need high-level **disinfection** or sterilisation.
 - **Low risk (non-critical)**: items in contact with intact skin (blood pressure cuffs, stethoscopes): need **cleaning**, and disinfection if contaminated.
+D: nurs-spaulding
 H: Sterilisation methods
 - **Steam under pressure (autoclaving)**: the most common method for heat-tolerant instruments, in sterile services departments.
 - **Low-temperature methods** (such as hydrogen peroxide gas plasma or ethylene oxide) for heat-sensitive items.

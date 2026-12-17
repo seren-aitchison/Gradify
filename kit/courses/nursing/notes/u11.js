@@ -672,6 +672,7 @@ H: Assessing fever
 - NICE's **traffic light system** classifies features as green (low risk), amber (intermediate) or red (high risk), across colour, activity, respiratory, circulation and hydration, and other signs.
 - **Red features** include pale, mottled or blue skin; no response to social cues; appearing ill to a professional; not waking or not staying awake; a weak, high-pitched or continuous cry; grunting; very fast breathing or moderate to severe recession; reduced skin turgor; and age under 3 months with a temperature of 38°C or above.
 - Antipyretics (paracetamol or ibuprofen) can be used for distress, not just to lower the temperature, and don't prevent febrile seizures.
+D: nurs-fever-traffic-light
 H: Meningitis, meningococcal disease and sepsis
 - **Meningococcal disease** can cause meningitis, septicaemia or both. A **non-blanching rash** (petechiae or purpura) in a febrile or unwell child is an emergency.
 - Signs of meningitis: fever, headache, stiff neck, photophobia, vomiting, drowsiness, and in infants a bulging fontanelle; signs may be non-specific in babies.

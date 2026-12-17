@@ -5,6 +5,7 @@ export const PLAN = [
   ["u17-05", "reuse", "nurs-capacity-assessment", "Assessing capacity under the MCA 2005"],
   ["u17-13", "reuse", "nurs-sharing-information", "Four lawful routes to sharing confidential information"],
   ["u17-16", "reuse", "nurs-candour-steps", "When something goes wrong: the professional duty of candour"],
+  ["u17-17", "process", "nurs-negligence-elements", "The four elements of negligence"],
   ["u17-18", "reuse", "nurs-accountability-arenas", "Four arenas of accountability"],
   ["u17-23", "reuse", "nurs-four-principles", "The four principles of biomedical ethics"],
 ];

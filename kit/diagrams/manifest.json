@@ -119892,5 +119892,864 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "nurs-4at": {
+  "title": "The 4AT delirium screen",
+  "caption": "Four items, each starting with A, scored and added up to 12. A total of 4 or more suggests possible delirium. Alertness and acute change are each worth 4 on their own, so either alone reaches the threshold.",
+  "alt": "Four boxes for the 4AT items with their scores: alertness (normal 0, clearly abnormal 4); AMT4 (no mistakes 0, one mistake 1, two or more 2); attention, months backwards (seven or more correct 0, starts but fewer than seven 1, untestable 2); acute change or fluctuating course (no 0, yes 4). Total 4 or more: possible delirium.",
+  "description": [
+   "Alertness: normal scores 0; clearly abnormal (drowsy or agitated) scores 4.",
+   "AMT4 (age, date of birth, place, year): no mistakes 0, one mistake 1, two or more or untestable 2.",
+   "Attention (months of the year backwards): seven or more correct 0, starts but fewer than seven or refuses 1, untestable 2.",
+   "Acute change or fluctuating course: no 0, yes 4.",
+   "A total of 4 or more suggests possible delirium."
+  ],
+  "course": "nursing",
+  "lesson": "Delirium",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Delirium"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "AMT4, Acute change, Alertness, Attention"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-audit-cycle": {
+  "title": "The audit cycle",
+  "caption": "Audit measures practice against an explicit standard. The loop is only closed by re-audit: without action and re-audit, the effort is wasted.",
+  "alt": "A cycle of six steps: select a topic, set criteria and standards, collect data, compare with the standard, implement change, and re-audit, which leads back to comparing again.",
+  "description": [
+   "Select a topic: important, high-risk, high-volume or a known problem.",
+   "Set criteria and standards from evidence or guidance, such as 100% of patients aged 65 or over having lying and standing blood pressure recorded within 24 hours of admission.",
+   "Collect data on current practice.",
+   "Compare performance against the standard.",
+   "Implement change to address gaps.",
+   "Re-audit to check improvement and close the loop."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical audit",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Clinical audit"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Select a topic → Set criteria and standards → Collect data → Compare → Implement change → Re-audit"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Re-audit → Select a topic"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-behaviour-change-wheel": {
+  "title": "The Behaviour Change Wheel",
+  "caption": "Read the wheel from the hub outwards: diagnose what has to change in capability, opportunity or motivation, then choose intervention functions that fit, and the policies that can deliver them.",
+  "alt": "Three boxes, from the hub of the wheel outwards: COM-B at the hub (capability, opportunity, motivation); nine intervention functions; and seven policy categories in the outer ring.",
+  "description": [
+   "The hub is the COM-B model: capability, opportunity and motivation produce behaviour.",
+   "Around it, nine intervention functions: education, persuasion, incentivisation, coercion, training, restriction, environmental restructuring, modelling and enablement.",
+   "The outer ring has seven policy categories: communication and marketing, guidelines, fiscal measures, regulation, legislation, environmental and social planning, and service provision.",
+   "Michie and colleagues, 2011."
+  ],
+  "course": "nursing",
+  "lesson": "Behaviour change",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Hub: COM-B, Middle ring: 9 intervention functions, Outer ring: 7 policy categories"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "20 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cycle-of-change": {
+  "title": "The cycle of change",
+  "caption": "People move through these stages, often more than once. Relapse is a common part of recovery, not a failure; match support to the stage the person is in, using motivational interviewing.",
+  "alt": "A cycle of six stages: precontemplation, contemplation, preparation, action, maintenance and relapse, which leads back round the cycle.",
+  "description": [
+   "Precontemplation: not yet considering change.",
+   "Contemplation: weighing up change.",
+   "Preparation: planning to change.",
+   "Action: making the change.",
+   "Maintenance: sustaining it.",
+   "Relapse: a common part of recovery, not a failure; the cycle starts again."
+  ],
+  "course": "nursing",
+  "lesson": "Addiction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Addiction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Precontemplation → Contemplation → Preparation → Action → Maintenance → Relapse"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Relapse → Precontemplation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fever-traffic-light": {
+  "title": "NICE traffic light system for feverish children",
+  "caption": "Features are sorted by risk across colour, activity, breathing, circulation and hydration, and other signs. Any red feature puts the child at high risk of serious illness, and a non-blanching rash in an unwell child is an emergency.",
+  "alt": "Three columns: green for low risk, amber for intermediate risk, and red for high risk, which lists red features such as pale, mottled or blue skin, no response to social cues, a weak, high-pitched or continuous cry, grunting and very fast breathing.",
+  "description": [
+   "NICE's traffic light system classifies features as green (low risk), amber (intermediate) or red (high risk).",
+   "Features are grouped by colour, activity, respiratory, circulation and hydration, and other signs.",
+   "Red features include pale, mottled or blue skin; no response to social cues; appearing ill to a professional; not waking or not staying awake; a weak, high-pitched or continuous cry; grunting; and very fast breathing or moderate to severe recession.",
+   "A non-blanching rash in a febrile or unwell child is an emergency."
+  ],
+  "course": "nursing",
+  "lesson": "Paediatric infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Paediatric infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Amber: intermediate risk, Green: low risk, Red: high risk"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-negligence-elements": {
+  "title": "The four elements of negligence",
+  "caption": "The claimant must prove every element on the balance of probabilities. A clear breach is not enough: in Barnett the man would have died anyway, so causation failed.",
+  "alt": "A chain of four elements: a duty of care was owed; it was breached, judged by Bolam and Bolitho; the breach caused the harm; and the harm was a reasonably foreseeable type of damage. All four must be proved on the balance of probabilities.",
+  "description": [
+   "Duty of care was owed.",
+   "The duty was breached: care fell below the standard of a reasonably competent practitioner (Bolam and Bolitho).",
+   "The breach caused the harm. In Barnett v Chelsea and Kensington, the man would have died anyway, so causation failed.",
+   "The harm was a reasonably foreseeable type of damage.",
+   "The claimant must prove each element on the balance of probabilities."
+  ],
+  "course": "nursing",
+  "lesson": "Negligence",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Negligence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Duty of care → Breach → Causation → Foreseeable damage"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ottawa-charter": {
+  "title": "The Ottawa Charter's five action areas",
+  "caption": "Health promotion is more than advice to individuals: three of the five areas change policy, environments and communities. Practitioners advocate, enable and mediate across all five.",
+  "alt": "Health promotion in the centre, with the three strategies advocate, enable and mediate, and five action areas around it: build healthy public policy, create supportive environments, strengthen community action, develop personal skills, and reorient health services.",
+  "description": [
+   "Build healthy public policy.",
+   "Create supportive environments.",
+   "Strengthen community action.",
+   "Develop personal skills.",
+   "Reorient health services towards prevention.",
+   "Strategies: advocate, enable and mediate."
+  ],
+  "course": "nursing",
+  "lesson": "Health promotion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Build healthy public policy, Create supportive environments, Strengthen community action, Develop personal skills, Reorient health services"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pdsa": {
+  "title": "The Model for Improvement: PDSA cycles",
+  "caption": "Three questions set the aim, the measures and the change ideas; each change is then tested in small, rapid Plan-Do-Study-Act cycles that build learning before scaling up.",
+  "alt": "A cycle of four steps: plan the test and predict the result; do it on a small scale; study the data against the prediction; act by adopting, adapting or abandoning the change, then plan the next cycle.",
+  "description": [
+   "First answer three questions: what are we trying to accomplish, how will we know that a change is an improvement, and what changes can we make?",
+   "Plan a small test of one change, with a prediction.",
+   "Do the test on a small scale.",
+   "Study the results against the prediction.",
+   "Act: adopt, adapt or abandon the change, and plan the next cycle."
+  ],
+  "course": "nursing",
+  "lesson": "Quality improvement",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Quality improvement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Plan → Do → Study → Act"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Act → Plan"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-population-strategy": {
+  "title": "The population strategy shifts the whole distribution",
+  "caption": "A high-risk strategy treats only the people beyond the cut-off. A population measure, such as less salt in processed food, moves everyone a little, which shrinks the high-risk tail too: Rose's prevention paradox.",
+  "alt": "Two bell-shaped curves of a risk factor across the population. The second is the same shape moved slightly to the left. A dashed line marks a high-risk cut-off; the shaded tail beyond it is much smaller after the shift.",
+  "description": [
+   "The curve shows how a risk factor is spread across a whole population; a high-risk strategy treats only those beyond the cut-off.",
+   "A population strategy moves the whole curve slightly lower, so each person's risk changes only a little.",
+   "In this example the shift is half a standard deviation, and the share of the population beyond the cut-off falls from about 1.9% to about 0.5%.",
+   "Rose's prevention paradox: a large number of people at small risk may give rise to more cases than the small number at high risk."
+  ],
+  "course": "nursing",
+  "lesson": "Disease prevention",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Disease prevention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the curve is a whole population (area 1)",
+    "ok": true,
+    "detail": "area 1.0001"
+   },
+   {
+    "name": "before: the commonest level is 5",
+    "ok": true,
+    "detail": "found (5, 0.333)"
+   },
+   {
+    "name": "after: the same shape, half a standard deviation lower",
+    "ok": true,
+    "detail": "found (4.4, 0.333)"
+   },
+   {
+    "name": "more than three times as many people are beyond the cut-off before the shift",
+    "ok": true,
+    "detail": "0.0186 against 0.0049 (×3.80)"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-prevention-levels": {
+  "title": "Levels of prevention",
+  "caption": "Each level acts at a later point in the course of disease: stopping it starting, finding it early, then limiting its impact. Quaternary prevention protects people from unnecessary or harmful intervention.",
+  "alt": "Four stacked layers from primary to quaternary prevention, each with examples: vaccination and smoking cessation; screening and blood pressure checks; rehabilitation and diabetic foot care; avoiding unnecessary intervention.",
+  "description": [
+   "Primary: preventing disease before it occurs, such as vaccination, smoking cessation, a healthy diet and hand hygiene.",
+   "Secondary: detecting disease early to treat it before it causes harm, such as screening programmes, blood pressure checks and NHS Health Checks.",
+   "Tertiary: reducing the impact of established disease, such as rehabilitation, diabetic foot care and cardiac rehabilitation.",
+   "Quaternary (in some frameworks): protecting people from unnecessary or harmful medical intervention."
+  ],
+  "course": "nursing",
+  "lesson": "Preventative care",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Preventative care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Primary > Secondary > Tertiary > Quaternary"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-qi-measures": {
+  "title": "Three kinds of improvement measure",
+  "caption": "Outcome measures show whether patients are better off, process measures whether the change is actually being done, and balancing measures whether it has caused problems elsewhere.",
+  "alt": "Three boxes: outcome measures, such as fall rates; process measures, such as the percentage of patients with lying and standing blood pressure; and balancing measures, such as staff time.",
+  "description": [
+   "Outcome measures: the result for patients, such as fall rates.",
+   "Process measures: whether the change is being done, such as the percentage of patients with lying and standing blood pressure.",
+   "Balancing measures: unintended consequences elsewhere, such as staff time."
+  ],
+  "course": "nursing",
+  "lesson": "Quality improvement",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Quality improvement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Balancing, Outcome, Process"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-question-design": {
+  "title": "Match the study design to the question",
+  "caption": "The question comes first. Randomising people to a harm would be unethical, so causes and harms are studied by observing cohorts or comparing cases with controls.",
+  "alt": "Six boxes, each a type of question with the design that answers it: effectiveness, randomised controlled trial; causes and harms, cohort or case-control; prevalence, cross-sectional survey; diagnostic accuracy, cross-sectional comparison with a reference standard; experiences, qualitative study; prognosis, cohort study.",
+  "description": [
+   "Effectiveness of an intervention: randomised controlled trial, or a systematic review of trials.",
+   "Causes, risk factors or harms: cohort or case-control studies.",
+   "Prevalence: cross-sectional surveys.",
+   "Diagnostic accuracy: cross-sectional studies comparing a test with a reference standard.",
+   "Experiences and meanings: qualitative studies.",
+   "Prognosis: cohort studies."
+  ],
+  "course": "nursing",
+  "lesson": "Study design",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Study design"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-resp-failure-types": {
+  "title": "Type 1 or type 2 respiratory failure?",
+  "caption": "Both types have a low PaO2; the carbon dioxide tells them apart. A high PaCO2 means the person isn't ventilating enough, and with acidosis that points to NIV rather than CPAP.",
+  "alt": "A decision from the blood gas: is PaO2 below about 8 kPa? If not, this is not respiratory failure by this definition. If it is, is PaCO2 above about 6.5 kPa? If not, type 1 (hypoxaemic) failure from a gas exchange problem; if it is, type 2 (hypercapnic) failure from inadequate ventilation.",
+  "description": [
+   "Respiratory failure means a low PaO2, below about 8 kPa.",
+   "Type 1 (hypoxaemic): normal or low PaCO2, from problems with gas exchange such as pneumonia, pulmonary oedema, pulmonary embolism or ARDS; high-flow nasal oxygen or CPAP may be used.",
+   "Type 2 (hypercapnic): PaCO2 above about 6.5 kPa, from inadequate ventilation such as a COPD exacerbation, exhaustion, opioid toxicity or neuromuscular weakness; NIV is used when there is acidosis."
+  ],
+  "course": "nursing",
+  "lesson": "Acute respiratory failure",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js: Acute respiratory failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-smart-goals": {
+  "title": "SMART goals",
+  "caption": "A goal is an outcome for the person, not a task for the nurse. Writing it so it is specific, measurable, achievable, relevant and time-bound means everyone can tell at evaluation whether it was met.",
+  "alt": "Five boxes, one for each letter of SMART, each with a short test and an example: specific, measurable, achievable, relevant and time-bound.",
+  "description": [
+   "Specific: clear about what will change, such as walking to the bathroom rather than improving mobility.",
+   "Measurable: you can observe or measure it, such as distance, a pain score, weight or frequency.",
+   "Achievable: realistic for this person, given their condition and resources.",
+   "Relevant: it matters to the person and addresses the problem.",
+   "Time-bound: it has a date or timeframe for review."
+  ],
+  "course": "nursing",
+  "lesson": "SMART goals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: SMART goals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Achievable, Measurable, Relevant, Specific, Time-bound"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-spaulding": {
+  "title": "The Spaulding classification",
+  "caption": "The risk an item carries depends on what it touches, and that sets how far it must be decontaminated: the deeper it goes, the higher the standard.",
+  "alt": "Three layers from high to low risk. High risk (critical) items enter sterile tissue or the vascular system and need sterilisation. Medium risk (semi-critical) items touch mucous membranes or non-intact skin and need high-level disinfection or sterilisation. Low risk (non-critical) items touch intact skin and need cleaning.",
+  "description": [
+   "High risk (critical): surgical instruments, implants and needles enter sterile tissue or the vascular system; they need sterilisation.",
+   "Medium risk (semi-critical): some endoscopes and vaginal specula touch mucous membranes or non-intact skin; they need high-level disinfection or sterilisation.",
+   "Low risk (non-critical): blood pressure cuffs and stethoscopes touch intact skin; they need cleaning, and disinfection if contaminated."
+  ],
+  "course": "nursing",
+  "lesson": "Sterilisation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Sterilisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "High risk (critical) > Medium risk (semi-critical) > Low risk (non-critical)"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

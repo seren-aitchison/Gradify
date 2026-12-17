@@ -1,0 +1,70 @@
+{
+ "id": "nurs-behaviour-change-wheel",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Behaviour change",
+ "title": "The Behaviour Change Wheel",
+ "caption": "Read the wheel from the hub outwards: diagnose what has to change in capability, opportunity or motivation, then choose intervention functions that fit, and the policies that can deliver them.",
+ "alt": "Three boxes, from the hub of the wheel outwards: COM-B at the hub (capability, opportunity, motivation); nine intervention functions; and seven policy categories in the outer ring.",
+ "description": [
+  "The hub is the COM-B model: capability, opportunity and motivation produce behaviour.",
+  "Around it, nine intervention functions: education, persuasion, incentivisation, coercion, training, restriction, environmental restructuring, modelling and enablement.",
+  "The outer ring has seven policy categories: communication and marketing, guidelines, fiscal measures, regulation, legislation, environmental and social planning, and service provision.",
+  "Michie and colleagues, 2011."
+ ],
+ "terms": [
+  "COM-B",
+  "capability",
+  "opportunity",
+  "motivation",
+  "Intervention functions",
+  "education",
+  "persuasion",
+  "incentivisation",
+  "coercion",
+  "training",
+  "restriction",
+  "environmental restructuring",
+  "modelling",
+  "enablement",
+  "Policy categories",
+  "guidelines",
+  "fiscal measures",
+  "regulation",
+  "legislation",
+  "service provision"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 210,
+ "expect": [
+  "Hub: COM-B",
+  "Middle ring: 9 intervention functions",
+  "Outer ring: 7 policy categories"
+ ],
+ "blocks": [
+  {
+   "label": "Hub: COM-B",
+   "col": 0,
+   "row": 0,
+   "note": "capability, opportunity and motivation produce behaviour",
+   "colour": "a1"
+  },
+  {
+   "label": "Middle ring: 9 intervention functions",
+   "col": 1,
+   "row": 0,
+   "note": "education, persuasion, incentivisation, coercion, training, restriction, environmental restructuring, modelling, enablement",
+   "colour": "a5"
+  },
+  {
+   "label": "Outer ring: 7 policy categories",
+   "col": 2,
+   "row": 0,
+   "note": "communication and marketing, guidelines, fiscal measures, regulation, legislation, environmental and social planning, service provision",
+   "colour": "a4"
+  }
+ ]
+}

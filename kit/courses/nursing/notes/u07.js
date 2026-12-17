@@ -175,6 +175,7 @@ H: SMART
 - **Relevant**: matters to the person and addresses the problem.
 - **Time-bound**: has a date or timeframe for review.
 P: Some versions use slightly different words (such as "agreed" for A, or "realistic" for R); the purpose is the same.
+D: nurs-smart-goals
 H: Writing goals
 - Write goals as **outcomes for the person**, not tasks for the nurse. "The nurse will reposition the patient" is an intervention; "The patient's skin remains intact" is a goal.
 - **Short-term goals** (hours or days) build towards **long-term goals** (weeks or months).
@@ -564,6 +565,7 @@ H: Levels of prevention
 - **Secondary**: detecting disease early to treat it before it causes harm (screening programmes, blood pressure checks, NHS Health Checks).
 - **Tertiary**: reducing the impact of established disease (rehabilitation, diabetic foot care, cardiac rehabilitation).
 - Some frameworks add **quaternary** prevention: protecting people from unnecessary or harmful medical intervention.
+D: nurs-prevention-levels
 H: Screening
 - Screening tests people **without symptoms** to find those at higher risk who may benefit from further tests or treatment.
 - UK national programmes include newborn blood spot, newborn hearing, antenatal screening, cervical, breast, bowel, abdominal aortic aneurysm (men aged 65) and diabetic eye screening. The UK National Screening Committee advises which programmes are offered; details differ between the four nations.

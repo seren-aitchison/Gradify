@@ -1,0 +1,52 @@
+{
+ "id": "nurs-pdsa",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Quality improvement",
+ "title": "The Model for Improvement: PDSA cycles",
+ "caption": "Three questions set the aim, the measures and the change ideas; each change is then tested in small, rapid Plan-Do-Study-Act cycles that build learning before scaling up.",
+ "alt": "A cycle of four steps: plan the test and predict the result; do it on a small scale; study the data against the prediction; act by adopting, adapting or abandoning the change, then plan the next cycle.",
+ "description": [
+  "First answer three questions: what are we trying to accomplish, how will we know that a change is an improvement, and what changes can we make?",
+  "Plan a small test of one change, with a prediction.",
+  "Do the test on a small scale.",
+  "Study the results against the prediction.",
+  "Act: adopt, adapt or abandon the change, and plan the next cycle."
+ ],
+ "terms": [
+  "Model for Improvement",
+  "Plan-Do-Study-Act",
+  "PDSA",
+  "aim",
+  "measures",
+  "change ideas"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "small, rapid tests",
+ "expect": [
+  "Plan",
+  "Do",
+  "Study",
+  "Act"
+ ],
+ "steps": [
+  {
+   "label": "Plan",
+   "note": "a small test of one change; predict"
+  },
+  {
+   "label": "Do",
+   "note": "run it on a small scale"
+  },
+  {
+   "label": "Study",
+   "note": "compare the data with the prediction"
+  },
+  {
+   "label": "Act",
+   "note": "adopt, adapt or abandon"
+  }
+ ]
+}

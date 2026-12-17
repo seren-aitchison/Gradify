@@ -1,0 +1,80 @@
+{
+ "id": "nurs-question-design",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Study design",
+ "title": "Match the study design to the question",
+ "caption": "The question comes first. Randomising people to a harm would be unethical, so causes and harms are studied by observing cohorts or comparing cases with controls.",
+ "alt": "Six boxes, each a type of question with the design that answers it: effectiveness, randomised controlled trial; causes and harms, cohort or case-control; prevalence, cross-sectional survey; diagnostic accuracy, cross-sectional comparison with a reference standard; experiences, qualitative study; prognosis, cohort study.",
+ "description": [
+  "Effectiveness of an intervention: randomised controlled trial, or a systematic review of trials.",
+  "Causes, risk factors or harms: cohort or case-control studies.",
+  "Prevalence: cross-sectional surveys.",
+  "Diagnostic accuracy: cross-sectional studies comparing a test with a reference standard.",
+  "Experiences and meanings: qualitative studies.",
+  "Prognosis: cohort studies."
+ ],
+ "terms": [
+  "Effectiveness",
+  "randomised controlled trial",
+  "systematic review",
+  "risk factors",
+  "cohort",
+  "case-control",
+  "Prevalence",
+  "cross-sectional",
+  "Diagnostic accuracy",
+  "reference standard",
+  "qualitative",
+  "Prognosis"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Does it work?",
+   "col": 0,
+   "row": 0,
+   "note": "RCT, or systematic review of trials",
+   "colour": "a1"
+  },
+  {
+   "label": "What causes or harms?",
+   "col": 1,
+   "row": 0,
+   "note": "cohort or case-control",
+   "colour": "a5"
+  },
+  {
+   "label": "How common?",
+   "col": 2,
+   "row": 0,
+   "note": "cross-sectional survey",
+   "colour": "a4"
+  },
+  {
+   "label": "How accurate is the test?",
+   "col": 0,
+   "row": 1,
+   "note": "cross-sectional, against a reference standard",
+   "colour": "a4"
+  },
+  {
+   "label": "What is it like?",
+   "col": 1,
+   "row": 1,
+   "note": "qualitative study",
+   "colour": "a3"
+  },
+  {
+   "label": "What will happen?",
+   "col": 2,
+   "row": 1,
+   "note": "prognosis: cohort study",
+   "colour": "a5"
+  }
+ ]
+}

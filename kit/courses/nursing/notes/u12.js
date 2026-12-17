@@ -848,6 +848,7 @@ H: Understanding addiction
 H: The cycle of change
 - **Precontemplation**, **contemplation**, **preparation**, **action**, **maintenance**, and **relapse** (a common part of recovery, not a failure).
 - Match support to the person's stage, using motivational interviewing.
+D: nurs-cycle-of-change
 H: Treatment and recovery
 - **Psychosocial interventions**: motivational interviewing, CBT, contingency management, family approaches.
 - **Medicines**: for alcohol (such as acamprosate or naltrexone to prevent relapse, or disulfiram in some cases), opioid substitution, nicotine replacement and varenicline.

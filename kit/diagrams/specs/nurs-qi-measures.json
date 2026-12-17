@@ -1,0 +1,55 @@
+{
+ "id": "nurs-qi-measures",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Quality improvement",
+ "title": "Three kinds of improvement measure",
+ "caption": "Outcome measures show whether patients are better off, process measures whether the change is actually being done, and balancing measures whether it has caused problems elsewhere.",
+ "alt": "Three boxes: outcome measures, such as fall rates; process measures, such as the percentage of patients with lying and standing blood pressure; and balancing measures, such as staff time.",
+ "description": [
+  "Outcome measures: the result for patients, such as fall rates.",
+  "Process measures: whether the change is being done, such as the percentage of patients with lying and standing blood pressure.",
+  "Balancing measures: unintended consequences elsewhere, such as staff time."
+ ],
+ "terms": [
+  "Outcome measures",
+  "Process measures",
+  "Balancing measures",
+  "fall rates",
+  "lying and standing blood pressure",
+  "staff time"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "expect": [
+  "Outcome",
+  "Process",
+  "Balancing"
+ ],
+ "blocks": [
+  {
+   "label": "Outcome",
+   "col": 0,
+   "row": 0,
+   "note": "the result for patients: fall rates",
+   "colour": "good"
+  },
+  {
+   "label": "Process",
+   "col": 1,
+   "row": 0,
+   "note": "is it being done? % with lying and standing BP",
+   "colour": "a1"
+  },
+  {
+   "label": "Balancing",
+   "col": 2,
+   "row": 0,
+   "note": "unintended effects elsewhere: staff time",
+   "colour": "a3"
+  }
+ ]
+}

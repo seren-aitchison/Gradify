@@ -329,6 +329,7 @@ PRE: Acid-base balance (School 2)
 H: Types
 - **Type 1 (hypoxaemic)**: low oxygen (PaO2 below about 8 kPa) with normal or low carbon dioxide; caused by problems with gas exchange, such as pneumonia, pulmonary oedema, pulmonary embolism or ARDS.
 - **Type 2 (hypercapnic)**: low oxygen with high carbon dioxide (PaCO2 above about 6.5 kPa in many definitions), from inadequate ventilation, such as COPD exacerbation, exhaustion, opioid toxicity or neuromuscular weakness.
+D: nurs-resp-failure-types
 H: Blood gas basics
 - **pH** 7.35–7.45; below is acidosis, above is alkalosis.
 - **PaO2** on air about 10–13 kPa (lower with age); interpret against the oxygen being given.

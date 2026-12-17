@@ -1,0 +1,64 @@
+{
+ "id": "nurs-cycle-of-change",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Addiction",
+ "title": "The cycle of change",
+ "caption": "People move through these stages, often more than once. Relapse is a common part of recovery, not a failure; match support to the stage the person is in, using motivational interviewing.",
+ "alt": "A cycle of six stages: precontemplation, contemplation, preparation, action, maintenance and relapse, which leads back round the cycle.",
+ "description": [
+  "Precontemplation: not yet considering change.",
+  "Contemplation: weighing up change.",
+  "Preparation: planning to change.",
+  "Action: making the change.",
+  "Maintenance: sustaining it.",
+  "Relapse: a common part of recovery, not a failure; the cycle starts again."
+ ],
+ "terms": [
+  "Precontemplation",
+  "contemplation",
+  "preparation",
+  "action",
+  "maintenance",
+  "relapse",
+  "motivational interviewing"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "match support to the stage",
+ "expect": [
+  "Precontemplation",
+  "Contemplation",
+  "Preparation",
+  "Action",
+  "Maintenance",
+  "Relapse"
+ ],
+ "steps": [
+  {
+   "label": "Precontemplation",
+   "note": "not yet considering change"
+  },
+  {
+   "label": "Contemplation",
+   "note": "weighing it up"
+  },
+  {
+   "label": "Preparation",
+   "note": "planning"
+  },
+  {
+   "label": "Action",
+   "note": "making the change"
+  },
+  {
+   "label": "Maintenance",
+   "note": "sustaining it"
+  },
+  {
+   "label": "Relapse",
+   "note": "part of recovery, not failure"
+  }
+ ]
+}

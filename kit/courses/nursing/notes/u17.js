@@ -694,6 +694,7 @@ H: The four elements
 - The duty was **breached** (care fell below the standard of a reasonably competent practitioner: Bolam and Bolitho).
 - The breach **caused** the harm.
 - The harm was a **reasonably foreseeable** type of **damage**.
+D: nurs-negligence-elements
 The claimant must prove each element on the **balance of probabilities**.
 H: Causation
 P: In **Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428**, a man who was sent home from an emergency department without being examined died of arsenic poisoning. The hospital breached its duty, but the claim failed because he would have died even with proper treatment: the breach didn't cause the death ("but for" test). Causation is often the hardest element to prove in clinical cases.

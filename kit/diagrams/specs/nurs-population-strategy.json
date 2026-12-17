@@ -1,0 +1,138 @@
+{
+ "id": "nurs-population-strategy",
+ "renderer": "graph",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Disease prevention",
+ "title": "The population strategy shifts the whole distribution",
+ "caption": "A high-risk strategy treats only the people beyond the cut-off. A population measure, such as less salt in processed food, moves everyone a little, which shrinks the high-risk tail too: Rose's prevention paradox.",
+ "alt": "Two bell-shaped curves of a risk factor across the population. The second is the same shape moved slightly to the left. A dashed line marks a high-risk cut-off; the shaded tail beyond it is much smaller after the shift.",
+ "description": [
+  "The curve shows how a risk factor is spread across a whole population; a high-risk strategy treats only those beyond the cut-off.",
+  "A population strategy moves the whole curve slightly lower, so each person's risk changes only a little.",
+  "In this example the shift is half a standard deviation, and the share of the population beyond the cut-off falls from about 1.9% to about 0.5%.",
+  "Rose's prevention paradox: a large number of people at small risk may give rise to more cases than the small number at high risk."
+ ],
+ "terms": [
+  "High-risk strategy",
+  "Population strategy",
+  "Rose's prevention paradox",
+  "salt"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   0.42
+  ]
+ },
+ "ticks": [
+  [],
+  []
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "risk factor level across the population",
+  "share of people"
+ ],
+ "curves": [
+  {
+   "expr": "0.3325*exp(-(x-5)^2/2.88)",
+   "colour": "a1",
+   "label": "before",
+   "labelAt": [
+    6.2,
+    0.31
+   ]
+  },
+  {
+   "expr": "0.3325*exp(-(x-4.4)^2/2.88)",
+   "colour": "good",
+   "dash": "7 5",
+   "label": "after a population measure",
+   "labelAt": [
+    0.3,
+    0.36
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "expr": "0.3325*exp(-(x-5)^2/2.88)",
+   "from": 7.5,
+   "to": 10,
+   "colour": "bad",
+   "opacity": 0.3
+  }
+ ],
+ "marks": [
+  {
+   "x": 7.5,
+   "to": 0.24,
+   "label": "high-risk cut-off"
+  }
+ ],
+ "arrows": [
+  {
+   "from": [
+    5,
+    0.38
+   ],
+   "to": [
+    4.4,
+    0.38
+   ],
+   "colour": "good"
+  }
+ ],
+ "checks": [
+  {
+   "type": "area",
+   "expr": "0.3325*exp(-(x-5)^2/2.88)",
+   "from": 0,
+   "to": 10,
+   "value": 1,
+   "tol": 0.01,
+   "name": "the curve is a whole population (area 1)"
+  },
+  {
+   "type": "max",
+   "expr": "0.3325*exp(-(x-5)^2/2.88)",
+   "domain": [
+    0,
+    10
+   ],
+   "x": 5,
+   "y": 0.3325,
+   "name": "before: the commonest level is 5"
+  },
+  {
+   "type": "max",
+   "expr": "0.3325*exp(-(x-4.4)^2/2.88)",
+   "domain": [
+    0,
+    10
+   ],
+   "x": 4.4,
+   "y": 0.3325,
+   "name": "after: the same shape, half a standard deviation lower"
+  },
+  {
+   "type": "tail",
+   "a": "0.3325*exp(-(x-5)^2/2.88)",
+   "b": "0.3325*exp(-(x-4.4)^2/2.88)",
+   "from": 7.5,
+   "to": 10,
+   "factor": 3,
+   "name": "more than three times as many people are beyond the cut-off before the shift"
+  }
+ ]
+}

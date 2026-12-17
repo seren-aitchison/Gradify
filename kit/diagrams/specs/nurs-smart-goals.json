@@ -1,0 +1,74 @@
+{
+ "id": "nurs-smart-goals",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "SMART goals",
+ "title": "SMART goals",
+ "caption": "A goal is an outcome for the person, not a task for the nurse. Writing it so it is specific, measurable, achievable, relevant and time-bound means everyone can tell at evaluation whether it was met.",
+ "alt": "Five boxes, one for each letter of SMART, each with a short test and an example: specific, measurable, achievable, relevant and time-bound.",
+ "description": [
+  "Specific: clear about what will change, such as walking to the bathroom rather than improving mobility.",
+  "Measurable: you can observe or measure it, such as distance, a pain score, weight or frequency.",
+  "Achievable: realistic for this person, given their condition and resources.",
+  "Relevant: it matters to the person and addresses the problem.",
+  "Time-bound: it has a date or timeframe for review."
+ ],
+ "terms": [
+  "Specific",
+  "Measurable",
+  "Achievable",
+  "Relevant",
+  "Time-bound",
+  "pain score",
+  "outcomes for the person"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "expect": [
+  "Specific",
+  "Measurable",
+  "Achievable",
+  "Relevant",
+  "Time-bound"
+ ],
+ "blocks": [
+  {
+   "label": "Specific",
+   "col": 0,
+   "row": 0,
+   "note": "\"walk to the bathroom\", not \"improve mobility\"",
+   "colour": "a1"
+  },
+  {
+   "label": "Measurable",
+   "col": 1,
+   "row": 0,
+   "note": "distance, pain score, weight, frequency",
+   "colour": "a5"
+  },
+  {
+   "label": "Achievable",
+   "col": 2,
+   "row": 0,
+   "note": "realistic for this person and their resources",
+   "colour": "a4"
+  },
+  {
+   "label": "Relevant",
+   "col": 3,
+   "row": 0,
+   "note": "matters to the person; addresses the problem",
+   "colour": "a3"
+  },
+  {
+   "label": "Time-bound",
+   "col": 4,
+   "row": 0,
+   "note": "a date or timeframe for review",
+   "colour": "a2"
+  }
+ ]
+}

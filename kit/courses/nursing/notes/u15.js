@@ -181,6 +181,7 @@ H: Recognition
 - **Subtypes**: hyperactive (agitated, restless), hypoactive (quiet, sleepy, withdrawn, often missed) and mixed.
 - The **4AT** assesses: **A**lertness, **A**MT4 (age, date of birth, place, year), **A**ttention (months of the year backwards) and **A**cute change or fluctuating course. A score of 4 or more suggests possible delirium.
 - Always ask family or carers about changes from the person's baseline.
+D: nurs-4at
 H: Risk factors
 - Age 65 or over, existing cognitive impairment or dementia, current hip fracture, severe illness, and others such as sensory impairment, polypharmacy and surgery.
 H: Prevention (multicomponent)
