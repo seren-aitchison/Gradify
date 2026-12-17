@@ -36,11 +36,11 @@ export const DEPTH = {
       ["Who developed labelling theory?", "Howard Becker is most associated with it, building on interactionist ideas."]],
   },
   "non-exam-assessment": {
-    e: "In A level History, students write a 3,000 to 4,000 word independent investigation on a question they choose, worth 20% of the qualification. In D&T, the NEA is a design-and-make project worth 50% at both GCSE and A level.",
+    e: "In A level History, students write a 3,000 to 4,000 word independent investigation on a question they choose, worth 20% of the qualification. In Design and Technology, the NEA is a design-and-make project worth 50% at both GCSE and A level.",
     m: "Leaving NEA work to the last few weeks. It is assessed on the process as well as the outcome, and teachers can only give limited general feedback.",
     x: "Plan an NEA timeline, keep evidence of research and development, follow the board's word limits and authentication rules, and use the mark scheme to self-assess.",
     q: [["Can teachers help with NEA?", "Only with general guidance; they cannot correct or rewrite work."],
-      ["How much is NEA worth?", "It varies by subject, typically 20% in A level History and 50% in D&T."]],
+      ["How much is NEA worth?", "It varies by subject, typically 20% in A level History and 50% in Design and Technology."]],
   },
   "poissons-ratio": {
     e: "Stretch a rubber band and it gets thinner: rubber has a Poisson's ratio near 0.5. Steel is about 0.3, and cork almost 0, which is why cork can be pushed into a bottle neck without bulging sideways.",

@@ -11,7 +11,7 @@ export const DEPTH = {
     e: "A plank across a stream sags under a person standing in the middle: its top surface is squashed in compression and the bottom is stretched in tension. That is why reinforced concrete beams have steel bars near the bottom.",
     m: "Mixing up sagging and hogging. Sagging makes a beam concave upwards (a smile), with tension at the bottom; hogging is the reverse, with tension at the top, as over a cantilever support.",
     x: "Draw bending moment diagrams with the sign convention for sagging and hogging, and explain where to place reinforcement in concrete beams.",
-    q: [["Where is the tension in a sagging beam?", "In the bottom fibres."],
+    q: [["Where is the tension in a sagging beam?", "In the bottom fibres, while the top is in compression."],
       ["Where does hogging occur?", "Over intermediate supports of continuous beams and at the fixed end of cantilevers."]],
   },
   "statistical-significance": {
