@@ -4,16 +4,16 @@ Made by `node scripts/map-gaps.mjs` from the mind map engine. An objective is li
 summary in its own lesson shares enough of its key words to answer it. Each is a prompt to improve the lesson, not
 necessarily an error.
 
-**203 objectives in 195 of 9979 lessons.**
+**231 objectives in 223 of 10811 lessons.**
 
 | Subject | Lessons | With a gap | Objectives |
 |---|---:|---:|---:|
 | art | 183 | 2 | 2 |
-| biology | 391 | 0 | 0 |
+| biology | 956 | 2 | 2 |
 | business | 178 | 7 | 7 |
 | careers | 145 | 2 | 2 |
-| chemistry | 410 | 0 | 0 |
-| computing | 96 | 4 | 4 |
+| chemistry | 594 | 0 | 0 |
+| computing | 179 | 5 | 5 |
 | dentistry | 200 | 2 | 2 |
 | design | 173 | 1 | 1 |
 | ecology | 198 | 5 | 5 |
@@ -31,7 +31,7 @@ necessarily an error.
 | music | 201 | 5 | 5 |
 | nursing | 497 | 5 | 5 |
 | pharmacy | 318 | 10 | 11 |
-| physics | 1308 | 0 | 0 |
+| physics | 1308 | 25 | 25 |
 | primary | 167 | 10 | 13 |
 | professional | 169 | 5 | 5 |
 | psychology | 393 | 1 | 1 |
@@ -49,6 +49,13 @@ necessarily an error.
   - Evaluate layouts for clarity and readability
 - **u09: Pop Art**
   - Analyse key Pop artworks
+
+## biology
+
+- **u15: The eye**
+  - Identify the structures of the eye and explain how each is related to its function
+- **u15: Investigating the effect of caffeine on Daphnia heart rate**
+  - Process and interpret the results
 
 ## business
 
@@ -84,6 +91,8 @@ necessarily an error.
   - Rank the common complexity classes from most to least efficient
 - **u05: Static and dynamic data structures**
   - Evaluate the advantages and disadvantages of each for a given problem
+- **u12: The Computer Misuse Act 1990**
+  - Explain why the Act was introduced and how it has been updated
 
 ## dentistry
 
@@ -399,6 +408,59 @@ necessarily an error.
   - Manage common minor eye conditions in pharmacy
 - **u14: Safe handling of cytotoxic medicines**
   - Apply safe practice to preparation, spills and disposal
+
+## physics
+
+- **u01: Mathematical modelling**
+  - Outline the stages of the modelling cycle
+- **u02: Trigonometry and circular functions**
+  - Use sin^{2}θ + cos^{2}θ = 1 and the formulae for sin(A ± B) and cos(A ± B)
+- **u02: Exponential and logarithmic functions**
+  - Describe processes whose rate of change is proportional to their size with exponentials
+- **u02: Differentiation**
+  - Use the rules for (uv)', (u/v)' and dy/dx = (dy/du)(du/dx)
+- **u03: Propagation of uncertainty**
+  - Apply the common cases f = a ± b, f = ab or a/b, f = a^{n}, f = ln a and f = e^{a}
+- **u03: Statistical significance**
+  - Relate sigma levels to p-values
+- **u04: Motion in one dimension**
+  - Use calculus to get x(t), v(t) and a(t) from one another
+- **u04: Reference frames**
+  - Explain Galilean relativity
+- **u04: Newton's laws of motion**
+  - State Newton's three laws of motion
+- **u05: Rotating reference frames**
+  - Explain how rotating-frame and ground-frame descriptions agree
+- **u08: Buoyancy and Archimedes' principle**
+  - State Archimedes' principle
+- **u09: Hooke's law**
+  - Explain the atomic origin of Hooke's law
+- **u11: Musical instruments and acoustics**
+  - Explain how players control pitch
+- **u20: Commutators**
+  - Show that [x̂, p̂]f = iħf
+- **u20: Angular momentum**
+  - State the eigenvalues of L^{2} and L_{z}
+- **u22: Fluorescence and phosphorescence**
+  - Describe the processes on a Jablonski diagram
+- **u23: Nuclear astrophysics**
+  - Describe the products of Big Bang nucleosynthesis
+- **u24: Supersymmetry**
+  - Explain the attractions of supersymmetry
+- **u24: Open questions in particle physics**
+  - Describe where answers may come from
+- **u25: Twin paradox**
+  - Explain why the situation isn't symmetric between the twins
+- **u25: Relativistic particle dynamics**
+  - Apply F = dp/dt with relativistic momentum
+- **u30: Active galactic nuclei**
+  - Describe the components of an active galactic nucleus
+- **u32: Geophysical surveying**
+  - Outline applications of geophysical surveying
+- **u48: Exoplanet detection**
+  - Evaluate the selection biases of each method
+- **u49: Nuclear physics and the atomic age**
+  - Describe the Manhattan Project and its aftermath
 
 ## primary
 

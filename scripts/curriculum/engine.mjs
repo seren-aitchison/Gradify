@@ -344,6 +344,9 @@ export function proposalSummary(st, map) {
     likelyGaps: proposed.filter((r) => !r.link.lessons?.length).map((r) => ({ ref: r.x.ref, section: r.x.section, page: r.x.page, kind: r.x.kind, higherTier: !!r.x.higherTier, biologyOnly: !!r.x.biologyOnly, nearest: r.link.nearest?.[0]?.id || null })),
     multi: [...lessons.values()].filter((e) => e.refs.length > 1).sort((a, b) => b.refs.length - a.refs.length || a.id.localeCompare(b.id)),
     unproposedLessons: null,
+    ai: { yes: rows.filter((r) => r.link?.status === "ai-confirmed" && !r.link.lessons?.some((l) => l.coverage === "partial")).length,
+      part: rows.filter((r) => r.link?.status === "ai-confirmed" && r.link.lessons?.some((l) => l.coverage === "partial")).length,
+      no: rows.filter((r) => r.link?.status === "rejected").length },
   };
 }
 
@@ -404,12 +407,13 @@ export function specReport(id, inv, date) {
   const topicRows = top.map((t) => {
     const rows = r.rows.filter((x) => x.section === t.ref || x.section.startsWith(`${t.ref}.`)), links = rows.map((x) => map?.links?.[x.ref]);
     const conf = (k) => links.filter((l) => l?.status === "proposed" && (l.lessons?.length ? l.confidence : "none") === k).length;
-    return `| ${t.ref} ${t.title} | ${rows.length} | ${rows.filter((x) => x.status !== "awaiting").length} | ${conf("strong")} | ${conf("moderate")} | ${conf("none")} |`;
+    const ai = (k) => links.filter((l) => l?.status === k).length;
+    return `| ${t.ref} ${t.title} | ${rows.length} | ${ai("verified")} | ${ai("ai-confirmed")} | ${ai("rejected")} | ${conf("strong")} | ${conf("moderate")} | ${conf("none")} |`;
   });
   const statementRows = r.rows.map((x) => {
     const l = x.link, ls = l?.lessons || [];
-    const prop = l?.status === "verified" ? ls.map((y) => `${y.id}${y.coverage === "partial" ? " (part)" : ""}`).join(", ") || "–" : ls.length ? ls.map((y) => y.id).join(", ") : `none (nearest ${l?.nearest?.[0]?.id || "–"})`;
-    return `| ${x.ref} | ${titles.get(x.section) || ""} | ${x.kind}${flagsOf(x) ? `; ${flagsOf(x)}` : ""} | ${x.page} | ${COVERAGE[x.status].name} | ${l?.status === "verified" ? "reviewed" : ls.length ? l.confidence : "likely gap"} | ${prop} |`;
+    const prop = l?.status === "verified" || l?.status === "ai-confirmed" ? ls.map((y) => `${y.id}${y.coverage === "partial" ? " (part)" : ""}`).join(", ") || "–" : ls.length ? ls.map((y) => y.id).join(", ") : `none (nearest ${l?.nearest?.[0]?.id || "–"})`;
+    return `| ${x.ref} | ${titles.get(x.section) || ""} | ${x.kind}${flagsOf(x) ? `; ${flagsOf(x)}` : ""} | ${x.page} | ${COVERAGE[x.status].name} | ${l?.status === "verified" ? "reviewed" : l?.status === "ai-confirmed" ? `AI-checked: ${ls.some((y) => y.coverage === "partial") ? "in part" : "yes"}` : l?.status === "rejected" ? `AI-checked: not taught (${(l.missing || []).join("; ")})` : ls.length ? l.confidence : "likely gap"} | ${prop} |`;
   });
   return `# ${s.title} (${s.code}): specification map
 
@@ -432,9 +436,9 @@ The statement text is AQA's copyright and isn't in this repository. Rebuild it l
 
 ## What was extracted
 
-${cnt.statements} statements from ${(st.sections || []).filter((x) => st.statements.some((y) => y.section === x.ref)).length} numbered sections of the subject content (4.1 to 4.7): ${cnt.content ?? "?"} content statements, ${cnt.skill ?? "?"} "students should be able to" statements and ${cnt.practical ?? "?"} required practicals. ${cnt.higherTier ?? "?"} are Higher Tier only and ${cnt.biologyOnly ?? "?"} are in GCSE Biology only (not Combined Science: Trilogy). ${st.statements.filter((x) => x.scoped || x.scope?.length).length} carry AQA's limits ("Limited to …", "… is not required"), kept with the statement they limit.
+${cnt.statements} statements from ${(st.sections || []).filter((x) => st.statements.some((y) => y.section === x.ref)).length} numbered sections of the subject content (${top[0]?.ref || "?"} to ${top.at(-1)?.ref || "?"}): ${cnt.content ?? "?"} content statements, ${cnt.skill ?? "?"} "students should be able to" statements and ${cnt.practical ?? "?"} required practicals. ${cnt.higherTier ?? "?"} are Higher Tier only${cnt.biologyOnly ? ` and ${cnt.biologyOnly} are in GCSE Biology only (not Combined Science: Trilogy)` : ""}. ${st.statements.filter((x) => x.scoped || x.scope?.length).length} carry AQA's limits ("Limited to …", "… is not required"), kept with the statement they limit.
 
-Each content paragraph in a section is one statement. A ref is AQA's section number plus a letter Gradify assigns in document order (\`4.1.1.2.c\` is the third statement in AQA section 4.1.1.2); required practicals keep AQA's numbers (\`4.1.1.2.RP1\`). Cite AQA by section number. Not mapped: 4.8 Key ideas (themes running through the content) and the working scientifically, maths and practical skills sections, which are assessed through the content.
+Each content paragraph in a section is one statement. A ref is AQA's section number plus a letter Gradify assigns in document order (\`4.1.1.2.c\` is the third statement in AQA section 4.1.1.2); required practicals keep AQA's numbers (\`4.1.1.2.RP1\`). Cite AQA by section number. Not mapped: ${s.subject === "biology" ? "4.8 Key ideas (themes running through the content) and " : ""}the working scientifically, maths and practical skills sections, which are assessed through the content.
 
 ${st.statements.filter((x) => x.check).length} statements contain a formula or equation laid out over several lines in the PDF: read those in the PDF (${st.statements.filter((x) => x.check).map((x) => x.ref).join(", ")}).
 
@@ -450,10 +454,14 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ${sum.proposed} statements have proposals from ${map?.proposedBy || "the matcher"}${map?.proposedOn ? ` (${map.proposedOn})` : ""}: **${sum.strong} strong** (a lesson that very likely teaches it), **${sum.moderate} moderate** (a related lesson, which may teach all or part of it) and **${sum.gaps} likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
-Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
+${s.subject === "biology" ? `Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations).` : `Gradify's ${s.subject[0].toUpperCase()}${s.subject.slice(1)} course is written at university level, not to this specification. Many lessons match statements by topic but go further, or lack the examples and practicals the specification names.`} Reviewers decide whether a lesson teaches the statement in a way a student on this specification can use; "partial" with a note is the honest answer when it doesn't.
 
-| Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
-|---|---|---|---|---|---|
+## AI check (evidence, not coverage)
+
+${sum.ai.yes + sum.ai.part + sum.ai.no ? `${sum.ai.yes + sum.ai.part + sum.ai.no} of ${r.totals.statements} statements have an AI check of the named lesson's objectives: **${sum.ai.yes}** taught, **${sum.ai.part}** taught in part (the note says what's missing) and **${sum.ai.no}** not taught by any lesson (content backlog). An AI check is not a review: learners see these as "Mapped, not independently verified", and none of them counts as coverage until a person verifies it.` : "No statement has an AI check yet."}
+
+| Topic | Statements | Verified | AI: taught | AI: not taught | Strong | Moderate | Likely gap |
+|---|---|---|---|---|---|---|---|
 ${topicRows.join("\n")}
 
 ### Likely gaps (${sum.likelyGaps.length})
@@ -472,7 +480,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 ${sum.multi.map((e) => `| ${name(e.id)} | ${e.refs.length} | ${e.strong} | ${e.refs.join(", ")} |`).join("\n")}
 
-${inv.filter((l) => !sum.multi.some((e) => e.id === l.id) && !st.statements.some((x) => map?.links?.[x.ref]?.lessons?.some((y) => y.id === l.id))).length} of ${inv.length} Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+${inv.filter((l) => !sum.multi.some((e) => e.id === l.id) && !st.statements.some((x) => map?.links?.[x.ref]?.lessons?.some((y) => y.id === l.id))).length} of ${inv.length} ${s.subject[0].toUpperCase()}${s.subject.slice(1)} lessons aren't proposed for any statement${s.subject === "biology" ? ": mostly university content beyond GCSE (biochemistry, bioinformatics, research methods)" : " (the matcher's proposals only; AI-checked links are listed statement by statement below)"}.
 
 ## Statement by statement
 

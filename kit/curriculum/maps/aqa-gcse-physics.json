@@ -5,9 +5,9 @@
  "proposedOn": "2026-12-09",
  "links": {
   "4.1.1.1.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u13-23",
      "coverage": "partial",
@@ -32,12 +32,19 @@
       "energy"
      ]
     }
+   ],
+   "hash": "79f6dd0f8d63cbdb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "no lesson defines a system as an object or group of objects at GCSE level"
    ]
   },
   "4.1.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-15",
      "coverage": "partial",
@@ -74,13 +81,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "65ba5dd2b2b2ea46",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-19",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.1.1.1.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u08-04",
@@ -111,16 +129,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "projected",
-    "vehicle",
-    "bringing"
+   "hash": "2c0982a442254720",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "no lesson walks through store changes for a projected object, a collision and a constant force"
    ]
   },
   "4.1.1.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-18",
      "coverage": "partial",
@@ -148,12 +168,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "143cfa9d39807184",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.1.1.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-10",
      "coverage": "partial",
@@ -167,12 +200,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "db292ec0b9a1681b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-19",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.1.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-19",
      "coverage": "partial",
@@ -190,12 +235,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "0da9c4ad023c0914",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-19",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.1.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-04",
      "coverage": "partial",
@@ -212,12 +269,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "c9cf6a5a85e3a411",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.1.1.3.RP1": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-04",
      "coverage": "partial",
@@ -264,12 +334,25 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "fe6f8904b362db15",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.1.1.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-03",
      "coverage": "partial",
@@ -284,13 +367,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "428dd67a0551a114",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-21",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.1.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u34-07",
@@ -316,14 +410,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "illustrate"
+   "hash": "d816095e778c723a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-21",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.2.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-08",
      "coverage": "partial",
@@ -348,12 +451,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "dac0af233a2d233c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-19",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.1.2.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-03",
      "coverage": "partial",
@@ -378,12 +493,24 @@
       "system"
      ]
     }
+   ],
+   "hash": "42889078da051bbf",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.2.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-16",
      "coverage": "partial",
@@ -423,12 +550,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "9a89ce92658c1c91",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.1.2.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-16",
      "coverage": "partial",
@@ -465,12 +604,25 @@
       "thermal"
      ]
     }
+   ],
+   "hash": "00afaad603fb7f94",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-10",
+     "coverage": "partial",
+     "objectives": [
+      1,
+      3
+     ]
+    }
    ]
   },
   "4.1.2.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-01",
      "coverage": "partial",
@@ -512,12 +664,25 @@
       "material"
      ]
     }
+   ],
+   "hash": "a06c32c940ab83f9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-01",
+     "coverage": "partial",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.1.2.1.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-08",
      "coverage": "partial",
@@ -554,12 +719,25 @@
       "thermal"
      ]
     }
+   ],
+   "hash": "4d5db131904e9625",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-10",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.1.2.1.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-08",
      "coverage": "partial",
@@ -595,12 +773,24 @@
       "thermal"
      ]
     }
+   ],
+   "hash": "4929fa8387d97191",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-15",
      "coverage": "partial",
@@ -614,12 +804,24 @@
       "power"
      ]
     }
+   ],
+   "hash": "e49f9c5713ffe1b9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-21",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.1.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u32-04",
      "coverage": "partial",
@@ -633,12 +835,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "c6bc4518fe62fb17",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u46-04",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.3.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u46-05",
      "coverage": "partial",
@@ -661,12 +875,19 @@
       "energy"
      ]
     }
+   ],
+   "hash": "04fdbfce604f57a6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "renewable resources aren't defined in a survey lesson"
    ]
   },
   "4.1.3.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u32-04",
      "coverage": "partial",
@@ -681,12 +902,19 @@
       "energy"
      ]
     }
+   ],
+   "hash": "f2c296da90dc253d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "uses of energy resources aren't surveyed"
    ]
   },
   "4.1.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u32-04",
      "coverage": "partial",
@@ -716,13 +944,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "84244712f6217c31",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u46-21",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.1.3.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u46-05",
@@ -750,15 +989,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "political",
-    "consideration"
+   "hash": "a7aff0883f065fd1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u46-05",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.2.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-19",
      "coverage": "partial",
@@ -793,12 +1040,24 @@
       "standard"
      ]
     }
+   ],
+   "hash": "e7ba8092e955d062",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u51-02",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-19",
      "coverage": "partial",
@@ -834,12 +1093,24 @@
       "diagram"
      ]
     }
+   ],
+   "hash": "7da1e4494ac72617",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u51-02",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -856,12 +1127,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "590ae3de3d9724cd",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-09",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -902,12 +1185,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "676f7e037bc4215a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -936,12 +1231,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "95119c25cb5c9a93",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-01",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -982,12 +1289,25 @@
       "current"
      ]
     }
+   ],
+   "hash": "c448ce3bc2b1ff34",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.2.1.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1014,12 +1334,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "9a73a6190de98fb3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-09",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-24",
      "coverage": "partial",
@@ -1047,12 +1379,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "72fd93fd0b097a51",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.3.RP3": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1093,12 +1437,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "bdd0de95efd10616",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1143,12 +1499,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "7ca5a693d8e76867",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-03",
      "coverage": "partial",
@@ -1185,12 +1553,25 @@
       "current"
      ]
     }
+   ],
+   "hash": "fa4ab8bb6b4e1e35",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ]
+    }
    ]
   },
   "4.2.1.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-03",
      "coverage": "partial",
@@ -1208,12 +1589,25 @@
       "constant"
      ]
     }
+   ],
+   "hash": "a5de55d93d9c82ba",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-03",
      "coverage": "partial",
@@ -1231,12 +1625,24 @@
       "constant"
      ]
     }
+   ],
+   "hash": "6acb0a2e709ac056",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-03",
      "coverage": "partial",
@@ -1251,12 +1657,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "39b3e5bbed881e65",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u28-10",
      "coverage": "partial",
@@ -1284,12 +1702,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "f5a7020f4dc73268",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1317,12 +1747,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "08e291469d77541e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-03",
      "coverage": "partial",
@@ -1346,12 +1788,24 @@
       "circuit"
      ]
     }
+   ],
+   "hash": "af53b3b71ffc6bd6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.h": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1366,12 +1820,24 @@
       "resistance"
      ]
     }
+   ],
+   "hash": "c4cd7b91cdfe8b10",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-28",
      "coverage": "partial",
@@ -1407,12 +1873,24 @@
       "circuit"
      ]
     }
+   ],
+   "hash": "4f1ea04d5af1838b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-03",
      "coverage": "partial",
@@ -1458,12 +1936,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "bcff3569c11f4b69",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-24",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.1.4.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u51-07",
      "coverage": "partial",
@@ -1489,12 +1979,24 @@
       "whether"
      ]
     }
+   ],
+   "hash": "f5775f2976da5768",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.1.4.RP4": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-03",
      "coverage": "partial",
@@ -1511,12 +2013,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "1ba464a4919a25e6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1556,12 +2070,24 @@
       "component"
      ]
     }
+   ],
+   "hash": "be77f0e60edb8ab2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1579,12 +2105,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "8b51f250e7cfdfe1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1602,12 +2140,24 @@
       "total"
      ]
     }
+   ],
+   "hash": "95c39fc17e36c4ec",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-05",
      "coverage": "partial",
@@ -1625,12 +2175,24 @@
       "parallel"
      ]
     }
+   ],
+   "hash": "02e11ab19d193d06",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.3.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-25",
      "coverage": "partial",
@@ -1666,12 +2228,24 @@
       "supply"
      ]
     }
+   ],
+   "hash": "2e2c623f6122fd15",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-16",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.3.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1703,12 +2277,24 @@
       "alternating"
      ]
     }
+   ],
+   "hash": "ab907a8ccc02302a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-16",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.3.2.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-24",
      "coverage": "partial",
@@ -1730,13 +2316,19 @@
       "electrical"
      ]
     }
+   ],
+   "hash": "9c8b604c1a506291",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "three-core cable isn't taught"
    ]
   },
   "4.2.3.2.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u18-09",
@@ -1761,15 +2353,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "covering",
-    "coded"
+   "hash": "57f8bbef6f301a9b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the colour code of mains wires isn't taught"
    ]
   },
   "4.2.3.2.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1782,12 +2377,19 @@
       "potential"
      ]
     }
+   ],
+   "hash": "4eb7054cebdfc0bd",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the roles of live, neutral and earth wires aren't taught"
    ]
   },
   "4.2.3.2.d": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1800,12 +2402,19 @@
       "current"
      ]
     }
+   ],
+   "hash": "8768b7f9a806d951",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the potentials of live, neutral and earth aren't taught"
    ]
   },
   "4.2.3.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1817,12 +2426,24 @@
       "circuit"
      ]
     }
+   ],
+   "hash": "1f08aad0d4a85a0d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-09",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.2.4.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-08",
      "coverage": "partial",
@@ -1852,12 +2473,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "397a7aac4e673e95",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-09",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.4.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1869,12 +2502,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "dace2860355f8f57",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-09",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.4.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-29",
      "coverage": "partial",
@@ -1887,12 +2532,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "763b8b67fbad56d2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-09",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.4.2.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u46-16",
      "coverage": "partial",
@@ -1905,12 +2562,19 @@
       "energy"
      ]
     }
+   ],
+   "hash": "a17ab434a12cf2e2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "no lesson describes how appliances transfer energy to motors or heating"
    ]
   },
   "4.2.4.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1924,12 +2588,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "99c663826783110e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-09",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.2.4.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -1964,12 +2641,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "df0c609d32e0e42b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-09",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.4.2.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-09",
      "coverage": "partial",
@@ -1983,12 +2672,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "bff7515ec0d614fa",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-09",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.4.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-09",
      "coverage": "partial",
@@ -2000,12 +2701,24 @@
       "power"
      ]
     }
+   ],
+   "hash": "491adec47addd4f7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u46-18",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.4.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-09",
      "coverage": "partial",
@@ -2018,12 +2731,24 @@
       "power"
      ]
     }
+   ],
+   "hash": "5ba041c70c473654",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u46-18",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.4.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-09",
      "coverage": "partial",
@@ -2037,12 +2762,24 @@
       "power"
      ]
     }
+   ],
+   "hash": "960caa790594f22c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-21",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.2.4.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u46-18",
      "coverage": "partial",
@@ -2079,12 +2816,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "95cbb137cf0c1eaf",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u46-18",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.2.5.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-01",
      "coverage": "partial",
@@ -2098,12 +2848,24 @@
       "electron"
      ]
     }
+   ],
+   "hash": "825f3d607448f14e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-01",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.5.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-01",
      "coverage": "partial",
@@ -2117,12 +2879,24 @@
       "charge"
      ]
     }
+   ],
+   "hash": "ff04f8c0f89ac710",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-01",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.5.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-01",
      "coverage": "partial",
@@ -2138,12 +2912,24 @@
       "electron"
      ]
     }
+   ],
+   "hash": "edbf24501e5a79ec",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-01",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.5.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-05",
      "coverage": "partial",
@@ -2170,12 +2956,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "1128e01923902735",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.2.5.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u24-25",
      "coverage": "partial",
@@ -2202,12 +3000,25 @@
       "force"
      ]
     }
+   ],
+   "hash": "a72cbc2017b61bbc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-04",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.2.5.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-02",
      "coverage": "partial",
@@ -2236,12 +3047,25 @@
       "field"
      ]
     }
+   ],
+   "hash": "6ee09d12bb0e09ec",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "partial",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.3.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u27-14",
      "coverage": "partial",
@@ -2256,12 +3080,24 @@
       "matter"
      ]
     }
+   ],
+   "hash": "f08e0b1d7ee263ed",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.1.1.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-19",
      "coverage": "partial",
@@ -2296,12 +3132,19 @@
       "diagram"
      ]
     }
+   ],
+   "hash": "5d0984a695f39dca",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "no lesson draws particle models of solids, liquids and gases"
    ]
   },
   "4.3.1.1.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u27-14",
      "coverage": "partial",
@@ -2339,13 +3182,19 @@
       "stat"
      ]
     }
+   ],
+   "hash": "91f3822d5e0cc5ed",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "density differences between states aren't explained with particle arrangements"
    ]
   },
   "4.3.1.1.RP5": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u27-14",
@@ -2373,18 +3222,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "regularly",
-    "micrometer",
-    "vernier",
-    "calliper"
+   "hash": "48996ef2bb429d62",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.3.1.2.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u08-08",
@@ -2409,16 +3263,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "evaporate",
-    "condense",
-    "sublimate"
+   "hash": "5844a22898c2da22",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "conservation of mass in changes of state isn't taught"
    ]
   },
   "4.3.1.2.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-04",
      "coverage": "partial",
@@ -2454,12 +3310,19 @@
       "physical"
      ]
     }
+   ],
+   "hash": "2dd1ebf43bc7a8d5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "physical and chemical changes aren't distinguished"
    ]
   },
   "4.3.2.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-27",
      "coverage": "partial",
@@ -2500,12 +3363,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "1965aec764ff6c6d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.2.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-27",
      "coverage": "partial",
@@ -2549,12 +3424,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "d1a6fa45af24441c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.2.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-12",
      "coverage": "partial",
@@ -2582,12 +3469,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "4bc5fc9397d03311",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-04",
      "coverage": "partial",
@@ -2603,12 +3502,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "cf865ef848fe3c2e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.3.2.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-04",
      "coverage": "partial",
@@ -2623,12 +3535,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "d2348e0b5664cb12",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.3.2.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-04",
      "coverage": "partial",
@@ -2645,12 +3569,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "2d1faa35f4ec79cc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.2.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-04",
      "coverage": "partial",
@@ -2692,12 +3628,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "8aee5589da424728",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-05",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.3.2.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-05",
      "coverage": "partial",
@@ -2715,12 +3664,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "e78d01be25ee16d5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-05",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.3.2.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-04",
      "coverage": "partial",
@@ -2756,12 +3718,24 @@
       "heat"
      ]
     }
+   ],
+   "hash": "3c287b671834cf8d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-05",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.3.3.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-01",
      "coverage": "partial",
@@ -2777,12 +3751,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "088b96faaad80c03",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.3.3.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-12",
      "coverage": "partial",
@@ -2811,12 +3797,24 @@
       "constant"
      ]
     }
+   ],
+   "hash": "dc6fce80f03db2da",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-28",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.3.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-12",
      "coverage": "partial",
@@ -2832,12 +3830,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "14c1eb26cf243824",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.3.3.2.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-03",
      "coverage": "partial",
@@ -2851,12 +3861,19 @@
       "force"
      ]
     }
+   ],
+   "hash": "776461038309e09b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "pressure as a force at right angles to the walls isn't taught at this level"
    ]
   },
   "4.3.3.2.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-12",
      "coverage": "partial",
@@ -2884,12 +3901,19 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "83ba87f2e1bd9972",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "a particle-model explanation of Boyle's law isn't taught"
    ]
   },
   "4.3.3.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-12",
      "coverage": "partial",
@@ -2915,12 +3939,24 @@
       "pressure"
      ]
     }
+   ],
+   "hash": "509f788ca3ffc2cb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.3.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-03",
      "coverage": "partial",
@@ -2959,12 +3995,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "ae12d33be9146e18",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.3.3.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-12",
      "coverage": "partial",
@@ -3007,12 +4055,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "7328303a6e6e6b41",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.3.3.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-09",
      "coverage": "partial",
@@ -3051,12 +4111,24 @@
       "work"
      ]
     }
+   ],
+   "hash": "1bb701c6d73e2e63",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3081,12 +4153,24 @@
       "structure"
      ]
     }
+   ],
+   "hash": "39257ae94d150a74",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3103,12 +4187,24 @@
       "electron"
      ]
     }
+   ],
+   "hash": "b034f1dba0906013",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3123,12 +4219,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "e867d96230dd6bbb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3156,12 +4264,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "d4ba6ba7f96a1b94",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-03",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.2.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3177,12 +4297,19 @@
       "electron"
      ]
     }
+   ],
+   "hash": "8a9ccb1341e97510",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the neutral atom (equal protons and electrons) isn't stated explicitly"
    ]
   },
   "4.4.1.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3208,12 +4335,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "489013d4ae7e8e66",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-02",
      "coverage": "partial",
@@ -3240,12 +4379,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "d1fbe4c76d89f5c6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3284,12 +4435,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "055540c136b7d70b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-01",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.2.e": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3318,12 +4481,19 @@
       "electron"
      ]
     }
+   ],
+   "hash": "62b0d02c61cd670a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "ionisation by electron loss isn't taught at this level"
    ]
   },
   "4.4.1.2.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3336,12 +4506,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "6809f3b04970b841",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-01",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u24-11",
      "coverage": "partial",
@@ -3353,12 +4535,24 @@
       "evidence"
      ]
     }
+   ],
+   "hash": "f2bea9facb3b2762",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.1.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-01",
      "coverage": "partial",
@@ -3387,12 +4581,24 @@
       "electron"
      ]
     }
+   ],
+   "hash": "237b3bb52c637b2b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-01",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.1.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u49-09",
      "coverage": "partial",
@@ -3408,12 +4614,24 @@
       "electron"
      ]
     }
+   ],
+   "hash": "cef92712acbd688b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-01",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.1.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-02",
      "coverage": "partial",
@@ -3431,13 +4649,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "41076b2334e56d28",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.3.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u21-01",
@@ -3469,15 +4698,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "niel",
-    "suggesting"
+   "hash": "97cc21126311176d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.3.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-02",
      "coverage": "partial",
@@ -3507,12 +4744,24 @@
       "model"
      ]
     }
+   ],
+   "hash": "5c0f123e1a7e94f9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u49-12",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.3.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-02",
      "coverage": "partial",
@@ -3524,12 +4773,24 @@
       "nucleu"
      ]
     }
+   ],
+   "hash": "6f3edd2268391e63",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u49-12",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.1.3.h": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u49-09",
      "coverage": "partial",
@@ -3545,12 +4806,24 @@
       "model"
      ]
     }
+   ],
+   "hash": "46a244f669d0aa91",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-01",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.2.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-08",
      "coverage": "partial",
@@ -3583,12 +4856,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "8148c5d23b5af683",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-08",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.2.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-08",
      "coverage": "partial",
@@ -3617,12 +4902,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "5ec6982bc5fc9dc5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-08",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.2.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-08",
      "coverage": "partial",
@@ -3663,13 +4960,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "3d6e8cdefe7dde50",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-08",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.2.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u23-09",
@@ -3696,15 +5004,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "count-rate",
-    "geiger-muller"
+   "hash": "1217aacdb50cc7fd",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u44-19",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.2.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-09",
      "coverage": "partial",
@@ -3722,12 +5038,25 @@
       "decay"
      ]
     }
+   ],
+   "hash": "bd8f3b7547a1114c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-09",
+     "coverage": "full",
+     "objectives": [
+      1,
+      3
+     ]
+    }
    ]
   },
   "4.4.2.1.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-09",
      "coverage": "partial",
@@ -3760,12 +5089,24 @@
       "material"
      ]
     }
+   ],
+   "hash": "99eb2c052d1e28d5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-09",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.2.1.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-09",
      "coverage": "partial",
@@ -3778,12 +5119,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "41345fffc47b9743",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-09",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-09",
      "coverage": "partial",
@@ -3817,12 +5170,24 @@
       "nuclear"
      ]
     }
+   ],
+   "hash": "34cf4e221a955d11",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-11",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.2.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-09",
      "coverage": "partial",
@@ -3838,12 +5203,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "3bc627035a5012de",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-09",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.2.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-09",
      "coverage": "partial",
@@ -3856,12 +5233,24 @@
       "decay"
      ]
     }
+   ],
+   "hash": "a263c41ad67674e2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-09",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.2.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-09",
      "coverage": "partial",
@@ -3899,12 +5288,24 @@
       "nuclear"
      ]
     }
+   ],
+   "hash": "ea91639213e9c665",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-09",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.2.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-08",
      "coverage": "partial",
@@ -3930,12 +5331,24 @@
       "decay"
      ]
     }
+   ],
+   "hash": "109ceb7a716e81ac",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-08",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.2.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-10",
      "coverage": "partial",
@@ -3968,12 +5381,24 @@
       "decay"
      ]
     }
+   ],
+   "hash": "6a3c5af1be63bc74",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-08",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.2.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-08",
      "coverage": "partial",
@@ -4001,12 +5426,24 @@
       "decay"
      ]
     }
+   ],
+   "hash": "1b0bc0615917cd53",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-08",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.2.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-10",
      "coverage": "partial",
@@ -4035,12 +5472,24 @@
       "decay"
      ]
     }
+   ],
+   "hash": "d64cc485d2fbcd1e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-08",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.2.3.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-08",
      "coverage": "partial",
@@ -4067,12 +5516,24 @@
       "ratio"
      ]
     }
+   ],
+   "hash": "aac4470934d1ea70",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u49-09",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.2.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u49-09",
      "coverage": "partial",
@@ -4099,12 +5560,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "0ea283fcc75c0e49",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u44-19",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.2.4.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u43-16",
      "coverage": "partial",
@@ -4117,13 +5590,19 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "beca9f94ee2ef4d9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "irradiation (and that it doesn't make the object radioactive) isn't taught"
    ]
   },
   "4.4.2.4.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u44-22",
@@ -4146,14 +5625,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "associated"
+   "hash": "69c1562d9025c393",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "contamination and irradiation hazards aren't compared"
    ]
   },
   "4.4.2.4.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u51-11",
      "coverage": "partial",
@@ -4165,12 +5648,24 @@
       "against"
      ]
     }
+   ],
+   "hash": "1ecd32cba7d673d6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-25",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.4.2.4.e": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u51-11",
      "coverage": "partial",
@@ -4183,12 +5678,19 @@
       "scientist"
      ]
     }
+   ],
+   "hash": "311ab0592ae70835",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "peer review of radiation studies isn't covered"
    ]
   },
   "4.4.3.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u48-07",
      "coverage": "partial",
@@ -4202,12 +5704,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "6bfa7aa96cbb517e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.3.1.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u44-19",
      "coverage": "partial",
@@ -4242,12 +5756,19 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "edadbdb840bd0ab3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "variation of background by occupation or location isn't covered"
    ]
   },
   "4.4.3.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-25",
      "coverage": "partial",
@@ -4272,12 +5793,25 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "b50ced99a2019b72",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-25",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.4.3.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-25",
      "coverage": "partial",
@@ -4310,12 +5844,24 @@
       "msv"
      ]
     }
+   ],
+   "hash": "b6aaf7366bf0bbfc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-25",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.3.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-25",
      "coverage": "partial",
@@ -4350,12 +5896,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "dbb9d153fda89c73",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-25",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.3.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-10",
      "coverage": "partial",
@@ -4393,12 +5951,24 @@
       "radioactive"
      ]
     }
+   ],
+   "hash": "5eb19d369b0c01e1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-10",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.3.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-10",
      "coverage": "partial",
@@ -4424,12 +5994,24 @@
       "radioactive"
      ]
     }
+   ],
+   "hash": "40d55a6bd98fd771",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u35-05",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.4.3.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u34-18",
      "coverage": "partial",
@@ -4455,12 +6037,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "da4e37903951bd3f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u35-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.3.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u48-21",
      "coverage": "partial",
@@ -4486,12 +6080,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "e0dd4e999f156794",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u35-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.4.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-14",
      "coverage": "partial",
@@ -4528,12 +6134,24 @@
       "nuclear"
      ]
     }
+   ],
+   "hash": "6586f265a954688a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-14",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.4.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-14",
      "coverage": "partial",
@@ -4559,12 +6177,24 @@
       "neutron"
      ]
     }
+   ],
+   "hash": "ebc1adfbe76213e7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-14",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.4.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-14",
      "coverage": "partial",
@@ -4599,12 +6229,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "a26352f0faa445f7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-14",
+     "coverage": "full",
+     "objectives": [
+      1,
+      3
+     ]
+    }
    ]
   },
   "4.4.4.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u46-08",
      "coverage": "partial",
@@ -4641,12 +6284,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "eb8b6d556fb69741",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-14",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.4.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u46-08",
      "coverage": "partial",
@@ -4688,12 +6343,24 @@
       "neutron"
      ]
     }
+   ],
+   "hash": "333d15a4d56f3aa7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-16",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.4.1.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u46-08",
      "coverage": "partial",
@@ -4744,12 +6411,24 @@
       "control"
      ]
     }
+   ],
+   "hash": "4b2637b10c844a53",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-16",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.4.1.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u46-08",
      "coverage": "partial",
@@ -4789,12 +6468,24 @@
       "nuclear"
      ]
     }
+   ],
+   "hash": "cf3bb030e97158e2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-16",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.4.4.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u23-04",
      "coverage": "partial",
@@ -4841,12 +6532,24 @@
       "light"
      ]
     }
+   ],
+   "hash": "07504f3db68cb926",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-15",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-06",
      "coverage": "partial",
@@ -4860,12 +6563,24 @@
       "quantity"
      ]
     }
+   ],
+   "hash": "24fa5b0f9150b3bb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-06",
      "coverage": "partial",
@@ -4880,12 +6595,24 @@
       "quantity"
      ]
     }
+   ],
+   "hash": "2713421e6c4bde5f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-06",
      "coverage": "partial",
@@ -4914,12 +6641,24 @@
       "quantity"
      ]
     }
+   ],
+   "hash": "18f537234980e260",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u02-07",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.2.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-13",
      "coverage": "partial",
@@ -4935,12 +6674,19 @@
       "force"
      ]
     }
+   ],
+   "hash": "bccc9cdb5e3ece3e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the contact/non-contact classification isn't taught"
    ]
   },
   "4.5.1.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-13",
      "coverage": "partial",
@@ -4970,12 +6716,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "e0728d625e2debf9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.2.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u44-13",
      "coverage": "partial",
@@ -5015,12 +6773,19 @@
       "force"
      ]
     }
+   ],
+   "hash": "d792de0701c8f820",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "non-contact forces aren't listed as a group"
    ]
   },
   "4.5.1.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-13",
      "coverage": "partial",
@@ -5056,12 +6821,24 @@
       "quantity"
      ]
     }
+   ],
+   "hash": "8efc1eca265fcf73",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-13",
      "coverage": "partial",
@@ -5102,12 +6879,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "e2928ab57da7ebcf",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.1.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-02",
      "coverage": "partial",
@@ -5151,12 +6940,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "fe6e757f59b17d49",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-02",
      "coverage": "partial",
@@ -5197,12 +6998,24 @@
       "depend"
      ]
     }
+   ],
+   "hash": "4d6fb186cf9fe044",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.1.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-03",
      "coverage": "partial",
@@ -5245,12 +7058,25 @@
       "mas"
      ]
     }
+   ],
+   "hash": "8d63839d5ddd549b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.1.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-26",
      "coverage": "partial",
@@ -5291,12 +7117,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "9eb7d01e8cfd7590",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-26",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.1.3.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-11",
      "coverage": "partial",
@@ -5335,12 +7173,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "a137f8e18ffb02f3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.3.f": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-13",
      "coverage": "partial",
@@ -5363,12 +7213,19 @@
       "measured"
      ]
     }
+   ],
+   "hash": "8ce922b6ff3e499c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the newtonmeter isn't covered"
    ]
   },
   "4.5.1.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-12",
      "coverage": "partial",
@@ -5408,12 +7265,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "081b8ea6772bde4e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.1.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-05",
      "coverage": "partial",
@@ -5447,12 +7316,24 @@
       "line"
      ]
     }
+   ],
+   "hash": "30652285fefdd590",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.1.4.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-12",
      "coverage": "partial",
@@ -5483,12 +7364,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "a66c13be4dce4833",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-12",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.4.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-12",
      "coverage": "partial",
@@ -5525,12 +7418,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "3c3adfbbc798cd0a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u02-07",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.1.4.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u51-02",
      "coverage": "partial",
@@ -5544,12 +7449,24 @@
       "forc"
      ]
     }
+   ],
+   "hash": "1d1695c09dd0cc69",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-18",
      "coverage": "partial",
@@ -5578,12 +7495,24 @@
       "object"
      ]
     }
+   ],
+   "hash": "781a982c73fe25d8",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-01",
      "coverage": "partial",
@@ -5613,12 +7542,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "d57092c7ef4f58b9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u12-03",
      "coverage": "partial",
@@ -5632,13 +7573,25 @@
       "energy"
      ]
     }
+   ],
+   "hash": "dbe51492c41304e3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-18",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.2.d": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u46-11",
@@ -5664,14 +7617,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "newton-metr"
+   "hash": "8e386fe968bbe53f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "converting between newton-metres and joules isn't covered"
    ]
   },
   "4.5.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-18",
      "coverage": "partial",
@@ -5686,12 +7643,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "03db666d9aaf9c47",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-05",
      "coverage": "partial",
@@ -5705,12 +7674,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "6566ba5e828239d9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-05",
      "coverage": "partial",
@@ -5728,12 +7709,25 @@
       "force"
      ]
     }
+   ],
+   "hash": "f00a94c7f5909a3e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-08",
      "coverage": "partial",
@@ -5765,12 +7759,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "666975ef38d498a2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-05",
      "coverage": "partial",
@@ -5787,12 +7793,25 @@
       "limit"
      ]
     }
+   ],
+   "hash": "5efa617e8ade4f17",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.3.RP6": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-05",
      "coverage": "partial",
@@ -5806,12 +7825,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "fafd85d76cfcc045",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u05-10",
      "coverage": "partial",
@@ -5849,12 +7880,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "f86c88d4b65540c5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u05-10",
      "coverage": "partial",
@@ -5889,12 +7932,25 @@
       "exampl"
      ]
     }
+   ],
+   "hash": "93af8a32d6301ea5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ]
+    }
    ]
   },
   "4.5.4.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u05-10",
      "coverage": "partial",
@@ -5907,12 +7963,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "8c1ea267c0494ab3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.4.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u05-10",
      "coverage": "partial",
@@ -5926,12 +7994,24 @@
       "moment"
      ]
     }
+   ],
+   "hash": "c35c807456d992e7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-31",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.4.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u05-10",
      "coverage": "partial",
@@ -5956,12 +8036,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "3109d3551659e1cb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u05-10",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.4.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u05-10",
      "coverage": "partial",
@@ -5986,12 +8078,24 @@
       "system"
      ]
     }
+   ],
+   "hash": "ca5e300fdbb3191f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.4.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u05-10",
      "coverage": "partial",
@@ -6004,12 +8108,24 @@
       "forc"
      ]
     }
+   ],
+   "hash": "1673968489705083",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.5.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-18",
      "coverage": "partial",
@@ -6048,12 +8164,24 @@
       "gas"
      ]
     }
+   ],
+   "hash": "4113fb47415af75c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-06",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.5.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-01",
      "coverage": "partial",
@@ -6081,12 +8209,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "1a99f09998089290",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.5.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-01",
      "coverage": "partial",
@@ -6104,12 +8244,25 @@
       "force"
      ]
     }
+   ],
+   "hash": "54060ea77357730d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-01",
+     "coverage": "full",
+     "objectives": [
+      1,
+      3
+     ]
+    }
    ]
   },
   "4.5.5.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-02",
      "coverage": "partial",
@@ -6148,12 +8301,24 @@
       "density"
      ]
     }
+   ],
+   "hash": "aff573a416193523",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.5.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-05",
      "coverage": "partial",
@@ -6190,12 +8355,24 @@
       "pressure"
      ]
     }
+   ],
+   "hash": "29bd02dde4370531",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-02",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.5.1.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-05",
      "coverage": "partial",
@@ -6210,12 +8387,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "5ecc5ee6cc1f83f5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-04",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.5.1.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-05",
      "coverage": "partial",
@@ -6228,12 +8417,24 @@
       "pressure"
      ]
     }
+   ],
+   "hash": "7b844aedc949f9e2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u08-04",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.5.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u33-01",
      "coverage": "partial",
@@ -6277,12 +8478,24 @@
       "pressure"
      ]
     }
+   ],
+   "hash": "c99d989611e7ba6d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u33-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.5.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u33-02",
      "coverage": "partial",
@@ -6323,12 +8536,24 @@
       "pressure"
      ]
     }
+   ],
+   "hash": "819a3484016673a0",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u33-02",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.5.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u33-01",
      "coverage": "partial",
@@ -6358,12 +8583,24 @@
       "surface"
      ]
     }
+   ],
+   "hash": "047c7dcf8a83753d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u33-02",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-06",
      "coverage": "partial",
@@ -6403,12 +8640,24 @@
       "motion"
      ]
     }
+   ],
+   "hash": "8f4489e8ab81b075",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-01",
      "coverage": "partial",
@@ -6437,12 +8686,24 @@
       "motion"
      ]
     }
+   ],
+   "hash": "6c88df5874375ef6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-02",
      "coverage": "partial",
@@ -6479,12 +8740,24 @@
       "along"
      ]
     }
+   ],
+   "hash": "05924727d2b61375",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-06",
      "coverage": "partial",
@@ -6523,12 +8796,24 @@
       "quantity"
      ]
     }
+   ],
+   "hash": "63ec23f8d6d20f6b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -6544,13 +8829,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "fc120026bf5718d1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.f": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u04-01",
@@ -6578,14 +8874,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "fitnes"
+   "hash": "1ee2aa1b671b8576",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "typical human speeds and the factors affecting them aren't covered"
    ]
   },
   "4.5.6.1.g": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u53-05",
      "coverage": "partial",
@@ -6608,12 +8908,19 @@
       "running"
      ]
     }
+   ],
+   "hash": "ef9761c3e77ab0ab",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "typical speeds for walking, running and cycling aren't given"
    ]
   },
   "4.5.6.1.h": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u53-05",
      "coverage": "partial",
@@ -6627,12 +8934,19 @@
       "system"
      ]
     }
+   ],
+   "hash": "983fbb660358e035",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "not taught at this level"
    ]
   },
   "4.5.6.1.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -6671,12 +8985,24 @@
       "object"
      ]
     }
+   ],
+   "hash": "f65fbf60708f2771",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u11-11",
      "coverage": "partial",
@@ -6713,12 +9039,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "50b34f89e57ddd50",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.1.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -6754,12 +9092,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "3a832cf4cec60c54",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.l": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -6774,12 +9124,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "23dd60b5104156d6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.m": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -6820,12 +9182,24 @@
       "quantity"
      ]
     }
+   ],
+   "hash": "c8dfa55e707f0874",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.n": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-01",
      "coverage": "partial",
@@ -6869,12 +9243,24 @@
       "motion"
      ]
     }
+   ],
+   "hash": "b667300cd8c99263",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.o": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -6889,12 +9275,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "5a43befb89ac85b8",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-02",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.p": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-01",
      "coverage": "partial",
@@ -6936,12 +9334,24 @@
       "motion"
      ]
     }
+   ],
+   "hash": "17ed3326f982f535",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.q": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-01",
      "coverage": "partial",
@@ -6983,12 +9393,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "39318196fbba1f2d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.r": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-01",
      "coverage": "partial",
@@ -7003,12 +9425,24 @@
       "motion"
      ]
     }
+   ],
+   "hash": "6df9e26344cae121",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.s": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-08",
      "coverage": "partial",
@@ -7021,12 +9455,24 @@
       "lin"
      ]
     }
+   ],
+   "hash": "b1c24b0f90c0104c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.t": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-04",
      "coverage": "partial",
@@ -7064,12 +9510,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "ba727a371504f8e7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-01",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.u": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -7095,12 +9553,25 @@
       "velocity"
      ]
     }
+   ],
+   "hash": "517eeba712b5b0c5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-03",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.6.1.v": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -7123,12 +9594,19 @@
       "estimate"
      ]
     }
+   ],
+   "hash": "68a17e30cbb89614",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "estimating everyday accelerations isn't practised"
    ]
   },
   "4.5.6.1.w": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-03",
      "coverage": "partial",
@@ -7171,12 +9649,24 @@
       "velocity"
      ]
     }
+   ],
+   "hash": "f275da5371d1bf74",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.x": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-01",
      "coverage": "partial",
@@ -7223,12 +9713,24 @@
       "velocity"
      ]
     }
+   ],
+   "hash": "34ed6d11554b0d09",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.y": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-04",
      "coverage": "partial",
@@ -7275,12 +9777,24 @@
       "velocity"
      ]
     }
+   ],
+   "hash": "86d96869ce3e9d60",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-04",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.1.z": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-30",
      "coverage": "partial",
@@ -7294,12 +9808,24 @@
       "velocity"
      ]
     }
+   ],
+   "hash": "6956a68b6b7298c2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.aa": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-30",
      "coverage": "partial",
@@ -7317,12 +9843,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "c075d7f8bee5138a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-30",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.1.ab": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-30",
      "coverage": "partial",
@@ -7351,12 +9889,24 @@
       "forc"
      ]
     }
+   ],
+   "hash": "cf4bf87bf18c8b07",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-30",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-03",
      "coverage": "partial",
@@ -7408,12 +9958,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "54215bcc3c246412",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-29",
      "coverage": "partial",
@@ -7445,12 +10007,24 @@
       "law"
      ]
     }
+   ],
+   "hash": "0f4f0d161392bc55",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-03",
      "coverage": "partial",
@@ -7499,12 +10073,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "b063ca125de34b9e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-16",
      "coverage": "partial",
@@ -7554,12 +10140,25 @@
       "law"
      ]
     }
+   ],
+   "hash": "84ae9248737654d6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.6.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -7590,12 +10189,24 @@
       "law"
      ]
     }
+   ],
+   "hash": "d7974841cf52da27",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.6.2.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-01",
      "coverage": "partial",
@@ -7646,12 +10257,25 @@
       "law"
      ]
     }
+   ],
+   "hash": "dca94476f213e2e6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.6.2.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -7669,12 +10293,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "d780b7a369758dcd",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.2.h": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -7689,12 +10325,24 @@
       "law"
      ]
     }
+   ],
+   "hash": "72f7859f65da9f6d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.2.i": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-30",
      "coverage": "partial",
@@ -7708,12 +10356,19 @@
       "law"
      ]
     }
+   ],
+   "hash": "fa0d3115f0e90891",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the ~ symbol for approximate values isn't taught"
    ]
   },
   "4.5.6.2.RP7": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -7761,12 +10416,24 @@
       "law"
      ]
     }
+   ],
+   "hash": "0bda7c9a9998b949",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.2.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -7798,12 +10465,25 @@
       "law"
      ]
     }
+   ],
+   "hash": "7a7c43be160675af",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      1,
+      3
+     ]
+    }
    ]
   },
   "4.5.6.2.k": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -7844,13 +10524,24 @@
       "law"
      ]
     }
+   ],
+   "hash": "19b0d34921bfad12",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-10",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.6.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u07-06",
@@ -7876,14 +10567,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "vehicle"
+   "hash": "8aae4a7390eaa672",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-03",
      "coverage": "partial",
@@ -7895,12 +10595,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "a2ff601aeaf58e4f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.3.c": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-03",
      "coverage": "partial",
@@ -7934,12 +10646,19 @@
       "distance"
      ]
     }
+   ],
+   "hash": "ece7b6e6985f5dfe",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "speed–stopping-distance graphs aren't interpreted"
    ]
   },
   "4.5.6.3.d": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-03",
      "coverage": "partial",
@@ -7963,13 +10682,19 @@
       "valu"
      ]
     }
+   ],
+   "hash": "0442438faf30595c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "reaction times aren't covered"
    ]
   },
   "4.5.6.3.e": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u22-11",
@@ -7994,16 +10719,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "tirednes",
-    "alcohol",
-    "distraction"
+   "hash": "5ccd4e11c00697a8",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "factors affecting reaction time aren't covered"
    ]
   },
   "4.5.6.3.f": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-12",
      "coverage": "partial",
@@ -8018,13 +10745,19 @@
       "method"
      ]
     }
+   ],
+   "hash": "4d35f811d9776e53",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "measuring reaction time isn't covered"
    ]
   },
   "4.5.6.3.g": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u32-10",
@@ -8048,15 +10781,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "vehicle"
+   "hash": "cc228583a8b75a2b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "road and vehicle conditions affecting braking aren't covered"
    ]
   },
   "4.5.6.3.h": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u17-12",
@@ -8080,16 +10816,18 @@
      ]
     }
    ],
-   "notInGradify": [
-    "vehicle",
-    "tyr"
+   "hash": "d1cf27b5536945bc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "not taught at this level"
    ]
   },
   "4.5.6.3.i": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u08-03",
@@ -8123,15 +10861,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "emergency",
-    "vehicle"
+   "hash": "79f102d4f17432f1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.3.j": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-06",
      "coverage": "partial",
@@ -8145,12 +10891,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "5805ae76a8a5eea9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.6.3.k": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-03",
      "coverage": "partial",
@@ -8173,12 +10931,19 @@
       "brak"
      ]
     }
+   ],
+   "hash": "328f9c4b333670c1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "brakes overheating and large decelerations aren't discussed"
    ]
   },
   "4.5.6.3.l": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-03",
      "coverage": "partial",
@@ -8191,12 +10956,24 @@
       "typical"
      ]
     }
+   ],
+   "hash": "c2925b39f97b07d5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-22",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.7.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u25-05",
      "coverage": "partial",
@@ -8233,12 +11010,24 @@
       "mas"
      ]
     }
+   ],
+   "hash": "1a19dd8a0ca867f0",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-22",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.5.7.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-02",
      "coverage": "partial",
@@ -8254,12 +11043,25 @@
       "system"
      ]
     }
+   ],
+   "hash": "74a4a85f83d6e341",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-23",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.5.7.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -8298,12 +11100,24 @@
       "object"
      ]
     }
+   ],
+   "hash": "e34dfb4068cd94f2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-22",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.7.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -8329,13 +11143,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "406269fe6c7e1360",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-22",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.5.7.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u48-15",
@@ -8360,18 +11185,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "ws1",
-    "gymnasium",
-    "helmet",
-    "cushioned",
-    "playground"
+   "hash": "2650eaf76594684b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-22",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.5.7.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u04-10",
      "coverage": "partial",
@@ -8412,12 +11242,25 @@
       "force"
      ]
     }
+   ],
+   "hash": "9ccee25b609ab0b4",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u04-22",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.6.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-02",
      "coverage": "partial",
@@ -8430,12 +11273,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "43672b5e6a72237b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-02",
      "coverage": "partial",
@@ -8449,12 +11304,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "005314a9a8e80f0f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u11-01",
      "coverage": "partial",
@@ -8483,12 +11350,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "568560c4dcc45486",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-02",
      "coverage": "partial",
@@ -8501,12 +11380,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "163328b7b71bf46d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.1.e": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-02",
      "coverage": "partial",
@@ -8548,12 +11439,19 @@
       "wav"
      ]
     }
+   ],
+   "hash": "44538ca6c6e06bdb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "evidence that the wave, not the medium, travels isn't covered"
    ]
   },
   "4.6.1.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -8583,12 +11481,24 @@
       "frequency"
      ]
     }
+   ],
+   "hash": "aba809a164925ff9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -8629,12 +11539,24 @@
       "maximum"
      ]
     }
+   ],
+   "hash": "d3bf08fd8bbae2d4",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -8663,12 +11585,24 @@
       "point"
      ]
     }
+   ],
+   "hash": "94d6c5114664b74b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -8700,12 +11634,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "e77f86eff0623d14",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -8723,12 +11669,24 @@
       "frequency"
      ]
     }
+   ],
+   "hash": "39bf9515aaf92537",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.1.2.RP8": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -8743,12 +11701,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "d8b3ae65a4a2741e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.1.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-11",
      "coverage": "partial",
@@ -8761,12 +11731,24 @@
       "boundary"
      ]
     }
+   ],
+   "hash": "39c82b7cb7acfd1f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.1.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-11",
      "coverage": "partial",
@@ -8804,12 +11786,24 @@
       "material"
      ]
     }
+   ],
+   "hash": "819ce6835a072840",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-11",
      "coverage": "partial",
@@ -8846,12 +11840,24 @@
       "wave"
      ]
     }
+   ],
+   "hash": "eb2a18b374e3266d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-24",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.1.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u41-13",
      "coverage": "partial",
@@ -8889,12 +11895,24 @@
       "material"
      ]
     }
+   ],
+   "hash": "46ac88a3e00d5e77",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u47-07",
      "coverage": "partial",
@@ -8909,12 +11927,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "9861416a78ad5039",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u47-07",
      "coverage": "partial",
@@ -8929,12 +11959,24 @@
       "frequency"
      ]
     }
+   ],
+   "hash": "cbb911f5ca0ecd9b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-20",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.4.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u47-07",
      "coverage": "partial",
@@ -8950,12 +11992,24 @@
       "frequency"
      ]
     }
+   ],
+   "hash": "f884e75d59bacf10",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-11",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.1.4.d": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u11-15",
      "coverage": "partial",
@@ -8981,12 +12035,19 @@
       "sound"
      ]
     }
+   ],
+   "hash": "5f0be3c34f99cdae",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the 20 Hz–20 kHz hearing range isn't stated"
    ]
   },
   "4.6.1.5.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u32-06",
      "coverage": "partial",
@@ -9002,12 +12063,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "3c70776df7d91d73",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.1.5.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-11",
      "coverage": "partial",
@@ -9039,12 +12112,25 @@
       "frequency"
      ]
     }
+   ],
+   "hash": "50320813936040a3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-15",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ]
+    }
    ]
   },
   "4.6.1.5.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u32-06",
      "coverage": "partial",
@@ -9096,12 +12182,25 @@
       "wav"
      ]
     }
+   ],
+   "hash": "2e424e3902dab771",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-15",
+     "coverage": "full",
+     "objectives": [
+      1,
+      3
+     ]
+    }
    ]
   },
   "4.6.1.5.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u11-17",
      "coverage": "partial",
@@ -9119,12 +12218,24 @@
       "frequency"
      ]
     }
+   ],
+   "hash": "2bc90bac1269814d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u11-17",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.1.5.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u32-01",
      "coverage": "partial",
@@ -9164,12 +12275,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "6b7a6b07688fe88a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u09-15",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.2.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-01",
      "coverage": "partial",
@@ -9196,12 +12319,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "5ee28a63b593b25d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-05",
      "coverage": "partial",
@@ -9245,12 +12380,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "cfd3c66aa77bf7b4",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-05",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-05",
      "coverage": "partial",
@@ -9268,12 +12415,24 @@
       "electromagnetic"
      ]
     }
+   ],
+   "hash": "c8522949a83532a2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-05",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-09",
      "coverage": "partial",
@@ -9299,12 +12458,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "cf5d819d636d03ed",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-09",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-05",
      "coverage": "partial",
@@ -9342,12 +12513,24 @@
       "energy"
      ]
     }
+   ],
+   "hash": "01adcd0108279524",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-07",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -9363,12 +12546,24 @@
       "property"
      ]
     }
+   ],
+   "hash": "e1844e5c44683298",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-05",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.2.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-12",
      "coverage": "partial",
@@ -9380,12 +12575,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "67f1e67b5cc1047a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-15",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-11",
      "coverage": "partial",
@@ -9398,12 +12605,24 @@
       "wave"
      ]
     }
+   ],
+   "hash": "626189f23e2e79d3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-02",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u10-01",
      "coverage": "partial",
@@ -9449,12 +12668,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "8646f1c9d365b44f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-15",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.2.RP10": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u41-14",
      "coverage": "partial",
@@ -9495,12 +12726,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "f06dc2f407b93eb2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-12",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-05",
      "coverage": "partial",
@@ -9539,12 +12782,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "8a18805d87d22737",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-06",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.2.3.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u06-01",
      "coverage": "partial",
@@ -9559,12 +12814,19 @@
       "frequency"
      ]
     }
+   ],
+   "hash": "09577f6baafc5e73",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "radio waves inducing alternating currents in receivers isn't covered"
    ]
   },
   "4.6.2.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-05",
      "coverage": "partial",
@@ -9594,12 +12856,24 @@
       "chang"
      ]
     }
+   ],
+   "hash": "851bd074afa63b70",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u21-16",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.3.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u35-11",
      "coverage": "partial",
@@ -9644,12 +12918,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "1509d3ca441a1e7d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-10",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.2.3.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u35-11",
      "coverage": "partial",
@@ -9670,12 +12956,24 @@
       "sievert"
      ]
     }
+   ],
+   "hash": "b6aaf7366bf0bbfc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-25",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.3.f": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u35-11",
      "coverage": "partial",
@@ -9709,12 +13007,19 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "a92a98e7ae2926db",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "drawing conclusions from radiation-risk data isn't practised"
    ]
   },
   "4.6.2.3.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-10",
      "coverage": "partial",
@@ -9754,12 +13059,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "f271ad99b1946d4a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-10",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.2.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-05",
      "coverage": "partial",
@@ -9808,12 +13125,24 @@
       "light"
      ]
     }
+   ],
+   "hash": "1322eefdcff26f4c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-07",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-05",
      "coverage": "partial",
@@ -9825,12 +13154,24 @@
       "wav"
      ]
     }
+   ],
+   "hash": "80bd35f5c74ad56c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-08",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.5.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u19-05",
      "coverage": "partial",
@@ -9865,12 +13206,24 @@
       "length"
      ]
     }
+   ],
+   "hash": "a52168c77f600e3c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.5.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u19-05",
      "coverage": "partial",
@@ -9911,12 +13264,24 @@
       "real"
      ]
     }
+   ],
+   "hash": "45d888b52267ab63",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-07",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.2.5.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u19-05",
      "coverage": "partial",
@@ -9929,12 +13294,24 @@
       "ray"
      ]
     }
+   ],
+   "hash": "32c2f21005d65c1f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-06",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.6.2.5.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u19-07",
      "coverage": "partial",
@@ -9949,12 +13326,24 @@
       "equation"
      ]
     }
+   ],
+   "hash": "d3021f53c3160875",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-07",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.5.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u19-05",
      "coverage": "partial",
@@ -9978,12 +13367,24 @@
       "len"
      ]
     }
+   ],
+   "hash": "f1f14963f71cf0e6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-07",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.5.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u19-06",
      "coverage": "partial",
@@ -10015,12 +13416,24 @@
       "len"
      ]
     }
+   ],
+   "hash": "fb777f57f8415604",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.6.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-09",
      "coverage": "partial",
@@ -10051,12 +13464,24 @@
       "light"
      ]
     }
+   ],
+   "hash": "5a2c2652acc95a0f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-09",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.6.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u19-02",
      "coverage": "partial",
@@ -10070,12 +13495,24 @@
       "light"
      ]
     }
+   ],
+   "hash": "2dbccbd4b3f56271",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u19-02",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.2.6.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-09",
      "coverage": "partial",
@@ -10102,12 +13539,24 @@
       "light"
      ]
     }
+   ],
+   "hash": "88ffca2cd6d2ee93",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-09",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.6.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-09",
      "coverage": "partial",
@@ -10136,12 +13585,24 @@
       "light"
      ]
     }
+   ],
+   "hash": "e7fea1775d0cfc9d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-09",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.2.6.e": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-09",
      "coverage": "partial",
@@ -10180,12 +13641,19 @@
       "light"
      ]
     }
+   ],
+   "hash": "2ae87de4cc6f83c7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "transparent and translucent aren't distinguished"
    ]
   },
   "4.6.2.6.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-09",
      "coverage": "partial",
@@ -10230,12 +13698,24 @@
       "light"
      ]
     }
+   ],
+   "hash": "802e80ed56f321e7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u18-09",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.3.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u18-08",
      "coverage": "partial",
@@ -10281,12 +13761,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "e1886fdd560a831b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.3.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-11",
      "coverage": "partial",
@@ -10317,12 +13809,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "7c7bd722bb5a44cb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-11",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.3.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-16",
      "coverage": "partial",
@@ -10365,12 +13869,25 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "4c7aa873cd543510",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-07",
+     "coverage": "full",
+     "objectives": [
+      1,
+      3
+     ]
+    }
    ]
   },
   "4.6.3.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u14-11",
      "coverage": "partial",
@@ -10412,12 +13929,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "0365671603f6f4c0",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-03",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.6.3.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u21-16",
      "coverage": "partial",
@@ -10457,12 +13986,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "6edcadc503b1cffa",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u33-07",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.3.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u33-07",
      "coverage": "partial",
@@ -10492,12 +14033,24 @@
       "radiation"
      ]
     }
+   ],
+   "hash": "fce8d9e6e70ffc1e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u33-07",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.6.3.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u33-07",
      "coverage": "partial",
@@ -10537,12 +14090,24 @@
       "temperature"
      ]
     }
+   ],
+   "hash": "4ff25cd28c3b6419",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u14-13",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-01",
      "coverage": "partial",
@@ -10559,12 +14124,24 @@
       "magnetic"
      ]
     }
+   ],
+   "hash": "7a194b2d15dc9044",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.7.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u45-15",
      "coverage": "partial",
@@ -10580,12 +14157,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "d2e4f2cb4ba800cf",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-16",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.1.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-01",
      "coverage": "partial",
@@ -10597,12 +14186,24 @@
       "like"
      ]
     }
+   ],
+   "hash": "3f03061154c7b754",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.7.1.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-01",
      "coverage": "partial",
@@ -10646,12 +14247,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "ac8daeee3c5eb8e4",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.1.2.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-01",
      "coverage": "partial",
@@ -10666,12 +14279,19 @@
       "field"
      ]
     }
+   ],
+   "hash": "99ac690e05274a77",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "not taught at this level"
    ]
   },
   "4.7.1.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-01",
      "coverage": "partial",
@@ -10710,12 +14330,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "0a09b0dcd581ddc9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-01",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.7.1.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-01",
      "coverage": "partial",
@@ -10732,12 +14364,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "6be5ad5242f549e6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-01",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.7.1.2.e": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-01",
      "coverage": "partial",
@@ -10765,12 +14409,19 @@
       "field"
      ]
     }
+   ],
+   "hash": "34552a02e3216bc9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "the compass and the Earth's field aren't covered"
    ]
   },
   "4.7.1.2.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-08",
      "coverage": "partial",
@@ -10800,12 +14451,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "065bdd452bfaa428",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.7.2.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-21",
      "coverage": "partial",
@@ -10836,12 +14499,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "6ae747a8eef0be1c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-07",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.2.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-22",
      "coverage": "partial",
@@ -10884,12 +14559,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "d0cc54a0c2bd5f0f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-22",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.2.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-21",
      "coverage": "partial",
@@ -10907,12 +14594,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "96dbf377be8a2452",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-21",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.2.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-07",
      "coverage": "partial",
@@ -10955,12 +14654,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "b31f39731800cfc9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-07",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.2.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u24-16",
      "coverage": "partial",
@@ -10994,12 +14705,24 @@
       "work"
      ]
     }
+   ],
+   "hash": "f318466ad8bd0559",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-21",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.7.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-04",
      "coverage": "partial",
@@ -11017,12 +14740,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "5e87630006135d9e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-04",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.2.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-04",
      "coverage": "partial",
@@ -11039,12 +14774,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "459edcc9b94a9e5a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-04",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.2.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-04",
      "coverage": "partial",
@@ -11058,13 +14805,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "19dc1975bde96e1e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-04",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.2.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u17-04",
@@ -11096,19 +14854,23 @@
      ]
     }
    ],
-   "notInGradify": [
-    "orce",
-    "lux",
-    "densit",
-    "amper",
-    "acceptable",
-    "metr"
+   "hash": "bb0fbe29a0195567",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-04",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.2.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-04",
      "coverage": "partial",
@@ -11153,12 +14915,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "c8aefebb5aec3ecc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-23",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.2.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-04",
      "coverage": "partial",
@@ -11200,12 +14974,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "347e57e795a8f5c2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-23",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.2.4.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-04",
      "coverage": "partial",
@@ -11242,12 +15028,19 @@
       "pressure"
      ]
     }
+   ],
+   "hash": "60fe64055ad33f29",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "loudspeakers aren't covered"
    ]
   },
   "4.7.2.4.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-04",
      "coverage": "partial",
@@ -11268,12 +15061,19 @@
       "loudspeaker"
      ]
     }
+   ],
+   "hash": "ceb611d5959ac49a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "not taught at this level"
    ]
   },
   "4.7.3.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -11317,12 +15117,24 @@
       "field"
      ]
     }
+   ],
+   "hash": "f472d6bdca33faee",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-10",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.3.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-12",
      "coverage": "partial",
@@ -11335,12 +15147,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "6a0e728e5102d428",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-12",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.3.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u15-09",
      "coverage": "partial",
@@ -11364,12 +15188,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "643a9c48e28b478a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-11",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.3.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-12",
      "coverage": "partial",
@@ -11394,12 +15230,24 @@
       "current"
      ]
     }
+   ],
+   "hash": "0371a48feab9be50",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-12",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.3.1.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u17-12",
      "coverage": "partial",
@@ -11432,12 +15280,24 @@
       "induced"
      ]
     }
+   ],
+   "hash": "5a76e110864b1a26",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-10",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.7.3.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u39-18",
      "coverage": "partial",
@@ -11459,12 +15319,24 @@
       "generator"
      ]
     }
+   ],
+   "hash": "b2a996ed53aae883",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-11",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.3.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-25",
      "coverage": "partial",
@@ -11489,12 +15361,24 @@
       "difference"
      ]
     }
+   ],
+   "hash": "f2952b181298ef87",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-11",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.3.3.a": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u11-02",
      "coverage": "partial",
@@ -11519,12 +15403,19 @@
       "current"
      ]
     }
+   ],
+   "hash": "144e1f1708d213b7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "moving-coil microphones aren't covered"
    ]
   },
   "4.7.3.3.b": {
-   "status": "proposed",
+   "status": "rejected",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u11-20",
      "coverage": "partial",
@@ -11545,12 +15436,19 @@
       "work"
      ]
     }
+   ],
+   "hash": "6e428efc5e94f665",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [],
+   "missing": [
+    "not taught at this level"
    ]
   },
   "4.7.3.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-21",
      "coverage": "partial",
@@ -11564,12 +15462,24 @@
       "core"
      ]
     }
+   ],
+   "hash": "5d35fc134c508e85",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-21",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.3.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-21",
      "coverage": "partial",
@@ -11592,12 +15502,24 @@
       "easily"
      ]
     }
+   ],
+   "hash": "a7056fb92949634d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-20",
+     "coverage": "partial",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.7.3.4.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-21",
      "coverage": "partial",
@@ -11613,12 +15535,24 @@
       "power"
      ]
     }
+   ],
+   "hash": "84d8d2cac11ade95",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-21",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.3.4.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-21",
      "coverage": "partial",
@@ -11632,12 +15566,24 @@
       "equation"
      ]
     }
+   ],
+   "hash": "4511b162f67d5d18",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u16-21",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.7.3.4.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u16-21",
      "coverage": "partial",
@@ -11654,12 +15600,24 @@
       "equation"
      ]
     }
+   ],
+   "hash": "89db591a4959db8f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u17-14",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-18",
      "coverage": "partial",
@@ -11707,12 +15665,24 @@
       "system"
      ]
     }
+   ],
+   "hash": "460695a8a061fcb2",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u30-18",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.8.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-18",
      "coverage": "partial",
@@ -11749,12 +15719,24 @@
       "system"
      ]
     }
+   ],
+   "hash": "44fa93ad00a8d4df",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u30-24",
+     "coverage": "partial",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.8.1.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-18",
      "coverage": "partial",
@@ -11796,12 +15778,24 @@
       "gas"
      ]
     }
+   ],
+   "hash": "16ae0a4799f136f1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u30-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.1.1.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-03",
      "coverage": "partial",
@@ -11831,12 +15825,24 @@
       "system"
      ]
     }
+   ],
+   "hash": "75c468ed52658f4c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u30-03",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.8.1.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-05",
      "coverage": "partial",
@@ -11848,12 +15854,24 @@
       "star"
      ]
     }
+   ],
+   "hash": "f2797dae1c850c25",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u30-02",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.8.1.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-05",
      "coverage": "partial",
@@ -11867,12 +15885,24 @@
       "star"
      ]
     }
+   ],
+   "hash": "3cc741028b81ab04",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u30-02",
+     "coverage": "full",
+     "objectives": [
+      2
+     ]
+    }
    ]
   },
   "4.8.1.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-05",
      "coverage": "partial",
@@ -11902,12 +15932,24 @@
       "star"
      ]
     }
+   ],
+   "hash": "9aafe74c03d7e9b7",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-24",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.8.1.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-13",
      "coverage": "partial",
@@ -11935,12 +15977,24 @@
       "star"
      ]
     }
+   ],
+   "hash": "caaf4573bfbd2967",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-24",
+     "coverage": "full",
+     "objectives": [
+      3
+     ]
+    }
    ]
   },
   "4.8.1.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-05",
      "coverage": "partial",
@@ -11954,12 +16008,25 @@
       "star"
      ]
     }
+   ],
+   "hash": "bb4b6de525ff365d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u23-24",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ]
+    }
    ]
   },
   "4.8.1.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-06",
      "coverage": "partial",
@@ -11975,12 +16042,24 @@
       "force"
      ]
     }
+   ],
+   "hash": "565d416278b1ec97",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u07-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.1.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u30-01",
      "coverage": "partial",
@@ -12019,12 +16098,24 @@
       "motion"
      ]
     }
+   ],
+   "hash": "c0215b919c01b2c0",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.1.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-06",
      "coverage": "partial",
@@ -12042,12 +16133,24 @@
       "speed"
      ]
     }
+   ],
+   "hash": "7453ebdb432a046b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u07-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u31-03",
      "coverage": "partial",
@@ -12060,12 +16163,24 @@
       "moving"
      ]
     }
+   ],
+   "hash": "5524c64642371f2b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u31-04",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u31-07",
      "coverage": "partial",
@@ -12082,12 +16197,24 @@
       "theory"
      ]
     }
+   ],
+   "hash": "ccea0a489fa008f1",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u31-03",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u31-07",
      "coverage": "partial",
@@ -12105,12 +16232,24 @@
       "theory"
      ]
     }
+   ],
+   "hash": "e51a092e96f236b8",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u31-07",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u31-07",
      "coverage": "partial",
@@ -12135,12 +16274,24 @@
       "galaxy"
      ]
     }
+   ],
+   "hash": "e22aef50b640d753",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u31-12",
+     "coverage": "full",
+     "objectives": [
+      1
+     ]
+    }
    ]
   },
   "4.8.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u31-07",
      "coverage": "partial",
@@ -12156,6 +16307,18 @@
       "universe",
       "theory",
       "light"
+     ]
+    }
+   ],
+   "hash": "b919fab44422c300",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-17",
+   "lessons": [
+    {
+     "id": "u31-05",
+     "coverage": "full",
+     "objectives": [
+      1
      ]
     }
    ]
