@@ -38,7 +38,7 @@ Q: What is the potential form of くる (kuru, come)? | こられる (korareru).
 M1#japanese-u07-01-q1@1: What is the potential form of のむ (nomu, drink)? | のめる | のまれる | のむれる | のみられる | U-verbs change the final u sound to e and add る, so のむ becomes のめる.
 M2#japanese-u07-01-q2@2: Which particle normally marks the object of a potential verb, as in にほんご__ はなせます (nihongo __ hanasemasu)? | が | に | で | へ | Potential verbs usually take が for their object in standard Japanese.
 MATCH1#japanese-u07-01-q3@1: Match each verb to its potential form. | たべる = たべられる ; かく = かける ; する = できる ; くる = こられる | Each group forms the potential differently.
-M3#japanese-u07-01-q4@3: What is たべれる (tabereru)? | A colloquial ra-less potential of たべる | The passive of たべる | The causative of たべる | A spelling mistake for たべる | Dropping ら from たべられる is common in casual speech but non-standard.
+M3#japanese-u07-01-q4@3: What is たべれる (tabereru)? | A colloquial ra-less potential of たべる | The standard passive form of たべる | The causative form of the verb たべる | A spelling mistake for the verb たべる | Dropping ら from たべられる is common in casual speech but non-standard.
 SA2#japanese-u07-01-q5@1,3: Explain how the potential form is made and used in Japanese. | Ru-verbs drop る and add られる, as in たべられる; u-verbs change the final u sound to e and add る, as in のめる and はなせる; する becomes できる and くる becomes こられる. Potential forms conjugate as ru-verbs, as in のめません. The object usually takes が, as in にほんごが はなせます. Casual speech often drops ら, as in たべれる, but the full form is used in writing and exams. | Ru-verbs ; U-verbs ; Irregular verbs ; が for objects ; Ra-less form
 
 ## The volitional form and to omotte imasu
@@ -79,7 +79,7 @@ Q: How do you say "I'm thinking of studying abroad"? | りゅうがくしよう�
 M1#japanese-u07-02-q1@1: What is the volitional form of たべる (taberu, eat)? | たべよう | たべろう | たべおう | たべまよう | Ru-verbs drop る and add よう, so たべる becomes たべよう.
 M2#japanese-u07-02-q2@2: How do you say "I'm thinking of buying a new phone" (kaō to omotte imasu)? | あたらしい スマホを かおうと おもって います | あたらしい スマホを かうと おもって います | あたらしい スマホを かいたいと おもって ます | あたらしい スマホを かえようと おもって います | The volitional of かう is かおう, followed by と おもって います.
 MATCH1#japanese-u07-02-q3@1: Match each verb to its volitional form. | のむ = のもう ; まつ = まとう ; する = しよう ; くる = こよう | U-verbs change u to o and add う.
-M3#japanese-u07-02-q4@3: How does ～ようと おもって います (yō to omotte imasu) differ from つもりです (tsumori desu)? | It sounds softer and less fixed, like a plan still being considered | It always refers to the past | It is used only for other people's plans | It is more formal and certain than つもり | The volitional with と おもって います suggests a plan you are still thinking about.
+M3#japanese-u07-02-q4@3: How does ～ようと おもって います (yō to omotte imasu) differ from つもりです (tsumori desu)? | It sounds softer and less fixed, like a plan still being considered | It always refers to plans that were made in the past | It is used only to talk about other people's plans | It is more formal and more certain than つもりです | The volitional with と おもって います suggests a plan you are still thinking about.
 SA2#japanese-u07-02-q5@1,3: Explain how the volitional form is made and how it is used. | Ru-verbs drop る and add よう, as in たべよう; u-verbs change the final u sound to o and add う, as in のもう and いこう; する becomes しよう and くる becomes こよう. The volitional is the casual equivalent of ましょう, used for "let's" and, with か, "shall we?". With と おもって います it means "I'm thinking of doing", as in にほんに いこうと おもって います, which sounds softer than つもりです. | Ru-verbs ; U-verbs ; Irregular ; Casual let's ; と おもって います
 
 ## Tsumori desu: plans
@@ -240,10 +240,10 @@ SRC: Makino S. and Tsutsui M., A Dictionary of Basic Japanese Grammar, The Japan
 SRC: 3A Corporation, Minna no Nihongo Shokyu II, 2nd edition, 3A Corporation | secondary | 2013
 Q: How do you say "That can't be true"? | そんな はずが ありません (sonna hazu ga arimasen).
 Q: How do nouns connect to はず? | With の, as in がくせいの はずです.
-M1#japanese-u07-06-q1@1: What does もう ついた はずです (mō tsuita hazu desu) mean? | He should have arrived by now | He intends to arrive | He wants to arrive | He has never arrived | はず expresses an expectation based on information.
+M1#japanese-u07-06-q1@1: What does もう ついた はずです (mō tsuita hazu desu) mean? | He should have arrived by now | He intends to arrive soon | He wants to arrive early | He has just arrived here | はず expresses an expectation based on information.
 M2#japanese-u07-06-q2@2: How do you say "It should be quiet" with しずか (shizuka) and はず (hazu)? | しずかな はずです | しずかの はずです | しずか はずです | しずかだ はずです | な-adjectives take な before はず, so the correct form is しずかな はずです.
 MATCH1#japanese-u07-06-q3@3: Match each form to its meaning. | くる はずです = Should come ; こない はずです = Not expected to come ; くる はずが ありません = Cannot possibly come ; くる はずでした = Was supposed to come | はず has several useful forms.
-M3#japanese-u07-06-q4@3: Why is たなかさんは くる はずです (kuru hazu desu) different from たなかさんは くる つもりです (kuru tsumori desu)? | はず is the speaker's expectation; つもり is Tanaka's own intention | They mean exactly the same | はず is about the past only | つもり expresses impossibility | はず rests on evidence, while つもり describes a person's will.
+M3#japanese-u07-06-q4@3: Why is たなかさんは くる はずです (kuru hazu desu) different from たなかさんは くる つもりです (kuru tsumori desu)? | はず is the speaker's expectation; つもり is Tanaka's own intention | They mean exactly the same and can always be swapped | はず is about the past only; つもり is about the future | つもり is the speaker's expectation; はず is Tanaka's intention | はず rests on evidence, while つもり describes a person's will.
 SA2#japanese-u07-06-q5@1,3: Explain how はずです is used to express expectation. | Plain form + はずです means something should be true or is expected, based on evidence, schedules or logic, as in もう ついた はずです. い-adjectives connect directly, な-adjectives take な and nouns take の. はずが ありません means it cannot possibly be, ない はずです means something is expected not to happen and はずでした means it was supposed to. はず differs from つもり, which expresses a person's own intention. | Pattern ; Adjectives and nouns ; はずが ない ; ない はず and はずでした ; Contrast with つもり
 
 ## The to conditional
@@ -402,10 +402,10 @@ SRC: Makino S. and Tsutsui M., A Dictionary of Basic Japanese Grammar, The Japan
 SRC: 3A Corporation, Minna no Nihongo Shokyu II, 2nd edition, 3A Corporation | secondary | 2013
 Q: What does すしなら (sushi nara) mean? | If it's sushi, as for sushi.
 Q: How do you say "If you're going to Japan, you should learn some Japanese"? | にほんに いくなら、にほんごを すこし べんきょうした ほうが いいです.
-M1#japanese-u07-10-q1@1: What is the best response using なら to "I want to buy a camera" (kamera nara)? | カメラなら、あの みせが やすいですよ | カメラが ほしいです | カメラを かいましたか | カメラは たかいです | Noun + なら picks up the topic the other person raised.
+M1#japanese-u07-10-q1@1: What is the best response using なら to "I want to buy a camera" (kamera nara)? | カメラなら、あの みせが やすいですよ | カメラが ほしいなら、かいました | カメラを かったら、みせました | カメラは たかいですから、かいません | Noun + なら picks up the topic the other person raised.
 M2#japanese-u07-10-q2@2: Which sentence gives advice before a trip with なら (iku nara)? | ほっかいどうに いくなら、コートを もって いって ください | ほっかいどうに いったら、コートを かいました | ほっかいどうに いくと、コートを もって ください | ほっかいどうに いけば、コートでした | なら takes the trip as given and advises preparation beforehand.
 TF1#japanese-u07-10-q3@3: In きょうとに いくなら、ガイドブックを かった ほうが いいです (Kyōto ni iku nara), the guidebook should be bought after arriving in Kyoto. | false | With なら, the advice can apply before the condition happens, so buy it before going.
-M3#japanese-u07-10-q4@3: What is the main difference between なら (nara) and たら (tara)? | なら takes a situation as given; たら usually means the condition happens first | なら is only for the past | たら cannot be used with verbs | They are identical in every case | Timing and the source of the condition distinguish them.
+M3#japanese-u07-10-q4@3: What is the main difference between なら (nara) and たら (tara)? | なら takes a situation as given; たら usually means the condition happens first | なら is used only for past events; たら is used only for future events | たら cannot be used with verbs; it follows nouns and adjectives only | They are identical in meaning and can be swapped in every sentence | Timing and the source of the condition distinguish them.
 SA2#japanese-u07-10-q5@1,3: Explain how なら is used and how it differs from たら. | Noun + なら picks up a topic the listener has mentioned, as in すしなら、あの みせが おいしいですよ. Plain form + なら gives advice based on the listener's situation, as in きょうとに いくなら、きんかくじを みた ほうが いいですよ, with な-adjectives and nouns connecting directly. The advice can apply before the condition happens. たら usually means the condition happens first, so きょうとに いったら means once you are there. | Noun + なら ; Plain + なら ; Advice ; Timing ; Contrast with たら
 
 ## Choosing a conditional
@@ -568,7 +568,7 @@ Q: Which particle marks the doer in a passive sentence? | に (ni).
 M1#japanese-u07-14-q1@1: What is the passive form of かく (kaku, write)? | かかれる | かける | かかせる | かかられる | U-verbs change the final u to a and add れる, so かく becomes かかれる.
 M2#japanese-u07-14-q2@2: What does いぬに かまれました (inu ni kamaremashita) mean? | I was bitten by a dog | I bit a dog | The dog can bite | I made the dog bite | The passive with に shows the speaker was affected by the dog's action.
 MATCH1#japanese-u07-14-q3@1: Match each verb to its passive. | たべる = たべられる ; いう = いわれる ; する = される ; くる = こられる | Each group forms the passive differently.
-M3#japanese-u07-14-q4@3: How is the creator marked in この え は ピカソ__ かかれました (kono e wa Pikaso __ kakaremashita)? | によって | が | を | で | Creators and inventors are usually marked with によって in passives.
+M3#japanese-u07-14-q4@3: How is the creator marked in この え は ピカソ__ かかれました (kono e wa Pikaso __ kakaremashita)? | によって | にとって | について | に対して | Creators and inventors are usually marked with によって in passives.
 SA2#japanese-u07-14-q5@1,3: Explain how the Japanese passive is formed and used. | Ru-verbs drop る and add られる, which looks like the potential; u-verbs change the final u to a and add れる, as in よまれる and いわれる; する becomes される and くる becomes こられる. Passives conjugate as ru-verbs. The affected person is the subject and the doer takes に, as in せんせいに ほめられました. Impersonal passives are common in news, and によって marks creators, as in ピカソに よって かかれました. | Formation ; Irregular forms ; Agent に ; Impersonal passive ; によって
 
 ## The suffering passive
@@ -609,7 +609,7 @@ Q: How do you say "I had my wallet stolen"? | さいふを ぬすまれました
 M1#japanese-u07-15-q1@1: What does the suffering passive usually express? | That the subject was negatively affected | That the subject is able to do something | That the subject made someone do something | That the subject intends to do something | It shows misfortune or annoyance caused by an event or person.
 M2#japanese-u07-15-q2@2: How do you say "Someone stepped on my foot" with the suffering passive (ashi o fumaremashita)? | だれかに あしを ふまれました | だれかが あしを ふまれました | だれかに あしに ふみました | だれかを あしで ふまれました | The body part takes を and the doer takes に.
 TF1#japanese-u07-15-q3@2: The suffering passive can be formed with intransitive verbs such as ふる (furu, fall). | true | Unlike English, Japanese can make indirect passives from intransitive verbs, as in あめに ふられました.
-M3#japanese-u07-15-q4@3: What does ともだちに かえられました (tomodachi ni kaeraremashita) suggest? | My friend went home, and I was troubled by it | My friend was sent home by me | I went home with my friend | My friend could go home | The suffering passive shows the speaker was adversely affected by the friend leaving.
+M3#japanese-u07-15-q4@3: What does ともだちに かえられました (tomodachi ni kaeraremashita) suggest? | My friend went home, and I was troubled by it | My friend was sent home by me against their will | I went home together with my friend afterwards | My friend was able to go home without any trouble | The suffering passive shows the speaker was adversely affected by the friend leaving.
 SA2#japanese-u07-15-q5@1,3: Explain the suffering passive in Japanese with examples. | The suffering passive shows the subject was indirectly, and usually negatively, affected by an event or another person's action. It can be formed from intransitive verbs, as in あめに ふられました and こどもに なかれました. When a possession or body part is affected, it takes を, as in あしを ふまれました and さいふを ぬすまれました, with the doer marked by に. It expresses annoyance without direct blame and is not used for good events. | Meaning ; Intransitive verbs ; Possessions with を ; Doer に ; Negative nuance
 
 ## The causative form
@@ -688,7 +688,7 @@ SRC: Makino S. and Tsutsui M., A Dictionary of Basic Japanese Grammar, The Japan
 SRC: Banno E., Ikeda Y., Ohno Y., Shinagawa C. and Tokashiki K., Genki II: An Integrated Course in Elementary Japanese, 3rd edition, The Japan Times | secondary | 2020
 Q: What is the causative-passive of のむ (nomu, drink)? | のまされる (nomasareru), short for のませられる.
 Q: Which particle marks the person who forces the action? | に (ni).
-M1#japanese-u07-17-q1@1: What is the causative-passive of たべる (taberu, eat)? | たべさせられる | たべられる | たべさせる | たべされる | Ru-verbs drop る and add させられる, so たべる becomes たべさせられる (be made to eat).
+M1#japanese-u07-17-q1@1: What is the causative-passive of たべる (taberu, eat)? | たべさせられる | たべられさせる | たべさせている | たべさされる | Ru-verbs drop る and add させられる, so たべる becomes たべさせられる (be made to eat).
 M2#japanese-u07-17-q2@2: What is the causative-passive of はなす (hanasu, speak)? | はなさせられる | はなさされる | はなされる | はなせられる | す-verbs cannot use the short form, so はなす becomes はなさせられる.
 MATCH1#japanese-u07-17-q3@2: Match each verb to its causative-passive. | いく = いかされる ; まつ = またされる ; する = させられる ; くる = こさせられる | Short forms are used for most u-verbs.
 M3#japanese-u07-17-q4@3: What does カラオケで うたわされました (karaoke de utawasaremashita) mean? | I was made to sing at karaoke | I sang happily at karaoke | I let someone sing at karaoke | I can sing at karaoke | The causative-passive shows the speaker was made to sing, probably unwillingly.

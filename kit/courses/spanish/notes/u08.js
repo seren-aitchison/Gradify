@@ -40,7 +40,7 @@ SRC: Butt J. and Benjamin C., A New Reference Grammar of Modern Spanish, 6th edi
 SRC: Kattán-Ibarra J. and Pountain C. J., Modern Spanish Grammar: A Practical Guide, 3rd edition, Routledge | secondary | 2018
 Q: Which word expresses a deadline, por or para? | Para, as in los deberes son para el lunes.
 Q: How do you say "three times a week"? | Tres veces por semana.
-M1#spanish-u08-01-q1@1: Which completes "Este pastel es ___ ti"? | para | por | de | en | The cake is intended for you, a recipient, so para is required.
+M1#spanish-u08-01-q1@1: Which completes "Este pastel es ___ ti"? | para | por | desde | hacia | The cake is intended for you, a recipient, so para is required.
 M2#spanish-u08-01-q2@2: Complete: "Te cambio mi bocadillo ___ tu manzana." | por | para | a | con | An exchange of one thing for another is expressed with por.
 MATCH2#spanish-u08-01-q3@2: Match each sentence to the use of por or para. | Paseo por el centro = route ; Estudio para ser médico = purpose ; No salí por la lluvia = cause ; Para mí, es aburrido = opinion | Each use matches a different function of por or para.
 M3#spanish-u08-01-q4@3: Which sentence uses por and para correctly? | Salí para Londres y pasé por Oxford | Salí por Londres y pasé para Oxford | Salí para Londres y pasé para Oxford | Salí por Londres y pasé por Oxford para | Para marks the destination London, and por marks the route through Oxford.
@@ -130,7 +130,7 @@ SRC: Butt J. and Benjamin C., A New Reference Grammar of Modern Spanish, 6th edi
 SRC: Kattán-Ibarra J. and Pountain C. J., Modern Spanish Grammar: A Practical Guide, 3rd edition, Routledge | secondary | 2018
 Q: How do you say "I am thinking about you"? | Pienso en ti.
 Q: What does "volver a llamar" mean? | To call again.
-M1#spanish-u08-03-q1@1: Which preposition follows "soñar" (to dream of)? | con | de | en | a | Spanish says soñar con, as in sueño con ser actor (I dream of being an actor).
+M1#spanish-u08-03-q1@1: Which preposition follows "soñar" (to dream of)? | con | sobre | de | en | Spanish says soñar con, as in sueño con ser actor (I dream of being an actor).
 M2#spanish-u08-03-q2@2: Complete: "Mi padre dejó ___ fumar el año pasado." | de | a | en | con | Dejar de + infinitive means to stop doing something.
 MATCH2#spanish-u08-03-q3@2: Match each Spanish verb to its English meaning. | Buscar = to look for ; Esperar = to wait for ; Escuchar = to listen to ; Pagar = to pay for | These Spanish verbs include the English preposition, so none is added.
 M3#spanish-u08-03-q4@3: How do you say "My sister married a Mexican"? | Mi hermana se casó con un mexicano | Mi hermana se casó a un mexicano | Mi hermana casó de un mexicano | Mi hermana se casó para un mexicano | Casarse takes con, so the correct form is se casó con un mexicano.
@@ -356,7 +356,7 @@ SRC: Kattán-Ibarra J. and Pountain C. J., Modern Spanish Grammar: A Practical G
 Q: Which verb of becoming describes going red with embarrassment? | Ponerse, as in se puso rojo.
 Q: How do you say "she became a doctor" (by study)? | Se hizo médica.
 M1#spanish-u08-08-q1@1: Which verb is used for a sudden, temporary change of mood? | Ponerse | Hacerse | Convertirse | Llegar a ser | Ponerse + adjective is used for sudden temporary changes such as me puse triste.
-M2#spanish-u08-08-q2@2: Complete: "El agua se ___ en hielo." | convirtió | puso | hizo | volvió | A transformation into a noun such as hielo uses convertirse en.
+M2#spanish-u08-08-q2@2: Complete: "El agua se ___ en hielo." | convirtió | resultó | pareció | volvió | A transformation into a noun such as hielo uses convertirse en.
 MATCH2#spanish-u08-08-q3@2: Match each verb to the change it describes. | Ponerse = temporary state ; Volverse = change of character ; Hacerse = change by effort ; Quedarse = result of an event | Each verb of becoming highlights a different kind of change.
 M3#spanish-u08-08-q4@3: How would you say "After winning the lottery, he became very greedy"? | Después de ganar la lotería, se volvió muy avaricioso | Después de ganar la lotería, se puso muy avaricioso por siempre | Después de ganar la lotería, se convirtió muy avaricioso | Después de ganar la lotería, llegó muy avaricioso | A lasting change of character is expressed with volverse.
 SA2#spanish-u08-08-q5@2,3: Explain why Spanish has several verbs for "to become", with examples. | Spanish distinguishes kinds of change. Ponerse expresses sudden temporary changes, such as me puse nervioso, while volverse expresses lasting changes of character, as in se volvió arrogante. Hacerse is used for change through effort or choice, such as se hizo rico, and llegar a ser for gradual achievement. Convertirse en is used with a noun for transformation, and quedarse for a result, as in se quedó ciego. | Ponerse ; Volverse ; Hacerse and llegar a ser ; Convertirse and quedarse
@@ -443,7 +443,7 @@ SRC: Real Academia Española, Nueva gramática de la lengua española, Espasa, c
 SRC: Butt J. and Benjamin C., A New Reference Grammar of Modern Spanish, 6th edition, Routledge | secondary | 2019
 Q: What is the diminutive of "café"? | Cafecito.
 Q: What does "golazo" mean? | A brilliant goal.
-M1#spanish-u08-10-q1@1: What does "perrito" usually mean? | Little dog or doggy | Big dog | Bad dog | Dog food | The diminutive -ito makes perro smaller or more affectionate.
+M1#spanish-u08-10-q1@1: What does "perrito" usually mean? | Little dog or doggy | Big or huge dog | Naughty puppy | Hot dog sausage | The diminutive -ito makes perro smaller or more affectionate.
 M2#spanish-u08-10-q2@2: Which is the correct diminutive of "chico"? | Chiquito | Chicito | Chicoito | Chiquecito | The c becomes qu before i to keep the hard sound, giving chiquito.
 MATCH2#spanish-u08-10-q3@2: Match each word to its meaning. | Puñetazo = punch ; Casona = large house ; Bolsillo = pocket ; Abuelita = granny | Suffixes can show size, a blow, affection or a fixed meaning.
 M3#spanish-u08-10-q4@3: A waiter says "Un momentito, por favor". What is the tone? | Polite and friendly | Rude and impatient | Formal and angry | Uncertain and confused | The diminutive softens the request, making it polite and friendly.
@@ -532,7 +532,7 @@ SRC: Pearson Edexcel, GCSE (9–1) Spanish (1SP0) specification, writing assessm
 Q: How do you end a formal letter in Spanish? | Atentamente, or Le saluda atentamente.
 Q: What does "le agradecería que me enviara" mean? | I would be grateful if you would send me.
 M1#spanish-u08-12-q1@1: Which opening suits a letter to a hotel manager? | Estimado señor: | Querido amigo: | ¡Hola, tío! | ¿Qué tal, guapo? | A formal letter to someone you do not know opens with Estimado señor followed by a colon.
-M2#spanish-u08-12-q2@2: Which is the most formal way to ask for information? | Quisiera recibir información sobre el curso | Quiero info del curso ya | Mándame la info del curso, ¿vale? | Oye, ¿tienes info del curso? | Quisiera and precise vocabulary make the request polite and formal.
+M2#spanish-u08-12-q2@2: Which is the most formal way to ask for information? | Quisiera recibir información sobre el curso | Quiero la info del curso ya, por favor | Mándame la info del curso, ¿vale? | Oye, ¿tienes info del curso para mí? | Quisiera and precise vocabulary make the request polite and formal.
 MATCH2#spanish-u08-12-q3@2: Match each informal expression to a formal equivalent. | Pedir = Solicitar ; Un abrazo = Atentamente ; ¿Me ayudas? = ¿Podría ayudarme? ; Hola = Estimado señor | Formal register replaces casual words with polite set phrases.
 M3#spanish-u08-12-q4@3: In a formal email to a company, which sentence keeps the right register? | Le adjunto mi currículum y quedo a la espera de su respuesta | Te mando mi currículum, escríbeme pronto, besos | Le adjunto mi currículum, xq quiero el trabajo | Os adjunto mi currículum, vale, un abrazo | The sentence uses usted forms and set formal phrases with no informal words.
 SA2#spanish-u08-12-q5@2,3: Explain the main differences between formal and informal register in Spanish. | Informal register is used with friends and family and features tú or vosotros, short sentences, colloquial words such as vale and friendly closings like un abrazo. Formal register is used with strangers and organisations and features usted, precise vocabulary such as solicitar and adjuntar, and polite structures such as quisiera and le agradecería que + imperfect subjunctive. Formal letters use fixed openings and closings such as Estimada señora and Atentamente. Text abbreviations are unsuitable in exams. | Informal features ; Formal features ; Fixed formulas ; Exam advice

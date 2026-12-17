@@ -42,7 +42,10 @@ for (const course of readdirSync(join(ROOT, "kit/courses"))) {
         const words = (t) => new Set(String(t).replace(/<[^>]*>/g, "").toLowerCase().match(/[a-z0-9]+/g) || []);
         const A = words(p.right), B = words(Q.options.find((o) => o.correct).text);
         let n = 0; for (const w of A) if (B.has(w)) n++;
-        if (n / Math.max(1, Math.min(A.size, B.size)) < 0.4) { problems.push(`${id}: new right answer does not match the old one; check the id`); blocks.delete(id); return; }
+        // Keys with no Latin words (Japanese, symbols) have to match exactly, ignoring spaces.
+        const bare = (t) => String(t).replace(/<[^>]*>/g, "").replace(/\s+/g, "");
+        const same = !A.size || !B.size ? bare(p.right) === bare(Q.options.find((o) => o.correct).text) : n / Math.min(A.size, B.size) >= 0.4;
+        if (!same) { problems.push(`${id}: new right answer does not match the old one; check the id`); blocks.delete(id); return; }
       }
       const keep = (old, text) => { const k = old.indexOf(" :: "); return k < 0 ? text : `${text}${old.slice(k)}`; };
       if (p.right) parts[1] = keep(parts[1], p.right);

@@ -306,7 +306,7 @@ SRC: AQA, GCSE Spanish (8698) specification, grammar requirements | standard | 2
 SRC: Butt J. and Benjamin C., A New Reference Grammar of Modern Spanish, 6th edition, Routledge | secondary | 2019
 Q: How do you say "when I am older"? | Cuando sea mayor.
 Q: Which time conjunction always takes the subjunctive? | Antes de que.
-M1#spanish-u07-07-q1@1: What does "en cuanto" mean? | As soon as | Until | While | Before | En cuanto, like tan pronto como, means as soon as and takes the subjunctive for the future.
+M1#spanish-u07-07-q1@1: What does "en cuanto" mean? | As soon as | Until then | Meanwhile | As long as | En cuanto, like tan pronto como, means as soon as and takes the subjunctive for the future.
 M2#spanish-u07-07-q2@2: Complete: "Cuando ___ dieciocho años, aprenderé a conducir." | tenga | tengo | tendré | tuve | The event is in the future, so cuando takes the present subjunctive tenga.
 SEQ2#spanish-u07-07-q3@1,2: Put the words in order to make "I will call you as soon as I get home". | Te llamaré ; en cuanto ; llegue ; a casa | The main future clause comes first, then en cuanto with the subjunctive llegue.
 M3#spanish-u07-07-q4@3: Which sentence correctly uses the indicative after cuando? | Cuando era niño, jugaba en el parque | Cuando sea niño, jugaba en el parque | Cuando seré niño, juego en el parque | Cuando sea niño, jugué en el parque | The sentence describes the past, so cuando takes the indicative era, not the subjunctive.

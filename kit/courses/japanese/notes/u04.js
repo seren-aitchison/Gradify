@@ -74,7 +74,7 @@ Q: What class of adjective is ゆうめい (yūmei, famous)? | A な-adjective.
 M1#japanese-u04-02-q1@1: What is the negative of べんりです (benri desu, convenient)? | べんりじゃないです | べんりくないです | べんりないです | べんりくありません | べんり is a な-adjective, so です becomes じゃないです.
 M2#japanese-u04-02-q2@2: How do you say "This room is not clean" with きれい (kirei)? | この へやは きれいじゃないです | この へやは きれくないです | この へやは きれいくないです | この へやは きれいないです | きれい is a な-adjective, so it takes じゃないです.
 MATCH1#japanese-u04-02-q3@1: Match each な-adjective to its meaning. | しずか = Quiet ; にぎやか = Lively ; ゆうめい = Famous ; ひま = Free, not busy | These are common な-adjectives.
-M3#japanese-u04-02-q4@3: Why do な-adjectives form the negative like nouns? | Only the following です changes, not the adjective itself | They always end in な in sentences | They are actually verbs | Their final い changes to くない | Like nouns, な-adjectives use じゃないです after an unchanging stem.
+M3#japanese-u04-02-q4@3: Why do な-adjectives form the negative like nouns? | Only the following です changes, not the adjective itself | They always end in な when used at the end of a sentence | They are really a kind of verb, so they conjugate like one | Their final い changes to くない, just like い-adjectives | Like nouns, な-adjectives use じゃないです after an unchanging stem.
 SA2#japanese-u04-02-q5@1,3: Explain how な-adjectives are used in the present and how they differ from い-adjectives. | な-adjectives such as しずか, にぎやか, げんき, べんり and きれい take です in the affirmative, as in この まちは しずかです. In the negative they take じゃないです or the more formal ではありません, like nouns. Unlike い-adjectives, they do not change their own ending; only です changes. So きれい, though it ends in い, becomes きれいじゃないです, not きれくないです. | Examples ; Affirmative ; Negative forms ; Noun-like pattern ; Contrast with い-adjectives
 
 ## Past tense of adjectives
@@ -195,7 +195,7 @@ Q: How might you reply modestly to praise of your Japanese? | いいえ、まだ
 M1#japanese-u04-05-q1@1: Which particle follows the thing you like in すし__ すきです (sushi __ suki desu)? | が | を | に | で | すき is a な-adjective that takes が for the thing that is liked.
 M2#japanese-u04-05-q2@2: How do you say "my favourite food" using すき (suki)? | すきな たべもの | すきの たべもの | すき たべもの | すきい たべもの | すき is a な-adjective, so it takes な before a noun.
 MATCH1#japanese-u04-05-q3@1: Match each word to its meaning. | すき = Liked ; きらい = Disliked ; じょうず = Good at ; へた = Bad at | These words express likes and skills.
-M3#japanese-u04-05-q4@3: Why is とくい (tokui) better than じょうず (jōzu) for your own skills? | じょうず about yourself sounds boastful, while とくい is modest | とくい is only used about other people | じょうず cannot be used with が | とくい means bad at | Japanese politeness avoids praising yourself directly.
+M3#japanese-u04-05-q4@3: Why is とくい (tokui) better than じょうず (jōzu) for your own skills? | じょうず about yourself sounds boastful, while とくい is modest | とくい is only ever used to talk about other people's skills | じょうず cannot be used with the particle が in any sentence | とくい means "bad at", so it is the more modest choice | Japanese politeness avoids praising yourself directly.
 SA2#japanese-u04-05-q5@1,3: Explain how to talk about likes, dislikes and skills in Japanese. | Use noun が すきです for likes and きらいです for dislikes, with だいすき for strong liking and あまり すきじゃないです as a softer dislike. Use noun が じょうずです or へたです for others' skills. For yourself, use とくい and にがて to avoid sounding boastful, and answer praise modestly with まだまだです. All four are な-adjectives, so they take な before nouns, as in すきな たべもの. | すき and きらい ; じょうず and へた ; とくい and にがて ; Modesty ; な before nouns
 
 ## Native numbers and the tsu counter
@@ -517,7 +517,7 @@ SRC: 3A Corporation, Minna no Nihongo Shokyu I, 2nd edition, 3A Corporation | se
 SRC: Banno E., Ikeda Y., Ohno Y., Shinagawa C. and Tokashiki K., Genki I: An Integrated Course in Elementary Japanese, 3rd edition, The Japan Times | secondary | 2020
 Q: How do you say "between the bank and the station"? | ぎんこうと えきの あいだ (ginkō to eki no aida).
 Q: What does ひだり mean? | Left.
-M1#japanese-u04-13-q1@1: Which word means "behind"? | うしろ (ushiro) | まえ (mae) | よこ (yoko) | そと (soto) | うしろ (ushiro) means behind, while まえ (mae) means in front.
+M1#japanese-u04-13-q1@1: Which word means "behind"? | うしろ (ushiro) | まえ (mae) | となり (tonari) | そと (soto) | うしろ (ushiro) means behind, while まえ (mae) means in front.
 M2#japanese-u04-13-q2@2: How do you say "next to the post office" with となり (tonari)? | ゆうびんきょくの となりに | ゆうびんきょく となりに | ゆうびんきょくが となりに | となりの ゆうびんきょくで | The reference noun takes の before the position word, then に.
 MATCH1#japanese-u04-13-q3@1: Match each word to its meaning. | みぎ = Right ; ひだり = Left ; そと = Outside ; ちかく = Near | Position words describe location.
 M3#japanese-u04-13-q4@3: Which phrase means "please go straight"? | まっすぐ いって ください | みぎに まがって ください | ひだりに います | うしろに あります | まっすぐ (massugu) means straight ahead, so まっすぐ いって ください means please go straight.
@@ -559,6 +559,6 @@ Q: How do you add a reason in Japanese? | Add から after the reason, as in し
 M1#japanese-u04-14-q1@1: Which sentence means "My room is small but bright"? | わたしの へやは ちいさいですが、あかるいです | わたしの へやは ちいさくて あかるくないです | わたしの へやは ちいさいより あかるいです | わたしの へやは あかるいですが、ちいさくないです | が joins the contrasting features small and bright.
 M2#japanese-u04-14-q2@2: How do you list "a park, a library and so on" using や (ya) and など (nado)? | こうえんや としょかんなど | こうえんと としょかんと | こうえんの としょかんなど | こうえんが としょかんや | や～など lists examples rather than every item.
 MATCH1#japanese-u04-14-q3@3: Match each connector to its use. | そして = And then ; でも = But ; から = Because ; や～など = And so on | Connectors build longer descriptions.
-M3#japanese-u04-14-q4@3: Why add reasons with から in a GCSE description? | Reasons develop opinions and make the description richer | から is needed in every sentence | から replaces the verb | Reasons are not allowed in descriptions | Giving reasons shows more complex language and fuller opinions.
+M3#japanese-u04-14-q4@3: Why add reasons with から in a GCSE description? | Reasons develop opinions and make the description richer | から has to be used in every sentence of a description | から replaces the verb, which makes sentences shorter | Reasons are not allowed in descriptions at GCSE level | Giving reasons shows more complex language and fuller opinions.
 SA2#japanese-u04-14-q5@1,3: Describe a town in Japanese, explaining the grammar you would use. | A description uses あります for places and things, with position words such as えきの ちかくに. Adjectives describe features, joined with くて or で and contrasted with が, as in しずかで きれいですが、すこし ふべんです. や～など lists examples such as スーパーや としょかんなど. Opinions are given with adjectives and reasons with から, and sentences are linked with そして, でも and それから. | あります and position ; Adjectives ; や～など ; Opinions and reasons ; Connectors
 `;

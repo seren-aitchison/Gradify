@@ -123,7 +123,7 @@ Q: Which verb is used for playing the guitar? | ひく (hiku).
 M1#japanese-u06-03-q1@1: Which verb goes with しゃしん (shashin, photos)? | とる (toru) | ひく (hiku) | かく (kaku) | ふく (fuku) | Photos are taken with the verb とる, so taking photos is しゃしんを とる.
 M2#japanese-u06-03-q2@2: How do you say "I'm in the tennis club" (tenisubu ni haitte imasu)? | テニスぶに はいって います | テニスぶを はいって います | テニスぶで はいります | テニスぶが います | Being a member of a club uses ～ぶに はいって います, literally "have entered the club".
 MATCH1#japanese-u06-03-q3@1: Match each activity to its verb. | サッカー = する ; ピアノ = ひく ; え = かく ; フルート = ふく | Different activities use different verbs.
-M3#japanese-u06-03-q4@3: Which answer develops a hobby description best for GCSE? | しゅうまつに ともだちと テニスを します。とても たのしいです | テニスです | テニス、すき | テニスを します | Adding when, who with and an opinion gives a fuller answer.
+M3#japanese-u06-03-q4@3: Which answer develops a hobby description best for GCSE? | しゅうまつに ともだちと テニスを します。とても たのしいです | テニスが すきです。テニスを します。テニスは テニスです | まいにち テニスを します。まいにち テニスを します | しゅうまつに テニスを します。テニスです。テニスです | Adding when, who with and an opinion gives a fuller answer.
 SA2#japanese-u06-03-q5@1,3: Describe hobbies and free time in Japanese, explaining the vocabulary and grammar you use. | Most sports and games use する, as in サッカーを する; keyboard and string instruments use ひく and wind instruments ふく; drawing uses えを かく and photography しゃしんを とる. しゅみは ～ことです states hobbies, and ひまな とき, frequency adverbs and たり add detail. Club membership uses ～ぶに はいって います. Strong answers add when, who with and opinions such as たのしいです. | Verbs for activities ; しゅみ pattern ; Frequency and たり ; Clubs ; Opinions
 
 ## Health, the body and illness
@@ -247,7 +247,7 @@ Q: How do you say "I want to become a nurse"? | かんごしに なりたいで�
 M1#japanese-u06-06-q1@1: What does アルバイト (arubaito) mean? | A part-time job | A full-time career | A school club | A university course | アルバイト comes from German and means part-time work.
 M2#japanese-u06-06-q2@2: How do you say "I intend to go to university" (daigaku ni iku tsumori desu)? | だいがくに いく つもりです | だいがくに いきます つもりです | だいがくに いった つもりです | だいがくを いく つもりです | つもり follows the dictionary form of the verb.
 MATCH1#japanese-u06-06-q3@2: Match each job to its meaning. | いしゃ = Doctor ; かんごし = Nurse ; べんごし = Lawyer ; かいしゃいん = Company employee | Job words are useful for future plans.
-M3#japanese-u06-06-q4@3: Which sentence expresses a vague hope rather than a firm plan (ryūgaku shitai to omotte imasu)? | りゅうがくしたいと おもって います | りゅうがくする つもりです | りゅうがくする よていです | りゅうがくしました | ～たいと おもって います sounds like a hope still being considered.
+M3#japanese-u06-06-q4@3: Which sentence expresses a vague hope rather than a firm plan (ryūgaku shitai to omotte imasu)? | りゅうがくしたいと おもって います | りゅうがくする つもりです | りゅうがくする よていです | りゅうがくする ことに しました | ～たいと おもって います sounds like a hope still being considered.
 SA2#japanese-u06-06-q5@1,3: Explain how to talk about part-time work and future plans in Japanese. | Part-time work uses アルバイトを して います, with じきゅう for hourly pay and frequency such as しゅうに さんかい. Jobs include いしゃ, かんごし, きょうし and べんごし. Intentions use the dictionary form plus つもりです, fixed plans use よていです and ambitions use noun plus に なりたいです, introduced with しょうらい. Vague hopes use ～たいと おもって います, and reasons with から develop answers. | アルバイト ; Jobs ; つもり ; よてい and なりたい ; Hopes and reasons
 
 ## Technology and social media
@@ -288,7 +288,7 @@ Q: How do you say "use a phone too much"? | スマホを つかいすぎる (sum
 M1#japanese-u06-07-q1@1: What does しゃしんを アップする (shashin o appu suru) mean? | To upload a photo | To take a photo | To delete a photo | To print a photo | アップする comes from English "up" and means to upload something, such as a photo online.
 M2#japanese-u06-07-q2@2: How do you say "eat too much" with ～すぎる (sugiru)? | たべすぎる | たべるすぎる | たべてすぎる | たべたすぎる | ～すぎる attaches to the masu stem, so たべ + すぎる gives たべすぎる (eat too much).
 MATCH1#japanese-u06-07-q3@3: Match each word to its meaning. | べんり = Convenient ; あぶない = Dangerous ; しんぱい = Worrying ; こじんじょうほう = Personal information | These words discuss pros and cons.
-M3#japanese-u06-07-q4@3: Which sentence gives a balanced view of social media? | SNSは べんりですが、きを つけなければ なりません | SNSは べんりです | SNSは だめです | SNSを つかいます | が links an advantage with a caution for balance.
+M3#japanese-u06-07-q4@3: Which sentence gives a balanced view of social media? | SNSは べんりですが、きを つけなければ なりません | SNSは とても べんりで、まいにち たのしいです | SNSは だめですから、ぜんぜん つかいません | わたしは まいにち SNSを つかって います | が links an advantage with a caution for balance.
 SA2#japanese-u06-07-q5@1,3: Explain how to discuss technology and social media in Japanese. | Vocabulary includes スマホ, パソコン, タブレット, インターネット and SNS, with verbs such as メッセージを おくる, しゃしんを アップする and どうがを みる. Describe use with frequency words. Advantages use べんり, はやい and ～ことが できる, and disadvantages use あぶない, しんぱい and ～すぎる. Balanced opinions link points with が or でも and add と おもいます and reasons with から. | Vocabulary ; Describing use ; Advantages ; Disadvantages ; Balanced opinions
 
 ## Home and housing
@@ -327,9 +327,9 @@ SRC: Pearson Edexcel, GCSE (9–1) Japanese specification | standard | 2016 | ht
 Q: What is a げんかん (genkan)? | The entrance area where shoes are removed.
 Q: What do you say when entering someone's home? | おじゃまします (ojama shimasu).
 M1#japanese-u06-08-q1@1: Which word means "kitchen" (daidokoro)? | だいどころ | しんしつ | にわ | げんかん | だいどころ (daidokoro) is the kitchen, while しんしつ is a bedroom and にわ a garden.
-M2#japanese-u06-08-q2@2: What is a わしつ (washitsu)? | A Japanese-style room with tatami | A Western-style bathroom | A garden shed | A school classroom | わしつ is a traditional room with tatami mats.
+M2#japanese-u06-08-q2@2: What is a わしつ (washitsu)? | A Japanese-style room with tatami | A Western-style room with carpet | A Japanese-style bathroom | A traditional garden tea house | わしつ is a traditional room with tatami mats.
 MATCH1#japanese-u06-08-q3@2: Match each feature to its meaning. | たたみ = Straw floor mats ; ふとん = Floor bedding ; げんかん = Entrance for shoes ; いっこだて = Detached house | These words describe Japanese homes.
-M3#japanese-u06-08-q4@3: Why do people wash before getting into a Japanese bath (ofuro)? | The bath water is shared by the family, so it must stay clean | The bath is only for washing hair | Washing in the bath is forbidden by law | The bath is drained after each person | Families share the bath water, so washing happens outside the tub.
+M3#japanese-u06-08-q4@3: Why do people wash before getting into a Japanese bath (ofuro)? | The bath water is shared by the family, so it must stay clean | The bath is used only for washing hair, not for the body | Washing inside the bath itself is forbidden by law in Japan | The bath is emptied and refilled after each person uses it | Families share the bath water, so washing happens outside the tub.
 SA2#japanese-u06-08-q5@1,3: Describe a home in Japanese and explain features of traditional Japanese homes. | Housing words include いっこだて, マンション and アパート, and rooms include だいどころ, いま, しんしつ, おふろ, トイレ and にわ, described with あります and position words. Traditional features include the げんかん, where shoes are removed, たたみ mats in わしつ, ふとん laid out at night and a shared bath that people wash before entering. Visitors say おじゃまします, and comparisons use より. | Housing types ; Rooms ; げんかん and shoes ; たたみ and ふとん ; Bath and etiquette
 
 ## Town, directions and transport
@@ -371,7 +371,7 @@ Q: How do you ask how long a journey takes? | ～から ～まで どのぐら�
 M1#japanese-u06-09-q1@1: What does ひだりに まがって ください (hidari ni magatte kudasai) mean? | Please turn left | Please turn right | Please go straight | Please cross the road | ひだり means left and まがる means to turn, so the phrase means please turn left.
 M2#japanese-u06-09-q2@2: Which particle is used with のる (noru, get on) for a train? | に | を | で | へ | Getting on a vehicle uses に with のる, so you say でんしゃに のります.
 MATCH1#japanese-u06-09-q3@3: Match each verb to its meaning. | のる = Get on ; おりる = Get off ; のりかえる = Change trains ; わたる = Cross | Transport verbs help in travel.
-M3#japanese-u06-09-q4@3: Why are landmarks especially important in Japanese directions? | Japanese addresses use blocks rather than street names | Streets in Japan have no names at all | Maps are not used in Japan | Landmarks are required by law | Without street names, landmarks guide people.
+M3#japanese-u06-09-q4@3: Why are landmarks especially important in Japanese directions? | Japanese addresses use blocks rather than street names | Streets in Japan have no names of any kind at all | Maps and satnavs are not used in Japanese cities | Landmarks have to be mentioned by law in directions | Without street names, landmarks guide people.
 SA2#japanese-u06-09-q5@1,3: Explain how to ask for and give directions and talk about transport in Japanese. | Ask with すみません、～は どこですか. Give directions with まっすぐ いって ください, みぎ or ひだりに まがって ください, しんごうを わたって ください and ふたつめの かど, plus position words and landmarks, as Japanese addresses use blocks. Transport words include でんしゃ, ちかてつ and しんかんせん, with ～に のる, ～を おりる and のりかえる. Ask journey times with ～から ～まで どのぐらい かかりますか. | Asking ; Direction phrases ; Landmarks ; Transport verbs ; Journey time
 
 ## Holidays and travel in Japan
@@ -451,7 +451,7 @@ SRC: Japan Meteorological Agency, Climate of Japan | data | 2024 | https://www.j
 SRC: Banno E., Ikeda Y., Ohno Y., Shinagawa C. and Tokashiki K., Genki I: An Integrated Course in Elementary Japanese, 3rd edition, The Japan Times | secondary | 2020
 Q: What is つゆ (tsuyu)? | The rainy season, roughly June to July.
 Q: How do you say "It will probably rain tomorrow"? | あしたは あめでしょう (ashita wa ame deshō).
-M1#japanese-u06-11-q1@1: Which word means "cloudy" (kumori)? | くもり | はれ | ゆき | かぜ | くもり (kumori) means cloudy weather, while はれ (hare) means sunny weather.
+M1#japanese-u06-11-q1@1: Which word means "cloudy" (kumori)? | くもり | たいふう | かみなり | はれ | くもり (kumori) means cloudy weather, while はれ (hare) means sunny weather.
 M2#japanese-u06-11-q2@2: What does でしょう (deshō) express in a forecast? | Probability, "will probably" | Certainty about the past | A command | A question about likes | Forecasts use でしょう to show what is likely.
 MATCH1#japanese-u06-11-q3@2: Match each season to a feature. | はる = Cherry blossom ; なつ = Fireworks ; あき = Autumn leaves ; ふゆ = Snow | Each season has typical features.
 M3#japanese-u06-11-q4@3: Which verb goes with snow (yuki ga furimasu)? | ふります | します | ふきます | なります | Rain and snow both use the verb ふる (fall), so snow is ゆきが ふります.
@@ -539,7 +539,7 @@ Q: How do you ask "May I try it on?" | しちゃくしても いいですか (sh
 M1#japanese-u06-13-q1@1: Which verb is used for wearing a sweater (sētā o kiru)? | きる | はく | かぶる | かける | Upper-body clothing such as a sweater uses きる.
 M2#japanese-u06-13-q2@2: Which verb is used for wearing glasses (megane o kakeru)? | かける | きる | はく | かぶる | Glasses use かける, the verb for hanging or putting on.
 MATCH1#japanese-u06-13-q3@2: Match each item to its wearing verb. | ズボン = はく ; ぼうし = かぶる ; とけい = する ; コート = きる | Each body area uses its own verb.
-M3#japanese-u06-13-q4@3: How would you ask for a bigger size (mō sukoshi ōkii no wa arimasu ka)? | もう すこし おおきいのは ありますか | もう すこし おおきいです | おおきいを ください | おおきく しちゃくします | ～のは ありますか asks whether they have one with that feature.
+M3#japanese-u06-13-q4@3: How would you ask for a bigger size (mō sukoshi ōkii no wa arimasu ka)? | もう すこし おおきいのは ありますか | もう すこし おおきいですか | おおきいのを かして ください | もう すこし ちいさいのは ありますか | ～のは ありますか asks whether they have one with that feature.
 SA2#japanese-u06-13-q5@1,3: Explain how to talk about clothes and shopping for clothes in Japanese. | Clothing words include シャツ, セーター, コート, ズボン, スカート, くつ and ぼうし. Japanese uses different verbs for wearing: きる for upper-body clothes, はく for trousers, skirts and shoes, かぶる for hats, かける for glasses and する for watches and ties, with ぬぐ and はずす for removing. In shops, ask しちゃくしても いいですか, ～のは ありますか for other sizes and choose with これに します. | Clothes vocabulary ; Wearing verbs ; Taking off ; Shop phrases ; Choosing
 
 ## The environment and recycling
@@ -618,10 +618,10 @@ SRC: Japan Foundation and Japan Educational Exchanges and Services, JLPT N4 leve
 SRC: Pearson Edexcel, GCSE (9–1) Japanese specification | standard | 2016 | https://qualifications.pearson.com/
 Q: What is ひんこん (hinkon)? | Poverty.
 Q: How do you say "for the environment"? | かんきょうの ために (kankyō no tame ni).
-M1#japanese-u06-15-q1@1: What does じしん (jishin) mean? | Earthquake | Flood | War | Poverty | じしん (jishin) means earthquake, a natural disaster that is common in Japan.
+M1#japanese-u06-15-q1@1: What does じしん (jishin) mean? | Earthquake | Tsunami | Typhoon | Landslide | じしん (jishin) means earthquake, a natural disaster that is common in Japan.
 M2#japanese-u06-15-q2@2: How do you say "I volunteer in order to help people" (hito o tasukeru tame ni)? | ひとを たすける ために、ボランティアを して います | ひとを たすけて ために、ボランティアを して います | ひとを たすけたい ために、ボランティアを して います | ひとを たすけるの ために、ボランティアを して います | Purpose uses the dictionary form before ために.
 MATCH1#japanese-u06-15-q3@1: Match each issue to its meaning. | ちきゅう おんだんか = Global warming ; さべつ = Discrimination ; せんそう = War ; こうずい = Flood | Global issue vocabulary.
-M3#japanese-u06-15-q4@3: Why do Japanese schools hold regular disaster drills (bōsai kunren)? | Japan is prone to earthquakes and other natural disasters | Drills are only for fire safety | They replace PE lessons | They are held only once in a lifetime | Frequent earthquakes make preparation important.
+M3#japanese-u06-15-q4@3: Why do Japanese schools hold regular disaster drills (bōsai kunren)? | Japan is prone to earthquakes and other natural disasters | The drills are only for fire safety in school buildings | The drills are held to replace some PE lessons each term | They are held only once in a pupil's school career | Frequent earthquakes make preparation important.
 SA2#japanese-u06-15-q5@1,3: Explain how to talk about global issues and volunteering in Japanese. | Global issues include ちきゅう おんだんか, きこう へんどう, ひんこん, せんそう, さべつ and natural disasters such as じしん and つなみ, which lead to regular school drills in Japan. Volunteering uses ボランティアを します, こまって いる ひとを たすける and activities listed with たり. Purpose uses dictionary form + ために, as in ひとを たすける ために, or noun + の ために, and opinions use と おもいます. | Global issues ; Disasters ; Volunteering ; ために ; Opinions
 
 ## Festivals and celebrations: describing an event
@@ -663,7 +663,7 @@ SRC: Pearson Edexcel, GCSE (9–1) Japanese specification | standard | 2016 | ht
 Q: When is こどもの ひ (kodomo no hi)? | 5 May.
 Q: What is おとしだま (otoshidama)? | Money given to children at New Year.
 M1#japanese-u06-16-q1@1: Which festival involves writing wishes on paper strips (tanabata)? | たなばた | せつぶん | おぼん | ひなまつり | At たなばた on 7 July, people write wishes on paper strips.
-M2#japanese-u06-16-q2@2: What happens at おぼん (obon)? | Families honour ancestors and many return home | Children receive money gifts | People throw beans | Girls display dolls | おぼん in mid-August honours ancestors, and many people travel back to their home towns.
+M2#japanese-u06-16-q2@2: What happens at おぼん (obon)? | Families honour ancestors and many return home | Children receive money gifts from relatives | People throw beans to drive out bad luck | Girls' families display sets of dolls | おぼん in mid-August honours ancestors, and many people travel back to their home towns.
 MATCH1#japanese-u06-16-q3@1: Match each festival to its date. | ひなまつり = 3 March ; こどもの ひ = 5 May ; たなばた = 7 July ; せつぶん = 3 February | Japanese festivals have fixed dates.
 M3#japanese-u06-16-q4@3: Which sentence uses a noun-modifying clause to describe the fireworks (tomodachi to mita hanabi)? | ともだちと みた はなびが きれいでした | はなびを ともだちと みました | はなびは きれいでした | ともだちと はなびを みたいです | The clause ともだちと みた comes before はなび to describe it.
 SA2#japanese-u06-16-q5@1,3: Describe a Japanese festival you attended, explaining the grammar and cultural details you include. | Japanese festivals include おしょうがつ with おせち and はつもうで, せつぶん, ひなまつり on 3 March, こどもの ひ on 5 May, たなばた on 7 July, おぼん in August and なつまつり with はなび and やたい. A description gives when, where and who with in the past tense, lists activities with ～たり～たり しました, uses noun-modifying clauses such as ともだちと みた はなび and いちばん for highlights, and ends with feelings and future wishes such as また いきたいです. | Festival calendar ; Customs ; Past and たり ; Clauses and いちばん ; Feelings and comparison
