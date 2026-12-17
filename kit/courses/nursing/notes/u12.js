@@ -1670,6 +1670,7 @@ H: Reflection in mental health nursing
 D: nurs-gibbs-cycle
 H: Values-based practice
 P: Mental health care often involves conflicting values: the person's, their family's, the professional's and society's. Values-based practice makes these values explicit and seeks balanced decisions alongside evidence.
+D: nurs-driscoll
 H: Writing a case study
 - **Anonymise** fully; mental health information is particularly sensitive, and details such as unusual events, locations or offences can identify people.
 - Describe the person's presentation, mental state, history and context.

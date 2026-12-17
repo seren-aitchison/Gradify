@@ -366,7 +366,7 @@ export const LESSONS = {
   "u12-29":{"v":4,"hash":"caaf6f9d5f8b","updated":"2026-12-17"},
   "u12-30":{"v":4,"hash":"d2e21682a7d9","updated":"2026-12-17"},
   "u12-31":{"v":4,"hash":"478ccff4cb20","updated":"2026-12-17"},
-  "u12-32":{"v":5,"hash":"d4aa33a599fa","updated":"2026-12-17"},
+  "u12-32":{"v":6,"hash":"60579ee44ed3","updated":"2026-12-17"},
   "u13-01":{"v":5,"hash":"415f028d1c00","updated":"2026-12-17"},
   "u13-02":{"v":3,"hash":"1e04ea6dc7ac","updated":"2026-12-17"},
   "u13-03":{"v":4,"hash":"cb86e9e2232e","updated":"2026-12-17"},
