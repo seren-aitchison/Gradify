@@ -61,10 +61,10 @@ export function overviewHtml(api, { leads = new Map(), lessonHref = (l) => `#/le
   const units = api.units, lessons = units.reduce((s, u) => s + u.lessons.length, 0), written = units.filter((u) => u.written).length;
   const cov = COVERAGE[api.slug]?.serves?.filter((x) => x.q) || [];
   const levels = (api.levels || []).filter(Boolean), paths = (api.paths || []).filter((p) => p.name), exams = (api.exams || []).length;
-  const intro = `${esc(api.site)}'s free ${esc(api.name)} course runs from <b>${esc(units[0].title)}</b> to <b>${esc(units.at(-1).title)}</b>: ${n(lessons, "lesson")} in ${n(units.length, u1)}, each with notes, flashcards and check questions${levels.length ? ` at three levels (${levels.map(esc).join(", ")})` : ""}.${site?.who ? ` It's written for ${esc(site.who.charAt(0).toLowerCase() + site.who.slice(1))}.` : ""}`;
+  const intro = `${esc(api.site)}'s free ${esc(api.name)} course runs from <b>${esc(units[0].title)}</b> to <b>${esc(units.at(-1).title)}</b>: ${n(lessons, "lesson")} in ${n(units.length, u1)}, each with notes, review cards and check questions${levels.length ? ` at three levels (${levels.map(esc).join(", ")})` : ""}.${site?.who ? ` It's written for ${esc(site.who.charAt(0).toLowerCase() + site.who.slice(1))}.` : ""}`;
   return `${START}
     <section class="course-overview" id="course-syllabus" aria-labelledby="co-ov-h">
-      <h1 id="co-ov-h" data-static-h1>Free ${esc(api.name)} course: revision notes, flashcards and questions</h1>
+      <h1 id="co-ov-h" data-static-h1>Free ${esc(api.name)} course: lessons, notes and practice questions</h1>
       <p class="co-ov-lead">${intro}</p>
       ${api.notice ? `<p class="co-ov-notice">${plain(api.notice)}</p>` : ""}
       <h2>Course overview</h2>
@@ -76,7 +76,7 @@ export function overviewHtml(api, { leads = new Map(), lessonHref = (l) => `#/le
       </ul>
       <h2>${esc(U)}s and lessons</h2>
       ${units.map((u) => { const t = topicFor(u); return `<details class="co-ov-unit"${u.n === 1 ? " open" : ""}><summary><h3>${esc(U)} ${u.n}: ${esc(u.title)}</h3> <span>${n(u.lessons.length, "lesson")}${u.written ? "" : " · planned"}</span></summary>
-        ${t ? `<p><a href="${t}">${esc(u.title)}: key terms, sample flashcards and a quick quiz</a></p>` : ""}
+        ${t ? `<p><a href="${t}">${esc(u.title)}: key terms, review cards and a quick quiz</a></p>` : ""}
         <ol>${u.lessons.map((l) => { const lead = leads.get(l.id); return `<li><a href="${lessonHref(l)}">${esc(l.title)}</a>${lead ? `: ${esc(first(lead))}` : ""}</li>`; }).join("")}</ol></details>`; }).join("\n      ")}
       ${plans.length ? `<h2>Study plans</h2><ul class="co-ov-plans">${plans.map(([h, name]) => `<li><a href="${h}">${esc(unesc(name))}</a></li>`).join("")}</ul>` : ""}
       <p class="co-ov-more">More for ${esc(api.name)}: ${topicsHub ? `<a href="${topicsHub}">all ${esc(api.name)} topics</a> · ` : ""}<a href="/tools/">free study tools</a> · <a href="/guides/">study guides</a></p>
