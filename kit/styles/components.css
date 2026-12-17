@@ -1717,7 +1717,8 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 .yt-add input { flex: 1; min-width: 0; font: inherit; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); }
 
 /* ---------- Inside the phone app (kit/native/bridge.js sets data-native) ---------- */
-html[data-native] .install-sheet, html[data-native] [data-web-only] { display: none !important; }
+html[data-native] .install-sheet, html[data-native] [data-web-only], html[data-native] [data-buy], html[data-native] [data-manage] { display: none !important; }   /* Stripe checkout and portal: never inside the app (App Store rule 3.1.1) */
+html:not([data-native]) [data-native-only] { display: none !important; }
 html[data-native] body { -webkit-touch-callout: none; overscroll-behavior-y: none; }
 html[data-native] { padding-top: env(safe-area-inset-top); }
 

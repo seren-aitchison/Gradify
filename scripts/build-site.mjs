@@ -44,6 +44,7 @@ export const EXCLUDE = {
     ".gitignore": "repository settings",
     ".mcp.json": "Claude Code MCP server settings",
     "README.md": "repository documentation",
+    "ios": "the iPhone app's Xcode project and Swift (docs/APPLE-APP-PLAN.md), built with Xcode, not the website",
     "capacitor.config.json": "the iPhone and Android app wrapper's settings (scripts/build-app.mjs, docs/APP-STORE.md), not the website",
     "extension": "the Chrome extension: packaged and published through the Chrome Web Store, not the website",
     "docs": "internal documentation, plans and audit records",

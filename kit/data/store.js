@@ -33,17 +33,18 @@ export function loadSupabase() {
 
 // Which sign-in methods the Gradify project has switched on (Supabase's public auth settings). Google sign-in only
 // works once the Google provider is enabled in Supabase (Authentication → Sign In / Providers → Google, with a Google
-// OAuth client); until then the Google button is hidden instead of sending learners to Supabase's error page.
+// OAuth client); until then the Google button is hidden instead of sending learners to Supabase's error page. The same
+// goes for "Continue with Apple" in the iPhone app (Apple provider with a Services ID and key).
 let providersP = null;
 export function authProviders({ fetch: f = globalThis.fetch } = {}) {
   return (providersP ||= (async () => {
-    if (!cloudConfigured()) return { email: false, google: false };
+    if (!cloudConfigured()) return { email: false, google: false, apple: false };
     try {
       const r = await f(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: SUPABASE_ANON_KEY } });
       if (!r.ok) throw new Error(String(r.status));
       const j = await r.json();
-      return { email: j.external?.email !== false, google: Boolean(j.external?.google), checked: true };
-    } catch { providersP = null; return { email: true, google: false, checked: false }; }   // unknown: offer email only, ask again next time
+      return { email: j.external?.email !== false, google: Boolean(j.external?.google), apple: Boolean(j.external?.apple), checked: true };
+    } catch { providersP = null; return { email: true, google: false, apple: false, checked: false }; }   // unknown: offer email only, ask again next time
   })());
 }
 
@@ -220,6 +221,17 @@ export class CloudStore {
     globalThis.gradifyConsent?.event("signup_started", { method: "google" });
     const { error } = await this.db.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
     if (error) throw error;
+  }
+  // Sign in with Apple (iPhone app only). The phone gives an identity token; Supabase checks it against the Apple provider
+  // (a Services ID in Supabase's Apple settings) and returns a normal session. Resolves false if the person cancelled.
+  async signInWithApple() {
+    const { signInWithApple } = await import("../native/bridge.js");
+    const r = await signInWithApple();
+    if (!r) return false;
+    globalThis.gradifyConsent?.event("signup_started", { method: "apple" });
+    const { error } = await this.db.auth.signInWithIdToken({ provider: "apple", token: r.idToken, nonce: r.nonce });
+    if (error) throw error;
+    return true;
   }
   async signOut() { await this.db.auth.signOut(); }
   onAuth(cb) { this.db.auth.onAuthStateChange((_e, s) => cb(s?.user || null)); }

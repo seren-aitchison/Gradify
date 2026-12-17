@@ -40,3 +40,22 @@ export async function keepAwake() {
 
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */
 export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
+
+/** Sign in with Apple, the phone's own sheet (App Store rule 4.8: offered wherever Google sign-in is). Resolves { idToken, nonce }
+ *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;
+ *  Supabase is given the random one and checks the two match, so a stolen token can't be replayed. Needs the AppleSignIn plugin
+ *  (ios/App/App/AppleSignInPlugin.swift); on the web it throws, because the web button isn't offered. */
+export async function signInWithApple() {
+  const A = plug("AppleSignIn");
+  if (!native() || !A) throw new Error("Sign in with Apple is only available in the iPhone app.");
+  const raw = Array.from(globalThis.crypto.getRandomValues(new Uint8Array(24)), (b) => b.toString(16).padStart(2, "0")).join("");
+  const hashed = Array.from(new Uint8Array(await globalThis.crypto.subtle.digest("SHA-256", new TextEncoder().encode(raw))), (b) => b.toString(16).padStart(2, "0")).join("");
+  try {
+    const r = await A.authorize({ nonce: hashed });
+    if (!r?.identityToken) throw new Error("Apple didn't send a sign-in token. Please try again.");
+    return { idToken: r.identityToken, nonce: raw };
+  } catch (e) {
+    if (e?.code === "CANCELLED" || /cancel/i.test(e?.message || "")) return null;
+    throw e;
+  }
+}

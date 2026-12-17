@@ -51,8 +51,9 @@ jobs:
           node-version: 22
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
-      - run: npm i --no-save --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP
-      - run: npx cap add ios
+      - run: npm i --no-save --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP
+      # the Xcode project is committed (ios/), with the app's own Swift (Sign in with Apple); only add it if it's missing
+      - run: test -d ios || npx cap add ios
       - run: npx cap sync ios
       - name: Build for the iPhone simulator (unsigned)
         run: |

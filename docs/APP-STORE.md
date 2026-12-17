@@ -31,7 +31,7 @@ App Store listing in `APP_STORE` in `gradify.config.js`, and until that's filled
 7. **When it's live:** paste the listing link into `APP_STORE` in `gradify.config.js` and push. Every install button
    and the "Get the app" prompt switch over at once.
 
-Not doable from a cloud session: steps 1, 2 (needs Xcode on a Mac), 5 and 6 need the Apple accounts.
+See docs/APPLE-APP-PLAN.md section 6 for what is built. Not doable from a cloud session: steps 1, 2 (needs Xcode on a Mac), 5 and 6 need the Apple accounts.
 
 
 ## What is already in the repository (17 December 2026)

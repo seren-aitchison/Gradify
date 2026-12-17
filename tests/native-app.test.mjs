@@ -35,3 +35,33 @@ test("links to share use the public site inside the phone apps, and the page's o
   assert.equal(o("https://getgradify.com"), "https://getgradify.com"); assert.equal(o("capacitor://localhost"), "https://getgradify.com");
   assert.equal(o("https://localhost"), "https://getgradify.com"); assert.equal(o("null"), "https://getgradify.com"); assert.equal(o("http://localhost:8080"), "http://localhost:8080");
 });
+
+test("universal links: the file is built only from a real-looking Team ID, and a placeholder is never published", async () => {
+  const { buildAasa, validTeamId, BUNDLE_ID, PATHS, OUT } = await import("../scripts/build-aasa.mjs");
+  for (const bad of [undefined, "", "TEAMID", "XXXXXXXXXX", "0000000000", "YOURTEAMID", "abcde12345", "ABCDE1234", "ABCDE123456", "TEAMIDHERE"]) { assert.equal(validTeamId(bad), false, String(bad)); assert.throws(() => buildAasa(bad), /Team ID/); }
+  const a = buildAasa("K7QZ4M2P9X"), d = a.applinks.details[0];
+  assert.deepEqual(d.appIDs, [`K7QZ4M2P9X.${BUNDLE_ID}`]); assert.deepEqual(d.components.map((c) => c["/"]), PATHS);
+  for (const p of ["/live/*", "/class/*", "/join/*"]) assert.ok(PATHS.includes(p));
+  // if the file has been committed, it must hold a real Team ID for this app
+  if (existsSync(OUT)) { const j = JSON.parse(readFileSync(OUT, "utf8")), id = j.applinks.details[0].appIDs[0]; assert.ok(validTeamId(id.split(".")[0]) && id.endsWith(`.${BUNDLE_ID}`), `the committed file has a placeholder: ${id}`); }
+});
+
+test("the iPhone project: Sign in with Apple is wired end to end, and Stripe never opens in the app", async () => {
+  const f = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
+  const proj = f("ios/App/App.xcodeproj/project.pbxproj");
+  for (const n of ["AppleSignInPlugin.swift", "AppViewController.swift", "App.entitlements", "PrivacyInfo.xcprivacy"]) { assert.ok(existsSync(new URL(`../ios/App/App/${n}`, import.meta.url)), n); assert.ok(proj.includes(n), `${n} is in the Xcode project`); }
+  assert.match(proj, /CODE_SIGN_ENTITLEMENTS = "?App\/App\.entitlements/); assert.match(f("ios/App/App/App.entitlements"), /com\.apple\.developer\.applesignin/);
+  assert.match(f("ios/App/App/Base.lproj/Main.storyboard"), /customClass="AppViewController"/); assert.match(f("ios/App/App/AppViewController.swift"), /registerPluginInstance\(AppleSignInPlugin\(\)\)/);
+  const sw = f("ios/App/App/AppleSignInPlugin.swift"); assert.match(sw, /jsName = "AppleSignIn"/); assert.match(sw, /request\.nonce = nonce/); assert.match(sw, /identityToken/);
+  assert.match(f("ios/App/App/PrivacyInfo.xcprivacy"), /NSPrivacyTracking<\/key>\s*<false\/>/);
+  assert.match(f("kit/native/bridge.js"), /plug\("AppleSignIn"\)/); assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "apple"/);
+  assert.match(f("kit/styles/components.css"), /html\[data-native\] \[data-buy\]/);
+});
+
+test("in the phone app, checkout and the billing portal refuse instead of opening Stripe", async () => {
+  globalThis.Capacitor = { isNativePlatform: () => true }; globalThis.location = { pathname: "/app.html", hash: "", protocol: "capacitor:", origin: "capacitor://localhost" };
+  try {
+    const { startCheckout, openPortal, IN_APP_BILLING } = await import("../kit/data/billing.js");
+    await assert.rejects(() => startCheckout({}, "plus"), { message: IN_APP_BILLING }); await assert.rejects(() => openPortal({}), { message: IN_APP_BILLING });
+  } finally { delete globalThis.Capacitor; delete globalThis.location; }
+});
