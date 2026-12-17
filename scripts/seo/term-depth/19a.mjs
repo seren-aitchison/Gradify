@@ -25,7 +25,7 @@ export const DEPTH = {
     e: "UK mains electricity at 50 Hz has an angular frequency of 2π × 50 ≈ 314 rad/s, so the voltage is written V = 325 sin(314t). A mass on a spring has ω = √(k/m).",
     m: "Using f where ω is needed, or the reverse. Equations such as x = A cos(ωt) need ω in rad/s; forgetting the factor 2π gives an answer about six times too big or small.",
     x: "Convert between f, T and ω, use ω in SHM and AC equations, and find ω from spring constant and mass or from pendulum length.",
-    q: [["How are ω and period related?", "ω = 2π/T."],
+    q: [["How are ω and period related?", "ω = 2π/T, so a 0.5 s period gives about 12.6 rad/s."],
       ["Why use angular frequency?", "It simplifies the equations for oscillations and waves by absorbing the 2π."]],
   },
   "back-emf": {
