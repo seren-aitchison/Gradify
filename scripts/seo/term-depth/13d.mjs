@@ -40,7 +40,7 @@ export const DEPTH = {
     m: "Thinking a π bond can exist alone between two atoms. It always comes with a σ bond.",
     x: "Explain why π bonds stop rotation (so alkenes have E/Z isomers) and why they're weaker and more reactive than σ bonds.",
     q: [["Why can't a C=C bond rotate?", "Rotation would break the sideways overlap of the π bond."],
-      ["How many π bonds are in a triple bond?", "Two, plus one σ bond."]],
+      ["How many π bonds are in a triple bond?", "Two π bonds, at right angles to each other, plus one σ bond."]],
   },
   "braggs-law": {
     e: "X-rays of wavelength 0.154 nm reflect strongly from a crystal at 22°. Using nλ = 2d sin θ with n = 1, the plane spacing d is about 0.21 nm.",

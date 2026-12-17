@@ -30,7 +30,7 @@ export const DEPTH = {
   },
   alkali: {
     e: "Sodium hydroxide dissolves in water to give OH⁻ ions; it's an alkali. Copper oxide is a base but doesn't dissolve, so it isn't an alkali.",
-    m: "Thinking all bases are alkalis. Alkalis are only the soluble bases.",
+    m: "Thinking all bases are alkalis. Alkalis are only the bases that dissolve in water; insoluble bases such as copper oxide are not alkalis.",
     x: "Write neutralisation equations, both full and ionic (H⁺ + OH⁻ → H₂O), and name salts formed.",
     q: [["What pH do alkalis have?", "Above 7; strong alkalis such as sodium hydroxide around 13 to 14."],
       ["Is ammonia an alkali?", "Yes, it dissolves in water and forms some OH⁻ ions, making a weak alkali."]],
