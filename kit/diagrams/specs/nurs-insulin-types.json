@@ -1,0 +1,63 @@
+{
+ "id": "nurs-insulin-types",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Insulin and diabetes medicines",
+ "title": "Types of insulin, by speed of action",
+ "caption": "Rapid- and short-acting insulins cover meals; intermediate and long-acting insulins provide the basal level. Never omit long-acting insulin in type 1 diabetes, even when the person isn't eating.",
+ "alt": "Four layers from fastest to longest acting: rapid-acting (insulin aspart, lispro); short-acting (soluble insulin); intermediate (isophane); long-acting (glargine, detemir, degludec). Premixed insulins combine two.",
+ "description": [
+  "Rapid-acting: insulin aspart, lispro.",
+  "Short-acting: soluble insulin.",
+  "Intermediate: isophane.",
+  "Long-acting: glargine, detemir, degludec.",
+  "Premixed insulins combine types.",
+  "Don't omit long-acting insulin in type 1 diabetes, even if the person isn't eating."
+ ],
+ "terms": [
+  "rapid-acting",
+  "aspart",
+  "lispro",
+  "short-acting",
+  "soluble insulin",
+  "intermediate",
+  "isophane",
+  "long-acting",
+  "glargine",
+  "degludec",
+  "premixed",
+  "basal insulin"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Rapid-acting",
+  "Short-acting",
+  "Intermediate",
+  "Long-acting"
+ ],
+ "arrowLabel": "slower onset, longer action",
+ "items": [
+  {
+   "label": "Rapid-acting",
+   "detail": "aspart, lispro: with meals",
+   "colour": "a3"
+  },
+  {
+   "label": "Short-acting",
+   "detail": "soluble insulin",
+   "colour": "a3"
+  },
+  {
+   "label": "Intermediate",
+   "detail": "isophane",
+   "colour": "a1"
+  },
+  {
+   "label": "Long-acting",
+   "detail": "glargine, detemir, degludec: basal",
+   "colour": "a1"
+  }
+ ]
+}

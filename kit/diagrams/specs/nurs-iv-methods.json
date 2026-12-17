@@ -1,0 +1,57 @@
+{
+ "id": "nurs-iv-methods",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Intravenous medication principles",
+ "title": "Three ways to give IV medicines",
+ "caption": "The method sets how quickly the dose arrives. Giving a bolus faster than specified, or running an infusion without a pump where one is needed, can cause serious harm.",
+ "alt": "Three boxes: bolus, a slow IV injection over a set time, often 3 to 5 minutes; intermittent infusion, such as an antibiotic over 30 minutes; continuous infusion, such as maintenance fluids, heparin or insulin, usually via an infusion pump.",
+ "description": [
+  "Bolus: a slow IV injection over a set time, often 3–5 minutes or as specified.",
+  "Intermittent infusion: for example, an antibiotic over 30 minutes.",
+  "Continuous infusion: maintenance fluids, heparin, insulin, usually via an infusion pump."
+ ],
+ "terms": [
+  "Bolus",
+  "3–5 minutes",
+  "Intermittent infusion",
+  "30 minutes",
+  "Continuous infusion",
+  "heparin",
+  "insulin",
+  "infusion pump"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "expect": [
+  "Bolus",
+  "Intermittent infusion",
+  "Continuous infusion"
+ ],
+ "blocks": [
+  {
+   "label": "Bolus",
+   "col": 0,
+   "row": 0,
+   "note": "slow injection, often over 3–5 minutes",
+   "colour": "a3"
+  },
+  {
+   "label": "Intermittent infusion",
+   "col": 1,
+   "row": 0,
+   "note": "e.g. an antibiotic over 30 minutes",
+   "colour": "a1"
+  },
+  {
+   "label": "Continuous infusion",
+   "col": 2,
+   "row": 0,
+   "note": "fluids, heparin, insulin; via a pump",
+   "colour": "a5"
+  }
+ ]
+}

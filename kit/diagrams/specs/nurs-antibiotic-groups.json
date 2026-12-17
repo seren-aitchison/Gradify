@@ -1,0 +1,97 @@
+{
+ "id": "nurs-antibiotic-groups",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Antimicrobials",
+ "title": "Main antibiotic groups and what to watch",
+ "caption": "Each group has its own signature risk: allergy for penicillins, QT and interactions for macrolides, levels and kidneys for gentamicin and vancomycin, tendons for quinolones.",
+ "alt": "Eight boxes: penicillins (commonest reported allergy); cephalosporins; macrolides (interactions, QT); tetracyclines (not in pregnancy or young children); aminoglycosides (gentamicin: levels and kidneys); glycopeptides (vancomycin: levels); quinolones (restricted: tendon damage); nitrofurantoin and trimethoprim (urinary tract infections).",
+ "description": [
+  "Penicillins: amoxicillin, flucloxacillin, piperacillin with tazobactam; the commonest reported drug allergy.",
+  "Cephalosporins: cefalexin, ceftriaxone.",
+  "Macrolides: clarithromycin, erythromycin, azithromycin; interactions and QT prolongation.",
+  "Tetracyclines: doxycycline; avoid in pregnancy and young children.",
+  "Aminoglycosides: gentamicin; narrow therapeutic index; monitor levels and kidney function.",
+  "Glycopeptides: vancomycin; monitor levels.",
+  "Quinolones: ciprofloxacin, levofloxacin; restricted because of rare serious effects including tendon damage.",
+  "Nitrofurantoin and trimethoprim: common for urinary tract infections."
+ ],
+ "terms": [
+  "Penicillins",
+  "Cephalosporins",
+  "Macrolides",
+  "QT prolongation",
+  "Tetracyclines",
+  "Aminoglycosides",
+  "gentamicin",
+  "Glycopeptides",
+  "vancomycin",
+  "Quinolones",
+  "tendon",
+  "Nitrofurantoin",
+  "trimethoprim"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Penicillins",
+   "col": 0,
+   "row": 0,
+   "note": "amoxicillin; commonest reported allergy",
+   "colour": "bad"
+  },
+  {
+   "label": "Cephalosporins",
+   "col": 1,
+   "row": 0,
+   "note": "cefalexin, ceftriaxone",
+   "colour": "a1"
+  },
+  {
+   "label": "Macrolides",
+   "col": 2,
+   "row": 0,
+   "note": "clarithromycin: interactions, QT",
+   "colour": "a3"
+  },
+  {
+   "label": "Tetracyclines",
+   "col": 3,
+   "row": 0,
+   "note": "doxycycline: not in pregnancy, young children",
+   "colour": "a3"
+  },
+  {
+   "label": "Aminoglycosides",
+   "col": 0,
+   "row": 1,
+   "note": "gentamicin: levels, kidney function",
+   "colour": "a5"
+  },
+  {
+   "label": "Glycopeptides",
+   "col": 1,
+   "row": 1,
+   "note": "vancomycin: levels",
+   "colour": "a5"
+  },
+  {
+   "label": "Quinolones",
+   "col": 2,
+   "row": 1,
+   "note": "restricted: tendon damage",
+   "colour": "bad"
+  },
+  {
+   "label": "UTI antibiotics",
+   "col": 3,
+   "row": 1,
+   "note": "nitrofurantoin, trimethoprim",
+   "colour": "a4"
+  }
+ ]
+}

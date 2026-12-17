@@ -1,0 +1,109 @@
+{
+ "id": "nurs-iv-vs-oral",
+ "renderer": "graph",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Absorption",
+ "title": "Why the route changes the concentration curve",
+ "caption": "An illustrative single dose. Given IV, the whole dose is in the blood at once, with no absorption phase. Given orally, the drug is absorbed over time and part is lost to first-pass metabolism, so the peak is later and lower.",
+ "alt": "A graph of plasma concentration against time after one dose. The IV curve starts at its highest at time zero and falls. The oral curve starts at zero, rises to a lower peak at about 1.5 hours, then falls.",
+ "description": [
+  "Intravenous: no absorption phase; immediate effect, so the peak is at the start.",
+  "Oral: absorbed mainly in the small intestine, slower and less predictable, and subject to first-pass metabolism, so the peak is later and lower.",
+  "In this illustration the oral peak is at about 1.5 hours and under 40% of the IV peak."
+ ],
+ "terms": [
+  "Intravenous",
+  "no absorption phase",
+  "Oral",
+  "first-pass metabolism",
+  "small intestine"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   8
+  ],
+  "y": [
+   0,
+   11
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  []
+ ],
+ "height": [
+  320,
+  310
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time after the dose (hours)",
+  "plasma concentration"
+ ],
+ "curves": [
+  {
+   "expr": "10*exp(-0.3*x)",
+   "colour": "a3",
+   "label": "IV: immediate peak",
+   "labelAt": [
+    0.5,
+    9.6
+   ]
+  },
+  {
+   "expr": "8*(exp(-0.3*x)-exp(-1.2*x))",
+   "colour": "a1",
+   "label": "oral: later, lower peak",
+   "labelAt": [
+    0.9,
+    0.9
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "max",
+   "expr": "10*exp(-0.3*x)",
+   "domain": [
+    0,
+    8
+   ],
+   "x": 0,
+   "y": 10,
+   "name": "IV: the peak is at the moment of the dose"
+  },
+  {
+   "type": "max",
+   "expr": "8*(exp(-0.3*x)-exp(-1.2*x))",
+   "domain": [
+    0,
+    8
+   ],
+   "x": 1.54,
+   "y": 3.781,
+   "name": "oral: the peak comes later (about 1.5 h) and lower"
+  },
+  {
+   "type": "value",
+   "expr": "8*(exp(-0.3*x)-exp(-1.2*x))",
+   "x": 0,
+   "between": [
+    -0.001,
+    0.001
+   ],
+   "name": "oral: nothing is in the blood until it is absorbed"
+  }
+ ]
+}

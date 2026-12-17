@@ -1,0 +1,60 @@
+{
+ "id": "nurs-anticoagulant-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Anticoagulants",
+ "title": "Types of anticoagulant",
+ "caption": "They differ in how they are monitored and reversed: warfarin by INR and vitamin K, DOACs by fixed doses adjusted for kidney function, heparins by weight and kidney function.",
+ "alt": "Three boxes. Warfarin: a vitamin K antagonist, dosed by INR, many food and drug interactions, reversed with vitamin K. DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): fixed doses adjusted for kidney function, age and weight. Heparins: unfractionated IV with blood tests, or LMWH subcutaneously by weight and kidney function.",
+ "description": [
+  "Warfarin: a vitamin K antagonist; dosing guided by the INR; many interactions; reversal with vitamin K and, in serious bleeding, prothrombin complex concentrate.",
+  "DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): fixed doses adjusted for kidney function, age and weight.",
+  "Heparins: unfractionated heparin (IV, monitored) and low molecular weight heparins (enoxaparin, dalteparin) given subcutaneously, dosed by weight and kidney function."
+ ],
+ "terms": [
+  "Warfarin",
+  "vitamin K antagonist",
+  "INR",
+  "DOACs",
+  "apixaban",
+  "rivaroxaban",
+  "kidney function",
+  "Heparins",
+  "unfractionated heparin",
+  "low molecular weight heparins",
+  "subcutaneously"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Warfarin",
+  "DOACs",
+  "Heparins"
+ ],
+ "blocks": [
+  {
+   "label": "Warfarin",
+   "col": 0,
+   "row": 0,
+   "note": "vitamin K antagonist; INR; interactions; reverse with vitamin K",
+   "colour": "a3"
+  },
+  {
+   "label": "DOACs",
+   "col": 1,
+   "row": 0,
+   "note": "apixaban, rivaroxaban…: fixed doses for kidneys, age, weight",
+   "colour": "a1"
+  },
+  {
+   "label": "Heparins",
+   "col": 2,
+   "row": 0,
+   "note": "UFH IV with blood tests; LMWH SC by weight and kidneys",
+   "colour": "a5"
+  }
+ ]
+}

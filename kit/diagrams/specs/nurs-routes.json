@@ -1,0 +1,87 @@
+{
+ "id": "nurs-routes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Absorption",
+ "title": "Routes of administration and absorption",
+ "caption": "The route sets how fast and how completely a drug reaches the blood. Routes through the mouth's lining, skin or a vein avoid first-pass metabolism in the liver.",
+ "alt": "Seven boxes: oral (small intestine, first-pass metabolism); sublingual and buccal (avoids first pass); rectal; transdermal (slow, steady); inhaled (rapid local action); subcutaneous and intramuscular (blood flow dependent; IM faster); intravenous (no absorption phase).",
+ "description": [
+  "Oral: absorbed mainly in the small intestine; slower and less predictable; first-pass metabolism.",
+  "Sublingual and buccal: through the mouth's lining, avoiding first-pass metabolism.",
+  "Rectal: useful when oral is impossible.",
+  "Transdermal: slow, steady absorption through the skin.",
+  "Inhaled: rapid local action in the lungs.",
+  "Subcutaneous and intramuscular: depend on blood flow; IM is faster than SC.",
+  "Intravenous: no absorption phase; immediate effect."
+ ],
+ "terms": [
+  "Oral",
+  "first-pass metabolism",
+  "Sublingual",
+  "buccal",
+  "Rectal",
+  "Transdermal",
+  "Inhaled",
+  "Subcutaneous",
+  "intramuscular",
+  "Intravenous"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Oral",
+   "col": 0,
+   "row": 0,
+   "note": "small intestine; first-pass metabolism",
+   "colour": "a1"
+  },
+  {
+   "label": "Sublingual, buccal",
+   "col": 1,
+   "row": 0,
+   "note": "mouth lining; avoids first pass (GTN)",
+   "colour": "a5"
+  },
+  {
+   "label": "Rectal",
+   "col": 2,
+   "row": 0,
+   "note": "when oral is impossible",
+   "colour": "a4"
+  },
+  {
+   "label": "Transdermal",
+   "col": 3,
+   "row": 0,
+   "note": "slow, steady: patches",
+   "colour": "a4"
+  },
+  {
+   "label": "Inhaled",
+   "col": 0,
+   "row": 1,
+   "note": "rapid local action in the lungs",
+   "colour": "a5"
+  },
+  {
+   "label": "SC and IM",
+   "col": 1,
+   "row": 1,
+   "note": "depends on blood flow; IM faster",
+   "colour": "a3"
+  },
+  {
+   "label": "Intravenous",
+   "col": 2,
+   "row": 1,
+   "note": "no absorption phase: immediate",
+   "colour": "bad",
+   "cs": 2
+  }
+ ]
+}

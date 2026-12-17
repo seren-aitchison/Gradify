@@ -1,0 +1,74 @@
+{
+ "id": "nurs-interaction-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Drug interactions",
+ "title": "Types of drug interaction",
+ "caption": "Knowing the mechanism tells you what to watch for: a level that rises or falls, or two effects that add together.",
+ "alt": "Five boxes: pharmacokinetic (clarithromycin raising statin levels); pharmacodynamic (two sedatives, NSAIDs with anticoagulants); drug-food (grapefruit, vitamin K with warfarin); drug-herb (St John's wort); drug-disease (NSAIDs in heart failure, beta-blockers in asthma).",
+ "description": [
+  "Pharmacokinetic: one drug alters another's absorption, distribution, metabolism or excretion, such as clarithromycin raising statin levels.",
+  "Pharmacodynamic: similar or opposing effects, such as two sedatives, or NSAIDs plus anticoagulants.",
+  "Drug-food: grapefruit juice; vitamin K in leafy greens with warfarin.",
+  "Drug-herb: St John's wort reduces levels of many drugs.",
+  "Drug-disease: NSAIDs in heart failure or kidney disease; beta-blockers in asthma."
+ ],
+ "terms": [
+  "Pharmacokinetic",
+  "clarithromycin",
+  "statin",
+  "Pharmacodynamic",
+  "sedatives",
+  "anticoagulants",
+  "Drug-food",
+  "grapefruit",
+  "vitamin K",
+  "warfarin",
+  "Drug-herb",
+  "St John's wort",
+  "Drug-disease"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Pharmacokinetic",
+   "col": 0,
+   "row": 0,
+   "note": "changes levels: clarithromycin raises statins",
+   "colour": "a1"
+  },
+  {
+   "label": "Pharmacodynamic",
+   "col": 1,
+   "row": 0,
+   "note": "effects add: two sedatives; NSAID + anticoagulant",
+   "colour": "bad"
+  },
+  {
+   "label": "Drug-food",
+   "col": 2,
+   "row": 0,
+   "note": "grapefruit; vitamin K with warfarin",
+   "colour": "a5"
+  },
+  {
+   "label": "Drug-herb",
+   "col": 0,
+   "row": 1,
+   "note": "St John's wort lowers many drugs",
+   "colour": "a4"
+  },
+  {
+   "label": "Drug-disease",
+   "col": 1,
+   "row": 1,
+   "note": "NSAIDs in heart failure; beta-blockers in asthma",
+   "colour": "a3",
+   "cs": 2
+  }
+ ]
+}

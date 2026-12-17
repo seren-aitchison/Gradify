@@ -1,0 +1,71 @@
+{
+ "id": "nurs-laxative-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Gastrointestinal medicines",
+ "title": "Types of laxative",
+ "caption": "They work in different ways, so the choice depends on the cause. Anyone on regular opioids should have a laxative prescribed, usually including a stimulant.",
+ "alt": "Four boxes: bulk-forming (ispaghula, needs good fluid intake); osmotic (lactulose, macrogols: draw water into the bowel); stimulant (senna, bisacodyl: increase motility, useful with opioids); softeners (docusate).",
+ "description": [
+  "Bulk-forming (ispaghula): need good fluid intake.",
+  "Osmotic (lactulose, macrogols): draw water into the bowel.",
+  "Stimulant (senna, bisacodyl): increase motility; useful with opioids.",
+  "Softeners (docusate).",
+  "Prescribe a laxative with regular opioids."
+ ],
+ "terms": [
+  "Bulk-forming",
+  "ispaghula",
+  "fluid intake",
+  "Osmotic",
+  "lactulose",
+  "macrogols",
+  "Stimulant",
+  "senna",
+  "bisacodyl",
+  "opioids",
+  "Softeners",
+  "docusate"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "expect": [
+  "Bulk-forming",
+  "Osmotic",
+  "Stimulant",
+  "Softener"
+ ],
+ "blocks": [
+  {
+   "label": "Bulk-forming",
+   "col": 0,
+   "row": 0,
+   "note": "ispaghula: needs good fluid intake",
+   "colour": "a4"
+  },
+  {
+   "label": "Osmotic",
+   "col": 1,
+   "row": 0,
+   "note": "lactulose, macrogols: draw water in",
+   "colour": "a1"
+  },
+  {
+   "label": "Stimulant",
+   "col": 2,
+   "row": 0,
+   "note": "senna, bisacodyl: motility; with opioids",
+   "colour": "a3"
+  },
+  {
+   "label": "Softener",
+   "col": 3,
+   "row": 0,
+   "note": "docusate",
+   "colour": "a5"
+  }
+ ]
+}

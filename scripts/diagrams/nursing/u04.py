@@ -124,4 +124,168 @@ B.mk("u04-34", "nurs-medication-error-response", "process", "If you make or find
             {"label": "Document", "note": "factually, in the record"}, {"label": "Report", "note": "local incident system"}, {"label": "Reflect and learn", "note": "with support"}])
 
 B.skip("u04-01", "definitions of key terms; the concepts are drawn in u04-02 and u04-03")
+IV = "10*exp(-0.3*x)"
+ORAL = "8*(exp(-0.3*x)-exp(-1.2*x))"
+B.mk("u04-04", "nurs-iv-vs-oral", "graph", "Why the route changes the concentration curve",
+     "An illustrative single dose. Given IV, the whole dose is in the blood at once, with no absorption phase. Given orally, the drug is absorbed over time and part is lost to first-pass metabolism, so the peak is later and lower.",
+     "A graph of plasma concentration against time after one dose. The IV curve starts at its highest at time zero and falls. The oral curve starts at zero, rises to a lower peak at about 1.5 hours, then falls.",
+     ["Intravenous: no absorption phase; immediate effect, so the peak is at the start.", "Oral: absorbed mainly in the small intestine, slower and less predictable, and subject to first-pass metabolism, so the peak is later and lower.",
+      "In this illustration the oral peak is at about 1.5 hours and under 40% of the IV peak."],
+     terms=["Intravenous", "no absorption phase", "Oral", "first-pass metabolism", "small intestine"],
+     labelHalo=True, range={"x": [0, 8], "y": [0, 11]}, ticks=[[1, 2, 3, 4, 5, 6, 7, 8], []], height=[320, 310], xLabelBelow=True,
+     axisLabels=["time after the dose (hours)", "plasma concentration"],
+     curves=[{"expr": IV, "colour": "a3", "label": "IV: immediate peak", "labelAt": [0.5, 9.6]}, {"expr": ORAL, "colour": "a1", "label": "oral: later, lower peak", "labelAt": [0.9, 0.9]}],
+     checks=[{"type": "max", "expr": IV, "domain": [0, 8], "x": 0, "y": 10, "name": "IV: the peak is at the moment of the dose"},
+             {"type": "max", "expr": ORAL, "domain": [0, 8], "x": 1.540, "y": 3.781, "name": "oral: the peak comes later (about 1.5 h) and lower"},
+             {"type": "value", "expr": ORAL, "x": 0, "between": [-0.001, 0.001], "name": "oral: nothing is in the blood until it is absorbed"}])
+
+B.mk("u04-04", "nurs-routes", "blocks", "Routes of administration and absorption",
+     "The route sets how fast and how completely a drug reaches the blood. Routes through the mouth's lining, skin or a vein avoid first-pass metabolism in the liver.",
+     "Seven boxes: oral (small intestine, first-pass metabolism); sublingual and buccal (avoids first pass); rectal; transdermal (slow, steady); inhaled (rapid local action); subcutaneous and intramuscular (blood flow dependent; IM faster); intravenous (no absorption phase).",
+     ["Oral: absorbed mainly in the small intestine; slower and less predictable; first-pass metabolism.", "Sublingual and buccal: through the mouth's lining, avoiding first-pass metabolism.", "Rectal: useful when oral is impossible.",
+      "Transdermal: slow, steady absorption through the skin.", "Inhaled: rapid local action in the lungs.", "Subcutaneous and intramuscular: depend on blood flow; IM is faster than SC.", "Intravenous: no absorption phase; immediate effect."],
+     terms=["Oral", "first-pass metabolism", "Sublingual", "buccal", "Rectal", "Transdermal", "Inhaled", "Subcutaneous", "intramuscular", "Intravenous"],
+     shows="Routes of administration",
+     cols=4, rows=2, cover=True, rowH=92,
+     blocks=[{"label": "Oral", "col": 0, "row": 0, "note": "small intestine; first-pass metabolism", "colour": "a1"}, {"label": "Sublingual, buccal", "col": 1, "row": 0, "note": "mouth lining; avoids first pass (GTN)", "colour": "a5"},
+             {"label": "Rectal", "col": 2, "row": 0, "note": "when oral is impossible", "colour": "a4"}, {"label": "Transdermal", "col": 3, "row": 0, "note": "slow, steady: patches", "colour": "a4"},
+             {"label": "Inhaled", "col": 0, "row": 1, "note": "rapid local action in the lungs", "colour": "a5"}, {"label": "SC and IM", "col": 1, "row": 1, "note": "depends on blood flow; IM faster", "colour": "a3"},
+             {"label": "Intravenous", "col": 2, "row": 1, "note": "no absorption phase: immediate", "colour": "bad", "cs": 2}])
+
+B.mk("u04-05", "nurs-distribution-factors", "blocks", "What decides where a drug goes",
+     "Only the unbound fraction of a drug is active. When albumin is low, as in malnutrition, liver disease or critical illness, more of a highly bound drug is free and its effect is stronger.",
+     "Five boxes: blood flow; plasma protein binding (only the free fraction is active); lipid solubility; barriers (blood-brain barrier, placenta, breast milk); volume of distribution.",
+     ["Blood flow: well-perfused organs receive drug quickly.", "Plasma protein binding: only the unbound (free) fraction is active; low albumin increases the free fraction.", "Lipid solubility: fat-soluble drugs cross membranes more readily.",
+      "Barriers: the blood-brain barrier limits entry; the placenta allows many drugs to reach the fetus; many pass into breast milk.", "Volume of distribution: how widely a drug spreads into tissues."],
+     terms=["Blood flow", "Plasma protein binding", "albumin", "unbound", "free", "Lipid solubility", "blood-brain barrier", "placenta", "breast milk", "Volume of distribution"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Blood flow", "col": 0, "row": 0, "note": "heart, liver, kidneys, brain first", "colour": "a1"}, {"label": "Protein binding", "col": 1, "row": 0, "note": "only free drug acts; low albumin → more free", "colour": "a3"},
+             {"label": "Lipid solubility", "col": 2, "row": 0, "note": "fat-soluble drugs enter fat and brain", "colour": "a5"}, {"label": "Barriers", "col": 0, "row": 1, "note": "blood-brain barrier; placenta; breast milk", "colour": "a4"},
+             {"label": "Volume of distribution", "col": 1, "row": 1, "note": "how widely it spreads into tissues", "colour": "a2", "cs": 2}])
+
+B.mk("u04-08", "nurs-interaction-types", "blocks", "Types of drug interaction",
+     "Knowing the mechanism tells you what to watch for: a level that rises or falls, or two effects that add together.",
+     "Five boxes: pharmacokinetic (clarithromycin raising statin levels); pharmacodynamic (two sedatives, NSAIDs with anticoagulants); drug-food (grapefruit, vitamin K with warfarin); drug-herb (St John's wort); drug-disease (NSAIDs in heart failure, beta-blockers in asthma).",
+     ["Pharmacokinetic: one drug alters another's absorption, distribution, metabolism or excretion, such as clarithromycin raising statin levels.", "Pharmacodynamic: similar or opposing effects, such as two sedatives, or NSAIDs plus anticoagulants.",
+      "Drug-food: grapefruit juice; vitamin K in leafy greens with warfarin.", "Drug-herb: St John's wort reduces levels of many drugs.", "Drug-disease: NSAIDs in heart failure or kidney disease; beta-blockers in asthma."],
+     terms=["Pharmacokinetic", "clarithromycin", "statin", "Pharmacodynamic", "sedatives", "anticoagulants", "Drug-food", "grapefruit", "vitamin K", "warfarin", "Drug-herb", "St John's wort", "Drug-disease"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Pharmacokinetic", "col": 0, "row": 0, "note": "changes levels: clarithromycin raises statins", "colour": "a1"}, {"label": "Pharmacodynamic", "col": 1, "row": 0, "note": "effects add: two sedatives; NSAID + anticoagulant", "colour": "bad"},
+             {"label": "Drug-food", "col": 2, "row": 0, "note": "grapefruit; vitamin K with warfarin", "colour": "a5"}, {"label": "Drug-herb", "col": 0, "row": 1, "note": "St John's wort lowers many drugs", "colour": "a4"},
+             {"label": "Drug-disease", "col": 1, "row": 1, "note": "NSAIDs in heart failure; beta-blockers in asthma", "colour": "a3", "cs": 2}])
+
+B.mk("u04-11", "nurs-allergy-vs-intolerance", "blocks", "Allergy or intolerance?",
+     "Recording a side effect as an allergy can deny someone the best treatment: many people labelled penicillin allergic are not. Record the reaction, not just the drug.",
+     "Two boxes. Allergy: an immune reaction, such as urticaria, angioedema, bronchospasm, anaphylaxis or delayed severe skin reactions. Intolerance or side effect: non-immune, such as nausea with codeine.",
+     ["Allergy: an immune reaction: urticaria, angioedema, bronchospasm, anaphylaxis, or delayed reactions.", "Intolerance or side effect: non-immune, such as nausea with codeine.", "Labelling side effects as allergies can deny people the best treatment."],
+     terms=["Allergy", "immune reaction", "urticaria", "angioedema", "bronchospasm", "anaphylaxis", "Intolerance", "non-immune", "codeine", "penicillin allergic"],
+     cols=2, rows=1, cover=True, rowH=130, expect=["Allergy", "Intolerance or side effect"],
+     blocks=[{"label": "Allergy", "col": 0, "row": 0, "note": "immune: urticaria, angioedema, bronchospasm, anaphylaxis", "colour": "bad"},
+             {"label": "Intolerance or side effect", "col": 1, "row": 0, "note": "non-immune: nausea with codeine", "colour": "a3"}])
+
+B.mk("u04-13", "nurs-medicine-classes", "layers", "Legal classes of medicine",
+     "The class decides who may supply the medicine and how. It doesn't decide who may administer it, which depends on a prescription or another legal mechanism.",
+     "Three layers from least to most controlled: general sales list, available from shops; pharmacy medicines, sold under a pharmacist's supervision; prescription-only medicines, needing a prescription from an authorised prescriber.",
+     ["General sales list (GSL): available from shops.", "Pharmacy medicines (P): sold under a pharmacist's supervision.", "Prescription-only medicines (POM): need a prescription from an authorised prescriber."],
+     terms=["General sales list", "GSL", "Pharmacy medicines", "pharmacist's supervision", "Prescription-only medicines", "POM", "authorised prescriber"],
+     shape="stack", count=3, expect=["GSL", "P", "POM"], arrowLabel="more controlled",
+     items=[{"label": "GSL", "detail": "general sales list: from shops", "colour": "good"}, {"label": "P", "detail": "pharmacy: under a pharmacist's supervision", "colour": "a1"},
+            {"label": "POM", "detail": "prescription-only: an authorised prescriber", "colour": "a3"}])
+
+B.mk("u04-20", "nurs-injection-depths", "layers", "Injection routes by depth",
+     "Each route goes into a different tissue, which sets how fast the drug is absorbed and which sites are safe. The ventrogluteal site avoids the sciatic nerve.",
+     "Three layers from shallowest to deepest: intradermal, into the dermis, forming a small bleb; subcutaneous, into fat (abdomen, thigh, upper arm), with sites rotated; intramuscular, into muscle (deltoid, vastus lateralis, ventrogluteal).",
+     ["Intradermal (ID): into the dermis, for some tests and vaccines; a small bleb forms.", "Subcutaneous (SC): into fat (abdomen, thigh, upper arm), for insulin and LMWH; rotate sites to prevent lipohypertrophy.",
+      "Intramuscular (IM): into muscle: deltoid, vastus lateralis, ventrogluteal. The dorsogluteal site risks sciatic nerve injury."],
+     terms=["Intradermal", "dermis", "bleb", "Subcutaneous", "fat", "lipohypertrophy", "Intramuscular", "deltoid", "vastus lateralis", "ventrogluteal", "sciatic nerve"],
+     shape="stack", count=3, expect=["Intradermal", "Subcutaneous", "Intramuscular"], arrowLabel="deeper",
+     items=[{"label": "Intradermal", "detail": "dermis; a small bleb", "colour": "a4"}, {"label": "Subcutaneous", "detail": "fat: abdomen, thigh, arm; rotate sites", "colour": "a5"},
+            {"label": "Intramuscular", "detail": "deltoid, vastus lateralis, ventrogluteal", "colour": "a3"}])
+
+B.mk("u04-21", "nurs-iv-methods", "blocks", "Three ways to give IV medicines",
+     "The method sets how quickly the dose arrives. Giving a bolus faster than specified, or running an infusion without a pump where one is needed, can cause serious harm.",
+     "Three boxes: bolus, a slow IV injection over a set time, often 3 to 5 minutes; intermittent infusion, such as an antibiotic over 30 minutes; continuous infusion, such as maintenance fluids, heparin or insulin, usually via an infusion pump.",
+     ["Bolus: a slow IV injection over a set time, often 3–5 minutes or as specified.", "Intermittent infusion: for example, an antibiotic over 30 minutes.", "Continuous infusion: maintenance fluids, heparin, insulin, usually via an infusion pump."],
+     terms=["Bolus", "3–5 minutes", "Intermittent infusion", "30 minutes", "Continuous infusion", "heparin", "insulin", "infusion pump"],
+     cols=3, rows=1, cover=True, rowH=120, expect=["Bolus", "Intermittent infusion", "Continuous infusion"],
+     blocks=[{"label": "Bolus", "col": 0, "row": 0, "note": "slow injection, often over 3–5 minutes", "colour": "a3"}, {"label": "Intermittent infusion", "col": 1, "row": 0, "note": "e.g. an antibiotic over 30 minutes", "colour": "a1"},
+             {"label": "Continuous infusion", "col": 2, "row": 0, "note": "fluids, heparin, insulin; via a pump", "colour": "a5"}])
+
+B.mk("u04-23", "nurs-antibiotic-groups", "blocks", "Main antibiotic groups and what to watch",
+     "Each group has its own signature risk: allergy for penicillins, QT and interactions for macrolides, levels and kidneys for gentamicin and vancomycin, tendons for quinolones.",
+     "Eight boxes: penicillins (commonest reported allergy); cephalosporins; macrolides (interactions, QT); tetracyclines (not in pregnancy or young children); aminoglycosides (gentamicin: levels and kidneys); glycopeptides (vancomycin: levels); quinolones (restricted: tendon damage); nitrofurantoin and trimethoprim (urinary tract infections).",
+     ["Penicillins: amoxicillin, flucloxacillin, piperacillin with tazobactam; the commonest reported drug allergy.", "Cephalosporins: cefalexin, ceftriaxone.", "Macrolides: clarithromycin, erythromycin, azithromycin; interactions and QT prolongation.",
+      "Tetracyclines: doxycycline; avoid in pregnancy and young children.", "Aminoglycosides: gentamicin; narrow therapeutic index; monitor levels and kidney function.", "Glycopeptides: vancomycin; monitor levels.",
+      "Quinolones: ciprofloxacin, levofloxacin; restricted because of rare serious effects including tendon damage.", "Nitrofurantoin and trimethoprim: common for urinary tract infections."],
+     terms=["Penicillins", "Cephalosporins", "Macrolides", "QT prolongation", "Tetracyclines", "Aminoglycosides", "gentamicin", "Glycopeptides", "vancomycin", "Quinolones", "tendon", "Nitrofurantoin", "trimethoprim"],
+     cols=4, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Penicillins", "col": 0, "row": 0, "note": "amoxicillin; commonest reported allergy", "colour": "bad"}, {"label": "Cephalosporins", "col": 1, "row": 0, "note": "cefalexin, ceftriaxone", "colour": "a1"},
+             {"label": "Macrolides", "col": 2, "row": 0, "note": "clarithromycin: interactions, QT", "colour": "a3"}, {"label": "Tetracyclines", "col": 3, "row": 0, "note": "doxycycline: not in pregnancy, young children", "colour": "a3"},
+             {"label": "Aminoglycosides", "col": 0, "row": 1, "note": "gentamicin: levels, kidney function", "colour": "a5"}, {"label": "Glycopeptides", "col": 1, "row": 1, "note": "vancomycin: levels", "colour": "a5"},
+             {"label": "Quinolones", "col": 2, "row": 1, "note": "restricted: tendon damage", "colour": "bad"}, {"label": "UTI antibiotics", "col": 3, "row": 1, "note": "nitrofurantoin, trimethoprim", "colour": "a4"}])
+
+B.mk("u04-25", "nurs-cv-medicines", "blocks", "Cardiovascular medicines and their checks",
+     "Most nursing checks follow from what the drug does: pulse before beta-blockers and digoxin, potassium and kidneys with ACE inhibitors and diuretics, bleeding with antiplatelets.",
+     "Nine boxes: ACE inhibitors (cough, high potassium, kidneys); ARBs (no cough); beta-blockers (pulse and BP; caution in asthma); calcium channel blockers (ankle swelling); diuretics (fluid, weight, potassium, sodium); statins (report muscle pain); nitrates (headache, low BP; not with sildenafil); antiplatelets (bleeding); digoxin (pulse; narrow therapeutic index).",
+     ["ACE inhibitors: dry cough, hyperkalaemia, kidney impairment.", "ARBs: similar effects without the cough.", "Beta-blockers: check pulse and blood pressure; caution in asthma; don't stop abruptly.", "Calcium channel blockers: ankle swelling, flushing.",
+      "Diuretics: monitor fluid balance, weight, potassium and sodium.", "Statins: report unexplained muscle pain.", "Nitrates: headache, low blood pressure; contraindicated with sildenafil-type drugs.", "Antiplatelets: bleeding risk.", "Digoxin: narrow therapeutic index; check pulse."],
+     terms=["ACE inhibitors", "dry cough", "hyperkalaemia", "ARBs", "Beta-blockers", "asthma", "Calcium channel blockers", "ankle swelling", "Diuretics", "Statins", "muscle pain", "Nitrates", "sildenafil", "Antiplatelets", "Digoxin", "narrow therapeutic index"],
+     cols=3, rows=3, cover=True, rowH=82,
+     blocks=[{"label": "ACE inhibitors", "col": 0, "row": 0, "note": "cough, high potassium, kidneys", "colour": "a1"}, {"label": "ARBs", "col": 1, "row": 0, "note": "similar, without the cough", "colour": "a1"},
+             {"label": "Beta-blockers", "col": 2, "row": 0, "note": "pulse and BP; caution in asthma", "colour": "a5"}, {"label": "Calcium channel blockers", "col": 0, "row": 1, "note": "ankle swelling, flushing", "colour": "a5"},
+             {"label": "Diuretics", "col": 1, "row": 1, "note": "fluid, weight, potassium, sodium", "colour": "a4"}, {"label": "Statins", "col": 2, "row": 1, "note": "report unexplained muscle pain", "colour": "a4"},
+             {"label": "Nitrates", "col": 0, "row": 2, "note": "headache, low BP; never with sildenafil", "colour": "a3"}, {"label": "Antiplatelets", "col": 1, "row": 2, "note": "bleeding", "colour": "bad"},
+             {"label": "Digoxin", "col": 2, "row": 2, "note": "check pulse; narrow therapeutic index", "colour": "bad"}])
+
+B.mk("u04-26", "nurs-bronchodilators", "blocks", "Bronchodilators",
+     "In asthma a long-acting beta-2 agonist is always given with an inhaled corticosteroid, never alone. Theophylline needs levels monitored because of its narrow range and many interactions.",
+     "Four boxes: short-acting beta-2 agonists (salbutamol: fast relief; tremor, tachycardia, low potassium); long-acting beta-2 agonists (with an inhaled corticosteroid in asthma, never alone); antimuscarinics (ipratropium, tiotropium: dry mouth, urinary retention); theophylline and aminophylline (narrow therapeutic index; levels).",
+     ["Short-acting beta-2 agonists (salbutamol): fast relief; tremor, tachycardia, low potassium at high doses.", "Long-acting beta-2 agonists (formoterol, salmeterol): always with an inhaled corticosteroid in asthma, never alone.",
+      "Antimuscarinics: ipratropium and tiotropium; dry mouth, urinary retention.", "Theophylline and aminophylline: narrow therapeutic index; many interactions; levels monitored."],
+     terms=["Short-acting beta-2 agonists", "salbutamol", "tremor", "Long-acting beta-2 agonists", "inhaled corticosteroid", "never alone", "Antimuscarinics", "ipratropium", "tiotropium", "Theophylline", "narrow therapeutic index"],
+     cols=4, rows=1, cover=True, rowH=150, expect=["SABA", "LABA", "Antimuscarinics", "Theophylline"],
+     blocks=[{"label": "SABA", "col": 0, "row": 0, "note": "salbutamol: fast relief; tremor, tachycardia", "colour": "a1"}, {"label": "LABA", "col": 1, "row": 0, "note": "with an inhaled steroid in asthma, never alone", "colour": "a3"},
+             {"label": "Antimuscarinics", "col": 2, "row": 0, "note": "ipratropium, tiotropium: dry mouth, retention", "colour": "a5"}, {"label": "Theophylline", "col": 3, "row": 0, "note": "narrow range; interactions; levels", "colour": "bad"}])
+
+B.mk("u04-28", "nurs-laxative-types", "blocks", "Types of laxative",
+     "They work in different ways, so the choice depends on the cause. Anyone on regular opioids should have a laxative prescribed, usually including a stimulant.",
+     "Four boxes: bulk-forming (ispaghula, needs good fluid intake); osmotic (lactulose, macrogols: draw water into the bowel); stimulant (senna, bisacodyl: increase motility, useful with opioids); softeners (docusate).",
+     ["Bulk-forming (ispaghula): need good fluid intake.", "Osmotic (lactulose, macrogols): draw water into the bowel.", "Stimulant (senna, bisacodyl): increase motility; useful with opioids.", "Softeners (docusate).", "Prescribe a laxative with regular opioids."],
+     terms=["Bulk-forming", "ispaghula", "fluid intake", "Osmotic", "lactulose", "macrogols", "Stimulant", "senna", "bisacodyl", "opioids", "Softeners", "docusate"],
+     cols=4, rows=1, cover=True, rowH=140, expect=["Bulk-forming", "Osmotic", "Stimulant", "Softener"],
+     blocks=[{"label": "Bulk-forming", "col": 0, "row": 0, "note": "ispaghula: needs good fluid intake", "colour": "a4"}, {"label": "Osmotic", "col": 1, "row": 0, "note": "lactulose, macrogols: draw water in", "colour": "a1"},
+             {"label": "Stimulant", "col": 2, "row": 0, "note": "senna, bisacodyl: motility; with opioids", "colour": "a3"}, {"label": "Softener", "col": 3, "row": 0, "note": "docusate", "colour": "a5"}])
+
+B.mk("u04-30", "nurs-anticoagulant-types", "blocks", "Types of anticoagulant",
+     "They differ in how they are monitored and reversed: warfarin by INR and vitamin K, DOACs by fixed doses adjusted for kidney function, heparins by weight and kidney function.",
+     "Three boxes. Warfarin: a vitamin K antagonist, dosed by INR, many food and drug interactions, reversed with vitamin K. DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): fixed doses adjusted for kidney function, age and weight. Heparins: unfractionated IV with blood tests, or LMWH subcutaneously by weight and kidney function.",
+     ["Warfarin: a vitamin K antagonist; dosing guided by the INR; many interactions; reversal with vitamin K and, in serious bleeding, prothrombin complex concentrate.", "DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): fixed doses adjusted for kidney function, age and weight.",
+      "Heparins: unfractionated heparin (IV, monitored) and low molecular weight heparins (enoxaparin, dalteparin) given subcutaneously, dosed by weight and kidney function."],
+     terms=["Warfarin", "vitamin K antagonist", "INR", "DOACs", "apixaban", "rivaroxaban", "kidney function", "Heparins", "unfractionated heparin", "low molecular weight heparins", "subcutaneously"],
+     cols=3, rows=1, cover=True, rowH=150, expect=["Warfarin", "DOACs", "Heparins"],
+     blocks=[{"label": "Warfarin", "col": 0, "row": 0, "note": "vitamin K antagonist; INR; interactions; reverse with vitamin K", "colour": "a3"},
+             {"label": "DOACs", "col": 1, "row": 0, "note": "apixaban, rivaroxaban…: fixed doses for kidneys, age, weight", "colour": "a1"},
+             {"label": "Heparins", "col": 2, "row": 0, "note": "UFH IV with blood tests; LMWH SC by weight and kidneys", "colour": "a5"}])
+
+B.mk("u04-31", "nurs-insulin-types", "layers", "Types of insulin, by speed of action",
+     "Rapid- and short-acting insulins cover meals; intermediate and long-acting insulins provide the basal level. Never omit long-acting insulin in type 1 diabetes, even when the person isn't eating.",
+     "Four layers from fastest to longest acting: rapid-acting (insulin aspart, lispro); short-acting (soluble insulin); intermediate (isophane); long-acting (glargine, detemir, degludec). Premixed insulins combine two.",
+     ["Rapid-acting: insulin aspart, lispro.", "Short-acting: soluble insulin.", "Intermediate: isophane.", "Long-acting: glargine, detemir, degludec.", "Premixed insulins combine types.", "Don't omit long-acting insulin in type 1 diabetes, even if the person isn't eating."],
+     terms=["rapid-acting", "aspart", "lispro", "short-acting", "soluble insulin", "intermediate", "isophane", "long-acting", "glargine", "degludec", "premixed", "basal insulin"],
+     shape="stack", count=4, expect=["Rapid-acting", "Short-acting", "Intermediate", "Long-acting"], arrowLabel="slower onset, longer action",
+     items=[{"label": "Rapid-acting", "detail": "aspart, lispro: with meals", "colour": "a3"}, {"label": "Short-acting", "detail": "soluble insulin", "colour": "a3"},
+            {"label": "Intermediate", "detail": "isophane", "colour": "a1"}, {"label": "Long-acting", "detail": "glargine, detemir, degludec: basal", "colour": "a1"}])
+
+B.mk("u04-33", "nurs-medicine-safety-barriers", "blocks", "High-alert medicines and safety barriers",
+     "Errors with a few medicine groups cause a large share of serious harm, and the strongest protections are designed into the system rather than relying on people being careful.",
+     "Top: high-alert medicines (insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, methotrexate). Below, five barriers: electronic prescribing and barcode scanning; tall-man lettering; oral and enteral syringes that can't connect to IV lines; separate storage of look-alike packaging; fewer interruptions on medicine rounds.",
+     ["High-alert medicines: insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, narrow-margin IV infusions, methotrexate.", "Electronic prescribing and barcode scanning.", "Tall-man lettering for look-alike names (predniSOLONE, prednisONE).",
+      "Oral and enteral syringes that can't connect to IV lines.", "Separate storage of look-alike packaging.", "Reducing interruptions during medicine rounds."],
+     terms=["High-alert medicines", "insulin", "anticoagulants", "opioids", "concentrated potassium", "methotrexate", "Electronic prescribing", "barcode", "Tall-man lettering", "enteral syringes", "look-alike", "interruptions"],
+     cols=5, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "High-alert medicines", "col": 0, "row": 0, "note": "insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, methotrexate", "colour": "bad", "cs": 5},
+             {"label": "E-prescribing, barcodes", "col": 0, "row": 1, "colour": "a1"}, {"label": "Tall-man lettering", "col": 1, "row": 1, "note": "predniSOLONE / prednisONE", "colour": "a1"},
+             {"label": "Non-IV syringes", "col": 2, "row": 1, "note": "oral and enteral can't fit IV lines", "colour": "a5"}, {"label": "Separate storage", "col": 3, "row": 1, "note": "look-alike packs", "colour": "a5"},
+             {"label": "Fewer interruptions", "col": 4, "row": 1, "note": "on medicine rounds", "colour": "a4"}])
+
 B.save()

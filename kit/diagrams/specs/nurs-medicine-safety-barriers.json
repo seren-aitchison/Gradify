@@ -1,0 +1,80 @@
+{
+ "id": "nurs-medicine-safety-barriers",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Medicines safety",
+ "title": "High-alert medicines and safety barriers",
+ "caption": "Errors with a few medicine groups cause a large share of serious harm, and the strongest protections are designed into the system rather than relying on people being careful.",
+ "alt": "Top: high-alert medicines (insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, methotrexate). Below, five barriers: electronic prescribing and barcode scanning; tall-man lettering; oral and enteral syringes that can't connect to IV lines; separate storage of look-alike packaging; fewer interruptions on medicine rounds.",
+ "description": [
+  "High-alert medicines: insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, narrow-margin IV infusions, methotrexate.",
+  "Electronic prescribing and barcode scanning.",
+  "Tall-man lettering for look-alike names (predniSOLONE, prednisONE).",
+  "Oral and enteral syringes that can't connect to IV lines.",
+  "Separate storage of look-alike packaging.",
+  "Reducing interruptions during medicine rounds."
+ ],
+ "terms": [
+  "High-alert medicines",
+  "insulin",
+  "anticoagulants",
+  "opioids",
+  "concentrated potassium",
+  "methotrexate",
+  "Electronic prescribing",
+  "barcode",
+  "Tall-man lettering",
+  "enteral syringes",
+  "look-alike",
+  "interruptions"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "High-alert medicines",
+   "col": 0,
+   "row": 0,
+   "note": "insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, methotrexate",
+   "colour": "bad",
+   "cs": 5
+  },
+  {
+   "label": "E-prescribing, barcodes",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Tall-man lettering",
+   "col": 1,
+   "row": 1,
+   "note": "predniSOLONE / prednisONE",
+   "colour": "a1"
+  },
+  {
+   "label": "Non-IV syringes",
+   "col": 2,
+   "row": 1,
+   "note": "oral and enteral can't fit IV lines",
+   "colour": "a5"
+  },
+  {
+   "label": "Separate storage",
+   "col": 3,
+   "row": 1,
+   "note": "look-alike packs",
+   "colour": "a5"
+  },
+  {
+   "label": "Fewer interruptions",
+   "col": 4,
+   "row": 1,
+   "note": "on medicine rounds",
+   "colour": "a4"
+  }
+ ]
+}

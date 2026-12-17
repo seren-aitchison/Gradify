@@ -1,0 +1,49 @@
+{
+ "id": "nurs-medicine-classes",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Medicines legislation",
+ "title": "Legal classes of medicine",
+ "caption": "The class decides who may supply the medicine and how. It doesn't decide who may administer it, which depends on a prescription or another legal mechanism.",
+ "alt": "Three layers from least to most controlled: general sales list, available from shops; pharmacy medicines, sold under a pharmacist's supervision; prescription-only medicines, needing a prescription from an authorised prescriber.",
+ "description": [
+  "General sales list (GSL): available from shops.",
+  "Pharmacy medicines (P): sold under a pharmacist's supervision.",
+  "Prescription-only medicines (POM): need a prescription from an authorised prescriber."
+ ],
+ "terms": [
+  "General sales list",
+  "GSL",
+  "Pharmacy medicines",
+  "pharmacist's supervision",
+  "Prescription-only medicines",
+  "POM",
+  "authorised prescriber"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "GSL",
+  "P",
+  "POM"
+ ],
+ "arrowLabel": "more controlled",
+ "items": [
+  {
+   "label": "GSL",
+   "detail": "general sales list: from shops",
+   "colour": "good"
+  },
+  {
+   "label": "P",
+   "detail": "pharmacy: under a pharmacist's supervision",
+   "colour": "a1"
+  },
+  {
+   "label": "POM",
+   "detail": "prescription-only: an authorised prescriber",
+   "colour": "a3"
+  }
+ ]
+}

@@ -126672,5 +126672,838 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "nurs-allergy-vs-intolerance": {
+  "title": "Allergy or intolerance?",
+  "caption": "Recording a side effect as an allergy can deny someone the best treatment: many people labelled penicillin allergic are not. Record the reaction, not just the drug.",
+  "alt": "Two boxes. Allergy: an immune reaction, such as urticaria, angioedema, bronchospasm, anaphylaxis or delayed severe skin reactions. Intolerance or side effect: non-immune, such as nausea with codeine.",
+  "description": [
+   "Allergy: an immune reaction: urticaria, angioedema, bronchospasm, anaphylaxis, or delayed reactions.",
+   "Intolerance or side effect: non-immune, such as nausea with codeine.",
+   "Labelling side effects as allergies can deny people the best treatment."
+  ],
+  "course": "nursing",
+  "lesson": "Allergies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Allergies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Allergy, Intolerance or side effect"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-antibiotic-groups": {
+  "title": "Main antibiotic groups and what to watch",
+  "caption": "Each group has its own signature risk: allergy for penicillins, QT and interactions for macrolides, levels and kidneys for gentamicin and vancomycin, tendons for quinolones.",
+  "alt": "Eight boxes: penicillins (commonest reported allergy); cephalosporins; macrolides (interactions, QT); tetracyclines (not in pregnancy or young children); aminoglycosides (gentamicin: levels and kidneys); glycopeptides (vancomycin: levels); quinolones (restricted: tendon damage); nitrofurantoin and trimethoprim (urinary tract infections).",
+  "description": [
+   "Penicillins: amoxicillin, flucloxacillin, piperacillin with tazobactam; the commonest reported drug allergy.",
+   "Cephalosporins: cefalexin, ceftriaxone.",
+   "Macrolides: clarithromycin, erythromycin, azithromycin; interactions and QT prolongation.",
+   "Tetracyclines: doxycycline; avoid in pregnancy and young children.",
+   "Aminoglycosides: gentamicin; narrow therapeutic index; monitor levels and kidney function.",
+   "Glycopeptides: vancomycin; monitor levels.",
+   "Quinolones: ciprofloxacin, levofloxacin; restricted because of rare serious effects including tendon damage.",
+   "Nitrofurantoin and trimethoprim: common for urinary tract infections."
+  ],
+  "course": "nursing",
+  "lesson": "Antimicrobials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Antimicrobials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-anticoagulant-types": {
+  "title": "Types of anticoagulant",
+  "caption": "They differ in how they are monitored and reversed: warfarin by INR and vitamin K, DOACs by fixed doses adjusted for kidney function, heparins by weight and kidney function.",
+  "alt": "Three boxes. Warfarin: a vitamin K antagonist, dosed by INR, many food and drug interactions, reversed with vitamin K. DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): fixed doses adjusted for kidney function, age and weight. Heparins: unfractionated IV with blood tests, or LMWH subcutaneously by weight and kidney function.",
+  "description": [
+   "Warfarin: a vitamin K antagonist; dosing guided by the INR; many interactions; reversal with vitamin K and, in serious bleeding, prothrombin complex concentrate.",
+   "DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): fixed doses adjusted for kidney function, age and weight.",
+   "Heparins: unfractionated heparin (IV, monitored) and low molecular weight heparins (enoxaparin, dalteparin) given subcutaneously, dosed by weight and kidney function."
+  ],
+  "course": "nursing",
+  "lesson": "Anticoagulants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Anticoagulants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "DOACs, Heparins, Warfarin"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-bronchodilators": {
+  "title": "Bronchodilators",
+  "caption": "In asthma a long-acting beta-2 agonist is always given with an inhaled corticosteroid, never alone. Theophylline needs levels monitored because of its narrow range and many interactions.",
+  "alt": "Four boxes: short-acting beta-2 agonists (salbutamol: fast relief; tremor, tachycardia, low potassium); long-acting beta-2 agonists (with an inhaled corticosteroid in asthma, never alone); antimuscarinics (ipratropium, tiotropium: dry mouth, urinary retention); theophylline and aminophylline (narrow therapeutic index; levels).",
+  "description": [
+   "Short-acting beta-2 agonists (salbutamol): fast relief; tremor, tachycardia, low potassium at high doses.",
+   "Long-acting beta-2 agonists (formoterol, salmeterol): always with an inhaled corticosteroid in asthma, never alone.",
+   "Antimuscarinics: ipratropium and tiotropium; dry mouth, urinary retention.",
+   "Theophylline and aminophylline: narrow therapeutic index; many interactions; levels monitored."
+  ],
+  "course": "nursing",
+  "lesson": "Respiratory medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Respiratory medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Antimuscarinics, LABA, SABA, Theophylline"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cv-medicines": {
+  "title": "Cardiovascular medicines and their checks",
+  "caption": "Most nursing checks follow from what the drug does: pulse before beta-blockers and digoxin, potassium and kidneys with ACE inhibitors and diuretics, bleeding with antiplatelets.",
+  "alt": "Nine boxes: ACE inhibitors (cough, high potassium, kidneys); ARBs (no cough); beta-blockers (pulse and BP; caution in asthma); calcium channel blockers (ankle swelling); diuretics (fluid, weight, potassium, sodium); statins (report muscle pain); nitrates (headache, low BP; not with sildenafil); antiplatelets (bleeding); digoxin (pulse; narrow therapeutic index).",
+  "description": [
+   "ACE inhibitors: dry cough, hyperkalaemia, kidney impairment.",
+   "ARBs: similar effects without the cough.",
+   "Beta-blockers: check pulse and blood pressure; caution in asthma; don't stop abruptly.",
+   "Calcium channel blockers: ankle swelling, flushing.",
+   "Diuretics: monitor fluid balance, weight, potassium and sodium.",
+   "Statins: report unexplained muscle pain.",
+   "Nitrates: headache, low blood pressure; contraindicated with sildenafil-type drugs.",
+   "Antiplatelets: bleeding risk.",
+   "Digoxin: narrow therapeutic index; check pulse."
+  ],
+  "course": "nursing",
+  "lesson": "Cardiovascular medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Cardiovascular medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-distribution-factors": {
+  "title": "What decides where a drug goes",
+  "caption": "Only the unbound fraction of a drug is active. When albumin is low, as in malnutrition, liver disease or critical illness, more of a highly bound drug is free and its effect is stronger.",
+  "alt": "Five boxes: blood flow; plasma protein binding (only the free fraction is active); lipid solubility; barriers (blood-brain barrier, placenta, breast milk); volume of distribution.",
+  "description": [
+   "Blood flow: well-perfused organs receive drug quickly.",
+   "Plasma protein binding: only the unbound (free) fraction is active; low albumin increases the free fraction.",
+   "Lipid solubility: fat-soluble drugs cross membranes more readily.",
+   "Barriers: the blood-brain barrier limits entry; the placenta allows many drugs to reach the fetus; many pass into breast milk.",
+   "Volume of distribution: how widely a drug spreads into tissues."
+  ],
+  "course": "nursing",
+  "lesson": "Distribution",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Distribution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-injection-depths": {
+  "title": "Injection routes by depth",
+  "caption": "Each route goes into a different tissue, which sets how fast the drug is absorbed and which sites are safe. The ventrogluteal site avoids the sciatic nerve.",
+  "alt": "Three layers from shallowest to deepest: intradermal, into the dermis, forming a small bleb; subcutaneous, into fat (abdomen, thigh, upper arm), with sites rotated; intramuscular, into muscle (deltoid, vastus lateralis, ventrogluteal).",
+  "description": [
+   "Intradermal (ID): into the dermis, for some tests and vaccines; a small bleb forms.",
+   "Subcutaneous (SC): into fat (abdomen, thigh, upper arm), for insulin and LMWH; rotate sites to prevent lipohypertrophy.",
+   "Intramuscular (IM): into muscle: deltoid, vastus lateralis, ventrogluteal. The dorsogluteal site risks sciatic nerve injury."
+  ],
+  "course": "nursing",
+  "lesson": "Injectable medication",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Injectable medication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Intradermal > Subcutaneous > Intramuscular"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-insulin-types": {
+  "title": "Types of insulin, by speed of action",
+  "caption": "Rapid- and short-acting insulins cover meals; intermediate and long-acting insulins provide the basal level. Never omit long-acting insulin in type 1 diabetes, even when the person isn't eating.",
+  "alt": "Four layers from fastest to longest acting: rapid-acting (insulin aspart, lispro); short-acting (soluble insulin); intermediate (isophane); long-acting (glargine, detemir, degludec). Premixed insulins combine two.",
+  "description": [
+   "Rapid-acting: insulin aspart, lispro.",
+   "Short-acting: soluble insulin.",
+   "Intermediate: isophane.",
+   "Long-acting: glargine, detemir, degludec.",
+   "Premixed insulins combine types.",
+   "Don't omit long-acting insulin in type 1 diabetes, even if the person isn't eating."
+  ],
+  "course": "nursing",
+  "lesson": "Insulin and diabetes medicines",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Insulin and diabetes medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Rapid-acting > Short-acting > Intermediate > Long-acting"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-interaction-types": {
+  "title": "Types of drug interaction",
+  "caption": "Knowing the mechanism tells you what to watch for: a level that rises or falls, or two effects that add together.",
+  "alt": "Five boxes: pharmacokinetic (clarithromycin raising statin levels); pharmacodynamic (two sedatives, NSAIDs with anticoagulants); drug-food (grapefruit, vitamin K with warfarin); drug-herb (St John's wort); drug-disease (NSAIDs in heart failure, beta-blockers in asthma).",
+  "description": [
+   "Pharmacokinetic: one drug alters another's absorption, distribution, metabolism or excretion, such as clarithromycin raising statin levels.",
+   "Pharmacodynamic: similar or opposing effects, such as two sedatives, or NSAIDs plus anticoagulants.",
+   "Drug-food: grapefruit juice; vitamin K in leafy greens with warfarin.",
+   "Drug-herb: St John's wort reduces levels of many drugs.",
+   "Drug-disease: NSAIDs in heart failure or kidney disease; beta-blockers in asthma."
+  ],
+  "course": "nursing",
+  "lesson": "Drug interactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Drug interactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-iv-methods": {
+  "title": "Three ways to give IV medicines",
+  "caption": "The method sets how quickly the dose arrives. Giving a bolus faster than specified, or running an infusion without a pump where one is needed, can cause serious harm.",
+  "alt": "Three boxes: bolus, a slow IV injection over a set time, often 3 to 5 minutes; intermittent infusion, such as an antibiotic over 30 minutes; continuous infusion, such as maintenance fluids, heparin or insulin, usually via an infusion pump.",
+  "description": [
+   "Bolus: a slow IV injection over a set time, often 3–5 minutes or as specified.",
+   "Intermittent infusion: for example, an antibiotic over 30 minutes.",
+   "Continuous infusion: maintenance fluids, heparin, insulin, usually via an infusion pump."
+  ],
+  "course": "nursing",
+  "lesson": "Intravenous medication principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Intravenous medication principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Bolus, Continuous infusion, Intermittent infusion"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-iv-vs-oral": {
+  "title": "Why the route changes the concentration curve",
+  "caption": "An illustrative single dose. Given IV, the whole dose is in the blood at once, with no absorption phase. Given orally, the drug is absorbed over time and part is lost to first-pass metabolism, so the peak is later and lower.",
+  "alt": "A graph of plasma concentration against time after one dose. The IV curve starts at its highest at time zero and falls. The oral curve starts at zero, rises to a lower peak at about 1.5 hours, then falls.",
+  "description": [
+   "Intravenous: no absorption phase; immediate effect, so the peak is at the start.",
+   "Oral: absorbed mainly in the small intestine, slower and less predictable, and subject to first-pass metabolism, so the peak is later and lower.",
+   "In this illustration the oral peak is at about 1.5 hours and under 40% of the IV peak."
+  ],
+  "course": "nursing",
+  "lesson": "Absorption",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Absorption"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "IV: the peak is at the moment of the dose",
+    "ok": true,
+    "detail": "found (0, 10)"
+   },
+   {
+    "name": "oral: the peak comes later (about 1.5 h) and lower",
+    "ok": true,
+    "detail": "found (1.54, 3.78)"
+   },
+   {
+    "name": "oral: nothing is in the blood until it is absorbed",
+    "ok": true,
+    "detail": "8*(exp(-0.3*x)-exp(-1.2*x)) at 0 = 0; expected -0.001–0.001"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-laxative-types": {
+  "title": "Types of laxative",
+  "caption": "They work in different ways, so the choice depends on the cause. Anyone on regular opioids should have a laxative prescribed, usually including a stimulant.",
+  "alt": "Four boxes: bulk-forming (ispaghula, needs good fluid intake); osmotic (lactulose, macrogols: draw water into the bowel); stimulant (senna, bisacodyl: increase motility, useful with opioids); softeners (docusate).",
+  "description": [
+   "Bulk-forming (ispaghula): need good fluid intake.",
+   "Osmotic (lactulose, macrogols): draw water into the bowel.",
+   "Stimulant (senna, bisacodyl): increase motility; useful with opioids.",
+   "Softeners (docusate).",
+   "Prescribe a laxative with regular opioids."
+  ],
+  "course": "nursing",
+  "lesson": "Gastrointestinal medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Gastrointestinal medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Bulk-forming, Osmotic, Softener, Stimulant"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-medicine-classes": {
+  "title": "Legal classes of medicine",
+  "caption": "The class decides who may supply the medicine and how. It doesn't decide who may administer it, which depends on a prescription or another legal mechanism.",
+  "alt": "Three layers from least to most controlled: general sales list, available from shops; pharmacy medicines, sold under a pharmacist's supervision; prescription-only medicines, needing a prescription from an authorised prescriber.",
+  "description": [
+   "General sales list (GSL): available from shops.",
+   "Pharmacy medicines (P): sold under a pharmacist's supervision.",
+   "Prescription-only medicines (POM): need a prescription from an authorised prescriber."
+  ],
+  "course": "nursing",
+  "lesson": "Medicines legislation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Medicines legislation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "GSL > P > POM"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-medicine-safety-barriers": {
+  "title": "High-alert medicines and safety barriers",
+  "caption": "Errors with a few medicine groups cause a large share of serious harm, and the strongest protections are designed into the system rather than relying on people being careful.",
+  "alt": "Top: high-alert medicines (insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, methotrexate). Below, five barriers: electronic prescribing and barcode scanning; tall-man lettering; oral and enteral syringes that can't connect to IV lines; separate storage of look-alike packaging; fewer interruptions on medicine rounds.",
+  "description": [
+   "High-alert medicines: insulin, anticoagulants, opioids, concentrated potassium, chemotherapy, narrow-margin IV infusions, methotrexate.",
+   "Electronic prescribing and barcode scanning.",
+   "Tall-man lettering for look-alike names (predniSOLONE, prednisONE).",
+   "Oral and enteral syringes that can't connect to IV lines.",
+   "Separate storage of look-alike packaging.",
+   "Reducing interruptions during medicine rounds."
+  ],
+  "course": "nursing",
+  "lesson": "Medicines safety",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Medicines safety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-routes": {
+  "title": "Routes of administration and absorption",
+  "caption": "The route sets how fast and how completely a drug reaches the blood. Routes through the mouth's lining, skin or a vein avoid first-pass metabolism in the liver.",
+  "alt": "Seven boxes: oral (small intestine, first-pass metabolism); sublingual and buccal (avoids first pass); rectal; transdermal (slow, steady); inhaled (rapid local action); subcutaneous and intramuscular (blood flow dependent; IM faster); intravenous (no absorption phase).",
+  "description": [
+   "Oral: absorbed mainly in the small intestine; slower and less predictable; first-pass metabolism.",
+   "Sublingual and buccal: through the mouth's lining, avoiding first-pass metabolism.",
+   "Rectal: useful when oral is impossible.",
+   "Transdermal: slow, steady absorption through the skin.",
+   "Inhaled: rapid local action in the lungs.",
+   "Subcutaneous and intramuscular: depend on blood flow; IM is faster than SC.",
+   "Intravenous: no absorption phase; immediate effect."
+  ],
+  "course": "nursing",
+  "lesson": "Absorption",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Absorption"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

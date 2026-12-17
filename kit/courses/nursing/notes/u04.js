@@ -142,6 +142,8 @@ H: Routes and absorption
 - **Inhaled**: rapid local action in the lungs.
 - **Subcutaneous and intramuscular**: absorption depends on blood flow; IM is faster than SC.
 - **Intravenous**: no absorption phase; immediate effect.
+D: nurs-routes
+D: nurs-iv-vs-oral
 H: Factors affecting absorption
 - Food (some medicines must be taken with food, others on an empty stomach, for example levothyroxine).
 - Gut motility, vomiting, diarrhoea, and gut surgery.
@@ -181,6 +183,7 @@ H: Key factors
 - **Lipid solubility**: fat-soluble drugs cross membranes and enter fat and the brain more readily.
 - **Barriers**: the blood-brain barrier limits entry of many drugs to the brain; the placenta allows many drugs to reach the fetus; many drugs pass into breast milk.
 - **Volume of distribution**: a theoretical measure of how widely a drug spreads into tissues.
+D: nurs-distribution-factors
 H: Special populations
 - **Older people**: more body fat and less body water: fat-soluble drugs (such as some benzodiazepines) last longer.
 - **Pregnancy and breastfeeding**: check suitability in the BNF and with a pharmacist.
@@ -291,6 +294,7 @@ H: Types
 - **Drug-food**: grapefruit juice, vitamin K in leafy greens with warfarin, alcohol, dairy with some antibiotics.
 - **Drug-herb**: St John's wort reduces levels of many drugs.
 - **Drug-disease**: a medicine worsening a condition (NSAIDs in heart failure or kidney disease; beta-blockers in asthma).
+D: nurs-interaction-types
 H: High-risk combinations
 - Warfarin with many antibiotics, antifungals and NSAIDs.
 - Serotonergic drugs together (SSRIs, tramadol, triptans, linezolid): serotonin syndrome.
@@ -405,6 +409,7 @@ SRC: Resuscitation Council UK, Emergency treatment of anaphylaxis | guidance | 2
 H: Allergy versus intolerance
 - **Allergy**: immune reaction: urticaria, angioedema, bronchospasm, anaphylaxis, or delayed reactions (rashes, severe skin reactions).
 - **Intolerance or side effect**: non-immune (for example, nausea with codeine). Labelling side effects as allergies can deny people the best treatment (many people labelled "penicillin allergic" are not).
+D: nurs-allergy-vs-intolerance
 H: Recording allergies
 - Record the medicine (or substance), the reaction, the date, and the source of the information on every chart and record, following NICE guidance on drug allergy.
 - Include non-medicine allergies relevant to care (latex, chlorhexidine, food, plasters).
@@ -487,6 +492,7 @@ H: Classification
 - **Prescription-only medicines (POM)**: need a prescription from an authorised prescriber.
 - **Pharmacy medicines (P)**: sold under a pharmacist's supervision.
 - **General sales list (GSL)**: available from shops.
+D: nurs-medicine-classes
 H: Authority to administer
 - A **prescription** (for an individual) by a doctor, dentist or non-medical prescriber.
 - A **patient specific direction (PSD)**: a written instruction for a named patient.
@@ -771,6 +777,7 @@ H: Routes and sites
 - **Intradermal (ID)**: into the dermis (for example, some tests and vaccines); a small bleb forms.
 - **Subcutaneous (SC)**: into fat (abdomen, thigh, upper arm); for insulin, low molecular weight heparin and many others. Rotate sites to prevent lipohypertrophy.
 - **Intramuscular (IM)**: into muscle: deltoid (small volumes, vaccines), vastus lateralis (infants and adults), ventrogluteal (larger volumes, avoids major nerves). The dorsogluteal site risks sciatic nerve injury and is generally avoided.
+D: nurs-injection-depths
 H: Technique
 - Check the prescription, the person, allergies and consent; explain.
 - Hand hygiene; aseptic non-touch technique (ANTT); check whether skin cleaning is required by local policy.
@@ -811,6 +818,7 @@ H: Methods
 - **Bolus** (slow IV injection over a set time, often 3–5 minutes or as specified).
 - **Intermittent infusion** (for example, an antibiotic over 30 minutes).
 - **Continuous infusion** (for example, maintenance fluids, heparin, insulin), usually via an infusion pump.
+D: nurs-iv-methods
 H: Principles
 - Valid prescription; check compatibility, dilution, rate and stability using the local injectable medicines guide (for example, the Medusa guide).
 - Two-person independent checking for high-risk IV medicines, as policy requires.
@@ -909,6 +917,7 @@ H: Main antibiotic groups
 - **Glycopeptides** (vancomycin): monitor levels.
 - **Quinolones** (ciprofloxacin, levofloxacin): restricted use because of rare serious effects, including tendon damage.
 - **Nitrofurantoin**, **trimethoprim**: common for urinary tract infections.
+D: nurs-antibiotic-groups
 H: Safe use
 - Take cultures before starting where possible, but don't delay treatment in sepsis.
 - Give on time: missed or late doses reduce effectiveness.
@@ -993,6 +1002,7 @@ H: Main groups
 - **Nitrates** (glyceryl trinitrate spray or tablets for angina): headache, low blood pressure; contraindicated with sildenafil-type drugs.
 - **Antiplatelets** (aspirin, clopidogrel, ticagrelor): bleeding risk.
 - **Digoxin**: for atrial fibrillation and heart failure; narrow therapeutic index. Check pulse; withhold and escalate if the pulse is below the threshold the prescriber or policy sets. Toxicity signs: nausea, vomiting, visual disturbance, confusion, arrhythmias; risk increases with low potassium.
+D: nurs-cv-medicines
 H: Monitoring
 - Pulse and blood pressure (including lying and standing), daily weights in heart failure, fluid balance, urea and electrolytes.
 K: Check the pulse before giving rate-slowing medicines such as beta-blockers, digoxin, verapamil and diltiazem.
@@ -1026,6 +1036,7 @@ H: Bronchodilators
 - **Long-acting beta-2 agonists** (formoterol, salmeterol): always used with an inhaled corticosteroid in asthma, never alone.
 - **Antimuscarinics**: short-acting (ipratropium) and long-acting (tiotropium); dry mouth, urinary retention.
 - **Theophylline** and **aminophylline**: narrow therapeutic index; many interactions; levels monitored.
+D: nurs-bronchodilators
 H: Anti-inflammatories
 - **Inhaled corticosteroids**: reduce airway inflammation; rinse the mouth after use.
 - **Oral corticosteroids** (prednisolone): for exacerbations; side effects include raised blood glucose, mood changes and, with longer courses, adrenal suppression (don't stop suddenly after long-term use).
@@ -1117,6 +1128,7 @@ H: Laxatives
 - **Stimulant** (senna, bisacodyl): increase motility; useful with opioids.
 - **Softeners** (docusate).
 - Prescribe a laxative with regular opioids.
+D: nurs-laxative-types
 H: Antidiarrhoeals
 P: Loperamide slows the gut. Don't use it without review in suspected infective diarrhoea, particularly C. difficile, or bloody diarrhoea. Isolate and send a stool sample per policy.
 K: Before giving a laxative or antidiarrhoeal, know the bowel history and check for red flags such as obstruction or infection.
@@ -1194,6 +1206,7 @@ H: Types
 - **Warfarin**: a vitamin K antagonist. Dosing guided by the **INR**; many drug and food interactions (vitamin K, alcohol, antibiotics). Reversal: vitamin K and, in serious bleeding, prothrombin complex concentrate, as directed.
 - **Direct oral anticoagulants (DOACs)**: apixaban, rivaroxaban, edoxaban, dabigatran. Fixed doses adjusted for kidney function, age and weight; fewer interactions; specific reversal agents exist for some.
 - **Heparins**: unfractionated heparin (IV infusions, monitored with blood tests) and low molecular weight heparins (enoxaparin, dalteparin), given subcutaneously; dose by weight and kidney function. Rare risk: heparin-induced thrombocytopenia.
+D: nurs-anticoagulant-types
 H: Safe practice
 - Check the indication, dose, kidney function, weight, INR (for warfarin) and platelet count as required.
 - Confirm when the last dose was given, especially around procedures; anticoagulants are often paused before surgery under a plan.
@@ -1234,6 +1247,7 @@ H: Insulin
 - Check blood glucose before giving; match timing to meals as prescribed.
 - Don't omit long-acting insulin in people with type 1 diabetes, even if they're not eating: they need basal insulin to prevent ketoacidosis.
 - Support people to self-manage in hospital where safe and agreed.
+D: nurs-insulin-types
 H: Other diabetes medicines
 - **Metformin**: first line in type 2; gastrointestinal side effects; pause in acute kidney injury, dehydration and before some contrast procedures as advised.
 - **Sulphonylureas** (gliclazide): hypoglycaemia risk.
@@ -1324,6 +1338,7 @@ H: Safety barriers
 - Oral and enteral syringes that can't connect to IV lines.
 - Separate storage of look-alike packaging.
 - Reducing interruptions during medicine rounds.
+D: nurs-medicine-safety-barriers
 H: Culture
 P: The WHO's *Medication Without Harm* challenge and national patient safety strategies promote open reporting, learning and a just culture, where people can speak up about risks without fear.
 P: **Investigate with the lab.** Convert between micrograms, milligrams and grams in the calculator before working out each dose.

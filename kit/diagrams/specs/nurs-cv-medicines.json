@@ -1,0 +1,108 @@
+{
+ "id": "nurs-cv-medicines",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Cardiovascular medicines",
+ "title": "Cardiovascular medicines and their checks",
+ "caption": "Most nursing checks follow from what the drug does: pulse before beta-blockers and digoxin, potassium and kidneys with ACE inhibitors and diuretics, bleeding with antiplatelets.",
+ "alt": "Nine boxes: ACE inhibitors (cough, high potassium, kidneys); ARBs (no cough); beta-blockers (pulse and BP; caution in asthma); calcium channel blockers (ankle swelling); diuretics (fluid, weight, potassium, sodium); statins (report muscle pain); nitrates (headache, low BP; not with sildenafil); antiplatelets (bleeding); digoxin (pulse; narrow therapeutic index).",
+ "description": [
+  "ACE inhibitors: dry cough, hyperkalaemia, kidney impairment.",
+  "ARBs: similar effects without the cough.",
+  "Beta-blockers: check pulse and blood pressure; caution in asthma; don't stop abruptly.",
+  "Calcium channel blockers: ankle swelling, flushing.",
+  "Diuretics: monitor fluid balance, weight, potassium and sodium.",
+  "Statins: report unexplained muscle pain.",
+  "Nitrates: headache, low blood pressure; contraindicated with sildenafil-type drugs.",
+  "Antiplatelets: bleeding risk.",
+  "Digoxin: narrow therapeutic index; check pulse."
+ ],
+ "terms": [
+  "ACE inhibitors",
+  "dry cough",
+  "hyperkalaemia",
+  "ARBs",
+  "Beta-blockers",
+  "asthma",
+  "Calcium channel blockers",
+  "ankle swelling",
+  "Diuretics",
+  "Statins",
+  "muscle pain",
+  "Nitrates",
+  "sildenafil",
+  "Antiplatelets",
+  "Digoxin",
+  "narrow therapeutic index"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 82,
+ "blocks": [
+  {
+   "label": "ACE inhibitors",
+   "col": 0,
+   "row": 0,
+   "note": "cough, high potassium, kidneys",
+   "colour": "a1"
+  },
+  {
+   "label": "ARBs",
+   "col": 1,
+   "row": 0,
+   "note": "similar, without the cough",
+   "colour": "a1"
+  },
+  {
+   "label": "Beta-blockers",
+   "col": 2,
+   "row": 0,
+   "note": "pulse and BP; caution in asthma",
+   "colour": "a5"
+  },
+  {
+   "label": "Calcium channel blockers",
+   "col": 0,
+   "row": 1,
+   "note": "ankle swelling, flushing",
+   "colour": "a5"
+  },
+  {
+   "label": "Diuretics",
+   "col": 1,
+   "row": 1,
+   "note": "fluid, weight, potassium, sodium",
+   "colour": "a4"
+  },
+  {
+   "label": "Statins",
+   "col": 2,
+   "row": 1,
+   "note": "report unexplained muscle pain",
+   "colour": "a4"
+  },
+  {
+   "label": "Nitrates",
+   "col": 0,
+   "row": 2,
+   "note": "headache, low BP; never with sildenafil",
+   "colour": "a3"
+  },
+  {
+   "label": "Antiplatelets",
+   "col": 1,
+   "row": 2,
+   "note": "bleeding",
+   "colour": "bad"
+  },
+  {
+   "label": "Digoxin",
+   "col": 2,
+   "row": 2,
+   "note": "check pulse; narrow therapeutic index",
+   "colour": "bad"
+  }
+ ]
+}

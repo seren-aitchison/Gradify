@@ -1,0 +1,69 @@
+{
+ "id": "nurs-bronchodilators",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Respiratory medicines",
+ "title": "Bronchodilators",
+ "caption": "In asthma a long-acting beta-2 agonist is always given with an inhaled corticosteroid, never alone. Theophylline needs levels monitored because of its narrow range and many interactions.",
+ "alt": "Four boxes: short-acting beta-2 agonists (salbutamol: fast relief; tremor, tachycardia, low potassium); long-acting beta-2 agonists (with an inhaled corticosteroid in asthma, never alone); antimuscarinics (ipratropium, tiotropium: dry mouth, urinary retention); theophylline and aminophylline (narrow therapeutic index; levels).",
+ "description": [
+  "Short-acting beta-2 agonists (salbutamol): fast relief; tremor, tachycardia, low potassium at high doses.",
+  "Long-acting beta-2 agonists (formoterol, salmeterol): always with an inhaled corticosteroid in asthma, never alone.",
+  "Antimuscarinics: ipratropium and tiotropium; dry mouth, urinary retention.",
+  "Theophylline and aminophylline: narrow therapeutic index; many interactions; levels monitored."
+ ],
+ "terms": [
+  "Short-acting beta-2 agonists",
+  "salbutamol",
+  "tremor",
+  "Long-acting beta-2 agonists",
+  "inhaled corticosteroid",
+  "never alone",
+  "Antimuscarinics",
+  "ipratropium",
+  "tiotropium",
+  "Theophylline",
+  "narrow therapeutic index"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "SABA",
+  "LABA",
+  "Antimuscarinics",
+  "Theophylline"
+ ],
+ "blocks": [
+  {
+   "label": "SABA",
+   "col": 0,
+   "row": 0,
+   "note": "salbutamol: fast relief; tremor, tachycardia",
+   "colour": "a1"
+  },
+  {
+   "label": "LABA",
+   "col": 1,
+   "row": 0,
+   "note": "with an inhaled steroid in asthma, never alone",
+   "colour": "a3"
+  },
+  {
+   "label": "Antimuscarinics",
+   "col": 2,
+   "row": 0,
+   "note": "ipratropium, tiotropium: dry mouth, retention",
+   "colour": "a5"
+  },
+  {
+   "label": "Theophylline",
+   "col": 3,
+   "row": 0,
+   "note": "narrow range; interactions; levels",
+   "colour": "bad"
+  }
+ ]
+}

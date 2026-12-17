@@ -1,0 +1,53 @@
+{
+ "id": "nurs-injection-depths",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Injectable medication",
+ "title": "Injection routes by depth",
+ "caption": "Each route goes into a different tissue, which sets how fast the drug is absorbed and which sites are safe. The ventrogluteal site avoids the sciatic nerve.",
+ "alt": "Three layers from shallowest to deepest: intradermal, into the dermis, forming a small bleb; subcutaneous, into fat (abdomen, thigh, upper arm), with sites rotated; intramuscular, into muscle (deltoid, vastus lateralis, ventrogluteal).",
+ "description": [
+  "Intradermal (ID): into the dermis, for some tests and vaccines; a small bleb forms.",
+  "Subcutaneous (SC): into fat (abdomen, thigh, upper arm), for insulin and LMWH; rotate sites to prevent lipohypertrophy.",
+  "Intramuscular (IM): into muscle: deltoid, vastus lateralis, ventrogluteal. The dorsogluteal site risks sciatic nerve injury."
+ ],
+ "terms": [
+  "Intradermal",
+  "dermis",
+  "bleb",
+  "Subcutaneous",
+  "fat",
+  "lipohypertrophy",
+  "Intramuscular",
+  "deltoid",
+  "vastus lateralis",
+  "ventrogluteal",
+  "sciatic nerve"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Intradermal",
+  "Subcutaneous",
+  "Intramuscular"
+ ],
+ "arrowLabel": "deeper",
+ "items": [
+  {
+   "label": "Intradermal",
+   "detail": "dermis; a small bleb",
+   "colour": "a4"
+  },
+  {
+   "label": "Subcutaneous",
+   "detail": "fat: abdomen, thigh, arm; rotate sites",
+   "colour": "a5"
+  },
+  {
+   "label": "Intramuscular",
+   "detail": "deltoid, vastus lateralis, ventrogluteal",
+   "colour": "a3"
+  }
+ ]
+}

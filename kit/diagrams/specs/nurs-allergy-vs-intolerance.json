@@ -1,0 +1,51 @@
+{
+ "id": "nurs-allergy-vs-intolerance",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Allergies",
+ "title": "Allergy or intolerance?",
+ "caption": "Recording a side effect as an allergy can deny someone the best treatment: many people labelled penicillin allergic are not. Record the reaction, not just the drug.",
+ "alt": "Two boxes. Allergy: an immune reaction, such as urticaria, angioedema, bronchospasm, anaphylaxis or delayed severe skin reactions. Intolerance or side effect: non-immune, such as nausea with codeine.",
+ "description": [
+  "Allergy: an immune reaction: urticaria, angioedema, bronchospasm, anaphylaxis, or delayed reactions.",
+  "Intolerance or side effect: non-immune, such as nausea with codeine.",
+  "Labelling side effects as allergies can deny people the best treatment."
+ ],
+ "terms": [
+  "Allergy",
+  "immune reaction",
+  "urticaria",
+  "angioedema",
+  "bronchospasm",
+  "anaphylaxis",
+  "Intolerance",
+  "non-immune",
+  "codeine",
+  "penicillin allergic"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "expect": [
+  "Allergy",
+  "Intolerance or side effect"
+ ],
+ "blocks": [
+  {
+   "label": "Allergy",
+   "col": 0,
+   "row": 0,
+   "note": "immune: urticaria, angioedema, bronchospasm, anaphylaxis",
+   "colour": "bad"
+  },
+  {
+   "label": "Intolerance or side effect",
+   "col": 1,
+   "row": 0,
+   "note": "non-immune: nausea with codeine",
+   "colour": "a3"
+  }
+ ]
+}

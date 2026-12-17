@@ -1,0 +1,71 @@
+{
+ "id": "nurs-distribution-factors",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Distribution",
+ "title": "What decides where a drug goes",
+ "caption": "Only the unbound fraction of a drug is active. When albumin is low, as in malnutrition, liver disease or critical illness, more of a highly bound drug is free and its effect is stronger.",
+ "alt": "Five boxes: blood flow; plasma protein binding (only the free fraction is active); lipid solubility; barriers (blood-brain barrier, placenta, breast milk); volume of distribution.",
+ "description": [
+  "Blood flow: well-perfused organs receive drug quickly.",
+  "Plasma protein binding: only the unbound (free) fraction is active; low albumin increases the free fraction.",
+  "Lipid solubility: fat-soluble drugs cross membranes more readily.",
+  "Barriers: the blood-brain barrier limits entry; the placenta allows many drugs to reach the fetus; many pass into breast milk.",
+  "Volume of distribution: how widely a drug spreads into tissues."
+ ],
+ "terms": [
+  "Blood flow",
+  "Plasma protein binding",
+  "albumin",
+  "unbound",
+  "free",
+  "Lipid solubility",
+  "blood-brain barrier",
+  "placenta",
+  "breast milk",
+  "Volume of distribution"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Blood flow",
+   "col": 0,
+   "row": 0,
+   "note": "heart, liver, kidneys, brain first",
+   "colour": "a1"
+  },
+  {
+   "label": "Protein binding",
+   "col": 1,
+   "row": 0,
+   "note": "only free drug acts; low albumin → more free",
+   "colour": "a3"
+  },
+  {
+   "label": "Lipid solubility",
+   "col": 2,
+   "row": 0,
+   "note": "fat-soluble drugs enter fat and brain",
+   "colour": "a5"
+  },
+  {
+   "label": "Barriers",
+   "col": 0,
+   "row": 1,
+   "note": "blood-brain barrier; placenta; breast milk",
+   "colour": "a4"
+  },
+  {
+   "label": "Volume of distribution",
+   "col": 1,
+   "row": 1,
+   "note": "how widely it spreads into tissues",
+   "colour": "a2",
+   "cs": 2
+  }
+ ]
+}
