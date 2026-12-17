@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  solubility: {
+    e: "About 36 g of sodium chloride dissolves in 100 g of water at 20 °C, while only 0.2 g of calcium sulfate does. For drugs, low solubility limits absorption, so many tablets use a salt form, such as a hydrochloride, to dissolve faster.",
+    m: "Forgetting to state the temperature. Solubility changes with temperature, so a value without one is meaningless; most solids become more soluble on heating, but gases become less soluble.",
+    x: "Read and use solubility curves, recall the general solubility rules for common salts, and predict which combinations form a precipitate.",
+    q: [["Why are gases less soluble in warm water?", "Gas molecules gain energy and escape from solution more easily, which is why warm rivers hold less oxygen."],
+      ["How is solubility usually expressed?", "As grams of solute per 100 g of water, or in mol dm⁻³, at a stated temperature."]],
+  },
+  solute: {
+    e: "In seawater, salt is the solute and water the solvent. In fizzy drinks, carbon dioxide gas is a solute; in brass, zinc is the solute dissolved in copper. Solutes can be solids, liquids or gases.",
+    m: "Saying the solute disappears or melts when it dissolves. Its particles spread out between solvent particles, and its mass is conserved, which you can show by weighing.",
+    x: "Use the terms solute, solvent and solution correctly, and explain that mass is conserved: mass of solution equals mass of solute plus mass of solvent.",
+    q: [["What is the difference between dissolving and melting?", "Melting needs only heat and one substance; dissolving needs a solvent and mixes two substances."],
+      ["How can you get the solute back?", "Evaporate or crystallise the solution to remove the solvent."]],
+  },
+  "standard-electrode-potential": {
+    e: "Zn²⁺/Zn has E° = −0.76 V and Cu²⁺/Cu has E° = +0.34 V. Combined in a Daniell cell, the e.m.f. is 0.34 − (−0.76) = 1.10 V, and zinc is oxidised because it has the more negative potential.",
+    m: "Reversing the sign of E° when a half-equation is reversed and then also subtracting. Use E°cell = E°(positive electrode) − E°(negative electrode) with the listed values unchanged.",
+    x: "Calculate cell e.m.f. from data, predict whether a reaction is feasible from the sign of E°cell, and describe the standard hydrogen electrode and the standard conditions.",
+    q: [["What are standard conditions here?", "298 K, 100 kPa for gases and 1.00 mol dm⁻³ for ions, with a platinum electrode if needed."],
+      ["Does a positive E°cell guarantee a reaction?", "It means the reaction is feasible, but it may be too slow to observe, or conditions may differ from standard."]],
+  },
+  stereoisomers: {
+    e: "But-2-ene exists as E and Z isomers because the C=C bond cannot rotate. Thalidomide shows optical isomerism: one enantiomer eased morning sickness while the other caused birth defects.",
+    m: "Calling any isomers with a different structure stereoisomers. Stereoisomers have the same structural formula; only the arrangement in space differs. Structural isomers have different bonding.",
+    x: "Identify E/Z isomerism around a double bond and optical isomerism around a chiral carbon, draw 3D representations, and use CIP priority rules for E/Z naming.",
+    q: [["What are the two types of stereoisomerism?", "E/Z (geometric) isomerism and optical isomerism."],
+      ["Why does E/Z isomerism need a C=C bond?", "The double bond prevents rotation, so groups stay fixed on the same or opposite sides."]],
+  },
+  "strong-acid": {
+    e: "Hydrochloric acid, nitric acid and sulfuric acid are strong: in water, every HCl molecule gives H⁺ and Cl⁻. A 0.1 mol dm⁻³ solution of HCl has pH 1, while 0.1 mol dm⁻³ ethanoic acid, a weak acid, has pH about 2.9.",
+    m: "Confusing strong with concentrated. Strength is about how fully the acid ionises; concentration is how much acid is in each dm³. A dilute strong acid is possible.",
+    x: "Calculate pH of a strong acid as −log[H⁺], with [H⁺] equal to the acid concentration for monoprotic acids, and write ionisation equations with a single arrow.",
+    q: [["Is a strong acid always dangerous?", "Not necessarily. Very dilute hydrochloric acid is weakly corrosive; danger depends on concentration too."],
+      ["Why does a strong acid react faster with magnesium than a weak acid at the same concentration?", "It has a higher concentration of H⁺ ions, so collisions are more frequent."]],
+  },
+  "successful-collision": {
+    e: "In a gas at room temperature, particles collide billions of times a second, but only a tiny fraction have at least the activation energy and the right orientation, so only those collisions lead to reaction.",
+    m: "Saying higher temperature increases rate only because particles collide more often. The bigger effect is that a much larger fraction of collisions have enough energy to be successful.",
+    x: "Use collision theory to explain the effects of temperature, concentration, pressure, surface area and catalysts on rate, referring to the frequency of successful collisions.",
+    q: [["What two conditions make a collision successful?", "Enough energy (at least the activation energy) and the correct orientation."],
+      ["How does a catalyst increase successful collisions?", "It provides a route with lower activation energy, so more collisions have enough energy."]],
+  },
+  "successive-ionisation-energies": {
+    e: "Sodium's first ionisation energy is 496 kJ mol⁻¹, but the second jumps to 4,563 kJ mol⁻¹ because the second electron comes from a full inner shell much closer to the nucleus. The big jump shows sodium is in group 1.",
+    m: "Thinking each successive ionisation energy rises only because the ion is more positive. That gives a steady rise; the large jumps show a change of shell.",
+    x: "Use a graph or table of successive ionisation energies to identify an element's group, explain the jumps in terms of shells, and write equations such as Na⁺(g) → Na²⁺(g) + e⁻.",
+    q: [["How do you find the group from successive ionisation energies?", "Count the electrons removed before the first big jump."],
+      ["Why does each ionisation energy increase?", "Each electron is removed from a more positive ion, with less repulsion between remaining electrons."]],
+  },
+  "surface-area": {
+    e: "Marble chips react with acid much faster as powder, because more particles are exposed to collisions. A 2 cm cube has surface area 6 × 2² = 24 cm²; cut into eight 1 cm cubes it has 48 cm².",
+    m: "Forgetting that breaking a solid into smaller pieces increases total surface area but not its mass. The amount of product stays the same; only the rate changes.",
+    x: "In chemistry, explain rate changes with surface area using collision theory; in maths, calculate surface areas of prisms, cylinders, cones and spheres from formulas.",
+    q: [["Why does powder react faster than lumps?", "More particles are exposed, so there are more frequent collisions with the other reactant."],
+      ["What is the surface area of a sphere?", "4πr², where r is the radius."]],
+  },
+  "tectonic-plate": {
+    e: "The Pacific plate moves north-west at about 7 cm a year. Where it slides past the North American plate, the San Andreas Fault produces frequent earthquakes; where plates collide, mountains such as the Himalayas form.",
+    m: "Thinking plates float on a liquid layer of molten rock. The mantle is mostly solid but flows very slowly over millions of years, and convection currents in it help drive plate movement.",
+    x: "Describe the evidence for plate tectonics, such as matching coastlines, fossils and rock types, and explain what happens at constructive, destructive and conservative boundaries.",
+    q: [["What moves tectonic plates?", "Convection currents in the mantle and slab pull, as dense plates sink at subduction zones."],
+      ["Why did Wegener's idea take time to be accepted?", "He could not explain how continents moved; evidence from sea-floor spreading came decades later."]],
+  },
+  tetrahedral: {
+    e: "Methane, CH₄, has four bonding pairs around carbon pushed as far apart as possible, giving bond angles of 109.5°. Ammonium ions and the complex [CuCl₄]²⁻ are also tetrahedral.",
+    m: "Drawing a tetrahedral molecule flat with 90° angles. In 3D, use wedges and dashed bonds to show two bonds in the plane, one towards and one away from the viewer.",
+    x: "Use electron pair repulsion theory to predict tetrahedral shape from four bonding pairs, and explain why lone pairs reduce the angle, to 107° in ammonia and 104.5° in water.",
+    q: [["Why is the angle 109.5° and not 90°?", "In 3D, four pairs are furthest apart at 109.5°, not in a flat square."],
+      ["Is ammonia tetrahedral?", "Its electron pairs are arranged tetrahedrally, but its shape is pyramidal because one pair is a lone pair."]],
+  },
+};
