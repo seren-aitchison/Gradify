@@ -1,0 +1,49 @@
+{
+ "id": "nurs-fracture-healing",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Skeletal system",
+ "title": "How a fracture heals",
+ "caption": "Healing takes weeks to months and is slowed by smoking, poor nutrition, diabetes, steroids and movement at the fracture site.",
+ "alt": "A chain of four stages: haematoma, a blood clot forms at the break; soft callus, fibrous tissue and cartilage bridge the gap; hard callus, new bone replaces it; remodelling, osteoclasts and osteoblasts reshape the bone.",
+ "description": [
+  "Haematoma: a clot forms at the break.",
+  "Soft callus: fibrous tissue and cartilage bridge the gap.",
+  "Hard callus: woven bone replaces it.",
+  "Remodelling: osteoclasts and osteoblasts reshape the bone."
+ ],
+ "terms": [
+  "haematoma",
+  "soft callus",
+  "hard callus",
+  "remodelling",
+  "osteoblasts",
+  "osteoclasts"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Haematoma",
+  "Soft callus",
+  "Hard callus",
+  "Remodelling"
+ ],
+ "steps": [
+  {
+   "label": "Haematoma",
+   "note": "clot at the break"
+  },
+  {
+   "label": "Soft callus",
+   "note": "fibrous tissue, cartilage"
+  },
+  {
+   "label": "Hard callus",
+   "note": "new bone"
+  },
+  {
+   "label": "Remodelling",
+   "note": "osteoclasts and osteoblasts"
+  }
+ ]
+}

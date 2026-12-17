@@ -1,0 +1,65 @@
+{
+ "id": "nurs-membrane-transport",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Cells and tissues",
+ "title": "Four ways across a membrane",
+ "caption": "Two questions sort them: does the substance move down its concentration gradient, and does it need energy? Only active transport goes against the gradient, using ATP.",
+ "alt": "Four boxes. Diffusion: down the gradient, no energy, such as oxygen and carbon dioxide in the lungs. Osmosis: water moves towards the higher solute concentration. Facilitated diffusion: down the gradient through carrier or channel proteins, such as glucose. Active transport: against the gradient using ATP, such as the sodium-potassium pump.",
+ "description": [
+  "Diffusion: down a gradient, no energy: oxygen and carbon dioxide in the lungs.",
+  "Osmosis: water across a semi-permeable membrane towards higher solute concentration.",
+  "Facilitated diffusion: down a gradient through carrier or channel proteins: glucose.",
+  "Active transport: against a gradient, using ATP: the sodium-potassium pump."
+ ],
+ "terms": [
+  "Diffusion",
+  "Osmosis",
+  "Facilitated diffusion",
+  "Active transport",
+  "ATP",
+  "sodium-potassium pump",
+  "semi-permeable"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "expect": [
+  "Diffusion",
+  "Osmosis",
+  "Facilitated diffusion",
+  "Active transport"
+ ],
+ "blocks": [
+  {
+   "label": "Diffusion",
+   "col": 0,
+   "row": 0,
+   "note": "down the gradient; no energy: O₂ and CO₂",
+   "colour": "a4"
+  },
+  {
+   "label": "Osmosis",
+   "col": 1,
+   "row": 0,
+   "note": "water, towards higher solute concentration",
+   "colour": "a1"
+  },
+  {
+   "label": "Facilitated diffusion",
+   "col": 0,
+   "row": 1,
+   "note": "down the gradient via proteins: glucose",
+   "colour": "a5"
+  },
+  {
+   "label": "Active transport",
+   "col": 1,
+   "row": 1,
+   "note": "against the gradient, uses ATP: Na⁺/K⁺ pump",
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "nurs-joint-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Skeletal system",
+ "title": "Three kinds of joint",
+ "caption": "Joints are classed by how much they move. Synovial joints move freely, and their cartilage and fluid are what arthritis damages.",
+ "alt": "Three boxes. Fibrous: immovable, such as skull sutures. Cartilaginous: slightly movable, such as intervertebral discs. Synovial: freely movable, with cartilage, a capsule and synovial fluid: hinge (elbow, knee), ball and socket (hip, shoulder), pivot (top of the neck).",
+ "description": [
+  "Fibrous: immovable: skull sutures.",
+  "Cartilaginous: slightly movable: intervertebral discs.",
+  "Synovial: freely movable: hinge (elbow, knee), ball and socket (hip, shoulder), pivot (first two neck vertebrae)."
+ ],
+ "terms": [
+  "Fibrous",
+  "cartilaginous",
+  "synovial",
+  "hinge",
+  "ball and socket",
+  "pivot",
+  "skull sutures",
+  "intervertebral discs"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "expect": [
+  "Fibrous",
+  "Cartilaginous",
+  "Synovial"
+ ],
+ "blocks": [
+  {
+   "label": "Fibrous",
+   "col": 0,
+   "row": 0,
+   "note": "immovable: skull sutures",
+   "colour": "a5"
+  },
+  {
+   "label": "Cartilaginous",
+   "col": 1,
+   "row": 0,
+   "note": "slightly movable: intervertebral discs",
+   "colour": "a4"
+  },
+  {
+   "label": "Synovial",
+   "col": 2,
+   "row": 0,
+   "note": "free: hinge (knee), ball and socket (hip), pivot (neck)",
+   "colour": "a1"
+  }
+ ]
+}

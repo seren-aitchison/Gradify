@@ -1,0 +1,108 @@
+{
+ "id": "nurs-direction-pairs",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Anatomical terminology",
+ "title": "Directional terms come in pairs",
+ "caption": "Every term assumes the anatomical position, and left and right are always the patient's. Precise terms make records safe: \"distal to the elbow\" says exactly where.",
+ "alt": "Five pairs of opposite terms: superior, towards the head, and inferior, towards the feet; anterior, front, and posterior, back; medial, towards the midline, and lateral, away from it; proximal, nearer the limb's attachment, and distal, further away; superficial, towards the surface, and deep.",
+ "description": [
+  "Superior (towards the head) and inferior (towards the feet).",
+  "Anterior or ventral (front) and posterior or dorsal (back).",
+  "Medial (towards the midline) and lateral (away from it).",
+  "Proximal (nearer where the limb attaches) and distal (further away): a forearm wound is distal to the elbow.",
+  "Superficial (towards the surface) and deep."
+ ],
+ "terms": [
+  "Superior",
+  "inferior",
+  "Anterior",
+  "posterior",
+  "Medial",
+  "lateral",
+  "Proximal",
+  "distal",
+  "Superficial",
+  "deep",
+  "anatomical position"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Superior",
+   "col": 0,
+   "row": 0,
+   "note": "towards the head",
+   "colour": "a1"
+  },
+  {
+   "label": "Inferior",
+   "col": 1,
+   "row": 0,
+   "note": "towards the feet",
+   "colour": "a1"
+  },
+  {
+   "label": "Anterior",
+   "col": 0,
+   "row": 1,
+   "note": "front (ventral)",
+   "colour": "a4"
+  },
+  {
+   "label": "Posterior",
+   "col": 1,
+   "row": 1,
+   "note": "back (dorsal)",
+   "colour": "a4"
+  },
+  {
+   "label": "Medial",
+   "col": 0,
+   "row": 2,
+   "note": "towards the midline",
+   "colour": "a5"
+  },
+  {
+   "label": "Lateral",
+   "col": 1,
+   "row": 2,
+   "note": "away from the midline",
+   "colour": "a5"
+  },
+  {
+   "label": "Proximal",
+   "col": 0,
+   "row": 3,
+   "note": "nearer the limb's attachment",
+   "colour": "a3"
+  },
+  {
+   "label": "Distal",
+   "col": 1,
+   "row": 3,
+   "note": "further away: wrist is distal to elbow",
+   "colour": "a3"
+  },
+  {
+   "label": "Superficial",
+   "col": 0,
+   "row": 4,
+   "note": "towards the surface",
+   "colour": "a2"
+  },
+  {
+   "label": "Deep",
+   "col": 1,
+   "row": 4,
+   "note": "away from the surface",
+   "colour": "a2"
+  }
+ ]
+}

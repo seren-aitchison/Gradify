@@ -1,0 +1,64 @@
+{
+ "id": "nurs-tissue-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Cells and tissues",
+ "title": "The four tissue types",
+ "caption": "Tissues differ in how well they regenerate: epithelium and liver regenerate well; cardiac muscle and most neurones hardly at all, so a heart attack or stroke leaves scar.",
+ "alt": "Four boxes. Epithelial: covers surfaces and lines cavities, such as skin, gut and airways. Connective: supports and binds, such as bone, cartilage, tendons, fat and blood. Muscle: skeletal, cardiac and smooth. Nervous: neurones and glial cells.",
+ "description": [
+  "Epithelial: skin, gut lining, airways.",
+  "Connective: bone, cartilage, tendons, adipose tissue, blood.",
+  "Muscle: skeletal, cardiac, smooth.",
+  "Nervous: neurones and glial cells."
+ ],
+ "terms": [
+  "Epithelial",
+  "Connective",
+  "Muscle",
+  "Nervous",
+  "glial",
+  "regenerate"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 104,
+ "expect": [
+  "Epithelial",
+  "Connective",
+  "Muscle",
+  "Nervous"
+ ],
+ "blocks": [
+  {
+   "label": "Epithelial",
+   "col": 0,
+   "row": 0,
+   "note": "covers and lines: skin, gut, airways",
+   "colour": "a1"
+  },
+  {
+   "label": "Connective",
+   "col": 1,
+   "row": 0,
+   "note": "supports: bone, tendon, fat, blood",
+   "colour": "a3"
+  },
+  {
+   "label": "Muscle",
+   "col": 2,
+   "row": 0,
+   "note": "skeletal, cardiac, smooth",
+   "colour": "a2"
+  },
+  {
+   "label": "Nervous",
+   "col": 3,
+   "row": 0,
+   "note": "neurones and glial cells",
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "nurs-ans-compare",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Autonomic nervous system",
+ "title": "Sympathetic and parasympathetic",
+ "caption": "Most organs receive both, and the balance sets their activity. The signs of sympathetic activation (fast pulse, pale clammy skin, big pupils) are seen in pain, fear, hypoglycaemia, shock and sepsis.",
+ "alt": "Two columns. Sympathetic, fight or flight, mainly noradrenaline: faster heart, dilated pupils and airways, constricted vessels, higher glucose, slower gut and bladder. Parasympathetic, rest and digest, acetylcholine via the vagus nerve: slower heart, constricted pupils, more gut movement and secretions, bladder emptying.",
+ "description": [
+  "Sympathetic (\"fight or flight\"): noradrenaline; heart faster and stronger; pupils and bronchioles dilate; most vessels constrict; glucose rises; digestion and bladder emptying slow.",
+  "Parasympathetic (\"rest and digest\"): acetylcholine, much via the vagus nerve; heart slows; pupils constrict; gut movement and secretions increase; bladder empties."
+ ],
+ "terms": [
+  "Sympathetic",
+  "Parasympathetic",
+  "fight or flight",
+  "rest and digest",
+  "noradrenaline",
+  "acetylcholine",
+  "vagus nerve",
+  "bronchioles"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 108,
+ "expect": [
+  "Sympathetic: fight or flight",
+  "Parasympathetic: rest and digest"
+ ],
+ "blocks": [
+  {
+   "label": "Sympathetic: fight or flight",
+   "col": 0,
+   "row": 0,
+   "note": "noradrenaline · heart faster · pupils and airways dilate · vessels constrict · glucose up · gut and bladder slow",
+   "colour": "a3"
+  },
+  {
+   "label": "Parasympathetic: rest and digest",
+   "col": 1,
+   "row": 0,
+   "note": "acetylcholine via the vagus · heart slower · pupils constrict · gut moves · bladder empties",
+   "colour": "a4"
+  }
+ ]
+}

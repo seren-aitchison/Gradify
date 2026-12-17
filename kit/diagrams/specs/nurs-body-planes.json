@@ -1,0 +1,54 @@
+{
+ "id": "nurs-body-planes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Anatomical terminology",
+ "title": "Three body planes",
+ "caption": "Each plane cuts the body a different way. Most CT images are transverse slices.",
+ "alt": "Three boxes. Sagittal: divides the body into left and right parts; the midsagittal plane into equal halves. Coronal or frontal: divides it into anterior and posterior parts. Transverse or horizontal: divides it into superior and inferior parts, the plane of most CT images.",
+ "description": [
+  "Sagittal: left and right parts (midsagittal: equal halves).",
+  "Coronal (frontal): anterior and posterior parts.",
+  "Transverse (horizontal): superior and inferior parts; most CT images."
+ ],
+ "terms": [
+  "Sagittal",
+  "midsagittal",
+  "Coronal",
+  "Transverse",
+  "CT images"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "Sagittal",
+  "Coronal",
+  "Transverse"
+ ],
+ "blocks": [
+  {
+   "label": "Sagittal",
+   "col": 0,
+   "row": 0,
+   "note": "left | right (midsagittal: equal halves)",
+   "colour": "a1"
+  },
+  {
+   "label": "Coronal",
+   "col": 1,
+   "row": 0,
+   "note": "front | back",
+   "colour": "a4"
+  },
+  {
+   "label": "Transverse",
+   "col": 2,
+   "row": 0,
+   "note": "upper | lower: most CT slices",
+   "colour": "a5"
+  }
+ ]
+}

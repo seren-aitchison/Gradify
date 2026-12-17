@@ -1,0 +1,50 @@
+{
+ "id": "nurs-ph-defences",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Acid-base balance",
+ "title": "Three lines of defence for blood pH",
+ "caption": "Each defence is slower but more powerful than the one before. Blood pH is normally kept at about 7.35 to 7.45.",
+ "alt": "Three stacked defences from fastest to slowest: buffers, especially bicarbonate, within seconds; the lungs, changing how much carbon dioxide is breathed off, within minutes; the kidneys, excreting hydrogen ions and making bicarbonate, over hours to days.",
+ "description": [
+  "Buffers (bicarbonate): seconds.",
+  "Lungs: minutes: faster, deeper breathing blows off CO2.",
+  "Kidneys: hours to days: excrete H⁺; reabsorb or make bicarbonate.",
+  "Normal pH: about 7.35–7.45."
+ ],
+ "terms": [
+  "Buffers",
+  "bicarbonate",
+  "Lungs",
+  "carbon dioxide",
+  "Kidneys",
+  "hours to days",
+  "7.35–7.45"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Buffers",
+  "Lungs",
+  "Kidneys"
+ ],
+ "arrowLabel": "slower, stronger",
+ "items": [
+  {
+   "label": "Buffers",
+   "detail": "seconds: bicarbonate mops up H⁺",
+   "colour": "a4"
+  },
+  {
+   "label": "Lungs",
+   "detail": "minutes: breathe off or keep CO₂",
+   "colour": "a1"
+  },
+  {
+   "label": "Kidneys",
+   "detail": "hours to days: excrete H⁺, make bicarbonate",
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "nurs-healing-phases",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Cellular pathology",
+ "title": "Four phases of tissue healing",
+ "caption": "Poor blood supply, infection, malnutrition, diabetes, smoking and some medicines slow healing at one or more phases.",
+ "alt": "A chain of four phases: haemostasis, bleeding stops and a clot forms; inflammation, white cells clear debris and microbes; proliferation, granulation tissue fills the defect; maturation, scar tissue strengthens and remodels.",
+ "description": [
+  "Haemostasis: clotting stops bleeding.",
+  "Inflammation: white cells clear debris and microbes.",
+  "Proliferation: granulation tissue fills the defect.",
+  "Maturation: the scar strengthens and remodels."
+ ],
+ "terms": [
+  "haemostasis",
+  "inflammation",
+  "proliferation",
+  "granulation tissue",
+  "maturation",
+  "scar tissue"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Haemostasis",
+  "Inflammation",
+  "Proliferation",
+  "Maturation"
+ ],
+ "steps": [
+  {
+   "label": "Haemostasis",
+   "note": "clot stops bleeding"
+  },
+  {
+   "label": "Inflammation",
+   "note": "clear debris, microbes"
+  },
+  {
+   "label": "Proliferation",
+   "note": "granulation tissue"
+  },
+  {
+   "label": "Maturation",
+   "note": "scar strengthens"
+  }
+ ]
+}

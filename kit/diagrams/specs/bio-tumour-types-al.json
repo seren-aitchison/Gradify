@@ -26,5 +26,12 @@
    "id": "onlyMalignantSpreads",
    "text": "only malignant tumours spread"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Cellular pathology",
+   "unit": "u02"
+  }
  ]
 }

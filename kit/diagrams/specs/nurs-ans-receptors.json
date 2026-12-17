@@ -1,0 +1,67 @@
+{
+ "id": "nurs-ans-receptors",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Autonomic nervous system",
+ "title": "Receptors and the medicines that act on them",
+ "caption": "Knowing the receptor predicts the side effect: a non-selective beta-blocker also blocks beta-2 in the airways, so it can cause bronchospasm in asthma.",
+ "alt": "Four boxes. Beta-1, mainly in the heart: beta-blockers such as bisoprolol slow it. Beta-2, mainly in the airways: agonists such as salbutamol dilate them, with tremor and fast heart rate. Alpha-1, in vessel walls: constricts vessels. Muscarinic, parasympathetic targets: antimuscarinics such as atropine or hyoscine speed the heart and dry secretions, causing dry mouth, constipation, retention and confusion.",
+ "description": [
+  "Beta-1 (heart): beta-blockers (bisoprolol) slow it and lower BP.",
+  "Beta-2 (airways): salbutamol dilates them; tremor, tachycardia. Non-selective beta-blockers can cause bronchospasm.",
+  "Alpha-1 (vessel walls): vasoconstriction.",
+  "Muscarinic (acetylcholine): antimuscarinics (atropine, hyoscine): faster heart, fewer secretions; dry mouth, constipation, retention, confusion."
+ ],
+ "terms": [
+  "Beta-1",
+  "beta-2",
+  "alpha-1",
+  "muscarinic",
+  "bisoprolol",
+  "salbutamol",
+  "atropine",
+  "hyoscine",
+  "bronchospasm"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "expect": [
+  "Beta-1: heart",
+  "Beta-2: airways",
+  "Alpha-1: vessel walls",
+  "Muscarinic"
+ ],
+ "blocks": [
+  {
+   "label": "Beta-1: heart",
+   "col": 0,
+   "row": 0,
+   "note": "bisoprolol blocks: slower heart, lower BP",
+   "colour": "a1"
+  },
+  {
+   "label": "Beta-2: airways",
+   "col": 1,
+   "row": 0,
+   "note": "salbutamol stimulates: airways open; tremor",
+   "colour": "a4"
+  },
+  {
+   "label": "Alpha-1: vessel walls",
+   "col": 0,
+   "row": 1,
+   "note": "stimulation constricts vessels",
+   "colour": "a5"
+  },
+  {
+   "label": "Muscarinic",
+   "col": 1,
+   "row": 1,
+   "note": "atropine, hyoscine block: dry mouth, retention, confusion",
+   "colour": "a3"
+  }
+ ]
+}

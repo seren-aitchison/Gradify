@@ -16,10 +16,12 @@ H: Directional terms
 - **Medial** (towards the midline) and **lateral** (away from it).
 - **Proximal** (closer to where a limb attaches to the trunk) and **distal** (further away): a wound on the forearm is distal to the elbow.
 - **Superficial** (towards the surface) and **deep**.
+D: nurs-direction-pairs
 H: Planes and sections
 - **Sagittal**: divides the body into left and right parts (the **midsagittal** plane into equal halves).
 - **Coronal** (frontal): divides it into anterior and posterior parts.
 - **Transverse** (horizontal): divides it into superior and inferior parts; the plane of most CT images.
+D: nurs-body-planes
 H: Cavities, regions and quadrants
 - **Dorsal cavity**: cranial cavity (brain) and vertebral canal (spinal cord).
 - **Ventral cavity**: thoracic cavity (lungs, heart in the mediastinum), separated by the diaphragm from the abdominopelvic cavity.
@@ -58,16 +60,19 @@ H: Cell structure
 - **Ribosomes and endoplasmic reticulum**: make proteins (rough ER) and lipids (smooth ER).
 - **Golgi apparatus**: modifies, packages and exports proteins.
 - **Lysosomes**: contain enzymes that break down waste and worn-out structures.
+D: bio-animal-cell
 H: Movement across membranes
 - **Diffusion**: movement from higher to lower concentration, without energy (oxygen and carbon dioxide in the lungs).
 - **Osmosis**: movement of water across a semi-permeable membrane towards the higher solute concentration.
 - **Facilitated diffusion**: down a gradient, through carrier or channel proteins (glucose into most cells).
 - **Active transport**: against a gradient, using ATP (the sodium-potassium pump keeps sodium high outside and potassium high inside cells).
+D: nurs-membrane-transport
 H: The four tissue types
 - **Epithelial**: covers surfaces and lines cavities and glands (skin, gut lining, airways).
 - **Connective**: supports and binds (bone, cartilage, tendons, adipose tissue, blood).
 - **Muscle**: skeletal, cardiac and smooth.
 - **Nervous**: neurones and supporting glial cells.
+D: nurs-tissue-types
 H: Growth, repair and why it matters
 P: Cells divide by **mitosis** for growth and repair. Tissues differ in their ability to regenerate: epithelium and liver regenerate well, cardiac muscle and most neurones hardly at all, so a heart attack or stroke leaves permanent damage replaced by scar tissue. Understanding osmosis explains why intravenous fluids must be carefully chosen, and why cells swell or shrink when the fluid around them changes.
 K: Cells keep their internal environment stable by controlling membrane transport; tissues share structure and function, and differ in how well they repair.
@@ -131,11 +136,13 @@ H: Structure
 - **Epidermis**: stratified squamous epithelium with no blood vessels; cells are made in the basal layer and move up to form a tough, waterproof layer of keratin. Contains melanocytes (pigment) and Langerhans cells (immunity).
 - **Dermis**: connective tissue containing collagen and elastin, blood vessels, nerves and sensory receptors, hair follicles, sweat and sebaceous glands.
 - **Hypodermis** (subcutaneous layer): adipose and connective tissue that insulates, cushions and anchors the skin.
+D: nurs-skin-layers
 H: Functions
 - **Protection**: a physical barrier against micro-organisms, chemicals and water loss; an acid surface; immune cells.
 - **Temperature regulation**: sweating, and dilation or constriction of dermal blood vessels.
 - **Sensation**: touch, pressure, pain and temperature receptors.
 - **Vitamin D synthesis** in sunlight, and **absorption** of some medicines (transdermal patches).
+D: bio-gcse-skin-temperature
 H: Skin through life and in illness
 - Older skin is thinner, drier and slower to heal, with less subcutaneous fat; it tears and breaks down more easily.
 - Infants' skin is thin and absorbs substances readily.
@@ -179,8 +186,11 @@ H: Bone structure
 H: Joints
 - **Fibrous** (immovable, such as skull sutures), **cartilaginous** (slightly movable, such as intervertebral discs) and **synovial** (freely movable).
 - Synovial joints have articular cartilage, a capsule and synovial fluid. Types include **hinge** (elbow, knee), **ball and socket** (hip, shoulder) and **pivot** (between the first two neck vertebrae).
+D: bio-elbow-joint
+D: nurs-joint-types
 H: Remodelling, healing and osteoporosis
 P: Bone is constantly remodelled by osteoblasts and osteoclasts, influenced by weight-bearing, calcium, vitamin D and hormones (oestrogen, testosterone, parathyroid hormone). Fractures heal through haematoma, soft callus, hard callus and remodelling over weeks to months. In **osteoporosis**, breakdown exceeds formation, bones become fragile, and a fall from standing height can cause a fracture (a **fragility fracture**), most often of the hip, wrist or vertebrae. Immobility itself causes bone loss, one reason to keep people moving.
+D: nurs-fracture-healing
 K: Bone is living tissue that supports, protects, stores minerals and makes blood; remodelling explains healing and osteoporosis.
 !: Assuming bone is inert. It is constantly remodelled, and immobility, steroids and low oestrogen all weaken it.
 T: Osteoblast | A cell that forms new bone
@@ -289,6 +299,8 @@ H: Regions of the brain
 - **Cerebellum**: coordination, balance and fine movement.
 - **Brainstem** (midbrain, pons, medulla): breathing, heart rate, blood pressure, consciousness and many cranial nerve functions.
 - **Hypothalamus**: temperature, thirst, hunger and control of the pituitary gland.
+D: nurs-brain-regions
+D: bio-gcse-brain
 H: Protection
 - The **skull** and the **meninges**: dura mater, arachnoid mater and pia mater.
 - **Cerebrospinal fluid (CSF)** cushions the brain and cord.
@@ -326,10 +338,12 @@ H: Two divisions
 - **Sympathetic** ("fight or flight"): raises heart rate and contractility, dilates the pupils and bronchioles, constricts most blood vessels, diverts blood to muscles, raises blood glucose, and slows digestion and bladder emptying.
 - **Parasympathetic** ("rest and digest"): slows the heart, constricts the pupils, increases gut movement and secretions, and promotes bladder emptying. The **vagus nerve** carries much of it.
 - Most organs receive both, and the balance between them sets their activity.
+D: nurs-ans-compare
 H: Neurotransmitters and receptors
 - Sympathetic nerves mainly release **noradrenaline** onto **alpha and beta adrenergic** receptors; the adrenal medulla releases **adrenaline** into the blood.
 - Parasympathetic nerves release **acetylcholine** onto **muscarinic** receptors.
 - **Beta-1** receptors are mainly in the heart; **beta-2** in the airways and some vessels; **alpha-1** in vessel walls.
+D: nurs-ans-receptors
 H: Medicines that act here
 - **Beta-blockers** (such as bisoprolol) slow the heart and lower blood pressure, and non-selective ones can cause bronchospasm in asthma.
 - **Beta-2 agonists** (such as salbutamol) dilate the airways and can cause tremor and a fast heart rate.
@@ -640,6 +654,7 @@ H: Structures
 - The **urethra** carries urine out; the internal sphincter is involuntary and the external sphincter voluntary. The female urethra is short (about 4 cm), which partly explains why urinary tract infections are more common in women; the male urethra is about 20 cm and passes through the prostate.
 H: Micturition
 P: As the bladder fills, stretch receptors send signals to the spinal cord and brain. When it is convenient, the brain allows the reflex: the detrusor contracts (parasympathetic) and the sphincters relax. Brain or spinal cord damage, medicines (such as antimuscarinics and opioids) and an enlarged prostate can all disturb this.
+D: nurs-micturition
 H: Normal urine
 - Usually pale yellow and clear; colour varies with hydration, food and medicines.
 - Normally contains no glucose, blood or significant protein. Urinalysis can show these, but positive leucocytes and nitrites in older people are common without infection, so dipsticks aren't used to diagnose urinary infection in people over 65.
@@ -647,6 +662,7 @@ H: Common problems
 - **Urinary tract infection**: frequency, urgency, pain on passing urine; in older people, new confusion may be the only sign, but confusion has many causes.
 - **Urinary retention**: inability to empty the bladder, causing pain, a palpable bladder and overflow leakage; a bladder scan helps assess it.
 - **Incontinence**: stress (leakage on coughing), urge (sudden need), overflow (from retention) or functional (difficulty reaching the toilet).
+D: nurs-incontinence-types
 K: Urine is stored in the bladder and released by a reflex under voluntary control; infection, retention and incontinence are common and assessable.
 !: Using a urine dipstick to diagnose infection in a person over 65. It is unreliable in this group; follow national and local guidance.
 T: Detrusor muscle | The smooth muscle of the bladder wall that contracts to empty it
@@ -800,10 +816,12 @@ H: Structures
 - **Lymph nodes** filter lymph and contain lymphocytes; groups are found in the neck, armpits (axillae) and groin.
 - Lymph drains into the veins near the heart through the **thoracic duct** and right lymphatic duct.
 - **Lymphoid organs**: the spleen (filters blood, removes old red cells, contains lymphocytes), thymus (where T cells mature, mainly in childhood), tonsils and gut-associated lymphoid tissue.
+D: nurs-lymph-pathway
 H: Functions
 - **Fluid return**: several litres of fluid a day leave the capillaries and aren't reabsorbed directly; the lymphatics return it to the circulation.
 - **Fat absorption**: lacteals in the small intestine absorb fats.
 - **Immunity**: antigens are filtered and presented to lymphocytes in the nodes.
+D: bio-tissue-fluid-al
 H: In practice
 - **Swollen, tender lymph nodes** often show a nearby infection; hard, painless, enlarging nodes need medical assessment because they can indicate cancer.
 - Cancer can spread through lymph, so nodes may be removed or treated, for example in breast cancer.
@@ -881,6 +899,7 @@ H: Potassium
 - **Hypokalaemia**: weakness, cramps, constipation, arrhythmias; caused by diuretics, vomiting and diarrhoea.
 - **Hyperkalaemia**: can cause dangerous arrhythmias and cardiac arrest, often with few symptoms; caused by kidney injury, some medicines (such as ACE inhibitors and potassium-sparing diuretics), and also falsely by a haemolysed sample.
 - Concentrated potassium for IV use is a high-risk medicine, stored and given under strict controls.
+D: nurs-sodium-potassium
 H: Calcium and magnesium
 - **Calcium**: bones, muscle contraction, nerve function and clotting. Low calcium causes tingling and muscle spasms; high calcium causes thirst, constipation, confusion and abdominal pain.
 - **Magnesium**: works with potassium and calcium; low magnesium makes low potassium hard to correct and increases arrhythmia risk.
@@ -916,11 +935,13 @@ H: Three lines of defence
 - **Buffers** act within seconds: the **bicarbonate** buffer system mops up hydrogen ions.
 - **Lungs** act within minutes: breathing faster and deeper blows off **carbon dioxide** (an acid in solution); breathing slower retains it.
 - **Kidneys** act over hours to days: excreting hydrogen ions and reabsorbing or making bicarbonate.
+D: nurs-ph-defences
 H: Four basic disturbances
 - **Respiratory acidosis**: carbon dioxide retained by under-breathing (opioid toxicity, exhaustion, severe COPD).
 - **Respiratory alkalosis**: carbon dioxide blown off by over-breathing (anxiety, pain, early sepsis, pulmonary embolism).
 - **Metabolic acidosis**: acid gained or bicarbonate lost (diabetic ketoacidosis, lactic acidosis in shock or sepsis, kidney failure, severe diarrhoea).
 - **Metabolic alkalosis**: acid lost or bicarbonate gained (prolonged vomiting, some diuretics).
+D: nurs-acid-base-disturbances
 H: Compensation
 P: The system not causing the problem tries to correct it. In metabolic acidosis, the lungs compensate by deep, fast breathing (in diabetic ketoacidosis this is called Kussmaul breathing). A fast respiratory rate can therefore be a sign of a metabolic problem, not only a lung one. Arterial or venous blood gases measure pH, carbon dioxide, bicarbonate and lactate; interpreting them is a skill developed with further training.
 K: The lungs control carbon dioxide and the kidneys control bicarbonate; a rapid respiratory rate may be compensating for metabolic acidosis.
@@ -988,11 +1009,13 @@ H: From injury to perception
 - **Transmission**: signals travel along nerve fibres (fast A-delta fibres for sharp, well-localised pain; slower C fibres for dull, aching pain) to the spinal cord and up to the brain.
 - **Perception**: the brain interprets the signal as pain, shaped by attention, emotion, memory, culture and expectations.
 - **Modulation**: the brain and spinal cord can dampen or amplify signals, for example through the body's own opioids (endorphins). This is the basis of the **gate control** idea, and why distraction, touch and reassurance can help.
+D: nurs-pain-pathway
 H: Types of pain
 - **Nociceptive**: from tissue damage or inflammation (a fracture, a surgical wound).
 - **Neuropathic**: from damage to the nervous system itself; often burning, shooting or electric, with numbness or tingling (diabetic neuropathy, shingles, nerve injury).
 - **Nociplastic**: from altered pain processing without clear tissue or nerve damage (as in fibromyalgia).
 - **Acute pain** has a clear cause and usually resolves; **chronic pain** persists beyond normal healing (often defined as more than three months) and affects mood, sleep and function.
+D: nurs-pain-types
 H: Why it matters for treatment
 - **NSAIDs** reduce prostaglandin production at the site of injury.
 - **Opioids** act on opioid receptors in the spinal cord and brain.
@@ -1030,6 +1053,7 @@ H: Infants and children
 - **Higher proportion of body water** and immature kidneys: dehydration develops quickly.
 - Children often **compensate well** and then deteriorate suddenly; a rising heart rate and breathing rate are important early signs.
 - Medicine doses are usually calculated by weight or age.
+D: nurs-children-differences
 H: Older age
 - **Cardiovascular**: stiffer arteries (higher systolic pressure), reduced cardiac reserve, more postural hypotension.
 - **Respiratory**: reduced lung elasticity and cough reflex; higher risk of pneumonia.
@@ -1038,6 +1062,7 @@ H: Older age
 - **Skin**: thinner, drier and slower to heal.
 - **Nervous system**: slower reaction times, altered sleep; dementia is **not** a normal part of ageing.
 - **Immune**: reduced response, so infections may present atypically (confusion, falls, reduced mobility) and fever may be absent.
+D: nurs-older-age-changes
 H: Normal ageing or illness?
 P: New confusion, falls, incontinence or loss of mobility are not "just age" and need assessment for a cause, such as infection, medicines, dehydration or constipation. Frailty describes reduced reserve across systems, so minor stressors cause major decline. Medicines review is important because of altered metabolism and kidney function.
 K: Children have faster rates, narrower airways and less reserve against fluid loss; older people have reduced reserve and atypical presentations. Neither group should be assessed against adult norms alone.
@@ -1069,6 +1094,7 @@ H: Cell adaptations
 - **Hyperplasia**: cells multiply (the endometrium in each cycle; prostate enlargement).
 - **Atrophy**: cells shrink (muscle in immobility).
 - **Metaplasia**: one cell type replaced by another (airway lining in smokers); can precede cancer.
+D: nurs-cell-adaptations
 H: Injury and death
 - Causes: lack of oxygen (**ischaemia** and hypoxia), toxins, infection, physical damage, immune reactions, nutritional deficiency.
 - **Reversible injury**: cells swell but recover if the cause is removed quickly.
@@ -1076,11 +1102,13 @@ H: Injury and death
 - **Apoptosis**: programmed, orderly cell death without inflammation; it removes old or damaged cells and its failure contributes to cancer.
 H: Healing and repair
 P: Tissue heals by **regeneration** (replacing like with like, in tissues that can divide) or **repair** with scar tissue. Healing passes through haemostasis, inflammation, proliferation (granulation tissue) and maturation. Poor blood supply, infection, malnutrition, diabetes, smoking and some medicines slow it.
+D: nurs-healing-phases
 H: Neoplasia
 - A **neoplasm** (tumour) is abnormal, uncontrolled growth of cells from genetic changes.
 - **Benign** tumours grow slowly, are well-defined and don't invade or spread, though they can still cause harm by pressure.
 - **Malignant** tumours (cancers) invade surrounding tissue and can **metastasise** through blood or lymph.
 - Cancers are named by tissue of origin, for example **carcinoma** (epithelium) and **sarcoma** (connective tissue).
+D: bio-tumour-types-al
 K: Cells adapt, recover, or die by necrosis or apoptosis; malignant tumours invade and spread, benign ones don't.
 !: Assuming "benign" means harmless. Benign tumours can still cause serious harm by pressing on structures, such as in the brain.
 T: Necrosis | Uncontrolled cell death that provokes inflammation

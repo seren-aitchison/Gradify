@@ -1,0 +1,66 @@
+{
+ "id": "nurs-acid-base-disturbances",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Acid-base balance",
+ "title": "Four acid-base disturbances",
+ "caption": "The cause is either breathing (respiratory) or everything else (metabolic). The other system compensates: in diabetic ketoacidosis, deep fast Kussmaul breathing blows off CO2.",
+ "alt": "A two-by-two grid. Respiratory acidosis: CO2 retained by under-breathing, such as opioid toxicity or severe COPD. Respiratory alkalosis: CO2 blown off by over-breathing, such as anxiety, pain or pulmonary embolism. Metabolic acidosis: acid gained or bicarbonate lost, such as DKA, lactic acidosis or kidney failure. Metabolic alkalosis: acid lost or bicarbonate gained, such as prolonged vomiting.",
+ "description": [
+  "Respiratory acidosis: CO2 retained: opioid toxicity, exhaustion, severe COPD.",
+  "Respiratory alkalosis: CO2 blown off: anxiety, pain, early sepsis, PE.",
+  "Metabolic acidosis: acid gained or bicarbonate lost: DKA, lactic acidosis, kidney failure, severe diarrhoea.",
+  "Metabolic alkalosis: acid lost or bicarbonate gained: prolonged vomiting, some diuretics."
+ ],
+ "terms": [
+  "Respiratory acidosis",
+  "Respiratory alkalosis",
+  "Metabolic acidosis",
+  "Metabolic alkalosis",
+  "Kussmaul",
+  "opioid",
+  "vomiting",
+  "diabetic ketoacidosis"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 82,
+ "expect": [
+  "Respiratory acidosis",
+  "Respiratory alkalosis",
+  "Metabolic acidosis",
+  "Metabolic alkalosis"
+ ],
+ "blocks": [
+  {
+   "label": "Respiratory acidosis",
+   "col": 0,
+   "row": 0,
+   "note": "CO₂ kept: opioids, exhaustion, COPD",
+   "colour": "a3"
+  },
+  {
+   "label": "Respiratory alkalosis",
+   "col": 1,
+   "row": 0,
+   "note": "CO₂ blown off: anxiety, pain, PE",
+   "colour": "a1"
+  },
+  {
+   "label": "Metabolic acidosis",
+   "col": 0,
+   "row": 1,
+   "note": "acid gained: DKA, lactate, kidney failure",
+   "colour": "a3"
+  },
+  {
+   "label": "Metabolic alkalosis",
+   "col": 1,
+   "row": 1,
+   "note": "acid lost: prolonged vomiting",
+   "colour": "a1"
+  }
+ ]
+}

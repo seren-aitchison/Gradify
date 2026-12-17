@@ -1,0 +1,69 @@
+{
+ "id": "nurs-older-age-changes",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Age-related physiological changes",
+ "title": "How the body changes in older age",
+ "caption": "These changes reduce reserve, so illness presents differently: infection may show as confusion, falls or reduced mobility, with no fever. New confusion or falls are never \"just age\".",
+ "alt": "Older age in the centre with six system changes: cardiovascular, stiffer arteries and postural hypotension; respiratory, weaker cough and pneumonia risk; renal, lower function so medicines accumulate; musculoskeletal, sarcopenia and bone loss; skin, thinner and slower to heal; immune, atypical presentation without fever.",
+ "description": [
+  "Cardiovascular: stiffer arteries, higher systolic pressure, postural hypotension.",
+  "Respiratory: less elastic lungs, weaker cough; pneumonia risk.",
+  "Renal: lower function; medicines accumulate; less thirst.",
+  "Musculoskeletal: sarcopenia, bone loss.",
+  "Skin: thinner, drier, slower to heal.",
+  "Immune: weaker response; atypical presentation; fever may be absent.",
+  "Dementia is not a normal part of ageing."
+ ],
+ "terms": [
+  "Cardiovascular",
+  "postural hypotension",
+  "Respiratory",
+  "Renal",
+  "accumulate",
+  "sarcopenia",
+  "Skin",
+  "Immune",
+  "atypically",
+  "a normal part of ageing"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Older age",
+  "note": "less reserve in every system"
+ },
+ "arms": [
+  {
+   "label": "Heart and vessels",
+   "note": "stiff arteries; postural drop",
+   "dir": 0
+  },
+  {
+   "label": "Lungs",
+   "note": "weaker cough; pneumonia",
+   "dir": 60
+  },
+  {
+   "label": "Kidneys",
+   "note": "medicines accumulate; less thirst",
+   "dir": 120
+  },
+  {
+   "label": "Muscle and bone",
+   "note": "sarcopenia; bone loss",
+   "dir": 180
+  },
+  {
+   "label": "Skin",
+   "note": "thin; slow to heal",
+   "dir": 240
+  },
+  {
+   "label": "Immunity",
+   "note": "atypical; may be no fever",
+   "dir": 300
+  }
+ ]
+}

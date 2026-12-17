@@ -1,0 +1,50 @@
+{
+ "id": "nurs-skin-layers",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "The integumentary system",
+ "title": "The layers of the skin",
+ "caption": "Pressure, friction and moisture damage these layers from the outside in. The deeper the damage, the slower the healing.",
+ "alt": "Three stacked layers from the surface down: epidermis, avascular stratified epithelium with keratin, melanocytes and Langerhans cells; dermis, collagen and elastin with blood vessels, nerves, hair follicles and glands; hypodermis, fat and connective tissue that insulates, cushions and anchors.",
+ "description": [
+  "Epidermis: stratified squamous epithelium, no blood vessels; keratin; melanocytes and Langerhans cells.",
+  "Dermis: collagen, elastin, blood vessels, nerves, receptors, hair follicles, sweat and sebaceous glands.",
+  "Hypodermis: adipose and connective tissue: insulates, cushions, anchors."
+ ],
+ "terms": [
+  "Epidermis",
+  "Dermis",
+  "Hypodermis",
+  "keratin",
+  "melanocytes",
+  "collagen",
+  "sebaceous",
+  "adipose"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Epidermis",
+  "Dermis",
+  "Hypodermis"
+ ],
+ "arrowLabel": "deeper",
+ "items": [
+  {
+   "label": "Epidermis",
+   "detail": "no blood vessels; keratin; melanocytes",
+   "colour": "a3"
+  },
+  {
+   "label": "Dermis",
+   "detail": "collagen, vessels, nerves, glands, follicles",
+   "colour": "a2"
+  },
+  {
+   "label": "Hypodermis",
+   "detail": "fat: insulates, cushions, anchors",
+   "colour": "a5"
+  }
+ ]
+}

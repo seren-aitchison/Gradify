@@ -1,0 +1,65 @@
+{
+ "id": "nurs-children-differences",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Age-related physiological changes",
+ "title": "Why children are different",
+ "caption": "Children often compensate well, then deteriorate suddenly. A rising heart rate and breathing rate are important early signs, judged against age-specific charts.",
+ "alt": "Four boxes. Higher normal heart and breathing rates, falling with age. Narrow airways, so small swelling obstructs. Larger surface area for their weight, so faster heat and fluid loss. More body water and immature kidneys, so dehydration develops quickly.",
+ "description": [
+  "Higher normal heart and respiratory rates, falling with age: use age-specific charts.",
+  "Narrow airways: a little swelling or secretion obstructs.",
+  "Larger surface area to body weight: faster heat and fluid loss.",
+  "More body water, immature kidneys: rapid dehydration.",
+  "Compensate well, then deteriorate suddenly."
+ ],
+ "terms": [
+  "Higher normal heart and respiratory rates",
+  "Airways",
+  "surface area",
+  "body water",
+  "compensate well",
+  "age-specific charts"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "expect": [
+  "Faster normal rates",
+  "Narrow airways",
+  "Large surface area",
+  "More body water"
+ ],
+ "blocks": [
+  {
+   "label": "Faster normal rates",
+   "col": 0,
+   "row": 0,
+   "note": "use age-specific charts",
+   "colour": "a1"
+  },
+  {
+   "label": "Narrow airways",
+   "col": 1,
+   "row": 0,
+   "note": "a little swelling obstructs",
+   "colour": "a3"
+  },
+  {
+   "label": "Large surface area",
+   "col": 2,
+   "row": 0,
+   "note": "lose heat and fluid fast",
+   "colour": "a4"
+  },
+  {
+   "label": "More body water",
+   "col": 3,
+   "row": 0,
+   "note": "immature kidneys: quick dehydration",
+   "colour": "a5"
+  }
+ ]
+}

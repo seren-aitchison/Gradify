@@ -1,0 +1,49 @@
+{
+ "id": "nurs-micturition",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Urinary system",
+ "title": "Passing urine: the micturition reflex",
+ "caption": "Brain or spinal cord damage, medicines such as antimuscarinics and opioids, and constipation can all disrupt this reflex, causing retention or incontinence.",
+ "alt": "A chain of four steps: the bladder fills and stretch receptors signal; the urge usually begins at about 150 to 300 mL; the brain allows the reflex when it is convenient; the detrusor contracts under parasympathetic control and the sphincters relax.",
+ "description": [
+  "Bladder fills; stretch receptors signal to the spinal cord and brain.",
+  "Urge usually starts at about 150–300 mL; capacity about 400–600 mL.",
+  "The brain allows the reflex when convenient.",
+  "Detrusor contracts (parasympathetic); sphincters relax."
+ ],
+ "terms": [
+  "stretch receptors",
+  "150–300 mL",
+  "detrusor",
+  "parasympathetic",
+  "sphincters",
+  "400–600 mL"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Filling",
+  "Urge",
+  "Brain allows",
+  "Voiding"
+ ],
+ "steps": [
+  {
+   "label": "Filling",
+   "note": "stretch receptors signal"
+  },
+  {
+   "label": "Urge",
+   "note": "from about 150–300 mL"
+  },
+  {
+   "label": "Brain allows",
+   "note": "when convenient"
+  },
+  {
+   "label": "Voiding",
+   "note": "detrusor contracts; sphincters relax"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "nurs-pain-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Pain physiology",
+ "title": "From injury to pain",
+ "caption": "Pain can be changed at every step, which is why different analgesics work in different places: NSAIDs at the site, local anaesthetics on the nerve, opioids in the spinal cord and brain.",
+ "alt": "A chain of four steps: transduction, nociceptors respond to damage and chemicals such as prostaglandins; transmission, along fast A-delta and slow C fibres to the spinal cord and brain; perception, the brain interprets it, shaped by emotion and expectation; modulation, the brain and cord dampen or amplify it, for example with endorphins.",
+ "description": [
+  "Transduction: nociceptors respond to heat, pressure, prostaglandins, bradykinin. NSAIDs act here.",
+  "Transmission: A-delta (sharp) and C fibres (dull) to the cord and brain. Local anaesthetics block it.",
+  "Perception: the brain interprets, shaped by attention, emotion, memory, culture.",
+  "Modulation: endorphins and gate control dampen or amplify. Opioids act here."
+ ],
+ "terms": [
+  "Transduction",
+  "nociceptors",
+  "prostaglandins",
+  "Transmission",
+  "A-delta",
+  "C fibres",
+  "Perception",
+  "Modulation",
+  "endorphins",
+  "gate control",
+  "NSAIDs",
+  "Opioids",
+  "Local anaesthetics"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Transduction",
+  "Transmission",
+  "Perception",
+  "Modulation"
+ ],
+ "steps": [
+  {
+   "label": "Transduction",
+   "note": "nociceptors; NSAIDs act here"
+  },
+  {
+   "label": "Transmission",
+   "note": "A-delta and C fibres; local anaesthetics"
+  },
+  {
+   "label": "Perception",
+   "note": "brain: emotion, memory, culture"
+  },
+  {
+   "label": "Modulation",
+   "note": "endorphins, gate; opioids"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "nurs-pain-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Pain physiology",
+ "title": "Three mechanisms of pain",
+ "caption": "The mechanism guides treatment: neuropathic pain responds poorly to standard analgesics, so some antidepressants and anticonvulsants are used.",
+ "alt": "Three boxes. Nociceptive: tissue damage or inflammation, such as a fracture or surgical wound. Neuropathic: damage to the nervous system, often burning, shooting or electric, such as diabetic neuropathy or shingles. Nociplastic: altered pain processing without clear damage, as in fibromyalgia.",
+ "description": [
+  "Nociceptive: tissue damage or inflammation: fracture, surgical wound.",
+  "Neuropathic: nerve damage; burning, shooting, electric: diabetic neuropathy, shingles.",
+  "Nociplastic: altered processing without clear damage: fibromyalgia."
+ ],
+ "terms": [
+  "Nociceptive",
+  "Neuropathic",
+  "Nociplastic",
+  "burning, shooting or electric",
+  "fibromyalgia",
+  "diabetic neuropathy",
+  "antidepressants and anticonvulsants"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "expect": [
+  "Nociceptive",
+  "Neuropathic",
+  "Nociplastic"
+ ],
+ "blocks": [
+  {
+   "label": "Nociceptive",
+   "col": 0,
+   "row": 0,
+   "note": "tissue damage: fracture, wound",
+   "colour": "a3"
+  },
+  {
+   "label": "Neuropathic",
+   "col": 1,
+   "row": 0,
+   "note": "nerve damage: burning, shooting; shingles",
+   "colour": "a5"
+  },
+  {
+   "label": "Nociplastic",
+   "col": 2,
+   "row": 0,
+   "note": "altered processing: fibromyalgia",
+   "colour": "a4"
+  }
+ ]
+}

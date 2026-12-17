@@ -26,5 +26,12 @@
    "id": "inOrder",
    "text": "the steps are in order"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Lymphatic system",
+   "unit": "u02"
+  }
  ]
 }

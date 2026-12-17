@@ -1,0 +1,75 @@
+{
+ "id": "nurs-sodium-potassium",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Electrolytes",
+ "title": "Sodium and potassium: low, normal, high",
+ "caption": "Reference ranges vary between laboratories. A very abnormal potassium is an emergency even if the patient looks well, though a haemolysed sample can falsely raise it.",
+ "alt": "A table with two rows. Sodium, mainly extracellular, normal about 135 to 145 mmol/L: low causes confusion, headache and seizures and must be corrected slowly; high, usually water loss, causes thirst and confusion. Potassium, mainly intracellular, normal about 3.5 to 5.3 mmol/L: low causes weakness, cramps and arrhythmias; high causes dangerous arrhythmias, often with few symptoms.",
+ "description": [
+  "Sodium, normal about 135–145 mmol/L. Low: confusion, headache, nausea, seizures; correct slowly. High: usually water loss; thirst, confusion.",
+  "Potassium, normal about 3.5–5.3 mmol/L. Low: weakness, cramps, constipation, arrhythmias. High: dangerous arrhythmias, few symptoms; check for haemolysis."
+ ],
+ "terms": [
+  "135–145 mmol/L",
+  "3.5–5.3 mmol/L",
+  "Hyponatraemia",
+  "Hypernatraemia",
+  "Hypokalaemia",
+  "Hyperkalaemia",
+  "haemolysed",
+  "extracellular",
+  "intracellular"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Low sodium",
+   "col": 0,
+   "row": 0,
+   "note": "confusion, headache, seizures; correct slowly",
+   "colour": "a1"
+  },
+  {
+   "label": "Sodium 135–145",
+   "col": 1,
+   "row": 0,
+   "note": "mmol/L; outside cells",
+   "colour": "good"
+  },
+  {
+   "label": "High sodium",
+   "col": 2,
+   "row": 0,
+   "note": "water loss: thirst, confusion",
+   "colour": "a3"
+  },
+  {
+   "label": "Low potassium",
+   "col": 0,
+   "row": 1,
+   "note": "weakness, cramps, arrhythmias",
+   "colour": "a1"
+  },
+  {
+   "label": "Potassium 3.5–5.3",
+   "col": 1,
+   "row": 1,
+   "note": "mmol/L; inside cells",
+   "colour": "good"
+  },
+  {
+   "label": "High potassium",
+   "col": 2,
+   "row": 1,
+   "note": "arrhythmias, arrest; few symptoms",
+   "colour": "bad"
+  }
+ ]
+}

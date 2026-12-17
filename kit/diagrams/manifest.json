@@ -131845,7 +131845,13 @@
   ],
   "course": "nursing",
   "lesson": "Continence care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Urinary system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -131858,6 +131864,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Urinary system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -137187,6 +137198,1169 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-acid-base-disturbances": {
+  "title": "Four acid-base disturbances",
+  "caption": "The cause is either breathing (respiratory) or everything else (metabolic). The other system compensates: in diabetic ketoacidosis, deep fast Kussmaul breathing blows off CO2.",
+  "alt": "A two-by-two grid. Respiratory acidosis: CO2 retained by under-breathing, such as opioid toxicity or severe COPD. Respiratory alkalosis: CO2 blown off by over-breathing, such as anxiety, pain or pulmonary embolism. Metabolic acidosis: acid gained or bicarbonate lost, such as DKA, lactic acidosis or kidney failure. Metabolic alkalosis: acid lost or bicarbonate gained, such as prolonged vomiting.",
+  "description": [
+   "Respiratory acidosis: CO2 retained: opioid toxicity, exhaustion, severe COPD.",
+   "Respiratory alkalosis: CO2 blown off: anxiety, pain, early sepsis, PE.",
+   "Metabolic acidosis: acid gained or bicarbonate lost: DKA, lactic acidosis, kidney failure, severe diarrhoea.",
+   "Metabolic alkalosis: acid lost or bicarbonate gained: prolonged vomiting, some diuretics."
+  ],
+  "course": "nursing",
+  "lesson": "Acid-base balance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Acid-base balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Metabolic acidosis, Metabolic alkalosis, Respiratory acidosis, Respiratory alkalosis"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ans-compare": {
+  "title": "Sympathetic and parasympathetic",
+  "caption": "Most organs receive both, and the balance sets their activity. The signs of sympathetic activation (fast pulse, pale clammy skin, big pupils) are seen in pain, fear, hypoglycaemia, shock and sepsis.",
+  "alt": "Two columns. Sympathetic, fight or flight, mainly noradrenaline: faster heart, dilated pupils and airways, constricted vessels, higher glucose, slower gut and bladder. Parasympathetic, rest and digest, acetylcholine via the vagus nerve: slower heart, constricted pupils, more gut movement and secretions, bladder emptying.",
+  "description": [
+   "Sympathetic (\"fight or flight\"): noradrenaline; heart faster and stronger; pupils and bronchioles dilate; most vessels constrict; glucose rises; digestion and bladder emptying slow.",
+   "Parasympathetic (\"rest and digest\"): acetylcholine, much via the vagus nerve; heart slows; pupils constrict; gut movement and secretions increase; bladder empties."
+  ],
+  "course": "nursing",
+  "lesson": "Autonomic nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Autonomic nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Parasympathetic: rest and digest, Sympathetic: fight or flight"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ans-receptors": {
+  "title": "Receptors and the medicines that act on them",
+  "caption": "Knowing the receptor predicts the side effect: a non-selective beta-blocker also blocks beta-2 in the airways, so it can cause bronchospasm in asthma.",
+  "alt": "Four boxes. Beta-1, mainly in the heart: beta-blockers such as bisoprolol slow it. Beta-2, mainly in the airways: agonists such as salbutamol dilate them, with tremor and fast heart rate. Alpha-1, in vessel walls: constricts vessels. Muscarinic, parasympathetic targets: antimuscarinics such as atropine or hyoscine speed the heart and dry secretions, causing dry mouth, constipation, retention and confusion.",
+  "description": [
+   "Beta-1 (heart): beta-blockers (bisoprolol) slow it and lower BP.",
+   "Beta-2 (airways): salbutamol dilates them; tremor, tachycardia. Non-selective beta-blockers can cause bronchospasm.",
+   "Alpha-1 (vessel walls): vasoconstriction.",
+   "Muscarinic (acetylcholine): antimuscarinics (atropine, hyoscine): faster heart, fewer secretions; dry mouth, constipation, retention, confusion."
+  ],
+  "course": "nursing",
+  "lesson": "Autonomic nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Autonomic nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Alpha-1: vessel walls, Beta-1: heart, Beta-2: airways, Muscarinic"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-body-planes": {
+  "title": "Three body planes",
+  "caption": "Each plane cuts the body a different way. Most CT images are transverse slices.",
+  "alt": "Three boxes. Sagittal: divides the body into left and right parts; the midsagittal plane into equal halves. Coronal or frontal: divides it into anterior and posterior parts. Transverse or horizontal: divides it into superior and inferior parts, the plane of most CT images.",
+  "description": [
+   "Sagittal: left and right parts (midsagittal: equal halves).",
+   "Coronal (frontal): anterior and posterior parts.",
+   "Transverse (horizontal): superior and inferior parts; most CT images."
+  ],
+  "course": "nursing",
+  "lesson": "Anatomical terminology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Anatomical terminology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Coronal, Sagittal, Transverse"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-brain-regions": {
+  "title": "What each brain region does",
+  "caption": "Knowing the regions explains the signs: a left-sided stroke can affect the right side of the body and language, and brainstem compression threatens breathing and consciousness.",
+  "alt": "Seven boxes: frontal lobe, planning, personality and voluntary movement; parietal lobe, sensation and spatial awareness; temporal lobe, hearing, memory and language comprehension; occipital lobe, vision; cerebellum, coordination and balance; brainstem, breathing, heart rate, blood pressure and consciousness; hypothalamus, temperature, thirst, hunger and the pituitary.",
+  "description": [
+   "Frontal: planning, personality, voluntary movement.",
+   "Parietal: sensation, spatial awareness.",
+   "Temporal: hearing, memory, language comprehension (left in most people).",
+   "Occipital: vision.",
+   "Cerebellum: coordination, balance, fine movement.",
+   "Brainstem: breathing, heart rate, blood pressure, consciousness.",
+   "Hypothalamus: temperature, thirst, hunger, pituitary control.",
+   "Each hemisphere mainly controls the opposite side."
+  ],
+  "course": "nursing",
+  "lesson": "Brain and spinal cord",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Brain and spinal cord"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Brainstem, Cerebellum, Each side: the opposite body, Frontal, Hypothalamus, Occipital, Parietal, Temporal"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cell-adaptations": {
+  "title": "Four ways cells adapt",
+  "caption": "Adaptations are responses to changed demand or injury. Metaplasia matters clinically because it can precede cancer.",
+  "alt": "A two-by-two grid. Hypertrophy: cells enlarge, such as heart muscle in long-standing high blood pressure. Hyperplasia: cells multiply, such as prostate enlargement. Atrophy: cells shrink, such as muscle in immobility. Metaplasia: one cell type replaced by another, such as airway lining in smokers.",
+  "description": [
+   "Hypertrophy: cells enlarge: heart muscle in long-standing hypertension.",
+   "Hyperplasia: cells multiply: endometrium; prostate enlargement.",
+   "Atrophy: cells shrink: muscle in immobility.",
+   "Metaplasia: one cell type replaced by another: airway lining in smokers; can precede cancer."
+  ],
+  "course": "nursing",
+  "lesson": "Cellular pathology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Cellular pathology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Atrophy, Hyperplasia, Hypertrophy, Metaplasia"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-children-differences": {
+  "title": "Why children are different",
+  "caption": "Children often compensate well, then deteriorate suddenly. A rising heart rate and breathing rate are important early signs, judged against age-specific charts.",
+  "alt": "Four boxes. Higher normal heart and breathing rates, falling with age. Narrow airways, so small swelling obstructs. Larger surface area for their weight, so faster heat and fluid loss. More body water and immature kidneys, so dehydration develops quickly.",
+  "description": [
+   "Higher normal heart and respiratory rates, falling with age: use age-specific charts.",
+   "Narrow airways: a little swelling or secretion obstructs.",
+   "Larger surface area to body weight: faster heat and fluid loss.",
+   "More body water, immature kidneys: rapid dehydration.",
+   "Compensate well, then deteriorate suddenly."
+  ],
+  "course": "nursing",
+  "lesson": "Age-related physiological changes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Age-related physiological changes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Faster normal rates, Large surface area, More body water, Narrow airways"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-direction-pairs": {
+  "title": "Directional terms come in pairs",
+  "caption": "Every term assumes the anatomical position, and left and right are always the patient's. Precise terms make records safe: \"distal to the elbow\" says exactly where.",
+  "alt": "Five pairs of opposite terms: superior, towards the head, and inferior, towards the feet; anterior, front, and posterior, back; medial, towards the midline, and lateral, away from it; proximal, nearer the limb's attachment, and distal, further away; superficial, towards the surface, and deep.",
+  "description": [
+   "Superior (towards the head) and inferior (towards the feet).",
+   "Anterior or ventral (front) and posterior or dorsal (back).",
+   "Medial (towards the midline) and lateral (away from it).",
+   "Proximal (nearer where the limb attaches) and distal (further away): a forearm wound is distal to the elbow.",
+   "Superficial (towards the surface) and deep."
+  ],
+  "course": "nursing",
+  "lesson": "Anatomical terminology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Anatomical terminology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fracture-healing": {
+  "title": "How a fracture heals",
+  "caption": "Healing takes weeks to months and is slowed by smoking, poor nutrition, diabetes, steroids and movement at the fracture site.",
+  "alt": "A chain of four stages: haematoma, a blood clot forms at the break; soft callus, fibrous tissue and cartilage bridge the gap; hard callus, new bone replaces it; remodelling, osteoclasts and osteoblasts reshape the bone.",
+  "description": [
+   "Haematoma: a clot forms at the break.",
+   "Soft callus: fibrous tissue and cartilage bridge the gap.",
+   "Hard callus: woven bone replaces it.",
+   "Remodelling: osteoclasts and osteoblasts reshape the bone."
+  ],
+  "course": "nursing",
+  "lesson": "Skeletal system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Skeletal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Haematoma → Soft callus → Hard callus → Remodelling"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-healing-phases": {
+  "title": "Four phases of tissue healing",
+  "caption": "Poor blood supply, infection, malnutrition, diabetes, smoking and some medicines slow healing at one or more phases.",
+  "alt": "A chain of four phases: haemostasis, bleeding stops and a clot forms; inflammation, white cells clear debris and microbes; proliferation, granulation tissue fills the defect; maturation, scar tissue strengthens and remodels.",
+  "description": [
+   "Haemostasis: clotting stops bleeding.",
+   "Inflammation: white cells clear debris and microbes.",
+   "Proliferation: granulation tissue fills the defect.",
+   "Maturation: the scar strengthens and remodels."
+  ],
+  "course": "nursing",
+  "lesson": "Cellular pathology",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Cellular pathology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Haemostasis → Inflammation → Proliferation → Maturation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-joint-types": {
+  "title": "Three kinds of joint",
+  "caption": "Joints are classed by how much they move. Synovial joints move freely, and their cartilage and fluid are what arthritis damages.",
+  "alt": "Three boxes. Fibrous: immovable, such as skull sutures. Cartilaginous: slightly movable, such as intervertebral discs. Synovial: freely movable, with cartilage, a capsule and synovial fluid: hinge (elbow, knee), ball and socket (hip, shoulder), pivot (top of the neck).",
+  "description": [
+   "Fibrous: immovable: skull sutures.",
+   "Cartilaginous: slightly movable: intervertebral discs.",
+   "Synovial: freely movable: hinge (elbow, knee), ball and socket (hip, shoulder), pivot (first two neck vertebrae)."
+  ],
+  "course": "nursing",
+  "lesson": "Skeletal system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Skeletal system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Cartilaginous, Fibrous, Synovial"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-lymph-pathway": {
+  "title": "The route lymph takes",
+  "caption": "Several litres of fluid a day leave the capillaries and aren't reabsorbed directly. If this route is blocked, by surgery or radiotherapy to nodes for example, lymphoedema follows.",
+  "alt": "A chain of four steps: lymphatic capillaries collect excess tissue fluid as lymph; vessels with valves carry it, helped by muscles and breathing; lymph nodes filter it and present antigens to lymphocytes; the thoracic and right lymphatic ducts return it to the veins near the heart.",
+  "description": [
+   "Lymphatic capillaries collect excess tissue fluid: lymph.",
+   "Lymphatic vessels with valves carry it, helped by muscle movement and breathing.",
+   "Lymph nodes filter it; lymphocytes meet antigens.",
+   "The thoracic duct and right lymphatic duct return it to veins near the heart."
+  ],
+  "course": "nursing",
+  "lesson": "Lymphatic system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Lymphatic system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Capillaries → Vessels → Nodes → Ducts to veins"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-membrane-transport": {
+  "title": "Four ways across a membrane",
+  "caption": "Two questions sort them: does the substance move down its concentration gradient, and does it need energy? Only active transport goes against the gradient, using ATP.",
+  "alt": "Four boxes. Diffusion: down the gradient, no energy, such as oxygen and carbon dioxide in the lungs. Osmosis: water moves towards the higher solute concentration. Facilitated diffusion: down the gradient through carrier or channel proteins, such as glucose. Active transport: against the gradient using ATP, such as the sodium-potassium pump.",
+  "description": [
+   "Diffusion: down a gradient, no energy: oxygen and carbon dioxide in the lungs.",
+   "Osmosis: water across a semi-permeable membrane towards higher solute concentration.",
+   "Facilitated diffusion: down a gradient through carrier or channel proteins: glucose.",
+   "Active transport: against a gradient, using ATP: the sodium-potassium pump."
+  ],
+  "course": "nursing",
+  "lesson": "Cells and tissues",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Cells and tissues"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Active transport, Diffusion, Facilitated diffusion, Osmosis"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-micturition": {
+  "title": "Passing urine: the micturition reflex",
+  "caption": "Brain or spinal cord damage, medicines such as antimuscarinics and opioids, and constipation can all disrupt this reflex, causing retention or incontinence.",
+  "alt": "A chain of four steps: the bladder fills and stretch receptors signal; the urge usually begins at about 150 to 300 mL; the brain allows the reflex when it is convenient; the detrusor contracts under parasympathetic control and the sphincters relax.",
+  "description": [
+   "Bladder fills; stretch receptors signal to the spinal cord and brain.",
+   "Urge usually starts at about 150–300 mL; capacity about 400–600 mL.",
+   "The brain allows the reflex when convenient.",
+   "Detrusor contracts (parasympathetic); sphincters relax."
+  ],
+  "course": "nursing",
+  "lesson": "Urinary system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Urinary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Filling → Urge → Brain allows → Voiding"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-older-age-changes": {
+  "title": "How the body changes in older age",
+  "caption": "These changes reduce reserve, so illness presents differently: infection may show as confusion, falls or reduced mobility, with no fever. New confusion or falls are never \"just age\".",
+  "alt": "Older age in the centre with six system changes: cardiovascular, stiffer arteries and postural hypotension; respiratory, weaker cough and pneumonia risk; renal, lower function so medicines accumulate; musculoskeletal, sarcopenia and bone loss; skin, thinner and slower to heal; immune, atypical presentation without fever.",
+  "description": [
+   "Cardiovascular: stiffer arteries, higher systolic pressure, postural hypotension.",
+   "Respiratory: less elastic lungs, weaker cough; pneumonia risk.",
+   "Renal: lower function; medicines accumulate; less thirst.",
+   "Musculoskeletal: sarcopenia, bone loss.",
+   "Skin: thinner, drier, slower to heal.",
+   "Immune: weaker response; atypical presentation; fever may be absent.",
+   "Dementia is not a normal part of ageing."
+  ],
+  "course": "nursing",
+  "lesson": "Age-related physiological changes",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Age-related physiological changes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Heart and vessels, Lungs, Kidneys, Muscle and bone, Skin, Immunity"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pain-pathway": {
+  "title": "From injury to pain",
+  "caption": "Pain can be changed at every step, which is why different analgesics work in different places: NSAIDs at the site, local anaesthetics on the nerve, opioids in the spinal cord and brain.",
+  "alt": "A chain of four steps: transduction, nociceptors respond to damage and chemicals such as prostaglandins; transmission, along fast A-delta and slow C fibres to the spinal cord and brain; perception, the brain interprets it, shaped by emotion and expectation; modulation, the brain and cord dampen or amplify it, for example with endorphins.",
+  "description": [
+   "Transduction: nociceptors respond to heat, pressure, prostaglandins, bradykinin. NSAIDs act here.",
+   "Transmission: A-delta (sharp) and C fibres (dull) to the cord and brain. Local anaesthetics block it.",
+   "Perception: the brain interprets, shaped by attention, emotion, memory, culture.",
+   "Modulation: endorphins and gate control dampen or amplify. Opioids act here."
+  ],
+  "course": "nursing",
+  "lesson": "Pain physiology",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Pain physiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Transduction → Transmission → Perception → Modulation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pain-types": {
+  "title": "Three mechanisms of pain",
+  "caption": "The mechanism guides treatment: neuropathic pain responds poorly to standard analgesics, so some antidepressants and anticonvulsants are used.",
+  "alt": "Three boxes. Nociceptive: tissue damage or inflammation, such as a fracture or surgical wound. Neuropathic: damage to the nervous system, often burning, shooting or electric, such as diabetic neuropathy or shingles. Nociplastic: altered pain processing without clear damage, as in fibromyalgia.",
+  "description": [
+   "Nociceptive: tissue damage or inflammation: fracture, surgical wound.",
+   "Neuropathic: nerve damage; burning, shooting, electric: diabetic neuropathy, shingles.",
+   "Nociplastic: altered processing without clear damage: fibromyalgia."
+  ],
+  "course": "nursing",
+  "lesson": "Pain physiology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Pain physiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Neuropathic, Nociceptive, Nociplastic"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ph-defences": {
+  "title": "Three lines of defence for blood pH",
+  "caption": "Each defence is slower but more powerful than the one before. Blood pH is normally kept at about 7.35 to 7.45.",
+  "alt": "Three stacked defences from fastest to slowest: buffers, especially bicarbonate, within seconds; the lungs, changing how much carbon dioxide is breathed off, within minutes; the kidneys, excreting hydrogen ions and making bicarbonate, over hours to days.",
+  "description": [
+   "Buffers (bicarbonate): seconds.",
+   "Lungs: minutes: faster, deeper breathing blows off CO2.",
+   "Kidneys: hours to days: excrete H⁺; reabsorb or make bicarbonate.",
+   "Normal pH: about 7.35–7.45."
+  ],
+  "course": "nursing",
+  "lesson": "Acid-base balance",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Acid-base balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Buffers > Lungs > Kidneys"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-skin-layers": {
+  "title": "The layers of the skin",
+  "caption": "Pressure, friction and moisture damage these layers from the outside in. The deeper the damage, the slower the healing.",
+  "alt": "Three stacked layers from the surface down: epidermis, avascular stratified epithelium with keratin, melanocytes and Langerhans cells; dermis, collagen and elastin with blood vessels, nerves, hair follicles and glands; hypodermis, fat and connective tissue that insulates, cushions and anchors.",
+  "description": [
+   "Epidermis: stratified squamous epithelium, no blood vessels; keratin; melanocytes and Langerhans cells.",
+   "Dermis: collagen, elastin, blood vessels, nerves, receptors, hair follicles, sweat and sebaceous glands.",
+   "Hypodermis: adipose and connective tissue: insulates, cushions, anchors."
+  ],
+  "course": "nursing",
+  "lesson": "The integumentary system",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: The integumentary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Epidermis > Dermis > Hypodermis"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sodium-potassium": {
+  "title": "Sodium and potassium: low, normal, high",
+  "caption": "Reference ranges vary between laboratories. A very abnormal potassium is an emergency even if the patient looks well, though a haemolysed sample can falsely raise it.",
+  "alt": "A table with two rows. Sodium, mainly extracellular, normal about 135 to 145 mmol/L: low causes confusion, headache and seizures and must be corrected slowly; high, usually water loss, causes thirst and confusion. Potassium, mainly intracellular, normal about 3.5 to 5.3 mmol/L: low causes weakness, cramps and arrhythmias; high causes dangerous arrhythmias, often with few symptoms.",
+  "description": [
+   "Sodium, normal about 135–145 mmol/L. Low: confusion, headache, nausea, seizures; correct slowly. High: usually water loss; thirst, confusion.",
+   "Potassium, normal about 3.5–5.3 mmol/L. Low: weakness, cramps, constipation, arrhythmias. High: dangerous arrhythmias, few symptoms; check for haemolysis."
+  ],
+  "course": "nursing",
+  "lesson": "Electrolytes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Electrolytes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-tissue-types": {
+  "title": "The four tissue types",
+  "caption": "Tissues differ in how well they regenerate: epithelium and liver regenerate well; cardiac muscle and most neurones hardly at all, so a heart attack or stroke leaves scar.",
+  "alt": "Four boxes. Epithelial: covers surfaces and lines cavities, such as skin, gut and airways. Connective: supports and binds, such as bone, cartilage, tendons, fat and blood. Muscle: skeletal, cardiac and smooth. Nervous: neurones and glial cells.",
+  "description": [
+   "Epithelial: skin, gut lining, airways.",
+   "Connective: bone, cartilage, tendons, adipose tissue, blood.",
+   "Muscle: skeletal, cardiac, smooth.",
+   "Nervous: neurones and glial cells."
+  ],
+  "course": "nursing",
+  "lesson": "Cells and tissues",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js: Cells and tissues"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Connective, Epithelial, Muscle, Nervous"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

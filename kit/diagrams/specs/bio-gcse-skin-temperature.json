@@ -28,5 +28,12 @@
    "id": "sweatOnlyWhenHot",
    "text": "sweat is released only when too hot"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "The integumentary system",
+   "unit": "u02"
+  }
  ]
 }

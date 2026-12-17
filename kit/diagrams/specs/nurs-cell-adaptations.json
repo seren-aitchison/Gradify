@@ -1,0 +1,65 @@
+{
+ "id": "nurs-cell-adaptations",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Cellular pathology",
+ "title": "Four ways cells adapt",
+ "caption": "Adaptations are responses to changed demand or injury. Metaplasia matters clinically because it can precede cancer.",
+ "alt": "A two-by-two grid. Hypertrophy: cells enlarge, such as heart muscle in long-standing high blood pressure. Hyperplasia: cells multiply, such as prostate enlargement. Atrophy: cells shrink, such as muscle in immobility. Metaplasia: one cell type replaced by another, such as airway lining in smokers.",
+ "description": [
+  "Hypertrophy: cells enlarge: heart muscle in long-standing hypertension.",
+  "Hyperplasia: cells multiply: endometrium; prostate enlargement.",
+  "Atrophy: cells shrink: muscle in immobility.",
+  "Metaplasia: one cell type replaced by another: airway lining in smokers; can precede cancer."
+ ],
+ "terms": [
+  "Hypertrophy",
+  "Hyperplasia",
+  "Atrophy",
+  "Metaplasia",
+  "smokers",
+  "immobility",
+  "prostate"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 78,
+ "expect": [
+  "Hypertrophy",
+  "Hyperplasia",
+  "Atrophy",
+  "Metaplasia"
+ ],
+ "blocks": [
+  {
+   "label": "Hypertrophy",
+   "col": 0,
+   "row": 0,
+   "note": "bigger cells: heart in high BP",
+   "colour": "a1"
+  },
+  {
+   "label": "Hyperplasia",
+   "col": 1,
+   "row": 0,
+   "note": "more cells: prostate enlargement",
+   "colour": "a4"
+  },
+  {
+   "label": "Atrophy",
+   "col": 0,
+   "row": 1,
+   "note": "smaller cells: muscle in immobility",
+   "colour": "a5"
+  },
+  {
+   "label": "Metaplasia",
+   "col": 1,
+   "row": 1,
+   "note": "cell type changes: smokers' airways",
+   "colour": "a3"
+  }
+ ]
+}

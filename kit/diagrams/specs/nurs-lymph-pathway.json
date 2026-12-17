@@ -1,0 +1,49 @@
+{
+ "id": "nurs-lymph-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Lymphatic system",
+ "title": "The route lymph takes",
+ "caption": "Several litres of fluid a day leave the capillaries and aren't reabsorbed directly. If this route is blocked, by surgery or radiotherapy to nodes for example, lymphoedema follows.",
+ "alt": "A chain of four steps: lymphatic capillaries collect excess tissue fluid as lymph; vessels with valves carry it, helped by muscles and breathing; lymph nodes filter it and present antigens to lymphocytes; the thoracic and right lymphatic ducts return it to the veins near the heart.",
+ "description": [
+  "Lymphatic capillaries collect excess tissue fluid: lymph.",
+  "Lymphatic vessels with valves carry it, helped by muscle movement and breathing.",
+  "Lymph nodes filter it; lymphocytes meet antigens.",
+  "The thoracic duct and right lymphatic duct return it to veins near the heart."
+ ],
+ "terms": [
+  "Lymphatic capillaries",
+  "Lymphatic vessels",
+  "valves",
+  "Lymph nodes",
+  "thoracic duct",
+  "Lymphoedema"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Capillaries",
+  "Vessels",
+  "Nodes",
+  "Ducts to veins"
+ ],
+ "steps": [
+  {
+   "label": "Capillaries",
+   "note": "collect excess tissue fluid"
+  },
+  {
+   "label": "Vessels",
+   "note": "valves; muscles and breathing"
+  },
+  {
+   "label": "Nodes",
+   "note": "filter; lymphocytes"
+  },
+  {
+   "label": "Ducts to veins",
+   "note": "thoracic duct, near the heart"
+  }
+ ]
+}

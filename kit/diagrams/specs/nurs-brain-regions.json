@@ -1,0 +1,102 @@
+{
+ "id": "nurs-brain-regions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u02",
+ "lesson": "Brain and spinal cord",
+ "title": "What each brain region does",
+ "caption": "Knowing the regions explains the signs: a left-sided stroke can affect the right side of the body and language, and brainstem compression threatens breathing and consciousness.",
+ "alt": "Seven boxes: frontal lobe, planning, personality and voluntary movement; parietal lobe, sensation and spatial awareness; temporal lobe, hearing, memory and language comprehension; occipital lobe, vision; cerebellum, coordination and balance; brainstem, breathing, heart rate, blood pressure and consciousness; hypothalamus, temperature, thirst, hunger and the pituitary.",
+ "description": [
+  "Frontal: planning, personality, voluntary movement.",
+  "Parietal: sensation, spatial awareness.",
+  "Temporal: hearing, memory, language comprehension (left in most people).",
+  "Occipital: vision.",
+  "Cerebellum: coordination, balance, fine movement.",
+  "Brainstem: breathing, heart rate, blood pressure, consciousness.",
+  "Hypothalamus: temperature, thirst, hunger, pituitary control.",
+  "Each hemisphere mainly controls the opposite side."
+ ],
+ "terms": [
+  "frontal",
+  "parietal",
+  "temporal",
+  "occipital",
+  "Cerebellum",
+  "Brainstem",
+  "Hypothalamus",
+  "opposite"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "expect": [
+  "Frontal",
+  "Parietal",
+  "Temporal",
+  "Occipital",
+  "Cerebellum",
+  "Brainstem",
+  "Hypothalamus",
+  "Each side: the opposite body"
+ ],
+ "blocks": [
+  {
+   "label": "Frontal",
+   "col": 0,
+   "row": 0,
+   "note": "planning, personality, movement",
+   "colour": "a1"
+  },
+  {
+   "label": "Parietal",
+   "col": 1,
+   "row": 0,
+   "note": "sensation, spatial awareness",
+   "colour": "a4"
+  },
+  {
+   "label": "Temporal",
+   "col": 2,
+   "row": 0,
+   "note": "hearing, memory, language",
+   "colour": "a5"
+  },
+  {
+   "label": "Occipital",
+   "col": 3,
+   "row": 0,
+   "note": "vision",
+   "colour": "a3"
+  },
+  {
+   "label": "Cerebellum",
+   "col": 0,
+   "row": 1,
+   "note": "coordination, balance",
+   "colour": "a2"
+  },
+  {
+   "label": "Brainstem",
+   "col": 1,
+   "row": 1,
+   "note": "breathing, heart rate, consciousness",
+   "colour": "bad"
+  },
+  {
+   "label": "Hypothalamus",
+   "col": 2,
+   "row": 1,
+   "note": "temperature, thirst, pituitary",
+   "colour": "a4"
+  },
+  {
+   "label": "Each side: the opposite body",
+   "col": 3,
+   "row": 1,
+   "note": "left stroke, right-sided weakness",
+   "colour": "muted"
+  }
+ ]
+}
