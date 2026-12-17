@@ -46,7 +46,7 @@ export const DEPTH = {
     e: "Sitting quietly is 1 MET, brisk walking about 4 METs and running at 10 km/h about 10 METs. UK guidance of 150 minutes of moderate activity a week equals roughly 500 to 1,000 MET-minutes.",
     m: "Treating MET values as exact for everyone. They are averages; fitness, body size and age change how much energy an activity actually takes.",
     x: "Use METs to classify activities as light, moderate or vigorous, calculate MET-minutes, and compare activity levels with guidelines.",
-    q: [["What counts as moderate intensity?", "About 3 to 6 METs."],
+    q: [["What counts as moderate intensity?", "About 3 to 6 METs; vigorous activity is above 6."],
       ["What is a MET-minute?", "The MET value of an activity multiplied by its duration in minutes."]],
   },
   "minute-ventilation": {
