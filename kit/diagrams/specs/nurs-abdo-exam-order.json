@@ -1,0 +1,51 @@
+{
+ "id": "nurs-abdo-exam-order",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Abdominal assessment",
+ "title": "The abdomen is examined in a different order",
+ "caption": "Listening comes before percussion and palpation, because pressing on the abdomen can change the bowel sounds you are trying to hear.",
+ "alt": "A chain of four steps: inspection, for distension, scars, stomas and jaundice; auscultation, for bowel sounds, which may be absent or tinkling in ileus or obstruction; percussion, for gas or fluid; palpation, light then deep, starting away from the pain and watching the face.",
+ "description": [
+  "Inspection: distension, scars, stomas, masses, jaundice.",
+  "Auscultation: bowel sounds before palpation; absent or tinkling in ileus or obstruction.",
+  "Percussion: tympany (gas) or dullness (fluid or solid).",
+  "Palpation: light then deep, away from the painful area first, watching the face: tenderness, guarding, rigidity."
+ ],
+ "terms": [
+  "Inspection",
+  "Auscultation",
+  "bowel sounds before palpation",
+  "Percussion",
+  "Palpation",
+  "guarding",
+  "rigidity",
+  "ileus or obstruction"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Inspect",
+  "Listen",
+  "Percuss",
+  "Palpate"
+ ],
+ "steps": [
+  {
+   "label": "Inspect",
+   "note": "distension, scars, stomas"
+  },
+  {
+   "label": "Listen",
+   "note": "bowel sounds first"
+  },
+  {
+   "label": "Percuss",
+   "note": "gas or fluid?"
+  },
+  {
+   "label": "Palpate",
+   "note": "light then deep; away from pain"
+  }
+ ]
+}

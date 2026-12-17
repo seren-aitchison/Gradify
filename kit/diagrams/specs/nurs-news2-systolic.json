@@ -1,0 +1,80 @@
+{
+ "id": "nurs-news2-systolic",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Blood pressure",
+ "title": "NEWS2 systolic blood pressure bands",
+ "caption": "Low pressure scores sooner and higher than high pressure. Compare with the person's own baseline: 100 may be normal for one person and shock for another.",
+ "alt": "Five bands of systolic pressure: 90 or below scores 3; 91 to 100 scores 2; 101 to 110 scores 1; 111 to 219 scores 0; 220 or above scores 3.",
+ "description": [
+  "90 or below: 3.",
+  "91–100: 2.",
+  "101–110: 1.",
+  "111–219: 0.",
+  "220 or above: 3."
+ ],
+ "terms": [
+  "90 or below as 3",
+  "91–100 as 2",
+  "101–110 as 1",
+  "220 or above as 3",
+  "baseline"
+ ],
+ "quantity": "systolic BP",
+ "units": "mmHg",
+ "step": 1,
+ "valueLabel": "NEWS2 points",
+ "bands": [
+  {
+   "max": 90,
+   "value": 3,
+   "tone": "bad"
+  },
+  {
+   "min": 91,
+   "max": 100,
+   "value": 2,
+   "tone": "a3"
+  },
+  {
+   "min": 101,
+   "max": 110,
+   "value": 1,
+   "tone": "a5"
+  },
+  {
+   "min": 111,
+   "max": 219,
+   "value": 0,
+   "tone": "good"
+  },
+  {
+   "min": 220,
+   "value": 3,
+   "tone": "bad"
+  }
+ ],
+ "claims": [
+  {
+   "x": 85,
+   "value": 3
+  },
+  {
+   "x": 95,
+   "value": 2
+  },
+  {
+   "x": 105,
+   "value": 1
+  },
+  {
+   "x": 130,
+   "value": 0
+  },
+  {
+   "x": 225,
+   "value": 3
+  }
+ ]
+}

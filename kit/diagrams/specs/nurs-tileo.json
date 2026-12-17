@@ -70,5 +70,12 @@
    "note": "equipment, PPE",
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Mobility assessment",
+   "unit": "u03"
+  }
  ]
 }

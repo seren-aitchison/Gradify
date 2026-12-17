@@ -1,0 +1,66 @@
+{
+ "id": "nurs-pain-tools",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Pain assessment",
+ "title": "Choosing a pain tool",
+ "caption": "Self-report is best when it is possible. Observational tools are for people who can't tell you: a quiet, still person may still be in pain.",
+ "alt": "Four boxes. Numerical or verbal rating scales: adults who can self-report. Wong-Baker FACES: children and some adults. FLACC (face, legs, activity, cry, consolability): young children who can't self-report. Abbey Pain Scale or PAINAD: people with dementia who can't self-report.",
+ "description": [
+  "Numerical (0–10) or verbal (none to severe) scales: people who can self-report.",
+  "Wong-Baker FACES: children and some adults.",
+  "FLACC: young children who can't self-report.",
+  "Abbey Pain Scale or PAINAD: people with dementia who can't self-report.",
+  "Reassess after treatment: about 30–60 minutes after oral analgesia."
+ ],
+ "terms": [
+  "Numerical rating scale",
+  "verbal rating scale",
+  "Wong-Baker FACES",
+  "FLACC",
+  "Abbey Pain Scale",
+  "PAINAD",
+  "30–60 minutes"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "expect": [
+  "Numerical or verbal",
+  "FACES",
+  "FLACC",
+  "Abbey or PAINAD"
+ ],
+ "blocks": [
+  {
+   "label": "Numerical or verbal",
+   "col": 0,
+   "row": 0,
+   "note": "can self-report: 0–10 or none to severe",
+   "colour": "a1"
+  },
+  {
+   "label": "FACES",
+   "col": 1,
+   "row": 0,
+   "note": "children and some adults",
+   "colour": "a4"
+  },
+  {
+   "label": "FLACC",
+   "col": 2,
+   "row": 0,
+   "note": "young children who can't self-report",
+   "colour": "a3"
+  },
+  {
+   "label": "Abbey or PAINAD",
+   "col": 3,
+   "row": 0,
+   "note": "dementia; can't self-report",
+   "colour": "a5"
+  }
+ ]
+}

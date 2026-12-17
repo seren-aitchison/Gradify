@@ -25545,6 +25545,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Eukaryotic cell structure and organelles"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Cells and tissues",
+    "unit": "u02"
    }
   ],
   "renderer": "cellmap",
@@ -25564,6 +25569,11 @@
     "name": "also placed in biology: Eukaryotic cell structure and organelles",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Cells and tissues",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -45490,6 +45500,11 @@
     "course": "nursing",
     "lesson": "Muscular system",
     "unit": "u02"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Skeletal system",
+    "unit": "u02"
    }
   ],
   "renderer": "section",
@@ -45507,6 +45522,11 @@
    },
    {
     "name": "also placed in nursing: Muscular system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in nursing: Skeletal system",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u02.js"
    },
@@ -92418,7 +92438,13 @@
   ],
   "course": "biology",
   "lesson": "The brain",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Brain and spinal cord",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -92431,6 +92457,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Brain and spinal cord",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93260,7 +93291,13 @@
   ],
   "course": "biology",
   "lesson": "Controlling body temperature",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "The integumentary system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -93273,6 +93310,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: The integumentary system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -110413,7 +110455,13 @@
   ],
   "course": "biology",
   "lesson": "Tumours, oncogenes and tumour suppressor genes",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Cellular pathology",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -110426,6 +110474,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Cellular pathology",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -113939,7 +113992,13 @@
   ],
   "course": "biology",
   "lesson": "Blood vessels and tissue fluid",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Lymphatic system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -113952,6 +114011,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Lymphatic system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118502,6 +118566,11 @@
     "course": "nursing",
     "lesson": "Safe escalation",
     "unit": "u07"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Structured handover",
+    "unit": "u03"
    }
   ],
   "renderer": "process",
@@ -118521,6 +118590,11 @@
     "name": "also placed in nursing: Safe escalation",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u07.js"
+   },
+   {
+    "name": "also placed in nursing: Structured handover",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -120056,6 +120130,11 @@
     "course": "nursing",
     "lesson": "Older adult care",
     "unit": "u10"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Mental state examination",
+    "unit": "u03"
    }
   ],
   "renderer": "blocks",
@@ -120075,6 +120154,11 @@
     "name": "also placed in nursing: Older adult care",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u10.js"
+   },
+   {
+    "name": "also placed in nursing: Mental state examination",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -125082,7 +125166,13 @@
   ],
   "course": "nursing",
   "lesson": "Falls",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Blood pressure",
+    "unit": "u03"
+   }
+  ],
   "renderer": "decision-tree",
   "status": "validated",
   "review": null,
@@ -125095,6 +125185,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Blood pressure",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -130167,7 +130262,13 @@
   ],
   "course": "nursing",
   "lesson": "Fluid balance monitoring",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Hydration assessment",
+    "unit": "u03"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -130180,6 +130281,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Hydration assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -131582,7 +131688,13 @@
   ],
   "course": "nursing",
   "lesson": "Safe moving and handling",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mobility assessment",
+    "unit": "u03"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -131595,6 +131707,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mobility assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134205,7 +134322,13 @@
   ],
   "course": "nursing",
   "lesson": "Assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Subjective and objective data",
+    "unit": "u03"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -134218,6 +134341,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Subjective and objective data",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134255,7 +134383,13 @@
   ],
   "course": "nursing",
   "lesson": "Rehabilitation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mobility assessment",
+    "unit": "u03"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -134268,6 +134402,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mobility assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134592,7 +134731,13 @@
   ],
   "course": "nursing",
   "lesson": "Holistic care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Person-centred assessment",
+    "unit": "u03"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -134605,6 +134750,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Person-centred assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134776,7 +134926,13 @@
   ],
   "course": "nursing",
   "lesson": "Person-centred care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Person-centred assessment",
+    "unit": "u03"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -134789,6 +134945,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Person-centred assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -138361,6 +138522,1231 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-abdo-exam-order": {
+  "title": "The abdomen is examined in a different order",
+  "caption": "Listening comes before percussion and palpation, because pressing on the abdomen can change the bowel sounds you are trying to hear.",
+  "alt": "A chain of four steps: inspection, for distension, scars, stomas and jaundice; auscultation, for bowel sounds, which may be absent or tinkling in ileus or obstruction; percussion, for gas or fluid; palpation, light then deep, starting away from the pain and watching the face.",
+  "description": [
+   "Inspection: distension, scars, stomas, masses, jaundice.",
+   "Auscultation: bowel sounds before palpation; absent or tinkling in ileus or obstruction.",
+   "Percussion: tympany (gas) or dullness (fluid or solid).",
+   "Palpation: light then deep, away from the painful area first, watching the face: tenderness, guarding, rigidity."
+  ],
+  "course": "nursing",
+  "lesson": "Abdominal assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Abdominal assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Inspect → Listen → Percuss → Palpate"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-after-a-fall": {
+  "title": "After a fall",
+  "caption": "Never lift someone manually from the floor. A head injury in a person on anticoagulants can bleed slowly, so neurological observations continue even if they seem well.",
+  "alt": "A chain of four steps: don't move the person until assessed for injury to the head, neck, hip or spine; lift with safe equipment, never manually; follow the post-fall protocol, with medical review and neurological observations, especially on anticoagulants; document, report as an incident, inform family and review the care plan.",
+  "description": [
+   "Don't move them until checked for head, neck, hip or spine injury.",
+   "Use safe lifting equipment; never lift manually from the floor.",
+   "Follow the post-fall protocol: medical review; neurological observations, particularly on anticoagulants.",
+   "Document, report as an incident, inform family with consent, review the plan."
+  ],
+  "course": "nursing",
+  "lesson": "Falls assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Falls assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Check before moving → Lift with equipment → Post-fall protocol → Record and review"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-breath-sounds": {
+  "title": "What breath sounds suggest",
+  "caption": "Stridor is the one to act on immediately: a high-pitched sound on breathing in means the upper airway is narrowed.",
+  "alt": "Five boxes. Vesicular: normal soft breath sounds. Wheeze: narrowed airways, as in asthma or COPD. Crackles: fluid, infection or fibrosis. Reduced or absent: effusion, pneumothorax or consolidation. Stridor: high-pitched, on breathing in, upper airway obstruction: an emergency.",
+  "description": [
+   "Vesicular: normal.",
+   "Wheeze: narrowed airways.",
+   "Crackles: fluid, infection, fibrosis.",
+   "Reduced or absent: effusion, pneumothorax, consolidation.",
+   "Stridor: high-pitched inspiratory sound from upper airway narrowing: an emergency."
+  ],
+  "course": "nursing",
+  "lesson": "Respiratory assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Respiratory assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Crackles, Reduced or absent, Stridor, Vesicular, Wheeze"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-confusion-causes": {
+  "title": "New confusion in an older person: what could it be?",
+  "caption": "Think worst first and check the quick, treatable causes: blood glucose, oxygen, observations, bladder and bowel. New confusion is never \"just age\".",
+  "alt": "New confusion in the centre with six groups of causes: infection, such as urinary or chest; dehydration; constipation or urinary retention; low glucose or low oxygen; pain or medicines, new or stopped; and stroke, head injury after a fall, or alcohol withdrawal.",
+  "description": [
+   "Infection: urinary, chest.",
+   "Dehydration.",
+   "Constipation or urinary retention.",
+   "Hypoglycaemia or hypoxia.",
+   "Pain; medicines new or stopped.",
+   "Stroke; head injury after an unwitnessed fall; alcohol withdrawal.",
+   "Actions: NEWS2, blood glucose, 4AT, bladder and bowel check, medicines review, hydration, escalate."
+  ],
+  "course": "nursing",
+  "lesson": "Differential considerations",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Differential considerations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Infection, Dehydration, Bladder or bowel, Glucose or oxygen low, Pain or medicines, Brain"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cvs-exam": {
+  "title": "Cardiovascular examination",
+  "caption": "Most of this is within every nurse's scope; auscultation of heart sounds is done where competent. New chest pain is treated as cardiac until assessed.",
+  "alt": "Four boxes. Inspection: colour, breathlessness, peripheral cyanosis, raised jugular venous pressure, oedema. Palpation: pulses, capillary refill of 2 seconds or less, peripheral temperature, pitting oedema. Auscultation: heart sounds and murmurs, where competent. Observations: heart rate, blood pressure, SpO2, weight trends, fluid balance.",
+  "description": [
+   "Inspection: colour, breathlessness, peripheral cyanosis, scars, raised JVP, oedema.",
+   "Palpation: pulses (rate, rhythm, volume, symmetry); capillary refill 2 seconds or less; peripheral temperature; pitting oedema.",
+   "Auscultation (where competent): S1, S2, murmurs.",
+   "Observations: HR, BP, SpO2, RR; weight trends; fluid balance. 12-lead ECG for chest pain, palpitations, syncope."
+  ],
+  "course": "nursing",
+  "lesson": "Cardiovascular assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Cardiovascular assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Auscultation, Inspection, Observations, Palpation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-data-cluster": {
+  "title": "Clustering data: one picture from four findings",
+  "caption": "One finding alone can mislead; four that point the same way make a pattern. Here, subjective and objective data together suggest possible hypovolaemia.",
+  "alt": "Possible hypovolaemia in the centre, with four findings pointing to it: tachycardia; low blood pressure; dry mouth; and reduced urine output.",
+  "description": [
+   "Tachycardia (objective).",
+   "Low blood pressure (objective).",
+   "Dry mouth (objective; thirst is subjective).",
+   "Reduced urine output (objective).",
+   "Together: possible hypovolaemia. Validate unexpected readings and compare with baseline."
+  ],
+  "course": "nursing",
+  "lesson": "Subjective and objective data",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Subjective and objective data"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Tachycardia, Low blood pressure, Less urine, Dry mouth"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dry-or-overloaded": {
+  "title": "Dehydrated or overloaded?",
+  "caption": "The two can look alike at first (breathlessness and confusion occur in both), so put the signs together with weight, fluid balance and blood results.",
+  "alt": "Two columns. Dehydration: thirst, dry mouth, less and concentrated urine, tachycardia, low or postural blood pressure, slow capillary refill, confusion; urine below about 0.5 mL/kg/hour. Fluid overload: oedema, breathlessness, crackles, raised jugular venous pressure, rapid weight gain, hypertension.",
+  "description": [
+   "Dehydration: thirst, dry mouth and membranes, reduced concentrated urine, headache, dizziness, confusion; tachycardia, low or postural BP, prolonged capillary refill; urine below about 0.5 mL/kg/hour.",
+   "Overload: peripheral or sacral oedema, breathlessness, crackles, raised JVP, rapid weight gain, hypertension.",
+   "Daily weights are one of the most reliable measures."
+  ],
+  "course": "nursing",
+  "lesson": "Hydration assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Hydration assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Dehydration, Fluid overload"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-end-of-bed": {
+  "title": "The end-of-the-bed look",
+  "caption": "A few seconds before touching anything can tell you whether the person is critically ill. If they are, call for help and start ABCDE straight away.",
+  "alt": "The person in the centre, with eight things to look for: overall appearance; colour; breathing; posture and movement; hydration and nutrition; skin; behaviour and mood; and the environment, such as oxygen, drips, drains and whether food and drink are in reach.",
+  "description": [
+   "Overall appearance: comfortable or distressed, alert or drowsy.",
+   "Colour: pallor, cyanosis, jaundice, mottling.",
+   "Breathing: effort, accessory muscles, full sentences, noisy breathing.",
+   "Posture and movement: lying still, restless, tripod.",
+   "Hydration and nutrition: sunken eyes, dry lips, wasting.",
+   "Skin: rashes, bruising, wounds, sweating.",
+   "Behaviour and mood.",
+   "Environment: oxygen, drips, drains, catheter, aids, food and drink in reach."
+  ],
+  "course": "nursing",
+  "lesson": "General inspection",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: General inspection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "9 elements including the hub",
+    "ok": true,
+    "detail": "8 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Appearance, Colour, Breathing, Posture, Hydration, Skin, Behaviour, Environment"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-falls-factors": {
+  "title": "A multifactorial falls assessment",
+  "caption": "Most falls have several causes acting together, so NICE advises assessing each factor rather than relying on a risk score. Each factor found is something to act on.",
+  "alt": "Falls risk in the centre with eight factors: falls history and fear of falling; gait, balance and strength; postural hypotension; medicines; cognition and delirium; continence and urgency; vision; and footwear and environment.",
+  "description": [
+   "Previous falls and fear of falling.",
+   "Gait, balance, mobility, muscle weakness.",
+   "Postural hypotension: lying and standing BP.",
+   "Medicines: sedatives, antipsychotics, antihypertensives, diuretics, opioids, polypharmacy.",
+   "Cognitive impairment, delirium.",
+   "Continence and urgency.",
+   "Visual impairment.",
+   "Footwear, feet, environment: lighting, clutter, bed height, call bell."
+  ],
+  "course": "nursing",
+  "lesson": "Falls assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Falls assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "9 elements including the hub",
+    "ok": true,
+    "detail": "8 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Falls history, Gait and balance, Postural BP, Medicines, Cognition, Continence, Vision, Feet and environment"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-history-structure": {
+  "title": "The structure of a history",
+  "caption": "Working through the same headings every time means nothing is missed, and the person's own words come first.",
+  "alt": "Nine boxes: presenting complaint, in the person's words; history of the presenting complaint, using SOCRATES for pain; past medical and surgical history; medicines, including over the counter and herbal; allergies, the substance and the reaction; family history; social history; systems review; and ICE, the person's ideas, concerns and expectations.",
+  "description": [
+   "Presenting complaint, in the person's own words.",
+   "History of the presenting complaint: onset, duration, progression; SOCRATES for pain.",
+   "Past medical and surgical history.",
+   "Medicines: prescribed, over the counter, herbal, recreational; adherence.",
+   "Allergies: substance and reaction.",
+   "Family history.",
+   "Social history: home, support, smoking, alcohol, function, driving.",
+   "Systems review.",
+   "ICE: ideas, concerns and expectations."
+  ],
+  "course": "nursing",
+  "lesson": "History taking",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: History taking"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Allergies, Family history, History of it, ICE, Medicines, Past history, Presenting complaint, Social history, Systems review"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-news2-parameters": {
+  "title": "What NEWS2 scores",
+  "caption": "Each parameter scores 0 to 3. The total, or a single score of 3 in any one parameter, triggers a set response.",
+  "alt": "NEWS2 in the centre with seven parameters: respiratory rate; oxygen saturation; air or oxygen; systolic blood pressure; pulse; consciousness or new confusion (ACVPU); and temperature.",
+  "description": [
+   "Respiratory rate.",
+   "Oxygen saturation (scale 1 or 2).",
+   "Air or supplemental oxygen.",
+   "Systolic blood pressure.",
+   "Pulse.",
+   "Consciousness or new confusion: ACVPU.",
+   "Temperature.",
+   "Total, or any single 3, triggers a response."
+  ],
+  "course": "nursing",
+  "lesson": "Vital signs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Vital signs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Respiratory rate, SpO₂, Air or oxygen, Systolic BP, Pulse, Consciousness, Temperature"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-news2-pulse": {
+  "title": "NEWS2 pulse bands",
+  "caption": "A resting rate of 60 to 100 is usually normal, but NEWS2 starts scoring above 90 and below 51, because a change matters before it is extreme.",
+  "alt": "Six bands of pulse rate: 40 or below scores 3; 41 to 50 scores 1; 51 to 90 scores 0; 91 to 110 scores 1; 111 to 130 scores 2; 131 or above scores 3.",
+  "description": [
+   "40 or below: 3.",
+   "41–50: 1.",
+   "51–90: 0.",
+   "91–110: 1.",
+   "111–130: 2.",
+   "131 or above: 3."
+  ],
+  "course": "nursing",
+  "lesson": "Pulse",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Pulse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "40 or below | 41–50 | 51–90 | 91–110 | 111–130 | 131 or above"
+   },
+   {
+    "name": "a reading of 38 gives 3",
+    "ok": true,
+    "detail": "falls in 40 or below, which shows 3"
+   },
+   {
+    "name": "a reading of 45 gives 1",
+    "ok": true,
+    "detail": "falls in 41–50, which shows 1"
+   },
+   {
+    "name": "a reading of 72 gives 0",
+    "ok": true,
+    "detail": "falls in 51–90, which shows 0"
+   },
+   {
+    "name": "a reading of 100 gives 1",
+    "ok": true,
+    "detail": "falls in 91–110, which shows 1"
+   },
+   {
+    "name": "a reading of 120 gives 2",
+    "ok": true,
+    "detail": "falls in 111–130, which shows 2"
+   },
+   {
+    "name": "a reading of 140 gives 3",
+    "ok": true,
+    "detail": "falls in 131 or above, which shows 3"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-news2-resp": {
+  "title": "NEWS2 respiratory rate bands",
+  "caption": "Respiratory rate is often the first sign to change. Count it for a full minute: an estimate of \"18\" can hide a real 26.",
+  "alt": "Five bands of respiratory rate: 8 or below scores 3; 9 to 11 scores 1; 12 to 20 scores 0; 21 to 24 scores 2; 25 or above scores 3.",
+  "description": [
+   "8 or below: 3.",
+   "9–11: 1.",
+   "12–20: 0.",
+   "21–24: 2.",
+   "25 or above: 3."
+  ],
+  "course": "nursing",
+  "lesson": "Respiratory rate",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Respiratory rate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "8 or below | 9–11 | 12–20 | 21–24 | 25 or above"
+   },
+   {
+    "name": "a reading of 7 gives 3",
+    "ok": true,
+    "detail": "falls in 8 or below, which shows 3"
+   },
+   {
+    "name": "a reading of 10 gives 1",
+    "ok": true,
+    "detail": "falls in 9–11, which shows 1"
+   },
+   {
+    "name": "a reading of 16 gives 0",
+    "ok": true,
+    "detail": "falls in 12–20, which shows 0"
+   },
+   {
+    "name": "a reading of 22 gives 2",
+    "ok": true,
+    "detail": "falls in 21–24, which shows 2"
+   },
+   {
+    "name": "a reading of 28 gives 3",
+    "ok": true,
+    "detail": "falls in 25 or above, which shows 3"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-news2-systolic": {
+  "title": "NEWS2 systolic blood pressure bands",
+  "caption": "Low pressure scores sooner and higher than high pressure. Compare with the person's own baseline: 100 may be normal for one person and shock for another.",
+  "alt": "Five bands of systolic pressure: 90 or below scores 3; 91 to 100 scores 2; 101 to 110 scores 1; 111 to 219 scores 0; 220 or above scores 3.",
+  "description": [
+   "90 or below: 3.",
+   "91–100: 2.",
+   "101–110: 1.",
+   "111–219: 0.",
+   "220 or above: 3."
+  ],
+  "course": "nursing",
+  "lesson": "Blood pressure",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Blood pressure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "90 mmHg or below | 91–100 mmHg | 101–110 mmHg | 111–219 mmHg | 220 mmHg or above"
+   },
+   {
+    "name": "a reading of 85mmHg gives 3",
+    "ok": true,
+    "detail": "falls in 90 mmHg or below, which shows 3"
+   },
+   {
+    "name": "a reading of 95mmHg gives 2",
+    "ok": true,
+    "detail": "falls in 91–100 mmHg, which shows 2"
+   },
+   {
+    "name": "a reading of 105mmHg gives 1",
+    "ok": true,
+    "detail": "falls in 101–110 mmHg, which shows 1"
+   },
+   {
+    "name": "a reading of 130mmHg gives 0",
+    "ok": true,
+    "detail": "falls in 111–219 mmHg, which shows 0"
+   },
+   {
+    "name": "a reading of 225mmHg gives 3",
+    "ok": true,
+    "detail": "falls in 220 mmHg or above, which shows 3"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-news2-temperature": {
+  "title": "NEWS2 temperature bands",
+  "caption": "Both ends score. A low temperature can be a sign of sepsis too, and older or immunosuppressed people may not mount a fever.",
+  "alt": "Five bands of temperature: 35.0°C or below scores 3; 35.1 to 36.0 scores 1; 36.1 to 38.0 scores 0; 38.1 to 39.0 scores 1; 39.1 or above scores 2.",
+  "description": [
+   "35.0°C or below: 3.",
+   "35.1–36.0°C: 1.",
+   "36.1–38.0°C: 0.",
+   "38.1–39.0°C: 1.",
+   "39.1°C or above: 2."
+  ],
+  "course": "nursing",
+  "lesson": "Temperature",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Temperature"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "35.0°C or below | 35.1–36.0°C | 36.1–38.0°C | 38.1–39.0°C | 39.1°C or above"
+   },
+   {
+    "name": "a reading of 34.8°C gives 3",
+    "ok": true,
+    "detail": "falls in 35.0°C or below, which shows 3"
+   },
+   {
+    "name": "a reading of 35.5°C gives 1",
+    "ok": true,
+    "detail": "falls in 35.1–36.0°C, which shows 1"
+   },
+   {
+    "name": "a reading of 37°C gives 0",
+    "ok": true,
+    "detail": "falls in 36.1–38.0°C, which shows 0"
+   },
+   {
+    "name": "a reading of 38.5°C gives 1",
+    "ok": true,
+    "detail": "falls in 38.1–39.0°C, which shows 1"
+   },
+   {
+    "name": "a reading of 39.5°C gives 2",
+    "ok": true,
+    "detail": "falls in 39.1°C or above, which shows 2"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pain-tools": {
+  "title": "Choosing a pain tool",
+  "caption": "Self-report is best when it is possible. Observational tools are for people who can't tell you: a quiet, still person may still be in pain.",
+  "alt": "Four boxes. Numerical or verbal rating scales: adults who can self-report. Wong-Baker FACES: children and some adults. FLACC (face, legs, activity, cry, consolability): young children who can't self-report. Abbey Pain Scale or PAINAD: people with dementia who can't self-report.",
+  "description": [
+   "Numerical (0–10) or verbal (none to severe) scales: people who can self-report.",
+   "Wong-Baker FACES: children and some adults.",
+   "FLACC: young children who can't self-report.",
+   "Abbey Pain Scale or PAINAD: people with dementia who can't self-report.",
+   "Reassess after treatment: about 30–60 minutes after oral analgesia."
+  ],
+  "course": "nursing",
+  "lesson": "Pain assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Pain assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Abbey or PAINAD, FACES, FLACC, Numerical or verbal"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-reassess-loop": {
+  "title": "Reassess after every intervention",
+  "caption": "Reassessment shows whether something worked: pain after analgesia, breathing after a nebuliser, observations after fluids. Look for trends against the baseline, not single values.",
+  "alt": "A cycle of five steps: assess; intervene; reassess at the right time; compare with baseline and the last assessment; document and update the plan.",
+  "description": [
+   "Assess.",
+   "Intervene.",
+   "Reassess: pain after analgesia, breathing after a nebuliser, observations after fluids.",
+   "Compare with baseline and the previous assessment: trends, not single values.",
+   "Document and update the plan; communicate changes."
+  ],
+  "course": "nursing",
+  "lesson": "Documentation and reassessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Documentation and reassessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Assess → Intervene → Reassess → Compare → Document"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Document → Assess"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rsvp": {
+  "title": "RSVP: an alternative handover structure",
+  "caption": "RSVP ends with the plan, so the receiving nurse knows exactly what to do next. Read back critical information to check it was understood.",
+  "alt": "A chain of four parts: Reason, why the person is here; Story, relevant background and what has happened; Vital signs, current observations, early warning score and trends; Plan, what needs doing and by when.",
+  "description": [
+   "Reason: why they are here.",
+   "Story: relevant background and events.",
+   "Vital signs: observations, early warning score, trends.",
+   "Plan: outstanding tasks and what happens next."
+  ],
+  "course": "nursing",
+  "lesson": "Structured handover",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Structured handover"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Reason → Story → Vital signs → Plan"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-skin-assessment": {
+  "title": "Assessing the skin",
+  "caption": "Check pressure areas every time, and on darker skin feel for warmth, coolness, firmness or bogginess as well as looking. A rash that doesn't blanch can mean meningococcal sepsis.",
+  "alt": "Skin assessment in the centre with seven things to check: colour; temperature and moisture; turgor and texture; integrity, including pressure areas and wounds; lesions and rashes, including non-blanching; oedema; hair and nails.",
+  "description": [
+   "Colour: pallor, cyanosis, jaundice, erythema, mottling.",
+   "Temperature and moisture.",
+   "Turgor and texture: reduced turgor in dehydration.",
+   "Integrity: pressure areas, moisture lesions, skin tears, wounds.",
+   "Lesions and rashes: a non-blanching rash is an emergency.",
+   "Oedema.",
+   "Hair and nails: clubbing, infection, neglect."
+  ],
+  "course": "nursing",
+  "lesson": "Skin assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Skin assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Colour, Temperature, moisture, Turgor, Integrity, Rashes, Oedema, Hair and nails"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-socrates": {
+  "title": "SOCRATES: describing pain",
+  "caption": "SOCRATES gives a full description that the next nurse can compare against. A change in character, such as new radiation or severity, can signal a new problem.",
+  "alt": "Eight boxes: Site; Onset; Character; Radiation; Associated symptoms; Time course; Exacerbating and relieving factors; Severity.",
+  "description": [
+   "Site: where is it?",
+   "Onset: when and how did it start?",
+   "Character: sharp, dull, burning, crushing?",
+   "Radiation: does it spread?",
+   "Associated symptoms: nausea, sweating, breathlessness?",
+   "Time course: constant or coming and going?",
+   "Exacerbating and relieving factors.",
+   "Severity: a score, such as 0–10."
+  ],
+  "course": "nursing",
+  "lesson": "Pain assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Pain assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Associated, Character, Exacerbating / relieving, Onset, Radiation, Severity, Site, Time course"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

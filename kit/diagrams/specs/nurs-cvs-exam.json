@@ -1,0 +1,66 @@
+{
+ "id": "nurs-cvs-exam",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Cardiovascular assessment",
+ "title": "Cardiovascular examination",
+ "caption": "Most of this is within every nurse's scope; auscultation of heart sounds is done where competent. New chest pain is treated as cardiac until assessed.",
+ "alt": "Four boxes. Inspection: colour, breathlessness, peripheral cyanosis, raised jugular venous pressure, oedema. Palpation: pulses, capillary refill of 2 seconds or less, peripheral temperature, pitting oedema. Auscultation: heart sounds and murmurs, where competent. Observations: heart rate, blood pressure, SpO2, weight trends, fluid balance.",
+ "description": [
+  "Inspection: colour, breathlessness, peripheral cyanosis, scars, raised JVP, oedema.",
+  "Palpation: pulses (rate, rhythm, volume, symmetry); capillary refill 2 seconds or less; peripheral temperature; pitting oedema.",
+  "Auscultation (where competent): S1, S2, murmurs.",
+  "Observations: HR, BP, SpO2, RR; weight trends; fluid balance. 12-lead ECG for chest pain, palpitations, syncope."
+ ],
+ "terms": [
+  "Inspection",
+  "Palpation",
+  "Auscultation",
+  "capillary refill",
+  "2 seconds or less",
+  "pitting oedema",
+  "jugular venous pressure",
+  "12-lead ECG"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 104,
+ "expect": [
+  "Inspection",
+  "Palpation",
+  "Auscultation",
+  "Observations"
+ ],
+ "blocks": [
+  {
+   "label": "Inspection",
+   "col": 0,
+   "row": 0,
+   "note": "colour, breathlessness, JVP, oedema",
+   "colour": "a1"
+  },
+  {
+   "label": "Palpation",
+   "col": 1,
+   "row": 0,
+   "note": "pulses; refill ≤ 2 s; pitting oedema",
+   "colour": "a4"
+  },
+  {
+   "label": "Auscultation",
+   "col": 2,
+   "row": 0,
+   "note": "heart sounds, murmurs: if competent",
+   "colour": "a5"
+  },
+  {
+   "label": "Observations",
+   "col": 3,
+   "row": 0,
+   "note": "HR, BP, SpO₂; weight; fluid balance",
+   "colour": "a3"
+  }
+ ]
+}

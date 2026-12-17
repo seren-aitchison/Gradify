@@ -83,5 +83,12 @@
    "row": 2,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Subjective and objective data",
+   "unit": "u03"
+  }
  ]
 }

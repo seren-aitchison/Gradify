@@ -1,0 +1,79 @@
+{
+ "id": "nurs-end-of-bed",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "General inspection",
+ "title": "The end-of-the-bed look",
+ "caption": "A few seconds before touching anything can tell you whether the person is critically ill. If they are, call for help and start ABCDE straight away.",
+ "alt": "The person in the centre, with eight things to look for: overall appearance; colour; breathing; posture and movement; hydration and nutrition; skin; behaviour and mood; and the environment, such as oxygen, drips, drains and whether food and drink are in reach.",
+ "description": [
+  "Overall appearance: comfortable or distressed, alert or drowsy.",
+  "Colour: pallor, cyanosis, jaundice, mottling.",
+  "Breathing: effort, accessory muscles, full sentences, noisy breathing.",
+  "Posture and movement: lying still, restless, tripod.",
+  "Hydration and nutrition: sunken eyes, dry lips, wasting.",
+  "Skin: rashes, bruising, wounds, sweating.",
+  "Behaviour and mood.",
+  "Environment: oxygen, drips, drains, catheter, aids, food and drink in reach."
+ ],
+ "terms": [
+  "Overall appearance",
+  "Colour",
+  "Breathing",
+  "Posture and movement",
+  "Hydration and nutrition",
+  "Skin",
+  "Behaviour and mood",
+  "Environment",
+  "ABCDE"
+ ],
+ "count": 9,
+ "inward": true,
+ "centre": {
+  "label": "Look first",
+  "note": "critically ill? call for help"
+ },
+ "arms": [
+  {
+   "label": "Appearance",
+   "note": "well or unwell",
+   "dir": 0
+  },
+  {
+   "label": "Colour",
+   "note": "pale, blue, yellow, mottled",
+   "dir": 45
+  },
+  {
+   "label": "Breathing",
+   "note": "effort; full sentences?",
+   "dir": 90
+  },
+  {
+   "label": "Posture",
+   "note": "still, restless, tripod",
+   "dir": 135
+  },
+  {
+   "label": "Hydration",
+   "note": "sunken eyes, dry lips",
+   "dir": 180
+  },
+  {
+   "label": "Skin",
+   "note": "rash, bruising, sweat",
+   "dir": 225
+  },
+  {
+   "label": "Behaviour",
+   "note": "confused, agitated",
+   "dir": 270
+  },
+  {
+   "label": "Environment",
+   "note": "O₂, drips, drains",
+   "dir": 315
+  }
+ ]
+}

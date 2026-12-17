@@ -1,0 +1,97 @@
+{
+ "id": "nurs-socrates",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Pain assessment",
+ "title": "SOCRATES: describing pain",
+ "caption": "SOCRATES gives a full description that the next nurse can compare against. A change in character, such as new radiation or severity, can signal a new problem.",
+ "alt": "Eight boxes: Site; Onset; Character; Radiation; Associated symptoms; Time course; Exacerbating and relieving factors; Severity.",
+ "description": [
+  "Site: where is it?",
+  "Onset: when and how did it start?",
+  "Character: sharp, dull, burning, crushing?",
+  "Radiation: does it spread?",
+  "Associated symptoms: nausea, sweating, breathlessness?",
+  "Time course: constant or coming and going?",
+  "Exacerbating and relieving factors.",
+  "Severity: a score, such as 0–10."
+ ],
+ "terms": [
+  "SOCRATES",
+  "Referred",
+  "severe"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "expect": [
+  "Site",
+  "Onset",
+  "Character",
+  "Radiation",
+  "Associated",
+  "Time course",
+  "Exacerbating / relieving",
+  "Severity"
+ ],
+ "blocks": [
+  {
+   "label": "Site",
+   "col": 0,
+   "row": 0,
+   "note": "where?",
+   "colour": "a1"
+  },
+  {
+   "label": "Onset",
+   "col": 1,
+   "row": 0,
+   "note": "sudden or gradual?",
+   "colour": "a4"
+  },
+  {
+   "label": "Character",
+   "col": 2,
+   "row": 0,
+   "note": "sharp, dull, burning?",
+   "colour": "a5"
+  },
+  {
+   "label": "Radiation",
+   "col": 3,
+   "row": 0,
+   "note": "does it spread?",
+   "colour": "a3"
+  },
+  {
+   "label": "Associated",
+   "col": 0,
+   "row": 1,
+   "note": "nausea, sweating?",
+   "colour": "a2"
+  },
+  {
+   "label": "Time course",
+   "col": 1,
+   "row": 1,
+   "note": "constant or on and off?",
+   "colour": "a1"
+  },
+  {
+   "label": "Exacerbating / relieving",
+   "col": 2,
+   "row": 1,
+   "note": "what helps or worsens?",
+   "colour": "a4"
+  },
+  {
+   "label": "Severity",
+   "col": 3,
+   "row": 1,
+   "note": "0–10",
+   "colour": "bad"
+  }
+ ]
+}

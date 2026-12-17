@@ -53,6 +53,8 @@ H: Principles
 - Respect culture, beliefs, language and communication needs.
 - Make reasonable adjustments (Equality Act 2010) for disability, including learning disability and autism.
 - Consider the whole person: physical, psychological, social, spiritual and environmental factors.
+D: nurs-holistic-dimensions
+D: nurs-person-centred-principles
 H: Tools and approaches
 - "What matters to you?" conversations.
 - **Hospital passports** for people with learning disabilities, and "This is me" documents for people living with dementia.
@@ -88,6 +90,7 @@ H: Structure
 - **Social history**: home, support, occupation, smoking, alcohol, drugs, function, driving.
 - **Systems review**: brief questions about each body system.
 - **ICE**: the person's ideas, concerns and expectations.
+D: nurs-history-structure
 H: Communication skills
 - Introduce yourself (#hellomynameis), confirm identity, gain consent, ensure privacy.
 - Open questions first, then closed questions to clarify.
@@ -117,6 +120,7 @@ H: Subjective data
 - Symptoms, feelings, concerns, history, and the person's own description of their experience.
 - Examples: "I feel sick", "My chest feels tight", pain scores, anxiety.
 - Recorded in the person's own words where possible.
+D: nurs-assessment-data
 H: Objective data
 - Signs: observations, examination findings, test results, measurements.
 - Examples: respiratory rate 24, wheeze heard, temperature 38.4°C, sacral redness, a urine dipstick result.
@@ -124,6 +128,7 @@ H: Putting them together
 - Cluster related data: tachycardia, low blood pressure, dry mouth and reduced urine output point together to possible hypovolaemia.
 - Look for conflicts: a person says they feel fine but their observations are deteriorating.
 - Validate data: repeat an unexpected reading, check equipment, compare with baseline.
+D: nurs-data-cluster
 K: Pain is what the person says it is. Subjective data aren't less important than measurements.
 Q: Give two examples of subjective data. | Any two of: pain description, nausea, anxiety, breathlessness described by the person, fatigue.
 Q: Give two examples of objective data. | Any two of: respiratory rate, blood pressure, temperature, oxygen saturation, examination findings, test results.
@@ -183,6 +188,7 @@ H: Look for
 - **Environment**: oxygen, drips, drains, catheter, medicines, mobility aids, food and drink within reach.
 H: The "end of the bed" check
 P: Before touching anything, take a few seconds at the door or bedside. Look at the person, the monitors and the surroundings. If the person looks critically ill, call for help and start an ABCDE assessment immediately.
+D: nurs-end-of-bed
 K: Trust your first impression of "unwell". Mottled skin, confusion and laboured breathing are warning signs.
 Q: Name three colours you might note on general inspection. | Pallor, cyanosis, jaundice, flushing, mottling (any three).
 Q: What does speaking in only short phrases suggest? | Significant breathlessness.
@@ -209,6 +215,7 @@ H: The core set (adults)
 H: Early warning scores
 - **NEWS2** (Royal College of Physicians, 2017) is used for adults in most acute and many community settings in the UK. Each parameter scores 0 to 3; the total and any single score of 3 trigger a set response.
 - Children use paediatric early warning scores (PEWS) with age-specific ranges; pregnant women use a maternity early warning score. NEWS2 is not validated for children or pregnancy.
+D: nurs-news2-parameters
 H: Good practice
 - Measure accurately with calibrated equipment, and count respiratory rate for a full minute.
 - Record immediately, with the time, on the right chart.
@@ -239,6 +246,7 @@ H: Normal values and definitions
 - **Fever (pyrexia)**: usually 38.0°C or above.
 - **Hypothermia**: core temperature below 35.0°C.
 - Older people and people who are immunosuppressed may not mount a fever despite serious infection.
+D: nurs-news2-temperature
 H: Sites and devices
 - **Tympanic**: common in hospitals; technique matters (pull the ear correctly, use a new probe cover).
 - **Oral**: avoid after hot or cold drinks.
@@ -275,6 +283,7 @@ H: Normal values
 - Adult resting heart rate is usually 60–100 beats per minute (NEWS2 scores 0 for 51–90).
 - **Tachycardia**: above 100. Causes: pain, fever, anxiety, hypovolaemia, sepsis, arrhythmia, hypoxia.
 - **Bradycardia**: below 60. Causes: fitness, medicines (beta-blockers, digoxin), heart block, raised intracranial pressure, hypothermia.
+D: nurs-news2-pulse
 H: Pulse deficit
 P: In atrial fibrillation, not every beat reaches the periphery. Counting the apical rate (stethoscope) and the radial rate at the same time shows a pulse deficit.
 H: Electronic monitors
@@ -304,6 +313,7 @@ H: Normal values and changes
 - **Tachypnoea** (above 20): hypoxia, sepsis, metabolic acidosis (such as diabetic ketoacidosis), pain, anxiety, pulmonary embolism, heart failure.
 - **Bradypnoea** (below 12): opioids, sedation, raised intracranial pressure, exhaustion, hypothermia.
 - Patterns: Kussmaul breathing (deep, rapid, in metabolic acidosis); Cheyne-Stokes (cycles of deepening then shallow breathing with pauses, in heart failure, stroke or at the end of life).
+D: nurs-news2-resp
 H: NEWS2 scoring (adults)
 E: 8 or below scores 3 :: 9–11 scores 1
 E: 12–20 scores 0 :: 21–24 scores 2; 25 or above scores 3
@@ -333,8 +343,10 @@ H: Interpreting
 - **Hypotension** (low): in context of other signs, a sign of shock, sepsis, bleeding or medicines. NEWS2 scores systolic 90 or below as 3, 91–100 as 2, 101–110 as 1, and 220 or above as 3.
 - **Hypertension**: diagnosed by repeated measurements (NICE: clinic BP 140/90 or above, confirmed by ambulatory or home monitoring). A single high reading in hospital is not a diagnosis, but very high readings need urgent escalation.
 - Compare with the person's own baseline: 100 systolic may be normal for one person and shock for another.
+D: nurs-news2-systolic
 H: Postural (orthostatic) blood pressure
 P: Measure lying (after 5 minutes), then standing at 1 and 3 minutes. A drop of 20 mmHg or more systolic (or 10 mmHg diastolic), or symptoms, suggests orthostatic hypotension, an important falls risk.
+D: nurs-orthostatic-bp
 K: Falling blood pressure is a late sign of shock in many people: heart rate and respiratory rate rise first.
 Q: Why does cuff size matter? | A cuff too small overestimates blood pressure; too large underestimates it.
 Q: What defines postural hypotension? | A fall of at least 20 mmHg systolic or 10 mmHg diastolic within 3 minutes of standing (or symptoms).
@@ -387,11 +399,13 @@ H: Assessing pain
 - Use **SOCRATES** for a structured description.
 - Measure intensity with a validated tool and reassess after interventions, at a time that matches the treatment (for example, 30–60 minutes after oral analgesia).
 - Consider the effect on function (can they cough, walk, sleep?).
+D: nurs-socrates
 H: Tools
 - **Numerical rating scale** (0–10) and **verbal rating scale** (none, mild, moderate, severe).
 - **Wong-Baker FACES** for children and some adults.
 - **FLACC** (Face, Legs, Activity, Cry, Consolability) for young children who can't self-report.
 - **Abbey Pain Scale** or **PAINAD** for people with dementia who can't self-report.
+D: nurs-pain-tools
 H: Types of pain
 - **Acute** (recent, linked to injury or illness) and **chronic** (persisting beyond 3 months).
 - **Nociceptive** (tissue damage), **neuropathic** (nerve damage: burning, shooting), **nociplastic**.
@@ -455,6 +469,7 @@ H: Examination
 - **Palpation**: pulses (rate, rhythm, volume, symmetry), capillary refill time (normal 2 seconds or less), temperature of the peripheries, pitting oedema (ankles or sacrum in people in bed).
 - **Auscultation** (where competent): heart sounds S1 and S2, murmurs.
 - **Observations**: heart rate, blood pressure, SpO2, respiratory rate; weight trends in heart failure; fluid balance.
+D: nurs-cvs-exam
 H: Tests
 - 12-lead ECG (for chest pain, palpitations, irregular pulse, syncope), cardiac enzymes such as troponin, blood tests, chest X-ray, echocardiogram.
 H: Chest pain
@@ -484,6 +499,7 @@ H: Palpation, percussion and auscultation
 - Chest expansion, tracheal position.
 - Percussion: dullness (fluid, consolidation) or hyper-resonance (pneumothorax).
 - Auscultation: vesicular breath sounds; wheeze (narrowed airways); crackles (fluid, infection, fibrosis); reduced or absent sounds (effusion, pneumothorax, consolidation). Stridor is a high-pitched inspiratory sound from upper airway obstruction: an emergency.
+D: nurs-breath-sounds
 H: Measurements
 - SpO2 and oxygen requirement; peak expiratory flow in asthma (compared with best or predicted); sputum samples; arterial blood gases as directed.
 K: A quiet chest in a person having an asthma attack is a life-threatening sign, not an improvement.
@@ -509,6 +525,7 @@ H: Examination order
 - **Auscultation**: bowel sounds before palpation; absent or tinkling sounds can indicate ileus or obstruction.
 - **Percussion**: tympany (gas) or dullness (fluid or solid).
 - **Palpation**: light then deep, starting away from the painful area, watching the person's face; note tenderness, guarding and rigidity.
+D: nurs-abdo-exam-order
 H: Associated assessments
 - Fluid balance, urine output and urinalysis, stool chart, stoma output, nasogastric aspirate, wound and drain checks, blood glucose.
 - Pregnancy testing as policy requires in people who could be pregnant.
@@ -538,6 +555,7 @@ H: What to assess
 - **Lesions and rashes**: size, shape, colour, distribution; a rash that doesn't blanch under pressure can signal meningococcal sepsis, an emergency.
 - **Oedema**.
 - **Hair and nails**: clubbing, infection, signs of neglect or self-harm.
+D: nurs-skin-assessment
 H: Assessing darker skin tones
 P: Erythema and early pressure damage are harder to see on darker skin. Look for changes in colour compared with surrounding skin (purplish or darker areas), and feel for warmth, coolness, firmness or bogginess. Ask the person about pain or itch at pressure sites.
 H: Wounds
@@ -564,10 +582,12 @@ H: Signs of dehydration
 - Urine output below about 0.5 mL/kg/hour in adults is a sign of possible acute kidney injury or hypovolaemia (follow local thresholds).
 H: Signs of fluid overload
 - Peripheral or sacral oedema, breathlessness, crackles in the lungs, raised jugular venous pressure, rapid weight gain, hypertension.
+D: nurs-dry-or-overloaded
 H: Fluid balance
 - Accurate recording of all input (oral, IV, enteral feeds) and output (urine, vomit, drains, stoma, stools).
 - Calculate the running balance and the 24-hour total; interpret alongside weight and observations.
 - Daily weights are one of the most reliable measures in heart failure and kidney disease.
+D: nurs-fluid-picture
 H: Blood tests
 P: Urea, creatinine and electrolytes help interpret fluid status and kidney function. A rising creatinine can indicate acute kidney injury.
 K: Fluid balance charts are only useful if they are complete and acted on. An unrecorded drink or catheter emptying makes the chart wrong.
@@ -626,10 +646,12 @@ H: Components
 - **Perception**: hallucinations (hearing, seeing things others don't), illusions.
 - **Cognition**: orientation, attention, memory. Use tools such as the 4AT (for delirium) or AMT.
 - **Insight and judgement**: does the person recognise a problem and accept help?
+D: nurs-mse
 H: Risk
 P: Ask directly and compassionately about thoughts of suicide or self-harm. Asking does not increase risk. Explore plans, intent, protective factors and safeguarding issues, and follow your local mental health and safeguarding procedures. NICE advises against relying on risk assessment tools or scales to predict suicide.
 H: Delirium
 P: An acute change in attention and cognition, often fluctuating, triggered by illness, infection, medicines, dehydration, constipation, pain or surgery. It is common in older people and is a medical emergency until its cause is found. The 4AT is a quick screening tool.
+D: nurs-4at
 K: Describe what you see and hear, using the person's own words for mood and thoughts. Avoid labels.
 Q: What is the difference between mood and affect? | Mood is the person's own description of their emotional state; affect is the emotional state the observer sees.
 Q: What tool is commonly used to screen for delirium? | The 4AT.
@@ -657,8 +679,10 @@ H: Moving and handling
 - Legal framework: Manual Handling Operations Regulations 1992 (Great Britain) and equivalent in Northern Ireland: avoid hazardous manual handling where reasonably practicable, assess the risk, and reduce it.
 - Use the person's moving and handling plan and approved equipment; never use banned techniques such as drag lifts under the arms.
 - Encourage the person to do as much as they safely can.
+D: nurs-tileo
 H: Deconditioning
 P: Staying in bed causes rapid muscle loss in older people. Campaigns such as "get up, get dressed, get moving" encourage safe early mobilisation.
+D: nurs-bed-rest-harms
 K: Refer to physiotherapy and occupational therapy when mobility has changed or is unsafe.
 Q: Why is early mobilisation important for older inpatients? | Bed rest causes rapid loss of muscle strength and function (deconditioning), increasing dependence and falls risk.
 Q: Which regulations govern manual handling at work in Great Britain? | The Manual Handling Operations Regulations 1992.
@@ -686,12 +710,14 @@ H: Multifactorial assessment
 - Footwear, foot problems.
 - Environment: lighting, clutter, bed height, call bell within reach.
 - Osteoporosis risk (consequences of falling).
+D: nurs-falls-factors
 H: Tools and guidance
 P: NICE advises that, in hospital, people aged 65 and over (and those 50–64 judged at higher risk because of an underlying condition) should have a multifactorial assessment rather than relying on falls risk prediction tools to predict who will fall. Follow your local falls policy.
 H: After a fall
 - Don't move the person until assessed for injury, especially head, neck, hip or spine; follow the local post-fall protocol, which may require a medical review and neurological observations (particularly if on anticoagulants or the fall was unwitnessed).
 - Use safe lifting equipment; never lift manually from the floor.
 - Document, report as an incident, inform family with consent, and review the care plan.
+D: nurs-after-a-fall
 K: Falls prevention is about individual factors, not a score. Address each risk you find.
 Q: Name five factors in a multifactorial falls assessment. | Falls history, gait and balance, postural hypotension, medicines, cognition, continence, vision, footwear, environment (any five).
 Q: Why do people on anticoagulants need careful review after a fall? | They are at higher risk of intracranial bleeding, so may need neurological observations and medical review even without obvious injury.
@@ -784,6 +810,7 @@ H: The nurse's role
 H: An example: new confusion in an older person
 - Infection (urinary, chest), dehydration, constipation or urinary retention, hypoglycaemia, hypoxia, pain, medicines (new or stopped), alcohol withdrawal, stroke, head injury after an unwitnessed fall.
 - Actions: full observations including NEWS2, blood glucose, 4AT, bladder and bowel check, medicines review, hydration assessment, and escalation.
+D: nurs-confusion-causes
 H: Think worst first
 P: Consider what would be most dangerous to miss, and rule it in or out quickly. For chest pain, think of acute coronary syndrome, pulmonary embolism and aortic dissection before musculoskeletal causes.
 K: Recognising possibilities helps you ask the right questions and escalate with the right urgency. Leave diagnosis to the appropriate clinician, within agreed roles.
@@ -883,6 +910,8 @@ H: Tools
 - **SBAR** (and ISBAR: Identify, Situation, Background, Assessment, Recommendation).
 - **RSVP**: Reason, Story, Vital signs, Plan.
 - Locally designed handover sheets and electronic handover tools.
+D: nurs-rsvp
+D: nurs-sbar
 H: What a good handover includes
 - Identification (name, date of birth, location).
 - Reason for admission and current situation.
@@ -921,6 +950,7 @@ H: Reassessment
 - Reassess after every intervention (for example, pain after analgesia, breathing after a nebuliser, observations after fluids).
 - Reassess risk scores when the person's condition changes and at set intervals.
 - Compare with baseline and the previous assessment; look for trends, not single values.
+D: nurs-reassess-loop
 H: Evaluating care
 - Has the goal been met? If not, why not? Revise the plan with the person.
 - Communicate changes to the team and update handover information.

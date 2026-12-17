@@ -1,0 +1,57 @@
+{
+ "id": "nurs-reassess-loop",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Documentation and reassessment",
+ "title": "Reassess after every intervention",
+ "caption": "Reassessment shows whether something worked: pain after analgesia, breathing after a nebuliser, observations after fluids. Look for trends against the baseline, not single values.",
+ "alt": "A cycle of five steps: assess; intervene; reassess at the right time; compare with baseline and the last assessment; document and update the plan.",
+ "description": [
+  "Assess.",
+  "Intervene.",
+  "Reassess: pain after analgesia, breathing after a nebuliser, observations after fluids.",
+  "Compare with baseline and the previous assessment: trends, not single values.",
+  "Document and update the plan; communicate changes."
+ ],
+ "terms": [
+  "Reassess after every intervention",
+  "baseline",
+  "trends",
+  "nebuliser",
+  "analgesia",
+  "Communicate changes"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "trends, not single values",
+ "expect": [
+  "Assess",
+  "Intervene",
+  "Reassess",
+  "Compare",
+  "Document"
+ ],
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "baseline"
+  },
+  {
+   "label": "Intervene",
+   "note": "e.g. analgesia, fluids"
+  },
+  {
+   "label": "Reassess",
+   "note": "at the right time"
+  },
+  {
+   "label": "Compare",
+   "note": "with baseline and last time"
+  },
+  {
+   "label": "Document",
+   "note": "update the plan"
+  }
+ ]
+}

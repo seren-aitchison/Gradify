@@ -1,0 +1,49 @@
+{
+ "id": "nurs-dry-or-overloaded",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Hydration assessment",
+ "title": "Dehydrated or overloaded?",
+ "caption": "The two can look alike at first (breathlessness and confusion occur in both), so put the signs together with weight, fluid balance and blood results.",
+ "alt": "Two columns. Dehydration: thirst, dry mouth, less and concentrated urine, tachycardia, low or postural blood pressure, slow capillary refill, confusion; urine below about 0.5 mL/kg/hour. Fluid overload: oedema, breathlessness, crackles, raised jugular venous pressure, rapid weight gain, hypertension.",
+ "description": [
+  "Dehydration: thirst, dry mouth and membranes, reduced concentrated urine, headache, dizziness, confusion; tachycardia, low or postural BP, prolonged capillary refill; urine below about 0.5 mL/kg/hour.",
+  "Overload: peripheral or sacral oedema, breathlessness, crackles, raised JVP, rapid weight gain, hypertension.",
+  "Daily weights are one of the most reliable measures."
+ ],
+ "terms": [
+  "dehydration",
+  "fluid overload",
+  "0.5 mL/kg/hour",
+  "oedema",
+  "crackles",
+  "jugular venous pressure",
+  "weight gain",
+  "Daily weights"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "expect": [
+  "Dehydration",
+  "Fluid overload"
+ ],
+ "blocks": [
+  {
+   "label": "Dehydration",
+   "col": 0,
+   "row": 0,
+   "note": "thirst · dry mouth · less, darker urine (< 0.5 mL/kg/h) · fast pulse · low or postural BP · slow refill · confusion",
+   "colour": "a3"
+  },
+  {
+   "label": "Fluid overload",
+   "col": 1,
+   "row": 0,
+   "note": "oedema · breathless · crackles · raised JVP · rapid weight gain · high BP",
+   "colour": "a1"
+  }
+ ]
+}

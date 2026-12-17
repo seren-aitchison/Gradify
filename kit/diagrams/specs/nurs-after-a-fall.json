@@ -1,0 +1,50 @@
+{
+ "id": "nurs-after-a-fall",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Falls assessment",
+ "title": "After a fall",
+ "caption": "Never lift someone manually from the floor. A head injury in a person on anticoagulants can bleed slowly, so neurological observations continue even if they seem well.",
+ "alt": "A chain of four steps: don't move the person until assessed for injury to the head, neck, hip or spine; lift with safe equipment, never manually; follow the post-fall protocol, with medical review and neurological observations, especially on anticoagulants; document, report as an incident, inform family and review the care plan.",
+ "description": [
+  "Don't move them until checked for head, neck, hip or spine injury.",
+  "Use safe lifting equipment; never lift manually from the floor.",
+  "Follow the post-fall protocol: medical review; neurological observations, particularly on anticoagulants.",
+  "Document, report as an incident, inform family with consent, review the plan."
+ ],
+ "terms": [
+  "Don't move",
+  "head, neck, hip or spine",
+  "post-fall protocol",
+  "neurological observations",
+  "anticoagulants",
+  "never lift manually",
+  "incident"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Check before moving",
+  "Lift with equipment",
+  "Post-fall protocol",
+  "Record and review"
+ ],
+ "steps": [
+  {
+   "label": "Check before moving",
+   "note": "head, neck, hip, spine"
+  },
+  {
+   "label": "Lift with equipment",
+   "note": "never manually"
+  },
+  {
+   "label": "Post-fall protocol",
+   "note": "review; neuro obs if anticoagulated"
+  },
+  {
+   "label": "Record and review",
+   "note": "incident report; update the plan"
+  }
+ ]
+}

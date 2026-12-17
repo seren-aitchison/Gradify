@@ -1,0 +1,70 @@
+{
+ "id": "nurs-confusion-causes",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Differential considerations",
+ "title": "New confusion in an older person: what could it be?",
+ "caption": "Think worst first and check the quick, treatable causes: blood glucose, oxygen, observations, bladder and bowel. New confusion is never \"just age\".",
+ "alt": "New confusion in the centre with six groups of causes: infection, such as urinary or chest; dehydration; constipation or urinary retention; low glucose or low oxygen; pain or medicines, new or stopped; and stroke, head injury after a fall, or alcohol withdrawal.",
+ "description": [
+  "Infection: urinary, chest.",
+  "Dehydration.",
+  "Constipation or urinary retention.",
+  "Hypoglycaemia or hypoxia.",
+  "Pain; medicines new or stopped.",
+  "Stroke; head injury after an unwitnessed fall; alcohol withdrawal.",
+  "Actions: NEWS2, blood glucose, 4AT, bladder and bowel check, medicines review, hydration, escalate."
+ ],
+ "terms": [
+  "new confusion",
+  "Infection",
+  "dehydration",
+  "constipation",
+  "urinary retention",
+  "hypoglycaemia",
+  "hypoxia",
+  "pain",
+  "medicines",
+  "alcohol withdrawal",
+  "stroke",
+  "head injury",
+  "4AT"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "New confusion",
+  "note": "find the cause; think worst first"
+ },
+ "arms": [
+  {
+   "label": "Infection",
+   "note": "urine, chest",
+   "dir": 0
+  },
+  {
+   "label": "Dehydration",
+   "dir": 60
+  },
+  {
+   "label": "Bladder or bowel",
+   "note": "retention, constipation",
+   "dir": 120
+  },
+  {
+   "label": "Glucose or oxygen low",
+   "dir": 180
+  },
+  {
+   "label": "Pain or medicines",
+   "note": "new or stopped",
+   "dir": 240
+  },
+  {
+   "label": "Brain",
+   "note": "stroke, head injury, withdrawal",
+   "dir": 300
+  }
+ ]
+}

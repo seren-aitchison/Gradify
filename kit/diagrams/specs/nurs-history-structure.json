@@ -1,0 +1,113 @@
+{
+ "id": "nurs-history-structure",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "History taking",
+ "title": "The structure of a history",
+ "caption": "Working through the same headings every time means nothing is missed, and the person's own words come first.",
+ "alt": "Nine boxes: presenting complaint, in the person's words; history of the presenting complaint, using SOCRATES for pain; past medical and surgical history; medicines, including over the counter and herbal; allergies, the substance and the reaction; family history; social history; systems review; and ICE, the person's ideas, concerns and expectations.",
+ "description": [
+  "Presenting complaint, in the person's own words.",
+  "History of the presenting complaint: onset, duration, progression; SOCRATES for pain.",
+  "Past medical and surgical history.",
+  "Medicines: prescribed, over the counter, herbal, recreational; adherence.",
+  "Allergies: substance and reaction.",
+  "Family history.",
+  "Social history: home, support, smoking, alcohol, function, driving.",
+  "Systems review.",
+  "ICE: ideas, concerns and expectations."
+ ],
+ "terms": [
+  "Presenting complaint",
+  "History of the presenting complaint",
+  "SOCRATES",
+  "Past medical",
+  "Medicines",
+  "Allergies",
+  "Family history",
+  "Social history",
+  "Systems review",
+  "ICE"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": false,
+ "expect": [
+  "Presenting complaint",
+  "History of it",
+  "Past history",
+  "Medicines",
+  "Allergies",
+  "Family history",
+  "Social history",
+  "Systems review",
+  "ICE"
+ ],
+ "blocks": [
+  {
+   "label": "Presenting complaint",
+   "col": 0,
+   "row": 0,
+   "note": "in their own words",
+   "colour": "a1"
+  },
+  {
+   "label": "History of it",
+   "col": 1,
+   "row": 0,
+   "note": "onset, course; SOCRATES",
+   "colour": "a1"
+  },
+  {
+   "label": "Past history",
+   "col": 2,
+   "row": 0,
+   "note": "medical and surgical",
+   "colour": "a5"
+  },
+  {
+   "label": "Medicines",
+   "col": 0,
+   "row": 1,
+   "note": "incl. over the counter, herbal",
+   "colour": "a4"
+  },
+  {
+   "label": "Allergies",
+   "col": 1,
+   "row": 1,
+   "note": "substance and reaction",
+   "colour": "bad"
+  },
+  {
+   "label": "Family history",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Social history",
+   "col": 0,
+   "row": 2,
+   "note": "home, support, smoking, alcohol",
+   "colour": "a3"
+  },
+  {
+   "label": "Systems review",
+   "col": 1,
+   "row": 2,
+   "note": "brief check of each system",
+   "colour": "a4"
+  },
+  {
+   "label": "ICE",
+   "col": 2,
+   "row": 2,
+   "note": "ideas, concerns, expectations",
+   "colour": "a2"
+  }
+ ]
+}

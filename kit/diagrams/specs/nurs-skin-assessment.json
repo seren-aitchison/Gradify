@@ -1,0 +1,72 @@
+{
+ "id": "nurs-skin-assessment",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Skin assessment",
+ "title": "Assessing the skin",
+ "caption": "Check pressure areas every time, and on darker skin feel for warmth, coolness, firmness or bogginess as well as looking. A rash that doesn't blanch can mean meningococcal sepsis.",
+ "alt": "Skin assessment in the centre with seven things to check: colour; temperature and moisture; turgor and texture; integrity, including pressure areas and wounds; lesions and rashes, including non-blanching; oedema; hair and nails.",
+ "description": [
+  "Colour: pallor, cyanosis, jaundice, erythema, mottling.",
+  "Temperature and moisture.",
+  "Turgor and texture: reduced turgor in dehydration.",
+  "Integrity: pressure areas, moisture lesions, skin tears, wounds.",
+  "Lesions and rashes: a non-blanching rash is an emergency.",
+  "Oedema.",
+  "Hair and nails: clubbing, infection, neglect."
+ ],
+ "terms": [
+  "Colour",
+  "Temperature and moisture",
+  "Turgor",
+  "Integrity",
+  "pressure areas",
+  "Lesions and rashes",
+  "blanch",
+  "Oedema",
+  "Hair and nails",
+  "bogginess"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "Skin assessment",
+  "note": "look and feel"
+ },
+ "arms": [
+  {
+   "label": "Colour",
+   "note": "pale, blue, yellow, red",
+   "dir": 0
+  },
+  {
+   "label": "Temperature, moisture",
+   "dir": 51
+  },
+  {
+   "label": "Turgor",
+   "note": "dehydration",
+   "dir": 103
+  },
+  {
+   "label": "Integrity",
+   "note": "pressure areas, wounds",
+   "dir": 154
+  },
+  {
+   "label": "Rashes",
+   "note": "non-blanching: emergency",
+   "dir": 206
+  },
+  {
+   "label": "Oedema",
+   "dir": 257
+  },
+  {
+   "label": "Hair and nails",
+   "note": "clubbing, neglect",
+   "dir": 309
+  }
+ ]
+}

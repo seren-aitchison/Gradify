@@ -33,5 +33,12 @@
    "outcome": "Not shown on this measurement",
    "tone": "good"
   }
- }
+ },
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Blood pressure",
+   "unit": "u03"
+  }
+ ]
 }

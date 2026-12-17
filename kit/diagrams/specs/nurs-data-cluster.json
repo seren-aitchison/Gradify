@@ -1,0 +1,50 @@
+{
+ "id": "nurs-data-cluster",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Subjective and objective data",
+ "title": "Clustering data: one picture from four findings",
+ "caption": "One finding alone can mislead; four that point the same way make a pattern. Here, subjective and objective data together suggest possible hypovolaemia.",
+ "alt": "Possible hypovolaemia in the centre, with four findings pointing to it: tachycardia; low blood pressure; dry mouth; and reduced urine output.",
+ "description": [
+  "Tachycardia (objective).",
+  "Low blood pressure (objective).",
+  "Dry mouth (objective; thirst is subjective).",
+  "Reduced urine output (objective).",
+  "Together: possible hypovolaemia. Validate unexpected readings and compare with baseline."
+ ],
+ "terms": [
+  "Cluster",
+  "tachycardia",
+  "low blood pressure",
+  "dry mouth",
+  "reduced urine output",
+  "hypovolaemia",
+  "baseline"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Possible hypovolaemia",
+  "note": "a pattern, not one value"
+ },
+ "arms": [
+  {
+   "label": "Tachycardia",
+   "dir": "top"
+  },
+  {
+   "label": "Low blood pressure",
+   "dir": "right"
+  },
+  {
+   "label": "Less urine",
+   "dir": "bottom"
+  },
+  {
+   "label": "Dry mouth",
+   "dir": "left"
+  }
+ ]
+}

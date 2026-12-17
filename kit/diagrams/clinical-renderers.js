@@ -93,24 +93,28 @@ function scorecardChecks(spec, lessonText) {
 // spec: quantity, units (shown after each number; not `unit`, which names the lesson's unit), step (the smallest difference between readings, e.g. 1 for whole percentages),
 //   bands: [{min, max, label, value, note, tone}] lowest first; the first band may have no min and the last no max,
 //   claims: [{x, value, name}] worked readings that must fall in a band showing that value
-const rangeText = (b, unit) => b.label || (b.min == null ? `${b.max}${unit} or below` : b.max == null ? `${b.min}${unit} or above` : `${b.min}–${b.max}${unit}`);
+// Numbers keep the decimals the step implies (35.0, not 35, when step is 0.1), because band edges are read
+// exactly; a unit made of words ("breaths/min") is set off by a space, a symbol ("%", "°C") is not.
+const bandNum = (v, step) => { const dp = step && step < 1 ? Math.min(3, String(step).split(".")[1]?.length || 1) : 0; return dp ? Number(v).toFixed(dp) : String(v); };
+const bandUnit = (u) => (u && /^[A-Za-z]/.test(u) ? ` ${u}` : u || "");
+const rangeText = (b, unit, step) => b.label || (b.min == null ? `${bandNum(b.max, step)}${unit} or below` : b.max == null ? `${bandNum(b.min, step)}${unit} or above` : `${bandNum(b.min, step)}–${bandNum(b.max, step)}${unit}`);
 function bands(spec, W, narrow) {
-  const unit = spec.units || "", size = narrow ? 12.5 : 13, n = spec.bands.length;
+  const unit = bandUnit(spec.units), size = narrow ? 12.5 : 13, n = spec.bands.length;
   let s = heading(spec, W), y = top0(spec);
   if (spec.quantity) { s += text(8, y + 9, spec.quantity, { size: 12.5, weight: 700, anchor: "start", fill: C.soft }); y += 22; }
   const tone = (b, i) => b.tone || TONES[i % TONES.length];
   if (narrow) {
     spec.bands.forEach((b, i) => {
-      const c = card(8, y, W - 16, `${rangeText(b, unit)}${b.value != null ? `  →  ${b.value}` : ""}`, b.note, { colour: tone(b, i), size, align: "start", fill: 0.14 });
+      const c = card(8, y, W - 16, `${rangeText(b, unit, spec.step)}${b.value != null ? `  →  ${b.value}` : ""}`, b.note, { colour: tone(b, i), size, align: "start", fill: 0.14 });
       s += c.s; y += c.h + 6;
     });
     return { s, H: y + 4 };
   }
   const gap = 4, w = (W - 16 - gap * (n - 1)) / n;
-  const hs = spec.bands.map((b) => card(0, 0, w, rangeText(b, unit), null, { size }).h), h = Math.max(46, ...hs);
+  const hs = spec.bands.map((b) => card(0, 0, w, rangeText(b, unit, spec.step), null, { size }).h), h = Math.max(46, ...hs);
   spec.bands.forEach((b, i) => {
     const x = 8 + i * (w + gap);
-    s += card(x, y, w, rangeText(b, unit), null, { colour: tone(b, i), size, h, fill: 0.2 }).s;
+    s += card(x, y, w, rangeText(b, unit, spec.step), null, { colour: tone(b, i), size, h, fill: 0.2 }).s;
   });
   y += h + 8;
   const vs = spec.bands.map((b) => (b.value != null || b.note ? card(0, 0, w, b.value != null ? String(b.value) : "", b.note, { size }).h : 0)), vh = Math.max(...vs);
@@ -129,10 +133,10 @@ function bandsChecks(spec, lessonText) {
   const ends = B.every((b, i) => (b.min != null || i === 0) && (b.max != null || i === B.length - 1));
   const inner = B.every((b) => b.min == null || b.max == null || b.min <= b.max);
   const touch = B.every((b, i) => i === 0 || (B[i - 1].max != null && b.min != null && eq(b.min, B[i - 1].max + step)));
-  out.push(check("bands run in order and touch, with no gaps or overlaps", ends && inner && touch, B.map((b) => rangeText(b, spec.units || "")).join(" | ")));
+  out.push(check("bands run in order and touch, with no gaps or overlaps", ends && inner && touch, B.map((b) => rangeText(b, bandUnit(spec.units), spec.step)).join(" | ")));
   for (const k of spec.claims || []) {
     const b = B.find((b) => (b.min == null || k.x >= b.min - step * 1e-6) && (b.max == null || k.x <= b.max + step * 1e-6));
-    out.push(check(k.name || `a reading of ${k.x}${spec.units || ""} gives ${k.value}`, b && String(b.value) === String(k.value), b ? `falls in ${rangeText(b, spec.units || "")}, which shows ${b.value}` : "falls in no band"));
+    out.push(check(k.name || `a reading of ${k.x}${spec.units || ""} gives ${k.value}`, b && String(b.value) === String(k.value), b ? `falls in ${rangeText(b, bandUnit(spec.units), spec.step)}, which shows ${b.value}` : "falls in no band"));
   }
   out.push(grounded(spec, lessonText));
   return out;

@@ -1,0 +1,80 @@
+{
+ "id": "nurs-news2-temperature",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Temperature",
+ "title": "NEWS2 temperature bands",
+ "caption": "Both ends score. A low temperature can be a sign of sepsis too, and older or immunosuppressed people may not mount a fever.",
+ "alt": "Five bands of temperature: 35.0°C or below scores 3; 35.1 to 36.0 scores 1; 36.1 to 38.0 scores 0; 38.1 to 39.0 scores 1; 39.1 or above scores 2.",
+ "description": [
+  "35.0°C or below: 3.",
+  "35.1–36.0°C: 1.",
+  "36.1–38.0°C: 0.",
+  "38.1–39.0°C: 1.",
+  "39.1°C or above: 2."
+ ],
+ "terms": [
+  "36.1–38.0",
+  "Hypothermia",
+  "35.0",
+  "38.0",
+  "sepsis"
+ ],
+ "quantity": "temperature",
+ "units": "°C",
+ "step": 0.1,
+ "valueLabel": "NEWS2 points",
+ "bands": [
+  {
+   "max": 35.0,
+   "value": 3,
+   "tone": "bad"
+  },
+  {
+   "min": 35.1,
+   "max": 36.0,
+   "value": 1,
+   "tone": "a5"
+  },
+  {
+   "min": 36.1,
+   "max": 38.0,
+   "value": 0,
+   "tone": "good"
+  },
+  {
+   "min": 38.1,
+   "max": 39.0,
+   "value": 1,
+   "tone": "a5"
+  },
+  {
+   "min": 39.1,
+   "value": 2,
+   "tone": "a3"
+  }
+ ],
+ "claims": [
+  {
+   "x": 34.8,
+   "value": 3
+  },
+  {
+   "x": 35.5,
+   "value": 1
+  },
+  {
+   "x": 37.0,
+   "value": 0
+  },
+  {
+   "x": 38.5,
+   "value": 1
+  },
+  {
+   "x": 39.5,
+   "value": 2
+  }
+ ]
+}

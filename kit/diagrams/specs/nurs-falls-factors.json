@@ -1,0 +1,79 @@
+{
+ "id": "nurs-falls-factors",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Falls assessment",
+ "title": "A multifactorial falls assessment",
+ "caption": "Most falls have several causes acting together, so NICE advises assessing each factor rather than relying on a risk score. Each factor found is something to act on.",
+ "alt": "Falls risk in the centre with eight factors: falls history and fear of falling; gait, balance and strength; postural hypotension; medicines; cognition and delirium; continence and urgency; vision; and footwear and environment.",
+ "description": [
+  "Previous falls and fear of falling.",
+  "Gait, balance, mobility, muscle weakness.",
+  "Postural hypotension: lying and standing BP.",
+  "Medicines: sedatives, antipsychotics, antihypertensives, diuretics, opioids, polypharmacy.",
+  "Cognitive impairment, delirium.",
+  "Continence and urgency.",
+  "Visual impairment.",
+  "Footwear, feet, environment: lighting, clutter, bed height, call bell."
+ ],
+ "terms": [
+  "multifactorial assessment",
+  "fear of falling",
+  "Gait, balance",
+  "Postural hypotension",
+  "polypharmacy",
+  "Cognitive impairment",
+  "Continence",
+  "Visual impairment",
+  "Footwear",
+  "Environment"
+ ],
+ "count": 9,
+ "inward": true,
+ "centre": {
+  "label": "Falls risk",
+  "note": "assess every factor"
+ },
+ "arms": [
+  {
+   "label": "Falls history",
+   "note": "and fear of falling",
+   "dir": 0
+  },
+  {
+   "label": "Gait and balance",
+   "note": "strength",
+   "dir": 45
+  },
+  {
+   "label": "Postural BP",
+   "note": "lying and standing",
+   "dir": 90
+  },
+  {
+   "label": "Medicines",
+   "note": "sedatives, diuretics, polypharmacy",
+   "dir": 135
+  },
+  {
+   "label": "Cognition",
+   "note": "delirium, dementia",
+   "dir": 180
+  },
+  {
+   "label": "Continence",
+   "note": "urgency",
+   "dir": 225
+  },
+  {
+   "label": "Vision",
+   "dir": 270
+  },
+  {
+   "label": "Feet and environment",
+   "note": "footwear, clutter, bed height",
+   "dir": 315
+  }
+ ]
+}

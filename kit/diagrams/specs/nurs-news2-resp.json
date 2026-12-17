@@ -1,0 +1,79 @@
+{
+ "id": "nurs-news2-resp",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Respiratory rate",
+ "title": "NEWS2 respiratory rate bands",
+ "caption": "Respiratory rate is often the first sign to change. Count it for a full minute: an estimate of \"18\" can hide a real 26.",
+ "alt": "Five bands of respiratory rate: 8 or below scores 3; 9 to 11 scores 1; 12 to 20 scores 0; 21 to 24 scores 2; 25 or above scores 3.",
+ "description": [
+  "8 or below: 3.",
+  "9–11: 1.",
+  "12–20: 0.",
+  "21–24: 2.",
+  "25 or above: 3."
+ ],
+ "terms": [
+  "12–20",
+  "Tachypnoea",
+  "Bradypnoea",
+  "60 seconds"
+ ],
+ "quantity": "respiratory rate (breaths per minute)",
+ "units": "",
+ "step": 1,
+ "valueLabel": "NEWS2 points",
+ "bands": [
+  {
+   "max": 8,
+   "value": 3,
+   "tone": "bad"
+  },
+  {
+   "min": 9,
+   "max": 11,
+   "value": 1,
+   "tone": "a5"
+  },
+  {
+   "min": 12,
+   "max": 20,
+   "value": 0,
+   "tone": "good"
+  },
+  {
+   "min": 21,
+   "max": 24,
+   "value": 2,
+   "tone": "a3"
+  },
+  {
+   "min": 25,
+   "value": 3,
+   "tone": "bad"
+  }
+ ],
+ "claims": [
+  {
+   "x": 7,
+   "value": 3
+  },
+  {
+   "x": 10,
+   "value": 1
+  },
+  {
+   "x": 16,
+   "value": 0
+  },
+  {
+   "x": 22,
+   "value": 2
+  },
+  {
+   "x": 28,
+   "value": 3
+  }
+ ]
+}

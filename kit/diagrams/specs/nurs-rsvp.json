@@ -1,0 +1,49 @@
+{
+ "id": "nurs-rsvp",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Structured handover",
+ "title": "RSVP: an alternative handover structure",
+ "caption": "RSVP ends with the plan, so the receiving nurse knows exactly what to do next. Read back critical information to check it was understood.",
+ "alt": "A chain of four parts: Reason, why the person is here; Story, relevant background and what has happened; Vital signs, current observations, early warning score and trends; Plan, what needs doing and by when.",
+ "description": [
+  "Reason: why they are here.",
+  "Story: relevant background and events.",
+  "Vital signs: observations, early warning score, trends.",
+  "Plan: outstanding tasks and what happens next."
+ ],
+ "terms": [
+  "RSVP",
+  "Reason",
+  "Story",
+  "Vital signs",
+  "Plan",
+  "read-back"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Reason",
+  "Story",
+  "Vital signs",
+  "Plan"
+ ],
+ "steps": [
+  {
+   "label": "Reason",
+   "note": "why they're here"
+  },
+  {
+   "label": "Story",
+   "note": "background and events"
+  },
+  {
+   "label": "Vital signs",
+   "note": "obs, NEWS2, trends"
+  },
+  {
+   "label": "Plan",
+   "note": "tasks, what's next"
+  }
+ ]
+}
