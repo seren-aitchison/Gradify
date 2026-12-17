@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "com-b-model": {
+    e: "A patient knows they should floss (capability) but has no floss at home (opportunity) and does not see the point (motivation). A dentist using COM-B might demonstrate flossing, hand over interdental brushes, and explain how it prevents gum disease.",
+    m: "Assuming that giving information changes behaviour. Information mainly improves psychological capability; without opportunity and motivation, behaviour often stays the same.",
+    x: "Use COM-B to analyse why a health behaviour is not happening, link each component to interventions from the Behaviour Change Wheel, and evaluate the model's strengths and limits.",
+    q: [["Who developed the COM-B model?", "Susan Michie and colleagues, in 2011, as the core of the Behaviour Change Wheel."],
+      ["What are the two kinds of capability?", "Physical capability, such as skills, and psychological capability, such as knowledge and memory."]],
+  },
+  creep: {
+    e: "Lead pipes slowly sag over decades under their own weight, and turbine blades in jet engines stretch at high temperatures, so they are made of nickel superalloys designed to resist creep. Dentures and some filling materials also creep under biting forces.",
+    m: "Treating creep as the same as plastic deformation from a single large load. Creep happens over time under a constant load that may be well below the yield stress.",
+    x: "Sketch a creep curve with primary, secondary and tertiary stages, explain why temperature speeds creep, and choose creep-resistant materials for a given application.",
+    q: [["What increases creep?", "Higher temperature, higher stress and longer time under load."],
+      ["Which stage of creep is used in design?", "The steady secondary stage, whose constant strain rate allows lifetime predictions."]],
+  },
+  dermatome: {
+    e: "Shingles reactivates in one sensory nerve root, so the painful rash appears in a stripe matching one dermatome on one side of the body. The T10 dermatome covers the skin at the level of the umbilicus; C6 supplies the thumb.",
+    m: "Confusing dermatomes with peripheral nerve territories. A dermatome is supplied by one spinal nerve root; a peripheral nerve such as the median nerve carries fibres from several roots.",
+    x: "Use dermatome landmarks such as C6 thumb, T4 nipple, T10 umbilicus and L4 medial leg to localise spinal lesions, and in dentistry relate facial sensation to the trigeminal divisions.",
+    q: [["Why does shingles follow a dermatome?", "The virus lies dormant in one dorsal root ganglion and spreads along that root's nerve fibres."],
+      ["Does the face have dermatomes?", "Facial skin is supplied by the three divisions of the trigeminal nerve rather than spinal roots."]],
+  },
+  "free-sugars": {
+    e: "A 330 ml can of cola contains about 35 g of free sugars, more than the 30 g daily maximum advised for adults in the UK. The sugar in a whole apple is not free sugar, but the sugar in apple juice is.",
+    m: "Counting sugar in whole fruit and plain milk as free sugar. Free sugars are added sugars plus those in honey, syrups and juices, because these are the ones linked to tooth decay.",
+    x: "Explain how free sugars cause caries by acid production from plaque bacteria, apply UK guidance (no more than 5% of energy), and advise on limiting frequency as well as amount.",
+    q: [["Why does frequency of sugar intake matter?", "Each intake causes an acid attack, so frequent snacking keeps the mouth acidic for longer."],
+      ["Are smoothies free sugars?", "Yes. Blending releases sugars from fruit cells, so they count as free sugars."]],
+  },
+  "granulation-tissue": {
+    e: "Three to five days after a cut or tooth extraction, the wound bed fills with red, moist, grainy tissue that bleeds easily: new capillaries and fibroblasts laying down collagen. It later matures into a scar.",
+    m: "Mistaking healthy granulation tissue for infection. Healthy tissue is red and moist; pale, dusky or foul-smelling tissue, or tissue overgrowing the wound edge, suggests a problem.",
+    x: "Describe the phases of wound healing, the role of granulation tissue in healing by secondary intention, and factors that delay it, such as infection, diabetes and smoking.",
+    q: [["What is hypergranulation?", "Excess granulation tissue rising above the wound surface, which can stop the edges from closing."],
+      ["Why is it called granulation tissue?", "The new capillary loops give it a grainy appearance."]],
+  },
+  "illness-script": {
+    e: "An experienced doctor's script for pulmonary embolism includes risk factors such as recent surgery or a long flight, symptoms such as sudden breathlessness and pleuritic pain, and the mechanism of a clot blocking lung arteries. A patient matching this pattern triggers the script quickly.",
+    m: "Relying on pattern recognition alone. Illness scripts make diagnosis fast but can lead to anchoring when an atypical case is forced into the first script that comes to mind.",
+    x: "Explain how clinical reasoning combines fast script-based thinking with slow analytical thinking, and give strategies to avoid errors such as premature closure.",
+    q: [["How are illness scripts built?", "By studying diseases and seeing many real patients, so knowledge links to clinical patterns."],
+      ["What are the parts of an illness script?", "Predisposing conditions, the pathophysiological insult, and the clinical consequences."]],
+  },
+  infarct: {
+    e: "When a coronary artery is blocked by a clot, the heart muscle it supplies dies within hours, forming a myocardial infarct. A stroke caused by a blocked artery produces a cerebral infarct seen on CT or MRI.",
+    m: "Using infarct and ischaemia interchangeably. Ischaemia is reduced blood supply, which can be reversible; an infarct is tissue that has already died.",
+    x: "Describe the pathology of infarction, distinguish white and red infarcts, and explain how timely reperfusion limits infarct size.",
+    q: [["What is the difference between ischaemia and infarction?", "Ischaemia is inadequate blood supply; infarction is death of tissue that results if it persists."],
+      ["Why are some infarcts red?", "Organs with a dual blood supply, such as the lung, or with venous blockage, bleed into the dead tissue."]],
+  },
+  "jugular-venous-pressure": {
+    e: "With the patient reclined at 45° and head turned slightly left, the doctor sees the internal jugular pulsation 6 cm above the sternal angle, which is raised. Combined with ankle swelling, this suggests right heart failure or fluid overload.",
+    m: "Confusing the jugular pulse with the carotid pulse. The JVP has a double waveform, is not usually palpable, falls on inspiration and changes with position.",
+    x: "Examine the JVP correctly, give normal values (up to about 3 to 4 cm above the sternal angle), list causes of a raised JVP, and describe the hepatojugular reflux test.",
+    q: [["What does a raised JVP mean?", "Raised right atrial pressure, as in right heart failure, fluid overload, tricuspid regurgitation or tamponade."],
+      ["How can you tell the JVP from the carotid?", "The JVP is impalpable, has two peaks per beat, varies with breathing and position, and can be occluded by light pressure."]],
+  },
+  justification: {
+    e: "Before taking a dental X-ray, the dentist must justify it: will the image change treatment enough to outweigh the radiation dose? In criminal law, using reasonable force in self-defence is a justification, so the act is lawful rather than merely excused.",
+    m: "Treating justification and excuse as the same defence. Justification says the act was right in the circumstances; an excuse, such as duress, accepts the act was wrong but removes blame.",
+    x: "In radiography, apply the principles of justification and optimisation under IR(ME)R; in law, distinguish justificatory and excusatory defences with case examples.",
+    q: [["What are IR(ME)R's key principles?", "Justification, optimisation (keeping doses as low as reasonably practicable) and dose limitation."],
+      ["Is self-defence a justification?", "Yes. Reasonable force to protect oneself or others is treated as lawful conduct."]],
+  },
+  "mean-cell-volume": {
+    e: "A woman with heavy periods has haemoglobin of 95 g/L and MCV of 70 fL, a microcytic anaemia typical of iron deficiency. A heavy drinker with MCV of 108 fL has macrocytosis, which also occurs with B12 or folate deficiency.",
+    m: "Diagnosing iron deficiency from a low MCV alone. Thalassaemia trait also causes microcytosis, so check ferritin before giving iron.",
+    x: "Classify anaemia by MCV (normal range about 80 to 100 fL), list causes of microcytic, normocytic and macrocytic anaemia, and choose the next tests.",
+    q: [["What causes a low MCV?", "Most often iron deficiency; also thalassaemia, chronic disease and sideroblastic anaemia."],
+      ["What causes a high MCV?", "B12 or folate deficiency, alcohol, liver disease, hypothyroidism and some drugs."]],
+  },
+};
