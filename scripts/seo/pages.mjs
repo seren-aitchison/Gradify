@@ -35,6 +35,14 @@ export const COMPARE = [
     wins: "Quizlet wins on its library of shared sets, its classroom games and the number of students already using it. If your whole class shares one Quizlet set, use it.",
   },
   {
+    slug: "gradify-vs-knowt", name: "Gradify vs Knowt",
+    title: "Gradify vs Knowt (2026): Which Is Better for UK Exams?",
+    description: "Gradify vs Knowt, honestly compared: UK exam boards (GCSE, A level), cards checked against your notes, AI tools, AP and SAT prep, and price.",
+    answer: "Use Knowt if you're studying for AP, SAT or ACT, or want an all-in-one AI app with lecture recording, voice tutoring and an exam predictor. Use Gradify if you're revising for GCSEs, A levels or a UK degree: free lessons, exam-board past papers and 2027 dates in one place, and flashcards made from your own notes and checked against them.",
+    rows: [["Built for", "UK exams: GCSE and A level pages with each board's specification code, past papers and 2027 exam dates, plus UK degrees", "US exams: its homepage features AP, SAT and ACT prep"], ["Flashcards from your own notes or PDF", "Yes, each linked to the line it came from", "Yes: upload up to 30 files and its AI makes notes and flashcards"], ["Cards checked against your notes", "Yes: mismatches marked to check, and never a paid feature", "Not described on its homepage"], ["Courses and lessons", "Free lessons in 30+ subjects. Gradify's own curriculum, so check it against your board's specification", "Mostly user-made sets, plus its AP, SAT and ACT materials"], ["Lecture recording, voice tutor, podcasts", "No", "Yes: its main selling points"], ["Exam predictor and study plan", "Study plan paced to your exam date, built from what you're forgetting", "Yes: predicts exam content from your course files"], ["Quizlet import", "No", "Yes, plus Kahoot and YouTube"], ["Price", FREE_CELL, "Free flashcards and Learn mode; AI features are capped on the free plan, with a paid plan for more"]],
+    wins: "Knowt wins on breadth (lecture recording, voice tutoring, podcasts), on importing Quizlet sets, and on AP, SAT and ACT prep, where it's far bigger than Gradify. If you're a US student, use Knowt. Gradify is for students whose exams are set by AQA, Edexcel, OCR, WJEC, Eduqas or SQA.",
+  },
+  {
     slug: "gradify-vs-anki", name: "Gradify vs Anki",
     title: "Gradify vs Anki (2026): Which Flashcard App Is Better?",
     description: "Gradify vs Anki, honestly compared: making cards, scheduling (both use FSRS), shared decks, add-ons, ease of use and price. When to use each, and how to use both.",
@@ -163,5 +171,13 @@ export function aboutPages() {
     <h2>What we ask</h2><ul><li>Share Gradify where it genuinely helps: course group chats before exams, society resource pages, study sessions</li><li>Tell us what students on your course need</li><li>Never spam, and always say you're an ambassador</li></ul>
     <h2>Who it's for</h2><p>Any student at a UK or international university or sixth form, especially society committee members, course reps and anyone who already shares study tips.</p>
     <p><a class="btn btn-primary lg" href="mailto:hello@getgradify.com?subject=Campus%20Ambassador&body=University%3A%0ACourse%20and%20year%3A%0ASocieties%3A%0AWhy%20you%27d%20like%20to%20do%20it%3A"><span>Apply by email</span></a></p>`,
+  }, {
+    path: "teachers.html", title: "Gradify for Teachers: Free GCSE and A Level Revision Resources", description: "Free GCSE and A level resources for teachers: board specification codes, past papers, 2027 exam dates, lessons and printable checklists.", crumbs: [["For teachers", "teachers.html"]], ogType: "website", updated: U,
+    schema: [{ "@type": "WebPage", name: "Gradify for teachers", publisher: { "@id": "https://getgradify.com/#org" } }],
+    body: `<h1>Gradify for teachers</h1><p class="answer">Gradify is free to use with a class: students can try it with no sign-up, and the GCSE and A level pages list each exam board's specification code, past papers and 2027 exam dates in one place. Gradify's lessons are its own curriculum, so match them to your board's specification before you set work.</p>
+    <h2>What you can use in lessons today</h2><ul><li><b>Exam board pages</b> for <a href="/gcse/">GCSE</a> and <a href="/a-level/">A level</a> subjects: specification codes, links to each board's past papers and mark schemes, and every 2027 paper with its date and length</li><li><b>Free lessons and flashcards</b> in <a href="/subjects/">30+ subjects</a>, with key terms and exam-style questions</li><li><b>Exam traps</b>: the common mistakes students make, <a href="/exam-traps/">by subject</a></li><li><b>Printable templates and checklists</b>: <a href="/templates/">revision timetables, tracker sheets</a> and <a href="/checklists/">exam-day and final-48-hours checklists</a></li><li><b>Flashcards from your own notes</b>: paste your slides or a PDF and every card is linked to the line it came from, so students can see where it comes from</li></ul>
+    <h2>What Gradify doesn't do yet</h2><p>There are no class lists, teacher dashboards or homework marking for schools yet. Students use Gradify on their own, and you can share a revision pack with them by link. If a school feature would change how you teach, tell us which one.</p>
+    <h2>Help us build it for UK classrooms</h2><p>We're looking for a few teachers and heads of department to try Gradify with a class and tell us what's missing. In return you get free Gradify Pro while you do.</p>
+    <p><a class="btn btn-primary lg" href="mailto:hello@getgradify.com?subject=Gradify%20for%20teachers&body=School%3A%0ASubjects%20and%20exam%20boards%3A%0AYear%20groups%3A%0AWhat%20would%20help%20your%20students%20most%3A%0A"><span>Email us</span></a></p>`,
   }];
 }

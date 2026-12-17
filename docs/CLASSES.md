@@ -1,0 +1,31 @@
+# Classes (teachers and students)
+
+A teacher makes a class (Live quiz page → **Classes**, `#/classes`), shares its six-character code, link or QR code, and
+sets one of their flashcard sets as a **task** (3 to 60 cards, optional due date). Students open the link, type a
+**nickname** and do the task: they flip each card and say "I knew it" or "Not yet", and the score goes to the teacher.
+The teacher sees a grid of nicknames × tasks, averages, and can download a CSV.
+
+## What is held, and what isn't
+
+- Students: **a nickname only**. No email, no account, no device or location data. Their secret is a random token kept on
+  their own device; it reads only that student's tasks and results. "Leave this class" deletes everything held about them.
+- Teachers: their own Gradify account. They see nicknames, task titles and scores, never a token.
+- A task is a copy of the front and back text of the cards at the time it was set. Later edits to the teacher's set don't change it.
+- Limits: 10 classes per teacher, 60 students per class, 30 tasks per class. Finishing a class stops students opening it.
+
+## Where it lives
+
+- Database: `supabase/migrations/20261231130000_classes.sql` (four tables with no direct access; everything goes through
+  security-definer functions). Tested against real PostgreSQL in `tests/classes-db.test.mjs`.
+- Client: `kit/data/classes.js`, `kit/app/class-views.js`; tests in `tests/classes.test.mjs`.
+- **Owner action:** run the migration (`docs/SETUP.md`). Until then the screens say classes need the online service.
+
+## Honest limits
+
+- A student's score is what they report about themselves (knew it / not yet), checked only for being possible (never above the card count). It's a revision check, not an assessment.
+- Anyone with the code can join until the teacher finishes the class or removes them. A teacher can remove any student.
+- Under-13s: nicknames only is deliberate, but a school should still decide whether it is happy for students to use it.
+
+## Missed-card analytics
+
+Each submit records which cards the student marked "Not yet" (`class_submit_v2`, positions only, never content). The best attempt's list is kept. The teacher dashboard shows the five cards the class misses most per task, an overdue/due-soon chip on every task, a "Worth a word" list (overdue work, or under 50% average), and a printable QR join poster.

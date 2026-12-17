@@ -128,8 +128,8 @@ const SAFE = [
   /^alter table public\.\w+ enable row level security$/i,
   /^revoke [\w, ]+ on (table )?public\.\w+ from [\w, ]+$/i,
   // who may call a function: permissions only, never data
-  /^revoke (all|execute) on function public\.\w+\([\w, ]*\) from [\w, ]+$/i,
-  /^grant execute on function public\.\w+\([\w, ]*\) to [\w, ]+$/i,
+  /^revoke (all|execute) on function public\.\w+\([\w, \[\]]*\) from [\w, ]+$/i,
+  /^grant execute on function public\.\w+\([\w, \[\]]*\) to [\w, ]+$/i,
   /^comment on /i,
 ];
 const ROW_EVALUATED = /\b(default|check|generated always as)\b[^,]*\bpublic\.\w+\s*\(/i;
@@ -141,7 +141,11 @@ export const CONFIG_TABLES = ["ai_limits", "ai_plan_caps", "ai_settings", "ai_pr
 const LITERAL = String.raw`(?:'[^']*'|-?\d+(?:\.\d+)?|true|false)`;
 const CONFIG_UPDATE = new RegExp(String.raw`^update public\.(${CONFIG_TABLES.join("|")}) set \w+ = ${LITERAL}(?:, \w+ = ${LITERAL})* where \w+ = ${LITERAL}(?: and \w+ = ${LITERAL})*$`, "i");
 /** The owner settings tables a migration updates (their changed values are intended). */
-export const configUpdates = (sql) => [...new Set(statements(sql).map((st) => st.match(CONFIG_UPDATE)?.[1]?.toLowerCase()).filter(Boolean))];
+/** insert … on conflict do nothing: adds a settings row, never changes an existing one */
+const CONFIG_INSERT_TAIL = /\son conflict \([\w, ]+\) do nothing$/i;
+const CONFIG_INSERT = new RegExp(String.raw`^insert into public\.(${CONFIG_TABLES.join("|")}) \([\w, ]+\) values \(`, "i");
+/** Settings tables a migration changes on purpose: keyed updates, and rows added with on conflict do nothing (which can't touch an existing row). */
+export const configUpdates = (sql) => [...new Set(statements(sql).map((st) => st.match(CONFIG_UPDATE)?.[1]?.toLowerCase() ?? (!/\bselect\b/i.test(st) && CONFIG_INSERT_TAIL.test(st) ? st.match(CONFIG_INSERT)?.[1]?.toLowerCase() : undefined)).filter(Boolean))];
 export function destructive(sql) {
   const found = [], stmts = statements(sql);
   // seed rows may go only into tables this same migration creates (which have no existing rows to change)
@@ -150,6 +154,8 @@ export function destructive(sql) {
     const lower = st.toLowerCase();
     if (CONFIG_UPDATE.test(st)) continue;
     const ins = st.match(/^insert into public\.(\w+) \(/i);
+    // a new row in an owner settings table is fine when it can never overwrite one (a new AI feature's allowance and model)
+    if (ins && CONFIG_TABLES.includes(ins[1].toLowerCase()) && /^insert into public\.\w+ \([\w, ]+\) values \(/i.test(st) && !/\bselect\b/i.test(st) && CONFIG_INSERT_TAIL.test(st)) continue;
     if (ins) { if (!created.has(ins[1].toLowerCase())) found.push(`insert into an existing table: ${st.slice(0, 100)}`); continue; }
     if (/^alter table public\.\w+ /i.test(st) && !/ enable row level security$/i.test(st)) {
       // ALTER TABLE: each comma-separated action must be add column / add constraint / drop constraint (re-added)

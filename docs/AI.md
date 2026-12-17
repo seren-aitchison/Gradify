@@ -28,6 +28,32 @@ Two separate layers of spending control:
 The Gradify caps are per learner (1,000 Pro learners each have their own £5), so the overall budget and the Anthropic
 workspace cap are what bound the total.
 
+## Gradify AI study tools (added 31 December 2026)
+
+Six more modes, in one function (`supabase/functions/study-tools`), for the things students expect from an all-in-one AI study app. All answer only from what the learner sends:
+
+| Mode | What it does | Screen |
+|---|---|---|
+| `summarise` | A lecture's live transcript, a video transcript, an article or a document becomes notes, key terms and questions to check yourself | `#/ai/summarise` (can record a lecture with the browser's speech recognition) |
+| `predict` | Syllabus, past papers, slides or notes plus an exam date become likely topics with weights and a week-by-week plan (exportable as a calendar) | `#/ai/predict` |
+| `exam` | Notes become a practice test with a mark scheme; multiple choice is marked instantly, written answers are self-marked against the scheme; printable | `#/ai/exam` |
+| `podcast` | Notes become a two-voice script, read aloud by the browser's voices | `#/ai/podcast` |
+| `rewrite` | Notes simplified, expanded, shortened, fixed or restructured, without changing the facts | `#/ai/rewrite` |
+| `gaps` | Notes checked against a syllabus: what's covered, thin or missing, and what to do next | `#/ai/gaps` |
+
+Free to the learner, with no Claude call and no allowance: the **voice quiz** (`#/ai/voice`, flashcards read aloud, answers heard and marked by key words) and lecture recording. They use the browser's own speech tools.
+
+**Allowance and model.** All six share one new allowance, `tools` (starting Free 2, Pro 20 a month; the migration `20261231120000_study_tools.sql` adds it, and `kit/data/billing.js` and `pricing.html` show it), on Sonnet 5.5 (`ai_feature_models`). Both are proposals like the others: change them row by row, and change `AI_ALLOWANCES` in the same go (a test compares them). A request is claimed, capped, rate-limited and settled exactly like a study pack; the plan's `pack_chars` caps how much material one request may carry.
+
+**Switching it on** (nothing is deployed or live until you do all of this; today every request is refused with `ai_off`, the app says so, and nothing else changes):
+
+1. Apply the migration (`npm run supabase:admin -- migrate <project ref>`, or paste it into the SQL editor).
+2. Deploy the function once with the Supabase CLI (`supabase functions deploy study-tools`); later changes can use `scripts/deploy-functions.mjs study-tools`.
+3. `supabase secrets set ANTHROPIC_API_KEY=...` (shared with the other functions), then switch Gradify AI on as described above.
+4. Run it on your own material first (add yourself to `ai_testers`), and read the answers for invented content before opening it to anyone. The exam predictor in particular is an estimate from the material's emphasis, never a promise of what will be asked; its answer says so and Gradify's pages must never describe it as more.
+
+Tests: `node --test tests/study-tools.test.mjs` (prompts, answer cleaning, marking, voice marking and the allowance in a real PostgreSQL; no Claude call is made).
+
 ## How a request is controlled
 
 Every request goes through one locked step in the database, `ai_claim_for`, before Claude is called:
@@ -112,3 +138,22 @@ failures with their reasons.
 `tests/ai-controls.test.mjs` (the database rules, in a real temporary PostgreSQL: who may claim, testers, allowances
 and resets, failed and abandoned requests, subscription changes, conversations, rate limits, caps, prices, the cache,
 the owner's view) and `tests/ai-flow.test.mjs` (the functions' request flow, including against the real ledger).
+
+## Google Docs, Slides and Sheets by link (`drive-import`)
+
+"Bring your notes" can add a Google Doc, Slides deck or Sheet as a source. It works only for files shared as "Anyone with the link" (Viewer): Gradify never asks for a Google sign-in and can't see anyone's Drive. The `drive-import` Edge Function needs a Gradify sign-in, only fetches `docs.google.com` export URLs built from a validated id, and keeps nothing. Deploy it like the others (`supabase functions deploy drive-import`). It uses no AI and no secrets. If Google starts refusing server requests the learner gets "can't open that file" and can paste the text instead.
+
+## Mock exams: timer and grade
+
+The practice exam (Gradify AI → Practice exam) has an optional timer (about a mark a minute; it checks the answers when it reaches zero) and a "Turn my marks into a grade" panel. The learner pastes the exam board's own grade boundaries for the paper (and what the real paper is out of, so a shorter mock is scaled). Gradify carries no boundaries of its own: they change every series and differ by paper, and guessing them would mislead.
+
+## Recordings to text (`transcribe`)
+
+"Bring your notes" accepts an audio or video file (MP3, M4A, WAV, MP4, MOV, WebM, up to 30 minutes each). The browser decodes it on the learner's device, cuts it into 2-minute pieces and sends each piece to the `transcribe` Edge Function, which turns it into text with a speech-to-text provider and adds it as a source. It is **off** until you switch it on:
+
+```bash
+supabase secrets set TRANSCRIBE_ENABLED=1 OPENAI_API_KEY=sk-... 
+supabase functions deploy transcribe
+```
+
+`TRANSCRIBE_MODEL` (default `whisper-1`) and `TRANSCRIBE_URL` (default OpenAI's transcription endpoint; any compatible one works) are optional. Run migration `20261231140000_transcribe.sql`: it counts seconds, and limits each learner to 30 minutes a day and everyone together to 100 hours a day. Worst case cost is therefore bounded by those two numbers times your provider's per-minute price. Only the sound is sent, for that request; Gradify stores neither the audio nor the text. Until it is switched on, learners are told to paste a transcript instead. Needs a Gradify sign-in.

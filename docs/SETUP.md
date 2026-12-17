@@ -41,6 +41,8 @@ supabase secrets set ANTHROPIC_API_KEY=sk-ant-...
 supabase functions deploy study-pack
 ```
 
+The study tools (lecture and video summaries, exam prediction and plan, practice exams, podcasts, notes assistant, notes-versus-syllabus check) are a third function with the same key: run `supabase/migrations/20261231120000_study_tools.sql`, then `supabase functions deploy study-tools`. See docs/AI.md, "Gradify AI study tools".
+
 The course tutor (AI feedback on written practice, practice client interviews and "Ask about this lesson" on LawGradify and NurseGradify) is a second function using the same key. Run `supabase/migrations/20261105130000_tutor_usage.sql` first: the function counts each learner's daily use there and won't answer until the table exists.
 
 ```bash

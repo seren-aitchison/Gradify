@@ -24,7 +24,7 @@ export const PUBLISH = {
     ".nojekyll", "CNAME", "404.html", "index.html", "app.html", "journey.html", "explore.html", "privacy.html", "terms.html", "quality.html", "pricing.html", "status.html", "ai-usage.html",
     "robots.txt", "favicon.ico", "sitemap.xml", "manifest.webmanifest", "sw.js", "gradify.config.js",
     // search pages and files written by scripts/build-seo.mjs (the IndexNow key file proves the site owns the key)
-    "about.html", "ambassadors.html", "site-map.html", "llms.txt", "llms-full.txt", "feed.xml", "send.html", "pack.html", "proof.html", "household.html", "institution.html", "verify.html", "community-policy.html", "e0ae881afb2339548688d1f7ff91a66c.txt",
+    "about.html", "ambassadors.html", "teachers.html", "site-map.html", "llms.txt", "llms-full.txt", "feed.xml", "send.html", "pack.html", "proof.html", "household.html", "institution.html", "verify.html", "community-policy.html", "e0ae881afb2339548688d1f7ff91a66c.txt",
   ],
   // folders published whole, apart from EXCLUDE.inside. Sub-site folders (lawgradify/, medgradify/ …) are matched by
   // name and must each be registered in kit/core/site.js.
@@ -44,6 +44,8 @@ export const EXCLUDE = {
     ".gitignore": "repository settings",
     ".mcp.json": "Claude Code MCP server settings",
     "README.md": "repository documentation",
+    "capacitor.config.json": "the iPhone and Android app wrapper's settings (scripts/build-app.mjs, docs/APP-STORE.md), not the website",
+    "extension": "the Chrome extension: packaged and published through the Chrome Web Store, not the website",
     "docs": "internal documentation, plans and audit records",
     "campaign": "marketing: ad copy, video scripts and ad creatives",
     "scripts": "operational and deployment scripts",

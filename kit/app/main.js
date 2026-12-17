@@ -3,6 +3,8 @@
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
+import { markNative } from "../native/bridge.js";
+markNative();   // inside the phone app: tells the page (CSS hides website-only chrome)
 import { toast as uiToast } from "../ui/feedback.js";
 import { errorState, wireEmpty } from "../ui/states.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
@@ -78,6 +80,9 @@ const { renderRequest } = lazyModule(() => import("./request-views.js"), ["rende
 const { renderWork } = lazyModule(() => import("./work-views.js"), ["renderWork"]);
 const { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } = lazyModule(() => import("./social-views.js"), ["renderSocial", "renderId", "renderConnect", "renderPeople", "renderCircles", "renderProofOfDay", "renderSwipe"]);
 const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPrint"]);
+const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
+const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
+const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
 const { renderExchange } = lazyModule(() => import("./exchange-views.js"), ["renderExchange"]);
@@ -288,6 +293,13 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
   work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
+  // Gradify AI study tools (kit/app/ai-views.js): summariser, exam predictor, practice exam, podcast, notes assistant, gaps, voice quiz
+  ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
+  // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
+  live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
+  // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
+  classes: (a) => renderSupport((v, c) => renderClasses(v, c, a)),
+  class: (a, more) => renderSupport((v) => renderClassStudent(v, a, more)),
   studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)),
   qualifications: () => renderSupport(renderQualifications), bring: () => renderSupport(renderBring), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
   ...(LOCAL_EXCHANGE ? { exchange: () => renderSupport(renderExchange) } : {}) };
@@ -767,43 +779,115 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub"><b>Checked against your notes.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
+    <p class="sub"><b>Checked, not generated.</b> Add PDFs, slides, photos of your notes or a YouTube link, as many as you like, or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF, PowerPoint or text file</span></b><em>PDF, PowerPoint (.pptx), .txt or .md · one lecture or topic works best</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,.mp3,.m4a,.wav,.mp4,.mov,.webm,audio/*,video/*,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, PowerPoints, text files and photos of notes · several at once</em></span></label>
+      <ul class="src-list" id="srcs" hidden aria-label="Sources added"></ul><p class="sub" id="srcs-sum" aria-live="polite"></p>
+      <div id="rec" class="rec-host"></div><div id="rec-job" class="rec-host" hidden></div>
+      <div class="yt-add"><label class="sr-only" for="yt-url">YouTube or Google Docs link</label><input id="yt-url" type="url" inputmode="url" placeholder="…or add a YouTube or Google Docs link" autocomplete="off"><button type="button" class="btn btn-ghost" id="yt-go"><span>Add link</span></button></div>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
       <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
       <div class="row-actions"><button class="btn btn-primary lg" type="submit" id="go"><span>Make my study pack</span></button><button type="button" class="btn btn-ghost lg" id="sample"><span>Try sample notes</span></button></div>
       <p class="sub" id="status" aria-live="polite"></p>
     </form></section>`;
-  let pdfBase64 = null, pages = null, fileName = null;
+  // several sources at once: files, photos of notes, YouTube videos (kit/notes/sources.js); the typed notes are one more
+  const SRC = await import("../notes/sources.js");
+  const sources = []; let pages = null, serial = 0;
   const status = $("#status");
-  async function take(file) {
-    if (!file) return;
-    status.textContent = `Reading ${file.name}…`;
-    fileName = file.name;
-    try {
-      const text = await readFile(file);
-      $("#text").value = text.trim();
-      if (!$("#title").value) $("#title").value = file.name.replace(/\.[a-z]+$/i, "").replace(/[_-]+/g, " ");
-      pdfBase64 = null;
-      if (/pdf$/i.test(file.name) && text.trim().length < 200 && file.size < 20e6) {
-        const buf = new Uint8Array(await file.arrayBuffer());
-        let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
-        pdfBase64 = btoa(bin);
-      }
-      pages = (text.match(/\f/g) || []).length || null;
-      status.textContent = text.trim() ? `Read ${text.trim().split(/\s+/).length.toLocaleString("en-GB")} words from ${file.name}.` : "This PDF has no selectable text, so Gradify can't read it on this device. Paste your notes in instead.";
-    } catch (err) { status.textContent = /pptx|\.ppt\b/i.test(file.name) && err?.message ? err.message : "Couldn't read that file. Try a PDF with selectable text, a .pptx, or a .txt file."; }
+  const paintSources = () => {
+    const box = $("#srcs"); box.hidden = !sources.length;
+    box.innerHTML = sources.map((x) => `<li class="src-item">${x.thumb ? `<img src="${esc(x.thumb)}" alt="" width="36" height="36">` : `<span class="src-ic">${icon(x.kind === "video" || x.kind === "audio" ? "play" : x.kind === "image" ? "upload" : "book")}</span>`}<span class="src-name"><b>${esc(x.name)}</b><em>${esc(x.note || "")}</em></span><button type="button" class="src-x" data-rm="${x.id}" aria-label="Remove ${esc(x.name)}">${icon("x")}</button></li>`).join("");
+    const sum = SRC.summary(sources); $("#srcs-sum").textContent = sum ? `${sum} added` : "";
+    if (sources.length === 1 && !$("#title").value) $("#title").value = sources[0].name.replace(/\.[a-z]+$/i, "").replace(/[_-]+/g, " ");
+  };
+  async function addFile(file) {
+    const AUD = await import("../notes/audio.js");
+    if (AUD.isRecording(file)) return addRecording(file, AUD);
+    const kind = SRC.kindOf(file);
+    if (kind === "other") return `${file.name}: Gradify reads PDFs, PowerPoints, text files and JPEG, PNG or WebP photos. (iPhone photos: set Camera to “Most Compatible”, or screenshot the page.)`;
+    if (file.size > SRC.LIMITS.fileMB * 1e6) return `${file.name} is over ${SRC.LIMITS.fileMB} MB. Split it and add the parts one at a time.`;
+    const src = { id: ++serial, kind, name: file.name, key: `${file.name}:${file.size}` };
+    if (kind === "image") { const im = await SRC.fitImage(file); src.image = { type: im.type, data: im.data }; src.thumb = im.url; src.note = "Photo: Gradify AI will read it"; }
+    else {
+      const text = (await readFile(file)).trim(); src.text = text; src.pages = (text.match(/\f/g) || []).length || null;
+      src.note = `${text.split(/\s+/).filter(Boolean).length.toLocaleString("en-GB")} words`;
+      if (kind === "pdf" && text.length < 200) {
+        const buf = new Uint8Array(await file.arrayBuffer()); let bin = ""; for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
+        src.pdf = btoa(bin); src.scanned = true; src.note = "Scanned pages: Gradify AI will read them";
+      } else if (!text) return `${file.name} has no text to read. Paste your notes in instead.`;
+    }
+    const why = SRC.whyNot(sources, src); if (why) return why;
+    sources.push(src); return "";
   }
-  $("#file").addEventListener("change", (e) => take(e.target.files[0]));
+  // a lecture or video file: decoded here, cut into pieces and turned into text by the transcribe function (needs a sign-in)
+  async function addRecording(file, AUD) {
+    if (store.mode !== "cloud" || !(await store.session?.().catch(() => null))) return `Sign in to turn ${file.name} into text, or paste a transcript instead.`;
+    if (file.size > 400e6) return `${file.name} is too big. Cut it shorter and add the parts one at a time.`;
+    status.textContent = `Reading the sound in ${file.name}…`;
+    const { samples, seconds } = await AUD.decode(file);
+    if (seconds > AUD.MAX_MINUTES * 60) return `${file.name} is ${Math.round(seconds / 60)} minutes long. Recordings can be up to ${AUD.MAX_MINUTES} minutes each, and you can turn ${AUD.MAX_MINUTES} minutes into text a day. Cut it shorter, or add the parts one at a time.`;
+    const { callFunction } = await import("../data/functions.js"), { transcriptPreview } = await import("./record-panel.js");
+    const job = $("#rec-job"), ctl = new AbortController(); job.hidden = false;
+    job.innerHTML = `<div class="rec-card"><p class="rec-row"><b id="rj-t">Turning ${esc(file.name)} into text…</b></p><div class="rec-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="rj-b" style="width:0%"></i></div><p class="rec-row"><button type="button" class="btn btn-ghost" id="rj-x">Cancel</button> <span class="sub">${Math.round(seconds / 60) || 1} min of sound. Cancelling keeps what you've used today.</span></p></div>`;
+    job.querySelector("#rj-x").onclick = () => ctl.abort();
+    let text;
+    try {
+      text = await AUD.transcribe(samples, async (blob, secs) => (await callFunction(store, "transcribe", { audio: await AUD.b64(blob), seconds: secs, language: "en" }, { fallback: "Couldn't turn the recording into text.", timeout: 120000 }))?.text || "",
+        (i, n) => { const pct = Math.round((i / n) * 100), bar = job.querySelector("#rj-b"); if (bar) { bar.style.width = `${pct}%`; bar.parentElement.setAttribute("aria-valuenow", String(pct)); } const t = job.querySelector("#rj-t"); if (t && n > 1) t.textContent = `Turning ${file.name} into text… part ${Math.min(i + 1, n)} of ${n}`; }, ctl.signal);
+    } catch (err) { job.hidden = true; job.innerHTML = ""; if (err?.cancelled) return `Cancelled. ${file.name} was not added.`; throw err; }
+    job.hidden = true; job.innerHTML = "";
+    if (!text) return `Nothing could be heard in ${file.name}.`;
+    // the text is shown for checking first; it is added only when the learner says so
+    transcriptPreview($("#rec-job"), { title: `Check the text from ${file.name}`, note: `${Math.round(seconds / 60) || 1} min · from speech, so fix any names or terms before you add it.`, text,
+      onAdd: (t) => { if (!t) return; const src = { id: ++serial, kind: "audio", name: file.name, key: `${file.name}:${file.size}`, text: t, note: `Recording · ${Math.round(seconds / 60) || 1} min · ${t.split(/\s+/).length.toLocaleString("en-GB")} words, from speech` }; const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; } sources.push(src); paintSources(); status.textContent = `${SRC.summary(sources)} ready.`; },
+      onDiscard: () => { status.textContent = "Recording not added."; } });
+    return "";
+  }
+  async function take(list) {
+    const files = [...(list?.length === undefined ? [list] : list)].filter(Boolean); if (!files.length) return;
+    const problems = [];
+    for (const file of files) {
+      status.textContent = `Reading ${file.name}…`;
+      try { const why = await addFile(file); if (why) problems.push(why); }
+      catch (err) { problems.push(/pptx|\.ppt\b/i.test(file.name) && err?.message ? err.message : `Couldn't read ${file.name}. Try a PDF, a .pptx, a .txt file or a photo.`); }
+    }
+    paintSources();
+    status.textContent = [sources.length ? `${SRC.summary(sources)} ready.` : "", ...problems].filter(Boolean).join(" ");
+  }
+  $("#srcs").addEventListener("click", (e) => { const x = e.target.closest("[data-rm]"); if (!x) return; const i = sources.findIndex((v) => String(v.id) === x.dataset.rm); if (i >= 0) sources.splice(i, 1); paintSources(); status.textContent = ""; });
+  // a YouTube link: its captions come through the youtube-notes function (as in Tools → YouTube to notes)
+  $("#yt-go").addEventListener("click", async () => {
+    const url = $("#yt-url").value.trim(); if (!url) return;
+    if (SRC.isGoogleLink(url)) {   // a Google Doc, Slides deck or Sheet shared as "anyone with the link" (supabase/functions/drive-import)
+      status.textContent = "Reading the Google file…";
+      try {
+        const { callFunction } = await import("../data/functions.js"), d = await callFunction(store, "drive-import", { url }, { fallback: "Couldn't read that Google file." });
+        const src = { id: ++serial, kind: "text", name: d.title, key: `g:${url}`, text: d.text, note: `Google ${d.kind === "spreadsheets" ? "Sheet" : d.kind === "presentation" ? "Slides" : "Doc"} · ${d.text.split(/\s+/).length.toLocaleString("en-GB")} words${d.truncated ? " (the first part)" : ""}` };
+        const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; }
+        sources.push(src); $("#yt-url").value = ""; paintSources(); status.textContent = `${SRC.summary(sources)} ready.`;
+      } catch (err) { status.textContent = err.message || "Couldn't read that Google file."; }
+      return;
+    }
+    status.textContent = "Reading the video…";
+    try {
+      const { fetchCaptions } = await import("../tools/youtube.js"), d = await fetchCaptions(url), text = SRC.transcriptText(d);
+      if (!text) throw new Error("That video has no captions to read. Open its transcript on YouTube, paste it into the notes box, and add it that way.");
+      const src = { id: ++serial, kind: "video", name: d.title || "YouTube video", key: `yt:${d.id || url}`, text, note: `${d.auto ? "Automatic captions, so a few words may be wrong" : "Video captions"} · ${text.split(/\s+/).length.toLocaleString("en-GB")} words` };
+      const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; }
+      sources.push(src); $("#yt-url").value = ""; paintSources(); status.textContent = `${SRC.summary(sources)} ready.`;
+    } catch (err) { status.textContent = err.message || "Couldn't read that video."; }
+  });
+  import("./record-panel.js").then(({ recordPanel }) => recordPanel($("#rec"), { onStatus: (m) => { status.textContent = m; }, onAdd: (t, secs) => { const src = { id: ++serial, kind: "audio", name: `Lecture ${new Date().toLocaleDateString("en-GB")}`, key: `rec:${Date.now()}`, text: t, note: `Recording · ${Math.max(1, Math.round(secs / 60))} min · ${t.split(/\s+/).length.toLocaleString("en-GB")} words, from speech` }; const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; } sources.push(src); paintSources(); status.textContent = `${SRC.summary(sources)} ready.`; } }));
+  $("#yt-url").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("#yt-go").click(); } });
+  $("#file").addEventListener("change", (e) => { take(e.target.files); e.target.value = ""; });
   const drop = $("#drop");
   drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
-  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); take(e.dataTransfer.files[0]); });
+  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); take(e.dataTransfer.files); });
   $("#sample").addEventListener("click", async () => { $("#text").value = (await studioModule()).SAMPLE; $("#title").value = "Cardiac cycle"; status.textContent = "Sample notes added. Press “Make my study pack”."; });
   if (arg === "sample") $("#sample").click();
   // the sample, from the top of the page: fill it in and make the pack straight away
@@ -816,20 +900,23 @@ async function renderNew(arg) {
     if (h.file) await take(h.file);
     else if (h.text) { $("#text").value = h.text; status.textContent = "Your notes are ready. Press “Make my study pack”."; }
     if (h.title && !$("#title").value) $("#title").value = h.title;
-    if (h.file && $("#text").value.trim()) status.textContent += " Press “Make my study pack”.";
+    if (h.file && sources.length) status.textContent += " Press “Make my study pack”.";
     $("#go")?.scrollIntoView({ block: "center" });
   }).catch(() => {});
   // working sent from a free calculator (/tools/…): #/new?title=…&text=… (assets/tools-plan.js, "turn this working into flashcards")
   { const q = new URLSearchParams(location.hash.split("?")[1] || ""), t = q.get("text"); if (t) { $("#text").value = t.slice(0, 4000); $("#title").value = (q.get("title") || "").slice(0, 120); status.textContent = "Your calculation is ready. Press “Make my study pack” to turn it into flashcards."; } }
+  // text sent from the browser extension or bookmarklet (kit/data/clip.js): in the notes box, with its title, ready to make into a pack
+  if (/[?&]clip=1\b/.test(location.hash)) { const { takeClip } = await import("../data/clip.js"); let clip = takeClip(); for (let i = 0; !clip && i < 15; i++) { await new Promise((r) => setTimeout(r, 100)); clip = takeClip(); }   /* the extension hands it over a moment after the page opens */ if (clip) { $("#text").value = clip.text; $("#title").value = clip.title; status.textContent = clip.truncated ? "Your clip was long, so only the first part is here. Press “Make my study pack” when you're ready." : "Your clip is ready. Press “Make my study pack” to turn it into flashcards."; } }
   // pasted notes are kept as a draft (an accidental reload doesn't lose them), and the same notes made into a set before
   // are noticed before making another (kit/ui/forms.js, kit/data/importer.js fingerprint)
   const notesDraft = autosave($("#upload"), "notes:new");
   let again = false;
   $("#upload").addEventListener("submit", async (e) => {
     e.preventDefault();
-    const text = $("#text").value.trim();
+    const text = SRC.combine(sources, $("#text").value);
     const title = $("#title").value.trim() || "My notes";
-    if (!text && !pdfBase64) { status.textContent = "Add a file or paste some notes first."; $("#text").focus(); return; }
+    const { images, pdfBase64 } = SRC.attachments(sources);
+    if (!text && !pdfBase64 && !images.length) { status.textContent = "Add a file, a photo or a video, or paste some notes first."; $("#text").focus(); return; }
     const fp = text.length > 40 ? fingerprint(text) : null, made = fp ? readJsonSafe("gradify.made", {})[fp] : null;
     if (made && !again) {
       const still = (await store.listDocuments().catch(() => [])).some((d) => d.id === made.id);
@@ -846,9 +933,9 @@ async function renderNew(arg) {
     try {
       // what the learner's own results say this pack should contain more of (Gradify AI only; fixed values, never free text)
       const focus = ai ? await store.listCards().then(async (cards) => focusFromProfiles(topicProfiles(cards, await store.listReviews(400)))).catch(() => []) : [];
-      const out = await generate({ text, pdfBase64, title, site: profile.site, level: profile.level, store, focus });
+      const out = await generate({ text, pdfBase64, images, title, site: profile.site, level: profile.level, store, focus });
       if (!out.cards.length) throw new Error("No flashcards could be made from these notes. Try notes written in full sentences, or as “term: definition” lines.");
-      const doc = await store.addDocument({ title: out.pack.title || title, site: profile.site, file_name: fileName, pages, text });
+      const doc = await store.addDocument({ title: out.pack.title || title, site: profile.site, file_name: sources.length === 1 ? sources[0].name : sources.length ? `${sources.length} sources` : null, pages: sources.length === 1 ? sources[0].pages ?? null : null, text });
       if (out.engine === "claude" && store.linkPack) await store.linkPack(out.packId, doc.id);
       else await store.addPack({ document_id: doc.id, engine: out.engine, model: out.model, pack: out.pack, stats: out.stats });
       await store.addCards(out.cards.map((c) => ({ document_id: doc.id, topic: c.topic, front: c.front, back: c.back, kind: c.kind, source_quote: c.sourceQuote, source_page: c.sourcePage, grounded: c.grounded })));
@@ -2298,6 +2385,9 @@ async function renderAccount() {
     </article>
     ${user ? `<article class="panel glass plan-panel" id="plan-panel" aria-live="polite"><h3>Your plan</h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
+    <article class="panel glass"><div class="panel-head"><div><h3>Live quiz</h3><p class="sub">Run a quiz from a flashcard set for your class or study group. Everyone joins on their own phone with a code, answers against the clock and sees the leaderboard. No accounts needed to play.</p></div><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a></div></article>
+    <article class="panel glass"><div class="panel-head"><div><h3>Classes</h3><p class="sub">Teachers: make a class, set a flashcard set as a task and see who has done it. Students join with a code and a nickname, no account.</p></div><a class="btn btn-ghost pp-btn" href="#/classes">${icon("people")}<span>Your classes</span></a> <a class="btn btn-ghost pp-btn" href="#/class">${icon("book")}<span>My tasks</span></a></div></article>
+    <article class="panel glass"><div class="panel-head"><div><h3>AI study tools</h3><p class="sub">Summarise a lecture, predict your exam and plan revision, make a practice exam or a podcast from your notes, and check your notes against your syllabus. A free voice quiz reads your flashcards aloud.</p></div><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a></div></article>
     <article class="panel glass"><div class="panel-head"><div><h3>Studio</h3><p class="sub">Colours, app icon, notification sound, widgets on your cards, and a setup to share or remix. All free.</p></div><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
     ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass"><div class="panel-head"><div><h3>Visibility and people</h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}
     <form class="panel glass setup-form" id="prefs">
