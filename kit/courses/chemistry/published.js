@@ -233,7 +233,7 @@ export const PUBLISHED = {
   "u21-01": {
    "topic": "chemistry/atoms-elements-and-compounds",
    "module": "Atomic structure and the periodic table",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2e3ce2220312f002",
    "reqs": [
     "aqa-gcse-chemistry:4.1.1.1.a",
@@ -244,7 +244,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.1.1.1.f",
     "ccea-gcse-chemistry:3.1.60"
    ],
-   "publishedOn": "2026-12-07"
+   "publishedOn": "2026-12-07",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "04050fcd80a707c6"
   },
   "u21-02": {
    "topic": "chemistry/mixtures-and-how-to-separate-them",
@@ -319,7 +322,7 @@ export const PUBLISHED = {
   "u21-06": {
    "topic": "chemistry/the-periodic-table-and-how-it-developed",
    "module": "Atomic structure and the periodic table",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "aca0ca8b750e455c",
    "reqs": [
     "aqa-gcse-chemistry:4.1.2.1.a",
@@ -332,12 +335,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.1.2.2.e",
     "pearson-gcse-chemistry-1ch0:topic-1.19"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b56284db5dd2d8cb"
   },
   "u21-07": {
    "topic": "chemistry/metals-non-metals-and-the-noble-gases",
    "module": "Atomic structure and the periodic table",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "b41eaf8d7d6f4a0e",
    "reqs": [
     "aqa-gcse-chemistry:4.1.2.3.a",
@@ -350,12 +356,15 @@ export const PUBLISHED = {
     "pearson-gcse-chemistry-1ch0:topic-6.16",
     "wjec-gcse-chemistry:1.2.28"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "3b4dac5f3c1c20d2"
   },
   "u21-08": {
    "topic": "chemistry/the-alkali-metals-of-group-1",
    "module": "Atomic structure and the periodic table",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "36dd8bb4a281ffd6",
    "reqs": [
     "aqa-gcse-chemistry:4.1.2.5.a",
@@ -364,7 +373,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.1.2.5.d",
     "ccea-gcse-chemistry:3.1.80"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "6a665780664c1631"
   },
   "u21-09": {
    "topic": "chemistry/the-halogens",
@@ -457,7 +469,7 @@ export const PUBLISHED = {
   "u21-14": {
    "topic": "chemistry/states-of-matter-and-changes-of-state",
    "module": "Bonding, structure, and the properties of matter",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "043a29094ae64b51",
    "reqs": [
     "aqa-gcse-chemistry:4.2.2.1.a",
@@ -467,7 +479,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.2.2.1.e",
     "pearson-gcse-chemistry-1ch0:topic-2.3"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "01bd1e2296f97a1a"
   },
   "u21-15": {
    "topic": "chemistry/state-symbols-and-ionic-compounds",
@@ -577,7 +592,7 @@ export const PUBLISHED = {
   "u21-21": {
    "topic": "chemistry/conservation-of-mass-and-relative-formula-mass",
    "module": "Quantitative chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fe9edfedb7d57043",
    "reqs": [
     "aqa-gcse-chemistry:4.3.1.1.a",
@@ -588,7 +603,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.3.1.2.c",
     "ccea-gcse-chemistry:3.1.117"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "87bf0bb8027dc2f2"
   },
   "u21-22": {
    "topic": "chemistry/mass-changes-and-uncertainty",
@@ -626,7 +644,7 @@ export const PUBLISHED = {
   "u21-24": {
    "topic": "chemistry/moles-in-equations-limiting-reactants-and-concentration",
    "module": "Quantitative chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "768687a8aff4521c",
    "reqs": [
     "aqa-gcse-chemistry:4.3.2.3.a",
@@ -639,7 +657,10 @@ export const PUBLISHED = {
     "cambridge-igcse-chemistry-9-1-0971:3.3.10",
     "cambridge-igcse-chemistry-0620:3.3.10"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "3bae2fe3641be84e"
   },
   "u21-25": {
    "topic": "chemistry/percentage-yield-and-atom-economy",
@@ -674,7 +695,7 @@ export const PUBLISHED = {
   "u21-27": {
    "topic": "chemistry/gas-volumes-and-moles",
    "module": "Quantitative chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "1c41b3a343ea0ad0",
    "reqs": [
     "aqa-gcse-chemistry:4.3.5.a",
@@ -683,12 +704,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.3.5.d",
     "pearson-gcse-chemistry-1ch0:topic-5.14"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "1e936c6df5f3dd57"
   },
   "u21-28": {
    "topic": "chemistry/the-reactivity-series-of-metals",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a15e5f3ae1061752",
    "reqs": [
     "aqa-gcse-chemistry:4.4.1.1.a",
@@ -700,7 +724,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.4.1.2.e",
     "wjec-gcse-chemistry:2.3.8"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d15067a252bbc1e3"
   },
   "u21-29": {
    "topic": "chemistry/extracting-metals",
@@ -745,7 +772,7 @@ export const PUBLISHED = {
   "u21-31": {
    "topic": "chemistry/making-soluble-salts",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "4b5fcf892b8ce982",
    "reqs": [
     "aqa-gcse-chemistry:4.4.2.3.a",
@@ -754,12 +781,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.4.2.3.RP1",
     "pearson-gcse-chemistry-1ch0:3.6.12"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "f3ff7502d60916a4"
   },
   "u21-32": {
    "topic": "chemistry/acids-alkalis-and-the-ph-scale",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f391480d93c70207",
    "reqs": [
     "aqa-gcse-chemistry:4.4.2.4.a",
@@ -772,12 +802,15 @@ export const PUBLISHED = {
     "pearson-gcse-chemistry-1ch0:3.6.1",
     "pearson-gcse-chemistry-1ch0:3.6.2"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a0241333290e61ab"
   },
   "u21-33": {
    "topic": "chemistry/titrations-and-acid-strength",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "4d78dda56e4f9011",
    "reqs": [
     "aqa-gcse-chemistry:4.4.2.5.a",
@@ -792,12 +825,15 @@ export const PUBLISHED = {
     "wjec-gcse-chemistry:2.2.15",
     "ccea-gcse-chemistry:3.1.132"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5dc430c9642ef375"
   },
   "u21-34": {
    "topic": "chemistry/the-process-of-electrolysis",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "529911e2df4c8200",
    "reqs": [
     "aqa-gcse-chemistry:4.4.3.1.a",
@@ -807,12 +843,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.4.3.2.b",
     "cambridge-o-level-chemistry-5070:4.1.6"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "561225da8d7af96a"
   },
   "u21-35": {
    "topic": "chemistry/extracting-metals-and-electrolysis-of-solutions",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "5dac8825bcc54ec2",
    "reqs": [
     "aqa-gcse-chemistry:4.4.3.3.a",
@@ -828,7 +867,10 @@ export const PUBLISHED = {
     "pearson-gcse-chemistry-1ch0:3.17.19",
     "wjec-gcse-chemistry:2.3.21"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "494edeb80ace5dd6"
   },
   "u21-36": {
    "topic": "chemistry/half-equations-at-the-electrodes",
@@ -909,7 +951,7 @@ export const PUBLISHED = {
   "u21-40": {
    "topic": "chemistry/fuel-cells",
    "module": "Energy changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ed3507cc9e2ee22e",
    "reqs": [
     "aqa-gcse-chemistry:4.5.2.2.a",
@@ -921,12 +963,15 @@ export const PUBLISHED = {
     "cambridge-o-level-chemistry-5070:4.2.1",
     "wjec-gcse-chemistry:2.5.11"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "f9b00bfa854f1a17"
   },
   "u21-41": {
    "topic": "chemistry/rates-of-reaction",
    "module": "The rate and extent of chemical change",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "37b4eef3f5727d3b",
    "reqs": [
     "aqa-gcse-chemistry:4.6.1.1.a",
@@ -938,12 +983,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.6.1.2.RP5",
     "wjec-gcse-chemistry:1.5.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "dd11764eaa4731c1"
   },
   "u21-42": {
    "topic": "chemistry/collision-theory-and-catalysts",
    "module": "The rate and extent of chemical change",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "49f9f4523a8db26f",
    "reqs": [
     "aqa-gcse-chemistry:4.6.1.3.a",
@@ -958,7 +1006,10 @@ export const PUBLISHED = {
     "pearson-gcse-chemistry-1ch0:7.1.15",
     "wjec-gcse-chemistry:1.5.10"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "93c42b4e08f8512c"
   },
   "u21-43": {
    "topic": "chemistry/reversible-reactions-and-equilibrium",
@@ -1003,7 +1054,7 @@ export const PUBLISHED = {
   "u21-45": {
    "topic": "chemistry/crude-oil-hydrocarbons-and-alkanes",
    "module": "Organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "88eacf1215ffcb6d",
    "reqs": [
     "aqa-gcse-chemistry:4.7.1.1.a",
@@ -1012,12 +1063,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.7.1.1.d",
     "pearson-gcse-chemistry-1ch0:topic-9.3.i"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "f436ccd2c6745a77"
   },
   "u21-46": {
    "topic": "chemistry/fractional-distillation-and-petrochemicals",
    "module": "Organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "75faf6ee5f101b9a",
    "reqs": [
     "aqa-gcse-chemistry:4.7.1.2.a",
@@ -1029,12 +1083,15 @@ export const PUBLISHED = {
     "pearson-gcse-chemistry-1ch0:8.2.17",
     "wjec-gcse-chemistry:2.5.8"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "73ca5bdef1f21733"
   },
   "u21-47": {
    "topic": "chemistry/properties-and-combustion-of-hydrocarbons",
    "module": "Organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "170734e5f556148f",
    "reqs": [
     "aqa-gcse-chemistry:4.7.1.3.a",
@@ -1043,7 +1100,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.7.1.3.d",
     "wjec-gcse-chemistry:2.5.12"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "51982e31d01924a5"
   },
   "u21-48": {
    "topic": "chemistry/cracking-and-alkenes",
@@ -1070,7 +1130,7 @@ export const PUBLISHED = {
   "u21-49": {
    "topic": "chemistry/structure-and-reactions-of-alkenes",
    "module": "Organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f3f48b1ba4a69201",
    "reqs": [
     "aqa-gcse-chemistry:4.7.2.1.a",
@@ -1083,12 +1143,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.7.2.2.e",
     "wjec-gcse-chemistry:2.5.15"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5316b644a276ec83"
   },
   "u21-50": {
    "topic": "chemistry/alcohols",
    "module": "Organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2540f573535f5b7a",
    "reqs": [
     "aqa-gcse-chemistry:4.7.2.3.a",
@@ -1104,12 +1167,15 @@ export const PUBLISHED = {
     "wjec-gcse-chemistry:2.5.26",
     "wjec-gcse-chemistry:2.5.27"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "c7bcce0fc22b5011"
   },
   "u21-51": {
    "topic": "chemistry/carboxylic-acids",
    "module": "Organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "7060ba29e3eb9c65",
    "reqs": [
     "aqa-gcse-chemistry:4.7.2.4.a",
@@ -1120,12 +1186,15 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.7.2.4.f",
     "ccea-gcse-chemistry:3.2.83"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a8383af73ce5a006"
   },
   "u21-52": {
    "topic": "chemistry/addition-and-condensation-polymers",
    "module": "Organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2ce6d3672a1467a5",
    "reqs": [
     "aqa-gcse-chemistry:4.7.3.1.a",
@@ -1135,7 +1204,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.7.3.2.b",
     "wjec-gcse-chemistry:2.5.20"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "eba083dcf7b4f9b0"
   },
   "u21-53": {
    "topic": "chemistry/natural-polymers-and-amino-acids",
@@ -1191,7 +1263,7 @@ export const PUBLISHED = {
   "u21-56": {
    "topic": "chemistry/tests-for-common-gases",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c232799286ac8ad8",
    "reqs": [
     "aqa-gcse-chemistry:4.8.2.1.a",
@@ -1203,12 +1275,15 @@ export const PUBLISHED = {
     "ccea-gcse-chemistry:3.3.40",
     "ccea-gcse-chemistry:3.2.122"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "0dcfeae60ac13e02"
   },
   "u21-57": {
    "topic": "chemistry/flame-tests-and-metal-hydroxides",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "6ff69a982b9fc71e",
    "reqs": [
     "aqa-gcse-chemistry:4.8.3.1.a",
@@ -1227,12 +1302,15 @@ export const PUBLISHED = {
     "wjec-gcse-chemistry:1.2.27",
     "ccea-gcse-chemistry:3.1.101"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "ce4b9c6cbc1d144a"
   },
   "u21-58": {
    "topic": "chemistry/tests-for-carbonates-halides-and-sulfates",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "bc93ec311d667fcc",
    "reqs": [
     "aqa-gcse-chemistry:4.8.3.3.a",
@@ -1243,7 +1321,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.8.3.6.b",
     "ccea-gcse-chemistry:3.2.126"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b52ac4abedf576e3"
   },
   "u21-59": {
    "topic": "chemistry/flame-emission-spectroscopy",
@@ -1263,7 +1344,7 @@ export const PUBLISHED = {
   "u21-60": {
    "topic": "chemistry/today-s-atmosphere-and-the-early-earth",
    "module": "Chemistry of the atmosphere",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fffb6f9b0ac081ad",
    "reqs": [
     "aqa-gcse-chemistry:4.9.1.1.a",
@@ -1277,12 +1358,15 @@ export const PUBLISHED = {
     "pearson-gcse-chemistry-1ch0:8.26.7",
     "wjec-gcse-chemistry:1.4.9"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4506d3bf6854763c"
   },
   "u21-61": {
    "topic": "chemistry/how-oxygen-increased-and-carbon-dioxide-decreased",
    "module": "Chemistry of the atmosphere",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f7aa7a9ea81bbcb6",
    "reqs": [
     "aqa-gcse-chemistry:4.9.1.3.a",
@@ -1291,7 +1375,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.9.1.4.c",
     "wjec-gcse-chemistry:1.4.10"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4d110575f4dc4fe5"
   },
   "u21-62": {
    "topic": "chemistry/greenhouse-gases-and-climate-change",
@@ -1411,7 +1498,7 @@ export const PUBLISHED = {
   "u21-68": {
    "topic": "chemistry/life-cycle-assessment-and-using-fewer-resources",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a5326bbd72582cf4",
    "reqs": [
     "aqa-gcse-chemistry:4.10.2.1.a",
@@ -1423,7 +1510,10 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.10.2.2.e",
     "wjec-gcse-chemistry:1.3.32"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "261985d4b9027a8c"
   },
   "u21-69": {
    "topic": "chemistry/corrosion-and-how-to-prevent-it",
@@ -1444,7 +1534,7 @@ export const PUBLISHED = {
   "u21-70": {
    "topic": "chemistry/alloys-and-their-uses",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "555615d668064560",
    "reqs": [
     "aqa-gcse-chemistry:4.10.3.2.a",
@@ -1458,7 +1548,10 @@ export const PUBLISHED = {
     "cambridge-o-level-chemistry-5070:9.2.5",
     "pearson-gcse-chemistry-1ch0:topic-5.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "fb6bf1fb63165154"
   },
   "u21-71": {
    "topic": "chemistry/ceramics-polymers-and-composites",
@@ -1500,7 +1593,7 @@ export const PUBLISHED = {
   "u21-73": {
    "topic": "chemistry/production-and-uses-of-npk-fertilisers",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c3daec32c20efb88",
    "reqs": [
     "aqa-gcse-chemistry:4.10.4.2.a",
@@ -1513,7 +1606,10 @@ export const PUBLISHED = {
     "cambridge-o-level-chemistry-5070:10.1.8",
     "cambridge-o-level-chemistry-5070:10.1.16"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "3cbeb4204414eb61"
   },
   "u21-74": {
    "topic": "chemistry/protons-neutrons-and-electrons",
@@ -1533,7 +1629,7 @@ export const PUBLISHED = {
   "u21-75": {
    "topic": "chemistry/mass-number-and-isotopes",
    "module": "Atomic structure",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "df6ca0dd37956afd",
    "reqs": [
     "aqa-a-level-chemistry:3.1.1.2.a",
@@ -1545,12 +1641,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.1.1.2.g",
     "cambridge-cambridge-a-level-chemistry-9701:22.2.1.i"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "150cf32af1f98586"
   },
   "u21-76": {
    "topic": "chemistry/electron-configuration-and-ionisation-energy",
    "module": "Atomic structure",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "5951ed3b23ed602d",
    "reqs": [
     "aqa-a-level-chemistry:3.1.1.3.a",
@@ -1566,7 +1665,10 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-as-8ch0:topic-1.24",
     "eduqas-a-level-chemistry:c1.2.16"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4badde2fc5c75c50"
   },
   "u21-77": {
    "topic": "chemistry/relative-masses-and-the-mole",
@@ -1590,7 +1692,7 @@ export const PUBLISHED = {
   "u21-78": {
    "topic": "chemistry/the-ideal-gas-equation-and-empirical-formulae",
    "module": "Amount of substance",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "cb44bfa8801e3e76",
    "reqs": [
     "aqa-a-level-chemistry:3.1.2.3.a",
@@ -1607,12 +1709,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-5.1",
     "pearson-a-level-chemistry-as-8ch0:topic-5.1"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "ce256139ac1a48ba"
   },
   "u21-79": {
    "topic": "chemistry/balanced-equations-and-reacting-quantities",
    "module": "Amount of substance",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f140dde3e566e631",
    "reqs": [
     "aqa-a-level-chemistry:3.1.2.5.a",
@@ -1628,12 +1733,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-5.21",
     "pearson-a-level-chemistry-as-8ch0:topic-5.21"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "8f004cd195001fa1"
   },
   "u21-80": {
    "topic": "chemistry/ionic-and-covalent-bonding",
    "module": "Bonding",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "b0ce3259277263fb",
    "reqs": [
     "aqa-a-level-chemistry:3.1.3.1.a",
@@ -1652,12 +1760,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-2.1",
     "pearson-a-level-chemistry-as-8ch0:topic-2.1"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "11c01329e6975337"
   },
   "u21-81": {
    "topic": "chemistry/metallic-bonding-crystal-structures-and-molecular-shape",
    "module": "Bonding",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "0a94b3f5e1899389",
    "reqs": [
     "aqa-a-level-chemistry:3.1.3.3.a",
@@ -1670,12 +1781,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.1.3.5.d",
     "cambridge-cambridge-a-level-chemistry-9701:3.4.13"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "cfd5a55412a9179e"
   },
   "u21-82": {
    "topic": "chemistry/bond-polarity-and-intermolecular-forces",
    "module": "Bonding",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "e6b27fa4a2afd431",
    "reqs": [
     "aqa-a-level-chemistry:3.1.3.6.a",
@@ -1691,12 +1805,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-as-8ch0:topic-2a.22",
     "cambridge-cambridge-a-level-chemistry-9701:3.6.4"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "7eb8763ba0e0046b"
   },
   "u21-83": {
    "topic": "chemistry/enthalpy-changes-and-calorimetry",
    "module": "Energetics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c042eb3310e3c0c1",
    "reqs": [
     "aqa-a-level-chemistry:3.1.4.1.a",
@@ -1709,12 +1826,15 @@ export const PUBLISHED = {
     "cambridge-cambridge-a-level-chemistry-9701:5.1.3",
     "cambridge-cambridge-a-level-chemistry-9701:8.3.4"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "e82305847699ca83"
   },
   "u21-84": {
    "topic": "chemistry/hess-s-law-and-bond-enthalpies",
    "module": "Energetics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a3d4d56e258edb96",
    "reqs": [
     "aqa-a-level-chemistry:3.1.4.3.a",
@@ -1724,7 +1844,10 @@ export const PUBLISHED = {
     "cambridge-cambridge-a-level-chemistry-9701:3.4.21",
     "eduqas-a-level-chemistry:c2.2.10"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5a040f8e8d2648fb"
   },
   "u21-85": {
    "topic": "chemistry/collision-theory-and-molecular-energy-distributions",
@@ -1780,7 +1903,7 @@ export const PUBLISHED = {
   "u21-88": {
    "topic": "chemistry/chemical-equilibrium-and-kc",
    "module": "Chemical equilibria, Le Chatelier’s principle and Kc",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "781ca4b9dfe71b9a",
    "reqs": [
     "aqa-a-level-chemistry:3.1.6.1.a",
@@ -1793,12 +1916,15 @@ export const PUBLISHED = {
     "ocr-a-level-chemistry-a-h032-h432-2:5.1.2.4",
     "ocr-a-level-chemistry-a-h032-h432-2:5.1.2.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "fffba8e1ff6f33e3"
   },
   "u21-89": {
    "topic": "chemistry/oxidation-reduction-and-redox-equations",
    "module": "Oxidation, reduction and redox equations",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "9a44210c1cefa10e",
    "reqs": [
     "aqa-a-level-chemistry:3.1.7.a",
@@ -1811,12 +1937,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-3.12",
     "pearson-a-level-chemistry-as-8ch0:topic-3.12"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b59a868cf80de13c"
   },
   "u21-90": {
    "topic": "chemistry/born-haber-cycles-and-lattice-enthalpy",
    "module": "Thermodynamics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "3e9e92662a4f1713",
    "reqs": [
     "aqa-a-level-chemistry:3.1.8.1.a",
@@ -1828,12 +1957,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-13a.8",
     "cambridge-cambridge-a-level-chemistry-9701:23.1.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "3918e2f6aa9e8d40"
   },
   "u21-91": {
    "topic": "chemistry/entropy-and-gibbs-free-energy-change",
    "module": "Thermodynamics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "1b2bc781ec999275",
    "reqs": [
     "aqa-a-level-chemistry:3.1.8.2.a",
@@ -1849,12 +1981,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-13b.9",
     "pearson-a-level-chemistry-9ch0:topic-14.16"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "2ecb81f2fcfe5617"
   },
   "u21-92": {
    "topic": "chemistry/rate-equations-and-orders-of-reaction",
    "module": "Rate equations",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "de471dd8b296d4a8",
    "reqs": [
     "aqa-a-level-chemistry:3.1.9.1.a",
@@ -1881,12 +2016,15 @@ export const PUBLISHED = {
     "eduqas-a-level-chemistry:topic-pi3.5",
     "eduqas-a-level-chemistry:topic-pi3.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "23f4b6938ee2efc0"
   },
   "u21-93": {
    "topic": "chemistry/the-equilibrium-constant-kp",
    "module": "Equilibrium constant Kp for homogeneous systems",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "139eea3ae2992ea5",
    "reqs": [
     "aqa-a-level-chemistry:3.1.10.a",
@@ -1894,12 +2032,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.1.10.c",
     "ocr-a-level-chemistry-a-h032-h432-2:5.1.2.6"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "0622f7524e94f14f"
   },
   "u21-94": {
    "topic": "chemistry/electrode-potentials-and-electrochemical-cells",
    "module": "Electrode potentials and electrochemical cells",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2ece27422a3d56cf",
    "reqs": [
     "aqa-a-level-chemistry:3.1.11.1.a",
@@ -1917,12 +2058,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-14.11",
     "ocr-a-level-chemistry-a-h032-h432-2:5.2.3.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "35f533ac682e612b"
   },
   "u21-95": {
    "topic": "chemistry/commercial-electrochemical-cells",
    "module": "Electrode potentials and electrochemical cells",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2b5daf126c39cb31",
    "reqs": [
     "aqa-a-level-chemistry:3.1.11.2.a",
@@ -1934,12 +2078,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-14.21",
     "pearson-a-level-chemistry-9ch0:topic-14.22"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "42c2e0a493d9f8bc"
   },
   "u21-96": {
    "topic": "chemistry/acids-bases-and-ph",
    "module": "Acids and bases",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fb32ad2928f6932c",
    "reqs": [
     "aqa-a-level-chemistry:3.1.12.1.a",
@@ -1952,12 +2099,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.1.12.3.d",
     "ccea-a-level-chemistry:1.9.2"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "2f7ab557132a1b9b"
   },
   "u21-97": {
    "topic": "chemistry/weak-acids-titrations-and-buffers",
    "module": "Acids and bases",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a1463b90bee4bc0f",
    "reqs": [
     "aqa-a-level-chemistry:3.1.12.4.a",
@@ -1978,12 +2128,15 @@ export const PUBLISHED = {
     "wjec-a-level-chemistry:3.5.18",
     "eduqas-a-level-chemistry:topic-pi5.19"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "8fa3e4023cdf994f"
   },
   "u21-98": {
    "topic": "chemistry/the-periodic-table-s-blocks-and-the-period-3-elements",
    "module": "Periodicity",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "51f5637548ff9d6d",
    "reqs": [
     "aqa-a-level-chemistry:3.2.1.1.a",
@@ -1991,12 +2144,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.2.1.2.b",
     "cambridge-cambridge-a-level-chemistry-9701:9.1.1"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4a31884ab38b7dad"
   },
   "u21-99": {
    "topic": "chemistry/group-2-and-its-compounds",
    "module": "Group 2, the alkaline earth metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "8a5eb1dcb2a49741",
    "reqs": [
     "aqa-a-level-chemistry:3.2.2.a",
@@ -2021,12 +2177,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-as-8ch0:topic-4a.6",
     "eduqas-a-level-chemistry:c1.6.24"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a0b2535df7942b2d"
   },
   "u21-100": {
    "topic": "chemistry/the-halogens-and-halide-ions",
    "module": "Group 7(17), the halogens",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "444c69b40bc941bc",
    "reqs": [
     "aqa-a-level-chemistry:3.2.3.1.a",
@@ -2039,12 +2198,15 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:3.3.11",
     "cambridge-cambridge-a-level-chemistry-9701:11.2.1"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "59c0f484044daa99"
   },
   "u21-101": {
    "topic": "chemistry/uses-of-chlorine-and-chlorate-i",
    "module": "Group 7(17), the halogens",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "247da6994603e2a4",
    "reqs": [
     "aqa-a-level-chemistry:3.2.3.2.a",
@@ -2056,12 +2218,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.2.3.2.g",
     "eduqas-a-level-chemistry:topic-pi2.13"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "72c4e9e0ac7caf33"
   },
   "u21-102": {
    "topic": "chemistry/period-3-elements-and-their-oxides",
    "module": "Properties of Period 3 elements and their oxides",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2b19c52c35a40b57",
    "reqs": [
     "aqa-a-level-chemistry:3.2.4.a",
@@ -2070,7 +2235,10 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.2.4.d",
     "ccea-a-level-chemistry:2.11.4"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "576c023e93428abd"
   },
   "u21-103": {
    "topic": "chemistry/general-properties-of-transition-metals",
@@ -2092,7 +2260,7 @@ export const PUBLISHED = {
   "u21-104": {
    "topic": "chemistry/ligand-substitution-and-the-chelate-effect",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "78c3be7eef6e507e",
    "reqs": [
     "aqa-a-level-chemistry:3.2.5.2.a",
@@ -2111,12 +2279,15 @@ export const PUBLISHED = {
     "ocr-a-level-chemistry-a-h032-h432-2:i.21",
     "cambridge-cambridge-a-level-chemistry-9701:28.5.1.i"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "6cab5cf38613b223"
   },
   "u21-105": {
    "topic": "chemistry/shapes-and-colours-of-complex-ions",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "09b1f39ec856e697",
    "reqs": [
     "aqa-a-level-chemistry:3.2.5.3.a",
@@ -2131,12 +2302,15 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:5.5.13",
     "eduqas-a-level-chemistry:c1.2.15"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "6d563e6af7d90ea6"
   },
   "u21-106": {
    "topic": "chemistry/variable-oxidation-states-and-redox-titrations",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "21559dedc32ca7da",
    "reqs": [
     "aqa-a-level-chemistry:3.2.5.5.a",
@@ -2154,12 +2328,15 @@ export const PUBLISHED = {
     "ocr-a-level-chemistry-a-h032-h432-2:i.73",
     "pearson-a-level-chemistry-9ch0:topic-15b.3"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "21a768cf44abcade"
   },
   "u21-107": {
    "topic": "chemistry/transition-metal-catalysts",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "e3e6e7c6d1811216",
    "reqs": [
     "aqa-a-level-chemistry:3.2.5.6.a",
@@ -2173,12 +2350,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.2.5.6.i",
     "eduqas-a-level-chemistry:topic-pi2.27"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b3588f12594d9b37"
   },
   "u21-108": {
    "topic": "chemistry/reactions-of-metal-ions-in-solution",
    "module": "Reactions of ions in aqueous solution",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2641cea9257b00b6",
    "reqs": [
     "aqa-a-level-chemistry:3.2.6.a",
@@ -2188,12 +2368,15 @@ export const PUBLISHED = {
     "ocr-a-level-chemistry-a-h032-h432-2:5.3.2.10",
     "pearson-a-level-chemistry-9ch0:topic-15b.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "da48e603c852442b"
   },
   "u21-109": {
    "topic": "chemistry/organic-formulae-naming-and-mechanisms",
    "module": "Introduction to organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f39281f5593b14fc",
    "reqs": [
     "aqa-a-level-chemistry:3.3.1.1.a",
@@ -2213,12 +2396,15 @@ export const PUBLISHED = {
     "ocr-a-level-chemistry-a-h032-h432-2:4.1.1.86",
     "ocr-a-level-chemistry-a-h032-h432-2:4.1.1.116"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "57f0d9d9a0c61e5a"
   },
   "u21-110": {
    "topic": "chemistry/isomerism",
    "module": "Introduction to organic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "42a9c09669034557",
    "reqs": [
     "aqa-a-level-chemistry:3.3.1.3.a",
@@ -2227,12 +2413,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.3.1.3.d",
     "cambridge-cambridge-a-level-chemistry-9701:13.4.1.i"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "ded1835c723f830b"
   },
   "u21-111": {
    "topic": "chemistry/crude-oil-and-cracking",
    "module": "Alkanes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "68638c2bc48061f9",
    "reqs": [
     "aqa-a-level-chemistry:3.3.2.1.a",
@@ -2246,12 +2435,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-6b.3",
     "pearson-a-level-chemistry-as-8ch0:topic-6b.3"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a7bcb1d955b2ea17"
   },
   "u21-112": {
    "topic": "chemistry/combustion-and-chlorination-of-alkanes",
    "module": "Alkanes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a21abb0c3454b709",
    "reqs": [
     "aqa-a-level-chemistry:3.3.2.3.a",
@@ -2266,12 +2458,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-6b.10",
     "pearson-a-level-chemistry-as-8ch0:topic-6b.10"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "1593734363aea337"
   },
   "u21-113": {
    "topic": "chemistry/halogenoalkanes-and-the-ozone-layer",
    "module": "Halogenoalkanes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "6152686e9f314281",
    "reqs": [
     "aqa-a-level-chemistry:3.3.3.1.a",
@@ -2289,12 +2484,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-as-8ch0:topic-6d.4",
     "eduqas-a-level-chemistry:c3.3.8"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "ae52399ed3314709"
   },
   "u21-114": {
    "topic": "chemistry/alkenes-and-electrophilic-addition",
    "module": "Alkenes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "74ef878cfac6e89a",
    "reqs": [
     "aqa-a-level-chemistry:3.3.4.1.a",
@@ -2307,12 +2505,15 @@ export const PUBLISHED = {
     "cambridge-cambridge-a-level-chemistry-9701:14.2.6",
     "cambridge-cambridge-a-level-chemistry-9701:14.2.11"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "53e1f78d780cdcf3"
   },
   "u21-115": {
    "topic": "chemistry/addition-polymers",
    "module": "Alkenes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "b75b0ca2bea2cfa0",
    "reqs": [
     "aqa-a-level-chemistry:3.3.4.3.a",
@@ -2324,12 +2525,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.3.4.3.g",
     "cambridge-cambridge-a-level-chemistry-9701:20.1.1"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "56713004ae8253ae"
   },
   "u21-116": {
    "topic": "chemistry/making-and-oxidising-alcohols",
    "module": "Alcohols",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "7b5eb2ac92a8a928",
    "reqs": [
     "aqa-a-level-chemistry:3.3.5.1.a",
@@ -2344,12 +2548,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-as-8ch0:topic-6b.7",
     "wjec-gcse-chemistry:2.5.25"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "370bd25b888c3fd6"
   },
   "u21-117": {
    "topic": "chemistry/eliminating-water-from-alcohols",
    "module": "Alcohols",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "82abcefdd1ab7c02",
    "reqs": [
     "aqa-a-level-chemistry:3.3.5.3.a",
@@ -2359,12 +2566,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-6.1",
     "pearson-a-level-chemistry-as-8ch0:topic-6.1"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b4343ffa65cc4263"
   },
   "u21-118": {
    "topic": "chemistry/identifying-organic-compounds-by-tests-and-mass-spectra",
    "module": "Organic analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f11a56eb0ab968f8",
    "reqs": [
     "aqa-a-level-chemistry:3.3.6.1.a",
@@ -2374,12 +2584,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.3.6.2.b",
     "eduqas-a-level-chemistry:c1.6.26"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d3e6bb04a513c36a"
   },
   "u21-119": {
    "topic": "chemistry/infrared-spectroscopy",
    "module": "Organic analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "178cd68cf217fcc1",
    "reqs": [
     "aqa-a-level-chemistry:3.3.6.3.a",
@@ -2389,12 +2602,15 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:2.3.7",
     "ocr-a-level-chemistry-a-h032-h432-2:4.2.4.10"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b70aa164656378d2"
   },
   "u21-120": {
    "topic": "chemistry/optical-isomerism",
    "module": "Optical isomerism",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "78f57c043ba8b1ef",
    "reqs": [
     "aqa-a-level-chemistry:3.3.7.a",
@@ -2403,12 +2619,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-17a.5",
     "wjec-a-level-chemistry:3.5.49.i"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "db12b76bd4f08484"
   },
   "u21-121": {
    "topic": "chemistry/aldehydes-and-ketones",
    "module": "Aldehydes and ketones",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "081e7c1a82ee6f12",
    "reqs": [
     "aqa-a-level-chemistry:3.3.8.a",
@@ -2429,12 +2648,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-17b.3.i",
     "eduqas-a-level-chemistry:topic-oa2.15"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d8be799caaba4f83"
   },
   "u21-122": {
    "topic": "chemistry/carboxylic-acids-and-esters",
    "module": "Carboxylic acids and derivatives",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "9f2c63c1d43b3419",
    "reqs": [
     "aqa-a-level-chemistry:3.3.9.1.a",
@@ -2455,12 +2677,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-6b.7",
     "pearson-a-level-chemistry-as-8ch0:topic-6b.7"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "627909193e12e53f"
   },
   "u21-123": {
    "topic": "chemistry/acylation",
    "module": "Carboxylic acids and derivatives",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "b8d66139bb3679c2",
    "reqs": [
     "aqa-a-level-chemistry:3.3.9.2.a",
@@ -2474,12 +2699,15 @@ export const PUBLISHED = {
     "eduqas-a-level-chemistry:c3.4.13",
     "pearson-a-level-chemistry-9ch0:topic-18c.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "0a6bfa8155094a03"
   },
   "u21-124": {
    "topic": "chemistry/benzene-and-electrophilic-substitution",
    "module": "Aromatic chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fef76bce5a7f9111",
    "reqs": [
     "aqa-a-level-chemistry:3.3.10.1.a",
@@ -2505,7 +2733,10 @@ export const PUBLISHED = {
     "cambridge-cambridge-a-level-chemistry-9701:30.1.2",
     "ocr-a-level-chemistry-a-h032-h432-2:6.1.1.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "70ab29861808a93b"
   },
   "u21-125": {
    "topic": "chemistry/preparing-amines-and-their-basic-properties",
@@ -2527,7 +2758,7 @@ export const PUBLISHED = {
   "u21-126": {
    "topic": "chemistry/amines-as-nucleophiles",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2015678d50b0a220",
    "reqs": [
     "aqa-a-level-chemistry:3.3.11.3.a",
@@ -2539,12 +2770,15 @@ export const PUBLISHED = {
     "cambridge-cambridge-a-level-chemistry-9701:34.1.4",
     "ccea-a-level-chemistry:5.8.3"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "40f7d235e210e0c8"
   },
   "u21-127": {
    "topic": "chemistry/condensation-polymers-and-the-disposal-of-polymers",
    "module": "Polymers",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "6c0e379dbb520401",
    "reqs": [
     "aqa-a-level-chemistry:3.3.12.1.a",
@@ -2563,12 +2797,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-6c.13",
     "pearson-a-level-chemistry-as-8ch0:topic-6c.13"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "3a8e49a77bcce026"
   },
   "u21-128": {
    "topic": "chemistry/amino-acids-and-proteins",
    "module": "Amino acids, proteins and DNA",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "3e1d79bbc0a10d5a",
    "reqs": [
     "aqa-a-level-chemistry:3.3.13.1.a",
@@ -2584,12 +2821,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-18b.9",
     "cambridge-cambridge-a-level-chemistry-9701:34.4.1"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "f1394de7fd17500f"
   },
   "u21-129": {
    "topic": "chemistry/enzymes",
    "module": "Amino acids, proteins and DNA",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "d70cb0abefa38f27",
    "reqs": [
     "aqa-a-level-chemistry:3.3.13.3.a",
@@ -2600,7 +2840,10 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:5.9.2",
     "ccea-a-level-chemistry:5.9.3"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "e97b0acf96164306"
   },
   "u21-130": {
    "topic": "chemistry/dna",
@@ -2622,7 +2865,7 @@ export const PUBLISHED = {
   "u21-131": {
    "topic": "chemistry/action-of-anticancer-drugs",
    "module": "Amino acids, proteins and DNA",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "cfb8830ca42db87e",
    "reqs": [
     "aqa-a-level-chemistry:3.3.13.5.a",
@@ -2631,12 +2874,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.3.13.5.d",
     "pearson-a-level-chemistry-9ch0:topic-15a.16"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "c8ce6b399c2a32fd"
   },
   "u21-132": {
    "topic": "chemistry/organic-synthesis",
    "module": "Organic synthesis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2110c74e4e3ee5be",
    "reqs": [
     "aqa-a-level-chemistry:3.3.14.a",
@@ -2645,12 +2891,15 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-18c.3",
     "eduqas-a-level-chemistry:c1.6.26"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "2de83e6812418cff"
   },
   "u21-133": {
    "topic": "chemistry/nuclear-magnetic-resonance-spectroscopy",
    "module": "Nuclear magnetic resonance spectroscopy",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "888e6e3df76498e3",
    "reqs": [
     "aqa-a-level-chemistry:3.3.15.a",
@@ -2662,12 +2911,15 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.3.15.g",
     "ocr-a-level-chemistry-a-h032-h432-2:6.3.2.17"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "8f1eae80c885bede"
   },
   "u21-134": {
    "topic": "chemistry/chromatography-at-a-level-tlc-column-and-gas",
    "module": "Chromatography",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "454e936c49ae0a31",
    "reqs": [
     "aqa-a-level-chemistry:3.3.16.a",
@@ -2682,7 +2934,10 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:5.3.7",
     "ocr-a-level-chemistry-a-h032-h432-2:6.3.1.5"
    ],
-   "publishedOn": "2026-12-08"
+   "publishedOn": "2026-12-08",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "fa2d4559440aa234"
   },
   "u21-135": {
    "topic": "chemistry/nitrogen-an-unreactive-gas",
@@ -2748,83 +3003,104 @@ export const PUBLISHED = {
   "u21-141": {
    "topic": "chemistry/hazard-symbols-and-working-safely-in-the-lab",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "375156d509e821d8",
    "reqs": [
     "pearson-gcse-chemistry-1ch0:0.2.3"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "88429b197b339ad8"
   },
   "u21-142": {
    "topic": "chemistry/hydrated-and-anhydrous-salts",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c04ddcb2f1e11aa4",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:7.3.19",
     "cambridge-igcse-chemistry-0620:7.3.19",
     "cambridge-o-level-chemistry-5070:7.3.13"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "c185e72bdfc96db3"
   },
   "u21-143": {
    "topic": "chemistry/the-octet-rule-and-its-limits",
    "module": "Bonding",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ad2663063156cf9c",
    "reqs": [
     "ccea-a-level-chemistry:1.3.7"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "8972ea61be4771cb"
   },
   "u21-144": {
    "topic": "chemistry/chromium-iii-dichromate-vi-and-chromate-vi",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "0b82601bff658dcb",
    "reqs": [
     "ocr-a-level-chemistry-a-h032-h432-2:i.29",
     "ocr-a-level-chemistry-a-h032-h432-2:i.72",
     "pearson-a-level-chemistry-9ch0:topic-15b.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b6ef05b97650c0cc"
   },
   "u21-145": {
    "topic": "chemistry/smart-materials",
    "module": "The rate and extent of chemical change",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "5de500386d9e2e1b",
    "reqs": [
     "wjec-gcse-chemistry:2.1.16"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "f227ecc3d74a7c06"
   },
   "u21-146": {
    "topic": "chemistry/limiting-and-excess-reagents-in-calculations",
    "module": "Quantitative chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "7422665ab012993d",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:2.4.5"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d8c96f06110f903c"
   },
   "u21-147": {
    "topic": "chemistry/iodine-thiosulfate-titrations",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2c080312bba3910a",
    "reqs": [
     "ccea-a-level-chemistry:5.3.2",
     "eduqas-a-level-chemistry:topic-pi1.17",
     "ocr-a-level-chemistry-a-h032-h432-2:5.2.3.7"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b9c604f2fb44d867"
   },
   "u21-148": {
    "topic": "chemistry/testing-for-sulfite-ions-and-sulfur-dioxide",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "8bbce8693f59d80b",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:12.5.6",
@@ -2832,54 +3108,69 @@ export const PUBLISHED = {
     "cambridge-o-level-chemistry-5070:12.5.6",
     "cambridge-o-level-chemistry-5070:12.5.22"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "47ca28d4585711c2"
   },
   "u21-149": {
    "topic": "chemistry/oxidising-alkenes-to-diols",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "1b98171f99f5e9c3",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:14.2.10",
     "cambridge-cambridge-a-level-chemistry-9701:16.1.3"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "e6b61cd7ac6e935b"
   },
   "u21-150": {
    "topic": "chemistry/phenol-as-an-acid",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "98f5e8ff274484c8",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:32.2.3",
     "cambridge-cambridge-a-level-chemistry-9701:32.2.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "63f16dc3aca1fe6c"
   },
   "u21-151": {
    "topic": "chemistry/phenol-as-a-weak-acid",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "b7b549170efd651c",
    "reqs": [
     "ocr-a-level-chemistry-a-h032-h432-2:6.1.1.16"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "29922a5df08013ff"
   },
   "u21-152": {
    "topic": "chemistry/enthalpy-changes-of-neutralisation-for-strong-and-weak-acids",
    "module": "Energetics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c6e68fa99bd84c43",
    "reqs": [
     "pearson-a-level-chemistry-9ch0:topic-12.27"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "ab602f200e0503e2"
   },
   "u21-153": {
    "topic": "chemistry/hydrated-salts-and-water-of-crystallisation",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "46adfb6ac05a48ae",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:7.3.17",
@@ -2889,12 +3180,15 @@ export const PUBLISHED = {
     "ccea-gcse-chemistry:3.1.120",
     "ccea-gcse-chemistry:3.3.32"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5d4571cb7cce6a08"
   },
   "u21-154": {
    "topic": "chemistry/solubility-rules-for-common-salts",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a454bbcb9a4d6023",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:7.3.12",
@@ -2904,43 +3198,55 @@ export const PUBLISHED = {
     "pearson-gcse-chemistry-1ch0:3.17.5",
     "ccea-gcse-chemistry:3.1.186"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "7e61b67a11e0262d"
   },
   "u21-155": {
    "topic": "chemistry/solubility-product-and-the-common-ion-effect",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "e2cd9401679ab9bd",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:25.1.8"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "7726b83ded4b8543"
   },
   "u21-156": {
    "topic": "chemistry/preparing-an-insoluble-salt-by-precipitation",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "75126895d0ae9d94",
    "reqs": [
     "pearson-gcse-chemistry-1ch0:3.17.9"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "35063aeac4debec7"
   },
   "u21-157": {
    "topic": "chemistry/electroplating",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "4ae7141c9fd2b085",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:4.1.31",
     "cambridge-igcse-chemistry-0620:4.1.31"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "6689c14255fd506a"
   },
   "u21-158": {
    "topic": "chemistry/extracting-iron-in-the-blast-furnace",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "6ff76104013aeca9",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:9.6.5",
@@ -2953,22 +3259,28 @@ export const PUBLISHED = {
     "cambridge-o-level-chemistry-5070:9.6.4",
     "wjec-gcse-chemistry:2.3.10"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "701a1bf3afac3f85"
   },
   "u21-159": {
    "topic": "chemistry/phytomining-and-bioleaching",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "bddff82e74b292d7",
    "reqs": [
     "ccea-gcse-chemistry:3.2.18"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d790f6d1e36c3501"
   },
   "u21-160": {
    "topic": "chemistry/metal-compounds-in-water-essential-and-toxic",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f981ad20b07e775f",
    "reqs": [
     "cambridge-o-level-chemistry-5070:10.1.11",
@@ -2977,34 +3289,43 @@ export const PUBLISHED = {
     "cambridge-o-level-chemistry-5070:10.1.13",
     "wjec-gcse-chemistry:1.3.31"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "cff63bda0258d756"
   },
   "u21-161": {
    "topic": "chemistry/saturated-solutions-and-solubility",
    "module": "Quantitative chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "942c67006c9a78c8",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:12.1.12",
     "cambridge-igcse-chemistry-0620:12.1.12",
     "cambridge-o-level-chemistry-5070:12.1.13"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "111b4703a99f7360"
   },
   "u21-162": {
    "topic": "chemistry/estimating-the-size-of-an-oil-molecule",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "da361b7c9393d4ec",
    "reqs": [
     "pearson-gcse-chemistry-1ch0:topic-1.73"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "e1cd93bab83e0b4b"
   },
   "u21-163": {
    "topic": "chemistry/limestone-quicklime-and-slaked-lime",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "34ee6bc976d66035",
    "reqs": [
     "wjec-gcse-chemistry:1.6.7",
@@ -3012,259 +3333,331 @@ export const PUBLISHED = {
     "wjec-gcse-chemistry:1.6.6",
     "wjec-gcse-chemistry:1.6.11"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5c0586259a48d31a"
   },
   "u21-164": {
    "topic": "chemistry/writing-formulae-of-ionic-compounds",
    "module": "Bonding",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ac849cea360038f0",
    "reqs": [
     "pearson-gcse-chemistry-1ch0:topic-1.30",
     "pearson-gcse-chemistry-1ch0:topic-1.30"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "eab3b5cb80a02ab9"
   },
   "u21-165": {
    "topic": "chemistry/reaction-mechanisms-from-rate-equations",
    "module": "Rate equations",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "81af933fb5e0565b",
    "reqs": [
     "pearson-a-level-chemistry-9ch0:topic-16.14",
     "pearson-a-level-chemistry-9ch0:topic-16.14"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d89bca631c29d135"
   },
   "u21-166": {
    "topic": "chemistry/radioactive-decay-and-half-life",
    "module": "Atomic structure and the periodic table",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fee2817ac6765877",
    "reqs": [
     "eduqas-a-level-chemistry:c1.2.5",
     "eduqas-a-level-chemistry:c1.2.7"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a049b50dc9467b36"
   },
   "u21-167": {
    "topic": "chemistry/mass-number-and-the-particles-in-an-atom",
    "module": "Atomic structure and the periodic table",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ea132101cf61c228",
    "reqs": [
     "pearson-gcse-chemistry-1ch0:topic-1.8",
     "pearson-gcse-chemistry-1ch0:topic-1.8"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "c1d3cb7caf181617"
   },
   "u21-168": {
    "topic": "chemistry/hard-and-soft-water",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f3df7f216a566d27",
    "reqs": [
     "wjec-gcse-chemistry:1.3.39",
     "wjec-gcse-chemistry:1.3.42",
     "wjec-gcse-chemistry:1.3.43"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4917ad79356d2190"
   },
   "u21-169": {
    "topic": "chemistry/dissolved-oxygen-and-aquatic-life",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "4b9d2bc629d62763",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:10.1.9",
     "cambridge-igcse-chemistry-0620:10.1.9",
     "cambridge-o-level-chemistry-5070:10.1.10"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "49f194ae2f62b9c8"
   },
   "u21-170": {
    "topic": "chemistry/quarrying-limestone-and-siting-extraction-plants",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fa1ec4585839ca10",
    "reqs": [
     "wjec-gcse-chemistry:1.6.10",
     "wjec-gcse-chemistry:2.3.22"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "9d53f66c80a29009"
   },
   "u21-171": {
    "topic": "chemistry/ethanol-in-alcoholic-drinks",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c4f75890a46ac1e9",
    "reqs": [
     "wjec-gcse-chemistry:2.5.24"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "39dcc141df921e8b"
   },
   "u21-172": {
    "topic": "chemistry/burning-pvc-waste-and-removing-hydrogen-chloride",
    "module": "Alkanes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "51a784b427b94e0b",
    "reqs": [
     "ocr-a-level-chemistry-a-h032-h432-2:4.1.3.76",
     "ocr-a-level-chemistry-a-h032-h432-2:4.1.3.104"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "80c2777433e95ffd"
   },
   "u21-173": {
    "topic": "chemistry/oxidation-states-2-and-4-in-group-4",
    "module": "Group 7(17), the halogens",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "8a9a653ab2b54cca",
    "reqs": [
     "eduqas-a-level-chemistry:topic-pi2.9",
     "eduqas-a-level-chemistry:topic-pi2.12",
     "eduqas-a-level-chemistry:topic-pi2.10"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "38d3f3f5d53d1af0"
   },
   "u21-174": {
    "topic": "chemistry/oxidation-of-side-chains-on-benzene-rings",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ede2dee9df970d15",
    "reqs": [
     "eduqas-a-level-chemistry:topic-oa2.22"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "8069c08bb53d21c4"
   },
   "u21-175": {
    "topic": "chemistry/concentrated-sulfuric-acid-as-a-dehydrating-agent",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "190da68ffd627d92",
    "reqs": [
     "wjec-gcse-chemistry:2.6.14"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "bc52551604071050"
   },
   "u21-176": {
    "topic": "chemistry/silver-nitrate-in-the-treatment-of-eye-disease",
    "module": "Alkanes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "3b518fbef06100ae",
    "reqs": [
     "ccea-a-level-chemistry:5.11.5"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "7f291bf956207f5a"
   },
   "u21-177": {
    "topic": "chemistry/solubility-of-chlorine-and-iodine-in-water-and-organic-solvents",
    "module": "Group 7(17), the halogens",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "742cb13073f53515",
    "reqs": [
     "ccea-a-level-chemistry:3.3.9"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "799989349165d487"
   },
   "u21-178": {
    "topic": "chemistry/the-iodine-clock-reaction",
    "module": "Rate equations",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fca2140a4e1292d0",
    "reqs": [
     "eduqas-a-level-chemistry:c2.3.14"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "73bc6d4a714a4ed9"
   },
   "u21-179": {
    "topic": "chemistry/water-solubility-curves-hardness-and-fluoridation",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "9f88062436e2e106",
    "reqs": [
     "wjec-gcse-chemistry:1.3.37",
     "wjec-gcse-chemistry:1.3.40",
     "wjec-gcse-chemistry:1.3.34"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4cfa76e904da0d13"
   },
   "u21-180": {
    "topic": "chemistry/testing-for-nitrate-ions",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "5c8068494bc97826",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:12.5.4",
     "cambridge-igcse-chemistry-0620:12.5.4",
     "cambridge-o-level-chemistry-5070:12.5.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5c84c4779817a574"
   },
   "u21-181": {
    "topic": "chemistry/uses-of-limestone-in-industry-and-farming",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "2f59abdc77cbbeb0",
    "reqs": [
     "wjec-gcse-chemistry:1.6.9"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "656ea9818400d242"
   },
   "u21-182": {
    "topic": "chemistry/uses-of-sulfuric-acid",
    "module": "Using resources",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c103b22a79a6cd07",
    "reqs": [
     "wjec-gcse-chemistry:2.6.13",
     "wjec-gcse-chemistry:2.6.12"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a7db7c7b902df7f7"
   },
   "u21-183": {
    "topic": "chemistry/electrolysis-calculations-and-the-avogadro-constant",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "330e40dd4c866041",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:24.1.3"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5c5a292be31284b7"
   },
   "u21-184": {
    "topic": "chemistry/partition-coefficients-and-solvent-extraction",
    "module": "Equilibrium constant Kp for homogeneous systems",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "748983180794719c",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:25.2.1"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4b1ed85fbf153c39"
   },
   "u21-185": {
    "topic": "chemistry/iron-ions-as-a-homogeneous-catalyst",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "4a3e9e16145b9478",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:26.2.5"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "25c170d86738c19f"
   },
   "u21-186": {
    "topic": "chemistry/chiral-catalysts-and-single-optical-isomers-in-drugs",
    "module": "Optical isomerism",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "7b7f290a3a057bc1",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:29.4.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "1f8f28a7dc21e6f3"
   },
   "u21-187": {
    "topic": "chemistry/back-titrations-and-iodometric-titrations",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ba80349868cf8041",
    "reqs": [
     "ccea-a-level-chemistry:3.6.16",
@@ -3272,22 +3665,28 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:5.11.8",
     "eduqas-a-level-chemistry:topic-pi1.20"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5f04f99490717d4f"
   },
   "u21-188": {
    "topic": "chemistry/charge-and-amounts-in-electrolysis",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "03a4dceb31abca72",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:24.1.2"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b045423378ea814b"
   },
   "u21-189": {
    "topic": "chemistry/sigma-and-pi-bonds-and-hybridisation",
    "module": "Alkenes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "8f261ca0c319173f",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:3.4.15",
@@ -3296,54 +3695,69 @@ export const PUBLISHED = {
     "cambridge-cambridge-a-level-chemistry-9701:3.4.20",
     "cambridge-cambridge-a-level-chemistry-9701:13.3.1"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "201113f6469a17ca"
   },
   "u21-190": {
    "topic": "chemistry/heating-solids-sublimation-and-heating-to-constant-mass",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "616328daa666c4de",
    "reqs": [
     "ccea-gcse-chemistry:3.1.87",
     "ccea-gcse-chemistry:3.1.116"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a1cd9ba2751de1ad"
   },
   "u21-191": {
    "topic": "chemistry/bonding-and-hydrolysis-of-the-group-4-chlorides",
    "module": "Properties of Period 3 elements and their oxides",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a0a231a182ee1451",
    "reqs": [
     "eduqas-a-level-chemistry:topic-pi2.11"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "8c6990da3f2db095"
   },
   "u21-192": {
    "topic": "chemistry/neutralisation-as-a-reaction-between-ions",
    "module": "Energetics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "e72ef9ad23d78f69",
    "reqs": [
     "ocr-gcse-chemistry-b-twenty-first-century-science-j258:s.71.i"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "8916b5a219b8173f"
   },
   "u21-193": {
    "topic": "chemistry/reaction-pathway-diagrams",
    "module": "Energy changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c66cb1c345fe7cf5",
    "reqs": [
     "cambridge-igcse-chemistry-9-1-0971:5.1.13",
     "cambridge-igcse-chemistry-0620:5.1.13"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a361644a0128222d"
   },
   "u21-194": {
    "topic": "chemistry/solubility-and-solubility-curves",
    "module": "Quantitative chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f0ccfb691ad41b7e",
    "reqs": [
     "ccea-gcse-chemistry:3.1.184",
@@ -3351,7 +3765,10 @@ export const PUBLISHED = {
     "wjec-gcse-chemistry:1.3.38",
     "ccea-gcse-chemistry:3.1.189"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "9e6cbffff213c496"
   },
   "u21-195": {
    "topic": "chemistry/hard-water-and-how-to-soften-it",
@@ -3366,33 +3783,42 @@ export const PUBLISHED = {
   "u21-196": {
    "topic": "chemistry/amphoteric-behaviour-of-aluminium-and-lead",
    "module": "Group 7(17), the halogens",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "41fb3efd379a356c",
    "reqs": [
     "eduqas-a-level-chemistry:topic-pi2.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "00b132fedd3dfea5"
   },
   "u21-197": {
    "topic": "chemistry/ligand-exchange-in-copper-and-cobalt-complexes",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "993b025345099c1a",
    "reqs": [
     "pearson-a-level-chemistry-9ch0:topic-15b.7",
     "ccea-a-level-chemistry:3.6.18"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "ff81edaa5b0b9c5f"
   },
   "u21-198": {
    "topic": "chemistry/measuring-the-energy-released-by-burning-fuels",
    "module": "Energetics",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "24d4941af2b5d003",
    "reqs": [
     "wjec-gcse-chemistry:2.5.10"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "764ababd79988274"
   },
   "u21-199": {
    "topic": "chemistry/treating-water-with-activated-carbon",
@@ -3409,17 +3835,20 @@ export const PUBLISHED = {
   "u21-200": {
    "topic": "chemistry/decarboxylation-with-soda-lime",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c8a65caf3ca75c9c",
    "reqs": [
     "eduqas-a-level-chemistry:topic-oa2.23"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "7c93f1941d6c8317"
   },
   "u21-201": {
    "topic": "chemistry/halogenoalkanes-from-alcohols",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "fa4a4312e6418a06",
    "reqs": [
     "pearson-a-level-chemistry-9ch0:topic-6e.3",
@@ -3427,23 +3856,29 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-6e.4",
     "pearson-a-level-chemistry-as-8ch0:topic-6e.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "845b5adf0f67a011"
   },
   "u21-202": {
    "topic": "chemistry/oxidising-methanoic-and-ethanedioic-acids-and-acid-strength",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "bd9c6c68e3f21a31",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:33.1.3",
     "cambridge-cambridge-a-level-chemistry-9701:33.1.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "e93cdb3b11282a49"
   },
   "u21-203": {
    "topic": "chemistry/phenol-and-activated-aromatic-rings",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "229040b77e4a9e60",
    "reqs": [
     "pearson-a-level-chemistry-9ch0:topic-18a.6",
@@ -3452,35 +3887,44 @@ export const PUBLISHED = {
     "ocr-a-level-chemistry-a-h032-h432-2:6.1.1.41",
     "cambridge-cambridge-a-level-chemistry-9701:32.2.7"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "6d36c334a4d63aad"
   },
   "u21-204": {
    "topic": "chemistry/making-carboxylic-acids-by-hydrolysis-and-oxidation",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "75019fcfb65dcfc7",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:18.1.3",
     "eduqas-a-level-chemistry:topic-oa2.27",
     "cambridge-cambridge-a-level-chemistry-9701:30.1.6"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a0232df7a7d0df99"
   },
   "u21-205": {
    "topic": "chemistry/making-halogenoalkanes-from-alcohols",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "9a1d85dbf064e72a",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:16.1.9",
     "ocr-a-level-chemistry-a-h032-h432-2:4.2.1.12"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d0a7b058dc4918bf"
   },
   "u21-206": {
    "topic": "chemistry/diazonium-salts-and-azo-dyes",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a1f5de1f8a4a6497",
    "reqs": [
     "ccea-a-level-chemistry:5.7.9",
@@ -3489,124 +3933,160 @@ export const PUBLISHED = {
     "eduqas-a-level-chemistry:topic-oa3.10",
     "ccea-a-level-chemistry:5.7.10"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "83f68d0ec639352e"
   },
   "u21-207": {
    "topic": "chemistry/treating-skin-exposed-to-harmful-ph-and-removing-warts",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "47f2cb0b47e20b0a",
    "reqs": [
     "ccea-a-level-chemistry:5.11.4"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "2e5c86bab3236e64"
   },
   "u21-208": {
    "topic": "chemistry/edta-calcium-ions-and-blood-clotting",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "3112f4c6548ad9b9",
    "reqs": [
     "ccea-a-level-chemistry:5.11.12"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "493a3c35631ee49e"
   },
   "u21-209": {
    "topic": "chemistry/radiation-damage-and-uses-of-radioisotopes",
    "module": "Atomic structure and the periodic table",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "b5294a94b4a9fd7d",
    "reqs": [
     "eduqas-a-level-chemistry:c1.2.8"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "a9caa2678e0ee302"
   },
   "u21-210": {
    "topic": "chemistry/empirical-formulae-from-elemental-analysis",
    "module": "Quantitative chemistry",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f57db7c1dec0854e",
    "reqs": [
     "ocr-a-level-chemistry-a-h032-h432-2:4.2.4.17",
     "ocr-a-level-chemistry-a-h032-h432-2:6.3.2.20"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "2f7786515874d57f"
   },
   "u21-211": {
    "topic": "chemistry/titration-results-and-measurement-uncertainty",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "c1befda5f103a97f",
    "reqs": [
     "eduqas-a-level-chemistry:c2.3.38",
     "wjec-a-level-chemistry:3.5.22"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "faad75f4a8aaaa98"
   },
   "u21-212": {
    "topic": "chemistry/preparing-a-transition-metal-complex",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "ab6720d04fea6090",
    "reqs": [
     "pearson-a-level-chemistry-9ch0:topic-15b.16"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "b5422a0ef0706027"
   },
   "u21-213": {
    "topic": "chemistry/preparing-hydrogen-in-the-laboratory",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "00923709ca375588",
    "reqs": [
     "ccea-gcse-chemistry:3.2.123"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "d5980cc76fad8e1b"
   },
   "u21-214": {
    "topic": "chemistry/making-and-using-hydrogen-oxygen-and-nitrogen",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "6c4b08666fbd3195",
    "reqs": [
     "ccea-gcse-chemistry:3.2.123",
     "ccea-gcse-chemistry:3.2.124",
     "ccea-gcse-chemistry:3.2.121"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "4076aceda570230e"
   },
   "u21-215": {
    "topic": "chemistry/the-inert-pair-effect-and-the-oxides-of-carbon-and-lead",
    "module": "Group 7(17), the halogens",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "f7d8d4e17b0998cb",
    "reqs": [
     "eduqas-a-level-chemistry:topic-pi2.5",
     "eduqas-a-level-chemistry:topic-pi2.10"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "1fda19005c5c8c80"
   },
   "u21-216": {
    "topic": "chemistry/colours-of-salts-and-their-solutions",
    "module": "Chemical analysis",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "da5d8a1ffa30cce7",
    "reqs": [
     "ccea-gcse-chemistry:3.1.85",
     "ccea-gcse-chemistry:3.1.149",
     "ccea-gcse-chemistry:3.1.101"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "2bcc25b71709e02a"
   },
   "u21-217": {
    "topic": "chemistry/strong-acids-and-strong-alkalis",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "1de98ce892fe9f9a",
    "reqs": [
     "ccea-gcse-chemistry:3.1.132"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "f41792716df9496a"
   },
   "u21-218": {
    "topic": "chemistry/halogens-in-water-and-organic-solvents",
@@ -3621,23 +4101,29 @@ export const PUBLISHED = {
   "u21-219": {
    "topic": "chemistry/back-titrations-and-double-titrations",
    "module": "Transition metals",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "a9412f7d36e1f9a3",
    "reqs": [
     "ccea-a-level-chemistry:5.3.5",
     "eduqas-a-level-chemistry:c2.1.15"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "5968f72d97a8827d"
   },
   "u21-220": {
    "topic": "chemistry/phenol-bromination-and-acidity",
    "module": "Amines",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "80a5b62b78cbbd60",
    "reqs": [
     "cambridge-cambridge-a-level-chemistry-9701:32.2.7"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "353bab786016ab34"
   },
   "u21-221": {
    "topic": "chemistry/thermal-stability-of-group-1-and-2-compounds",
@@ -3654,12 +4140,15 @@ export const PUBLISHED = {
   "u21-222": {
    "topic": "chemistry/investigating-the-thermal-stability-of-metal-carbonates",
    "module": "Chemical changes",
-   "tier": "AI-checked",
+   "tier": "Expert-reviewed",
    "hash": "230e4e86c34a7d3a",
    "reqs": [
     "wjec-gcse-chemistry:1.6.11"
    ],
-   "publishedOn": "2026-12-17"
+   "publishedOn": "2026-12-17",
+   "approvedBy": "Seren Aitchison",
+   "approvedOn": "2026-12-17",
+   "approvedHash": "041e6542278f3e9d"
   }
  },
  "blurb": "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",

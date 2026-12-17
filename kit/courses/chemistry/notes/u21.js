@@ -1,6 +1,6 @@
 export default `
 ## Atoms, elements and compounds
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Everything around you is built from atoms. A substance made of only one kind of atom is an element, and there are about a hundred of them, set out in the periodic table. When atoms of different elements join in a chemical reaction they make a compound, a new substance with its own formula and its own properties. Chemists show what happens in a reaction with word equations and balanced symbol equations.
 LV: GCSE · Foundation and Higher
 O: Describe what atoms and elements are, and use the symbols of elements from the periodic table
@@ -518,7 +518,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.1.1.6 "Relative atomic 
 SRC: OpenStax, Chemistry 2e, section 6.4 "Electronic Structure of Atoms (Electron Configurations)" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations
 
 ## The periodic table and how it developed
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The periodic table lists every known element in order of atomic number, and elements that behave alike end up in the same column. The layout is no accident: an atom's electron arrangement fixes its group and its period, so a position in the table lets you predict how an element will react. The table took shape over many decades, as chemists first sorted elements by atomic weight and then found that some of them did not fit. Mendeleev's version left gaps on purpose, and later discoveries confirmed what he predicted for them.
 LV: GCSE · Foundation and Higher
 O: Describe how the elements are arranged in groups and periods in the periodic table, and why it is called periodic
@@ -609,7 +609,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.1.2.1 "The periodic tab
 SRC: OpenStax, Chemistry 2e, section 2.5 "The Periodic Table" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table
 
 ## Metals, non-metals and the noble gases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most elements are metals, and they fill the left of the periodic table and its lower part, while non-metals gather in the upper right. The divide comes down to what atoms do with their electrons: metal atoms give up outer electrons to make positive ions, but non-metal atoms do not. That one difference lies behind the physical properties, such as conduction, and the chemical behaviour, such as the kind of oxide formed. The noble gases of Group 0 stand apart, because their full outer shells make them unreactive, and their boiling points rise steadily down the group.
 LV: GCSE · Foundation and Higher
 O: Define metals and non-metals by what their atoms do with electrons, and say where each kind is found in the periodic table
@@ -717,7 +717,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.1.2.3 "Metals and non-m
 SRC: OpenStax, Chemistry 2e, section 18.1 "Periodicity" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-1-periodicity
 
 ## The alkali metals of Group 1
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Group 1 holds lithium, sodium, potassium, rubidium, caesium and francium, which are known as the alkali metals. Each atom has a single electron in its outer shell, and that lone electron explains most of their behaviour: they are soft, they form ions with a 1+ charge, and they react dramatically with water, oxygen and chlorine. Going down the group the outer electron sits further from the nucleus, so the metals become more reactive. This lets you predict how a metal you have never handled will behave.
 LV: GCSE · Foundation and Higher
 O: Describe the properties of the alkali metals and explain them using their single outer electron
@@ -1132,7 +1132,7 @@ SRC: Eduqas, A level Chemistry specification, section 1.2 "Basic ideas about ato
 SRC: OpenStax, Chemistry 2e, section 21.3 "Radioactive Decay" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay
 
 ## Radioactive decay and half-life
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The nuclei of some isotopes are unstable, and they change into more stable nuclei by giving out radiation. Each type of decay changes the atomic number and mass number in its own way, so you can predict the new nucleus formed. Decay is random for any single nucleus, but a large sample decays at a steady fractional rate, measured by its half-life. Half-lives range from fractions of a second to billions of years.
 LV: A level · Year 1
 O: Describe alpha, beta-minus, positron emission, electron capture and gamma decay, and work out the changes to atomic number and mass number
@@ -1196,7 +1196,7 @@ SRC: Eduqas, A level Chemistry specification, Component 1, section 1.2 "Basic id
 SRC: OpenStax, Chemistry 2e, section 21.3 "Radioactive Decay" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay
 
 ## Mass number and the particles in an atom
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every atom has a tiny nucleus of protons and neutrons with electrons around it. Two numbers describe the nucleus. The atomic number counts the protons and decides which element it is. The mass number counts the protons and neutrons together, because these are the particles that give an atom almost all its mass. With both numbers you can work out exactly what is in any atom.
 LV: GCSE · Foundation and Higher
 O: Recall the meaning of mass number and use it with atomic number to find the numbers of protons, neutrons and electrons in an atom
@@ -1257,7 +1257,7 @@ SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, Topic 1 "Key concepts
 SRC: OpenStax, Chemistry 2e, section 2.3 "Atomic Structure and Symbolism" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism
 
 ## Radiation damage and uses of radioisotopes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Radioactive isotopes give out radiation that can kill cells, which makes them dangerous, yet the same property makes them useful. Doctors use them to see inside the body and to destroy tumours, archaeologists use them to date ancient remains, and industry uses them to check thicknesses and find leaks. This lesson explains how ionising radiation damages living cells and how choosing the right isotope, by its type of radiation and its half-life, makes it safe and useful.
 LV: A level · AS and A level
 O: Explain how ionising radiation damages living cells and how exposure is reduced
@@ -1863,7 +1863,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.4 "The ever-changing Earth" |
 SRC: USGS, This Dynamic Earth, "Historical perspective" | secondary | 2026-12-16 | https://pubs.usgs.gov/gip/dynamic/historical.html
 
 ## States of matter and changes of state
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Matter exists as a solid, a liquid or a gas, and a pure substance changes between them at fixed temperatures called its melting point and its boiling point. The particle model draws each state as spheres arranged and moving in different ways, and it helps explain each change. The energy needed to change state depends on the forces between the particles, which depend on the bonding and structure of the substance. At Higher tier you also use data to predict states and judge how well the simple model works.
 LV: GCSE · Foundation and Higher
 O: Name the three states of matter and the changes between them, and describe what happens at melting and boiling points
@@ -2542,7 +2542,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.2.4.1 "Sizes of particl
 SRC: OpenStax, Chemistry 2e, section 1.4 "Measurements" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-4-measurements
 
 ## Limiting and excess reagents in calculations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In most real reactions the reactants are not mixed in exactly the ratio of the equation. One reagent runs out first and stops the reaction, and some of the other is left over. Working out which is which, and how much product and leftover reagent there will be, is a core skill in A level calculations, and answers must be given to a sensible number of significant figures.
 LV: A level · Year 1
 O: Identify the limiting reagent from the amounts of reactants and calculate the amount of product
@@ -2595,7 +2595,7 @@ SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 2.4
 SRC: OpenStax, Chemistry 2e, section 4.4 "Reaction Yields" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields
 
 ## Saturated solutions and solubility
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a solid such as salt or sugar is stirred into water, it dissolves, but only up to a point. Once the water holds as much of the solid as it can at that temperature, any extra solid just sits at the bottom: the solution is saturated. How much dissolves is the solubility, usually given in grams per 100 g of water. For most solids the solubility rises as the water gets hotter, so a hot saturated solution that cools can no longer hold all its solute, and the extra comes out as crystals.
 LV: GCSE · Foundation and Higher
 O: Use the terms solute, solvent and solution, and describe what a saturated solution is
@@ -2671,7 +2671,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 12.1 "Experimental desi
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
 ## Solubility and solubility curves
-TIER: AI-checked
+TIER: Expert-reviewed
 S: There is a limit to how much of a solid will dissolve in water, and the limit changes with temperature. Chemists measure solubility as the mass of solute that dissolves in 100 g of water at a stated temperature. A solubility curve shows how this changes as the water warms up, and it can be used to predict how much solid crystallises when a hot solution cools.
 LV: GCSE · Foundation and Higher
 O: Define solubility in grams per 100 g of water and calculate it from experimental results
@@ -2752,7 +2752,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.3 | standard | 2026-12-16 | h
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
 ## Conservation of mass and relative formula mass
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Atoms are never destroyed or created in a chemical reaction, only rearranged, so the total mass stays the same. This is why a symbol equation has to balance, and why a big number in front of a formula and a small number inside it do different jobs. Adding up the Aᵣ values of every atom shown in a formula gives the relative formula mass, which lets you check that an equation balances in mass and work out how much of a compound is one element.
 LV: GCSE · Foundation and Higher
 O: Use the law of conservation of mass to explain why equations must be balanced, and read the numbers in front of and inside formulae
@@ -2868,7 +2868,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.3.1.1 "Conservation of 
 SRC: OpenStax, Chemistry 2e, section 3.1 "Formula Mass and the Mole Concept" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept
 
 ## Empirical formulae from elemental analysis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Before a chemist can interpret an NMR or IR spectrum of a new compound, they need to know which elements it contains and in what ratio. Elemental analysis gives this: a small sample is burned completely and the products are weighed, or the percentage by mass of each element is measured. This lesson shows how to turn those data into an empirical formula, and how the relative molecular mass then gives the molecular formula.
 LV: A level · AS and A level
 O: Calculate an empirical formula from the percentage composition by mass of a compound
@@ -3114,7 +3114,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.3.2.1 "Moles (HT only)"
 SRC: OpenStax, Chemistry 2e, section 4.3 "Reaction Stoichiometry" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry
 
 ## Moles in equations, limiting reactants and concentration
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Reactions happen in fixed ratios of particles, and the mole lets you turn masses you can weigh into those ratios. Reading the masses of reactants and products as moles gives you the balancing numbers of an equation, and shows which reactant runs out first and so decides how much product forms. Many reactions take place in solution, where concentration tells you how much solute is packed into each cubic decimetre.
 LV: GCSE · Foundation and Higher
 O: Use masses and relative formula masses to find amounts in moles and work out the balancing numbers of an equation
@@ -3411,7 +3411,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.3.4 "Using concentratio
 SRC: OpenStax, Chemistry 2e, section 3.3 "Molarity" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/3-3-molarity
 
 ## Gas volumes and moles
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Gases are easy to measure by volume but awkward to weigh, so chemists need a way to connect the two. The connection is the mole: when the temperature and pressure are fixed, one mole of any gas fills the same space as one mole of any other gas. At room temperature and pressure that space is 24 dm³, which lets you move between moles, mass and volume for any gas. Combined with a balanced equation, it also lets you predict how much gas a reaction will use up or give off.
 LV: GCSE · Foundation and Higher
 O: Explain why equal numbers of moles of gases fill equal volumes, and recall the molar volume at room temperature and pressure
@@ -3530,7 +3530,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.3.5 "Use of amount of s
 SRC: OpenStax, Chemistry 2e, section 9.3 "Stoichiometry of Gaseous Substances, Mixtures, and Reactions" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions
 
 ## Hazard symbols and working safely in the lab
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many substances in a chemistry lab can burn, poison, corrode or explode if they are handled carelessly. Every container of a dangerous chemical carries a hazard symbol, a small diamond-shaped picture that tells you at a glance what the danger is. Knowing the symbols lets you choose the right precautions, such as wearing goggles and gloves, using a fume cupboard or keeping a liquid well away from flames.
 LV: GCSE · Foundation and Higher
 O: Recognise the standard hazard symbols on containers and state the danger each one warns about
@@ -3594,7 +3594,7 @@ SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, topic 0 "Key concepts
 SRC: Health and Safety Executive, "Hazard symbols and hazard pictograms" | secondary | 2026-12-16 | https://www.hse.gov.uk/chemical-classification/labelling-packaging/hazard-symbols-hazard-pictograms.htm
 
 ## Hydrated and anhydrous salts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many salts form crystals that have water molecules locked inside their structure. This water, called water of crystallisation, is part of the crystal and is shown in its formula. A salt that holds this water is hydrated; heating drives the water off and leaves the anhydrous salt, often with a different colour. The colour change of copper(II) sulfate when water is added back gives a simple chemical test for water.
 LV: GCSE · Foundation and Higher
 O: Define hydrated and anhydrous substances and water of crystallisation, and read the formula of a hydrated salt
@@ -3653,7 +3653,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 7.3 "Preparation of sal
 SRC: Cambridge, O Level Chemistry (5070) syllabus, section 7.3 "Preparation of salts" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
 
 ## Hydrated salts and water of crystallisation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many salts crystallise with water molecules locked into their crystals. These salts are hydrated, and the water they hold is called water of crystallisation. Heating drives the water off and leaves the anhydrous salt, often with a change of colour. By weighing a sample before and after heating it to constant mass, you can find how much water the crystals held and work out the formula of the hydrated salt.
 LV: GCSE · Foundation and Higher
 O: Explain what hydrated and anhydrous salts are, and what is meant by water of crystallisation
@@ -3736,7 +3736,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 7.3 "Preparation of sal
 SRC: CCEA, GCSE Chemistry specification, Unit 1 "Structures, Trends, Chemical Reactions, Quantitative Chemistry and Analysis", prescribed practical C1 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
 
 ## Solubility rules for common salts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some salts dissolve in water and others do not, and a short set of rules tells you which. Sodium, potassium and ammonium salts and all nitrates dissolve; most chlorides and sulfates dissolve; most carbonates and hydroxides do not. With these rules you can predict whether a solid precipitate forms when two solutions are mixed. You can also measure exactly how much of a solid dissolves in water by experiment.
 LV: GCSE · Foundation and Higher
 O: Recall the solubility rules for common salts, carbonates and hydroxides
@@ -3821,7 +3821,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 7.3 "Preparation of sal
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Solubility product and the common ion effect
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Even an "insoluble" salt dissolves a tiny amount, and in a saturated solution the solid is in equilibrium with its ions. The solubility product, Ksp, is the equilibrium constant for that balance, and it lets you calculate how much of the salt dissolves. If the solution already contains one of the salt's ions, the common ion, the salt dissolves even less, and Ksp lets you work out exactly how much.
 LV: A level · Year 2
 O: Write the expression and units for the solubility product, Ksp, of a sparingly soluble salt, and use it to calculate solubility in water
@@ -3884,7 +3884,7 @@ SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 25
 SRC: OpenStax, Chemistry 2e, section 15.1 "Precipitation and Dissolution" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution
 
 ## Preparing an insoluble salt by precipitation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An insoluble salt cannot be made by adding a solid to an acid and crystallising, so it is made instead by mixing two solutions. One solution supplies the metal ion and the other supplies the negative ion, and the salt forms as a solid precipitate. The precipitate is filtered off, washed with distilled water to remove the dissolved salts around it, and dried to give a pure, dry sample.
 LV: GCSE · Foundation and Higher
 O: Choose two soluble reactants that will make a named insoluble salt, and write equations for its formation
@@ -3945,7 +3945,7 @@ SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, Topic 3 "Chemical cha
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Extracting iron in the blast furnace
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Iron is less reactive than carbon, so it can be removed from its ore by heating the ore with carbon. This happens in a huge tower called the blast furnace. Coke burns in hot air to heat the furnace and make carbon dioxide, which more coke turns into carbon monoxide; the carbon monoxide then takes the oxygen from iron(III) oxide, leaving molten iron. Limestone is added too: it breaks down in the heat, and the calcium oxide it forms reacts with the sandy impurities to make a liquid slag that is run off separately.
 LV: GCSE · Foundation and Higher
 O: Describe the raw materials put into the blast furnace and say why each one is needed
@@ -4035,7 +4035,7 @@ SRC: Cambridge, O Level Chemistry (5070) syllabus, section 9.6 "Extraction of me
 SRC: WJEC, GCSE Chemistry specification, section 2.3 "Metals and their extraction" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
 
 ## Estimating the size of an oil molecule
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Molecules are far too small to see, yet their size can be estimated with a tray of water and a single drop of oil. Oil does not mix with water: a tiny drop spreads out across the surface into a thin patch, and if it spreads as far as it can, the patch is just one molecule thick. Measuring the volume of the drop and the area of the patch gives the thickness of the layer, which is roughly the size of one molecule, about a few nanometres.
 LV: GCSE · Foundation and Higher
 O: Explain why an oil drop spreads on water into a layer about one molecule thick
@@ -4101,7 +4101,7 @@ SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, Topic 1 "Key concepts
 SRC: OpenStax, Chemistry 2e, section 1.4 "Measurements" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-4-measurements
 
 ## Limestone, quicklime and slaked lime
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Limestone is a rock made mostly of calcium carbonate, and it is one of the most useful raw materials there is. Heating it strongly makes quicklime, and adding water to quicklime makes slaked lime. These reactions link up into a loop, the limestone cycle, which ends with calcium carbonate again. Limestone and its products are also the starting point for cement and concrete, the materials most buildings stand on.
 LV: GCSE · Foundation and Higher
 O: Give the chemical names of limestone, quicklime and slaked lime, and describe how quicklime is made by heating limestone
@@ -4195,7 +4195,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.6 "Limestone" | standard | 20
 SRC: OpenStax, Chemistry 2e, section 18.2 "Occurrence and Preparation of the Representative Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals
 
 ## Hard and soft water
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some tap water lathers easily with soap and leaves no crust in a kettle, while other tap water makes a grey scum and coats heating elements with white scale. The difference is hardness, caused by calcium and magnesium ions that dissolve as rain water trickles through rocks. Hard water has some health benefits but also costs money, and how hard a sample is can be measured by adding soap solution until a lasting lather forms.
 LV: GCSE · Foundation and Higher
 O: Explain what makes water hard and use soap to tell hard water from soft water
@@ -4271,7 +4271,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.3 "Water" | standard | 2026-1
 SRC: OpenStax, Chemistry 2e, section 15.1 "Precipitation and Dissolution" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution
 
 ## Ethanol in alcoholic drinks
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The alcohol in beer, wine and spirits is ethanol, made when yeast ferments sugar. In small amounts it relaxes people, but it slows the brain and damages the liver, and heavy drinking affects families, the police, hospitals and workplaces. The drinks industry brings jobs and taxes, so alcohol has both costs and benefits for society.
 LV: GCSE · Foundation and Higher
 O: Describe ethanol as the alcohol in drinks and explain its effects on the body
@@ -4336,7 +4336,7 @@ SRC: WJEC, GCSE Chemistry specification, section 2.5 "Crude oil, fuels and carbo
 SRC: NHS, "Alcohol units" | secondary | 2026-12-16 | https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/
 
 ## Concentrated sulfuric acid as a dehydrating agent
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Concentrated sulfuric acid has a very strong attraction for water. It can even pull hydrogen and oxygen atoms out of compounds that contain no water molecules, removing them in the ratio found in water. Poured onto sugar it leaves a black column of carbon, and added to blue copper sulfate crystals it turns them white. These reactions show why the acid is so dangerous to skin.
 LV: GCSE · WJEC GCSE Chemistry
 O: Describe the reactions of concentrated sulfuric acid with sugar and with hydrated copper(II) sulfate, and explain why it is called a dehydrating agent
@@ -4389,7 +4389,7 @@ SRC: WJEC, GCSE Chemistry specification, section 2.6 statement 14 | standard | 2
 SRC: OpenStax, Chemistry 2e, section 18.10 "Occurrence, Preparation, and Properties of Sulfur" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-sulfur
 
 ## Water: solubility curves, hardness and fluoridation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Water dissolves more of most solids when it is hot, and a solubility curve shows exactly how much. Tap water itself carries dissolved substances: calcium and magnesium ions make it hard, and in some areas fluoride is added on purpose to protect teeth. This lesson covers how to measure solubility, why some hardness disappears on boiling and some does not, and the arguments on both sides of water fluoridation.
 LV: GCSE · WJEC GCSE Chemistry
 O: Describe simple methods to determine solubility and use the results to produce and read solubility curves
@@ -4469,7 +4469,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.3 statements 34, 37 and 40 | 
 SRC: NHS, "Fluoride" | secondary | 2026-12-16 | https://www.nhs.uk/conditions/fluoride/
 
 ## Uses of limestone in industry and farming
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Limestone is a rock made mostly of calcium carbonate, CaCO₃, and it is quarried in huge amounts. It is crushed to build roads, heated with clay to make cement, added to blast furnaces and steel furnaces to remove impurities, and spread on fields to correct acidic soil. Heating it makes quicklime, which reacts with water to form slaked lime.
 LV: GCSE · Foundation and Higher
 O: Describe what limestone is and how heating it makes quicklime and slaked lime
@@ -4551,7 +4551,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.6 | standard | 2026-12-16 | h
 SRC: OpenStax, Chemistry 2e, section 18.6 "Occurrence, Preparation, and Properties of Carbonates" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-6-occurrence-preparation-and-properties-of-carbonates
 
 ## Electrolysis calculations and the Avogadro constant
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The charge passed during electrolysis tells you how many moles of electrons moved, and the half-equation turns that into the mass or volume of substance liberated at an electrode. Turned the other way, weighing the copper deposited by a measured charge lets you find the Avogadro constant, because the Faraday constant is the charge on one mole of electrons.
 LV: A level · A level only
 O: Use Q = It and the Faraday constant to find the amount of electrons transferred in electrolysis
@@ -4614,7 +4614,7 @@ SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 24.1
 SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
 
 ## Charge and amounts in electrolysis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In electrolysis an electric current drives a reaction that would not happen by itself, and every particle that changes at an electrode does so by gaining or losing electrons. Measuring the current and the time tells you how much charge has flowed through the cell. Because a mole of electrons always carries the same charge, that total turns straight into moles of electrons, and the half-equation at each electrode then gives the mass of metal plated or the volume of gas released. Electroplating firms and metal refiners use exactly this arithmetic to control how much metal they deposit.
 LV: A level · AS and A level
 O: Calculate the quantity of charge that flows in electrolysis from the current and the time, using Q = It
@@ -4684,7 +4684,7 @@ SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 24
 SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
 
 ## Heating solids: sublimation and heating to constant mass
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Heating a solid can change it in different ways. Some solids, like iodine, skip the liquid state and turn straight into a gas, then turn back into a solid when the gas touches something cold. Other solids lose water or break down into new substances when they are heated, and to be sure that change has finished you keep heating and weighing until the mass stops changing. Both ideas come up in practical work, from purifying a solid to working out how much water is locked inside a crystal.
 LV: GCSE · Foundation and Higher
 O: Describe what you see when solid iodine is heated and explain what sublimation means
@@ -4826,7 +4826,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.3 "Water" | standard | 2026-1
 SRC: OpenStax, Chemistry 2e, section 15.1 "Precipitation and Dissolution" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution
 
 ## Treating skin exposed to harmful pH and removing warts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Acids and alkalis are everywhere, from drain cleaner to car batteries, and a splash on the skin needs the right first aid at once. Some corrosive chemicals are also used on purpose, under control, to destroy unwanted tissue such as a wart. This lesson uses ideas about pH, dilution and the reactions of acids and alkalis to explain both: how to deal with skin that meets a damaging pH, and how a corrosive wart treatment can be used safely.
 LV: A level · AS and A level
 O: Explain how to treat skin exposed to a very low or very high pH, and why plenty of water is used rather than a neutraliser
@@ -4898,7 +4898,7 @@ SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | h
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
 
 ## Titration results and measurement uncertainty
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A titration gives a list of burette readings, and not all of them deserve to be averaged. Choosing which titres to trust, and leaving out the rough run and any result that disagrees with the rest, gives a mean that reflects the true reacting volume. Every reading also carries an uncertainty set by the apparatus, and when several measurements feed one calculated answer their uncertainties add up. Working out which measurement contributes most tells you how to improve the experiment.
 LV: A level · AS and A level
 O: Pick out concordant titres, reject the rough titre and any outlier, and calculate a mean titre
@@ -4978,7 +4978,7 @@ SRC: Eduqas, AS and A level Chemistry specification, "Practical skills and techn
 SRC: WJEC, AS and A level Chemistry specification, "Practical skills" and the specified practical work on titrations | standard | 2026-12-16 | https://www.wjec.co.uk/media/akbbkvwh/wjec-gce-chemistry-spec-from-2015.pdf
 
 ## Preparing a transition metal complex
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many coloured transition metal compounds are complex salts, and they can be made in the laboratory by swapping the ligands around a metal ion and then making the new complex crystallise out. Making deep blue crystals of tetraamminecopper(II) sulfate uses ligand substitution, careful isolation of the solid and a percentage yield calculation. The same practical skills, together with a colorimeter, can follow how fast a reaction goes, showing the odd rate pattern of a reaction catalysed by one of its own products.
 LV: A level · AS and A level
 O: Describe how to prepare crystals of a transition metal complex by ligand substitution
@@ -5051,7 +5051,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 15B "Transit
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Strong acids and strong alkalis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Acids release hydrogen ions in water and alkalis release hydroxide ions, but they do not all do so to the same extent. A strong acid or alkali breaks up completely into ions, while a weak one ionises only partly. Hydrochloric, sulfuric and nitric acids are the common strong acids, and sodium and potassium hydroxide the common strong alkalis. Strong is not the same as concentrated: strength is about the fraction ionised, not the amount dissolved.
 LV: GCSE · Higher and Foundation
 O: Explain that a strong acid or a strong alkali ionises completely when it dissolves, and name common examples
@@ -5102,7 +5102,7 @@ SRC: CCEA, GCSE Chemistry specification, unit 1, statement 3.1.132 | standard | 
 SRC: OpenStax, Chemistry 2e, section 14.3 "Relative Strengths of Acids and Bases" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases
 
 ## Investigating the thermal stability of metal carbonates
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many metal carbonates break down when heated, giving the metal oxide and carbon dioxide, but some need far more heat than others. Heating samples of copper(II) carbonate, calcium carbonate and sodium carbonate side by side shows the difference clearly. The more reactive the metal, the more stable its carbonate, so the results also match the reactivity series.
 LV: GCSE · Higher and Foundation
 O: Describe the thermal decomposition of metal carbonates and the test for carbon dioxide
@@ -5155,7 +5155,7 @@ SRC: WJEC, GCSE Chemistry specification, unit 1, section 1.6, specified practica
 SRC: OpenStax, Chemistry 2e, section 18.6 "Occurrence, Preparation, and Properties of Carbonates" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-6-occurrence-preparation-and-properties-of-carbonates
 
 ## The reactivity series of metals
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Metals differ enormously in how eagerly they react: potassium bursts into flame on water, while gold can sit in the ground unchanged. Most metals combine with oxygen to form oxides, and gaining oxygen is called oxidation, while losing it is called reduction. Watching how metals behave in water and dilute acid lets us rank them in a reactivity series, an order that reflects how easily their atoms form positive ions. The series then predicts which metals can push others out of their compounds.
 LV: GCSE · Foundation and Higher
 O: Describe how metals react with oxygen to form oxides, and explain oxidation and reduction as gaining and losing oxygen
@@ -5550,7 +5550,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.2.1 "Reactions of aci
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Making soluble salts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A soluble salt can be made from an acid by reacting the acid with an insoluble solid, such as a metal, a metal oxide, a hydroxide or a carbonate. The solid is used in excess so that every bit of acid reacts, and filtering then removes the leftover solid and leaves a solution of the salt. Heating drives off some of the water and cooling lets crystals form. This lesson also covers the required practical, which makes pure, dry crystals of copper(II) sulfate.
 LV: GCSE · Foundation and Higher
 O: Explain how a soluble salt is made from an acid and an insoluble solid, and why the solid is added in excess
@@ -5659,7 +5659,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.2.3 "Soluble salts" |
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
 ## Acids, alkalis and the pH scale
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Acids and alkalis behave as they do because of the ions they release in water. Acids give hydrogen ions, and alkalis give hydroxide ions. The pH scale tells you how acidic or alkaline a solution is, and you can measure it with universal indicator or a pH probe. When an acid and an alkali react, hydrogen ions combine with hydroxide ions to make water, which is neutralisation.
 LV: GCSE · Foundation and Higher
 O: Explain that acids release hydrogen ions and alkalis contain hydroxide ions when dissolved in water
@@ -5780,7 +5780,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.2.4 "The pH scale and
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
 
 ## Titrations and acid strength
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A titration is a careful way to measure exactly how much acid solution is needed to neutralise a known volume of alkali solution, with an indicator showing the moment the two have just cancelled out. When one of the solutions has a known concentration, the results let you work out the concentration of the other. Acids also differ in strength: a strong acid ionises fully in water while a weak acid ionises only a little, and that is a separate idea from how concentrated the solution is. At Higher tier you link strength to pH, where each step of one pH unit means a tenfold change in hydrogen ion concentration.
 LV: GCSE · Foundation and Higher
 O: Describe how to carry out a titration with a strong acid and a strong alkali so that the reacting volumes are measured accurately
@@ -5928,7 +5928,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.4.2.5 "Titrations" and
 SRC: OpenStax, Chemistry 2e, section 4.5 "Quantitative Chemical Analysis" and section 14.3 "Relative Strengths of Acids and Bases" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis
 
 ## The process of electrolysis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Ionic compounds are made of charged particles, but in a solid crystal those ions are locked in place, so the solid cannot carry a current. Melt the compound, or dissolve it in water, and the ions are freed and can carry charge through the liquid, which is then called an electrolyte. When a direct current passes through an electrolyte, positive ions travel to the negative electrode and negative ions to the positive one, where they are turned into elements: this is electrolysis. In molten binary compounds the metal forms at the cathode and the non-metal at the anode, and at Higher tier you show each electrode reaction with a half equation.
 LV: GCSE · Foundation and Higher
 O: Explain why ionic compounds conduct electricity when molten or dissolved but not when solid, and say what an electrolyte is
@@ -6056,7 +6056,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.4.3.1 "The process of 
 SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
 
 ## Extracting metals and electrolysis of solutions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some metals are too reactive to be removed from their ores by heating with carbon, so they are extracted by electrolysing the molten compound, which uses a lot of energy. Aluminium is the main example: aluminium oxide is dissolved in molten cryolite and electrolysed between carbon electrodes. Electrolysing a water solution is different, because water also supplies ions, H⁺ and OH⁻, and the choice of which ion is discharged depends on reactivity. This lets you predict the products when the solution holds a single ionic compound.
 LV: GCSE · Foundation and Higher
 O: Explain why electrolysis is used to extract some metals and why it needs so much energy
@@ -6294,7 +6294,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.3.5 "Representation o
 SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
 
 ## Reaction pathway diagrams
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A reaction pathway diagram is a picture of the energy changes in a reaction. It shows whether the products have more or less energy than the reactants, which tells you whether the reaction is exothermic or endothermic. It also shows the energy hump the particles must get over before they can react, called the activation energy.
 LV: GCSE · Foundation and Higher
 O: Interpret reaction pathway diagrams to decide whether a reaction is exothermic or endothermic
@@ -6649,7 +6649,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.5.2.1 "Cells and batter
 SRC: OpenStax, Chemistry 2e, section 17.2 "Galvanic Cells" and section 17.5 "Batteries and Fuel Cells" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells
 
 ## Fuel cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some devices make electricity not from a sealed store of chemicals but from a fuel that is fed in from outside. A hydrogen fuel cell takes in hydrogen and oxygen from the air, and gives out an electric current with water as its only product. Because the fuel is topped up rather than recharged, fuel cells are a possible rival to rechargeable batteries in vehicles. At Higher tier you also write the half equations for what happens at each electrode and weigh up the two technologies.
 LV: GCSE · Foundation and Higher
 O: Describe how a fuel cell is supplied and how it produces a potential difference from a fuel
@@ -6762,7 +6762,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.5.2.2 "Fuel cells" | st
 SRC: OpenStax, Chemistry 2e, section 17.5 "Batteries and Fuel Cells" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells
 
 ## Smart materials
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most materials keep the same colour and shape whatever happens around them. Smart materials are different: one of their properties changes in a big way when something in their surroundings changes, such as the temperature, the light or the amount of water, and the change reverses when the conditions go back. Chemists design these materials for jobs such as warning labels, sunglasses, spectacle frames and medical stents.
 LV: GCSE · Foundation and Higher
 O: Describe smart pigments that change colour with temperature or light, and give their uses
@@ -6822,7 +6822,7 @@ SRC: WJEC, GCSE Chemistry specification, section 2.1 "Smart materials" | standar
 SRC: Wikipedia, "Shape-memory alloy" | secondary | 2026-12-16 | https://en.wikipedia.org/wiki/Shape-memory_alloy
 
 ## Rates of reaction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chemists need to know how fast a reaction goes, because that decides how long a product takes to make and how safely a reaction can be run. The rate is found by measuring how much reactant is used, or how much product forms, in a given time. Concentration, gas pressure, surface area, temperature and catalysts all change the rate, and each can be investigated in the lab. At Higher tier you also use moles and the gradient of a tangent to find rates.
 LV: GCSE · Foundation and Higher
 O: Work out how fast a reaction goes from the amount of reactant used or product made, and give the units
@@ -6951,7 +6951,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.6.1 "Rate of reaction",
 SRC: OpenStax, Chemistry 2e, section 12.1 "Chemical Reaction Rates" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates
 
 ## Collision theory and catalysts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some reactions are over in a flash and others take years, and chemists want to control that speed. Collision theory pictures reactant particles moving about and crashing into one another, and says that a reaction happens only when a crash is hard enough. Anything that makes hard crashes more common, such as a higher concentration, a bigger surface or a higher temperature, makes the reaction faster. A catalyst speeds a reaction up in a different way, by making it easier for a crash to succeed.
 LV: GCSE · Foundation and Higher
 O: Explain, using collision theory, why particles must collide with enough energy to react, and what activation energy means
@@ -7269,7 +7269,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.6.2.5 "The effect of c
 SRC: OpenStax, Chemistry 2e, section 13.3 "Shifting Equilibria: Le Châtelier's Principle" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle
 
 ## Crude oil, hydrocarbons and alkanes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Petrol, diesel, the gas in a camping stove and the tar on a road all begin with crude oil, a dark liquid that is pumped out of rocks deep underground. Crude oil is a mixture, and the bulk of it is hydrocarbons, compounds built from nothing but carbon and hydrogen. The largest family of hydrocarbons in it is the alkanes, whose molecules all follow one simple formula. In this lesson you find out where crude oil comes from, what alkanes are and how to spot one from its formula.
 LV: GCSE · Foundation and Higher
 O: Explain how crude oil formed, why it is a finite resource and why it counts as a mixture of hydrocarbons
@@ -7371,7 +7371,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.1 "Crude oil, hydro
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Fractional distillation and petrochemicals
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Crude oil is of little use as it comes out of the ground, because it is a thick mixture of many different hydrocarbons. Oil refineries separate it into groups of molecules called fractions, using fractional distillation. Some fractions are burned as fuels for cars, planes, ships and homes, while others are the raw materials for the petrochemical industry. That industry makes plastics, detergents and many other materials, and the number of products is huge because of the way carbon atoms bond.
 LV: GCSE · Foundation and Higher
 O: Explain how fractional distillation separates crude oil into fractions, in terms of evaporation and condensation
@@ -7495,7 +7495,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.2 "Fractional disti
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Properties and combustion of hydrocarbons
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A spark ignites the gas from a camping stove at once, yet thick tar will hardly catch fire at all. The reason is molecule size, because the boiling point, viscosity and flammability of hydrocarbons all change steadily as their molecules get bigger. These properties decide which hydrocarbons make good fuels. When a hydrocarbon burns completely in plenty of oxygen it releases energy and makes carbon dioxide and water, and you must be able to write a balanced equation for it.
 LV: GCSE · Foundation and Higher
 O: Recall and explain how boiling point, viscosity and flammability change as hydrocarbon molecules get larger, and how this affects their use as fuels
@@ -7705,7 +7705,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.4 "Cracking and alk
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Structure and reactions of alkenes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alkenes contain a carbon–carbon double bond, and that bond makes them far more reactive than the alkanes. They share one general formula, and the smallest is ethene. Since the double bond is where reactions happen, every alkene burns and adds atoms in much the same way. You will learn what hydrogen, steam and the halogens do to alkenes, and draw the products.
 LV: GCSE · Foundation and Higher
 O: Describe the structure and general formula of alkenes, name the first four members and write them as formulae
@@ -7813,7 +7813,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.7.2.1 "Structure and f
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Alcohols
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alcohols are organic compounds whose molecules contain an –OH group on a carbon chain, and that group decides how they react. Four family members to know are methanol, ethanol, propanol and butanol, the shortest chains. Alcohols fizz with sodium, burn cleanly, dissolve in water and can be oxidised, and they are used as solvents, fuels and drinks. Ethanol for drinks is made by fermenting sugar with yeast, which gives a dilute aqueous solution.
 LV: GCSE · Foundation and Higher
 O: Describe the –OH functional group, name the first four alcohols and recognise alcohols from names and formulae
@@ -7951,7 +7951,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.2.3 "Alcohols" | stan
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
 ## Carboxylic acids
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The sharp taste of vinegar and the sting of an ant bite both come from carboxylic acids, a family of organic compounds built around one particular group of atoms. That group, written –COOH, controls how the whole molecule behaves, which is why it is called the functional group. The family is a series in which each member has one more carbon than the last, and the first four are called methanoic, ethanoic, propanoic and butanoic acid. Carboxylic acids are weak acids, and they join with alcohols to make fruity-smelling esters.
 LV: GCSE · Foundation and Higher
 O: Recognise a carboxylic acid from its name or formula by spotting the –COOH functional group
@@ -8064,7 +8064,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.2.4 "Carboxylic acids
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Addition and condensation polymers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Plastics such as the poly(ethene) in carrier bags and the poly(propene) in ropes and crates are polymers, giant molecules built by joining thousands of small ones. Alkenes can make polymers because the C=C double bond of each molecule can open up and link to the next one, with nothing lost, and this is called addition polymerisation. Other polymers form from monomers that have a reactive group at each end, which join while giving off a small molecule such as water. That is condensation polymerisation, and it makes polyesters such as the fibres in many clothes.
 LV: GCSE · Foundation and Higher
 O: Explain how alkene monomers join into long chains when their double bonds open, giving plastics like the ones in bags and ropes
@@ -8270,7 +8270,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.7.3.3 "Amino acids" an
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Testing for sulfite ions and sulfur dioxide
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Sulfur dioxide is a toxic gas and sulfite ions are used to preserve food and drinks. Both are reducing agents, so both can be detected with acidified potassium manganate(VII), which is purple and loses its colour when it is reduced.
 LV: GCSE · Cambridge IGCSE and O Level
 O: Describe how acidified aqueous potassium manganate(VII) is used to test for sulfite ions in solution
@@ -8319,7 +8319,7 @@ SRC: Cambridge IGCSE Chemistry (0620) syllabus, section 12.5 "Identification of 
 SRC: Cambridge O Level Chemistry (5070) syllabus, section 12.5 "Identification of ions and gases" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
 
 ## Oxidising alkenes to diols
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The carbon–carbon double bond in an alkene can be attacked by oxidising agents. Under mild conditions, with cold, dilute, acidified potassium manganate(VII), an OH group is added to each carbon of the double bond, producing a diol. The purple colour disappears, which also makes this a test for unsaturation.
 LV: A level · Year 1
 O: Describe how mild oxidation of an alkene with manganate(VII) gives a diol, and write equations for it
@@ -8365,7 +8365,7 @@ SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 14.
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Testing for nitrate ions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Nitrate ions give no precipitate with any common reagent, so they cannot be identified the way halides or sulfates are. Instead the nitrate is reduced all the way to ammonia, using aluminium foil in warm sodium hydroxide, and the ammonia is detected with damp red litmus paper. Because ammonium ions also release ammonia with warm alkali, the test must be done in the right order.
 LV: GCSE · Cambridge IGCSE Chemistry
 O: Describe the test for nitrate ions using aluminium foil and aqueous sodium hydroxide, and the test for the ammonia produced
@@ -8423,7 +8423,7 @@ SRC: Cambridge, O Level Chemistry 5070 syllabus, section 12.5 "Identification of
 SRC: OpenStax, Chemistry 2e, section 18.7 "Occurrence, Preparation, and Properties of Nitrogen" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-7-occurrence-preparation-and-properties-of-nitrogen
 
 ## Preparing hydrogen in the laboratory
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Hydrogen is the lightest substance there is, and it is easy to make in a school laboratory by dropping a reactive metal into dilute acid. Because it hardly dissolves in water and is much less dense than air, it can be collected without escaping. This lesson covers how hydrogen is made and collected, how to test for it, what it is like, and what its properties make it useful for, from weather balloons to rocket fuel.
 LV: GCSE · Foundation and Higher
 O: Describe how hydrogen is made from zinc and dilute hydrochloric acid and how it is collected and tested
@@ -8482,7 +8482,7 @@ SRC: CCEA, GCSE Chemistry specification, section 3.2 on hydrogen | standard | 20
 SRC: OpenStax, Chemistry 2e, section 18.5 "Occurrence, Preparation, and Compounds of Hydrogen" | secondary | 2026-12-17 | https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen
 
 ## Making and using hydrogen, oxygen and nitrogen
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Hydrogen and oxygen can both be made on a small scale in the school laboratory, and nitrogen is taken from the air in huge amounts. Each gas has a set of physical properties, and those properties decide how it is collected and what it is used for. Hydrogen is the lightest gas of all, oxygen supports burning and breathing, and nitrogen is so unreactive that it protects food and, as a liquid, keeps things very cold.
 LV: GCSE · Higher and Foundation
 O: Describe how hydrogen is made from zinc and dilute hydrochloric acid and collected, and recall its physical properties and uses
@@ -8549,7 +8549,7 @@ SRC: CCEA, GCSE Chemistry specification, unit 2, statements 3.2.121 to 3.2.124 o
 SRC: OpenStax, Chemistry 2e, section 18.5 "Occurrence, Preparation, and Compounds of Hydrogen" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen
 
 ## Colours of salts and their solutions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The colour of a solid or a solution is a useful first clue to what it contains. Compounds of the Group 1 and Group 2 metals, aluminium and zinc are nearly always white, and the ones that dissolve give colourless solutions. Compounds of the transition metals, such as copper and iron, are usually coloured. Copper compounds alone show blue, green, white and black, depending on what the copper is combined with.
 LV: GCSE · Higher and Foundation
 O: Recall that compounds of Group 1, Group 2, aluminium and zinc are usually white and give colourless solutions when they dissolve
@@ -8775,7 +8775,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.8.1.3 "Chromatography" 
 SRC: OpenStax, Chemistry 2e, section 1.2 "Phases and Classification of Matter" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter
 
 ## Tests for common gases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Four common gases can each be recognised with a quick, simple test. Hydrogen and oxygen are identified with a wooden splint, hydrogen by a squeaky pop and oxygen by a splint that bursts back into flame. Carbon dioxide turns clear limewater cloudy, and chlorine bleaches damp litmus paper. Knowing the result of each test lets you work out which gas is in an unlabelled tube.
 LV: GCSE · Foundation and Higher
 O: Describe and carry out the splint tests for hydrogen and oxygen, and give the positive result of each
@@ -8903,7 +8903,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.8.2 "Identification of 
 SRC: OpenStax, Chemistry 2e, section 18.9 "Occurrence, Preparation, and Compounds of Oxygen" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-compounds-of-oxygen
 
 ## Flame tests and metal hydroxides
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many metal compounds look alike, as white solids or colourless solutions, so chemists use simple tests to find out which metal ion is present. In a flame test the sample is heated in a flame and the metal gives the flame a colour. Adding sodium hydroxide solution to a metal ion in solution makes an insoluble hydroxide, and its colour, and whether it dissolves in extra alkali, is another clue. Putting the results together lets you name an unknown ion, so you can identify the species present, and write the equation for the precipitate.
 LV: GCSE · Foundation and Higher
 O: Use flame tests to identify lithium, sodium, potassium, calcium and copper ions, and explain how a mixture can hide a colour
@@ -9059,7 +9059,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.8.3.1 "Flame tests" an
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Tests for carbonates, halides and sulfates
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A metal ion is only half of an ionic compound, so chemists test for the negative ion as well. A carbonate gives off carbon dioxide when acid is added, a halide gives a coloured precipitate with silver nitrate, and a sulfate gives a white precipitate with barium chloride. Putting these together with the tests for metal ions lets you name an unknown compound. Modern laboratories also use instrumental methods, which can be quicker and more sensitive than tests in a test tube.
 LV: GCSE · Foundation and Higher
 O: Describe and carry out the tests for carbonate, halide and sulfate ions, and give the result of each
@@ -9253,7 +9253,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.8.3.7 "Flame emission s
 SRC: OpenStax, Chemistry 2e, section 6.2 "The Bohr Model" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model
 
 ## Today's atmosphere and the early Earth
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The air around us is a mixture of gases, mostly nitrogen and oxygen, with small amounts of others such as argon, carbon dioxide and water vapour. Its make-up has hardly changed for about 200 million years, but the Earth's very first atmosphere was quite different. Nobody was there to measure it, so scientists build theories from the scraps of evidence that survive. The leading theory says volcanoes supplied the early gases and the oceans then began to remove carbon dioxide.
 LV: GCSE · Foundation and Higher
 O: Describe the main gases in air today and how much of each there is
@@ -9359,7 +9359,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.9.1.1 "Atmosphere gas 
 SRC: OpenStax, Chemistry 2e, section 9.1 "Gas Pressure" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/9-1-gas-pressure
 
 ## How oxygen increased and carbon dioxide decreased
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Photosynthesis in algae and then plants slowly changed the atmosphere. It made the oxygen we breathe and removed carbon dioxide, which allowed animals to evolve. Carbon dioxide was also locked away when sedimentary rocks such as limestone and fossil fuels such as coal, crude oil and natural gas formed. The carbon in those deposits came from living things that died long ago.
 LV: GCSE · Foundation and Higher
 O: Describe how algae and plants produced the oxygen in the atmosphere, and write the photosynthesis equation
@@ -9741,7 +9741,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.9.3.1 "Atmospheric pol
 SRC: OpenStax, Chemistry 2e, section 4.1 "Writing and Balancing Chemical Equations" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations
 
 ## Electroplating
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Electroplating uses electrolysis to coat an object with a thin layer of another metal. It is done to make objects look better and to protect them from corrosion, using only a little of an expensive or unreactive metal. The object is made the cathode, the plating metal is the anode, and the electrolyte contains ions of the plating metal, which are discharged as a metal layer on the object.
 LV: GCSE · Foundation and Higher
 O: Explain why metal objects are electroplated, with examples
@@ -9801,7 +9801,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 4.1 "Electrolysis" | st
 SRC: OpenStax, Chemistry 2e, section 17.7 "Electrolysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
 
 ## Phytomining and bioleaching
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The richest copper ores have largely been dug up, and what is left is low-grade ore with only a little metal in it. Smelting such ore in the usual way would mean moving and heating huge amounts of rock. Phytomining uses plants to collect the metal compounds from the ground: the plants are harvested and burned, and acid dissolves the metal compounds out of the ash to give a solution called a leachate. Bioleaching uses bacteria to make a leachate straight from the ore. The metal is then taken out of the leachate by displacement or electrolysis.
 LV: GCSE · Foundation and Higher
 O: Explain why new methods are needed to extract metals such as copper from low-grade ores
@@ -9871,7 +9871,7 @@ SRC: CCEA, GCSE Chemistry specification, section 3.2 | standard | 2026-12-16 | h
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.10.1.4 "Alternative methods of extracting metals" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 
 ## Metal compounds in water: essential and toxic
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Water that has flowed through soil and rock is never pure: it carries dissolved compounds, including compounds of metals. Some of these supply minerals that living things need, such as calcium for bones and iron for blood. Others, such as compounds of lead and mercury, are toxic even in small amounts and can build up in the body. This is why drinking water is tested and the levels of harmful metal compounds are kept very low.
 LV: GCSE · Foundation and Higher
 O: Describe how water from natural sources comes to contain dissolved metal compounds
@@ -9962,7 +9962,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 10.1 "Water" | standard
 SRC: Cambridge, O Level Chemistry (5070) syllabus, section 10.1 "Water" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
 
 ## Dissolved oxygen and aquatic life
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Fish, insects and other animals that live in rivers and lakes breathe oxygen that is dissolved in the water. Only a small amount of oxygen can dissolve, and even less in warm water, so anything that uses it up quickly, such as rotting sewage or a mass of dying algae, can leave too little for aquatic life to survive.
 LV: GCSE · Foundation and Higher
 O: Explain why dissolved oxygen in natural water is needed by aquatic life and where it comes from
@@ -10031,7 +10031,7 @@ SRC: Cambridge, IGCSE (9–1) Chemistry (0971) syllabus, section 10.1 "Water" | 
 SRC: Cambridge, O Level Chemistry (5070) syllabus, section 10.1 "Water" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
 
 ## Quarrying limestone and siting extraction plants
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Limestone is quarried in huge amounts because it is needed for buildings, cement, glass and making iron, but a quarry can be noisy, dusty and ugly. Plants that extract metals face similar choices: where they are built, how much fuel they burn, what greenhouse gases they release and how much metal is recycled all decide whether they make a profit and whether they can carry on in the long term.
 LV: GCSE · Foundation and Higher
 O: Weigh up the gains and costs of quarrying limestone for local people, the economy and the environment
@@ -10097,7 +10097,7 @@ SRC: WJEC, GCSE Chemistry specification, section 1.6 "Limestone" | standard | 20
 SRC: WJEC, GCSE Chemistry specification, section 2.3 "Metals and their extraction" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
 
 ## Uses of sulfuric acid
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Sulfuric acid, H₂SO₄, is made in larger amounts than almost any other chemical. It is a strong acid that is cheap to make, it forms sulfate salts, and when concentrated it removes water from other substances. Most of it goes into fertilisers, and the rest helps to make paints, dyes, fibres, plastics, detergents and car batteries.
 LV: GCSE · Foundation and Higher
 O: Describe the properties of sulfuric acid that make it useful and explain why so much is made
@@ -10552,7 +10552,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.10.1.3 "Waste water tr
 SRC: OpenStax, Chemistry 2e, section 19.1 "Occurrence, Preparation, and Properties of Transition Metals and Their Compounds" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds
 
 ## Life cycle assessment and using fewer resources
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A life cycle assessment (LCA) weighs up the environmental impact of a product from the raw materials to its disposal. Some parts, such as energy and water use, can be measured, but judging the harm done by pollution involves opinions, so an LCA is not purely objective. Reducing, reusing and recycling materials saves limited resources, energy and waste. Glass can be reused or melted down, and metals can be melted and recast.
 LV: GCSE · Foundation and Higher
 O: Describe the stages assessed in a life cycle assessment and explain why LCAs are not purely objective
@@ -10768,7 +10768,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.10.3.1 "Corrosion and i
 SRC: OpenStax, Chemistry 2e, section 17.5 "Corrosion" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-5-corrosion
 
 ## Alloys and their uses
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A pure metal is often too soft or too weak for the job, so metals are usually mixed with other elements to make alloys. Bronze, brass, jewellery gold, steels and aluminium alloys are all examples, and each has properties chosen for what it will be used for. Knowing the make-up of an alloy lets you work out what it is good for.
 LV: GCSE · Foundation and Higher
 O: Explain what an alloy is, why it is harder than a pure metal, and recall uses of bronze and brass
@@ -11109,7 +11109,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.10.4.1 "The Haber proce
 SRC: OpenStax, Chemistry 2e, section 13.3 "Shifting Equilibria: Le Châtelier's Principle" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle
 
 ## Production and uses of NPK fertilisers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Crops take nutrients out of the soil, and when they are harvested those nutrients leave the field with them. Fertilisers put them back, and the three that matter most are nitrogen, phosphorus and potassium, known together as NPK. Industry makes them from air, natural gas and minerals dug out of the ground, joining several chemical processes into one connected system. The chemistry is like preparing the same salts in a school laboratory, but the scale and the priorities are very different.
 LV: GCSE · Foundation and Higher
 O: Explain why crops need nitrogen, phosphorus and potassium and what an NPK fertiliser is
@@ -11326,7 +11326,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.1.1 "Fundamental p
 SRC: OpenStax, Chemistry 2e, section 2.2 "Evolution of Atomic Theory" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory
 
 ## Mass number and isotopes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The nucleus of an atom is described by two whole numbers: the atomic number, which sets the element, and the mass number, which counts the particles in the nucleus. Atoms of one element can differ in their mass number, and these are called isotopes. A time of flight mass spectrometer measures the mass of the ions of a sample one at a time, which gives the mass and abundance of every isotope. From these data you can identify an element, work out its relative atomic mass, and find the relative molecular mass of a compound.
 LV: A level · AS and A level
 O: Use mass number, atomic number and charge to find how many protons, neutrons and electrons an atom or ion has
@@ -11452,7 +11452,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.1.2 "Mass number a
 SRC: OpenStax, Chemistry 2e, section 2.3 "Atomic Structure and Symbolism" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism
 
 ## Electron configuration and ionisation energy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The electrons of an atom are not scattered at random. They sit in shells, and each shell is divided into sub-shells of different energy. Listing the sub-shells that hold electrons gives the electron configuration, which explains how the periodic table is laid out. The energies needed to remove electrons, the ionisation energies, give experimental evidence for this structure. In this lesson you will write configurations up to krypton and use ionisation data to support them.
 LV: A level · AS and A level
 O: Write electron configurations for atoms and ions as far as krypton, using shells and the s, p and d sub-shells
@@ -11716,7 +11716,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.2 "Amount of subst
 SRC: OpenStax, Chemistry 2e, section 3.1 "Formula Mass and the Mole Concept" and section 3.3 "Molarity" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept
 
 ## The ideal gas equation and empirical formulae
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Gases are easiest to describe when you treat them as ideal, and then a single equation links their pressure, volume, amount and temperature. That equation lets you find the number of moles, or the molar mass, of a gas from simple measurements. A related skill is working out a formula from experimental data, because the masses or percentages of the elements in a compound give its simplest formula. A value of relative molecular mass, for example from a mass spectrum, then turns that simplest formula into the true molecular one.
 LV: A level · AS and A level
 O: State the ideal gas equation and use SI units for each variable
@@ -11857,7 +11857,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.2 "Amount of subst
 SRC: OpenStax, Chemistry 2e, section 3.2 "Determining Empirical and Molecular Formulas" and section 9.2 "Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas
 
 ## Balanced equations and reacting quantities
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A balanced equation is the recipe for a reaction, because its coefficients give the ratio of moles of every substance that reacts or forms. From that ratio you can predict the mass of a product or the volume of a gas, compare what you collect with what you expected, and judge how wasteful a route is. Industry weighs yield against atom economy when it chooses how to make a product. Titration puts the same ideas to work in the laboratory, turning a measured volume of one solution into the concentration of another.
 LV: A level · AS and A level
 O: Write and balance full and ionic equations, including for reactions that are new to you
@@ -11995,7 +11995,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.2 "Amount of subst
 SRC: OpenStax, Chemistry 2e, section 4.4 "Reaction Yields" and section 4.5 "Quantitative Chemical Analysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields
 
 ## The octet rule and its limits
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many atoms bond so that each ends up with eight electrons in its outer shell, the arrangement of a noble gas. This pattern, the octet rule, predicts the formulae and bonding of a huge number of compounds. But it is only a rule of thumb: some stable molecules, such as BeCl₂ and BF₃, have fewer than eight electrons around the central atom, and others, such as SF₆, have more.
 LV: A level · Year 1
 O: State the octet rule and use it to predict the bonding in simple molecules and ions
@@ -12056,7 +12056,7 @@ SRC: CCEA, GCE Chemistry specification, unit AS 1 "Basic concepts in physical an
 SRC: OpenStax, Chemistry 2e, section 7.3 "Lewis Symbols and Structures" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures
 
 ## Writing formulae of ionic compounds
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An ionic compound has no overall charge, so its positive and negative ions must be present in just the right numbers for their charges to cancel. If you know the formula and charge of each ion, you can work out the formula of the compound. Some ions are single atoms, such as Na⁺ and Cl⁻, and others are small groups of atoms that stay together, such as OH⁻ and SO₄²⁻. Brackets show when more than one of these groups is needed.
 LV: GCSE · Foundation and Higher
 O: Deduce the formula of a simple ionic compound, such as an oxide or a halide, from the charges of its ions so that the charges balance
@@ -12120,7 +12120,7 @@ SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, Topic 1 "Key concepts
 SRC: OpenStax, Chemistry 2e, section 2.6 "Molecular and Ionic Compounds" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/2-6-molecular-and-ionic-compounds
 
 ## Ionic and covalent bonding
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Atoms bond because the arrangement of electrons in a compound is more stable than in the separate atoms. In ionic bonding, electrons move from one atom to another, and the oppositely charged ions that result attract one another throughout a giant lattice. In covalent bonding, atoms share pairs of electrons, and in a coordinate bond one atom supplies both electrons of the pair. You will predict ion charges, build formulas of ionic compounds, and draw covalent and coordinate bonds with lines and arrows.
 LV: A level · AS and A level
 O: Describe ionic bonding as the pull between ions of opposite charge in a lattice, and predict the charge on a simple ion from the Periodic Table
@@ -12291,7 +12291,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 2 "Bonding a
 SRC: Pearson Edexcel, AS level Chemistry (8CH0) specification, Topic 2 "Bonding and Structure" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/as-chemistry-2015-specification.pdf
 
 ## Metallic bonding, crystal structures and molecular shape
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In a metal, outer electrons are shared among all the atoms, giving a lattice of positive ions held together by delocalised electrons. Solids can be grouped into four types of crystal structure: ionic, metallic, giant covalent and molecular, and the type decides melting point and conductivity. The shape of a molecule depends on how the electron pairs around the central atom repel one another. Lone pairs repel more strongly than bonding pairs, which is why bond angles in ammonia and water are smaller than in methane.
 LV: A level · AS and A level
 O: Describe metallic bonding as attraction between delocalised electrons and positive ions in a lattice
@@ -12432,7 +12432,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.3.3 "Metallic bon
 SRC: OpenStax, Chemistry 2e, section 7.6 "Molecular Structure and Polarity" and section 10.5 "The Solid State of Matter" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter
 
 ## Bond polarity and intermolecular forces
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Atoms differ in how strongly they pull on the electrons they share, and this makes some covalent bonds polar. Whether a whole molecule is polar depends on its shape as well as on its bonds. Between molecules there are three kinds of attraction, London forces, permanent dipole–dipole forces and hydrogen bonds, and their strength decides how easily molecular substances melt and boil. Hydrogen bonding explains why water boils at an unexpectedly high temperature and why ice floats.
 LV: A level · AS and A level
 O: Explain electronegativity and use partial charges to show that a covalent bond is polar
@@ -12597,7 +12597,7 @@ SRC: OpenStax, Chemistry 2e, section 10.1 "Intermolecular Forces" and section 7.
 SRC: OpenStax, Chemistry 2e, section 10.2 "Properties of Liquids" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/10-2-properties-of-liquids
 
 ## Enthalpy changes of neutralisation for strong and weak acids
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every neutralisation gives out heat, and the enthalpy change of neutralisation measures how much for each mole of water made. Any strong acid with any strong base gives almost exactly the same value, about −57 kJ mol⁻¹, because the same reaction happens every time. A weak acid gives a less negative value, because some of the energy is used to finish dissociating the acid as it reacts.
 LV: A level · Year 2
 O: Define the standard enthalpy change of neutralisation, and calculate it from a measured temperature change
@@ -12659,7 +12659,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 12 "Acid-bas
 SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry
 
 ## Neutralisation as a reaction between ions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When an acid neutralises an alkali, a salt and water form. Whichever acid and alkali you choose, the same thing happens underneath: hydrogen ions from the acid join hydroxide ions from the alkali to make water, and the other ions just stay in solution. Experiments that measure the temperature rise for different pairs give closely matching results, which is the evidence for this idea.
 LV: GCSE · Foundation and Higher
 O: Write the ionic equation for neutralisation and identify spectator ions
@@ -12721,7 +12721,7 @@ SRC: OCR, GCSE (9–1) Chemistry B (Twenty First Century Science) J258 specifica
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Measuring the energy released by burning fuels
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Fuels are chosen partly by how much energy each gram releases when it burns. A simple practical with a spirit burner and a can of water lets you compare fuels such as ethanol, propanol and paraffin in the lab. The water absorbs heat from the flame, and its rise in temperature is used to work out the energy. The answer is always lower than the true value, and seeing why is a large part of the practical.
 LV: GCSE · Chemistry
 O: Describe how to measure the energy released by a burning fuel using a spirit burner and a calorimeter
@@ -12788,7 +12788,7 @@ SRC: WJEC, GCSE Chemistry specification, section 2.5 | standard | 2026-12-16 | h
 SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry
 
 ## Enthalpy changes and calorimetry
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Every chemical reaction moves energy between the chemicals and their surroundings. Some reactions warm their surroundings and some cool them, and chemists measure the heat transferred as an enthalpy change. Standard enthalpy changes are defined under fixed conditions so that values from different reactions can be compared fairly. In the laboratory, the heat transferred can be found from the temperature change of a known mass of water or solution.
 LV: A level · AS and A level
 O: Distinguish exothermic from endothermic reactions, and describe enthalpy change and standard conditions
@@ -12933,7 +12933,7 @@ SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" and section 5.3 "Enthalpy
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Hess's law and bond enthalpies
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some enthalpy changes are very hard to measure directly, because the reaction is slow, or gives a mixture of products, or cannot be carried out in a calorimeter. Hess's law lets you find them by adding up enthalpy changes that are known, along any route that links the same start and finish. A second approach estimates the enthalpy change of a gas-phase reaction by counting the energy needed to break bonds and the energy released when new ones form. The two methods give similar but not identical answers, and the differences can be explained.
 LV: A level · AS and A level
 O: State Hess's law and use enthalpy cycles to find enthalpy changes from combustion data and from formation data
@@ -13335,7 +13335,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.5.5 "Catalysts" | 
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Chemical equilibrium and Kc
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many reactions can run in both directions, so they never turn all of their reactants into products. When the forward and backward changes balance in a closed container, the mixture is at dynamic equilibrium and its composition stops changing. Le Chatelier's principle lets you predict how the mixture shifts when conditions change, and the equilibrium constant Kc puts a number on the balance. Chemists use both ideas to choose the conditions for industrial processes such as making ammonia.
 LV: A level · AS and A level
 O: Describe reversible reactions and the features of dynamic equilibrium in a closed system
@@ -13469,7 +13469,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.6.1 "Chemical equi
 SRC: OpenStax, Chemistry 2e, section 13.2 "Equilibrium Constants" and section 13.3 "Shifting Equilibria: Le Châtelier's Principle" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle
 
 ## Oxidation, reduction and redox equations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many important reactions, from rusting and burning to the working of batteries and the extraction of metals, involve electrons passing from one species to another. Chemists call the loss of electrons oxidation and the gain of electrons reduction, and the two always happen together in a redox reaction. To keep track of where the electrons go, each atom in a substance is given an oxidation state using a short set of rules. You will use these rules to write half-equations and then combine them into balanced equations for redox reactions.
 LV: A level · AS and A level
 O: Define oxidation, reduction, oxidising agent and reducing agent in terms of electrons
@@ -13597,7 +13597,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.7 "Oxidation, redu
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Born–Haber cycles and lattice enthalpy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The strength of the attraction between the ions in a crystal can be measured by an energy change, but no one can make a lattice from separate gaseous ions in a laboratory. A Born–Haber cycle gets round this by applying Hess's law, linking the lattice enthalpy to other changes that can be measured. The same cycle can be rearranged to find any one of the other enthalpy changes in it. Comparing the answer with a theoretical value for a perfect ionic model shows how far a compound is truly ionic, and a second cycle links lattice enthalpy to the energy released when ions dissolve in water.
 LV: A level · AS and A level
 O: Define lattice enthalpy and each enthalpy change used in a Born–Haber cycle
@@ -13725,7 +13725,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.8.1 "Born–Haber 
 SRC: OpenStax, Chemistry 2e, section 7.5 "Strengths of Ionic and Covalent Bonds" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds
 
 ## Entropy and Gibbs free-energy change
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some reactions that absorb heat still happen on their own, and some that release heat never do, so the enthalpy change cannot tell the whole story. The missing ingredient is entropy, a measure of how disordered a system is and how widely its energy can be spread. Combining enthalpy change, entropy change and temperature gives the Gibbs free-energy change, which shows whether a reaction is feasible. You will use it to see how feasibility changes with temperature and to find the changeover point where a reaction first becomes possible.
 LV: A level · AS and A level
 O: Explain why enthalpy change alone cannot predict feasibility, and describe entropy changes in physical and chemical changes
@@ -13886,7 +13886,7 @@ SRC: OpenStax, Chemistry 2e, section 16.4 "Free Energy" | secondary | 2026-12-07
 SRC: OpenStax, Chemistry 2e, section 17.4 "Potential, Free Energy, and Equilibrium" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium
 
 ## Reaction mechanisms from rate equations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most reactions happen in a series of simple steps, called the mechanism, and the overall equation only shows the start and the end. The rate equation is a clue to what happens along the way, because it depends on the slowest step. Any species in the rate equation must take part in, or before, that rate-determining step, and the steps must add up to the overall equation. Putting these rules together lets you propose a mechanism, or test whether a suggested one can be right.
 LV: A level · Year 2
 O: Explain what a rate-determining step is and how it is linked to the rate equation
@@ -13947,7 +13947,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 16 "Kinetics
 SRC: OpenStax, Chemistry 2e, section 12.6 "Reaction Mechanisms" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-6-reaction-mechanisms
 
 ## The iodine clock reaction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: In an iodine clock, a colourless mixture suddenly turns blue-black after a delay that can be timed. The sudden change happens when a small, fixed amount of iodine has been made, so the time it takes is a measure of the initial rate. Changing one concentration at a time and timing the clock lets you find the order of reaction for each reactant.
 LV: A level · AS and A level
 O: Explain how an iodine clock reaction works and why 1/t is proportional to the initial rate
@@ -14003,7 +14003,7 @@ SRC: Eduqas, A level Chemistry specification, component 2 topic 3, specified pra
 SRC: OpenStax, Chemistry 2e, section 12.3 "Rate Laws" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws
 
 ## Rate equations and orders of reaction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: How fast a reaction goes depends on how much of each reactant is present, and a rate equation says exactly how. Each concentration appears raised to a power called its order, and the whole expression is multiplied by a rate constant, k, which is fixed at a given temperature. The orders cannot be read from the balanced equation, so they are found by experiment, and they then give clues about the steps of the mechanism. Raising the temperature increases k, and the Arrhenius equation shows by how much.
 LV: A level · AS and A level
 O: Define order of reaction and rate constant, write a rate equation with orders of 0, 1 or 2, and use it to find rates, k and the units of k
@@ -14193,7 +14193,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.9 "Rate equations"
 SRC: OpenStax, Chemistry 2e, section 12.3 "Rate Laws" and section 12.5 "Collision Theory" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws
 
 ## Partition coefficients and solvent extraction
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a solute is shaken with two solvents that do not mix, it spreads itself between them until the ratio of its concentrations settles to a fixed value at that temperature. This ratio is the partition coefficient, Kpc. It lets you calculate how much solute each layer holds, and it explains why several small extractions remove more than one big one.
 LV: A level · A level only
 O: State what is meant by a partition coefficient and write an expression for Kpc
@@ -14252,7 +14252,7 @@ SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 25.2
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
 ## The equilibrium constant Kp
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many important reactions, such as the Haber process, are reversible reactions between gases, and they settle into a dynamic equilibrium. For a gas-phase equilibrium each gas is described by its partial pressure, which comes from its mole fraction and the total pressure. Putting the equilibrium partial pressures into a fixed expression gives Kp, which has one value for a given reaction at a given temperature. Changing the temperature changes Kp, but changing the pressure or adding a catalyst does not.
 LV: A level · AS and A level
 O: Work out the mole fraction and the partial pressure of each gas in a mixture
@@ -14360,7 +14360,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.10 "Equilibrium co
 SRC: OpenStax, Chemistry 2e, section 13.2 "Equilibrium Constants" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants
 
 ## Electrode potentials and electrochemical cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a metal is placed in a solution of its own ions, a balance sets up between metal atoms and ions, and the metal takes on a potential that shows how readily its ions gain electrons. A single electrode potential cannot be measured alone, so each one is measured against the standard hydrogen electrode, which is defined as 0 V, under standard conditions. The values are collected in an electrochemical series that shows which species are the strongest oxidising and reducing agents. Subtracting two values gives the EMF of a cell and shows whether a redox reaction should go.
 LV: A level · AS and A level
 O: Write electrode half-equations in the IUPAC convention and represent cells with the conventional notation
@@ -14527,7 +14527,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.11.1 "Electrode po
 SRC: OpenStax, Chemistry 2e, section 17.2 "Galvanic Cells" and section 17.3 "Electrode and Cell Potentials" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials
 
 ## Commercial electrochemical cells
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A cell turns the energy of a spontaneous redox reaction into electricity, and the ideas that explain a laboratory zinc–copper cell also explain the battery in a phone and the fuel cell in a hydrogen bus. Cells fall into three families: those used once and thrown away, those that can be recharged by driving the reaction backwards, and fuel cells that are fed their reactants as they run. You will write the electrode equations for a lithium cell and for an alkaline hydrogen–oxygen fuel cell, use electrode potentials to find the EMF of a cell, and weigh up what these technologies offer and cost society.
 LV: A level · AS and A level
 O: Describe how electrochemical cells are used as commercial sources of electrical energy, and distinguish non-rechargeable, rechargeable and fuel cells
@@ -14661,7 +14661,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.11.2 "Commercial a
 SRC: OpenStax, Chemistry 2e, section 17.5 "Batteries and Fuel Cells" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells
 
 ## Acids, bases and pH
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Acids and bases are defined by what they do with a hydrogen ion, so every acid–base reaction is a transfer of protons that can go in both directions in solution. The concentration of hydrogen ions in everyday solutions varies by a factor of 10¹⁴, so chemists use a logarithmic scale, pH, to turn awkward powers of ten into small numbers. Water itself ionises very slightly, and the equilibrium constant Kw for that ionisation links [H⁺] and [OH⁻] in every aqueous solution. With Kw you can find the pH of a strong base as well as that of a strong acid.
 LV: A level · AS and A level
 O: Define Brønsted–Lowry acids and bases, and identify conjugate acid–base pairs in proton-transfer equilibria
@@ -14769,7 +14769,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.12.1 "Brønsted�
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
 
 ## Weak acids, titrations and buffers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Weak acids ionise only partly, so their pH depends on an equilibrium constant, Ka, as well as on concentration. The same equilibrium thinking explains the shapes of titration curves, which show which indicator will signal the end point, and it explains buffer solutions, which hold the pH almost steady when small amounts of acid or alkali are added. You will calculate the pH of weak acids and of buffers, and analyse titration results quantitatively.
 LV: A level · AS and A level
 O: Write expressions for Ka and calculate the pH of a weak acid, converting between Ka and pKa
@@ -14932,7 +14932,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.12.4 "Weak acids 
 SRC: OpenStax, Chemistry 2e, section 14.6 "Buffers" and section 14.7 "Acid-Base Titrations" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-6-buffers
 
 ## The periodic table's blocks and the Period 3 elements
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The periodic table is arranged by proton number, and that arrangement tells you which sub-shell holds an atom's highest-energy electron, so every element can be sorted into the s, p, d or f block. Period 3, from sodium to argon, shows the table's patterns clearly. Atomic radius falls and first ionisation energy generally rises as you cross it, while melting point climbs and then collapses as the bonding changes from metallic to giant covalent to simple molecular. Each pattern can be explained with nuclear charge, shielding and the forces between particles.
 LV: A level · AS and A level
 O: Classify an element as s, p, d or f block from its proton number and its place in the periodic table
@@ -15101,7 +15101,7 @@ SRC: CCEA, GCE Chemistry specification, unit AS 2, section 2.11 "Group II elemen
 SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 4A "The elements of Groups 1 and 2" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
 
 ## Group 2 and its compounds
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The Group 2 metals, from magnesium down to barium, each lose two outer s electrons to form 2+ ions. How easily they do this changes down the group, and it shapes their reactions with water as well as the solubility of their hydroxides and sulfates. These patterns have practical uses, from antacid medicines and soil treatment to cleaning flue gases and X-ray scans, and one of the compounds gives a laboratory test for sulfate ions.
 LV: A level · AS and A level
 O: Explain how the size of the atoms, the first ionisation energy and the melting point change down Group 2
@@ -15317,7 +15317,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 4A on Groups
 SRC: Eduqas, A level Chemistry specification, topic 1.6 "The periodic table" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## The halogens and halide ions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The halogens in Group 17 are reactive non-metals whose properties change in clear steps from fluorine to iodine. Their electronegativity and oxidising ability fall, their boiling points rise, and the halide ions they form become better and better reducing agents. These patterns explain why chlorine displaces bromine from solution, why concentrated sulfuric acid gives different products with different sodium halides, and how silver nitrate and ammonia can identify a halide ion.
 LV: A level · AS and A level
 O: Explain how electronegativity and boiling point change from fluorine to iodine
@@ -15439,7 +15439,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.3.1 "Trends in pro
 SRC: OpenStax, Chemistry 2e, section 18.11 "Occurrence, Preparation, and Properties of Halogens" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens
 
 ## Uses of chlorine and chlorate(I)
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chlorine is a pale green, toxic gas, yet it is added to drinking water and swimming pools to keep people healthy. It reacts with water in two different ways: in the dark it gives chloride and chlorate(I) ions, and in sunlight it gives chloride ions and oxygen. With cold dilute sodium hydroxide it makes bleach. The lesson also weighs the benefits of treating water against the risks, and covers the test-tube tests of Required practical 4 that identify common cations and anions.
 LV: A level · AS and A level
 O: Write equations for the two reactions of chlorine with water, and use oxidation numbers to show which one is a disproportionation
@@ -15575,7 +15575,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.3.2 "Uses of chlor
 SRC: OpenStax, Chemistry 2e, section 18.10 "Occurrence, Preparation, and Properties of the Halogens" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-the-halogens
 
 ## Oxidation states +2 and +4 in Group 4
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Carbon, silicon, germanium, tin and lead all have four outer electrons, so they can use all four and reach oxidation state +4, or use only the two p electrons and stay at +2. Which of these is more stable changes down the group: for carbon +4 is by far the more stable, but for lead +2 wins. This one trend explains why carbon monoxide is a good reducing agent, why lead(IV) oxide oxidises hydrochloric acid to chlorine, and how lead(II) ions behave with sodium hydroxide, chloride and iodide in test-tube reactions.
 LV: A level · AS and A level
 O: Explain how the balance between the +2 and +4 states shifts going down Group 4, using carbon monoxide as a reducing agent and lead(IV) oxide as an oxidising agent
@@ -15654,7 +15654,7 @@ SRC: OpenStax, Chemistry 2e, section 18.1 "Periodicity" | secondary | 2026-12-16
 SRC: Eduqas, A level Chemistry specification, topic PI2 "The p-block", statement 10 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## Solubility of chlorine and iodine in water and organic solvents
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chlorine and iodine are both non-polar molecules, so they dissolve only a little in water but much more in non-polar organic solvents such as cyclohexane. Chlorine also reacts slightly with water, and iodine dissolves far better once iodide ions are added. Shaking a halogen solution with an organic solvent moves the halogen into the top layer, and a titration with sodium thiosulfate measures how much is in each solvent.
 LV: A level · AS and A level
 O: Explain why chlorine and iodine are more soluble in non-aqueous solvents than in water, and describe the colours of their solutions
@@ -15717,7 +15717,7 @@ SRC: CCEA, GCE Chemistry specification, unit AS 1, section 3.3 statement 9 | sta
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
 
 ## Amphoteric behaviour of aluminium and lead
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most metal oxides and hydroxides are basic: they react with acids but not with alkalis. Aluminium and lead, two metals from the p-block, break this rule. Their oxides and hydroxides react with acids and with alkalis, and aluminium metal itself dissolves in both. This lesson writes the equations for these reactions and uses them to tell Al³⁺ and Pb²⁺ apart from other metal ions.
 LV: A level · AS and A level
 O: Explain what amphoteric means, and write equations for aluminium, aluminium oxide and aluminium hydroxide reacting with acids and with alkalis
@@ -15785,7 +15785,7 @@ SRC: Eduqas, A level Chemistry specification, section PI2.4 | standard | 2026-12
 SRC: OpenStax, Chemistry 2e, section 18.10 "Occurrence, Preparation, and Properties of the Halogens" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-the-halogens
 
 ## The inert pair effect and the oxides of carbon and lead
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Going down Groups 3, 4 and 5, the elements change from non-metals to metals, and the oxidation state they prefer changes too. At the top of Group 4, carbon almost always uses all four outer electrons, but at the bottom, lead is most stable as Pb²⁺, keeping two s electrons unused. This tendency is called the inert pair effect. Comparing carbon dioxide with lead(II) oxide shows the same change from top to bottom: one is a molecular, acidic gas and the other an ionic, amphoteric solid.
 LV: A level · AS and A level
 O: Explain the inert pair effect, by which the oxidation state two below the group number becomes more stable down Groups 3, 4 and 5
@@ -15895,7 +15895,7 @@ SRC: CCEA, GCE Chemistry specification, unit AS 1, section 1.8 "Group VII" | sta
 SRC: OpenStax, Chemistry 2e, section 18.11 "Occurrence, Preparation, and Properties of Halogens" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens
 
 ## Period 3 elements and their oxides
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Across Period 3, from sodium to sulfur, the elements change from reactive metals through silicon to non-metals, and their oxides change with them. The structure and bonding of each oxide decide its melting point and how it behaves with water, acids and bases. Ionic oxides give alkaline solutions, simple molecular oxides give acidic ones, and the oxides in the middle do not dissolve. This lesson links each of these observations back to bonding and writes the equations.
 LV: A level · AS and A level
 O: Describe and write equations for the reactions of sodium and magnesium with water and of the Period 3 elements with oxygen
@@ -16028,7 +16028,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.4 "Properties of P
 SRC: OpenStax, Chemistry 2e, section 18.1 "Periodicity" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-1-periodicity
 
 ## Bonding and hydrolysis of the Group 4 chlorides
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Group 4 runs from carbon, a non-metal, to lead, a metal. Their chlorides show the change in bonding down the group: carbon and silicon form covalent, molecular tetrachlorides, while lead forms a mostly ionic dichloride. The chlorides also behave very differently with water. Tetrachloromethane does not react, silicon tetrachloride reacts violently, and lead(II) chloride simply dissolves slightly.
 LV: A level · AS and A level
 O: Describe and explain the change from covalent to ionic bonding in the chlorides CCl₄, SiCl₄ and PbCl₂ down Group 4
@@ -16184,7 +16184,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.5.1 "General prope
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Ligand substitution and the chelate effect
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A complex ion is a metal ion surrounded by ligands, each held by a coordinate bond. In solution the ligands can be swapped for others, and what happens depends on the size and charge of the newcomer and on how many bonds it makes to the metal. A ligand that grips the metal at two or more points can push out single-point ligands, a trend called the chelate effect that is explained by entropy. The same ideas show how haemoglobin carries oxygen round the body and why carbon monoxide is such a dangerous gas.
 LV: A level · AS and A level
 O: Describe monodentate ligands, and explain why swapping water and ammonia ligands leaves the co-ordination number unchanged, even when the swap is only partial
@@ -16321,7 +16321,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.5.2 "Substitution 
 SRC: OpenStax, Chemistry 2e, section 19.2 "Co-ordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-co-ordination-chemistry-of-transition-metals
 
 ## Shapes and colours of complex ions
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Complex ions come in a small number of shapes, set by how many ligands there are and how big they are. The arrangement of the ligands can also give rise to isomers, including the cancer drug cisplatin. Most transition metal complexes are coloured, because their d electrons absorb part of the visible spectrum, and the colour changes whenever the metal ion, its oxidation state or its ligands change. Chemists use that absorption to identify ions and to measure how much of a coloured ion a solution contains.
 LV: A level · AS and A level
 O: Describe the octahedral, tetrahedral, square planar and linear shapes of complex ions and which ligands and metal ions give each
@@ -16486,7 +16486,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.2.5.3 "Shapes of co
 SRC: OpenStax, Chemistry 2e, section 19.3 "Spectroscopic and Magnetic Properties of Co-ordination Compounds" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-3-spectroscopic-and-magnetic-properties-of-co-ordination-compounds
 
 ## Variable oxidation states and redox titrations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Unlike most main-group metals, transition elements form ions with several different charges, and the changes between them are redox reactions. Vanadium is the classic example, passing through four colourful oxidation states as it is reduced by zinc. Whether an oxidation state is easy to reach depends on the conditions, since pH and the ligands both shift redox potentials. The same chemistry is used in the laboratory, in the silver mirror test that separates aldehydes from ketones and in titrations with manganate(VII) that find the amount of iron(II) or ethanedioate in a sample.
 LV: A level · AS and A level
 O: Explain why transition elements show variable oxidation states, and work out oxidation states in common ions
@@ -16618,7 +16618,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.5.5 "Variable oxid
 SRC: OpenStax, Chemistry 2e, section 19.1 "Occurrence, Preparation, and Properties of Transition Metals and Their Compounds" and section 4.5 "Quantitative Chemical Analysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds
 
 ## Transition metal catalysts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A catalyst makes a reaction faster by offering a different route with a lower activation energy, and it is regenerated by the end of the reaction. Transition metals and their compounds are among the most useful catalysts, in industry and in the laboratory. Some work as solids in contact with gases or liquids, as in the manufacture of sulfuric acid and ammonia, and others work dissolved in the same solution as the reactants. This lesson sets out how each kind works, how it can fail, and the equations that show oxidation states changing and then returning.
 LV: A level · AS and A level
 O: Describe how heterogeneous catalysts work, why they are spread on a support, how V₂O₅ and iron are used in industry, and how poisoning raises costs
@@ -16747,7 +16747,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.5.6 "Catalysts" | 
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Chromium(III), dichromate(VI) and chromate(VI)
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chromium shows its variety of oxidation states through striking colours. In acid it exists as orange dichromate(VI), which reducing agents such as zinc turn into green chromium(III) and then blue chromium(II). Going the other way, chromium(III) is oxidised by hydrogen peroxide in alkali to yellow chromate(VI). Chromate(VI) and dichromate(VI) themselves are linked by an acid–base equilibrium, in which chromium stays at +6.
 LV: A level · Year 2
 O: Describe and write equations for the reduction of dichromate(VI) to chromium(III) and the oxidation of chromium(III) to chromate(VI), with the colours
@@ -16819,7 +16819,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 15 "Transiti
 SRC: OpenStax, Chemistry 2e, section 19.1 "Occurrence, Preparation, and Properties of Transition Metals and Their Compounds" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds
 
 ## Iodine–thiosulfate titrations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Iodine reacts quickly and completely with thiosulfate ions, and starch shows the exact moment the iodine is used up. This makes the titration a powerful way to measure oxidising agents: the oxidising agent is first made to release iodine from iodide ions, and the iodine is then titrated. The method works for hydrogen peroxide, iodate(V) ions and copper(II) ions.
 LV: A level · Year 2
 O: Carry out and explain an iodine–thiosulfate titration using starch indicator
@@ -16897,7 +16897,7 @@ SRC: CCEA, GCE Chemistry specification, section 5.3 "Redox titrations" | standar
 SRC: Eduqas, A level Chemistry specification, topic PI1.17 "Redox titrations" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## Iron ions as a homogeneous catalyst
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The reaction between iodide ions and peroxodisulfate ions is slow because two negative ions repel each other. A little Fe²⁺ or Fe³⁺ speeds it up a great deal. The iron ions are in the same phase as the reactants, so they are a homogeneous catalyst, and they work by changing between their two oxidation states in two fast steps between oppositely charged ions.
 LV: A level · A level only
 O: Describe homogeneous catalysis and explain why the reaction of iodide ions with peroxodisulfate ions is slow without a catalyst
@@ -16958,7 +16958,7 @@ SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 26.2
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Back titrations and iodometric titrations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some substances cannot be titrated directly because they are insoluble or react slowly. In a back titration, a known excess of reagent is added and the leftover is titrated, so the amount that reacted is found by subtraction. This finds the purity of Group II oxides and carbonates and the active ingredient in indigestion remedies. Direct titration finds the concentration of aspirin, and iodine–thiosulfate titrations estimate copper in copper(II) salts.
 LV: A level · AS and A level
 O: Explain when a back titration is used, and use back-titration results to find the percentage purity of a Group II oxide or carbonate sample
@@ -17049,7 +17049,7 @@ SRC: Eduqas, A Level Chemistry specification, specified practical work PI1.20 | 
 SRC: OpenStax, Chemistry 2e, section 4.5 "Quantitative Chemical Analysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis
 
 ## Ligand exchange in copper and cobalt complexes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The ligands around a transition metal ion can be swapped for others, and because colour depends on the ligands, each swap brings a change of colour. This lesson follows aqueous copper(II) ions as they react with ammonia and with concentrated hydrochloric acid, and aqueous cobalt(II) ions with chloride ions. It then compares ammonia, ethylene diamine and phenylamine as ligands, using how available each nitrogen lone pair is.
 LV: A level · AS and A level
 O: Describe the ligand exchange reactions of [Cu(H₂O)₆]²⁺ with ammonia, through Cu(OH)₂(H₂O)₄, and with chloride ions, giving the colour changes
@@ -17131,7 +17131,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 15B, point 7
 SRC: CCEA, GCE Chemistry specification, section 3.6 "Amines", point 3.6.18 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
 
 ## EDTA, calcium ions and blood clotting
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When blood is taken for a test, it must not clot in the tube, or the cells cannot be counted. Many collection tubes contain a small amount of EDTA, a ligand that grips calcium ions so tightly that the clotting process cannot use them. This lesson uses ideas about complex ions, multidentate ligands and entropy to explain why EDTA binds metal ions so strongly and how that stops blood from clotting.
 LV: A level · AS and A level
 O: Describe EDTA⁴⁻ as a hexadentate ligand and explain the stability of its complexes using entropy
@@ -17195,7 +17195,7 @@ SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | h
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Back titrations and double titrations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A simple titration works when the substance being measured is soluble and reacts quickly and completely with the titrant. When it does not, chemists use a back titration: they add a measured excess of acid, let it react fully, then titrate what is left over. Mixtures can be analysed too: in a double titration, two indicators that change colour at different pH values show two end points in one titration, revealing how much of each base is present.
 LV: A level · AS and A level
 O: Explain when and how a back titration is used, and use it to calculate the purity of a Group 2 oxide or carbonate
@@ -17258,7 +17258,7 @@ SRC: CCEA, GCE Chemistry specification, unit A2 3, section 5.3 on volumetric ana
 SRC: Eduqas, A level Chemistry specification, component 2, statement C2.1.15 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## Reactions of metal ions in solution
-TIER: AI-checked
+TIER: Expert-reviewed
 S: When a salt of a transition metal or aluminium dissolves in water, the metal ion does not float free: it is surrounded by water molecules held on by coordinate bonds. These metal-aqua ions are slightly acidic, and the more highly charged the ion, the more acidic it is. Adding a base removes protons from the water ligands, and the results, such as coloured precipitates, fizzing, or a precipitate that dissolves again, can identify the metal. This lesson explains those test-tube reactions and the chemistry behind them.
 LV: A level · AS and A level
 O: Describe the metal-aqua ions of iron, copper and aluminium, and the amphoteric behaviour of aluminium hydroxide
@@ -17386,7 +17386,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.6 "Reactions of io
 SRC: OpenStax, Chemistry 2e, section 19.3 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-3-coordination-chemistry-of-transition-metals
 
 ## Organic formulae, naming and mechanisms
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Organic chemistry describes millions of compounds, so chemists need clear ways to draw them, name them and explain how they react. A molecule can be shown by several kinds of formula, each giving a different amount of detail, and a systematic set of rules gives every compound its own name. Reactions are explained by mechanisms, which follow the bonds that break and form, using dots for single electrons and curly arrows for pairs. This lesson covers the formulae, the naming rules and the two ways of drawing mechanisms.
 LV: A level · AS and A level
 O: Represent organic compounds with the different kinds of formula, and describe a homologous series
@@ -17549,7 +17549,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.1 "Introduction to
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Isomerism
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Two different compounds can share exactly the same molecular formula. Such compounds are called isomers, and they can differ a great deal in boiling point, smell and chemical behaviour. In structural isomers the atoms are joined in a different order, while in stereoisomers the order is the same but the groups sit differently in space. Alkenes give a clear example of the second kind, E and Z isomers, which the Cahn–Ingold–Prelog rules let you name without ambiguity.
 LV: A level · AS and A level
 O: Define structural isomers, and draw chain, position and functional group isomers
@@ -17666,7 +17666,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.1.3 "Isomerism" | 
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Crude oil and cracking
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Crude oil is the starting point for most fuels and for much of the chemical industry. It is a mixture of hydrocarbons, mostly alkanes of many different chain lengths, and it has to be separated before it is useful. A refinery then changes some of the separated molecules by cracking, because the oil does not contain the amounts of each fraction that customers want. Understanding both processes shows how a refinery turns a mixture into fuels and raw materials for plastics.
 LV: A level · AS and A level
 O: Describe alkanes as saturated hydrocarbons and use the general formula
@@ -17806,7 +17806,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.2.1 "Fractional d
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Combustion and chlorination of alkanes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alkanes are the main fuels that power transport and heat homes, so what happens when they burn matters both to engineers and to the air we breathe. Burning in plenty of air gives carbon dioxide and water, but a shortage of oxygen, and the other substances in fuel and air, produce harmful pollutants that must be controlled. Alkanes are otherwise unreactive, but in ultraviolet light they react with chlorine by a free radical mechanism. This lesson covers combustion, pollution control and that mechanism.
 LV: A level · AS and A level
 O: Explain complete and incomplete combustion of hydrocarbons and write the equations
@@ -17930,7 +17930,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.2.3 "Combustion o
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Burning PVC waste and removing hydrogen chloride
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Waste polymers can be burned to release energy, but halogenated plastics such as PVC contain chlorine. When they burn, the chlorine ends up as hydrogen chloride, a toxic, acidic gas. Incinerators therefore pass their waste gases through scrubbers containing a base, which neutralises the hydrogen chloride before the gases reach the air.
 LV: A level · AS and A level
 O: Explain why the combustion of halogenated plastics such as PVC produces hydrogen chloride and why it is harmful
@@ -17997,7 +17997,7 @@ SRC: OCR, A Level Chemistry A (H432) specification, section 4.1.3 "Alkenes" | st
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Silver nitrate in the treatment of eye disease
-TIER: AI-checked
+TIER: Expert-reviewed
 S: For about a century, almost every newborn baby in many countries had a drop of dilute silver nitrate solution put in each eye. Silver ions kill bacteria, and the drops stopped a serious eye infection passed on at birth that used to blind many children. Silver nitrate has since been replaced by antibiotics in most places, and the reasons show how the chemistry of silver ions brings both benefits and drawbacks.
 LV: A level · AS and A level
 O: Explain how silver ions from silver nitrate act against bacteria, and describe how dilute silver nitrate drops protect the eyes of newborn babies
@@ -18054,7 +18054,7 @@ SRC: CCEA, GCE Chemistry specification, unit A2 2, section 5.11 statement 5 | st
 SRC: Wikipedia, "Neonatal conjunctivitis" | secondary | 2026-12-16 | https://en.wikipedia.org/wiki/Neonatal_conjunctivitis
 
 ## Halogenoalkanes and the ozone layer
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A halogenoalkane is an alkane in which a halogen atom has taken the place of a hydrogen atom, and its carbon–halogen bond is polar. The slightly positive carbon attracts nucleophiles, which swap places with the halogen in substitution reactions, while a strong base can instead strip out hydrogen halide to leave an alkene. How fast these reactions go depends on how strong the carbon–halogen bond is. The same kind of bond in chlorofluorocarbons (CFCs) breaks in sunlight high in the atmosphere and starts a radical chain that destroys ozone, which is why the world agreed to ban them.
 LV: A level · AS and A level
 O: Explain why the carbon–halogen bond is polar and outline the mechanisms by which hydroxide, cyanide and ammonia substitute halogenoalkanes
@@ -18218,7 +18218,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.3 "Halogenoalkanes
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Alkenes and electrophilic addition
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alkenes are hydrocarbons with at least one carbon–carbon double bond, which makes them unsaturated and far more reactive than alkanes. The double bond is a region rich in electrons, so alkenes are attacked by electron-deficient species called electrophiles, and their typical reaction is electrophilic addition. When hydrogen bromide adds to an unsymmetrical alkene, two products are possible, and the stability of the carbocation intermediate decides which one is the major product. Bromine water losing its colour is the standard test for a C=C bond.
 LV: A level · AS and A level
 O: Describe the structure and bonding of alkenes, including the double bond and why alkenes are unsaturated
@@ -18366,7 +18366,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.4 "Alkenes" | stan
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Addition polymers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Addition polymers are very long molecules made when thousands of alkene molecules join end to end by opening their C=C bonds. The structure of a chain is shown by its repeating unit, and each polymer is named by putting the monomer's name in brackets after "poly". Because the chains contain only strong, non-polar single bonds and are held together by weak intermolecular forces, addition polymers are chemically unreactive, and their physical properties depend on the groups attached and how the chains pack. Plasticisers show how adding small molecules can change those properties, as in flexible PVC.
 LV: A level · AS and A level
 O: Describe how alkenes and substituted alkenes form addition polymers, and name the polymers by IUPAC rules
@@ -18490,7 +18490,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.4.3 "Addition poly
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Sigma and pi bonds and hybridisation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A covalent bond forms where orbitals from two atoms overlap, so that a pair of electrons is shared between both nuclei. The way the orbitals overlap matters: a head-on overlap gives a σ bond, the first bond between any two atoms, while a side-by-side overlap of p orbitals gives a π bond, which only appears in double and triple bonds. Mixing an atom's orbitals into hybrid orbitals explains why carbon forms four equal bonds and why molecules take the shapes and bond angles they do. These ideas explain why ethene is flat and reactive, why nitrogen is so unreactive, and why multiple bonds are shorter than single ones.
 LV: A level · AS and A level
 O: Describe how σ bonds form from head-on overlap of orbitals and π bonds from side-by-side overlap of p orbitals
@@ -18567,7 +18567,7 @@ SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 3.
 SRC: OpenStax, Chemistry 2e, section 8.1 "Valence Bond Theory" and section 8.2 "Hybrid Atomic Orbitals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals
 
 ## Making and oxidising alcohols
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alcohols are made on a very large scale in two quite different ways: ethene is hydrated with steam, and glucose is fermented by yeast. Ethanol from fermentation can be burned as a biofuel, and arguments about how green it really is mix chemistry, farming and ethics. Alcohols are also oxidised, and the product depends on whether the alcohol is primary, secondary or tertiary and on how the reaction is carried out. Simple test-tube reactions then tell the products apart.
 LV: A level · AS and A level
 O: Describe the industrial hydration of alkenes to alcohols, justify its conditions and outline its mechanism
@@ -18728,7 +18728,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.5.1 "Alcohol prod
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" and section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
 ## Eliminating water from alcohols
-TIER: AI-checked
+TIER: Expert-reviewed
 S: An alcohol can lose a molecule of water to leave an alkene, which is the reverse of hydration. This is an elimination reaction, and with an acid catalyst it runs through a short mechanism that involves a carbocation. Because ethanol can come from fermentation, alkenes made in this way can become plastics without any crude oil in the supply chain. In the laboratory the product is usually collected by distillation, the technique tested in a required practical.
 LV: A level · AS and A level
 O: Describe the acid-catalysed elimination of water from alcohols and outline its mechanism
@@ -18849,7 +18849,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.5.3 "Elimination" 
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" and section 20.2 "Alcohols and Ethers" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Identifying organic compounds by tests and mass spectra
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chemists often have to work out what an unknown organic compound is. Simple test-tube reactions give quick, visible evidence for functional groups such as an alkene, an alcohol, an aldehyde or a carboxylic acid. Mass spectrometry then measures the mass of the molecule so exactly that its molecular formula can be worked out. Used together, the two methods lead from an unlabelled sample to a formula and a structure.
 LV: A level · AS and A level
 O: State the test-tube reactions and observations for alkenes, haloalkanes, alcohols, aldehydes and carboxylic acids
@@ -18968,7 +18968,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.6.1 "Identificati
 SRC: OpenStax, Chemistry 2e, section 2.3 "Atomic Structure and Symbolism" and section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism
 
 ## Infrared spectroscopy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A chemical bond is not a rigid stick: the atoms it joins keep stretching and bending, and each kind of bond does so at its own rate. Infrared radiation has just the right energy to speed up these vibrations, so a molecule soaks up infrared at wavenumbers that depend on the bonds it contains. An infrared spectrum therefore works as a map of the bonds in a sample, which chemists use to find functional groups, to check purity and to match unknowns against known compounds. The same absorption explains why some gases in the atmosphere warm the planet.
 LV: A level · AS and A level
 O: Explain why bonds absorb infrared radiation at characteristic wavenumbers, and which molecules can do so
@@ -19078,7 +19078,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.6.3 "Infrared spec
 SRC: OpenStax, Chemistry 2e, section 6.1 "Electromagnetic Energy" and section 7.6 "Molecular Structure and Polarity" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/6-1-electromagnetic-energy
 
 ## Optical isomerism
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some molecules come in two forms that are mirror images of each other, like a left hand and a right hand, and no amount of turning will make one sit exactly on top of the other. This happens when a carbon atom is joined to four different groups, and the two forms are called enantiomers. They are alike in almost every way, but they twist plane-polarised light in opposite directions. An equal mixture of the two, a racemic mixture, has no effect on the light at all.
 LV: A level · AS and A level
 O: Explain what a chiral centre is and why a molecule with one gives rise to optical isomers
@@ -19181,7 +19181,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.7 "Optical isomeri
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" and section 20.1 "Hydrocarbons" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Chiral catalysts and single optical isomers in drugs
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many drug molecules are chiral, and the two optical isomers can act very differently in the body. Ordinary synthesis usually makes a racemic mixture of both. A chiral catalyst steers the reaction so that only one isomer forms, which avoids separating the isomers, halves the waste and lowers the risk of side effects. Molecules can contain more than one chiral centre.
 LV: A level · A level only
 O: Explain why drugs are often made as a single optical isomer rather than a racemic mixture
@@ -19245,7 +19245,7 @@ SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 29.4
 SRC: OpenStax, Organic Chemistry, section 5.8 "Racemic Mixtures and the Resolution of Enantiomers" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/5-8-racemic-mixtures-and-the-resolution-of-enantiomers
 
 ## Aldehydes and ketones
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Aldehydes and ketones both contain the carbonyl group, C=O, but an aldehyde has a hydrogen atom on the carbonyl carbon and a ketone does not, and that one hydrogen changes how they behave. Aldehydes are oxidised easily, which gives simple tests for telling the two families apart. Both are reduced to alcohols by sodium tetrahydridoborate, and both add hydrogen cyanide across the C=O bond to make a molecule with one more carbon. Because the carbonyl carbon is flat, these additions can give chiral products as an equal mixture of enantiomers.
 LV: A level · AS and A level
 O: Explain why aldehydes are oxidised easily, and use Tollens' reagent and Fehling's solution to tell aldehydes from ketones
@@ -19388,7 +19388,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.8 "Aldehydes and k
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Carboxylic acids and esters
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Carboxylic acids and esters are two linked families of organic compounds, and both contain a carbon atom joined to two oxygen atoms, one of them by a double bond. Acids such as the ethanoic acid in vinegar are only weakly acidic, yet they still react with carbonates, and an acid can be joined to an alcohol to make an ester, which often smells sweet. Esters are used as solvents, plasticisers, perfumes and flavourings, and natural fats and oils are esters as well. Splitting an ester with water, acid or alkali gives soap from fats, and a related reaction with methanol gives biodiesel.
 LV: A level · AS and A level
 O: Draw and name the structures of carboxylic acids and esters
@@ -19576,7 +19576,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.9.1 "Carboxylic ac
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Acylation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Acylation means adding an acyl group, R–CO–, to another molecule, and it is how chemists build esters, amides and many medicines. Acyl chlorides and acid anhydrides are far more reactive than carboxylic acids because their carbonyl carbon is very short of electrons, so nucleophiles such as water, alcohols, ammonia and amines attack it by addition followed by elimination. Aspirin is made industrially by acylation, and the choice of ethanoic anhydride over ethanoyl chloride shows cost and safety driving industrial chemistry. Preparing and purifying organic solids and liquids puts these reactions into practice in the laboratory.
 LV: A level · AS and A level
 O: Draw and name acyl chlorides, acid anhydrides and amides, and explain why the first two are so reactive
@@ -19736,7 +19736,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.9.2 "Acylation" | 
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Benzene and electrophilic substitution
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Benzene, C₆H₆, is a flat ring of six carbon atoms whose electrons are shared around the whole ring rather than fixed in single and double bonds. This delocalisation makes benzene much more stable than a ring with three ordinary double bonds would be, and enthalpy changes of hydrogenation provide the evidence. Because the stable ring is worth keeping, benzene reacts by electrophilic substitution, replacing a hydrogen atom, rather than by addition. Nitration and Friedel–Crafts acylation are two such reactions, and they are important steps in making explosives, dyes and medicines.
 LV: A level · AS and A level
 O: Describe the bonding and structure of benzene, including its planar ring and equal bond lengths
@@ -20016,7 +20016,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.11.1 "Preparation
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Amines as nucleophiles
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The lone pair on the nitrogen of an amine can attack an electron-poor carbon atom, so amines are nucleophiles as well as bases. Ammonia and amines replace the halogen in halogenoalkanes by nucleophilic substitution, and because every product still has a lone pair the reaction can continue until a quaternary ammonium salt forms. Ammonia and primary amines also react with acyl chlorides and acid anhydrides to make amides, by a two-stage addition–elimination mechanism. Quaternary ammonium salts with a long carbon chain are useful as cationic surfactants.
 LV: A level · AS and A level
 O: Explain why amines are nucleophiles, and outline the mechanism of their substitution reactions with halogenoalkanes up to quaternary ammonium salts
@@ -20144,7 +20144,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.11.3 "Nucleophilic
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Phenol as an acid
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Phenol, C₆H₅OH, has an OH group joined directly to a benzene ring. It looks like an alcohol, but it is a weak acid: it reacts with sodium hydroxide, which ethanol does not. Both sodium hydroxide and sodium metal turn phenol into sodium phenoxide, and the reason lies in the benzene ring.
 LV: A level · Year 2
 O: Describe the reactions of phenol with sodium hydroxide and with sodium, and write equations for them
@@ -20194,7 +20194,7 @@ SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 32.
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
 ## Phenol as a weak acid
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Phenol, C₆H₅OH, has an –OH group joined directly to a benzene ring. Unlike ethanol, it passes a hydrogen ion to water to a small extent, so it is a weak acid. It is acidic enough to be neutralised by sodium hydroxide, giving sodium phenoxide and water, but too weak to release carbon dioxide from carbonates, and that difference is what tells phenol apart from a carboxylic acid.
 LV: A level · Year 2
 O: Explain why phenol is a weak acid, and place its strength between that of ethanol and of carboxylic acids
@@ -20258,7 +20258,7 @@ SRC: OCR, A Level Chemistry A (H432) specification, section 6.1.1 "Aromatic comp
 SRC: OpenStax, Chemistry 2e, section 14.3 "Relative Strengths of Acids and Bases" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases
 
 ## Oxidation of side-chains on benzene rings
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The benzene ring is very stable and resists oxidation, but a carbon chain attached to it does not. When methylbenzene is heated with a strong oxidising agent, the ring survives untouched while the methyl group is turned into a carboxylic acid group, giving benzoic acid. This is a useful way to make aromatic carboxylic acids and to find where alkyl groups sit on a ring.
 LV: A level · AS and A level
 O: Describe the formation of aromatic carboxylic acids by oxidising methyl side-chains on a benzene ring, including reagents and conditions
@@ -20311,7 +20311,7 @@ SRC: Eduqas, A level Chemistry specification, topic OA2 "Aromatic compounds", st
 SRC: OpenStax, Organic Chemistry, section 16.8 "Oxidation of Aromatic Compounds" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/16-8-oxidation-of-aromatic-compounds
 
 ## Decarboxylation with soda lime
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A carboxylic acid can be made to lose its COOH group as carbon dioxide, leaving a hydrocarbon one carbon shorter. The reaction is called decarboxylation, and in the lab it is done by heating the acid or its sodium salt with soda lime. It is a useful way to shorten a carbon chain, and it also explains how methane can be made from ethanoic acid.
 LV: A level · AS and A level
 O: Describe the decarboxylation of carboxylic acids and their salts by heating with soda lime
@@ -20363,7 +20363,7 @@ SRC: Eduqas, A level Chemistry specification, topic OA2 | standard | 2026-12-16 
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Halogenoalkanes from alcohols
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alcohols are easy to make and store, and turning the OH group into a halogen opens the way to many other compounds, because halogenoalkanes react readily with nucleophiles. Different reagents are used for different halogens. Phosphorus(V) chloride gives chloroalkanes at room temperature, while a bromide salt with sulfuric acid gives bromoalkanes.
 LV: A level · AS and A level
 O: Describe how phosphorus(V) chloride converts an alcohol into a chloroalkane
@@ -20421,7 +20421,7 @@ SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 6E | standar
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
 ## Oxidising methanoic and ethanedioic acids, and acid strength
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most carboxylic acids resist oxidation, but two simple ones do not. Methanoic acid and ethanedioic acid are both oxidised to carbon dioxide, and this lets them be told apart from other acids. The strength of an acid depends on how stable its anion is, which explains why carboxylic acids are stronger than phenols and alcohols, and why chlorine atoms make an acid stronger still.
 LV: A level · AS and A level
 O: Explain why methanoic acid is oxidised to carbon dioxide and water, and describe its reactions with common oxidising agents
@@ -20495,7 +20495,7 @@ SRC: Cambridge International, AS and A Level Chemistry (9701) syllabus, section 
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Phenol and activated aromatic rings
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Phenol, C₆H₅OH, has an –OH group bonded directly to a benzene ring, and the ring and the oxygen change each other's behaviour. A lone pair on the oxygen spreads into the ring's delocalised system, so the ring is much richer in electrons than benzene and reacts with bromine water and with dilute nitric acid without any catalyst. The –OH group on a ring also gives a violet colour with neutral iron(III) chloride, a quick test that separates phenols from alcohols. Phenylamine behaves the same way with bromine water, because the lone pair on its nitrogen is drawn into the ring too.
 LV: A level · AS and A level
 O: Use neutral iron(III) chloride solution to identify a phenol and tell it apart from an alcohol
@@ -20593,7 +20593,7 @@ SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 34.
 SRC: OCR, A level Chemistry A (H432) specification, section 6.1.1 "Aromatic compounds" | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
 
 ## Making carboxylic acids by hydrolysis and oxidation
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Carboxylic acids can be made from compounds that already carry the right carbon atom in another form. A nitrile, with its –C≡N group, is hydrolysed by heating with dilute acid, or with dilute alkali and then a strong acid, and the nitrile carbon becomes the –COOH carbon. Amides are hydrolysed in the same way, and they are the halfway stage of nitrile hydrolysis. On a benzene ring, any alkyl side chain can be oxidised by hot alkaline potassium manganate(VII), leaving a single carbon that becomes the –COOH group of benzoic acid.
 LV: A level · AS and A level
 O: Describe the hydrolysis of nitriles by heating with dilute acid, or with dilute alkali and then acidifying, to give carboxylic acids
@@ -20668,7 +20668,7 @@ SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 18.
 SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 30.1 "Arenes" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
 
 ## Making halogenoalkanes from alcohols
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The –OH group of an alcohol can be swapped for a halogen atom, turning the alcohol into a halogenoalkane. Hydrogen halides do this, and they are usually made in the flask from a halide salt and a concentrated acid. Phosphorus halides and thionyl chloride, SOCl₂, also replace the –OH group, and each gives different by-products. Knowing these reagents lets a chemist pick the method that suits the halogen needed and makes the product easiest to separate.
 LV: A level · AS and A level
 O: Describe how an alcohol is converted into a halogenoalkane by a hydrogen halide, or by a halide salt warmed with a concentrated acid
@@ -20745,7 +20745,7 @@ SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 16.
 SRC: OCR, A level Chemistry A (H432) specification, section 4.2.1 "Alcohols" | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
 
 ## Diazonium salts and azo dyes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Phenylamine reacts with nitrous acid in the cold to give a diazonium salt, an ion that holds an –N≡N⁺ group on a benzene ring. The diazonium ion is a weak electrophile that attacks electron-rich rings such as phenol in alkali or phenylamine, joining two rings through an –N=N– link to make an azo compound. These azo compounds are coloured because their delocalised electrons spread over both rings, which brings the electronic energy levels close enough together for the molecule to absorb visible light; the same idea explains dyes and acid–base indicators.
 LV: A level · AS and A level
 O: Describe how phenylamine is converted into benzenediazonium chloride and explain why the mixture is kept below 10 °C
@@ -20829,7 +20829,7 @@ SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, sections 3
 SRC: Eduqas, A level Chemistry specification, topic OA3 "Aromatic compounds and amines" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## Phenol: bromination and acidity
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Phenol has an OH group joined straight to a benzene ring, and that changes both the ring and the OH. The ring becomes far more reactive, so phenol decolourises bromine water at room temperature with no catalyst. The OH becomes more acidic than in water or ethanol, so phenol reacts with sodium hydroxide. Both changes come from the same cause: a lone pair on oxygen spreads into the ring's delocalised electrons.
 LV: A level · AS and A level
 O: Describe the reaction of phenol with bromine water to give 2,4,6-tribromophenol, and explain why phenol reacts more readily than benzene
@@ -20881,7 +20881,7 @@ SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 32
 SRC: OpenStax, Organic Chemistry, section 17.2 "Properties of Alcohols and Phenols" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols
 
 ## Condensation polymers and the disposal of polymers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Condensation polymers form when monomers with two reactive groups join in repeated reactions, each of which gives off a small molecule such as water. Diacids join with diols to make polyesters and with diamines to make polyamides, while amino acids make polyamides on their own. Polyesters and polyamides are used for fibres, bottles and protective clothing, and, unlike polyalkenes, their links can be broken by hydrolysis, so they can break down in the environment. Disposing of all polymers involves a trade-off between landfill, burning and recycling.
 LV: A level · AS and A level
 O: Describe how polyesters and polyamides are formed from diacids, diols, diamines and amino acids, and state their typical uses
@@ -21005,7 +21005,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.12.1 "Condensatio
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Amino acids and proteins
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Proteins do much of the work in living things, from carrying oxygen to speeding up reactions, and every one is built from amino acids. An amino acid has an amine group and a carboxylic acid group on the same carbon, so it can behave as both a base and an acid. Amino acids join end to end through peptide links, and the way the resulting chain folds decides what the protein can do. In the laboratory a protein can be broken back into its amino acids, which chromatography then separates and identifies.
 LV: A level · AS and A level
 O: Explain why amino acids are both acidic and basic, and draw them as zwitterions and as the ions formed in acid and in alkaline solution
@@ -21151,7 +21151,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.13 "Amino acids, p
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Enzymes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Enzymes are the catalysts of living things, and each one is a protein folded into a precise shape. Part of that shape is the active site, a small pocket where the substrate molecule binds and reacts. The pocket is built from chiral amino acids, so it recognises one enantiomer of a molecule and not its mirror image. Many drugs work by blocking active sites, and computers now help chemists design them.
 LV: A level · AS and A level
 O: Explain that enzymes are protein catalysts and describe how a substrate binds to the active site
@@ -21355,7 +21355,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.13.4 "DNA" | stand
 SRC: OpenStax, Chemistry 2e, section 10.1 "Intermolecular Forces" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces
 
 ## Action of anticancer drugs
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Cancer is uncontrolled cell division, so one way to treat it is to stop cancer cells from copying their DNA. Cisplatin is a small Pt(II) complex that does this: it swaps some of its ligands for nitrogen atoms on DNA, and that locks the DNA so it cannot be copied. The same chemistry harms healthy dividing cells, so using the drug always means weighing its benefits against its adverse effects. This lesson links the chemistry of complex ions to the choices that doctors and society face.
 LV: A level · AS and A level
 O: Describe the structure of cisplatin and why it is used as an anticancer drug
@@ -21458,7 +21458,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.13.5 "Action of an
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Organic synthesis
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Few useful organic compounds can be bought in exactly the form needed, so chemists build them from simpler ones, often in several steps. Each step turns one functional group into another or builds up the carbon chain, and the route chosen decides how much product is made, how much waste is created and how hazardous the process is. This lesson shows how to plan a route of up to four steps. It also explains why chemists favour short routes with high atom economy, safer starting materials and no solvent where possible.
 LV: A level · AS and A level
 O: Explain why making an organic compound can take several steps, and how the yields of the steps combine
@@ -21613,7 +21613,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.14 "Organic synthe
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
 ## Nuclear magnetic resonance spectroscopy
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Chemists confirm the structure of a new compound by combining several analytical techniques, and nuclear magnetic resonance (NMR) is one of the most informative. It detects hydrogen-1 or carbon-13 nuclei in a magnetic field and shows how many different surroundings they sit in. The position of each peak, its area and how it splits tell you which groups are next to each other. Reading these clues together lets you suggest, and then confirm, the structure of an unknown molecule.
 LV: A level · AS and A level
 O: Explain what NMR detects, why ¹³C spectra are simpler than ¹H spectra, and why TMS and special solvents are used
@@ -21734,7 +21734,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.15 "Nuclear magnet
 SRC: OpenStax, Chemistry 2e, section 6.1 "Electromagnetic Energy" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/6-1-electromagnetic-energy
 
 ## Chromatography at A level: TLC, column and gas
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many mixtures hold substances so alike that filtering or distilling cannot part them. Chromatography splits such a mixture by letting it travel through or over a solid while a fluid carries it along, and each substance moves at its own pace. Chemists then use how far, or how long, each one travelled to work out what it is. In this lesson you meet thin-layer, column and gas chromatography, calculate Rf values, and see how gas chromatography joins forces with mass spectrometry.
 LV: A level · AS and A level
 O: Describe thin-layer, column and gas chromatography, naming the stationary and mobile phase in each
