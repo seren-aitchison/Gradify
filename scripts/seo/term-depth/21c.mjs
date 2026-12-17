@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "forward-rotation": {
+    e: "A factory moves workers from a week of mornings to a week of afternoons and then nights. Each change pushes their sleep later, which the body clock adapts to more easily than moving earlier.",
+    m: "Rotating shifts backwards, from nights to afternoons to mornings, which forces earlier sleep times and worsens fatigue and circadian disruption.",
+    x: "Explain why forward rotation suits the body clock's natural tendency to run slightly longer than 24 hours, and recommend shift designs that reduce health risks.",
+    q: [["Why is forward rotation easier?", "The body clock naturally drifts later, so delaying sleep is easier than advancing it."],
+      ["What else helps shift workers?", "Limiting consecutive nights, adequate rest between shifts and planned light exposure."]],
+  },
+  "free-at-the-point-of-use": {
+    e: "Since the NHS was founded in 1948, a patient can see a GP or have surgery without paying at the time, because costs are funded through taxation. Prescriptions in England carry a charge, though many people are exempt.",
+    m: "Calling NHS care free. It is paid for through taxes and National Insurance; free at the point of use means there is no charge when the care is received.",
+    x: "Explain Bevan's founding principles, evaluate debates about charges and funding, and compare the NHS with insurance-based systems.",
+    q: [["Who founded the NHS?", "Aneurin Bevan, as Minister of Health in the Attlee government, in 1948."],
+      ["Are there any charges?", "Yes, in England, for prescriptions, dental treatment and eye tests, with exemptions."]],
+  },
+  "glymphatic-system": {
+    e: "Studies in mice found that the space between brain cells expands during sleep, letting cerebrospinal fluid flush out waste such as beta-amyloid, a protein linked to Alzheimer's disease.",
+    m: "Treating the glymphatic system as fully proven in humans. Much evidence comes from animal studies, and how it works in people is still being researched.",
+    x: "Describe the glymphatic system as one explanation of why sleep matters for brain health, and evaluate the evidence and its limits.",
+    q: [["Why is it called glymphatic?", "It combines glia, the brain cells involved, and lymphatic, as it acts like a waste drainage system."],
+      ["How is it linked to Alzheimer's?", "Poor clearance of beta-amyloid during sleep may contribute to its build-up."]],
+  },
+  "health-protection": {
+    e: "When a case of measles is confirmed at a school, the UK Health Security Agency traces contacts, checks vaccination status and offers MMR jabs. Monitoring air quality and planning for pandemics are also health protection.",
+    m: "Confusing health protection with health promotion. Protection deals with threats such as infections and hazards; promotion encourages healthy behaviours.",
+    x: "Describe the three domains of public health (health protection, health improvement and healthcare public health) with examples of each.",
+    q: [["Which agency leads health protection in England?", "The UK Health Security Agency (UKHSA)."],
+      ["What does health protection include?", "Vaccination, outbreak control, screening for infections and responses to chemical or radiation hazards."]],
+  },
+  "means-restriction": {
+    e: "After paracetamol pack sizes in the UK were limited in 1998, deaths from paracetamol overdose fell substantially. Barriers on bridges and safer storage of medicines have had similar effects.",
+    m: "Assuming people will simply use another method. Evidence shows that restricting access to a common method reduces overall suicide rates, because crises are often brief.",
+    x: "Explain means restriction as a population-level suicide prevention strategy, give evidence such as UK paracetamol legislation, and link to national prevention plans.",
+    q: [["Why does means restriction work?", "Suicidal crises are often short, so making methods less available gives time for the crisis to pass and help to arrive."],
+      ["Where can someone get help now?", "In the UK, Samaritans can be contacted free on 116 123 at any time."]],
+  },
+  "memory-consolidation": {
+    e: "Students who learned word pairs and then slept remembered more the next day than those who stayed awake for the same time. During slow-wave sleep, the hippocampus replays new memories, helping transfer them to the cortex.",
+    m: "Pulling all-nighters before exams. Without sleep, much of what was learned is not consolidated, so recall the next day is worse.",
+    x: "Explain the role of sleep stages in consolidating declarative and procedural memories, using research evidence, and apply it to study habits.",
+    q: [["Which sleep helps facts?", "Slow-wave (deep) sleep is especially linked to consolidating factual memories."],
+      ["Which sleep helps skills?", "REM and stage 2 sleep are linked to consolidating motor and procedural skills."]],
+  },
+  met: {
+    e: "Sitting quietly is 1 MET, brisk walking about 4 METs and running at 10 km/h about 10 METs. UK guidance of 150 minutes of moderate activity a week equals roughly 500 to 1,000 MET-minutes.",
+    m: "Treating MET values as exact for everyone. They are averages; fitness, body size and age change how much energy an activity actually takes.",
+    x: "Use METs to classify activities as light, moderate or vigorous, calculate MET-minutes, and compare activity levels with guidelines.",
+    q: [["What counts as moderate intensity?", "About 3 to 6 METs."],
+      ["What is a MET-minute?", "The MET value of an activity multiplied by its duration in minutes."]],
+  },
+  "minute-ventilation": {
+    e: "At rest, a tidal volume of 0.5 litres at 12 breaths a minute gives a minute ventilation of 6 litres. During hard exercise, 3 litres at 40 breaths a minute gives 120 litres per minute.",
+    m: "Assuming faster breathing alone raises ventilation. Both depth (tidal volume) and rate rise; very shallow, fast breathing can actually move little fresh air.",
+    x: "Calculate minute ventilation, explain how tidal volume and breathing rate change during exercise, and interpret spirometer traces.",
+    q: [["How does training affect minute ventilation?", "Trained athletes can reach higher maximum ventilation, and breathe less at a given submaximal workload."],
+      ["What controls breathing rate during exercise?", "Chemoreceptors detecting rising carbon dioxide and falling pH signal the respiratory centre in the brain."]],
+  },
+  must: {
+    e: "A 78-year-old admitted to hospital has a BMI of 17.5 (score 2) and has lost 6% of their weight unintentionally (score 1), giving a MUST score of 3: high risk. The team refers them to a dietitian and starts a food chart.",
+    m: "Screening once at admission and not again. MUST should be repeated regularly, usually weekly in hospital, because risk changes with illness.",
+    x: "Score MUST from BMI, unplanned weight loss and acute disease effect, and describe the management plan for low, medium and high risk.",
+    q: [["What does a score of 2 or more mean?", "High risk of malnutrition, needing treatment and usually dietitian referral."],
+      ["What if a patient cannot be weighed?", "Alternative measures such as mid-upper arm circumference can estimate BMI."]],
+  },
+  "national-child-measurement-programme": {
+    e: "In 2023 to 2024, data from the NCMP showed around 1 in 5 children in Year 6 in England were living with obesity, with rates about twice as high in the most deprived areas as in the least deprived.",
+    m: "Using NCMP data to diagnose individual children. It is a population surveillance programme; results are shared with parents but are not a medical diagnosis.",
+    x: "Use NCMP data to describe trends and inequalities in childhood obesity, and evaluate its value and the debate about sharing results with parents.",
+    q: [["Which year groups are measured?", "Reception (ages 4 to 5) and Year 6 (ages 10 to 11)."],
+      ["Can parents opt out?", "Yes, parents can withdraw their child from being measured."]],
+  },
+};
