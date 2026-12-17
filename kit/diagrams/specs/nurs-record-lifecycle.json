@@ -1,0 +1,50 @@
+{
+ "id": "nurs-record-lifecycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Record keeping",
+ "title": "The life of a record",
+ "caption": "Records exist for continuity of care and as evidence. Rules apply at every stage, from who may open them to how long they are kept.",
+ "alt": "A chain of four stages: access, only for legitimate purposes, and people can see their own records; retention, for set periods such as usually eight years after treatment ends for adults in England; transfer, through secure systems; and disposal, secure destruction when retention ends.",
+ "description": [
+  "Access: legitimate purposes only; people can see their own records.",
+  "Retention: set periods (adult records in England usually eight years after treatment ends; longer for children).",
+  "Transfer: secure systems when records move with the person.",
+  "Disposal: secure destruction when retention ends."
+ ],
+ "terms": [
+  "Access",
+  "Retention",
+  "eight years",
+  "Transfer",
+  "Disposal",
+  "legitimate purposes",
+  "secure destruction"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Access",
+  "Retention",
+  "Transfer",
+  "Disposal"
+ ],
+ "steps": [
+  {
+   "label": "Access",
+   "note": "legitimate purposes only"
+  },
+  {
+   "label": "Retention",
+   "note": "e.g. 8 years, adults (England)"
+  },
+  {
+   "label": "Transfer",
+   "note": "secure systems"
+  },
+  {
+   "label": "Disposal",
+   "note": "secure destruction"
+  }
+ ]
+}

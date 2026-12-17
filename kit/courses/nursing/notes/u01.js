@@ -21,12 +21,14 @@ H: What nurses do
 - Promote health, educate people and their families, and support self-management.
 - Coordinate care across teams and services, and advocate for the people they care for.
 - Lead, supervise and teach colleagues and students.
+D: nurs-seven-platforms
 H: The four fields of nursing
 - **Adult nursing**.
 - **Children's nursing** (children, young people and families).
 - **Learning disabilities nursing**.
 - **Mental health nursing**.
 P: Pre-registration programmes lead to registration in one field (or two in dual-field programmes), but all nurses meet the same NMC standards of proficiency. Midwifery is a separate profession with its own NMC register and standards.
+D: nurs-four-fields
 H: Settings
 P: Hospitals, the community (district nursing, health visiting, school nursing), general practice, care homes, mental health services, prisons, hospices, the armed forces, industry, research and education.
 K: Nursing is defined by its knowledge and accountability, not only by tasks. Many tasks can be delegated; the professional judgement behind them cannot.
@@ -57,6 +59,7 @@ H: Key moments
 - **2002**: the Nursing and Midwifery Council (NMC) replaced the UKCC.
 - **2013**: all new nurses in the UK qualify with a degree.
 - **2019**: nursing associates first joined the NMC register (England).
+D: nurs-nursing-timeline
 H: Themes
 - From vocation and obedience towards autonomy and accountability.
 - From apprenticeship to university education plus supervised practice.
@@ -87,6 +90,7 @@ H: Professional bodies, trade unions and regulators
 - **Regulator**: the NMC protects the public. It is not there to represent nurses.
 - **Professional bodies and unions**: the Royal College of Nursing (RCN), UNISON, Unite and others represent and support nurses.
 - **System regulators** inspect services, not individuals: the Care Quality Commission (England), Healthcare Improvement Scotland and the Care Inspectorate (Scotland), Healthcare Inspectorate Wales, and the Regulation and Quality Improvement Authority (Northern Ireland).
+D: nurs-regulator-union-inspector
 H: Protected title
 P: "Registered nurse" is a protected title: it is an offence to falsely claim to be on the NMC register. Healthcare support workers and assistant practitioners are not registered with the NMC; nursing associates (in England) are.
 K: Distinguish the regulator (protects the public), the professional body or union (supports members), and system regulators (inspect services).
@@ -114,6 +118,7 @@ H: What shapes it
 H: Values in practice
 - The "6Cs" (England, 2012): care, compassion, competence, communication, courage and commitment.
 - Treating people as individuals, upholding dignity, and speaking up for safety.
+D: nurs-six-cs
 H: Online and public conduct
 P: Professional identity extends beyond work. The NMC's guidance on social media expects registrants to uphold the Code online: no breaches of confidentiality, no inappropriate relationships with patients, and nothing that would undermine public trust.
 H: Threats
@@ -143,10 +148,12 @@ H: What the NMC does
 - **Quality-assures education**: approves programmes and the institutions that run them.
 - **Revalidation**: registrants renew every three years and pay an annual fee.
 - **Fitness to practise**: investigates concerns and can impose sanctions.
+D: nurs-nmc-functions
 H: Fitness to practise
 - Concerns can be about misconduct, lack of competence, criminal convictions or cautions, serious ill health, not having the necessary knowledge of English, or determinations by other regulators.
 - Outcomes range from no further action to undertakings, a caution order, conditions of practice, suspension or a striking-off order.
 - Most concerns are best handled locally first by employers; the NMC acts where public protection or confidence is at stake.
+D: nurs-ftp-sanctions
 H: Legal basis
 P: The NMC's powers come from the Nursing and Midwifery Order 2001. Regulation of health professions is a UK-wide matter for the NMC, though professional regulation reform has been under way.
 K: Fitness to practise means having the skills, knowledge, health and character to practise safely and effectively. It is about the present and future, not punishing the past.
@@ -254,6 +261,7 @@ H: The legal test
 - **Breach**: falling below the standard of a reasonably competent practitioner in that role. The Bolam test (Bolam v Friern HMC [1957]), qualified by Bolitho (1997): a responsible body of professional opinion must be capable of withstanding logical analysis.
 - **Causation**: the breach caused the harm (on the balance of probabilities).
 - **Harm**: actual damage resulted.
+D: nurs-negligence-elements
 H: The standard for nurses
 - A nurse is judged against a reasonably competent nurse in the same role; a student is expected to seek help and work under supervision; inexperience is not a defence to doing something you weren't competent to do (Wilsher v Essex AHA [1988]).
 - Duty of care can conflict with a person's right to make their own choices. Respecting a capacitous refusal is not a breach.
@@ -416,6 +424,7 @@ H: The principles
 - Storage limitation.
 - Integrity and confidentiality (security).
 - Accountability.
+D: nurs-data-protection-principles
 H: People's rights
 - To be informed, to access their records (subject access request), to rectification, and in some cases to object or restrict processing.
 H: In practice
@@ -446,6 +455,7 @@ H: What makes good documentation (NMC Code 10)
 - Attributable: dated, timed, signed or electronically authenticated, with name and role.
 - Any errors corrected so the original remains readable, with the correction attributed and dated.
 - Kept securely.
+D: nurs-good-record
 H: What to document
 - Assessments and their findings, including observations and risk scores.
 - The plan of care and changes to it.
@@ -482,6 +492,7 @@ H: Principles
 - **Retention**: records are kept for set periods under each nation's records management code (for example, adult health records are usually kept for eight years after the conclusion of treatment in England, with longer periods for children and some specialties). Check your local policy.
 - **Disposal**: secure destruction when retention ends.
 - **Transfer**: secure systems when records move with the person.
+D: nurs-record-lifecycle
 H: Records and law
 - Records can be requested in litigation and inquests; the person who wrote them may have to explain them.
 - Freedom of information law covers organisational information, not individual patient records.
@@ -511,6 +522,7 @@ H: Boundary issues
 - Over-disclosure of your own personal life.
 - Dual relationships: caring for friends or family.
 - Favouritism, or spending disproportionate time with one person.
+D: nurs-boundary-continuum
 H: Keeping boundaries
 - Keep conversations focused on the person's needs.
 - Use supervision to discuss feelings of attraction or over-involvement.
@@ -567,12 +579,14 @@ H: What sets your scope
 - **Additional education and assessed competence** (for example, cannulation, prescribing, advanced practice).
 - Your **job description** and your employer's **policies and procedures**.
 - The **law**: for example, only annotated nurse prescribers may prescribe; medicines law sets who may administer under a patient group direction.
+D: nurs-scope-sources
 H: Working within scope
 - The NMC Code (13) requires registrants to recognise and work within the limits of their competence.
 - If asked to do something outside your scope, say so, ask for help or training, and escalate.
 - Extending your scope needs education, supervised practice, assessment of competence and local authorisation.
 H: Advanced practice
 P: Advanced clinical practitioners work at a higher level of autonomy across four pillars: clinical practice, leadership and management, education, and research. The title is not separately regulated by the NMC; frameworks differ by nation.
+D: nurs-acp-pillars
 K: Competence in one setting doesn't automatically transfer to another. A procedure you are competent in may need local sign-off in a new trust.
 Q: What determines a nurse's scope of practice? | Registration, education and assessed competence, job role, employer policy and the law.
 Q: Name the four pillars of advanced practice. | Clinical practice, leadership and management, education, research.
@@ -682,6 +696,7 @@ H: The law (differs by nation)
 - **Great Britain**: the **Equality Act 2010** protects nine characteristics: age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, and sexual orientation. It prohibits direct and indirect discrimination, harassment and victimisation, and requires reasonable adjustments for disabled people.
 - **Public sector equality duty** (s 149): public bodies must have due regard to eliminating discrimination, advancing equality of opportunity and fostering good relations.
 - **Northern Ireland**: separate equality legislation and a statutory equality duty under section 75 of the Northern Ireland Act 1998.
+D: nurs-protected-characteristics
 H: In practice
 - Reasonable adjustments: longer appointments, easy-read information, a quiet space, communication aids.
 - Use professional interpreters, not family members, for clinical conversations where possible.
@@ -712,8 +727,10 @@ H: Rights most relevant to care
 - **Article 8**: respect for private and family life: privacy, dignity, confidentiality, autonomy and family contact.
 - **Article 9**: freedom of thought, conscience and religion.
 - **Article 14**: no discrimination in enjoying these rights.
+D: nurs-echr-articles
 H: The FREDA principles
 P: Fairness, Respect, Equality, Dignity and Autonomy: a practical way to apply human rights in everyday care.
+D: nurs-freda
 H: In practice
 - Restrictions (for example, visiting limits or restraint) must be lawful, necessary and proportionate.
 - Human rights apply in every nation of the UK; devolved laws must be compatible with Convention rights.
@@ -774,10 +791,12 @@ H: Signs of strain
 - Burnout: emotional exhaustion, depersonalisation and reduced sense of achievement.
 - Compassion fatigue.
 - Physical symptoms, poor sleep, irritability, withdrawal.
+D: nurs-burnout
 H: What helps
 - Individual: sleep, breaks, nutrition, exercise, boundaries, reflection, seeking help early.
 - Team: debriefs after incidents, peer support, restorative supervision, Schwartz Rounds.
 - Organisational: safe staffing, a just and learning culture, occupational health and access to psychological support.
+D: nurs-resilience-support
 H: Fitness to practise and health
 P: Ill health doesn't mean impaired fitness to practise. The NMC is concerned only where health affects safe practice and isn't being managed. Seeking help early is a professional strength.
 K: Resilience is a shared responsibility. Raising concerns about unsafe staffing is part of protecting patients and colleagues.
@@ -801,10 +820,12 @@ H: Nurses as advocates
 - Speak up when care is unsafe, undignified or not what the person wants.
 - Challenge assumptions about what a person can understand or decide.
 - Support people to make their own complaints and raise concerns.
+D: nurs-advocacy-types
 H: Independent advocacy (differs by nation)
 - **England and Wales**: Independent Mental Capacity Advocates (MCA 2005); Independent Mental Health Advocates (Mental Health Act 1983); Care Act advocates (England).
 - **Scotland**: a right of access to independent advocacy under the Mental Health (Care and Treatment) (Scotland) Act 2003.
 - **Northern Ireland**: advocacy provisions under the Mental Capacity Act (NI) 2016 as commenced, and local services.
+D: nurs-statutory-advocates
 H: Tensions
 - Advocating for a person's wishes when they conflict with family views or the team's recommendation.
 - The nurse's employer, workload and hierarchy can make advocacy hard; raising concerns is protected (see whistleblowing law and the NMC's guidance on raising concerns).
@@ -860,6 +881,7 @@ SRC: NHS England, SBAR communication tool | guidance | 2021 | https://www.englan
 SRC: Nursing and Midwifery Council, The Code, section 8 | standard | 2018 | https://www.nmc.org.uk/standards/code/
 H: The team
 - Nurses, doctors, healthcare support workers, allied health professionals (physiotherapists, occupational therapists, dietitians, speech and language therapists, paramedics), pharmacists, psychologists, social workers, and the person and their family.
+D: nurs-mdt
 H: What makes teams work
 - Shared goals centred on the person.
 - Clear roles and leadership; everyone's contribution valued.
@@ -896,6 +918,7 @@ H: NMC revalidation requirements (every three years)
 - **Health and character declaration**.
 - **Professional indemnity arrangement**.
 - **Confirmation** by an appropriate person, usually your line manager.
+D: nurs-revalidation
 H: Kinds of CPD
 - Participatory: study days, workshops, conferences, simulation, group learning, supervision with learning outcomes.
 - Individual: reading journals, e-learning, writing.

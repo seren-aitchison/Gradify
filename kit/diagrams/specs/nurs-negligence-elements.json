@@ -50,5 +50,12 @@
    "note": "a reasonably foreseeable type of harm"
   }
  ],
- "end": "Each element proved on the balance of probabilities"
+ "end": "Each element proved on the balance of probabilities",
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Duty of care",
+   "unit": "u01"
+  }
+ ]
 }

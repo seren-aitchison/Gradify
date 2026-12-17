@@ -1,0 +1,68 @@
+{
+ "id": "nurs-nursing-timeline",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "History and development of nursing",
+ "title": "From the first register to the degree",
+ "caption": "Each step moved nursing further from obedience and apprenticeship towards a graduate, regulated and accountable profession.",
+ "alt": "A timeline of seven events: 1919, the Nurses Registration Act creates the first register; 1948, the NHS is founded; 1983, the UKCC replaces the earlier councils; 1989, Project 2000 moves education into higher education; 2002, the NMC replaces the UKCC; 2013, all new nurses qualify with a degree; 2019, nursing associates join the register in England.",
+ "description": [
+  "1919: Nurses Registration Act: the first register.",
+  "1948: the NHS is founded.",
+  "1983: the UKCC replaces the earlier councils.",
+  "1989: Project 2000 moves education into universities.",
+  "2002: the NMC replaces the UKCC.",
+  "2013: all new nurses qualify with a degree.",
+  "2019: nursing associates join the register (England)."
+ ],
+ "terms": [
+  "Nurses Registration Act 1919",
+  "1948",
+  "UKCC",
+  "Project 2000",
+  "2002",
+  "2013",
+  "nursing associates"
+ ],
+ "kind": "chain",
+ "expect": [
+  "1919",
+  "1948",
+  "1983",
+  "1989",
+  "2002",
+  "2013",
+  "2019"
+ ],
+ "steps": [
+  {
+   "label": "1919",
+   "note": "first register"
+  },
+  {
+   "label": "1948",
+   "note": "NHS founded"
+  },
+  {
+   "label": "1983",
+   "note": "UKCC"
+  },
+  {
+   "label": "1989",
+   "note": "Project 2000: university"
+  },
+  {
+   "label": "2002",
+   "note": "NMC"
+  },
+  {
+   "label": "2013",
+   "note": "degree for all"
+  },
+  {
+   "label": "2019",
+   "note": "nursing associates registered"
+  }
+ ]
+}

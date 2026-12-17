@@ -1,0 +1,85 @@
+{
+ "id": "nurs-echr-articles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Human rights",
+ "title": "Convention rights most relevant to care",
+ "caption": "The Human Rights Act 1998 makes these enforceable against public bodies, including NHS organisations. Everyday care can engage them: leaving someone in soiled bedding can engage Article 3.",
+ "alt": "Six boxes. Article 2, right to life; Article 3, freedom from inhuman or degrading treatment; Article 5, right to liberty; Article 8, private and family life; Article 9, thought, conscience and religion; Article 14, no discrimination in these rights.",
+ "description": [
+  "Article 2: right to life, including positive duties to protect it.",
+  "Article 3: no torture or inhuman or degrading treatment: neglect can engage it.",
+  "Article 5: liberty: deprivation must be lawful.",
+  "Article 8: private and family life: privacy, dignity, confidentiality, family contact.",
+  "Article 9: thought, conscience and religion.",
+  "Article 14: no discrimination in enjoying these rights."
+ ],
+ "terms": [
+  "Article 2",
+  "Article 3",
+  "Article 5",
+  "Article 8",
+  "Article 9",
+  "Article 14",
+  "degrading treatment",
+  "liberty",
+  "private and family life"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 86,
+ "expect": [
+  "Article 2",
+  "Article 3",
+  "Article 5",
+  "Article 8",
+  "Article 9",
+  "Article 14"
+ ],
+ "blocks": [
+  {
+   "label": "Article 2",
+   "col": 0,
+   "row": 0,
+   "note": "right to life",
+   "colour": "bad"
+  },
+  {
+   "label": "Article 3",
+   "col": 1,
+   "row": 0,
+   "note": "no inhuman or degrading treatment",
+   "colour": "a3"
+  },
+  {
+   "label": "Article 5",
+   "col": 2,
+   "row": 0,
+   "note": "liberty: deprivation must be lawful",
+   "colour": "a5"
+  },
+  {
+   "label": "Article 8",
+   "col": 0,
+   "row": 1,
+   "note": "privacy, dignity, family life",
+   "colour": "a1"
+  },
+  {
+   "label": "Article 9",
+   "col": 1,
+   "row": 1,
+   "note": "thought, conscience, religion",
+   "colour": "a4"
+  },
+  {
+   "label": "Article 14",
+   "col": 2,
+   "row": 1,
+   "note": "no discrimination in these rights",
+   "colour": "a2"
+  }
+ ]
+}

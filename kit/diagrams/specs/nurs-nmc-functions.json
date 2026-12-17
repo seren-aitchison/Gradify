@@ -1,0 +1,56 @@
+{
+ "id": "nurs-nmc-functions",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "The NMC and professional regulation",
+ "title": "What the NMC does",
+ "caption": "Every function serves one purpose: protecting the public. The NMC's powers come from the Nursing and Midwifery Order 2001.",
+ "alt": "Protecting the public in the centre, with five functions around it: setting standards; keeping the register; quality-assuring education; revalidation every three years; and fitness to practise.",
+ "description": [
+  "Sets standards: the Code, proficiency, education and supervision.",
+  "Keeps the register.",
+  "Quality-assures education programmes.",
+  "Revalidation every three years.",
+  "Fitness to practise: investigates concerns; can impose sanctions."
+ ],
+ "terms": [
+  "Sets standards",
+  "Keeps the register",
+  "Quality-assures education",
+  "Revalidation",
+  "Fitness to practise",
+  "Nursing and Midwifery Order 2001"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Protect the public",
+  "note": "Nursing and Midwifery Order 2001"
+ },
+ "arms": [
+  {
+   "label": "Set standards",
+   "note": "the Code, proficiencies",
+   "dir": 0
+  },
+  {
+   "label": "Keep the register",
+   "dir": 72
+  },
+  {
+   "label": "Quality-assure education",
+   "dir": 144
+  },
+  {
+   "label": "Revalidation",
+   "note": "every three years",
+   "dir": 216
+  },
+  {
+   "label": "Fitness to practise",
+   "note": "investigate; sanctions",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "nurs-good-record",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Documentation",
+ "title": "What makes a good record (NMC Code 10)",
+ "caption": "A record should let anyone reading it later see what happened, when, why and who did it. If it isn't written down, it is hard to show it was done.",
+ "alt": "A good record in the centre, with six features: completed at the time; clear and factual; identifies risks and actions; attributable, dated, timed and signed; errors corrected so the original remains readable; and kept securely.",
+ "description": [
+  "At the time, or as soon as possible, with any delay recorded.",
+  "Clear, accurate, factual: no jargon, speculation or offensive comments.",
+  "Identifies risks or problems and the action taken.",
+  "Attributable: dated, timed, signed, with name and role.",
+  "Errors corrected so the original stays readable.",
+  "Kept securely."
+ ],
+ "terms": [
+  "at the time",
+  "factual",
+  "jargon",
+  "risks or problems",
+  "Attributable",
+  "dated, timed, signed",
+  "errors corrected",
+  "Kept securely"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "A good record",
+  "note": "NMC Code 10"
+ },
+ "arms": [
+  {
+   "label": "At the time",
+   "note": "any delay recorded",
+   "dir": 0
+  },
+  {
+   "label": "Factual",
+   "note": "no jargon or speculation",
+   "dir": 60
+  },
+  {
+   "label": "Risks and actions",
+   "dir": 120
+  },
+  {
+   "label": "Attributable",
+   "note": "dated, timed, signed",
+   "dir": 180
+  },
+  {
+   "label": "Errors readable",
+   "note": "corrected, not erased",
+   "dir": 240
+  },
+  {
+   "label": "Secure",
+   "dir": 300
+  }
+ ]
+}

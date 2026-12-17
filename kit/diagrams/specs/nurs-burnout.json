@@ -1,0 +1,43 @@
+{
+ "id": "nurs-burnout",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Professional resilience",
+ "title": "The three dimensions of burnout",
+ "caption": "Burnout is more than tiredness. Recognising these signs early, in yourself and colleagues, is a cue to seek support.",
+ "alt": "Burnout in the centre with three dimensions: emotional exhaustion; depersonalisation; and a reduced sense of achievement.",
+ "description": [
+  "Emotional exhaustion.",
+  "Depersonalisation: feeling detached from patients.",
+  "Reduced sense of achievement."
+ ],
+ "terms": [
+  "Burnout",
+  "emotional exhaustion",
+  "depersonalisation",
+  "reduced sense of achievement"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Burnout",
+  "note": "seek support early"
+ },
+ "arms": [
+  {
+   "label": "Emotional exhaustion",
+   "dir": 0
+  },
+  {
+   "label": "Depersonalisation",
+   "note": "detached from patients",
+   "dir": 120
+  },
+  {
+   "label": "Reduced achievement",
+   "note": "\"nothing I do matters\"",
+   "dir": 240
+  }
+ ]
+}

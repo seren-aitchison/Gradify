@@ -473,7 +473,7 @@ function radial(spec, W, narrow) {
   let s = title(spec, W);
   const y0 = pad(spec) + 2, inward = spec.inward !== false;
   const hub = (cx, cy, w) => { const c = card(cx - w / 2, cy, w, spec.centre.label, spec.centre.note, { size: size + 0.5, colour: "a2", fill: 0.16, minH: 70 }); return { ...c, cx, cy: cy + c.h / 2, w }; };
-  const arm = (a, cx, cy, w, i) => { const c = card(cx - w / 2, cy, w, a.label, a.note, { size, colour: a.colour || ["a1", "a5", "a4", "a3"][i % 4], minH: 60 }); return { ...c, cx, cy: cy + c.h / 2, w }; };
+  const arm = (a, cx, cy, w, i) => { const c = card(cx - w / 2, cy, w, a.label, a.note, { size, colour: a.colour || ["a1", "a5", "a4", "a3"][i % 4], minH: narrow ? 44 : 60 }); return { ...c, cx, cy: cy + c.h / 2, w }; };
   if (cross && !narrow) {
     const aw = 190, hw = 190, side = (W - 16 - hw - 2 * 70) / 2, sw = Math.min(190, Math.max(150, side + 40));
     const top = arms.findIndex((a) => a.dir === "top"), bot = arms.findIndex((a) => a.dir === "bottom"), lef = arms.findIndex((a) => a.dir === "left"), rig = arms.findIndex((a) => a.dir === "right");

@@ -1,0 +1,107 @@
+{
+ "id": "nurs-protected-characteristics",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Equality, diversity and inclusion",
+ "title": "The nine protected characteristics",
+ "caption": "The Equality Act 2010 protects people from discrimination because of any of these. It also requires reasonable adjustments for disabled people.",
+ "alt": "Nine boxes: age; disability; gender reassignment; marriage and civil partnership; pregnancy and maternity; race; religion or belief; sex; and sexual orientation.",
+ "description": [
+  "Age.",
+  "Disability.",
+  "Gender reassignment.",
+  "Marriage and civil partnership.",
+  "Pregnancy and maternity.",
+  "Race.",
+  "Religion or belief.",
+  "Sex.",
+  "Sexual orientation.",
+  "Prohibited: direct and indirect discrimination, harassment and victimisation."
+ ],
+ "terms": [
+  "Equality Act 2010",
+  "age",
+  "disability",
+  "gender reassignment",
+  "marriage and civil partnership",
+  "pregnancy and maternity",
+  "race",
+  "religion or belief",
+  "sex",
+  "sexual orientation"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "expect": [
+  "Age",
+  "Disability",
+  "Gender reassignment",
+  "Marriage and civil partnership",
+  "Pregnancy and maternity",
+  "Race",
+  "Religion or belief",
+  "Sex",
+  "Sexual orientation"
+ ],
+ "blocks": [
+  {
+   "label": "Age",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Disability",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Gender reassignment",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Marriage and civil partnership",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pregnancy and maternity",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Race",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Religion or belief",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sex",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Sexual orientation",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

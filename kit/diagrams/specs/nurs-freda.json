@@ -1,0 +1,53 @@
+{
+ "id": "nurs-freda",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Human rights",
+ "title": "FREDA: human rights in everyday care",
+ "caption": "FREDA turns the Convention rights into five questions to ask about any care decision.",
+ "alt": "Five principles around a care decision: fairness, respect, equality, dignity and autonomy.",
+ "description": [
+  "Fairness.",
+  "Respect.",
+  "Equality.",
+  "Dignity.",
+  "Autonomy."
+ ],
+ "terms": [
+  "FREDA",
+  "Fairness",
+  "Respect",
+  "Equality",
+  "Dignity",
+  "Autonomy"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "A care decision",
+  "note": "is it FREDA?"
+ },
+ "arms": [
+  {
+   "label": "Fairness",
+   "dir": 0
+  },
+  {
+   "label": "Respect",
+   "dir": 72
+  },
+  {
+   "label": "Equality",
+   "dir": 144
+  },
+  {
+   "label": "Dignity",
+   "dir": 216
+  },
+  {
+   "label": "Autonomy",
+   "dir": 288
+  }
+ ]
+}

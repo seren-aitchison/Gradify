@@ -1,0 +1,64 @@
+{
+ "id": "nurs-four-fields",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Introduction to nursing",
+ "title": "The four fields of nursing",
+ "caption": "Every UK nursing degree prepares students for one field (or two, on dual-field courses), but all share the same Code and standards of proficiency. Midwifery is a separate profession, not a field of nursing.",
+ "alt": "Four boxes: adult nursing; children's nursing, for children, young people and families; learning disabilities nursing; and mental health nursing.",
+ "description": [
+  "Adult nursing.",
+  "Children's nursing: children, young people and families.",
+  "Learning disabilities nursing.",
+  "Mental health nursing.",
+  "Midwifery is a separate profession with its own part of the register."
+ ],
+ "terms": [
+  "Adult nursing",
+  "Children's nursing",
+  "Learning disabilities nursing",
+  "Mental health nursing",
+  "Midwifery is a separate profession"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "expect": [
+  "Adult",
+  "Children's",
+  "Learning disabilities",
+  "Mental health"
+ ],
+ "blocks": [
+  {
+   "label": "Adult",
+   "col": 0,
+   "row": 0,
+   "note": "adults across all settings",
+   "colour": "a1"
+  },
+  {
+   "label": "Children's",
+   "col": 1,
+   "row": 0,
+   "note": "children, young people and families",
+   "colour": "a3"
+  },
+  {
+   "label": "Learning disabilities",
+   "col": 2,
+   "row": 0,
+   "note": "people with learning disabilities",
+   "colour": "a4"
+  },
+  {
+   "label": "Mental health",
+   "col": 3,
+   "row": 0,
+   "note": "people with mental health needs",
+   "colour": "a5"
+  }
+ ]
+}

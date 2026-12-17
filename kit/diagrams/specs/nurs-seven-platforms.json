@@ -90,5 +90,12 @@
    "note": "communication skills; nursing procedures",
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Introduction to nursing",
+   "unit": "u01"
+  }
  ]
 }

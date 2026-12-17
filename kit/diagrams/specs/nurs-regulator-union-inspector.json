@@ -1,0 +1,57 @@
+{
+ "id": "nurs-regulator-union-inspector",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "The nursing profession",
+ "title": "Regulator, union or inspector?",
+ "caption": "Three kinds of body with different jobs. The NMC exists to protect the public, not to represent nurses; that is what professional bodies and unions do.",
+ "alt": "Three columns. The regulator, the NMC: protects the public by regulating individual nurses. Professional bodies and unions, such as the RCN, UNISON and Unite: represent and support members. System regulators, such as the CQC in England: inspect services, not individuals.",
+ "description": [
+  "Regulator (NMC): protects the public; regulates individuals.",
+  "Professional bodies and trade unions (RCN, UNISON, Unite): represent and support nurses.",
+  "System regulators (CQC, Healthcare Improvement Scotland, Healthcare Inspectorate Wales, RQIA): inspect services."
+ ],
+ "terms": [
+  "Regulator",
+  "protects the public",
+  "Royal College of Nursing",
+  "UNISON",
+  "Unite",
+  "System regulators",
+  "Care Quality Commission",
+  "inspect services, not individuals"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "expect": [
+  "Regulator: NMC",
+  "Professional bodies and unions",
+  "System regulators"
+ ],
+ "blocks": [
+  {
+   "label": "Regulator: NMC",
+   "col": 0,
+   "row": 0,
+   "note": "protects the public; regulates individual nurses",
+   "colour": "a1"
+  },
+  {
+   "label": "Professional bodies and unions",
+   "col": 1,
+   "row": 0,
+   "note": "RCN, UNISON, Unite: represent and support members",
+   "colour": "a4"
+  },
+  {
+   "label": "System regulators",
+   "col": 2,
+   "row": 0,
+   "note": "CQC and equivalents: inspect services, not people",
+   "colour": "a3"
+  }
+ ]
+}

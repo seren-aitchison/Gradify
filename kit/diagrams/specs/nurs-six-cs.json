@@ -1,0 +1,60 @@
+{
+ "id": "nurs-six-cs",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Professional identity",
+ "title": "The 6Cs",
+ "caption": "Introduced in England in 2012 to describe the values behind good care. They are a shared language for what patients should be able to expect.",
+ "alt": "Six values around the nurse: care, compassion, competence, communication, courage and commitment.",
+ "description": [
+  "Care.",
+  "Compassion.",
+  "Competence.",
+  "Communication.",
+  "Courage: speaking up for safety.",
+  "Commitment."
+ ],
+ "terms": [
+  "6Cs",
+  "care",
+  "compassion",
+  "competence",
+  "communication",
+  "courage",
+  "commitment"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "The 6Cs",
+  "note": "values behind good care"
+ },
+ "arms": [
+  {
+   "label": "Care",
+   "dir": 0
+  },
+  {
+   "label": "Compassion",
+   "dir": 60
+  },
+  {
+   "label": "Competence",
+   "dir": 120
+  },
+  {
+   "label": "Communication",
+   "dir": 180
+  },
+  {
+   "label": "Courage",
+   "note": "speak up for safety",
+   "dir": 240
+  },
+  {
+   "label": "Commitment",
+   "dir": 300
+  }
+ ]
+}

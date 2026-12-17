@@ -117544,7 +117544,13 @@
   ],
   "course": "nursing",
   "lesson": "The seven NMC platforms",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Introduction to nursing",
+    "unit": "u01"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -117557,6 +117563,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Introduction to nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -120352,7 +120363,13 @@
   ],
   "course": "nursing",
   "lesson": "Negligence",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Duty of care",
+    "unit": "u01"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -120365,6 +120382,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Duty of care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123652,7 +123674,7 @@
    {
     "course": "nursing",
     "lesson": "Patient advocacy",
-    "unit": "u07"
+    "unit": "u01"
    }
   ],
   "renderer": "blocks",
@@ -123671,7 +123693,7 @@
    {
     "name": "also placed in nursing: Patient advocacy",
     "ok": true,
-    "detail": "kit/courses/nursing/notes/u07.js"
+    "detail": "kit/courses/nursing/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124111,7 +124133,7 @@
    {
     "course": "nursing",
     "lesson": "Patient advocacy",
-    "unit": "u07"
+    "unit": "u01"
    }
   ],
   "renderer": "blocks",
@@ -124130,7 +124152,7 @@
    {
     "name": "also placed in nursing: Patient advocacy",
     "ok": true,
-    "detail": "kit/courses/nursing/notes/u07.js"
+    "detail": "kit/courses/nursing/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126600,7 +126622,13 @@
   ],
   "course": "nursing",
   "lesson": "Regulatory investigations",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "The NMC and professional regulation",
+    "unit": "u01"
+   }
+  ],
   "renderer": "layers",
   "status": "validated",
   "review": null,
@@ -126613,6 +126641,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: The NMC and professional regulation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134664,7 +134697,13 @@
   ],
   "course": "nursing",
   "lesson": "Multidisciplinary care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Multidisciplinary working",
+    "unit": "u01"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -134677,6 +134716,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Multidisciplinary working",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -136268,6 +136312,871 @@
     "name": "arms are distinct and none repeats the hub",
     "ok": true,
     "detail": "Head up 30–45°, Oral care, Daily sedation hold, Subglottic drainage"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-acp-pillars": {
+  "title": "The four pillars of advanced practice",
+  "caption": "Advanced clinical practitioners work with more autonomy, and across all four pillars rather than clinical practice alone.",
+  "alt": "Four boxes: clinical practice; leadership and management; education; and research.",
+  "description": [
+   "Clinical practice.",
+   "Leadership and management.",
+   "Education.",
+   "Research.",
+   "The advanced practitioner title is not separately regulated by the NMC."
+  ],
+  "course": "nursing",
+  "lesson": "Scope of practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Scope of practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Clinical practice, Education, Leadership and management, Research"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-burnout": {
+  "title": "The three dimensions of burnout",
+  "caption": "Burnout is more than tiredness. Recognising these signs early, in yourself and colleagues, is a cue to seek support.",
+  "alt": "Burnout in the centre with three dimensions: emotional exhaustion; depersonalisation; and a reduced sense of achievement.",
+  "description": [
+   "Emotional exhaustion.",
+   "Depersonalisation: feeling detached from patients.",
+   "Reduced sense of achievement."
+  ],
+  "course": "nursing",
+  "lesson": "Professional resilience",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Professional resilience"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Emotional exhaustion, Depersonalisation, Reduced achievement"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-echr-articles": {
+  "title": "Convention rights most relevant to care",
+  "caption": "The Human Rights Act 1998 makes these enforceable against public bodies, including NHS organisations. Everyday care can engage them: leaving someone in soiled bedding can engage Article 3.",
+  "alt": "Six boxes. Article 2, right to life; Article 3, freedom from inhuman or degrading treatment; Article 5, right to liberty; Article 8, private and family life; Article 9, thought, conscience and religion; Article 14, no discrimination in these rights.",
+  "description": [
+   "Article 2: right to life, including positive duties to protect it.",
+   "Article 3: no torture or inhuman or degrading treatment: neglect can engage it.",
+   "Article 5: liberty: deprivation must be lawful.",
+   "Article 8: private and family life: privacy, dignity, confidentiality, family contact.",
+   "Article 9: thought, conscience and religion.",
+   "Article 14: no discrimination in enjoying these rights."
+  ],
+  "course": "nursing",
+  "lesson": "Human rights",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Human rights"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Article 14, Article 2, Article 3, Article 5, Article 8, Article 9"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-four-fields": {
+  "title": "The four fields of nursing",
+  "caption": "Every UK nursing degree prepares students for one field (or two, on dual-field courses), but all share the same Code and standards of proficiency. Midwifery is a separate profession, not a field of nursing.",
+  "alt": "Four boxes: adult nursing; children's nursing, for children, young people and families; learning disabilities nursing; and mental health nursing.",
+  "description": [
+   "Adult nursing.",
+   "Children's nursing: children, young people and families.",
+   "Learning disabilities nursing.",
+   "Mental health nursing.",
+   "Midwifery is a separate profession with its own part of the register."
+  ],
+  "course": "nursing",
+  "lesson": "Introduction to nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Introduction to nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Adult, Children's, Learning disabilities, Mental health"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-freda": {
+  "title": "FREDA: human rights in everyday care",
+  "caption": "FREDA turns the Convention rights into five questions to ask about any care decision.",
+  "alt": "Five principles around a care decision: fairness, respect, equality, dignity and autonomy.",
+  "description": [
+   "Fairness.",
+   "Respect.",
+   "Equality.",
+   "Dignity.",
+   "Autonomy."
+  ],
+  "course": "nursing",
+  "lesson": "Human rights",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Human rights"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fairness, Respect, Equality, Dignity, Autonomy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-good-record": {
+  "title": "What makes a good record (NMC Code 10)",
+  "caption": "A record should let anyone reading it later see what happened, when, why and who did it. If it isn't written down, it is hard to show it was done.",
+  "alt": "A good record in the centre, with six features: completed at the time; clear and factual; identifies risks and actions; attributable, dated, timed and signed; errors corrected so the original remains readable; and kept securely.",
+  "description": [
+   "At the time, or as soon as possible, with any delay recorded.",
+   "Clear, accurate, factual: no jargon, speculation or offensive comments.",
+   "Identifies risks or problems and the action taken.",
+   "Attributable: dated, timed, signed, with name and role.",
+   "Errors corrected so the original stays readable.",
+   "Kept securely."
+  ],
+  "course": "nursing",
+  "lesson": "Documentation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Documentation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "At the time, Factual, Risks and actions, Attributable, Errors readable, Secure"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nmc-functions": {
+  "title": "What the NMC does",
+  "caption": "Every function serves one purpose: protecting the public. The NMC's powers come from the Nursing and Midwifery Order 2001.",
+  "alt": "Protecting the public in the centre, with five functions around it: setting standards; keeping the register; quality-assuring education; revalidation every three years; and fitness to practise.",
+  "description": [
+   "Sets standards: the Code, proficiency, education and supervision.",
+   "Keeps the register.",
+   "Quality-assures education programmes.",
+   "Revalidation every three years.",
+   "Fitness to practise: investigates concerns; can impose sanctions."
+  ],
+  "course": "nursing",
+  "lesson": "The NMC and professional regulation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: The NMC and professional regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Set standards, Keep the register, Quality-assure education, Revalidation, Fitness to practise"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nursing-timeline": {
+  "title": "From the first register to the degree",
+  "caption": "Each step moved nursing further from obedience and apprenticeship towards a graduate, regulated and accountable profession.",
+  "alt": "A timeline of seven events: 1919, the Nurses Registration Act creates the first register; 1948, the NHS is founded; 1983, the UKCC replaces the earlier councils; 1989, Project 2000 moves education into higher education; 2002, the NMC replaces the UKCC; 2013, all new nurses qualify with a degree; 2019, nursing associates join the register in England.",
+  "description": [
+   "1919: Nurses Registration Act: the first register.",
+   "1948: the NHS is founded.",
+   "1983: the UKCC replaces the earlier councils.",
+   "1989: Project 2000 moves education into universities.",
+   "2002: the NMC replaces the UKCC.",
+   "2013: all new nurses qualify with a degree.",
+   "2019: nursing associates join the register (England)."
+  ],
+  "course": "nursing",
+  "lesson": "History and development of nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: History and development of nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "1919 → 1948 → 1983 → 1989 → 2002 → 2013 → 2019"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-protected-characteristics": {
+  "title": "The nine protected characteristics",
+  "caption": "The Equality Act 2010 protects people from discrimination because of any of these. It also requires reasonable adjustments for disabled people.",
+  "alt": "Nine boxes: age; disability; gender reassignment; marriage and civil partnership; pregnancy and maternity; race; religion or belief; sex; and sexual orientation.",
+  "description": [
+   "Age.",
+   "Disability.",
+   "Gender reassignment.",
+   "Marriage and civil partnership.",
+   "Pregnancy and maternity.",
+   "Race.",
+   "Religion or belief.",
+   "Sex.",
+   "Sexual orientation.",
+   "Prohibited: direct and indirect discrimination, harassment and victimisation."
+  ],
+  "course": "nursing",
+  "lesson": "Equality, diversity and inclusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Equality, diversity and inclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Age, Disability, Gender reassignment, Marriage and civil partnership, Pregnancy and maternity, Race, Religion or belief, Sex, Sexual orientation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-record-lifecycle": {
+  "title": "The life of a record",
+  "caption": "Records exist for continuity of care and as evidence. Rules apply at every stage, from who may open them to how long they are kept.",
+  "alt": "A chain of four stages: access, only for legitimate purposes, and people can see their own records; retention, for set periods such as usually eight years after treatment ends for adults in England; transfer, through secure systems; and disposal, secure destruction when retention ends.",
+  "description": [
+   "Access: legitimate purposes only; people can see their own records.",
+   "Retention: set periods (adult records in England usually eight years after treatment ends; longer for children).",
+   "Transfer: secure systems when records move with the person.",
+   "Disposal: secure destruction when retention ends."
+  ],
+  "course": "nursing",
+  "lesson": "Record keeping",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Record keeping"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Access → Retention → Transfer → Disposal"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-regulator-union-inspector": {
+  "title": "Regulator, union or inspector?",
+  "caption": "Three kinds of body with different jobs. The NMC exists to protect the public, not to represent nurses; that is what professional bodies and unions do.",
+  "alt": "Three columns. The regulator, the NMC: protects the public by regulating individual nurses. Professional bodies and unions, such as the RCN, UNISON and Unite: represent and support members. System regulators, such as the CQC in England: inspect services, not individuals.",
+  "description": [
+   "Regulator (NMC): protects the public; regulates individuals.",
+   "Professional bodies and trade unions (RCN, UNISON, Unite): represent and support nurses.",
+   "System regulators (CQC, Healthcare Improvement Scotland, Healthcare Inspectorate Wales, RQIA): inspect services."
+  ],
+  "course": "nursing",
+  "lesson": "The nursing profession",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: The nursing profession"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Professional bodies and unions, Regulator: NMC, System regulators"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-resilience-support": {
+  "title": "Support for resilience at three levels",
+  "caption": "Resilience isn't only individual. Team and organisational support matter as much, and a just and learning culture underpins the rest.",
+  "alt": "Three stacked levels: individual, such as sleep, breaks, boundaries, reflection and asking for help early; team, such as debriefs, peer support, restorative supervision and Schwartz Rounds; organisational, such as safe staffing, a just and learning culture, occupational health and psychological support.",
+  "description": [
+   "Individual: sleep, breaks, nutrition, exercise, boundaries, reflection, seeking help early.",
+   "Team: debriefs, peer support, restorative supervision, Schwartz Rounds.",
+   "Organisational: safe staffing, a just and learning culture, occupational health, psychological support."
+  ],
+  "course": "nursing",
+  "lesson": "Professional resilience",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Professional resilience"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Individual > Team > Organisational"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-revalidation": {
+  "title": "NMC revalidation, every three years",
+  "caption": "Revalidation shows you remain fit to practise. Keep the evidence in a portfolio without patient-identifiable information.",
+  "alt": "Eight requirements: 450 practice hours; 35 hours of CPD, at least 20 participatory; five pieces of practice-related feedback; five written reflective accounts; a reflective discussion with another registrant; a health and character declaration; a professional indemnity arrangement; and confirmation, usually by your line manager.",
+  "description": [
+   "450 practice hours (900 for nurse and midwife).",
+   "35 hours of CPD, at least 20 participatory.",
+   "Five pieces of practice-related feedback.",
+   "Five written reflective accounts, linked to the Code.",
+   "A reflective discussion with another NMC registrant.",
+   "Health and character declaration.",
+   "Professional indemnity arrangement.",
+   "Confirmation by an appropriate person."
+  ],
+  "course": "nursing",
+  "lesson": "Continuing professional development",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Continuing professional development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "35 hours CPD, 450 hours, 5 feedback, 5 reflections, Confirmation, Health and character, Indemnity, Reflective discussion"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-scope-sources": {
+  "title": "What sets your scope of practice",
+  "caption": "Your scope is the overlap of all four: being registered doesn't on its own authorise a skill your employer hasn't trained and authorised you for, and the law limits some tasks to particular registrants.",
+  "alt": "Four stacked layers that together set scope: registration and proficiencies; additional education and assessed competence; job description and employer policies; and the law, such as prescribing only by annotated prescribers.",
+  "description": [
+   "Registration and the proficiencies at the point of registration.",
+   "Additional education and assessed competence: cannulation, prescribing, advanced practice.",
+   "Job description and employer policies and procedures.",
+   "The law: only annotated nurse prescribers may prescribe."
+  ],
+  "course": "nursing",
+  "lesson": "Scope of practice",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Scope of practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Registration > Education and competence > Job and policies > The law"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-six-cs": {
+  "title": "The 6Cs",
+  "caption": "Introduced in England in 2012 to describe the values behind good care. They are a shared language for what patients should be able to expect.",
+  "alt": "Six values around the nurse: care, compassion, competence, communication, courage and commitment.",
+  "description": [
+   "Care.",
+   "Compassion.",
+   "Competence.",
+   "Communication.",
+   "Courage: speaking up for safety.",
+   "Commitment."
+  ],
+  "course": "nursing",
+  "lesson": "Professional identity",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Professional identity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Care, Compassion, Competence, Communication, Courage, Commitment"
    },
    {
     "name": "no two arms share a side",

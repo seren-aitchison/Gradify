@@ -1,0 +1,54 @@
+{
+ "id": "nurs-scope-sources",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Scope of practice",
+ "title": "What sets your scope of practice",
+ "caption": "Your scope is the overlap of all four: being registered doesn't on its own authorise a skill your employer hasn't trained and authorised you for, and the law limits some tasks to particular registrants.",
+ "alt": "Four stacked layers that together set scope: registration and proficiencies; additional education and assessed competence; job description and employer policies; and the law, such as prescribing only by annotated prescribers.",
+ "description": [
+  "Registration and the proficiencies at the point of registration.",
+  "Additional education and assessed competence: cannulation, prescribing, advanced practice.",
+  "Job description and employer policies and procedures.",
+  "The law: only annotated nurse prescribers may prescribe."
+ ],
+ "terms": [
+  "registration",
+  "Additional education and assessed competence",
+  "job description",
+  "policies and procedures",
+  "law",
+  "annotated nurse prescribers"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Registration",
+  "Education and competence",
+  "Job and policies",
+  "The law"
+ ],
+ "items": [
+  {
+   "label": "Registration",
+   "detail": "proficiencies at the point of registration",
+   "colour": "a1"
+  },
+  {
+   "label": "Education and competence",
+   "detail": "extra training, assessed: e.g. cannulation",
+   "colour": "a4"
+  },
+  {
+   "label": "Job and policies",
+   "detail": "job description; employer procedures",
+   "colour": "a5"
+  },
+  {
+   "label": "The law",
+   "detail": "e.g. only annotated prescribers prescribe",
+   "colour": "a3"
+  }
+ ]
+}

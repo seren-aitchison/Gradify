@@ -1,0 +1,50 @@
+{
+ "id": "nurs-resilience-support",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Professional resilience",
+ "title": "Support for resilience at three levels",
+ "caption": "Resilience isn't only individual. Team and organisational support matter as much, and a just and learning culture underpins the rest.",
+ "alt": "Three stacked levels: individual, such as sleep, breaks, boundaries, reflection and asking for help early; team, such as debriefs, peer support, restorative supervision and Schwartz Rounds; organisational, such as safe staffing, a just and learning culture, occupational health and psychological support.",
+ "description": [
+  "Individual: sleep, breaks, nutrition, exercise, boundaries, reflection, seeking help early.",
+  "Team: debriefs, peer support, restorative supervision, Schwartz Rounds.",
+  "Organisational: safe staffing, a just and learning culture, occupational health, psychological support."
+ ],
+ "terms": [
+  "Individual",
+  "Team",
+  "Organisational",
+  "debriefs",
+  "Schwartz Rounds",
+  "restorative supervision",
+  "safe staffing",
+  "just and learning culture",
+  "occupational health"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Individual",
+  "Team",
+  "Organisational"
+ ],
+ "items": [
+  {
+   "label": "Individual",
+   "detail": "sleep, breaks, boundaries, reflection, help early",
+   "colour": "a1"
+  },
+  {
+   "label": "Team",
+   "detail": "debriefs, peer support, Schwartz Rounds",
+   "colour": "a4"
+  },
+  {
+   "label": "Organisational",
+   "detail": "safe staffing, just culture, occupational health",
+   "colour": "a5"
+  }
+ ]
+}

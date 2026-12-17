@@ -1,0 +1,103 @@
+{
+ "id": "nurs-revalidation",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Continuing professional development",
+ "title": "NMC revalidation, every three years",
+ "caption": "Revalidation shows you remain fit to practise. Keep the evidence in a portfolio without patient-identifiable information.",
+ "alt": "Eight requirements: 450 practice hours; 35 hours of CPD, at least 20 participatory; five pieces of practice-related feedback; five written reflective accounts; a reflective discussion with another registrant; a health and character declaration; a professional indemnity arrangement; and confirmation, usually by your line manager.",
+ "description": [
+  "450 practice hours (900 for nurse and midwife).",
+  "35 hours of CPD, at least 20 participatory.",
+  "Five pieces of practice-related feedback.",
+  "Five written reflective accounts, linked to the Code.",
+  "A reflective discussion with another NMC registrant.",
+  "Health and character declaration.",
+  "Professional indemnity arrangement.",
+  "Confirmation by an appropriate person."
+ ],
+ "terms": [
+  "450 practice hours",
+  "35 hours of CPD",
+  "20 must be participatory",
+  "Five pieces of practice-related feedback",
+  "Five written reflective accounts",
+  "reflective discussion",
+  "Health and character declaration",
+  "Professional indemnity",
+  "Confirmation"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "expect": [
+  "450 hours",
+  "35 hours CPD",
+  "5 feedback",
+  "5 reflections",
+  "Reflective discussion",
+  "Health and character",
+  "Indemnity",
+  "Confirmation"
+ ],
+ "blocks": [
+  {
+   "label": "450 hours",
+   "col": 0,
+   "row": 0,
+   "note": "of practice",
+   "colour": "a1"
+  },
+  {
+   "label": "35 hours CPD",
+   "col": 1,
+   "row": 0,
+   "note": "20 participatory",
+   "colour": "a4"
+  },
+  {
+   "label": "5 feedback",
+   "col": 2,
+   "row": 0,
+   "note": "practice-related",
+   "colour": "a5"
+  },
+  {
+   "label": "5 reflections",
+   "col": 3,
+   "row": 0,
+   "note": "written, linked to the Code",
+   "colour": "a3"
+  },
+  {
+   "label": "Reflective discussion",
+   "col": 0,
+   "row": 1,
+   "note": "with another registrant",
+   "colour": "a2"
+  },
+  {
+   "label": "Health and character",
+   "col": 1,
+   "row": 1,
+   "note": "declaration",
+   "colour": "a1"
+  },
+  {
+   "label": "Indemnity",
+   "col": 2,
+   "row": 1,
+   "note": "professional arrangement",
+   "colour": "a4"
+  },
+  {
+   "label": "Confirmation",
+   "col": 3,
+   "row": 1,
+   "note": "usually your line manager",
+   "colour": "good"
+  }
+ ]
+}

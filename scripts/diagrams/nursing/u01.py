@@ -182,12 +182,191 @@ B.mk("u01-10", "nurs-candour-steps", "process", "When something goes wrong: the 
      steps=[{"label": "Tell", "note": "the person, or their advocate, carer or family"}, {"label": "Apologise", "note": "not an admission of liability"},
             {"label": "Offer a remedy", "note": "an appropriate remedy or support"}, {"label": "Explain the effects", "note": "short and long term, fully"}])
 
-for lid, why in [("u01-01", "an overview of the nurse's role: the later lessons carry the diagrams"),
-                 ("u01-02", "history told as a narrative; a timeline would repeat the text without adding a relationship"),
-                 ("u01-03", "a definitions lesson; the regulator and professional bodies are drawn in u01-05"),
-                 ("u01-04", "professional identity is reflective; no structure or process to draw"),
-                 ("u01-26", "a list of strategies; the text is clearer than boxes"),
-                 ("u01-27", "advocacy is taught through cases, not a process"),
-                 ("u01-30", "revalidation requirements are a checklist best kept as text")]:
-    B.skip(lid, why)
+B.mk("u01-01", "nurs-four-fields", "blocks", "The four fields of nursing",
+     "Every UK nursing degree prepares students for one field (or two, on dual-field courses), but all share the same Code and standards of proficiency. Midwifery is a separate profession, not a field of nursing.",
+     "Four boxes: adult nursing; children's nursing, for children, young people and families; learning disabilities nursing; and mental health nursing.",
+     ["Adult nursing.", "Children's nursing: children, young people and families.", "Learning disabilities nursing.", "Mental health nursing.", "Midwifery is a separate profession with its own part of the register."],
+     terms=["Adult nursing", "Children's nursing", "Learning disabilities nursing", "Mental health nursing", "Midwifery is a separate profession"],
+     cols=4, rows=1, cover=True, rowH=100, expect=["Adult", "Children's", "Learning disabilities", "Mental health"],
+     blocks=[{"label": "Adult", "col": 0, "row": 0, "note": "adults across all settings", "colour": "a1"},
+             {"label": "Children's", "col": 1, "row": 0, "note": "children, young people and families", "colour": "a3"},
+             {"label": "Learning disabilities", "col": 2, "row": 0, "note": "people with learning disabilities", "colour": "a4"},
+             {"label": "Mental health", "col": 3, "row": 0, "note": "people with mental health needs", "colour": "a5"}])
+B.reuse("u01-01", "nurs-seven-platforms", "The seven platforms of the NMC proficiency standards")
+
+B.mk("u01-02", "nurs-nursing-timeline", "process", "From the first register to the degree",
+     "Each step moved nursing further from obedience and apprenticeship towards a graduate, regulated and accountable profession.",
+     "A timeline of seven events: 1919, the Nurses Registration Act creates the first register; 1948, the NHS is founded; 1983, the UKCC replaces the earlier councils; 1989, Project 2000 moves education into higher education; 2002, the NMC replaces the UKCC; 2013, all new nurses qualify with a degree; 2019, nursing associates join the register in England.",
+     ["1919: Nurses Registration Act: the first register.", "1948: the NHS is founded.", "1983: the UKCC replaces the earlier councils.", "1989: Project 2000 moves education into universities.",
+      "2002: the NMC replaces the UKCC.", "2013: all new nurses qualify with a degree.", "2019: nursing associates join the register (England)."],
+     terms=["Nurses Registration Act 1919", "1948", "UKCC", "Project 2000", "2002", "2013", "nursing associates"],
+     kind="chain", expect=["1919", "1948", "1983", "1989", "2002", "2013", "2019"],
+     steps=[{"label": "1919", "note": "first register"}, {"label": "1948", "note": "NHS founded"}, {"label": "1983", "note": "UKCC"},
+            {"label": "1989", "note": "Project 2000: university"}, {"label": "2002", "note": "NMC"}, {"label": "2013", "note": "degree for all"},
+            {"label": "2019", "note": "nursing associates registered"}])
+
+B.mk("u01-03", "nurs-regulator-union-inspector", "blocks", "Regulator, union or inspector?",
+     "Three kinds of body with different jobs. The NMC exists to protect the public, not to represent nurses; that is what professional bodies and unions do.",
+     "Three columns. The regulator, the NMC: protects the public by regulating individual nurses. Professional bodies and unions, such as the RCN, UNISON and Unite: represent and support members. System regulators, such as the CQC in England: inspect services, not individuals.",
+     ["Regulator (NMC): protects the public; regulates individuals.", "Professional bodies and trade unions (RCN, UNISON, Unite): represent and support nurses.",
+      "System regulators (CQC, Healthcare Improvement Scotland, Healthcare Inspectorate Wales, RQIA): inspect services."],
+     terms=["Regulator", "protects the public", "Royal College of Nursing", "UNISON", "Unite", "System regulators", "Care Quality Commission", "inspect services, not individuals"],
+     cols=3, rows=1, cover=True, rowH=110, expect=["Regulator: NMC", "Professional bodies and unions", "System regulators"],
+     blocks=[{"label": "Regulator: NMC", "col": 0, "row": 0, "note": "protects the public; regulates individual nurses", "colour": "a1"},
+             {"label": "Professional bodies and unions", "col": 1, "row": 0, "note": "RCN, UNISON, Unite: represent and support members", "colour": "a4"},
+             {"label": "System regulators", "col": 2, "row": 0, "note": "CQC and equivalents: inspect services, not people", "colour": "a3"}])
+
+B.mk("u01-04", "nurs-six-cs", "radial", "The 6Cs",
+     "Introduced in England in 2012 to describe the values behind good care. They are a shared language for what patients should be able to expect.",
+     "Six values around the nurse: care, compassion, competence, communication, courage and commitment.",
+     ["Care.", "Compassion.", "Competence.", "Communication.", "Courage: speaking up for safety.", "Commitment."],
+     terms=["6Cs", "care", "compassion", "competence", "communication", "courage", "commitment"],
+     count=7, inward=True,
+     centre={"label": "The 6Cs", "note": "values behind good care"},
+     arms=[{"label": "Care", "dir": 0}, {"label": "Compassion", "dir": 60}, {"label": "Competence", "dir": 120},
+           {"label": "Communication", "dir": 180}, {"label": "Courage", "note": "speak up for safety", "dir": 240}, {"label": "Commitment", "dir": 300}])
+
+B.mk("u01-05", "nurs-nmc-functions", "radial", "What the NMC does",
+     "Every function serves one purpose: protecting the public. The NMC's powers come from the Nursing and Midwifery Order 2001.",
+     "Protecting the public in the centre, with five functions around it: setting standards; keeping the register; quality-assuring education; revalidation every three years; and fitness to practise.",
+     ["Sets standards: the Code, proficiency, education and supervision.", "Keeps the register.", "Quality-assures education programmes.", "Revalidation every three years.", "Fitness to practise: investigates concerns; can impose sanctions."],
+     terms=["Sets standards", "Keeps the register", "Quality-assures education", "Revalidation", "Fitness to practise", "Nursing and Midwifery Order 2001"],
+     count=6, inward=False,
+     centre={"label": "Protect the public", "note": "Nursing and Midwifery Order 2001"},
+     arms=[{"label": "Set standards", "note": "the Code, proficiencies", "dir": 0},
+           {"label": "Keep the register", "dir": 72},
+           {"label": "Quality-assure education", "dir": 144},
+           {"label": "Revalidation", "note": "every three years", "dir": 216},
+           {"label": "Fitness to practise", "note": "investigate; sanctions", "dir": 288}])
+B.reuse("u01-05", "nurs-ftp-sanctions", "NMC sanctions, from least to most severe")
+B.reuse("u01-09", "nurs-negligence-elements", "The four elements of negligence")
+B.reuse("u01-14", "nurs-data-protection-principles", "The data protection principles (UK GDPR)")
+
+B.mk("u01-15", "nurs-good-record", "radial", "What makes a good record (NMC Code 10)",
+     "A record should let anyone reading it later see what happened, when, why and who did it. If it isn't written down, it is hard to show it was done.",
+     "A good record in the centre, with six features: completed at the time; clear and factual; identifies risks and actions; attributable, dated, timed and signed; errors corrected so the original remains readable; and kept securely.",
+     ["At the time, or as soon as possible, with any delay recorded.", "Clear, accurate, factual: no jargon, speculation or offensive comments.", "Identifies risks or problems and the action taken.",
+      "Attributable: dated, timed, signed, with name and role.", "Errors corrected so the original stays readable.", "Kept securely."],
+     terms=["at the time", "factual", "jargon", "risks or problems", "Attributable", "dated, timed, signed", "errors corrected", "Kept securely"],
+     count=7, inward=True,
+     centre={"label": "A good record", "note": "NMC Code 10"},
+     arms=[{"label": "At the time", "note": "any delay recorded", "dir": 0},
+           {"label": "Factual", "note": "no jargon or speculation", "dir": 60},
+           {"label": "Risks and actions", "dir": 120},
+           {"label": "Attributable", "note": "dated, timed, signed", "dir": 180},
+           {"label": "Errors readable", "note": "corrected, not erased", "dir": 240},
+           {"label": "Secure", "dir": 300}])
+
+B.mk("u01-16", "nurs-record-lifecycle", "process", "The life of a record",
+     "Records exist for continuity of care and as evidence. Rules apply at every stage, from who may open them to how long they are kept.",
+     "A chain of four stages: access, only for legitimate purposes, and people can see their own records; retention, for set periods such as usually eight years after treatment ends for adults in England; transfer, through secure systems; and disposal, secure destruction when retention ends.",
+     ["Access: legitimate purposes only; people can see their own records.", "Retention: set periods (adult records in England usually eight years after treatment ends; longer for children).",
+      "Transfer: secure systems when records move with the person.", "Disposal: secure destruction when retention ends."],
+     terms=["Access", "Retention", "eight years", "Transfer", "Disposal", "legitimate purposes", "secure destruction"],
+     kind="chain", expect=["Access", "Retention", "Transfer", "Disposal"],
+     steps=[{"label": "Access", "note": "legitimate purposes only"}, {"label": "Retention", "note": "e.g. 8 years, adults (England)"},
+            {"label": "Transfer", "note": "secure systems"}, {"label": "Disposal", "note": "secure destruction"}])
+B.reuse("u01-17", "nurs-boundary-continuum", "The boundary continuum")
+
+B.mk("u01-19", "nurs-scope-sources", "layers", "What sets your scope of practice",
+     "Your scope is the overlap of all four: being registered doesn't on its own authorise a skill your employer hasn't trained and authorised you for, and the law limits some tasks to particular registrants.",
+     "Four stacked layers that together set scope: registration and proficiencies; additional education and assessed competence; job description and employer policies; and the law, such as prescribing only by annotated prescribers.",
+     ["Registration and the proficiencies at the point of registration.", "Additional education and assessed competence: cannulation, prescribing, advanced practice.",
+      "Job description and employer policies and procedures.", "The law: only annotated nurse prescribers may prescribe."],
+     terms=["registration", "Additional education and assessed competence", "job description", "policies and procedures", "law", "annotated nurse prescribers"],
+     shape="stack", count=4, expect=["Registration", "Education and competence", "Job and policies", "The law"],
+     items=[{"label": "Registration", "detail": "proficiencies at the point of registration", "colour": "a1"},
+            {"label": "Education and competence", "detail": "extra training, assessed: e.g. cannulation", "colour": "a4"},
+            {"label": "Job and policies", "detail": "job description; employer procedures", "colour": "a5"},
+            {"label": "The law", "detail": "e.g. only annotated prescribers prescribe", "colour": "a3"}])
+
+B.mk("u01-19", "nurs-acp-pillars", "blocks", "The four pillars of advanced practice",
+     "Advanced clinical practitioners work with more autonomy, and across all four pillars rather than clinical practice alone.",
+     "Four boxes: clinical practice; leadership and management; education; and research.",
+     ["Clinical practice.", "Leadership and management.", "Education.", "Research.", "The advanced practitioner title is not separately regulated by the NMC."],
+     terms=["four pillars", "clinical practice", "leadership and management", "education", "research", "not separately regulated"],
+     cols=4, rows=1, cover=True, rowH=80, expect=["Clinical practice", "Leadership and management", "Education", "Research"],
+     blocks=[{"label": "Clinical practice", "col": 0, "row": 0, "colour": "a1"}, {"label": "Leadership and management", "col": 1, "row": 0, "colour": "a4"},
+             {"label": "Education", "col": 2, "row": 0, "colour": "a5"}, {"label": "Research", "col": 3, "row": 0, "colour": "a3"}])
+
+B.mk("u01-23", "nurs-protected-characteristics", "blocks", "The nine protected characteristics",
+     "The Equality Act 2010 protects people from discrimination because of any of these. It also requires reasonable adjustments for disabled people.",
+     "Nine boxes: age; disability; gender reassignment; marriage and civil partnership; pregnancy and maternity; race; religion or belief; sex; and sexual orientation.",
+     ["Age.", "Disability.", "Gender reassignment.", "Marriage and civil partnership.", "Pregnancy and maternity.", "Race.", "Religion or belief.", "Sex.", "Sexual orientation.",
+      "Prohibited: direct and indirect discrimination, harassment and victimisation."],
+     terms=["Equality Act 2010", "age", "disability", "gender reassignment", "marriage and civil partnership", "pregnancy and maternity", "race", "religion or belief", "sex", "sexual orientation"],
+     cols=3, rows=3, cover=True, rowH=64, narrowGrid=True, narrowRowH=64,
+     expect=["Age", "Disability", "Gender reassignment", "Marriage and civil partnership", "Pregnancy and maternity", "Race", "Religion or belief", "Sex", "Sexual orientation"],
+     blocks=[{"label": "Age", "col": 0, "row": 0, "colour": "a1"}, {"label": "Disability", "col": 1, "row": 0, "colour": "a4"},
+             {"label": "Gender reassignment", "col": 2, "row": 0, "colour": "a5"}, {"label": "Marriage and civil partnership", "col": 0, "row": 1, "colour": "a3"},
+             {"label": "Pregnancy and maternity", "col": 1, "row": 1, "colour": "a2"}, {"label": "Race", "col": 2, "row": 1, "colour": "a1"},
+             {"label": "Religion or belief", "col": 0, "row": 2, "colour": "a4"}, {"label": "Sex", "col": 1, "row": 2, "colour": "a5"},
+             {"label": "Sexual orientation", "col": 2, "row": 2, "colour": "a3"}])
+
+B.mk("u01-24", "nurs-echr-articles", "blocks", "Convention rights most relevant to care",
+     "The Human Rights Act 1998 makes these enforceable against public bodies, including NHS organisations. Everyday care can engage them: leaving someone in soiled bedding can engage Article 3.",
+     "Six boxes. Article 2, right to life; Article 3, freedom from inhuman or degrading treatment; Article 5, right to liberty; Article 8, private and family life; Article 9, thought, conscience and religion; Article 14, no discrimination in these rights.",
+     ["Article 2: right to life, including positive duties to protect it.", "Article 3: no torture or inhuman or degrading treatment: neglect can engage it.",
+      "Article 5: liberty: deprivation must be lawful.", "Article 8: private and family life: privacy, dignity, confidentiality, family contact.",
+      "Article 9: thought, conscience and religion.", "Article 14: no discrimination in enjoying these rights."],
+     terms=["Article 2", "Article 3", "Article 5", "Article 8", "Article 9", "Article 14", "degrading treatment", "liberty", "private and family life"],
+     cols=3, rows=2, cover=True, rowH=86, expect=["Article 2", "Article 3", "Article 5", "Article 8", "Article 9", "Article 14"],
+     blocks=[{"label": "Article 2", "col": 0, "row": 0, "note": "right to life", "colour": "bad"},
+             {"label": "Article 3", "col": 1, "row": 0, "note": "no inhuman or degrading treatment", "colour": "a3"},
+             {"label": "Article 5", "col": 2, "row": 0, "note": "liberty: deprivation must be lawful", "colour": "a5"},
+             {"label": "Article 8", "col": 0, "row": 1, "note": "privacy, dignity, family life", "colour": "a1"},
+             {"label": "Article 9", "col": 1, "row": 1, "note": "thought, conscience, religion", "colour": "a4"},
+             {"label": "Article 14", "col": 2, "row": 1, "note": "no discrimination in these rights", "colour": "a2"}])
+
+B.mk("u01-24", "nurs-freda", "radial", "FREDA: human rights in everyday care",
+     "FREDA turns the Convention rights into five questions to ask about any care decision.",
+     "Five principles around a care decision: fairness, respect, equality, dignity and autonomy.",
+     ["Fairness.", "Respect.", "Equality.", "Dignity.", "Autonomy."],
+     terms=["FREDA", "Fairness", "Respect", "Equality", "Dignity", "Autonomy"],
+     count=6, inward=True,
+     centre={"label": "A care decision", "note": "is it FREDA?"},
+     arms=[{"label": "Fairness", "dir": 0}, {"label": "Respect", "dir": 72}, {"label": "Equality", "dir": 144}, {"label": "Dignity", "dir": 216}, {"label": "Autonomy", "dir": 288}])
+
+B.mk("u01-26", "nurs-resilience-support", "layers", "Support for resilience at three levels",
+     "Resilience isn't only individual. Team and organisational support matter as much, and a just and learning culture underpins the rest.",
+     "Three stacked levels: individual, such as sleep, breaks, boundaries, reflection and asking for help early; team, such as debriefs, peer support, restorative supervision and Schwartz Rounds; organisational, such as safe staffing, a just and learning culture, occupational health and psychological support.",
+     ["Individual: sleep, breaks, nutrition, exercise, boundaries, reflection, seeking help early.", "Team: debriefs, peer support, restorative supervision, Schwartz Rounds.",
+      "Organisational: safe staffing, a just and learning culture, occupational health, psychological support."],
+     terms=["Individual", "Team", "Organisational", "debriefs", "Schwartz Rounds", "restorative supervision", "safe staffing", "just and learning culture", "occupational health"],
+     shape="stack", count=3, expect=["Individual", "Team", "Organisational"],
+     items=[{"label": "Individual", "detail": "sleep, breaks, boundaries, reflection, help early", "colour": "a1"},
+            {"label": "Team", "detail": "debriefs, peer support, Schwartz Rounds", "colour": "a4"},
+            {"label": "Organisational", "detail": "safe staffing, just culture, occupational health", "colour": "a5"}])
+
+B.mk("u01-26", "nurs-burnout", "radial", "The three dimensions of burnout",
+     "Burnout is more than tiredness. Recognising these signs early, in yourself and colleagues, is a cue to seek support.",
+     "Burnout in the centre with three dimensions: emotional exhaustion; depersonalisation; and a reduced sense of achievement.",
+     ["Emotional exhaustion.", "Depersonalisation: feeling detached from patients.", "Reduced sense of achievement."],
+     terms=["Burnout", "emotional exhaustion", "depersonalisation", "reduced sense of achievement"],
+     count=4, inward=True,
+     centre={"label": "Burnout", "note": "seek support early"},
+     arms=[{"label": "Emotional exhaustion", "dir": 0}, {"label": "Depersonalisation", "note": "detached from patients", "dir": 120},
+           {"label": "Reduced achievement", "note": "\"nothing I do matters\"", "dir": 240}])
+
+B.reuse("u01-27", "nurs-advocacy-types", "Types of advocacy")
+B.reuse("u01-27", "nurs-statutory-advocates", "The three statutory advocates")
+B.reuse("u01-29", "nurs-mdt", "The multidisciplinary team")
+
+B.mk("u01-30", "nurs-revalidation", "blocks", "NMC revalidation, every three years",
+     "Revalidation shows you remain fit to practise. Keep the evidence in a portfolio without patient-identifiable information.",
+     "Eight requirements: 450 practice hours; 35 hours of CPD, at least 20 participatory; five pieces of practice-related feedback; five written reflective accounts; a reflective discussion with another registrant; a health and character declaration; a professional indemnity arrangement; and confirmation, usually by your line manager.",
+     ["450 practice hours (900 for nurse and midwife).", "35 hours of CPD, at least 20 participatory.", "Five pieces of practice-related feedback.", "Five written reflective accounts, linked to the Code.",
+      "A reflective discussion with another NMC registrant.", "Health and character declaration.", "Professional indemnity arrangement.", "Confirmation by an appropriate person."],
+     terms=["450 practice hours", "35 hours of CPD", "20 must be participatory", "Five pieces of practice-related feedback", "Five written reflective accounts", "reflective discussion", "Health and character declaration", "Professional indemnity", "Confirmation"],
+     cols=4, rows=2, cover=True, rowH=92,
+     expect=["450 hours", "35 hours CPD", "5 feedback", "5 reflections", "Reflective discussion", "Health and character", "Indemnity", "Confirmation"],
+     blocks=[{"label": "450 hours", "col": 0, "row": 0, "note": "of practice", "colour": "a1"},
+             {"label": "35 hours CPD", "col": 1, "row": 0, "note": "20 participatory", "colour": "a4"},
+             {"label": "5 feedback", "col": 2, "row": 0, "note": "practice-related", "colour": "a5"},
+             {"label": "5 reflections", "col": 3, "row": 0, "note": "written, linked to the Code", "colour": "a3"},
+             {"label": "Reflective discussion", "col": 0, "row": 1, "note": "with another registrant", "colour": "a2"},
+             {"label": "Health and character", "col": 1, "row": 1, "note": "declaration", "colour": "a1"},
+             {"label": "Indemnity", "col": 2, "row": 1, "note": "professional arrangement", "colour": "a4"},
+             {"label": "Confirmation", "col": 3, "row": 1, "note": "usually your line manager", "colour": "good"}])
+
 B.save()

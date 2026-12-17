@@ -1,0 +1,61 @@
+{
+ "id": "nurs-acp-pillars",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Scope of practice",
+ "title": "The four pillars of advanced practice",
+ "caption": "Advanced clinical practitioners work with more autonomy, and across all four pillars rather than clinical practice alone.",
+ "alt": "Four boxes: clinical practice; leadership and management; education; and research.",
+ "description": [
+  "Clinical practice.",
+  "Leadership and management.",
+  "Education.",
+  "Research.",
+  "The advanced practitioner title is not separately regulated by the NMC."
+ ],
+ "terms": [
+  "four pillars",
+  "clinical practice",
+  "leadership and management",
+  "education",
+  "research",
+  "not separately regulated"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 80,
+ "expect": [
+  "Clinical practice",
+  "Leadership and management",
+  "Education",
+  "Research"
+ ],
+ "blocks": [
+  {
+   "label": "Clinical practice",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Leadership and management",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Education",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Research",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}
