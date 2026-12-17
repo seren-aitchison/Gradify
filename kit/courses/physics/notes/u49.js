@@ -115,7 +115,7 @@ SRC: OpenStax, Astronomy 2e, section 2.4 "The Birth of Modern Astronomy" | secon
 SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What did Ibn al-Haytham establish about vision? | Light travels from objects into the eye in straight lines; he emphasised experimental proof.
 Q: What is the Merton mean speed theorem? | A uniformly accelerated body travels the same distance as one moving at its mean speed.
-M1#physics-u49-03-q1: Impetus theory was developed by: | Jean Buridan | Newton | Aristotle | Ptolemy | 14th-century Paris.
+M1#physics-u49-03-q1: Impetus theory was developed by: | Jean Buridan | Isaac Newton | Aristotle | Ptolemy | 14th-century Paris.
 M2#physics-u49-03-q2: The word "algorithm" derives from: | al-Khwarizmi | al-Biruni | Ibn Sina | Ibn al-Haytham | Latinised name.
 
 ## Scientific Revolution
@@ -158,7 +158,7 @@ SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago P
 Q: What were Kepler's three laws? | Elliptical orbits with the Sun at a focus; equal areas in equal times; T^{2} ∝ a^{3}.
 Q: When was the Royal Society founded? | 1660.
 M1#physics-u49-04-q1: Copernicus published his heliocentric model in: | 1543 | 1687 | 1609 | 1492 | De revolutionibus.
-M2#physics-u49-04-q2: Tycho Brahe's main contribution was: | Precise observations | The telescope | Gravity | Calculus | Naked-eye data.
+M2#physics-u49-04-q2: Tycho Brahe's main contribution was: | Precise observations | The telescope | The law of gravity | Calculus | Naked-eye data.
 
 ## Galileo and experimental mechanics
 S: Galileo Galilei combined careful experiments, mathematics and telescope observations to overturn Aristotelian physics. His work on falling bodies, inclined planes, pendulums and inertia laid the groundwork for Newton's mechanics.
@@ -199,8 +199,8 @@ SRC: OpenStax, College Physics 2e, section 2.7 "Falling Objects" | secondary | 2
 SRC: OpenStax, College Physics 2e, section 3.4 "Projectile Motion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion
 Q: What did Galileo's inclined-plane experiments show? | Distance travelled under uniform acceleration is proportional to time squared.
 Q: Which moons did Galileo discover? | Io, Europa, Ganymede and Callisto.
-M1#physics-u49-05-q1: Galileo's law of fall states distance is proportional to: | Time squared | Time | Mass | Weight | d ∝ t^{2}.
-M2#physics-u49-05-q2: Galilean relativity says: | Physics is the same in uniformly moving frames | Time is relative | Light speed is constant | Mass varies | Ship analogy.
+M1#physics-u49-05-q1: Galileo's law of fall states distance is proportional to: | Time squared | Time elapsed | Body's mass | Body's weight | d ∝ t^{2}.
+M2#physics-u49-05-q2: Galilean relativity says: | Physics is the same in uniformly moving frames | Time runs differently in moving frames | The speed of light is the same for everyone | Mass varies with the speed of the body | Ship analogy.
 
 ## Newtonian mechanics
 S: Isaac Newton's *Principia* (1687) presented three laws of motion and universal gravitation, explaining falling apples, tides, planetary orbits and comets with one framework. It became the model for all of physics and lasted unchallenged for two centuries.
@@ -241,7 +241,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What was Newton's "Moon test"? | Showing the Moon's centripetal acceleration matches gravity weakened by the inverse square of distance.
 Q: Who independently developed calculus? | Gottfried Wilhelm Leibniz.
 M1#physics-u49-06-q1: Principia was published in: | 1687 | 1543 | 1905 | 1610 | Philosophiæ Naturalis Principia Mathematica.
-M2#physics-u49-06-q2: Neptune's discovery in 1846 relied on: | Newtonian perturbation calculations | Telescopes alone | Relativity | Quantum mechanics | Le Verrier and Adams.
+M2#physics-u49-06-q2: Neptune's discovery in 1846 relied on: | Newtonian perturbation calculations | Telescope searches of the whole sky alone | General relativity's orbital corrections | Quantum mechanics of the outer planets | Le Verrier and Adams.
 
 ## Development of thermodynamics
 S: Thermodynamics grew from efforts to improve steam engines into a universal science of energy, heat and entropy. Its laws, developed by Carnot, Joule, Clausius, Kelvin, Boltzmann and Gibbs, apply to everything from engines to black holes.
@@ -284,7 +284,7 @@ SRC: OpenStax, College Physics 2e, section 15.7 "Statistical Interpretation of E
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What did Joule's experiments establish? | The mechanical equivalent of heat, showing heat is a form of energy.
 Q: What is Boltzmann's entropy formula? | S = k ln W, linking entropy to the number of microstates.
-M1#physics-u49-07-q1: Who coined the word entropy? | Clausius | Carnot | Joule | Kelvin | 1865.
+M1#physics-u49-07-q1: Who coined the word entropy? | Clausius | Carnot | Joule | Boltzmann | 1865.
 M2#physics-u49-07-q2: Rumford's cannon-boring experiments challenged: | Caloric theory | Atomic theory | Relativity | Newton's laws | Heat from friction seemed limitless.
 
 ## Electromagnetism and Maxwell
@@ -328,7 +328,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What did Ørsted discover? | Electric currents produce magnetic effects, deflecting compass needles.
 Q: Who first produced and detected radio waves? | Heinrich Hertz, in 1887–88.
 M1#physics-u49-08-q1: Faraday discovered electromagnetic induction in: | 1831 | 1785 | 1905 | 1687 | Changing magnetic flux induces EMF.
-M2#physics-u49-08-q2: Maxwell's key addition was: | The displacement current | Coulomb's law | Ohm's law | The battery | Completed Ampère's law.
+M2#physics-u49-08-q2: Maxwell's key addition was: | The displacement current | Coulomb's inverse-square law | Ohm's law for conductors | The electrochemical battery | Completed Ampère's law.
 
 ## Discovery of radioactivity
 S: In just a few years around 1900, the discovery of X-rays and radioactivity revealed that atoms have internal structure and can transform. Becquerel, the Curies and Rutherford opened up nuclear physics and new medical technologies.
@@ -367,7 +367,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What did Becquerel discover in 1896? | Uranium emits radiation spontaneously, fogging photographic plates.
 Q: What did Rutherford and Soddy show? | Radioactive decay transforms one element into another.
 M1#physics-u49-09-q1: Marie Curie won Nobel Prizes in: | Physics and Chemistry | Physics only | Medicine | Peace and Physics | 1903 and 1911.
-M2#physics-u49-09-q2: The Geiger–Marsden experiment used: | Alpha particles on gold foil | X-rays on crystals | Electrons in vacuum | Neutrons | Scattering experiment.
+M2#physics-u49-09-q2: The Geiger–Marsden experiment used: | Alpha particles on gold foil | X-rays on salt crystals | Electrons in an evacuated tube | Neutrons on a beryllium target | Scattering experiment.
 
 ## Origins of quantum theory
 S: Quantum theory began with puzzles classical physics couldn't solve: blackbody radiation, the photoelectric effect and atomic spectra. Planck, Einstein and Bohr introduced quantised energy, revealing that light and matter exchange energy in discrete packets.
@@ -407,7 +407,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What was the ultraviolet catastrophe? | Classical theory's prediction of infinite blackbody energy at short wavelengths.
 Q: Why did Einstein win the Nobel Prize? | For explaining the photoelectric effect, not for relativity.
 M1#physics-u49-10-q1: Planck introduced quanta in: | 1900 | 1905 | 1913 | 1925 | Blackbody radiation.
-M2#physics-u49-10-q2: The Franck–Hertz experiment confirmed: | Discrete atomic energy levels | Photon momentum | Electron spin | Relativity | Electrons lose energy in quanta.
+M2#physics-u49-10-q2: The Franck–Hertz experiment confirmed: | Discrete atomic energy levels | The momentum of single photons | The intrinsic spin of the electron | Time dilation in special relativity | Electrons lose energy in quanta.
 
 ## Development of special and general relativity
 S: Einstein's relativity overturned absolute space and time. Special relativity (1905) unified space and time and gave E = mc^{2}; general relativity (1915) explained gravity as spacetime curvature, predicting black holes, gravitational waves and an expanding universe.
@@ -491,7 +491,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Who discovered the neutron? | James Chadwick, in 1932.
 Q: Who explained nuclear fission theoretically? | Lise Meitner and Otto Frisch.
 M1#physics-u49-12-q1: The first controlled chain reaction was in: | 1942 | 1938 | 1945 | 1932 | Chicago Pile-1.
-M2#physics-u49-12-q2: Bethe explained: | How fusion powers stars | Fission | The neutron | X-rays | 1939.
+M2#physics-u49-12-q2: Bethe explained: | How fusion powers stars | How uranium nuclei split | How the neutron decays | How X-rays are produced | 1939.
 
 ## Development of quantum mechanics
 S: In the mid-1920s, a new quantum mechanics replaced the old quantum theory. Heisenberg, Schrödinger, Dirac, Born and Pauli created a mathematical framework of probability amplitudes, uncertainty and spin that underlies all modern physics and chemistry.
@@ -533,7 +533,7 @@ SRC: OpenStax, University Physics Volume 3, section 7.2 "The Heisenberg Uncertai
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What did Born propose about the wavefunction? | |ψ|^{2} gives the probability density of finding the particle.
 Q: What did Dirac's equation predict? | Antimatter, specifically the positron.
-M1#physics-u49-13-q1: Matrix mechanics was developed by: | Heisenberg, Born and Jordan | Schrödinger | Dirac alone | Einstein | 1925.
+M1#physics-u49-13-q1: Matrix mechanics was developed by: | Heisenberg, Born and Jordan | Schrödinger, working alone | Dirac, Pauli and Fermi | Einstein, Bose and Planck | 1925.
 M2#physics-u49-13-q2: The EPR paper argued that quantum mechanics was: | Incomplete | Wrong in predictions | Classical | Relativistic | 1935.
 
 ## Particle physics and the Standard Model
@@ -573,7 +573,7 @@ SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VC
 Q: What did deep inelastic scattering at SLAC reveal? | Point-like constituents (partons, later identified as quarks) inside protons.
 Q: When was the Higgs boson discovered? | 2012, at CERN's LHC.
 M1#physics-u49-14-q1: The top quark was discovered in: | 1995 | 1974 | 2012 | 1983 | At Fermilab.
-M2#physics-u49-14-q2: Asymptotic freedom was discovered by: | Gross, Wilczek and Politzer | Gell-Mann | Higgs | Feynman | 1973.
+M2#physics-u49-14-q2: Asymptotic freedom was discovered by: | Gross, Wilczek and Politzer | Gell-Mann and Zweig | Higgs, Englert and Brout | Feynman, Schwinger and Tomonaga | 1973.
 
 ## Space exploration and modern astrophysics
 S: The 20th century transformed astronomy: galaxies, the expanding universe, the cosmic microwave background, pulsars, black holes and exoplanets were discovered, while spacecraft visited every planet. Space-based telescopes opened the whole electromagnetic spectrum and beyond.
@@ -614,7 +614,7 @@ SRC: OpenStax, Astronomy 2e, section 29.5 "What Is the Universe Really Made Of?"
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Who discovered pulsars? | Jocelyn Bell Burnell, in 1967.
 Q: What did Penzias and Wilson discover? | The cosmic microwave background radiation.
-M1#physics-u49-15-q1: Henrietta Leavitt's discovery enabled: | Measuring distances with Cepheids | Finding exoplanets | Detecting neutrinos | Building rockets | Period–luminosity relation.
+M1#physics-u49-15-q1: Henrietta Leavitt's discovery enabled: | Measuring distances with Cepheids | Finding exoplanets by transits | Detecting solar neutrinos | Building multistage rockets | Period–luminosity relation.
 M2#physics-u49-15-q2: The first exoplanet around a Sun-like star was found in: | 1995 | 1965 | 2015 | 1929 | 51 Pegasi b.
 
 ## History of computing in physics
@@ -774,7 +774,7 @@ SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | sec
 Q: What was the Russell–Einstein Manifesto? | A 1955 statement warning about nuclear weapons, leading to the Pugwash conferences.
 Q: Which physics fields are needed for a smartphone? | Electromagnetism, quantum physics (semiconductors), relativity (GPS) and more.
 M1#physics-u49-19-q1: Uncorrected relativistic GPS errors would accumulate about: | 10 km per day | 1 mm per day | 1 m per year | Nothing | 38 μs × c.
-M2#physics-u49-19-q2: Dual-use research means: | Work that can serve both beneficial and harmful purposes | Research done twice | Two authors | Physics and chemistry | Ethical concern.
+M2#physics-u49-19-q2: Dual-use research means: | Work that can serve both beneficial and harmful purposes | Research that is repeated twice to confirm the results | A paper written jointly by two independent authors | A project that combines physics and chemistry methods | Ethical concern.
 
 ## Philosophy and history of scientific revolutions
 S: Philosophers and historians of science ask how scientific knowledge grows and changes. Ideas from Popper, Kuhn, Lakatos and others describe falsification, paradigms and research programmes, and help us think critically about how physics progresses.
@@ -814,5 +814,5 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 Q: What is a paradigm shift? | Kuhn's term for a fundamental change in a scientific framework after anomalies accumulate.
 Q: What is falsifiability? | The property of a theory that it could in principle be shown false by observation.
 M1#physics-u49-20-q1: Kuhn's book was published in: | 1962 | 1905 | 1687 | 1999 | Structure of Scientific Revolutions.
-M2#physics-u49-20-q2: Lakatos described: | Research programmes with a hard core | Paradigms only | Pure induction | Anything goes | Progressive vs degenerating.
+M2#physics-u49-20-q2: Lakatos described: | Research programmes with a hard core | Paradigms and revolutions only | Pure induction from observations | "Anything goes" in method | Progressive vs degenerating.
 `;

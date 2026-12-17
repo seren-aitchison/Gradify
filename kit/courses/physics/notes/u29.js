@@ -36,7 +36,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What is quasineutrality? | Near-equality of positive and negative charge densities over scales larger than the Debye length.
 Q: Why is plasma called the "fourth state of matter"? | It has distinct collective electromagnetic behaviour unlike solids, liquids or gases.
 M1#physics-u29-01-q1: Most visible matter in the universe is: | Plasma | Solid | Liquid | Neutral gas | Stars.
-M2#physics-u29-01-q2: A plasma requires many particles within: | A Debye sphere | A metre | An atom | A molecule | N_{D} ≫ 1.
+M2#physics-u29-01-q2: A plasma requires many particles within: | A Debye sphere | A cubic metre | A single atom | A gyroradius | N_{D} ≫ 1.
 
 ## Ionisation and recombination
 S: Plasmas form when atoms lose electrons through collisions, radiation or strong fields, and they're maintained by a balance between ionisation and recombination. The degree of ionisation depends on temperature and density.
@@ -73,7 +73,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What does the Saha equation describe? | The degree of ionisation of a gas in thermal equilibrium.
 Q: How do photons ionise the ionosphere? | Solar UV and X-ray photoionisation.
 M1#physics-u29-02-q1: Recombination in nebulae produces: | Emission lines | Absorption lines | Continuous radio only | Nothing | Radiative recombination.
-M2#physics-u29-02-q2: Saha's equation explained: | Stellar spectral classes as a temperature sequence | Fusion | Superconductivity | Gravity | Payne-Gaposchkin.
+M2#physics-u29-02-q2: Saha's equation explained: | Stellar spectral classes as a temperature sequence | How nuclear fusion powers the cores of stars | How superconductivity arises in metals | How gravity holds stars in hydrostatic balance | Payne-Gaposchkin.
 
 ## Debye shielding
 S: In a plasma, free charges rearrange to screen out any electric potential, so the field of a charge falls off exponentially beyond a short distance. Debye shielding is why plasmas are quasineutral on large scales.
@@ -108,7 +108,7 @@ SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd editio
 SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What is Debye shielding? | The screening of a charge's field by the surrounding plasma charges, making it decay exponentially.
 Q: What is a plasma sheath? | A thin non-neutral boundary layer, a few Debye lengths thick, between a plasma and a surface.
-M1#physics-u29-03-q1: Beyond several Debye lengths, a charge's field is: | Effectively screened | Stronger | Unchanged | Oscillating | e^{−r/λ_{D}}.
+M1#physics-u29-03-q1: Beyond several Debye lengths, a charge's field is: | Effectively screened | Much stronger | Unchanged | Oscillating in sign | e^{−r/λ_{D}}.
 M2#physics-u29-03-q2: Debye–Hückel theory applies screening to: | Electrolytes | Superconductors | Photons | Neutron stars | Ionic solutions.
 
 ## Debye length
@@ -181,7 +181,7 @@ SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd editio
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What is the plasma frequency? | The natural oscillation frequency of electrons in a plasma, ω_{p} = √(ne^{2}/ε_{0}m).
 Q: Why does the ionosphere reflect shortwave radio but not FM? | Shortwave is below the plasma frequency; FM is above it.
-M1#physics-u29-05-q1: Metals reflect visible light because: | Visible frequencies are below their plasma frequency | They're dense | They're cold | They emit light | ω < ω_{p}.
+M1#physics-u29-05-q1: Metals reflect visible light because: | Visible frequencies are below their plasma frequency | They're dense, so light can't fit between atoms | They're cold, so they can't absorb visible light | They emit their own light at visible frequencies | ω < ω_{p}.
 M2#physics-u29-05-q2: Pulsar signals at lower radio frequencies arrive: | Later | Earlier | At the same time | Never | Dispersion.
 
 ## Charged-particle motion
@@ -219,8 +219,8 @@ SRC: OpenStax, University Physics Volume 2, section 11.3 "Motion of a Charged Pa
 SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
 Q: What is the E × B drift? | A drift of all charged particles perpendicular to both E and B at speed E/B.
 Q: How does a magnetic mirror trap particles? | Conservation of magnetic moment reflects particles moving into stronger field.
-M1#physics-u29-06-q1: Electron gyrofrequency compared with ion gyrofrequency is: | Much higher | Lower | Equal | Zero | ∝ 1/m.
-M2#physics-u29-06-q2: The Van Allen belts trap particles by: | Magnetic mirroring in Earth's dipole field | Gravity | Electric fields | Solar wind pressure | Bounce motion.
+M1#physics-u29-06-q1: Electron gyrofrequency compared with ion gyrofrequency is: | Much higher | Much lower | Exactly equal | Zero | ∝ 1/m.
+M2#physics-u29-06-q2: The Van Allen belts trap particles by: | Magnetic mirroring in Earth's dipole field | Gravity of the Earth acting on the particles | Electric fields from the charged ionosphere | Pressure of the solar wind on the particles | Bounce motion.
 
 ## Plasma oscillations
 S: Displace electrons slightly in a plasma and the resulting charge separation pulls them back, so they oscillate at the plasma frequency. With thermal motion, these oscillations travel as Langmuir waves, and they can be damped even without collisions.
@@ -255,7 +255,7 @@ SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1
 Q: What is Landau damping? | Collisionless damping of plasma waves through energy exchange with resonant particles.
 Q: Why can plasma wakefield accelerators be so compact? | Plasma waves sustain accelerating fields ~1000 times stronger than conventional RF cavities.
 M1#physics-u29-07-q1: In a cold plasma, electron oscillations occur at: | The plasma frequency | The cyclotron frequency | Zero | The ion frequency | ω_{p}.
-M2#physics-u29-07-q2: Langmuir waves propagate because of: | Electron thermal pressure | Magnetic fields | Ion motion only | Gravity | Bohm–Gross.
+M2#physics-u29-07-q2: Langmuir waves propagate because of: | Electron thermal pressure | Magnetic field tension | Ion motion only | Gravity | Bohm–Gross.
 
 ## Magnetised plasmas
 S: In a magnetic field, plasma behaviour becomes strongly directional: particles move freely along field lines but are tied to them across. Magnetised plasmas fill space, power solar activity and are confined in fusion devices.
@@ -291,7 +291,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What is plasma beta? | The ratio of plasma thermal pressure to magnetic pressure.
 Q: What is the frozen-in flux theorem? | In a perfectly conducting plasma, magnetic field lines move with the fluid.
 M1#physics-u29-08-q1: In the solar corona, β is: | Much less than 1 | Much greater than 1 | Exactly 1 | Zero | Field-dominated.
-M2#physics-u29-08-q2: Magnetic reconnection occurs when: | Frozen-in conditions break down locally | β = 0 | Temperature falls | Density is zero | Field lines reconnect.
+M2#physics-u29-08-q2: Magnetic reconnection occurs when: | Frozen-in conditions break down locally | The plasma β falls to exactly zero | The temperature falls to absolute zero | The plasma density everywhere is zero | Field lines reconnect.
 
 ## Magnetohydrodynamics
 S: Magnetohydrodynamics (MHD) treats a plasma as an electrically conducting fluid interacting with magnetic fields. It describes large-scale plasma behaviour in stars, planets, fusion devices and liquid metals.
@@ -330,8 +330,8 @@ SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd editio
 SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What does MHD describe? | Plasma as a conducting fluid coupled to magnetic fields.
 Q: What is the geodynamo? | The self-sustaining generation of Earth's magnetic field by convection in its liquid outer core.
-M1#physics-u29-09-q1: Magnetic tension acts to: | Straighten curved field lines | Increase pressure | Heat plasma | Remove fields | (B·∇)B/μ_{0}.
-M2#physics-u29-09-q2: A high magnetic Reynolds number means: | Field is frozen into the flow | Field diffuses quickly | No field | Low conductivity | R_{m} ≫ 1.
+M1#physics-u29-09-q1: Magnetic tension acts to: | Straighten curved field lines | Increase the plasma pressure | Heat the plasma directly | Remove the field entirely | (B·∇)B/μ_{0}.
+M2#physics-u29-09-q2: A high magnetic Reynolds number means: | Field is frozen into the flow | Field diffuses quickly away | There is no magnetic field | The plasma has low conductivity | R_{m} ≫ 1.
 
 ## Plasma waves
 S: Plasmas support a rich variety of waves: electrostatic and electromagnetic, involving electrons, ions or both, with magnetic fields adding more modes. They heat fusion plasmas, carry energy in space, and diagnose plasma properties.
@@ -367,7 +367,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What are whistlers? | Low-frequency electromagnetic waves guided along Earth's field, often from lightning, with descending tones.
 Q: How are fusion plasmas heated with waves? | By RF waves resonant with ion or electron cyclotron motion.
 M1#physics-u29-10-q1: Ion acoustic waves depend on electron temperature and: | Ion mass | Electron mass | Magnetic field only | Light speed | √(k_{B}T_{e}/m_{i}).
-M2#physics-u29-10-q2: ECRH heats electrons using waves at: | The electron cyclotron frequency | Plasma frequency only | Sound frequencies | 50 Hz | Resonance.
+M2#physics-u29-10-q2: ECRH heats electrons using waves at: | The electron cyclotron frequency | The ion plasma frequency only | Audible sound frequencies | The 50 Hz mains frequency | Resonance.
 
 ## Alfvén waves
 S: Alfvén waves are transverse oscillations of magnetic field lines and plasma, like waves on a plucked string, with the field's tension providing the restoring force. They carry energy in the Sun's corona, the solar wind and Earth's magnetosphere.
@@ -441,7 +441,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What is a disruption in a tokamak? | A sudden loss of plasma confinement, releasing energy and current onto the walls.
 Q: What is anomalous transport? | Heat and particle loss from turbulence, much faster than collisional (classical) transport.
 M1#physics-u29-12-q1: The kink instability is driven by: | Plasma current | Temperature only | Gravity | Neutral gas | Current-driven MHD.
-M2#physics-u29-12-q2: H-mode in tokamaks provides: | Improved confinement with an edge transport barrier | Disruptions | Lower temperatures | No plasma | Discovered at ASDEX 1982.
+M2#physics-u29-12-q2: H-mode in tokamaks provides: | Improved confinement with an edge transport barrier | Frequent disruptions that end the plasma pulse | Lower core temperatures with better stability | No plasma at all, as the discharge is quenched | Discovered at ASDEX 1982.
 
 ## Magnetic confinement
 S: Magnetic confinement holds a hot plasma away from material walls using magnetic fields, since charged particles spiral along field lines. It's the leading route to fusion power, with tokamaks and stellarators the main designs.
@@ -552,7 +552,7 @@ SRC: OpenStax, College Physics 2e, section 32.5 "Fusion" | secondary | 2022 | ht
 SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
 Q: How does indirect-drive ICF work? | Lasers heat a hohlraum, whose X-rays uniformly compress the fuel capsule.
 Q: What did NIF achieve in December 2022? | Fusion ignition: more fusion energy out than laser energy delivered to the target.
-M1#physics-u29-15-q1: The main instability limiting ICF implosions is: | Rayleigh–Taylor | Kink | Tearing | Two-stream | Interface between dense and light.
+M1#physics-u29-15-q1: The main instability limiting ICF implosions is: | Rayleigh–Taylor | Kink (m = 1) | Resistive tearing | Two-stream | Interface between dense and light.
 M2#physics-u29-15-q2: NIF uses how many laser beams? | 192 | 12 | 1 | 1000 | National Ignition Facility.
 
 ## Fusion energy
@@ -593,7 +593,7 @@ SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | sec
 Q: Why is fusion inherently safe from runaway reactions? | The plasma conditions are so hard to maintain that any disturbance stops fusion.
 Q: How is tritium supplied in a D–T reactor? | By breeding it from lithium in a blanket using fusion neutrons.
 M1#physics-u29-16-q1: Deuterium is obtained from: | Seawater | Lithium | Uranium | Air | Abundant.
-M2#physics-u29-16-q2: The main radioactive waste in fusion comes from: | Neutron activation of structures | Spent fuel rods | Fission products | Alpha particles | Structural activation.
+M2#physics-u29-16-q2: The main radioactive waste in fusion comes from: | Neutron activation of structures | Spent fuel rods from the reactor | Long-lived fission products | Alpha particles from the fusion | Structural activation.
 
 ## Solar and astrophysical plasmas
 S: Almost all visible matter in the universe is plasma. The Sun's plasma generates magnetic fields, flares and the solar wind; beyond, plasmas form nebulae, accretion discs, jets and the hot gas filling galaxy clusters.
@@ -632,7 +632,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What is the coronal heating problem? | Explaining why the corona is millions of degrees hotter than the photosphere.
 Q: What powers solar flares? | Magnetic reconnection releasing stored magnetic energy.
 M1#physics-u29-17-q1: The intracluster medium is seen mainly in: | X-rays | Radio only | Visible light | Gamma rays | Hot thermal bremsstrahlung.
-M2#physics-u29-17-q2: The magnetorotational instability drives: | Turbulence and accretion in discs | Sunspots | Fusion | Solar wind only | Angular momentum transport.
+M2#physics-u29-17-q2: The magnetorotational instability drives: | Turbulence and accretion in discs | Sunspots on the solar surface | Nuclear fusion in stellar cores | The solar wind only | Angular momentum transport.
 
 ## Space plasma physics
 S: Space plasma physics studies plasmas in the solar system: the solar wind, planetary magnetospheres and ionospheres. It underpins space weather, which can damage satellites, disrupt communications and black out power grids.
@@ -671,7 +671,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What causes geomagnetic storms? | Coronal mass ejections and fast solar wind interacting with Earth's magnetosphere.
 Q: What was the Carrington event? | An extreme geomagnetic storm in 1859, causing auroras at low latitudes and telegraph disruption.
 M1#physics-u29-18-q1: The magnetopause on Earth's dayside is at about: | 10 Earth radii | 1 Earth radius | 100 Earth radii | The Moon's orbit | Pressure balance.
-M2#physics-u29-18-q2: Green auroral light comes mainly from: | Atomic oxygen | Nitrogen | Hydrogen | Helium | 557.7 nm.
+M2#physics-u29-18-q2: Green auroral light comes mainly from: | Atomic oxygen | Molecular nitrogen | Atomic hydrogen | Helium ions | 557.7 nm.
 
 ## Plasma diagnostics
 S: Plasma diagnostics measure temperatures, densities, fields and flows in plasmas that are too hot or remote for ordinary instruments. They combine probes, lasers, spectroscopy and electromagnetic waves.
@@ -707,8 +707,8 @@ SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd editio
 SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: What does Thomson scattering measure? | Electron temperature (from spectral width) and density (from intensity).
 Q: How does a Langmuir probe work? | Its current–voltage characteristic reveals electron temperature and density.
-M1#physics-u29-19-q1: Interferometry measures plasma density using: | Phase shifts of waves passing through | Magnetic coils | Neutrons | Thermometers | Refractive index.
-M2#physics-u29-19-q2: Ion temperature is often measured by: | Doppler broadening of spectral lines | Voltmeters | Langmuir probes only | Weighing | Spectroscopy.
+M1#physics-u29-19-q1: Interferometry measures plasma density using: | Phase shifts of waves passing through | Magnetic pick-up coils around the plasma | Neutrons emitted from fusion reactions | Thermometers inserted into the plasma | Refractive index.
+M2#physics-u29-19-q2: Ion temperature is often measured by: | Doppler broadening of spectral lines | Voltmeters on the vessel walls | Langmuir probes in the core only | Weighing the plasma column | Spectroscopy.
 
 ## Industrial and technological plasmas
 S: Low-temperature plasmas are essential industrial tools: they etch and deposit layers on every computer chip, light our streets, cut and weld metals, sterilise medical equipment and treat surfaces.
@@ -747,5 +747,5 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 Q: What is reactive ion etching? | Plasma etching combining chemical radicals and directional ion bombardment.
 Q: How do Hall thrusters work? | Electrons trapped in a magnetic field ionise propellant; an electric field accelerates the ions out.
 M1#physics-u29-20-q1: Non-thermal plasmas have: | Hot electrons and cool ions | Hot ions and cold electrons | Equal temperatures | No electrons | Non-equilibrium.
-M2#physics-u29-20-q2: Neon signs glow red because of: | Neon's emission lines | Phosphors | Incandescence | Mercury | Gas discharge.
+M2#physics-u29-20-q2: Neon signs glow red because of: | Neon's emission lines | Red phosphor coatings | Incandescent filaments | Mercury vapour lines | Gas discharge.
 `;

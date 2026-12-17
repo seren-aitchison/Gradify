@@ -82,7 +82,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: Where does the fast solar wind come from? | Coronal holes, regions of open magnetic field.
 Q: Why does the solar wind field form a spiral? | Field lines frozen into radially flowing plasma are wound up by solar rotation.
 M1#physics-u48-02-q1: Solar wind density at Earth is about: | 5 protons cm^{-3} | 10^{19} cm^{-3} | 0.001 cm^{-3} | 10^{6} cm^{-3} | Very tenuous.
-M2#physics-u48-02-q2: Who predicted the solar wind? | Eugene Parker | Einstein | Chapman | Van Allen | 1958.
+M2#physics-u48-02-q2: Who predicted the solar wind? | Eugene Parker | Sydney Chapman | James Van Allen | Hannes Alfvén | 1958.
 
 ## Heliosphere
 S: The heliosphere is the vast bubble carved into interstellar space by the solar wind. Its edges, the termination shock and heliopause, were crossed by Voyager 1 and 2, revealing where the Sun's influence gives way to the galaxy.
@@ -121,7 +121,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: Where did Voyager 1 cross the heliopause? | About 121 AU, in 2012.
 Q: What is the termination shock? | Where the solar wind slows abruptly from supersonic to subsonic speed.
 M1#physics-u48-03-q1: IBEX images: | Energetic neutral atoms | Radio emission | Visible light | Gravitational waves | Neutral atoms from charge exchange.
-M2#physics-u48-03-q2: The heliosphere reduces: | Galactic cosmic ray flux | Sunlight | Gravity | Solar neutrinos | Magnetic shielding.
+M2#physics-u48-03-q2: The heliosphere reduces: | Galactic cosmic ray flux | Sunlight reaching the planets | Gravity of the Sun | Solar neutrino flux | Magnetic shielding.
 
 ## Magnetospheres
 S: A magnetosphere is the region where a planet's magnetic field dominates over the solar wind. Earth's magnetosphere deflects the solar wind, stores energy and drives aurorae and storms, protecting the atmosphere and surface from much space radiation.
@@ -200,8 +200,8 @@ SRC: OpenStax, Astronomy 2e, section 8.3 "Earth’s Atmosphere" | secondary | 20
 SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambridge University Press | secondary | 1995
 Q: Why does AM radio reach further at night? | The absorbing D layer disappears after sunset.
 Q: How do dual-frequency GPS receivers correct ionospheric delay? | The delay scales as 1/f^{2}, so comparing two frequencies removes it.
-M1#physics-u48-05-q1: The F region has: | The highest electron density | No ions | Only neutral gas | The lowest altitude | ~10^{12} m^{-3}.
-M2#physics-u48-05-q2: Radio blackouts from flares are caused by: | Enhanced D-region absorption | Solar wind | Cosmic rays | Lightning | X-ray ionisation.
+M1#physics-u48-05-q1: The F region has: | The highest electron density | No ions at all, only neutrals | Only neutral molecular gas | The lowest altitude of all regions | ~10^{12} m^{-3}.
+M2#physics-u48-05-q2: Radio blackouts from flares are caused by: | Enhanced D-region absorption | Particles in the solar wind | Galactic cosmic-ray showers | Lightning in the troposphere | X-ray ionisation.
 
 ## Space weather
 S: Space weather is the changing conditions in space, driven by the Sun, that affect technology and people. Solar flares, CMEs and energetic particles can disrupt power grids, satellites, GPS, aviation and astronauts' health.
@@ -244,7 +244,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: What was the Carrington event? | An extreme 1859 geomagnetic storm that disrupted telegraphs worldwide.
 Q: What are geomagnetically induced currents? | Currents driven in power lines and pipelines by rapidly changing geomagnetic fields.
 M1#physics-u48-06-q1: Solar flare classes in increasing strength are: | A, B, C, M, X | X, M, C, B, A | 1 to 10 | G1 to G5 | Logarithmic X-ray flux.
-M2#physics-u48-06-q2: The Starlink loss in 2022 was due to: | Increased atmospheric drag | Radiation dose | Radio blackout | Collision | Storm heating expanded the atmosphere.
+M2#physics-u48-06-q2: The Starlink loss in 2022 was due to: | Increased atmospheric drag | Excessive radiation dose | A radio blackout | A collision with debris | Storm heating expanded the atmosphere.
 
 ## Cosmic rays
 S: Cosmic rays are high-energy charged particles, mostly protons and nuclei, arriving from the Sun, the galaxy and beyond. They create air showers in the atmosphere, contribute to radiation dose, and reach energies far beyond any human accelerator.
@@ -327,7 +327,7 @@ SRC: Kivelson M.G. and Russell C.T. (eds), Introduction to Space Physics, Cambri
 Q: Who discovered the radiation belts? | James Van Allen, using Explorer 1 and 3 data in 1958.
 Q: What is the South Atlantic Anomaly? | A region where the inner radiation belt comes closest to Earth's surface.
 M1#physics-u48-08-q1: The inner belt is dominated by: | Energetic protons | Relativistic electrons | Neutrons | Photons | From albedo neutron decay.
-M2#physics-u48-08-q2: The loss cone contains particles that: | Mirror in the atmosphere and are lost | Stay trapped forever | Escape to space | Are neutral | Small pitch angles.
+M2#physics-u48-08-q2: The loss cone contains particles that: | Mirror in the atmosphere and are lost | Stay trapped forever in the belts | Escape outward into interplanetary space | Are neutral, so are unaffected by B | Small pitch angles.
 
 ## Planetary atmospheres
 S: Planetary atmospheres range from Venus's crushing CO_{2} hothouse to Mars's thin cold air and Jupiter's deep hydrogen weather layers. Their physics, set by gravity, radiation, composition and rotation, determines climate and habitability.
@@ -577,7 +577,7 @@ SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge U
 Q: What are Kirkwood gaps? | Gaps in the asteroid belt at orbital resonances with Jupiter.
 Q: What did DART demonstrate? | That a kinetic impact can change an asteroid's orbit.
 M1#physics-u48-14-q1: A comet's dust tail is pushed by: | Radiation pressure | Solar wind only | Gravity of Jupiter | Magnetic fields | Curved tail.
-M2#physics-u48-14-q2: Bennu and Ryugu are: | Rubble-pile asteroids | Solid iron | Comets | Moons | Loosely bound.
+M2#physics-u48-14-q2: Bennu and Ryugu are: | Rubble-pile asteroids | Solid iron asteroids | Long-period comets | Captured moons | Loosely bound.
 
 ## Meteorites and impact physics
 S: Meteorites are pieces of asteroids, the Moon and Mars that survive passage through the atmosphere. Impact physics explains how collisions at kilometres per second shape planetary surfaces, cause mass extinctions and deliver material between worlds.
@@ -621,7 +621,7 @@ SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge U
 Q: What do Widmanstätten patterns indicate? | Very slow cooling of iron–nickel meteorites inside planetesimal cores.
 Q: What links Chicxulub to the dinosaur extinction? | Its age matches the extinction, with an iridium layer and shocked quartz worldwide.
 M1#physics-u48-15-q1: 1 kiloton of TNT equals: | 4.18 × 10^{12} J | 4.18 × 10^{9} J | 1 MJ | 10^{15} J | Standard definition.
-M2#physics-u48-15-q2: Chelyabinsk's damage was mostly from: | The airburst shock wave | A crater | A tsunami | Fire | Shattered windows.
+M2#physics-u48-15-q2: Chelyabinsk's damage was mostly from: | The airburst shock wave | An impact crater | A lake tsunami | Fires on the ground | Shattered windows.
 
 ## Planetary formation
 S: Planets form in discs of gas and dust around young stars. Dust grows into pebbles and planetesimals, which grow into planets; giant planets must capture gas before the disc disperses within a few million years.
@@ -704,8 +704,8 @@ SRC: OpenStax, Astronomy 2e, section 21.4 "Planets beyond the Solar System: Sear
 SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What does the transit method measure? | The planet's radius relative to its star, from the depth of the dip.
 Q: Why does radial velocity give only M sin i? | Only the line-of-sight component of the star's motion is measured.
-M1#physics-u48-17-q1: Microlensing is especially good at finding: | Cold planets far from stars and free-floating planets | Hot Jupiters only | Planets around nearby bright stars only | Moons | Lens events are independent of planet brightness.
-M2#physics-u48-17-q2: JWST characterises atmospheres by: | Transmission spectroscopy | Microlensing | Astrometry | Radar | Starlight filtered through atmosphere.
+M1#physics-u48-17-q1: Microlensing is especially good at finding: | Cold planets far from stars and free-floating planets | Hot Jupiters on very short orbits only | Planets around nearby bright stars only | Moons orbiting giant planets in our Solar System | Lens events are independent of planet brightness.
+M2#physics-u48-17-q2: JWST characterises atmospheres by: | Transmission spectroscopy | Gravitational microlensing | Astrometric wobble | Planetary radar | Starlight filtered through atmosphere.
 
 ## Orbital dynamics
 S: Orbital dynamics describes the motion of planets, moons and spacecraft under gravity. Kepler's laws, energy conservation and orbital manoeuvres let mission designers send probes across the solar system with remarkable precision.
@@ -747,7 +747,7 @@ SRC: OpenStax, Astronomy 2e, section 3.5 "Motions of Satellites and Spacecraft" 
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a Hohmann transfer? | A two-burn elliptical transfer between circular coplanar orbits, minimising Δv.
 Q: Why is JWST at Sun–Earth L2? | It keeps Sun, Earth and Moon on one side for shielding, with a stable thermal environment.
-M1#physics-u48-18-q1: Escape speed is how many times circular speed? | √2 | 2 | 1 | π | v_{esc} = √2 v_{c}.
+M1#physics-u48-18-q1: Escape speed is how many times circular speed? | √2 | 2 | 1 | √3 | v_{esc} = √2 v_{c}.
 M2#physics-u48-18-q2: Gravity assists change a spacecraft's speed relative to: | The Sun | The planet | Nothing | Light | Exchange with planet's orbital motion.
 
 ## Spacecraft propulsion physics
@@ -830,8 +830,8 @@ SRC: OpenStax, Astronomy 2e, section 5.2 "The Electromagnetic Spectrum" | second
 SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What does InSAR measure? | Tiny ground deformations by comparing radar phase between passes.
 Q: Why does healthy vegetation reflect strongly in near-infrared? | Leaf cell structure scatters NIR light strongly while chlorophyll absorbs red.
-M1#physics-u48-20-q1: GRACE-FO measures: | Changes in Earth's gravity field | Sea surface temperature | Lightning | Ozone only | Mass redistribution.
-M2#physics-u48-20-q2: SAR works: | Day and night through clouds | Only on clear days | Only at night | Only underwater | Active microwaves.
+M1#physics-u48-20-q1: GRACE-FO measures: | Changes in Earth's gravity field | Sea surface temperature | Lightning activity | Ozone concentrations only | Mass redistribution.
+M2#physics-u48-20-q2: SAR works: | Day and night through clouds | Only on clear, cloudless days | Only at night, without sunlight | Only underwater, using sonar | Active microwaves.
 
 ## Planetary exploration instrumentation
 S: Planetary missions carry instruments that measure composition, structure, fields and environment on other worlds. They must be small, light, power-efficient and robust to radiation, temperature extremes and launch vibration, often working millions of kilometres from home.
@@ -873,7 +873,7 @@ SRC: OpenStax, Astronomy 2e, section 11.1 "Exploring the Outer Planets" | second
 SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What does LIBS do on Mars rovers? | A laser vaporises rock to make plasma whose emission spectrum reveals composition.
 Q: Why do outer-planet missions often use RTGs? | Sunlight is too weak for practical solar power far from the Sun (though Juno used large panels).
-M1#physics-u48-21-q1: Neutron spectrometers detect: | Hydrogen (water ice) below the surface | Magnetic fields | Visible colour | Sound | Neutron moderation by hydrogen.
+M1#physics-u48-21-q1: Neutron spectrometers detect: | Hydrogen (water ice) below the surface | Magnetic fields in the crust | The visible colour of the surface | Sound waves in the regolith | Neutron moderation by hydrogen.
 M2#physics-u48-21-q2: One-way light time to Mars ranges from about: | 4 to 24 minutes | 1 second | 1 hour to 1 day | 1 to 2 seconds | Distance varies.
 
 ## Habitability and astrobiology interfaces
@@ -914,6 +914,6 @@ SRC: OpenStax, Astronomy 2e, section 30.3 "Searching for Life beyond Earth" | se
 SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: What is the habitable zone? | The range of orbital distances where liquid water could exist on a planet's surface.
 Q: What is a biosignature? | An observable feature, such as gas combinations, indicating the presence of life.
-M1#physics-u48-22-q1: The habitable zone moves outward for: | More luminous stars | Smaller stars | Colder planets | Moons only | d ∝ √L.
-M2#physics-u48-22-q2: A strong biosignature combination is: | O_{2} with CH_{4} | CO_{2} alone | H_{2} alone | N_{2} alone | Chemical disequilibrium.
+M1#physics-u48-22-q1: The habitable zone moves outward for: | More luminous stars | Smaller, dimmer stars | Colder planets | Moons only | d ∝ √L.
+M2#physics-u48-22-q2: A strong biosignature combination is: | O_{2} with CH_{4} | CO_{2} alone | H_{2} alone | N_{2} with CO_{2} | Chemical disequilibrium.
 `;

@@ -38,8 +38,8 @@ SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Sci
 SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is the three-pass approach to reading papers? | Skim for relevance, read for understanding of results, then study methods in depth.
 Q: What should you check in a paper's figures? | Axes, units, error bars, sample sizes and whether they support the claims.
-M1#physics-u54-01-q1: The abstract contains: | A summary of the problem, method and main result | Full derivations | Raw data | References only | Brief overview.
-M2#physics-u54-01-q2: A key sign of reproducibility is: | Available data and code | Many authors | Long length | Famous journal | Others can check.
+M1#physics-u54-01-q1: The abstract contains: | A summary of the problem, method and main result | Full derivations of every equation used | Raw data tables from the experiments | A list of references only | Brief overview.
+M2#physics-u54-01-q2: A key sign of reproducibility is: | Available data and code | A large number of authors | A long paper | A famous journal | Others can check.
 
 ## Literature searches and systematic reviews
 S: A literature search finds what is already known before starting research, avoiding duplication and building on others' work. Systematic reviews go further, using explicit methods to find, assess and synthesise all relevant studies on a question.
@@ -81,8 +81,8 @@ SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Sci
 SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is citation chaining? | Following references backward and citing papers forward from a key article.
 Q: What does the PDG do? | Reviews and combines measurements of particle properties into recommended values.
-M1#physics-u54-02-q1: INSPIRE-HEP is a database for: | High-energy physics | Biology | Chemistry | Economics | Particle physics literature.
-M2#physics-u54-02-q2: A weighted mean gives more weight to: | Measurements with smaller uncertainties | Larger values | Older results | Random choices | 1/σ^{2}.
+M1#physics-u54-02-q1: INSPIRE-HEP is a database for: | High-energy physics | Molecular biology | Organic chemistry | Economics | Particle physics literature.
+M2#physics-u54-02-q2: A weighted mean gives more weight to: | Measurements with smaller uncertainties | Measurements with larger values | Older, established results | Measurements chosen at random | 1/σ^{2}.
 
 ## Formulating research questions
 S: A good research question is specific, answerable, significant and feasible. Formulating it well focuses a project, guides methods and makes results meaningful, and it's often the hardest and most creative part of research.
@@ -166,8 +166,8 @@ SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | seco
 SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a toy model? | A deliberately simplified model capturing essential physics.
 Q: Why should models make falsifiable predictions? | So they can be tested and potentially refuted by experiment.
-M1#physics-u54-04-q1: Ab initio models are: | Derived from fundamental theory without fitting | Purely empirical | Toy models | Always wrong | First principles.
-M2#physics-u54-04-q2: Overfitting means: | Too many parameters fit noise | Too few data points | Perfect predictions | Simple models | Poor generalisation.
+M1#physics-u54-04-q1: Ab initio models are: | Derived from fundamental theory without fitting | Purely empirical fits to experimental data | Simplified toy models with no realism | Always wrong, since they ignore experiment | First principles.
+M2#physics-u54-04-q2: Overfitting means: | Too many parameters fit noise | Too few data points to fit | Perfect predictions on new data | Very simple models with few terms | Poor generalisation.
 
 ## Designing experiments
 S: Experimental design determines whether a study can answer its question convincingly. Good designs control variables, minimise and quantify uncertainties, avoid bias and make efficient use of time and resources.
@@ -208,7 +208,7 @@ SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Sci
 SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is a confounding variable? | An uncontrolled factor that affects the outcome and could mimic or hide the effect studied.
 Q: Why run pilot experiments? | To test feasibility and refine methods before the full experiment.
-M1#physics-u54-05-q1: Factorial designs: | Vary multiple factors efficiently | Change one factor only | Remove controls | Avoid statistics | Design of experiments.
+M1#physics-u54-05-q1: Factorial designs: | Vary multiple factors efficiently | Change only one factor at a time | Remove the need for controls | Avoid the need for statistics | Design of experiments.
 M2#physics-u54-05-q2: Blinding prevents: | Analysis bias | Random error | Calibration | Data storage | Unconscious tuning.
 
 ## Writing research proposals
@@ -254,7 +254,7 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 Q: What is a Gantt chart? | A timeline chart showing tasks, durations and dependencies.
 Q: Why include preliminary results? | To demonstrate feasibility and reduce reviewers' perceived risk.
 M1#physics-u54-06-q1: Telescope proposals must justify: | The time requested | Only the title | Funding of staff | Hiring | Exposure calculations.
-M2#physics-u54-06-q2: Risk mitigation describes: | How to handle things that might go wrong | Budget only | Literature | Title | Contingency plans.
+M2#physics-u54-06-q2: Risk mitigation describes: | How to handle things that might go wrong | The budget only, line by line | The literature review of the field | The project's title and summary | Contingency plans.
 
 ## Grant applications and project planning
 S: Research is funded through competitive grants from government agencies, charities and industry. Successful applications align with funder priorities, present excellent science and realistic plans, and show the team can deliver.
@@ -293,7 +293,7 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is a work package? | A defined part of a project with its own tasks, deliverables and milestones.
 Q: What is full economic costing? | Including direct costs plus institutional overheads in grant budgets.
-M1#physics-u54-07-q1: Typical grant success rates are about: | 10–30% | 90% | 1% | 100% | Competitive.
+M1#physics-u54-07-q1: Typical grant success rates are about: | 10–30% | 80–90% | About 1% | About 50–60% | Competitive.
 M2#physics-u54-07-q2: The ERC is a funder in: | Europe | the USA | Japan | Australia | European Research Council.
 
 ## Laboratory management
@@ -335,8 +335,8 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is an SOP? | A standard operating procedure: written instructions for performing a task consistently and safely.
 Q: Why use electronic lab notebooks? | For searchable, timestamped, shareable records supporting reproducibility and IP.
-M1#physics-u54-08-q1: Lab safety records include: | Training and risk assessments | Only publications | Holidays | Budgets only | Compliance documentation.
-M2#physics-u54-08-q2: Helium recovery systems: | Recycle boil-off gas | Produce helium | Cool rooms | Store data | Save scarce resource.
+M1#physics-u54-08-q1: Lab safety records include: | Training and risk assessments | Only the lab's publications | Staff holidays and leave | Budgets and spending only | Compliance documentation.
+M2#physics-u54-08-q2: Helium recovery systems: | Recycle boil-off gas | Produce new helium | Cool the lab rooms | Store experimental data | Save scarce resource.
 
 ## Research ethics and integrity
 S: Research integrity means honesty, rigour, transparency and accountability in how research is done and reported. Ethical research protects participants, the environment and society, and maintains the trust on which science depends.
@@ -378,7 +378,7 @@ SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the
 Q: What are the three main forms of research misconduct? | Fabrication, falsification and plagiarism.
 Q: What is p-hacking? | Repeatedly analysing data in different ways until a significant result appears.
 M1#physics-u54-09-q1: The Schön scandal involved: | Fabricated data | Plagiarism only | Honest error | Funding fraud only | Bell Labs, 2002.
-M2#physics-u54-09-q2: Pre-registration helps prevent: | Selective analysis and reporting | Measurement error | Equipment failure | Funding issues | Fixed analysis plan.
+M2#physics-u54-09-q2: Pre-registration helps prevent: | Selective analysis and reporting | Random error in each measurement | Failure of key lab equipment | Shortfalls in grant funding | Fixed analysis plan.
 
 ## Data management and documentation
 S: Research data management keeps data organised, safe, documented and shareable throughout and after a project. Good practice prevents loss, enables reproducibility and meets funder requirements for open data.
@@ -418,7 +418,7 @@ SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the
 SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What does FAIR stand for? | Findable, accessible, interoperable, reusable.
 Q: What is a data management plan? | A document describing how data will be collected, stored, documented, shared and preserved.
-M1#physics-u54-10-q1: The 3-2-1 backup rule means: | 3 copies, 2 media, 1 offsite | 3 hard drives only | 2 copies | 1 cloud copy | Resilient storage.
+M1#physics-u54-10-q1: The 3-2-1 backup rule means: | 3 copies, 2 media, 1 offsite | 3 hard drives, 2 offsite, 1 cloud | 2 copies, 3 media, 1 onsite | 1 copy, 2 drives, 3 locations | Resilient storage.
 M2#physics-u54-10-q2: FITS is a standard format in: | Astronomy | Biology | Finance | Music | Flexible Image Transport System.
 
 ## Version control and reproducible workflows
@@ -460,8 +460,8 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is a git commit? | A recorded snapshot of changes with a descriptive message.
 Q: What does a container provide? | A portable, consistent software environment.
-M1#physics-u54-11-q1: Pull requests enable: | Code review before merging | Faster computers | Data storage | Funding | Collaborative workflow.
-M2#physics-u54-11-q2: Fixing random seeds ensures: | Reproducible stochastic results | Better statistics | Faster code | Security | Same random sequence.
+M1#physics-u54-11-q1: Pull requests enable: | Code review before merging | Faster computers for builds | Cheap storage of data | Funding for software | Collaborative workflow.
+M2#physics-u54-11-q2: Fixing random seeds ensures: | Reproducible stochastic results | Better statistical precision | Faster running code | Improved security | Same random sequence.
 
 ## Collaboration across disciplines
 S: Modern physics research is collaborative, from small teams to collaborations of thousands. Working effectively with others, including people from different disciplines and cultures, requires communication, clear roles and shared norms.
@@ -502,7 +502,7 @@ SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago P
 Q: What is the CRediT taxonomy? | A standard list of contributor roles describing who did what in a research output.
 Q: How do large collaborations ensure quality? | Through internal review committees before publication.
 M1#physics-u54-12-q1: ATLAS papers typically have authors listed: | Alphabetically | By seniority | By contribution size | Randomly | Collaboration policy.
-M2#physics-u54-12-q2: A shared glossary helps: | Avoid misunderstandings | Increase jargon | Replace meetings | Write code | Common definitions.
+M2#physics-u54-12-q2: A shared glossary helps: | Avoid misunderstandings | Increase the jargon | Replace meetings | Write the code | Common definitions.
 
 ## Research presentations and posters
 S: Presenting research at group meetings, conferences and seminars builds your reputation, invites feedback and spreads ideas. Effective presentations tell a clear story tailored to the audience, with simple visuals and confident delivery.
@@ -583,7 +583,7 @@ SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the
 Q: What is a preprint server? | An online archive (like arXiv) for sharing papers before formal peer review.
 Q: Why respond point-by-point to referees? | To show how each concern was addressed, making re-review efficient.
 M1#physics-u54-14-q1: The standard typesetting system in physics is: | LaTeX | Word only | PowerPoint | HTML | With BibTeX.
-M2#physics-u54-14-q2: Gold open access means: | The published article is freely available from the journal | Paywalled | Preprint only | Abstract only | Usually APC-funded.
+M2#physics-u54-14-q2: Gold open access means: | The published article is freely available from the journal | The article is behind a subscription paywall at the journal | Only a preprint is freely available, from a repository | Only the abstract is freely available, not the article | Usually APC-funded.
 
 ## Peer review
 S: Peer review is how experts evaluate research for publication, funding and facility time. Reviewing well, constructively and fairly, is a professional responsibility, and understanding the process helps you respond to reviews of your own work.
@@ -623,7 +623,7 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What distinguishes major from minor review comments? | Major comments affect validity or conclusions; minor ones concern clarity and presentation.
 Q: Why declare conflicts of interest as a reviewer? | To avoid biased evaluation and maintain fairness.
-M1#physics-u54-15-q1: Double-blind review hides: | Both authors' and reviewers' identities | Only reviewers | Only data | The journal | Reduces bias.
+M1#physics-u54-15-q1: Double-blind review hides: | Both authors' and reviewers' identities | Only the reviewers' identities | Only the data and code | The journal's identity | Reduces bias.
 M2#physics-u54-15-q2: A reviewer should keep manuscripts: | Confidential | Public | On social media | Shared with students without permission | Ethical duty.
 
 ## Intellectual property and technology transfer
@@ -709,8 +709,8 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is the critical path? | The longest sequence of dependent tasks, which determines the minimum project duration.
 Q: What is agile project management? | An iterative approach with short cycles, frequent review and adaptive planning.
-M1#physics-u54-17-q1: A risk register records: | Risks, likelihood, impact and mitigation | Publications | Staff salaries | Lab safety only | Risk planning.
-M2#physics-u54-17-q2: Building in contingency means: | Allowing extra time or budget for surprises | Removing deadlines | Doubling scope | Ignoring risks | Buffer.
+M1#physics-u54-17-q1: A risk register records: | Risks, likelihood, impact and mitigation | Publications and their citations | Staff salaries and overheads | Lab safety incidents only | Risk planning.
+M2#physics-u54-17-q2: Building in contingency means: | Allowing extra time or budget for surprises | Removing all deadlines from the project | Doubling the scope of the project | Ignoring risks that seem unlikely | Buffer.
 
 ## Research impact and public engagement
 S: Research impact is the difference research makes beyond academia: to the economy, society, health, policy, culture and the environment. Public engagement shares research with wider audiences and listens to their perspectives, often leading to impact.
@@ -750,7 +750,7 @@ SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2
 SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is research impact? | A demonstrable contribution research makes to the economy, society, policy, health, culture or environment.
 Q: What does the REF assess? | The quality and impact of UK university research, including impact case studies.
-M1#physics-u54-18-q1: GPS relying on relativity is an example of: | Long-term unpredictable impact from fundamental research | Public engagement | Peer review | Data management | Decades later.
+M1#physics-u54-18-q1: GPS relying on relativity is an example of: | Long-term unpredictable impact from fundamental research | Successful public engagement with physics research | Rigorous peer review of fundamental physics papers | Good data management in large research projects | Decades later.
 M2#physics-u54-18-q2: Good engagement emphasises: | Two-way dialogue | Audience size only | One-way lectures | Jargon | Listening too.
 
 ## Communicating with industry and policymakers
@@ -789,8 +789,8 @@ SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | 
 SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is a technology readiness level? | A scale from 1 to 9 describing how mature a technology is, from basic principles to proven operation.
 Q: What should a policy brief lead with? | The key message and recommendations, then supporting evidence.
-M1#physics-u54-19-q1: TRL 9 means: | Proven in operational environment | Basic principles observed | Lab prototype | Idea only | Fully mature.
-M2#physics-u54-19-q2: POST notes are produced for: | The UK Parliament | Journals | Companies | Schools | Parliamentary Office of Science and Technology.
+M1#physics-u54-19-q1: TRL 9 means: | Proven in operational environment | Basic principles observed | Lab prototype demonstrated | Initial idea only | Fully mature.
+M2#physics-u54-19-q2: POST notes are produced for: | The UK Parliament | Academic journals | Private companies | Secondary schools | Parliamentary Office of Science and Technology.
 
 ## Careers in academia, industry and scientific computing
 S: A physics education opens many careers: academic research, industry R&D, engineering, data science, finance, medicine, teaching, policy and entrepreneurship. Physicists are valued for problem-solving, quantitative and computational skills, wherever they work.
@@ -831,6 +831,6 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a research software engineer? | A professional who develops and maintains software for research, combining coding and scientific expertise.
 Q: What is CPhys? | Chartered Physicist, a professional accreditation from the Institute of Physics.
-M1#physics-u54-20-q1: A common route into medical physics is: | Clinical scientist training | Patent law | Finance | Journalism | Accredited training scheme.
-M2#physics-u54-20-q2: The most transferable skill from physics is often: | Quantitative problem-solving | Memorising constants | Lab safety only | Handwriting | Valued widely.
+M1#physics-u54-20-q1: A common route into medical physics is: | Clinical scientist training | Training in patent law | Training in finance | Training in journalism | Accredited training scheme.
+M2#physics-u54-20-q2: The most transferable skill from physics is often: | Quantitative problem-solving | Memorising physical constants | Lab safety procedures only | Neat handwriting | Valued widely.
 `;

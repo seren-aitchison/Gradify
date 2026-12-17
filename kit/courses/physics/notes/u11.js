@@ -63,7 +63,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 Q: What is the threshold of hearing in intensity? | About 10^{-12} W m^{-2}.
 Q: How does sound intensity relate to pressure amplitude? | I = p_{0}^{2}/(2ρv), proportional to pressure amplitude squared.
 M1#physics-u11-02-q1: Doubling pressure amplitude multiplies intensity by: | 4 | 2 | √2 | 8 | I ∝ p^{2}.
-M2#physics-u11-02-q2: At the threshold of hearing, air molecules move about: | 10^{-11} m | 1 mm | 1 μm | 1 cm | Tiny displacements.
+M2#physics-u11-02-q2: At the threshold of hearing, air molecules move about: | 10^{-11} m | 10^{-3} m | 10^{-6} m | 10^{-2} m | Tiny displacements.
 
 ## Decibel scale
 S: The decibel scale measures sound level logarithmically, matching the ear's roughly logarithmic response and compressing a trillion-fold range into 0–120 dB.
@@ -170,7 +170,7 @@ SRC: OpenStax, University Physics Volume 1, section 17.5 "Sources of Musical Sou
 SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What are formants? | Resonance peaks of the vocal tract that shape vowel sounds.
 Q: What is pink noise? | Noise with equal power per octave.
-M1#physics-u11-05-q1: A click has a spectrum that is: | Broad and continuous | A single line | Harmonics only | Zero | Short in time.
+M1#physics-u11-05-q1: A click has a spectrum that is: | Broad and continuous | A single sharp line | Harmonics of one note only | Zero at all frequencies | Short in time.
 M2#physics-u11-05-q2: Breathing helium mainly changes: | Formant frequencies | Vocal-fold pitch greatly | Loudness | Nothing | Resonances of the tract shift.
 
 ## Harmonics and overtones
@@ -210,7 +210,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 Q: What is the difference between a harmonic and an overtone? | Harmonics are integer multiples of the fundamental; overtones are any resonances above it.
 Q: Why are octaves and fifths consonant? | Their harmonics coincide frequently (ratios 2:1 and 3:2).
 M1#physics-u11-06-q1: A closed pipe with fundamental 100 Hz has first overtone at: | 300 Hz | 200 Hz | 150 Hz | 400 Hz | Odd harmonics only.
-M2#physics-u11-06-q2: Bells sound less "pitched" because: | Their overtones aren't harmonic | They have no overtones | They're too loud | They're metal | Inharmonic spectra.
+M2#physics-u11-06-q2: Bells sound less "pitched" because: | Their overtones aren't harmonic | They have no overtones at all | They're too loud to judge pitch | They're made of metal, not wood | Inharmonic spectra.
 
 ## Resonance in air columns
 S: Air in a tube resonates at frequencies where standing sound waves fit its length. Open ends are displacement antinodes, closed ends are nodes, and these conditions set the notes of flutes, clarinets, organ pipes and bottles.
@@ -278,7 +278,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 Q: Why does a clarinet sound an octave lower than a flute of similar length? | It acts as a pipe closed at one end, with fundamental v/4L instead of v/2L.
 Q: How does a guitarist raise a string's pitch? | Shorten its vibrating length, increase tension, or use a lighter string.
 M1#physics-u11-08-q1: Tightening a guitar string makes its pitch: | Higher | Lower | Unchanged | Disappear | f ∝ √T.
-M2#physics-u11-08-q2: Opening a tone hole in a flute: | Shortens the effective air column, raising pitch | Lengthens it | Stops the sound | Lowers pitch | The open hole acts as the end.
+M2#physics-u11-08-q2: Opening a tone hole in a flute: | Shortens the effective air column, raising pitch | Lengthens the effective air column, raising pitch | Stops the air column vibrating, silencing it | Shortens the effective air column, lowering pitch | The open hole acts as the end.
 
 ## Doppler effect
 S: The Doppler effect is the change in observed frequency when the source and observer move relative to each other. Approaching sounds are higher-pitched; receding ones lower. The same effect for light measures stellar velocities and the expansion of the universe.
@@ -351,8 +351,8 @@ SRC: OpenStax, University Physics Volume 1, section 17.6 "Beats" | secondary | 2
 SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: Why does active noise cancellation work best at low frequencies? | Long wavelengths make the anti-noise easy to align in time and space.
 Q: What happens if stereo speakers are wired out of phase? | Bass cancels, especially between them.
-M1#physics-u11-10-q1: Two speakers in phase; path difference 2λ. At that point: | Constructive interference | Destructive | Beats | Silence | Whole number of wavelengths.
-M2#physics-u11-10-q2: A 256 Hz fork and a string produce 4 beats per second. The string could be: | 252 or 260 Hz | 256 Hz | 1024 Hz | 64 Hz | ±4 Hz.
+M1#physics-u11-10-q1: Two speakers in phase; path difference 2λ. At that point: | Constructive interference | Destructive interference | Beats at a low frequency | Complete silence | Whole number of wavelengths.
+M2#physics-u11-10-q2: A 256 Hz fork and a string produce 4 beats per second. The string could be: | 252 or 260 Hz | 256 Hz only | 260 Hz only | 248 or 264 Hz | ±4 Hz.
 
 ## Acoustic impedance
 S: Acoustic impedance is a medium's resistance to sound: the product of its density and sound speed. The difference in impedance between two media decides how much sound reflects at the boundary, which is the basis of ultrasound imaging.
@@ -422,7 +422,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is the absorption coefficient? | The fraction of incident sound energy absorbed by a surface.
 Q: What is the mass law? | Sound transmission loss through a wall increases about 6 dB per doubling of its mass per area.
-M1#physics-u11-12-q1: Which absorbs high frequencies best? | Thick porous foam | Concrete | Glass | Steel | Porous absorbers.
+M1#physics-u11-12-q1: Which absorbs high frequencies best? | Thick porous foam | Painted concrete | Window glass | Steel sheet | Porous absorbers.
 M2#physics-u11-12-q2: To stop noise passing through a wall, the most important factor is: | Mass and airtightness | Soft surface | Colour | Foam on the surface | Mass law.
 
 ## Reverberation
@@ -458,8 +458,8 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What does RT_{60} measure? | The time for sound to decay by 60 dB after the source stops.
 Q: State Sabine's formula. | RT_{60} = 0.161V/A.
-M1#physics-u11-13-q1: Adding carpets and curtains to a room: | Reduces reverberation time | Increases it | Has no effect | Makes echoes | More absorption.
-M2#physics-u11-13-q2: Ideal reverberation for a lecture room is about: | 0.6–1.0 s | 5 s | 3 s | 0.01 s | Speech clarity.
+M1#physics-u11-13-q1: Adding carpets and curtains to a room: | Reduces reverberation time | Increases reverberation time | Has no effect on reverberation | Creates distinct echoes | More absorption.
+M2#physics-u11-13-q2: Ideal reverberation for a lecture room is about: | 0.6–1.0 s | 4–5 s | 2–3 s | 0.01–0.05 s | Speech clarity.
 
 ## Architectural acoustics
 S: Architectural acoustics designs spaces so sound is clear, balanced and free of defects, and so unwanted noise is kept out. It balances reverberation, reflections, diffusion, background noise and insulation.
@@ -497,7 +497,7 @@ SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, 
 Q: What is a flutter echo? | A rapid series of echoes between parallel reflective surfaces.
 Q: Why are early lateral reflections valued in concert halls? | They increase clarity and a sense of envelopment.
 M1#physics-u11-14-q1: Concave surfaces in a hall tend to: | Focus sound into hot spots | Spread it evenly | Absorb it | Reduce reverberation | Like a curved mirror.
-M2#physics-u11-14-q2: Shoebox-shaped concert halls are prized for: | Strong lateral reflections | Long echoes | Low cost only | Absorbing all sound | Narrow, tall halls give side reflections.
+M2#physics-u11-14-q2: Shoebox-shaped concert halls are prized for: | Strong lateral reflections | Long, distinct echoes | Their low building cost | Absorbing all of the sound | Narrow, tall halls give side reflections.
 
 ## Ultrasound
 S: Ultrasound is sound above the range of human hearing (> 20 kHz). Its short wavelengths make it ideal for imaging inside the body, testing materials, cleaning, and even breaking kidney stones.
@@ -633,7 +633,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 Q: Where are particles trapped in an acoustic levitator? | Near pressure nodes of the standing wave.
 Q: Why is containerless processing useful? | It avoids contamination and nucleation from container walls.
 M1#physics-u11-18-q1: Trapping positions in an acoustic standing wave are separated by: | λ/2 | λ | λ/4 | 2λ | Node spacing.
-M2#physics-u11-18-q2: Acoustic levitation relies on: | Acoustic radiation pressure | Magnetism | Electrostatics | Buoyancy | Time-averaged force of sound.
+M2#physics-u11-18-q2: Acoustic levitation relies on: | Acoustic radiation pressure | Magnetic levitation forces | Electrostatic attraction | Buoyancy in the air | Time-averaged force of sound.
 
 ## Noise pollution
 S: Noise is unwanted sound. Long-term exposure damages hearing and is linked to stress, sleep disturbance and heart disease, making noise one of the largest environmental health problems in cities.
@@ -704,8 +704,8 @@ SRC: OpenStax, College Physics 2e, section 17.6 "Hearing" | secondary | 2022 | h
 SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Acoustics, 4th edition, Wiley | secondary | 2000
 Q: What is auditory masking? | A loud sound making quieter sounds at nearby frequencies inaudible.
 Q: How does lossy audio compression exploit psychoacoustics? | It discards sounds masked by louder ones.
-M1#physics-u11-20-q1: The cochlea separates frequencies: | Along the basilar membrane | In the eardrum | In the ear canal | In the brain only | Place coding.
-M2#physics-u11-20-q2: For low-frequency sounds we localise mainly using: | Interaural time differences | Pinna reflections | Colour | Level differences | ITD dominates below ~1.5 kHz.
+M1#physics-u11-20-q1: The cochlea separates frequencies: | Along the basilar membrane | Across the tympanic membrane | Along the auditory canal | In the auditory cortex only | Place coding.
+M2#physics-u11-20-q2: For low-frequency sounds we localise mainly using: | Interaural time differences | Reflections from the pinna | Interaural level differences | Bone conduction of sound | ITD dominates below ~1.5 kHz.
 
 ## Bioacoustics
 S: Bioacoustics studies sound production, hearing and communication in animals, and how sound is used to study them. Animals use sound to navigate, hunt, attract mates and warn each other, over frequencies from infrasound to ultrasound.

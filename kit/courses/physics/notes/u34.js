@@ -33,7 +33,7 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 Q: What is k_{B}T at body temperature? | About 4.3 × 10^{-21} J, or ~4 pN nm.
 Q: What is Kleiber's law? | Metabolic rate scales as body mass to the 3/4 power.
 M1#physics-u34-01-q1: ATP hydrolysis releases about: | 20 k_{B}T | 1 k_{B}T | 1000 k_{B}T | 0.1 k_{B}T | ~50 kJ mol^{-1}.
-M2#physics-u34-01-q2: Who wrote "What is Life?"? | Erwin Schrödinger | Francis Crick | Darwin | Einstein | 1944.
+M2#physics-u34-01-q2: Who wrote "What is Life?"? | Erwin Schrödinger | Francis Crick | Charles Darwin | Max Delbrück | 1944.
 
 ## Biomechanics
 S: Biomechanics applies mechanics to living bodies: how bones carry loads, muscles produce force, joints move and animals walk, run, swim and fly. It informs sports science, medicine, prosthetics and robotics.
@@ -68,8 +68,8 @@ SRC: OpenStax, College Physics 2e, section 9.6 "Forces and Torques in Muscles an
 SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: Why are most human limb levers third-class? | Muscles attach close to joints, giving speed and range at the cost of force.
 Q: How do tendons save energy in running? | They store elastic energy on landing and return it at push-off.
-M1#physics-u34-02-q1: Walking resembles: | An inverted pendulum | A spring | A rocket | A wheel | Energy exchange.
-M2#physics-u34-02-q2: Larger animals need relatively thicker bones because: | Weight grows as L^{3}, strength as L^{2} | Bones are lighter | Gravity is stronger | Muscles are weaker | Scaling.
+M1#physics-u34-02-q1: Walking resembles: | An inverted pendulum | A bouncing spring | A rolling wheel | A swinging rope | Energy exchange.
+M2#physics-u34-02-q2: Larger animals need relatively thicker bones because: | Weight grows as L^{3}, strength as L^{2} | Bones get lighter as animals grow larger | Gravity is stronger on larger animals | Muscles get weaker as animals grow larger | Scaling.
 
 ## Biological fluid dynamics
 S: Fluids flow throughout living things: blood in vessels, air in lungs, water around swimming cells and fish. Biological fluid dynamics explains how organisms pump, breathe, swim and fly, from bacteria to whales.
@@ -108,8 +108,8 @@ SRC: OpenStax, College Physics 2e, section 12.4 "Viscosity and Laminar Flow; Poi
 SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: Why does arterial narrowing matter so much? | Flow depends on the fourth power of radius.
 Q: How do bacteria swim at low Reynolds number? | By rotating helical flagella, a non-reciprocal motion.
-M1#physics-u34-03-q1: Murray's law describes: | Optimal branching of blood vessels | Heart rate | Swimming speed | Diffusion | r^{3} conservation.
-M2#physics-u34-03-q2: Efficient swimmers and flyers have Strouhal numbers of about: | 0.2–0.4 | 10 | 0.001 | 100 | Vortex shedding.
+M1#physics-u34-03-q1: Murray's law describes: | Optimal branching of blood vessels | How heart rate scales with body size | How swimming speed scales with length | Diffusion of oxygen through tissue | r^{3} conservation.
+M2#physics-u34-03-q2: Efficient swimmers and flyers have Strouhal numbers of about: | 0.2–0.4 | 2–4 | 0.001–0.01 | 20–40 | Vortex shedding.
 
 ## Diffusion and transport
 S: Diffusion, the random spreading of molecules, moves substances within cells and across short distances in the body. It's fast over micrometres but painfully slow over centimetres, which shapes the design of all living things.
@@ -146,7 +146,7 @@ SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | se
 Q: State Fick's first law. | Diffusive flux is proportional to the concentration gradient: J = −D dc/dx.
 Q: Why do large organisms need circulatory systems? | Diffusion is far too slow over large distances (time ∝ distance squared).
 M1#physics-u34-04-q1: Diffusion time scales with distance as: | Distance squared | Distance | Square root of distance | Distance cubed | ⟨x^{2}⟩ = 2Dt.
-M2#physics-u34-04-q2: The Stokes–Einstein relation links D to: | Temperature, viscosity and particle size | Mass only | Charge | Pressure | k_{B}T/(6πηr).
+M2#physics-u34-04-q2: The Stokes–Einstein relation links D to: | Temperature, viscosity and particle size | The particle's mass and density only | The particle's electric charge only | The pressure and density of the fluid | k_{B}T/(6πηr).
 
 ## Osmosis and membrane transport
 S: Cell membranes control what enters and leaves cells. Water moves by osmosis towards higher solute concentration, while ions and molecules cross by diffusion, through channels, or are pumped against gradients using energy.
@@ -256,7 +256,7 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 Q: How does kinesin move? | Hand-over-hand along microtubules, 8 nm per ATP.
 Q: What powers ATP synthase? | A proton gradient driving rotation of its F_{0} unit.
 M1#physics-u34-07-q1: Myosin interacts with: | Actin | Microtubules | DNA | Lipids | Muscle contraction.
-M2#physics-u34-07-q2: Molecular motors work in a thermal environment by: | Rectifying Brownian motion using chemical energy | Ignoring heat | Being very large | Using light only | Brownian ratchets.
+M2#physics-u34-07-q2: Molecular motors work in a thermal environment by: | Rectifying Brownian motion using chemical energy | Ignoring thermal fluctuations as too small to matter | Being large enough that heat has no effect on them | Using absorbed light energy only to drive each step | Brownian ratchets.
 
 ## Protein dynamics
 S: Proteins aren't rigid: they fold, flex, breathe and change shape to function. Protein dynamics spans femtosecond vibrations to millisecond conformational changes, and folding itself is a physics problem of searching a vast energy landscape.
@@ -294,7 +294,7 @@ SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | se
 Q: What is Levinthal's paradox? | Random conformational search would take impossibly long, yet proteins fold quickly.
 Q: What did AlphaFold achieve? | Highly accurate protein structure prediction from amino acid sequences.
 M1#physics-u34-08-q1: Protein folding is driven mainly by: | The hydrophobic effect | Gravity | Magnetism | Covalent bonds forming | Burying non-polar groups.
-M2#physics-u34-08-q2: Cryo-electron microscopy is used to: | Determine biomolecular structures | Freeze food | Measure temperature | Detect radiation | Nobel 2017.
+M2#physics-u34-08-q2: Cryo-electron microscopy is used to: | Determine biomolecular structures | Freeze-dry food for storage | Measure very low temperatures | Detect ionising radiation | Nobel 2017.
 
 ## DNA mechanics
 S: DNA is a long, stiff-but-flexible polymer storing genetic information. Its mechanical properties, bending, twisting and stretching, govern how it's packed into cells, read and copied.
@@ -369,7 +369,7 @@ SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | se
 Q: Why do lipids self-assemble into bilayers? | The hydrophobic effect drives tails away from water.
 Q: What is the fluid mosaic model? | Membranes as 2D fluids with lipids and proteins free to move laterally.
 M1#physics-u34-10-q1: Membrane capacitance is about: | 1 μF cm^{-2} | 1 F m^{-2} only in nerves | 1 pF cm^{-2} | 100 μF cm^{-2} | Thin dielectric.
-M2#physics-u34-10-q2: Membranes are: | Easy to bend, hard to stretch | Hard to bend | Rigid | Gaseous | Low bending rigidity.
+M2#physics-u34-10-q2: Membranes are: | Easy to bend, hard to stretch | Hard to bend, easy to stretch | Rigid in every direction | Easy to bend and to stretch | Low bending rigidity.
 
 ## Electrophysiology
 S: Electrophysiology studies electrical activity in cells and tissues: membrane potentials, ion currents, nerve impulses and heartbeats. It underlies ECG and EEG diagnostics and much of neuroscience.
@@ -437,8 +437,8 @@ SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5
 SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: How do potassium channels select K^{+} over smaller Na^{+}? | The selectivity filter mimics K^{+}'s water shell, making it energetically favourable only for K^{+}.
 Q: What are mechanosensitive channels? | Channels opened by membrane tension, used in touch and hearing.
-M1#physics-u34-12-q1: Tetrodotoxin blocks: | Voltage-gated sodium channels | Potassium channels | Water channels | Chloride channels | Pufferfish toxin.
-M2#physics-u34-12-q2: An open ion channel passes roughly: | 10^{7} ions per second | 1 ion per second | 10^{15} | 100 | pA currents.
+M1#physics-u34-12-q1: Tetrodotoxin blocks: | Voltage-gated sodium channels | Voltage-gated potassium channels | Aquaporin water channels | Ligand-gated chloride channels | Pufferfish toxin.
+M2#physics-u34-12-q2: An open ion channel passes roughly: | 10^{7} ions per second | 1 ion per second | 10^{15} ions per second | 100 ions per second | pA currents.
 
 ## Nerve impulses and action potentials
 S: Neurons send signals as action potentials: brief, all-or-nothing spikes of membrane voltage that travel along axons. Hodgkin and Huxley's model of ion currents explaining them is a triumph of biophysics.
@@ -476,8 +476,8 @@ SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | se
 SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What causes the rising phase of an action potential? | Opening of voltage-gated sodium channels letting Na^{+} flow in.
 Q: How does myelination speed conduction? | Signals jump between nodes of Ranvier (saltatory conduction).
-M1#physics-u34-13-q1: Hodgkin and Huxley studied: | Squid giant axons | Frog hearts | Human brains | Plants | Large axons.
-M2#physics-u34-13-q2: The refractory period ensures that action potentials: | Travel in one direction | Are larger | Never end | Reverse | Inactivated Na^{+} channels.
+M1#physics-u34-13-q1: Hodgkin and Huxley studied: | Squid giant axons | Frog heart muscle | Human cortical neurons | Plant cell membranes | Large axons.
+M2#physics-u34-13-q2: The refractory period ensures that action potentials: | Travel in one direction | Are larger each time | Never come to an end | Reverse at the axon end | Inactivated Na^{+} channels.
 
 ## Neural signal processing
 S: Neurons combine thousands of inputs, transform them and encode information in spike patterns. The physics of neural computation, from single synapses to networks, inspires both neuroscience and artificial intelligence.
@@ -514,8 +514,8 @@ SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5
 SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What is synaptic plasticity? | Activity-dependent changes in synapse strength, underlying learning and memory.
 Q: What is rate coding? | Encoding information in neurons' firing frequency.
-M1#physics-u34-14-q1: The human brain has about: | 86 billion neurons | 1 million | 86 trillion | 1000 | ~10^{11}.
-M2#physics-u34-14-q2: The 2024 Nobel Prize in Physics recognised work on: | Neural networks and machine learning | Exoplanets | Graphene | Gravitational waves | Hopfield and Hinton.
+M1#physics-u34-14-q1: The human brain has about: | 86 billion neurons | 1 million neurons | 86 trillion neurons | 860 million neurons | ~10^{11}.
+M2#physics-u34-14-q2: The 2024 Nobel Prize in Physics recognised work on: | Neural networks and machine learning | The discovery of exoplanets | The isolation of graphene | The detection of gravitational waves | Hopfield and Hinton.
 
 ## Muscle contraction
 S: Muscles contract when myosin motors pull on actin filaments, sliding them past each other. Driven by ATP and triggered by calcium, this sliding filament mechanism powers every movement and heartbeat.
@@ -556,7 +556,7 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 Q: What triggers muscle contraction? | Calcium release exposing myosin binding sites on actin.
 Q: What is Hill's force–velocity relation? | Muscle force decreases hyperbolically as shortening speed increases.
 M1#physics-u34-15-q1: Muscle contraction is powered by: | ATP hydrolysis by myosin | Electricity directly | Heat | Gravity | Molecular motors.
-M2#physics-u34-15-q2: Peak muscle power occurs at about: | One third of maximum speed | Maximum speed | Zero speed | Twice max speed | Hill curve.
+M2#physics-u34-15-q2: Peak muscle power occurs at about: | One third of maximum speed | Maximum shortening speed | Zero speed (isometric) | Two thirds of maximum speed | Hill curve.
 
 ## Cellular mechanics
 S: Cells are mechanical objects: they have shape, stiffness and the ability to move, divide and exert forces. Their internal skeleton and adhesions let them sense and respond to mechanical cues, which guides development and disease.
@@ -594,7 +594,7 @@ SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | se
 Q: What is mechanotransduction? | The process by which cells sense and respond to mechanical forces.
 Q: What are the three cytoskeletal filament types? | Actin filaments, microtubules and intermediate filaments.
 M1#physics-u34-16-q1: Stem cells on stiff substrates tend to become: | Bone-like cells | Neurons | Fat cells always | Blood cells | Matrix stiffness.
-M2#physics-u34-16-q2: Cell stiffness is commonly measured with: | Atomic force microscopy | X-rays | MRI only | Thermometers | AFM indentation.
+M2#physics-u34-16-q2: Cell stiffness is commonly measured with: | Atomic force microscopy | X-ray crystallography | MRI scanning only | Infrared thermometry | AFM indentation.
 
 ## Tissue mechanics
 S: Tissues combine cells and extracellular matrix into materials with remarkable mechanical properties, from soft brain to stiff bone. Their mechanics determines how organs function, heal and fail.
@@ -633,7 +633,7 @@ SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5
 Q: What is Wolff's law? | Bone remodels to adapt its structure to the loads it carries.
 Q: What is elastography? | Imaging that maps tissue stiffness, often using ultrasound or MRI.
 M1#physics-u34-17-q1: Bone's Young's modulus is about: | 10–20 GPa | 1 kPa | 200 GPa | 1 MPa | Composite.
-M2#physics-u34-17-q2: Soft tissues typically show a stress–strain curve that is: | J-shaped (stiffening) | Linear | Softening | Flat | Collagen recruitment.
+M2#physics-u34-17-q2: Soft tissues typically show a stress–strain curve that is: | J-shaped (stiffening) | Linear (Hookean) | Softening with strain | Flat (perfectly plastic) | Collagen recruitment.
 
 ## Medical imaging physics
 S: Medical imaging uses physics to see inside the body without surgery: X-rays and CT for structure, MRI for soft tissue, ultrasound for real-time images, and nuclear medicine for function. Each relies on a different interaction of radiation or waves with tissue.
@@ -671,7 +671,7 @@ SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential P
 Q: What does CT measure? | X-ray attenuation in thin slices, reconstructed into 3D images.
 Q: Why is MRI good for soft tissue? | Its contrast depends on proton density and relaxation times, which differ between soft tissues.
 M1#physics-u34-18-q1: Which modality uses no ionising radiation? | MRI | CT | PET | X-ray | Magnetic and RF fields.
-M2#physics-u34-18-q2: Iodine contrast agents enhance: | X-ray/CT images | MRI | Ultrasound | PET | High Z absorption.
+M2#physics-u34-18-q2: Iodine contrast agents enhance: | X-ray/CT images | MRI scans | Ultrasound scans | PET scans | High Z absorption.
 
 ## Radiation biology
 S: Radiation biology studies how ionising radiation damages cells and tissues. Understanding it underpins radiotherapy, which kills tumours, and radiation protection, which keeps doses safe.
@@ -710,7 +710,7 @@ SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing 
 SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is the linear–quadratic model? | Cell survival S = e^{−(αD + βD^{2})} after dose D.
 Q: Why is radiotherapy fractionated? | Normal tissues repair between fractions better than tumours, improving the therapeutic ratio.
-M1#physics-u34-19-q1: Most X-ray DNA damage is: | Indirect, via free radicals | Direct only | From heat | From magnetism | Water radiolysis.
+M1#physics-u34-19-q1: Most X-ray DNA damage is: | Indirect, via free radicals | Direct ionisation only | From heating the DNA | From magnetic effects | Water radiolysis.
 M2#physics-u34-19-q2: Hypoxic tumour cells are: | More radioresistant | More sensitive | Unaffected | Killed instantly | Oxygen enhancement.
 
 ## Optical microscopy
@@ -751,7 +751,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What limits optical microscope resolution? | Diffraction: about 0.61λ/NA.
 Q: How does phase contrast microscopy work? | It converts phase shifts from transparent specimens into intensity differences.
 M1#physics-u34-20-q1: Confocal microscopy improves: | Optical sectioning by rejecting out-of-focus light | Lateral resolution beyond diffraction greatly | Colour | Speed | Pinhole.
-M2#physics-u34-20-q2: Two-photon microscopy uses: | Infrared light for deep tissue imaging | X-rays | Electrons | Ultraviolet only | Nonlinear excitation.
+M2#physics-u34-20-q2: Two-photon microscopy uses: | Infrared light for deep tissue imaging | X-rays for high-resolution imaging | Electron beams for nanometre imaging | Ultraviolet light only, for surfaces | Nonlinear excitation.
 
 ## Fluorescence microscopy
 S: Fluorescence microscopy labels molecules with fluorescent tags and images them with high contrast. It reveals where specific proteins are in living cells and, with super-resolution methods, beats the diffraction limit.
@@ -786,8 +786,8 @@ SRC: OpenStax, College Physics 2e, section 30.5 "Applications of Atomic Excitati
 SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What is GFP? | Green fluorescent protein from jellyfish, used to tag proteins genetically.
 Q: How do PALM and STORM beat the diffraction limit? | By activating sparse single molecules and localising each precisely.
-M1#physics-u34-21-q1: STED microscopy uses: | A depletion beam to narrow the fluorescent spot | X-rays | Electrons | Sound | Stimulated emission depletion.
-M2#physics-u34-21-q2: Localisation precision improves with photon number N as: | 1/√N | 1/N | N | √N | Statistical.
+M1#physics-u34-21-q1: STED microscopy uses: | A depletion beam to narrow the fluorescent spot | Soft X-rays to image thin biological sections | Focused electron beams to excite the dye | High-frequency sound to localise molecules | Stimulated emission depletion.
+M2#physics-u34-21-q2: Localisation precision improves with photon number N as: | 1/√N | 1/N | 1/N² | 1/ln N | Statistical.
 
 ## Single-molecule methods
 S: Single-molecule techniques watch and manipulate individual biomolecules rather than averages over billions. They reveal heterogeneity, rare events and the step-by-step mechanics of molecular machines.
@@ -824,7 +824,7 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 Q: What can optical tweezers measure? | Piconewton forces and nanometre displacements of single molecules.
 Q: How does nanopore sequencing work? | DNA passing through a pore changes the ionic current in base-specific ways.
 M1#physics-u34-22-q1: Optical tweezers were developed by: | Arthur Ashkin | Watson | Rutherford | Planck | Nobel 2018.
-M2#physics-u34-22-q2: Single-molecule FRET measures: | Distances of a few nanometres | Masses | Charges | Temperatures | Molecular ruler.
+M2#physics-u34-22-q2: Single-molecule FRET measures: | Distances of a few nanometres | Masses of single proteins | Charges on single molecules | Temperatures inside cells | Molecular ruler.
 
 ## Biological networks
 S: Cells process information through networks of interacting genes, proteins and metabolites. Physics and network theory help explain how these networks produce reliable decisions, rhythms and patterns despite noise.
@@ -863,8 +863,8 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What does positive feedback enable in cells? | Bistable switches and irreversible decisions.
 Q: What are Turing patterns? | Spatial patterns formed by reaction–diffusion of interacting chemicals.
-M1#physics-u34-23-q1: The repressilator is a: | Synthetic oscillating gene circuit | Protein | Virus | Microscope | Three repressors in a loop.
-M2#physics-u34-23-q2: Gene expression noise is large because: | Molecules are present in small numbers | Cells are hot | DNA is long | Light is bright | Stochastic events.
+M1#physics-u34-23-q1: The repressilator is a: | Synthetic oscillating gene circuit | Natural repressor protein | Engineered bacterial virus | Type of fluorescence microscope | Three repressors in a loop.
+M2#physics-u34-23-q2: Gene expression noise is large because: | Molecules are present in small numbers | Cells are hot compared with their size | DNA molecules are extremely long | Light used to image cells is bright | Stochastic events.
 
 ## Statistical physics of living systems
 S: Statistical physics helps explain how collective behaviour in biology emerges from many interacting parts: flocks of birds, bacterial colonies, protein folding, neural activity and evolution itself.
@@ -903,7 +903,7 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 Q: What is active matter? | Systems made of self-propelled units that consume energy, showing collective motion.
 Q: What is kinetic proofreading? | An energy-consuming mechanism that improves molecular recognition accuracy beyond equilibrium limits.
 M1#physics-u34-24-q1: The Vicsek model describes: | Flocking | Crystal growth | Superconductivity | Radioactive decay | Collective motion.
-M2#physics-u34-24-q2: In population genetics, genetic drift is analogous to: | Temperature (noise) | Energy | Mass | Pressure | Random fluctuations.
+M2#physics-u34-24-q2: In population genetics, genetic drift is analogous to: | Temperature (noise) | Energy (the potential) | Mass (inertia) | Pressure (the force) | Random fluctuations.
 
 ## Computational biophysics
 S: Computational biophysics uses simulations and data analysis to study biological molecules and systems, from atomic motions of proteins to whole-cell models. It complements experiments and increasingly predicts biology.

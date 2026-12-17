@@ -159,7 +159,7 @@ SRC: OpenStax, University Physics Volume 1, section 3.5 "Free Fall" | secondary 
 SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: When is a = v dv/dx useful? | When acceleration is given as a function of position rather than time.
 Q: How do you find when an object reverses direction? | Find when v = 0 (and changes sign).
-M1#physics-u04-04-q1: The area under an acceleration–time graph gives: | Change in velocity | Displacement | Speed | Jerk | ∫a dt = Δv.
+M1#physics-u04-04-q1: The area under an acceleration–time graph gives: | Change in velocity | Change in displacement | Average speed | Change in jerk | ∫a dt = Δv.
 M2#physics-u04-04-q2: x = t^{3} − 3t. When is the object momentarily at rest? | t = 1 s | t = 0 | t = 3 s | t = √3 s | v = 3t^{2} − 3 = 0.
 Q: How is displacement found from velocity using calculus? | x = x_{0} + ∫v dt.
 Q: How is velocity found from acceleration using calculus? | v = v_{0} + ∫a dt.
@@ -307,7 +307,7 @@ Q: What angle gives maximum range on level ground (no drag)? | 45°.
 Q: What is the velocity at the top of the trajectory? | Horizontal, equal to u cos θ.
 M1#physics-u04-07-q1: A ball rolls off a 1.25 m high table at 2.0 m s^{-1} (g = 10). How far from the table does it land? | 1.0 m | 0.5 m | 2.0 m | 2.5 m | Fall time 0.5 s; 2.0 × 0.5 = 1.0 m.
 M2#physics-u04-07-q2: Two projectiles are launched at the same speed at 20° and 70°. Which lands farther? | Same range | 20° | 70° | Depends on mass | sin 40° = sin 140°.
-M3#physics-u04-07-q3: A monkey drops from a branch at the instant a dart is fired straight at it. The dart: | Hits the monkey (both fall the same distance in the same time) | Passes above | Passes below | Hits only if fired at 45° | Gravity deflects both equally.
+M3#physics-u04-07-q3: A monkey drops from a branch at the instant a dart is fired straight at it. The dart: | Hits the monkey (both fall the same distance in the same time) | Passes above it (the monkey falls further than the dart does) | Passes below it (the dart falls further than the monkey does) | Hits only if fired at 45° (when the range is at its maximum) | Gravity deflects both equally.
 M2#physics-u04-07-q4: Without air resistance, which pair of launch angles gives the same range at the same speed? | 30° and 60° | 30° and 45° | 20° and 40° | 45° and 90° | Range depends on sin 2θ, and sin 60° = sin 120°, so complementary angles give equal ranges.
 Q: What forces act on an ideal projectile? | Gravity alone.
 Q: What is the horizontal position of a projectile launched at speed u and angle θ? | x = u cos θ t.
@@ -395,7 +395,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is the Galilean principle of relativity? | The laws of mechanics are the same in every inertial frame.
 Q: Why is the centre-of-mass frame useful for collisions? | Total momentum is zero there, so the analysis is symmetric and simple.
 M1#physics-u04-09-q1: Which quantity is the same in all inertial frames (Galilean)? | Acceleration | Velocity | Kinetic energy | Momentum | Constant relative velocity doesn't change acceleration.
-M2#physics-u04-09-q2: A ball dropped in a train moving at constant velocity lands: | Directly below the release point (in the train's frame) | Behind it | In front of it | Depends on the train's speed | Galilean relativity.
+M2#physics-u04-09-q2: A ball dropped in a train moving at constant velocity lands: | Directly below the release point (in the train's frame) | Behind the release point, as the train moves forward | In front of the release point, carried by its momentum | In a place that depends on the train's constant speed | Galilean relativity.
 Q: What is a reference frame? | A viewpoint with its own clocks and rulers from which motion is measured.
 Q: What is an inertial frame? | A frame that is not accelerating, in which Newton's first law holds.
 Q: What appears in a non-inertial frame? | Fictitious forces.
@@ -440,7 +440,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: State Newton's second law in terms of momentum. | The net force equals the rate of change of momentum, F = dp/dt.
 Q: What is the third-law partner of the Earth's gravitational pull on you? | Your gravitational pull on the Earth.
 M1#physics-u04-10-q1: A 1000 kg car accelerates at 2 m s^{-2}. The net force is: | 2000 N | 500 N | 1000 N | 4000 N | F = ma.
-M2#physics-u04-10-q2: A horse pulls a cart forward. Why can they accelerate if the cart pulls the horse back equally? | The forces act on different bodies; the ground pushes the horse forward more than the cart pulls back | They can't | The horse's force is larger | Friction is zero | Consider each body's net force separately.
+M2#physics-u04-10-q2: A horse pulls a cart forward. Why can they accelerate if the cart pulls the horse back equally? | The forces act on different bodies; the ground pushes the horse forward more than the cart pulls back | They can't accelerate at all, because the two forces are equal and opposite and always cancel out | The horse's pull on the cart is larger than the cart's pull on the horse, so the pair moves forward | Friction is zero on the cart's wheels, so the cart's backward pull has no effect on the horse | Consider each body's net force separately.
 Q: State Newton's first law. | An object stays at rest or moves at constant velocity unless a net external force acts.
 Q: What does Newton's first law define? | Inertial frames.
 Q: What is Newton's second law for constant mass? | F_{net} = ma.
@@ -484,7 +484,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is a fictitious force? | An apparent force needed to apply Newton's laws in a non-inertial frame; it has no physical source or reaction partner.
 Q: What do scales read in a freely falling lift? | Zero (apparent weightlessness).
 M1#physics-u04-11-q1: In a lift accelerating downward at g/2, your apparent weight is: | mg/2 | mg | 3mg/2 | 0 | R = m(g − a).
-M2#physics-u04-11-q2: Which shows the Earth is a rotating (non-inertial) frame? | Foucault's pendulum precessing | Tides | Ocean waves | The Moon's phases | The swing plane rotates relative to the ground.
+M2#physics-u04-11-q2: Which shows the Earth is a rotating (non-inertial) frame? | Foucault's pendulum precessing | The twice-daily ocean tides | Waves breaking on the shore | The changing phases of the Moon | The swing plane rotates relative to the ground.
 Q: What is the fictitious force in a frame accelerating at A? | F_{fict} = −mA.
 Q: What is the centrifugal force in a frame rotating at ω? | mω^{2}r outward.
 Q: Do fictitious forces have third-law partners? | No. They are not interactions.
@@ -574,7 +574,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: What is the normal force on a block on a slope of angle θ? | mg cos θ (if no other forces have perpendicular components).
 Q: When does a car lose contact going over a hump of radius r? | When v^{2}/r ≥ g, so N would have to be negative.
 M1#physics-u04-13-q1: A 5 kg mass hangs from a rope in a lift accelerating up at 2 m s^{-2} (g = 10). Tension? | 60 N | 50 N | 40 N | 10 N | T = m(g + a).
-M2#physics-u04-13-q2: In the Atwood machine, if m_{1} = m_{2}, then: | a = 0 and T = mg | a = g | T = 0 | T = 2mg | Balanced.
+M2#physics-u04-13-q2: In the Atwood machine, if m_{1} = m_{2}, then: | a = 0 and T = mg | a = g and T = 0 | a = g/2 and T = mg/2 | a = 0 and T = 2mg | Balanced.
 Q: What is the normal force? | The perpendicular push a surface exerts to stop objects passing through it.
 Q: What is tension? | The pull transmitted along a rope or string.
 Q: Why are normal force and tension called constraint forces? | They take whatever value the motion requires.
@@ -624,7 +624,7 @@ Q: Why does ABS braking stop cars faster? | Wheels keep rolling, using static fr
 Q: How does high-speed drag depend on speed? | It's proportional to v^{2}.
 M1#physics-u04-14-q1: A 10 kg block is pushed with 20 N; μ_{s} = 0.5 (g = 10). The friction force is: | 20 N | 50 N | 0 | 30 N | Static friction matches the push until it exceeds 50 N.
 M2#physics-u04-14-q2: Doubling a car's speed multiplies the power needed to overcome drag by: | 8 | 2 | 4 | 16 | P = Fv ∝ v^{3}.
-M2#physics-u04-14-q3: With air resistance, why is the best launch angle below 45°? | Drag shortens long, high flights most, so a flatter path loses less range | Drag adds a forward force on the ball at high angles | Gravity is weaker at higher angles of launch | Drag only acts on the way down, so lower is safer | The longer and faster the flight, the more energy drag removes, favouring flatter trajectories.
+M2#physics-u04-14-q3: With air resistance, why is the best launch angle below 45°? | Drag shortens long, high flights most, so a flatter path loses less range | Drag adds a forward force on the ball at high angles, extending the flight | Gravity is weaker at higher angles of launch, so the ball flies further | Drag only acts on the way down, so a lower path is affected less by it | The longer and faster the flight, the more energy drag removes, favouring flatter trajectories.
 Q: What does friction oppose? | Relative sliding between surfaces.
 Q: How large can static friction be? | As large as needed, up to a maximum μ_{s}N.
 Q: How is kinetic friction calculated? | f_{k} = μ_{k}N, usually with μ_{k} less than μ_{s}.
@@ -667,7 +667,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: What component of weight acts down a slope? | mg sin θ.
 Q: How can you measure μ_{s} with a tilting ramp? | Increase the angle until the block just slips; μ_{s} = tan θ.
 M1#physics-u04-15-q1: A block is at rest on a 20° slope. What is the friction force for m = 5 kg (g = 10)? | 17 N | 47 N | 50 N | 0 | mg sin 20° = 50 × 0.342.
-M2#physics-u04-15-q2: On a frictionless slope, a heavier block's acceleration is: | The same as a lighter block's | Larger | Smaller | Zero | a = g sin θ, independent of mass.
+M2#physics-u04-15-q2: On a frictionless slope, a heavier block's acceleration is: | The same as a lighter block's | Larger than a lighter block's | Smaller than a lighter block's | Zero, since the forces balance | a = g sin θ, independent of mass.
 Q: What is the acceleration down a frictionless slope? | a = g sin θ.
 Q: What is the acceleration of a block sliding down a slope with friction? | a = g(sin θ − μ_{k} cos θ).
 Q: What is the acceleration of a block sliding up a rough slope? | a = −g(sin θ + μ_{k} cos θ) while it moves up.
@@ -799,7 +799,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: Why does a centripetal force do no work? | It is perpendicular to the velocity at every instant.
 Q: State the work–energy theorem. | The net work done on an object equals its change in kinetic energy.
 M1#physics-u04-18-q1: A 50 N force pulls a sledge 10 m at 60° to the ground. Work done: | 250 J | 500 J | 433 J | 0 | 50 × 10 × cos 60°.
-M2#physics-u04-18-q2: Friction does −200 J of work on a sliding box. This means: | 200 J of kinetic energy is transferred away (mostly to heating) | The box gains 200 J | No energy is transferred | Momentum is lost but not energy | Negative work removes energy from the box.
+M2#physics-u04-18-q2: Friction does −200 J of work on a sliding box. This means: | 200 J of kinetic energy is transferred away (mostly to heating) | The box gains 200 J of kinetic energy from the friction force | No energy is transferred, since the work done is negative | Momentum is lost by the box, but its energy stays the same | Negative work removes energy from the box.
 Q: What is work? | Energy transferred by a force acting through a displacement.
 Q: How is work calculated for a constant force? | W = F·s = Fs cos θ.
 Q: How is work found for a varying force? | W = ∫F·dr, the area under the force-displacement graph.
@@ -886,7 +886,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: How can you tell if a force is conservative? | The work round any closed path is zero (equivalently its curl is zero).
 Q: Why can't friction have a potential energy? | The work it does depends on the path taken, not just the end points.
 M1#physics-u04-20-q1: Which force is non-conservative? | Air resistance | Gravity | Spring force | Electrostatic force | Drag depends on path and speed.
-M2#physics-u04-20-q2: A ball thrown up returns to your hand slower than it left. This shows: | A non-conservative force (drag) acted | Gravity is non-conservative | Energy isn't conserved | Momentum was conserved | Drag removed mechanical energy.
+M2#physics-u04-20-q2: A ball thrown up returns to your hand slower than it left. This shows: | A non-conservative force (drag) acted | Gravity is a non-conservative force | Energy isn't conserved in free fall | Momentum was conserved in the flight | Drag removed mechanical energy.
 Q: What is a conservative force? | One whose work depends only on the start and end points, so a potential energy can be defined.
 Q: Give three conservative forces. | Gravity, electrostatic forces and ideal springs.
 Q: Give three non-conservative forces. | Friction, drag and a motor's push.
@@ -1157,7 +1157,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: How does the centre of mass of a system move? | As if all the mass were there and all external forces acted there.
 Q: When is an object resting on a base stable? | When the vertical line through its centre of mass passes within its base.
 M1#physics-u04-26-q1: A uniform 4 m plank has a 20 kg child at one end; the plank is 10 kg. CM from that end? | 0.67 m | 2 m | 1 m | 1.33 m | (20 × 0 + 10 × 2)/30.
-M2#physics-u04-26-q2: A firework explodes mid-air. The CM of the fragments: | Continues on the original trajectory | Stops | Moves straight down | Moves upward | Only external forces (gravity) affect CM motion.
+M2#physics-u04-26-q2: A firework explodes mid-air. The CM of the fragments: | Continues on the original trajectory | Stops at the point of the explosion | Moves straight down from that point | Moves straight upward from that point | Only external forces (gravity) affect CM motion.
 M2#physics-u04-26-q3: Two gliders collide on a frictionless track. What happens to the velocity of their centre of mass? | It stays the same throughout | It drops to zero at the moment of impact | It reverses direction after the collision | It doubles during the collision | With no external force, the centre of mass moves at constant velocity.
 Q: What is the centre of mass? | The mass-weighted average position of a system.
 Q: What is the formula for the centre of mass of particles? | R = Σm_{i}r_{i}/M.
@@ -1200,7 +1200,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is the reduced mass of two bodies? | μ = m_{1}m_{2}/(m_{1} + m_{2}).
 Q: Can internal forces change a system's total momentum? | No, only external forces can.
 M1#physics-u04-27-q1: A system's internal forces can change its: | Kinetic energy | Total momentum | Centre-of-mass velocity | Total mass | Explosions create KE without changing P.
-M2#physics-u04-27-q2: The Earth–Moon CM lies: | Inside the Earth, ~4700 km from its centre | At the Earth's centre | Halfway between them | At the Moon | Mass ratio ~81:1 over 384 000 km.
+M2#physics-u04-27-q2: The Earth–Moon CM lies: | Inside the Earth, ~4700 km from its centre | At the Earth's centre, exactly | Halfway between the Earth and the Moon | Just outside the Earth, ~7000 km from its centre | Mass ratio ~81:1 over 384 000 km.
 Q: What is the total momentum of a system in terms of its centre of mass? | P = MV_{cm}.
 Q: What changes a system's total momentum? | Only external forces: dP/dt = F_{ext}.
 Q: How can a system's kinetic energy be split? | KE of the centre of mass plus KE relative to the centre of mass.
@@ -1242,7 +1242,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: State the Tsiolkovsky rocket equation. | Δv = u ln(m_{0}/m_{f}).
 Q: What is rocket thrust? | Exhaust speed (relative to the rocket) times mass flow rate.
 M1#physics-u04-28-q1: Rocket exhaust speed 2500 m s^{-1}, mass flow 400 kg s^{-1}. Thrust? | 1.0 MN | 10 kN | 6.25 kN | 100 kN | 2500 × 400.
-M2#physics-u04-28-q2: Why do rockets use stages? | Dropping empty tanks improves the mass ratio of later stages | Each stage burns faster | To reduce drag only | Engines can't run long | Less dead mass to accelerate.
+M2#physics-u04-28-q2: Why do rockets use stages? | Dropping empty tanks improves the mass ratio of later stages | Each later stage burns its fuel much faster than the first | To reduce air drag only, by making the rocket shorter | Rocket engines can't run for more than a few minutes | Less dead mass to accelerate.
 Q: Why is F = ma not enough for a rocket? | Its mass changes, so momentum conservation must include the ejected mass.
 Q: What is the rocket's equation of motion? | M dv/dt = u dm/dt, where thrust is exhaust speed times mass flow rate.
 Q: How much must the mass ratio change to double a rocket's Δv? | It must be squared.
@@ -1285,7 +1285,7 @@ SRC: OpenStax, University Physics Volume 1, section 6.4 "Drag Force and Terminal
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the time constant for linear drag? | τ = m/b.
 Q: Does a body coasting under quadratic drag ever stop? | Not in finite time in the ideal model; its speed falls as 1/t.
-M1#physics-u04-29-q1: With linear drag, after one time constant a falling object reaches: | 63% of terminal velocity | 37% | 100% | 50% | 1 − 1/e.
+M1#physics-u04-29-q1: With linear drag, after one time constant a falling object reaches: | 63% of terminal velocity | 37% of terminal velocity | 100% of terminal velocity | 50% of terminal velocity | 1 − 1/e.
 M2#physics-u04-29-q2: Terminal velocity under quadratic drag scales with mass as: | √m | m | m^{2} | 1/m | v_{t} = √(mg/c).
 M2#physics-u04-29-q3: With quadratic drag, how does the descending half of a trajectory compare with the rising half? | It is steeper, because the ball has lost horizontal speed | It is a mirror image, as in drag-free motion | It is flatter, because drag pushes the ball forward | It is identical, since drag cancels out over a flight | Drag steadily removes horizontal speed, so the ball falls more steeply than it rose.
 Q: Why does motion with drag approach a steady state? | Drag grows with speed until it balances the driving force.
@@ -1374,7 +1374,7 @@ SRC: OpenStax, College Physics 2e, section 9.1 "The First Condition for Equilibr
 SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What are the two conditions for static equilibrium? | Zero net force and zero net torque.
 Q: Why take moments about an unknown force's point of action? | Its moment is zero there, eliminating it from the equation.
-M1#physics-u04-31-q1: A uniform 2 m seesaw pivoted at its centre has a 30 kg child 0.8 m from the pivot. Where must a 40 kg child sit? | 0.6 m on the other side | 0.8 m | 1.07 m | 0.4 m | 30 × 0.8 = 40 × d.
+M1#physics-u04-31-q1: A uniform 2 m seesaw pivoted at its centre has a 30 kg child 0.8 m from the pivot. Where must a 40 kg child sit? | 0.6 m on the other side | 0.8 m on the other side | 1.07 m on the other side | 0.6 m on the same side | 30 × 0.8 = 40 × d.
 M2#physics-u04-31-q2: A ladder leaning on a smooth wall slips at the floor. Which force prevents slipping? | Friction at the floor | Friction at the wall | The weight | The normal force at the wall | The smooth wall exerts only a horizontal normal force.
 Q: When is a body in static equilibrium? | When it neither translates nor rotates.
 Q: How many equations does 2D equilibrium give? | Three: two force components and torque.

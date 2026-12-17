@@ -30,7 +30,7 @@ SRC: OpenStax, University Physics Volume 2, section 5.1 "Electric Charge" | seco
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the charge on an electron? | −1.602 × 10^{-19} C.
 Q: How does charging by induction work? | A nearby charged object pushes charges within a conductor; earthing removes one kind, leaving the conductor charged.
-M1#physics-u15-01-q1: A rod rubbed with silk becomes positive because: | Electrons moved from the rod to the silk | Protons moved to the rod | Charge was created | Neutrons moved | Only electrons transfer.
+M1#physics-u15-01-q1: A rod rubbed with silk becomes positive because: | Electrons moved from the rod to the silk | Protons moved from the silk to the rod | Positive charge was created by friction | Neutrons moved from the rod to the silk | Only electrons transfer.
 M2#physics-u15-01-q2: Like charges: | Repel | Attract | Don't interact | Neutralise | Basic rule.
 
 ## Conservation and quantisation of charge
@@ -62,7 +62,7 @@ SRC: OpenStax, College Physics 2e, section 18.1 "Static Electricity and Charge: 
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What did Millikan's experiment show? | Charge comes in whole-number multiples of the elementary charge e.
 Q: Is charge conserved in pair production? | Yes: the electron and positron charges sum to zero.
-M1#physics-u15-02-q1: In β^{+} decay, a proton becomes a neutron plus: | A positron and neutrino | An electron | A photon only | Two neutrons | Charge +1 → 0 + 1.
+M1#physics-u15-02-q1: In β^{+} decay, a proton becomes a neutron plus: | A positron and neutrino | An electron and antineutrino | A photon only | A proton and an electron | Charge +1 → 0 + 1.
 M2#physics-u15-02-q2: Which charge is impossible for an isolated particle? | 2.4 × 10^{-19} C | 3.2 × 10^{-19} C | 1.6 × 10^{-19} C | 0 | Not a multiple of e.
 
 ## Conductors, insulators and dielectrics
@@ -99,7 +99,7 @@ SRC: OpenStax, University Physics Volume 2, section 8.5 "Molecular Model of a Di
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is relative permittivity? | The factor by which a material reduces the electric field (and increases capacitance) compared with vacuum.
 Q: What is dielectric strength? | The maximum field a material can withstand before breakdown.
-M1#physics-u15-03-q1: Water has high relative permittivity because: | Its polar molecules align with fields | It's a metal | It has free electrons | It's dense | Orientational polarisation.
+M1#physics-u15-03-q1: Water has high relative permittivity because: | Its polar molecules align with fields | It's a metal, so its electrons move freely | It has many free electrons in solution | It's dense, so its molecules are close | Orientational polarisation.
 M2#physics-u15-03-q2: Air breaks down (sparks) at about: | 3 MV m^{-1} | 3 kV m^{-1} | 300 V m^{-1} | 3 GV m^{-1} | Dielectric strength.
 
 ## Coulomb's law
@@ -137,7 +137,7 @@ Q: State Coulomb's law. | F = q_{1}q_{2}/(4πε_{0}r^{2}).
 Q: How much stronger is electric than gravitational force between two protons? | About 10^{36} times.
 M1#physics-u15-04-q1: Two charges' separation is halved. The force: | Quadruples | Doubles | Halves | Stays the same | Inverse square.
 M2#physics-u15-04-q2: Two 1 μC charges 1 m apart experience: | 9 mN | 9 N | 9 × 10^{9} N | 1 N | k × 10^{-12}.
-M2#physics-u15-04-q3: The distance between two point charges is halved. What happens to the force between them? | It increases four times | It doubles | It halves | It stays the same | Coulomb's law is an inverse square law.
+M2#physics-u15-04-q3: The distance between two point charges is halved. What happens to the force between them? | It increases four times | It doubles | It halves | It decreases four times | Coulomb's law is an inverse square law.
 
 ## Electric fields
 S: An electric field is the force per unit charge that a test charge would feel at a point. It lets us describe how charges affect the space around them, and fields carry energy and momentum in their own right.
@@ -178,7 +178,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: Define electric field strength. | Force per unit positive charge, E = F/q.
 Q: What is the field between charged parallel plates? | Uniform, E = V/d = σ/ε_{0}.
 M1#physics-u15-05-q1: The field of a point charge falls with distance as: | 1/r^{2} | 1/r | 1/r^{3} | Constant | Coulomb.
-M2#physics-u15-05-q2: A proton is released in a uniform field. It moves: | Along the field, accelerating | Against the field | In a circle | Not at all | Force qE along E.
+M2#physics-u15-05-q2: A proton is released in a uniform field. It moves: | Along the field, accelerating | Against the field, accelerating | In a circle at constant speed | Not at all, since it's at rest | Force qE along E.
 M2#physics-u15-05-q3: Which way does the electric field point near a positive charge? | Away from the charge | Towards the charge | Around the charge in circles | It has no direction | The field shows the force on a positive test charge, which is repelled.
 
 ## Electric field lines
@@ -219,8 +219,8 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: Why can't field lines cross? | The field has a unique direction at each point.
 Q: How do field lines meet a conductor's surface in equilibrium? | At right angles.
 M1#physics-u15-06-q1: Closely spaced field lines indicate: | A strong field | A weak field | Zero field | High potential | Line density ∝ |E|.
-M2#physics-u15-06-q2: Equipotentials and field lines are: | Perpendicular | Parallel | The same | Unrelated | E = −∇V.
-M2#physics-u15-06-q3: What does the spacing of electric field lines show? | The field strength: closer lines mean a stronger field | The direction of the charge's motion | The potential at each point | Nothing about the field | Field line density indicates field strength.
+M2#physics-u15-06-q2: Equipotentials and field lines are: | Perpendicular | Parallel to each other | Identical lines | At 45° to each other | E = −∇V.
+M2#physics-u15-06-q3: What does the spacing of electric field lines show? | The field strength: closer lines mean a stronger field | The direction of the charge's motion along each line | The potential at each point, with closer lines higher | Nothing about the field, as spacing is arbitrary | Field line density indicates field strength.
 
 ## Electric potential
 S: Electric potential is the potential energy per unit charge at a point, measured relative to a reference (often infinity or earth). It's a scalar, so potentials from many charges simply add, and the field is its downhill slope.
@@ -370,8 +370,8 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What is the electric dipole moment? | p = qd, pointing from the negative to the positive charge.
 Q: Why do dipole fields fall faster than point-charge fields? | The opposite charges' fields largely cancel at large distances (E ∝ 1/r^{3}).
 M1#physics-u15-10-q1: The energy of a dipole is lowest when p is: | Parallel to E | Antiparallel | Perpendicular | Zero | U = −pE cos θ.
-M2#physics-u15-10-q2: In a uniform field a dipole experiences: | Torque but no net force | Net force only | Neither | Both equally | Equal opposite forces.
-M2#physics-u15-10-q3: What is an electric dipole? | Equal and opposite charges a small distance apart | Two equal positive charges | A single charge in a uniform field | A charge moving in a circle | A dipole is a pair of equal and opposite charges separated by a small distance.
+M2#physics-u15-10-q2: In a uniform field a dipole experiences: | Torque but no net force | Net force but no torque | Neither torque nor force | Both torque and net force | Equal opposite forces.
+M2#physics-u15-10-q3: What is an electric dipole? | Equal and opposite charges a small distance apart | Two equal positive charges a small distance apart | A single point charge sitting in a uniform field | A single charge moving around a small circle | A dipole is a pair of equal and opposite charges separated by a small distance.
 
 ## Electric flux
 S: Electric flux measures how much electric field passes through a surface: field strength times area, counting only the component perpendicular to the surface. Gauss's law relates the flux through a closed surface to the charge inside.
@@ -510,7 +510,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: Why is the field zero inside a conductor in equilibrium? | Otherwise free charges would move, contradicting equilibrium.
 Q: Why does charge concentrate at sharp points? | Equal potential requires higher surface charge density where curvature is greater.
 M1#physics-u15-14-q1: Excess charge on an isolated conductor resides: | On its outer surface | Uniformly through it | At its centre | Only at points | Gauss's law inside.
-M2#physics-u15-14-q2: Corona discharge occurs at: | Sharp points of high-voltage conductors | Flat surfaces | Inside conductors | Insulators | Intense local fields.
+M2#physics-u15-14-q2: Corona discharge occurs at: | Sharp points of high-voltage conductors | Flat, smooth surfaces of conductors | Deep inside solid conductors | The surfaces of good insulators | Intense local fields.
 
 ## Capacitance
 S: Capacitance is the ability of a conductor arrangement to store charge per volt. Capacitors store energy in electric fields and are essential in electronics for timing, filtering, smoothing and quick bursts of power.
@@ -547,7 +547,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: Define capacitance. | Charge stored per unit potential difference, C = Q/V.
 Q: How do touchscreens detect a finger? | The finger changes the capacitance of electrodes under the screen.
 M1#physics-u15-15-q1: A 100 μF capacitor at 9 V holds: | 900 μC | 11 μC | 9 μC | 0.9 μC | Q = CV.
-M2#physics-u15-15-q2: Capacitance depends on: | Geometry and dielectric | Charge stored | Voltage applied | Current | Q ∝ V.
+M2#physics-u15-15-q2: Capacitance depends on: | Geometry and dielectric | The charge stored on it | The voltage applied to it | The current flowing into it | Q ∝ V.
 M2#physics-u15-15-q3: A 470 μF capacitor is charged to 10 V. How much charge does it store? | 4.7 mC | 47 C | 4.7 C | 0.047 mC | Q = CV = 470 × 10⁻⁶ × 10 = 4.7 × 10⁻³ C.
 
 ## Parallel-plate and spherical capacitors
@@ -584,7 +584,7 @@ Q: What is the capacitance of a parallel-plate capacitor? | C = ε_{0}ε_{r}A/d.
 Q: Why does reducing the plate gap have a limit? | The breakdown voltage falls in proportion to the gap.
 M1#physics-u15-16-q1: Doubling plate area and halving the separation multiplies C by: | 4 | 2 | 1 | 1/4 | A/d.
 M2#physics-u15-16-q2: Coaxial cable capacitance per metre depends on: | ln(b/a) and ε_{r} | Length only | Current | Frequency only | C/L = 2πε/ln(b/a).
-M2#physics-u15-16-q3: Why is the field between parallel plates uniform? | The field lines are parallel and evenly spaced away from the edges | The plates carry no charge | The voltage is zero between the plates | The plates are infinitely far apart | Away from the edges, the field is perpendicular to the plates and of constant strength.
+M2#physics-u15-16-q3: Why is the field between parallel plates uniform? | The field lines are parallel and evenly spaced away from the edges | The plates carry no charge, so the field is the same everywhere | The voltage between the plates is zero, so the field is uniform | The plates are infinitely far apart, so the edges have no effect | Away from the edges, the field is perpendicular to the plates and of constant strength.
 
 ## Capacitors in series and parallel
 S: Capacitors combine opposite to resistors: in parallel their capacitances add; in series their reciprocals add. Parallel capacitors share voltage; series capacitors share charge.
@@ -648,7 +648,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What is the energy stored in a capacitor? | U = ½CV^{2}.
 Q: What is the energy density of an electric field? | u = ½ε_{0}E^{2} (in vacuum).
 M1#physics-u15-18-q1: Doubling the voltage on a capacitor multiplies its energy by: | 4 | 2 | 8 | √2 | ∝ V^{2}.
-M2#physics-u15-18-q2: Charging a capacitor from a battery through a resistor wastes: | Half the energy supplied | None | All of it | A quarter | Independent of R.
+M2#physics-u15-18-q2: Charging a capacitor from a battery through a resistor wastes: | Half the energy supplied | None of the energy | All of the energy | A quarter of the energy | Independent of R.
 
 ## Dielectric polarisation
 S: In an electric field, a dielectric's bound charges shift, creating tiny dipoles throughout the material. Their combined effect reduces the field inside and increases the charge a capacitor can store at a given voltage.
@@ -721,7 +721,7 @@ SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1
 Q: Which component of E is continuous across any boundary? | The tangential component.
 Q: Why are air bubbles in insulation dangerous? | The field in the air is higher (lower ε), and air's breakdown strength is low.
 M1#physics-u15-20-q1: At a perfect conductor's surface, the tangential electric field is: | Zero | σ/ε_{0} | Maximum | Equal to the normal field | Charges move to cancel it.
-M2#physics-u15-20-q2: Normal D changes across a boundary by: | The free surface charge density | The bound charge | Nothing ever | The potential | Gauss's law.
+M2#physics-u15-20-q2: Normal D changes across a boundary by: | The free surface charge density | The bound surface charge density | Nothing, under any circumstances | The potential difference across it | Gauss's law.
 
 ## Electrostatic shielding
 S: A closed conducting shell blocks external static electric fields from its interior: a Faraday cage. Charges on the shell rearrange to cancel the outside field inside, protecting sensitive electronics and people.
@@ -757,7 +757,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What is a Faraday cage? | A conducting enclosure that blocks external electric fields from its interior.
 Q: Why does a microwave oven door's mesh block microwaves but not light? | Its holes are much smaller than microwave wavelengths but much larger than light wavelengths.
 M1#physics-u15-21-q1: A car protects you from lightning because: | Its metal body acts as a Faraday cage | The tyres insulate it | It's grounded through the engine | Glass blocks current | Current flows over the shell.
-M2#physics-u15-21-q2: Static magnetic fields are best shielded by: | High-permeability materials | Thin copper | Plastic | Glass | Mu-metal diverts flux.
+M2#physics-u15-21-q2: Static magnetic fields are best shielded by: | High-permeability materials | Thin sheets of pure copper | Thick polymer panels | Sheets of toughened glass | Mu-metal diverts flux.
 
 ## Method of images
 S: The method of images solves electrostatics problems near conductors by replacing the conductor with imaginary charges that reproduce the same boundary conditions. By uniqueness, the resulting field is the right one in the real region.
@@ -862,6 +862,6 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: State Earnshaw's theorem. | A charge can't be held in stable equilibrium by electrostatic forces alone.
 Q: What is the mean-value property of harmonic functions? | The value at a point equals the average over any surrounding sphere.
-M1#physics-u15-24-q1: Solutions of Laplace's equation have maxima: | Only on boundaries | At the centre | Anywhere | At charges | No interior extrema.
-M2#physics-u15-24-q2: Ion traps get around Earnshaw's theorem by using: | Oscillating or magnetic fields | Larger static charges | Gravity | Dielectrics | Paul and Penning traps.
+M1#physics-u15-24-q1: Solutions of Laplace's equation have maxima: | Only on boundaries | Only at the centre | Anywhere inside | Only at the charges | No interior extrema.
+M2#physics-u15-24-q2: Ion traps get around Earnshaw's theorem by using: | Oscillating or magnetic fields | Larger static charges only | Gravity to hold the ions | Dielectric materials only | Paul and Penning traps.
 `;

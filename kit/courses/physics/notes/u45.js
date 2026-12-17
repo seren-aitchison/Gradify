@@ -36,7 +36,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What does the Hall–Petch relation describe? | Yield strength increasing as grain size decreases, σ_{y} ∝ d^{−1/2}.
 Q: Why are diamond and graphite so different? | Different bonding (sp^{3} 3D network vs sp^{2} layers) gives different structures and properties.
 M1#physics-u45-01-q1: Quenching steel produces: | Hard, brittle martensite | Soft ferrite | Liquid steel | Amorphous glass only | Trapped carbon distorts the lattice.
-M2#physics-u45-01-q2: The materials tetrahedron links processing, structure, properties and: | Performance | Price | Colour | Density | Four corners.
+M2#physics-u45-01-q2: The materials tetrahedron links processing, structure, properties and: | Performance | Market price | Colour | Density | Four corners.
 
 ## Atomic bonding and crystal structure
 S: Atoms bond through ionic, covalent, metallic and van der Waals interactions, and their arrangement into crystal lattices determines density, slip systems, cleavage and much more. Crystallography gives the language to describe these arrangements.
@@ -123,8 +123,8 @@ SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plastic
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is a Burgers vector? | The vector describing the magnitude and direction of lattice distortion caused by a dislocation.
 Q: How does precipitation hardening work? | Fine precipitates obstruct dislocation motion.
-M1#physics-u45-03-q1: Schmid factor is maximal (0.5) when: | φ = λ = 45° | φ = 0° | λ = 90° | φ = 90° | cos 45° cos 45°.
-M2#physics-u45-03-q2: Work hardening occurs because: | Dislocations multiply and tangle | Grains grow | Vacancies vanish | Temperature rises | Higher density impedes motion.
+M1#physics-u45-03-q1: Schmid factor is maximal (0.5) when: | φ = λ = 45° | φ = λ = 0° | φ = 0°, λ = 90° | φ = λ = 90° | cos 45° cos 45°.
+M2#physics-u45-03-q2: Work hardening occurs because: | Dislocations multiply and tangle | Grains grow larger with strain | Vacancies vanish from the lattice | The temperature of the metal rises | Higher density impedes motion.
 
 ## Diffusion in solids
 S: Atoms in solids move by hopping between sites, driven by random thermal motion and concentration gradients. Diffusion controls heat treatment, doping of semiconductors, corrosion, sintering, creep and the lifetime of batteries and turbine blades.
@@ -334,7 +334,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What does the Wiedemann–Franz law state? | The ratio of thermal to electrical conductivity in metals is proportional to temperature.
 Q: Why does diamond conduct heat so well? | Stiff bonds and light atoms give fast phonons with little scattering.
 M1#physics-u45-08-q1: At low temperature, insulator heat capacity scales as: | T^{3} | T | constant | T^{−1} | Debye law.
-M2#physics-u45-08-q2: Invar is used for its: | Very low thermal expansion | High conductivity | Magnetism only | Softness | ~1 × 10^{-6} K^{-1}.
+M2#physics-u45-08-q2: Invar is used for its: | Very low thermal expansion | High electrical conductivity | Strong permanent magnetism | Softness and easy machining | ~1 × 10^{-6} K^{-1}.
 
 ## Electrical properties
 S: Electrical properties range over more than 25 orders of magnitude, from superconductors to insulators. Band structure, carrier density and scattering explain why copper conducts, silicon semiconducts and quartz insulates.
@@ -373,7 +373,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What is Matthiessen's rule? | Total resistivity is the sum of contributions from independent scattering mechanisms.
 Q: Why does a semiconductor's resistivity fall with temperature? | More carriers are thermally excited across the band gap.
 M1#physics-u45-09-q1: Metal resistivity at low T is dominated by: | Impurities and defects | Phonons | Band gap | Superconductivity always | Residual resistivity.
-M2#physics-u45-09-q2: σ = neμ links conductivity to: | Carrier density and mobility | Temperature only | Mass only | Thermal expansion | Drude picture.
+M2#physics-u45-09-q2: σ = neμ links conductivity to: | Carrier density and mobility | Temperature and nothing else | Atomic mass and nothing else | Thermal expansion coefficient | Drude picture.
 
 ## Magnetic properties
 S: Materials respond to magnetic fields in different ways: weakly opposing (diamagnetism), weakly aligning (paramagnetism), or strongly ordering (ferro-, ferri- and antiferromagnetism). These behaviours come from electron spins and orbits and their quantum interactions.
@@ -497,7 +497,7 @@ SRC: OpenStax, University Physics Volume 2, section 8.5 "Molecular Model of a Di
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is a ferroelectric? | A material with spontaneous electric polarisation that can be switched by an applied field.
 Q: Why are high-k dielectrics used in transistors? | They give high capacitance with a thicker layer, reducing leakage current.
-M1#physics-u45-12-q1: Piezoelectric materials convert: | Mechanical stress to electric polarisation | Heat to light | Magnetism to heat | Light to sound only | And vice versa.
+M1#physics-u45-12-q1: Piezoelectric materials convert: | Mechanical stress to electric polarisation | Heat into visible light by incandescence | Magnetic field changes directly into heat | Light into sound waves, and nothing else | And vice versa.
 M2#physics-u45-12-q2: Dielectric loss is measured by: | tan δ | ε′ only | Breakdown voltage | Capacitance alone | ε″/ε′.
 
 ## Semiconductors
@@ -583,7 +583,7 @@ SRC: OpenStax, College Physics 2e, section 34.6 "High-temperature Superconductor
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the Meissner effect? | Expulsion of magnetic flux from a superconductor below T_{c}.
 Q: Why is the flux quantum h/2e? | The charge carriers are Cooper pairs with charge 2e.
-M1#physics-u45-14-q1: Type II superconductors allow: | Partial flux penetration as vortices | No flux ever | Only zero field | Ferromagnetism | Between H_{c1} and H_{c2}.
+M1#physics-u45-14-q1: Type II superconductors allow: | Partial flux penetration as vortices | No flux penetration in any field | Superconductivity in zero field only | Ferromagnetic order below T_{c} | Between H_{c1} and H_{c2}.
 M2#physics-u45-14-q2: YBCO's T_{c} is about: | 92 K | 9 K | 300 K | 4 K | Above liquid nitrogen.
 
 ## Magnetic materials
@@ -623,7 +623,7 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 Q: What does (BH)_{max} measure? | The maximum magnetic energy a permanent magnet can supply per unit volume.
 Q: Why are transformer cores laminated? | Thin insulated layers reduce eddy-current losses.
 M1#physics-u45-15-q1: The strongest commercial permanent magnets are: | NdFeB | Alnico | Ferrite | Iron | Neodymium magnets.
-M2#physics-u45-15-q2: MRAM uses: | Magnetic tunnel junctions | Capacitors | Floating gates | Phase-change glass | Spin-dependent tunnelling.
+M2#physics-u45-15-q2: MRAM uses: | Magnetic tunnel junctions | Charged capacitors | Floating transistor gates | Phase-change glass | Spin-dependent tunnelling.
 
 ## Metamaterials
 S: Metamaterials are engineered structures whose properties come from their designed architecture rather than chemistry. With unit cells smaller than the wavelength they control, they can bend light backwards, cloak objects, focus beyond the diffraction limit and manipulate sound and vibration.
@@ -743,7 +743,7 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 Q: What makes ALD special? | Self-limiting surface reactions give atomic-level thickness control and conformal coating.
 Q: What is Stranski–Krastanov growth? | Layer-by-layer growth followed by island formation, used to make quantum dots.
 M1#physics-u45-18-q1: MBE requires: | Ultra-high vacuum | Atmospheric pressure | Liquid solvents | No substrate | Atomic beams.
-M2#physics-u45-18-q2: Thermal barrier coatings are made of: | Yttria-stabilised zirconia | Copper | Graphite | Silver | Low conductivity ceramic.
+M2#physics-u45-18-q2: Thermal barrier coatings are made of: | Yttria-stabilised zirconia | Pure, high-conductivity copper | Pyrolytic graphite sheet | Electroplated silver film | Low conductivity ceramic.
 
 ## Amorphous materials
 S: Amorphous materials lack long-range crystalline order while keeping short-range order between neighbouring atoms. Glasses, many polymers, amorphous silicon and metallic glasses have properties shaped by this disorder, including transparency, isotropy and unique mechanical behaviour.
@@ -782,7 +782,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What is the glass transition temperature? | The temperature where a supercooled liquid's viscosity becomes so high it behaves as a solid (~10^{12} Pa s).
 Q: Why are metallic glasses strong? | No grain boundaries or dislocations to allow easy plastic flow.
 M1#physics-u45-19-q1: Amorphous materials' diffraction patterns show: | Broad halos | Sharp Bragg peaks | Nothing | Single spots | No long-range order.
-M2#physics-u45-19-q2: Phase-change memory uses: | Switching between amorphous and crystalline states | Magnetism | Ferroelectricity | Superconductivity | Chalcogenide glasses.
+M2#physics-u45-19-q2: Phase-change memory uses: | Switching between amorphous and crystalline states | Magnetic domain switching in thin films | Ferroelectric polarisation switching | Superconducting transitions in the cells | Chalcogenide glasses.
 
 ## Biomaterials
 S: Biomaterials are materials designed to interact with the body: implants, prosthetics, scaffolds and drug-delivery systems. They must perform mechanically while being biocompatible, avoiding harmful immune responses, toxicity or failure inside a living environment.
@@ -821,7 +821,7 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is osseointegration? | Direct structural and functional connection between living bone and an implant surface.
 Q: Why is hydroxyapatite used as a coating? | It is chemically similar to bone mineral and promotes bone bonding.
-M1#physics-u45-20-q1: Nitinol stents use: | Superelasticity and shape memory | Magnetism | Biodegradation | Piezoelectricity | Ni–Ti alloy.
+M1#physics-u45-20-q1: Nitinol stents use: | Superelasticity and shape memory | Strong permanent magnetism | Biodegradation in the body | Piezoelectric actuation | Ni–Ti alloy.
 M2#physics-u45-20-q2: UHMWPE is used for: | Joint liners | Electrical wiring | Bone cement | Stents | Low friction, wear resistant.
 
 ## Smart materials
@@ -863,8 +863,8 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is a magnetorheological fluid? | A suspension whose viscosity increases sharply in a magnetic field.
 Q: What do electrochromic windows do? | Change tint when a voltage is applied, controlling light and heat.
-M1#physics-u45-21-q1: Piezoelectric actuators are known for: | Fast response, small strain | Huge strain, slow | No response | Only heating | ~0.1% strain.
-M2#physics-u45-21-q2: Self-healing polymers can use: | Microcapsules or reversible bonds | Magnets only | Lasers | Radioactivity | Repair mechanisms.
+M1#physics-u45-21-q1: Piezoelectric actuators are known for: | Fast response, small strain | Huge strain, slow response | No response to voltage | Only heating, no motion | ~0.1% strain.
+M2#physics-u45-21-q2: Self-healing polymers can use: | Microcapsules or reversible bonds | Embedded magnets only | Lasers built into the polymer | Radioactive additives | Repair mechanisms.
 
 ## Shape-memory alloys
 S: Shape-memory alloys like nickel–titanium remember a shape: deform them when cold and they spring back on heating, or stretch them several percent at body temperature and they recover instantly. These effects come from a reversible martensitic phase transformation.
@@ -902,8 +902,8 @@ SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plastic
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is superelasticity? | Large, recoverable strain due to stress-induced martensite that reverts on unloading above A_{f}.
 Q: How does the shape-memory effect work? | Deformed martensite reverts to austenite on heating, recovering the original shape.
-M1#physics-u45-22-q1: The NiTi high-temperature phase is: | Austenite (B2 cubic) | Martensite | Ferrite | Amorphous | Parent phase.
-M2#physics-u45-22-q2: SMA actuators are limited by: | Slow thermal response and low efficiency | Being too fast | High efficiency | No strain | Heating and cooling time.
+M1#physics-u45-22-q1: The NiTi high-temperature phase is: | Austenite (B2 cubic) | Martensite (B19′) | Ferrite (bcc) | An amorphous phase | Parent phase.
+M2#physics-u45-22-q2: SMA actuators are limited by: | Slow thermal response and low efficiency | Responding far too fast to control | Very high efficiency causing overheating | Producing no recoverable strain at all | Heating and cooling time.
 
 ## Materials under extreme conditions
 S: Extreme pressures, temperatures, radiation and strain rates transform materials, creating new phases and revealing fundamental physics. Studying them helps understand planetary interiors, design fusion reactors and spacecraft, and discover materials like superconducting hydrides.
@@ -987,5 +987,5 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 Q: What does atom probe tomography do? | Field-evaporates atoms from a sharp tip to reconstruct 3D compositional maps atom by atom.
 Q: Why use X-ray computed tomography in materials science? | To see internal pores, cracks and structure in 3D non-destructively.
 M1#physics-u45-24-q1: Fatigue striations are observed with: | SEM fractography | XRD | DSC | Hall measurements | Fracture surface imaging.
-M2#physics-u45-24-q2: ICP-MS measures: | Trace elements in bulk samples | Crystal structure | Surface topography | Magnetic moments | Very low detection limits.
+M2#physics-u45-24-q2: ICP-MS measures: | Trace elements in bulk samples | Crystal structure of grains | Surface topography | Magnetic moments | Very low detection limits.
 `;

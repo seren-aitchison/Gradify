@@ -37,8 +37,8 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What did Planck assume to explain blackbody radiation? | That energy is exchanged in discrete quanta E = hf.
 Q: What sets the scale at which quantum effects become important? | Planck's constant: when actions are comparable to h.
 M1#physics-u20-01-q1: Who proposed that matter has wave properties? | de Broglie | Bohr | Planck | Einstein | 1924.
-M2#physics-u20-01-q2: Quantum mechanics was formulated as matrix mechanics and wave mechanics by: | Heisenberg and Schrödinger | Newton and Leibniz | Bohr and Rutherford | Maxwell and Faraday | 1925–26.
-M2#physics-u20-01-q3: Which observation could classical wave theory not explain? | Low-intensity UV frees electrons while bright red light frees none | Brighter light makes more electrons flow | Light travels at a fixed speed | Light can be refracted | Wave theory predicted that enough intensity at any frequency would free electrons.
+M2#physics-u20-01-q2: Quantum mechanics was formulated as matrix mechanics and wave mechanics by: | Heisenberg and Schrödinger | Newton and Leibniz | Bohr and Rutherford | Planck and Einstein, in 1905 | 1925–26.
+M2#physics-u20-01-q3: Which observation could classical wave theory not explain? | Low-intensity UV frees electrons while bright red light frees none | Brighter light of the same colour makes more electrons flow | Light travels at a fixed speed in a vacuum, whatever its source | Light bends as it is refracted at the boundary between media | Wave theory predicted that enough intensity at any frequency would free electrons.
 
 ## Blackbody radiation
 S: Classical physics predicted a hot cavity would radiate infinite energy at short wavelengths. Planck's assumption that oscillators exchange energy only in units of hf gave a formula matching experiment perfectly, launching quantum physics.
@@ -73,8 +73,8 @@ SRC: OpenStax, College Physics 2e, section 29.1 "Quantization of Energy" | secon
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What was the ultraviolet catastrophe? | The classical prediction of infinite emitted energy at high frequencies.
 Q: Why does Planck's law avoid the catastrophe? | High-frequency modes need large quanta hf ≫ k_{B}T, which are exponentially unlikely to be excited.
-M1#physics-u20-02-q1: At low frequencies, Planck's law reduces to: | The Rayleigh–Jeans law | Wien's law | Zero | Stefan's law | Classical limit.
-M2#physics-u20-02-q2: Planck's law corresponds to photons obeying: | Bose–Einstein statistics | Fermi–Dirac | Maxwell–Boltzmann | No statistics | Photons are bosons.
+M1#physics-u20-02-q1: At low frequencies, Planck's law reduces to: | The Rayleigh–Jeans law | Wien's approximation | The Stefan–Boltzmann law | Wien's displacement law | Classical limit.
+M2#physics-u20-02-q2: Planck's law corresponds to photons obeying: | Bose–Einstein statistics | Fermi–Dirac statistics | Maxwell–Boltzmann statistics | No statistics at all | Photons are bosons.
 
 ## Photoelectric effect
 S: When light shines on a metal, electrons are emitted only if the light's frequency exceeds a threshold, however intense it is. Einstein explained this with photons: each delivers energy hf to one electron.
@@ -115,7 +115,7 @@ Q: State Einstein's photoelectric equation. | hf = φ + KE_{max}.
 Q: What does the intensity of light affect in the photoelectric effect? | The number of emitted electrons, not their maximum energy.
 M1#physics-u20-03-q1: Increasing frequency above threshold increases: | Maximum KE of electrons | Number of electrons only | Work function | Nothing | KE = hf − φ.
 M2#physics-u20-03-q2: A V_{s}–f graph has gradient: | h/e | e/h | h | φ | eV_{s} = hf − φ.
-M2#physics-u20-03-q3: What does the stopping voltage measure? | The maximum kinetic energy of the photoelectrons | The number of electrons emitted | The intensity of the light | The work function directly | eV_s equals the maximum kinetic energy of the emitted electrons.
+M2#physics-u20-03-q3: What does the stopping voltage measure? | The maximum kinetic energy of the photoelectrons | The number of electrons emitted each second | The intensity of the light falling on the metal | The work function of the metal directly | eV_s equals the maximum kinetic energy of the emitted electrons.
 
 ## Compton scattering
 S: When X-rays scatter off electrons, their wavelength increases by an amount depending on the scattering angle. Compton (1923) explained it as a collision between a photon carrying momentum h/λ and an electron: strong evidence that light quanta are particles.
@@ -150,7 +150,7 @@ SRC: OpenStax, College Physics 2e, section 29.4 "Photon Momentum" | secondary | 
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does Compton scattering demonstrate? | Photons carry momentum and scatter like particles.
 Q: What is the Compton wavelength of the electron? | h/(m_{e}c) ≈ 2.43 pm.
-M1#physics-u20-04-q1: The maximum Compton shift occurs at scattering angle: | 180° | 90° | 0° | 45° | 1 − cos θ = 2.
+M1#physics-u20-04-q1: The maximum Compton shift occurs at scattering angle: | 180° | 90° | 0° | 135° | 1 − cos θ = 2.
 M2#physics-u20-04-q2: Compton shifts are hard to see with visible light because: | Δλ (pm) is tiny compared with λ (hundreds of nm) | Visible photons have no momentum | Electrons don't scatter visible light | It doesn't occur | Relative shift negligible.
 
 ## Wave-particle duality
@@ -188,7 +188,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: Give evidence that electrons behave as waves. | Electron diffraction from crystals and interference in double slits.
 Q: What is complementarity? | Bohr's idea that wave and particle aspects are both needed but can't be observed simultaneously in one experiment.
 M1#physics-u20-05-q1: The photoelectric effect is evidence of light's: | Particle nature | Wave nature | Polarisation | Speed | Photons.
-M2#physics-u20-05-q2: The largest objects shown to interfere include: | Molecules of ~2000 atoms | Bacteria | Dust grains | Footballs | Matter-wave interferometry.
+M2#physics-u20-05-q2: The largest objects shown to interfere include: | Molecules of ~2000 atoms | Whole living bacteria | Grains of dust | Small viruses | Matter-wave interferometry.
 M2#physics-u20-05-q3: What does the photoelectric effect show about light? | It arrives in quanta (photons) with energy hf | It is purely a wave | Its energy depends only on intensity | It cannot interact with metals | Each photon's energy depends on frequency, which explains the threshold.
 
 ## de Broglie wavelength
@@ -224,7 +224,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: State de Broglie's relation. | λ = h/p.
 Q: Why can electron microscopes resolve atoms? | Fast electrons have wavelengths of picometres, far shorter than light.
 M1#physics-u20-06-q1: Doubling a particle's momentum makes its wavelength: | Half | Double | Unchanged | Four times | λ ∝ 1/p.
-M2#physics-u20-06-q2: Neutron diffraction is useful because thermal neutrons have wavelengths: | Comparable to atomic spacings | Much larger than atoms | Of metres | Zero | ~0.1–0.2 nm.
+M2#physics-u20-06-q2: Neutron diffraction is useful because thermal neutrons have wavelengths: | Comparable to atomic spacings | Much larger than atoms | Of the order of metres | Much smaller than nuclei | ~0.1–0.2 nm.
 
 ## Double-slit experiments
 S: Sending particles one at a time through two slits builds up an interference pattern dot by dot. Each particle's quantum amplitude passes through both slits; trying to learn which slit it took destroys the pattern. Feynman called it the central mystery of quantum mechanics.
@@ -260,8 +260,8 @@ SRC: OpenStax, College Physics 2e, section 29.8 "The Particle-Wave Duality Revie
 SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume III, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/III_toc.html
 Q: What happens to the interference pattern if which-path information is available? | It disappears.
 Q: How is probability computed for two indistinguishable paths? | Add the amplitudes first, then square: |ψ_{1} + ψ_{2}|^{2}.
-M1#physics-u20-07-q1: With single electrons sent one at a time, the screen shows: | An interference pattern building up dot by dot | Two bands only | A uniform blur | Nothing | Each electron interferes with itself.
-M2#physics-u20-07-q2: A quantum eraser shows that: | Removing which-path information can restore interference | Particles go backwards in time | Measurement is impossible | Light has mass | Coherence depends on available information.
+M1#physics-u20-07-q1: With single electrons sent one at a time, the screen shows: | An interference pattern building up dot by dot | Two bright bands, one behind each slit | A uniform blur with no structure | Nothing at all, since one electron is too weak | Each electron interferes with itself.
+M2#physics-u20-07-q2: A quantum eraser shows that: | Removing which-path information can restore interference | Particles can travel backwards in time to change their path | Measurement of a quantum system is impossible in principle | Light has a small rest mass that the eraser can detect | Coherence depends on available information.
 M2#physics-u20-07-q3: What does the double-slit experiment with light show? | Light behaves as a wave and interferes | Light travels only in straight lines | Light is made only of particles | Light has no wavelength | Interference fringes are evidence of wave behaviour.
 
 ## Heisenberg uncertainty principle
@@ -298,7 +298,7 @@ SRC: OpenStax, College Physics 2e, section 29.7 "Probability: The Heisenberg Unc
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: State the position–momentum uncertainty relation. | Δx Δp ≥ ħ/2.
 Q: How does the uncertainty principle explain zero-point energy? | Confining a particle forces a momentum spread, so its kinetic energy can't be zero.
-M1#physics-u20-08-q1: An excited state with lifetime 10^{-8} s has energy width about: | 3 × 10^{-8} eV | 1 eV | 10^{-3} eV | 0 | ħ/τ ≈ 6.6 × 10^{-8} eV.
+M1#physics-u20-08-q1: An excited state with lifetime 10^{-8} s has energy width about: | 3 × 10^{-8} eV | 1 eV | 10^{-3} eV | 3 × 10^{-15} eV | ħ/τ ≈ 6.6 × 10^{-8} eV.
 M2#physics-u20-08-q2: Which pair obeys an uncertainty relation? | x and p_{x} | x and p_{y} | E and m | p and λ | Non-commuting observables.
 
 ## Wavefunctions
@@ -336,7 +336,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What does |ψ|^{2} represent? | Probability density of finding the particle at a position.
 Q: Why must wavefunctions be normalised? | Total probability of finding the particle somewhere must be 1.
 M1#physics-u20-09-q1: Multiplying ψ by e^{iθ} (a global phase): | Changes nothing observable | Changes probabilities | Flips the spin | Doubles energy | Global phase is unobservable.
-M2#physics-u20-09-q2: An acceptable wavefunction must be: | Normalisable, single-valued and continuous | Real | Positive | Constant | Physical requirements.
+M2#physics-u20-09-q2: An acceptable wavefunction must be: | Normalisable, single-valued and continuous | Real-valued and positive everywhere | Constant in magnitude everywhere | Zero at the origin and normalisable | Physical requirements.
 M2#physics-u20-09-q3: How many nodes inside the well does the third energy level's wavefunction have? | Two | Three | One | None | The nth level has n − 1 nodes inside the well.
 
 ## Probability amplitudes
@@ -409,7 +409,7 @@ Q: State the Born rule. | The probability of an outcome is the squared magnitude
 Q: What does Gleason's theorem show? | The Born rule is the only consistent way to assign probabilities to quantum measurements (in dimension ≥ 3).
 M1#physics-u20-11-q1: ψ = (3|a⟩ + 4i|b⟩)/5. P(b) = | 0.64 | 0.8 | 0.36 | 0.16 | |4i/5|^{2}.
 M2#physics-u20-11-q2: Who proposed the probabilistic interpretation of ψ? | Max Born | Schrödinger | Heisenberg | Bohr | 1926.
-M2#physics-u20-11-q3: What does the square of a wavefunction give? | The probability density of finding the particle | The particle's energy | The particle's exact position | The particle's momentum | The Born rule: the squared modulus of ψ is a probability density.
+M2#physics-u20-11-q3: What does the square of a wavefunction give? | The probability density of finding the particle | The particle's total energy at that point | The particle's exact position at that time | The particle's momentum at that point | The Born rule: the squared modulus of ψ is a probability density.
 
 ## Schrödinger equation
 S: The Schrödinger equation governs how quantum states evolve in time. It's the quantum analogue of Newton's second law: given the potential and the initial wavefunction, it determines the wavefunction at all later times.
@@ -447,8 +447,8 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What is the Hamiltonian? | The operator for total energy, kinetic plus potential.
 Q: Why is the Schrödinger equation called linear? | Any superposition of solutions is also a solution.
 M1#physics-u20-12-q1: The momentum operator in position representation is: | −iħ∇ | iħ∂/∂t | ħk | mv | Canonical quantisation.
-M2#physics-u20-12-q2: Schrödinger's equation fails for: | Particles near the speed of light | Electrons in atoms | Tunnelling | Molecules | Non-relativistic.
-M2#physics-u20-12-q3: What does solving the time-independent Schrödinger equation give for a bound particle? | Its allowed energy levels and wavefunctions | Its exact trajectory | Its speed at every moment | Only its mass | Bound states exist only at particular energies, each with its wavefunction.
+M2#physics-u20-12-q2: Schrödinger's equation fails for: | Particles near the speed of light | Electrons bound in atoms | Tunnelling through barriers | Atoms bound in molecules | Non-relativistic.
+M2#physics-u20-12-q3: What does solving the time-independent Schrödinger equation give for a bound particle? | Its allowed energy levels and wavefunctions | Its exact trajectory through space | Its speed at every moment in time | Only its mass and electric charge | Bound states exist only at particular energies, each with its wavefunction.
 
 ## Time-dependent and time-independent Schrödinger equations
 S: For potentials that don't change in time, the Schrödinger equation separates. The time-independent equation finds the allowed energies and stationary states; the time dependence is then just a rotating phase for each.
@@ -520,8 +520,8 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What are the possible results of measuring an observable? | The eigenvalues of its operator.
 Q: What is the Heisenberg picture? | A formulation where operators evolve in time and states are fixed.
-M1#physics-u20-14-q1: Observables are represented by: | Hermitian operators | Any matrices | Real numbers | Wavefunctions | Real eigenvalues.
-M2#physics-u20-14-q2: Measuring S_{z} on |↑_{z}⟩ gives: | +ħ/2 with certainty | ±ħ/2 equally | 0 | ħ | Eigenstate.
+M1#physics-u20-14-q1: Observables are represented by: | Hermitian operators | Any square matrices | Real numbers only | Wavefunctions | Real eigenvalues.
+M2#physics-u20-14-q2: Measuring S_{z} on |↑_{z}⟩ gives: | +ħ/2 with certainty | ±ħ/2 with equal probability | 0 with certainty | −ħ/2 with certainty | Eigenstate.
 
 ## Operators and eigenvalues
 S: Operators act on quantum states to produce new states. An eigenstate of an operator is unchanged except for scaling by its eigenvalue; for observables, eigenvalues are the possible measurement outcomes.
@@ -623,7 +623,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: What is the tensor product used for? | Combining Hilbert spaces of subsystems into the space of the composite system.
 Q: How are position and momentum wavefunctions related? | By Fourier transformation.
 M1#physics-u20-17-q1: The Hilbert space of a qubit has dimension: | 2 | 1 | 4 | Infinite | Two basis states.
-M2#physics-u20-17-q2: Ten qubits have a state space of dimension: | 1024 | 20 | 100 | 10 | 2^{10}.
+M2#physics-u20-17-q2: Ten qubits have a state space of dimension: | 1024 | 2048 | 4096 | 1000 | 2^{10}.
 
 ## Superposition
 S: The superposition principle says that if two states are possible, any normalised complex combination of them is also a possible state. It allows interference, entanglement and quantum computing.
@@ -656,7 +656,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: State the superposition principle. | Any linear combination of allowed quantum states is also an allowed state.
 Q: How does a superposition differ from a mixture? | A superposition has definite relative phases and can interfere; a mixture is classical uncertainty with no interference.
-M1#physics-u20-18-q1: The relative phase in a superposition: | Affects interference and measurement outcomes in other bases | Is irrelevant | Must be zero | Is the global phase | Observable.
+M1#physics-u20-18-q1: The relative phase in a superposition: | Affects interference and measurement outcomes in other bases | Is physically irrelevant to every possible measurement | Must be zero for the state to be properly normalised | Is the same thing as the global phase of the state | Observable.
 M2#physics-u20-18-q2: Why don't we see cats in superposition? | Decoherence rapidly destroys macroscopic coherence | Cats aren't quantum | Superposition is forbidden for large objects | Gravity collapses it always | Environmental entanglement.
 
 ## Quantum measurement
@@ -691,7 +691,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
 Q: What is the measurement problem? | Explaining how definite single outcomes arise from linear, unitary quantum evolution.
 Q: What is the quantum Zeno effect? | Frequent measurement inhibits a system's evolution.
-M1#physics-u20-19-q1: After a projective measurement giving a_{n}, the state is: | The eigenstate |a_{n}⟩ | Unchanged | Random | Zero | Projection.
+M1#physics-u20-19-q1: After a projective measurement giving a_{n}, the state is: | The eigenstate |a_{n}⟩ | Unchanged by the measurement | A random superposition | The zero vector | Projection.
 M2#physics-u20-19-q2: Which interpretation has no collapse but branching worlds? | Many-worlds | Copenhagen | GRW | Pilot-wave | Everett.
 
 ## Commutators
@@ -727,7 +727,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: What is the canonical commutation relation? | [x̂, p̂] = iħ.
 Q: How do you tell if a quantity is conserved? | If its operator commutes with the Hamiltonian.
 M1#physics-u20-20-q1: [L̂_{z}, L̂_{x}] = | iħL̂_{y} | 0 | −iħL̂_{y} | iħL̂_{z} | Cyclic.
-M2#physics-u20-20-q2: If [Ĥ, Â] = 0 then: | ⟨A⟩ is constant in time | A is zero | H is zero | A is unobservable | Conserved quantity.
+M2#physics-u20-20-q2: If [Ĥ, Â] = 0 then: | ⟨A⟩ is constant in time | A is zero for all states | H is zero for all states | A can't be observed | Conserved quantity.
 
 ## Compatible and incompatible observables
 S: Compatible observables can have definite values at the same time and share a set of eigenstates; incompatible observables can't. This is why quantum states are labelled by a maximal set of compatible quantum numbers.
@@ -761,7 +761,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: When are two observables compatible? | When their operators commute.
 Q: What labels hydrogen's states? | Eigenvalues of a complete set of commuting observables: n, l, m_{l}, m_{s}.
 M1#physics-u20-21-q1: Which pair is compatible? | x and p_{y} | x and p_{x} | S_{x} and S_{y} | L_{x} and L_{y} | Different directions commute.
-M2#physics-u20-21-q2: A complete set of commuting observables: | Uniquely labels basis states | Must include x and p | Has one operator | Doesn't exist | CSCO.
+M2#physics-u20-21-q2: A complete set of commuting observables: | Uniquely labels basis states | Must include both x and p | Contains only one operator | Doesn't exist in general | CSCO.
 
 ## Infinite and finite potential wells
 S: A particle confined in a potential well can only have certain energies. The infinite square well is the simplest example; finite wells allow the wavefunction to leak into the walls, lowering energies and permitting tunnelling.
@@ -800,7 +800,7 @@ Q: How do infinite-well energies depend on n and L? | E ∝ n^{2}/L^{2}.
 Q: Why do smaller quantum dots emit bluer light? | Stronger confinement raises the energy levels and gap.
 M1#physics-u20-22-q1: The ratio E_{3}/E_{1} in an infinite well is: | 9 | 3 | 6 | 27 | n^{2}.
 M2#physics-u20-22-q2: Compared with an infinite well, a finite well's energies are: | Lower | Higher | The same | Zero | Wavefunction spreads out.
-M2#physics-u20-22-q3: An infinite well's width is halved. What happens to the ground-state energy? | It increases four times | It doubles | It halves | It stays the same | E ∝ 1/L², so halving L multiplies every level by four.
+M2#physics-u20-22-q3: An infinite well's width is halved. What happens to the ground-state energy? | It increases four times | It doubles | It halves | It decreases four times | E ∝ 1/L², so halving L multiplies every level by four.
 
 ## Quantum tunnelling
 S: A quantum particle can pass through a barrier higher than its energy, because its wavefunction decays inside the barrier but doesn't vanish. Tunnelling powers the Sun, alpha decay, flash memory and the scanning tunnelling microscope.
@@ -839,7 +839,7 @@ Q: Why does the STM have atomic resolution? | Tunnelling current depends exponen
 Q: How does tunnelling explain alpha decay? | Alpha particles tunnel through the Coulomb barrier; tiny changes in energy change the rate enormously.
 M1#physics-u20-23-q1: Tunnelling probability increases if the barrier is: | Thinner or lower | Thicker | Higher | Heavier particle | e^{−2κd}.
 M2#physics-u20-23-q2: Which technology relies on tunnelling? | Flash memory | Incandescent lamps | Transformers | Solar thermal panels | Floating gate.
-M2#physics-u20-23-q3: How does tunnelling probability depend on barrier width? | It falls roughly exponentially as the barrier widens | It rises as the barrier widens | It doesn't depend on width | It is zero for any finite barrier | The wavefunction decays exponentially inside the barrier.
+M2#physics-u20-23-q3: How does tunnelling probability depend on barrier width? | It falls roughly exponentially as the barrier widens | It rises steadily as the barrier gets wider | It doesn't depend on the barrier's width at all | It is zero for any barrier of finite width | The wavefunction decays exponentially inside the barrier.
 
 ## Quantum harmonic oscillator
 S: The quantum harmonic oscillator has evenly spaced energy levels and a nonzero ground-state energy. Because small vibrations are harmonic, it describes molecular vibrations, phonons, photons in a cavity and quantum fields.
@@ -919,9 +919,9 @@ SRC: OpenStax, University Physics Volume 3, section 7.6 "The Quantum Tunneling o
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is the Ramsauer–Townsend effect? | Low-energy electrons pass almost unscattered through noble gas atoms because of resonant transmission.
 Q: What does a scattering cross-section measure? | The effective target area for a scattering process.
-M1#physics-u20-25-q1: A particle with E > V_{0} at a step: | Can still partly reflect | Always transmits | Always reflects | Stops | Wave mismatch.
+M1#physics-u20-25-q1: A particle with E > V_{0} at a step: | Can still partly reflect | Always fully transmits | Always fully reflects | Stops at the step | Wave mismatch.
 M2#physics-u20-25-q2: At low energies, scattering is dominated by: | s-waves (l = 0) | High-l partial waves | Magnetic forces | Gravity | Centrifugal barrier suppresses higher l.
-M2#physics-u20-25-q3: An electron has more energy than a barrier's height. Is it certain to pass? | No: some of the wave can still be reflected | Yes: it always passes | No: it is always reflected | Only if the barrier is wide | Quantum particles can reflect even from barriers lower than their energy.
+M2#physics-u20-25-q3: An electron has more energy than a barrier's height. Is it certain to pass? | No: some of the wave can still be reflected | Yes: it always passes over the barrier | No: it is always completely reflected | Only if the barrier is wide enough | Quantum particles can reflect even from barriers lower than their energy.
 
 ## Angular momentum
 S: In quantum mechanics angular momentum is quantised in both magnitude and direction. Only one component can be known at a time, and allowed values come in steps of ħ.
@@ -959,7 +959,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What are the eigenvalues of L^{2}? | l(l + 1)ħ^{2}.
 Q: How many m values are there for a given l? | 2l + 1.
-M1#physics-u20-26-q1: For l = 1, the magnitude of L is: | √2 ħ | ħ | 2ħ | 0 | √(1 × 2).
+M1#physics-u20-26-q1: For l = 1, the magnitude of L is: | √2 ħ | ħ | 2ħ | √3 ħ | √(1 × 2).
 M2#physics-u20-26-q2: The selection rule for electric dipole transitions is: | Δl = ±1 | Δl = 0 | Δl = ±2 | Any Δl | Photon spin 1.
 
 ## Spin
@@ -1033,7 +1033,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: What total spins can two spin-½ particles have? | S = 1 (triplet) or S = 0 (singlet).
 Q: What causes fine structure? | Spin–orbit coupling between the electron's spin and orbital angular momentum.
 M1#physics-u20-28-q1: Combining j_{1} = 1 and j_{2} = 1 gives j = : | 0, 1, 2 | 2 only | 1 only | 0 and 2 | |1 − 1| to 1 + 1.
-M2#physics-u20-28-q2: The hydrogen 21 cm line comes from: | Hyperfine flip between electron and proton spins | Fine structure | Lyman alpha | Rotational states | F = 1 ↔ 0.
+M2#physics-u20-28-q2: The hydrogen 21 cm line comes from: | Hyperfine flip between electron and proton spins | Fine-structure splitting from spin–orbit coupling | The Lyman alpha transition from n = 2 to n = 1 | Transitions between molecular rotational states | F = 1 ↔ 0.
 
 ## Identical particles
 S: Identical quantum particles are truly indistinguishable: swapping two can't change any measurable result. So the total wavefunction must be symmetric (bosons) or antisymmetric (fermions) under exchange, with dramatic physical consequences.
@@ -1141,8 +1141,8 @@ SRC: OpenStax, College Physics 2e, section 30.9 "The Pauli Exclusion Principle" 
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: State the Pauli exclusion principle. | No two identical fermions can occupy the same quantum state.
 Q: How many electrons can a shell n hold? | 2n^{2}.
-M1#physics-u20-31-q1: An atomic orbital holds at most: | 2 electrons | 1 | 8 | 18 | Opposite spins.
-M2#physics-u20-31-q2: Pauli exclusion is essential for: | The stability and size of matter | Superconductivity only | Photons | Gravity | Lieb–Thirring.
+M1#physics-u20-31-q1: An atomic orbital holds at most: | 2 electrons | 1 electron | 8 electrons | 18 electrons | Opposite spins.
+M2#physics-u20-31-q2: Pauli exclusion is essential for: | The stability and size of matter | Superconductivity in metals only | The behaviour of photons | The strength of gravity | Lieb–Thirring.
 
 ## Hydrogen atom
 S: Hydrogen, one electron bound to a proton, is the only atom the Schrödinger equation solves exactly. Its energy levels, orbitals and spectrum underpin all of atomic physics and chemistry.
@@ -1217,7 +1217,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What functions describe the angular part of orbitals? | Spherical harmonics Y_{lm}.
 Q: Why does 4s fill before 3d? | s electrons penetrate closer to the nucleus, experiencing less shielding and lower energy.
 M1#physics-u20-33-q1: A d orbital has l = : | 2 | 1 | 0 | 3 | s, p, d, f.
-M2#physics-u20-33-q2: The normal Zeeman effect splits a level into: | 2l + 1 components | 2 components | l components | n components | m_{l} values.
+M2#physics-u20-33-q2: The normal Zeeman effect splits a level into: | 2l + 1 components | 2 components | l components | 2l components only | m_{l} values.
 
 ## Approximation methods
 S: Most quantum problems can't be solved exactly. Approximation methods (perturbation theory, the variational method, WKB, numerical methods) give accurate answers by building on solvable problems or clever guesses.
@@ -1288,7 +1288,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: What is the first-order energy correction? | The expectation value of the perturbation in the unperturbed state.
 Q: State Fermi's golden rule. | Transition rate = (2π/ħ)|matrix element|^{2} × density of final states.
 M1#physics-u20-35-q1: The second-order correction to the ground-state energy is: | Always negative | Always positive | Zero | Undefined | Denominators all negative.
-M2#physics-u20-35-q2: Selection rules arise when: | Matrix elements vanish by symmetry | Energies are large | States are degenerate | Perturbations are strong | ⟨f|Ĥ′|i⟩ = 0.
+M2#physics-u20-35-q2: Selection rules arise when: | Matrix elements vanish by symmetry | The energies involved are large | The states are degenerate | The perturbations are strong | ⟨f|Ĥ′|i⟩ = 0.
 
 ## Variational method
 S: The variational method estimates a ground-state energy by guessing a trial wavefunction with adjustable parameters and minimising its energy. The result is always an upper bound on the true value.
@@ -1323,8 +1323,8 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: State the variational principle. | The expectation value of H in any trial state is at least the true ground-state energy.
 Q: Why do variational energies converge faster than wavefunctions? | Energy errors are second order in wavefunction errors.
-M1#physics-u20-36-q1: A variational estimate of the ground-state energy is: | Always ≥ the true value | Always ≤ | Exact | Random | Upper bound.
-M2#physics-u20-36-q2: Helium's variational effective charge 27/16 shows: | Each electron partly screens the nucleus from the other | Helium has fractional protons | Electrons don't interact | Z_{eff} > 2 | Screening.
+M1#physics-u20-36-q1: A variational estimate of the ground-state energy is: | Always ≥ the true value | Always ≤ the true value | Exactly the true value | Randomly above or below | Upper bound.
+M2#physics-u20-36-q2: Helium's variational effective charge 27/16 shows: | Each electron partly screens the nucleus from the other | Helium's nucleus contains a fractional number of protons | The two electrons don't interact with each other at all | Each electron sees more than the full nuclear charge | Screening.
 
 ## WKB approximation
 S: The WKB approximation solves the Schrödinger equation when the potential varies slowly compared with the wavelength. It gives semiclassical quantisation rules and tunnelling rates, bridging quantum and classical physics.
@@ -1359,8 +1359,8 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: When is WKB valid? | When the potential varies slowly over the local de Broglie wavelength.
 Q: What does the WKB tunnelling formula explain in nuclear physics? | The enormous range of alpha-decay half-lives (Geiger–Nuttall law).
-M1#physics-u20-37-q1: WKB quantisation gives exact energies for: | The harmonic oscillator | Hydrogen | All potentials | No potentials | Special case.
-M2#physics-u20-37-q2: WKB fails near: | Classical turning points | Potential minima | Free regions | Infinity | p → 0 there.
+M1#physics-u20-37-q1: WKB quantisation gives exact energies for: | The harmonic oscillator | The hydrogen atom | All smooth potentials | No potentials at all | Special case.
+M2#physics-u20-37-q2: WKB fails near: | Classical turning points | Minima of the potential | Classically allowed regions | Large distances from the well | p → 0 there.
 
 ## Density matrices
 S: The density matrix describes quantum states including classical uncertainty about which state a system is in. It's essential for open systems, thermal states, entanglement and quantum information.
@@ -1396,7 +1396,7 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 Q: How do you find an expectation value from a density matrix? | ⟨A⟩ = Tr(ρÂ).
 Q: What do off-diagonal density-matrix elements represent? | Quantum coherences between basis states.
 M1#physics-u20-38-q1: The trace of any density matrix equals: | 1 | 0 | The number of states | Its purity | Normalisation.
-M2#physics-u20-38-q2: The reduced state of one particle from a Bell pair is: | Maximally mixed | Pure | Zero | Undefined | ρ = I/2.
+M2#physics-u20-38-q2: The reduced state of one particle from a Bell pair is: | Maximally mixed | A pure state | The zero state | Undefined | ρ = I/2.
 
 ## Mixed and pure states
 S: A pure state is a single quantum state vector; a mixed state is a statistical mixture, arising from classical ignorance or from entanglement with something else. Purity and entropy quantify how mixed a state is.
@@ -1428,7 +1428,7 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 Q: How can you tell if a state is pure from ρ? | Tr(ρ^{2}) = 1.
 Q: Where are mixed states on the Bloch sphere? | Inside the sphere, not on the surface.
 M1#physics-u20-39-q1: The von Neumann entropy of a pure state is: | 0 | 1 | ln 2 | Infinite | No uncertainty.
-M2#physics-u20-39-q2: A maximally mixed qubit has Bloch vector: | Zero length | Length 1 | Length 2 | Along z | Centre of sphere.
+M2#physics-u20-39-q2: A maximally mixed qubit has Bloch vector: | Zero length | Length 1 | Length 1/2 | Length 1, along z | Centre of sphere.
 
 ## Quantum entanglement
 S: Entangled particles share a joint quantum state that can't be written as separate states for each. Measurements on them are correlated more strongly than any local classical theory allows, as Bell's theorem proves and experiments confirm.
@@ -1461,8 +1461,8 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What did Bell's theorem show? | No local hidden-variable theory can reproduce all predictions of quantum mechanics.
 Q: Why can't entanglement send signals faster than light? | Each local outcome is random; correlations only appear when results are compared via a classical channel.
-M1#physics-u20-40-q1: The maximum quantum value of the CHSH quantity is: | 2√2 | 2 | 4 | 1 | Tsirelson's bound.
-M2#physics-u20-40-q2: The 2022 Nobel Prize in Physics recognised: | Experiments with entangled photons testing Bell inequalities | Gravitational waves | Exoplanets | Graphene | Aspect, Clauser, Zeilinger.
+M1#physics-u20-40-q1: The maximum quantum value of the CHSH quantity is: | 2√2 | 2 | 4√2 | √2 | Tsirelson's bound.
+M2#physics-u20-40-q2: The 2022 Nobel Prize in Physics recognised: | Experiments with entangled photons testing Bell inequalities | The first direct detection of gravitational waves by LIGO | The discovery of planets orbiting other Sun-like stars | The isolation of graphene, a single layer of carbon atoms | Aspect, Clauser, Zeilinger.
 
 ## Decoherence
 S: Decoherence is the loss of quantum coherence when a system interacts with its environment, which effectively measures it. It explains why superpositions of macroscopic objects are never seen and is the main obstacle to building quantum computers.
@@ -1532,5 +1532,5 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What is the no-cloning theorem? | It's impossible to make an exact copy of an unknown quantum state.
 Q: What does quantum teleportation transfer? | A quantum state, using shared entanglement and two classical bits; nothing travels faster than light.
 M1#physics-u20-42-q1: Shor's algorithm efficiently solves: | Integer factorisation | Sorting | Searching unsorted lists exponentially faster | NP-complete problems | Breaks RSA.
-M2#physics-u20-42-q2: A CNOT gate: | Flips the target qubit if the control is 1 | Measures both qubits | Copies a qubit | Applies a Hadamard | Two-qubit entangling gate.
+M2#physics-u20-42-q2: A CNOT gate: | Flips the target qubit if the control is 1 | Measures both qubits in the computational basis | Copies an arbitrary qubit state onto the target | Applies a Hadamard to the target if the control is 1 | Two-qubit entangling gate.
 `;

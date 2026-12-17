@@ -69,7 +69,7 @@ SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standa
 Q: Why is the speed of light exact? | Since 1983 the metre has been defined from it.
 Q: How did Rømer estimate the speed of light? | From delays in the eclipses of Io when Jupiter was farther from Earth.
 M1#physics-u18-02-q1: c in m s^{-1} is: | 299 792 458 | 300 000 000 exactly | 3 × 10^{6} | 186 000 | Defined value.
-M2#physics-u18-02-q2: Light has been slowed to walking speed in: | A Bose–Einstein condensate | Glass | Water | Diamond | Electromagnetically induced transparency.
+M2#physics-u18-02-q2: Light has been slowed to walking speed in: | A Bose–Einstein condensate | A block of dense lead glass | A tank of pure cold water | A cut and polished diamond | Electromagnetically induced transparency.
 
 ## Electric and magnetic field relationships
 S: In an electromagnetic wave, the electric and magnetic fields are locked together: perpendicular to each other and the direction of travel, in phase, and with sizes in the fixed ratio E/B = c.
@@ -137,7 +137,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What wave speed comes from Maxwell's equations? | c = 1/√(μ_{0}ε_{0}).
 Q: Why do AM/shortwave signals reflect off the ionosphere while FM doesn't? | Frequencies below the plasma frequency reflect; FM frequencies are above it.
 M1#physics-u18-04-q1: In vacuum, ω and k are related by: | ω = ck | ω = ck^{2} | ω = c/k | ω = constant | Non-dispersive.
-M2#physics-u18-04-q2: EM waves in a conductor: | Decay within a skin depth | Travel unattenuated | Speed up | Become longitudinal | Damping by currents.
+M2#physics-u18-04-q2: EM waves in a conductor: | Decay within a skin depth | Travel without attenuation | Speed up beyond c | Become longitudinal waves | Damping by currents.
 
 ## Electromagnetic spectrum
 S: Electromagnetic waves range from radio waves kilometres long to gamma rays smaller than nuclei. They're all the same phenomenon; frequency (and photon energy) decides how they're produced, how they interact with matter, and what they're used for.
@@ -211,7 +211,7 @@ SRC: OpenStax, Astronomy 2e, section 6.4 "Radio Telescopes" | secondary | 2022 |
 Q: Why does HF radio travel round the world? | It reflects off the ionosphere.
 Q: What does the 21 cm line reveal? | The distribution of neutral hydrogen in galaxies.
 M1#physics-u18-06-q1: Wi-Fi at 2.4 GHz has wavelength: | 12.5 cm | 1.25 m | 1.25 cm | 125 m | c/f.
-M2#physics-u18-06-q2: FM has better noise immunity than AM because: | Noise mostly affects amplitude | FM is louder | FM is lower frequency | FM uses light | Information in frequency.
+M2#physics-u18-06-q2: FM has better noise immunity than AM because: | Noise mostly affects amplitude | FM signals are always louder | FM uses a lower carrier frequency | FM uses light rather than radio | Information in frequency.
 
 ## Microwaves
 S: Microwaves span wavelengths from about 1 mm to 1 m. They heat food, carry mobile and satellite communications, power radar, and reveal the cosmic microwave background left over from the Big Bang.
@@ -318,7 +318,7 @@ SRC: OpenStax, College Physics 2e, section 26.3 "Color and Color Vision" | secon
 Q: Why is the sky blue? | Air molecules scatter shorter (blue) wavelengths much more strongly (Rayleigh, ∝ 1/λ^{4}).
 Q: How do screens make colours? | Additive mixing of red, green and blue light.
 M1#physics-u18-09-q1: The visible range is about: | 400–700 nm | 100–400 nm | 700–1000 nm | 1–10 μm | Human eye sensitivity.
-M2#physics-u18-09-q2: Clouds look white because: | Large droplets scatter all wavelengths similarly | They emit white light | They absorb blue | They're cold | Mie scattering.
+M2#physics-u18-09-q2: Clouds look white because: | Large droplets scatter all wavelengths similarly | Water droplets emit white light when they cool | They absorb blue light and re-emit the rest | Cold water vapour scatters only short wavelengths | Mie scattering.
 
 ## Ultraviolet radiation
 S: Ultraviolet radiation has wavelengths shorter than violet light, 10–400 nm. Its photons carry enough energy to break chemical bonds, so it causes sunburn and skin cancer but also sterilises water and makes vitamin D.
@@ -354,7 +354,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Why is UVC used for sterilisation? | Its photons damage microbial DNA.
 Q: What does the ozone layer absorb? | Most UVB and all UVC.
 M1#physics-u18-10-q1: Which UV band causes most sunburn? | UVB | UVA | UVC | EUV | 280–315 nm.
-M2#physics-u18-10-q2: EUV lithography uses: | 13.5 nm light | 254 nm | 400 nm | 1 nm | Advanced chipmaking.
+M2#physics-u18-10-q2: EUV lithography uses: | 13.5 nm light | 254 nm light | 400 nm light | 1 nm X-rays | Advanced chipmaking.
 
 ## X-rays
 S: X-rays are high-energy photons (about 100 eV to 100 keV) produced by decelerating electrons and by inner-shell electron transitions. They pass through soft tissue but are absorbed by bone and metal, revolutionising medicine since 1895.
@@ -392,7 +392,7 @@ SRC: OpenStax, College Physics 2e, section 30.4 "X Rays: Atomic Origins and Appl
 SRC: OpenStax, University Physics Volume 3, section 8.5 "Atomic Spectra and X-rays" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays
 Q: How are X-rays produced in a tube? | Fast electrons decelerate in a metal target (bremsstrahlung) and knock out inner electrons (characteristic lines).
 Q: Why does bone show up on X-rays? | Calcium's higher atomic number absorbs X-rays far more (photoelectric effect ∝ Z^{3}).
-M1#physics-u18-11-q1: Who discovered X-rays? | Röntgen (1895) | Curie | Becquerel | Thomson | Nobel 1901.
+M1#physics-u18-11-q1: Who discovered X-rays? | Röntgen (1895) | Curie (1898) | Becquerel (1896) | Thomson (1897) | Nobel 1901.
 M2#physics-u18-11-q2: X-ray crystallography reveals: | Atomic arrangements in crystals | Temperatures | Magnetic fields | Chemical reactions in real time only | Diffraction by lattices.
 
 ## Gamma rays
@@ -431,7 +431,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Where do gamma rays come from? | Nuclear transitions, particle annihilation and high-energy astrophysical processes.
 Q: How do PET scanners work? | Positrons from a tracer annihilate with electrons; detectors catch the back-to-back 511 keV gamma pairs.
 M1#physics-u18-12-q1: Pair production requires photon energy above: | 1.022 MeV | 511 keV | 10 keV | 100 MeV | 2m_{e}c^{2}.
-M2#physics-u18-12-q2: The best shielding for gamma rays is: | Dense, high-Z material like lead | Paper | Aluminium foil | Plastic | High attenuation.
+M2#physics-u18-12-q2: The best shielding for gamma rays is: | Dense, high-Z material like lead | Thick sheets of paper or card | Thin aluminium foil, a few mm | Low-density plastic like perspex | High attenuation.
 
 ## Polarisation
 S: The polarisation of an electromagnetic wave is the direction in which its electric field oscillates. Light can be unpolarised, linearly, circularly or elliptically polarised, and controlling polarisation is central to optics and communications.
@@ -472,8 +472,8 @@ SRC: OpenStax, University Physics Volume 3, section 1.7 "Polarization" | seconda
 SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What does a quarter-wave plate do? | Introduces a 90° phase shift between two polarisation components, turning linear into circular polarisation (at 45°).
 Q: What is Faraday rotation? | Rotation of the plane of polarisation by a magnetic field along the propagation direction.
-M1#physics-u18-13-q1: Crossed polarisers with a third at 45° between them transmit: | 1/8 of unpolarised intensity | Nothing | Half | All | Malus twice.
-M2#physics-u18-13-q2: 3D cinema glasses usually use: | Circular polarisation | Colour filters | Shutters only | Diffraction | Left and right handed.
+M1#physics-u18-13-q1: Crossed polarisers with a third at 45° between them transmit: | 1/8 of unpolarised intensity | Nothing, as before | 1/2 of unpolarised intensity | 1/4 of unpolarised intensity | Malus twice.
+M2#physics-u18-13-q2: 3D cinema glasses usually use: | Circular polarisation | Red and blue colour filters | Active shutters only | Diffraction gratings | Left and right handed.
 
 ## Reflection and transmission
 S: When an EM wave meets a boundary, part reflects and part transmits. The amounts depend on the refractive indices, the angle and the polarisation, as given by the Fresnel equations.
@@ -512,7 +512,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What fraction of light reflects from glass at normal incidence? | About 4%.
 Q: What is an evanescent wave? | An exponentially decaying field beyond a totally internally reflecting surface.
 M1#physics-u18-14-q1: At Brewster's angle, reflected light is: | Completely s-polarised | Unpolarised | Completely p-polarised | Absent entirely | p reflection vanishes.
-M2#physics-u18-14-q2: Dielectric mirrors work by: | Constructive interference of reflections from many layers | Metallic reflection | Absorption | Diffraction gratings | Multilayer stacks.
+M2#physics-u18-14-q2: Dielectric mirrors work by: | Constructive interference of reflections from many layers | Metallic reflection from a thin silver backing layer | Absorption of all the light that isn't reflected | Diffraction from a ruled grating on the surface | Multilayer stacks.
 
 ## Refraction
 S: Refraction bends light as it crosses into a medium of different refractive index, because its speed changes. It makes lenses, prisms, fibres and rainbows work, and creates mirages and the twinkling of stars.
@@ -690,7 +690,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What does the Poynting vector describe? | The rate and direction of electromagnetic energy flow per unit area.
 Q: Where does energy flow in a circuit according to Poynting? | Through the space around the wires, into the resistors.
 M1#physics-u18-19-q1: S is proportional to: | E × B | E·B | E + B | E/B | Cross product.
-M2#physics-u18-19-q2: Integrating S over a closed surface gives: | The net power leaving | Charge enclosed | Magnetic flux | Zero always | Poynting's theorem.
+M2#physics-u18-19-q2: Integrating S over a closed surface gives: | The net power leaving | The charge enclosed | The magnetic flux through it | Zero, in every case | Poynting's theorem.
 
 ## Radiation pressure
 S: Electromagnetic waves carry momentum, so they exert pressure on surfaces that absorb or reflect them. Tiny on Earth, radiation pressure shapes comet tails, holds up massive stars, propels solar sails and traps atoms.
@@ -765,7 +765,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What is a waveguide's cut-off frequency? | The lowest frequency a mode can propagate at; below it the wave is evanescent.
 Q: Why use single-mode fibres for long distances? | They avoid modal dispersion, which spreads pulses.
-M1#physics-u18-21-q1: Light is confined in an optical fibre by: | Total internal reflection | Metal walls | Absorption | Diffraction | Higher-index core.
+M1#physics-u18-21-q1: Light is confined in an optical fibre by: | Total internal reflection | Reflective metal walls | Absorption in the cladding | Diffraction at the core | Higher-index core.
 M2#physics-u18-21-q2: In a waveguide, the group velocity is: | Less than c | Greater than c | Equal to c | Zero above cut-off | v_{g}v_{p} = c^{2}.
 
 ## Antennas and radiation patterns
@@ -804,7 +804,7 @@ SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1
 Q: Why is a half-wave dipole a common antenna? | It resonates efficiently at its design frequency with a convenient impedance (~73 Ω).
 Q: How do phased arrays steer beams? | By adjusting the relative phases of signals fed to many antenna elements.
 M1#physics-u18-22-q1: A dipole antenna doesn't radiate: | Along its own axis | Perpendicular to it | In any direction | Only upward | Doughnut pattern.
-M2#physics-u18-22-q2: Antenna reciprocity means: | Transmit and receive patterns are identical | Antennas can't receive | Gain is zero | Polarisation reverses | Same pattern both ways.
+M2#physics-u18-22-q2: Antenna reciprocity means: | Transmit and receive patterns are identical | Transmitting antennas can't also receive | The antenna's gain is zero in reverse | The polarisation reverses on reception | Same pattern both ways.
 
 ## Near-field and far-field behaviour
 S: Close to an antenna or source, electromagnetic fields store energy and fall off rapidly; far away, they form radiating waves that fall as 1/r. The boundary depends on wavelength and antenna size, and it matters for measurement, wireless charging and safety.
@@ -837,7 +837,7 @@ SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What characterises the far field? | Radiating fields with E/B = c, intensity ∝ 1/r^{2}, and a fixed angular pattern.
 Q: Why does NFC work only at short range? | It uses near-field magnetic coupling that falls off steeply with distance.
-M1#physics-u18-23-q1: The far-field boundary is roughly: | 2D^{2}/λ | λ/2π | D | λ | Fraunhofer distance.
+M1#physics-u18-23-q1: The far-field boundary is roughly: | 2D^{2}/λ | λ/2π | D^{2}/λ^{2} | 2λ^{2}/D | Fraunhofer distance.
 M2#physics-u18-23-q2: Near-field optical microscopy beats the diffraction limit using: | Evanescent fields | Shorter wavelengths only | Larger lenses | Polarisation | Sub-wavelength probe.
 
 ## Electromagnetic interference
@@ -875,8 +875,8 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: Name two ways EMI couples into a circuit. | Conduction along cables and radiation through the air (also capacitive and inductive crosstalk).
 Q: What does a ferrite bead do? | Suppresses high-frequency noise currents on a cable.
-M1#physics-u18-24-q1: Differential signalling reduces EMI because: | Interference affects both wires equally and cancels | It uses higher voltages | It's slower | It uses optical fibre | Common-mode rejection.
-M2#physics-u18-24-q2: Electrostatic discharge is a form of: | Electromagnetic interference | Magnetic storage | Thermal noise | Shot noise only | Transient disturbance.
+M1#physics-u18-24-q1: Differential signalling reduces EMI because: | Interference affects both wires equally and cancels | It uses higher voltages that swamp the interference | It is slower, so interference has less effect on it | It uses optical fibre rather than copper wires | Common-mode rejection.
+M2#physics-u18-24-q2: Electrostatic discharge is a form of: | Electromagnetic interference | Magnetic data storage | Thermal (Johnson) noise | Shot noise in a diode | Transient disturbance.
 
 ## Electromagnetic shielding
 S: Shielding blocks electromagnetic fields from entering or leaving a region. How well it works depends on the frequency, the material's conductivity and permeability, and how carefully holes and seams are controlled.
@@ -915,8 +915,8 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: Why is low-frequency magnetic shielding difficult? | Skin depths are large and reflection is weak; it needs high-permeability materials to divert flux.
 Q: What limits a shield's effectiveness in practice? | Holes, seams and cable penetrations.
-M1#physics-u18-25-q1: A shield's absorption improves with: | Greater thickness relative to skin depth | Lower conductivity | Larger holes | Lower frequency | e^{−t/δ}.
-M2#physics-u18-25-q2: Mu-metal is used to shield: | Low-frequency magnetic fields | Light | Gamma rays | Sound | High permeability.
+M1#physics-u18-25-q1: A shield's absorption improves with: | Greater thickness relative to skin depth | Lower electrical conductivity of the metal | Larger holes and gaps in the shield | Lower frequency of the incoming field | e^{−t/δ}.
+M2#physics-u18-25-q2: Mu-metal is used to shield: | Low-frequency magnetic fields | Visible and infrared light | High-energy gamma rays | Audible sound waves | High permeability.
 
 ## Microwave engineering
 S: Microwave engineering designs circuits and systems at frequencies (~300 MHz–300 GHz) where wavelengths are comparable to component sizes. Wires become transmission lines, and every structure behaves like a circuit element.
@@ -955,7 +955,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What is characteristic impedance? | The ratio of voltage to current for a wave travelling along a transmission line.
 Q: What does a VSWR of 1 mean? | Perfect matching: no reflected wave.
 M1#physics-u18-26-q1: The standard impedance for RF test equipment is: | 50 Ω | 75 Ω | 377 Ω | 1 kΩ | Convention.
-M2#physics-u18-26-q2: A circulator: | Routes signals between ports in one direction | Amplifies signals | Filters frequencies | Converts AC to DC | Non-reciprocal ferrite device.
+M2#physics-u18-26-q2: A circulator: | Routes signals between ports in one direction | Amplifies weak signals arriving at each port | Filters out unwanted frequencies at the input | Converts AC signals into a steady DC level | Non-reciprocal ferrite device.
 
 ## Radio-frequency physics
 S: Radio-frequency (RF) physics covers electromagnetic phenomena from kHz to GHz: how RF fields interact with matter, plasmas and biological tissue, and how they're generated, transmitted and detected.
@@ -993,5 +993,5 @@ SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd editio
 Q: What is SAR? | Specific absorption rate: RF power absorbed per kg of tissue.
 Q: What is the thermal noise power per hertz at room temperature? | k_{B}T ≈ 4 × 10^{-21} W Hz^{-1} (−174 dBm Hz^{-1}).
 M1#physics-u18-27-q1: MRI at 1.5 T uses RF around: | 64 MHz | 2.4 GHz | 50 Hz | 1 THz | 42.6 MHz T^{-1}.
-M2#physics-u18-27-q2: Satellite TV signals at ~12 GHz can drop out in heavy rain because: | Raindrops absorb and scatter the signal | The ionosphere reflects them | Clouds are conductors | The dish freezes | Rain fade.
+M2#physics-u18-27-q2: Satellite TV signals at ~12 GHz can drop out in heavy rain because: | Raindrops absorb and scatter the signal | The ionosphere reflects them back to space | Clouds act as conductors and block them | The dish freezes and changes its shape | Rain fade.
 `;

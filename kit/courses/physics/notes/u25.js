@@ -35,8 +35,8 @@ SRC: Pais A., Subtle is the Lord: The Science and the Life of Albert Einstein, O
 SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: Why were Maxwell's equations a problem for Newtonian mechanics? | They aren't invariant under Galilean transformations and imply a fixed speed of light.
 Q: What did the Michelson–Morley experiment show? | No detectable motion through an ether.
-M1#physics-u25-01-q1: Who first proposed length contraction to explain Michelson–Morley? | FitzGerald and Lorentz | Einstein | Newton | Maxwell | 1889–92.
-M2#physics-u25-01-q2: Einstein's 1905 paper was titled: | On the Electrodynamics of Moving Bodies | The Theory of Relativity | Space and Time | Gravitation | Annus mirabilis.
+M1#physics-u25-01-q1: Who first proposed length contraction to explain Michelson–Morley? | FitzGerald and Lorentz | Einstein and Minkowski | Michelson and Morley | Poincaré and Maxwell | 1889–92.
+M2#physics-u25-01-q2: Einstein's 1905 paper was titled: | On the Electrodynamics of Moving Bodies | The Foundation of the General Theory | Space and Time in Moving Frames | On the Constancy of Light's Speed | Annus mirabilis.
 
 ## Galilean transformations
 S: Galilean transformations convert positions and times between frames moving at constant velocity, assuming time is absolute. They work at everyday speeds but fail near the speed of light.
@@ -70,7 +70,7 @@ SRC: OpenStax, University Physics Volume 3, section 5.5 "The Lorentz Transformat
 SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What does the Galilean transformation assume about time? | That it's absolute: t′ = t.
 Q: When do Galilean transformations fail? | At speeds comparable to light; they can't keep c the same in all frames.
-M1#physics-u25-02-q1: In Galilean relativity, which is invariant? | Acceleration | Velocity | Position | Momentum | Constant relative velocity.
+M1#physics-u25-02-q1: In Galilean relativity, which is invariant? | Acceleration | Velocity | Position vector | Linear momentum | Constant relative velocity.
 M2#physics-u25-02-q2: Under Galilean transformations, Maxwell's equations: | Change form | Stay the same | Become Newton's laws | Disappear | Not invariant.
 
 ## Inertial reference frames
@@ -141,7 +141,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: State the two postulates of special relativity. | The laws of physics are the same in all inertial frames, and the speed of light is the same for all inertial observers.
 Q: What does the second postulate imply about simultaneity? | Events simultaneous in one frame need not be in another.
 M1#physics-u25-04-q1: The speed of light from a moving source is: | c in all inertial frames | c + v | c − v | Depends on frequency | Postulate.
-M2#physics-u25-04-q2: Which quantity is the same for all observers in relativity? | The spacetime interval | Time intervals | Lengths | Simultaneity | Invariant.
+M2#physics-u25-04-q2: Which quantity is the same for all observers in relativity? | The spacetime interval | Time intervals between events | Lengths of moving rods | Simultaneity of distant events | Invariant.
 M2#physics-u25-04-q3: Which is a postulate of special relativity? | The laws of physics are the same in all inertial frames | Time passes at the same rate for all observers | Mass is always conserved | The speed of light depends on the source | Einstein's postulates are the principle of relativity and the invariance of c.
 
 ## Speed of light invariance
@@ -219,7 +219,7 @@ Q: What is the Lorentz factor? | γ = 1/√(1 − v^{2}/c^{2}).
 Q: What quantity do Lorentz transformations preserve? | The spacetime interval.
 M1#physics-u25-06-q1: γ at v = 0.8c is: | 1.67 | 1.25 | 0.6 | 5 | 1/√0.36.
 M2#physics-u25-06-q2: Lorentz transformations reduce to Galilean ones when: | v ≪ c | v = c | v > c | Always | γ → 1.
-M2#physics-u25-06-q3: What is γ at a speed of 0.6c? | 1.25 | 1.6 | 0.8 | 2.5 | γ = 1/√(1 − 0.36) = 1/0.8 = 1.25.
+M2#physics-u25-06-q3: What is γ at a speed of 0.6c? | 1.25 | 1.60 | 0.80 | 2.50 | γ = 1/√(1 − 0.36) = 1/0.8 = 1.25.
 
 ## Relativity of simultaneity
 S: Events that happen at the same time in one inertial frame generally happen at different times in another. There's no universal "now": simultaneity depends on the observer's motion.
@@ -254,7 +254,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: Why isn't simultaneity absolute? | The Lorentz transformation mixes space and time: Δt′ depends on Δx.
 Q: Can the time order of causally connected events change? | No; only events with spacelike separation can appear in different orders.
 M1#physics-u25-07-q1: Two events simultaneous in S and separated in x will, in a frame moving along x, be: | Not simultaneous | Simultaneous | Reversed in causality | At the same place | Δt′ ∝ Δx.
-M2#physics-u25-07-q2: The relativity of simultaneity arises from the term: | vx/c^{2} | γ | c | v^{2} | In t′.
+M2#physics-u25-07-q2: The relativity of simultaneity arises from the term: | vx/c^{2} | γ alone | v/c | v^{2}/c^{2} | In t′.
 M2#physics-u25-07-q3: Two flashes are simultaneous on the platform. What does an observer on a fast train find? | They happen at different times | They are still simultaneous | They don't happen at all | They happen at the same place | Simultaneity is relative: observers in relative motion disagree.
 
 ## Time dilation
@@ -294,7 +294,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: What is proper time? | Time measured by a clock moving with the object, in its rest frame.
 Q: Give evidence for time dilation. | Cosmic-ray muons reaching the ground; muon lifetimes in storage rings; atomic clocks on aircraft; GPS.
 M1#physics-u25-08-q1: A clock moving at 0.6c runs slow by factor: | 1.25 | 0.8 | 1.67 | 0.6 | γ.
-M2#physics-u25-08-q2: Time dilation affects: | All physical processes in the moving frame | Only light clocks | Only electronic clocks | Nothing real | Universal.
+M2#physics-u25-08-q2: Time dilation affects: | All physical processes in the moving frame | Only light clocks in the moving frame | Only electronic clocks in the moving frame | Nothing real; it is only an appearance | Universal.
 M2#physics-u25-08-q3: At what speed does a moving clock run at half rate? | About 0.87c | 0.5c | 0.25c | Exactly c | γ = 2 when v = √(3)/2 c ≈ 0.87c.
 
 ## Length contraction
@@ -373,7 +373,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: State the relativistic velocity addition formula. | u = (u′ + v)/(1 + u′v/c^{2}).
 Q: What do you get adding v to the speed of light? | c.
 M1#physics-u25-10-q1: 0.6c + 0.6c (relativistically) = | 0.88c | 1.2c | 0.6c | 0.36c | 1.2/1.36.
-M2#physics-u25-10-q2: The Fizeau experiment showed light in moving water is: | Only partially dragged | Fully dragged | Not affected | Slowed to zero | Consistent with velocity addition.
+M2#physics-u25-10-q2: The Fizeau experiment showed light in moving water is: | Only partially dragged | Fully dragged along | Not affected at all | Slowed almost to zero | Consistent with velocity addition.
 M2#physics-u25-10-q3: What is 0.5c added to 0.5c relativistically? | 0.8c | 1.0c | 0.25c | 0.5c | u = (0.5 + 0.5)/(1 + 0.25) c = 0.8c.
 
 ## Spacetime diagrams
@@ -413,7 +413,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: What angle do light rays make on a spacetime diagram? | 45° (with ct and x in the same units).
 Q: How do a moving frame's axes appear? | The ct′ and x′ axes tilt towards the light line, closing like scissors.
 M1#physics-u25-11-q1: A vertical worldline represents an object: | At rest | Moving at c | Accelerating | Moving left | Δx = 0.
-M2#physics-u25-11-q2: A worldline at less than 45° to the x-axis would represent: | Faster-than-light motion | Rest | Light | Normal motion | Spacelike.
+M2#physics-u25-11-q2: A worldline at less than 45° to the x-axis would represent: | Faster-than-light motion | An object at rest | A light ray | Slower-than-light motion | Spacelike.
 M2#physics-u25-11-q3: On a spacetime diagram, what is a light ray's worldline? | A line at 45° | A vertical line | A horizontal line | A curve | With ct on one axis and x on the other, light travels one unit of x per unit of ct.
 
 ## Minkowski spacetime
@@ -448,7 +448,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: What is the spacetime interval? | s^{2} = c^{2}Δt^{2} − Δx^{2} − Δy^{2} − Δz^{2}, invariant for all inertial observers.
 Q: What does a spacelike interval mean? | The events can't be causally connected; some frame sees them as simultaneous.
 M1#physics-u25-12-q1: Two events connected by a light signal have interval: | Zero | Positive | Negative | Infinite | Lightlike.
-M2#physics-u25-12-q2: Proper time between timelike events is: | √(s^{2})/c | s^{2} | Δt | Δx/c | Invariant.
+M2#physics-u25-12-q2: Proper time between timelike events is: | √(s^{2})/c | s^{2}/c^{2} | Δt, always | Δx/c only | Invariant.
 
 ## Proper time
 S: Proper time is the time measured by a clock carried along a worldline. It's the same for all observers, and it's maximised by straight (unaccelerated) worldlines between two events: the key to the twin paradox.
@@ -553,7 +553,7 @@ SRC: OpenStax, College Physics 2e, section 28.5 "Relativistic Momentum" | second
 SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is relativistic momentum? | p = γmv.
 Q: Why can't a massive object reach c? | Its momentum and energy would become infinite.
-M1#physics-u25-15-q1: At v = 0.6c, p/mv (Newtonian) = | 1.25 | 1 | 0.8 | 1.6 | γ.
+M1#physics-u25-15-q1: At v = 0.6c, p/mv (Newtonian) = | 1.25 | 1.00 | 0.80 | 1.60 | γ.
 M2#physics-u25-15-q2: Particle physicists quote momentum in: | MeV/c or GeV/c | kg m s^{-1} only | Joules | Newtons | Natural units.
 
 ## Mass-energy equivalence
@@ -591,7 +591,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: What does E = mc^{2} mean? | A system's rest mass is equivalent to energy; adding energy increases mass.
 Q: How much energy is the rest mass of an electron? | 0.511 MeV.
 M1#physics-u25-16-q1: The Sun's mass loss rate to radiation is about: | 4 × 10^{9} kg s^{-1} | 4 kg s^{-1} | 4 × 10^{20} kg s^{-1} | 0 | L/c^{2}.
-M2#physics-u25-16-q2: In chemical reactions, mass: | Changes very slightly | Never changes | Changes a lot | Doubles | ~eV per atom.
+M2#physics-u25-16-q2: In chemical reactions, mass: | Changes very slightly | Never changes at all | Changes a lot | Exactly doubles | ~eV per atom.
 
 ## Relativistic energy
 S: A moving object's total energy is its rest energy multiplied by γ. Kinetic energy is the difference between total and rest energy, reducing to ½mv^{2} at low speed but growing without limit as v approaches c.
@@ -768,7 +768,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: Which quantities are invariant for electromagnetic fields? | E^{2} − c^{2}B^{2} and E·B.
 Q: How can magnetism be seen as a relativistic effect? | Length contraction changes charge densities in a moving frame, so a magnetic force in one frame is an electric force in another.
-M1#physics-u25-21-q1: A pure electric field in one frame appears, in a moving frame, as: | Electric plus magnetic fields | Only magnetic | Zero | Gravitational | Field transformation.
+M1#physics-u25-21-q1: A pure electric field in one frame appears, in a moving frame, as: | Electric plus magnetic fields | Only a magnetic field, no E | No field at all | A gravitational field only | Field transformation.
 M2#physics-u25-21-q2: Maxwell's equations are invariant under: | Lorentz transformations | Galilean transformations | Neither | Both | Relativistic.
 
 ## Causality and light cones
@@ -804,7 +804,7 @@ SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman 
 Q: What is the elsewhere region of an event? | Spacelike-separated events that can't be causally connected to it.
 Q: Why does faster-than-light signalling threaten causality? | It would allow effects before causes in some frames, and messages into the past.
 M1#physics-u25-22-q1: Events inside an event's future light cone: | Can be influenced by it | Can't be influenced | Are simultaneous | Are in its past | Timelike future.
-M2#physics-u25-22-q2: Apparent superluminal jet motion is caused by: | Light-travel-time effects for jets moving towards us | Real faster-than-light motion | Lensing | Errors | Geometry.
+M2#physics-u25-22-q2: Apparent superluminal jet motion is caused by: | Light-travel-time effects for jets moving towards us | Genuine faster-than-light motion of the jet material | Gravitational lensing by the host galaxy's mass | Errors in measuring the distance to the source | Geometry.
 
 ## Twin paradox
 S: One twin travels to a distant star at high speed and returns younger than the twin who stayed home. It seems paradoxical because each sees the other's clock run slow, but the situation isn't symmetric: the traveller changes inertial frames.
@@ -881,6 +881,6 @@ SRC: OpenStax, University Physics Volume 3, section 5.8 "Relativistic Momentum" 
 SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: State the relativistic form of Newton's second law. | F = dp/dt with p = γmv.
 Q: Why is synchrotron radiation emitted in a narrow cone? | Relativistic beaming concentrates radiation into an angle ~1/γ around the velocity.
-M1#physics-u25-24-q1: Under constant proper acceleration, speed: | Approaches c asymptotically | Exceeds c | Stays constant | Falls | Hyperbolic motion.
+M1#physics-u25-24-q1: Under constant proper acceleration, speed: | Approaches c asymptotically | Eventually exceeds c | Stays constant at v₀ | Rises then falls to zero | Hyperbolic motion.
 M2#physics-u25-24-q2: Synchrotron radiation power for circular motion scales as: | γ^{4} | γ | γ^{2} | γ^{−1} | Strong γ dependence.
 `;

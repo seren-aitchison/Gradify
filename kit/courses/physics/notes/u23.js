@@ -32,7 +32,7 @@ SRC: OpenStax, College Physics 2e, section 31.3 "Substructure of the Nucleus" | 
 SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What are magic numbers? | Numbers of protons or neutrons (2, 8, 20, 28, 50, 82, 126) giving closed shells and extra stability.
 Q: Which model explains nuclear fission well? | The liquid-drop model.
-M1#physics-u23-01-q1: Doubly magic lead-208 has: | 82 protons and 126 neutrons | 82 neutrons | 126 protons | 208 protons | Both magic.
+M1#physics-u23-01-q1: Doubly magic lead-208 has: | 82 protons and 126 neutrons | 82 neutrons and 126 protons | 126 protons and 82 electrons | 50 protons and 82 neutrons | Both magic.
 M2#physics-u23-01-q2: Isotopes have the same: | Number of protons | Number of neutrons | Mass number | Number of nucleons | Same element.
 
 ## Protons, neutrons and nucleons
@@ -102,7 +102,7 @@ SRC: OpenStax, College Physics 2e, section 31.3 "Substructure of the Nucleus" | 
 SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: How does nuclear radius depend on mass number? | R = r_{0}A^{1/3}.
 Q: Why is nuclear density roughly constant? | The strong force saturates: nucleons interact only with near neighbours, packing like a liquid.
-M1#physics-u23-03-q1: A nucleus with 8 times the nucleons has radius: | 2 times larger | 8 times | 4 times | The same | Cube root.
+M1#physics-u23-03-q1: A nucleus with 8 times the nucleons has radius: | 2 times larger | 8 times larger | 4 times larger | √8 times larger | Cube root.
 M2#physics-u23-03-q2: Nuclear density is about: | 2 × 10^{17} kg m^{-3} | 10^{3} kg m^{-3} | 10^{10} kg m^{-3} | 10^{30} kg m^{-3} | Same for all nuclei.
 
 ## Nuclear binding energy
@@ -137,8 +137,8 @@ SRC: OpenStax, College Physics 2e, section 31.6 "Binding Energy" | secondary | 2
 SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Where does binding energy per nucleon peak? | Near iron and nickel (A ≈ 56–62).
 Q: What do the terms of the semi-empirical mass formula represent? | Volume, surface, Coulomb repulsion, neutron–proton asymmetry and pairing effects.
-M1#physics-u23-04-q1: Fission releases energy because: | Products have higher binding energy per nucleon | Neutrons gain mass | Electrons are released | Mass increases | Moving towards iron.
-M2#physics-u23-04-q2: The Coulomb term reduces binding because: | Protons repel each other | Neutrons attract | Electrons screen | Surface is curved | Electrostatic energy.
+M1#physics-u23-04-q1: Fission releases energy because: | Products have higher binding energy per nucleon | Neutrons gain mass as they cause the fission | Electrons are released and carry off energy | The total mass of the products increases | Moving towards iron.
+M2#physics-u23-04-q2: The Coulomb term reduces binding because: | Protons repel each other | Neutrons attract each other | Electrons screen the nucleus | The nuclear surface is curved | Electrostatic energy.
 
 ## Mass defect
 S: A nucleus weighs less than the sum of its separate protons and neutrons. The missing mass, the mass defect, is the binding energy divided by c^{2}: direct evidence that E = mc^{2}.
@@ -244,7 +244,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why do heavy stable nuclei have more neutrons than protons? | Extra neutrons add nuclear binding without adding Coulomb repulsion.
 Q: How do neutron-rich nuclei decay? | By β^{−} decay, turning a neutron into a proton.
 M1#physics-u23-07-q1: The heaviest element with a practically stable isotope is: | Lead | Uranium | Iron | Bismuth (very long-lived) | Pb-208.
-M2#physics-u23-07-q2: The island of stability is predicted near: | Z ≈ 114–120, N ≈ 184 | Iron | Helium | Z = 1 | Superheavy shell closures.
+M2#physics-u23-07-q2: The island of stability is predicted near: | Z ≈ 114–120, N ≈ 184 | Z ≈ 26, N ≈ 30 (iron) | Z ≈ 2, N ≈ 2 (helium) | Z ≈ 82, N ≈ 126 (lead) | Superheavy shell closures.
 
 ## Radioactive decay
 S: Unstable nuclei spontaneously transform into more stable ones, emitting radiation. Each nucleus decays randomly, but large numbers follow a precise exponential law, characterised by a half-life.
@@ -280,7 +280,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: State the radioactive decay law. | N = N_{0}e^{−λt}.
 Q: How is half-life related to the decay constant? | t_{1/2} = ln 2/λ.
 M1#physics-u23-08-q1: After 3 half-lives, the fraction remaining is: | 1/8 | 1/3 | 1/6 | 1/9 | (1/2)^{3}.
-M2#physics-u23-08-q2: Heating a radioactive sample changes its half-life: | Essentially not at all | By doubling | By halving | Dramatically | Nuclear processes are insensitive.
+M2#physics-u23-08-q2: Heating a radioactive sample changes its half-life: | Essentially not at all | By doubling it | By halving it | Dramatically, by orders of magnitude | Nuclear processes are insensitive.
 M2#physics-u23-08-q3: Why is radioactive decay described as random? | We can't predict when a particular nucleus will decay | Every nucleus decays at the same moment | The half-life changes from one run to the next | Decay depends on temperature | Only the probability per unit time is fixed; individual decays are unpredictable.
 
 ## Alpha, beta and gamma decay
@@ -322,7 +322,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why does beta decay need a neutrino? | Electron energies are continuous; a third particle must carry the missing energy and momentum.
 Q: What stops alpha particles? | Paper, skin or a few centimetres of air.
 M1#physics-u23-09-q1: In β^{−} decay, Z: | Increases by 1 | Decreases by 1 | Stays the same | Decreases by 2 | n → p.
-M2#physics-u23-09-q2: Technetium-99m is useful in medicine because it: | Emits gamma rays with a short half-life | Emits alphas | Is stable | Emits neutrons | 140 keV gamma, 6 h.
+M2#physics-u23-09-q2: Technetium-99m is useful in medicine because it: | Emits gamma rays with a short half-life | Emits alpha particles that kill tumours | Is stable, so it gives no dose at all | Emits neutrons that image soft tissue | 140 keV gamma, 6 h.
 M2#physics-u23-09-q3: Which type of decay doesn't change the proton number? | Gamma decay | Alpha decay | Beta-minus decay | Beta-plus decay | Gamma emission releases energy without changing the nucleus's composition.
 
 ## Decay chains and half-life
@@ -404,7 +404,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What must be conserved in a nuclear reaction equation? | Nucleon number, charge, energy, momentum (and lepton and baryon numbers).
 Q: What was Rutherford's first artificial transmutation? | Nitrogen-14 bombarded by alphas producing oxygen-17 and a proton.
 M1#physics-u23-11-q1: ^{27}Al(n, α)? produces: | ^{24}Na | ^{24}Mg | ^{28}Al | ^{23}Ne | A: 27 + 1 − 4 = 24; Z: 13 − 2 = 11.
-M2#physics-u23-11-q2: A reaction with Q < 0: | Needs a minimum kinetic energy to occur | Releases energy | Is impossible | Has no products | Endothermic threshold.
+M2#physics-u23-11-q2: A reaction with Q < 0: | Needs a minimum kinetic energy to occur | Releases energy as kinetic energy of products | Is impossible at any bombarding energy | Has no products other than gamma rays | Endothermic threshold.
 
 ## Nuclear cross-sections
 S: A cross-section measures how likely a nuclear reaction is, expressed as an effective target area. Cross-sections vary enormously with energy and determine reactor design, shielding and astrophysical reaction rates.
@@ -438,8 +438,8 @@ SRC: OpenStax, University Physics Volume 3, section 10.4 "Nuclear Reactions" | s
 SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is a barn? | A unit of cross-section, 10^{-28} m^{2}.
 Q: Why do slow neutrons often have larger absorption cross-sections? | They spend more time near the nucleus (1/v law).
-M1#physics-u23-12-q1: Xenon-135 matters in reactors because: | Its huge neutron absorption cross-section poisons the chain reaction | It's a fuel | It moderates neutrons | It's stable | Reactor poison.
-M2#physics-u23-12-q2: Reaction rate is proportional to: | Cross-section × flux × number of targets | Mass only | Temperature only | Half-life | R = σΦN.
+M1#physics-u23-12-q1: Xenon-135 matters in reactors because: | Its huge neutron absorption cross-section poisons the chain reaction | It is a fissile fuel that adds to the chain reaction at high power | It moderates neutrons, slowing them down so that they cause fission | It is stable and inert, so it builds up as harmless waste in the fuel | Reactor poison.
+M2#physics-u23-12-q2: Reaction rate is proportional to: | Cross-section × flux × number of targets | Mass of the target material only | Temperature of the target material only | The half-life of the reaction products | R = σΦN.
 
 ## Nuclear scattering
 S: Scattering particles off nuclei reveals nuclear sizes, shapes, forces and excited states. Elastic scattering maps the nucleus's shape; inelastic scattering excites it, and knockout reactions probe individual nucleons.
@@ -473,8 +473,8 @@ SRC: OpenStax, College Physics 2e, section 30.2 "Discovery of the Parts of the A
 SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What does the form factor reveal? | The spatial distribution of charge inside a nucleus (its Fourier transform).
 Q: Why are neutrons good probes of nuclei? | They have no charge, so no Coulomb barrier.
-M1#physics-u23-13-q1: Electron scattering is good for measuring: | Charge distributions | Neutron spins | Half-lives | Fission yields | Electromagnetic probe.
-M2#physics-u23-13-q2: In the optical model, absorption represents: | Flux lost to reactions | Light absorption | Electron capture | Gamma emission | Imaginary potential.
+M1#physics-u23-13-q1: Electron scattering is good for measuring: | Charge distributions | Neutron spin states | Nuclear half-lives | Fission product yields | Electromagnetic probe.
+M2#physics-u23-13-q2: In the optical model, absorption represents: | Flux lost to reactions | Absorption of visible light | Electron capture by the nucleus | Emission of gamma rays | Imaginary potential.
 
 ## Nuclear fission
 S: In fission, a heavy nucleus such as uranium-235 splits into two medium nuclei plus neutrons, releasing about 200 MeV. The extra neutrons can trigger further fissions, enabling reactors and nuclear weapons.
@@ -508,7 +508,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why does U-235 fission with slow neutrons but U-238 doesn't? | U-235 gains extra pairing energy on absorbing a neutron, exceeding its fission barrier.
 Q: Why are delayed neutrons important? | They slow the reactor's response enough to make it controllable.
 M1#physics-u23-14-q1: Energy released per U-235 fission is about: | 200 MeV | 17.6 MeV | 2 MeV | 1 GeV | Typical.
-M2#physics-u23-14-q2: Who explained fission theoretically? | Meitner and Frisch | Hahn alone | Fermi | Bohr only | 1939.
+M2#physics-u23-14-q2: Who explained fission theoretically? | Meitner and Frisch | Hahn and Strassmann | Fermi and Segrè | Bohr and Wheeler | 1939.
 
 ## Nuclear fusion
 S: Fusion joins light nuclei into heavier ones, releasing energy because the products are more tightly bound. It powers the Sun and stars and could provide abundant clean energy on Earth, if the plasma can be confined long enough.
@@ -582,7 +582,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What does k = 1 mean? | Each generation has the same number of neutrons: a steady chain reaction.
 Q: Why are delayed neutrons essential for reactor control? | They lengthen the effective generation time from ~0.1 ms to ~0.1 s.
 M1#physics-u23-16-q1: A subcritical assembly has: | k < 1 | k = 1 | k > 1 | k = 0 | Dies out.
-M2#physics-u23-16-q2: Neutron reflectors reduce critical mass by: | Returning escaping neutrons | Absorbing neutrons | Heating fuel | Adding fuel | Less leakage.
+M2#physics-u23-16-q2: Neutron reflectors reduce critical mass by: | Returning escaping neutrons | Absorbing excess neutrons | Heating the fuel further | Adding more fissile fuel | Less leakage.
 
 ## Nuclear reactors
 S: A nuclear reactor sustains a controlled fission chain reaction, using the heat to make steam and generate electricity. Its core contains fuel, a moderator, control rods and coolant, surrounded by shielding and containment.
@@ -620,8 +620,8 @@ SRC: OpenStax, College Physics 2e, section 32.6 "Fission" | secondary | 2022 | h
 SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What does a moderator do? | Slows fast neutrons to thermal energies where U-235 fission is likely.
 Q: Why must cooling continue after shutdown? | Radioactive fission products keep producing decay heat.
-M1#physics-u23-17-q1: Most commercial reactors are: | Pressurised water reactors | Fast breeders | Fusion reactors | Molten salt | PWRs.
-M2#physics-u23-17-q2: Control rods contain: | Neutron absorbers like boron | Uranium | Water | Graphite | Absorb neutrons.
+M1#physics-u23-17-q1: Most commercial reactors are: | Pressurised water reactors | Fast breeder reactors | Fusion reactors | Molten salt reactors | PWRs.
+M2#physics-u23-17-q2: Control rods contain: | Neutron absorbers like boron | Enriched uranium-235 fuel | Light water as a moderator | Graphite as a moderator | Absorb neutrons.
 
 ## Neutron moderation
 S: Fission neutrons are born fast (~2 MeV) but U-235 fissions far more readily with slow (thermal, ~0.025 eV) neutrons. A moderator slows them through elastic collisions with light nuclei.
@@ -657,7 +657,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why are light nuclei good moderators? | Elastic collisions with similar-mass nuclei transfer the most energy.
 Q: Why can heavy-water reactors use natural uranium? | Heavy water absorbs very few neutrons while still moderating well.
 M1#physics-u23-18-q1: The best slowing per collision is with: | Hydrogen | Carbon | Lead | Uranium | Equal masses.
-M2#physics-u23-18-q2: Thermal neutrons at room temperature have energy about: | 0.025 eV | 2 MeV | 1 keV | 1 eV | k_{B}T.
+M2#physics-u23-18-q2: Thermal neutrons at room temperature have energy about: | 0.025 eV | 2 MeV | 1 keV | 0.25 eV | k_{B}T.
 
 ## Nuclear energy and power
 S: Nuclear power generates about 10% of the world's electricity with very low carbon emissions. Its strengths are reliability and energy density; its challenges are cost, waste, proliferation and public perception.
@@ -693,7 +693,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why is nuclear power low-carbon? | Fission produces no CO_{2}; lifecycle emissions come mainly from construction and mining.
 Q: What fraction of world electricity is nuclear? | About 10%.
 M1#physics-u23-19-q1: Uranium enrichment increases the fraction of: | U-235 | U-238 | Pu-239 | Thorium | 0.7% → 3–5%.
-M2#physics-u23-19-q2: A key advantage of nuclear power is: | High energy density and steady output | Zero waste | Low capital cost | Instant construction | Baseload.
+M2#physics-u23-19-q2: A key advantage of nuclear power is: | High energy density and steady output | Zero radioactive waste of any kind | Low capital cost of building plants | Very quick construction of new plants | Baseload.
 
 ## Radiation detection
 S: Radiation detectors turn invisible ionising radiation into measurable signals by collecting the charge or light it produces. Different detectors suit different radiations, energies and purposes, from Geiger counters to giant neutrino observatories.
@@ -731,7 +731,7 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 Q: Why can't a Geiger counter measure particle energy? | Every event triggers a full avalanche of the same size.
 Q: Which detector gives the best gamma-ray energy resolution? | High-purity germanium.
 M1#physics-u23-20-q1: Scintillators detect radiation by: | Emitting light when excited | Collecting gas ions | Changing colour permanently | Heating | Fluorescence.
-M2#physics-u23-20-q2: Background radiation should be measured because: | It must be subtracted from source counts | It's zero | It's dangerous | It calibrates energy | Correction.
+M2#physics-u23-20-q2: Background radiation should be measured because: | It must be subtracted from source counts | It's zero inside a laboratory | It's dangerous at normal levels | It's used to calibrate the energy | Correction.
 
 ## Radiation shielding
 S: Shielding reduces radiation exposure by placing material between the source and people. The right material depends on the radiation: thin layers stop alphas and betas, dense materials attenuate gamma rays, and hydrogen-rich materials slow neutrons.
@@ -837,7 +837,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is the Larmor frequency? | The precession frequency of nuclear spins in a field, f = γB/(2π).
 Q: How does MRI locate signals in space? | Magnetic field gradients make the resonance frequency depend on position.
 M1#physics-u23-23-q1: T_{2} relaxation describes: | Loss of phase coherence among spins | Return of longitudinal magnetisation | Heating | Field strength | Spin–spin dephasing.
-M2#physics-u23-23-q2: Chemical shifts in NMR come from: | Electron shielding of nuclei | Nuclear mass | Temperature | Gravity | Local electronic environment.
+M2#physics-u23-23-q2: Chemical shifts in NMR come from: | Electron shielding of nuclei | The mass of the nuclei | The sample temperature | Gravity acting on nuclei | Local electronic environment.
 
 ## Nuclear astrophysics
 S: Nuclear astrophysics explains how stars shine and how the chemical elements were made. Hydrogen and helium came from the Big Bang; heavier elements were forged in stars, supernovae and neutron-star mergers.
@@ -875,7 +875,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Where were most elements heavier than iron made? | By neutron capture: the s-process in giant stars and the r-process in neutron-star mergers and some supernovae.
 Q: What did Big Bang nucleosynthesis produce? | Mostly hydrogen and helium-4, with traces of deuterium, helium-3 and lithium-7.
 M1#physics-u23-24-q1: The triple-alpha process produces: | Carbon-12 | Iron-56 | Gold | Helium-4 | 3 ⁴He → ¹²C.
-M2#physics-u23-24-q2: GW170817 confirmed that neutron-star mergers make: | r-process elements like gold | Helium only | Hydrogen | Nothing | Kilonova.
+M2#physics-u23-24-q2: GW170817 confirmed that neutron-star mergers make: | r-process elements like gold | Helium only, from fusion | Hydrogen, from neutron decay | Iron only, from silicon burning | Kilonova.
 
 ## Nuclear waste and radiation safety
 S: Nuclear technology produces radioactive waste and exposes people to radiation, so it's governed by strict safety principles. Understanding doses, risks and waste management lets these be weighed honestly against the benefits.
@@ -916,5 +916,5 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What is the difference between gray and sievert? | Gray measures absorbed energy per kg; sievert weights it for biological effect.
 Q: How is high-level waste to be disposed of long term? | Deep geological repositories that isolate it for tens of thousands of years.
 M1#physics-u23-25-q1: Typical annual natural background dose is about: | 2–3 mSv | 2 Sv | 0.02 mSv | 200 mSv | Radon dominates.
-M2#physics-u23-25-q2: Alpha radiation has a high weighting factor because: | It deposits energy densely, damaging DNA heavily | It penetrates deeply | It's a photon | It's uncharged | High LET.
+M2#physics-u23-25-q2: Alpha radiation has a high weighting factor because: | It deposits energy densely, damaging DNA heavily | It penetrates deeply into the body's tissues | It is a high-energy photon, like gamma rays | It is uncharged, so it passes through cells | High LET.
 `;

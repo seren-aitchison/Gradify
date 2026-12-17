@@ -36,7 +36,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: What are orbital elements? | Six numbers describing an orbit's size, shape, orientation and position.
 Q: What causes the Kirkwood gaps? | Orbital resonances with Jupiter clearing those regions of the asteroid belt.
 M1#physics-u30-01-q1: Pluto and Neptune are in a: | 3:2 resonance | 1:1 resonance | 2:1 resonance | No resonance | Pluto orbits twice per three Neptune orbits.
-M2#physics-u30-01-q2: Milankovitch cycles are variations in Earth's: | Orbit and tilt, affecting climate | Rotation speed only | Magnetic field | Core temperature | Ice ages.
+M2#physics-u30-01-q2: Milankovitch cycles are variations in Earth's: | Orbit and tilt, affecting climate | Rotation speed only, affecting day length | Magnetic field strength and direction | Core temperature, affecting volcanism | Ice ages.
 
 ## Stellar structure and evolution
 S: Stars are balls of plasma held up by pressure against gravity, powered by nuclear fusion in their cores. Their mass decides how bright they shine, how long they live, and whether they end as white dwarfs, neutron stars or black holes.
@@ -111,8 +111,8 @@ SRC: OpenStax, Astronomy 2e, section 21.1 "Star Formation" | secondary | 2022 | 
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is the Jeans mass? | The minimum mass a cloud needs for gravity to overcome thermal pressure and collapse.
 Q: What is a brown dwarf? | An object too low in mass (< 0.08 M_{⊙}) to sustain hydrogen fusion.
-M1#physics-u30-03-q1: Stars form in: | Cold, dense molecular clouds | Hot ionised gas | Black holes | Planetary nebulae | 10–20 K.
-M2#physics-u30-03-q2: Bipolar outflows from protostars are driven by: | Accretion discs and magnetic fields | Supernovae | Fusion | Planets | Jets.
+M1#physics-u30-03-q1: Stars form in: | Cold, dense molecular clouds | Hot, ionised interstellar gas | The discs around black holes | Expanding planetary nebulae | 10–20 K.
+M2#physics-u30-03-q2: Bipolar outflows from protostars are driven by: | Accretion discs and magnetic fields | Nearby supernova explosions | Nuclear fusion in the core | Orbiting giant planets | Jets.
 
 ## Hydrostatic equilibrium in stars
 S: A stable star balances the inward pull of gravity with the outward push of pressure at every depth. This balance sets the central pressure and temperature and keeps stars stable for billions of years.
@@ -149,7 +149,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: What balances gravity in a main-sequence star? | The gas (and radiation) pressure gradient.
 Q: Why do stars have negative heat capacity? | Losing energy makes them contract, converting gravitational energy so their temperature rises.
 M1#physics-u30-04-q1: The Sun's central temperature is about: | 15 million K | 5800 K | 1 million K | 1 billion K | Core.
-M2#physics-u30-04-q2: The virial theorem relates: | Thermal and gravitational energies | Mass and luminosity | Temperature and colour | Rotation and magnetism | 2K + U = 0.
+M2#physics-u30-04-q2: The virial theorem relates: | Thermal and gravitational energies | Mass and luminosity of stars | Temperature and colour of stars | Rotation and magnetic field strength | 2K + U = 0.
 
 ## Nuclear fusion in stars
 S: Stars shine by fusing light nuclei into heavier ones in their cores. Hydrogen fusion powers the main sequence; later stages fuse helium, carbon and beyond, forging the elements up to iron.
@@ -262,7 +262,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: What defines a main-sequence star? | Core hydrogen fusion into helium.
 Q: What determines a star's position on the main sequence? | Mainly its mass.
 M1#physics-u30-07-q1: The most common stars in the Milky Way are: | Red dwarfs | Blue giants | Sun-like stars | White dwarfs | M dwarfs.
-M2#physics-u30-07-q2: The HR diagram plots: | Luminosity against temperature | Mass against radius | Age against distance | Colour against mass | Hertzsprung–Russell.
+M2#physics-u30-07-q2: The HR diagram plots: | Luminosity against temperature | Mass against stellar radius | Age against distance from us | Colour against stellar mass | Hertzsprung–Russell.
 
 ## Red giants and supergiants
 S: When a star exhausts hydrogen in its core, the core contracts and heats while the outer layers swell enormously and cool. It becomes a red giant, or for massive stars a supergiant, hundreds to a thousand times larger than the Sun.
@@ -299,7 +299,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: Why does a star become a red giant? | Core hydrogen runs out; shell burning makes the envelope expand and cool.
 Q: What is the helium flash? | Explosive ignition of helium in a degenerate core of a low-mass red giant.
 M1#physics-u30-08-q1: Betelgeuse is a: | Red supergiant | White dwarf | Main-sequence star | Neutron star | Orion.
-M2#physics-u30-08-q2: AGB stars are important for producing: | s-process elements | Iron | Hydrogen | Uranium only | Slow neutron capture.
+M2#physics-u30-08-q2: AGB stars are important for producing: | s-process elements | Iron-peak elements | Primordial hydrogen | r-process uranium | Slow neutron capture.
 
 ## White dwarfs
 S: A white dwarf is the hot, dense core left behind when a low- or medium-mass star dies. About the size of Earth but with roughly the Sun's mass, it's held up by electron degeneracy pressure and slowly cools for billions of years.
@@ -336,7 +336,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: What supports a white dwarf? | Electron degeneracy pressure.
 Q: Why are white dwarfs useful for dating the galaxy? | Their predictable cooling ages the oldest stellar populations.
 M1#physics-u30-09-q1: A typical white dwarf is about the size of: | Earth | The Sun | Jupiter | A city | ~7000 km.
-M2#physics-u30-09-q2: Type Ia supernovae come from: | White dwarfs exceeding (or near) the Chandrasekhar limit | Massive star collapse | Neutron star mergers only | Planets | Thermonuclear.
+M2#physics-u30-09-q2: Type Ia supernovae come from: | White dwarfs exceeding (or near) the Chandrasekhar limit | Core collapse of massive stars above 8 solar masses | Neutron star mergers only, in close binary systems | Planets falling into their host stars as they age | Thermonuclear.
 
 ## Neutron stars
 S: A neutron star is the collapsed core of a massive star: about 1.4–2 solar masses packed into a sphere ~20–25 km across. Supported by neutron degeneracy and nuclear forces, it's the densest matter known outside black holes.
@@ -372,7 +372,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: What supports a neutron star? | Neutron degeneracy pressure and repulsive nuclear forces.
 Q: What is a magnetar? | A neutron star with an extremely strong magnetic field (~10^{10}–10^{11} T).
 M1#physics-u30-10-q1: A neutron star's radius is about: | 12 km | 1000 km | 1 km | 7000 km | Tiny.
-M2#physics-u30-10-q2: The maximum neutron star mass is about: | 2–2.3 solar masses | 1.4 | 10 | 0.5 | TOV limit.
+M2#physics-u30-10-q2: The maximum neutron star mass is about: | 2–2.3 solar masses | 1.4 solar masses | 10 solar masses | 0.5 solar masses | TOV limit.
 
 ## Pulsars
 S: Pulsars are rotating neutron stars that sweep beams of radiation across Earth like a lighthouse, producing extremely regular pulses. They're precise cosmic clocks used to test gravity and detect gravitational waves.
@@ -410,7 +410,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: Who discovered pulsars? | Jocelyn Bell Burnell (with Antony Hewish), 1967.
 Q: What are millisecond pulsars? | Old pulsars spun up by accretion from a companion, rotating hundreds of times per second.
 M1#physics-u30-11-q1: The first exoplanets were found around: | A pulsar | The Sun | A white dwarf | A red giant | 1992.
-M2#physics-u30-11-q2: Pulsar timing arrays search for: | Nanohertz gravitational waves | Dark matter only | Neutrinos | Exoplanet atmospheres | Supermassive BH binaries.
+M2#physics-u30-11-q2: Pulsar timing arrays search for: | Nanohertz gravitational waves | Dark matter particles only | Neutrinos from supernovae | Exoplanet atmospheres | Supermassive BH binaries.
 
 ## Black holes
 S: Black holes are regions where gravity is so strong that nothing escapes. Astronomers find them as stellar remnants in binaries, as giants at the centres of galaxies, and through gravitational waves when they merge.
@@ -446,8 +446,8 @@ SRC: OpenStax, Astronomy 2e, section 24.6 "Evidence for Black Holes" | secondary
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: How are stellar black holes detected? | In X-ray binaries, via gravitational waves, and from companions' orbits.
 Q: What is the M–σ relation? | Correlation between supermassive black hole mass and host galaxy bulge velocity dispersion.
-M1#physics-u30-12-q1: The EHT imaged black holes using: | Very-long-baseline radio interferometry | Optical telescopes | X-rays only | Neutrinos | Earth-sized virtual telescope.
-M2#physics-u30-12-q2: A tidal disruption event is: | A star torn apart by a black hole | A supernova | A merger | A pulsar glitch | Spaghettification.
+M1#physics-u30-12-q1: The EHT imaged black holes using: | Very-long-baseline radio interferometry | Large optical telescopes with adaptive optics | X-ray telescopes in Earth orbit only | Neutrino detectors under the Antarctic ice | Earth-sized virtual telescope.
+M2#physics-u30-12-q2: A tidal disruption event is: | A star torn apart by a black hole | A supernova in a distant galaxy | A merger of two neutron stars | A sudden glitch in a pulsar | Spaghettification.
 
 ## Supernovae
 S: Supernovae are stellar explosions briefly outshining entire galaxies. They come from collapsing massive stars or exploding white dwarfs, scatter heavy elements, trigger star formation, and serve as cosmic distance markers.
@@ -525,8 +525,8 @@ SRC: OpenStax, Astronomy 2e, section 23.6 "The Mystery of the Gamma-Ray Bursts" 
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What was special about GW170817? | First event seen in both gravitational waves and electromagnetic radiation, a neutron-star merger.
 Q: What is a kilonova? | A transient powered by radioactive decay of r-process elements made in a neutron-star merger.
-M1#physics-u30-14-q1: GW170817 confirmed short gamma-ray bursts come from: | Neutron-star mergers | Supernovae | Pulsars | White dwarfs | 1.7 s delay.
-M2#physics-u30-14-q2: Kilonovae produce: | Heavy r-process elements like gold | Only helium | Hydrogen | Iron only | Rapid neutron capture.
+M1#physics-u30-14-q1: GW170817 confirmed short gamma-ray bursts come from: | Neutron-star mergers | Core-collapse supernovae | Isolated pulsars | Accreting white dwarfs | 1.7 s delay.
+M2#physics-u30-14-q2: Kilonovae produce: | Heavy r-process elements like gold | Only helium, by hydrogen fusion | Hydrogen, by neutron decay | Iron only, by silicon burning | Rapid neutron capture.
 
 ## Binary star systems
 S: Most stars are in binary or multiple systems. Binaries are essential for measuring stellar masses, and when stars interact by transferring mass, they produce novae, supernovae, X-ray sources and gravitational-wave sources.
@@ -563,8 +563,8 @@ SRC: OpenStax, Astronomy 2e, section 23.5 "The Evolution of Binary Star Systems"
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: Why are binaries important for stellar physics? | Their orbits give stellar masses directly.
 Q: What is Roche lobe overflow? | Mass transfer when a star expands beyond its Roche lobe, spilling matter through L1 to its companion.
-M1#physics-u30-15-q1: Eclipsing binaries give: | Stellar radii and inclinations | Only colours | Temperatures only | Nothing | Light curves.
-M2#physics-u30-15-q2: The Algol paradox was solved by: | Mass transfer between the stars | New physics | Measurement errors | Dark matter | Binary evolution.
+M1#physics-u30-15-q1: Eclipsing binaries give: | Stellar radii and inclinations | Only the stars' colours | Surface temperatures only | Nothing beyond their periods | Light curves.
+M2#physics-u30-15-q2: The Algol paradox was solved by: | Mass transfer between the stars | New physics in stellar cores | Errors in measuring the masses | Dark matter in the binary system | Binary evolution.
 
 ## Accretion discs
 S: When gas falls towards a star or black hole with angular momentum, it forms a flattened, rotating accretion disc. Friction and turbulence heat the gas as it spirals inward, making accretion the most efficient power source in the universe after matter–antimatter annihilation.
@@ -601,7 +601,7 @@ SRC: OpenStax, Astronomy 2e, section 23.5 "The Evolution of Binary Star Systems"
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: How efficient is accretion onto black holes? | Between about 6% and 42% of rest-mass energy.
 Q: What transports angular momentum in accretion discs? | Turbulence from the magnetorotational instability.
-M1#physics-u30-16-q1: The Eddington luminosity is set by: | Radiation pressure balancing gravity | Fusion | Disc size | Rotation | L_{Edd} ∝ M.
+M1#physics-u30-16-q1: The Eddington luminosity is set by: | Radiation pressure balancing gravity | The rate of nuclear fusion in the core | The physical size of the accretion disc | The rotation rate of the central object | L_{Edd} ∝ M.
 M2#physics-u30-16-q2: Accretion discs around stellar black holes glow mainly in: | X-rays | Radio | Infrared only | Ultraviolet only | Millions of K.
 
 ## Exoplanets
@@ -642,8 +642,8 @@ SRC: OpenStax, Astronomy 2e, section 21.5 "Exoplanets Everywhere: What We Are Le
 SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge University Press | secondary | 2010
 Q: How does the transit method find planets? | By detecting periodic dips in a star's brightness as a planet crosses it.
 Q: What was the first exoplanet found around a Sun-like star? | 51 Pegasi b (1995), a hot Jupiter.
-M1#physics-u30-17-q1: The radial velocity method measures: | A planet's minimum mass | Its radius | Its temperature | Its atmosphere | Star wobble.
-M2#physics-u30-17-q2: The most common known planet types are: | Super-Earths and mini-Neptunes | Hot Jupiters | Earth twins | Gas giants like Saturn | Kepler statistics.
+M1#physics-u30-17-q1: The radial velocity method measures: | A planet's minimum mass | A planet's radius | A planet's temperature | A planet's atmosphere | Star wobble.
+M2#physics-u30-17-q2: The most common known planet types are: | Super-Earths and mini-Neptunes | Hot Jupiters on short orbits | Earth twins in habitable zones | Gas giants like Saturn | Kepler statistics.
 
 ## Planetary systems
 S: Planetary systems form from discs of gas and dust around young stars. Their architectures, from our Solar System to compact multi-planet systems, record how planets grow, migrate and interact.
@@ -681,7 +681,7 @@ SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge U
 Q: What is core accretion? | Formation of giant planets by building a solid core that then captures gas.
 Q: What is the snow line? | The distance from a young star beyond which water ice can condense.
 M1#physics-u30-18-q1: Hot Jupiters probably reached small orbits by: | Migration | Forming there | Collisions only | Capture from other stars | Disc interactions.
-M2#physics-u30-18-q2: ALMA images of HL Tauri showed: | Rings and gaps in a protoplanetary disc | A black hole | A supernova | Exoplanet atmospheres | Planet formation.
+M2#physics-u30-18-q2: ALMA images of HL Tauri showed: | Rings and gaps in a protoplanetary disc | A supermassive black hole's shadow | The remnant of a recent supernova | The atmospheres of hot exoplanets | Planet formation.
 
 ## Interstellar medium
 S: The interstellar medium (ISM) is the gas, dust, cosmic rays and magnetic fields between the stars. It's the reservoir from which stars form and into which they return enriched material, in a cycle that drives galactic evolution.
@@ -790,7 +790,7 @@ SRC: OpenStax, Astronomy 2e, section 20.3 "Cosmic Dust" | secondary | 2022 | htt
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is interstellar extinction? | Dimming of starlight by dust absorption and scattering, stronger at shorter wavelengths.
 Q: How does dust reveal magnetic fields? | Aligned grains polarise starlight and their own emission.
-M1#physics-u30-21-q1: Interstellar dust makes stars look: | Redder and dimmer | Bluer | Brighter | Unchanged | Reddening.
+M1#physics-u30-21-q1: Interstellar dust makes stars look: | Redder and dimmer | Bluer and dimmer | Redder and brighter | Unchanged | Reddening.
 M2#physics-u30-21-q2: Dust re-emits absorbed starlight mainly in the: | Infrared | Ultraviolet | X-ray | Gamma ray | Cool grains.
 
 ## Nebulae
@@ -827,7 +827,7 @@ SRC: OpenStax, Astronomy 2e, section 20.2 "Interstellar Gas" | secondary | 2022 
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What powers an emission nebula? | UV light from hot young stars ionising the gas.
 Q: What is a planetary nebula? | A glowing shell of gas ejected by a dying low-mass star, ionised by its hot core.
-M1#physics-u30-22-q1: Reflection nebulae look blue because: | Dust scatters blue light more | They're hot | They emit Hα | They contain oxygen | Scattering.
+M1#physics-u30-22-q1: Reflection nebulae look blue because: | Dust scatters blue light more | They're hotter than other nebulae | They emit strongly in Hα light | They contain ionised oxygen gas | Scattering.
 M2#physics-u30-22-q2: The Crab Nebula is a: | Supernova remnant | Planetary nebula | H II region | Dark nebula | SN 1054.
 
 ## Star clusters
@@ -864,7 +864,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: How is a cluster's age found? | From the main-sequence turn-off point on its HR diagram.
 Q: How do open and globular clusters differ? | Open: young, loose, in the disc. Globular: old, dense, in the halo.
 M1#physics-u30-23-q1: The Pleiades is a: | Young open cluster | Globular cluster | Galaxy | Nebula only | Seven Sisters.
-M2#physics-u30-23-q2: Globular clusters are about: | 10–13 billion years old | 1 million years | 100 million years | 1 billion years | Oldest stars.
+M2#physics-u30-23-q2: Globular clusters are about: | 10–13 billion years old | About 1 million years old | About 100 million years old | About 1 billion years old | Oldest stars.
 
 ## Galaxies and galaxy formation
 S: Galaxies are vast systems of stars, gas, dust and dark matter bound by gravity. They formed as gas cooled within dark matter haloes that grew from tiny density fluctuations, merging and evolving over 13 billion years.
@@ -1051,7 +1051,7 @@ SRC: OpenStax, Astronomy 2e, section 27.1 "Quasars" | secondary | 2022 | https:/
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What did Schmidt discover about 3C 273? | Its spectrum was highly redshifted, implying great distance and enormous luminosity.
 Q: What is the Lyman-alpha forest? | Many absorption lines in quasar spectra from intergalactic hydrogen clouds at different redshifts.
-M1#physics-u30-28-q1: Rapid quasar variability implies: | A very compact emitting region | Large size | Nearby objects | Errors | Light-travel time.
+M1#physics-u30-28-q1: Rapid quasar variability implies: | A very compact emitting region | A very large emitting region | That quasars are nearby objects | Errors in the brightness data | Light-travel time.
 M2#physics-u30-28-q2: Quasars were most common around redshift: | 2–3 | 0 | 20 | 0.1 | Quasar era.
 
 ## Gravitational lensing
@@ -1091,7 +1091,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: What is weak lensing used for? | Mapping dark matter statistically from small distortions of many background galaxies.
 Q: What is Earendel? | A very distant individual star at z ≈ 6.2, magnified by lensing.
 M1#physics-u30-29-q1: The Einstein Cross is an example of: | Strong lensing | Weak lensing | Microlensing | A supernova | Four quasar images.
-M2#physics-u30-29-q2: Euclid's main goal is to study: | Dark matter and dark energy via lensing and clustering | Exoplanets | The Sun | Comets | Cosmology.
+M2#physics-u30-29-q2: Euclid's main goal is to study: | Dark matter and dark energy via lensing and clustering | The atmospheres of exoplanets around nearby stars | The Sun's corona and the origin of the solar wind | The composition of comets in the outer Solar System | Cosmology.
 
 ## High-energy astrophysics
 S: High-energy astrophysics studies X-rays, gamma rays, cosmic rays and neutrinos from the most violent places in the universe: black holes, neutron stars, supernovae and gamma-ray bursts.
@@ -1127,7 +1127,7 @@ SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd e
 Q: What are gamma-ray bursts? | Brief, extremely energetic flashes from collapsing massive stars or merging neutron stars.
 Q: How do ground-based gamma-ray telescopes detect photons? | By imaging Cherenkov light from particle showers they create in the atmosphere.
 M1#physics-u30-30-q1: Long gamma-ray bursts come from: | Collapsing massive stars | Neutron-star mergers | Comets | Planets | Collapsars.
-M2#physics-u30-30-q2: Synchrotron radiation comes from: | Relativistic electrons in magnetic fields | Hot gas | Nuclear decay | Molecules | Non-thermal.
+M2#physics-u30-30-q2: Synchrotron radiation comes from: | Relativistic electrons in magnetic fields | Hot, dense gas in thermal equilibrium | Radioactive decay of atomic nuclei | Molecules changing rotational state | Non-thermal.
 
 ## Cosmic rays
 S: Cosmic rays are high-energy charged particles, mostly protons and nuclei, arriving from space. They span energies from MeV to beyond 10^{20} eV, far exceeding any human accelerator, and their origins are still partly mysterious.
@@ -1238,7 +1238,7 @@ SRC: OpenStax, Astronomy 2e, section 24.7 "Gravitational Wave Astronomy" | secon
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What are gravitational-wave "standard sirens"? | Mergers whose gravitational-wave signals give distances directly, for measuring cosmic expansion.
 Q: What did GW190521 reveal? | A black hole merger with components in the pair-instability mass gap.
-M1#physics-u30-33-q1: Third-generation detectors planned include: | Einstein Telescope and Cosmic Explorer | Hubble | JWST | ALMA | Next-gen interferometers.
+M1#physics-u30-33-q1: Third-generation detectors planned include: | Einstein Telescope and Cosmic Explorer | The Hubble Space Telescope's successor | The James Webb Space Telescope | The ALMA array in Chile | Next-gen interferometers.
 M2#physics-u30-33-q2: Improving strain sensitivity 2 times increases detection volume by: | 8 | 2 | 4 | 16 | Cube.
 
 ## Multi-messenger astronomy
@@ -1279,6 +1279,6 @@ SRC: OpenStax, Astronomy 2e, section 23.6 "The Mystery of the Gamma-Ray Bursts" 
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is multi-messenger astronomy? | Combining observations of light, gravitational waves, neutrinos and cosmic rays from the same sources.
 Q: Why did neutrinos from SN 1987A arrive before the light? | They escaped immediately, while light took hours to break out of the star.
-M1#physics-u30-34-q1: GW170817 was observed in: | Gravitational waves and across the electromagnetic spectrum | Neutrinos only | Radio only | Cosmic rays | Multi-messenger.
+M1#physics-u30-34-q1: GW170817 was observed in: | Gravitational waves and across the electromagnetic spectrum | Neutrinos only, at the IceCube and Super-K detectors | Radio waves only, by large single-dish telescopes | Cosmic rays only, at high-altitude air-shower arrays | Multi-messenger.
 M2#physics-u30-34-q2: SNEWS provides early alerts using: | Supernova neutrinos | Gravitational waves only | Optical telescopes | Radio | Neutrino burst.
 `;

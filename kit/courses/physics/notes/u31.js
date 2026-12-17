@@ -33,7 +33,7 @@ SRC: OpenStax, Astronomy 2e, section 29.2 "A Model of the Universe" | secondary 
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is the particle horizon? | The maximum distance from which light could have reached us since the Big Bang.
 Q: How old is the universe? | About 13.8 billion years.
-M1#physics-u31-01-q1: The radius of the observable universe is about: | 46 billion light-years | 13.8 billion | 100 million | Infinite | Comoving.
+M1#physics-u31-01-q1: The radius of the observable universe is about: | 46 billion light-years | 13.8 billion light-years | 100 million light-years | 4.6 billion light-years | Comoving.
 M2#physics-u31-01-q2: Ordinary matter makes up about what fraction of the universe's energy? | 5% | 27% | 68% | 50% | Baryons.
 
 ## Cosmological principles
@@ -179,7 +179,7 @@ SRC: OpenStax, Astronomy 2e, section 26.4 "The Extragalactic Distance Scale" | s
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is luminosity distance? | The distance inferred from observed flux and known luminosity, F = L/(4πd_{L}^{2}).
 Q: Why do very distant galaxies appear larger than intermediate ones? | Angular diameter distance decreases beyond z ≈ 1.6: we see them when the universe was smaller.
-M1#physics-u31-05-q1: A galaxy at z = 2 emitted light when the universe was: | 1/3 its current size | Half its size | Twice its size | The same size | 1/(1 + z).
+M1#physics-u31-05-q1: A galaxy at z = 2 emitted light when the universe was: | 1/3 its current size | 1/2 its current size | Twice its current size | 1/4 its current size | 1/(1 + z).
 M2#physics-u31-05-q2: Type Ia supernovae are used as: | Standard candles | Standard rulers | Clocks | Lenses | Known luminosity.
 
 ## Friedmann–Lemaître–Robertson–Walker models
@@ -220,7 +220,7 @@ SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity
 Q: What does the equation of state parameter w describe? | The ratio of pressure to energy density for a cosmic component.
 Q: When did cosmic acceleration begin? | About 5 billion years ago (z ≈ 0.6–0.7 for onset of acceleration; Λ dominance near z ≈ 0.3).
 M1#physics-u31-06-q1: A matter-dominated universe expands as: | t^{2/3} | t^{1/2} | e^{Ht} | t | Einstein–de Sitter.
-M2#physics-u31-06-q2: Dark energy as a cosmological constant has w = : | −1 | 0 | ⅓ | 1 | Negative pressure.
+M2#physics-u31-06-q2: Dark energy as a cosmological constant has w = : | −1 | 0 | ⅓ | −⅓ | Negative pressure.
 
 ## Big Bang cosmology
 S: The Big Bang theory states that the universe began about 13.8 billion years ago in an extremely hot, dense state and has been expanding and cooling ever since. It's supported by the expansion, the CMB, light element abundances and cosmic evolution.
@@ -299,7 +299,7 @@ SRC: OpenStax, Astronomy 2e, section 29.4 "The Cosmic Microwave Background" | se
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: Why is the CMB a blackbody? | The early universe was in thermal equilibrium, and expansion preserves the blackbody shape while lowering the temperature.
 Q: What does the first acoustic peak's position tell us? | The universe is spatially flat.
-M1#physics-u31-08-q1: The CMB was discovered by: | Penzias and Wilson | Hubble | COBE | Planck | 1965.
+M1#physics-u31-08-q1: The CMB was discovered by: | Penzias and Wilson | Hubble and Humason | Alpher and Herman | Dicke and Peebles | 1965.
 M2#physics-u31-08-q2: CMB anisotropies are about: | 1 part in 10^{5} | 1% | 10% | 1 part in 10^{12} | Tiny.
 
 ## Primordial nucleosynthesis
@@ -336,7 +336,7 @@ SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Pres
 Q: What did Big Bang nucleosynthesis produce? | Hydrogen, helium-4 (~25% by mass), deuterium, helium-3 and traces of lithium-7.
 Q: Why couldn't BBN make heavier elements? | No stable nuclei at mass 5 or 8, and the universe cooled too fast.
 M1#physics-u31-09-q1: The primordial helium mass fraction is about: | 25% | 75% | 2% | 50% | Y_{p}.
-M2#physics-u31-09-q2: The lithium problem is that observed lithium-7 is: | About three times lower than predicted | Higher | Absent | Exactly right | Unresolved.
+M2#physics-u31-09-q2: The lithium problem is that observed lithium-7 is: | About three times lower than predicted | About three times higher than predicted | Completely absent from old stars | Exactly the amount predicted | Unresolved.
 
 ## Structure formation
 S: Galaxies, clusters and the cosmic web grew from tiny density fluctuations in the early universe, amplified by gravity over billions of years. Dark matter provided the scaffolding; ordinary matter fell in and formed stars.
@@ -370,8 +370,8 @@ SRC: OpenStax, Astronomy 2e, section 28.5 "The Formation and Evolution of Galaxi
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What seeded cosmic structure? | Quantum fluctuations stretched to cosmic scales by inflation.
 Q: Why is structure formation called hierarchical? | Small objects form first and merge into larger ones.
-M1#physics-u31-10-q1: Hot dark matter would: | Suppress small-scale structure | Form galaxies first | Cause acceleration | Heat the CMB | Free streaming.
-M2#physics-u31-10-q2: The cosmic web consists of: | Filaments, walls, clusters and voids | Uniform gas | Only galaxies | Black holes | Large-scale structure.
+M1#physics-u31-10-q1: Hot dark matter would: | Suppress small-scale structure | Form small galaxies first | Cause accelerating expansion | Heat the CMB significantly | Free streaming.
+M2#physics-u31-10-q2: The cosmic web consists of: | Filaments, walls, clusters and voids | Uniform, smoothly spread gas | Isolated galaxies only | Black holes and their jets | Large-scale structure.
 
 ## Dark matter
 S: Dark matter is invisible matter making up about 27% of the universe's energy (85% of its matter). It interacts through gravity but not light, holds galaxies and clusters together and shaped cosmic structure. Its nature is unknown.
@@ -408,8 +408,8 @@ SRC: OpenStax, Astronomy 2e, section 28.4 "The Challenge of Dark Matter" | secon
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What fraction of matter is dark? | About 85%.
 Q: Why can't dark matter be ordinary matter? | Nucleosynthesis and the CMB limit baryons to ~5% of the universe, far below total matter.
-M1#physics-u31-11-q1: The Bullet Cluster shows dark matter: | Separated from hot gas | Is hot gas | Doesn't exist | Is dark energy | Lensing offset.
-M2#physics-u31-11-q2: Cold dark matter means it was: | Non-relativistic when structures formed | At 0 K | Frozen | Inside stars | Slow-moving.
+M1#physics-u31-11-q1: The Bullet Cluster shows dark matter: | Separated from hot gas | Made of the hot gas | Doesn't exist at all | Identical to dark energy | Lensing offset.
+M2#physics-u31-11-q2: Cold dark matter means it was: | Non-relativistic when structures formed | At a temperature of exactly 0 K | Frozen into solid particles | Hidden inside ordinary stars | Slow-moving.
 
 ## Dark energy
 S: Dark energy is the mysterious component causing the universe's expansion to accelerate. Making up about 68% of the universe's energy, it acts like a smooth energy with negative pressure, possibly the energy of empty space.
@@ -450,7 +450,7 @@ SRC: OpenStax, Astronomy 2e, section 29.5 "What Is the Universe Really Made Of?"
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is dark energy? | The component causing the accelerating expansion, with negative pressure.
 Q: What equation of state does a cosmological constant have? | w = −1.
-M1#physics-u31-12-q1: Dark energy makes up about: | 68% of the universe | 27% | 5% | 95% | Largest component.
+M1#physics-u31-12-q1: Dark energy makes up about: | 68% of the universe | 27% of the universe | 5% of the universe | 95% of the universe | Largest component.
 M2#physics-u31-12-q2: DESI results hint that dark energy may be: | Evolving over time | Exactly constant | Nonexistent | Made of neutrinos | Dynamical.
 
 ## Cosmological constant
@@ -484,8 +484,8 @@ SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Pres
 SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: Why did Einstein introduce the cosmological constant? | To allow a static universe.
 Q: What is the cosmological constant problem? | Quantum field theory predicts vacuum energy vastly larger (~10^{120}) than observed.
-M1#physics-u31-13-q1: The cosmological constant behaves like: | Vacuum energy with negative pressure | Dark matter | Radiation | Ordinary matter | w = −1.
-M2#physics-u31-13-q2: The coincidence problem asks why: | Dark energy and matter densities are similar today | Λ is negative | Galaxies exist | The CMB is uniform | Fine-tuned timing.
+M1#physics-u31-13-q1: The cosmological constant behaves like: | Vacuum energy with negative pressure | Dark matter with zero pressure | Radiation with positive pressure | Ordinary matter with no pressure | w = −1.
+M2#physics-u31-13-q2: The coincidence problem asks why: | Dark energy and matter densities are similar today | The cosmological constant Λ is negative today | Galaxies exist at all in an expanding universe | The CMB is so uniform across the whole sky | Fine-tuned timing.
 
 ## Inflationary cosmology
 S: Inflation is a proposed period of extremely rapid exponential expansion in the first ~10^{-32} s. It explains why the universe is so flat and uniform and provides the seeds of all cosmic structure from quantum fluctuations.
@@ -523,7 +523,7 @@ SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Pres
 Q: What three problems does inflation solve? | The horizon, flatness and monopole problems.
 Q: What would detecting primordial B-modes confirm? | Gravitational waves from inflation.
 M1#physics-u31-14-q1: Inflation was first proposed by: | Alan Guth | Einstein | Hubble | Hawking | 1981.
-M2#physics-u31-14-q2: The measured scalar spectral index is about: | 0.965 | 1.5 | 0 | 2 | Slightly red tilt.
+M2#physics-u31-14-q2: The measured scalar spectral index is about: | 0.965 | 1.500 | 0.000 | 1.035 | Slightly red tilt.
 
 ## Baryon acoustic oscillations
 S: Before recombination, sound waves rippled through the hot plasma of photons and baryons. When the universe became transparent, they froze in place, leaving a characteristic separation of ~150 Mpc between galaxies: a cosmic standard ruler.
@@ -594,7 +594,7 @@ SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Pres
 Q: What is the cosmic web? | The network of galaxy clusters, filaments and sheets surrounding cosmic voids.
 Q: What is the S_{8} tension? | Weak lensing measures less clumpy matter than ΛCDM predicts from the CMB.
 M1#physics-u31-16-q1: Our home supercluster is: | Laniakea | Virgo | Coma | Shapley | 2014.
-M2#physics-u31-16-q2: The correlation function measures: | Excess probability of galaxy pairs at given separations | Galaxy temperatures | Star formation | Black hole spin | Clustering.
+M2#physics-u31-16-q2: The correlation function measures: | Excess probability of galaxy pairs at given separations | The average temperatures of galaxies at given redshifts | The rate of star formation in galaxies over time | The distribution of black hole spins in galaxies | Clustering.
 
 ## Galaxy surveys
 S: Galaxy surveys map the positions, distances and properties of millions to billions of galaxies. They trace large-scale structure, measure cosmic expansion and growth, and test dark energy and gravity.
@@ -630,8 +630,8 @@ SRC: OpenStax, Astronomy 2e, section 28.3 "The Distribution of Galaxies in Space
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What's the difference between spectroscopic and photometric surveys? | Spectroscopic gives precise redshifts for fewer objects; photometric gives approximate redshifts for many more.
 Q: What does DESI measure? | Baryon acoustic oscillations and redshift-space distortions from tens of millions of galaxy redshifts.
-M1#physics-u31-17-q1: Redshift-space distortions measure: | The growth rate of structure | Galaxy colours | Star ages | Black hole masses | Peculiar velocities.
-M2#physics-u31-17-q2: The Vera C. Rubin Observatory performs: | A wide photometric survey (LSST) | Spectroscopy only | Radio surveys | X-ray surveys | Legacy Survey of Space and Time.
+M1#physics-u31-17-q1: Redshift-space distortions measure: | The growth rate of structure | The colours of galaxies | The ages of stars | Black hole masses | Peculiar velocities.
+M2#physics-u31-17-q2: The Vera C. Rubin Observatory performs: | A wide photometric survey (LSST) | Spectroscopy of selected galaxies only | An all-sky survey at radio wavelengths | A deep survey at X-ray wavelengths | Legacy Survey of Space and Time.
 
 ## Cosmic distance ladder
 S: The cosmic distance ladder measures distances step by step: each method calibrates the next, reaching from the Solar System to the edge of the observable universe. It's how astronomers measure the Hubble constant locally.
@@ -708,7 +708,7 @@ SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Pres
 Q: How old is the universe? | About 13.8 billion years.
 Q: How does the CMB reveal geometry? | The angular size of acoustic peaks (a known ruler) depends on spatial curvature.
 M1#physics-u31-19-q1: The universe's spatial curvature is: | Consistent with flat | Strongly positive | Strongly negative | Unmeasured | |Ω_{k}| < 0.002.
-M2#physics-u31-19-q2: The oldest stars are about: | 12–13.5 billion years old | 4.6 billion | 20 billion | 1 billion | Globular clusters.
+M2#physics-u31-19-q2: The oldest stars are about: | 12–13.5 billion years old | About 4.6 billion years old | About 20 billion years old | About 1 billion years old | Globular clusters.
 
 ## Open, flat and closed cosmologies
 S: The overall geometry of the universe depends on its total density compared with the critical density. Closed universes curve back on themselves, open ones curve like saddles, and flat ones follow Euclidean geometry.
@@ -742,8 +742,8 @@ SRC: OpenStax, College Physics 2e, section 34.4 "Dark Matter and Closure" | seco
 SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What determines whether the universe is open, flat or closed? | Its total density relative to the critical density.
 Q: Does a closed universe necessarily recollapse? | No; with enough dark energy, it can expand forever.
-M1#physics-u31-20-q1: Ω > 1 corresponds to: | Closed (positive curvature) | Open | Flat | Static | k = +1.
-M2#physics-u31-20-q2: The critical density is about: | 5 hydrogen atoms per m^{3} | 1 g cm^{-3} | 1 atom per km^{3} | Water density | ~10^{-26} kg m^{-3}.
+M1#physics-u31-20-q1: Ω > 1 corresponds to: | Closed (positive curvature) | Open (negative curvature) | Flat (zero curvature) | Static (no expansion) | k = +1.
+M2#physics-u31-20-q2: The critical density is about: | 5 hydrogen atoms per m^{3} | 1 g cm^{-3}, like water | 1 hydrogen atom per km^{3} | 5 hydrogen atoms per cm^{3} | ~10^{-26} kg m^{-3}.
 
 ## Matter-energy density parameters
 S: The universe's contents are summarised by density parameters: each component's density as a fraction of the critical density. Measuring them precisely is the main goal of observational cosmology.
@@ -782,7 +782,7 @@ SRC: Planck Collaboration, "Planck 2018 results. VI. Cosmological parameters", A
 Q: What is a density parameter? | A component's density divided by the critical density.
 Q: Where are most of the universe's baryons? | In hot, diffuse gas around and between galaxies.
 M1#physics-u31-21-q1: Baryons make up about what fraction of all matter? | ~16% | 50% | 85% | 100% | 0.049/0.31.
-M2#physics-u31-21-q2: Fast radio bursts helped locate: | The missing baryons | Dark matter | Dark energy | Neutrinos | Dispersion measures.
+M2#physics-u31-21-q2: Fast radio bursts helped locate: | The missing baryons | Dark matter particles | The nature of dark energy | Relic neutrinos | Dispersion measures.
 
 ## Modified gravity
 S: Modified gravity theories change general relativity on large scales or at low accelerations, aiming to explain cosmic acceleration or galaxy dynamics without dark energy or dark matter. Observations increasingly constrain them.
@@ -890,5 +890,5 @@ SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Pres
 Q: How many free parameters does basic ΛCDM have? | Six.
 Q: Name two current tensions in cosmology. | The Hubble tension and the S_{8} tension (also evolving dark energy hints).
 M1#physics-u31-24-q1: Cosmological data constrain the sum of neutrino masses to below about: | 0.1 eV | 10 eV | 1 keV | 1 eV | Tight bound.
-M2#physics-u31-24-q2: Combining probes helps by: | Breaking parameter degeneracies | Hiding errors | Removing dark energy | Lowering costs only | Complementary constraints.
+M2#physics-u31-24-q2: Combining probes helps by: | Breaking parameter degeneracies | Hiding the systematic errors | Removing the need for dark energy | Lowering the cost of surveys only | Complementary constraints.
 `;

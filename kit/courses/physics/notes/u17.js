@@ -71,9 +71,9 @@ SRC: OpenStax, College Physics 2e, section 22.4 "Magnetic Field Strength: Force 
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Why does the magnetic force do no work? | It's always perpendicular to the velocity.
 Q: When is the magnetic force on a moving charge zero? | When the charge moves parallel (or antiparallel) to B, or is at rest.
-M1#physics-u17-02-q1: An electron moving east in a field pointing north is pushed: | Up (out of the ground) | Down | West | North | F = −e(v × B): v × B is down, so force is up.
-M2#physics-u17-02-q2: The magnetic force on a charge depends on: | Its charge, speed and angle to B | Its mass | Only B | Its position only | qvB sin θ.
-M2#physics-u17-02-q3: Why does a magnetic field do no work on a moving charge? | The force is always perpendicular to the velocity | The force is always zero | The charge stops moving | Magnetic fields store no energy | Work needs a force component along the motion; the magnetic force has none.
+M1#physics-u17-02-q1: An electron moving east in a field pointing north is pushed: | Up (out of the ground) | Down (into the ground) | West (opposite its motion) | North (along the field) | F = −e(v × B): v × B is down, so force is up.
+M2#physics-u17-02-q2: The magnetic force on a charge depends on: | Its charge, speed and angle to B | Its mass, speed and angle to B | Only the strength of B | Its position in the field only | qvB sin θ.
+M2#physics-u17-02-q3: Why does a magnetic field do no work on a moving charge? | The force is always perpendicular to the velocity | The force is always zero on a moving charge | The charge stops moving in a magnetic field | Magnetic fields can't store any energy | Work needs a force component along the motion; the magnetic force has none.
 
 ## Lorentz force
 S: The Lorentz force is the total electromagnetic force on a charged particle: the electric force plus the magnetic force. With Maxwell's equations it completes classical electromagnetism.
@@ -109,7 +109,7 @@ SRC: OpenStax, College Physics 2e, section 22.4 "Magnetic Field Strength: Force 
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: State the Lorentz force law. | F = q(E + v × B).
 Q: How does a velocity selector work? | Crossed E and B fields balance for particles with v = E/B, which pass undeflected.
-M1#physics-u17-03-q1: Thomson measured the electron's: | Charge-to-mass ratio | Charge alone | Mass alone | Spin | e/m using crossed fields.
+M1#physics-u17-03-q1: Thomson measured the electron's: | Charge-to-mass ratio | Charge alone | Mass alone | Spin angular momentum | e/m using crossed fields.
 M2#physics-u17-03-q2: In a frame moving with a charge, its magnetic force appears as: | An electric force | No force | A gravitational force | A stronger magnetic force | Fields transform.
 M2#physics-u17-03-q3: In a velocity selector, which particles pass straight through? | Those with v = E/B | Those with v = B/E | All particles at any speed | Only uncharged particles | The electric and magnetic forces balance when qE = qvB.
 
@@ -183,7 +183,7 @@ Q: What is the radius of a charged particle's path in a magnetic field? | r = mv
 Q: Why does the cyclotron frequency not depend on speed (non-relativistically)? | Faster particles move on proportionally larger circles, taking the same time per orbit.
 M1#physics-u17-05-q1: Doubling a particle's speed in a fixed field changes its orbit radius by: | ×2 | ×4 | ×1/2 | No change | r ∝ v.
 M2#physics-u17-05-q2: In a bubble chamber, an electron and positron with equal speeds curve: | Equally, in opposite directions | The same way | Only the electron curves | Not at all | Opposite charges.
-M2#physics-u17-05-q3: A proton circling in a magnetic field has its speed doubled. What happens to its period? | It stays the same | It doubles | It halves | It quadruples | r = mv/qB grows with v, but T = 2πm/qB doesn't depend on speed.
+M2#physics-u17-05-q3: A proton circling in a magnetic field has its speed doubled. What happens to its period? | It stays the same | It doubles in length | It halves | It quadruples in length | r = mv/qB grows with v, but T = 2πm/qB doesn't depend on speed.
 
 ## Biot–Savart law
 S: The Biot–Savart law gives the magnetic field produced by a small element of current. Adding up (integrating) the contributions from all elements gives the field of any current distribution.
@@ -251,8 +251,8 @@ SRC: OpenStax, University Physics Volume 2, section 12.5 "Ampère’s Law" | sec
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: State Ampère's law (steady currents). | The line integral of B round a closed loop equals μ_{0} times the enclosed current.
 Q: What is the field outside an ideal long solenoid? | Approximately zero.
-M1#physics-u17-07-q1: The field inside a long solenoid depends on: | Turns per length and current | Its radius | Its total length only | Position inside | B = μ_{0}nI.
-M2#physics-u17-07-q2: Why is there no field outside a coaxial cable? | The enclosed net current is zero | The insulation blocks it | Copper is non-magnetic | It's AC | Equal and opposite currents.
+M1#physics-u17-07-q1: The field inside a long solenoid depends on: | Turns per length and current | Its radius and current | Its total length only | Position inside the coil | B = μ_{0}nI.
+M2#physics-u17-07-q2: Why is there no field outside a coaxial cable? | The enclosed net current is zero | The insulation blocks the field | Copper is non-magnetic metal | It only ever carries AC | Equal and opposite currents.
 
 ## Magnetic dipoles
 S: A current loop, a bar magnet, and an electron all behave as magnetic dipoles: they produce a characteristic field and twist to align with external fields. The magnetic moment measures their strength.
@@ -360,7 +360,7 @@ SRC: OpenStax, University Physics Volume 2, section 13.1 "Faraday’s Law" | sec
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is electromagnetic induction? | The generation of an EMF by a change in magnetic flux.
 Q: What is the motional EMF of a rod? | ε = BLv.
-M1#physics-u17-10-q1: An induction hob heats: | Metal pans via eddy currents | The glass surface | Any material | Water directly | Changing B induces currents in the pan.
+M1#physics-u17-10-q1: An induction hob heats: | Metal pans via eddy currents | The glass surface directly | Any material placed on it | The water directly | Changing B induces currents in the pan.
 M2#physics-u17-10-q2: A magnet held still inside a coil induces: | No EMF | A steady EMF | AC EMF | A large current | No flux change.
 
 ## Faraday's law
@@ -504,8 +504,8 @@ SRC: OpenStax, University Physics Volume 2, section 14.2 "Self-Inductance and In
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is mutual inductance? | The EMF induced in one circuit per unit rate of change of current in another.
 Q: Why do twisted-pair cables reduce interference? | Each twist reverses the loop's orientation, cancelling induced EMFs.
-M1#physics-u17-14-q1: Coupling coefficient k = 1 means: | All flux from one coil links the other | No coupling | Half the flux links | Infinite inductance | Perfect coupling.
-M2#physics-u17-14-q2: NFC payment uses: | Mutual induction between coils | Radio broadcast only | Light | Sound | Near-field magnetic coupling.
+M1#physics-u17-14-q1: Coupling coefficient k = 1 means: | All flux from one coil links the other | None of the flux from one coil links the other | Half of the flux from one coil links the other | The inductance of both coils is infinite | Perfect coupling.
+M2#physics-u17-14-q2: NFC payment uses: | Mutual induction between coils | Long-range radio broadcast | Infrared light pulses | Ultrasonic sound pulses | Near-field magnetic coupling.
 M2#physics-u17-14-q3: When is the back emf across an inductor largest? | When the current is changing fastest | When the current is largest | When the current is zero and steady | It is constant at all times | Back emf = L × dI/dt, so it is largest when the current changes fastest.
 
 ## Energy stored in magnetic fields
@@ -582,7 +582,7 @@ SRC: OpenStax, University Physics Volume 2, section 12.7 "Magnetism in Matter" |
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is magnetic susceptibility? | χ = M/H, how strongly a material magnetises in a field.
 Q: What distinguishes ferromagnets from paramagnets? | Ferromagnets have spontaneous alignment of moments in domains due to exchange interaction.
-M1#physics-u17-16-q1: Which is ferrimagnetic? | Magnetite | Iron | Copper | Oxygen | Unequal antiparallel sublattices.
+M1#physics-u17-16-q1: Which is ferrimagnetic? | Magnetite | Pure iron | Copper | Oxygen gas | Unequal antiparallel sublattices.
 M2#physics-u17-16-q2: Diamagnetic materials are: | Weakly repelled by fields | Strongly attracted | Permanently magnetised | Superconductors only | χ < 0.
 
 ## Diamagnetism
@@ -617,7 +617,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: Why are all materials diamagnetic? | Applied fields alter all electron orbits to produce opposing moments.
 Q: What is the Meissner effect? | A superconductor's expulsion of magnetic field: perfect diamagnetism.
 M1#physics-u17-17-q1: Diamagnetic susceptibility depends on temperature: | Hardly at all | Strongly, as 1/T | Only above T_{c} | Exponentially | It's orbital, not thermal alignment.
-M2#physics-u17-17-q2: A frog was levitated using: | Diamagnetism in a strong field gradient | Superconductivity | Electrostatics | Air jets | Water is diamagnetic.
+M2#physics-u17-17-q2: A frog was levitated using: | Diamagnetism in a strong field gradient | Superconductivity in the frog's tissues | Electrostatic repulsion from charged plates | Air jets from below the frog | Water is diamagnetic.
 
 ## Paramagnetism
 S: Paramagnetic materials have atoms with unpaired electrons whose moments align partly with an applied field, giving weak attraction. Thermal motion fights the alignment, so paramagnetism weakens as temperature rises.
@@ -655,7 +655,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: State Curie's law. | Paramagnetic susceptibility is inversely proportional to temperature: χ = C/T.
 Q: How does adiabatic demagnetisation cool a sample? | Reducing the field at constant entropy lets spins disorder, absorbing energy from the lattice.
 M1#physics-u17-18-q1: Paramagnetism arises from: | Unpaired electron spins | Paired electrons | Superconductivity | Nuclear forces only | Permanent atomic moments.
-M2#physics-u17-18-q2: Gadolinium contrast agents work in MRI because they are: | Strongly paramagnetic | Diamagnetic | Radioactive | Superconducting | They shorten relaxation times.
+M2#physics-u17-18-q2: Gadolinium contrast agents work in MRI because they are: | Strongly paramagnetic | Strongly diamagnetic | Radioactive | Superconducting | They shorten relaxation times.
 
 ## Ferromagnetism
 S: In ferromagnets, a quantum-mechanical exchange interaction makes neighbouring spins align, producing strong spontaneous magnetisation in regions called domains. Above the Curie temperature, thermal motion destroys the order and the material becomes paramagnetic.
@@ -688,7 +688,7 @@ SRC: OpenStax, College Physics 2e, section 22.2 "Ferromagnets and Electromagnets
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What causes ferromagnetism? | The quantum exchange interaction aligning neighbouring electron spins.
 Q: What happens above the Curie temperature? | Spontaneous magnetisation vanishes; the material becomes paramagnetic.
-M1#physics-u17-19-q1: Domains form in ferromagnets to: | Reduce magnetostatic (stray field) energy | Increase energy | Conduct electricity | Absorb heat | Closure domains minimise external field.
+M1#physics-u17-19-q1: Domains form in ferromagnets to: | Reduce magnetostatic (stray field) energy | Increase the total magnetic energy | Conduct electricity more easily | Absorb heat from the surroundings | Closure domains minimise external field.
 M2#physics-u17-19-q2: Iron's Curie temperature is about: | 1043 K | 300 K | 77 K | 2000 K | 770 °C.
 
 ## Hysteresis
@@ -723,7 +723,7 @@ SRC: OpenStax, University Physics Volume 2, section 12.7 "Magnetism in Matter" |
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is coercivity? | The reverse field needed to reduce a ferromagnet's magnetisation to zero.
 Q: What does the area of a hysteresis loop represent? | Energy dissipated per unit volume per cycle.
-M1#physics-u17-20-q1: Transformer cores should have: | Narrow hysteresis loops | Wide loops | High coercivity | High remanence | Low losses.
+M1#physics-u17-20-q1: Transformer cores should have: | Narrow hysteresis loops | Wide hysteresis loops | High coercivity | High remanence | Low losses.
 M2#physics-u17-20-q2: The best commercial permanent magnets are made of: | NdFeB | Copper | Soft iron | Aluminium | Highest energy product.
 
 ## Electromagnets
@@ -761,8 +761,8 @@ SRC: OpenStax, College Physics 2e, section 22.2 "Ferromagnets and Electromagnets
 SRC: OpenStax, University Physics Volume 2, section 12.6 "Solenoids and Toroids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids
 Q: Why do electromagnets usually have iron cores? | Iron's high permeability multiplies the field.
 Q: Why do MRI scanners use superconducting magnets? | Iron saturates near 2 T, and resistive coils would need enormous power; superconductors carry large currents without loss.
-M1#physics-u17-21-q1: An electromagnet's field can be increased by: | More turns or current, or an iron core | A plastic core | Shorter wire only | Reversing current | B ∝ nIμ_{r}.
-M2#physics-u17-21-q2: A relay uses an electromagnet to: | Switch a large current with a small one | Measure voltage | Store energy | Generate AC | Control circuit.
+M1#physics-u17-21-q1: An electromagnet's field can be increased by: | More turns or current, or an iron core | A plastic core in place of iron | Shorter wire only, at the same current | Reversing the direction of the current | B ∝ nIμ_{r}.
+M2#physics-u17-21-q2: A relay uses an electromagnet to: | Switch a large current with a small one | Measure the voltage across a circuit | Store energy for later use | Generate alternating current | Control circuit.
 
 ## Solenoids and toroids
 S: A solenoid is a long helical coil; a toroid is a coil wound around a ring. Both produce well-defined, nearly uniform fields inside and little outside, making them standard sources of magnetic fields and inductors.
@@ -796,7 +796,7 @@ SRC: OpenStax, University Physics Volume 2, section 12.6 "Solenoids and Toroids"
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the field inside a long solenoid? | B = μ_{0}nI.
 Q: Why do toroids have little stray field? | The field is confined inside the ring by its closed geometry.
-M1#physics-u17-22-q1: Halving the length of a solenoid but keeping the same turns: | Doubles the internal field | Halves it | Leaves it unchanged | Quadruples it | n doubles.
+M1#physics-u17-22-q1: Halving the length of a solenoid but keeping the same turns: | Doubles the internal field | Halves the internal field | Leaves the field unchanged | Quadruples the internal field | n doubles.
 M2#physics-u17-22-q2: Tokamaks use which coil shape to confine plasma? | Toroidal | Straight solenoid | Single loop | Helmholtz | Plasma in a doughnut.
 
 ## Electric motors and generators
@@ -834,8 +834,8 @@ SRC: OpenStax, University Physics Volume 2, section 13.6 "Electric Generators an
 SRC: OpenStax, College Physics 2e, section 22.8 "Torque on a Current Loop: Motors and Meters" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/22-8-torque-on-a-current-loop-motors-and-meters
 Q: What is back EMF in a motor? | The EMF induced in the spinning coils, opposing the supply and limiting current.
 Q: How does an induction motor work? | A rotating field induces currents in the rotor, which then experience a force, following the field with slight slip.
-M1#physics-u17-23-q1: A commutator in a DC motor: | Reverses the coil current every half turn | Smooths voltage | Increases speed | Generates AC | Keeps torque in one direction.
-M2#physics-u17-23-q2: Electric car regenerative braking works by: | Using the motor as a generator | Friction pads | Releasing magnets | Air resistance | Induction converts KE to electrical.
+M1#physics-u17-23-q1: A commutator in a DC motor: | Reverses the coil current every half turn | Smooths the supply voltage to the coil | Increases the motor's speed at all loads | Generates AC from the DC supply | Keeps torque in one direction.
+M2#physics-u17-23-q2: Electric car regenerative braking works by: | Using the motor as a generator | Pressing friction pads on discs | Releasing the motor's magnets | Increasing the air resistance | Induction converts KE to electrical.
 
 ## Maxwell's equations
 S: Maxwell's four equations describe all classical electric and magnetic phenomena: how charges and currents create fields, how changing fields create each other, and therefore how light propagates.
@@ -902,8 +902,8 @@ SRC: OpenStax, University Physics Volume 2, section 16.1 "Maxwell’s Equations 
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is displacement current? | ε_{0} times the rate of change of electric flux; it produces magnetic fields like a real current.
 Q: Why did Maxwell add displacement current? | To make Ampère's law consistent with charge conservation (the capacitor paradox).
-M1#physics-u17-25-q1: Displacement current between capacitor plates equals: | The conduction current in the wires | Zero | Twice the current | The charge | Continuity.
-M2#physics-u17-25-q2: Displacement current was essential for predicting: | Electromagnetic waves | Electrostatics | Ohm's law | Coulomb's law | Changing E creates B in vacuum.
+M1#physics-u17-25-q1: Displacement current between capacitor plates equals: | The conduction current in the wires | Zero, since no charge crosses the gap | Twice the current in the wires | The charge on the plates | Continuity.
+M2#physics-u17-25-q2: Displacement current was essential for predicting: | Electromagnetic waves | Electrostatic fields | Ohm's law | Coulomb's law | Changing E creates B in vacuum.
 
 ## Electromagnetic potentials
 S: Instead of working with E and B directly, electromagnetism can be written in terms of a scalar potential V and a vector potential A. The potentials simplify calculations, are essential in quantum mechanics, and combine into a relativistic four-vector.
@@ -938,8 +938,8 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: How are E and B obtained from the potentials? | B = ∇ × A; E = −∇V − ∂A/∂t.
 Q: What is the Aharonov–Bohm effect? | Charged particles are affected by electromagnetic potentials even in regions with zero field.
-M1#physics-u17-26-q1: The vector potential outside an ideal solenoid is: | Non-zero, circulating | Zero | Radial | Uniform | ∮A·dl = Φ.
-M2#physics-u17-26-q2: Retarded potentials account for: | The finite speed of propagation | Gauge freedom | Static charges only | Magnetic monopoles | Signals travel at c.
+M1#physics-u17-26-q1: The vector potential outside an ideal solenoid is: | Non-zero, circulating | Zero everywhere outside | Radial, pointing outward | Uniform and along the axis | ∮A·dl = Φ.
+M2#physics-u17-26-q2: Retarded potentials account for: | The finite speed of propagation | The freedom to choose a gauge | Static charges only | Magnetic monopoles | Signals travel at c.
 
 ## Gauge transformations
 S: The electromagnetic potentials can be changed by a gauge transformation without altering the physical fields. This freedom, gauge symmetry, turns out to be the organising principle behind all the fundamental forces.
@@ -1050,6 +1050,6 @@ SRC: OpenStax, University Physics Volume 2, section 16.4 "Momentum and Radiation
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What does the Poynting vector represent? | The rate of energy flow per unit area in an electromagnetic field.
 Q: What is the radiation pressure of light on a perfect reflector? | 2I/c.
-M1#physics-u17-29-q1: The Poynting vector is: | (1/μ_{0})E × B | E·B | ε_{0}E^{2} | qE | Energy flux.
-M2#physics-u17-29-q2: Optical tweezers hold particles using: | Radiation pressure and gradient forces of light | Magnetism | Electrostatics | Sound | Focused laser beams.
+M1#physics-u17-29-q1: The Poynting vector is: | (1/μ_{0})E × B | (1/μ_{0})E · B | ε_{0}E × B | μ_{0}E × B | Energy flux.
+M2#physics-u17-29-q2: Optical tweezers hold particles using: | Radiation pressure and gradient forces of light | Magnetic forces on induced dipoles | Electrostatic forces from charged plates | Acoustic pressure from ultrasound waves | Focused laser beams.
 `;

@@ -115,7 +115,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: What is the moment arm? | The perpendicular distance from the axis to the line of action of the force.
 Q: What is a couple? | Two equal and opposite parallel forces with different lines of action, giving pure torque.
 M1#physics-u05-03-q1: A 20 N force acts 0.5 m from a pivot along a line through the pivot. Torque? | 0 | 10 N m | 40 N m | 20 N m | The moment arm is zero.
-M2#physics-u05-03-q2: Why is a door handle placed far from the hinges? | A larger moment arm gives more torque for the same force | It's easier to see | The door is lighter there | It reduces friction | τ = Fd_{⊥}.
+M2#physics-u05-03-q2: Why is a door handle placed far from the hinges? | A larger moment arm gives more torque for the same force | It is easier to see and reach at that distance | The door is lighter at the edge than at the hinges | It reduces the friction in the hinges when opening | τ = Fd_{⊥}.
 Q: What is torque? | The turning effect of a force: force times its perpendicular distance from the axis.
 Q: What is the vector definition of torque? | τ = r × F.
 Q: What is the magnitude of torque at angle θ? | τ = rF sin θ.
@@ -494,7 +494,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: State the perpendicular-axis theorem. | For a lamina, I_{z} = I_{x} + I_{y} about perpendicular axes meeting at a point, with z perpendicular to the plane.
 Q: What is the moment of inertia of a thin disc about a diameter? | ¼MR^{2}.
 M1#physics-u05-12-q1: A square plate has I = A about each in-plane axis through its centre parallel to the sides. About the perpendicular axis: | 2A | A | A/2 | 4A | I_{z} = I_{x} + I_{y}.
-M2#physics-u05-12-q2: The perpendicular-axis theorem applies to: | Thin flat objects | Any solid | Spheres only | Rods only | It requires the mass to lie in a plane.
+M2#physics-u05-12-q2: The perpendicular-axis theorem applies to: | Thin flat objects | Any solid body | Spheres only | Thin rods only | It requires the mass to lie in a plane.
 Q: To which objects does the perpendicular-axis theorem apply? | Only thin flat objects (laminae).
 Q: How does symmetry help with the perpendicular-axis theorem? | If I_{x} = I_{y}, each in-plane moment is half of I_{z}.
 Q: What is the moment of inertia of a thin ring about a diameter? | MR^{2}/2.
@@ -538,7 +538,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: Why does a torque on a spinning gyroscope cause precession rather than toppling? | The torque changes L in its own direction, which is perpendicular to L, so L rotates sideways.
 Q: Name two uses of gyroscopes. | Inertial navigation, gyrocompasses, spacecraft attitude control, phone motion sensing.
 M1#physics-u05-13-q1: Spinning a bullet makes it: | Stable in direction | Faster | Heavier | Less affected by gravity | Its angular momentum resists tumbling.
-M2#physics-u05-13-q2: How do phones measure rotation? | MEMS gyroscopes sensing Coriolis forces on vibrating masses | Tiny spinning wheels | GPS | Magnetometers only | Vibrating structures deflect under rotation.
+M2#physics-u05-13-q2: How do phones measure rotation? | MEMS gyroscopes sensing Coriolis forces on vibrating masses | Tiny spinning wheels that keep a fixed orientation | GPS signals compared from several satellites | Magnetometers alone, using the Earth's field | Vibrating structures deflect under rotation.
 Q: What does a spinning gyroscope resist? | Changes in the direction of its axis.
 Q: What does a torque do to a spinning gyroscope? | Makes its axis swing sideways (precess) instead of tipping over.
 Q: Why does a fast-spinning wheel change direction only slowly under a small torque? | It has a large angular momentum.
@@ -622,8 +622,8 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What are principal axes? | Axes about which angular momentum is parallel to angular velocity; the inertia tensor is diagonal in them.
 Q: What is dynamic balancing? | Making the rotation axis a principal axis so no wobbling torque is needed.
-M1#physics-u05-15-q1: A rigid body's general motion can be described as: | Translation of the CM plus rotation about the CM | Rotation only | Translation only | Vibration | Chasles' theorem.
-M2#physics-u05-15-q2: Why do unbalanced car wheels vibrate? | L isn't parallel to ω, so the bearings must supply a varying torque | Friction on the road | Air resistance | The tyre is too hard | Non-principal rotation.
+M1#physics-u05-15-q1: A rigid body's general motion can be described as: | Translation of the CM plus rotation about the CM | Rotation about a fixed axis through the CM only | Translation of the CM only, with no rotation | Vibration about the CM plus translation of the CM | Chasles' theorem.
+M2#physics-u05-15-q2: Why do unbalanced car wheels vibrate? | L isn't parallel to ω, so the bearings must supply a varying torque | Friction between the tyre and the road varies as the wheel turns | Air resistance acts unevenly on the rotating wheel and the tyre | The tyre is too hard, so it bounces off small bumps in the road | Non-principal rotation.
 Q: How can a rigid body's motion be split? | Translation of its centre of mass plus rotation about it.
 Q: What relates angular momentum to angular velocity in general? | The inertia tensor: L_{i} = I_{ij}ω_{j}.
 Q: How many principal axes does a rigid body have? | Three, mutually perpendicular.
@@ -664,8 +664,8 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: Which axes give stable rotation for a rigid body? | The axes of largest and smallest moment of inertia (in the rigid, no-dissipation case).
 Q: What is the Chandler wobble? | The free nutation of the Earth's rotation axis, with a period of about 433 days.
-M1#physics-u05-16-q1: A book spun about its intermediate axis: | Flips over unstably | Spins steadily | Stops | Speeds up | Intermediate-axis instability.
-M2#physics-u05-16-q2: Euler's equations are written in: | The body's principal-axis frame | The lab frame | The CM frame only | Polar coordinates | The body frame makes I constant.
+M1#physics-u05-16-q1: A book spun about its intermediate axis: | Flips over unstably | Spins steadily | Slows and stops | Speeds up steadily | Intermediate-axis instability.
+M2#physics-u05-16-q2: Euler's equations are written in: | The body's principal-axis frame | The fixed laboratory frame | The CM frame, with fixed axes | Plane polar coordinates | The body frame makes I constant.
 Q: What do Euler's equations describe? | The rotational dynamics of a rigid body in its own rotating principal-axis frame.
 Q: Why are Euler's equations written in the body frame? | The inertia tensor is constant there.
 Q: What is conserved for a torque-free rigid body? | Its energy and the magnitude of its angular momentum.
@@ -795,7 +795,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is a sleeping top? | A top spinning upright, fast enough to be stable against small tilts.
 Q: What makes a tippe top flip? | Sliding friction torque at the contact, which raises its centre of mass.
 M1#physics-u05-19-q1: As friction slows a top, its precession rate: | Increases | Decreases | Stays constant | Becomes zero | Ω ∝ 1/ω.
-M2#physics-u05-19-q2: A sleeping top is stable if: | Its spin exceeds a critical value | It is perfectly balanced | Its mass is large | It's on a smooth surface | Gyroscopic stability needs enough angular momentum.
+M2#physics-u05-19-q2: A sleeping top is stable if: | Its spin exceeds a critical value | It is perfectly balanced on its tip | Its mass is large compared with its size | It is spinning on a smooth surface | Gyroscopic stability needs enough angular momentum.
 Q: What three motions combine in a spinning top? | Spin, precession and nutation.
 Q: What is the stability condition for a sleeping top? | ω^{2} > 4MgdI_{1}/I_{3}^{2}.
 Q: Why does a top eventually fall? | Friction slows it below the stability threshold, so its tilt grows.

@@ -76,9 +76,9 @@ SRC: OpenStax, College Physics 2e, section 16.3 "Simple Harmonic Motion: A Speci
 SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: State the defining condition for SHM. | Acceleration is proportional to displacement and opposite in direction: a = −ω^{2}x.
 Q: Where is the speed greatest in SHM? | At the equilibrium position.
-M1#physics-u06-02-q1: In SHM, acceleration is greatest: | At maximum displacement | At equilibrium | Halfway | It is constant | |a| = ω^{2}|x|.
+M1#physics-u06-02-q1: In SHM, acceleration is greatest: | At maximum displacement | At the equilibrium position | Halfway to maximum displacement | Nowhere; it is constant | |a| = ω^{2}|x|.
 M2#physics-u06-02-q2: An oscillator has A = 4 cm, ω = 10 rad s^{-1}. Its speed at x = 2 cm is: | 0.35 m s^{-1} | 0.4 m s^{-1} | 0.2 m s^{-1} | 0 | ω√(A^{2} − x^{2}) = 10√(0.0016 − 0.0004).
-M2#physics-u06-02-q3: What defines simple harmonic motion? | Acceleration proportional to displacement and directed towards equilibrium | Constant acceleration towards the equilibrium point | Velocity proportional to displacement at all times | Constant speed around a circle of fixed radius | In SHM, a = −ω²x: the restoring acceleration is proportional to displacement.
+M2#physics-u06-02-q3: What defines simple harmonic motion? | Acceleration proportional to displacement and directed towards equilibrium | Constant acceleration directed towards the equilibrium point at all times | Velocity proportional to displacement and directed away from equilibrium | Constant speed around a circle of fixed radius about the equilibrium point | In SHM, a = −ω²x: the restoring acceleration is proportional to displacement.
 Q: What is the displacement equation of SHM? | x = A cos(ωt + φ).
 Q: What is the velocity of an SHM oscillator in terms of displacement? | v = ±ω√(A^{2} − x^{2}).
 Q: What is the maximum speed in SHM? | Aω, at equilibrium.
@@ -220,8 +220,8 @@ SRC: OpenStax, College Physics 2e, section 16.4 "The Simple Pendulum" | secondar
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the period of a physical pendulum? | T = 2π√(I/(Mgd)).
 Q: What is the centre of percussion? | The point where an impact produces no reaction at the pivot (the sweet spot).
-M1#physics-u06-05-q1: A pendulum's period on the Moon (g = 1.6) compared with Earth (9.8): | About 2.5 times longer | The same | 6 times longer | Shorter | T ∝ 1/√g: √6.1 ≈ 2.5.
-M2#physics-u06-05-q2: Doubling the mass of a simple pendulum's bob changes its period: | Not at all | ×2 | ×√2 | ×1/2 | Mass cancels.
+M1#physics-u06-05-q1: A pendulum's period on the Moon (g = 1.6) compared with Earth (9.8): | About 2.5 times longer | Exactly the same | About 6 times longer | About 2.5 times shorter | T ∝ 1/√g: √6.1 ≈ 2.5.
+M2#physics-u06-05-q2: Doubling the mass of a simple pendulum's bob changes its period: | Not at all | Doubles it | Multiplies it by √2 | Halves it | Mass cancels.
 M2#physics-u06-05-q3: A pendulum's length is quadrupled. What happens to its small-angle period? | It doubles | It quadruples | It halves | It stays the same | T = 2π√(L/g), so four times the length doubles the period.
 Q: What is a simple pendulum? | A point mass on a light string.
 Q: What is a physical pendulum? | Any rigid body swinging about a pivot.
@@ -315,7 +315,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: How does amplitude decay for viscous damping? | Exponentially, as e^{−γt/2}.
 Q: What is the logarithmic decrement? | The natural log of the ratio of successive amplitudes.
 M1#physics-u06-07-q1: Light damping makes the oscillation frequency: | Slightly lower | Slightly higher | Unchanged exactly | Zero | ω_{d} < ω_{0}.
-M2#physics-u06-07-q2: Friction (constant force) damping makes amplitude decrease: | Linearly with time | Exponentially | Not at all | Quadratically | Each cycle loses a fixed amount.
+M2#physics-u06-07-q2: Friction (constant force) damping makes amplitude decrease: | Linearly with time | Exponentially with time | Not at all with time | Quadratically with time | Each cycle loses a fixed amount.
 M2#physics-u06-07-q3: How does the amplitude of a lightly damped oscillator decrease? | Exponentially, by the same fraction each cycle | Linearly, by the same amount each cycle | It stays constant until the motion stops suddenly | It drops to zero after one cycle | Viscous damping removes a fixed fraction of the amplitude per cycle, giving exponential decay.
 Q: What causes damping in real oscillators? | Energy loss to friction, air resistance or electrical resistance.
 Q: What is the equation of a damped oscillator? | mẍ + bẋ + kx = 0.
@@ -361,7 +361,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is critical damping? | The damping that returns a system to equilibrium fastest without oscillating.
 Q: What is the critical damping coefficient for a mass–spring system? | b_{c} = 2√(km).
 M1#physics-u06-08-q1: A system with damping ratio 3 is: | Overdamped | Underdamped | Critically damped | Undamped | ζ > 1.
-M2#physics-u06-08-q2: Why are car suspensions slightly underdamped rather than overdamped? | Overdamped suspensions react too slowly to bumps | Underdamping removes all bounce | It's cheaper | Critical damping is impossible | They need to respond quickly while settling in about a cycle.
+M2#physics-u06-08-q2: Why are car suspensions slightly underdamped rather than overdamped? | Overdamped suspensions react too slowly to bumps | Underdamping removes all bounce from the ride | Underdamped dampers are cheaper to manufacture | Critical damping is physically impossible to reach | They need to respond quickly while settling in about a cycle.
 M2#physics-u06-08-q3: Which damping returns a displaced system to equilibrium fastest without overshooting? | Critical damping | Heavy overdamping | Light underdamping | No damping at all | Critical damping gives the quickest return with no oscillation; overdamping is slower.
 Q: What is the damping ratio ζ? | ζ = γ/(2ω_{0}).
 Q: How does an underdamped system behave? | It oscillates with decaying amplitude (ζ < 1).
@@ -405,7 +405,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: At what frequency does a driven oscillator vibrate in steady state? | The driving frequency.
 Q: What is the phase lag at resonance? | 90° (displacement lags force; velocity is in phase with it).
-M1#physics-u06-09-q1: Driving far above resonance, the displacement is: | Small and in antiphase with the force | Large and in phase | Zero | At the natural frequency | Mass-controlled, 180° lag.
+M1#physics-u06-09-q1: Driving far above resonance, the displacement is: | Small and in antiphase with the force | Large and in phase with the force | Zero, with no phase relationship | Large, at the natural frequency | Mass-controlled, 180° lag.
 M2#physics-u06-09-q2: At very low driving frequency, the amplitude is about: | F_{0}/k | F_{0}/b | 0 | Infinite | The spring just follows the slowly varying force.
 M2#physics-u06-09-q3: A system is driven far below its natural frequency. How does its displacement compare with the driving force? | Nearly in phase, with small amplitude | Exactly 90° out of phase | In antiphase, with large amplitude | It has no steady motion at all | At low driving frequency the system follows the force closely, nearly in phase.
 Q: What is the equation of a driven damped oscillator? | mẍ + bẋ + kx = F_{0} cos ωt.
@@ -457,7 +457,7 @@ SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonan
 SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is resonance? | A large-amplitude response when a system is driven at or near its natural frequency.
 Q: How does damping affect a resonance peak? | More damping makes the peak lower and broader, and shifts it slightly to lower frequency.
-M1#physics-u06-10-q1: Soldiers break step crossing bridges to avoid: | Driving a resonance | Friction | Noise | Overloading | Synchronised steps could drive a natural mode.
+M1#physics-u06-10-q1: Soldiers break step crossing bridges to avoid: | Driving a resonance | Excess friction | Too much noise | Overloading it | Synchronised steps could drive a natural mode.
 M2#physics-u06-10-q2: Reducing damping in a resonant system makes the peak: | Taller and narrower | Shorter and wider | Move to higher frequency | Disappear | A ∝ 1/γ at resonance; width ∝ γ.
 M2#physics-u06-10-q3: What does increasing the damping do to a resonance peak? | Lowers it and makes it broader | Raises it and makes it sharper | Moves it to a much higher frequency | Has no effect on its height | More damping removes energy faster, so the peak amplitude falls and the resonance broadens.
 Q: At what frequency is the amplitude peak of a damped driven oscillator? | ω_{res} = √(ω_{0}^{2} − γ^{2}/2), close to ω_{0} for light damping.
@@ -592,7 +592,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is a normal mode? | A motion in which all parts oscillate at one frequency with fixed relative amplitude and phase.
 Q: How many vibrational modes does a linear molecule of N atoms have? | 3N − 5.
 M1#physics-u06-13-q1: The modes of a string fixed at both ends have frequencies: | f_{n} = nf_{1} | f_{n} = n^{2}f_{1} | All the same | f_{n} = f_{1}/n | Harmonic series.
-M2#physics-u06-13-q2: Why does a bell sound different from a guitar? | Its mode frequencies aren't harmonics of a fundamental | It has no modes | It is louder | It's lightly damped | 2D shells have inharmonic modes.
+M2#physics-u06-13-q2: Why does a bell sound different from a guitar? | Its mode frequencies aren't harmonics of a fundamental | It has no vibrational modes, only a single frequency | It is louder, which changes how its pitch is perceived | It is much more heavily damped than a guitar string | 2D shells have inharmonic modes.
 Q: What can any small motion of a linear system be written as? | A superposition of its normal modes.
 Q: What equation gives normal mode frequencies? | det(K − ω^{2}M) = 0.
 Q: What do the eigenvectors of the normal mode problem give? | The mode shapes.
@@ -684,8 +684,8 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 Q: Why do solids expand when heated? | The interatomic potential is asymmetric (anharmonic), so the average separation increases with vibration amplitude.
 Q: How does a large-amplitude pendulum's period compare with the small-angle value? | It's longer.
 M1#physics-u06-15-q1: An anharmonic oscillator's motion contains: | Harmonics of the fundamental | Only the fundamental | No periodic motion | Only lower frequencies | Non-linear forces generate harmonics.
-M2#physics-u06-15-q2: The Morse potential describes: | Diatomic molecular bonds | Springs | Planets | Pendulums | It captures bond stretching and dissociation.
-M2#physics-u06-15-q3: Why does a pendulum released from 90° take longer per swing than 2π√(L/g) predicts? | The restoring force grows more slowly than the angle, so the motion isn't SHM | Air resistance always slows larger swings | Gravity is weaker at large angles | The string stretches more at large angles | The restoring force is proportional to sin θ, which falls below θ at large angles.
+M2#physics-u06-15-q2: The Morse potential describes: | Diatomic molecular bonds | Ideal Hookean springs | Planetary orbits | Simple pendulums | It captures bond stretching and dissociation.
+M2#physics-u06-15-q3: Why does a pendulum released from 90° take longer per swing than 2π√(L/g) predicts? | The restoring force grows more slowly than the angle, so the motion isn't SHM | Air resistance always slows the larger swings much more than small ones | Gravity is weaker at large angles, since the bob is then higher up | The string stretches more at large angles, lengthening the pendulum | The restoring force is proportional to sin θ, which falls below θ at large angles.
 Q: What is an anharmonic oscillator? | One whose restoring force isn't exactly proportional to displacement.
 Q: Name three signs of anharmonicity. | Amplitude-dependent period, harmonics in the motion, and an average position that shifts with amplitude.
 Q: What is the general potential expansion for an anharmonic oscillator? | U(x) = ½kx^{2} + ⅓αx^{3} + ¼βx^{4}.
@@ -729,7 +729,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is a limit cycle? | An isolated closed trajectory in phase space that nearby motions approach: a self-sustained oscillation.
 Q: What does the Duffing oscillator's bent resonance curve cause? | Multiple stable amplitudes, jumps and hysteresis when the frequency is swept.
 M1#physics-u06-16-q1: Which is a self-sustained oscillator? | Van der Pol oscillator | Mass on a spring | Simple pendulum | Damped LC circuit | It settles on a limit cycle without a periodic drive.
-M2#physics-u06-16-q2: Superposition fails for nonlinear systems because: | The equations aren't linear in the variables | They have no solutions | They are always chaotic | They're undamped | Sums of solutions aren't solutions.
+M2#physics-u06-16-q2: Superposition fails for nonlinear systems because: | The equations aren't linear in the variables | They have no solutions that can be written down | They are always chaotic for all initial conditions | They are undamped, so the energy never decays | Sums of solutions aren't solutions.
 M2#physics-u06-16-q3: What distinguishes a nonlinear oscillator from a simple harmonic one? | Its period depends on its amplitude | Its period is always exactly constant | It cannot oscillate at all | Its energy is never conserved | In a nonlinear oscillator the restoring force isn't proportional to displacement, so the period changes with amplitude.
 Q: What fails for nonlinear oscillators that works for linear ones? | Superposition.
 Q: Name three behaviours unique to nonlinear oscillators. | Amplitude-dependent frequencies, jumps and hysteresis, limit cycles, synchronisation or chaos.
@@ -772,7 +772,7 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: At what frequency is parametric resonance strongest? | At twice the natural frequency.
 Q: How does a child pump a swing without a push? | By shifting their centre of mass up and down twice per cycle, changing the effective length.
-M1#physics-u06-17-q1: Parametric resonance varies: | A parameter like length or stiffness | The driving force directly | Only the mass | Only the damping | It's a modulation of the system itself.
+M1#physics-u06-17-q1: Parametric resonance varies: | A parameter like length or stiffness | The amplitude of the driving force directly | Only the mass of the oscillating body | Only the damping coefficient of the system | It's a modulation of the system itself.
 M2#physics-u06-17-q2: Faraday waves on a vibrating liquid oscillate at: | Half the drive frequency | The drive frequency | Twice the drive frequency | Unrelated frequencies | Parametric response at Ω/2.
 Q: What is parametric resonance? | Growing oscillations by periodically varying a system parameter, such as length or stiffness.
 Q: What equation describes parametric resonance? | The Mathieu equation, ẍ + ω_{0}^{2}[1 + h cos(Ωt)]x = 0.
@@ -817,8 +817,8 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Above what frequency ratio does a spring mount isolate vibration? | ω/ω_{0} > √2.
 Q: What does a peak at twice running speed in a vibration spectrum often indicate? | Shaft misalignment.
-M1#physics-u06-18-q1: A tuned mass damper works by: | Absorbing energy at a target frequency with its own resonance | Stiffening the building | Adding friction everywhere | Changing gravity | Its resonance opposes the structure's motion.
-M2#physics-u06-18-q2: To isolate a machine running at 50 Hz, the mount's natural frequency should be: | Well below 35 Hz, e.g. 10 Hz | 50 Hz | Above 50 Hz | Exactly 35 Hz | Need ω/ω_{0} ≫ √2.
+M1#physics-u06-18-q1: A tuned mass damper works by: | Absorbing energy at a target frequency with its own resonance | Stiffening the whole building so that it can't sway at all | Adding friction evenly to every floor of the building | Changing the effective gravity acting on the structure | Its resonance opposes the structure's motion.
+M2#physics-u06-18-q2: To isolate a machine running at 50 Hz, the mount's natural frequency should be: | Well below 35 Hz, e.g. 10 Hz | Exactly 50 Hz, to match it | Well above 50 Hz, e.g. 100 Hz | Exactly 35 Hz, i.e. 50/√2 | Need ω/ω_{0} ≫ √2.
 Q: Why is vibration analysis used? | To prevent fatigue, noise and failure and diagnose faults early.
 Q: What instruments measure vibration? | Piezoelectric or MEMS accelerometers and laser vibrometers.
 Q: What does a spectrum peak at running speed indicate? | Imbalance.

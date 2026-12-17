@@ -80,7 +80,7 @@ SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition,
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What makes Einstein's equations nonlinear? | Gravitational field energy itself gravitates; the metric appears in products in the curvature.
 Q: What does the d'Alembertian □ represent? | The relativistic wave operator (1/c^{2})∂_{t}^{2} − ∇^{2}.
-M1#physics-u41-02-q1: The Klein–Gordon dispersion relation corresponds to: | E^{2} = p^{2}c^{2} + m^{2}c^{4} | E = pc only | E = p^{2}/2m | E = mc^{2} only | Relativistic energy.
+M1#physics-u41-02-q1: The Klein–Gordon dispersion relation corresponds to: | E^{2} = p^{2}c^{2} + m^{2}c^{4} | E^{2} = p^{2}c^{2} − m^{2}c^{4} | E = p^{2}/2m + mc^{2} | E^{2} = pc + m^{2}c^{4} | Relativistic energy.
 M2#physics-u41-02-q2: Superposition holds for: | Linear field equations | All field equations | Only Einstein's equations | Turbulent flows | Fields add.
 
 ## Lagrangian field theory
@@ -122,8 +122,8 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
 Q: What is the Lagrangian density of a vibrating string? | ½μ(∂y/∂t)^{2} − ½T(∂y/∂x)^{2}.
 Q: Why must ℒ be a Lorentz scalar? | So the action and hence the field equations are the same in all inertial frames.
-M1#physics-u41-03-q1: The φ^{4} theory with negative m^{2} shows: | Spontaneous symmetry breaking | No vacuum | Free particles only | Gauge fields | Double-well potential.
-M2#physics-u41-03-q2: Each field in a Lagrangian gives: | Its own Euler–Lagrange equation | No equations | A conserved charge only | A gauge boson | One equation per field.
+M1#physics-u41-03-q1: The φ^{4} theory with negative m^{2} shows: | Spontaneous symmetry breaking | No stable vacuum at all | Free particles only | Massless gauge fields | Double-well potential.
+M2#physics-u41-03-q2: Each field in a Lagrangian gives: | Its own Euler–Lagrange equation | No equations of motion at all | A conserved charge only | A new massless gauge boson | One equation per field.
 
 ## Hamiltonian field theory
 S: Hamiltonian field theory treats a field and its conjugate momentum density as canonical variables at every point. It gives the energy density, leads to Poisson brackets of fields, and is the starting point for canonical quantisation.
@@ -164,7 +164,7 @@ SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addi
 SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What is the conjugate momentum density of a scalar field? | π = ∂ℒ/∂φ̇ = φ̇ for a standard kinetic term.
 Q: What does canonical quantisation impose on fields? | [φ(x), π(y)] = iħδ^{3}(x − y).
-M1#physics-u41-04-q1: The scalar-field Hamiltonian density includes: | ½π^{2} + ½(∇φ)^{2} + V | ½π^{2} − V | Only V | π^{2}φ^{2} | Kinetic, gradient and potential.
+M1#physics-u41-04-q1: The scalar-field Hamiltonian density includes: | ½π^{2} + ½(∇φ)^{2} + V | ½π^{2} − ½(∇φ)^{2} − V | ½π^{2} + ½(∇φ)^{2} − V | π^{2} + (∇φ)^{2} + V | Kinetic, gradient and potential.
 M2#physics-u41-04-q2: The ADM formalism is a Hamiltonian version of: | General relativity | QED | Fluid dynamics | Thermodynamics | Used in numerical relativity.
 
 ## Field symmetries
@@ -244,8 +244,8 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is the Noether current for the Dirac field's U(1) symmetry? | ψ̄γ^{μ}ψ, the probability (or charge) current.
 Q: What equation expresses local conservation? | ∂ρ/∂t + ∇·j = 0, or ∂_{μ}j^{μ} = 0.
-M1#physics-u41-06-q1: Spacetime translation symmetry gives: | The energy–momentum tensor | Electric charge | Isospin | Parity | T^{μν}.
-M2#physics-u41-06-q2: Anomalies can: | Break classical conservation laws quantum-mechanically | Create charge | Remove gauge fields | Make fields classical | E.g. axial current.
+M1#physics-u41-06-q1: Spacetime translation symmetry gives: | The energy–momentum tensor | Conserved electric charge | Conserved isospin | Conserved parity | T^{μν}.
+M2#physics-u41-06-q2: Anomalies can: | Break classical conservation laws quantum-mechanically | Create net electric charge out of the empty vacuum | Remove the gauge fields from a theory entirely | Make quantum fields behave like classical fields | E.g. axial current.
 
 ## Conservation laws
 S: Conservation laws state that certain quantities, such as energy, momentum, angular momentum and charge, stay constant in isolated systems. In field theory they take the form of continuity equations linking densities to fluxes, and they come from symmetries.
@@ -328,8 +328,8 @@ SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1
 SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
 Q: What are the two Lorentz invariants of the EM field? | B^{2} − E^{2}/c^{2} and E·B.
 Q: What does the Aharonov–Bohm effect show? | Electromagnetic potentials affect quantum phases even in regions with zero field.
-M1#physics-u41-08-q1: The homogeneous Maxwell equations follow from: | F = dA (Bianchi identity) | Charge conservation | Gauss's law | Lenz's law | No monopoles, Faraday's law.
-M2#physics-u41-08-q2: If E·B = 0 and |E| < c|B| in one frame, then: | There is a frame with only B | E vanishes everywhere | B vanishes | No frame changes it | Invariants determine this.
+M1#physics-u41-08-q1: The homogeneous Maxwell equations follow from: | F = dA (Bianchi identity) | Conservation of charge | Gauss's law for E | Lenz's law | No monopoles, Faraday's law.
+M2#physics-u41-08-q2: If E·B = 0 and |E| < c|B| in one frame, then: | There is a frame with only B | E vanishes in every frame | B vanishes in some frame | No boost changes E or B | Invariants determine this.
 
 ## Stress-energy tensors
 S: The stress-energy tensor T^{μν} collects energy density, momentum density, energy flux and stress (pressure and shear) into one symmetric object. It is the conserved current of spacetime translations and the source of gravity in general relativity.
@@ -372,7 +372,7 @@ SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition,
 Q: What does T^{00} represent? | Energy density.
 Q: Why is the electromagnetic stress-energy tensor traceless? | Electromagnetism is scale (conformally) invariant; massless radiation has p = ρc^{2}/3.
 M1#physics-u41-09-q1: For dark energy (cosmological constant), w equals: | −1 | 0 | 1/3 | 1 | p = −ρc^{2}.
-M2#physics-u41-09-q2: T^{ij} components represent: | Stress (momentum flux) | Energy density | Charge | Spin | Pressure and shear.
+M2#physics-u41-09-q2: T^{ij} components represent: | Stress (momentum flux) | Energy density (T^{00}) | Charge density (j^{0}) | Spin density (S^{ij}) | Pressure and shear.
 
 ## Classical wave fields
 S: Wave fields carry energy and information through space as oscillations of a field. Sound, water waves, light and gravitational waves share common mathematics: wave equations, dispersion relations, interference and diffraction.
@@ -495,7 +495,7 @@ SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1
 SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the retarded time? | t_{r} = t − |r − r'|/c, the time a signal left the source to arrive now.
 Q: What does Yukawa's Green's function describe? | A screened or short-range interaction with range 1/μ.
-M1#physics-u41-12-q1: In 3D, wave Green's functions are sharp (no tail) because: | Huygens' principle holds in odd dimensions ≥ 3 | Waves are slow | Light has mass | Space is flat only | Clean wavefronts.
+M1#physics-u41-12-q1: In 3D, wave Green's functions are sharp (no tail) because: | Huygens' principle holds in odd dimensions ≥ 3 | Waves travel slowly in three dimensions | Light has a small mass in three dimensions | Space is flat only in three dimensions | Clean wavefronts.
 M2#physics-u41-12-q2: Liénard–Wiechert potentials describe fields of: | A moving point charge | A static dipole | Gravity | Magnetic monopoles | From the retarded Green's function.
 
 ## Boundary conditions
@@ -537,7 +537,7 @@ SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wile
 Q: What is a Neumann boundary condition? | The normal derivative of the field is specified at the boundary.
 Q: What happens to tangential E at a perfect conductor? | It is zero.
 M1#physics-u41-13-q1: Which EM component is always continuous across an interface? | Tangential E | Normal D always | Tangential H always | Normal E | No surface magnetic charge.
-M2#physics-u41-13-q2: Perfectly matched layers are used to: | Absorb outgoing waves in simulations | Reflect waves | Add sources | Fix temperature | Mimic infinite space.
+M2#physics-u41-13-q2: Perfectly matched layers are used to: | Absorb outgoing waves in simulations | Reflect waves back into the domain | Add sources at the boundaries | Fix the temperature at the edges | Mimic infinite space.
 
 ## Radiation from sources
 S: Accelerating charges radiate electromagnetic waves, and oscillating masses radiate gravitational waves. Multipole expansions show how radiated power depends on the source's size, frequency and motion, explaining antennas, synchrotron light and the sky's colour.
@@ -621,6 +621,6 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is the Knudsen number? | The ratio of mean free path to system size; continuum models need Kn ≪ 1.
 Q: What field describes a nematic liquid crystal? | The director field n(x), giving the local average molecular orientation.
-M1#physics-u41-15-q1: S-waves cannot travel through liquids because: | Liquids have zero shear modulus | Liquids are too dense | They are too fast | Liquids are opaque | μ = 0.
+M1#physics-u41-15-q1: S-waves cannot travel through liquids because: | Liquids have zero shear modulus | Liquids are too dense for S-waves | S-waves are too fast for liquids | Liquids are opaque to S-waves | μ = 0.
 M2#physics-u41-15-q2: Ginzburg–Landau theory uses: | An order parameter field | Individual atoms | Feynman diagrams only | Rigid bodies | Phenomenological free energy.
 `;

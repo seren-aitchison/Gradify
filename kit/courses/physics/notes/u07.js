@@ -30,7 +30,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: State Newton's law of gravitation. | F = Gm_{1}m_{2}/r^{2}, attractive, along the line between centres.
 Q: What does the shell theorem say? | A spherically symmetric mass attracts outside bodies as if all its mass were at its centre (and exerts no net force inside a hollow shell).
 M1#physics-u07-01-q1: If the distance between two masses triples, the force: | Falls to 1/9 | Falls to 1/3 | Triples | Is unchanged | Inverse square.
-M2#physics-u07-01-q2: Who first measured G in the laboratory? | Cavendish (1798) | Newton | Kepler | Einstein | Using a torsion balance.
+M2#physics-u07-01-q2: Who first measured G in the laboratory? | Cavendish (1798) | Newton (1687) | Maskelyne (1774) | Eötvös (1889) | Using a torsion balance.
 M2#physics-u07-01-q3: The distance between two masses is doubled. What happens to the gravitational force? | It falls to a quarter | It halves | It doubles | It stays the same | Newton's law is an inverse square law: F ∝ 1/r².
 Q: What is the value of G? | 6.674 × 10^{-11} N m^{2} kg^{-2}.
 Q: Is gravity ever repulsive? | No. It is always attractive.
@@ -73,8 +73,8 @@ SRC: OpenStax, University Physics Volume 1, section 13.2 "Gravitation Near Earth
 SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How does g vary inside a uniform solid sphere? | Proportionally to distance from the centre.
 Q: What is the gravitational field inside a hollow spherical shell? | Zero.
-M1#physics-u07-02-q1: Gravitational field lines near Earth's surface are: | Nearly parallel and evenly spaced | Circular | Radiating outward | Absent | A small region of a radial field looks uniform.
-M2#physics-u07-02-q2: Gauss's law for gravity has a minus sign because: | Gravity attracts, so the field points inward | G is negative | Mass is negative | It's a convention only | Field lines end on masses.
+M1#physics-u07-02-q1: Gravitational field lines near Earth's surface are: | Nearly parallel and evenly spaced | Circular around the Earth's axis | Radiating outward from the surface | Absent close to the surface | A small region of a radial field looks uniform.
+M2#physics-u07-02-q2: Gauss's law for gravity has a minus sign because: | Gravity attracts, so the field points inward | G is a negative constant in SI units | Mass can be negative as well as positive | It's only a convention with no meaning | Field lines end on masses.
 Q: What is a gravitational field? | The region around a mass where other masses feel a force.
 Q: What do the density of field lines show? | The strength of the field.
 Q: What is the field pattern around a spherical mass? | Radial lines pointing inward, with strength proportional to 1/r^{2}.
@@ -204,7 +204,7 @@ SRC: OpenStax, University Physics Volume 1, section 13.3 "Gravitational Potentia
 SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the escape velocity from Earth's surface? | About 11.2 km s^{-1}.
 Q: What is the Schwarzschild radius? | R_{s} = 2GM/c^{2}, the radius at which escape speed equals c.
-M1#physics-u07-05-q1: Escape velocity depends on the projectile's: | Nothing about the projectile | Mass | Shape | Charge | v_{esc} = √(2GM/R).
+M1#physics-u07-05-q1: Escape velocity depends on the projectile's: | Nothing about the projectile | Mass of the projectile | Shape of the projectile | Electric charge of the projectile | v_{esc} = √(2GM/R).
 M2#physics-u07-05-q2: A planet has the same density as Earth but twice its radius. Its escape velocity: | Doubles | Is the same | Halves | Quadruples | M ∝ R^{3}, so √(M/R) ∝ R.
 M2#physics-u07-05-q3: How does escape velocity compare with circular orbital speed at the same distance? | It is √2 times larger | It is the same | It is twice as large | It is half as large | v_esc = √(2GM/r) and v_orb = √(GM/r), so v_esc = √2 × v_orb.
 Q: What is escape velocity? | The minimum launch speed for an unpowered object to escape a body's gravity completely.
@@ -250,7 +250,7 @@ SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cam
 Q: What is the orbital speed of a circular orbit of radius r? | v = √(GM/r).
 Q: How do orbital and escape speeds at the same radius compare? | v_{esc} = √2 v_{orb}.
 M1#physics-u07-06-q1: A satellite moves to an orbit 4 times larger in radius. Its speed: | Halves | Doubles | Quarters | Stays the same | v ∝ 1/√r.
-M2#physics-u07-06-q2: The period of a geostationary orbit is: | One sidereal day (23 h 56 min) | 24 h exactly | 12 h | 90 min | It matches Earth's rotation relative to the stars.
+M2#physics-u07-06-q2: The period of a geostationary orbit is: | One sidereal day (23 h 56 min) | One solar day (24 h exactly) | Half a sidereal day (11 h 58 min) | One sidereal month (27.3 days) | It matches Earth's rotation relative to the stars.
 M2#physics-u07-06-q3: How does circular orbital speed change with distance from the star? | It decreases as 1/√r | It increases as √r | It is the same at every distance | It increases as r² | v = √(GM/r), so more distant orbits are slower.
 Q: What supplies the centripetal force for a satellite in circular orbit? | Gravity.
 Q: What is the period of a circular orbit? | T = 2π√(r^{3}/GM).
@@ -393,9 +393,9 @@ SRC: OpenStax, Astronomy 2e, section 3.5 "Motions of Satellites and Spacecraft" 
 SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why are Earth observation satellites often sun-synchronous? | So they pass over each place at the same local solar time, giving consistent lighting.
 Q: What happens to a LEO satellite's speed as drag lowers its orbit? | It increases.
-M1#physics-u07-09-q1: GPS satellites orbit in: | Medium Earth orbit (~20 000 km) | Geostationary orbit | LEO | Polar LEO only | About 12-hour orbits.
+M1#physics-u07-09-q1: GPS satellites orbit in: | Medium Earth orbit (~20 000 km) | Geostationary orbit (~36 000 km) | Low Earth orbit (~500 km) | Polar low Earth orbit (~800 km) | About 12-hour orbits.
 M2#physics-u07-09-q2: The net relativistic clock offset for GPS satellites is about: | +38 μs per day | −7 μs per day | 0 | +1 s per day | Gravitational blueshift exceeds velocity time dilation.
-M2#physics-u07-09-q3: Why must a geostationary satellite orbit at one particular height? | Its period must be exactly one day, which fixes its orbital radius | It must be beyond the reach of Earth's gravity | It must avoid the Moon's orbit | Its speed must be zero relative to the stars | T² ∝ r³ means only one radius gives a 24-hour period.
+M2#physics-u07-09-q3: Why must a geostationary satellite orbit at one particular height? | Its period must be exactly one day, which fixes its orbital radius | It must be beyond the reach of Earth's gravity to stay in place | It must avoid crossing the Moon's orbit around the Earth | Its speed must be zero relative to the distant fixed stars | T² ∝ r³ means only one radius gives a 24-hour period.
 Q: What altitudes count as low Earth orbit? | About 160 to 2000 km.
 Q: Why do LEO orbits decay? | Atmospheric drag.
 Q: How does a sun-synchronous orbit stay in step with the Sun? | It is near-polar and precesses once a year using Earth's bulge.
@@ -441,7 +441,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: State the virial theorem for circular gravitational orbits. | 2KE = −U, so E = −KE = U/2.
 Q: What sets the shape of an orbit at fixed energy? | Its angular momentum (larger L means less eccentric).
 M1#physics-u07-10-q1: For a circular orbit, if KE = 5 GJ, the total energy is: | −5 GJ | 5 GJ | −10 GJ | 10 GJ | E = −KE.
-M2#physics-u07-10-q2: The L^{2}/(2mr^{2}) term in the effective potential: | Prevents the orbit reaching r = 0 | Represents drag | Is the gravitational PE | Is always zero | It's a centrifugal barrier.
+M2#physics-u07-10-q2: The L^{2}/(2mr^{2}) term in the effective potential: | Prevents the orbit reaching r = 0 | Represents the drag on the orbiting body | Is the gravitational potential energy | Is always zero for bound orbits | It's a centrifugal barrier.
 M2#physics-u07-10-q3: What is the sign of the total energy of a bound orbit? | Negative | Positive | Zero | It changes sign each orbit | A bound orbit has total energy below zero; at escape velocity it reaches zero.
 Q: What fixes an orbit's size? | Its total energy, through the semi-major axis.
 Q: What is the kinetic energy of a circular orbit? | KE = GMm/(2r).
@@ -486,7 +486,7 @@ SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addi
 Q: What is the reduced mass? | μ = m_{1}m_{2}/(m_{1} + m_{2}).
 Q: How do the orbits of two stars about their CM compare in size? | In inverse proportion to their masses.
 M1#physics-u07-11-q1: The Sun wobbles around the Solar System's CM mainly due to: | Jupiter | Earth | Mercury | Comets | Jupiter has most of the planetary mass.
-M2#physics-u07-11-q2: Two equal-mass stars orbit their CM. Their orbits are: | The same size, on opposite sides | Different sizes | One star is stationary | Circular only | Equal masses ⇒ symmetric orbits.
+M2#physics-u07-11-q2: Two equal-mass stars orbit their CM. Their orbits are: | The same size, on opposite sides | Different sizes, on the same side | Concentric, with one star stationary | Circular only, whatever the energy | Equal masses ⇒ symmetric orbits.
 Q: What do two bodies under mutual gravity orbit? | Their common centre of mass.
 Q: How is the two-body problem simplified? | Into one body of reduced mass orbiting a fixed centre.
 Q: What is the period of a two-body orbit? | T^{2} = 4π^{2}a^{3}/(G(m_{1} + m_{2})).
@@ -572,7 +572,7 @@ SRC: de Pater I. and Lissauer J.J., Planetary Sciences, 2nd edition, Cambridge U
 Q: What is the Roche limit? | The distance inside which tidal forces disrupt a body held together by its own gravity.
 Q: Why can't Saturn's rings form a moon? | They lie inside the Roche limit, where tides prevent clumping.
 M1#physics-u07-13-q1: A denser satellite's Roche limit is: | Closer to the planet | Farther from the planet | The same | Undefined | d ∝ (ρ_{p}/ρ_{s})^{1/3}.
-M2#physics-u07-13-q2: Shoemaker–Levy 9 broke apart because: | It passed inside Jupiter's Roche limit | It hit an asteroid | Solar heating | Its rotation was too fast | Tidal disruption.
+M2#physics-u07-13-q2: Shoemaker–Levy 9 broke apart because: | It passed inside Jupiter's Roche limit | It collided with a passing asteroid | Solar heating melted its icy core | Its rotation was too fast to hold together | Tidal disruption.
 Q: What is the fluid Roche limit? | d ≈ 2.44 R_{p}(ρ_{p}/ρ_{s})^{1/3}.
 Q: What is the rigid Roche limit? | d ≈ 1.26 R_{p}(ρ_{p}/ρ_{s})^{1/3}.
 Q: Can denser satellites orbit closer or further in? | Closer.
@@ -614,7 +614,7 @@ SRC: OpenStax, Astronomy 2e, section 3.6 "Gravity with More Than Two Bodies" | s
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Why is JWST at L2? | It keeps Sun, Earth and Moon on one side for shielding and cooling, with constant geometry and continuous communications.
 Q: Which Lagrange points are stable? | L4 and L5 (when the mass ratio exceeds about 25).
-M1#physics-u07-14-q1: The Trojan asteroids are at Jupiter's: | L4 and L5 | L1 | L2 | L3 | Stable triangle points.
+M1#physics-u07-14-q1: The Trojan asteroids are at Jupiter's: | L4 and L5 | L1 and L2 | L2 and L3 | L1 and L3 | Stable triangle points.
 M2#physics-u07-14-q2: Spacecraft at L1 need station-keeping because: | L1 is an unstable equilibrium | Drag is large there | The Sun's gravity is zero there | It's inside Earth's atmosphere | Small displacements grow.
 Q: How many Lagrange points does a two-body system have? | Five.
 Q: Where is L1? | Between the two bodies.
@@ -657,8 +657,8 @@ SRC: OpenStax, Astronomy 2e, section 3.6 "Gravity with More Than Two Bodies" | s
 SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is the Jacobi constant? | The conserved energy-like quantity of the circular restricted three-body problem in the rotating frame.
 Q: Who discovered chaos while studying the three-body problem? | Henri Poincaré.
-M1#physics-u07-15-q1: The general three-body problem: | Has no general closed-form solution | Is always periodic | Reduces to Kepler's laws | Was solved by Newton | It can be chaotic.
-M2#physics-u07-15-q2: Kirkwood gaps in the asteroid belt are due to: | Orbital resonances with Jupiter | Collisions | Solar radiation | Mars's gravity | Resonant perturbations clear orbits.
+M1#physics-u07-15-q1: The general three-body problem: | Has no general closed-form solution | Is always periodic for any masses | Reduces exactly to Kepler's laws | Was solved in general by Newton | It can be chaotic.
+M2#physics-u07-15-q2: Kirkwood gaps in the asteroid belt are due to: | Orbital resonances with Jupiter | Collisions between asteroids | Pressure of solar radiation | The gravitational pull of Mars | Resonant perturbations clear orbits.
 Q: Does the general three-body problem have a closed-form solution? | No, and it can be chaotic.
 Q: What is the restricted three-body problem? | A tiny mass moving in the field of two massive bodies in circular orbits.
 Q: What is the formula for the Jacobi constant? | C = 2U_{eff} − v^{2}.
@@ -742,8 +742,8 @@ SRC: OpenStax, Astronomy 2e, section 3.5 "Motions of Satellites and Spacecraft" 
 SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is a Hohmann transfer orbit? | An ellipse tangent to both the initial and final circular orbits, needing one burn at each.
 Q: How often do Earth–Mars Hohmann launch windows occur? | About every 26 months (the synodic period).
-M1#physics-u07-17-q1: The semi-major axis of a Hohmann transfer from r_{1} to r_{2} is: | (r_{1} + r_{2})/2 | r_{2} − r_{1} | √(r_{1}r_{2}) | r_{1}r_{2} | Periapsis r_{1}, apoapsis r_{2}.
-M2#physics-u07-17-q2: An Earth–Mars Hohmann transfer takes about: | 8.5 months | 3 days | 3 years | 1 month | Half the period of the transfer ellipse.
+M1#physics-u07-17-q1: The semi-major axis of a Hohmann transfer from r_{1} to r_{2} is: | (r_{1} + r_{2})/2 | (r_{2} − r_{1})/2 | √(r_{1}r_{2}) | (r_{1}r_{2})/2 | Periapsis r_{1}, apoapsis r_{2}.
+M2#physics-u07-17-q2: An Earth–Mars Hohmann transfer takes about: | 8.5 months | 3 weeks | 2.5 years | 26 months | Half the period of the transfer ellipse.
 Q: How many burns does a Hohmann transfer use? | Two.
 Q: What is the semi-major axis of a Hohmann transfer orbit? | a_{t} = (r_{1} + r_{2})/2.
 Q: How long does a Hohmann transfer take? | Half the transfer orbit's period: t = π√(a_{t}^{3}/GM).
@@ -785,7 +785,7 @@ SRC: OpenStax, Astronomy 2e, section 3.6 "Gravity with More Than Two Bodies" | s
 SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: How was Neptune discovered? | By predicting its position from unexplained perturbations in Uranus's orbit.
 Q: What is J_{2}? | The coefficient describing a planet's oblateness, the main perturbation on low satellite orbits.
-M1#physics-u07-18-q1: Io, Europa and Ganymede are in a: | 1:2:4 orbital resonance | 1:1 resonance | Random pattern | 2:3 resonance | The Laplace resonance.
+M1#physics-u07-18-q1: Io, Europa and Ganymede are in a: | 1:2:4 orbital resonance | 1:1:1 orbital resonance | 2:3:5 orbital resonance | 1:3:9 orbital resonance | The Laplace resonance.
 M2#physics-u07-18-q2: Solar radiation pressure matters most for: | Light, large-area spacecraft | Planets | Dense small satellites | Rockets during launch | Force ∝ area, acceleration ∝ area/mass.
 Q: What is a gravitational perturbation? | A small correction to an orbit from other bodies, planet shapes, drag or radiation pressure.
 Q: How does perturbation theory treat these effects? | As small corrections that slowly change the orbital elements.
@@ -829,7 +829,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: How much of Mercury's perihelion precession is due to GR? | About 43 arcseconds per century.
 Q: Why does an orbit precess if the force isn't exactly inverse-square? | Only the 1/r^{2} force (and the harmonic force) give closed orbits (Bertrand's theorem).
 M1#physics-u07-19-q1: The Moon's orbital plane precesses with a period of: | 18.6 years | 1 month | 26 000 years | 1 year | Nodal precession.
-M2#physics-u07-19-q2: GR precession is largest for orbits that are: | Close and eccentric around massive bodies | Distant and circular | Around light bodies | Retrograde | ∝ M/(a(1 − e^{2})).
+M2#physics-u07-19-q2: GR precession is largest for orbits that are: | Close and eccentric around massive bodies | Distant and circular around massive bodies | Close and circular around light bodies | Distant, retrograde and highly inclined | ∝ M/(a(1 − e^{2})).
 Q: What is apsidal precession? | The slow rotation of an orbit's ellipse.
 Q: Does an orbit precess under a pure inverse-square force from a point mass? | No. The ellipse stays fixed.
 Q: What is Mercury's total perihelion precession? | About 574 arcseconds per century.
@@ -874,7 +874,7 @@ SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | second
 SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: How much does light bend passing the edge of the Sun? | 1.75 arcseconds (twice the Newtonian prediction).
 Q: What is gravitational redshift? | The decrease in frequency of light climbing out of a gravitational potential well.
-M1#physics-u07-20-q1: Which experiment first confirmed light bending? | Eddington's 1919 eclipse expedition | Michelson–Morley | Pound–Rebka | LIGO | Star positions near the eclipsed Sun shifted.
+M1#physics-u07-20-q1: Which experiment first confirmed light bending? | Eddington's 1919 eclipse expedition | The Michelson–Morley experiment | The Pound–Rebka experiment | LIGO's first detection in 2015 | Star positions near the eclipsed Sun shifted.
 M2#physics-u07-20-q2: A clock at a lower altitude runs: | Slower | Faster | At the same rate | Backwards | Deeper in the potential well.
 Q: How does general relativity describe gravity? | As curved spacetime.
 Q: What is gravitational time dilation near Earth? | Δt/t ≈ gh/c^{2}: clocks deeper in gravity run slower.
@@ -919,7 +919,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: What is an Einstein ring? | A ring image formed when a source, lens and observer are exactly aligned.
 Q: How does weak lensing reveal dark matter? | It measures the total mass from distortions of background galaxies, including mass that emits no light.
 M1#physics-u07-21-q1: Microlensing has been used to discover: | Exoplanets | Black hole spins | Neutrinos | Cosmic rays | Planets add brief features to lensing light curves.
-M2#physics-u07-21-q2: The Bullet Cluster is evidence for dark matter because: | Lensing mass is separated from the visible gas | It is very bright | It has no galaxies | Its light isn't bent | Most mass doesn't follow the baryons.
+M2#physics-u07-21-q2: The Bullet Cluster is evidence for dark matter because: | Lensing mass is separated from the visible gas | It is unusually bright in visible light | It contains no galaxies, only hot gas | Its light isn't bent by gravity at all | Most mass doesn't follow the baryons.
 Q: What is gravitational lensing? | The bending of light by a mass in front of a distant source, distorting, magnifying and multiplying its images.
 Q: What is strong lensing? | Multiple images, arcs and Einstein rings when source, lens and observer align.
 Q: What is weak lensing? | Small statistical distortions of many background galaxy shapes.
@@ -964,7 +964,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: What was the first direct detection of gravitational waves? | GW150914 by LIGO in 2015, from two merging black holes.
 Q: What is gravitational-wave strain? | The fractional change in length, h = ΔL/L.
 M1#physics-u07-22-q1: Gravitational waves travel at: | The speed of light | Faster than light | The speed of sound | 0.1c | Confirmed by GW170817.
-M2#physics-u07-22-q2: The Hulse–Taylor binary pulsar provided evidence of gravitational waves because: | Its orbit shrinks at the rate GR predicts for wave emission | It emits radio waves | It's very massive | It's rotating fast | Indirect evidence via energy loss.
+M2#physics-u07-22-q2: The Hulse–Taylor binary pulsar provided evidence of gravitational waves because: | Its orbit shrinks at the rate GR predicts for wave emission | It emits radio waves in pulses at a very regular rate | It is very massive, so it must emit strong waves | It rotates very fast, so it must radiate energy | Indirect evidence via energy loss.
 Q: What are gravitational waves? | Ripples in spacetime travelling at the speed of light, produced by accelerating masses.
 Q: When did Einstein predict gravitational waves? | 1916.
 Q: How many polarisations do gravitational waves have? | Two, + and ×, which stretch and squeeze space at 90°.

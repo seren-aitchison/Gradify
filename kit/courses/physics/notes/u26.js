@@ -101,8 +101,8 @@ SRC: OpenStax, University Physics Volume 1, section 13.7 "Einstein's Theory of G
 SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: How does general relativity describe gravity? | As the curvature of spacetime by mass and energy, with free particles following geodesics.
 Q: How does curvature show up physically? | As tidal forces: relative accelerations between nearby free-falling objects.
-M1#physics-u26-03-q1: In GR, a planet orbits the Sun because it: | Follows a geodesic in curved spacetime | Is pulled by a force | Is pushed by the ether | Is magnetic | Free fall.
-M2#physics-u26-03-q2: What sources spacetime curvature? | Energy, momentum, pressure and stress | Mass only | Charge only | Light only | Stress–energy tensor.
+M1#physics-u26-03-q1: In GR, a planet orbits the Sun because it: | Follows a geodesic in curved spacetime | Is pulled by a gravitational force field | Is pushed along by the luminiferous ether | Is held by magnetic attraction to the Sun | Free fall.
+M2#physics-u26-03-q2: What sources spacetime curvature? | Energy, momentum, pressure and stress | Rest mass only, as in Newton's theory | Electric charge only, like Maxwell's | Light only, through radiation pressure | Stress–energy tensor.
 
 ## Metric tensors
 S: The metric tensor defines distances and times in spacetime, determining its geometry. Given the metric, you can calculate proper times, light paths, curvature and orbits.
@@ -138,7 +138,7 @@ SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity
 Q: What does the metric tensor determine? | Spacetime intervals: distances, times and the geometry of spacetime.
 Q: How is the Newtonian potential related to the metric in weak fields? | g_{00} ≈ 1 + 2Φ/c^{2}.
 M1#physics-u26-04-q1: The metric tensor has how many independent components in 4D? | 10 | 16 | 4 | 6 | Symmetric.
-M2#physics-u26-04-q2: A coordinate singularity is: | An artefact of coordinates removable by changing them | A true infinity in curvature | Always at r = 0 | Physical | E.g. Schwarzschild horizon.
+M2#physics-u26-04-q2: A coordinate singularity is: | An artefact of coordinates removable by changing them | A true infinity in the spacetime curvature | A point that always lies at r = 0 | A physical barrier that nothing can cross | E.g. Schwarzschild horizon.
 
 ## Geodesics
 S: A geodesic is the straightest possible path in curved spacetime. Freely falling particles follow timelike geodesics; light follows null geodesics. Planetary orbits, light bending and falling apples are all geodesic motion.
@@ -246,8 +246,8 @@ SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity
 SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: State Einstein's field equations. | G_{μν} + Λg_{μν} = (8πG/c^{4})T_{μν}.
 Q: Why are the field equations nonlinear? | Gravitational field energy itself gravitates.
-M1#physics-u26-07-q1: The cosmological constant represents: | Vacuum energy (dark energy) | Dark matter | Black holes | Photons | Λ.
-M2#physics-u26-07-q2: In the weak-field limit, Einstein's equations reduce to: | Poisson's equation for gravity | Maxwell's equations | Schrödinger's equation | Hooke's law | Newtonian gravity.
+M1#physics-u26-07-q1: The cosmological constant represents: | Vacuum energy (dark energy) | Dark matter in galaxy haloes | The mass of black holes | The energy of photons | Λ.
+M2#physics-u26-07-q2: In the weak-field limit, Einstein's equations reduce to: | Poisson's equation for gravity | Maxwell's equations | Schrödinger's equation | Laplace's equation for E | Newtonian gravity.
 
 ## Stress-energy tensor
 S: The stress–energy tensor describes the density and flow of energy and momentum in spacetime. It's the source term in Einstein's equations: not just mass but energy, momentum, pressure and stress all curve spacetime.
@@ -354,7 +354,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: What is the ergosphere? | The region outside a rotating black hole's horizon where nothing can remain stationary relative to distant stars.
 Q: What does the no-hair theorem say? | Black holes are fully described by their mass, spin and charge.
 M1#physics-u26-10-q1: Black hole spin parameter χ ranges from: | 0 to 1 | 0 to infinity | −1 to 0 | 1 to 10 | Kerr bound.
-M2#physics-u26-10-q2: The Penrose process extracts energy from: | A black hole's rotation | Its charge | Hawking radiation | Its mass only | Ergosphere.
+M2#physics-u26-10-q2: The Penrose process extracts energy from: | A black hole's rotation | A black hole's charge | Hawking radiation | Its irreducible mass | Ergosphere.
 
 ## Gravitational time dilation
 S: Clocks deeper in a gravitational potential run slower than clocks higher up. The effect is tiny on Earth but measurable with atomic clocks over a single centimetre, and enormous near black holes.
@@ -391,7 +391,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: Do clocks run faster or slower lower in a gravitational field? | Slower.
 Q: What did the Pound–Rebka experiment measure? | The gravitational frequency shift of gamma rays over a 22.5 m height.
 M1#physics-u26-11-q1: Optical clocks have detected gravitational time dilation over: | Centimetres | Kilometres only | Light-years | Never | Height differences ~1 cm.
-M2#physics-u26-11-q2: GPS satellite clocks run fast mainly because of: | Weaker gravity at altitude | Their speed | Temperature | Solar wind | Gravitational effect dominates.
+M2#physics-u26-11-q2: GPS satellite clocks run fast mainly because of: | Weaker gravity at altitude | Their high orbital speed | Their low temperature | The solar wind | Gravitational effect dominates.
 
 ## Gravitational redshift
 S: Light climbing out of a gravitational well loses energy and is shifted to longer wavelengths. Gravitational redshift is seen from white dwarfs, neutron stars, black-hole surroundings and in precise laboratory measurements.
@@ -499,8 +499,8 @@ SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | second
 SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: How much does light bend grazing the Sun? | 1.75 arcseconds.
 Q: What is the Shapiro delay? | The extra time for signals passing near a massive body due to spacetime curvature.
-M1#physics-u26-14-q1: The 1919 eclipse expedition was led by: | Eddington and Dyson | Einstein | Hubble | Michelson | Confirmed light bending.
-M2#physics-u26-14-q2: Microlensing can detect: | Planets around distant stars | Black hole spins | Neutrinos | Dark energy directly | Brightening light curves.
+M1#physics-u26-14-q1: The 1919 eclipse expedition was led by: | Eddington and Dyson | Einstein and Freundlich | Hubble and Humason | Michelson and Morley | Confirmed light bending.
+M2#physics-u26-14-q2: Microlensing can detect: | Planets around distant stars | The spins of black holes | Neutrinos from the Sun | Dark energy directly | Brightening light curves.
 
 ## Black holes and event horizons
 S: A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape. Its boundary, the event horizon, is a one-way membrane; black holes form from collapsing massive stars and grow at galaxy centres.
@@ -537,7 +537,7 @@ SRC: OpenStax, Astronomy 2e, section 24.6 "Evidence for Black Holes" | secondary
 SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What is an event horizon? | The boundary beyond which nothing can escape to infinity.
 Q: What did the Event Horizon Telescope image? | The shadows of the black holes M87* and Sgr A*.
-M1#physics-u26-15-q1: The supermassive black hole at the Milky Way's centre has about: | 4 million solar masses | 4 solar masses | 4 billion | 400 | Sgr A*.
+M1#physics-u26-15-q1: The supermassive black hole at the Milky Way's centre has about: | 4 million solar masses | 4 solar masses | 4 billion solar masses | 400 solar masses | Sgr A*.
 M2#physics-u26-15-q2: Black hole entropy is proportional to: | Horizon area | Volume | Mass only | Temperature | Bekenstein–Hawking.
 
 ## Singularities
@@ -574,7 +574,7 @@ SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity
 Q: What do the Penrose–Hawking theorems show? | Under general conditions, GR predicts singularities in gravitational collapse and the Big Bang.
 Q: What is cosmic censorship? | The conjecture that singularities from collapse are hidden behind event horizons.
 M1#physics-u26-16-q1: The Kerr singularity is shaped like: | A ring | A point | A sphere | A plane | Rotating black holes.
-M2#physics-u26-16-q2: Singularities signal: | The breakdown of classical GR | Infinite mass | Wormholes | White holes always | Need quantum gravity.
+M2#physics-u26-16-q2: Singularities signal: | The breakdown of classical GR | Infinite mass in a finite volume | An entrance to a wormhole | The presence of a white hole | Need quantum gravity.
 
 ## Gravitational waves
 S: Gravitational waves are ripples in spacetime curvature that travel at the speed of light, produced by accelerating masses. Predicted in 1916 and detected in 2015, they've opened a new window on black holes, neutron stars and gravity itself.
@@ -608,7 +608,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: How were gravitational waves first directly detected? | By LIGO in 2015 (GW150914), from merging black holes.
 Q: Why do gravitational waves carry information so cleanly? | They interact very weakly with matter, passing through it unaltered.
 M1#physics-u26-17-q1: Gravitational-wave strain from distant mergers at Earth is about: | 10^{-21} | 10^{-6} | 1 | 10^{-50} | Tiny.
-M2#physics-u26-17-q2: LISA will detect gravitational waves at: | Millihertz frequencies | Kilohertz | Nanohertz | Gigahertz | Space-based.
+M2#physics-u26-17-q2: LISA will detect gravitational waves at: | Millihertz frequencies | Kilohertz frequencies | Nanohertz frequencies | Gigahertz frequencies | Space-based.
 
 ## Binary systems and gravitational radiation
 S: Two compact objects orbiting each other emit gravitational waves, losing energy and spiralling together. This inspiral, ending in a merger and ringdown, has been measured precisely in binary pulsars and gravitational-wave detectors.
@@ -644,7 +644,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: What did the Hulse–Taylor binary pulsar demonstrate? | Orbital decay matching energy loss to gravitational waves predicted by GR.
 Q: What is the chirp mass? | The mass combination controlling a binary's frequency evolution during inspiral.
 M1#physics-u26-18-q1: The three phases of a merger signal are: | Inspiral, merger, ringdown | Rise, fall, rise | Pulse, pause, pulse | Inflation, collapse, bounce | Waveform.
-M2#physics-u26-18-q2: Standard sirens measure: | Distances (for the Hubble constant) | Masses only | Spin only | Temperatures | Amplitude gives distance.
+M2#physics-u26-18-q2: Standard sirens measure: | Distances (for the Hubble constant) | Masses only (for the mass function) | Spins only (for black hole formation) | Temperatures (for the merger remnant) | Amplitude gives distance.
 
 ## Cosmological solutions
 S: Applying general relativity to the whole universe, assuming it's uniform on large scales, gives expanding or contracting models. These Friedmann–Lemaître–Robertson–Walker solutions are the foundation of modern cosmology.
@@ -757,7 +757,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: Name three classic tests of general relativity. | Mercury's perihelion precession, light deflection and gravitational redshift.
 Q: What did Gravity Probe B measure? | The geodetic effect and frame dragging around Earth.
 M1#physics-u26-21-q1: In GR, the PPN parameter γ equals: | 1 | 0 | 2 | ½ | Space curvature.
-M2#physics-u26-21-q2: Lunar laser ranging uses: | Retroreflectors left by Apollo | Radio telescopes | Gravitational waves | Satellites only | Measures Earth–Moon distance to mm.
+M2#physics-u26-21-q2: Lunar laser ranging uses: | Retroreflectors left by Apollo | Large radio telescopes | Gravitational waves | Orbiting satellites only | Measures Earth–Moon distance to mm.
 
 ## Numerical relativity
 S: Numerical relativity solves Einstein's equations on supercomputers when no exact solution exists, most famously for merging black holes and neutron stars. Its waveforms made gravitational-wave detection and interpretation possible.
@@ -791,7 +791,7 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What was achieved in 2005 in numerical relativity? | The first stable simulations of binary black hole mergers.
 Q: How do numerical simulations help gravitational-wave astronomy? | They provide accurate merger waveforms for searching and interpreting data.
 M1#physics-u26-22-q1: Merging black holes can give the remnant a recoil "kick" of up to: | Thousands of km s^{-1} | 1 m s^{-1} | The speed of light | Zero always | Asymmetric emission.
-M2#physics-u26-22-q2: Neutron-star merger simulations must include: | Magnetohydrodynamics and nuclear physics | Only vacuum GR | Quantum gravity | Nothing beyond Newton | Matter physics.
+M2#physics-u26-22-q2: Neutron-star merger simulations must include: | Magnetohydrodynamics and nuclear physics | Only vacuum general relativity | A full theory of quantum gravity | Nothing beyond Newtonian gravity | Matter physics.
 
 ## Quantum gravity challenges
 S: Quantum mechanics and general relativity are both spectacularly successful but don't fit together. A quantum theory of gravity is needed to understand black hole interiors, the Big Bang and the nature of spacetime, but none is yet established.
@@ -826,5 +826,5 @@ SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity
 Q: What is Hawking radiation? | Thermal radiation emitted by black holes due to quantum effects near the horizon.
 Q: What is the black hole information paradox? | Whether information falling into a black hole is lost when it evaporates, conflicting with quantum unitarity.
 M1#physics-u26-23-q1: The Planck length is about: | 10^{-35} m | 10^{-15} m | 10^{-10} m | 10^{-20} m | √(ħG/c^{3}).
-M2#physics-u26-23-q2: AdS/CFT is an example of: | Holography relating gravity to quantum field theory | A particle collider | A gravitational-wave detector | Classical GR | String theory duality.
+M2#physics-u26-23-q2: AdS/CFT is an example of: | Holography relating gravity to quantum field theory | A design for a particle collider in curved space | A type of laser gravitational-wave detector | A classical solution of general relativity | String theory duality.
 `;

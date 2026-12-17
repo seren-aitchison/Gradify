@@ -176,7 +176,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: How does intensity fall with distance from a point source? | As 1/r^{2}.
 Q: What is the SOFAR channel? | A layer in the ocean where sound speed is lowest, trapping and guiding low-frequency sound over huge distances.
 M1#physics-u10-05-q1: Moving three times farther from a point source reduces intensity by: | 9 | 3 | 27 | √3 | Inverse square.
-M2#physics-u10-05-q2: Why does distant thunder sound like a low rumble? | High frequencies are absorbed more over distance | Thunder is only low frequency | Sound speeds up | The ear adapts | Frequency-dependent attenuation.
+M2#physics-u10-05-q2: Why does distant thunder sound like a low rumble? | High frequencies are absorbed more over distance | Thunder only contains low frequencies at source | Sound speeds up as it travels over distance | The ear adapts to loud sounds by lowering pitch | Frequency-dependent attenuation.
 
 ## Phase and group velocity
 S: The phase velocity is how fast individual wave crests move; the group velocity is how fast the envelope of a wave packet, and hence energy and information, moves. They differ whenever the wave speed depends on frequency.
@@ -210,8 +210,8 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is group velocity? | dω/dk: the speed of the envelope of a wave packet, which carries energy.
 Q: Why can phase velocity exceed c? | Crests carry no information; only the group (signal) velocity is limited.
-M1#physics-u10-06-q1: For deep-water waves, group velocity is: | Half the phase velocity | Equal to it | Twice it | Zero | ω ∝ √k.
-M2#physics-u10-06-q2: A medium is non-dispersive when: | ω is proportional to k | v_{g} = 0 | ω is constant | k is constant | All frequencies travel at the same speed.
+M1#physics-u10-06-q1: For deep-water waves, group velocity is: | Half the phase velocity | Equal to the phase velocity | Twice the phase velocity | Zero for all wavelengths | ω ∝ √k.
+M2#physics-u10-06-q2: A medium is non-dispersive when: | ω is proportional to k | ω is proportional to k^{2} | ω is constant for all k | ω is proportional to √k | All frequencies travel at the same speed.
 
 ## Superposition
 S: When waves overlap in a linear medium, the total displacement at each point is the sum of the individual displacements. Waves pass through each other unchanged; superposition explains interference, standing waves, beats and Fourier analysis.
@@ -249,7 +249,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: State the principle of superposition. | When waves overlap, the resultant displacement is the sum of the individual displacements.
 Q: When does superposition fail? | In nonlinear media, typically at large amplitudes.
 M1#physics-u10-07-q1: Two waves of amplitude 4 cm meet in antiphase. The resultant amplitude is: | 0 | 8 cm | 4 cm | 16 cm | They cancel.
-M2#physics-u10-07-q2: Frequency doubling of laser light shows: | A nonlinear medium | Superposition | Diffraction | Polarisation | Nonlinear optics.
+M2#physics-u10-07-q2: Frequency doubling of laser light shows: | A nonlinear medium | Linear superposition | Single-slit diffraction | Rotation of polarisation | Nonlinear optics.
 M2#physics-u10-07-q3: Two equal waves meet exactly out of phase. What is the result? | They cancel to zero displacement | They double in amplitude | They reflect off each other | They change frequency | By superposition, displacements add; equal and opposite displacements cancel.
 
 ## Interference
@@ -293,8 +293,8 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is coherence? | A constant phase relationship between waves.
 Q: What is the fringe spacing in Young's experiment? | λD/d.
 M1#physics-u10-08-q1: Increasing the slit separation in Young's experiment makes fringes: | Closer together | Further apart | Brighter | Disappear | x ∝ 1/d.
-M2#physics-u10-08-q2: Interference of single electrons shows: | Each electron behaves as a wave going through both slits | Electrons are classical particles | Electrons interact with each other | The experiment is faulty | Quantum superposition.
-M2#physics-u10-08-q3: What phase difference gives maximum constructive interference? | 0° or a whole number of cycles | 90° | 180° | 270° | Waves in phase add to give the largest amplitude.
+M2#physics-u10-08-q2: Interference of single electrons shows: | Each electron behaves as a wave going through both slits | Electrons are classical particles that pass one slit each | Electrons interact with each other on the way to the screen | The experiment is faulty, since single electrons can't interfere | Quantum superposition.
+M2#physics-u10-08-q3: What phase difference gives maximum constructive interference? | 0° or a whole number of cycles | 90° or a quarter cycle | 180° or half a cycle | 270° or three quarters of a cycle | Waves in phase add to give the largest amplitude.
 M2#physics-u10-08-q4: On the screen of a double-slit experiment, what makes a dark fringe? | Waves from the two slits arriving in antiphase | Light being absorbed by the screen | No light passing through either slit | Waves arriving exactly in phase | A path difference of half a wavelength, or an odd number of half wavelengths, gives cancellation.
 
 ## Constructive and destructive interference
@@ -329,8 +329,8 @@ SRC: OpenStax, College Physics 2e, section 16.10 "Superposition and Interference
 SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What path difference gives destructive interference for in-phase sources? | An odd number of half wavelengths.
 Q: What phase change occurs on reflection from a denser medium? | π (half a wavelength).
-M1#physics-u10-09-q1: Two speakers in phase are 3.0 m and 3.5 m from you; λ = 1.0 m. You hear: | A quiet spot (destructive) | A loud spot | No sound change | Beats | Δ = 0.5λ.
-M2#physics-u10-09-q2: Two equal waves interfering constructively give intensity: | 4 times one wave's | 2 times | The same | Zero | Amplitude doubles, intensity ∝ A^{2}.
+M1#physics-u10-09-q1: Two speakers in phase are 3.0 m and 3.5 m from you; λ = 1.0 m. You hear: | A quiet spot (destructive) | A loud spot (constructive) | No change in the sound level | Beats at a frequency of 0.5 Hz | Δ = 0.5λ.
+M2#physics-u10-09-q2: Two equal waves interfering constructively give intensity: | 4 times one wave's | 2 times one wave's | The same as one wave's | Zero intensity | Amplitude doubles, intensity ∝ A^{2}.
 M2#physics-u10-09-q3: Two waves arrive with a path difference of 1.5 wavelengths. What kind of interference occurs? | Destructive | Constructive | Neither, they don't interact | It depends only on amplitude | A path difference of a whole number plus a half wavelength puts the waves in antiphase.
 
 ## Standing waves
@@ -441,7 +441,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Snell's law. | n_{1} sin θ_{1} = n_{2} sin θ_{2}.
 Q: When does total internal reflection occur? | When light goes from a higher to a lower index medium at an angle greater than the critical angle.
 M1#physics-u10-12-q1: The critical angle for glass (n = 1.5) to air is about: | 42° | 48° | 30° | 90° | sin^{-1}(1/1.5).
-M2#physics-u10-12-q2: Ocean waves approaching a beach turn to become: | Nearly parallel to the shore | Perpendicular to it | Unchanged | Faster | They slow in shallow water and refract.
+M2#physics-u10-12-q2: Ocean waves approaching a beach turn to become: | Nearly parallel to the shore | Perpendicular to the shore | Unchanged in direction | Faster as they get closer | They slow in shallow water and refract.
 
 ## Diffraction
 S: Diffraction is the spreading of waves when they pass through gaps or around obstacles. It's strongest when the gap is comparable to the wavelength, and it limits the resolution of every optical instrument.
@@ -516,7 +516,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What causes a prism to split white light? | Dispersion: the refractive index varies with wavelength.
 Q: Why does dispersion limit data rates in fibres? | Different frequency components travel at different speeds, spreading pulses.
 M1#physics-u10-14-q1: In glass, which colour travels slowest? | Violet | Red | Green | All equal | Highest n.
-M2#physics-u10-14-q2: Swell from a distant storm arrives as long waves first because: | Deep-water waves with longer λ travel faster | Short waves are absorbed | Wind speeds them | Tides | v ∝ √λ.
+M2#physics-u10-14-q2: Swell from a distant storm arrives as long waves first because: | Deep-water waves with longer λ travel faster | Short waves are absorbed by the ocean on the way | The wind speeds up the long waves more than short ones | Tides carry the long waves ahead of the short ones | v ∝ √λ.
 
 ## Polarisation
 S: Polarisation describes the direction of oscillation of a transverse wave. Light can be polarised by filters, reflection, scattering and certain crystals, and polarisation is used in sunglasses, screens, 3D cinema and stress analysis.
@@ -593,7 +593,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: Why must a short pulse contain many frequencies? | Because Δt Δω ≳ 1: localising in time requires spreading in frequency.
 Q: At what speed does a wave packet travel? | The group velocity.
 M1#physics-u10-16-q1: Making a wave packet narrower in space makes its range of wavenumbers: | Larger | Smaller | Zero | Unchanged | Δx Δk ≳ 1.
-M2#physics-u10-16-q2: The uncertainty principle Δx Δp ≥ ħ/2 follows from: | Fourier properties of wave packets with p = ħk | Measurement disturbance only | Classical mechanics | Relativity | It's a property of waves.
+M2#physics-u10-16-q2: The uncertainty principle Δx Δp ≥ ħ/2 follows from: | Fourier properties of wave packets with p = ħk | Measurement disturbance by the probe only | Newton's laws in classical mechanics | The finite speed of light in relativity | It's a property of waves.
 
 ## Beats
 S: Beats are the slow periodic swelling and fading of loudness when two waves of slightly different frequencies combine. The beat frequency equals the difference of the two frequencies.
@@ -628,7 +628,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the beat frequency? | The difference between the two frequencies.
 Q: Why do beats disappear when two strings are in tune? | Their frequency difference is zero.
 M1#physics-u10-17-q1: Two sources at 500 Hz and 506 Hz produce: | 6 beats per second | 3 beats per second | 1006 beats | 503 beats | Difference.
-M2#physics-u10-17-q2: The perceived pitch during beating is: | The average of the two frequencies | The difference | The sum | The lower frequency | The carrier is f̄.
+M2#physics-u10-17-q2: The perceived pitch during beating is: | The average of the two frequencies | The difference of the two frequencies | The sum of the two frequencies | The lower of the two frequencies | The carrier is f̄.
 M2#physics-u10-17-q3: Two notes of 440 Hz and 443 Hz sound together. What is the beat frequency? | 3 Hz | 441.5 Hz | 883 Hz | 1.5 Hz | The beat frequency is the difference between the two frequencies.
 
 ## Boundary conditions
@@ -705,7 +705,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: Why do drums have less definite pitch than strings? | Their mode frequencies aren't integer multiples of a fundamental.
 Q: What is the spacing between longitudinal modes in a laser cavity? | c/(2L).
 M1#physics-u10-19-q1: The second harmonic of a 100 Hz fundamental string is: | 200 Hz | 150 Hz | 50 Hz | 400 Hz | 2f_{1}.
-M2#physics-u10-19-q2: Why do small rooms have uneven bass? | Low-frequency room modes are widely spaced | Bass is absorbed | Walls are too hard | Speakers can't produce bass | Few modes, separated in frequency.
+M2#physics-u10-19-q2: Why do small rooms have uneven bass? | Low-frequency room modes are widely spaced | Bass is absorbed strongly by the air in rooms | The walls are too hard to reflect low frequencies | Speakers can't produce bass in small spaces | Few modes, separated in frequency.
 M2#physics-u10-19-q3: A string's fundamental frequency is 100 Hz. What is the frequency of its third harmonic? | 300 Hz | 150 Hz | 900 Hz | 33 Hz | For a string fixed at both ends, the nth harmonic is n times the fundamental.
 
 ## Coupled waves
@@ -739,8 +739,8 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What is an avoided crossing? | When coupled modes' frequencies approach, they repel and exchange character instead of crossing.
 Q: What condition maximises energy transfer between coupled waves? | Phase matching (equal propagation constants).
-M1#physics-u10-20-q1: A 3 dB fibre coupler: | Splits power equally | Doubles power | Blocks light | Reverses light | 3 dB = half.
-M2#physics-u10-20-q2: Polaritons are: | Coupled states of light and matter excitations | Particles of sound | Electrons | Polarised photons only | Avoided crossing between photon and, e.g., phonon or exciton modes.
+M1#physics-u10-20-q1: A 3 dB fibre coupler: | Splits power equally | Doubles the power | Blocks all the light | Reverses the light | 3 dB = half.
+M2#physics-u10-20-q2: Polaritons are: | Coupled states of light and matter excitations | Quantised particles of sound in a crystal | Electrons bound to holes by Coulomb forces | Polarised photons travelling in a vacuum only | Avoided crossing between photon and, e.g., phonon or exciton modes.
 
 ## Nonlinear waves
 S: In nonlinear media, a wave's speed depends on its amplitude, so waves steepen, break, generate harmonics and interact with each other. Ocean waves breaking on a beach, sonic booms and frequency-doubling lasers are all nonlinear wave effects.
@@ -810,7 +810,7 @@ SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | sec
 Q: What balance creates a soliton? | Nonlinear steepening balanced by dispersion.
 Q: What happens when two solitons collide? | They pass through each other and emerge with their shapes and speeds unchanged, apart from a phase shift.
 M1#physics-u10-22-q1: For KdV solitons, taller solitons travel: | Faster | Slower | At the same speed | Backward | Speed ∝ amplitude.
-M2#physics-u10-22-q2: Who first observed a soliton? | John Scott Russell | Newton | Huygens | Fourier | On the Union Canal, 1834.
+M2#physics-u10-22-q2: Who first observed a soliton? | John Scott Russell | Isaac Newton | Christiaan Huygens | Joseph Fourier | On the Union Canal, 1834.
 
 ## Wave energy and intensity
 S: Waves carry energy at a rate set by their amplitude, frequency and medium. Intensity, the power per unit area, grows with the square of amplitude, which is why doubling the amplitude of a sound quadruples its power.
@@ -884,7 +884,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Huygens' principle. | Every point on a wavefront acts as a source of secondary wavelets; their envelope forms the new wavefront.
 Q: What is the Poisson–Arago spot? | A bright spot at the centre of the shadow of a circular obstacle, predicted by wave theory.
 M1#physics-u10-24-q1: Huygens–Fresnel theory explains: | Diffraction | Photoelectric effect | Radioactivity | Nuclear fission | Interference of wavelets.
-M2#physics-u10-24-q2: Huygens' construction derives Snell's law from: | Different wave speeds in the two media | Particle collisions | Gravity | Polarisation | Wavelet radii differ.
+M2#physics-u10-24-q2: Huygens' construction derives Snell's law from: | Different wave speeds in the two media | Collisions of light particles at the surface | Gravity acting differently in each medium | Polarisation of the light at the boundary | Wavelet radii differ.
 
 ## Fourier decomposition of waves
 S: Any wave can be written as a sum (or integral) of sinusoidal waves of different frequencies, amplitudes and phases. Treating each component separately is often the easiest way to understand how complex waves travel, disperse and interact with systems.
@@ -924,5 +924,5 @@ SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wile
 Q: Why does plucking a string at its middle remove even harmonics? | Even harmonics have a node at the midpoint, so they can't be excited there.
 Q: How does Fourier decomposition help with dispersion? | Each frequency component travels at its own speed; recombining them shows how the wave changes shape.
 M1#physics-u10-25-q1: A sawtooth wave contains: | All harmonics | Only odd harmonics | Only the fundamental | No harmonics | Amplitudes 1/n for all n.
-M2#physics-u10-25-q2: The far-field diffraction pattern of an aperture is: | Its Fourier transform | Its image | A uniform patch | Its derivative | Fraunhofer diffraction.
+M2#physics-u10-25-q2: The far-field diffraction pattern of an aperture is: | Its Fourier transform | Its geometric image | A uniform bright patch | Its spatial derivative | Fraunhofer diffraction.
 `;

@@ -65,7 +65,7 @@ SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | sec
 Q: Why does pressure in a liquid not depend on the container's shape? | Pressure at a depth is set by ρgh plus surface pressure; walls supply whatever extra force balance is needed.
 Q: What is the scale height of Earth's atmosphere? | About 8 km.
 M1#physics-u08-02-q1: Pressure 20 m below a lake surface (ρ = 1000, g = 10, p_{0} = 10^{5} Pa) is: | 3 × 10^{5} Pa | 2 × 10^{5} Pa | 10^{5} Pa | 2 × 10^{4} Pa | 10^{5} + 2 × 10^{5}.
-M2#physics-u08-02-q2: A star is in hydrostatic equilibrium when: | Pressure gradient balances gravity | Fusion stops | It rotates | Its temperature is uniform | dp/dr = −ρg.
+M2#physics-u08-02-q2: A star is in hydrostatic equilibrium when: | Pressure gradient balances gravity | Fusion in the core stops completely | It rotates fast enough to stay round | Its temperature is uniform throughout | dp/dr = −ρg.
 
 ## Pascal's principle
 S: Pascal's principle states that a pressure change applied to an enclosed incompressible fluid is transmitted undiminished to every part of the fluid and its container walls. It's the basis of hydraulic machines.
@@ -131,7 +131,7 @@ SRC: OpenStax, College Physics 2e, section 11.7 "Archimedes’ Principle" | seco
 Q: State Archimedes' principle. | The buoyant force equals the weight of fluid displaced.
 Q: What fraction of a floating object is submerged? | The ratio of its density to the fluid's density.
 M1#physics-u08-04-q1: A block of density 600 kg m^{-3} floats in water. Fraction submerged: | 0.6 | 0.4 | 1 | 0.06 | ρ_{obj}/ρ_{water}.
-M2#physics-u08-04-q2: An ice cube floats in a glass of water. When it melts the water level: | Stays the same | Rises | Falls | Overflows | Melted ice exactly fills the volume it displaced.
+M2#physics-u08-04-q2: An ice cube floats in a glass of water. When it melts the water level: | Stays the same | Rises slightly | Falls slightly | Overflows the glass | Melted ice exactly fills the volume it displaced.
 
 ## Fluid statics
 S: Fluid statics covers fluids at rest: pressure distributions, forces on submerged surfaces, manometers and the stability of floating bodies. Because fluids at rest can't resist shear, every problem reduces to pressure balance.
@@ -202,8 +202,8 @@ SRC: OpenStax, University Physics Volume 1, section 14.5 "Fluid Dynamics" | seco
 SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is a streamline? | A line everywhere tangent to the flow velocity.
 Q: What is the material derivative? | The rate of change following a fluid particle: ∂/∂t + v·∇.
-M1#physics-u08-06-q1: In steady flow, streamlines: | Are the paths of fluid particles | Cross each other | Change with time | Are always straight | Steady ⇒ pathlines = streamlines.
-M2#physics-u08-06-q2: An ideal fluid is: | Incompressible and inviscid | Highly viscous | Compressible | Turbulent | The simplest model.
+M1#physics-u08-06-q1: In steady flow, streamlines: | Are the paths of fluid particles | Cross each other where flows meet | Change their shape with time | Are always straight and parallel | Steady ⇒ pathlines = streamlines.
+M2#physics-u08-06-q2: An ideal fluid is: | Incompressible and inviscid | Highly viscous and slow | Compressible and inviscid | Turbulent and incompressible | The simplest model.
 
 ## Continuity equation
 S: The continuity equation expresses conservation of mass in a flow. For an incompressible fluid in a pipe, the volume flow rate is the same everywhere, so the fluid speeds up where the pipe narrows.
@@ -268,8 +268,8 @@ SRC: OpenStax, University Physics Volume 1, section 14.5 "Fluid Dynamics" | seco
 SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is mass flow rate? | ṁ = ρAv, the mass passing a cross-section per second.
 Q: Why is the integral form of mass conservation useful? | It works for any control volume, including unsteady flows with accumulation.
-M1#physics-u08-08-q1: Air enters a duct at 2 kg s^{-1} and leaves at 1.5 kg s^{-1}. The mass inside: | Increases at 0.5 kg s^{-1} | Decreases | Stays constant | Can't be determined | Accumulation = in − out.
-M2#physics-u08-08-q2: For a gas heated as it flows through a constant-area pipe, the velocity: | Increases (density falls) | Decreases | Stays constant | Becomes zero | ρv = constant.
+M1#physics-u08-08-q1: Air enters a duct at 2 kg s^{-1} and leaves at 1.5 kg s^{-1}. The mass inside: | Increases at 0.5 kg s^{-1} | Decreases at 0.5 kg s^{-1} | Stays constant at all times | Increases at 3.5 kg s^{-1} | Accumulation = in − out.
+M2#physics-u08-08-q2: For a gas heated as it flows through a constant-area pipe, the velocity: | Increases (density falls) | Decreases (density rises) | Stays constant throughout | Falls to zero at the exit | ρv = constant.
 
 ## Bernoulli's equation
 S: Along a streamline in steady, incompressible, frictionless flow, pressure energy, kinetic energy and potential energy per unit volume add to a constant. Where fluid speeds up, its pressure falls.
@@ -303,7 +303,7 @@ SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | sec
 Q: State Bernoulli's equation. | p + ½ρv^{2} + ρgh is constant along a streamline (steady, incompressible, inviscid flow).
 Q: How does a Pitot tube measure airspeed? | From the difference between stagnation and static pressure, ½ρv^{2}.
 M1#physics-u08-09-q1: Water leaves a hole 5 m below the surface at (g = 9.8): | 9.9 m s^{-1} | 5 m s^{-1} | 49 m s^{-1} | 98 m s^{-1} | √(2 × 9.8 × 5).
-M2#physics-u08-09-q2: Bernoulli's equation assumes: | Steady, incompressible, inviscid flow | Turbulent flow | Compressible gas | High viscosity | It neglects friction.
+M2#physics-u08-09-q2: Bernoulli's equation assumes: | Steady, incompressible, inviscid flow | Turbulent, incompressible, viscous flow | Steady flow of a compressible gas | Unsteady flow at high viscosity | It neglects friction.
 
 ## Viscosity
 S: Viscosity is a fluid's internal friction: its resistance to layers sliding past each other. Honey is viscous, air barely so, but viscosity governs everything from blood flow to the drag on a bacterium.
@@ -479,7 +479,7 @@ SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | sec
 Q: What are the main types of drag? | Form (pressure) drag, skin friction, induced drag and wave drag.
 Q: What causes a wing to stall? | At high angle of attack the boundary layer separates, so lift falls and drag rises.
 M1#physics-u08-14-q1: Doubling airspeed multiplies lift (same C_{L}) by: | 4 | 2 | √2 | 8 | ∝ v^{2}.
-M2#physics-u08-14-q2: Golf-ball dimples reduce drag by: | Making the boundary layer turbulent, delaying separation | Making the ball smoother | Reducing mass | Increasing lift only | Smaller wake, less form drag.
+M2#physics-u08-14-q2: Golf-ball dimples reduce drag by: | Making the boundary layer turbulent, delaying separation | Making the ball's surface effectively smoother overall | Reducing the mass of the ball so it slows less | Increasing lift only, with no effect on the drag | Smaller wake, less form drag.
 
 ## Boundary layers
 S: At a solid surface a real fluid sticks (no-slip), so a thin boundary layer forms in which the velocity rises from zero to the free-stream value. Prandtl's insight (1904) that viscosity matters only in this layer made aerodynamics calculable.
@@ -511,7 +511,7 @@ SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of 
 Q: What is the no-slip condition? | A viscous fluid in contact with a solid surface moves with the surface (zero relative velocity).
 Q: What causes boundary-layer separation? | An adverse pressure gradient slows near-wall fluid until it reverses.
 M1#physics-u08-15-q1: Outside the boundary layer, the flow can often be treated as: | Inviscid | Highly viscous | Stationary | Supersonic | Prandtl's division.
-M2#physics-u08-15-q2: Vortex generators on wings: | Delay separation by mixing faster air into the boundary layer | Increase weight | Generate thrust | Reduce lift deliberately | They re-energise the boundary layer.
+M2#physics-u08-15-q2: Vortex generators on wings: | Delay separation by mixing faster air into the boundary layer | Increase the wing's weight to keep it stable in turbulence | Generate extra forward thrust from the wing's airflow | Reduce lift deliberately to prevent the wing over-stressing | They re-energise the boundary layer.
 
 ## Surface tension
 S: Molecules at a liquid's surface are pulled inward by their neighbours, so the surface behaves like a stretched membrane. Surface tension lets insects walk on water, shapes droplets and bubbles, and drives capillary rise.
@@ -545,7 +545,7 @@ SRC: OpenStax, College Physics 2e, section 11.8 "Cohesion and Adhesion in Liquid
 SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: Why are small droplets spherical? | Surface tension minimises surface area, and a sphere has the least area for its volume.
 Q: What is the excess pressure inside a soap bubble? | 4γ/R.
-M1#physics-u08-16-q1: Adding soap to water: | Lowers its surface tension | Raises it | Has no effect | Makes it zero | Surfactants accumulate at the surface.
+M1#physics-u08-16-q1: Adding soap to water: | Lowers its surface tension | Raises its surface tension | Has no effect on it at all | Makes the tension exactly zero | Surfactants accumulate at the surface.
 M2#physics-u08-16-q2: Two connected soap bubbles of different sizes will: | The smaller empties into the larger | The larger empties into the smaller | They equalise in size | Nothing happens | Smaller R ⇒ higher pressure.
 
 ## Capillary action
@@ -580,7 +580,7 @@ SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | sec
 Q: State Jurin's law. | h = 2γ cos θ/(ρgr).
 Q: Why does mercury fall in a glass capillary? | Its contact angle exceeds 90° (it doesn't wet glass).
 M1#physics-u08-17-q1: Halving a capillary tube's radius makes the rise: | Twice as high | Half as high | Four times higher | Unchanged | h ∝ 1/r.
-M2#physics-u08-17-q2: How do tall trees lift water? | Transpiration pull with cohesion–tension | Capillary rise alone | Root pressure alone | Atmospheric pressure | Capillarity gives under a metre.
+M2#physics-u08-17-q2: How do tall trees lift water? | Transpiration pull with cohesion–tension | Capillary rise alone in narrow xylem | Root pressure alone pushing water up | Atmospheric pressure pushing on roots | Capillarity gives under a metre.
 
 ## Compressible and incompressible fluids
 S: Liquids barely change volume under pressure; gases compress easily. But what matters for flow is the Mach number: gas flows slower than about 0.3 of the speed of sound can be treated as incompressible.
@@ -719,7 +719,7 @@ SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | sec
 SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: What is vorticity? | The curl of the velocity field, measuring local rotation of fluid elements.
 Q: What does Kelvin's circulation theorem state? | In an ideal barotropic fluid, circulation around a material loop is conserved.
-M1#physics-u08-21-q1: Lift on a wing is related to: | Circulation around it (Kutta–Joukowski) | Its vorticity being zero | Its weight | Viscosity alone | L′ = ρvΓ.
+M1#physics-u08-21-q1: Lift on a wing is related to: | Circulation around it (Kutta–Joukowski) | Its vorticity being zero (irrotational) | Its weight divided by its wing area | The viscosity of the air alone | L′ = ρvΓ.
 M2#physics-u08-21-q2: Stretching a vortex makes it: | Spin faster | Spin slower | Disappear | Reverse | Conservation of circulation with a smaller core.
 
 ## Flow instabilities
@@ -751,8 +751,8 @@ SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | sec
 SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What causes Kelvin–Helmholtz instability? | Velocity shear across an interface between fluid layers.
 Q: What is Rayleigh–Taylor instability? | The instability of a dense fluid above a lighter one in a gravitational field (or accelerating frame).
-M1#physics-u08-22-q1: Convection cells in a pan of heated oil come from: | Rayleigh–Bénard instability | Kelvin–Helmholtz | Plateau–Rayleigh | Taylor–Couette | Heating from below.
-M2#physics-u08-22-q2: In linear stability analysis, a flow is unstable if: | Some mode has a positive growth rate | All modes decay | The flow is steady | Re = 0 | Re σ > 0 for some k.
+M1#physics-u08-22-q1: Convection cells in a pan of heated oil come from: | Rayleigh–Bénard instability | Kelvin–Helmholtz instability | Plateau–Rayleigh instability | Taylor–Couette instability | Heating from below.
+M2#physics-u08-22-q2: In linear stability analysis, a flow is unstable if: | Some mode has a positive growth rate | All of the modes decay with time | The base flow is steady in time | The Reynolds number is zero | Re σ > 0 for some k.
 
 ## Shock waves
 S: When a disturbance moves through a fluid faster than sound, pressure waves can't get ahead of it and pile up into a shock: an extremely thin jump in pressure, density, temperature and velocity. Shocks produce sonic booms and heat supernova remnants.
@@ -857,5 +857,5 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is the CFL condition? | For explicit schemes, information mustn't travel more than one cell per time step: vΔt/Δx ≤ 1.
 Q: What is a mesh-independence study? | Refining the mesh until results stop changing significantly.
 M1#physics-u08-25-q1: The most common CFD discretisation in industry is: | Finite volume | Analytical solution | Monte Carlo | Lattice gauge | It conserves fluxes cell by cell.
-M2#physics-u08-25-q2: Validation in CFD means: | Comparing results with experimental data | Checking the code compiles | Making plots | Refining the mesh | Verification checks the maths; validation checks the physics.
+M2#physics-u08-25-q2: Validation in CFD means: | Comparing results with experimental data | Checking that the code compiles and runs | Making clear plots of the flow fields | Refining the mesh until results converge | Verification checks the maths; validation checks the physics.
 `;

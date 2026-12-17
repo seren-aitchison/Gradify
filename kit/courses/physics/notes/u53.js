@@ -39,7 +39,7 @@ SRC: OpenStax, University Physics Volume 3, section 9.1 "Types of Molecular Bond
 SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: What explains the structure of the periodic table? | Quantum numbers, orbital energies and the Pauli exclusion principle.
 Q: What does the Arrhenius equation describe? | Temperature dependence of reaction rates via an activation energy.
-M1#physics-u53-01-q1: Density functional theory won a Nobel Prize in: | Chemistry (1998) | Physics | Medicine | Peace | Walter Kohn.
+M1#physics-u53-01-q1: Density functional theory won a Nobel Prize in: | Chemistry (1998) | Physics (1998) | Medicine (1998) | Physics (1964) | Walter Kohn.
 M2#physics-u53-01-q2: A reaction is spontaneous when: | ΔG < 0 | ΔH > 0 | ΔS < 0 always | ΔG > 0 | Gibbs criterion.
 
 ## Physical chemistry
@@ -82,7 +82,7 @@ SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry
 Q: What does the Nernst equation give? | The electrode potential under non-standard concentrations.
 Q: What does transition state theory describe? | Reaction rates via a high-energy activated complex at the barrier top.
 M1#physics-u53-02-q1: For first-order kinetics, the half-life is: | ln 2/k | k/2 | 1/k^{2} | Depends on concentration | Constant.
-M2#physics-u53-02-q2: A large K means ΔG° is: | Strongly negative | Positive | Zero | Undefined | Products favoured.
+M2#physics-u53-02-q2: A large K means ΔG° is: | Strongly negative | Strongly positive | Exactly zero | Undefined | Products favoured.
 
 ## Chemical physics
 S: Chemical physics studies chemical processes with the tools and concepts of physics: molecular dynamics, quantum scattering, laser spectroscopy and statistical mechanics. It probes reactions at the level of individual molecules and quantum states.
@@ -124,7 +124,7 @@ SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd editio
 Q: What is a potential energy surface? | Energy of a molecular system as a function of nuclear coordinates.
 Q: What did Zewail's femtochemistry achieve? | Real-time observation of chemical bonds breaking and forming using femtosecond lasers.
 M1#physics-u53-03-q1: Crossed molecular beam experiments study: | Reaction dynamics | Crystal growth | Plasma | Gravity | Herschbach and Lee.
-M2#physics-u53-03-q2: Conical intersections enable: | Ultrafast non-radiative transitions | Slow reactions | Ionisation | Fusion | E.g. vision.
+M2#physics-u53-03-q2: Conical intersections enable: | Ultrafast non-radiative transitions | Slow thermally activated reactions | Photoionisation of the molecule | Nuclear fusion of light atoms | E.g. vision.
 
 ## Physics and biology
 S: Physics brings quantitative tools and principles to biology: from the mechanics of cells and the thermodynamics of metabolism to imaging and the information processing of neurons. Biology, in turn, poses new problems for physics, such as active matter far from equilibrium.
@@ -168,7 +168,7 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 Q: What is k_{B}T at body temperature in pN nm? | About 4.3 pN nm.
 Q: What is active matter? | Systems whose components consume energy to move or exert forces, like bacteria or cytoskeletal filaments.
 M1#physics-u53-04-q1: Bacteria swim at Reynolds numbers around: | 10^{-5} | 10^{5} | 1 | 10^{10} | Viscous regime.
-M2#physics-u53-04-q2: Optical tweezers measure: | Piconewton forces on molecules | Light speed | Temperature | Radiation dose | Molecular motors.
+M2#physics-u53-04-q2: Optical tweezers measure: | Piconewton forces on molecules | The speed of light in liquids | The temperature inside cells | The radiation dose to tissue | Molecular motors.
 
 ## Biomechanics
 S: Biomechanics applies mechanics to living bodies: how bones bear loads, muscles generate force, joints move and organisms walk, swim and fly. It underpins sports science, orthopaedics, prosthetics, ergonomics and bio-inspired robotics.
@@ -248,8 +248,8 @@ SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging
 SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What is the advantage of proton therapy? | The Bragg peak deposits dose at a precise depth with little exit dose.
 Q: What does a pulse oximeter measure? | Blood oxygen saturation via red and infrared light absorption.
-M1#physics-u53-06-q1: Ultrasound imaging relies on: | Acoustic impedance differences | Ionising radiation | Magnetic resonance | Radioactive tracers | Echoes.
-M2#physics-u53-06-q2: PET detects: | Pairs of 511 keV photons | X-ray shadows | Sound echoes | Radio waves | Positron annihilation.
+M1#physics-u53-06-q1: Ultrasound imaging relies on: | Acoustic impedance differences | Ionising radiation absorption | Nuclear magnetic resonance | Injected radioactive tracers | Echoes.
+M2#physics-u53-06-q2: PET detects: | Pairs of 511 keV photons | X-ray shadows of bones | Echoes of ultrasound | Radio waves from nuclei | Positron annihilation.
 
 ## Physics and neuroscience
 S: The brain is an electrical, chemical and computational system that physics helps measure and model. From the biophysics of neurons to imaging brain activity and modelling networks, physics provides key tools for understanding the brain.
@@ -333,7 +333,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What won the 2010 Nobel Prize in Physics? | Experiments on graphene (Geim and Novoselov).
 Q: What is computational materials science? | Using simulations like DFT and MD to predict material properties.
 M1#physics-u53-08-q1: Blue LEDs earned a Nobel Prize in: | 2014 | 2010 | 2000 | 1956 | Akasaki, Amano, Nakamura.
-M2#physics-u53-08-q2: High-throughput screening uses: | Computation to evaluate many candidate materials | Only experiments | Microscopes | Telescopes | Materials genome.
+M2#physics-u53-08-q2: High-throughput screening uses: | Computation to evaluate many candidate materials | Only experiments, done by hand one at a time | Electron microscopes to image each sample | Telescopes to search for new elements | Materials genome.
 
 ## Physics and computer science
 S: Physics and computer science are deeply linked: physics provides the hardware (transistors, lasers, magnetic storage), computation powers simulation and data analysis, and ideas flow both ways in information theory, quantum computing and machine learning.
@@ -375,7 +375,7 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is Landauer's principle? | Erasing one bit of information dissipates at least k_{B}T ln 2 of heat.
 Q: What physics discovery enabled high-capacity hard drives? | Giant magnetoresistance.
 M1#physics-u53-09-q1: Shannon entropy is measured in: | Bits | Joules | Kelvin | Metres | Information.
-M2#physics-u53-09-q2: Moore's law scaling is limited by: | Quantum tunnelling and heat | Gravity | Light pollution | Magnetism | Physical limits.
+M2#physics-u53-09-q2: Moore's law scaling is limited by: | Quantum tunnelling and heat | Gravity acting on chips | Light pollution in fabs | Stray magnetic fields | Physical limits.
 
 ## Physics and mathematics
 S: Mathematics is the language of physics, and physics has inspired some of the deepest mathematics. From calculus invented for mechanics to modern geometry and topology inspired by quantum field theory, the two fields have grown together.
@@ -456,8 +456,8 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: What is a safety factor? | The ratio of failure load to design load, providing a margin against uncertainty.
 Q: What is engineering physics? | A field applying advanced physics to design technologies like lasers, sensors and accelerators.
-M1#physics-u53-11-q1: Thermodynamics developed partly from: | Steam engine engineering | Astronomy | Biology | Music | Carnot.
-M2#physics-u53-11-q2: MEMS devices are: | Micro-electromechanical systems | Magnetic storage | Medical scanners | Fusion devices | In phones and cars.
+M1#physics-u53-11-q1: Thermodynamics developed partly from: | Steam engine engineering | Planetary astronomy | Animal biology | Musical acoustics | Carnot.
+M2#physics-u53-11-q2: MEMS devices are: | Micro-electromechanical systems | Magnetic data storage media | Medical imaging scanners | Magnetic fusion devices | In phones and cars.
 
 ## Physics and environmental science
 S: Environmental science relies on physics to understand the atmosphere, oceans, pollution, energy flows and climate. Radiative transfer, fluid dynamics and thermodynamics explain how Earth's environment works and how human activity changes it.
@@ -499,7 +499,7 @@ SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I cont
 Q: What is radiative forcing? | A change in Earth's energy balance (W m^{-2}) caused by factors such as greenhouse gases.
 Q: Who won the 2021 physics Nobel for climate modelling? | Syukuro Manabe and Klaus Hasselmann (with Giorgio Parisi).
 M1#physics-u53-12-q1: Doubling CO_{2} gives forcing of about: | 3.7 W m^{-2} | 37 W m^{-2} | 0.37 W m^{-2} | 340 W m^{-2} | Logarithmic.
-M2#physics-u53-12-q2: Argo floats measure: | Ocean temperature and salinity | Air pollution | Cosmic rays | Earthquakes | Global ocean profiles.
+M2#physics-u53-12-q2: Argo floats measure: | Ocean temperature and salinity | Air pollution over the sea | Cosmic rays at sea level | Earthquakes beneath the sea | Global ocean profiles.
 
 ## Physics and Earth science
 S: Geophysics applies physics to the Earth: its interior, gravity, magnetism, earthquakes, tectonics and resources. Physical measurements reveal structures and processes far below the surface that can't be seen directly.
@@ -544,7 +544,7 @@ SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and 
 Q: How do seismic waves reveal Earth's liquid outer core? | S-waves cannot pass through liquid, creating a shadow zone.
 Q: What does InSAR measure? | Ground deformation to millimetre precision using radar interferometry.
 M1#physics-u53-13-q1: Plate motions are measured mainly by: | GPS geodesy | Telescopes | Thermometers | Barometers | cm per year.
-M2#physics-u53-13-q2: Radiometric dating relies on: | Radioactive decay rates | Erosion rates | Magnetism | Gravity | Half-lives.
+M2#physics-u53-13-q2: Radiometric dating relies on: | Radioactive decay rates | Rates of rock erosion | Rock magnetism | Local gravity | Half-lives.
 
 ## Physics and economics
 S: Econophysics applies tools from statistical physics to economic and financial systems: random walks, power laws, network models and agent-based simulations. It offers new perspectives on markets, inequality and crises, alongside traditional economics.
@@ -585,7 +585,7 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 Q: Who first modelled stock prices as a random walk? | Louis Bachelier, in 1900.
 Q: Why are Gaussian models risky in finance? | They underestimate the frequency of extreme events, since real returns have fat tails.
 M1#physics-u53-14-q1: The Black–Scholes equation is a form of: | Diffusion equation | Wave equation | Schrödinger equation | Maxwell's equations | Heat equation.
-M2#physics-u53-14-q2: The Pareto distribution describes: | Power-law tails (e.g. top wealth) | Normal distributions | Uniform wealth | Prices only | 80/20 rule.
+M2#physics-u53-14-q2: The Pareto distribution describes: | Power-law tails (e.g. top wealth) | Normal (Gaussian) distributions | Perfectly uniform wealth | Market prices only | 80/20 rule.
 
 ## Complex systems
 S: Complex systems contain many interacting parts whose collective behaviour can't be predicted easily from the parts alone. Physics tools, including nonlinear dynamics, statistical mechanics and network theory, help understand phenomena from ecosystems and brains to cities and economies.
@@ -710,7 +710,7 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What does Schelling's model show? | Mild individual preferences can produce strong collective segregation.
 Q: What is the social force model? | A model treating pedestrians as particles with forces representing goals and avoidance.
 M1#physics-u53-17-q1: Bounded confidence models often produce: | Opinion clusters | Instant consensus always | No interaction | Random noise | Interact only with similar views.
-M2#physics-u53-17-q2: Crowd models help design: | Safe evacuation routes | Engines | Telescopes | Batteries | Flow and density.
+M2#physics-u53-17-q2: Crowd models help design: | Safe evacuation routes | Car engine cooling | Space telescope optics | Battery cell layouts | Flow and density.
 
 ## Climate and energy systems
 S: Climate and energy are tightly linked: burning fossil fuels emits greenhouse gases, while low-carbon energy systems need careful design to keep power reliable. Physics underpins both climate science and the technologies of the energy transition.
@@ -752,7 +752,7 @@ SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | 
 Q: What is the TCRE? | Warming per unit cumulative CO_{2} emissions, roughly 0.45 K per 1000 Gt CO_{2}.
 Q: Why is the ice–albedo feedback positive? | Melting ice reveals darker surfaces that absorb more sunlight, causing further warming.
 M1#physics-u53-18-q1: IPCC AR6's best estimate of climate sensitivity is: | 3 K | 0.3 K | 10 K | 1 K | Per CO_{2} doubling.
-M2#physics-u53-18-q2: Variable renewables require: | Storage and flexibility | No grid changes | More coal | Lower demand only | System integration.
+M2#physics-u53-18-q2: Variable renewables require: | Storage and flexibility | No changes to the grid | More coal-fired plant | Lower demand only | System integration.
 
 ## Nanotechnology
 S: Nanotechnology manipulates matter at scales of 1–100 nm, where quantum effects and surfaces dominate. It combines physics, chemistry, biology and engineering to make faster chips, better medicines, stronger materials and new sensors.
@@ -793,7 +793,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What is DNA origami? | Folding long DNA strands with short staples to build designed nanoscale shapes.
 Q: Why do nanoparticles make good catalysts? | Their high surface-to-volume ratio exposes many active surface atoms.
 M1#physics-u53-19-q1: Lipid nanoparticles are used in: | mRNA vaccines | Lasers | Batteries only | Telescopes | Drug delivery.
-M2#physics-u53-19-q2: At the nanoscale, gravity is: | Negligible compared with surface forces | Dominant | Zero | Reversed | Van der Waals dominate.
+M2#physics-u53-19-q2: At the nanoscale, gravity is: | Negligible compared with surface forces | Dominant over all surface forces | Exactly zero at the nanoscale | Reversed in direction | Van der Waals dominate.
 
 ## Quantum technologies
 S: Quantum technologies exploit superposition, entanglement and quantum measurement for practical uses: computing, secure communication, ultra-precise sensing and timing. This "second quantum revolution" builds on decades of physics research.
@@ -832,7 +832,7 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What is the Heisenberg limit? | The ultimate quantum precision limit scaling as 1/N, beating the standard 1/√N.
 Q: Which quantum technology is already widely used? | Atomic clocks (e.g. in GPS) and quantum sensors.
-M1#physics-u53-20-q1: The Micius satellite demonstrated: | Space-based quantum communication | Quantum computing | Dark matter | Fusion | Entanglement distribution.
+M1#physics-u53-20-q1: The Micius satellite demonstrated: | Space-based quantum communication | Quantum computing in orbit | Detection of dark matter | Nuclear fusion in space | Entanglement distribution.
 M2#physics-u53-20-q2: The main obstacle to large quantum computers is: | Decoherence and error rates | Lack of interest | Gravity | Cost of electricity only | Fragile qubits.
 
 ## Scientific machine learning
@@ -876,7 +876,7 @@ SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Re
 Q: What is a surrogate model? | A fast approximation (often a neural network) trained to emulate an expensive simulation.
 Q: What does symbolic regression do? | Searches for mathematical expressions that fit data, potentially discovering governing equations.
 M1#physics-u53-21-q1: AlphaFold predicts: | Protein structures | Weather | Particle masses | Galaxy shapes | Nobel Chemistry 2024.
-M2#physics-u53-21-q2: Equivariant networks: | Respect physical symmetries | Ignore symmetry | Are slower always | Use no data | Built-in invariance.
+M2#physics-u53-21-q2: Equivariant networks: | Respect physical symmetries | Ignore all symmetries | Are always slower to train | Need no training data | Built-in invariance.
 
 ## Cross-disciplinary research design
 S: Cross-disciplinary research tackles problems no single field can solve alone, such as climate change, pandemics, energy and brain science. Designing such research requires shared goals, mutual understanding of methods, clear communication and fair credit.
@@ -916,6 +916,6 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What is transdisciplinary research? | Research integrating academic disciplines with non-academic stakeholders.
 Q: Name a successful cross-disciplinary project. | LIGO, the Human Genome Project or IPCC assessments.
-M1#physics-u53-22-q1: Interdisciplinary research means: | Integrating methods and concepts across fields | Working in parallel only | Single-field work | Avoiding collaboration | Integration.
-M2#physics-u53-22-q2: A common pitfall is: | Misaligned incentives and jargon | Too much communication | Shared goals | Clear authorship | Barriers to integration.
+M1#physics-u53-22-q1: Interdisciplinary research means: | Integrating methods and concepts across fields | Working in parallel without any integration | Working within a single field only | Avoiding collaboration with other fields | Integration.
+M2#physics-u53-22-q2: A common pitfall is: | Misaligned incentives and jargon | Too much communication | Shared goals among partners | Clear authorship rules | Barriers to integration.
 `;

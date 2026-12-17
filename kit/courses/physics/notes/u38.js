@@ -78,7 +78,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What does the Van der Pol oscillator model? | Self-sustained oscillations with nonlinear damping, such as in valve circuits and heartbeats.
 Q: Why can't trajectories cross in phase space for a smooth autonomous system? | Uniqueness: each point has only one future.
 M1#physics-u38-02-q1: Logistic growth approaches: | The carrying capacity K | Infinity | Zero always | Oscillates forever | x → K.
-M2#physics-u38-02-q2: The fourth-order Runge–Kutta method is used to: | Integrate ODEs numerically | Find Fourier series | Factor numbers | Measure entropy | It is a standard integrator.
+M2#physics-u38-02-q2: The fourth-order Runge–Kutta method is used to: | Integrate ODEs numerically | Find Fourier series coefficients | Factor large integers | Measure entropy changes | It is a standard integrator.
 
 ## Fixed points and stability
 S: Fixed points are states where a system stays put. Whether nearby states return or run away determines what we actually observe, and linear stability analysis classifies equilibria by the eigenvalues of the Jacobian.
@@ -159,7 +159,7 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What does Liouville's theorem say? | Phase-space volume is conserved in Hamiltonian systems.
 Q: What is a limit cycle? | An isolated closed trajectory that nearby orbits approach or leave.
-M1#physics-u38-04-q1: Nullclines are where: | One component of the flow is zero | Energy is zero | Trajectories cross | Chaos begins | Fixed points lie where they intersect.
+M1#physics-u38-04-q1: Nullclines are where: | One component of the flow is zero | The total energy of the system is zero | Two different trajectories cross | The motion first becomes chaotic | Fixed points lie where they intersect.
 M2#physics-u38-04-q2: The minimum dimension for chaos in an autonomous ODE is: | 3 | 1 | 2 | 4 | Poincaré–Bendixson forbids it in 2D.
 
 ## Bifurcation theory
@@ -202,7 +202,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: Which bifurcation creates a limit cycle from a fixed point? | A Hopf bifurcation.
 Q: What is critical slowing down? | Near a bifurcation, recovery from perturbations becomes very slow.
 M1#physics-u38-05-q1: In a saddle-node bifurcation, two fixed points: | Collide and annihilate | Swap stability | Split into three | Become a limit cycle | ẋ = r + x^{2}.
-M2#physics-u38-05-q2: Laser threshold is a classic example of a: | Transcritical bifurcation | Hopf bifurcation | Period-doubling | Saddle-node | Zero-output and lasing states swap stability.
+M2#physics-u38-05-q2: Laser threshold is a classic example of a: | Transcritical bifurcation | Hopf bifurcation | Period-doubling cascade | Saddle-node bifurcation | Zero-output and lasing states swap stability.
 
 ## Period-doubling
 S: Period-doubling is a route to chaos in which an oscillation repeatedly doubles its period as a parameter increases: period 2, 4, 8 and so on, faster and faster, until chaos appears. The cascade's geometry is universal, governed by Feigenbaum's constants.
@@ -239,7 +239,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is Feigenbaum's δ? | About 4.669, the ratio of successive bifurcation intervals in period-doubling cascades.
 Q: Where does chaos begin in the logistic map? | At r ≈ 3.5699.
 M1#physics-u38-06-q1: Period-doubling occurs when a cycle's multiplier passes: | −1 | +1 | 0 | i | Flip bifurcation.
-M2#physics-u38-06-q2: Feigenbaum's constants are universal because of: | Renormalisation and self-similarity | Quantum mechanics | Thermodynamics | Relativity | Rescaling maps to a universal fixed point.
+M2#physics-u38-06-q2: Feigenbaum's constants are universal because of: | Renormalisation and self-similarity | The laws of quantum mechanics | The second law of thermodynamics | Special relativity | Rescaling maps to a universal fixed point.
 
 ## Deterministic chaos
 S: Deterministic chaos is complex, unpredictable-looking behaviour arising from simple rules with no randomness. The future is fully determined by the present, yet tiny uncertainties grow exponentially, making long-term prediction impossible in practice.
@@ -282,9 +282,9 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What two geometric operations produce chaos? | Stretching and folding of phase space.
 Q: Who first found chaos in the three-body problem? | Henri Poincaré.
-M1#physics-u38-07-q1: Chaotic systems are: | Deterministic but unpredictable long-term | Random | Always periodic | Linear | No noise needed.
+M1#physics-u38-07-q1: Chaotic systems are: | Deterministic but unpredictable long-term | Truly random at every moment | Always periodic in the long term | Linear in their equations of motion | No noise needed.
 M2#physics-u38-07-q2: Improving initial precision by 1000× extends prediction by: | About 7/λ | 1000× | 3× | Nothing | Logarithmic gain.
-M2#physics-u38-07-q3: What makes the double pendulum's motion chaotic rather than random? | It follows deterministic laws but is extremely sensitive to starting conditions | It is driven by random forces in the lab | Its equations of motion are unknown | It obeys quantum uncertainty at large scale | Chaos is deterministic: tiny differences in starting conditions grow exponentially.
+M2#physics-u38-07-q3: What makes the double pendulum's motion chaotic rather than random? | It follows deterministic laws but is extremely sensitive to starting conditions | It is driven by random forces from vibrations in the laboratory floor | Its equations of motion are unknown, so it can't be predicted at all | It obeys quantum uncertainty, which is magnified up to large scales | Chaos is deterministic: tiny differences in starting conditions grow exponentially.
 
 ## Sensitivity to initial conditions
 S: Sensitivity to initial conditions, the butterfly effect, means that two almost identical starting states end up completely different. It is the hallmark of chaos and sets fundamental limits on forecasting weather, orbits and many complex systems.
@@ -328,8 +328,8 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What did Lorenz's rounding experiment show? | Tiny differences in initial data led to completely different forecasts.
 Q: What is ensemble forecasting? | Running many forecasts from slightly perturbed starting states to estimate uncertainty.
-M1#physics-u38-08-q1: Error growth in chaotic systems is: | Exponential until it saturates | Linear forever | Zero | Quadratic only | e^{λt}, bounded by attractor size.
-M2#physics-u38-08-q2: OGY control uses: | Small perturbations to stabilise orbits | Large forces | Random noise | Feedback disconnection | Chaos is easily nudged.
+M1#physics-u38-08-q1: Error growth in chaotic systems is: | Exponential until it saturates | Linear forever, without limit | Zero, as the system is deterministic | Quadratic only, then constant | e^{λt}, bounded by attractor size.
+M2#physics-u38-08-q2: OGY control uses: | Small perturbations to stabilise orbits | Large forces to overpower the dynamics | Added random noise to break up chaos | Disconnecting all feedback loops | Chaos is easily nudged.
 M2#physics-u38-08-q3: Two double pendulums start a millionth of a radian apart. What happens? | They agree at first, then diverge completely | They stay together for ever | They diverge immediately and randomly | They always end up in the same place | Sensitivity to initial conditions means small differences grow until the motions are unrelated.
 
 ## Lyapunov exponents
@@ -372,7 +372,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What does a zero Lyapunov exponent indicate in a flow? | The direction along the trajectory, which neither stretches nor shrinks on average.
 Q: What is the Lyapunov time? | 1/λ_{1}, the timescale on which predictions lose accuracy.
 M1#physics-u38-09-q1: In a dissipative system the sum of Lyapunov exponents is: | Negative | Positive | Zero | Infinite | Volumes contract.
-M2#physics-u38-09-q2: The Lorenz attractor's Kaplan–Yorke dimension is about: | 2.06 | 1 | 3 | 0.9 | Slightly above 2.
+M2#physics-u38-09-q2: The Lorenz attractor's Kaplan–Yorke dimension is about: | 2.06 | 1.00 | 3.00 | 0.90 | Slightly above 2.
 
 ## Strange attractors
 S: A strange attractor is the set a chaotic dissipative system settles onto: bounded, with a fractal structure and chaotic motion on it. It combines the predictable shape of an attractor with the unpredictable motion of chaos.
@@ -415,8 +415,8 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
 Q: What does Takens' theorem allow? | Reconstructing an attractor from time-delayed measurements of a single variable.
 Q: What shape is the Lorenz attractor? | A two-lobed "butterfly".
-M1#physics-u38-10-q1: A torus attractor gives: | Quasiperiodic motion | Chaos | A fixed point | Divergence | Two incommensurate frequencies.
-M2#physics-u38-10-q2: The Hénon attractor's dimension is about: | 1.26 | 2 | 0.5 | 3 | Fractal, between 1 and 2.
+M1#physics-u38-10-q1: A torus attractor gives: | Quasiperiodic motion | Chaotic motion | A stable fixed point | Divergence to infinity | Two incommensurate frequencies.
+M2#physics-u38-10-q2: The Hénon attractor's dimension is about: | 1.26 | 2.00 | 0.50 | 1.89 | Fractal, between 1 and 2.
 
 ## Logistic map
 S: The logistic map x_{n+1} = rx_{n}(1 − x_{n}) is a one-line model of population growth that shows the whole route from steady behaviour to chaos. Robert May's 1976 paper made it famous as a warning that simple models can behave wildly.
@@ -497,7 +497,7 @@ SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | seconda
 Q: What physical system inspired the Lorenz equations? | Rayleigh–Bénard convection in the atmosphere.
 Q: What are the classic Lorenz parameters? | σ = 10, β = 8/3, ρ = 28.
 M1#physics-u38-12-q1: For ρ < 1, the Lorenz system: | Settles to the origin | Is chaotic | Has a limit cycle | Diverges | Conduction is stable.
-M2#physics-u38-12-q2: Phase-space volume in the Lorenz system: | Contracts exponentially | Expands | Is conserved | Oscillates | Divergence is negative.
+M2#physics-u38-12-q2: Phase-space volume in the Lorenz system: | Contracts exponentially | Expands exponentially | Is exactly conserved | Oscillates periodically | Divergence is negative.
 
 ## Fractals
 S: Fractals are shapes with detail at every scale, often self-similar, and with non-integer dimensions. They describe coastlines, clouds, lungs, river networks and strange attractors, and arise naturally from repeated simple rules.
@@ -621,7 +621,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What does the Kuramoto order parameter measure? | How coherent the phases are: 0 for random, 1 for full synchrony.
 Q: What caused the Millennium Bridge wobble? | Pedestrians unconsciously synchronised their steps with the bridge's sideways sway.
 M1#physics-u38-15-q1: Two oscillators lock if: | |Δω| ≤ K | Δω > K | K = 0 | Frequencies are equal only | Adler equation.
-M2#physics-u38-15-q2: Huygens observed synchronisation in: | Pendulum clocks | Fireflies | Lasers | Neurons | 1665.
+M2#physics-u38-15-q2: Huygens observed synchronisation in: | Pendulum clocks | Flashing fireflies | Coupled lasers | Firing neurons | 1665.
 
 ## Coupled nonlinear oscillators
 S: Coupled nonlinear oscillators exchange energy and phase in rich ways: normal modes, beats, localisation, resonance and chaos. They model molecules, crystals, circuits, neurons, biological rhythms and engineering structures.
@@ -659,7 +659,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What did the FPUT experiment reveal? | Energy in a nonlinear chain returned to its initial mode instead of spreading out evenly.
 Q: What is a chimera state? | A state where identical coupled oscillators split into synchronised and incoherent groups.
 M1#physics-u38-16-q1: A Duffing oscillator's frequency: | Depends on amplitude | Is constant | Is always zero | Depends only on damping | Hardening or softening springs.
-M2#physics-u38-16-q2: Central pattern generators produce: | Rhythmic movements like walking | Hormones | Vision | Memory | Coupled neural oscillators.
+M2#physics-u38-16-q2: Central pattern generators produce: | Rhythmic movements like walking | Hormones released into the blood | Visual perception of motion | Long-term memory storage | Coupled neural oscillators.
 
 ## Pattern formation
 S: Pattern formation is how uniform states break into spatial structures such as stripes, spots, spirals and hexagons. Instabilities select a preferred wavelength, and nonlinear interactions decide which pattern wins, in fluids, chemistry, biology and geology.
@@ -699,7 +699,7 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What instability makes snowflake arms? | The Mullins–Sekerka instability of a growing solidification front.
 Q: What equation describes amplitudes of patterns near onset universally? | The (complex) Ginzburg–Landau equation.
-M1#physics-u38-17-q1: Faraday waves are produced by: | Vertically vibrating a liquid | Heating from below | Chemical reactions | Magnetic fields | Parametric excitation.
+M1#physics-u38-17-q1: Faraday waves are produced by: | Vertically vibrating a liquid | Heating a liquid from below | Chemical reactions at a surface | Magnetic fields on a ferrofluid | Parametric excitation.
 M2#physics-u38-17-q2: Columnar basalt forms hexagons due to: | Cooling and cracking patterns | Crystal structure of minerals | Wind erosion | Tides | Contraction cracks optimise.
 
 ## Reaction-diffusion systems
@@ -743,8 +743,8 @@ SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the C
 SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What did Turing propose in 1952? | That reaction and diffusion of morphogens can spontaneously form patterns.
 Q: What is the Fisher–KPP front speed? | v = 2√(Dr).
-M1#physics-u38-18-q1: Turing patterns require: | Short-range activation, long-range inhibition | Equal diffusion coefficients | No reactions | Constant concentrations | The inhibitor diffuses faster.
-M2#physics-u38-18-q2: FitzHugh–Nagumo models describe: | Excitable media like nerves | Superconductors | Fractals | Black holes | Simplified Hodgkin–Huxley dynamics.
+M1#physics-u38-18-q1: Turing patterns require: | Short-range activation, long-range inhibition | Equal diffusion coefficients for both species | No reactions between the chemical species | Constant concentrations throughout space | The inhibitor diffuses faster.
+M2#physics-u38-18-q2: FitzHugh–Nagumo models describe: | Excitable media like nerves | Superconducting materials | Self-similar fractals | Black hole horizons | Simplified Hodgkin–Huxley dynamics.
 
 ## Solitons and nonlinear waves
 S: Solitons are solitary waves that keep their shape while travelling and survive collisions intact, because nonlinearity exactly balances dispersion. First seen as a canal wave in 1834, they now carry data in optical fibres and appear in plasmas, water and condensates.
@@ -784,7 +784,7 @@ SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd editio
 SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: Who first described a solitary wave? | John Scott Russell, on the Union Canal in 1834.
 Q: How does soliton speed relate to height in KdV? | Taller solitons travel faster.
-M1#physics-u38-19-q1: Shock waves differ from solitons because: | Dissipation or insufficient dispersion lets them steepen | They are linear | They have no speed | They pass through each other unchanged | Burgers vs KdV.
+M1#physics-u38-19-q1: Shock waves differ from solitons because: | Dissipation or insufficient dispersion lets them steepen | They are linear waves, which superpose without change | They have no speed, as they stand still in the medium | They pass through each other unchanged, like solitons | Burgers vs KdV.
 M2#physics-u38-19-q2: The NLS equation describes solitons in: | Optical fibres | Planetary orbits | Transistors | Radioactive decay | Kerr nonlinearity + dispersion.
 
 ## Chaos in mechanical and electrical systems
@@ -829,8 +829,8 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What makes Chua's circuit chaotic? | A piecewise-linear nonlinear resistor with three energy-storage elements (two capacitors and an inductor).
 Q: Why is Hyperion's rotation chaotic? | Its irregular shape and eccentric orbit couple rotation to orbital motion chaotically.
 M1#physics-u38-20-q1: Fractal basin boundaries occur in the: | Magnetic pendulum | Simple harmonic oscillator | RC circuit | Free fall | The final magnet depends sensitively on the start.
-M2#physics-u38-20-q2: Pecora–Carroll synchronisation allows: | Receivers to lock to chaotic signals | Linear amplification | Faster CPUs | Superconductivity | Chaotic communication.
-M2#physics-u38-20-q3: Why is long-range weather forecasting limited even with perfect equations? | The atmosphere is chaotic, so small measurement errors grow | The equations of fluid flow are random | Weather obeys no physical laws | Computers can't solve differential equations | Like the double pendulum, the atmosphere amplifies tiny uncertainties in the starting state.
+M2#physics-u38-20-q2: Pecora–Carroll synchronisation allows: | Receivers to lock to chaotic signals | Linear amplification of weak signals | Faster processors with chaotic clocks | Superconductivity in coupled circuits | Chaotic communication.
+M2#physics-u38-20-q3: Why is long-range weather forecasting limited even with perfect equations? | The atmosphere is chaotic, so small measurement errors grow | The equations of fluid flow are random, not deterministic | Weather obeys no physical laws beyond a few days ahead | Computers can't solve differential equations accurately | Like the double pendulum, the atmosphere amplifies tiny uncertainties in the starting state.
 
 ## Complex systems and emergent behaviour
 S: Complex systems consist of many interacting parts whose collective behaviour is not obvious from the parts alone. Emergence, networks, feedback and adaptation describe phenomena from ecosystems and economies to the brain and the internet.

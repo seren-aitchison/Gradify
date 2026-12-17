@@ -103,7 +103,7 @@ SRC: OpenStax, University Physics Volume 2, section 9.4 "Ohm's Law" | secondary 
 SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: State Ohm's law. | For a conductor at constant temperature, current is proportional to potential difference.
 Q: Why is a filament lamp non-ohmic? | Its temperature, and so resistance, increases with current.
-M1#physics-u16-03-q1: Which component is ohmic? | A metal resistor at constant temperature | A diode | A filament lamp | An LED | Linear I–V.
+M1#physics-u16-03-q1: Which component is ohmic? | A metal resistor at constant temperature | A silicon diode in forward bias | A filament lamp as it warms up | A light-emitting diode (LED) | Linear I–V.
 M2#physics-u16-03-q2: The microscopic form of Ohm's law is: | J = σE | V = IR only | P = IV | Q = CV | Current density ∝ field.
 M2#physics-u16-03-q3: A 12 Ω resistor has 6 V across it. What current flows? | 0.5 A | 2 A | 72 A | 18 A | I = V/R = 6/12 = 0.5 A.
 
@@ -136,7 +136,7 @@ SRC: OpenStax, University Physics Volume 2, section 9.2 "Model of Conduction in 
 SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: How is conductivity related to carrier density and mobility? | σ = nqμ.
 Q: What is mobility? | Drift speed per unit electric field.
-M1#physics-u16-04-q1: The SI unit of conductivity is: | S m^{-1} | Ω m | Ω | A | Siemens per metre.
+M1#physics-u16-04-q1: The SI unit of conductivity is: | S m^{-1} | Ω m | Ω m^{-1} | S m | Siemens per metre.
 M2#physics-u16-04-q2: Seawater conducts electricity mainly through: | Dissolved ions | Free electrons | Holes | Protons only | Electrolyte.
 
 ## Series and parallel circuits
@@ -217,7 +217,7 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 Q: What does Kirchhoff's junction law express? | Conservation of charge.
 Q: What does Kirchhoff's loop law express? | Conservation of energy: the sum of EMFs equals the sum of potential drops around a loop.
 M1#physics-u16-06-q1: Currents of 3 A and 2 A enter a junction; 4 A leaves on one wire. The other wire carries: | 1 A out | 1 A in | 9 A | 5 A | Charge conservation.
-M2#physics-u16-06-q2: Kirchhoff's loop law fails when: | Changing magnetic flux threads the loop | Resistors are in parallel | Current is large | Never | Induced EMF makes the line integral non-zero.
+M2#physics-u16-06-q2: Kirchhoff's loop law fails when: | Changing magnetic flux threads the loop | Resistors are connected in parallel | The current in the loop is very large | Never; it holds in every circuit | Induced EMF makes the line integral non-zero.
 M2#physics-u16-06-q3: What does Kirchhoff's first law express? | Conservation of charge at a junction | Conservation of energy round a loop | Ohm's law for each resistor | The power in a circuit | The current into a junction equals the current out of it.
 
 ## Electromotive force
@@ -402,7 +402,7 @@ SRC: OpenStax, University Physics Volume 2, section 10.5 "RC Circuits" | seconda
 SRC: OpenStax, College Physics 2e, section 21.6 "DC Circuits Containing Resistors and Capacitors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/21-6-dc-circuits-containing-resistors-and-capacitors
 Q: What is the time constant of an RC circuit? | τ = RC: the time to fall to 1/e (37%) of the initial value when discharging.
 Q: How long does a capacitor take to charge nearly fully? | About 5RC.
-M1#physics-u16-11-q1: After one time constant of charging, V reaches: | 63% of ε | 37% | 50% | 100% | 1 − 1/e.
+M1#physics-u16-11-q1: After one time constant of charging, V reaches: | 63% of ε | 37% of ε | 50% of ε | 100% of ε | 1 − 1/e.
 M2#physics-u16-11-q2: The half-life of a discharge with RC = 10 s is: | 6.9 s | 10 s | 5 s | 14.4 s | RC ln 2.
 M2#physics-u16-11-q3: After one time constant, a charging capacitor reaches what fraction of its final voltage? | About 63% | 50% | About 37% | 100% | V = V₀(1 − e^{−t/RC}); at t = RC this is 1 − 1/e ≈ 0.63.
 
@@ -746,7 +746,7 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 Q: What happens to impedance at series resonance? | It's minimum, equal to R.
 Q: What is the bandwidth of a resonant circuit? | Δω = ω_{0}/Q.
 M1#physics-u16-20-q1: At series resonance, current and voltage are: | In phase | 90° apart | 180° apart | Zero | Reactances cancel.
-M2#physics-u16-20-q2: A parallel LC circuit at resonance draws: | Minimum current from the supply | Maximum current | Infinite current | Zero voltage | Maximum impedance.
+M2#physics-u16-20-q2: A parallel LC circuit at resonance draws: | Minimum current from the supply | Maximum current from the supply | Infinite current from the supply | Zero voltage across the circuit | Maximum impedance.
 
 ## Transformers
 S: A transformer changes AC voltage using electromagnetic induction between two coils on an iron core. It's why electricity can be generated at moderate voltage, transmitted at very high voltage and used safely at low voltage.
@@ -786,7 +786,7 @@ SRC: OpenStax, College Physics 2e, section 23.7 "Transformers" | secondary | 202
 Q: State the transformer equation. | V_{s}/V_{p} = N_{s}/N_{p}.
 Q: Why are transformer cores laminated? | To reduce eddy-current losses.
 M1#physics-u16-21-q1: A transformer with 100 primary and 2000 secondary turns on 12 V AC gives: | 240 V | 0.6 V | 12 V | 2400 V | ×20.
-M2#physics-u16-21-q2: Why don't transformers work on DC? | There's no changing flux to induce an EMF | DC is too high voltage | Cores saturate only on AC | DC flows backwards | Faraday's law needs dΦ/dt.
+M2#physics-u16-21-q2: Why don't transformers work on DC? | There's no changing flux to induce an EMF | DC is always at too high a voltage | The cores saturate only on AC supplies | DC flows backwards in the secondary | Faraday's law needs dΦ/dt.
 
 ## Rectification
 S: Rectification converts AC into DC using diodes, which conduct one way only. With smoothing capacitors and regulators, it turns mains power into the steady low-voltage DC that electronics need.
@@ -894,7 +894,7 @@ SRC: OpenStax, College Physics 2e, section 21.4 "DC Voltmeters and Ammeters" | s
 Q: Why should voltmeters have high resistance? | To draw negligible current and not change the circuit's voltages.
 Q: What is four-wire measurement? | Separate leads carry current and sense voltage, eliminating lead resistance errors.
 M1#physics-u16-24-q1: An ammeter is connected: | In series | In parallel | Either | Across the supply | Same current flows through.
-M2#physics-u16-24-q2: Today the volt is realised using: | The Josephson effect | A standard cell | A thermocouple | A capacitor | Quantum standard.
+M2#physics-u16-24-q2: Today the volt is realised using: | The Josephson effect | A Weston standard cell | A calibrated thermocouple | A reference capacitor | Quantum standard.
 
 ## Circuit analysis methods
 S: Beyond series and parallel rules, systematic methods solve any linear circuit: nodal and mesh analysis, superposition, and source transformations. They're how engineers and circuit simulators handle complex networks.
@@ -930,7 +930,7 @@ SRC: OpenStax, University Physics Volume 2, section 10.3 "Kirchhoff's Rules" | s
 Q: What is the principle of superposition in circuits? | In a linear circuit, the response to several sources equals the sum of responses to each source acting alone.
 Q: When is nodal analysis preferable? | When the circuit has fewer nodes than meshes, often with many parallel branches.
 M1#physics-u16-25-q1: In superposition, an inactive voltage source is replaced by: | A short circuit | An open circuit | A resistor of 1 Ω | A capacitor | Ideal source has zero internal resistance.
-M2#physics-u16-25-q2: Can superposition be applied directly to power? | No, power isn't linear in current | Yes, always | Only in AC | Only for resistors | P ∝ I^{2}.
+M2#physics-u16-25-q2: Can superposition be applied directly to power? | No, power isn't linear in current | Yes, always, for any circuit | Only in AC circuits at resonance | Only for purely resistive circuits | P ∝ I^{2}.
 M2#physics-u16-25-q3: When a Wheatstone bridge is balanced, what is true? | No current flows through the meter | The current through every resistor is equal | All four resistors are equal | The battery supplies no current | At balance, the two midpoints are at the same potential, so the meter reads zero.
 
 ## Thevenin and Norton equivalents

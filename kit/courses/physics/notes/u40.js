@@ -163,7 +163,7 @@ SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addi
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a holonomic constraint? | A constraint expressible as an equation among coordinates (and time).
 Q: How many generalised coordinates does a double pendulum need? | Two angles.
-M1#physics-u40-04-q1: N particles with k holonomic constraints have: | 3N − k degrees of freedom | 3N + k | N − k | 3k | Each constraint removes one.
+M1#physics-u40-04-q1: N particles with k holonomic constraints have: | 3N − k degrees of freedom | 3N + k degrees of freedom | N − k degrees of freedom | 3(N − k) degrees of freedom | Each constraint removes one.
 M2#physics-u40-04-q2: Lagrange multipliers give: | Constraint forces | Kinetic energy | Cyclic coordinates | Phase space volume | Like string tension.
 
 ## Canonical transformations
@@ -204,7 +204,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is an adiabatic invariant? | A quantity, such as the action, that stays nearly constant when parameters change slowly.
 Q: What generates time evolution as a canonical transformation? | The Hamiltonian.
 M1#physics-u40-05-q1: The oscillator in action–angle form has H equal to: | ωJ | J^{2} | ω/J | Jθ | Linear in action.
-M2#physics-u40-05-q2: A canonical transformation preserves: | Poisson brackets and phase-space volume | Lagrangian form only | Kinetic energy | Coordinates | Symplectic structure.
+M2#physics-u40-05-q2: A canonical transformation preserves: | Poisson brackets and phase-space volume | The form of the Lagrangian only | The kinetic energy of the system | The original coordinates themselves | Symplectic structure.
 
 ## Hamilton–Jacobi theory
 S: Hamilton–Jacobi theory seeks a canonical transformation that makes the new Hamiltonian zero, so all new variables are constant. The resulting partial differential equation for Hamilton's principal function is the classical bridge to wave mechanics.
@@ -282,7 +282,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What does non-squeezing say? | A phase-space ball cannot be symplectically mapped into a cylinder of smaller radius in one conjugate plane.
 Q: Why do symplectic integrators avoid energy drift? | They exactly conserve a slightly modified Hamiltonian.
 M1#physics-u40-07-q1: Eigenvalues of a symplectic matrix come in pairs: | λ and 1/λ | λ and −λ | λ and λ^{2} | Only real | Reciprocal pairs.
-M2#physics-u40-07-q2: Liouville's theorem follows from: | Preservation of the symplectic form | Energy conservation alone | Friction | Linearity | Volume is a power of ω.
+M2#physics-u40-07-q2: Liouville's theorem follows from: | Preservation of the symplectic form | Conservation of energy alone | The presence of friction | Linearity of the equations | Volume is a power of ω.
 
 ## Noether's theorem
 S: Noether's theorem states that every continuous symmetry of the action gives a conserved quantity. It explains why energy, momentum and angular momentum are conserved, and why charge is conserved, connecting symmetry to the most fundamental laws of physics.
@@ -322,7 +322,7 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 Q: Which symmetry gives energy conservation? | Invariance under time translation.
 Q: Which symmetry gives charge conservation? | Global U(1) phase invariance of the fields.
 M1#physics-u40-08-q1: Space translation symmetry gives conservation of: | Linear momentum | Energy | Angular momentum | Charge | Homogeneity of space.
-M2#physics-u40-08-q2: In an expanding universe, energy is: | Not globally conserved | Always conserved | Doubled | Zero | No time-translation symmetry.
+M2#physics-u40-08-q2: In an expanding universe, energy is: | Not globally conserved | Always exactly conserved | Doubled each expansion time | Exactly zero overall | No time-translation symmetry.
 
 ## Continuous and discrete symmetries
 S: Symmetries are transformations that leave physical laws unchanged. Continuous symmetries (rotations, translations, phases) give conservation laws and gauge forces; discrete symmetries (parity, charge conjugation, time reversal) give selection rules and revealed surprising violations in the weak interaction.
@@ -363,7 +363,7 @@ SRC: OpenStax, University Physics Volume 3, section 11.2 "Particle Conservation 
 Q: What did the Wu experiment show? | Parity is violated in weak interactions.
 Q: What does the CPT theorem state? | Any local, Lorentz-invariant quantum field theory is invariant under combined C, P and T.
 M1#physics-u40-09-q1: Spontaneous breaking of a continuous global symmetry gives: | Goldstone bosons | Photons | Gravitons | Monopoles always | Massless excitations.
-M2#physics-u40-09-q2: CP violation is needed to explain: | The matter–antimatter asymmetry | Gravity | Superconductivity | Blackbody radiation | Sakharov conditions.
+M2#physics-u40-09-q2: CP violation is needed to explain: | The matter–antimatter asymmetry | The weakness of gravity | Superconductivity in metals | The blackbody spectrum | Sakharov conditions.
 
 ## Lie groups and Lie algebras
 S: Lie groups are continuous symmetry groups, like rotations, whose elements depend smoothly on parameters. Their infinitesimal generators form Lie algebras, defined by commutation relations, which are the language of angular momentum, particle physics and gauge theory.
@@ -489,7 +489,7 @@ SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge U
 Q: What does the metric tensor do? | Defines distances and raises or lowers indices.
 Q: Why is the covariant derivative needed? | Ordinary derivatives of tensor components don't transform as tensors in curvilinear or curved spaces.
 M1#physics-u40-12-q1: Contracting a rank-3 tensor gives rank: | 1 | 2 | 3 | 0 | Contraction removes two indices.
-M2#physics-u40-12-q2: The Levi-Civita symbol is: | Totally antisymmetric | Symmetric | Diagonal | Zero | Used in cross products.
+M2#physics-u40-12-q2: The Levi-Civita symbol is: | Totally antisymmetric | Totally symmetric | Diagonal | Zero everywhere | Used in cross products.
 
 ## Differential geometry
 S: Differential geometry studies curves, surfaces and higher-dimensional spaces using calculus. It provides the mathematics of general relativity, gauge theory and continuum mechanics, describing how spaces bend and how quantities change as they move around.
@@ -612,7 +612,7 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 Q: What equation does a free relativistic scalar field obey? | The Klein–Gordon equation (□ + m^{2})φ = 0.
 Q: What does ∂_{μ}T^{μν} = 0 express? | Local conservation of energy and momentum.
 M1#physics-u40-15-q1: The Maxwell Lagrangian is: | −¼F_{μν}F^{μν} | ½m^{2}A^{2} | ψ̄γψ | R√(−g) | Gauge-invariant kinetic term.
-M2#physics-u40-15-q2: The energy density of an EM field is: | ½(ε_{0}E^{2} + B^{2}/μ_{0}) | E·B | qV | ½mv^{2} | T^{00}.
+M2#physics-u40-15-q2: The energy density of an EM field is: | ½(ε_{0}E^{2} + B^{2}/μ_{0}) | ½(ε_{0}E^{2} − B^{2}/μ_{0}) | ε_{0}E^{2} + μ_{0}B^{2} | ½(E^{2}/ε_{0} + μ_{0}B^{2}) | T^{00}.
 
 ## Quantum field theory
 S: Quantum field theory combines quantum mechanics and special relativity by treating particles as excitations of underlying fields. It is the framework of the Standard Model, explaining particle creation and annihilation, antiparticles and the spin–statistics connection.
@@ -738,7 +738,7 @@ SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VC
 Q: What does each vertex contribute in QED? | A factor of the coupling e (with a γ matrix), so amplitudes scale with powers of e.
 Q: What is a tree-level diagram? | A lowest-order diagram with no closed loops.
 M1#physics-u40-18-q1: Adding a loop to a QED diagram multiplies amplitude roughly by: | α/π | α^{2} | 1/α | 137 | Small correction.
-M2#physics-u40-18-q2: Crossing symmetry relates: | Different processes using the same diagram | Different couplings | Gravity and EM | Time reversal only | Turn incoming to outgoing antiparticles.
+M2#physics-u40-18-q2: Crossing symmetry relates: | Different processes using the same diagram | Different coupling constants in one theory | Gravity and electromagnetism at high energy | Time-reversed processes only | Turn incoming to outgoing antiparticles.
 
 ## Renormalisation
 S: Renormalisation handles infinities that appear in quantum field theory loop calculations by absorbing them into measurable parameters like mass and charge. Its modern understanding, through the renormalisation group, explains how physics changes with scale.
@@ -782,7 +782,7 @@ SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton Universi
 Q: What is asymptotic freedom? | The strong coupling decreases at high energies (short distances), so quarks interact weakly there.
 Q: What does dimensional regularisation do? | Computes loop integrals in d = 4 − ε dimensions to make divergences appear as poles in ε.
 M1#physics-u40-19-q1: The QED coupling at higher energy is: | Larger | Smaller | Unchanged | Zero | Less screening.
-M2#physics-u40-19-q2: Wilson's RG approach involves: | Integrating out short-distance modes | Adding infinities | Ignoring loops | Fixing the cutoff to zero | Coarse-graining.
+M2#physics-u40-19-q2: Wilson's RG approach involves: | Integrating out short-distance modes | Adding infinities to cancel others | Ignoring all loop diagrams | Setting the cutoff to zero | Coarse-graining.
 
 ## Gauge theories
 S: Gauge theories describe forces arising from local symmetries: demanding that a phase or internal rotation can vary from point to point forces the existence of gauge fields. Electromagnetism, the weak force and the strong force are all gauge theories.
@@ -822,7 +822,7 @@ SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VC
 Q: Why must the photon be massless in unbroken QED? | A mass term A_{μ}A^{μ} would violate gauge invariance.
 Q: What distinguishes non-abelian gauge theories? | Gauge bosons carry charge and interact with each other.
 M1#physics-u40-20-q1: The gauge group of QCD is: | SU(3) | U(1) | SU(2) | SO(3) | Eight gluons.
-M2#physics-u40-20-q2: The Higgs mechanism gives mass to: | W and Z bosons | The photon | Gluons | Gravitons | Electroweak symmetry breaking.
+M2#physics-u40-20-q2: The Higgs mechanism gives mass to: | W and Z bosons | The photon | The gluons | The graviton | Electroweak symmetry breaking.
 
 ## Effective field theories
 S: Effective field theories describe physics at a given energy scale using only the relevant degrees of freedom, with unknown high-energy effects packaged into a few parameters. They explain why physics works at each scale without knowing the ultimate theory.
@@ -862,7 +862,7 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 Q: Why does Fermi's theory work at low energy? | W exchange looks like a point interaction when momentum transfer is far below M_{W}.
 Q: What is SMEFT? | The Standard Model extended with higher-dimension operators to parametrise unknown heavy new physics.
 M1#physics-u40-21-q1: Higher-dimension operators are suppressed by: | Powers of 1/M | Powers of M | Nothing | The fine-structure constant only | Heavy scale.
-M2#physics-u40-21-q2: Pions are described by: | Chiral perturbation theory | QED | General relativity | Fermi-liquid theory | Low-energy QCD.
+M2#physics-u40-21-q2: Pions are described by: | Chiral perturbation theory | Quantum electrodynamics | General relativity | Fermi-liquid theory | Low-energy QCD.
 
 ## Scattering theory
 S: Scattering theory describes what happens when particles collide and fly apart. Cross-sections, phase shifts and the S-matrix connect theoretical interactions to the measured rates and angular distributions in experiments, from Rutherford's gold foil to the LHC.
@@ -902,7 +902,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does the optical theorem relate? | The total cross-section to the imaginary part of the forward scattering amplitude.
 Q: What does the Born approximation give? | A scattering amplitude proportional to the Fourier transform of the potential.
-M1#physics-u40-22-q1: Rutherford scattering scales with angle as: | 1/sin^{4}(θ/2) | sin^{2}θ | Constant | cos θ | Steep forward peak.
+M1#physics-u40-22-q1: Rutherford scattering scales with angle as: | 1/sin^{4}(θ/2) | 1/sin^{2}(θ/2) | 1/cos^{4}(θ/2) | sin^{4}(θ/2) | Steep forward peak.
 M2#physics-u40-22-q2: A resonance's width relates to its: | Lifetime | Mass only | Charge | Spin only | Γ = ħ/τ.
 
 ## Green's functions
@@ -944,8 +944,8 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What is the Green's function of the 3D Laplacian? | −1/(4π|r − r'|) (or +1/(4π|r − r'|) for −∇^{2}).
 Q: What is the retarded Green's function? | The causal response that is zero before the source acts.
-M1#physics-u40-23-q1: The method of images helps construct Green's functions that: | Satisfy boundary conditions | Are always zero | Ignore sources | Are nonlinear | Mirror charges enforce boundaries.
-M2#physics-u40-23-q2: In QFT, propagators are: | Green's functions of field equations | Classical paths | Lagrangians | Cross-sections | 1/(p^{2} − m^{2}).
+M1#physics-u40-23-q1: The method of images helps construct Green's functions that: | Satisfy boundary conditions | Are zero everywhere | Ignore the sources | Are nonlinear in the source | Mirror charges enforce boundaries.
+M2#physics-u40-23-q2: In QFT, propagators are: | Green's functions of field equations | Classical paths of the particles | Lagrangian densities of fields | Cross-sections for scattering | 1/(p^{2} − m^{2}).
 
 ## Perturbative and non-perturbative methods
 S: Perturbation theory expands answers in powers of a small parameter, giving most of physics' precise predictions. But some phenomena, like confinement, tunnelling and phase transitions, are invisible at any order and need non-perturbative methods.
@@ -987,7 +987,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: What is an asymptotic series? | A series whose terms first decrease then grow, giving best accuracy when truncated near the smallest term.
 Q: Name a non-perturbative method for QCD. | Lattice QCD (also large-N, effective theories, dualities).
 M1#physics-u40-24-q1: Effects like e^{−1/g} are: | Invisible to perturbation theory | Large perturbative corrections | First-order | Classical | Zero Taylor series.
-M2#physics-u40-24-q2: The variational principle gives: | An upper bound on the ground-state energy | Exact excited states | Lower bounds | Scattering lengths | E_{trial} ≥ E_{0}.
+M2#physics-u40-24-q2: The variational principle gives: | An upper bound on the ground-state energy | Exact energies for all the excited states | A lower bound on the ground-state energy | Scattering lengths for low-energy collisions | E_{trial} ≥ E_{0}.
 
 ## Solvable models
 S: Exactly solvable models are idealised systems whose behaviour can be computed completely. They anchor physical understanding, test approximations and reveal phenomena, such as phase transitions and fractional excitations, that approximate methods might miss.
@@ -1029,7 +1029,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: Who solved the 2D Ising model exactly? | Lars Onsager, in 1944.
 Q: What is the Bethe ansatz? | A method of exactly solving certain 1D quantum many-body systems with a special wavefunction form.
 M1#physics-u40-25-q1: The Kitaev chain hosts: | Majorana edge modes | Photons | Gravitons | Free electrons only | Topological superconductor model.
-M2#physics-u40-25-q2: Hydrogen's extra degeneracy comes from: | Hidden SO(4) symmetry | Spin only | Relativity | Nuclear size | The Runge–Lenz vector.
+M2#physics-u40-25-q2: Hydrogen's extra degeneracy comes from: | Hidden SO(4) symmetry | Electron spin only | Relativistic effects | The finite nuclear size | The Runge–Lenz vector.
 
 ## Integrable systems
 S: Integrable systems have as many independent conserved quantities as degrees of freedom, so their motion is regular and solvable rather than chaotic. They range from the Kepler problem to solitons and quantum spin chains.

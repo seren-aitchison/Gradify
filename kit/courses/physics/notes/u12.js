@@ -63,8 +63,8 @@ SRC: OpenStax, University Physics Volume 2, section 1.1 "Temperature and Thermal
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State the zeroth law. | If two systems are each in thermal equilibrium with a third, they're in thermal equilibrium with each other.
 Q: Why is the zeroth law needed for thermometers? | It ensures that a thermometer's reading can compare the temperatures of separate bodies.
-M1#physics-u12-02-q1: The zeroth law establishes: | Temperature as a well-defined property | Energy conservation | Entropy increase | Absolute zero | It's the basis of temperature.
-M2#physics-u12-02-q2: Different thermometric properties (mercury, resistance) give scales that: | Agree only at fixed points in general | Always agree | Never agree | Agree only at 0 K | Different nonlinearities.
+M1#physics-u12-02-q1: The zeroth law establishes: | Temperature as a well-defined property | Conservation of energy in heat flow | Entropy increase in isolated systems | The unattainability of absolute zero | It's the basis of temperature.
+M2#physics-u12-02-q2: Different thermometric properties (mercury, resistance) give scales that: | Agree only at fixed points in general | Always agree at every temperature | Never agree at any temperature | Agree only at absolute zero, 0 K | Different nonlinearities.
 
 ## Heat and internal energy
 S: Internal energy is the total microscopic energy of a system's particles. Heat is energy transferred because of a temperature difference; work is energy transferred by other means. Heat and work are processes, not things a system contains.
@@ -100,7 +100,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: What's the difference between heat and internal energy? | Internal energy is a property of a system; heat is energy transferred because of a temperature difference.
 Q: What did Joule's paddle-wheel experiment show? | Mechanical work and heat are equivalent forms of energy transfer.
 M1#physics-u12-03-q1: Which is a function of state? | Internal energy | Heat | Work | All of these | Q and W depend on the path.
-M2#physics-u12-03-q2: Thermal conduction rate through a slab is proportional to: | Area × temperature difference / thickness | Thickness | Temperature only | Mass | Fourier's law.
+M2#physics-u12-03-q2: Thermal conduction rate through a slab is proportional to: | Area × temperature difference / thickness | Thickness × temperature difference / area | Temperature difference only, not area | Mass × temperature difference / area | Fourier's law.
 
 ## Specific heat capacity
 S: Specific heat capacity is the energy needed to raise the temperature of 1 kg of a substance by 1 K. Water's unusually high value moderates climates and makes it an excellent coolant.
@@ -176,7 +176,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: What is specific latent heat? | The energy per kg to change phase at constant temperature.
 Q: Why is steam at 100 °C more dangerous than water at 100 °C? | Condensing steam releases a large latent heat onto the skin.
 M1#physics-u12-05-q1: Energy to melt 2 kg of ice at 0 °C: | 668 kJ | 334 kJ | 4520 kJ | 8.4 kJ | 2 × 334.
-M2#physics-u12-05-q2: Why does evaporation cool a liquid? | The fastest molecules escape, lowering the average KE of those left | Air is cold | It increases pressure | It adds energy | Latent heat is taken from the liquid.
+M2#physics-u12-05-q2: Why does evaporation cool a liquid? | The fastest molecules escape, lowering the average KE of those left | The surrounding air is always colder than the liquid's surface | It increases the pressure above the liquid, which cools it down | It adds energy to the liquid, which is then lost by radiation | Latent heat is taken from the liquid.
 
 ## Thermal expansion
 S: Most materials expand when heated because their atoms vibrate with larger amplitude in an asymmetric potential, increasing the average spacing. Engineers must allow for it in bridges, railways and precision instruments.
@@ -212,7 +212,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: Why do solids expand when heated? | Atoms vibrate with larger amplitude in an asymmetric (anharmonic) potential, so the mean spacing grows.
 Q: Why do lakes freeze from the top? | Water is densest at 4 °C, so colder water and ice float on top.
 M1#physics-u12-06-q1: A steel rod 1 m long is heated by 100 K. It expands by: | 1.2 mm | 12 mm | 0.12 mm | 1.2 cm | 12 × 10^{-6} × 100.
-M2#physics-u12-06-q2: A bimetallic strip bends because: | Its two metals have different expansion coefficients | Both metals contract | It's magnetised | It melts | Differential expansion.
+M2#physics-u12-06-q2: A bimetallic strip bends because: | Its two metals have different expansion coefficients | Both metals contract by the same amount when heated | It becomes magnetised when its temperature changes | One of the two metals begins to melt as it is heated | Differential expansion.
 
 ## First law of thermodynamics
 S: The first law is energy conservation for thermodynamic systems: the change in internal energy equals the heat supplied to the system minus the work it does. No machine can produce energy from nothing.
@@ -353,8 +353,8 @@ SRC: OpenStax, College Physics 2e, section 15.2 "The First Law of Thermodynamics
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: For an isothermal ideal-gas process, how are Q and W related? | Q = W, since ΔU = 0.
 Q: What law describes an isothermal ideal gas? | Boyle's law, pV = constant.
-M1#physics-u12-10-q1: A gas is compressed isothermally. Its pressure: | Increases inversely with volume | Stays constant | Decreases | Doubles regardless | pV = constant.
-M2#physics-u12-10-q2: Isothermal processes require: | Slow change with good thermal contact | No heat flow | Rapid change | Insulation | Heat must flow to maintain T.
+M1#physics-u12-10-q1: A gas is compressed isothermally. Its pressure: | Increases inversely with volume | Stays constant as the volume falls | Decreases in proportion to volume | Doubles, whatever the volume change | pV = constant.
+M2#physics-u12-10-q2: Isothermal processes require: | Slow change with good thermal contact | No heat flow into or out of the gas | Rapid change, before heat can flow | Perfect insulation around the gas | Heat must flow to maintain T.
 M2#physics-u12-10-q3: In an isothermal compression of an ideal gas, what stays constant? | The temperature and the product pV | The pressure | The volume | The internal energy only rises | Isothermal means constant temperature, so pV is constant.
 
 ## Adiabatic processes
@@ -462,7 +462,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: Why must a heat engine reject heat? | The second law forbids converting heat entirely into work in a cycle.
 Q: Define the efficiency of a heat engine. | η = W/Q_{h}, the useful work divided by heat taken in.
 M1#physics-u12-13-q1: An engine takes 1000 J and rejects 700 J. Efficiency: | 30% | 70% | 43% | 100% | W = 300 J.
-M2#physics-u12-13-q2: Combined-cycle power stations are more efficient because: | They use the exhaust heat of a gas turbine to run a steam turbine | They burn less fuel | They have no cold sink | They break the Carnot limit | Two cycles in series.
+M2#physics-u12-13-q2: Combined-cycle power stations are more efficient because: | They use the exhaust heat of a gas turbine to run a steam turbine | They burn less fuel for each unit of heat released in the turbine | They need no cold sink at all, so no heat is rejected anywhere | They break the Carnot limit by running two engines at once | Two cycles in series.
 
 ## Refrigerators and heat pumps
 S: Refrigerators and heat pumps run a heat engine backwards: work drives heat from a cold place to a hot one. A fridge cools its inside; a heat pump warms a house using heat drawn from cold outside air or ground.
@@ -498,7 +498,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: What is the coefficient of performance of a heat pump? | Heat delivered divided by work input.
 Q: Why can a heat pump's COP exceed 1? | It moves heat rather than creating it; the heat delivered includes heat taken from outside.
 M1#physics-u12-14-q1: A fridge removes 300 J using 100 J of work. COP: | 3 | 4 | 0.33 | 1 | Q_{c}/W.
-M2#physics-u12-14-q2: A heat pump's COP is highest when: | The temperature difference is small | Outside is very cold | Radiators are very hot | It works hardest | Carnot COP ∝ 1/ΔT.
+M2#physics-u12-14-q2: A heat pump's COP is highest when: | The temperature difference is small | The outside air is very cold | The radiators are very hot | It is working at full power | Carnot COP ∝ 1/ΔT.
 
 ## Thermal efficiency
 S: Thermal efficiency measures how much of the heat put into an engine becomes useful work. It's limited fundamentally by the Carnot bound and practically by friction, heat leaks, incomplete combustion and finite-rate heat transfer.
@@ -533,8 +533,8 @@ SRC: OpenStax, University Physics Volume 2, section 4.2 "Heat Engines" | seconda
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the Curzon–Ahlborn efficiency? | The efficiency at maximum power for an endoreversible engine: 1 − √(T_{c}/T_{h}).
 Q: Why can't real engines reach Carnot efficiency? | Carnot efficiency requires infinitely slow reversible operation, giving zero power; friction and heat leaks also reduce it.
-M1#physics-u12-15-q1: Raising the hot reservoir temperature: | Increases maximum efficiency | Decreases it | Has no effect | Makes η = 1 | 1 − T_{c}/T_{h}.
-M2#physics-u12-15-q2: Combined heat and power improves overall efficiency by: | Using the rejected heat for heating | Exceeding the Carnot limit | Removing the cold sink | Burning more fuel | Waste heat becomes useful.
+M1#physics-u12-15-q1: Raising the hot reservoir temperature: | Increases maximum efficiency | Decreases maximum efficiency | Has no effect on efficiency | Makes the efficiency exactly 1 | 1 − T_{c}/T_{h}.
+M2#physics-u12-15-q2: Combined heat and power improves overall efficiency by: | Using the rejected heat for heating | Exceeding the Carnot efficiency limit | Removing the need for a cold sink | Burning more fuel at a higher temperature | Waste heat becomes useful.
 
 ## Second law of thermodynamics
 S: The second law says heat flows spontaneously only from hot to cold, and no cyclic process can turn heat entirely into work. Equivalently, the entropy of an isolated system never decreases. It gives time its direction.
@@ -569,7 +569,7 @@ SRC: OpenStax, University Physics Volume 2, section 4.4 "Statements of the Secon
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State the Clausius form of the second law. | Heat can't flow from cold to hot by itself, with no other effect.
 Q: Is the second law absolute? | It's statistical: decreases are possible but astronomically unlikely for large systems.
-M1#physics-u12-16-q1: Which is impossible? | An engine converting all heat from one reservoir into work in a cycle | A heat pump | A fridge cooling below room temperature | An engine with 30% efficiency | Kelvin–Planck.
+M1#physics-u12-16-q1: Which is impossible? | An engine converting all heat from one reservoir into work in a cycle | A heat pump delivering more heat to a house than the work it uses | A fridge cooling its contents to well below room temperature | An engine with 30% efficiency between two reservoirs at 300 K and 600 K | Kelvin–Planck.
 M2#physics-u12-16-q2: A living cell decreases its own entropy. This is allowed because: | It increases the entropy of its surroundings more | The second law doesn't apply to life | It's not a closed system so entropy can't be defined | Cells are reversible | Total entropy still increases.
 
 ## Entropy
@@ -606,7 +606,7 @@ SRC: OpenStax, University Physics Volume 2, section 4.7 "Entropy on a Microscopi
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: State Boltzmann's entropy formula. | S = k_{B} ln Ω.
 Q: What is Landauer's principle? | Erasing a bit of information dissipates at least k_{B}T ln 2 of heat.
-M1#physics-u12-17-q1: Heat Q flows from a hot body at T_{h} to a cold body at T_{c}. Total entropy change: | Q/T_{c} − Q/T_{h} > 0 | Zero | Negative | Q/T_{h} | The cold body gains more entropy than the hot loses.
+M1#physics-u12-17-q1: Heat Q flows from a hot body at T_{h} to a cold body at T_{c}. Total entropy change: | Q/T_{c} − Q/T_{h} > 0 | Zero, since heat is conserved | Q/T_{h} − Q/T_{c} < 0 | Q/T_{h} only | The cold body gains more entropy than the hot loses.
 M2#physics-u12-17-q2: The entropy change when 2 mol of ideal gas double their volume isothermally: | 2R ln 2 | R ln 2 | 0 | 2R | nR ln(V_{2}/V_{1}).
 
 ## Reversible and irreversible processes
@@ -859,7 +859,7 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 Q: What is chemical potential? | The change in Gibbs free energy per mole of a species added, at constant T and p.
 Q: State the Gibbs phase rule. | F = C − P + 2.
 M1#physics-u12-24-q1: At water's triple point, the degrees of freedom are: | 0 | 1 | 2 | 3 | Fixed T and p.
-M2#physics-u12-24-q2: Salt is spread on icy roads because it: | Lowers the freezing point of water | Raises it | Absorbs heat | Reacts with ice | Colligative effect.
+M2#physics-u12-24-q2: Salt is spread on icy roads because it: | Lowers the freezing point of water | Raises the freezing point of water | Absorbs heat from the ice as it dissolves | Reacts chemically with the ice to form a gas | Colligative effect.
 
 ## Maxwell relations
 S: Maxwell relations are equalities between partial derivatives of thermodynamic variables, following from the potentials being state functions. They let you calculate hard-to-measure quantities, like entropy changes, from easy ones like p, V and T.
@@ -893,7 +893,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What makes Maxwell relations true? | Thermodynamic potentials are state functions, so their mixed second derivatives are equal.
 Q: What does (∂S/∂V)_{T} = (∂p/∂T)_{V} let you do? | Find entropy changes from measurable p–V–T data.
-M1#physics-u12-25-q1: Maxwell relations come from: | Equality of mixed partial derivatives | The first law only | Experiment | Statistical mechanics only | Exact differentials.
+M1#physics-u12-25-q1: Maxwell relations come from: | Equality of mixed partial derivatives | The first law of thermodynamics only | Direct experimental measurement | Statistical mechanics of ideal gases only | Exact differentials.
 M2#physics-u12-25-q2: For an ideal gas, (∂U/∂V)_{T} = : | 0 | p | nR | T | Internal energy depends only on T.
 
 ## Third law of thermodynamics
@@ -928,8 +928,8 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: State the third law. | The entropy of a perfect crystal approaches zero as T approaches 0 K, and 0 K can't be reached in finitely many steps.
 Q: Why do heat capacities vanish as T → 0? | Otherwise entropy would diverge; quantum levels freeze out.
-M1#physics-u12-26-q1: The record lowest temperatures reached are about: | Tens of picokelvin | 1 K | 1 mK | Exactly 0 K | In atom traps and nuclear spin systems.
-M2#physics-u12-26-q2: Ice has residual entropy at 0 K because: | Hydrogen positions have many possible arrangements | It's not crystalline | It contains air | The third law fails | Frozen-in disorder.
+M1#physics-u12-26-q1: The record lowest temperatures reached are about: | Tens of picokelvin | About 1 kelvin | About 1 millikelvin | Exactly 0 kelvin | In atom traps and nuclear spin systems.
+M2#physics-u12-26-q2: Ice has residual entropy at 0 K because: | Hydrogen positions have many possible arrangements | It isn't crystalline, so its atoms are disordered | It contains trapped air, which keeps some entropy | The third law of thermodynamics fails for water | Frozen-in disorder.
 
 ## Thermodynamic cycles
 S: Practical engines and refrigerators follow particular cycles chosen for their working fluid and hardware. Comparing them with the Carnot ideal shows where efficiency is lost.
@@ -965,7 +965,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: What determines ideal Otto cycle efficiency? | The compression ratio (and γ): η = 1 − r^{1−γ}.
 Q: Which cycle do steam power stations use? | The Rankine cycle.
 M1#physics-u12-27-q1: Jet engines run on which cycle? | Brayton | Otto | Diesel | Rankine | Gas turbine.
-M2#physics-u12-27-q2: Stirling engines can approach Carnot efficiency because: | Heat exchange is isothermal with a regenerator | They have no moving parts | They use steam | They're very fast | Reversible isothermal heat transfer.
+M2#physics-u12-27-q2: Stirling engines can approach Carnot efficiency because: | Heat exchange is isothermal with a regenerator | They have no moving parts, so there's no friction | They use steam, which carries heat efficiently | They run very fast, so little heat is lost | Reversible isothermal heat transfer.
 
 ## Equations of state
 S: An equation of state relates pressure, volume and temperature (and amount) for a substance. The ideal gas law works for dilute gases; real substances need corrections for molecular size and attraction.
@@ -1044,7 +1044,7 @@ SRC: OpenStax, University Physics Volume 2, section 1.5 "Phase Changes" | second
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What happens above the critical temperature? | Liquid and gas phases can no longer be distinguished; a gas can't be liquefied by pressure.
 Q: What is universality in critical phenomena? | Very different systems share the same critical exponents near their critical points.
-M1#physics-u12-29-q1: Critical opalescence is caused by: | Large density fluctuations scattering light | Chemical reactions | Boiling | Impurities | Fluctuations at all length scales.
+M1#physics-u12-29-q1: Critical opalescence is caused by: | Large density fluctuations scattering light | Chemical reactions between the molecules | Vigorous boiling throughout the fluid | Impurities dissolved in the fluid | Fluctuations at all length scales.
 M2#physics-u12-29-q2: Supercritical CO_{2} is used to: | Decaffeinate coffee | Make ice | Generate X-rays | Store hydrogen | Solvent properties.
 
 ## Phase transitions
@@ -1080,8 +1080,8 @@ SRC: OpenStax, University Physics Volume 2, section 1.5 "Phase Changes" | second
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What distinguishes first-order from continuous transitions? | First-order have latent heat and discontinuities; continuous have none but show diverging fluctuations.
 Q: What is an order parameter? | A quantity that's zero in the disordered phase and non-zero in the ordered phase.
-M1#physics-u12-30-q1: Which transition is continuous? | Ferromagnet at its Curie temperature (zero field) | Water boiling | Ice melting | Sublimation of dry ice | No latent heat.
-M2#physics-u12-30-q2: The Clausius–Clapeyron equation gives: | The slope of a phase boundary | Entropy at 0 K | Heat capacity | Critical exponents | dp/dT = L/(TΔV).
+M1#physics-u12-30-q1: Which transition is continuous? | Ferromagnet at its Curie temperature (zero field) | Water boiling at atmospheric pressure (100 °C) | Ice melting at atmospheric pressure (0 °C) | Dry ice subliming at atmospheric pressure | No latent heat.
+M2#physics-u12-30-q2: The Clausius–Clapeyron equation gives: | The slope of a phase boundary | The entropy of a solid at 0 K | The heat capacity of each phase | The critical exponents near T_{c} | dp/dT = L/(TΔV).
 
 ## Non-equilibrium thermodynamics
 S: Most of the world is out of equilibrium: heat flows, currents run, chemical reactions proceed, organisms live. Non-equilibrium thermodynamics describes flows driven by gradients, the entropy they produce, and the structures they can create.
@@ -1117,6 +1117,6 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What do Onsager's reciprocal relations state? | Cross-coupling coefficients between fluxes and forces are equal, L_{ij} = L_{ji}.
 Q: What is a dissipative structure? | An ordered pattern maintained by a continuous flow of energy and production of entropy.
-M1#physics-u12-31-q1: Fourier's law of heat conduction is an example of: | A linear flux–force relation | A conservation law | Equilibrium | The third law | Heat flux ∝ temperature gradient.
-M2#physics-u12-31-q2: The Jarzynski equality relates: | Non-equilibrium work to equilibrium free-energy differences | Entropy to temperature | Pressure to volume | Heat to work at equilibrium | Exact for any driving speed.
+M1#physics-u12-31-q1: Fourier's law of heat conduction is an example of: | A linear flux–force relation | A local conservation law | A state of thermal equilibrium | The third law of thermodynamics | Heat flux ∝ temperature gradient.
+M2#physics-u12-31-q2: The Jarzynski equality relates: | Non-equilibrium work to equilibrium free-energy differences | Entropy to temperature in reversible equilibrium processes | Pressure to volume for an ideal gas at fixed temperature | Heat to work for a cyclic process at equilibrium | Exact for any driving speed.
 `;

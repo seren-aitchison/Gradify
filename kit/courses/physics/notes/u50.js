@@ -36,7 +36,7 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is the no-miracles argument? | Science's predictive success would be miraculous unless theories were approximately true.
 Q: What is the pessimistic meta-induction? | Since many past successful theories proved false, current ones may also be false.
-M1#physics-u50-01-q1: Entity realism is associated with: | Ian Hacking | Kuhn | Popper | Newton | "If you can spray them..."
+M1#physics-u50-01-q1: Entity realism is associated with: | Ian Hacking | Thomas Kuhn | Karl Popper | Bas van Fraassen | "If you can spray them..."
 M2#physics-u50-01-q2: Constructive empiricism aims for: | Empirical adequacy | Truth about unobservables | Paradigm shifts | Falsification only | Van Fraassen.
 
 ## Explanation and prediction in physics
@@ -74,8 +74,8 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 SRC: OpenStax, Astronomy 2e, section 1.2 "The Nature of Science" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science
 Q: What is the deductive-nomological model? | Explanation by logically deducing a phenomenon from general laws and initial conditions.
 Q: Give an example of prediction without explanation. | Balmer's formula for hydrogen lines before quantum theory.
-M1#physics-u50-02-q1: The flagpole problem shows: | Explanation has a direction (asymmetry) | Shadows don't exist | Laws are false | Prediction is impossible | Causal asymmetry.
-M2#physics-u50-02-q2: Unificationist explanation emphasises: | Fitting many phenomena into one framework | Causal processes only | Single events | Measurement | Kitcher, Friedman.
+M1#physics-u50-02-q1: The flagpole problem shows: | Explanation has a direction (asymmetry) | Shadows don't exist without observers | Physical laws are strictly false | Prediction is impossible in principle | Causal asymmetry.
+M2#physics-u50-02-q2: Unificationist explanation emphasises: | Fitting many phenomena into one framework | Tracing causal processes only | Explaining single events in isolation | Defining terms by measurement | Kitcher, Friedman.
 
 ## Laws of nature
 S: Laws of nature, like Newton's gravitation or the conservation of energy, seem to express how the universe must behave. Philosophers ask what makes something a law rather than a coincidence, and whether laws describe regularities or govern them.
@@ -112,7 +112,7 @@ SRC: OpenStax, Astronomy 2e, section 1.3 "The Laws of Nature" | secondary | 2022
 SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is the best-system account of laws? | Laws are the axioms of the deductive system best balancing simplicity and strength in describing the world.
 Q: What distinguishes laws from accidental generalisations? | Laws support counterfactuals and hold necessarily or robustly.
-M1#physics-u50-03-q1: Hooke's law is an example of: | A phenomenological law with limited validity | A fundamental conservation law | A symmetry | An accident | Fails beyond elastic limit.
+M1#physics-u50-03-q1: Hooke's law is an example of: | A phenomenological law with limited validity | A fundamental conservation law of nature | An exact symmetry of the laws of physics | An accidental regularity with no physics | Fails beyond elastic limit.
 M2#physics-u50-03-q2: Humean accounts treat laws as: | Summaries of regularities | Necessary connections | Divine commands | Fictions | Patterns, not governors.
 
 ## Causality and determinism
@@ -231,8 +231,8 @@ SRC: OpenStax, University Physics Volume 1, section 1.2 "Units and Standards" | 
 SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: What is theory-ladenness of observation? | The idea that what we observe and how we describe it depends on theoretical background.
 Q: How did Perrin support atomism? | By measuring Avogadro's number consistently using several independent methods.
-M1#physics-u50-06-q1: Operationalism defines concepts by: | Measurement procedures | Mathematics only | Intuition | Laws | Bridgman.
-M2#physics-u50-06-q2: Decoherence explains: | Loss of observable interference in large systems | Why one outcome occurs | Faster-than-light signalling | Gravity | Environment entanglement.
+M1#physics-u50-06-q1: Operationalism defines concepts by: | Measurement procedures | Mathematical axioms only | Pure intuition alone | Fundamental laws | Bridgman.
+M2#physics-u50-06-q2: Decoherence explains: | Loss of observable interference in large systems | Why one particular outcome occurs in each run | How faster-than-light signalling is possible | How gravity emerges from quantum mechanics | Environment entanglement.
 
 ## The problem of induction
 S: Physics generalises from finite observations to universal laws, but logic alone cannot justify this leap. Hume's problem of induction asks why past regularities should continue; responses include falsificationism, Bayesian reasoning and pragmatic justifications.
@@ -271,8 +271,8 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 SRC: OpenStax, Astronomy 2e, section 1.2 "The Nature of Science" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science
 Q: What is Hume's problem of induction? | There is no non-circular justification for inferring future regularities from past ones.
 Q: How does Popper respond to the problem of induction? | By arguing science proceeds through conjecture and falsification rather than induction.
-M1#physics-u50-07-q1: Goodman's "grue" problem concerns: | Which predicates are projectible | Colour vision | Quantum states | Measurement errors | New riddle of induction.
-M2#physics-u50-07-q2: Inference to the best explanation chooses: | The hypothesis that best explains the evidence | The simplest data | The oldest theory | Random hypotheses | Abduction.
+M1#physics-u50-07-q1: Goodman's "grue" problem concerns: | Which predicates are projectible | How colour vision works in humans | How quantum states are measured | How measurement errors propagate | New riddle of induction.
+M2#physics-u50-07-q2: Inference to the best explanation chooses: | The hypothesis that best explains the evidence | The hypothesis that uses the simplest data set | The oldest theory still in general use | A hypothesis chosen at random from the rivals | Abduction.
 
 ## Reductionism and emergence
 S: Reductionism holds that complex phenomena can be explained by simpler underlying parts and laws. Emergence holds that new properties and laws arise at higher levels that cannot be practically or even in principle derived from lower ones. Physics offers striking examples of both.
@@ -311,7 +311,7 @@ SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | seconda
 SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: What did Anderson mean by "More is different"? | Each level of complexity requires new concepts and laws not obvious from lower levels.
 Q: What is weak emergence? | Higher-level behaviour derivable from parts in principle but practically unpredictable without simulation.
-M1#physics-u50-08-q1: Phonons are an example of: | Quasiparticles arising collectively | Fundamental particles | Photons | Black holes | Lattice vibrations.
+M1#physics-u50-08-q1: Phonons are an example of: | Quasiparticles arising collectively | Fundamental elementary particles | Photons travelling in a solid | Microscopic black holes | Lattice vibrations.
 M2#physics-u50-08-q2: Universality in critical phenomena supports: | Independence from microscopic details | Strict reductionism only | Strong emergence of consciousness | Determinism | Same exponents, different systems.
 
 ## Space and time
@@ -392,7 +392,7 @@ SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity
 Q: What is the hole argument? | Einstein's argument that diffeomorphism freedom seemed to make GR indeterministic, resolved by denying spacetime points independent identity.
 Q: What does the Ryu–Takayanagi formula relate? | Entanglement entropy in a boundary theory to the area of surfaces in the bulk spacetime.
 M1#physics-u50-10-q1: The Planck length is about: | 10^{-35} m | 10^{-15} m | 10^{-10} m | 10^{-20} m | √(ħG/c^{3}).
-M2#physics-u50-10-q2: Gravitational waves show spacetime: | Has its own dynamics and carries energy | Is static | Is absolute | Is illusory | Detected by LIGO.
+M2#physics-u50-10-q2: Gravitational waves show spacetime: | Has its own dynamics and carries energy | Is a static, unchanging background | Is absolute and the same for all | Is an illusion with no physical reality | Detected by LIGO.
 
 ## Interpretations of quantum mechanics
 S: Quantum mechanics predicts experimental results with extraordinary accuracy, yet physicists disagree about what it says reality is like. Interpretations differ on whether the wavefunction is real, whether collapse happens and whether outcomes are determined.
@@ -432,7 +432,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What does QBism hold? | Quantum states represent an agent's personal degrees of belief about outcomes.
 Q: Why are most interpretations experimentally equivalent? | They reproduce the same Born-rule predictions for standard quantum experiments.
 M1#physics-u50-11-q1: Many-worlds denies: | Wavefunction collapse | Superposition | Entanglement | Unitary evolution | All branches exist.
-M2#physics-u50-11-q2: GRW is an example of: | Objective collapse theory | Hidden variables | Many-worlds | QBism | Spontaneous localisation.
+M2#physics-u50-11-q2: GRW is an example of: | Objective collapse theory | Hidden-variables theory | Many-worlds theory | QBist interpretation | Spontaneous localisation.
 
 ## Copenhagen interpretation
 S: The Copenhagen interpretation, developed by Bohr, Heisenberg and others in the 1920s, became the standard view taught in textbooks. It emphasises measurement, complementarity and the role of classical concepts, though it is really a family of related views.
@@ -473,7 +473,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What is complementarity? | Wave and particle aspects are mutually exclusive yet both needed for a complete description.
 Q: What is the projection postulate? | Upon measurement, the state jumps to the eigenstate corresponding to the observed outcome.
 M1#physics-u50-12-q1: Einstein's objection was mainly that QM is: | Incomplete | Too accurate | Classical | Unfalsifiable only | EPR argument.
-M2#physics-u50-12-q2: Decoherence helps explain: | Why macroscopic objects appear classical | Why collapse is real | Faster-than-light signals | Nothing | Environment suppresses interference.
+M2#physics-u50-12-q2: Decoherence helps explain: | Why macroscopic objects appear classical | Why wavefunction collapse is a real process | How faster-than-light signals are sent | Nothing at all about the classical world | Environment suppresses interference.
 
 ## Many-worlds interpretation
 S: The many-worlds interpretation, proposed by Hugh Everett in 1957, takes the quantum wavefunction literally and denies collapse. Every possible measurement outcome occurs, each in a separate branch of reality, which raises deep questions about probability and identity.
@@ -589,7 +589,7 @@ SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Pre
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does GRW stand for? | Ghirardi–Rimini–Weber spontaneous localisation theory.
 Q: How are collapse models tested? | By searching for deviations like spontaneous heating, X-ray emission or failed interference of large objects.
-M1#physics-u50-15-q1: In GRW, macroscopic objects collapse quickly because: | Collapse rates add over many particles | Gravity is stronger | They are classical | Observers watch them | Nλ amplification.
+M1#physics-u50-15-q1: In GRW, macroscopic objects collapse quickly because: | Collapse rates add over many particles | Gravity is stronger on large objects | They are classical from the outset | Observers are always watching them | Nλ amplification.
 M2#physics-u50-15-q2: Diósi–Penrose links collapse to: | Gravity | Electric charge | Spin | Temperature | Gravitational self-energy.
 
 ## Quantum measurement problem
@@ -628,8 +628,8 @@ SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Pre
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is Schrödinger's cat meant to illustrate? | The apparent absurdity of applying superposition to macroscopic objects.
 Q: What does decoherence explain and not explain? | It explains suppression of interference, not why a single outcome occurs.
-M1#physics-u50-16-q1: Many-worlds resolves the problem by denying: | That measurements have single outcomes | Linear evolution | Completeness | Probability | Every outcome occurs.
-M2#physics-u50-16-q2: Collapse theories deny: | Purely linear evolution | Definite outcomes | Completeness | Probabilities | Add nonlinear collapse.
+M1#physics-u50-16-q1: Many-worlds resolves the problem by denying: | That measurements have single outcomes | That evolution is linear | That quantum theory is complete | That probabilities are meaningful | Every outcome occurs.
+M2#physics-u50-16-q2: Collapse theories deny: | Purely linear evolution | Definite single outcomes | Completeness | Born-rule probabilities | Add nonlinear collapse.
 
 ## Locality and nonlocality
 S: Locality means things are influenced only by their immediate surroundings, with influences spreading no faster than light. Quantum entanglement produces correlations that violate locality assumptions, though without allowing faster-than-light signalling.
@@ -668,7 +668,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: What is the no-signalling theorem? | Local operations on one part of an entangled system cannot change the measurement statistics of the distant part.
 Q: What did EPR argue? | That quantum mechanics must be incomplete if locality and realism hold.
 M1#physics-u50-17-q1: Quantum mechanics violates: | Bell's local causality | Signal locality | Energy conservation | Relativity of simultaneity | Without signalling.
-M2#physics-u50-17-q2: Superdeterminism rejects: | Statistical independence of measurement choices | Determinism | Locality always | Quantum mechanics | Settings correlated with hidden variables.
+M2#physics-u50-17-q2: Superdeterminism rejects: | Statistical independence of measurement choices | Determinism in the fundamental laws of physics | Locality in every possible physical situation | The predictions of quantum mechanics | Settings correlated with hidden variables.
 
 ## Bell's theorem
 S: Bell's theorem (1964) proves that no theory based on local hidden variables can reproduce all predictions of quantum mechanics. Experiments confirm quantum predictions, so nature is not locally realistic in Bell's sense, a profound result about reality.
@@ -710,7 +710,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
 Q: What does the CHSH inequality limit? | Correlations in local hidden-variable theories to |S| ≤ 2.
 Q: What did the 2015 experiments achieve? | Bell tests closing the main loopholes simultaneously.
-M1#physics-u50-18-q1: Tsirelson's bound is: | 2√2 | 2 | 4 | 1 | Maximum quantum CHSH value.
+M1#physics-u50-18-q1: Tsirelson's bound is: | 2√2 | 2 | 4 | 3√2 | Maximum quantum CHSH value.
 M2#physics-u50-18-q2: The 2022 physics Nobel recognised: | Bell test experiments | The Higgs | Gravitational waves | Exoplanets | Aspect, Clauser, Zeilinger.
 
 ## Scientific explanation and unification
@@ -750,8 +750,8 @@ SRC: OpenStax, College Physics 2e, section 33.6 "GUTs: The Unification of Forces
 SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What did the electroweak theory unify? | The electromagnetic and weak forces.
 Q: What prediction distinguishes many GUTs? | Proton decay.
-M1#physics-u50-19-q1: Who argued nature may be "dappled"? | Nancy Cartwright | Einstein | Weinberg | Feynman | Plurality of laws.
-M2#physics-u50-19-q2: Newton's unification combined: | Terrestrial and celestial mechanics | Electricity and magnetism | Space and time | Weak and strong forces | Apple and Moon.
+M1#physics-u50-19-q1: Who argued nature may be "dappled"? | Nancy Cartwright | Albert Einstein | Steven Weinberg | Richard Feynman | Plurality of laws.
+M2#physics-u50-19-q2: Newton's unification combined: | Terrestrial and celestial mechanics | Electricity and magnetism together | Space and time into spacetime | The weak and strong nuclear forces | Apple and Moon.
 
 ## Symmetry and physical law
 S: Symmetry is one of physics's deepest principles: laws stay the same under certain transformations. Symmetries determine conservation laws, constrain possible interactions, classify particles and guide theory building, and philosophers ask why symmetry has such power.
@@ -793,8 +793,8 @@ SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addi
 SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What did Wigner call "unreasonable"? | The effectiveness of mathematics in describing the natural sciences.
 Q: How do symmetries predict particles? | Missing members of symmetry multiplets indicate particles yet to be found, like the Ω^{−}.
-M1#physics-u50-20-q1: CPT symmetry is: | Respected by all local Lorentz-invariant QFTs | Always violated | Only in gravity | A gauge symmetry | CPT theorem.
-M2#physics-u50-20-q2: Symmetry breaking explains: | How symmetric laws give asymmetric structures | Why laws vanish | Conservation laws | Nothing | Magnets, Higgs, crystals.
+M1#physics-u50-20-q1: CPT symmetry is: | Respected by all local Lorentz-invariant QFTs | Violated in every local quantum field theory | Only meaningful in theories of gravity | A local gauge symmetry like electromagnetism | CPT theorem.
+M2#physics-u50-20-q2: Symmetry breaking explains: | How symmetric laws give asymmetric structures | Why physical laws vanish at high energies | Why conservation laws hold in every theory | Nothing, since symmetries are never broken | Magnets, Higgs, crystals.
 
 ## Model dependence and idealisation
 S: Physics relies on models that simplify reality: frictionless planes, point masses, ideal gases, perfect crystals. Idealisations make problems solvable and reveal essentials, but understanding their limits is crucial for reliable predictions.
@@ -833,8 +833,8 @@ SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | seco
 SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a Galilean idealisation? | A deliberate simplification later corrected by adding back neglected factors.
 Q: Why are nuclear models an example of multiple-models idealisation? | The liquid-drop and shell models make incompatible assumptions but each explains different phenomena.
-M1#physics-u50-21-q1: The thermodynamic limit means: | N → ∞ with density fixed | N = 1 | T → 0 | Zero volume | Needed for sharp transitions.
-M2#physics-u50-21-q2: Model-dependent realism was proposed by: | Hawking and Mlodinow | Popper | Kuhn | Bohr | Grand Design.
+M1#physics-u50-21-q1: The thermodynamic limit means: | N → ∞ with density fixed | N = 1, a single particle | T → 0 at fixed N | Zero volume at fixed N | Needed for sharp transitions.
+M2#physics-u50-21-q2: Model-dependent realism was proposed by: | Hawking and Mlodinow | Popper and Lakatos | Kuhn and Feyerabend | Bohr and Heisenberg | Grand Design.
 
 ## Underdetermination of theory by evidence
 S: Underdetermination says that evidence alone may not decide between rival theories: different theories can fit the same data. It raises questions about how physicists choose theories and whether we can know which theory is true.
@@ -871,8 +871,8 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is the Duhem–Quine thesis? | Hypotheses are tested only together with auxiliary assumptions, so a failed test doesn't single out which is wrong.
 Q: What are theoretical virtues? | Criteria like simplicity, unification and fruitfulness used to choose among theories that fit the data.
-M1#physics-u50-22-q1: Quantum interpretations are an example of: | Possible permanent underdetermination | Transient only | Falsified theories | Measurement errors | Same predictions.
-M2#physics-u50-22-q2: The Bullet Cluster helped resolve: | Dark matter vs modified gravity | Quantum interpretations | Aether vs relativity | Copernican debates | Mass separated from gas.
+M1#physics-u50-22-q1: Quantum interpretations are an example of: | Possible permanent underdetermination | Only transient underdetermination | Theories already falsified by data | Measurement errors in experiments | Same predictions.
+M2#physics-u50-22-q2: The Bullet Cluster helped resolve: | Dark matter vs modified gravity | Rival quantum interpretations | Aether theory vs relativity | Copernican vs Ptolemaic systems | Mass separated from gas.
 
 ## The limits of scientific knowledge
 S: Physics has explained a vast range of phenomena, but are there limits to what it can know? Limits may come from practical measurement, chaos, quantum uncertainty, cosmological horizons, mathematics itself and the nature of explanation.
@@ -913,5 +913,5 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 Q: What does Gödel's incompleteness theorem imply for physics? | Formal systems powerful enough for arithmetic have unprovable truths, suggesting possible limits to axiomatised physics.
 Q: Why can't we see beyond the cosmological horizon? | Light from there hasn't had time to reach us since the Big Bang (and with acceleration, some never will).
 M1#physics-u50-23-q1: The spectral gap problem was shown to be: | Undecidable | Easy | Solved for all systems | Irrelevant | Cubitt, Pérez-García, Wolf 2015.
-M2#physics-u50-23-q2: Fine-tuning arguments ask why: | Physical constants allow complex structures | Experiments have errors | Theories are simple | Computers fail | Anthropic reasoning.
+M2#physics-u50-23-q2: Fine-tuning arguments ask why: | Physical constants allow complex structures | Experiments always have random errors | Physical theories tend to be simple | Computers fail on large calculations | Anthropic reasoning.
 `;

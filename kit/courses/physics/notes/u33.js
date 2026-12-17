@@ -263,7 +263,7 @@ SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I cont
 Q: What is Earth's effective radiating temperature? | About 255 K.
 Q: What is radiative–convective equilibrium? | Balance in which radiation and convection together set the atmosphere's temperature profile.
 M1#physics-u33-07-q1: Without an atmosphere, Earth's mean temperature would be about: | 255 K | 288 K | 0 K | 373 K | Radiative equilibrium.
-M2#physics-u33-07-q2: Most surface energy loss to the atmosphere (besides radiation) is via: | Evaporation (latent heat) | Conduction to space | Wind kinetic energy | Lightning | ~80 W m^{-2}.
+M2#physics-u33-07-q2: Most surface energy loss to the atmosphere (besides radiation) is via: | Evaporation (latent heat) | Conduction to space | Wind kinetic energy | Lightning discharges | ~80 W m^{-2}.
 
 ## Convection and atmospheric stability
 S: Whether a rising parcel of air keeps rising or sinks back depends on how its temperature compares with its surroundings. Stability controls thunderstorms, cloud types and pollution dispersion.
@@ -300,7 +300,7 @@ SRC: OpenStax, College Physics 2e, section 14.6 "Convection" | secondary | 2022 
 SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is conditional instability? | Stable for dry air but unstable once a rising parcel becomes saturated.
 Q: What does CAPE measure? | The potential energy available to accelerate rising air parcels.
-M1#physics-u33-08-q1: Large CAPE indicates potential for: | Severe thunderstorms | Fog | Calm weather | Snow only | Strong updrafts.
+M1#physics-u33-08-q1: Large CAPE indicates potential for: | Severe thunderstorms | Persistent fog | Calm, settled weather | Light snow only | Strong updrafts.
 M2#physics-u33-08-q2: An inversion makes the atmosphere: | Very stable | Unstable | Neutral | Turbulent | Warm air above.
 
 ## Cloud formation and microphysics
@@ -339,7 +339,7 @@ SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2
 Q: What are cloud condensation nuclei? | Small particles on which water vapour condenses to form cloud droplets.
 Q: Why does supercooled water exist in clouds? | Ice formation needs ice nuclei, which are scarce; pure droplets can stay liquid to −38 °C.
 M1#physics-u33-09-q1: Water vapour capacity increases with temperature by about: | 7% per K | 1% per K | 50% per K | Not at all | Clausius–Clapeyron.
-M2#physics-u33-09-q2: Ship tracks in satellite images show: | Aerosols brightening clouds | Rain | Lightning | Ozone | Twomey effect.
+M2#physics-u33-09-q2: Ship tracks in satellite images show: | Aerosols brightening clouds | Rain falling from clouds | Lightning along the route | Ozone made by engines | Twomey effect.
 
 ## Precipitation physics
 S: Cloud droplets are too small to fall; precipitation requires them to grow a million-fold in volume. Two processes do this: collisions between droplets in warm clouds and ice-crystal growth in cold clouds.
@@ -377,8 +377,8 @@ SRC: OpenStax, College Physics 2e, section 13.6 "Humidity, Evaporation, and Boil
 SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is the Bergeron process? | Ice crystals growing at the expense of supercooled droplets in mixed-phase clouds.
 Q: Why do polluted clouds rain less easily? | Many small droplets form, slowing collision–coalescence.
-M1#physics-u33-10-q1: Most mid-latitude rain begins as: | Ice crystals (snow) | Hail | Dew | Fog | Bergeron.
-M2#physics-u33-10-q2: Hail forms in: | Strong updrafts of thunderstorms | Fog | Stable clouds | Clear air | Repeated cycling.
+M1#physics-u33-10-q1: Most mid-latitude rain begins as: | Ice crystals (snow) | Large hailstones | Dew on dust grains | Fog droplets only | Bergeron.
+M2#physics-u33-10-q2: Hail forms in: | Strong updrafts of thunderstorms | Low fog over cold ground | Stable, layered stratus cloud | Clear air at high pressure | Repeated cycling.
 
 ## Atmospheric circulation
 S: The atmosphere moves heat from the tropics to the poles. Earth's rotation breaks this flow into three circulation cells per hemisphere, producing trade winds, westerlies, jet streams, deserts and rain belts.
@@ -417,7 +417,7 @@ SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2
 Q: What is the Hadley cell? | The tropical circulation with rising air at the equator and sinking air near 30° latitude.
 Q: What causes jet streams? | Strong temperature gradients and Earth's rotation (thermal wind balance) near the tropopause.
 M1#physics-u33-11-q1: Trade winds blow: | Towards the equator, deflected westward | From west to east at mid-latitudes | From the poles | Vertically | Surface Hadley flow.
-M2#physics-u33-11-q2: The ITCZ is associated with: | Rising air and heavy rain near the equator | Deserts | Polar highs | Jet streams | Convergence zone.
+M2#physics-u33-11-q2: The ITCZ is associated with: | Rising air and heavy rain near the equator | Sinking air and deserts near 30° latitude | High pressure and cold air over the poles | The fast jet streams at mid-latitudes | Convergence zone.
 
 ## Fluid dynamics of the atmosphere
 S: The atmosphere is a thin, rotating, stratified fluid. Its motion obeys the Navier–Stokes equations with rotation, gravity and heating, and simplified balances explain winds and the growth of weather systems.
@@ -455,7 +455,7 @@ SRC: OpenStax, University Physics Volume 1, section 14.5 "Fluid Dynamics" | seco
 SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is potential vorticity? | A quantity combining rotation and stratification, conserved in adiabatic frictionless flow.
 Q: What causes mid-latitude cyclones? | Baroclinic instability of horizontal temperature gradients.
-M1#physics-u33-12-q1: Near the ground, friction makes wind: | Cross isobars towards low pressure | Flow parallel to isobars | Stop | Reverse | Ekman layer.
+M1#physics-u33-12-q1: Near the ground, friction makes wind: | Cross isobars towards low pressure | Flow exactly parallel to isobars | Stop completely near the ground | Cross isobars towards high pressure | Ekman layer.
 M2#physics-u33-12-q2: Weather forecast models solve the: | Primitive equations | Schrödinger equation | Maxwell's equations | Einstein's equations | Fluid dynamics.
 
 ## Weather systems
@@ -496,7 +496,7 @@ SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2
 SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: What powers a tropical cyclone? | Latent heat released when water vapour from warm oceans condenses.
 Q: What limits weather forecasts to about two weeks? | Chaos: small errors in initial conditions grow exponentially.
-M1#physics-u33-13-q1: Tropical cyclones need sea surface temperatures above about: | 26.5 °C | 10 °C | 40 °C | 0 °C | Warm water.
+M1#physics-u33-13-q1: Tropical cyclones need sea surface temperatures above about: | 26.5 °C | 10.0 °C | 40.0 °C | 18.0 °C | Warm water.
 M2#physics-u33-13-q2: A cold front is where: | Cold air advances under warm air | Warm air advances over cold | Pressure is high | Nothing happens | Frontal lifting.
 
 ## Atmospheric waves
@@ -534,8 +534,8 @@ SRC: OpenStax, College Physics 2e, section 16.9 "Waves" | secondary | 2022 | htt
 SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What restores atmospheric gravity waves? | Buoyancy in a stably stratified atmosphere.
 Q: What causes Rossby waves? | The change of the Coriolis parameter with latitude.
-M1#physics-u33-14-q1: Lenticular clouds indicate: | Mountain lee waves | Hurricanes | Fronts | Fog | Standing gravity waves.
-M2#physics-u33-14-q2: The quasi-biennial oscillation is driven by: | Breaking waves in the tropical stratosphere | Ocean tides | Solar flares | Volcanoes | Wave momentum.
+M1#physics-u33-14-q1: Lenticular clouds indicate: | Mountain lee waves | Approaching hurricanes | Passing cold fronts | Radiation fog | Standing gravity waves.
+M2#physics-u33-14-q2: The quasi-biennial oscillation is driven by: | Breaking waves in the tropical stratosphere | Ocean tides in the tropical Pacific | Solar flares and the solar cycle | Large volcanic eruptions | Wave momentum.
 
 ## Turbulence and boundary layers
 S: The atmospheric boundary layer is the lowest ~1–2 km of air, directly influenced by the surface. Turbulence there mixes heat, moisture, momentum and pollutants, and controls wind energy, fog and air quality.
@@ -577,7 +577,7 @@ SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2
 Q: What is the atmospheric boundary layer? | The lowest part of the atmosphere directly influenced by the surface, typically 1–2 km.
 Q: What does the Richardson number measure? | The balance of stability against shear, predicting turbulence.
 M1#physics-u33-15-q1: Wind speed near the surface increases with height roughly: | Logarithmically | Linearly | Exponentially | Not at all | Log law.
-M2#physics-u33-15-q2: Eddy covariance towers measure: | Surface fluxes of heat, water and CO_{2} | Temperature only | Lightning | Ozone layer | Turbulent fluxes.
+M2#physics-u33-15-q2: Eddy covariance towers measure: | Surface fluxes of heat, water and CO_{2} | Air temperature only, at one height | Lightning strikes in the area | The thickness of the ozone layer | Turbulent fluxes.
 
 ## Aerosols and atmospheric optics
 S: Aerosols are tiny particles suspended in air, from sea salt and dust to soot and sulfate. They affect health, cloud formation and climate, and together with molecules and ice crystals they create the sky's optical phenomena.
@@ -616,8 +616,8 @@ SRC: OpenStax, College Physics 2e, section 25.5 "Dispersion: The Rainbow and Pri
 SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: How do aerosols affect climate? | Directly by scattering and absorbing sunlight, and indirectly by changing clouds.
 Q: Why do volcanic eruptions cool the climate? | Stratospheric sulfate aerosols reflect sunlight for a year or two.
-M1#physics-u33-16-q1: The 22° halo is caused by: | Hexagonal ice crystals | Raindrops | Dust | Ozone | Refraction.
-M2#physics-u33-16-q2: PM2.5 refers to: | Particles smaller than 2.5 μm | 2.5 ppm | 2.5 km visibility | Ozone | Particulate matter.
+M1#physics-u33-16-q1: The 22° halo is caused by: | Hexagonal ice crystals | Spherical raindrops | Fine desert dust | Stratospheric ozone | Refraction.
+M2#physics-u33-16-q2: PM2.5 refers to: | Particles smaller than 2.5 μm | Pollutants at 2.5 ppm | Visibility below 2.5 km | Ozone at 2.5 times normal | Particulate matter.
 
 ## Climate modelling
 S: Climate models simulate the physics of the atmosphere, oceans, ice and land on computers, solving equations for fluid motion, radiation and chemistry. They project how climate responds to greenhouse gases and test our understanding.
@@ -655,7 +655,7 @@ SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I cont
 SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What are parameterisations? | Approximate representations of processes smaller than a model's grid, like clouds.
 Q: How are climate models tested? | Against historical records, volcanic responses, paleoclimates and satellite observations.
-M1#physics-u33-17-q1: CMIP is: | An international model intercomparison project | A satellite | A type of cloud | A gas | Coupled Model Intercomparison.
+M1#physics-u33-17-q1: CMIP is: | An international model intercomparison project | A weather satellite in a sun-synchronous orbit | A type of high-altitude cirrus cloud | A long-lived and potent greenhouse gas | Coupled Model Intercomparison.
 M2#physics-u33-17-q2: The largest source of uncertainty in climate sensitivity is: | Cloud feedbacks | CO_{2} radiative properties | Solar constant | Gravity | Clouds.
 
 ## Climate feedback mechanisms
@@ -733,7 +733,7 @@ SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I cont
 Q: What is El Niño? | A periodic warming of the eastern tropical Pacific with weakened trade winds, affecting global weather.
 Q: How has ocean pH changed since industrialisation? | Dropped by about 0.1 (about 30% more acidic).
 M1#physics-u33-19-q1: El Niño events typically occur every: | 2–7 years | Every year | 50 years | 100 years | ENSO cycle.
-M2#physics-u33-19-q2: Sea level rise comes mainly from: | Thermal expansion and melting land ice | Melting sea ice | Rain | Tides | Ocean volume increase.
+M2#physics-u33-19-q2: Sea level rise comes mainly from: | Thermal expansion and melting land ice | Melting of floating Arctic sea ice | Increased rainfall over the oceans | Stronger tides caused by warming | Ocean volume increase.
 
 ## Climate sensitivity
 S: Equilibrium climate sensitivity is how much global temperature eventually rises for a doubling of atmospheric CO_{2}. It's the key number in climate science, constrained by physics, observations and past climates to about 2.5–4 °C.
@@ -768,7 +768,7 @@ SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2
 Q: What is equilibrium climate sensitivity? | The eventual global warming from a doubling of atmospheric CO_{2}.
 Q: What is TCRE? | The transient warming per unit of cumulative CO_{2} emissions.
 M1#physics-u33-20-q1: IPCC's best estimate of ECS is: | 3 °C | 1 °C | 6 °C | 10 °C | AR6.
-M2#physics-u33-20-q2: Warming is roughly proportional to: | Cumulative CO_{2} emissions | Annual emissions | Population | Solar output | Carbon budget.
+M2#physics-u33-20-q2: Warming is roughly proportional to: | Cumulative CO_{2} emissions | Annual CO_{2} emissions | World population | Solar output | Carbon budget.
 
 ## Remote sensing of the atmosphere
 S: Satellites and ground instruments measure the atmosphere remotely by analysing radiation it emits, absorbs or scatters. Remote sensing provides global data on temperature, gases, clouds, aerosols and winds for forecasting and climate monitoring.
@@ -803,8 +803,8 @@ SRC: OpenStax, College Physics 2e, section 24.3 "The Electromagnetic Spectrum" |
 SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: How does GPS radio occultation measure temperature? | From the bending of GPS signals passing through the atmosphere, which depends on density.
 Q: What does TROPOMI measure? | Trace gases like methane, NO_{2} and ozone at high resolution.
-M1#physics-u33-21-q1: Microwave sounders are useful because: | They see through most clouds | They see colours | They measure gravity | They're cheap | Cloud-penetrating.
-M2#physics-u33-21-q2: Data assimilation combines: | Observations with model forecasts | Two satellites | Ocean and land only | Rain gauges only | Initial conditions.
+M1#physics-u33-21-q1: Microwave sounders are useful because: | They see through most clouds | They see the colours of clouds | They measure local gravity | They're very cheap to build | Cloud-penetrating.
+M2#physics-u33-21-q2: Data assimilation combines: | Observations with model forecasts | Data from two satellites only | Ocean and land data only | Rain gauge data only | Initial conditions.
 
 ## Atmospheric electricity and lightning
 S: The atmosphere carries a global electric circuit: thunderstorms charge the ionosphere, and current leaks back through fair-weather air. Lightning discharges billions of joules in a fraction of a second, producing thunder, radio waves and even gamma rays.
@@ -844,5 +844,5 @@ SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2
 Q: How do thunderclouds become charged? | Collisions between graupel and ice crystals transfer charge.
 Q: What maintains the global electric circuit? | Thunderstorms worldwide charging the ionosphere.
 M1#physics-u33-22-q1: A lightning return stroke reaches about: | 30 000 K | 3000 K | 300 K | 3 million K | Hotter than the Sun's surface.
-M2#physics-u33-22-q2: Terrestrial gamma-ray flashes are produced by: | Runaway electrons accelerated in thunderstorm fields | Radioactive rocks | The Sun | Cosmic rays only | Relativistic electrons.
+M2#physics-u33-22-q2: Terrestrial gamma-ray flashes are produced by: | Runaway electrons accelerated in thunderstorm fields | Radioactive rocks exposed beneath the storm | X-rays from the Sun scattered by the clouds | Cosmic rays alone, with no help from the storm | Relativistic electrons.
 `;

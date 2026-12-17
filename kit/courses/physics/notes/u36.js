@@ -123,7 +123,7 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 Q: How is white light made in most LEDs? | A blue InGaN chip excites a yellow phosphor; blue plus yellow looks white.
 Q: What is a VCSEL? | A vertical-cavity surface-emitting laser that emits perpendicular to the wafer.
 M1#physics-u36-03-q1: Below threshold a laser diode behaves like: | An LED | A photodiode | A resistor | A capacitor | Spontaneous emission dominates.
-M2#physics-u36-03-q2: Light extraction is hard from LEDs because: | High refractive index causes total internal reflection | They are too cold | Photons are absorbed in metal only | The gap is indirect | Only a small escape cone exists.
+M2#physics-u36-03-q2: Light extraction is hard from LEDs because: | High refractive index causes total internal reflection | They are too cold to emit light out of the surface | Photons are absorbed in the metal contacts only | The band gap of LED materials is always indirect | Only a small escape cone exists.
 
 ## Photodetectors
 S: Photodetectors convert light into an electrical signal. Photodiodes, avalanche photodiodes, photomultipliers and image sensors each balance sensitivity, speed, noise and wavelength range to suit uses from fibre receivers to phone cameras and astronomy.
@@ -290,7 +290,7 @@ SRC: OpenStax, University Physics Volume 3, section 1.4 "Total Internal Reflecti
 SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is the single-mode condition for a step-index fibre? | V < 2.405.
 Q: What is the evanescent field? | The part of a guided mode that decays exponentially into the cladding.
-M1#physics-u36-07-q1: Numerical aperture increases if: | Core–cladding index difference grows | Core radius shrinks | Wavelength grows | Cladding index rises | NA depends on n_{1}^{2} − n_{2}^{2}.
+M1#physics-u36-07-q1: Numerical aperture increases if: | Core–cladding index difference grows | Core radius shrinks to a few microns | Wavelength of the light grows | Cladding index rises towards the core's | NA depends on n_{1}^{2} − n_{2}^{2}.
 M2#physics-u36-07-q2: Modal dispersion affects: | Multimode fibres | Single-mode fibres | Neither | Only vacuum | Different modes travel at different speeds.
 
 ## Fibre-optic communications
@@ -373,7 +373,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Which nonlinear order occurs in all materials? | Third order, χ^{(3)}.
 Q: What is a fibre soliton? | A pulse whose self-phase modulation balances dispersion, so it travels without changing shape.
 M1#physics-u36-09-q1: Second-harmonic generation requires: | A non-centrosymmetric crystal | A centrosymmetric glass fibre | A thin polished metal film | A vacuum with a strong field | χ^{(2)} must be nonzero.
-M2#physics-u36-09-q2: Self-focusing arises from: | Positive n_{2} with high central intensity | Absorption | Rayleigh scattering | Diffraction alone | The beam makes its own lens.
+M2#physics-u36-09-q2: Self-focusing arises from: | Positive n_{2} with high central intensity | Absorption in the centre of the beam | Rayleigh scattering from impurities | Diffraction alone, in a linear medium | The beam makes its own lens.
 
 ## Frequency conversion
 S: Frequency conversion uses nonlinear crystals to make new colours of laser light: doubling, tripling, summing and splitting photons. It turns infrared lasers into green pointers and UV sources and creates widely tunable sources and entangled photons.
@@ -416,8 +416,8 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is quasi-phase matching? | Periodically reversing the crystal's nonlinear coefficient to reset the phase every coherence length.
 Q: How is a green laser pointer made? | An infrared diode pumps Nd:YVO_{4} at 1064 nm, and a KTP crystal doubles it to 532 nm.
-M1#physics-u36-10-q1: Doubling the input power to an SHG crystal (low efficiency) gives: | 4× the output | 2× | 8× | No change | P_{2ω} ∝ P_{ω}^{2}.
-M2#physics-u36-10-q2: SPDC is used to generate: | Entangled photon pairs | X-rays | Electron beams | Microwaves | One pump photon splits into two.
+M1#physics-u36-10-q1: Doubling the input power to an SHG crystal (low efficiency) gives: | 4× the output | 2× the output | 8× the output | No change | P_{2ω} ∝ P_{ω}^{2}.
+M2#physics-u36-10-q2: SPDC is used to generate: | Entangled photon pairs | Soft X-ray pulses | Electron beams | Microwave signals | One pump photon splits into two.
 
 ## Ultrafast lasers
 S: Ultrafast lasers produce pulses lasting picoseconds to femtoseconds, the shortest controlled events humans can make. Mode-locking locks many cavity modes in phase so their interference produces a train of intense, brief pulses.
@@ -541,7 +541,7 @@ SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What is g^{(2)}(0) for a perfect single-photon source? | 0.
 Q: What is the Hong–Ou–Mandel effect? | Two indistinguishable photons meeting at a 50:50 beam splitter always exit together.
 M1#physics-u36-13-q1: Laser light has photon statistics that are: | Poissonian | Sub-Poissonian | Super-Poissonian with g^{(2)} = 2 | Fixed number | Coherent states.
-M2#physics-u36-13-q2: Squeezed light improves LIGO by: | Reducing quantum noise in one quadrature | Making lasers brighter | Removing mirrors | Adding thermal noise | It lowers shot noise.
+M2#physics-u36-13-q2: Squeezed light improves LIGO by: | Reducing quantum noise in one quadrature | Making the main lasers much brighter | Removing the test-mass mirrors entirely | Adding thermal noise to mask other noise | It lowers shot noise.
 
 ## Single-photon sources
 S: Single-photon sources emit exactly one photon on demand, ideally indistinguishable from every other. They are essential for quantum key distribution, photonic quantum computing and quantum networks, and building good ones is a major engineering challenge.
@@ -579,8 +579,8 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
 Q: What does heralding mean? | Detecting one photon of a pair to announce the presence of its partner.
 Q: What does the Purcell effect do? | A cavity enhances and directs an emitter's spontaneous emission.
-M1#physics-u36-14-q1: Indistinguishability is tested with: | Hong–Ou–Mandel interference | A power meter | An oscilloscope | A thermometer | Identical photons bunch.
-M2#physics-u36-14-q2: Quantum dot sources usually require: | Cryogenic temperatures | High vacuum only | Microwaves | X-ray pumping | Typically ~4 K.
+M1#physics-u36-14-q1: Indistinguishability is tested with: | Hong–Ou–Mandel interference | An optical power meter | A fast oscilloscope | A Michelson interferometer | Identical photons bunch.
+M2#physics-u36-14-q2: Quantum dot sources usually require: | Cryogenic temperatures | High vacuum only | Microwave driving | X-ray pumping | Typically ~4 K.
 
 ## Photonic crystals
 S: Photonic crystals are materials with periodic refractive index on the scale of the wavelength of light. Like electrons in a crystal lattice, photons in them have band structures and band gaps, which let engineers trap, slow and steer light in new ways.
@@ -660,7 +660,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What condition gives a localised plasmon resonance in a small sphere? | ε_{metal} = −2ε_{dielectric}.
 Q: How does SERS work? | Plasmonic hot spots greatly enhance the local field, boosting Raman signals.
 M1#physics-u36-16-q1: Surface plasmons can exist at the interface of: | A metal and a dielectric | Two glasses | Two vacuum regions | Two insulators of equal index | They need negative ε on one side.
-M2#physics-u36-16-q2: SPR biosensors detect: | Changes in refractive index at a surface | X-ray absorption | Magnetism | Electrical resistance | Binding shifts the resonance angle.
+M2#physics-u36-16-q2: SPR biosensors detect: | Changes in refractive index at a surface | X-ray absorption by bound molecules | Magnetism of the bound molecules | Electrical resistance of the surface | Binding shifts the resonance angle.
 
 ## Optical sensors
 S: Optical sensors use light to measure temperature, strain, chemistry, rotation, pressure and more. They are immune to electromagnetic interference, often passive and can be multiplexed along a single fibre over kilometres.
@@ -700,7 +700,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What effect does a fibre-optic gyroscope use? | The Sagnac effect: rotation changes the phase between counter-propagating beams.
 Q: Name an advantage of fibre sensors. | Immune to electromagnetic interference, intrinsically safe and multiplexable.
 M1#physics-u36-17-q1: Distributed acoustic sensing along a telecom fibre uses: | Rayleigh backscatter | LED emission | Photoelectric effect | Pair production | Phase changes in backscattered light.
-M2#physics-u36-17-q2: Pulse oximetry is an example of: | Absorption spectroscopy | Interferometry | Brillouin sensing | Plasmonics | Red and infrared absorption ratios.
+M2#physics-u36-17-q2: Pulse oximetry is an example of: | Absorption spectroscopy | Optical interferometry | Brillouin sensing | Plasmonic resonance | Red and infrared absorption ratios.
 
 ## Lidar
 S: Lidar measures distance by timing laser pulses or measuring frequency shifts of returning light, building precise 3D maps. It guides self-driving cars, surveys forests and terrain, measures wind and aerosols, and maps the Moon.
@@ -739,7 +739,7 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 Q: Why use 1550 nm lidar? | Eye safety allows higher power, giving longer range, though detectors cost more.
 Q: What extra information does FMCW lidar give? | Velocity of each point, from the Doppler shift.
 M1#physics-u36-18-q1: Range resolution of 15 cm requires timing to about: | 1 ns | 1 ms | 1 μs | 1 s | Δt = 2ΔR/c.
-M2#physics-u36-18-q2: Airborne lidar can map ground under forests because: | Some pulses pass through gaps to the ground | Light passes through leaves fully | It uses X-rays | It measures heat | Multiple returns per pulse.
+M2#physics-u36-18-q2: Airborne lidar can map ground under forests because: | Some pulses pass through gaps to the ground | Laser light passes through leaves completely | It uses X-rays, which penetrate the canopy | It measures heat emitted from the ground | Multiple returns per pulse.
 
 ## Optical communications
 S: Optical communications covers the whole system that moves information with light: transmitters, channels, receivers and the coding that squeezes in more bits. It includes fibre networks, data-centre interconnects, free-space laser links and satellite communications.
@@ -824,8 +824,8 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: How far does a mirror move per fringe in a Michelson interferometer? | λ/2.
 Q: How is the metre defined? | By fixing the speed of light at 299 792 458 m s^{-1}; the metre is the distance light travels in 1/299 792 458 s.
-M1#physics-u36-20-q1: Ellipsometry measures: | Thin-film thickness and optical constants | Temperature only | Radio signals | Magnetic fields | From polarisation changes on reflection.
-M2#physics-u36-20-q2: Optical clocks can detect height changes because of: | Gravitational time dilation | Thermal expansion | Air pressure | Magnetism | Clocks tick faster higher up.
+M1#physics-u36-20-q1: Ellipsometry measures: | Thin-film thickness and optical constants | Temperature only, from emitted infrared light | Radio signals reflected from the surface | Magnetic fields near the surface of a film | From polarisation changes on reflection.
+M2#physics-u36-20-q2: Optical clocks can detect height changes because of: | Gravitational time dilation | Thermal expansion of the clock | Changes in air pressure | Earth's magnetic field | Clocks tick faster higher up.
 
 ## Silicon photonics
 S: Silicon photonics builds optical circuits in silicon using the same foundries that make computer chips. It powers high-speed data-centre transceivers and is moving into lidar, sensing, AI accelerators and quantum computing.
@@ -863,6 +863,6 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: Why are germanium detectors used in silicon photonics? | Ge absorbs telecom wavelengths and can be grown on silicon.
 Q: What is SOI? | Silicon-on-insulator: a thin silicon layer on buried oxide, forming high-contrast waveguides.
-M1#physics-u36-21-q1: Silicon modulators usually rely on: | Carrier depletion (plasma dispersion) | The Pockels effect | Electron-beam lithography | Stimulated emission | Silicon lacks χ^{(2)}.
-M2#physics-u36-21-q2: Silicon's main photonic weakness is: | No efficient light emission | High cost | Opacity at 1550 nm | Low index | Its gap is indirect.
+M1#physics-u36-21-q1: Silicon modulators usually rely on: | Carrier depletion (plasma dispersion) | The linear Pockels effect in silicon | Electron-beam lithography of gratings | Stimulated emission from erbium ions | Silicon lacks χ^{(2)}.
+M2#physics-u36-21-q2: Silicon's main photonic weakness is: | No efficient light emission | Very high material cost | Opacity at 1550 nm | Low refractive index | Its gap is indirect.
 `;

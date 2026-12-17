@@ -39,7 +39,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the damping ratio? | The ratio of actual damping to critical damping, ζ = c/(2√(km)).
 Q: What does vibration at 1× running speed usually indicate? | Imbalance of a rotor.
 M1#physics-u47-01-q1: At resonance with ζ = 0.05, amplification is about: | 10 | 1 | 100 | 0.05 | 1/(2ζ).
-M2#physics-u47-01-q2: Critically damped systems: | Return fastest without oscillating | Oscillate forever | Never return | Resonate strongly | ζ = 1.
+M2#physics-u47-01-q2: Critically damped systems: | Return fastest without oscillating | Oscillate forever at constant amplitude | Never return to equilibrium at all | Resonate strongly at their natural frequency | ζ = 1.
 
 ## Structural dynamics
 S: Structural dynamics analyses how buildings, bridges, aircraft and towers respond to time-varying loads such as wind, traffic, earthquakes and machinery. It predicts natural frequencies, mode shapes and dynamic stresses to keep structures safe and comfortable.
@@ -81,7 +81,7 @@ SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What caused the Tacoma Narrows Bridge collapse? | Aeroelastic flutter, a self-excited torsional oscillation driven by wind.
 Q: What is a tuned mass damper? | An auxiliary mass–spring–damper tuned to a structure's mode to absorb vibration energy.
 M1#physics-u47-02-q1: Vortex shedding frequency increases with: | Wind speed | Diameter | Damping | Height only | f = St·v/D.
-M2#physics-u47-02-q2: Beam natural frequency scales with length as: | 1/L^{2} | L | 1/L | L^{2} | Euler–Bernoulli beam.
+M2#physics-u47-02-q2: Beam natural frequency scales with length as: | 1/L^{2} | L^{2} | 1/L | 1/L^{3} | Euler–Bernoulli beam.
 
 ## Resonance and damping
 S: Resonance occurs when a system is driven at its natural frequency, building large amplitudes from small inputs. Damping removes energy, limiting resonance. Both are exploited in instruments, filters and clocks, and both must be managed in machines and structures.
@@ -123,7 +123,7 @@ SRC: OpenStax, College Physics 2e, section 16.7 "Damped Harmonic Motion" | secon
 SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the quality factor Q? | A measure of resonance sharpness: centre frequency divided by bandwidth.
 Q: Name a material damping technique for panels. | Constrained-layer damping with a viscoelastic layer.
-M1#physics-u47-03-q1: High-Q systems have: | Narrow resonance peaks and slow decay | Broad peaks | Fast decay | No resonance | Little energy loss per cycle.
+M1#physics-u47-03-q1: High-Q systems have: | Narrow resonance peaks and slow decay | Broad resonance peaks and fast decay | Narrow peaks but very fast decay | No resonance at any frequency | Little energy loss per cycle.
 M2#physics-u47-03-q2: Coulomb damping force is: | Constant in magnitude | Proportional to velocity | Proportional to displacement | Zero | Dry friction.
 
 ## Modal analysis
@@ -165,7 +165,7 @@ SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addi
 Q: What is a frequency response function? | The ratio of response to input force as a function of frequency.
 Q: What is operational modal analysis? | Identifying modes from ambient vibration without measuring the input.
 M1#physics-u47-04-q1: MAC = 1 means: | Identical mode shapes | Orthogonal modes | No data | Different frequencies | Perfect correlation.
-M2#physics-u47-04-q2: Impact hammers excite: | A broad frequency range | One frequency | Only static loads | Light | Short pulse, broad spectrum.
+M2#physics-u47-04-q2: Impact hammers excite: | A broad frequency range | A single frequency only | Only static loads | Light, not vibration | Short pulse, broad spectrum.
 
 ## Noise control
 S: Noise control reduces unwanted sound at its source, along its path or at the receiver. It protects hearing, improves comfort and meets regulations in workplaces, cities, vehicles and buildings, using absorption, insulation, enclosures and active cancellation.
@@ -250,7 +250,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 Q: What does the Sabine equation predict? | Reverberation time from room volume and total absorption.
 Q: What is the mass law? | Transmission loss rises ~6 dB per doubling of surface mass or frequency.
 M1#physics-u47-06-q1: Porous absorbers work best at: | Mid to high frequencies | Very low frequencies | DC | Infrasound only | Thickness vs wavelength.
-M2#physics-u47-06-q2: A small gap in a wall: | Greatly reduces sound insulation | Has no effect | Improves insulation | Adds mass | Sound leaks through openings.
+M2#physics-u47-06-q2: A small gap in a wall: | Greatly reduces sound insulation | Has no effect on sound insulation | Improves the sound insulation | Adds mass to the wall | Sound leaks through openings.
 
 ## Sound propagation in structures
 S: Sound also travels through solids as structure-borne vibration, carried by longitudinal, shear and bending waves. Footsteps, machinery and plumbing transmit noise through floors and frames, radiating sound far from the source.
@@ -291,7 +291,7 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 Q: Why are bending waves important for noise? | They produce out-of-plane surface motion that radiates sound.
 Q: What is statistical energy analysis? | A high-frequency method modelling average vibrational energy flow between coupled subsystems.
 M1#physics-u47-07-q1: Bending waves are: | Dispersive | Non-dispersive | Only in fluids | Faster than light | Speed depends on frequency.
-M2#physics-u47-07-q2: Floating floors reduce: | Impact and structure-borne sound | Light | Heat loss only | Air pressure | Resilient layer isolates.
+M2#physics-u47-07-q2: Floating floors reduce: | Impact and structure-borne sound | Light passing between floors | Heat loss through the floor only | Air pressure changes in the room | Resilient layer isolates.
 
 ## Aeroacoustics
 S: Aeroacoustics studies sound generated by moving air: jet noise, fan and propeller noise, turbulence around wings and wind noise on cars. Lighthill's theory shows that turbulent flow acts like a distribution of acoustic quadrupoles, whose power rises steeply with speed.
@@ -332,7 +332,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 Q: What is Lighthill's eighth-power law? | Jet noise power scales with the eighth power of jet velocity.
 Q: Why are high-bypass turbofans quieter? | They move more air at lower exhaust velocity, greatly reducing jet noise.
 M1#physics-u47-08-q1: Fan blade-passing tones occur at: | NB/60 Hz | N/60 Hz | B Hz | 1 kHz always | Blades passing per second.
-M2#physics-u47-08-q2: Owl-inspired serrated edges reduce: | Trailing-edge noise | Engine power | Lift | Weight | Smoother flow mixing.
+M2#physics-u47-08-q2: Owl-inspired serrated edges reduce: | Trailing-edge noise | Engine power output | Lift generated | Blade weight | Smoother flow mixing.
 
 ## Underwater acoustics
 S: Sound travels far in water where light and radio cannot, making acoustics the main way to sense and communicate underwater. Sonar, ocean science, marine animals and submarines all depend on how sound propagates in the sea.
@@ -373,7 +373,7 @@ SRC: Kinsler L.E., Frey A.R., Coppens A.B. and Sanders J.V., Fundamentals of Aco
 Q: What is the SOFAR channel? | A depth layer of minimum sound speed that traps and guides sound over long distances.
 Q: Why use low frequencies for long-range sonar? | Absorption increases strongly with frequency.
 M1#physics-u47-09-q1: Sound speed in seawater is about: | 1500 m s^{-1} | 343 m s^{-1} | 5000 m s^{-1} | 3 × 10^{8} m s^{-1} | ~4.4× faster than air.
-M2#physics-u47-09-q2: Passive sonar: | Listens without transmitting | Sends pings | Uses light | Uses radar | Covert detection.
+M2#physics-u47-09-q2: Passive sonar: | Listens without transmitting | Sends out regular pings | Uses light to detect targets | Uses radar beneath the water | Covert detection.
 
 ## Vibration isolation
 S: Vibration isolation prevents vibrations passing between a source and its surroundings, protecting sensitive instruments or keeping machinery vibrations out of buildings. Springs and dampers that make the mounted system's natural frequency well below the disturbing frequency are the basic tool.
@@ -414,8 +414,8 @@ SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonan
 SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: Above what frequency ratio does isolation begin? | r = √2.
 Q: How does static deflection relate to natural frequency? | f_{n} ≈ 15.76/√δ_{st} Hz, with δ in mm.
-M1#physics-u47-10-q1: Softer mounts give: | Lower natural frequency and better isolation | Higher frequency | No change | Worse isolation always | f_{n} ∝ √k.
-M2#physics-u47-10-q2: Active isolation is used in: | Lithography tools and LIGO | Car tyres only | Kitchen tables | Speakers | Sensors plus actuators.
+M1#physics-u47-10-q1: Softer mounts give: | Lower natural frequency and better isolation | Higher natural frequency and better isolation | No change in frequency or isolation | Worse isolation at all frequencies | f_{n} ∝ √k.
+M2#physics-u47-10-q2: Active isolation is used in: | Lithography tools and LIGO | Car tyres only | Kitchen tables | Loudspeaker cabinets | Sensors plus actuators.
 
 ## Seismic engineering physics
 S: Seismic engineering applies wave physics and structural dynamics to design buildings and infrastructure that survive earthquakes. It combines knowledge of ground motion, soil behaviour and structural response to protect lives.
@@ -456,7 +456,7 @@ SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and 
 Q: What does base isolation do? | Lengthens a building's natural period to reduce earthquake accelerations transmitted to it.
 Q: Why do S-waves cause more damage than P-waves? | They have larger amplitudes and shear motion that structures resist poorly.
 M1#physics-u47-11-q1: Each unit of moment magnitude corresponds to about how much more energy? | 32× | 10× | 2× | 1000× | 10^{1.5}.
-M2#physics-u47-11-q2: Liquefaction occurs in: | Saturated loose sands | Solid granite | Dry clay | Concrete | Pore pressure builds up.
+M2#physics-u47-11-q2: Liquefaction occurs in: | Saturated loose sands | Solid granite | Dry, stiff clay | Reinforced concrete | Pore pressure builds up.
 
 ## Shock waves
 S: Shock waves are abrupt, nearly discontinuous jumps in pressure, density and temperature that travel faster than sound. They arise from supersonic aircraft, explosions, lightning and supernovae, and they are used in medicine and materials science.
@@ -581,8 +581,8 @@ SRC: OpenStax, University Physics Volume 1, section 6.2 "Friction" | secondary |
 SRC: OpenStax, College Physics 2e, section 5.1 "Friction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/5-1-friction
 Q: What does the Stribeck curve show? | How friction varies across boundary, mixed and hydrodynamic lubrication regimes.
 Q: What is stick–slip? | Alternating sticking and sliding causing jerky motion and noise.
-M1#physics-u47-14-q1: Archard's law says wear volume is proportional to: | Load × sliding distance / hardness | Hardness | Speed only | Temperature | V = kNs/H.
-M2#physics-u47-14-q2: Hydrodynamic lubrication means: | A fluid film fully separates the surfaces | Dry contact | Solid lubricant only | Molecular layers only | Lowest wear.
+M1#physics-u47-14-q1: Archard's law says wear volume is proportional to: | Load × sliding distance / hardness | Hardness × sliding distance / load | Sliding speed only, not load | Temperature × load / hardness | V = kNs/H.
+M2#physics-u47-14-q2: Hydrodynamic lubrication means: | A fluid film fully separates the surfaces | Dry contact between the two surfaces | Solid lubricant only, such as graphite | Molecular layers only, in boundary contact | Lowest wear.
 
 ## Fluid-structure interaction
 S: Fluid–structure interaction describes how flowing fluids and flexible structures affect each other: wind making bridges sway, blood flow deforming arteries, flags flapping and pipes vibrating. Coupled effects can cause dangerous instabilities like flutter.
@@ -623,8 +623,8 @@ SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonan
 SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is added mass? | The extra effective inertia from fluid that must accelerate with a body.
 Q: What causes water hammer? | Sudden changes in flow velocity create pressure waves in pipes.
-M1#physics-u47-15-q1: Helical strakes on chimneys reduce: | Vortex-induced vibration | Weight | Heat loss | Corrosion | Disrupt coherent shedding.
-M2#physics-u47-15-q2: Flutter is a: | Self-excited aeroelastic instability | Forced resonance only | Material fatigue | Thermal effect | Coupled bending and torsion.
+M1#physics-u47-15-q1: Helical strakes on chimneys reduce: | Vortex-induced vibration | The chimney's weight | Heat loss from the flue | Corrosion of the steel | Disrupt coherent shedding.
+M2#physics-u47-15-q2: Flutter is a: | Self-excited aeroelastic instability | Forced resonance from gusts only | Form of material fatigue cracking | Thermal effect in the wing skin | Coupled bending and torsion.
 
 ## Engineering measurement systems
 S: Engineering measurement systems monitor strain, displacement, force, pressure, temperature, flow and vibration in tests and operating equipment. Choosing transducers, conditioning signals and estimating uncertainty ensure the data can be trusted for design and safety decisions.
@@ -668,7 +668,7 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 Q: What is digital image correlation? | A camera-based method tracking surface patterns to give full-field displacement and strain.
 Q: What is a loading effect? | Distortion of the measured quantity caused by the sensor itself.
 M1#physics-u47-16-q1: LVDTs measure: | Displacement | Temperature | Pressure | Light | Linear variable differential transformer.
-M2#physics-u47-16-q2: Coriolis flowmeters measure: | Mass flow directly | Temperature | Voltage | Density only | Tube twist from flow.
+M2#physics-u47-16-q2: Coriolis flowmeters measure: | Mass flow directly | Fluid temperature | Pipe voltage drop | Fluid density only | Tube twist from flow.
 
 ## Failure analysis
 S: Failure analysis investigates why components and structures break, using physics, materials science and detective work. Identifying root causes, such as fatigue, overload, corrosion or design flaws, prevents repeat failures and improves safety.
@@ -713,7 +713,7 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 Q: What are beach marks? | Macroscopic bands on fatigue fracture surfaces marking crack-front positions.
 Q: What caused the Comet airliner failures? | Fatigue cracking at stress concentrations near window corners.
 M1#physics-u47-17-q1: Chevron marks on brittle fractures point: | Back towards the origin | Away from the origin | Randomly | Downward only | Indicate crack start.
-M2#physics-u47-17-q2: The Paris law describes: | Fatigue crack growth rate | Creep | Yield stress | Thermal expansion | da/dN = C(ΔK)^{m}.
+M2#physics-u47-17-q2: The Paris law describes: | Fatigue crack growth rate | Creep rate at high temperature | Yield stress of a metal | Thermal expansion of a solid | da/dN = C(ΔK)^{m}.
 
 ## Reliability and physical modelling
 S: Reliability engineering predicts and improves how long systems work before failing. Combining physical models of degradation with statistics lets engineers set maintenance intervals, warranties and safety margins for everything from chips to aircraft.
@@ -756,6 +756,6 @@ SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What does a Weibull shape parameter β > 1 indicate? | Wear-out failures with increasing failure rate.
 Q: What is Miner's rule? | Cumulative fatigue damage: failure when Σ(n_{i}/N_{i}) reaches 1.
-M1#physics-u47-18-q1: Series systems are: | Less reliable than any component | More reliable | Equally reliable | Unaffected | R = ΠR_{i}.
-M2#physics-u47-18-q2: The bathtub curve's middle section shows: | Constant random failure rate | Infant mortality | Wear-out | Zero failures | Useful life.
+M1#physics-u47-18-q1: Series systems are: | Less reliable than any component | More reliable than any component | Equally reliable as each component | Unaffected by component reliability | R = ΠR_{i}.
+M2#physics-u47-18-q2: The bathtub curve's middle section shows: | Constant random failure rate | Early infant-mortality failures | Rising wear-out failures | Zero failures in service | Useful life.
 `;

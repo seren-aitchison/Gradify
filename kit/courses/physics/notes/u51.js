@@ -36,8 +36,8 @@ SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2
 SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What is the Feynman technique? | Explaining a concept simply to reveal gaps in your own understanding, then studying to fill them.
 Q: Why do astronauts float on the ISS? | They are in continuous free fall with the station, not because gravity is absent.
-M1#physics-u51-01-q1: A good explanation usually starts with: | The big idea and the audience's prior knowledge | Advanced equations | Jargon | Historical footnotes | Context first.
-M2#physics-u51-01-q2: The rubber-sheet analogy for gravity is flawed because: | It uses gravity to explain gravity | It is too accurate | It is mathematical | It shows time dilation | Circular explanation.
+M1#physics-u51-01-q1: A good explanation usually starts with: | The big idea and the audience's prior knowledge | Advanced equations, derived in full detail | Technical jargon to show expertise | Historical footnotes and dates | Context first.
+M2#physics-u51-01-q2: The rubber-sheet analogy for gravity is flawed because: | It uses gravity to explain gravity | It is far too accurate for beginners | It is too mathematical to follow | It shows time dilation too clearly | Circular explanation.
 
 ## Scientific diagrams and representations
 S: Diagrams turn physical situations into visual models: free-body diagrams, field lines, ray diagrams, circuit diagrams, energy-level diagrams and graphs. Good diagrams clarify reasoning, reveal errors and communicate results quickly.
@@ -81,7 +81,7 @@ SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2
 Q: What goes on a free-body diagram? | Only the forces acting on the chosen object, each from a real interaction.
 Q: Why should circuit diagrams use standard symbols? | So anyone can read them unambiguously, independent of physical layout.
 M1#physics-u51-02-q1: Field-line density represents: | Field strength | Charge | Time | Energy only | Closer lines, stronger field.
-M2#physics-u51-02-q2: In a circular-motion free-body diagram, centripetal force: | Is the net inward force, not an extra arrow | Should be drawn separately | Points outward | Doesn't exist | Provided by real forces.
+M2#physics-u51-02-q2: In a circular-motion free-body diagram, centripetal force: | Is the net inward force, not an extra arrow | Should be drawn as a separate extra arrow | Points outward, away from the centre | Doesn't exist in an inertial frame | Provided by real forces.
 
 ## Deriving equations from first principles
 S: Deriving equations from first principles means starting with fundamental laws and logically building to a result. It reveals the assumptions behind formulas, helps you remember and adapt them, and builds confidence in using physics in new situations.
@@ -165,7 +165,7 @@ SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 20
 Q: What is the first step in modelling? | Understanding the situation and identifying what's being asked.
 Q: How can dimensionless numbers guide modelling? | They compare competing effects, showing which can be neglected.
 M1#physics-u51-04-q1: Terminal velocity occurs when: | Drag equals weight | Acceleration is maximum | Speed is zero | Drag is zero | Net force zero.
-M2#physics-u51-04-q2: A good model is: | As simple as possible but captures essential physics | As complicated as possible | Always exact | Never validated | Occam's razor with care.
+M2#physics-u51-04-q2: A good model is: | As simple as possible but captures essential physics | As complicated as possible, with every effect included | Always exact, with no approximations at any stage | Never validated, since models can't be tested | Occam's razor with care.
 
 ## Estimation and order-of-magnitude reasoning
 S: Order-of-magnitude estimation gives quick, approximate answers using rough numbers and simple physics. Famous as "Fermi problems", it builds intuition, checks calculations and helps decide whether an idea is feasible before doing detailed work.
@@ -246,8 +246,8 @@ SRC: OpenStax, University Physics Volume 1, section 1.7 "Solving Problems in Phy
 SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: Why solve symbolically before substituting numbers? | It reduces arithmetic errors, shows structure and allows checking units and limits.
 Q: When is energy conservation not valid in a collision? | In inelastic collisions where kinetic energy is lost to heat, sound or deformation.
-M1#physics-u51-06-q1: Pólya's first step is: | Understand the problem | Plug numbers in | Check units | Guess the answer | Then plan, execute, check.
-M2#physics-u51-06-q2: Momentum is conserved in collisions because: | External forces are negligible during the brief impact | Energy is conserved | Friction is large | Objects stick | Isolated system.
+M1#physics-u51-06-q1: Pólya's first step is: | Understand the problem | Plug the numbers in | Check the units | Guess the answer | Then plan, execute, check.
+M2#physics-u51-06-q2: Momentum is conserved in collisions because: | External forces are negligible during the brief impact | Kinetic energy is always conserved in a collision | Friction is large during the impact | The objects always stick together | Isolated system.
 
 ## Interpreting graphs and experimental data
 S: Graphs reveal relationships hidden in tables of numbers. Interpreting them means reading gradients and areas, recognising linear and non-linear trends, linearising data and judging uncertainties, core skills for experimental physics.
@@ -329,8 +329,8 @@ SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2
 SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What is Predict–Observe–Explain? | A teaching strategy where learners predict an outcome, observe the demonstration, then explain any differences.
 Q: Why time many oscillations rather than one? | It reduces the relative uncertainty from reaction time.
-M1#physics-u51-08-q1: Control variables are: | Kept constant to ensure a fair test | Changed deliberately | Measured as results | Ignored | Fair test.
-M2#physics-u51-08-q2: A magnet falls slowly through a copper tube because of: | Eddy currents opposing its motion | Air resistance | Magnetism of copper | Friction | Lenz's law.
+M1#physics-u51-08-q1: Control variables are: | Kept constant to ensure a fair test | Changed deliberately between runs | Measured as the results of the test | Ignored when analysing the data | Fair test.
+M2#physics-u51-08-q2: A magnet falls slowly through a copper tube because of: | Eddy currents opposing its motion | Air resistance inside the tube | Magnetism of the copper itself | Friction against the tube walls | Lenz's law.
 
 ## Laboratory report writing
 S: A laboratory report communicates what you did, what you found and what it means, clearly enough that someone else could reproduce and judge your work. Good reports follow a standard structure and present data and uncertainties honestly.
@@ -372,7 +372,7 @@ SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Sci
 SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What should an abstract contain? | The aim, method in brief, main result with uncertainty and conclusion.
 Q: How many significant figures should a result have? | Consistent with its uncertainty, usually quoting uncertainty to one or two significant figures.
-M1#physics-u51-09-q1: The method section should allow: | Someone to reproduce the experiment | Readers to skip results | Only diagrams | Conclusions | Replicability.
+M1#physics-u51-09-q1: The method section should allow: | Someone to reproduce the experiment | Readers to skip straight to results | Only diagrams of the apparatus | The conclusions to be stated | Replicability.
 M2#physics-u51-09-q2: A result within one uncertainty of the expected value is: | Consistent | Proven correct | Wrong | Systematic error | Agreement.
 
 ## Scientific presentations
@@ -414,7 +414,7 @@ SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the
 Q: What is the "take-home message"? | The single main point the audience should remember.
 Q: How should you handle a question you can't answer? | Admit it honestly and suggest how it could be investigated.
 M1#physics-u51-10-q1: A rule of thumb for slides is about: | One per minute | Ten per minute | One per talk | Fifty per minute | Pace.
-M2#physics-u51-10-q2: Good figures in talks have: | Large labels and clear highlights | Tiny text | No axes | Many colours randomly | Readability.
+M2#physics-u51-10-q2: Good figures in talks have: | Large labels and clear highlights | Tiny text to fit more detail in | No axes, to keep slides clean | Many colours chosen at random | Readability.
 
 ## Peer review and research critique
 S: Peer review is how scientists evaluate each other's work before publication, checking methods, analysis and conclusions. Learning to critique research constructively helps you judge claims and improve your own work.
@@ -457,7 +457,7 @@ SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Sci
 Q: What is a preprint? | A paper shared publicly (e.g. on arXiv) before formal peer review.
 Q: What should a good review be? | Specific, constructive, polite and focused on evidence and reasoning.
 M1#physics-u51-11-q1: The Schön scandal involved: | Fabricated data | Honest errors | Peer review success | A Nobel Prize | Retracted papers.
-M2#physics-u51-11-q2: Major revision means: | Substantial changes are needed before acceptance | Immediate acceptance | Rejection | No changes | Revise and resubmit.
+M2#physics-u51-11-q2: Major revision means: | Substantial changes are needed before acceptance | The paper is accepted immediately as it stands | The paper is rejected with no option to resubmit | No changes are needed beyond minor typos | Revise and resubmit.
 
 ## Communicating uncertainty
 S: Every measurement and prediction has uncertainty, and communicating it well is essential for honest science and good decisions. Too little shows false confidence; too much jargon confuses. Clear expression of uncertainty builds trust.
@@ -498,7 +498,7 @@ SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of u
 SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What does "very likely" mean in IPCC language? | 90–100% probability.
 Q: Why separate statistical and systematic uncertainties? | They have different origins and behave differently with more data.
-M1#physics-u51-12-q1: Overprecision means: | Quoting more digits than the uncertainty justifies | Too much uncertainty | Rounding properly | Using SI units | False confidence.
+M1#physics-u51-12-q1: Overprecision means: | Quoting more digits than the uncertainty justifies | Having too much uncertainty in a measurement | Rounding to the correct number of figures | Using SI units instead of customary ones | False confidence.
 M2#physics-u51-12-q2: Natural frequencies are: | Expressions like "1 in 10" | Resonant frequencies | Percentages only | Error bars | Easier to understand.
 
 ## Public engagement with physics
@@ -539,7 +539,7 @@ SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2
 SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is citizen science? | Public participation in real research, such as classifying galaxies or collecting data.
 Q: What is the deficit model? | The view that public scepticism is due to lack of knowledge, fixed by providing information.
-M1#physics-u51-13-q1: Galaxy Zoo is an example of: | Citizen science | A telescope | A museum | A TV show | Volunteers classify galaxies.
+M1#physics-u51-13-q1: Galaxy Zoo is an example of: | Citizen science | A space telescope | A science museum | A television show | Volunteers classify galaxies.
 M2#physics-u51-13-q2: Effective engagement emphasises: | Two-way dialogue | One-way lectures only | Technical jargon | Avoiding questions | Listening as well as telling.
 
 ## Science communication and misinformation
@@ -623,7 +623,7 @@ SRC: Hake R.R., "Interactive-engagement versus traditional methods", American Jo
 Q: What is peer instruction? | A method where students answer concept questions, discuss with peers, then answer again.
 Q: What does the Force Concept Inventory test? | Conceptual understanding of Newtonian mechanics and common misconceptions.
 M1#physics-u51-15-q1: Hake's normalised gain for traditional lecture courses is about: | 0.2 | 0.8 | 1.0 | 0 | Interactive ~0.5.
-M2#physics-u51-15-q2: Retrieval practice means: | Recalling information from memory | Rereading notes | Highlighting | Listening only | Testing effect.
+M2#physics-u51-15-q2: Retrieval practice means: | Recalling information from memory | Rereading notes several times | Highlighting key passages | Listening to lectures only | Testing effect.
 
 ## Identifying misconceptions
 S: Learners bring intuitive ideas about the physical world, many of them reasonable but incorrect. Identifying these misconceptions and helping learners reconstruct their understanding is one of the most effective ways to teach physics.
@@ -710,5 +710,5 @@ SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | se
 Q: Why can "significant" cause confusion across fields? | It can mean statistically significant at different thresholds, or simply "important".
 Q: Name a field depending on physicist–clinician collaboration. | Medical physics, such as radiotherapy and imaging.
 M1#physics-u51-17-q1: Particle physics discovery standards are typically: | 5σ | p < 0.05 | 1σ | 10σ | Very stringent.
-M2#physics-u51-17-q2: A shared glossary helps: | Avoid misunderstandings over terms | Increase jargon | Replace experiments | Prove theories | Common language.
+M2#physics-u51-17-q2: A shared glossary helps: | Avoid misunderstandings over terms | Increase the use of jargon | Replace experiments entirely | Prove theories correct | Common language.
 `;

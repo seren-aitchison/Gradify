@@ -32,7 +32,7 @@ SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, 
 Q: What are the four main aims of physics? | To describe, explain, predict and unify natural phenomena using as few principles as possible.
 Q: Roughly how many orders of magnitude in length does physics span? | About 60, from the Planck length (~10^{-35} m) to the observable universe (~10^{27} m).
 Q: Give an example of unification in physics. | Maxwell's equations unified electricity, magnetism and light; the electroweak theory unified electromagnetism with the weak force.
-M1#physics-u01-01-q1: Which statement best describes the aim of physics? | To explain the widest range of phenomena with the fewest principles | To list every natural phenomenon | To prove theories with certainty | To replace mathematics with experiment | Physics seeks economical, general, testable laws, not certainty or mere cataloguing.
+M1#physics-u01-01-q1: Which statement best describes the aim of physics? | To explain the widest range of phenomena with the fewest principles | To list and classify every natural phenomenon in careful detail | To prove its theories with certainty by repeated experiment | To replace mathematical reasoning with direct experiment | Physics seeks economical, general, testable laws, not certainty or mere cataloguing.
 M2#physics-u01-01-q2: Which regime needs both quantum mechanics and special relativity? | High-energy particle collisions | A pendulum clock | Planetary orbits in the Solar System | Heat flow through a wall | When particles move near c and quantum effects matter, you need quantum field theory.
 
 ## Physical quantities and observables
@@ -68,7 +68,7 @@ SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standa
 Q: What is an operational definition? | A definition of a quantity by the procedure used to measure it.
 Q: Is temperature extensive or intensive? | Intensive: joining two identical systems doesn't double the temperature.
 Q: In quantum mechanics, what does a measurement of an observable return? | One of the eigenvalues of its operator, with a probability set by the state.
-M1#physics-u01-02-q1: Which of these is an extensive quantity? | Internal energy | Temperature | Pressure | Density | Extensive quantities add when systems combine; energy does, the others don't.
+M1#physics-u01-02-q1: Which of these is an extensive quantity? | Internal energy | Temperature | Pressure | Mass density | Extensive quantities add when systems combine; energy does, the others don't.
 M2#physics-u01-02-q2: 3.2 m is converted to millimetres. What happens? | The number is multiplied by 1000; the quantity is unchanged | The quantity becomes 1000 times larger | The number is divided by 1000 | The unit stays the same but the number changes | Number and unit change inversely so the product (the quantity) is invariant.
 
 ## SI base and derived units
@@ -220,7 +220,7 @@ Q: How do you find the magnitude of a vector from its components? | |A| = √(A_
 Q: What is a pseudovector? | A quantity like angular momentum that rotates like a vector but does not change sign under reflection.
 M1#physics-u01-06-q1: Which is a vector? | Momentum | Kinetic energy | Temperature | Power | Momentum p = mv has the direction of v.
 M2#physics-u01-06-q2: Forces of 6 N and 8 N act at 90° to each other. What is the size of the resultant? | 10 N | 14 N | 2 N | 48 N | √(6^{2} + 8^{2}) = 10 N.
-M3#physics-u01-06-q3: Two forces of 5 N give a resultant of 5 N. What is the angle between them? | 120° | 60° | 90° | 45° | R^{2} = 25 + 25 + 50 cos θ = 25, so cos θ = −1/2 and θ = 120°.
+M3#physics-u01-06-q3: Two forces of 5 N give a resultant of 5 N. What is the angle between them? | 120° | 60° | 90° | 180° | R^{2} = 25 + 25 + 50 cos θ = 25, so cos θ = −1/2 and θ = 120°.
 
 ## Significant figures and scientific notation
 S: Significant figures carry the precision of a measurement; scientific notation (a × 10^{n}, 1 ≤ a < 10) makes size and precision explicit. A result should never claim more precision than its data.
@@ -295,7 +295,7 @@ Q: What is the order of magnitude of the Earth's radius in metres? | 10^{7} m (6
 Q: Why do Fermi estimates often work well? | Over- and under-estimates of separate factors tend to partly cancel.
 M1#physics-u01-08-q1: Roughly how many seconds are in a year? | 3 × 10^{7} | 3 × 10^{5} | 9 × 10^{9} | 5 × 10^{6} | 365 × 24 × 3600 ≈ 3.2 × 10^{7} s.
 M2#physics-u01-08-q2: Estimate the kinetic energy of a sprinter at top speed. | ~4 kJ | ~40 J | ~400 kJ | ~4 MJ | ½ × 70 kg × (10 m s^{-1})^{2} ≈ 3.5 kJ.
-M3#physics-u01-08-q3: About how many atoms are in a human body? | 10^{27} to 10^{28} | 10^{23} | 10^{33} | 10^{18} | ~70 kg mostly water (~0.018 kg mol^{-1}, 3 atoms per molecule): ~4000 mol × 3 × 6 × 10^{23} ≈ 7 × 10^{27}.
+M3#physics-u01-08-q3: About how many atoms are in a human body? | 10^{27} to 10^{28} | 10^{23} to 10^{24} | 10^{33} to 10^{34} | 10^{18} to 10^{19} | ~70 kg mostly water (~0.018 kg mol^{-1}, 3 atoms per molecule): ~4000 mol × 3 × 6 × 10^{23} ≈ 7 × 10^{27}.
 
 ## Physical constants
 S: Physical constants are quantities that appear in the laws of nature and have the same value everywhere. Some are now exact by definition; others are measured; the dimensionless ones are the deep mysteries.
@@ -330,7 +330,7 @@ Q: Which fundamental constant is known least precisely? | The gravitational cons
 Q: What is the fine-structure constant, approximately? | α ≈ 1/137, a dimensionless measure of the strength of electromagnetism.
 Q: How are c, ε_{0} and μ_{0} related? | c^{2} = 1/(μ_{0}ε_{0}).
 M1#physics-u01-09-q1: Which constant has an exact defined value in the SI? | Boltzmann constant | Gravitational constant | Electron mass | Fine-structure constant | k_{B} was fixed exactly in 2019 to define the kelvin.
-M2#physics-u01-09-q2: Why are dimensionless constants considered more fundamental? | Their values don't depend on the choice of units | They are always exact | They can be calculated from theory | They are all close to 1 | Only unit-independent numbers can tell different possible universes apart.
+M2#physics-u01-09-q2: Why are dimensionless constants considered more fundamental? | Their values don't depend on the choice of units | Their values are always exact by definition | They can all be calculated from first principles | Their values are all close to 1 in size | Only unit-independent numbers can tell different possible universes apart.
 M2#physics-u01-09-q3: What is R/N_{A}? | The Boltzmann constant | The Stefan constant | The Faraday constant | Planck's constant | R = N_{A}k_{B}, so k_{B} = R/N_{A}.
 
 ## Mathematical modelling
@@ -409,7 +409,7 @@ Q: When can an object be treated as a point particle? | When its size is negligi
 Q: What is the small-angle approximation for sin θ? | sin θ ≈ θ (in radians) for θ ≪ 1.
 Q: How do you check an approximation is valid? | Estimate the ratio of the neglected effect to the retained one; it should be ≪ 1.
 M1#physics-u01-11-q1: An ideal voltmeter has what resistance? | Infinite | Zero | Equal to the circuit's | 1 MΩ exactly | It should draw no current from the circuit it measures.
-M2#physics-u01-11-q2: The small-angle approximation for a pendulum is about 1% wrong at around which amplitude? | 0.4 rad (about 23°) | 0.04 rad | 1.0 rad | 1.5 rad | The period's correction is about θ_{0}^{2}/16; this reaches 1% near θ_{0} ≈ 0.4 rad.
+M2#physics-u01-11-q2: The small-angle approximation for a pendulum is about 1% wrong at around which amplitude? | 0.4 rad (about 23°) | 0.04 rad (about 2°) | 1.0 rad (about 57°) | 0.1 rad (about 6°) | The period's correction is about θ_{0}^{2}/16; this reaches 1% near θ_{0} ≈ 0.4 rad.
 
 ## Deterministic and probabilistic models
 S: A deterministic model gives one future from a given present; a probabilistic model gives a distribution of possible outcomes. Physics uses both: probability enters through ignorance (statistical mechanics, chaos) or, in quantum mechanics, fundamentally.
@@ -444,8 +444,8 @@ SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | 
 Q: What is the Born rule? | The probability density for finding a particle at x is |ψ(x)|^{2}.
 Q: How do relative fluctuations scale with the number N of independent events? | As 1/√N.
 Q: Is a chaotic system deterministic? | Yes; it follows deterministic laws but is extremely sensitive to initial conditions.
-M1#physics-u01-12-q1: Which is a fundamentally probabilistic process in standard physics? | The decay time of a single radioactive nucleus | The orbit of the Moon | A ball rolling down a ramp | Current in a resistor | Quantum decay of an individual nucleus is random in principle.
-M2#physics-u01-12-q2: Weather can't be forecast beyond about two weeks mainly because: | Small errors in initial conditions grow exponentially (chaos) | The laws of fluid dynamics are unknown | Weather is a quantum process | Computers are too slow | Atmospheric dynamics are chaotic, with a short Lyapunov time.
+M1#physics-u01-12-q1: Which is a fundamentally probabilistic process in standard physics? | The decay time of a single radioactive nucleus | The orbit of the Moon around the Earth | A ball rolling down a smooth ramp | The current through a metal resistor | Quantum decay of an individual nucleus is random in principle.
+M2#physics-u01-12-q2: Weather can't be forecast beyond about two weeks mainly because: | Small errors in initial conditions grow exponentially (chaos) | The laws of fluid dynamics in the atmosphere are unknown | Weather is a quantum process, so it is inherently random | Computers are too slow to run the equations far ahead | Atmospheric dynamics are chaotic, with a short Lyapunov time.
 
 ## Conservation laws
 S: A conservation law states that some quantity of an isolated system stays constant however the system changes. Energy, momentum, angular momentum and charge are conserved in every known interaction, and conservation laws are often the fastest route to an answer.
@@ -521,7 +521,7 @@ Q: Which symmetry gives conservation of energy? | Invariance under translation i
 Q: What is spontaneous symmetry breaking? | When the laws have a symmetry but the system's lowest-energy state does not.
 M1#physics-u01-14-q1: Conservation of angular momentum follows from which symmetry? | Rotational invariance | Time-translation invariance | Reflection symmetry | Gauge invariance | Noether: rotations ↔ angular momentum.
 M2#physics-u01-14-q2: Which interaction violates parity symmetry? | The weak interaction | Electromagnetism | Gravity | The strong interaction | Wu's 1957 cobalt-60 experiment showed the weak force distinguishes left from right.
-M3#physics-u01-14-q3: In cosmology, why isn't the energy of light conserved as the universe expands? | The expanding spacetime isn't time-translation invariant | Photons are absorbed by dark matter | Energy is never conserved in relativity | Light loses energy to friction with space | Without time-translation symmetry, Noether's theorem gives no energy conservation; photons redshift.
+M3#physics-u01-14-q3: In cosmology, why isn't the energy of light conserved as the universe expands? | The expanding spacetime isn't time-translation invariant | Photons are gradually absorbed by dark matter in space | Energy is never conserved anywhere in general relativity | Light loses energy through friction with empty space | Without time-translation symmetry, Noether's theorem gives no energy conservation; photons redshift.
 
 ## Physical laws, principles and theories
 S: Physicists use these words for different things. A law summarises a regularity, often as an equation; a principle is a broad guiding statement; a theory is an explanatory framework that ties laws together and makes new predictions.
@@ -555,8 +555,8 @@ SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open Univer
 Q: What is the difference between a law and a theory? | A law describes a regularity (often an equation); a theory is an explanatory framework that accounts for laws and predicts new phenomena.
 Q: What is the correspondence principle? | A new theory must reproduce the old, successful theory in the domain where the old one worked.
 Q: Give two examples of physical principles. | Conservation of energy; the principle of relativity; least action; Pauli exclusion; equivalence principle.
-M1#physics-u01-15-q1: Ohm's law is best described as: | An empirical law with a limited range of validity | A fundamental principle | A complete theory of conduction | A hypothesis | V ∝ I holds for metallic conductors at constant temperature, not for diodes or lamps.
-M2#physics-u01-15-q2: Which observation could Newtonian gravity NOT explain? | The extra precession of Mercury's perihelion | The shape of planetary orbits | The tides | The period of the Moon | General relativity accounts for the extra 43″ per century.
+M1#physics-u01-15-q1: Ohm's law is best described as: | An empirical law with a limited range of validity | A fundamental principle that holds for all materials | A complete theory of electrical conduction in solids | An untested hypothesis about how currents flow | V ∝ I holds for metallic conductors at constant temperature, not for diodes or lamps.
+M2#physics-u01-15-q2: Which observation could Newtonian gravity NOT explain? | The extra precession of Mercury's perihelion | The elliptical shape of the planetary orbits | The twice-daily rise and fall of the tides | The orbital period of the Moon about the Earth | General relativity accounts for the extra 43″ per century.
 
 ## Classical and modern physics
 S: Classical physics (mechanics, thermodynamics, electromagnetism before 1900) works superbly for everyday scales. Modern physics (relativity and quantum mechanics) was needed where it failed: at speeds near c, in strong gravity and at atomic scales.
@@ -662,7 +662,7 @@ Q: What's the difference between accuracy and precision? | Accuracy is closeness
 Q: How does the uncertainty in a mean scale with the number of readings? | As 1/√n.
 Q: Why time many oscillations rather than one? | The reaction-time uncertainty is spread over many periods, reducing the fractional uncertainty in T.
 M1#physics-u01-18-q1: A zero error on a micrometer is an example of: | A systematic error | A random error | A resolution limit | A quantum limit | It shifts every reading by the same amount.
-M2#physics-u01-18-q2: Length 2.00 ± 0.02 m and width 1.00 ± 0.02 m. What is the percentage uncertainty in the area (adding in quadrature)? | About 2.2% | 3% | 1% | 0.04% | √(1^{2} + 2^{2})% ≈ 2.2%.
+M2#physics-u01-18-q2: Length 2.00 ± 0.02 m and width 1.00 ± 0.02 m. What is the percentage uncertainty in the area (adding in quadrature)? | About 2.2% | About 3.0% | About 1.0% | About 0.04% | √(1^{2} + 2^{2})% ≈ 2.2%.
 M3#physics-u01-18-q3: To halve the random uncertainty in a mean, you need: | 4 times as many readings | twice as many readings | half as many readings | 8 times as many readings | σ_{mean} ∝ 1/√n.
 
 ## Scientific reasoning and falsifiability
@@ -699,6 +699,6 @@ Q: What is falsifiability? | A claim is falsifiable if some possible observation
 Q: What is the Duhem–Quine problem? | A failed prediction refutes the whole set of assumptions used, so it's not clear which one is wrong.
 Q: What is abduction? | Inference to the best explanation of the evidence.
 M1#physics-u01-19-q1: Which statement is falsifiable? | All electrons have the same charge | Some unobservable force guides history | The universe is exactly as it should be | Everything happens for a reason | Finding one electron with a different charge would refute it.
-M2#physics-u01-19-q2: The discovery of Neptune from Uranus's orbit is an example of: | Questioning an auxiliary assumption instead of the core theory | A refutation of Newtonian gravity | Induction from a single case | An unfalsifiable hypothesis | Le Verrier kept Newton's law and changed the assumption that there were no unseen planets.
+M2#physics-u01-19-q2: The discovery of Neptune from Uranus's orbit is an example of: | Questioning an auxiliary assumption instead of the core theory | A decisive refutation of Newton's law of universal gravitation | Induction from a single observed case to a general law | An unfalsifiable hypothesis protected from any test | Le Verrier kept Newton's law and changed the assumption that there were no unseen planets.
 M3#physics-u01-19-q3: A test of a hypothesis has P(D|H) = 0.9 and P(D|not H) = 0.1, with prior P(H) = 0.5. What is P(H|D)? | 0.9 | 0.5 | 0.1 | 0.45 | P(H|D) = 0.9 × 0.5 / (0.9 × 0.5 + 0.1 × 0.5) = 0.9.
 `;

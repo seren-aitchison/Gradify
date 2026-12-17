@@ -33,7 +33,7 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 Q: Why do semiconductors have band gaps? | Atomic levels broaden into bands, and the periodic lattice leaves energy ranges with no states.
 Q: Why is GaAs better than silicon for LEDs? | It has a direct band gap, allowing efficient radiative recombination.
 M1#physics-u28-01-q1: The band gap of silicon is about: | 1.12 eV | 5.5 eV | 0.01 eV | 3.4 eV | Room temperature.
-M2#physics-u28-01-q2: Wide-band-gap semiconductors like GaN suit: | High-power, high-temperature and blue-light devices | Infrared detectors only | Superconductors | Thermistors | Large E_{g}.
+M2#physics-u28-01-q2: Wide-band-gap semiconductors like GaN suit: | High-power, high-temperature and blue-light devices | Long-wavelength infrared detectors only | Superconducting magnets and power cables | Thermistors for precise temperature sensing | Large E_{g}.
 
 ## Intrinsic and extrinsic semiconductors
 S: An intrinsic semiconductor is pure: its few carriers come from electrons thermally excited across the gap. Extrinsic semiconductors are deliberately doped with impurities, which provide far more carriers and control whether electrons or holes dominate.
@@ -69,7 +69,7 @@ SRC: OpenStax, University Physics Volume 3, section 9.6 "Semiconductors and Dopi
 SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is an intrinsic semiconductor? | A pure semiconductor whose carriers come only from thermal excitation across the gap.
 Q: Why do silicon devices fail at high temperature? | Intrinsic carriers swamp the dopant-controlled carriers.
-M1#physics-u28-02-q1: Boron in silicon acts as: | An acceptor (p-type) | A donor | An insulator | A metal | Group III.
+M1#physics-u28-02-q1: Boron in silicon acts as: | An acceptor (p-type) | A donor (n-type) | An insulator | A metal | Group III.
 M2#physics-u28-02-q2: Intrinsic carrier density rises with temperature: | Exponentially | Linearly | Not at all | Falls | e^{−E_{g}/2k_{B}T}.
 
 ## Doping
@@ -174,7 +174,7 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 Q: What is the effective density of states? | The equivalent number of states at a band edge for carrier statistics, ∝ T^{3/2}.
 Q: What does charge neutrality require? | Free carriers and ionised dopants balance: n + N_{A}^{−} = p + N_{D}^{+}.
 M1#physics-u28-05-q1: In the extrinsic region, n ≈: | N_{D} | n_{i} | N_{c} | 0 | Full ionisation.
-M2#physics-u28-05-q2: The slope of ln n_{i} vs 1/T gives: | −E_{g}/(2k_{B}) | E_{g} | Mobility | Doping | Arrhenius.
+M2#physics-u28-05-q2: The slope of ln n_{i} vs 1/T gives: | −E_{g}/(2k_{B}) | −E_{g}/k_{B} | The mobility | The doping level | Arrhenius.
 
 ## Fermi level
 S: The Fermi level is the energy at which the probability of finding an electron is one half; it's the electrochemical potential of electrons. Its position in the gap shows whether a material is n-type or p-type, and in equilibrium it's flat across any device.
@@ -242,7 +242,7 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 Q: State the Einstein relation. | D/μ = k_{B}T/q.
 Q: What is the minority carrier diffusion length? | The average distance minority carriers diffuse before recombining, L = √(Dτ).
 M1#physics-u28-07-q1: Drift current is driven by: | Electric field | Concentration gradient | Temperature only | Light only | qnμE.
-M2#physics-u28-07-q2: In a p–n junction at equilibrium: | Drift and diffusion currents cancel | Only drift flows | Only diffusion flows | Current flows | Zero net current.
+M2#physics-u28-07-q2: In a p–n junction at equilibrium: | Drift and diffusion currents cancel | Only drift current flows | Only diffusion current flows | A net current flows | Zero net current.
 
 ## Mobility and conductivity
 S: Mobility measures how quickly carriers move in an electric field; with carrier density, it sets conductivity. It depends on effective mass and scattering, and high mobility means faster, more efficient devices.
@@ -280,7 +280,7 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 Q: How is mobility related to scattering time? | μ = qτ/m*.
 Q: Why does mobility fall at high temperature? | More phonon scattering.
 M1#physics-u28-08-q1: In silicon, electron mobility is roughly how many times hole mobility? | 3 | 1 | 10 | 0.3 | 1400 vs 450.
-M2#physics-u28-08-q2: Velocity saturation means: | Drift speed stops rising at high fields | Mobility is infinite | Carriers stop | Conductivity is zero | Hot carriers.
+M2#physics-u28-08-q2: Velocity saturation means: | Drift speed stops rising at high fields | Mobility becomes infinite at high fields | Carriers stop moving at high fields | Conductivity drops to zero at high fields | Hot carriers.
 
 ## p-n junctions
 S: A p–n junction forms where p-type and n-type semiconductor meet. Carriers diffuse across, leaving a depletion region with a built-in electric field. This structure is the heart of diodes, solar cells, LEDs and transistors.
@@ -315,8 +315,8 @@ SRC: OpenStax, University Physics Volume 3, section 9.7 "Semiconductor Devices" 
 SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is the depletion region? | A zone near the junction emptied of free carriers, containing ionised dopants and a built-in field.
 Q: What happens to the depletion width under reverse bias? | It increases.
-M1#physics-u28-09-q1: Under forward bias, current rises: | Exponentially with voltage | Linearly | Not at all | Quadratically | Lower barrier.
-M2#physics-u28-09-q2: Varactor diodes use: | Voltage-dependent depletion capacitance | Light emission | Tunnelling | Magnetism | C ∝ V^{−1/2}.
+M1#physics-u28-09-q1: Under forward bias, current rises: | Exponentially with voltage | Linearly with voltage | Not at all with voltage | Quadratically with voltage | Lower barrier.
+M2#physics-u28-09-q2: Varactor diodes use: | Voltage-dependent depletion capacitance | Light emission from recombination | Tunnelling through a thin junction | Magnetic fields from the current | C ∝ V^{−1/2}.
 
 ## Diodes
 S: A diode lets current flow easily in one direction and blocks it in the other. Semiconductor diodes rectify AC, protect circuits, regulate voltage, emit and detect light, and switch signals.
@@ -389,7 +389,7 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 Q: What two main roles do transistors play? | Amplifiers and switches.
 Q: Who invented the transistor? | Bardeen, Brattain and Shockley at Bell Labs (1947).
 M1#physics-u28-11-q1: The most common transistor type in modern chips is the: | MOSFET | BJT | Vacuum tube | JFET | CMOS logic.
-M2#physics-u28-11-q2: Moore's law describes: | Transistor counts doubling about every two years | Speed of light | Ohm's law | Battery capacity | Integration density.
+M2#physics-u28-11-q2: Moore's law describes: | Transistor counts doubling about every two years | The speed of signals in silicon chips over time | Ohm's law for very small, nanoscale wires | Battery capacity doubling roughly every year | Integration density.
 
 ## Bipolar junction transistors
 S: A bipolar junction transistor (BJT) has three regions, emitter, base and collector, forming two p–n junctions. A small base current controls a much larger collector current, making BJTs excellent amplifiers.
@@ -430,7 +430,7 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 Q: Why must a BJT's base be thin? | So injected carriers cross it before recombining.
 Q: What is current gain β? | The ratio of collector current to base current.
 M1#physics-u28-12-q1: An emitter follower has voltage gain about: | 1 | β | 100 | 0 | Buffer.
-M2#physics-u28-12-q2: SiGe HBTs are used for: | High-frequency RF circuits | Solar cells | Memory | Power rectifiers | Fast bipolar.
+M2#physics-u28-12-q2: SiGe HBTs are used for: | High-frequency RF circuits | Large-area solar cells | Flash memory storage | Power rectifiers | Fast bipolar.
 
 ## Field-effect transistors
 S: A field-effect transistor controls current through a channel using the electric field from a gate voltage. Because the gate draws almost no current, FETs are efficient switches and amplifiers with very high input impedance.
@@ -467,7 +467,7 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: Why is a MOSFET's gate current nearly zero? | The gate is insulated from the channel by an oxide layer.
 Q: What is CMOS? | Logic using complementary n- and p-channel MOSFET pairs, drawing little static power.
-M1#physics-u28-13-q1: Display pixels are driven by: | Thin-film transistors | BJTs | Vacuum tubes | Relays | TFTs on glass.
+M1#physics-u28-13-q1: Display pixels are driven by: | Thin-film transistors | Bipolar junction transistors | Vacuum tubes | Mechanical relays | TFTs on glass.
 M2#physics-u28-13-q2: An enhancement-mode n-MOSFET is: | Off at zero gate voltage | On at zero gate voltage | Always on | A diode | Normally off.
 
 ## MOSFETs
@@ -502,8 +502,8 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What creates the channel in a MOSFET? | An inversion layer of carriers induced by the gate voltage.
 Q: Why were FinFETs introduced? | To improve gate control over short channels and reduce leakage.
-M1#physics-u28-14-q1: MOSFET saturation current depends on overdrive as: | (V_{GS} − V_{T})^{2} | Linearly | Exponentially | Not at all | Square law.
-M2#physics-u28-14-q2: The minimum subthreshold swing at room temperature is about: | 60 mV per decade | 6 mV | 600 mV | 1 V | k_{B}T ln10/q.
+M1#physics-u28-14-q1: MOSFET saturation current depends on overdrive as: | (V_{GS} − V_{T})^{2} | (V_{GS} − V_{T}) | e^{(V_{GS} − V_{T})} | (V_{GS} − V_{T})^{3} | Square law.
+M2#physics-u28-14-q2: The minimum subthreshold swing at room temperature is about: | 60 mV per decade | 6 mV per decade | 600 mV per decade | 1 V per decade | k_{B}T ln10/q.
 
 ## Semiconductor heterojunctions
 S: A heterojunction joins two different semiconductors with different band gaps. The band offsets at the interface confine carriers and steer them, enabling efficient lasers, fast transistors and high-efficiency solar cells.
@@ -538,8 +538,8 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is a band offset? | The discontinuity in conduction or valence band energy at a heterojunction.
 Q: How do GaN HEMTs form a 2D electron gas without doping? | Spontaneous and piezoelectric polarisation fields at the AlGaN/GaN interface.
-M1#physics-u28-15-q1: Multi-junction solar cells improve efficiency by: | Absorbing different parts of the spectrum in different layers | Using one gap | Reflecting light | Cooling | Stacked gaps.
-M2#physics-u28-15-q2: GaAs and AlGaAs are a good pair because they are: | Nearly lattice-matched | Identical | Both metals | Insulators | Same lattice constant.
+M1#physics-u28-15-q1: Multi-junction solar cells improve efficiency by: | Absorbing different parts of the spectrum in different layers | Using a single band gap tuned to the peak of the spectrum | Reflecting unused light back out of the cell's front surface | Cooling the cell so that a single junction works better | Stacked gaps.
+M2#physics-u28-15-q2: GaAs and AlGaAs are a good pair because they are: | Nearly lattice-matched | Chemically identical | Both metallic | Both insulators | Same lattice constant.
 
 ## Photodiodes
 S: Photodiodes convert light into current: photons absorbed in or near the depletion region create electron–hole pairs, which the built-in field separates. They're in cameras, optical fibre receivers, smoke detectors and scientific instruments.
@@ -576,8 +576,8 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: How does a photodiode generate current? | Absorbed photons create electron–hole pairs separated by the junction field.
 Q: What is an avalanche photodiode? | A photodiode with internal gain from impact ionisation under high reverse bias.
-M1#physics-u28-16-q1: Telecom receivers at 1.55 μm use: | InGaAs photodiodes | Silicon | GaN | Diamond | Narrow gap.
-M2#physics-u28-16-q2: Responsivity increases with wavelength (below cut-off) because: | Each photon carries less energy, so more photons per watt | Gaps shrink | Light speeds up | Diodes heat | Photons per watt.
+M1#physics-u28-16-q1: Telecom receivers at 1.55 μm use: | InGaAs photodiodes | Silicon photodiodes | GaN photodiodes | Diamond detectors | Narrow gap.
+M2#physics-u28-16-q2: Responsivity increases with wavelength (below cut-off) because: | Each photon carries less energy, so more photons per watt | Band gaps shrink as the wavelength of the light increases | Light travels faster at longer wavelengths in the diode | The diode heats up more at longer wavelengths of light | Photons per watt.
 
 ## Solar cells
 S: Solar cells are large-area p–n junctions that turn sunlight directly into electricity. Silicon cells dominate a market that has made solar the cheapest electricity in history in many places.
@@ -691,7 +691,7 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 Q: What provides feedback in a simple diode laser? | Reflections from the cleaved crystal facets.
 Q: What is a VCSEL? | A vertical-cavity surface-emitting laser, emitting from the chip surface.
 M1#physics-u28-19-q1: DFB lasers achieve single-mode operation using: | A built-in grating | Larger cavities | Lower current | Multiple materials | Distributed feedback.
-M2#physics-u28-19-q2: Above threshold, a diode laser's output rises: | Steeply and linearly with current | Not at all | Logarithmically | Only with temperature | Slope efficiency.
+M2#physics-u28-19-q2: Above threshold, a diode laser's output rises: | Steeply and linearly with current | Not at all with current | Logarithmically with current | Only with temperature | Slope efficiency.
 
 ## Integrated circuits
 S: An integrated circuit puts billions of transistors, resistors and interconnects on one chip of silicon. Invented in 1958–59, ICs made computers, phones and modern electronics possible.
@@ -724,8 +724,8 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What did integrated circuits enable? | Mass production of complex circuits with billions of transistors on one chip.
 Q: What limits modern chip performance? | Power density and heat, interconnect delays, leakage and variability.
-M1#physics-u28-20-q1: Who co-invented the integrated circuit? | Kilby and Noyce | Shockley | Einstein | Turing | 1958–59.
-M2#physics-u28-20-q2: Chiplets are: | Smaller dies combined in one package | Tiny batteries | Optical fibres | Transistor types | Modular integration.
+M1#physics-u28-20-q1: Who co-invented the integrated circuit? | Kilby and Noyce | Shockley and Bardeen | Brattain and Bardeen | Moore and Grove | 1958–59.
+M2#physics-u28-20-q2: Chiplets are: | Smaller dies combined in one package | Tiny batteries built onto a chip | Short optical fibres on a chip | A new type of single transistor | Modular integration.
 
 ## Quantum wells, wires and dots
 S: Shrinking semiconductors to nanometre sizes in one, two or three dimensions confines electrons, quantising their energies. Quantum wells, wires and dots let engineers design electronic and optical properties by size.
@@ -760,7 +760,7 @@ SRC: OpenStax, University Physics Volume 3, section 7.4 "The Quantum Particle in
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: Why are quantum dots called artificial atoms? | Their electrons occupy discrete energy levels set by size.
 Q: What are quantum dot spin qubits? | Electron spins confined in gate-defined dots, controlled electrically.
-M1#physics-u28-21-q1: Confinement energy scales with size L as: | 1/L^{2} | L | 1/L | L^{2} | Particle in a box.
+M1#physics-u28-21-q1: Confinement energy scales with size L as: | 1/L^{2} | L^{2} | 1/L | 1/L^{3} | Particle in a box.
 M2#physics-u28-21-q2: QLED displays use: | Colloidal quantum dots | Silicon wafers | Liquid crystals only | Vacuum tubes | Colour conversion.
 
 ## Tunnel diodes
@@ -832,7 +832,7 @@ SRC: OpenStax, University Physics Volume 2, section 12.7 "Magnetism in Matter" |
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is giant magnetoresistance? | A large resistance change depending on the relative alignment of magnetic layers.
 Q: What is MRAM? | Non-volatile memory storing bits in magnetic tunnel junctions.
-M1#physics-u28-23-q1: Spin-transfer torque uses: | Spin-polarised currents to switch magnets | Magnetic fields only | Light | Heat | Angular momentum transfer.
+M1#physics-u28-23-q1: Spin-transfer torque uses: | Spin-polarised currents to switch magnets | Applied magnetic fields only, from coils | Pulses of polarised light from a laser | Heat pulses to demagnetise the layer | Angular momentum transfer.
 M2#physics-u28-23-q2: NV centres are defects in: | Diamond | Silicon | GaAs | Copper | Nitrogen–vacancy.
 
 ## Semiconductor fabrication principles
@@ -871,7 +871,7 @@ SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An In
 Q: What is EUV lithography? | Patterning with 13.5 nm extreme ultraviolet light to print the smallest chip features.
 Q: What is atomic layer deposition? | Growing films one atomic layer per cycle using self-limiting surface reactions.
 M1#physics-u28-24-q1: Silicon wafers are grown by the: | Czochralski method | Bessemer process | Haber process | Float glass method | Crystal pulling.
-M2#physics-u28-24-q2: Plasma etching gives: | Vertical, anisotropic features | Rounded shapes only | No selectivity | Crystal growth | Reactive ions.
+M2#physics-u28-24-q2: Plasma etching gives: | Vertical, anisotropic features | Rounded, isotropic shapes only | No selectivity between materials | Growth of new crystal layers | Reactive ions.
 
 ## Nanoscale electronic devices
 S: As electronic devices shrink to nanometre sizes, quantum effects, single electrons and individual atoms matter. Nanoscale devices both extend conventional electronics and enable new ones based on quantum physics.
@@ -909,6 +909,6 @@ SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley 
 SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is Coulomb blockade? | Suppression of current because adding one electron to a tiny island costs significant charging energy.
 Q: What is a memristor? | A resistor whose resistance depends on the history of current through it, used for memory and neuromorphic computing.
-M1#physics-u28-25-q1: Gate-all-around transistors improve: | Electrostatic control of the channel | Light emission | Magnetism | Battery life only | Gate on all sides.
-M2#physics-u28-25-q2: Single-atom transistors have been made by placing: | Phosphorus atoms in silicon with an STM | Gold in glass | Carbon in copper | Helium in vacuum | Atomic precision.
+M1#physics-u28-25-q1: Gate-all-around transistors improve: | Electrostatic control of the channel | Light emission from the channel | Magnetic switching of the channel | Battery life only, not performance | Gate on all sides.
+M2#physics-u28-25-q2: Single-atom transistors have been made by placing: | Phosphorus atoms in silicon with an STM | Gold atoms in glass with an AFM | Carbon atoms in copper by implantation | Helium atoms in a vacuum by laser trapping | Atomic precision.
 `;

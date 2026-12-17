@@ -129,7 +129,7 @@ SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and El
 SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: Define bulk modulus. | The ratio of pressure change to fractional volume decrease, K = −Δp/(ΔV/V).
 Q: Why did Newton's speed of sound in air come out too low? | He assumed isothermal compression; sound is adiabatic, with K = γp.
-M1#physics-u09-04-q1: Speed of sound in a medium depends on: | √(K/ρ) | K/ρ | ρ/K | Kρ | c = √(modulus/density).
+M1#physics-u09-04-q1: Speed of sound in a medium depends on: | √(K/ρ) | K/ρ | √(ρ/K) | √(Kρ) | c = √(modulus/density).
 M2#physics-u09-04-q2: A material with Poisson's ratio 0.5 is: | Incompressible | Infinitely compressible | Auxetic | Rigid in shear | K → ∞ as ν → 0.5.
 
 ## Hooke's law
@@ -229,7 +229,7 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Define Poisson's ratio. | Minus the ratio of lateral strain to axial strain.
 Q: Why is cork good for bottle stoppers? | Its Poisson's ratio is near zero, so it doesn't bulge sideways when compressed.
-M1#physics-u09-07-q1: A material with ν = 0.5 is: | Incompressible | Auxetic | Rigid | Brittle | Volume conserved.
+M1#physics-u09-07-q1: A material with ν = 0.5 is: | Incompressible | Auxetic | Perfectly rigid | Brittle | Volume conserved.
 M2#physics-u09-07-q2: Stretching a steel bar (ν = 0.3) by 0.1% makes its diameter: | Shrink by 0.03% | Grow by 0.03% | Shrink by 0.1% | Unchanged | Lateral strain = −νε.
 
 ## Elastic energy
@@ -267,7 +267,7 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 Q: What is the elastic energy per unit volume? | ½σε = σ^{2}/(2E).
 Q: What does the area of a hysteresis loop represent? | Energy dissipated per cycle as heat.
 M1#physics-u09-08-q1: Doubling a spring's extension multiplies its stored energy by: | 4 | 2 | 8 | √2 | ∝ x^{2}.
-M2#physics-u09-08-q2: Toughness is: | Energy absorbed per volume before fracture | Stiffness | Yield stress | Hardness | Area under the entire stress–strain curve.
+M2#physics-u09-08-q2: Toughness is: | Energy absorbed per volume before fracture | Stiffness, the ratio of stress to strain | Yield stress, where plastic flow begins | Hardness, resistance to surface indentation | Area under the entire stress–strain curve.
 
 ## Bending and torsion
 S: When a beam bends, one side stretches and the other compresses, with a neutral axis between. When a shaft twists, shear stress grows from the centre outward. Both explain why I-beams and hollow tubes are efficient.
@@ -299,7 +299,7 @@ SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, 
 Q: Why are I-beams efficient? | They place most material far from the neutral axis, maximising I for their mass.
 Q: Where is the stress largest in a twisted solid shaft? | At the outer surface.
 M1#physics-u09-09-q1: Doubling a rectangular beam's depth multiplies its bending stiffness by: | 8 | 2 | 4 | 16 | I ∝ h^{3}.
-M2#physics-u09-09-q2: Bones are hollow because: | Hollow tubes give high bending and torsional stiffness for little mass | Marrow needs room only | They're weaker that way | It reduces blood flow | Material at the centre contributes little.
+M2#physics-u09-09-q2: Bones are hollow because: | Hollow tubes give high bending and torsional stiffness for little mass | Marrow needs room to grow, and the bone's shape has no other benefit | They're weaker that way, which lets them break safely under impact | It reduces blood flow through the bone, which slows down growth | Material at the centre contributes little.
 
 ## Beam deflection
 S: Engineers predict how much beams sag under loads using the Euler–Bernoulli beam equation. Deflection depends strongly on span: doubling it can increase sag sixteen-fold.
@@ -334,8 +334,8 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: How does a cantilever's tip deflection depend on its length? | ∝ L^{3} for a point load at the tip.
 Q: How do atomic force microscopes measure forces? | From the tiny deflection of a cantilever, F = kδ.
-M1#physics-u09-10-q1: Doubling the span of a uniformly loaded beam increases sag by: | 16 | 4 | 8 | 2 | ∝ L^{4}.
-M2#physics-u09-10-q2: At a clamped end, a beam has: | Zero deflection and zero slope | Zero moment | Free rotation | Maximum deflection | Built-in support.
+M1#physics-u09-10-q1: Doubling the span of a uniformly loaded beam increases sag by: | 16 | 4 | 8 | 32 | ∝ L^{4}.
+M2#physics-u09-10-q2: At a clamped end, a beam has: | Zero deflection and zero slope | Zero deflection and zero moment | Free rotation with zero deflection | Maximum deflection and zero slope | Built-in support.
 
 ## Pressure and material deformation
 S: Materials under pressure compress, and their structure can change: pressure vessels must contain it safely, rocks deep in the Earth deform plastically, and high-pressure physics creates new phases like metallic hydrogen.
@@ -368,8 +368,8 @@ SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and El
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why do pressurised pipes split along their length? | The hoop stress is twice the axial stress.
 Q: Why is Earth's inner core solid? | The enormous pressure raises iron's melting point above the core temperature.
-M1#physics-u09-11-q1: For a thin sphere and cylinder of the same r, t and p, the sphere's stress is: | Half the cylinder's hoop stress | Twice | Equal | Zero | pr/2t vs pr/t.
-M2#physics-u09-11-q2: Diamond anvil cells are used to: | Create extremely high static pressures | Cut diamonds | Measure temperature | Store hydrogen | Small diamond tips concentrate force.
+M1#physics-u09-11-q1: For a thin sphere and cylinder of the same r, t and p, the sphere's stress is: | Half the cylinder's hoop stress | Twice the cylinder's hoop stress | Equal to the cylinder's hoop stress | A quarter of the cylinder's hoop stress | pr/2t vs pr/t.
+M2#physics-u09-11-q2: Diamond anvil cells are used to: | Create extremely high static pressures | Cut and polish gem-quality diamonds | Measure very high temperatures | Store hydrogen gas at low pressure | Small diamond tips concentrate force.
 
 ## Fracture and failure
 S: Materials fail by yielding (permanent deformation), fracture (cracking apart), buckling (sudden instability under compression) or fatigue. Real materials break far below their theoretical strength because of tiny flaws that concentrate stress.
@@ -403,7 +403,7 @@ SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plastic
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why are real materials weaker than theory predicts? | Flaws and cracks concentrate stress.
 Q: What does the Euler buckling formula predict? | The critical compressive load at which a slender column buckles, ∝ EI/L^{2}.
-M1#physics-u09-12-q1: Aircraft windows have rounded corners to: | Reduce stress concentration | Improve the view | Save weight | Let in more light | Sharp corners concentrate stress.
+M1#physics-u09-12-q1: Aircraft windows have rounded corners to: | Reduce stress concentration | Improve the passengers' view | Save weight in the fuselage | Let more light into the cabin | Sharp corners concentrate stress.
 M2#physics-u09-12-q2: Doubling a slender column's length changes its buckling load by: | ×1/4 | ×1/2 | ×2 | ×4 | ∝ 1/L^{2}.
 
 ## Viscoelasticity
@@ -478,7 +478,7 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 Q: How many independent elastic constants does a cubic crystal have? | Three.
 Q: Why do polycrystalline metals appear isotropic? | Many randomly oriented grains average out the directional differences.
 M1#physics-u09-14-q1: An isotropic material needs how many independent elastic constants? | 2 | 1 | 3 | 21 | e.g. E and ν.
-M2#physics-u09-14-q2: Turbine blades are grown as single crystals mainly to: | Remove grain boundaries that weaken them at high temperature | Make them lighter | Reduce cost | Increase conductivity | Grain boundaries enable creep.
+M2#physics-u09-14-q2: Turbine blades are grown as single crystals mainly to: | Remove grain boundaries that weaken them at high temperature | Make them lighter, so less centrifugal stress acts on them | Reduce manufacturing cost compared with ordinary castings | Increase their thermal conductivity so they cool faster | Grain boundaries enable creep.
 
 ## Mechanical waves in solids
 S: Solids carry several kinds of elastic wave: compressional (P), shear (S) and surface waves. Their speeds depend on the elastic moduli and density, which is how seismology maps Earth's interior and ultrasound inspects materials.
@@ -514,7 +514,7 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 Q: Why can't S-waves pass through Earth's outer core? | It's liquid, and liquids have zero shear modulus.
 Q: How is the distance to an earthquake found? | From the delay between P- and S-wave arrivals.
 M1#physics-u09-15-q1: Which seismic waves arrive first? | P-waves | S-waves | Love waves | Rayleigh waves | Fastest.
-M2#physics-u09-15-q2: Phonons are: | Quantised lattice vibrations | Photons in solids | Electrons | Defects | Quanta of sound in crystals.
+M2#physics-u09-15-q2: Phonons are: | Quantised lattice vibrations | Photons travelling in solids | Free electrons in a metal | Point defects in a crystal | Quanta of sound in crystals.
 
 ## Stress tensors
 S: Stress inside a material can't be described by a single number: the force on a small surface depends on the surface's orientation. The stress tensor σ_{ij} captures it fully: the i-component of force per area on a surface whose normal is along j.
@@ -581,7 +581,7 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is the continuum hypothesis? | Matter is treated as continuous, with smoothly varying fields, at scales much larger than atomic.
 Q: What does a constitutive law describe? | How a specific material responds: the relation between stress and strain or strain rate.
-M1#physics-u09-17-q1: The finite element method is used to: | Solve continuum problems numerically | Measure stress | Make materials | Count atoms | Discretised PDEs.
+M1#physics-u09-17-q1: The finite element method is used to: | Solve continuum problems numerically | Measure stresses directly in parts | Manufacture new composite materials | Count the atoms in a crystal lattice | Discretised PDEs.
 M2#physics-u09-17-q2: Which equation is universal for all continua? | Conservation of momentum | Hooke's law | Newtonian viscosity | Poiseuille's law | Balance laws apply to all materials.
 
 ## Material stability
@@ -616,8 +616,8 @@ SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon 
 SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What is the Considère criterion? | Necking begins when the slope of the true stress–strain curve equals the true stress.
 Q: Why do real shells buckle below their theoretical load? | Small imperfections greatly reduce the critical load.
-M1#physics-u09-18-q1: Stable equilibrium corresponds to: | A minimum of potential energy | A maximum | A saddle point | Zero energy | Small disturbances return.
-M2#physics-u09-18-q2: A bistable hair clip that clicks between two shapes is an example of: | Snap-through instability | Creep | Fatigue | Viscoelasticity | Jumps between two energy minima.
+M1#physics-u09-18-q1: Stable equilibrium corresponds to: | A minimum of potential energy | A maximum of potential energy | A saddle point of potential energy | Zero potential energy | Small disturbances return.
+M2#physics-u09-18-q2: A bistable hair clip that clicks between two shapes is an example of: | Snap-through instability | Creep under load | Fatigue failure | Viscoelastic recovery | Jumps between two energy minima.
 
 ## Fatigue and fracture mechanics
 S: Repeated loading well below a material's strength can grow microscopic cracks until a part fails: fatigue causes most mechanical failures. Fracture mechanics predicts how cracks grow and when they become critical.

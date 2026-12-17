@@ -39,7 +39,7 @@ SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential P
 Q: What tissue property does ultrasound image? | Changes in acoustic impedance, which produce reflections.
 Q: How does Poisson noise scale with the number of counts N? | As √N, so the relative noise falls as 1/√N.
 M1#physics-u35-01-q1: Which modality shows function rather than anatomy? | PET | Plain X-ray | CT without contrast | Ultrasound B-mode | PET maps where a metabolic tracer accumulates.
-M2#physics-u35-01-q2: Detectability of a lesion is best described by: | Contrast-to-noise ratio | Pixel count alone | Field of view | Scan length | CNR combines contrast and noise.
+M2#physics-u35-01-q2: Detectability of a lesion is best described by: | Contrast-to-noise ratio | Pixel count alone | Size of the field of view | Total length of the scan | CNR combines contrast and noise.
 
 ## X-ray production and imaging
 S: X-rays are produced when fast electrons strike a metal target, creating a continuous bremsstrahlung spectrum topped with characteristic lines. Passing through the body, they are attenuated by different amounts, and the transmitted pattern forms a shadow image.
@@ -84,7 +84,7 @@ Q: What fraction of electron energy in an X-ray tube becomes X-rays? | About 1%;
 Q: Why is bone so visible on X-ray images? | Its higher atomic number (calcium) strongly increases photoelectric absorption, which scales as Z^{3}.
 M1#physics-u35-02-q1: The maximum photon energy from an 80 kV tube is: | 80 keV | 40 keV | 160 keV | 8 keV | E_{max} = eV.
 M2#physics-u35-02-q2: Anti-scatter grids remove photons from: | Compton scattering | Photoelectric absorption | Characteristic emission | Pair production | Scattered photons blur the image.
-M3#physics-u35-02-q3: Mammography uses low kV because: | Photoelectric contrast between soft tissues is higher | It is cheaper | It reduces scatter to zero | It gives higher dose | Low energies enhance small differences in Z and density.
+M3#physics-u35-02-q3: Mammography uses low kV because: | Photoelectric contrast between soft tissues is higher | It is cheaper to run the X-ray tube at low voltage | It reduces scattered radiation completely to zero | It gives a higher dose, which improves the image | Low energies enhance small differences in Z and density.
 
 ## Computed tomography
 S: Computed tomography rotates an X-ray source and detector around the patient, measuring attenuation along thousands of lines. A computer reconstructs a cross-sectional map of attenuation, removing the overlapping shadows that limit plain radiographs.
@@ -209,7 +209,7 @@ SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential P
 Q: Why is Tc-99m so widely used? | Ideal 140 keV gamma, 6 h half-life, no beta emission, and it is made on site from a Mo-99 generator.
 Q: What does a gamma camera collimator do? | It passes only photons travelling in set directions, so each event's position is meaningful.
 M1#physics-u35-05-q1: The effective half-life when T_{phys} = T_{bio} = 4 h is: | 2 h | 4 h | 8 h | 1 h | 1/T = 1/4 + 1/4.
-M2#physics-u35-05-q2: Iodine-131 therapy targets the: | Thyroid | Liver | Brain | Lungs | The thyroid actively takes up iodine.
+M2#physics-u35-05-q2: Iodine-131 therapy targets the: | Thyroid | Liver | Brain | Spleen | The thyroid actively takes up iodine.
 
 ## Positron emission tomography
 S: Positron emission tomography detects pairs of 511 keV photons from positron annihilation. Because the photons fly apart in opposite directions, coincidence detection pins each decay to a line, building quantitative 3D maps of metabolism and receptor binding.
@@ -250,7 +250,7 @@ SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging
 SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why are PET photons 511 keV? | Each carries the rest energy of an electron (or positron), m_{e}c^{2} = 511 keV.
 Q: Why does FDG accumulate in many tumours? | Tumours consume lots of glucose; FDG is trapped after phosphorylation.
-M1#physics-u35-06-q1: Time-of-flight PET improves: | Localisation along the line of response | Positron range | Photon energy | Half-life | Arrival-time difference narrows the event's position.
+M1#physics-u35-06-q1: Time-of-flight PET improves: | Localisation along the line of response | Range of the positron before it annihilates | Energy of the annihilation photons | Half-life of the injected tracer | Arrival-time difference narrows the event's position.
 M2#physics-u35-06-q2: PET attenuation correction is usually derived from: | A CT scan | Ultrasound | An ECG | The injected activity alone | CT gives an attenuation map.
 
 ## Single-photon emission computed tomography
@@ -289,8 +289,8 @@ SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging
 SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why is SPECT less sensitive than PET? | It needs physical collimators that absorb most photons, whereas PET uses coincidence timing.
 Q: What is a typical SPECT tracer for cardiac perfusion? | Tc-99m sestamibi (or tetrofosmin).
-M1#physics-u35-07-q1: Making collimator holes longer will: | Improve resolution but lower sensitivity | Raise both | Lower both | Change photon energy | Fewer oblique photons get through.
-M2#physics-u35-07-q2: CZT detectors offer: | Better energy resolution | Positron detection | Higher X-ray dose | Larger crystals | Semiconductors convert gamma rays directly to charge.
+M1#physics-u35-07-q1: Making collimator holes longer will: | Improve resolution but lower sensitivity | Raise both resolution and sensitivity | Lower both resolution and sensitivity | Change the energy of the photons | Fewer oblique photons get through.
+M2#physics-u35-07-q2: CZT detectors offer: | Better energy resolution | Direct positron detection | A higher X-ray dose | Larger single crystals | Semiconductors convert gamma rays directly to charge.
 
 ## Ultrasound imaging
 S: Ultrasound imaging sends short pulses of high-frequency sound into the body and listens for echoes from tissue boundaries. Timing gives depth, echo strength gives brightness, and the whole process is safe, cheap, portable and fast enough to watch the heart beat.
@@ -377,7 +377,7 @@ SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential P
 Q: What do red and blue mean in colour Doppler? | By convention, red is flow towards the transducer and blue away (not arterial vs venous).
 Q: Why does the Doppler shift fall at 90° insonation? | cos 90° = 0, so there is no velocity component along the beam.
 M1#physics-u35-09-q1: Doubling the transmit frequency makes the Doppler shift: | Double | Halve | Unchanged | Quadruple | Δf ∝ f_{0}.
-M2#physics-u35-09-q2: Continuous-wave Doppler cannot give: | Depth of the moving blood | High velocities | Direction | An audible signal | It receives from the whole overlapping beam.
+M2#physics-u35-09-q2: Continuous-wave Doppler cannot give: | Depth of the moving blood | High blood velocities | Direction of blood flow | An audible Doppler signal | It receives from the whole overlapping beam.
 
 ## Radiation therapy
 S: Radiation therapy uses ionising radiation to kill cancer cells by damaging their DNA, while sparing normal tissue as much as possible. About half of all cancer patients receive it, and modern techniques shape dose to the tumour with millimetre accuracy.
@@ -502,7 +502,7 @@ SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential P
 Q: What is the annual effective dose limit for the public? | 1 mSv (excluding natural background and medical exposures).
 Q: What does ALARA stand for? | As low as reasonably achievable.
 M1#physics-u35-12-q1: Tripling distance from a point source changes dose rate by: | 1/9 | 1/3 | 1/6 | 3 | Inverse square.
-M2#physics-u35-12-q2: Three half-value layers transmit: | 12.5% | 33% | 25% | 3% | (1/2)^{3}.
+M2#physics-u35-12-q2: Three half-value layers transmit: | 12.5% | 33.3% | 25.0% | 3.0% | (1/2)^{3}.
 M3#physics-u35-12-q3: The occupational effective dose limit is: | 20 mSv per year | 1 mSv per year | 100 mSv per year | 500 mSv per year | ICRP and UK IRR17.
 
 ## Medical accelerators
@@ -631,7 +631,7 @@ SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5
 Q: Which tissue type has low α/β? | Late-reacting normal tissues (about 3 Gy) and prostate cancer (about 1.5 Gy).
 Q: Name the four Rs of radiobiology. | Repair, repopulation, reoxygenation, redistribution.
 M1#physics-u35-15-q1: BED for 10 × 3 Gy with α/β = 10 is: | 39 Gy | 30 Gy | 60 Gy | 33 Gy | 30 × (1 + 0.3).
-M2#physics-u35-15-q2: Treatment gaps mainly hurt outcomes through: | Tumour repopulation | Reoxygenation | Repair | Redistribution | Surviving clonogens keep dividing.
+M2#physics-u35-15-q2: Treatment gaps mainly hurt outcomes through: | Tumour repopulation | Reoxygenation | Repair of damage | Redistribution | Surviving clonogens keep dividing.
 
 ## Image reconstruction
 S: Image reconstruction turns raw measurements, such as projections, k-space samples or coincidence counts, into images. The same mathematics of inverse problems underpins CT, PET, SPECT and MRI, from the Radon transform to iterative and deep-learning methods.
@@ -674,7 +674,7 @@ SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential P
 SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: Why is a ramp filter used in filtered back projection? | It removes the 1/r blurring caused by simple back projection.
 Q: What does the Fourier slice theorem state? | The Fourier transform of a projection is a central slice of the object's 2D Fourier transform.
-M1#physics-u35-16-q1: OSEM is an iterative method suited to: | Poisson-distributed emission data | Ultrasound echoes only | Plain radiographs | Optical photographs | It is maximum-likelihood for counts.
+M1#physics-u35-16-q1: OSEM is an iterative method suited to: | Poisson-distributed emission data | Ultrasound echo data only | Plain film radiographs | Optical photographs of tissue | It is maximum-likelihood for counts.
 M2#physics-u35-16-q2: Compressed sensing in MRI allows: | Undersampling k-space | Higher B_{0} | Ionising contrast | Removing gradients | Sparsity lets fewer samples suffice.
 
 ## Image registration and analysis
@@ -755,7 +755,7 @@ SRC: OpenStax, College Physics 2e, section 31.2 "Radiation Detection and Detecto
 SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: Why is NaI(Tl) used in gamma cameras? | Good light output and efficiency at 140 keV, and it can be grown in large crystals cheaply.
 Q: What does DQE measure? | How efficiently a detector preserves the signal-to-noise ratio of the incoming photons.
-M1#physics-u35-18-q1: Silicon photomultipliers replace: | Photomultiplier tubes | Collimators | Anodes | X-ray filters | They read scintillation light compactly, even in MRI fields.
+M1#physics-u35-18-q1: Silicon photomultipliers replace: | Photomultiplier tubes | Lead collimators | X-ray tube anodes | Aluminium X-ray filters | They read scintillation light compactly, even in MRI fields.
 M2#physics-u35-18-q2: Photon-counting CT detectors are typically made from: | CdTe or CZT | Lead | Air | Plastic scintillator | High-Z semiconductors.
 
 ## Optical medical imaging
@@ -795,7 +795,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: How does a pulse oximeter work? | It compares absorption of red and infrared light by oxygenated and deoxygenated haemoglobin during each pulse.
 Q: What sets OCT axial resolution? | The source's coherence length: broader bandwidth gives finer resolution.
 M1#physics-u35-19-q1: The tissue optical window lies around: | 650–950 nm | 200–300 nm | 10 μm | 1 mm | Lower absorption by haemoglobin and water.
-M2#physics-u35-19-q2: Photoacoustic imaging detects: | Ultrasound produced by absorbed light | Reflected light only | X-rays | Radio waves | Light in, sound out.
+M2#physics-u35-19-q2: Photoacoustic imaging detects: | Ultrasound produced by absorbed light | Reflected light only, like a camera | X-rays transmitted through tissue | Radio waves from excited nuclei | Light in, sound out.
 
 ## Functional imaging
 S: Functional imaging measures what tissue is doing rather than what it looks like: blood flow, metabolism, oxygenation, diffusion and neural activity. Functional MRI, PET, perfusion and diffusion imaging are vital in neuroscience, oncology and cardiology.
@@ -832,7 +832,7 @@ SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging
 SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: Why does neural activity raise the BOLD signal? | Blood flow overshoots oxygen demand, reducing paramagnetic deoxyhaemoglobin and lengthening T_{2}*.
 Q: What does a low ADC indicate? | Restricted diffusion, as in acute stroke or highly cellular tumours.
-M1#physics-u35-20-q1: Diffusion tensor tractography maps: | White-matter fibre tracts | Bone density | Blood glucose | Lung ventilation | Water diffuses along axons.
+M1#physics-u35-20-q1: Diffusion tensor tractography maps: | White-matter fibre tracts | Bone mineral density | Blood glucose levels | Lung ventilation | Water diffuses along axons.
 M2#physics-u35-20-q2: Which gives the best time resolution for brain activity? | MEG | fMRI | PET | Perfusion CT | MEG measures magnetic fields from neural currents in milliseconds.
 
 ## Quality assurance in medical physics
@@ -922,5 +922,5 @@ SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential P
 Q: What does IR(ME)R regulate? | Medical exposures of patients to ionising radiation.
 Q: What was the main lesson of Therac-25? | Software errors can kill; safety needs independent hardware interlocks and rigorous system design.
 M1#physics-u35-22-q1: Skin erythema in fluoroscopy is a: | Deterministic effect | Stochastic effect | Heritable effect | Psychological effect | It has a dose threshold.
-M2#physics-u35-22-q2: FMEA is used to: | Anticipate and rank failures before they happen | Calibrate dosimeters | Reconstruct images | Measure T_{1} | It is a prospective risk method.
+M2#physics-u35-22-q2: FMEA is used to: | Anticipate and rank failures before they happen | Calibrate ionisation chamber dosimeters | Reconstruct images from projection data | Measure T_{1} relaxation times in tissue | It is a prospective risk method.
 `;

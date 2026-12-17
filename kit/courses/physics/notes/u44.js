@@ -40,7 +40,7 @@ SRC: OpenStax, University Physics Volume 2, section 10.4 "Electrical Measuring I
 SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What is a transducer? | A device converting one physical quantity into another, usually an electrical signal.
 Q: Why use a Wheatstone bridge with strain gauges? | It converts tiny resistance changes into a measurable voltage and cancels common-mode effects like temperature.
-M1#physics-u44-01-q1: Hysteresis means the output: | Depends on whether input is rising or falling | Is perfectly linear | Has no noise | Drifts with time only | Path dependence.
+M1#physics-u44-01-q1: Hysteresis means the output: | Depends on whether input is rising or falling | Is perfectly linear across the whole range | Has no noise at any input level | Drifts slowly with time only | Path dependence.
 M2#physics-u44-01-q2: A platinum RTD's resistance changes by about: | 0.385% per K | 40 μV per K | 10% per K | Nothing | Pt100 standard.
 
 ## Precision measurement
@@ -84,7 +84,7 @@ SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standa
 SRC: Tiesinga E. et al., "CODATA recommended values of the fundamental physical constants: 2018", Reviews of Modern Physics 93:025010 | standard | 2021 | https://physics.nist.gov/cuu/Constants/
 Q: What is the Allan deviation used for? | Characterising frequency or signal stability versus averaging time, showing when drift dominates.
 Q: Which constant defines the kilogram since 2019? | The Planck constant h.
-M1#physics-u44-02-q1: Systematic errors are reduced by: | Changing methods and calibrating | Averaging more readings | Ignoring them | Adding noise | Not statistical.
+M1#physics-u44-02-q1: Systematic errors are reduced by: | Changing methods and calibrating | Averaging many more readings | Ignoring them in the analysis | Adding random noise to the data | Not statistical.
 M2#physics-u44-02-q2: A Kibble balance relates mass to: | Planck's constant | The speed of sound | Gravity only | Avogadro only | Electrical power and h.
 
 ## Vacuum technology
@@ -127,7 +127,7 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 Q: Why bake a UHV system? | To drive water and other adsorbed gases off surfaces so they can be pumped away.
 Q: How does a turbomolecular pump work? | Fast-spinning angled blades transfer momentum to gas molecules, directing them towards the exhaust.
 M1#physics-u44-03-q1: Monolayer formation time at 10^{-4} Pa is about: | 3 s | 3 ms | 3 hours | 3 years | 3 × 10^{-4}/P.
-M2#physics-u44-03-q2: Helium is used for leak detection because it: | Is light, inert and rare in air | Is heavy | Is reactive | Is cheap only | Penetrates small leaks, easy to detect.
+M2#physics-u44-03-q2: Helium is used for leak detection because it: | Is light, inert and rare in air | Is heavy, so it sinks into leaks | Is reactive, so it shows up chemically | Is cheap, which is its only advantage | Penetrates small leaks, easy to detect.
 
 ## Cryogenic systems
 S: Cryogenic systems cool apparatus to temperatures from 77 K down to microkelvin, where superconductivity, quantum effects and ultra-low noise appear. They are essential for MRI magnets, particle accelerators, quantum computers and sensitive detectors.
@@ -253,8 +253,8 @@ SRC: OpenStax, University Physics Volume 3, section 8.6 "Lasers" | secondary | 2
 SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What does M^{2} describe? | Beam quality relative to an ideal Gaussian beam (M^{2} = 1).
 Q: What is Q-switching? | Holding off lasing to store energy, then releasing it as an intense nanosecond pulse.
-M1#physics-u44-06-q1: Rayleigh range scales as: | w_{0}^{2}/λ | λ/w_{0} | w_{0} | λ^{2} | πw_{0}^{2}/λ.
-M2#physics-u44-06-q2: Class 4 lasers can: | Damage eyes and skin and start fires | Never harm | Only affect cameras | Be viewed safely | Highest hazard class.
+M1#physics-u44-06-q1: Rayleigh range scales as: | w_{0}^{2}/λ | λ/w_{0}^{2} | w_{0}/λ | λ^{2}/w_{0} | πw_{0}^{2}/λ.
+M2#physics-u44-06-q2: Class 4 lasers can: | Damage eyes and skin and start fires | Never harm anyone at normal powers | Only affect cameras, not people | Be viewed safely with the naked eye | Highest hazard class.
 
 ## Optical benches and alignment
 S: Optical benches provide stable, vibration-isolated platforms where lenses, mirrors and lasers are mounted and aligned. Careful alignment techniques make interferometers, microscopes and laser systems work at their theoretical limits.
@@ -297,7 +297,7 @@ SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is beam walking? | Iteratively adjusting two mirrors to make a beam travel along a desired axis.
 Q: What does a spatial filter do? | Removes high-spatial-frequency noise from a laser beam using a focusing lens and a pinhole.
 M1#physics-u44-07-q1: A Keplerian beam expander has lens spacing: | f_{1} + f_{2} | f_{1} − f_{2} | f_{1}f_{2} | 2f_{1} | Focal points coincide.
-M2#physics-u44-07-q2: Optical isolators protect lasers from: | Back-reflections | Heat | Vibration | Dust | Faraday rotation one-way.
+M2#physics-u44-07-q2: Optical isolators protect lasers from: | Back-reflections | Excess heat | Vibration | Dust on optics | Faraday rotation one-way.
 
 ## Spectroscopy
 S: Spectroscopy measures how matter absorbs, emits or scatters light as a function of wavelength. Each atom and molecule has a unique spectral fingerprint, so spectroscopy reveals composition, temperature, motion and structure from the lab bench to distant galaxies.
@@ -385,8 +385,8 @@ SRC: OpenStax, University Physics Volume 3, section 3.5 "The Michelson Interfero
 SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What does finesse describe? | The sharpness of Fabry–Pérot resonances: free spectral range divided by linewidth.
 Q: How long must path differences be to see fringes? | Within the coherence length λ^{2}/Δλ.
-M1#physics-u44-09-q1: Fringe visibility of 1 means: | Perfect coherence and equal intensities | No interference | Half intensity | Incoherent light | Full contrast.
-M2#physics-u44-09-q2: Surface flatness is tested with: | Fizeau interferometers | Geiger counters | Spectrometers | Thermocouples | Fringe patterns map height.
+M1#physics-u44-09-q1: Fringe visibility of 1 means: | Perfect coherence and equal intensities | No interference at all between beams | Half the intensity in each fringe | Completely incoherent light sources | Full contrast.
+M2#physics-u44-09-q2: Surface flatness is tested with: | Fizeau interferometers | Geiger counters | Grating spectrometers | Thermocouples | Fringe patterns map height.
 
 ## Microwave and radio-frequency measurement
 S: RF and microwave measurements characterise signals and components from kilohertz to hundreds of gigahertz. They are vital for communications, radar, accelerators, quantum computing and radio astronomy, using tools like vector network analysers and spectrum analysers.
@@ -431,7 +431,7 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 Q: What does S_{21} measure? | Forward transmission from port 1 to port 2.
 Q: Why does the first amplifier dominate system noise? | Later stages' noise is divided by the first stage's gain (Friis formula).
 M1#physics-u44-10-q1: 0 dBm corresponds to: | 1 mW | 1 W | 0 W | 1 μW | Reference power.
-M2#physics-u44-10-q2: A perfect match has: | Γ = 0, VSWR = 1 | Γ = 1 | VSWR = ∞ | Γ = −1 | No reflection.
+M2#physics-u44-10-q2: A perfect match has: | Γ = 0, VSWR = 1 | Γ = 1, VSWR = ∞ | Γ = −1, VSWR = ∞ | Γ = 1, VSWR = 1 | No reflection.
 
 ## Electronics and signal processing
 S: Electronics amplify, filter and digitise signals from sensors, while signal processing extracts information from noise. Op-amps, filters, ADCs and digital techniques like lock-in detection and Fourier analysis are core tools for every experimentalist.
@@ -473,7 +473,7 @@ SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge Uni
 SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: How does a lock-in amplifier work? | It multiplies the signal by a reference at the modulation frequency and low-pass filters, isolating the component at that frequency.
 Q: What is the gain–bandwidth product? | For an op-amp, gain times bandwidth is roughly constant.
-M1#physics-u44-11-q1: Johnson noise is reduced by: | Cooling and narrowing bandwidth | Increasing resistance | Raising temperature | Adding gain | ∝ √(TRB).
+M1#physics-u44-11-q1: Johnson noise is reduced by: | Cooling and narrowing bandwidth | Increasing the resistance used | Raising the temperature | Adding more amplifier gain | ∝ √(TRB).
 M2#physics-u44-11-q2: A 16-bit ADC has ideal SNR of about: | 98 dB | 16 dB | 48 dB | 160 dB | 6.02 × 16 + 1.76.
 
 ## Materials characterisation
@@ -517,7 +517,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: What does the Hall effect measure? | Carrier type, density and (with resistivity) mobility.
 Q: What does DSC detect? | Heat flow changes from phase transitions, melting, crystallisation and heat capacity.
 M1#physics-u44-12-q1: Four-point probes avoid errors from: | Contact resistance | Temperature | Light | Magnetic fields | Separate current and voltage contacts.
-M2#physics-u44-12-q2: XPS mainly probes: | The top few nanometres | Bulk centimetres | Nuclear spins | Grain size | Short photoelectron escape depth.
+M2#physics-u44-12-q2: XPS mainly probes: | The top few nanometres | The bulk, to centimetres deep | Nuclear spin states | The grain size of the bulk | Short photoelectron escape depth.
 
 ## Scanning probe microscopy
 S: Scanning probe microscopes image surfaces by scanning a sharp tip just above or on them, measuring currents, forces or other interactions. They resolve individual atoms, manipulate molecules and map electrical, magnetic and mechanical properties at the nanoscale.
@@ -561,8 +561,8 @@ SRC: OpenStax, University Physics Volume 3, section 7.6 "The Quantum Tunneling o
 SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why is STM so sensitive to height? | Tunnelling current depends exponentially on the gap.
 Q: Why can AFM image insulators? | It measures forces rather than electrical current.
-M1#physics-u44-13-q1: STS measures: | Local density of electronic states | Mass | Temperature | Magnetic moment only | dI/dV spectra.
-M2#physics-u44-13-q2: Tapping mode reduces: | Lateral forces that damage soft samples | Resolution | Scan speed | Noise only | Intermittent contact.
+M1#physics-u44-13-q1: STS measures: | Local density of electronic states | Mass of individual surface atoms | Local temperature of the surface | Magnetic moments only | dI/dV spectra.
+M2#physics-u44-13-q2: Tapping mode reduces: | Lateral forces that damage soft samples | The resolution of the final image | The speed of the scan across a sample | Electronic noise only, not forces | Intermittent contact.
 
 ## Electron microscopy
 S: Electron microscopes use beams of electrons, with wavelengths thousands of times shorter than light, to image materials and biological specimens down to individual atoms. SEM images surfaces; TEM looks through thin samples; cryo-EM determines protein structures.
@@ -694,7 +694,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: Why is deuteration useful in neutron scattering? | H and D scatter very differently, allowing contrast matching to highlight parts of a sample.
 Q: What does inelastic neutron scattering measure? | Excitation spectra such as phonons and magnons, S(Q, ω).
-M1#physics-u44-16-q1: Neutrons are sensitive to magnetism because they: | Have a magnetic moment | Are charged | Are massless | Emit light | Spin ½ moment.
+M1#physics-u44-16-q1: Neutrons are sensitive to magnetism because they: | Have a magnetic moment | Carry an electric charge | Are massless particles | Emit light when scattered | Spin ½ moment.
 M2#physics-u44-16-q2: The European Spallation Source is in: | Sweden | France | USA | Japan | Lund.
 
 ## Synchrotron methods
@@ -825,7 +825,7 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 Q: What is the uncertainty in N counts? | √N.
 Q: Why use thin-window probes? | To let short-range alpha and low-energy beta particles reach the detector.
 M1#physics-u44-19-q1: 2500 counts gives relative uncertainty: | 2% | 0.04% | 50% | 25% | 1/√2500.
-M2#physics-u44-19-q2: He-3 tubes detect: | Thermal neutrons | Alpha only | Gamma only | Muons | n + ^{3}He → p + t.
+M2#physics-u44-19-q2: He-3 tubes detect: | Thermal neutrons | Alpha particles only | Gamma rays only | Cosmic-ray muons | n + ^{3}He → p + t.
 
 ## Experimental control systems
 S: Control systems keep experiments at their set points: temperatures, positions, laser frequencies, beam orbits. Feedback loops measure, compare with targets and correct, while supervisory software coordinates instruments, interlocks and safety.
@@ -864,7 +864,7 @@ SRC: OpenStax, University Physics Volume 1, section 15.5 "Damped Oscillations" |
 Q: What does the integral term in PID do? | It eliminates steady-state error by accumulating past error.
 Q: What is EPICS? | A distributed control software framework used at accelerators and large experiments.
 M1#physics-u44-20-q1: Derivative action: | Damps overshoot | Removes offset | Increases noise sensitivity only | Has no effect | Responds to rate of change.
-M2#physics-u44-20-q2: Safety interlocks should be: | Independent of the control system | Software-only | Disabled during runs | Shared with PID loops | Fail-safe, separate.
+M2#physics-u44-20-q2: Safety interlocks should be: | Independent of the control system | Software-only, for flexibility | Disabled during experimental runs | Shared with the PID control loops | Fail-safe, separate.
 
 ## Automation and data acquisition
 S: Data acquisition (DAQ) systems capture signals from instruments, timestamp and store them, while automation runs experiments without constant human intervention. Good DAQ design ensures no important data are lost and every measurement is traceable.
@@ -905,7 +905,7 @@ SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edit
 Q: Why synchronise clocks across a DAQ system? | So events from different channels can be correlated in time.
 Q: What is HDF5? | A hierarchical data format for storing large scientific datasets with metadata.
 M1#physics-u44-21-q1: Doubling sample rate doubles: | Data rate | ADC resolution | Signal amplitude | Noise floor | Throughput.
-M2#physics-u44-21-q2: Bayesian optimisation in experiments helps: | Choose informative next measurements | Remove noise | Store data | Calibrate clocks | Efficient exploration.
+M2#physics-u44-21-q2: Bayesian optimisation in experiments helps: | Choose informative next measurements | Remove noise from existing data | Store large datasets efficiently | Calibrate clocks against standards | Efficient exploration.
 
 ## Laboratory safety and risk assessment
 S: Laboratory safety protects people, equipment and the environment from hazards such as lasers, high voltage, radiation, cryogens, chemicals and magnetic fields. Risk assessment identifies hazards, estimates risks and puts controls in place before work begins.
@@ -956,6 +956,6 @@ SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing 
 SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: What is the hierarchy of controls? | Elimination, substitution, engineering controls, administrative controls, then PPE.
 Q: Why must capacitors be discharged before maintenance? | They can store lethal energy long after power is switched off.
-M1#physics-u44-22-q1: The most effective control is: | Elimination | PPE | Signage | Training | Remove the hazard entirely.
+M1#physics-u44-22-q1: The most effective control is: | Elimination | PPE | Warning signs | Training | Remove the hazard entirely.
 M2#physics-u44-22-q2: Oxygen depletion monitors are used near: | Cryogen stores | Laser tables | Computers | Microscopes only | Boil-off displaces oxygen.
 `;

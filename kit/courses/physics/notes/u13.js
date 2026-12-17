@@ -101,7 +101,7 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 Q: How is free energy obtained from the canonical partition function? | F = −k_{B}T ln Z.
 Q: Why is the grand canonical ensemble convenient for quantum gases? | Particle number fluctuates, so occupation of each state can be treated independently.
 M1#physics-u13-03-q1: In the microcanonical ensemble, temperature is defined by: | 1/T = ∂S/∂E | T = ∂E/∂N | T = Z | T = −k_{B} ln Ω | From entropy.
-M2#physics-u13-03-q2: The high-T limit of a two-level system's mean energy is: | ε/2 | ε | 0 | ∞ | Both levels equally occupied.
+M2#physics-u13-03-q2: The high-T limit of a two-level system's mean energy is: | ε/2 | ε/4 | 0 | 2ε | Both levels equally occupied.
 
 ## Boltzmann distribution
 S: In thermal equilibrium at temperature T, the probability of finding a system in a state of energy E is proportional to e^{−E/k_{B}T}. Higher energy states are exponentially less populated, unless k_{B}T is comparable to the energy gap.
@@ -174,7 +174,7 @@ Q: What is the rms speed of gas molecules? | v_{rms} = √(3k_{B}T/m).
 Q: Why does the distribution start at zero for v = 0? | The number of velocity states grows as v^{2} (shells in velocity space).
 M1#physics-u13-05-q1: Doubling the absolute temperature multiplies v_{rms} by: | √2 | 2 | 4 | 1/√2 | ∝ √T.
 M2#physics-u13-05-q2: Which is largest? | v_{rms} | v_{p} | ⟨v⟩ | All equal | 1.22 vs 1 and 1.13.
-M2#physics-u13-05-q3: What does the Maxwell–Boltzmann distribution describe? | The spread of molecular speeds in a gas at one temperature | The pressure of a gas at different volumes | The speed of sound in a gas | The number of molecules in a mole | Collisions spread molecular speeds into a characteristic distribution.
+M2#physics-u13-05-q3: What does the Maxwell–Boltzmann distribution describe? | The spread of molecular speeds in a gas at one temperature | The pressure of a gas at different volumes and temperatures | The speed of sound in a gas at different temperatures | The spread of energies among the electrons in a metal | Collisions spread molecular speeds into a characteristic distribution.
 
 ## Partition functions
 S: The partition function Z is a weighted sum over all states. Once you have it, every thermodynamic quantity follows by differentiation: it encodes everything about a system in equilibrium.
@@ -211,7 +211,7 @@ SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic P
 Q: How do you get mean energy from Z? | ⟨E⟩ = −∂ln Z/∂β.
 Q: Why divide by N! for identical particles? | Swapping identical particles doesn't create a new state; omitting it gives the Gibbs paradox.
 M1#physics-u13-06-q1: For independent subsystems, partition functions: | Multiply | Add | Subtract | Are equal | Energies add, exponentials multiply.
-M2#physics-u13-06-q2: At very low T, Z approaches: | The ground-state degeneracy times e^{−βE_{0}} | Infinity | Zero always | The number of states | Only the ground state contributes.
+M2#physics-u13-06-q2: At very low T, Z approaches: | The ground-state degeneracy times e^{−βE_{0}} | Infinity, as every state becomes populated | Zero, whatever the ground-state degeneracy | The total number of available states | Only the ground state contributes.
 
 ## Entropy and probability
 S: Entropy measures how probable a macrostate is: the logarithm of its number of microstates. The second law is then simply the statement that systems move to more probable states.
@@ -246,7 +246,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: How is the second law explained statistically? | Systems evolve towards macrostates with more microstates, which are overwhelmingly more probable.
 Q: What distribution maximises entropy at fixed mean energy? | The Boltzmann distribution.
 M1#physics-u13-07-q1: For two independent systems, total entropy is: | S_{1} + S_{2} | S_{1}S_{2} | max(S_{1}, S_{2}) | ln(S_{1}S_{2}) | ln(Ω_{1}Ω_{2}).
-M2#physics-u13-07-q2: Gibbs entropy is largest when: | All states are equally probable | One state is certain | T = 0 | Energy is minimal | Uniform distribution.
+M2#physics-u13-07-q2: Gibbs entropy is largest when: | All states are equally probable | One state is certain to occur | The temperature is absolute zero | The energy is at its minimum | Uniform distribution.
 
 ## Multiplicity and state counting
 S: Multiplicity is the number of microstates in a macrostate. Counting states, with combinatorics or phase-space volumes, is how statistical mechanics turns microscopic models into entropy and temperature.
@@ -388,7 +388,7 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 Q: How does mean free path depend on pressure? | Inversely: λ ∝ 1/p at fixed T.
 Q: Why is gas viscosity independent of pressure? | More molecules carry momentum, but each travels proportionally less far between collisions.
 M1#physics-u13-11-q1: Halving gas pressure at constant T changes λ by: | ×2 | ×1/2 | ×4 | Unchanged | λ ∝ 1/n.
-M2#physics-u13-11-q2: The Knudsen number compares: | Mean free path to system size | Viscosity to inertia | Speed to sound speed | Heat to work | Kn = λ/L.
+M2#physics-u13-11-q2: The Knudsen number compares: | Mean free path to system size | Viscous forces to inertial forces | Flow speed to the speed of sound | Heat flow to work done | Kn = λ/L.
 
 ## Molecular speed distributions
 S: Molecular speeds in a gas follow the Maxwell–Boltzmann distribution, but what a measurement sees depends on how it samples them: molecules effusing through a hole, hitting a wall, or colliding are weighted towards faster ones.
@@ -423,7 +423,7 @@ SRC: OpenStax, University Physics Volume 2, section 2.4 "Distribution of Molecul
 SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What is the molecular flux on a wall? | Φ = ¼n⟨v⟩.
 Q: Why are escaping molecules on average more energetic than those in the gas? | Faster molecules reach the hole more often (flux weighting).
-M1#physics-u13-12-q1: Graham's law says effusion rate is proportional to: | 1/√m | m | √m | 1/m | Lighter effuse faster.
+M1#physics-u13-12-q1: Graham's law says effusion rate is proportional to: | 1/√m | 1/m | √m | 1/m² | Lighter effuse faster.
 M2#physics-u13-12-q2: Doppler broadening of a spectral line increases with: | Temperature | Mass | Density only | Magnetic field | Width ∝ √(T/m).
 M2#physics-u13-12-q3: As a gas is heated, what happens to the peak of its speed distribution? | It moves to higher speed and gets lower | It moves to lower speed and gets higher | It stays in the same place | It splits into two peaks | Higher temperature means faster molecules spread over a wider range of speeds.
 
@@ -570,8 +570,8 @@ SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic P
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What is the condition for quantum degeneracy? | nλ^{3} ≳ 1: interparticle spacing comparable to the thermal de Broglie wavelength.
 Q: What is a Feshbach resonance used for? | Tuning the interaction strength between ultracold atoms with a magnetic field.
-M1#physics-u13-16-q1: Optical lattices are made with: | Standing waves of laser light | Crystals | Magnets only | Electric wires | Periodic light potentials.
-M2#physics-u13-16-q2: Ultracold gases are quantum because: | Their temperature is very low, making λ large | They're very dense | They're charged | They're hot | λ ∝ 1/√T.
+M1#physics-u13-16-q1: Optical lattices are made with: | Standing waves of laser light | Periodic arrays of real crystals | Arrays of permanent magnets only | Grids of charged electric wires | Periodic light potentials.
+M2#physics-u13-16-q2: Ultracold gases are quantum because: | Their temperature is very low, making λ large | They're very dense, so atoms overlap anyway | They're electrically charged, so they repel | They're hot, so atoms move at quantum speeds | λ ∝ 1/√T.
 
 ## Degenerate matter
 S: Degenerate matter is so dense that the Pauli exclusion principle, not temperature, provides most of its pressure. It makes up white dwarfs and neutron stars and sets limits on how massive they can be.
@@ -607,7 +607,7 @@ SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic P
 SRC: Carroll B.W. and Ostlie D.A., An Introduction to Modern Astrophysics, 2nd edition, Pearson | secondary | 2007
 Q: What is the Chandrasekhar limit? | About 1.4 solar masses, the maximum mass of a white dwarf supported by electron degeneracy pressure.
 Q: Why do more massive white dwarfs have smaller radii? | Greater gravity compresses them until the higher degeneracy pressure balances it.
-M1#physics-u13-17-q1: Degeneracy pressure arises from: | The Pauli exclusion principle | Thermal motion | Radiation | Magnetic fields | Fermions can't share states.
+M1#physics-u13-17-q1: Degeneracy pressure arises from: | The Pauli exclusion principle | Thermal motion of the particles | Radiation pressure of photons | Strong internal magnetic fields | Fermions can't share states.
 M2#physics-u13-17-q2: Neutron stars have radii of about: | 12 km | 6000 km | 1 km | 700 000 km | Extremely compact.
 
 ## Blackbody radiation
@@ -643,7 +643,7 @@ SRC: OpenStax, University Physics Volume 3, section 6.1 "Blackbody Radiation" | 
 SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: What problem did Planck's quantum hypothesis solve? | The ultraviolet catastrophe in the classical theory of blackbody radiation.
 Q: State Wien's displacement law. | λ_{max}T = 2.9 × 10^{-3} m K.
-M1#physics-u13-18-q1: Doubling a blackbody's temperature multiplies its emitted power by: | 16 | 2 | 4 | 8 | T^{4}.
+M1#physics-u13-18-q1: Doubling a blackbody's temperature multiplies its emitted power by: | 16 | 32 | 4 | 8 | T^{4}.
 M2#physics-u13-18-q2: The CMB peaks in the: | Microwave region | Visible | X-ray | Radio below 1 MHz | 2.7 K ⇒ ~1 mm.
 
 ## Fluctuations and correlations
@@ -678,7 +678,7 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 Q: What does the fluctuation–dissipation theorem relate? | Spontaneous fluctuations in equilibrium to the dissipative response of the system.
 Q: What happens to the correlation length at a critical point? | It diverges.
 M1#physics-u13-19-q1: Einstein's relation D = μk_{B}T links: | Diffusion and mobility | Energy and mass | Pressure and volume | Heat and work | Fluctuation–dissipation.
-M2#physics-u13-19-q2: Johnson noise increases with: | Temperature and resistance | Current | Capacitance | Frequency only | ⟨V^{2}⟩ = 4k_{B}TRΔf.
+M2#physics-u13-19-q2: Johnson noise increases with: | Temperature and resistance | Current through the resistor | Capacitance of the circuit | Frequency only, not temperature | ⟨V^{2}⟩ = 4k_{B}TRΔf.
 
 ## Phase transitions
 S: Statistical mechanics explains phase transitions as collective behaviour: interactions between many particles produce sudden changes in macroscopic order. Mean-field theories capture the basics; fluctuations make critical behaviour subtle.
@@ -712,7 +712,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: What is mean-field theory? | Approximating interactions by an average field produced by all other particles.
 Q: What is the Landau free energy? | An expansion of free energy in powers of the order parameter, consistent with symmetry.
 M1#physics-u13-20-q1: Mean-field theory predicts the magnetisation exponent β = : | 1/2 | 1/3 | 1 | 0 | m ∝ (T_{c} − T)^{1/2}.
-M2#physics-u13-20-q2: The 1D Ising model has a phase transition at: | No finite temperature | T = 1 K | Any T | Only in a field | Fluctuations destroy order in 1D.
+M2#physics-u13-20-q2: The 1D Ising model has a phase transition at: | No finite temperature | T = 1 K exactly | Any temperature at all | Only in an applied field | Fluctuations destroy order in 1D.
 
 ## Critical phenomena
 S: Near a continuous phase transition, physical quantities follow power laws in the distance from the critical point, with exponents that are the same for whole classes of different systems. This universality is one of the deepest results of statistical physics.
@@ -746,7 +746,7 @@ SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | second
 Q: What is universality? | Different systems with the same dimension and symmetry share the same critical exponents.
 Q: Which universality class contains the liquid–gas critical point? | The 3D Ising class.
 M1#physics-u13-21-q1: At a critical point the correlation length is: | Infinite | Zero | One lattice spacing | Constant | Scale invariance.
-M2#physics-u13-21-q2: Critical exponents depend on: | Dimension and order-parameter symmetry | The material's chemistry | The critical temperature | The sample size | Universality.
+M2#physics-u13-21-q2: Critical exponents depend on: | Dimension and order-parameter symmetry | The material's detailed chemistry | The value of the critical temperature | The size and shape of the sample | Universality.
 
 ## Ising model
 S: The Ising model places spins that can point up or down on a lattice, with neighbouring spins preferring to align. It's the simplest model of a phase transition and a workhorse for studying magnets, alloys, neural networks and opinion dynamics.
@@ -849,8 +849,8 @@ SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic P
 SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What connects statistical field theory to quantum field theory? | Wick rotation to imaginary time maps quantum amplitudes to Boltzmann weights.
 Q: What is the upper critical dimension for the Ising universality class? | Four.
-M1#physics-u13-24-q1: Lattice QCD calculations use: | Monte Carlo on a Euclidean (imaginary-time) lattice | Perturbation theory only | Experiment only | Classical mechanics | Statistical-mechanics methods.
-M2#physics-u13-24-q2: The φ^{4} term represents: | Interactions between field fluctuations | Kinetic energy | External field | Temperature | Non-Gaussian coupling.
+M1#physics-u13-24-q1: Lattice QCD calculations use: | Monte Carlo on a Euclidean (imaginary-time) lattice | Perturbation theory in the strong coupling only | Direct experimental input for every quantity | Classical mechanics of point-like quarks | Statistical-mechanics methods.
+M2#physics-u13-24-q2: The φ^{4} term represents: | Interactions between field fluctuations | The kinetic energy of the field | An external applied field | The temperature of the system | Non-Gaussian coupling.
 
 ## Monte Carlo methods
 S: Monte Carlo methods use random sampling to estimate averages in systems with too many states to enumerate. The Metropolis algorithm samples states with Boltzmann probabilities, making it the standard tool for simulating thermal systems.
@@ -924,6 +924,6 @@ SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | sec
 SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: What is the Langevin equation? | An equation of motion with a friction force plus a random fluctuating force, describing Brownian motion.
 Q: What do Green–Kubo relations give? | Transport coefficients from time integrals of equilibrium correlation functions.
-M1#physics-u13-26-q1: Boltzmann's H-theorem shows: | Entropy increases in a dilute gas | Energy decreases | Momentum is not conserved | Temperature is constant | With molecular chaos.
-M2#physics-u13-26-q2: Mean square displacement in diffusion grows: | Linearly with time | Quadratically | Exponentially | Not at all | ⟨x^{2}⟩ = 2Dt.
+M1#physics-u13-26-q1: Boltzmann's H-theorem shows: | Entropy increases in a dilute gas | Energy decreases in an isolated gas | Momentum is not conserved in collisions | Temperature stays constant in a gas | With molecular chaos.
+M2#physics-u13-26-q2: Mean square displacement in diffusion grows: | Linearly with time | Quadratically with time | Exponentially with time | Not at all with time | ⟨x^{2}⟩ = 2Dt.
 `;

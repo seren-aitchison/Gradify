@@ -38,8 +38,8 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a particle in QFT? | A quantised excitation of a field mode.
 Q: What is the Unruh effect? | An accelerating observer perceives the vacuum as a thermal bath at T = ħa/(2πck_{B}).
-M1#physics-u42-01-q1: Each free-field momentum mode behaves like: | A harmonic oscillator | A free particle | A spin-½ system | A rigid rotor | Quantised amplitudes.
-M2#physics-u42-01-q2: Microcausality means field operators: | Commute at spacelike separation | Never commute | Are classical | Vanish | No faster-than-light signalling.
+M1#physics-u42-01-q1: Each free-field momentum mode behaves like: | A harmonic oscillator | A free point particle | A spin-½ two-level system | A quantum rigid rotor | Quantised amplitudes.
+M2#physics-u42-01-q2: Microcausality means field operators: | Commute at spacelike separation | Never commute with each other | Are classical numbers | Vanish at spacelike separation | No faster-than-light signalling.
 
 ## Creation and annihilation operators
 S: Creation and annihilation operators add or remove a quantum of a field mode. They build every multi-particle state from the vacuum, encode statistics through their commutation rules, and make interactions look like particles being absorbed and emitted.
@@ -81,7 +81,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: What does the number operator a^{†}a measure? | The number of quanta in that mode.
 Q: Why are fermion states antisymmetric? | Fermion creation operators anticommute.
 M1#physics-u42-02-q1: a|0⟩ equals: | 0 | |1⟩ | |0⟩ | √2|0⟩ | Annihilating the vacuum gives zero.
-M2#physics-u42-02-q2: Second quantisation is used in: | Condensed matter and quantum optics | Only cosmology | Classical mechanics | Thermodynamics only | Same Fock-space tools.
+M2#physics-u42-02-q2: Second quantisation is used in: | Condensed matter and quantum optics | Cosmology only, for the early universe | Classical mechanics of many particles | Equilibrium thermodynamics only | Same Fock-space tools.
 
 ## Canonical quantisation
 S: Canonical quantisation turns a classical field theory into a quantum one by promoting fields and conjugate momenta to operators with equal-time commutation relations. Expanding in modes then reveals particles as quanta.
@@ -162,7 +162,7 @@ SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton Universi
 SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What are Grassmann variables used for? | Representing fermion fields in path integrals; they anticommute.
 Q: What are Faddeev–Popov ghosts? | Unphysical fields introduced by gauge fixing in non-abelian path integrals.
-M1#physics-u42-04-q1: Correlation functions are obtained by: | Differentiating Z[J] with respect to J | Integrating over J | Setting J to infinity | Squaring Z | Functional derivatives.
+M1#physics-u42-04-q1: Correlation functions are obtained by: | Differentiating Z[J] with respect to J | Integrating Z[J] over all sources J | Setting the source J to infinity | Squaring the generating functional Z | Functional derivatives.
 M2#physics-u42-04-q2: Euclidean path integrals relate QFT to: | Statistical mechanics | Classical optics | Celestial mechanics | Chemistry | Partition functions.
 
 ## Propagators
@@ -205,7 +205,7 @@ SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton Universi
 Q: What sets the range of a force mediated by a massive particle? | The Compton wavelength ħ/(mc).
 Q: What does the iε in the propagator do? | Selects causal (Feynman) boundary conditions.
 M1#physics-u42-05-q1: Massless exchange produces a potential: | ∝ 1/r | ∝ e^{−mr}/r | Constant | ∝ r | Long range.
-M2#physics-u42-05-q2: The pole of a propagator is at: | p^{2} = m^{2} (physical mass) | p = 0 | Infinite momentum | Negative energy only | Physical particle.
+M2#physics-u42-05-q2: The pole of a propagator is at: | p^{2} = m^{2} (physical mass) | p = 0 (particle at rest) | p → ∞ (infinite momentum) | p^{2} = −m^{2} (tachyonic mass) | Physical particle.
 
 ## Feynman rules
 S: Feynman rules translate diagrams into mathematical expressions for scattering amplitudes. Each line, vertex and loop contributes a specific factor derived from the Lagrangian, so computing a process becomes systematic bookkeeping.
@@ -286,8 +286,8 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What does unitarity of the S-matrix guarantee? | Probabilities sum to one; it implies the optical theorem.
 Q: What is the Parke–Taylor formula? | A compact expression for maximally helicity-violating gluon amplitudes.
-M1#physics-u42-07-q1: The Mandelstam variable s is: | The squared centre-of-mass energy | Momentum transfer | Spin | Scattering angle | (p_{1} + p_{2})^{2}.
-M2#physics-u42-07-q2: Double copy relates: | Gravity amplitudes to gauge-theory amplitudes squared | QED to QCD | Leptons to quarks | Bosons to fermions | Gravity ~ (gauge)^{2}.
+M1#physics-u42-07-q1: The Mandelstam variable s is: | The squared centre-of-mass energy | The squared momentum transfer | The total spin of the system | The scattering angle in the CM frame | (p_{1} + p_{2})^{2}.
+M2#physics-u42-07-q2: Double copy relates: | Gravity amplitudes to gauge-theory amplitudes squared | QED amplitudes to QCD amplitudes at high energy | Lepton masses to quark masses in each generation | Boson amplitudes to fermion amplitudes by supersymmetry | Gravity ~ (gauge)^{2}.
 
 ## Perturbation theory
 S: Perturbation theory in QFT expands amplitudes in powers of small couplings, with each order corresponding to Feynman diagrams with more vertices and loops. It has given the most precise agreement between theory and experiment in all of science.
@@ -327,7 +327,7 @@ SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton Universi
 Q: What does Wick's theorem do? | Expresses time-ordered products of free fields as sums of products of propagators.
 Q: What does the LSZ formula connect? | Correlation functions to scattering amplitudes.
 M1#physics-u42-08-q1: Schwinger's one-loop result for a_{e} is: | α/2π | α | α^{2} | 2π/α | ~0.00116.
-M2#physics-u42-08-q2: Perturbative QCD fails at: | Low energies (~1 GeV) | High energies | All energies | Only in QED | Coupling becomes large.
+M2#physics-u42-08-q2: Perturbative QCD fails at: | Low energies (~1 GeV) | High energies (~1 TeV) | All energies equally | Only in QED, not QCD | Coupling becomes large.
 
 ## Divergences and regularisation
 S: Loop diagrams in QFT often give infinite integrals because virtual particles can have arbitrarily large momenta. Regularisation temporarily makes these integrals finite so they can be handled consistently, before renormalisation removes dependence on the regulator.
@@ -448,7 +448,7 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a Ward identity? | A relation from gauge invariance, e.g. q_{μ}M^{μ} = 0, constraining amplitudes.
 Q: What is a Wilson loop? | The trace of the path-ordered exponential of the gauge field around a closed loop, a gauge-invariant observable.
-M1#physics-u42-11-q1: Elitzur's theorem states that local gauge symmetry: | Cannot be spontaneously broken | Is always broken | Is global | Has no observables | Only global symmetries break.
+M1#physics-u42-11-q1: Elitzur's theorem states that local gauge symmetry: | Cannot be spontaneously broken | Is always spontaneously broken | Is really a global symmetry | Has no physical observables | Only global symmetries break.
 M2#physics-u42-11-q2: BRST symmetry ensures: | Only physical states contribute | Ghosts are physical | Charge is not conserved | Gauge bosons are massive | Unitarity in gauge theories.
 
 ## Quantum electrodynamics
@@ -488,7 +488,7 @@ SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VC
 Q: What is the Lamb shift? | A small splitting of hydrogen's 2S and 2P levels caused by QED vacuum effects.
 Q: What is the fine-structure constant's value? | α ≈ 1/137.036.
 M1#physics-u42-12-q1: Bhabha scattering is: | e^{+}e^{−} → e^{+}e^{−} | e^{−}e^{−} → e^{−}e^{−} | eγ → eγ | γγ → γγ | Electron–positron elastic scattering.
-M2#physics-u42-12-q2: The electron g − 2 is used to determine: | The fine-structure constant | Electron mass | Proton radius | Speed of light | Most precise α.
+M2#physics-u42-12-q2: The electron g − 2 is used to determine: | The fine-structure constant | The electron's rest mass | The proton's charge radius | The speed of light in vacuum | Most precise α.
 
 ## Quantum chromodynamics
 S: Quantum chromodynamics is the SU(3) gauge theory of quarks and gluons, describing the strong force that binds quarks into protons, neutrons and other hadrons. It shows asymptotic freedom at high energies and confinement at low energies.
@@ -530,7 +530,7 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 Q: What is confinement? | Quarks and gluons cannot be isolated; only colour-neutral hadrons exist freely.
 Q: What fraction of proton mass comes from Higgs-generated quark masses? | About 1%; the rest is QCD energy.
 M1#physics-u42-13-q1: Gluons interact with each other because: | SU(3) is non-abelian | They are massive | They carry electric charge | QCD is abelian | f^{abc} ≠ 0.
-M2#physics-u42-13-q2: Quark–gluon plasma forms at temperatures around: | 150 MeV (~2 × 10^{12} K) | 1 eV | 1 keV | 1 TeV only | Lattice QCD crossover.
+M2#physics-u42-13-q2: Quark–gluon plasma forms at temperatures around: | 150 MeV (~2 × 10^{12} K) | 1 eV (~1.2 × 10^{4} K) | 1 keV (~1.2 × 10^{7} K) | 1 TeV (~1.2 × 10^{16} K) | Lattice QCD crossover.
 
 ## Electroweak theory
 S: Electroweak theory unifies electromagnetism and the weak force in an SU(2) × U(1) gauge theory. Developed by Glashow, Weinberg and Salam, it predicted neutral currents and the W and Z bosons, all confirmed experimentally.
@@ -573,7 +573,7 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What is the weak mixing angle? | θ_{W}, describing how W^{3} and B mix into Z and γ; sin^{2}θ_{W} ≈ 0.231.
 Q: How did LEP show there are three light neutrinos? | From the Z boson's invisible decay width.
-M1#physics-u42-14-q1: Weak charged currents couple only to: | Left-handed fermions (and right-handed antifermions) | Right-handed fermions | Photons | Gluons | V − A structure.
+M1#physics-u42-14-q1: Weak charged currents couple only to: | Left-handed fermions (and right-handed antifermions) | Right-handed fermions (and left-handed antifermions) | Fermions of both handedness with equal strength | Right-handed fermions and right-handed antifermions | V − A structure.
 M2#physics-u42-14-q2: Neutral currents were discovered in: | 1973 | 1983 | 2012 | 1956 | Gargamelle at CERN.
 
 ## Spontaneous symmetry breaking
@@ -614,7 +614,7 @@ SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton Universi
 Q: Why are pions so light? | They are approximate Goldstone bosons of spontaneously broken chiral symmetry.
 Q: What does the Mermin–Wagner theorem state? | Continuous symmetries can't be spontaneously broken at finite temperature in 2D systems with short-range interactions.
 M1#physics-u42-15-q1: The number of Goldstone bosons equals: | Number of broken generators | Number of unbroken generators | Always one | Zero | dim G − dim H.
-M2#physics-u42-15-q2: SSB requires: | Infinitely many degrees of freedom | A single particle | Zero temperature only | Gauge fields | No tunnelling between vacua.
+M2#physics-u42-15-q2: SSB requires: | Infinitely many degrees of freedom | A single isolated quantum particle | Zero temperature, and no other condition | Gauge fields to be present in the theory | No tunnelling between vacua.
 
 ## Higgs mechanism
 S: The Higgs mechanism gives mass to the W and Z bosons through spontaneous breaking of electroweak gauge symmetry by the Higgs field. It also gives quarks and charged leptons their masses, and its remaining excitation, the Higgs boson, was discovered at CERN in 2012.
@@ -696,7 +696,7 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 Q: What does the Weinberg operator explain? | Small neutrino masses from new physics at a very high scale.
 Q: What is matching? | Fixing EFT coefficients by requiring agreement with the full theory at the heavy scale.
 M1#physics-u42-17-q1: A dimension-8 operator is suppressed by: | 1/Λ^{4} | 1/Λ^{2} | 1/Λ | Λ^{4} | d − 4 = 4.
-M2#physics-u42-17-q2: SMEFT is a: | Bottom-up EFT for new physics beyond the Standard Model | Lattice method | Gravity theory | Fermi theory | Parametrises unknown heavy physics.
+M2#physics-u42-17-q2: SMEFT is a: | Bottom-up EFT for new physics beyond the Standard Model | Lattice method for computing hadron masses in QCD | Candidate quantum theory of gravity at the Planck scale | Version of Fermi's four-fermion theory of beta decay | Parametrises unknown heavy physics.
 
 ## Renormalisation group
 S: The renormalisation group describes how a theory's couplings and effective description change with the scale at which it is probed. It explains asymptotic freedom, universality of critical phenomena and why low-energy physics is insensitive to short-distance details.
@@ -736,8 +736,8 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is a relevant operator? | One whose effect grows at long distances (low energies).
 Q: What explains universality in critical phenomena? | Different systems flow to the same RG fixed point.
-M1#physics-u42-18-q1: Asymptotic freedom corresponds to: | A UV fixed point at zero coupling | An IR fixed point | No fixed point | Infinite coupling | Coupling → 0 at high energy.
-M2#physics-u42-18-q2: The Wilson–Fisher fixed point describes: | Critical phenomena in d < 4 | QED | Black holes | Fermi liquids | ε-expansion.
+M1#physics-u42-18-q1: Asymptotic freedom corresponds to: | A UV fixed point at zero coupling | An IR fixed point at zero coupling | No fixed point at any coupling | A UV fixed point at infinite coupling | Coupling → 0 at high energy.
+M2#physics-u42-18-q2: The Wilson–Fisher fixed point describes: | Critical phenomena in d < 4 | QED at high energies | Black hole thermodynamics | Landau Fermi liquids | ε-expansion.
 
 ## Anomalies
 S: An anomaly is a classical symmetry broken by quantum effects. Anomalies explain why the neutral pion decays into two photons, constrain which particles can exist in the Standard Model, and underpin topological phenomena in condensed matter.
@@ -776,7 +776,7 @@ SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton Universi
 Q: What does the chiral anomaly explain? | The decay π^{0} → γγ and its rate, which confirms three quark colours.
 Q: What is the trace anomaly? | Quantum breaking of scale invariance, related to running couplings.
 M1#physics-u42-19-q1: Gauge anomalies must: | Cancel | Be large | Be ignored | Give mass | Otherwise the theory is inconsistent.
-M2#physics-u42-19-q2: Weyl semimetals show the chiral anomaly as: | Negative longitudinal magnetoresistance | Superconductivity | Ferromagnetism | Optical transparency | Charge pumping between Weyl nodes.
+M2#physics-u42-19-q2: Weyl semimetals show the chiral anomaly as: | Negative longitudinal magnetoresistance | Superconductivity below a critical field | Ferromagnetic order at low temperature | Optical transparency in a magnetic field | Charge pumping between Weyl nodes.
 
 ## Non-Abelian gauge theories
 S: Non-Abelian gauge theories, or Yang–Mills theories, use symmetry groups whose transformations don't commute. Their gauge bosons carry charge and interact with each other, producing the rich behaviour of the strong and weak forces, including asymptotic freedom and confinement.
@@ -816,8 +816,8 @@ SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Ad
 SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is the Yang–Mills mass gap problem? | Proving that quantum Yang–Mills theory has a positive lower bound on particle masses; a Millennium Prize problem.
 Q: What do instantons describe? | Tunnelling between topologically distinct gauge vacua.
-M1#physics-u42-20-q1: Gluon self-interaction vertices include: | Three- and four-gluon vertices | Only quark–gluon | No vertices | Photon–gluon | From the commutator term.
-M2#physics-u42-20-q2: Large-N expansions organise diagrams by: | Topology (genus) | Energy only | Spin | Charge | 't Hooft's insight.
+M1#physics-u42-20-q1: Gluon self-interaction vertices include: | Three- and four-gluon vertices | Only quark–gluon vertices | No self-interaction vertices | Photon–gluon vertices only | From the commutator term.
+M2#physics-u42-20-q2: Large-N expansions organise diagrams by: | Topology (genus) | Energy only | Total spin | Electric charge | 't Hooft's insight.
 
 ## Lattice field theory
 S: Lattice field theory discretises spacetime into a grid so quantum field theories can be computed numerically from first principles. Lattice QCD computes hadron masses, decay constants and the properties of hot quark matter, where perturbation theory fails.
@@ -900,5 +900,5 @@ SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton Universi
 Q: What is a Bogoliubov transformation? | A linear relation between different observers' creation and annihilation operators that mixes particles and antiparticles.
 Q: How does inflation seed galaxies? | Quantum fluctuations of fields are stretched to cosmic scales, becoming density perturbations.
 M1#physics-u42-22-q1: Hawking temperature is inversely proportional to: | Black hole mass | Surface area | Spin squared | Charge | T ∝ 1/M.
-M2#physics-u42-22-q2: The information paradox concerns: | Whether black hole evaporation preserves unitarity | Light speed | Dark matter | Neutrino mass | Page curve.
+M2#physics-u42-22-q2: The information paradox concerns: | Whether black hole evaporation preserves unitarity | Whether light can escape from inside the horizon | Whether black holes are made of dark matter | Whether neutrinos falling in carry away mass | Page curve.
 `;

@@ -122,7 +122,7 @@ SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | sec
 Q: Why use selective coatings? | High solar absorption with low thermal emission reduces heat loss.
 Q: What advantage does CSP have over PV? | Cheap thermal storage allows electricity after sunset.
 M1#physics-u46-03-q1: Power towers commonly store heat in: | Molten salt | Water ice | Lithium batteries | Compressed air | ~565 °C.
-M2#physics-u46-03-q2: Collector efficiency falls as: | Temperature difference rises | Sunlight rises | Glazing improves | Wind falls | Heat losses grow.
+M2#physics-u46-03-q2: Collector efficiency falls as: | Temperature difference rises | Incident sunlight rises | The glazing improves | The wind speed falls | Heat losses grow.
 
 ## Wind energy
 S: Wind turbines convert the kinetic energy of moving air into electricity. Power rises with the cube of wind speed and the square of blade length, so modern turbines are huge and sited where winds are strong, increasingly offshore.
@@ -285,7 +285,7 @@ SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | sec
 Q: What fraction of Earth's heat flow comes from radioactive decay? | About half.
 Q: What is a binary-cycle geothermal plant? | One that uses moderate-temperature water to vaporise a low-boiling working fluid driving the turbine.
 M1#physics-u46-07-q1: The average geothermal gradient is about: | 25–30 K km^{-1} | 1 K km^{-1} | 300 K km^{-1} | 1000 K km^{-1} | Typical continental crust.
-M2#physics-u46-07-q2: Enhanced geothermal systems involve: | Fracturing hot dry rock | Burning fuel | Solar panels | Wind turbines | Creating artificial reservoirs.
+M2#physics-u46-07-q2: Enhanced geothermal systems involve: | Fracturing hot dry rock | Burning fossil fuel underground | Solar panels over the wells | Wind turbines above the site | Creating artificial reservoirs.
 
 ## Nuclear fission energy
 S: Nuclear fission power splits heavy nuclei like uranium-235, releasing about 200 MeV per fission, millions of times more energy per kilogram than burning fuel. Fission plants provide about 9% of world electricity with very low carbon emissions.
@@ -328,7 +328,7 @@ SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why is a moderator used in thermal reactors? | To slow neutrons to energies where U-235 fission is much more likely.
 Q: Why do delayed neutrons matter? | They slow reactor response enough to allow mechanical control.
 M1#physics-u46-08-q1: Typical PWR fuel enrichment is: | 3–5% U-235 | 90% U-235 | 0.7% | 50% | Low-enriched uranium.
-M2#physics-u46-08-q2: Most fission energy appears as: | Fragment kinetic energy | Neutrinos | Gamma rays | Light | ~80%.
+M2#physics-u46-08-q2: Most fission energy appears as: | Fragment kinetic energy | Neutrinos and antineutrinos | Prompt gamma rays | Visible light | ~80%.
 
 ## Nuclear fusion energy
 S: Fusion power aims to reproduce the Sun's energy source on Earth by fusing light nuclei, mainly deuterium and tritium, at temperatures above 100 million kelvin. Fuel is abundant and there's no long-lived high-level waste, but sustaining net energy gain is a huge challenge.
@@ -370,7 +370,7 @@ SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd editio
 Q: What is the Lawson criterion? | A minimum triple product of density, temperature and confinement time needed for net fusion energy.
 Q: Why is lithium needed for D–T fusion? | To breed tritium, which is scarce and radioactive.
 M1#physics-u46-09-q1: D–T fusion releases: | 17.6 MeV | 200 MeV | 1 MeV | 931 MeV | Per reaction.
-M2#physics-u46-09-q2: Tokamaks confine plasma with: | Magnetic fields | Lasers | Gravity | Walls only | Toroidal and poloidal fields.
+M2#physics-u46-09-q2: Tokamaks confine plasma with: | Magnetic fields | Laser beams | Gravity | Solid walls only | Toroidal and poloidal fields.
 
 ## Hydrogen energy systems
 S: Hydrogen is an energy carrier, not a source: it must be produced using energy, then stored, transported and converted back. It could decarbonise steel, fertiliser, shipping and seasonal storage, but round-trip losses mean electricity is usually better used directly where possible.
@@ -493,7 +493,7 @@ SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | sec
 Q: What is the SEI? | The solid electrolyte interphase, a passivating film on the anode formed by electrolyte decomposition.
 Q: Why is LFP popular for grid and some EVs? | It is safer, cheaper and longer-lived, though with lower energy density.
 M1#physics-u46-12-q1: A 1C rate discharges a battery in: | 1 hour | 1 minute | 10 hours | 1 day | Definition of C-rate.
-M2#physics-u46-12-q2: Thermal runaway is: | Self-heating chain reactions in a cell | Normal operation | Cooling failure only | A charging method | Cascading exothermic reactions.
+M2#physics-u46-12-q2: Thermal runaway is: | Self-heating chain reactions in a cell | Normal operation at full load | A failure of external cooling only | A fast-charging method | Cascading exothermic reactions.
 
 ## Supercapacitors
 S: Supercapacitors store energy electrostatically at electrode–electrolyte interfaces, delivering power quickly and surviving hundreds of thousands of cycles. They complement batteries where bursts of power, fast charging and long life matter more than energy density.
@@ -533,7 +533,7 @@ SRC: OpenStax, University Physics Volume 2, section 8.3 "Energy Stored in a Capa
 SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Why do supercapacitors have huge capacitance? | Enormous electrode surface area and nanometre charge separation.
 Q: What is a Ragone plot? | A chart of specific energy versus specific power for storage technologies.
-M1#physics-u46-13-q1: Supercapacitor cycle life is typically: | Over 100 000 cycles | 500 cycles | 10 cycles | 1 cycle | Electrostatic, no chemical change.
+M1#physics-u46-13-q1: Supercapacitor cycle life is typically: | Over 100 000 cycles | About 500 cycles | About 10 cycles | About 1 000 cycles | Electrostatic, no chemical change.
 M2#physics-u46-13-q2: Doubling voltage multiplies stored energy by: | 4 | 2 | 8 | √2 | ½CV^{2}.
 
 ## Thermoelectric energy conversion
@@ -576,8 +576,8 @@ SRC: OpenStax, University Physics Volume 2, section 4.2 "Heat Engines" | seconda
 SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is the Seebeck effect? | Generation of voltage from a temperature difference across a material.
 Q: What powers Voyager? | Radioisotope thermoelectric generators using Pu-238 decay heat.
-M1#physics-u46-14-q1: A high ZT requires: | High S and σ, low κ | High κ | Low S | Metals only | Phonon glass, electron crystal.
-M2#physics-u46-14-q2: Peltier coolers work by: | Pumping heat with current at junctions | Evaporation | Compression | Magnetism | Π = ST.
+M1#physics-u46-14-q1: A high ZT requires: | High S and σ, low κ | High κ, low S and σ | Low S and high κ | Metals with high κ | Phonon glass, electron crystal.
+M2#physics-u46-14-q2: Peltier coolers work by: | Pumping heat with current at junctions | Evaporating a refrigerant liquid | Compressing and expanding a gas | Magnetising and demagnetising a solid | Π = ST.
 
 ## Heat pumps
 S: Heat pumps move heat from a cold place to a warm one using work, delivering three to four units of heat per unit of electricity. They are the most efficient way to heat buildings and are central to decarbonising heating.
@@ -703,7 +703,7 @@ SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | 
 Q: What fraction of global grid storage is pumped hydro? | About 90% of energy capacity.
 Q: Why are flow batteries suited to long duration? | Energy is stored in tanks of electrolyte, scalable independently of power.
 M1#physics-u46-17-q1: Round-trip efficiency of lithium-ion is about: | 85–95% | 30% | 50% | 99.9% | High efficiency.
-M2#physics-u46-17-q2: Seasonal storage is best served by: | Hydrogen or large reservoirs | Supercapacitors | Flywheels | 1-hour batteries | Large energy capacity.
+M2#physics-u46-17-q2: Seasonal storage is best served by: | Hydrogen or large reservoirs | Banks of supercapacitors | Steel flywheels | Lithium batteries of 1 hour | Large energy capacity.
 
 ## Energy transmission and losses
 S: Electricity travels from power plants to users through transmission and distribution networks. High voltages reduce resistive losses, and long-distance HVDC links connect renewable resources across countries and seas.
@@ -783,7 +783,7 @@ SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | 
 SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What does LCOE represent? | The average discounted lifetime cost per unit of electricity generated.
 Q: What is a dunkelflaute? | A prolonged period of low wind and low sunshine, stressing renewable systems.
-M1#physics-u46-19-q1: PyPSA is an example of: | An open energy system optimisation model | A battery chemistry | A wind turbine | A grid code | Python for Power System Analysis.
+M1#physics-u46-19-q1: PyPSA is an example of: | An open energy system optimisation model | A new lithium battery chemistry | A design of offshore wind turbine | A national electricity grid code | Python for Power System Analysis.
 M2#physics-u46-19-q2: Higher discount rates favour technologies with: | Low capital costs | High capital costs | Long lifetimes | No fuel | Future savings count less.
 
 ## Life-cycle energy analysis
@@ -825,8 +825,8 @@ SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | sec
 SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
 Q: What is a functional unit in LCA? | The quantified service used as the basis for comparison, e.g. 1 kWh of electricity.
 Q: What is EROI? | Lifetime energy delivered divided by energy invested.
-M1#physics-u46-20-q1: Wind power's lifecycle carbon intensity is roughly: | 11 g CO_{2}e kWh^{-1} | 500 g | 820 g | 0 g exactly | Very low.
-M2#physics-u46-20-q2: A cradle-to-grave LCA includes: | Extraction through disposal | Only operation | Only manufacturing | Only transport | Full lifecycle.
+M1#physics-u46-20-q1: Wind power's lifecycle carbon intensity is roughly: | 11 g CO_{2}e kWh^{-1} | 500 g CO_{2}e kWh^{-1} | 820 g CO_{2}e kWh^{-1} | 0 g CO_{2}e kWh^{-1} | Very low.
+M2#physics-u46-20-q2: A cradle-to-grave LCA includes: | Extraction through disposal | Only the operating phase | Only the manufacturing phase | Only transport to site | Full lifecycle.
 
 ## Energy security and sustainability
 S: Energy security means reliable, affordable access to energy; sustainability means meeting today's needs without harming future generations or the climate. Balancing the two, alongside equity, shapes energy policy worldwide.
@@ -866,5 +866,5 @@ SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | sec
 Q: What is the energy trilemma? | Balancing energy security, affordability and environmental sustainability.
 Q: What does the Kaya identity decompose? | Emissions into population, wealth per person, energy intensity and carbon intensity.
 M1#physics-u46-21-q1: Roughly what fraction of greenhouse emissions comes from energy? | Three quarters | One tenth | All | One half exactly | Including transport, heat, industry.
-M2#physics-u46-21-q2: Critical minerals for batteries include: | Lithium, cobalt and nickel | Gold and silver | Helium | Uranium only | Battery cathodes and anodes.
+M2#physics-u46-21-q2: Critical minerals for batteries include: | Lithium, cobalt and nickel | Gold, silver and platinum | Helium, neon and argon | Uranium and thorium only | Battery cathodes and anodes.
 `;

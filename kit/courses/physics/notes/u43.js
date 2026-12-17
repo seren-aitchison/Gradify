@@ -121,7 +121,7 @@ SRC: OpenStax, College Physics 2e, section 31.2 "Radiation Detection and Detecto
 SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
 Q: Why is LaBr_{3}(Ce) valued? | High light yield and fast decay give excellent energy resolution (~3% at 662 keV) and timing.
 Q: What is pulse-shape discrimination? | Using differences in scintillation pulse shapes to identify particle types, e.g. neutrons vs gammas.
-M1#physics-u43-03-q1: The photopeak represents: | Full absorption of the gamma ray | Compton scattering only | Backscatter | Noise | All energy deposited.
+M1#physics-u43-03-q1: The photopeak represents: | Full absorption of the gamma ray | Compton scattering events only | Backscattered photons only | Electronic noise in the detector | All energy deposited.
 M2#physics-u43-03-q2: Plastic scintillators are best for: | Fast timing and charged particles | High-resolution gamma spectroscopy | X-ray imaging only | Low-energy alpha only | Fast, low Z.
 
 ## Semiconductor radiation detectors
@@ -164,7 +164,7 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 Q: What is the Fano factor? | A factor (~0.1 for Si and Ge) by which pair-creation fluctuations are smaller than Poisson.
 Q: Why do HPGe detectors need cooling? | Ge's small band gap (0.67 eV) causes large thermal leakage current at room temperature.
 M1#physics-u43-04-q1: Energy per electron–hole pair in silicon is about: | 3.6 eV | 34 eV | 1 keV | 0.1 eV | Much less than gas.
-M2#physics-u43-04-q2: CZT detectors operate at: | Room temperature | 77 K only | 4 K | 1000 K | Wide band gap.
+M2#physics-u43-04-q2: CZT detectors operate at: | Room temperature | 77 K only (LN₂) | About 4 K (LHe) | About 1000 K | Wide band gap.
 
 ## Photomultiplier tubes
 S: A photomultiplier tube converts a faint flash of light into a measurable electrical pulse by turning photons into electrons and multiplying them in a chain of dynodes. It can detect single photons with nanosecond timing and is the classic readout for scintillators and Cherenkov detectors.
@@ -205,7 +205,7 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 Q: What is quantum efficiency for a PMT? | The fraction of incident photons producing photoelectrons at the photocathode.
 Q: Why are SiPMs used in PET/MRI scanners? | They work in strong magnetic fields where PMTs fail.
 M1#physics-u43-05-q1: A PMT with δ = 5 and 8 dynodes has gain: | ~3.9 × 10^{5} | 40 | 5 × 10^{8} | 8^{5} | 5^{8}.
-M2#physics-u43-05-q2: Mu-metal shields protect PMTs from: | Magnetic fields | Light | Heat | Radiation | Electron paths bend.
+M2#physics-u43-05-q2: Mu-metal shields protect PMTs from: | Magnetic fields | Stray light | Excess heat | Ionising radiation | Electron paths bend.
 
 ## Silicon tracking detectors
 S: Silicon tracking detectors measure where charged particles pass with micrometre precision. Layers of silicon strips and pixels around collision points reconstruct tracks, momenta and decay vertices, essential for finding b-quarks, tau leptons and the Higgs boson.
@@ -245,8 +245,8 @@ SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators 
 SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: What does p_{T} = 0.3BR give? | Transverse momentum in GeV from field in tesla and radius in metres.
 Q: Why are pixels used close to the beam? | They give unambiguous 2D points at very high track densities.
-M1#physics-u43-06-q1: A minimum-ionising particle in 300 μm silicon creates about: | 22 000 electron–hole pairs | 22 pairs | 2 × 10^{6} pairs | 220 pairs | ~80 per μm.
-M2#physics-u43-06-q2: b-quark identification relies on: | Displaced secondary vertices | Muon chambers only | Calorimeter timing | Cherenkov rings | b hadrons travel ~mm before decaying.
+M1#physics-u43-06-q1: A minimum-ionising particle in 300 μm silicon creates about: | 22 000 electron–hole pairs | 22 electron–hole pairs | 2 × 10^{6} electron–hole pairs | 220 electron–hole pairs | ~80 per μm.
+M2#physics-u43-06-q2: b-quark identification relies on: | Displaced secondary vertices | Hits in the muon chambers only | Timing in the calorimeters | Rings in Cherenkov detectors | b hadrons travel ~mm before decaying.
 
 ## Time projection chambers
 S: A time projection chamber is a large gas or liquid volume where charged particles leave ionisation trails that drift to a readout plane. The 2D readout plus drift time gives full 3D tracks, and the charge measured along each track identifies the particle.
@@ -283,7 +283,7 @@ SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators 
 SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: How does a TPC measure the coordinate along the drift direction? | From the drift time multiplied by the drift velocity.
 Q: Why use a magnetic field parallel to the drift field? | It curves tracks for momentum and suppresses transverse diffusion.
-M1#physics-u43-07-q1: Dark matter xenon TPCs use S1 and S2 signals from: | Scintillation and electroluminescence | Cherenkov and fluorescence | Heat and sound | Muons only | Two-phase detection.
+M1#physics-u43-07-q1: Dark matter xenon TPCs use S1 and S2 signals from: | Scintillation and electroluminescence | Cherenkov light and fluorescence | Heat pulses and sound waves | Muons passing through only | Two-phase detection.
 M2#physics-u43-07-q2: TPC particle ID mainly uses: | dE/dx along the track | Time of flight only | Calorimetry | Cherenkov angles | Energy loss per length.
 
 ## Calorimeters
@@ -408,7 +408,7 @@ SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators 
 SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: Why does TOF separation fall at high momentum? | All particles approach c, so time differences shrink as 1/p^{2}.
 Q: What timing do MRPCs achieve? | About 50 ps.
-M1#physics-u43-10-q1: TOF PET improves images by: | Localising annihilation along each line | Increasing dose | Changing isotopes | Using X-rays | Arrival-time difference.
+M1#physics-u43-10-q1: TOF PET improves images by: | Localising annihilation along each line | Increasing the dose to the patient | Changing to longer-lived isotopes | Using X-rays instead of gamma rays | Arrival-time difference.
 M2#physics-u43-10-q2: Mass from TOF requires also measuring: | Momentum | Charge only | Spin | Temperature | m = p√(1/β^{2} − 1).
 
 ## Particle identification
@@ -454,7 +454,7 @@ SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edit
 SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: How is a muon identified? | It penetrates the calorimeters and leaves hits in the outer muon chambers.
 Q: What does missing transverse momentum indicate? | Invisible particles such as neutrinos (or new weakly interacting particles).
-M1#physics-u43-11-q1: An electron is identified by: | A track and EM shower with E/p ≈ 1 | No track | Hits in muon chambers | Hadronic shower only | Energy matches momentum.
+M1#physics-u43-11-q1: An electron is identified by: | A track and EM shower with E/p ≈ 1 | No track and an EM shower in the calorimeter | A track with hits in the outer muon chambers | A track and a hadronic shower only, E/p ≪ 1 | Energy matches momentum.
 M2#physics-u43-11-q2: Transition radiation detectors identify: | Electrons | Neutrons | Neutrinos | Protons only | Very high γ particles.
 
 ## Trigger systems
@@ -535,8 +535,8 @@ SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators 
 SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What does the Kalman filter do in tracking? | Recursively combines hits with predictions, accounting for noise and material, to fit tracks.
 Q: Why is anti-k_{T} the standard jet algorithm? | It produces regular, cone-like jets and is infrared and collinear safe.
-M1#physics-u43-13-q1: Particle flow combines: | Tracker, calorimeter and muon information | Only calorimeters | Only triggers | Luminosity data | Best detector for each particle.
-M2#physics-u43-13-q2: Pile-up refers to: | Multiple simultaneous collisions per bunch crossing | Detector heating | Magnetic quench | Data storage | Overlapping events.
+M1#physics-u43-13-q1: Particle flow combines: | Tracker, calorimeter and muon information | Only the calorimeter energy deposits | Only the trigger decisions | Luminosity data from the beams | Best detector for each particle.
+M2#physics-u43-13-q2: Pile-up refers to: | Multiple simultaneous collisions per bunch crossing | Detector heating from the high radiation dose | A magnet quench caused by beam losses | Data piling up faster than it can be stored | Overlapping events.
 
 ## Background suppression
 S: Background suppression removes ordinary events that mimic the signal being searched for. Through careful selection, shielding, vetoes and clever estimation, experiments find rare processes buried under backgrounds that can be billions of times larger.
@@ -577,8 +577,8 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: What is a blind analysis? | Hiding the signal region until the analysis procedure is finalised, to avoid unconscious bias.
 Q: Why are dark matter detectors placed deep underground? | To shield against cosmic-ray muons and their secondary neutrons.
-M1#physics-u43-14-q1: The ABCD method estimates backgrounds using: | Control regions defined by two uncorrelated variables | Simulation only | Shielding | Luminosity | Data-driven extrapolation.
-M2#physics-u43-14-q2: The "neutrino fog" is a background from: | Coherent neutrino scattering | Radon | Cosmic rays | Detector noise | Irreducible for dark matter searches.
+M1#physics-u43-14-q1: The ABCD method estimates backgrounds using: | Control regions defined by two uncorrelated variables | Simulation only, normalised to the theory prediction | Extra shielding to remove backgrounds physically | Luminosity measurements alone to scale the rate | Data-driven extrapolation.
+M2#physics-u43-14-q2: The "neutrino fog" is a background from: | Coherent neutrino scattering | Radon decays in the detector | Cosmic-ray muons | Electronic detector noise | Irreducible for dark matter searches.
 
 ## Detector calibration
 S: Calibration translates raw detector signals into physical quantities such as energy, position and time. Precision measurements, like the Higgs mass or W mass, depend on calibrations accurate to fractions of a percent, using known sources and well-understood physics processes.
@@ -620,8 +620,8 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: Why is Z → ee used for calibration? | The Z mass is precisely known, giving a high-energy standard candle for electron energy scale.
 Q: What is detector alignment? | Determining the exact positions and orientations of detector elements using tracks.
-M1#physics-u43-15-q1: Co-60 gamma lines are at: | 1173 and 1332 keV | 662 keV | 511 keV | 59.5 keV | Two common calibration lines.
-M2#physics-u43-15-q2: Laser monitoring in calorimeters tracks: | Response changes over time | Particle charge | Beam energy | Luminosity | Transparency loss.
+M1#physics-u43-15-q1: Co-60 gamma lines are at: | 1173 and 1332 keV | 662 keV only | 511 keV only | 122 and 136 keV | Two common calibration lines.
+M2#physics-u43-15-q2: Laser monitoring in calorimeters tracks: | Response changes over time | Charge of each particle | Energy of the beam | The luminosity delivered | Transparency loss.
 
 ## Radiation spectroscopy
 S: Radiation spectroscopy measures the energy distribution of emitted gamma rays, X-rays, alpha and beta particles to identify isotopes and study nuclear structure. Spectra reveal what is radioactive, how much is present and how nuclei arrange their energy levels.
@@ -660,7 +660,7 @@ SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secon
 SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: What causes escape peaks? | After pair production, one or both 511 keV annihilation photons escape the detector.
 Q: What is the backscatter peak? | Photons Compton scattered by ~180° in surrounding material then absorbed, around 200–250 keV.
-M1#physics-u43-16-q1: Beta spectra are continuous because: | Energy is shared with an antineutrino | Electrons scatter | Detectors are imperfect | Nuclei recoil only | Three-body decay.
+M1#physics-u43-16-q1: Beta spectra are continuous because: | Energy is shared with an antineutrino | Electrons scatter in the source material | Detectors have imperfect energy resolution | Nuclei recoil, taking a random energy | Three-body decay.
 M2#physics-u43-16-q2: The 1461 keV line identifies: | Potassium-40 | Caesium-137 | Cobalt-60 | Radon-222 | Natural potassium.
 
 ## Accelerator instrumentation
@@ -744,7 +744,7 @@ SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical an
 SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What does the signal strength μ represent? | The measured cross-section relative to the Standard Model prediction.
 Q: What is unfolding? | Correcting measured distributions for detector resolution and efficiency to compare with theory.
-M1#physics-u43-18-q1: Expected events equal: | σ × integrated luminosity × efficiency × acceptance | σ/L | L/σ | ε only | Basic counting formula.
+M1#physics-u43-18-q1: Expected events equal: | σ × integrated luminosity × efficiency × acceptance | σ divided by integrated luminosity, times efficiency | Integrated luminosity divided by σ, times acceptance | Efficiency × acceptance only, independent of σ | Basic counting formula.
 M2#physics-u43-18-q2: The transverse mass is used for: | W → ℓν decays | Z → ℓℓ only | Photons | Jets | Neutrino escapes.
 
 ## Statistical significance of discoveries
@@ -787,5 +787,5 @@ SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the
 Q: What p-value corresponds to 5σ? | About 2.9 × 10^{-7} (one-sided), roughly 1 in 3.5 million.
 Q: What is the look-elsewhere effect? | The increased chance of a large fluctuation somewhere when searching many places.
 M1#physics-u43-19-q1: 3σ is conventionally called: | Evidence | Discovery | Exclusion | Proof | p ≈ 0.00135.
-M2#physics-u43-19-q2: OPERA's superluminal neutrino result was caused by: | A loose fibre-optic cable | New physics | Statistics only | Gravity | Systematic error.
+M2#physics-u43-19-q2: OPERA's superluminal neutrino result was caused by: | A loose fibre-optic cable | Genuine new physics | A statistical fluctuation | The Earth's gravity | Systematic error.
 `;

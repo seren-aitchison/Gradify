@@ -167,8 +167,8 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume III, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/III_toc.html
 Q: What is phase kickback? | When a controlled operation's target is an eigenstate, the eigenvalue's phase appears on the control qubit.
 Q: Why does circuit depth matter? | Qubits decohere over time; deep circuits accumulate more errors.
-M1#physics-u37-04-q1: n Hadamards on |0…0⟩ give: | An equal superposition of 2^{n} states | |1…1⟩ | An entangled GHZ state | No change | Each qubit becomes |+⟩.
-M2#physics-u37-04-q2: A quantum oracle maps |x⟩|y⟩ to: | |x⟩|y ⊕ f(x)⟩ | |f(x)⟩|y⟩ | |x⟩|f(y)⟩ | |0⟩|0⟩ | Reversible encoding of f.
+M1#physics-u37-04-q1: n Hadamards on |0…0⟩ give: | An equal superposition of 2^{n} states | The single basis state |1…1⟩ | An entangled GHZ state of n qubits | No change to the state |0…0⟩ | Each qubit becomes |+⟩.
+M2#physics-u37-04-q2: A quantum oracle maps |x⟩|y⟩ to: | |x⟩|y ⊕ f(x)⟩ | |f(x)⟩|y ⊕ x⟩ | |x ⊕ f(y)⟩|y⟩ | |x⟩|f(x) ⊕ x⟩ | Reversible encoding of f.
 
 ## Quantum measurement
 S: Measurement is how quantum information becomes classical. It gives random outcomes with probabilities set by the Born rule, and it changes the state. The choice of measurement basis, and gentler generalised measurements, are tools in their own right.
@@ -209,7 +209,7 @@ SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd e
 Q: How do you measure a qubit in the X basis on hardware that measures Z? | Apply a Hadamard first, then measure in Z.
 Q: What does the no-cloning theorem forbid? | Making an identical copy of an unknown quantum state.
 M1#physics-u37-05-q1: After measuring |+⟩ in the Z basis and getting 1, the state is: | |1⟩ | |+⟩ | |−⟩ | |0⟩ | Collapse to the eigenstate.
-M2#physics-u37-05-q2: Statistical error after N shots scales as: | 1/√N | 1/N | N | √N | Binomial sampling.
+M2#physics-u37-05-q2: Statistical error after N shots scales as: | 1/√N | 1/N | 1/N² | 1/ln N | Binomial sampling.
 
 ## Entanglement
 S: Entanglement is a correlation between quantum systems so strong that the state of the whole cannot be described by states of the parts. It is the key resource for teleportation, quantum cryptography, sensing beyond classical limits and quantum speed-ups.
@@ -249,7 +249,7 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: Write the Bell state |Φ^{+}⟩. | (|00⟩ + |11⟩)/√2.
 Q: What does monogamy of entanglement mean? | Maximal entanglement between two systems excludes entanglement with a third.
-M1#physics-u37-06-q1: Which is entangled? | (|01⟩ − |10⟩)/√2 | |0⟩|+⟩ | |+⟩|+⟩ | |11⟩ | It cannot be factorised.
+M1#physics-u37-06-q1: Which is entangled? | (|01⟩ − |10⟩)/√2 | (|00⟩ + |01⟩)/√2 | (|0⟩ + |1⟩)|+⟩/√2 | (|10⟩ + |11⟩)/√2 | It cannot be factorised.
 M2#physics-u37-06-q2: Entanglement entropy of a product state is: | 0 | 1 | 2 | Infinite | Each part is pure.
 
 ## Bell inequalities
@@ -289,7 +289,7 @@ SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Pre
 Q: What is the classical CHSH bound? | 2.
 Q: What is Tsirelson's bound? | 2√2, the maximum quantum value of the CHSH expression.
 M1#physics-u37-07-q1: The detection loophole arises when: | Detector efficiency is too low | Settings are chosen too slowly | Clocks drift | Photons are too bright | A biased subsample could fake violation.
-M2#physics-u37-07-q2: In 2022 the Nobel Prize recognised: | Bell tests with entangled photons | Discovery of the qubit | Shor's algorithm | Quantum dots | Aspect, Clauser and Zeilinger.
+M2#physics-u37-07-q2: In 2022 the Nobel Prize recognised: | Bell tests with entangled photons | The discovery of the qubit | Shor's factoring algorithm | The invention of quantum dots | Aspect, Clauser and Zeilinger.
 
 ## Quantum teleportation
 S: Quantum teleportation transfers an unknown quantum state from one place to another using a shared entangled pair and two bits of classical communication. The original is destroyed, no matter moves, and nothing travels faster than light.
@@ -364,8 +364,8 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is post-quantum cryptography? | Classical algorithms believed secure against quantum computers, such as lattice-based schemes.
 Q: Which quantum algorithm threatens RSA? | Shor's algorithm.
-M1#physics-u37-09-q1: Quantum cryptography relies on: | Measurement disturbance and no-cloning | Large prime numbers | Faster computers | Secret algorithms | Physics, not complexity.
-M2#physics-u37-09-q2: "Harvest now, decrypt later" refers to: | Storing intercepted data for future quantum decryption | Farming qubits | Key rotation | Hash functions | Long-term risk to secrets.
+M1#physics-u37-09-q1: Quantum cryptography relies on: | Measurement disturbance and no-cloning | The difficulty of factoring large primes | Faster computers than the eavesdropper's | Keeping the algorithm itself secret | Physics, not complexity.
+M2#physics-u37-09-q2: "Harvest now, decrypt later" refers to: | Storing intercepted data for future quantum decryption | Growing and harvesting qubits from crystals | Rotating encryption keys at regular intervals | Replacing encryption with one-way hash functions | Long-term risk to secrets.
 
 ## Quantum key distribution
 S: Quantum key distribution (QKD) lets two parties share a secret random key over an insecure channel, with any eavesdropping revealed by errors. BB84, the first protocol, uses single photons in two bases, and real networks now run in China, Europe and elsewhere.
@@ -406,8 +406,8 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What fraction of BB84 photons survive sifting? | About half, where Alice's and Bob's bases match.
 Q: What QBER does an intercept–resend attack cause? | 25%.
-M1#physics-u37-10-q1: Privacy amplification: | Shortens the key to remove Eve's partial information | Increases photon number | Adds noise | Changes bases | Hashing reduces leaked information.
-M2#physics-u37-10-q2: Decoy states defend against: | Photon-number-splitting attacks | Fibre loss | Detector cooling | Thermal noise | Weak pulses sometimes contain several photons.
+M1#physics-u37-10-q1: Privacy amplification: | Shortens the key to remove Eve's partial information | Increases the number of photons sent per pulse | Adds random noise to hide the key from Eve | Changes the measurement bases used by Bob | Hashing reduces leaked information.
+M2#physics-u37-10-q2: Decoy states defend against: | Photon-number-splitting attacks | Loss of photons in the fibre | Failure of detector cooling | Thermal noise in detectors | Weak pulses sometimes contain several photons.
 
 ## Quantum algorithms
 S: Quantum algorithms use superposition, interference and entanglement to solve certain problems faster than any known classical method. They fall into families: oracle-based algorithms, Fourier-based algorithms like Shor's, amplitude amplification like Grover's, and simulation and variational methods.
@@ -531,7 +531,7 @@ SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Camb
 Q: What does the diffusion operator do? | It reflects every amplitude about the mean amplitude.
 Q: How does Grover affect AES key security? | It halves the effective key length; AES-256 gives ~128-bit quantum security.
 M1#physics-u37-13-q1: Grover's speed-up for search is: | Quadratic | Exponential | Cubic | None | √N vs N.
-M2#physics-u37-13-q2: Doubling iterations past the optimum: | Lowers success probability | Guarantees success | Has no effect | Measures twice | The rotation overshoots.
+M2#physics-u37-13-q2: Doubling iterations past the optimum: | Lowers success probability | Guarantees success | Has no effect at all | Measures the state twice | The rotation overshoots.
 
 ## Shor's algorithm
 S: Shor's algorithm factors large integers in polynomial time on a quantum computer, exponentially faster than the best known classical algorithms. It reduces factoring to finding the period of modular exponentiation, which the quantum Fourier transform does efficiently.
@@ -572,7 +572,7 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 Q: What does Shor's algorithm find quantum-mechanically? | The period r of a^{x} mod N.
 Q: Which cryptosystems does Shor break? | RSA and elliptic-curve cryptography (discrete logarithms).
 M1#physics-u37-14-q1: For N = 21, a = 2, the period is: | 6 | 3 | 7 | 2 | 2^{6} = 64 ≡ 1 mod 21.
-M2#physics-u37-14-q2: The quantum step in Shor uses the: | Quantum Fourier transform | Grover diffusion | Bell measurement | Teleportation | QFT extracts the period.
+M2#physics-u37-14-q2: The quantum step in Shor uses the: | Quantum Fourier transform | Grover diffusion operator | Bell-state measurement | Quantum teleportation | QFT extracts the period.
 
 ## Quantum error correction
 S: Quantum error correction protects fragile quantum information by spreading one logical qubit across many physical qubits. It detects errors through syndrome measurements without measuring the encoded data, overcoming the obstacles of no-cloning and continuous errors.
@@ -694,7 +694,7 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is magic state distillation? | Producing high-fidelity non-Clifford resource states from many noisy copies.
 Q: What does the Eastin–Knill theorem state? | No quantum code can implement a universal gate set transversally.
-M1#physics-u37-17-q1: Lattice surgery is used in: | Surface code logical operations | Optical fibre splicing | Classical compilers | Photolithography | Merging and splitting code patches.
+M1#physics-u37-17-q1: Lattice surgery is used in: | Surface code logical operations | Splicing optical fibres together | Classical compiler optimisation | Patterning chips by photolithography | Merging and splitting code patches.
 M2#physics-u37-17-q2: The threshold theorem requires physical errors: | Below a constant threshold | Exactly zero | Above 50% | To increase with time | Below p_{th}.
 
 ## Quantum complexity
@@ -772,8 +772,8 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: Who proposed quantum simulation in 1981–82? | Richard Feynman.
 Q: What does the Jordan–Wigner transform do? | Maps fermionic operators to qubit (spin) operators.
-M1#physics-u37-19-q1: Analog quantum simulation means: | Building a system whose Hamiltonian mimics the target | Using classical analog circuits | Gate-based Trotterisation | Measuring only once | Direct engineering of interactions.
-M2#physics-u37-19-q2: VQE finds: | Approximate ground-state energies | Prime factors | Search results | Random numbers | Variational energy minimisation.
+M1#physics-u37-19-q1: Analog quantum simulation means: | Building a system whose Hamiltonian mimics the target | Using classical analog circuits to solve the equations | Gate-based Trotterisation of the target's dynamics | Measuring the target system only once, at the end | Direct engineering of interactions.
+M2#physics-u37-19-q2: VQE finds: | Approximate ground-state energies | The prime factors of large integers | Marked items in unsorted databases | Certified random numbers | Variational energy minimisation.
 
 ## Quantum communication
 S: Quantum communication sends quantum states between distant parties, enabling secure key distribution, teleportation and distributed quantum computing. Photons are the natural carriers, but loss and no-cloning mean quantum signals cannot simply be amplified.
@@ -812,8 +812,8 @@ SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 
 SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is superdense coding? | Sending two classical bits by transmitting one qubit of a shared entangled pair.
 Q: Why are satellites useful for quantum communication? | Most of the path is vacuum, so loss grows more slowly than in fibre.
-M1#physics-u37-20-q1: The PLOB bound limits: | Repeaterless quantum key rates | Classical bandwidth | Photon energy | Satellite speed | Rate ∝ transmission.
-M2#physics-u37-20-q2: Quantum repeaters work by: | Entanglement swapping and storage | Amplifying photons | Cloning qubits | Increasing laser power | They extend entanglement link by link.
+M1#physics-u37-20-q1: The PLOB bound limits: | Repeaterless quantum key rates | Classical fibre bandwidth | Single-photon energies | Satellite orbital speeds | Rate ∝ transmission.
+M2#physics-u37-20-q2: Quantum repeaters work by: | Entanglement swapping and storage | Amplifying the photons on the way | Cloning qubits at each station | Increasing the laser power used | They extend entanglement link by link.
 
 ## Quantum networks
 S: Quantum networks connect quantum processors and sensors by distributing entanglement between nodes. Like the early internet, they are being built in stages, from trusted-node QKD links towards a full quantum internet able to teleport qubits anywhere.
@@ -853,7 +853,7 @@ SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley 
 Q: What does entanglement swapping achieve? | It entangles two distant qubits that never interacted, by a Bell measurement on their partners.
 Q: What is entanglement purification? | Using several imperfect entangled pairs to distil fewer higher-fidelity pairs.
 M1#physics-u37-21-q1: Quantum network nodes need: | Quantum memories | Classical amplifiers only | X-ray sources | Radio antennas | To store entanglement while links are built.
-M2#physics-u37-21-q2: A trusted-node network requires: | Every intermediate node to be secure | No classical channels | Entangled photons only | Satellites | Keys are relayed through nodes.
+M2#physics-u37-21-q2: A trusted-node network requires: | Every intermediate node to be secure | No classical channels between users | Entangled photon sources only | Satellites to relay every key | Keys are relayed through nodes.
 
 ## Physical implementations of qubits
 S: Many physical systems can act as qubits, each with distinct strengths in coherence, speed, connectivity and scalability. DiVincenzo's criteria list what any platform must achieve to build a useful quantum computer.
@@ -897,7 +897,7 @@ SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: List two DiVincenzo criteria. | Any two of: scalable qubits, initialisation, long coherence, universal gates, qubit-specific measurement.
 Q: Which platform operates at room temperature naturally? | Photonic qubits (and NV centres for sensing).
 M1#physics-u37-22-q1: Spin qubits in silicon are attractive because they are: | Small and CMOS-compatible | Room-temperature | Made of photons | Topologically protected | Use semiconductor manufacturing.
-M2#physics-u37-22-q2: Topological qubits aim to provide: | Intrinsic protection from local errors | Faster lasers | Higher temperatures only | Larger ions | Information stored non-locally.
+M2#physics-u37-22-q2: Topological qubits aim to provide: | Intrinsic protection from local errors | Faster lasers for gate operations | Operation at room temperature only | Larger trapped ions as qubits | Information stored non-locally.
 
 ## Superconducting qubits
 S: Superconducting qubits are tiny electrical circuits cooled near absolute zero that behave like artificial atoms. Built with chip-fabrication methods and controlled by microwaves, they power processors from Google, IBM and others.
@@ -1015,7 +1015,7 @@ SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What is Rydberg blockade? | Strong interactions shift the doubly excited state, so only one atom within the blockade radius can be excited.
 Q: How are defect-free atom arrays made? | Image the randomly loaded tweezers and move atoms with steerable tweezers to fill gaps.
 M1#physics-u37-25-q1: Rydberg interactions scale with distance as: | 1/r^{6} | 1/r | 1/r^{2} | r^{6} | Van der Waals.
-M2#physics-u37-25-q2: Neutral-atom connectivity is flexible because: | Atoms can be moved mid-circuit | They are charged | Photons link all pairs | They have no spin | Tweezers transport atoms.
+M2#physics-u37-25-q2: Neutral-atom connectivity is flexible because: | Atoms can be moved mid-circuit | They carry an electric charge | Photons link all pairs directly | They have no spin to disturb | Tweezers transport atoms.
 
 ## Photonic quantum computing
 S: Photonic quantum computing encodes qubits in single photons or squeezed light, which travel at the speed of light, barely decohere and work at room temperature. The challenge is making photons interact, solved with measurement and clever circuit designs.

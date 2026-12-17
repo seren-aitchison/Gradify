@@ -30,7 +30,7 @@ SRC: OpenStax, University Physics Volume 2, section 1.6 "Mechanisms of Heat Tran
 SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: Why are metals good thermal conductors? | Free electrons carry heat efficiently, as well as lattice vibrations.
 Q: What is the Wiedemann–Franz law? | The ratio of thermal to electrical conductivity in metals is proportional to temperature: κ/σ = LT.
-M1#physics-u14-01-q1: Which conducts heat best? | Diamond | Wood | Air | Glass | Exceptionally high phonon conductivity.
+M1#physics-u14-01-q1: Which conducts heat best? | Diamond | Wood | Still air | Window glass | Exceptionally high phonon conductivity.
 M2#physics-u14-01-q2: Doubling the thickness of a wall changes conductive heat loss by: | ×1/2 | ×2 | ×4 | No change | P ∝ 1/L.
 
 ## Convection
@@ -64,7 +64,7 @@ SRC: OpenStax, College Physics 2e, section 14.6 "Convection" | secondary | 2022 
 SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: What drives natural convection? | Buoyancy: warmer, less dense fluid rises and cooler fluid sinks.
 Q: Why is boiling such an effective way to remove heat? | Latent heat absorption and vigorous fluid motion give very high heat transfer coefficients.
-M1#physics-u14-02-q1: A sea breeze blows during the day because: | Land heats faster, air above it rises and cooler sea air flows in | The sea is warmer | The Moon's gravity | Air is pushed by waves | Differential heating.
+M1#physics-u14-02-q1: A sea breeze blows during the day because: | Land heats faster, air above it rises and cooler sea air flows in | The sea is warmer during the day, so air flows from the land | The Moon's gravity pulls air from the sea towards the land | Air is pushed inland by the breaking waves at the shoreline | Differential heating.
 M2#physics-u14-02-q2: Convective heat transfer is largest with: | Boiling water | Still air | Moving air | Vacuum | Highest h.
 
 ## Thermal radiation
@@ -137,7 +137,7 @@ SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of 
 Q: State Fourier's law. | Heat flux is proportional to and opposite the temperature gradient: q = −κ∇T.
 Q: What equation results from Fourier's law plus energy conservation? | The heat (diffusion) equation.
 M1#physics-u14-04-q1: The temperature profile through a uniform plane wall in steady state is: | Linear | Exponential | Logarithmic | Parabolic | Constant flux.
-M2#physics-u14-04-q2: Seasonal temperature swings penetrate deeper than daily ones because: | Lower frequency waves penetrate deeper | Summer is hotter | Soil changes | Rain carries heat | δ ∝ 1/√ω.
+M2#physics-u14-04-q2: Seasonal temperature swings penetrate deeper than daily ones because: | Lower frequency waves penetrate deeper | Summer is much hotter than any one day | The soil changes its properties seasonally | Rain carries heat down into the ground | δ ∝ 1/√ω.
 
 ## Newton's law of cooling
 S: Newton's law of cooling says an object's rate of heat loss is proportional to the temperature difference between it and its surroundings. Its temperature then approaches the surroundings exponentially.
@@ -349,7 +349,7 @@ SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of 
 Q: How do thermal resistances combine in series? | They add.
 Q: Why do fluffy materials insulate well? | They trap still air, which has low conductivity and can't convect.
 M1#physics-u14-10-q1: Lower U-value means: | Better insulation | Worse insulation | Higher conductivity | More heat loss | Heat loss per area per K.
-M2#physics-u14-10-q2: A thermal bridge is: | A conductive path bypassing insulation | A type of heat exchanger | A heat pump | An insulating layer | e.g. steel through a wall.
+M2#physics-u14-10-q2: A thermal bridge is: | A conductive path bypassing insulation | A type of compact heat exchanger | A small heat pump in a wall | An extra insulating layer in a wall | e.g. steel through a wall.
 
 ## Blackbody and greybody radiation
 S: A blackbody absorbs and emits perfectly at every wavelength; real surfaces don't. A greybody has the same emissivity at all wavelengths, a convenient approximation; truly selective surfaces vary strongly with wavelength.
@@ -386,7 +386,7 @@ SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of 
 Q: What is a greybody? | A surface with emissivity less than 1 but the same at all wavelengths.
 Q: How does low-e glass save energy? | It transmits visible light but reflects thermal infrared back into the room.
 M1#physics-u14-11-q1: A cavity with a small hole approximates: | A blackbody | A mirror | A greybody with ε = 0.5 | A transparent body | Radiation entering is trapped.
-M2#physics-u14-11-q2: Radiative cooling works by emitting strongly in: | The 8–13 μm atmospheric window | Visible light | Ultraviolet | Microwaves | Radiation escapes to cold space.
+M2#physics-u14-11-q2: Radiative cooling works by emitting strongly in: | The 8–13 μm atmospheric window | The visible band, 0.4–0.7 μm | The ultraviolet band below 0.4 μm | The microwave band, 1–10 mm | Radiation escapes to cold space.
 
 ## Emissivity and absorptivity
 S: Emissivity is how well a surface emits thermal radiation compared with a blackbody; absorptivity is the fraction of incoming radiation it absorbs. Kirchhoff's law says they're equal at each wavelength in thermal equilibrium: good absorbers are good emitters.
@@ -420,8 +420,8 @@ SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 |
 SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: State Kirchhoff's law of thermal radiation. | At each wavelength, emissivity equals absorptivity.
 Q: Why do shiny metals read cold on infrared thermometers? | Their low emissivity means they emit little and mostly reflect the surroundings.
-M1#physics-u14-12-q1: A good absorber of a wavelength is also: | A good emitter at that wavelength | A poor emitter | A good reflector | Transparent | Kirchhoff.
-M2#physics-u14-12-q2: Foil emergency blankets work mainly by: | Reducing radiative heat loss | Conducting heat in | Generating heat | Blocking wind only | Low emissivity.
+M1#physics-u14-12-q1: A good absorber of a wavelength is also: | A good emitter at that wavelength | A poor emitter at that wavelength | A good reflector at that wavelength | Transparent at that wavelength | Kirchhoff.
+M2#physics-u14-12-q2: Foil emergency blankets work mainly by: | Reducing radiative heat loss | Conducting heat in from outside | Generating heat chemically | Blocking the wind only | Low emissivity.
 
 ## Greenhouse effect
 S: Greenhouse gases are transparent to most incoming sunlight but absorb and re-emit outgoing infrared. This keeps Earth's surface about 33 K warmer than it would otherwise be; adding more of these gases raises the temperature further.
@@ -526,7 +526,7 @@ SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | second
 Q: Why are RTGs used on deep-space probes? | They provide steady power for decades without sunlight, with no moving parts.
 Q: How do you switch a Peltier module from cooling to heating? | Reverse the current direction.
 M1#physics-u14-15-q1: Thermocouples measure temperature using: | The Seebeck effect | The Peltier effect | Resistance change | Thermal expansion | Voltage from ΔT.
-M2#physics-u14-15-q2: A Peltier cooler's hot side must reject: | Heat pumped plus electrical power | Only the heat pumped | Nothing | Only the electrical power | Energy conservation.
+M2#physics-u14-15-q2: A Peltier cooler's hot side must reject: | Heat pumped plus electrical power | Only the heat pumped from the cold side | Nothing, since the device is reversible | Only the electrical power supplied | Energy conservation.
 
 ## Thermal contact resistance
 S: When two solid surfaces touch, they really meet only at tiny high points, so heat flow across the interface is impeded. This contact resistance can dominate heat transfer in electronics, engines and cryogenic systems.
@@ -560,7 +560,7 @@ SRC: OpenStax, College Physics 2e, section 14.5 "Conduction" | secondary | 2022 
 Q: Why does thermal contact resistance exist? | Surfaces touch only at small high points, leaving gaps that conduct heat poorly.
 Q: What is Kapitza resistance? | Interfacial thermal resistance from phonon scattering at a boundary, even with perfect contact.
 M1#physics-u14-16-q1: Thermal paste improves heat transfer by: | Filling microscopic air gaps | Being a better conductor than copper | Adding insulation | Cooling by evaporation | Air is a poor conductor.
-M2#physics-u14-16-q2: Increasing clamping pressure between surfaces: | Reduces contact resistance | Increases it | Has no effect | Melts the surfaces | Larger real contact area.
+M2#physics-u14-16-q2: Increasing clamping pressure between surfaces: | Reduces contact resistance | Increases contact resistance | Has no effect on heat flow | Melts the two surfaces | Larger real contact area.
 
 ## Cryogenics
 S: Cryogenics is the production and use of very low temperatures, typically below about 120 K. It liquefies gases, enables superconducting magnets and quantum computers, and preserves biological samples.
@@ -600,7 +600,7 @@ SRC: OpenStax, University Physics Volume 2, section 4.3 "Refrigerators and Heat 
 Q: Name three ways of reaching cryogenic temperatures. | Joule–Thomson expansion, expansion engines/cryocoolers, dilution refrigeration, adiabatic demagnetisation.
 Q: Why is liquid nitrogen hazardous in enclosed spaces? | Boiling releases large volumes of gas that displace oxygen.
 M1#physics-u14-17-q1: Liquid helium boils at: | 4.2 K | 77 K | 20 K | 0.3 K | At 1 atm.
-M2#physics-u14-17-q2: Multilayer insulation in cryostats reduces: | Radiative heat transfer | Conduction only | Convection only | Pressure | Many reflective layers.
+M2#physics-u14-17-q2: Multilayer insulation in cryostats reduces: | Radiative heat transfer | Conduction through supports only | Convection in residual gas only | The pressure inside the vessel | Many reflective layers.
 
 ## Low-temperature physics
 S: Cooling matter towards absolute zero reveals quantum behaviour on a macroscopic scale: superconductivity, superfluidity, quantum Hall effects and Bose–Einstein condensates. Low temperatures silence thermal noise so quantum effects dominate.
@@ -671,7 +671,7 @@ SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of 
 Q: What carries heat in electrical insulators? | Phonons (lattice vibrations).
 Q: Why does phonon thermal conductivity fall at high temperature? | More phonon–phonon (Umklapp) scattering shortens mean free paths.
 M1#physics-u14-19-q1: In the kinetic formula κ = ⅓Cvl, l is: | The mean free path | The length of the sample | The latent heat | The wavelength | Distance between collisions.
-M2#physics-u14-19-q2: Glass has low thermal conductivity because: | Its disordered structure scatters phonons strongly | It has many free electrons | It's transparent | It's dense | Short mean free path.
+M2#physics-u14-19-q2: Glass has low thermal conductivity because: | Its disordered structure scatters phonons strongly | It has many free electrons that scatter heat | It's transparent, so heat passes straight through | It's very dense, so atoms can hardly vibrate | Short mean free path.
 
 ## Thermal management in engineering
 S: Thermal management keeps devices within safe temperatures: removing heat from chips, batteries, engines and spacecraft, or keeping things warm. Performance, reliability and safety all depend on it.

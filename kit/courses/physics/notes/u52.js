@@ -43,7 +43,7 @@ SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secon
 Q: When is momentum conserved? | When the net external force on the system is zero (or negligible during a brief impact).
 Q: How do experts classify physics problems? | By the underlying principles, not surface features.
 M1#physics-u52-01-q1: For speed after a frictionless slide, the best principle is: | Energy conservation | Momentum conservation | Faraday's law | Ohm's law | No time needed.
-M2#physics-u52-01-q2: In a ballistic pendulum, kinetic energy is conserved: | Only during the swing, not the collision | During both | Never | Only in the collision | Inelastic impact.
+M2#physics-u52-01-q2: In a ballistic pendulum, kinetic energy is conserved: | Only during the swing, not the collision | During both the collision and the swing | Never, at any stage of the motion | Only in the collision, not the swing | Inelastic impact.
 
 ## Defining systems and boundaries
 S: Choosing the system, what's included and what's outside, determines which forces are internal or external, which energies are counted and which quantities are conserved. A good choice can turn a messy problem into a simple one.
@@ -83,8 +83,8 @@ SRC: OpenStax, University Physics Volume 2, section 3.1 "Thermodynamic Systems" 
 SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is an isolated system? | One with no exchange of energy or matter with its surroundings.
 Q: Why include Earth when using gravitational potential energy? | Potential energy belongs to the interacting pair; otherwise gravity is treated as external work.
-M1#physics-u52-02-q1: Internal forces in a system: | Cancel in action–reaction pairs | Change total momentum | Are always zero | Are external | Newton's third law.
-M2#physics-u52-02-q2: A control volume is used for: | Open systems like fluid flow | Isolated systems only | Static charges | Quantum states | Mass crosses the boundary.
+M1#physics-u52-02-q1: Internal forces in a system: | Cancel in action–reaction pairs | Change the total momentum | Are always zero individually | Count as external forces | Newton's third law.
+M2#physics-u52-02-q2: A control volume is used for: | Open systems like fluid flow | Isolated systems only | Static charge distributions | Quantum mechanical states | Mass crosses the boundary.
 
 ## Choosing coordinate systems
 S: The right coordinate system can make a problem simple: aligning axes with motion, using polar coordinates for circles and spherical coordinates for spheres. Physics doesn't depend on coordinates, but the difficulty of the maths does.
@@ -258,7 +258,7 @@ SRC: OpenStax, University Physics Volume 1, section 9.7 "Rocket Propulsion" | se
 SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the time constant of an RC circuit? | τ = RC.
 Q: What equation describes hydrostatic pressure? | dp/dz = −ρg, giving p = p_{0} + ρgh for constant density.
-M1#physics-u52-06-q1: Linear drag leads to velocity that: | Approaches terminal value exponentially | Grows linearly forever | Oscillates | Is constant | 1 − e^{−t/τ}.
+M1#physics-u52-06-q1: Linear drag leads to velocity that: | Approaches terminal value exponentially | Grows linearly without limit | Oscillates about the terminal value | Is constant from the start | 1 − e^{−t/τ}.
 M2#physics-u52-06-q2: The rocket equation is derived from: | Momentum conservation | Energy conservation only | Ohm's law | Gauss's law | Small mass ejections.
 
 ## Checking units and dimensions
@@ -299,7 +299,7 @@ SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standa
 Q: What does the Buckingham π theorem state? | A relation among n variables with k independent dimensions can be written using n − k dimensionless groups.
 Q: Why must the argument of an exponential be dimensionless? | Exponentials are power series in their argument; terms of different powers could not add unless dimensionless.
 M1#physics-u52-07-q1: The dimensions of power are: | ML^{2}T^{-3} | ML^{2}T^{-2} | MLT^{-2} | ML^{-1}T^{-2} | Energy per time.
-M2#physics-u52-07-q2: Dimensional analysis cannot determine: | Dimensionless constants like 2π | Exponents | Scaling laws | Unit consistency | Pure numbers.
+M2#physics-u52-07-q2: Dimensional analysis cannot determine: | Dimensionless constants like 2π | The exponents in a formula | Scaling laws between quantities | Consistency of the units | Pure numbers.
 
 ## Evaluating limiting cases
 S: Checking what an answer does in extreme or special cases, like zero mass, infinite time or a vanishing angle, is a powerful test. If an answer misbehaves in a limit where you know the physics, it's wrong.
@@ -418,8 +418,8 @@ SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 202
 SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is the binomial approximation? | (1 + x)^{n} ≈ 1 + nx for small x.
 Q: How do you estimate the error in a truncated expansion? | Evaluate the size of the first neglected term.
-M1#physics-u52-10-q1: sin θ ≈ θ is accurate to about 1% for θ up to: | ~14° (0.24 rad) | 90° | 45° | 1° only | Error ~θ^{2}/6 relative.
-M2#physics-u52-10-q2: The harmonic approximation expands the potential to: | Second order near a minimum | First order | Zeroth order | Fourth order only | Quadratic potential.
+M1#physics-u52-10-q1: sin θ ≈ θ is accurate to about 1% for θ up to: | ~14° (0.24 rad) | ~90° (1.57 rad) | ~45° (0.79 rad) | ~1° (0.02 rad) | Error ~θ^{2}/6 relative.
+M2#physics-u52-10-q2: The harmonic approximation expands the potential to: | Second order near a minimum | First order near a minimum | Zeroth order near a minimum | Fourth order near a maximum | Quadratic potential.
 
 ## Solving coupled equations
 S: Many physical systems involve several interacting quantities described by coupled equations: masses on springs, circuits with multiple loops, predator–prey populations and simultaneous force balances. Solving them requires systematic algebra, matrices or eigenvalue methods.
@@ -459,7 +459,7 @@ SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wile
 Q: What is a normal mode? | A pattern of motion where all parts oscillate at the same frequency with fixed relative amplitudes.
 Q: How do you find normal mode frequencies? | Solve det(K − ω^{2}M) = 0.
 M1#physics-u52-11-q1: Kirchhoff's laws for a two-loop circuit give: | Simultaneous linear equations | One differential equation only | No equations | A single number | Two unknown currents.
-M2#physics-u52-11-q2: Sum and difference coordinates help: | Decouple symmetric oscillators | Add dimensions | Remove energy | Increase coupling | Normal coordinates.
+M2#physics-u52-11-q2: Sum and difference coordinates help: | Decouple symmetric oscillators | Add extra dimensions to the problem | Remove energy from the system | Increase the coupling between them | Normal coordinates.
 
 ## Selecting appropriate mathematical techniques
 S: Physics problems use a toolkit of mathematical techniques: calculus, vectors, differential equations, series, complex numbers, linear algebra and Fourier analysis. Choosing the right tool saves time and reveals structure.
@@ -503,7 +503,7 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 Q: When is Gauss's law useful for computing fields? | When charge distributions have high symmetry (spherical, cylindrical, planar).
 Q: Why use Fourier analysis? | To decompose signals or solutions into frequency components, often simplifying linear problems.
 M1#physics-u52-12-q1: AC circuits are simplified by: | Complex impedance | Fourier series only | Probability | Tensors | Phasors.
-M2#physics-u52-12-q2: The Gaussian integral ∫e^{−x^{2}}dx over all x equals: | √π | π | 1 | 2 | √(π/a) with a = 1.
+M2#physics-u52-12-q2: The Gaussian integral ∫e^{−x^{2}}dx over all x equals: | √π | π | 1 | π/2 | √(π/a) with a = 1.
 
 ## Comparing analytical and numerical solutions
 S: Analytical solutions give exact formulas and insight; numerical solutions handle problems no formula can. Comparing the two, using analytical cases to test codes and numerical results to explore beyond analytic reach, is a key modern skill.
@@ -543,8 +543,8 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: Why test numerical codes against analytical solutions? | To verify correctness and measure accuracy before tackling unsolvable cases.
 Q: How does Euler's method error scale with step size? | Linearly (first-order): halving h roughly halves the error.
-M1#physics-u52-13-q1: Numerical solutions are essential for: | Nonlinear and complex systems | Only linear problems | Avoiding computers | Exact symbolic forms | E.g. chaos.
-M2#physics-u52-13-q2: Halving h in RK4 reduces error by about: | 16× | 2× | 4× | 8× | Fourth order.
+M1#physics-u52-13-q1: Numerical solutions are essential for: | Nonlinear and complex systems | Only simple linear problems | Avoiding the use of computers | Getting exact symbolic forms | E.g. chaos.
+M2#physics-u52-13-q2: Halving h in RK4 reduces error by about: | 16× | 2× | 4× | 32× | Fourth order.
 
 ## Sensitivity analysis
 S: Sensitivity analysis asks how much a result changes when inputs change. It identifies which parameters matter most, guides where to improve measurements, and quantifies how input uncertainties propagate to outputs.
@@ -582,8 +582,8 @@ SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Sci
 SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
 Q: What is relative sensitivity for y = kx^{n}? | n.
 Q: What are Sobol indices? | Variance-based measures of how much each input (and interactions) contributes to output variance.
-M1#physics-u52-14-q1: For Stefan–Boltzmann P ∝ T^{4}, a 1% error in T gives: | 4% error in P | 1% | 0.25% | 16% | Exponent 4.
-M2#physics-u52-14-q2: Tornado diagrams show: | Ranked parameter influences | Wind speeds | Time series | Feynman diagrams | Sensitivity ranking.
+M1#physics-u52-14-q1: For Stefan–Boltzmann P ∝ T^{4}, a 1% error in T gives: | 4% error in P | 1% error in P | 0.25% error in P | 16% error in P | Exponent 4.
+M2#physics-u52-14-q2: Tornado diagrams show: | Ranked parameter influences | Wind speeds in storms | Time series of outputs | Feynman diagrams | Sensitivity ranking.
 
 ## Physical interpretation of mathematical results
 S: A mathematical answer is only half the job: you must understand what it means physically. Interpreting signs, dependencies, limits and magnitudes connects equations back to reality and often reveals deeper insight.
@@ -623,7 +623,7 @@ SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, 
 Q: What does an imaginary frequency indicate in stability analysis? | Exponential growth, i.e. instability.
 Q: Why is a pendulum's period independent of mass? | Gravitational and inertial mass cancel in the equation of motion.
 M1#physics-u52-15-q1: A negative total energy for an orbit means: | It is bound | It escapes | It is impossible | It's moving backward | Below zero at infinity.
-M2#physics-u52-15-q2: Exponential decay e^{−t/τ} implies: | Rate ∝ amount present | Constant rate | Oscillation | Growth | First-order process.
+M2#physics-u52-15-q2: Exponential decay e^{−t/τ} implies: | Rate ∝ amount present | Constant rate of decay | Oscillation in time | Growth without limit | First-order process.
 
 ## Error checking and independent verification
 S: Even experts make mistakes, so good physicists check their work systematically and seek independent verification. Multiple approaches, consistency checks and fresh eyes catch errors before they matter.
@@ -665,8 +665,8 @@ SRC: OpenStax, University Physics Volume 1, section 1.4 "Dimensional Analysis" |
 SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: What caused the Mars Climate Orbiter loss? | A mismatch between imperial and SI units in navigation software.
 Q: Why do large experiments use independent analyses? | To catch errors and biases, increasing confidence in results.
-M1#physics-u52-16-q1: Substituting an answer back into the original equation checks: | That it satisfies the equation | Units only | The estimate | Nothing | Residual zero.
-M2#physics-u52-16-q2: Blind analysis prevents: | Bias toward expected results | Random errors | Unit errors | Calibration | Unconscious tuning.
+M1#physics-u52-16-q1: Substituting an answer back into the original equation checks: | That it satisfies the equation | That the units alone are right | That it matches the estimate | Nothing useful at all | Residual zero.
+M2#physics-u52-16-q2: Blind analysis prevents: | Bias toward expected results | Random errors in readings | Errors in the units used | The need for calibration | Unconscious tuning.
 
 ## Communicating assumptions and limitations
 S: Every physics result rests on assumptions and has limitations. Stating them clearly lets others judge reliability, reproduce work and know when a result applies, which is a hallmark of honest, professional science.
@@ -707,6 +707,6 @@ SRC: OpenStax, College Physics 2e, section 1.4 "Approximation" | secondary | 202
 SRC: JCGM 100:2008, Evaluation of measurement data: Guide to the expression of uncertainty in measurement (GUM) | standard | 2008 | https://www.bipm.org/en/committees/jc/jcgm/publications
 Q: Why state the validity range of a result? | So others know when it applies and when it may fail.
 Q: Name assumptions in a basic projectile range formula. | No air resistance, uniform gravity, same launch and landing height, flat ground.
-M1#physics-u52-17-q1: A complete result includes: | Value, uncertainty and conditions | Value only | Uncertainty only | Assumptions only | Full reporting.
+M1#physics-u52-17-q1: A complete result includes: | Value, uncertainty and conditions | The value only, to sensible figures | The uncertainty only, as a percentage | The assumptions only, without values | Full reporting.
 M2#physics-u52-17-q2: Applying a linear-elastic model beyond yield is an example of: | Ignoring model assumptions | Good practice | Sensitivity analysis | Verification | Outside validity.
 `;

@@ -205,8 +205,8 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 Q: State Euler's formula. | e^{iθ} = cos θ + i sin θ.
 Q: What does multiplying two complex numbers do to their moduli and arguments? | Multiplies the moduli and adds the arguments.
 M1#physics-u02-06-q1: What is |3 − 4i|? | 5 | 7 | 1 | 25 | √(9 + 16) = 5.
-M2#physics-u02-06-q2: What is e^{iπ}? | −1 | 1 | i | 0 | cos π + i sin π = −1.
-M3#physics-u02-06-q3: What is the impedance of a capacitor in complex form? | 1/(iωC) = −i/(ωC) | iωC | iω/C | −iωC | The capacitor current leads the voltage by 90°, giving a factor −i.
+M2#physics-u02-06-q2: What is e^{iπ}? | −1 | 1 | −i | 0 | cos π + i sin π = −1.
+M3#physics-u02-06-q3: What is the impedance of a capacitor in complex form? | 1/(iωC) = −i/(ωC) | i/(ωC) = 1/(−iωC) | −iωC = 1/(i/(ωC)) | iωC = 1/(−i/(ωC)) | The capacitor current leads the voltage by 90°, giving a factor −i.
 
 ## Vectors and vector decomposition
 S: Vectors are added, scaled and multiplied using components. Resolving a vector into perpendicular components turns 2D and 3D problems into independent 1D ones.
@@ -520,7 +520,7 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 Q: Which PDE governs diffusion and heat flow? | ∂u/∂t = D∇^{2}u.
 Q: What is separation of variables? | Assuming a product solution such as X(x)T(t) so the PDE splits into ODEs.
 M1#physics-u02-15-q1: Which is Laplace's equation? | ∇^{2}φ = 0 | ∂φ/∂t = ∇^{2}φ | ∂^{2}φ/∂t^{2} = ∇^{2}φ | ∇φ = 0 | It describes potentials in charge-free regions.
-M2#physics-u02-15-q2: Why does heat diffusion smooth out sharp features? | High-wavenumber modes decay fastest, as e^{−Dk^{2}t} | Heat travels at a fixed speed | The equation is second order in time | Energy is not conserved | Each Fourier mode decays with rate Dk^{2}.
+M2#physics-u02-15-q2: Why does heat diffusion smooth out sharp features? | High-wavenumber modes decay fastest, as e^{−Dk^{2}t} | Heat travels at a fixed finite speed through the material | The diffusion equation is second order in time | Energy is not conserved as the heat spreads out | Each Fourier mode decays with rate Dk^{2}.
 
 ## First- and second-order differential equations
 S: Most of physics reduces to first- and second-order linear ODEs. Learn the standard methods and the standard solutions, because you'll recognise them everywhere.
@@ -627,7 +627,7 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 Q: Why are small oscillations about any equilibrium simple harmonic? | The Taylor expansion of the potential about a minimum is quadratic to leading order.
 Q: Which harmonics does a symmetric square wave contain? | Odd harmonics only, with amplitude ∝ 1/n.
 M1#physics-u02-18-q1: What is the binomial approximation to (1 + x)^{-1/2} for small x? | 1 − x/2 | 1 + x/2 | 1 − 2x | 1 + 2x | (1 + x)^{n} ≈ 1 + nx with n = −1/2.
-M2#physics-u02-18-q2: An even periodic function's Fourier series contains: | Only cosine terms (and a constant) | Only sine terms | Only odd harmonics | No constant term | Cosines are even; sines are odd.
+M2#physics-u02-18-q2: An even periodic function's Fourier series contains: | Only cosine terms (and a constant) | Only sine terms (and no constant) | Only odd harmonics of each type | Sine and cosine terms but no constant | Cosines are even; sines are odd.
 
 ## Fourier transforms
 S: The Fourier transform breaks a (not necessarily periodic) signal into a continuous spectrum of frequencies. It links time and frequency, or position and wavenumber, and explains diffraction, spectroscopy, signal processing and the uncertainty principle.
@@ -695,7 +695,7 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 Q: What is the Laplace transform of f'(t)? | sF(s) − f(0).
 Q: What do the poles of a transfer function tell you? | The system's natural modes; poles in the left half-plane mean stable, decaying behaviour.
 M1#physics-u02-20-q1: What is the Laplace transform of e^{−3t}? | 1/(s + 3) | 1/(s − 3) | 3/s | s/(s + 3) | e^{at} → 1/(s − a) with a = −3.
-M2#physics-u02-20-q2: A system's transfer function has a pole at s = +2. The system is: | Unstable (a mode grows as e^{2t}) | Stable | Critically damped | Oscillatory but bounded | A pole with positive real part gives exponential growth.
+M2#physics-u02-20-q2: A system's transfer function has a pole at s = +2. The system is: | Unstable (a mode grows as e^{2t}) | Stable (a mode decays as e^{−2t}) | Critically damped, with no overshoot | Oscillatory but bounded in amplitude | A pole with positive real part gives exponential growth.
 
 ## Multivariable calculus
 S: Multivariable calculus extends derivatives and integrals to functions of several variables: fields in 3D space, thermodynamic states, probability distributions. It is the working mathematics of fields.
@@ -801,7 +801,7 @@ SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge Uni
 Q: What does the line integral ∫F·dl represent for a force? | The work done by the force along the path.
 Q: What is ∮F·dl for a conservative field? | Zero.
 M1#physics-u02-23-q1: A uniform field of 5 N C^{-1} passes at 60° to the normal through a 2 m^{2} flat surface. What is the flux? | 5 N m^{2} C^{-1} | 10 N m^{2} C^{-1} | 8.7 N m^{2} C^{-1} | 0 | Φ = EA cos 60° = 5 × 2 × 0.5.
-M2#physics-u02-23-q2: Why is the flux of a point charge's field through a closed sphere independent of radius? | E falls as 1/r^{2} while the area grows as r^{2} | The field is uniform | Flux is always zero | Charge density is constant | The two factors cancel, giving Q/ε_{0}.
+M2#physics-u02-23-q2: Why is the flux of a point charge's field through a closed sphere independent of radius? | E falls as 1/r^{2} while the area grows as r^{2} | The field is uniform over the whole sphere | The flux through any closed surface is zero | The charge density inside is constant | The two factors cancel, giving Q/ε_{0}.
 
 ## Vector calculus theorems
 S: The divergence theorem and Stokes' theorem connect what happens inside a region to what happens on its boundary. They convert Maxwell's equations between differential and integral forms and underpin every conservation law.
@@ -979,8 +979,8 @@ SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Sci
 SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: How do fractional uncertainties combine for a product of independent quantities? | In quadrature: (σ_{z}/z)^{2} = (σ_{x}/x)^{2} + (σ_{y}/y)^{2}.
 Q: What is the fractional uncertainty in x^{3} if x has 2%? | 6%.
-M1#physics-u02-28-q1: Why use n − 1 in the sample standard deviation? | The mean was estimated from the same data, using up one degree of freedom | It's a rounding convention | To make s larger for safety | It only matters for n = 1 | Bessel's correction gives an unbiased variance estimate.
-M2#physics-u02-28-q2: A χ^{2} per degree of freedom of 15 means: | The model fits badly or the uncertainties are underestimated | An excellent fit | Uncertainties are overestimated | Not enough data | χ^{2}/ν ≫ 1 signals disagreement beyond the stated errors.
+M1#physics-u02-28-q1: Why use n − 1 in the sample standard deviation? | The mean was estimated from the same data, using up one degree of freedom | It is just a rounding convention that makes the results easier to compare | It makes s slightly larger, to give a safety margin on the uncertainty | It only matters when n = 1, where it avoids dividing by zero | Bessel's correction gives an unbiased variance estimate.
+M2#physics-u02-28-q2: A χ^{2} per degree of freedom of 15 means: | The model fits badly or the uncertainties are underestimated | The model gives an excellent fit to all of the data | The uncertainties on the data points are overestimated | There aren't enough data points to judge the fit | χ^{2}/ν ≫ 1 signals disagreement beyond the stated errors.
 
 ## Numerical methods
 S: Most real problems have no closed-form solution. Numerical methods turn calculus into arithmetic a computer can do: integrating equations of motion, finding roots, evaluating integrals and solving PDEs.
@@ -1014,7 +1014,7 @@ SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: Why is the Euler method poor for orbits? | It doesn't conserve energy, so orbits spiral outward over time.
 Q: How does the error of Simpson's rule scale with step size h? | As h^{4}.
-M1#physics-u02-29-q1: Which method is symplectic and good for long orbital simulations? | Velocity Verlet (leapfrog) | Forward Euler | Bisection | Trapezium rule | Symplectic integrators keep energy errors bounded.
+M1#physics-u02-29-q1: Which method is symplectic and good for long orbital simulations? | Velocity Verlet (leapfrog) | Forward Euler with small steps | Fourth-order Runge–Kutta | The explicit midpoint method | Symplectic integrators keep energy errors bounded.
 M2#physics-u02-29-q2: Halving h in the trapezium rule reduces the error by about: | 4 times | 2 times | 16 times | Not at all | Error ∝ h^{2}.
 
 ## Optimisation
@@ -1117,7 +1117,7 @@ SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wile
 Q: State the residue theorem. | A closed contour integral equals 2πi times the sum of residues of the poles inside it.
 Q: What do the Kramers–Kronig relations connect? | The real (dispersive) and imaginary (absorptive) parts of a causal response function.
 M1#physics-u02-32-q1: What is the residue of 1/(z − 2) at z = 2? | 1 | 2 | 0 | 1/2 | lim (z − 2) × 1/(z − 2) = 1.
-M2#physics-u02-32-q2: Why do analytic functions solve 2D electrostatics problems? | Their real and imaginary parts satisfy Laplace's equation | They are always real | They have no poles | They are periodic | Cauchy–Riemann ⇒ ∇^{2}u = ∇^{2}v = 0.
+M2#physics-u02-32-q2: Why do analytic functions solve 2D electrostatics problems? | Their real and imaginary parts satisfy Laplace's equation | They are always real-valued along the boundaries | They have no poles anywhere in the complex plane | They are periodic in both real and imaginary parts | Cauchy–Riemann ⇒ ∇^{2}u = ∇^{2}v = 0.
 
 ## Group theory and mathematical symmetry
 S: A group is the mathematics of symmetry: a set of transformations that can be combined and undone. Group theory classifies crystals, labels atomic and molecular states, and organises the particles and forces of the Standard Model.
@@ -1153,8 +1153,8 @@ SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicist
 SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is a Lie group? | A continuous group whose elements depend smoothly on parameters, like rotations.
 Q: Which group describes quark colour? | SU(3).
-M1#physics-u02-33-q1: Which is NOT a group axiom? | Commutativity | Closure | Identity | Inverse | Only abelian groups commute.
-M2#physics-u02-33-q2: Why do energy levels show degeneracies? | States related by a symmetry of the Hamiltonian have the same energy | Measurement is imprecise | Electrons repel | All quantum systems are degenerate | Symmetry operations commute with H and map states to equal-energy states.
+M1#physics-u02-33-q1: Which is NOT a group axiom? | Commutativity | Associativity | Closure under the operation | Existence of inverses | Only abelian groups commute.
+M2#physics-u02-33-q2: Why do energy levels show degeneracies? | States related by a symmetry of the Hamiltonian have the same energy | Measurement is too imprecise to resolve the separate energy levels | Electrons repel each other, which pushes levels to equal energies | All quantum systems are degenerate, whatever their Hamiltonian is | Symmetry operations commute with H and map states to equal-energy states.
 
 ## Variational calculus
 S: Variational calculus finds the function, rather than the number, that makes a quantity stationary. It gives the Euler–Lagrange equations and the principle of least action, from which all of classical and much of modern physics can be derived.
@@ -1187,6 +1187,6 @@ SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wile
 SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is the Lagrangian in classical mechanics? | L = T − V, kinetic minus potential energy.
 Q: What curve solves the brachistochrone problem? | A cycloid.
-M1#physics-u02-34-q1: In Lagrangian mechanics, if L doesn't depend on a coordinate q, then: | ∂L/∂q̇ (its conjugate momentum) is conserved | q is constant | The energy is zero | The system is at rest | Lagrange's equation gives d/dt(∂L/∂q̇) = 0.
+M1#physics-u02-34-q1: In Lagrangian mechanics, if L doesn't depend on a coordinate q, then: | ∂L/∂q̇ (its conjugate momentum) is conserved | The coordinate q itself stays constant in time | The total energy of the system must be zero | The system must be at rest in that coordinate | Lagrange's equation gives d/dt(∂L/∂q̇) = 0.
 M2#physics-u02-34-q2: Which physical principle is the optics analogue of least action? | Fermat's principle of least time | Huygens' principle | The superposition principle | Malus's law | Light rays make the optical path stationary.
 `;
