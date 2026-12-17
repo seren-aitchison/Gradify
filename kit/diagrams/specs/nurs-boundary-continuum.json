@@ -1,0 +1,57 @@
+{
+ "id": "nurs-boundary-continuum",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Professional boundaries",
+ "title": "The boundary continuum",
+ "caption": "Professional care sits in the middle. Both ends harm: under-involvement neglects people, over-involvement blurs the relationship and is a common route to boundary violations.",
+ "alt": "Three boxes in a line: under-involvement (distance, coldness, neglect); the zone of helpfulness (warm, empathic, professional care); over-involvement (special treatment, excessive disclosure, secrets, contact outside work, gifts).",
+ "description": [
+  "Under-involvement: distance, coldness, neglect, ignoring needs.",
+  "Zone of helpfulness: warm, empathic, professional care.",
+  "Over-involvement: special treatment, excessive personal disclosure, secrets, contact outside work, gifts.",
+  "Warning signs: extra time with one patient, sharing personal contact details, keeping secrets, feeling defensive when colleagues comment."
+ ],
+ "terms": [
+  "Under-involvement",
+  "Zone of helpfulness",
+  "Over-involvement",
+  "special treatment",
+  "personal disclosure",
+  "secrets",
+  "gifts"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "expect": [
+  "Under-involvement",
+  "Zone of helpfulness",
+  "Over-involvement"
+ ],
+ "blocks": [
+  {
+   "label": "Under-involvement",
+   "col": 0,
+   "row": 0,
+   "note": "distance, coldness, neglect, ignoring needs",
+   "colour": "bad"
+  },
+  {
+   "label": "Zone of helpfulness",
+   "col": 1,
+   "row": 0,
+   "note": "warm, empathic, professional care",
+   "colour": "good"
+  },
+  {
+   "label": "Over-involvement",
+   "col": 2,
+   "row": 0,
+   "note": "special treatment, disclosure, secrets, contact outside work, gifts",
+   "colour": "bad"
+  }
+ ]
+}

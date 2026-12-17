@@ -1,0 +1,72 @@
+{
+ "id": "nurs-mca-principles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Mental Capacity Act 2005",
+ "title": "The five principles of the Mental Capacity Act",
+ "caption": "The first three protect the person's right to decide, including to decide unwisely. The last two govern what happens when, after all that, they lack capacity.",
+ "alt": "Five boxes: assume capacity; take all practicable steps to help the person decide; an unwise decision doesn't mean lack of capacity; anything done for a person who lacks capacity must be in their best interests; choose the less restrictive option.",
+ "description": [
+  "A person must be assumed to have capacity unless it is established that they lack it.",
+  "A person isn't to be treated as unable to decide unless all practicable steps to help them have been taken.",
+  "A person isn't to be treated as unable to decide merely because they make an unwise decision.",
+  "An act or decision for a person who lacks capacity must be in their best interests.",
+  "Consider whether the purpose can be achieved in a less restrictive way."
+ ],
+ "terms": [
+  "assumed to have capacity",
+  "all practicable steps",
+  "unwise decision",
+  "best interests",
+  "less restrictive"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "1 Assume capacity",
+  "2 Support the decision",
+  "3 Unwise isn't incapable",
+  "4 Best interests",
+  "5 Less restrictive"
+ ],
+ "blocks": [
+  {
+   "label": "1 Assume capacity",
+   "col": 0,
+   "row": 0,
+   "note": "unless it is established they lack it",
+   "colour": "good"
+  },
+  {
+   "label": "2 Support the decision",
+   "col": 1,
+   "row": 0,
+   "note": "all practicable steps first",
+   "colour": "good"
+  },
+  {
+   "label": "3 Unwise isn't incapable",
+   "col": 2,
+   "row": 0,
+   "note": "an unwise decision alone proves nothing",
+   "colour": "good"
+  },
+  {
+   "label": "4 Best interests",
+   "col": 3,
+   "row": 0,
+   "note": "for a person who lacks capacity",
+   "colour": "a1"
+  },
+  {
+   "label": "5 Less restrictive",
+   "col": 4,
+   "row": 0,
+   "note": "of their rights and freedom",
+   "colour": "a1"
+  }
+ ]
+}

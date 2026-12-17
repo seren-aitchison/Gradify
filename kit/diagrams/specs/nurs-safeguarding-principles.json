@@ -1,0 +1,58 @@
+{
+ "id": "nurs-safeguarding-principles",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Safeguarding adults",
+ "title": "The six safeguarding principles (Care Act, England)",
+ "caption": "Safeguarding adults is done with the person, not to them: empowerment and proportionality sit alongside protection.",
+ "alt": "Safeguarding adults in the centre with six principles around it: empowerment, prevention, proportionality, protection, partnership and accountability.",
+ "description": [
+  "Empowerment.",
+  "Prevention.",
+  "Proportionality.",
+  "Protection.",
+  "Partnership.",
+  "Accountability."
+ ],
+ "terms": [
+  "Empowerment",
+  "prevention",
+  "proportionality",
+  "protection",
+  "partnership",
+  "accountability"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Safeguarding adults",
+  "note": "with the person"
+ },
+ "arms": [
+  {
+   "label": "Empowerment",
+   "dir": 0
+  },
+  {
+   "label": "Prevention",
+   "dir": 60
+  },
+  {
+   "label": "Proportionality",
+   "dir": 120
+  },
+  {
+   "label": "Protection",
+   "dir": 180
+  },
+  {
+   "label": "Partnership",
+   "dir": 240
+  },
+  {
+   "label": "Accountability",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "nurs-caldicott",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Confidentiality",
+ "title": "The eight Caldicott principles",
+ "caption": "Seven principles limit how confidential information is used. The seventh balances them: the duty to share information for individual care is as important as the duty to protect confidentiality.",
+ "alt": "Eight boxes: justify the purpose; use confidential information only when necessary; use the minimum necessary; access on a strict need-to-know basis; everyone understands their responsibilities; comply with the law; the duty to share information for individual care is as important as the duty to protect confidentiality; inform people and service users about how their information is used.",
+ "description": [
+  "Justify the purpose.",
+  "Use confidential information only when necessary.",
+  "Use the minimum necessary.",
+  "Access on a strict need-to-know basis.",
+  "Everyone must understand their responsibilities.",
+  "Comply with the law.",
+  "The duty to share information for individual care is as important as the duty to protect confidentiality.",
+  "Inform people about how their information is used."
+ ],
+ "terms": [
+  "Caldicott",
+  "Justify the purpose",
+  "only when necessary",
+  "minimum necessary",
+  "need-to-know",
+  "responsibilities",
+  "Comply with the law",
+  "duty to share"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "1 Justify the purpose",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2 Only when necessary",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "3 Minimum necessary",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "4 Need-to-know access",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5 Understand responsibilities",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "6 Comply with the law",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "7 The duty to share",
+   "col": 2,
+   "row": 1,
+   "note": "for individual care: as important as protecting confidentiality",
+   "colour": "good"
+  },
+  {
+   "label": "8 Inform people",
+   "col": 3,
+   "row": 1,
+   "note": "how their information is used",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "nurs-dols-process",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Deprivation of Liberty Safeguards and relevant reforms",
+ "title": "The DoLS process (England and Wales)",
+ "caption": "DoLS covers people aged 18 or over in hospitals and care homes. Elsewhere, and for 16- and 17-year-olds, a deprivation of liberty needs the Court of Protection.",
+ "alt": "A chain: the managing authority (hospital or care home) applies to the supervisory body (the local authority); an urgent authorisation lasts up to 7 days, extendable by 7; six assessments (age, mental health, mental capacity, best interests, eligibility, no refusals); a standard authorisation of up to 12 months; a relevant person's representative, with challenge in the Court of Protection under section 21A.",
+ "description": [
+  "The managing authority applies to the supervisory body (the local authority).",
+  "An urgent authorisation by the managing authority lasts up to 7 days, extendable by up to 7 more.",
+  "A standard authorisation follows six assessments (age, mental health, mental capacity, best interests, eligibility, no refusals) and lasts up to 12 months.",
+  "The person has a relevant person's representative and can challenge in the Court of Protection (section 21A)."
+ ],
+ "terms": [
+  "managing authority",
+  "supervisory body",
+  "urgent authorisation",
+  "7 days",
+  "standard authorisation",
+  "six assessments",
+  "12 months",
+  "relevant person's representative",
+  "Court of Protection",
+  "21A"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Apply",
+  "Urgent authorisation",
+  "Six assessments",
+  "Standard authorisation",
+  "Representative and challenge"
+ ],
+ "steps": [
+  {
+   "label": "Apply",
+   "note": "hospital or care home → local authority"
+  },
+  {
+   "label": "Urgent authorisation",
+   "note": "up to 7 days (+7)"
+  },
+  {
+   "label": "Six assessments",
+   "note": "age, mental health, capacity, best interests, eligibility, no refusals"
+  },
+  {
+   "label": "Standard authorisation",
+   "note": "up to 12 months"
+  },
+  {
+   "label": "Representative and challenge",
+   "note": "RPR; Court of Protection (s21A)"
+  }
+ ]
+}

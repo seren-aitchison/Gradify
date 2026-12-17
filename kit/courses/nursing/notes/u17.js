@@ -181,6 +181,7 @@ H: The five principles (section 1)
 - A person isn't to be treated as unable to make a decision merely because they make an **unwise decision**.
 - An act done or decision made for a person who lacks capacity must be in their **best interests**.
 - Before acting, consider whether the purpose can be achieved in a way that is **less restrictive** of the person's rights and freedom.
+D: nurs-mca-principles
 H: The test of capacity
 - Capacity is **decision-specific** and **time-specific**.
 - **Stage 1 (diagnostic)**: is there an impairment of, or disturbance in the functioning of, the mind or brain? (Following the Supreme Court's 2021 ruling in *A Local Authority v JB*, many now apply the functional test first and then ask whether the inability is because of the impairment.)
@@ -235,6 +236,7 @@ H: Main sections
 - **Section 5(4)**: a **nurse's holding power**: a registered mental health or learning disability nurse can detain an informal inpatient for up to **6 hours** while awaiting a doctor, where the criteria are met.
 - **Section 135 and 136**: police powers to remove a person to a place of safety (section 136 from a public place; up to 24 hours).
 - **Community treatment orders** (section 17A) for people discharged from section 3.
+D: nurs-mha-sections
 H: Rights and safeguards
 - Information about their rights (section 132), given orally and in writing, repeated as needed.
 - Appeal to the **First-tier Tribunal (Mental Health)** in England or the **Mental Health Review Tribunal for Wales**; hospital managers' hearings.
@@ -278,8 +280,10 @@ H: The law
 - **Northern Ireland**: adult safeguarding policy (Adult Safeguarding: Prevention and Protection in Partnership, 2015), with legislation under development.
 H: Six principles (England)
 - **Empowerment**, **prevention**, **proportionality**, **protection**, **partnership** and **accountability**.
+D: nurs-safeguarding-principles
 H: Types of abuse (Care Act statutory guidance)
 - Physical; domestic abuse; sexual; psychological or emotional; financial or material; modern slavery; discriminatory; organisational or institutional; neglect and acts of omission; self-neglect.
+D: nurs-adult-abuse-types
 H: Responding
 - Make sure the person is safe and get medical help if needed.
 - Listen, take it seriously, don't investigate yourself or promise secrecy.
@@ -361,6 +365,7 @@ H: Why DoLS exist
 P: Article 5 of the European Convention on Human Rights protects the right to liberty. In **HL v United Kingdom (2004)** (the "Bournewood" case), the European Court of Human Rights found that a man with autism and learning disabilities had been unlawfully deprived of his liberty in hospital without legal safeguards. DoLS were added to the Mental Capacity Act 2005 (Schedule A1) in response.
 H: The acid test
 P: In **P v Cheshire West and Chester Council [2014] UKSC 19**, the Supreme Court held that a person is deprived of their liberty if they are **under continuous supervision and control** and are **not free to leave**, and they lack capacity to consent to these arrangements. It doesn't matter whether the person objects, whether the arrangements are normal for someone with their condition, or whether the placement is comfortable: "a gilded cage is still a cage".
+D: nurs-acid-test
 H: The DoLS process (England and Wales)
 - Applies to people aged 18 or over in **hospitals and care homes**.
 - The managing authority (the hospital or care home) applies to the **supervisory body** (the local authority).
@@ -369,6 +374,7 @@ H: The DoLS process (England and Wales)
 - The person has a **relevant person's representative** and can challenge the authorisation in the **Court of Protection** (section 21A).
 - Deprivations of liberty in other settings (such as supported living or the person's home) need authorisation by the Court of Protection.
 - **16 and 17-year-olds** are outside DoLS; deprivation of their liberty needs court authorisation.
+D: nurs-dols-process
 H: Reform and the four nations
 - The **Mental Capacity (Amendment) Act 2019** created the **Liberty Protection Safeguards (LPS)** to replace DoLS in England and Wales, but implementation was **postponed** by the UK Government in 2023. DoLS remain in force; check the current position.
 - **Northern Ireland**: deprivation of liberty safeguards under the Mental Capacity Act (Northern Ireland) 2016 have been in force since 2019.
@@ -489,6 +495,7 @@ H: The principles
 - **Storage limitation**: keep it no longer than necessary.
 - **Integrity and confidentiality (security)**.
 - **Accountability**: be able to show compliance.
+D: nurs-data-protection-principles
 H: Lawful basis
 P: Processing personal data needs a lawful basis under **Article 6** (for NHS bodies, usually the performance of a public task) and, for health data, a condition under **Article 9** (usually the provision of health or social care). This means data protection law doesn't usually rely on consent for direct care; the **common law duty of confidentiality** is separate and still applies.
 H: Individuals' rights
@@ -538,6 +545,7 @@ H: Making decisions
 - **Record** the decision, the reasons and what was shared.
 H: The Caldicott principles
 - Justify the purpose; use confidential information only when necessary; use the minimum necessary; access on a strict need-to-know basis; everyone must understand their responsibilities; comply with the law; **the duty to share information for individual care is as important as the duty to protect confidentiality**; inform people about how their information is used.
+D: nurs-caldicott
 K: Keep information confidential unless there is consent, a legal requirement or an overriding public interest; share the minimum, record your reasoning and seek advice.
 !: Refusing to share information needed for a patient's care "because of confidentiality". The duty to share for direct care is as important as the duty to protect.
 T: Common law duty of confidentiality | The legal duty not to disclose information given in confidence without a lawful basis
@@ -908,6 +916,7 @@ H: The boundary continuum
 - **Zone of helpfulness**: warm, empathic, professional care.
 - **Over-involvement**: special treatment, excessive personal disclosure, secrets, contact outside work, gifts, or feeling you are the only one who understands the person.
 - Warning signs include spending extra time with one patient, sharing personal contact details, keeping secrets and feeling defensive when colleagues comment.
+D: nurs-boundary-continuum
 H: Common challenges
 - **Gifts**: follow local policy; small tokens such as chocolates for the team are usually acceptable; money, valuable items and legacies are not, and should be declared.
 - **Social media**: don't accept friend requests from patients or their families; keep privacy settings high; never post about patients.
@@ -1071,6 +1080,7 @@ H: The checklist (section 4)
 - For **life-sustaining treatment**, don't be motivated by a desire to bring about the person's death.
 - Consider the person's **past and present wishes and feelings**, **beliefs and values**, and other factors they would consider.
 - **Consult** others: anyone named by the person, carers and people interested in their welfare, attorneys and deputies; involve an **IMCA** where required.
+D: nurs-best-interests-checklist
 H: How the courts interpret it
 P: In **Aintree University Hospitals NHS Foundation Trust v James [2013] UKSC 67**, the Supreme Court held that best interests must be considered in the widest sense, including social and psychological factors, and that decision-makers must try to put themselves in the place of the patient and ask what their attitude to the treatment is or would be likely to be. The decision isn't simply what a reasonable person would want, nor is it the family's decision.
 H: Who decides
@@ -1151,6 +1161,7 @@ H: Stages
 - **Investigation**: evidence is gathered and the registrant is invited to respond.
 - **Case examiners** (a registrant and a lay person) decide whether there is a case to answer. They may close the case, give **advice** or a **warning**, agree **undertakings** with the registrant, or refer the case to the **Fitness to Practise Committee**.
 - **Adjudication**: the committee considers the case at a **hearing** (usually public) or a **meeting**, deciding the facts, whether they amount to misconduct (or another ground), whether fitness to practise is currently impaired, and any sanction.
+D: nurs-ftp-stages
 H: Interim orders
 P: Where there may be a serious risk to the public, or it is in the public interest or the registrant's own interests, the NMC can apply for an **interim suspension order** or **interim conditions of practice order** while the case is investigated. These are reviewed regularly.
 H: Sanctions
@@ -1159,6 +1170,7 @@ H: Sanctions
 - **Conditions of practice order**: restrictions and requirements, up to three years.
 - **Suspension order**: up to one year, reviewed before expiry.
 - **Striking-off order**: removal from the register; usually no application to restore for five years.
+D: nurs-ftp-sanctions
 Sanctions aren't meant to punish; they protect the public, maintain confidence and uphold standards, and must be proportionate.
 H: Rights and support
 - Registrants can respond, provide evidence and reflections, and be represented (often by their trade union or professional body).

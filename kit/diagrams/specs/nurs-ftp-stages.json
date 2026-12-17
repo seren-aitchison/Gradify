@@ -1,0 +1,58 @@
+{
+ "id": "nurs-ftp-stages",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Regulatory investigations",
+ "title": "NMC fitness to practise: the stages",
+ "caption": "Most concerns never reach a hearing: many are closed at screening or handled locally, and case examiners can close a case or agree undertakings before adjudication.",
+ "alt": "A chain of five stages: referral; screening; investigation; case examiners decide whether there is a case to answer; adjudication by the Fitness to Practise Committee at a hearing or meeting.",
+ "description": [
+  "Referral: from employers, the public, the police, other regulators or self-referral.",
+  "Screening: is it about fitness to practise and does it need investigation?",
+  "Investigation: evidence is gathered and the registrant responds.",
+  "Case examiners decide whether there is a case to answer: close, advice, warning, undertakings, or refer.",
+  "Adjudication: a hearing or meeting decides the facts, misconduct, current impairment and any sanction."
+ ],
+ "terms": [
+  "Referral",
+  "self-referral",
+  "Screening",
+  "Investigation",
+  "Case examiners",
+  "case to answer",
+  "undertakings",
+  "Adjudication",
+  "hearing"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Referral",
+  "Screening",
+  "Investigation",
+  "Case examiners",
+  "Adjudication"
+ ],
+ "steps": [
+  {
+   "label": "Referral",
+   "note": "employer, public, police, self"
+  },
+  {
+   "label": "Screening",
+   "note": "fitness to practise? many closed"
+  },
+  {
+   "label": "Investigation",
+   "note": "evidence; registrant responds"
+  },
+  {
+   "label": "Case examiners",
+   "note": "case to answer? advice, warning, undertakings"
+  },
+  {
+   "label": "Adjudication",
+   "note": "hearing or meeting; impairment; sanction"
+  }
+ ]
+}

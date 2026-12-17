@@ -1,0 +1,63 @@
+{
+ "id": "nurs-ftp-sanctions",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Regulatory investigations",
+ "title": "NMC sanctions, from least to most severe",
+ "caption": "The panel starts with the least restrictive sanction and moves up only as far as is needed to protect the public and uphold standards.",
+ "alt": "Five layers from least to most severe: no further action; caution order (one to five years); conditions of practice order (up to three years); suspension order (up to one year); striking-off order (usually no restoration application for five years).",
+ "description": [
+  "No further action.",
+  "Caution order: one to five years, recorded on the register.",
+  "Conditions of practice order: up to three years.",
+  "Suspension order: up to one year, reviewed before expiry.",
+  "Striking-off order: removal from the register; usually no application to restore for five years."
+ ],
+ "terms": [
+  "No further action",
+  "Caution order",
+  "five years",
+  "Conditions of practice order",
+  "three years",
+  "Suspension order",
+  "one year",
+  "Striking-off order"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "expect": [
+  "No further action",
+  "Caution order",
+  "Conditions of practice",
+  "Suspension",
+  "Striking-off"
+ ],
+ "arrowLabel": "more severe",
+ "items": [
+  {
+   "label": "No further action",
+   "colour": "good"
+  },
+  {
+   "label": "Caution order",
+   "detail": "1 to 5 years, on the register",
+   "colour": "a1"
+  },
+  {
+   "label": "Conditions of practice",
+   "detail": "up to 3 years",
+   "colour": "a5"
+  },
+  {
+   "label": "Suspension",
+   "detail": "up to 1 year, reviewed",
+   "colour": "a3"
+  },
+  {
+   "label": "Striking-off",
+   "detail": "usually no restoration application for 5 years",
+   "colour": "bad"
+  }
+ ]
+}

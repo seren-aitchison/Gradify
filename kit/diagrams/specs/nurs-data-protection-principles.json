@@ -1,0 +1,83 @@
+{
+ "id": "nurs-data-protection-principles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Data protection",
+ "title": "The data protection principles (UK GDPR)",
+ "caption": "Six principles govern how personal data are handled, and the seventh, accountability, means being able to show you followed them.",
+ "alt": "Seven boxes: lawfulness, fairness and transparency; purpose limitation; data minimisation; accuracy; storage limitation; integrity and confidentiality (security); accountability.",
+ "description": [
+  "Lawfulness, fairness and transparency.",
+  "Purpose limitation: collect for specified purposes.",
+  "Data minimisation: only what is necessary.",
+  "Accuracy: keep it accurate and up to date.",
+  "Storage limitation: keep it no longer than necessary.",
+  "Integrity and confidentiality (security).",
+  "Accountability: be able to show compliance."
+ ],
+ "terms": [
+  "Lawfulness, fairness and transparency",
+  "Purpose limitation",
+  "Data minimisation",
+  "Accuracy",
+  "Storage limitation",
+  "Integrity and confidentiality",
+  "Accountability"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Lawful, fair, transparent",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Purpose limitation",
+   "col": 1,
+   "row": 0,
+   "note": "specified purposes only",
+   "colour": "a1"
+  },
+  {
+   "label": "Data minimisation",
+   "col": 2,
+   "row": 0,
+   "note": "only what is necessary",
+   "colour": "a5"
+  },
+  {
+   "label": "Accuracy",
+   "col": 3,
+   "row": 0,
+   "note": "accurate and up to date",
+   "colour": "a5"
+  },
+  {
+   "label": "Storage limitation",
+   "col": 0,
+   "row": 1,
+   "note": "no longer than necessary",
+   "colour": "a4"
+  },
+  {
+   "label": "Integrity and confidentiality",
+   "col": 1,
+   "row": 1,
+   "note": "security",
+   "colour": "a4"
+  },
+  {
+   "label": "Accountability",
+   "col": 2,
+   "row": 1,
+   "note": "be able to show compliance",
+   "colour": "a3",
+   "cs": 2
+  }
+ ]
+}

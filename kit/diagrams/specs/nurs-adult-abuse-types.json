@@ -1,0 +1,95 @@
+{
+ "id": "nurs-adult-abuse-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Safeguarding adults",
+ "title": "Types of abuse in the Care Act statutory guidance",
+ "caption": "Ten types, several of which are easy to miss: organisational abuse by a service, discriminatory abuse, modern slavery, and self-neglect, which needs no other person at all.",
+ "alt": "Ten boxes: physical; domestic abuse; sexual; psychological or emotional; financial or material; modern slavery; discriminatory; organisational or institutional; neglect and acts of omission; self-neglect.",
+ "description": [
+  "Physical; domestic abuse; sexual; psychological or emotional; financial or material; modern slavery; discriminatory; organisational or institutional; neglect and acts of omission; self-neglect."
+ ],
+ "terms": [
+  "Physical",
+  "domestic abuse",
+  "sexual",
+  "psychological",
+  "financial",
+  "modern slavery",
+  "discriminatory",
+  "organisational",
+  "neglect and acts of omission",
+  "self-neglect"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Physical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Domestic abuse",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sexual",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Psychological",
+   "col": 3,
+   "row": 0,
+   "note": "or emotional",
+   "colour": "a1"
+  },
+  {
+   "label": "Financial",
+   "col": 4,
+   "row": 0,
+   "note": "or material",
+   "colour": "a5"
+  },
+  {
+   "label": "Modern slavery",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Discriminatory",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Organisational",
+   "col": 2,
+   "row": 1,
+   "note": "or institutional",
+   "colour": "a3"
+  },
+  {
+   "label": "Neglect",
+   "col": 3,
+   "row": 1,
+   "note": "and acts of omission",
+   "colour": "a3"
+  },
+  {
+   "label": "Self-neglect",
+   "col": 4,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

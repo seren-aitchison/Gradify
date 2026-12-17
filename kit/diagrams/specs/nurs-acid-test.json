@@ -1,0 +1,55 @@
+{
+ "id": "nurs-acid-test",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Deprivation of Liberty Safeguards and relevant reforms",
+ "title": "The acid test for a deprivation of liberty",
+ "caption": "From Cheshire West (2014): it doesn't matter whether the person objects, whether the arrangements are normal for someone with their condition, or how comfortable the placement is. A gilded cage is still a cage.",
+ "alt": "A decision. Is the person under continuous supervision and control? Are they not free to leave? Do they lack capacity to consent to these arrangements? If all three are yes, they are deprived of their liberty and it must be authorised. A no at any point means this isn't a deprivation of liberty under the test.",
+ "description": [
+  "P v Cheshire West and Chester Council [2014] UKSC 19: a person is deprived of their liberty if they are under continuous supervision and control and are not free to leave, and they lack capacity to consent to these arrangements.",
+  "It doesn't matter whether the person objects, whether the arrangements are normal for someone with their condition, or whether the placement is comfortable."
+ ],
+ "terms": [
+  "Cheshire West",
+  "continuous supervision and control",
+  "not free to leave",
+  "lack capacity to consent",
+  "gilded cage"
+ ],
+ "start": "sup",
+ "nodes": {
+  "sup": {
+   "q": "Under continuous supervision and control?",
+   "yes": "leave",
+   "no": "n1"
+  },
+  "n1": {
+   "outcome": "Not a deprivation of liberty under the acid test",
+   "tone": "neutral"
+  },
+  "leave": {
+   "q": "Not free to leave?",
+   "yes": "cap",
+   "no": "n2"
+  },
+  "n2": {
+   "outcome": "Not a deprivation of liberty under the acid test",
+   "tone": "neutral"
+  },
+  "cap": {
+   "q": "Lacks capacity to consent to the arrangements?",
+   "yes": "dol",
+   "no": "n3"
+  },
+  "n3": {
+   "outcome": "Can consent: their valid consent means it isn't a deprivation",
+   "tone": "good"
+  },
+  "dol": {
+   "outcome": "Deprived of liberty: it must be authorised (DoLS or court)",
+   "tone": "bad"
+  }
+ }
+}

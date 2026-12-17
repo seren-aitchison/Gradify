@@ -1,0 +1,81 @@
+{
+ "id": "nurs-mha-sections",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Mental Health Act",
+ "title": "Main sections of the Mental Health Act 1983",
+ "caption": "The sections differ in purpose, length and who can authorise them. A registered mental health or learning disability nurse holds one power directly: section 5(4).",
+ "alt": "Six boxes: section 2, assessment, up to 28 days; section 3, treatment, up to 6 months, renewable; section 4, emergency assessment, up to 72 hours; section 5(2), doctor's holding power, up to 72 hours; section 5(4), nurse's holding power, up to 6 hours; section 136, police power from a public place to a place of safety, up to 24 hours.",
+ "description": [
+  "Section 2: assessment, up to 28 days; AMHP or nearest relative application, two medical recommendations.",
+  "Section 3: treatment, up to 6 months, renewable.",
+  "Section 4: emergency assessment, up to 72 hours, one medical recommendation.",
+  "Section 5(2): a doctor's or approved clinician's holding power for an informal inpatient, up to 72 hours.",
+  "Section 5(4): a nurse's holding power, up to 6 hours while awaiting a doctor.",
+  "Section 136: police removal from a public place to a place of safety, up to 24 hours."
+ ],
+ "terms": [
+  "Section 2",
+  "28 days",
+  "Section 3",
+  "6 months",
+  "Section 4",
+  "72 hours",
+  "Section 5(2)",
+  "Section 5(4)",
+  "nurse's holding power",
+  "6 hours",
+  "136",
+  "place of safety",
+  "24 hours"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Section 2: up to 28 days",
+   "col": 0,
+   "row": 0,
+   "note": "assessment; two medical recommendations",
+   "colour": "a1"
+  },
+  {
+   "label": "Section 3: up to 6 months",
+   "col": 1,
+   "row": 0,
+   "note": "treatment; renewable",
+   "colour": "a5"
+  },
+  {
+   "label": "Section 4: up to 72 hours",
+   "col": 2,
+   "row": 0,
+   "note": "emergency assessment; one recommendation",
+   "colour": "a3"
+  },
+  {
+   "label": "Section 5(2): up to 72 hours",
+   "col": 0,
+   "row": 1,
+   "note": "doctor's holding power, informal inpatient",
+   "colour": "a4"
+  },
+  {
+   "label": "Section 5(4): up to 6 hours",
+   "col": 1,
+   "row": 1,
+   "note": "nurse's holding power, awaiting a doctor",
+   "colour": "bad"
+  },
+  {
+   "label": "Section 136: up to 24 hours",
+   "col": 2,
+   "row": 1,
+   "note": "police: public place to a place of safety",
+   "colour": "a2"
+  }
+ ]
+}

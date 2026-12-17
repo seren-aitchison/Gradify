@@ -1,0 +1,86 @@
+{
+ "id": "nurs-best-interests-checklist",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Best interests",
+ "title": "The best interests checklist (MCA section 4)",
+ "caption": "Best interests is not what the professional thinks is best: it starts from the person's own wishes, feelings, beliefs and values, and from involving them as fully as possible.",
+ "alt": "Seven boxes: no assumptions from age, appearance, condition or behaviour; consider all relevant circumstances; could they regain capacity and can it wait; involve the person as fully as possible; for life-sustaining treatment, not motivated by a desire to bring about death; their past and present wishes, feelings, beliefs and values; consult others, including an IMCA where required.",
+ "description": [
+  "Don't make assumptions based on age, appearance, condition or behaviour.",
+  "Consider all relevant circumstances.",
+  "Consider whether the person is likely to regain capacity, and whether the decision can wait.",
+  "Permit and encourage the person to participate as fully as possible.",
+  "For life-sustaining treatment, don't be motivated by a desire to bring about the person's death.",
+  "Consider the person's past and present wishes and feelings, beliefs and values.",
+  "Consult others: people named by the person, carers, attorneys and deputies; involve an IMCA where required."
+ ],
+ "terms": [
+  "age, appearance, condition or behaviour",
+  "all relevant circumstances",
+  "regain capacity",
+  "participate",
+  "life-sustaining treatment",
+  "wishes and feelings",
+  "beliefs and values",
+  "Consult",
+  "IMCA"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "No assumptions",
+   "col": 0,
+   "row": 0,
+   "note": "from age, appearance, condition, behaviour",
+   "colour": "a1"
+  },
+  {
+   "label": "All circumstances",
+   "col": 1,
+   "row": 0,
+   "note": "everything relevant",
+   "colour": "a1"
+  },
+  {
+   "label": "Regain capacity?",
+   "col": 2,
+   "row": 0,
+   "note": "can the decision wait?",
+   "colour": "a5"
+  },
+  {
+   "label": "Involve the person",
+   "col": 3,
+   "row": 0,
+   "note": "as fully as possible",
+   "colour": "good"
+  },
+  {
+   "label": "Life-sustaining treatment",
+   "col": 0,
+   "row": 1,
+   "note": "not motivated by wanting death",
+   "colour": "a3"
+  },
+  {
+   "label": "Their wishes and values",
+   "col": 1,
+   "row": 1,
+   "note": "past and present; beliefs",
+   "colour": "good"
+  },
+  {
+   "label": "Consult others",
+   "col": 2,
+   "row": 1,
+   "note": "carers, attorneys, deputies; IMCA where required",
+   "colour": "a4",
+   "cs": 2
+  }
+ ]
+}
