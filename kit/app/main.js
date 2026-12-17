@@ -149,6 +149,7 @@ import { thisDevice } from "../ui/responsive.js";
 import { continueItems, continueHtml } from "./continue-view.js";
 import { myCourses } from "../ui/global-nav.js";
 import { confirmDestructive } from "../ui/overlay.js";
+import { deleteMyAccount } from "../data/account.js";
 const DAY = 864e5;
 const dayKey = (d) => { const x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
 const today = () => dayKey(new Date());
@@ -2424,7 +2425,7 @@ async function renderAccount() {
       <div class="pp-actions" role="radiogroup" aria-label="Haptic strength">${[["soft", "Soft"], ["crisp", "Crisp"], ["warm", "Warm"], ["silent", "Silent"]].map(([v, t]) => `<button type="button" class="btn ${hapticProfile() === v ? "btn-primary" : "btn-ghost"} pp-btn" role="radio" aria-checked="${hapticProfile() === v}" data-hprofile="${v}"><span>${t}</span></button>`).join("")}</div></article>` : ""}
     <div id="notify-slot"></div>
     <article class="panel glass"><h3>Your data</h3><p class="sub">${SITE ? `It's yours. Download or delete everything you've added on ${esc(SITE)}. Your notes on other Gradify sites stay as they are.` : "It's yours. Download everything, or delete it."}</p>
-      <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" id="export"><span>Download my data</span></button><button type="button" class="btn btn-ghost lg btn-sm danger" id="wipe"><span>Delete all my data</span></button></div></article>
+      <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" id="export"><span>Download my data</span></button><button type="button" class="btn btn-ghost lg btn-sm danger" id="wipe"><span>Delete all my data</span></button>${user ? `<button type="button" class="btn btn-ghost lg btn-sm danger" id="delete-account"><span>Delete my account</span></button>` : ""}</div>${user ? `<p class="sub">Deleting your account removes your sign-in and everything saved to it, and cancels any subscription. It can't be undone.</p>` : ""}</article>
     ${workspaceDataHtml()}
     ${consentPanelHtml(consentNow, esc)}
   </section>`;
@@ -2482,6 +2483,16 @@ async function renderAccount() {
     clearJots();   // quick notes live beside the store, on this device (kit/notes/jot.js)
     profile = await store.getProfile();
     location.hash = "#/start";
+  });
+  $("#delete-account")?.addEventListener("click", async () => {
+    if (!(await confirmDestructive({ title: "Delete your account?", body: "Your sign-in, notes, flashcards, review history, plan, progress and any subscription go for good. Download your data first if you might want it.", confirm: "Delete my account" }))) return;
+    try {
+      await deleteMyAccount(store);
+      clearJots();
+      try { await store.signOut(); } catch { /* the account is gone; the sign-in goes with it */ }
+      toast("Your account has been deleted.");
+      location.hash = "#/start"; location.reload();
+    } catch (err) { toast(esc(err.message)); }
   });
   $("#signin")?.addEventListener("submit", async (e) => {
     e.preventDefault();

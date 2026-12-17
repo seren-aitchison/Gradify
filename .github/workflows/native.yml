@@ -3,7 +3,7 @@
 #   Android: a debug APK you can install on a phone (sideload) to try the app.
 #   iOS:     an unsigned build for the iPhone simulator, proving the project compiles. Putting it on real iPhones or the
 #            App Store needs the Apple Developer account and signing (docs/APP-STORE.md); nothing here has a secret.
-# Capacitor is installed for the run only (--no-save), so the website's lockfile is untouched.
+# Capacitor is installed for the run only (the android job with --no-save; the iOS job installs the plugins in the runner so `cap sync` links them): nothing is committed back.
 name: Build the phone apps
 
 on:
@@ -51,8 +51,9 @@ jobs:
           node-version: 22
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
-      - run: npm i --no-save --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP
-      # the Xcode project is committed (ios/), with the app's own Swift (Sign in with Apple); only add it if it's missing
+      # a normal install (not --no-save): `cap sync` only links plugins listed in package.json. This changes the runner's copy only; nothing is committed.
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor-community/apple-sign-in@7
+      # the Xcode project is committed (ios/), with its entitlement and privacy manifest; only add it if it's missing
       - run: test -d ios || npx cap add ios
       - run: npx cap sync ios
       - name: Build for the iPhone simulator (unsigned)

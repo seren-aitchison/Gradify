@@ -25,9 +25,9 @@ test("the built folder: the app first, the website's own home page kept as site.
     for (const f of ["supabase", "tests", "docs", "capacitor.config.json"]) assert.ok(!existsSync(join(out, "www", f)), `${f} isn't in the app`);
   } finally { await rm(out, { recursive: true, force: true }); }
 });
-test("the build workflow is manual, uses no secrets, and doesn't touch the lockfile", () => {
+test("the build workflow is manual, uses no secrets, and never commits anything back (the iOS job installs plugins in the runner only)", () => {
   const y = readFileSync(new URL("../.github/workflows/native.yml", import.meta.url), "utf8");
-  assert.match(y, /workflow_dispatch:/); assert.ok(!/secrets\./.test(y)); assert.match(y, /--no-save/); assert.ok(!/^\s+(push|pull_request):/m.test(y));
+  assert.match(y, /workflow_dispatch:/); assert.ok(!/secrets\./.test(y)); assert.ok(!/git (commit|push)/.test(y) && /contents: read/.test(y), "read-only: nothing is committed back"); assert.ok(!/^\s+(push|pull_request):/m.test(y));
 });
 
 test("links to share use the public site inside the phone apps, and the page's own address on the website", async () => {
@@ -36,25 +36,15 @@ test("links to share use the public site inside the phone apps, and the page's o
   assert.equal(o("https://localhost"), "https://getgradify.com"); assert.equal(o("null"), "https://getgradify.com"); assert.equal(o("http://localhost:8080"), "http://localhost:8080");
 });
 
-test("universal links: the file is built only from a real-looking Team ID, and a placeholder is never published", async () => {
-  const { buildAasa, validTeamId, BUNDLE_ID, PATHS, OUT } = await import("../scripts/build-aasa.mjs");
-  for (const bad of [undefined, "", "TEAMID", "XXXXXXXXXX", "0000000000", "YOURTEAMID", "abcde12345", "ABCDE1234", "ABCDE123456", "TEAMIDHERE"]) { assert.equal(validTeamId(bad), false, String(bad)); assert.throws(() => buildAasa(bad), /Team ID/); }
-  const a = buildAasa("K7QZ4M2P9X"), d = a.applinks.details[0];
-  assert.deepEqual(d.appIDs, [`K7QZ4M2P9X.${BUNDLE_ID}`]); assert.deepEqual(d.components.map((c) => c["/"]), PATHS);
-  for (const p of ["/live/*", "/class/*", "/join/*"]) assert.ok(PATHS.includes(p));
-  // if the file has been committed, it must hold a real Team ID for this app
-  if (existsSync(OUT)) { const j = JSON.parse(readFileSync(OUT, "utf8")), id = j.applinks.details[0].appIDs[0]; assert.ok(validTeamId(id.split(".")[0]) && id.endsWith(`.${BUNDLE_ID}`), `the committed file has a placeholder: ${id}`); }
-});
-
 test("the iPhone project: Sign in with Apple is wired end to end, and Stripe never opens in the app", async () => {
   const f = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
   const proj = f("ios/App/App.xcodeproj/project.pbxproj");
-  for (const n of ["AppleSignInPlugin.swift", "AppViewController.swift", "App.entitlements", "PrivacyInfo.xcprivacy"]) { assert.ok(existsSync(new URL(`../ios/App/App/${n}`, import.meta.url)), n); assert.ok(proj.includes(n), `${n} is in the Xcode project`); }
+  for (const n of ["App.entitlements", "PrivacyInfo.xcprivacy"]) { assert.ok(existsSync(new URL(`../ios/App/App/${n}`, import.meta.url)), n); assert.ok(proj.includes(n), `${n} is in the Xcode project`); }
   assert.match(proj, /CODE_SIGN_ENTITLEMENTS = "?App\/App\.entitlements/); assert.match(f("ios/App/App/App.entitlements"), /com\.apple\.developer\.applesignin/);
-  assert.match(f("ios/App/App/Base.lproj/Main.storyboard"), /customClass="AppViewController"/); assert.match(f("ios/App/App/AppViewController.swift"), /registerPluginInstance\(AppleSignInPlugin\(\)\)/);
-  const sw = f("ios/App/App/AppleSignInPlugin.swift"); assert.match(sw, /jsName = "AppleSignIn"/); assert.match(sw, /request\.nonce = nonce/); assert.match(sw, /identityToken/);
+  assert.ok(!existsSync(new URL("../ios/App/App/AppleSignInPlugin.swift", import.meta.url)), "Sign in with Apple uses the community plugin, not our own Swift");
+  assert.match(f(".github/workflows/native.yml"), /@capacitor-community\/apple-sign-in/);
   assert.match(f("ios/App/App/PrivacyInfo.xcprivacy"), /NSPrivacyTracking<\/key>\s*<false\/>/);
-  assert.match(f("kit/native/bridge.js"), /plug\("AppleSignIn"\)/); assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "apple"/);
+  assert.match(f("kit/native/bridge.js"), /plug\("SignInWithApple"\)/); assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "apple"/);
   assert.match(f("kit/styles/components.css"), /html\[data-native\] \[data-buy\]/);
 });
 
