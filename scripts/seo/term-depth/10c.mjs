@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "students-t-test": {
+    e: "A student measures leaf length in sun and shade. The t-test gives t = 3.2 with 18 degrees of freedom; the critical value at p = 0.05 is 2.10, so the difference in means is significant.",
+    m: "Using a t-test to look for a correlation or to compare categories. It compares the means of two sets of continuous data.",
+    x: "State a null hypothesis, calculate t, find degrees of freedom (n₁ + n₂ − 2 for unpaired), compare with the critical value and conclude in terms of the null hypothesis.",
+    q: [["When should I use a t-test?", "To compare the means of two groups of continuous, roughly normally distributed data."],
+      ["What does a significant result mean?", "The probability that the difference is due to chance is less than 5%, so the null hypothesis is rejected."]],
+  },
+  summation: {
+    e: "One weak stimulus to a Pacinian corpuscle produces a small generator potential below threshold. Several arriving close together add up (temporal summation) and trigger an action potential.",
+    m: "Confusing spatial and temporal summation. Spatial is inputs from several neurones at once; temporal is repeated inputs from one neurone in quick succession.",
+    x: "Explain both types at synapses, and how summation with inhibitory synapses lets neurones integrate information.",
+    q: [["What is spatial summation?", "Several presynaptic neurones together releasing enough neurotransmitter to reach threshold."],
+      ["Why is summation useful?", "It filters out weak, random signals and lets the nervous system integrate many inputs."]],
+  },
+  supernatant: {
+    e: "In cell fractionation, a liver homogenate is spun at low speed, leaving nuclei in the pellet. The supernatant is poured off and spun faster to pellet mitochondria, and so on.",
+    m: "Mixing up pellet and supernatant. The pellet is the solid at the bottom; the supernatant is the liquid above.",
+    x: "Describe differential centrifugation in order of organelle size and density, and why the solution is ice-cold, buffered and isotonic.",
+    q: [["What order do organelles separate in?", "Nuclei first, then chloroplasts (in plants), mitochondria, lysosomes, ER and ribosomes."],
+      ["Why is the homogenate kept ice-cold?", "To slow enzymes that would damage organelles."]],
+  },
+  "supervised-learning": {
+    e: "A model is trained on thousands of labelled X-ray images (pneumonia or not) and learns to classify new X-rays. Predicting house prices from features is supervised regression.",
+    m: "Testing the model on the same data it was trained on. It must be tested on separate, unseen data, or its accuracy is overestimated.",
+    x: "Distinguish classification and regression, split data into training and test sets, and discuss overfitting and bias in labelled data.",
+    q: [["What is unsupervised learning?", "Finding patterns in unlabelled data, such as clustering."],
+      ["What is overfitting?", "A model that fits its training data too closely, so it performs poorly on new data."]],
+  },
+  symptom: {
+    e: "Tiredness, a sore throat and headache are symptoms a patient reports. A raised temperature measured by a doctor is a sign.",
+    m: "Using symptom and sign as the same. Symptoms are what the patient feels; signs are what others can observe or measure.",
+    x: "Describe the symptoms of a named disease and explain how the pathogen causes them, such as toxins or cell damage.",
+    q: [["What is the difference between a sign and a symptom?", "A symptom is reported by the patient; a sign is observed or measured by someone else."],
+      ["Why can infections spread before symptoms?", "Pathogens can multiply and be passed on during the incubation period."]],
+  },
+  "synthetic-biology": {
+    e: "Scientists engineered yeast to produce artemisinic acid, a precursor of the antimalarial drug artemisinin, by inserting genes from plants.",
+    m: "Thinking it's the same as traditional genetic engineering. Synthetic biology designs new parts and systems, often from standardised DNA components.",
+    x: "Give applications (medicines, biofuels, biosensors) and evaluate the risks and ethical issues.",
+    q: [["What is a BioBrick?", "A standardised DNA part that can be combined with others to build genetic circuits."],
+      ["Has a synthetic genome been made?", "Yes, Craig Venter's team made a synthetic bacterial genome in 2010."]],
+  },
+  "systematic-sampling": {
+    e: "To see how plants change from a footpath into a meadow, a student places a quadrat every 2 m along a tape measure (a belt transect).",
+    m: "Using systematic sampling when you want an average across a uniform area. Random sampling is better there; systematic suits gradients.",
+    x: "Choose between random and systematic sampling and justify it, and describe how to carry out a transect.",
+    q: [["When should you use systematic sampling?", "When there is a change across the area, such as from shade to light."],
+      ["What is a belt transect?", "Quadrats placed continuously or at intervals along a line."]],
+  },
+  systole: {
+    e: "In atrial systole, the atria contract and push blood into the ventricles. In ventricular systole, the ventricles contract, the atrioventricular valves close and blood is pushed into the arteries.",
+    m: "Saying all chambers contract at once. Atria contract first, then ventricles.",
+    x: "Use pressure graphs of the cardiac cycle to explain when valves open and close during systole.",
+    q: [["What is systolic blood pressure?", "The highest pressure in the arteries, during ventricular systole."],
+      ["What causes the 'lub' heart sound?", "The atrioventricular valves closing at the start of ventricular systole."]],
+  },
+  "target-cell": {
+    e: "Insulin's target cells include liver, muscle and fat cells, which have insulin receptors. Red blood cells lack them, so insulin doesn't affect their glucose uptake in the same way.",
+    m: "Thinking hormones only reach target cells. Hormones travel everywhere in the blood; only cells with the right receptors respond.",
+    x: "Explain why hormones are specific: the receptor's shape is complementary to the hormone.",
+    q: [["Why don't all cells respond to a hormone?", "Only target cells have receptors with a complementary shape."],
+      ["What happens if receptors stop working?", "Cells don't respond, as in type 2 diabetes with insulin resistance."]],
+  },
+  telomere: {
+    e: "Each time a body cell divides, its telomeres get a little shorter. When they're too short, the cell stops dividing. Cancer cells often reactivate telomerase, so they can divide without limit.",
+    m: "Thinking telomeres contain genes. They're repeated non-coding sequences that protect genes from being lost.",
+    x: "Explain why telomeres shorten (DNA polymerase can't copy the very end) and link telomere length to ageing and cancer.",
+    q: [["What is telomerase?", "An enzyme that adds repeats to telomeres, active in stem cells and many cancer cells."],
+      ["What is the human telomere sequence?", "TTAGGG, repeated many times."]],
+  },
+};

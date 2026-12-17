@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "solvent-front": {
+    e: "In a chromatography practical, the solvent rises 8.0 cm and a dye spot rises 4.0 cm, so the dye's Rf value is 4.0 ÷ 8.0 = 0.5.",
+    m: "Forgetting to mark the solvent front as soon as the paper is removed. The solvent evaporates quickly and the line disappears.",
+    x: "Calculate Rf values (distance moved by spot ÷ distance moved by solvent front) and use them to identify substances by comparing with known values.",
+    q: [["Why mark the solvent front immediately?", "It dries quickly and becomes invisible."],
+      ["Can an Rf value be greater than 1?", "No, because a spot can't travel further than the solvent."]],
+  },
+  "specialised-cell": {
+    e: "A sperm cell has a tail to swim, many mitochondria to release energy, and an acrosome with enzymes to digest the egg's outer layer. A root hair cell has a long extension for a large surface area.",
+    m: "Listing features without linking them to the job. Each feature should be explained in terms of how it helps the function.",
+    x: "For a named cell, give each adaptation and its purpose, and explain how cells become specialised through differentiation.",
+    q: [["How do cells become specialised?", "By differentiation, switching on some genes and switching off others."],
+      ["What is an example of a specialised plant cell?", "A palisade cell, packed with chloroplasts for photosynthesis."]],
+  },
+  speciation: {
+    e: "Darwin's finches on the Galápagos evolved from one ancestral species into many, each with beaks suited to different foods on different islands.",
+    m: "Thinking speciation happens within one generation. It usually takes many generations, except in cases like polyploidy in plants.",
+    x: "Describe the stages: populations separated, no gene flow, different selection pressures, changes in allele frequencies, reproductive isolation. Distinguish allopatric and sympatric speciation.",
+    q: [["What is the difference between allopatric and sympatric speciation?", "Allopatric involves geographical separation; sympatric happens in the same place."],
+      ["How do we know speciation has happened?", "When the populations can no longer interbreed to produce fertile offspring."]],
+  },
+  species: {
+    e: "Lions and tigers can produce ligers in captivity, but these are usually infertile, so lions and tigers are separate species.",
+    m: "Applying the definition to organisms that reproduce asexually or are extinct. For bacteria and fossils, scientists use similarities in DNA or body form instead.",
+    x: "Give the biological species concept and its problems, and explain how binomial names identify species.",
+    q: [["What is a binomial name?", "The two-part scientific name of a species, such as Homo sapiens: genus then species."],
+      ["Why is defining a species difficult?", "Some species hybridise, some reproduce asexually and fossils can't be tested."]],
+  },
+  "stabilising-selection": {
+    e: "Human birth weight shows stabilising selection: very small and very large babies have historically had lower survival, so average weights are favoured.",
+    m: "Confusing it with directional selection. Stabilising selection keeps the mean the same and narrows the range.",
+    x: "Sketch the distribution before and after selection (narrower, same mean) and give an example.",
+    q: [["When does stabilising selection happen?", "When the environment stays stable and average traits are best suited."],
+      ["What happens to variation?", "It decreases, as extremes are selected against."]],
+  },
+  "standard-solution": {
+    e: "To find glucose concentration in a drink, a student makes standard solutions of known glucose concentrations, tests each with Benedict's reagent and a colorimeter, and plots a calibration curve.",
+    m: "Making standards inaccurately. Use a volumetric flask and accurate balance, because errors carry through to every result.",
+    x: "Describe making a standard solution and a serial dilution, then using a calibration curve to read off the unknown concentration.",
+    q: [["What is a calibration curve?", "A graph of a measurement against known concentrations, used to find unknown concentrations."],
+      ["How do you make a standard solution?", "Dissolve an exact mass of solute, transfer to a volumetric flask and make up to the mark."]],
+  },
+  statin: {
+    e: "Atorvastatin and simvastatin are statins. They block HMG-CoA reductase in the liver, which lowers LDL cholesterol and reduces heart attacks and strokes in people at risk.",
+    m: "Thinking statins remove existing plaques. They mainly slow progression and stabilise plaques.",
+    x: "Evaluate statins: benefits against side effects such as muscle pain and the debate about prescribing to people at lower risk.",
+    q: [["What enzyme do statins inhibit?", "HMG-CoA reductase, a key enzyme in cholesterol synthesis."],
+      ["Why take statins in the evening?", "Some short-acting statins work best at night, when cholesterol production is highest."]],
+  },
+  sterilisation: {
+    e: "Surgical instruments are sterilised in an autoclave at 121 °C or higher. In contraception, female sterilisation blocks the fallopian tubes and vasectomy cuts the sperm ducts.",
+    m: "Confusing sterilisation with disinfection. Disinfection reduces microbes; sterilisation kills all of them, including spores.",
+    x: "Compare methods of sterilisation (heat, radiation, chemicals) and when each is used, and in contraception compare effectiveness and reversibility.",
+    q: [["What is the difference between disinfection and sterilisation?", "Disinfection reduces harmful microbes; sterilisation kills all microbes and spores."],
+      ["How are plastic syringes sterilised?", "Often with gamma radiation, since heat would melt them."]],
+  },
+  stimulus: {
+    e: "Light is a stimulus detected by the eye; a rise in blood temperature is a stimulus detected by the hypothalamus.",
+    m: "Confusing stimulus and response. The stimulus is the change; the response is what the body does.",
+    x: "Use the sequence stimulus, receptor, coordinator, effector, response to describe reflexes and homeostasis.",
+    q: [["What is a receptor?", "A cell or organ that detects a stimulus."],
+      ["What is an effector?", "A muscle or gland that carries out the response."]],
+  },
+  stoma: {
+    e: "In daylight, guard cells take up water and become turgid, opening the stoma so CO₂ can enter. At night or in drought, they close to reduce water loss.",
+    m: "Saying stomata are open all the time. They open and close to balance CO₂ intake against water loss.",
+    x: "Explain how guard cells control the stoma, and use stomatal density data to compare plants from different habitats.",
+    q: [["Why are most stomata on the underside of leaves?", "It's cooler and shaded, so less water is lost."],
+      ["What is transpiration?", "Loss of water vapour from the leaves, mainly through stomata."]],
+  },
+};

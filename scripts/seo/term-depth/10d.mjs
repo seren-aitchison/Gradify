@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  tension: {
+    e: "As water evaporates from leaves, it pulls the water column up the xylem; cohesion between water molecules transmits this tension down to the roots. In physics, a crane cable holding a load is under tension.",
+    m: "In biology, thinking roots push water up the whole height of a tree. Root pressure contributes a little; tension from transpiration does most of the work.",
+    x: "Explain the cohesion-tension theory with evidence (xylem diameter shrinks when transpiration is high). In physics, draw tension on free-body diagrams.",
+    q: [["What evidence supports the cohesion-tension theory?", "Tree trunks get slightly narrower at midday, and cutting a xylem vessel lets air in rather than water out."],
+      ["What is tension in physics?", "The pulling force in a rope, string or cable, acting along it."]],
+  },
+  "tertiary-structure": {
+    e: "An enzyme's active site depends on its tertiary structure. Heating breaks hydrogen and ionic bonds between R groups, changing the active site's shape so the substrate no longer fits.",
+    m: "Confusing tertiary with secondary structure. Secondary is local folding into α-helices and β-sheets; tertiary is the overall 3D shape of the whole chain.",
+    x: "Name the bonds in tertiary structure (hydrogen, ionic, disulfide and hydrophobic interactions) and explain how changes to pH or temperature cause denaturation.",
+    q: [["Which bonds are strongest in tertiary structure?", "Disulfide bridges, which are covalent."],
+      ["Why does tertiary structure matter?", "It gives the protein its specific shape, which decides its function."]],
+  },
+  thrombin: {
+    e: "When a blood vessel is damaged, a cascade of clotting factors converts prothrombin into thrombin. Thrombin cuts fibrinogen into fibrin, which forms the mesh of the clot.",
+    m: "Thinking thrombin circulates in active form. It's made only when needed, from inactive prothrombin, so clots don't form everywhere.",
+    x: "Sequence the clotting cascade and explain how anticoagulants such as warfarin or direct thrombin inhibitors prevent clots.",
+    q: [["Why is thrombin made as prothrombin?", "So it is only active at the site of injury."],
+      ["What vitamin is needed for prothrombin?", "Vitamin K, which is why warfarin, a vitamin K antagonist, reduces clotting."]],
+  },
+  "tidal-volume": {
+    e: "At rest, an adult's tidal volume is about 0.5 litres. During exercise it rises to several litres as breathing gets deeper.",
+    m: "Confusing tidal volume with vital capacity. Vital capacity is the largest volume you can breathe out after the deepest breath in.",
+    x: "Read tidal volume from a spirometer trace and calculate ventilation rate: tidal volume × breaths per minute.",
+    q: [["How do you calculate pulmonary ventilation?", "Tidal volume multiplied by breathing rate."],
+      ["What happens to tidal volume in exercise?", "It increases, so more oxygen is taken in and more carbon dioxide removed."]],
+  },
+  "tipping-point": {
+    e: "Scientists warn that if the Amazon loses enough forest, it may shift to savanna because less rain is recycled. Melting Arctic ice reduces reflection of sunlight, which causes more melting.",
+    m: "Assuming changes are always gradual and reversible. Beyond a tipping point, positive feedback can drive rapid change that's hard to undo.",
+    x: "Explain positive feedback loops behind tipping points, and use them in climate change and ecosystem answers.",
+    q: [["What are examples of climate tipping points?", "Loss of the Greenland and West Antarctic ice sheets, Amazon dieback and thawing permafrost."],
+      ["What is positive feedback?", "A change that causes effects that increase the original change."]],
+  },
+  "tissue-culture": {
+    e: "Orchid growers take tiny pieces of a valuable plant and grow them on sterile agar with hormones, producing thousands of identical plants.",
+    m: "Forgetting aseptic technique. Microbes grow fast on the nutrient medium and can ruin the culture.",
+    x: "Describe the steps of plant tissue culture, and compare its advantages (many identical plants, disease-free, rare species) with disadvantages (no variation).",
+    q: [["Why are tissue culture plants identical?", "They come from the same parent by mitosis."],
+      ["Why is tissue culture used for rare plants?", "Many plants can be grown from tiny amounts of tissue."]],
+  },
+  "tissue-fluid": {
+    e: "At the arterial end of a capillary, high hydrostatic pressure pushes fluid out into the spaces between cells. At the venous end, lower water potential in the blood draws most back in; the rest drains into lymph.",
+    m: "Saying proteins leave the blood in tissue fluid. Plasma proteins are too big to pass through the capillary walls.",
+    x: "Explain how hydrostatic pressure and water potential form and return tissue fluid, and link it to oedema.",
+    q: [["What is lymph?", "Tissue fluid that drains into lymph vessels."],
+      ["What is the difference between plasma and tissue fluid?", "Tissue fluid has almost no large proteins and no red blood cells."]],
+  },
+  "tissue-typing": {
+    e: "Before a kidney transplant, a patient's HLA antigens are compared with potential donors'. A sibling is often the closest match.",
+    m: "Thinking a perfect match means no immunosuppressants. Even well-matched patients usually need drugs to prevent rejection.",
+    x: "Explain why matching antigens reduces rejection, and the need for immunosuppressants after transplant.",
+    q: [["What are HLA antigens?", "Proteins on cell surfaces the immune system uses to recognise self."],
+      ["Why are siblings good donors?", "They have a 1 in 4 chance of sharing both HLA sets."]],
+  },
+  "transcription-factor": {
+    e: "Oestrogen enters cells and binds a receptor, which then acts as a transcription factor, binding the promoter of target genes and switching them on.",
+    m: "Thinking transcription factors are part of DNA. They're proteins that bind to DNA.",
+    x: "Explain how transcription factors control gene expression and how mutations in them can lead to cancer.",
+    q: [["Can transcription factors stop transcription?", "Yes, some are repressors that block RNA polymerase from binding."],
+      ["Where do transcription factors act?", "In the nucleus, binding to promoter regions."]],
+  },
+  transducer: {
+    e: "Receptors in the body are transducers: rods convert light into electrical impulses. A microphone converts sound into electrical signals.",
+    m: "Thinking receptors convert stimuli straight into action potentials. They first produce a generator potential, which triggers an action potential if it reaches threshold.",
+    x: "In biology, explain the Pacinian corpuscle as a transducer. In physics, give examples of transducers in circuits.",
+    q: [["What does a Pacinian corpuscle detect?", "Pressure and vibration."],
+      ["Is a loudspeaker a transducer?", "Yes, it converts electrical signals into sound."]],
+  },
+};
