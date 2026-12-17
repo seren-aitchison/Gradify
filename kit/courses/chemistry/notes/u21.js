@@ -11940,7 +11940,7 @@ K: A **standard solution** is made by weighing, dissolving, transferring with wa
 H: Titrations in analysis @5
 P: Titrations answer many practical questions. To find x in Na₂CO₃·xH₂O, make up a standard solution of a known mass of the crystals and titrate it with standard hydrochloric acid: the titre gives the moles of Na₂CO₃, so you can find its Mᵣ and hence the moles of water per formula. To find the percentage of ethanoic acid in vinegar, dilute the vinegar accurately (it is too concentrated to titrate directly) and titrate with sodium hydroxide using phenolphthalein.
 P: A **back titration** is used when a solid reacts too slowly or does not dissolve, as with the calcium carbonate in an indigestion tablet. Add a known excess of hydrochloric acid to the crushed tablet, then titrate the acid left over with sodium hydroxide. Moles of acid that reacted = moles added − moles left, and the equation ratio CaCO₃ : HCl = 1 : 2 gives the carbonate.
-- Example: 50.0 cm³ of 1.00 mol dm⁻³ HCl (0.0500 mol) is added to a tablet; the excess needs 30.0 cm³ of 1.00 mol dm⁻³ NaOH (0.0300 mol). HCl used = 0.0200 mol, so CaCO₃ = 0.0100 mol = 1.001 g.
+- Example: 50.0 cm³ of 1.00 mol dm⁻³ HCl (0.0500 mol) is added to a tablet; the excess needs 30.0 cm³ of 1.00 mol dm⁻³ NaOH (0.0300 mol). HCl used = 0.0200 mol, so CaCO₃ = 0.0100 mol = 1.00 g.
 D: chem-equivalence-point
 !: "In a back titration the titre gives the moles of the sample directly." The titre measures the acid left over; you subtract it from the acid added to find the amount that reacted with the sample.
 M1@5: 0.0400 mol of HCl is added to a tablet containing MgCO₃. The excess acid needs 0.0150 mol of NaOH. How many moles of MgCO₃ were in the tablet? | 0.0125 mol | 0.0250 mol | 0.0150 mol | 0.0550 mol | HCl reacting = 0.0400 − 0.0150 = 0.0250 mol; MgCO₃ + 2HCl, so MgCO₃ = 0.0250 ÷ 2 = 0.0125 mol.
@@ -16983,7 +16983,7 @@ SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 26.2
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Back titrations and iodometric titrations
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Some substances cannot be titrated directly because they are insoluble or react slowly. In a back titration, a known excess of reagent is added and the leftover is titrated, so the amount that reacted is found by subtraction. This finds the purity of Group II oxides and carbonates and the active ingredient in indigestion remedies. Direct titration finds the concentration of aspirin, and iodine–thiosulfate titrations estimate copper in copper(II) salts.
 LV: A level · AS and A level
 O: Explain when a back titration is used, and use back-titration results to find the percentage purity of a Group II oxide or carbonate sample
@@ -17220,7 +17220,7 @@ SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | h
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Back titrations and double titrations
-TIER: Expert-reviewed
+TIER: AI-checked
 S: A simple titration works when the substance being measured is soluble and reacts quickly and completely with the titrant. When it does not, chemists use a back titration: they add a measured excess of acid, let it react fully, then titrate what is left over. Mixtures can be analysed too: in a double titration, two indicators that change colour at different pH values show two end points in one titration, revealing how much of each base is present.
 LV: A level · AS and A level
 O: Explain when and how a back titration is used, and use it to calculate the purity of a Group 2 oxide or carbonate

@@ -3595,7 +3595,7 @@ export const PUBLISHED = {
   "u21-187": {
    "topic": "chemistry/back-titrations-and-iodometric-titrations",
    "module": "Transition metals",
-   "tier": "Expert-reviewed",
+   "tier": "AI-checked",
    "hash": "ba80349868cf8041",
    "reqs": [
     "ccea-a-level-chemistry:3.6.16",
@@ -3603,10 +3603,7 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:5.11.8",
     "eduqas-a-level-chemistry:topic-pi1.20"
    ],
-   "publishedOn": "2026-12-17",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-17",
-   "approvedHash": "5f04f99490717d4f"
+   "publishedOn": "2026-12-17"
   },
   "u21-188": {
    "topic": "chemistry/charge-and-amounts-in-electrolysis",
@@ -4037,16 +4034,13 @@ export const PUBLISHED = {
   "u21-219": {
    "topic": "chemistry/back-titrations-and-double-titrations",
    "module": "Transition metals",
-   "tier": "Expert-reviewed",
+   "tier": "AI-checked",
    "hash": "a9412f7d36e1f9a3",
    "reqs": [
     "ccea-a-level-chemistry:5.3.5",
     "eduqas-a-level-chemistry:c2.1.15"
    ],
-   "publishedOn": "2026-12-17",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-17",
-   "approvedHash": "5968f72d97a8827d"
+   "publishedOn": "2026-12-17"
   },
   "u21-220": {
    "topic": "chemistry/phenol-bromination-and-acidity",
