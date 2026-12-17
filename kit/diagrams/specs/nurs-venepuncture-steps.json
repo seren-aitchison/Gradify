@@ -1,0 +1,69 @@
+{
+ "id": "nurs-venepuncture-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Venepuncture principles",
+ "title": "Venepuncture, step by step",
+ "caption": "A long tourniquet time alters results such as potassium, and re-palpating after cleaning undoes it. Stop at once if the person reports sharp shooting pain: it suggests nerve injury.",
+ "alt": "A chain of six steps: identify, consent and explain; hand hygiene and gloves; clean the skin and let it dry without re-palpating; tourniquet for the shortest time; vacuum system with a safety device, sharps straight into the bin, never resheathing; pressure afterwards and check for bleeding.",
+ "description": [
+  "Positive identification, consent, explanation, privacy.",
+  "Hand hygiene, gloves and appropriate asepsis.",
+  "Clean the skin with the specified antiseptic, let it dry; don't re-palpate.",
+  "Tourniquet for the shortest time possible: prolonged use alters results such as potassium.",
+  "Vacuum system with a safety device; dispose of sharps immediately at the point of use; never resheath.",
+  "Apply pressure; check for bleeding before leaving."
+ ],
+ "terms": [
+  "Positive identification",
+  "consent",
+  "Hand hygiene",
+  "gloves",
+  "antiseptic",
+  "re-palpate",
+  "tourniquet",
+  "shortest time",
+  "potassium",
+  "vacuum system",
+  "safety device",
+  "Never resheath",
+  "pressure",
+  "shooting pain"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Identify",
+  "Hygiene",
+  "Clean",
+  "Tourniquet",
+  "Sample",
+  "Pressure"
+ ],
+ "steps": [
+  {
+   "label": "Identify",
+   "note": "consent, explain, privacy"
+  },
+  {
+   "label": "Hygiene",
+   "note": "hands, gloves"
+  },
+  {
+   "label": "Clean",
+   "note": "let it dry; don't re-palpate"
+  },
+  {
+   "label": "Tourniquet",
+   "note": "shortest time possible"
+  },
+  {
+   "label": "Sample",
+   "note": "safety device; sharps bin; never resheath"
+  },
+  {
+   "label": "Pressure",
+   "note": "check for bleeding"
+  }
+ ]
+}

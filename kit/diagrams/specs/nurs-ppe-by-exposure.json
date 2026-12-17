@@ -1,0 +1,106 @@
+{
+ "id": "nurs-ppe-by-exposure",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Personal protective equipment",
+ "title": "Choosing PPE by the likely exposure",
+ "caption": "PPE is chosen by risk assessment, not habit: ask what you are likely to be exposed to, and match the protection to it.",
+ "alt": "Five rows, each pairing an exposure with the PPE it calls for: contact with blood or body fluids, gloves; contaminated clothing, an apron, or a gown for extensive splashing; splashes to the face, eye and face protection; splashes and droplets, a fluid-resistant surgical mask; airborne or aerosol-generating procedures, an FFP3 respirator that has been fit tested and is fit checked.",
+ "description": [
+  "Contact with blood, body fluids, mucous membranes, non-intact skin or hazardous substances: gloves.",
+  "Clothing may be contaminated: an apron; extensive splashing: a gown.",
+  "Splashing to the face possible: eye and face protection.",
+  "Splashes and droplets: a fluid-resistant surgical mask (FRSM).",
+  "Airborne precautions and aerosol-generating procedures: an FFP3 respirator, with a successful fit test and a fit check each time."
+ ],
+ "terms": [
+  "Gloves",
+  "blood",
+  "body fluids",
+  "Aprons",
+  "gowns",
+  "extensive splashing",
+  "Eye and face protection",
+  "Fluid-resistant surgical masks",
+  "FRSM",
+  "droplets",
+  "FFP3",
+  "aerosol-generating procedures",
+  "fit test",
+  "fit check",
+  "risk assessment"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 60,
+ "blocks": [
+  {
+   "label": "Blood, body fluids, broken skin",
+   "col": 0,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Gloves",
+   "col": 1,
+   "row": 0,
+   "note": "change between tasks and patients",
+   "colour": "a1"
+  },
+  {
+   "label": "Clothing may be soiled",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Apron; gown",
+   "col": 1,
+   "row": 1,
+   "note": "a gown if splashing is extensive",
+   "colour": "a1"
+  },
+  {
+   "label": "Splashes to the face",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Eye and face protection",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Splashes, droplets",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fluid-resistant surgical mask",
+   "col": 1,
+   "row": 3,
+   "note": "FRSM",
+   "colour": "a4"
+  },
+  {
+   "label": "Airborne, aerosol-generating",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "FFP3 respirator",
+   "col": 1,
+   "row": 4,
+   "note": "fit tested; fit check every time",
+   "colour": "bad"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 64
+}

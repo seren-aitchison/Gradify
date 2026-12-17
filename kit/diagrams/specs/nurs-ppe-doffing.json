@@ -1,0 +1,66 @@
+{
+ "id": "nurs-ppe-doffing",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Personal protective equipment",
+ "title": "Taking PPE off in a safe order",
+ "caption": "Gloves are the most contaminated item, so they come off first; the mask comes off last, by its ties or loops. Touch only the 'clean' parts. Follow your local sequence where it differs.",
+ "alt": "A chain of six steps: remove gloves; clean hands; remove apron or gown; remove eye protection; remove mask or respirator; clean hands again.",
+ "description": [
+  "Remove gloves: the most contaminated.",
+  "Clean hands.",
+  "Remove apron or gown.",
+  "Remove eye protection.",
+  "Remove mask or respirator, by the ties or loops.",
+  "Clean hands again.",
+  "Dispose of PPE as the correct waste stream."
+ ],
+ "terms": [
+  "Remove gloves",
+  "Clean hands",
+  "apron",
+  "gown",
+  "eye protection",
+  "mask",
+  "respirator",
+  "Clean hands again",
+  "most contaminated",
+  "waste stream"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Gloves",
+  "Clean hands",
+  "Apron or gown",
+  "Eye protection",
+  "Mask or respirator",
+  "Clean hands again"
+ ],
+ "steps": [
+  {
+   "label": "Gloves",
+   "note": "the most contaminated"
+  },
+  {
+   "label": "Clean hands",
+   "note": ""
+  },
+  {
+   "label": "Apron or gown",
+   "note": "touch only clean parts"
+  },
+  {
+   "label": "Eye protection",
+   "note": "by the arms or band"
+  },
+  {
+   "label": "Mask or respirator",
+   "note": "by the ties or loops"
+  },
+  {
+   "label": "Clean hands again",
+   "note": "and dispose correctly"
+  }
+ ]
+}

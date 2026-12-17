@@ -1,0 +1,46 @@
+{
+ "id": "nurs-ketone-checks",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Blood glucose monitoring",
+ "title": "When to check blood ketones",
+ "caption": "Ketoacidosis is an emergency. In people taking SGLT2 inhibitors it can occur with near-normal glucose, so a normal glucose doesn't rule it out.",
+ "alt": "Two boxes. Type 1 diabetes: when glucose is high, or the person is unwell, vomiting or has abdominal pain. Anyone on an SGLT2 inhibitor who is unwell: ketoacidosis can occur with near-normal glucose.",
+ "description": [
+  "Type 1 diabetes: when glucose is high, or the person is unwell, vomiting or has abdominal pain.",
+  "Anyone taking SGLT2 inhibitors who is unwell: ketoacidosis can occur with near-normal glucose.",
+  "Follow local policy."
+ ],
+ "terms": [
+  "ketones",
+  "type 1 diabetes",
+  "glucose is high",
+  "unwell",
+  "vomiting",
+  "abdominal pain",
+  "SGLT2 inhibitors",
+  "ketoacidosis",
+  "near-normal glucose"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Type 1 diabetes",
+   "col": 0,
+   "row": 0,
+   "note": "glucose high, or unwell, vomiting or abdominal pain",
+   "colour": "a3"
+  },
+  {
+   "label": "On an SGLT2 inhibitor and unwell",
+   "col": 1,
+   "row": 0,
+   "note": "ketoacidosis can occur with near-normal glucose",
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "nurs-infusion-devices",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Intravenous therapy principles",
+ "title": "Infusion devices and their hazards",
+ "caption": "Use only devices you are trained on, with dose error reduction software where available. Two hazards apply to every pump: free-flow and air embolism.",
+ "alt": "Three boxes for devices: volumetric pumps for most infusions; syringe drivers for small volumes and precise rates; gravity sets only where policy allows. Below, two hazards: free-flow, prevented by clamping lines when removing them from pumps; and air embolism, prevented by priming lines fully.",
+ "description": [
+  "Volumetric pumps: most infusions.",
+  "Syringe drivers: small volumes and precise rates.",
+  "Gravity sets: only where policy allows.",
+  "Free-flow: clamp lines when removing them from pumps.",
+  "Air embolism: prime lines fully."
+ ],
+ "terms": [
+  "Volumetric pumps",
+  "syringe drivers",
+  "small volumes",
+  "precise rates",
+  "gravity sets",
+  "dose error reduction software",
+  "free-flow",
+  "clamp lines",
+  "air embolism",
+  "prime lines"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Volumetric pump",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "note": "most infusions",
+   "colour": "a1"
+  },
+  {
+   "label": "Syringe driver",
+   "col": 2,
+   "row": 0,
+   "cs": 2,
+   "note": "small volumes, precise rates",
+   "colour": "a5"
+  },
+  {
+   "label": "Gravity set",
+   "col": 4,
+   "row": 0,
+   "cs": 2,
+   "note": "only where policy allows",
+   "colour": "a4"
+  },
+  {
+   "label": "Free-flow",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "note": "clamp the line before taking it out of the pump",
+   "colour": "bad"
+  },
+  {
+   "label": "Air embolism",
+   "col": 3,
+   "row": 1,
+   "cs": 3,
+   "note": "prime lines fully",
+   "colour": "bad"
+  }
+ ]
+}

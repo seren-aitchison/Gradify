@@ -1,0 +1,43 @@
+{
+ "id": "nurs-nebuliser-gas",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Nebuliser administration principles",
+ "title": "Oxygen or air to drive the nebuliser?",
+ "caption": "The driving gas flows at a high rate, so oxygen-driven nebulisers deliver a lot of oxygen. For people at risk of hypercapnia that can worsen CO2 retention, so air is used with oxygen to target alongside.",
+ "alt": "A decision: is the person at risk of hypercapnic respiratory failure, as many people with COPD are? If not, an oxygen-driven nebuliser is usual, as in acute asthma. If so, an air-driven nebuliser, with supplemental oxygen through nasal cannulae to the target saturation.",
+ "description": [
+  "Oxygen-driven nebulisers are usual in acute asthma, where hypoxaemia is likely.",
+  "Air-driven nebulisers, with supplemental oxygen through nasal cannulae to target, for people at risk of hypercapnic respiratory failure, such as many people with COPD.",
+  "Use the gas the prescription and local policy specify."
+ ],
+ "terms": [
+  "Oxygen-driven",
+  "acute asthma",
+  "hypoxaemia",
+  "Air-driven",
+  "supplemental oxygen",
+  "nasal cannulae",
+  "target",
+  "hypercapnic respiratory failure",
+  "COPD",
+  "CO2 retention"
+ ],
+ "start": "risk",
+ "nodes": {
+  "risk": {
+   "q": "At risk of hypercapnic respiratory failure (e.g. many with COPD)?",
+   "yes": "air",
+   "no": "o2"
+  },
+  "o2": {
+   "outcome": "Oxygen-driven nebuliser: usual in acute asthma",
+   "tone": "good"
+  },
+  "air": {
+   "outcome": "Air-driven nebuliser, plus oxygen by nasal cannulae to target",
+   "tone": "warn"
+  }
+ }
+}

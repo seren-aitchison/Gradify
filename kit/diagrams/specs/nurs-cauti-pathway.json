@@ -1,0 +1,52 @@
+{
+ "id": "nurs-cauti-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Catheter care",
+ "title": "Why every catheter day adds infection risk",
+ "caption": "A catheter gives organisms a route past the body's defences, and biofilm on the tube protects them. The most effective prevention is removing a catheter as soon as it isn't needed.",
+ "alt": "A chain of four steps: the catheter bypasses the body's defences; organisms enter the bladder along the inside and outside of the tube; biofilm forms on the catheter within days; the risk of CAUTI rises with every day it stays in. Daily review and removal break the chain.",
+ "description": [
+  "The catheter bypasses the body's defences.",
+  "Organisms enter the bladder along the inside and outside of the tube.",
+  "Biofilm forms on the catheter within days.",
+  "The risk of CAUTI rises with every day it stays in.",
+  "Review daily whether it is still needed, and remove it."
+ ],
+ "terms": [
+  "bypass the body's defences",
+  "inside and outside of the tube",
+  "Biofilm",
+  "within days",
+  "rises with every day",
+  "CAUTI",
+  "Review daily"
+ ],
+ "kind": "chain",
+ "end": "review daily: remove it as soon as it isn't needed",
+ "expect": [
+  "Defences bypassed",
+  "Organisms enter",
+  "Biofilm",
+  "Risk rises daily"
+ ],
+ "steps": [
+  {
+   "label": "Defences bypassed",
+   "note": "a direct route to the bladder"
+  },
+  {
+   "label": "Organisms enter",
+   "note": "inside and outside the tube"
+  },
+  {
+   "label": "Biofilm",
+   "note": "forms within days"
+  },
+  {
+   "label": "Risk rises daily",
+   "note": "CAUTI: fever, confusion, pain"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "nurs-venepuncture-avoid",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Venepuncture principles",
+ "title": "Where not to take blood",
+ "caption": "Choose the site before the needle: the antecubital fossa (median cubital, cephalic, basilic) or the back of the hand, avoiding these. Palpate rather than relying on sight.",
+ "alt": "Five boxes of sites to avoid: an arm with an IV infusion running; an arteriovenous fistula; the side of lymph node removal or lymphoedema; areas of infection, bruising, scarring or oedema; and limbs with recent injury.",
+ "description": [
+  "An arm with an IV infusion running: it dilutes the sample.",
+  "An arteriovenous fistula.",
+  "The side of lymph node removal or lymphoedema (follow local policy).",
+  "Areas of infection, bruising, scarring or oedema.",
+  "Limbs with recent injury.",
+  "Usual sites: the median cubital, cephalic and basilic veins of the antecubital fossa, or the back of the hand."
+ ],
+ "terms": [
+  "IV infusion running",
+  "arteriovenous fistula",
+  "lymph node removal",
+  "lymphoedema",
+  "infection",
+  "bruising",
+  "scarring",
+  "oedema",
+  "recent injury",
+  "antecubital fossa",
+  "median cubital",
+  "cephalic",
+  "basilic",
+  "Palpate"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "IV infusion running",
+   "col": 0,
+   "row": 0,
+   "note": "dilutes the sample",
+   "colour": "bad"
+  },
+  {
+   "label": "AV fistula",
+   "col": 1,
+   "row": 0,
+   "note": "protect it for dialysis",
+   "colour": "bad"
+  },
+  {
+   "label": "Lymph node removal side",
+   "col": 2,
+   "row": 0,
+   "note": "or lymphoedema: follow policy",
+   "colour": "a3"
+  },
+  {
+   "label": "Infection, bruising, scarring, oedema",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Recent injury",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

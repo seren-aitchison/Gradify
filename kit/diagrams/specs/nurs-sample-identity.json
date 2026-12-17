@@ -1,0 +1,54 @@
+{
+ "id": "nurs-sample-identity",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Blood sampling",
+ "title": "From identification to a labelled tube",
+ "caption": "Pre-labelled tubes can end up with the wrong person's blood, and a wrong-blood-in-tube transfusion sample can cause a fatal reaction. Label at the bedside, straight after sampling.",
+ "alt": "A chain of four steps: the person states their full name and date of birth; check against the wristband and the request; take the sample; label the tube at the bedside immediately, never in advance.",
+ "description": [
+  "Ask the person to state their full name and date of birth.",
+  "Check against the wristband and the request.",
+  "Take the sample.",
+  "Label tubes at the bedside, immediately after sampling, never in advance.",
+  "Transfusion samples have the strictest rules; many organisations need two separate samples for a first transfusion."
+ ],
+ "terms": [
+  "Positive patient identification",
+  "full name and date of birth",
+  "wristband",
+  "request",
+  "at the bedside",
+  "immediately after sampling",
+  "never in advance",
+  "Transfusion samples",
+  "two separate samples",
+  "wrong blood in tube"
+ ],
+ "kind": "chain",
+ "expect": [
+  "They state",
+  "Check",
+  "Sample",
+  "Label at the bedside"
+ ],
+ "steps": [
+  {
+   "label": "They state",
+   "note": "full name, date of birth"
+  },
+  {
+   "label": "Check",
+   "note": "wristband and request"
+  },
+  {
+   "label": "Sample",
+   "note": "right tubes, right order"
+  },
+  {
+   "label": "Label at the bedside",
+   "note": "straight away, never in advance"
+  }
+ ]
+}

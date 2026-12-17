@@ -1,0 +1,66 @@
+{
+ "id": "nurs-insulin-checks",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Insulin administration principles",
+ "title": "Checks before giving insulin",
+ "caption": "Most insulin errors are caught by these checks. In type 1 diabetes, basal insulin must not be omitted even when the person isn't eating: seek advice instead.",
+ "alt": "Four boxes: the prescription (insulin name in full, 'units' in full, device, timing); the person (identity, allergies, glucose, when they will eat); the insulin (the right one, in date, stored correctly, in-use date); and an independent second check where policy requires.",
+ "description": [
+  "Prescription: insulin name in full (brand and type), dose in 'units' written in full, device and timing.",
+  "The person: identity, allergies, glucose level, when they will eat.",
+  "The insulin: the right one (look-alike names), in date, stored correctly, in-use date.",
+  "Independent second check where local policy requires.",
+  "Never omit basal insulin in type 1 diabetes."
+ ],
+ "terms": [
+  "insulin name in full",
+  "units",
+  "device",
+  "timing",
+  "identity",
+  "allergies",
+  "glucose level",
+  "when they will eat",
+  "look-alike",
+  "in-use date",
+  "Independent second check",
+  "basal insulin",
+  "type 1 diabetes"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Prescription",
+   "col": 0,
+   "row": 0,
+   "note": "name in full, 'units' in full, device, timing",
+   "colour": "a1"
+  },
+  {
+   "label": "Person",
+   "col": 1,
+   "row": 0,
+   "note": "identity, allergies, glucose, when they'll eat",
+   "colour": "a5"
+  },
+  {
+   "label": "Insulin",
+   "col": 2,
+   "row": 0,
+   "note": "right one, in date, stored right, in-use date",
+   "colour": "a4"
+  },
+  {
+   "label": "Second check",
+   "col": 3,
+   "row": 0,
+   "note": "independent, where policy requires",
+   "colour": "a3"
+  }
+ ]
+}

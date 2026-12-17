@@ -1,0 +1,180 @@
+{
+ "id": "nurs-ecg-chest-leads",
+ "renderer": "graph",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "ECG recording",
+ "title": "Where the six chest electrodes go",
+ "caption": "Count the intercostal spaces down from the angle of Louis rather than guessing: V1 and V2 placed too high are a common error. V4, V5 and V6 sit on one horizontal level, and V3 goes midway between V2 and V4.",
+ "alt": "A schematic of the front of the chest. Vertical lines mark the right sternal edge, left sternal edge, mid-clavicular line, anterior axillary line and mid-axillary line; horizontal lines mark the 4th and 5th intercostal spaces. V1 and V2 sit in the 4th space either side of the sternum; V4 in the 5th space at the mid-clavicular line; V3 midway between V2 and V4; V5 and V6 level with V4 at the anterior and mid-axillary lines.",
+ "description": [
+  "V1: 4th intercostal space, right sternal edge.",
+  "V2: 4th intercostal space, left sternal edge.",
+  "V4: 5th intercostal space, mid-clavicular line.",
+  "V3: midway between V2 and V4.",
+  "V5: left anterior axillary line, level with V4.",
+  "V6: left mid-axillary line, level with V4 and V5."
+ ],
+ "terms": [
+  "V1",
+  "V2",
+  "V3",
+  "V4",
+  "V5",
+  "V6",
+  "intercostal space",
+  "right sternal edge",
+  "left sternal edge",
+  "mid-clavicular line",
+  "anterior axillary line",
+  "mid-axillary line",
+  "midway",
+  "same horizontal level"
+ ],
+ "range": {
+  "x": [
+   -0.8,
+   5.4
+  ],
+  "y": [
+   -5.9,
+   -3.1
+  ]
+ },
+ "ticks": [
+  [],
+  []
+ ],
+ "height": [
+  330,
+  300
+ ],
+ "labelHalo": true,
+ "noAxes": true,
+ "axisLabels": [
+  "",
+  ""
+ ],
+ "marks": [
+  {
+   "x": 0,
+   "label": "R sternal edge",
+   "to": -3.35
+  },
+  {
+   "x": 1,
+   "label": "L sternal edge",
+   "to": -3.55,
+   "dx": 0
+  },
+  {
+   "x": 2.6,
+   "label": "mid-clavicular",
+   "to": -3.35
+  },
+  {
+   "x": 3.6,
+   "label": "ant. axillary",
+   "to": -3.55
+  },
+  {
+   "x": 4.6,
+   "label": "mid-axillary",
+   "to": -3.35
+  },
+  {
+   "y": -4,
+   "label": "4th space"
+  },
+  {
+   "y": -5,
+   "label": "5th space"
+  }
+ ],
+ "curves": [
+  {
+   "expr": "-4-(x-1)*0.625",
+   "domain": [
+    1,
+    2.6
+   ],
+   "colour": "a5",
+   "dash": "4 4"
+  },
+  {
+   "expr": "-5",
+   "domain": [
+    2.6,
+    4.6
+   ],
+   "colour": "a5",
+   "dash": "4 4"
+  }
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": -4,
+   "label": "V1",
+   "colour": "a3",
+   "dx": -26,
+   "dy": 20
+  },
+  {
+   "x": 1,
+   "y": -4,
+   "label": "V2",
+   "colour": "a3",
+   "dx": 8,
+   "dy": -10
+  },
+  {
+   "x": 1.8,
+   "y": -4.5,
+   "label": "V3",
+   "colour": "a3",
+   "dx": 10,
+   "dy": -8
+  },
+  {
+   "x": 2.6,
+   "y": -5,
+   "label": "V4",
+   "colour": "a3",
+   "dx": -12,
+   "dy": 24
+  },
+  {
+   "x": 3.6,
+   "y": -5,
+   "label": "V5",
+   "colour": "a3",
+   "dx": -12,
+   "dy": 24
+  },
+  {
+   "x": 4.6,
+   "y": -5,
+   "label": "V6",
+   "colour": "a3",
+   "dx": -12,
+   "dy": 24
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "-4-(x-1)*0.625",
+   "x": 1.8,
+   "y": -4.5,
+   "name": "V3 (x = 1.8, halfway from V2 at 1 to V4 at 2.6) lies on the line from V2 to V4"
+  },
+  {
+   "type": "point",
+   "expr": "-5",
+   "x": 4.6,
+   "y": -5,
+   "name": "V6 is level with V4 and V5 (5th space)"
+  }
+ ]
+}

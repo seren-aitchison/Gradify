@@ -1,0 +1,60 @@
+{
+ "id": "nurs-time-critical-meds",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Medication administration",
+ "title": "Time-critical medicines",
+ "caption": "A delay or omission of these can cause rapid harm, so any delay must be escalated, not just recorded with a code.",
+ "alt": "Four boxes: Parkinson's medicines (loss of mobility and swallowing); insulin (hyperglycaemia and ketoacidosis); anticonvulsants (seizures); antimicrobials (worsening infection and sepsis).",
+ "description": [
+  "Parkinson's medicines: a late dose can quickly cause loss of mobility and swallowing.",
+  "Insulin.",
+  "Anticonvulsants: seizures.",
+  "Antimicrobials: infection worsens.",
+  "Escalate any delay or omission."
+ ],
+ "terms": [
+  "Time-critical",
+  "Parkinson's medicines",
+  "insulin",
+  "anticonvulsants",
+  "antimicrobials",
+  "delayed or omitted",
+  "escalation"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Parkinson's medicines",
+   "col": 0,
+   "row": 0,
+   "note": "mobility and swallowing are lost fast",
+   "colour": "a5"
+  },
+  {
+   "label": "Insulin",
+   "col": 1,
+   "row": 0,
+   "note": "glucose rises; ketoacidosis in type 1",
+   "colour": "a4"
+  },
+  {
+   "label": "Anticonvulsants",
+   "col": 2,
+   "row": 0,
+   "note": "seizures",
+   "colour": "a3"
+  },
+  {
+   "label": "Antimicrobials",
+   "col": 3,
+   "row": 0,
+   "note": "infection worsens, sepsis",
+   "colour": "bad"
+  }
+ ]
+}

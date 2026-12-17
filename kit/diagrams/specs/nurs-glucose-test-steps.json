@@ -1,0 +1,59 @@
+{
+ "id": "nurs-glucose-test-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Blood glucose monitoring",
+ "title": "An accurate capillary glucose test",
+ "caption": "Sugar on the skin gives a falsely high reading, so washing the person's hands matters more than an alcohol wipe, which can also affect results.",
+ "alt": "A chain of five steps: a quality-controlled meter; wash and dry the person's hands with soap and water; the side of a fingertip, rotating sites, with a single-use safety lancet; follow the meter's instructions; record the result and time, and act on it.",
+ "description": [
+  "A meter that is quality controlled and maintained (point-of-care testing governance).",
+  "Wash and dry the person's hands with soap and water: sugar on the skin gives false high readings.",
+  "Side of a fingertip, rotating sites, single-use safety lancet.",
+  "Follow the meter's instructions for the sample.",
+  "Record the result and time; below 4.0 mmol/L in diabetes is hypoglycaemia: treat per protocol and recheck."
+ ],
+ "terms": [
+  "quality controlled",
+  "soap and water",
+  "false high readings",
+  "alcohol wipes",
+  "side of a fingertip",
+  "rotate sites",
+  "safety lancet",
+  "record the result and time",
+  "4.0 mmol/L",
+  "Hypoglycaemia"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Meter",
+  "Wash hands",
+  "Fingertip",
+  "Sample",
+  "Record and act"
+ ],
+ "steps": [
+  {
+   "label": "Meter",
+   "note": "quality controlled"
+  },
+  {
+   "label": "Wash hands",
+   "note": "soap and water; sugar gives false highs"
+  },
+  {
+   "label": "Fingertip",
+   "note": "side of it; rotate; safety lancet"
+  },
+  {
+   "label": "Sample",
+   "note": "per the meter's instructions"
+  },
+  {
+   "label": "Record and act",
+   "note": "below 4.0 mmol/L: treat, recheck"
+  }
+ ]
+}

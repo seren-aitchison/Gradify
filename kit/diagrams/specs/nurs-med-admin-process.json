@@ -1,0 +1,69 @@
+{
+ "id": "nurs-med-admin-process",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Medication administration",
+ "title": "Giving a medicine: the same process every time",
+ "caption": "Never sign before the medicine has been given or taken. Time-critical medicines (Parkinson's medicines, insulin, anticonvulsants, antimicrobials) must not be delayed or omitted without escalation.",
+ "alt": "A chain of six steps: check (prescription, medicine, dose, route, time, last dose, allergies, relevant observations); identify with at least two identifiers; explain and gain consent; give by the correct route and stay until oral medicines are taken; document immediately; monitor effects and side effects.",
+ "description": [
+  "Check: valid prescription, medicine, dose, route, time, last dose, allergies, relevant observations or results (pulse for digoxin, glucose for insulin, INR for warfarin).",
+  "Identify: positive identification with at least two identifiers.",
+  "Explain: consent and explanation.",
+  "Give: correct route and technique; stay until oral medicines are taken.",
+  "Document immediately, with codes for omissions.",
+  "Monitor effects and side effects."
+ ],
+ "terms": [
+  "prescription",
+  "dose",
+  "route",
+  "last dose",
+  "allergies",
+  "pulse for digoxin",
+  "glucose for insulin",
+  "INR for warfarin",
+  "two identifiers",
+  "Consent",
+  "stay until oral medicines are taken",
+  "Document immediately",
+  "omissions",
+  "monitor"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Check",
+  "Identify",
+  "Explain",
+  "Give",
+  "Document",
+  "Monitor"
+ ],
+ "steps": [
+  {
+   "label": "Check",
+   "note": "prescription, dose, allergies; pulse, glucose, INR"
+  },
+  {
+   "label": "Identify",
+   "note": "two identifiers"
+  },
+  {
+   "label": "Explain",
+   "note": "what and why; consent"
+  },
+  {
+   "label": "Give",
+   "note": "right route; stay till taken"
+  },
+  {
+   "label": "Document",
+   "note": "immediately; omission codes"
+  },
+  {
+   "label": "Monitor",
+   "note": "effects, side effects"
+  }
+ ]
+}

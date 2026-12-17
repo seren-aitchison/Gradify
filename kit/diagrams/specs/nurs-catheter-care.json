@@ -1,0 +1,81 @@
+{
+ "id": "nurs-catheter-care",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Catheter care",
+ "title": "Six principles of catheter care",
+ "caption": "Each principle closes off a route for infection or a cause of blockage. Don't dipstick urine from a catheter to diagnose infection: bacteria are almost always present, so diagnosis rests on clinical signs.",
+ "alt": "Six boxes: review the need daily; keep a closed system; drainage bag below the bladder and off the floor; daily meatal hygiene with soap and water; hydration and bowel care; secure the catheter to prevent traction.",
+ "description": [
+  "Review daily whether it is still needed; document the indication and a removal plan.",
+  "Closed system: break the connection only when necessary, with hand hygiene and aseptic technique.",
+  "Drainage bag below the bladder and off the floor; empty with a clean container for each person.",
+  "Meatal hygiene: daily washing with soap and water.",
+  "Hydration and bowel care: constipation can obstruct drainage.",
+  "Secure the catheter to prevent traction."
+ ],
+ "terms": [
+  "Review daily",
+  "Closed system",
+  "aseptic technique",
+  "Drainage bag below the bladder",
+  "off the floor",
+  "clean container",
+  "Meatal hygiene",
+  "soap and water",
+  "Hydration",
+  "constipation",
+  "Secure",
+  "traction",
+  "dipstick"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Review daily",
+   "col": 0,
+   "row": 0,
+   "note": "still needed? removal plan",
+   "colour": "good"
+  },
+  {
+   "label": "Closed system",
+   "col": 1,
+   "row": 0,
+   "note": "break it only when necessary, aseptically",
+   "colour": "a1"
+  },
+  {
+   "label": "Bag below the bladder",
+   "col": 2,
+   "row": 0,
+   "note": "off the floor; clean container to empty",
+   "colour": "a5"
+  },
+  {
+   "label": "Meatal hygiene",
+   "col": 0,
+   "row": 1,
+   "note": "daily soap and water",
+   "colour": "a4"
+  },
+  {
+   "label": "Hydration, bowels",
+   "col": 1,
+   "row": 1,
+   "note": "constipation obstructs drainage",
+   "colour": "a3"
+  },
+  {
+   "label": "Secure it",
+   "col": 2,
+   "row": 1,
+   "note": "to prevent traction",
+   "colour": "a2"
+  }
+ ]
+}

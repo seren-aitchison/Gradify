@@ -1,0 +1,64 @@
+{
+ "id": "nurs-order-of-draw",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Blood sampling",
+ "title": "An order of draw",
+ "caption": "Tubes contain different additives; drawing them in order stops one tube's additive contaminating the next sample. Follow your own laboratory's guide where it differs.",
+ "alt": "A chain of six tubes in order: blood cultures, coagulation, serum, heparin, EDTA, and fluoride.",
+ "description": [
+  "Blood cultures first.",
+  "Coagulation.",
+  "Serum.",
+  "Heparin.",
+  "EDTA.",
+  "Fluoride.",
+  "The order prevents additive carry-over."
+ ],
+ "terms": [
+  "order of draw",
+  "blood cultures",
+  "coagulation",
+  "serum",
+  "heparin",
+  "EDTA",
+  "fluoride",
+  "additive carry-over"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Blood cultures",
+  "Coagulation",
+  "Serum",
+  "Heparin",
+  "EDTA",
+  "Fluoride"
+ ],
+ "steps": [
+  {
+   "label": "Blood cultures",
+   "note": "first: keep them sterile"
+  },
+  {
+   "label": "Coagulation",
+   "note": ""
+  },
+  {
+   "label": "Serum",
+   "note": ""
+  },
+  {
+   "label": "Heparin",
+   "note": ""
+  },
+  {
+   "label": "EDTA",
+   "note": ""
+  },
+  {
+   "label": "Fluoride",
+   "note": "last"
+  }
+ ]
+}

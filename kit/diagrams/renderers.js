@@ -87,8 +87,11 @@ function axes(spec, W, H, pad) {
     for (let y = Math.ceil(y0 / step[1]) * step[1]; y <= y1 + 1e-9; y += step[1]) s += line(sx(x0), sy(y), sx(x1), sy(y), { stroke: C.grid, w: 1 });
   }
   const ax = Math.min(Math.max(0, y0), y1), ay = Math.min(Math.max(0, x0), x1);
-  s += arrow(sx(x0), sy(ax), sx(x1) + 8, sy(ax), { stroke: C.ink, w: 1.6, head: 8 });
-  s += arrow(sx(ay), sy(y0), sx(ay), sy(y1) - 8, { stroke: C.ink, w: 1.6, head: 8 });
+  // a schematic (noAxes) uses the plane for positions only, such as electrode sites, and draws no axes
+  if (!spec.noAxes) {
+    s += arrow(sx(x0), sy(ax), sx(x1) + 8, sy(ax), { stroke: C.ink, w: 1.6, head: 8 });
+    s += arrow(sx(ay), sy(y0), sx(ay), sy(y1) - 8, { stroke: C.ink, w: 1.6, head: 8 });
+  }
   const ticks = spec.ticks || [];
   if (ticks[0]) for (const t of ticks[0]) s += line(sx(t), sy(ax) - 4, sx(t), sy(ax) + 4, { stroke: C.ink, w: 1.4 }) + text(sx(t), sy(ax) + 17, String(t), { size: 12, fill: C.soft });
   if (ticks[1]) for (const t of ticks[1]) s += line(sx(ay) - 4, sy(t), sx(ay) + 4, sy(t), { stroke: C.ink, w: 1.4 }) + text(sx(ay) - 9, sy(t), String(t), { size: 12, fill: C.soft, anchor: "end" });

@@ -99,10 +99,12 @@ P: Before a task, ask: what am I likely to be exposed to (blood, body fluids, sp
 - **Eye and face protection**: where splashing to the face is possible.
 - **Fluid-resistant surgical masks (FRSM)**: protect against splashes and droplets.
 - **Respirators (FFP3)**: for airborne precautions and aerosol-generating procedures on people with relevant infections; require a successful **fit test** and a **fit check** each time they are worn.
+D: nurs-ppe-by-exposure
 H: Putting on and taking off
 - Put on in an order that keeps the most contaminated items easy to remove, after hand hygiene.
 - Remove in the order your local guidance sets (for example, gloves first, then hand hygiene, then apron, then eye protection, then mask), touching only "clean" parts, and clean hands afterwards.
 - Dispose of PPE as the correct waste stream.
+D: nurs-ppe-doffing
 H: Responsibilities
 P: Employers must assess risks and provide suitable PPE and training (Personal Protective Equipment at Work Regulations 1992, as amended; Control of Substances Hazardous to Health Regulations 2002 for respirators and fit testing). Staff must use it as trained and report defects.
 K: PPE is chosen by risk assessment, and it only protects if it's removed without contaminating yourself.
@@ -174,9 +176,11 @@ H: Describing the wound
 - **Wound bed** (the TIME framework): **T**issue (granulation, slough, necrosis), **I**nfection or inflammation, **M**oisture balance (exudate amount and type), **E**dge (advancing, rolled, undermined) and surrounding skin.
 - **Exudate**: amount, colour, consistency, odour.
 - **Pain**: at rest and at dressing changes.
+D: nurs-time-framework
 H: Infection
 - Local signs: increasing pain, redness, heat, swelling, purulent exudate, odour, delayed healing, friable granulation.
 - Spreading or systemic signs: cellulitis, fever, raised heart rate, confusion. These need urgent escalation and may indicate sepsis.
+D: nurs-wound-infection
 H: Reassessment
 P: Reassess at agreed intervals and whenever the wound changes. Document consistently, so trends are visible.
 K: Assess the person, describe the wound with a framework, measure it the same way each time, and escalate spreading or systemic infection.
@@ -211,11 +215,13 @@ H: Common categories (examples)
 - **Hydrocolloids** and **hydrogels** to promote moisture or debride softly.
 - **Foams** and **alginates or fibres** for moderate to heavy exudate.
 - **Antimicrobial dressings** (for example, silver or iodine) for local infection, used for a limited, reviewed period.
+D: nurs-dressing-by-exudate
 H: A safe dressing change
 - Check the care plan and consent; give analgesia in time if the change is painful.
 - Hand hygiene, aseptic technique appropriate to the wound (often standard ANTT), PPE.
 - Remove the old dressing carefully, observe the wound and exudate, clean only if indicated (often warm tap water or saline as policy says), apply the new dressing, document and reassess.
 - Respect dignity and minimise exposure; dispose of waste correctly.
+D: nurs-dressing-change
 K: Choose dressings from the assessment and the goal, manage moisture, and follow the care plan and formulary.
 SAFE: Dressing changes, debridement and specialist products require competence and, where specified, specialist (tissue viability) input. Follow your local wound care formulary and procedures.
 !: Changing the dressing type at every change. Inconsistent products make healing hard to judge; follow the plan and review it formally.
@@ -281,6 +287,7 @@ O: Identify catheter complications that need escalation
 PRE: Standard infection precautions
 H: Why catheters cause infection
 P: Catheters bypass the body's defences and allow organisms to enter the bladder along the inside and outside of the tube. Biofilm forms on the catheter within days. The risk rises with every day it stays in.
+D: nurs-cauti-pathway
 H: Principles of care
 - **Review daily** whether the catheter is still needed; document the indication and a plan for removal.
 - **Closed system**: keep the catheter and drainage bag connected; break the connection only when necessary, with hand hygiene and aseptic technique.
@@ -289,6 +296,7 @@ H: Principles of care
 - **Hydration** and bowel care (constipation can obstruct drainage).
 - **Secure** the catheter to prevent traction.
 - Monitor urine output, colour and clarity; record on fluid balance where needed.
+D: nurs-catheter-care
 H: Complications
 - CAUTI: fever, rigors, new confusion, suprapubic or loin pain. Don't dipstick urine from catheterised people to diagnose infection (bacteria are almost always present); escalate clinical signs and send samples as policy directs.
 - Blockage (no drainage, bypassing, distension), trauma, bleeding, encrustation.
@@ -319,6 +327,7 @@ PRE: Catheter care; Aseptic technique; Consent (School 1)
 H: Indications and alternatives
 - **Indications** include acute urinary retention, accurate measurement of urine output in critical illness, some surgical procedures, and certain end-of-life or wound care situations.
 - **Not indicated** for convenience, or simply for incontinence without another reason. Consider alternatives: bladder scanning, intermittent catheterisation, external (sheath) devices, toileting programmes.
+D: nurs-catheter-indications
 H: Principles of insertion
 - **Assess and plan**: indication, history (including urological problems or surgery), allergies (latex, chlorhexidine, lidocaine gel), and the smallest suitable catheter size and the right length.
 - **Consent**: explain the procedure, risks and alternatives; respect refusal; follow mental capacity law where needed.
@@ -326,6 +335,7 @@ H: Principles of insertion
 - **Never force** a catheter against resistance; stop and seek help.
 - **Balloon**: inflate only when urine flow confirms the catheter is in the bladder, with the volume the manufacturer specifies.
 - **Document**: indication, catheter type, size, batch, balloon volume, residual volume, complications and the plan for review and removal.
+D: nurs-catheterisation-steps
 H: Risks
 - Infection, urethral trauma and bleeding, false passage, paraphimosis (in people with a foreskin, which must be returned over the glans), pain and distress.
 K: Catheterise only when indicated, with consent, by a competent practitioner using asepsis, and plan for removal from the start.
@@ -359,6 +369,7 @@ H: What to monitor together
 - **Clinical signs**: thirst, mucous membranes, skin, capillary refill, oedema, breathlessness, crackles.
 - **Observations**: heart rate, blood pressure (including postural), respiratory rate.
 - **Results**: urea, creatinine, sodium, potassium.
+D: nurs-fluid-picture
 H: Interpreting
 - A positive balance means more in than out; whether that's good depends on the starting state (correcting dehydration) and the person (risky in heart failure).
 - Insensible losses (breathing, sweating) aren't measured: often around 500–1,000 mL a day in adults, more with fever.
@@ -398,6 +409,7 @@ H: Output
 H: Totalling and handover
 - Total at the times your chart sets (often 24 hours from a fixed time), calculate the balance and note trends.
 - Hand over the balance, its trend and any concerns.
+D: nurs-fluid-chart-example
 X: Illustrative totals for a 24-hour chart.
 > Intake: oral 900 mL + IV 1,000 mL + flushes 100 mL = 2,000 mL.
 > Output: urine 1,100 mL + drain 150 mL + vomit 200 mL = 1,450 mL.
@@ -472,6 +484,8 @@ H: Confirming NG tube position (national patient safety guidance)
 - **If no aspirate or pH above 5.5**: don't use the tube; follow local policy, which may require an X-ray interpreted by a competent person.
 - **Never** use the "whoosh" test, litmus paper, the absence of respiratory distress, or the appearance of aspirate to confirm position.
 - Feeding through a misplaced NG tube not detected before use is a **Never Event** in England.
+D: nurs-ng-position-check
+D: nurs-ng-never-tests
 H: Safe feeding
 - Sit the person at 30–45 degrees during feeding and for a time afterwards to reduce aspiration risk.
 - Use enteral-specific (ENFit) syringes and connectors, which can't connect to IV devices.
@@ -550,6 +564,7 @@ H: Driving gas
 - **Oxygen-driven** nebulisers are usual in acute asthma, where hypoxaemia is likely.
 - **Air-driven** nebulisers with supplemental oxygen through nasal cannulae (to target) are usually recommended for people at risk of hypercapnic respiratory failure, such as many people with COPD.
 - Use the gas the prescription and local policy specify, at the flow the device requires.
+D: nurs-nebuliser-gas
 H: Safe administration
 - Valid prescription; check the medicine, dose, expiry and the person's identity and allergies.
 - Sit the person upright; use a mouthpiece where possible (better lung delivery, less eye exposure); mask if needed.
@@ -584,12 +599,14 @@ H: Accurate testing
 - Wash and dry the person's hands with soap and water (sugar on the skin gives false high readings; alcohol wipes can affect results).
 - Use the side of a fingertip, rotate sites, and use a single-use safety lancet.
 - Follow the meter's instructions for the sample; record the result and time.
+D: nurs-glucose-test-steps
 H: Acting on results
 - **Hypoglycaemia**: below 4.0 mmol/L in people with diabetes; treat promptly according to the local hypoglycaemia protocol and recheck.
 - **Hyperglycaemia**: persistently high readings need review; very high readings or a person who is unwell need urgent assessment.
 - Interpret in context: timing of meals and insulin, illness, steroids, feeding.
 H: Ketones
 - Check blood ketones according to local policy, especially in type 1 diabetes when glucose is high or the person is unwell, vomiting or has abdominal pain, and in anyone taking SGLT2 inhibitors who is unwell (ketoacidosis can occur with near-normal glucose).
+D: nurs-ketone-checks
 H: Frequency and devices
 P: Frequency is set by the care plan. Many people use continuous glucose monitoring (CGM) sensors; capillary checks may still be needed to confirm readings, as policy directs.
 K: Clean hands, a quality-controlled meter and timely action make a glucose reading useful.
@@ -620,10 +637,12 @@ H: Before giving insulin
 - Check the person's identity, allergies, glucose level, and when they will eat.
 - Check the insulin is the right one (look-alike names and packaging), in date and stored correctly; check the in-use date.
 - Independent second check where local policy requires.
+D: nurs-insulin-checks
 H: Devices
 - **Insulin pens** (with pen needles, often 4 mm) and **insulin syringes** only (marked in units).
 - **Never draw insulin from a pen or cartridge into a syringe**, and never use an ordinary syringe for insulin.
 - Use safety needles where available; dispose of sharps at the point of use.
+D: nurs-insulin-units-error
 H: Technique principles
 - Subcutaneous injection into abdomen, thighs or buttocks, rotating sites to avoid lipohypertrophy (lumps that cause erratic absorption).
 - Rapid-acting insulin is usually given with or just before meals; basal insulin at a consistent time. In type 1 diabetes, basal insulin must not be omitted even when not eating.
@@ -657,9 +676,11 @@ H: Identity and labelling
 - **Positive patient identification**: ask the person to state their full name and date of birth (where able) and check against the wristband and the request.
 - Label tubes **at the bedside, immediately after sampling**, never in advance; follow the laboratory's labelling rules.
 - **Transfusion samples** have the strictest rules: complete, accurate identification, often handwritten or printed at the bedside, and many organisations require two separate samples for a first transfusion ("group and save" check samples). A "wrong blood in tube" error can cause a fatal transfusion reaction.
+D: nurs-sample-identity
 H: Tubes and order of draw
 - Each test needs the right tube (additives differ). An order of draw (for example, blood cultures first, then coagulation, serum, heparin, EDTA, fluoride tubes) prevents additive carry-over; follow your laboratory's guide.
 - Fill tubes to the required volume and mix gently by inversion as directed.
+D: nurs-order-of-draw
 H: Blood cultures
 - Take before antibiotics where possible, but don't delay antibiotics in sepsis.
 - Aseptic technique, skin cleaning with the specified antiseptic allowed to dry, and decontaminated bottle tops; correct volumes; send promptly.
@@ -692,12 +713,14 @@ H: Choosing a site
 - Usually the veins of the antecubital fossa (median cubital, cephalic, basilic) or the back of the hand.
 - **Avoid**: an arm with an IV infusion running (or sample below it only as policy allows), an arteriovenous fistula, the side of lymph node removal or lymphoedema (follow local policy), areas of infection, bruising, scarring or oedema, and limbs with recent injury.
 - Palpate rather than relying on sight; a good vein feels bouncy and refills.
+D: nurs-venepuncture-avoid
 H: Principles
 - Positive identification, consent, explanation, privacy.
 - Hand hygiene, gloves and appropriate asepsis; clean the skin with the specified antiseptic and let it dry; don't re-palpate after cleaning.
 - Apply a tourniquet for the shortest time possible (prolonged use alters results such as potassium).
 - Use a vacuum system with a safety device; activate the safety feature and dispose of sharps immediately into a sharps bin at the point of use. Never resheath.
 - Apply pressure afterwards; check for bleeding before leaving.
+D: nurs-venepuncture-steps
 H: Complications
 - Haematoma, pain, fainting (vasovagal), nerve injury (sharp shooting pain: stop immediately), accidental arterial puncture, infection, and needlestick injury to staff.
 H: When to stop
@@ -737,8 +760,10 @@ H: Ongoing care
 - **Inspect at least daily** (and before each use) using a phlebitis score such as the Visual Infusion Phlebitis (VIP) score; act on rising scores.
 - Decontaminate ports and hubs before each access; flush as prescribed or per policy.
 - **Remove** as soon as no longer needed, or at the first signs of phlebitis; some policies set routine replacement intervals.
+D: nurs-cannula-lifecycle
 H: Complications
 - Phlebitis (mechanical, chemical, infective), infiltration and extravasation, bloodstream infection, occlusion, haematoma, nerve injury.
+D: nurs-phlebitis-types
 K: Insert only when needed, care for it every day, and remove it as soon as it isn't.
 SAFE: Cannulation requires training and assessed competence; follow your organisation's vascular access policy, including limits on attempts and who can cannulate whom (for example, children or people with difficult access).
 !: Leaving an unused cannula in "just in case". Idle cannulas still carry infection risk.
@@ -766,10 +791,12 @@ H: Principles
 - **Prescription** with the fluid or medicine, volume, rate and duration; IV fluids prescribed according to NICE principles (the "5 Rs": resuscitation, routine maintenance, replacement, redistribution and reassessment).
 - **Checks**: identity, allergies, compatibility, expiry, integrity of the bag or product, the correct line and access device, and independent checks as policy requires.
 - **Asepsis** for all connections; label lines and bags.
+D: nurs-five-rs
 H: Infusion devices
 - Volumetric pumps for most infusions; syringe drivers for small volumes and precise rates; gravity sets only where policy allows.
 - Use devices you are trained on, with dose error reduction software where available.
 - Prevent **free-flow** (clamp lines when removing from pumps) and **air embolism** (prime lines fully).
+D: nurs-infusion-devices
 H: Monitoring
 - Observations, fluid balance and the access site; signs of fluid overload (breathlessness, crackles, oedema, rising weight); electrolytes as directed.
 - Early signs of reactions (rash, wheeze, hypotension) or extravasation (pain, swelling at the site).
@@ -807,6 +834,7 @@ H: The process in practice
 - **Consent and explanation**: what it is and why.
 - **Administer** by the correct route and technique; stay until oral medicines are taken.
 - **Document** immediately, with codes for omissions; **monitor** effects and side effects.
+D: nurs-med-admin-process
 H: Controlled drugs and high-alert medicines
 - Controlled drugs (Schedule 2 and some Schedule 3) follow local policy for storage, second checks, register entries and witnessed administration.
 - High-alert medicines (insulin, anticoagulants, opioids, IV potassium, methotrexate, chemotherapy) often need independent double checks and specific training.
@@ -814,6 +842,7 @@ H: Refusals, omissions and errors
 - **Refusal**: respect a capacitous refusal, explore why, inform the prescriber where clinically significant, document.
 - **Omissions**: time-critical medicines (for example, Parkinson's medicines, insulin, anticonvulsants, antimicrobials) must not be delayed or omitted without escalation.
 - **Errors**: make the person safe, inform the nurse in charge and prescriber, be open with the person, document and report.
+D: nurs-time-critical-meds
 H: Self-administration
 P: Where safe and assessed, people can manage their own medicines in hospital, supporting independence and preparing for discharge.
 P: **Investigate with the lab.** Practise liquid medicine calculations and unit conversions with the worked methods.
@@ -849,11 +878,13 @@ H: Principles for every specimen
 - Label at the bedside with the identifiers the laboratory requires; complete the request with relevant clinical details (including antibiotics given).
 - Send promptly or store as the laboratory directs (some must be refrigerated, some kept warm).
 - Treat all specimens as potentially infectious; use leak-proof bags.
+D: nurs-specimen-rights
 H: Common specimens
 - **Midstream urine**: clean the genital area as directed, discard the first part of the stream, collect the middle. **Catheter specimen**: from the sampling port with aseptic technique, never from the bag.
 - **Stool**: for suspected C. difficile, send loose stool (taking the shape of the container, Bristol types 5–7); isolate as policy directs.
 - **Sputum**: an early morning sample after rinsing the mouth with water, coughed from the chest, not saliva.
 - **Wound swabs**: only when infection is suspected; clean the wound first as policy directs and swab the cleansed wound bed.
+D: nurs-specimen-types
 H: Why clinical details matter
 P: The laboratory uses the information to choose tests and interpret results (for example, recent travel, antibiotics, immunosuppression).
 K: A specimen is only useful if it's the right sample, from the right person, labelled properly and sent promptly.
@@ -890,6 +921,7 @@ H: Electrode placement (standard 12-lead)
 - **V6**: left mid-axillary line, same horizontal level as V4 and V5.
 - **Limb electrodes**: on the limbs, as the machine and local practice specify, avoiding bony prominences.
 - In people with breasts, place chest electrodes beneath the breast tissue rather than on it, at the correct anatomical positions.
+D: nurs-ecg-chest-leads
 H: Quality and labelling
 - Standard settings are usually 25 mm/s and 10 mm/mV; record any changes.
 - Minimise artefact (movement, shivering, poor contact).
@@ -1000,6 +1032,7 @@ H: Positions and purposes
 - **30-degree tilt (side-lying)**: relieves pressure on the sacrum and hips.
 - **Recovery position**: for an unresponsive person who is breathing normally, to keep the airway open and let fluids drain from the mouth.
 - **Specialist positions** (for example, after some surgery, spinal injury precautions, prone positioning in critical care) follow medical or therapy instructions.
+D: nurs-positions
 H: Principles
 - Assess the person's needs, risks (pressure, falls, breathing) and preferences.
 - Use the moving and handling plan and equipment to avoid friction and shear.
@@ -1032,8 +1065,10 @@ H: The law (Great Britain; Northern Ireland has equivalent regulations)
 - **Lifting Operations and Lifting Equipment Regulations 1998 (LOLER)**: lifting equipment (such as hoists and slings) must be suitable, maintained and thoroughly examined at set intervals; operations must be planned and carried out by competent people.
 - **Provision and Use of Work Equipment Regulations 1998**.
 - Employees must follow training and safe systems of work.
+D: nurs-handling-law
 H: Assessing the task: TILE(O)
 - **T**ask, **I**ndividual (your capability), **L**oad (the person: weight, ability, pain, cooperation, attachments), **E**nvironment (space, floor, lighting), **O**ther factors (equipment, PPE).
+D: nurs-tileo
 H: Principles
 - Encourage the person to do as much as they safely can.
 - Use the person's individual moving and handling plan; use equipment such as slide sheets, standing aids and hoists as assessed.
@@ -1076,6 +1111,7 @@ H: Promoting independence
 - Avoid "doing for" when "doing with" is possible.
 H: Consent and capacity
 P: Personal care needs consent. If a person refuses, explore why and return later; if they lack capacity for the decision, act in their best interests under mental capacity law, using the least restrictive approach.
+D: nurs-personal-care
 K: Personal care done well protects dignity, promotes independence and gives you a chance to assess.
 SAFE: Follow the person's care plan, moving and handling plan and infection prevention policies; report safeguarding concerns through local procedures.
 !: Rushing personal care as a task to finish, losing the chance to assess and respect the person.

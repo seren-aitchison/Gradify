@@ -1,0 +1,73 @@
+{
+ "id": "nurs-five-rs",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Intravenous therapy principles",
+ "title": "The 5 Rs of IV fluid prescribing (NICE)",
+ "caption": "Every IV fluid prescription should fit one of the first four purposes, and every one should be reassessed. Monitoring for overload (breathlessness, crackles, oedema, rising weight) is part of the fifth R.",
+ "alt": "Five boxes: resuscitation, routine maintenance, replacement, redistribution, and reassessment, which applies to all of them.",
+ "description": [
+  "Resuscitation.",
+  "Routine maintenance.",
+  "Replacement.",
+  "Redistribution.",
+  "Reassessment: of every infusion, with observations, fluid balance and signs of fluid overload."
+ ],
+ "terms": [
+  "5 Rs",
+  "resuscitation",
+  "routine maintenance",
+  "replacement",
+  "redistribution",
+  "reassessment",
+  "NICE",
+  "fluid overload",
+  "breathlessness",
+  "crackles",
+  "oedema",
+  "rising weight"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Resuscitation",
+   "col": 0,
+   "row": 0,
+   "note": "restoring circulation",
+   "colour": "bad"
+  },
+  {
+   "label": "Routine maintenance",
+   "col": 1,
+   "row": 0,
+   "note": "daily needs when not drinking",
+   "colour": "a1"
+  },
+  {
+   "label": "Replacement",
+   "col": 2,
+   "row": 0,
+   "note": "of ongoing losses",
+   "colour": "a4"
+  },
+  {
+   "label": "Redistribution",
+   "col": 3,
+   "row": 0,
+   "note": "fluid in the wrong places",
+   "colour": "a5"
+  },
+  {
+   "label": "Reassessment",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "for every infusion: observations, fluid balance, overload (breathlessness, crackles, oedema, rising weight)",
+   "colour": "good"
+  }
+ ]
+}

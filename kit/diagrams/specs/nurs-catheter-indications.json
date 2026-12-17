@@ -1,0 +1,57 @@
+{
+ "id": "nurs-catheter-indications",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Urinary catheterisation principles",
+ "title": "When a catheter is and isn't indicated",
+ "caption": "A catheter is never indicated for convenience, or for incontinence alone. Consider the alternatives first.",
+ "alt": "Three columns: indications (acute urinary retention, accurate urine output in critical illness, some surgery, some end-of-life or wound care situations); not indicated (convenience, incontinence alone); alternatives to consider (bladder scanning, intermittent catheterisation, external sheath devices, toileting programmes).",
+ "description": [
+  "Indicated: acute urinary retention; accurate measurement of urine output in critical illness; some surgical procedures; certain end-of-life or wound care situations.",
+  "Not indicated: for convenience, or simply for incontinence without another reason.",
+  "Alternatives: bladder scanning, intermittent catheterisation, external (sheath) devices, toileting programmes."
+ ],
+ "terms": [
+  "Indications",
+  "acute urinary retention",
+  "urine output",
+  "critical illness",
+  "surgical procedures",
+  "end-of-life",
+  "Not indicated",
+  "convenience",
+  "incontinence",
+  "bladder scanning",
+  "intermittent catheterisation",
+  "sheath",
+  "toileting programmes"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Indicated",
+   "col": 0,
+   "row": 0,
+   "note": "acute retention; urine output in critical illness; some surgery; some end-of-life or wound care",
+   "colour": "good"
+  },
+  {
+   "label": "Not indicated",
+   "col": 1,
+   "row": 0,
+   "note": "convenience; incontinence without another reason",
+   "colour": "bad"
+  },
+  {
+   "label": "Alternatives",
+   "col": 2,
+   "row": 0,
+   "note": "bladder scan, intermittent catheter, sheath device, toileting programme",
+   "colour": "a1"
+  }
+ ]
+}

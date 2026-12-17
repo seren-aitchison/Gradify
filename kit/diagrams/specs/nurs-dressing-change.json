@@ -1,0 +1,67 @@
+{
+ "id": "nurs-dressing-change",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Wound dressing principles",
+ "title": "A safe dressing change",
+ "caption": "Each step protects the person or the wound. Observe the old dressing and the wound before applying the new one, and document so the next nurse can compare.",
+ "alt": "A chain of six steps: check the care plan and consent, and give analgesia in time; hand hygiene, aseptic technique and PPE; remove the old dressing and observe; clean only if indicated; apply the new dressing; document and reassess.",
+ "description": [
+  "Check the care plan and consent; give analgesia in time if painful.",
+  "Hand hygiene, aseptic technique (often standard ANTT), PPE.",
+  "Remove the old dressing carefully; observe the wound and exudate.",
+  "Clean only if indicated: often warm tap water or saline.",
+  "Apply the new dressing.",
+  "Document and reassess."
+ ],
+ "terms": [
+  "care plan",
+  "consent",
+  "analgesia",
+  "Hand hygiene",
+  "aseptic technique",
+  "standard ANTT",
+  "PPE",
+  "old dressing",
+  "exudate",
+  "clean only if indicated",
+  "saline",
+  "document"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Prepare",
+  "Asepsis",
+  "Remove and observe",
+  "Clean if needed",
+  "Apply",
+  "Document"
+ ],
+ "steps": [
+  {
+   "label": "Prepare",
+   "note": "care plan, consent, analgesia in time"
+  },
+  {
+   "label": "Asepsis",
+   "note": "hand hygiene, standard ANTT, PPE"
+  },
+  {
+   "label": "Remove and observe",
+   "note": "the wound and exudate"
+  },
+  {
+   "label": "Clean if needed",
+   "note": "tap water or saline per policy"
+  },
+  {
+   "label": "Apply",
+   "note": "the planned dressing"
+  },
+  {
+   "label": "Document",
+   "note": "and reassess"
+  }
+ ]
+}

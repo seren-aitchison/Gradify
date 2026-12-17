@@ -1,0 +1,54 @@
+{
+ "id": "nurs-ng-position-check",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Enteral feeding principles",
+ "title": "Is the NG tube safe to use?",
+ "caption": "Check before every feed, flush or medicine, and after vomiting, coughing or any concern. Never use the whoosh test, litmus paper, the absence of respiratory distress, or how the aspirate looks.",
+ "alt": "A decision: can you obtain aspirate? If not, don't use the tube: follow local policy, which may need an X-ray read by a competent person. If you can, is the pH 5.5 or below on CE-marked pH indicator paper? If yes, gastric placement is supported. If not, don't use the tube and follow local policy.",
+ "description": [
+  "Check position after insertion, before every feed, flush or medicine, and after vomiting, coughing or any concern.",
+  "First line: aspirate tested with CE-marked pH indicator paper.",
+  "pH 5.5 or below supports gastric placement.",
+  "No aspirate, or pH above 5.5: don't use the tube; follow local policy, which may require an X-ray interpreted by a competent person.",
+  "Never use the whoosh test, litmus paper, the absence of respiratory distress, or the appearance of aspirate."
+ ],
+ "terms": [
+  "aspirate",
+  "CE-marked pH indicator paper",
+  "5.5 or below",
+  "gastric placement",
+  "X-ray",
+  "competent person",
+  "whoosh",
+  "litmus paper",
+  "Never Event",
+  "before every feed"
+ ],
+ "start": "asp",
+ "nodes": {
+  "asp": {
+   "q": "Can you obtain aspirate?",
+   "yes": "ph",
+   "no": "noasp"
+  },
+  "noasp": {
+   "outcome": "Don't use it: local policy; may need an X-ray",
+   "tone": "bad"
+  },
+  "ph": {
+   "q": "Is the pH 5.5 or below on CE-marked pH paper?",
+   "yes": "ok",
+   "no": "highph"
+  },
+  "highph": {
+   "outcome": "Don't use the tube: follow local policy",
+   "tone": "bad"
+  },
+  "ok": {
+   "outcome": "Gastric placement supported: proceed, and recheck before every use",
+   "tone": "good"
+  }
+ }
+}

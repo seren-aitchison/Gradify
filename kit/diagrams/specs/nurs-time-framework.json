@@ -1,0 +1,66 @@
+{
+ "id": "nurs-time-framework",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Wound assessment",
+ "title": "TIME: assessing the wound bed",
+ "caption": "TIME gives a consistent way to describe a wound, so that each assessment can be compared with the last. Measure size the same way each time.",
+ "alt": "Four boxes: Tissue (granulation, slough, necrosis); Infection or inflammation; Moisture balance (exudate amount and type); Edge (advancing, rolled, undermined) and the surrounding skin.",
+ "description": [
+  "T: tissue: granulation, slough, necrosis.",
+  "I: infection or inflammation.",
+  "M: moisture balance: exudate amount, type, colour, consistency, odour.",
+  "E: edge: advancing, rolled, undermined; and the surrounding skin."
+ ],
+ "terms": [
+  "TIME",
+  "Tissue",
+  "granulation",
+  "slough",
+  "necrosis",
+  "Infection",
+  "inflammation",
+  "Moisture",
+  "exudate",
+  "Edge",
+  "advancing",
+  "rolled",
+  "undermined",
+  "surrounding skin"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "T: tissue",
+   "col": 0,
+   "row": 0,
+   "note": "granulation, slough, necrosis",
+   "colour": "a1"
+  },
+  {
+   "label": "I: infection",
+   "col": 1,
+   "row": 0,
+   "note": "or inflammation",
+   "colour": "bad"
+  },
+  {
+   "label": "M: moisture",
+   "col": 2,
+   "row": 0,
+   "note": "exudate: amount, type, odour",
+   "colour": "a4"
+  },
+  {
+   "label": "E: edge",
+   "col": 3,
+   "row": 0,
+   "note": "advancing, rolled, undermined; surrounding skin",
+   "colour": "a5"
+  }
+ ]
+}

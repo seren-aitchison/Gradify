@@ -1,0 +1,77 @@
+{
+ "id": "nurs-specimen-rights",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Specimen collection",
+ "title": "The rights of every specimen",
+ "caption": "The same principles apply whatever the sample. The clinical details on the request matter too: the laboratory uses them to choose tests and interpret results.",
+ "alt": "Five boxes: right person, right test, right time (such as before antibiotics), right container, and enough material. Below: label at the bedside, complete the request with clinical details, send promptly.",
+ "description": [
+  "Right person.",
+  "Right test.",
+  "Right time: for example, before antibiotics where possible.",
+  "Right container.",
+  "Enough material.",
+  "Label at the bedside; include clinical details such as antibiotics given, recent travel and immunosuppression; send promptly or store as directed."
+ ],
+ "terms": [
+  "Right person",
+  "right test",
+  "right time",
+  "before antibiotics",
+  "right container",
+  "enough material",
+  "Label at the bedside",
+  "clinical details",
+  "travel",
+  "immunosuppression",
+  "Send promptly"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 86,
+ "blocks": [
+  {
+   "label": "Right person",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Right test",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Right time",
+   "col": 2,
+   "row": 0,
+   "note": "before antibiotics",
+   "colour": "a4"
+  },
+  {
+   "label": "Right container",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enough",
+   "col": 4,
+   "row": 0,
+   "note": "material",
+   "colour": "a1"
+  },
+  {
+   "label": "Label at the bedside; send promptly",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "note": "with clinical details: antibiotics, travel, immunosuppression",
+   "colour": "a5"
+  }
+ ]
+}

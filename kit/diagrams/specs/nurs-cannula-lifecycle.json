@@ -1,0 +1,63 @@
+{
+ "id": "nurs-cannula-lifecycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Cannulation principles",
+ "title": "A cannula from decision to removal",
+ "caption": "Idle cannulas still carry infection risk. Insert only when needed, inspect every day, and remove as soon as it isn't needed or at the first sign of phlebitis.",
+ "alt": "A chain of five steps: is IV access needed, and is this the right device; choose the smallest suitable gauge and a safe site; insert with ANTT, secure with a transparent dressing and label; inspect at least daily with the VIP score; remove when no longer needed or at the first sign of phlebitis.",
+ "description": [
+  "Is IV access needed? Could the medicine be oral? Is a midline or central line better for long or irritant therapy?",
+  "Smallest gauge suitable; a site away from joints, infection, fistula arms and the lymphoedema side.",
+  "Insert with ANTT; secure with a sterile transparent semi-permeable dressing; label the date and time; document.",
+  "Inspect at least daily, and before each use, with the Visual Infusion Phlebitis (VIP) score.",
+  "Remove as soon as no longer needed, or at the first signs of phlebitis."
+ ],
+ "terms": [
+  "IV access",
+  "midline",
+  "central line",
+  "smallest gauge",
+  "joints",
+  "fistula",
+  "ANTT",
+  "transparent semi-permeable dressing",
+  "date and time",
+  "Inspect at least daily",
+  "Visual Infusion Phlebitis",
+  "VIP",
+  "Remove",
+  "phlebitis"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Needed?",
+  "Choose",
+  "Insert",
+  "Inspect daily",
+  "Remove"
+ ],
+ "steps": [
+  {
+   "label": "Needed?",
+   "note": "oral instead? midline or central line?"
+  },
+  {
+   "label": "Choose",
+   "note": "smallest gauge; avoid joints, infection"
+  },
+  {
+   "label": "Insert",
+   "note": "ANTT; transparent dressing; label"
+  },
+  {
+   "label": "Inspect daily",
+   "note": "VIP score; act on rises"
+  },
+  {
+   "label": "Remove",
+   "note": "when not needed, or at phlebitis"
+  }
+ ]
+}

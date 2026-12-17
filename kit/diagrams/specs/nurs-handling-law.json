@@ -1,0 +1,56 @@
+{
+ "id": "nurs-handling-law",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Safe moving and handling",
+ "title": "The law on moving and handling",
+ "caption": "Three sets of regulations apply in Great Britain, with equivalents in Northern Ireland. Employers provide the assessment, equipment and training; employees follow the training and safe systems of work.",
+ "alt": "Three boxes: the Manual Handling Operations Regulations 1992 (avoid, assess, reduce); LOLER 1998 (lifting equipment such as hoists and slings suitable, maintained and thoroughly examined; operations planned and done by competent people); PUWER 1998 (work equipment).",
+ "description": [
+  "Manual Handling Operations Regulations 1992: avoid hazardous manual handling where reasonably practicable; assess what can't be avoided; reduce the risk.",
+  "LOLER 1998: hoists and slings suitable, maintained and thoroughly examined at set intervals; planned and carried out by competent people.",
+  "Provision and Use of Work Equipment Regulations 1998.",
+  "Employees must follow training and safe systems of work."
+ ],
+ "terms": [
+  "Manual Handling Operations Regulations 1992",
+  "avoid",
+  "assess",
+  "reduce",
+  "LOLER",
+  "hoists",
+  "slings",
+  "thoroughly examined",
+  "competent people",
+  "Provision and Use of Work Equipment Regulations 1998",
+  "safe systems of work"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Manual Handling Regs 1992",
+   "col": 0,
+   "row": 0,
+   "note": "avoid where reasonably practicable; assess; reduce the risk",
+   "colour": "a1"
+  },
+  {
+   "label": "LOLER 1998",
+   "col": 1,
+   "row": 0,
+   "note": "hoists and slings suitable, maintained, thoroughly examined; competent people",
+   "colour": "a5"
+  },
+  {
+   "label": "PUWER 1998",
+   "col": 2,
+   "row": 0,
+   "note": "work equipment suitable and maintained",
+   "colour": "a4"
+  }
+ ]
+}

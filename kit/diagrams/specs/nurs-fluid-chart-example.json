@@ -1,0 +1,100 @@
+{
+ "id": "nurs-fluid-chart-example",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Intake and output recording",
+ "title": "Totalling a 24-hour fluid chart",
+ "caption": "Total intake and output separately, then subtract. These are illustrative numbers: the positive balance here is before insensible losses, so the true balance is lower.",
+ "alt": "A worked example. Intake: oral 900 mL, IV 1,000 mL and flushes 100 mL, a total of 2,000 mL. Output: urine 1,100 mL, drain 150 mL and vomit 200 mL, a total of 1,450 mL. Balance: 2,000 minus 1,450 is plus 550 mL, before insensible losses.",
+ "description": [
+  "Intake: oral 900 mL + IV 1,000 mL + flushes 100 mL = 2,000 mL.",
+  "Output: urine 1,100 mL + drain 150 mL + vomit 200 mL = 1,450 mL.",
+  "Balance: 2,000 − 1,450 = +550 mL, a positive balance, before insensible losses."
+ ],
+ "terms": [
+  "Intake",
+  "oral",
+  "IV",
+  "flushes",
+  "2,000 mL",
+  "Output",
+  "urine",
+  "drain",
+  "vomit",
+  "1,450 mL",
+  "+550 mL",
+  "positive",
+  "insensible losses"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Oral 900",
+   "col": 0,
+   "row": 0,
+   "note": "mL actually drunk",
+   "colour": "a1"
+  },
+  {
+   "label": "IV 1,000",
+   "col": 1,
+   "row": 0,
+   "note": "mL from the pump",
+   "colour": "a1"
+  },
+  {
+   "label": "Flushes 100",
+   "col": 2,
+   "row": 0,
+   "note": "mL",
+   "colour": "a1"
+  },
+  {
+   "label": "Intake 2,000 mL",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Urine 1,100",
+   "col": 0,
+   "row": 1,
+   "note": "mL",
+   "colour": "a4"
+  },
+  {
+   "label": "Drain 150",
+   "col": 1,
+   "row": 1,
+   "note": "mL",
+   "colour": "a4"
+  },
+  {
+   "label": "Vomit 200",
+   "col": 2,
+   "row": 1,
+   "note": "mL",
+   "colour": "a4"
+  },
+  {
+   "label": "Output 1,450 mL",
+   "col": 3,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Balance: 2,000 − 1,450 = +550 mL",
+   "col": 0,
+   "row": 2,
+   "cs": 4,
+   "note": "positive: more in than out, before insensible losses",
+   "colour": "good"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 70
+}

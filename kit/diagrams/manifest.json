@@ -129591,5 +129591,1925 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "nurs-cannula-lifecycle": {
+  "title": "A cannula from decision to removal",
+  "caption": "Idle cannulas still carry infection risk. Insert only when needed, inspect every day, and remove as soon as it isn't needed or at the first sign of phlebitis.",
+  "alt": "A chain of five steps: is IV access needed, and is this the right device; choose the smallest suitable gauge and a safe site; insert with ANTT, secure with a transparent dressing and label; inspect at least daily with the VIP score; remove when no longer needed or at the first sign of phlebitis.",
+  "description": [
+   "Is IV access needed? Could the medicine be oral? Is a midline or central line better for long or irritant therapy?",
+   "Smallest gauge suitable; a site away from joints, infection, fistula arms and the lymphoedema side.",
+   "Insert with ANTT; secure with a sterile transparent semi-permeable dressing; label the date and time; document.",
+   "Inspect at least daily, and before each use, with the Visual Infusion Phlebitis (VIP) score.",
+   "Remove as soon as no longer needed, or at the first signs of phlebitis."
+  ],
+  "course": "nursing",
+  "lesson": "Cannulation principles",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Cannulation principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Needed? → Choose → Insert → Inspect daily → Remove"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-catheter-care": {
+  "title": "Six principles of catheter care",
+  "caption": "Each principle closes off a route for infection or a cause of blockage. Don't dipstick urine from a catheter to diagnose infection: bacteria are almost always present, so diagnosis rests on clinical signs.",
+  "alt": "Six boxes: review the need daily; keep a closed system; drainage bag below the bladder and off the floor; daily meatal hygiene with soap and water; hydration and bowel care; secure the catheter to prevent traction.",
+  "description": [
+   "Review daily whether it is still needed; document the indication and a removal plan.",
+   "Closed system: break the connection only when necessary, with hand hygiene and aseptic technique.",
+   "Drainage bag below the bladder and off the floor; empty with a clean container for each person.",
+   "Meatal hygiene: daily washing with soap and water.",
+   "Hydration and bowel care: constipation can obstruct drainage.",
+   "Secure the catheter to prevent traction."
+  ],
+  "course": "nursing",
+  "lesson": "Catheter care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Catheter care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-catheter-indications": {
+  "title": "When a catheter is and isn't indicated",
+  "caption": "A catheter is never indicated for convenience, or for incontinence alone. Consider the alternatives first.",
+  "alt": "Three columns: indications (acute urinary retention, accurate urine output in critical illness, some surgery, some end-of-life or wound care situations); not indicated (convenience, incontinence alone); alternatives to consider (bladder scanning, intermittent catheterisation, external sheath devices, toileting programmes).",
+  "description": [
+   "Indicated: acute urinary retention; accurate measurement of urine output in critical illness; some surgical procedures; certain end-of-life or wound care situations.",
+   "Not indicated: for convenience, or simply for incontinence without another reason.",
+   "Alternatives: bladder scanning, intermittent catheterisation, external (sheath) devices, toileting programmes."
+  ],
+  "course": "nursing",
+  "lesson": "Urinary catheterisation principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Urinary catheterisation principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-catheterisation-steps": {
+  "title": "Planning and carrying out catheterisation",
+  "caption": "Indication and consent come before any equipment is prepared, and the removal plan starts on the day of insertion. Inflate the balloon only once urine flows.",
+  "alt": "A chain of five steps: confirm the indication and consider alternatives; explain and obtain consent; prepare equipment and a sterile field; insert using aseptic technique, never forcing, and inflate the balloon only once urine flows; document and plan review and removal.",
+  "description": [
+   "Confirm the indication and consider alternatives: bladder scanning, intermittent catheterisation, sheath devices, toileting.",
+   "Explain and obtain consent; follow mental capacity law where needed.",
+   "Prepare equipment and a sterile field: the smallest suitable size, the right length; check allergies (latex, chlorhexidine, lidocaine gel).",
+   "Insert using aseptic technique; never force against resistance; inflate the balloon only when urine flows.",
+   "Document: type, size, batch, balloon volume, residual volume; plan review and removal."
+  ],
+  "course": "nursing",
+  "lesson": "Urinary catheterisation principles",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Urinary catheterisation principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Indication → Consent → Prepare → Insert → Document"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cauti-pathway": {
+  "title": "Why every catheter day adds infection risk",
+  "caption": "A catheter gives organisms a route past the body's defences, and biofilm on the tube protects them. The most effective prevention is removing a catheter as soon as it isn't needed.",
+  "alt": "A chain of four steps: the catheter bypasses the body's defences; organisms enter the bladder along the inside and outside of the tube; biofilm forms on the catheter within days; the risk of CAUTI rises with every day it stays in. Daily review and removal break the chain.",
+  "description": [
+   "The catheter bypasses the body's defences.",
+   "Organisms enter the bladder along the inside and outside of the tube.",
+   "Biofilm forms on the catheter within days.",
+   "The risk of CAUTI rises with every day it stays in.",
+   "Review daily whether it is still needed, and remove it."
+  ],
+  "course": "nursing",
+  "lesson": "Catheter care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Catheter care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Defences bypassed → Organisms enter → Biofilm → Risk rises daily"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dressing-by-exudate": {
+  "title": "Matching dressings to exudate",
+  "caption": "The aim is moist, not wet, healing: a dry wound needs moisture adding or keeping in; a heavily exuding wound needs it absorbing. Choose from the local formulary, and keep to one plan so healing can be judged.",
+  "alt": "Three boxes by wound: low-adherent contact layers and films for superficial wounds; hydrogels and hydrocolloids to add or hold moisture; foams, alginates and fibres for moderate to heavy exudate. Underneath, antimicrobial dressings for local infection.",
+  "description": [
+   "Superficial wounds: low-adherent contact layers and films.",
+   "Dry wounds: hydrogels and hydrocolloids promote moisture or debride softly.",
+   "Moderate to heavy exudate: foams and alginates or fibres.",
+   "Local infection: antimicrobial dressings such as silver or iodine, for a limited, reviewed period."
+  ],
+  "course": "nursing",
+  "lesson": "Wound dressing principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Wound dressing principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dressing-change": {
+  "title": "A safe dressing change",
+  "caption": "Each step protects the person or the wound. Observe the old dressing and the wound before applying the new one, and document so the next nurse can compare.",
+  "alt": "A chain of six steps: check the care plan and consent, and give analgesia in time; hand hygiene, aseptic technique and PPE; remove the old dressing and observe; clean only if indicated; apply the new dressing; document and reassess.",
+  "description": [
+   "Check the care plan and consent; give analgesia in time if painful.",
+   "Hand hygiene, aseptic technique (often standard ANTT), PPE.",
+   "Remove the old dressing carefully; observe the wound and exudate.",
+   "Clean only if indicated: often warm tap water or saline.",
+   "Apply the new dressing.",
+   "Document and reassess."
+  ],
+  "course": "nursing",
+  "lesson": "Wound dressing principles",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Wound dressing principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Prepare → Asepsis → Remove and observe → Clean if needed → Apply → Document"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fluid-chart-example": {
+  "title": "Totalling a 24-hour fluid chart",
+  "caption": "Total intake and output separately, then subtract. These are illustrative numbers: the positive balance here is before insensible losses, so the true balance is lower.",
+  "alt": "A worked example. Intake: oral 900 mL, IV 1,000 mL and flushes 100 mL, a total of 2,000 mL. Output: urine 1,100 mL, drain 150 mL and vomit 200 mL, a total of 1,450 mL. Balance: 2,000 minus 1,450 is plus 550 mL, before insensible losses.",
+  "description": [
+   "Intake: oral 900 mL + IV 1,000 mL + flushes 100 mL = 2,000 mL.",
+   "Output: urine 1,100 mL + drain 150 mL + vomit 200 mL = 1,450 mL.",
+   "Balance: 2,000 − 1,450 = +550 mL, a positive balance, before insensible losses."
+  ],
+  "course": "nursing",
+  "lesson": "Intake and output recording",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Intake and output recording"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fluid-picture": {
+  "title": "Five sources for judging fluid status",
+  "caption": "No single measure tells you a person's fluid status. Read the chart alongside weight, clinical signs, observations and blood results, and look for trends.",
+  "alt": "Fluid status in the centre, with five sources around it: the fluid balance chart, daily weight, clinical signs, observations and blood results.",
+  "description": [
+   "Fluid balance chart: all inputs and outputs, a running total and a 24-hour balance.",
+   "Weight: daily, same scales and conditions; often the most reliable indicator.",
+   "Clinical signs: thirst, mucous membranes, skin, capillary refill, oedema, breathlessness, crackles.",
+   "Observations: heart rate, blood pressure including postural, respiratory rate.",
+   "Results: urea, creatinine, sodium, potassium."
+  ],
+  "course": "nursing",
+  "lesson": "Fluid balance monitoring",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Fluid balance monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fluid balance chart, Daily weight, Clinical signs, Observations, Blood results"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-glucose-test-steps": {
+  "title": "An accurate capillary glucose test",
+  "caption": "Sugar on the skin gives a falsely high reading, so washing the person's hands matters more than an alcohol wipe, which can also affect results.",
+  "alt": "A chain of five steps: a quality-controlled meter; wash and dry the person's hands with soap and water; the side of a fingertip, rotating sites, with a single-use safety lancet; follow the meter's instructions; record the result and time, and act on it.",
+  "description": [
+   "A meter that is quality controlled and maintained (point-of-care testing governance).",
+   "Wash and dry the person's hands with soap and water: sugar on the skin gives false high readings.",
+   "Side of a fingertip, rotating sites, single-use safety lancet.",
+   "Follow the meter's instructions for the sample.",
+   "Record the result and time; below 4.0 mmol/L in diabetes is hypoglycaemia: treat per protocol and recheck."
+  ],
+  "course": "nursing",
+  "lesson": "Blood glucose monitoring",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Blood glucose monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Meter → Wash hands → Fingertip → Sample → Record and act"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-insulin-checks": {
+  "title": "Checks before giving insulin",
+  "caption": "Most insulin errors are caught by these checks. In type 1 diabetes, basal insulin must not be omitted even when the person isn't eating: seek advice instead.",
+  "alt": "Four boxes: the prescription (insulin name in full, 'units' in full, device, timing); the person (identity, allergies, glucose, when they will eat); the insulin (the right one, in date, stored correctly, in-use date); and an independent second check where policy requires.",
+  "description": [
+   "Prescription: insulin name in full (brand and type), dose in 'units' written in full, device and timing.",
+   "The person: identity, allergies, glucose level, when they will eat.",
+   "The insulin: the right one (look-alike names), in date, stored correctly, in-use date.",
+   "Independent second check where local policy requires.",
+   "Never omit basal insulin in type 1 diabetes."
+  ],
+  "course": "nursing",
+  "lesson": "Insulin administration principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Insulin administration principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-insulin-units-error": {
+  "title": "Why 'units' is always written in full",
+  "caption": "A handwritten U can be read as a zero, turning 10 units into 100: a tenfold overdose. Insulin overdose from abbreviations or the wrong device is a Never Event in England.",
+  "alt": "Two rows. Unsafe: '10U' can be read as '100', a tenfold overdose. Safe: '10 units' written in full. Below, the device rule: only insulin pens or insulin syringes; never draw insulin from a pen or cartridge into a syringe.",
+  "description": [
+   "Writing '10U' can be misread as '100': a tenfold overdose.",
+   "Write '10 units' in full; never abbreviate to U or IU.",
+   "Use only insulin pens or insulin syringes marked in units; never draw insulin from a pen or cartridge into a syringe.",
+   "Insulin overdose from abbreviations or the wrong device is a Never Event."
+  ],
+  "course": "nursing",
+  "lesson": "Insulin administration principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Insulin administration principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ketone-checks": {
+  "title": "When to check blood ketones",
+  "caption": "Ketoacidosis is an emergency. In people taking SGLT2 inhibitors it can occur with near-normal glucose, so a normal glucose doesn't rule it out.",
+  "alt": "Two boxes. Type 1 diabetes: when glucose is high, or the person is unwell, vomiting or has abdominal pain. Anyone on an SGLT2 inhibitor who is unwell: ketoacidosis can occur with near-normal glucose.",
+  "description": [
+   "Type 1 diabetes: when glucose is high, or the person is unwell, vomiting or has abdominal pain.",
+   "Anyone taking SGLT2 inhibitors who is unwell: ketoacidosis can occur with near-normal glucose.",
+   "Follow local policy."
+  ],
+  "course": "nursing",
+  "lesson": "Blood glucose monitoring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Blood glucose monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nebuliser-gas": {
+  "title": "Oxygen or air to drive the nebuliser?",
+  "caption": "The driving gas flows at a high rate, so oxygen-driven nebulisers deliver a lot of oxygen. For people at risk of hypercapnia that can worsen CO2 retention, so air is used with oxygen to target alongside.",
+  "alt": "A decision: is the person at risk of hypercapnic respiratory failure, as many people with COPD are? If not, an oxygen-driven nebuliser is usual, as in acute asthma. If so, an air-driven nebuliser, with supplemental oxygen through nasal cannulae to the target saturation.",
+  "description": [
+   "Oxygen-driven nebulisers are usual in acute asthma, where hypoxaemia is likely.",
+   "Air-driven nebulisers, with supplemental oxygen through nasal cannulae to target, for people at risk of hypercapnic respiratory failure, such as many people with COPD.",
+   "Use the gas the prescription and local policy specify."
+  ],
+  "course": "nursing",
+  "lesson": "Nebuliser administration principles",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Nebuliser administration principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-ng-never-tests": {
+  "title": "Four checks that must never be used for NG position",
+  "caption": "None of these can tell the stomach from the lungs. Feeding through a misplaced NG tube that wasn't detected before use is a Never Event in England.",
+  "alt": "Four boxes, each marked never: the whoosh test; litmus paper; the absence of respiratory distress; the appearance of the aspirate.",
+  "description": [
+   "The whoosh test: it cannot distinguish the stomach from the lungs and has caused deaths.",
+   "Litmus paper.",
+   "The absence of respiratory distress.",
+   "The appearance of aspirate."
+  ],
+  "course": "nursing",
+  "lesson": "Enteral feeding principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Enteral feeding principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ng-position-check": {
+  "title": "Is the NG tube safe to use?",
+  "caption": "Check before every feed, flush or medicine, and after vomiting, coughing or any concern. Never use the whoosh test, litmus paper, the absence of respiratory distress, or how the aspirate looks.",
+  "alt": "A decision: can you obtain aspirate? If not, don't use the tube: follow local policy, which may need an X-ray read by a competent person. If you can, is the pH 5.5 or below on CE-marked pH indicator paper? If yes, gastric placement is supported. If not, don't use the tube and follow local policy.",
+  "description": [
+   "Check position after insertion, before every feed, flush or medicine, and after vomiting, coughing or any concern.",
+   "First line: aspirate tested with CE-marked pH indicator paper.",
+   "pH 5.5 or below supports gastric placement.",
+   "No aspirate, or pH above 5.5: don't use the tube; follow local policy, which may require an X-ray interpreted by a competent person.",
+   "Never use the whoosh test, litmus paper, the absence of respiratory distress, or the appearance of aspirate."
+  ],
+  "course": "nursing",
+  "lesson": "Enteral feeding principles",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Enteral feeding principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-order-of-draw": {
+  "title": "An order of draw",
+  "caption": "Tubes contain different additives; drawing them in order stops one tube's additive contaminating the next sample. Follow your own laboratory's guide where it differs.",
+  "alt": "A chain of six tubes in order: blood cultures, coagulation, serum, heparin, EDTA, and fluoride.",
+  "description": [
+   "Blood cultures first.",
+   "Coagulation.",
+   "Serum.",
+   "Heparin.",
+   "EDTA.",
+   "Fluoride.",
+   "The order prevents additive carry-over."
+  ],
+  "course": "nursing",
+  "lesson": "Blood sampling",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Blood sampling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Blood cultures → Coagulation → Serum → Heparin → EDTA → Fluoride"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-phlebitis-types": {
+  "title": "Three causes of phlebitis",
+  "caption": "Phlebitis is inflammation of the vein. Knowing the cause tells you how to prevent it: the right size and site, the right device for the drug, and asepsis.",
+  "alt": "Three boxes: mechanical phlebitis, from the cannula moving or being too large for the vein; chemical, from irritant medicines or fluids; infective, from organisms entering at insertion or through ports.",
+  "description": [
+   "Mechanical: the cannula irritates the vein: too large, near a joint, poorly secured.",
+   "Chemical: irritant medicines or fluids; a midline or central line may be better for irritant therapy.",
+   "Infective: organisms enter at insertion or through ports: ANTT and decontaminating hubs before access prevent it."
+  ],
+  "course": "nursing",
+  "lesson": "Cannulation principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Cannulation principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ppe-by-exposure": {
+  "title": "Choosing PPE by the likely exposure",
+  "caption": "PPE is chosen by risk assessment, not habit: ask what you are likely to be exposed to, and match the protection to it.",
+  "alt": "Five rows, each pairing an exposure with the PPE it calls for: contact with blood or body fluids, gloves; contaminated clothing, an apron, or a gown for extensive splashing; splashes to the face, eye and face protection; splashes and droplets, a fluid-resistant surgical mask; airborne or aerosol-generating procedures, an FFP3 respirator that has been fit tested and is fit checked.",
+  "description": [
+   "Contact with blood, body fluids, mucous membranes, non-intact skin or hazardous substances: gloves.",
+   "Clothing may be contaminated: an apron; extensive splashing: a gown.",
+   "Splashing to the face possible: eye and face protection.",
+   "Splashes and droplets: a fluid-resistant surgical mask (FRSM).",
+   "Airborne precautions and aerosol-generating procedures: an FFP3 respirator, with a successful fit test and a fit check each time."
+  ],
+  "course": "nursing",
+  "lesson": "Personal protective equipment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Personal protective equipment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "15 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ppe-doffing": {
+  "title": "Taking PPE off in a safe order",
+  "caption": "Gloves are the most contaminated item, so they come off first; the mask comes off last, by its ties or loops. Touch only the 'clean' parts. Follow your local sequence where it differs.",
+  "alt": "A chain of six steps: remove gloves; clean hands; remove apron or gown; remove eye protection; remove mask or respirator; clean hands again.",
+  "description": [
+   "Remove gloves: the most contaminated.",
+   "Clean hands.",
+   "Remove apron or gown.",
+   "Remove eye protection.",
+   "Remove mask or respirator, by the ties or loops.",
+   "Clean hands again.",
+   "Dispose of PPE as the correct waste stream."
+  ],
+  "course": "nursing",
+  "lesson": "Personal protective equipment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Personal protective equipment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Gloves → Clean hands → Apron or gown → Eye protection → Mask or respirator → Clean hands again"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sample-identity": {
+  "title": "From identification to a labelled tube",
+  "caption": "Pre-labelled tubes can end up with the wrong person's blood, and a wrong-blood-in-tube transfusion sample can cause a fatal reaction. Label at the bedside, straight after sampling.",
+  "alt": "A chain of four steps: the person states their full name and date of birth; check against the wristband and the request; take the sample; label the tube at the bedside immediately, never in advance.",
+  "description": [
+   "Ask the person to state their full name and date of birth.",
+   "Check against the wristband and the request.",
+   "Take the sample.",
+   "Label tubes at the bedside, immediately after sampling, never in advance.",
+   "Transfusion samples have the strictest rules; many organisations need two separate samples for a first transfusion."
+  ],
+  "course": "nursing",
+  "lesson": "Blood sampling",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Blood sampling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "They state → Check → Sample → Label at the bedside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-time-framework": {
+  "title": "TIME: assessing the wound bed",
+  "caption": "TIME gives a consistent way to describe a wound, so that each assessment can be compared with the last. Measure size the same way each time.",
+  "alt": "Four boxes: Tissue (granulation, slough, necrosis); Infection or inflammation; Moisture balance (exudate amount and type); Edge (advancing, rolled, undermined) and the surrounding skin.",
+  "description": [
+   "T: tissue: granulation, slough, necrosis.",
+   "I: infection or inflammation.",
+   "M: moisture balance: exudate amount, type, colour, consistency, odour.",
+   "E: edge: advancing, rolled, undermined; and the surrounding skin."
+  ],
+  "course": "nursing",
+  "lesson": "Wound assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Wound assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-venepuncture-avoid": {
+  "title": "Where not to take blood",
+  "caption": "Choose the site before the needle: the antecubital fossa (median cubital, cephalic, basilic) or the back of the hand, avoiding these. Palpate rather than relying on sight.",
+  "alt": "Five boxes of sites to avoid: an arm with an IV infusion running; an arteriovenous fistula; the side of lymph node removal or lymphoedema; areas of infection, bruising, scarring or oedema; and limbs with recent injury.",
+  "description": [
+   "An arm with an IV infusion running: it dilutes the sample.",
+   "An arteriovenous fistula.",
+   "The side of lymph node removal or lymphoedema (follow local policy).",
+   "Areas of infection, bruising, scarring or oedema.",
+   "Limbs with recent injury.",
+   "Usual sites: the median cubital, cephalic and basilic veins of the antecubital fossa, or the back of the hand."
+  ],
+  "course": "nursing",
+  "lesson": "Venepuncture principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Venepuncture principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-venepuncture-steps": {
+  "title": "Venepuncture, step by step",
+  "caption": "A long tourniquet time alters results such as potassium, and re-palpating after cleaning undoes it. Stop at once if the person reports sharp shooting pain: it suggests nerve injury.",
+  "alt": "A chain of six steps: identify, consent and explain; hand hygiene and gloves; clean the skin and let it dry without re-palpating; tourniquet for the shortest time; vacuum system with a safety device, sharps straight into the bin, never resheathing; pressure afterwards and check for bleeding.",
+  "description": [
+   "Positive identification, consent, explanation, privacy.",
+   "Hand hygiene, gloves and appropriate asepsis.",
+   "Clean the skin with the specified antiseptic, let it dry; don't re-palpate.",
+   "Tourniquet for the shortest time possible: prolonged use alters results such as potassium.",
+   "Vacuum system with a safety device; dispose of sharps immediately at the point of use; never resheath.",
+   "Apply pressure; check for bleeding before leaving."
+  ],
+  "course": "nursing",
+  "lesson": "Venepuncture principles",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Venepuncture principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Identify → Hygiene → Clean → Tourniquet → Sample → Pressure"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-wound-infection": {
+  "title": "Local or spreading wound infection",
+  "caption": "Local infection is managed with the wound care plan. Spreading or systemic signs need urgent escalation, because they may indicate sepsis.",
+  "alt": "Two boxes. Local signs: increasing pain, redness, heat, swelling, purulent exudate, odour, delayed healing, friable granulation. Spreading or systemic signs: cellulitis, fever, raised heart rate, confusion: escalate urgently, possible sepsis.",
+  "description": [
+   "Local signs: increasing pain, redness, heat, swelling, purulent exudate, odour, delayed healing, friable granulation.",
+   "Spreading or systemic signs: cellulitis, fever, raised heart rate, confusion.",
+   "Spreading or systemic signs need urgent escalation and may indicate sepsis."
+  ],
+  "course": "nursing",
+  "lesson": "Wound assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Wound assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "15 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ecg-chest-leads": {
+  "title": "Where the six chest electrodes go",
+  "caption": "Count the intercostal spaces down from the angle of Louis rather than guessing: V1 and V2 placed too high are a common error. V4, V5 and V6 sit on one horizontal level, and V3 goes midway between V2 and V4.",
+  "alt": "A schematic of the front of the chest. Vertical lines mark the right sternal edge, left sternal edge, mid-clavicular line, anterior axillary line and mid-axillary line; horizontal lines mark the 4th and 5th intercostal spaces. V1 and V2 sit in the 4th space either side of the sternum; V4 in the 5th space at the mid-clavicular line; V3 midway between V2 and V4; V5 and V6 level with V4 at the anterior and mid-axillary lines.",
+  "description": [
+   "V1: 4th intercostal space, right sternal edge.",
+   "V2: 4th intercostal space, left sternal edge.",
+   "V4: 5th intercostal space, mid-clavicular line.",
+   "V3: midway between V2 and V4.",
+   "V5: left anterior axillary line, level with V4.",
+   "V6: left mid-axillary line, level with V4 and V5."
+  ],
+  "course": "nursing",
+  "lesson": "ECG recording",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: ECG recording"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "V3 (x = 1.8, halfway from V2 at 1 to V4 at 2.6) lies on the line from V2 to V4",
+    "ok": true,
+    "detail": "y(1.8) = -4.5"
+   },
+   {
+    "name": "V6 is level with V4 and V5 (5th space)",
+    "ok": true,
+    "detail": "y(4.6) = -5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-five-rs": {
+  "title": "The 5 Rs of IV fluid prescribing (NICE)",
+  "caption": "Every IV fluid prescription should fit one of the first four purposes, and every one should be reassessed. Monitoring for overload (breathlessness, crackles, oedema, rising weight) is part of the fifth R.",
+  "alt": "Five boxes: resuscitation, routine maintenance, replacement, redistribution, and reassessment, which applies to all of them.",
+  "description": [
+   "Resuscitation.",
+   "Routine maintenance.",
+   "Replacement.",
+   "Redistribution.",
+   "Reassessment: of every infusion, with observations, fluid balance and signs of fluid overload."
+  ],
+  "course": "nursing",
+  "lesson": "Intravenous therapy principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Intravenous therapy principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-handling-law": {
+  "title": "The law on moving and handling",
+  "caption": "Three sets of regulations apply in Great Britain, with equivalents in Northern Ireland. Employers provide the assessment, equipment and training; employees follow the training and safe systems of work.",
+  "alt": "Three boxes: the Manual Handling Operations Regulations 1992 (avoid, assess, reduce); LOLER 1998 (lifting equipment such as hoists and slings suitable, maintained and thoroughly examined; operations planned and done by competent people); PUWER 1998 (work equipment).",
+  "description": [
+   "Manual Handling Operations Regulations 1992: avoid hazardous manual handling where reasonably practicable; assess what can't be avoided; reduce the risk.",
+   "LOLER 1998: hoists and slings suitable, maintained and thoroughly examined at set intervals; planned and carried out by competent people.",
+   "Provision and Use of Work Equipment Regulations 1998.",
+   "Employees must follow training and safe systems of work."
+  ],
+  "course": "nursing",
+  "lesson": "Safe moving and handling",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Safe moving and handling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-infusion-devices": {
+  "title": "Infusion devices and their hazards",
+  "caption": "Use only devices you are trained on, with dose error reduction software where available. Two hazards apply to every pump: free-flow and air embolism.",
+  "alt": "Three boxes for devices: volumetric pumps for most infusions; syringe drivers for small volumes and precise rates; gravity sets only where policy allows. Below, two hazards: free-flow, prevented by clamping lines when removing them from pumps; and air embolism, prevented by priming lines fully.",
+  "description": [
+   "Volumetric pumps: most infusions.",
+   "Syringe drivers: small volumes and precise rates.",
+   "Gravity sets: only where policy allows.",
+   "Free-flow: clamp lines when removing them from pumps.",
+   "Air embolism: prime lines fully."
+  ],
+  "course": "nursing",
+  "lesson": "Intravenous therapy principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Intravenous therapy principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-med-admin-process": {
+  "title": "Giving a medicine: the same process every time",
+  "caption": "Never sign before the medicine has been given or taken. Time-critical medicines (Parkinson's medicines, insulin, anticonvulsants, antimicrobials) must not be delayed or omitted without escalation.",
+  "alt": "A chain of six steps: check (prescription, medicine, dose, route, time, last dose, allergies, relevant observations); identify with at least two identifiers; explain and gain consent; give by the correct route and stay until oral medicines are taken; document immediately; monitor effects and side effects.",
+  "description": [
+   "Check: valid prescription, medicine, dose, route, time, last dose, allergies, relevant observations or results (pulse for digoxin, glucose for insulin, INR for warfarin).",
+   "Identify: positive identification with at least two identifiers.",
+   "Explain: consent and explanation.",
+   "Give: correct route and technique; stay until oral medicines are taken.",
+   "Document immediately, with codes for omissions.",
+   "Monitor effects and side effects."
+  ],
+  "course": "nursing",
+  "lesson": "Medication administration",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Medication administration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Check → Identify → Explain → Give → Document → Monitor"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-personal-care": {
+  "title": "Personal care: four things it does",
+  "caption": "Done well, personal care is not just a task: it protects dignity, promotes independence and is one of the best chances to assess and to talk.",
+  "alt": "Four boxes: dignity and preferences; assessment; promoting independence; consent and capacity.",
+  "description": [
+   "Dignity and preferences: ask, offer choices, maintain privacy, respect cultural and religious practices, use the person's own products.",
+   "Assessment: skin and pressure areas, mobility, pain, breathing on exertion, cognition and mood, signs of neglect or abuse.",
+   "Independence: 'doing with', not 'doing for'; aids and time; occupational therapy.",
+   "Consent and capacity: explore a refusal and return later; best interests and the least restrictive approach if the person lacks capacity."
+  ],
+  "course": "nursing",
+  "lesson": "Personal care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Personal care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-positions": {
+  "title": "Positions and their purposes",
+  "caption": "Each position is chosen for a clinical purpose, achieved with the moving and handling plan to avoid friction and shear, and reassessed.",
+  "alt": "Four boxes: upright sitting (breathing and swallowing, meals, breathlessness, heart failure); semi-recumbent at 30–45 degrees (reduces aspiration, such as during enteral feeding); 30-degree tilt (relieves pressure on the sacrum and hips); recovery position (unresponsive but breathing normally). Below: specialist positions follow medical or therapy instructions.",
+  "description": [
+   "Upright sitting: aids breathing and swallowing; for meals, breathlessness, heart failure.",
+   "Semi-recumbent, head of bed 30–45 degrees: reduces aspiration risk, for example during enteral feeding.",
+   "30-degree tilt: relieves pressure on the sacrum and hips.",
+   "Recovery position: an unresponsive person breathing normally; keeps the airway open and lets fluids drain.",
+   "Specialist positions (spinal precautions, prone positioning) follow medical or therapy instructions."
+  ],
+  "course": "nursing",
+  "lesson": "Patient positioning",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Patient positioning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-specimen-rights": {
+  "title": "The rights of every specimen",
+  "caption": "The same principles apply whatever the sample. The clinical details on the request matter too: the laboratory uses them to choose tests and interpret results.",
+  "alt": "Five boxes: right person, right test, right time (such as before antibiotics), right container, and enough material. Below: label at the bedside, complete the request with clinical details, send promptly.",
+  "description": [
+   "Right person.",
+   "Right test.",
+   "Right time: for example, before antibiotics where possible.",
+   "Right container.",
+   "Enough material.",
+   "Label at the bedside; include clinical details such as antibiotics given, recent travel and immunosuppression; send promptly or store as directed."
+  ],
+  "course": "nursing",
+  "lesson": "Specimen collection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Specimen collection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-specimen-types": {
+  "title": "Collecting four common specimens",
+  "caption": "A specimen is only useful if it is the right sample. Each of these has one common mistake that ruins it.",
+  "alt": "Four boxes: midstream urine (discard the first part, collect the middle) and catheter specimens (from the sampling port, never the bag); stool for C. difficile (loose stool, Bristol types 5 to 7); sputum (early morning, coughed from the chest, not saliva); wound swabs (only when infection is suspected, from the cleansed wound bed).",
+  "description": [
+   "Midstream urine: discard the first part of the stream, collect the middle. Catheter specimen: from the sampling port, never the bag.",
+   "Stool for C. difficile: loose stool, taking the shape of the container (Bristol types 5–7).",
+   "Sputum: early morning, after rinsing the mouth, coughed from the chest, not saliva.",
+   "Wound swabs: only when infection is suspected; swab the cleansed wound bed."
+  ],
+  "course": "nursing",
+  "lesson": "Specimen collection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Specimen collection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-tileo": {
+  "title": "TILE(O): assessing a moving and handling task",
+  "caption": "Under the Manual Handling Operations Regulations, avoid hazardous manual handling where reasonably practicable, then assess and reduce the risk of what can't be avoided. TILE(O) structures that assessment.",
+  "alt": "Five boxes: Task, Individual (your capability), Load (the person: weight, ability, pain, cooperation, attachments), Environment (space, floor, lighting) and Other factors (equipment, PPE).",
+  "description": [
+   "Task: what has to be done.",
+   "Individual: your capability.",
+   "Load: the person: weight, ability, pain, cooperation, attachments.",
+   "Environment: space, floor, lighting.",
+   "Other factors: equipment, PPE."
+  ],
+  "course": "nursing",
+  "lesson": "Safe moving and handling",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Safe moving and handling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-time-critical-meds": {
+  "title": "Time-critical medicines",
+  "caption": "A delay or omission of these can cause rapid harm, so any delay must be escalated, not just recorded with a code.",
+  "alt": "Four boxes: Parkinson's medicines (loss of mobility and swallowing); insulin (hyperglycaemia and ketoacidosis); anticonvulsants (seizures); antimicrobials (worsening infection and sepsis).",
+  "description": [
+   "Parkinson's medicines: a late dose can quickly cause loss of mobility and swallowing.",
+   "Insulin.",
+   "Anticonvulsants: seizures.",
+   "Antimicrobials: infection worsens.",
+   "Escalate any delay or omission."
+  ],
+  "course": "nursing",
+  "lesson": "Medication administration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Medication administration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

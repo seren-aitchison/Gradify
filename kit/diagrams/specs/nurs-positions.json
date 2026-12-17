@@ -1,0 +1,75 @@
+{
+ "id": "nurs-positions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Patient positioning",
+ "title": "Positions and their purposes",
+ "caption": "Each position is chosen for a clinical purpose, achieved with the moving and handling plan to avoid friction and shear, and reassessed.",
+ "alt": "Four boxes: upright sitting (breathing and swallowing, meals, breathlessness, heart failure); semi-recumbent at 30–45 degrees (reduces aspiration, such as during enteral feeding); 30-degree tilt (relieves pressure on the sacrum and hips); recovery position (unresponsive but breathing normally). Below: specialist positions follow medical or therapy instructions.",
+ "description": [
+  "Upright sitting: aids breathing and swallowing; for meals, breathlessness, heart failure.",
+  "Semi-recumbent, head of bed 30–45 degrees: reduces aspiration risk, for example during enteral feeding.",
+  "30-degree tilt: relieves pressure on the sacrum and hips.",
+  "Recovery position: an unresponsive person breathing normally; keeps the airway open and lets fluids drain.",
+  "Specialist positions (spinal precautions, prone positioning) follow medical or therapy instructions."
+ ],
+ "terms": [
+  "Upright sitting",
+  "breathing",
+  "swallowing",
+  "heart failure",
+  "Semi-recumbent",
+  "30–45 degrees",
+  "aspiration",
+  "enteral feeding",
+  "30-degree tilt",
+  "sacrum",
+  "Recovery position",
+  "unresponsive",
+  "breathing normally",
+  "friction and shear"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Upright sitting",
+   "col": 0,
+   "row": 0,
+   "note": "breathing, swallowing, meals; breathlessness",
+   "colour": "a1"
+  },
+  {
+   "label": "Semi-recumbent 30–45°",
+   "col": 1,
+   "row": 0,
+   "note": "less aspiration: enteral feeding",
+   "colour": "a4"
+  },
+  {
+   "label": "30-degree tilt",
+   "col": 2,
+   "row": 0,
+   "note": "off the sacrum and hips",
+   "colour": "a5"
+  },
+  {
+   "label": "Recovery position",
+   "col": 3,
+   "row": 0,
+   "note": "unresponsive, breathing normally",
+   "colour": "bad"
+  },
+  {
+   "label": "Specialist positions",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "spinal precautions, prone positioning: follow medical or therapy instructions",
+   "colour": "a2"
+  }
+ ]
+}

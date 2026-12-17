@@ -1,0 +1,52 @@
+{
+ "id": "nurs-wound-infection",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Wound assessment",
+ "title": "Local or spreading wound infection",
+ "caption": "Local infection is managed with the wound care plan. Spreading or systemic signs need urgent escalation, because they may indicate sepsis.",
+ "alt": "Two boxes. Local signs: increasing pain, redness, heat, swelling, purulent exudate, odour, delayed healing, friable granulation. Spreading or systemic signs: cellulitis, fever, raised heart rate, confusion: escalate urgently, possible sepsis.",
+ "description": [
+  "Local signs: increasing pain, redness, heat, swelling, purulent exudate, odour, delayed healing, friable granulation.",
+  "Spreading or systemic signs: cellulitis, fever, raised heart rate, confusion.",
+  "Spreading or systemic signs need urgent escalation and may indicate sepsis."
+ ],
+ "terms": [
+  "Local signs",
+  "increasing pain",
+  "redness",
+  "heat",
+  "swelling",
+  "purulent exudate",
+  "odour",
+  "delayed healing",
+  "friable granulation",
+  "cellulitis",
+  "fever",
+  "raised heart rate",
+  "confusion",
+  "urgent escalation",
+  "sepsis"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Local",
+   "col": 0,
+   "row": 0,
+   "note": "increasing pain, redness, heat, swelling, pus, odour, delayed healing, friable granulation",
+   "colour": "a4"
+  },
+  {
+   "label": "Spreading or systemic",
+   "col": 1,
+   "row": 0,
+   "note": "cellulitis, fever, raised heart rate, confusion: escalate urgently, possible sepsis",
+   "colour": "bad"
+  }
+ ]
+}

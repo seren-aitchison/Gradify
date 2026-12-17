@@ -1,0 +1,80 @@
+{
+ "id": "nurs-insulin-units-error",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Insulin administration principles",
+ "title": "Why 'units' is always written in full",
+ "caption": "A handwritten U can be read as a zero, turning 10 units into 100: a tenfold overdose. Insulin overdose from abbreviations or the wrong device is a Never Event in England.",
+ "alt": "Two rows. Unsafe: '10U' can be read as '100', a tenfold overdose. Safe: '10 units' written in full. Below, the device rule: only insulin pens or insulin syringes; never draw insulin from a pen or cartridge into a syringe.",
+ "description": [
+  "Writing '10U' can be misread as '100': a tenfold overdose.",
+  "Write '10 units' in full; never abbreviate to U or IU.",
+  "Use only insulin pens or insulin syringes marked in units; never draw insulin from a pen or cartridge into a syringe.",
+  "Insulin overdose from abbreviations or the wrong device is a Never Event."
+ ],
+ "terms": [
+  "units",
+  "U",
+  "IU",
+  "zero",
+  "tenfold overdose",
+  "insulin pens",
+  "insulin syringes",
+  "pen or cartridge",
+  "Never Event"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Written: 10U",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Read as: 100",
+   "col": 1,
+   "row": 0,
+   "note": "the U looks like a zero",
+   "colour": "bad"
+  },
+  {
+   "label": "Tenfold overdose",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Written: 10 units",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Read as: 10 units",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Correct dose",
+   "col": 2,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Insulin devices only",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "note": "pens or insulin syringes; never draw from a pen or cartridge into a syringe",
+   "colour": "a1"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 70
+}

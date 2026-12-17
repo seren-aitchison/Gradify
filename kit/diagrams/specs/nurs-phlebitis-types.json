@@ -1,0 +1,54 @@
+{
+ "id": "nurs-phlebitis-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Cannulation principles",
+ "title": "Three causes of phlebitis",
+ "caption": "Phlebitis is inflammation of the vein. Knowing the cause tells you how to prevent it: the right size and site, the right device for the drug, and asepsis.",
+ "alt": "Three boxes: mechanical phlebitis, from the cannula moving or being too large for the vein; chemical, from irritant medicines or fluids; infective, from organisms entering at insertion or through ports.",
+ "description": [
+  "Mechanical: the cannula irritates the vein: too large, near a joint, poorly secured.",
+  "Chemical: irritant medicines or fluids; a midline or central line may be better for irritant therapy.",
+  "Infective: organisms enter at insertion or through ports: ANTT and decontaminating hubs before access prevent it."
+ ],
+ "terms": [
+  "Phlebitis",
+  "mechanical",
+  "chemical",
+  "infective",
+  "smallest gauge",
+  "joints",
+  "irritant",
+  "midline",
+  "ANTT",
+  "Decontaminate ports and hubs"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Mechanical",
+   "col": 0,
+   "row": 0,
+   "note": "cannula too large, near a joint, poorly secured",
+   "colour": "a4"
+  },
+  {
+   "label": "Chemical",
+   "col": 1,
+   "row": 0,
+   "note": "irritant drugs or fluids: consider a midline or central line",
+   "colour": "a5"
+  },
+  {
+   "label": "Infective",
+   "col": 2,
+   "row": 0,
+   "note": "organisms at insertion or through ports: ANTT, clean hubs",
+   "colour": "bad"
+  }
+ ]
+}

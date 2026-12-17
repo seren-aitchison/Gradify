@@ -1,0 +1,58 @@
+{
+ "id": "nurs-ng-never-tests",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Enteral feeding principles",
+ "title": "Four checks that must never be used for NG position",
+ "caption": "None of these can tell the stomach from the lungs. Feeding through a misplaced NG tube that wasn't detected before use is a Never Event in England.",
+ "alt": "Four boxes, each marked never: the whoosh test; litmus paper; the absence of respiratory distress; the appearance of the aspirate.",
+ "description": [
+  "The whoosh test: it cannot distinguish the stomach from the lungs and has caused deaths.",
+  "Litmus paper.",
+  "The absence of respiratory distress.",
+  "The appearance of aspirate."
+ ],
+ "terms": [
+  "whoosh",
+  "litmus paper",
+  "absence of respiratory distress",
+  "appearance of aspirate",
+  "Never Event",
+  "lungs"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Whoosh test",
+   "col": 0,
+   "row": 0,
+   "note": "can't tell stomach from lungs",
+   "colour": "bad"
+  },
+  {
+   "label": "Litmus paper",
+   "col": 1,
+   "row": 0,
+   "note": "use CE-marked pH paper",
+   "colour": "bad"
+  },
+  {
+   "label": "No respiratory distress",
+   "col": 2,
+   "row": 0,
+   "note": "a misplaced tube can be silent",
+   "colour": "bad"
+  },
+  {
+   "label": "How the aspirate looks",
+   "col": 3,
+   "row": 0,
+   "note": "appearance proves nothing",
+   "colour": "bad"
+  }
+ ]
+}

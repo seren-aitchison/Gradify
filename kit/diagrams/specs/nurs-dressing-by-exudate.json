@@ -1,0 +1,67 @@
+{
+ "id": "nurs-dressing-by-exudate",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Wound dressing principles",
+ "title": "Matching dressings to exudate",
+ "caption": "The aim is moist, not wet, healing: a dry wound needs moisture adding or keeping in; a heavily exuding wound needs it absorbing. Choose from the local formulary, and keep to one plan so healing can be judged.",
+ "alt": "Three boxes by wound: low-adherent contact layers and films for superficial wounds; hydrogels and hydrocolloids to add or hold moisture; foams, alginates and fibres for moderate to heavy exudate. Underneath, antimicrobial dressings for local infection.",
+ "description": [
+  "Superficial wounds: low-adherent contact layers and films.",
+  "Dry wounds: hydrogels and hydrocolloids promote moisture or debride softly.",
+  "Moderate to heavy exudate: foams and alginates or fibres.",
+  "Local infection: antimicrobial dressings such as silver or iodine, for a limited, reviewed period."
+ ],
+ "terms": [
+  "Moist wound healing",
+  "Low-adherent contact layers",
+  "Films",
+  "superficial",
+  "Hydrocolloids",
+  "hydrogels",
+  "Foams",
+  "alginates",
+  "fibres",
+  "moderate to heavy exudate",
+  "Antimicrobial",
+  "silver",
+  "iodine",
+  "formulary"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Superficial",
+   "col": 0,
+   "row": 0,
+   "note": "low-adherent contact layers, films",
+   "colour": "a1"
+  },
+  {
+   "label": "Dry, needs moisture",
+   "col": 1,
+   "row": 0,
+   "note": "hydrogels, hydrocolloids; soft debridement",
+   "colour": "a5"
+  },
+  {
+   "label": "Moderate to heavy exudate",
+   "col": 2,
+   "row": 0,
+   "note": "foams, alginates, fibres",
+   "colour": "a4"
+  },
+  {
+   "label": "Local infection",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "note": "antimicrobial dressings (silver, iodine) for a limited, reviewed period",
+   "colour": "bad"
+  }
+ ]
+}

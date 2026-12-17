@@ -1,0 +1,63 @@
+{
+ "id": "nurs-catheterisation-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Urinary catheterisation principles",
+ "title": "Planning and carrying out catheterisation",
+ "caption": "Indication and consent come before any equipment is prepared, and the removal plan starts on the day of insertion. Inflate the balloon only once urine flows.",
+ "alt": "A chain of five steps: confirm the indication and consider alternatives; explain and obtain consent; prepare equipment and a sterile field; insert using aseptic technique, never forcing, and inflate the balloon only once urine flows; document and plan review and removal.",
+ "description": [
+  "Confirm the indication and consider alternatives: bladder scanning, intermittent catheterisation, sheath devices, toileting.",
+  "Explain and obtain consent; follow mental capacity law where needed.",
+  "Prepare equipment and a sterile field: the smallest suitable size, the right length; check allergies (latex, chlorhexidine, lidocaine gel).",
+  "Insert using aseptic technique; never force against resistance; inflate the balloon only when urine flows.",
+  "Document: type, size, batch, balloon volume, residual volume; plan review and removal."
+ ],
+ "terms": [
+  "indication",
+  "alternatives",
+  "consent",
+  "sterile",
+  "smallest suitable catheter size",
+  "latex",
+  "chlorhexidine",
+  "aseptic technique",
+  "Never force",
+  "Balloon",
+  "urine flow",
+  "Document",
+  "residual volume",
+  "removal"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Indication",
+  "Consent",
+  "Prepare",
+  "Insert",
+  "Document"
+ ],
+ "steps": [
+  {
+   "label": "Indication",
+   "note": "and alternatives considered"
+  },
+  {
+   "label": "Consent",
+   "note": "explain risks and alternatives"
+  },
+  {
+   "label": "Prepare",
+   "note": "smallest suitable size; check allergies"
+  },
+  {
+   "label": "Insert",
+   "note": "aseptic; never force; balloon only once urine flows"
+  },
+  {
+   "label": "Document",
+   "note": "size, batch, balloon, residual; removal plan"
+  }
+ ]
+}

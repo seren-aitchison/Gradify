@@ -1,0 +1,68 @@
+{
+ "id": "nurs-fluid-picture",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Fluid balance monitoring",
+ "title": "Five sources for judging fluid status",
+ "caption": "No single measure tells you a person's fluid status. Read the chart alongside weight, clinical signs, observations and blood results, and look for trends.",
+ "alt": "Fluid status in the centre, with five sources around it: the fluid balance chart, daily weight, clinical signs, observations and blood results.",
+ "description": [
+  "Fluid balance chart: all inputs and outputs, a running total and a 24-hour balance.",
+  "Weight: daily, same scales and conditions; often the most reliable indicator.",
+  "Clinical signs: thirst, mucous membranes, skin, capillary refill, oedema, breathlessness, crackles.",
+  "Observations: heart rate, blood pressure including postural, respiratory rate.",
+  "Results: urea, creatinine, sodium, potassium."
+ ],
+ "terms": [
+  "Fluid balance chart",
+  "running total",
+  "24-hour balance",
+  "Weight",
+  "same scales",
+  "thirst",
+  "mucous membranes",
+  "capillary refill",
+  "oedema",
+  "crackles",
+  "postural",
+  "urea",
+  "creatinine",
+  "sodium",
+  "potassium",
+  "trends"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Fluid status",
+  "note": "read together; look for trends"
+ },
+ "arms": [
+  {
+   "label": "Fluid balance chart",
+   "note": "running and 24-hour totals",
+   "dir": 270
+  },
+  {
+   "label": "Daily weight",
+   "note": "same scales, same conditions",
+   "dir": 342
+  },
+  {
+   "label": "Clinical signs",
+   "note": "thirst, membranes, oedema, crackles",
+   "dir": 54
+  },
+  {
+   "label": "Observations",
+   "note": "HR, BP (postural), RR",
+   "dir": 126
+  },
+  {
+   "label": "Blood results",
+   "note": "urea, creatinine, Na, K",
+   "dir": 198
+  }
+ ]
+}

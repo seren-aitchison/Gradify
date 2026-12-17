@@ -1,0 +1,66 @@
+{
+ "id": "nurs-specimen-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Specimen collection",
+ "title": "Collecting four common specimens",
+ "caption": "A specimen is only useful if it is the right sample. Each of these has one common mistake that ruins it.",
+ "alt": "Four boxes: midstream urine (discard the first part, collect the middle) and catheter specimens (from the sampling port, never the bag); stool for C. difficile (loose stool, Bristol types 5 to 7); sputum (early morning, coughed from the chest, not saliva); wound swabs (only when infection is suspected, from the cleansed wound bed).",
+ "description": [
+  "Midstream urine: discard the first part of the stream, collect the middle. Catheter specimen: from the sampling port, never the bag.",
+  "Stool for C. difficile: loose stool, taking the shape of the container (Bristol types 5–7).",
+  "Sputum: early morning, after rinsing the mouth, coughed from the chest, not saliva.",
+  "Wound swabs: only when infection is suspected; swab the cleansed wound bed."
+ ],
+ "terms": [
+  "Midstream urine",
+  "first part of the stream",
+  "Catheter specimen",
+  "sampling port",
+  "never from the bag",
+  "C. difficile",
+  "loose stool",
+  "Bristol types 5–7",
+  "Sputum",
+  "early morning",
+  "not saliva",
+  "Wound swabs",
+  "infection is suspected",
+  "cleansed wound bed"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Urine",
+   "col": 0,
+   "row": 0,
+   "note": "midstream: discard the first part; catheter: sampling port, never the bag",
+   "colour": "a4"
+  },
+  {
+   "label": "Stool",
+   "col": 1,
+   "row": 0,
+   "note": "for C. difficile: loose, Bristol types 5–7",
+   "colour": "a3"
+  },
+  {
+   "label": "Sputum",
+   "col": 2,
+   "row": 0,
+   "note": "early morning, from the chest, not saliva",
+   "colour": "a1"
+  },
+  {
+   "label": "Wound swab",
+   "col": 3,
+   "row": 0,
+   "note": "only if infection is suspected; cleansed wound bed",
+   "colour": "a5"
+  }
+ ]
+}
