@@ -1111,6 +1111,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   :root:not(#gl) .hub-foot-brand p, :root:not(#gl) .hub-foot-brand p b { margin: 0; font-size: 14px; font-weight: 650; }
   :root:not(#gl) .hub-foot-brand > b { font-size: 15px; }
   :root:not(#gl) .hub-foot-why { display: none; }
+  :root:not(#gl) .hub-foot { margin-top: 28px; }
   :root:not(#gl) .hub-foot nav, :root:not(#gl) .hub-foot nav[aria-label="Free resources"] { display: flex; flex-flow: row nowrap; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 0 16px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
   :root:not(#gl) .hub-foot nav::-webkit-scrollbar { display: none; }
   :root:not(#gl) .hub-foot nav > b { flex: none; flex-basis: auto; margin: 0 4px 0 0; min-height: 36px; display: inline-flex; align-items: center; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--fg) 62%, transparent); }

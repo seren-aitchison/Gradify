@@ -172,7 +172,12 @@ white, white on black), with a glint that runs round it, still when motion is re
   home 12.4 → 8.3, site map 17.6 → 7.5, MedGradify 12.2 → 8.7).
 - *Fewer taps to a subject.* A subject in the header's list (desktop panel, phone menu, a subject site's Other
   subjects) opens its course; its free notes are the small "Notes" link beside it on a computer, and "Free notes by
-  topic" at the end of the phone list. From any page on a phone: menu, Subjects, the subject.
+  topic" at the end of the phone list. On a phone the menu opens with its subject list already showing (after the short
+  links), so from any page it is two taps: menu, then the subject.
+- *Topic pages on a phone.* The plain "Key terms" list goes (the glance list holds the same terms, and the button of a
+  list the page hides never shows), lessons are one line each, study plans, "More …" and "same ideas" are one sideways
+  row of small 12px cards (not folded), the mind-map caption leaves only its Download button, a "Key idea" that
+  repeats the first takeaway shows once, the intro clamps at three lines, and how-to lines a tap makes obvious drop.
 - *Site map.* Each section's pages are a grid of tinted 12px links in the section's colour (`ul.sm-list`).
 - *Set-up on a phone.* A shorter question bubble, less air above it, and both skip links on one row, so the first
   choices sit above Continue rather than behind it. Sites built after the icon sets borrow the closest set

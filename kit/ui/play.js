@@ -48,8 +48,8 @@ export function paintSections(doc = document) {
  */
 export const FOLDS = [
   // [the list, how many show, how many show on a phone, which children count]
-  ["#lessons ol", 8, 3], [".glance dl", 8, 3], ["main.seo dl[data-gs]:not(.glance dl)", 6, 3], [".related ul", 9, 4],
-  ["ul.keys", 6, 3], ["ul.pits", 5, 2], [".faq-block", 5, 3, "details"], ["main.seo ol.steps", 8, 4],
+  ["#lessons ol", 8, 5], [".glance dl", 8, 3], ["main.seo dl[data-gs]:not(.glance dl)", 6, 3], [".related ul", 9, 4],
+  ["ul.keys", 6, 2], ["ul.pits", 5, 2], [".faq-block", 5, 3, "details"], ["main.seo ol.steps", 8, 4],
   ["main.seo ul.cards", 9, 5], [".co-ov-unit ol", 8, 4], ["main.seo ul.link-list", 6, 4], ["main.seo .hub-list", 8, 5],
   [".aud-links", 8, 3], [".sm-faq", 6, 3, "details"], ["ul.sm-list", 40, 6], [".faq-list", 10, 4, "details"],
   ["main table.gp-stack > tbody", 60, 5],
@@ -102,13 +102,17 @@ export function foldIntro(doc = document) {
   for (const el of doc.querySelectorAll("main.seo > .answer, main.seo > section > .answer")) {
     if (el.closest(".lesson-page") || el.classList.contains("gp-clamp")) continue;
     const lh = parseFloat(getComputedStyle(el).lineHeight) || 24;
-    if (el.scrollHeight < lh * 6) continue;
+    if (el.scrollHeight < lh * 5) continue;
     el.classList.add("gp-clamp");
     const b = doc.createElement("button");
     b.type = "button"; b.className = "gp-introbtn"; b.textContent = "Show more"; b.setAttribute("aria-expanded", "false");
     b.addEventListener("click", () => { const open = el.classList.toggle("gp-clamp") === false; b.textContent = open ? "Show less" : "Show more"; b.setAttribute("aria-expanded", String(open)); });
     el.after(b); n++;
   }
+  // a topic's "Key idea" line that only repeats its first key takeaway: a phone shows it once, in the takeaways
+  const rule = doc.querySelector("main.seo > .core-rule"), first = doc.querySelector("main.seo ul.keys > li");
+  const words = (e) => e.textContent.replace(/^\s*Key idea:\s*/, "").replace(/\s+/g, " ").trim();
+  if (rule && first && /^\s*Key idea:/.test(rule.textContent) && words(rule) === words(first)) { rule.classList.add("gp-dup"); n++; }
   addEventListener("beforeprint", () => doc.querySelectorAll(".gp-clamp").forEach((el) => el.classList.remove("gp-clamp")));
   return n;
 }
@@ -120,6 +124,10 @@ export function foldLong(doc = document) {
     const limit = phone ? narrow : wide;
     for (const list of doc.querySelectorAll(sel)) {
       if (list.dataset.fold || list.closest(".no-fold, [data-print]")) continue;
+      // a list shown as one sideways row (phone) already takes one line: nothing to fold
+      if (phone && getComputedStyle(list).overflowX === "auto") continue;
+      // a list the page hides at this width (a phone drops a duplicate) needs no button either
+      if (getComputedStyle(list).display === "none") continue;
       // a key-terms list (dt then dd) folds by term: each term and its definition together
       const dl = list.matches("dl") && !list.querySelector(":scope > div");
       const items = dl ? [...list.children].filter((c) => c.matches("dt")) : [...list.children].filter((c) => (kids ? c.matches(kids) : !c.matches("h2, h3, p, button")));

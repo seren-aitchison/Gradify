@@ -84,17 +84,22 @@ export function mountJump(bar = document.querySelector("header.hub-bar")) {
 
   // phone: the menu's "Subjects" becomes a fold-out list, one tap from any subject
   const mlink = bar.querySelector("#menu")?.querySelector('a[href="/subjects/"]');
-  if (mlink) mlink.replaceWith(foldOut("Subjects"));
+  if (mlink) {
+    const menu = mlink.parentElement;
+    mlink.replaceWith(foldOut("Subjects", true));
+    // the menu's short links (Exam boards, Explore, Pricing, Sign in, Open Gradify) come first, the open list after
+    menu.classList.add("gj-menu");
+  }
 }
 
 const addCss = () => { if (!document.getElementById("gj-css")) { const st = document.createElement("style"); st.id = "gj-css"; st.textContent = CSS; document.head.append(st); } };
 
 /** a fold-out list of every subject, as coloured chips by group, filled the first time it opens */
-function foldOut(label) {
+function foldOut(label, open = false) {
   const d = document.createElement("details");
   d.className = "gj-m";
   d.innerHTML = `<summary>${esc(label)}</summary><div class="gj-m-list"><p class="gj-wait">Loading subjects…</p></div>`;
-  d.addEventListener("toggle", () => {
+  const fill = () => {
     if (!d.open || d.dataset.filled) return;
     d.dataset.filled = "1";
     load().then((g) => {
@@ -105,7 +110,10 @@ function foldOut(label) {
       const here = location.pathname.split("/")[1];
       if (here) for (const a of d.querySelectorAll(".gj-m-list section a")) if (new URL(a.href, location.href).pathname.split("/")[1] === here) a.setAttribute("aria-current", "true");
     });
-  });
+  };
+  d.addEventListener("toggle", fill);
+  // open from the start: the subjects are what the phone menu is for, so one tap on a subject opens its course
+  if (open) { d.open = true; fill(); }
   return d;
 }
 
@@ -159,6 +167,9 @@ const CSS = `
 :root[data-theme="dark"] .gj-m-list p,:root[data-theme="dark"] .gj-cols h3{filter:none;color:color-mix(in srgb,var(--gc) 45%,#fff)}
 .gj-m-list a.gj-all{display:inline-flex;align-items:center;min-height:38px;margin-top:12px;padding:0 14px;border-radius:12px;background:color-mix(in srgb,var(--g-accent,#4641ff) 10%,transparent);color:var(--g-accent,#4641ff);font-weight:700;text-decoration:none}
 .gj-m-list a.gj-all+a.gj-all{margin-left:6px}
+.hub-bar #menu.gj-menu{display:flex;flex-direction:column}.hub-bar #menu.gj-menu[hidden]{display:none}
+.hub-bar #menu.gj-menu>.gj-m{order:9;margin-top:6px;padding-top:6px;border-top:1px solid color-mix(in srgb,var(--fg) 10%,transparent)}
+.hub-bar #menu.gj-menu:has(.gj-m[open]){max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
 .sub-more-list:has(.gj-m[open]){width:min(440px,calc(100vw - 32px));max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain}
 .sub-more-list .gj-m>summary,.sub-menu .gj-m>summary{padding:8px 12px;font-weight:600}
 .sub-more-list .gj-m-list{padding:4px 10px 10px}

@@ -130,3 +130,14 @@ test("a subject in the header's list opens its course; its notes are beside it",
   const src = readFileSync(new URL("../kit/ui/jump.js", import.meta.url), "utf8");
   assert.match(src, /href="\$\{esc\(s\.course \|\| s\.href\)\}"/);
 });
+
+test("phones: the menu opens on its subject list, and topic pages drop repeats and stack less", () => {
+  const jump = readFileSync(new URL("../kit/ui/jump.js", import.meta.url), "utf8");
+  assert.match(jump, /foldOut\("Subjects", true\)/);
+  const seo = readFileSync(new URL("../assets/seo.css", import.meta.url), "utf8");
+  assert.match(seo, /main\.seo:has\(\.glance\) :is\(#key-terms, #key-terms \+ dl\) \{ display: none; \}/);
+  assert.match(seo, /\.core-rule\.gp-dup \{ display: none; \}/);
+  assert.ok(!seo.includes("#60-second"), "an id selector cannot start with a digit");
+  const play = readFileSync(new URL("../kit/ui/play.js", import.meta.url), "utf8");
+  assert.match(play, /overflowX === "auto"\) continue;/);
+});

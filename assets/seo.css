@@ -1016,7 +1016,7 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
   :root:not(#gl) main.seo .g-action.cta-box .g-action-text > p { display: none; }
   :root:not(#gl) main.seo .g-action.cta-box .g-title { font-size: 19px; margin: 2px 0 12px; }
   :root:not(#gl) main.seo .g-action.cta-box .g-action-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
-  :root:not(#gl) main.seo .answer.gp-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+  :root:not(#gl) main.seo .answer.gp-clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
   :root:not(#gl) main.seo .gp-introbtn { display: inline-flex; align-items: center; min-height: 36px; margin: 6px 0 0; padding: 0 12px; border: 0; border-radius: 12px; background: color-mix(in srgb, var(--g-accent, #4641ff) 9%, transparent); color: var(--g-accent, #4641ff); font: 650 13.5px/1 var(--sans); cursor: pointer; }
   :root[data-theme="dark"]:not(#gl) main.seo .gp-introbtn { color: #b9b6ff; }
 }
@@ -1030,4 +1030,27 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 @media (max-width: 560px) {
   :root:not(#gl) main.seo .related ul:not(.cards) > li > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
   :root:not(#gl) main.seo .related ul:not(.cards) > li { padding-top: 10px; padding-bottom: 10px; }
+}
+
+/* topic pages on a phone, shorter: the glance list already holds the key terms, so the second plain list goes; lessons are
+   one line each (name only); study plans, "More …" and "same ideas" become one sideways row of small cards; the mind map
+   caption (the same words as the map's own description) leaves just its Download button */
+@media (max-width: 560px) {
+  :root:not(#gl) main.seo:has(.glance) :is(#key-terms, #key-terms + dl) { display: none; }
+  :root:not(#gl) main.seo #lessons[data-gs] li { font-size: 0; padding: 10px 12px 10px 48px; min-height: 48px; display: flex; align-items: center; }
+  :root:not(#gl) main.seo #lessons[data-gs] li::before { font-size: 13px; top: 50%; transform: translateY(-50%); left: 10px; }
+  :root:not(#gl) main.seo #lessons[data-gs] li br { display: none; }
+  :root:not(#gl) main.seo #lessons[data-gs] li a { font-size: 15px; line-height: 1.3; }
+  :root:not(#gl) main.seo:has(.glance) :is(.related ul:not(.cards), #the-same-ideas-in-other-subjects + ul.cards) { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 8px; margin-inline: -16px; padding: 2px 16px 6px; border: 0 !important; background: none !important; box-shadow: none !important; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 24px), transparent); }
+  :root:not(#gl) main.seo:has(.glance) :is(.related ul:not(.cards), #the-same-ideas-in-other-subjects + ul.cards)::-webkit-scrollbar { display: none; }
+  :root:not(#gl) main.seo:has(.glance) :is(.related ul:not(.cards), #the-same-ideas-in-other-subjects + ul.cards) > li { flex: 0 0 auto; width: max-content; max-width: 220px; margin: 0; padding: 10px 14px !important; border: 1px solid color-mix(in srgb, var(--sk, var(--fg)) 22%, transparent) !important; border-radius: 12px; background: color-mix(in srgb, var(--sk, var(--fg)) 6%, var(--bg)); }
+  :root:not(#gl) main.seo:has(.glance) :is(.related ul:not(.cards), #the-same-ideas-in-other-subjects + ul.cards) > li::after { display: none; }
+  :root:not(#gl) main.seo:has(.glance) :is(.related ul:not(.cards), #the-same-ideas-in-other-subjects + ul.cards) > li a { display: block; font-size: 14.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  :root:not(#gl) main.seo:has(.glance) :is(.related ul:not(.cards), #the-same-ideas-in-other-subjects + ul.cards) > li span { display: block; margin-top: 2px; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; -webkit-line-clamp: unset; }
+  :root:not(#gl) main.seo { padding-bottom: 24px; }
+  :root:not(#gl) main.seo > .core-rule.gp-dup { display: none; }
+  /* how-to lines a phone doesn't need: the cards open on a tap, the drill's keys are keyboard keys, the live quiz counts itself */
+  :root:not(#gl) main.seo #five-sample-flashcards + p, :root:not(#gl) main.seo [id="60-second-rapid-recall-drill"] + p, :root:not(#gl) main.seo #quiz:has(.quiz-live:not([hidden])) > h2 + p { display: none; }
+  :root:not(#gl) main.seo figure.mindmap figcaption { font-size: 0; margin-top: 8px; }
+  :root:not(#gl) main.seo figure.mindmap figcaption > button { font-size: 13px; }
 }
