@@ -264,8 +264,8 @@ export function cspFor(html, { evalFree = false } = {}) {
   return [
     "default-src 'self'",
     `script-src 'self'${evalFree ? "" : " 'unsafe-eval'"}${handlers.size ? " 'unsafe-hashes'" : ""} ${[...scripts, ...handlers].join(" ")} ${CSP_SCRIPT_HOSTS.join(" ")} ${CSP_ANALYTICS_HOSTS.join(" ")}`.replace(/\s+/g, " "),
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net/npm/katex@0.16.11/",
-    "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net/npm/katex@0.16.11/",
+    "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net/npm/katex@0.16.11/",
+    "font-src 'self' data: https://cdn.jsdelivr.net/npm/katex@0.16.11/",
     "img-src 'self' data: blob: https:",
     "media-src 'self' data: blob: https:",
     `connect-src 'self' https:${supabase}`,

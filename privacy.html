@@ -79,7 +79,7 @@
   <main id="main">
     <h1>Privacy</h1>
     <p>A plain-English account of what Gradify keeps about you and where. It describes how the site works today. Last updated 30 November 2026.</p>
-    <p class="note" id="who"><b>Who's responsible.</b> Gradify, getgradify.com and every Gradify site are run by <b>Gradify Ltd</b>, which is the controller of the personal data described on this page. See also the <a href="/terms.html">terms of use</a>.</p>
+    <p class="note" id="who"><b>Who's responsible.</b> Gradify, getgradify.com and every Gradify site are run by <b>Seren Aitchison</b>, a sole trader trading as Gradify in the UK, who is the controller of the personal data described on this page. See also the <a href="/terms.html">terms of use</a>.</p>
     <p class="note" id="contact"><b>Contact.</b> For anything about your personal data (a copy of it, a correction, removal from a launch list, or a question), email <a href="mailto:privacy@getgradify.com">privacy@getgradify.com</a>. For anything else about Gradify, email <a href="mailto:hello@getgradify.com">hello@getgradify.com</a>.</p>
 
     <h2>No account: everything stays in this browser</h2>
@@ -195,11 +195,11 @@
       <li><b>when you joined</b>.</li>
     </ul>
     <p>Nothing else is collected: no account, no payment details, no name. The list is kept in Gradify's database (Supabase, in the UK).</p>
+    <p><b>How long it's kept:</b> your entry is deleted once that launch email has been sent, and in any case within 12 months of joining if it never opens.</p>
     <p><b>What it's for:</b> one email to tell you that thing has opened. It isn't used for newsletters or marketing, and it isn't shared or sold. <b>Why Gradify can keep it:</b> you asked to be told (your consent), and you can withdraw that at any time.</p>
 
     <h2 id="study-tips">Study tips emails</h2>
     <p>If you ask for the free study plan and weekly tips on one of Gradify's guides, tools or templates pages, Gradify keeps the same three things in the same place: your email address, the list ("Study tips") and when you joined. It's used only to send that plan and one study tip a week. It isn't shared or sold. <b>Why Gradify can keep it:</b> you asked for it (your consent). Reply "stop" to any email, or email <a href="mailto:privacy@getgradify.com">privacy@getgradify.com</a>, and you're removed.</p>
-    <p><b>How long it's kept:</b> your entry is deleted once that launch email has been sent, and in any case within 12 months of joining if it never opens.</p>
     <p>Nobody can read the list through the website, including you, and joining the same list twice keeps one entry. To have your entry removed before then, email <a href="mailto:privacy@getgradify.com">privacy@getgradify.com</a> from the address you joined with.</p>
 
     <h2>Usage counts</h2>
@@ -243,12 +243,29 @@
       <li><b>Supabase</b> stores accounts, study data and launch lists, and handles sign-in.</li>
       <li><b>Google</b> signs you in, only if you choose “Sign in with Google”.</li>
       <li><b>Google Analytics</b> counts visits and feature use, and <b>Google Ads</b> measures whether Gradify's ads lead to sign-ups and purchases, each only if you accept it, as described <a href="#analytics">above</a>.</li>
-      <li><b>Google Fonts</b> supplies the fonts on every page, so Google sees your device's IP address when a page loads.</li>
       <li><b>GitHub Pages</b> serves the website itself, and sees your IP address like any web host.</li>
       <li><b>Anthropic</b> (Claude) writes Gradify AI's answers, once Gradify AI is switched on, as described above. Anthropic is in the United States.</li>
+      <li><b>jsDelivr</b> (a content delivery network) supplies two pieces of software when a page needs them: KaTeX, which draws maths, and Tesseract, which reads the text in a photo or scan on your device. jsDelivr sees your IP address when it sends them. The photo itself never leaves your device.</li>
+      <li><b>Open-Meteo</b> gets your rounded location, only if you turn Weather on, as described <a href="#life">above</a>.</li>
+      <li><b>Datamuse</b> gets the word you look up when you use the synonym finder, and nothing else.</li>
+      <li><b>YouTube</b> plays videos embedded in lessons, using its privacy-enhanced mode (youtube-nocookie.com), which doesn't set cookies until you play a video.</li>
+      <li><b>Your browser's push service</b> (Apple, Google or Mozilla, depending on your browser) delivers notifications, only if you turn them on. It receives the notification's text and an address for your device, not your account.</li>
       <li><b>Stripe</b> takes payments for Gradify Pro and Gradify Ultra. It receives your email address and your payment details; Gradify keeps your Stripe customer number, your plan, its status and renewal date, never your card number.</li>
     </ul>
     <p>Where one of these services handles personal data outside the UK, the transfer is covered by the safeguards UK data protection law requires, such as the UK's international data transfer agreement or addendum.</p>
+
+    <h2 id="retention">How long things are kept</h2>
+    <ul>
+      <li><b>In your browser:</b> until you delete it in Gradify or clear this site's data in your browser.</li>
+      <li><b>Your account and what's in it</b> (notes, cards, progress, plans, profile, and the records of AI use that count towards your allowance): for as long as you have the account. Anything you delete is deleted straight away. If you ask for your account to be closed, everything else is deleted within one month of your request.</li>
+      <li><b>Messages, posts and reports</b> in the optional community features: as described in <a href="#social">Connecting with people</a>, until you delete them or your account.</li>
+      <li><b>Payment records</b> (your plan, its dates, your Stripe customer number and what you paid): for as long as UK tax law requires business records to be kept, which is at least 5 years after the 31 January Self Assessment deadline for the tax year concerned. They're used for nothing else in that time.</li>
+      <li><b>Launch lists:</b> until the launch email is sent, and no more than 12 months.</li>
+      <li><b>Study tips emails:</b> until you ask to stop.</li>
+      <li><b>YouTube to notes:</b> Gradify keeps a scrambled, one-way code made from your IP address (never the address itself, and nothing about your account) with the time of each request, only to limit how often the tool can be used. It's deleted after one day.</li>
+      <li><b>Google Analytics and advertising measurement:</b> as described <a href="#analytics">above</a> (detailed records for 2 months).</li>
+      <li><b>Backups:</b> Gradify's database is backed up automatically. Something you delete can stay in an older backup until that backup is replaced; backups are only used to recover from a fault.</li>
+    </ul>
 
     <h2 id="children">Children</h2>
     <p>Accounts are for people aged 13 and over. Children under 13, including JuniorGradify learners, can use Gradify without an account, where everything stays in the browser on that device, with a parent or guardian. If you think a child under 13 has made an account, email <a href="mailto:privacy@getgradify.com">privacy@getgradify.com</a> and it will be deleted.</p>
@@ -267,13 +284,13 @@
     <!-- hub-footer: written by scripts/sync-headers.mjs; edit it there -->
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
-        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> Every flashcard matched to the line of your notes it came from, every course lesson audited. Then you revise them at the right time.</p></div>
+        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Built with AI, checked against the evidence.</b> Every flashcard matched to the line of your notes it came from, every course lesson automatically audited. Then you revise them at the right time.</p></div>
         <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/explore.html#/sites">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
         <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>
       </div>
-      <div class="hub-foot-base"><p><b>Also from the Gradify team:</b> Seren Aitchison (portfolio blog), BioFrontier, Eirova™, Erya™ and Vizeon™.</p><p>© <span class="hub-year">2026</span> Gradify™</p></div>
+      <div class="hub-foot-base"><p><b>Also from the Gradify team:</b> Seren Aitchison (portfolio blog), BioFrontier, Eirova™, Erya™ and Vizeon™.</p><p>Gradify is independent: it isn't affiliated with or endorsed by any exam board. Board names are used only to say which specifications a course covers; for the official wording, see each board's own specification.</p><p>© <span class="hub-year">2026</span> Gradify™</p></div>
     </footer>
     <!-- /hub-footer -->
   </div>

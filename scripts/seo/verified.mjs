@@ -52,7 +52,7 @@ export async function verifiedPages() {
     crumbs: [["About", "about.html"], ["Verified", "verified/"]],
     schema: [{ "@type": "WebPage", name: "Gradify Verified", publisher: { "@id": "https://getgradify.com/#org" } }],
     body: `<h1>Gradify Verified</h1><p class="answer"><b>${done === 0 ? "No Gradify course is Verified yet." : `${done} Gradify course${done === 1 ? " is" : "s are"} Verified.`}</b> A course is Verified when a qualified expert in the subject has signed off every unit. So far ${signedUnits} of ${units} units have that sign-off. Every number here is counted from our course files each time the site is built, so it's never ahead of the truth.</p>
-    <p class="checked-line"><b>Checked, not generated.</b> Until a course is Verified it carries a draft notice, and we say exactly what has and hasn't been checked. ${esc(STATUS.verified.line)}</p>
+    <p class="checked-line"><b>Checked against the evidence.</b> Until a course is Verified it carries a draft notice, and we say exactly what has and hasn't been checked. ${esc(STATUS.verified.line)}</p>
     <h2>The four steps</h2><ol class="vsteps">${STEPS.map(([h, p]) => `<li><b>${esc(h)}.</b> ${esc(p)}</li>`).join("")}</ol>
     <h2>Where every course is now</h2>
     <p>${reviewedUnits} of ${units} units have been through the curriculum review. Specification mapping is counted only for courses with a published mapping.</p>

@@ -25,7 +25,7 @@ export const FAQ = () => [
   ["What if a payment fails?", "Stripe tries your card again over the next few days and emails you. You keep your plan for 3 days after a renewal date while it does. Update your card in Manage billing to keep it going."],
   ["Can I change my mind after subscribing?", "Yes. You can cancel within 14 days of subscribing for a refund. If you've already used your plan in that time, the refund is reduced for the days you used. Ask from Manage billing or email hello@getgradify.com. The terms page has the details."],
   ["Is there a fair-use limit on Gradify AI?", "Yes. As well as the allowances above, each account has a monthly fair-use limit on how much Gradify AI it can use. If you reach it, Gradify AI pauses until your allowance resets; everything else keeps working."],
-  ["Do the prices include VAT?", "Yes. Prices are in pounds sterling and include VAT."],
+  ["Is there VAT on top?", "No. Gradify isn't registered for VAT, so the price you see in pounds sterling is the price you pay."],
 ];
 
 export function pricingParts() {

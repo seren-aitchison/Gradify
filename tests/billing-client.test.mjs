@@ -71,7 +71,7 @@ test("pricing.html takes every price and allowance from kit/data/billing.js, not
     const script = html.slice(html.indexOf('<script type="module">'));
     assert.ok(!script.includes(n), `${n} is typed into the page script; use PLAN_PRICES`);
   }
-  assert.match(html, /including VAT/);
+  assert.match(html, /isn't registered for VAT/);
   assert.equal(PRO_ON_SALE, false, "Gradify Pro stays off sale until Gradify AI is switched on (docs/BILLING.md)");
   assert.equal(PLUS_ON_SALE, true, "Plus is on sale: the server's switches must be on too (docs/BILLING.md)");
 });
