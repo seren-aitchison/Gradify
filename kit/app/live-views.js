@@ -19,7 +19,7 @@ import { haptic, keepAwake } from "../native/bridge.js";
 
 // Gradify's own tints (the brand colours, not game-show primaries): [shape, the bright colour, a deeper one for text on a tint]
 const SHAPES = [["▲", "#4641ff", "#3a35d6"], ["◆", "#ec3f8c", "#b8185f"], ["●", "#ff7a1a", "#a84300"], ["■", "#12b5a5", "#0a6f65"], ["★", "#8c27ca", "#7420a8"], ["♥", "#e52153", "#bd1240"]];
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const soundBtn = () => `<button type="button" class="lg-snd" data-sound aria-pressed="${isMuted() ? "false" : "true"}">${isMuted() ? "Sound off" : "Sound on"}</button>`;
 const head = (title, sub, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("sparkles")}${esc(title)}</span>${soundBtn()}${sub ? `<p class="sub">${sub}</p>` : ""}</header>`;
 const teamChip = (t) => (t == null ? "" : `<span class="lg-team" style="--c:${SHAPES[t][1]};--d:${SHAPES[t][2]}">${esc(TEAM_NAMES[t])}</span>`);

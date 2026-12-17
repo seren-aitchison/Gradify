@@ -1739,3 +1739,12 @@ html[data-native] { padding-top: env(safe-area-inset-top); }
 .rec-caption { min-height: 64px; max-height: 140px; overflow: auto; border-radius: 12px; padding: 10px; background: color-mix(in oklab, var(--fg) 5%, transparent); color: var(--fg); white-space: pre-wrap; }
 .rec-bar { height: 8px; border-radius: 4px; background: color-mix(in oklab, var(--fg) 10%, transparent); overflow: hidden; } .rec-bar i { display: block; height: 100%; background: var(--accent); transition: width .3s; }
 .ai-keep { margin-top: 16px; display: grid; gap: 6px; } .ai-keep p { margin: 0; }
+.cl-link { all: unset; cursor: pointer; font-weight: 700; color: var(--accent); } .cl-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.cl-inline { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; margin-top: 8px; } .cl-inline .field { flex: 1 1 220px; }
+.cl-comment { display: block; margin: 2px 0 4px; padding: 6px 10px; border-radius: 10px; background: color-mix(in oklab, var(--accent) 10%, var(--panel)); }
+.cl-opts { display: grid; gap: 10px; margin: 14px 0; } .cl-opt { justify-content: center; text-align: center; white-space: normal; } .cl-opt.right { border-color: #12b5a5; background: color-mix(in oklab, #12b5a5 18%, var(--panel)); } .cl-opt.wrong { border-color: #e52153; background: color-mix(in oklab, #e52153 14%, var(--panel)); }
+.cl-chip { width: fit-content; justify-self: start; align-self: start; }
+.cl-mark { padding: 0 8px; border-radius: 8px; background: var(--accent); color: #fff; }
+.cl-mark { padding: 0 8px; border-radius: 8px; background: var(--accent); color: #fff; }
+.cl-spark { width: 100%; max-width: 320px; height: 56px; display: block; margin: 8px 0; } .cl-tags { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; } .cl-tags li { display: grid; grid-template-columns: minmax(80px, 1fr) 2fr auto; gap: 10px; align-items: center; } .cl-tags .cl-meter { margin: 0; }
+.cl-prev { padding-left: 20px; display: grid; gap: 14px; } .cl-prev fieldset { border: 0; padding: 0; margin: 0; } .cl-ropt { display: flex; gap: 8px; align-items: center; padding: 6px 0; } .cl-right { color: var(--fg); } .cl-wrongq { color: var(--fg); border-left: 3px solid #e52153; padding-left: 8px; }

@@ -18,7 +18,7 @@ const local = (t = Date.now()) => { const x = new Date(t); return `${x.getFullYe
 const read = (k) => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return null; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* this visit only */ } };
 const ev = (name, params) => globalThis.gradifyConsent?.event(name, params);
-const btn = (label, attrs, primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs, primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const link = (label, href, primary = false, attrs = "") => `<a class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" href="${esc(href)}" ${attrs}>${label}</a>`;
 
 /** "quiet", "rest" or null for today: this device's choice, or the one saved with notification settings. */

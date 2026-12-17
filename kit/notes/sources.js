@@ -63,3 +63,15 @@ export async function fitImage(file, { max = 1600, quality = 0.85 } = {}) {
 
 /** whether a link is a Google Docs, Slides or Sheets one (the server checks it properly) */
 export const isGoogleLink = (url) => /^(https?:\/\/)?(docs|drive)\.google\.com\/(document|presentation|spreadsheets)\/d\//i.test(String(url || "").trim());
+
+/** Does pasted text look like flashcards (a list of "term, tab, definition" or "term - definition" lines) rather than notes?
+ *  True for at least four lines of which most split into two parts the same way, each part short. */
+export function looksLikeCards(text) {
+  const lines = String(text ?? "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  if (lines.length < 4) return false;
+  for (const sep of [/\t/, /\s[-–—]\s/, /;/]) {
+    const ok = lines.filter((l) => { const p = l.split(sep); return p.length === 2 && p[0].trim() && p[1].trim() && p[0].length <= 80 && p[1].length <= 400; }).length;
+    if (ok / lines.length >= 0.8) return true;
+  }
+  return false;
+}

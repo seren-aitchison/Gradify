@@ -12,7 +12,7 @@ import { parseBoundaries, gradeFor, minutesFor, clock } from "../ai/grades.js";
 import { cardsFrom, resultMarkdown, cardsTsv, actionsFor, TOOLS, summarise, predict, makeExam, podcast, rewrite, gaps, markExam, examHtml, notesMarkdown, planIcs, speechTurns } from "../ai/tools.js";
 import { canListen, canSpeak, Podcast, LectureRecorder, VoiceQuiz, stopSpeaking } from "../ai/voice.js";
 
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, sub, back = "#/ai") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("sparkles")}${esc(title)}</span>${sub ? `<p class="sub">${sub}</p>` : ""}</header>`;
 const field = (id, label, extra = "") => `<label class="field" for="${id}"><span>${label}</span>${extra}</label>`;
 const area = (id, label, rows = 10, ph = "") => `<div class="field">${field(id, label)}<textarea id="${id}" rows="${rows}" placeholder="${esc(ph)}" style="width:100%"></textarea></div>`;

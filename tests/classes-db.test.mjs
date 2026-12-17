@@ -109,3 +109,104 @@ test("teacher tools: message, lock, new code, edited task note; only the owner m
   assert.equal((await one(as(OTH, `select public.class_new_code('${made.id}')`))).reason, "not yours");
   await d.close();
 });
+
+test("groups, quiz tasks, comments and the one-student report", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('Chem')`));
+  const all = await one(as(TEA, `select public.class_assign('${made.id}', 'Everyone', '${cards(6)}'::jsonb, null)`)), g2 = await one(as(TEA, `select public.class_assign('${made.id}', 'Set 2 only', '${cards(6)}'::jsonb, null)`));
+  assert.equal((await one(as(TEA, `select public.class_task_options('${g2.id}', 'Set 2', 'quiz')`))).ok, true);
+  assert.equal((await one(as(TEA, `select public.class_task_options('${g2.id}', 'Set 2', 'bogus')`))).reason, "mode");
+  assert.equal((await one(as(OTH, `select public.class_task_options('${g2.id}', null, 'cards')`))).reason, "not yours");
+  const a = await one(anon(`select public.class_join('${made.code}', 'Ada')`)), b = await one(anon(`select public.class_join('${made.code}', 'Bo')`));
+  const dash0 = await one(as(TEA, `select public.class_dashboard('${made.id}')`)), ada = dash0.students.find((s) => s.nick === "Ada");
+  assert.equal((await one(as(TEA, `select public.class_set_group('${ada.id}', 'Set 2')`))).ok, true);
+  assert.equal((await one(as(OTH, `select public.class_set_group('${ada.id}', 'x')`))).reason, "not yours");
+  const sees = async (tok) => (await one(anon(`select public.class_mine('${tok}')`))).tasks.map((t) => t.title).sort();
+  assert.deepEqual(await sees(a.token), ["Everyone", "Set 2 only"]); assert.deepEqual(await sees(b.token), ["Everyone"], "Bo is not in Set 2");
+  const sub = (tok, task, score, total, missed) => one(anon(`select public.class_submit_v2('${tok}', '${task}', ${score}, ${total}, '{${missed}}'::integer[])`));
+  assert.equal((await sub(b.token, g2.id, 3, 6, "0")).reason, "task", "a group's task can't be submitted by someone outside it");
+  assert.equal((await sub(a.token, g2.id, 4, 5, "1")).ok, true, "a quiz may be marked out of fewer than the cards");
+  assert.equal((await sub(a.token, g2.id, 4, 51, "")).reason, "score"); assert.equal((await sub(a.token, all.id, 3, 5, "")).reason, "score", "a cards task needs every card");
+  assert.equal((await sub(a.token, all.id, 5, 6, "2")).ok, true);
+  assert.equal((await one(as(TEA, `select public.class_feedback_set('${all.id}', '${ada.id}', 'Nice work <b>Ada</b>')`))).ok, true);
+  assert.equal((await one(as(OTH, `select public.class_feedback_set('${all.id}', '${ada.id}', 'hi')`))).reason, "not yours");
+  const mine = (await one(anon(`select public.class_mine('${a.token}')`))).tasks.find((t) => t.id === all.id);
+  assert.equal(mine.comment, "Nice work bAda/b"); assert.equal(mine.result.score, 5);
+  const rep = await one(as(TEA, `select public.class_student_report('${ada.id}')`));
+  assert.equal(rep.group, "Set 2"); assert.equal(rep.tasks.length, 2); assert.equal(rep.tasks.find((t) => t.id === all.id).missed[0].front, "Q2");
+  assert.equal((await one(as(OTH, `select public.class_student_report('${ada.id}')`))).ok, false);
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`)); assert.equal(dash.tasks.find((t) => t.id === g2.id).group, "Set 2"); assert.equal(dash.tasks.find((t) => t.id === g2.id).mode, "quiz");
+  await one(as(TEA, `select public.class_feedback_set('${all.id}', '${ada.id}', '')`));
+  assert.equal((await one(anon(`select public.class_mine('${a.token}')`))).tasks.find((t) => t.id === all.id).comment, null, "an empty comment removes it");
+  await d.close();
+});
+
+test("one-student tasks, extensions, marks, and link tasks", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('Hist')`));
+  const t = await one(as(TEA, `select public.class_assign('${made.id}', 'Cards', '${cards(4)}'::jsonb, '2020-01-01')`));
+  const a = await one(anon(`select public.class_join('${made.code}', 'Ada')`)), b = await one(anon(`select public.class_join('${made.code}', 'Bo')`));
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`)), ada = dash.students.find((s) => s.nick === "Ada"), bo = dash.students.find((s) => s.nick === "Bo");
+  const titles = async (tok) => (await one(anon(`select public.class_mine('${tok}')`))).tasks.map((x) => x.title).sort();
+  // only one student
+  assert.equal((await one(as(TEA, `select public.class_task_only('${t.id}', '${ada.id}')`))).ok, true);
+  assert.deepEqual(await titles(a.token), ["Cards"]); assert.deepEqual(await titles(b.token), []);
+  assert.equal((await one(as(OTH, `select public.class_task_only('${t.id}', null)`))).reason, "not yours");
+  await one(as(TEA, `select public.class_task_only('${t.id}', null)`)); assert.deepEqual(await titles(b.token), ["Cards"]);
+  // extension changes the student's own date only
+  assert.equal((await one(as(TEA, `select public.class_extend('${t.id}', '${ada.id}', '2030-05-05')`))).ok, true);
+  const due = async (tok) => (await one(anon(`select public.class_mine('${tok}')`))).tasks[0].due;
+  assert.equal(await due(a.token), "2030-05-05"); assert.equal(await due(b.token), "2020-01-01");
+  assert.equal((await one(as(OTH, `select public.class_extend('${t.id}', '${ada.id}', null)`))).reason, "not yours");
+  assert.equal((await one(as(TEA, `select public.class_dashboard('${made.id}')`))).extensions.length, 1);
+  await one(as(TEA, `select public.class_extend('${t.id}', '${ada.id}', null)`)); assert.equal(await due(a.token), "2020-01-01");
+  // a mark, with or without a comment
+  assert.equal((await one(as(TEA, `select public.class_feedback_v2('${t.id}', '${ada.id}', '', '7/10')`))).ok, true);
+  const got = (await one(anon(`select public.class_mine('${a.token}')`))).tasks[0]; assert.equal(got.mark, "7/10"); assert.equal(got.comment, null);
+  await one(as(TEA, `select public.class_feedback_v2('${t.id}', '${ada.id}', '', '')`)); assert.equal((await one(anon(`select public.class_mine('${a.token}')`))).tasks[0].mark, null);
+  // link tasks
+  assert.equal((await one(as(TEA, `select public.class_assign_link('${made.id}', 'Read this', 'javascript:alert(1)', null, '')`))).reason, "url");
+  assert.equal((await one(as(TEA, `select public.class_assign_link('${made.id}', 'Read this', 'http://example.com/x', null, '')`))).reason, "url", "https only");
+  const l = await one(as(TEA, `select public.class_assign_link('${made.id}', 'Past paper', 'https://example.com/paper.pdf', null, 'Do Q1-3')`)); assert.equal(l.ok, true);
+  const mine = (await one(anon(`select public.class_mine('${b.token}')`))).tasks.find((x) => x.id === l.id); assert.equal(mine.mode, "link"); assert.equal(mine.url, "https://example.com/paper.pdf"); assert.equal(mine.note, "Do Q1-3");
+  const sub = (tok, task, s, tt) => one(anon(`select public.class_submit_v2('${tok}', '${task}', ${s}, ${tt}, '{}'::integer[])`));
+  assert.equal((await sub(b.token, l.id, 0, 1)).reason, "score"); assert.equal((await sub(b.token, l.id, 1, 3)).reason, "score"); assert.equal((await sub(b.token, l.id, 1, 1)).ok, true);
+  assert.equal((await one(as(TEA, `select public.class_task_options('${l.id}', null, 'quiz')`))).reason, "not yours", "a link task can't be turned into a quiz");
+  await d.close();
+});
+
+test("practice-exam tasks, excused work, tags, and attempt history", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('Phys')`));
+  const exam = JSON.stringify({ questions: [
+    { question: "Unit of force?", options: ["Newton", "Joule", "Watt"], answer: "Newton", marks: 1, explanation: "N" },
+    { question: "Speed = ?", options: ["d/t", "t/d"], answer: "d/t", marks: 2, explanation: "" },
+    { question: "bad: answer not in options", options: ["a", "b"], answer: "c", marks: 1 },
+    { question: "bad: one option", options: ["a"], answer: "a", marks: 1 },
+    { kind: "extended", question: "Explain", marks: 6 }] }).replace(/'/g, "''");
+  const e = await one(as(TEA, `select public.class_assign_exam('${made.id}', 'Forces test', '${exam}'::jsonb, null)`)); assert.equal(e.ok, true);
+  assert.equal((await one(as(TEA, `select public.class_assign_exam('${made.id}', 'x', '{"questions":[{"question":"q","options":["a"],"answer":"a"}]}'::jsonb, null)`))).reason, "no questions");
+  assert.equal((await one(as(OTH, `select public.class_assign_exam('${made.id}', 'x', '${exam}'::jsonb, null)`))).reason, "not yours");
+  const a = await one(anon(`select public.class_join('${made.code}', 'Ada')`));
+  const mine = (await one(anon(`select public.class_mine('${a.token}')`))).tasks[0];
+  assert.equal(mine.mode, "exam"); assert.equal(mine.exam.questions.length, 2, "only the well-formed multiple-choice questions are kept"); assert.equal(mine.exam.totalMarks, 3);
+  const sub = (score, total, missed, secs) => one(anon(`select public.class_submit_v3('${a.token}', '${e.id}', ${score}, ${total}, '{${missed}}'::integer[], ${secs})`));
+  assert.equal((await sub(1, 5, "", 60)).reason, "score", "an exam is out of its marks"); assert.equal((await sub(1, 3, "1", 90)).ok, true); assert.equal((await sub(3, 3, "", 45)).ok, true);
+  assert.equal((await sub(2, 3, "", 99999)).ok, true, "an absurd time is dropped, not rejected");
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`)), ada = dash.students[0];
+  assert.equal(dash.results[0].score, 3, "the best attempt stays");
+  const rep = await one(as(TEA, `select public.class_student_report('${ada.id}')`)), att = rep.tasks[0].attempts;
+  assert.deepEqual(att.map((x) => x.score), [1, 3, 2]); assert.deepEqual(att.map((x) => x.seconds), [90, 45, null]);
+  // excused
+  assert.equal((await one(as(TEA, `select public.class_excuse('${e.id}', '${ada.id}', true)`))).ok, true);
+  assert.equal((await one(anon(`select public.class_mine('${a.token}')`))).tasks[0].excused, true);
+  assert.equal((await one(as(TEA, `select public.class_dashboard('${made.id}')`))).excused.length, 1);
+  assert.equal((await one(as(OTH, `select public.class_excuse('${e.id}', '${ada.id}', false)`))).reason, "not yours");
+  await one(as(TEA, `select public.class_excuse('${e.id}', '${ada.id}', false)`)); assert.equal((await one(as(TEA, `select public.class_dashboard('${made.id}')`))).excused.length, 0);
+  // tags
+  const tg = await one(as(TEA, `select public.class_task_tags('${e.id}', array['AQA 4.5.1', ' Forces ', 'forces', '<b>x</b>', 'a','b','c','d'])`));
+  assert.deepEqual(tg.tags, ["AQA 4.5.1", "Forces", "forces", "bx/b", "a"], "trimmed, tags stripped, at most five");
+  assert.equal((await one(as(OTH, `select public.class_task_tags('${e.id}', array['x'])`))).reason, "not yours");
+  assert.deepEqual((await one(as(TEA, `select public.class_dashboard('${made.id}')`))).tasks[0].tags, tg.tags);
+  await d.close();
+});

@@ -29,3 +29,11 @@ The teacher sees a grid of nicknames × tasks, averages, and can download a CSV.
 ## Missed-card analytics
 
 Each submit records which cards the student marked "Not yet" (`class_submit_v2`, positions only, never content). The best attempt's list is kept. The teacher dashboard shows the five cards the class misses most per task, an overdue/due-soon chip on every task, a "Worth a word" list (overdue work, or under 50% average), and a printable QR join poster.
+
+## Groups, quiz tasks, comments, student page
+- A teacher can give each student a group ("Set 2") from the student's page, and set a task for everyone or for one group. Students outside the group never see it and it doesn't count against them.
+- A task is **cards** (flip and self-mark) or **quiz** (multiple choice made from the cards, marked by Gradify; scored out of however many questions the set can make, up to 50).
+- Click a student's name for their page: every task, score, the cards they missed, and a comment box per task. Comments show on the student's task list.
+- Teacher tools: message to the class, lock joining, new join code, edit a task's title/note/due date. Names are checked (`kit/core/names.js`) when a student joins.
+- Link tasks (an https page: a past paper, a lesson, a video): the student opens it and taps "I've done it".
+- A task can be set for one student; a teacher can give one student more time (their own due date); a mark (e.g. 7/10) can go with a comment.
