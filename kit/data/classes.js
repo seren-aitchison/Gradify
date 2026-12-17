@@ -18,7 +18,7 @@ export const student = (client) => { const s = { mode: "cloud", db: client }; re
   preview: (code) => rpc(s, "class_preview", { p_code: code }),
   join: (code, nick) => rpc(s, "class_join", { p_code: code, p_nick: nick }),
   mine: (token) => rpc(s, "class_mine", { p_token: token }),
-  submit: (token, task, score, total) => rpc(s, "class_submit", { p_token: token, p_task: task, p_score: score, p_total: total }),
+  submit: (token, task, score, total, missed = []) => rpc(s, "class_submit_v2", { p_token: token, p_task: task, p_score: score, p_total: total, p_missed: missed }),
   leave: (token) => rpc(s, "class_leave", { p_token: token }),
 }; };
 
@@ -36,6 +36,23 @@ export function dashboardCsv(d) {
 /** how many of a class have done each task, and the average score of those who have */
 export function taskStats(d) {
   return (d.tasks || []).map((t) => { const rs = (d.results || []).filter((r) => r.task === t.id); return { id: t.id, done: rs.length, of: (d.students || []).length, avg: rs.length ? Math.round((rs.reduce((a, r) => a + r.score / r.total, 0) / rs.length) * 100) : null }; });
+}
+/** where a task stands today: "done" (a result), "overdue" (past its date, not done), "soon" (due in 3 days or fewer), "open" */
+export function taskState(t, today = new Date().toISOString().slice(0, 10)) {
+  if (t.result) return "done";
+  if (!t.due) return "open";
+  if (t.due < today) return "overdue";
+  return (Date.parse(t.due) - Date.parse(today)) / 864e5 <= 3 ? "soon" : "open";
+}
+/** students to look at first: nobody has done anything yet, or they've not done a task past its date, or averaged under half */
+export function needsAttention(d, today = new Date().toISOString().slice(0, 10)) {
+  const by = new Map((d.results || []).map((r) => [`${r.task}|${r.student}`, r]));
+  return (d.students || []).map((s) => {
+    const mine = (d.tasks || []).map((t) => ({ t, r: by.get(`${t.id}|${s.id}`) })), done = mine.filter((x) => x.r), late = mine.filter((x) => !x.r && x.t.due && x.t.due < today);
+    const avg = done.length ? done.reduce((a, x) => a + x.r.score / x.r.total, 0) / done.length : null;
+    const why = late.length ? `${late.length} task${late.length === 1 ? "" : "s"} overdue` : avg != null && avg < 0.5 ? `averaging ${Math.round(avg * 100)}%` : "";
+    return why ? { id: s.id, nick: s.nick, why } : null;
+  }).filter(Boolean);
 }
 /** a student's cards in a fresh random order */
 export function shuffle(cards, rand = Math.random) { const a = [...cards]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }

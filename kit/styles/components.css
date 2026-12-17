@@ -1720,3 +1720,13 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 html[data-native] .install-sheet, html[data-native] [data-web-only] { display: none !important; }
 html[data-native] body { -webkit-touch-callout: none; overscroll-behavior-y: none; }
 html[data-native] { padding-top: env(safe-area-inset-top); }
+
+/* ---------- Classes ---------- */
+.cl-list { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 10px; } .cl-list a { text-decoration: none; color: inherit; display: grid; gap: 2px; }
+.cl-chip { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: color-mix(in oklab, var(--mute) 15%, var(--panel)); }
+.cl-chip.ok { background: color-mix(in oklab, #12b5a5 18%, var(--panel)); color: #0a6f65; } .cl-chip.bad { background: color-mix(in oklab, #e52153 14%, var(--panel)); color: #bd1240; } .cl-chip.warn { background: color-mix(in oklab, #ffc002 22%, var(--panel)); color: #7a5600; }
+:root[data-theme="dark"] .cl-chip.ok { color: #5eead4; } :root[data-theme="dark"] .cl-chip.bad { color: #ff8fa8; } :root[data-theme="dark"] .cl-chip.warn { color: #ffd77a; }
+.cl-meter { display: block; height: 6px; margin-top: 8px; border-radius: 3px; background: color-mix(in oklab, var(--fg) 10%, transparent); overflow: hidden; } .cl-meter i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }
+.cl-task[data-state="overdue"] { border-color: color-mix(in oklab, #e52153 45%, var(--line)); }
+.cl-join { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; } @media (max-width: 560px) { .cl-join { grid-template-columns: 1fr; } }
+.cl-attn li { margin: 4px 0; } .cl-grid table { border-collapse: collapse; min-width: 100%; } .cl-grid th, .cl-grid td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }

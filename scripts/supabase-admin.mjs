@@ -128,8 +128,8 @@ const SAFE = [
   /^alter table public\.\w+ enable row level security$/i,
   /^revoke [\w, ]+ on (table )?public\.\w+ from [\w, ]+$/i,
   // who may call a function: permissions only, never data
-  /^revoke (all|execute) on function public\.\w+\([\w, ]*\) from [\w, ]+$/i,
-  /^grant execute on function public\.\w+\([\w, ]*\) to [\w, ]+$/i,
+  /^revoke (all|execute) on function public\.\w+\([\w, \[\]]*\) from [\w, ]+$/i,
+  /^grant execute on function public\.\w+\([\w, \[\]]*\) to [\w, ]+$/i,
   /^comment on /i,
 ];
 const ROW_EVALUATED = /\b(default|check|generated always as)\b[^,]*\bpublic\.\w+\s*\(/i;

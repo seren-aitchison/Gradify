@@ -6,7 +6,7 @@ import { publicOrigin, inApp } from "../core/origin.js";
 import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
-import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle } from "../data/classes.js";
+import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention } from "../data/classes.js";
 import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
 import { cue } from "../live/sounds.js";
@@ -15,6 +15,8 @@ import { confirmDestructive } from "../ui/overlay.js";
 import { CSS } from "./live-views.js";   // the live quiz's look (tiles, big text, rainbow bar), shared
 const ok = (title, body, confirm) => confirmDestructive({ title, body, confirm });
 
+const CHIPS = { done: ["Done", "ok"], overdue: ["Overdue", "bad"], soon: ["Due soon", "warn"] };
+const chip = (st) => (CHIPS[st] ? `<span class="cl-chip ${CHIPS[st][1]}">${CHIPS[st][0]}</span>` : "");
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("people")}${esc(title)}</span></header>`;
 const joinLink = (code) => `${publicOrigin()}${inApp() ? "/" : location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
@@ -45,11 +47,13 @@ async function renderClass(view, c, api, id) {
   const docs = (await c.store.listDocuments().catch(() => [])).filter((x) => x.title), by = new Map((d.results || []).map((r) => [`${r.task}|${r.student}`, r])), st = taskStats(d);
   view.innerHTML = `${CSS}<section class="sup classes">${head(d.name, "#/classes")}
     <div class="panel glass cl-join"><div><p class="sub">Students go to <b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b> or choose Classes in Gradify and enter</p><p class="lg-code" style="font:800 44px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p>${btn("Copy the link", 'data-act="copy"')}</div><div class="lg-qr" style="line-height:0">${qrSvg(joinLink(d.code), { label: `QR code to join ${d.name}`, size: 150 })}</div></div>
+    ${(() => { const att = needsAttention(d); return att.length ? `<div class="panel glass cl-attn"><h3>Worth a word</h3><ul>${att.map((a) => `<li><b>${esc(a.nick)}</b> <span class="sub">${esc(a.why)}</span></li>`).join("")}</ul></div>` : ""; })()}
     <form id="cl-task" class="panel glass"><h3>Set a task</h3><label class="field"><span>Flashcard set</span><select id="cl-set">${docs.length ? docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
       <label class="field"><span>Due (optional)</span><input id="cl-due" type="date"></label><p>${btn("Set the task", 'type="submit"', true)}</p><p id="cl-msg" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
     <div class="panel glass"><h3>Results</h3>${!d.tasks.length ? `<p class="sub">No tasks yet.</p>` : `<div class="cl-grid" style="overflow:auto"><table><thead><tr><th>Student</th>${d.tasks.map((t, i) => `<th><span>${esc(t.title)}</span><br><small>${st[i].done}/${st[i].of} done${st[i].avg != null ? ` · ${st[i].avg}% avg` : ""}</small> <button type="button" class="src-x" data-rmtask="${esc(t.id)}" aria-label="Remove task ${esc(t.title)}">${icon("x")}</button></th>`).join("")}</tr></thead>
       <tbody>${d.students.map((s) => `<tr><th scope="row">${esc(s.nick)} <button type="button" class="src-x" data-rmstu="${esc(s.id)}" aria-label="Remove ${esc(s.nick)}">${icon("x")}</button></th>${d.tasks.map((t) => { const r = by.get(`${t.id}|${s.id}`); return `<td>${r ? `${r.score}/${r.total}` : `<span class="sub">–</span>`}</td>`; }).join("")}</tr>`).join("") || `<tr><td colspan="${d.tasks.length + 1}" class="sub">Nobody has joined yet.</td></tr>`}</tbody></table></div>`}
-      <p>${btn("Download results (CSV)", 'data-act="csv"')} ${btn("Finish this class", 'data-act="archive"')}</p></div></section>`;
+      ${d.tasks.some((t) => t.hard?.length) ? `<h3>Cards the class finds hardest</h3>${d.tasks.filter((t) => t.hard?.length).map((t) => `<details open><summary>${esc(t.title)}</summary><ol>${t.hard.map((h) => `<li><b>${esc(h.front)}</b> → ${esc(h.back)} <span class="sub">(${h.missed} missed it)</span></li>`).join("")}</ol></details>`).join("")}` : ""}
+      <p>${btn("Print the join poster", 'data-act="poster"')} ${btn("Download results (CSV)", 'data-act="csv"')} ${btn("Finish this class", 'data-act="archive"')}</p></div></section>`;
   const $ = (s) => view.querySelector(s);
   $("#cl-task").addEventListener("submit", async (e) => {
     e.preventDefault(); const msg = $("#cl-msg"), set = $("#cl-set").value; if (!set) return;
@@ -63,6 +67,7 @@ async function renderClass(view, c, api, id) {
     if (rt && await ok("Remove this task?", "Its results go too.", "Remove the task")) { await api.removeTask(rt.dataset.rmtask); renderClass(view, c, api, id); }
     else if (rs && await ok("Remove this student?", "Their results go too.", "Remove")) { await api.removeStudent(rs.dataset.rmstu); renderClass(view, c, api, id); }
     else if (act === "copy") navigator.clipboard?.writeText(joinLink(d.code));
+    else if (act === "poster") { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>Join ${esc(d.name)}</title><body style="font:24px system-ui;text-align:center;padding:48px"><h1 style="font-size:54px;margin:0">${esc(d.name)}</h1><p>Scan the code, or go to<br><b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b></p><div style="width:360px;margin:24px auto">${qrSvg(joinLink(d.code), { label: "QR code to join", size: 360 })}</div><p style="font:800 64px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p><p style="color:#666">Pick a nickname. No account needed.</p>`); w.document.close(); w.print(); } }
     else if (act === "csv") import("../ui/quick-actions.js").then(({ download }) => download(`gradify-class-${d.code}.csv`, `\ufeff${dashboardCsv(d)}`, "text/csv"));
     else if (act === "archive" && await ok("Finish this class?", "Students will no longer be able to open it.", "Finish the class")) { await api.archive(id); location.hash = "#/classes"; }
   };
@@ -92,8 +97,8 @@ function joinForm(view, api, code) {
 }
 
 export function drawTasks(view, api, token, m) {
-  view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? "Your tasks:" : "Nothing set yet. Check back soon."}</p>
-    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass"><b>${esc(t.title)}</b><span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span><p>${btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
+  view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? `${m.tasks.filter((t) => t.result).length} of ${m.tasks.length} done.` : "Nothing set yet. Check back soon."}</p>
+    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}<p>${btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
     <p>${btn("Leave this class", 'data-leave')}</p></section>`;
   view.onclick = async (e) => {
     const go = e.target.closest("[data-task]"); if (go) return runTask(view, api, token, m, m.tasks.find((t) => t.id === go.dataset.task));
@@ -102,20 +107,20 @@ export function drawTasks(view, api, token, m) {
 }
 
 export function runTask(view, api, token, m, task) {
-  const deck = shuffle(task.cards); let i = 0, knew = 0, shown = false;
+  const deck = shuffle(task.cards.map((c, n) => ({ ...c, n }))); let i = 0, knew = 0, shown = false; const missed = [];
   const draw = () => {
     if (i >= deck.length) return finish();
     const card = deck[i];
     view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><p class="sub">Card ${i + 1} of ${deck.length}</p><p class="lg-big">${esc(card.front)}</p>${shown ? `<p class="lg-answer">${esc(card.back)}</p><p>${btn("I knew it", 'data-r="1"', true)} ${btn("Not yet", 'data-r="0"')}</p>` : `<p>${btn("Show the answer", "data-show", true)}</p>`}</div></section>`;
   };
   const finish = async () => {
-    const r = await api.submit(token, task.id, knew, deck.length), good = knew / deck.length >= 0.6;
+    const r = await api.submit(token, task.id, knew, deck.length, missed), good = knew / deck.length >= 0.6;
     view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${knew} of ${deck.length}</p><p>${r?.ok ? "Sent to your teacher." : "Couldn't send that. Check your connection and try again."}</p><p>${btn("Back to my tasks", "data-back", true)}</p></div></section>`;
     if (good) { cue("correct"); haptic("win"); confetti({ count: 100, y: 0.4 }); }
   };
   view.onclick = async (e) => {
     if (e.target.closest("[data-show]")) { shown = true; draw(); }
-    else if (e.target.closest("[data-r]")) { haptic(e.target.closest("[data-r]").dataset.r === "1" ? "good" : "tap"); knew += Number(e.target.closest("[data-r]").dataset.r); i++; shown = false; draw(); }
+    else if (e.target.closest("[data-r]")) { haptic(e.target.closest("[data-r]").dataset.r === "1" ? "good" : "tap"); const got = Number(e.target.closest("[data-r]").dataset.r); knew += got; if (!got) missed.push(deck[i].n); i++; shown = false; draw(); }
     else if (e.target.closest("[data-back]")) { const m2 = await api.mine(token); drawTasks(view, api, token, m2?.ok ? m2 : m); }
   };
   draw();

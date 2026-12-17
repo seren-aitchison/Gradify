@@ -25,3 +25,7 @@ The teacher sees a grid of nicknames × tasks, averages, and can download a CSV.
 - A student's score is what they report about themselves (knew it / not yet), checked only for being possible (never above the card count). It's a revision check, not an assessment.
 - Anyone with the code can join until the teacher finishes the class or removes them. A teacher can remove any student.
 - Under-13s: nicknames only is deliberate, but a school should still decide whether it is happy for students to use it.
+
+## Missed-card analytics
+
+Each submit records which cards the student marked "Not yet" (`class_submit_v2`, positions only, never content). The best attempt's list is kept. The teacher dashboard shows the five cards the class misses most per task, an overdue/due-soon chip on every task, a "Worth a word" list (overdue work, or under 50% average), and a printable QR join poster.

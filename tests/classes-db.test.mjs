@@ -75,3 +75,19 @@ test("limits: ten classes a teacher, sixty students a class", async () => {
   assert.equal((await one(anon(`select public.class_join('${c.code}', 'One more')`))).reason, "full");
   await d.close();
 });
+
+test("missed cards: only real positions, a worse retry keeps the better attempt's list, the teacher sees the hardest cards", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('Bio')`)), t = await one(as(TEA, `select public.class_assign('${made.id}', 'Cells', '${cards(6)}'::jsonb, null)`));
+  const a = await one(anon(`select public.class_join('${made.code}', 'Ada')`)), b = await one(anon(`select public.class_join('${made.code}', 'Bo')`)), c = await one(anon(`select public.class_join('${made.code}', 'Cy')`));
+  const sub = (tok, score, missed) => one(anon(`select public.class_submit_v2('${tok}', '${t.id}', ${score}, 6, '{${missed}}'::integer[])`));
+  assert.equal((await sub(a.token, 4, "1,3")).ok, true); assert.equal((await sub(b.token, 5, "3")).ok, true); assert.equal((await sub(c.token, 3, "3,9,-1,3,0")).ok, true);
+  assert.equal((await sub("nope", 3, "1")).reason, "missing"); assert.equal((await sub(a.token, 9, "1")).reason, "score");
+  assert.equal((await sub(a.token, 2, "0,1,2,4")).ok, true, "a worse retry");
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`)), hard = dash.tasks[0].hard;
+  assert.equal(hard[0].front, "Q3"); assert.equal(hard[0].missed, 3, "three students missed card 4 (position 3)");
+  assert.ok(!hard.some((h) => h.front === "Q9" || h.front === "Q-1"), "positions outside the task are dropped");
+  assert.equal(hard.find((h) => h.front === "Q4"), undefined, "the worse retry's list wasn't kept");
+  assert.equal((await one(as(OTH, `select public.class_dashboard('${made.id}')`))).ok, false);
+  await d.close();
+});
