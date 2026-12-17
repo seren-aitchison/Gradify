@@ -16,7 +16,7 @@
 | Co-teachers and teaching assistants, with roles | ❌ | P0 |
 | Several classes in one view, year groups, subjects, archive and restore | 🟡 | P1 |
 | Duplicate a class for next term; carry the work over | ❌ | P1 |
-| Student groups / sets inside a class (differentiated work) | ❌ | P1 |
+| Student groups / sets inside a class (differentiated work) | ✅ (group per student; task for everyone or one group) | P1 |
 | Seating plan | ❌ | P2 |
 | Parent/guardian view and weekly email | ❌ | P1 |
 
@@ -25,9 +25,9 @@
 |---|---|---|
 | Set a flashcard set as a task with a due date | ✅ | P0 |
 | Note/instructions on a task, editable after setting | ✅ | P0 |
-| Set a quiz, a mock exam, a lesson, a course unit, a past paper as a task | ❌ | P0 |
+| Set a quiz (multiple choice from a set) as a task | 🟡 (mock exam, lesson, unit, past paper still missing) | P0 |
 | Set a live game as homework (self-paced mode of the live quiz) | ❌ | P1 |
-| Assign to the whole class, a group or one student | ❌ | P0 |
+| Assign to the whole class or a group | 🟡 (not one student) | P0 |
 | Schedule a task to open later; repeat weekly | ❌ | P1 |
 | Attach links, files, a video; "read this first" | ❌ | P1 |
 | Question bank: tag questions by topic and exam-board spec point; build a quiz from the bank | ❌ | P0 |
@@ -41,9 +41,9 @@
 |---|---|---|
 | Score per student per task, class grid, CSV export | ✅ | P0 |
 | Hardest cards per task, who needs a word, overdue/due-soon | ✅ | P0 |
-| Per-student page: every task, trend, time spent, weak topics | ❌ | P0 |
+| Per-student page: every task, score, cards missed, group | 🟡 (trend and time spent not yet) | P0 |
 | Per-question analysis across the class and wrong-answer breakdown | 🟡 (cards only) | P0 |
-| Teacher comments and a mark/grade per student, return to the student | ❌ | P0 |
+| Teacher comment per student per task, shown to the student | 🟡 (no mark/grade yet) | P0 |
 | Extended-answer marking with AI assist and teacher override (mark scheme aware) | ❌ | P1 |
 | Predicted-grade view from mock exams and boundaries | 🟡 (student-side grades exist) | P1 |
 | Gradebook export to Google Sheets / Excel / MIS | 🟡 (CSV only) | P0 |

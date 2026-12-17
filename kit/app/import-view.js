@@ -228,5 +228,7 @@ export async function renderImport(view, opts) {
   }
   // a draft of pasted text from before: restored by autosave's bar; analyse it straight away
   if ($("#imp-text").value) { text = $("#imp-text").value; name ||= "Pasted cards"; analyse(); }
+  // cards pasted into Add notes and sent here (kit/app/main.js: "Import it as flashcards instead")
+  import("../data/handoff.js").then(async ({ takeHandoff }) => { const h = await takeHandoff(); if (h?.from === "cards" && h.text) { text = h.text; name = h.title || "Pasted cards"; $("#imp-text").value = text; analyse(); } }).catch(() => {});
   $("#imp-in").addEventListener("change", () => { if ($("#imp-text").value !== text) { text = $("#imp-text").value; analyse(); } });
 }

@@ -8,9 +8,9 @@ const d = { students: [{ id: "s1", nick: "Ada" }, { id: "s2", nick: "=HYPERLINK(
 
 test("the CSV: a row per student, a column per task, blanks when not done, nothing that runs as a formula", () => {
   const lines = dashboardCsv(d).split("\r\n");
-  assert.equal(lines[0], "Student,Cells,DNA"); assert.equal(lines[1], "Ada,4/5,5/5");
-  assert.ok(lines[2].startsWith(`"'=HYPERLINK(""x"")"`) || lines[2].startsWith("'=HYPERLINK"), "a formula-looking nickname is defused"); assert.ok(lines[2].endsWith(",,"));
-  assert.equal(lines[3], `"Bo, Jr",2/5,`);
+  assert.equal(lines[0], "Student,Group,Cells,DNA"); assert.equal(lines[1], "Ada,,4/5,5/5");
+  assert.ok(lines[2].startsWith(`"'=HYPERLINK(""x"")"`) || lines[2].startsWith("'=HYPERLINK"), "a formula-looking nickname is defused"); assert.ok(lines[2].endsWith(",,,"));
+  assert.equal(lines[3], `"Bo, Jr",,2/5,`);
 });
 
 test("task stats: how many have done it and the average score of those who have", () => {
@@ -47,4 +47,10 @@ test("task states and who needs a word", () => {
   const d = { students: [{ id: "a", nick: "Ada" }, { id: "b", nick: "Bo" }, { id: "c", nick: "Cy" }], tasks: [{ id: "t", due: "2027-01-05" }, { id: "u", due: null }],
     results: [{ task: "t", student: "a", score: 5, total: 5 }, { task: "u", student: "a", score: 5, total: 5 }, { task: "t", student: "c", score: 1, total: 5 }, { task: "u", student: "c", score: 2, total: 5 }] };
   assert.deepEqual(needsAttention(d, today), [{ id: "b", nick: "Bo", why: "1 task overdue" }, { id: "c", nick: "Cy", why: "averaging 30%" }]);
+});
+
+test("a task for one group is only counted for that group", () => {
+  const g = { students: [{ id: "a", nick: "A", group: "Set 2" }, { id: "b", nick: "B" }], tasks: [{ id: "t", group: "Set 2", due: "2020-01-01" }], results: [] };
+  assert.deepEqual(taskStats(g), [{ id: "t", done: 0, of: 1, avg: null }]);
+  assert.deepEqual(needsAttention(g, "2027-01-10").map((x) => x.nick), ["A"], "B was never set it, so is not overdue");
 });

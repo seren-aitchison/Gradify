@@ -884,6 +884,15 @@ async function renderNew(arg) {
   import("./record-panel.js").then(({ recordPanel }) => recordPanel($("#rec"), { onStatus: (m) => { status.textContent = m; }, onAdd: (t, secs) => { const src = { id: ++serial, kind: "audio", name: `Lecture ${new Date().toLocaleDateString("en-GB")}`, key: `rec:${Date.now()}`, text: t, note: `Recording · ${Math.max(1, Math.round(secs / 60))} min · ${t.split(/\s+/).length.toLocaleString("en-GB")} words, from speech` }; const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; } sources.push(src); paintSources(); status.textContent = `${SRC.summary(sources)} ready.`; } }));
   $("#yt-url").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("#yt-go").click(); } });
   $("#file").addEventListener("change", (e) => { take(e.target.files); e.target.value = ""; });
+  // pasted text that is really a list of flashcards: offer the importer, which checks duplicates and keeps the order
+  { let hint = null; $("#text").addEventListener("input", async (e) => {
+      const { looksLikeCards } = SRC, yes = looksLikeCards(e.target.value);
+      if (!yes) { hint?.remove(); hint = null; return; }
+      if (hint) return;
+      hint = document.createElement("p"); hint.className = "sub cards-hint"; hint.innerHTML = `This looks like a list of flashcards. <button type="button" class="btn btn-ghost">Import it as flashcards instead</button>`;
+      e.target.after(hint);
+      hint.querySelector("button").addEventListener("click", async () => { const { putHandoff } = await import("../data/handoff.js"); await putHandoff({ text: $("#text").value, title: $("#title").value, from: "cards" }); location.hash = "#/import"; });
+    }); }
   const drop = $("#drop");
   drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));

@@ -7,7 +7,8 @@ import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
 import { nameProblem } from "../core/names.js";
-import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention } from "../data/classes.js";
+import { buildQuestions } from "../live/game.js";
+import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees } from "../data/classes.js";
 import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
 import { cue } from "../live/sounds.js";
@@ -55,9 +56,11 @@ async function renderClass(view, c, api, id) {
       <label class="field" style="flex-direction:row;gap:8px;align-items:center"><input id="cl-lock" type="checkbox"${d.locked ? " checked" : ""}> <span>Lock the class: nobody new can join</span></label>
       <p>${btn("Save", 'type="submit"', true)} ${btn("Get a new join code", 'data-act="newcode"')}</p><p id="cl-umsg" class="sub" aria-live="polite"></p></form></details>
     <form id="cl-task" class="panel glass"><h3>Set a task</h3><label class="field"><span>Flashcard set</span><select id="cl-set">${docs.length ? docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
+      <label class="field"><span>Style</span><select id="cl-mode"><option value="cards">Flip the cards (students mark themselves)</option><option value="quiz">Quiz (multiple choice, marked for them)</option></select></label>
+      <label class="field"><span>For</span><input id="cl-grp" list="cl-grps" maxlength="20" placeholder="Everyone (or type a group, e.g. Set 2)"><datalist id="cl-grps">${[...new Set(d.students.map((s) => s.group).filter(Boolean))].map((g) => `<option value="${esc(g)}">`).join("")}</datalist></label>
       <label class="field"><span>Due (optional)</span><input id="cl-due" type="date"></label><p>${btn("Set the task", 'type="submit"', true)}</p><p id="cl-msg" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
     <div class="panel glass"><h3>Results</h3>${!d.tasks.length ? `<p class="sub">No tasks yet.</p>` : `<div class="cl-grid" style="overflow:auto"><table><thead><tr><th>Student</th>${d.tasks.map((t, i) => `<th><span>${esc(t.title)}</span><br><small>${st[i].done}/${st[i].of} done${st[i].avg != null ? ` · ${st[i].avg}% avg` : ""}</small> <button type="button" class="src-x" data-rmtask="${esc(t.id)}" aria-label="Remove task ${esc(t.title)}">${icon("x")}</button></th>`).join("")}</tr></thead>
-      <tbody>${d.students.map((s) => `<tr><th scope="row">${esc(s.nick)} <button type="button" class="src-x" data-rmstu="${esc(s.id)}" aria-label="Remove ${esc(s.nick)}">${icon("x")}</button></th>${d.tasks.map((t) => { const r = by.get(`${t.id}|${s.id}`); return `<td>${r ? `${r.score}/${r.total}` : `<span class="sub">–</span>`}</td>`; }).join("")}</tr>`).join("") || `<tr><td colspan="${d.tasks.length + 1}" class="sub">Nobody has joined yet.</td></tr>`}</tbody></table></div>`}
+      <tbody>${d.students.map((s) => `<tr><th scope="row"><button type="button" class="cl-link" data-rep="${esc(s.id)}">${esc(s.nick)}</button>${s.group ? ` <span class="cl-chip">${esc(s.group)}</span>` : ""} <button type="button" class="src-x" data-rmstu="${esc(s.id)}" aria-label="Remove ${esc(s.nick)}">${icon("x")}</button></th>${d.tasks.map((t) => { const r = by.get(`${t.id}|${s.id}`); return `<td>${!sees(s, t) ? `<span class="sub" title="Not set for this group">n/a</span>` : r ? `${r.score}/${r.total}` : `<span class="sub">–</span>`}</td>`; }).join("")}</tr>`).join("") || `<tr><td colspan="${d.tasks.length + 1}" class="sub">Nobody has joined yet.</td></tr>`}</tbody></table></div>`}
       ${d.tasks.some((t) => t.hard?.length) ? `<h3>Cards the class finds hardest</h3>${d.tasks.filter((t) => t.hard?.length).map((t) => `<details open><summary>${esc(t.title)}</summary><ol>${t.hard.map((h) => `<li><b>${esc(h.front)}</b> → ${esc(h.back)} <span class="sub">(${h.missed} missed it)</span></li>`).join("")}</ol></details>`).join("")}` : ""}
       ${d.tasks.length ? `<h3>Edit tasks</h3><ul class="cl-list">${d.tasks.map((t) => `<li class="panel glass"><form data-edit="${esc(t.id)}"><label class="field"><span>Title</span><input name="title" maxlength="80" value="${esc(t.title)}" required></label><label class="field"><span>Note for students</span><input name="note" maxlength="500" value="${esc(t.note || "")}" placeholder="What to focus on, how many times to do it"></label><label class="field"><span>Due</span><input name="due" type="date" value="${esc(t.due || "")}"></label><p>${btn("Save task", 'type="submit"')}</p></form></li>`).join("")}</ul>` : ""}
       <p>${btn("Print the join poster", 'data-act="poster"')} ${btn("Download results (CSV)", 'data-act="csv"')} ${btn("Finish this class", 'data-act="archive"')}</p></div></section>`;
@@ -67,6 +70,7 @@ async function renderClass(view, c, api, id) {
     const cards = (await c.store.listCards({ documentId: set })).filter((k) => k.front && k.back), title = docs.find((x) => x.id === set)?.title || "Task";
     if (cards.length < 3) { msg.textContent = REASONS["too few"]; return; }
     const r = await api.assign(id, title, cards.slice(0, 60), $("#cl-due").value);
+    if (r?.ok && ($("#cl-mode").value !== "cards" || $("#cl-grp").value.trim())) await api.taskOptions(r.id, $("#cl-grp").value.trim(), $("#cl-mode").value);
     if (r?.ok) renderClass(view, c, api, id); else msg.textContent = say(r);
   });
   $("#cl-upd").addEventListener("submit", async (e) => {
@@ -78,6 +82,7 @@ async function renderClass(view, c, api, id) {
     const r = await api.editTask(f.dataset.edit, f.title.value, f.note.value, f.due.value); if (r?.ok) renderClass(view, c, api, id); else $("#cl-umsg").textContent = say(r);
   });
   view.onclick = async (e) => {
+    const rp = e.target.closest("[data-rep]"); if (rp) return renderReport(view, c, api, id, rp.dataset.rep);
     const rt = e.target.closest("[data-rmtask]"), rs = e.target.closest("[data-rmstu]"), act = e.target.closest("[data-act]")?.dataset.act;
     if (rt && await ok("Remove this task?", "Its results go too.", "Remove the task")) { await api.removeTask(rt.dataset.rmtask); renderClass(view, c, api, id); }
     else if (rs && await ok("Remove this student?", "Their results go too.", "Remove")) { await api.removeStudent(rs.dataset.rmstu); renderClass(view, c, api, id); }
@@ -115,7 +120,7 @@ function joinForm(view, api, code) {
 
 export function drawTasks(view, api, token, m) {
   view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}${m.announcement ? `<div class="panel glass cl-ann" role="note"><b>From your teacher</b><p>${esc(m.announcement)}</p></div>` : ""}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? `${m.tasks.filter((t) => t.result).length} of ${m.tasks.length} done.` : "Nothing set yet. Check back soon."}</p>
-    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}${t.note ? `<span class="cl-note">${esc(t.note)}</span>` : ""}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}<p>${btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
+    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}${t.note ? `<span class="cl-note">${esc(t.note)}</span>` : ""}${t.comment ? `<span class="cl-comment"><b>Teacher:</b> ${esc(t.comment)}</span>` : ""}${t.mode === "quiz" ? `<span class="cl-chip">Quiz</span> ` : ""}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}<p>${btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
     <p>${btn("Leave this class", 'data-leave')}</p></section>`;
   view.onclick = async (e) => {
     const go = e.target.closest("[data-task]"); if (go) return runTask(view, api, token, m, m.tasks.find((t) => t.id === go.dataset.task));
@@ -123,7 +128,51 @@ export function drawTasks(view, api, token, m) {
   };
 }
 
+// one student, for the teacher: their results, the cards they missed, a comment per task, and which group they are in
+async function renderReport(view, c, api, classId, studentId) {
+  const r = await api.report(studentId);
+  if (!r?.ok) { view.innerHTML = `${CSS}<section class="sup classes">${head("Student", `#/classes/${classId}`)}<p>${esc(say(r, "Couldn't open that student."))}</p></section>`; return; }
+  const done = r.tasks.filter((t) => t.result), avg = done.length ? Math.round((done.reduce((a, t) => a + t.result.score / t.result.total, 0) / done.length) * 100) : null;
+  view.innerHTML = `${CSS}<section class="sup classes">${head(r.nick, `#/classes/${classId}`)}
+    <div class="panel glass"><p class="sub">${esc(r.class)} · ${done.length} of ${r.tasks.length} tasks done${avg != null ? ` · ${avg}% average` : ""}</p>
+      <form id="cl-grpform" class="cl-inline"><label class="field"><span>Group</span><input id="cl-g" maxlength="20" value="${esc(r.group || "")}" placeholder="e.g. Set 2"></label>${btn("Save group", 'type="submit"')}</form></div>
+    <ul class="cl-list">${r.tasks.map((t) => `<li class="panel glass" data-state="${taskState({ ...t, result: t.result })}"><b>${esc(t.title)}</b> ${chip(taskState(t))}<span class="sub">${t.due ? `due ${esc(t.due)} · ` : ""}${t.result ? `${t.result.score}/${t.result.total}` : "not done"}</span>
+      ${t.result ? `<span class="cl-meter" role="img" aria-label="Score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}
+      ${t.missed.length ? `<details><summary>${t.missed.length} card${t.missed.length === 1 ? "" : "s"} missed</summary><ul>${t.missed.map((x) => `<li><b>${esc(x.front)}</b> → ${esc(x.back)}</li>`).join("")}</ul></details>` : ""}
+      <form data-fb="${esc(t.id)}" class="cl-inline"><label class="field"><span>Comment for ${esc(r.nick)}</span><input name="c" maxlength="500" value="${esc(t.comment || "")}" placeholder="Well done / try the second half again"></label>${btn("Save comment", 'type="submit"')}</form></li>`).join("") || `<li class="sub">Nothing set for this student yet.</li>`}</ul><p id="cl-rmsg" class="sub" aria-live="polite"></p></section>`;
+  view.querySelector("#cl-grpform").addEventListener("submit", async (e) => { e.preventDefault(); const x = await api.setGroup(studentId, view.querySelector("#cl-g").value.trim()); view.querySelector("#cl-rmsg").textContent = x?.ok ? "Group saved." : say(x); });
+  view.onclick = null;
+  view.addEventListener("submit", async (e) => { const f = e.target.closest("[data-fb]"); if (!f) return; e.preventDefault(); const x = await api.comment(f.dataset.fb, studentId, f.c.value.trim()); view.querySelector("#cl-rmsg").textContent = x?.ok ? "Comment saved. The student sees it next time they open their tasks." : say(x); });
+}
+
+// a quiz-style task: multiple choice made from the cards, marked here, sent as a score and the cards that were missed
+function runQuiz(view, api, token, m, task) {
+  const cards = task.cards.map((c, n) => ({ ...c, id: n })), built = buildQuestions(cards, { count: 10, style: "mixed" });
+  if (!built.questions.length) return runTask(view, api, token, m, { ...task, mode: "cards", cards: shuffle(task.cards).slice(0, 50) });
+  const qs = built.questions; let i = 0, score = 0, picked = null; const missed = [];
+  const draw = () => {
+    if (i >= qs.length) return finish();
+    const q = qs[i];
+    view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><p class="sub">Question ${i + 1} of ${qs.length}</p><p class="lg-big">${esc(q.prompt)}</p>
+      <div class="cl-opts">${q.options.map((o, k) => `<button type="button" class="btn btn-ghost pp-btn cl-opt${picked != null ? (k === q.answer ? " right" : k === picked ? " wrong" : "") : ""}" data-o="${k}"${picked != null ? " disabled" : ""}>${esc(o)}</button>`).join("")}</div>
+      ${picked != null ? `<p class="lg-answer" role="status">${picked === q.answer ? "Correct." : `Not quite. ${q.kind === "truefalse" ? esc(q.right) : esc(q.options[q.answer])}`}</p><p>${btn(i + 1 === qs.length ? "Finish" : "Next", "data-next", true)}</p>` : ""}</div></section>`;
+  };
+  const finish = async () => {
+    const r = await api.submit(token, task.id, score, qs.length, missed), good = score / qs.length >= 0.6;
+    view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${score} of ${qs.length}</p><p>${r?.ok ? "Sent to your teacher." : "Couldn't send that. Try again later."}</p><p>${btn("Back to my tasks", "data-back", true)}</p></div></section>`;
+    if (good) { cue("correct"); haptic("win"); confetti({ count: 100, y: 0.4 }); }
+  };
+  view.onclick = async (e) => {
+    const o = e.target.closest("[data-o]");
+    if (o && picked == null) { picked = Number(o.dataset.o); const q = qs[i], ok2 = picked === q.answer; if (ok2) score++; else missed.push(q.cardId); haptic(ok2 ? "good" : "tap"); draw(); }
+    else if (e.target.closest("[data-next]")) { i++; picked = null; draw(); }
+    else if (e.target.closest("[data-back]")) { const m2 = await api.mine(token); drawTasks(view, api, token, m2?.ok ? m2 : m); }
+  };
+  draw();
+}
+
 export function runTask(view, api, token, m, task) {
+  if (task.mode === "quiz") return runQuiz(view, api, token, m, task);
   const deck = shuffle(task.cards.map((c, n) => ({ ...c, n }))); let i = 0, knew = 0, shown = false; const missed = [];
   const draw = () => {
     if (i >= deck.length) return finish();

@@ -56,3 +56,11 @@ test("Google links: only docs.google.com document, slides and sheets with a real
   assert.equal(titleFrom(`attachment; filename*=UTF-8''Cell%20biology.txt`, "x"), "Cell biology"); assert.equal(titleFrom("", "Google Doc"), "Google Doc");
   const { isGoogleLink } = await import("../kit/notes/sources.js"); assert.ok(isGoogleLink(`https://docs.google.com/document/d/${id}/edit`)); assert.ok(!isGoogleLink("https://youtu.be/dQw4w9WgXcQ"));
 });
+
+test("pasted flashcards are noticed, ordinary notes are not", async () => {
+  const { looksLikeCards } = await import("../kit/notes/sources.js");
+  assert.equal(looksLikeCards("mitosis\tcell division\nosmosis\twater moving\nribosome\tmakes protein\nnucleus\tholds DNA"), true);
+  assert.equal(looksLikeCards("mitosis - cell division\nosmosis - water moving\nribosome - makes protein\nnucleus - holds DNA"), true);
+  assert.equal(looksLikeCards("Cells are the basic unit of life.\nThey contain organelles; each has a job.\nPlant cells have walls.\nAnimal cells do not."), false);
+  assert.equal(looksLikeCards("one - two\nthree - four"), false, "too short to be sure");
+});
