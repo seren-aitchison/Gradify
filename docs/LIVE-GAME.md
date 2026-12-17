@@ -34,4 +34,8 @@ If this ever needs to be tamper-proof (a graded quiz, a prize), it needs a serve
 
 ## Not built yet
 
-Teams, power-ups, sounds and music, true/false and typed-answer questions, saving a game's results, and a QR code for the join link.
+Teams, power-ups, background music, true/false and typed-answer questions, and saving a game's results.
+
+## Look, QR and sounds
+
+The screens use Gradify's own look (indigo, soft tiles, the brand tints for the answer shapes, light and dark), not game-show colours. The host's lobby shows a QR code of the join link (made on the device by `kit/wallet/qr.js`) beside the game code. The answer screen shows a drawing from `kit/ui/art.js` under the result: a tick for right, a flame for a streak, a target for wrong or too slow. Sounds are short Web Audio tones (`kit/live/sounds.js`, no files); they are on by default with a Sound on/off button on every game screen, remembered on that device, and browsers only play them after a first tap.

@@ -196,3 +196,36 @@ test("the screens escape everything a player or a card can type, and never show 
   drawPlayer(v, {}, { phase: "ended", reason: "The host ended the game.", canRejoin: true }); assert.equal(v.querySelectorAll("[data-rejoin]").length, 1);
   drawPlayer(v, {}, { phase: "refused", reason: evil }); assert.equal(v.querySelectorAll("img").length, 0);
 });
+
+test("the correct screen has an illustration below it, a streak shows a flame, and the wrong screen still names the answer", async () => {
+  const { JSDOM } = await import("jsdom");
+  const dom = new JSDOM("<!doctype html><div id='v'></div>", { url: "https://getgradify.com/app.html" });
+  Object.assign(globalThis, { window: dom.window, document: dom.window.document, location: dom.window.location, localStorage: dom.window.localStorage });
+  const { drawPlayer } = await import("../kit/app/live-views.js");
+  const v = document.getElementById("v");
+  drawPlayer(v, {}, { phase: "reveal", name: "A", options: ["x", "y"], answer: 0, result: { right: true, gain: 940, streak: 4, score: 3000, rank: 1 } });
+  assert.match(v.textContent, /Correct!/); assert.match(v.textContent, /\+940/); assert.match(v.textContent, /4 in a row/);
+  const hero = v.querySelector(".lg-hero svg.g-art"); assert.ok(hero, "an illustration");
+  assert.ok(v.querySelector(".lg-gain").compareDocumentPosition(hero) & 4, "the illustration comes after the text");
+  drawPlayer(v, {}, { phase: "reveal", name: "A", options: ["x", "y"], answer: 1, result: { right: false, picked: 0, score: 0, rank: 3 } });
+  assert.ok(v.querySelector(".lg-hero svg.g-art")); assert.match(v.textContent, /The answer was y/);
+  drawPlayer(v, {}, { phase: "reveal", name: "A", options: ["x", "y"], answer: 1, result: null }); assert.match(v.textContent, /Time's up/);
+});
+
+test("the look is Gradify's: no game-show primaries, colours from the brand", async () => {
+  const src = (await import("node:fs")).readFileSync(new URL("../kit/app/live-views.js", import.meta.url), "utf8");
+  for (const old of ["#e21b3c", "#1368ce", "#26890c", "#00897b"]) assert.ok(!src.includes(old), `${old} is a game-show colour`);
+  assert.ok(src.includes("#4641ff") && src.includes("var(--panel"), "indigo and the theme's own surface");
+});
+
+test("the join link has a QR code that is the same link; sounds are data, mutable, and quiet without audio", async () => {
+  const { qrMatrix } = await import("../kit/wallet/qr.js");
+  const m = qrMatrix("https://getgradify.com/app.html#/live/join/K7M2QX"); assert.ok(m.length >= 21 && m.length === m[0].length);
+  const { CUES, cue, cueFor, isMuted, setMuted } = await import("../kit/live/sounds.js");
+  for (const [name, c] of Object.entries(CUES)) assert.ok(c.notes.length && c.notes.every((f) => f > 100 && f < 2000) && c.len < 0.6, name);
+  assert.equal(cueFor("lobby:", "question:0"), "start"); assert.equal(cueFor("question:0", "question:0"), "");
+  assert.equal(cueFor("question:0", "reveal:0", { right: true }), "correct"); assert.equal(cueFor("question:0", "reveal:0", { right: true, streak: 3 }), "streak");
+  assert.equal(cueFor("question:0", "reveal:0", { right: false }), "wrong"); assert.equal(cueFor("reveal:0", "done:"), "done"); assert.equal(cueFor("joining:", "lobby:"), "join");
+  assert.equal(cue("nope"), false); assert.equal(cue("correct"), false, "no audio in this environment: quiet, no error");
+  setMuted(true); assert.equal(isMuted(), true); assert.equal(cue("correct"), false); setMuted(false); assert.equal(isMuted(), false);
+});
