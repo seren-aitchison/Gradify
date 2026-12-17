@@ -145,3 +145,14 @@ test("mock grades: boundaries are read from pasted text, a mark earns its grade,
   const s = gradeFor(parseBoundaries("9: 100, 8: 80"), 40, { total: 100, of: 50 }); assert.equal(s.grade, "8"); assert.equal(s.scaled, true, "a 50-mark mock halves a 100-mark paper's boundaries");
   assert.equal(gradeFor([], 5), null); assert.equal(minutesFor(0), 5); assert.equal(minutesFor(40), 40); assert.equal(clock(125), "2:05");
 });
+
+test("results become flashcards, notes and an Anki file", async () => {
+  const { cardsFrom, resultMarkdown, cardsTsv, actionsFor } = await import("../kit/ai/tools.js");
+  const sum = { title: "Cells", summary: "s", key_points: ["a"], key_terms: [{ term: "Mitosis", meaning: "Cell division" }, { term: "", meaning: "x" }] };
+  assert.deepEqual(cardsFrom("summarise", sum), [{ front: "What is Mitosis?", back: "Cell division", topic: "Cells" }]);
+  const exam = { title: "T", totalMarks: 2, questions: [{ question: "2+2?", marks: 1, options: ["3", "4"], answer: "4", explanation: "Add." }] };
+  assert.equal(cardsFrom("exam", exam)[0].back, "4. Add."); assert.match(resultMarkdown("exam", exam), /Answer: 4/);
+  assert.equal(cardsFrom("gaps", { missing: ["x"] }).length, 0, "no invented answers");
+  assert.equal(cardsTsv([{ front: "a\tb", back: "c\nd", topic: "My Topic" }]), "a b\tc d\tMy_Topic\n");
+  assert.deepEqual(actionsFor("gaps", { missing: ["x"] }), { cards: 0, notes: true, print: true });
+});

@@ -28,3 +28,13 @@ test("the function is off until switched on, needs a sign-in, and counts before 
   assert.ok(f.indexOf('TRANSCRIBE_ENABLED') < f.indexOf("auth.getUser()"), "off is decided before anything else");
   assert.ok(f.indexOf("transcribe_take") < f.indexOf('Deno.env.get("OPENAI_API_KEY")'), "the allowance is claimed before the provider is called"); assert.match(f, /transcribe_give_back/);
 });
+
+test("cancelling stops before the next piece is sent and keeps nothing", async () => {
+  const ctl = new AbortController(); let sent = 0;
+  await assert.rejects(transcribe(new Float32Array(RATE * PIECE_SECS * 3), async () => { sent++; ctl.abort(); return "x"; }, () => {}, ctl.signal), (e) => e.cancelled === true);
+  assert.equal(sent, 1);
+});
+test("record panel helpers", async () => {
+  const { clock, words } = await import("../kit/app/record-panel.js");
+  assert.equal(clock(83), "1:23"); assert.equal(clock(5), "0:05"); assert.equal(words("  one two\nthree "), 3); assert.equal(words(""), 0);
+});

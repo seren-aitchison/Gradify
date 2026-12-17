@@ -786,6 +786,7 @@ async function renderNew(arg) {
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
       <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,.mp3,.m4a,.wav,.mp4,.mov,.webm,audio/*,video/*,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, PowerPoints, text files and photos of notes · several at once</em></span></label>
       <ul class="src-list" id="srcs" hidden aria-label="Sources added"></ul><p class="sub" id="srcs-sum" aria-live="polite"></p>
+      <div id="rec" class="rec-host"></div><div id="rec-job" class="rec-host" hidden></div>
       <div class="yt-add"><label class="sr-only" for="yt-url">YouTube or Google Docs link</label><input id="yt-url" type="url" inputmode="url" placeholder="…or add a YouTube or Google Docs link" autocomplete="off"><button type="button" class="btn btn-ghost" id="yt-go"><span>Add link</span></button></div>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
@@ -828,13 +829,23 @@ async function renderNew(arg) {
     if (file.size > 400e6) return `${file.name} is too big. Cut it shorter and add the parts one at a time.`;
     status.textContent = `Reading the sound in ${file.name}…`;
     const { samples, seconds } = await AUD.decode(file);
-    if (seconds > AUD.MAX_MINUTES * 60) return `${file.name} is ${Math.round(seconds / 60)} minutes long. Recordings can be up to ${AUD.MAX_MINUTES} minutes each, and you can turn ${AUD.MAX_MINUTES} minutes into text a day. Cut it shorter, or paste a transcript.`;
-    const { callFunction } = await import("../data/functions.js");
-    const text = await AUD.transcribe(samples, async (blob, secs) => (await callFunction(store, "transcribe", { audio: await AUD.b64(blob), seconds: secs, language: "en" }, { fallback: "Couldn't turn the recording into text.", timeout: 120000 })).text || "", (i, n) => { status.textContent = `Turning ${file.name} into text… ${Math.min(i + 1, n)} of ${n}`; });
+    if (seconds > AUD.MAX_MINUTES * 60) return `${file.name} is ${Math.round(seconds / 60)} minutes long. Recordings can be up to ${AUD.MAX_MINUTES} minutes each, and you can turn ${AUD.MAX_MINUTES} minutes into text a day. Cut it shorter, or add the parts one at a time.`;
+    const { callFunction } = await import("../data/functions.js"), { transcriptPreview } = await import("./record-panel.js");
+    const job = $("#rec-job"), ctl = new AbortController(); job.hidden = false;
+    job.innerHTML = `<div class="rec-card"><p class="rec-row"><b id="rj-t">Turning ${esc(file.name)} into text…</b></p><div class="rec-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="rj-b" style="width:0%"></i></div><p class="rec-row"><button type="button" class="btn btn-ghost" id="rj-x">Cancel</button> <span class="sub">${Math.round(seconds / 60) || 1} min of sound. Cancelling keeps what you've used today.</span></p></div>`;
+    job.querySelector("#rj-x").onclick = () => ctl.abort();
+    let text;
+    try {
+      text = await AUD.transcribe(samples, async (blob, secs) => (await callFunction(store, "transcribe", { audio: await AUD.b64(blob), seconds: secs, language: "en" }, { fallback: "Couldn't turn the recording into text.", timeout: 120000 }))?.text || "",
+        (i, n) => { const pct = Math.round((i / n) * 100), bar = job.querySelector("#rj-b"); if (bar) { bar.style.width = `${pct}%`; bar.parentElement.setAttribute("aria-valuenow", String(pct)); } const t = job.querySelector("#rj-t"); if (t && n > 1) t.textContent = `Turning ${file.name} into text… part ${Math.min(i + 1, n)} of ${n}`; }, ctl.signal);
+    } catch (err) { job.hidden = true; job.innerHTML = ""; if (err?.cancelled) return `Cancelled. ${file.name} was not added.`; throw err; }
+    job.hidden = true; job.innerHTML = "";
     if (!text) return `Nothing could be heard in ${file.name}.`;
-    const src = { id: ++serial, kind: "audio", name: file.name, key: `${file.name}:${file.size}`, text, note: `Recording · ${Math.round(seconds / 60) || 1} min · ${text.split(/\s+/).length.toLocaleString("en-GB")} words, from speech so a few words may be wrong` };
-    const why = SRC.whyNot(sources, src); if (why) return why;
-    sources.push(src); return "";
+    // the text is shown for checking first; it is added only when the learner says so
+    transcriptPreview($("#rec-job"), { title: `Check the text from ${file.name}`, note: `${Math.round(seconds / 60) || 1} min · from speech, so fix any names or terms before you add it.`, text,
+      onAdd: (t) => { if (!t) return; const src = { id: ++serial, kind: "audio", name: file.name, key: `${file.name}:${file.size}`, text: t, note: `Recording · ${Math.round(seconds / 60) || 1} min · ${t.split(/\s+/).length.toLocaleString("en-GB")} words, from speech` }; const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; } sources.push(src); paintSources(); status.textContent = `${SRC.summary(sources)} ready.`; },
+      onDiscard: () => { status.textContent = "Recording not added."; } });
+    return "";
   }
   async function take(list) {
     const files = [...(list?.length === undefined ? [list] : list)].filter(Boolean); if (!files.length) return;
@@ -870,6 +881,7 @@ async function renderNew(arg) {
       sources.push(src); $("#yt-url").value = ""; paintSources(); status.textContent = `${SRC.summary(sources)} ready.`;
     } catch (err) { status.textContent = err.message || "Couldn't read that video."; }
   });
+  import("./record-panel.js").then(({ recordPanel }) => recordPanel($("#rec"), { onStatus: (m) => { status.textContent = m; }, onAdd: (t, secs) => { const src = { id: ++serial, kind: "audio", name: `Lecture ${new Date().toLocaleDateString("en-GB")}`, key: `rec:${Date.now()}`, text: t, note: `Recording · ${Math.max(1, Math.round(secs / 60))} min · ${t.split(/\s+/).length.toLocaleString("en-GB")} words, from speech` }; const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; } sources.push(src); paintSources(); status.textContent = `${SRC.summary(sources)} ready.`; } }));
   $("#yt-url").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("#yt-go").click(); } });
   $("#file").addEventListener("change", (e) => { take(e.target.files); e.target.value = ""; });
   const drop = $("#drop");

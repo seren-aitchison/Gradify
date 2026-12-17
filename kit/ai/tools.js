@@ -90,3 +90,46 @@ export function planIcs(plan, start = new Date()) {
   });
   return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Gradify//Study plan//EN", ...ev, "END:VCALENDAR"].join("\r\n") + "\r\n";
 }
+
+// ---------- what to do with a result: keep it as flashcards or notes, or take it with you ----------
+
+/** Flashcards a result can become: [{ front, back, topic? }]. Only what the material really gives:
+ *  a summary's key terms, an exam's questions with their answers, gaps in the notes as "what is …?" cards are NOT made (no answers). */
+export function cardsFrom(mode, r) {
+  const clean = (s, n = 500) => String(s ?? "").replace(/\s+/g, " ").trim().slice(0, n);
+  const out = [];
+  if (mode === "summarise") {
+    for (const t of r?.key_terms ?? []) if (clean(t.term)) out.push({ front: `What is ${clean(t.term, 120)}?`, back: clean(t.meaning, 1000), topic: clean(r.title, 80) });
+  } else if (mode === "exam") {
+    for (const q of r?.questions ?? []) out.push({ front: clean(q.question, 500), back: clean(`${q.answer}${q.explanation ? `. ${q.explanation}` : ""}`, 1500), topic: clean(r.title, 80) });
+  } else if (mode === "predict") {
+    for (const t of r?.topics ?? []) if (t.name) out.push({ front: `Likely exam topic: ${clean(t.name, 120)}. What do you need to know?`, back: clean(t.evidence, 800) || "Revise this topic.", topic: clean(r.exam, 80) });
+  }
+  return out.filter((c) => c.front && c.back);
+}
+
+/** The whole result as readable Markdown, for notes and for export. */
+export function resultMarkdown(mode, r) {
+  if (mode === "summarise") return notesMarkdown(r);
+  const o = [];
+  if (mode === "exam") {
+    o.push(`# ${r.title || "Practice test"}`, "", `Total: ${r.totalMarks ?? 0} marks`, "");
+    (r.questions ?? []).forEach((q, i) => { o.push(`${i + 1}. **${q.question}** [${q.marks}]`); (q.options ?? []).forEach((x, k) => o.push(`   ${String.fromCharCode(65 + k)}. ${x}`)); o.push(`   - Answer: ${q.answer}`, `   - ${q.explanation ?? ""}`, ""); });
+  } else if (mode === "predict") {
+    o.push(`# ${r.exam}`, "", `_${r.caveat}_`, "", "## Likely topics", ...(r.topics ?? []).map((t) => `- **${t.name}** (${t.weight}%, ${t.likelihood}): ${t.evidence}`), "", "## Plan");
+    for (const w of r.weeks ?? []) o.push(`### Week ${w.week}: ${w.focus}`, ...w.tasks.map((x) => `- ${x}`));
+  } else if (mode === "gaps") {
+    o.push("# What's missing from my notes", "", ...(r.missing?.length ? ["## Not in your notes", ...r.missing.map((x) => `- ${x}`), ""] : []), ...(r.thin?.length ? ["## Only touched on", ...r.thin.map((t) => `- **${t.point}**: ${t.what_is_missing}`), ""] : []), ...(r.next_steps?.length ? ["## Do next", ...r.next_steps.map((x, i) => `${i + 1}. ${x}`)] : []));
+  } else if (mode === "rewrite") o.push(String(r.text ?? ""));
+  else if (mode === "podcast") o.push(`# ${r.title}`, "", ...(r.turns ?? []).map((t) => `**${t.speaker === "B" ? "B" : "A"}:** ${t.text}`));
+  return `${o.join("\n").replace(/\n{3,}/g, "\n\n").trim()}\n`;
+}
+
+/** Flashcards as a tab-separated file Anki, Quizlet and Knowt all import (front, back, tag). */
+export function cardsTsv(cards) {
+  const cell = (s) => String(s ?? "").replace(/[\t\r\n]+/g, " ").trim();
+  return `${cards.map((c) => [cell(c.front), cell(c.back), cell(c.topic).replace(/\s+/g, "_")].join("\t")).join("\n")}\n`;
+}
+
+/** Which actions a result offers. */
+export const actionsFor = (mode, r) => ({ cards: cardsFrom(mode, r).length, notes: mode !== "rewrite" || !!r?.text, print: true });

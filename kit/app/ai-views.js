@@ -9,7 +9,7 @@ import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { upgradeLink } from "../data/functions.js";
 import { parseBoundaries, gradeFor, minutesFor, clock } from "../ai/grades.js";
-import { TOOLS, summarise, predict, makeExam, podcast, rewrite, gaps, markExam, examHtml, notesMarkdown, planIcs, speechTurns } from "../ai/tools.js";
+import { cardsFrom, resultMarkdown, cardsTsv, actionsFor, TOOLS, summarise, predict, makeExam, podcast, rewrite, gaps, markExam, examHtml, notesMarkdown, planIcs, speechTurns } from "../ai/tools.js";
 import { canListen, canSpeak, Podcast, LectureRecorder, VoiceQuiz, stopSpeaking } from "../ai/voice.js";
 
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -51,6 +51,10 @@ export async function renderAiTools(view, c, arg) {
     const act = e.target.closest("[data-act]")?.dataset.act; if (!act) return;
     if (act === "rec") { try { recorder = new LectureRecorder({ onText: (t) => { $("#text").value = t; $("#rec-state").textContent = ` Recording… ${t.split(/\s+/).length} words`; }, onError: (m) => { $("#rec-state").textContent = ` ${m}`; } }); recorder.start(); $("#kind").value = "lecture"; } catch (err) { $("#rec-state").textContent = ` ${err.message}`; } }
     if (act === "stoprec") { if (recorder) { $("#text").value = recorder.stop(); $("#rec-state").textContent = " Stopped. Press Summarise when you're ready."; } }
+    if (act === "keep-cards" || act === "keep-notes") return keep(act, tool, result, c, $("#keep-msg"));
+    if (act === "x-md") download(`${slug(result?.title || tool.name)}.md`, resultMarkdown(tool.mode, result), "text/markdown");
+    if (act === "x-anki") download(`${slug(result?.title || tool.name)}-flashcards.tsv`, cardsTsv(cardsFrom(tool.mode, result)), "text/tab-separated-values");
+    if (act === "x-print") { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>${esc(result?.title || tool.name)}</title><body style="font:16px/1.5 system-ui;max-width:720px;margin:24px auto"><pre style="white-space:pre-wrap;font:inherit">${esc(resultMarkdown(tool.mode, result))}</pre>`); w.document.close(); w.print(); } }
     if (act === "md") download("notes.md", notesMarkdown(result), "text/markdown");
     if (act === "ics") download("study-plan.ics", planIcs(result), "text/calendar");
     if (act === "copy") navigator.clipboard?.writeText(result.text);
@@ -67,12 +71,27 @@ export async function renderAiTools(view, c, arg) {
       const out = await RUN[tool.mode](c.store, payload);
       result = out.result; $("#ai-status").textContent = out.usage?.allowance ? `${out.usage.used} of ${out.usage.allowance} AI study tool uses this month.` : "";
       $("#ai-out").hidden = false;
-      if (tool.mode === "exam") return drawExam($("#ai-out"), result);
-      $("#ai-out").innerHTML = RESULT[tool.mode](result);
+      if (tool.mode === "exam") drawExam($("#ai-out"), result); else $("#ai-out").innerHTML = RESULT[tool.mode](result);
+      $("#ai-out").insertAdjacentHTML("beforeend", keepBar(tool.mode, result));
     } catch (err) {
       $("#ai-status").innerHTML = `${esc(err.message)}${upgradeLink(err)}`;
     }
   });
+}
+
+const slug = (s) => String(s ?? "notes").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "notes";
+/** the row under every result: keep it in Gradify, or take it away */
+function keepBar(mode, r) {
+  const a = actionsFor(mode, r);
+  return `<div class="panel glass ai-keep"><b>Keep this</b><p>${a.cards ? btn(`Save ${a.cards} flashcards`, 'data-act="keep-cards"', true) : ""} ${a.notes ? btn("Save as notes", 'data-act="keep-notes"') : ""}</p><p class="sub">Take it with you: ${btn("Markdown", 'data-act="x-md"')} ${a.cards ? btn("Anki / Quizlet file", 'data-act="x-anki"') : ""} ${btn("Print or PDF", 'data-act="x-print"')}</p><p id="keep-msg" class="sub" aria-live="polite"></p></div>`;
+}
+async function keep(act, tool, result, c, msg) {
+  try {
+    const title = String(result?.title || result?.exam || tool.name).slice(0, 80), cards = act === "keep-cards" ? cardsFrom(tool.mode, result) : [];
+    const doc = await c.store.addDocument({ title, site: c.site || null, file_name: null, pages: null, text: act === "keep-notes" ? resultMarkdown(tool.mode, result) : "" });
+    if (cards.length) await c.store.addCards(cards.map((k) => ({ document_id: doc.id, front: k.front, back: k.back, topic: k.topic, edited: true })));
+    msg.innerHTML = cards.length ? `Saved ${cards.length} flashcards to <b>${esc(title)}</b>. <a href="#/library">Open your library</a>` : `Saved as <b>${esc(title)}</b>. <a href="#/library">Open your library</a>`;
+  } catch { msg.textContent = "Couldn't save that. Try again, or download it instead."; }
 }
 
 function renderHub(view) {

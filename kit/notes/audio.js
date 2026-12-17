@@ -35,9 +35,10 @@ export async function decode(file) {
   finally { ctx.close?.(); }
 }
 /** Transcribe decoded samples piece by piece. `send(wavBlob, seconds)` → text. `onProgress(done, of)`. */
-export async function transcribe(samples, send, onProgress = () => {}) {
+export async function transcribe(samples, send, onProgress = () => {}, signal = null) {
   const ps = pieces(samples.length), texts = [];
   for (let i = 0; i < ps.length; i++) {
+    if (signal?.aborted) throw Object.assign(new Error("Cancelled."), { cancelled: true });
     onProgress(i, ps.length);
     const [a, b] = ps[i], wav = new Blob([wavBytes(samples.subarray(a, b))], { type: "audio/wav" });
     texts.push(await send(wav, Math.max(1, Math.ceil((b - a) / RATE))));
