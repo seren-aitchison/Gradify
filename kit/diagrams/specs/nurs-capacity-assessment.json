@@ -1,0 +1,75 @@
+{
+ "id": "nurs-capacity-assessment",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Capacity",
+ "title": "Assessing capacity under the MCA 2005",
+ "caption": "Start from the presumption of capacity. Only after all practicable help has failed, and the functional test shows the person cannot decide because of an impairment of the mind or brain, does the best interests process begin.",
+ "alt": "Decision tree: presume capacity unless there is reason to doubt it; take all practicable steps to help; apply the functional test; check the causative link; only then act in the person's best interests, by the least restrictive option.",
+ "description": [
+  "Question 1: is there a reason to doubt the person's capacity for this decision, now? If no, assume they have capacity (principle 1).",
+  "Question 2: have all practicable steps to help them decide been taken? If no, take them first (principle 2).",
+  "Question 3, the functional test: are they unable to understand, retain, use or weigh the information, or communicate their decision? If no, they have capacity, and an unwise decision doesn't change that.",
+  "Question 4, the causative link: is that inability because of an impairment of, or disturbance in the functioning of, the mind or brain? If no, they don't lack capacity under the Act.",
+  "If yes: they lack capacity for this decision. Act in their best interests, choosing the less restrictive option."
+ ],
+ "terms": [
+  "assumed to have capacity",
+  "all practicable steps",
+  "unwise decision",
+  "understand",
+  "retain",
+  "use or weigh",
+  "communicate",
+  "impairment of, or disturbance in the functioning of, the mind or brain",
+  "best interests",
+  "less restrictive",
+  "decision-specific"
+ ],
+ "start": "doubt",
+ "nodes": {
+  "doubt": {
+   "q": "Is there a reason to doubt the person's capacity for this decision, now? (Capacity is decision-specific.)",
+   "yes": "help",
+   "no": "presume"
+  },
+  "presume": {
+   "outcome": "Assume capacity (principle 1)",
+   "tone": "good"
+  },
+  "help": {
+   "q": "Have all practicable steps to help them decide been taken?",
+   "yes": "func",
+   "no": "dohelp"
+  },
+  "dohelp": {
+   "outcome": "Help them first (principle 2)",
+   "tone": "warn"
+  },
+  "func": {
+   "q": "Are they unable to understand, retain, use or weigh the information, or communicate their decision?",
+   "yes": "cause",
+   "no": "hascap",
+   "cite": "Functional test, s 3"
+  },
+  "hascap": {
+   "outcome": "They have capacity: respect the decision, even an unwise one",
+   "tone": "good"
+  },
+  "cause": {
+   "q": "Is that because of an impairment of, or disturbance in, the mind or brain?",
+   "yes": "lacks",
+   "no": "notmca",
+   "cite": "A Local Authority v JB [2021] UKSC 52"
+  },
+  "notmca": {
+   "outcome": "They don't lack capacity under the Act",
+   "tone": "neutral"
+  },
+  "lacks": {
+   "outcome": "Lacks capacity for this decision: act in their best interests, by the less restrictive option",
+   "tone": "bad"
+  }
+ }
+}

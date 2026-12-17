@@ -72,5 +72,22 @@
     }
    ]
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Microbiology",
+   "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Principles of microbiology",
+   "unit": "u08"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Microbiology for pharmacists",
+   "unit": "u11"
+  }
  ]
 }

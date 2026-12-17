@@ -26,5 +26,12 @@
    "id": "closesLoop",
    "text": "the last step leads back to the first"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Fluid balance",
+   "unit": "u02"
+  }
  ]
 }

@@ -53,5 +53,12 @@
    "from": "c2",
    "to": "c3"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Adaptive immunity",
+   "unit": "u01"
+  }
  ]
 }

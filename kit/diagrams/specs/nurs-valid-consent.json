@@ -1,0 +1,61 @@
+{
+ "id": "nurs-valid-consent",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Consent",
+ "title": "Is this consent valid?",
+ "caption": "Consent is valid only when all three elements are there. A signature on a form is evidence of consent, not the consent itself, and the person can withdraw it at any time.",
+ "alt": "Decision tree with three questions: does the person have capacity for this decision now, are they choosing freely, and have they been told the material risks and reasonable alternatives? A no at any step means the consent is not valid.",
+ "description": [
+  "Question 1: does the person have capacity to make this decision at this time? If no, consent is not valid.",
+  "Question 2: is the choice voluntary, free from undue pressure or coercion? If no, consent is not valid.",
+  "Question 3: are they informed of what is proposed, why, the material risks and the reasonable alternatives, including doing nothing (Montgomery)? If no, give that information first.",
+  "If all three are yes, the consent is valid. It can be verbal, written or implied, and can be withdrawn at any time."
+ ],
+ "terms": [
+  "capacity",
+  "voluntary",
+  "undue pressure or coercion",
+  "material risks",
+  "reasonable alternatives",
+  "doing nothing",
+  "withdrawn at any time",
+  "implied"
+ ],
+ "start": "cap",
+ "nodes": {
+  "cap": {
+   "q": "Does the person have capacity to make this decision at this time?",
+   "yes": "vol",
+   "no": "nocap"
+  },
+  "nocap": {
+   "outcome": "Not valid consent: capacity is missing",
+   "tone": "bad"
+  },
+  "vol": {
+   "q": "Is the choice voluntary, free from undue pressure or coercion?",
+   "yes": "inf",
+   "no": "novol"
+  },
+  "novol": {
+   "outcome": "Not valid consent: it was not freely given",
+   "tone": "bad"
+  },
+  "inf": {
+   "q": "Do they understand what is proposed and why, the material risks and the reasonable alternatives, including doing nothing?",
+   "yes": "ok",
+   "no": "noinf",
+   "cite": "Montgomery v Lanarkshire Health Board [2015] UKSC 11"
+  },
+  "noinf": {
+   "outcome": "Not yet valid: give the information first",
+   "tone": "warn"
+  },
+  "ok": {
+   "outcome": "Valid consent: verbal, written or implied, and it can be withdrawn at any time",
+   "tone": "good"
+  }
+ }
+}

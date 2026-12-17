@@ -16,6 +16,7 @@ H: Oxygen transport
 P: About 98% of oxygen in blood is bound to **haemoglobin**. The **oxygen–haemoglobin dissociation curve** is sigmoid: on the flat upper part, saturations stay high despite falls in PaO_{2}; on the steep part, small falls in PaO_{2} cause large falls in saturation.
 - **Right shift** (oxygen released more easily): raised CO_{2}, raised H^{+} (acidosis), raised temperature, raised 2,3-DPG. This is the **Bohr effect** and helps unload oxygen in active tissues.
 - **Left shift**: the opposite, and with fetal haemoglobin and carbon monoxide.
+D: bio-oxygen-dissociation
 H: Normal blood gases (on air)
 - pH 7.35–7.45; PaO_{2} about 10–13 kPa; PaCO_{2} about 4.7–6.0 kPa; bicarbonate about 22–26 mmol/L. Reference ranges vary between laboratories.
 X: Reading a blood gas.

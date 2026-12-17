@@ -1,0 +1,57 @@
+{
+ "id": "nurs-safeguarding-response",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Safeguarding",
+ "title": "Responding to a disclosure of abuse",
+ "caption": "Your job is to keep the person safe, listen and pass the concern on promptly, not to investigate. You don't need proof to raise a concern.",
+ "alt": "Five steps in order: make sure the person is safe, listen without leading and record their words, don't promise secrecy, report to the safeguarding lead, and preserve evidence.",
+ "description": [
+  "Make sure the person is safe and get emergency help if needed.",
+  "Listen; don't investigate or lead. Record what was said in the person's words, with date, time and who was present.",
+  "Don't promise to keep it secret.",
+  "Report promptly to the safeguarding lead or through the local procedure.",
+  "Preserve evidence where relevant."
+ ],
+ "terms": [
+  "safe",
+  "emergency help",
+  "Listen",
+  "investigate",
+  "in the person's words",
+  "promise to keep it secret",
+  "safeguarding lead",
+  "Preserve evidence"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Make safe",
+  "Listen and record",
+  "No secrecy",
+  "Report",
+  "Preserve evidence"
+ ],
+ "steps": [
+  {
+   "label": "Make safe",
+   "note": "emergency help if needed"
+  },
+  {
+   "label": "Listen and record",
+   "note": "don't lead; the person's own words, date, time"
+  },
+  {
+   "label": "No secrecy",
+   "note": "don't promise to keep it secret"
+  },
+  {
+   "label": "Report",
+   "note": "promptly, to the safeguarding lead"
+  },
+  {
+   "label": "Preserve evidence",
+   "note": "where relevant"
+  }
+ ]
+}

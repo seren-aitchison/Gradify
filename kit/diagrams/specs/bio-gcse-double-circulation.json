@@ -38,5 +38,12 @@
    "id": "twice",
    "text": "two circuits: blood passes through the heart twice"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Cardiovascular system",
+   "unit": "u02"
+  }
  ]
 }

@@ -116,5 +116,17 @@
    "mode": "AR",
    "value": "Aa"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Genetics and genomics",
+   "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Patterns of inheritance in clinical genetics",
+   "unit": "u01"
+  }
  ]
 }

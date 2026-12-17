@@ -1,0 +1,57 @@
+{
+ "id": "nurs-proctor-functions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Clinical supervision",
+ "title": "Proctor's three functions of supervision",
+ "caption": "Good clinical supervision does all three: it checks standards, builds skills and supports the supervisee. Restorative supervision is the part most often squeezed out by time pressure.",
+ "alt": "Three boxes side by side: normative (standards and accountability), formative (learning and skills) and restorative (support and wellbeing).",
+ "description": [
+  "Normative: standards, accountability and quality of practice.",
+  "Formative: learning and developing skills.",
+  "Restorative: support, wellbeing and managing the emotional impact of work."
+ ],
+ "terms": [
+  "Normative",
+  "Formative",
+  "Restorative",
+  "standards",
+  "accountability",
+  "developing skills",
+  "wellbeing",
+  "emotional impact"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "expect": [
+  "Normative",
+  "Formative",
+  "Restorative"
+ ],
+ "blocks": [
+  {
+   "label": "Normative",
+   "col": 0,
+   "row": 0,
+   "note": "Standards, accountability, quality of practice",
+   "colour": "a1"
+  },
+  {
+   "label": "Formative",
+   "col": 1,
+   "row": 0,
+   "note": "Learning and developing skills",
+   "colour": "a5"
+  },
+  {
+   "label": "Restorative",
+   "col": 2,
+   "row": 0,
+   "note": "Support, wellbeing, the emotional impact of work",
+   "colour": "good"
+  }
+ ]
+}

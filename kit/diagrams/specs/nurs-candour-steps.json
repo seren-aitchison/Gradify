@@ -1,0 +1,48 @@
+{
+ "id": "nurs-candour-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Duty of candour",
+ "title": "When something goes wrong: the professional duty of candour",
+ "caption": "Four things the person (or their family or advocate) is owed when care goes wrong. An apology is not an admission of legal liability.",
+ "alt": "A chain of four steps: tell the person, apologise, offer an appropriate remedy or support, and explain fully the short and long-term effects.",
+ "description": [
+  "Tell the person, or where appropriate their advocate, carer or family.",
+  "Apologise.",
+  "Offer an appropriate remedy or support.",
+  "Explain fully the short and long-term effects."
+ ],
+ "terms": [
+  "tell the person",
+  "apologise",
+  "remedy or support",
+  "short and long-term effects",
+  "admission of legal liability"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Tell",
+  "Apologise",
+  "Offer a remedy",
+  "Explain the effects"
+ ],
+ "steps": [
+  {
+   "label": "Tell",
+   "note": "the person, or their advocate, carer or family"
+  },
+  {
+   "label": "Apologise",
+   "note": "not an admission of liability"
+  },
+  {
+   "label": "Offer a remedy",
+   "note": "an appropriate remedy or support"
+  },
+  {
+   "label": "Explain the effects",
+   "note": "short and long term, fully"
+  }
+ ]
+}

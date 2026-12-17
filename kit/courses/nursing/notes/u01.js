@@ -169,6 +169,7 @@ H: The four themes
 - **Practise effectively**: always practise in line with the best available evidence; communicate clearly; work cooperatively; share skills and knowledge; keep clear and accurate records; be accountable for decisions to delegate; complete necessary training.
 - **Preserve safety**: recognise and work within the limits of competence; be open and candid about mistakes; act without delay if a person is at risk; raise and escalate concerns; advise on, prescribe, supply or administer medicines within competence and the law; manage risk.
 - **Promote professionalism and trust**: uphold the reputation of the profession; uphold your position as a registered professional; fulfil registration requirements; cooperate with investigations and audits; respond to complaints; provide leadership.
+D: nurs-nmc-code-themes
 H: How it is used
 - Shapes everyday practice and decisions.
 - Forms the basis of revalidation reflections.
@@ -200,6 +201,7 @@ H: The seven platforms
 H: The annexes
 - **Annexe A: communication and relationship management skills.**
 - **Annexe B: nursing procedures**: assessment skills and the procedures nurses must be able to carry out safely by the point of registration.
+D: nurs-seven-platforms
 H: How they are assessed
 P: Students are assessed in practice by practice assessors and academic assessors, supported by practice supervisors, under the NMC Standards for student supervision and assessment. Programmes include at least 2,300 hours of practice learning and 2,300 hours of theory; the NMC allows some practice learning to take place in simulation.
 K: The platforms describe the nurse at the point of registration. After registration, competence is maintained through CPD and revalidation and extended through further training.
@@ -223,6 +225,7 @@ H: The four arenas of accountability
 - **Legal (civil)**: to patients, through the law of negligence.
 - **Legal (criminal)**: to society, through the criminal courts.
 - **Employment**: to the employer, through the contract of employment and local policies.
+D: nurs-accountability-arenas
 H: Responsibility and accountability
 - **Responsibility**: being given a task or duty.
 - **Accountability**: answering for how it was done, and for the decision to do it or delegate it.
@@ -278,6 +281,7 @@ H: The professional duty (UK-wide)
 - When something goes wrong: tell the person (or, where appropriate, their advocate, carer or family); apologise; offer an appropriate remedy or support; explain fully the short and long-term effects.
 - Be open and honest with colleagues and employers, take part in reviews and investigations, and report incidents and near misses.
 - Don't try to stop someone raising concerns.
+D: nurs-candour-steps
 H: The statutory duty for organisations (differs by nation)
 - **England**: regulation 20 of the Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, enforced by the CQC.
 - **Scotland**: Health (Tobacco, Nicotine etc. and Care) (Scotland) Act 2016.
@@ -308,6 +312,7 @@ H: Elements of valid consent
 - **Informed**: the person understands what is proposed, why, the material risks, the reasonable alternatives (including doing nothing).
 H: Information and Montgomery
 P: Montgomery v Lanarkshire Health Board [2015] UKSC 11 replaced the doctor-centred Bolam approach to risk disclosure. A professional must take reasonable care to ensure the person is aware of any material risks and of reasonable alternatives. A risk is material if a reasonable person in the patient's position would attach significance to it, or the professional knows (or should know) this patient would.
+D: nurs-valid-consent
 H: Forms of consent
 - Verbal, written or implied (for example, holding out an arm for a blood pressure check).
 - Written consent is evidence of consent, not consent itself. Consent is a process and can be withdrawn at any time.
@@ -347,6 +352,7 @@ H: Assessing capacity (MCA)
 - **Functional test** (s 3): can the person understand the relevant information, retain it long enough, use or weigh it, and communicate their decision (by any means)?
 - **Causative link** (s 2): is any inability because of an impairment of, or disturbance in the functioning of, the mind or brain? The Supreme Court has said the functional question should usually be asked first (A Local Authority v JB [2021] UKSC 52).
 - Capacity is decision-specific and time-specific.
+D: nurs-capacity-assessment
 H: When a person lacks capacity (MCA)
 - **Best interests** (s 4): consider the person's past and present wishes, feelings, beliefs and values; consult carers, family, and anyone named; don't make assumptions based on age, appearance or condition.
 - Valid **lasting powers of attorney** and **advance decisions to refuse treatment** must be respected.
@@ -379,6 +385,7 @@ H: When information can be shared
 - **Required by law**: for example, a court order, notifiable diseases, or specific statutory duties.
 - **In the public interest**: to prevent serious harm to the person or others, or serious crime, where the risk outweighs the duty of confidence.
 - **Safeguarding**: sharing to protect a child or adult at risk is lawful and expected; follow local procedures.
+D: nurs-sharing-information
 H: Practical confidentiality
 - Don't discuss patients where you can be overheard; lock screens; take care with handover sheets; check identity before giving information by phone.
 K: The duty to share information can be as important as the duty to protect it (Caldicott Principle 7). Don't let confidentiality stop you sharing to keep someone safe.
@@ -536,6 +543,7 @@ H: Before delegating, check
 - **Communication**: are instructions clear, including what to report and when?
 - **Supervision**: what level is needed, and is it available?
 - **Review**: how will you check the outcome?
+D: nurs-delegation-checks
 H: The delegatee's responsibility
 P: The person who accepts a task is responsible for carrying it out properly and for saying if they are not competent. Healthcare support workers are accountable to their employer and, in some nations, follow a code of conduct for support workers.
 K: You can delegate a task, never your accountability for the decision to delegate it or for the person's overall care.
@@ -585,6 +593,7 @@ H: Proctor's model: three functions
 - **Normative**: standards, accountability, and quality of practice.
 - **Formative**: learning and developing skills.
 - **Restorative**: support, wellbeing and managing the emotional impact of work.
+D: nurs-proctor-functions
 H: Forms
 - One-to-one, group, peer, and team supervision.
 - In England, **Professional Nurse Advocates** deliver restorative supervision using the A-EQUIP model.
@@ -616,6 +625,7 @@ H: Models
 - **Driscoll**: What? So what? Now what?
 - **Johns' model**: structured cues for deeper reflection, including ethics and personal knowing.
 - **Rolfe et al.**: What? So what? Now what?, with prompts at each stage.
+D: nurs-gibbs-cycle
 H: Writing a good reflection
 - Describe briefly, then spend most of the words on analysis: why did it happen, what does the evidence or the Code say, what were the alternatives?
 - Link to the NMC Code themes (required for revalidation reflective accounts).
@@ -647,6 +657,7 @@ H: Steps
 - **Appraise**: judge quality and relevance using tools such as CASP checklists.
 - **Apply**: integrate with expertise and the person's preferences.
 - **Assess**: evaluate the outcome and audit practice.
+D: nurs-ebp-steps
 H: Hierarchies and sources
 - Systematic reviews and meta-analyses of randomised controlled trials sit at the top for questions about effectiveness; qualitative research is best for questions about experience.
 - National guidance: NICE (England, used in Wales and Northern Ireland with endorsement), the Scottish Intercollegiate Guidelines Network (SIGN) and Healthcare Improvement Scotland.
@@ -737,6 +748,7 @@ H: What to do
 - Don't promise to keep it secret.
 - Report to the safeguarding lead or through your local procedure promptly.
 - Preserve evidence where relevant.
+D: nurs-safeguarding-response
 K: You don't need proof to raise a concern. Report what you have seen or been told, and let the process decide.
 Q: Name four types of adult abuse under the Care Act guidance. | Any four of: physical, sexual, psychological, financial, domestic, modern slavery, discriminatory, organisational, neglect, self-neglect.
 Q: Should a nurse promise to keep a disclosure secret? | No. Explain that they may need to share it to keep the person or others safe.
@@ -817,6 +829,7 @@ H: The four principles (Beauchamp and Childress)
 - **Beneficence**: act for the person's good.
 - **Non-maleficence**: avoid causing harm.
 - **Justice**: fairness in the distribution of resources, risks and care.
+D: nurs-four-principles
 H: Other approaches
 - **Deontology**: duties and rules matter, regardless of outcome (for example, always tell the truth).
 - **Consequentialism**: the right act produces the best overall outcome.

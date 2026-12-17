@@ -23,6 +23,21 @@
    "course": "biology",
    "unit": "u15",
    "lesson": "T cells, B cells and antibodies"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Immune system",
+   "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Adaptive immunity",
+   "unit": "u01"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Vaccination and immunisation",
+   "unit": "u08"
   }
  ],
  "range": {
@@ -96,7 +111,7 @@
     35
    ],
    "x": 14,
-   "y": 1.0,
+   "y": 1,
    "name": "primary response: the antibody level peaks about two weeks after the first exposure"
   },
   {

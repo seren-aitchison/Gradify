@@ -1,0 +1,66 @@
+{
+ "id": "nurs-four-principles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Ethical decision-making",
+ "title": "The four principles of biomedical ethics",
+ "caption": "Beauchamp and Childress's four principles often pull against each other: respecting a refusal (autonomy) can conflict with acting for the person's good (beneficence). Naming the principles in tension is the first step to a defensible decision.",
+ "alt": "Four boxes: autonomy, beneficence, non-maleficence and justice, each with what it asks of the nurse.",
+ "description": [
+  "Autonomy: respect people's right to make their own decisions.",
+  "Beneficence: act for the person's good.",
+  "Non-maleficence: avoid causing harm.",
+  "Justice: fairness in the distribution of resources, risks and care."
+ ],
+ "terms": [
+  "Beauchamp and Childress",
+  "Autonomy",
+  "Beneficence",
+  "Non-maleficence",
+  "Justice",
+  "own decisions",
+  "avoid causing harm",
+  "fairness"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "expect": [
+  "Autonomy",
+  "Beneficence",
+  "Non-maleficence",
+  "Justice"
+ ],
+ "blocks": [
+  {
+   "label": "Autonomy",
+   "col": 0,
+   "row": 0,
+   "note": "Respect people's right to make their own decisions",
+   "colour": "a1"
+  },
+  {
+   "label": "Beneficence",
+   "col": 1,
+   "row": 0,
+   "note": "Act for the person's good",
+   "colour": "good"
+  },
+  {
+   "label": "Non-maleficence",
+   "col": 0,
+   "row": 1,
+   "note": "Avoid causing harm",
+   "colour": "a3"
+  },
+  {
+   "label": "Justice",
+   "col": 1,
+   "row": 1,
+   "note": "Fairness in resources, risks and care",
+   "colour": "a4"
+  }
+ ]
+}

@@ -483,7 +483,7 @@ function radial(spec, W, narrow) {
     return { s, H: B.cy + B.h / 2 + 14 };
   }
   if (cross && narrow) {
-    const T = arm(arms.find((a) => a.dir === "top"), W / 2, y0, W - 80, 0), w3 = (W - 16 - 20) / 3;
+    const T = arm(arms.find((a) => a.dir === "top"), W / 2, y0, W - 80, 0), w3 = (W - 16 - 56) / 3;
     const cy0 = y0 + T.h + 28, lA = arms.find((a) => a.dir === "left"), rA = arms.find((a) => a.dir === "right");
     const Hh = hub(W / 2, cy0, w3 + 8), L = arm(lA, 8 + w3 / 2, cy0, w3, 1), Rr = arm(rA, W - 8 - w3 / 2, cy0, w3, 2), B = arm(arms.find((a) => a.dir === "bottom"), W / 2, cy0 + Math.max(Hh.h, L.h, Rr.h) + 28, W - 80, 3);
     const rowH = Math.max(Hh.h, L.h, Rr.h);

@@ -1,0 +1,23 @@
+// nursing visual plan, u01: written by scripts/diagrams/nursing/u01.py (see kit/diagrams/plans/nursing.mjs).
+export const PLAN = [
+  ["u01-01", null, "an overview of the nurse's role: the later lessons carry the diagrams"],
+  ["u01-02", null, "history told as a narrative; a timeline would repeat the text without adding a relationship"],
+  ["u01-03", null, "a definitions lesson; the regulator and professional bodies are drawn in u01-05"],
+  ["u01-04", null, "professional identity is reflective; no structure or process to draw"],
+  ["u01-06", "blocks", "nurs-nmc-code-themes", "The four themes of the NMC Code"],
+  ["u01-07", "blocks", "nurs-seven-platforms", "The seven platforms and two annexes"],
+  ["u01-08", "radial", "nurs-accountability-arenas", "Four arenas of accountability"],
+  ["u01-10", "process", "nurs-candour-steps", "When something goes wrong: the professional duty of candour"],
+  ["u01-11", "decision-tree", "nurs-valid-consent", "Is this consent valid?"],
+  ["u01-12", "decision-tree", "nurs-capacity-assessment", "Assessing capacity under the MCA 2005"],
+  ["u01-13", "radial", "nurs-sharing-information", "Four lawful routes to sharing confidential information"],
+  ["u01-18", "blocks", "nurs-delegation-checks", "Six checks before you delegate"],
+  ["u01-20", "blocks", "nurs-proctor-functions", "Proctor's three functions of supervision"],
+  ["u01-21", "process", "nurs-gibbs-cycle", "Gibbs' reflective cycle"],
+  ["u01-22", "process", "nurs-ebp-steps", "Five steps of evidence-based practice"],
+  ["u01-25", "process", "nurs-safeguarding-response", "Responding to a disclosure of abuse"],
+  ["u01-26", null, "a list of strategies; the text is clearer than boxes"],
+  ["u01-27", null, "advocacy is taught through cases, not a process"],
+  ["u01-28", "blocks", "nurs-four-principles", "The four principles of biomedical ethics"],
+  ["u01-30", null, "revalidation requirements are a checklist best kept as text"],
+];

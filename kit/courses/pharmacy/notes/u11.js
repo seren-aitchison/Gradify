@@ -14,6 +14,7 @@ H: Classifying bacteria
 - **Gram-negative**: E. coli and other coliforms, Pseudomonas, Haemophilus, Neisseria.
 - **Atypical** organisms (Mycoplasma, Chlamydia, Legionella) lack a typical cell wall, so beta-lactams don't work on them.
 - **Anaerobes** (such as Bacteroides and Clostridioides) live without oxygen and are treated with drugs like metronidazole.
+D: bio-gram-walls
 H: Identification and resistance
 - Take samples (blood, urine, sputum, swabs) before starting antibiotics where possible, then adjust treatment to culture results.
 - Resistant organisms: MRSA (meticillin-resistant Staphylococcus aureus), ESBL-producing coliforms (resistant to many beta-lactams), carbapenemase-producing Enterobacterales (CPE), and vancomycin-resistant enterococci.
@@ -89,6 +90,7 @@ H: How resistance arises
 - Mutation and gene transfer (plasmids) let bacteria produce enzymes (such as beta-lactamases), change targets, pump drugs out or block entry.
 - Antibiotic use, especially unnecessary or broad-spectrum use, selects resistant organisms.
 - Resistance spreads between people, animals and the environment ("One Health"), through poor infection control and global travel.
+D: bio-resistance-selection
 H: Reducing AMR
 - Prescribe antibiotics only when needed, with the narrowest effective spectrum and shortest effective duration.
 - Infection prevention: hand hygiene, vaccination, sanitation.

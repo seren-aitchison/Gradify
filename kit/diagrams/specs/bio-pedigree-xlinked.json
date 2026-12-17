@@ -104,6 +104,11 @@
    "course": "biology",
    "unit": "u15",
    "lesson": "Sex linkage and X-linked disorders"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Patterns of inheritance in clinical genetics",
+   "unit": "u01"
   }
  ]
 }

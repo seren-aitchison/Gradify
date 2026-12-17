@@ -489,6 +489,15 @@ function treeChecks(spec, lessonText = "") {
   const key = (c) => c.split(/[[(;,]/)[0].trim().split(" v ")[0];
   const missing = cites.filter((c) => !lessonText.includes(key(c)));
   out.push(check("every authority cited on the diagram is in the lesson", !missing.length, missing.length ? `not in the lesson: ${missing.join("; ")}` : `${cites.length} citations found in the lesson text`));
+  // the drawing follows "yes" down the page and shows each "no" as an outcome beside its question, so a question on a
+  // "no" branch would be drawn as a dead end
+  const deadEnds = Object.entries(N).filter(([, n]) => n.no && N[n.no] && !N[n.no].outcome).map(([k]) => k);
+  out.push(check("every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)", !deadEnds.length, deadEnds.join(", ")));
+  if (spec.terms?.length) {
+    const norm = (s) => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[–—−]/g, "-").replace(/\s+/g, " ");
+    const t = norm(lessonText), miss = spec.terms.filter((x) => !t.includes(norm(x)));
+    out.push(check("every term on the diagram is in the lesson", !miss.length, miss.length ? `not in the lesson: ${miss.join("; ")}` : `${spec.terms.length} terms found in the lesson text`));
+  }
   return out;
 }
 

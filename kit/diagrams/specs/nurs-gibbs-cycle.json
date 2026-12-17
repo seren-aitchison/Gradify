@@ -1,0 +1,65 @@
+{
+ "id": "nurs-gibbs-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Reflective practice",
+ "title": "Gibbs' reflective cycle",
+ "caption": "Six stages that return to the start: the next experience is met with the action plan from the last one. Keep the description short and spend most of the words on analysis.",
+ "alt": "A cycle of six stages: description, feelings, evaluation, analysis, conclusion, action plan, then back to description.",
+ "description": [
+  "Description: what happened, briefly.",
+  "Feelings: what you were thinking and feeling.",
+  "Evaluation: what was good and bad about it.",
+  "Analysis: why it happened, what the evidence or the Code says, and the alternatives.",
+  "Conclusion: what else you could have done.",
+  "Action plan: what you'll do next time, and how you'll know it worked."
+ ],
+ "terms": [
+  "Gibbs",
+  "description",
+  "feelings",
+  "evaluation",
+  "analysis",
+  "conclusion",
+  "action plan",
+  "alternatives"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "Gibbs (1988)",
+ "expect": [
+  "Description",
+  "Feelings",
+  "Evaluation",
+  "Analysis",
+  "Conclusion",
+  "Action plan"
+ ],
+ "steps": [
+  {
+   "label": "Description",
+   "note": "what happened, briefly"
+  },
+  {
+   "label": "Feelings",
+   "note": "what you thought and felt"
+  },
+  {
+   "label": "Evaluation",
+   "note": "what went well or badly"
+  },
+  {
+   "label": "Analysis",
+   "note": "why: evidence, the Code, alternatives"
+  },
+  {
+   "label": "Conclusion",
+   "note": "what else you could have done"
+  },
+  {
+   "label": "Action plan",
+   "note": "specific changes, and how you'll know"
+  }
+ ]
+}

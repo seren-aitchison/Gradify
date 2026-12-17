@@ -37,5 +37,12 @@
    "outcome": "Too cold: shivering, vasoconstriction, hairs raised, more metabolism",
    "tone": "bad"
   }
- }
+ },
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Temperature regulation",
+   "unit": "u02"
+  }
+ ]
 }

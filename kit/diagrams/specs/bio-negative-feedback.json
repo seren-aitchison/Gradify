@@ -77,5 +77,17 @@
    "from": "f3",
    "to": "f4"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Homeostasis",
+   "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Homeostasis and negative feedback",
+   "unit": "u01"
+  }
  ]
 }

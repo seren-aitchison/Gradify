@@ -1,0 +1,94 @@
+{
+ "id": "nurs-seven-platforms",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "The seven NMC platforms",
+ "title": "The seven platforms and two annexes",
+ "caption": "The proficiency standards describe the nurse at the point of registration: seven platforms of practice, with the communication skills and procedures in two annexes.",
+ "alt": "Eight boxes in two rows: platforms 1 to 7, from being an accountable professional to coordinating care, and a box for annexes A and B.",
+ "description": [
+  "Platform 1: being an accountable professional.",
+  "Platform 2: promoting health and preventing ill health.",
+  "Platform 3: assessing needs and planning care.",
+  "Platform 4: providing and evaluating care.",
+  "Platform 5: leading and managing nursing care and working in teams.",
+  "Platform 6: improving safety and quality of care.",
+  "Platform 7: coordinating care.",
+  "Annexe A covers communication and relationship management skills; annexe B covers nursing procedures."
+ ],
+ "terms": [
+  "Being an accountable professional",
+  "Promoting health and preventing ill health",
+  "Assessing needs and planning care",
+  "Providing and evaluating care",
+  "Leading and managing nursing care",
+  "Improving safety and quality of care",
+  "Coordinating care",
+  "Annexe A",
+  "Annexe B",
+  "nursing procedures"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 112,
+ "blocks": [
+  {
+   "label": "1 Being an accountable professional",
+   "col": 0,
+   "row": 0,
+   "note": "values, accountability, lifelong learning",
+   "colour": "a1"
+  },
+  {
+   "label": "2 Promoting health and preventing ill health",
+   "col": 1,
+   "row": 0,
+   "note": "public health, wider determinants",
+   "colour": "good"
+  },
+  {
+   "label": "3 Assessing needs and planning care",
+   "col": 2,
+   "row": 0,
+   "note": "person-centred assessment",
+   "colour": "a5"
+  },
+  {
+   "label": "4 Providing and evaluating care",
+   "col": 3,
+   "row": 0,
+   "note": "evidence-based care, evaluated",
+   "colour": "a5"
+  },
+  {
+   "label": "5 Leading and managing nursing care",
+   "col": 0,
+   "row": 1,
+   "note": "delegation, supervision, teams",
+   "colour": "a4"
+  },
+  {
+   "label": "6 Improving safety and quality of care",
+   "col": 1,
+   "row": 1,
+   "note": "risk, quality improvement, incidents",
+   "colour": "a3"
+  },
+  {
+   "label": "7 Coordinating care",
+   "col": 2,
+   "row": 1,
+   "note": "across services and settings",
+   "colour": "a2"
+  },
+  {
+   "label": "Annexe A and Annexe B",
+   "col": 3,
+   "row": 1,
+   "note": "communication skills; nursing procedures",
+   "colour": "a1"
+  }
+ ]
+}

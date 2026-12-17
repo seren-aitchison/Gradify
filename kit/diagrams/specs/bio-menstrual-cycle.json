@@ -145,5 +145,17 @@
    ],
    "name": "progesterone is low before ovulation"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Reproductive system",
+   "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "The menstrual cycle and its disorders",
+   "unit": "u11"
+  }
  ]
 }

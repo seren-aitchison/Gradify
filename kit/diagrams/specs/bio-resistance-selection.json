@@ -18,6 +18,16 @@
    "course": "biology",
    "unit": "u06",
    "lesson": "Evolution of resistance"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Antimicrobial therapy and stewardship",
+   "unit": "u08"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Antimicrobial resistance",
+   "unit": "u11"
   }
  ],
  "layout": "line",

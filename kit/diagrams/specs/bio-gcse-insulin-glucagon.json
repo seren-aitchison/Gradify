@@ -23,5 +23,12 @@
    "id": "allLinked",
    "text": "every picture links back to the top one"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Liver and pancreas",
+   "unit": "u02"
+  }
  ]
 }

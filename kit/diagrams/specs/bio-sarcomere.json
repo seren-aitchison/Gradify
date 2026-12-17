@@ -14,7 +14,7 @@
   "The sarcomere shortens by 0.6 µm but no filament changes length."
  ],
  "thick": 1.6,
- "thin": 1.0,
+ "thin": 1,
  "states": [
   {
    "label": "relaxed",
@@ -36,6 +36,11 @@
    "course": "biology",
    "unit": "u15",
    "lesson": "Skeletal muscle structure and fibre types"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Muscular system",
+   "unit": "u02"
   }
  ]
 }

@@ -24,5 +24,12 @@
    "id": "inOrder",
    "text": "the steps are numbered and shown in order"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Renal system",
+   "unit": "u02"
+  }
  ]
 }

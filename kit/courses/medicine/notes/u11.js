@@ -310,6 +310,7 @@ H: The normal cycle
 H: Common disorders
 - **Heavy menstrual bleeding** is defined by its effect on quality of life. Causes include fibroids, polyps, adenomyosis, bleeding disorders and endometrial hyperplasia or cancer. Check a full blood count. The **levonorgestrel intrauterine system (LNG-IUS)** is first line where there is no significant structural cause; alternatives include tranexamic acid, NSAIDs and hormonal options.
 - **Amenorrhoea**: primary if periods have not started by 15 with normal secondary sexual characteristics; secondary if periods stop for 3 to 6 months. Always exclude **pregnancy**. Causes include low weight, excess exercise, stress, PCOS, hyperprolactinaemia, thyroid disease and premature ovarian insufficiency.
+D: bio-menstrual-cycle
 H: PCOS and endometriosis
 P: **Polycystic ovary syndrome** is diagnosed by the Rotterdam criteria: two of oligo- or anovulation, clinical or biochemical hyperandrogenism, and polycystic ovaries on ultrasound, after excluding other causes. It is linked to insulin resistance, type 2 diabetes and subfertility; management includes weight management, cycle regulation and treatment of hirsutism. **Endometriosis** is endometrial-like tissue outside the uterus, causing painful periods, deep dyspareunia, chronic pelvic pain and subfertility. Diagnosis is often delayed by years; laparoscopy is the definitive test, and treatment includes analgesia, hormonal suppression and surgery.
 X: Irregular periods and acne.

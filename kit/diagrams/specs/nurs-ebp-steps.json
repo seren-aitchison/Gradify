@@ -1,0 +1,59 @@
+{
+ "id": "nurs-ebp-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Evidence-based practice",
+ "title": "Five steps of evidence-based practice",
+ "caption": "Ask, acquire, appraise, apply and assess. The apply step is where research meets clinical expertise and the person's own preferences: evidence informs judgement rather than replacing it.",
+ "alt": "A chain of five boxes: ask an answerable question with PICO, acquire evidence from databases, appraise it with tools such as CASP, apply it with expertise and the person's preferences, and assess the outcome.",
+ "description": [
+  "Ask: frame an answerable question, for example using PICO.",
+  "Acquire: search databases such as CINAHL, MEDLINE and the Cochrane Library.",
+  "Appraise: judge quality and relevance, for example with CASP checklists.",
+  "Apply: integrate it with clinical expertise and the person's preferences.",
+  "Assess: evaluate the outcome and audit practice."
+ ],
+ "terms": [
+  "Ask",
+  "Acquire",
+  "Appraise",
+  "Apply",
+  "Assess",
+  "PICO",
+  "CINAHL",
+  "Cochrane Library",
+  "CASP",
+  "audit"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Ask",
+  "Acquire",
+  "Appraise",
+  "Apply",
+  "Assess"
+ ],
+ "steps": [
+  {
+   "label": "Ask",
+   "note": "an answerable question (PICO)"
+  },
+  {
+   "label": "Acquire",
+   "note": "CINAHL, MEDLINE, Cochrane Library"
+  },
+  {
+   "label": "Appraise",
+   "note": "quality and relevance (CASP)"
+  },
+  {
+   "label": "Apply",
+   "note": "with expertise and the person's preferences"
+  },
+  {
+   "label": "Assess",
+   "note": "evaluate the outcome, audit practice"
+  }
+ ]
+}

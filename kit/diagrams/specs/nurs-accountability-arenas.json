@@ -1,0 +1,54 @@
+{
+ "id": "nurs-accountability-arenas",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Professional accountability",
+ "title": "Four arenas of accountability",
+ "caption": "One act can be judged in all four arenas at once: a medication error can lead to an NMC hearing, a negligence claim, a criminal investigation and a disciplinary process.",
+ "alt": "The registered nurse in the centre, with arrows out to four bodies: the NMC (professional), the patient through negligence law (civil), society through the criminal courts (criminal), and the employer (employment).",
+ "description": [
+  "Professional: accountable to the NMC, through the Code and fitness to practise.",
+  "Legal (civil): accountable to patients, through the law of negligence.",
+  "Legal (criminal): accountable to society, through the criminal courts.",
+  "Employment: accountable to the employer, through the contract of employment and local policies."
+ ],
+ "terms": [
+  "Professional",
+  "NMC",
+  "fitness to practise",
+  "negligence",
+  "criminal courts",
+  "Employment",
+  "contract of employment",
+  "local policies"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "The registered nurse",
+  "note": "answers for the act and the decision"
+ },
+ "arms": [
+  {
+   "label": "Professional",
+   "note": "to the NMC: the Code, fitness to practise",
+   "dir": "top"
+  },
+  {
+   "label": "Legal (civil)",
+   "note": "to patients: the law of negligence",
+   "dir": "right"
+  },
+  {
+   "label": "Legal (criminal)",
+   "note": "to society: the criminal courts",
+   "dir": "bottom"
+  },
+  {
+   "label": "Employment",
+   "note": "to the employer: contract and local policies",
+   "dir": "left"
+  }
+ ]
+}

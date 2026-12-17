@@ -17,6 +17,16 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Haemoglobin and the transport of oxygen"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Gas exchange",
+    "unit": "u02"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Ventilation, gas exchange and oxygen transport",
+    "unit": "u04"
    }
   ],
   "renderer": "graph",
@@ -42,6 +52,16 @@
     "name": "also placed in biology: Haemoglobin and the transport of oxygen",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Gas exchange",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in medicine: Ventilation, gas exchange and oxygen transport",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -555,6 +575,11 @@
     "name": "every authority cited on the diagram is in the lesson",
     "ok": true,
     "detail": "3 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -24914,6 +24939,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Action potentials and their conduction"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Nervous system",
+    "unit": "u02"
    }
   ],
   "renderer": "graph",
@@ -24933,6 +24963,11 @@
     "name": "also placed in biology: Action potentials and their conduction",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Nervous system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25606,6 +25641,11 @@
     "detail": "0 citations found in the lesson text"
    },
    {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
@@ -25790,6 +25830,11 @@
     "name": "every authority cited on the diagram is in the lesson",
     "ok": true,
     "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -26210,7 +26255,13 @@
   ],
   "course": "biology",
   "lesson": "B lymphocytes",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Adaptive immunity",
+    "unit": "u01"
+   }
+  ],
   "renderer": "flow",
   "status": "validated",
   "review": null,
@@ -26223,6 +26274,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Adaptive immunity",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27486,7 +27542,23 @@
   ],
   "course": "biology",
   "lesson": "Bacterial cells",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Microbiology",
+    "unit": "u02"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Principles of microbiology",
+    "unit": "u08"
+   },
+   {
+    "course": "pharmacy",
+    "lesson": "Microbiology for pharmacists",
+    "unit": "u11"
+   }
+  ],
   "renderer": "envelope",
   "status": "validated",
   "review": null,
@@ -27499,6 +27571,21 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Microbiology",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in medicine: Principles of microbiology",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
+   },
+   {
+    "name": "also placed in pharmacy: Microbiology for pharmacists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27947,6 +28034,21 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "T cells, B cells and antibodies"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Immune system",
+    "unit": "u02"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Adaptive immunity",
+    "unit": "u01"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Vaccination and immunisation",
+    "unit": "u08"
    }
   ],
   "renderer": "graph",
@@ -27971,6 +28073,21 @@
     "name": "also placed in biology: T cells, B cells and antibodies",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Immune system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in medicine: Adaptive immunity",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js"
+   },
+   {
+    "name": "also placed in medicine: Vaccination and immunisation",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28079,7 +28196,18 @@
   ],
   "course": "biology",
   "lesson": "Inflammation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Immune system",
+    "unit": "u02"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Acute inflammation",
+    "unit": "u01"
+   }
+  ],
   "renderer": "flow",
   "status": "validated",
   "review": null,
@@ -28092,6 +28220,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Immune system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in medicine: Acute inflammation",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28153,6 +28291,11 @@
     "name": "every authority cited on the diagram is in the lesson",
     "ok": true,
     "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -28338,6 +28481,11 @@
     "detail": "0 citations found in the lesson text"
    },
    {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
@@ -28357,7 +28505,18 @@
   ],
   "course": "biology",
   "lesson": "Reproductive system",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Reproductive system",
+    "unit": "u02"
+   },
+   {
+    "course": "medicine",
+    "lesson": "The menstrual cycle and its disorders",
+    "unit": "u11"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -28370,6 +28529,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Reproductive system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in medicine: The menstrual cycle and its disorders",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28508,6 +28677,11 @@
     "name": "every authority cited on the diagram is in the lesson",
     "ok": true,
     "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -29051,7 +29225,18 @@
   ],
   "course": "biology",
   "lesson": "Homeostasis",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Homeostasis",
+    "unit": "u02"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Homeostasis and negative feedback",
+    "unit": "u01"
+   }
+  ],
   "renderer": "flow",
   "status": "validated",
   "review": null,
@@ -29064,6 +29249,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Homeostasis",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in medicine: Homeostasis and negative feedback",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29397,7 +29592,18 @@
   ],
   "course": "biology",
   "lesson": "Pedigree analysis",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Genetics and genomics",
+    "unit": "u02"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Patterns of inheritance in clinical genetics",
+    "unit": "u01"
+   }
+  ],
   "renderer": "pedigree",
   "status": "validated",
   "review": null,
@@ -29410,6 +29616,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Genetics and genomics",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in medicine: Patterns of inheritance in clinical genetics",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29474,6 +29690,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Sex linkage and X-linked disorders"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Patterns of inheritance in clinical genetics",
+    "unit": "u01"
    }
   ],
   "renderer": "pedigree",
@@ -29493,6 +29714,11 @@
     "name": "also placed in biology: Sex linkage and X-linked disorders",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in medicine: Patterns of inheritance in clinical genetics",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30160,6 +30386,11 @@
     "detail": "0 citations found in the lesson text"
    },
    {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
@@ -30183,6 +30414,16 @@
     "course": "biology",
     "unit": "u06",
     "lesson": "Evolution of resistance"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Antimicrobial therapy and stewardship",
+    "unit": "u08"
+   },
+   {
+    "course": "pharmacy",
+    "lesson": "Antimicrobial resistance",
+    "unit": "u11"
    }
   ],
   "renderer": "flow",
@@ -30202,6 +30443,16 @@
     "name": "also placed in biology: Evolution of resistance",
     "ok": true,
     "detail": "kit/courses/biology/notes/u06.js"
+   },
+   {
+    "name": "also placed in medicine: Antimicrobial therapy and stewardship",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
+   },
+   {
+    "name": "also placed in pharmacy: Antimicrobial resistance",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30279,6 +30530,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Skeletal muscle structure and fibre types"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Muscular system",
+    "unit": "u02"
    }
   ],
   "renderer": "sarcomere",
@@ -30298,6 +30554,11 @@
     "name": "also placed in biology: Skeletal muscle structure and fibre types",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Muscular system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -31091,7 +31352,13 @@
   ],
   "course": "biology",
   "lesson": "Skin and thermoregulation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Temperature regulation",
+    "unit": "u02"
+   }
+  ],
   "renderer": "decision-tree",
   "status": "validated",
   "review": null,
@@ -31104,6 +31371,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Temperature regulation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -31123,6 +31395,11 @@
     "name": "every authority cited on the diagram is in the lesson",
     "ok": true,
     "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -31514,6 +31791,11 @@
     "detail": "0 citations found in the lesson text"
    },
    {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
@@ -31565,6 +31847,11 @@
     "name": "every authority cited on the diagram is in the lesson",
     "ok": true,
     "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -41177,6 +41464,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "The human gas exchange system"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Respiratory system",
+    "unit": "u02"
    }
   ],
   "renderer": "tract",
@@ -41196,6 +41488,11 @@
     "name": "also placed in biology: The human gas exchange system",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Respiratory system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -41624,6 +41921,11 @@
     "name": "every authority cited on the diagram is in the lesson",
     "ok": true,
     "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -42688,7 +42990,13 @@
   ],
   "course": "biology",
   "lesson": "Digestive system",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Digestive system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "tract",
   "status": "validated",
   "review": null,
@@ -42701,6 +43009,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Digestive system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -45142,7 +45455,13 @@
   ],
   "course": "biology",
   "lesson": "Musculoskeletal system",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Muscular system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -45155,6 +45474,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Muscular system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -80909,7 +81233,13 @@
   ],
   "course": "biology",
   "lesson": "Blood",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Blood and circulation",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -80922,6 +81252,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Blood and circulation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -80985,6 +81320,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Blood vessels and tissue fluid"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Blood and circulation",
+    "unit": "u02"
    }
   ],
   "renderer": "anatomy",
@@ -81004,6 +81344,11 @@
     "name": "also placed in biology: Blood vessels and tissue fluid",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Blood and circulation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81078,6 +81423,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Required practical 5: dissecting a heart"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Cardiovascular system",
+    "unit": "u02"
    }
   ],
   "renderer": "anatomy",
@@ -81102,6 +81452,11 @@
     "name": "also placed in biology: Required practical 5: dissecting a heart",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Cardiovascular system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81458,7 +81813,13 @@
   ],
   "course": "biology",
   "lesson": "The heart and lungs",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Cardiovascular system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -81471,6 +81832,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Cardiovascular system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -92627,6 +92993,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Taxes, kineses and simple reflexes"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Nervous system",
+    "unit": "u02"
    }
   ],
   "renderer": "anatomy",
@@ -92646,6 +93017,11 @@
     "name": "also placed in biology: Taxes, kineses and simple reflexes",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Nervous system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93037,7 +93413,13 @@
   ],
   "course": "biology",
   "lesson": "ADH, urea and kidney failure",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Fluid balance",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -93050,6 +93432,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Fluid balance",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93368,7 +93755,13 @@
   ],
   "course": "biology",
   "lesson": "The endocrine system",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Endocrine system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -93381,6 +93774,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Endocrine system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93675,7 +94073,13 @@
   ],
   "course": "biology",
   "lesson": "Controlling blood glucose",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Liver and pancreas",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -93688,6 +94092,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Liver and pancreas",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93806,7 +94215,13 @@
   ],
   "course": "biology",
   "lesson": "Water balance and the kidneys",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Renal system",
+    "unit": "u02"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -93819,6 +94234,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Renal system",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u02.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -116412,6 +116832,747 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-accountability-arenas": {
+  "title": "Four arenas of accountability",
+  "caption": "One act can be judged in all four arenas at once: a medication error can lead to an NMC hearing, a negligence claim, a criminal investigation and a disciplinary process.",
+  "alt": "The registered nurse in the centre, with arrows out to four bodies: the NMC (professional), the patient through negligence law (civil), society through the criminal courts (criminal), and the employer (employment).",
+  "description": [
+   "Professional: accountable to the NMC, through the Code and fitness to practise.",
+   "Legal (civil): accountable to patients, through the law of negligence.",
+   "Legal (criminal): accountable to society, through the criminal courts.",
+   "Employment: accountable to the employer, through the contract of employment and local policies."
+  ],
+  "course": "nursing",
+  "lesson": "Professional accountability",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Professional accountability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Professional, Legal (civil), Legal (criminal), Employment"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-candour-steps": {
+  "title": "When something goes wrong: the professional duty of candour",
+  "caption": "Four things the person (or their family or advocate) is owed when care goes wrong. An apology is not an admission of legal liability.",
+  "alt": "A chain of four steps: tell the person, apologise, offer an appropriate remedy or support, and explain fully the short and long-term effects.",
+  "description": [
+   "Tell the person, or where appropriate their advocate, carer or family.",
+   "Apologise.",
+   "Offer an appropriate remedy or support.",
+   "Explain fully the short and long-term effects."
+  ],
+  "course": "nursing",
+  "lesson": "Duty of candour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Duty of candour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Tell → Apologise → Offer a remedy → Explain the effects"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-capacity-assessment": {
+  "title": "Assessing capacity under the MCA 2005",
+  "caption": "Start from the presumption of capacity. Only after all practicable help has failed, and the functional test shows the person cannot decide because of an impairment of the mind or brain, does the best interests process begin.",
+  "alt": "Decision tree: presume capacity unless there is reason to doubt it; take all practicable steps to help; apply the functional test; check the causative link; only then act in the person's best interests, by the least restrictive option.",
+  "description": [
+   "Question 1: is there a reason to doubt the person's capacity for this decision, now? If no, assume they have capacity (principle 1).",
+   "Question 2: have all practicable steps to help them decide been taken? If no, take them first (principle 2).",
+   "Question 3, the functional test: are they unable to understand, retain, use or weigh the information, or communicate their decision? If no, they have capacity, and an unwise decision doesn't change that.",
+   "Question 4, the causative link: is that inability because of an impairment of, or disturbance in the functioning of, the mind or brain? If no, they don't lack capacity under the Act.",
+   "If yes: they lack capacity for this decision. Act in their best interests, choosing the less restrictive option."
+  ],
+  "course": "nursing",
+  "lesson": "Capacity",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-delegation-checks": {
+  "title": "Six checks before you delegate",
+  "caption": "Work through all six before handing over a task. You keep accountability for the decision to delegate, so each check is part of that decision.",
+  "alt": "Six boxes: the person, the task, the delegatee, communication, supervision and review, each with the question to ask.",
+  "description": [
+   "The person: is their condition stable and the task appropriate for delegation?",
+   "The task: is it within the support worker's role and does local policy allow it?",
+   "The delegatee: are they trained and competent, and do they agree they can do it?",
+   "Communication: are the instructions clear, including what to report and when?",
+   "Supervision: what level is needed, and is it available?",
+   "Review: how will you check the outcome?"
+  ],
+  "course": "nursing",
+  "lesson": "Delegation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Delegation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Communication, Review, Supervision, The delegatee, The person, The task"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ebp-steps": {
+  "title": "Five steps of evidence-based practice",
+  "caption": "Ask, acquire, appraise, apply and assess. The apply step is where research meets clinical expertise and the person's own preferences: evidence informs judgement rather than replacing it.",
+  "alt": "A chain of five boxes: ask an answerable question with PICO, acquire evidence from databases, appraise it with tools such as CASP, apply it with expertise and the person's preferences, and assess the outcome.",
+  "description": [
+   "Ask: frame an answerable question, for example using PICO.",
+   "Acquire: search databases such as CINAHL, MEDLINE and the Cochrane Library.",
+   "Appraise: judge quality and relevance, for example with CASP checklists.",
+   "Apply: integrate it with clinical expertise and the person's preferences.",
+   "Assess: evaluate the outcome and audit practice."
+  ],
+  "course": "nursing",
+  "lesson": "Evidence-based practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Evidence-based practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Ask → Acquire → Appraise → Apply → Assess"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-four-principles": {
+  "title": "The four principles of biomedical ethics",
+  "caption": "Beauchamp and Childress's four principles often pull against each other: respecting a refusal (autonomy) can conflict with acting for the person's good (beneficence). Naming the principles in tension is the first step to a defensible decision.",
+  "alt": "Four boxes: autonomy, beneficence, non-maleficence and justice, each with what it asks of the nurse.",
+  "description": [
+   "Autonomy: respect people's right to make their own decisions.",
+   "Beneficence: act for the person's good.",
+   "Non-maleficence: avoid causing harm.",
+   "Justice: fairness in the distribution of resources, risks and care."
+  ],
+  "course": "nursing",
+  "lesson": "Ethical decision-making",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Ethical decision-making"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Autonomy, Beneficence, Justice, Non-maleficence"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-gibbs-cycle": {
+  "title": "Gibbs' reflective cycle",
+  "caption": "Six stages that return to the start: the next experience is met with the action plan from the last one. Keep the description short and spend most of the words on analysis.",
+  "alt": "A cycle of six stages: description, feelings, evaluation, analysis, conclusion, action plan, then back to description.",
+  "description": [
+   "Description: what happened, briefly.",
+   "Feelings: what you were thinking and feeling.",
+   "Evaluation: what was good and bad about it.",
+   "Analysis: why it happened, what the evidence or the Code says, and the alternatives.",
+   "Conclusion: what else you could have done.",
+   "Action plan: what you'll do next time, and how you'll know it worked."
+  ],
+  "course": "nursing",
+  "lesson": "Reflective practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Reflective practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Description → Feelings → Evaluation → Analysis → Conclusion → Action plan"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Action plan → Description"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nmc-code-themes": {
+  "title": "The four themes of the NMC Code",
+  "caption": "Every standard in the Code sits under one of four themes. They apply to every registrant in every role, so a fitness to practise panel can test any decision against them.",
+  "alt": "Four boxes: prioritise people, practise effectively, preserve safety, and promote professionalism and trust, each with examples of what it asks.",
+  "description": [
+   "Prioritise people: treat people as individuals, uphold dignity, respect privacy and confidentiality.",
+   "Practise effectively: use the best available evidence, communicate clearly, keep clear and accurate records.",
+   "Preserve safety: work within the limits of competence, be open and candid about mistakes, raise and escalate concerns.",
+   "Promote professionalism and trust: uphold the reputation of the profession, cooperate with investigations, provide leadership."
+  ],
+  "course": "nursing",
+  "lesson": "The NMC Code",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: The NMC Code"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Practise effectively, Preserve safety, Prioritise people, Promote professionalism and trust"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-proctor-functions": {
+  "title": "Proctor's three functions of supervision",
+  "caption": "Good clinical supervision does all three: it checks standards, builds skills and supports the supervisee. Restorative supervision is the part most often squeezed out by time pressure.",
+  "alt": "Three boxes side by side: normative (standards and accountability), formative (learning and skills) and restorative (support and wellbeing).",
+  "description": [
+   "Normative: standards, accountability and quality of practice.",
+   "Formative: learning and developing skills.",
+   "Restorative: support, wellbeing and managing the emotional impact of work."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical supervision",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Clinical supervision"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Formative, Normative, Restorative"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-safeguarding-response": {
+  "title": "Responding to a disclosure of abuse",
+  "caption": "Your job is to keep the person safe, listen and pass the concern on promptly, not to investigate. You don't need proof to raise a concern.",
+  "alt": "Five steps in order: make sure the person is safe, listen without leading and record their words, don't promise secrecy, report to the safeguarding lead, and preserve evidence.",
+  "description": [
+   "Make sure the person is safe and get emergency help if needed.",
+   "Listen; don't investigate or lead. Record what was said in the person's words, with date, time and who was present.",
+   "Don't promise to keep it secret.",
+   "Report promptly to the safeguarding lead or through the local procedure.",
+   "Preserve evidence where relevant."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Safeguarding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Make safe → Listen and record → No secrecy → Report → Preserve evidence"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-seven-platforms": {
+  "title": "The seven platforms and two annexes",
+  "caption": "The proficiency standards describe the nurse at the point of registration: seven platforms of practice, with the communication skills and procedures in two annexes.",
+  "alt": "Eight boxes in two rows: platforms 1 to 7, from being an accountable professional to coordinating care, and a box for annexes A and B.",
+  "description": [
+   "Platform 1: being an accountable professional.",
+   "Platform 2: promoting health and preventing ill health.",
+   "Platform 3: assessing needs and planning care.",
+   "Platform 4: providing and evaluating care.",
+   "Platform 5: leading and managing nursing care and working in teams.",
+   "Platform 6: improving safety and quality of care.",
+   "Platform 7: coordinating care.",
+   "Annexe A covers communication and relationship management skills; annexe B covers nursing procedures."
+  ],
+  "course": "nursing",
+  "lesson": "The seven NMC platforms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: The seven NMC platforms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sharing-information": {
+  "title": "Four lawful routes to sharing confidential information",
+  "caption": "Confidentiality is not absolute. Information can be shared with consent, where the law requires it, in the public interest, or to safeguard someone, and the duty to share can be as important as the duty to protect.",
+  "alt": "A central box, confidential information, with four routes out: with consent, required by law, in the public interest, and safeguarding.",
+  "description": [
+   "With consent: explicit, or implied for direct care.",
+   "Required by law: for example a court order or a notifiable disease.",
+   "In the public interest: to prevent serious harm to the person or others, or serious crime.",
+   "Safeguarding: to protect a child or adult at risk, following local procedures."
+  ],
+  "course": "nursing",
+  "lesson": "Confidentiality",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Confidentiality"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "With consent, Required by law, In the public interest, Safeguarding"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-valid-consent": {
+  "title": "Is this consent valid?",
+  "caption": "Consent is valid only when all three elements are there. A signature on a form is evidence of consent, not the consent itself, and the person can withdraw it at any time.",
+  "alt": "Decision tree with three questions: does the person have capacity for this decision now, are they choosing freely, and have they been told the material risks and reasonable alternatives? A no at any step means the consent is not valid.",
+  "description": [
+   "Question 1: does the person have capacity to make this decision at this time? If no, consent is not valid.",
+   "Question 2: is the choice voluntary, free from undue pressure or coercion? If no, consent is not valid.",
+   "Question 3: are they informed of what is proposed, why, the material risks and the reasonable alternatives, including doing nothing (Montgomery)? If no, give that information first.",
+   "If all three are yes, the consent is valid. It can be verbal, written or implied, and can be withdrawn at any time."
+  ],
+  "course": "nursing",
+  "lesson": "Consent",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u01.js: Consent"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "1 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

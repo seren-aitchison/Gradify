@@ -100,6 +100,7 @@ H: Negative feedback
 - Example: blood glucose rises after a meal; the pancreas releases insulin; cells take up glucose and the liver stores it as glycogen; glucose falls back.
 - Example: body temperature falls; the hypothalamus triggers shivering and vasoconstriction; heat is produced and conserved.
 - Example: blood pressure falls; baroreceptors trigger a faster heart rate and vasoconstriction.
+D: bio-negative-feedback
 H: Positive feedback
 P: Positive feedback **amplifies** a change until an end point is reached: oxytocin in labour increases contractions, which release more oxytocin, until delivery; clotting factors activate more clotting factors until a clot forms. Positive feedback in illness can be dangerous, for example a falling cardiac output reducing coronary blood flow, which weakens the heart further.
 H: Compensation and decompensation
@@ -213,8 +214,10 @@ H: How skeletal muscle contracts
 - This triggers an action potential in the muscle fibre and the release of **calcium** inside the cell.
 - Calcium allows **actin** and **myosin** filaments to bind and slide past each other (the sliding filament mechanism), using **ATP**.
 - When stimulation stops, calcium is pumped away and the muscle relaxes.
+D: bio-sarcomere
 H: Working in pairs, and heat
 P: Muscles pull but cannot push, so they work in antagonistic pairs: the biceps flexes the elbow and the triceps extends it. Muscle contraction produces heat, which is why shivering warms the body. Muscles need oxygen and glucose; without enough oxygen they produce lactate and fatigue.
+D: bio-elbow-joint
 H: Immobility and ageing
 P: Muscle wastes quickly with disuse: older people can lose a significant amount of leg strength within days of bed rest. **Sarcopenia** is the age-related loss of muscle mass and strength, and it increases the risk of falls and frailty. Early mobilisation, nutrition (including protein) and physiotherapy help preserve muscle. Muscles also act as a "pump" in the legs, helping venous return, so immobility contributes to venous thromboembolism.
 K: Skeletal muscle contracts when calcium lets actin and myosin slide together, using ATP; disuse rapidly wastes muscle, so keep people moving.
@@ -253,8 +256,10 @@ H: The nerve impulse and the synapse
 - A stimulus opens sodium channels; sodium rushes in (**depolarisation**), then potassium leaves (**repolarisation**): this is the **action potential**, which travels along the axon.
 - At the **synapse**, the impulse releases a **neurotransmitter** (such as acetylcholine, noradrenaline, dopamine, serotonin or GABA) that crosses the gap and acts on the next cell.
 - Many medicines act at synapses: opioids, antidepressants, antipsychotics and some anaesthetics.
+D: bio-action-potential
 H: Reflexes and assessment
 P: A **reflex arc** (receptor, sensory neurone, spinal cord, motor neurone, effector) produces a fast, automatic response, such as withdrawing a hand from heat. Neurological observations, including the Glasgow Coma Scale, pupil reactions and limb power, assess how well the nervous system is working, and changes must be escalated promptly.
+D: bio-gcse-reflex-arc
 K: The CNS integrates information; impulses travel as action potentials and cross synapses as neurotransmitters, which many medicines target.
 !: Thinking all nerves can regenerate. Peripheral nerves can regrow slowly; damaged CNS neurones largely cannot.
 T: Action potential | A rapid reversal of the membrane potential that travels along a neurone
@@ -360,6 +365,8 @@ H: Structure of the heart
 - The heart muscle is supplied by the **coronary arteries**.
 H: The route of blood
 P: Deoxygenated blood returns through the **venae cavae** to the right atrium, passes through the tricuspid valve to the right ventricle, and is pumped through the pulmonary valve into the **pulmonary arteries** to the lungs. Oxygenated blood returns through the **pulmonary veins** to the left atrium, passes the mitral valve into the left ventricle, and is pumped through the aortic valve into the **aorta** and around the body.
+D: bio-gcse-double-circulation
+D: bio-gcse-heart-path
 H: Conduction and the cardiac cycle
 - The **sinoatrial (SA) node** in the right atrium is the natural pacemaker.
 - The impulse spreads across the atria, is delayed at the **atrioventricular (AV) node**, then travels down the **bundle of His** and **Purkinje fibres** to the ventricles.
@@ -397,11 +404,13 @@ H: Components of blood
 - **Red blood cells** (erythrocytes): carry oxygen bound to **haemoglobin**; made in the bone marrow under the control of **erythropoietin** from the kidneys; live about 120 days.
 - **White blood cells** (leucocytes): neutrophils, lymphocytes, monocytes, eosinophils and basophils, which defend against infection.
 - **Platelets** (thrombocytes): fragments that start clotting.
+D: bio-gcse-blood-components
 H: Vessels
 - **Arteries** carry blood away from the heart under high pressure; thick, muscular, elastic walls.
 - **Arterioles** control resistance and blood flow to tissues.
 - **Capillaries** are one cell thick, so oxygen, nutrients and waste can be exchanged with tissue fluid.
 - **Veins** return blood at low pressure; they have valves and rely on muscle pumps and breathing movements.
+D: bio-gcse-blood-vessels
 H: Capillary exchange and oedema
 P: At the arterial end of a capillary, blood pressure pushes fluid out into the tissues; at the venous end, the pull of plasma proteins (mainly albumin) draws most of it back. The lymphatic system returns the rest. **Oedema** forms when more fluid leaves than returns: raised venous pressure (heart failure), low albumin (liver disease, malnutrition), leaky capillaries (sepsis, inflammation) or blocked lymphatics.
 H: Haemostasis
@@ -438,6 +447,7 @@ H: Structures
 - **Lower tract**: trachea, bronchi, bronchioles and **alveoli**, where gas exchange happens. The right main bronchus is shorter, wider and more vertical than the left, so inhaled objects more often enter the right lung.
 - The lungs are covered by the **pleura**, two membranes with a thin film of fluid between them.
 - Airways are lined with mucus and **cilia**, which move particles upward (the mucociliary escalator).
+D: bio-airway
 H: Mechanics of breathing
 - **Inspiration** is active: the diaphragm contracts and flattens and the external intercostal muscles lift the ribs, so the chest expands, pressure in the lungs falls and air flows in.
 - **Expiration** at rest is passive: muscles relax and the elastic lungs recoil.
@@ -476,6 +486,7 @@ H: Carriage of oxygen
 - About 98% of oxygen is carried bound to **haemoglobin**; a small amount dissolves in plasma.
 - **Oxygen saturation (SpO2)** is the percentage of haemoglobin carrying oxygen.
 - The **oxygen dissociation curve** is S-shaped: haemoglobin holds oxygen tightly in the lungs and releases it more readily in tissues that are warmer, more acidic or have more carbon dioxide.
+D: bio-oxygen-dissociation
 H: Carriage of carbon dioxide
 - Mostly as **bicarbonate** in the plasma, some bound to haemoglobin and a little dissolved.
 - Carbon dioxide combines with water to form carbonic acid, so retaining carbon dioxide lowers blood pH (respiratory acidosis).
@@ -514,6 +525,7 @@ H: The alimentary canal
 - **Small intestine** (duodenum, jejunum, ileum): most digestion and absorption; villi and microvilli give a huge surface area. Vitamin B12 and bile salts are absorbed in the terminal ileum.
 - **Large intestine**: absorbs water and electrolytes, houses the gut microbiome, and forms and stores faeces.
 - **Accessory organs**: salivary glands, liver, gallbladder and pancreas.
+D: bio-gut
 H: Digestion and absorption
 - **Carbohydrates** are broken into simple sugars, **proteins** into amino acids and **fats** into fatty acids and glycerol (bile emulsifies fats; pancreatic lipase digests them).
 - Sugars and amino acids pass into the blood and go to the liver via the **hepatic portal vein**; fats enter the lymphatics.
@@ -558,6 +570,7 @@ H: The pancreas
 - **Exocrine**: acinar cells release enzymes (amylase, lipase, proteases) and bicarbonate into the duodenum.
 - **Endocrine**: the **islets of Langerhans** release **insulin** (from beta cells, lowering blood glucose) and **glucagon** (from alpha cells, raising it).
 - Damage to the exocrine pancreas causes fatty stools (steatorrhoea) and malabsorption; loss of beta cells causes diabetes.
+D: bio-gcse-insulin-glucagon
 K: The liver metabolises, detoxifies, makes proteins and bile; the pancreas digests (exocrine) and controls glucose (endocrine).
 !: Looking only at skin for jaundice. Check the sclerae, which show it earlier and more clearly.
 T: Bilirubin | A yellow pigment produced from the breakdown of haemoglobin and excreted in bile
@@ -589,6 +602,7 @@ H: How urine is made
 - **Reabsorption**: most water, glucose, sodium and other useful substances are taken back into the blood along the tubules.
 - **Secretion**: some substances (such as potassium, hydrogen ions and some medicines) are actively moved into the tubule to be excreted.
 - **Antidiuretic hormone (ADH)** from the pituitary makes the collecting ducts reabsorb more water, concentrating the urine when the body is dehydrated.
+D: bio-gcse-kidney-steps
 H: Hormonal roles
 - **Renin-angiotensin-aldosterone system**: when kidney perfusion falls, renin is released, leading to angiotensin II (vasoconstriction) and aldosterone (sodium and water retention), raising blood pressure.
 - **Erythropoietin** stimulates red cell production, so chronic kidney disease causes anaemia.
@@ -667,6 +681,7 @@ H: Main glands and hormones
 - **Adrenal cortex**: cortisol (stress, glucose, inflammation) and aldosterone (sodium and water). **Adrenal medulla**: adrenaline and noradrenaline.
 - **Pancreas**: insulin and glucagon.
 - **Ovaries and testes**: oestrogen, progesterone and testosterone.
+D: bio-gcse-endocrine-glands
 H: The hypothalamic-pituitary axis
 P: For example, the hypothalamus releases TRH, the pituitary releases TSH, and the thyroid releases thyroxine. Rising thyroxine switches off TRH and TSH. Cortisol is controlled the same way through CRH and ACTH. Long-term steroid medicines suppress this axis, so they mustn't be stopped suddenly, and people taking them may need extra steroid during illness.
 H: Imbalances in practice
@@ -707,6 +722,7 @@ H: The menstrual cycle
 - A surge of **LH** triggers **ovulation** around mid-cycle.
 - The empty follicle becomes the corpus luteum, which makes **progesterone** to maintain the lining. Without pregnancy, hormone levels fall and menstruation begins.
 - At the **menopause**, ovarian function declines, with symptoms such as hot flushes and increased risk of osteoporosis and cardiovascular disease.
+D: bio-menstrual-cycle
 H: Male reproductive system
 - **Testes** produce sperm and testosterone, under FSH and LH control.
 - Sperm mature in the **epididymis** and travel through the **vas deferens**; the **seminal vesicles** and **prostate** add fluid.
@@ -745,6 +761,7 @@ H: Inflammation and fever
 - Damaged tissue releases chemicals (such as histamine) that dilate vessels and make them leaky: **redness, heat, swelling, pain and loss of function**.
 - White cells move to the area to fight infection and clear debris.
 - **Fever** is the hypothalamus resetting body temperature higher in response to infection; it can help defence, but very high or very low temperatures in illness can be dangerous. Some people (older adults, the very unwell, those on steroids) may not mount a fever even when seriously infected.
+D: bio-inflammation
 H: Adaptive immunity
 - Slower to start, but specific and with **memory**.
 - **B lymphocytes** make **antibodies** that bind specific antigens.
@@ -752,6 +769,7 @@ H: Adaptive immunity
 - Memory cells allow a faster, stronger response on re-exposure.
 H: Vaccination and vulnerability
 P: Vaccines expose the immune system to a harmless form of an antigen, creating memory without the disease. Immunity is reduced by age (very young and older people), chemotherapy, steroids and other immunosuppressants, HIV, diabetes, malnutrition and removal of the spleen. Some live vaccines aren't suitable for people who are immunosuppressed. **Neutropenic** patients can become seriously ill very quickly, and neutropenic sepsis is a medical emergency.
+D: bio-immune-response
 K: Innate immunity is rapid and general; adaptive immunity is specific with memory. Vulnerable patients may not show the usual signs of infection.
 !: Relying on fever to detect infection. Older or immunosuppressed people may have a normal or low temperature.
 T: Antigen | A substance, usually a protein, that the immune system recognises and responds to
@@ -824,6 +842,7 @@ H: Intake and output
 - **Output**: urine, faeces, sweat, and **insensible losses** from the skin and breath (about 500–1,000 mL a day in adults, more with fever, fast breathing or burns), plus vomit, drains, wound losses and stomas.
 H: Control
 P: Thirst (from the hypothalamus), **ADH** (water reabsorption in the kidneys) and **aldosterone** (sodium and water retention) keep fluid balance stable. Older people have a reduced sense of thirst and may be unable to drink without help, so they are at particular risk of dehydration.
+D: bio-gcse-adh-feedback
 H: Recognising imbalance
 - **Dehydration and hypovolaemia**: thirst, dry mouth, reduced and concentrated urine, tachycardia, low blood pressure, prolonged capillary refill, confusion, weight loss.
 - **Fluid overload**: oedema, breathlessness, crackles in the lungs, raised jugular venous pressure, weight gain.
@@ -929,6 +948,7 @@ O: Relate temperature changes to fever, hypothermia and hyperthermia and their n
 PRE: Homeostasis
 H: Control
 P: The **hypothalamus** acts as the thermostat. It receives information from temperature receptors in the skin and core and triggers responses to keep core temperature in the normal range (typically about 36.0–37.5°C, varying with the site measured, time of day, age and individual).
+D: bio-thermoregulation
 H: Heat production and loss
 - **Production**: metabolism (especially in the liver and muscles), muscle activity and shivering; in infants, brown fat.
 - **Loss**: **radiation** (heat given off to cooler surroundings), **conduction** (to objects in contact), **convection** (to moving air) and **evaporation** (of sweat).
@@ -1090,6 +1110,7 @@ H: Types of micro-organism
 - **Fungi**: yeasts (such as *Candida*) and moulds; cause infections especially in immunosuppressed people.
 - **Protozoa and parasites**: such as *Plasmodium* (malaria), worms, scabies mites and head lice.
 - The body carries a normal **microbiome**, which protects against harmful organisms; antibiotics disturb it.
+D: bio-gram-walls
 H: The chain of infection
 P: Infection spreads through a chain: **infectious agent**, **reservoir** (where it lives), **portal of exit**, **mode of transmission** (contact, droplet, airborne, blood-borne, faecal-oral), **portal of entry**, and a **susceptible host**. Breaking any link prevents infection: hand hygiene and cleaning break transmission; aseptic technique protects portals of entry; vaccination reduces susceptibility.
 H: Antimicrobial resistance
@@ -1131,6 +1152,7 @@ H: Patterns of inheritance
 - **X-linked**: genes on the X chromosome; X-linked recessive conditions (such as haemophilia A and Duchenne muscular dystrophy) mostly affect males.
 - **Chromosomal**: changes in number or structure (for example, Down syndrome, trisomy 21).
 - Many common conditions (heart disease, type 2 diabetes) are **multifactorial**: several genes plus environment.
+D: bio-pedigree-recessive
 H: Genomics in healthcare
 - **Newborn blood spot screening** (heel prick) for conditions such as sickle cell disease and cystic fibrosis.
 - **Diagnosis** of rare diseases, and **cancer genomics** to guide targeted treatment.

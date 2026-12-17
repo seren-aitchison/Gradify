@@ -12,6 +12,7 @@ H: Classifying bacteria
 - **Shape**: cocci (spheres), bacilli (rods) and spirochaetes (spirals); cocci in clusters suggest staphylococci, in chains or pairs streptococci.
 - **Oxygen**: aerobes, anaerobes (such as Bacteroides, important in abdominal sepsis) and facultative organisms.
 - **Atypical organisms**, such as Mycoplasma and Legionella, do not Gram-stain well and are missed by routine culture.
+D: bio-gram-walls
 H: Culture and sensitivity
 P: Samples are cultured to grow and identify the organism, then tested against antibiotics. The **minimum inhibitory concentration (MIC)** is the lowest concentration that prevents visible growth; laboratories report organisms as susceptible or resistant using standard breakpoints. Results take 24–72 hours, so initial treatment is usually **empirical**, guided by local guidelines, then **targeted** once results are known.
 H: Samples and modern tests
@@ -57,6 +58,7 @@ H: Choosing an antibiotic
 - Consider the likely organism, site of infection, severity, allergies, renal and liver function, pregnancy and interactions.
 - Prefer **narrow-spectrum** agents where possible; broad-spectrum agents disrupt normal flora and drive resistance.
 - Document the indication, the agent, the route and a review or stop date.
+D: bio-resistance-selection
 H: Start Smart then Focus
 P: The UKHSA toolkit **Start Smart then Focus** asks prescribers to start appropriate treatment promptly in serious infection, take cultures, and document the plan. At **48–72 hours**, a clinical review should make one of five decisions: **stop**, if there is no infection; switch from **IV to oral**; **change** to a narrower agent based on results; **continue** and set a review date; or move to **outpatient parenteral therapy**. NICE guidance (NG15) supports antimicrobial stewardship teams and audit.
 H: Harms and allergy
@@ -281,6 +283,7 @@ H: Types of vaccine
 - **mRNA** and **viral vector**: deliver genetic instructions for an antigen, as with COVID-19 vaccines.
 H: The UK schedule and the Green Book
 P: The UK routine schedule, published by UKHSA in the **Green Book** (*Immunisation against Infectious Disease*), covers infancy (including the 6-in-1 vaccine, pneumococcal, rotavirus and MenB), the first year (MMR and boosters), preschool and adolescence (HPV, MenACWY, tetanus–diphtheria–polio), pregnancy (pertussis, influenza and RSV) and older adults (influenza, pneumococcal, shingles and RSV). Selective programmes cover groups such as healthcare workers (hepatitis B) and those with medical conditions.
+D: bio-immune-response
 H: Contraindications and precautions
 - **True contraindications** are few: confirmed **anaphylaxis** to a previous dose or a vaccine component, and live vaccines in significant **immunosuppression** or pregnancy.
 - **Minor illness** without fever is not a reason to delay.

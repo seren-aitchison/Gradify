@@ -1,0 +1,55 @@
+{
+ "id": "nurs-sharing-information",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Confidentiality",
+ "title": "Four lawful routes to sharing confidential information",
+ "caption": "Confidentiality is not absolute. Information can be shared with consent, where the law requires it, in the public interest, or to safeguard someone, and the duty to share can be as important as the duty to protect.",
+ "alt": "A central box, confidential information, with four routes out: with consent, required by law, in the public interest, and safeguarding.",
+ "description": [
+  "With consent: explicit, or implied for direct care.",
+  "Required by law: for example a court order or a notifiable disease.",
+  "In the public interest: to prevent serious harm to the person or others, or serious crime.",
+  "Safeguarding: to protect a child or adult at risk, following local procedures."
+ ],
+ "terms": [
+  "With consent",
+  "implied",
+  "Required by law",
+  "court order",
+  "notifiable diseases",
+  "public interest",
+  "serious harm",
+  "Safeguarding",
+  "duty to share"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Confidential information",
+  "note": "share the minimum necessary"
+ },
+ "arms": [
+  {
+   "label": "With consent",
+   "note": "explicit, or implied for direct care",
+   "dir": "top"
+  },
+  {
+   "label": "Required by law",
+   "note": "court order, notifiable diseases",
+   "dir": "right"
+  },
+  {
+   "label": "In the public interest",
+   "note": "to prevent serious harm or serious crime",
+   "dir": "bottom"
+  },
+  {
+   "label": "Safeguarding",
+   "note": "to protect a child or adult at risk",
+   "dir": "left"
+  }
+ ]
+}

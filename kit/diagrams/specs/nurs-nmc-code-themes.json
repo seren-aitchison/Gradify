@@ -1,0 +1,67 @@
+{
+ "id": "nurs-nmc-code-themes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "The NMC Code",
+ "title": "The four themes of the NMC Code",
+ "caption": "Every standard in the Code sits under one of four themes. They apply to every registrant in every role, so a fitness to practise panel can test any decision against them.",
+ "alt": "Four boxes: prioritise people, practise effectively, preserve safety, and promote professionalism and trust, each with examples of what it asks.",
+ "description": [
+  "Prioritise people: treat people as individuals, uphold dignity, respect privacy and confidentiality.",
+  "Practise effectively: use the best available evidence, communicate clearly, keep clear and accurate records.",
+  "Preserve safety: work within the limits of competence, be open and candid about mistakes, raise and escalate concerns.",
+  "Promote professionalism and trust: uphold the reputation of the profession, cooperate with investigations, provide leadership."
+ ],
+ "terms": [
+  "Prioritise people",
+  "Practise effectively",
+  "Preserve safety",
+  "Promote professionalism and trust",
+  "dignity",
+  "best available evidence",
+  "limits of competence",
+  "escalate concerns",
+  "reputation of the profession"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "expect": [
+  "Prioritise people",
+  "Practise effectively",
+  "Preserve safety",
+  "Promote professionalism and trust"
+ ],
+ "blocks": [
+  {
+   "label": "Prioritise people",
+   "col": 0,
+   "row": 0,
+   "note": "Treat people as individuals, uphold dignity, respect privacy and confidentiality",
+   "colour": "a1"
+  },
+  {
+   "label": "Practise effectively",
+   "col": 1,
+   "row": 0,
+   "note": "Best available evidence, clear communication, clear and accurate records",
+   "colour": "a5"
+  },
+  {
+   "label": "Preserve safety",
+   "col": 0,
+   "row": 1,
+   "note": "Work within the limits of competence, be candid about mistakes, escalate concerns",
+   "colour": "a3"
+  },
+  {
+   "label": "Promote professionalism and trust",
+   "col": 1,
+   "row": 1,
+   "note": "Uphold the reputation of the profession, cooperate with investigations, lead",
+   "colour": "a4"
+  }
+ ]
+}

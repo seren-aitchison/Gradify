@@ -1,0 +1,87 @@
+{
+ "id": "nurs-delegation-checks",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u01",
+ "lesson": "Delegation",
+ "title": "Six checks before you delegate",
+ "caption": "Work through all six before handing over a task. You keep accountability for the decision to delegate, so each check is part of that decision.",
+ "alt": "Six boxes: the person, the task, the delegatee, communication, supervision and review, each with the question to ask.",
+ "description": [
+  "The person: is their condition stable and the task appropriate for delegation?",
+  "The task: is it within the support worker's role and does local policy allow it?",
+  "The delegatee: are they trained and competent, and do they agree they can do it?",
+  "Communication: are the instructions clear, including what to report and when?",
+  "Supervision: what level is needed, and is it available?",
+  "Review: how will you check the outcome?"
+ ],
+ "terms": [
+  "The person",
+  "The task",
+  "The delegatee",
+  "Communication",
+  "Supervision",
+  "Review",
+  "stable",
+  "local policy",
+  "trained and competent",
+  "what to report and when",
+  "check the outcome"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "The person",
+  "The task",
+  "The delegatee",
+  "Communication",
+  "Supervision",
+  "Review"
+ ],
+ "blocks": [
+  {
+   "label": "The person",
+   "col": 0,
+   "row": 0,
+   "note": "Is their condition stable and the task appropriate?",
+   "colour": "a1"
+  },
+  {
+   "label": "The task",
+   "col": 1,
+   "row": 0,
+   "note": "Within the role? Does local policy allow it?",
+   "colour": "a1"
+  },
+  {
+   "label": "The delegatee",
+   "col": 2,
+   "row": 0,
+   "note": "Trained and competent, and do they agree?",
+   "colour": "a1"
+  },
+  {
+   "label": "Communication",
+   "col": 0,
+   "row": 1,
+   "note": "Clear instructions: what to report and when",
+   "colour": "a5"
+  },
+  {
+   "label": "Supervision",
+   "col": 1,
+   "row": 1,
+   "note": "What level is needed, and is it available?",
+   "colour": "a5"
+  },
+  {
+   "label": "Review",
+   "col": 2,
+   "row": 1,
+   "note": "How will you check the outcome?",
+   "colour": "good"
+  }
+ ]
+}

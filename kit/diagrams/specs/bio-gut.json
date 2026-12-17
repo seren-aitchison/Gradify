@@ -111,5 +111,12 @@
    "dashed": true,
    "label": "secrete into"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Digestive system",
+   "unit": "u02"
+  }
  ]
 }
