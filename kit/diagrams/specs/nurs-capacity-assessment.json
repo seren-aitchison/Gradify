@@ -71,5 +71,12 @@
    "outcome": "Lacks capacity for this decision: act in their best interests, by the less restrictive option",
    "tone": "bad"
   }
- }
+ },
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Mental Capacity Act 2005",
+   "unit": "u17"
+  }
+ ]
 }

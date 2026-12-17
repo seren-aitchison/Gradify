@@ -72,5 +72,12 @@
    "note": "monitor, often hourly",
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Sepsis recognition",
+   "unit": "u08"
+  }
  ]
 }

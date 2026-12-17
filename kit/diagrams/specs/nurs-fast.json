@@ -47,5 +47,12 @@
    "note": "to call 999: note the time of onset"
   }
  ],
- "end": "Nil by mouth until a swallow screen"
+ "end": "Nil by mouth until a swallow screen",
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Stroke recognition",
+   "unit": "u09"
+  }
+ ]
 }

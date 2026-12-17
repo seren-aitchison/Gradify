@@ -345,6 +345,7 @@ H: Categories
 - **Unstageable**: the base is obscured by slough or eschar.
 - **Deep tissue injury (suspected)**: persistent deep red, maroon or purple discolouration, or a blood-filled blister, over intact or non-intact skin.
 - **Medical device-related** pressure injuries follow the shape of the device.
+D: nurs-pressure-ulcer-categories
 H: Risk and assessment
 - Risk factors: immobility, sensory loss, poor perfusion, malnutrition, moisture, previous pressure damage, frailty, acute illness and medical devices.
 - Use a structured risk assessment (such as Purpose T, Waterlow or Braden) with clinical judgement.

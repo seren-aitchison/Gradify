@@ -57,5 +57,12 @@
    "detail": "exposed bone, tendon or muscle",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Pressure injuries",
+   "unit": "u15"
+  }
  ]
 }

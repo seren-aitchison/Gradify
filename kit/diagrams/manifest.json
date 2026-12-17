@@ -30424,6 +30424,11 @@
     "course": "pharmacy",
     "lesson": "Antimicrobial resistance",
     "unit": "u11"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Antimicrobial resistance",
+    "unit": "u08"
    }
   ],
   "renderer": "flow",
@@ -30453,6 +30458,11 @@
     "name": "also placed in pharmacy: Antimicrobial resistance",
     "ok": true,
     "detail": "kit/courses/pharmacy/notes/u11.js"
+   },
+   {
+    "name": "also placed in nursing: Antimicrobial resistance",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117000,7 +117010,13 @@
   ],
   "course": "nursing",
   "lesson": "Capacity",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mental Capacity Act 2005",
+    "unit": "u17"
+   }
+  ],
   "renderer": "decision-tree",
   "status": "validated",
   "review": null,
@@ -117013,6 +117029,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mental Capacity Act 2005",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117122,7 +117143,13 @@
   ],
   "course": "nursing",
   "lesson": "Evidence-based practice",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Evidence-based care",
+    "unit": "u07"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -117135,6 +117162,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Evidence-based care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117174,7 +117206,13 @@
   ],
   "course": "nursing",
   "lesson": "Ethical decision-making",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Ethical dilemmas",
+    "unit": "u17"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -117187,6 +117225,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Ethical dilemmas",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117346,7 +117389,13 @@
   ],
   "course": "nursing",
   "lesson": "Clinical supervision",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Supervision",
+    "unit": "u16"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -117359,6 +117408,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Supervision",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117633,7 +117687,23 @@
   ],
   "course": "nursing",
   "lesson": "Recognising deterioration",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "ABCDE assessment",
+    "unit": "u09"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Deteriorating patient scenarios",
+    "unit": "u09"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Clinical prioritisation",
+    "unit": "u07"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -117646,6 +117716,21 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: ABCDE assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
+   },
+   {
+    "name": "also placed in nursing: Deteriorating patient scenarios",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
+   },
+   {
+    "name": "also placed in nursing: Clinical prioritisation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118030,7 +118115,13 @@
   ],
   "course": "nursing",
   "lesson": "Escalation of concerns",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "NEWS2",
+    "unit": "u09"
+   }
+  ],
   "renderer": "bands",
   "status": "validated",
   "review": null,
@@ -118043,6 +118134,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: NEWS2",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118093,7 +118189,13 @@
   ],
   "course": "nursing",
   "lesson": "Oxygen saturation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "NEWS2",
+    "unit": "u09"
+   }
+  ],
   "renderer": "bands",
   "status": "validated",
   "review": null,
@@ -118106,6 +118208,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: NEWS2",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118161,7 +118268,13 @@
   ],
   "course": "nursing",
   "lesson": "Introduction to clinical assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Nursing process",
+    "unit": "u07"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -118174,6 +118287,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Nursing process",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118219,7 +118337,13 @@
   ],
   "course": "nursing",
   "lesson": "Pressure ulcer risk assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Pressure injuries",
+    "unit": "u15"
+   }
+  ],
   "renderer": "layers",
   "status": "validated",
   "review": null,
@@ -118232,6 +118356,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Pressure injuries",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118276,7 +118405,13 @@
   ],
   "course": "nursing",
   "lesson": "Escalation of concerns",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Safe escalation",
+    "unit": "u07"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -118289,6 +118424,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Safe escalation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118989,7 +119129,13 @@
   ],
   "course": "nursing",
   "lesson": "Infection",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Chain of infection",
+    "unit": "u08"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -119002,6 +119148,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Chain of infection",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119046,7 +119197,13 @@
   ],
   "course": "nursing",
   "lesson": "Stroke",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Stroke recognition",
+    "unit": "u09"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -119059,6 +119216,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Stroke recognition",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119100,7 +119262,13 @@
   ],
   "course": "nursing",
   "lesson": "Sepsis",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Sepsis recognition",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -119113,6 +119281,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Sepsis recognition",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119268,7 +119441,13 @@
   ],
   "course": "nursing",
   "lesson": "Basic life support",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Cardiac arrest",
+    "unit": "u09"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -119281,6 +119460,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Cardiac arrest",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119602,7 +119786,13 @@
   ],
   "course": "nursing",
   "lesson": "Standard infection precautions",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Standard precautions",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -119615,6 +119805,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Standard precautions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",

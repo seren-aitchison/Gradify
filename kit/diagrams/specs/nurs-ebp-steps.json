@@ -55,5 +55,12 @@
    "label": "Assess",
    "note": "evaluate the outcome, audit practice"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Evidence-based care",
+   "unit": "u07"
+  }
  ]
 }

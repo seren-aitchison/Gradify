@@ -104,6 +104,7 @@ H: Before you start
 - Ensure your safety; use PPE as needed.
 - Look at the patient generally: do they look unwell? Are they talking (suggesting an open airway and some perfusion)?
 - Call for help early if the patient is seriously unwell.
+D: nurs-abcde
 H: A: Airway
 - Look for signs of obstruction: noisy breathing (stridor, gurgling, snoring), see-saw breathing, use of accessory muscles.
 - Treat: head tilt-chin lift or jaw thrust, suction, airway adjuncts, oxygen; call for expert help.
@@ -195,6 +196,7 @@ PRE: Early warning scores
 H: Parameters
 - Respiratory rate, oxygen saturation (scale 1, or scale 2 for confirmed hypercapnic respiratory failure when prescribed), supplemental oxygen, systolic blood pressure, pulse, level of consciousness or **new confusion** (ACVPU), and temperature.
 - Each parameter scores 0–3; the total is the sum. Being on supplemental oxygen scores 2.
+D: nurs-news2-spo2-scale1
 H: Thresholds and response
 - **Total 0**: low; minimum 12-hourly observations.
 - **Total 1–4**: low; minimum 4–6-hourly; the registered nurse decides whether to increase frequency or escalate.
@@ -202,6 +204,7 @@ H: Thresholds and response
 - **Total 5–6**: medium; minimum hourly observations and an **urgent** review by a clinician competent in assessing acutely ill patients; a key threshold for possible sepsis.
 - **Total 7 or more**: high; **continuous monitoring** and an **emergency** assessment by a team with critical care competencies, usually including transfer to a higher level of care.
 - Local escalation policies set exact response times.
+D: nurs-news2-response
 H: Using it well
 - Count respiratory rate for a full minute; record new confusion accurately.
 - Look at the **trend**, not just the score.
@@ -248,6 +251,7 @@ H: Time-critical interventions
 - **Oxygen** to target saturation.
 - **Source control**: identify and remove the source (drain an abscess, remove an infected line or catheter).
 - **Monitor** urine output, observations and lactate.
+D: nurs-sepsis-six
 H: Septic shock
 - Persistent hypotension needing vasopressors to maintain a mean arterial pressure (commonly a target of **65 mmHg** or more) and a raised lactate despite adequate fluid resuscitation.
 - Needs critical care: arterial line, central access, vasopressors (such as noradrenaline), and organ support.
@@ -287,6 +291,7 @@ H: Types
 - **Distributive**: widespread vasodilation (sepsis, anaphylaxis, neurogenic shock after spinal cord injury).
 - **Cardiogenic**: the heart fails as a pump (such as after a large myocardial infarction).
 - **Obstructive**: blood flow is blocked (pulmonary embolism, tension pneumothorax, cardiac tamponade).
+D: nurs-shock-types
 H: Features
 - Tachycardia (bradycardia in neurogenic shock), hypotension (late), tachypnoea, cool and clammy skin (warm and flushed early in distributive shock), prolonged capillary refill, confusion, oliguria, raised lactate.
 - **Shock index** (heart rate divided by systolic blood pressure) above about 1 can suggest significant shock.
@@ -492,6 +497,7 @@ H: Recognising stroke
 - **ROSIER** (Recognition of Stroke in the Emergency Room) in emergency departments, which scores signs such as facial, arm and leg weakness, speech and visual field defects, against loss of consciousness or seizure.
 - Other signs: sudden visual loss, double vision, imbalance, vertigo, severe sudden headache (possible subarachnoid haemorrhage).
 - **Strokes can occur in hospital**, for example after surgery or cardiac procedures; act just as quickly.
+D: nurs-fast
 H: Mimics
 - **Hypoglycaemia**: always check blood glucose.
 - Seizures and post-seizure (Todd's) paresis, migraine, sepsis, functional disorders, brain tumours.
@@ -538,6 +544,7 @@ H: Causes
 - **Pre-renal** (reduced kidney perfusion): dehydration, sepsis, bleeding, heart failure, hypotension.
 - **Intrinsic renal**: acute tubular injury, nephrotoxic medicines, glomerulonephritis.
 - **Post-renal**: obstruction (enlarged prostate, blocked catheter, stones).
+D: nurs-aki-causes
 H: Management principles
 - A common UK approach uses **STOP**: **S**epsis (recognise and treat), **T**oxins (stop nephrotoxic medicines such as NSAIDs, and review ACE inhibitors, diuretics and metformin), **O**ptimise blood pressure and volume status, **P**revent harm (identify the cause, treat complications, adjust medicine doses).
 - **Fluid assessment**: clinical signs, fluid balance, weight; give fluids if dehydrated, but avoid overload.
@@ -711,6 +718,7 @@ H: Reversible causes: 4 Hs and 4 Ts
 - **Thrombosis** (coronary or pulmonary), **Tension pneumothorax**, **Tamponade** (cardiac), **Toxins**.
 H: Team roles
 P: Roles include the team leader, compressors, airway, defibrillator, drugs, scribe and runner. Nurses often take compressions, defibrillation (if trained), drug preparation and timekeeping. Clear communication and minimal interruptions to compressions improve outcomes.
+D: nurs-adult-bls
 K: Recognise arrest, give high-quality CPR, shock VF and pulseless VT promptly, give adrenaline early in non-shockable rhythms, and treat the 4 Hs and 4 Ts.
 !: Pausing compressions for long periods to check rhythm or give drugs. Minimise interruptions; pauses reduce survival.
 T: Shockable rhythm | Ventricular fibrillation or pulseless ventricular tachycardia, treated with defibrillation
@@ -1036,6 +1044,7 @@ O: Reflect on human factors and team working in acute situations
 PRE: Emergency escalation
 H: Scenario 1: post-operative sepsis
 P: A 68-year-old is two days after bowel surgery. Respiratory rate 26, SpO2 93% on air, BP 98/60, pulse 118, new confusion, temperature 38.4°C. NEWS2 is high. **Actions**: ABCDE, call for urgent help (sepsis and possible anastomotic leak), oxygen to target, IV access, blood cultures and lactate, prescribed antibiotics within one hour, fluid bolus with reassessment, urine output monitoring, SBAR to the senior surgeon, and preparation for critical care review.
+D: nurs-abcde
 H: Scenario 2: opioid toxicity
 P: A patient on morphine for pain is drowsy, with a respiratory rate of 7, pinpoint pupils and SpO2 89%. **Actions**: airway support and oxygen, call for help, stop the opioid, give naloxone per protocol, monitor closely (naloxone may wear off), review analgesia and kidney function.
 H: Scenario 3: acute pulmonary oedema

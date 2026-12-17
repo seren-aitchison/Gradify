@@ -70,5 +70,12 @@
    "label": "AED",
    "note": "attach as soon as available, follow prompts"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Cardiac arrest",
+   "unit": "u09"
+  }
  ]
 }

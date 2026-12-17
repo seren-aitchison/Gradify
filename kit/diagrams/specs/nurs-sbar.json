@@ -45,5 +45,12 @@
    "label": "Recommendation",
    "note": "what you need, by when"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Safe escalation",
+   "unit": "u07"
+  }
  ]
 }

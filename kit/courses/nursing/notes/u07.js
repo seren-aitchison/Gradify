@@ -17,6 +17,7 @@ H: The stages
 - **Implementation**: carrying out and coordinating the planned care.
 - **Evaluation**: checking whether goals were met and revising the plan.
 P: Different texts use different labels. The UK **ASPIRE** framework, for example, describes Assessment, Systematic nursing diagnosis, Planning, Implementation, Recognition of outcomes and Evaluation. The principle is the same: assess, decide, plan, act and review.
+D: nurs-nursing-process
 H: A cycle, not a list
 P: Evaluation leads straight back into assessment. A person's condition, wishes and circumstances change, sometimes hour by hour, so the plan is never finished. In acute care the cycle may turn many times a shift; in long-term care it may turn over weeks.
 H: Why it matters
@@ -260,6 +261,7 @@ H: Using evidence in practice
 - Follow national guidance and local policy; if you think a policy is out of date, raise it through the proper channels rather than going your own way.
 - Avoid **ritualistic practice**: things done "because we always have", such as unnecessary routine observations or fasting longer than needed before surgery.
 - Audit, quality improvement and research help check that evidence is being applied.
+D: nurs-ebp-steps
 K: Evidence-based care combines research, clinical expertise and the person's preferences, guided by national and local policy.
 !: Continuing a practice simply because it has always been done. Ask what the evidence is and raise concerns through the right channels.
 T: Evidence-based practice | Integrating the best research evidence with clinical expertise and the person's values
@@ -883,6 +885,7 @@ H: Principles
 - **Time-critical care**: such as time-critical medicines (for example, Parkinson's medicines, insulin, antibiotics in sepsis, anticoagulants), pain relief, and observations for a deteriorating patient.
 - **Risk**: what will cause harm if delayed?
 - **The person's priorities**: what matters most to them.
+D: nurs-abcde
 H: Frameworks
 - **ABCDE** for clinical urgency.
 - **Urgent and important**: urgent and important first; important but not urgent next (plan time for it); urgent but less important (delegate where appropriate); neither (drop or defer).
@@ -923,6 +926,7 @@ H: Responsibility and accountability
 - The person who **delegates** is accountable for deciding to delegate: that the task is appropriate and the person is competent.
 - The person who **accepts** a task is accountable for carrying it out correctly and must decline if they aren't competent.
 - The employer is responsible for providing training, policies and enough staff.
+D: nurs-delegation-checks
 H: The NMC Code on delegation
 P: The NMC Code (section 11) requires registrants to delegate only tasks within the other person's scope of competence, make sure they understand the instructions, make sure everything delegated is done to the required standard, and confirm the outcome.
 H: Safe delegation checklist
@@ -971,6 +975,7 @@ H: How to escalate: SBAR
 - **Assessment**: what you've found, with observations and your view.
 - **Recommendation**: what you need and by when ("I need you to review him within 30 minutes").
 P: Being clear and specific helps the receiver prioritise. Read back any instructions and confirm the plan.
+D: nurs-sbar
 H: Pathways
 - Follow the local **escalation policy** linked to the early warning score: increased monitoring, urgent review by a competent clinician, or emergency response (critical care outreach or a medical emergency team).
 - In an emergency (cardiac or respiratory arrest), call the emergency number immediately.

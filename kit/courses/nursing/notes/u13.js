@@ -499,6 +499,7 @@ H: Is consent truly voluntary?
 - **Acquiescence**: some people with learning disabilities tend to say "yes" to please, or to agree with the last option offered. Avoid leading questions and yes/no questions; offer choices and check consistency.
 - **Pressure from others**: family members, carers or staff may unintentionally influence decisions. Speak to the person alone where appropriate.
 - **Power imbalance**: people used to being told what to do may not feel able to refuse.
+D: nurs-valid-consent
 H: Refusals and best interests
 - A person with capacity can refuse treatment, even if others disagree.
 - If a person lacks capacity, a best interests decision is made; any restraint must meet the Mental Capacity Act conditions (necessary to prevent harm and proportionate).

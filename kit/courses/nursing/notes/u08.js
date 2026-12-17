@@ -252,6 +252,7 @@ H: The six links
 - **Mode of transmission**: how it travels (contact, droplet, airborne and so on).
 - **Portal of entry**: how it enters the new host: broken skin, mucous membranes, respiratory tract, invasive devices.
 - **Susceptible host**: a person who can become infected.
+D: nurs-chain-of-infection
 H: Breaking the links
 - Agent: accurate diagnosis, appropriate treatment, disinfection and sterilisation.
 - Reservoir: environmental cleaning, decontamination of equipment, water safety, treating colonised or infected people.
@@ -297,6 +298,7 @@ H: The elements (UK national manuals)
 - Safe management of blood and body fluid spillages.
 - Safe disposal of waste, including sharps.
 - Occupational safety: prevention and exposure management (including sharps).
+D: nurs-sicps
 H: Standard and transmission-based precautions
 P: **Transmission-based precautions** (contact, droplet, airborne) are added to SICPs when a specific infection is suspected or known. They never replace SICPs.
 H: Organisational responsibilities
@@ -465,6 +467,7 @@ H: ANTT principles
 - **Aseptic fields**: general (to promote asepsis) or critical (to ensure it), chosen by risk.
 - **Standard ANTT** for technically simple, short procedures with few key parts; **surgical ANTT** for complex, longer procedures with many or large key parts.
 - Risk assessment decides the approach, gloves and field for each procedure.
+D: nurs-antt-choice
 H: Why it matters
 P: Peripheral and central venous catheters, urinary catheters, surgical wounds and ventilators are major routes for healthcare-associated infection. Bloodstream infections linked to vascular devices are serious and largely preventable. Care bundles (such as for central line insertion and maintenance) combine aseptic technique with other evidence-based steps.
 H: Assuring competence
@@ -842,6 +845,7 @@ H: Immediate actions
 - Support the team to deliver time-critical treatment: oxygen if needed, blood cultures before antibiotics where it won't cause delay, antibiotics within the timeframe set by national guidance (as soon as possible, and within one hour for the highest risk), IV fluids, lactate and other bloods, and urine output monitoring.
 - Find and treat the source of infection (such as a device or abscess).
 - Monitor closely and escalate further if not improving.
+D: nurs-sepsis-six
 K: Think sepsis in anyone with infection who is unwell; use NEWS2 and red flags, escalate immediately and support time-critical treatment.
 !: Waiting for a fever before considering sepsis. Many people with sepsis, especially older or immunosuppressed people, have a normal or low temperature.
 T: Sepsis | A life-threatening organ dysfunction caused by a dysregulated response to infection
@@ -871,6 +875,7 @@ H: How resistance develops
 - Antimicrobial use **selects** for resistant organisms: susceptible ones die, resistant ones survive and multiply.
 - Bacteria can share resistance genes with each other on mobile genetic elements such as **plasmids**, even between species.
 - Overuse and misuse (antibiotics for viral infections, unnecessarily broad-spectrum choices, too long or too short courses where not indicated, use in agriculture) accelerate resistance.
+D: bio-resistance-selection
 H: Important resistant organisms
 - **MRSA** (meticillin-resistant *Staphylococcus aureus*).
 - **VRE** (vancomycin-resistant enterococci).

@@ -64,6 +64,7 @@ H: The four themes
 - **Practise effectively**: practise in line with the best available evidence; communicate clearly; work cooperatively; share skills and knowledge; keep clear and accurate records; be accountable for decisions to delegate; have in place an indemnity arrangement.
 - **Preserve safety**: recognise and work within the limits of your competence; be open and candid about mistakes; act in an emergency; act without delay if there is a risk to safety; raise and escalate concerns; advise on, prescribe, supply or administer medicines within the limits of your training and competence; be aware of and reduce potential for harm; share concerns about vulnerability.
 - **Promote professionalism and trust**: uphold the reputation of your profession; uphold your position as a registered professional; fulfil all registration requirements; cooperate with investigations; respond to complaints; provide leadership to make sure people's wellbeing is protected.
+D: nurs-nmc-code-themes
 H: Applying the Code
 P: The Code helps when situations aren't covered by policy. For example, if asked to perform a task you aren't competent to do, standard 13 (recognise and work within the limits of your competence) supports declining and seeking help. If you witness poor care, standard 16 (act without delay if you believe there is a risk to patient safety or public protection) requires you to raise it.
 H: Outside work
@@ -142,6 +143,7 @@ H: Information: the law
 - **Montgomery v Lanarkshire Health Board [2015] UKSC 11**: clinicians must take reasonable care to ensure the patient is aware of any **material risks** and of **reasonable alternatives**. A risk is material if a reasonable person in the patient's position would attach significance to it, or if the clinician should reasonably be aware that this patient would.
 - **Chester v Afshar [2004] UKHL 41**: failure to warn of a risk can lead to liability even if the patient might have had the procedure later anyway.
 - Adults with capacity can refuse treatment for any reason, or none, even if it leads to death (**Re T (Adult: Refusal of Treatment) [1993] Fam 95**; **Re MB (Medical Treatment) [1997] 2 FLR 426**).
+D: nurs-valid-consent
 H: Children and young people
 - **16 and 17-year-olds** in England, Wales and Northern Ireland are presumed able to consent to treatment (Family Law Reform Act 1969, s8, in England and Wales).
 - **Under 16s** can consent if they are **Gillick competent**: they have sufficient understanding and intelligence to understand fully what is proposed (**Gillick v West Norfolk and Wisbech AHA [1986] AC 112**). The **Fraser guidelines** apply specifically to contraceptive advice and treatment.
@@ -185,6 +187,7 @@ H: The test of capacity
 - **Stage 2 (functional)**: is the person unable to **understand** the relevant information, **retain** it, **use or weigh** it, or **communicate** their decision (by any means)?
 - The inability must be **because of** the impairment or disturbance.
 - Decide on the **balance of probabilities**.
+D: nurs-capacity-assessment
 H: Key provisions
 - **Section 5** protects carers and professionals acting in a person's best interests, with a reasonable belief that they lack capacity.
 - **Lasting powers of attorney** and **court-appointed deputies** can make decisions on behalf of people who lack capacity.
@@ -527,6 +530,7 @@ H: Lawful bases for disclosure
 - **Required by law**: for example, notifiable diseases, court orders, FGM mandatory reporting, certain information under road traffic and terrorism legislation.
 - **Public interest**: where disclosure is necessary to prevent serious harm to others or to prevent or detect serious crime, and outweighs the person's and the public's interest in confidentiality. In **W v Egdell [1990] Ch 359**, the Court of Appeal upheld a psychiatrist's disclosure of a report about a detained patient's dangerousness in the public interest.
 - **Safeguarding**: sharing to protect a child or adult at risk.
+D: nurs-sharing-information
 H: Making decisions
 - Share the **minimum necessary**.
 - Where possible, seek consent first or tell the person what you will share, unless doing so would increase risk.
@@ -649,6 +653,7 @@ O: Explain the candour arrangements across the four UK nations and the legal sta
 PRE: Duty of candour (School 1)
 H: The professional duty
 P: The joint NMC and GMC guidance requires every healthcare professional to be open and honest when something goes wrong with a person's care that causes, or has the potential to cause, harm or distress. This means telling the person (or, where appropriate, their advocate, carer or family), apologising, offering an appropriate remedy or support, and explaining fully the short and long-term effects. Professionals must also be open with colleagues, employers and regulators, and report near misses.
+D: nurs-candour-steps
 H: The statutory duty in England
 - **Regulation 20** of the Health and Social Care Act 2008 (Regulated Activities) Regulations 2014 places the duty on registered **providers**, enforced by the CQC.
 - It applies to **notifiable safety incidents**: unintended or unexpected incidents that could result in, or appear to have resulted in, death, severe harm, moderate harm or prolonged psychological harm.
@@ -729,6 +734,7 @@ H: Four arenas
 - **The patient** through the **civil law** (negligence, battery, breach of confidentiality).
 - **The employer** through the **contract of employment** (policies, disciplinary procedures).
 - **The profession** through the **NMC** (the Code and fitness to practise).
+D: nurs-accountability-arenas
 One event can lead to action in several arenas, each with its own process and standard of proof.
 H: Accountability, responsibility and authority
 - **Responsibility**: being charged with a task.
@@ -936,6 +942,7 @@ H: The four principles
 - **Non-maleficence**: avoiding harm.
 - **Justice**: fairness in distributing benefits, risks and resources.
 P: The principles often conflict: respecting a person's refusal (autonomy) may risk harm (non-maleficence); allocating a scarce bed (justice) may disadvantage one person.
+D: nurs-four-principles
 H: Other ethical theories
 - **Deontology**: actions are right or wrong in themselves, based on duties (for example, the duty not to lie).
 - **Consequentialism** (utilitarianism): the right action produces the best overall outcomes.

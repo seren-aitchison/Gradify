@@ -58,5 +58,22 @@
    "note": "whole body, with dignity"
   }
  ],
- "end": "Treat problems as you find them, call for help early, reassess"
+ "end": "Treat problems as you find them, call for help early, reassess",
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "ABCDE assessment",
+   "unit": "u09"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Deteriorating patient scenarios",
+   "unit": "u09"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Clinical prioritisation",
+   "unit": "u07"
+  }
+ ]
 }

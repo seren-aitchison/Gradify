@@ -556,6 +556,7 @@ H: The five steps (the "5 As")
 - **Appraise**: critically appraise validity, results and relevance.
 - **Apply**: integrate evidence with clinical expertise and the person's preferences.
 - **Assess** (audit): evaluate the outcome and your performance.
+D: nurs-ebp-steps
 H: The evidence-practice gap
 - It has often been estimated that research takes many years (sometimes quoted as around 17) to be adopted into routine practice, and much never is.
 - **Barriers**: time, workload, access to evidence, appraisal skills, organisational culture, leadership, resources, and resistance to change.
@@ -923,6 +924,7 @@ H: Principles
 - The delegator remains **accountable for the decision to delegate**; the person accepting is accountable for carrying out the task competently.
 - Provide clear instructions and **appropriate supervision**, and check the outcome.
 - The NMC Code requires nurses to delegate only tasks within the other person's scope of competence and to confirm outcomes meet required standards.
+D: nurs-delegation-checks
 H: The rights of delegation
 - Right **task**, right **circumstances**, right **person**, right **directions and communication**, and right **supervision and evaluation**.
 H: Roles
@@ -961,6 +963,7 @@ H: Clinical supervision
 - A formal process of professional support and learning, separate from line management.
 - **Proctor's model** has three functions: **normative** (standards and accountability), **formative** (learning and skills) and **restorative** (support and wellbeing).
 - Can be one-to-one or group, regular and protected.
+D: nurs-proctor-functions
 H: A-EQUIP
 - An NHS England model (originally for midwives) with the **Professional Nurse Advocate** (PNA) programme for nurses.
 - PNAs offer **restorative clinical supervision** and support quality improvement and professional development.

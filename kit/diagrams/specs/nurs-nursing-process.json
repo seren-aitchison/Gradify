@@ -55,5 +55,12 @@
    "label": "Evaluate",
    "note": "goals met? reassess"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Nursing process",
+   "unit": "u07"
+  }
  ]
 }

@@ -64,5 +64,12 @@
    "label": "Susceptible host",
    "note": "vaccination"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Chain of infection",
+   "unit": "u08"
+  }
  ]
 }
