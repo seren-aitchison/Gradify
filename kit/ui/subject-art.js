@@ -33,38 +33,6 @@ function gear(cx, cy, r, n, depth, rot = 0) {
   return `M${pts.join("L")}Z`;
 }
 
-// the cortex's folds for one lobe: a labyrinth, as gyri are. A maze carved through a grid of jittered points (a random
-// depth-first walk) gives long winding ridges that branch but never cross, with a groove wherever two neighbours are not
-// joined. Laid out the same every time (a fixed seed)
-function folds(seed, c = 12.5) {
-  let r = seed * 7919 + 17;
-  const rnd = () => ((r = (r * 1103515245 + 12345) % 2147483648) / 2147483648);
-  const x0 = 36, y0 = 30, W = Math.ceil(176 / c), H = Math.ceil(126 / c);
-  const P = Array.from({ length: W * H }, (_, n) => [x0 + (n % W) * c + (Math.floor(n / W) % 2) * 3 + (rnd() - 0.5) * 5.6, y0 + Math.floor(n / W) * c + (rnd() - 0.5) * 5.6]);
-  const seen = new Set([0]), stack = [0], chains = [];
-  let chain = [0];
-  while (stack.length) {
-    const n = stack.at(-1), i = n % W, j = Math.floor(n / W);
-    const next = [[i - 1, j], [i + 1, j], [i, j - 1], [i, j + 1]].filter(([a, b]) => a >= 0 && b >= 0 && a < W && b < H && !seen.has(b * W + a));
-    if (!next.length) { stack.pop(); continue; }
-    const [a, b] = next[Math.floor(rnd() * next.length)], m = b * W + a;
-    seen.add(m); stack.push(m);
-    if (chain.at(-1) === n) chain.push(m); else { chains.push(chain); chain = [n, m]; }
-  }
-  chains.push(chain);
-  // each ridge is one smooth curve: straight to the first midpoint, then curving through every point to the next midpoint
-  let d = "";
-  for (const ch of chains) {
-    const pts = ch.map((n) => P[n]), mid = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], f = (p) => `${r1(p[0])} ${r1(p[1])}`;
-    d += `M${f(pts[0])}`;
-    if (pts.length === 2) { d += `L${f(pts[1])}`; continue; }
-    d += `L${f(mid(pts[0], pts[1]))}`;
-    for (let k = 1; k < pts.length - 1; k++) d += `Q${f(pts[k])} ${f(mid(pts[k], pts[k + 1]))}`;
-    d += `L${f(pts.at(-1))}`;
-  }
-  return d;
-}
-
 // the cerebrum's outline: a rounded dome, fuller at the front, flatter underneath, with the temporal lobe bulging below
 // and a notch where the lateral sulcus opens, its edge rippled by the gyri. Returns the path and the notch point
 function cortex() {
@@ -82,6 +50,29 @@ function cortex() {
   let d = `M${f(mid(pts[n - 1], pts[0]))}`;
   for (let i = 0; i < n; i++) d += `Q${f(pts[i])} ${f(mid(pts[i], pts[(i + 1) % n]))}`;
   return { d: d + "Z", notch };
+}
+
+// the sulci of a lobe as an illustrator draws them: short winding creases, each with a side branch or two, spread
+// evenly over the lobe (a jittered grid) and the same every time (a fixed seed)
+function sulcusLines(seed, step = 13) {
+  let r = seed * 7919 + 17;
+  const rnd = () => ((r = (r * 1103515245 + 12345) % 2147483648) / 2147483648);
+  const f = (x, y) => `${r1(x)} ${r1(y)}`;
+  let d = "";
+  for (let y = 30; y < 160; y += step) for (let x = 36 + ((y / step) % 2) * (step / 2); x < 210; x += step * 1.15) {
+    let px = x + (rnd() - 0.5) * step * 0.6, py = y + (rnd() - 0.5) * step * 0.5, a = (rnd() - 0.5) * 1.6 + (rnd() > 0.5 ? 0 : Math.PI);
+    d += `M${f(px, py)}`;
+    const n = 2 + Math.floor(rnd() * 2);
+    for (let k = 0; k < n; k++) {
+      const L = step * (0.5 + rnd() * 0.3), b = (k % 2 ? 1 : -1) * (0.6 + rnd() * 0.5);
+      const qx = px + Math.cos(a + b) * L * 0.7, qy = py + Math.sin(a + b) * L * 0.7;
+      a += (rnd() - 0.5) * 1.2; const nx = px + Math.cos(a) * L, ny = py + Math.sin(a) * L;
+      d += `Q${f(qx, qy)} ${f(nx, ny)}`;
+      if (rnd() > 0.55) { const ba = a + (rnd() > 0.5 ? 1 : -1) * (0.9 + rnd() * 0.5), bl = L * 0.55; d += `M${f(nx, ny)}L${f(nx + Math.cos(ba) * bl, ny + Math.sin(ba) * bl)}M${f(nx, ny)}`; }
+      px = nx; py = ny;
+    }
+  }
+  return d;
 }
 
 function helix() {
@@ -123,7 +114,7 @@ const DRAW = {
     // a tube: a deep edge, the body colour, and a soft light along its upper side, so it reads as round
     const tube = (d, w, lo, mid, hi, cap = "round") => `<path d="${d}" fill="none" stroke="${lo}" stroke-width="${w}" stroke-linecap="${cap}" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${mid}" stroke-width="${r1(w * 0.72)}" stroke-linecap="${cap}" stroke-linejoin="round" transform="translate(-${r1(w * 0.07)} -${r1(w * 0.07)})"/><path d="${d}" fill="none" stroke="${hi}" stroke-opacity=".7" stroke-width="${r1(w * 0.24)}" stroke-linecap="${cap}" stroke-linejoin="round" transform="translate(-${r1(w * 0.2)} -${r1(w * 0.2)})" filter="url(#${u}B)"/>`;
     const end = (x, y, rx, ry, rot, rim, hole) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" fill="${rim}"/><ellipse cx="${x}" cy="${y}" rx="${r1(rx * 0.62)}" ry="${r1(ry * 0.55)}" transform="rotate(${rot} ${x} ${y})" fill="${hole}"/>`;
-    const RED = ["#b3172c", "#f0505c", "#ffb0b0"], BLUE = ["#1f4fa8", "#4f86d9", "#bcd6ff"];
+    const RED = ["#d0505e", "#f59aa1", "#ffe0e2"], BLUE = ["#3d64b4", "#7fa2e6", "#dce8ff"];
     // coronary vessels: a branching tree, each artery with its vein running alongside
     const segs = [];
     const grow = (x, y, a, len, w, depth) => {
@@ -133,47 +124,44 @@ const DRAW = {
       if (depth) { grow(ex, ey, a - 0.32 - rnd() * 0.3, len * 0.66, w * 0.72, depth - 1); if (rnd() > 0.15) grow(ex, ey, a + 0.3 + rnd() * 0.3, len * 0.6, w * 0.68, depth - 1); }
     };
     grow(160, 90, 1.95, 28, 4.4, 3); grow(170, 96, 1.2, 22, 3.4, 2); grow(110, 92, 1.8, 26, 4.2, 3); grow(134, 90, 1.62, 16, 2.8, 2);
-    const vessels = segs.map(([d, w]) => `<path d="${d}" fill="none" stroke="${BLUE[0]}" stroke-width="${r1(w * 0.75)}" stroke-linecap="round" transform="translate(1.6 .4)"/>`).join("") +
-      segs.map(([d, w]) => `<path d="${d}" fill="none" stroke="#9e0f24" stroke-width="${r1(w)}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#e8404c" stroke-width="${r1(w * 0.55)}" stroke-linecap="round" transform="translate(-.3 -.3)"/>`).join("");
-    // cobbled texture for the auricles: soft rounded cells packed edge to edge
-    const cells = (x0, y0, x1, y1) => { let o = ""; for (let y = y0; y < y1; y += 9) for (let x = x0 + ((y - y0) / 9 % 2) * 4.5; x < x1; x += 9) { const cx = r1(x + (rnd() - 0.5) * 3), cy = r1(y + (rnd() - 0.5) * 3), r = r1(3.6 + rnd() * 0.8); o += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#e0738f" filter="url(#${u}B)"/><circle cx="${r1(cx - 1)}" cy="${r1(cy - 1.2)}" r="${r1(r * 0.45)}" fill="#ffc2d2" fill-opacity=".4" filter="url(#${u}B)"/>`; } return o; };
+    const vessels = segs.map(([d, w], i) => `<path d="${d}" fill="none" stroke="${i % 5 === 3 ? "#5f7fd0" : "#b8303d"}" stroke-opacity=".75" stroke-width="${r1(w * 0.55)}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#ffc4c4" stroke-opacity=".4" stroke-width="${r1(w * 0.25)}" stroke-linecap="round" transform="translate(-.5 -.5)"/>`).join("");
     const BODY = "M106 82C130 75 160 77 175 86 185 94 187 116 183 136 179 157 168 177 152 187 136 194 111 186 95 169 81 153 73 127 77 106 81 92 92 86 106 82z";
     const RA = "M72 70C84 58 104 59 115 66 118 86 112 110 99 125 89 130 78 126 71 115 64 99 64 82 72 70z", LA = "M145 77C147 66 162 61 173 65 182 69 182 80 177 87 164 90 151 87 145 77z";
-    return `<defs><radialGradient id="${u}m" gradientUnits="userSpaceOnUse" cx="128" cy="122" r="72" fx="122" fy="108"><stop offset="0" stop-color="#ff9aa0"/><stop offset=".5" stop-color="#ec4d5c"/><stop offset=".85" stop-color="#c41c33"/><stop offset="1" stop-color="#9d0f26"/></radialGradient><radialGradient id="${u}p" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#d9587a"/><stop offset="1" stop-color="#93244a"/></radialGradient><clipPath id="${u}ra"><path d="${RA}"/></clipPath><clipPath id="${u}la"><path d="${LA}"/></clipPath><clipPath id="${u}bd"><path d="${BODY}"/></clipPath><radialGradient id="${u}h"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>${shadow(54)}
+    return `<defs><radialGradient id="${u}m" gradientUnits="userSpaceOnUse" cx="128" cy="122" r="72" fx="122" fy="108"><stop offset="0" stop-color="#ffa196"/><stop offset=".45" stop-color="#f4776c"/><stop offset=".8" stop-color="#e2493f"/><stop offset="1" stop-color="#c22f30"/></radialGradient><radialGradient id="${u}p" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#d23a4c"/><stop offset=".7" stop-color="#b3243a"/><stop offset="1" stop-color="#8f1529"/></radialGradient><clipPath id="${u}ra"><path d="${RA}"/></clipPath><clipPath id="${u}la"><path d="${LA}"/></clipPath><clipPath id="${u}bd"><path d="${BODY}"/></clipPath><radialGradient id="${u}h"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>${shadow(54)}
     ${tube("M62 68H78M62 80H78", 6.4, ...RED, "butt")}${tube("M172 69H188M174 80H190", 6, ...RED, "butt")}
     ${tube("M93 72V26", 15, ...BLUE, "butt")}${end(93, 26, 7.5, 2.8, 0, "#2c5fb8", "#143a7e")}${tube("M88 48L70 40", 8.6, ...BLUE, "butt")}${end(70, 40, 2.6, 4.3, 24, "#2c5fb8", "#143a7e")}
     ${tube("M128 12V40M142 16L147 40M156 24L158 44", 8.6, ...RED, "butt")}${end(128, 12, 4.3, 1.7, 0, "#d43a49", "#8e0d22")}${end(142, 16, 4.3, 1.7, 12, "#d43a49", "#8e0d22")}${end(156, 24, 4.3, 1.7, 30, "#d43a49", "#8e0d22")}
     ${tube("M118 92C112 64 116 40 136 36 154 33 163 44 163 64V84", 19, ...RED)}
     <path d="${BODY}" fill="url(#${u}m)"/>
     <g clip-path="url(#${u}bd)">${vessels}<ellipse cx="124" cy="116" rx="24" ry="30" fill="url(#${u}h)" fill-opacity=".7"/></g>
-    <path d="${RA}" fill="url(#${u}p)"/><g clip-path="url(#${u}ra)">${cells(66, 60, 118, 130)}</g>
-    <path d="${LA}" fill="url(#${u}p)"/><g clip-path="url(#${u}la)">${cells(144, 61, 183, 90)}</g>
+    <path d="${RA}" fill="url(#${u}p)"/><g clip-path="url(#${u}ra)"><ellipse cx="84" cy="80" rx="12" ry="16" fill="url(#${u}h)" fill-opacity=".45"/></g>
+    <path d="${LA}" fill="url(#${u}p)"/><g clip-path="url(#${u}la)"><ellipse cx="158" cy="70" rx="9" ry="6" fill="url(#${u}h)" fill-opacity=".45"/></g>
     ${tube("M126 92C124 74 128 60 142 54 154 49 166 47 179 46", 16, ...BLUE, "butt")}${end(180, 46, 2.9, 7.6, 0, "#2c5fb8", "#143a7e")}`;
   },
 
-  // the brain from the left side, as an anatomy render shows it: a rounded, bumpy cerebrum of plump gyri with deep sulci
-  // between, the lateral sulcus setting off the temporal lobe, the striated cerebellum tucked under the back and the
-  // brainstem below. The lobes are coloured as a heatmap rather than cut into sections: frontal blue, parietal yellow,
-  // occipital red, temporal green, each blending into the next
-  brain: (u) => { const C = cortex(), g = folds(11, 8.6), N = C.notch;
-    const heat = `<path d="${C.d}" fill="#e58fb4"/>${[["hf", 70, 80, 58], ["hp", 142, 52, 46], ["ho", 196, 94, 40], ["ht", 116, 128, 44]].map(([k, x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#${u}${k})"/>`).join("")}`;
-    const blob = (k, c) => `<radialGradient id="${u}${k}"><stop offset="0" stop-color="${c}"/><stop offset=".5" stop-color="${c}" stop-opacity=".92"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`;
-    return `<defs><clipPath id="${u}c"><path d="${C.d}"/></clipPath><mask id="${u}m" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="200"><path d="${g}" fill="none" stroke="#fff" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/></mask>${blob("hf", "#4f86ff")}${blob("hp", "#ffc21f")}${blob("ho", "#ff4f5e")}${blob("ht", "#22c97e")}${lin(u + "s", "#ffc9a8", "#d9805a")}${lin(u + "k", "#d58ae6", "#6d2f9e")}<radialGradient id="${u}e" cx=".4" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>${shadow(62)}
-    <path d="M124 118c4 10 6 22 6 34 0 8 2 14 6 20h14c-4-8-5-18-4-28 1-10 4-18 6-26z" fill="url(#${u}s)"/>
+  // the brain from the left side, as an anatomy illustration draws it: each lobe its own solid colour, shaded from a lit
+  // top to a deeper underside (frontal blue, parietal yellow, occipital red, and the temporal lobe in green, a separate
+  // lobe under the lateral sulcus), the sulci as branching creases with a lit lip, the striated cerebellum tucked under
+  // the back and the brainstem below
+  brain: (u) => { const C = cortex().d;
+    const T = "M62 124C60 112 72 106 90 106 108 106 120 103 134 99 148 95 160 94 170 98 176 106 176 118 170 128 160 140 136 148 108 148 86 148 66 138 62 124z";
+    const LOBES = [["fr", "M0 0H128C122 18 130 30 122 46 114 62 122 76 114 92 110 100 108 104 106 108L0 200z", "#76a6ff", "#2c5ad0"], ["pa", "M128 0H186C180 18 186 34 178 52 172 68 180 84 172 104L106 108C108 104 110 100 114 92 122 76 114 62 122 46 130 30 122 18 128 0z", "#ffd462", "#e1900c"],
+      ["oc", "M186 0H240V200L172 104C180 84 172 68 178 52 186 34 180 18 186 0z", "#ff8a8f", "#cc3346"]];
+    const deep = (c) => mix(c, "#0d0a14", 0.45);
+    const crease = (d, c) => `<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(.9 1.6)" filter="url(#${u}B)"/><path d="${d}" fill="none" stroke="${deep(c)}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>`;
+    return `<defs><clipPath id="${u}c"><path d="${C}"/></clipPath><clipPath id="${u}t"><path d="${T}"/></clipPath>${LOBES.map(([k, d, hi, lo]) => `<clipPath id="${u}${k}c"><path d="${d}"/></clipPath>${rad(u + k, hi, lo)}`).join("")}${rad(u + "te", "#6fe0a6", "#16935a")}${lin(u + "s", "#ffc9a8", "#d9805a")}${lin(u + "k", "#d58ae6", "#6d2f9e")}</defs>${shadow(62)}
+    <path d="M124 124c4 10 6 22 6 34 0 8 2 14 6 20h14c-4-8-5-18-4-28 1-10 4-18 6-26z" fill="url(#${u}s)"/>
     <path d="M134 128c1 12 1 26 4 42M142 126c-1 12-1 26 2 44" fill="none" stroke="#a5532f" stroke-opacity=".35" stroke-width="1.3" stroke-linecap="round"/>
     <path d="M140 120c8-6 22-9 36-7 14 2 23 9 21 18-2 9-14 14-28 14-14 0-25-6-29-14z" fill="url(#${u}k)"/>
-    <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${122 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#3e1066" stroke-opacity=".42" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${123.2 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#fbe4ff" stroke-opacity=".35" stroke-width=".8" stroke-linecap="round"/>
+    <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${122 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#3e1066" stroke-opacity=".5" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${123.2 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#fbe4ff" stroke-opacity=".4" stroke-width=".8" stroke-linecap="round"/>
     <g clip-path="url(#${u}c)">
-      ${heat}
-      <path d="${C.d}" fill="#3a0b3c" fill-opacity=".34"/>
-      <path d="${g}" fill="none" stroke="#14061e" stroke-opacity=".3" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(.6 1.1)" filter="url(#${u}B)"/>
-      <g mask="url(#${u}m)">${heat}</g>
-      <path d="${g}" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(-.8 -1.7)" filter="url(#${u}B)"/>
-      <path d="M${N[0]} ${N[1]}c18-8 40-14 64-16 8-1 16 0 22 3" fill="none" stroke="#14061e" stroke-opacity=".62" stroke-width="4.6" stroke-linecap="round" filter="url(#${u}B)"/>
-      <path d="M${N[0] + 1} ${N[1] + 3.4}c18-8 40-14 64-16 8-1 16 0 22 3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round" filter="url(#${u}B)"/>
-      <path d="${C.d}" fill="url(#${u}V)"/><path d="${C.d}" fill="url(#${u}e)"/>
-    </g>`; },
+      ${LOBES.map(([k, d, hi, lo], i) => `<g clip-path="url(#${u}${k}c)"><path d="${C}" fill="url(#${u}${k})"/>${crease(sulcusLines(31 + i * 7, 14), lo)}<path d="${d}" fill="none" stroke="${deep(lo)}" stroke-width="2.2"/></g>`).join("")}
+      <path d="${C}" fill="url(#${u}V)"/>
+    </g>
+    <path d="${C}" fill="none" stroke="${deep("#5a4a8c")}" stroke-opacity=".55" stroke-width="1.6"/>
+    <g clip-path="url(#${u}c)"><path d="${T}" fill="url(#${u}te)"/><g clip-path="url(#${u}t)">${crease(sulcusLines(77, 13), "#16935a")}<path d="${T}" fill="url(#${u}V)"/></g>
+    <path d="${T}" fill="none" stroke="${deep("#16935a")}" stroke-width="2"/></g><path d="${C}" fill="none" stroke="${deep("#5a4a8c")}" stroke-opacity=".55" stroke-width="1.6"/>`; },
 
   dna: helix,
 

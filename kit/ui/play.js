@@ -244,6 +244,8 @@ export function mountPlay(doc = document) {
       for (const el of doc.querySelectorAll(RISE)) {
         if (el.dataset.gp) continue;
         el.dataset.gp = "1";
+        // the up-next cover-flow cards carry their own tilt (transform), which a rise would wipe out
+        if (el.closest(".cx-flow")) continue;
         if (el.getBoundingClientRect().top > innerHeight) { el.classList.add("gp-rise"); io.observe(el); }
       }
     };

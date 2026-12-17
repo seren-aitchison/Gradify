@@ -1280,7 +1280,7 @@ export const SYLLABUS = `
 `;
 
 export const TRACKS = [
-  { name: "Foundations", units: [1, 3, 5, 6, 28, 29], from: "#70a7dc", to: "#7ee0ff" },
+  { name: "Foundations", units: [1, 3, 5, 6, 28, 29], from: "#2f7df6", to: "#6fd6ff" },
   { name: "Calculus and analysis", units: [7, 8, 9, 10], from: "#6a60ff", to: "#b38cff" },
   { name: "Algebra and structure", units: [2, 4, 11, 16, 17], from: "#f055dd", to: "#ff8ac1" },
   { name: "Probability and statistics", units: [12, 13, 22], from: "#16c784", to: "#7ee0ff" },
